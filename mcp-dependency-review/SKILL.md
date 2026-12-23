@@ -1,17 +1,23 @@
 ---
 name: mcp-dependency-review
+name_ar: "مراجعة تبعيات MCP"
 name_zh: "MCP 依赖审查"
+description_ar: "راجع بشكل ساكن إعداد MCP بحثًا عن مراجع حزم قابلة للتغيير قبل الموافقة أو CI، دون تنفيذ خوادم MCP المكتشفة. استخدمه عند مراجعة .mcp.json أو Cursor أو VS Code أو Claude أو Windsurf أو أي إعداد MCP آخر على مستوى المستودع."
 description: Statically review MCP configuration for mutable package references before approval or CI, without executing discovered MCP servers. Use when reviewing .mcp.json, Cursor, VS Code, Claude, Windsurf, or other repo-scoped MCP config.
 description_zh: "在批准或 CI 之前静态审查 MCP 配置中的可变包引用（@latest、范围、裸名等），不执行发现的 MCP 服务器，覆盖 .mcp.json、Cursor、VS Code、Claude 等仓库级配置。审查 MCP 配置依赖时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Review our .mcp.json for unpinned packages"
   - "Is this MCP server reference mutable?"
 examples_zh:
   - "审查一下 .mcp.json 里的未固定版本依赖"
   - "这个 MCP 服务器引用会不会被换包？"
+examples_ar:
+  - "راجع ملف .mcp.json لدينا بحثًا عن حزم غير مثبتة الإصدار"
+  - "هل مرجع خادم MCP هذا قابل للتغيير؟"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

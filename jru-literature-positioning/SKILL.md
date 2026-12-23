@@ -1,5 +1,6 @@
 ---
 name: "jru-literature-positioning"
+name_ar: "تحديد موقع الأدبيات في JRU"
 description: >-
   Use when staking a Journal of Risk and Uncertainty (JRU) manuscript's contribution against the expected-utility-and-alternatives literature. Positions the claim within risk/uncertainty scholarship; it does not invent evidence or citations.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jru
   - literature
@@ -16,10 +18,14 @@ examples:
   - Use jru literature positioning for this task
   - Help me apply jru literature positioning to my current project
 name_zh: "《Journal of Risk and Uncertainty》文献定位"
+description_ar: "استخدم هذه المهارة عند تثبيت مساهمة مخطوطة مجلة المخاطر وعدم اليقين (JRU) مقابل أدبيات المنفعة المتوقعة وبدائلها. تحدد موقع الادعاء داخل دراسة المخاطر وعدم اليقين؛ ولا تبتكر أدلة أو استشهادات."
 description_zh: "把《Journal of Risk and Uncertainty》（JRU）稿件放进期望效用及其替代理论的文献版图：前景理论、秩相关效用、模糊厌恶、VSL 与保险研究，明确本文加入哪一场学术对话。只做定位，不编造证据或引用。"
 examples_zh:
   - "我的 JRU 稿子夹在期望效用和前景理论两派之间，帮我讲清它跟哪条文献对话"
   - "审稿人说这个问题几十年前已被文献解决过，帮我重新定位贡献"
+examples_ar:
+  - "استخدم تحديد موقع الأدبيات في JRU لهذه المهمة"
+  - "ساعدني في تطبيق تحديد موقع الأدبيات في JRU على مشروعي الحالي"
 ---
 
 # Literature Positioning (jru-literature-positioning)

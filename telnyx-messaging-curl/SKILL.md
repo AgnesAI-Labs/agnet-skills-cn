@@ -1,5 +1,6 @@
 ---
 name: "telnyx-messaging-curl"
+name_ar: "المراسلة — REST API (curl)"
 description: >-
   Send and receive SMS/MMS, handle opt-outs and delivery webhooks. Use for notifications, 2FA, or messaging apps.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - messaging
@@ -16,10 +18,14 @@ examples:
   - Use telnyx messaging curl for this task
   - Help me apply telnyx messaging curl to my current project
 name_zh: "Telnyx 消息收发（cURL）"
+description_ar: "أرسل واستقبل SMS/MMS، وتعامل مع إلغاء الاشتراك وwebhooks التسليم. استخدمه للإشعارات أو 2FA أو تطبيقات المراسلة."
 description_zh: "用 curl 调用 Telnyx 消息 REST API 发送和接收 SMS/MMS，处理用户退订（opt-out）与投递状态 webhook，适用于通知、2FA 和消息类应用。"
 examples_zh:
   - "用 curl 给这个号码发一条测试短信"
   - "用 curl 查看某条消息的投递状态和退订记录"
+examples_ar:
+  - "استخدم المراسلة — REST API (curl) لهذه المهمة"
+  - "ساعدني في تطبيق المراسلة — REST API (curl) على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

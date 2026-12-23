@@ -1,5 +1,6 @@
 ---
 name: "jmgmt-rebuttal"
+name_ar: "الرد على المحكمين — JOM"
 description: >-
   Use when drafting the response-to-reviewers for a Journal of Management (JOM) R&R — the point-by-point letter, the editor-first revision strategy, handling masked-reviewer conflicts, and staying within the 50-page limit across rounds. Drafts and structures the response; it does not run new analyses (jmgmt-data-analysis) or rebuild the theory (jmgmt-theory-development).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jmgmt
   - rebuttal
@@ -15,10 +17,14 @@ examples:
   - Use jmgmt rebuttal for this task
   - Help me apply jmgmt rebuttal to my current project
 name_zh: "《Journal of Management》审稿回复"
+description_ar: "استخدمها عند صياغة الرد على المراجعين لـ R&R من Journal of Management (JOM) — الخطاب النقطي، واستراتيجية المراجعة المحرر أولًا، والتعامل مع تعارضات المراجعين المخفيين، والبقاء ضمن حد 50 صفحة عبر الجولات. تصوغ وتنظم الرد؛ ولا تجري تحليلات جديدة (jmgmt-data-analysis) ولا تعيد بناء النظرية (jmgmt-theory-development)."
 description_zh: "应对《Journal of Management》（Journal of Management，JOM）的返修决定，起草逐条回复信：采取编辑优先的修订策略，化解匿名审稿人之间的分歧，并保证多轮修改后全文仍不超过 50 页的硬性上限。"
 examples_zh:
   - "收到 JOM 的返修决定，两位审稿人意见相反，回复信该怎么协调并写给编辑看？"
   - "帮我把 JOM 返修回复信整理成逐条回应，同时控制稿件不超 50 页"
+examples_ar:
+  - "استخدم الرد على المحكمين — JOM لهذه المهمة"
+  - "ساعدني في تطبيق الرد على المحكمين — JOM على مشروعي الحالي"
 ---
 
 # Rebuttal & Response Letter (jmgmt-rebuttal)

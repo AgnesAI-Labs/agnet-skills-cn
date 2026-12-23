@@ -1,5 +1,6 @@
 ---
 name: "detecting-anomalies-in-industrial-control-systems"
+name_ar: "كشف شذوذ أنظمة التحكم الصناعية"
 description: >-
   Deploys anomaly detection for OT/ICS environments using machine learning on OT network baselines, physics-based process models, and Modbus/DNP3/OPC UA traffic analysis to flag deviations, rogue devices, and mismatches against historian data. Use for continuous OT monitoring, baselining deterministic SCADA polling, or investigating alerts from Nozomi Guardian/Dragos needing deeper protocol analysis.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - anomalies
   - industrial
@@ -17,10 +19,14 @@ examples:
   - Use detecting anomalies in industrial control systems for this task
   - Help me apply detecting anomalies in industrial control systems to my current project
 name_zh: "工业控制系统异常检测"
+description_ar: "ينشر كشف الشذوذ لبيئات OT/ICS باستخدام التعلم الآلي على خطوط الأساس لشبكات OT، ونماذج العمليات القائمة على الفيزياء، وتحليل حركة Modbus/DNP3/OPC UA للإشارة إلى الانحرافات والأجهزة المارقة وعدم التطابق مع بيانات المؤرخ. استخدمها لمراقبة OT المستمرة، أو وضع خط أساس للاستطلاع الحتمي في SCADA، أو التحقيق في تنبيهات Nozomi Guardian/Dragos التي تحتاج إلى تحليل بروتوكول أعمق."
 description_zh: "为 OT/ICS 环境部署异常检测，基于 OT 网络基线做机器学习建模，结合物理过程模型和 Modbus、DNP3、OPC UA 流量分析，发现异常偏差、非法设备以及与历史数据不符的行为。"
 examples_zh:
   - "用我们采集的 Modbus 流量做基线，建立一个能发现异常轮询和非法设备的检测模型"
   - "Nozomi 报了一条告警，帮我结合 DNP3 流量和历史库数据做深入协议分析确认是否异常"
+examples_ar:
+  - "استخدم كشف شذوذ أنظمة التحكم الصناعية لهذه المهمة"
+  - "ساعدني في تطبيق كشف شذوذ أنظمة التحكم الصناعية على مشروعي الحالي"
 ---
 
 # Detecting Anomalies in Industrial Control Systems

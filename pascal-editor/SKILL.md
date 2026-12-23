@@ -1,5 +1,6 @@
 ---
 name: pascal-editor
+name_ar: "Pascal Editor"
 description: >-
   Build and extend 3D building editor apps with Pascal Editor, an open-source
   React Three Fiber and WebGPU editor whose scene is a flat Zustand node store
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - pascal-editor
   - 3d
@@ -23,11 +25,15 @@ examples:
   - Use pascal editor for this task
   - Help me apply pascal editor to my current project
 name_zh: "Pascal Editor 3D 建筑编辑"
+description_ar: "ابنِ تطبيقات محرر مباني ثلاثي الأبعاد ووسّعها باستخدام Pascal Editor، محرر React Three Fiber وWebGPU مفتوح المصدر مخزنه المسرحي عقدة Zustand مسطحة (موقع، مبنى، طابق، جدار، باب، نافذة، بلاطة، منطقة). استخدمه عند بناء أداة عمارة ثلاثية الأبعاد أو محرر يشبه BIM، أو توليد مخططات طوابق من الشيفرة أو من وكيل AI، أو توسيع Pascal بإضافات عقد مخصصة، أو تشغيل خادم MCP الخاص به."
 description_zh: >-
   Pascal Editor 是开源的 React Three Fiber 与 WebGPU 三维建筑编辑器，场景用扁平的 Zustand 节点存储组织场地、建筑、楼层、墙体、门窗等构件。适用于开发三维建筑设计或类 BIM 编辑器、用代码或 AI 智能体生成平面图、编写自定义节点插件或运行其 MCP 服务器。
 examples_zh:
   - "用 Pascal Editor 脚本生成一个 10m x 8m 的底层平面图"
   - "让 Claude Code 通过 MCP 编辑 Pascal 的建筑模型"
+examples_ar:
+  - "استخدم Pascal Editor لهذه المهمة"
+  - "ساعدني في تطبيق Pascal Editor على مشروعي الحالي"
 ---
 
 # Pascal Editor Integration

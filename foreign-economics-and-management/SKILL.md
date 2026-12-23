@@ -1,5 +1,6 @@
 ---
 name: "foreign-economics-and-management"
+name_ar: "مجلة الاقتصاد والإدارة الأجنبية"
 description: >-
   Use when targeting 《外国经济与管理》(Foreign Economics and Management — 上海财经大学主办的管理学月刊, 1979 创刊, 双盲匿名审稿, 不收费) or deciding whether a Chinese management manuscript fits this venue. Encodes the journal's fit, framing, double-blind house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - foreign
   - economics
@@ -16,10 +18,14 @@ examples:
   - Use foreign economics and management for this task
   - Help me apply foreign economics and management to my current project
 name_zh: "《外国经济与管理》期刊定位"
+description_ar: "استخدمه عند استهداف «الاقتصاد والإدارة الأجنبيان» (Foreign Economics and Management — مجلة شهرية للإدارة تصدرها جامعة شنغهاي للتمويل والاقتصاد، تأسست 1979، تحكيم مزدوج التعمية مجهول، بدون رسوم) أو تقرير ما إذا كانت مخطوطة إدارة صينية تناسب هذه الجهة. يشفّر ملاءمة المجلة، والتأطير، وأسلوب التعمية المزدوجة، وإعادة الفحص الرسمي للتقديم، واستدلالات الرفض المكتبي."
 description_zh: "判断中文管理学稿件是否适合投上海财经大学主办的《外国经济与管理》，该刊侧重引介国外管理理论、中国情境检验与管理前沿综述，技能涵盖双盲匿名首页格式、官方投稿核查和常见拒稿风险。"
 examples_zh:
   - "这篇基于国外管理理论做中国情境检验的论文适合《外国经济与管理》吗？"
   - "帮我按《外国经济与管理》的双盲格式要求检查作者信息页"
+examples_ar:
+  - "استخدم مجلة الاقتصاد والإدارة الأجنبية لهذه المهمة"
+  - "ساعدني في تطبيق مجلة الاقتصاد والإدارة الأجنبية على مشروعي الحالي"
 ---
 
 # 《外国经济与管理》投稿（foreign-economics-and-management）

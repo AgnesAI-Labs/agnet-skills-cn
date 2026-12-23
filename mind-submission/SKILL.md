@@ -1,5 +1,6 @@
 ---
 name: "mind-submission"
+name_ar: "تقديم Mind"
 description: >-
   Use when running the final pre-submission preflight for Mind via ScholarOne — preparation for triple-anonymous review, the ~8,000-word limit, the 50–200-word abstract, line numbering, the one-article-per-12-months rule, file format, and the MIND house style. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - mind
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use mind submission for this task
   - Help me apply mind submission to my current project
 name_zh: "《Mind》投稿检查"
+description_ar: "استخدمه عند تشغيل الفحص النهائي قبل التقديم لـ Mind عبر ScholarOne — التحضير للمراجعة ثلاثية التعمية، وحد 8,000 كلمة تقريبًا، والملخص من 50 إلى 200 كلمة، وترقيم الأسطر، وقاعدة مقال واحد كل 12 شهرًا، وصيغة الملف، وأسلوب MIND. فحوص نهائية؛ ولا يصوغ المحتوى."
 description_zh: "在 ScholarOne 上做投给 Mind 前的最终预检：按三匿名评审要求彻底匿名化稿件与文件，核对约 8000 词上限、50–200 词摘要、行号、文件格式和 MIND 的 house style，并留意 12 个月内只能发表一篇的限制；只做检查，不代写内容。"
 examples_zh:
   - "明天就要上传 ScholarOne 了，帮我把这篇 Mind 投稿按三匿名要求逐项检查一遍"
   - "核对一下我的 Mind 稿件摘要字数、行号和匿名化有没有漏"
+examples_ar:
+  - "استخدم تقديم Mind لهذه المهمة"
+  - "ساعدني في تطبيق تقديم Mind على مشروعي الحالي"
 ---
 
 # Submission Preflight (mind-submission)

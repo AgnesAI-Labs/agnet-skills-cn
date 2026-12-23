@@ -1,5 +1,6 @@
 ---
 name: opa
+name_ar: "OPA"
 description: >-
   Expert guidance for OPA (Open Policy Agent), the CNCF policy engine for
   unified authorization across the stack. Helps developers write Rego policies
@@ -11,6 +12,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - policy
   - authorization
@@ -21,11 +23,15 @@ examples:
   - Use opa for this task
   - Help me apply opa to my current project
 name_zh: "OPA 策略引擎"
+description_ar: "إرشاد خبير لـ OPA (Open Policy Agent)، محرك السياسات من CNCF للتفويض الموحد عبر منظومة البرمجيات. يساعد المطورين على كتابة سياسات Rego لتحكم قبول Kubernetes، وتفويض API، والتحقق من البنية التحتية كشيفرة، وتصفية البيانات — بفرض سياسات الأمان كشيفرة."
 description_zh: >-
   指导使用 CNCF 策略引擎 Open Policy Agent 编写 Rego 策略，实现 Kubernetes 准入控制、API 授权、IaC 校验和数据过滤，把安全策略写成代码。
 examples_zh:
   - "帮我写一个 Rego 策略，只允许经理审批超过 500 美元的报销。"
   - "用 Gatekeeper 拦截 Terraform 计划里超出允许规格的实例类型。"
+examples_ar:
+  - "استخدم OPA لهذه المهمة"
+  - "ساعدني في تطبيق OPA على مشروعي الحالي"
 ---
 
 # OPA — Open Policy Agent

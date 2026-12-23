@@ -1,5 +1,6 @@
 ---
 name: verl-rl-training
+name_ar: "تدريب التعلم المعزز بـ verl"
 description: >-
   Provides guidance for training LLMs with reinforcement learning using verl
   (Volcano Engine RL). Use when implementing RLHF, GRPO, PPO, or other RL
@@ -11,6 +12,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - reinforcement learning
   - rlhf
@@ -22,11 +24,15 @@ examples:
   - Use verl rl training for this task
   - Help me apply verl rl training to my current project
 name_zh: "verl 强化学习训练"
+description_ar: "يقدم إرشادًا لتدريب نماذج LLM بالتعلم المعزز باستخدام verl (Volcano Engine RL). يُستخدم عند تنفيذ RLHF أو GRPO أو PPO أو خوارزميات RL أخرى للتدريب اللاحق لـ LLM على نطاق واسع بخلفيات بنية تحتية مرنة."
 description_zh: >-
   基于 verl 库对大语言模型做强化学习后训练，支持 RLHF、GRPO、PPO、RLOO、DAPO 等算法，可灵活切换 FSDP、Megatron-LM、vLLM、SGLang 等后端并扩展到超大规模模型。
 examples_zh:
   - "用 verl 配一个 GRPO 训练任务，在数学推理数据集上微调 7B 模型"
   - "想把训练后端从 FSDP 换成 Megatron-LM，verl 配置该怎么改"
+examples_ar:
+  - "استخدم تدريب التعلم المعزز بـ verl لهذه المهمة"
+  - "ساعدني في تطبيق تدريب التعلم المعزز بـ verl على مشروعي الحالي"
 ---
 
 # verl: Volcano Engine Reinforcement Learning for LLMs

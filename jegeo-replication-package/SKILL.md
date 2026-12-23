@@ -1,5 +1,6 @@
 ---
 name: "jegeo-replication-package"
+name_ar: "حزمة التكرار — JEG"
 description: >-
   Use when assembling data, code, and spatial-data documentation for a Journal of Economic Geography (JEG) manuscript. Builds a credible, shareable package under JEG's encouragement-based post-acceptance policy; it does not invent data.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jegeo
   - replication
@@ -16,10 +18,14 @@ examples:
   - Use jegeo replication package for this task
   - Help me apply jegeo replication package to my current project
 name_zh: "《Journal of Economic Geography》复现包"
+description_ar: "استخدمها عند تجميع البيانات والكود وتوثيق البيانات المكانية لمخطوطة Journal of Economic Geography (JEG). تبني حزمة موثوقة قابلة للمشاركة وفق سياسة JEG التشجيعية بعد القبول؛ ولا تختلق البيانات."
 description_zh: "整理《Journal of Economic Geography》稿件的空间数据与代码文档：shapefile、地理编码点、栅格与网络数据来源、投影与空间连接脚本，并在该刊录用后自愿分享的政策下决定分享范围。"
 examples_zh:
   - "我的空间连接和投影都是在软件里手工做的，帮我整理成可复现脚本"
   - "JEG 的空间数据涉及保密，帮我写一份合规的复现包与说明文档"
+examples_ar:
+  - "استخدم حزمة التكرار — JEG لهذه المهمة"
+  - "ساعدني في تطبيق حزمة التكرار — JEG على مشروعي الحالي"
 ---
 
 # Replication Package (jegeo-replication-package)

@@ -1,17 +1,23 @@
 ---
 name: feishu-doc
+name_ar: "مستندات Feishu"
 name_zh: "飞书文档读写"
+description_ar: "عمليات قراءة/كتابة مستندات Feishu. فعّلها عندما يذكر المستخدم مستندات Feishu أو المستندات السحابية أو روابط docx."
 description: Feishu document read/write workflows. Activate when the user mentions Feishu docs, cloud docs, or docx links.
 description_zh: "飞书文档读写工作流：提到飞书文档、云文档或 docx 链接时激活，从链接取 doc_token 后走 feishu_doc 工具读写正文。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Read this Feishu doc and summarize it"
   - "Append a section to our meeting doc"
 examples_zh:
   - "读一下这篇飞书文档并总结"
   - "在我们的会议文档里补一节"
+examples_ar:
+  - "اقرأ مستند Feishu هذا ولخّصه"
+  - "أضف قسماً إلى مستند اجتماعنا"
 author: OpenClaw
 version: 1.0.0
 tags:

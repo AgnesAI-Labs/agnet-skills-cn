@@ -1,5 +1,6 @@
 ---
 name: "epsl-cover-letter"
+name_ar: "خطاب تغطية EPSL"
 description: >-
   Use when writing the cover letter and editor-facing metadata for an Earth and Planetary Science Letters (EPSL) submission. EPSL is run by a team of subject editors who screen for frontier significance and letters fit, so the letter must land the process-level advance, steer to the right editor, and supply clean suggested reviewers. It drafts the letter; it does not contact editors.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - epsl
   - cover
@@ -16,10 +18,14 @@ examples:
   - Use epsl cover letter for this task
   - Help me apply epsl cover letter to my current project
 name_zh: "《Earth and Planetary Science Letters》投稿信"
+description_ar: "استخدمها عند كتابة خطاب التغطية وبيانات المحرر لتقديم Earth and Planetary Science Letters (EPSL). تدير EPSL فريق من محرري الموضوعات الذين يفحصون الأهمية الحدّية وملاءمة الرسائل، لذا يجب أن يرسّخ الخطاب التقدم على مستوى العمليات، ويوجّه إلى المحرر الصحيح، ويقدّم مراجعين مقترحين نظيفين. تصوغ الخطاب؛ ولا تتواصل مع المحررين."
 description_zh: "撰写投 Earth and Planetary Science Letters（EPSL）的投稿信和面向编辑的元数据：在信中用精确的科学论证突出前沿推进、证明符合 Letters 体例、匹配最合适的学科编辑，并提供无利益冲突的推荐审稿人。"
 examples_zh:
   - "帮我给 EPSL 写投稿信，突出这篇地球化学论文的前沿推进并推荐合适的学科编辑"
   - "这篇稿子想投 Earth and Planetary Science Letters，帮我起草 cover letter 和推荐审稿人名单"
+examples_ar:
+  - "استخدم خطاب تغطية EPSL لهذه المهمة"
+  - "ساعدني في تطبيق خطاب تغطية EPSL على مشروعي الحالي"
 ---
 
 # Cover Letter & Editor Pitch (epsl-cover-letter)

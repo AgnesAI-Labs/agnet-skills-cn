@@ -1,5 +1,6 @@
 ---
 name: "socs-rebuttal"
+name_ar: "الرد على المحكّمين في 《社会学研究》"
 description: >-
   Use to draft the response letter for an R&R at 《社会学研究》 (Sociological Studies) — addressing reviewer concerns about sociological problematic, theory dialogue, mechanism/social process, qualitative trustworthiness, or quantitative interpretation, point by point, with respect and evidence. Use only after the manuscript itself has been revised.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - socs
   - rebuttal
@@ -15,10 +17,14 @@ examples:
   - Use socs rebuttal for this task
   - Help me apply socs rebuttal to my current project
 name_zh: "《社会学研究》外审回复"
+description_ar: "استخدمه لصياغة خطاب الرد على قرار R&R في 《社会学研究》(Sociological Studies) — معالجة مخاوف المحكّمين حول الإشكالية السوسيولوجية أو الحوار النظري أو الآلية/العملية الاجتماعية أو موثوقية العمل النوعي أو التفسير الكمي، نقطةً بنقطة، باحترام ودليل. استخدمه فقط بعد تنقيح المخطوطة نفسها."
 description_zh: "起草《社会学研究》修改再投的逐条回复信：先修订正文再回应，分别答复匿名审稿人和编辑意见并保持匿名，重点处理问题意识、理论对话、机制与社会过程、定性可信度或定量解读等高频关切。"
 examples_zh:
   - "收到《社会学研究》的修改意见，帮我起草逐条回复信"
   - "审稿人说我的稿子问题意识不清又像政策评估，帮我写回复策略"
+examples_ar:
+  - "استخدم الرد على المحكّمين في 《社会学研究》 لهذه المهمة"
+  - "ساعدني في تطبيق الرد على المحكّمين في 《社会学研究》 على مشروعي الحالي"
 ---
 
 # 外审回复（socs-rebuttal）

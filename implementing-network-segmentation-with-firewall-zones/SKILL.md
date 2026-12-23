@@ -1,5 +1,6 @@
 ---
 name: "implementing-network-segmentation-with-firewall-zones"
+name_ar: "تقسيم الشبكة بمناطق الجدار الناري"
 description: >-
   Designs and implements network segmentation using firewall security zones, VLANs, inter-zone ACLs, and workload-level microsegmentation to restrict east-west lateral movement and enforce least-privilege access. Use when architecting security zones, writing inter-zone firewall policies, or meeting PCI DSS/HIPAA/NIST 800-53/zero-trust segmentation requirements for dynamic or traditional network environments.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - network
   - segmentation
@@ -17,10 +19,14 @@ examples:
   - Use implementing network segmentation with firewall zones for this task
   - Help me apply implementing network segmentation with firewall zones to my current project
 name_zh: "防火墙安全域网络分段"
+description_ar: "يصمم وينفذ تقسيم الشبكة باستخدام مناطق أمان الجدار الناري وVLANs وقوائم ACL بين المناطق والتقسيم الدقيق على مستوى حمل العمل لتقييد الحركة الجانبية الشرقية-الغربية وفرض وصول أقل صلاحية. يُستخدم عند تصميم مناطق أمان، أو كتابة سياسات جدار ناري بين المناطق، أو تلبية متطلبات تقسيم PCI DSS/HIPAA/NIST 800-53/الثقة الصفرية لبيئات الشبكات الديناميكية أو التقليدية."
 description_zh: "设计并落地基于防火墙安全域、VLAN、域间 ACL 和工作负载级微隔离的网络分段，限制东西向横向移动并执行最小权限访问，满足 PCI DSS、HIPAA、NIST 800-53 和零信任分段要求。"
 examples_zh:
   - "帮我设计一套防火墙安全域，按业务划 VLAN 并写域间 ACL"
   - "为了满足 PCI DSS 分段要求，如何用安全域隔离持卡人数据环境？"
+examples_ar:
+  - "استخدم تقسيم الشبكة بمناطق الجدار الناري لهذه المهمة"
+  - "ساعدني في تطبيق تقسيم الشبكة بمناطق الجدار الناري على مشروعي الحالي"
 ---
 
 # Implementing Network Segmentation with Firewall Zones

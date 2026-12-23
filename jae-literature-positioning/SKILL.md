@@ -1,5 +1,6 @@
 ---
 name: "jae-literature-positioning"
+name_ar: "JAE: موقع الأدبيات"
 description: >-
   Use when positioning a Journal of Accounting and Economics (JAE) manuscript within the positive-accounting and economics literatures — joining the right conversation (capital-markets, contracting, disclosure, standards), engaging seminal economics-based work, and avoiding gap-spotting.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jae
   - literature
@@ -16,10 +18,14 @@ examples:
   - Use jae literature positioning for this task
   - Help me apply jae literature positioning to my current project
 name_zh: "《Journal of Accounting and Economics》文献定位"
+description_ar: "يُستخدم عند تحديد موقع مخطوطة في Journal of Accounting and Economics (JAE) ضمن أدبيات المحاسبة الإيجابية والاقتصاد: الانضمام إلى النقاش الصحيح (أسواق رأس المال، التعاقد، الإفصاح، المعايير)، والتفاعل مع الأعمال الاقتصادية الرائدة، وتجنب رصد الفجوات."
 description_zh: "将《Journal of Accounting and Economics》（JAE）稿件放入实证会计与经济学文献脉络中，明确参与的资本市场、契约、披露或准则对话，回应经典经济学基础文献，避免只靠无人研究找空白。"
 examples_zh:
   - "我的 JAE 引言只会写此前无人研究，帮我改写成对资本市场披露文献的对话"
   - "帮我把 JAE 稿件的文献综述对准信息披露和契约相关的经典经济学研究"
+examples_ar:
+  - "استخدم JAE: موقع الأدبيات لهذه المهمة"
+  - "ساعدني في تطبيق JAE: موقع الأدبيات على مشروعي الحالي"
 ---
 
 # Literature Positioning for JAE (jae-literature-positioning)

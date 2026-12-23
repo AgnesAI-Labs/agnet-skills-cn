@@ -1,17 +1,23 @@
 ---
 name: azure-messaging-webpubsub-java
+name_ar: "Azure Web PubSub (Java)"
 name_zh: "Web PubSub Java"
+description_ar: "يبني تطبيقات ويب فورية باستخدام Azure Web PubSub SDK لـ Java. يُستخدم عند تنفيذ مراسلة قائمة على WebSocket أو التحديثات الحية أو تطبيقات الدردشة أو إشعارات الدفع من الخادم إلى العميل."
 description: Build real-time web applications with Azure Web PubSub SDK for Java. Use when implementing WebSocket-based messaging, live updates, chat applications, or server-to-client push notifications.
 description_zh: "用 Azure Web PubSub Java SDK 构建实时 Web 应用：基于 WebSocket 的消息、实时更新、聊天应用与服务端到客户端的推送通知。需要实时推送能力时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Push live updates to connected clients"
   - "Build a WebSocket chat app in Java"
 examples_zh:
   - "给在线客户端推送实时更新"
   - "在 Java 里做一个 WebSocket 聊天应用"
+examples_ar:
+  - "ادفع تحديثات حية إلى العملاء المتصلين"
+  - "ابنِ تطبيق دردشة WebSocket في Java"
 author: Microsoft
 version: 1.0.0
 tags:

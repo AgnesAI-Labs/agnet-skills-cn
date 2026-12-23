@@ -1,5 +1,6 @@
 ---
 name: "popdevr-literature-positioning"
+name_ar: "موقع أدبيات PDR"
 description: >-
   Use when positioning a Population and Development Review (PDR, Wiley / Population Council) manuscript against the population-and-development literature so it reads as a broad-interest contribution. PDR readers span demography, economics, environment, and policy, so the paper must engage both the population-science conversation and the development debate it touches. Stakes the contribution; it does not write the lit review.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - popdevr
   - literature
@@ -16,10 +18,14 @@ examples:
   - Use popdevr literature positioning for this task
   - Help me apply popdevr literature positioning to my current project
 name_zh: "《Population and Development Review》文献定位"
+description_ar: "يُستخدم عند تحديد موقع مخطوطة Population and Development Review (PDR، Wiley / Population Council) إزاء أدبيات السكان والتنمية بحيث تُقرأ كمساهمة واسعة الاهتمام. يقرأ جمهور PDR في الديموغرافيا والاقتصاد والبيئة والسياسة، لذا يجب أن تتفاعل الورقة مع حوار علم السكان ومع نقاش التنمية الذي تلامسه. يحدد المساهمة؛ ولا يكتب مراجعة الأدبيات."
 description_zh: "把《Population and Development Review》（PDR）稿件放进人口与发展文献：同时接通人口科学讨论和它所触及的发展政策争论，让读者跨越人口学、经济学、环境和政策领域看到研究缺口。只做贡献定位，不代写综述。"
 examples_zh:
   - "审稿人说我的 PDR 稿件只谈了窄口径文献，帮我重新定位研究贡献"
   - "怎么在引言里同时对话人口学和政策发展两条文献？"
+examples_ar:
+  - "استخدم موقع أدبيات PDR لهذه المهمة"
+  - "ساعدني في تطبيق موقع أدبيات PDR على مشروعي الحالي"
 ---
 
 # Literature Positioning (popdevr-literature-positioning)

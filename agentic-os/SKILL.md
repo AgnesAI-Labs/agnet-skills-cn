@@ -1,17 +1,23 @@
 ---
 name: agentic-os
+name_ar: "نظام تشغيل الوكلاء"
 name_zh: "智能体操作系统"
+description_ar: "يبني نظام تشغيل دائمًا متعدد الوكلاء على Claude Code. يغطي معمارية النواة، والوكلاء المتخصصين، وأوامر الشرطة المائلة، والذاكرة القائمة على الملفات، والأتمتة المجدولة، وإدارة الحالة دون قاعدة بيانات خارجية."
 description: Claude Code 上に永続的なマルチエージェントオペレーティングシステムを構築します。カーネルアーキテクチャ、スペシャリストエージェント、スラッシュコマンド、ファイルベースのメモリ、スケジュールされた自動化、外部データベースなしの状態管理をカバーします。
 description_zh: "在 Claude Code 上构建持久的多智能体操作系统，涵盖内核架构、专家智能体、斜杠命令、文件化记忆、定时自动化和无外部数据库的状态管理。需要把 Claude Code 当作持久运行时编排多智能体时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Build a multi-agent OS inside Claude Code"
   - "Set up file-based memory for my agent team"
 examples_zh:
   - "在 Claude Code 里搭一套多智能体操作系统"
   - "为我的智能体团队配置文件化记忆"
+examples_ar:
+  - "ابنِ نظام تشغيل متعدد الوكلاء داخل Claude Code"
+  - "أعدّ ذاكرة قائمة على الملفات لفريق وكلائي"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

@@ -1,5 +1,6 @@
 ---
 name: "jeea-topic-selection"
+name_ar: "اختيار الموضوع — JEEA"
 description: >-
   Use when deciding whether a question fits the Journal of the European Economic Association (JEEA) rather than a field journal or a sibling general-interest outlet for a JEEA manuscript. Tests general-interest fit and sharpens the question; it does not design the empirics or model.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jeea
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use jeea topic selection for this task
   - Help me apply jeea topic selection to my current project
 name_zh: "《Journal of the European Economic Association》选题定位"
+description_ar: "استخدمها عند تقرير ما إذا كان سؤال ينتمي إلى Journal of the European Economic Association (JEEA) بدلًا من مجلة ميدانية أو منفذ اهتمام عام شقيق لمخطوطة JEEA. تختبر ملاءمة الاهتمام العام وتصقل السؤال؛ ولا تصمم التجريبيات أو النموذج."
 description_zh: "判断研究问题是否适合投《Journal of the European Economic Association》这类广旨期刊，而非领域期刊或其他综合刊：检验结论能否超越单一子领域、对广泛经济学读者有意义，并把问题凝练得更锐利。"
 examples_zh:
   - "我的问题在劳动经济学圈子里很重要，但适合 JEEA 吗"
   - "帮我在 JEEA、Economic Journal 和领域期刊之间判断这篇稿子的归属"
+examples_ar:
+  - "استخدم اختيار الموضوع — JEEA لهذه المهمة"
+  - "ساعدني في تطبيق اختيار الموضوع — JEEA على مشروعي الحالي"
 ---
 
 # Topic Selection & Fit (jeea-topic-selection)

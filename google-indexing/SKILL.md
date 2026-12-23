@@ -1,5 +1,6 @@
 ---
 name: google-indexing
+name_ar: "فهرسة Google"
 description: >-
   Submit URLs to Google for indexing using the Google Indexing API and
   bulk-submit from sitemaps. Use when a user asks to index pages on Google,
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - google
   - indexing
@@ -23,11 +25,15 @@ examples:
   - Use google indexing for this task
   - Help me apply google indexing to my current project
 name_zh: "Google 索引提交"
+description_ar: "أرسل عناوين URL إلى Google للفهرسة باستخدام Google Indexing API، وأرسلها بكميات كبيرة من خرائط المواقع. استخدمه عندما يطلب المستخدم فهرسة صفحات على Google، أو إرسال عناوين URL إلى Google Search Console، أو تسريع الفهرسة في Google، أو طلب الزحف، أو فهرسة الصفحات بكميات كبيرة، أو إرسال عناوين URL من خريطة موقع للفهرسة، أو التحقق من حالة الفهرسة. استخدمه أيضًا عند ذكر «Google Indexing API» أو «request indexing» أو «submit to Google» أو «pages not indexed»."
 description_zh: >-
   通过 Google Indexing API 和批量从站点地图提交 URL 请求 Google 收录，检查提交状态，并提示哪些页面类型才符合该 API 的使用范围。
 examples_zh:
   - "把这个 sitemap 里的所有 URL 批量提交给 Google 请求收录。"
   - "查一下这几个页面在 Google 的索引状态，哪些还没被收录？"
+examples_ar:
+  - "استخدم فهرسة Google لهذه المهمة"
+  - "ساعدني في تطبيق فهرسة Google على مشروعي الحالي"
 ---
 
 # Google Indexing

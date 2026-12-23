@@ -1,5 +1,6 @@
 ---
 name: gcp-cloud-architect
+name_ar: "مهندس معمارية Google Cloud"
 description: >-
   Design, deploy and cut the cost of Google Cloud setups: Cloud Run, GKE,
   Functions, Cloud SQL, BigQuery, moving to GCP. Use whenever the user asks how
@@ -11,6 +12,7 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - gcp
   - cloud
@@ -19,11 +21,15 @@ examples:
   - Use gcp cloud architect for this task
   - Help me apply gcp cloud architect to my current project
 name_zh: "Google Cloud 架构设计"
+description_ar: "تصميم إعدادات Google Cloud ونشرها وخفض تكلفتها: Cloud Run وGKE وFunctions وCloud SQL وBigQuery والانتقال إلى GCP. يُستخدم كلما سأل المستخدم عن كيفية استضافة أو تشغيل شيء على GCP، أو سبب ارتفاع فاتورة GCP، أو خطط لترحيل إلى GCP."
 description_zh: >-
   为 Google Cloud 项目设计架构、生成基础设施即代码和 CI/CD 配置，并分析成本给出优化建议，覆盖 Cloud Run、GKE、Cloud SQL、BigQuery 等。
 examples_zh:
   - "帮我给一个日活一万的 SaaS 设计 GCP 架构并估算月成本"
   - "这个 GCP 账单太高了，帮我分析哪里能省，顺便给出 Terraform 配置"
+examples_ar:
+  - "استخدم مهندس معمارية Google Cloud لهذه المهمة"
+  - "ساعدني في تطبيق مهندس معمارية Google Cloud على مشروعي الحالي"
 ---
 
 # GCP Cloud Architect

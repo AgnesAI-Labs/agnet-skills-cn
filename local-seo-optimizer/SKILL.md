@@ -1,5 +1,6 @@
 ---
 name: local-seo-optimizer
+name_ar: "تحسين الظهور المحلي لمحركات البحث"
 description: >-
   Get a local business found on Google -- audit and optimize the Google Business
   Profile, local pack ranking factors, review velocity, NAP consistency across
@@ -11,6 +12,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - local
   - seo
@@ -19,11 +21,15 @@ examples:
   - Use local seo optimizer for this task
   - Help me apply local seo optimizer to my current project
 name_zh: "本地商家地图 SEO 优化"
+description_ar: "اجعل نشاطك التجاري المحلي يظهر في Google — راجع وحسّن ملف Google Business Profile وعوامل الترتيب في النتيجة المحلية وسرعة جمع المراجعات واتساق بيانات الاسم والعنوان والهاتف (NAP) عبر الأدلة وصفحات المواقع. للأعمال التي يبحث عملاؤها بعبارة «بالقرب مني»، فهذا يتفوق على كل شيء آخر في التسويق."
 description_zh: >-
   针对「附近」类搜索场景，审计并优化 Google Business Profile、本地地图包排名因素、评价增长、目录 NAP 一致性和地区页面。
 examples_zh:
   - "我们水管工生意在本地地图包排不到前三，该怎么优化"
   - "整理一份评价增长和 NAP 一致性的修复清单"
+examples_ar:
+  - "استخدم تحسين الظهور المحلي لمحركات البحث لهذه المهمة"
+  - "ساعدني في تطبيق تحسين الظهور المحلي لمحركات البحث على مشروعي الحالي"
 ---
 
 # Local SEO Optimizer

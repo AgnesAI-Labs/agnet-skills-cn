@@ -1,17 +1,23 @@
 ---
 name: arize-link
+name_ar: "روابط Arize"
 name_zh: "Arize 深链生成"
+description_ar: "يولّد روابط عميقة إلى واجهة Arize للآثار والمجالات والجلسات ومجموعات البيانات وقوائم الوسم والمقيّمات وإعدادات التعليق. ينتج عناوين URL قابلة للنقر لمشاركة موارد Arize مع أعضاء الفريق. يُستخدم عندما يريد المستخدم ربط أو فتح أثر أو مجال أو جلسة أو مجموعة بيانات أو مقيّم أو إعداد تعليق في واجهة Arize."
 description: Generates deep links to the Arize UI for traces, spans, sessions, datasets, labeling queues, evaluators, and annotation configs. Produces clickable URLs for sharing Arize resources with team members. Use when the user wants to link to or open a trace, span, session, dataset, evaluator, or annotation config in the Arize UI.
 description_zh: "为 Arize UI 中的 trace、span、会话、数据集、标注队列、评估器等生成可点击的深链接，方便分享给团队成员。需要给出 Arize 资源链接时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 examples:
   - "Give me a link to this trace"
   - "Share the deep link for our labeling queue"
 examples_zh:
   - "给我这条 trace 的链接"
   - "把标注队列的深链发我"
+examples_ar:
+  - "أعطني رابطًا لهذا الأثر"
+  - "شارك الرابط العميق لقائمة الوسم لدينا"
 author: arize
 version: 1.0
 tags:

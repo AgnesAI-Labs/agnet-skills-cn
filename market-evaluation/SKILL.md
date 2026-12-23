@@ -1,5 +1,6 @@
 ---
 name: market-evaluation
+name_ar: "تقييم السوق"
 description: >-
   Scores a business idea or market on the ten factors from Josh Kaufman's The
   Personal MBA (urgency, market size, pricing, acquisition cost and more) before
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - market-research
   - evaluation
@@ -22,10 +24,14 @@ examples:
   - Use market evaluation for this task
   - Help me apply market evaluation to my current project
 name_zh: "市场机会评估"
+description_ar: "يمنح فكرة عمل أو سوقًا درجة بناءً على العوامل العشرة الواردة في كتاب The Personal MBA لجوش كوفمان (الإلحاح، وحجم السوق، والتسعير، وتكلفة الاستحواذ وغيرها) قبل بناء أي شيء. استخدمه عندما يطلب أحد تقييم فكرة عمل أو مقارنة أسواق أو تقرير ما إذا كانت فكرة تستحق المتابعة أو تقييم الطلب والمنافسة."
 description_zh: "依据 Josh Kaufman《The Personal MBA》的十项市场评估因素（紧迫性、市场规模、定价、获客成本等）给商业想法打分，判断是否值得投入。"
 examples_zh:
   - "用十因素模型给这个 SaaS 想法打个分，看看值不值得做"
   - "比较三个创业点子，哪个市场更有机会"
+examples_ar:
+  - "استخدم تقييم السوق لهذه المهمة"
+  - "ساعدني في تطبيق تقييم السوق على مشروعي الحالي"
 ---
 
 # Market Evaluation

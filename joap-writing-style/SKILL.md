@@ -1,5 +1,6 @@
 ---
 name: "joap-writing-style"
+name_ar: "أسلوب الكتابة — JAP"
 description: >-
   Use when drafting or polishing a Journal of Applied Psychology (JAP) manuscript to fit APA 7th-edition style, the I-O contribution-forward narrative arc, and the article-type length norms (Feature Article commensurate with contribution; tighter Research Report). Tightens prose, structure, and style; it does not invent content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - joap
   - style
@@ -15,10 +17,14 @@ examples:
   - Use joap writing style for this task
   - Help me apply joap writing style to my current project
 name_zh: "《Journal of Applied Psychology》写作规范"
+description_ar: "استخدمها عند صياغة أو صقل مخطوطة Journal of Applied Psychology (JAP) لتلائم أسلوب APA الإصدار السابع، وقوس السرد المتقدم بالمساهمة في علم النفس الصناعي والتنظيمي، وأعراف الطول حسب نوع المقال (مقال متميز بما يتناسب مع المساهمة؛ تقرير بحثي أكثر إحكامًا). تشدّ النص والبنية والأسلوب؛ ولا تختلق المحتوى."
 description_zh: "按 APA 第 7 版体例打磨《Journal of Applied Psychology》（JAP）稿件，让理论贡献一目了然：理论先行的叙事线、与贡献相称的 Feature Article 篇幅或更紧凑的 Research Report，以及符合高披露标准的方法和结果报告。"
 examples_zh:
   - "帮我把 JAP 稿件的引言改成理论先行，让贡献一眼可见"
   - "这篇 JAP 的 Research Report 太长了，帮我在不丢论证的前提下压缩"
+examples_ar:
+  - "استخدم أسلوب الكتابة — JAP لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب الكتابة — JAP على مشروعي الحالي"
 ---
 
 # Writing Style (joap-writing-style)

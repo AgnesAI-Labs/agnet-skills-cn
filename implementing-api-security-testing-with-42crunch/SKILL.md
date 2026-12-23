@@ -1,5 +1,6 @@
 ---
 name: "implementing-api-security-testing-with-42crunch"
+name_ar: "اختبار أمان API بـ 42Crunch"
 description: >-
   Implements API security testing on the 42Crunch platform, combining API Audit for static analysis of OpenAPI definitions, API Conformance Scan for dynamic vulnerability testing, and API Protect for runtime threat prevention, integrated into CI/CD pipelines and IDEs. Use when shift-left testing APIs for OWASP API Security Top 10 vulnerabilities or setting up 42Crunch audit and conformance scanning.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - api
   - security
@@ -16,10 +18,14 @@ examples:
   - Use implementing api security testing with 42crunch for this task
   - Help me apply implementing api security testing with 42crunch to my current project
 name_zh: "42Crunch API 安全测试"
+description_ar: "ينفذ اختبار أمان API على منصة 42Crunch، ويجمع API Audit للتحليل الساكن لتعريفات OpenAPI وAPI Conformance Scan لاختبار الثغرات الديناميكي وAPI Protect لمنع التهديدات وقت التشغيل، مدمجًا في خطوط CI/CD وبيئات التطوير. استخدمه عند اختبار APIs بإزاحة لليسار بحثًا عن ثغرات OWASP API Security Top 10 أو إعداد تدقيق ومسح التطابق في 42Crunch."
 description_zh: "在 42Crunch 平台实施 API 安全测试，结合 API Audit 对 OpenAPI 定义的静态分析、API Conformance Scan 动态漏洞扫描和 API Protect 运行时防护，并集成到 CI/CD 与 IDE 中覆盖 OWASP API Security Top 10。"
 examples_zh:
   - "把 42Crunch 的 API Audit 和 Conformance Scan 接进 GitLab CI，每次提交都扫一遍 OpenAPI"
   - "用 42Crunch 对这份 OpenAPI 做静态审计，列出 OWASP API Top 10 相关问题"
+examples_ar:
+  - "استخدم اختبار أمان API بـ 42Crunch لهذه المهمة"
+  - "ساعدني في تطبيق اختبار أمان API بـ 42Crunch على مشروعي الحالي"
 ---
 
 # Implementing API Security Testing with 42Crunch

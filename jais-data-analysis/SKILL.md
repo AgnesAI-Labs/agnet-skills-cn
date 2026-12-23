@@ -1,5 +1,6 @@
 ---
 name: "jais-data-analysis"
+name_ar: "JAIS: تحليل البيانات"
 description: >-
   Use when running and reporting the empirical core of a Journal of the Association for Information Systems (JAIS) manuscript — SEM measurement and structural models for behavioral IS, identification and robustness for economics-of-IS, artifact evaluation for design science, or trustworthiness for qualitative work — and assembling the data/matrix materials JAIS requires. Executes and reports the analysis; it does not design the study (jais-methods) or frame the contribution (jais-contribution-framing).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jais
   - data
@@ -16,10 +18,14 @@ examples:
   - Use jais data analysis for this task
   - Help me apply jais data analysis to my current project
 name_zh: "《Journal of the Association for Information Systems》数据分析"
+description_ar: "يُستخدم عند تنفيذ والإبلاغ عن الجوهر التجريبي لمخطوطة في Journal of the Association for Information Systems (JAIS): نماذج القياس والهيكل SEM لنظم المعلومات السلوكية، والتحديد والمتانة لاقتصاد نظم المعلومات، وتقييم الأثر لعلوم التصميم، أو الجدارة بالثقة للعمل النوعي، وتجميع مواد البيانات/المصفوفات التي تطلبها JAIS. ينفذ ويبلّغ التحليل، ولا يصمم الدراسة (jais-methods) أو يؤطر المساهمة (jais-contribution-framing)."
 description_zh: "执行并报告《Journal of the Association for Information Systems》（JAIS）稿件的实证核心：行为 IS 的 SEM 测量与结构模型、IS 经济学的识别与稳健性、设计科学的产物评估或定性研究的可信度，并整理 JAIS 要求的相关系数或协方差矩阵等材料。"
 examples_zh:
   - "我的 JAIS 问卷数据收完了，帮我报告 SEM 测量模型并整理要求的相关系数矩阵"
   - "审稿人质疑 JAIS 设计科学产物的有效性，帮我把评估和报告方式补强"
+examples_ar:
+  - "استخدم JAIS: تحليل البيانات لهذه المهمة"
+  - "ساعدني في تطبيق JAIS: تحليل البيانات على مشروعي الحالي"
 ---
 
 # Data Analysis & Evidence (jais-data-analysis)

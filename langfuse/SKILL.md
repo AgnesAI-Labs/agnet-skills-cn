@@ -1,5 +1,6 @@
 ---
 name: langfuse
+name_ar: "Langfuse"
 description: >-
   Langfuse is an open-source LLM engineering platform that records traces of LLM
   calls, versions prompts, scores outputs and runs experiments on datasets. Use
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - langfuse
   - llm-observability
@@ -22,11 +24,15 @@ examples:
   - Use langfuse for this task
   - Help me apply langfuse to my current project
 name_zh: "Langfuse LLM 可观测性"
+description_ar: "Langfuse منصة هندسية مفتوحة المصدر لهندسة LLM تسجّل تتبعات استدعاءات LLM وتقارن إصدارات المطالبات وتقيّم المخرجات وتشغّل تجارب على مجموعات البيانات. استخدمها عند طلب إضافة قابلية ملاحظة لتطبيق LLM أو RAG، أو تتبّع استدعاءات OpenAI أو Vercel AI SDK، أو تتبّع تكلفة الرموز والزمن الكموني، أو إدارة المطالبات خارج الشيفرة، أو تقييم المخرجات، أو بناء مجموعة بيانات تقييم، أو استضافة Langfuse ذاتياً."
 description_zh: >-
   Langfuse 是开源 LLM 工程平台，记录调用链路追踪，管理版本化提示词，给输出打分并在数据集上做实验，支持自托管和追踪 OpenAI 等框架调用。
 examples_zh:
   - "给现有的 RAG 接口加上 Langfuse 追踪，记录 token 成本和延迟"
   - "用 Langfuse 数据集跑一次提示词回归实验，上线前确认效果没下降"
+examples_ar:
+  - "استخدم Langfuse لهذه المهمة"
+  - "ساعدني في تطبيق Langfuse على مشروعي الحالي"
 ---
 
 # Langfuse

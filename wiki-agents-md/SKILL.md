@@ -1,17 +1,23 @@
 ---
 name: wiki-agents-md
+name_ar: "توليد AGENTS.md للويكي"
 name_zh: "AGENTS.md 批量生成"
+description_ar: "يولّد ملفات AGENTS.md لمجلدات المستودع — ملفات سياق لوكلاء البرمجة تحتوي على أوامر البناء وتعليمات الاختبار وأسلوب الشيفرة وهيكل المشروع وحدوده. يولّد فقط حيث يكون AGENTS.md مفقودًا."
 description: Generates AGENTS.md files for repository folders — coding agent context files with build commands, testing instructions, code style, project structure, and boundaries. Only generates where AGENTS.md is missing.
 description_zh: "为仓库各文件夹生成 AGENTS.md（仅在缺失时生成）：构建命令、测试说明、代码风格、项目结构与边界等编码代理上下文。要给多目录补代理说明时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Generate AGENTS.md for these folders"
   - "Fill in the missing agent context files"
 examples_zh:
   - "给这些目录生成 AGENTS.md"
   - "把缺的代理上下文文件补齐"
+examples_ar:
+  - "ولّد AGENTS.md لهذه المجلدات"
+  - "املأ ملفات سياق الوكيل المفقودة"
 author: Microsoft
 version: 1.0.0
 tags:

@@ -1,5 +1,6 @@
 ---
 name: next-ai-draw-io
+name_ar: "Next AI Draw.io"
 description: >-
   Lets an AI agent draw and edit draw.io diagrams on a live browser canvas that
   the person can also edit by hand, with versions, undo and export to .drawio,
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - drawio
   - diagrams
@@ -24,11 +26,15 @@ examples:
   - Use next ai draw io for this task
   - Help me apply next ai draw io to my current project
 name_zh: "Next AI Draw.io 绘图"
+description_ar: "يتيح لوكيل AI رسم وتعديل مخططات draw.io على لوحة متصفح حية يمكن للشخص أيضًا تعديلها يدويًا، مع إصدارات وتراجع وتصدير إلى .drawio و.png و.svg. استخدمه عندما يطلب المستخدم «ارسم معمارية هذا المستودع» أو «أنشئ مخطط draw.io» أو «عدّل ملف .drawio هذا» أو «صدّر مخططًا كـ PNG أو SVG»، أو إضافة خادم drawio MCP (@next-ai-drawio/mcp-server) إلى Claude Code أو Codex أو Cursor أو VS Code. يغطي أيضًا الاستضافة الذاتية لتطبيق Next AI Draw.io."
 description_zh: >-
   让 AI 智能体在实时浏览器画布上绘制和编辑 draw.io 图表，支持人工手动调整、版本与撤销，并可导出为 .drawio、PNG 或 SVG，也可为编码代理安装对应 MCP 服务器。
 examples_zh:
   - "用 draw.io 画出这个仓库的整体架构图并导出成 PNG"
   - "把 @next-ai-drawio/mcp-server 加到 Claude Code 里，让我能在画布上手动改图"
+examples_ar:
+  - "استخدم Next AI Draw.io لهذه المهمة"
+  - "ساعدني في تطبيق Next AI Draw.io على مشروعي الحالي"
 ---
 
 # Next AI Draw.io — draw and edit draw.io diagrams with an AI

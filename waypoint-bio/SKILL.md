@@ -1,5 +1,6 @@
 ---
 name: waypoint-bio
+name_ar: "نماذج Waypoint Bio"
 description: >-
   Supports work with Outpost Bio's open microbiome foundation models - the
   Waypoint checkpoints (Waypoint-6m, Waypoint-45m, Waypoint-170m), the Atlas
@@ -14,6 +15,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - waypoint
   - bio
@@ -21,11 +23,15 @@ examples:
   - Use waypoint bio for this task
   - Help me apply waypoint bio to my current project
 name_zh: "Waypoint 微生物组模型"
+description_ar: "يدعم العمل مع نماذج الميكروبيوم الأساسية المفتوحة من Outpost Bio — نقاط تفتيش Waypoint (Waypoint-6m، Waypoint-45m، Waypoint-170m)، ومدوّنة Pretraining Atlas، ومعيار Compass المكوّن من ثماني مهام، أو أداة `waypoint` CLI من حزمة `waypoint-bio`. يغطي تضمين عيّنات الميكروبيوم، والضبط الدقيق على بيانات الوفرة التصنيفية، وقياس نقطة تفتيش على Compass، والتدريب المسبق لنموذج GPT-2 على ملفات الوفرة التصنيفية، وتحويل جداول الوفرة من MetaPhlAn أو Kraken2 أو QIIME 2 أو MGnify إلى صيغة waypoint."
 description_zh: >-
   使用 Outpost Bio 开源的微生物组基础模型 Waypoint，完成样本嵌入、基于分类丰度数据的微调、Compass 基准评测，以及把 MetaPhlAn、Kraken2、QIIME 2 或 MGnify 丰度表转换为 waypoint 格式。
 examples_zh:
   - "把这份 Kraken2 丰度表转成 waypoint 格式，再用 Waypoint-170m 提取样本嵌入"
   - "用 Compass 八项任务基准评测一下这个微调后的微生物组模型"
+examples_ar:
+  - "استخدم نماذج Waypoint Bio لهذه المهمة"
+  - "ساعدني في تطبيق نماذج Waypoint Bio على مشروعي الحالي"
 ---
 
 # Waypoint: Outpost Bio's Open Microbiome Foundation Models

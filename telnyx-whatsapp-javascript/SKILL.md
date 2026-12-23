@@ -1,5 +1,6 @@
 ---
 name: "telnyx-whatsapp-javascript"
+name_ar: "WhatsApp — JavaScript SDK"
 description: >-
   Send WhatsApp messages, manage templates, WABAs, and phone numbers via the Telnyx WhatsApp Business API.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - whatsapp
@@ -16,10 +18,14 @@ examples:
   - Use telnyx whatsapp javascript for this task
   - Help me apply telnyx whatsapp javascript to my current project
 name_zh: "Telnyx WhatsApp 消息（JavaScript）"
+description_ar: "أرسل رسائل WhatsApp، وأدِر القوالب وWABAs وأرقام الهاتف عبر Telnyx WhatsApp Business API."
 description_zh: "JavaScript 中通过 Telnyx SDK 接入 WhatsApp Business API，发送 WhatsApp 消息、维护模板和 WABA 账号及号码。"
 examples_zh:
   - "用 JavaScript 调用 Telnyx WhatsApp 发送消息"
   - "Node.js 里怎么管理 WhatsApp 消息模板"
+examples_ar:
+  - "استخدم WhatsApp — JavaScript SDK لهذه المهمة"
+  - "ساعدني في تطبيق WhatsApp — JavaScript SDK على مشروعي الحالي"
 ---
 
 # Telnyx WhatsApp Business API - JavaScript

@@ -1,5 +1,6 @@
 ---
 name: "tax-research"
+name_ar: "أبحاث الضرائب"
 description: >-
   Use when targeting 《税务研究》(Taxation Research — 中国税务杂志社主办的税务学术月刊, 在线投约稿系统 tg.ctax.org.cn) or deciding whether a Chinese tax/public-finance manuscript fits this venue. Encodes the journal's fit, framing, abstract/keyword/citation house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - tax
   - research
@@ -15,10 +17,14 @@ examples:
   - Use tax research for this task
   - Help me apply tax research to my current project
 name_zh: "《税务研究》期刊匹配"
+description_ar: "استخدمه عند استهداف 《税务研究》(Taxation Research — مجلة شهرية أكاديمية للضرائب تصدرها دار مجلة الضرائب الصينية، بنظام تقديم إلكتروني tg.ctax.org.cn) أو تقرير ما إذا كانت مخطوطة صينية في الضرائب/المالية العامة تناسب هذا المنفذ. يرمّز ملاءمة المجلة وتأطيرها وأسلوب الملخص/الكلمات المفتاحية/الاقتباس وإعادة الفحص الرسمي للتقديم وقواعد الرفض المكتبي."
 description_zh: "衡量中文税收或财税稿件是否适合投《税务研究》：覆盖税制改革、税收征管与数字税务、企业避税、国际税收和地方税体系等方向，强调税收制度背景准确性和政策落点，并提示投稿系统、体例与直接拒稿风险。"
 examples_zh:
   - "这篇研究企业避税行为的论文适合投《税务研究》吗"
   - "帮我按《税务研究》的体例和对策落点要求，把这篇财税稿的框架改一下"
+examples_ar:
+  - "استخدم أبحاث الضرائب لهذه المهمة"
+  - "ساعدني في تطبيق أبحاث الضرائب على مشروعي الحالي"
 ---
 
 # 《税务研究》投稿（tax-research）

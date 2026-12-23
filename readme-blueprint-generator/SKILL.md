@@ -1,17 +1,23 @@
 ---
 name: readme-blueprint-generator
+name_ar: "مولّد مخطط README"
 name_zh: "README 蓝图生成"
+description_ar: "مطالبة ذكية لتوليد README.md تحلل بنية توثيق المشروع وتنشئ توثيقًا شاملًا للمستودع. تفحص ملفات مجلد .github/copilot وملف copilot-instructions.md لاستخراج معلومات المشروع وحزمة التقنيات والبنية وسير عمل التطوير ومعايير الترميز وأساليب الاختبار، مع توليد توثيق Markdown منظم جيدًا بتنسيق صحيح ومراجع متقاطعة ومحتوى موجه للمطورين."
 description: Intelligent README.md generation prompt that analyzes project documentation structure and creates comprehensive repository documentation. Scans .github/copilot directory files and copilot-instructions.md to extract project information, technology stack, architecture, development workflow, coding standards, and testing approaches while generating well-structured markdown documentation with proper formatting, cross-references, and developer-focused content.
 description_zh: "分析 .github/copilot 目录与 copilot-instructions.md 提取项目信息，生成结构完整、格式规范、带交叉引用的 README：技术栈、架构、开发工作流、编码标准与测试方式。要补全仓库 README 时使用。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 examples:
   - "Generate a comprehensive README from our docs"
   - "Document the stack and dev workflow"
 examples_zh:
   - "根据我们的文档生成完整 README"
   - "把技术栈和开发流程写进 README"
+examples_ar:
+  - "أنشئ README شاملًا من وثائقنا"
+  - "وثّق حزمة التقنيات وسير عمل التطوير"
 author: GitHub
 version: 1.0.0
 tags:

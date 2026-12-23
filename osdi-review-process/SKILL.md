@@ -1,5 +1,6 @@
 ---
 name: "osdi-review-process"
+name_ar: "عملية مراجعة OSDI"
 description: >-
   Use when reasoning about how an OSDI paper is reviewed and decided — the double-blind HotCRP PC pipeline with no author-response period, OSDI '27's possible early review round and Volunteer Candidate Senior Reviewers, the two tracks, conditional acceptance with heavyweight shepherding, co-chair recusal, notification timing, and the Jay Lepreau Best Paper lineage.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - osdi
   - review
@@ -16,10 +18,14 @@ examples:
   - Use osdi review process for this task
   - Help me apply osdi review process to my current project
 name_zh: "OSDI 审稿流程"
+description_ar: "استخدمه عند تحليل كيفية مراجعة ورقة OSDI واتخاذ القرار بشأنها — مسار لجنة البرنامج مزدوج التعمية على HotCRP دون فترة رد للمؤلف، وجولة المراجعة المبكرة المحتملة في OSDI '27 ومراجعين كبار مرشحين متطوعين، والمسارَين، والقبول المشروط مع رعاية ثقيلة، وتنحي الرئيس المشارك، وتوقيت الإشعار، وسلالة جائزة Jay Lepreau لأفضل ورقة."
 description_zh: "理清 OSDI 的评审与决定方式：HotCRP 双盲 PC 流程、没有作者回应期、可能提前评审轮次与资深审稿人提名、两条投稿赛道、带重度 shepherd 的条件录用及各时间节点。"
 examples_zh:
   - "帮我模拟 OSDI 的审稿流程，看看我的论文会在哪一环被卡"
   - "OSDI 的条件录用和 shepherd 是什么意思，我该怎么理解决定信"
+examples_ar:
+  - "استخدم عملية مراجعة OSDI لهذه المهمة"
+  - "ساعدني في تطبيق عملية مراجعة OSDI على مشروعي الحالي"
 ---
 
 # OSDI Review Process

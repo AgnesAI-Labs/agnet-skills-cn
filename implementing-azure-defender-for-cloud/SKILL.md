@@ -1,5 +1,6 @@
 ---
 name: "implementing-azure-defender-for-cloud"
+name_ar: "تنفيذ Microsoft Defender for Cloud"
 description: >-
   'Enable Microsoft Defender for Cloud (CSPM + CWPP) across VMs, containers, SQL, storage, and Key Vault, using Azure Policy for evaluation, Log Analytics for telemetry, Azure Arc for hybrid coverage, and Logic Apps for automated response. Use for Azure security monitoring, adaptive remediation, or regulatory compliance assessment; not for non-Azure-only protection or identity defense (Defender for Identity). '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - azure
   - defender
@@ -16,10 +18,14 @@ examples:
   - Use implementing azure defender for cloud for this task
   - Help me apply implementing azure defender for cloud to my current project
 name_zh: "Azure Defender for Cloud 部署"
+description_ar: "يمكّن Microsoft Defender for Cloud (CSPM + CWPP) عبر الأجهزة الافتراضية والحاويات وSQL والتخزين وKey Vault، باستخدام Azure Policy للتقييم وLog Analytics للقياسات وAzure Arc للتغطية الهجينة وLogic Apps للاستجابة الآلية. استخدمه لمراقبة أمن Azure أو الإصلاح التكيفي أو تقييم الامتثال التنظيمي؛ وليس للبيئات غير Azure أو الدفاع عن الهوية (Defender for Identity)."
 description_zh: "在虚拟机、容器、SQL、存储和 Key Vault 上启用 Microsoft Defender for Cloud（CSPM + CWPP），用 Azure Policy 评估、Log Analytics 采集遥测、Azure Arc 覆盖混合环境、Logic Apps 实现自动响应。"
 examples_zh:
   - "给 Azure 订阅启用 Defender for Cloud 的 CSPM 和各工作负载 CWPP 计划，并接入 Azure Arc 混合主机"
   - "用 Azure Policy 和 Logic Apps 把 Defender for Cloud 的高危建议自动修复掉"
+examples_ar:
+  - "استخدم تنفيذ Microsoft Defender for Cloud لهذه المهمة"
+  - "ساعدني في تطبيق تنفيذ Microsoft Defender for Cloud على مشروعي الحالي"
 ---
 
 # Implementing Azure Defender for Cloud

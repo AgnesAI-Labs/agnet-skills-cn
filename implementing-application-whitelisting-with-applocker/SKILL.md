@@ -1,5 +1,6 @@
 ---
 name: "implementing-application-whitelisting-with-applocker"
+name_ar: "قوائم السماح بـ AppLocker"
 description: >-
   'Implements application whitelisting using Windows AppLocker to restrict unauthorized software execution on endpoints, reducing attack surface from malware, unauthorized tools, and shadow IT. Use when enforcing application control policies, meeting compliance requirements for software restriction, or preventing execution of unsigned or untrusted binaries. Activates for requests involving AppLocker, application whitelisting, software restriction, or executable control. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - application
   - whitelisting
@@ -16,10 +18,14 @@ examples:
   - Use implementing application whitelisting with applocker for this task
   - Help me apply implementing application whitelisting with applocker to my current project
 name_zh: "AppLocker 应用白名单实施"
+description_ar: "ينفذ قائمة سماح للتطبيقات باستخدام Windows AppLocker لتقييد تنفيذ البرامج غير المصرح بها على نقاط النهاية، مما يقلل سطح الهجوم من البرمجيات الخبيثة والأدوات غير المصرح بها وIT الظلية. استخدمه عند فرض سياسات التحكم في التطبيقات، أو تلبية متطلبات الامتثال لتقييد البرامج، أو منع تنفيذ ثنائيات غير موقعة أو غير موثوقة. يُفعّل للطلبات المتعلقة بـ AppLocker أو قائمة سماح التطبيقات أو تقييد البرامج أو التحكم في الملفات التنفيذية."
 description_zh: "使用 Windows AppLocker 实施应用白名单，限制终端上未授权软件的执行，减少恶意软件、影子 IT、LOLBins 与脚本攻击面，并满足 PCI DSS 6.4.3、NIST 800-53 CM-7、ACSC Essential Eight 等合规要求。"
 examples_zh:
   - "用 AppLocker 只允许 Program Files 和签名的安装包运行，禁止用户从 Downloads 执行 exe 和脚本"
   - "给财务部门终端配置 AppLocker 白名单并先用审计模式评估影响"
+examples_ar:
+  - "استخدم قوائم السماح بـ AppLocker لهذه المهمة"
+  - "ساعدني في تطبيق قوائم السماح بـ AppLocker على مشروعي الحالي"
 ---
 # Implementing Application Whitelisting with AppLocker
 

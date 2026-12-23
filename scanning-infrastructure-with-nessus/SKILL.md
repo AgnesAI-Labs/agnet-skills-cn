@@ -1,5 +1,6 @@
 ---
 name: "scanning-infrastructure-with-nessus"
+name_ar: "فحص البنية التحتية بـ Nessus"
 description: >-
   Tenable Nessus is the industry-leading vulnerability scanner used to identify security weaknesses across network infrastructure including servers, workstations, network devices, and operating systems.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - infrastructure
   - nessus
@@ -15,10 +17,14 @@ examples:
   - Use scanning infrastructure with nessus for this task
   - Help me apply scanning infrastructure with nessus to my current project
 name_zh: "Nessus 基础设施漏洞扫描"
+description_ar: "Tenable Nessus هو ماسح الثغرات الرائد في الصناعة المستخدم لتحديد نقاط الضعف الأمنية عبر بنية الشبكة بما في ذلك الخوادم ومحطات العمل وأجهزة الشبكة وأنظمة التشغيل."
 description_zh: "使用 Tenable Nessus 配置扫描策略并对服务器、工作站、网络设备和操作系统执行认证与非认证扫描，解读结果并将其接入持续的漏洞管理工作流。"
 examples_zh:
   - "帮我用 Nessus 建一个覆盖整个服务器网段的扫描策略并定期执行"
   - "把 Nessus 的扫描结果整理成持续漏洞跟踪的资产清单"
+examples_ar:
+  - "استخدم فحص البنية التحتية بـ Nessus لهذه المهمة"
+  - "ساعدني في تطبيق فحص البنية التحتية بـ Nessus على مشروعي الحالي"
 ---
 # Scanning Infrastructure with Nessus
 

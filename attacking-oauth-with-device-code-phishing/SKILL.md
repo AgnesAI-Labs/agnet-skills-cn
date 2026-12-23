@@ -1,5 +1,6 @@
 ---
 name: "attacking-oauth-with-device-code-phishing"
+name_ar: "تصيد OAuth برمز الجهاز"
 description: >-
   Run OAuth 2.0 device-code and illicit-consent phishing attacks against Microsoft Entra ID, using TokenTactics-style tooling to steal access and refresh tokens, bypass MFA, and pivot across Microsoft 365 services. Use for authorized red-team engagements simulating device-code or consent-grant phishing against a tenant you have explicit written permission to test.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - attacking
   - oauth
@@ -18,10 +20,14 @@ examples:
   - Use attacking oauth with device code phishing for this task
   - Help me apply attacking oauth with device code phishing to my current project
 name_zh: "OAuth 设备码钓鱼攻击"
+description_ar: "يشغّل هجمات تصيد برمز جهاز OAuth 2.0 والموافقة غير المشروعة ضد Microsoft Entra ID، باستخدام أدوات بنمط TokenTactics لسرقة رموز الوصول والتحديث وتجاوز MFA والانتقال عبر خدمات Microsoft 365. يُستخدم لمهام الفريق الأحمر المصرح بها التي تحاكي التصيد برمز الجهاز أو منح الموافقة ضد مستأجر لديك إذن كتابي صريح باختباره."
 description_zh: "针对 Microsoft Entra ID 实施 OAuth 2.0 设备码钓鱼和非法授权（illicit consent）攻击，用 TokenTactics 类工具窃取访问令牌与刷新令牌、绕过 MFA 并在 Microsoft 365 各服务间横向，用于授权红队演练。"
 examples_zh:
   - "模拟一次设备码钓鱼，用 TokenTactics 拿令牌后去访问 Outlook 和 Teams"
   - "看下这种非法授权钓鱼能拿到哪些 Microsoft Graph 权限并持续刷新令牌"
+examples_ar:
+  - "استخدم تصيد OAuth برمز الجهاز لهذه المهمة"
+  - "ساعدني في تطبيق تصيد OAuth برمز الجهاز على مشروعي الحالي"
 ---
 # Attacking OAuth with Device-Code Phishing
 

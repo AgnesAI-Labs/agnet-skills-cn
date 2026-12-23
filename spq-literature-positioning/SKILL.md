@@ -1,5 +1,6 @@
 ---
 name: "spq-literature-positioning"
+name_ar: "تحديد موقع الأدبيات في SPQ"
 description: >-
   Use when positioning a Social Psychology Quarterly (SPQ) manuscript against the literature so it reads as a contribution to sociological social psychology. SPQ readers expect engagement with the field's own traditions and theoretical programs — symbolic interaction, social structure and personality, group processes, identity, affect — not a generic citation pile or a purely psychological framing. Stakes the contribution; it does not write the lit review.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - spq
   - literature
@@ -16,10 +18,14 @@ examples:
   - Use spq literature positioning for this task
   - Help me apply spq literature positioning to my current project
 name_zh: "《Social Psychology Quarterly》文献定位"
+description_ar: "استخدمه عند تحديد موقع مخطوطة Social Psychology Quarterly (SPQ) مقابل الأدبيات بحيث تقرأ كمساهمة في علم النفس الاجتماعي السوسيولوجي. يتوقع قرّاء SPQ التفاعل مع تقاليد المجال وبرامجه النظرية — التفاعل الرمزي، والبنية الاجتماعية والشخصية، وعمليات الجماعة، والهوية، والوجدان — لا كومة اقتباسات عامة أو تأطيرًا نفسيًا بحتًا. يضع رهان المساهمة؛ ولا يكتب مراجعة الأدبيات."
 description_zh: "将 SPQ 稿件定位为对社会学社会心理学的贡献：与符号互动论、社会结构与人格、群体过程、认同和情感等该刊理论传统对话，避免泛泛引用或纯心理学框架，写出论文为何属于 SPQ。"
 examples_zh:
   - "帮我按 SPQ 的符号互动和社会结构传统重写文献梳理"
   - "我的稿子引的都是心理学文献，怎么改成 SPQ 的文献定位"
+examples_ar:
+  - "استخدم تحديد موقع الأدبيات في SPQ لهذه المهمة"
+  - "ساعدني في تطبيق تحديد موقع الأدبيات في SPQ على مشروعي الحالي"
 ---
 
 # Literature Positioning (spq-literature-positioning)

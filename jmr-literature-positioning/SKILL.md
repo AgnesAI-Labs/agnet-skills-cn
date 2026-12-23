@@ -1,5 +1,6 @@
 ---
 name: "jmr-literature-positioning"
+name_ar: "تحديد الموقع في الأدبيات — JMR"
 description: >-
   Use when positioning a Journal of Marketing Research (JMR) manuscript against the closest behavioral, modeling, and methods literatures so the contribution reads as a genuine advance — not a better application of an existing design or model. Spans both of JMR's methodological streams and uses AMA author-year citation conventions.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jmr
   - literature
@@ -16,10 +18,14 @@ examples:
   - Use jmr literature positioning for this task
   - Help me apply jmr literature positioning to my current project
 name_zh: "《Journal of Marketing Research》文献定位"
+description_ar: "استخدمها عند تحديد موقع مخطوطة Journal of Marketing Research (JMR) مقابل أقرب الأدبيات السلوكية والنمذجة والطرق بحيث تُقرأ المساهمة كتقدم حقيقي — لا تطبيق أفضل لتصميم أو نموذج قائم. تمتد عبر تيارَي JMR المنهجيين وتستخدم اصطلاحات استشهاد AMA بالمؤلف-السنة."
 description_zh: "定位《Journal of Marketing Research》（JMR）稿件在最贴近的行为学、建模与方法学文献中的位置，让贡献读起来是真正的推进而非“把现有设计用到新情境”，同时覆盖 JMR 的两条方法主线并遵循 AMA 作者—年份引用体例。"
 examples_zh:
   - "审稿人说这是把我们已有模型换个情境，帮我重新在三类文献中定位贡献"
   - "帮我梳理与这篇 JMR 论文最接近的行为学和建模文献，讲清差别在哪"
+examples_ar:
+  - "استخدم تحديد الموقع في الأدبيات — JMR لهذه المهمة"
+  - "ساعدني في تطبيق تحديد الموقع في الأدبيات — JMR على مشروعي الحالي"
 ---
 
 # Literature Positioning (jmr-literature-positioning)

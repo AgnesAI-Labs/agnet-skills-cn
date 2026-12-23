@@ -1,5 +1,6 @@
 ---
 name: "curranthro-workflow"
+name_ar: "سير عمل Current Anthropology"
 description: >-
   Use when starting or navigating any Current Anthropology (CA) manuscript as the entry point. Routes to the right CA sub-skill based on lifecycle stage, subfield (sociocultural, archaeology, biological, linguistic), and article type (Major Article under the CA✩ Treatment, Report, Forum, Discussion/Comment). It dispatches; it does not draft content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - curranthro
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use curranthro workflow for this task
   - Help me apply curranthro workflow to my current project
 name_zh: "《Current Anthropology》项目流程"
+description_ar: "استخدمه عند البدء بمخطوطة Current Anthropology (CA) أو التنقل فيها كنقطة دخول. يوجّه إلى المهارة الفرعية الصحيحة لـ CA حسب مرحلة دورة الحياة، والفرع (اجتماعي ثقافي، آثار، بيولوجي، لغوي)، ونوع المقال (Major Article تحت CA✩ Treatment، Report، Forum، Discussion/Comment). يوزّع المهام؛ ولا يصوغ المحتوى."
 description_zh: "Current Anthropology 投稿的总入口路由：先判断你处在哪个生命周期阶段、属于社会文化、考古、生物还是语言人类学，以及目标文章类型（接受 CA✩ Treatment 的 Major Article、Report、Forum、Discussion/Comment），再把任务分派到对应的 curranthro-* 技能。"
 examples_zh:
   - "我要开始写一篇 Current Anthropology 论文，不知道该从哪个环节入手"
   - "帮我判断我这篇语言人类学稿件在 CA 里算 Major Article 还是 Report，下一步做什么"
+examples_ar:
+  - "استخدم سير عمل Current Anthropology لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل Current Anthropology على مشروعي الحالي"
 ---
 
 # CA Workflow Router (curranthro-workflow)

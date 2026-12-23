@@ -1,5 +1,6 @@
 ---
 name: terraform-test
+name_ar: "اختبار Terraform"
 description: >-
   Comprehensive guide for writing and running Terraform tests. Use when creating
   test files (.tftest.hcl), writing test scenarios with run blocks, validating
@@ -12,6 +13,7 @@ license: MPL-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 tags:
   - terraform
   - test
@@ -19,11 +21,15 @@ examples:
   - Use terraform test for this task
   - Help me apply terraform test to my current project
 name_zh: "Terraform 测试编写"
+description_ar: "دليل شامل لكتابة اختبارات Terraform وتشغيلها. استخدمه عند إنشاء ملفات اختبار (.tftest.hcl)، أو كتابة سيناريوهات اختبار بكتل run، أو التحقق من سلوك البنية التحتية بالتأكيدات، أو محاكاة المزوّدين ومصادر البيانات، أو اختبار مخرجات الوحدات وتهيئات الموارد، أو استكشاف أخطاء صيغة اختبار Terraform وتنفيذه."
 description_zh: >-
   编写和运行 Terraform 内置测试，覆盖 .tftest.hcl 文件结构、run 块与断言、provider 和 data source mock、模块输出验证及测试语法排错。
 examples_zh:
   - "帮我给这个 VPC 模块写一份 Terraform 测试，验证输出和资源数量"
   - "我的 .tftest.hcl 运行失败，帮我检查断言和 mock provider 配置"
+examples_ar:
+  - "استخدم اختبار Terraform لهذه المهمة"
+  - "ساعدني في تطبيق اختبار Terraform على مشروعي الحالي"
 ---
 
 # Terraform Test

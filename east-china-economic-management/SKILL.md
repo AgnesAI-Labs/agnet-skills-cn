@@ -1,5 +1,6 @@
 ---
 name: "east-china-economic-management"
+name_ar: "إدارة الاقتصاد في شرق الصين"
 description: >-
   Use when targeting 《华东经济管理》(East China Economic Management — 中共安徽省委党校主办的经济管理综合月刊, 安徽合肥, CSSCI) or deciding whether a Chinese econ/management manuscript fits this venue. Encodes the journal's fit, framing, review timeline, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - east
   - china
@@ -17,10 +19,14 @@ examples:
   - Use east china economic management for this task
   - Help me apply east china economic management to my current project
 name_zh: "《华东经济管理》投稿定位"
+description_ar: "استخدمها عند استهداف مجلة «إدارة الاقتصاد في شرق الصين» (East China Economic Management — مجلة شهرية شاملة للإدارة الاقتصادية تديرها كلية الحزب لمقاطعة آنهوي، هيفي، آنهوي، CSSCI) أو تقرير ما إذا كانت مخطوطة صينية في الاقتصاد/الإدارة تناسب هذه المنصة. ترمّز ملاءمة المجلة، وتأطيرها، والجدول الزمني للمراجعة، وأسلوبها الداخلي، وإعادة التحقق الرسمي عند التقديم، واستدلالات الرفض المكتبي."
 description_zh: "面向《华东经济管理》的中文经管稿件选刊与改写：判断区域发展、产业升级、企业管理或数字化转型等选题是否契合该刊，核对摘要与格式体例、约 1–3 个月的审稿周期，并识别高频拒稿风险。"
 examples_zh:
   - "我这篇长三角产业升级的论文适不适合投《华东经济管理》？"
   - "帮我把这篇通用经管稿改写成《华东经济管理》更接受的叙事，并检查摘要格式"
+examples_ar:
+  - "استخدم إدارة الاقتصاد في شرق الصين لهذه المهمة"
+  - "ساعدني في تطبيق إدارة الاقتصاد في شرق الصين على مشروعي الحالي"
 ---
 
 # 《华东经济管理》投稿（east-china-economic-management）

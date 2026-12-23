@@ -1,5 +1,6 @@
 ---
 name: hardhat
+name_ar: "Hardhat"
 description: >-
   Hardhat 3 is a development environment for Ethereum smart contracts: it
   compiles Solidity, runs tests on a built-in simulated chain, deploys with
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - hardhat
   - ethereum
@@ -22,11 +24,15 @@ examples:
   - Use hardhat for this task
   - Help me apply hardhat to my current project
 name_zh: "Hardhat 智能合约开发"
+description_ar: "Hardhat 3 بيئة تطوير لعقود Ethereum الذكية: يجمّع Solidity، ويشغّل الاختبارات على سلسلة محاكاة مدمجة، وينشر عبر Ignition ويتحقق على مستكشفي الكتل. استخدمه عندما يطلب المستخدم إعداد مشروع Solidity، أو اختبار العقود الذكية أو نشرها، أو عمل fork للشبكة الرئيسية، أو فحص الغاز والتغطية."
 description_zh: >-
   Hardhat 3 是以太坊智能合约开发环境，可编译 Solidity、在内置模拟链上测试、用 Ignition 部署并在区块浏览器验证，支持主网分叉、gas 与覆盖率检查。
 examples_zh:
   - "用 Hardhat 初始化 Solidity 项目并测试我的 ERC-20 合约"
   - "把合约部署到 Sepolia 并在 Etherscan 上验证"
+examples_ar:
+  - "استخدم Hardhat لهذه المهمة"
+  - "ساعدني في تطبيق Hardhat على مشروعي الحالي"
 ---
 
 # Hardhat

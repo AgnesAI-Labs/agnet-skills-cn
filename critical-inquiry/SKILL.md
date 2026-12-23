@@ -1,5 +1,6 @@
 ---
 name: "critical-inquiry"
+name_ar: "Critical Inquiry"
 description: >-
   Use when targeting Critical Inquiry or deciding whether a theoretical or interdisciplinary critical-humanities manuscript fits this venue. Encodes the journal's high-theory fit, the agenda-setting argument bar, conceptual-stakes and cross-disciplinary expectations, house style and double-blind norms, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - critical
   - inquiry
@@ -15,10 +17,14 @@ examples:
   - Use critical inquiry for this task
   - Help me apply critical inquiry to my current project
 name_zh: "《Critical Inquiry》期刊匹配"
+description_ar: "استخدمه عند استهداف Critical Inquiry أو تقرير ما إذا كانت مخطوطة نظرية أو متعددة التخصصات في العلوم الإنسانية النقدية تناسب هذه المنصة. يشفّر ملاءمة المجلة للنظرية العالية، ومعيار الحجة التي تحدد جدول الأعمال، وتوقعات الرهانات المفاهيمية وعبر التخصصات، والأسلوب المنزلي وأعراف التعمية المزدوجة، وإعادة الفحص الرسمي للتقديم، واستدلالات الرفض المكتبي."
 description_zh: "评估理论性或跨学科批判人文学科稿件是否契合芝加哥大学的《Critical Inquiry》：看重能重构问题意识的高理论性议程设置文章，覆盖文学、视觉艺术、音乐、电影、哲学、历史与政治，并梳理刊物风格、双盲规范和拒稿风险，适合投稿前判断契合度与重新框定论点。"
 examples_zh:
   - "这篇讨论数字监控美学的理论文章适合投 Critical Inquiry 吗？"
   - "帮我把这篇文化研究的论证重新框定成能改变领域问题意识的 Critical Inquiry 来稿"
+examples_ar:
+  - "استخدم Critical Inquiry لهذه المهمة"
+  - "ساعدني في تطبيق Critical Inquiry على مشروعي الحالي"
 ---
 
 # Critical Inquiry (critical-inquiry)

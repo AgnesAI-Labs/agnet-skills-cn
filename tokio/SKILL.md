@@ -1,5 +1,6 @@
 ---
 name: tokio
+name_ar: "Tokio لبرمجة Rust غير المتزامنة"
 description: >-
   Tokio is the asynchronous runtime for Rust: a task scheduler, async TCP/UDP,
   timers, channels and synchronization primitives that most async Rust crates
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - rust
   - async
@@ -23,11 +25,15 @@ examples:
   - Use tokio for this task
   - Help me apply tokio to my current project
 name_zh: "Tokio 异步运行时"
+description_ar: "Tokio وقت تشغيل غير متزامن لـ Rust: مجدول مهام، وTCP/UDP غير متزامن، ومؤقتات، وقنوات، وأساسيات مزامنة تعمل عليها معظم حزم Rust غير المتزامنة (axum وhyper وreqwest وtonic). يُستخدم عند طلب كتابة Rust غير متزامن، أو إنشاء مهام متزامنة، أو بناء خادم TCP، أو استخدام قنوات mpsc أو broadcast، أو إضافة مهل زمنية، أو تحديد التوافق بإشارة (semaphore)، أو تشغيل شيفرة حاجزة من شيفرة غير متزامنة، أو إيقاف خدمة Tokio برفق."
 description_zh: >-
   Tokio 是 Rust 的异步运行时，提供任务调度、异步 TCP/UDP、定时器、通道和同步原语，是 axum、hyper、reqwest、tonic 等生态的基础；技能涵盖异步 Rust 编写、并发任务、TCP 服务、超时与信号量限流以及优雅停机。
 examples_zh:
   - "用 Tokio 并发抓取 200 个 URL，但把并发数限制在 20"
   - "我的异步处理函数一阻塞整个服务就卡住了，怎么用 spawn_blocking 改造？"
+examples_ar:
+  - "استخدم Tokio لبرمجة Rust غير المتزامنة لهذه المهمة"
+  - "ساعدني في تطبيق Tokio لبرمجة Rust غير المتزامنة على مشروعي الحالي"
 ---
 
 # Tokio — Async Runtime for Rust

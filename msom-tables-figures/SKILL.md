@@ -1,5 +1,6 @@
 ---
 name: "msom-tables-figures"
+name_ar: "الجداول والأشكال في M&SOM"
 description: >-
   Use when building the exhibits for a Manufacturing & Service Operations Management (M&SOM) manuscript — numerical-study tables, policy and sensitivity plots for analytical work, regression and identification tables for empirical work — in INFORMS house style and inside the official template that enforces the 32-page cap.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - msom
   - tables
@@ -16,10 +18,14 @@ examples:
   - Use msom tables figures for this task
   - Help me apply msom tables figures to my current project
 name_zh: "《Manufacturing & Service Operations Management》图表制作"
+description_ar: "استخدمه عند بناء المعروضات لمخطوطة Manufacturing & Service Operations Management (M&SOM) — جداول الدراسات العددية، ومخططات السياسات والحساسية للعمل التحليلي، وجداول الانحدار والتحديد للعمل التجريبي — بأسلوب INFORMS وداخل القالب الرسمي الذي يفرض حد 32 صفحة."
 description_zh: "按 INFORMS 体例为 MSOM 稿件制作图表：分析类工作是数值研究表、策略结构和敏感性图，实证类工作是回归与识别表，并要在强制 32 页上限的官方单栏模板内放下，记号与正文一致。"
 examples_zh:
   - "MSOM 是硬性 32 页上限，帮我把图表压缩并整理进官方模板"
   - "我的敏感性分析结果在正文里很乱，帮我设计一张能一眼看懂的策略结构图"
+examples_ar:
+  - "استخدم الجداول والأشكال في M&SOM لهذه المهمة"
+  - "ساعدني في تطبيق الجداول والأشكال في M&SOM على مشروعي الحالي"
 ---
 
 # Tables & Figures (msom-tables-figures)

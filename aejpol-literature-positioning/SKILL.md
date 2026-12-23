@@ -1,5 +1,6 @@
 ---
 name: "aejpol-literature-positioning"
+name_ar: "تحديد موقع الأدبيات AEJ: Policy"
 description: >-
   Use when placing the contribution against the policy-evaluation literature and sharpening it as a policy answer for an AEJ: Economic Policy manuscript. Stakes the contribution and the policy-relevant "so what"; it does not write the full introduction or design the identification.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - aejpol
   - literature
@@ -16,10 +18,14 @@ examples:
   - Use aejpol literature positioning for this task
   - Help me apply aejpol literature positioning to my current project
 name_zh: "《American Economic Journal: Economic Policy》文献定位"
+description_ar: "يُستخدم عند وضع الإسهام مقابل أدبيات تقييم السياسات وشحذه كجواب سياساتي لمخطوطة AEJ: Economic Policy. يثبت الإسهام والمغزى المتصل بالسياسة؛ ولا يكتب المقدمة الكاملة أو يصمّم التعريف."
 description_zh: "帮助《American Economic Journal: Economic Policy》（AEJ: Economic Policy）稿件在政策评估文献中找准贡献：围绕政策设计空白、识别可信度提升和政策启示，把论文定位成对政策问题的更好回答，而非又一个估计值。"
 examples_zh:
   - "审稿人说我们只是多估了一个数，怎么在引言里把政策贡献讲清楚？"
   - "帮我梳理 AEJ Policy 相关文献，给本文找出政策问题上的定位"
+examples_ar:
+  - "استخدم تحديد موقع الأدبيات AEJ: Policy لهذه المهمة"
+  - "ساعدني في تطبيق تحديد موقع الأدبيات AEJ: Policy على مشروعي الحالي"
 ---
 
 # Literature Positioning & Contribution Framing (aejpol-literature-positioning)

@@ -1,5 +1,6 @@
 ---
 name: falco
+name_ar: "أمن الحاويات بـ Falco"
 description: >-
   Falco is the CNCF runtime security tool that watches Linux system calls and
   Kubernetes audit events and alerts on suspicious behavior in containers and
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 tags:
   - runtime-security
   - kubernetes
@@ -23,11 +25,15 @@ examples:
   - Use falco for this task
   - Help me apply falco to my current project
 name_zh: "Falco 运行时安全"
+description_ar: "Falco هي أداة أمان وقت التشغيل من CNCF تراقب استدعاءات نظام Linux وأحداث تدقيق Kubernetes وتنبّه على السلوك المشبوه في الحاويات والمضيفين. استخدم عند تثبيت Falco باستخدام Helm أو Docker أو apt، أو كتابة قواعد كشف مخصصة أو ضبطها (shell داخل حاوية، قراءة ملف حساس، اتصال خارجي غير متوقع، مُعدّن عملات)، أو توجيه التنبيهات إلى Slack أو SIEM عبر Falcosidekick، أو إصلاح أخطاء تحميل القواعد."
 description_zh: >-
   使用 Falco 监控 Linux 系统调用和 Kubernetes 审计事件，检测容器与主机中的可疑行为，编写自定义规则并通过 Falcosidekick 转发告警。
 examples_zh:
   - "用 Helm 安装 Falco，并在生产 Pod 里有人启动 shell 时告警"
   - "我加了自定义规则后 Falco 一直重启，帮我检查规则语法和加载错误"
+examples_ar:
+  - "استخدم أمن الحاويات بـ Falco لهذه المهمة"
+  - "ساعدني في تطبيق أمن الحاويات بـ Falco على مشروعي الحالي"
 ---
 
 # Falco — Runtime Threat Detection

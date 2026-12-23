@@ -1,5 +1,6 @@
 ---
 name: "econometrica"
+name_ar: "Econometrica"
 description: >-
   Use when targeting Econometrica or deciding whether an economics manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,16 +9,21 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - econometrica
 examples:
   - Use econometrica for this task
   - Help me apply econometrica to my current project
 name_zh: "《Econometrica》期刊匹配"
+description_ar: "استخدمها عند استهداف Econometrica أو تقرير ما إذا كانت مخطوطة اقتصادية تناسب هذه المنصة. ترمّز ملاءمة المجلة، وتأطيرها، ومعيار الطريقة والأدلة، وأسلوبها الداخلي، وإعادة التحقق الرسمي عند التقديم، واستدلالات الرفض المكتبي."
 description_zh: "判断经济学稿件能否达到 Econometrica 这一计经济学会旗舰刊的门槛：看重计量理论、经济理论或高度严谨的结构与实证工作，以及定理、识别结果或新估计量的形式化贡献、格式规范与拒稿风险。"
 examples_zh:
   - "我这篇提出新识别结果的计量论文够不够 Econometrica 的水平？"
   - "帮我按 Econometrica 的标准评估稿件的定位、格式和初审被拒风险"
+examples_ar:
+  - "استخدم Econometrica لهذه المهمة"
+  - "ساعدني في تطبيق Econometrica على مشروعي الحالي"
 ---
 
 # Econometrica (econometrica)

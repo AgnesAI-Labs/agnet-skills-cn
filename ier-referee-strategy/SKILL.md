@@ -1,5 +1,6 @@
 ---
 name: "ier-referee-strategy"
+name_ar: "استراتيجية المحكمين في IER"
 description: >-
   Use when anticipating referee objections before submitting an International Economic Review (IER) manuscript, or when reading the room of an IER review. Maps the likely objections by archetype and pre-empts them; it does not draft the response letter (see ier-rebuttal).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ier
   - referee
@@ -16,10 +18,14 @@ examples:
   - Use ier referee strategy for this task
   - Help me apply ier referee strategy to my current project
 name_zh: "《International Economic Review》审稿人策略"
+description_ar: "استخدمه عند توقع اعتراضات المحكمين قبل تقديم مخطوطة في International Economic Review (IER)، أو عند قراءة مزاج مراجعة IER. يرسم الاعتراضات المحتملة حسب النمط ويستبقها؛ ولا يصوغ خطاب الرد (انظر ier-rebuttal)."
 description_zh: "在投稿 International Economic Review 前预判审稿人可能提出的反对意见，按审稿人原型归类并提前化解，帮助分清哪些写进论文、哪些留作回复储备，与起草回复信的 ier-rebuttal 分工。"
 examples_zh:
   - "投 IER 之前帮我想想审稿人最可能攻击哪里"
   - "这个没辩护的假设会不会成为审稿人的软肋？我该写进正文还是留作回复？"
+examples_ar:
+  - "استخدم استراتيجية المحكمين في IER لهذه المهمة"
+  - "ساعدني في تطبيق استراتيجية المحكمين في IER على مشروعي الحالي"
 ---
 
 # Referee Strategy (ier-referee-strategy)

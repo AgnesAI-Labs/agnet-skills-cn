@@ -1,5 +1,6 @@
 ---
 name: capture
+name_ar: "التقاط الأفكار"
 description: >-
   Use whenever the user unloads a messy brain dump of ideas, tasks and plans
   ('capture this', 'brain dump', a long unstructured paste) and wants it
@@ -11,17 +12,22 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - capture
 examples:
   - Use capture for this task
   - Help me apply capture to my current project
 name_zh: "灵感碎片整理"
+description_ar: "تُستخدم كلما أفرغ المستخدم تفريغًا فوضويًا من الأفكار والمهام والخطط («capture this»، «brain dump»، لصقة طويلة غير منظمة) وأراد تنظيمها. يصنّفها بـ dump_classifier.py إلى مشاريع ومهام وروابط دون فقدان شيء."
 description_zh: >-
   将用户倾倒的大段混乱想法、任务和计划整理成项目、任务、关联和可协助事项四个部分的结构化清单，借助 dump_classifier.py 分类，确保不丢失任何信息。
 examples_zh:
   - "我脑子里现在一堆事情，帮我整理一下：先记下周末要买的东西，还有三个项目想法"
   - "帮我整理这段乱糟糟的备忘录，把里面的任务和想法分开列清楚"
+examples_ar:
+  - "استخدم التقاط الأفكار لهذه المهمة"
+  - "ساعدني في تطبيق التقاط الأفكار على مشروعي الحالي"
 ---
 
 # Capture — Brain-Dump Organizer

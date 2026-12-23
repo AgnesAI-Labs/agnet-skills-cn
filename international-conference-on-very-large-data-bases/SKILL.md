@@ -1,5 +1,6 @@
 ---
 name: "international-conference-on-very-large-data-bases"
+name_ar: "المؤتمر الدولي لقواعد البيانات الضخمة جدًا"
 description: >-
   Use when targeting International Conference on Very Large Data Bases (VLDB) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for database flagship.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - international
   - conference
@@ -19,10 +21,14 @@ examples:
   - Use international conference on very large data bases for this task
   - Help me apply international conference on very large data bases to my current project
 name_zh: "VLDB 会议匹配"
+description_ar: "استخدمه عند الاستهداف في المؤتمر الدولي لقواعد البيانات الضخمة جدًا (VLDB) أو عند تقرير مدى ملاءمة مخطوطة علوم حاسوب لهذه المنصة. يرمّز ملاءمة المؤتمر وتأطيره ومستوى الأدلة وفحوص دورة التقديم ونهج الرد على المراجعات ومخاطر الرفض الأولي للحدث الرائد في قواعد البيانات."
 description_zh: "判断数据库系统、数据管理、分析、事务、分布式数据和数据密集型应用论文是否适合投 VLDB：看重系统性深度和大规模实证可信度，并梳理投稿周期、审稿回复策略和直接拒稿风险。"
 examples_zh:
   - "我的分布式事务论文适合投 VLDB 吗？"
   - "帮我按 VLDB 对大规模实证的要求评估这篇数据分析系统工作"
+examples_ar:
+  - "استخدم المؤتمر الدولي لقواعد البيانات الضخمة جدًا لهذه المهمة"
+  - "ساعدني في تطبيق المؤتمر الدولي لقواعد البيانات الضخمة جدًا على مشروعي الحالي"
 ---
 
 # International Conference on Very Large Data Bases (VLDB)

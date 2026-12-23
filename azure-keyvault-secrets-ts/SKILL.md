@@ -1,17 +1,23 @@
 ---
 name: azure-keyvault-secrets-ts
+name_ar: "Azure Key Vault Secrets (TS)"
 name_zh: "Key Vault 机密 TS"
+description_ar: "يدير الأسرار باستخدام Azure Key Vault Secrets SDK لـ JavaScript (@azure/keyvault-secrets). يُستخدم عند تخزين واسترجاع أسرار التطبيق أو قيم الإعداد."
 description: "Manage secrets using Azure Key Vault Secrets SDK for JavaScript (@azure/keyvault-secrets). Use when storing and retrieving application secrets or configuration values."
 description_zh: "用 Azure Key Vault Secrets TypeScript SDK 管理机密：存取应用机密或配置值。在 Node/TS 中管理机密时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Fetch our DB password from Key Vault"
   - "Set a secret from the Node service"
 examples_zh:
   - "从 Key Vault 取数据库密码"
   - "在 Node 服务里写入一个机密"
+examples_ar:
+  - "اجلب كلمة مرور قاعدة البيانات من Key Vault"
+  - "عيّن سرًا من خدمة Node"
 author: Microsoft
 version: 1.0.0
 tags:

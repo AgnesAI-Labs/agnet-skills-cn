@@ -1,5 +1,6 @@
 ---
 name: react-email
+name_ar: "React Email"
 description: >-
   React Email is an open-source library for building HTML emails from React
   components, with a live preview server and a render function that outputs
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - email
   - react
@@ -24,11 +26,15 @@ examples:
   - Use react email for this task
   - Help me apply react email to my current project
 name_zh: "React Email 邮件模板"
+description_ar: "React Email مكتبة مفتوحة المصدر لبناء رسائل HTML البريدية من مكونات React، مع خادم معاينة مباشر ودالة عرض تُخرج HTML آمنًا للبريد ونصًا عاديًا. استخدمها عندما يُطلب «بناء قالب بريد باستخدام React»، أو «إعداد React Email»، أو «عرض مكون React إلى HTML بريد»، أو «معاينة الرسائل محليًا»، أو «تنسيق الرسائل باستخدام Tailwind». تغطي react-email 6.x، واستيرادات الحزمة الواحدة، وTailwind، والعرض والإرسال عبر أي مزود (Resend، SendGrid، Postmark، AWS SES)."
 description_zh: >-
   用 React 组件构建 HTML 邮件，提供实时预览服务器和渲染函数，输出兼容 Gmail、Outlook 等客户端的 HTML 与纯文本，可配合 Resend、SendGrid 等发送。
 examples_zh:
   - "帮我用 React Email 做一个带 Tailwind 样式的欢迎邮件模板并本地预览"
   - "把这个邀请邮件模板渲染成 HTML，通过 Resend 发送出去"
+examples_ar:
+  - "استخدم React Email لهذه المهمة"
+  - "ساعدني في تطبيق React Email على مشروعي الحالي"
 ---
 
 # React Email

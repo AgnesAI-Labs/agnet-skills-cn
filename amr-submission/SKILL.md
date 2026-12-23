@@ -1,5 +1,6 @@
 ---
 name: "amr-submission"
+name_ar: "تقديم AMR"
 description: >-
   Use when running the final pre-submission preflight for an Academy of Management Review (AMR) manuscript — ScholarOne portal, AOM format and length, abstract, anonymization for review, references, ethics/originality, and required files. Theory-only journal; there is no data-availability or replication step.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - amr
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use amr submission for this task
   - Help me apply amr submission to my current project
 name_zh: "《Academy of Management Review》投稿检查"
+description_ar: "يُستخدم عند إجراء الفحص النهائي قبل تقديم مخطوطة Academy of Management Review (AMR) — بوابة ScholarOne، وتنسيق AOM وطوله، والملخص، وإخفاء الهوية للمراجعة، والمراجع، والأخلاقيات/الأصالة، والملفات المطلوبة. مجلة نظرية فقط؛ لا توجد خطوة توفر بيانات أو تكرار."
 description_zh: "在 ScholarOne 上为 AMR 稿件做提交前检查，涵盖 AOM 格式与篇幅、摘要、匿名化、参考文献、伦理与原创性声明及所需文件；纯理论期刊无需数据可用性或复现材料。"
 examples_zh:
   - "马上要在 ScholarOne 提交 AMR 稿件，帮我做最后的格式和匿名检查"
   - "AMR 是纯理论期刊，帮我确认投稿文件清单里不需要交数据和代码"
+examples_ar:
+  - "استخدم تقديم AMR لهذه المهمة"
+  - "ساعدني في تطبيق تقديم AMR على مشروعي الحالي"
 ---
 
 # Pre-Submission Preflight (amr-submission)

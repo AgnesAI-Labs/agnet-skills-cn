@@ -1,5 +1,6 @@
 ---
 name: "nature-cell-biology"
+name_ar: "Nature Cell Biology"
 description: >-
   Use when targeting Nature Cell Biology or deciding whether a cell-biology manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - nature
   - cell
@@ -16,10 +18,14 @@ examples:
   - Use nature cell biology for this task
   - Help me apply nature cell biology to my current project
 name_zh: "《Nature Cell Biology》期刊匹配"
+description_ar: "استخدمه عند استهداف Nature Cell Biology أو تقرير ما إذا كانت مخطوطة أحياء خلوية تناسب هذه المنصة. يشفّر ملاءمة المجلة، والتأطير، ومعيار المنهج والأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، وقواعد الرفض المكتبي."
 description_zh: "细胞生物学稿件与 Nature Cell Biology 的匹配度如何？该刊看重细胞骨架、细胞器、膜运输、细胞极性、细胞周期或细胞间信号等方向揭示一般性机制，而非只描述单一细胞类型的表型。"
 examples_zh:
   - "我的自噬机制研究只做了一个细胞系，够投 Nature Cell Biology 吗？"
   - "按 Nature Cell Biology 的要求检查稿件的机制深度和概念推进"
+examples_ar:
+  - "استخدم Nature Cell Biology لهذه المهمة"
+  - "ساعدني في تطبيق Nature Cell Biology على مشروعي الحالي"
 ---
 
 # Nature Cell Biology (nature-cell-biology)

@@ -1,5 +1,6 @@
 ---
 name: python-observability
+name_ar: "قابلية المراقبة في Python"
 description: >-
   Python observability patterns including structured logging, metrics, and
   distributed tracing. Use when adding logging, implementing metrics collection,
@@ -10,6 +11,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - python
   - observability
@@ -17,11 +19,15 @@ examples:
   - Use python observability for this task
   - Help me apply python observability to my current project
 name_zh: "Python 可观测性"
+description_ar: "أنماط قابلية المراقبة في Python بما في ذلك التسجيل المُهيكل والمقاييس والتتبع الموزع. استخدمها عند إضافة التسجيل أو تنفيذ جمع المقاييس أو إعداد التتبع أو تصحيح أنظمة الإنتاج."
 description_zh: >-
   为 Python 应用添加结构化日志、Prometheus 指标和分布式追踪，涵盖关联 ID 传播、日志字段规范与基数控制，便于排查生产环境问题。
 examples_zh:
   - "给这个 FastAPI 服务加上 Structlog 结构化日志和关联 ID 传播"
   - "帮我用 Prometheus 指标和分布式追踪给订单服务加上可观测性"
+examples_ar:
+  - "استخدم قابلية المراقبة في Python لهذه المهمة"
+  - "ساعدني في تطبيق قابلية المراقبة في Python على مشروعي الحالي"
 ---
 
 # Python Observability

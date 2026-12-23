@@ -1,5 +1,6 @@
 ---
 name: kpi-dashboard-design
+name_ar: "تصميم لوحات مؤشرات الأداء"
 description: >-
   Design effective KPI dashboards with metrics selection, visualization best
   practices, and real-time monitoring patterns. Use this skill when building an
@@ -14,6 +15,7 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - kpi
   - dashboard
@@ -22,11 +24,15 @@ examples:
   - Use kpi dashboard design for this task
   - Help me apply kpi dashboard design to my current project
 name_zh: "KPI 仪表盘设计"
+description_ar: "صمّم لوحات مؤشرات أداء (KPI) فعّالة مع اختيار المقاييس وأفضل ممارسات التصور وأنماط المراقبة الفورية. استخدم هذه المهارة عند بناء لوحة مقاييس SaaS للإدارة تتتبع MRR والتسرّب ونسب LTV/CAC؛ أو تصميم مركز عمليات بصحة الخدمات الحية وإنتاجية الطلبات؛ أو إنشاء عرض تحليل احتفاظ الأفواج لفريق المنتج؛ أو تصحيح لوحة تتناقض مؤشراتها بسبب عدم اتساق منهجية الحساب."
 description_zh: >-
   设计有效的 KPI 仪表盘，涵盖指标选择、可视化最佳实践和实时监控模式，覆盖高管 SaaS 指标、运维监控和留存分析，并解决指标口径不一致问题。
 examples_zh:
   - "帮我设计一个给管理层看的 SaaS 指标看板，跟踪 MRR、流失率和 LTV/CAC"
   - "这个看板上的 MRR 和财务口径对不上，帮我排查计算方式并重构布局"
+examples_ar:
+  - "استخدم تصميم لوحات مؤشرات الأداء لهذه المهمة"
+  - "ساعدني في تطبيق تصميم لوحات مؤشرات الأداء على مشروعي الحالي"
 ---
 
 # KPI Dashboard Design

@@ -1,5 +1,6 @@
 ---
 name: git-worktree-manager
+name_ar: "مدير Git worktree"
 description: >-
   Use when running several branches or agents in parallel on one repo. Creates
   worktrees with isolated ports and env via worktree_manager.py and removes
@@ -10,6 +11,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - git
   - worktree
@@ -18,11 +20,15 @@ examples:
   - Use git worktree manager for this task
   - Help me apply git worktree manager to my current project
 name_zh: "Git Worktree 管理"
+description_ar: "يُستخدم عند تشغيل عدة فروع أو وكلاء بالتوازي على مستودع واحد. ينشئ worktrees بمنافذ وبيئات معزولة عبر worktree_manager.py ويزيل القديمة منها عبر worktree_cleanup.py."
 description_zh: >-
   在同一个仓库并行开发多个分支或运行多个智能体时，用脚本创建带隔离端口和环境变量的 worktree，并在清理前检测过期分支和未提交改动。
 examples_zh:
   - "给这个仓库新开一个 worktree 跑功能分支，自动分配不冲突的端口并复制 .env。"
   - "检查有哪些已合并的 worktree，安全清理掉并提醒其中的未提交改动。"
+examples_ar:
+  - "استخدم مدير Git worktree لهذه المهمة"
+  - "ساعدني في تطبيق مدير Git worktree على مشروعي الحالي"
 ---
 
 # Git Worktree Manager

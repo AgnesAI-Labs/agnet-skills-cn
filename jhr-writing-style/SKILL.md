@@ -1,5 +1,6 @@
 ---
 name: "jhr-writing-style"
+name_ar: "أسلوب الكتابة — JHR"
 description: >-
   Use when polishing Journal of Human Resources (JHR) prose — abstract, introduction, results paragraphs that translate coefficients into policy units, reconciliation language against prior estimates, disclosure wording, and structure that respects the page-limited manuscript format.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jhr
   - style
@@ -15,10 +17,14 @@ examples:
   - Use jhr writing style for this task
   - Help me apply jhr writing style to my current project
 name_zh: "《Journal of Human Resources》写作规范"
+description_ar: "استخدمها عند صقل نص Journal of Human Resources (JHR) — الملخص، والمقدمة، وفقرات النتائج التي تترجم المعاملات إلى وحدات سياسية، ولغة المصالحة مقابل التقديرات السابقة، وصياغة الإفصاح، والبنية التي تحترم تنسيق المخطوطة المحدود بالصفحات."
 description_zh: "打磨《Journal of Human Resources》（JHR）的行文：摘要与引言第一页讲清问题，把回归系数换算成政策单位，交代与前人估计对照的措辞和披露声明用语，并在 40 页限制内组织全文。"
 examples_zh:
   - "帮我把结果段里的系数都换算成政策相关的单位再重写"
   - "稿子超出 JHR 的 40 页限制，帮我按写作风格精简并保留核心结果"
+examples_ar:
+  - "استخدم أسلوب الكتابة — JHR لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب الكتابة — JHR على مشروعي الحالي"
 ---
 
 # Writing Style (jhr-writing-style)

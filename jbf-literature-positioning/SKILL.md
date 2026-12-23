@@ -1,5 +1,6 @@
 ---
 name: "jbf-literature-positioning"
+name_ar: "تحديد الموقع في الأدبيات — JBF"
 description: >-
   Use when positioning a Journal of Banking & Finance manuscript against banking, intermediation, corporate finance, investments, regulation, and capital-market literatures so the contribution is precise rather than a generic finance literature review.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jbf
   - literature
@@ -16,10 +18,14 @@ examples:
   - Use jbf literature positioning for this task
   - Help me apply jbf literature positioning to my current project
 name_zh: "《Journal of Banking & Finance》文献定位"
+description_ar: "استخدمها عند تحديد موقع مخطوطة في Journal of Banking & Finance إزاء أدبيات العمل المصرفي والوساطة وتمويل الشركات والاستثمارات والتنظيم وأسواق رأس المال بحيث تكون المساهمة دقيقة لا مجرد مراجعة أدبيات مالية عامة."
 description_zh: "将《Journal of Banking & Finance》（JBF）论文定位于银行、金融中介、公司金融、投资、监管和资本市场文献，使贡献精确而不是泛泛的金融文献综述。"
 examples_zh:
   - "我的 JBF 引言只是罗列文献没讲清缺口，帮我重写文献定位"
   - "帮我梳理这篇 JBF 稿件该对接的银行监管和公司金融文献"
+examples_ar:
+  - "استخدم تحديد الموقع في الأدبيات — JBF لهذه المهمة"
+  - "ساعدني في تطبيق تحديد الموقع في الأدبيات — JBF على مشروعي الحالي"
 ---
 
 # Literature Positioning (jbf-literature-positioning)

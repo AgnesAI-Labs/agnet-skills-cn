@@ -1,5 +1,6 @@
 ---
 name: "jos-review-process"
+name_ar: "عملية المراجعة في JOS"
 description: >-
   当你要理解《软件学报》(Journal of Software, JOS) 的审稿流程、稿件状态含义与作者可施力点时使用。覆盖在线投稿系统的状态链（投稿→领域/责任编委初审→外审→复审→主编终审→修回→定稿→录用）、多轮修回机制、6 个月内通知结果的时序、专刊评审差异、以及每个阶段作者能做什么，帮助你在《软件学报》(Journal of Software) 的中文同行评审各环节把握节奏与预期，不误判稿件状态。
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jos
   - review
@@ -16,10 +18,14 @@ examples:
   - Use jos review process for this task
   - Help me apply jos review process to my current project
 name_zh: "《软件学报》审稿流程"
+description_ar: "استخدم هذه المهارة عند فهم عملية مراجعة مجلة البرمجيات (Journal of Software، JOS)، ومعاني حالات المخطوطة، وروافع المؤلف. تغطي سلسلة الحالات في نظام التقديم الإلكتروني (تقديم←فحص أولي من محرر المجال/المسؤول←مراجعة خارجية←مراجعة ثانية←محكم رئيسي نهائي←تعديل←نسخة نهائية←قبول)، وآلية جولات التعديل المتعددة، وتوقيت الإشعار بالنتيجة خلال 6 أشهر، وفروق مراجعة الأعداد الخاصة، وما يستطيع المؤلف فعله في كل مرحلة."
 description_zh: "解释《软件学报》的审稿流程、状态含义与作者可用力点：从在线投稿、领域/责任编委初审、外审、复审到主编终审和修回定稿，说明多轮修回、约 6 个月内通知、专刊评审差异及每阶段能做什么。"
 examples_zh:
   - "我的《软件学报》稿件显示外审中一个月了，帮我理解状态链和还要等多久"
   - "《软件学报》专刊和常规投稿的审稿流程有什么不同？帮我判断现在该不该催稿"
+examples_ar:
+  - "استخدم عملية المراجعة في JOS لهذه المهمة"
+  - "ساعدني في تطبيق عملية المراجعة في JOS على مشروعي الحالي"
 ---
 
 # 《软件学报》审稿流程 (Journal of Software Review Process)

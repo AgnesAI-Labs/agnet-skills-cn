@@ -1,5 +1,6 @@
 ---
 name: "jmgmt-data-analysis"
+name_ar: "تحليل البيانات — JOM"
 description: >-
   Use when estimation and results are the bottleneck for a Journal of Management (JOM) manuscript — SEM/CFA, HLM/multilevel, regression and interactions, mediation/moderation, and meta-analytic estimation with artifact corrections. Runs and validates the analysis; it does not design the study (jmgmt-methods) or frame the contribution (jmgmt-contribution-framing).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jmgmt
   - data
@@ -16,10 +18,14 @@ examples:
   - Use jmgmt data analysis for this task
   - Help me apply jmgmt data analysis to my current project
 name_zh: "《Journal of Management》数据分析"
+description_ar: "استخدمها عندما يكون التقدير والنتائج هما العقبة لمخطوطة Journal of Management (JOM) — SEM/CFA، وHLM/متعدد المستويات، والانحدار والتفاعلات، والوساطة/التعديل، والتقدير التلوي بتصحيحات المنتج. تشغّل وتصادق على التحليل؛ ولا تصمم الدراسة (jmgmt-methods) ولا تؤطّر المساهمة (jmgmt-contribution-framing)."
 description_zh: "处理《Journal of Management》（Journal of Management，JOM）稿件的估计与结果报告难题：SEM/CFA、HLM 多层模型、回归与交互、中介和调节以及带伪影校正的元分析估计，要求报告效应量、拟合指标和不依赖星号的显著度呈现。"
 examples_zh:
   - "审稿人质疑我的中介效应检验不合 JOM 方法标准，帮我补 bootstrap 间接效应和效应量"
   - "我的多层数据没建嵌套模型，按 JOM 的标准该怎么重跑 HLM 并报告？"
+examples_ar:
+  - "استخدم تحليل البيانات — JOM لهذه المهمة"
+  - "ساعدني في تطبيق تحليل البيانات — JOM على مشروعي الحالي"
 ---
 
 # Data Analysis (jmgmt-data-analysis)

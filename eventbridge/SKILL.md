@@ -1,5 +1,6 @@
 ---
 name: eventbridge
+name_ar: "Amazon EventBridge — ناقل الأحداث"
 description: >-
   Amazon EventBridge is AWS's serverless event bus: it routes events from AWS
   services, SaaS apps and your own code to targets using pattern-matching rules.
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - aws
   - events
@@ -22,11 +24,15 @@ examples:
   - Use eventbridge for this task
   - Help me apply eventbridge to my current project
 name_zh: "Amazon EventBridge 事件总线"
+description_ar: "Amazon EventBridge هو ناقل أحداث بلا خادم من AWS: يوجّه الأحداث من خدمات AWS وتطبيقات SaaS وشيفرتك الخاصة إلى أهداف باستخدام قواعد مطابقة الأنماط. يُستخدم عندما يريد المستخدم نشر أحداث مخصصة، أو كتابة أنماط أحداث، أو إضافة قوائم رسائل ميتة أو محوّلات إدخال، أو إعادة تشغيل أرشيف، أو تشغيل شيء وفق جدول (EventBridge Scheduler)."
 description_zh: >-
   使用 Amazon EventBridge 无服务器事件总线，发布自定义事件、编写匹配规则、配置死信队列和输入转换、重放归档，或用 Scheduler 定时触发任务。
 examples_zh:
   - "订单金额超过 1000 时通过 EventBridge 发一条告警事件"
   - "修复 bug 后帮我重放上周归档的 EventBridge 事件"
+examples_ar:
+  - "استخدم Amazon EventBridge — ناقل الأحداث لهذه المهمة"
+  - "ساعدني في تطبيق Amazon EventBridge — ناقل الأحداث على مشروعي الحالي"
 ---
 
 # Amazon EventBridge — Serverless Event Bus

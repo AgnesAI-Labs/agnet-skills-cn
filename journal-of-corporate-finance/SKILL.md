@@ -1,5 +1,6 @@
 ---
 name: "journal-of-corporate-finance"
+name_ar: "دليل التقديم إلى مجلة تمويل الشركات (JCF)"
 description: >-
   Use when targeting Journal of Corporate Finance (JCF) or deciding whether a corporate-finance manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - corporate
@@ -16,10 +18,14 @@ examples:
   - Use journal of corporate finance for this task
   - Help me apply journal of corporate finance to my current project
 name_zh: "《Journal of Corporate Finance》期刊匹配"
+description_ar: "استخدم هذه المهارة عند استهداف مجلة تمويل الشركات (JCF) أو عند تحديد ما إذا كانت مخطوطة في تمويل الشركات تناسب هذه المجلة. تضمّن ملاءمة المجلة، وصياغة الإطار، ومعيار المنهج والأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، ومبادئ الرفض المكتبي."
 description_zh: "《Journal of Corporate Finance》（JCF，Elsevier）聚焦治理、并购、资本结构、分红、所有权和企业财务决策，处于强领域刊层级、重视可信识别；该技能评估公司金融稿件是否适合本刊，尤其适合比 JF/JFE/RFS 贡献窄一档但识别优秀、专注公司金融的论文。"
 examples_zh:
   - "我的并购与公司治理研究够不上 JF，适合投 Journal of Corporate Finance 吗"
   - "帮我把这篇公司金融实证论文按 JCF 的领域定位和识别可信度重写引言"
+examples_ar:
+  - "استخدم دليل التقديم إلى مجلة تمويل الشركات (JCF) لهذه المهمة"
+  - "ساعدني في تطبيق دليل التقديم إلى مجلة تمويل الشركات (JCF) على مشروعي الحالي"
 ---
 
 # Journal of Corporate Finance (journal-of-corporate-finance)

@@ -1,5 +1,6 @@
 ---
 name: "jole-literature-positioning"
+name_ar: "تحديد الموقع في الأدبيات — JOLE"
 description: >-
   Use when positioning a Journal of Labor Economics (JOLE) manuscript against the labor literature — staking the contribution against the closest papers under Chicago author-date citation norms, not writing a standalone survey. Positions the paper; it does not run analysis.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jole
   - literature
@@ -16,10 +18,14 @@ examples:
   - Use jole literature positioning for this task
   - Help me apply jole literature positioning to my current project
 name_zh: "《Journal of Labor Economics》文献定位"
+description_ar: "استخدمها عند تحديد موقع مخطوطة Journal of Labor Economics (JOLE) مقابل أدبيات العمل — بتثبيت المساهمة مقابل أقرب الأوراق وفق اصطلاحات استشهاد Chicago بالمؤلف-التاريخ، لا كتابة مسح مستقل. تحدد موقع الورقة؛ ولا تجري التحليل."
 description_zh: "在 Chicago 作者—年份引用体例下，把《Journal of Labor Economics》（JOLE）稿件精准锚定到劳动经济学文献前沿：找出最贴近的两三篇论文，讲清本文在识别、数据或机制上的增量，而不是写成独立综述。"
 examples_zh:
   - "我的 JOLE 相关工作写得像文献综述，帮我把最接近的两三篇论文和本文增量讲清楚"
   - "帮我把这篇劳动经济学论文的引用改成 Chicago 作者—年份格式并重排正文位置"
+examples_ar:
+  - "استخدم تحديد الموقع في الأدبيات — JOLE لهذه المهمة"
+  - "ساعدني في تطبيق تحديد الموقع في الأدبيات — JOLE على مشروعي الحالي"
 ---
 
 # Literature Positioning (jole-literature-positioning)

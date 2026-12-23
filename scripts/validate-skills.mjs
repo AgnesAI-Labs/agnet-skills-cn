@@ -457,6 +457,33 @@ function validateSkillFrontmatter(skillName, fm) {
   ) {
     fail(`${skillName}: frontmatter "tags" must be a non-empty list of strings`);
   }
+
+  const optionalLocalizedString = (field, max) => {
+    const value = fm[field];
+    if (value === undefined) return;
+    if (typeof value !== "string" || !value.trim()) {
+      fail(`${skillName}: frontmatter "${field}" must be a non-empty string when present`);
+      return;
+    }
+    if (value.trim().length > max) {
+      fail(`${skillName}: frontmatter "${field}" exceeds ${max} characters`);
+    }
+  };
+  optionalLocalizedString("name_ar", 128);
+  optionalLocalizedString("description_ar", 1024);
+  optionalLocalizedString("category_name_ar", 128);
+
+  if (fm.examples_ar !== undefined) {
+    const examples = fm.examples_ar;
+    if (
+      !Array.isArray(examples) ||
+      examples.length === 0 ||
+      examples.length > 8 ||
+      examples.some((item) => typeof item !== "string" || !item.trim() || item.trim().length > 200)
+    ) {
+      fail(`${skillName}: frontmatter "examples_ar" must be 1 to 8 non-empty strings of at most 200 characters`);
+    }
+  }
 }
 
 function walkDir(dir, relativeBase) {

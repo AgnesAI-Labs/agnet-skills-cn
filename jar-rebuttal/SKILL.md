@@ -1,5 +1,6 @@
 ---
 name: "jar-rebuttal"
+name_ar: "الرد على المراجعين لـ JAR"
 description: >-
   Use after a Journal of Accounting Research (JAR) revise-and-resubmit to plan the revision and draft the point-by-point response — prioritizing the Senior Editor's first-order concerns (identification, the channel, measurement) and updating the required data-and-code package. Plans and drafts the response; it does not run the new analyses from scratch (jar-data-analysis) or re-run the submission preflight (jar-submission).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jar
   - rebuttal
@@ -15,10 +17,14 @@ examples:
   - Use jar rebuttal for this task
   - Help me apply jar rebuttal to my current project
 name_zh: "《Journal of Accounting Research》审稿回复"
+description_ar: "يُستخدم بعد revise-and-resubmit في Journal of Accounting Research (JAR) لتخطيط المراجعة وصياغة الرد نقطة بنقطة — إعطاء الأولوية لمخاوف المحرر الأكبر من الدرجة الأولى (التحديد، القناة، القياس) وتحديث حزمة البيانات والشيفرة المطلوبة. يخطط ويصوغ الرد؛ ولا يجري التحليلات الجديدة من الصفر (jar-data-analysis) ولا يعيد فحص التقديم (jar-submission)."
 description_zh: "在《Journal of Accounting Research》（JAR）修改再投后规划修订并撰写逐条回复，优先回应高级编辑关于识别、渠道与测量的一阶关切，并同步更新必需的数据与代码包。"
 examples_zh:
   - "收到 JAR 的 revise and resubmit，帮我按高级编辑关切排修订计划并写回复"
   - "JAR 审稿人意见互相矛盾，帮我判断哪些必须改，并起草逐条回复"
+examples_ar:
+  - "استخدم الرد على المراجعين لـ JAR لهذه المهمة"
+  - "ساعدني في تطبيق الرد على المراجعين لـ JAR على مشروعي الحالي"
 ---
 
 # R&R Revision & Response (jar-rebuttal)

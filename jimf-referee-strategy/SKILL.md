@@ -1,5 +1,6 @@
 ---
 name: "jimf-referee-strategy"
+name_ar: "استراتيجية المحكمين — JIMF"
 description: >-
   Use when anticipating and pre-empting referee objections before submitting a Journal of International Money and Finance (JIMF) manuscript. Maps the likely international-finance pushbacks to fixes you make now; it does not draft the post-decision response (jimf-rebuttal).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jimf
   - referee
@@ -16,10 +18,14 @@ examples:
   - Use jimf referee strategy for this task
   - Help me apply jimf referee strategy to my current project
 name_zh: "《Journal of International Money and Finance》审稿人策略"
+description_ar: "استخدمها عند توقع واستباق اعتراضات المحكمين قبل التقديم لمخطوطة Journal of International Money and Finance (JIMF). تربط الاعتراضات المحتملة في التمويل الدولي بإصلاحات تجريها الآن؛ ولا تصوغ الرد بعد القرار (jimf-rebuttal)."
 description_zh: "预判 JIMF 审稿人的常见发难点并提前修补：国际内容薄弱、只是全球金融危机、美国中心主义、识别不可信等，决定现在做哪些检验、留哪些到返修。"
 examples_zh:
   - "投 JIMF 之前帮我模拟审稿人，找出识别和稳健性上最可能被拒的漏洞"
   - "我担心审稿人会说结果被 2008 年危机驱动，帮我提前准备应对论证"
+examples_ar:
+  - "استخدم استراتيجية المحكمين — JIMF لهذه المهمة"
+  - "ساعدني في تطبيق استراتيجية المحكمين — JIMF على مشروعي الحالي"
 ---
 
 # Referee Strategy (jimf-referee-strategy)

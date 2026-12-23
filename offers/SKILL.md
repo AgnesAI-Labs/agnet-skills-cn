@@ -1,17 +1,23 @@
 ---
 name: offers
+name_ar: "العروض"
 name_zh: "报价方案设计"
+description_ar: "يُستخدم عندما يريد المستخدم تصميم العرض نفسه أو تحسينه، أو يسأل لماذا لا يحقق مبيعات، أو كيف يضيف الإلحاح بصدق: تعزيز القيمة، والمكافآت، والضمانات، والندرة، وخطط الدفع، والترقيات. الأنسب للخدمات والدورات التدريبية والتوجيه وB2B عالي القيمة؛ أما SaaS ذاتي الخدمة فاقرأ التسعير أولاً. للتسعير والمستويات، راجع pricing. للصفحة، راجع copywriting. للإطلاق، راجع launch. لمواد البيع، راجع sales-enablement."
 description: "When the user wants to design or improve the offer itself, or asks why it isn't selling or how to add urgency honestly: value stacking, bonuses, guarantees, scarcity, payment plans, upsells. Best for services, courses, coaching, and high-ticket B2B; for self-serve SaaS, read pricing first. For price and tiers, see pricing. For the page, see copywriting. For the launch, see launch. For sales collateral, see sales-enablement."
 description_zh: "设计或改进 offer 本身：价值叠加、赠品、保证、稀缺、分期与追加销售，诚实制造紧迫感；最适合服务、课程、教练与高客单 B2B。想知道为什么卖不动时使用；自助 SaaS 先看定价。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 examples:
   - "Why isn't our offer selling?"
   - "Improve the offer without fake urgency"
 examples_zh:
   - "我们的报价方案为什么卖不动？"
   - "不动文案，把 offer 本身改强"
+examples_ar:
+  - "لماذا لا يحقق عرضنا مبيعات؟"
+  - "حسّن العرض دون إلحاح مصطنع"
 author: Corey Haines
 version: 1.0.6
 tags:

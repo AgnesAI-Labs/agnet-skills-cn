@@ -1,5 +1,6 @@
 ---
 name: "orgstud-rebuttal"
+name_ar: "رد المراجعة في OrgStud"
 description: >-
   Use when drafting the response to reviewers and the revision plan for an Organization Studies (OS) R&R — turning developmental, theory-level reviewer comments into a credible point-by-point reply and revised manuscript. Plans and drafts the response; it does not redo the underlying analysis (route back to the specialist skills).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - orgstud
   - rebuttal
@@ -15,10 +17,14 @@ examples:
   - Use orgstud rebuttal for this task
   - Help me apply orgstud rebuttal to my current project
 name_zh: "《Organization Studies》审稿回复"
+description_ar: "استخدمه عند صياغة الرد على المراجعين وخطة المراجعة لـ R&R في Organization Studies (OS) — تحويل تعليقات المراجعين التطويرية النظرية إلى رد مقنع نقطة بنقطة ومخطوطة منقحة. يخطط الرد ويصوغه؛ ولا يعيد التحليل الأساسي (أعده للمهارات المتخصصة)."
 description_zh: "针对 Organization Studies 的修改重投，把发展性、理论层面的审稿意见转化为可信的逐点回复和修改计划。该刊评审强调共同构建理论、语气尊重而实质，技能帮助综合各方意见、决定哪些接受、协商或谨慎拒绝，并突出对理论性要求的诚恳回应。"
 examples_zh:
   - "收到 Organization Studies 的 R&R，审稿人要求换理论视角，帮我起草回复和修改计划"
   - "两位 Organization Studies 审稿人意见冲突，帮我逐点回复并协调修改方向"
+examples_ar:
+  - "استخدم رد المراجعة في OrgStud لهذه المهمة"
+  - "ساعدني في تطبيق رد المراجعة في OrgStud على مشروعي الحالي"
 ---
 
 # Rebuttal Strategy (orgstud-rebuttal)

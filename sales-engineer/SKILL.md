@@ -1,5 +1,6 @@
 ---
 name: sales-engineer
+name_ar: "مهندس البيع"
 description: >-
   Use for pre-sales work: RFP coverage gaps, competitive feature matrices or
   planning and scoring a proof of concept. Runs rfp_response_analyzer.py,
@@ -10,6 +11,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - sales
   - engineer
@@ -17,11 +19,15 @@ examples:
   - Use sales engineer for this task
   - Help me apply sales engineer to my current project
 name_zh: "售前解决方案工程师"
+description_ar: "يُستخدم لأعمال ما قبل البيع: فجوات تغطية RFP، أو مصفوفات الميزات التنافسية، أو تخطيط وتسجيل إثبات المفهوم. يشغّل rfp_response_analyzer.py وcompetitive_matrix_builder.py وpoc_planner.py."
 description_zh: >-
   支持售前工作，分析 RFP 响应缺口、制作竞品功能对比矩阵、规划并评分概念验证（POC），涵盖需求调研、方案设计和提案流程。
 examples_zh:
   - "分析这份 RFP 文档，找出我们的响应缺口"
   - "帮我规划一个针对这家客户的 POC 并制定评分标准"
+examples_ar:
+  - "استخدم مهندس البيع لهذه المهمة"
+  - "ساعدني في تطبيق مهندس البيع على مشروعي الحالي"
 ---
 
 # Sales Engineer Skill

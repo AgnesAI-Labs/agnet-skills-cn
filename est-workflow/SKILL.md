@@ -1,5 +1,6 @@
 ---
 name: "est-workflow"
+name_ar: "سير عمل ES&T"
 description: >-
   Use as the entry point for any Environmental Science & Technology (ES&T) manuscript. Routes to the right ES&T sub-skill based on where you are in the lifecycle and which article type (Research Article, Critical Review, Feature, Perspective, Policy Analysis, or the rapid companion ES&T Letters) fits. It dispatches; it does not draft content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - est
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use est workflow for this task
   - Help me apply est workflow to my current project
 name_zh: "《Environmental Science & Technology》投稿流程"
+description_ar: "استخدمه كنقطة دخول لأي مخطوطة في Environmental Science & Technology (ES&T). يوجّه إلى المهارة الفرعية الصحيحة من ES&T حسب موقعك في دورة الحياة ونوع المقال المناسب (مقال بحثي، مراجعة نقدية، خصيصة، منظور، تحليل سياسات، أو المرافق السريع ES&T Letters). يوزّع المهام؛ ولا يصوغ المحتوى."
 description_zh: "作为 ES&T 投稿的总入口，按稿件生命周期和文章类型（Research Article、Critical Review、Feature、Perspective、Policy Analysis 或 ES&T Letters）把作者分流到对应的子技能。"
 examples_zh:
   - "我刚开始写一篇投 ES&T 的论文，该从哪一步开始？"
   - "这篇稿子写到一半不确定该用哪个流程，帮我判断下一步做什么"
+examples_ar:
+  - "استخدم سير عمل ES&T لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل ES&T على مشروعي الحالي"
 ---
 
 # ES&T Workflow Router (est-workflow)

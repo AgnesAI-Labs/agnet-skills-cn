@@ -1,17 +1,23 @@
 ---
 name: gifgrep
+name_ar: "بحث ملفات GIF"
 name_zh: "GIF 搜索下载"
+description_ar: "ابحث في مزوّدي GIF عبر CLI/TUI، ونزّل النتائج، واستخرج اللقطات/الأوراق."
 description: Search GIF providers with CLI/TUI, download results, and extract stills/sheets.
 description_zh: "用 CLI/TUI 搜索 GIF 供应商（Tenor/Giphy）、下载结果并提取静帧或拼图。需要找 GIF 并快速取图分享时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Search for a thumbs up GIF"
   - "Extract stills from this GIF"
 examples_zh:
   - "搜一个点赞的 GIF"
   - "从这个 GIF 里抽出几帧静图"
+examples_ar:
+  - "ابحث عن صورة GIF لإبهام الإعجاب"
+  - "استخرج لقطات من صورة GIF هذه"
 author: OpenClaw
 version: 1.0.0
 tags:

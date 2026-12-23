@@ -1,5 +1,6 @@
 ---
 name: interview-mapper
+name_ar: "تحليل نصوص المقابلات"
 description: >-
   Use when coding or making sense of one interview transcript (customer, JTBD,
   expert, usability, exit). Extracts verbatim-grounded nuggets with
@@ -11,6 +12,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - interview
   - mapper
@@ -18,11 +20,15 @@ examples:
   - Use interview mapper for this task
   - Help me apply interview mapper to my current project
 name_zh: "访谈逐字稿编码分析"
+description_ar: "استخدم عند برمجة أو فهم نص مقابلة واحدة (عميل، JTBD، خبير، قابلية استخدام، خروج). يستخرج عناصر جوهرية مستندة إلى الاقتباسات الحرفية باستخدام extract_nuggets.py، ويتحقق من الاقتباسات عبر verify_quotes.py، ويتأكد من ثبات الاستنتاجات عبر إعادات التشغيل باستخدام consensus.py."
 description_zh: >-
   将单份访谈逐字稿编码成结构化映射，用脚本提取并核验逐字引文，多次运行检查结论一致性，并对跨访谈模式做三角验证。
 examples_zh:
   - "帮我把这份用户访谈逐字稿编码出关键发现并核对引文"
   - "用脚本验证这份 JTBD 访谈的结论在多次分析中是否稳定"
+examples_ar:
+  - "استخدم تحليل نصوص المقابلات لهذه المهمة"
+  - "ساعدني في تطبيق تحليل نصوص المقابلات على مشروعي الحالي"
 ---
 
 # Interview Mapper

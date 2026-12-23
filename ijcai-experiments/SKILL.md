@@ -1,5 +1,6 @@
 ---
 name: "ijcai-experiments"
+name_ar: "تجارب IJCAI"
 description: >-
   Use when designing or auditing IJCAI or IJCAI-ECAI experiments, baselines, ablations, statistical evidence, hyperparameter reporting, compute descriptions, dataset handling, ethics risks, and reproducibility evidence for AI papers.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ijcai
   - experiments
@@ -15,10 +17,14 @@ examples:
   - Use ijcai experiments for this task
   - Help me apply ijcai experiments to my current project
 name_zh: "IJCAI 实验设计"
+description_ar: "استخدمه عند تصميم أو تدقيق تجارب IJCAI أو IJCAI-ECAI، وخطوط الأساس، والاستئصال، والأدلة الإحصائية، والإبلاغ عن المعاملات الفائقة، وأوصاف الحوسبة، والتعامل مع مجموعات البيانات، ومخاطر الأخلاقيات، وأدلة قابلية الاستنساخ لأوراق الذكاء الاصطناعي."
 description_zh: "设计或审查 IJCAI、IJCAI-ECAI 论文的实验、基线、消融、统计证据、超参数报告、算力描述、数据集处理、伦理风险和可复现性，把每个主要论断对应到具体图表或证明。"
 examples_zh:
   - "按 IJCAI 的要求检查我的消融实验和超参数报告够不够完整"
   - "审稿人嫌基线不够新，帮我按 IJCAI 标准补强实验设计"
+examples_ar:
+  - "استخدم تجارب IJCAI لهذه المهمة"
+  - "ساعدني في تطبيق تجارب IJCAI على مشروعي الحالي"
 ---
 
 # IJCAI Experiments

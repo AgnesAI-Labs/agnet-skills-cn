@@ -1,5 +1,6 @@
 ---
 name: "remediating-s3-bucket-misconfiguration"
+name_ar: "معالجة أخطاء إعداد حاويات S3"
 description: >-
   'Provides step-by-step procedures for remediating Amazon S3 bucket misconfigurations that expose sensitive data: enabling S3 Block Public Access, auditing bucket policies and ACLs, enforcing encryption, configuring access logging, and deploying automated remediation with AWS Config and Lambda. Use when AWS Config or Security Hub flags public or unencrypted S3 buckets, or preparing audit evidence for storage security controls. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - s3
   - bucket
@@ -16,10 +18,14 @@ examples:
   - Use remediating s3 bucket misconfiguration for this task
   - Help me apply remediating s3 bucket misconfiguration to my current project
 name_zh: "S3 存储桶配置错误修复"
+description_ar: "يوفّر إجراءات خطوة بخطوة لمعالجة أخطاء إعداد حاويات Amazon S3 التي تكشف البيانات الحساسة: تمكين S3 Block Public Access، وتدقيق سياسات الحاويات وACLs، وفرض التشفير، وإعداد سجلات الوصول، ونشر المعالجة الآلية باستخدام AWS Config وLambda. يُستخدم عندما ترفع AWS Config أو Security Hub علامة على حاويات S3 العامة أو غير المشفرة، أو عند إعداد أدلة تدقيق لضوابط أمن التخزين."
 description_zh: "修复导致敏感数据暴露的 Amazon S3 配置问题：启用 Block Public Access、审计桶策略与 ACL、强制加密、配置访问日志，并用 AWS Config 和 Lambda 实现自动化修复。"
 examples_zh:
   - "Security Hub 报了几个公开可读的 S3 桶，帮我一步步关掉公开访问并检查桶策略"
   - "帮我写个 AWS Config 规则加 Lambda，自动修复新建的未加密 S3 桶"
+examples_ar:
+  - "استخدم معالجة أخطاء إعداد حاويات S3 لهذه المهمة"
+  - "ساعدني في تطبيق معالجة أخطاء إعداد حاويات S3 على مشروعي الحالي"
 ---
 
 # Remediating S3 Bucket Misconfiguration

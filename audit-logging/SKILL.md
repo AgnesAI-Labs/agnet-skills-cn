@@ -1,5 +1,6 @@
 ---
 name: audit-logging
+name_ar: "سجلات التدقيق"
 description: >-
   Builds tamper-evident audit logs for compliance (SOC 2, HIPAA, PCI DSS): an
   append-only PostgreSQL table with a hash chain computed inside the database, a
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - audit-logging
   - compliance
@@ -23,11 +25,15 @@ examples:
   - Use audit logging for this task
   - Help me apply audit logging to my current project
 name_zh: "合规审计日志"
+description_ar: "يبني سجلات تدقيق مانعة للتلاعب للامتثال (SOC 2 وHIPAA وPCI DSS): جدول PostgreSQL للإلحاق فقط بسلسلة تجزئة تُحسب داخل قاعدة البيانات واستعلام تحقق وأرشيف AWS CloudTrail مع S3 Object Lock. يُستخدم عند بناء مسارات تدقيق للامتثال أو تتبع من فعل ماذا ومتى أو تنفيذ سجلات أحداث غير قابلة للتغيير تلبي متطلبات الاحتفاظ التنظيمية."
 description_zh: >-
   基于 PostgreSQL 构建防篡改的合规审计日志，通过库内哈希链、只追加表和 CloudTrail 加 S3 Object Lock 归档，满足 SOC 2、HIPAA 与 PCI DSS 留存要求。
 examples_zh:
   - "帮我设计一张防篡改的患者访问审计日志表并附上校验查询"
   - "写一个查询证明没人改过上周的访问记录"
+examples_ar:
+  - "استخدم سجلات التدقيق لهذه المهمة"
+  - "ساعدني في تطبيق سجلات التدقيق على مشروعي الحالي"
 ---
 
 # Audit Logging

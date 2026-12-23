@@ -1,17 +1,23 @@
 ---
 name: feishu-perm
+name_ar: "صلاحيات Feishu"
 name_zh: "飞书权限管理"
+description_ar: "عمليات المتعاونين والصلاحيات في Feishu. فعّلها عندما يطلب المستخدم صراحة فحص أو تغيير المشاركة أو الصلاحيات أو المتعاونين."
 description: Feishu collaborator and permission workflows. Activate when the user explicitly asks to inspect or change sharing, permissions, or collaborators.
 description_zh: "飞书协作者与权限工作流：明确要求查看或修改分享、权限、协作者时激活；工具默认关闭（会改变用户数据访问），需先启用 channels.feishu.tools.perm。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Who can edit this doc?"
   - "Share the folder with the new teammate"
 examples_zh:
   - "看看谁能编辑这篇文档"
   - "把文件夹分享给新同事"
+examples_ar:
+  - "من يستطيع تحرير هذا المستند؟"
+  - "شارك المجلد مع زميل العمل الجديد"
 author: OpenClaw
 version: 1.0.0
 tags:

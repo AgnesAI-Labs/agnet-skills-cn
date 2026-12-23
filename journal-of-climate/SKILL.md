@@ -1,5 +1,6 @@
 ---
 name: "journal-of-climate"
+name_ar: "مجلة المناخ"
 description: >-
   Use when targeting Journal of Climate or deciding whether a climate-dynamics or climate-variability manuscript fits this venue. Encodes the journal's fit, the large-scale-climate-science bar, model-evaluation and statistical-rigor expectations, AMS house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - climate
@@ -15,10 +17,14 @@ examples:
   - Use journal of climate for this task
   - Help me apply journal of climate to my current project
 name_zh: "《Journal of Climate》期刊匹配"
+description_ar: "استخدم هذه المهارة عند الاستهداف إلى Journal of Climate أو تقرير مدى ملاءمة مخطوطة في ديناميات المناخ أو تقلّبه لهذه المنصة. ترمّز ملاءمة المجلة، ومعيار علوم المناخ واسع النطاق، وتوقعات تقييم النماذج والصرامة الإحصائية، والأسلوب الداخلي لـ AMS، وإعادة الفحص الرسمي للتقديم، واستدلالات الرفض المكتبي."
 description_zh: "《Journal of Climate》（Journal of Climate，美国气象学会 AMS 主办）要求对区域到全球尺度的气候动力、变率、变化、可预报性或诊断做出贡献，并具备严格分析和模式评估；该技能判断气候动力学或气候变率稿件是否对口，局部天气案例或仅套用气候数据的影响类论文契合度差。"
 examples_zh:
   - "我的大尺度气候变率研究适合投 Journal of Climate 还是区域气候刊？帮我评估"
   - "帮我把这篇气候模式评估论文按《气候杂志》强调的气候科学贡献和统计严谨性重写摘要"
+examples_ar:
+  - "استخدم مجلة المناخ لهذه المهمة"
+  - "ساعدني في تطبيق مجلة المناخ على مشروعي الحالي"
 ---
 
 # Journal of Climate (journal-of-climate)

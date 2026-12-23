@@ -1,5 +1,6 @@
 ---
 name: "british-machine-vision-conference"
+name_ar: "مؤتمر الرؤية الآلية البريطاني (BMVC)"
 description: >-
   Use when targeting British Machine Vision Conference (BMVC) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for computer vision.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - british
   - machine
@@ -17,10 +19,14 @@ examples:
   - Use british machine vision conference for this task
   - Help me apply british machine vision conference to my current project
 name_zh: "BMVC 会议匹配"
+description_ar: "تُستخدم عند استهداف British Machine Vision Conference (BMVC) أو تحديد ما إذا كانت مخطوطة علوم حاسوب تناسب هذه الجهة. ترمّز ملاءمة المؤتمر والتأطير ومعيار الأدلة وفحوصات دورة الإرسال وموقف الرد ومخاطر الرفض المكتبي في الرؤية الحاسوبية."
 description_zh: "面向 British Machine Vision Conference 的投稿匹配指导，从计算机视觉会议定位、选题框架、方法证据门槛、投稿周期到审稿回复策略和桌拒风险做全面判断。"
 examples_zh:
   - "我这篇视觉识别论文投 BMVC 合适吗？"
   - "帮我按 BMVC 的证据标准和 rebuttal 风格评估这篇 CV 稿件"
+examples_ar:
+  - "استخدم مؤتمر الرؤية الآلية البريطاني (BMVC) لهذه المهمة"
+  - "ساعدني في تطبيق مؤتمر الرؤية الآلية البريطاني (BMVC) على مشروعي الحالي"
 ---
 
 # British Machine Vision Conference (BMVC)

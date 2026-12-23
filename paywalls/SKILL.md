@@ -1,17 +1,23 @@
 ---
 name: paywalls
+name_ar: "الجدران المدفوعة"
 name_zh: "付费墙优化"
+description_ar: "عندما يريد المستخدم إنشاء جدران مدفوعة داخل التطبيق ولحظات ترقية وتحسينها، أو يسأل متى وكيف يُطلب من المستخدمين المجانيين الدفع بقوة (بعد أن رأوا القيمة): شاشات الترقية، ونوافذ البيع الإضافي، وبوابات الميزات، وشاشات بلوغ الحد وانتهاء التجربة، وجدران اشتراكات الجوال. لصفحات التسعير العامة، راجع cro. لقرارات التسعير، راجع pricing."
 description: "When the user wants to create or improve in-app paywalls and upgrade moments, or asks when or how hard to ask free users to pay (after they've seen value): upgrade screens, upsell modals, feature gates, limit-reached and trial-expired screens, mobile subscription paywalls. For public pricing pages, see cro. For pricing decisions, see pricing."
 description_zh: "创建或改进应用内付费墙与升级时刻：升级屏、追加销售弹窗、功能门控、限额与试用到期屏；在用户体验到足够价值后再提出付费。做付费转化时使用；公开定价页走 cro。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 examples:
   - "Improve our trial-expired paywall"
   - "When should we gate this feature?"
 examples_zh:
   - "优化一下我们试用到期的付费墙"
   - "这个功能该不该设付费门槛？"
+examples_ar:
+  - "حسّن الجدار المدفوع عند انتهاء التجربة لدينا"
+  - "متى ينبغي تقييد هذه الميزة؟"
 author: Corey Haines
 version: 2.1.5
 tags:

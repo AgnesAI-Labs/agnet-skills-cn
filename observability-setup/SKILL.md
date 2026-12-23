@@ -1,5 +1,6 @@
 ---
 name: observability-setup
+name_ar: "إعداد الملاحظة"
 description: >-
   Set up end-to-end observability for microservices. Use when someone asks to
   "add tracing", "set up monitoring", "configure OpenTelemetry", "build Grafana
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - observability
   - opentelemetry
@@ -23,11 +25,15 @@ examples:
   - Use observability setup for this task
   - Help me apply observability setup to my current project
 name_zh: "微服务可观测性搭建"
+description_ar: "هيّئ ملاحظة من البداية للنهاية للخدمات المصغّرة. استخدمه عندما يطلب شخص «إضافة تتبع» أو «إعداد المراقبة» أو «تهيئة OpenTelemetry» أو «بناء لوحات Grafana» أو «تتبع موزع» أو «تسجيل منظم» أو «جمع المقاييس» أو «تصحيح مشكلات الإنتاج». يغطي أدوات قياس OpenTelemetry، وتهيئة المجمّع، ونشر حزمة Grafana LGTM، وتوفير لوحات المعلومات، وقواعد التنبيه."
 description_zh: >-
   为微服务搭建端到端可观测性，使用 OpenTelemetry 埋点采集追踪、指标和结构化日志，并部署 Grafana LGTM 栈配置仪表板与告警规则。
 examples_zh:
   - "给这个 Express 微服务接入 OpenTelemetry，把链路追踪发到 Tempo。"
   - "在本地用 Docker 起一套 Grafana、Loki、Tempo、Mimir 做开发环境。"
+examples_ar:
+  - "استخدم إعداد الملاحظة لهذه المهمة"
+  - "ساعدني في تطبيق إعداد الملاحظة على مشروعي الحالي"
 ---
 
 # Observability Setup

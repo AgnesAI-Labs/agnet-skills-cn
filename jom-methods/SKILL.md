@@ -1,5 +1,6 @@
 ---
 name: "jom-methods"
+name_ar: "منهجية البحث في JOM"
 description: >-
   Use when choosing and defending the research design for a Journal of Operations Management (JOM) empirical study — matching survey, archival/secondary, field, case, experimental, or intervention-based research to the operations question, anticipating the Empirical Research Methods Department's method check, and keeping the design observation-grounded rather than analytical.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jom
   - methods
@@ -15,10 +17,14 @@ examples:
   - Use jom methods for this task
   - Help me apply jom methods to my current project
 name_zh: "《Journal of Operations Management》研究设计"
+description_ar: "استخدم هذه المهارة عند اختيار تصميم البحث والدفاع عنه لدراسة تجريبية في مجلة أبحاث العمليات (Journal of Operations Management، JOM) — مطابقة الاستبيان أو البيانات الأرشيفية/الثانوية أو الميدانية أو دراسة الحالة أو التجربة أو البحث القائم على التدخل مع سؤال العمليات، واستباق فحص المنهج في قسم مناهج البحث التجريبي، والإبقاء على التصميم مستنداً إلى الملاحظة لا تحليلياً."
 description_zh: "为《Journal of Operations Management》（JOM）实证研究选择并论证研究设计：在问卷、档案/二手数据、实地、案例、实验和干预研究之间匹配运营问题，提前通过实证研究方法部的方法审查，保持设计基于观察而非解析推导。"
 examples_zh:
   - "我的 JOM 研究该做实验室行为实验还是档案面板，帮我比较并论证研究设计"
   - "帮我把这篇运营管理论文的研究设计写得更贴近实证规范，准备应对 JOM 方法审查"
+examples_ar:
+  - "استخدم منهجية البحث في JOM لهذه المهمة"
+  - "ساعدني في تطبيق منهجية البحث في JOM على مشروعي الحالي"
 ---
 
 # Research Design for Empirical OM (jom-methods)

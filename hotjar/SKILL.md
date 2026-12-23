@@ -1,5 +1,6 @@
 ---
 name: hotjar
+name_ar: "Hotjar"
 description: >-
   Hotjar adds heatmaps, session recordings, surveys and feedback widgets to a
   website so you can see how visitors actually use it. Covers installing the
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - hotjar
   - heatmaps
@@ -24,11 +26,15 @@ examples:
   - Use hotjar for this task
   - Help me apply hotjar to my current project
 name_zh: "Hotjar 行为分析"
+description_ar: "يضيف Hotjar خرائط حرارية وتسجيلات جلسات واستبيانات وأدوات ملاحظات إلى الموقع لترى كيف يستخدم الزوار الموقع فعليًا. يغطي تثبيت شريحة التتبع أو حزمة @hotjar/browser، والتعرف على المستخدمين، وإرسال الأحداث، وتغييرات صفحات SPA، وnonce لـ CSP، وكبت العناصر للخصوصية، وربط الجلسات بـ Google Analytics. استخدمه عند طلب «إضافة Hotjar» أو «تسجيل جلسات المستخدمين» أو «إعداد الخرائط الحرارية» أو «تفعيل استبيان Hotjar» أو «إخفاء الحقول الحساسة من التسجيلات»."
 description_zh: >-
   Hotjar 为网站添加热力图、会话录制、问卷和反馈组件，本技能涵盖跟踪脚本或 @hotjar/browser 的安装、用户识别、事件发送、SPA 页面切换、CSP 配置和敏感字段屏蔽。
 examples_zh:
   - "在 Next.js 商店里只对生产环境接入 Hotjar"
   - "结账完成后弹出 Hotjar 问卷，并给这些会话打上标签"
+examples_ar:
+  - "استخدم Hotjar لهذه المهمة"
+  - "ساعدني في تطبيق Hotjar على مشروعي الحالي"
 ---
 
 # Hotjar

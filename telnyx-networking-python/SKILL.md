@@ -1,5 +1,6 @@
 ---
 name: "telnyx-networking-python"
+name_ar: "الشبكات — Python SDK"
 description: >-
   Configure private networks, WireGuard VPN gateways, internet gateways, and virtual cross connects. This skill provides Python SDK examples.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - networking
@@ -16,10 +18,14 @@ examples:
   - Use telnyx networking python for this task
   - Help me apply telnyx networking python to my current project
 name_zh: "Telnyx 网络与 WireGuard 网关（Python）"
+description_ar: "هيّئ الشبكات الخاصة، وبوابات WireGuard VPN، وبوابات الإنترنت، والتوصيلات المتقاطعة الافتراضية. توفّر هذه المهارة أمثلة Python SDK."
 description_zh: "通过 Telnyx Python SDK 配置私有网络、WireGuard VPN 网关、互联网网关和虚拟交叉连接（virtual cross connect），附带客户端初始化与 429/422/401 错误捕获。"
 examples_zh:
   - "用 Python SDK 创建一个私有网络并添加 WireGuard VPN 网关"
   - "用 Python SDK，配置到云厂商的虚拟交叉连接并检查私有网络网关状态"
+examples_ar:
+  - "استخدم الشبكات — Python SDK لهذه المهمة"
+  - "ساعدني في تطبيق الشبكات — Python SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

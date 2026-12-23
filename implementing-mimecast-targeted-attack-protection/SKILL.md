@@ -1,5 +1,6 @@
 ---
 name: "implementing-mimecast-targeted-attack-protection"
+name_ar: "حماية Mimecast من الهجمات المستهدفة"
 description: >-
   Deploys and configures Mimecast Targeted Threat Protection (TTP) modules -- URL Protect (click-time URL rewriting/analysis), Attachment Protect (sandbox detonation), Impersonation Protect (BEC/whaling detection), and Internal Email Protect -- for Microsoft 365 or Google Workspace. Use when defending against phishing, spearphishing, or business email compromise, or configuring TTP policies in the Mimecast Administration Console.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - mimecast
   - targeted
@@ -17,10 +19,14 @@ examples:
   - Use implementing mimecast targeted attack protection for this task
   - Help me apply implementing mimecast targeted attack protection to my current project
 name_zh: "Mimecast 定向威胁防护"
+description_ar: "ينشر ويضبط وحدات Mimecast Targeted Threat Protection (TTP) — حماية URL (إعادة كتابة/تحليل URL وقت النقر)، وحماية المرفقات (تشغيل في صندوق رمل)، وحماية انتحال الهوية (كشف BEC/Whaling)، وحماية البريد الإلكتروني الداخلي — لـ Microsoft 365 أو Google Workspace. يُستخدم عند الدفاع ضد التصيد أو التصيد الموجه أو اختراق البريد الإلكتروني للأعمال، أو عند ضبط سياسات TTP في وحدة تحكم إدارة Mimecast."
 description_zh: "配置 Mimecast Targeted Threat Protection 的 URL Protect、Attachment Protect 沙箱、Impersonation Protect 与 Internal Email Protect，防定向钓鱼和 BEC。"
 examples_zh:
   - "在 Mimecast 后台开启 URL Protect 和附件沙箱，拦截针对财务的定向钓鱼"
   - "配好 Impersonation Protect，检测冒充高管的 BEC 邮件并自动隔离"
+examples_ar:
+  - "استخدم حماية Mimecast من الهجمات المستهدفة لهذه المهمة"
+  - "ساعدني في تطبيق حماية Mimecast من الهجمات المستهدفة على مشروعي الحالي"
 ---
 # Implementing Mimecast Targeted Attack Protection
 

@@ -1,5 +1,6 @@
 ---
 name: competitor-content-analyzer
+name_ar: "محلل محتوى المنافسين"
 description: >-
   Track competitor blog posts, whitepapers, and content strategy. Identify
   content gaps in your strategy.
@@ -9,6 +10,7 @@ license: MIT
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 tags:
   - competitor
   - content
@@ -17,11 +19,15 @@ examples:
   - Use competitor content analyzer for this task
   - Help me apply competitor content analyzer to my current project
 name_zh: "竞品内容分析"
+description_ar: "تتبّع منشورات مدونات المنافسين والأوراق البيضاء واستراتيجية المحتوى. حدد فجوات المحتوى في استراتيجيتك."
 description_zh: >-
   追踪竞品的博客文章、白皮书和内容策略，识别自身内容体系中的选题缺口与机会，并给出可执行的策略建议。
 examples_zh:
   - "分析一下竞品最近三个月发的博客，看看我们缺哪些选题"
   - "帮我追踪竞品的内容更新节奏，做一份内容差距报告"
+examples_ar:
+  - "استخدم محلل محتوى المنافسين لهذه المهمة"
+  - "ساعدني في تطبيق محلل محتوى المنافسين على مشروعي الحالي"
 ---
 
 # Competitor Content Analyzer

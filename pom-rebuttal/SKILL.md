@@ -1,5 +1,6 @@
 ---
 name: "pom-rebuttal"
+name_ar: "رد المؤلف POM"
 description: >-
   Use when drafting the revision and point-by-point response after a Production and Operations Management (POM) revise-and-resubmit — addressing the Department Editor and referees, splitting changes between the main paper and the e-companion, and respecting the 32-page cap. Drafts the response after revisions; it does not interpret the decision letter (pom-review-process).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - pom
   - rebuttal
@@ -15,10 +17,14 @@ examples:
   - Use pom rebuttal for this task
   - Help me apply pom rebuttal to my current project
 name_zh: "《Production and Operations Management》审稿回复"
+description_ar: "يُستخدم عند صياغة المراجعة والرد نقطة بنقطة بعد قرار المراجعة وإعادة التقديم في Production and Operations Management (POM) — مخاطبة محرر القسم والمحكمين، وتقسيم التغييرات بين الورقة الرئيسية والملحق الإلكتروني، واحترام سقف 32 صفحة. يصوغ الرد بعد المراجعات؛ ولا يفسر خطاب القرار (pom-review-process)."
 description_zh: "在《Production and Operations Management》（POM）修改重投后，给部门编辑和审稿人写逐条回复与修改说明：协调相互冲突的审稿要求，安排正文与在线 e-companion 的内容分配，并守住 32 页上限。先改稿再写信。"
 examples_zh:
   - "收到 POM 的 R&R，帮我把两位审稿人冲突的意见整理成给部门编辑的回复"
   - "POM 修改稿超过 32 页，帮我决定哪些内容移到 e-companion 并在回复里说明"
+examples_ar:
+  - "استخدم رد المؤلف POM لهذه المهمة"
+  - "ساعدني في تطبيق رد المؤلف POM على مشروعي الحالي"
 ---
 
 # R&R Response & Rebuttal (pom-rebuttal)

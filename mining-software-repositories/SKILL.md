@@ -1,5 +1,6 @@
 ---
 name: "mining-software-repositories"
+name_ar: "تعدين مستودعات البرمجيات"
 description: >-
   Use when targeting Mining Software Repositories (MSR) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for software analytics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - mining
   - software
@@ -16,10 +18,14 @@ examples:
   - Use mining software repositories for this task
   - Help me apply mining software repositories to my current project
 name_zh: "MSR 会议匹配"
+description_ar: "استخدمه عند استهداف Mining Software Repositories (MSR) أو تقرير ما إذا كانت مخطوطة علوم حاسوب تناسب هذه المنصة. يشفّر ملاءمة المؤتمر، والتأطير، ومعيار الأدلة، وفحوص دورة التقديم، وموقف الرد، ومخاطر الرفض المكتبي لتحليلات البرمجيات."
 description_zh: "评估软件仓库挖掘、开发者行为、实证方法与数据集方向的论文是否适合投 Mining Software Repositories（MSR）会议：从会议契合度、贡献定位、证据门槛、投稿流程和回复姿态到直接拒稿风险给出判断，要求数据集构建、效度威胁和可复现挖掘流程都扎实。"
 examples_zh:
   - "我这篇基于 GitHub 仓库历史做开发者行为分析的论文适不适合投 MSR？"
   - "帮我按 MSR 的标准检查数据集构建、效度威胁和复现流程是否够扎实"
+examples_ar:
+  - "استخدم تعدين مستودعات البرمجيات لهذه المهمة"
+  - "ساعدني في تطبيق تعدين مستودعات البرمجيات على مشروعي الحالي"
 ---
 
 # Mining Software Repositories (MSR)

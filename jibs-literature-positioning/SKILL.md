@@ -1,5 +1,6 @@
 ---
 name: "jibs-literature-positioning"
+name_ar: "تحديد الموقع في الأدبيات — JIBS"
 description: >-
   Use when positioning a Journal of International Business Studies (JIBS) manuscript within the international-business conversation — joining a live IB debate, problematizing rather than gap-spotting, and situating the work against the JIBS canon and adjacent IB outlets. Frames the conversation; it does not state the final contribution claim (jibs-contribution-framing).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jibs
   - literature
@@ -16,10 +18,14 @@ examples:
   - Use jibs literature positioning for this task
   - Help me apply jibs literature positioning to my current project
 name_zh: "《Journal of International Business Studies》文献定位"
+description_ar: "استخدمها عند تحديد موقع مخطوطة Journal of International Business Studies (JIBS) في الحوار حول الأعمال الدولية — الانضمام إلى جدال قائم في الأعمال الدولية، والتشكيك بدل البحث عن الفجوات، ووضع العمل مقابل قانون JIBS والمنافذ المجاورة. تؤطّر الحوار؛ ولا تذكر ادعاء المساهمة النهائي (jibs-contribution-framing)."
 description_zh: "把《Journal of International Business Studies》（JIBS）稿件放进国际商务学术对话：加入真实的 IB 争论，用问题化质疑代替“研究很少”式的找缺口，并与 JIBS 经典及邻近 IB 期刊对话。"
 examples_zh:
   - "我的引言还是“少有研究关注 X”这种找缺口写法，帮我改成问题化的 IB 定位"
   - "审稿人问我的文章如何与现有 IB 理论对话，帮我理清该加入哪场 IB 争论"
+examples_ar:
+  - "استخدم تحديد الموقع في الأدبيات — JIBS لهذه المهمة"
+  - "ساعدني في تطبيق تحديد الموقع في الأدبيات — JIBS على مشروعي الحالي"
 ---
 
 # Positioning in the IB Conversation (jibs-literature-positioning)

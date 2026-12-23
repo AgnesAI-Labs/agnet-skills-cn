@@ -1,5 +1,6 @@
 ---
 name: "international-conference-on-automated-planning-and-scheduling"
+name_ar: "المؤتمر الدولي للتخطيط والجدولة الآليين"
 description: >-
   Use when targeting International Conference on Automated Planning and Scheduling (ICAPS) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for planning and scheduling.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - international
   - conference
@@ -18,10 +20,14 @@ examples:
   - Use international conference on automated planning and scheduling for this task
   - Help me apply international conference on automated planning and scheduling to my current project
 name_zh: "ICAPS 会议匹配"
+description_ar: "استخدمه عند الاستهداف في المؤتمر الدولي للتخطيط والجدولة الآليين (ICAPS) أو عند تقرير مدى ملاءمة مخطوطة علوم حاسوب لهذه المنصة. يرمّز ملاءمة المؤتمر وتأطيره ومستوى الأدلة وفحوص دورة التقديم ونهج الرد على المراجعات ومخاطر الرفض الأولي للتخطيط والجدولة."
 description_zh: "判断自动规划、调度、搜索、时序推理和决策过程论文是否适合投 ICAPS：要求形式化问题结构与实证或理论规划器证据，并给出会议定位、周期核查和直接拒稿风险判断。"
 examples_zh:
   - "我的时序规划算法论文适合投 ICAPS 吗？"
   - "按 ICAPS 的标准帮我评估这篇调度求解器的形式化贡献和实验证据"
+examples_ar:
+  - "استخدم المؤتمر الدولي للتخطيط والجدولة الآليين لهذه المهمة"
+  - "ساعدني في تطبيق المؤتمر الدولي للتخطيط والجدولة الآليين على مشروعي الحالي"
 ---
 
 # International Conference on Automated Planning and Scheduling (ICAPS)

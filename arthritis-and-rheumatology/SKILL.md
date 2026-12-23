@@ -1,5 +1,6 @@
 ---
 name: "arthritis-and-rheumatology"
+name_ar: "Arthritis & Rheumatology"
 description: >-
   Use when targeting Arthritis & Rheumatology or deciding whether a rheumatology/autoimmune-disease study fits this venue. Encodes the journal's fit, the clinical-trial/observational and basic-translational evidence bar, reporting-guideline and registration requirements, ACR/Wiley house style, official-submission re-check, and desk-reject heuristics. Venue-fit aid only, not clinical advice.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - arthritis
   - rheumatology
@@ -15,10 +17,14 @@ examples:
   - Use arthritis and rheumatology for this task
   - Help me apply arthritis and rheumatology to my current project
 name_zh: "《Arthritis & Rheumatology》期刊匹配"
+description_ar: "يُستخدم عند استهداف Arthritis & Rheumatology أو تحديد ما إذا كانت دراسة روماتيزم/أمراض المناعة الذاتية تناسب هذا المنبر. يضم معايير الملاءمة للمجلة ومعيار الأدلة للتجارب السريرية/الرصدية والأساسية الانتقالية ومتطلبات الإبلاغ والتسجيل وأسلوب ACR/Wiley وإعادة التحقق الرسمية قبل التقديم واستدلالات الرفض المكتبي. أداة لملاءمة المنبر فقط، وليست استشارة سريرية."
 description_zh: "判断风湿病或自身免疫疾病研究是否适合投《Arthritis & Rheumatology》（ACR 旗舰刊）：覆盖临床试验、观察性研究和基础转化研究，以及报告指南、试验注册、ACR/Wiley 写作格式、投稿前官方核对和初审拒稿风险；仅做选刊匹配，不提供临床建议。"
 examples_zh:
   - "我这篇单中心类风湿关节炎回顾队列投 Arthritis & Rheumatology 够不够分量？"
   - "帮我看这篇狼疮机制研究符不符合 ACR 旗舰刊的范围和报告规范要求"
+examples_ar:
+  - "استخدم Arthritis & Rheumatology لهذه المهمة"
+  - "ساعدني في تطبيق Arthritis & Rheumatology على مشروعي الحالي"
 ---
 
 # Arthritis & Rheumatology (arthritis-and-rheumatology)

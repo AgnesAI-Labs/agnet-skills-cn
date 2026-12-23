@@ -1,5 +1,6 @@
 ---
 name: "mobisys-writing-style"
+name_ar: "أسلوب كتابة MobiSys"
 description: >-
   Use when revising a MobiSys paper for a mobile-systems first page, the pain → system-design → on-device-evidence arc, 12-page double-column compression, single-blind conventions (named authors, natural self-citation, LLM-text disclosure), and claims disciplined by measured latency, energy, memory, and thermal budgets rather than superlatives, so the draft survives systems-and-services reviewers.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - mobisys
   - style
@@ -15,10 +17,14 @@ examples:
   - Use mobisys writing style for this task
   - Help me apply mobisys writing style to my current project
 name_zh: "MobiSys 写作规范"
+description_ar: "استخدمه عند مراجعة ورقة MobiSys لصفحة أولى في أنظمة الهواتف، وقوس الألم ← تصميم النظام ← الدليل على الجهاز، وضغط الـ12 صفحة بعمودين، وأعراف التعمية الأحادية (مؤلفون مسمّون، استشهاد ذاتي طبيعي، إفصاح نص LLM)، وادعاءات منضبطة بالكمون والطاقة والذاكرة وميزانيات الحرارة المقاسة لا بالصفات المطلقة، ليصمد المسودة أمام مراجعي الأنظمة والخدمات."
 description_zh: "按 MobiSys 风格修改论文：第一页讲清移动系统的端侧痛点，按 pain→系统设计→端侧证据展开，把 12 页双栏正文写紧凑，遵守单盲惯例（署名作者、自然自引、披露 LLM 生成文字），并用实测的延迟、能耗、内存和热预算约束表述。"
 examples_zh:
   - "帮我把这篇 MobiSys 稿件的首段改成从端侧痛点到系统机制和实测收益的写法"
   - "MobiSys 是单盲，帮我把自引改成自然的 first-person 表达并补上 LLM 使用声明"
+examples_ar:
+  - "استخدم أسلوب كتابة MobiSys لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب كتابة MobiSys على مشروعي الحالي"
 ---
 
 # MobiSys Writing Style

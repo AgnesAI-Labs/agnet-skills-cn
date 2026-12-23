@@ -1,5 +1,6 @@
 ---
 name: "telnyx-email-curl"
+name_ar: "البريد الإلكتروني — REST API (curl)"
 description: >-
   Send transactional email, batch sends, scheduled delivery, templates, email validation, and track delivery events. Use for notifications, alerts, and automated email workflows.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - email
@@ -16,10 +18,14 @@ examples:
   - Use telnyx email curl for this task
   - Help me apply telnyx email curl to my current project
 name_zh: "Telnyx 事务邮件发送（cURL）"
+description_ar: "أرسل بريدًا معامليًا، ودفعات، وتسليمًا مجدولًا، وقوالب، وتحققًا من البريد، وتتبّع أحداث التسليم. استخدمه للإشعارات والتنبيهات وسير عمل البريد الآلي."
 description_zh: "通过 curl 调用 Telnyx 邮件 REST API（/v2/email_messages）发送事务邮件，支持批量发送、定时投递、模板、邮箱地址校验，并跟踪投递事件。"
 examples_zh:
   - "用 curl 调 Telnyx 邮件接口给用户发一封带模板的通知邮件"
   - "用 curl 查一下已发送邮件的投递状态和事件"
+examples_ar:
+  - "استخدم البريد الإلكتروني — REST API (curl) لهذه المهمة"
+  - "ساعدني في تطبيق البريد الإلكتروني — REST API (curl) على مشروعي الحالي"
 ---
 
 # Telnyx Email - curl

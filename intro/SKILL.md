@@ -1,5 +1,6 @@
 ---
 name: intro
+name_ar: "مقدمة المدونة"
 description: >-
   Write short, Semrush-style blog post intros with journey teasers, practical
   relevance, and reader intent matching. Use when the user asks for /intro, a
@@ -11,17 +12,22 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - intro
 examples:
   - Use intro for this task
   - Help me apply intro to my current project
 name_zh: "博客引言撰写"
+description_ar: "اكتب مقدمات قصيرة لمقالات المدونات بأسلوب Semrush، مع تشويق للرحلة، وصلة عملية، ومطابقة نية القارئ. استخدمه عندما يطلب المستخدم /intro، أو مقدمة مدونة، أو فقرة افتتاحية، أو صدر مقال، أو مقدمة قائمة، أو نص جذب لمنشور."
 description_zh: >-
   以 Semrush 风格撰写简短的博客开篇段落，结合内容旅程预告、实用性和搜索意图匹配，适用于列表文、指南、定义类文章等。
 examples_zh:
   - "给这篇「21 个最佳搜索引擎」列表文写一段吸引人的开头"
   - "帮我的反向图片搜索教程写个导入段落"
+examples_ar:
+  - "استخدم مقدمة المدونة لهذه المهمة"
+  - "ساعدني في تطبيق مقدمة المدونة على مشروعي الحالي"
 ---
 
 # Blog intro writer

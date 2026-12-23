@@ -1,5 +1,6 @@
 ---
 name: agent-sandbox
+name_ar: "صندوق رمل الوكلاء"
 description: >-
   Run AI agent code safely in isolated sandboxes with resource limits, audit
   trails, and kill switches. Use when someone asks to "sandbox my agent", "run
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - sandbox
   - security
@@ -24,11 +26,15 @@ examples:
   - Use agent sandbox for this task
   - Help me apply agent sandbox to my current project
 name_zh: "智能体沙箱隔离"
+description_ar: "يشغّل شيفرة وكيل الذكاء الاصطناعي بأمان في صناديق رمل معزولة مع حدود موارد ومسارات تدقيق ومفاتيح إيقاف. يُستخدم عندما يطلب أحد «عزل وكيلي في صندوق رمل» أو «تشغيل شيفرة الوكيل بأمان» أو «إضافة حواجز أمان لوكيل الذكاء الاصطناعي» أو «عزل تنفيذ الوكيل» أو «تدقيق إجراءات الوكيل» أو «منع الوكيل من حذف الملفات» أو «تقييد صلاحيات الوكيل» أو «إضافة ضوابط سلامة لوكيل برمجة بالذكاء الاصطناعي». يغطي عزل Docker، وقيود نظام الملفات، وسياسات الشبكة، وقفل الموارد، وتسجيل التدقيق الشامل."
 description_zh: >-
   为 AI 智能体代码提供隔离执行环境，通过文件系统限制、网络策略、资源限制、审计日志和紧急停止开关防止误删文件、覆盖生产配置或泄露密钥。涵盖命令守卫与 Docker 容器等多层隔离方案。
 examples_zh:
   - "给这个会改代码的编码智能体加上文件访问限制和命令拦截"
   - "用 Docker 隔离运行这段不受信任的智能体生成代码，并记录所有操作"
+examples_ar:
+  - "استخدم صندوق رمل الوكلاء لهذه المهمة"
+  - "ساعدني في تطبيق صندوق رمل الوكلاء على مشروعي الحالي"
 ---
 
 # Agent Sandbox

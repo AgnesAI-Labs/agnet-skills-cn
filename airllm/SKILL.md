@@ -1,5 +1,6 @@
 ---
 name: airllm
+name_ar: "AirLLM"
 description: >-
   AirLLM runs very large open language models on a small GPU (or a CPU) by
   loading the model one layer at a time from disk instead of holding it all in
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - airllm
   - local-llm
@@ -24,11 +26,15 @@ examples:
   - Use airllm for this task
   - Help me apply airllm to my current project
 name_zh: "AirLLM 低显存推理"
+description_ar: "يشغّل AirLLM نماذج لغوية مفتوحة ضخمة جدًا على GPU صغير (أو CPU) بتحميل النموذج طبقةً تلو الأخرى من القرص بدل إبقائه كله في الذاكرة، مقابل توليد بطيء. يُستخدم عندما يريد المستخدم تشغيل نموذج Hugging Face بحجم 70B أو أكبر محليًا بذاكرة VRAM سعة 4-12 GB، أو يسأل كيف يدخل نموذجًا لا يتسع في ذاكرة GPU، أو يقول «airllm» أو «layer-by-layer inference» أو «run Llama 70B on a small GPU» أو «offline batch answers from a big model»."
 description_zh: >-
   AirLLM 通过将大模型权重按层拆分到磁盘、推理时逐层加载进显存的方式，让 70B 甚至更大的 Hugging Face 模型能在 4–12GB 显存或 CPU 上运行，代价是生成速度较慢。
 examples_zh:
   - "帮我用 AirLLM 在 8GB 显存的显卡上本地跑 Llama 70B 做离线批量分类"
   - "先用一个小模型测试 AirLLM 的逐层推理环境是否正常，再换大模型"
+examples_ar:
+  - "استخدم AirLLM لهذه المهمة"
+  - "ساعدني في تطبيق AirLLM على مشروعي الحالي"
 ---
 
 # AirLLM — run models bigger than your GPU, one layer at a time

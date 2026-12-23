@@ -1,17 +1,23 @@
 ---
 name: release-openclaw-maintainer
+name_ar: "مشرف إصدار OpenClaw"
 name_zh: "OpenClaw 发布管理"
+description_ar: "إدارة إصدار واحد من OpenClaw أو تنسيق مسؤولي الإصدار عبر القنوات التجريبية والمستقرة والمستقرة الممتدة: التحضير، وتتبع إدراج الإصلاحات، وتوجيه الإصلاحات العاجلة، والنشر، والتسليم، والإغلاق."
 description: "Manage one OpenClaw release or orchestrate release owners across beta, stable, and extended-stable: preparation, fix-inclusion tracing, hotfix routing, publication, handoff, and closeout."
 description_zh: "管理一次 OpenClaw 发布，或跨 beta/stable/extended-stable 编排各发布负责人：准备、修复合入追踪、hotfix 路由、发布、交接与收尾。做发布操作（非日常开发）时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Manage this OpenClaw release end to end"
   - "Route the hotfix into the release"
 examples_zh:
   - "端到端管理这次 OpenClaw 发布"
   - "把 hotfix 路由进这次发布"
+examples_ar:
+  - "أدر إصدار OpenClaw هذا من البداية إلى النهاية"
+  - "وجّه الإصلاح العاجل إلى الإصدار"
 author: OpenClaw
 version: 1.0.0
 tags:

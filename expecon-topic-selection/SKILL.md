@@ -1,5 +1,6 @@
 ---
 name: "expecon-topic-selection"
+name_ar: "اختيار موضوع ExpEcon"
 description: >-
   Use when deciding whether a question is a method-defined fit for an Experimental Economics (ExpEcon) manuscript and which treatment contrast to build it around. Frames the fit decision; it does not invent results or citations.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - expecon
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use expecon topic selection for this task
   - Help me apply expecon topic selection to my current project
 name_zh: "《Experimental Economics》选题定位"
+description_ar: "يُستخدم عند تقرير ما إذا كان سؤال ما يناسب مخطوطة Experimental Economics (ExpEcon) بحكم المنهج، وأي تباين معالجة يُبنى حوله. يؤطر قرار الملاءمة؛ ولا يختلق نتائج أو اقتباسات."
 description_zh: "判断一个经济学问题是否适合以实验方法投 ExpEcon，以及应围绕哪组处理对照来构建：该刊以方法为先，要求设计本身能回答因果行为问题并教会领域新东西。"
 examples_zh:
   - "我有个慈善捐赠的问题，用实验做适合投 Experimental Economics 吗？"
   - "这个选题该设计成 pre-registration 还是 Registered Report？"
+examples_ar:
+  - "استخدم اختيار موضوع ExpEcon لهذه المهمة"
+  - "ساعدني في تطبيق اختيار موضوع ExpEcon على مشروعي الحالي"
 ---
 
 # Topic Selection (expecon-topic-selection)

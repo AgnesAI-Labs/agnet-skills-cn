@@ -1,5 +1,6 @@
 ---
 name: schema-versioning
+name_ar: "إصدارات مخطط قاعدة البيانات"
 description: >-
   Set up and manage database schema versioning with migration files, automated
   rollback capabilities, and CI/CD integration. Use when you need to version
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - database
   - migrations
@@ -23,11 +25,15 @@ examples:
   - Use schema versioning for this task
   - Help me apply schema versioning to my current project
 name_zh: "数据库 Schema 版本控制"
+description_ar: "يُعدّ ويدير إصدارات مخطط قاعدة البيانات عبر ملفات الترحيل وإمكانات التراجع الآلي والتكامل مع CI/CD. يُستخدم عند الحاجة إلى إصدار تغييرات قاعدة البيانات أو توليد ملفات ترحيل من فروق المخطط أو التراجع الآمن عن عمليات نشر فاشلة أو تدقيق سجل المخطط. كلمات مفتاحية: ترحيل، تغيير المخطط، تراجع، إصدارات قاعدة البيانات، ALTER TABLE، Prisma migrate، Knex migrations، Flyway، Liquibase."
 description_zh: >-
   建立数据库 Schema 版本管理工作流，生成时间戳迁移文件、用影子数据库测试、集成 CI/CD，并支持安全回滚和审计迁移历史，兼容 Prisma、Knex、Flyway 等工具。
 examples_zh:
   - "给这个项目配置 Prisma Migrate 并生成一个添加字段的迁移文件"
   - "帮我写一个可安全回滚的加列并回填数据的迁移方案"
+examples_ar:
+  - "استخدم إصدارات مخطط قاعدة البيانات لهذه المهمة"
+  - "ساعدني في تطبيق إصدارات مخطط قاعدة البيانات على مشروعي الحالي"
 ---
 
 # Schema Versioning

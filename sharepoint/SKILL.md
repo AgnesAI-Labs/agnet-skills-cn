@@ -1,5 +1,6 @@
 ---
 name: sharepoint
+name_ar: "SharePoint"
 description: >-
   Build integrations with SharePoint Online for document management, site
   automation, and intranet development. Use when someone asks to "integrate with
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
+category_name_ar: "إنتاجية المكتب"
 tags:
   - sharepoint
   - microsoft-365
@@ -24,11 +26,15 @@ examples:
   - Use sharepoint for this task
   - Help me apply sharepoint to my current project
 name_zh: "SharePoint 集成开发"
+description_ar: "بناء تكاملات مع SharePoint Online لإدارة المستندات وأتمتة المواقع وتطوير الإنترانت. استخدمه عندما يطلب أحد «integrate with SharePoint» أو «upload files to SharePoint» أو «manage SharePoint lists» أو «create SharePoint site» أو «automate SharePoint» أو «search SharePoint documents» أو «SharePoint API» أو «SharePoint permissions». يغطي Graph API للمواقع والقوائم ومكتبات المستندات وعمليات الملفات والبحث والأذونات وتطوير SharePoint Framework (SPFx)."
 description_zh: >-
   构建 SharePoint Online 集成，实现文档管理、站点自动化、列表操作和内部网站开发，覆盖 Microsoft Graph API、SharePoint REST API、搜索、权限管理和 SPFx 开发。
 examples_zh:
   - "写个脚本每月把生成的 PDF 报告上传到 SharePoint 的 Reports 文档库"
   - "用 SharePoint 列表搭一个项目跟踪器并配置访问权限"
+examples_ar:
+  - "استخدم SharePoint لهذه المهمة"
+  - "ساعدني في تطبيق SharePoint على مشروعي الحالي"
 ---
 
 # SharePoint

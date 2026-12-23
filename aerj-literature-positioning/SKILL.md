@@ -1,5 +1,6 @@
 ---
 name: "aerj-literature-positioning"
+name_ar: "تحديد موقع الأدبيات AERJ"
 description: >-
   Use when positioning an American Educational Research Journal (AERJ) manuscript in the literature. AERJ readers span the whole field, so the paper must engage the literatures a general education-research audience expects and speak past its own subfield. Builds the positioning argument; it does not write the literature review for you.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - aerj
   - literature
@@ -16,10 +18,14 @@ examples:
   - Use aerj literature positioning for this task
   - Help me apply aerj literature positioning to my current project
 name_zh: "《American Educational Research Journal》文献定位"
+description_ar: "يُستخدم عند تحديد موقع مخطوطة American Educational Research Journal (AERJ) في الأدبيات. يمتد قرّاء AERJ على المجال كله، لذا يجب أن تتناول الورقة الأدبيات التي يتوقعها جمهور أبحاث التعليم العام وأن تتجاوز مجالها الفرعي. يبني حجة التموقع؛ ولا يكتب مراجعة الأدبيات لك."
 description_zh: "帮助《American Educational Research Journal》（AERJ）稿件面向整片教育研究领域定位：梳理领域争论与空白，连通政策、组织、公平及学习、教学、发展等读者期待的文献，而不是只和本子领域对话。"
 examples_zh:
   - "审稿人说我只跟小圈子对话，帮我重写引言让 AERJ 全体读者都能进入对话"
   - "怎么组织文献综述才能既覆盖政策文献又覆盖学习科学文献？"
+examples_ar:
+  - "استخدم تحديد موقع الأدبيات AERJ لهذه المهمة"
+  - "ساعدني في تطبيق تحديد موقع الأدبيات AERJ على مشروعي الحالي"
 ---
 
 # Literature Positioning (aerj-literature-positioning)

@@ -1,5 +1,6 @@
 ---
 name: fastapi
+name_ar: "تطوير API بـ FastAPI"
 description: >-
   FastAPI is a Python web framework for building HTTP and WebSocket APIs from
   type-annotated functions, with request validation by Pydantic and automatic
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - python
   - api
@@ -24,11 +26,15 @@ examples:
   - Use fastapi for this task
   - Help me apply fastapi to my current project
 name_zh: "FastAPI Web 框架"
+description_ar: "FastAPI إطار ويب بايثون لبناء HTTP وWebSocket APIs من دوال معلّمة بالنمط، مع تحقق من الطلبات عبر Pydantic وتوثيق OpenAPI تلقائي على /docs. استخدم هذه المهارة لإنشاء مشروع FastAPI، وتعريف المسارات ومخططات Pydantic، واستخدام Depends لحقن الاعتماديات ومعاملات Annotated، وإضافة ترويسات المصادقة والمهام الخلفية والوسائط، وبدء lifespan، وWebSockets، والاختبارات عبر TestClient أو httpx، وتشغيل التطبيق عبر fastapi CLI."
 description_zh: >-
   使用 FastAPI 基于类型注解构建 HTTP 和 WebSocket API，涵盖 Pydantic 校验、自动 OpenAPI 文档、依赖注入、后台任务、中间件和测试。
 examples_zh:
   - "用 FastAPI 写一个产品 CRUD 接口，定义 Pydantic 模型并自动生成文档"
   - "给这些路由加一个 API Key 依赖来做鉴权，并补充 TestClient 测试"
+examples_ar:
+  - "استخدم تطوير API بـ FastAPI لهذه المهمة"
+  - "ساعدني في تطبيق تطوير API بـ FastAPI على مشروعي الحالي"
 ---
 
 # FastAPI

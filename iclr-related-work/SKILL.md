@@ -1,5 +1,6 @@
 ---
 name: "iclr-related-work"
+name_ar: "أعمال ICLR ذات الصلة"
 description: >-
   Use when positioning an ICLR paper against prior work, concurrent OpenReview submissions, arXiv papers, benchmark lineages, and adjacent learning-representation claims. Use when a reviewer cites a paper you missed, when a public comment disputes your novelty, or when separating "shares a component with" from "solves the same representation-learning problem" so the claim survives permanent public scrutiny.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - iclr
   - related
@@ -16,10 +18,14 @@ examples:
   - Use iclr related work for this task
   - Help me apply iclr related work to my current project
 name_zh: "ICLR 相关工作"
+description_ar: "استخدمه عند تموضع ورقة ICLR مقابل الأعمال السابقة والتقديمات المتزامنة على OpenReview وأوراق arXiv وسلالات المعايير وادعاءات تمثيل التعلم المجاورة. استخدمه عندما يستشهد مراجع بورقة فاتتك، أو عندما يعترض تعليق عام على أصالتك، أو عند فصل «يتشارك مكوّنًا مع» عن «يحل مشكلة تمثيل التعلم نفسها» ليبقى الادعاء أمام الفحص العام الدائم."
 description_zh: "把 ICLR 论文放进近期工作、同期 OpenReview 投稿、arXiv 论文和基准谱系中定位：区分共享组件与解决同一个表示学习问题，回应审稿人漏引的质疑与公开讨论中的新颖性质疑，让新颖性声明经得起永久公开记录的检验。"
 examples_zh:
   - "审稿人说我的方法和某篇 arXiv 同期工作很像，帮我在 ICLR 回复和相关工作里把区别说清"
   - "帮我梳理 ICLR 投稿的相关工作，补上最近的 OpenReview 和 arXiv 竞品"
+examples_ar:
+  - "استخدم أعمال ICLR ذات الصلة لهذه المهمة"
+  - "ساعدني في تطبيق أعمال ICLR ذات الصلة على مشروعي الحالي"
 ---
 
 # ICLR Related Work

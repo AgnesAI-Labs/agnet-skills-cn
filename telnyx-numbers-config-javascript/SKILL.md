@@ -1,5 +1,6 @@
 ---
 name: "telnyx-numbers-config-javascript"
+name_ar: "تهيئة الأرقام — JavaScript SDK"
 description: >-
   Configure phone number settings including caller ID, call forwarding, messaging enablement, and connection assignments. This skill provides JavaScript SDK examples.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - numbers
@@ -17,10 +19,14 @@ examples:
   - Use telnyx numbers config javascript for this task
   - Help me apply telnyx numbers config javascript to my current project
 name_zh: "Telnyx 号码配置（JavaScript）"
+description_ar: "هيّئ إعدادات أرقام الهاتف بما في ذلك معرّف المتصل، وتحويل المكالمات، وتفعيل المراسلة، وتعيينات الاتصال. توفّر هذه المهارة أمثلة JavaScript SDK."
 description_zh: "使用 Telnyx JavaScript SDK 修改电话号码设置：主叫号码显示（caller ID）、呼叫转移、消息功能开关以及连接（connection）的绑定与更换，含客户端初始化、API Key 配置与错误处理。"
 examples_zh:
   - "用 JavaScript SDK 把这个号码的主叫显示改成公司总机并设置呼叫转移"
   - "用 JavaScript SDK，给号码开启消息功能并重新绑定到新的连接"
+examples_ar:
+  - "استخدم تهيئة الأرقام — JavaScript SDK لهذه المهمة"
+  - "ساعدني في تطبيق تهيئة الأرقام — JavaScript SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

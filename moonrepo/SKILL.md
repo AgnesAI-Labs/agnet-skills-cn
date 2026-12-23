@@ -1,5 +1,6 @@
 ---
 name: moonrepo
+name_ar: "moonrepo"
 description: >-
   Runs and caches tasks across a monorepo with moonrepo (moon): a Rust-based
   build system that reads the project dependency graph, orders tasks, skips
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - monorepo
   - build-system
@@ -24,11 +26,15 @@ examples:
   - Use moonrepo for this task
   - Help me apply moonrepo to my current project
 name_zh: "moonrepo 任务构建"
+description_ar: "يشغّل ويخزّن المهام عبر المستودع الأحادي باستخدام moonrepo (moon): نظام بناء مكتوب بـ Rust يقرأ رسم تبعيات المشروع، ويرتّب المهام، ويتخطى العمل غير المتغير، ويثبّت سلاسل الأدوات مثل Node.js وpnpm، ويشغّل المهام المتأثرة فقط في CI. استخدمه عندما يطلب شخص «إدارة مستودع أحادي» أو «moonrepo» أو «مشغّل مهام للمستودع الأحادي» أو «أسرع من Turborepo» أو «نظام بناء برسم تبعيات» أو «الترحيل من Turborepo». يغطي تهيئة moon v2 والمهام والتخزين المؤقت وCI."
 description_zh: >-
   使用 Rust 编写的 moon 构建系统在 monorepo 中运行和缓存任务，读取项目依赖图按序执行、跳过未变更工作、通过 proto 固定 Node.js 和 pnpm 等工具链，并在 CI 中只运行受影响任务。
 examples_zh:
   - "帮我用 moonrepo 初始化这个 monorepo，固定 Node.js 和 pnpm 工具链版本"
   - "把这个项目从 Turborepo 迁移到 moon，配置任务缓存和 CI 只跑受影响任务"
+examples_ar:
+  - "استخدم moonrepo لهذه المهمة"
+  - "ساعدني في تطبيق moonrepo على مشروعي الحالي"
 ---
 
 # moonrepo

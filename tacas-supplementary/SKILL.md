@@ -1,5 +1,6 @@
 ---
 name: "tacas-supplementary"
+name_ar: "الملاحق في TACAS"
 description: >-
   Use when deciding what belongs in a TACAS (ETAPS) paper body versus its appendix, supplementary website, and artifact, covering the 16-page (or 6-page) llncs.cls budget that excludes references and appendix, the rule that decision-critical content stays in the reviewed pages, category-appropriate anonymity of supplementary material, and how to split a verification paper between body, appendix, and a mandatory-or-voluntary artifact.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - tacas
   - supplementary
@@ -15,10 +17,14 @@ examples:
   - Use tacas supplementary for this task
   - Help me apply tacas supplementary to my current project
 name_zh: "TACAS 补充材料"
+description_ar: "استخدمه عند تقرير ما ينتمي إلى متن ورقة TACAS (ETAPS) مقابل ملحقها وموقعها التكميلي ومخرجاتها، ويغطي ميزانية llncs.cls من 16 صفحة (أو 6 صفحات) التي تستثني المراجع والملحق، وقاعدة بقاء المحتوى الحاسم للقرار في الصفحات المراجَعة، وإخفاء هوية المواد التكميلية بما يناسب الفئة، وكيفية تقسيم ورقة التحقق بين المتن والملحق ومخرجات إلزامية أو طوعية."
 description_zh: "决定 TACAS（ETAPS）论文正文、附录、补充网站与制品之间的内容分配：核对 16 页或 6 页 llncs.cls 篇幅不含参考文献与附录、决定录用的内容必须留在受审页内、补充材料按类别匿名，以及验证论文如何拆分。"
 examples_zh:
   - "帮我分一下 TACAS 论文哪些内容放正文、哪些放附录和制品，别把关键证据放进补充"
   - "TACAS 的 16 页限制不含附录，我的补充网站和附录该怎么安排"
+examples_ar:
+  - "استخدم الملاحق في TACAS لهذه المهمة"
+  - "ساعدني في تطبيق الملاحق في TACAS على مشروعي الحالي"
 ---
 
 # TACAS Supplementary

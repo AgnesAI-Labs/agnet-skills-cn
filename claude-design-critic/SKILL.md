@@ -1,5 +1,6 @@
 ---
 name: claude-design-critic
+name_ar: "ناقد التصميم Claude"
 description: >-
   Audit a website or UI and de-AI it — find the patterns that make it look
   template-generated (in both design and copy) and return specific, prioritized
@@ -13,6 +14,7 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - claude
   - design
@@ -21,11 +23,15 @@ examples:
   - Use claude design critic for this task
   - Help me apply claude design critic to my current project
 name_zh: "UI 设计去 AI 化评审"
+description_ar: "تدقيق موقع أو واجهة وإزالة طابع AI — العثور على الأنماط التي تجعله يبدو مولّدًا من قالب (في التصميم والنص معًا) وإرجاع إصلاحات محددة مرتبة بالأولوية تدفعه نحو تحريري وفاخر ومصنوع بشريًا. يراجع التخطيط واللون والخط والتباعد والحركة وإمكانية الوصول والكلمات. تُستخدم بعد بناء أو توليد أي واجهة أمامية، أو عندما يبدو الموقع «جيدًا لكنه عام» ولا تستطيع تحديد السبب."
 description_zh: >-
   审查网站或 UI 的设计与文案，找出让页面显得像模板生成的模式，并从布局、配色、字体、间距、动效、无障碍和文案维度给出按优先级排序的改进建议。
 examples_zh:
   - "这个落地页看起来还行但很平庸，帮我找出哪里像 AI 生成的"
   - "把生成的首页做一次去 AI 化评审，重点看看文案和排版"
+examples_ar:
+  - "استخدم ناقد التصميم Claude لهذه المهمة"
+  - "ساعدني في تطبيق ناقد التصميم Claude على مشروعي الحالي"
 ---
 
 # Claude Design Critic

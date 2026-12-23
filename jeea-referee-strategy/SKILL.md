@@ -1,5 +1,6 @@
 ---
 name: "jeea-referee-strategy"
+name_ar: "استراتيجية المحكمين — JEEA"
 description: >-
   Use when anticipating referee and co-editor objections for a Journal of the European Economic Association (JEEA) manuscript, or calibrating desk-reject risk and timeline expectations. Plans the defense and expectations; it does not draft the response letter (use jeea-rebuttal after a decision).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jeea
   - referee
@@ -16,10 +18,14 @@ examples:
   - Use jeea referee strategy for this task
   - Help me apply jeea referee strategy to my current project
 name_zh: "《Journal of the European Economic Association》审稿人策略"
+description_ar: "استخدمها عند توقع اعتراضات المحكمين والمحررين المشاركين لمخطوطة Journal of the European Economic Association (JEEA)، أو معايرة خطر الرفض المكتبي وتوقعات الجدول الزمني. تخطط للدفاع والتوقعات؛ ولا تصوغ خطاب الرد (استخدم jeea-rebuttal بعد القرار)."
 description_zh: "在投稿前预判《Journal of the European Economic Association》的共同主编与审稿人最可能提出的质疑，评估初审退稿风险和审稿周期，规划哪些内容提前在正文化解、哪些留到回复信处理。"
 examples_zh:
   - "投稿 JEEA 之前，帮我站在审稿人角度列出最可能被攻击的点"
   - "这篇稿子被 JEEA 直接拒稿的风险大吗？该怎么提前防范"
+examples_ar:
+  - "استخدم استراتيجية المحكمين — JEEA لهذه المهمة"
+  - "ساعدني في تطبيق استراتيجية المحكمين — JEEA على مشروعي الحالي"
 ---
 
 # Referee Strategy (jeea-referee-strategy)

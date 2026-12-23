@@ -1,5 +1,6 @@
 ---
 name: "prx-quantum"
+name_ar: "PRX Quantum"
 description: >-
   Use when targeting PRX Quantum or deciding whether a quantum information science or quantum technology manuscript fits this APS open-access flagship venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - prx
   - quantum
@@ -15,10 +17,14 @@ examples:
   - Use prx quantum for this task
   - Help me apply prx quantum to my current project
 name_zh: "《PRX Quantum》选刊定位"
+description_ar: "يُستخدم عند الاستهداف PRX Quantum أو تقرير ما إذا كانت مخطوطة علوم المعلومات الكمية أو تكنولوجيا الكم تناسب هذه المنصة العلمية الرائدة المفتوحة الوصول من APS. يشفّر ملاءمة المجلة وتأطيرها ومعيار الطريقة والأدلة وأسلوبها الداخلي وإعادة التحقق الرسمي عند الإرسال واستدلالات الرفض المكتبي."
 description_zh: "判断量子信息科学或量子技术论文是否适合 APS 开放获取旗舰刊 PRX Quantum：聚焦量子计算、量子通信、量子传感和量子技术物理的基础与应用高影响力研究，定位比 Physical Review X 更专注量子生态。技能帮助你评估契合度、组织叙事框架、对照方法与证据门槛、核对体例，并预判直接拒稿风险。"
 examples_zh:
   - "我这篇量子纠错论文适合投 PRX Quantum 吗，帮我评估重要性和期刊匹配"
   - "帮我按 PRX Quantum 的偏好重组这篇量子传感论文的框架和贡献陈述"
+examples_ar:
+  - "استخدم PRX Quantum لهذه المهمة"
+  - "ساعدني في تطبيق PRX Quantum على مشروعي الحالي"
 ---
 
 # PRX Quantum (prx-quantum)

@@ -1,5 +1,6 @@
 ---
 name: "detecting-cloud-threats-with-guardduty"
+name_ar: "كشف التهديدات السحابية بـ GuardDuty"
 description: >-
   'Deploy and operationalize Amazon GuardDuty, covering protection plans for S3, EKS, EC2 runtime monitoring, and Lambda, interpreting finding severity, and building automated response with EventBridge and Lambda. Use when establishing threat detection for AWS accounts, investigating findings on compromised instances or credential abuse, or building automated incident-response playbooks. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - cloud
   - threats
@@ -16,10 +18,14 @@ examples:
   - Use detecting cloud threats with guardduty for this task
   - Help me apply detecting cloud threats with guardduty to my current project
 name_zh: "Amazon GuardDuty 云威胁检测"
+description_ar: "انشر Amazon GuardDuty وفعّله، بما يغطي خطط الحماية لـ S3 وEKS ومراقبة وقت التشغيل في EC2 وLambda، وتفسير خطورة النتائج، وبناء استجابة آلية باستخدام EventBridge وLambda. استخدمها عند إنشاء كشف التهديدات لحسابات AWS، أو التحقيق في نتائج على مثيلات مخترقة أو إساءة استخدام بيانات اعتماد، أو بناء كتب استجابة آلية للحوادث."
 description_zh: "部署并运营 Amazon GuardDuty，开启 S3、EKS、EC2 运行时监控和 Lambda 等保护计划，解读发现严重级别，并用 EventBridge 和 Lambda 搭建自动化响应和事件处置流程。"
 examples_zh:
   - "帮我在新 AWS 账户上启用 GuardDuty 的 S3、EKS 和 EC2 运行时监控"
   - "用 EventBridge 和 Lambda 为 GuardDuty 的高危发现配置自动隔离响应"
+examples_ar:
+  - "استخدم كشف التهديدات السحابية بـ GuardDuty لهذه المهمة"
+  - "ساعدني في تطبيق كشف التهديدات السحابية بـ GuardDuty على مشروعي الحالي"
 ---
 
 # Detecting Cloud Threats with GuardDuty

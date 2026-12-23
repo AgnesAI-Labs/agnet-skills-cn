@@ -1,5 +1,6 @@
 ---
 name: "recsys-topic-selection"
+name_ar: "اختيار موضوع RecSys"
 description: >-
   Use when deciding whether a project is a strong ACM RecSys fit, routing among RecSys, SIGIR, KDD, WSDM, TheWebConf, UAI, CHI, and general ML venues, identifying whether the core contribution is genuinely about recommendation, and choosing the right RecSys track before writing begins.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - recsys
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use recsys topic selection for this task
   - Help me apply recsys topic selection to my current project
 name_zh: "ACM RecSys 选题定位"
+description_ar: "استخدمه عند تحديد ما إذا كان المشروع مناسبًا بقوة لـ ACM RecSys، والتوجيه بين RecSys وSIGIR وKDD وWSDM وTheWebConf وUAI وCHI والأماكن العامة للتعلم الآلي، وتحديد ما إذا كانت المساهمة الأساسية تتعلق حقًا بالتوصية، واختيار مسار RecSys الصحيح قبل بدء الكتابة."
 description_zh: "判断项目是否真正契合 ACM RecSys 并选择投稿轨道：确认核心贡献确实属于推荐问题而非仅能应用于推荐，并给出在 RecSys、SIGIR、KDD、WSDM、TheWebConf、UAI、CHI 及通用机器学习会议之间的分流建议。"
 examples_zh:
   - "我这个排序方法主要是通用检索算法，应该投 RecSys 还是 SIGIR、KDD？"
   - "帮我看这篇推荐公平性研究算不算真正的 RecSys 选题，该走哪个轨道？"
+examples_ar:
+  - "استخدم اختيار موضوع RecSys لهذه المهمة"
+  - "ساعدني في تطبيق اختيار موضوع RecSys على مشروعي الحالي"
 ---
 
 # RecSys Topic Selection

@@ -1,17 +1,23 @@
 ---
 name: launch
+name_ar: "تخطيط الإطلاق"
 name_zh: "产品发布策略"
+description_ar: "عندما يريد المستخدم تخطيط إطلاق منتج أو ميزة، أو يسأل هل هو جاهز، ومتى يعلن، وكيف يجذب الانتباه: Product Hunt، والنسخة التجريبية والوصول المبكر، وقوائم الانتظار، وإطلاق السوق، وقوائم تحقق الإطلاق، وملاحظات الإصدار. للتسويق بعد الإطلاق، راجع marketing-ideas. وللعرض، راجع offers."
 description: "When the user wants to plan a product or feature launch, or asks whether it's ready, when to announce, or how to get noticed: Product Hunt, beta and early access, waitlists, release go-to-market, launch checklists, release notes. For marketing after launch, see marketing-ideas. For the offer, see offers."
 description_zh: "规划产品或特性发布：Product Hunt、内测与早期访问、候补名单、发布清单与 release notes，并回答是否就绪、何时官宣、如何被注意到。要做发布时使用；发布后的持续营销走 marketing-ideas。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 examples:
   - "Plan our Product Hunt launch"
   - "Is this feature ready to announce?"
 examples_zh:
   - "规划一下我们的 Product Hunt 发布"
   - "这个功能可以官宣了吗？"
+examples_ar:
+  - "خطّط لإطلاقنا على Product Hunt"
+  - "هل هذه الميزة جاهزة للإعلان؟"
 author: Corey Haines
 version: 2.2.4
 tags:

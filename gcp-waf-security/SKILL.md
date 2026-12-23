@@ -1,5 +1,6 @@
 ---
 name: gcp-waf-security
+name_ar: "أمان Google Cloud وفق الإطار"
 description: |-
   Apply the Google Cloud Well-Architected Framework's Security pillar — security
   by design, zero trust with IAP and BeyondCorp, shift-left scanning in CI/CD,
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - gcp
   - security
@@ -22,11 +24,15 @@ examples:
   - Use gcp waf security for this task
   - Help me apply gcp waf security to my current project
 name_zh: "Google Cloud 安全架构"
+description_ar: "تطبيق ركيزة الأمان من إطار Google Cloud Well-Architected Framework — الأمان بالتصميم، والثقة الصفرية مع IAP وBeyondCorp، والفحص المنزاح لليسار في CI/CD، وBinary Authorization، وVPC Service Controls، وCloud Armor، وSensitive Data Protection، وSecurity Command Center. يُستخدم لمراجعات معمارية الأمان، وقوائم التحقق من التصليب، وتقييمات الامتثال."
 description_zh: >-
   应用 Google Cloud Well-Architected Framework 的安全支柱，涵盖零信任与 IAP、CI/CD 左移扫描、Binary Authorization、VPC Service Controls、Cloud Armor 和敏感数据保护。
 examples_zh:
   - "帮我给 Cloud Run 服务做一次安全加固评审，重点看 IAP 和 VPC Service Controls"
   - "配置部署时策略，阻止未扫描镜像进入生产环境"
+examples_ar:
+  - "استخدم أمان Google Cloud وفق الإطار لهذه المهمة"
+  - "ساعدني في تطبيق أمان Google Cloud وفق الإطار على مشروعي الحالي"
 ---
 
 # GCP Well-Architected Framework — Security

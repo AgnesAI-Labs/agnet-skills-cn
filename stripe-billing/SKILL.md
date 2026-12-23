@@ -1,5 +1,6 @@
 ---
 name: stripe-billing
+name_ar: "Stripe Billing"
 description: >-
   Stripe Billing is Stripe's subscription and invoicing product for SaaS:
   recurring plans, free trials, usage-based pricing with billing meters,
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - stripe
   - subscriptions
@@ -23,11 +25,15 @@ examples:
   - Use stripe billing for this task
   - Help me apply stripe billing to my current project
 name_zh: "Stripe Billing 订阅计费"
+description_ar: "Stripe Billing منتج Stripe للاشتراكات والفوترة لـ SaaS: الخطط المتكررة، والتجارب المجانية، والتسعير القائم على الاستخدام مع عدّادات فوترة، والتوزيع النسبي (proration)، وبوابة العملاء المستضافة، ومعالجة دورة الحياة المدفوعة بـ webhooks. استخدمه عندما يطلب أحد \"إضافة اشتراكات بـ Stripe\" أو \"الفوترة لكل استدعاء API\" أو \"إعداد فوترة مقيسة أو قائمة على الاستخدام\" أو \"إضافة تجربة مجانية\" أو \"السماح للعملاء بإدارة خطتهم\" أو \"إصلاح createUsageRecord الذي لم يعد يعمل\"."
 description_zh: >-
   Stripe Billing 是面向 SaaS 的订阅和开票产品，涵盖定期套餐、免费试用、基于计量的用量定价、按比例计费、托管客户门户以及基于 Webhook 的生命周期处理，也涉及旧版用量记录 API 的迁移。
 examples_zh:
   - "帮我用 Stripe 给 API 做按调用次数计费，前 1000 次免费"
   - "createUsageRecord 报错用不了了，帮我迁移到 Billing Meters"
+examples_ar:
+  - "استخدم Stripe Billing لهذه المهمة"
+  - "ساعدني في تطبيق Stripe Billing على مشروعي الحالي"
 ---
 
 # Stripe Billing — SaaS Subscription & Usage-Based Billing

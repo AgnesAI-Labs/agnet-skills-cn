@@ -1,17 +1,23 @@
 ---
 name: azure-communication-callingserver-java
+name_ar: "Azure CallingServer (Java)"
 name_zh: "Azure CallingServer Java"
+description_ar: "Azure Communication Services CallingServer (قديم) Java SDK. ملاحظة - هذا SDK مهجور. استخدم azure-communication-callautomation بدلًا منه للمشاريع الجديدة. استخدم هذه المهارة فقط عند صيانة كود قديم."
 description: Azure Communication Services CallingServer (legacy) Java SDK. Note - This SDK is deprecated. Use azure-communication-callautomation instead for new projects. Only use this skill when maintaining legacy code.
 description_zh: "Azure Communication Services CallingServer（旧版）Java SDK，已弃用：新项目请使用 azure-communication-callautomation，仅维护遗留代码时使用。"
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
+category_name_ar: "إنتاجية المكتب"
 examples:
   - "Maintain this legacy CallingServer integration"
   - "Plan migration to Call Automation"
 examples_zh:
   - "维护这段旧的 CallingServer 集成"
   - "规划一下迁移到 Call Automation"
+examples_ar:
+  - "صِن هذا التكامل القديم CallingServer"
+  - "خطّط للترحيل إلى Call Automation"
 author: Microsoft
 version: 1.0.0
 tags:

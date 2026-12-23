@@ -1,5 +1,6 @@
 ---
 name: "management-review"
+name_ar: "مراجعة الإدارة (Management Review)"
 description: >-
   Use when targeting 《管理评论》(Management Review — 中国科学院大学主办的管理学术月刊, 全程匿名审稿) or deciding whether a Chinese management manuscript fits this venue. Encodes the journal's fit, framing, abstract/keyword/citation house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - management
   - review
@@ -15,10 +17,14 @@ examples:
   - Use management review for this task
   - Help me apply management review to my current project
 name_zh: "《管理评论》选刊定位"
+description_ar: "استخدمه عند استهداف مجلة 《管理评论》 (Management Review — مجلة شهرية أكاديمية في الإدارة تصدرها جامعة الأكاديمية الصينية للعلوم، بمراجعة مجهولة الهوية طوال العملية) أو تقرير ما إذا كانت مخطوطة إدارة صينية تناسب هذا المحفل. يرمّز ملاءمة المجلة وإطار الصياغة والأسلوب الداخلي للملخص والكلمات المفتاحية والاقتباسات وإعادة الفحص الرسمي للتقديم واستدلالات الرفض المكتبي."
 description_zh: "评估中文管理学稿件是否适合中国科学院大学主办的《管理评论》，看重理论构念、机制推演、测量规范与中国情境解释，涵盖战略、创新、组织行为、营销和运营等方向，并核查摘要体例和匿名审稿要求。"
 examples_zh:
   - "我这篇关于数字化转型的问卷研究适合投《管理评论》吗"
   - "帮我按《管理评论》的理论构念要求改一下档案实证稿的框架"
+examples_ar:
+  - "استخدم مراجعة الإدارة (Management Review) لهذه المهمة"
+  - "ساعدني في تطبيق مراجعة الإدارة (Management Review) على مشروعي الحالي"
 ---
 
 # 《管理评论》投稿（management-review）

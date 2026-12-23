@@ -1,5 +1,6 @@
 ---
 name: "acm-sigmod-international-conference-on-management-of-data"
+name_ar: "ACM SIGMOD"
 description: >-
   Use when targeting ACM SIGMOD International Conference on Management of Data (SIGMOD) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for database flagship.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - acm
   - sigmod
@@ -19,10 +21,14 @@ examples:
   - Use acm sigmod international conference on management of data for this task
   - Help me apply acm sigmod international conference on management of data to my current project
 name_zh: "ACM SIGMOD 会议匹配"
+description_ar: "يُستخدم عند استهداف ACM SIGMOD International Conference on Management of Data (SIGMOD) أو تقرير مدى ملاءمة مخطوطة علوم حاسوب لهذا المحفل. يضبط ملاءمة المؤتمر، والتأطير، وعتبة الأدلة، وفحوص دورة التقديم، وموقف الرد، ومخاطر الرفض السريع (desk-reject) لقواعد البيانات (الحدث الرائد)."
 description_zh: "判断数据库系统、查询处理、事务、数据湖与面向数据系统的机器学习等稿件是否适合数据库旗舰会议 ACM SIGMOD，要求扎实的系统或算法贡献及真实负载，并附带投稿检查与审稿回复策略。"
 examples_zh:
   - "我的查询优化论文投 SIGMOD 够格吗？"
   - "SIGMOD 投稿前要核对哪些流程和桌拒风险？"
+examples_ar:
+  - "استخدم ACM SIGMOD لهذه المهمة"
+  - "ساعدني في تطبيق ACM SIGMOD على مشروعي الحالي"
 ---
 
 # ACM SIGMOD International Conference on Management of Data (SIGMOD)

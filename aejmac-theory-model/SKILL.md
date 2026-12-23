@@ -1,5 +1,6 @@
 ---
 name: "aejmac-theory-model"
+name_ar: "النموذج النظري AEJ: Macro"
 description: >-
   Use when the quantitative model is the bottleneck for an American Economic Journal: Macroeconomics (AEJ: Macro) manuscript — DSGE, New Keynesian, heterogeneous-agent (HANK / Aiyagari-Bewley), or structural estimation — and calibration, parameter identification, solution accuracy, or counterfactual validity need discipline. For empirical shock identification see aejmac-identification.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - aejmac
   - theory
@@ -16,10 +18,14 @@ examples:
   - Use aejmac theory model for this task
   - Help me apply aejmac theory model to my current project
 name_zh: "《American Economic Journal: Macroeconomics》理论模型"
+description_ar: "يُستخدم عندما يكون النموذج الكمي هو عنق الزجاجة لمخطوطة American Economic Journal: Macroeconomics (AEJ: Macro) — DSGE، أو الكينزي الجديد، أو الوكلاء غير المتجانسين (HANK / Aiyagari-Bewley)، أو التقدير البنيوي — وتحتاج إلى ضبط المعايرة وتعريف المعاملات ودقة الحل وصلاحية السيناريوهات المضادة. للتعريف التجريبي للصدمات راجع aejmac-identification."
 description_zh: "当定量模型成为 AEJ: Macro 稿件瓶颈时，对 DSGE、新凯恩斯、异质性主体（HANK / Aiyagari-Bewley）或结构估计的校准、参数识别、求解精度和反事实有效性进行检验，要求模型纪律而非装饰。"
 examples_zh:
   - "审稿人问每个校准参数由什么约束，帮我梳理参数识别论证"
   - "我的 HANK 模型没报告求解精度和未目标矩，该怎么补？"
+examples_ar:
+  - "استخدم النموذج النظري AEJ: Macro لهذه المهمة"
+  - "ساعدني في تطبيق النموذج النظري AEJ: Macro على مشروعي الحالي"
 ---
 
 # Quantitative Theory & Model Discipline (aejmac-theory-model)

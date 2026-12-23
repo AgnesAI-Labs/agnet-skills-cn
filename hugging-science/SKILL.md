@@ -1,5 +1,6 @@
 ---
 name: hugging-science
+name_ar: "Hugging Science"
 description: >-
   Discovers and evaluates scientific datasets, models, methodology posts, and
   Spaces through the Hugging Science catalog. Used when selecting scientific ML
@@ -13,6 +14,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - hugging
   - science
@@ -20,11 +22,15 @@ examples:
   - Use hugging science for this task
   - Help me apply hugging science to my current project
 name_zh: "Hugging Science 资源发现"
+description_ar: "يكتشف ويقيّم مجموعات البيانات العلمية والنماذج ومنشورات المنهجية والمساحات عبر كتالوج Hugging Science. يُستخدم عند اختيار موارد ML علمية في الأحياء والكيمياء والجينوميات والمواد والمناخ والفيزياء والفلك والطب والرياضيات وتصميم البروتينات وتحليل الخلايا الأحادية ونمذجة PDE، وعند فحص مجموعات بياناتها الفعلية وواجهات Transformers أو runtime الأصلي أو Inference Providers أو Gradio."
 description_zh: >-
   通过 Hugging Science 目录发现和评估科学数据集、模型、方法文章与 Spaces，覆盖生物、化学、基因组、材料、气候、物理、天文和医学等领域，并核查实际接口。
 examples_zh:
   - "帮我从 Hugging Science 找几个蛋白质设计方向可用的数据集和模型"
   - "在气候科学领域筛选可运行的科学模型并核实其 Gradio 演示"
+examples_ar:
+  - "استخدم Hugging Science لهذه المهمة"
+  - "ساعدني في تطبيق Hugging Science على مشروعي الحالي"
 ---
 
 # Hugging Science

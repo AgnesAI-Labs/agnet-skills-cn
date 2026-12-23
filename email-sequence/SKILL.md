@@ -1,5 +1,6 @@
 ---
 name: email-sequence
+name_ar: "تسلسل البريد"
 description: >-
   Use for any drip, nurture, onboarding, welcome or re-engagement email sequence
   to opted-in users, before writing emails. Plans timing, triggers and exits and
@@ -10,6 +11,7 @@ license: MIT
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 tags:
   - email
   - sequence
@@ -17,11 +19,15 @@ examples:
   - Use email sequence for this task
   - Help me apply email sequence to my current project
 name_zh: "邮件培育序列设计"
+description_ar: "استخدمها لأي تسلسل بريد إلكتروني بالتنقيط أو الرعاية أو الإعداد أو الترحيب أو إعادة التفاعل لمستخدمين اشتركوا، قبل كتابة الرسائل. تخطط التوقيت والمحفزات والمخارج وتقيّم التسلسل باستخدام sequence_analyzer.py."
 description_zh: >-
   为欢迎、引导、培育、唤回等邮件序列规划发送时机、触发条件和退出规则，并用 sequence_analyzer.py 对序列进行评分分析。
 examples_zh:
   - "帮我设计一个 5 封的新用户欢迎引导邮件序列，包含发送间隔和退出条件"
   - "给 30 天没登录的用户做一个唤回邮件序列，并评估效果指标"
+examples_ar:
+  - "استخدم تسلسل البريد لهذه المهمة"
+  - "ساعدني في تطبيق تسلسل البريد على مشروعي الحالي"
 ---
 
 # Email Sequence Design

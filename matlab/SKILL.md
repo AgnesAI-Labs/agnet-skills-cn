@@ -1,5 +1,6 @@
 ---
 name: matlab
+name_ar: "MATLAB"
 description: >-
   Builds, reviews, migrates, and plans MATLAB or GNU Octave numerical workflows.
   Use for arrays, tabular/time data, tests, projects, graphics, MAT files, and
@@ -10,17 +11,22 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - matlab
 examples:
   - Use matlab for this task
   - Help me apply matlab to my current project
 name_zh: "MATLAB 数值计算"
+description_ar: "يبني ويراجع ويرحّل ويخطط سير العمل العددي في MATLAB أو GNU Octave. استخدمه للمصفوفات والبيانات الجدولية/الزمنية والاختبارات والمشاريع والرسومات وملفات MAT والتوافق الصريح مع Python."
 description_zh: >-
   编写、审查和迁移 MATLAB 或 GNU Octave 数值计算流程，覆盖数组、表格与时间序列、测试、图形、MAT 文件以及 Python 互操作。
 examples_zh:
   - "审查这段 MATLAB 代码的数组索引和缺失值处理"
   - "把项目从 MATLAB R2024a 迁移到 R2026b 并检查工具箱兼容性"
+examples_ar:
+  - "استخدم MATLAB لهذه المهمة"
+  - "ساعدني في تطبيق MATLAB على مشروعي الحالي"
 ---
 
 # MATLAB and GNU Octave

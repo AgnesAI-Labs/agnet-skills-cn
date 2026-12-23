@@ -1,5 +1,6 @@
 ---
 name: "jmcb-topic-selection"
+name_ar: "اختيار الموضوع — JMCB"
 description: >-
   Use when deciding whether a monetary, banking, credit, or macro-finance question belongs at the Journal of Money, Credit and Banking (JMCB) rather than a sibling, and how to frame its policy stakes. Locks the question and outlet fit; it does not invent evidence or citations.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jmcb
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use jmcb topic selection for this task
   - Help me apply jmcb topic selection to my current project
 name_zh: "《Journal of Money, Credit and Banking》选题定位"
+description_ar: "استخدمها عند تقرير ما إذا كان سؤال نقدي أو مصرفي أو ائتماني أو تمويل كلي ينتمي إلى Journal of Money, Credit and Banking (JMCB) بدلًا من مجلة شقيقة، وكيف تؤطّر مخاطره السياسية. تثبّت السؤال وملاءمة المنفذ؛ ولا تختلق أدلة أو استشهادات."
 description_zh: "判断货币、银行、信贷或宏观金融问题是否适合 JMCB 而非 JME、AEJ:Macro、RED 或 JBF，并提炼其政策含义和期刊契合度。"
 examples_zh:
   - "这个银行信贷配给题目投 JMCB 还是 JBF，帮我看选题契合度"
   - "审稿人问这个选题够不够 JMCB，帮我重新框定政策钩子和贡献"
+examples_ar:
+  - "استخدم اختيار الموضوع — JMCB لهذه المهمة"
+  - "ساعدني في تطبيق اختيار الموضوع — JMCB على مشروعي الحالي"
 ---
 
 # Topic Selection (jmcb-topic-selection)

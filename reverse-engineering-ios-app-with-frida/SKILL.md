@@ -1,5 +1,6 @@
 ---
 name: "reverse-engineering-ios-app-with-frida"
+name_ar: "هندسة تطبيقات iOS عكسيًا باستخدام Frida"
 description: >-
   'Reverse engineers iOS applications using Frida dynamic instrumentation to understand internal logic, extract encryption keys, bypass security controls, and discover hidden functionality without source code access. Use when performing authorized iOS penetration testing, analyzing proprietary protocols, understanding obfuscated logic, or extracting runtime secrets from iOS binaries. Activates for requests involving iOS reverse engineering, Frida iOS hooking, Objective-C/Swift method tracing, or iOS binary analysis. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - reverse
   - engineering
@@ -18,10 +20,14 @@ examples:
   - Use reverse engineering ios app with frida for this task
   - Help me apply reverse engineering ios app with frida to my current project
 name_zh: "Frida 逆向 iOS 应用"
+description_ar: "يهندس تطبيقات iOS عكسيًا باستخدام أداة القياس الديناميكي Frida لفهم المنطق الداخلي واستخراج مفاتيح التشفير وتجاوز الضوابط الأمنية واكتشاف الوظائف المخفية دون الوصول إلى الكود المصدري. يُستخدم عند إجراء اختبار اختراق iOS مصرح به، أو تحليل بروتوكولات خاصة، أو فهم منطق مموه، أو استخراج أسرار وقت التشغيل من ثنائيات iOS. يُفعَّل للطلبات التي تتضمن الهندسة العكسية لـ iOS أو ربط Frida بـ iOS أو تتبع أساليب Objective-C/Swift أو تحليل ثنائيات iOS."
 description_zh: "用 Frida 动态插桩对 iOS 应用做授权逆向分析，跟踪 Objective-C/Swift 方法调用、提取加密密钥和 API 秘密、绕过越狱检测与反调试，理解混淆逻辑或运行时数据。"
 examples_zh:
   - "用 Frida 在越狱设备上 hook 这个 App 的加密函数，把密钥打印出来"
   - "帮我写个 Frida 脚本绕过这个 iOS 应用的越狱检测并跟踪网络请求参数"
+examples_ar:
+  - "استخدم هندسة تطبيقات iOS عكسيًا باستخدام Frida لهذه المهمة"
+  - "ساعدني في تطبيق هندسة تطبيقات iOS عكسيًا باستخدام Frida على مشروعي الحالي"
 ---
 # Reverse Engineering iOS App with Frida
 

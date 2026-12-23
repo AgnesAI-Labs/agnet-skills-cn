@@ -1,5 +1,6 @@
 ---
 name: "aejmac-robustness"
+name_ar: "المتانة AEJ: Macro"
 description: >-
   Use when the headline result of an American Economic Journal: Macroeconomics (AEJ: Macro) manuscript must be shown stable across specification, sample, identification, and tuning choices. Builds the robustness program a macro referee will demand; it does not establish the primary identification or model (use aejmac-identification / aejmac-theory-model first).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - aejmac
   - robustness
@@ -15,10 +17,14 @@ examples:
   - Use aejmac robustness for this task
   - Help me apply aejmac robustness to my current project
 name_zh: "《American Economic Journal: Macroeconomics》稳健性检验"
+description_ar: "يُستخدم عندما يجب إثبات استقرار النتيجة الرئيسية لمخطوطة American Economic Journal: Macroeconomics (AEJ: Macro) عبر اختيارات المواصفات والعينة والتعريف والضبط. يبني برنامج المتانة الذي يطلبه محكّم الاقتصاد الكلي؛ ولا يثبت التعريف أو النموذج الأساسي (استخدم aejmac-identification / aejmac-theory-model أولًا)."
 description_zh: "证明 AEJ: Macro 稿件的核心结果在设定、样本、识别和调参选择下都稳定：针对宏观特有的短样本、结构断点、滞后阶数、去趋势、先验和校准目标等脆弱性构建成体系的稳健性检验。"
 examples_zh:
   - "我的脉冲响应结果只在一个滞后阶数下成立，帮我一整套稳健性检验设计"
   - "审稿人问结果是否受结构断点影响，我该怎么补安慰剂和子样本检验？"
+examples_ar:
+  - "استخدم المتانة AEJ: Macro لهذه المهمة"
+  - "ساعدني في تطبيق المتانة AEJ: Macro على مشروعي الحالي"
 ---
 
 # Robustness Program (aejmac-robustness)

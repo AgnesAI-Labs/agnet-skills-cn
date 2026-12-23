@@ -6,7 +6,21 @@
   "description_zh": "把一篇稿子做成能直接发布的成品：Markdown 转排版好的 HTML，配正文插图、封面和信息图，需要出图时通过 Nano Banana 连接器生成。",
   "version": "1.0.0",
   "category": "content",
-  "tags": ["content", "writing", "illustration", "publishing"],
-  "skills": ["baoyu-markdown-to-html", "baoyu-article-illustrator", "baoyu-cover-image", "baoyu-infographic"],
-  "connectors": ["nano-banana-mcp"]
+  "tags": [
+    "content",
+    "writing",
+    "illustration",
+    "publishing"
+  ],
+  "skills": [
+    "baoyu-markdown-to-html",
+    "baoyu-article-illustrator",
+    "baoyu-cover-image",
+    "baoyu-infographic"
+  ],
+  "connectors": [
+    "nano-banana-mcp"
+  ],
+  "name_ar": "استوديو المحتوى",
+  "description_ar": "حوّل مسودة مقال إلى محتوى جاهز للنشر: تصدير Markdown إلى HTML منسّق، وإضافة رسوم توضيحية لنص المقال، وتصميم غلاف، وتنسيق مخططات معلوماتية، مع إمكانية توليد الصور عبر موصل Nano Banana."
 }

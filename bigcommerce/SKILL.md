@@ -1,5 +1,6 @@
 ---
 name: bigcommerce
+name_ar: "BigCommerce"
 description: >-
   BigCommerce is a hosted e-commerce platform with REST and GraphQL APIs for
   headless storefronts. Use when a user asks to set up a large-scale online
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - bigcommerce
   - ecommerce
@@ -22,11 +24,15 @@ examples:
   - Use bigcommerce for this task
   - Help me apply bigcommerce to my current project
 name_zh: "BigCommerce 电商平台"
+description_ar: "BigCommerce منصة تجارة إلكترونية مستضافة مع واجهات REST وGraphQL API لواجهات المتاجر بدون رأس. تُستخدم عندما يطلب المستخدم إعداد متجر إلكتروني واسع النطاق، أو بناء متجر headless باستخدام Storefront GraphQL API أو واجهة Catalyst Next.js، أو إدارة المنتجات والطلبات عبر REST API، أو الترحيل من Shopify إلى منصة أكثر ملاءمة لـ API."
 description_zh: >-
   BigCommerce 托管式电商平台，提供 REST 和 GraphQL API，适合搭建无头商店、管理商品订单以及从 Shopify 迁移。
 examples_zh:
   - "用 Storefront GraphQL API 在无头页面上展示最新商品"
   - "通过 BigCommerce REST API 新增一个商品，并查出待发货订单"
+examples_ar:
+  - "استخدم BigCommerce لهذه المهمة"
+  - "ساعدني في تطبيق BigCommerce على مشروعي الحالي"
 ---
 
 # BigCommerce

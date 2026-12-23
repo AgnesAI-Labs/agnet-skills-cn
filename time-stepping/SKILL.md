@@ -1,5 +1,6 @@
 ---
 name: time-stepping
+name_ar: "خطوات الزمن في المحاكاة"
 description: >-
   Plan and control time-step policies for transient simulations — couple CFL and
   physics-based stability limits with adaptive stepping, ramp initial transients
@@ -15,6 +16,7 @@ license: Apache-2.0
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - time
   - stepping
@@ -22,11 +24,15 @@ examples:
   - Use time stepping for this task
   - Help me apply time stepping to my current project
 name_zh: "瞬态仿真时间步进"
+description_ar: "تخطيط سياسات الخطوات الزمنية للمحاكاة العابرة والتحكم بها — اقران حدود الاستقرار القائمة على CFL والفيزياء مع الخطوات التكيفية، وتدرّج العابر الأولي عبر التدرجات الحادة أو تغيرات الطور، وجدولة فواصل الإخراج وإيقاع نقاط الحفظ، وتخطيط استراتيجيات إعادة التشغيل للمهام طويلة الأمد. يُستخدم عند اختيار dt لمحاكاة جديدة، أو تشخيص تذبذبات الخطوة الزمنية التكيفية، أو تحديد وتيرة نقاط الحفظ لتقليل العمل المفقود، أو إعداد جداول إخراج متوافقة مع المقاييس الزمنية الفيزيائية، حتى لو قال المستخدم فقط «تشغيلي بطيء جدًا» أو «كم مرة يجب أن أحفظ»."
 description_zh: >-
   为瞬态仿真规划和控制时间步策略，结合 CFL 与物理稳定性限制做自适应步长、在剧烈梯度或相变处平滑初始过渡、安排输出间隔与检查点频率，并为长时间任务设计重启方案。
 examples_zh:
   - "新仿真该选多大的时间步？帮我结合 CFL 条件和相变过程定个自适应策略"
   - "我的仿真跑得太慢，又不想丢失太多进度，检查点该多久存一次？"
+examples_ar:
+  - "استخدم خطوات الزمن في المحاكاة لهذه المهمة"
+  - "ساعدني في تطبيق خطوات الزمن في المحاكاة على مشروعي الحالي"
 ---
 
 # Time Stepping

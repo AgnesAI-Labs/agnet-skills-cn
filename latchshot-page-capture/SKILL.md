@@ -1,17 +1,23 @@
 ---
 name: latchshot-page-capture
+name_ar: "التقاط صفحات الويب عبر Latchshot"
 name_zh: "网页截图存档"
+description_ar: "استخدم هذه المهارة عندما يحتاج المستخدم إلى لقطة شاشة أو صورة مصغّرة لموقع أو التقاط كامل الصفحة أو PDF لصفحة ويب عامة عبر HTTP(S) تُحفظ كملف محلي عبر Latchshot، بما يشمل سير عمل التقارير وQA والأرشفة ومعاينات وسائل التواصل. لا تستخدمها للصفحات الخاصة أو المحمية بالمصادقة، أو HTML الخام، أو الكشط أو الاستخراج، أو إجراءات المتصفح العشوائية، أو تجاوز CAPTCHA أو مكافحة الروبوتات، أو التقاط الملفات المحلية."
 description: Use this skill when a user needs a screenshot, website thumbnail, full-page capture, or PDF of a public HTTP(S) webpage saved as a local artifact through Latchshot, including report, QA, archive, and social-preview workflows. Do not use it for private or authenticated pages, raw HTML, scraping or extraction, arbitrary browser actions, CAPTCHA or anti-bot bypass, or local-file capture.
 description_zh: "经 Latchshot 把公开 HTTP(S) 网页保存为本地 PNG/JPEG/PDF：报告、QA、存档与社媒预览工作流；不适用于需登录页面、抓取提取、绕过验证码或本地文件。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 examples:
   - "Capture this page as a PNG"
   - "Save a full-page PDF of this site"
 examples_zh:
   - "把这个页面截成 PNG"
   - "给这个网站存一份整页 PDF"
+examples_ar:
+  - "التقط هذه الصفحة بصيغة PNG"
+  - "احفظ PDF لكامل صفحة هذا الموقع"
 author: GitHub
 version: 1.0.0
 tags:

@@ -1,5 +1,6 @@
 ---
 name: "ecta-theory-model"
+name_ar: "نموذج Econometrica النظري"
 description: >-
   Use when the central theorem of an Econometrica manuscript must be stated cleanly and proven completely — assumptions, generality, and proof strategy. Builds and audits the theorem-and-proof core; it does not derive the identification/asymptotic conditions (use ecta-identification) or run simulations (use ecta-robustness).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ecta
   - theory
@@ -16,10 +18,14 @@ examples:
   - Use ecta theory model for this task
   - Help me apply ecta theory model to my current project
 name_zh: "《Econometrica》理论构建"
+description_ar: "استخدمها عندما يجب صياغة النظرية المركزية لمخطوطة Econometrica بوضوح وإثباتها بالكامل — الافتراضات، والعمومية، واستراتيجية البرهان. تبني جوهر النظرية والبرهان وتدققه؛ ولا تشتق شروط التحديد/المقاربة (استخدم ecta-identification) أو تشغّل المحاكيات (استخدم ecta-robustness)."
 description_zh: "构建并审查 Econometrica 论文的核心定理与证明：把假设、一般性和证明策略写清楚，消除证明中的跳跃和隐含条件，给出完整正确的证明。"
 examples_zh:
   - "我的 Econometrica 论文证明里有几处 it is easy to see，帮我补全并把隐含假设显式写出来"
   - "帮我检查中心定理的陈述是否足够一般、证明有没有偷偷用了更强的条件"
+examples_ar:
+  - "استخدم نموذج Econometrica النظري لهذه المهمة"
+  - "ساعدني في تطبيق نموذج Econometrica النظري على مشروعي الحالي"
 ---
 
 # Theorem and Proof Strategy (ecta-theory-model)

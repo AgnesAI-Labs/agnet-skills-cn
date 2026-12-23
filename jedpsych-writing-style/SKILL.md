@@ -1,5 +1,6 @@
 ---
 name: "jedpsych-writing-style"
+name_ar: "أسلوب الكتابة — JEP"
 description: >-
   Use when drafting or polishing a Journal of Educational Psychology manuscript to fit its format — generally under 12,000 words (excluding references/tables/figures/appendices), a 250-word abstract, APA 7th-edition style, double-spaced, and fully masked for blind review. Tightens prose and format; it does not invent content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jedpsych
   - style
@@ -15,10 +17,14 @@ examples:
   - Use jedpsych writing style for this task
   - Help me apply jedpsych writing style to my current project
 name_zh: "《Journal of Educational Psychology》写作风格"
+description_ar: "استخدمها عند صياغة أو صقل مخطوطة Journal of Educational Psychology لتلائم تنسيقها — عادة أقل من 12,000 كلمة (باستثناء المراجع/الجداول/الأشكال/الملاحق)، وملخص من 250 كلمة، وأسلوب APA الإصدار السابع، وتباعد مزدوج، ومخفية الهوية بالكامل للمراجعة. تضبط النص والتنسيق؛ ولا تختلق المحتوى."
 description_zh: "起草或打磨《Journal of Educational Psychology》稿件的语言与格式：正文一般不超过 1.2 万字（不含参考文献、表图、附录）、250 词摘要、APA 第 7 版、双倍行距，并全程保持匿名。"
 examples_zh:
   - "我的教育心理学杂志稿件超了字数，帮我压缩正文又不丢论证"
   - "帮我把这篇稿子的摘要改到 250 词并统一成 APA 第 7 版格式"
+examples_ar:
+  - "استخدم أسلوب الكتابة — JEP لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب الكتابة — JEP على مشروعي الحالي"
 ---
 
 # Writing Style (jedpsych-writing-style)

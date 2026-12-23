@@ -1,17 +1,23 @@
 ---
 name: qdrant-model-migration
+name_ar: "ترحيل نماذج Qdrant"
 name_zh: "Qdrant 模型迁移"
+description_ar: "يرشد ترحيل نموذج التضمين في Qdrant دون توقف. استخدمها عندما يسأل أحد «كيف أبدّل نماذج التضمين» أو «كيف أُرحّل المتجهات» أو «كيف أُحدّث إلى نموذج جديد» أو «تغيير النموذج دون توقف» أو «كيف أعيد تضمين بياناتي» أو «هل يمكنني استخدام نموذجين في آن واحد». تُستخدم أيضاً عند ترقية أبعاد النموذج أو تبديل المزودين أو إجراء اختبار A/B للنماذج."
 description: "Guides embedding model migration in Qdrant without downtime. Use when someone asks 'how to switch embedding models', 'how to migrate vectors', 'how to update to a new model', 'zero-downtime model change', 'how to re-embed my data', or 'can I use two models at once'. Also use when upgrading model dimensions, switching providers, or A/B testing models."
 description_zh: "Qdrant 无停机切换 embedding 模型：不同模型的向量不兼容、不能混存、命名向量字段须建集合时定义，覆盖重嵌入、换供应商与 A/B 对比。要换向量模型时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 examples:
   - "Switch embedding models without downtime"
   - "Re-embed our collection for the new model"
 examples_zh:
   - "不停机换一个向量模型"
   - "给集合按新模型重新嵌入"
+examples_ar:
+  - "بدّل نماذج التضمين دون توقف"
+  - "أعد تضمين مجموعتنا للنموذج الجديد"
 author: GitHub
 version: 1.0.0
 tags:

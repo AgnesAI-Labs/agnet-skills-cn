@@ -1,5 +1,6 @@
 ---
 name: "telnyx-verify-python"
+name_ar: "التحقق — Python SDK"
 description: >-
   Look up phone number information (carrier, type, caller name) and verify users via SMS/voice OTP. Use for phone verification and data enrichment. This skill provides Python SDK examples.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - verify
@@ -16,10 +18,14 @@ examples:
   - Use telnyx verify python for this task
   - Help me apply telnyx verify python to my current project
 name_zh: "Telnyx 号码查询与验证（Python）"
+description_ar: "ابحث عن معلومات رقم الهاتف (المشغّل، والنوع، واسم المتصل) وتحقق من المستخدمين عبر OTP بـ SMS/الصوت. استخدمه للتحقق من الهاتف وإثراء البيانات. توفّر هذه المهارة أمثلة Python SDK."
 description_zh: "用 Python SDK 做电话号码校验：查询 carrier、号码类型和主叫姓名，也支持通过 SMS 或语音验证码验证用户手机号。"
 examples_zh:
   - "用 Python 查一下这个号码的 carrier 和 caller name"
   - "用 Python SDK 发短信 OTP 并完成号码验证"
+examples_ar:
+  - "استخدم التحقق — Python SDK لهذه المهمة"
+  - "ساعدني في تطبيق التحقق — Python SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

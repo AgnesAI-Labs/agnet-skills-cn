@@ -1,17 +1,23 @@
 ---
 name: webmcpify
+name_ar: "أداة Webmcpify"
 name_zh: "Web 应用 MCP 化"
+description_ar: "مهارة وكيل WebMCP لتغطية أساسية منتقاة أو تكافؤ مسار بمسار — جرد تطبيق ويب قائم، ودمج الأدوات المعتمدة، ثم فحصها والتحقق منها وإصلاحها في متصفح حقيقي. يُستخدم لـ \"webmcpify\" أو \"إضافة WebMCP\" أو \"كشف إجراءات التطبيق للوكلاء الذكيين\"."
 description: "WebMCP agent skill for curated core coverage or route-by-route parity — inventory an existing web app, integrate approved tools, then inspect, verify and heal them in a real browser. Use for \"webmcpify\", \"add WebMCP\", or \"expose app actions to AI agents\"."
 description_zh: "把既有 Web 应用的用户功能暴露成 WebMCP 工具：盘点应用、集成获批工具，再到真实浏览器里检查、验证与自愈；支持精选核心覆盖或逐路由对齐。要把应用变成 agent 可用时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Webmcpify our checkout app"
   - "Expose these app actions to agents"
 examples_zh:
   - "把我们的下单应用 MCP 化"
   - "把这些应用功能暴露给智能体"
+examples_ar:
+  - "طبّق Webmcpify على تطبيق الدفع لدينا"
+  - "اكشف إجراءات التطبيق هذه للوكلاء"
 author: GitHub
 version: 1.0.0
 tags:

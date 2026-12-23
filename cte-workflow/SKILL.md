@@ -1,5 +1,6 @@
 ---
 name: "cte-workflow"
+name_ar: "سير عمل CTE"
 description: >-
   Use when deciding which cte-* sub-skill to invoke next, or when sequencing manuscript work from topic selection through rebuttal for 《财贸经济》 (Finance & Trade Economics). Routes — does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cte
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use cte workflow for this task
   - Help me apply cte workflow to my current project
 name_zh: "《财贸经济》项目流程"
+description_ar: "استخدمه عند تقرير أي مهارة فرعية cte-* تستدعيها بعد ذلك، أو عند ترتيب عمل المخطوطة من اختيار الموضوع عبر الرد لـ 《财贸经济》(Finance & Trade Economics). يوجّه — ولا يستبدل — المهارات المتخصصة."
 description_zh: "《财贸经济》投稿的技能路由：根据当前症状判断下一步该调用哪个 cte-* 技能——选题模糊、文献缺财经对话、识别策略不过关、机制和政策含义空泛、表格不规范、收到外审意见需转审稿回复等，帮助在实证、写作和回复之间理清顺序。"
 examples_zh:
   - "我手上有一份财税政策评估初稿，现在最该先改哪一部分？"
   - "《财贸经济》外审意见回来了，帮我判断该先补机制、异质性还是直接写回复"
+examples_ar:
+  - "استخدم سير عمل CTE لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل CTE على مشروعي الحالي"
 ---
 
 # 财贸经济工作流（cte-workflow）

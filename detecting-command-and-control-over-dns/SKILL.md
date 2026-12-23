@@ -1,5 +1,6 @@
 ---
 name: "detecting-command-and-control-over-dns"
+name_ar: "كشف C2 عبر DNS"
 description: >-
   'Detect command-and-control (C2) traffic tunneled over DNS from tools like Iodine, dnscat2, dns2tcp, and Cobalt Strike DNS beacon, using Shannon entropy analysis of query subdomains, ML-based DGA classification, passive DNS correlation, and Zeek/Suricata signatures. Use when investigating suspected DNS tunneling, classifying DGA domains, detecting DNS beaconing, or building DNS anomaly rules for a SOC/SIEM. '
 author: "mukul975"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - command
   - control
@@ -17,10 +19,14 @@ examples:
   - Use detecting command and control over dns for this task
   - Help me apply detecting command and control over dns to my current project
 name_zh: "DNS 命令控制流量检测"
+description_ar: "اكتشف حركة القيادة والتحكم (C2) المنفّذة عبر نفق DNS من أدوات مثل Iodine وdnscat2 وdns2tcp وCobalt Strike DNS beacon، باستخدام تحليل إنتروبيا شانون للنطاقات الفرعية للاستعلام، وتصنيف DGA بالتعلم الآلي، وربط DNS السلبي، وتوقيعات Zeek/Suricata. استخدمها عند التحقيق في نفق DNS مشتبه به، أو تصنيف نطاقات DGA، أو كشف منارة DNS، أو بناء قواعد شذوذ DNS لـ SOC/SIEM."
 description_zh: "识别 Iodine、dnscat2、dns2tcp 和 Cobalt Strike DNS 信标等藏在 DNS 里的 C2 隧道，结合子域名香农熵分析、DGA 机器学习分类、被动 DNS 关联和 Zeek/Suricata 签名，适用于 SOC/SIEM 的 DNS 异常规则建设。"
 examples_zh:
   - "排查这段时间的 DNS 查询里有没有 dnscat2 隧道特征"
   - "用熵值分析找出子域名随机度异常高的可疑域名"
+examples_ar:
+  - "استخدم كشف C2 عبر DNS لهذه المهمة"
+  - "ساعدني في تطبيق كشف C2 عبر DNS على مشروعي الحالي"
 ---
 
 # Detecting Command and Control Over DNS

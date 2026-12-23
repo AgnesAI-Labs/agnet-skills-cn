@@ -1,5 +1,6 @@
 ---
 name: "rof-replication-and-data-policy"
+name_ar: "سياسة التكرار والبيانات لـ RoF"
 description: >-
   Use when preparing the Review of Finance (RoF) replication package — code, data, pseudo-datasets for proprietary sources such as Datastream or Bankscope, log files, the Data Availability Statement, dataset citations, cover-letter exception requests at initial submission, and OUP supplementary hosting, since the journal's code-sharing policy can hold publication until programs are received.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - rof
   - replication
@@ -17,10 +19,14 @@ examples:
   - Use rof replication and data policy for this task
   - Help me apply rof replication and data policy to my current project
 name_zh: "《Review of Finance》复现与数据政策"
+description_ar: "استخدمه عند إعداد حزمة تكرار Review of Finance (RoF) — الشيفرة، والبيانات، والمجموعات شبه البيانات للمصادر الاحتكارية مثل Datastream أو Bankscope، وملفات السجل، وبيان توفر البيانات، واستشهادات مجموعات البيانات، وطلبات استثناء خطاب التغطية عند التقديم الأولي، واستضافة OUP للمواد التكميلية، لأن سياسة مشاركة الشيفرة في الدورية قد توقف النشر حتى استلام البرامج."
 description_zh: "准备《Review of Finance》（RoF）复现包：代码、经许可数据库的伪数据集与日志、数据可用性声明和数据集引用，必要时在投稿信申请例外，并说明 OUP 补充材料托管流程。"
 examples_zh:
   - "Datastream 数据不能公开，帮我按 RoF 政策准备复现包和伪数据集"
   - "帮我写 RoF 的数据可用性声明，并看看需不需要在投稿信里申请例外"
+examples_ar:
+  - "استخدم سياسة التكرار والبيانات لـ RoF لهذه المهمة"
+  - "ساعدني في تطبيق سياسة التكرار والبيانات لـ RoF على مشروعي الحالي"
 ---
 
 # Review of Finance Replication And Data Policy

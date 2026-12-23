@@ -1,16 +1,23 @@
 ---
 name: prototype
+name_ar: "نمذجة أولية"
 name_zh: 一次性原型验证
+description_ar: "بناء نموذج أولي مؤقت للإجابة عن سؤال تصميم. يُستخدم عندما يريد المستخدم التحقق السريع مما إذا كان نموذج الحالة أو المنطق يبدو صحيحاً، أو استكشاف شكل الواجهة. للعمل على واجهة إنتاجية مصقولة استخدم مهارة frontend-design؛ هذه المهارة تنتج نماذج أولية مؤقتة فقط."
 description: Build a throwaway prototype to answer a design question. Use when the user wants to sanity-check whether a state model or logic feels right, or explore what a UI should look like. For polished production UI work, use the frontend-design skill; this one produces throwaway prototypes only.
 description_zh: >-
   用丢弃式代码回答一个设计问题：逻辑类做成单页 HTML，用按钮和引导流程把状态机跑一遍；界面类生成多个差异明显的版本，用一个路由加切换栏对比。适合先验证想法、还没打算写正式代码的时候。正式界面开发用 frontend-design，本技能只产出用完即弃的原型。
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 examples_zh:
   - 先做个原型看看这套状态流转顺不顺
   - 给我几个差别大点的界面方案
   - 这个交互先跑个 demo 试试
+examples_ar:
+  - "أنشئ نموذجاً أولياً لآلة الحالات هذه"
+  - "أرني عدة خيارات واجهة مختلفة تماماً"
+  - "أنشئ عرضاً تجريبياً مؤقتاً لهذا التفاعل"
 examples:
   - Prototype this state machine
   - Show me a few very different UI options

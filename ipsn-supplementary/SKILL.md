@@ -1,5 +1,6 @@
 ---
 name: "ipsn-supplementary"
+name_ar: "ملحق IPSN"
 description: >-
   Use when deciding what belongs in an IPSN-lineage paper body versus its artifact, appendix, and demo/poster track, covering the ≤12-page ACM two-column budget, the rule that decision-critical evidence stays inside the reviewed pages, double-blind supplementary material, dataset release, and how to split a sensor-systems paper between body and package.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ipsn
   - supplementary
@@ -15,10 +17,14 @@ examples:
   - Use ipsn supplementary for this task
   - Help me apply ipsn supplementary to my current project
 name_zh: "IPSN 补充材料"
+description_ar: "استخدم عند تحديد ما ينتمي إلى متن ورقة من سلالة IPSN مقابل مخرجها وملحقها ومسار العرض التوضيحي/الملصق، بما يغطي ميزانية ≤12 صفحة بعمودين من ACM، وقاعدة أن الأدلة الحاسمة للقرار تبقى داخل الصفحات المراجعة، والمواد التكميلية المزدوجة التعمية، وإصدار مجموعات البيانات، وكيفية تقسيم ورقة أنظمة استشعار بين المتن والحزمة."
 description_zh: "划分 IPSN 论文正文、产物、附录与 demo/poster 之间的内容归属：在 12 页 ACM 双栏篇幅内保留决定录用与否的关键证据，把补充材料保持双盲，安排数据集发布，并决定传感系统论文哪些内容该留在正文、哪些进产物包。"
 examples_zh:
   - "我的 IPSN 论文有 14 页，帮我想想哪些内容该移出正文、哪些必须留下"
   - "IPSN 的补充材料和产物包要怎么区分，哪些内容不能只放附录？"
+examples_ar:
+  - "استخدم ملحق IPSN لهذه المهمة"
+  - "ساعدني في تطبيق ملحق IPSN على مشروعي الحالي"
 ---
 
 # IPSN Supplementary

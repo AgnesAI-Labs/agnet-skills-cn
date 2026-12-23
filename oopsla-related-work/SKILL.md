@@ -1,5 +1,6 @@
 ---
 name: "oopsla-related-work"
+name_ar: "الأعمال ذات الصلة في OOPSLA"
 description: >-
   Use when building an OOPSLA related-work section — positioning against the PACMPL family (POPL, PLDI, ICFP, OOPSLA itself) plus ECOOP, Onward!, and SE venues, citing journal-era OOPSLA papers in PACMPL volume/issue form, verifying every venue attribution on dblp, and stating per-line technical deltas.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - oopsla
   - related
@@ -16,10 +18,14 @@ examples:
   - Use oopsla related work for this task
   - Help me apply oopsla related work to my current project
 name_zh: "OOPSLA 相关工作"
+description_ar: "استخدمه عند بناء قسم الأعمال ذات الصلة لورقة OOPSLA — تحديد الموضع مقابل عائلة PACMPL (POPL وPLDI وICFP وOOPSLA نفسها) بالإضافة إلى ECOOP وOnward! ومؤتمرات SE، واستشهاد بأوراق OOPSLA من عصر الدورية بصيغة المجلد/العدد في PACMPL، والتحقق من كل نسبة مؤتمر على dblp، وبيان الفروق التقنية لكل عمل."
 description_zh: "构建 OOPSLA 相关工作：对照 PACMPL 同门（POPL、PLDI、ICFP、OOPSLA）及 ECOOP、Onward!、ICSE/FSE/ISSTA 等会议，按卷期格式引用期刊时代的 OOPSLA 论文，用 dblp 核实出处并逐条写清技术差异，避免出处错标和无增量的引用清单。"
 examples_zh:
   - "帮我重写 OOPSLA 相关工作，用 PACMPL 卷期格式补上 POPL 和 PLDI 的对比"
   - "我引用的 OOPSLA 论文年份和会议出处不确定，帮我核对并写清技术差异"
+examples_ar:
+  - "استخدم الأعمال ذات الصلة في OOPSLA لهذه المهمة"
+  - "ساعدني في تطبيق الأعمال ذات الصلة في OOPSLA على مشروعي الحالي"
 ---
 
 # OOPSLA Related Work

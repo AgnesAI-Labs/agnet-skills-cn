@@ -1,5 +1,6 @@
 ---
 name: "jop-rebuttal"
+name_ar: "الرد على المحكّمين في JOP"
 description: >-
   Use when writing the response to a The Journal of Politics (JOP) revise-and-resubmit. The response must convert each reviewer without alienating the editor, stay within JOP's page budget, keep the manuscript double-blind, and preserve replicability so the eventual JOP replication-analyst check passes. Structures the response letter; it does not fabricate new results.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jop
   - rebuttal
@@ -15,10 +17,14 @@ examples:
   - Use jop rebuttal for this task
   - Help me apply jop rebuttal to my current project
 name_zh: "《The Journal of Politics》审稿回复"
+description_ar: "استخدم هذه المهارة عند كتابة الرد على قرار التعديل وإعادة التقديم في مجلة السياسة (The Journal of Politics، JOP). يجب أن يحوّل الرد كل محكّم دون نفور المحرر، ويلتزم بحد صفحات JOP، ويحافظ على السرية المزدوجة، ويصون قابلية التكرار لاجتياز فحص محلل التكرار في JOP لاحقاً. تهيكل خطاب الرد ولا تختلق نتائج جديدة."
 description_zh: "为《The Journal of Politics》（JOP）的返修（R&R）起草回复信：在不冒犯编辑、不突破页数预算、保持双盲和可复现性的前提下，逐个说服审稿人，并确保最终能通过 JOP 复现分析员核查。"
 examples_zh:
   - "JOP 给了 R&R，帮我在 35 页限制内起草逐条回复信并保持双盲"
   - "帮我组织 JOP 修回回复，让每个审稿人都被说服又不超出页数预算"
+examples_ar:
+  - "استخدم الرد على المحكّمين في JOP لهذه المهمة"
+  - "ساعدني في تطبيق الرد على المحكّمين في JOP على مشروعي الحالي"
 ---
 
 # R&R Rebuttal (jop-rebuttal)

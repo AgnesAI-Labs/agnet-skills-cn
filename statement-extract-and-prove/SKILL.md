@@ -1,5 +1,6 @@
 ---
 name: statement-extract-and-prove
+name_ar: "استخراج وإثبات كشوف الحسابات"
 description: >-
   Converts bank, credit card and brokerage statement PDFs, invoices and vendor
   price lists into clean CSV or Excel, then proves the extraction is complete
@@ -19,6 +20,7 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - statement
   - extract
@@ -28,11 +30,15 @@ examples:
   - Use statement extract and prove for this task
   - Help me apply statement extract and prove to my current project
 name_zh: "对账单提取与校验"
+description_ar: "يحوّل ملفات PDF لكشوف البنك وبطاقات الائتمان والوساطة المالية والفواتير وقوائم أسعار الموردين إلى CSV أو Excel نظيف، ثم يثبت اكتمال الاستخراج وصحته — الرصيد الافتتاحي زائد المعاملات يساوي الرصيد الختامي، وكل رصيد جارٍ متسلسل، وإجماليات الصفحات وأعداد الصفوف والإجماليات الموجزة تتوافق، والإشارات وفواصل الكسور العشرية متسقة. يتعامل مع ملفات PDF الرقمية بنطاقات أعمدة مواضع الكلمات ويكتشف ملفات PDF الممسوحة التي تحتاج إلى OCR أولًا. استخدمه كلما أراد المستخدم تحويل كشف بنكي PDF إلى Excel أو CSV، أو استخراج معاملات من كشف، أو تحويل جدول PDF إلى جدول حسابي، أو استيراد كشوف إلى QuickBooks أو Xero، أو قال إن الكشف المحوّل لا يتوازن أو أن صفوفًا ناقصة أو أن الإشارات تبدو خاطئة، حتى لو لم يطلب الإثبات. لا يقرأ المبالغ من صورة الصفحة أبدًا عند وجود طبقة نصية، ولا يصلح فشل الموءامة بالتخمين أبدًا."
 description_zh: >-
   把银行、信用卡和券商对账单 PDF、发票及供应商价目表转换成干净的 CSV 或 Excel，并用期初余额加交易等于期末余额、逐行余额衔接、页面合计与行数核对来证明提取完整准确；可识别需先 OCR 的扫描件。
 examples_zh:
   - "把这个银行对账单 PDF 转成 Excel，并验证所有金额能勾稽对上"
   - "转换后的信用卡账单余额不平、好像少了几行，帮我定位问题"
+examples_ar:
+  - "استخدم استخراج وإثبات كشوف الحسابات لهذه المهمة"
+  - "ساعدني في تطبيق استخراج وإثبات كشوف الحسابات على مشروعي الحالي"
 ---
 
 # Statement Extract and Prove

@@ -1,5 +1,6 @@
 ---
 name: "cav-reproducibility"
+name_ar: "قابلية إعادة إنتاج CAV"
 description: >-
   Use when strengthening CAV (Computer Aided Verification) reproducibility, covering benchmark provenance (SV-COMP/SMT-COMP/HWMCC/VNN-COMP set revisions), pinned tool and baseline versions, resource limits and hardware, seeds for randomized/portfolio solvers, checkable proof witnesses/certificates for soundness claims, and consistency between the paper's tables and the artifact.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cav
   - reproducibility
@@ -15,10 +17,14 @@ examples:
   - Use cav reproducibility for this task
   - Help me apply cav reproducibility to my current project
 name_zh: "CAV 可复现性"
+description_ar: "تُستخدم عند تقوية قابلية إعادة إنتاج CAV (Computer Aided Verification)، بما يغطي أصل المعايير (مراجعات مجموعات SV-COMP/SMT-COMP/HWMCC/VNN-COMP)، وإصدارات الأدوات وخط الأساس المثبّتة، وحدود الموارد والعتاد، والبذور للحلّالات العشوائية/المحفظية، وشواهد/شهادات الإثبات القابلة للفحص لادعاءات السلامة، والاتساق بين جداول الورقة والمخرجات."
 description_zh: "强化 CAV 验证论文的可复现性，固定 SV-COMP/SMT-COMP/HWMCC/VNN-COMP 等基准集版本、工具与基线版本、资源限制和硬件、随机或组合求解器种子，并为 soundness 声明提供可检查的证明见证，保证论文表格与 artifact 一致。"
 examples_zh:
   - "帮我整理 CAV 论文的基准版本、工具版本和证明见证以便复现"
   - "CAV 论文表格里的数字和 artifact 对不上，怎么排查和固定环境？"
+examples_ar:
+  - "استخدم قابلية إعادة إنتاج CAV لهذه المهمة"
+  - "ساعدني في تطبيق قابلية إعادة إنتاج CAV على مشروعي الحالي"
 ---
 
 # CAV Reproducibility

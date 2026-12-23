@@ -1,5 +1,6 @@
 ---
 name: "prl-figures"
+name_ar: "أشكال PRL"
 description: >-
   Use when designing or auditing figures for a Physical Review Letters manuscript, where a few high-impact figures must carry the central result and count against the length limit. Designs figure strategy; does not run the analysis or write prose.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - prl
   - figures
@@ -15,10 +17,14 @@ examples:
   - Use prl figures for this task
   - Help me apply prl figures to my current project
 name_zh: "《Physical Review Letters》图表设计"
+description_ar: "يُستخدم عند تصميم أو تدقيق الأشكال لمخطوطة Physical Review Letters، حيث يجب أن تحمل بضعة أشكال عالية التأثير النتيجة المركزية وتُحتسب ضمن حد الطول. يصمم استراتيجية الأشكال؛ ولا يجري التحليل أو يكتب النثر."
 description_zh: "为 Physical Review Letters（PRL）稿件设计或审查图表：Letter 只允许少数高影响力图，通常三到四张，主图要一眼传达核心结果，且每张图都计入严格的篇幅字数额度。技能帮助排定图表层级、精简面板与图注、保证栏宽可读，并决定哪些图应移入补充材料；不负责分析或正文写作。"
 examples_zh:
   - "我这篇 PRL 有六张候选图，帮我挑出必须保留的主图并精简面板"
   - "帮我把这张图按物理评论快报的单栏宽度重新设计，并判断是否超了篇幅额度"
+examples_ar:
+  - "استخدم أشكال PRL لهذه المهمة"
+  - "ساعدني في تطبيق أشكال PRL على مشروعي الحالي"
 ---
 
 # PRL Figures (prl-figures)

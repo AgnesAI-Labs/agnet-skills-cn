@@ -1,5 +1,6 @@
 ---
 name: multi-reviewer-patterns
+name_ar: "أنماط المراجعين المتعددين"
 description: >-
   Coordinate parallel code reviews across multiple quality dimensions with
   finding deduplication, severity calibration, and consolidated reporting. Use
@@ -11,6 +12,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - multi
   - reviewer
@@ -19,11 +21,15 @@ examples:
   - Use multi reviewer patterns for this task
   - Help me apply multi reviewer patterns to my current project
 name_zh: "多评审员并行代码评审"
+description_ar: "نسّق مراجعات كود متوازية عبر أبعاد جودة متعددة مع إزالة تكرار النتائج ومعايرة الشدة وتقرير موحّد. استخدم هذه المهارة عند تنظيم مراجعات كود بمراجعين متعددين، أو معايرة شدة النتائج، أو توحيد نتائج المراجعة."
 description_zh: >-
   协调多个评审员按不同质量维度并行审查代码，对发现的问题去重、校准严重程度分级，并生成统一的汇总评审报告。
 examples_zh:
   - "组织一次多维度的代码评审，按安全、性能和可维护性并行审查并汇总"
   - "把几个评审员发现的问题去重并统一严重程度分级"
+examples_ar:
+  - "استخدم أنماط المراجعين المتعددين لهذه المهمة"
+  - "ساعدني في تطبيق أنماط المراجعين المتعددين على مشروعي الحالي"
 ---
 
 # Multi-Reviewer Patterns

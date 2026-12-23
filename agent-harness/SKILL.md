@@ -1,5 +1,6 @@
 ---
 name: agent-harness
+name_ar: "أداة تشغيل الوكلاء"
 description: >-
   Use when an agent should drive a goal in one of this repo's domains to a
   verified close, before starting the work. Compiles the goal into a task plan
@@ -11,6 +12,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - agent
   - harness
@@ -18,11 +20,15 @@ examples:
   - Use agent harness for this task
   - Help me apply agent harness to my current project
 name_zh: "智能体目标执行框架"
+description_ar: "يُستخدم عندما يجب أن يقود وكيل هدفًا في أحد مجالات هذا المستودع إلى إغلاق متحقَّق منه، قبل بدء العمل. يترجم الهدف إلى خطة مهام باستخدام goal_compiler.py ويشغّلها عبر loop_controller.py، الذي يتحقق من كل مهمة ويحدّ إعادة المحاولات ويصعّد."
 description_zh: >-
   让智能体把目标驱动到经过验证的完成状态，先用 goal_compiler.py 将目标编译成带校验的任务计划，再由 loop_controller.py 逐个执行、验证、限制重试并在失败时升级处理。适合需要可验证交付的自动化工作。
 examples_zh:
   - "把这个需求编译成带验收检查的任务计划，并按控制器流程逐项执行"
   - "用执行框架推进这个重构目标，任务失败时自动重试并记录状态"
+examples_ar:
+  - "استخدم أداة تشغيل الوكلاء لهذه المهمة"
+  - "ساعدني في تطبيق أداة تشغيل الوكلاء على مشروعي الحالي"
 ---
 
 # Agent Harness

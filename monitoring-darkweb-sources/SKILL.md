@@ -1,5 +1,6 @@
 ---
 name: "monitoring-darkweb-sources"
+name_ar: "مراقبة مصادر الويب المظلم"
 description: >-
   'Monitors dark web forums, marketplaces, paste sites, and ransomware leak sites for mentions of organizational assets, leaked credentials, threatened attacks, and threat actor communications to provide early warning intelligence. Use when establishing dark web monitoring coverage, investigating specific data breach claims, or enriching incident investigations with dark web context. Activates for requests involving dark web OSINT, leak site monitoring, credential exposure, Recorded Future dark web, or Tor hidden service intelligence. '
 author: "team-cybersecurity"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - darkweb
   - sources
@@ -15,10 +17,14 @@ examples:
   - Use monitoring darkweb sources for this task
   - Help me apply monitoring darkweb sources to my current project
 name_zh: "暗网来源威胁监控"
+description_ar: "يراقب منتديات الويب المظلم والأسواق ومواقع اللصق ومواقع تسريب الفدية بحثًا عن ذكر لأصول المؤسسة وبيانات اعتماد مسرّبة وتهديدات بهجمات وتواصل جهات فاعلة في التهديد لتوفير استخبارات إنذار مبكر. استخدمه عند إنشاء تغطية لمراقبة الويب المظلم، أو التحقيق في ادعاءات خرق بيانات محددة، أو إثراء تحقيقات الحوادث بسياق الويب المظلم. يُفعَّل للطلبات المتعلقة بـ OSINT الويب المظلم أو مراقبة مواقع التسريب أو تعرّض بيانات الاعتماد أو Recorded Future dark web أو استخبارات خدمات Tor المخفية."
 description_zh: "持续监控暗网论坛、交易市场、paste 站点和勒索泄露站点中对组织域名、高管、产品品牌和泄露凭据的提及，为数据泄露调查和事件响应提供早期预警，需在隔离环境并通过 Recorded Future 等商业服务开展。"
 examples_zh:
   - "监控我们公司域名和高管姓名在暗网论坛及勒索泄露站点的提及情况"
   - "在 Recorded Future 里配置暗网监控关键词并评估一条泄露凭据的真实性"
+examples_ar:
+  - "استخدم مراقبة مصادر الويب المظلم لهذه المهمة"
+  - "ساعدني في تطبيق مراقبة مصادر الويب المظلم على مشروعي الحالي"
 ---
 # Monitoring Dark Web Sources
 

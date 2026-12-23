@@ -1,5 +1,6 @@
 ---
 name: "acs-nano"
+name_ar: "ACS Nano"
 description: >-
   Use when targeting ACS Nano or deciding whether a nanoscience / nanotechnology manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - acs
   - nano
@@ -15,10 +17,14 @@ examples:
   - Use acs nano for this task
   - Help me apply acs nano to my current project
 name_zh: "《ACS Nano》期刊匹配"
+description_ar: "يُستخدم عند استهداف ACS Nano أو تقرير مدى ملاءمة مخطوطة علوم النانو / تقانة النانو لهذا المحفل. يضبط ملاءمة المجلة، والتأطير، وعتبة الطريقة والأدلة، والأسلوب الداخلي، وإعادة فحص التقديم الرسمي، ومحددات الرفض السريع."
 description_zh: "评估纳米科学与技术稿件是否匹配 ACS Nano：覆盖 1–100 nm 尺度的结构、现象与应用，要求严格的纳米尺度表征和超出小圈子的意义，并提示仅做增量纳米粒子合成的稿件可能被直接拒稿。"
 examples_zh:
   - "这篇新合成纳米颗粒的论文投 ACS Nano 会不会被桌拒？"
   - "ACS Nano 对纳米尺度表征的要求有多高，帮我对照看看"
+examples_ar:
+  - "استخدم ACS Nano لهذه المهمة"
+  - "ساعدني في تطبيق ACS Nano على مشروعي الحالي"
 ---
 
 # ACS Nano (acs-nano)

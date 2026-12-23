@@ -1,5 +1,6 @@
 ---
 name: "telnyx-account-reports-curl"
+name_ar: "تقارير الحساب — REST API (curl)"
 description: >-
   Generate and retrieve usage reports for billing, analytics, and reconciliation. This skill provides REST API (curl) examples.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - account
@@ -17,10 +19,14 @@ examples:
   - Use telnyx account reports curl for this task
   - Help me apply telnyx account reports curl to my current project
 name_zh: "Telnyx 账户用量报表（cURL）"
+description_ar: "ولّد واسترجع تقارير الاستخدام للفوترة والتحليلات والمواءمة. توفّر هذه المهارة أمثلة REST API (curl)."
 description_zh: "通过 curl 调用 Telnyx REST API 生成并获取用量报表，用于账单核对、用量分析和财务对账。"
 examples_zh:
   - "用 curl 拉取本月的 Telnyx 用量报表做对账"
   - "用 curl 生成一份按号码分组的用量报告"
+examples_ar:
+  - "استخدم تقارير الحساب — REST API (curl) لهذه المهمة"
+  - "ساعدني في تطبيق تقارير الحساب — REST API (curl) على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

@@ -1,5 +1,6 @@
 ---
 name: outlines
+name_ar: "Outlines"
 description: >-
   Guarantee valid JSON/XML/code structure during generation, use Pydantic models
   for type-safe outputs, support local models (Transformers, vLLM), and maximize
@@ -10,6 +11,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - prompt engineering
   - outlines
@@ -21,11 +23,15 @@ examples:
   - Use outlines for this task
   - Help me apply outlines to my current project
 name_zh: "Outlines 结构化生成"
+description_ar: "اضمن بنية JSON/XML/الشيفرة الصالحة أثناء التوليد، واستخدم نماذج Pydantic لمخرجات آمنة الأنواع، وادعم النماذج المحلية (Transformers، vLLM)، وحسّن سرعة الاستدلال باستخدام Outlines — مكتبة التوليد المهيكل من dottxt.ai."
 description_zh: >-
   使用 Outlines 在生成阶段保证输出符合 JSON、XML 或代码结构，支持 Pydantic 模型和 Transformers、vLLM、llama.cpp 等本地模型后端，并通过受限 token 采样加速生成。
 examples_zh:
   - "用 Outlines 约束本地模型输出，确保返回合法的 JSON"
   - "结合 Pydantic 模型从这段文本里抽取结构化数据"
+examples_ar:
+  - "استخدم Outlines لهذه المهمة"
+  - "ساعدني في تطبيق Outlines على مشروعي الحالي"
 ---
 
 # Outlines: Structured Text Generation

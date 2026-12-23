@@ -1,17 +1,23 @@
 ---
 name: refactor-method-complexity-reduce
+name_ar: "تقليل تعقيد الدالة"
 name_zh: "方法复杂度瘦身"
+description_ar: "أعد هيكلة الدالة المعطاة `${input:methodName}` لتقليل تعقيدها المعرفي إلى `${input:complexityThreshold}` أو أقل، عبر استخراج دوال مساعدة."
 description: "Refactor given method `${input:methodName}` to reduce its cognitive complexity to `${input:complexityThreshold}` or below, by extracting helper methods."
 description_zh: "把指定方法的重构到认知复杂度阈值以下：通过提取聚焦的辅助方法拆散逻辑。方法太绕读不下去时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Reduce the complexity of this method"
   - "Extract helpers to get under the threshold"
 examples_zh:
   - "降低这个方法的复杂度"
   - "拆几个辅助方法把复杂度降下来"
+examples_ar:
+  - "قلل تعقيد هذه الدالة"
+  - "استخرج دوالًا مساعدة للوصول تحت الحد"
 author: GitHub
 version: 1.0.0
 tags:

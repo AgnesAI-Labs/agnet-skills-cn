@@ -1,5 +1,6 @@
 ---
 name: "arecon-review-process"
+name_ar: "عملية مراجعة ARE"
 description: >-
   Use when calibrating expectations for the Annual Review of Economics (ARE) Editorial Committee review cycle on an invited article — what happens after delivery, who reviews, the accuracy/rigor/balance bar, and the annual-volume timeline. Sets expectations; it does not run the delivery preflight (arecon-submission) or draft the response letter (arecon-revision).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - arecon
   - review
@@ -16,10 +18,14 @@ examples:
   - Use arecon review process for this task
   - Help me apply arecon review process to my current project
 name_zh: "《Annual Review of Economics》审稿流程"
+description_ar: "يُستخدم عند معايرة التوقعات لدورة مراجعة اللجنة التحريرية في Annual Review of Economics (ARE) لمقال مدعو — ما يحدث بعد التسليم، ومن يراجع، ومعيار الدقة/الصرامة/التوازن، والجدول الزمني للمجلد السنوي. يحدد التوقعات؛ ولا يجري الفحص النهائي للتسليم (arecon-submission) أو يصوغ خطاب الرد (arecon-revision)."
 description_zh: "说明《Annual Review of Economics》约稿文章交稿后的评审流程：被邀请不等于自动录用，编辑委员会会按准确性、严谨性和平衡性评审并可能送另一位委员或外部专家，以及年度卷的制作时间线。"
 examples_zh:
   - "经济学年度评论的约稿交稿后还会外审吗，大概多久有反馈？"
   - "编辑委员会评审综述时最看重哪些方面，年度卷的时间线该怎么安排？"
+examples_ar:
+  - "استخدم عملية مراجعة ARE لهذه المهمة"
+  - "ساعدني في تطبيق عملية مراجعة ARE على مشروعي الحالي"
 ---
 
 # Review Process — What to Expect (arecon-review-process)

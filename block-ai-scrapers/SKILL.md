@@ -1,5 +1,6 @@
 ---
 name: block-ai-scrapers
+name_ar: "حظر أدوات كشط AI"
 description: >-
   Block AI coding agents (Claude Code, Cursor, OpenCode, Grok, Codex, ChatGPT,
   Perplexity), WebFetch tools, CLI scrapers, and headless browsers from scraping
@@ -14,6 +15,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - block
   - ai
@@ -22,11 +24,15 @@ examples:
   - Use block ai scrapers for this task
   - Help me apply block ai scrapers to my current project
 name_zh: "屏蔽 AI 爬虫"
+description_ar: "حظر وكلاء البرمجة بالذكاء الاصطناعي (Claude Code، Cursor، OpenCode، Grok، Codex، ChatGPT، Perplexity) وأدوات WebFetch وأدوات الكشط CLI والمتصفحات بدون واجهة من كشط موقعك أو API مع إبقاء فهرسة Googlebot SEO المعتمدة سليمة وتحويل كل عملية كشط محظورة إلى عنوان URL لمنتجك. تُستخدم عندما يريد المستخدم منع الكشط أو حظر روبوتات AI أو حماية صفحات مجموعات البيانات أو إضافة قواعد llms.txt أو robots.txt أو إيقاف حصاد curl/Playwright أو حماية أرصدة API وقواعد البيانات."
 description_zh: >-
   搭建并验证网站防护规则，阻止 Claude Code、Cursor、WebFetch、curl 和无头浏览器等抓取内容或消耗 API 额度，同时保留 Googlebot 正常索引。
 examples_zh:
   - "给官网加一套规则，阻止 AI 爬虫抓取付费数据集页面但别影响 Google 收录"
   - "怎么防止别人用 Playwright 批量抓取我们 API 的数据"
+examples_ar:
+  - "استخدم حظر أدوات كشط AI لهذه المهمة"
+  - "ساعدني في تطبيق حظر أدوات كشط AI على مشروعي الحالي"
 ---
 
 # Block AI scrapers and coding agents

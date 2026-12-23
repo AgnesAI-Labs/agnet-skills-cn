@@ -1,5 +1,6 @@
 ---
 name: "poq-workflow"
+name_ar: "دليل سير عمل مجلة POQ"
 description: >-
   Use as the entry point for any Public Opinion Quarterly (POQ) manuscript. Routes to the right POQ sub-skill based on where you are in the lifecycle and which submission type (Original Article, Research Note, Polls in Context, Research Synthesis, Book Review) fits. It dispatches; it does not draft content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - poq
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use poq workflow for this task
   - Help me apply poq workflow to my current project
 name_zh: "《Public Opinion Quarterly》项目流程"
+description_ar: "استخدمها كنقطة دخول لأي مخطوطة Public Opinion Quarterly (POQ). توجّه إلى مهارة POQ الفرعية الصحيحة بحسب موقعك في دورة الحياة ونوع التقديم المناسب (Original Article، Research Note، Polls in Context، Research Synthesis، Book Review). توزع؛ ولا تكتب المحتوى."
 description_zh: "《Public Opinion Quarterly》（POQ）稿件的入口路由器：根据稿件所处阶段和投稿类型（Original Article、Research Note、Polls in Context、Research Synthesis、Book Review）指向对应的 POQ 子技能，不负责起草内容。"
 examples_zh:
   - "我刚准备投 POQ，不知道该先用哪个技能，帮我按阶段指路"
   - "POQ 的 Research Synthesis 和 Book Review 分别走什么流程？"
+examples_ar:
+  - "استخدم دليل سير عمل مجلة POQ لهذه المهمة"
+  - "ساعدني في تطبيق دليل سير عمل مجلة POQ على مشروعي الحالي"
 ---
 
 # POQ Workflow Router (poq-workflow)

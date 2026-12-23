@@ -1,5 +1,6 @@
 ---
 name: chandra-ocr
+name_ar: "Chandra OCR"
 description: >-
   Chandra OCR 2 is an open-weights model from Datalab that converts page images
   and PDFs into Markdown, HTML or JSON layout chunks, keeping tables, math,
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - ocr
   - document-processing
@@ -22,11 +24,15 @@ examples:
   - Use chandra ocr for this task
   - Help me apply chandra ocr to my current project
 name_zh: "Chandra OCR 文档识别"
+description_ar: "Chandra OCR 2 نموذج مفتوح الأوزان من Datalab يحوّل صور الصفحات وPDF إلى Markdown أو HTML أو قطع تخطيط JSON، مع الحفاظ على الجداول والرياضيات والنماذج ذات مربعات الاختيار والكتابة اليدوية. تُستخدم عندما يطلب المستخدم OCR لـ PDF ممسوح ضوئيًا، أو استخراج جداول من صورة، أو قراءة نماذج مكتوبة بخط اليد، أو تشغيل نموذج OCR للمستندات محليًا أو عبر vLLM باستخدام chandra CLI أو حزمة Python."
 description_zh: >-
   使用 Datalab 的开源模型 Chandra OCR 2 将扫描 PDF 和页面图像转换为 Markdown、HTML 或 JSON，保留表格、数学公式、手写内容和复选框表单。
 examples_zh:
   - "把这份 40 页的扫描合同转成 Markdown"
   - "从这批发票扫描件里提取明细行并导出为 CSV"
+examples_ar:
+  - "استخدم Chandra OCR لهذه المهمة"
+  - "ساعدني في تطبيق Chandra OCR على مشروعي الحالي"
 ---
 
 # Chandra OCR

@@ -1,5 +1,6 @@
 ---
 name: novu
+name_ar: "Novu"
 description: >-
   Novu is open-source notification infrastructure: one workflow sends email,
   SMS, push, in-app and chat messages, with digests, delays, subscriber
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
+category_name_ar: "إنتاجية المكتب"
 tags:
   - notifications
   - novu
@@ -23,11 +25,15 @@ examples:
   - Use novu for this task
   - Help me apply novu to my current project
 name_zh: "Novu 通知工作流"
+description_ar: "Novu بنية إشعارات مفتوحة المصدر: سير عمل واحد يرسل البريد والرسائل النصية والدفع والإشعارات داخل التطبيق والمحادثات، مع ملخصات وتأخيرات وتفضيلات المشتركين وReact Inbox جاهز. استخدمه عندما يطلب شخص «إضافة إشعارات» أو «إرسال بريد وSMS من سير عمل واحد» أو «جرس إشعارات داخل التطبيق» أو «إشعارات مجمّعة أو دفعية» أو «سير عمل Novu» أو «Novu Inbox» أو «استبدال كود الإشعارات لدي بـ Novu»."
 description_zh: >-
   Novu 开源通知基础设施，通过一个工作流向邮件、短信、推送、应用内和聊天渠道发送消息，支持延迟、摘要、订阅者偏好和 React Inbox 组件。
 examples_zh:
   - "用 Novu 给订单状态更新做一套应用内、邮件和短信通知。"
   - "把频繁的评论提醒合并成摘要，用 Novu 工作流按小时批量发送。"
+examples_ar:
+  - "استخدم Novu لهذه المهمة"
+  - "ساعدني في تطبيق Novu على مشروعي الحالي"
 ---
 
 # Novu

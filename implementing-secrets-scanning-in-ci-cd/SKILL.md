@@ -1,5 +1,6 @@
 ---
 name: "implementing-secrets-scanning-in-ci-cd"
+name_ar: "فحص الأسرار في CI/CD"
 description: >-
   Integrate gitleaks and trufflehog into CI/CD pipelines to detect leaked secrets before deployment
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - secrets
   - ci
@@ -16,10 +18,14 @@ examples:
   - Use implementing secrets scanning in ci cd for this task
   - Help me apply implementing secrets scanning in ci cd to my current project
 name_zh: "CI/CD 流水线密钥扫描接入"
+description_ar: "دمج gitleaks وtrufflehog في خطوط أنابيب CI/CD لكشف الأسرار المسربة قبل النشر."
 description_zh: "把 Gitleaks 和 trufflehog 集成到 GitHub Actions、GitLab CI、Jenkins 等 CI/CD 流水线中，在部署前扫描源码与提交历史里误提交的 API 密钥、令牌和密码，并设置阻断高危发现的发布门禁。"
 examples_zh:
   - "在 GitHub Actions 里加 Gitleaks 和 trufflehog 扫描，发现高危密钥就阻止部署"
   - "CI 上 trufflehog 扫描历史很慢，怎么配置只检查新增提交"
+examples_ar:
+  - "استخدم فحص الأسرار في CI/CD لهذه المهمة"
+  - "ساعدني في تطبيق فحص الأسرار في CI/CD على مشروعي الحالي"
 ---
 
 

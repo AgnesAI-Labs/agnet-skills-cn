@@ -1,5 +1,6 @@
 ---
 name: "acm-mobicom"
+name_ar: "ACM MobiCom"
 description: >-
   Use when targeting ACM MobiCom (MobiCom) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for mobile networking.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - acm
   - mobicom
@@ -15,10 +17,14 @@ examples:
   - Use acm mobicom for this task
   - Help me apply acm mobicom to my current project
 name_zh: "ACM MobiCom 会议匹配"
+description_ar: "يُستخدم عند استهداف ACM MobiCom (MobiCom) أو تقرير مدى ملاءمة مخطوطة علوم حاسوب لهذا المحفل. يضبط ملاءمة المؤتمر، والتأطير، وعتبة الأدلة، وفحوص دورة التقديم، وموقف الرد، ومخاطر الرفض السريع (desk-reject) للشبكات المتنقلة."
 description_zh: "移动计算、无线网络、边缘系统、感知与移动 AI 基础设施论文投 ACM MobiCom 是否契合？技能关注真实无线/移动约束和令人信服的部署证据，提供贡献重定位、投稿周期核查、审稿回复准备与桌拒风险。"
 examples_zh:
   - "我这篇基于边缘计算的移动感知系统适合投 MobiCom 吗？"
   - "帮我按 MobiCom 的标准补强这篇无线网络论文的真实部署证据"
+examples_ar:
+  - "استخدم ACM MobiCom لهذه المهمة"
+  - "ساعدني في تطبيق ACM MobiCom على مشروعي الحالي"
 ---
 
 # ACM MobiCom (MobiCom)

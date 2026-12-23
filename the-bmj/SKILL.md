@@ -1,5 +1,6 @@
 ---
 name: "the-bmj"
+name_ar: "مجلة The BMJ"
 description: >-
   Use when targeting The BMJ or deciding whether a clinical medicine or evidence-based medicine manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,16 +9,21 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - bmj
 examples:
   - Use the bmj for this task
   - Help me apply the bmj to my current project
 name_zh: "《The BMJ》期刊匹配"
+description_ar: "يُستخدم عند استهداف مجلة The BMJ أو تحديد ما إذا كانت مخطوطة طب سريري أو طب مبني على الأدلة تناسب هذه الوجهة. يشفّر ملاءمة المجلة وتأطير العمل ومعيار المنهج والأدلة وأسلوب المجلة وإعادة فحص التقديم الرسمي وتقارير الرفض الإداري."
 description_zh: "判断临床医学或循证医学稿件是否适合投《The BMJ》：强调以患者为中心、方法透明、开放数据和患者参与，覆盖临床研究、卫生政策与研究诚信等主题，评估契合度与报告规范。"
 examples_zh:
   - "这篇临床研究适合投 The BMJ 吗，它的患者参与和研究透明度够不够"
   - "按 BMJ 的开放数据和报告规范帮我评估这篇循证医学稿件"
+examples_ar:
+  - "استخدم مجلة The BMJ لهذه المهمة"
+  - "ساعدني في تطبيق مجلة The BMJ على مشروعي الحالي"
 ---
 
 # The BMJ (the-bmj)

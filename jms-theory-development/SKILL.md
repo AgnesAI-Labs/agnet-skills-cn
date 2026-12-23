@@ -1,5 +1,6 @@
 ---
 name: "jms-theory-development"
+name_ar: "بناء النظرية — JMS"
 description: >-
   Use when the theoretical argument is the bottleneck for a Journal of Management Studies (JMS) manuscript — building a mechanism and deriving hypotheses a priori, OR abstracting grounded constructs and propositions from qualitative data. Constructs the theory both deductively and inductively; it does not run the analysis (jms-data-analysis) or write the final contribution paragraph (jms-contribution-framing).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jms
   - theory
@@ -16,10 +18,14 @@ examples:
   - Use jms theory development for this task
   - Help me apply jms theory development to my current project
 name_zh: "《Journal of Management Studies》理论构建"
+description_ar: "استخدمها عندما تكون الحجة النظرية هي العقبة لمخطوطة Journal of Management Studies (JMS) — بناء آلية واستنباط فرضيات مسبقة، أو تجريد بنى واقتراحات مؤصلة من بيانات نوعية. تبني النظرية استنباطيًا واستقرائيًا؛ ولا تجري التحليل (jms-data-analysis) ولا تكتب فقرة المساهمة النهائية (jms-contribution-framing)."
 description_zh: "构建《Journal of Management Studies》（JMS）稿件的理论论证：既包括演绎地建立机制并事先推出假设，也包括从定性资料中归纳抽象出构念和命题，应对审稿人“只是描述不是理论”的批评。"
 examples_zh:
   - "我的定性研究被 JMS 审稿人说成只是描述，帮我从资料里抽象出构念和命题"
   - "帮我为这篇 JMS 稿件的假设补上机理论证，别只写 A 和 B 正相关"
+examples_ar:
+  - "استخدم بناء النظرية — JMS لهذه المهمة"
+  - "ساعدني في تطبيق بناء النظرية — JMS على مشروعي الحالي"
 ---
 
 # Theory Development (jms-theory-development)

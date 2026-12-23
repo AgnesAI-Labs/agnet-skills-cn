@@ -1,5 +1,6 @@
 ---
 name: "sosp-related-work"
+name_ar: "الأعمال ذات الصلة في SOSP"
 description: >-
   Use when positioning a SOSP submission against the systems literature — the SOSP/OSDI lineage a PC expects you to know, structural comparison instead of citation listing, third-person self-citation under double-blind rules, and handling concurrent work across the now-annual systems deadline circuit.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - sosp
   - related
@@ -16,10 +18,14 @@ examples:
   - Use sosp related work for this task
   - Help me apply sosp related work to my current project
 name_zh: "ACM SOSP 相关工作"
+description_ar: "استخدمه عند تحديد موقع تقديم SOSP مقابل أدبيات الأنظمة — سلالة SOSP/OSDI التي تتوقع منك لجنة PC معرفتها، والمقارنة البنيوية بدلًا من سرد الاقتباسات، والاستشهاد الذاتي بصيغة الغائب ضمن قواعد الإخفاء المزدوج، والتعامل مع الأعمال المتزامنة عبر حلقة مواعيد الأنظمة السنوية الآن."
 description_zh: "撰写或审计 SOSP 投稿的相关工作：覆盖程序委员会期待熟悉的 SOSP/OSDI 系统谱系，用结构性对比代替引用罗列，在双盲规则下以第三人称自引，并处理年度会议周期中的同期工作。"
 examples_zh:
   - "帮我按 SOSP/OSDI 谱系重写论文的相关工作部分"
   - "SOSP 相关工作该怎么双盲引用自己的论文，帮我检查"
+examples_ar:
+  - "استخدم الأعمال ذات الصلة في SOSP لهذه المهمة"
+  - "ساعدني في تطبيق الأعمال ذات الصلة في SOSP على مشروعي الحالي"
 ---
 
 # SOSP Related Work

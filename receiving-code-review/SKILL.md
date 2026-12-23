@@ -1,6 +1,8 @@
 ---
 name: receiving-code-review
+name_ar: "تلقي مراجعة الكود"
 name_zh: 处理评审意见
+description_ar: "استخدمه عند تلقي ملاحظات مراجعة الكود، قبل تنفيذ الاقتراحات، خاصة إذا بدت الملاحظات غير واضحة أو مشكوكًا فيها تقنيًا — يتطلب صرامة تقنية وتحققًا، لا موافقة استعراضية أو تنفيذًا أعمى."
 description: >-
   Use when receiving code review feedback, before implementing suggestions,
   especially if feedback seems unclear or technically questionable - requires
@@ -11,10 +13,15 @@ description_zh: >-
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples_zh:
   - 评审提了一堆意见，我该怎么处理
   - 这些修改建议要全改吗
   - 帮我把评审意见过一遍
+examples_ar:
+  - "طلب المراجع تغييرات، تعامل معها"
+  - "هل يجب أن أطبّق كل هذه الملاحظات؟"
+  - "عالج تعليقات المراجعة"
 examples:
   - Reviewer asked for changes, handle it
   - Should I apply all this feedback?

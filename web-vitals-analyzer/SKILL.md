@@ -1,5 +1,6 @@
 ---
 name: web-vitals-analyzer
+name_ar: "محلّل مؤشرات الويب الأساسية"
 description: >-
   Analyze and optimize Core Web Vitals (LCP, CLS, INP) and frontend performance.
   Use when a user asks to improve page speed, fix layout shifts, reduce loading
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - performance
   - web-vitals
@@ -22,11 +24,15 @@ examples:
   - Use web vitals analyzer for this task
   - Help me apply web vitals analyzer to my current project
 name_zh: "Core Web Vitals 分析"
+description_ar: "حلّل وحسّن Core Web Vitals (LCP وCLS وINP) وأداء الواجهة الأمامية. يُستخدم عندما يطلب المستخدم تحسين سرعة الصفحة، أو إصلاح إزاحات التخطيط، أو تقليل أوقات التحميل، أو تحليل تقارير Lighthouse، أو تحسين حجم الحزمة، أو تحسين درجات Google PageSpeed. يغطي تحسين الصور، وتقسيم الكود، وتحميل الخطوط، والموارد المعيقة للعرض، وتكاليف تنفيذ JavaScript."
 description_zh: >-
   诊断并优化 Core Web Vitals（LCP、CLS、INP）和前端性能，分析 Lighthouse 报告、图片优化、代码分割、字体加载和阻塞渲染资源，给出按优先级排序的修复建议。
 examples_zh:
   - "这个营销落地页的 LCP 超过 4 秒了，帮我找出瓶颈并给出优化方案"
   - "分析这份 Lighthouse 报告，按收益排序列出该先修哪些性能问题"
+examples_ar:
+  - "استخدم محلّل مؤشرات الويب الأساسية لهذه المهمة"
+  - "ساعدني في تطبيق محلّل مؤشرات الويب الأساسية على مشروعي الحالي"
 ---
 
 # Web Vitals Analyzer

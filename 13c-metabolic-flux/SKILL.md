@@ -1,5 +1,6 @@
 ---
 name: 13c-metabolic-flux
+name_ar: "تدفقات الأيض 13C"
 description: >-
   Estimates intracellular metabolic fluxes from steady-state carbon-13
   isotope-tracing measurements using validated atom maps, mfapy isotope
@@ -15,6 +16,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - 13c
   - metabolic
@@ -23,11 +25,15 @@ examples:
   - Use 13c metabolic flux for this task
   - Help me apply 13c metabolic flux to my current project
 name_zh: "13C 代谢流分析"
+description_ar: "يقدّر تدفقات الأيض داخل الخلايا من قياسات تتبّع نظائر الكربون-13 في الحالة المستقرة باستخدام خرائط ذرّات مُتحقَّق منها، ومحاكاة نظائر mfapy، وملاءمة متعددة البدايات مقيّدة، وتشخيصات ملفات التدفق. يُستخدم في 13C-MFA، وتتبّع الكربون، وتوزيعات الأيزوميرات الكتلية (MDVs/MIDs)، والأيزوميرات الموضعية، وتجارب التتبّع المتوازية، وتحديد ما إذا كانت بيانات الوسم تُقيّد تدفق مسار ما. يميّز الاستدلال القائم على الوسم المقيس من تحليل توازن التدفق COBRA ويُعلّم التجارب التي تتطلب MFA غير مستقرة."
 description_zh: >-
   基于稳态碳-13 同位素示踪数据估算胞内代谢通量，使用经校验的原子映射、mfapy 同位素模拟与带约束的多起点拟合，并提供通量剖面诊断，判断标记数据能否约束特定通路通量。适用于 13C-MFA、平行示踪实验与质量同位素分布分析。
 examples_zh:
   - "用这批 13C 标记实验的 MDV 数据，估算中心碳代谢的通量分布"
   - "帮我判断现有标记测量是否足以约束这条支路的通量分裂"
+examples_ar:
+  - "استخدم تدفقات الأيض 13C لهذه المهمة"
+  - "ساعدني في تطبيق تدفقات الأيض 13C على مشروعي الحالي"
 ---
 
 # Carbon-13 metabolic flux inference

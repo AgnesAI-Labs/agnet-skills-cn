@@ -1,5 +1,6 @@
 ---
 name: "detecting-shadow-api-endpoints"
+name_ar: "كشف نقاط نهاية API الظلية"
 description: >-
   Discover and inventory shadow API endpoints that operate outside documented OpenAPI/Swagger specs, using traffic analysis against API gateways (Kong, AWS API Gateway, Envoy), cloud configuration scanning, and source code repository mining for undocumented routes. Use when assessing API attack surface, auditing for forgotten test environments or deprecated API versions still running, or building an API registration governance policy.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - shadow
   - api
@@ -16,10 +18,14 @@ examples:
   - Use detecting shadow api endpoints for this task
   - Help me apply detecting shadow api endpoints to my current project
 name_zh: "影子 API 端点发现"
+description_ar: "اكتشف واجرد نقاط نهاية API الظلية العاملة خارج مواصفات OpenAPI/Swagger الموثقة، باستخدام تحليل الحركة عند بوابات API (Kong، AWS API Gateway، Envoy)، ومسح تهيئة السحابة، وتعدين مستودعات الكود بحثًا عن مسارات غير موثقة. استخدمها عند تقييم سطح هجوم API، أو تدقيق بيئات اختبار منسية أو إصدارات API مهملة لا تزال تعمل، أو بناء سياسة حوكمة لتسجيل API."
 description_zh: "通过分析 API 网关（Kong、AWS API Gateway、Envoy）流量、扫描云配置和挖掘代码仓库中未文档化的路由，发现并清点不在 OpenAPI/Swagger 规范内的影子 API 端点，适用于评估 API 攻击面或治理已废弃接口。"
 examples_zh:
   - "对比网关流量和 Swagger 文档，找出没有登记的影子 API 接口"
   - "扫描代码仓库和云配置，清点还在运行的测试环境或废弃版本接口"
+examples_ar:
+  - "استخدم كشف نقاط نهاية API الظلية لهذه المهمة"
+  - "ساعدني في تطبيق كشف نقاط نهاية API الظلية على مشروعي الحالي"
 ---
 
 # Detecting Shadow API Endpoints

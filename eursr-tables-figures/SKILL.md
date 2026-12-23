@@ -1,5 +1,6 @@
 ---
 name: "eursr-tables-figures"
+name_ar: "جداول وأشكال ESR"
 description: >-
   Use when building tables and figures for a European Sociological Review (ESR) manuscript. ESR excludes tables and figures from the ~8,000-word count but expects them to be clear, self-contained, and to carry magnitude and uncertainty for a comparative quantitative readership. Designs exhibits; it does not run the analysis.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - eursr
   - tables
@@ -16,10 +18,14 @@ examples:
   - Use eursr tables figures for this task
   - Help me apply eursr tables figures to my current project
 name_zh: "《European Sociological Review》图表制作"
+description_ar: "يُستخدم عند إعداد الجداول والأشكال لمخطوطة European Sociological Review (ESR). تستثني ESR الجداول والأشكال من حد الكلمات البالغ نحو 8,000 كلمة لكنها تتوقع أن تكون واضحة ومكتفية بذاتها وتحمل الحجم وعدم اليقين لقارئ كمي مقارن. يصمم المعروضات؛ ولا يشغّل التحليل."
 description_zh: "设计 ESR 稿件的表格与图：该刊不把图表计入约 8,000 词字数，但要求图表清晰、自包含，并向比较定量读者呈现效应量级与不确定性。"
 examples_zh:
   - "ESR 不计图表字数，帮我设计一张能说清跨国比较的主结果表"
   - "审稿人说我的图看不出不确定性，怎么改？"
+examples_ar:
+  - "استخدم جداول وأشكال ESR لهذه المهمة"
+  - "ساعدني في تطبيق جداول وأشكال ESR على مشروعي الحالي"
 ---
 
 # Tables & Figures (eursr-tables-figures)

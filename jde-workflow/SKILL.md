@@ -1,5 +1,6 @@
 ---
 name: "jde-workflow"
+name_ar: "سير العمل — JDE"
 description: >-
   Use when deciding which jde-* sub-skill to invoke next, or when sequencing manuscript work from topic selection through rebuttal for a Journal of Development Economics (JDE) submission. Routes — it does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jde
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use jde workflow for this task
   - Help me apply jde workflow to my current project
 name_zh: "《Journal of Development Economics》项目流程"
+description_ar: "استخدمها عند تقرير مهارة jde-* الفرعية التي تستدعيها تاليًا، أو عند ترتيب عمل المخطوطة من اختيار الموضوع حتى الرد على المحكمين لتقديم إلى Journal of Development Economics (JDE). توجّه — ولا تحل محل — المهارات المتخصصة."
 description_zh: "决定下一个该用哪个 jde 子技能，或为 Journal of Development Economics 投稿排版从选题到返修答复的工作顺序；只做路由，不替代专项技能。"
 examples_zh:
   - "我这篇 JDE 稿件的识别策略定了，按流程下一步该先做分析还是图表？"
   - "帮我按 Journal of Development Economics 的投稿阶段排一下各技能的使用顺序"
+examples_ar:
+  - "استخدم سير العمل — JDE لهذه المهمة"
+  - "ساعدني في تطبيق سير العمل — JDE على مشروعي الحالي"
 ---
 
 # JDE Workflow Router (jde-workflow)

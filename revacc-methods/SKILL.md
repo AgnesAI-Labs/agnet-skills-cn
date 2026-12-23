@@ -1,5 +1,6 @@
 ---
 name: "revacc-methods"
+name_ar: "RAST — المنهجية"
 description: >-
   Use when research design and identification are the bottleneck for a Review of Accounting Studies (RAST) manuscript — choosing the setting, shock, and design that credibly identify an accounting effect, or fixing the primitives and solution concept of an analytical model. Designs the study; it does not run the estimation and robustness (revacc-data-analysis) or frame the contribution (revacc-contribution-framing).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - revacc
   - methods
@@ -15,10 +17,14 @@ examples:
   - Use revacc methods for this task
   - Help me apply revacc methods to my current project
 name_zh: "《Review of Accounting Studies》研究设计"
+description_ar: "يُستخدم عندما يكون تصميم البحث والتحديد عنق الزجاجة في مخطوطة Review of Accounting Studies (RAST) — اختيار السياق والصدمة والتصميم التي تحدد أثرًا محاسبيًا بشكل موثوق، أو إصلاح البديهيات ومفهوم الحل لنموذج تحليلي. يصمم الدراسة؛ ولا يجري التقدير والمتانة (revacc-data-analysis) ولا يؤطر المساهمة (revacc-contribution-framing)."
 description_zh: "当《Review of Accounting Studies》（RAST）稿件的研究设计与识别成为瓶颈时，帮助选择合适的设定、冲击和识别策略来估计会计效应（如信息披露、准则采纳、审计或税务制度），或为分析模型确定原始假设、时序与均衡概念。只做设计，不跑估计。"
 examples_zh:
   - "我的 RAST 信息披露研究处理是内生的，帮我设计一个可信的识别策略"
   - "分析模型的原型和均衡概念怎么定？帮我按 RAST 的分析建模要求处理"
+examples_ar:
+  - "استخدم RAST — المنهجية لهذه المهمة"
+  - "ساعدني في تطبيق RAST — المنهجية على مشروعي الحالي"
 ---
 
 # Research Design & Identification (revacc-methods)

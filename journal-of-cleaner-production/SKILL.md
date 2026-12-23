@@ -1,5 +1,6 @@
 ---
 name: "journal-of-cleaner-production"
+name_ar: "مجلة الإنتاج الأنظف"
 description: >-
   Use when targeting the Journal of Cleaner Production or deciding whether a cleaner-production/sustainability manuscript fits this venue. Encodes the journal's fit, the cleaner-production contribution and methodological-transparency bar, LCA/system-boundary expectations, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - cleaner
@@ -16,10 +18,14 @@ examples:
   - Use journal of cleaner production for this task
   - Help me apply journal of cleaner production to my current project
 name_zh: "《Journal of Cleaner Production》期刊匹配"
+description_ar: "استخدم هذه المهارة عند الاستهداف إلى Journal of Cleaner Production أو تقرير مدى ملاءمة مخطوطة في الإنتاج الأنظف/الاستدامة لهذه المنصة. ترمّز ملاءمة المجلة، ومعيار مساهمة الإنتاج الأنظف والشفافية المنهجية، وتوقعات تقييم دورة الحياة/حدود النظام (LCA/system-boundary)، والأسلوب الداخلي، وإعادة الفحص الرسمي للتقديم، واستدلالات الرفض المكتبي."
 description_zh: "评估清洁生产与可持续性稿件是否契合 Journal of Cleaner Production（JCLP，Elsevier）：要求方法透明、清洁生产或可持续转型贡献明确，重视 LCA 假设、系统边界与数据来源，覆盖面比同行资源循环刊更广。"
 examples_zh:
   - "我的 LCA 案例研究系统边界说不清，帮我评估能不能投 Journal of Cleaner Production"
   - "帮我把这篇循环经济论文按 JCLP 的清洁生产贡献和透明方法要求重新框定"
+examples_ar:
+  - "استخدم مجلة الإنتاج الأنظف لهذه المهمة"
+  - "ساعدني في تطبيق مجلة الإنتاج الأنظف على مشروعي الحالي"
 ---
 
 # Journal of Cleaner Production (journal-of-cleaner-production)

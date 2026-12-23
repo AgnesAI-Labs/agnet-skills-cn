@@ -1,5 +1,6 @@
 ---
 name: "tacas-experiments"
+name_ar: "التجارب في TACAS"
 description: >-
   Use when designing or auditing a TACAS (ETAPS) evaluation, covering shared verification benchmarks (SV-COMP-style task sets), fair baseline configuration and equal time budgets, honest wall-clock/scalability reporting on stated hardware, soundness checking of results, reproducibility on the clean artifact VM, and how a TACAS tool-paper evaluation differs from a SV-COMP competition entry.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - tacas
   - experiments
@@ -15,10 +17,14 @@ examples:
   - Use tacas experiments for this task
   - Help me apply tacas experiments to my current project
 name_zh: "TACAS 实验设计"
+description_ar: "استخدمه عند تصميم أو تدقيق تقييم TACAS (ETAPS)، ويغطي معايير التحقق المشتركة (مجموعات مهام بنمط SV-COMP)، وتهيئة خطوط الأساس العادلة وميزانيات وقت متساوية، والإبلاغ الصادق عن الزمن الفعلي/القابلية للتوسع على عتاد معلن، وفحص سلامة النتائج، وقابلية إعادة الإنتاج على آلة المخرجات النظيفة، وكيف تختلف تقييمات أوراق أدوات TACAS عن مدخلات مسابقة SV-COMP."
 description_zh: "设计或审计 TACAS（ETAPS）论文的评估实验：使用 SV-COMP 风格的共享验证基准，公平配置基线并给相同时间预算，在说明硬件上诚实报告实际耗时与可扩展性，核查结果可靠性，并确保能在干净制品虚拟机上复现。"
 examples_zh:
   - "帮我把 TACAS 工具论文的实验设计和基线配置过一遍，时间预算公不公平"
   - "我的验证实验只在自建基准上跑，按 TACAS 的要求该怎么改成共享基准和可复现报告"
+examples_ar:
+  - "استخدم التجارب في TACAS لهذه المهمة"
+  - "ساعدني في تطبيق التجارب في TACAS على مشروعي الحالي"
 ---
 
 # TACAS Experiments

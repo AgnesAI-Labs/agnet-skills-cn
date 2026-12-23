@@ -1,5 +1,6 @@
 ---
 name: cache-strategy
+name_ar: "استراتيجية التخزين المؤقت"
 description: >-
   Design and implement caching layers for APIs and web applications using Redis
   or Memcached. Use when you need to reduce database load, improve response
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - caching
   - redis
@@ -23,11 +25,15 @@ examples:
   - Use cache strategy for this task
   - Help me apply cache strategy to my current project
 name_zh: "缓存策略"
+description_ar: "تصميم وتنفيذ طبقات التخزين المؤقت لواجهات API وتطبيقات الويب باستخدام Redis أو Memcached. تُستخدم عندما تحتاج إلى تقليل حمل قاعدة البيانات، أو تحسين أزمنة الاستجابة، أو التعامل مع قفزات المرور. تغطي أنماط cache-aside وwrite-through وwrite-behind واستراتيجيات TTL وإبطال التخزين المؤقت ومنع التزاحم (stampede). كلمات التفعيل: cache، Redis، Memcached، TTL، cache invalidation، response time، throughput، rate limiting."
 description_zh: >-
   为 API 和 Web 应用设计并实现 Redis 或 Memcached 缓存层，涵盖 cache-aside、write-through、write-behind 模式、TTL 策略、缓存失效和缓存击穿防护，用于降低数据库负载和应对流量峰值。
 examples_zh:
   - "给这个 Express 接口加 Redis 缓存，目录数据很少变，要求响应在 10ms 内"
   - "我的热门缓存 key 过期时数据库会被打满，帮我设计防击穿和失效方案"
+examples_ar:
+  - "استخدم استراتيجية التخزين المؤقت لهذه المهمة"
+  - "ساعدني في تطبيق استراتيجية التخزين المؤقت على مشروعي الحالي"
 ---
 
 # Cache Strategy

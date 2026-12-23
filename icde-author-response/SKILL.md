@@ -1,5 +1,6 @@
 ---
 name: "icde-author-response"
+name_ar: "رد المؤلف على ICDE"
 description: >-
   Use when responding to IEEE ICDE reviews, whether drafting the rebuttal (the only response in ICDE 2027) or, in editions that offer one, a revise-and-resubmit change document (ICDE 2026's 4-week window), coordinating with area chairs, addressing systems-reviewer pushback on baselines and cost, and deciding what is feasible before the revision deadline.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - icde
   - author
@@ -16,10 +18,14 @@ examples:
   - Use icde author response for this task
   - Help me apply icde author response to my current project
 name_zh: "ICDE 审稿回复"
+description_ar: "استخدمه عند الرد على مراجعات IEEE ICDE، سواء صياغة الرد (الاستجابة الوحيدة في ICDE 2027) أو، في الطبعات التي توفرها، مستند تغييرات المراجعة وإعادة التقديم (نافذة ICDE 2026 لمدة 4 أسابيع)، مع التنسيق مع رؤساء المجالات، ومعالجة اعتراضات مراجعي الأنظمة على خطوط الأساس والتكلفة، وتحديد ما هو ممكن قبل موعد المراجعة."
 description_zh: "处理 IEEE ICDE 审稿后的作者回应：ICDE 2027 只有审稿回复后直接录用或拒稿，2026 届则设有四周的 revise-and-resubmit，需要针对系统审稿人对基线与开销的质疑逐条作答，与领域主席协调并判断修订期内能完成哪些修改。"
 examples_zh:
   - "ICDE 审稿人说我的基线没调优，rebuttal 里该怎么回应性能对比"
   - "ICDE 给了 major revision，帮我规划四周内要补哪些实验和怎么写回复信"
+examples_ar:
+  - "استخدم رد المؤلف على ICDE لهذه المهمة"
+  - "ساعدني في تطبيق رد المؤلف على ICDE على مشروعي الحالي"
 ---
 
 # ICDE Author Response

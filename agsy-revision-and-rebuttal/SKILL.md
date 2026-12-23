@@ -1,5 +1,6 @@
 ---
 name: "agsy-revision-and-rebuttal"
+name_ar: "المراجعة والرد AgSy"
 description: >-
   Use when writing the response to an Agricultural Systems (AgSy) revision decision. AgSy review is single anonymized with at least two expert systems reviewers and an editor decision, and revisions often turn on model evaluation, sensitivity/uncertainty, and trade-off framing. The response must convert each reviewer without alienating the editor. Structures the response letter; it does not fabricate new results.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - agsy
   - revision
@@ -16,10 +18,14 @@ examples:
   - Use agsy revision and rebuttal for this task
   - Help me apply agsy revision and rebuttal to my current project
 name_zh: "《Agricultural Systems》审稿回复"
+description_ar: "يُستخدم عند كتابة الرد على قرار مراجعة في Agricultural Systems (AgSy). مراجعة AgSy أحادية الإخفاء بمحكمين خبراء في الأنظمة اثنين على الأقل وقرار محرر، وغالبًا ما تدور المراجعات حول تقييم النموذج والحساسية/عدم اليقين وتأطير المقايضات. يجب أن يحوّل الرد كل محكم دون إبعاد المحرر. يهيكل خطاب الرد؛ ولا يختلق نتائج جديدة."
 description_zh: "针对《Agricultural Systems》的修回决定撰写答复信：回应至少两位系统审稿人和编辑关注的模型校准评估、敏感性与不确定性及权衡与决策框架，逐条答复并保持编辑对修改方向的信心。"
 examples_zh:
   - "AgSy 大修，两位审稿人一个要更多情景一个要简化模型，回复信怎么写？"
   - "帮我把 AgSy 审稿意见整理成逐条回复和修改计划"
+examples_ar:
+  - "استخدم المراجعة والرد AgSy لهذه المهمة"
+  - "ساعدني في تطبيق المراجعة والرد AgSy على مشروعي الحالي"
 ---
 
 # Revision & Rebuttal (agsy-revision-and-rebuttal)

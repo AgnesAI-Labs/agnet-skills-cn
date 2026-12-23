@@ -1,5 +1,6 @@
 ---
 name: lead-scoring-model
+name_ar: "نموذج تقييم العملاء المحتملين"
 description: >-
   Builds a custom lead scoring model for a business. Takes ICP definition,
   historical win/loss data, CRM export. Analyzes which attributes correlate with
@@ -12,6 +13,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - lead
   - scoring
@@ -20,11 +22,15 @@ examples:
   - Use lead scoring model for this task
   - Help me apply lead scoring model to my current project
 name_zh: "线索评分模型"
+description_ar: "يبني نموذج تقييم مخصصًا للعملاء المحتملين لمنشأة. يأخذ تعريف ICP وبيانات الفوز/الخسارة التاريخية وتصدير CRM. يحلل السمات المرتبطة بالصفقات المغلقة بالفوز. يولّد lead-scoring-model.md بأبعاد التقييم وقيم النقاط والحدود ودليل تنفيذ CRM ومنهجية التحقق. يمكنه أيضًا تقييم دفعة من العملاء المحتملين الحاليين مقابل النموذج."
 description_zh: >-
   基于企业理想客户画像、历史赢单输单数据和 CRM 导出，构建数据驱动的自定义线索评分模型，输出评分维度、分值、阈值、CRM 落地指南和验证方法，也可批量给现有线索打分。
 examples_zh:
   - "用我们过去两年的赢单和丢单数据，帮我建一套线索评分模型"
   - "把这 200 条新线索按刚生成的评分模型批量打分并分级"
+examples_ar:
+  - "استخدم نموذج تقييم العملاء المحتملين لهذه المهمة"
+  - "ساعدني في تطبيق نموذج تقييم العملاء المحتملين على مشروعي الحالي"
 ---
 
 # Lead Scoring Model Builder

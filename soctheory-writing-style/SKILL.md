@@ -1,5 +1,6 @@
 ---
 name: "soctheory-writing-style"
+name_ar: "أسلوب كتابة Sociological Theory"
 description: >-
   Use when drafting or polishing a Sociological Theory (ST) manuscript so it reads as an argument for a broad theoretical readership, follows the ASA Style Guide, and fits ST's length cap (max ~14,500 words inclusive of footnotes, references, tables, figures, and appendices — verify current). Tightens prose and format; it does not invent content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - soctheory
   - style
@@ -15,10 +17,14 @@ examples:
   - Use soctheory writing style for this task
   - Help me apply soctheory writing style to my current project
 name_zh: "《Sociological Theory》写作风格"
+description_ar: "استخدمه عند صياغة أو صقل مخطوطة Sociological Theory (ST) بحيث تقرأ كحجة لجمهور نظري واسع، وتتبع دليل أسلوب ASA، وتناسب حدّ الطول في ST (بحد أقصى ~14,500 كلمة شاملًا الحواشي والمراجع والجداول والأشكال والملاحق — تحقّق من الحالي). يشدد النص والصيغة؛ ولا يخترع محتوى."
 description_zh: "起草或润色《Sociological Theory》稿件，让全文读起来是面向广泛理论读者的持续论证，符合 ASA 第 7 版格式规范，并把篇幅控制在约 14500 词以内（含脚注、参考文献、图表和附录，需以现行规定为准）。"
 examples_zh:
   - "帮我按 ST 的篇幅上限和 ASA 格式精简这篇理论论文"
   - "我的《社会学理论》稿子语言太散，帮我收紧成连贯的理论论证"
+examples_ar:
+  - "استخدم أسلوب كتابة Sociological Theory لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب كتابة Sociological Theory على مشروعي الحالي"
 ---
 
 # Writing Style (soctheory-writing-style)

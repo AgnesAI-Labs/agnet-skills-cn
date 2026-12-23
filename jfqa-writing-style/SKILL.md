@@ -1,5 +1,6 @@
 ---
 name: "jfqa-writing-style"
+name_ar: "أسلوب الكتابة — JFQA"
 description: >-
   Use when applying the house writing style for a Journal of Financial and Quantitative Analysis (JFQA) manuscript — precise quantitative finance prose, the strict ≤100-word one-paragraph abstract, and the prescriptive 8.5x11 / 1-inch / 12-pt Times New Roman double-spaced layout submitted as a text-searchable PDF. Use to polish a draft to JFQA conventions before submission.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jfqa
   - style
@@ -15,10 +17,14 @@ examples:
   - Use jfqa writing style for this task
   - Help me apply jfqa writing style to my current project
 name_zh: "《Journal of Financial and Quantitative Analysis》写作规范"
+description_ar: "استخدمها عند تطبيق أسلوب الكتابة المعتمد على مخطوطة Journal of Financial and Quantitative Analysis (JFQA) — نص تمويل كمي دقيق، والملخص الصارم في فقرة واحدة من ≤100 كلمة، وتنسيق 8.5x11 / 1 إنش / 12 نقطة Times New Roman بتباعد مزدوج المقدّم كـ PDF قابل للبحث النصي. استخدمها لصقل مسودة وفق اصطلاحات JFQA قبل التقديم."
 description_zh: "按《Journal of Financial and Quantitative Analysis》（JFQA）的馆内风格打磨稿件：精确而经济的定量金融行文、严格不超过 100 词的单段摘要，以及 8.5×11、一英寸边距、12 磅 Times New Roman 双倍行距的可检索 PDF 版式。"
 examples_zh:
   - "帮我把 JFQA 稿件调到馆内格式：Times New Roman、双倍行距、可检索 PDF"
   - "我的摘要超了 100 词，帮我压缩成一段同时保留核心数值结果"
+examples_ar:
+  - "استخدم أسلوب الكتابة — JFQA لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب الكتابة — JFQA على مشروعي الحالي"
 ---
 
 # JFQA Writing Style (jfqa-writing-style)

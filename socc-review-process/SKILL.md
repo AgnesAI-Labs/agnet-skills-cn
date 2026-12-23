@@ -1,5 +1,6 @@
 ---
 name: "socc-review-process"
+name_ar: "عملية المراجعة في SoCC"
 description: >-
   Use when reasoning about how an ACM SoCC submission is evaluated, covering dual-anonymous review, the two-round-per-year model with the no-cross-round-resubmission rule, the author-response (rebuttal) period, the joint SIGMOD+SIGOPS reviewer pool that reads for both systems and data quality, and how SoCC's process differs from OSDI/NSDI/EuroSys.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - socc
   - review
@@ -16,10 +18,14 @@ examples:
   - Use socc review process for this task
   - Help me apply socc review process to my current project
 name_zh: "ACM SoCC 审稿流程"
+description_ar: "استخدمه عند التفكير في كيفية تقييم تقديم ACM SoCC، ويغطي المراجعة مزدوجة الإخفاء، ونموذج الجولتين سنويًا مع قاعدة عدم إعادة التقديم عبر الجولات، وفترة رد المؤلفين (rebuttal)، ومجموعة المحكّمين المشتركة SIGMOD+SIGOPS التي تقرأ لصالح جودة الأنظمة والبيانات معًا، وكيف تختلف عملية SoCC عن OSDI/NSDI/EuroSys."
 description_zh: "说明 SoCC 的评审机制：双匿名、每年两轮且不允许跨轮重投、作者答复期、来自 SIGMOD 与 SIGOPS 的联合审稿池同时看系统与数据质量，并比较它与 OSDI、NSDI、EuroSys 的差异。"
 examples_zh:
   - "SoCC 两轮投稿规则是什么，跨轮重投会被拒吗"
   - "帮我理解 SoCC 的联合审稿池为什么既有系统也有人看数据质量"
+examples_ar:
+  - "استخدم عملية المراجعة في SoCC لهذه المهمة"
+  - "ساعدني في تطبيق عملية المراجعة في SoCC على مشروعي الحالي"
 ---
 
 # SoCC Review Process

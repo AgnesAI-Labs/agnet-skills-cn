@@ -1,5 +1,6 @@
 ---
 name: "operating-havoc-c2"
+name_ar: "تشغيل Havoc C2"
 description: >-
   Deploy a Havoc C2 team server with Yaotl malleable profiles, generate evasive Demon agents using indirect syscalls and sleep obfuscation, and run post-exploitation and pivoting operations. Use during authorized, rules-of-engagement-bound red-team engagements for adversary emulation requiring a full C2 lifecycle (server setup, evasive implant generation, tasking, and lateral pivoting).
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - operating
   - havoc
@@ -16,10 +18,14 @@ examples:
   - Use operating havoc c2 for this task
   - Help me apply operating havoc c2 to my current project
 name_zh: "Havoc C2 团队服务器运营"
+description_ar: "انشر خادم فريق Havoc C2 مع ملفات تعريف Yaotl المرنة، وولّد وكلاء Demon متخفين باستخدام استدعاءات النظام غير المباشرة وتشويش النوم، وشغّل عمليات الاستغلال اللاحق والتكميل. استخدمه خلال مهام الفريق الأحمر المصرّح بها والمقيّدة بقواعد الاشتراك لمحاكاة الخصم التي تتطلب دورة حياة C2 كاملة (إعداد الخادم، وتوليد غرسة متخفية، والتكليف، والتكميل الجانبي)."
 description_zh: "部署 Havoc C2 team server 并用 Yaotl 配置文件设置监听器和 Demon 载荷默认项，生成使用间接系统调用和睡眠混淆的规避型 Demon agent，执行授权红队演练中的任务下发、后渗透与横向跳板。"
 examples_zh:
   - "部署 Havoc team server 并写一份 Yaotl profile 配置 mTLS 监听器和 Demon 参数"
   - "用 Havoc 生成启用间接系统调用和睡眠混淆的 Demon 载荷并做后渗透测试"
+examples_ar:
+  - "استخدم تشغيل Havoc C2 لهذه المهمة"
+  - "ساعدني في تطبيق تشغيل Havoc C2 على مشروعي الحالي"
 ---
 # Operating Havoc C2
 

@@ -1,5 +1,6 @@
 ---
 name: "icse-related-work"
+name_ar: "أعمال ICSE ذات الصلة"
 description: >-
   Use when building the related-work and positioning sections of an ICSE research-track paper, covering the literature lanes SE reviewers check, searching ACM DL, IEEE Xplore and dblp across the flagship venues, staying current in fast-moving areas like LLM4SE, and keeping self-citations double-anonymous.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - icse
   - related
@@ -16,10 +18,14 @@ examples:
   - Use icse related work for this task
   - Help me apply icse related work to my current project
 name_zh: "ICSE 相关工作"
+description_ar: "استخدمه عند بناء قسمي الأعمال ذات الصلة والتموضع في ورقة مسار أبحاث ICSE، ويغطي مسارات الأدبيات التي يفحصها مراجعو هندسة البرمجيات، والبحث في ACM DL وIEEE Xplore وdblp عبر المنصات الرائدة، والبقاء محدثًا في مجالات سريعة مثل LLM4SE، وإبقاء الاستشهادات الذاتية مزدوجة المجهولة."
 description_zh: "ICSE 研究赛道论文的相关工作与定位：覆盖软件工程审稿人会检查的文献脉络，在 ACM DL、IEEE Xplore 和 dblp 检索旗舰会议，跟进 LLM4SE 等快速演进方向，并在双匿名下处理自引。"
 examples_zh:
   - "帮我用 ACM DL、IEEE Xplore 和 dblp 检索 ICSE 相关工作的五条脉络有没有漏"
   - "帮我在 ICSE 论文里补上 LLM4SE 方向最新的相关工作并在双盲下处理自引"
+examples_ar:
+  - "استخدم أعمال ICSE ذات الصلة لهذه المهمة"
+  - "ساعدني في تطبيق أعمال ICSE ذات الصلة على مشروعي الحالي"
 ---
 
 # ICSE Related Work

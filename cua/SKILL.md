@@ -1,5 +1,6 @@
 ---
 name: cua
+name_ar: "Cua"
 description: >-
   Cua gives AI agents a computer of their own: disposable Linux, Windows or
   macOS sandboxes on your machine that an agent can run commands in, take
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - computer-use
   - sandbox
@@ -24,11 +26,15 @@ examples:
   - Use cua for this task
   - Help me apply cua to my current project
 name_zh: "Cua 沙箱桌面"
+description_ar: "يمنح Cua وكلاء الذكاء الاصطناعي حاسوباً خاصاً بهم: صناديق رمل Linux أو Windows أو macOS قابلة للتخلص على جهازك يمكن للوكيل تشغيل الأوامر فيها وأخذ لقطات شاشة منها وقيادتها بالفأرة ولوحة المفاتيح، من سطر أوامر `cua` أو Python SDK. استخدمه عندما يطلب أحد «امنح وكيلي سطح مكتب معزولاً»، «شغّل أمراً في حاوية أو VM معزولة»، «خذ لقطة شاشة لصندوق الرمل»، «أتمِت تطبيق GUI بأمان»، أو «اكتب سكربتاً لبيئة وكيل يستخدم الحاسوب». صناديق رمل محلية فقط؛ لا حاجة إلى حساب."
 description_zh: >-
   Cua 为 AI 智能体提供本机上的临时 Linux、Windows 或 macOS 沙箱，通过 cua 命令行或 Python SDK 运行命令、截图并用鼠标键盘操作桌面，无需账号。
 examples_zh:
   - "用 Cua 起一个干净的 Linux 沙箱，跑一下这个脚本并保留截图"
   - "在隔离的 macOS 虚拟机里执行这条命令并看看结果"
+examples_ar:
+  - "استخدم Cua لهذه المهمة"
+  - "ساعدني في تطبيق Cua على مشروعي الحالي"
 ---
 
 # Cua — disposable computers for AI agents

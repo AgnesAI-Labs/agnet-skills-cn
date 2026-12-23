@@ -1,5 +1,6 @@
 ---
 name: "orgstud-writing-style"
+name_ar: "أسلوب كتابة OrgStud"
 description: >-
   Use for full-manuscript prose and the discursive European register of an Organization Studies (OS) manuscript — voice, theoretical texture, the argument's arc, and qualitative craft. Polishes the writing; it does not change the theory or analysis.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - orgstud
   - style
@@ -15,10 +17,14 @@ examples:
   - Use orgstud writing style for this task
   - Help me apply orgstud writing style to my current project
 name_zh: "《Organization Studies》写作风格"
+description_ar: "استخدمه لنثر المخطوطة كاملة وللنبرة الأوروبية الخطابية في مخطوطة Organization Studies (OS) — الصوت، والنسيج النظري، وقوس الحجة، والحرفة النوعية. يصقل الكتابة؛ ولا يغيّر النظرية أو التحليل."
 description_zh: "按《Organization Studies》（OS）偏重理论的欧洲话语风格打磨整篇稿件：强化理论线索与概念质感，调整论证弧线和质性写作手法，让文章摆脱平铺的结果叙述，达到 OS 的理论语域。"
 examples_zh:
   - "我的 Organization Studies 稿子技术没问题但读起来很平，帮我按 OS 风格润色一遍"
   - "审稿人说我的过程研究写成了变量语言，帮我把行文改成交织社会理论的论证风格"
+examples_ar:
+  - "استخدم أسلوب كتابة OrgStud لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب كتابة OrgStud على مشروعي الحالي"
 ---
 
 # Writing Style & Craft (orgstud-writing-style)

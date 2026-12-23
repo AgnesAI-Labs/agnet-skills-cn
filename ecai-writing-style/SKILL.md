@@ -1,5 +1,6 @@
 ---
 name: "ecai-writing-style"
+name_ar: "أسلوب كتابة ECAI"
 description: >-
   Use when writing or tightening an ECAI paper body — leading with a general-AI contribution on the first page, matching evidence to claim (a theorem and construction, or a fair empirical comparison), and doing it inside a 7-page body where every paragraph must earn its space.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ecai
   - style
@@ -15,10 +17,14 @@ examples:
   - Use ecai writing style for this task
   - Help me apply ecai writing style to my current project
 name_zh: "ECAI 写作风格"
+description_ar: "استخدمها عند كتابة متن ورقة ECAI أو تشديده — البدء بإسهام في الذكاء الاصطناعي العام في الصفحة الأولى، ومطابقة الدليل للادعاء (نظرية وبناء، أو مقارنة تجريبية عادلة)، وفعل ذلك داخل متن من 7 صفحات حيث يجب أن تستحق كل فقرة مكانها."
 description_zh: "打磨 ECAI 论文正文：在第一页以通用 AI 读者能理解的方式亮出贡献、让证据与主张形态匹配（定理与构造，或公平的实证比较），并在 7 页正文里做到每段都服务于论证。"
 examples_zh:
   - "帮我把这篇 ECAI 论文的引言改得更紧凑，第一页就讲清问题和贡献"
   - "我的 ECAI 草稿写得太啰嗦，怎么在 7 页内保留所有关键论证并提高信息密度？"
+examples_ar:
+  - "استخدم أسلوب كتابة ECAI لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب كتابة ECAI على مشروعي الحالي"
 ---
 
 # ECAI Writing Style

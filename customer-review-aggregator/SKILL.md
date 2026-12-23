@@ -1,5 +1,6 @@
 ---
 name: customer-review-aggregator
+name_ar: "مجمع مراجعات العملاء"
 description: >-
   Aggregate and analyze customer reviews from G2, Capterra, Trustpilot, App
   Store, and other platforms. Performs sentiment analysis, identifies pain
@@ -12,6 +13,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - customer
   - review
@@ -20,11 +22,15 @@ examples:
   - Use customer review aggregator for this task
   - Help me apply customer review aggregator to my current project
 name_zh: "客户评价聚合分析"
+description_ar: "جمّع وحلّل مراجعات العملاء من G2 وCapterra وTrustpilot وApp Store والمنصات الأخرى. يجري تحليل المشاعر، ويحدد نقاط الألم، ويستخرج تغذية الميزات الراجعة، ويولّد ادعاءات تسويقية، ويقارن مراجعات المنافسين. استخدمه عندما يحتاج المستخدمون إلى تحليل المراجعات أو الاستخبارات التنافسية أو رؤى تغذية العملاء الراجعة."
 description_zh: >-
   从 G2、Capterra、Trustpilot、App Store 等平台汇总客户评价，进行情感分析、痛点聚类、功能反馈提取和竞品评价对比，还可提炼可用于营销的卖点。
 examples_zh:
   - "把我们产品在 G2 和 Trustpilot 上的评价汇总，分析用户最常抱怨的三个痛点"
   - "对比我们和竞品在 Capterra 上的评价，提炼可以写进官网的卖点"
+examples_ar:
+  - "استخدم مجمع مراجعات العملاء لهذه المهمة"
+  - "ساعدني في تطبيق مجمع مراجعات العملاء على مشروعي الحالي"
 ---
 
 # Customer Review Aggregator & Analyzer

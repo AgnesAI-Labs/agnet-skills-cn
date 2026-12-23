@@ -1,14 +1,21 @@
 ---
 name: pdf-ocr
+description_ar: "استخرج النص من ملفات PDF الممسوحة ضوئيًا باستخدام التعرف الضوئي على الحروف."
+name_ar: "OCR لملفات PDF"
 description: Extract text from scanned PDFs using optical character recognition
 description_zh: 扫描件 OCR 识别
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 examples_zh:
   - 这份扫描件帮我识别成文字
   - 把这个 PDF 图片里的内容提取出来
   - 识别这份合同扫描件的文字
+examples_ar:
+  - "طبّق OCR على هذا المستند الممسوح ضوئيًا"
+  - "استخرج النص من صورة PDF هذه"
+  - "اقرأ النص في هذا العقد الممسوح ضوئيًا"
 examples:
   - OCR this scanned document
   - Extract the text from this PDF image

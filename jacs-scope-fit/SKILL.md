@@ -1,5 +1,6 @@
 ---
 name: "jacs-scope-fit"
+name_ar: "JACS: ملاءمة النطاق"
 description: >-
   Use when deciding whether a chemistry result belongs in the Journal of the American Chemical Society (JACS) versus a specialized ACS journal, and which JACS format fits. Judges fit and venue — it does not improve the chemistry itself.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jacs
   - scope
@@ -16,10 +18,14 @@ examples:
   - Use jacs scope fit for this task
   - Help me apply jacs scope fit to my current project
 name_zh: "《Journal of the American Chemical Society》期刊匹配"
+description_ar: "يُستخدم عند تقرير ما إذا كانت نتيجة كيميائية تنتمي إلى مجلة الجمعية الأمريكية للكيمياء (JACS) أم إلى مجلة ACS متخصصة، وأي صيغة من JACS تناسب. يحكم الملاءمة والمنصة، ولا يحسّن الكيمياء نفسها."
 description_zh: "判断一项化学成果应投 JACS 还是领域内的 ACS 子刊，并确定适合的 JACS 体裁：按广泛兴趣和高严谨性两道标准检验稿件，处理被编辑以缺乏普遍兴趣直接拒稿的情况，及早决定 Article 还是 Communication。"
 examples_zh:
   - "这篇有机合成方法学投 JACS 还是 Organic Letters 更合适？"
   - "编辑说我们的工作缺乏普遍兴趣，帮我重新评估它够不够 JACS 的门槛"
+examples_ar:
+  - "استخدم JACS: ملاءمة النطاق لهذه المهمة"
+  - "ساعدني في تطبيق JACS: ملاءمة النطاق على مشروعي الحالي"
 ---
 
 # Scope and Venue Fit (jacs-scope-fit)

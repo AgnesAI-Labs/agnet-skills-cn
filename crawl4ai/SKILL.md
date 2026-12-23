@@ -1,5 +1,6 @@
 ---
 name: crawl4ai
+name_ar: "Crawl4AI"
 description: >-
   Crawl4AI is an open-source Python web crawler that turns web pages into clean
   markdown and structured data for LLMs. Use it when asked to scrape a site for
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - web-scraping
   - crawling
@@ -22,11 +24,15 @@ examples:
   - Use crawl4ai for this task
   - Help me apply crawl4ai to my current project
 name_zh: "Crawl4AI 网页抓取"
+description_ar: "Crawl4AI زاحف ويب مفتوح المصدر بلغة Python يحوّل صفحات الويب إلى markdown نظيف وبيانات منظمة لـ LLMs. استخدمه عند الطلب لكشط موقع لخط أنابيب RAG، أو تحويل الصفحات إلى markdown، أو عرض صفحات JavaScript، أو استخراج JSON بمحددات CSS أو LLM، أو الزحف إلى صفحات كثيرة أو موقع كامل بجلسات وزحف عميق."
 description_zh: >-
   Crawl4AI 是开源 Python 网页爬虫，能把网页转成干净的 Markdown 和结构化数据供大语言模型使用，支持渲染 JavaScript 页面、用 CSS 选择器或 LLM 提取 JSON、会话管理与深度爬取。
 examples_zh:
   - "用 Crawl4AI 把这份 Python 文档抓成 Markdown 文件，用于我的 RAG 索引"
   - "帮我把这个商品列表页渲染后抓取价格，用 CSS 选择器提取成 JSON，不用 LLM"
+examples_ar:
+  - "استخدم Crawl4AI لهذه المهمة"
+  - "ساعدني في تطبيق Crawl4AI على مشروعي الحالي"
 ---
 
 # Crawl4AI — LLM-Friendly Web Crawler

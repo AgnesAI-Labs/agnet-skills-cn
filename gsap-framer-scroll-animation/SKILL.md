@@ -1,17 +1,23 @@
 ---
 name: gsap-framer-scroll-animation
+name_ar: "رسوم التمرير GSAP وFramer"
 name_zh: "滚动动效实现"
+description_ar: "استخدم هذه المهارة كلما أراد المستخدم بناء رسوم متحركة للتمرير أو تأثيرات تمرير أو بارالاكس أو كشف عند التمرير أو أقسام مثبتة أو تمرير أفقي أو رسوم متحركة للنصوص أو أي حركة مرتبطة بموضع التمرير — في JavaScript العادي أو React أو Next.js. يغطي GSAP ScrollTrigger (التثبيت، والفرك، والالتقاط، والخطوط الزمنية، والتمرير الأفقي، وScrollSmoother، وmatchMedia) وFramer Motion / Motion v12 (useScroll، useTransform، useSpring، whileInView، variants). استخدم هذه المهارة حتى لو قال المستخدم فقط «تحريك عند التمرير» أو «تلاشٍ عند التمرير» أو «اجعلها تمرر مثل Apple» أو «تأثير بارالاكس» أو «قسم ثابت» أو «شريط تقدم التمرير» أو «رسوم متحركة للدخول». يُفعّل أيضًا لأنماط مطالبات Copilot لتوليد كود GSAP أو Framer Motion. يتزاوج مع مهارة premium-frontend-ui للفلسفة الإبداعية والتلميع على مستوى التصميم."
 description: "Use this skill whenever the user wants to build scroll animations, scroll effects, parallax, scroll-triggered reveals, pinned sections, horizontal scroll, text animations, or any motion tied to scroll position — in vanilla JS, React, or Next.js. Covers GSAP ScrollTrigger (pinning, scrubbing, snapping, timelines, horizontal scroll, ScrollSmoother, matchMedia) and Framer Motion / Motion v12 (useScroll, useTransform, useSpring, whileInView, variants). Use this skill even if the user just says \"animate on scroll\", \"fade in as I scroll\", \"make it scroll like Apple\", \"parallax effect\", \"sticky section\", \"scroll progress bar\", or \"entrance animation\". Also triggers for Copilot prompt patterns for GSAP or Framer Motion code generation. Pairs with the premium-frontend-ui skill for creative philosophy and design-level polish."
 description_zh: "GSAP ScrollTrigger 与 Framer Motion 的滚动动画：视差、滚动触发的入场、钉住区块、横向滚动、文本动画与滚动进度条，覆盖 vanilla JS、React、Next.js。做滚动相关动效时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 examples:
   - "Add a parallax hero on scroll"
   - "Make the section pin while scrolling"
 examples_zh:
   - "给首屏加一个视差滚动效果"
   - "让这个区块滚动时钉住"
+examples_ar:
+  - "أضف قسم بطل ببارالاكس عند التمرير"
+  - "ثبّت القسم أثناء التمرير"
 author: Utkarsh Patrikar
 version: 1.0.0
 tags:

@@ -1,5 +1,6 @@
 ---
 name: "jama-internal-medicine"
+name_ar: "JAMA Internal Medicine"
 description: >-
   Use when targeting JAMA Internal Medicine or deciding whether an internal-medicine clinical study fits this venue. Encodes the journal's fit, the clinical-evidence and methodological-rigor bar, reporting-guideline and trial-registration requirements, JAMA Network house style, official-submission re-check, and desk-reject heuristics. Venue-fit aid only, not clinical advice.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jama
   - internal
@@ -16,10 +18,14 @@ examples:
   - Use jama internal medicine for this task
   - Help me apply jama internal medicine to my current project
 name_zh: "《JAMA Internal Medicine》期刊匹配"
+description_ar: "يُستخدم عند استهداف JAMA Internal Medicine أو تقرير ما إذا كانت دراسة طب باطني سريرية تناسب هذه المنصة. يرمّز ملاءمة المجلة ومعيار الأدلة السريرية والصرامة المنهجية ومتطلبات إرشادات الإبلاغ وتسجيل التجارب وأسلوب JAMA Network وإعادة التحقق الرسمي من التقديم واستدلالات الرفض المكتبي. أداة لملاءمة المنصة فقط، وليست استشارة سريرية."
 description_zh: "评估成人内科学临床研究是否适合投向 JAMA Internal Medicine，涵盖栏目定位、临床证据与方法学严谨性门槛、报告规范和试验注册要求、JAMA Network 版式及桌拒风险；仅作选刊参考，不是临床建议。"
 examples_zh:
   - "我这篇成人慢病比较效果研究，帮我判断适不适合投 JAMA Internal Medicine"
   - "对照 JAMA Internal Medicine 的方法学门槛，帮我评估稿件的桌拒风险"
+examples_ar:
+  - "استخدم JAMA Internal Medicine لهذه المهمة"
+  - "ساعدني في تطبيق JAMA Internal Medicine على مشروعي الحالي"
 ---
 
 # JAMA Internal Medicine (jama-internal-medicine)

@@ -1,5 +1,6 @@
 ---
 name: "rfs-identification"
+name_ar: "تحديد السببية لـ RFS"
 description: >-
   Use when the causal-inference or asset-pricing identification strategy is the bottleneck for a The Review of Financial Studies (RFS) manuscript — quasi-experiments (DID, IV, RDD, event study) and factor-model identification. Stress-tests the design before drafting tables.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - rfs
   - identification
@@ -15,10 +17,14 @@ examples:
   - Use rfs identification for this task
   - Help me apply rfs identification to my current project
 name_zh: "《The Review of Financial Studies》识别策略"
+description_ar: "استخدمه عندما تكون استراتيجية التحديد للاستدلال السببي أو التسعير بالأصول عنق الزجاجة في مخطوطة لمجلة The Review of Financial Studies (RFS) — التجارب شبه الطبيعية (DID وIV وRDD ودراسة الأحداث) وتحديد نماذج العوامل. يضع التصميم تحت اختبار صارم قبل إعداد الجداول."
 description_zh: "对《The Review of Financial Studies》（RFS）稿件的因果识别或因子模型识别做压力测试：DID、IV、RDD、事件研究等准实验设计与因子模型识别，在画表前暴露弱工具变量、交错处理偏误等问题。"
 examples_zh:
   - "我的 RFS 稿件用了交错 DID，帮我检查会不会有两向固定效应偏误"
   - "这个 IV 第一阶段有点弱，帮我压力测试识别策略"
+examples_ar:
+  - "استخدم تحديد السببية لـ RFS لهذه المهمة"
+  - "ساعدني في تطبيق تحديد السببية لـ RFS على مشروعي الحالي"
 ---
 
 # Identification Strategy (rfs-identification)

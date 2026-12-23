@@ -1,5 +1,6 @@
 ---
 name: polars-bio
+name_ar: "polars-bio"
 description: >-
   Performs genomic interval overlap, nearest, merge, coverage, complement and
   subtraction on Polars DataFrames, and reads or writes BED, VCF, BCF, BAM,
@@ -12,6 +13,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - polars
   - bio
@@ -19,11 +21,15 @@ examples:
   - Use polars bio for this task
   - Help me apply polars bio to my current project
 name_zh: "polars-bio 基因组区间分析"
+description_ar: "ينفذ تداخل وفواصل الجينوم العشوائي وأقربها ودمجها وتغطيتها ومكملها وطرحها على DataFrames من Polars، ويقرأ ويكتب بيانات BED وVCF وBCF وBAM وCRAM وGFF وGTF وFASTA وFASTQ. يُستخدم لربط الجينوم الواعي بالإحداثيات، وتحليل عمق القراءات، ومدخلات/مخرجات المعلوماتية الحيوية المؤجلة، واستعلامات SQL أو الترحيل من bioframe."
 description_zh: >-
   基于 Polars DataFrame 做基因组区间运算，包括区间重叠、最近邻、合并、覆盖度、补集和差集，并读写 BED、VCF、BCF、BAM、CRAM、GFF、GTF、FASTA、FASTQ 等生信格式。
 examples_zh:
   - "用 polars-bio 计算两个 BED 文件里基因区间与峰区的重叠"
   - "从 BAM 文件统计测序深度，并按坐标和注释区间做关联分析"
+examples_ar:
+  - "استخدم polars-bio لهذه المهمة"
+  - "ساعدني في تطبيق polars-bio على مشروعي الحالي"
 ---
 
 # polars-bio

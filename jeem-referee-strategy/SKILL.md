@@ -1,5 +1,6 @@
 ---
 name: "jeem-referee-strategy"
+name_ar: "استراتيجية المحكمين — JEEM"
 description: >-
   Use when pre-empting the objections a Journal of Environmental Economics and Management (JEEM) referee will raise — the environmental-economist's reflexes on sorting, spatial SEs, leakage, hypothetical bias, and scope — before submission or in an R&R. Anticipates and defuses pushback; it does not replace the rebuttal letter (jeem-rebuttal).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jeem
   - referee
@@ -16,10 +18,14 @@ examples:
   - Use jeem referee strategy for this task
   - Help me apply jeem referee strategy to my current project
 name_zh: "《Journal of Environmental Economics and Management》审稿人策略"
+description_ar: "استخدمها عند استباق اعتراضات محكم Journal of Environmental Economics and Management (JEEM) — ردود فعل الاقتصادي البيئي حول الفرز، والأخطاء المعيارية المكانية، والتسرب، والتحيز الافتراضي، والنطاق — قبل التقديم أو في R&R. تتوقع وتطفئ الاعتراضات؛ ولا تحل محل خطاب الرد (jeem-rebuttal)."
 description_zh: "投稿前或修改期预判环境经济学家审稿人的典型反应：空间排序、空间标准误、政策泄漏、假想偏差与范围不敏感，把可提前回应的稳健性检查放进正文或附录。"
 examples_zh:
   - "投稿 JEEM 前帮我模拟一位苛刻的环境经济学审稿人会怎么挑刺"
   - "这篇特征价格论文最容易被 JEEM 审稿人攻击哪几点？帮我提前补上"
+examples_ar:
+  - "استخدم استراتيجية المحكمين — JEEM لهذه المهمة"
+  - "ساعدني في تطبيق استراتيجية المحكمين — JEEM على مشروعي الحالي"
 ---
 
 # Referee Strategy (jeem-referee-strategy)

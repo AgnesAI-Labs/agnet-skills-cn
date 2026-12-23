@@ -1,5 +1,6 @@
 ---
 name: "jape-review-process"
+name_ar: "عملية المراجعة لـ JAE"
 description: >-
   Use when navigating the Journal of Applied Econometrics (JAE) editorial process — single-blind peer review by anonymous reviewers in addition to the Editor, with final accept/reject authority vested in the Editor-in-Chief, plus the three-papers-under-review cap and the rule that rejected papers are not resubmittable unless invited.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jape
   - review
@@ -16,10 +18,14 @@ examples:
   - Use jape review process for this task
   - Help me apply jape review process to my current project
 name_zh: "《Journal of Applied Econometrics》审稿流程"
+description_ar: "يُستخدم عند التنقل في العملية التحريرية لـ Journal of Applied Econometrics (JAE) — مراجعة أقران أحادية التعمية بواسطة مراجعين مجهولين إضافة إلى المحرر، مع سلطة القبول/الرفض النهائية بيد رئيس التحرير، إلى جانب حد ثلاث أوراق قيد المراجعة وقاعدة أن الأوراق المرفوضة لا تُعاد تقديمها إلا بدعوة."
 description_zh: "说明《Journal of Applied Econometrics》的编辑流程：匿名审稿人加编辑的单盲评审、主编掌握最终录用权、同时在审不超过三篇以及被拒稿件未经邀请不得重投等规则。"
 examples_zh:
   - "我想了解 Journal of Applied Econometrics 的单盲评审和主编终审是怎么运作的"
   - "帮忙确认这篇应用计量论文能否重投，以及同时在审篇数上限是多少"
+examples_ar:
+  - "استخدم عملية المراجعة لـ JAE لهذه المهمة"
+  - "ساعدني في تطبيق عملية المراجعة لـ JAE على مشروعي الحالي"
 ---
 
 # Review Process at JAE (jape-review-process)

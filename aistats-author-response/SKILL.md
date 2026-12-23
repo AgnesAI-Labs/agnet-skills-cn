@@ -1,5 +1,6 @@
 ---
 name: "aistats-author-response"
+name_ar: "استجابة المؤلف AISTATS"
 description: >-
   Use when drafting AISTATS author responses or author-reviewer discussion replies under OpenReview, covering text-only discussion, no-link guidance, no revised-paper upload, anonymity requirements, statistician-reviewer pushback patterns, and decision-focused clarification strategy for theory-plus-experiments papers.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - aistats
   - author
@@ -16,10 +18,14 @@ examples:
   - Use aistats author response for this task
   - Help me apply aistats author response to my current project
 name_zh: "AISTATS 作者答复"
+description_ar: "يُستخدم عند صياغة استجابات المؤلف في AISTATS أو ردود نقاش المؤلف–المحكم على OpenReview، ويغطي النقاش النصي فقط، وإرشادات عدم إدراج الروابط، وعدم رفع ورقة منقحة، ومتطلبات إخفاء الهوية، وأنماط دفع المحكمين الإحصائيين المضاد، واستراتيجية التوضيح المركّزة على القرار لأوراق النظرية+التجارب."
 description_zh: "在 OpenReview 上起草 AISTATS 作者回应与作者—审稿人讨论回复：只发文字、不放外部链接、不重传修改稿、保持匿名，并针对统计学审稿人对理论与实验的常见质疑做面向决定的澄清。"
 examples_zh:
   - "AISTATS 审稿意见出来了，帮我在 OpenReview 上起草一段只文字的作者回应"
   - "审稿人质疑我的实验统计显著性，讨论阶段该怎么答复又不泄露身份？"
+examples_ar:
+  - "استخدم استجابة المؤلف AISTATS لهذه المهمة"
+  - "ساعدني في تطبيق استجابة المؤلف AISTATS على مشروعي الحالي"
 ---
 
 # AISTATS Author Response

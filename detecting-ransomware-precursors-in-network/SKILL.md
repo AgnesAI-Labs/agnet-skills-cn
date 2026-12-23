@@ -1,5 +1,6 @@
 ---
 name: "detecting-ransomware-precursors-in-network"
+name_ar: "كشف سلائف برامج الفدية في الشبكة"
 description: >-
   'Detects early-stage ransomware indicators in network traffic before encryption begins, including initial access broker activity, command-and-control beaconing, credential harvesting, reconnaissance scanning, and staging behavior. Uses network detection tools (Zeek, Suricata, Arkime), SIEM correlation rules, and threat intelligence feeds to identify ransomware precursor patterns such as Cobalt Strike beacons, Mimikatz network signatures, and RDP brute-force attempts. Activates for requests involving pre-ransomware detection, network-based ransomware indicators, or early warning ransomware monitoring. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - ransomware
   - precursors
@@ -16,10 +18,14 @@ examples:
   - Use detecting ransomware precursors in network for this task
   - Help me apply detecting ransomware precursors in network to my current project
 name_zh: "网络侧勒索软件前兆检测"
+description_ar: "يكشف مؤشرات برامج الفدية في مراحلها المبكرة ضمن حركة الشبكة قبل بدء التشفير، بما فيها نشاط وسطاء الوصول الأولي، ومنارة C2، وجمع بيانات الاعتماد، ومسح الاستطلاع، وسلوك التجهيز. يستخدم أدوات كشف الشبكة (Zeek، Suricata، Arkime)، وقواعد ربط SIEM، ومصادر استخبارات التهديدات لتحديد أنماط سلائف برامج الفدية مثل منارات Cobalt Strike، وتوقيعات شبكة Mimikatz، ومحاولات القوة الغاشمة على RDP. يتفعّل للطلبات المتعلقة بكشف ما قبل برامج الفدية، أو مؤشرات برامج الفدية الشبكية، أو المراقبة المبكرة لبرامج الفدية."
 description_zh: "在加密开始前从网络流量中捕捉勒索软件早期指标，包括初始访问代理活动、C2 信标、凭据收集、侦察扫描和暂存行为，用 Zeek、Suricata、Arkime、SIEM 关联规则和威胁情报识别 Cobalt Strike 信标等前兆。"
 examples_zh:
   - "用 Zeek 和 Suricata 日志排查内网是否出现勒索软件前置的 Cobalt Strike 信标和侦察扫描"
   - "在 SIEM 里关联 RDP 暴力破解和凭据收集行为，预警勒索软件攻击"
+examples_ar:
+  - "استخدم كشف سلائف برامج الفدية في الشبكة لهذه المهمة"
+  - "ساعدني في تطبيق كشف سلائف برامج الفدية في الشبكة على مشروعي الحالي"
 ---
 # Detecting Ransomware Precursors in Network Traffic
 

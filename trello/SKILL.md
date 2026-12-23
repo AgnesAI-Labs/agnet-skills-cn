@@ -1,17 +1,23 @@
 ---
 name: trello
+name_ar: "Trello للوحات والمهام"
 name_zh: "Trello 看板管理"
+description_ar: "إدارة لوحات Trello وقوائمه وبطاقاته عبر Trello REST API."
 description: Manage Trello boards, lists, and cards via the Trello REST API.
 description_zh: "经 Trello REST API 管理看板、列表与卡片：建卡、移动、归档与检查清单。要用命令行操作 Trello 时使用。"
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
+category_name_ar: "إنتاجية المكتب"
 examples:
   - "Create a card on our sprint board"
   - "Move these cards to done"
 examples_zh:
   - "在迭代看板上建一张卡"
   - "把这几张卡挪到已完成"
+examples_ar:
+  - "أنشئ بطاقة على لوحة السبرنت لدينا"
+  - "انقل هذه البطاقات إلى مكتمل"
 author: OpenClaw
 version: 1.0.0
 tags:

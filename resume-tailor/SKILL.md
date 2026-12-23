@@ -1,5 +1,6 @@
 ---
 name: resume-tailor
+name_ar: "تخصيص السيرة الذاتية"
 description: >-
   Optimize your resume for specific job applications by matching keywords and
   highlighting relevant experience. Use when a user asks to tailor a resume,
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - resume
   - ats
@@ -22,11 +24,15 @@ examples:
   - Use resume tailor for this task
   - Help me apply resume tailor to my current project
 name_zh: "简历定制优化"
+description_ar: "حسّن سيرتك الذاتية لطلبات وظائف محددة بمطابقة الكلمات المفتاحية وإبراز الخبرات ذات الصلة. يُستخدم عندما يطلب المستخدم تخصيص سيرة ذاتية، أو تحسين CV لوظيفة، أو مطابقة سيرة ذاتية مع وصف وظيفي، أو تحسين التوافق مع ATS، أو تخصيص سيرة لوظيفة معينة، أو مواءمة الخبرة مع متطلبات الوظيفة."
 description_zh: >-
   针对具体职位描述优化简历，分析关键词差距、重排内容顺序并重写经历要点，提高 ATS 兼容性和面试邀约率。
 examples_zh:
   - "帮我按这份数据工程师的 JD 定制优化我的简历"
   - "检查我的简历和这个岗位描述的关键词匹配度，给出修改建议"
+examples_ar:
+  - "استخدم تخصيص السيرة الذاتية لهذه المهمة"
+  - "ساعدني في تطبيق تخصيص السيرة الذاتية على مشروعي الحالي"
 ---
 
 # Resume Tailor

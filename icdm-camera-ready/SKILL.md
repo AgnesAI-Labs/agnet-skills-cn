@@ -1,5 +1,6 @@
 ---
 name: "icdm-camera-ready"
+name_ar: "نسخة ICDM النهائية"
 description: >-
   Use when preparing the ICDM (IEEE International Conference on Data Mining) camera-ready after acceptance - IEEE final formatting and eCopyright, de-anonymizing a triple-blind paper, handling a Regular/Short designation (both ten pages in 2026), registering for in-person presentation, and getting the paper into IEEE Xplore.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - icdm
   - camera
@@ -16,10 +18,14 @@ examples:
   - Use icdm camera ready for this task
   - Help me apply icdm camera ready to my current project
 name_zh: "ICDM 最终版准备"
+description_ar: "استخدمه عند إعداد نسخة ICDM (IEEE International Conference on Data Mining) النهائية بعد القبول - تنسيق IEEE النهائي وeCopyright، وإزالة تعمية ورقة ثلاثية التعمية، والتعامل مع تصنيف Regular/Short (كلاهما عشر صفحات في 2026)، والتسجيل للعرض الحضوري، وإدخال الورقة إلى IEEE Xplore."
 description_zh: "把录用的 ICDM 论文制作成 IEEE 出版版：完成 IEEE 最终排版与 eCopyright、对三盲稿件解除匿名、确认 Regular/Short 认定在 2026 届同为 10 页，并办理现场报告注册和送交 IEEE Xplore。"
 examples_zh:
   - "ICDM 录用后要解除三盲匿名，帮我列出所有需要改回作者信息的段落"
   - "ICDM 的 Regular 和 Short 都是 10 页吗？camera-ready 前我该核对哪些格式项"
+examples_ar:
+  - "استخدم نسخة ICDM النهائية لهذه المهمة"
+  - "ساعدني في تطبيق نسخة ICDM النهائية على مشروعي الحالي"
 ---
 
 # ICDM Camera-Ready

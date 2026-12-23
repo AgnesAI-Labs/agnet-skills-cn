@@ -1,5 +1,6 @@
 ---
 name: "implementing-conduit-security-for-ot-remote-access"
+name_ar: "تنفيذ أمن القنوات للوصول البعيد إلى OT"
 description: >-
   'Implements secure conduit architecture for OT remote access under the IEC 62443 zones-and-conduits model, deploying jump servers, MFA gateways, session recording, and approval-based workflows for vendor and engineer access to ICS. Use when replacing direct VPN access into OT networks, securing third-party vendor access to SCADA equipment, or remediating audit findings on uncontrolled OT remote access. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - conduit
   - security
@@ -18,10 +20,14 @@ examples:
   - Use implementing conduit security for ot remote access for this task
   - Help me apply implementing conduit security for ot remote access to my current project
 name_zh: "OT 远程访问通道安全"
+description_ar: "ينفّذ بنية قنوات آمنة للوصول البعيد إلى OT ضمن نموذج المناطق والقنوات IEC 62443، بما يشمل نشر خوادم قفز وبوابات MFA وتسجيل الجلسات وسير عمل قائم على الموافقات لوصول الموردين والمهندسين إلى أنظمة ICS. استخدمه عند استبدال الوصول المباشر عبر VPN إلى شبكات OT أو تأمين وصول موردي الطرف الثالث إلى معدات SCADA أو معالجة نتائج التدقيق بشأن الوصول البعيد غير المنضبط إلى OT."
 description_zh: "按 IEC 62443 区域与通道模型为 OT 远程访问构建安全通道，部署跳板机、MFA 网关、会话录制和审批流程，管住厂商与工程师对 ICS 的访问，可替代直接连入 OT 网络的 VPN 或整改相关审计发现。"
 examples_zh:
   - "把厂商直连 SCADA 的 VPN 换成带 MFA 和会话录制的跳板通道，按 IEC 62443 设计"
   - "审计说 OT 远程访问没有审批记录，帮我补一套基于审批的远程接入流程"
+examples_ar:
+  - "استخدم تنفيذ أمن القنوات للوصول البعيد إلى OT لهذه المهمة"
+  - "ساعدني في تطبيق تنفيذ أمن القنوات للوصول البعيد إلى OT على مشروعي الحالي"
 ---
 
 # Implementing Conduit Security for OT Remote Access

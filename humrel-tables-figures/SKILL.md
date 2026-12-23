@@ -1,5 +1,6 @@
 ---
 name: "humrel-tables-figures"
+name_ar: "جداول ورسوم Human Relations"
 description: >-
   Use when building and auditing the exhibits for a Human Relations (HR) manuscript — qualitative data-structure and evidence tables, process models, and quantitative tables/figures. Improves the exhibits; it does not change the analysis or theory.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - humrel
   - tables
@@ -16,10 +18,14 @@ examples:
   - Use humrel tables figures for this task
   - Help me apply humrel tables figures to my current project
 name_zh: "《Human Relations》图表制作"
+description_ar: "استخدمه عند بناء وتدقيق العروض لمخطوطة في Human Relations (HR) — جداول بنية البيانات النوعية والأدلة، ونماذج العمليات، والجداول/الرسوم الكمية. يحسّن العروض؛ ولا يغيّر التحليل أو النظرية."
 description_zh: "为 Human Relations 稿件制作和审计图表：定性研究的数据结构与证据表、过程模型图，以及定量表格和图形，让图表成为理论论证的一部分而非附录证明；不改分析或理论。"
 examples_zh:
   - "我的 HR 定性论文引语都散在正文里，帮我设计一张数据结构和证据表"
   - "这篇 Human Relations 过程研究的时序阶段没有图，帮我画一张能体现过程模型的结构图"
+examples_ar:
+  - "استخدم جداول ورسوم Human Relations لهذه المهمة"
+  - "ساعدني في تطبيق جداول ورسوم Human Relations على مشروعي الحالي"
 ---
 
 # Tables & Figures (humrel-tables-figures)

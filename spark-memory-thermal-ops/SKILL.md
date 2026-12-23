@@ -1,5 +1,6 @@
 ---
 name: spark-memory-thermal-ops
+name_ar: "ذاكرة وحرارة DGX Spark"
 description: >-
   Manage unified memory and thermals during long-running ML jobs on NVIDIA DGX
   Spark. Use when planning memory headroom for a training run on GB10, when a
@@ -11,6 +12,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - spark
   - memory
@@ -20,11 +22,15 @@ examples:
   - Use spark memory thermal ops for this task
   - Help me apply spark memory thermal ops to my current project
 name_zh: "DGX Spark 内存温控"
+description_ar: "أدِر الذاكرة الموحّدة والحرارة أثناء مهام تعلم الآلة الطويلة على NVIDIA DGX Spark. استخدمه عند التخطيط لهامش الذاكرة لتشغيل تدريب على GB10، أو عندما تنفد ذاكرة مهمة على الذاكرة الموحّدة، أو عند مراقبة الحرارة والطاقة أثناء تدريب يستمر ساعات."
 description_zh: >-
   在 NVIDIA DGX Spark 上管理长时间机器学习任务的统一内存和散热，规划 128GB 内存余量、排查 OOM，并监控温度和功耗。
 examples_zh:
   - "这个 70B QLoRA 训练在 DGX Spark 的 128GB 统一内存上放得下吗"
   - "训练跑到一半就 OOM 了，帮我规划内存余量并看看温度"
+examples_ar:
+  - "استخدم ذاكرة وحرارة DGX Spark لهذه المهمة"
+  - "ساعدني في تطبيق ذاكرة وحرارة DGX Spark على مشروعي الحالي"
 ---
 
 # Spark Memory & Thermal Ops

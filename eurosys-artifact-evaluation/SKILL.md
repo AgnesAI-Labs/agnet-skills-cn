@@ -1,5 +1,6 @@
 ---
 name: "eurosys-artifact-evaluation"
+name_ar: "تقييم منتجات EuroSys"
 description: >-
   Use when preparing a EuroSys artifact for the sysartifacts-run evaluation — choosing among the Available, Functional, and Reproduced badges, timing the post-notification artifact submission, building for an evaluator on foreign hardware, and aiming at the Gilles Muller Best Artifact Award rather than a minimal pass.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - eurosys
   - artifact
@@ -16,10 +18,14 @@ examples:
   - Use eurosys artifact evaluation for this task
   - Help me apply eurosys artifact evaluation to my current project
 name_zh: "EuroSys 产物评估"
+description_ar: "استخدمه عند إعداد منتج EuroSys لتقييم sysartifacts-run — الاختيار بين شارات Available وFunctional وReproduced، وتوقيت تقديم المنتج بعد الإشعار، والبناء لمقيّم على عتاد غريب، والاستهداف لنيل جائزة Gilles Muller لأفضل منتج بدلًا من الحد الأدنى من النجاح."
 description_zh: "为 EuroSys 的 sysartifacts 产物评估做准备：选择 Available、Functional 或 Reproduced 徽章，安排录用后提交通知前后的时间，让产能在陌生硬件上构建并冲击 Gilles Muller 最佳产奖品。"
 examples_zh:
   - "EuroSys 论文录用了，sysartifacts 产物评估该怎么准备？"
   - "我的系统想拿 EuroSys 最佳产奖品，评估包需要包含哪些东西？"
+examples_ar:
+  - "استخدم تقييم منتجات EuroSys لهذه المهمة"
+  - "ساعدني في تطبيق تقييم منتجات EuroSys على مشروعي الحالي"
 ---
 
 # EuroSys Artifact Evaluation

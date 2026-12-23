@@ -1,5 +1,6 @@
 ---
 name: "telnyx-account-java"
+name_ar: "الحساب — Java SDK"
 description: >-
   Manage account balance, payments, invoices, webhooks, and view audit logs and detail records. This skill provides Java SDK examples.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - account
@@ -16,10 +18,14 @@ examples:
   - Use telnyx account java for this task
   - Help me apply telnyx account java to my current project
 name_zh: "Telnyx 账户账单与审计（Java）"
+description_ar: "أدِر رصيد الحساب والمدفوعات والفواتير وwebhooks، واعرض سجلات التدقيق وسجلات التفاصيل. توفّر هذه المهارة أمثلة Java SDK."
 description_zh: "借助 Telnyx Java SDK 处理账户余额查询、付款与发票管理、webhook 回调配置，以及审计日志和用量明细查询。"
 examples_zh:
   - "用 Java SDK 获取 Telnyx 账户发票列表并下载 PDF"
   - "用 Java 查询账户明细记录来做对账"
+examples_ar:
+  - "استخدم الحساب — Java SDK لهذه المهمة"
+  - "ساعدني في تطبيق الحساب — Java SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

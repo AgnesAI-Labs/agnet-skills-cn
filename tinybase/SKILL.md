@@ -1,5 +1,6 @@
 ---
 name: tinybase
+name_ar: "TinyBase لمخازن البيانات المحلية"
 description: >-
   TinyBase is a reactive in-memory data store for local-first JavaScript and
   TypeScript apps, with tables, key-value data, queries, persistence and CRDT
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - state-management
   - local-first
@@ -23,11 +25,15 @@ examples:
   - Use tinybase for this task
   - Help me apply tinybase to my current project
 name_zh: "TinyBase 响应式数据存储"
+description_ar: "TinyBase مخزن بيانات تفاعلي في الذاكرة لتطبيقات JavaScript وTypeScript المحلية أولًا، مع الجداول وبيانات القيمة-المفتاح والاستعلامات والاستمرارية والمزامنة عبر CRDT. يُستخدم عندما يطلب المستخدم بناء تطبيق يعمل دون اتصال أو محلي أولًا، أو حفظ حالة التطبيق في مخزن TinyBase، أو استمرارها إلى localStorage أو IndexedDB أو SQLite أو Postgres، أو مزامنة البيانات بين الأجهزة أو علامات التبويب باستخدام MergeableStore وWebSockets، أو ربط المخزن بـ React عبر tinybase/ui-react."
 description_zh: >-
   TinyBase 是面向本地优先 JavaScript/TypeScript 应用的响应式内存数据存储，支持表、键值、查询、持久化与 CRDT 同步，适用于离线可用应用、跨设备或跨标签页同步以及用 tinybase/ui-react 绑定 React。
 examples_zh:
   - "用 TinyBase 做一个刷新后数据还在的离线待办应用，持久化到 localStorage"
   - "用 MergeableStore 和 WebSocket 让两台设备的购物清单实时同步"
+examples_ar:
+  - "استخدم TinyBase لمخازن البيانات المحلية لهذه المهمة"
+  - "ساعدني في تطبيق TinyBase لمخازن البيانات المحلية على مشروعي الحالي"
 ---
 
 # TinyBase — Reactive Data Store for Local-First Apps

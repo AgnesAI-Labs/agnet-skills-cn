@@ -1,5 +1,6 @@
 ---
 name: blender-compositing
+name_ar: "التركيب في Blender"
 description: >-
   Blender's compositor post-processes renders with a node graph, and this skill
   scripts it from Python (bpy) in Blender 5.x. Use when the user wants to set up
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - blender
   - compositing
@@ -24,11 +26,15 @@ examples:
   - Use blender compositing for this task
   - Help me apply blender compositing to my current project
 name_zh: "Blender 合成器节点"
+description_ar: "يطبّق مُركّب Blender المعالجة اللاحقة على عمليات التصيير عبر مخطط عُقد، وهذه المهارة تبرمج ذلك بـ Python (bpy) في Blender 5.x. تُستخدم عندما يريد المستخدم إعداد عُقد المُركّب، أو إضافة مؤثرات لاحقة، أو تصحيح الألوان، أو دمج تمريرات التصيير، أو تطبيق blur أو glare، أو مفتاح الشاشة الخضراء (chroma key)، أو كتابة التمريرات إلى EXR متعدد الطبقات، أو نقل سكربت تركيب تعطّل بعد Blender 5.0 (اختفاء scene.node_tree وCompositorNodeComposite وglare_type وfile_slots)."
 description_zh: >-
   用 Python 脚本操作 Blender 5.x 合成器节点图，搭建后期处理管线，包括渲染通道合成、模糊、眩光、调色、绿幕抠像和多层 EXR 输出。
 examples_zh:
   - "帮我写脚本搭一个电影感调色的合成器节点组，输出多层 EXR"
   - "把渲染结果叠到一张实拍背景照片上并做绿幕抠像"
+examples_ar:
+  - "استخدم التركيب في Blender لهذه المهمة"
+  - "ساعدني في تطبيق التركيب في Blender على مشروعي الحالي"
 ---
 
 # Blender Compositing

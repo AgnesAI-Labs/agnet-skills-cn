@@ -1,5 +1,6 @@
 ---
 name: "jcf-workflow"
+name_ar: "سير العمل — JCF"
 description: >-
   Use when orchestrating the full Journal of Corporate Finance (JCF) manuscript lifecycle — from a corporate-finance question through identification, robustness, the US$340 fee submission via Editorial Manager, single-anonymized review, and R&R. Routes to the other eleven jcf-* skills with stage gates; it coordinates, it does not draft content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jcf
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use jcf workflow for this task
   - Help me apply jcf workflow to my current project
 name_zh: "《Journal of Corporate Finance》项目流程"
+description_ar: "استخدمها عند تنسيق دورة حياة مخطوطة Journal of Corporate Finance (JCF) كاملة — من سؤال في تمويل الشركات عبر التحديد والمتانة والتقديم برسم US$340 عبر Editorial Manager والمراجعة أحادية التعمية وR&R. توجّه إلى مهارات jcf-* الإحدى عشرة الأخرى ببوابات مراحل؛ تنسّق ولا تصوغ المحتوى."
 description_zh: "编排 Journal of Corporate Finance 论文的完整生命周期：从公司金融问题、识别策略、稳健性、Editorial Manager 的 340 美元投稿、单匿名评审到返修答复，按阶段关卡把任务路由到其余 11 个 jcf 技能。"
 examples_zh:
   - "帮我给这篇准备投 JCF 的公司金融论文排一条从选题到返修的进度线"
   - "我现在识别策略还没定，按 Journal of Corporate Finance 的流程应该先用哪个技能？"
+examples_ar:
+  - "استخدم سير العمل — JCF لهذه المهمة"
+  - "ساعدني في تطبيق سير العمل — JCF على مشروعي الحالي"
 ---
 
 # JCF Manuscript Workflow (jcf-workflow)

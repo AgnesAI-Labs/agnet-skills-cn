@@ -1,5 +1,6 @@
 ---
 name: "acr-tables-figures"
+name_ar: "الجداول والرسوم ACR"
 description: >-
   Use when finalizing tables and figures for a 《会计研究》 (Accounting Research) manuscript — keeping the main table lean, reporting coefficients with the right precision, and interpreting economic magnitude (not just significance stars) for accounting measures. Use after robustness is settled.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - acr
   - tables
@@ -16,10 +18,14 @@ examples:
   - Use acr tables figures for this task
   - Help me apply acr tables figures to my current project
 name_zh: "《会计研究》表格与图表"
+description_ar: "يُستخدم عند إنهاء الجداول والرسوم لمخطوطة Accounting Research — إبقاء الجدول الرئيسي مقتصدًا، والإبلاغ عن المعاملات بالدقة المناسبة، وتفسير الحجم الاقتصادي (لا نجوم الدلالة فقط) للمقاييس المحاسبية. يُستخدم بعد استقرار فحوص المتانة."
 description_zh: "在稳健性定稿后打磨《会计研究》的表格与图表：主表控制列数、准确报告系数精度，并把回归系数换算成可解读的会计经济量级而非只看显著性星号，同时给出规范的事件研究和平行趋势图。"
 examples_zh:
   - "帮我给主表补上经济意义解读，别只报系数和星号"
   - "这篇稿子的事件研究平行趋势图该怎么画才规范？"
+examples_ar:
+  - "استخدم الجداول والرسوم ACR لهذه المهمة"
+  - "ساعدني في تطبيق الجداول والرسوم ACR على مشروعي الحالي"
 ---
 
 # 表格与经济意义（acr-tables-figures）

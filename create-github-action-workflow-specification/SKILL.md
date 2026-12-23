@@ -1,17 +1,23 @@
 ---
 name: create-github-action-workflow-specification
+name_ar: "إنشاء مواصفة سير عمل GitHub Actions"
 name_zh: "Actions 工作流规格"
+description_ar: "أنشئ مواصفة رسمية لسير عمل CI/CD موجود في GitHub Actions، محسّنة لاستهلاك الذكاء الاصطناعي وصيانة سير العمل."
 description: Create a formal specification for an existing GitHub Actions CI/CD workflow, optimized for AI consumption and workflow maintenance.
 description_zh: "为已有的 GitHub Actions CI/CD 工作流编写正式规格说明，优化为便于 AI 阅读和工作流维护的结构。要把工作流的行为与约束文档化时使用。"
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
+category_name_ar: "إنتاجية المكتب"
 examples:
   - "Write a spec for this CI workflow"
   - "Document what this Actions workflow requires"
 examples_zh:
   - "给这条 CI 工作流写个规格说明"
   - "把这个 Actions 工作流的要求文档化"
+examples_ar:
+  - "اكتب مواصفة لسير عمل CI هذا"
+  - "وثّق ما يتطلبه سير عمل Actions هذا"
 author: GitHub
 version: 1.0.0
 tags:

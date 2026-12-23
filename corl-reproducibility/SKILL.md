@@ -1,5 +1,6 @@
 ---
 name: "corl-reproducibility"
+name_ar: "قابلية تكرار CoRL"
 description: >-
   Use when making a CoRL robot-learning paper reproducible — pinning simulator and driver versions, releasing training configs, demonstration data and checkpoints, documenting hardware setups that cannot be rerun, seed policy, evaluation scripts, and honest availability statements for code, data, and robot platforms.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - corl
   - reproducibility
@@ -15,10 +17,14 @@ examples:
   - Use corl reproducibility for this task
   - Help me apply corl reproducibility to my current project
 name_zh: "CoRL 可复现性"
+description_ar: "استخدمه عند جعل ورقة تعلم روبوتات CoRL قابلة للتكرار — تثبيت إصدارات المحاكي والمشغلات، وإصدار إعدادات التدريب وبيانات العرض التوضيحي ونقاط الفحص، وتوثيق إعدادات العتاد التي لا يمكن إعادة تشغيلها، وسياسة البذور، وسكربتات التقييم، وبيانات توافر صادقة للكود والبيانات ومنصات الروبوت."
 description_zh: "提升 CoRL 机器人学习论文的可复现性：固定仿真器和驱动版本、公开训练配置、示教数据与 checkpoint、记录无法复跑的真机硬件配置、说明随机种子策略和评测脚本，并如实声明代码、数据和机器人平台的可用性。"
 examples_zh:
   - "帮我为 CoRL 论文写清 MuJoCo 版本、种子策略和硬件配置的可复现说明"
   - "真机实验别人没法复跑，CoRL 的可复现声明该怎么写？"
+examples_ar:
+  - "استخدم قابلية تكرار CoRL لهذه المهمة"
+  - "ساعدني في تطبيق قابلية تكرار CoRL على مشروعي الحالي"
 ---
 
 # CoRL Reproducibility

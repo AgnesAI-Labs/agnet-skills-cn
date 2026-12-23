@@ -1,5 +1,6 @@
 ---
 name: celery
+name_ar: "Celery"
 description: >-
   Celery is a Python distributed task queue: web code puts jobs on a broker
   (Redis or RabbitMQ) and separate worker processes run them, with retries,
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - celery
   - python
@@ -23,11 +25,15 @@ examples:
   - Use celery for this task
   - Help me apply celery to my current project
 name_zh: "Celery 分布式任务队列"
+description_ar: "Celery قائمة انتظار مهام موزعة لـ Python: يضع كود الويب المهام على وسيط (Redis أو RabbitMQ) وتشغّلها عمليات عامل منفصلة، مع إعادة المحاولات والجداول الزمنية وحدود المعدل وتخزين النتائج. تُستخدم عندما يطلب المستخدم معالجة المهام بشكل غير متزامن، أو جدولة مهام دورية، أو تشغيل عمال خلفية، أو بناء قوائم انتظار مهام في Python، أو تفريغ المعالجة الثقيلة من طلبات الويب في Django أو Flask أو FastAPI."
 description_zh: >-
   Python 分布式任务队列，用 Redis 或 RabbitMQ 作为 broker，支持异步任务、定时调度、重试、限流和结果存储，适用于 Django、Flask 或 FastAPI 项目。
 examples_zh:
   - "用 Celery 把订单邮件发送放到后台任务，并加上失败重试"
   - "给 Django 项目配置 Celery beat，每晚生成销售报表"
+examples_ar:
+  - "استخدم Celery لهذه المهمة"
+  - "ساعدني في تطبيق Celery على مشروعي الحالي"
 ---
 
 # Celery

@@ -1,5 +1,6 @@
 ---
 name: product-manager-toolkit
+name_ar: "مجموعة أدوات مدير المنتج"
 description: >-
   PM toolkit: RICE prioritization, customer interview synthesis, PRDs and
   go-to-market. Use whenever the user asks what to build next, to rank features,
@@ -10,6 +11,7 @@ license: MIT
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
+category_name_ar: "إنتاجية المكتب"
 tags:
   - product
   - manager
@@ -18,11 +20,15 @@ examples:
   - Use product manager toolkit for this task
   - Help me apply product manager toolkit to my current project
 name_zh: "产品经理工具箱"
+description_ar: "مجموعة أدوات مدير المنتج: تحديد أولويات RICE، وتوليف مقابلات العملاء، وPRDs والذهاب إلى السوق. يُستخدم متى سأل المستخدم عمّا يُبنى تاليًا، أو لترتيب الميزات، أو كتابة PRD أو تلخيص ملاحظات المقابلات."
 description_zh: >-
   面向产品经理的实用工具集，覆盖 RICE 需求优先级排序、客户访谈纪要汇总、PRD 撰写模板和上市计划，适合判断下一步做什么、排功能优先级和整理用户反馈。
 examples_zh:
   - "把这批需求用 RICE 模型排个优先级"
   - "根据这份客户访谈记录帮我写一份 PRD 草稿"
+examples_ar:
+  - "استخدم مجموعة أدوات مدير المنتج لهذه المهمة"
+  - "ساعدني في تطبيق مجموعة أدوات مدير المنتج على مشروعي الحالي"
 ---
 
 # Product Manager Toolkit

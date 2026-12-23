@@ -1,5 +1,6 @@
 ---
 name: xata
+name_ar: "منصة Xata"
 description: >-
   Xata is a managed PostgreSQL platform with instant copy-on-write database
   branching, zero-downtime schema migrations (pgroll), data anonymization and
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - database
   - postgres
@@ -23,11 +25,15 @@ examples:
   - Use xata for this task
   - Help me apply xata to my current project
 name_zh: "Xata 托管 PostgreSQL"
+description_ar: "Xata منصة PostgreSQL مُدارة مع تفرّع لقاعدة البيانات بالنسخ عند الكتابة الفوري، وترحيلات مخططات بلا توقف (pgroll)، وإخفاء هوية البيانات، والتوسع إلى الصفر. يُستخدم عندما يريد المستخدم إنشاء مشروع أو فرع Xata، أو الحصول على سلسلة اتصال Postgres، أو منح وكيل برمجة أو طلب سحب قاعدة بيانات معزولة خاصة به، أو تشغيل ترحيلات `xata roll`، أو استنساخ قاعدة بيانات إنتاجية، أو يسأل عن Xata TypeScript SDK القديم (المتقاعد في فبراير 2026)."
 description_zh: >-
   Xata 托管 PostgreSQL 平台，支持即时写时复制的数据库分支、pgroll 零停机迁移、数据匿名化和缩容到零，可为智能体或 PR 提供独立数据库。
 examples_zh:
   - "在 Xata 里为这个 PR 创建一个独立数据库分支并获取连接串"
   - "用 xata roll 给生产数据库做一次零停机字段迁移"
+examples_ar:
+  - "استخدم منصة Xata لهذه المهمة"
+  - "ساعدني في تطبيق منصة Xata على مشروعي الحالي"
 ---
 
 # Xata — Branching PostgreSQL Platform

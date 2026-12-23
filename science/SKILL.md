@@ -1,5 +1,6 @@
 ---
 name: "science"
+name_ar: "Science (AAAS)"
 description: >-
   Use when targeting Science (AAAS) or deciding whether a multidisciplinary manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,16 +9,21 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - science
 examples:
   - Use science for this task
   - Help me apply science to my current project
 name_zh: "《Science》选题定位"
+description_ar: "يُستخدم عند استهداف مجلة Science (AAAS) أو تقرير ما إذا كانت مخطوطة متعددة التخصصات تناسب هذه المنصة. يرمّز ملاءمة الدورية والتأطير ومعيار المنهج والأدلة والأسلوب الداخلي وإعادة فحص التقديم الرسمي واستدلالات الرفض المكتبي السريع."
 description_zh: "针对 AAAS 旗舰期刊 Science 的多学科投稿定位，评估研究成果是否构成跨领域的重要概念推进，并提供框架凝练、体例要求与编辑初筛阶段的直接拒稿风险判断。"
 examples_zh:
   - "这篇跨学科的气候政策研究投 Science 有没有机会？"
   - "按 Science 的期刊定位评估我们的核心发现够不够重要，并列出格式和投稿核查清单"
+examples_ar:
+  - "استخدم Science (AAAS) لهذه المهمة"
+  - "ساعدني في تطبيق Science (AAAS) على مشروعي الحالي"
 ---
 
 # Science (science)

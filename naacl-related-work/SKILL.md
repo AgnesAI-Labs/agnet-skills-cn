@@ -1,5 +1,6 @@
 ---
 name: "naacl-related-work"
+name_ar: "العمل ذو الصلة في NAACL"
 description: >-
   Use when building the related-work and positioning story for a NAACL submission — covering the ACL Anthology lineages reviewers expect, citing Findings, workshop, and regional venues correctly, handling resubmission histories and concurrent preprints under ARR rules, and stating the delta in one falsifiable sentence.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - naacl
   - related
@@ -16,10 +18,14 @@ examples:
   - Use naacl related work for this task
   - Help me apply naacl related work to my current project
 name_zh: "NAACL 相关工作"
+description_ar: "استخدمه عند بناء قصة العمل ذي الصلة وتحديد الموقع لتقديم NAACL — تغطية سلالات ACL Anthology التي يتوقعها المراجعون، والاستشهاد الصحيح بـ Findings والورش والمنصات الإقليمية، والتعامل مع تواريخ إعادة التقديم وما قبل الطباعة المتزامنة وفق قواعد ARR، وبيان الفارق في جملة واحدة قابلة للتكذيب."
 description_zh: "投 NAACL 论文的相关工作与定位：覆盖 ACL Anthology 的任务、数据、方法和评测批判脉络，正确引用 Findings、研讨会和区域会议，按 ARR 规则处理重投与同时期预印本，用一句可证伪的话点明增量。"
 examples_zh:
   - "帮我顺着 ACL Anthology 找全我的任务和数据脉络，补写 NAACL 相关工作"
   - "怎么在相关工作里用一句话说清本文相对已有工作多了什么？"
+examples_ar:
+  - "استخدم العمل ذو الصلة في NAACL لهذه المهمة"
+  - "ساعدني في تطبيق العمل ذو الصلة في NAACL على مشروعي الحالي"
 ---
 
 # NAACL Related Work

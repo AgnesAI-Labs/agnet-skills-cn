@@ -1,5 +1,6 @@
 ---
 name: "soda-topic-selection"
+name_ar: "اختيار موضوع SODA"
 description: >-
   Use when deciding whether a result is SODA-shaped (ACM-SIAM Symposium on Discrete Algorithms) — concrete algorithmic problems, data structures, and discrete mathematics with quantitative progress — versus routing to STOC/FOCS, ESA, ICALP, ITCS, SOSA, ALENEX, SoCG, or a journal, judged from SODA's algorithms-first identity.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - soda
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use soda topic selection for this task
   - Help me apply soda topic selection to my current project
 name_zh: "SODA 选题定位"
+description_ar: "استخدمه عند تقرير ما إذا كانت نتيجة ذات شكل SODA (ACM-SIAM Symposium on Discrete Algorithms) — مشكلات خوارزمية ملموسة وهياكل بيانات ورياضيات متقطعة بتقدم كمي — مقابل توجيهها إلى STOC/FOCS أو ESA أو ICALP أو ITCS أو SOSA أو ALENEX أو SoCG أو مجلة، انطلاقًا من هوية SODA القائمة على الخوارزميات أولًا."
 description_zh: "衡量一项结果是否适合投 SODA：以具体算法问题、数据结构与离散数学的定量推进为准绳，并据此与 STOC/FOCS、ESA、ICALP、ITCS、SOSA、ALENEX、SoCG 及期刊比较分流。"
 examples_zh:
   - "这个算法结果该投 SODA 还是 STOC 或 FOCS"
   - "帮我判断我的数据结构论文是不是 SODA 偏好的题目"
+examples_ar:
+  - "استخدم اختيار موضوع SODA لهذه المهمة"
+  - "ساعدني في تطبيق اختيار موضوع SODA على مشروعي الحالي"
 ---
 
 # SODA Topic Selection

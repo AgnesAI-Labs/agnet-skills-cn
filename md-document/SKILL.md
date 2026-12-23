@@ -1,5 +1,6 @@
 ---
 name: md-document
+name_ar: "مستند Markdown"
 description: >-
   Use when converting long-form markdown (spec, RFC, report, plan) into a
   single-file HTML page with sticky TOC, search and code-copy. Parses with
@@ -11,6 +12,7 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - markdown
   - html
@@ -22,11 +24,15 @@ examples:
   - Use md document for this task
   - Help me apply md document to my current project
 name_zh: "Markdown 转网页文档"
+description_ar: "استخدمه عند تحويل Markdown الطويل (مواصفة، RFC، تقرير، خطة) إلى صفحة HTML بملف واحد بفهرس جانبي ثابت وبحث ونسخ كود. يحلّل عبر markdown_parser.py ويعرض عبر html_renderer.py باستخدام علامة نظام التصميم."
 description_zh: >-
   把长篇 Markdown 文档转换为单文件 HTML 页面，带固定目录、搜索过滤、滚动定位和代码复制，适合规格书、RFC、报告和方案文档。
 examples_zh:
   - "把这份 RFC 文档转成带侧边目录和搜索功能的单文件 HTML"
   - "把产品方案 Markdown 渲染成可直接分享的网页文档"
+examples_ar:
+  - "استخدم مستند Markdown لهذه المهمة"
+  - "ساعدني في تطبيق مستند Markdown على مشروعي الحالي"
 ---
 
 # md-document — Long-form Markdown to HTML

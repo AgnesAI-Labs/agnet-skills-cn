@@ -1,5 +1,6 @@
 ---
 name: "isr-theory-development"
+name_ar: "بناء النظرية في ISR"
 description: >-
   Use when building or refining the mechanism for an Information Systems Research (ISR) manuscript — deriving behavioral hypotheses for empirical work or analytical propositions/equilibrium predictions for modeling work, always centered on the IT artifact and the sociotechnical interplay across levels of analysis. Builds the theory; it does not test it (isr-methods, isr-data-analysis).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - isr
   - theory
@@ -16,10 +18,14 @@ examples:
   - Use isr theory development for this task
   - Help me apply isr theory development to my current project
 name_zh: "《Information Systems Research》理论构建"
+description_ar: "يُستخدم عند بناء أو تحسين الآلية لمخطوطة Information Systems Research (ISR) — اشتقاق فرضيات سلوكية للأعمال التجريبية أو مقترحات تحليلية/توقعات توازن لأعمال النمذجة، مع التمركز دائماً على أثر تقنية المعلومات والتفاعل الاجتماعي-التقني عبر مستويات التحليل. يبني النظرية؛ ولا يختبرها (isr-methods، isr-data-analysis)."
 description_zh: "构建或细化 ISR 稿件的理论机制：实证研究推导行为假设，建模研究给出解析命题或均衡预测，始终围绕 IT 制品和跨分析层次的社会技术互构关系，把描述性预测升级为有机制的理论。"
 examples_zh:
   - "我的 ISR 稿件只有 IT 使用与绩效的描述性预测，帮我补上理论机制和假设"
   - "解析模型里的命题还没讲清为什么成立，帮我按 ISR 理论要求补上比较静态推导"
+examples_ar:
+  - "استخدم بناء النظرية في ISR لهذه المهمة"
+  - "ساعدني في تطبيق بناء النظرية في ISR على مشروعي الحالي"
 ---
 
 # Theory Development (isr-theory-development)

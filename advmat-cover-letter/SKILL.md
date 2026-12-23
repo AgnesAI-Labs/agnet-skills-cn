@@ -1,5 +1,6 @@
 ---
 name: "advmat-cover-letter"
+name_ar: "خطاب التغطية Advanced Materials"
 description: >-
   Use when drafting the cover letter for an Advanced Materials submission, whose core job is to convince the editor that the work is a genuine materials advance of broad impact worthy of the journal. Argues the impact case; does not fix the science or format the manuscript.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - advmat
   - cover
@@ -16,10 +18,14 @@ examples:
   - Use advmat cover letter for this task
   - Help me apply advmat cover letter to my current project
 name_zh: "《Advanced Materials》投稿信"
+description_ar: "يُستخدم عند صياغة خطاب التغطية لتقديم إلى Advanced Materials، ومهمته الأساسية إقناع المحرر بأن العمل تقدم حقيقي في المواد ذو أثر واسع يستحق المجلة. يجادل في قضية الأثر؛ ولا يصلح العلم أو ينسّق المخطوطة."
 description_zh: "撰写 Advanced Materials 的投稿信，核心是说服编辑这项工作具有广泛影响、值得送审：用编辑的语言论证为何是重大材料进展而非增量优化以及为何投本刊，同时区分与作者自己或他人近期工作的差异。"
 examples_zh:
   - "帮我写一封 Advanced Materials 投稿信，突出这项工作的广泛影响"
   - "编辑之前说类似工作不够 advance，投稿信里该怎么回应？"
+examples_ar:
+  - "استخدم خطاب التغطية Advanced Materials لهذه المهمة"
+  - "ساعدني في تطبيق خطاب التغطية Advanced Materials على مشروعي الحالي"
 ---
 
 # Advanced Materials Cover Letter (advmat-cover-letter)

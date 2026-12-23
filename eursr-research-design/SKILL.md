@@ -1,5 +1,6 @@
 ---
 name: "eursr-research-design"
+name_ar: "تصميم بحث ESR"
 description: >-
   Use when defending the research design of a European Sociological Review (ESR) manuscript — comparative cross-national designs, panel/longitudinal and event-history designs, multilevel structures, and causal inference where feasible on harmonized survey or register data. ESR judges whether the design lets the comparison or panel identify the mechanism. Strengthens the design; it does not write code.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - eursr
   - research
@@ -16,10 +18,14 @@ examples:
   - Use eursr research design for this task
   - Help me apply eursr research design to my current project
 name_zh: "《European Sociological Review》研究设计"
+description_ar: "يُستخدم عند الدفاع عن تصميم بحث مخطوطة لمجلة European Sociological Review (ESR) — التصاميم المقارنة عبر الدول، وتصاميم اللوحات/الطولية وتاريخ الأحداث، والبنى متعددة المستويات، والاستدلال السببي حيث يمكن على بيانات مسوح أو سجلات مُوحّدة. تحكم ESR على ما إذا كان التصميم يتيح للمقارنة أو اللوحة تحديد الآلية. يعزز التصميم؛ ولا يكتب شيفرة."
 description_zh: "检验 ESR 稿件的设计能否支撑其主张：跨国比较、面板与事件史、多层结构以及协调调查或登记数据上的因果推断，看设计是否能识别理论机制并排除主要混淆因素。"
 examples_zh:
   - "审稿人质疑我的比较设计无法识别机制，该怎么回应？"
   - "ESR 的跨国面板设计，抽样和识别策略要说明到什么程度？"
+examples_ar:
+  - "استخدم تصميم بحث ESR لهذه المهمة"
+  - "ساعدني في تطبيق تصميم بحث ESR على مشروعي الحالي"
 ---
 
 # Research Design (eursr-research-design)

@@ -1,5 +1,6 @@
 ---
 name: "molcell-fit"
+name_ar: "ملاءمة Molecular Cell"
 description: >-
   Use when triaging a study before any writing — stress-tests whether it clears Molecular Cell's bar (a deep molecular mechanism proven by orthogonal approaches with physiological relevance) or belongs at a sibling. Use this first to decide Molecular Cell vs Cell vs Cell Reports vs NSMB/EMBO J before investing in framing or figures.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - molcell
   - fit
@@ -15,10 +17,14 @@ examples:
   - Use molcell fit for this task
   - Help me apply molcell fit to my current project
 name_zh: "《Molecular Cell》机制与范围评估"
+description_ar: "استخدمه عند فرز دراسة قبل أي كتابة — يختبر ضاغطًا ما إذا كانت تجتاز معيار Molecular Cell (آلية جزيئية عميقة مثبتة بمناهج متعامدة ذات صلة فسيولوجية) أو تنتمي إلى مجلة شقيقة. استخدمه أولاً لتقرير Molecular Cell مقابل Cell مقابل Cell Reports مقابل NSMB/EMBO J قبل الاستثمار في التأطير أو الأشكال."
 description_zh: "在动笔前判断研究能否过 Molecular Cell 的门槛：是否用独立正交方法把深层分子机制做透，并证明其在生理背景下有意义；据此决定该投 Molecular Cell、Cell、Cell Reports 还是 NSMB、EMBO J 等同类期刊。"
 examples_zh:
   - "我们只有一个表型和初步机制，够不够投 Molecular Cell？还是应该现实点投 Cell Reports"
   - "帮我按 Molecular Cell 的三级机制标准评估这个课题的深度和生理相关性"
+examples_ar:
+  - "استخدم ملاءمة Molecular Cell لهذه المهمة"
+  - "ساعدني في تطبيق ملاءمة Molecular Cell على مشروعي الحالي"
 ---
 
 # Mechanism & Scope Fit (molcell-fit)

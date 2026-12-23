@@ -1,5 +1,6 @@
 ---
 name: "ngeo-submission"
+name_ar: "تقديم Nature Geoscience"
 description: >-
   Use when running the final pre-submission preflight for a Nature Geoscience manuscript — word/display-item limits, format, files, online Methods, Supplementary Information, Reporting Summary, data/code availability, and Editorial Manager metadata. Verifies submission readiness; does not write content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ngeo
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use ngeo submission for this task
   - Help me apply ngeo submission to my current project
 name_zh: "《Nature Geoscience》投稿检查"
+description_ar: "استخدمه عند تشغيل الفحص النهائي قبل التقديم لمخطوطة Nature Geoscience — حدود الكلمات/عناصر العرض، والصيغة، والملفات، وMethods عبر الإنترنت، وSupplementary Information، وReporting Summary، وتوفر البيانات/الكود، وبيانات Editorial Manager. يتحقق من جاهزية التقديم؛ ولا يكتب المحتوى."
 description_zh: "Nature Geoscience 投稿前的最终预检：约 3,000 词正文、200 词摘要、90 字符标题、4–6 个图表、约 50 条参考文献，以及在线方法、补充信息、Reporting Summary、数据与代码可用性声明和 Editorial Manager 元数据。只检查就绪程度，不代写内容。"
 examples_zh:
   - "今晚要在 Editorial Manager 提交 Nature Geoscience，帮我做最后一轮格式和文件检查"
   - "按 Nature Geoscience 的要求核对字数、摘要、图表数和 Reporting Summary"
+examples_ar:
+  - "استخدم تقديم Nature Geoscience لهذه المهمة"
+  - "ساعدني في تطبيق تقديم Nature Geoscience على مشروعي الحالي"
 ---
 
 # Nature Geoscience Submission Preflight (ngeo-submission)

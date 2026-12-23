@@ -1,5 +1,6 @@
 ---
 name: "jpart-workflow"
+name_ar: "سير العمل في JPART"
 description: >-
   Use as the entry point for any Journal of Public Administration Research and Theory (JPART) manuscript. Routes to the right JPART sub-skill based on the lifecycle stage and forces the journal's defining test — a public-management theory contribution, not a bare empirical finding. It dispatches; it does not draft content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jpart
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use jpart workflow for this task
   - Help me apply jpart workflow to my current project
 name_zh: "《Journal of Public Administration Research and Theory》项目流程"
+description_ar: "استخدم هذه المهارة كنقطة دخول لأي مخطوطة في Journal of Public Administration Research and Theory (JPART). توجّه إلى المهارة الفرعية المناسبة من JPART بحسب مرحلة دورة الحياة وتفرض الاختبار المميز للمجلة — مساهمة نظرية في الإدارة العامة، لا مجرد نتيجة تجريبية. توزّع العمل؛ ولا تكتب المحتوى."
 description_zh: "JPART 投稿流程的入口路由器：按生命周期阶段把作者引导到对应 JPART 子技能，并始终以该刊的核心检验——公共管理理论贡献而非单纯实证发现——来把关。"
 examples_zh:
   - "刚开始准备 JPART 投稿，帮我判断现在该用哪个子技能"
   - "我的 JPART 论文被说图表理论都不够，帮梳理修改路线"
+examples_ar:
+  - "استخدم سير العمل في JPART لهذه المهمة"
+  - "ساعدني في تطبيق سير العمل في JPART على مشروعي الحالي"
 ---
 
 # JPART Workflow Router (jpart-workflow)

@@ -1,5 +1,6 @@
 ---
 name: "vldb-writing-style"
+name_ar: "أسلوب كتابة أوراق PVLDB"
 description: >-
   Use when revising a PVLDB paper's prose, covering the page-one contract for systems readers, scoping performance claims to measured regimes, stating design trade-offs instead of hiding them, terminology and notation discipline across a 12-page budget, and the tone VLDB's builder-reviewers reward.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - vldb
   - style
@@ -15,10 +17,14 @@ examples:
   - Use vldb writing style for this task
   - Help me apply vldb writing style to my current project
 name_zh: "VLDB 写作规范"
+description_ar: "يُستخدم عند تنقيح نثر ورقة PVLDB، ويغطي عقد الصفحة الأولى لقرّاء الأنظمة، وحصر ادعاءات الأداء ضمن النطاقات المقيسة، والإفصاح عن المقايضات التصميمية بدل إخفائها، وانضباط المصطلحات والترميز ضمن ميزانية 12 صفحة، والنبرة التي يكافئها مراجعو VLDB من البُناة."
 description_zh: "修改 PVLDB 论文的表达：首页给系统读者一个清晰的投稿契约，性能主张限定在实测区间内，明说设计取舍而不是隐藏，在 12 页预算内保持术语与记号一致，并使用 VLDB 建设者型审稿人认可的务实语气。"
 examples_zh:
   - "帮我按 PVLDB 的首页契约重写引言开头的性能主张"
   - "审稿人说我的 VLDB 论文只报喜不报忧，帮我补上设计取舍和适用区间"
+examples_ar:
+  - "استخدم أسلوب كتابة أوراق PVLDB لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب كتابة أوراق PVLDB على مشروعي الحالي"
 ---
 
 # VLDB Writing Style

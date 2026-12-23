@@ -1,5 +1,6 @@
 ---
 name: "sigmod-review-process"
+name_ar: "عملية مراجعة SIGMOD"
 description: >-
   Use when reasoning about how a SIGMOD research paper moves through a PACMMOD round, covering double-anonymous CMT reviewing, the author feedback phase, accept/reject/revision verdicts, the one-month revision window, the 12-month rejection embargo, and how database PC members actually weigh evidence.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - sigmod
   - review
@@ -16,10 +18,14 @@ examples:
   - Use sigmod review process for this task
   - Help me apply sigmod review process to my current project
 name_zh: "ACM SIGMOD 审稿流程"
+description_ar: "يُستخدم عند تحليل مسار ورقة أبحاث SIGMOD عبر جولة PACMMOD، ويغطي المراجعة مزدوجة التعمية في CMT، ومرحلة تغذية المؤلفين الراجعة، وأحكام القبول/الرفض/المراجعة، ونافذة المراجعة البالغة شهرًا، وحظر الرفض 12 شهرًا، وكيف يزن أعضاء لجنة قواعد البيانات الأدلة فعليًا."
 description_zh: "解释 SIGMOD 研究论文在 PACMMOD 轮次中的流程，涵盖双匿名 CMT 评审、作者反馈阶段、录用/拒绝/修改决定、一个月修改窗口、12个月拒稿禁投期，以及数据库评审委员如何权衡证据。"
 examples_zh:
   - "SIGMOD 在 PACMMOD 轮次里的评审和修改窗口是怎样的？"
   - "SIGMOD 被拒后的12个月禁投期是什么意思？"
+examples_ar:
+  - "استخدم عملية مراجعة SIGMOD لهذه المهمة"
+  - "ساعدني في تطبيق عملية مراجعة SIGMOD على مشروعي الحالي"
 ---
 
 # SIGMOD Review Process

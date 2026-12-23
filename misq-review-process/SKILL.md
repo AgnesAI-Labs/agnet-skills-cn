@@ -1,5 +1,6 @@
 ---
 name: "misq-review-process"
+name_ar: "عملية مراجعة MISQ"
 description: >-
   Use to understand how MIS Quarterly's editorial process works and to read a decision letter — the double-anonymous model, the Senior-Editor/Associate-Editor routing where the SE owns the decision, what a major/minor revision versus reject signals, and what to expect across one or more revision rounds. Sets expectations and interprets decisions; the response itself is drafted with misq-rebuttal.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - misq
   - review
@@ -16,10 +18,14 @@ examples:
   - Use misq review process for this task
   - Help me apply misq review process to my current project
 name_zh: "《MIS Quarterly》审稿流程"
+description_ar: "استخدمه لفهم كيفية عمل العملية التحريرية لـ MIS Quarterly وقراءة خطاب القرار — النموذج مزدوج التعمية، وتوجيه المحرر الأول/المحرر المساعد حيث يملك SE القرار، وما تدل عليه المراجعة الكبيرة/الصغيرة مقابل الرفض، وما تتوقعه عبر جولة أو أكثر من جولات المراجعة. يضع التوقعات ويفسّر القرارات؛ والرد نفسه يُصاغ عبر misq-rebuttal."
 description_zh: "梳理 MISQ 的编辑审稿机制：双匿名评审、高级编辑与副编辑的两级路由、由高级编辑拍板，以及 major/minor revision 与 reject 各代表什么、多轮修改大致如何推进，帮助在投稿前后正确解读决定信。"
 examples_zh:
   - "刚收到 MISQ 的 decision letter，帮我解读这是大修还是被拒，接下来怎么走"
   - "MISQ 的 senior editor 和 associate editor 分别管什么？审稿流程是怎样的"
+examples_ar:
+  - "استخدم عملية مراجعة MISQ لهذه المهمة"
+  - "ساعدني في تطبيق عملية مراجعة MISQ على مشروعي الحالي"
 ---
 
 # Review Process (misq-review-process)

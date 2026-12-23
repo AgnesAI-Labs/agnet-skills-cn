@@ -1,5 +1,6 @@
 ---
 name: "gec-literature-positioning"
+name_ar: "التموضع الأدبي لمجلة GEC"
 description: >-
   Use when positioning a Global Environmental Change (GEC) manuscript against the relevant literatures. GEC is interdisciplinary, so the paper must engage more than one body of work — environmental social science, governance, the relevant domain literature — and speak across them. Shapes the framing and citations; it does not write the literature review.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - gec
   - literature
@@ -16,10 +18,14 @@ examples:
   - Use gec literature positioning for this task
   - Help me apply gec literature positioning to my current project
 name_zh: "《Global Environmental Change》文献定位"
+description_ar: "يُستخدم عند تموضع مخطوطة Global Environmental Change (GEC) مقابل الأدبيات ذات الصلة. GEC متعددة التخصصات، لذا يجب أن تتفاعل الورقة مع أكثر من جسم عمل — العلوم الاجتماعية البيئية، والحوكمة، وأدبيات المجال ذات الصلة — وأن تخاطب بينها. يشكّل التأطير والمراجع؛ ولا يكتب مراجعة الأدبيات."
 description_zh: "把 Global Environmental Change 稿件放在环境社会科学、治理与相关领域文献的交汇处，说明跨学科研究缺口，避免只谈单一学科文献而显得不对口。"
 examples_zh:
   - "审稿人说我的 GEC 论文文献框定太偏环境科学，帮我补上治理与社会科学的讨论"
   - "帮我把 Global Environmental Change 引言的研究缺口定位在跨学科文献交叉处"
+examples_ar:
+  - "استخدم التموضع الأدبي لمجلة GEC لهذه المهمة"
+  - "ساعدني في تطبيق التموضع الأدبي لمجلة GEC على مشروعي الحالي"
 ---
 
 # Literature Positioning (gec-literature-positioning)

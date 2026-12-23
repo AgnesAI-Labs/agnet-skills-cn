@@ -1,5 +1,6 @@
 ---
 name: "telnyx-fax-python"
+name_ar: "الفاكس — Python SDK"
 description: >-
   Send and receive faxes programmatically. Manage fax applications and media. This skill provides Python SDK examples.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - fax
@@ -16,10 +18,14 @@ examples:
   - Use telnyx fax python for this task
   - Help me apply telnyx fax python to my current project
 name_zh: "Telnyx 传真收发（Python）"
+description_ar: "أرسل واستقبل الفاكسات برمجيًا. أدِر تطبيقات الفاكس ووسائطه. توفّر هذه المهارة أمثلة Python SDK."
 description_zh: "使用 Telnyx Python SDK 发送和接收传真，创建传真应用并上传或下载传真媒体。"
 examples_zh:
   - "用 Python SDK 给客户发一份传真"
   - "用 Python 创建传真应用并查询发送状态"
+examples_ar:
+  - "استخدم الفاكس — Python SDK لهذه المهمة"
+  - "ساعدني في تطبيق الفاكس — Python SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

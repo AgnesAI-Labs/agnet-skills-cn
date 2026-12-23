@@ -1,5 +1,6 @@
 ---
 name: "aej-applied-economics"
+name_ar: "AEJ: Applied Economics"
 description: >-
   Use when targeting American Economic Journal: Applied Economics or deciding whether an applied micro manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - aej
   - applied
@@ -16,10 +18,14 @@ examples:
   - Use aej applied economics for this task
   - Help me apply aej applied economics to my current project
 name_zh: "《American Economic Journal: Applied Economics》期刊匹配"
+description_ar: "يُستخدم عند استهداف American Economic Journal: Applied Economics أو تقرير مدى ملاءمة مخطوطة اقتصاد تطبيقي جزئي (micro) لهذا المحفل. يضبط ملاءمة المجلة، والتأطير، وعتبة الطريقة والأدلة، والأسلوب الداخلي، وإعادة فحص التقديم الرسمي، ومحددات الرفض السريع."
 description_zh: "判断应用微观实证稿件是否适合 American Economic Journal: Applied Economics：侧重劳动、发展、健康、教育等领域中识别干净、经济量级有意义的实证研究，定位低于 AER 但要求一流的识别与执行。"
 examples_zh:
   - "我这项劳动经济学实证研究适合投 AEJ Applied 还是 AER？"
   - "AEJ Applied 对识别和贡献范围的要求是什么，帮我判断一下"
+examples_ar:
+  - "استخدم AEJ: Applied Economics لهذه المهمة"
+  - "ساعدني في تطبيق AEJ: Applied Economics على مشروعي الحالي"
 ---
 
 # American Economic Journal: Applied Economics (aej-applied-economics)

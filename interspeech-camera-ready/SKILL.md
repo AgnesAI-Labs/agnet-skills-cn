@@ -1,5 +1,6 @@
 ---
 name: "interspeech-camera-ready"
+name_ar: "النسخة النهائية لورقة INTERSPEECH"
 description: >-
   Use when an INTERSPEECH paper is accepted and the camera-ready, registration, and presentation chain begins — de-anonymizing for the ISCA Archive, restoring acknowledgments on the references page, meeting the author-registration requirement for proceedings inclusion, DOI metadata, and oral/poster preparation for the conference week.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - interspeech
   - camera
@@ -16,10 +18,14 @@ examples:
   - Use interspeech camera ready for this task
   - Help me apply interspeech camera ready to my current project
 name_zh: "INTERSPEECH 最终版准备"
+description_ar: "استخدمه عند قبول ورقة INTERSPEECH وبدء سلسلة النسخة النهائية (camera-ready) والتسجيل والعرض — إزالة التعمية لأرشيف ISCA، واستعادة الشكر على صفحة المراجع، واستيفاء شرط تسجيل المؤلف لإدراج الأوراق، وبيانات DOI، وتجهيز العرض الشفهي/الملصق لأسبوع المؤتمر."
 description_zh: "处理 INTERSPEECH 录用后的最终版与参会流程：为 ISCA Archive 解除匿名、在参考文献页补致谢、满足作者注册要求以进入论文集、核对 DOI 元数据，并准备会议周的口头或海报报告。"
 examples_zh:
   - "INTERSPEECH 论文录用了，帮我核对最终版匿名解除、注册和 ISCA Archive 元数据"
   - "INTERSPEECH camera-ready 时间很紧，这一周内要完成哪些事？"
+examples_ar:
+  - "استخدم النسخة النهائية لورقة INTERSPEECH لهذه المهمة"
+  - "ساعدني في تطبيق النسخة النهائية لورقة INTERSPEECH على مشروعي الحالي"
 ---
 
 # INTERSPEECH Camera-Ready

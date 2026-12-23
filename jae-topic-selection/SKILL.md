@@ -1,5 +1,6 @@
 ---
 name: "jae-topic-selection"
+name_ar: "JAE: اختيار الموضوع"
 description: >-
   Use when choosing or sharpening a research question for the Journal of Accounting and Economics (JAE) — testing economics-based fit, distinguishing JAE from JAR/TAR/RAST, and ensuring the question is about accounting's economic role rather than a normative or behavioral puzzle.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jae
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use jae topic selection for this task
   - Help me apply jae topic selection to my current project
 name_zh: "《Journal of Accounting and Economics》选题定位"
+description_ar: "يُستخدم عند اختيار أو شحذ سؤال بحثي لـ Journal of Accounting and Economics (JAE): اختبار الملاءمة القائمة على الاقتصاد، والتمييز بين JAE وJAR/TAR/RAST، وضمان أن السؤال يتعلق بالدور الاقتصادي للمحاسبة لا بأحجية معيارية أو سلوكية."
 description_zh: "评估和打磨《Journal of Accounting and Economics》（JAE）研究问题，检验是否符合实证会计经济学取向，区分 JAE 与 JAR、TAR、RAST 的定位差异，确保问题关乎会计的经济作用，而非规范或行为议题。"
 examples_zh:
   - "我有个会计数据集和直觉，帮我想一个符合 JAE 实证经济学定位的研究问题"
   - "这个题目该投 JAE 还是 JAR，帮我按它们的定位差异判断一下"
+examples_ar:
+  - "استخدم JAE: اختيار الموضوع لهذه المهمة"
+  - "ساعدني في تطبيق JAE: اختيار الموضوع على مشروعي الحالي"
 ---
 
 # Topic Selection & JAE Fit (jae-topic-selection)

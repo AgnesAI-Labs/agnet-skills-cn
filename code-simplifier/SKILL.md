@@ -1,6 +1,8 @@
 ---
 name: code-simplifier
+name_ar: "مبسّط الكود"
 name_zh: 代码精简
+description_ar: "يبسّط الكود ويحسّنه من أجل الوضوح والاتساق وقابلية الصيانة مع الحفاظ على جميع الوظائف. استخدمه عند طلب «تبسيط الكود» أو «تنظيف الكود» أو «إعادة الهيكلة للوضوح» أو «تحسين القراءة» أو مراجعة الكود المعدّل حديثاً للأناقة. يركز على أفضل الممارسات الخاصة بالمشروع."
 description: >-
   Simplifies and refines code for clarity, consistency, and maintainability
   while preserving all functionality. Use when asked to "simplify code",
@@ -12,10 +14,15 @@ description_zh: >-
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples_zh:
   - 这段代码帮我简化一下
   - 刚写的这段收拾收拾
   - 为了好读重构一下
+examples_ar:
+  - "بسّط هذا الكود"
+  - "نظّف ما كتبته للتو"
+  - "أعد هيكلة هذا لتحسين القراءة"
 examples:
   - Simplify this code
   - Clean up what I just wrote

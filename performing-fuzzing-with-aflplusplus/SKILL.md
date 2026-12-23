@@ -1,5 +1,6 @@
 ---
 name: "performing-fuzzing-with-aflplusplus"
+name_ar: "التشويش باستخدام AFL++"
 description: >-
   'Performs coverage-guided fuzzing of compiled binaries with AFL++, instrumenting targets via afl-cc/afl-clang-fast, minimizing corpora with afl-cmin and afl-tmin, running parallel campaigns with afl-fuzz, and triaging crashes with CASR or GDB scripts. Use for binary fuzzing, crash and memory-corruption discovery, coverage-guided testing, or running AFL++ fuzzing campaigns. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - fuzzing
   - aflplusplus
@@ -15,10 +17,14 @@ examples:
   - Use performing fuzzing with aflplusplus for this task
   - Help me apply performing fuzzing with aflplusplus to my current project
 name_zh: "AFL++ 覆盖率导向模糊测试"
+description_ar: "ينفّذ تشويشًا موجّهًا بالتغطية للثنائيات المترجمة باستخدام AFL++، بأدوات الهدف عبر afl-cc/afl-clang-fast، وتقليل المدونات بـ afl-cmin وafl-tmin، وتشغيل حملات متوازية بـ afl-fuzz، وفرز الانهيارات بـ CASR أو سكربتات GDB. استخدمه لتشويش الثنائيات، أو اكتشاف الانهيارات وتلف الذاكرة، أو الاختبار الموجّه بالتغطية، أو تشغيل حملات تشويش AFL++."
 description_zh: "使用 AFL++ 对编译后的二进制进行覆盖率导向模糊测试，包括 afl-cc/afl-clang-fast 插桩、afl-cmin 与 afl-tmin 语料最小化、afl-fuzz 并行测试以及用 CASR 或 GDB 脚本对崩溃进行分类。"
 examples_zh:
   - "用 AFL++ 对这个解析器二进制做模糊测试，帮我最小化初始语料并跑并行任务"
   - "把 afl-fuzz 跑出来的崩溃样本用 CASR 分个类，看哪些是真实内存破坏"
+examples_ar:
+  - "استخدم التشويش باستخدام AFL++ لهذه المهمة"
+  - "ساعدني في تطبيق التشويش باستخدام AFL++ على مشروعي الحالي"
 ---
 # Performing Fuzzing with AFL++
 

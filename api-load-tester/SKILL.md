@@ -1,5 +1,6 @@
 ---
 name: api-load-tester
+name_ar: "اختبار حمل API"
 description: >-
   Load tests API endpoints with progressive concurrency. Measures response
   times, error rates, throughput, and identifies breaking points. Generates a
@@ -11,6 +12,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - api
   - load
@@ -19,11 +21,15 @@ examples:
   - Use api load tester for this task
   - Help me apply api load tester to my current project
 name_zh: "API 负载测试"
+description_ar: "يختبر حمل نقاط نهاية API بتزامن متدرج. يقيس أزمنة الاستجابة ومعدلات الأخطاء والإنتاجية ويحدد نقاط الانهيار. يولّد تقريرًا مفصلًا بمئينات الكمون ومنحنيات الإنتاجية وتحليل الاختناقات وتوصيات التحسين."
 description_zh: >-
   对 HTTP 端点做递进并发的负载与压力测试，统计响应时间、错误率、吞吐量和性能拐点，输出延迟分位数、吞吐曲线与瓶颈优化建议报告。
 examples_zh:
   - "对登录接口做一次压力测试，从 10 并发逐步加到 200，看什么时候出错"
   - "帮我压测这个订单查询接口，并生成延迟分位数和瓶颈分析报告"
+examples_ar:
+  - "استخدم اختبار حمل API لهذه المهمة"
+  - "ساعدني في تطبيق اختبار حمل API على مشروعي الحالي"
 ---
 
 # API Load Tester

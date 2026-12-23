@@ -1,5 +1,6 @@
 ---
 name: "aejmic-workflow"
+name_ar: "سير عمل AEJ: Micro"
 description: >-
   Use when deciding which aejmic-* sub-skill to invoke next, or when sequencing manuscript work from topic selection through rebuttal for an American Economic Journal: Microeconomics (AEJ: Micro) submission. Routes — it does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - aejmic
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use aejmic workflow for this task
   - Help me apply aejmic workflow to my current project
 name_zh: "《American Economic Journal: Microeconomics》项目流程"
+description_ar: "يُستخدم عند تقرير أي مهارة فرعية aejmic-* تستدعيها تاليًا، أو عند تسلسل عمل المخطوطة من اختيار الموضوع حتى الرد لتقديم إلى American Economic Journal: Microeconomics (AEJ: Micro). يوجّه — ولا يستبدل — المهارات المتخصصة."
 description_zh: "《American Economic Journal: Microeconomics》（AEJ: Micro）投稿的流程路由：根据稿件所处阶段，指明该调用哪个 aejmic-* 子技能，覆盖从选题、建模、写作到修回的先后顺序，本身不替代各专项技能。"
 examples_zh:
   - "我刚开始准备一篇 AEJ Micro 理论论文，接下来该按什么顺序用这些技能？"
   - "稿子已经收到 R&R，AEJ Micro 流程里下一步该用哪个技能？"
+examples_ar:
+  - "استخدم سير عمل AEJ: Micro لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل AEJ: Micro على مشروعي الحالي"
 ---
 
 # AEJ: Micro Workflow Router (aejmic-workflow)

@@ -1,5 +1,6 @@
 ---
 name: conform
+name_ar: "Conform"
 description: >-
   Conform is a React form validation library that progressively enhances native
   HTML forms: it validates FormData against a Zod, Valibot or Yup schema on the
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - conform
   - forms
@@ -24,11 +26,15 @@ examples:
   - Use conform for this task
   - Help me apply conform to my current project
 name_zh: "Conform 表单验证"
+description_ar: "Conform مكتبة تحقق من نماذج React تعزز نماذج HTML الأصلية تدريجياً: تتحقق من FormData مقابل مخطط Zod أو Valibot أو Yup على الخادم، واختيارياً على العميل، بحيث يعمل النموذج قبل تحميل JavaScript. استخدمه عندما يطلب مستخدم بناء نموذج بـ Conform، أو التحقق من Next.js Server Action أو إجراء React Router / Remix، أو مشاركة مخطط واحد بين العميل والخادم، أو إضافة/إزالة صفوف في قائمة حقول، أو الانتقال إلى واجهة Conform المستقبلية."
 description_zh: >-
   Conform 是 React 渐进增强表单验证库，用 Zod、Valibot 或 Yup schema 在服务端和客户端校验原生 FormData，让表单在 JavaScript 加载前也能正常工作。
 examples_zh:
   - "用 Conform 写一个在服务端和浏览器都能校验的联系表单"
   - "帮我用 Conform 实现一个可以增删行的发票表单"
+examples_ar:
+  - "استخدم Conform لهذه المهمة"
+  - "ساعدني في تطبيق Conform على مشروعي الحالي"
 ---
 
 # Conform

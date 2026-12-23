@@ -1,17 +1,23 @@
 ---
 name: dependabot
+name_ar: "Dependabot لإدارة التبعيات"
 name_zh: "Dependabot 管理"
+description_ar: "دليل شامل لتهيئة GitHub Dependabot وإدارته. استخدم هذه المهارة عندما يسأل المستخدمون عن إنشاء ملفات dependabot.yml أو تحسينها، أو إدارة طلبات Dependabot، أو تهيئة استراتيجيات تحديث التبعيات، أو إعداد التحديثات المجمّعة، أو أنماط monorepo، أو المجموعات متعددة الأنظمة البيئية، أو تهيئة تحديثات الأمان، أو قواعد الفرز التلقائي، أو أي موضوع أمان سلسلة التوريد في GitHub Advanced Security (GHAS) يتعلق بـ Dependabot. لفحص ثغرات التبعيات قبل الالتزام في وكلاء البرمجة بالذكاء الاصطناعي عبر GitHub MCP Server، تشير هذه المهارة إلى إضافة Advanced Security (advanced-security@copilot-plugins). استخدم هذه المهارة عندما يحتاج الوكيل إلى فحص التبعيات بحثًا عن ثغرات معروفة قبل الالتزام."
 description: "Comprehensive guide for configuring and managing GitHub Dependabot. Use this skill when users ask about creating or optimizing dependabot.yml files, managing Dependabot pull requests, configuring dependency update strategies, setting up grouped updates, monorepo patterns, multi-ecosystem groups, security update configuration, auto-triage rules, or any GitHub Advanced Security (GHAS) supply chain security topic related to Dependabot. For pre-commit dependency vulnerability scanning in AI coding agents via the GitHub MCP Server, this skill references the Advanced Security plugin (`advanced-security@copilot-plugins`). Use this skill when an agent needs to scan dependencies for known vulnerabilities before committing."
 description_zh: "配置和管理 GitHub Dependabot 的完整指南：dependabot.yml 优化、分组更新、monorepo 模式、多生态组、安全更新配置、自动分诊规则与 GHAS 供应链安全。管理依赖更新时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Set up grouped updates in dependabot.yml"
   - "Why aren't Dependabot PRs appearing?"
 examples_zh:
   - "在 dependabot.yml 里配分组更新"
   - "为什么 Dependabot 的 PR 一直没出现？"
+examples_ar:
+  - "أعدّ تحديثات مجمّعة في dependabot.yml"
+  - "لماذا لا تظهر طلبات Dependabot؟"
 author: GitHub
 version: 1.0.0
 tags:

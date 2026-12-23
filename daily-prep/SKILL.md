@@ -1,17 +1,23 @@
 ---
 name: daily-prep
+name_ar: "التحضير اليومي"
 name_zh: "明日日程准备"
+description_ar: "جهّز لاجتماعات الغد ومهامه. يجلب التقويم من Outlook عبر WorkIQ، ويقارن المهام المفتوحة وسياق مساحة العمل، ويصنّف الاجتماعات، ويكتشف التعارضات ومشكلات ملاءمة اليوم، ويجد فترات التعلم والعمل العميق، ويولّد ملف تحضير HTML منظماً بتوصيات إنتاجية."
 description: "Prepare for tomorrow's meetings and tasks. Pulls calendar from Outlook via WorkIQ, cross-references open tasks and workspace context, classifies meetings, detects conflicts and day-fit issues, finds learning and deep-work slots, and generates a structured HTML prep file with productivity recommendations."
 description_zh: "为下一个工作日生成结构化准备文件：经 WorkIQ 拉 Outlook 日历、关联未完成任务与工作区上下文、分类会议、发现冲突与日程不适配、找出学习与深度工作时段并给出效率建议。下班前说明天怎么安排时使用。"
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
+category_name_ar: "إنتاجية المكتب"
 examples:
   - "Prepare me for tomorrow's meetings"
   - "Find a deep-work slot this week"
 examples_zh:
   - "帮我准备明天的会议"
   - "找一下这周能安排深度工作的时间段"
+examples_ar:
+  - "جهّزني لاجتماعات الغد"
+  - "اعثر على فترة عمل عميق هذا الأسبوع"
 author: GitHub
 version: 1.0.0
 tags:

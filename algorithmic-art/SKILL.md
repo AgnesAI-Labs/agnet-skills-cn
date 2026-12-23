@@ -1,5 +1,7 @@
 ---
 name: algorithmic-art
+description_ar: "ينشئ فنًا خوارزميًا باستخدام p5.js بعشوائية مبذورة واستكشاف معاملات تفاعلي. يُستخدم عندما يطلب المستخدمون إنشاء فن بالشيفرة، أو فنًا توليديًا، أو فنًا خوارزميًا، أو حقول تدفق، أو أنظمة جسيمات. أنشئ فنًا خوارزميًا أصليًا بدل نسخ أعمال فنانين قائمين لتجنب انتهاك حقوق النشر."
+name_ar: "الفن الخوارزمي"
 description: >-
   Creating algorithmic art using p5.js with seeded randomness and interactive
   parameter exploration. Use this when users request creating art using code,
@@ -10,10 +12,15 @@ description_zh: 用 p5.js 做生成艺术，可交互调参
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 examples_zh:
   - 用代码生成一幅流场风格的艺术图，配色偏冷
   - 做一组粒子系统的生成艺术，参数可调
   - 生成几何图案，输出成能交互的网页
+examples_ar:
+  - "ولّد قطعة فن حقل تدفق بلوحة ألوان باردة"
+  - "أنشئ فنًا توليديًا بنظام جسيمات بمعاملات قابلة للضبط"
+  - "أنشئ أنماطًا هندسية كصفحة تفاعلية"
 examples:
   - Generate a flow-field art piece with a cool palette
   - Create particle-system generative art with tunable parameters

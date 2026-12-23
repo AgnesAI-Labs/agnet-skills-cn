@@ -1,17 +1,23 @@
 ---
 name: knowledge-capture
+name_ar: "التقاط المعرفة"
 name_zh: "知识沉淀"
+description_ar: "احفظ التفضيلات الدائمة والقرارات وحقائق المشروع والالتزامات والدروس بتكلفة منخفضة عبر knowledge_remember، وأبقِ حالة صفحة الموضوع (State) محدّثة، أو احفظ ملاحظات قصيرة وتحديثات للصفحات مع الإسناد وإعادة القراءة. استخدمه للحفظ الصريح أو التذكّر الذي يقوده الوكيل عندما تكون Knowledge مزوّد الذاكرة المختار."
 description: "Save durable preferences, decisions, project facts, commitments, and lessons cheaply with knowledge_remember, keep the subject page's State current, or save short notes and page updates with attribution and readback. Use for explicit saves or agent-driven remembering when Knowledge is the selected memory provider."
 description_zh: "用 knowledge_remember 低成本保存持久信息：偏好、决策、项目事实、承诺与经验教训，并保持主题页 State 最新、带署名与回读校验。Knowledge 是记忆提供方时用于显式保存或代理式记忆。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Remember that we switched to Postgres"
   - "Save this decision to my knowledge base"
 examples_zh:
   - "记住我们换成了 Postgres"
   - "把这个决定存进我的知识库"
+examples_ar:
+  - "تذكّر أننا انتقلنا إلى Postgres"
+  - "احفظ هذا القرار في قاعدة معرفتي"
 author: OpenClaw
 version: 1.0.0
 tags:

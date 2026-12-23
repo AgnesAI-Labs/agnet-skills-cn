@@ -1,5 +1,6 @@
 ---
 name: "collecting-open-source-intelligence"
+name_ar: "جمع الاستخبارات مفتوحة المصدر"
 description: >-
   'Collects and synthesizes open-source intelligence (OSINT) about threat actors, malicious infrastructure, and attack campaigns using publicly available data sources, passive reconnaissance tools, and dark web monitoring. Use when investigating external threat actor infrastructure, performing pre-engagement reconnaissance for authorized red team assessments, or enriching CTI reports with publicly available adversary context. Activates for requests involving Maltego, Shodan, OSINT framework, SpiderFoot, or infrastructure reconnaissance. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - collecting
   - open
@@ -17,10 +19,14 @@ examples:
   - Use collecting open source intelligence for this task
   - Help me apply collecting open source intelligence to my current project
 name_zh: "开源威胁情报收集"
+description_ar: "يجمع ويجمع استخبارات المصادر المفتوحة (OSINT) حول الجهات الفاعلة في التهديد والبنى التحتية الخبيثة وحملات الهجوم باستخدام مصادر بيانات متاحة علناً وأدوات استطلاع سلبية ومراقبة الويب المظلم. استخدمه عند التحقيق في بنية تحتية خارجية لجهة تهديد، أو إجراء استطلاع ما قبل الالتزام لتقييمات الفريق الأحمر المصرح بها، أو إثراء تقارير CTI بسياق الخصم المتاح علناً. يُفعّل للطلبات المتعلقة بـ Maltego أو Shodan أو OSINT framework أو SpiderFoot أو استطلاع البنية التحتية."
 description_zh: "利用公开数据源、被动侦察工具和暗网监控收集并综合分析威胁行为体、恶意基础设施与攻击活动的开源情报，涉及 Maltego、Shodan、OSINT Framework 和 SpiderFoot 等工具。"
 examples_zh:
   - "用 Shodan 和 Maltego 调查这批钓鱼域名背后的基础设施和注册信息"
   - "帮我用 SpiderFoot 对目标组织做一次被动 OSINT 侦察，整理外部暴露面"
+examples_ar:
+  - "استخدم جمع الاستخبارات مفتوحة المصدر لهذه المهمة"
+  - "ساعدني في تطبيق جمع الاستخبارات مفتوحة المصدر على مشروعي الحالي"
 ---
 # Collecting Open-Source Intelligence
 

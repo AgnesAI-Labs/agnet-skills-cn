@@ -1,5 +1,6 @@
 ---
 name: "icra-writing-style"
+name_ar: "أسلوب كتابة ICRA"
 description: >-
   Use when drafting or tightening an ICRA manuscript — leading with the robot task and physical constraint, compressing a systems story into 6 IEEE two-column pages, writing figure-first for skimming reviewers, quantifying instead of demo-speak, and keeping notation consistent across kinematics, control, and learning sections.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - icra
   - style
@@ -15,10 +17,14 @@ examples:
   - Use icra writing style for this task
   - Help me apply icra writing style to my current project
 name_zh: "ICRA 写作规范"
+description_ar: "استخدمه عند صياغة أو إحكام مخطوطة ICRA — البدء بمهمة الروبوت والقيود الفيزيائية، وضغط قصة الأنظمة في 6 صفحات IEEE ذات عمودين، والكتابة بالشكل أولًا للمراجعين المتصفحين، والتكميم بدل خطاب العرض، وإبقاء الترميز متسقًا عبر أقسام الحركة والتحكم والتعلم."
 description_zh: "起草或收紧 ICRA 稿件：先讲机器人任务与物理约束，把系统故事压进 6 页 IEEE 双栏正文，按方便快速浏览审稿人的方式以图优先呈现，用定量数据代替演示式描述，并在运动学、控制与学习章节间保持记号一致。"
 examples_zh:
   - "帮我把 ICRA 稿件开头改成先讲机器人任务和物理约束，而不是直接讲算法"
   - "ICRA 只有 6 页正文，我的系统图和实验结果怎么排才能让审稿人一眼看懂"
+examples_ar:
+  - "استخدم أسلوب كتابة ICRA لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب كتابة ICRA على مشروعي الحالي"
 ---
 
 # ICRA Writing Style

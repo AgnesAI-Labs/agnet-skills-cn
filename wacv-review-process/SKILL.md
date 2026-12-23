@@ -1,5 +1,6 @@
 ---
 name: "wacv-review-process"
+name_ar: "عملية مراجعة WACV"
 description: >-
   Use when reasoning about how WACV decides a paper, covering the two-round model, the Round 1 Accept / Revise-and-Resubmit / Reject recommendations, the optional Round 1 rebuttal, the no-rebuttal Round 2, area-chair consolidation, double-blind confidentiality, and where author leverage actually exists across the two rounds.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - wacv
   - review
@@ -16,10 +18,14 @@ examples:
   - Use wacv review process for this task
   - Help me apply wacv review process to my current project
 name_zh: "WACV 审稿流程"
+description_ar: "يُستخدم عند تحليل كيفية بتّ WACV في الورقة، ويغطي نموذج الدورتين، وتوصيات الجولة الأولى: قبول / مراجعة وإعادة تقديم / رفض، ورد الجولة الأولى الاختياري، والجولة الثانية بلا رد، وإجماع رئيس المجال، وسرية التعمية المزدوجة، ومكان النفوذ الفعلي للمؤلف عبر الدورتين."
 description_zh: "理解 WACV 的决策流程：两轮制模型、第一轮的 Accept / Revise-and-Resubmit / Reject 推荐、可选的一轮审稿回复、没有反驳的第二轮、领域主席合并意见、双盲保密要求，以及作者影响力在两轮中真正落在何处。"
 examples_zh:
   - "WACV 的 Round 1 和 Round 2 分别是怎么决定的，什么时候作者能影响结果？"
   - "WACV 第一轮给了 Revise-and-Resubmit，第二轮还有反驳机会吗？"
+examples_ar:
+  - "استخدم عملية مراجعة WACV لهذه المهمة"
+  - "ساعدني في تطبيق عملية مراجعة WACV على مشروعي الحالي"
 ---
 
 # WACV Review Process

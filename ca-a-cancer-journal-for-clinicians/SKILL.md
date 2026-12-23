@@ -1,5 +1,6 @@
 ---
 name: "ca-a-cancer-journal-for-clinicians"
+name_ar: "CA: مجلة السرطان للأطباء"
 description: >-
   Use when targeting CA: A Cancer Journal for Clinicians (CA Cancer J Clin) or deciding whether an oncology manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ca
   - cancer
@@ -17,10 +19,14 @@ examples:
   - Use ca a cancer journal for clinicians for this task
   - Help me apply ca a cancer journal for clinicians to my current project
 name_zh: "《CA: A Cancer Journal for Clinicians》匹配"
+description_ar: "تُستخدم عند استهداف CA: A Cancer Journal for Clinicians (CA Cancer J Clin) أو تحديد ما إذا كانت مخطوطة أورام تناسب هذه الجهة. ترمّز ملاءمة المجلة والتأطير ومعيار المنهج والأدلة وأسلوب الدار وإعادة الفحص الرسمي قبل الإرسال واستدلالات الرفض المكتبي."
 description_zh: "判断肿瘤学稿件是否适合美国癌症协会旗舰刊 CA: A Cancer Journal for Clinicians，该刊以权威特邀综述、临床实践更新和年度 Cancer Statistics 著称，重点评估文章类型匹配、证据门槛与桌拒风险。"
 examples_zh:
   - "我写的这篇肿瘤临床进展综述适合投 CA 吗？"
   - "帮我判断稿件是走 CA 的邀稿综述方向还是改投其他肿瘤期刊"
+examples_ar:
+  - "استخدم CA: مجلة السرطان للأطباء لهذه المهمة"
+  - "ساعدني في تطبيق CA: مجلة السرطان للأطباء على مشروعي الحالي"
 ---
 
 # CA: A Cancer Journal for Clinicians (ca-a-cancer-journal-for-clinicians)

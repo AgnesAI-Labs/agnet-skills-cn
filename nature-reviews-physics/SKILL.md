@@ -1,5 +1,6 @@
 ---
 name: "nature-reviews-physics"
+name_ar: "Nature Reviews Physics"
 description: >-
   Use when targeting Nature Reviews Physics (Nat Rev Phys) or deciding whether a review proposal across any area of physics fits this commissioned, authoritative review venue that publishes no primary research. Encodes the journal's fit, framing, evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - nature
   - reviews
@@ -16,10 +18,14 @@ examples:
   - Use nature reviews physics for this task
   - Help me apply nature reviews physics to my current project
 name_zh: "《Nature Reviews Physics》期刊匹配"
+description_ar: "استخدمه عند استهداف Nature Reviews Physics (Nat Rev Phys) أو تقرير ما إذا كان مقترح مراجعة في أي مجال فيزياء يناسب منصة المراجعات المدعوّة الموثوقة التي لا تنشر أبحاثًا أولية. يشفّر ملاءمة المجلة، والتأطير، ومعيار الأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، وقواعد الرفض المكتبي."
 description_zh: "物理学各方向的综述提案与 Nature Reviews Physics 是否匹配：该刊以编辑约稿为主、不发原创研究，要求综述和观点在各物理子学科间都可读，提供综合梳理与前瞻判断。"
 examples_zh:
   - "我的量子计算综述投 Nature Reviews Physics 需要改什么？"
   - "按该刊约稿标准评估这篇软物质物理论文的选题提案"
+examples_ar:
+  - "استخدم Nature Reviews Physics لهذه المهمة"
+  - "ساعدني في تطبيق Nature Reviews Physics على مشروعي الحالي"
 ---
 
 # Nature Reviews Physics (nature-reviews-physics)

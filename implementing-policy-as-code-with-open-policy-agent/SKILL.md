@@ -1,5 +1,6 @@
 ---
 name: "implementing-policy-as-code-with-open-policy-agent"
+name_ar: "السياسة كشيفرة مع Open Policy Agent"
 description: >-
   'Implements policy-as-code enforcement with Open Policy Agent (OPA) and Gatekeeper for Kubernetes and CI/CD pipelines, covering writing Rego policies, deploying OPA Gatekeeper as a Kubernetes admission controller, testing policies in development, and integrating policy evaluation into deployment pipelines. Use when writing Rego policies, deploying Gatekeeper admission control, or gating CI/CD pipelines with policy-as-code checks. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - policy
   - code
@@ -17,10 +19,14 @@ examples:
   - Use implementing policy as code with open policy agent for this task
   - Help me apply implementing policy as code with open policy agent to my current project
 name_zh: "Open Policy Agent 策略即代码"
+description_ar: "ينفذ فرض السياسة كشيفرة باستخدام Open Policy Agent (OPA) وGatekeeper لـ Kubernetes وخطوط أنابيب CI/CD، ويغطي كتابة سياسات Rego، ونشر OPA Gatekeeper كوحدة تحكم قبول في Kubernetes، واختبار السياسات أثناء التطوير، ودمج تقييم السياسات في خطوط أنابيب النشر. يُستخدم عند كتابة سياسات Rego، أو نشر تحكم القبول Gatekeeper، أو تقييد خطوط أنابيب CI/CD بفحوص السياسة كشيفرة."
 description_zh: "用 Open Policy Agent（OPA）和 Gatekeeper 实现策略即代码，编写 Rego 策略、把 Gatekeeper 部署为 Kubernetes 准入控制器、在开发阶段测试策略，并把策略评估接入 CI/CD 流水线作为门禁。"
 examples_zh:
   - "写一条 Rego 策略检查所有 Kubernetes 镜像来源必须是公司私有仓库，并在 CI 里跑测试"
   - "在 CI/CD 里集成 OPA 门禁检查 Dockerfile 和 K8s 清单，不合规就阻断发布"
+examples_ar:
+  - "استخدم السياسة كشيفرة مع Open Policy Agent لهذه المهمة"
+  - "ساعدني في تطبيق السياسة كشيفرة مع Open Policy Agent على مشروعي الحالي"
 ---
 
 # Implementing Policy as Code with Open Policy Agent

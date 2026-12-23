@@ -1,5 +1,6 @@
 ---
 name: "fse-workflow"
+name_ar: "دورة عمل ESEC/FSE"
 description: >-
   Use when planning an ESEC/FSE project timeline from venue fit through paper registration, submission, the journal-style Major Revision round, artifact evaluation, PACMSE camera-ready, and presentation, with backward-planning offsets for an empirical-SE paper and honest handling of the single-annual-deadline cycle and cycle-hopping.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - fse
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use fse workflow for this task
   - Help me apply fse workflow to my current project
 name_zh: "ACM FSE 项目流程"
+description_ar: "استخدمه عند تخطيط الجدول الزمني لمشروع ESEC/FSE من ملاءمة الجهة حتى تسجيل الورقة، والتقديم، وجولة المراجعة الرئيسية بأسلوب المجلة، وتقييم الأثر، ونسخة PACMSE النهائية، والعرض التقديمي، مع إزاحات تخطيط عكسي لورقة هندسة برمجيات تجريبية، والتعامل الصادق مع دورة الموعد السنوي الواحد والتقلب بين الدورات."
 description_zh: "从选会对齐、论文注册、投稿、期刊式大修、artifact 评审、PACMSE 最终版到会议报告的 ESEC/FSE 全周期规划，给出实证软件工程论文的倒排节点，并处理一年一截稿周期与跳会策略。"
 examples_zh:
   - "帮我从 FSE 的 HotCRP 注册截止日倒排这半年的投稿时间表"
   - "如果 FSE 遇到大修轮次，整个计划和会议行程该怎么安排？"
+examples_ar:
+  - "استخدم دورة عمل ESEC/FSE لهذه المهمة"
+  - "ساعدني في تطبيق دورة عمل ESEC/FSE على مشروعي الحالي"
 ---
 
 # FSE Workflow

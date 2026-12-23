@@ -1,5 +1,6 @@
 ---
 name: "arpsych-literature-synthesis"
+name_ar: "توليف الأدبيات في ARPsych"
 description: >-
   Use when systematically gathering, reading, and structuring the literature for an Annual Review of Psychology (ARPsych) review so coverage is comprehensive and current. Builds the evidence base; it does not design the analytical spine (arpsych-organizing-framework) or judge balance (arpsych-comprehensiveness-and-balance).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - arpsych
   - literature
@@ -16,10 +18,14 @@ examples:
   - Use arpsych literature synthesis for this task
   - Help me apply arpsych literature synthesis to my current project
 name_zh: "《Annual Review of Psychology》文献综述"
+description_ar: "يُستخدم عند جمع وقراءة وبنية الأدبيات منهجيًا لمراجعة Annual Review of Psychology (ARPsych) بحيث تكون التغطية شاملة وحديثة. يبني قاعدة الأدلة؛ ولا يصمم العمود الفقري التحليلي (arpsych-organizing-framework) أو يحكم على التوازن (arpsych-comprehensiveness-and-balance)."
 description_zh: "为《Annual Review of Psychology》综述系统地搜集、阅读和整理文献，使覆盖既全面又跟到前沿：建立可记录的系统检索、避免只覆盖一个范式或一个实验室，并为可能的元分析保留可追溯的检索过程。"
 examples_zh:
   - "心理学年度评论的综述要开始读文献了，帮我设计一套可记录的系统检索方案"
   - "帮我检查我的心理学综述笔记是不是漏掉了其他范式或实验室的重要工作"
+examples_ar:
+  - "استخدم توليف الأدبيات في ARPsych لهذه المهمة"
+  - "ساعدني في تطبيق توليف الأدبيات في ARPsych على مشروعي الحالي"
 ---
 
 # Literature Synthesis — Reading the Whole Field (arpsych-literature-synthesis)

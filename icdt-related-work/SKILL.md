@@ -1,5 +1,6 @@
 ---
 name: "icdt-related-work"
+name_ar: "أعمال ICDT ذات الصلة"
 description: >-
   Use when positioning an ICDT (International Conference on Database Theory) paper against the database-theory literature — covering the ICDT/PODS lineage, finite model theory and complexity, delta-first positioning against the nearest prior theorem, honest treatment of overlapping bounds, and keeping self-citations anonymous under the since-2024 rule.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - icdt
   - related
@@ -16,10 +18,14 @@ examples:
   - Use icdt related work for this task
   - Help me apply icdt related work to my current project
 name_zh: "ICDT 相关工作"
+description_ar: "استخدمه عند تموضع ورقة ICDT (International Conference on Database Theory) مقابل أدبيات نظرية قواعد البيانات — تغطية سلالة ICDT/PODS ونظرية النماذج المنتهية والتعقيد، والتموضع المبدوء بالفرق مقابل أقرب نظرية سابقة، والتعامل الصادق مع الحدود المتداخلة، وإبقاء الاستشهادات الذاتية مجهولة تحت قاعدة ما بعد 2024."
 description_zh: "将 ICDT 论文与数据库理论文献定位：覆盖 ICDT/PODS 谱系、有限模型论与复杂性，先指出与最近定理的增量，诚实处理重叠的界，并在 2024 年起的匿名规则下把自引也写成匿名形式。"
 examples_zh:
   - "帮我把 ICDT 论文的相关工作改成逐个定理对比、说清我们的结果比它强在哪"
   - "ICDT 现在匿名评审，我自引以前的 PODS 论文该怎么写"
+examples_ar:
+  - "استخدم أعمال ICDT ذات الصلة لهذه المهمة"
+  - "ساعدني في تطبيق أعمال ICDT ذات الصلة على مشروعي الحالي"
 ---
 
 # ICDT Related Work

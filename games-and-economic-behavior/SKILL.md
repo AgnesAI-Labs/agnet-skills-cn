@@ -1,5 +1,6 @@
 ---
 name: "games-and-economic-behavior"
+name_ar: "دليل مجلة Games and Economic Behavior"
 description: >-
   Use when targeting Games and Economic Behavior (GEB) or deciding whether a game-theory manuscript or its application fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - games
   - economic
@@ -16,10 +18,14 @@ examples:
   - Use games and economic behavior for this task
   - Help me apply games and economic behavior to my current project
 name_zh: "《Games and Economic Behavior》期刊匹配"
+description_ar: "يُستخدم عند الاستهداف بمجلة Games and Economic Behavior (GEB) أو عند تقييم ما إذا كانت مخطوطة نظرية ألعاب أو تطبيقها يناسب هذه المجلة. يضم معايير الملاءمة والتأطير ومستوى المنهج والأدلة والأسلوب التحريري للمجلة وإعادة فحص التقديم الرسمي وتقديرات الرفض المكتبي."
 description_zh: "Games and Economic Behavior 的选刊判断：检查稿件是否具有真正的博弈论贡献，如新模型、均衡结果、机制设计或策略行为分析，并梳理这本 Elsevier 期刊的定位、体例与拒稿风险。"
 examples_zh:
   - "我的机制设计论文适合投 Games and Economic Behavior 吗？"
   - "对照 GEB 的偏好检查这篇博弈论论文的理论贡献够不够"
+examples_ar:
+  - "استخدم دليل مجلة Games and Economic Behavior لهذه المهمة"
+  - "ساعدني في تطبيق دليل مجلة Games and Economic Behavior على مشروعي الحالي"
 ---
 
 # Games and Economic Behavior (games-and-economic-behavior)

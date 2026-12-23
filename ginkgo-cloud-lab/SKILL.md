@@ -1,5 +1,6 @@
 ---
 name: ginkgo-cloud-lab
+name_ar: "مختبر Ginkgo السحابي"
 description: >-
   Guides protocol selection, input preparation, pricing checks, and browser
   ordering on Ginkgo Bioworks Cloud Lab (cloud.ginkgo.bio). Applies to
@@ -13,6 +14,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ginkgo
   - cloud
@@ -21,11 +23,15 @@ examples:
   - Use ginkgo cloud lab for this task
   - Help me apply ginkgo cloud lab to my current project
 name_zh: "Ginkgo Cloud Lab 实验下单"
+description_ar: "يوجّه اختيار البروتوكول وتحضير المدخلات وفحص التسعير والطلب عبر المتصفح على Ginkgo Bioworks Cloud Lab (cloud.ginkgo.bio). ينطبق على التعبير البروتيني بلا خلايا وفي E. coli وPichia؛ وقراءات HiBiT وA280 وLabChip؛ وتخليق IVT mRNA/circRNA؛ وفحوص الإزاحة الحرارية؛ وطرق Echo-MS؛ وإعداد أهداف SPR؛ وإعداد فحوص قارئ الأطباق؛ وفن البكسل الفلوري."
 description_zh: >-
   指导在 Ginkgo Bioworks Cloud Lab 上选择实验方案、准备输入文件、核对价格并下单，覆盖无细胞、大肠杆菌和毕赤酵母表达及多种检测方法。
 examples_zh:
   - "帮我在 Ginkgo Cloud Lab 上给这个蛋白表达实验选方案并估算价格"
   - "准备一份 IVT mRNA 合成的实验输入，看看有哪些可用协议"
+examples_ar:
+  - "استخدم مختبر Ginkgo السحابي لهذه المهمة"
+  - "ساعدني في تطبيق مختبر Ginkgo السحابي على مشروعي الحالي"
 ---
 
 # Ginkgo Cloud Lab

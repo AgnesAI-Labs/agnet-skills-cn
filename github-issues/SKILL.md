@@ -1,17 +1,23 @@
 ---
 name: github-issues
+name_ar: "إدارة قضايا GitHub"
 name_zh: "GitHub Issue 管理"
+description_ar: "أنشئ قضايا GitHub وحدّثها وأدرها باستخدام أدوات MCP. استخدم هذه المهارة عندما يريد المستخدمون إنشاء بلاغات أخطاء أو طلبات ميزات أو قضايا مهام، أو تحديث قضايا موجودة، أو إضافة تسميات/مسؤولين/معالم، أو إدارة تسميات المستودع، أو ضبط حقول القضية (التواريخ والأولوية والحقول المخصصة)، أو ضبط أنواع القضايا، أو إدارة سير عمل القضايا، أو ربط القضايا، أو إضافة تبعيات، أو تتبّع علاقات blocked-by/blocking. تُفعَّل للطلبات مثل «إنشاء قضية»، «بلّغ عن خطأ»، «اطلب ميزة»، «حدّث القضية X»، «اضبط الأولوية»، «اضبط تاريخ البدء»، «أنشئ تسمية»، «أعد تسمية تسمية»، «اعرض تسميات المستودع»، «اربط القضايا»، «أضف تبعية»، «محجوبة بـ»، «حاجبة»، أو أي مهمة إدارة قضايا في GitHub."
 description: "Create, update, and manage GitHub issues using MCP tools. Use this skill when users want to create bug reports, feature requests, or task issues, update existing issues, add labels/assignees/milestones, manage repository labels, set issue fields (dates, priority, custom fields), set issue types, manage issue workflows, link issues, add dependencies, or track blocked-by/blocking relationships. Triggers on requests like \"create an issue\", \"file a bug\", \"request a feature\", \"update issue X\", \"set the priority\", \"set the start date\", \"create a label\", \"rename a label\", \"list repo labels\", \"link issues\", \"add dependency\", \"blocked by\", \"blocking\", or any GitHub issue management task."
 description_zh: "用 GitHub MCP 工具创建、更新和管理 issues：建 bug/特性/任务单、加标签与负责人、设置日期/优先级等字段、管理 issue 类型与工作流、建立依赖与阻塞关系。管理仓库 issue 时使用。"
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
+category_name_ar: "إنتاجية المكتب"
 examples:
   - "Create a bug issue with the right labels"
   - "Mark this issue blocked by #42"
 examples_zh:
   - "建一个带标签的 bug 单"
   - "把这个 issue 标成被 #42 阻塞"
+examples_ar:
+  - "أنشئ قضية خطأ بالتسميات الصحيحة"
+  - "علّم هذه القضية على أنها محجوبة بـ #42"
 author: GitHub
 version: 1.0.0
 tags:

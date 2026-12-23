@@ -1,17 +1,23 @@
 ---
 name: copilot-sdk
+name_ar: "Copilot SDK"
 name_zh: "Copilot SDK 开发"
+description_ar: "ابنِ تطبيقات مدعومة بـ GitHub Copilot باستخدام Copilot SDK. استخدمه عند إنشاء تكاملات برمجية مع Copilot عبر Node.js/TypeScript أو Python أو Go أو .NET. يغطي إدارة الجلسات، والأدوات المخصصة، والبث، والخطافات، وخوادم MCP، ومزودي BYOK، واستمرارية الجلسة، والوكلاء المخصصين، والمهارات، وأنماط النشر. يتطلب تثبيت GitHub Copilot CLI واشتراك GitHub Copilot (ما لم تستخدم BYOK)."
 description: Build applications powered by GitHub Copilot using the Copilot SDK. Use when creating programmatic integrations with Copilot across Node.js/TypeScript, Python, Go, or .NET. Covers session management, custom tools, streaming, hooks, MCP servers, BYOK providers, session persistence, custom agents, skills, and deployment patterns. Requires GitHub Copilot CLI installed and a GitHub Copilot subscription (unless using BYOK).
 description_zh: "用 GitHub Copilot SDK 构建与 Copilot 编程式集成的应用：会话管理、自定义工具、流式输出、hooks、MCP 集成、BYOK 供应商、会话持久化与自定义智能体，覆盖 Node/Python/Go/.NET。需要 Copilot CLI 与订阅（BYOK 除外）。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Drive Copilot programmatically in Node"
   - "Add a custom tool to my Copilot session"
 examples_zh:
   - "在 Node 里编程式驱动 Copilot"
   - "给我的 Copilot 会话加一个自定义工具"
+examples_ar:
+  - "قُد Copilot برمجياً في Node"
+  - "أضف أداة مخصصة إلى جلسة Copilot الخاصة بي"
 author: Microsoft
 version: 1.0.0
 tags:

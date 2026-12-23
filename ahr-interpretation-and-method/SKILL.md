@@ -1,5 +1,6 @@
 ---
 name: "ahr-interpretation-and-method"
+name_ar: "التفسير والمنهج AHR"
 description: >-
   Use when choosing and defending an interpretive approach for an American Historical Review (AHR) manuscript — social, cultural, intellectual, political, economic, transnational, global, microhistory, or the history of knowledge. The AHR welcomes many methods judged on their own terms. Sharpens interpretation and scale; it does not impose a single template.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ahr
   - interpretation
@@ -16,10 +18,14 @@ examples:
   - Use ahr interpretation and method for this task
   - Help me apply ahr interpretation and method to my current project
 name_zh: "《The American Historical Review》解释与方法"
+description_ar: "يُستخدم عند اختيار والدفاع عن مقاربة تفسيرية لمخطوطة American Historical Review (AHR) — اجتماعية، أو ثقافية، أو فكرية، أو سياسية، أو اقتصادية، أو عبر وطنية، أو عالمية، أو تاريخ مجهري، أو تاريخ المعرفة. ترحّب AHR بمناهج كثيرة تُحكم بمقاييسها الخاصة. يشحذ التفسير والمقياس؛ ولا يفرض قالبًا واحدًا."
 description_zh: "选择并辩护《The American Historical Review》（AHR）稿件的解释取向：社会史、文化史、思想史、政治史、经济史、跨国史、全球史、微观史或知识史等，说明分析尺度与证据支持的解读方式，不强行套用单一方法模板。"
 examples_zh:
   - "该用微观史还是全球史尺度写这个题目，AHR 审稿人会怎么看？"
   - "读者问我的方法是什么，帮我明确解释框架和尺度选择"
+examples_ar:
+  - "استخدم التفسير والمنهج AHR لهذه المهمة"
+  - "ساعدني في تطبيق التفسير والمنهج AHR على مشروعي الحالي"
 ---
 
 # Interpretation & Method (ahr-interpretation-and-method)

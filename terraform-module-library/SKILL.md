@@ -1,5 +1,6 @@
 ---
 name: terraform-module-library
+name_ar: "مكتبة وحدات Terraform"
 description: >-
   Build reusable Terraform modules for AWS, Azure, GCP, and OCI infrastructure
   following infrastructure-as-code best practices. Use when creating
@@ -11,6 +12,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - terraform
   - module
@@ -19,11 +21,15 @@ examples:
   - Use terraform module library for this task
   - Help me apply terraform module library to my current project
 name_zh: "Terraform 模块库"
+description_ar: "ابنِ وحدات Terraform قابلة لإعادة الاستخدام لبنية AWS وAzure وGCP وOCI وفق أفضل ممارسات البنية التحتية كشيفرة. استخدمه عند إنشاء وحدات بنية تحتية، أو توحيد التوفير السحابي، أو تنفيذ مكوّنات IaC قابلة لإعادة الاستخدام."
 description_zh: >-
   遵循基础设施即代码最佳实践，为 AWS、Azure、GCP 和 OCI 构建可复用的 Terraform 模块，包含模块结构、版本管理、输入校验、示例和 Terratest 测试。
 examples_zh:
   - "帮我写一个标准的 Terraform VPC 模块，带变量校验和示例"
   - "把这段重复的云资源配置整理成可复用的模块并加上版本约束"
+examples_ar:
+  - "استخدم مكتبة وحدات Terraform لهذه المهمة"
+  - "ساعدني في تطبيق مكتبة وحدات Terraform على مشروعي الحالي"
 ---
 
 # Terraform Module Library

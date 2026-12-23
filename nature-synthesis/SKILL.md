@@ -1,5 +1,6 @@
 ---
 name: "nature-synthesis"
+name_ar: "Nature Synthesis"
 description: >-
   Use when targeting Nature Synthesis or deciding whether a chemical or materials synthesis manuscript fits this methodology-focused, high-impact venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - nature
   - synthesis
@@ -15,10 +17,14 @@ examples:
   - Use nature synthesis for this task
   - Help me apply nature synthesis to my current project
 name_zh: "《Nature Synthesis》期刊匹配"
+description_ar: "استخدمه عند استهداف Nature Synthesis أو تقرير ما إذا كانت مخطوطة تصنيع كيميائي أو مواد تناسب هذه المنصة المركّزة على المنهجية وعالية الأثر. يشفّر ملاءمة المجلة، والتأطير، ومعيار المنهج والأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، وقواعد الرفض المكتبي."
 description_zh: "化学或材料合成稿件能否投 Nature Synthesis：该刊以合成方法本身为核心贡献，青睐新构建方式、新反应性、对选择性或结构的新控制以及能扩展可合成范围的新策略，而非只是用到合成。"
 examples_zh:
   - "我的新合成路线投 Nature Synthesis 合适吗，还只能投一般化学刊？"
   - "按该刊要求评估这篇电化学合成论文的方法学新意和意义"
+examples_ar:
+  - "استخدم Nature Synthesis لهذه المهمة"
+  - "ساعدني في تطبيق Nature Synthesis على مشروعي الحالي"
 ---
 
 # Nature Synthesis (nature-synthesis)

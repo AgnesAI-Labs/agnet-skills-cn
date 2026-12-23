@@ -1,5 +1,6 @@
 ---
 name: "journal-of-quantitative-technological-economics"
+name_ar: "دليل التقديم إلى مجلة البحوث الاقتصادية والتقنية الكمية (JQTE)"
 description: >-
   Use when targeting 《数量经济技术经济研究》(The Journal of Quantitative & Technological Economics, JQTE) — the CASS journal for quantitative economics, econometric methods, technical economics, input-output, macro-econometric forecasting, and technology/innovation evaluation. Apply when the contribution is method-application or measurement (productivity, efficiency, forecasting) rather than a pure causal-policy narrative.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - quantitative
@@ -17,10 +19,14 @@ examples:
   - Use journal of quantitative technological economics for this task
   - Help me apply journal of quantitative technological economics to my current project
 name_zh: "《数量经济技术经济研究》期刊匹配"
+description_ar: "استخدم هذه المهارة عند استهداف 《数量经济技术经济研究》 (The Journal of Quantitative & Technological Economics، JQTE) — مجلة أكاديمية العلوم الاجتماعية الصينية للاقتصاد الكمي، والأساليب القياسية، والاقتصاد التقني، والمدخلات-المخرجات، والتنبؤ الكلي القياسي، وتقييم التقنية/الابتكار. طبّقها حين تكون المساهمة تطبيقًا منهجيًا أو قياسًا (الإنتاجية، والكفاءة، والتنبؤ) لا سردًا سببيًا قائمًا على السياسات خالصًا."
 description_zh: "判断数量经济学与技术经济学稿件是否适合《数量经济技术经济研究》，覆盖计量方法应用、宏观预测、投入产出与 CGE、生产率效率测度和技术创新评价，强调测度透明与方法应用价值，并说明投稿前体例核对。"
 examples_zh:
   - "这篇全要素生产率测度的稿子适合投《数量经济技术经济研究》吗？"
   - "按《数量经济技术经济研究》的要求检查指标构造和测度敏感性"
+examples_ar:
+  - "استخدم دليل التقديم إلى مجلة البحوث الاقتصادية والتقنية الكمية (JQTE) لهذه المهمة"
+  - "ساعدني في تطبيق دليل التقديم إلى مجلة البحوث الاقتصادية والتقنية الكمية (JQTE) على مشروعي الحالي"
 ---
 
 # 《数量经济技术经济研究》投稿（journal-of-quantitative-technological-economics）

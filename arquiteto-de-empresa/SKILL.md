@@ -1,5 +1,6 @@
 ---
 name: arquiteto-de-empresa
+name_ar: "مهندس الشركة"
 description: >-
   Use when a founder wants to document or design a whole company as
   version-controlled markdown (company as code, a company wiki agents can read,
@@ -11,6 +12,7 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - arquiteto
   - de
@@ -19,11 +21,15 @@ examples:
   - Use arquiteto de empresa for this task
   - Help me apply arquiteto de empresa to my current project
 name_zh: "公司架构文档化"
+description_ar: "يُستخدم عندما يريد مؤسس توثيق أو تصميم شركة كاملة كـ markdown مُدار بالإصدارات (الشركة ككود، وويكي شركة يمكن للوكلاء قراءتها، وحزمة OKF). يشغّل مقابلة من 12 مرحلة، ويهيكل بـ scaffold_bundle.py ويفحصها بـ okf_linter.py."
 description_zh: >-
   以版本可控的 Markdown 把整家公司文档化为 OKF 知识包，通过 12 阶段访谈逐步梳理战略、财务、市场与运营，并生成可被 AI 智能体阅读的公司知识图谱。
 examples_zh:
   - "帮我把公司愿景、业务和财务整理成一份可版本管理的公司文档"
   - "按 12 阶段访谈的方式，帮我搭建一份 AI 能读懂的公司知识库"
+examples_ar:
+  - "استخدم مهندس الشركة لهذه المهمة"
+  - "ساعدني في تطبيق مهندس الشركة على مشروعي الحالي"
 ---
 
 # Company Architect

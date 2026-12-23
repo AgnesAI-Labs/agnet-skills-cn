@@ -1,5 +1,6 @@
 ---
 name: arktype
+name_ar: "ArkType"
 description: >-
   Define runtime-validated types with ArkType — TypeScript's 1:1 validator. Use
   when someone asks to "validate data in TypeScript", "runtime type checking",
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - validation
   - typescript
@@ -22,11 +24,15 @@ examples:
   - Use arktype for this task
   - Help me apply arktype to my current project
 name_zh: "ArkType 运行时类型校验"
+description_ar: "يعرّف أنواعًا يُتحقق منها وقت التشغيل باستخدام ArkType — مُدقّق TypeScript بنسبة 1:1. يُستخدم عندما يطلب شخص «التحقق من البيانات في TypeScript» أو «التحقق من الأنواع وقت التشغيل» أو «ArkType» أو «تحقق آمن الأنواع» أو «بديل Zod» أو «مكتبة تحقق أسرع» أو «التحقق بصيغة TypeScript». يغطي تعريفات الأنواع والتحقق والتحويلات (morphs) والنطاقات والمقارنة مع Zod."
 description_zh: >-
   使用 ArkType 以 TypeScript 原生语法定义运行时校验器，覆盖基本类型、嵌套数组、数据转换和可复用作用域，可作为 Zod 的高性能替代。
 examples_zh:
   - "帮我把这个接口的 Zod 校验改成 ArkType，保持类型定义一致"
   - "用 ArkType 写一个请求体校验，包含邮箱格式和嵌套数组字段"
+examples_ar:
+  - "استخدم ArkType لهذه المهمة"
+  - "ساعدني في تطبيق ArkType على مشروعي الحالي"
 ---
 
 # ArkType

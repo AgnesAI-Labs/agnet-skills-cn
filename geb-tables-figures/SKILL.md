@@ -1,5 +1,6 @@
 ---
 name: "geb-tables-figures"
+name_ar: "الجداول والأشكال في GEB"
 description: >-
   Use when building exhibits for a Games and Economic Behavior (GEB) manuscript — payoff matrices, extensive-form game trees, equilibrium/result tables, and experimental plots. Makes strategic structure and results readable to a game-theory audience.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - geb
   - tables
@@ -16,10 +18,14 @@ examples:
   - Use geb tables figures for this task
   - Help me apply geb tables figures to my current project
 name_zh: "《Games and Economic Behavior》图表制作"
+description_ar: "يُستخدم عند بناء المعروضات لمخطوطة Games and Economic Behavior (GEB) — مصفوفات المكافآت، وأشجار الألعاب الشكلية الممتدة، وجداول التوازن/النتائج، والرسوم البيانية التجريبية. يجعل البنية الاستراتيجية والنتائج مقروءة لجمهور نظرية الألعاب."
 description_zh: "为 Games and Economic Behavior 稿件设计收益矩阵、扩展式博弈树、均衡结果表和实验图，让策略结构与形式化结果对博弈论专业读者一目了然。"
 examples_zh:
   - "帮我用扩展式博弈树重画 GEB 论文里的博弈结构，别再用文字描述"
   - "我的 Games and Economic Behavior 实验图没显示收敛和不确定性，怎么改进？"
+examples_ar:
+  - "استخدم الجداول والأشكال في GEB لهذه المهمة"
+  - "ساعدني في تطبيق الجداول والأشكال في GEB على مشروعي الحالي"
 ---
 
 # Tables & Figures (geb-tables-figures)

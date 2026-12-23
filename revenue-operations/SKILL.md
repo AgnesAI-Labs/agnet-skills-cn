@@ -1,5 +1,6 @@
 ---
 name: revenue-operations
+name_ar: "عمليات الإيرادات"
 description: >-
   Check sales pipeline and forecasts: pipeline coverage, forecast accuracy,
   magic number, CAC payback. Use whenever the user asks if pipeline is enough or
@@ -10,6 +11,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - revenue
   - operations
@@ -17,11 +19,15 @@ examples:
   - Use revenue operations for this task
   - Help me apply revenue operations to my current project
 name_zh: "营收运营分析"
+description_ar: "افحص خط أنابيب المبيعات والتوقعات: تغطية الخط، ودقة التنبؤ، والرقم السحري، وفترة استرداد CAC. يُستخدم كلما سأل المستخدم عما إذا كان خط الأنابيب كافيًا أو مدى جودة التوقعات."
 description_zh: >-
   检查销售管道与预测质量，计算管道覆盖率、阶段转化率、预测准确度、magic number 和 CAC 回收期，用于周度管道复盘与 GTM 效率审计。
 examples_zh:
   - "帮我分析这个季度的销售管道覆盖率够不够支撑目标"
   - "计算一下我们最近的 CAC 回收期和 magic number"
+examples_ar:
+  - "استخدم عمليات الإيرادات لهذه المهمة"
+  - "ساعدني في تطبيق عمليات الإيرادات على مشروعي الحالي"
 ---
 
 # Revenue Operations

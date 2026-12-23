@@ -1,5 +1,6 @@
 ---
 name: video-beat-board
+name_ar: "لوحة إيقاع الفيديو"
 description: >-
   Use whenever the user asks "will this voice-over fit in 30 seconds?", "is my
   reel script too long?", "what should I cut?", or wants a video script turned
@@ -12,6 +13,7 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - video
   - beat
@@ -20,11 +22,15 @@ examples:
   - Use video beat board for this task
   - Help me apply video beat board to my current project
 name_zh: "视频节拍分镜"
+description_ar: "يُستخدم كلما سأل المستخدم «هل سيدخل هذا التعليق الصوتي في 30 ثانية؟» أو «هل نص الريلز طويل جدًا؟» أو «ماذا أحذف؟» أو أراد تحويل نص فيديو إلى قائمة لقطات موقوتة. لا تخمّن بالعين — يوقّت beat_board.py كل إيقاع عند 150 كلمة/دقيقة للكلام و180 كلمة/دقيقة للقراءة، ويرفض النص الذي لا يتسع ويحدد بالضبط عدد الكلمات الواجب حذفها."
 description_zh: >-
   把视频脚本拆成带时间轴的镜头节拍表，按语音 150 词每分钟、阅读 180 词每分钟估算每段时长，脚本超时直接拒绝并精确给出需要删减的词数。
 examples_zh:
   - "帮我把这段 30 秒口播脚本排成节拍表，看看旁白是否塞得下"
   - "这条宣传片脚本太长了，算一下要砍掉多少词才能压进 45 秒"
+examples_ar:
+  - "استخدم لوحة إيقاع الفيديو لهذه المهمة"
+  - "ساعدني في تطبيق لوحة إيقاع الفيديو على مشروعي الحالي"
 ---
 
 # Video Beat Board

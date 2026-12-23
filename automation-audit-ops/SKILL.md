@@ -1,17 +1,23 @@
 ---
 name: automation-audit-ops
+name_ar: "تدقيق عمليات الأتمتة"
 name_zh: "自动化盘点审计"
+description_ar: "جرد أتمتة قائم على الأدلة وسير عمل تدقيق التداخل لـ ECC. يُستخدم عندما يريد المستخدم معرفة أي المهام أو الخطافات أو الموصّلات أو خوادم MCP أو الأغلفة ما زالت حية أو معطلة أو مكررة أو مفقودة قبل الإصلاح."
 description: ECC用の証拠ベースの自動化インベントリとオーバーラップ監査ワークフロー。ユーザーがどのジョブ、フック、コネクタ、MCPサーバー、またはラッパーがライブか、壊れているか、冗長であるか、修正前に不足しているかを知りたい場合に使用します。
 description_zh: "面向 ECC 的证据优先自动化盘点与重叠审计工作流：厘清哪些任务、钩子、连接器、MCP 服务器真实在线、已损坏或冗余，输出保留、合并、裁剪或修正的处置建议。盘点自动化资产时使用。"
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 examples:
   - "Audit which of our automation jobs are still live"
   - "Find overlapping hooks and connectors in ECC"
 examples_zh:
   - "盘点一下我们哪些自动化任务还在线"
   - "找出 ECC 里功能重叠的钩子和连接器"
+examples_ar:
+  - "دقّق أي من مهام الأتمتة لدينا ما زال حيًا"
+  - "ابحث عن خطافات وموصّلات متداخلة في ECC"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

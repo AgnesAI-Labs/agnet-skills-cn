@@ -1,5 +1,6 @@
 ---
 name: "amr-review-process"
+name_ar: "عملية مراجعة AMR"
 description: >-
   Use when you need to understand the Academy of Management Review (AMR) developmental, multi-round review and interpret a decision letter focused on theoretical novelty and logical soundness. Explains the process and decision types; it does NOT draft the response document (that is amr-rebuttal).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - amr
   - review
@@ -16,10 +18,14 @@ examples:
   - Use amr review process for this task
   - Help me apply amr review process to my current project
 name_zh: "《Academy of Management Review》审稿流程"
+description_ar: "يُستخدم عند الحاجة إلى فهم مراجعة Academy of Management Review (AMR) التطويرية متعددة الجولات وتفسير خطاب قرار يركز على الجدة النظرية والسلامة المنطقية. يشرح العملية وأنواع القرار؛ ولا يصوغ وثيقة الرد (amr-rebuttal)."
 description_zh: "解释 AMR 的发展性多轮评审流程，以及如何解读侧重理论新颖性和逻辑严谨性的决定信，理解各类决定并判断是否值得继续 R&R。"
 examples_zh:
   - "刚收到 AMR 的决定信，帮我解读编辑释放的信号和修改期待"
   - "AMR 的发展性评审是什么意思，我该按什么优先级梳理审稿意见"
+examples_ar:
+  - "استخدم عملية مراجعة AMR لهذه المهمة"
+  - "ساعدني في تطبيق عملية مراجعة AMR على مشروعي الحالي"
 ---
 
 # Understanding AMR's Developmental Review (amr-review-process)

@@ -1,5 +1,6 @@
 ---
 name: "the-lancet-oncology"
+name_ar: "مجلة The Lancet Oncology"
 description: >-
   Use when targeting The Lancet Oncology or deciding whether a clinical oncology manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - lancet
   - oncology
@@ -15,10 +17,14 @@ examples:
   - Use the lancet oncology for this task
   - Help me apply the lancet oncology to my current project
 name_zh: "《The Lancet Oncology》期刊匹配"
+description_ar: "يُستخدم عند استهداف مجلة The Lancet Oncology أو تحديد ما إذا كانت مخطوطة في علم الأورام السريري تناسب هذه الوجهة. يشفّر ملاءمة المجلة وتأطير العمل ومعيار المنهج والأدلة وأسلوب المجلة وإعادة فحص التقديم الرسمي وتقارير الرفض الإداري."
 description_zh: "评估临床肿瘤学稿件是否适合投《The Lancet Oncology》：收录改变实践的癌症临床试验、肿瘤政策、癌症流行病学和与临床管理直接相关的转化研究，评估证据门槛、体例要求与被直接拒稿的风险。"
 examples_zh:
   - "这篇免疫治疗三期试验适合投 The Lancet Oncology 吗"
   - "按《柳叶刀肿瘤学》的标准帮我评估这篇癌症流行病学研究的影响力和格式"
+examples_ar:
+  - "استخدم مجلة The Lancet Oncology لهذه المهمة"
+  - "ساعدني في تطبيق مجلة The Lancet Oncology على مشروعي الحالي"
 ---
 
 # The Lancet Oncology (the-lancet-oncology)

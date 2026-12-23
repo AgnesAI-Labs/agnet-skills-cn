@@ -1,5 +1,6 @@
 ---
 name: youtube-transcription
+name_ar: "تفريغ فيديوهات YouTube"
 description: >-
   Transcribe YouTube videos to text using OpenAI Whisper and yt-dlp. Use when
   the user wants to get a transcript from a YouTube video, generate subtitles,
@@ -11,6 +12,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - youtube
   - transcription
@@ -21,11 +23,15 @@ examples:
   - Use youtube transcription for this task
   - Help me apply youtube transcription to my current project
 name_zh: "YouTube 视频转写"
+description_ar: "تفريغ فيديوهات YouTube إلى نص باستخدام OpenAI Whisper وyt-dlp. يُستخدم عندما يريد المستخدم الحصول على نص من فيديو YouTube، أو توليد ترجمات، أو تحويل كلام الفيديو إلى نص، أو إنشاء عناوين SRT/VTT، أو استخراج المحتوى المنطوق من روابط YouTube."
 description_zh: >-
   使用 OpenAI Whisper 和 yt-dlp 下载 YouTube 音频并转写为文本，支持 txt、srt、vtt、json 等输出格式，可按精度与速度选择模型，适合提取视频口播内容或生成字幕。
 examples_zh:
   - "把这个 YouTube 视频转成带时间戳的 SRT 字幕"
   - "下载这段讲座的音频，用 Whisper 转写成文字稿"
+examples_ar:
+  - "استخدم تفريغ فيديوهات YouTube لهذه المهمة"
+  - "ساعدني في تطبيق تفريغ فيديوهات YouTube على مشروعي الحالي"
 ---
 
 # YouTube Video Transcription

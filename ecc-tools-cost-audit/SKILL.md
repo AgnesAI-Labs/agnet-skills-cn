@@ -1,17 +1,23 @@
 ---
 name: ecc-tools-cost-audit
+name_ar: "تدقيق تكلفة أدوات ECC"
 name_zh: "ECC 成本审计"
+description_ar: "يجري تدقيق تكلفة أدوات ECC ووكلائه ومهاراته وتنفيذاته. يحلّل رموز إدخال المطالبات لقياس الكفاءة الحسابية كميًا."
 description: ECC ツール、エージェント、スキル、および実装のコスト監査を実施します。プロンプト入力トークンを分析して、計算効率を定量化します。
 description_zh: "审计 ECC 工具、智能体、技能与实现的成本：分析提示词输入 token 并量化计算效率，排查 ECC Tools GitHub App 是否烧钱、过度建 PR 或绕过用量限制。怀疑 ECC 成本失控时使用。"
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 examples:
   - "Audit the token cost of our ECC setup"
   - "Is ECC Tools creating too many PRs?"
 examples_zh:
   - "审计一下我们 ECC 配置的 token 成本"
   - "ECC Tools 是不是建了太多 PR？"
+examples_ar:
+  - "دقّق تكلفة الرموز في إعداد ECC لدينا"
+  - "هل ECC Tools ينشئ عددًا كبيرًا جدًا من طلبات PR؟"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

@@ -1,5 +1,6 @@
 ---
 name: "jbes-rebuttal"
+name_ar: "الرد على المحكمين — JBES"
 description: >-
   Use when a Journal of Business & Economic Statistics (JBES) decision letter arrives (R&R or major revision) and a response strategy and letter are needed for a methods paper. Structures the revision and response; it does not redo the analysis (route to the relevant jbes-* skill).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jbes
   - rebuttal
@@ -15,10 +17,14 @@ examples:
   - Use jbes rebuttal for this task
   - Help me apply jbes rebuttal to my current project
 name_zh: "《Journal of Business & Economic Statistics》审稿回复"
+description_ar: "استخدمها عند وصول قرار من Journal of Business & Economic Statistics (JBES) (مراجعة وإعادة تقديم أو مراجعة كبرى) والحاجة إلى استراتيجية رد وخطاب لورقة منهجية. تنظّم المراجعة والرد؛ ولا تعيد التحليل (وجّه إلى مهارة jbes-* ذات الصلة)."
 description_zh: "收到《Journal of Business & Economic Statistics》（JBES）修改或大修决定后，为方法论文组织修订与回复策略，优先回应处理副主编的信和审稿专家意见；不负责重跑分析。"
 examples_zh:
   - "收到 JBES 的修改决定，帮我按处理副主编的信排修订策略并起草回复"
   - "两位 JBES 方法审稿人要求冲突，帮我决定怎么回复和取舍"
+examples_ar:
+  - "استخدم الرد على المحكمين — JBES لهذه المهمة"
+  - "ساعدني في تطبيق الرد على المحكمين — JBES على مشروعي الحالي"
 ---
 
 # Rebuttal & Revision (jbes-rebuttal)

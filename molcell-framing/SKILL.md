@@ -1,5 +1,6 @@
 ---
 name: "molcell-framing"
+name_ar: "تأطير Molecular Cell"
 description: >-
   Use to lock the single-mechanism arc before drafting — converts a set of correct experiments into one Molecular Cell story that runs molecular question → the mechanism → physiological consequence, not a catalog of techniques.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - molcell
   - framing
@@ -15,10 +17,14 @@ examples:
   - Use molcell framing for this task
   - Help me apply molcell framing to my current project
 name_zh: "《Molecular Cell》机制叙事"
+description_ar: "استخدمه لتثبيت قوس الآلية الواحدة قبل الصياغة — يحوّل مجموعة تجارب صحيحة إلى قصة Molecular Cell واحدة تجري: سؤال جزيئي ← الآلية ← النتيجة الفسيولوجية، لا كتالوج تقنيات."
 description_zh: "把一组各自正确的实验串成 Molecular Cell 需要的单一机制故事：按分子问题→所证明的机制→生理后果的主线组织全文，避免写成 ChIP-seq、晶体学、敲除依次罗列的技术流水账。"
 examples_zh:
   - "我的实验都很扎实但读起来像技术清单，帮我按 Molecular Cell 的单一机制主线重写故事线"
   - "帮我把这篇论文的引言收束到一个分子问题和它所证明的唯一机制上"
+examples_ar:
+  - "استخدم تأطير Molecular Cell لهذه المهمة"
+  - "ساعدني في تطبيق تأطير Molecular Cell على مشروعي الحالي"
 ---
 
 # Single-Mechanism Framing (molcell-framing)

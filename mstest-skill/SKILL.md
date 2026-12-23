@@ -1,5 +1,6 @@
 ---
 name: mstest-skill
+name_ar: "اختبارات MSTest"
 description: >-
   Generates MSTest tests in C#. Microsoft's built-in testing framework for .NET.
   Use when user mentions "MSTest", "[TestMethod]", "[TestClass]",
@@ -11,6 +12,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - mstest
   - skill
@@ -18,11 +20,15 @@ examples:
   - Use mstest skill for this task
   - Help me apply mstest skill to my current project
 name_zh: "MSTest 单元测试"
+description_ar: "يولّد اختبارات MSTest بـ C#. إطار الاختبار المدمج من Microsoft لـ .NET. استخدمه عندما يذكر المستخدم «MSTest» أو «[TestMethod]» أو «[TestClass]» أو «Assert.AreEqual». المحفزات: «MSTest»، «[TestMethod]»، «[TestClass]»، «Microsoft test framework»."
 description_zh: >-
   生成 C# 的 MSTest 测试代码，这是 .NET 内置的测试框架，覆盖测试类、数据驱动测试、断言、生命周期和测试分类。
 examples_zh:
   - "给这个 C# 服务写一组 MSTest 单元测试，包含数据驱动用例和断言"
   - "用 TestCategory 给 MSTest 用例分组，只跑冒烟测试"
+examples_ar:
+  - "استخدم اختبارات MSTest لهذه المهمة"
+  - "ساعدني في تطبيق اختبارات MSTest على مشروعي الحالي"
 ---
 
 # MSTest Testing Skill

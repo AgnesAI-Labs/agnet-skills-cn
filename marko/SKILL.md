@@ -1,5 +1,6 @@
 ---
 name: marko
+name_ar: "Marko"
 description: >-
   Marko is an HTML-based UI language and framework from eBay with streaming
   server rendering, fine-grained reactivity and automatic partial hydration. Use
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - marko
   - ssr
@@ -22,11 +24,15 @@ examples:
   - Use marko for this task
   - Help me apply marko to my current project
 name_zh: "Marko 框架"
+description_ar: "Marko لغة واجهة مستخدم وإطار عمل قائم على HTML من eBay يتميز بعرض الخادم المتدفق والتفاعل الدقيق والترطيب الجزئي التلقائي. استخدمه عندما يطلب المستخدم بناء تطبيق Marko أو ترحيله، أو كتابة مكونات .marko بـ <let> و<const> و<for> و<try>/<await>، أو بث الصفحات ببيانات غير متزامنة، أو إعداد Marko Run أو Vite، أو الترقية من Marko 5 إلى Marko 6."
 description_zh: >-
   使用 eBay 的 HTML 风格 UI 框架 Marko 开发应用，支持流式服务端渲染、细粒度响应式和自动局部水合，涵盖 .marko 组件、Marko Run 与版本升级。
 examples_zh:
   - "写一个带购物车计数器的 Marko 组件并用在页面上"
   - "把项目从 Marko 5 升级到 Marko 6，需要改哪些写法"
+examples_ar:
+  - "استخدم Marko لهذه المهمة"
+  - "ساعدني في تطبيق Marko على مشروعي الحالي"
 ---
 
 # Marko — HTML-First UI Framework

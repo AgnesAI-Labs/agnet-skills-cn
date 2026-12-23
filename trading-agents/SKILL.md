@@ -1,5 +1,6 @@
 ---
 name: trading-agents
+name_ar: "TradingAgents لتحليل التداول"
 description: >-
   TradingAgents is an open-source multi-agent LLM framework that analyzes a
   stock or crypto ticker with analyst, bull/bear researcher, trader, risk and
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - trading
   - finance
@@ -23,11 +25,15 @@ examples:
   - Use trading agents for this task
   - Help me apply trading agents to my current project
 name_zh: "TradingAgents 多智能体分析"
+description_ar: "TradingAgents إطار عمل مفتوح المصدر متعدد الوكلاء لنماذج LLM يحلل رمز سهم أو عملة مشفرة بوكلاء محللين وباحثين صاعد/هابط وتاجر ومخاطر ومدير محفظة، ويعيد قرار تداول مُقيَّمًا. يُستخدم عند تشغيل TradingAgents من CLI أو Python API، أو تهيئة مزوّدي LLM وموردي البيانات، أو اختبار قراراته السابقة، أو بناء خط أنابيب مماثل لتحليل مالي متعدد الوكلاء باستخدام LangGraph."
 description_zh: >-
   TradingAgents 是开源的多智能体大语言模型框架，由分析师、多空研究员、交易员、风控和组合经理等角色共同分析股票或加密货币代码并给出带评级的交易决策，支持配置模型与数据源、回测历史决策以及基于 LangGraph 自建流水线。
 examples_zh:
   - "用 TradingAgents 跑一次对 NVDA 的每日分析，输出交易评级"
   - "想用本地模型降低 TradingAgents 的成本，怎么配置模型提供商？"
+examples_ar:
+  - "استخدم TradingAgents لتحليل التداول لهذه المهمة"
+  - "ساعدني في تطبيق TradingAgents لتحليل التداول على مشروعي الحالي"
 ---
 
 # TradingAgents — Multi-Agent LLM Financial Trading Framework

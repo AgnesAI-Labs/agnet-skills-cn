@@ -1,5 +1,6 @@
 ---
 name: squad-agents
+name_ar: "فرق الوكلاء"
 description: >-
   Build AI agent teams that collaborate on projects using Squad framework. Use
   when: orchestrating multiple specialized agents, building collaborative AI
@@ -10,6 +11,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - agents
   - multi-agent
@@ -20,11 +22,15 @@ examples:
   - Use squad agents for this task
   - Help me apply squad agents to my current project
 name_zh: "Squad 智能体团队"
+description_ar: "ابنِ فرق وكلاء ذكاء اصطناعي تتعاون في المشاريع باستخدام إطار Squad. استخدمه عند: تنسيق عدة وكلاء متخصصين، أو بناء سير عمل تعاوني للذكاء الاصطناعي، أو تفويض مهام معقدة عبر فرق الوكلاء."
 description_zh: >-
   基于 Squad 框架在 GitHub Copilot 中搭建协作式 AI 开发团队，把前端、后端、测试等角色以文件形式放进仓库，每个成员在独立上下文中运行、跨会话持久化并互相通信。
 examples_zh:
   - "用 Squad 给我的仓库搭一个包含前端、后端和测试的 AI 开发团队"
   - "初始化 Squad 并配置 GitHub 认证，然后启动团队做 issue 分诊"
+examples_ar:
+  - "استخدم فرق الوكلاء لهذه المهمة"
+  - "ساعدني في تطبيق فرق الوكلاء على مشروعي الحالي"
 ---
 
 # Squad Agents

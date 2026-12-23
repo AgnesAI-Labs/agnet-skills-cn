@@ -1,5 +1,6 @@
 ---
 name: "jue-tables-figures"
+name_ar: "الجداول والأشكال في JUE"
 description: >-
   Use when the exhibits of a Journal of Urban Economics (JUE) manuscript must make the spatial pattern visible — maps, event-study plots, RD/boundary figures, and clean regression tables. Designs the spatial exhibits a JUE referee expects; it does not run the analysis (jue-robustness) or write the prose (jue-writing-style).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jue
   - tables
@@ -16,10 +18,14 @@ examples:
   - Use jue tables figures for this task
   - Help me apply jue tables figures to my current project
 name_zh: "《Journal of Urban Economics》空间图表"
+description_ar: "استخدم هذه المهارة عندما يجب أن تجعل عروض مخطوطة مجلة الاقتصاد الحضري (JUE) النمط المكاني مرئياً — الخرائط، ورسوم دراسة الأحداث، وأشكال RD والحدود، وجداول الانحدار النظيفة. تصمم العروض المكانية التي يتوقعها محكّم JUE؛ ولا تجري التحليل (jue-robustness) ولا تكتب النثر (jue-writing-style)."
 description_zh: "用图表让《Journal of Urban Economics》（JUE）稿件里的空间模式可见：地图、事件研究图、边界断点或 RD 图和干净的回归表，展示处理组与对照的地理分布。不负责跑分析或写行文。"
 examples_zh:
   - "我的 JUE 论文有空间结果却没有地图，帮我设计一张能看出变异来源的地图"
   - "帮我把边界断点和事件研究结果做成审稿人期待的空间图表"
+examples_ar:
+  - "استخدم الجداول والأشكال في JUE لهذه المهمة"
+  - "ساعدني في تطبيق الجداول والأشكال في JUE على مشروعي الحالي"
 ---
 
 # Spatial Exhibits: Maps, Tables & Figures (jue-tables-figures)

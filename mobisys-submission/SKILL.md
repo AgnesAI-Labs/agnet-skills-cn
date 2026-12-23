@@ -1,5 +1,6 @@
 ---
 name: "mobisys-submission"
+name_ar: "تقديم MobiSys"
 description: >-
   Use when auditing a MobiSys submission for HotCRP readiness — the 100-word abstract-registration prerequisite, the single December AoE deadline (December 4, 2026 for MobiSys 2027), the 12-page double-column body including figures and tables, the complete single-blind author block and conflict declarations, LLM-text and ethics-review declarations, the Emerging Ideas track, desk-reject triggers, and final-week submission sequencing.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - mobisys
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use mobisys submission for this task
   - Help me apply mobisys submission to my current project
 name_zh: "MobiSys 投稿检查"
+description_ar: "استخدمه عند تدقيق تقديم MobiSys لجاهزية HotCRP — شرط تسجيل ملخص من 100 كلمة، وموعد ديسمبر الواحد بنظام AoE (4 ديسمبر 2026 لـ MobiSys 2027)، ومتن 12 صفحة بعمودين يشمل الأشكال والجداول، وكتلة المؤلفين الكاملة أحادية التعمية وإقرارات التعارض، وإقرارات نص LLM ومراجعة الأخلاقيات، ومسار Emerging Ideas، ومحفزات الرفض المكتبي، وترتيب التقديم في الأسبوع الأخير."
 description_zh: "MobiSys 投稿的 HotCRP 就绪审计：100 词以内的摘要注册前置要求、12 月单次 AoE 截稿、含图表的 12 页双栏正文、完整的单盲作者信息与利益冲突声明、LLM 文字和伦理审查声明、Emerging Ideas track 及桌拒触发点。"
 examples_zh:
   - "MobiSys 截止前帮我逐项检查摘要注册、12 页正文和单盲作者信息"
   - "这篇 MobiSys 稿件要声明 LLM 使用和伦理审查吗？帮我过一遍投稿检查"
+examples_ar:
+  - "استخدم تقديم MobiSys لهذه المهمة"
+  - "ساعدني في تطبيق تقديم MobiSys على مشروعي الحالي"
 ---
 
 # MobiSys Submission

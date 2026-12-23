@@ -1,5 +1,6 @@
 ---
 name: gin
+name_ar: "إطار Gin"
 description: >-
   Gin is a Go web framework with a Martini-like API and a zero-allocation
   router. Use it to build HTTP APIs that need routing, middleware, request
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - go
   - web-framework
@@ -22,11 +24,15 @@ examples:
   - Use gin for this task
   - Help me apply gin to my current project
 name_zh: "Gin Go Web 框架"
+description_ar: "Gin إطار عمل ويب بلغة Go بواجهة API شبيهة بـ Martini ومُوجِّه بلا تخصيص. يُستخدم لبناء واجهات HTTP API تحتاج إلى توجيه وبرمجيات وسيطة وربط/تحقق من الطلبات واستجابات JSON وإيقاف رشيق مع حمل منخفض لكل طلب. يُستخدم عندما يطلب المستخدم إنشاء هيكل HTTP API بلغة Go، أو إضافة مجموعات مسارات أو برمجيات وسيطة، أو التحقق من أجسام الطلبات، أو إيقاف خادم Go بشكل نظيف."
 description_zh: >-
   使用 Gin 构建 Go HTTP API，提供路由分组、中间件、请求绑定校验、JSON 响应和优雅关停，请求开销低且兼容 net/http。
 examples_zh:
   - "给这个 Gin 服务加一个 /api/v1 路由组，带 JWT 中间件和请求参数校验"
   - "让 Gin 服务器在收到 SIGTERM 时优雅关闭，避免 Kubernetes 滚动更新丢请求"
+examples_ar:
+  - "استخدم إطار Gin لهذه المهمة"
+  - "ساعدني في تطبيق إطار Gin على مشروعي الحالي"
 ---
 
 # Gin — High-Performance Go Web Framework

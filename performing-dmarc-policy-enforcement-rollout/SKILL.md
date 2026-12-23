@@ -1,5 +1,6 @@
 ---
 name: "performing-dmarc-policy-enforcement-rollout"
+name_ar: "نشر فرض سياسة DMARC"
 description: >-
   Execute a phased DMARC rollout by inventorying sending sources, configuring SPF/DKIM alignment, and progressing DNS policy from p=none monitoring through p=quarantine to p=reject enforcement, ensuring all legitimate email sources authenticate before unauthorized senders are blocked. Use when deploying or advancing an organization's DMARC anti-spoofing posture, or when meeting bulk-sender authentication requirements from Google and Yahoo.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - dmarc
   - policy
@@ -17,10 +19,14 @@ examples:
   - Use performing dmarc policy enforcement rollout for this task
   - Help me apply performing dmarc policy enforcement rollout to my current project
 name_zh: "DMARC 策略分阶段部署"
+description_ar: "نفّذ نشر DMARC على مراحل بجرد مصادر الإرسال، وضبط مواءمة SPF/DKIM، والتقدم بسياسة DNS من p=none للمراقبة عبر p=quarantine إلى فرض p=reject، مع ضمان مصادقة جميع مصادر البريد الشرعية قبل حجب المرسلين غير المصرّح بهم. استخدمه عند نشر أو تطوير وضع المؤسسة لمكافحة الانتحال عبر DMARC، أو تلبية متطلبات مصادقة المرسلين بالجملة من Google وYahoo."
 description_zh: "盘点邮件发送源、配置 SPF 与 DKIM 对齐，推动 DNS 策略从 p=none 监控逐步过渡到 p=quarantine 隔离直至 p=reject 拒绝，确保合法发件源完成认证后再拦截伪造邮件。"
 examples_zh:
   - "帮我们规划从 p=none 到 p=reject 的 DMARC 分阶段上线方案"
   - "Google 和 Yahoo 的批量发件人要求怎么过？帮我盘点发信源并推进 DMARC 强制策略"
+examples_ar:
+  - "استخدم نشر فرض سياسة DMARC لهذه المهمة"
+  - "ساعدني في تطبيق نشر فرض سياسة DMARC على مشروعي الحالي"
 ---
 # Performing DMARC Policy Enforcement Rollout
 

@@ -1,5 +1,6 @@
 ---
 name: "mind-writing-style"
+name_ar: "أسلوب الكتابة في Mind"
 description: >-
   Use when drafting or polishing the prose of a Mind article so the argument is maximally clear to a broad philosophical readership within the ~8,000-word limit. Mind asks that even technical material be accompanied by informal exposition. Tightens sentences and clarity; it does not generate the argument (see mind-thesis-and-argument).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - mind
   - style
@@ -15,10 +17,14 @@ examples:
   - Use mind writing style for this task
   - Help me apply mind writing style to my current project
 name_zh: "《Mind》写作规范"
+description_ar: "استخدمه عند صياغة أو تلميع نثر مقال في Mind بحيث تكون الحجة في أقصى وضوح لقارئ فلسفي واسع ضمن حد 8,000 كلمة تقريبًا. تطلب Mind أن يرافق حتى المواد التقنية عرض غير رسمي. يشدد الجمل والوضوح؛ ولا يولّد الحجة (راجع mind-thesis-and-argument)."
 description_zh: "在约 8000 词篇幅内把 Mind 论文写得更易读：面向广泛的哲学读者，句子平实准确，技术符号和形式化内容都配通俗阐释，并在不丢论证的前提下压缩字数；只调整清晰度与表达经济性，不生成论点。"
 examples_zh:
   - "审稿人说我的 Mind 稿件太 technical 只适合专家读，帮我给形式化部分补上通俗解释"
   - "这篇哲学论文超了 8000 词，帮我在不削弱论证的情况下删词并理顺句子"
+examples_ar:
+  - "استخدم أسلوب الكتابة في Mind لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب الكتابة في Mind على مشروعي الحالي"
 ---
 
 # Writing Style (mind-writing-style)

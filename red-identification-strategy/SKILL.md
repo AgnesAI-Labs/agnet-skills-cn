@@ -1,5 +1,6 @@
 ---
 name: "red-identification-strategy"
+name_ar: "استراتيجية التحديد في RED"
 description: >-
   Use when making the inferential backbone of a Review of Economic Dynamics (RED) manuscript credible, adapting to the paper type. For theoretical/computational papers it covers model assumptions, regularity conditions, and what disciplines the parameters; for empirical dynamic papers it covers causal design. RED's scope spans all three, so this skill branches accordingly.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - red
   - identification
@@ -16,10 +18,14 @@ examples:
   - Use red identification strategy for this task
   - Help me apply red identification strategy to my current project
 name_zh: "《Review of Economic Dynamics》识别策略"
+description_ar: "استخدمه عند جعل الأساس الاستدلالي لمخطوطة Review of Economic Dynamics (RED) موثوقًا، مع التكيف مع نوع الورقة. للأوراق النظرية/الحسابية يغطي افتراضات النموذج وشروط الانتظام وما يضبط المعاملات؛ وللأوراق الديناميكية التجريبية يغطي التصميم السببي. يمتد نطاق RED على الثلاثة، لذا تتفرع هذه المهارة وفقًا لذلك."
 description_zh: "为《Review of Economic Dynamics》（RED）稿件建立可信的推断基础，并按论文类型分支：理论与计算论文关注模型假设、正则条件和参数约束，实证动态论文关注因果识别设计。适合在动笔写结果之前理清模型或设计的可信度。"
 examples_zh:
   - "我这是一篇 RED 计算宏观论文，审稿人问识别逻辑，该讲假设还是讲工具变量？"
   - "帮我梳理 RED 实证动态稿件的因果识别设计，检查假设和参数约束是否站得住"
+examples_ar:
+  - "استخدم استراتيجية التحديد في RED لهذه المهمة"
+  - "ساعدني في تطبيق استراتيجية التحديد في RED على مشروعي الحالي"
 ---
 
 # Identification & Model Logic for RED (red-identification-strategy)

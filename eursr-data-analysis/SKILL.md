@@ -1,5 +1,6 @@
 ---
 name: "eursr-data-analysis"
+name_ar: "تحليل بيانات ESR"
 description: >-
   Use when executing and reporting the analysis for a European Sociological Review (ESR) manuscript so it survives expert double-blind review — correct multilevel and longitudinal modeling, honest uncertainty, robustness, and small-macro-N inference on comparative survey or register data. Guides analysis norms; it does not fabricate results.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - eursr
   - data
@@ -16,10 +18,14 @@ examples:
   - Use eursr data analysis for this task
   - Help me apply eursr data analysis to my current project
 name_zh: "《European Sociological Review》数据分析"
+description_ar: "يُستخدم عند تنفيذ تحليل مخطوطة لمجلة European Sociological Review (ESR) والإبلاغ عنه بحيث يصمد أمام المراجعة المزدوجة التعمية من الخبراء — النمذجة الصحيحة متعددة المستويات والطولية، وعدم اليقين الصادق، والمتانة، والاستدلال عند صغر حجم العينة الكلية (small-macro-N) على بيانات المسوح أو السجلات المقارنة. يوجّه معايير التحليل؛ ولا يختلق النتائج."
 description_zh: "规范 ESR 稿件的分析执行与报告：多层模型与纵向模型、诚实的不确定性、稳健性检验，以及在比较调查或登记数据上的小宏观样本推断，帮助结果经得起定量双盲评审。"
 examples_zh:
   - "我用多层模型分析欧洲多国调查数据，ESR 审稿人会查哪些？"
   - "宏观层只有十几个国家，标准误和推断该怎么处理？"
+examples_ar:
+  - "استخدم تحليل بيانات ESR لهذه المهمة"
+  - "ساعدني في تطبيق تحليل بيانات ESR على مشروعي الحالي"
 ---
 
 # Data Analysis (eursr-data-analysis)

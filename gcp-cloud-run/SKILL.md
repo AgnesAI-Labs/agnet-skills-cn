@@ -1,5 +1,6 @@
 ---
 name: gcp-cloud-run
+name_ar: "Cloud Run على Google Cloud"
 description: |-
   Deploy serverless containers on Google Cloud Run — services for HTTP traffic,
   jobs for batch and scheduled tasks, and worker pools for always-on pull-based
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - gcp
   - cloud-run
@@ -22,11 +24,15 @@ examples:
   - Use gcp cloud run for this task
   - Help me apply gcp cloud run to my current project
 name_zh: "Cloud Run 无服务器容器部署"
+description_ar: "نشر حاويات بدون خادم على Google Cloud Run — خدمات لحركة HTTP، ومهام للدفعات والمهام المجدولة، ومجموعات عمال للمعالجة الخلفية الدائمة القائمة على السحب. بناء صور الحاويات ودفعها، وضبط التوسع التلقائي من الصفر، وتقسيم الحركة للنشر الكناري، وإعداد نطاقات مخصصة بـ TLS مُدار."
 description_zh: >-
   在 Google Cloud Run 上部署无服务器容器，涵盖 HTTP 服务、批处理作业和常驻 worker pool，支持自动扩缩到零、金丝雀流量拆分和自定义域名。
 examples_zh:
   - "把这个 Docker 服务部署到 Cloud Run，先切 10% 流量做金丝雀发布"
   - "把自建 Kafka 消费者改造成 Cloud Run worker pool 运行"
+examples_ar:
+  - "استخدم Cloud Run على Google Cloud لهذه المهمة"
+  - "ساعدني في تطبيق Cloud Run على Google Cloud على مشروعي الحالي"
 ---
 
 # GCP Cloud Run

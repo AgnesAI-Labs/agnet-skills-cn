@@ -1,17 +1,23 @@
 ---
 name: django-security
+name_ar: "أمان Django"
 name_zh: "Django 安全加固"
+description_ar: "أفضل ممارسات أمان Django، والمصادقة، والتفويض، وحماية CSRF، ومنع حقن SQL، ومنع XSS، وإعدادات النشر الآمنة."
 description: Django security best practices, authentication, authorization, CSRF protection, SQL injection prevention, XSS prevention, and secure deployment configurations.
 description_zh: "Django 安全最佳实践：认证授权、CSRF 防护、SQL 注入与 XSS 预防、安全部署配置。配置 Django 安全时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 examples:
   - "Harden our Django deployment settings"
   - "Review auth and CSRF configuration"
 examples_zh:
   - "加固一下我们的 Django 部署配置"
   - "检查认证和 CSRF 的配置"
+examples_ar:
+  - "قوِّ إعدادات نشر Django لدينا"
+  - "راجع إعدادات المصادقة وCSRF"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

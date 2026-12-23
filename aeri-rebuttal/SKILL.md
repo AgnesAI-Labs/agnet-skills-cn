@@ -1,5 +1,6 @@
 ---
 name: "aeri-rebuttal"
+name_ar: "ردّ AER: Insights"
 description: >-
   Use when responding to an American Economic Review: Insights (AER: Insights) conditional-accept decision — addressing the editor's letter within the short window, usually without a second referee round. Drafts a concise, decisive response and revision plan; it does not redo the analysis (see aeri-robustness / aeri-identification).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - aeri
   - rebuttal
@@ -15,10 +17,14 @@ examples:
   - Use aeri rebuttal for this task
   - Help me apply aeri rebuttal to my current project
 name_zh: "《American Economic Review: Insights》审稿回复"
+description_ar: "يُستخدم عند الرد على قرار قبول مشروط من American Economic Review: Insights (AER: Insights) — معالجة خطاب المحرر ضمن النافذة القصيرة، عادةً دون جولة محكمين ثانية. يصوغ ردًا موجزًا وحاسمًا وخطة مراجعة؛ ولا يعيد التحليل (aeri-robustness / aeri-identification)."
 description_zh: "应对《American Economic Review: Insights》（AER: Insights）的有条件录用决定：在约八周窗口内、通常不再送审的情况下，围绕编辑来信简明、决断地列出修改与回应，不重新争论已定问题。"
 examples_zh:
   - "收到 AER Insights 的 conditional accept，帮我按编辑来信写一份简洁的回复和修改清单"
   - "编辑给了大概八周时间返修，回复信该包含哪些内容？"
+examples_ar:
+  - "استخدم ردّ AER: Insights لهذه المهمة"
+  - "ساعدني في تطبيق ردّ AER: Insights على مشروعي الحالي"
 ---
 
 # Conditional-Accept Response (aeri-rebuttal)

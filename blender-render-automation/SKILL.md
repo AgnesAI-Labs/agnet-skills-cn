@@ -1,5 +1,6 @@
 ---
 name: blender-render-automation
+name_ar: "أتمتة التصيير في Blender"
 description: >-
   Automate Blender rendering from the command line. Use when the user wants to
   set up renders, batch render scenes, configure Cycles or EEVEE, set up cameras
@@ -11,6 +12,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - blender
   - rendering
@@ -21,11 +23,15 @@ examples:
   - Use blender render automation for this task
   - Help me apply blender render automation to my current project
 name_zh: "Blender 渲染自动化"
+description_ar: "أتمتة التصيير في Blender من سطر الأوامر. تُستخدم عندما يريد المستخدم إعداد التصيير، أو تصيير المشاهد دفعيًا، أو تهيئة Cycles أو EEVEE، أو إعداد الكاميرات والأضواء، أو تصيير الرسوم المتحركة، أو إنشاء المواد والتظليلات (shaders)، أو بناء خط أنابيب تصيير باستخدام برمجة Blender Python."
 description_zh: >-
   从命令行自动化 Blender 渲染流程，配置 Cycles 或 EEVEE 引擎、相机灯光和材质，批量渲染多机位画面与动画序列。
 examples_zh:
   - "写个脚本用 Cycles 批量渲染这个场景的三个机位产品图"
   - "用命令行无头渲染一段转台动画并输出 MP4"
+examples_ar:
+  - "استخدم أتمتة التصيير في Blender لهذه المهمة"
+  - "ساعدني في تطبيق أتمتة التصيير في Blender على مشروعي الحالي"
 ---
 
 # Blender Render Automation

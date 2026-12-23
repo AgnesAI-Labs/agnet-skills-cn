@@ -1,17 +1,23 @@
 ---
 name: qdrant-clients-sdk
+name_ar: "حزم تطوير عملاء Qdrant"
 name_zh: "Qdrant 客户端 SDK"
+description_ar: "يوفر Qdrant حزم تطوير عملاء للغات برمجة متعددة، مما يتيح التكامل السهل مع عمليات نشر Qdrant."
 description: Qdrant provides client SDKs for various programming languages, allowing easy integration with Qdrant deployments.
 description_zh: "Qdrant 官方多语言客户端 SDK 的使用指南：Python、JavaScript/TypeScript 等，含安装与集成方式。要接 Qdrant SDK 时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Set up qdrant-client in our service"
   - "Use the JS SDK for vector search"
 examples_zh:
   - "在我们的服务里接上 qdrant-client"
   - "用 JS SDK 做向量检索"
+examples_ar:
+  - "أعد إعداد qdrant-client في خدمتنا"
+  - "استخدم JS SDK للبحث المتجهي"
 author: GitHub
 version: 1.0.0
 tags:

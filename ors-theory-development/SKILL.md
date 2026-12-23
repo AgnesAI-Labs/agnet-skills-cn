@@ -1,5 +1,6 @@
 ---
 name: "ors-theory-development"
+name_ar: "تطوير نظرية ORS"
 description: >-
   Use when formulating the model and stating results for an Operations Research (OR) manuscript — defining the optimization/stochastic/simulation model, assumptions, and the theorems, propositions, and lemmas that carry the contribution. Builds the mathematical object and its claimed results; it does not prove them in detail (ors-methods) or run the computational study (ors-data-analysis).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ors
   - theory
@@ -16,10 +18,14 @@ examples:
   - Use ors theory development for this task
   - Help me apply ors theory development to my current project
 name_zh: "《Operations Research》模型与结果构建"
+description_ar: "استخدمه عند صياغة النموذج وذكر النتائج لمخطوطة Operations Research (OR) — تعريف نموذج التحسين/العشوائي/المحاكاة والافتراضات والمبرهنات والقضايا والLemmas التي تحمل المساهمة. يبني الكائن الرياضي ونتائجه المزعومة؛ ولا يبرهنها بالتفصيل (ors-methods) ولا يشغّل الدراسة الحاسوبية (ors-data-analysis)."
 description_zh: "为《Operations Research》稿件构建数学模型并陈述主张：精确界定优化、随机或仿真模型及假设，决定哪些结论作为定理、命题或引理，并交代模型结构为何使结果可证。"
 examples_zh:
   - "帮我先把这个问题形式化成规范的 OR 优化模型，写清楚变量、目标和假设"
   - "帮我把这些结论区分成定理、命题和猜想，并检查假设是否必要"
+examples_ar:
+  - "استخدم تطوير نظرية ORS لهذه المهمة"
+  - "ساعدني في تطبيق تطوير نظرية ORS على مشروعي الحالي"
 ---
 
 # Model & Result Development (ors-theory-development)

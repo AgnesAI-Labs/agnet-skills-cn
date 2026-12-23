@@ -1,5 +1,6 @@
 ---
 name: "qje-workflow"
+name_ar: "سير عمل QJE"
 description: >-
   Use when deciding which qje-* sub-skill to invoke next, or when sequencing manuscript work from topic selection through rebuttal for a Quarterly Journal of Economics (QJE) submission. Routes — it does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - qje
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use qje workflow for this task
   - Help me apply qje workflow to my current project
 name_zh: "《Quarterly Journal of Economics》项目流程"
+description_ar: "استخدمها عند تحديد أي مهارة فرعية qje-* تستدعيها بعد ذلك، أو عند ترتيب عمل المخطوطة من اختيار الموضوع حتى الرد على المحكمين لتقديم إلى Quarterly Journal of Economics (QJE). توجّه — ولا تستبدل — المهارات المتخصصة."
 description_zh: "为《Quarterly Journal of Economics》（QJE）投稿提供全流程导航：根据当前进度推荐该用哪个 qje-* 子技能，把选题、识别、文献定位、写作、图表、复现包、投稿检查到审稿回复串成有序路径。只负责分流和排序，不替代专项技能。"
 examples_zh:
   - "刚开始准备 QJE 投稿，帮我按阶段排一下该依次用哪些 qje 技能"
   - "QJE 稿件现在改到一半，下一步该做识别、图表还是写作检查？"
+examples_ar:
+  - "استخدم سير عمل QJE لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل QJE على مشروعي الحالي"
 ---
 
 # QJE Workflow Router (qje-workflow)

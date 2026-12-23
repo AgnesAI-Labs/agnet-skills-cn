@@ -1,5 +1,6 @@
 ---
 name: "public-finance-research"
+name_ar: "أبحاث المالية العامة"
 description: >-
   Use when targeting 《财政研究》(Public Finance Research — 财政部主管、中国财政学会主办、不收版面费的财政学权威核心月刊, CNKI 采编系统) or deciding whether a Chinese public-finance manuscript fits this venue. Encodes the journal's fit, framing, abstract/keyword/citation house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - public
   - finance
@@ -16,10 +18,14 @@ examples:
   - Use public finance research for this task
   - Help me apply public finance research to my current project
 name_zh: "《财政研究》投稿定位"
+description_ar: "استخدمه عند استهداف مجلة 《财政研究》(Public Finance Research — مجلة شهرية محكّمة مرجعية في المالية العامة، تشرف عليها وزارة المالية وتصدرها الجمعية الصينية للمالية العامة، بلا رسوم نشر، ونظام التحرير CNKI) أو عند تقرير ما إذا كانت مخطوطة صينية في المالية العامة تناسب هذه المنصة. يرمّز ملاءمة المجلة وتأطيرها وأسلوب الملخص/الكلمات المفتاحية/الاستشهادات وإعادة فحص التقديم الرسمي واستدلالات الرفض المكتبي."
 description_zh: "面向《财政研究》（财政部主管、中国财政学会主办的财政学核心月刊，不收版面费）的选题定位与投稿判断：覆盖财政分权、预算治理与转移支付、税制改革与税负分配、地方债和公共服务绩效，要求制度背景准确、数据口径清楚、机制从财政激励落到经济结果。技能说明篇幅、审稿周期、CNKI 采编系统与摘要关键词体例。"
 examples_zh:
   - "我这篇转移支付与企业投资的实证研究适合投《财政研究》吗，帮我判断选题契合度"
   - "帮我把这篇税制改革论文改成《财政研究》偏好的叙事，并核对中英文摘要和关键词格式"
+examples_ar:
+  - "استخدم أبحاث المالية العامة لهذه المهمة"
+  - "ساعدني في تطبيق أبحاث المالية العامة على مشروعي الحالي"
 ---
 
 # 《财政研究》投稿（public-finance-research）

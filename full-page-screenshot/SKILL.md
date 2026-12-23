@@ -1,5 +1,6 @@
 ---
 name: full-page-screenshot
+name_ar: "لقطة شاشة للصفحة كاملة"
 description: >-
   Use when asked for a full-page or long screenshot of a web page. Captures SPA
   scroll containers, lazy images and very tall pages through Chrome DevTools
@@ -10,6 +11,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - full
   - page
@@ -18,11 +20,15 @@ examples:
   - Use full page screenshot for this task
   - Help me apply full page screenshot to my current project
 name_zh: "网页长截图"
+description_ar: "يُستخدم عند طلب لقطة شاشة كاملة أو طويلة لصفحة ويب. يلتقط حاويات التمرير في تطبيقات SPA والصور المؤجلة والصفحات الطويلة جدًا عبر Chrome DevTools Protocol دون تبعيات إضافية."
 description_zh: >-
   通过 Chrome DevTools Protocol 抓取网页整页长截图，能处理单页应用的滚动容器、懒加载图片和超长页面，仅依赖 Node.js 与 Chrome。
 examples_zh:
   - "帮我把这个已登录的页面截一张完整长图，包括需要滚动才加载的内容"
   - "给这个落地页 URL 截整页截图，保存成 PNG"
+examples_ar:
+  - "استخدم لقطة شاشة للصفحة كاملة لهذه المهمة"
+  - "ساعدني في تطبيق لقطة شاشة للصفحة كاملة على مشروعي الحالي"
 ---
 
 # Full Page Screenshot

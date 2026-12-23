@@ -1,5 +1,6 @@
 ---
 name: flutter-testing-skill
+name_ar: "اختبار تطبيقات Flutter"
 description: >-
   Generates Flutter widget tests, integration tests, and golden tests in Dart.
   Supports local execution and TestMu AI cloud for real device testing. Use when
@@ -12,6 +13,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - flutter
   - testing
@@ -20,11 +22,15 @@ examples:
   - Use flutter testing skill for this task
   - Help me apply flutter testing skill to my current project
 name_zh: "Flutter 测试编写"
+description_ar: "يولّد اختبارات أدوات Flutter واختبارات التكامل والاختبارات الذهبية في Dart. يدعم التنفيذ المحلي وسحابة TestMu AI لاختبار الأجهزة الحقيقية. يُستخدم عند ذكر المستخدم «Flutter» أو «widget test» أو «WidgetTester» أو «testWidgets» أو «flutter_test» أو «integration_test». يتحفّز على: «Flutter»، «widget test»، «Dart test»، «testWidgets»، «WidgetTester»، «golden test»."
 description_zh: >-
   用 Dart 编写 Flutter 组件测试、集成测试和黄金测试（golden test），覆盖 WidgetTester 常用模式、查找器策略、依赖模拟，并支持本地执行和 TestMu AI 云端真机测试。
 examples_zh:
   - "帮我给这个登录页写一组 Flutter widget 测试"
   - "这个组件需要做黄金测试防视觉回归，顺便接上 TestMu AI 云端真机跑"
+examples_ar:
+  - "استخدم اختبار تطبيقات Flutter لهذه المهمة"
+  - "ساعدني في تطبيق اختبار تطبيقات Flutter على مشروعي الحالي"
 ---
 
 # Flutter Testing Skill

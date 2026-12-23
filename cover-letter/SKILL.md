@@ -1,5 +1,6 @@
 ---
 name: cover-letter
+name_ar: "رسالة التقديم"
 description: >-
   Create compelling, personalized cover letters that help you stand out in job
   applications. Use when a user asks to write a cover letter, draft a job
@@ -11,6 +12,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - cover-letter
   - job-application
@@ -21,11 +23,15 @@ examples:
   - Use cover letter for this task
   - Help me apply cover letter to my current project
 name_zh: "求职信撰写"
+description_ar: "أنشئ رسائل تقديم مقنعة ومخصصة تساعدك على التميز في طلبات العمل. استخدمه عندما يطلب مستخدم كتابة رسالة تقديم، أو صياغة رسالة طلب عمل، أو إنشاء رسالة اهتمام، أو تأليف رسالة دافع، أو تخصيص طلب لشركة ووظيفة محددة."
 description_zh: >-
   针对具体职位与公司撰写个性化求职信，分析岗位描述、把候选人经历与岗位要求逐项对应，输出有说服力的申请信，也支持改写或针对新职位润色现有求职信。
 examples_zh:
   - "根据这份后端工程师岗位 JD 和我的简历，帮我写一封求职信"
   - "我想转行做产品经理，帮我把之前的求职信改得更贴合这个新岗位"
+examples_ar:
+  - "استخدم رسالة التقديم لهذه المهمة"
+  - "ساعدني في تطبيق رسالة التقديم على مشروعي الحالي"
 ---
 
 # Cover Letter

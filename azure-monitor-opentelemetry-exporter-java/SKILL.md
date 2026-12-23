@@ -1,6 +1,8 @@
 ---
 name: azure-monitor-opentelemetry-exporter-java
+name_ar: "Azure Monitor OTel Exporter (Java)"
 name_zh: "Monitor OTel 导出 Java"
+description_ar: "Azure Monitor OpenTelemetry Exporter لـ Java. صدّر آثار ومقاييس وسجلات OpenTelemetry إلى Azure Monitor/Application Insights. التشغيلات: «AzureMonitorExporter java» و«opentelemetry azure java» و«application insights java otel» و«azure monitor tracing java». ملاحظة: هذه الحزمة مهجورة. رحّل إلى azure-monitor-opentelemetry-autoconfigure."
 description: |-
   Azure Monitor OpenTelemetry Exporter for Java. Export OpenTelemetry traces, metrics, and logs to Azure Monitor/Application Insights.
   Triggers: "AzureMonitorExporter java", "opentelemetry azure java", "application insights java otel", "azure monitor tracing java".
@@ -9,12 +11,16 @@ description_zh: "Azure Monitor OpenTelemetry 导出器 Java 版：把 OTel 追�
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 examples:
   - "Maintain the legacy OpenTelemetry exporter"
   - "Plan migration to azure-monitor-opentelemetry-autoconfigure"
 examples_zh:
   - "维护这个旧的 OTel 导出器"
   - "规划迁移到 azure-monitor-opentelemetry-autoconfigure"
+examples_ar:
+  - "صِن مُصدّر OpenTelemetry القديم"
+  - "خطّط للترحيل إلى azure-monitor-opentelemetry-autoconfigure"
 author: Microsoft
 version: 1.0.0
 tags:

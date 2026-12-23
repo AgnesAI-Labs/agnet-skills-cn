@@ -1,5 +1,6 @@
 ---
 name: yt-dlp
+name_ar: "تنزيل الوسائط بـ yt-dlp"
 description: >-
   Download video and audio from YouTube and other platforms with yt-dlp. Use
   when a user asks to download YouTube videos, extract audio from videos,
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - yt-dlp
   - youtube
@@ -24,11 +26,15 @@ examples:
   - Use yt dlp for this task
   - Help me apply yt dlp to my current project
 name_zh: "yt-dlp 媒体下载"
+description_ar: "تنزيل الفيديو والصوت من YouTube ومنصات أخرى عبر yt-dlp. يُستخدم عندما يطلب المستخدم تنزيل فيديوهات YouTube، أو استخراج الصوت من الفيديوهات، أو تنزيل قوائم تشغيل، أو الحصول على ترجمات، أو تنزيل صيغ أو جودات محددة، أو التنزيل المجمّع، أو أرشفة القنوات، أو استخراج البيانات الوصفية، أو تضمين الصور المصغرة، أو التنزيل من منصات التواصل الاجتماعي (Twitter، Instagram، TikTok)، أو بناء خطوط أنابيب استقبال الوسائط. يغطي اختيار الصيغة، واستخراج الصوت، وقوائم التشغيل، والترجمات، والبيانات الوصفية، والأتمتة."
 description_zh: >-
   基于 yt-dlp 从 YouTube 及上千个站点下载视频和音频，支持格式与画质选择、音频提取、播放列表与频道归档、字幕下载、元数据提取、缩略图嵌入及批量自动化处理。
 examples_zh:
   - "把这条 YouTube 播放列表里的视频都下载成 1080p MP4"
   - "从这个视频里提取 MP3 音频并嵌入封面图"
+examples_ar:
+  - "استخدم تنزيل الوسائط بـ yt-dlp لهذه المهمة"
+  - "ساعدني في تطبيق تنزيل الوسائط بـ yt-dlp على مشروعي الحالي"
 ---
 
 # yt-dlp

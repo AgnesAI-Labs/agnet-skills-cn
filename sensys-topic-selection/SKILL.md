@@ -1,5 +1,6 @@
 ---
 name: "sensys-topic-selection"
+name_ar: "اختيار موضوع SenSys"
 description: >-
   Use when deciding whether a project belongs at SenSys after the 2026 merger absorbed IPSN and IoTDI — testing whether the contribution is a built, measured sensing/embedded/IoT/on-device-AI system rather than a pure algorithm, a mobile-networking mechanism, or an offline ML result, and routing misfits to MobiCom, MobiSys, or an ML/DSP venue.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - sensys
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use sensys topic selection for this task
   - Help me apply sensys topic selection to my current project
 name_zh: "SenSys 选题定位"
+description_ar: "يُستخدم عند تحديد ما إذا كان مشروع ينتمي إلى SenSys بعد دمج 2026 الذي استوعب IPSN وIoTDI — اختبار ما إذا كانت المساهمة نظام استشعار أو أنظمة مدمجة أو إنترنت أشياء أو ذكاء اصطناعي على الجهاز مبنيًا ومقيسًا أم مجرد خوارزمية أو آلية شبكات جوالة أو نتيجة ML غير متصلة، وتوجيه غير الملائمين إلى MobiCom أو MobiSys أو مؤتمر ML/DSP."
 description_zh: "判断项目在2026年并入 IPSN 与 IoTDI 后是否适合 SenSys，检验贡献是否为实际构建并测量的传感、嵌入式、IoT 或端侧 AI 系统，并把不匹配的工作分流到 MobiCom、MobiSys 或 ML 会议。"
 examples_zh:
   - "这个端侧 AI 系统项目适合投 SenSys 吗？"
   - "帮我判断这个移动网络机制论文该投 SenSys 还是 MobiCom"
+examples_ar:
+  - "استخدم اختيار موضوع SenSys لهذه المهمة"
+  - "ساعدني في تطبيق اختيار موضوع SenSys على مشروعي الحالي"
 ---
 
 # SenSys Topic Selection

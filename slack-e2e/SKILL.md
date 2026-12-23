@@ -1,17 +1,23 @@
 ---
 name: slack-e2e
+name_ar: "اختبار Slack الشامل"
 name_zh: "Slack 端到端验证"
+description_ar: "اختبار Slack باستخدام OAuth مستخدم مُستأجر عبر Convex أو روبوتات QA؛ والتحقق من بيانات الاعتماد، وتجربة الرسائل المملوكة، وإثبات سلوك Gateway، والتمييز بين أدلة API والتفاعلات الحقيقية مع عميل Slack."
 description: Test Slack with Convex-leased user OAuth or QA bots; check credentials, exercise owned messages, prove Gateway behavior, and distinguish API evidence from real Slack client interactions.
 description_zh: "用 Convex 租借的用户 OAuth 或 QA 机器人测试 Slack：校验凭据、演练自有消息、证明 Gateway 行为，并区分 API 证据与真实 Slack 客户端交互。验证 Slack 集成时使用。"
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
+category_name_ar: "إنتاجية المكتب"
 examples:
   - "Prove gateway sends work on Slack"
   - "Check the bot credentials without sending"
 examples_zh:
   - "验证一下 Gateway 在 Slack 的发送能力"
   - "不真发消息地校验机器人凭据"
+examples_ar:
+  - "أثبت أن إرسال Gateway يعمل على Slack"
+  - "تحقق من بيانات اعتماد الروبوت دون إرسال"
 author: OpenClaw
 version: 1.0.0
 tags:

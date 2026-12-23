@@ -1,5 +1,6 @@
 ---
 name: "securing-helm-chart-deployments"
+name_ar: "تأمين عمليات نشر Helm"
 description: >-
   Secures Helm chart deployments by verifying chart signatures and provenance, rendering and linting templates for misconfiguration, enforcing pod security contexts through values.yaml, moving secrets into an external store instead of Helm values, and scoping RBAC for Helm operations in CI/CD. Use when deploying charts to Kubernetes or reviewing chart provenance, templates, or release RBAC. Keywords: Helm, provenance file, helm verify, helm lint, values.yaml, Tiller-less, release RBAC, external secrets. Do not use for scanning the rendered manifests themselves - use scanning-kubernetes-manifests-with-kubesec.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - helm
   - chart
@@ -16,10 +18,14 @@ examples:
   - Use securing helm chart deployments for this task
   - Help me apply securing helm chart deployments to my current project
 name_zh: "Helm Chart 部署安全加固"
+description_ar: "يؤمّن عمليات نشر Helm عبر التحقق من توقيعات الرسوم ومصدرها، وعرض القوالب وفحصها بحثًا عن أخطاء التهيئة، وفرض سياقات أمان Pods عبر values.yaml، ونقل الأسرار إلى مخزن خارجي بدلًا من قيم Helm، وتقييد RBAC لعمليات Helm في CI/CD. يُستخدم عند نشر الرسوم على Kubernetes أو مراجعة مصدر الرسوم أو القوالب أو RBAC الإصدار. الكلمات المفتاحية: Helm، ملف المصدر، helm verify، helm lint، values.yaml، دون Tiller، RBAC الإصدار، أسرار خارجية. لا يُستخدم لفحص البيانات الظاهرة المترجمة نفسها - استخدم scanning-kubernetes-manifests-with-kubesec."
 description_zh: "保障 Helm Chart 部署安全：校验 chart 签名与来源证明、渲染并 lint 模板排查错误配置、通过 values.yaml 强制 pod securityContext、把密钥迁到外部存储，并限制 CI/CD 中使用 Helm 的 RBAC。"
 examples_zh:
   - "帮我用 helm verify 校验这个 chart 的签名，并检查渲染后的模板有没有安全问题"
   - "把 values.yaml 里的明文密码迁到外部 secret 存储，并加固发布用的 RBAC"
+examples_ar:
+  - "استخدم تأمين عمليات نشر Helm لهذه المهمة"
+  - "ساعدني في تطبيق تأمين عمليات نشر Helm على مشروعي الحالي"
 ---
 
 # Securing Helm Chart Deployments

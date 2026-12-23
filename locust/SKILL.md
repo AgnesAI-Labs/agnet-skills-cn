@@ -1,5 +1,6 @@
 ---
 name: locust
+name_ar: "Locust"
 description: >-
   Load-test web services with Locust, an open-source Python framework where user
   behavior is written as plain Python code and run from a real-time web UI or
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - load-testing
   - python
@@ -23,11 +25,15 @@ examples:
   - Use locust for this task
   - Help me apply locust to my current project
 name_zh: "Locust 负载测试"
+description_ar: "اختبر أداء خدمات الويب باستخدام Locust، إطار عمل Python مفتوح المصدر يُكتب فيه سلوك المستخدم بلغة Python صريحة ويُشغَّل من واجهة ويب فورية أو دون واجهة في CI. استخدمه عندما يذكر المستخدم «locust» أو «locustfile» أو «اختبار تحميل بـ Python» أو «اختبار تحميل موزع» أو «واجهة Locust» أو يريد محاكاة آلاف المستخدمين المتزامنين على API. لاختبار التحميل بلغة JavaScript، راجع k6 أو artillery."
 description_zh: >-
   用开源 Python 框架 Locust 编写用户行为脚本，通过 Web 界面或无头模式在 CI 中对 API 做并发压测，支持分布式和自定义负载曲线。
 examples_zh:
   - "写一个 locustfile.py 模拟 2000 个并发用户压测登录接口"
   - "在 CI 里无头运行 Locust，错误率超标就让构建失败"
+examples_ar:
+  - "استخدم Locust لهذه المهمة"
+  - "ساعدني في تطبيق Locust على مشروعي الحالي"
 ---
 
 # Locust

@@ -1,5 +1,6 @@
 ---
 name: sast-configuration
+name_ar: "إعداد SAST"
 description: >-
   Configure Static Application Security Testing (SAST) tools for automated
   vulnerability detection in application code. Use when setting up security
@@ -11,6 +12,7 @@ license: MIT
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - sast
   - configuration
@@ -18,11 +20,15 @@ examples:
   - Use sast configuration for this task
   - Help me apply sast configuration to my current project
 name_zh: "SAST 安全扫描配置"
+description_ar: "يضبط أدوات اختبار أمان التطبيقات الثابت (SAST) للكشف التلقائي عن الثغرات في كود التطبيقات. يُستخدم عند إعداد فحص الأمان، أو تنفيذ ممارسات DevSecOps، أو أتمتة الكشف عن ثغرات الكود."
 description_zh: >-
   配置 Semgrep、SonarQube、CodeQL 等静态应用安全测试工具，编写自定义安全规则并接入 CI/CD 流水线，实现自动化的代码漏洞检测和合规质量门禁。
 examples_zh:
   - "帮我在 CI 里配置 Semgrep 扫描并自定义一条 Python 安全规则"
   - "给这个项目接入 SonarQube 质量门禁和 CodeQL 分析"
+examples_ar:
+  - "استخدم إعداد SAST لهذه المهمة"
+  - "ساعدني في تطبيق إعداد SAST على مشروعي الحالي"
 ---
 
 # SAST Configuration

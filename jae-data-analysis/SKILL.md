@@ -1,5 +1,6 @@
 ---
 name: "jae-data-analysis"
+name_ar: "JAE: تحليل البيانات"
 description: >-
   Use when running and reporting the empirical analysis for a Journal of Accounting and Economics (JAE) manuscript — building the archival sample, choosing fixed effects and clustered standard errors, executing the identification design, and demonstrating robustness for large-sample capital-markets/contracting/disclosure data. Executes and reports the analysis; it does not design the study (jae-methods) or frame the contribution (jae-contribution-framing).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jae
   - data
@@ -16,10 +18,14 @@ examples:
   - Use jae data analysis for this task
   - Help me apply jae data analysis to my current project
 name_zh: "《Journal of Accounting and Economics》数据分析"
+description_ar: "يُستخدم عند تنفيذ والإبلاغ عن التحليل التجريبي لمخطوطة في Journal of Accounting and Economics (JAE): بناء العينة الأرشيفية، واختيار التأثيرات الثابتة والأخطاء المعيارية العنقودية، وتنفيذ تصميم التحديد، وإثبات المتانة لبيانات أسواق رأس المال/التعاقد/الإفصاح واسعة العينة. ينفذ ويبلّغ التحليل، ولا يصمم الدراسة (jae-methods) أو يؤطر المساهمة (jae-contribution-framing)."
 description_zh: "面向《Journal of Accounting and Economics》（JAE）大样本资本市场、契约与披露研究，搭建档案样本、选择固定效应与聚类标准误、执行识别设计并完成稳健性检验与实证结果报告；不负责研究设计或贡献表述。"
 examples_zh:
   - "帮我按 JAE 规范搭建这个会计档案样本，并说明固定效应和聚类标准误怎么设"
   - "审稿人质疑标准误低估和样本选择偏差，帮我补做 JAE 要求的稳健性检验"
+examples_ar:
+  - "استخدم JAE: تحليل البيانات لهذه المهمة"
+  - "ساعدني في تطبيق JAE: تحليل البيانات على مشروعي الحالي"
 ---
 
 # Data Analysis & Inference for JAE (jae-data-analysis)

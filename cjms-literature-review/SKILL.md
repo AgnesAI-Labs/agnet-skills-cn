@@ -1,5 +1,6 @@
 ---
 name: "cjms-literature-review"
+name_ar: "مراجعة أدبيات CJMS"
 description: >-
   Use when building the literature review and contribution positioning for a 《中国管理科学》 (Chinese Journal of Management Science) manuscript — running the Chinese and international literatures as two lanes and pinning a nameable methodological increment. Positions the paper; it does not construct the model itself.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cjms
   - literature
@@ -16,10 +18,14 @@ examples:
   - Use cjms literature review for this task
   - Help me apply cjms literature review to my current project
 name_zh: "《中国管理科学》文献综述"
+description_ar: "تُستخدم عند بناء مراجعة الأدبيات وتموضع المساهمة لمخطوطة 《中国管理科学》(Chinese Journal of Management Science) — تشغيل الأدبيات الصينية والدولية كمسارين وتثبيت زيادة منهجية قابلة للتسمية. تموضع البحث؛ ولا تبني النموذج نفسه."
 description_zh: "帮《中国管理科学》稿件写双线文献综述与贡献定位：中文线覆盖本刊及管理科学学报等近 3–5 年同主题文献，国际线锚定方法源头与前沿，并在问题、方法、发现三层说清可命名的增量，同时遵守顺序编码制。"
 examples_zh:
   - "帮我按中国管理科学的中文线和国际线双线要求重写文献综述并定位贡献"
   - "审稿人问我的模型和已有文献有什么区别，帮我写出一句话方法层增量"
+examples_ar:
+  - "استخدم مراجعة أدبيات CJMS لهذه المهمة"
+  - "ساعدني في تطبيق مراجعة أدبيات CJMS على مشروعي الحالي"
 ---
 
 # 文献综述与贡献定位（cjms-literature-review）

@@ -1,5 +1,6 @@
 ---
 name: constitutional-ai
+name_ar: "الذكاء الاصطناعي الدستوري"
 description: >-
   Anthropic's method for training harmless AI through self-improvement.
   Two-phase approach - supervised learning with self-critique/revision, then
@@ -11,6 +12,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - safety alignment
   - constitutional ai
@@ -22,11 +24,15 @@ examples:
   - Use constitutional ai for this task
   - Help me apply constitutional ai to my current project
 name_zh: "Constitutional AI 安全对齐"
+description_ar: "طريقة Anthropic لتدريب ذكاء اصطناعي غير ضار عبر التحسين الذاتي. نهج من مرحلتين — التعلم الخاضع للإشراف مع النقد الذاتي/المراجعة، ثم RLAIF (التعلم المعزز من تغذية الذكاء الاصطناعي الراجعة). استخدمه لمواءمة السلامة، وتقليل المخرجات الضارة دون تسميات بشرية. يشغل نظام السلامة في Claude."
 description_zh: >-
   介绍 Anthropic 的 Constitutional AI 方法，通过自我批评与修订的监督学习加 RLAIF 强化学习两阶段训练无害模型，减少有害输出且无需人工标注。
 examples_zh:
   - "给我讲讲 Constitutional AI 的两个训练阶段分别是怎么做的"
   - "如何用一套原则让模型自己批评和修改有害回答？"
+examples_ar:
+  - "استخدم الذكاء الاصطناعي الدستوري لهذه المهمة"
+  - "ساعدني في تطبيق الذكاء الاصطناعي الدستوري على مشروعي الحالي"
 ---
 
 # Constitutional AI - Harmlessness from AI Feedback

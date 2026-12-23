@@ -1,5 +1,6 @@
 ---
 name: landing-page-generator
+name_ar: "منشئ صفحات الهبوط"
 description: >-
   Use when asked for a landing, marketing or campaign page as a Next.js TSX
   component with Tailwind. Scaffolds it with landing_page_scaffolder.py using
@@ -10,6 +11,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - landing
   - page
@@ -18,11 +20,15 @@ examples:
   - Use landing page generator for this task
   - Help me apply landing page generator to my current project
 name_zh: "落地页组件生成"
+description_ar: "استخدم هذه المهارة عند طلب صفحة هبوط أو تسويق أو حملة كمكوّن Next.js TSX مع Tailwind. يبنيها بالهيكل عبر landing_page_scaffolder.py باستخدام نصوص PAS أو AIDA أو BAB، مع بيانات SEO الوصفية وأهداف Core Web Vitals."
 description_zh: >-
   根据产品描述生成 Next.js/React 加 Tailwind 的落地页组件，包含多个区块变体、PAS、AIDA 或 BAB 文案框架、SEO 元信息和 Core Web Vitals 优化。
 examples_zh:
   - "根据这个产品描述生成一个完整的 Next.js 落地页组件，含定价表和 FAQ"
   - "用 AIDA 框架写一份带英雄区和客户评价的营销落地页代码"
+examples_ar:
+  - "استخدم منشئ صفحات الهبوط لهذه المهمة"
+  - "ساعدني في تطبيق منشئ صفحات الهبوط على مشروعي الحالي"
 ---
 
 # Landing Page Generator

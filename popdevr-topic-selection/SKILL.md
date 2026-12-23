@@ -1,5 +1,6 @@
 ---
 name: "popdevr-topic-selection"
+name_ar: "اختيار الموضوع لمجلة PDR"
 description: >-
   Use when deciding whether a project fits Population and Development Review (PDR, Wiley / Population Council) and which article type to target. PDR sits at the intersection of demography and development, so the test is a population-change question tied to social, economic, or environmental change and policy — broad interest, not a narrow estimate. Helps frame the question; it does not collect data.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - popdevr
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use popdevr topic selection for this task
   - Help me apply popdevr topic selection to my current project
 name_zh: "《Population and Development Review》选题定位"
+description_ar: "استخدمها عند تقرير ما إذا كان المشروع يناسب Population and Development Review (PDR، Wiley / Population Council) وأي نوع مقالة تستهدفه. تقع PDR عند تقاطع الديموغرافيا والتنمية، لذا الاختبار سؤال عن تغيّر سكاني مرتبط بتغيّر اجتماعي أو اقتصادي أو بيئي وسياسات — اهتمام واسع لا تقدير ضيق. تساعد في تأطير السؤال؛ ولا تجمع البيانات."
 description_zh: "判断一个项目是否适合投《Population and Development Review》（PDR）以及该选哪种文章类型：PDR 处在人口学与发展交叉处，核心标准是人口变化与社会、经济、环境变化及政策之间的广泛联系，而不是窄口径的估计。"
 examples_zh:
   - "这个养老与迁移的研究适合投 PDR 吗？"
   - "同事说我的稿子只是纯人口学估计，帮我判断 PDR 的选题契合度"
+examples_ar:
+  - "استخدم اختيار الموضوع لمجلة PDR لهذه المهمة"
+  - "ساعدني في تطبيق اختيار الموضوع لمجلة PDR على مشروعي الحالي"
 ---
 
 # Topic Selection & Fit (popdevr-topic-selection)

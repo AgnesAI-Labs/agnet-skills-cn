@@ -1,5 +1,6 @@
 ---
 name: "jedpsych-rebuttal"
+name_ar: "الرد على المحكمين — JEP"
 description: >-
   Use when writing the response to a Journal of Educational Psychology revise-and-resubmit. JEP R&Rs often demand added methodological rigor (multilevel modeling, cluster-level power, mechanism tests), fuller JARS disclosure, or stronger transparency, and the response must address every point while keeping the paper within format and masked. Structures the response letter; it does not fabricate new results.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jedpsych
   - rebuttal
@@ -15,10 +17,14 @@ examples:
   - Use jedpsych rebuttal for this task
   - Help me apply jedpsych rebuttal to my current project
 name_zh: "《Journal of Educational Psychology》审稿回复"
+description_ar: "استخدمها عند كتابة الرد على مراجعة وإعادة تقديم من Journal of Educational Psychology. غالبًا تطلب R&R في JEP صرامة منهجية إضافية (نمذجة متعددة المستويات، وقوة على مستوى العنقود، واختبارات الآلية)، وإفصاحًا أوفى وفق JARS، أو شفافية أقوى، ويجب أن يعالج الرد كل نقطة مع إبقاء الورقة ضمن التنسيق ومخفية. تنظم خطاب الرد؛ ولا تختلق نتائج جديدة."
 description_zh: "针对《Journal of Educational Psychology》的修改重投（R&R），逐条回应审稿人关于多层建模、集群层面检验力、机制检验、JARS 披露和透明度的要求，并确保修改后的稿件仍在篇幅限制内且保持匿名。"
 examples_zh:
   - "教育心理学杂志给了大修，审稿人要求重做多层分析和机制检验，帮我起草回复信"
   - "帮我把这份 R&R 审稿意见分类，制定修改计划并写逐条答复"
+examples_ar:
+  - "استخدم الرد على المحكمين — JEP لهذه المهمة"
+  - "ساعدني في تطبيق الرد على المحكمين — JEP على مشروعي الحالي"
 ---
 
 # R&R Rebuttal (jedpsych-rebuttal)

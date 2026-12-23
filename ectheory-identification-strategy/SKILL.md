@@ -1,5 +1,6 @@
 ---
 name: "ectheory-identification-strategy"
+name_ar: "استراتيجية تحديد Econometric Theory"
 description: >-
   Use when the assumptions, regularity conditions, and asymptotic results are the bottleneck for an Econometric Theory (ET) theorem-proof paper — adapt "identification" to mean stating defensible assumptions, proving the limit theory, and establishing generality, not causal design.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ectheory
   - identification
@@ -16,10 +18,14 @@ examples:
   - Use ectheory identification strategy for this task
   - Help me apply ectheory identification strategy to my current project
 name_zh: "《Econometric Theory》识别策略"
+description_ar: "استخدمها عندما تكون الافتراضات وشروط الانتظام والنتائج المقاربة عنق الزجاجة لورقة نظرية وبرهان في Econometric Theory (ET) — كيفّ معنى «التحديد» ليعني صياغة افتراضات قابلة للدفاع، وإثبات النظرية الحدّية، وإرساء العمومية، لا التصميم السببي."
 description_zh: "针对 Econometric Theory 的定理证明论文，处理假设、正则条件和渐近结果：明确定理所依赖的正则条件、证明极限理论并确立结果的一般性，而不是因果识别设计。"
 examples_zh:
   - "我的 Econometric Theory 估计量还没写清正则条件和适用哪种极限理论，帮我梳理"
   - "证明里有个假设在悄悄承担关键作用，按 ET 的严谨标准该怎么检查并修改？"
+examples_ar:
+  - "استخدم استراتيجية تحديد Econometric Theory لهذه المهمة"
+  - "ساعدني في تطبيق استراتيجية تحديد Econometric Theory على مشروعي الحالي"
 ---
 
 # Assumptions, Results & Proof Plan (ectheory-identification-strategy)

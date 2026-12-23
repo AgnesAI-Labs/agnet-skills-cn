@@ -1,17 +1,23 @@
 ---
 name: arch-linux-triage
+name_ar: "فرز مشكلات Arch Linux"
 name_zh: "Arch Linux 排障"
+description_ar: "يفرز مشكلات Arch Linux ويحلها باستخدام pacman وsystemd وأفضل ممارسات الإصدار المتدحرج."
 description: Triage and resolve Arch Linux issues with pacman, systemd, and rolling-release best practices.
 description_zh: "用 pacman、systemd 和滚动发布最佳实践诊断和解决 Arch Linux 问题。在排查 Arch 系统故障时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "My Arch system broke after a full upgrade"
   - "pacman keeps failing with keyring errors"
 examples_zh:
   - "完整升级后 Arch 系统坏了，帮我排查"
   - "pacman 一直报密钥环错误"
+examples_ar:
+  - "تعطّل نظام Arch لدي بعد ترقية كاملة"
+  - "يفشل pacman باستمرار بأخطاء keyring"
 author: GitHub
 version: 1.0.0
 tags:

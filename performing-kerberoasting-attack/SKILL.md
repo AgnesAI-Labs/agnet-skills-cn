@@ -1,5 +1,6 @@
 ---
 name: "performing-kerberoasting-attack"
+name_ar: "هجوم Kerberoasting"
 description: >-
   Perform Kerberoasting, a post-exploitation technique that enumerates Active Directory service accounts with Service Principal Names (SPNs), requests their Kerberos TGS tickets, and cracks the NTLM-encrypted tickets offline to recover service account credentials. Use during authorized red team engagements or penetration tests to assess AD privilege escalation and credential access risk from weak service account passwords.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - kerberoasting
   - attack
@@ -15,10 +17,14 @@ examples:
   - Use performing kerberoasting attack for this task
   - Help me apply performing kerberoasting attack to my current project
 name_zh: "Kerberoasting 攻击"
+description_ar: "نفّذ Kerberoasting، تقنية استغلال لاحق تعدّد حسابات خدمة Active Directory ذات أسماء الخدمة الرئيسية (SPNs)، وتطلب تذاكر Kerberos TGS الخاصة بها، وتخمّن التذاكر المشفرة بـ NTLM دون اتصال لاستعادة بيانات اعتماد حسابات الخدمة. استخدمه خلال مهام الفريق الأحمر أو اختبارات الاختراق المصرّح بها لتقييم تصعيد الصلاحيات في AD ومخاطر الوصول لبيانات الاعتماد من كلمات مرور حسابات الخدمة الضعيفة."
 description_zh: "枚举 Active Directory 中注册了 SPN 的服务账号，请求其 Kerberos TGS 票据并离线破解 NTLM 加密的票据哈希，评估服务账号弱密码带来的权限提升风险。"
 examples_zh:
   - "在域内用 Impacket 的 GetUserSPNs 枚举 SPN 账号并导出可破解的 TGS 票据"
   - "红队演练中做一次 Kerberoasting，并列出破解出的弱口令服务账号"
+examples_ar:
+  - "استخدم هجوم Kerberoasting لهذه المهمة"
+  - "ساعدني في تطبيق هجوم Kerberoasting على مشروعي الحالي"
 ---
 # Performing Kerberoasting Attack
 

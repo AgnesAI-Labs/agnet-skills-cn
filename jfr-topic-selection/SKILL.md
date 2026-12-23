@@ -1,5 +1,6 @@
 ---
 name: "jfr-topic-selection"
+name_ar: "اختيار الموضوع — 金融研究"
 description: >-
   Use to sharpen the research question and contribution for a 《金融研究》 (Journal of Financial Research) manuscript — turning a finance data finding into a question with a clear financial-mechanism contribution and concrete relevance to China's financial system.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jfr
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use jfr topic selection for this task
   - Help me apply jfr topic selection to my current project
 name_zh: "《金融研究》选题定位"
+description_ar: "استخدمها لصقل سؤال البحث والمساهمة لمخطوطة 《金融研究》 (Journal of Financial Research) — بتحويل نتيجة من بيانات مالية إلى سؤال بمساهمة واضحة في الآلية المالية وصلة ملموسة بالنظام المالي الصيني."
 description_zh: "帮助把金融数据发现升级为《金融研究》偏好的选题：锚定金融机理与中国制度抓手，明确在货币政策、银行信贷、公司金融或金融市场四条主线中的贡献，判断是否值得冲该刊。"
 examples_zh:
   - "我有个信贷数据发现但讲不清金融问题，帮我提炼成《金融研究》的选题"
   - "帮我看看这个题目够不够《金融研究》的层次，还是投一般金融期刊就行？"
+examples_ar:
+  - "استخدم اختيار الموضوع — 金融研究 لهذه المهمة"
+  - "ساعدني في تطبيق اختيار الموضوع — 金融研究 على مشروعي الحالي"
 ---
 
 # 选题与贡献（jfr-topic-selection）

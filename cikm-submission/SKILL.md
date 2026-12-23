@@ -1,5 +1,6 @@
 ---
 name: "cikm-submission"
+name_ar: "إرسال CIKM"
 description: >-
   Use when auditing a CIKM submission for EasyChair readiness across the five tracks, covering page budgets with appendices counted inside, the mandatory GenAI Usage Disclosure section, author-reviewer nomination, double-blind rules with arXiv declaration, the abstract-gate authorship freeze, and desk-reject triggers.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cikm
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use cikm submission for this task
   - Help me apply cikm submission to my current project
 name_zh: "CIKM 投稿检查"
+description_ar: "تُستخدم عند تدقيق إرسال CIKM لجاهزية EasyChair عبر المسارات الخمسة، بما يغطي ميزانيات الصفحات مع احتساب الملاحق داخلها، وقسم إفصاح استخدام GenAI الإلزامي، وترشيح المؤلف-المراجع، وقواعد التعمية المزدوجة مع إعلان arXiv، وتجميد المؤلفين عند بوابة الملخص، ومحفزات الرفض المكتبي."
 description_zh: "对 CIKM 投稿做 EasyChair 就绪检查，覆盖五条 track 的页数预算（附录计入正文）、必备的 GenAI Usage Disclosure、审稿人提名、双盲与 arXiv 声明、摘要截止后的作者冻结，以及桌拒触发点。"
 examples_zh:
   - "帮我检查 CIKM 投稿 PDF：10 页预算是否把附录算进去了，GenAI 披露有没有单独成节"
   - "CIKM 投稿前帮我核对 track 选择、审稿人提名和双盲要求"
+examples_ar:
+  - "استخدم إرسال CIKM لهذه المهمة"
+  - "ساعدني في تطبيق إرسال CIKM على مشروعي الحالي"
 ---
 
 # CIKM Submission

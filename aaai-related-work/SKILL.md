@@ -1,5 +1,6 @@
 ---
 name: "aaai-related-work"
+name_ar: "الأعمال ذات الصلة AAAI"
 description: >-
   Use when positioning an AAAI paper's novelty against archival work, contemporaneous arXiv or workshop papers, and AAAI/IJCAI/NeurIPS/ICML/ICLR neighbors across the broad AI scope, while staying inside AAAI's dual-submission and AI-as-source policy constraints and writing a related-work section legible to non-specialist reviewers.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - aaai
   - related
@@ -16,10 +18,14 @@ examples:
   - Use aaai related work for this task
   - Help me apply aaai related work to my current project
 name_zh: "AAAI 相关工作"
+description_ar: "يُستخدم عند تحديد أصالة ورقة AAAI مقابل الأعمال المؤرشفة، وأوراق arXiv أو ورش العمل المتزامنة، والأعمال المجاورة في AAAI/IJCAI/NeurIPS/ICML/ICLR عبر نطاق الذكاء الاصطناعي الواسع، مع البقاء ضمن قيود سياسة التقديم المزدوج في AAAI وسياسة الذكاء الاصطناعي كمصدر، وكتابة قسم أعمال ذات صلة واضح للمحكمين غير المتخصصين."
 description_zh: "为 AAAI 论文撰写或检查相关工作与新颖性定位：区分归档文献、同期 arXiv 或 workshop 论文，以及与 IJCAI、NeurIPS、ICML、ICLR 等邻近会议工作的差异，同时遵守 AAAI 禁止重复投稿和 AI 不能作为引用来源的规定。"
 examples_zh:
   - "帮我写 AAAI 的相关工作段落，把和最近 arXiv 预印本的区别说清楚"
   - "这篇稿子和我投到另一归档会议的版本很像，AAAI 的重复投稿规定怎么看？"
+examples_ar:
+  - "استخدم الأعمال ذات الصلة AAAI لهذه المهمة"
+  - "ساعدني في تطبيق الأعمال ذات الصلة AAAI على مشروعي الحالي"
 ---
 
 # AAAI Related Work

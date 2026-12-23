@@ -1,5 +1,6 @@
 ---
 name: "hunting-for-process-injection-techniques"
+name_ar: "صيد تقنيات حقن العمليات"
 description: >-
   Detects process injection techniques (MITRE T1055) — including CreateRemoteThread injection, process hollowing, and DLL injection — by analyzing Sysmon Event IDs 8 (CreateRemoteThread) and 10 (ProcessAccess) alongside EDR process telemetry. Use when hunting for in-memory code injection or defense evasion via legitimate process abuse on Windows endpoints.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - process
   - injection
@@ -16,10 +18,14 @@ examples:
   - Use hunting for process injection techniques for this task
   - Help me apply hunting for process injection techniques to my current project
 name_zh: "Sysmon 进程注入狩猎"
+description_ar: "يكتشف تقنيات حقن العمليات (MITRE T1055) — بما فيها حقن CreateRemoteThread وتفريغ العمليات (process hollowing) وحقن DLL — بتحليل Sysmon Event IDs 8 (CreateRemoteThread) و10 (ProcessAccess) إلى جانب تتبع عمليات EDR. استخدمه عند صيد حقن الكود في الذاكرة أو التهرب الدفاعي عبر إساءة استخدام العمليات الشرعية على نقاط نهاية Windows."
 description_zh: "通过分析 Sysmon 事件 ID 8（CreateRemoteThread）与 ID 10（ProcessAccess）以及 EDR 进程遥测，检测 CreateRemoteThread 注入、进程镂空和 DLL 注入等进程注入技术（MITRE T1055），识别利用合法进程实施的内存代码注入。"
 examples_zh:
   - "分析 Sysmon 8/10 日志，找带 PROCESS_ALL_ACCESS 或 VM_WRITE 权限访问其他进程的源目标组合"
   - "在终端遥测里检测进程镂空和 DLL 注入，并区分正常注入和恶意行为"
+examples_ar:
+  - "استخدم صيد تقنيات حقن العمليات لهذه المهمة"
+  - "ساعدني في تطبيق صيد تقنيات حقن العمليات على مشروعي الحالي"
 ---
 
 # Hunting for Process Injection Techniques

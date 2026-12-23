@@ -1,17 +1,23 @@
 ---
 name: frontend-design-direction
+name_ar: "اتجاه تصميم الواجهات"
 name_zh: "前端设计方向"
+description_ar: "اتجاه تصميم الواجهات الأمامية، والمبادئ الجمالية، وتنفيذ لغة تصميم متسقة."
 description: フロントエンド設計の方向性、美的原則、および一貫した設計言語実装。
 description_zh: "前端设计的美学原则与设计方向：不只让 UI 能用，而是让它有目的感、精致且契合产品领域，实现一致的设计语言。追求设计质感时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 examples:
   - "Give this page a distinctive visual direction"
   - "Polish the aesthetic of our landing page"
 examples_zh:
   - "给这个页面定一个有辨识度的视觉方向"
   - "打磨一下落地页的美感"
+examples_ar:
+  - "أعطِ هذه الصفحة اتجاهًا بصريًا مميزًا"
+  - "اصقل جمالية صفحة الهبوط لدينا"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

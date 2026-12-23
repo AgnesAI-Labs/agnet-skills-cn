@@ -1,5 +1,6 @@
 ---
 name: "imc-workflow"
+name_ar: "سير عمل IMC"
 description: >-
   Use when planning an ACM IMC campaign end to end, covering the choice between the two annual deadlines, backward planning from the target cutoff, the registration step, the One-Shot-Revision path across deadlines, availability shepherding, the camera-ready and dataset release, and the Replicability Track calendar.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - imc
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use imc workflow for this task
   - Help me apply imc workflow to my current project
 name_zh: "IMC 项目流程"
+description_ar: "استخدمه عند تخطيط حملة ACM IMC من البداية إلى النهاية، ويغطي الاختيار بين الموعدين السنويين، والتخطيط العكسي من القطع المستهدف، وخطوة التسجيل، ومسار One-Shot-Revision عبر المواعيد، ورعاية التوفر، والنسخة النهائية وإصدار مجموعة البيانات، وتقويم Replicability Track."
 description_zh: "为 ACM IMC 投稿做端到端时间规划：在一年两个截稿周期中选档，从目标截止日倒排计划，安排论文注册、跨截稿的 One-Shot-Revision 路径、可用性 shepherd、最终版与数据集发布，以及 Replicability Track 日程。"
 examples_zh:
   - "我打算投 IMC 2027，帮我按两个截稿周期倒推数据采集和伦理审批的时间线"
   - "如果走 IMC 的 One-Shot-Revision，后续最终版和数据集发布怎么排期？"
+examples_ar:
+  - "استخدم سير عمل IMC لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل IMC على مشروعي الحالي"
 ---
 
 # IMC Workflow

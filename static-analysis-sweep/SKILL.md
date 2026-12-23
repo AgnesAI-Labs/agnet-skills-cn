@@ -1,5 +1,6 @@
 ---
 name: static-analysis-sweep
+name_ar: "جولة التحليل الساكن"
 description: >-
   Use to run real static analysis over a diff or repo before shipping — Semgrep,
   CodeQL, secret scanning, dependency CVEs — and triage the findings into what
@@ -11,6 +12,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - static
   - analysis
@@ -19,11 +21,15 @@ examples:
   - Use static analysis sweep for this task
   - Help me apply static analysis sweep to my current project
 name_zh: "静态分析安全扫描"
+description_ar: "استخدمه لتشغيل تحليل ساكن حقيقي على الفروق أو المستودع قبل الإصدار — Semgrep وCodeQL وفحص الأسرار وCVEs التبعيات — وفرز النتائج إلى ما يجب إصلاحه الآن مقابل الضجيج. يُفعَّل قبل الإصدار أو دمج طلب الدمج، أو أثناء مراجعة أمنية، أو عندما يطلب المستخدم فحص الشيفرة بحثًا عن ثغرات."
 description_zh: >-
   在发布或合并 PR 前对代码差异或仓库运行 Semgrep、CodeQL、密钥扫描和依赖 CVE 检查，并把结果分诊为必须立即修复、后续修复、已审查非问题等类别，避免直接甩出原始扫描报告。
 examples_zh:
   - "发版前帮我跑一遍静态分析和密钥扫描，并分诊哪些必须马上修"
   - "审查这个分支的 diff 有没有安全漏洞和泄露的密钥"
+examples_ar:
+  - "استخدم جولة التحليل الساكن لهذه المهمة"
+  - "ساعدني في تطبيق جولة التحليل الساكن على مشروعي الحالي"
 ---
 
 # Static Analysis Sweep

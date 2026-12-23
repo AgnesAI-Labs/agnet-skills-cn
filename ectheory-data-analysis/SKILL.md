@@ -1,5 +1,6 @@
 ---
 name: "ectheory-data-analysis"
+name_ar: "تحليل بيانات Econometric Theory"
 description: >-
   Use for the Monte Carlo and numerical-illustration component of an Econometric Theory (ET) paper — designing simulations that show finite-sample behavior tracks the asymptotics, plus any illustrative empirical example. Lighter than empirical journals; the spine stays the theory.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ectheory
   - data
@@ -16,10 +18,14 @@ examples:
   - Use ectheory data analysis for this task
   - Help me apply ectheory data analysis to my current project
 name_zh: "《Econometric Theory》数据分析"
+description_ar: "استخدمها لمكوّن مونتي كارلو والتوضيح العددي في ورقة Econometric Theory (ET) — تصميم محاكيات تُظهر أن سلوك العينات المنتهية يتبع المقاربات، وأي مثال تجريبي توضيحي. أخف من المجلات التجريبية؛ العمود الفقري هو النظرية."
 description_zh: "为 Econometric Theory 理论论文设计蒙特卡洛和数值示例：用模拟展示有限样本行为如何跟随渐近结果，并让示例经验应用服务于理论而非反客为主。"
 examples_zh:
   - "我的 Econometric Theory 定理证完了，帮我设计展示有限样本逼近效果的蒙特卡洛模拟"
   - "审稿人会问渐近近似在实际样本量下准不准，帮我规划模拟方案和示例应用"
+examples_ar:
+  - "استخدم تحليل بيانات Econometric Theory لهذه المهمة"
+  - "ساعدني في تطبيق تحليل بيانات Econometric Theory على مشروعي الحالي"
 ---
 
 # Numerical Illustration & Monte Carlo (ectheory-data-analysis)

@@ -1,5 +1,6 @@
 ---
 name: "jeg-writing-style"
+name_ar: "أسلوب الكتابة — JEG"
 description: >-
   Use when polishing Journal of Economic Growth (JEG) prose — abstract, introduction, model exposition, empirical-result and magnitude-translation paragraphs, APA author-year references, keywords, JEL codes, and Springer Nature declarations for growth and comparative-development manuscripts.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jeg
   - style
@@ -15,10 +17,14 @@ examples:
   - Use jeg writing style for this task
   - Help me apply jeg writing style to my current project
 name_zh: "《Journal of Economic Growth》写作风格"
+description_ar: "استخدمها عند صقل نص Journal of Economic Growth (JEG) — الملخص، والمقدمة، وعرض النموذج، وفقرات النتائج التجريبية وترجمة الأحجام، ومراجع APA للمؤلف-السنة، والكلمات المفتاحية، وأكواد JEL، وإقرارات Springer Nature لمخطوطات النمو والتنمية المقارنة."
 description_zh: "打磨《Journal of Economic Growth》稿件的摘要、引言、模型陈述与结果量级解读，按 APA 作者—年份格式列参考文献，整理关键词、JEL 代码和 Springer 声明，并把估计翻译成增长经济学含义。"
 examples_zh:
   - "我的 JEG 摘要开头就写「我们构建一个模型」，帮我改成问题机制先行"
   - "帮我把实证结果段落翻译成增长经济学含义并检查 APA 引用格式"
+examples_ar:
+  - "استخدم أسلوب الكتابة — JEG لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب الكتابة — JEG على مشروعي الحالي"
 ---
 
 # Writing Style (jeg-writing-style)

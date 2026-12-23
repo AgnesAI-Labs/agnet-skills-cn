@@ -1,5 +1,6 @@
 ---
 name: "lang-data-analysis"
+name_ar: "تحليل البيانات في مجلة Language"
 description: >-
   Use when planning or auditing the analysis of a Language (LSA) manuscript so the evidence credibly supports the theoretical claim. Covers quantitative modeling (mixed-effects in R), phonetic measurement, corpus statistics, and the analytic trail from glossed data or judgments to the generalization. Improves the analysis chain; it does not fabricate results.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - lang
   - data
@@ -16,10 +18,14 @@ examples:
   - Use lang data analysis for this task
   - Help me apply lang data analysis to my current project
 name_zh: "《Language》数据分析"
+description_ar: "استخدم هذه المهارة عند تخطيط أو تدقيق تحليل مخطوطة في مجلة Language التابعة لجمعية LSA بحيث تدعم الأدلة الادعاء النظري بموثوقية. تغطي النمذجة الكمية (النماذج المختلطة في R)، والقياس الصوتي، وإحصاءات المدونة اللغوية، والأثر التحليلي من البيانات المشروحة أو الأحكام إلى التعميم. تحسّن سلسلة التحليل؛ ولا تختلق النتائج."
 description_zh: "规划或审计《Language》稿件的数据分析，使证据能支撑理论主张，涵盖 R 语言混合效应模型、语音测量和语料统计，并梳理从标注语料到概括结论的分析链条；只改进分析，不编造结果。"
 examples_zh:
   - "帮我检查 Language 稿件里的混合效应模型设定是否规范"
   - "审稿人质疑我的语音测量分析链，帮我把从标注到泛化的步骤理清"
+examples_ar:
+  - "استخدم تحليل البيانات في مجلة Language لهذه المهمة"
+  - "ساعدني في تطبيق تحليل البيانات في مجلة Language على مشروعي الحالي"
 ---
 
 # Data Analysis (lang-data-analysis)

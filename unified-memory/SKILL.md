@@ -1,17 +1,23 @@
 ---
 name: unified-memory
+name_ar: "الذاكرة الموحّدة"
 name_zh: "跨代理共享记忆"
+description_ar: "شارك سياقاً وتسليمات دائمة وقابلة للفحص بين Claude وCodex وHermes وCursor وOpenCode ووكلاء آخرين عبر خزنة ECC Memory Vault المحلية. يُستخدم عندما يجب على وكيل حفظ حالة العمل أو نقل السياق أو استئناف مهمة وكيل آخر أو البحث في معرفة المشروع المشتركة."
 description: "Share durable, inspectable context and handoffs between Claude, Codex, Hermes, Cursor, OpenCode, and other agents through the local ECC Memory Vault. Use when an agent must save work state, transfer context, resume another agent's task, or search shared project knowledge."
 description_zh: "通过本地 ECC Memory Vault 在 Claude、Codex、Cursor、OpenCode 等代理之间共享持久可检视的上下文与交接：存的是可移植的 ecc.memory.v1 markdown 文档而非各 harness 专属转录。需要跨代理保存状态或接手任务时使用。"
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
+category_name_ar: "إنتاجية المكتب"
 examples:
   - "Save my work state for Codex to pick up"
   - "Search the shared vault for this decision"
 examples_zh:
   - "把我的工作状态存下来给 Codex 接手"
   - "在共享库里搜一下这个决定"
+examples_ar:
+  - "احفظ حالة عملي ليستكملها Codex"
+  - "ابحث في الخزنة المشتركة عن هذا القرار"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

@@ -1,5 +1,6 @@
 ---
 name: "telnyx-voice-python"
+name_ar: "الصوت — Python SDK"
 description: >-
   Programmatic call control: make/receive calls, transfer, bridge, gather DTMF, stream audio. Real-time call events via webhooks.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - voice
@@ -16,10 +18,14 @@ examples:
   - Use telnyx voice python for this task
   - Help me apply telnyx voice python to my current project
 name_zh: "Telnyx 语音呼叫控制（Python）"
+description_ar: "تحكم برمجي في المكالمات: إجراء/استقبال المكالمات، والتحويل، والربط، وجمع DTMF، وبث الصوت. أحداث مكالمات فورية عبر webhooks."
 description_zh: "用 Python SDK 控制 Telnyx 通话：发起或接收呼叫、转接、桥接、采集 DTMF、流式播放音频，并通过回调 Webhook 获取实时事件。"
 examples_zh:
   - "用 Python SDK 发一通外呼并处理 Webhook 事件"
   - "Python 里怎么把通话桥接并采集 DTMF 输入"
+examples_ar:
+  - "استخدم الصوت — Python SDK لهذه المهمة"
+  - "ساعدني في تطبيق الصوت — Python SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

@@ -1,5 +1,6 @@
 ---
 name: medusa
+name_ar: "Medusa"
 description: >-
   Medusa is an open-source headless commerce platform (Node.js, TypeScript,
   PostgreSQL) that serves products, carts, orders, payments and an admin
@@ -15,6 +16,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - medusa
   - ecommerce
@@ -25,11 +27,15 @@ examples:
   - Use medusa for this task
   - Help me apply medusa to my current project
 name_zh: "Medusa 电商后端"
+description_ar: "Medusa منصة تجارة بلا رأس مفتوحة المصدر (Node.js، TypeScript، PostgreSQL) تقدّم المنتجات والسلال والطلبات والمدفوعات ولوحة إدارة عبر REST API. استخدمه عندما يطلب المستخدم بناء خلفية متجر إلكتروني، أو إنشاء منصة تجارة إلكترونية بلا رأس، أو إعداد إدارة المنتجات والدفع، أو بناء واجهة متجر مخصصة، أو إضافة مدفوعات Stripe إلى متجر، أو إدارة المخزون والطلبات، أو ترقية كود Medusa v1 إلى v2، أو استبدال Shopify ببديل مفتوح المصدر. يغطي Medusa v2: المنتجات والسلال والدفع وStripe ومسارات API المخصصة والمشتركين وواجهة متجر Next.js."
 description_zh: >-
   Medusa 开源无头电商平台开发指南，基于 Node.js 与 PostgreSQL，覆盖商品、购物车、结账、Stripe 支付、自定义 API 路由和 Next.js 店面。
 examples_zh:
   - "用 Medusa v2 搭建电商后端并接入 Stripe 支付"
   - "从 Shopify 迁移到自托管的 Medusa 商城，包括商品和订单数据"
+examples_ar:
+  - "استخدم Medusa لهذه المهمة"
+  - "ساعدني في تطبيق Medusa على مشروعي الحالي"
 ---
 
 # Medusa

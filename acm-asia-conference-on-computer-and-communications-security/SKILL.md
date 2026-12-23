@@ -1,5 +1,6 @@
 ---
 name: "acm-asia-conference-on-computer-and-communications-security"
+name_ar: "مؤتمر ASIACCS للأمن"
 description: >-
   Use when targeting ACM Asia Conference on Computer and Communications Security (ASIACCS) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for security.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - acm
   - asia
@@ -19,10 +21,14 @@ examples:
   - Use acm asia conference on computer and communications security for this task
   - Help me apply acm asia conference on computer and communications security to my current project
 name_zh: "ASIACCS 会议匹配"
+description_ar: "يُستخدم عند استهداف ACM Asia Conference on Computer and Communications Security (ASIACCS) أو تقرير مدى ملاءمة مخطوطة علوم حاسوب لهذا المحفل. يضبط ملاءمة المؤتمر، والتأطير، وعتبة الأدلة، وفحوص دورة التقديم، وموقف الرد، ومخاطر الرفض السريع (desk-reject) في مجال الأمن."
 description_zh: "为安全论文做 ASIACCS（ACM Asia Conference on Computer and Communications Security）选会评估：对照亚太区安全会议定位重构贡献，核查证据门槛、投稿周期、审稿回复策略与桌拒风险。"
 examples_zh:
   - "我这篇移动端安全分析适不适合投 ASIACCS，还是投 ACM CCS 更合适？"
   - "帮我按 ASIACCS 的偏好重新定位这篇系统安全论文的贡献"
+examples_ar:
+  - "استخدم مؤتمر ASIACCS للأمن لهذه المهمة"
+  - "ساعدني في تطبيق مؤتمر ASIACCS للأمن على مشروعي الحالي"
 ---
 
 # ACM Asia Conference on Computer and Communications Security (ASIACCS)

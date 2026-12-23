@@ -1,5 +1,6 @@
 ---
 name: "pubar-submission"
+name_ar: "التقديم إلى PAR"
 description: >-
   Use when running the final pre-submission preflight for Public Administration Review (PAR) — article-type selection, double-blind preparation, the ≤ 8,000-word and ≤ 150-word-abstract caps, Evidence for Practice points, APA formatting, and TOP transparency materials. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - pubar
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use pubar submission for this task
   - Help me apply pubar submission to my current project
 name_zh: "《Public Administration Review》投稿检查"
+description_ar: "استخدمه عند تنفيذ الفحص النهائي قبل التقديم إلى Public Administration Review (PAR) — اختيار نوع المقالة، وإعداد النسخة مزدوجة التعمية، وحدود ≤ 8,000 كلمة و≤ 150 كلمة للملخص، ونقاط Evidence for Practice، وتنسيق APA، ومواد الشفافية TOP. فحوص نهائية؛ ولا يصوغ المحتوى."
 description_zh: "提交《Public Administration Review》（PAR）前的最终预检：选定稿件类型、做好双盲准备、核对不超过 8000 字和摘要不超过 150 词的篇幅限制、实践启示要点、APA 格式以及 TOP 透明材料。只做提交前核查，不撰写内容。"
 examples_zh:
   - "明天要投 PAR，帮我检查双盲匿名、8000 字上限和 150 词摘要"
   - "帮我核对这篇《公共行政评论》稿件的实践启示要点和 TOP 透明材料"
+examples_ar:
+  - "استخدم التقديم إلى PAR لهذه المهمة"
+  - "ساعدني في تطبيق التقديم إلى PAR على مشروعي الحالي"
 ---
 
 # Submission Preflight (pubar-submission)

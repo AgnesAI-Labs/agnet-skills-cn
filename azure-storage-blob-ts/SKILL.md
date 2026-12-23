@@ -1,17 +1,23 @@
 ---
 name: azure-storage-blob-ts
+name_ar: "Azure Blob Storage لـ JavaScript/TypeScript"
 name_zh: "Blob 存储 TypeScript"
+description_ar: "SDK الخاص بـ Azure Blob Storage لـ JavaScript/TypeScript (@azure/storage-blob) لعمليات blob. تُستخدم لرفع blobs وتنزيلها وسردها وإدارتها وإدارة الحاويات. يدعم block blobs وappend blobs وpage blobs ورموز SAS والبث. المحفزات: «blob storage»، «@azure/storage-blob»، «BlobServiceClient»، «ContainerClient»، «upload blob»، «download blob»، «SAS token»، «block blob»."
 description: "Azure Blob Storage JavaScript/TypeScript SDK (@azure/storage-blob) for blob operations. Use for uploading, downloading, listing, and managing blobs and containers. Supports block blobs, append blobs, page blobs, SAS tokens, and streaming. Triggers: \"blob storage\", \"@azure/storage-blob\", \"BlobServiceClient\", \"ContainerClient\", \"upload blob\", \"download blob\", \"SAS token\", \"block blob\"."
 description_zh: "Azure Blob Storage JavaScript/TypeScript SDK（@azure/storage-blob）：上传、下载、列出与管理 Blob 和容器，支持块 Blob、追加 Blob、页 Blob、SAS 令牌与流式传输。在 Node/TS 中操作 Blob 时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Generate a SAS token for a blob in TS"
   - "Upload a block blob from Node"
 examples_zh:
   - "在 TS 里给 Blob 生成 SAS 令牌"
   - "从 Node 上传一个块 Blob"
+examples_ar:
+  - "أنشئ رمز SAS لـ blob في TS"
+  - "ارفع block blob من Node"
 author: Microsoft
 version: 1.0.0
 tags:

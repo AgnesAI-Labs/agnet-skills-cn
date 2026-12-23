@@ -1,5 +1,6 @@
 ---
 name: python-error-handling
+name_ar: "معالجة الأخطاء في Python"
 description: >-
   Python error handling patterns including input validation, exception
   hierarchies, and partial failure handling. Use when implementing validation
@@ -11,6 +12,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - python
   - error
@@ -19,11 +21,15 @@ examples:
   - Use python error handling for this task
   - Help me apply python error handling to my current project
 name_zh: "Python 错误处理"
+description_ar: "أنماط معالجة الأخطاء في Python بما يشمل التحقق من المدخلات، وتسلسلات الاستثناءات، ومعالجة الفشل الجزئي. استخدمه عند تنفيذ منطق التحقق، أو تصميم استراتيجيات الاستثناءات، أو التعامل مع إخفاقات المعالجة الدفعية، أو بناء واجهات API قوية."
 description_zh: >-
   介绍 Python 错误处理模式，涵盖输入校验、异常层次设计、部分失败处理和错误上下文保留，适用于构建健壮 API 和批量处理任务。
 examples_zh:
   - "帮我设计这个应用的异常层次，并规范输入校验和错误信息"
   - "这个批量处理脚本遇到一条失败就全停了，怎么改成能处理部分失败"
+examples_ar:
+  - "استخدم معالجة الأخطاء في Python لهذه المهمة"
+  - "ساعدني في تطبيق معالجة الأخطاء في Python على مشروعي الحالي"
 ---
 
 # Python Error Handling

@@ -1,5 +1,6 @@
 ---
 name: lobehub
+name_ar: "استضافة LobeHub ذاتيًا"
 description: >-
   Deploys and configures LobeHub (formerly LobeChat), an open-source AI chat and
   agent workspace with accounts, saved conversations, agents, a knowledge base
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - lobehub
   - lobechat
@@ -23,11 +25,15 @@ examples:
   - Use lobehub for this task
   - Help me apply lobehub to my current project
 name_zh: "LobeHub 自托管部署"
+description_ar: "ينشر ويهيّئ LobeHub (المعروف سابقًا بـ LobeChat)، مساحة عمل مفتوحة المصدر لمحادثات الذكاء الاصطناعي والوكلاء مع حسابات ومحادثات محفوظة ووكلاء وقاعدة معرفة ومزودي نماذج كثيرين. استخدمه عندما يطلب المستخدم استضافة LobeHub أو LobeChat ذاتيًا أو تشغيل صورة Docker ‏lobehub/lobehub أو إعداد Postgres وS3 وBetter Auth له أو إضافة مفاتيح OpenAI أو Anthropic أو OpenRouter عبر متغيرات البيئة أو تقييد التسجيل أو تحديث نسخة قائمة."
 description_zh: >-
   部署和配置开源 AI 对话工作区 LobeHub（原 LobeChat），包括 PostgreSQL、S3 存储、Better Auth 账号、模型提供商密钥和注册控制。
 examples_zh:
   - "帮我在一台服务器上用 Docker Compose 自托管 LobeHub"
   - "升级前先起一个 LobeHub 新版本实例做冒烟测试"
+examples_ar:
+  - "استخدم استضافة LobeHub ذاتيًا لهذه المهمة"
+  - "ساعدني في تطبيق استضافة LobeHub ذاتيًا على مشروعي الحالي"
 ---
 
 # LobeHub — Self-Hosted AI Chat and Agent Workspace

@@ -1,5 +1,6 @@
 ---
 name: "jbv-topic-selection"
+name_ar: "اختيار الموضوع — JBV"
 description: >-
   Use when shaping or stress-testing a research question for the Journal of Business Venturing (JBV) — confirming the entrepreneurial phenomenon is central, picking a multidisciplinary lens, and checking fit before investing in theory or data. Defines the question; it does not build the mechanism (jbv-theory-development) or frame the contribution (jbv-contribution-framing).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jbv
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use jbv topic selection for this task
   - Help me apply jbv topic selection to my current project
 name_zh: "《Journal of Business Venturing》选题定位"
+description_ar: "استخدمها عند تشكيل أو اختبار سؤال بحثي لـ Journal of Business Venturing (JBV) — بتأكيد أن الظاهرة الريادية مركزية، واختيار عدسة متعددة التخصصات، وفحص الملاءمة قبل الاستثمار في النظرية أو البيانات. تحدد السؤال؛ ولا تبني الآلية (jbv-theory-development) ولا تؤطّر المساهمة (jbv-contribution-framing)."
 description_zh: "塑造或检验 Journal of Business Venturing 的研究问题：确认创业现象处于核心、选定跨学科视角，并在投入理论或数据之前判断选题是否契合。"
 examples_zh:
   - "合作者问我的数据算不算真正的创业研究，帮我按 JBV 的标准判断一下选题"
   - "这个关于社会创业的研究问题适合投 Journal of Business Venturing 吗？"
+examples_ar:
+  - "استخدم اختيار الموضوع — JBV لهذه المهمة"
+  - "ساعدني في تطبيق اختيار الموضوع — JBV على مشروعي الحالي"
 ---
 
 # Topic Selection & JBV Fit (jbv-topic-selection)

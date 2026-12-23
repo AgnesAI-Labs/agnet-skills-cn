@@ -1,5 +1,6 @@
 ---
 name: "journal-of-zhongnan-university-of-economics-and-law"
+name_ar: "مجلة جامعة تشونغنان للاقتصاد والقانون"
 description: >-
   Use when targeting 《中南财经政法大学学报》(Journal of Zhongnan University of Economics and Law — 中南财经政法大学主办的财经政法综合双月刊, 1958 创刊, CSSCI 来源, 文稿以6000字为宜、中英文摘要200–300字) or deciding whether a Chinese econ/management/law-econ manuscript fits this venue. Encodes the journal's fit, framing, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - zhongnan
@@ -18,10 +20,14 @@ examples:
   - Use journal of zhongnan university of economics and law for this task
   - Help me apply journal of zhongnan university of economics and law to my current project
 name_zh: "《中南财经政法大学学报》期刊匹配"
+description_ar: "استخدم هذه المهارة عند استهداف 《中南财经政法大学学报》(مجلة جامعة تشونغنان للاقتصاد والقانون — مجلة كل شهرين شاملة للاقتصاد والسياسة والقانون تصدرها جامعة تشونغنان للاقتصاد والقانون، تأسست عام 1958، ومصدر ضمن CSSCI، ويُفضّل أن يكون حجم المخطوطة نحو 6000 كلمة والملخص بالصينية والإنجليزية من 200–300 كلمة) أو عند تقييم مدى ملاءمة مخطوطة صينية في الاقتصاد/الإدارة/القانون الاقتصادي لهذه الجهة. توضح مدى ملاءمة المجلة، وصياغة المساهمة، وأسلوب المجلة الداخلي، وإعادة التحقق الرسمي من التقديم، واستدلالات الرفض المكتبي."
 description_zh: "评估经济、管理、法经济学、财政金融与会计审计稿件是否适合《中南财经政法大学学报》，该刊依托财经政法背景、偏好原创与国家级课题成果，并说明 6000 字左右篇幅、摘要 200–300 字、题名不超 20 字等投稿要求。"
 examples_zh:
   - "这篇会计审计与企业创新的稿子适合投《中南财经政法大学学报》吗？"
   - "投稿前核对《中南财经政法大学学报》的字数、摘要和题名要求"
+examples_ar:
+  - "استخدم مجلة جامعة تشونغنان للاقتصاد والقانون لهذه المهمة"
+  - "ساعدني في تطبيق مجلة جامعة تشونغنان للاقتصاد والقانون على مشروعي الحالي"
 ---
 
 # 《中南财经政法大学学报》投稿（journal-of-zhongnan-university-of-economics-and-law）

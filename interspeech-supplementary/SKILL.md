@@ -1,5 +1,6 @@
 ---
 name: "interspeech-supplementary"
+name_ar: "ملحق INTERSPEECH"
 description: >-
   Use when deciding what accompanies an INTERSPEECH paper beyond its 4 pages — audio sample pages and multimedia for listening-based judgment, what reviewers may ignore versus must see, the references-and-acknowledgments page's strict scope, and packaging extra analyses when no reviewed appendix exists.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - interspeech
   - supplementary
@@ -15,10 +17,14 @@ examples:
   - Use interspeech supplementary for this task
   - Help me apply interspeech supplementary to my current project
 name_zh: "INTERSPEECH 补充材料"
+description_ar: "استخدم عند تحديد ما يرافق ورقة INTERSPEECH بعد صفحاتها الأربع — صفحات العينات الصوتية والوسائط المتعددة للحكم القائم على الاستماع، وما يمكن للمراجعين تجاهله مقابل ما يجب أن يروه، والنطاق الصارم لصفحة المراجع والإقرارات، وتجميع التحليلات الإضافية عندما لا توجد ملحق مراجع."
 description_zh: "判断 INTERSPEECH 四页正文之外还能带什么：用于听感判断的音频样例页和多媒体、审稿人可看可不看的伴随材料、参考文献与致谢页的严格范围，以及在没有受审附录时如何打包额外分析。"
 examples_zh:
   - "INTERSPEECH 没有附录，我的额外实验和听感样例该放在哪里？"
   - "INTERSPEECH 的参考文献页能放别的内容吗，补充音频页该怎么组织？"
+examples_ar:
+  - "استخدم ملحق INTERSPEECH لهذه المهمة"
+  - "ساعدني في تطبيق ملحق INTERSPEECH على مشروعي الحالي"
 ---
 
 # INTERSPEECH Supplementary Material

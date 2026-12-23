@@ -1,5 +1,6 @@
 ---
 name: voice-extractor
+name_ar: "استخراج أسلوب الكتابة"
 description: >-
   Extract and document someone's authentic writing voice from samples. Use when
   someone needs a "voice guide," wants to capture their writing DNA, or needs to
@@ -11,6 +12,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - voice
   - extractor
@@ -18,11 +20,15 @@ examples:
   - Use voice extractor for this task
   - Help me apply voice extractor to my current project
 name_zh: "个人写作风格提取"
+description_ar: "استخرج أسلوب كتابة شخص ما الأصيل من عيّنات ووثّقه. يُستخدم عندما يحتاج شخص ما إلى \"دليل أسلوب\"، أو يريد التقاط البصمة الأسلوبية لكتابته، أو يحتاج إلى تدريب الذكاء الاصطناعي على الكتابة بأسلوبه. مفيد أيضًا للكتابة بالنيابة، وتوثيق نبرة العلامة التجارية، وتأهيل الكتّاب."
 description_zh: >-
   从写作样本中提取某人真实的表达风格与语言习惯，产出经过验证的 Voice Guide，记录核心语气、常用句式、信心区间和反模式，可用于代笔、品牌语气文档和培训写作者。
 examples_zh:
   - "根据我过去十篇文章提取我的写作风格，生成一份 Voice Guide"
   - "给品牌官网文案定一套语气指南，让 AI 后续按这个风格写内容"
+examples_ar:
+  - "استخدم استخراج أسلوب الكتابة لهذه المهمة"
+  - "ساعدني في تطبيق استخراج أسلوب الكتابة على مشروعي الحالي"
 ---
 
 # Voice Extractor

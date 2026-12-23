@@ -1,5 +1,6 @@
 ---
 name: vector-index-tuning
+name_ar: "ضبط أداء فهرس المتجهات"
 description: >-
   Optimize vector index performance for latency, recall, and memory. Use when
   tuning HNSW parameters, selecting quantization strategies, or scaling vector
@@ -10,6 +11,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - vector
   - index
@@ -18,11 +20,15 @@ examples:
   - Use vector index tuning for this task
   - Help me apply vector index tuning to my current project
 name_zh: "向量索引调优"
+description_ar: "حسّن أداء فهرس المتجهات من حيث الكمون والاستدعاء والذاكرة. يُستخدم عند ضبط معلمات HNSW، أو اختيار استراتيجيات التكميم، أو توسيع بنية البحث المتجهي."
 description_zh: >-
   针对向量检索的延迟、召回率和内存占用优化索引，涵盖索引类型选择、HNSW 参数调优、量化策略选择以及扩展到十亿级向量时的最佳实践。
 examples_zh:
   - "帮我调整 HNSW 的 M 和 ef_search 参数，在召回率和延迟之间找平衡"
   - "十亿级向量的向量库该选哪种量化方案来显著降低内存占用"
+examples_ar:
+  - "استخدم ضبط أداء فهرس المتجهات لهذه المهمة"
+  - "ساعدني في تطبيق ضبط أداء فهرس المتجهات على مشروعي الحالي"
 ---
 
 # Vector Index Tuning

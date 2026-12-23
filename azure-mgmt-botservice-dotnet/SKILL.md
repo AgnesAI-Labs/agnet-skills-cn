@@ -1,17 +1,23 @@
 ---
 name: azure-mgmt-botservice-dotnet
+name_ar: "Azure Bot Service (.NET)"
 name_zh: "Bot Service 管理 .NET"
+description_ar: "Azure Resource Manager SDK لـ Bot Service في .NET. عمليات مستوى الإدارة لإنشاء وإدارة موارد Azure Bot والقنوات (Teams وDirectLine وSlack) وإعدادات الاتصال. التشغيلات: «Bot Service» و«BotResource» و«Azure Bot» و«DirectLine channel» و«Teams channel» و«bot management .NET» و«create bot»."
 description: "Azure Resource Manager SDK for Bot Service in .NET. Management plane operations for creating and managing Azure Bot resources, channels (Teams, DirectLine, Slack), and connection settings. Triggers: \"Bot Service\", \"BotResource\", \"Azure Bot\", \"DirectLine channel\", \"Teams channel\", \"bot management .NET\", \"create bot\"."
 description_zh: "Azure Bot Service .NET 管理面 SDK：创建和管理 Azure Bot 资源、渠道（Teams、DirectLine、Slack）与连接设置。管理机器人资源与渠道时使用。"
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
+category_name_ar: "إنتاجية المكتب"
 examples:
   - "Add a Teams channel to our bot"
   - "Create an Azure Bot resource in .NET"
 examples_zh:
   - "给我们的机器人加 Teams 渠道"
   - "在 .NET 里创建 Azure Bot 资源"
+examples_ar:
+  - "أضف قناة Teams إلى روبوتنا"
+  - "أنشئ مورد Azure Bot في .NET"
 author: Microsoft
 version: 1.0.0
 tags:

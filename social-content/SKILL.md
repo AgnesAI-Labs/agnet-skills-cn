@@ -1,5 +1,6 @@
 ---
 name: social-content
+name_ar: "محتوى التواصل الاجتماعي"
 description: >-
   Write a LinkedIn post, X thread, Instagram, TikTok or Facebook post with each
   platform's hook, length and format. Use whenever the user wants a post or
@@ -10,6 +11,7 @@ license: MIT
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 tags:
   - social
   - content
@@ -17,11 +19,15 @@ examples:
   - Use social content for this task
   - Help me apply social content to my current project
 name_zh: "社媒内容创作"
+description_ar: "اكتب منشور LinkedIn أو خيط X أو منشور Instagram أو TikTok أو Facebook وفق خطّاف كل منصة وطولها وصيغتها. استخدمه كلما أراد المستخدم منشورًا أو خيطًا، أو فكرة واحدة لعدة منصات."
 description_zh: >-
   按各平台特点撰写 LinkedIn 帖子、X 推文串及 Instagram、TikTok、Facebook 内容，包含吸引注意的开头、合适篇幅与格式，并可一稿多平台改写。
 examples_zh:
   - "写一条 LinkedIn 帖子，介绍我们新上线的团队协作功能"
   - "把这个想法扩写成一条 X 推文串和一条 Instagram 配文"
+examples_ar:
+  - "استخدم محتوى التواصل الاجتماعي لهذه المهمة"
+  - "ساعدني في تطبيق محتوى التواصل الاجتماعي على مشروعي الحالي"
 ---
 
 # Social Content

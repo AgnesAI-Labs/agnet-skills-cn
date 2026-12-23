@@ -1,6 +1,8 @@
 ---
 name: mini-context-graph
+name_ar: "رسم السياق المصغّر"
 name_zh: "小型知识图谱"
+description_ar: "قاعدة معرفة دائمة ومركّبة تجمع نمط LLM Wiki لدى Karpathy مع رسم معرفة منظم. استوعب المستندات مرة واحدة — يكتب LLM صفحات الويكي، ويستخرج الكيانات/العلاقات إلى الرسم، ويخزّن المحتوى الخام لاسترجاع الأدلة. تتراكم المعرفة وتترابط؛ ولا تُشتق من الصفر أبدًا."
 description: |-
   A persistent, compounding knowledge base combining Karpathy's LLM Wiki pattern
   with a structured knowledge graph. Ingest documents once — the LLM writes wiki
@@ -11,12 +13,16 @@ description_zh: "把 LLM Wiki 模式与结构化知识图谱结合的持久复�
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 examples:
   - "Ingest these docs into the context graph"
   - "Query what we know about this customer"
 examples_zh:
   - "把这几份文档摄取进知识图谱"
   - "查一下我们对这个客户都知道些什么"
+examples_ar:
+  - "استوعب هذه المستندات في رسم السياق"
+  - "استعلم عمّا نعرفه عن هذا العميل"
 author: GitHub
 version: 1.0.0
 tags:

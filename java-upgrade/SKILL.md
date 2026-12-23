@@ -1,17 +1,23 @@
 ---
 name: java-upgrade
+name_ar: "ترقية Java"
 name_zh: "JDK 升级"
+description_ar: "رقِّ مشروع Java إلى JDK أحدث (11 إلى 17، و17 إلى 21، و21 إلى 25) وتبنَّ ميزات اللغة والمكتبات الجديدة. تكتشف إصدار Java الحالي من ملفات البناء، ثم تحمّل فقط الدليل المطابق لكل إصدار. استخدمها عندما يطلب المستخدم ترقية Java أو تحديث كود Java أو تبنّي records أو sealed classes أو pattern matching أو virtual threads أو ميزات Java الجديدة الأخرى. للترقيات الآلية من البداية إلى النهاية راجع إضافة modernize-java."
 description: Upgrade a Java project to a newer JDK (11 to 17, 17 to 21, 21 to 25) and adopt the new language and library features. Detects the current Java version from the build files, then loads only the matching per-version guide. Use when the user asks to upgrade Java, modernize Java code, or adopt records, sealed classes, pattern matching, virtual threads or other new Java features. For automated end-to-end upgrades see the modernize-java plugin.
 description_zh: "把 Java 项目升级到更新的 JDK（11→17、17→21、21→25）并采用新语言与库特性：从构建文件检测当前版本后按需加载对应版本指南。升级 JDK 或采用 record、虚拟线程等新特性时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Upgrade our project to Java 21"
   - "Adopt records and pattern matching"
 examples_zh:
   - "把项目升到 Java 21"
   - "用上 record 和模式匹配"
+examples_ar:
+  - "رقِّ مشروعنا إلى Java 21"
+  - "تبنَّ records وpattern matching"
 author: GitHub
 version: 1.0.0
 tags:

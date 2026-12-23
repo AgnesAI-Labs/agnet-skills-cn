@@ -1,5 +1,6 @@
 ---
 name: "implementing-envelope-encryption-with-aws-kms"
+name_ar: "تنفيذ التشفير المظرفي باستخدام AWS KMS"
 description: >-
   Implements envelope encryption with AWS KMS, encrypting data locally with a data encryption key (DEK) and protecting that DEK with a KMS-managed key (KEK), covering the encrypt/decrypt flow, KMS key types, and security validation criteria. Use when designing key management for encrypting large or numerous data objects on AWS, or when reducing direct KMS API call volume.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - envelope
   - encryption
@@ -17,10 +19,14 @@ examples:
   - Use implementing envelope encryption with aws kms for this task
   - Help me apply implementing envelope encryption with aws kms to my current project
 name_zh: "AWS KMS 信封加密"
+description_ar: "ينفّذ التشفير المظرفي باستخدام AWS KMS، مع تشفير البيانات محلياً بمفتاح تشفير بيانات (DEK) وحماية ذلك المفتاح بمفتاح مُدار بواسطة KMS (KEK)، بما يشمل تدفق التشفير/فك التشفير وأنواع مفاتيح KMS ومعايير التحقق الأمني. استخدمه عند تصميم إدارة المفاتيح لتشفير كائنات بيانات كبيرة أو كثيرة على AWS، أو عند تقليل حجم استدعاءات KMS API المباشرة."
 description_zh: "在 AWS 上用信封加密处理大体积或海量数据：本地用数据加密密钥（DEK）加密数据，再由 KMS 管理的密钥加密密钥（KEK）保护 DEK，涵盖加解密流程、KMS 密钥类型选择和验证标准，减少直接调用 KMS 的次数。"
 examples_zh:
   - "用 AWS KMS 做信封加密，本地生成 DEK 加密大文件，再用 KMS 保护 DEK"
   - "比较一下 KMS 对称密钥和非对称密钥做信封加密的适用场景与调用成本"
+examples_ar:
+  - "استخدم تنفيذ التشفير المظرفي باستخدام AWS KMS لهذه المهمة"
+  - "ساعدني في تطبيق تنفيذ التشفير المظرفي باستخدام AWS KMS على مشروعي الحالي"
 ---
 # Implementing Envelope Encryption with AWS KMS
 

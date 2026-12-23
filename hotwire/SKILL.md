@@ -1,5 +1,6 @@
 ---
 name: hotwire
+name_ar: "Hotwire"
 description: >-
   Build server-rendered web apps that feel like SPAs with Hotwire, the
   HTML-over-the-wire toolkit made of Turbo (Drive, Frames, Streams, page-refresh
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - hotwire
   - turbo
@@ -23,11 +25,15 @@ examples:
   - Use hotwire for this task
   - Help me apply hotwire to my current project
 name_zh: "Hotwire 服务端渲染"
+description_ar: "ابنِ تطبيقات ويب مُعروضة من الخادم تشعر أنها SPAs باستخدام Hotwire، مجموعة أدوات HTML-over-the-wire المكوّنة من Turbo (Drive وFrames وStreams وتحويل تحديث الصفحة) ووحدات تحكم Stimulus. استخدمه عندما يطلب المستخدم «إضافة Turbo» أو «استخدام Hotwire» أو «تحديث جزء من الصفحة دون إعادة تحميل كاملة» أو «التحديث الحي عبر Turbo Streams» أو «كتابة وحدة تحكم Stimulus»، أو يريد تنقلًا يشبه SPA من Rails أو Django أو Laravel أو Express أو Go دون إطار JavaScript."
 description_zh: >-
   Hotwire 是用服务端 HTML 打造类 SPA 体验的工具集，包含 Turbo（Drive、Frames、Streams、页面变形刷新）和 Stimulus 控制器，无需前端框架即可实现局部更新。
 examples_zh:
   - "用 Turbo Streams 提交评论后局部刷新列表，不整页重载"
   - "写一个 Stimulus 控制器实现框架内联编辑"
+examples_ar:
+  - "استخدم Hotwire لهذه المهمة"
+  - "ساعدني في تطبيق Hotwire على مشروعي الحالي"
 ---
 
 # Hotwire — HTML Over the Wire

@@ -1,5 +1,6 @@
 ---
 name: "implementing-endpoint-dlp-controls"
+name_ar: "تنفيذ ضوابط DLP على الأجهزة الطرفية"
 description: >-
   'Implements endpoint Data Loss Prevention (DLP) controls to detect and prevent sensitive data exfiltration through email, USB, cloud storage, and printing. Use when deploying DLP agents, creating content inspection policies, or preventing unauthorized data movement from endpoints. Activates for requests involving DLP, data exfiltration prevention, content inspection, or sensitive data protection on endpoints. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - endpoint
   - dlp
@@ -16,10 +18,14 @@ examples:
   - Use implementing endpoint dlp controls for this task
   - Help me apply implementing endpoint dlp controls to my current project
 name_zh: "终端 DLP 控制"
+description_ar: "ينفّذ ضوابط منع تسرب البيانات (DLP) على الأجهزة الطرفية لكشف ومنع تسرب البيانات الحساسة عبر البريد الإلكتروني وUSB والتخزين السحابي والطباعة. استخدمه عند نشر وكلاء DLP أو إنشاء سياسات فحص المحتوى أو منع نقل البيانات غير المصرح به من الأجهزة الطرفية. يتنشط للطلبات المتعلقة بـ DLP أو منع تسريب البيانات أو فحص المحتوى أو حماية البيانات الحساسة على الأجهزة الطرفية."
 description_zh: "在终端上部署数据防泄漏控制，检测并阻止敏感数据经由邮件、USB、云盘上传和打印外泄，涵盖 DLP 客户端部署、内容检查策略配置以及 Microsoft Purview 终端 DLP 集成。"
 examples_zh:
   - "在终端上配 DLP 规则，阻止把含客户手机号的 Excel 拷到 U 盘里"
   - "怎么部署终端 DLP 客户端并检查员工打印和云盘上传的敏感文件？"
+examples_ar:
+  - "استخدم تنفيذ ضوابط DLP على الأجهزة الطرفية لهذه المهمة"
+  - "ساعدني في تطبيق تنفيذ ضوابط DLP على الأجهزة الطرفية على مشروعي الحالي"
 ---
 # Implementing Endpoint DLP Controls
 

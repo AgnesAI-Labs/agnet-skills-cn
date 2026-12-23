@@ -1,17 +1,23 @@
 ---
 name: events
+name_ar: "الفعاليات"
 name_zh: "活动营销"
+description_ar: "يُستخدم عندما يريد المستخدم تخطيط فعاليات أو تشغيلها أو رعايتها أو التحدث فيها، أو يسأل عما إذا كانت فعالية أو جناح يستحق التكلفة: الندوات عبر الويب، والمؤتمرات، والأجنحة، واللقاءات، ومعدلات الحضور، والمتابعة إلى خط المبيعات. للإطلاقات، راجع launch. للندوات المشتركة، راجع co-marketing. لبرامج المجتمع، راجع community-marketing. للبودكاست، راجع public-relations. لرسائل الفعاليات، راجع emails."
 description: "When the user wants to plan, run, sponsor, or speak at events, or asks whether an event or booth is worth the money: webinars, conferences, booths, meetups, show-up rates, and follow-up into pipeline. For launches, see launch. For joint webinars, see co-marketing. For community programs, see community-marketing. For podcasts, see public-relations. For event emails, see emails."
 description_zh: "规划、举办、赞助或演讲各类活动：网络研讨会、大会、展位与线下聚会，衡量到场率并跟进转化为商机。想知道办活动值不值时使用。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 examples:
   - "Is sponsoring this conference worth it?"
   - "Plan our webinar series for next quarter"
 examples_zh:
   - "赞助这个大会值不值？"
   - "规划下季度的研讨会系列"
+examples_ar:
+  - "هل يستحق رعاية هذا المؤتمر؟"
+  - "خطط سلسلة ندواتنا عبر الويب للربع القادم"
 author: Corey Haines
 version: 1.0.3
 tags:

@@ -1,6 +1,8 @@
 ---
 name: api-design-agnes
+name_ar: "تصميم REST API (Agnes)"
 name_zh: API 设计与评审
+description_ar: "يصمم أو يراجع عقود REST API، بما في ذلك الموارد والطرق ورموز الحالة والترقيم والتصفية والأخطاء والتفويض والإصدارات وحدود المعدل. يُستخدم عندما يطلب المستخدم عقد API أو مراجعة نقاط النهاية أو اصطلاحات REST أو إرشادات ترحيل API. لا يُستخدم لتصميم واجهة غير ذي صلة أو ضبط قاعدة البيانات أو تصحيح التنفيذ ما لم يكن تصميم API هو المهمة الرئيسية."
 description: >-
   Design or review REST API contracts, including resources, methods, status codes, pagination,
   filtering, errors, authorization, versioning, and rate limits. Use when the user asks for an API
@@ -11,8 +13,11 @@ description_zh: >-
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples_zh:
   - 请为面向合作商的订单查询设计 REST API，包含商户级授权、游标分页、错误响应、限流和版本策略，并标出需要业务确认的假设。
+examples_ar:
+  - "صمّم REST API لاستعلامات طلبات الشركاء مع تفويض على مستوى التاجر وترقيم بالمؤشر واستجابات أخطاء وتحديد معدل وإصدارات، وبيّن الافتراضات التي تحتاج تأكيد العمل."
 examples:
   - Please design a REST API for partner-facing order queries, including merchant-level authorization, cursor-based pagination, error responses, rate limiting, and versioning strategies, and flag the assumptions that require business confirmation.
 license: MIT

@@ -1,5 +1,6 @@
 ---
 name: hypothesis-generation
+name_ar: "توليد الفرضيات"
 description: >-
   Formulates evidence-bounded scientific questions, candidate hypotheses, rival
   explanations, causal or associational claims, discriminating predictions,
@@ -12,6 +13,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - hypothesis
   - generation
@@ -19,11 +21,15 @@ examples:
   - Use hypothesis generation for this task
   - Help me apply hypothesis generation to my current project
 name_zh: "科研假设构建"
+description_ar: "يصوغ أسئلة علمية محدودة بالأدلة وفرضيات مرشحة وتفسيرات منافسة وادعاءات سببية أو ارتباطية وتنبؤات مميزة وقياسات وخطط تحليل جاهزة للتسجيل المسبق. يُستخدم عند تحويل الملاحظات أو النتائج الأولية إلى خطط بحث شفافة قابلة للاختبار دون معاملة الفرضيات كحقائق."
 description_zh: >-
   把观察或初步发现转化为证据边界清晰、可检验的科学研究计划，包括研究问题、候选假设、竞争性解释、区分性预测、测量方案和预注册分析计划，避免把假设当成事实。
 examples_zh:
   - "根据这组初步实验数据，帮我提出几个可证伪的假设和对应的验证设计"
   - "把这篇论文的观察整理成一份带竞争性解释和预注册计划的科研方案"
+examples_ar:
+  - "استخدم توليد الفرضيات لهذه المهمة"
+  - "ساعدني في تطبيق توليد الفرضيات على مشروعي الحالي"
 ---
 
 # Scientific Hypothesis Generation

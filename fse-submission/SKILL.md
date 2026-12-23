@@ -1,5 +1,6 @@
 ---
 name: "fse-submission"
+name_ar: "تقديم ورقة إلى ESEC/FSE"
 description: >-
   Use when auditing an ESEC/FSE research-track submission for HotCRP readiness, covering the mandatory paper-registration step, the ACM Primary Article Template page budget, double-anonymous "heavy" anonymity, the open-science Data Availability statement, PACMSE publication, and desk-reject triage before the AoE cutoff.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - fse
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use fse submission for this task
   - Help me apply fse submission to my current project
 name_zh: "ACM FSE 投稿检查"
+description_ar: "استخدمه عند تدقيق تقديم مسار البحث في ESEC/FSE من أجل جاهزية HotCRP، ويغطي خطوة تسجيل الورقة الإلزامية، وميزانية صفحات قالب ACM Primary Article Template، والمجهولية 'الثقيلة' المزدوجة، وبيان توفر البيانات للعلم المفتوح، ونشر PACMSE، وفرز الرفض المكتبي قبل موعد AoE."
 description_zh: "ESEC/FSE 研究轨道提交 HotCRP 前的审计，覆盖强制论文注册、ACM Primary Article Template 页数预算、重度双盲匿名、开放科学数据声明、PACMSE 出版要求以及 AoE 截止前的拒稿分诊。"
 examples_zh:
   - "FSE 投稿前帮我检查注册、页数和双盲匿名是否都合规"
   - "ESEC/FSE 的论文注册和正式提交是两个截止，帮我列一份投稿检查清单"
+examples_ar:
+  - "استخدم تقديم ورقة إلى ESEC/FSE لهذه المهمة"
+  - "ساعدني في تطبيق تقديم ورقة إلى ESEC/FSE على مشروعي الحالي"
 ---
 
 # FSE Submission

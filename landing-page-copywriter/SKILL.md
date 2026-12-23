@@ -1,5 +1,6 @@
 ---
 name: landing-page-copywriter
+name_ar: "كاتب نصوص صفحة الهبوط"
 description: >-
   Writes conversion-focused landing page copy - headlines, subheads, value
   propositions, feature and benefit blocks, social proof, FAQs, and CTA button
@@ -15,6 +16,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - landing
   - page
@@ -23,11 +25,15 @@ examples:
   - Use landing page copywriter for this task
   - Help me apply landing page copywriter to my current project
 name_zh: "落地页文案撰写"
+description_ar: "يكتب نصوصاً لصفحات الهبوط تركز على التحويل — العناوين الرئيسية والفرعية وعروض القيمة وكتل الميزات والفوائد والدليل الاجتماعي والأسئلة الشائعة ونصوص أزرار الإجراء (CTA) — باستخدام PAS أو AIDA أو StoryBrand. استخدم هذه المهارة عندما يريد المستخدم كلمات لصفحة هبوط أو بيع أو منتج أو تسعير أو قائمة انتظار أو واجهة رئيسية أو تدفق إعلان-إلى-صفحة، بما يشمل إعادة كتابة النصوص الضعيفة أو إنشاء متغيرات عناوين/CTA لاختبارات A/B أو تحويل وصف المنتج إلى أقسام الصفحة. استخدم landing-page-optimizer بدلاً منها لتدقيق أداء صفحة قائمة، ومهارة الواجهة الأمامية لبناء الصفحة نفسها."
 description_zh: >-
   撰写以转化为目标的落地页文案，包括标题、副标题、价值主张、功能卖点、社会证明、FAQ 和 CTA，运用 PAS、AIDA 或 StoryBrand 框架。
 examples_zh:
   - "给我们的新 SaaS 产品写一版落地页文案，用 PAS 框架突出痛点"
   - "帮我写 5 个 A/B 测试用的主标题和 CTA 按钮文案变体"
+examples_ar:
+  - "استخدم كاتب نصوص صفحة الهبوط لهذه المهمة"
+  - "ساعدني في تطبيق كاتب نصوص صفحة الهبوط على مشروعي الحالي"
 ---
 
 # Landing Page Copywriter

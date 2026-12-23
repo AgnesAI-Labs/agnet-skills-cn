@@ -1,5 +1,6 @@
 ---
 name: dalle-api
+name_ar: "OpenAI Images API"
 description: >-
   DALL-E API successor: the OpenAI Images API with the gpt-image models, which
   replaced DALL-E 2 and DALL-E 3 (shut down 2026-05-12). Covers text-to-image
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - dalle
   - openai
@@ -23,11 +25,15 @@ examples:
   - Use dalle api for this task
   - Help me apply dalle api to my current project
 name_zh: "OpenAI Images 图像生成"
+description_ar: "خليفة DALL-E API: OpenAI Images API مع نماذج gpt-image، التي حلت محل DALL-E 2 وDALL-E 3 (أُغلقت 2026-05-12). يغطي توليد النص إلى صورة، والتعديلات بأقنعة وصور مرجعية متعددة، والأحجام، والجودة، وصيغ الإخراج، ومعالجة base64، والإشراف. استخدمه عند توليد أو تعديل الصور مع OpenAI، أو ترحيل كود dall-e-3 القديم، أو إصلاح أخطاء \"model not found\" من استدعاءات dall-e-2/dall-e-3."
 description_zh: >-
   使用 OpenAI Images API 的 gpt-image 模型生成和编辑图像（DALL-E 2/3 已下线），支持文生图、带蒙版和多参考图的编辑、尺寸与质量选项、base64 处理和内容审核，也可迁移旧 dall-e-3 代码。
 examples_zh:
   - "用 gpt-image 模型给电动车落地页生成一张主视觉图"
   - "把产品照片的背景换成海滩，顺便把旧的 dall-e-3 代码迁移过来"
+examples_ar:
+  - "استخدم OpenAI Images API لهذه المهمة"
+  - "ساعدني في تطبيق OpenAI Images API على مشروعي الحالي"
 ---
 
 # DALL-E API (gpt-image models)

@@ -1,17 +1,23 @@
 ---
 name: agentic-engineering
+name_ar: "الهندسة الوكيلية"
 name_zh: "智能体工程实践"
+description_ar: "يعمل كمهندس وكيلي باستخدام التنفيذ القائم على التقييم أولًا، والتفكيك، وتوجيه النماذج الواعي للتكلفة. يُستخدم عندما ينفّذ وكلاء الذكاء الاصطناعي معظم عمل التنفيذ ويفرض البشر ضوابط الجودة والمخاطر."
 description: Operate as an agentic engineer using eval-first execution, decomposition, and cost-aware model routing. Use when AI agents perform most implementation work and humans enforce quality and risk controls.
 description_zh: "以评估优先执行、任务分解和成本感知的模型路由方式开展智能体工程，AI 代理承担大部分实现工作、人类把控质量与风险。在智能体主导的研发流程中应用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 examples:
   - "Set up eval-first agent workflows for our team"
   - "Design cost-aware model routing"
 examples_zh:
   - "给我们团队建立评估优先的智能体工作流"
   - "设计一套成本感知的模型路由策略"
+examples_ar:
+  - "أعدّ سير عمل وكلاء قائمًا على التقييم أولًا لفريقنا"
+  - "صمّم توجيهًا للنماذج واعيًا للتكلفة"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

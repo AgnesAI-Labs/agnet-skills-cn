@@ -1,5 +1,6 @@
 ---
 name: "physical-review-letters"
+name_ar: "Physical Review Letters"
 description: >-
   Use when targeting Physical Review Letters (PRL) or deciding whether a physics manuscript fits this Letter-format, broad-importance venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - physical
   - review
@@ -16,10 +18,14 @@ examples:
   - Use physical review letters for this task
   - Help me apply physical review letters to my current project
 name_zh: "《Physical Review Letters》（PRL）期刊定位"
+description_ar: "استخدمه عند استهداف Physical Review Letters (PRL) أو تقرير ما إذا كانت مخطوطة فيزيائية تناسب هذه الجهة بصيغة الرسائل ذات الأهمية الواسعة. يتضمن ملاءمة الدورية والتأطير ومعيار المنهجية والأدلة وأسلوب الدورية وإعادة الفحص الرسمي عند الإرسال وتقنيات الرفض المكتبي."
 description_zh: "判断物理稿件是否达到 APS 旗舰快报 Physical Review Letters 的门槛：既要对其他子领域物理学家有重要性，又要具备值得快报形式的即时性，并梳理长度限制、框架写法与直接拒稿风险。"
 examples_zh:
   - "这项量子光学结果够不够投 Physical Review Letters，帮我评估其广泛重要性"
   - "我的 PRL 投稿超页数了，帮我判断哪些内容必须压缩并调整呈现"
+examples_ar:
+  - "استخدم Physical Review Letters لهذه المهمة"
+  - "ساعدني في تطبيق Physical Review Letters على مشروعي الحالي"
 ---
 
 # Physical Review Letters (physical-review-letters)

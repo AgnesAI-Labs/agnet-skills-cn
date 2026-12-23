@@ -1,5 +1,6 @@
 ---
 name: visual-edit-precision
+name_ar: "الدقة في التعديل البصري"
 description: >-
   Use when making UI/frontend changes guided by visual context, when the user
   selects elements visually, draws annotations, or provides screenshots
@@ -12,6 +13,7 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - visual
   - edit
@@ -20,11 +22,15 @@ examples:
   - Use visual edit precision for this task
   - Help me apply visual edit precision to my current project
 name_zh: "视觉上下文精准编辑"
+description_ar: "يُستخدم عند إجراء تغييرات على واجهة المستخدم/الواجهة الأمامية بناءً على سياق بصري، أو عندما يختار المستخدم العناصر بصريًا، أو يرسم ملاحظات توضيحية، أو يرفق لقطات شاشة مع طلبات التعديل. يُستخدم أيضًا عند تحرير المكوّنات حيث يكمّل السياق المكاني (هوية العنصر، مراجع DOM، بيانات التخطيط) التعليمات النصية."
 description_zh: >-
   当用户通过框选元素、画批注或提供截图提出界面修改需求时，只针对被指出的元素做最小化 CSS 或模板改动，保留其余样式与逻辑，避免过度重构。
 examples_zh:
   - "我圈出来的这个按钮颜色太浅了，只改它的样式，别动其他组件"
   - "按这张截图把侧边栏标题字号调小一点，其他布局保持不变"
+examples_ar:
+  - "استخدم الدقة في التعديل البصري لهذه المهمة"
+  - "ساعدني في تطبيق الدقة في التعديل البصري على مشروعي الحالي"
 ---
 
 # Visual Edit Precision

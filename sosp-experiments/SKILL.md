@@ -1,5 +1,6 @@
 ---
 name: "sosp-experiments"
+name_ar: "التجارب في SOSP"
 description: >-
   Use when designing or auditing the evaluation of a SOSP paper — mapping every claim to an experiment, choosing baselines a systems PC will accept as fair, mixing microbenchmarks with end-to-end and failure runs, reporting tails and overheads honestly, and isolating the mechanism the design credits.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - sosp
   - experiments
@@ -15,10 +17,14 @@ examples:
   - Use sosp experiments for this task
   - Help me apply sosp experiments to my current project
 name_zh: "ACM SOSP 实验设计"
+description_ar: "استخدمه عند تصميم أو تدقيق تقييم ورقة SOSP — ربط كل ادعاء بتجربة، واختيار خطوط أساس تقبلها لجنة الأنظمة كعادلة، وخلط القياسات الدقيقة مع التجارب الشاملة وتجارب الفشل، والإبلاغ عن الذيول والأعباء بأمانة، وعزل الآلية التي ينسب إليها التصميم الفضل."
 description_zh: "设计或审计 SOSP 论文的评测：把每条主张映射到实验，选择系统程序委员会认可的公平基线，结合微基准、端到端与故障实验，如实报告尾延迟和开销，并隔离设计所归功的机制。"
 examples_zh:
   - "帮我检查 SOSP 论文每个贡献主张是否都有对应实验支撑"
   - "SOSP 审稿人质疑基线选择和尾延迟报告，帮我重设评测方案"
+examples_ar:
+  - "استخدم التجارب في SOSP لهذه المهمة"
+  - "ساعدني في تطبيق التجارب في SOSP على مشروعي الحالي"
 ---
 
 # SOSP Experiments

@@ -1,5 +1,6 @@
 ---
 name: "jcadcg-topic-selection"
+name_ar: "اختيار الموضوع — JCAD&CG"
 description: >-
   在为《计算机辅助设计与图形学学报》(Journal of Computer-Aided Design & Computer Graphics, JCAD&CG) 选题定位、判断稿件是否落在本刊图形学/CAD 版图、以及在兄弟中文刊之间选择落点时调用。覆盖本刊图像视频处理、可视化与可视分析、CAD/CAE/CAM、VR/AR/MR、三维图形计算与交互等栏目的边界，帮助判断选题的图形/几何增量是否充分、与综合刊《计算机学报》和软件方向《软件学报》如何分工、以及该选研究论文还是综述。适用于动笔前确认选题契合、避免因不符宗旨在初审被退的场景。
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jcadcg
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use jcadcg topic selection for this task
   - Help me apply jcadcg topic selection to my current project
 name_zh: "《计算机辅助设计与图形学学报》选题定位"
+description_ar: "استخدمها عند تحديد موقع الموضوع وتقرير مدى انتماء المخطوطة لخريطة الرسوميات/CAD في Journal of Computer-Aided Design & Computer Graphics (JCAD&CG) واختيار المجلة الشقيقة الصينية المناسبة. تغطي حدود أقسام المجلة: معالجة الصور والفيديو، والتصور والتحليل البصري، وCAD/CAE/CAM، وVR/AR/MR، والحوسبة الرسومية والتفاعل ثلاثي الأبعاد، وتساعد في تقييم كفاية التقدم الرسومي/الهندسي للموضوع، وكيفية التوزيع بين المجلة الشاملة 计算机学报 والمجلة البرمجية 软件学报، وما إذا كان يجب اختيار ورقة بحثية أو مراجعة. مناسبة لتأكيد ملاءمة الموضوع قبل الكتابة وتجنب الرفض في الفحص الأولي لعدم مطابقة النطاق."
 description_zh: "判断稿件是否落在《计算机辅助设计与图形学学报》的图形学与 CAD 版图内，厘清图像视频处理、可视化、CAD/CAE/CAM、VR/AR/MR 和三维图形交互等栏目边界，评估选题的图形与几何增量是否充分，并比较《计算机学报》《软件学报》等兄弟中文刊的落点差异以及研究论文与综述的取舍。"
 examples_zh:
   - "我这个三维重建选题适合投《计算机辅助设计与图形学学报》还是《计算机学报》？"
   - "帮我看这篇可视化分析论文的图形学增量够不够《计算机辅助设计与图形学学报》的门槛"
+examples_ar:
+  - "استخدم اختيار الموضوع — JCAD&CG لهذه المهمة"
+  - "ساعدني في تطبيق اختيار الموضوع — JCAD&CG على مشروعي الحالي"
 ---
 
 # 《计算机辅助设计与图形学学报》选题与栏目定位

@@ -1,17 +1,23 @@
 ---
 name: pr-simplify
+name_ar: "تبسيط طلبات الدمج"
 name_zh: "变更瘦身"
+description_ar: "يبسّط تغييرك الخاص إلى أصغر إصلاح مكتمل. يُستخدم قبل فتح طلب دمج أو قبل دفع إصلاحات كبيرة إليه أو عند الطلب باختصار طلب دمج أو تنظيف الفوضى."
 description: Simplify your own change to its smallest complete fix. Use before opening a PR, before pushing large repairs to one, or when asked to shrink a PR or clean up slop.
 description_zh: "作者对自身变更做瘦身，缩到最小完整修复：开 PR 前、推送大修前、或被要求缩小 PR 清理赘肉时使用；先于评审且不替代评审，只做评审的角色不适用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Shrink this PR to the smallest complete fix"
   - "Simplify my branch before opening the PR"
 examples_zh:
   - "把这个 PR 缩到最小的完整修复"
   - "开 PR 之前先把分支瘦身一遍"
+examples_ar:
+  - "اختصر طلب الدمج هذا إلى أصغر إصلاح مكتمل"
+  - "بسّط فرعي قبل فتح طلب الدمج"
 author: OpenClaw
 version: 1.0.0
 tags:

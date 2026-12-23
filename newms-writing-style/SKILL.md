@@ -1,5 +1,6 @@
 ---
 name: "newms-writing-style"
+name_ar: "أسلوب كتابة NM&S"
 description: >-
   Use when drafting or polishing the prose of a New Media & Society (NM&S) manuscript for an interdisciplinary readership within the ~8,000-word target, using SAGE Harvard referencing. Shapes the writing; it does not generate findings or design the study.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - newms
   - style
@@ -15,10 +17,14 @@ examples:
   - Use newms writing style for this task
   - Help me apply newms writing style to my current project
 name_zh: "《New Media & Society》写作风格"
+description_ar: "استخدمه عند صياغة أو تلميع نثر مخطوطة New Media & Society (NM&S) لجمهور متعدد التخصصات ضمن هدف ~8,000 كلمة، باستخدام مرجعية SAGE Harvard. يشكّل الكتابة؛ ولا يولّد النتائج أو يصمم الدراسة."
 description_zh: "按《New Media & Society》的标准打磨行文：在跨学科读者面前讲清问题、贡献与证据，用 SAGE Harvard 引用格式，并把总篇幅控制在约 8,000 词以内。适合引言起草、消除行话、避免把贡献埋在细节里，或在超字数时做不伤论证的删减。"
 examples_zh:
   - "我的 NM&S 稿子超了 8000 词还被说行话太多，帮我压缩并改得更跨学科"
   - "按 New Media & Society 的引言结构，帮我重写开篇的论证弧线"
+examples_ar:
+  - "استخدم أسلوب كتابة NM&S لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب كتابة NM&S على مشروعي الحالي"
 ---
 
 # Writing Style (newms-writing-style)

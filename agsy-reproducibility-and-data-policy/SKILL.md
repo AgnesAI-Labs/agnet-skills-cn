@@ -1,5 +1,6 @@
 ---
 name: "agsy-reproducibility-and-data-policy"
+name_ar: "قابلية التكرار وسياسة البيانات AgSy"
 description: >-
   Use when preparing the data, code, and model materials for an Agricultural Systems (AgSy) manuscript. AgSy applies Elsevier's research-data policy, which treats software, code, and models as research data — deposit them in a repository and cite/link them, or state why they cannot be shared. Covers model-description standards and exemptions. Prepares the materials; it does not waive requirements.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - agsy
   - reproducibility
@@ -17,10 +19,14 @@ examples:
   - Use agsy reproducibility and data policy for this task
   - Help me apply agsy reproducibility and data policy to my current project
 name_zh: "《Agricultural Systems》数据政策"
+description_ar: "يُستخدم عند إعداد مواد البيانات والشيفرة والنموذج لمخطوطة Agricultural Systems (AgSy). تطبّق AgSy سياسة بيانات البحث لدى Elsevier، التي تعامل البرمجيات والشيفرة والنماذج كبيانات بحث — أودعها في مستودع واستشهد بها/اربطها، أو اذكر سبب تعذّر مشاركتها. يغطي معايير وصف النموذج والإعفاءات. يُعدّ المواد؛ ولا يعفي من المتطلبات."
 description_zh: "准备《Agricultural Systems》论文的数据、代码和模型材料：按 Elsevier 研究数据政策把软件、代码和模型视为研究数据，在仓库中存放并引用链接或说明无法共享的原因，并符合模型描述标准。"
 examples_zh:
   - "AgSy 要求把模型代码当研究数据存档，帮我准备数据和代码的可用性声明"
   - "我的模型有商业许可不能公开，按 Elsevier 政策该怎么写说明？"
+examples_ar:
+  - "استخدم قابلية التكرار وسياسة البيانات AgSy لهذه المهمة"
+  - "ساعدني في تطبيق قابلية التكرار وسياسة البيانات AgSy على مشروعي الحالي"
 ---
 
 # Reproducibility & Data Policy (agsy-reproducibility-and-data-policy)

@@ -1,5 +1,6 @@
 ---
 name: "wsdm-experiments"
+name_ar: "تجارب WSDM"
 description: >-
   Use when designing or auditing the evaluation of a WSDM paper - offline ranking and recommendation metrics with bias controls, temporal-split protocols for interaction logs, baseline selection from recent WSDM/SIGIR/KDD editions, ablations that isolate the mechanism, efficiency reporting, and online-evidence framing.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - wsdm
   - experiments
@@ -15,10 +17,14 @@ examples:
   - Use wsdm experiments for this task
   - Help me apply wsdm experiments to my current project
 name_zh: "WSDM 实验设计"
+description_ar: "يُستخدم عند تصميم أو تدقيق تقييم ورقة WSDM — مقاييس الترتيب والتوصية دون اتصال مع ضوابط التحيز، وبروتوكولات التقسيم الزمني لسجلات التفاعل، واختيار خطوط الأساس من إصدارات WSDM/SIGIR/KDD الحديثة، والاجتثاثات التي تعزل الآلية، والإبلاغ عن الكفاءة، وتأطير الأدلة عبر الإنترنت."
 description_zh: "设计或审查 WSDM 论文的评估：带偏差控制的离线排序与推荐指标、交互日志的时序划分协议、从近期 WSDM/SIGIR/KDD 挑选基线、隔离机制的消融、效率报告与线上证据的组织方式。"
 examples_zh:
   - "帮我审查 WSDM 论文的推荐实验，看有没有时序泄漏和基线过旧的问题"
   - "WSDM 审稿人一定先质疑点击偏差，帮我补偏差控制和消融实验"
+examples_ar:
+  - "استخدم تجارب WSDM لهذه المهمة"
+  - "ساعدني في تطبيق تجارب WSDM على مشروعي الحالي"
 ---
 
 # WSDM Experiments

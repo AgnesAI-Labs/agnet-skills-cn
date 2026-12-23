@@ -1,5 +1,6 @@
 ---
 name: "auditing-terraform-infrastructure-for-security"
+name_ar: "تدقيق Terraform الأمني"
 description: >-
   'Auditing Terraform infrastructure-as-code for security misconfigurations using Checkov, tfsec, Terrascan, and OPA/Rego policies to detect overly permissive IAM policies, public resource exposure, missing encryption, and insecure defaults before cloud deployment. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - terraform
   - infrastructure
@@ -16,10 +18,14 @@ examples:
   - Use auditing terraform infrastructure for security for this task
   - Help me apply auditing terraform infrastructure for security to my current project
 name_zh: "Terraform 基础设施安全审计"
+description_ar: "يدقق البنية التحتية ككود في Terraform بحثًا عن إعدادات أمان مسيئة باستخدام Checkov وtfsec وTerrascan وسياسات OPA/Rego لاكتشاف سياسات IAM المفرطة في السماح والتعرض العام للموارد والتشفير المفقود والإعدادات الافتراضية غير الآمنة قبل النشر السحابي."
 description_zh: "用 Checkov、tfsec、Terrascan 和 OPA/Rego 策略审计 Terraform 基础设施即代码中的安全配置错误，在部署上云前检出过度宽松的 IAM 策略、public 资源暴露、缺失加密和不安全默认项。"
 examples_zh:
   - "把 Checkov 接进 Terraform 的 CI，扫描出公开 S3 桶和过宽 IAM 策略"
   - "用 tfsec 和 Terrascan 检查这份 terraform 计划里的加密和网络暴露问题"
+examples_ar:
+  - "استخدم تدقيق Terraform الأمني لهذه المهمة"
+  - "ساعدني في تطبيق تدقيق Terraform الأمني على مشروعي الحالي"
 ---
 
 # Auditing Terraform Infrastructure for Security

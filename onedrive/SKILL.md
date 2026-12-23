@@ -1,5 +1,6 @@
 ---
 name: onedrive
+name_ar: "OneDrive"
 description: >-
   Manage files and folders in OneDrive and OneDrive for Business via Microsoft
   Graph API. Use when someone asks to "upload to OneDrive", "sync files with
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - onedrive
   - microsoft-365
@@ -23,11 +25,15 @@ examples:
   - Use onedrive for this task
   - Help me apply onedrive to my current project
 name_zh: "OneDrive 文件管理"
+description_ar: "أدر الملفات والمجلدات في OneDrive وOneDrive for Business عبر Microsoft Graph API. استخدمها عندما يطلب المستخدم «الرفع إلى OneDrive» أو «مزامنة الملفات مع OneDrive» أو «مشاركة ملفات OneDrive» أو «إدارة مجلدات OneDrive» أو «تكامل OneDrive API» أو «النسخ الاحتياطي إلى OneDrive» أو «أتمتة إدارة الملفات في OneDrive». يغطي إدارة الملفات (CRUD) والمشاركة والمزامنة والبحث ورفع الملفات الكبيرة والصور المصغرة واستعلامات delta لتتبع التغييرات."
 description_zh: >-
   通过 Microsoft Graph API 管理个人版和商业版 OneDrive 的文件与文件夹，涵盖上传下载、分享权限、搜索、缩略图、大文件断点续传和 delta 变更同步。
 examples_zh:
   - "把本地这个文件夹上传到 OneDrive 并生成一个给外部合作伙伴的分享链接。"
   - "用 delta 查询同步 OneDrive 里的文件变更到本地目录。"
+examples_ar:
+  - "استخدم OneDrive لهذه المهمة"
+  - "ساعدني في تطبيق OneDrive على مشروعي الحالي"
 ---
 
 # OneDrive

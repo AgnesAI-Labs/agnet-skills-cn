@@ -1,5 +1,6 @@
 ---
 name: session-handoff
+name_ar: "تسليم الجلسة"
 description: >-
   Write a handoff document so a fresh session or another agent can pick up
   exactly where this one left off: goal, current state, decisions, next steps
@@ -16,6 +17,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - session
   - handoff
@@ -23,11 +25,15 @@ examples:
   - Use session handoff for this task
   - Help me apply session handoff to my current project
 name_zh: "会话交接与密钥脱敏"
+description_ar: "اكتب مستند تسليم حتى تتمكن جلسة جديدة أو وكيل آخر من المتابعة من حيث توقفت هذه الجلسة بالضبط: الهدف، الحالة الحالية، القرارات، الخطوات التالية، والمهارات التي يجب تحميلها، مع الإشارة إلى الملفات الموجودة بدل نسخها، وحجب الأسرار قبل الحفظ. استخدمه كلما أنهى المستخدم الجلسة، أو انتقل إلى جهاز آخر، أو نفد السياق، أو طلب مستند تسليم أو ملخص «متابعة من حيث توقفنا» أو ضغط المحادثة للمرة القادمة. يُحفظ في موقع يختاره المستخدم في أول تشغيل (مجلد النظام المؤقت أو مجلد المنزل أو .handoff/ لكل مشروع) ويمكنه تحميل أحدث مستند تسليم تلقائيًا عند بدء الجلسة التالية."
 description_zh: >-
   生成交接文档，让新会话或另一个智能体准确接续工作：包含目标、当前状态、关键决策、下一步和应加载的技能，引用已有文件而非复制内容，并在保存前脱敏密钥。
 examples_zh:
   - "我要结束这次会话了，写一份交接文档方便明天继续"
   - "把当前进度整理成交接摘要，标出下一步该做什么"
+examples_ar:
+  - "استخدم تسليم الجلسة لهذه المهمة"
+  - "ساعدني في تطبيق تسليم الجلسة على مشروعي الحالي"
 ---
 
 # Handoff

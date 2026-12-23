@@ -1,5 +1,6 @@
 ---
 name: "icdt-experiments"
+name_ar: "أدلة ICDT"
 description: >-
   Use when deciding what counts as evidence for an ICDT (International Conference on Database Theory) result — matching-bound complexity analysis as the primary evidence, worked examples and counterexamples that establish separations, and, only for papers with an algorithmic contribution, a proportional and honestly-scoped experimental evaluation that does not pretend to be the contribution.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - icdt
   - experiments
@@ -15,10 +17,14 @@ examples:
   - Use icdt experiments for this task
   - Help me apply icdt experiments to my current project
 name_zh: "ICDT 实验设计"
+description_ar: "استخدمه عند تحديد ما يُعد دليلًا لنتيجة ICDT (International Conference on Database Theory) — تحليل تعقيد الحدود المطابقة كدليل أساسي، وأمثلة مشروحة وأمثلة مضادة تثبت الفصل، وفقط للأوراق ذات المساهمة الخوارزمية، تقييم تجريبي متناسب ومحدود النطاق بأمانة لا يتظاهر بأنه المساهمة."
 description_zh: "判断 ICDT 论文需要何种证据：以匹配上下界的复杂性分析为主要证据，用构造实例与反例建立分离，只有带真实算法贡献的论文才需要比例适度、范围诚实的实验评估，且实验不应冒充主要贡献。"
 examples_zh:
   - "我的 ICDT 论文是纯理论结果，需要加一节实验吗？"
   - "ICDT 审稿人希望看到算法实验，我该补多少实验才不算喧宾夺主？"
+examples_ar:
+  - "استخدم أدلة ICDT لهذه المهمة"
+  - "ساعدني في تطبيق أدلة ICDT على مشروعي الحالي"
 ---
 
 # ICDT Experiments

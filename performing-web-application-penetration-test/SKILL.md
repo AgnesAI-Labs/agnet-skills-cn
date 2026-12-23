@@ -1,5 +1,6 @@
 ---
 name: "performing-web-application-penetration-test"
+name_ar: "اختبار اختراق تطبيقات الويب"
 description: >-
   'Performs systematic security testing of web applications following the OWASP Web Security Testing Guide (WSTG) methodology to identify vulnerabilities in authentication, authorization, input validation, session management, and business logic. The tester uses Burp Suite as the primary interception proxy alongside manual testing techniques to find flaws that automated scanners miss. Activates for requests involving web app pentest, OWASP testing, application security assessment, or web vulnerability testing. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - web
   - application
@@ -17,10 +19,14 @@ examples:
   - Use performing web application penetration test for this task
   - Help me apply performing web application penetration test to my current project
 name_zh: "Web 应用渗透测试"
+description_ar: "ينفّذ اختبارًا أمنيًا منهجيًا لتطبيقات الويب وفق منهجية OWASP Web Security Testing Guide (WSTG) لتحديد الثغرات في المصادقة والتفويض والتحقق من المدخلات وإدارة الجلسات ومنطق العمل. يستخدم المختبر Burp Suite كوكيل اعتراض رئيسي إلى جانب تقنيات الاختبار اليدوي لإيجاد العيوب التي تفوتها الماسحات الآلية. يُفعَّل للطلبات المتعلقة باختبار اختراق تطبيقات الويب، أو اختبار OWASP، أو تقييم أمن التطبيقات، أو اختبار ثغرات الويب."
 description_zh: "按 OWASP Web 安全测试指南（WSTG）方法系统测试 Web 应用的认证、授权、输入校验、会话管理和业务逻辑，以 Burp Suite 为主配合手工测试，发现自动扫描器找不到的漏洞。"
 examples_zh:
   - "按 OWASP WSTG 给我这个后台做一次 Web 渗透测试"
   - "帮我测一下这个应用在认证和会话管理上有没有漏洞，Burp 已经配好"
+examples_ar:
+  - "استخدم اختبار اختراق تطبيقات الويب لهذه المهمة"
+  - "ساعدني في تطبيق اختبار اختراق تطبيقات الويب على مشروعي الحالي"
 ---
 # Performing Web Application Penetration Test
 

@@ -1,5 +1,6 @@
 ---
 name: "ase-workflow"
+name_ar: "سير عمل ASE"
 description: >-
   Use when planning an ASE (IEEE/ACM Automated Software Engineering) research-track campaign backward from the deadline, through abstract registration, the double-anonymous submission, the early-rejection gate, rebuttal, the criteria-bound revision round, artifact evaluation, and the camera-ready in both IEEE Xplore and the ACM Digital Library.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ase
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use ase workflow for this task
   - Help me apply ase workflow to my current project
 name_zh: "ASE 投稿流程"
+description_ar: "يُستخدم عند التخطيط لحملة مسار البحث في ASE (IEEE/ACM Automated Software Engineering) بالرجوع من الموعد النهائي، عبر تسجيل الملخص والتقديم مزدوج إخفاء الهوية وبوابة الرفض المبكر والرد وجولة المراجعة المقيّدة بالمعايير وتقييم المصنوعات والنسخة النهائية في IEEE Xplore وACM Digital Library."
 description_zh: "从截止日期倒排 ASE 研究轨道全程：摘要注册、双匿名投稿、早期拒稿门槛、审稿回复、按标准评审的修订轮、产物评估，以及 IEEE Xplore 和 ACM 数字图书馆双平台的最终版，帮助安排每一步时间。"
 examples_zh:
   - "帮我从 ASE 2027 的截稿日倒排整个投稿、rebuttal 到 camera-ready 的时间线"
   - "ASE 的早期拒稿、修订轮和产物评估分别发生在什么时候，该怎么排期？"
+examples_ar:
+  - "استخدم سير عمل ASE لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل ASE على مشروعي الحالي"
 ---
 
 # ASE Workflow

@@ -1,5 +1,6 @@
 ---
 name: whisper
+name_ar: "نموذج Whisper"
 description: >-
   OpenAI's general-purpose speech recognition model. Supports 99 languages,
   transcription, translation to English, and language identification. Six model
@@ -12,6 +13,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - whisper
   - speech recognition
@@ -23,11 +25,15 @@ examples:
   - Use whisper for this task
   - Help me apply whisper to my current project
 name_zh: "Whisper 语音识别"
+description_ar: "نموذج التعرّف على الكلام العام من OpenAI. يدعم 99 لغة، والنسخ، والترجمة إلى الإنجليزية، وتحديد اللغة. ستة أحجام نماذج من tiny (39M معامل) إلى large (1550M معامل). يُستخدم لتحويل الكلام إلى نص، أو نسخ الندوات الصوتية، أو معالجة صوت متعدد اللغات. الأفضل للتعرف التلقائي على الكلام القوي متعدد اللغات."
 description_zh: >-
   OpenAI 开源的多语言语音识别模型，支持 99 种语言转写、翻译为英文和语种识别，覆盖从 tiny 到 large 六种模型尺寸，适合播客、会议和嘈杂音频转写。
 examples_zh:
   - "用 Whisper 把这期播客转写成带时间戳的文本"
   - "帮我把这段中文会议录音转成英文并标注语种"
+examples_ar:
+  - "استخدم نموذج Whisper لهذه المهمة"
+  - "ساعدني في تطبيق نموذج Whisper على مشروعي الحالي"
 ---
 
 # Whisper - Robust Speech Recognition

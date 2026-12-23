@@ -1,5 +1,6 @@
 ---
 name: "sf-tables-figures"
+name_ar: "الجداول والأشكال لمجلة Social Forces"
 description: >-
   Use when building tables and figures for a Social Forces (SF) manuscript. SF imposes a hard limit of 10 tables and figure panels and a 10-page supplementary-materials cap, so exhibits must be selected and consolidated deliberately. Designs and rations exhibits; it does not run the analysis.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - sf
   - tables
@@ -16,10 +18,14 @@ examples:
   - Use sf tables figures for this task
   - Help me apply sf tables figures to my current project
 name_zh: "《Social Forces》图表制作"
+description_ar: "يُستخدم عند إعداد الجداول والأشكال لمخطوطة Social Forces (SF). تفرض SF حدًا صارمًا قدره 10 جداول وألواح أشكال والمواد التكميلية بحد 10 صفحات، لذا يجب اختيار المعروضات وتوحيدها بتمعّن. يصمم المعروضات ويوزّع حصصها ولا ينفذ التحليل."
 description_zh: "为《Social Forces》稿件设计并精简表格与图形，在最多10个表格和图形面板、补充材料10页上限的硬约束下刻意取舍与合并展示内容。"
 examples_zh:
   - "我有8张表和6张图，按 Social Forces 的10面板上限怎么合并？"
   - "帮我精简《社会力量》论文的图表，让每个 exhibit 都服务核心论证"
+examples_ar:
+  - "استخدم الجداول والأشكال لمجلة Social Forces لهذه المهمة"
+  - "ساعدني في تطبيق الجداول والأشكال لمجلة Social Forces على مشروعي الحالي"
 ---
 
 # Tables & Figures (sf-tables-figures)

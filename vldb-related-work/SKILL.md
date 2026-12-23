@@ -1,5 +1,6 @@
 ---
 name: "vldb-related-work"
+name_ar: "الأعمال ذات الصلة في PVLDB"
 description: >-
   Use when positioning a PVLDB submission against prior literature, covering the deep database canon back to the 1980s VLDB proceedings, the SIGMOD/ICDE/CIDR neighborhood, concurrent work under rolling monthly deadlines, industrial and open-source systems as citable prior art, and overlap declarations for extended versions.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - vldb
   - related
@@ -16,10 +18,14 @@ examples:
   - Use vldb related work for this task
   - Help me apply vldb related work to my current project
 name_zh: "VLDB 相关工作"
+description_ar: "يُستخدم عند تحديد موقع تقديم إلى PVLDB مقابل الأدبيات السابقة، ويغطي متن قواعد البيانات العميق وصولًا إلى وقائع VLDB في الثمانينيات، ومحيط SIGMOD/ICDE/CIDR، والأعمال المتزامنة في ظل المواعيد الشهرية المتجددة، والأنظمة الصناعية ومفتوحة المصدر بوصفها أعمالًا سابقة قابلة للاستشهاد، وتصريحات التداخل للنسخ الموسّعة."
 description_zh: "在写作前对 VLDB 稿件的新颖性做压力测试：回溯 1980 年代以来的数据库经典文献、SIGMOD/ICDE/CIDR 周边工作、滚动月截稿下的同期研究，把工业和开源系统作为可引用的先前工作，并处理扩展版本的重复声明。"
 examples_zh:
   - "帮我审计 VLDB 论文有没有重复造轮子，从 1980 年代数据库经典文献开始查"
   - "这篇 PVLDB 投稿扩展自之前的会议论文，重叠声明该怎么写？"
+examples_ar:
+  - "استخدم الأعمال ذات الصلة في PVLDB لهذه المهمة"
+  - "ساعدني في تطبيق الأعمال ذات الصلة في PVLDB على مشروعي الحالي"
 ---
 
 # VLDB Related Work

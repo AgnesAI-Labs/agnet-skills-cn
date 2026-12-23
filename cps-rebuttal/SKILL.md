@@ -1,5 +1,6 @@
 ---
 name: "cps-rebuttal"
+name_ar: "الرد في CPS"
 description: >-
   Use when responding to a Comparative Political Studies (CPS) revise-and-resubmit decision — structuring the response letter to multiple anonymous reviewers and the editor. Plans the revision and response; it does not fabricate results or relitigate the decision.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cps
   - rebuttal
@@ -15,10 +17,14 @@ examples:
   - Use cps rebuttal for this task
   - Help me apply cps rebuttal to my current project
 name_zh: "《Comparative Political Studies》审稿回复"
+description_ar: "استخدمه عند الرد على قرار مراجعة وإعادة تقديم في Comparative Political Studies (CPS) — هيكلة خطاب الرد لمراجعين مجهولين متعددين والمحرر. يخطط المراجعة والرد؛ ولا يختلق النتائج أو يعيد التقاضي حول القرار."
 description_zh: "针对 Comparative Political Studies 的 revise-and-resubmit 写给多位匿名审稿人和编辑的回复信，逐条回应、标明修订位置，并围绕比较杠杆、竞争解释、跨案例测量和推断展开。"
 examples_zh:
   - "收到 CPS 的 R&R，帮我写给审稿人和编辑的逐条回复信"
   - "帮我规划 CPS 修改，并确保回复信能让编辑核对每处改动"
+examples_ar:
+  - "استخدم الرد في CPS لهذه المهمة"
+  - "ساعدني في تطبيق الرد في CPS على مشروعي الحالي"
 ---
 
 # Rebuttal & R&R Response (cps-rebuttal)

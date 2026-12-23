@@ -1,5 +1,6 @@
 ---
 name: "jpube-data-analysis"
+name_ar: "تحليل البيانات في JPubE"
 description: >-
   Use when handling the empirical analysis for a Journal of Public Economics (JPubE) manuscript — administrative tax/transfer/health/register data, elasticity and bunching estimation, sufficient-statistics and MVPF calculations, heterogeneity, and robustness. Executes the analysis plan; for the causal design itself use jpube-identification-strategy.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jpube
   - data
@@ -16,10 +18,14 @@ examples:
   - Use jpube data analysis for this task
   - Help me apply jpube data analysis to my current project
 name_zh: "《Journal of Public Economics》数据分析"
+description_ar: "استخدم هذه المهارة عند إجراء التحليل التجريبي لمخطوطة مجلة الاقتصاد العام (JPubE) — بيانات الضرائب والتحويلات والصحة والسجلات الإدارية، وتقدير المرونات والتكتّل، وحسابات الإحصاءات الكافية وMVPF، وعدم التجانس، والمتانة. تنفّذ خطة التحليل؛ أما للتصميم السببي نفسه فاستخدم jpube-identification-strategy."
 description_zh: "执行 JPubE 稿件的实证分析：行政税收、转移支付、医疗等登记数据，弹性与聚束估计，充分统计量和 MVPF 计算，以及异质性与稳健性。按既定识别方案跑分析，不负责设计因果识别本身。"
 examples_zh:
   - "帮我把税务登记数据算出的弹性换算成 MVPF 和福利影响"
   - "我的 JPubE 论文用行政数据做了聚束估计，帮我补异质性和公开数据限制下的稳健性"
+examples_ar:
+  - "استخدم تحليل البيانات في JPubE لهذه المهمة"
+  - "ساعدني في تطبيق تحليل البيانات في JPubE على مشروعي الحالي"
 ---
 
 # Data Analysis (jpube-data-analysis)

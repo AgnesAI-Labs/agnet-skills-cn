@@ -1,17 +1,23 @@
 ---
 name: cost-tracking
+name_ar: "تتبع التكاليف"
 name_zh: "Claude 成本追踪"
+description_ar: "يتتبع ويبلّغ عن استخدام رموز Claude Code والإنفاق والميزانية من قاعدة بيانات تتبع التكاليف المحلية. استخدمه عند السؤال عن التكلفة أو الإنفاق أو الاستخدام أو الرموز أو الميزانية أو تفصيل التكلفة حسب المشروع أو الأداة أو الجلسة أو التاريخ."
 description: ローカルのコスト追跡データベースからClaude Codeのトークン使用量、支出、予算を追跡・レポートします。コスト、支出、使用量、トークン、予算、またはプロジェクト、ツール、セッション、日付によるコスト内訳について質問する場合に使用します。
 description_zh: "从本地成本追踪数据库（SQLite）分析 Claude Code 的 token 用量、支出与预算，可按项目、工具、会话和日期拆分。需要已装成本追踪 hook 并写入 usage.db。想查花销时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "How much have I spent this month?"
   - "Break down my token usage by project"
 examples_zh:
   - "这个月我花了多少钱？"
   - "按项目拆分一下我的 token 用量"
+examples_ar:
+  - "كم أنفقت هذا الشهر؟"
+  - "فصّل استخدام رموزي حسب المشروع"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

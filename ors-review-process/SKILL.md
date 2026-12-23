@@ -1,5 +1,6 @@
 ---
 name: "ors-review-process"
+name_ar: "عملية مراجعة ORS"
 description: >-
   Use when navigating the Operations Research (OR) editorial process — the departmental area-editor routing, the soft double-anonymous model with asymmetric transparency, decision types, and how to read a decision letter from the handling Area Editor. Explains how review works and how to read a decision; it does not draft the response (ors-rebuttal) or run the preflight (ors-submission).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ors
   - review
@@ -16,10 +18,14 @@ examples:
   - Use ors review process for this task
   - Help me apply ors review process to my current project
 name_zh: "《Operations Research》审稿流程"
+description_ar: "استخدمه عند التعامل مع العملية التحريرية في Operations Research (OR) — توجيه المحرر الإقليمي بحسب القسم، والنموذج شبه مزدوج التعمية مع شفافية غير متماثلة، وأنواع القرارات، وكيفية قراءة خطاب قرار من المحرر الإقليمي المسؤول. يشرح آلية المراجعة وقراءة القرار؛ ولا يصوغ الرد (ors-rebuttal) ولا يشغّل الفحص المسبق (ors-submission)."
 description_zh: "解读《Operations Research》的编辑与评审机制：INFORMS 按领域分流给领域编辑、软双盲下作者与审稿人可见性不对称、决定类型，以及如何读懂处理领域编辑的决定信并规划下一步。"
 examples_zh:
   - "Operations Research 决定信来了，帮我看懂各角色和这些意见意味着什么"
   - "我想了解 OR 投稿后谁会看到我的身份、哪些审稿人名字我能看到"
+examples_ar:
+  - "استخدم عملية مراجعة ORS لهذه المهمة"
+  - "ساعدني في تطبيق عملية مراجعة ORS على مشروعي الحالي"
 ---
 
 # Review Process (ors-review-process)

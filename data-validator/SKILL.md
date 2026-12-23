@@ -1,5 +1,6 @@
 ---
 name: data-validator
+name_ar: "مدقق البيانات"
 description: >-
   Validate data quality in CSV, JSON, and database exports by checking for
   missing values, type mismatches, duplicates, outliers, and schema violations.
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - data-quality
   - validation
@@ -23,11 +25,15 @@ examples:
   - Use data validator for this task
   - Help me apply data validator to my current project
 name_zh: "数据验证器"
+description_ar: "تحقق من جودة البيانات في CSV وJSON وتصديرات قواعد البيانات بفحص القيم المفقودة وعدم تطابق الأنواع والتكرارات والقيم الشاذة وانتهاكات المخطط. استخدمه عند بناء خطوط ETL، أو تدقيق استيراد البيانات، أو فحص حداثة البيانات، أو ضمان عقود البيانات بين الفرق. كلمات التشغيل: data quality، validation، null values، duplicates، schema check، data contract، ETL، pipeline، data drift."
 description_zh: >-
   对 CSV、JSON 和数据库导出数据做全面质量校验，检查缺失值、类型不匹配、重复记录、异常值和 schema 违规，并生成通过/失败报告与修复建议，适合 ETL 管道和数据导入审计。
 examples_zh:
   - "校验这份 customers_export.csv，看看有没有重复和空值并出报告"
   - "在数据导入前跑一遍校验，检查字段类型和 schema 是否匹配"
+examples_ar:
+  - "استخدم مدقق البيانات لهذه المهمة"
+  - "ساعدني في تطبيق مدقق البيانات على مشروعي الحالي"
 ---
 
 # Data Validator

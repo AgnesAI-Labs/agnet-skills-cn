@@ -1,5 +1,6 @@
 ---
 name: "uai-writing-style"
+name_ar: "أسلوب الكتابة في UAI"
 description: >-
   Use when revising a UAI manuscript for probabilistic-inference readers, enforcing precise notation for distributions, graphs, and interventions, explicit assumption and identifiability statements, an 8-page main part that carries the whole argument while proofs sit in the appendix, and claims calibrated to what the theory and experiments show.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - uai
   - style
@@ -15,10 +17,14 @@ examples:
   - Use uai writing style for this task
   - Help me apply uai writing style to my current project
 name_zh: "UAI 写作规范"
+description_ar: "يُستخدم عند تنقيح مخطوطة UAI لقرّاء الاستدلال الاحتمالي، مع فرض ترميز دقيق للتوزيعات والرسوم والتدخلات وبيانات صريحة للافتراضات وقابلية التحديد، وجزء رئيسي من 8 صفحات يحمل الحجة كاملة بينما تبقى البراهين في الملحق، وادعاءات معايرة بما تُظهره النظرية والتجارب."
 description_zh: "按概率推断读者的阅读习惯修改 UAI 稿件：分布、图与干预的记号要精确一致，假设与可识别性声明要明确；8 页正文需独立承载完整论证，证明放附录，所有论断都要与理论和实验结果相称。"
 examples_zh:
   - "帮我检查 UAI 稿件的概率记号、假设和可识别性表述是否清楚一致"
   - "我的 UAI 论文正文 8 页放不下，怎么把证明移到附录又保住主线论证？"
+examples_ar:
+  - "استخدم أسلوب الكتابة في UAI لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب الكتابة في UAI على مشروعي الحالي"
 ---
 
 # UAI Writing Style

@@ -1,5 +1,6 @@
 ---
 name: "mathfin-submission"
+name_ar: "تقديم التمويل الرياضي"
 description: >-
   Use when running the final Mathematical Finance submission preflight through Wiley Research Exchange, including LaTeX source, compiled PDF, supplementary files, classifications, data availability statement, and single-blind review considerations.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - mathfin
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use mathfin submission for this task
   - Help me apply mathfin submission to my current project
 name_zh: "《Mathematical Finance》投稿检查"
+description_ar: "استخدمه عند تشغيل فحص ما قبل التقديم النهائي لمجلة Mathematical Finance عبر Wiley Research Exchange، بما يشمل مصدر LaTeX وPDF المترجم والملفات التكميلية والتصنيفات وبيان توفر البيانات واعتبارات المراجعة أحادية التعمية."
 description_zh: "在 Wiley Research Exchange 提交 Mathematical Finance 前的最终预检，包括 LaTeX 源文件、编译好的 PDF、补充文件、分类号、数据可用性声明，以及单盲评审下作者信息的处理。"
 examples_zh:
   - "稿件要交 Mathematical Finance 了，帮我跑一遍 Wiley Research Exchange 上传预检"
   - "帮我检查 LaTeX 源文件、附录和分类号是否满足该刊要求"
+examples_ar:
+  - "استخدم تقديم التمويل الرياضي لهذه المهمة"
+  - "ساعدني في تطبيق تقديم التمويل الرياضي على مشروعي الحالي"
 ---
 
 # Submission Preflight (mathfin-submission)

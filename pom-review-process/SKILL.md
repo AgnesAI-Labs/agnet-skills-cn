@@ -1,5 +1,6 @@
 ---
 name: "pom-review-process"
+name_ar: "عملية مراجعة POM"
 description: >-
   Use when understanding or planning for Production and Operations Management (POM) review — Department Editor screening, double-blind review, the rigor-and-practice evaluation, and the strict no-resubmission-after-rejection rule. Explains the process and reads decisions; it does not draft the response (pom-rebuttal).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - pom
   - review
@@ -16,10 +18,14 @@ examples:
   - Use pom review process for this task
   - Help me apply pom review process to my current project
 name_zh: "《Production and Operations Management》审稿流程"
+description_ar: "يُستخدم لفهم مراجعة Production and Operations Management (POM) أو التخطيط لها — فرز محرر القسم، والمراجعة المزدوجة المجهولة، وتقييم الصرامة والممارسة، وقاعدة عدم إعادة التقديم بعد الرفض الصارمة. يشرح العملية ويقرأ القرارات؛ ولا يصوغ الرد (pom-rebuttal)."
 description_zh: "解释《Production and Operations Management》（POM）的评审机制：按 Department 由部门编辑从筛选到终审全程负责、双盲评审、对严谨性与实践相关性的双重考核，以及拒稿后不得重投的严格规定。只解读流程与决定信，不起草回复。"
 examples_zh:
   - "POM 拒稿后还能重新投吗？帮我解释它的审稿流程和规则"
   - "我收到 POM 的决定信，帮我读懂部门编辑的意思和下一步"
+examples_ar:
+  - "استخدم عملية مراجعة POM لهذه المهمة"
+  - "ساعدني في تطبيق عملية مراجعة POM على مشروعي الحالي"
 ---
 
 # Review Process (pom-review-process)

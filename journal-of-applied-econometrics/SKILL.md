@@ -1,5 +1,6 @@
 ---
 name: "journal-of-applied-econometrics"
+name_ar: "مجلة القياس الاقتصادي التطبيقي (JAE)"
 description: >-
   Use when targeting Journal of Applied Econometrics (JAE) or deciding whether an applied-econometric manuscript that brings methods to a substantive economic question fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - applied
@@ -16,10 +18,14 @@ examples:
   - Use journal of applied econometrics for this task
   - Help me apply journal of applied econometrics to my current project
 name_zh: "《Journal of Applied Econometrics》期刊匹配"
+description_ar: "استخدم هذه المهارة عند الاستهداف إلى Journal of Applied Econometrics (JAE) أو تقرير مدى ملاءمة مخطوطة قياس اقتصادي تطبيقي تجلب الأساليب إلى سؤال اقتصادي جوهري لهذه المنصة. ترمّز ملاءمة المجلة والتأطير ومعيار المنهج والأدلة والأسلوب الداخلي وإعادة الفحص الرسمي للتقديم واستدلالات الرفض المكتبي."
 description_zh: "《Journal of Applied Econometrics》（JAE）偏好把计量方法用到实质经济问题、数据丰富且可复现的实证工作，并设有数据存档；该技能用来评估稿件是否适合本刊，是方法用得漂亮的应用研究，还是能在真实应用中证明有用的新方法，而非纯计量理论。"
 examples_zh:
   - "我的论文把一种新估计量用到劳动力市场数据上，适合投 Journal of Applied Econometrics 吗"
   - "帮我把这篇实证计量论文按《应用计量经济学杂志》看重的应用贡献和数据可复现性重写框架"
+examples_ar:
+  - "استخدم مجلة القياس الاقتصادي التطبيقي (JAE) لهذه المهمة"
+  - "ساعدني في تطبيق مجلة القياس الاقتصادي التطبيقي (JAE) على مشروعي الحالي"
 ---
 
 # Journal of Applied Econometrics (journal-of-applied-econometrics)

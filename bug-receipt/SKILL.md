@@ -1,17 +1,23 @@
 ---
 name: bug-receipt
+name_ar: "إيصال الخطأ"
 name_zh: "Bug 回执"
+description_ar: "يغلق العيوب والحوادث بإيصال BUG RECEIPT وحالة VERIFIED أو PARTIAL أو BLOCKED بعد التشخيص أو الإصلاح أو الاستعادة."
 description: Close defects and incidents with a BUG RECEIPT and VERIFIED, PARTIAL, or BLOCKED status after diagnosis, repair, or recovery.
 description_zh: "在诊断、修复或恢复之后，以 BUG RECEIPT 回执收尾缺陷与事故，状态为 VERIFIED、PARTIAL 或 BLOCKED，无论用户是否点名该格式都完整输出。关闭 bug 时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Close out this bug with a receipt"
   - "Verify the fix and issue the receipt"
 examples_zh:
   - "用回执格式关闭这个 bug"
   - "验证修复后出一份回执"
+examples_ar:
+  - "أغلق هذا الخطأ بإيصال"
+  - "تحقق من الإصلاح وأصدر الإيصال"
 author: GitHub
 version: 1.4.1
 tags:

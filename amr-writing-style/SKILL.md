@@ -1,5 +1,6 @@
 ---
 name: "amr-writing-style"
+name_ar: "أسلوب الكتابة AMR"
 description: >-
   Use when polishing the prose and structure of an Academy of Management Review (AMR) manuscript to AOM house style and an argument-driven voice. Late-stage polish; it does NOT build theory or check logic — do those first with amr-theory-development and amr-data-analysis.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - amr
   - style
@@ -15,10 +17,14 @@ examples:
   - Use amr writing style for this task
   - Help me apply amr writing style to my current project
 name_zh: "《Academy of Management Review》写作规范"
+description_ar: "يُستخدم عند صقل نثر وبنية مخطوطة Academy of Management Review (AMR) وفق أسلوب AOM الداخلي وصوت مدفوع بالحجة. صقل متأخر؛ ولا يبني النظرية أو يفحص المنطق — افعل ذلك أولًا بـ amr-theory-development وamr-data-analysis."
 description_zh: "按 AOM 体例和以论证为驱动的行文打磨 AMR 理论稿件的语言与结构，让全文朝贡献推进，避免读起来像文献综述或随笔；应在理论与逻辑定稿之后进行。"
 examples_zh:
   - "我的 AMR 理论稿读起来像文献综述，帮我按 AOM 体例改成论证驱动的写法"
   - "帮我把 AMR 稿件各章节的行文衔接和结构理顺，让论证指向贡献"
+examples_ar:
+  - "استخدم أسلوب الكتابة AMR لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب الكتابة AMR على مشروعي الحالي"
 ---
 
 # Writing Style: AOM House Style, Argument-Driven Prose (amr-writing-style)

@@ -1,5 +1,6 @@
 ---
 name: "ajs-literature-positioning"
+name_ar: "تحديد موقع الأدبيات AJS"
 description: >-
   Use when positioning an American Journal of Sociology (AJS) manuscript within the literature so it reads as in dialogue with current sociology. AJS reviewers are assigned by readers who locate the paper's substantive area and method, and the journal prizes engagement with live theoretical debates. Maps the conversation; it does not write the literature review.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ajs
   - literature
@@ -16,10 +18,14 @@ examples:
   - Use ajs literature positioning for this task
   - Help me apply ajs literature positioning to my current project
 name_zh: "《American Journal of Sociology》文献定位"
+description_ar: "يُستخدم عند تحديد موقع مخطوطة American Journal of Sociology (AJS) في الأدبيات بحيث تُقرأ كحوار مع علم الاجتماع الراهن. يُعيَّن محكّمو AJS من قِبَل قرّاء يحددون المجال الموضوعي للورقة ومنهجها، وتقدّر المجلة التفاعل مع النقاشات النظرية الحية. يرسم خريطة الحوار؛ ولا يكتب مراجعة الأدبيات."
 description_zh: "帮助把 AJS 稿件放进当下社会学的理论对话中，应对编辑和匿名审稿人依据实质领域与方法分配审稿的机制，理清论文在活跃理论争论中的位置和贡献。"
 examples_zh:
   - "我的文献综述像流水账，帮我按 AJS 的偏好重构成参与社会学理论争论的定位"
   - "帮我找出这篇论文属于哪场社会学对话，并说明它相对哪些学者推进了一步"
+examples_ar:
+  - "استخدم تحديد موقع الأدبيات AJS لهذه المهمة"
+  - "ساعدني في تطبيق تحديد موقع الأدبيات AJS على مشروعي الحالي"
 ---
 
 # Literature Positioning (ajs-literature-positioning)

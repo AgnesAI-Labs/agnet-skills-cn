@@ -1,5 +1,6 @@
 ---
 name: "ecopol-topic-selection"
+name_ar: "اختيار موضوع Economic Policy"
 description: >-
   Use when judging whether a topic is a timely, important policy question the Economic Policy (EP) Panel would commission and want to debate. Tests Panel-worthiness and policy timeliness; it does not invent evidence or citations.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ecopol
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use ecopol topic selection for this task
   - Help me apply ecopol topic selection to my current project
 name_zh: "《Economic Policy》选题定位"
+description_ar: "استخدمها عند تقرير ما إذا كان الموضوع سؤال سياسات مهمًا وفي حينه قد تكلّفه لجنة Economic Policy (EP) وترغب في مناقشته. تختبر جدارة اللجنة وفي حينه السياسي؛ ولا تختلق أدلة أو استشهادات."
 description_zh: "判断一个选题是否是 Economic Policy 政策小组愿意约稿并公开辩论的及时重要政策问题：检验政策时效性、政策制定者面对的真实决策以及学术与政策讨论人的兴趣，而非只让同行觉得有趣。"
 examples_zh:
   - "这个题目适合向 Economic Policy 提案吗，还是只是穿了政策外衣的领域期刊论文？"
   - "帮我评估这个欧洲政策议题是否够及时重要、能吸引 Economic Policy 的两位讨论人"
+examples_ar:
+  - "استخدم اختيار موضوع Economic Policy لهذه المهمة"
+  - "ساعدني في تطبيق اختيار موضوع Economic Policy على مشروعي الحالي"
 ---
 
 # Topic Selection (ecopol-topic-selection)

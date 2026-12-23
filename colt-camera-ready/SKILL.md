@@ -1,5 +1,6 @@
 ---
 name: "colt-camera-ready"
+name_ar: "نسخة COLT النهائية"
 description: >-
   Use when converting an accepted COLT (Conference on Learning Theory) paper into its PMLR proceedings version, covering de-anonymization, acknowledgements and funding restoration, appendix consolidation into the archival PDF, PMLR volume metadata and BibTeX hygiene, rebuttal-promised edits, and presentation logistics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - colt
   - camera
@@ -16,10 +18,14 @@ examples:
   - Use colt camera ready for this task
   - Help me apply colt camera ready to my current project
 name_zh: "COLT 最终版准备"
+description_ar: "استخدمه عند تحويل ورقة COLT (Conference on Learning Theory) المقبولة إلى نسخة وقائع PMLR، ويغطي إلغاء الإخفاء واستعادة الشكر والتمويل ودمج الملحق في PDF الأرشيفي وبيانات مجلد PMLR ونظافة BibTeX والتعديلات الموعودة في الرد وترتيبات العرض."
 description_zh: "指导 COLT 录用论文转为 PMLR 论文集版本：去匿名、恢复致谢与资助、把附录合并进归档 PDF、核对 PMLR 卷元数据和 BibTeX、落实审稿回复承诺的修改并准备会议报告。"
 examples_zh:
   - "COLT 论文录用了，帮我按 PMLR 要求准备 camera-ready 的附录合并和元数据"
   - "帮我核对 COLT camera-ready 的作者信息、资助致谢和 BibTeX 条目"
+examples_ar:
+  - "استخدم نسخة COLT النهائية لهذه المهمة"
+  - "ساعدني في تطبيق نسخة COLT النهائية على مشروعي الحالي"
 ---
 
 # COLT Camera Ready

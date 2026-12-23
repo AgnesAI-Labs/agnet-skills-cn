@@ -1,5 +1,6 @@
 ---
 name: "journal-of-management"
+name_ar: "دليل التقديم إلى مجلة الإدارة (管理学刊)"
 description: >-
   Use when targeting 《管理学刊》(Journal of Management — 新乡学院与中国社会主义经济规律系统研究会主办的经济与管理类双月刊, 2009 年改刊, CSSCI/北大核心) or deciding whether a Chinese econ/management manuscript fits this venue. Encodes the journal's fit, framing, double-blind review timeline, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - management
@@ -15,10 +17,14 @@ examples:
   - Use journal of management for this task
   - Help me apply journal of management to my current project
 name_zh: "《管理学刊》期刊匹配"
+description_ar: "استخدم هذه المهارة عند استهداف 《管理学刊》 (Journal of Management — مجلة تصدر كل شهرين في الاقتصاد والإدارة تصدرها كلية شينشيانغ وجمعية أبحاث نظام القوانين الاقتصادية الاشتراكية الصينية، أُعيد إطلاقها عام 2009، ومصنفة CSSCI/نواة بكين) أو عند تحديد ما إذا كانت مخطوطة اقتصادية/إدارية صينية تناسب هذه المجلة. تضمّن ملاءمة المجلة، وصياغة الإطار، والجدول الزمني للتحكيم المزدوج المجهول، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، ومبادئ الرفض المكتبي."
 description_zh: "判断经济与管理交叉稿件是否适合《管理学刊》，该刊由新乡学院等主办、属 CSSCI 与北大核心，偏经济学和制度视角下的管理与发展问题，提醒勿与《管理学报》《中国管理科学》混淆，并给出双盲审稿周期和投稿前核对。"
 examples_zh:
   - "这篇制度经济学视角的管理稿适合投《管理学刊》吗？"
   - "投稿前确认《管理学刊》和《管理学报》《中国管理科学》的区别"
+examples_ar:
+  - "استخدم دليل التقديم إلى مجلة الإدارة (管理学刊) لهذه المهمة"
+  - "ساعدني في تطبيق دليل التقديم إلى مجلة الإدارة (管理学刊) على مشروعي الحالي"
 ---
 
 # 《管理学刊》投稿（journal-of-management）

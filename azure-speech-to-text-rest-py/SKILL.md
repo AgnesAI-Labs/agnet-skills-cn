@@ -1,6 +1,8 @@
 ---
 name: azure-speech-to-text-rest-py
+name_ar: "تحويل الكلام إلى نص عبر REST (Python)"
 name_zh: "语音转文字 REST"
+description_ar: "واجهة Azure Speech to Text REST API للصوت القصير (Python). تُستخدم للتعرف البسيط على الكلام لملفات صوتية حتى 60 ثانية دون Speech SDK. المحفزات: «speech to text REST»، «short audio transcription»، «speech recognition REST API»، «STT REST»، «recognize speech REST». لا تستخدم لـ: الصوت الطويل (>60 ثانية)، والبث في الوقت الفعلي، والنسخ الدفعي، ونماذج الكلام المخصصة، وترجمة الكلام. استخدم Speech SDK أو Batch Transcription API بدلًا من ذلك."
 description: |-
   Azure Speech to Text REST API for short audio (Python). Use for simple speech recognition of audio files up to 60 seconds without the Speech SDK.
   Triggers: "speech to text REST", "short audio transcription", "speech recognition REST API", "STT REST", "recognize speech REST".
@@ -9,12 +11,16 @@ description_zh: "Azure Speech to Text REST API（Python）：对最长 60 秒的
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Transcribe this 30-second voice memo"
   - "Call the STT REST API without the SDK"
 examples_zh:
   - "转写这段 30 秒的语音备忘"
   - "不用 SDK 直接调 REST 接口转写"
+examples_ar:
+  - "انسخ هذه المذكرة الصوتية البالغة 30 ثانية"
+  - "استدعِ STT REST API دون SDK"
 author: Microsoft
 version: 1.0.0
 tags:

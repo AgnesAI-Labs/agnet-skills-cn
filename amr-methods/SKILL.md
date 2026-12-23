@@ -1,5 +1,6 @@
 ---
 name: "amr-methods"
+name_ar: "منهج بناء النظرية AMR"
 description: >-
   Use when choosing and applying a theory-construction method for an Academy of Management Review (AMR) manuscript — building constructs, defining their domain, specifying relationships, articulating the underlying logic/mechanisms, and setting boundary conditions. This is the THEORY-CONSTRUCTION craft, NOT empirical method; AMR publishes no datasets, no measures, and no statistical tests.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - amr
   - methods
@@ -15,10 +17,14 @@ examples:
   - Use amr methods for this task
   - Help me apply amr methods to my current project
 name_zh: "《Academy of Management Review》理论构建方法"
+description_ar: "يُستخدم عند اختيار وتطبيق منهج بناء نظرية لمخطوطة Academy of Management Review (AMR) — بناء المفاهيم، وتحديد نطاقها، وتحديد العلاقات، وصياغة المنطق/الآليات الكامنة، ووضع شروط الحدود. هذه حرفة بناء النظرية لا المنهج التجريبي؛ لا تنشر AMR مجموعات بيانات أو مقاييس أو اختبارات إحصائية."
 description_zh: "为 AMR 稿件选择和运用理论构建方法：构造构念、界定其领域、设定关系、阐明底层逻辑与机制并划定边界条件；这里的「方法」指理论构建技艺，AMR 不发表数据与统计检验。"
 examples_zh:
   - "帮我按 AMR 的理论构建流程把构念定义、关系和边界条件补齐"
   - "我的构念没有界定清楚领域，帮我用 AMR 的标准重做概念化"
+examples_ar:
+  - "استخدم منهج بناء النظرية AMR لهذه المهمة"
+  - "ساعدني في تطبيق منهج بناء النظرية AMR على مشروعي الحالي"
 ---
 
 # Theory-Construction Method (amr-methods)

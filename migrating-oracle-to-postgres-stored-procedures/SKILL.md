@@ -1,17 +1,23 @@
 ---
 name: migrating-oracle-to-postgres-stored-procedures
+name_ar: "ترحيل إجراءات Oracle المخزّنة إلى PostgreSQL"
 name_zh: "Oracle 存储过程迁移"
+description_ar: "يرحّل إجراءات Oracle PL/SQL المخزّنة إلى PostgreSQL PL/pgSQL. يترجم صيغة Oracle الخاصة، ويحافظ على تواقيع الطرق والمعاملات المرتبطة بالنوع، ويستفيد من orafce حيثما كان مناسبًا، ويطبّق تعيين ترتيب نص صريح (`COLLATE \"C\"` فقط عند الاقتضاء، وترتيبات اللغة عند الحاجة). استخدمه عند تحويل إجراءات أو دوال Oracle المخزّنة إلى مكافئات PostgreSQL أثناء ترحيل قاعدة البيانات."
 description: "Migrates Oracle PL/SQL stored procedures to PostgreSQL PL/pgSQL. Translates Oracle-specific syntax, preserves method signatures and type-anchored parameters, leverages orafce where appropriate, and applies explicit collation mapping (`COLLATE \"C\"` only when appropriate, locale collations when required). Use when converting Oracle stored procedures or functions to PostgreSQL equivalents during a database migration."
 description_zh: "把 Oracle PL/SQL 存储过程迁移到 PostgreSQL PL/pgSQL：翻译 Oracle 特有语法、保留方法签名与类型锚定参数、按需用 orafce、显式映射排序规则。迁移存储过程时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 examples:
   - "Convert these Oracle procedures to PL/pgSQL"
   - "Map the collation rules correctly"
 examples_zh:
   - "把这些 Oracle 存储过程转成 PL/pgSQL"
   - "把排序规则的映射处理对"
+examples_ar:
+  - "حوّل إجراءات Oracle هذه إلى PL/pgSQL"
+  - "عيّن قواعد الترتيب النصي بشكل صحيح"
 author: GitHub
 version: 1.0.0
 tags:

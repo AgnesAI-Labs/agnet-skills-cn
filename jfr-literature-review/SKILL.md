@@ -1,5 +1,6 @@
 ---
 name: "jfr-literature-review"
+name_ar: "مراجعة الأدبيات — 金融研究"
 description: >-
   Use when the literature review for a 《金融研究》 (Journal of Financial Research) manuscript is a citation pile rather than a dialogue — to enter the finance lineage (international + Chinese), position the contribution against canonical channel papers, and avoid missing the field's must-cite works.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jfr
   - literature
@@ -16,10 +18,14 @@ examples:
   - Use jfr literature review for this task
   - Help me apply jfr literature review to my current project
 name_zh: "《金融研究》文献综述"
+description_ar: "استخدمها عندما تكون مراجعة الأدبيات لمخطوطة 《金融研究》 (Journal of Financial Research) كومة استشهادات لا حوارًا — للدخول إلى سلالة التمويل (الدولية + الصينية)، وتحديد موقع المساهمة مقابل أوراق القنوات الكلاسيكية، وتجنب إغفال الأعمال الواجب الاستشهاد بها في المجال."
 description_zh: "把《金融研究》稿件的文献综述从引用堆改成对话：按理论源流、中国情境进展、缺口与本文位置三段展开，兼顾国际金融机制经典与本土必引文献。"
 examples_zh:
   - "我的综述只堆了近五年中文实证，帮我补上国际经典并按源流重组"
   - "综述里怎么说明我站在谁的肩膀上、又改变了谁的判断？"
+examples_ar:
+  - "استخدم مراجعة الأدبيات — 金融研究 لهذه المهمة"
+  - "ساعدني في تطبيق مراجعة الأدبيات — 金融研究 على مشروعي الحالي"
 ---
 
 # 文献综述（jfr-literature-review）

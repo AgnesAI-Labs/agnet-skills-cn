@@ -1,17 +1,23 @@
 ---
 name: openclaw-ci-limits
+name_ar: "حدود CI في OpenClaw"
 name_zh: "OpenClaw CI 容量"
+description_ar: "شخّص طوابير CI في OpenClaw وسعة المشغلات، أو اضبط توزيع سير العمل وميزانيات التسجيل ومواضع المشغلات."
 description: Diagnose OpenClaw CI queues and runner capacity, or tune workflow fanout, registration budgets, and runner placement.
 description_zh: "诊断 OpenClaw CI 的队列与 runner 容量，或调优工作流扇出、注册预算与 runner 放置：区分 runner 注册、可用性、provider 控制面健康与下游队列排空。CI 容量问题使用，普通测试失败分诊不适用。"
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
+category_name_ar: "إنتاجية المكتب"
 examples:
   - "Why is our CI queue backing up?"
   - "Tune the workflow fanout budget"
 examples_zh:
   - "我们的 CI 队列为什么堵了？"
   - "调一下工作流的扇出预算"
+examples_ar:
+  - "لماذا يتراكم طابور CI لدينا؟"
+  - "اضبط ميزانية توزيع سير العمل"
 author: OpenClaw
 version: 1.0.0
 tags:

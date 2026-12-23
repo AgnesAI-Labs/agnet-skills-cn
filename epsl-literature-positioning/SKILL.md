@@ -1,5 +1,6 @@
 ---
 name: "epsl-literature-positioning"
+name_ar: "أدبيات EPSL"
 description: >-
   Use when positioning an Earth and Planetary Science Letters (EPSL) manuscript against prior work. EPSL's readership spans geochemistry, geophysics, geodynamics, geochronology and planetary science, so the knowledge gap must be framed across sub-fields and against the frontier, not inside one method community. It frames the gap and citations; it does not fabricate references.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - epsl
   - literature
@@ -16,10 +18,14 @@ examples:
   - Use epsl literature positioning for this task
   - Help me apply epsl literature positioning to my current project
 name_zh: "《Earth and Planetary Science Letters》文献定位"
+description_ar: "استخدمها عند تحديد موقع مخطوطة Earth and Planetary Science Letters (EPSL) مقابل الأعمال السابقة. يمتد جمهور EPSL عبر الجيوكيمياء والجيوفيزياء والجيوديناميكيا والتأريخ الجغرافي وعلوم الكواكب، لذا يجب تأطير فجوة المعرفة عبر المجالات الفرعية ومقابل الحدود، لا داخل مجتمع أسلوب واحد. تؤطّر الفجوة والاستشهادات؛ ولا تختلق المراجع."
 description_zh: "为 Earth and Planetary Science Letters 稿件在跨学科读者面前定位研究空白：把知识缺口写成可竞争假设的问题，兼顾地球化学、地球物理、地球动力学、年代学和行星科学等子领域的既有约束，避免只引用自己方法圈子的文献。"
 examples_zh:
   - "审稿人说我不了解地球物理约束，帮我重写 EPSL 引言里的 gap 和文献定位"
   - "帮我检查这个 Earth and Planetary Science Letters 论文声称的空白在相邻学科是否已被填补"
+examples_ar:
+  - "استخدم أدبيات EPSL لهذه المهمة"
+  - "ساعدني في تطبيق أدبيات EPSL على مشروعي الحالي"
 ---
 
 # Literature Positioning (epsl-literature-positioning)

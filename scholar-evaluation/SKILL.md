@@ -1,5 +1,6 @@
 ---
 name: scholar-evaluation
+name_ar: "تقييم الأعمال العلمية"
 description: >-
   Provides qualitative-first, evidence-traceable developmental review of
   scholarly works and audit low-stakes research-assessment rubrics with optional
@@ -11,6 +12,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - scholar
   - evaluation
@@ -18,11 +20,15 @@ examples:
   - Use scholar evaluation for this task
   - Help me apply scholar evaluation to my current project
 name_zh: "学术成果评审"
+description_ar: "يوفر مراجعة تطويرية نوعية أولًا وقابلة لتتبع الأدلة للأعمال العلمية، وتدقيقًا لمعايير تقييم البحوث منخفضة المخاطر مع ضوابط جودة محلية اختيارية. لا يُستخدم أبدًا لترتيب الأشخاص أو القرارات ذات العواقب."
 description_zh: >-
   对论文、研究方案、文献综述等学术成果提供定性的、证据可追溯的发展性评审，并可审计低风险研究评估量规，严禁用于人员排名或重大决策。
 examples_zh:
   - "帮我评审这篇论文初稿，指出论证和数据证据上的薄弱点"
   - "审核这份研究评估量规是否记录了评分标准和证据来源"
+examples_ar:
+  - "استخدم تقييم الأعمال العلمية لهذه المهمة"
+  - "ساعدني في تطبيق تقييم الأعمال العلمية على مشروعي الحالي"
 ---
 
 # Scholar Evaluation

@@ -1,5 +1,6 @@
 ---
 name: pywinauto
+name_ar: "pywinauto"
 description: >-
   Drives Windows desktop applications from Python by finding windows and
   controls and clicking, typing and reading them through the Win32 or UI
@@ -15,6 +16,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - windows
   - gui-automation
@@ -25,11 +27,15 @@ examples:
   - Use pywinauto for this task
   - Help me apply pywinauto to my current project
 name_zh: "pywinauto Windows 桌面自动化"
+description_ar: "يشغّل تطبيقات سطح المكتب في Windows من Python من خلال العثور على النوافذ وعناصر التحكم والنقر عليها وكتابة النص وقراءتها عبر الواجهات الخلفية Win32 أو UI Automation. استخدمها عندما يطلب أحد «أتمتة تطبيق Windows بلا API» أو «النقر على زر في برنامج سطح مكتب» أو «ملء نموذج قديم من نص برمجي» أو «قراءة نص من مربع حوار» أو «برمجة Notepad أو عميل ERP قديم» أو «استخدام pywinauto». تغطي بدء Application والاتصال به والبحث عن window وchild_window وprint_control_identifiers وtype_keys وclick_input والانتظارات وDesktop."
 description_zh: >-
   通过 Win32 或 UI Automation 后端从 Python 驱动 Windows 桌面应用，查找窗口和控件并执行点击、输入、读取文本等操作，适合无 API 的旧式客户端自动化。
 examples_zh:
   - "用 pywinauto 自动操作这个没有 API 的旧版 ERP 客户端，导出周报"
   - "帮我读取这个已打开程序对话框里的文本内容"
+examples_ar:
+  - "استخدم pywinauto لهذه المهمة"
+  - "ساعدني في تطبيق pywinauto على مشروعي الحالي"
 ---
 
 # pywinauto — Scripted control of Windows desktop apps

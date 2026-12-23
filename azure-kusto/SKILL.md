@@ -1,17 +1,23 @@
 ---
 name: azure-kusto
+name_ar: "Azure Data Explorer (Kusto)"
 name_zh: "Kusto 数据分析"
+description_ar: "يستعلم ويحلل البيانات في Azure Data Explorer (Kusto/ADX) باستخدام KQL لتحليلات السجلات والقياس عن بُعد وتحليل السلاسل الزمنية. متى: استعلامات KQL، واستعلامات قاعدة Kusto، وAzure Data Explorer، وعناقيد ADX، وتحليلات السجلات، وبيانات السلاسل الزمنية، وقياس IoT، واكتشاف الشذوذ."
 description: "Query and analyze data in Azure Data Explorer (Kusto/ADX) using KQL for log analytics, telemetry, and time series analysis. WHEN: KQL queries, Kusto database queries, Azure Data Explorer, ADX clusters, log analytics, time series data, IoT telemetry, anomaly detection."
 description_zh: "用 KQL 在 Azure Data Explorer（Kusto/ADX）中查询和分析日志、遥测与时序数据。需要写 KQL 查询、做日志分析或时序异常检测时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 examples:
   - "Write a KQL query for this log analysis"
   - "Detect anomalies in our telemetry time series"
 examples_zh:
   - "为这个日志分析写一条 KQL 查询"
   - "检测一下遥测时序里的异常"
+examples_ar:
+  - "اكتب استعلام KQL لتحليل السجل هذا"
+  - "اكتشف الشذوذ في سلسلتنا الزمنية للقياس عن بُعد"
 author: Microsoft
 version: 1.2.2
 tags:

@@ -1,5 +1,6 @@
 ---
 name: "pubar-theory-building"
+name_ar: "بناء النظرية في PAR"
 description: >-
   Use when building the theoretical argument of a Public Administration Review (PAR) manuscript into a contribution that advances public-management theory and informs practice. PAR rewards a clear, portable mechanism with explicit scope conditions plus a defensible practitioner "so-what." Structures the argument; it does not run analyses.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - pubar
   - theory
@@ -15,10 +17,14 @@ examples:
   - Use pubar theory building for this task
   - Help me apply pubar theory building to my current project
 name_zh: "《Public Administration Review》理论构建"
+description_ar: "استخدمه عند بناء الحجة النظرية لمخطوطة في Public Administration Review (PAR) لتصبح مساهمة تدفع نظرية الإدارة العامة وتفيد الممارسة. تكافئ PAR الآلية الواضحة القابلة للنقل مع شروط نطاق صريحة بالإضافة إلى «so-what» الدفاعي للممارسين. ينظّم الحجة؛ ولا يُجري التحليلات."
 description_zh: "把《Public Administration Review》（PAR）论文的理论论证构建成既能推进公共管理理论、又能指导实践的贡献：要求提出清晰可迁移的机制、明确的适用条件，以及站得住脚的实践意义。技能负责搭建论证结构，不运行分析。"
 examples_zh:
   - "帮我把这篇 PAR 的实证结果提炼成一个带适用条件的公共管理理论机制"
   - "我的公共行政评论稿件被说理论贡献不足，帮我重写论证部分"
+examples_ar:
+  - "استخدم بناء النظرية في PAR لهذه المهمة"
+  - "ساعدني في تطبيق بناء النظرية في PAR على مشروعي الحالي"
 ---
 
 # Theory & Argument Building (pubar-theory-building)

@@ -1,5 +1,6 @@
 ---
 name: "detecting-mimikatz-execution-patterns"
+name_ar: "كشف أنماط تنفيذ Mimikatz"
 description: >-
   Detect Mimikatz credential-dumping activity via command-line pattern matching, LSASS access signatures, binary/hash indicators, and in-memory detection of known Mimikatz modules. Use when threat hunting for T1003 credential access, triaging EDR/SIEM alerts on LSASS access, scoping compromise during incident response, or validating detection coverage in a purple team exercise.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - mimikatz
   - execution
@@ -16,10 +18,14 @@ examples:
   - Use detecting mimikatz execution patterns for this task
   - Help me apply detecting mimikatz execution patterns to my current project
 name_zh: "Mimikatz 执行模式检测"
+description_ar: "اكتشف نشاط تفريغ بيانات الاعتماد عبر Mimikatz بمطابقة أنماط سطر الأوامر، وتوقيعات الوصول إلى LSASS، ومؤشرات الملفات الثنائية/التجزئات، والكشف في الذاكرة لوحدات Mimikatz المعروفة. استخدمها عند صيد التهديدات لوصول بيانات الاعتماد T1003، أو فرز تنبيهات EDR/SIEM حول الوصول إلى LSASS، أو تحديد نطاق الاختراق أثناء الاستجابة للحوادث، أو التحقق من تغطية الكشف في تمرين الفريق الأرجواني."
 description_zh: "通过命令行特征匹配、LSASS 访问签名、二进制与哈希指标以及已知 Mimikatz 模块的内存特征，检测凭据转储活动，适用于 T1003 威胁狩猎、EDR/SIEM 告警分诊和紫队检测覆盖验证。"
 examples_zh:
   - "检查 EDR 告警和命令行日志里有没有 Mimikatz 的典型参数"
   - "验证我们的检测规则能否覆盖 Mimikatz 各模块的执行特征"
+examples_ar:
+  - "استخدم كشف أنماط تنفيذ Mimikatz لهذه المهمة"
+  - "ساعدني في تطبيق كشف أنماط تنفيذ Mimikatz على مشروعي الحالي"
 ---
 
 # Detecting Mimikatz Execution Patterns

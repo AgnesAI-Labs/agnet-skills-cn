@@ -1,5 +1,6 @@
 ---
 name: "amann-revision"
+name_ar: "مراجعة Annals"
 description: >-
   Use when responding to an Academy of Management Annals (Annals) proposal decision or full-review referee letter — framework/attitude asks, coverage gaps, balance complaints, and accessibility. Drafts the response letter and revision plan; it does not run the portal preflight (amann-submission) or redesign the framework from scratch (amann-organizing-framework).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - amann
   - revision
@@ -15,10 +17,14 @@ examples:
   - Use amann revision for this task
   - Help me apply amann revision to my current project
 name_zh: "《Academy of Management Annals》返修回复"
+description_ar: "يُستخدم عند الرد على قرار مقترح أو خطاب محكمي مراجعة كاملة في Academy of Management Annals (Annals) — طلبات الإطار/الموقف، وفجوات التغطية، وشكاوى التوازن، وقابلية الوصول. يصوغ خطاب الرد وخطة المراجعة؛ ولا ينفّذ الفحص النهائي للبوابة (amann-submission) أو يعيد تصميم الإطار من الصفر (amann-organizing-framework)."
 description_zh: "回应管理学会年鉴的提案决定信或完整综述的审稿信，处理框架与态度、覆盖缺口、平衡性以及可读性等意见，起草逐条答复信和修改计划。"
 examples_zh:
   - "Annals 审稿意见说我的综述没有真正的框架，帮我写逐条回复和修改计划"
   - "收到 Annals 提案的 revise and resubmit，帮我分析该改什么并起草答复"
+examples_ar:
+  - "استخدم مراجعة Annals لهذه المهمة"
+  - "ساعدني في تطبيق مراجعة Annals على مشروعي الحالي"
 ---
 
 # Revision & Response for a Review (amann-revision)

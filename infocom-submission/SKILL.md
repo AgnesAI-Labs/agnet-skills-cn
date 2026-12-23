@@ -1,5 +1,6 @@
 ---
 name: "infocom-submission"
+name_ar: "تقديم IEEE INFOCOM"
 description: >-
   Use when auditing an IEEE INFOCOM main-conference submission for EDAS readiness, covering the two-step abstract-then-paper registration, the IEEEtran two-column 10-page/9-page-of-text budget, double-blind anonymization of the PDF and metadata, the five-papers-per-author cap, and desk-reject triage before the AoE cutoff.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - infocom
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use infocom submission for this task
   - Help me apply infocom submission to my current project
 name_zh: "INFOCOM 投稿检查"
+description_ar: "يُستخدم عند تدقيق تقديم المؤتمر الرئيسي IEEE INFOCOM لجهوزية EDAS، ويغطي التسجيل ذا الخطوتين (الملخص ثم البحث)، وميزانية IEEEtran بعمودين 10 صفحات/9 صفحات نص، وإخفاء الهوية مزدوج التعمية لملف PDF والبيانات الوصفية، وحد خمسة أبحاث لكل مؤلف، وفرز الرفض المكتبي قبل موعد AoE."
 description_zh: "对 IEEE INFOCOM 主会 EDAS 投稿做提交前审计：先摘要后全文的两步注册、IEEEtran 双栏 10 页正文至多 9 页的限制、PDF 与元数据双盲匿名、每位作者最多五篇的限额，以及 AoE 截止前的桌拒排查。"
 examples_zh:
   - "帮我检查 INFOCOM 投稿的 EDAS 两步注册、页数和匿名有没有问题"
   - "INFOCOM 每位作者最多能投几篇，摘要和全文截稿时间有什么区别？"
+examples_ar:
+  - "استخدم تقديم IEEE INFOCOM لهذه المهمة"
+  - "ساعدني في تطبيق تقديم IEEE INFOCOM على مشروعي الحالي"
 ---
 
 # INFOCOM Submission

@@ -1,5 +1,6 @@
 ---
 name: preact
+name_ar: "Preact"
 description: >-
   Preact is a 3kB alternative to React with the same modern API — components,
   hooks, and JSX — plus first-class fine-grained reactivity through
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - preact
   - react-alternative
@@ -23,11 +25,15 @@ examples:
   - Use preact for this task
   - Help me apply preact to my current project
 name_zh: "Preact 轻量前端框架"
+description_ar: "Preact بديل بحجم 3 كيلوبايت عن React مع نفس واجهة API الحديثة — المكوّنات والخطّافات وJSX — بالإضافة إلى تفاعلية دقيقة عالية المستوى عبر `@preact/signals`. يُستخدم عندما يريد المستخدم بناء تطبيق ويب حسّاس للأداء أو ويدجت مضمّن أو موقع موجّه للجوال بحزمة أصغر من React، أو إضافة حالة إشارات تفاعلية، أو إعادة استخدام مكتبة مكوّنات React موجودة فوق Preact عبر طبقة `preact/compat`."
 description_zh: >-
   Preact 是约 3kB 的 React 替代方案，API 与 React 一致，支持组件、Hooks、JSX 和 @preact/signals 细粒度响应式，并可通过 preact/compat 复用 React 组件库，适合对包体积敏感的 Web 应用。
 examples_zh:
   - "帮我用 Preact 搭一个包体积很小的移动端落地页"
   - "在现有 Preact 项目里用 @preact/signals 做一个细粒度响应式计数器"
+examples_ar:
+  - "استخدم Preact لهذه المهمة"
+  - "ساعدني في تطبيق Preact على مشروعي الحالي"
 ---
 
 # Preact — Fast 3kB Alternative to React

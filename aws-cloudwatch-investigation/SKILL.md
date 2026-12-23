@@ -1,17 +1,23 @@
 ---
 name: aws-cloudwatch-investigation
+name_ar: "التحقيق بـ AWS CloudWatch"
 name_zh: "CloudWatch 调查"
+description_ar: "أنماط تحقيق قابلة لإعادة الاستخدام لـ AWS CloudWatch: قوالب استعلام Logs Insights وربط التنبيهات بالنشر وشجرة قرار تضييق نطاق التأثير وأنماط استعلام مقاييس بنمط PromQL لفرز الحوادث المنظم."
 description: "Reusable investigation patterns for AWS CloudWatch: Logs Insights query templates, alarm-to-deployment correlation, blast-radius narrowing decision tree, and PromQL-style metric query patterns for structured incident triage."
 description_zh: "AWS CloudWatch 的可复用调查模式：Logs Insights 查询模板、告警与部署的关联、影响范围收窄决策树和 PromQL 风格的指标查询。排查生产事故做结构化分诊时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Query CloudWatch logs for this error spike"
   - "Correlate this alarm with the recent deployment"
 examples_zh:
   - "查一下 CloudWatch 日志里这次报错激增"
   - "把这条告警和最近的发布关联起来"
+examples_ar:
+  - "استعلم عن سجلات CloudWatch لارتفاع الخطأ هذا"
+  - "اربط هذا التنبيه بالنشر الأخير"
 author: GitHub
 version: 1.0.0
 tags:

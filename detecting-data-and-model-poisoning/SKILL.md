@@ -1,5 +1,6 @@
 ---
 name: "detecting-data-and-model-poisoning"
+name_ar: "كشف تسميم البيانات والنماذج"
 description: >-
   Identify poisoned training data and backdoored ML models across the pipeline using IBM's Adversarial Robustness Toolbox (activation clustering, spectral signatures, trigger reconstruction), Cleanlab for label-quality issues, and supply-chain checks like weight-hash verification and safetensors enforcement. Use before training or deploying on third-party/user-contributed data or downloaded checkpoints, during ML supply-chain reviews, or when investigating model misbehavior tied to specific inputs (suspected backdoor trigger).
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - data
   - model
@@ -16,10 +18,14 @@ examples:
   - Use detecting data and model poisoning for this task
   - Help me apply detecting data and model poisoning to my current project
 name_zh: "训练数据与模型投毒检测"
+description_ar: "حدّد بيانات التدريب المسمومة والنماذج المزروعة بأبواب خلفية عبر خط الأنابيب باستخدام IBM Adversarial Robustness Toolbox (التجميع التنشيطي، والتوقيعات الطيفية، وإعادة بناء المشغّل)، وCleanlab لمشكلات جودة التسميات، وفحوص سلسلة التوريد مثل التحقق من تجزئة الأوزان وفرض safetensors. استخدمها قبل التدريب أو النشر على بيانات طرف ثالث/مساهم بها من المستخدمين أو نقاط تفتيش منزّلة، أثناء مراجعات سلسلة توريد ML، أو عند التحقيق في سلوك نموذج سيئ مرتبط بمدخلات محددة (مشغّل باب خلفي مشتبه به)."
 description_zh: "在训练或部署第三方数据、用户贡献数据和下载的模型检查点前，用 IBM Adversarial Robustness Toolbox 的激活聚类、谱签名、触发器重建以及 Cleanlab 标签质量检查、权重哈希校验和 safetensors 约束来识别投毒数据与后门模型。"
 examples_zh:
   - "训练前用激活聚类和谱签名检查这份数据集有没有被植入后门"
   - "核查这个下载的模型检查点权重哈希，并重建可能的后门触发器"
+examples_ar:
+  - "استخدم كشف تسميم البيانات والنماذج لهذه المهمة"
+  - "ساعدني في تطبيق كشف تسميم البيانات والنماذج على مشروعي الحالي"
 ---
 # Detecting Data and Model Poisoning
 

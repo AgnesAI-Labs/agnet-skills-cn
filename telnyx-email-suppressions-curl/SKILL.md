@@ -1,5 +1,6 @@
 ---
 name: "telnyx-email-suppressions-curl"
+name_ar: "قمع البريد الإلكتروني"
 description: >-
   Manage email suppressions (blocks), import and export suppression lists, and manage unsubscribe groups. Use for deliverability compliance and bounce handling.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - email
@@ -17,10 +19,14 @@ examples:
   - Use telnyx email suppressions curl for this task
   - Help me apply telnyx email suppressions curl to my current project
 name_zh: "Telnyx 邮件抑制名单（cURL）"
+description_ar: "أدِر عمليات قمع البريد الإلكتروني (الحظر)، واستورد قوائم القمع وصدّرها، وأدِر مجموعات إلغاء الاشتراك. استخدمه لامتثال قابلية التسليم ومعالجة الارتداد."
 description_zh: "用 curl 管理 Telnyx 邮件抑制名单（blocks）：查询、添加、导入导出抑制列表，以及管理退订分组，用于退信处理和送达率合规。"
 examples_zh:
   - "用 curl 把这几个退信地址加入邮件抑制名单"
   - "导出当前的 Telnyx 邮件抑制列表并查看退订分组"
+examples_ar:
+  - "استخدم قمع البريد الإلكتروني لهذه المهمة"
+  - "ساعدني في تطبيق قمع البريد الإلكتروني على مشروعي الحالي"
 ---
 
 # Telnyx Email Suppressions - curl

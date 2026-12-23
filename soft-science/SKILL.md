@@ -1,5 +1,6 @@
 ---
 name: "soft-science"
+name_ar: "العلوم اللينة"
 description: >-
   Use when targeting 《软科学》(Soft Science — 四川省科技促进发展研究中心主办的软科学/管理决策月刊) or deciding whether a Chinese innovation-policy/management manuscript fits this venue. Encodes the journal's fit, framing, bilingual house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - soft
   - science
@@ -15,10 +17,14 @@ examples:
   - Use soft science for this task
   - Help me apply soft science to my current project
 name_zh: "《软科学》投稿定位"
+description_ar: "استخدمه عند استهداف 《软科学》(Soft Science — مجلة شهرية للعلوم اللينة/قرارات الإدارة يصدرها مركز سيتشوان لتعزيز تنمية العلوم والتكنولوجيا) أو تقرير ما إذا كانت مخطوطة صينية في سياسة الابتكار/الإدارة تناسب هذا المنفذ. يرمّز ملاءمة المجلة وتأطيرها وأسلوبها ثنائي اللغة وإعادة الفحص الرسمي للتقديم وقواعد الرفض المكتبي."
 description_zh: "评估创新政策或管理决策稿件是否适合四川主办的《软科学》月刊，并按其区域与产业落点改写：覆盖创新政策、区域发展、产业管理、评价体系与政策模拟，强调问题现实性与方法规范并重，全文以 1 万字以内为宜。"
 examples_zh:
   - "这篇区域创新政策的稿子投《软科学》合不合适"
   - "帮我按《软科学》的偏好重写这篇产业管理论文的框架和摘要"
+examples_ar:
+  - "استخدم العلوم اللينة لهذه المهمة"
+  - "ساعدني في تطبيق العلوم اللينة على مشروعي الحالي"
 ---
 
 # 《软科学》投稿（soft-science）

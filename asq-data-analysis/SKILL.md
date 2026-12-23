@@ -1,5 +1,6 @@
 ---
 name: "asq-data-analysis"
+name_ar: "تحليل بيانات ASQ"
 description: >-
   Use when executing and reporting the analysis for an Administrative Science Quarterly (ASQ) manuscript — qualitative coding and data-to-theory construction, or quantitative estimation and robustness. Makes the evidence-to-theory link transparent; it does not design the study (see asq-methods).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - asq
   - data
@@ -16,10 +18,14 @@ examples:
   - Use asq data analysis for this task
   - Help me apply asq data analysis to my current project
 name_zh: "《Administrative Science Quarterly》数据分析"
+description_ar: "يُستخدم عند تنفيذ وتقديم التحليل لمخطوطة Administrative Science Quarterly (ASQ) — الترميز النوعي وبناء نظرية-من-البيانات، أو التقدير الكمي والمتانة. يجعل صلة الأدلة-بالنظرية شفافة؛ ولا يصمم الدراسة (انظر asq-methods)."
 description_zh: "针对 Administrative Science Quarterly 稿件的分析与证据呈现，覆盖定性编码到理论构建（一阶编码、二阶主题、聚合维度）以及定量估计与稳健性检验，确保从数据到理论的链条透明可查。"
 examples_zh:
   - "我的 ASQ 定性论文编码过程没写清楚，帮我补全数据到理论的结构"
   - "ASQ 审稿人要稳健性检验，定量分析该补哪些替代解释？"
+examples_ar:
+  - "استخدم تحليل بيانات ASQ لهذه المهمة"
+  - "ساعدني في تطبيق تحليل بيانات ASQ على مشروعي الحالي"
 ---
 
 # Data Analysis & Evidence (asq-data-analysis)

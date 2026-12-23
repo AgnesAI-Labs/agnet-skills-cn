@@ -1,5 +1,6 @@
 ---
 name: "jama-neurology"
+name_ar: "JAMA Neurology"
 description: >-
   Use when targeting JAMA Neurology or deciding whether a clinical-neurology study fits this venue. Encodes the journal's fit, the neurological-trial and observational evidence bar, reporting-guideline and trial-registration requirements, JAMA Network house style, official-submission re-check, and desk-reject heuristics. Venue-fit aid only, not clinical advice.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jama
   - neurology
@@ -15,10 +17,14 @@ examples:
   - Use jama neurology for this task
   - Help me apply jama neurology to my current project
 name_zh: "《JAMA Neurology》期刊匹配"
+description_ar: "يُستخدم عند استهداف JAMA Neurology أو تقرير ما إذا كانت دراسة طب عصبي سريري تناسب هذه المنصة. يرمّز ملاءمة المجلة ومعيار أدلة التجارب العصبية والملاحظية ومتطلبات إرشادات الإبلاغ وتسجيل التجارب وأسلوب JAMA Network وإعادة التحقق الرسمي من التقديم واستدلالات الرفض المكتبي. أداة لملاءمة المنصة فقط، وليست استشارة سريرية."
 description_zh: "评估神经病学临床研究是否适合投向 JAMA Neurology，涵盖栏目定位、神经试验与观察性证据门槛、报告规范和试验注册要求、JAMA Network 版式及桌拒风险；仅作选刊参考，不是临床建议。"
 examples_zh:
   - "我的帕金森病队列研究投 JAMA Neurology 合适吗，帮我按期刊定位评估"
   - "帮我按 JAMA Neurology 的证据门槛和注册要求检查这篇神经科稿件"
+examples_ar:
+  - "استخدم JAMA Neurology لهذه المهمة"
+  - "ساعدني في تطبيق JAMA Neurology على مشروعي الحالي"
 ---
 
 # JAMA Neurology (jama-neurology)

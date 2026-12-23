@@ -1,5 +1,6 @@
 ---
 name: review-response-writer
+name_ar: "كاتب الرد على المراجعات"
 description: >-
   Respond to Google, Yelp, and industry reviews in the owner's voice -- gracious
   on the 5-stars, masterful on the 1-stars. Handles the angry customer, the
@@ -11,6 +12,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - review
   - response
@@ -19,11 +21,15 @@ examples:
   - Use review response writer for this task
   - Help me apply review response writer to my current project
 name_zh: "商户评价回复撰写"
+description_ar: "الرد على مراجعات Google وYelp والمراجعات القطاعية بصوت المالك — لطيف مع تقييمات الخمس نجوم، ومحنك مع تقييمات النجمة الواحدة. يتعامل مع العميل الغاضب والمراجعة غير العادلة والمراجعة المزيفة وتلك التي تذكر مشكلة قانونية أو صحية. كل رد يُكتب لكل ألف عميل مستقبلي سيقرأه."
 description_zh: >-
   以商家老板的口吻回复 Google、Yelp 等行业评价，妥善处理五星好评、愤怒顾客、不实差评和涉及法律或健康问题的评价，并为后续潜在客户留下好印象。
 examples_zh:
   - "帮我以店主口吻回复这条愤怒的一星差评"
   - "这条评价提到食品安全问题，帮我起草回复并标出需要升级处理的点"
+examples_ar:
+  - "استخدم كاتب الرد على المراجعات لهذه المهمة"
+  - "ساعدني في تطبيق كاتب الرد على المراجعات على مشروعي الحالي"
 ---
 
 # Review Response Writer

@@ -1,5 +1,6 @@
 ---
 name: "jar-topic-selection"
+name_ar: "اختيار الموضوع لـ JAR"
 description: >-
   Use when choosing or sharpening a research question for a Journal of Accounting Research (JAR) manuscript — testing whether it is a real accounting question with a credible setting, JAR fit, and identification potential before any data work begins. Locks the question; it does not build the mechanism (jar-theory-development) or design the test (jar-methods).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jar
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use jar topic selection for this task
   - Help me apply jar topic selection to my current project
 name_zh: "《Journal of Accounting Research》选题定位"
+description_ar: "يُستخدم عند اختيار أو صقل سؤال البحث لمخطوطة Journal of Accounting Research (JAR) — اختبار ما إذا كان سؤالًا محاسبيًا حقيقيًا مع سياق موثوق وملاءمة لـ JAR وإمكانات تحديد قبل أي عمل على البيانات. يثبت السؤال؛ ولا يبني الآلية (jar-theory-development) ولا يصمم الاختبار (jar-methods)."
 description_zh: "在动手做数据前打磨《Journal of Accounting Research》（JAR）的研究问题，检验它是否是真正关乎会计的问题、是否有可信场景、是否契合 JAR 并具备识别潜力。"
 examples_zh:
   - "我有个数据集但还不确定它是不是真正的会计问题，帮我按 JAR 定位打磨题目"
   - "这个题目适不适合投 JAR，还是该看 TAR 或 JAE，帮我判断一下"
+examples_ar:
+  - "استخدم اختيار الموضوع لـ JAR لهذه المهمة"
+  - "ساعدني في تطبيق اختيار الموضوع لـ JAR على مشروعي الحالي"
 ---
 
 # Topic Selection & JAR Fit (jar-topic-selection)

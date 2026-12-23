@@ -1,5 +1,6 @@
 ---
 name: browserstack-migration-skill
+name_ar: "ترحيل الاختبارات من BrowserStack"
 description: >-
   Migrate test automation from BrowserStack to TestMu AI (formerly LambdaTest)
   in any language or framework. Covers Automate (Selenium), App Automate
@@ -19,6 +20,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - browserstack
   - migration
@@ -27,11 +29,15 @@ examples:
   - Use browserstack migration skill for this task
   - Help me apply browserstack migration skill to my current project
 name_zh: "BrowserStack 迁移到 TestMu AI"
+description_ar: "ترحيل أتمتة الاختبارات من BrowserStack إلى TestMu AI (المعروفة سابقًا بـ LambdaTest) بأي لغة أو إطار عمل. يغطي Automate (Selenium) وApp Automate (Appium، Espresso، XCUITest) وBrowserStack SDK وbrowserstack.yml وbrowserstack-cypress-cli وPlaywright وPuppeteer عبر cdp.browserstack.com وBrowserStack Local وPercy وAccessibility Testing وTest Observability. استخدمها كلما أراد المستخدم نقل أو تبديل أو ترحيل الاختبارات أو توجيهها من BrowserStack إلى TestMu AI أو LambdaTest، أو سأل عن مكافئ TestMu أو LT:Options لقدرة أو إعداد أو علامة CLI أو API من BrowserStack، أو ذكر bstack:options أو browserstack.yml أو browserstack.json أو BrowserStack SDK أو BrowserStack Local أو browserstack_executor أو Percy أو hub.browserstack.com، أو أراد خطة ترحيل أو تقديرًا أو PR أو قائمة تحقق لمستودع يستخدم BrowserStack حاليًا، حتى دون ذكر كلمة ترحيل."
 description_zh: >-
   将测试自动化从 BrowserStack 迁移到 TestMu AI（原 LambdaTest），覆盖 Selenium、Appium、Playwright、Puppeteer、BrowserStack Local、Percy 等产品，提供配置映射、迁移计划与验证步骤。
 examples_zh:
   - "把仓库里的 browserstack.yml 和 Selenium 测试迁移到 TestMu AI"
   - "bstack:options 在 TestMu AI 里对应的 LT:Options 怎么写，帮我出个迁移清单"
+examples_ar:
+  - "استخدم ترحيل الاختبارات من BrowserStack لهذه المهمة"
+  - "ساعدني في تطبيق ترحيل الاختبارات من BrowserStack على مشروعي الحالي"
 ---
 
 # BrowserStack to TestMu AI migration

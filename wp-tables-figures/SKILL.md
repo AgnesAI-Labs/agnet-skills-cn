@@ -1,5 +1,6 @@
 ---
 name: "wp-tables-figures"
+name_ar: "جداول وأشكال World Politics"
 description: >-
   Use when building tables and figures for a World Politics manuscript so exhibits are self-contained, accessible, and placed correctly relative to the word limit. At World Politics tables, figures, and appendixes are excluded from the 12,500-word count, but online supplementary material is capped at fifteen pages, so exhibits must still earn their place. Designs exhibits; it does not run the analysis.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - wp
   - tables
@@ -16,10 +18,14 @@ examples:
   - Use wp tables figures for this task
   - Help me apply wp tables figures to my current project
 name_zh: "《World Politics》图表制作"
+description_ar: "يُستخدم عند إعداد الجداول والأشكال لمخطوطة في World Politics بحيث تكون المعروضات مكتفية بذاتها وسهلة الوصول وموضوعة بشكل صحيح بالنسبة لحد الكلمات. في World Politics تُستبعد الجداول والأشكال والملاحق من عدد 12,500 كلمة، لكن المواد التكميلية الإلكترونية محدودة بخمس عشرة صفحة، لذا يجب أن تستحق المعروضات مكانها. يصمم المعروضات؛ ولا يشغّل التحليل."
 description_zh: "设计《World Politics》稿件里自洽易读的表格与图：该刊表格、图与附录不计入 12,500 词，但在线补充材料上限 15 页，每个展示都要占得住位置并能从 Dataverse 复现包重现。"
 examples_zh:
   - "帮我设计世界政治的主结果表，让读者不看正文也能明白跨国差异"
   - "附录图表太多，帮我判断哪些该进 15 页在线补充材料、哪些放正文"
+examples_ar:
+  - "استخدم جداول وأشكال World Politics لهذه المهمة"
+  - "ساعدني في تطبيق جداول وأشكال World Politics على مشروعي الحالي"
 ---
 
 # Tables & Figures (wp-tables-figures)

@@ -1,17 +1,23 @@
 ---
 name: steno-mode
+name_ar: "وضع الاختزال"
 name_zh: "速记压缩模式"
+description_ar: "ضغط ردود يبدأ بالاختصار ويقلل نحو 40% من رموز الردود مع الحفاظ على الدقة التقنية والقيم الحرفية الدقيقة. استخدمه عندما يقول المستخدم \"وضع الاختزال\" أو \"وضع الاختصار\" أو \"ردود مضغوطة\" أو \"تقليل الرموز\" أو \"إخراج موجز منظّم\" أو يستدعي /steno. يدعم أربعة مستويات ضغط: lite وbrief وcourt وmachine. لا يُفعَّل للطلبات التي تحتاج نثرًا مصقولًا مثل محتوى التهيئة/التعليمات أو النصوص الموجهة لأصحاب المصلحة أو العملاء أو الشروحات التعليمية."
 description: "Shorthand-first response compression that cuts ~40% of response tokens while preserving technical precision and exact literals. Use when the user says \"steno mode\", \"shorthand mode\", \"compressed responses\", \"token reduction\", \"brief structured output\", or invokes /steno. Supports four compression levels: lite, brief, court, machine. Do not trigger for requests needing polished prose such as onboarding/tutorial content, stakeholder or customer-facing copy, or teaching-focused explanations."
 description_zh: "速记优先的响应压缩：在保持技术精度与字面精确的前提下减少约 40% 的响应 token，支持 lite/brief/court/machine 四档；面向新手指引、对外文案等需要润色行文的内容不适用。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 examples:
   - "Enable steno mode"
   - "Give me a brief structured answer"
 examples_zh:
   - "开一下速记模式"
   - "给我一个简短的结构化回答"
+examples_ar:
+  - "فعّل وضع الاختزال"
+  - "أعطني إجابة موجزة منظّمة"
 author: GitHub
 version: 1.0.0
 tags:

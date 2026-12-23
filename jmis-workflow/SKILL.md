@@ -1,5 +1,6 @@
 ---
 name: "jmis-workflow"
+name_ar: "سير العمل — JMIS"
 description: >-
   Use when deciding which jmis-* sub-skill to invoke next, or when sequencing manuscript work from topic selection through rebuttal for a Journal of Management Information Systems (JMIS) submission. Routes — it does not replace — the specialized skills. Knows JMIS's management-and-economics-of-IS identity and its email-to-EIC, double-anonymized process.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jmis
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use jmis workflow for this task
   - Help me apply jmis workflow to my current project
 name_zh: "《Journal of Management Information Systems》项目流程"
+description_ar: "استخدمها عند تقرير مهارة jmis-* الفرعية التي تستدعيها تاليًا، أو عند ترتيب عمل المخطوطة من اختيار الموضوع حتى الرد على المحكمين لتقديم إلى Journal of Management Information Systems (JMIS). توجّه — ولا تحل محل — المهارات المتخصصة. تعرف هوية JMIS في إدارة واقتصاد نظم المعلومات وعملية البريد إلى المحرر العام ومزدوجة التعمية."
 description_zh: "顺着《Journal of Management Information Systems》（JMIS）的写作全过程路由到合适的 jmis-* 子技能，覆盖选题、理论、方法、数据分析、图表、写作、投稿一直到审稿回复，并体现 JMIS 以信息系统管理与经济学为核心、邮件投稿和双匿名评审的特点。"
 examples_zh:
   - "我的 JMIS 论文理论写完了，下一步是方法设计还是数据分析？帮我排个序"
   - "按 JMIS 的投稿流程，帮我列一份从选题到返修回复的技能使用路线"
+examples_ar:
+  - "استخدم سير العمل — JMIS لهذه المهمة"
+  - "ساعدني في تطبيق سير العمل — JMIS على مشروعي الحالي"
 ---
 
 # JMIS Workflow Router (jmis-workflow)

@@ -1,5 +1,6 @@
 ---
 name: "journal-of-fluid-mechanics"
+name_ar: "دليل التقديم إلى مجلة ميكانيكا الموائع (JFM)"
 description: >-
   Use when targeting the Journal of Fluid Mechanics (JFM) or deciding whether a fundamental fluid-mechanics manuscript fits this venue. Encodes the journal's fit, the physical-understanding bar across analysis/computation/experiment, the insight-not-application scope, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - fluid
@@ -16,10 +18,14 @@ examples:
   - Use journal of fluid mechanics for this task
   - Help me apply journal of fluid mechanics to my current project
 name_zh: "《Journal of Fluid Mechanics》期刊匹配"
+description_ar: "استخدم هذه المهارة عند استهداف مجلة ميكانيكا الموائع (JFM) أو عند تحديد ما إذا كانت مخطوطة أساسية في ميكانيكا الموائع تناسب هذه المجلة. تضمّن ملاءمة المجلة، ومعيار الفهم الفيزيائي عبر التحليل والحساب والتجربة، ونطاق البصيرة لا التطبيق، وإعادة التحقق الرسمي من التقديم، ومبادئ الرفض المكتبي."
 description_zh: "判断基础流体力学论文是否适合 Journal of Fluid Mechanics：覆盖湍流、水动力不稳定性、多相流与界面流等解析、计算或实验工作，要求对流动机制提出新认识而非演示方法或设备，并给出对应投稿复核与桌拒要点。"
 examples_zh:
   - "这篇多相流直接数值模拟论文适合投 Journal of Fluid Mechanics 吗？"
   - "检查这篇湍流研究是否给出新的物理洞见而非只演示方法"
+examples_ar:
+  - "استخدم دليل التقديم إلى مجلة ميكانيكا الموائع (JFM) لهذه المهمة"
+  - "ساعدني في تطبيق دليل التقديم إلى مجلة ميكانيكا الموائع (JFM) على مشروعي الحالي"
 ---
 
 # Journal of Fluid Mechanics (journal-of-fluid-mechanics)

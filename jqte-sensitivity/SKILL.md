@@ -1,5 +1,6 @@
 ---
 name: "jqte-sensitivity"
+name_ar: "تحليل الحساسية في JQTE"
 description: >-
   Use to design and report robustness for a 《数量经济技术经济研究》 (JQTE) manuscript where the contribution is measurement, a model, or a forecast — focusing on sensitivity to method choice, parameter / specification, data caliber, and sample window, rather than the placebo / parallel-trends battery of a causal paper. Use after the main estimates exist.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jqte
   - sensitivity
@@ -15,10 +17,14 @@ examples:
   - Use jqte sensitivity for this task
   - Help me apply jqte sensitivity to my current project
 name_zh: "《数量经济技术经济研究》敏感性分析"
+description_ar: "استخدم هذه المهارة لتصميم والإبلاغ عن المتانة لمخطوطة 《数量经济技术经济研究》 (JQTE) تكون مساهمتها القياس أو نموذجاً أو تنبؤاً — مع التركيز على الحساسية لاختيار الطريقة والمعاملات والمواصفات ومستوى البيانات ونافذة العينة، بدلاً من حزمة الدواء الوهمي والاتجاهات المتوازية لورقة سببية. استخدمها بعد توفر التقديرات الرئيسية."
 description_zh: "为以测度、模型或预测为贡献的《数量经济技术经济研究》稿件设计并报告稳健性：检验方法选择、参数与设定、数据口径和样本窗口的敏感性，而不是照搬因果论文的安慰剂检验。主结果出来后使用。"
 examples_zh:
   - "审稿人问换折旧率或换方法结论还成不成立，帮我设计敏感性矩阵"
   - "帮我做 DEA/SFA 方法替代下的效率排名秩相关检验，并按本刊方式报告"
+examples_ar:
+  - "استخدم تحليل الحساسية في JQTE لهذه المهمة"
+  - "ساعدني في تطبيق تحليل الحساسية في JQTE على مشروعي الحالي"
 ---
 
 # 敏感性与稳健性（jqte-sensitivity）

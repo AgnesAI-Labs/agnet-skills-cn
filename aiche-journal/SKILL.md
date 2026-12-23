@@ -1,5 +1,6 @@
 ---
 name: "aiche-journal"
+name_ar: "AIChE Journal"
 description: >-
   Use when targeting AIChE Journal or deciding whether a chemical-engineering manuscript fits this venue. Encodes the journal's fit, the fundamental-and-generalizable contribution bar, modeling-plus-experiment rigor, house style, the fundamentals-vs-applied routing, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - aiche
   - journal
@@ -15,10 +17,14 @@ examples:
   - Use aiche journal for this task
   - Help me apply aiche journal to my current project
 name_zh: "《AIChE Journal》期刊匹配"
+description_ar: "يُستخدم عند استهداف AIChE Journal أو تقرير مدى ملاءمة مخطوطة هندسة كيميائية لهذا المحفل. يضبط ملاءمة المجلة، وعتبة الإسهام الأساسي والقابل للتعميم، وصرامة النمذجة مع التجربة، والأسلوب الداخلي، والتوجيه بين الأساسي والتطبيقي، وإعادة فحص التقديم الرسمي، ومحددات الرفض السريع."
 description_zh: "评估化学工程稿件是否适合投《AIChE Journal》：该刊看重可推广的基础化工科学，如传递现象、热力学、反应工程、分离、界面与胶体及过程系统工程，而非单一工艺的案例优化，并提示投稿前复核和退稿雷区。"
 examples_zh:
   - "我的反应器优化案例研究适合投 AIChE Journal 吗？"
   - "这个只针对单一工艺的模拟论文为什么会被 AIChE Journal 视为偏应用而退稿？"
+examples_ar:
+  - "استخدم AIChE Journal لهذه المهمة"
+  - "ساعدني في تطبيق AIChE Journal على مشروعي الحالي"
 ---
 
 # AIChE Journal (aiche-journal)

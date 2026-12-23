@@ -1,5 +1,6 @@
 ---
 name: aws-ses
+name_ar: "Amazon SES"
 description: >-
   Amazon SES (Simple Email Service) sends and receives email through AWS:
   transactional and
@@ -26,6 +27,7 @@ license: Apache-2.0
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - aws
   - ses
@@ -35,11 +37,15 @@ examples:
   - Use aws ses for this task
   - Help me apply aws ses to my current project
 name_zh: "Amazon SES 邮件服务"
+description_ar: "يرسل Amazon SES (Simple Email Service) البريد ويستقبله عبر AWS: البريد المعاملاتي والتسويقي والقوالب وتتبع الارتدادات والشكاوى ومعالجة البريد الوارد. يُستخدم عندما يطلب المستخدم إرسال بريد بـ SES أو التحقق من نطاق أو إعداد DKIM أو نقل حساب SES من صندوق الرمل أو إنشاء قوالب بريد أو إرسالها بكميات أو إضافة مرفق أو ترويسة إلغاء الاشتراك أو التعامل مع الارتدادات والشكاوى بـ SNS أو إدارة قائمة الكبح أو تخزين البريد الوارد في S3 بقواعد استلام. يغطي SES v2 API (aws sesv2 وboto3 sesv2)."
 description_zh: >-
   使用 Amazon SES 收发事务、营销和通知邮件，涵盖域名验证、沙箱与配额、邮件模板、退信和投诉处理以及将收信转交 S3、SNS 或 Lambda。
 examples_zh:
   - "帮我用 SES 发送一封带 PDF 发票的订单确认邮件"
   - "域名刚验证完还在沙箱里，帮我写个脚本测试退信处理"
+examples_ar:
+  - "استخدم Amazon SES لهذه المهمة"
+  - "ساعدني في تطبيق Amazon SES على مشروعي الحالي"
 ---
 
 # AWS SES

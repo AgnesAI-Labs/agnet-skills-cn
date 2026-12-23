@@ -1,5 +1,6 @@
 ---
 name: "aerj-workflow"
+name_ar: "سير عمل AERJ"
 description: >-
   Use as the entry point for any American Educational Research Journal (AERJ) manuscript. Routes to the right AERJ sub-skill based on where you are in the lifecycle and whether the manuscript's field-wide education-research fit is clear. It dispatches; it does not draft content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - aerj
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use aerj workflow for this task
   - Help me apply aerj workflow to my current project
 name_zh: "《American Educational Research Journal》项目流程"
+description_ar: "يُستخدم كنقطة الدخول لأي مخطوطة American Educational Research Journal (AERJ). يوجّه إلى المهارة الفرعية الصحيحة في AERJ بناءً على موقعك في دورة الحياة وما إذا كانت ملاءمة المخطوطة لأبحاث التعليم على مستوى المجال واضحة. يرسل المهام؛ ولا يصوغ المحتوى."
 description_zh: "《American Educational Research Journal》（AERJ）投稿的总入口路由：先确认稿件的主导教育研究视角与全领域契合度，再按所处阶段分发到相应 aerj-* 子技能，负责调度而不负责起草。"
 examples_zh:
   - "我刚起笔写 AERJ 论文，帮我判断该走哪条流程和用哪些技能"
   - "稿子在重修中，AERJ 流程里接下来该用哪个技能？"
+examples_ar:
+  - "استخدم سير عمل AERJ لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل AERJ على مشروعي الحالي"
 ---
 
 # AERJ Workflow Router (aerj-workflow)

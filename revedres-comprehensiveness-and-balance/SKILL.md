@@ -1,5 +1,6 @@
 ---
 name: "revedres-comprehensiveness-and-balance"
+name_ar: "RER — الشمول والتوازن"
 description: >-
   Use when testing exhaustiveness, risk-of-bias, heterogeneity, and sensitivity for a Review of Educational Research (RER) review or meta-analysis. Hardens the synthesis against omission and fragility; it does not build the conceptual spine (revedres-organizing-framework) or settle coding reliability and open materials (revedres-transparency-and-reproducibility).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - revedres
   - comprehensiveness
@@ -16,10 +18,14 @@ examples:
   - Use revedres comprehensiveness and balance for this task
   - Help me apply revedres comprehensiveness and balance to my current project
 name_zh: "《Review of Educational Research》全面性与平衡性"
+description_ar: "يُستخدم عند اختبار الاستيعاب وخطر التحيز وعدم التجانس والحساسية لمراجعة أو تحليل ميتا في Review of Educational Research (RER). يحصّن التوليف ضد الإغفال والهشاشة؛ ولا يبني العمود الفقري المفاهيمي (revedres-organizing-framework) ولا يحسم موثوقية الترميز والمواد المفتوحة (revedres-transparency-and-reproducibility)."
 description_zh: "检验《Review of Educational Research》（RER）综述或元分析的全面性与稳健性：举证检索饱和、点名遗漏检验、灰色文献与语言覆盖，以及异质性、发表偏倚和敏感性分析。"
 examples_zh:
   - "我的 RER 系统综述被问是不是漏了研究，帮我做一次遗漏检验"
   - "这篇元分析只有合并效应没有异质性和敏感性分析，按 RER 要求补齐"
+examples_ar:
+  - "استخدم RER — الشمول والتوازن لهذه المهمة"
+  - "ساعدني في تطبيق RER — الشمول والتوازن على مشروعي الحالي"
 ---
 
 # Comprehensiveness & Balance (revedres-comprehensiveness-and-balance)

@@ -1,5 +1,6 @@
 ---
 name: "icalp-artifact-evaluation"
+name_ar: "تقييم مواد ICALP"
 description: >-
   Use to understand why ICALP (EATCS) has no artifact-evaluation track or badge scheme, and what plays the equivalent role for a pure-theory paper — the full version with complete proofs, reproducible computational certificates, and optional machine formalization — so authors coming from a systems/ML venue do not waste effort building an artifact ICALP does not evaluate.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - icalp
   - artifact
@@ -16,10 +18,14 @@ examples:
   - Use icalp artifact evaluation for this task
   - Help me apply icalp artifact evaluation to my current project
 name_zh: "ICALP 产物评估"
+description_ar: "استخدمه لفهم لماذا لا تملك ICALP (EATCS) مسار تقييم مواد أو نظام شارات، وما يلعب الدور المكافئ لورقة نظرية خالصة — النسخة الكاملة بالأدلة الكاملة والشهادات الحسابية القابلة للتكرار والتحقق الشكلي الآلي الاختياري — حتى لا يهدر المؤلفون القادمون من منصة أنظمة/تعلم آلة جهدهم في بناء مادة لا تقيّمها ICALP."
 description_zh: "解释 ICALP 为何没有产物评估 track 和徽章，以及纯理论论文用什么替代：完整证明的全版本、可复现的计算证书和可选的形式化验证，避免从系统或机器学习会议转投的作者白做一套不会被评审的 artifact。"
 examples_zh:
   - "我平时投系统会议，这次投 ICALP 需要准备 artifact 和可复现包吗？"
   - "ICALP 没有 artifact evaluation，理论论文该用什么来证明结果可被独立检查？"
+examples_ar:
+  - "استخدم تقييم مواد ICALP لهذه المهمة"
+  - "ساعدني في تطبيق تقييم مواد ICALP على مشروعي الحالي"
 ---
 
 # ICALP Artifact Evaluation (there isn't one — and what replaces it)

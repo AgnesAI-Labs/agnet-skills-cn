@@ -1,17 +1,23 @@
 ---
 name: power-bi-performance-troubleshooting
+name_ar: "استكشاف أخطاء أداء Power BI"
 name_zh: "Power BI 性能排障"
+description_ar: "مطالبة منهجية لتحديد مشكلات الأداء في نماذج وتقارير واستعلامات Power BI وتشخيصها وحلها."
 description: Systematic Power BI performance troubleshooting prompt for identifying, diagnosing, and resolving performance issues in Power BI models, reports, and queries.
 description_zh: "系统化排查 Power BI 性能问题：模型、报表与查询的定位、诊断与解决，给出可执行的优化方案。报表卡顿时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "This report takes 30 seconds to load"
   - "Find why the visual is slow"
 examples_zh:
   - "这张报表要加载 30 秒，查一下"
   - "找找这个视觉对象为什么慢"
+examples_ar:
+  - "يستغرق هذا التقرير 30 ثانية للتحميل"
+  - "اعرف سبب بطء المخطط المرئي"
 author: GitHub
 version: 1.0.0
 tags:

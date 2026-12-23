@@ -1,5 +1,6 @@
 ---
 name: tldraw
+name_ar: "tldraw للوحات اللانهائية"
 description: >-
   tldraw is a React SDK for building infinite-canvas apps — whiteboards, diagram
   editors, and visual tools — with a shape system, camera controls, snapshots,
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - canvas
   - whiteboard
@@ -23,11 +25,15 @@ examples:
   - Use tldraw for this task
   - Help me apply tldraw to my current project
 name_zh: "tldraw 无限画布"
+description_ar: "tldraw مجموعة SDK لـ React لبناء تطبيقات لوحات لا نهائية — لوحات بيضاء ومحررات مخططات وأدوات بصرية — بنظام أشكال وعناصر تحكم بالكاميرا ولقطات ولعب جماعي فوري. يُستخدم عند تضمين لوحة تعاونية أو لوحة بيضاء في تطبيق React، أو تعريف أشكال مخصصة، أو تشغيل المحرر برمجيًا، أو تصدير اللوحة كصورة، أو إضافة مزامنة اللعب الجماعي. ملاحظة: الاستخدام في الإنتاج يتطلب مفتاح ترخيص tldraw."
 description_zh: >-
   tldraw 是用于构建无限画布应用的 React SDK，可做白板、图表编辑器和可视化工具，提供图形系统、相机控制、快照和实时多人协作，适用于在 React 应用中嵌入画布、自定义图形、导出图片或接入同步。
 examples_zh:
   - "在 React 应用里嵌入 tldraw 白板，并定义一个可缩放的便签图形"
   - "用 tldraw 的 Editor API 把当前画板导出成 PNG 图片"
+examples_ar:
+  - "استخدم tldraw للوحات اللانهائية لهذه المهمة"
+  - "ساعدني في تطبيق tldraw للوحات اللانهائية على مشروعي الحالي"
 ---
 
 # tldraw — Infinite Canvas SDK

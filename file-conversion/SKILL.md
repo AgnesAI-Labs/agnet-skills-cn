@@ -1,5 +1,6 @@
 ---
 name: file-conversion
+name_ar: "تحويل صيغ الملفات"
 description: >-
   Use when the user needs a local file converted between common image, audio,
   video, document, or data formats. Select installed tools, preserve originals,
@@ -10,6 +11,7 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - file
   - conversion
@@ -17,11 +19,15 @@ examples:
   - Use file conversion for this task
   - Help me apply file conversion to my current project
 name_zh: "本地文件格式转换"
+description_ar: "يُستخدم عندما يحتاج المستخدم إلى تحويل ملف محلي بين صيغ الصور أو الصوت أو الفيديو أو المستندات أو البيانات الشائعة. يختار الأدوات المثبتة، ويحافظ على الملفات الأصلية، ويتحقق من الناتج."
 description_zh: >-
   在用户本机完成图片、音频、视频、文档和数据文件之间的格式转换，自动选择已安装工具，保留原始文件并校验输出结果，全程不把文件上传到任何在线转换服务。
 examples_zh:
   - "把这几张 HEIC 照片批量转成 JPG，保留原图"
   - "把这个 PDF 转成 Markdown，输出后确认内容没有缺失"
+examples_ar:
+  - "استخدم تحويل صيغ الملفات لهذه المهمة"
+  - "ساعدني في تطبيق تحويل صيغ الملفات على مشروعي الحالي"
 ---
 
 # Local file conversion

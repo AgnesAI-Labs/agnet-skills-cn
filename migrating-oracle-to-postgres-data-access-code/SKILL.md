@@ -1,17 +1,23 @@
 ---
 name: migrating-oracle-to-postgres-data-access-code
+name_ar: "ترحيل كود وصول Oracle إلى PostgreSQL"
 name_zh: "Oracle 迁 PG 数据层"
+description_ar: "يرحّل كود وصول البيانات .NET/C# من Oracle إلى PostgreSQL (Npgsql). يستبدل حزم NuGet لـ Oracle، ويعيد كتابة استخدام OracleConnection/OracleCommand/OracleDataReader، ويصلح تعيينات DbType، ويحدّث أنماط استدعاء الإجراءات المخزّنة، ويكيّف تهيئة سلسلة الاتصال. استخدمه عند ترحيل طبقة كود التطبيق لمشروع .NET أثناء ترحيل قاعدة بيانات من Oracle إلى PostgreSQL."
 description: "Migrates .NET/C# data access code from Oracle to PostgreSQL (Npgsql). Replaces Oracle NuGet packages, rewrites OracleConnection/OracleCommand/OracleDataReader usage, fixes DbType mappings, updates stored procedure invocation patterns, and adapts connection string configuration. Use when migrating the application code layer of a .NET project during an Oracle-to-PostgreSQL database migration."
 description_zh: "把 .NET/C# 数据访问代码从 Oracle 迁到 PostgreSQL（Npgsql）：替换 NuGet 包、改写 OracleConnection/Command/Reader、修正 DbType 映射与存储过程调用模式、适配连接串。迁移 .NET 应用代码层时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 examples:
   - "Migrate our C# data access layer to Npgsql"
   - "Rewrite these Oracle connection usages"
 examples_zh:
   - "把 C# 数据访问层迁到 Npgsql"
   - "改写这些 Oracle 连接的用法"
+examples_ar:
+  - "رحّل طبقة وصول البيانات C# لدينا إلى Npgsql"
+  - "أعد كتابة استخدامات اتصال Oracle هذه"
 author: GitHub
 version: 1.0.0
 tags:

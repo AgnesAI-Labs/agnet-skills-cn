@@ -1,5 +1,6 @@
 ---
 name: "fleet-hunting-with-velociraptor"
+name_ar: "التحري الجماعي باستخدام Velociraptor"
 description: >-
   Deploy a Velociraptor server and agents, then author VQL (Velociraptor Query Language) artifacts and run them as fleet-wide hunts, on-demand forensic collections, or standalone offline collectors. Use when hunting a TTP across hundreds or thousands of endpoints, collecting forensic artifacts during incident response without re-imaging, or generating collectors for unmanaged/air-gapped hosts.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - fleet
   - velociraptor
@@ -15,10 +17,14 @@ examples:
   - Use fleet hunting with velociraptor for this task
   - Help me apply fleet hunting with velociraptor to my current project
 name_zh: "Velociraptor 集群狩猎"
+description_ar: "نشر خادم Velociraptor ووكلائه، ثم تأليف عناصر VQL (Velociraptor Query Language) وتشغيلها كعمليات تحرٍّ على مستوى الأسطول أو مجموعات جنائية عند الطلب أو جامعات مستقلة دون اتصال. يُستخدم عند التحري عن TTP عبر مئات أو آلاف النقاط الطرفية، أو جمع عناصر جنائية أثناء الاستجابة للحوادث دون إعادة تهيئة الأجهزة، أو إنشاء جامعات للمضيفات غير المُدارة/المعزولة."
 description_zh: "部署 Velociraptor 服务端与客户端，编写 VQL（Velociraptor 查询语言）Artifact 并开展全网范围的狩猎、按需取证采集或生成离线采集器，适合在数百上千台终端上排查 TTP 或应急时避免重装系统。"
 examples_zh:
   - "在 500 台终端的 Velociraptor 集群上跑一个 VQL 狩猎，查找带可疑父进程的 powershell.exe"
   - "给一台隔离内网主机生成 Velociraptor 离线采集器，收集进程和网络连接证据"
+examples_ar:
+  - "استخدم التحري الجماعي باستخدام Velociraptor لهذه المهمة"
+  - "ساعدني في تطبيق التحري الجماعي باستخدام Velociraptor على مشروعي الحالي"
 ---
 # Fleet Hunting with Velociraptor
 

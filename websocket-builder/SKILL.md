@@ -1,5 +1,6 @@
 ---
 name: websocket-builder
+name_ar: "بناء تطبيقات WebSocket"
 description: >-
   When the user wants to build real-time features using WebSockets. Use when the
   user mentions "WebSocket," "real-time," "live updates," "socket," "ws," "push
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - websocket
   - real-time
@@ -23,11 +25,15 @@ examples:
   - Use websocket builder for this task
   - Help me apply websocket builder to my current project
 name_zh: "WebSocket 实时服务构建"
+description_ar: "عندما يريد المستخدم بناء ميزات فورية باستخدام WebSockets. يُستخدم عندما يذكر المستخدم \"WebSocket\" أو \"فوري\" أو \"تحديثات مباشرة\" أو \"socket\" أو \"ws\" أو \"إشعارات منبثقة\" أو \"دردشة مباشرة\" أو \"بث بيانات\" أو \"اتصال ثنائي الاتجاه\". يغطي إعداد الخادم، وإدارة الغرف، والمصادقة، والتعامل مع إعادة الاتصال، والتوسع باستخدام Redis pub/sub. لاستمرارية البيانات، راجع realtime-database."
 description_zh: >-
   构建生产级 WebSocket 服务，实现聊天、实时看板、协同编辑和推送通知，涵盖握手鉴权、房间频道管理、断线重连及 Redis 发布订阅横向扩展。
 examples_zh:
   - "用 Node.js 的 ws 库搭一个支持房间和断线重连的聊天服务"
   - "多台服务器部署的 WebSocket 实时看板怎么用 Redis 做消息广播"
+examples_ar:
+  - "استخدم بناء تطبيقات WebSocket لهذه المهمة"
+  - "ساعدني في تطبيق بناء تطبيقات WebSocket على مشروعي الحالي"
 ---
 
 # WebSocket Builder

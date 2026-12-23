@@ -1,5 +1,6 @@
 ---
 name: "quantitative-economics"
+name_ar: "الاقتصاد الكمي (QE)"
 description: >-
   Use when targeting Quantitative Economics (QE) or deciding whether a structural / quantitative manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - quantitative
   - economics
@@ -15,10 +17,14 @@ examples:
   - Use quantitative economics for this task
   - Help me apply quantitative economics to my current project
 name_zh: "《Quantitative Economics》期刊匹配"
+description_ar: "استخدمها عند الاستهداف للاقتصاد الكمي (QE) أو عند تحديد ما إذا كانت مخطوطة هيكلية/كمية تناسب هذه المنصة. تُرمّز ملاءمة المجلة والتأطير ومعيار الأسلوب والأدلة وأسلوب الدار وإعادة الفحص الرسمي للتقديم واستدلالات الرفض المكتبي."
 description_zh: "评估稿件是否适合投 Econometric Society 的《Quantitative Economics》（QE）：梳理该刊的结构与计算建模取向、选题框架和方法证据门槛、写作体例，并给出官方投稿复核要点与直接拒稿的常见信号。适合在选刊和改投重定位阶段做整体匹配判断。"
 examples_zh:
   - "帮我判断这篇结构与计算建模结合的稿子适不适合 Quantitative Economics"
   - "QE 和 Theoretical Economics 的定位有什么区别？我这篇该投哪本"
+examples_ar:
+  - "استخدم الاقتصاد الكمي (QE) لهذه المهمة"
+  - "ساعدني في تطبيق الاقتصاد الكمي (QE) على مشروعي الحالي"
 ---
 
 # Quantitative Economics (quantitative-economics)

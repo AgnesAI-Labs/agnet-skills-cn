@@ -1,5 +1,6 @@
 ---
 name: "mind"
+name_ar: "Mind"
 description: >-
   Use when targeting Mind or deciding whether an analytic philosophy manuscript fits this venue. Encodes the journal's fit as a leading generalist journal in the analytic/UK tradition, the argument-rigor and originality bar, dialectical-engagement expectations, house style (full-length articles plus critical notices) and double-blind norms, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,16 +9,21 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - mind
 examples:
   - Use mind for this task
   - Help me apply mind to my current project
 name_zh: "《Mind》期刊匹配"
+description_ar: "استخدمه عند استهداف مجلة Mind أو تقرير ما إذا كانت مخطوطة فلسفة تحليلية تناسب هذه المنصة. يشفّر ملاءمة المجلة كمجلة عامة رائدة في التقليد التحليلي/البريطاني، ومعيار صرامة الحجة والأصالة، وتوقعات التفاعل الجدلي، وأسلوب المجلة (مقالات كاملة زائد إشعارات نقدية) وأعراف التعمية المزدوجة، وإعادة التحقق الرسمي من التقديم، وقواعد الرفض المكتبي."
 description_zh: "判断分析哲学稿件是否适合投 Mind 这家英国传统、质量至上的综合哲学期刊：核对论文是否有原创而严密的论证、是否正面回应对手最强立场、是否掌握 critical notices 等体裁与双盲规范，并给出官方投稿复核点和直接拒稿风险。"
 examples_zh:
   - "我这篇分析哲学论文投 Mind 还是投更专门的期刊？帮我看看契合度"
   - "按 Mind 的用稿偏好检查一下这篇论文的论证原创性和对手方回应够不够"
+examples_ar:
+  - "استخدم Mind لهذه المهمة"
+  - "ساعدني في تطبيق Mind على مشروعي الحالي"
 ---
 
 # Mind (mind)

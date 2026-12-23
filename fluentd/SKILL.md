@@ -1,5 +1,6 @@
 ---
 name: fluentd
+name_ar: "تجميع السجلات بـ Fluentd"
 description: >-
   Configure Fluentd for unified log collection, routing, filtering, and
   forwarding across distributed systems. Use when a user needs to aggregate logs
@@ -11,6 +12,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - fluentd
   - logging
@@ -21,11 +23,15 @@ examples:
   - Use fluentd for this task
   - Help me apply fluentd to my current project
 name_zh: "Fluentd 日志采集"
+description_ar: "إعداد Fluentd لجمع السجلات وتوجيهها وتصفيتها وتمريرها بشكل موحّد عبر الأنظمة الموزعة. يُستخدم عندما يحتاج المستخدم إلى تجميع السجلات من مصادر متعددة، أو تحويل بيانات السجلات بالمرشحات، أو توجيه السجلات إلى وجهات مختلفة، أو إعداد Fluentd كجامع سجلات لـ Kubernetes."
 description_zh: >-
   配置 Fluentd 作为统一日志采集层，从应用、容器和基础设施收集、解析、过滤、转换并转发日志到多种后端，涵盖插件配置、多路路由、缓冲策略和 Kubernetes DaemonSet 部署。
 examples_zh:
   - "帮我写一份 Fluentd 配置，把 Nginx 日志过滤后分别发到 Elasticsearch 和 S3"
   - "在 Kubernetes 里用 DaemonSet 部署 Fluentd 收集所有节点日志"
+examples_ar:
+  - "استخدم تجميع السجلات بـ Fluentd لهذه المهمة"
+  - "ساعدني في تطبيق تجميع السجلات بـ Fluentd على مشروعي الحالي"
 ---
 
 # Fluentd

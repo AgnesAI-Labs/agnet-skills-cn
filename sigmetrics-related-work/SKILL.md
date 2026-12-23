@@ -1,5 +1,6 @@
 ---
 name: "sigmetrics-related-work"
+name_ar: "الأعمال ذات الصلة لـ SIGMETRICS"
 description: >-
   Use when positioning an ACM SIGMETRICS submission against the performance-evaluation literature across SIGMETRICS/POMACS, Performance Evaluation, QUESTA, TON, and the systems/learning/measurement neighbors (NSDI/OSDI, IMC, NeurIPS/ICML), writing delta-first contrast rather than a citation catalog, keeping self-citations double-anonymous, and handling concurrent and prior-version overlap.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - sigmetrics
   - related
@@ -16,10 +18,14 @@ examples:
   - Use sigmetrics related work for this task
   - Help me apply sigmetrics related work to my current project
 name_zh: "ACM SIGMETRICS 相关工作"
+description_ar: "يُستخدم عند وضع مساهمة ACM SIGMETRICS في سياق أدبيات تقييم الأداء عبر SIGMETRICS/POMACS وPerformance Evaluation وQUESTA وTON والجيران في الأنظمة والتعلم والقياس (NSDI/OSDI، IMC، NeurIPS/ICML)، وكتابة مغايرة تبدأ بالفارق لا بفهرس اقتباسات، والحفاظ على سرية الاقتباسات الذاتية، والتعامل مع الأعمال المتزامنة والتداخل مع إصدارات سابقة."
 description_zh: "在性能评估文献中定位 ACM SIGMETRICS 投稿，覆盖 SIGMETRICS/POMACS、Performance Evaluation、QUESTA、TON 及 NSDI、IMC、NeurIPS 等邻近领域，以差异导向对比而非引用清单，并保持自引双盲。"
 examples_zh:
   - "这篇性能评估论文怎么在 SIGMETRICS/POMACS 和 TON 文献中定位？"
   - "帮我改成差异导向的对比，而不是引用清单"
+examples_ar:
+  - "استخدم الأعمال ذات الصلة لـ SIGMETRICS لهذه المهمة"
+  - "ساعدني في تطبيق الأعمال ذات الصلة لـ SIGMETRICS على مشروعي الحالي"
 ---
 
 # SIGMETRICS Related Work

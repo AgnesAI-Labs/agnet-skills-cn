@@ -1,5 +1,6 @@
 ---
 name: "fse-camera-ready"
+name_ar: "النسخة النهائية لـ ESEC/FSE"
 description: >-
   Use when preparing an accepted ESEC/FSE paper for its PACMSE camera-ready, covering de-anonymization, the ACM Primary Article Template and PACMSE journal metadata (DOI, ORCID, CCS concepts), integrating reviewer-required changes without scope creep, permanentizing the Data Availability links, and the ACM artifact-badge handoff.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - fse
   - camera
@@ -16,10 +18,14 @@ examples:
   - Use fse camera ready for this task
   - Help me apply fse camera ready to my current project
 name_zh: "ACM FSE 最终版准备"
+description_ar: "استخدمه عند تحضير ورقة ESEC/FSE المقبولة لنسختها النهائية في PACMSE، ويغطي إزالة المجهولية، وقالب ACM Primary Article Template وبيانات PACMSE الوصفية (DOI، ORCID، مفاهيم CCS)، ودمج التغييرات المطلوبة من المراجعين دون تضخيم النطاق، وتثبيت روابط توفر البيانات، وتسليم شارة آثار ACM."
 description_zh: "准备 ESEC/FSE 录用论文的 PACMSE 最终版：恢复作者与致谢完成去匿名、套用 ACM Primary Article Template 和 PACMSE 期刊元数据，整合审稿要求但不扩大范围，并永久化数据可用性链接与衔接 artifact 徽章。"
 examples_zh:
   - "FSE 论文录用了，帮我检查 PACMSE camera-ready 的去匿名和 ACM 模板要求"
   - "FSE 最终版要补 DOI、ORCID、CCS 概念并把数据链接永久化，怎么弄？"
+examples_ar:
+  - "استخدم النسخة النهائية لـ ESEC/FSE لهذه المهمة"
+  - "ساعدني في تطبيق النسخة النهائية لـ ESEC/FSE على مشروعي الحالي"
 ---
 
 # FSE Camera Ready

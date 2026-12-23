@@ -1,5 +1,6 @@
 ---
 name: "cell-rebuttal"
+name_ar: "رد Cell"
 description: >-
   Use after Cell reviews arrive to triage the decision, prioritize the (often substantial) new experiments by impact × feasibility, and draft a point-by-point response that is respectful, evidence-led, and closes the "completeness" gaps reviewers demand. Do not run before the experiments and revision are actually done.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cell
   - rebuttal
@@ -15,10 +17,14 @@ examples:
   - Use cell rebuttal for this task
   - Help me apply cell rebuttal to my current project
 name_zh: "《Cell》审稿回复"
+description_ar: "تُستخدم بعد وصول مراجعات Cell لفرز القرار، وترتيب التجارب الجديدة (الغالبية الضخمة غالبًا) حسب الأثر × الجدوى، وصياغة رد نقطة بنقطة محترم ومدفوع بالأدلة يسدّ فجوات «الاكتمال» التي يطالب بها المراجعون. لا تشغّله قبل إنجاز التجارب والمراجعة فعليًا."
 description_zh: "收到 Cell 审稿意见后分诊决定、按影响与可行性排序通常大量的补实验，并撰写尊重、以证据为中心的逐条回复信，补齐审稿人要求的完整性缺口；必须在实验和修订真正完成后再使用。"
 examples_zh:
   - "Cell 审稿人要求补两个关键动物实验，帮我按影响和可行性排优先级"
   - "大修实验做完了，帮我把 Cell 的逐条回复信写出来"
+examples_ar:
+  - "استخدم رد Cell لهذه المهمة"
+  - "ساعدني في تطبيق رد Cell على مشروعي الحالي"
 ---
 
 # Reviewer Rebuttal (cell-rebuttal)

@@ -1,17 +1,23 @@
 ---
 name: mcp-server-patterns
+name_ar: "أنماط خوادم MCP"
 name_zh: "MCP 服务器模式"
+description_ar: "ابنِ خوادم MCP باستخدام SDK لـ Node/TypeScript — الأدوات والموارد والموجّهات والتحقق عبر Zod وstdio مقابل Streamable HTTP. استخدم Context7 أو وثائق MCP الرسمية لأحدث API. استخدمه عند بناء أو تصحيح خادم MCP — الأدوات أو الموارد أو الموجّهات أو التحقق أو اختيار النقل."
 description: Build MCP servers with Node/TypeScript SDK — tools, resources, prompts, Zod validation, stdio vs Streamable HTTP. Use Context7 or official MCP docs for latest API. Use when building or debugging an MCP server — tools, resources, prompts, validation, or transport choice.
 description_zh: "用 Node/TypeScript SDK 构建 MCP 服务器：工具、资源、提示词、Zod 校验、stdio 与 Streamable HTTP 传输选择；SDK API 迭代快，查 Context7 或官方文档取最新用法。构建或调试 MCP 服务器时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Build an MCP server with Zod validation"
   - "Choose between stdio and HTTP transport"
 examples_zh:
   - "用 Zod 校验做一个 MCP 服务器"
   - "选 stdio 还是 HTTP 传输？"
+examples_ar:
+  - "ابنِ خادم MCP بالتحقق عبر Zod"
+  - "اختر بين نقل stdio وHTTP"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

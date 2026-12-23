@@ -1,5 +1,6 @@
 ---
 name: peft-fine-tuning
+name_ar: "PEFT"
 description: >-
   Parameter-efficient fine-tuning for LLMs using LoRA, QLoRA, and 25+ methods.
   Use when fine-tuning large models (7B-70B) with limited GPU memory, when you
@@ -12,6 +13,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - fine-tuning
   - peft
@@ -23,11 +25,15 @@ examples:
   - Use peft fine tuning for this task
   - Help me apply peft fine tuning to my current project
 name_zh: "Hugging Face PEFT 微调"
+description_ar: "ضبط دقيق فعّال للمعاملات لنماذج LLM باستخدام LoRA وQLoRA وأكثر من 25 طريقة. استخدمه عند الضبط الدقيق للنماذج الكبيرة (7B-70B) بذاكرة GPU محدودة، أو عندما تحتاج إلى تدريب أقل من 1% من المعاملات بأقل خسارة دقة، أو لخدمة محولات متعددة. مكتبة HuggingFace الرسمية المتكاملة مع منظومة transformers."
 description_zh: >-
   基于 Hugging Face PEFT 库的参数高效微调，通过 LoRA、QLoRA 等 25 种以上适配器方法只训练不到 1% 的参数，支持多适配器部署。适用于显存受限时微调 7B 到 70B 模型并保留接近全量微调的效果。
 examples_zh:
   - "用 Hugging Face PEFT 给 70B 模型加 LoRA 适配器，显存只有 48G"
   - "同一个基座模型怎么同时部署多个任务的 LoRA 适配器"
+examples_ar:
+  - "استخدم PEFT لهذه المهمة"
+  - "ساعدني في تطبيق PEFT على مشروعي الحالي"
 ---
 
 # PEFT (Parameter-Efficient Fine-Tuning)

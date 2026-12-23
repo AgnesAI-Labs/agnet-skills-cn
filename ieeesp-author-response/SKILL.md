@@ -1,5 +1,6 @@
 ---
 name: "ieeesp-author-response"
+name_ar: "رد المؤلف على IEEE S&P"
 description: >-
   Use when drafting the IEEE S&P (Oakland) rebuttal for second-round papers — the 750-word non-interactive rebuttal or the interactive rebuttal with requested results and a revised PDF — including triaging reviews under the ~5-day window, answering adaptive-attack and threat-model objections, handling ethics questions with documentation, and the optional response to an accepted paper's public meta-review.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ieeesp
   - author
@@ -16,10 +18,14 @@ examples:
   - Use ieeesp author response for this task
   - Help me apply ieeesp author response to my current project
 name_zh: "IEEE S&P 审稿回复"
+description_ar: "استخدمه عند صياغة رد IEEE S&P (Oakland) لأوراق الجولة الثانية — الرد غير التفاعلي ذو 750 كلمة أو الرد التفاعلي بالنتائج المطلوبة وPDF المعدّل — بما في ذلك فرز المراجعات تحت نافذة ~5 أيام، والإجابة عن اعتراضات الهجوم التكيفي ونموذج التهديد، والتعامل مع أسئلة الأخلاقيات بالتوثيق، والرد الاختياري على المراجعة الفوقية العامة لورقة مقبولة."
 description_zh: "为进入第二轮评审的 IEEE S&P 论文起草审稿回复：在约五天窗口内分诊意见，按 750 词非交互式或交互式模式（可补结果并交修订 PDF）撰写，回应自适应攻击、威胁模型与伦理质疑。"
 examples_zh:
   - "收到 IEEE S&P 第二轮评审的 750 词 rebuttal 要求，帮我梳理要回答哪些关键反对意见"
   - "审稿人质疑我的防御没考虑自适应攻击，回复该怎么写？"
+examples_ar:
+  - "استخدم رد المؤلف على IEEE S&P لهذه المهمة"
+  - "ساعدني في تطبيق رد المؤلف على IEEE S&P على مشروعي الحالي"
 ---
 
 # IEEE S&P Author Response

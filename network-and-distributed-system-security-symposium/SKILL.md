@@ -1,5 +1,6 @@
 ---
 name: "network-and-distributed-system-security-symposium"
+name_ar: "NDSS"
 description: >-
   Use when targeting Network and Distributed System Security Symposium (NDSS) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for security flagship.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - network
   - distributed
@@ -18,10 +20,14 @@ examples:
   - Use network and distributed system security symposium for this task
   - Help me apply network and distributed system security symposium to my current project
 name_zh: "NDSS 会议匹配"
+description_ar: "استخدمه عند استهداف Network and Distributed System Security Symposium (NDSS) أو تقرير ما إذا كانت مخطوطة علوم حاسوب تناسب هذه المنصة. يشفّر ملاءمة المؤتمر، والتأطير، ومعيار الأدلة، وفحوص دورة التقديم، وموقف الرد، ومخاطر الرفض المكتبي لمنصة الأمان الرائدة."
 description_zh: "网络安全、分布式系统安全、Web 安全、隐私与应用密码学方向的稿件能否投 NDSS？该会看重贴近现实的攻击者模型与严谨实验验证；技能评估会议契合度、贡献框定、证据门槛和投稿周期，也提示审稿回复姿态与直接拒稿风险。"
 examples_zh:
   - "这篇关于分布式系统隐私保护的论文适合投 NDSS 吗？"
   - "按 NDSS 的评审口味，我的攻击者模型和实验验证还缺什么？"
+examples_ar:
+  - "استخدم NDSS لهذه المهمة"
+  - "ساعدني في تطبيق NDSS على مشروعي الحالي"
 ---
 
 # Network and Distributed System Security Symposium (NDSS)

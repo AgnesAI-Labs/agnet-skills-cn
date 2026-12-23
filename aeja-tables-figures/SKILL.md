@@ -1,5 +1,6 @@
 ---
 name: "aeja-tables-figures"
+name_ar: "جداول ورسوم AEJ: Applied"
 description: >-
   Use when building or revising the exhibits of an American Economic Journal: Applied Economics (AEJ: Applied) manuscript so the main causal result is legible in one table or figure and respects AEA house presentation norms. Formats exhibits; it does not establish the result (aeja-identification / aeja-robustness) or write the surrounding prose.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - aeja
   - tables
@@ -16,10 +18,14 @@ examples:
   - Use aeja tables figures for this task
   - Help me apply aeja tables figures to my current project
 name_zh: "《American Economic Journal: Applied Economics》表格图表"
+description_ar: "يُستخدم عند بناء أو مراجعة معروضات مخطوطة American Economic Journal: Applied Economics (AEJ: Applied) بحيث تكون النتيجة السببية الرئيسية واضحة في جدول أو رسم واحد وتحترم أعراف العرض الداخلية في AEA. ينسّق المعروضات؛ ولا يثبت النتيجة (aeja-identification / aeja-robustness) أو يكتب النثر المحيط."
 description_zh: "为 AEJ: Applied 稿件制作或修改图表，让主因果结果在一张表或图中一目了然并符合 AEA 排版规范：不用星号标显著性、括号内报标准误、注释自足，并让事件研究、RD 和第一阶段图承载识别。"
 examples_zh:
   - "帮我重排 AEJ Applied 的主表，让核心估计一秒就能找到"
   - "AEA 风格不用星号标显著性，我的表格和事件研究图该怎么改？"
+examples_ar:
+  - "استخدم جداول ورسوم AEJ: Applied لهذه المهمة"
+  - "ساعدني في تطبيق جداول ورسوم AEJ: Applied على مشروعي الحالي"
 ---
 
 # Tables & Figures (aeja-tables-figures)

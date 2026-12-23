@@ -1,5 +1,6 @@
 ---
 name: transformers
+name_ar: "Hugging Face Transformers للنماذج"
 description: >-
   Hugging Face Transformers for loading Hub models, running pipeline inference,
   text generation, and Trainer fine-tuning on NLP, vision, audio, and multimodal
@@ -11,17 +12,22 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - transformers
 examples:
   - Use transformers for this task
   - Help me apply transformers to my current project
 name_zh: "Hugging Face Transformers"
+description_ar: "Hugging Face Transformers لتحميل نماذج Hub، وتشغيل استدلال pipeline، وتوليد النصوص، والضبط الدقيق بـ Trainer على مهام معالجة اللغة الطبيعية والرؤية والصوت والمهام متعددة الوسائط. ينطبق عند العمل مع AutoModel أو pipelines أو tokenizers أو إعدادات التوليد أو TrainingArguments داخل Transformers."
 description_zh: >-
   使用 Hugging Face Transformers 加载 Hub 预训练模型，运行 pipeline 推理、文本生成以及基于 Trainer 的微调，覆盖 NLP、视觉、音频和多模态任务，适用于 AutoModel、tokenizer、生成配置和 TrainingArguments 相关开发。
 examples_zh:
   - "用 Transformers 的 pipeline 对这批中文评论做情感分类"
   - "用 Trainer 在自己的数据集上微调一个文本分类模型，并配置 TrainingArguments"
+examples_ar:
+  - "استخدم Hugging Face Transformers للنماذج لهذه المهمة"
+  - "ساعدني في تطبيق Hugging Face Transformers للنماذج على مشروعي الحالي"
 ---
 
 # Transformers

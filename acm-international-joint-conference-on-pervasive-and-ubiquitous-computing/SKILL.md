@@ -1,5 +1,6 @@
 ---
 name: "acm-international-joint-conference-on-pervasive-and-ubiquitous-computing"
+name_ar: "مؤتمر UbiComp للحوسبة الشاملة"
 description: >-
   Use when targeting ACM International Joint Conference on Pervasive and Ubiquitous Computing (UbiComp) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for ubiquitous computing.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - acm
   - international
@@ -20,10 +22,14 @@ examples:
   - Use acm international joint conference on pervasive and ubiquitous computing for this task
   - Help me apply acm international joint conference on pervasive and ubiquitous computing to my current project
 name_zh: "ACM UbiComp 会议匹配"
+description_ar: "يُستخدم عند استهداف ACM International Joint Conference on Pervasive and Ubiquitous Computing (UbiComp) أو تقرير مدى ملاءمة مخطوطة علوم حاسوب لهذا المحفل. يضبط ملاءمة المؤتمر، والتأطير، وعتبة الأدلة، وفحوص دورة التقديم، وموقف الرد، ومخاطر الرفض السريع (desk-reject) للحوسبة الشاملة."
 description_zh: "泛在计算、感知、移动与可穿戴系统、情境感知和真实部署方向的论文是否适合 ACM UbiComp？技能要求部署级感知证据或现场交互数据，并覆盖贡献定位、投稿周期核查、审稿回复与桌拒风险。"
 examples_zh:
   - "我这篇可穿戴压力监测系统的真实部署研究适合投 UbiComp 吗？"
   - "帮我按 UbiComp 的要求检查这篇情境感知论文的现场数据和评估"
+examples_ar:
+  - "استخدم مؤتمر UbiComp للحوسبة الشاملة لهذه المهمة"
+  - "ساعدني في تطبيق مؤتمر UbiComp للحوسبة الشاملة على مشروعي الحالي"
 ---
 
 # ACM International Joint Conference on Pervasive and Ubiquitous Computing (UbiComp)

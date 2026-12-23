@@ -1,5 +1,6 @@
 ---
 name: "stroke"
+name_ar: "Stroke"
 description: >-
   Use when targeting Stroke or deciding whether a cerebrovascular-disease study fits this venue. Encodes the journal's fit, the clinical/translational/basic cerebrovascular evidence bar, reporting-guideline and registration requirements, AHA/ASA house style, official-submission re-check, and desk-reject heuristics. Venue-fit aid only, not clinical advice.
 author: "brycewang-stanford"
@@ -8,16 +9,21 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - stroke
 examples:
   - Use stroke for this task
   - Help me apply stroke to my current project
 name_zh: "《Stroke》期刊匹配"
+description_ar: "استخدمه عند استهداف Stroke أو تقرير ما إذا كانت دراسة مرض دماغي وعائي تناسب هذا المنفذ. يرمّز ملاءمة المجلة، ومعيار أدلة الأمراض الدماغية الوعائية السريرية/الترجمية/الأساسية، ومتطلبات إرشادات الإبلاغ والتسجيل، وأسلوب AHA/ASA، وإعادة الفحص الرسمي للتقديم، وقواعد الرفض المكتبي. مساعد لملاءمة المنفذ فقط، وليس نصيحة سريرية."
 description_zh: "判断脑血管病研究是否适合投 AHA/ASA 旗下期刊 Stroke：覆盖缺血性与出血性卒中、蛛网膜下腔出血、脑小血管病、预防、再灌注与康复等主题的临床、转化和基础证据门槛、报告规范与注册要求以及投稿前需要规避的桌拒点。"
 examples_zh:
   - "这篇脑小血管病的临床研究适不适合投 Stroke 期刊"
   - "按 Stroke 的 AHA/ASA 体例和报告规范帮我检查投稿前还差什么"
+examples_ar:
+  - "استخدم Stroke لهذه المهمة"
+  - "ساعدني في تطبيق Stroke على مشروعي الحالي"
 ---
 
 # Stroke (stroke)

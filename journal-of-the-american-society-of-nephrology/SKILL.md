@@ -1,5 +1,6 @@
 ---
 name: "journal-of-the-american-society-of-nephrology"
+name_ar: "مجلة الجمعية الأمريكية لأمراض الكلى (JASN)"
 description: >-
   Use when targeting the Journal of the American Society of Nephrology or deciding whether a nephrology clinical, translational, or basic study fits this venue. Encodes the journal's fit across kidney disease, dialysis, transplantation, and renal physiology, the mechanistic and evidence bar, reporting-guideline and registration requirements, ASN house style, official-submission re-check, and desk-reject heuristics. Venue-fit aid only, not clinical advice.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - american
@@ -17,10 +19,14 @@ examples:
   - Use journal of the american society of nephrology for this task
   - Help me apply journal of the american society of nephrology to my current project
 name_zh: "《Journal of the American Society of Nephrology》期刊匹配"
+description_ar: "استخدم هذه المهارة عند استهداف مجلة الجمعية الأمريكية لأمراض الكلى أو عند تقييم مدى ملاءمة دراسة سريرية أو انتقالية أو أساسية في أمراض الكلى لهذه الجهة. توضح مدى ملاءمة المجلة عبر أمراض الكلى والغسيل الكلوي وزراعة الكلى وفسيولوجيا الكلى، ومعيار الآلية والأدلة، ومتطلبات إرشادات الإبلاغ والتسجيل، وأسلوب ASN الداخلي، وإعادة التحقق الرسمي من التقديم، واستدلالات الرفض المكتبي. أداة لملاءمة الجهة فقط، وليست نصيحة سريرية."
 description_zh: "评估肾脏病学临床、转化与基础研究是否适合 Journal of the American Society of Nephrology，覆盖肾病、透析、移植与肾脏生理，看重机制或临床推进，并核对报告指南、临床试验注册要求、体例与桌拒风险。"
 examples_zh:
   - "这篇透析患者队列研究适合投 JASN 吗？"
   - "按 Journal of the American Society of Nephrology 的报告规范核对稿件"
+examples_ar:
+  - "استخدم مجلة الجمعية الأمريكية لأمراض الكلى (JASN) لهذه المهمة"
+  - "ساعدني في تطبيق مجلة الجمعية الأمريكية لأمراض الكلى (JASN) على مشروعي الحالي"
 ---
 
 # Journal of the American Society of Nephrology (journal-of-the-american-society-of-nephrology)

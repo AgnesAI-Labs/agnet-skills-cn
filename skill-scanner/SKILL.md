@@ -1,17 +1,23 @@
 ---
 name: skill-scanner
+name_ar: "فاحص المهارات"
 name_zh: "技能安全扫描"
+description_ar: "فحص مهارات الوكلاء لمشكلات الأمان. يُستخدم عند طلب «افحص مهارة» أو «دقّق مهارة» أو «راجع أمان المهارة» أو «تحقق من الحقن في المهارة» أو «تحقق من SKILL.md» أو تقييم سلامة مهارة الوكيل للتثبيت. يفحص حقن التوجيهات، والسكربتات الخبيثة، والأذونات المفرطة، وتسرب الأسرار، ومخاطر سلسلة التوريد."
 description: "Scan agent skills for security issues. Use when asked to \"scan a skill\", \"audit a skill\", \"review skill security\", \"check skill for injection\", \"validate SKILL.md\", or assess whether an agent skill is safe to install. Checks for prompt injection, malicious scripts, excessive permissions, secret exposure, and supply chain risks."
 description_zh: "安装前扫描智能体技能的安全问题：提示词注入、恶意脚本、过度权限、密钥暴露与供应链风险。被问这个技能能不能安全安装时使用；需要 uv。"
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 examples:
   - "Scan this skill before installing"
   - "Check this SKILL.md for injection"
 examples_zh:
   - "装之前扫一下这个技能"
   - "检查这份 SKILL.md 有没有注入"
+examples_ar:
+  - "افحص هذه المهارة قبل التثبيت"
+  - "تحقق من SKILL.md هذا من الحقن"
 author: Sentry
 version: 1.0.0
 tags:

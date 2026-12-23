@@ -1,5 +1,6 @@
 ---
 name: "revacc-submission"
+name_ar: "RAST — ما قبل الإرسال"
 description: >-
   Use when a Review of Accounting Studies (RAST) manuscript is close to submission and needs the Editorial Manager preflight — anonymization for double-blind review, the submission fee and its deadline, file completeness, and format compliance. Runs the preflight; it does not polish prose (revacc-writing-style) or plan the review cycle (revacc-review-process).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - revacc
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use revacc submission for this task
   - Help me apply revacc submission to my current project
 name_zh: "《Review of Accounting Studies》投稿检查"
+description_ar: "يُستخدم عندما تقترب مخطوطة Review of Accounting Studies (RAST) من الإرسال وتحتاج الفحص النهائي عبر Editorial Manager — إخفاء الهوية للمراجعة المزدوجة التعمية، ورسوم الإرسال وموعدها، واكتمال الملفات، والامتثال للتنسيق. يجري الفحص النهائي؛ ولا يصقل النص (revacc-writing-style) ولا يخطط لدورة المراجعة (revacc-review-process)."
 description_zh: "在投稿《Review of Accounting Studies》（RAST）前通过 Editorial Manager 做检查：完成双盲匿名、在 7 天内缴纳 500 美元投稿费（直接拒稿会扣除 75 美元手续费后退还），核对文件完整性与格式，并比较走常规期刊通道还是 RAST Conference 通道。"
 examples_zh:
   - "准备在 Editorial Manager 投 RAST，帮我检查双盲匿名和 500 美元投稿费的时间"
   - "RAST 投稿费和文件完整性有哪些硬性要求？帮我做最终预检"
+examples_ar:
+  - "استخدم RAST — ما قبل الإرسال لهذه المهمة"
+  - "ساعدني في تطبيق RAST — ما قبل الإرسال على مشروعي الحالي"
 ---
 
 # Submission Preflight (revacc-submission)

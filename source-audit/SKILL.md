@@ -1,5 +1,6 @@
 ---
 name: source-audit
+name_ar: "تدقيق المصادر"
 description: >-
   Use before publishing a draft that cites links: verify that each claim is
   actually supported by the source it points to, link by link. Triggers include
@@ -14,6 +15,7 @@ license: MIT
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 tags:
   - source
   - audit
@@ -21,11 +23,15 @@ examples:
   - Use source audit for this task
   - Help me apply source audit to my current project
 name_zh: "信源核查审稿"
+description_ar: "استخدمه قبل نشر مسودة تستشهد بروابط: تحقّق من أن كل ادعاء تدعمه فعلًا المصادر التي يشير إليها، رابطًا برابط. تتضمن المحفّزات مراجعة الأوراق، والتحقق من المصادر، والفحص قبل النشر، والتحقق من الحقائق، وهل يمكن نشر هذا، وهل ما فيه صحيح، أو أي مراجعة لمقال أو قائمة أدوات أو مقارنة أو منشور مراجعة مع اقتباسات. ينتج أحكامًا لكل ادعاء (مدعوم، جزئي، متعارض، غير موجود، غير قابل للوصول) مع أدلة مقتبسة. ليس للتحرير اللغوي أو مراجعة البنية أو البحث من الصفر."
 description_zh: >-
   在发布前逐条核查稿件中引用的链接是否真正支持对应论断，给出 supported、partial、contradicted 等判定及原文引用证据，只做信源核实不做文字润色。
 examples_zh:
   - "这篇对比文章里引用了十几个链接，发布前帮我逐条核查信源"
   - "审一下这份工具推荐稿，看看哪些论断其实原文并没有支持"
+examples_ar:
+  - "استخدم تدقيق المصادر لهذه المهمة"
+  - "ساعدني في تطبيق تدقيق المصادر على مشروعي الحالي"
 ---
 
 # Source Audit

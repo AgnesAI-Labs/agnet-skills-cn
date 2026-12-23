@@ -1,5 +1,6 @@
 ---
 name: okr-generator
+name_ar: "مولّد OKR"
 description: >-
   Generates structured OKR plans (Objectives and Key Results) for teams and
   companies following Google/Intel methodology. Takes company goals, team
@@ -12,6 +13,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - okr
   - generator
@@ -19,11 +21,15 @@ examples:
   - Use okr generator for this task
   - Help me apply okr generator to my current project
 name_zh: "OKR 生成器"
+description_ar: "يولّد خطط OKR منظمة (الأهداف والنتائج الرئيسية) للفرق والشركات وفق منهجية Google/Intel. يأخذ أهداف الشركة ووظيفة الفريق والربع والمقاييس الحالية لإنتاج okr-plan.md شامل يتضمن الأهداف والنتائج الرئيسية ومعايير التقييم وخريطة المواءمة وإيقاع المتابعة وقوالب المراجعة."
 description_zh: >-
   按 Google 和 Intel 方法论，根据公司目标、团队职能、季度和当前指标生成结构化的 OKR 计划文档，包含目标、关键结果、评分标准、对齐关系和复盘模板。
 examples_zh:
   - "根据我们 Q1 的营收和留存基线，生成下季度的产品团队 OKR 计划。"
   - "帮我把公司年度目标拆成三个团队各自的 OKR，并附评分标准。"
+examples_ar:
+  - "استخدم مولّد OKR لهذه المهمة"
+  - "ساعدني في تطبيق مولّد OKR على مشروعي الحالي"
 ---
 
 # OKR Generator

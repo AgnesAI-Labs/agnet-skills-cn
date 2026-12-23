@@ -1,5 +1,6 @@
 ---
 name: postmark
+name_ar: "Postmark للبريد التعاملي"
 description: >-
   Postmark is an email delivery API for transactional mail such as password
   resets, receipts and notifications. Use when a user asks to send reliable
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
+category_name_ar: "إنتاجية المكتب"
 tags:
   - postmark
   - email
@@ -22,11 +24,15 @@ examples:
   - Use postmark for this task
   - Help me apply postmark to my current project
 name_zh: "Postmark 事务邮件"
+description_ar: "Postmark واجهة API لتسليم البريد التعاملي مثل إعادة تعيين كلمات المرور والإيصالات والإشعارات. استخدمها حين يطلب المستخدم إرسال رسائل بريد تعاملية موثوقة، أو تحسين موثوقية التسليم، أو استخدام قوالب بريد بمتغيرات، أو إرسال دفعات، أو استقبال بريد وارد عبر webhook، أو إعداد إرسال البريد لتطبيق SaaS."
 description_zh: >-
   Postmark 是专注事务邮件的邮件投递 API，用于发送密码重置、收据和通知等邮件，支持模板变量、批量发送、退信与投诉处理、入站邮件 webhook 以及提升送达率。
 examples_zh:
   - "用 Postmark 给 SaaS 应用发密码重置邮件，并使用带变量的模板"
   - "帮我用 Postmark 批量发送一批收据邮件，并配置入站邮件 webhook"
+examples_ar:
+  - "استخدم Postmark للبريد التعاملي لهذه المهمة"
+  - "ساعدني في تطبيق Postmark للبريد التعاملي على مشروعي الحالي"
 ---
 
 # Postmark

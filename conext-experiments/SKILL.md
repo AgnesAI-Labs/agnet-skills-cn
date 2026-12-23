@@ -1,5 +1,6 @@
 ---
 name: "conext-experiments"
+name_ar: "تجارب CoNEXT"
 description: >-
   Use when designing or auditing the evaluation of an ACM CoNEXT paper — matching evidence to claim shape with real testbeds and deployments, honest and tuned baselines, measurement statistics and uncertainty, trace and config provenance, and contamination-aware ablations for ML-for-networking work.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - conext
   - experiments
@@ -15,10 +17,14 @@ examples:
   - Use conext experiments for this task
   - Help me apply conext experiments to my current project
 name_zh: "ACM CoNEXT 实验设计"
+description_ar: "استخدمه عند تصميم أو تدقيق تقييم ورقة ACM CoNEXT — مطابقة الأدلة لشكل الادعاء بمنصات اختبار ونشر حقيقية، وخطوط أساس صادقة ومضبوطة، وإحصاءات القياس وعدم اليقين، ومصدر التتبع والإعداد، واستئصال واعٍ بالتلوث لأعمال ML-for-networking."
 description_zh: "设计或审查 ACM CoNEXT 论文的实验评估，要求证据与论点形态匹配、使用真实测试床/部署/轨迹数据、基线与调参诚实、报告测量统计与不确定性、保留 trace 与配置来源，并针对 ML for networking 设计防数据污染的消融。"
 examples_zh:
   - "我这篇网络调度论文的实验够不够 CoNEXT 的系统测量标准？"
   - "帮我审查 CoNEXT 论文的基线公平性和不确定性报告"
+examples_ar:
+  - "استخدم تجارب CoNEXT لهذه المهمة"
+  - "ساعدني في تطبيق تجارب CoNEXT على مشروعي الحالي"
 ---
 
 # CoNEXT Experiments

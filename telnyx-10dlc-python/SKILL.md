@@ -1,5 +1,6 @@
 ---
 name: "telnyx-10dlc-python"
+name_ar: "تسجيل 10DLC — Python SDK"
 description: >-
   10DLC brand and campaign registration for US A2P messaging compliance. Assign phone numbers to campaigns.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - 10dlc
@@ -16,10 +18,14 @@ examples:
   - Use telnyx 10dlc python for this task
   - Help me apply telnyx 10dlc python to my current project
 name_zh: "Telnyx 10DLC 品牌活动注册（Python）"
+description_ar: "تسجيل العلامات والحملات في 10DLC للامتثال لرسائل A2P في الولايات المتحدة. عيّن أرقام الهاتف للحملات."
 description_zh: "使用 Telnyx Python SDK 注册 10DLC 品牌和活动，并调用号码分配接口把短信号码加入活动，满足美国 A2P 短信合规要求。"
 examples_zh:
   - "用 Python SDK 给 Telnyx 注册 10DLC 品牌和活动"
   - "用 Python 检查哪些号码还没有绑定 10DLC 活动"
+examples_ar:
+  - "استخدم تسجيل 10DLC — Python SDK لهذه المهمة"
+  - "ساعدني في تطبيق تسجيل 10DLC — Python SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

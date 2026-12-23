@@ -1,5 +1,6 @@
 ---
 name: "jmgmt-theory-development"
+name_ar: "بناء النظرية — JOM"
 description: >-
   Use when the theoretical argument is the bottleneck for a Journal of Management (JOM) manuscript — building constructs, mechanisms, boundary conditions, and a priori hypotheses (or a review's organizing framework). Constructs the theory; it does not run the analysis (jmgmt-data-analysis) or write the contribution paragraph (jmgmt-contribution-framing).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jmgmt
   - theory
@@ -16,10 +18,14 @@ examples:
   - Use jmgmt theory development for this task
   - Help me apply jmgmt theory development to my current project
 name_zh: "《Journal of Management》理论构建"
+description_ar: "استخدمها عندما تكون الحجة النظرية هي العقبة لمخطوطة Journal of Management (JOM) — بناء البنى والآليات وشروط الحدود والفرضيات المسبقة (أو إطار تنظيم مراجعة). تبني النظرية؛ ولا تجري التحليل (jmgmt-data-analysis) ولا تكتب فقرة المساهمة (jmgmt-contribution-framing)."
 description_zh: "构建《Journal of Management》（Journal of Management，JOM）稿件的理论论证：界定构念、机制与边界条件，事先推出方向明确的研究假设，或为综述和元分析搭一个统整框架，避免根据结果倒推假设（HARKing）。"
 examples_zh:
   - "我的假设现在只有“A 与 B 正相关”，帮我按 JOM 要求补出机制、边界条件和方向性假设"
   - "准备写一篇 JOM 综述，帮我搭一个能统整现有文献的理论组织框架"
+examples_ar:
+  - "استخدم بناء النظرية — JOM لهذه المهمة"
+  - "ساعدني في تطبيق بناء النظرية — JOM على مشروعي الحالي"
 ---
 
 # Theory Development (jmgmt-theory-development)

@@ -1,5 +1,6 @@
 ---
 name: "asq-theory-development"
+name_ar: "تطوير النظرية في ASQ"
 description: >-
   Use when building the theoretical engine for an Administrative Science Quarterly (ASQ) manuscript — mechanisms, process vs. variance logic, constructs, and boundary conditions. Builds the argument; it does not select methods or run analysis.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - asq
   - theory
@@ -16,10 +18,14 @@ examples:
   - Use asq theory development for this task
   - Help me apply asq theory development to my current project
 name_zh: "《Administrative Science Quarterly》理论构建"
+description_ar: "يُستخدم عند بناء المحرك النظري لمخطوطة Administrative Science Quarterly (ASQ) — الآليات ومنطق العملية مقابل التباين والبنيات والشروط الحدية. يبني الحجة؛ ولا يختار المناهج أو يجري التحليل."
 description_zh: "为 Administrative Science Quarterly 稿件搭建理论引擎，区分过程理论与方差理论，明确机制、构念和边界条件，避免只有方框箭头的空壳理论。"
 examples_zh:
   - "我的 ASQ 研究只有框架图没有机制，帮我构建过程理论"
   - "怎么判断我的组织现象该用 process theory 还是 variance theory？"
+examples_ar:
+  - "استخدم تطوير النظرية في ASQ لهذه المهمة"
+  - "ساعدني في تطبيق تطوير النظرية في ASQ على مشروعي الحالي"
 ---
 
 # Theory Development (asq-theory-development)

@@ -1,5 +1,6 @@
 ---
 name: "icse-experiments"
+name_ar: "تجارب ICSE"
 description: >-
   Use when designing or auditing the evaluation of an ICSE research-track paper, covering subject and benchmark selection, baseline fairness, statistical tests and effect sizes as SE reviewers expect them, qualitative-methods rigor, ablations for AI-based techniques, and threats-driven study design.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - icse
   - experiments
@@ -15,10 +17,14 @@ examples:
   - Use icse experiments for this task
   - Help me apply icse experiments to my current project
 name_zh: "ICSE 实验设计"
+description_ar: "استخدمه عند تصميم أو تدقيق تقييم ورقة مسار أبحاث ICSE، ويغطي اختيار الموضوعات والمعايير، ونزاهة خطوط الأساس، والاختبارات الإحصائية وأحجام التأثير كما يتوقعها مراجعو هندسة البرمجيات، وصرامة المناهج النوعية، والاستئصالات للتقنيات القائمة على الذكاء الاصطناعي، وتصميم الدراسة المدفوع بالتهديدات."
 description_zh: "设计或审查 ICSE 研究赛道论文的评估：受试对象与基准选择、基线公平性、软件工程审稿人期待的统计检验与效应量、定性方法的严谨性、面向 AI 技术的消融，以及以威胁为中心的研究设计。"
 examples_zh:
   - "ICSE 审稿人质疑我的对比基线没有实际运行，帮我重新设计实验和统计检验"
   - "我的 ICSE 论文用了访谈这种定性方法，该怎么满足评审对严谨性的要求"
+examples_ar:
+  - "استخدم تجارب ICSE لهذه المهمة"
+  - "ساعدني في تطبيق تجارب ICSE على مشروعي الحالي"
 ---
 
 # ICSE Experiments

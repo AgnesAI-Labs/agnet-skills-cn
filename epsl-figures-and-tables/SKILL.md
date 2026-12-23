@@ -1,5 +1,6 @@
 ---
 name: "epsl-figures-and-tables"
+name_ar: "أشكال وجداول EPSL"
 description: >-
   Use when building figures and tables for an Earth and Planetary Science Letters (EPSL) manuscript. A Letter lives or dies by a few exhibits that a geochemist, seismologist, and geodynamicist can all read — maps with tectonic context, concordia/isochron plots with full error ellipses, model sections with resolution shown. It designs exhibits; it does not run the analysis.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - epsl
   - figures
@@ -16,10 +18,14 @@ examples:
   - Use epsl figures and tables for this task
   - Help me apply epsl figures and tables to my current project
 name_zh: "《Earth and Planetary Science Letters》图表制作"
+description_ar: "استخدمها عند إعداد الأشكال والجداول لمخطوطة Earth and Planetary Science Letters (EPSL). تعيش الرسالة أو تموت بعدد قليل من المعروضات التي يستطيع عالم جيوكيمياء وجيوفيزياء وجيوديناميكيا قراءتها جميعًا — خرائط بسياق تكتوني، ومخططات concordia/isochron ببيضاويات خطأ كاملة، ومقاطع نموذجية تُظهر الدقة. تصمّم المعروضات؛ ولا تنفّذ التحليل."
 description_zh: "为 Earth and Planetary Science Letters 论文设计图表：在约 6,500 词正文的 Letters 篇幅下精选少数承载全部论证的图，例如带构造背景的地图、带完整误差椭圆的谐和图、标出分辨率的地球动力学剖面，并兼顾地球化学、地震学和地球动力学读者的跨学科可读性。"
 examples_zh:
   - "帮我给这篇 EPSL 稿子挑 3 张最关键的图，并补上构造背景地图和误差椭圆"
   - "审稿人说我的 Earth and Planetary Science Letters 图缺不确定度，帮我重画"
+examples_ar:
+  - "استخدم أشكال وجداول EPSL لهذه المهمة"
+  - "ساعدني في تطبيق أشكال وجداول EPSL على مشروعي الحالي"
 ---
 
 # Figures & Tables (epsl-figures-and-tables)

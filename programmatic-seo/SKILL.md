@@ -1,17 +1,23 @@
 ---
 name: programmatic-seo
+name_ar: "SEO البرمجي"
 name_zh: "程序化 SEO"
+description_ar: "عندما يريد المستخدم صفحات SEO على نطاق واسع من قوالب وبيانات، أو يسأل عمّا إذا كانت مجموعة الصفحات ستترتب أو تبدو هزيلة: صفحات المواقع والتكاملات والمقارنات والأدلة و'[X] لـ [Y]'، بحيث تكون كل صفحة مفيدة بدل هزيلة. لتدقيق SEO راجع seo-audit. لتخطيط المحتوى راجع content-strategy."
 description: "When the user wants SEO pages at scale from templates and data, or asks whether a page set will rank or look thin: location, integration, comparison, directory, and '[X] for [Y]' pages, each useful rather than thin. For SEO audits, see seo-audit. For content planning, see content-strategy."
 description_zh: "用模板与数据规模化生产 SEO 页面：位置页、集成页、对比页、目录页与 X for Y 页，每页都要有用而不是薄内容。要批量生成 SEO 页时使用。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 examples:
   - "Build location pages from our service data"
   - "Will this template page set rank?"
 examples_zh:
   - "按服务数据批量生成城市页"
   - "这套模板页能排上来吗？"
+examples_ar:
+  - "ابنِ صفحات مواقع من بيانات خدماتنا"
+  - "هل ستحقق صفحات هذا القالب ترتيبًا في نتائج البحث؟"
 author: Corey Haines
 version: 2.1.3
 tags:

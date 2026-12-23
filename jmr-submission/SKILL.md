@@ -1,5 +1,6 @@
 ---
 name: "jmr-submission"
+name_ar: "التقديم — JMR"
 description: >-
   Use when running the final pre-submission preflight for a Journal of Marketing Research (JMR) manuscript — ScholarOne portal, double-anonymization, the 50-page page limit, the 'W'-prefixed Web Appendix PDF, the title-page Data Availability Statement, AMA formatting, and AI/ethics declarations. Checks readiness to submit; jmr-rebuttal handles the post-decision response.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jmr
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use jmr submission for this task
   - Help me apply jmr submission to my current project
 name_zh: "《Journal of Marketing Research》投稿检查"
+description_ar: "استخدمها عند إجراء الفحص النهائي قبل التقديم لمخطوطة Journal of Marketing Research (JMR) — بوابة ScholarOne، والإخفاء المزدوج، وحد 50 صفحة، وملف PDF للملحق الإلكتروني المسبوق بـ 'W'، وبيان توفر البيانات في صفحة العنوان، وتنسيق AMA، وإقرارات الذكاء الاصطناعي/الأخلاقيات. تفحص جاهزية التقديم؛ وjmr-rebuttal تدير الرد بعد القرار."
 description_zh: "在通过 ScholarOne 投出《Journal of Marketing Research》（JMR）稿件前做最终核对：双匿名、50 页总页数上限、W 前缀的网络附录 PDF、标题页的数据可用性声明、AMA 格式以及 AI 使用和伦理声明。"
 examples_zh:
   - "这周要提交 JMR，帮我核对双匿名、50 页上限和 Web Appendix 的命名"
   - "JMR 投稿的标题页数据可用性声明和 AI 使用声明怎么写？"
+examples_ar:
+  - "استخدم التقديم — JMR لهذه المهمة"
+  - "ساعدني في تطبيق التقديم — JMR على مشروعي الحالي"
 ---
 
 # Pre-Submission Preflight (jmr-submission)

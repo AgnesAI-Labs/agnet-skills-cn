@@ -1,5 +1,6 @@
 ---
 name: "wber-replication-package"
+name_ar: "حزمة التكرار في WBER"
 description: >-
   Use when assembling the data and code replication package for a The World Bank Economic Review (WBER) manuscript to meet WBER's condition-of-publication data/code release, the data availability statement with a DOI repository link, and the realities of restricted developing-country data. Builds the deposit and README; it does not run the analysis or write the paper.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - wber
   - replication
@@ -16,10 +18,14 @@ examples:
   - Use wber replication package for this task
   - Help me apply wber replication package to my current project
 name_zh: "《The World Bank Economic Review》复现包"
+description_ar: "يُستخدم عند تجميع حزمة تكرار البيانات والكود لمخطوطة في The World Bank Economic Review (WBER) لتلبية شرط النشر في WBER بإصدار البيانات/الكود، وبيان توفر البيانات مع رابط مستودع DOI، وواقع البيانات المقيّدة في الدول النامية. يبني الإيداع وREADME؛ ولا يجري التحليل ولا يكتب الورقة."
 description_zh: "为 WBER 稿件构建数据与代码复现包，满足该刊作为发表条件的数据和代码公开要求：撰写带 DOI 仓库链接的数据可用性声明，应对受限的发展中国家数据、专有数据或统计局管辖数据的存放现实，完成数据存储与 README。"
 examples_zh:
   - "WBER 的复现包该怎么组织目录和 README，才能满足发表条件？"
   - "我的数据来自某国统计局不能公开，数据可用性声明和存放方案怎么写？"
+examples_ar:
+  - "استخدم حزمة التكرار في WBER لهذه المهمة"
+  - "ساعدني في تطبيق حزمة التكرار في WBER على مشروعي الحالي"
 ---
 
 # Replication Package & Data Policy (wber-replication-package)

@@ -1,5 +1,6 @@
 ---
 name: "american-economic-review"
+name_ar: "American Economic Review"
 description: >-
   Use when targeting American Economic Review (AER) or deciding whether an economics manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - american
   - economic
@@ -16,10 +18,14 @@ examples:
   - Use american economic review for this task
   - Help me apply american economic review to my current project
 name_zh: "《American Economic Review》期刊匹配"
+description_ar: "يُستخدم عند استهداف American Economic Review (AER) أو تقرير مدى ملاءمة مخطوطة اقتصادية لهذا المحفل. يضبط ملاءمة المجلة، والتأطير، وعتبة الطريقة والأدلة، والأسلوب الداخلي، وإعادة فحص التقديم الرسمي، ومحددات الرفض السريع."
 description_zh: "瞄准 American Economic Review (AER) 时，用来衡量经济学论文是否适合该刊；AER 要求跨领域广泛关注的一流问题与可信回答，技能覆盖定位、框架、方法与证据门槛、体例、官方投稿复核及桌拒经验。"
 examples_zh:
   - "我的应用微观论文适不适合投 AER，还是先试子领域顶刊"
   - "帮我按 AER 的标准判断这篇论文的问题是否够广泛、结论有没有改变学界思考"
+examples_ar:
+  - "استخدم American Economic Review لهذه المهمة"
+  - "ساعدني في تطبيق American Economic Review على مشروعي الحالي"
 ---
 
 # American Economic Review (american-economic-review)

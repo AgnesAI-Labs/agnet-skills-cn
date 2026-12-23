@@ -1,6 +1,8 @@
 ---
 name: book-to-capability
+name_ar: "من الكتاب إلى القدرة"
 name_zh: 书籍能力构建器
+description_ar: "يركّز على المهام الواقعية، ويستخرج المعرفة والأساليب القابلة للتطبيق من الكتب والأوراق والدورات والمواد المهنية، ويحوّلها إلى سير عمل أو مهارات AI أصلية وقابلة للتنفيذ وإعادة الاستخدام. يدعم تصميم مهارات جديدة من مواد معرفية، وبناء قدرات الوكيل، وتقييم مدى تطبيق المهارات الحالية للأساليب المهنية."
 description: >-
   Focused on real-world tasks, extract applicable knowledge and methods from books,
   papers, courses, and professional materials, and transform them into original,
@@ -12,8 +14,11 @@ description_zh: >-
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples_zh:
   - 我有一份自己的间隔复习笔记，想把它变成能干活的能力：根据今天答对还是答错，安排明天复习哪几项、每项练多久。
+examples_ar:
+  - "لديّ ملاحظات التكرار المتباعد الخاصة بي وأريد تحويلها إلى قدرة عاملة: قرر ما سأراجعه غدًا بناءً على ما إذا كنت قد أصبت اليوم، وكم مدة التمرين لكل عنصر."
 examples:
   - "I have my own spaced-repetition notes and want to turn them into a working capability: decide what to review tomorrow based on whether I got it right today, and how long to practice each item."
 license: MIT

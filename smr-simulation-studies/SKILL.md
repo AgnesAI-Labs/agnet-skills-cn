@@ -1,5 +1,6 @@
 ---
 name: "smr-simulation-studies"
+name_ar: "دراسات المحاكاة في SMR"
 description: >-
   Use when designing the Monte Carlo simulation study for a Sociological Methods & Research (SMR) paper — data-generating processes, competing methods, performance metrics, and the regimes where the method wins or breaks. Designs the simulation; does not derive properties or run the real-data illustration.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - smr
   - simulation
@@ -16,10 +18,14 @@ examples:
   - Use smr simulation studies for this task
   - Help me apply smr simulation studies to my current project
 name_zh: "《Sociological Methods & Research》模拟研究"
+description_ar: "استخدمه عند تصميم دراسة المحاكاة المونت كارلو لورقة في Sociological Methods & Research (SMR) — عمليات توليد البيانات والمناهج المتنافسة ومقاييس الأداء والأنماط التي تتفوق فيها الطريقة أو تنهار. يصمّم المحاكاة؛ ولا يشتق الخصائص أو ينفّذ التوضيح بالبيانات الحقيقية."
 description_zh: "设计 SMR 方法论文可信的蒙特卡洛模拟：设定数据生成过程空间、因子与水平、竞争方法和性能指标，并标出方法占优或失效的情形，使模拟能支撑有限样本下的性质宣称。"
 examples_zh:
   - "帮我设计 SMR 论文的蒙特卡洛模拟因子和对照方法"
   - "SMR 审稿人嫌我的模拟太自说自话，帮我重设数据生成过程和指标"
+examples_ar:
+  - "استخدم دراسات المحاكاة في SMR لهذه المهمة"
+  - "ساعدني في تطبيق دراسات المحاكاة في SMR على مشروعي الحالي"
 ---
 
 # SMR Simulation Studies

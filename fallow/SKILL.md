@@ -1,5 +1,6 @@
 ---
 name: fallow
+name_ar: "تحليل الشيفرة بـ Fallow"
 description: >-
   Fallow is a fast static analyzer for TypeScript and JavaScript repositories
   that finds unused files, exports and dependencies, circular imports,
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - dead-code
   - code-health
@@ -24,11 +26,15 @@ examples:
   - Use fallow for this task
   - Help me apply fallow to my current project
 name_zh: "Fallow 代码健康检查"
+description_ar: "Fallow محلل ساكن سريع لمستودعات TypeScript وJavaScript يجد الملفات والتصديرات والاعتماديات غير المستخدمة، والاستيرادات الدائرية، والشيفرة المنسوخة، والدوال المعقدة أكثر من اللازم، ويقيّد طلبات السحب على المشكلات التي يقدمها التغيير فقط. استخدم عندما يُطلب \"find dead code\" أو \"clean up unused dependencies\" أو \"check code health before merging\" أو \"find complexity hotspots\" أو \"audit this PR\" أو \"migrate from knip\". لا يحتاج إلى مترجم TypeScript ولا إلى إعداد للبدء."
 description_zh: >-
   使用 Fallow 静态分析 TypeScript 和 JavaScript 仓库，找出未使用文件与依赖、循环引用、重复代码和复杂函数，并只拦截本次改动引入的问题。
 examples_zh:
   - "用 Fallow 扫一下这个 TypeScript 仓库，找出没用到的文件和依赖"
   - "合并前检查这个 PR 有没有引入死代码或复杂度过高的函数"
+examples_ar:
+  - "استخدم تحليل الشيفرة بـ Fallow لهذه المهمة"
+  - "ساعدني في تطبيق تحليل الشيفرة بـ Fallow على مشروعي الحالي"
 ---
 
 # Fallow — dead code, duplication and complexity analysis for JS/TS

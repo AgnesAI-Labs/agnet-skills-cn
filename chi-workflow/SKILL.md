@@ -1,5 +1,6 @@
 ---
 name: "chi-workflow"
+name_ar: "سير عمل CHI"
 description: >-
   Use when planning an ACM CHI submission cycle end to end — the single September deadline, two-round review with a four-week revise-and-resubmit window, December decisions, the TAPS and publication-ready chain, and the May conference — with owners and risk buffers for each stage.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - chi
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use chi workflow for this task
   - Help me apply chi workflow to my current project
 name_zh: "ACM CHI 项目流程"
+description_ar: "تُستخدم عند تخطيط دورة إرسال ACM CHI من البداية للنهاية — الموعد الوحيد في سبتمبر، والمراجعة ذات الجولتين مع نافذة مراجعة وإعادة إرسال مدتها أربعة أسابيع، وقرارات ديسمبر، وسلسلة TAPS والجاهزية للنشر، ومؤتمر مايو — مع مسؤولين وفترات أمان للمخاطر لكل مرحلة."
 description_zh: "端到端规划 ACM CHI 投稿周期：唯一的九月截止、两轮评审加四周大修窗口、十二月决定、TAPS 与 publication-ready 链路以及五月会议，并为每个阶段分配负责人和风险缓冲。"
 examples_zh:
   - "帮我从九月截稿倒排一个完整的 ACM CHI 投稿时间表"
   - "CHI 的大修窗口只有四周，怎么给修订和最终版准备留缓冲？"
+examples_ar:
+  - "استخدم سير عمل CHI لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل CHI على مشروعي الحالي"
 ---
 
 # CHI Workflow

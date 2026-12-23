@@ -1,5 +1,6 @@
 ---
 name: "nejm-rebuttal"
+name_ar: "الرد على محكّمي NEJM"
 description: >-
   Use after NEJM reviews arrive — often including a dedicated statistical reviewer and an editor letter — to triage the decision, answer statistical comments rigorously, and draft a point-by-point response that quotes each comment, the response, and the revised manuscript text. Do not run before the main text is actually revised.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - nejm
   - rebuttal
@@ -15,10 +17,14 @@ examples:
   - Use nejm rebuttal for this task
   - Help me apply nejm rebuttal to my current project
 name_zh: "《The New England Journal of Medicine》审稿回复"
+description_ar: "استخدمه بعد وصول مراجعات NEJM — غالبًا مع مراجع إحصائي مخصص وخطاب محرر — لفرز القرار، والرد على التعليقات الإحصائية بصرامة، وصياغة رد نقطة بنقطة يقتبس كل تعليق والرد ونص المخطوطة المعدل. لا تشغّله قبل مراجعة المتن الرئيسي فعلاً."
 description_zh: "收到《The New England Journal of Medicine》（NEJM）审稿意见后处理决定信与统计审稿人的意见：先读编辑强调和否决点，逐条引用评论、回复和修改后正文，起草逐点回复信，且只在正文实际修改后使用。"
 examples_zh:
   - "NEJM 的审稿意见里统计审稿人提了一堆问题，帮我按优先顺序逐条回复"
   - "编辑给了拒稿但可重投，回复信里怎么回应他强调的 ITT 分析要求？"
+examples_ar:
+  - "استخدم الرد على محكّمي NEJM لهذه المهمة"
+  - "ساعدني في تطبيق الرد على محكّمي NEJM على مشروعي الحالي"
 ---
 
 # Response to Reviewers (nejm-rebuttal)

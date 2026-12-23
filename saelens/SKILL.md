@@ -1,5 +1,6 @@
 ---
 name: sparse-autoencoder-training
+name_ar: "تدريب المشفرات التلقائية المتناثرة"
 description: >-
   Provides guidance for training and analyzing Sparse Autoencoders (SAEs) using
   SAELens to decompose neural network activations into interpretable features.
@@ -11,6 +12,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - sparse autoencoders
   - sae
@@ -21,11 +23,15 @@ examples:
   - Use sparse autoencoder training for this task
   - Help me apply sparse autoencoder training to my current project
 name_zh: "SAELens 稀疏自编码器"
+description_ar: "يقدّم إرشاداً لتدريب وتحليل المشفرات التلقائية المتناثرة (SAEs) باستخدام SAELens لتفكيك تنشيطات الشبكة العصبية إلى ميزات قابلة للتفسير. يُستخدم عند اكتشاف ميزات قابلة للتفسير، أو تحليل التراكب، أو دراسة التمثيلات أحادية المعنى في نماذج اللغة."
 description_zh: >-
   使用 SAELens 训练和分析稀疏自编码器，将神经网络的激活分解为可解释特征，涵盖加载预训练 SAE、自定义训练、超参数与评估指标，适合机制可解释性研究。
 examples_zh:
   - "用 SAELens 加载预训练的 SAE 并分析这个语言模型的激活特征"
   - "帮我在这个模型上训练一个自定义稀疏自编码器并评估重构效果"
+examples_ar:
+  - "استخدم تدريب المشفرات التلقائية المتناثرة لهذه المهمة"
+  - "ساعدني في تطبيق تدريب المشفرات التلقائية المتناثرة على مشروعي الحالي"
 ---
 
 # SAELens: Sparse Autoencoders for Mechanistic Interpretability

@@ -1,6 +1,8 @@
 ---
 name: maintainer-decline
+name_ar: "رفض طلبات المساهمين"
 name_zh: 拒绝需求的回复
+description_ar: "دليل لصياغة ردود إغلاق التذاكر ورفضها بصفتك مشرفًا على حزمة مفتوحة المصدر. استخدمه عند المساعدة في كتابة رد يرفض طلب ميزة، أو يغلق تذكرة بوصفها غير قابلة للإصلاح، أو يوجّه مستخدمًا إلى حزمة أخرى، أو يشرح سبب أن خيار التصميم مقصود، أو يرفض مساهمة مجتمعية أو يغلقها. استخدمه أيضًا عندما يحتاج المشرف إلى تفسير إهمال ميزة، أو الإشارة إلى سوء فهم لدى المستخدم، أو توضيح مقايضة الجهد أو النطاق لمساهم."
 description: >-
   Guide for drafting issue closure and decline responses as an open-source
   package maintainer. Use when helping compose a reply that says "no" to a
@@ -14,10 +16,15 @@ description_zh: >-
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 examples_zh:
   - 帮我写个拒绝这个需求的回复
   - 这个 issue 想关掉，怎么说
   - 跟他解释一下为什么不做
+examples_ar:
+  - "اكتب ردًا يرفض هذا الطلب"
+  - "أغلق هذه التذكرة باعتبارها غير قابلة للإصلاح"
+  - "اشرح لماذا لن ننفذ هذا"
 examples:
   - Draft a reply declining this request
   - Close this issue as won't fix

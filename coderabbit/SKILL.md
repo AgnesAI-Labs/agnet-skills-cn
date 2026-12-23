@@ -1,5 +1,6 @@
 ---
 name: coderabbit
+name_ar: "CodeRabbit"
 description: >-
   CodeRabbit reviews pull requests with AI on GitHub, GitLab, Azure DevOps and
   Bitbucket, and reviews local changes from a CLI before they are pushed. Use
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - code-review
   - ai
@@ -23,11 +25,15 @@ examples:
   - Use coderabbit for this task
   - Help me apply coderabbit to my current project
 name_zh: "CodeRabbit PR 审查"
+description_ar: "يراجع CodeRabbit طلبات السحب بالذكاء الاصطناعي على GitHub وGitLab وAzure DevOps وBitbucket، ويراجع التغييرات المحلية من CLI قبل دفعها. استخدمه عندما يطلب المستخدم إعداد مراجعات PR تلقائية، أو كتابة أو التحقق من ملف .coderabbit.yaml، أو إضافة تعليمات مراجعة خاصة بالمسارات، أو التحكم في المراجعة بأوامر @coderabbitai، أو تشغيل coderabbit review من الطرفية أو من وكيل برمجة."
 description_zh: >-
   CodeRabbit 是基于 AI 的代码审查服务，可在 GitHub、GitLab、Azure DevOps 和 Bitbucket 上自动审查 PR，也可用 CLI 在推送前审查本地改动，并通过 .coderabbit.yaml 配置规则。
 examples_zh:
   - "帮我写一份 .coderabbit.yaml，为不同目录配置专属审查规则"
   - "推送前用 coderabbit CLI 审查本地改动，看看有没有问题"
+examples_ar:
+  - "استخدم CodeRabbit لهذه المهمة"
+  - "ساعدني في تطبيق CodeRabbit على مشروعي الحالي"
 ---
 
 # CodeRabbit — AI-Powered Code Review

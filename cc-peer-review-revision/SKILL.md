@@ -1,5 +1,6 @@
 ---
 name: "cc-peer-review-revision"
+name_ar: "مراجعة الأقران والتعديل لـ Cancer Cell"
 description: >-
   Use when responding to Cancer Cell (Cell Press) reviewer reports — planning new experiments, writing a point-by-point response, and calibrating claims for revision. It structures the rebuttal and revision; it does not run the experiments or design them from scratch.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cc
   - peer
@@ -17,10 +19,14 @@ examples:
   - Use cc peer review revision for this task
   - Help me apply cc peer review revision to my current project
 name_zh: "《Cancer Cell》审稿回复"
+description_ar: "تُستخدم عند الرد على تقارير مراجعي Cancer Cell (Cell Press) — تخطيط تجارب جديدة، وكتابة رد نقطة بنقطة، ومعايرة الادعاءات للمراجعة. يهيكل الرد والتعديل؛ ولا ينفذ التجارب أو يصممها من الصفر."
 description_zh: "响应 Cancer Cell（Cell Press）审稿报告，规划补充实验、起草逐点回复并校准修订后的论断强度，不代替实验设计与执行。"
 examples_zh:
   - "Cancer Cell 大修意见回来了，帮我规划补充实验并写逐点回复"
   - "审稿人要求新增体内验证，怎么在回复里合理安排和表述？"
+examples_ar:
+  - "استخدم مراجعة الأقران والتعديل لـ Cancer Cell لهذه المهمة"
+  - "ساعدني في تطبيق مراجعة الأقران والتعديل لـ Cancer Cell على مشروعي الحالي"
 ---
 
 # Peer Review & Revision (cc-peer-review-revision)

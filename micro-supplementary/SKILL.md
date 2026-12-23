@@ -1,5 +1,6 @@
 ---
 name: "micro-supplementary"
+name_ar: "المواد التكميلية في MICRO"
 description: >-
   Use when deciding where a MICRO paper's supporting material lives, because MICRO allows no appendix at all — triaging content into the 11 reviewed pages, the unlimited references, an anonymized artifact repository, or the post-acceptance two-page artifact appendix, and cutting what fits nowhere.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - micro
   - supplementary
@@ -15,10 +17,14 @@ examples:
   - Use micro supplementary for this task
   - Help me apply micro supplementary to my current project
 name_zh: "MICRO 补充材料"
+description_ar: "استخدمه عند تقرير أين تعيش المواد الداعمة لورقة MICRO، لأن MICRO لا تسمح بأي ملحق — فرز المحتوى بين الصفحات الـ11 المراجَعة، والمراجع غير المحدودة، ومستودع قطع أثرية مجهول الهوية، أو ملحق القطع الأثرية من صفحتين بعد القبول، وحذف ما لا يتسع في أي مكان."
 description_zh: "决定 MICRO 论文支撑材料去向：该会议不允许任何附录，需要把内容分流到 11 页评审正文、不限量参考文献、匿名产物仓库或录用后两页产物附录，并果断删掉放不下的部分。"
 examples_zh:
   - "MICRO 不许放附录，帮我决定这些表和图该进正文、仓库还是删掉"
   - "帮我审查 MICRO 稿件里哪些内容可以移到匿名产物仓库"
+examples_ar:
+  - "استخدم المواد التكميلية في MICRO لهذه المهمة"
+  - "ساعدني في تطبيق المواد التكميلية في MICRO على مشروعي الحالي"
 ---
 
 # MICRO Supplementary Material

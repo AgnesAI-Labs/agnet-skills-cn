@@ -1,5 +1,6 @@
 ---
 name: database-lookup
+name_ar: "الاستعلام من قواعد البيانات"
 description: >-
   Queries documented public database APIs with explicit endpoints, filters,
   pagination, and provenance. Used when a scientific, regulatory, financial, or
@@ -11,6 +12,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - database
   - lookup
@@ -18,11 +20,15 @@ examples:
   - Use database lookup for this task
   - Help me apply database lookup to my current project
 name_zh: "数据库 API 查询"
+description_ar: "يستعلم عن واجهات API لقواعد البيانات العامة الموثقة بنقاط نهاية صريحة ومرشحات وترقيم صفحات ومصدر موثق. يُستخدم عندما يجب استرجاع حقيقة مدعومة بقاعدة بيانات علمية أو تنظيمية أو مالية أو غيرها بشكل قابل للتكرار من مصدر مسمى بدلاً من استنتاجها من المعرفة العامة."
 description_zh: >-
   查询有公开 API 的科研、监管、金融等数据库，明确端点、过滤条件、分页和来源溯源，确保结果可复现，而不是凭通用知识猜测。
 examples_zh:
   - "在 ChEMBL 里查这个化合物的靶点信息，给出可复现的 API 查询步骤"
   - "从 ClinVar 查这个变异的致病性记录，标明数据来源和查询日期"
+examples_ar:
+  - "استخدم الاستعلام من قواعد البيانات لهذه المهمة"
+  - "ساعدني في تطبيق الاستعلام من قواعد البيانات على مشروعي الحالي"
 ---
 
 # Database Lookup

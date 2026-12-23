@@ -1,5 +1,6 @@
 ---
 name: "jpam-workflow"
+name_ar: "سير العمل في JPAM"
 description: >-
   Use when starting or orienting any Journal of Policy Analysis and Management (JPAM) manuscript and you need the entry point. Routes to the right JPAM sub-skill based on lifecycle stage and which article type (Feature Research Article, Point/Counterpoint, Methods for Policy Analysis, Policy Insights, Policy Retrospective) fits. It dispatches; it does not draft content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jpam
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use jpam workflow for this task
   - Help me apply jpam workflow to my current project
 name_zh: "《Journal of Policy Analysis and Management》项目流程"
+description_ar: "استخدم هذه المهارة عند البدء بأي مخطوطة في Journal of Policy Analysis and Management (JPAM) أو توجيهها عندما تحتاج إلى نقطة الدخول. توجّه إلى المهارة الفرعية المناسبة من JPAM بحسب مرحلة دورة الحياة ونوع المقال المناسب (مقال بحثي رئيسي، وجهة نظر/رد، أساليب تحليل السياسات، رؤى للسياسة العامة، استعراض للسياسات العامة). توزّع العمل؛ ولا تكتب المحتوى."
 description_zh: "JPAM 投稿流程的入口路由器：根据稿件所处阶段和合适的文章类型（Feature、Point/Counterpoint、Methods for Policy Analysis、Policy Insights、Policy Retrospective）分流到对应的 JPAM 子技能。"
 examples_zh:
   - "刚开始写 JPAM 论文，不知道先用哪个子技能，帮我理一下阶段"
   - "帮我判断这篇稿子该投 JPAM 的 Feature Research Article 还是 Policy Insights"
+examples_ar:
+  - "استخدم سير العمل في JPAM لهذه المهمة"
+  - "ساعدني في تطبيق سير العمل في JPAM على مشروعي الحالي"
 ---
 
 # JPAM Workflow Router (jpam-workflow)

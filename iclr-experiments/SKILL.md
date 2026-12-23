@@ -1,5 +1,6 @@
 ---
 name: "iclr-experiments"
+name_ar: "تجارب ICLR"
 description: >-
   Use when designing or auditing ICLR experiments, including baselines, ablations, scaling laws, robustness, statistics, benchmarks, human evaluation, and compute reporting. Use when a reviewer questions whether a representation-learning or model gain is real, when you must isolate one mechanism with an ablation, or when preparing a small compute-matched control that can be posted inline during the public discussion period.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - iclr
   - experiments
@@ -15,10 +17,14 @@ examples:
   - Use iclr experiments for this task
   - Help me apply iclr experiments to my current project
 name_zh: "ICLR 实验设计"
+description_ar: "استخدمه عند تصميم أو تدقيق تجارب ICLR، بما في ذلك خطوط الأساس والاستئصال وقوانين التوسع والمتانة والإحصاءات والمعايير والتقييم البشري وتقرير الحوسبة. استخدمه عندما يتساءل مراجع عما إذا كان كسب التمثيل أو النموذج حقيقيًا، أو عندما تضطر إلى عزل آلية واحدة باستئصال، أو عند إعداد ضابط صغير مطابق للحوسبة يمكن نشره ضمنيًا خلال فترة النقاش العامة."
 description_zh: "设计或审查 ICLR 实验：基线、消融、缩放规律、鲁棒性、统计、基准与人工评估及算力报告，在审稿人质疑表示学习或模型收益是否为真时，用隔离单一机制的消融或可在讨论期公开的小型算力匹配对照来回应。"
 examples_zh:
   - "ICLR 审稿人说我的提升可能来自超参而不是方法，该补什么消融实验？"
   - "帮我把 ICLR 论文各实验的随机种子方差和算力报告补齐"
+examples_ar:
+  - "استخدم تجارب ICLR لهذه المهمة"
+  - "ساعدني في تطبيق تجارب ICLR على مشروعي الحالي"
 ---
 
 # ICLR Experiments

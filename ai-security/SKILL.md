@@ -1,5 +1,6 @@
 ---
 name: ai-security
+name_ar: "أمان الذكاء الاصطناعي"
 description: >-
   Use when assessing an AI/ML system or LLM agent for prompt injection,
   jailbreaks, model inversion, data poisoning or tool abuse. Maps findings to
@@ -10,6 +11,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - ai
   - security
@@ -17,11 +19,15 @@ examples:
   - Use ai security for this task
   - Help me apply ai security to my current project
 name_zh: "AI 系统安全评估"
+description_ar: "يُستخدم عند تقييم نظام ذكاء اصطناعي/تعلم آلي أو وكيل LLM من حيث حقن المطالبات، أو كسر الحماية، أو قلب النموذج، أو تسميم البيانات، أو إساءة استخدام الأدوات. يربط النتائج بـ MITRE ATLAS وينقّط المتانة باستخدام ai_threat_scanner.py."
 description_zh: >-
   针对 AI/ML 系统和 LLM 代理评估提示注入、越狱、模型反演、数据投毒与工具滥用风险，结合 MITRE ATLAS 映射和 ai_threat_scanner.py 评分，适用于上线前的专项安全评估。
 examples_zh:
   - "对我们要上线的 LLM 代理做一次安全评估，检查提示注入和工具滥用风险"
   - "用 ai_threat_scanner.py 扫描这套提示词，按 MITRE ATLAS 给出加固建议"
+examples_ar:
+  - "استخدم أمان الذكاء الاصطناعي لهذه المهمة"
+  - "ساعدني في تطبيق أمان الذكاء الاصطناعي على مشروعي الحالي"
 ---
 
 # AI Security

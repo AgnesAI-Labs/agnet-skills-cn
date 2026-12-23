@@ -1,17 +1,23 @@
 ---
 name: azure-container-registry-cli
+name_ar: "Azure Container Registry (CLI)"
 name_zh: "ACR 镜像仓库 CLI"
+description_ar: "يدير Azure Container Registry عبر az acr CLI بما في ذلك السجلات والصور والبنى السحابية وACR Tasks والمصادقة والرموز والتكرار الجغرافي والشبكات. يُستخدم عند العمل مع ACR أو أوامر az acr أو دفع/استيراد/تطهير صور الحاويات في Azure أو عندما يذكر المستخدم Azure Container Registry."
 description: Manage Azure Container Registry via the az acr CLI including registries, images, cloud builds, ACR Tasks, authentication, tokens, geo-replication, and networking. Use when working with ACR, az acr commands, pushing/importing/purging container images in Azure, or when the user mentions Azure Container Registry.
 description_zh: "通过 az acr 命令管理 Azure Container Registry：仓库、镜像、云构建、ACR Tasks、认证、令牌、异地复制与网络。操作 ACR 或推送/清理容器镜像时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Push an image to our Azure container registry"
   - "Purge old images with az acr"
 examples_zh:
   - "把镜像推到我们的 ACR 仓库"
   - "用 az acr 清理旧镜像"
+examples_ar:
+  - "ادفع صورة إلى سجل حاويات Azure لدينا"
+  - "طهّر الصور القديمة بـ az acr"
 author: GitHub
 version: 1.0.0
 tags:

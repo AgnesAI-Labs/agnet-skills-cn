@@ -1,5 +1,6 @@
 ---
 name: exceljs
+name_ar: "جداول Excel بـ ExcelJS"
 description: >-
   Generate and parse Excel spreadsheets with ExcelJS — create workbooks with
   multiple sheets, styled cells, formulas, charts, images, and conditional
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - excel
   - xlsx
@@ -22,11 +24,15 @@ examples:
   - Use exceljs for this task
   - Help me apply exceljs to my current project
 name_zh: "ExcelJS 表格读写"
+description_ar: "ولّد جداول Excel وحلّلها باستخدام ExcelJS — أنشئ مصنفات بأوراق متعددة وخلايا منسقة وصيغ ومخططات وصور وتنسيق شرطي. يُستخدم عندما تتضمن المهام تصدير بيانات التطبيق إلى .xlsx، أو بناء تقارير مالية، أو تحليل جداول بيانات مرفوعة، أو إنشاء خطوط أنابيب لاستيراد/تصدير البيانات."
 description_zh: >-
   使用 ExcelJS 在 Node.js 或浏览器中读写 .xlsx 文件，支持多工作表、样式、公式、图表、图片、条件格式及大文件流式处理。
 examples_zh:
   - "用 ExcelJS 导出带多工作表和条件格式的财务报表 xlsx"
   - "解析用户上传的 xlsx，读取公式计算结果并生成导入数据"
+examples_ar:
+  - "استخدم جداول Excel بـ ExcelJS لهذه المهمة"
+  - "ساعدني في تطبيق جداول Excel بـ ExcelJS على مشروعي الحالي"
 ---
 
 # ExcelJS

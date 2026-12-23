@@ -1,5 +1,6 @@
 ---
 name: "ieee-transactions-on-wireless-communications"
+name_ar: "مجلة TWC"
 description: >-
   Use when targeting IEEE Transactions on Wireless Communications (TWC) or deciding whether a wireless-communications manuscript fits this venue. Encodes the journal's fit, the analysis-plus-simulation bar, the wireless-specific scope, the TWC-vs-TCOM-vs-JSAC routing, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ieee
   - transactions
@@ -17,10 +19,14 @@ examples:
   - Use ieee transactions on wireless communications for this task
   - Help me apply ieee transactions on wireless communications to my current project
 name_zh: "《IEEE Transactions on Wireless Communications》期刊匹配"
+description_ar: "استخدمه عند الاستهداف لمجلة IEEE Transactions on Wireless Communications (TWC) أو عند تحديد ما إذا كانت مخطوطة اتصالات لاسلكية تناسب هذه المنصة. يرمّز ملاءمة المجلة، ومعيار التحليل + المحاكاة، ونطاق الاتصالات اللاسلكية المحدد، وتوجيه TWC مقابل TCOM مقابل JSAC، وأسلوب المجلة، وإعادة فحص التقديم الرسمي، وتقديرات الرفض المكتبي."
 description_zh: "判断无线通信论文是否适合投 IEEE 无线通信汇刊（TWC），强调无线链路与系统性能的定量分析加仿真验证，帮助在 TWC、TCOM 和 JSAC 之间选择，并提示期刊风格与直接拒稿风险。"
 examples_zh:
   - "我的大规模 MIMO 信道估计论文投 TWC 还是 TCOM？"
   - "按 TWC 的标准检查这篇无线资源分配论文的分析与仿真"
+examples_ar:
+  - "استخدم مجلة TWC لهذه المهمة"
+  - "ساعدني في تطبيق مجلة TWC على مشروعي الحالي"
 ---
 
 # IEEE Transactions on Wireless Communications (ieee-transactions-on-wireless-communications)

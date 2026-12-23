@@ -1,5 +1,6 @@
 ---
 name: "popl-related-work"
+name_ar: "الأعمال ذات الصلة في POPL"
 description: >-
   Use when positioning a POPL paper in the semantics, type-systems, and verification literature — stating per-line technical deltas against the nearest formal systems, covering the PACMPL family and LICS/CAV/CPP/TOPLAS neighbors, citing PACMPL-era papers in journal form, and dblp-verifying every classic before it is attributed to POPL.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - popl
   - related
@@ -16,10 +18,14 @@ examples:
   - Use popl related work for this task
   - Help me apply popl related work to my current project
 name_zh: "POPL 相关工作"
+description_ar: "استخدمها عند وضع ورقة POPL في أدبيات الدلالات وأنظمة الأنواع والتحقق — بيان الفروق التقنية سطرًا بسطر مقابل أقرب الأنظمة الشكلية، وتغطية عائلة PACMPL وجيران LICS/CAV/CPP/TOPLAS، واستشهاد أوراق عصر PACMPL بصيغتها المجلاتية، والتحقق عبر dblp من كل عمل كلاسيكي قبل نسبته إلى POPL."
 description_zh: "将 POPL 论文放进语义、类型系统与验证文献中定位：对最近的形式系统逐条写技术差异，覆盖 PACMPL 家族以及 LICS、CAV、CPP、TOPLAS 等邻近工作，用期刊形式引用 PACMPL 时代的论文，并在把经典工作归到 POPL 前用 dblp 核实。"
 examples_zh:
   - "帮我按 POPL 风格把相关工作改成逐条技术差异而不是文献浏览"
   - "这篇 PACMPL 论文该按期刊还是会议引用？帮我用 dblp 核对"
+examples_ar:
+  - "استخدم الأعمال ذات الصلة في POPL لهذه المهمة"
+  - "ساعدني في تطبيق الأعمال ذات الصلة في POPL على مشروعي الحالي"
 ---
 
 # POPL Related Work

@@ -1,5 +1,6 @@
 ---
 name: "pubar-literature-positioning"
+name_ar: "تحديد موقع الأدبيات في PAR"
 description: >-
   Use when positioning a Public Administration Review (PAR) manuscript against the literature so it reads as a field-wide contribution that also informs practice. PAR readers span public management, governance, and the practitioner community, so the paper must engage the core PA debates and not just one niche. Stakes the contribution; it does not write the lit review.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - pubar
   - literature
@@ -16,10 +18,14 @@ examples:
   - Use pubar literature positioning for this task
   - Help me apply pubar literature positioning to my current project
 name_zh: "《Public Administration Review》文献定位"
+description_ar: "استخدمه عند تحديد موقع مخطوطة في Public Administration Review (PAR) في الأدبيات بحيث تبدو مساهمة على مستوى المجال تُفيد الممارسة أيضًا. يمتد قراء PAR عبر الإدارة العامة والحوكمة ومجتمع الممارسين، لذا يجب أن تخوض الورقة النقاشات الأساسية للإدارة العامة لا مجرد مجال متخصص واحد. يُبرز المساهمة؛ ولا يكتب مراجعة الأدبيات."
 description_zh: "把《Public Administration Review》（PAR）稿件放进文献脉络，使其读起来是面向整个公共管理领域、同时能指导实践的贡献：PAR 读者横跨公共管理、治理研究和实务界，文章必须回应公共行政核心争论而不只局限某一个细分领域。技能负责贡献定位，不撰写文献综述。"
 examples_zh:
   - "帮我重写这篇 PAR 稿件的引言，让公共管理不同子领域和实践者都能看出它的价值"
   - "审稿人说我漏掉了核心公共行政文献，帮我重新定位这篇稿子的贡献"
+examples_ar:
+  - "استخدم تحديد موقع الأدبيات في PAR لهذه المهمة"
+  - "ساعدني في تطبيق تحديد موقع الأدبيات في PAR على مشروعي الحالي"
 ---
 
 # Literature Positioning (pubar-literature-positioning)

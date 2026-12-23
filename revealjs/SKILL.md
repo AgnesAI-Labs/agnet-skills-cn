@@ -1,5 +1,6 @@
 ---
 name: revealjs
+name_ar: "reveal.js"
 description: >-
   reveal.js is an open-source framework that turns HTML or Markdown into a
   browser-based slide deck with nested slides, fragments, speaker notes, code
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
+category_name_ar: "إنتاجية المكتب"
 tags:
   - reveal-js
   - presentations
@@ -24,11 +26,15 @@ examples:
   - Use revealjs for this task
   - Help me apply revealjs to my current project
 name_zh: "reveal.js 幻灯片"
+description_ar: "reveal.js إطار عمل مفتوح المصدر يحول HTML أو Markdown إلى عرض شرائح في المتصفح مع شرائح متداخلة وأجزاء وملاحظات المتحدث وإبراز الكود والتصدير إلى PDF. يُستخدم عندما يطلب المستخدم «بناء عرض شرائح كصفحة ويب» أو «كتابة عرضي التقديمي بصيغة Markdown» أو «إنشاء شرائح مع شروح الكود» أو «إضافة ملاحظات المتحدث» أو «تصدير شرائح reveal.js إلى PDF». يغطي npm install والإضافات وخيارات الإعداد وتصدير PDF عبر Chrome دون واجهة لـ reveal.js 6."
 description_zh: >-
   reveal.js 是把 HTML 或 Markdown 转成浏览器幻灯片演示文稿的开源框架，支持嵌套幻灯片、fragments、演讲者备注、代码高亮和 PDF 导出。
 examples_zh:
   - "把这份提纲做成一个带演讲者备注的 reveal.js 网页演示文稿"
   - "帮我把这个 reveal.js 演示导出成 PDF 发邮件"
+examples_ar:
+  - "استخدم reveal.js لهذه المهمة"
+  - "ساعدني في تطبيق reveal.js على مشروعي الحالي"
 ---
 
 # reveal.js — HTML and Markdown presentations that run in the browser

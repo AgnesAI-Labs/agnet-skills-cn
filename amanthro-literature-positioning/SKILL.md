@@ -1,5 +1,6 @@
 ---
 name: "amanthro-literature-positioning"
+name_ar: "تحديد موقع الأدبيات AA"
 description: >-
   Use when positioning an American Anthropologist (AA) manuscript against the literature so it reads as a four-field contribution. AA readers span sociocultural, archaeology, biological, and linguistic anthropology, so the paper must engage the conversations they expect and decenter a US/Anglophone-only canon. Stakes the contribution and citational politics; it does not write the lit review.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - amanthro
   - literature
@@ -16,10 +18,14 @@ examples:
   - Use amanthro literature positioning for this task
   - Help me apply amanthro literature positioning to my current project
 name_zh: "《American Anthropologist》文献定位"
+description_ar: "يُستخدم عند تحديد موقع مخطوطة American Anthropologist (AA) مقابل الأدبيات بحيث تُقرأ كإسهام في الحقول الأربعة. يمتد قرّاء AA على الأنثروبولوجيا الاجتماعية-الثقافية، والأثرية، والبيولوجية، واللغوية، لذا يجب أن تتناول الورقة الحوارات التي يتوقعونها وأن تُزيل مركزية القانون الأمريكي/الإنجليزي فقط. يثبت الإسهام وسياسات الاستشهاد؛ ولا يكتب مراجعة الأدبيات."
 description_zh: "将 AA 稿件置于文献脉络中，呈现为跨四领域（社会文化、考古、生物、语言人类学）的贡献，回应各领域读者期待的对话并实践该刊看重的引用政治，去美国与英语世界中心化。"
 examples_zh:
   - "我的语言人类学论文怎么定位才能让考古和生物人类学读者也看出价值"
   - "帮我检查这篇 AA 稿件的引用是否只集中在英美经典、缺少边缘群体研究"
+examples_ar:
+  - "استخدم تحديد موقع الأدبيات AA لهذه المهمة"
+  - "ساعدني في تطبيق تحديد موقع الأدبيات AA على مشروعي الحالي"
 ---
 
 # Literature Positioning (amanthro-literature-positioning)

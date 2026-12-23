@@ -1,5 +1,6 @@
 ---
 name: "academy-of-management-journal"
+name_ar: "Academy of Management Journal"
 description: >-
   Use when targeting Academy of Management Journal (AMJ) or deciding whether a management / organizational research manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - academy
   - management
@@ -16,10 +18,14 @@ examples:
   - Use academy of management journal for this task
   - Help me apply academy of management journal to my current project
 name_zh: "《Academy of Management Journal》期刊匹配"
+description_ar: "يُستخدم عند استهداف Academy of Management Journal (AMJ) أو تقرير مدى ملاءمة مخطوطة بحث إداري/تنظيمي لهذا المحفل. يضبط ملاءمة المجلة، والتأطير، وعتبة الطريقة والأدلة، والأسلوب الداخلي، وإعادة فحص التقديم الرسمي، ومحددات الرفض السريع."
 description_zh: "评估组织与管理领域的实证论文是否适合投 Academy of Management Journal（AMJ）：AMJ 是管理学会的实证旗舰，要求严谨的理论驱动实证研究；技能涵盖期刊匹配、框架改写、方法与证据门槛、体例风格、官方投稿规则复核和桌拒风险。"
 examples_zh:
   - "我这份问卷加实验的组织管理研究适合投 AMJ 吗？"
   - "帮我按 AMJ 的实证标准检查这篇论文的理论贡献和证据链"
+examples_ar:
+  - "استخدم Academy of Management Journal لهذه المهمة"
+  - "ساعدني في تطبيق Academy of Management Journal على مشروعي الحالي"
 ---
 
 # Academy of Management Journal (academy-of-management-journal)

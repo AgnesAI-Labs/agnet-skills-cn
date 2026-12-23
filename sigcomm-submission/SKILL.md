@@ -1,5 +1,6 @@
 ---
 name: "sigcomm-submission"
+name_ar: "إرسال المخطوطات إلى SIGCOMM"
 description: >-
   Use when running the final pre-upload audit of an ACM SIGCOMM submission — the single February deadline on the SIGCOMM HotCRP site, the 12 single-spaced pre-reference pages including figures and tables, the 200-word abstract and author-block page counts, double-blind anonymization, ACM acmart formatting, the submission-form fields (track, ethics, reciprocal reviewer, ORCID), and the research-versus-experience track choice.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - sigcomm
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use sigcomm submission for this task
   - Help me apply sigcomm submission to my current project
 name_zh: "ACM SIGCOMM 投稿检查"
+description_ar: "يُستخدم عند إجراء التدقيق النهائي قبل الرفع لإرسال ACM SIGCOMM — الموعد الوحيد في فبراير على موقع SIGCOMM HotCRP، و12 صفحة أحادية المسافة قبل المراجع شاملة الأشكال والجداول، وملخص 200 كلمة وأعداد صفحات كتلة المؤلفين، وإخفاء الهوية المزدوج، وتنسيق ACM acmart، وحقول نموذج الإرسال (المسار، الأخلاقيات، المراجع المتبادل، ORCID)، واختيار مسار البحث مقابل الخبرة."
 description_zh: "对 ACM SIGCOMM 投稿做上传前审核，核对2月单一截稿、含图表12页单倍行距上限、200词摘要、作者块页数、双盲匿名与 acmart 格式，以及轨道、伦理、审稿义务和 ORCID 等表单字段。"
 examples_zh:
   - "提交前帮我审核 SIGCOMM 投稿的页数、匿名和 HotCRP 表单"
   - "核对 SIGCOMM 的200词摘要、作者页数和相互审稿人确认"
+examples_ar:
+  - "استخدم إرسال المخطوطات إلى SIGCOMM لهذه المهمة"
+  - "ساعدني في تطبيق إرسال المخطوطات إلى SIGCOMM على مشروعي الحالي"
 ---
 
 # SIGCOMM Submission

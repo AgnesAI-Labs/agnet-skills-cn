@@ -1,5 +1,6 @@
 ---
 name: "jbv-literature-positioning"
+name_ar: "تحديد الموقع في الأدبيات — JBV"
 description: >-
   Use when positioning a Journal of Business Venturing (JBV) manuscript in the entrepreneurship literature — joining a live conversation, problematizing assumptions instead of gap-spotting, and engaging across economics, psychology, and sociology. Positions the paper; it does not derive the mechanism (jbv-theory-development) or state the contribution claim (jbv-contribution-framing).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jbv
   - literature
@@ -16,10 +18,14 @@ examples:
   - Use jbv literature positioning for this task
   - Help me apply jbv literature positioning to my current project
 name_zh: "《Journal of Business Venturing》文献定位"
+description_ar: "استخدمها عند تحديد موقع مخطوطة في Journal of Business Venturing (JBV) في أدبيات ريادة الأعمال — الانضمام إلى حوار قائم، وتشكيك الافتراضات بدل البحث عن الفجوات، والتفاعل عبر الاقتصاد وعلم النفس وعلم الاجتماع. تحدد موقع الورقة؛ ولا تستنبط الآلية (jbv-theory-development) ولا تصوغ ادعاء المساهمة (jbv-contribution-framing)."
 description_zh: "帮助 Journal of Business Venturing 稿件切入正在进行的创业研究对话，用问题化假设代替找空白，并横跨经济学、心理学和社会学文献说明本文的位置；不负责推导理论机制或陈述贡献主张。"
 examples_zh:
   - "审稿人说我的引言只是在找空白，帮我按 Journal of Business Venturing 的风格重做文献定位"
   - "这篇创业研究同时涉及组织社会学和创业者认知，怎么在 JBV 引言里把这几个脉络接起来？"
+examples_ar:
+  - "استخدم تحديد الموقع في الأدبيات — JBV لهذه المهمة"
+  - "ساعدني في تطبيق تحديد الموقع في الأدبيات — JBV على مشروعي الحالي"
 ---
 
 # Literature Positioning (jbv-literature-positioning)

@@ -1,5 +1,6 @@
 ---
 name: mojo
+name_ar: "Mojo"
 description: >-
   Mojo is a compiled programming language from Modular with Python-like syntax,
   static types, SIMD vectors and direct Python interop. Use it when the user
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - mojo
   - modular
@@ -22,11 +24,15 @@ examples:
   - Use mojo for this task
   - Help me apply mojo to my current project
 name_zh: "Mojo 编程语言"
+description_ar: "Mojo لغة برمجة مُصرّفة من Modular بصيغة شبيهة بـ Python وأنواع ساكنة ومتجهات SIMD وتوافق مباشر مع Python. استخدمه عندما يطلب المستخدم كتابة كود Mojo أو تشغيله، أو تثبيت Mojo، أو تسريع حلقة Python ساخنة، أو استخدام SIMD أو التوجيه المتجهي، أو استدعاء NumPy من Mojo، أو ترحيل كود Mojo القديم الذي يستخدم let أو fn أو DTypePointer."
 description_zh: >-
   Modular 推出的编译型语言 Mojo，语法类似 Python，支持静态类型、SIMD 向量和直接调用 Python，涵盖安装运行、结构体、Python 互操作以及旧版语法迁移。
 examples_zh:
   - "用 Mojo 重写这段很慢的 Python 热点循环，用 SIMD 向量化提速"
   - "帮我把这段用 let 和 fn 的旧 Mojo 代码迁移到 1.x 写法"
+examples_ar:
+  - "استخدم Mojo لهذه المهمة"
+  - "ساعدني في تطبيق Mojo على مشروعي الحالي"
 ---
 
 # Mojo

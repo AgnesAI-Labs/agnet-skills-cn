@@ -1,5 +1,6 @@
 ---
 name: "soda-author-response"
+name_ar: "رد المؤلفين في SODA"
 description: >-
   Use when drafting the SODA (ACM-SIAM Symposium on Discrete Algorithms) rebuttal — the roughly three-day window between review release in early September and the response deadline, triaging referee misreadings versus real gaps, and writing terse theorem-anchored replies inside HotCRP without breaking lightweight double-blind rules.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - soda
   - author
@@ -16,10 +18,14 @@ examples:
   - Use soda author response for this task
   - Help me apply soda author response to my current project
 name_zh: "SODA 作者答复"
+description_ar: "استخدمه عند صياغة رد SODA (ACM-SIAM Symposium on Discrete Algorithms) — النافذة التي تبلغ نحو ثلاثة أيام بين صدور المراجعات في أوائل سبتمبر وموعد الرد، وفرز سوء فهم المحكّمين مقابل الفجوات الحقيقية، وكتابة ردود موجزة مبنية على المبرهنات داخل HotCRP دون خرق قواعد الإخفاء المزدوج الخفيفة."
 description_zh: "在 SODA 评审公布后约三天的短窗口内起草审稿回复：区分审稿人误读与真实缺口，用定理定位的简短措辞在 HotCRP 内作答，并遵守轻量双盲规则。"
 examples_zh:
   - "SODA 审稿意见刚出，帮我在三天答复期内写一份简洁 rebuttal"
   - "审稿人误解了我的定理条件，帮我写定理导向的 SODA 答复"
+examples_ar:
+  - "استخدم رد المؤلفين في SODA لهذه المهمة"
+  - "ساعدني في تطبيق رد المؤلفين في SODA على مشروعي الحالي"
 ---
 
 # SODA Author Response

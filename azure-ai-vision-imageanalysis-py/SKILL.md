@@ -1,6 +1,8 @@
 ---
 name: azure-ai-vision-imageanalysis-py
+name_ar: "Azure AI Vision Image Analysis (Python)"
 name_zh: "Azure 图像分析 Python"
+description_ar: "Azure AI Vision Image Analysis SDK للتسميات والوسوم والكائنات وOCR واكتشاف الأشخاص والاقتصاص الذكي. يُستخدم لمهام الرؤية الحاسوبية وفهم الصور. التشغيلات: «image analysis» و«computer vision» و«OCR» و«object detection» و«ImageAnalysisClient» و«image caption»."
 description: |-
   Azure AI Vision Image Analysis SDK for captions, tags, objects, OCR, people detection, and smart cropping. Use for computer vision and image understanding tasks.
   Triggers: "image analysis", "computer vision", "OCR", "object detection", "ImageAnalysisClient", "image caption".
@@ -8,12 +10,16 @@ description_zh: "Azure AI Vision 4.0 图像分析 Python SDK：图像描述、�
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 examples:
   - "Generate a caption for this photo"
   - "Run OCR on this screenshot"
 examples_zh:
   - "给这张照片生成一段描述"
   - "对这张截图跑一次 OCR"
+examples_ar:
+  - "ولّد تسمية لهذه الصورة"
+  - "شغّل OCR على لقطة الشاشة هذه"
 author: Microsoft
 version: 1.0.0
 tags:

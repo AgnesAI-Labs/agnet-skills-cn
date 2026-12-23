@@ -1,5 +1,6 @@
 ---
 name: "acm-sigplan-conference-on-programming-language-design-and-implementation"
+name_ar: "مؤتمر PLDI"
 description: >-
   Use when targeting ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for programming languages flagship.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - acm
   - sigplan
@@ -20,10 +22,14 @@ examples:
   - Use acm sigplan conference on programming language design and implementation for this task
   - Help me apply acm sigplan conference on programming language design and implementation to my current project
 name_zh: "ACM SIGPLAN PLDI 会议匹配"
+description_ar: "يُستخدم عند استهداف ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI) أو تقرير مدى ملاءمة مخطوطة علوم حاسوب لهذا المحفل. يضبط ملاءمة المؤتمر، والتأطير، وعتبة الأدلة، وفحوص دورة التقديم، وموقف الرد، ومخاطر الرفض السريع (desk-reject) للغات البرمجة (الحدث الرائد)."
 description_zh: "判断程序设计语言、编译器、程序分析、运行时与优化类稿件是否适合投编程语言旗舰会议 ACM SIGPLAN PLDI，要求形式化或实现洞见加稳健评测，并给出投稿检查、定位框定与拒稿风险分析。"
 examples_zh:
   - "我的编译器优化稿投 PLDI 匹配吗？"
   - "PLDI 投稿前帮我把实验评测和贡献表述过一遍"
+examples_ar:
+  - "استخدم مؤتمر PLDI لهذه المهمة"
+  - "ساعدني في تطبيق مؤتمر PLDI على مشروعي الحالي"
 ---
 
 # ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI)

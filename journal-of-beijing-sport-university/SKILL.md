@@ -1,5 +1,6 @@
 ---
 name: "journal-of-beijing-sport-university"
+name_ar: "مجلة جامعة بكين للرياضة"
 description: >-
   Use when targeting 《北京体育大学学报》(Journal of Beijing Sport University) — a CSSCI comprehensive sport-science journal hosted by Beijing Sport University, China's flagship sport academy. Accepts the full breadth of sport science: exercise physiology/biomechanics/sports medicine, sports training & competitive sport, sport humanities & social science, and school PE. Best for substantial, well-evidenced studies across any sub-field; route narrowly applied/competitive pieces to 《中国体育科技》 and theory-defining work to 《体育科学》.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - beijing
@@ -17,10 +19,14 @@ examples:
   - Use journal of beijing sport university for this task
   - Help me apply journal of beijing sport university to my current project
 name_zh: "《北京体育大学学报》期刊匹配"
+description_ar: "استخدم هذه المهارة عند الاستهداف إلى مجلة جامعة بكين للرياضة (《北京体育大学学报》，Journal of Beijing Sport University) — مجلة CSSCI شاملة لعلوم الرياضة تصدرها جامعة بكين للرياضة، أكاديمية الرياضة الرائدة في الصين. تقبل الطيف الكامل لعلوم الرياضة: فسيولوجيا التمارين/الميكانيكا الحيوية/الطب الرياضي، والتدريب الرياضي والرياضة التنافسية، والعلوم الإنسانية والاجتماعية الرياضية، والتربية البدنية المدرسية. الأنسب للدراسات الجوهرية المدعومة بالأدلة في أي حقل فرعي؛ وجّه الأعمال الضيقة التطبيقية/التنافسية إلى 《中国体育科技》 والأعمال النظرية المؤسِّسة إلى 《体育科学》."
 description_zh: "《北京体育大学学报》是北体主办的 CSSCI 综合性体育学报，全学科覆盖且分量偏重：运动人体科学、运动训练、体育人文社会学和学校体育皆收，看重学科本体真问题、扎实证据与规范写作。该技能帮助判断稿件是否对口，并提示偏应用可考虑《中国体育科技》、理论引领型可考虑《体育科学》。"
 examples_zh:
   - "我的运动训练研究适合投《北京体育大学学报》还是《中国体育科技》？帮我选刊"
   - "帮我把这篇体育人文社会学稿件按《北京体育大学学报》的综合名刊分量调整选题定位"
+examples_ar:
+  - "استخدم مجلة جامعة بكين للرياضة لهذه المهمة"
+  - "ساعدني في تطبيق مجلة جامعة بكين للرياضة على مشروعي الحالي"
 ---
 
 # 《北京体育大学学报》投稿（journal-of-beijing-sport-university）

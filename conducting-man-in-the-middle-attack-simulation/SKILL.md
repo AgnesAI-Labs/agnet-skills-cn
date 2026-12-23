@@ -1,5 +1,6 @@
 ---
 name: "conducting-man-in-the-middle-attack-simulation"
+name_ar: "محاكاة هجوم الرجل في المنتصف"
 description: >-
   'Simulates man-in-the-middle attacks using Ettercap, mitmproxy, and Bettercap in authorized environments to intercept, analyze, and modify network traffic for testing encryption enforcement, certificate validation, and detection capabilities. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - man
   - middle
@@ -17,10 +19,14 @@ examples:
   - Use conducting man in the middle attack simulation for this task
   - Help me apply conducting man in the middle attack simulation to my current project
 name_zh: "中间人攻击模拟"
+description_ar: "يحاكي هجمات الرجل في المنتصف باستخدام Ettercap وmitmproxy وBettercap في بيئات مصرح بها لاعتراض حركة الشبكة وتحليلها وتعديلها لاختبار فرض التشفير والتحقق من الشهادات وقدرات الاكتشاف."
 description_zh: "在授权环境中使用 Ettercap、mitmproxy 和 Bettercap 模拟中间人攻击，拦截、分析和篡改网络流量，以测试加密强制、证书校验和 ARP/DHCP/DNS 欺骗检测能力。"
 examples_zh:
   - "在隔离实验网里用 Bettercap 模拟 ARP 欺骗，看看业务系统有没有做证书校验"
   - "用 mitmproxy 和自定义 CA 测试 App 是否校验证书以及有没有 HSTS 和证书固定"
+examples_ar:
+  - "استخدم محاكاة هجوم الرجل في المنتصف لهذه المهمة"
+  - "ساعدني في تطبيق محاكاة هجوم الرجل في المنتصف على مشروعي الحالي"
 ---
 # Conducting Man-in-the-Middle Attack Simulation
 

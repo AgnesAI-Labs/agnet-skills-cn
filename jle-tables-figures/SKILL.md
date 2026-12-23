@@ -1,5 +1,6 @@
 ---
 name: "jle-tables-figures"
+name_ar: "الجداول والأشكال — JLE"
 description: >-
   Use when building or revising the exhibits of a The Journal of Law and Economics (JLE) manuscript so the effect of the legal rule is legible in one table or figure and respects University of Chicago Press presentation norms. Formats exhibits; it does not establish the result (jle-identification / jle-robustness) or write the surrounding prose.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jle
   - tables
@@ -16,10 +18,14 @@ examples:
   - Use jle tables figures for this task
   - Help me apply jle tables figures to my current project
 name_zh: "《The Journal of Law and Economics》图表制作"
+description_ar: "استخدمها عند بناء أو مراجعة عروض مخطوطة The Journal of Law and Economics (JLE) بحيث يكون أثر القاعدة القانونية واضحًا في جدول أو شكل واحد وتحترم معايير عرض University of Chicago Press. تنسق العروض؛ ولا تؤسس النتيجة (jle-identification / jle-robustness) ولا تكتب النص المحيط."
 description_zh: "遵循芝加哥大学出版社体例制作 JLE 图表，让法律规则效应在一张表或图中一目了然：法律变动事件研究、监管断点 RD 图、法官宽松度第一阶段图和精简回归表。"
 examples_zh:
   - "帮我按 JLE 体例重做监管断点图，标清阈值和带宽"
   - "这张法律变动事件研究表太乱了，帮我突出主系数并精简控制变量列"
+examples_ar:
+  - "استخدم الجداول والأشكال — JLE لهذه المهمة"
+  - "ساعدني في تطبيق الجداول والأشكال — JLE على مشروعي الحالي"
 ---
 
 # Tables & Figures (jle-tables-figures)

@@ -1,5 +1,6 @@
 ---
 name: "jibs-workflow"
+name_ar: "سير العمل — JIBS"
 description: >-
   Use when deciding which jibs-* sub-skill to invoke next, or when sequencing manuscript work from topic selection through rebuttal for a Journal of International Business Studies (JIBS) manuscript. Routes — it does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jibs
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use jibs workflow for this task
   - Help me apply jibs workflow to my current project
 name_zh: "《Journal of International Business Studies》项目流程"
+description_ar: "استخدمها عند تقرير مهارة jibs-* الفرعية التي تستدعيها تاليًا، أو عند ترتيب عمل المخطوطة من اختيار الموضوع حتى الرد على المحكمين لمخطوطة Journal of International Business Studies (JIBS). توجّه — ولا تحل محل — المهارات المتخصصة."
 description_zh: "JIBS 稿件的流程路由入口：根据稿件所处的选题、理论、写作、图表或审稿回复阶段，指出下一步应使用哪个 jibs-* 子技能，不替代具体技能的工作。"
 examples_zh:
   - "我的 JIBS 稿子理论部分写完了，下一步该做图表还是先改写作"
   - "刚开始准备投 JIBS，帮我理一下从选题到回复审稿意见的完整顺序"
+examples_ar:
+  - "استخدم سير العمل — JIBS لهذه المهمة"
+  - "ساعدني في تطبيق سير العمل — JIBS على مشروعي الحالي"
 ---
 
 # Journal of International Business Studies Workflow (jibs-workflow)

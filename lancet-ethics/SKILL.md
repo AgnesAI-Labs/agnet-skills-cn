@@ -1,5 +1,6 @@
 ---
 name: "lancet-ethics"
+name_ar: "أخلاقيات البحث في The Lancet"
 description: >-
   Use to satisfy The Lancet's clinical-ethics and research-integrity requirements — ethics-committee approval and informed consent under the Declaration of Helsinki, the Declaration of interests, ICMJE author contributions, the role-of-the-funding-source statement, the data-sharing statement, patient and public involvement, and SAGER sex/gender plus equity reporting.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - lancet
   - ethics
@@ -15,10 +17,14 @@ examples:
   - Use lancet ethics for this task
   - Help me apply lancet ethics to my current project
 name_zh: "《The Lancet》伦理规范"
+description_ar: "استخدم هذه المهارة لتلبية متطلبات الأخلاقيات السريرية والنزاهة البحثية في The Lancet — موافقة لجنة الأخلاقيات والموافقة المستنيرة وفق إعلان هلسنكي، وإقرار المصالح، ومساهمات المؤلفين وفق ICMJE، وبيان دور مصدر التمويل، وبيان مشاركة البيانات، وإشراك المرضى والجمهور، والإبلاغ عن الجنس/النوع الاجتماعي والإنصاف وفق SAGER."
 description_zh: "满足《The Lancet》的临床伦理与研究诚信要求，涵盖赫尔辛基宣言下的伦理审批与知情同意、利益声明、ICMJE 作者贡献、资助方角色声明、数据共享声明、患者与公众参与，以及 SAGER 性别与公平性报告。"
 examples_zh:
   - "帮我起草柳叶刀投稿需要的利益声明、资助方角色和数据共享声明"
   - "我的多中心试验有多个伦理批件，帮我检查知情同意和 SAGER 报告是否齐全"
+examples_ar:
+  - "استخدم أخلاقيات البحث في The Lancet لهذه المهمة"
+  - "ساعدني في تطبيق أخلاقيات البحث في The Lancet على مشروعي الحالي"
 ---
 
 # Ethics & Research Integrity (lancet-ethics)

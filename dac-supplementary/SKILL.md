@@ -1,5 +1,6 @@
 ---
 name: "dac-supplementary"
+name_ar: "ملاحق DAC"
 description: >-
   Use when deciding what belongs inside the six reviewed pages of an ACM/IEEE Design Automation Conference (DAC) Research Manuscript versus in an external repository, given DAC's tight 6+1 budget, its references-only seventh page, the double-blind constraint on any linked material, and the absence of a formal reviewed-appendix or artifact-badging track.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - dac
   - supplementary
@@ -15,10 +17,14 @@ examples:
   - Use dac supplementary for this task
   - Help me apply dac supplementary to my current project
 name_zh: "DAC 补充材料"
+description_ar: "استخدمه عند تقرير ما ينتمي داخل الصفحات الست المراجعة لمخطوطة بحثية في ACM/IEEE Design Automation Conference (DAC) مقابل مستودع خارجي، نظراً لميزانية DAC الضيقة 6+1، وصفحتها السابعة للمراجع فقط، وقيود التعمية المزدوجة على أي مادة مرتبطة، وغياب مسار ملاحق مراجعة رسمي أو شارات مخرجات."
 description_zh: "在 DAC 紧张的 6+1 页预算下划分正文与外部材料：论文只有六页正文加一页仅参考文献，也没有不限页数的审阅附录或 artifact 评审，因此任何决定录用的内容都必须放进六页正文，外部仓库与附加材料同时要满足双盲约束。"
 examples_zh:
   - "帮我把 DAC 的补充证明和基线细节分配一下，哪些必须留在这六页正文里？"
   - "DAC 链接外部仓库会不会破坏双盲？补充材料该怎么处理？"
+examples_ar:
+  - "استخدم ملاحق DAC لهذه المهمة"
+  - "ساعدني في تطبيق ملاحق DAC على مشروعي الحالي"
 ---
 
 # DAC Supplementary Material

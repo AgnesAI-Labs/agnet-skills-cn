@@ -1,17 +1,23 @@
 ---
 name: rust-mcp-server-generator
+name_ar: "مولّد خادم MCP بلغة Rust"
 name_zh: "Rust MCP 服务器生成"
+description_ar: "يولّد مشروع خادم Model Context Protocol كامل بلغة Rust مع الأدوات والمطالبات والموارد والاختبارات باستخدام حزمة rmcp SDK الرسمية"
 description: Generate a complete Rust Model Context Protocol server project with tools, prompts, resources, and tests using the official rmcp SDK
 description_zh: "用官方 rmcp SDK 生成完整的 Rust MCP 服务器项目：工具、提示词、资源与测试。要新建 Rust 版 MCP 服务器时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 examples:
   - "Generate a Rust MCP server project"
   - "Add typed tools to the scaffold"
 examples_zh:
   - "生成一个 Rust 版 MCP 服务器项目"
   - "给脚手架加上类型化的工具"
+examples_ar:
+  - "توليد مشروع خادم MCP بلغة Rust"
+  - "إضافة أدوات مُنمّطة إلى الهيكل"
 author: GitHub
 version: 1.0.0
 tags:

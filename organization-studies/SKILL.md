@@ -1,5 +1,6 @@
 ---
 name: "organization-studies"
+name_ar: "Organization Studies"
 description: >-
   Use when targeting Organization Studies (OS) or deciding whether a European organization-theory / process / institutional / critical manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - organization
   - studies
@@ -15,10 +17,14 @@ examples:
   - Use organization studies for this task
   - Help me apply organization studies to my current project
 name_zh: "《Organization Studies》期刊匹配"
+description_ar: "استخدمه عند استهداف Organization Studies (OS) أو تقرير ما إذا كانت مخطوطة أوروبية في نظرية التنظيم أو العمليات أو المؤسسات أو النقد تناسب هذه الجهة. يتضمن ملاءمة الدورية والتأطير ومعيار المنهجية والأدلة وأسلوب الدورية وإعادة الفحص الرسمي عند الإرسال وتقنيات الرفض المكتبي."
 description_zh: "欧洲取向的组织理论、过程、制度或批判研究投 EGOS 会刊 Organization Studies（《Organization Studies》）是否合适？该刊强调理论深度与质性厚度，重视过程理论、制度理论、组织话语与意义建构、实践视角和批判研究，而非方差模型假设检验或管理处方；技能评估期刊契合度、框定与初筛风险。"
 examples_zh:
   - "我这篇过程理论研究适合投 Organization Studies 还是 Organization Science？"
   - "按 Organization Studies 的标准看看我的制度理论稿件有没有足够的理论野心"
+examples_ar:
+  - "استخدم Organization Studies لهذه المهمة"
+  - "ساعدني في تطبيق Organization Studies على مشروعي الحالي"
 ---
 
 # Organization Studies (organization-studies)

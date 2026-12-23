@@ -1,5 +1,6 @@
 ---
 name: "jm-writing-style"
+name_ar: "أسلوب الكتابة — JM"
 description: >-
   Use when polishing the prose of a Journal of Marketing (JM) manuscript — front-loading the substantive argument, writing for a general managerial-and-scholarly audience, and conforming to AMA author-date house style and formatting. Polishes the writing; it does not build the contribution (jm-contribution-framing) or run the submission preflight (jm-submission).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jm
   - style
@@ -15,10 +17,14 @@ examples:
   - Use jm writing style for this task
   - Help me apply jm writing style to my current project
 name_zh: "《Journal of Marketing》写作规范"
+description_ar: "استخدمها عند صقل نص مخطوطة Journal of Marketing (JM) — تقديم الحجة الجوهرية أولًا، والكتابة لجمهور إداري وأكاديمي عام، والالتزام بأسلوب AMA بالمؤلف-التاريخ وتنسيقه. تصقل الكتابة؛ ولا تبني المساهمة (jm-contribution-framing) ولا تجري فحص التقديم (jm-submission)."
 description_zh: "打磨 JM 稿件行文：前置实质性论点、面向学术与管理者的通识读者、采用 AMA 作者-年份体例与格式，避免写成专家备忘录。"
 examples_zh:
   - "帮我重写 JM 引言，把实质性问题提到文献和方法之前"
   - "按 AMA 作者-年份体例检查这篇 JM 稿件的引用格式并润色成通识读者风格"
+examples_ar:
+  - "استخدم أسلوب الكتابة — JM لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب الكتابة — JM على مشروعي الحالي"
 ---
 
 # Writing Style, General-Audience (jm-writing-style)

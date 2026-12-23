@@ -1,5 +1,6 @@
 ---
 name: clearml
+name_ar: "ClearML"
 description: >-
   ClearML is an open-source MLOps platform that records machine-learning
   experiments, versions datasets, chains tasks into pipelines and runs them on
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - ml-ops
   - experiment-tracking
@@ -24,11 +26,15 @@ examples:
   - Use clearml for this task
   - Help me apply clearml to my current project
 name_zh: "ClearML MLOps 平台"
+description_ar: "ClearML منصة MLOps مفتوحة المصدر تسجّل تجارب تعلم الآلة، وترقّم مجموعات البيانات، وتسلّس المهام في خطوط أنابيب وتشغّلها على آلات بعيدة عبر وكلاء وقوائم انتظار. تُستخدم عندما يطلب المستخدم «track experiments with ClearML» أو «log metrics, artifacts and models» أو «version a dataset» أو «run training on a remote GPU with clearml-agent» أو «build a ClearML pipeline» أو «run hyperparameter optimization» أو «self-host ClearML Server». تغطي clearml 2.x Python SDK وclearml-agent 3.x وClearML Server 2.x."
 description_zh: >-
   开源 MLOps 平台 ClearML 用于记录机器学习实验、版本化数据集、把任务串成流水线，并通过 agent 和队列在远程 GPU 上运行训练与超参优化。
 examples_zh:
   - "给这个 PyTorch 训练脚本加上 ClearML 实验追踪，记录指标和模型"
   - "用 ClearML 建一条流水线，把数据预处理和训练串起来并跑超参搜索"
+examples_ar:
+  - "استخدم ClearML لهذه المهمة"
+  - "ساعدني في تطبيق ClearML على مشروعي الحالي"
 ---
 
 # ClearML — Open-Source ML Operations

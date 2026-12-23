@@ -1,5 +1,6 @@
 ---
 name: sendgrid
+name_ar: "SendGrid"
 description: >-
   SendGrid (by Twilio) sends transactional and marketing email through an HTTP
   API or SMTP. Use when a user asks to send emails programmatically, set up
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - sendgrid
   - email
@@ -24,11 +26,15 @@ examples:
   - Use sendgrid for this task
   - Help me apply sendgrid to my current project
 name_zh: "SendGrid 邮件发送"
+description_ar: "SendGrid (من Twilio) يرسل البريد التسويقي وبريد المعاملات عبر HTTP API أو SMTP. يُستخدم عندما يطلب المستخدم إرسال رسائل بريد برمجيًا أو إعداد تسليم بريد المعاملات أو إرسال بريد جماعي بقوالب ديناميكية أو التحقق من توقيعات Event Webhook أو تتبع الفتحات والنقرات والارتدادات أو التعامل مع إلغاء الاشتراك أو إعداد مصادقة النطاق SPF وDKIM. يغطي عميل @sendgrid/mail لـ Node.js وإعدادات personalizations للإرسال الجماعي ووضع sandbox وإعداد قابلية التسليم."
 description_zh: >-
   通过 HTTP API 或 SMTP 使用 SendGrid 发送事务邮件和营销邮件，支持动态模板、批量个性化发送、事件 Webhook 签名校验以及 SPF/DKIM 域名认证。
 examples_zh:
   - "帮我用 SendGrid 给新注册用户发送欢迎邮件和密码重置邮件"
   - "给 4200 位客户批量发送价格调整通知，并按事件回调统计送达和退信"
+examples_ar:
+  - "استخدم SendGrid لهذه المهمة"
+  - "ساعدني في تطبيق SendGrid على مشروعي الحالي"
 ---
 
 # SendGrid

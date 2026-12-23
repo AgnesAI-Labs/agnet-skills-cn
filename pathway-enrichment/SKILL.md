@@ -1,5 +1,6 @@
 ---
 name: pathway-enrichment
+name_ar: "إثراء المسارات الجينية"
 description: >-
   Performs pathway and gene-set enrichment analysis on gene lists or ranked gene
   data and interprets the results. Used when the user has a set of genes
@@ -21,6 +22,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - pathway
   - enrichment
@@ -28,11 +30,15 @@ examples:
   - Use pathway enrichment for this task
   - Help me apply pathway enrichment to my current project
 name_zh: "基因通路富集分析"
+description_ar: "ينفّذ تحليل إثراء المسارات ومجموعات الجينات على قوائم الجينات أو بيانات الجينات المرتبة ويفسّر النتائج. يُستخدم عندما تكون لدى المستخدم مجموعة جينات (جينات مختلفة التعبير من PyDESeq2/Scanpy، أو نتائج فحص CRISPR، أو جينات علامات المجموعات العنقودية، أو نتائج البروتيوميات) ويريد معرفة المسارات البيولوجية أو مصطلحات GO أو مجموعات الجينات المفرطة التمثيل أو المثراة. يغطي تحليل فرط التمثيل (ORA / Enrichr / Fisher / hypergeometric)، وتحليل إثراء مجموعات الجينات المرتبة (GSEA / preranked)، والتقييم أحادي العينة (ssGSEA/GSVA)، والتوصيف الوظيفي عبر gseapy وg:Profiler ومكتبات Enrichr وMSigDB وGO وKEGG وReactome وWikiPathways — إضافة إلى ربط معرّفات الجينات، واختيار الكون الخلفي المناسب، وتصحيح الاختبارات المتعددة، وتقليل التكرار، ومخططات النقاط/خرائط الإثراء، وجداول جاهزة للنشر. استخدمه لـ «pathway analysis» و«enrichment analysis» و«GO enrichment» و«KEGG/Reactome pathways» و«GSEA» و«over-representation» و«functional annotation» أو «ما المسارات التي تنتمي إليها جيناتي»."
 description_zh: >-
   查询 GenSpectrum LAPIS 公开数据开展病原体基因组监测，获取当前谱系命名、每周序列占比、报告延迟和突变频率。适用于 SARS-CoV-2、流感/H5N1、RSV、mpox、麻疹、登革热等变异监测与 Pango 谱系核验。
 examples_zh:
   - "对这批 PyDESeq2 差异表达基因做 KEGG 和 GO 富集分析"
   - "用 preranked GSEA 分析我的 RNA-seq 排序结果"
+examples_ar:
+  - "استخدم إثراء المسارات الجينية لهذه المهمة"
+  - "ساعدني في تطبيق إثراء المسارات الجينية على مشروعي الحالي"
 ---
 
 # Pathway Enrichment

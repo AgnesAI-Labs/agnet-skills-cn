@@ -1,5 +1,6 @@
 ---
 name: "socc-camera-ready"
+name_ar: "النسخة النهائية لـ SoCC"
 description: >-
   Use when preparing an accepted ACM SoCC paper for its camera-ready, covering de-anonymization, the acmart/sigconf final format and ACM metadata (DOI, ORCID, CCS concepts), integrating reviewer-required changes without scope creep, permanentizing released code and traces, the ACM rights/e-copyright form, and the presentation obligation in Singapore.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - socc
   - camera
@@ -16,10 +18,14 @@ examples:
   - Use socc camera ready for this task
   - Help me apply socc camera ready to my current project
 name_zh: "ACM SoCC 最终版准备"
+description_ar: "استخدمه عند تجهيز ورقة ACM SoCC مقبولة لنسختها النهائية (camera-ready)، ويغطي إزالة إخفاء الهوية، وصيغة acmart/sigconf النهائية وبيانات ACM الوصفية (DOI وORCID ومفاهيم CCS)، ودمج التغييرات التي طلبها المحكّمون دون تضخيم النطاق، وتثبيت الشيفرة والتتبعات المنشورة، ونموذج حقوق ACM/النشر الإلكتروني، والتزام العرض التقديمي في سنغافورة."
 description_zh: "论文被 SoCC 录用后的最终版工作：解除匿名恢复作者信息与真实系统名，套用 acmart/sigconf 终稿格式并补全 DOI、ORCID、CCS 概念，落实审稿要求但不扩大范围，固化发布的代码与 trace，完成 ACM 版权表与会议报告义务。"
 examples_zh:
   - "SoCC 录用了，帮我按 acmart 终稿格式检查匿名信息和元数据"
   - "帮我整理 SoCC camera-ready 要补的审稿修改和代码固化事项"
+examples_ar:
+  - "استخدم النسخة النهائية لـ SoCC لهذه المهمة"
+  - "ساعدني في تطبيق النسخة النهائية لـ SoCC على مشروعي الحالي"
 ---
 
 # SoCC Camera Ready

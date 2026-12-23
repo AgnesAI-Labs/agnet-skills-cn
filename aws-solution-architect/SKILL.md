@@ -1,5 +1,6 @@
 ---
 name: aws-solution-architect
+name_ar: "مهندس حلول AWS"
 description: >-
   Use when designing or costing an AWS architecture (serverless, Lambda, API
   Gateway, DynamoDB, ECS, Aurora, CloudFormation, migration to AWS). Designs it
@@ -11,6 +12,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - aws
   - solution
@@ -19,11 +21,15 @@ examples:
   - Use aws solution architect for this task
   - Help me apply aws solution architect to my current project
 name_zh: "AWS 架构设计"
+description_ar: "يُستخدم عند تصميم أو تقدير تكلفة بنية AWS (serverless وLambda وAPI Gateway وDynamoDB وECS وAurora وCloudFormation والترحيل إلى AWS). يصممها بـ architecture_designer.py ويولّد المكدسات بـ serverless_stack.py ويجد الوفورات بـ cost_optimizer.py."
 description_zh: >-
   设计和估算 AWS 架构成本，覆盖无服务器、微服务、三层架构与迁移方案，生成 CloudFormation 或 SAM 基础设施代码并给出节省建议。
 examples_zh:
   - "帮我设计一个创业公司的无服务器 Web 架构并估算每月成本"
   - "根据这些需求推荐 AWS 架构模式并生成 CloudFormation 模板"
+examples_ar:
+  - "استخدم مهندس حلول AWS لهذه المهمة"
+  - "ساعدني في تطبيق مهندس حلول AWS على مشروعي الحالي"
 ---
 
 # AWS Solution Architect

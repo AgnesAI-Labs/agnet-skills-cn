@@ -1,5 +1,6 @@
 ---
 name: "cte-abstract"
+name_ar: "ملخص CTE"
 description: >-
   Use when drafting or revising the 中文摘要 or 英文 abstract for a 《财贸经济》(Finance & Trade Economics, CTE) manuscript — the CSSCI 财经权威期刊 run by 中国社会科学院财经战略研究院. 当摘要写成"为高质量发展提供新思路"式套话、缺核心数据 / 识别策略 / 量化发现、或中英文语义不对齐时使用。Enforces the five-sentence pattern, requires quantified findings with named data sources (CSMAR / WIND / CEIC / 统计年鉴), and forbids empty-significance phrases.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cte
   - abstract
@@ -15,10 +17,14 @@ examples:
   - Use cte abstract for this task
   - Help me apply cte abstract to my current project
 name_zh: "《财贸经济》摘要写作"
+description_ar: "استخدمه عند صياغة أو مراجعة الملخص الصيني 中文摘要 أو الملخص الإنجليزي abstract لمخطوطة في 《财贸经济》(Finance & Trade Economics, CTE) — مجلة CSSCI المرموقة في المالية والاقتصاد التي تديرها 中国社会科学院财经战略研究院. استخدمه عندما يُكتب الملخص بعبارات إنشائية مثل «يقدم أفكاراً جديدة للتنمية عالية الجودة»، أو يفتقد البيانات الأساسية/استراتيجية التحديد/النتائج الكمية، أو يكون المعنى الصيني والإنجليزي غير متوافق. يفرض نمط الجمل الخمس، ويشترط نتائج كمية بمصادر بيانات مسمّاة (CSMAR / WIND / CEIC / الحولية الإحصائية)، ويمنع عبارات الأهمية الفارغة."
 description_zh: "撰写和修改《财贸经济》稿件的中文摘要与英文 abstract：用五句法依次写清财经问题、数据与识别策略（CSMAR、WIND、CEIC、统计年鉴等）、带数字和方向的量化发现、机制与异质性、贡献与启示；英文摘要需重构而非逐句直译，并禁止空泛意义套话。"
 examples_zh:
   - "帮我按《财贸经济》的五句法重写这篇稿子的中文摘要，补上数据和量化发现"
   - "我的英文 abstract 是中文直译，帮我按《财贸经济》要求重新组织结构"
+examples_ar:
+  - "استخدم ملخص CTE لهذه المهمة"
+  - "ساعدني في تطبيق ملخص CTE على مشروعي الحالي"
 ---
 
 # 摘要写作（cte-abstract）

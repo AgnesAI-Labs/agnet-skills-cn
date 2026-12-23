@@ -1,5 +1,6 @@
 ---
 name: "jet-review-process"
+name_ar: "عملية المراجعة — JET"
 description: >-
   Use when interpreting the Journal of Economic Theory (JET) review pipeline — editor desk-screening, single-anonymized refereeing, at least two reviewers, editor decisions, and the generative-AI bar on referees.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jet
   - review
@@ -16,10 +18,14 @@ examples:
   - Use jet review process for this task
   - Help me apply jet review process to my current project
 name_zh: "《Journal of Economic Theory》审稿流程"
+description_ar: "استخدمها عند تفسير مسار المراجعة في Journal of Economic Theory (JET) — الفحص المكتبي للمحرر، والتحكيم أحادي التعمية، ومحكمان على الأقل، وقرارات المحرر، ومعيار الذكاء الاصطناعي التوليدي على المحكمين."
 description_zh: "解读《Journal of Economic Theory》的评审流程：编辑初筛、单盲评审、至少两位独立审稿人、编辑决策，以及审稿环节对生成式 AI 的界限。"
 examples_zh:
   - "投稿 JET 前想了解它的单盲评审和至少两位审稿人流程"
   - "收到 JET 的决定信，帮我对照它的实际评审流程来理解"
+examples_ar:
+  - "استخدم عملية المراجعة — JET لهذه المهمة"
+  - "ساعدني في تطبيق عملية المراجعة — JET على مشروعي الحالي"
 ---
 
 # Review Process (jet-review-process)

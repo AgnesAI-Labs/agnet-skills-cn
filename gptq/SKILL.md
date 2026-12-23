@@ -1,5 +1,6 @@
 ---
 name: gptq
+name_ar: "GPTQ"
 description: >-
   Post-training 4-bit quantization for LLMs with minimal accuracy loss. Use for
   deploying large models (70B, 405B) on consumer GPUs, when you need 4× memory
@@ -11,6 +12,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - optimization
   - gptq
@@ -22,11 +24,15 @@ examples:
   - Use gptq for this task
   - Help me apply gptq to my current project
 name_zh: "GPTQ 大模型量化"
+description_ar: "تكميم 4 بت بعد التدريب لنماذج LLM بأقل فقدان للدقة. استخدمه لنشر نماذج كبيرة (70B، 405B) على وحدات GPU استهلاكية، أو عند الحاجة إلى تقليل الذاكرة 4× مع تدهور الحيرة <2%، أو لاستدلال أسرع (3-4× تسريع) مقارنة بـ FP16. يتكامل مع transformers وPEFT للضبط الدقيق بـ QLoRA."
 description_zh: >-
   对大语言模型做训练后 4-bit 分组量化，以不到 2% 的困惑度损失换取约 4 倍显存节省和 3 到 4 倍推理加速，可与 transformers、PEFT 配合做 QLoRA 微调。
 examples_zh:
   - "把这个 70B 模型用 GPTQ 量化成 4-bit，好在 4090 上跑起来。"
   - "用 transformers 加载一个预量化的 GPTQ 模型，并说明 ExLlamaV2 和 Marlin 内核怎么选。"
+examples_ar:
+  - "استخدم GPTQ لهذه المهمة"
+  - "ساعدني في تطبيق GPTQ على مشروعي الحالي"
 ---
 
 # GPTQ (Generative Pre-trained Transformer Quantization)

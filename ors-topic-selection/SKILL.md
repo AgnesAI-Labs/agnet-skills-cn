@@ -1,5 +1,6 @@
 ---
 name: "ors-topic-selection"
+name_ar: "اختيار موضوع ORS"
 description: >-
   Use when deciding whether a problem is a fit for Operations Research (OR) and which of its editorial areas it belongs to — testing for a genuine OR/MS methodological contribution and picking the correct area before formulating. Scopes and routes the problem; it does not build the model (ors-theory-development) or position it in the literature (ors-literature-positioning).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ors
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use ors topic selection for this task
   - Help me apply ors topic selection to my current project
 name_zh: "《Operations Research》选题定位"
+description_ar: "استخدمه عند تحديد ما إذا كانت مسألة تناسب Operations Research (OR) وإلى أي أقسامها التحريرية تنتمي — فحص المساهمة المنهجية الحقيقية في OR/MS واختيار القسم الصحيح قبل الصياغة. يحدد نطاق المسألة ويوجّهها؛ ولا يبني النموذج (ors-theory-development) ولا يضعها في الأدبيات (ors-literature-positioning)."
 description_zh: "判断一个研究问题是否适合投《Operations Research》以及应归入哪个编辑领域：用 OR/MS 方法贡献标准检验其是否具备可证结果和方法新颖性，并给出改投相近期刊的建议。"
 examples_zh:
   - "帮我看这个调度问题够不够 Operations Research 要求的方法学贡献"
   - "我该选 Operations Research 的哪个 editorial area，帮我做选题匹配"
+examples_ar:
+  - "استخدم اختيار موضوع ORS لهذه المهمة"
+  - "ساعدني في تطبيق اختيار موضوع ORS على مشروعي الحالي"
 ---
 
 # Topic Selection & Area Fit (ors-topic-selection)

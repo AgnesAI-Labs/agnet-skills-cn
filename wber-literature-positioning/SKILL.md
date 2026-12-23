@@ -1,5 +1,6 @@
 ---
 name: "wber-literature-positioning"
+name_ar: "تحديد موقع الأدبيات في WBER"
 description: >-
   Use when staking a contribution against the development-economics frontier for a The World Bank Economic Review (WBER) manuscript, and ruling out its sibling journals (JDE, World Development, Economic Development and Cultural Change, the Research Observer). Sharpens the gap and the boundary claims; it does not run analysis or write the intro.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - wber
   - literature
@@ -16,10 +18,14 @@ examples:
   - Use wber literature positioning for this task
   - Help me apply wber literature positioning to my current project
 name_zh: "《The World Bank Economic Review》文献定位"
+description_ar: "يُستخدم عند تثبيت مساهمة في مواجهة حدود اقتصاديات التنمية لمخطوطة في The World Bank Economic Review (WBER)، واستبعاد المجلات الشقيقة (JDE، World Development، Economic Development and Cultural Change، Research Observer). يشحذ الفجوة وادعاءات الحدود؛ ولا يجري التحليل ولا يكتب المقدمة."
 description_zh: "帮助 WBER 稿件在发展经济学前沿中确立贡献：厘清与既有文献的差异和边界，论证为何该投 WBER 而非 JDE、World Development、Economic Development and Cultural Change 或 Research Observer；只做定位，不跑分析。"
 examples_zh:
   - "帮我写清楚这篇稿子相对发展经济学前沿的增量，以及为什么该投 WBER"
   - "审稿人说我的论文和 JDE 某篇太像，怎么划定贡献边界？"
+examples_ar:
+  - "استخدم تحديد موقع الأدبيات في WBER لهذه المهمة"
+  - "ساعدني في تطبيق تحديد موقع الأدبيات في WBER على مشروعي الحالي"
 ---
 
 # Literature Positioning (wber-literature-positioning)

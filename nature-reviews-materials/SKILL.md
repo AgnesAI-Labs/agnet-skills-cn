@@ -1,5 +1,6 @@
 ---
 name: "nature-reviews-materials"
+name_ar: "Nature Reviews Materials"
 description: >-
   Use when targeting Nature Reviews Materials (Nat Rev Mater) or deciding whether a materials review proposal fits this commissioned, conceptually demanding review venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - nature
   - reviews
@@ -16,10 +18,14 @@ examples:
   - Use nature reviews materials for this task
   - Help me apply nature reviews materials to my current project
 name_zh: "《Nature Reviews Materials》期刊匹配"
+description_ar: "استخدمه عند استهداف Nature Reviews Materials (Nat Rev Mater) أو تقرير ما إذا كان مقترح مراجعة مواد يناسب منصة المراجعات المدعوّة والمتطلبة مفهوميًا. يشفّر ملاءمة المجلة، والتأطير، ومعيار المنهج والأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، وقواعد الرفض المكتبي."
 description_zh: "材料科学综述提案能否投 Nature Reviews Materials：该刊内容由编辑约稿和共同开发、不发原创研究，要求提炼统一设计原理、权衡不同路线，并用原创图示向子领域外的科学家讲清领域现状。"
 examples_zh:
   - "我想给 Nature Reviews Materials 提一个柔性电子综述选题，够格吗？"
   - "按该刊标准评估这篇能源材料综述的框架和图示规划"
+examples_ar:
+  - "استخدم Nature Reviews Materials لهذه المهمة"
+  - "ساعدني في تطبيق Nature Reviews Materials على مشروعي الحالي"
 ---
 
 # Nature Reviews Materials (nature-reviews-materials)

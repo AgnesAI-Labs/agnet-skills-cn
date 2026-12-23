@@ -1,5 +1,6 @@
 ---
 name: "acm-sigkdd-conference-on-knowledge-discovery-and-data-mining"
+name_ar: "ACM SIGKDD"
 description: >-
   Use when targeting ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for data mining.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - acm
   - sigkdd
@@ -20,10 +22,14 @@ examples:
   - Use acm sigkdd conference on knowledge discovery and data mining for this task
   - Help me apply acm sigkdd conference on knowledge discovery and data mining to my current project
 name_zh: "ACM SIGKDD 会议匹配"
+description_ar: "يُستخدم عند استهداف ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD) أو تقرير مدى ملاءمة مخطوطة علوم حاسوب لهذا المحفل. يضبط ملاءمة المؤتمر، والتأطير، وعتبة الأدلة، وفحوص دورة التقديم، وموقف الرد، ومخاطر الرفض السريع (desk-reject) لاستخراج البيانات."
 description_zh: "判断数据挖掘、应用数据科学、大规模学习与知识发现类稿件是否适合投 ACM SIGKDD（KDD），关注新颖性、规模、可复现性和实际收益，并提供投稿检查、贡献框定与拒稿风险判断。"
 examples_zh:
   - "我的图挖掘应用论文适合投 KDD 吗？"
   - "KDD 投稿前帮我看下这篇稿子的贡献框定和可复现性够不够"
+examples_ar:
+  - "استخدم ACM SIGKDD لهذه المهمة"
+  - "ساعدني في تطبيق ACM SIGKDD على مشروعي الحالي"
 ---
 
 # ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)

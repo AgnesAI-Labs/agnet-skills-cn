@@ -1,5 +1,6 @@
 ---
 name: "jhe-tables-figures"
+name_ar: "الجداول والأشكال — JHE"
 description: >-
   Use when building or revising the exhibits of a Journal of Health Economics (JHE) manuscript so the health-policy result is legible at a glance and the institutional/identification logic is visible. Formats exhibits; it does not establish the result (jhe-identification / jhe-robustness) or write prose.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jhe
   - tables
@@ -16,10 +18,14 @@ examples:
   - Use jhe tables figures for this task
   - Help me apply jhe tables figures to my current project
 name_zh: "《Journal of Health Economics》图表规范"
+description_ar: "استخدمها عند بناء أو مراجعة عروض مخطوطة Journal of Health Economics (JHE) بحيث تكون نتيجة السياسة الصحية واضحة بنظرة ومنطق المؤسسة/التحديد مرئي. تنسق العروض؛ ولا تؤسس النتيجة (jhe-identification / jhe-robustness) ولا تكتب النص."
 description_zh: "为《Journal of Health Economics》（JHE）稿件构建或修改图表，让健康政策结果一眼可读、制度与识别逻辑可见：精简小数位、突出政策效应，并用事件研究、RDD 或第一阶段图承载识别。"
 examples_zh:
   - "我的 JHE 主表小数位太多、标题不突出，帮我重做成一眼看得懂政策效应的表"
   - "帮我把第一阶段的 RD 图改成能直观展示识别逻辑的版本"
+examples_ar:
+  - "استخدم الجداول والأشكال — JHE لهذه المهمة"
+  - "ساعدني في تطبيق الجداول والأشكال — JHE على مشروعي الحالي"
 ---
 
 # Tables and Figures (jhe-tables-figures)

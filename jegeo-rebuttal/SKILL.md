@@ -1,5 +1,6 @@
 ---
 name: "jegeo-rebuttal"
+name_ar: "الرد على المحكمين — JEG"
 description: >-
   Use when a Journal of Economic Geography (JEG) decision letter arrives and you must plan a revision and response that satisfies a cross-disciplinary referee pair. Structures the rebuttal; it does not invent results or concede the core claim.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jegeo
   - rebuttal
@@ -15,10 +17,14 @@ examples:
   - Use jegeo rebuttal for this task
   - Help me apply jegeo rebuttal to my current project
 name_zh: "《Journal of Economic Geography》审稿回复"
+description_ar: "استخدمها عند وصول خطاب قرار من Journal of Economic Geography (JEG) وعليك تخطيط مراجعة ورد يرضي زوج محكمين متعددي التخصصات. تنظم الرد؛ ولا تختلق نتائج ولا تتنازل عن الادعاء الأساسي."
 description_zh: "收到《Journal of Economic Geography》决定信后，为经济学家与地理学家组成的跨学科审稿组合制定修改计划与回复信，按评论来源分类回应空间工作、机制与语境要求，不牺牲核心论断。"
 examples_zh:
   - "JEG 的两位审稿人一个要识别一个要机理，意见相反，帮我写回复策略"
   - "帮我整理 JEG 大修意见，判断哪些空间检验必须补做"
+examples_ar:
+  - "استخدم الرد على المحكمين — JEG لهذه المهمة"
+  - "ساعدني في تطبيق الرد على المحكمين — JEG على مشروعي الحالي"
 ---
 
 # Rebuttal Strategy (jegeo-rebuttal)

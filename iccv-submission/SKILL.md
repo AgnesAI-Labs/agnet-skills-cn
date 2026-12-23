@@ -1,5 +1,6 @@
 ---
 name: "iccv-submission"
+name_ar: "تقديم ICCV"
 description: >-
   Use when auditing an ICCV submission in the weeks before the early-March deadline, covering OpenReview registration and profile completeness, the single same-day paper-plus-supplement upload, the 8-page inclusive format, the 25-submissions-per-author cap, every-author reviewer enrollment, anonymity and media-embargo rules, and desk-reject triage.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - iccv
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use iccv submission for this task
   - Help me apply iccv submission to my current project
 name_zh: "ICCV 投稿检查"
+description_ar: "استخدمه عند تدقيق تقديم ICCV في الأسابيع قبل موعد أوائل مارس، ويغطي تسجيل OpenReview واكتمال الملف الشخصي، والرفع الواحد للورقة مع الملحق في اليوم نفسه، وصيغة 8 صفحات شاملة، وحد 25 تقديمًا لكل مؤلف، وتسجيل كل مؤلف كمراجع، وقواعد إخفاء الهوية وحظر الوسائط، وفرز الرفض المكتبي."
 description_zh: "ICCV 三月初截稿前的投稿审查：OpenReview 注册与个人资料完整度、论文与补充材料同日单次上传、含参考文献的 8 页格式、每位作者 25 篇投稿上限、全员审稿登记、匿名与媒体禁运规则，以及直接拒稿的分诊。"
 examples_zh:
   - "帮我按 ICCV 的 8 页含参考文献要求检查排版，顺便确认 OpenReview 资料是否填全"
   - "ICCV 的论文和补充材料同一天截稿，我上传前需要核对哪些检查项？"
+examples_ar:
+  - "استخدم تقديم ICCV لهذه المهمة"
+  - "ساعدني في تطبيق تقديم ICCV على مشروعي الحالي"
 ---
 
 # ICCV Submission

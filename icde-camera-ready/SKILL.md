@@ -1,5 +1,6 @@
 ---
 name: "icde-camera-ready"
+name_ar: "نسخة ICDE النهائية"
 description: >-
   Use when preparing an accepted IEEE ICDE paper for camera-ready and IEEE Xplore publication: IEEE eCopyright and PDF-eXpress validation, the IEEE double-column final format, integrating required changes without scope creep, final artifact release, registration and presentation, and the TKDE extended-version invitation.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - icde
   - camera
@@ -16,10 +18,14 @@ examples:
   - Use icde camera ready for this task
   - Help me apply icde camera ready to my current project
 name_zh: "ICDE 最终版准备"
+description_ar: "استخدمه عند إعداد ورقة مقبولة في IEEE ICDE للنسخة النهائية والنشر على IEEE Xplore: eCopyright وPDF-eXpress من IEEE، وصيغة IEEE النهائية ذات العمودين، ودمج التغييرات المطلوبة دون توسع النطاق، والإصدار النهائي للمواد، والتسجيل والعرض، ودعوة النسخة الموسعة في TKDE."
 description_zh: "将录用的 IEEE ICDE 论文转为最终版并送入 IEEE Xplore：完成 IEEE eCopyright 与 PDF eXpress 校验、按 IEEE 双栏终稿格式整合必改意见且不扩大范围、发布最终产物、办理注册与报告，并留意 TKDE 扩展版邀稿。"
 examples_zh:
   - "ICDE 录用了，帮我把终稿过一遍 IEEE PDF eXpress 和版权表"
   - "审稿意见要求改的地方有哪些必须写进 ICDE camera-ready？"
+examples_ar:
+  - "استخدم نسخة ICDE النهائية لهذه المهمة"
+  - "ساعدني في تطبيق نسخة ICDE النهائية على مشروعي الحالي"
 ---
 
 # ICDE Camera Ready

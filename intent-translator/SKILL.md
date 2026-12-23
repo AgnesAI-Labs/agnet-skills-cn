@@ -1,6 +1,8 @@
 ---
 name: intent-translator
+name_ar: "مترجم النوايا"
 name_zh: 意图表达优化
+description_ar: "يساعدك على تحويل الأفكار الغامضة أو المتفرقة أو العسيرة التعبير إلى محتوى يمكن للأشخاص ووكلاء الذكاء الاصطناعي فهمه بدقة. يوضّح تلقائيًا نيتك الحقيقية، ويجمع المتطلبات والقيود من جولات تواصل متعددة، ويحسّن أوصاف المتطلبات وتعليمات مهام الذكاء الاصطناعي — ما يقلل الشرح المتكرر وسوء الفهم ويجعل التواصل أدق وتنفيذ المهام أقرب إلى التوقعات."
 description: >-
   Helps you transform vague, scattered, or hard-to-express ideas into content that both
   people and AI Agents can accurately understand. It automatically clarifies your true
@@ -13,8 +15,11 @@ description_zh: >-
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
+category_name_ar: "إنتاجية المكتب"
 examples_zh:
   - 帮我梳理一下前面聊过的想法和要求，整理成一段清晰、完整的任务指令，让 AI 能准确理解并执行。
+examples_ar:
+  - "رتّب الأفكار والمتطلبات التي ناقشناها سابقًا وحوّلها إلى تعليمة مهمة واحدة واضحة وكاملة يمكن للذكاء الاصطناعي فهمها وتنفيذها."
 examples:
   - Sort out the ideas and requirements we discussed earlier and turn them into one clear, complete task instruction that an AI can understand and execute.
 license: MIT

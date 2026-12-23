@@ -1,5 +1,6 @@
 ---
 name: "amj-methods"
+name_ar: "المنهج AMJ"
 description: >-
   Use when the research design and method are the bottleneck for an Academy of Management Journal (AMJ) manuscript — matching design (archival, survey, experiment, multi-method, field) and level of analysis to the theoretical question. Designs the study; it does not run the estimation or validity checks (amj-data-analysis).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - amj
   - methods
@@ -15,10 +17,14 @@ examples:
   - Use amj methods for this task
   - Help me apply amj methods to my current project
 name_zh: "《Academy of Management Journal》方法设计"
+description_ar: "يُستخدم عندما يكون تصميم البحث والمنهج عنق الزجاجة لمخطوطة Academy of Management Journal (AMJ) — مطابقة التصميم (أرشيفي، استقصاء، تجربة، متعدد المناهج، ميداني) ومستوى التحليل للسؤال النظري. يصمّم الدراسة؛ ولا يشغّل التقدير أو فحوص الصدق (amj-data-analysis)."
 description_zh: "当研究设计与方法是 AMJ 稿件的瓶颈时，匹配研究设计（档案、问卷、实验、多方法、田野）与分析层次以回答理论问题，解决构念测量缺失、横截面因果和共同方法偏差风险。"
 examples_zh:
   - "我的理论是因果性的但数据是横截面问卷，帮我重新设计研究方法"
   - "审稿人说设计的分析层次和理论不匹配，帮我把 AMJ 的方法部分写扎实"
+examples_ar:
+  - "استخدم المنهج AMJ لهذه المهمة"
+  - "ساعدني في تطبيق المنهج AMJ على مشروعي الحالي"
 ---
 
 # Research Design & Methods (amj-methods)

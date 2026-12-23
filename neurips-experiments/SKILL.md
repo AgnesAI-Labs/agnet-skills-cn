@@ -1,5 +1,6 @@
 ---
 name: "neurips-experiments"
+name_ar: "تجارب NeurIPS"
 description: >-
   Use when stress-testing NeurIPS experimental evidence, including baselines, ablations, data splits, compute, negative results, real-world use, and claim-to-evidence calibration.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - neurips
   - experiments
@@ -15,10 +17,14 @@ examples:
   - Use neurips experiments for this task
   - Help me apply neurips experiments to my current project
 name_zh: "NeurIPS 实验设计"
+description_ar: "استخدمه عند اختبار أدلة NeurIPS التجريبية ضاغطًا، بما يشمل خطوط الأساس والاستبعادات وتقسيمات البيانات والحوسبة والنتائج السلبية والاستخدام الواقعي ومعايرة الادعاء بالأدلة."
 description_zh: "为 NeurIPS 稿件打磨实验证据链：检查基线是否够强且经过调参、消融是否隔离出机制、数据划分与污染控制是否透明、算力披露是否公平，以及负结果和真实场景应用如何支撑结论。适合投稿前自查实验设计，或在审稿回复阶段验证论点是否站得住。"
 examples_zh:
   - "审稿人说我缺少强 baseline，按 NeurIPS 标准我该补哪些实验？"
   - "帮我把 NeurIPS 论文的消融、随机种子和算力披露梳理一遍"
+examples_ar:
+  - "استخدم تجارب NeurIPS لهذه المهمة"
+  - "ساعدني في تطبيق تجارب NeurIPS على مشروعي الحالي"
 ---
 
 # NeurIPS Experiments

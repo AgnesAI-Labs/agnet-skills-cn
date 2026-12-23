@@ -1,5 +1,6 @@
 ---
 name: "respol-writing-style"
+name_ar: "أسلوب الكتابة (Research Policy)"
 description: >-
   Use when prose and structure are the bottleneck for a Research Policy (RP) manuscript — making an interdisciplinary innovation-studies argument land for economists, management scholars, and policymakers at once. Polishes the writing; it does not change the contribution (respol-contribution-framing) or run the submission preflight (respol-submission).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - respol
   - style
@@ -15,10 +17,14 @@ examples:
   - Use respol writing style for this task
   - Help me apply respol writing style to my current project
 name_zh: "《Research Policy》写作规范"
+description_ar: "يُستخدم عندما يكون النص والبنية عنق الزجاجة لمخطوطة في Research Policy (RP) — جعل حجة دراسات الابتكار متعددة التخصصات تصل إلى الاقتصاديين وعلماء الإدارة وصنّاع السياسات معًا. يصقل الكتابة؛ لا يغيّر الإسهام (respol-contribution-framing) ولا يشغّل فحص التقديم (respol-submission)."
 description_zh: "润色 Research Policy（RP）稿件的文字与结构，让创新研究论证同时对经济学家、管理学者和政策制定者成立：开篇点明谜题与贡献，先用平实语言说清创新机制，再处理专业术语。只改写作，不动贡献主张或跳过投稿检查。"
 examples_zh:
   - "帮我改写 Research Policy 引言，让经济学家、管理学者和政策制定者都能读懂"
   - "审稿人说我的稿子很难跟上，帮我调整行文结构和术语表达"
+examples_ar:
+  - "استخدم أسلوب الكتابة (Research Policy) لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب الكتابة (Research Policy) على مشروعي الحالي"
 ---
 
 # Writing Style (respol-writing-style)

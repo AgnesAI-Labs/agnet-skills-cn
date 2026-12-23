@@ -1,5 +1,6 @@
 ---
 name: "science-translational-medicine"
+name_ar: "Science Translational Medicine"
 description: >-
   Use when targeting Science Translational Medicine (Sci Transl Med) or deciding whether a translational medicine manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - science
   - translational
@@ -16,10 +18,14 @@ examples:
   - Use science translational medicine for this task
   - Help me apply science translational medicine to my current project
 name_zh: "《Science Translational Medicine》选题定位"
+description_ar: "يُستخدم عند استهداف مجلة Science Translational Medicine (Sci Transl Med) أو تقرير ما إذا كانت مخطوطة في الطب الترجماني تناسب هذه المنصة. يرمّز ملاءمة الدورية والتأطير ومعيار المنهج والأدلة والأسلوب الداخلي وإعادة فحص التقديم الرسمي واستدلالات الرفض المكتبي السريع."
 description_zh: "面向 AAAS 的 Science Translational Medicine，判断转化医学稿件是否同时具备机制洞见与走向临床应用的可行路径，并提供定位改写、体例核查与直接拒稿风险提示。"
 examples_zh:
   - "这项生物标志物研究有临床队列验证，投 Science Translational Medicine 的转化链条够完整吗？"
   - "帮我对照 Science Translational Medicine 的体例检查投稿要点和直接拒稿风险"
+examples_ar:
+  - "استخدم Science Translational Medicine لهذه المهمة"
+  - "ساعدني في تطبيق Science Translational Medicine على مشروعي الحالي"
 ---
 
 # Science Translational Medicine (science-translational-medicine)

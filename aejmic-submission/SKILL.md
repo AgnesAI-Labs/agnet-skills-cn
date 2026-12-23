@@ -1,5 +1,6 @@
 ---
 name: "aejmic-submission"
+name_ar: "تقديم AEJ: Micro"
 description: >-
   Use when running the final pre-submission preflight for the American Economic Journal: Microeconomics (AEJ: Micro) via the AEA ScholarOne system — the author-anonymized manuscript and title page, the 100-word abstract, JEL classification, the submission fee, format, and the AEA Data and Code Availability Policy. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - aejmic
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use aejmic submission for this task
   - Help me apply aejmic submission to my current project
 name_zh: "《American Economic Journal: Microeconomics》投稿检查"
+description_ar: "يُستخدم عند إجراء الفحص النهائي قبل تقديم American Economic Journal: Microeconomics (AEJ: Micro) عبر نظام AEA ScholarOne — مخطوطة وصفحة عنوان بمؤلفين مجهولين، وملخص 100 كلمة، وتصنيف JEL، ورسم التقديم، والصيغة، وسياسة توفر البيانات والشيفرة في AEA. فحوص نهائية؛ ولا يصوغ المحتوى."
 description_zh: "在通过 AEA ScholarOne 提交《American Economic Journal: Microeconomics》（AEJ: Micro）前做最后预检：匿名稿与独立标题页、100 词摘要、JEL 分类、投稿费、格式以及 AEA 数据与代码可用政策是否齐备。"
 examples_zh:
   - "明天就要投 AEJ Micro，帮我逐项检查 ScholarOne 要交的文件和费用"
   - "按 AEJ Micro 的要求核对摘要字数、JEL 分类和数据代码声明"
+examples_ar:
+  - "استخدم تقديم AEJ: Micro لهذه المهمة"
+  - "ساعدني في تطبيق تقديم AEJ: Micro على مشروعي الحالي"
 ---
 
 # Submission Preflight (aejmic-submission)

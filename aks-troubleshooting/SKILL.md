@@ -1,17 +1,23 @@
 ---
 name: aks-troubleshooting
+name_ar: "استكشاف أخطاء AKS"
 name_zh: "AKS 故障排查"
+description_ar: "يشخّص حوادث Azure Kubernetes Service (AKS) الحية بتحقيق للقراءة فقط يبدأ بالأدلة. متى تُستخدم: انهيار pods أو Pending، أو CrashLoopBackOff، أو OOMKilled، أو ImagePullBackOff، أو عقدة NotReady، أو فشل DNS أو ingress، أو مهلة الاتصال، أو سياسة الشبكة، أو استنفاد SNAT، أو حجب توسيع node-pool بسبب QuotaExceeded أو InsufficientVCPUQuota، أو ترقية عالقة، أو تعطّل spot أو منطقة، أو غلاف VMExtensionProvisioningError أو AllocationFailed مجرد، أو عرض سعة غير مفهرس، أو «investigate my AKS cluster». لا تُستخدم لـ: التقاط الحزم (استخدم aks-network-capture)؛ مشكلات GPU أو خدمة النماذج (استخدم aks-gpu-inference)؛ إنشاء العنقود أو تهيئته (استخدم azure-kubernetes)؛ التكلفة (استخدم cost-analysis من إضافة azure-cost الاختيارية)؛ ضبط حجم pods (استخدم azure-kubernetes)؛ توقيع AKS موثّق مؤهل بالكامل مع كل مؤهل متداخل مطلوب (استخدم aks-known-issues)؛ الأعطال المستقلة على موارد Azure غير AKS (استخدم azure-diagnostics). الأخطاء غير المؤهلة والحوادث المفتوحة تبقى هنا لـ AKS فقط."
 description: "Debug live Azure Kubernetes Service (AKS) incidents with a read-only, evidence-first investigation. WHEN: pod crashes or Pending, CrashLoopBackOff, OOMKilled, ImagePullBackOff, node NotReady, DNS or ingress failure, connectivity timeout, network policy, SNAT exhaustion, node-pool scaling blocked by QuotaExceeded or InsufficientVCPUQuota, upgrade stuck, spot or zone disruption, a bare VMExtensionProvisioningError or AllocationFailed wrapper, an uncataloged capacity symptom, or 'investigate my AKS cluster'. DO NOT USE FOR: packet capture (use aks-network-capture); GPU or model-serving issues (use aks-gpu-inference); cluster creation or provisioning (use azure-kubernetes); cost (use cost-analysis from the optional azure-cost plugin); pod rightsizing (use azure-kubernetes); a fully qualified documented AKS signature with every required nested qualifier (use aks-known-issues); standalone failures on non-AKS Azure resources (use azure-diagnostics). Unqualified errors and open-ended incidents stay here only for AKS."
 description_zh: "以只读、证据优先的方式排查 AKS 线上故障：Pod 崩溃或 Pending、CrashLoopBackOff、OOMKilled、节点 NotReady、DNS 与入口故障、SNAT 耗尽、升级卡住等，输出结构化结论。排查 AKS 日常运维问题时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 examples:
   - "Pods are in CrashLoopBackOff, investigate"
   - "Node shows NotReady after upgrade"
 examples_zh:
   - "Pod 一直 CrashLoopBackOff，帮我查一下"
   - "升级之后节点变成 NotReady 了"
+examples_ar:
+  - "Pods في CrashLoopBackOff، تحقق"
+  - "العقدة تُظهر NotReady بعد الترقية"
 author: Microsoft
 version: 1.2.1
 tags:

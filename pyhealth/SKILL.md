@@ -1,5 +1,6 @@
 ---
 name: pyhealth
+name_ar: "PyHealth"
 description: >-
   Builds and validates PyHealth clinical machine-learning pipelines for EHR,
   signals, imaging, and medical codes. Use for PyHealth dataset loading,
@@ -12,17 +13,22 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - pyhealth
 examples:
   - Use pyhealth for this task
   - Help me apply pyhealth to my current project
 name_zh: "PyHealth 临床建模"
+description_ar: "يبني ويتحقق من خطوط أنابيب التعلم الآلي السريري في PyHealth للسجلات الصحية الإلكترونية (EHR) والإشارات والتصوير والرموز الطبية. استخدمه لتحميل مجموعات بيانات PyHealth، ومهام التنبؤ على MIMIC-III/IV أو eICU أو OMOP، والتقييم على مستوى المريض، ونمذجة الوفيات/إعادة القبول/طول الإقامة، والتوصية بالأدوية، وتصنيف مراحل النوم، ونقاط تحقق Trainer، وربط ICD/ATC/NDC/RxNorm."
 description_zh: >-
   构建和验证 PyHealth 临床机器学习流水线，用于 EHR、生理信号、影像和医学编码任务，涵盖 MIMIC、eICU 数据集加载、患者级评估、用药推荐、睡眠分期及 ICD/ATC 等编码映射。
 examples_zh:
   - "用 PyHealth 在 MIMIC-IV 上搭建一个再入院预测任务的完整流水线"
   - "帮我用 PyHealth 做睡眠分期模型训练，并做患者级的数据划分评估"
+examples_ar:
+  - "استخدم PyHealth لهذه المهمة"
+  - "ساعدني في تطبيق PyHealth على مشروعي الحالي"
 ---
 
 # PyHealth

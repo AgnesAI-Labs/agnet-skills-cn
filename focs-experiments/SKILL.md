@@ -1,5 +1,6 @@
 ---
 name: "focs-experiments"
+name_ar: "تجارب FOCS"
 description: >-
   Use when deciding whether and how computation appears in a FOCS (IEEE Symposium on Foundations of Computer Science) paper — a venue that accepts on theorems with no evaluation section expected — covering machine-verified case analyses, computer-discovered constructions, and honest illustrative plots.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - focs
   - experiments
@@ -15,10 +17,14 @@ examples:
   - Use focs experiments for this task
   - Help me apply focs experiments to my current project
 name_zh: "FOCS 实验设计"
+description_ar: "استخدمه عند تقرير ما إذا كان الحساب يظهر في ورقة FOCS (ندوة IEEE لأساسيات علوم الحاسوب) وكيف — وهي جهة تقبل بناءً على البراهين دون توقع قسم تقييم — ويغطي تحليلات الحالات المُتحقق منها آليًا، والإنشاءات المكتشفة بالحاسوب، والرسوم التوضيحية الأمينة."
 description_zh: "判断计算在 FOCS 理论论文中应以何种形式出现：该会凭定理录用且不要求实验或评测，技能界定机器验证的算例分析、计算机搜索构造和有节制的示意图表三种用法，避免让论文显得像算法工程投稿。"
 examples_zh:
   - "FOCS 理论论文里可以放实验图吗？哪种计算内容会被审稿人接受？"
   - "我的构造是靠程序搜索出来的，在 FOCS 论文里该怎么呈现才合适？"
+examples_ar:
+  - "استخدم تجارب FOCS لهذه المهمة"
+  - "ساعدني في تطبيق تجارب FOCS على مشروعي الحالي"
 ---
 
 # FOCS Experiments

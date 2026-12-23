@@ -1,5 +1,6 @@
 ---
 name: "jqte-rebuttal"
+name_ar: "الرد على المحكّمين في JQTE"
 description: >-
   Use when responding to peer-review / R&R comments on a 《数量经济技术经济研究》 (JQTE) manuscript — structuring a point-by-point response letter that addresses the journal's characteristic concerns (method transparency, measurement / parameter sensitivity, out-of-sample evaluation, CGE/IO reproducibility, data caliber) and reframing weak-causal pushback toward the paper's real measurement contribution. Use only after the manuscript itself is revised.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jqte
   - rebuttal
@@ -15,10 +17,14 @@ examples:
   - Use jqte rebuttal for this task
   - Help me apply jqte rebuttal to my current project
 name_zh: "《数量经济技术经济研究》审稿回复"
+description_ar: "استخدم هذه المهارة عند الرد على تعليقات المراجعة أو المراجعة وإعادة التقديم لمخطوطة 《数量经济技术经济研究》 (JQTE) — هيكلة خطاب استجابة نقطة بنقطة يعالج اهتمامات المجلة المميزة (شفافية الطريقة، حساسية القياس والمعاملات، التقييم خارج العينة، قابلية تكرار CGE/IO، مستوى البيانات) وإعادة توجيه الدفع نحو الاستدلال السببي الضعيف إلى مساهمة القياس الحقيقية للورقة. استخدمها فقط بعد مراجعة المخطوطة نفسها."
 description_zh: "回应《数量经济技术经济研究》的外审或返修意见：围绕方法透明度、测度与参数敏感性、样本外评估、CGE/IO 可复现性、数据口径等该刊典型关切写逐条回复信，并把识别不干净的质疑引回论文真正的测度或方法贡献。仅在稿件实际修改后使用。"
 examples_zh:
   - "收到《数量经济技术经济研究》外审意见，审稿人说识别不干净，帮我起草回复信"
   - "帮我按逐条意见、回应、正文修改位置的结构写 JQTE 回复"
+examples_ar:
+  - "استخدم الرد على المحكّمين في JQTE لهذه المهمة"
+  - "ساعدني في تطبيق الرد على المحكّمين في JQTE على مشروعي الحالي"
 ---
 
 # 外审回复（jqte-rebuttal）

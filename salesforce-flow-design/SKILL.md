@@ -1,17 +1,23 @@
 ---
 name: salesforce-flow-design
+name_ar: "تصميم Salesforce Flow"
 name_zh: "Flow 设计校验"
+description_ar: "قرارات هندسة Salesforce Flow، واختيار نوع التدفق، والتحقق من السلامة المجمعة، ومعايير معالجة الأخطاء. استخدم هذه المهارة عند تصميم أو مراجعة تدفقات Record-Triggered أو Screen أو Autolaunched أو Scheduled أو Platform Event لضمان اختيار النوع الصحيح، وعدم وجود DML/Get Records في الحلقات، وموصلات أخطاء مناسبة على جميع العناصر المغيّرة للبيانات، وفحوصات كثافة الأتمتة المناسبة قبل النشر."
 description: Salesforce Flow architecture decisions, flow type selection, bulk safety validation, and fault handling standards. Use this skill when designing or reviewing Record-Triggered, Screen, Autolaunched, Scheduled, or Platform Event flows to ensure correct type selection, no DML/Get Records in loops, proper fault connectors on all data-changing elements, and appropriate automation density checks before deployment.
 description_zh: "Salesforce Flow 架构决策与校验：流程类型选择、批量安全（循环内不做 DML/Get Records）、数据变更元素必须带 fault connector，以及部署前的自动化密度检查。设计或评审 Flow 时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 examples:
   - "Validate this record-triggered flow"
   - "Is a flow the right tool here?"
 examples_zh:
   - "校验一下这条记录触发流"
   - "这个场景用 Flow 合适吗？"
+examples_ar:
+  - "تحقق من تدفق Record-Triggered هذا"
+  - "هل التدفق هو الأداة الصحيحة هنا؟"
 author: GitHub
 version: 1.0.0
 tags:

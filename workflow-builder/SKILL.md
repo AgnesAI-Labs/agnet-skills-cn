@@ -1,5 +1,6 @@
 ---
 name: workflow-builder
+name_ar: "بناء سير العمل"
 description: >-
   Use when writing or running a Claude Code Workflow-tool script (.js in
   .claude/workflows/) for fan-out, pipeline, loop or judge-panel sub-agents.
@@ -11,6 +12,7 @@ license: MIT
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 tags:
   - workflow
   - builder
@@ -18,11 +20,15 @@ examples:
   - Use workflow builder for this task
   - Help me apply workflow builder to my current project
 name_zh: "Claude Code 工作流脚本"
+description_ar: "يُستخدم عند كتابة أو تشغيل سكربت أداة Workflow في Claude Code (ملف .js في .claude/workflows/) للوكلاء الفرعيين في أنماط التفرع أو خط الأنابيب أو الحلقة أو لجنة التحكيم. يجمع النية عبر workflow_intake.py، ويولّد الهيكل عبر scaffold_workflow.py، ويتحقق عبر validate_workflow.py."
 description_zh: >-
   编写和运行 Claude Code Workflow 工具脚本（.claude/workflows 下的 .js 文件），实现子智能体并行分发、流水线、循环和评审团模式，含意图收集、脚手架与校验。
 examples_zh:
   - "写一个 Workflow 脚本，把代码审查任务并行分发给 4 个子智能体"
   - "用 judge-panel 模式让多个子智能体评审方案后汇总结果"
+examples_ar:
+  - "استخدم بناء سير العمل لهذه المهمة"
+  - "ساعدني في تطبيق بناء سير العمل على مشروعي الحالي"
 ---
 
 # Workflow Builder

@@ -1,17 +1,23 @@
 ---
 name: data-breach-blast-radius
+name_ar: "نطاق أثر اختراق البيانات"
 name_zh: "数据泄露影响评估"
+description_ar: "تحليل أثر ما قبل الاختراق: يجرد البيانات الحساسة (PII، PHI، PCI-DSS، بيانات الاعتماد)، ويتتبع تدفقات البيانات، ويقيّم نواقل التعرض، وينتج تقرير نطاق أثر تنظيمياً بنطاقات الغرامات منقولة حرفياً من GDPR Art. 83 وCCPA § 1798.155(a) وHIPAA 45 CFR § 160.404. معايير التكلفة من تقرير IBM Cost of a Data Breach Report (يُحدّث سنوياً). كل الاستشهادات في references/SOURCES.md للتحقق. استخدمه عند السؤال: «قيّم أثر الاختراق»، «ما البيانات التي قد تتعرض»، «احسب نطاق الأثر»، «تحليل تعرض البيانات»، «كم سيكون الاختراق سيئاً»، «كمّن مخاطر البيانات»، «جرد البيانات الحساسة»، «تدقيق أمان تدفق البيانات»، «تقييم ما قبل الاختراق»، «سيناريو اختراق أسوأ حالة»، «جاهزية الاختراق»، «تقرير مخاطر البيانات»، \"/data-breach-blast-radius\". لأي مكدس يتعامل مع بيانات المستخدمين أو السجلات الصحية أو المعلومات المالية. تضع المخرجات الأرقام المستمدة من القانون (دقيقة) مقابل التقديرات الإرشادية (للتخطيط فقط). لا يحل محل المشورة القانونية."
 description: "Pre-breach impact analysis: inventories sensitive data (PII, PHI, PCI-DSS, credentials), traces data flows, scores exposure vectors, and produces a regulatory blast radius report with fine ranges sourced verbatim from GDPR Art. 83, CCPA § 1798.155(a), and HIPAA 45 CFR § 160.404. Cost benchmarks from IBM Cost of a Data Breach Report (annually updated). All citations in references/SOURCES.md for verification. Use when asked: \"assess breach impact\", \"what data could be exposed\", \"calculate blast radius\", \"data exposure analysis\", \"how bad would a breach be\", \"quantify data risk\", \"sensitive data inventory\", \"data flow security audit\", \"pre-breach assessment\", \"worst-case breach scenario\", \"breach readiness\", \"data risk report\", \"/data-breach-blast-radius\". For any stack handling user data, health records, or financial information. Output labels law-sourced figures (exact) vs heuristic estimates (planning only). Does not replace legal counsel."
 description_zh: "事前泄露影响分析：盘点敏感数据（PII、PHI、PCI-DSS、凭据）、追踪数据流、给暴露向量打分，产出带 GDPR、CCPA、HIPAA 罚款区间的监管影响报告。想知道一旦泄露会有多严重时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 examples:
   - "Assess our breach blast radius"
   - "Inventory the sensitive data we hold"
 examples_zh:
   - "评估一下我们一旦泄露影响多大"
   - "盘点一下我们持有的敏感数据"
+examples_ar:
+  - "قيّم نطاق أثر الاختراق لدينا"
+  - "اجرد البيانات الحساسة التي نحتفظ بها"
 author: GitHub
 version: 1.0.0
 tags:

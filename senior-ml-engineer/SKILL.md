@@ -1,5 +1,6 @@
 ---
 name: senior-ml-engineer
+name_ar: "مهندس تعلم الآلة الأول"
 description: >-
   Use for putting ML models or LLM features into production: deployment, MLOps,
   drift monitoring, RAG pipelines, LLM API cost and retries. Deploys with
@@ -11,6 +12,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - senior
   - ml
@@ -19,11 +21,15 @@ examples:
   - Use senior ml engineer for this task
   - Help me apply senior ml engineer to my current project
 name_zh: "资深 ML 工程师"
+description_ar: "يُستخدم لنقل نماذج ML أو ميزات LLM إلى الإنتاج: النشر، وMLOps، ومراقبة الانحراف، وخطوط RAG، وتكلفة API لـ LLM وإعادة المحاولة. ينشر باستخدام model_deployment_pipeline.py، ويراقب باستخدام ml_monitoring_suite.py، ويبني RAG باستخدام rag_system_builder.py."
 description_zh: >-
   把机器学习模型和大语言模型功能投入生产，覆盖模型部署、MLOps 流水线、漂移监控、RAG 系统搭建以及 LLM API 成本控制和重试机制。
 examples_zh:
   - "帮我把训练好的模型用 Docker 部署上线，并配置延迟和错误率监控"
   - "给我搭建一套基于向量数据库的 RAG 问答系统，并加入重试和成本控制"
+examples_ar:
+  - "استخدم مهندس تعلم الآلة الأول لهذه المهمة"
+  - "ساعدني في تطبيق مهندس تعلم الآلة الأول على مشروعي الحالي"
 ---
 
 # Senior ML Engineer

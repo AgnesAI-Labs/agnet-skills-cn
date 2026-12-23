@@ -1,5 +1,6 @@
 ---
 name: django
+name_ar: "Django"
 description: >-
   Django is a batteries-included Python web framework with an ORM, admin site,
   authentication,
@@ -17,6 +18,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - python
   - web
@@ -27,11 +29,15 @@ examples:
   - Use django for this task
   - Help me apply django to my current project
 name_zh: "Django 开发"
+description_ar: "Django إطار ويب Python متكامل المزايا مع ORM وموقع إدارة ومصادقة ونماذج وقوالب. استخدمها عند طلب بدء مشروع Django، أو كتابة نماذج أو عروض أو URLs أو إدارة، أو إضافة REST API بـ Django REST framework، أو تشغيل الترحيلات، أو تهيئة الإعدادات للإنتاج، أو كتابة اختبارات Django."
 description_zh: >-
   Django 是功能齐全的 Python Web 框架，内置 ORM、迁移、管理后台、表单、模板、认证和安全中间件，支持使用 Django REST framework 快速构建 API。
 examples_zh:
   - "帮我用 Django 建一个带用户认证和后台管理的博客系统。"
   - "给这个 Django 项目写一个基于 Django REST framework 的商品接口和测试。"
+examples_ar:
+  - "استخدم Django لهذه المهمة"
+  - "ساعدني في تطبيق Django على مشروعي الحالي"
 ---
 
 # Django

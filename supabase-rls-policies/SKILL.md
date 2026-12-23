@@ -1,17 +1,23 @@
 ---
 name: supabase-rls-policies
+name_ar: "سياسات RLS في Supabase"
 name_zh: "Supabase RLS 策略"
+description_ar: "اكتب وراجع واختبر سياسات أمان مستوى الصف (RLS) في Supabase بحيث لا يستطيع مستخدم قراءة صفوف مستخدم آخر أو تغييرها. استخدمه عند إنشاء أو تغيير الجداول أو السياسات أو العروض أو دوال security definer في مشروع Supabase، أو عند مراجعة ترحيل يمسّ RLS، أو عند الطلب لإثبات عزل المستخدم باختبارات pgTAP تسجّل الدخول كمستخدمين اثنين."
 description: "Write, review, and test Supabase Row Level Security (RLS) policies so that one user cannot read or change another user's rows. Use when creating or changing tables, policies, views, or security definer functions in a Supabase project, when reviewing a migration that touches RLS, or when asked to prove user isolation with pgTAP tests that sign in as two users."
 description_zh: "编写、评审与测试 Supabase 的行级安全（RLS）策略：确保一个用户读不到或改不了另一个用户的行；策略要以 pgTAP 双用户测试证明才算完成。建表、改策略或评审涉 RLS 的迁移时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Write RLS policies for our orders table"
   - "Prove user isolation with pgTAP tests"
 examples_zh:
   - "给订单表写 RLS 策略"
   - "用 pgTAP 测试证明用户隔离有效"
+examples_ar:
+  - "اكتب سياسات RLS لجدول الطلبات لدينا"
+  - "أثبت عزل المستخدم باختبارات pgTAP"
 author: GitHub
 version: 1.0.0
 tags:

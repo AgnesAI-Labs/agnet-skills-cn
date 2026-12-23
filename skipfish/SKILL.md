@@ -1,5 +1,6 @@
 ---
 name: skipfish
+name_ar: "SkipFish"
 description: >-
   Crawl and probe a web application with SkipFish, a fast active security
   scanner that brute-forces paths from a dictionary, tests injection points and
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - skipfish
   - web-scanner
@@ -23,11 +25,15 @@ examples:
   - Use skipfish for this task
   - Help me apply skipfish to my current project
 name_zh: "Skipfish 主动扫描"
+description_ar: "زحف واستكشاف تطبيق ويب باستخدام SkipFish، وهو ماسح أمني نشط وسريع يخمّن المسارات من قاموس، ويختبر نقاط الحقن، ويكتب تقرير HTML. يُستخدم عندما يطلب المستخدم فحص تطبيق ويب يملكه بحثًا عن مجلدات مخفية وملفات نسخ احتياطية وXSS وحقن SQL وأخطاء إعداد، أو يريد تمريرة أولى سريعة موجّهة بالقاموس قبل الاختبار اليدوي في Burp أو ZAP. غير مُصان منذ 2012، لذا تعامل مع النتائج كمؤشرات أولية."
 description_zh: >-
   使用 SkipFish 主动安全扫描器爬取并探测 Web 应用，通过字典爆破路径、测试注入点并输出 HTML 报告，适合自有站点的隐藏目录、备份文件、XSS 和 SQL 注入初步排查。
 examples_zh:
   - "用 SkipFish 扫一下我们自己的测试环境，找找隐藏目录和备份文件"
   - "用字典驱动的方式快速初筛这个老系统的注入点，之后再手工验证"
+examples_ar:
+  - "استخدم SkipFish لهذه المهمة"
+  - "ساعدني في تطبيق SkipFish على مشروعي الحالي"
 ---
 
 # SkipFish

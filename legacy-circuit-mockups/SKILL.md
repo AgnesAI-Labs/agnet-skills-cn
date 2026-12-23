@@ -1,17 +1,23 @@
 ---
 name: legacy-circuit-mockups
+name_ar: "نماذج الدوائر الكلاسيكية"
 name_zh: "复古电路图示"
+description_ar: "يولّد نماذج دوائر لوح توصيل ومخططات بصرية باستخدام تقنيات الرسم على HTML5 Canvas. استخدم هذه المهارة عند طلب إنشاء تخطيطات دوائر أو تصور مواضع المكونات الإلكترونية أو رسم مخططات لوح التوصيل أو نماذج تجميعات 6502 أو توليد مخططات الحواسيب القديمة أو تصميم مشاريع إلكترونيات عتيقة. يدعم مؤقتات 555 ومعالجات W65C02S وذاكرات EEPROM 28C256 وشرائح W65C22 VIA وبوابات المنطق من سلسلة 7400 ومصابيح LED والمقاومات والمكثفات والمفاتيح والأزرار والبلورات والأسلاك."
 description: Generate breadboard circuit mockups and visual diagrams using HTML5 Canvas drawing techniques. Use when asked to create circuit layouts, visualize electronic component placements, draw breadboard diagrams, mockup 6502 builds, generate retro computer schematics, or design vintage electronics projects. Supports 555 timers, W65C02S microprocessors, 28C256 EEPROMs, W65C22 VIA chips, 7400-series logic gates, LEDs, resistors, capacitors, switches, buttons, crystals, and wires.
 description_zh: "用 HTML5 Canvas 生成面包板电路 mockup 与可视化图示：6502 构建、复古计算机原理图、复古电子项目，支持 555 定时器、W65C02S、EEPROM、VIA、74 系列门电路等元件。画复古电路图时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 examples:
   - "Draw a breadboard mockup for this 6502 build"
   - "Render the circuit diagram with HTML canvas"
 examples_zh:
   - "给这个 6502 制作画一张面包板图"
   - "用 Canvas 把电路图渲染出来"
+examples_ar:
+  - "ارسم نموذج لوح توصيل لتجميعة 6502 هذه"
+  - "اعرض مخطط الدائرة باستخدام HTML canvas"
 author: GitHub
 version: 1.0.0
 tags:

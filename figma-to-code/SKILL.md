@@ -1,5 +1,6 @@
 ---
 name: figma-to-code
+name_ar: "تحويل تصميم Figma إلى كود"
 description: >-
   Converts Figma designs into production-ready frontend code. Use when someone
   shares a Figma URL, design screenshot, or exported design tokens and needs
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - figma
   - frontend
@@ -22,11 +24,15 @@ examples:
   - Use figma to code for this task
   - Help me apply figma to code to my current project
 name_zh: "Figma 设计转代码"
+description_ar: "يحوّل تصاميم Figma إلى كود واجهة أمامية جاهز للإنتاج. يُستخدم عند مشاركة رابط Figma أو لقطة شاشة تصميم أو رموز تصميم مصدّرة والحاجة إلى مكوّنات React أو Vue أو HTML أو تخطيطات متجاوبة أو كود نظام تصميم. كلمات التحفيز: Figma، من التصميم إلى الكود، نموذج أولي، مخطط أولي، تنفيذ واجهة المستخدم، مطابقة البكسل، تسليم التصميم، مكوّن من التصميم."
 description_zh: >-
   把 Figma 设计稿转换为可上线的前端代码，可从 Figma 链接、设计截图或导出的设计 token 中提取布局、间距、字体、颜色和交互状态，生成符合团队技术栈与设计系统的响应式 React、Vue 或 HTML 组件。
 examples_zh:
   - "这是计费页的 Figma 链接，帮我生成对应的 React 定价卡片组件"
   - "照着这张仪表盘截图还原成响应式页面，保留原有的间距和配色"
+examples_ar:
+  - "استخدم تحويل تصميم Figma إلى كود لهذه المهمة"
+  - "ساعدني في تطبيق تحويل تصميم Figma إلى كود على مشروعي الحالي"
 ---
 
 # Figma to Code

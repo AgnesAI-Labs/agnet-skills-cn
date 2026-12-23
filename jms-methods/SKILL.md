@@ -1,5 +1,6 @@
 ---
 name: "jms-methods"
+name_ar: "المنهجية — JMS"
 description: >-
   Use when the research design is the bottleneck for a Journal of Management Studies (JMS) manuscript — matching design (qualitative case/ethnography, process/longitudinal, survey, archival, experiment, multi-method) to the theoretical question, with qualitative rigor treated as first-class. Designs the study; it does not run the estimation or trustworthiness checks (jms-data-analysis).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jms
   - methods
@@ -15,10 +17,14 @@ examples:
   - Use jms methods for this task
   - Help me apply jms methods to my current project
 name_zh: "《Journal of Management Studies》方法设计"
+description_ar: "استخدمها عندما يكون تصميم البحث هو العقبة لمخطوطة Journal of Management Studies (JMS) — بمطابقة التصميم (حالة نوعية/إثنوغرافيا، عملية/طولي، مسح، أرشيفي، تجربة، متعدد الطرق) للسؤال النظري، مع اعتبار الصرامة النوعية من الدرجة الأولى. تصمم الدراسة؛ ولا تجري التقدير أو فحوص الموثوقية (jms-data-analysis)."
 description_zh: "设计《Journal of Management Studies》（JMS）稿件的研究方案：定性案例、民族志、过程与纵向研究、问卷、档案、实验及多方法设计如何匹配理论问题，并把定性研究的严谨性摆在同等重要的位置。"
 examples_zh:
   - "我想投 JMS 的定性案例论文，案例选择和理论饱和部分该怎么写才够严谨？"
   - "我的横断面问卷设计推不出因果，按 JMS 标准怎么调整研究设计？"
+examples_ar:
+  - "استخدم المنهجية — JMS لهذه المهمة"
+  - "ساعدني في تطبيق المنهجية — JMS على مشروعي الحالي"
 ---
 
 # Research Design & Methods (jms-methods)

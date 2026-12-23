@@ -1,5 +1,6 @@
 ---
 name: "hunting-for-living-off-the-land-binaries"
+name_ar: "صيد ثنائيات LOLBins"
 description: >-
   Proactively hunts for adversary abuse of legitimate, signed system binaries (LOLBins) used to execute malicious payloads, download files, or proxy execution while evading application allowlisting and defense-evasion controls. Use when building LOLBins detection rules for EDR/SIEM or when threat hunting for defense-evasion activity involving trusted system binaries.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - living
   - off
@@ -17,10 +19,14 @@ examples:
   - Use hunting for living off the land binaries for this task
   - Help me apply hunting for living off the land binaries to my current project
 name_zh: "LOLBins 合法二进制滥用狩猎"
+description_ar: "يصطاد بنشاط إساءة استخدام الخصم لثنائيات النظام الموقعة الشرعية (LOLBins) لتنفيذ حمولات خبيثة أو تنزيل ملفات أو تنفيذ بالوكالة مع التهرب من قوائم السماح للتطبيقات وعناصر التحكم في التهرب الدفاعي. استخدمه عند بناء قواعد كشف LOLBins لـ EDR/SIEM أو عند صيد تهديدات نشاط التهرب الدفاعي الذي يتضمن ثنائيات نظام موثوقة."
 description_zh: "主动狩猎攻击者滥用系统自带签名二进制（LOLBins）执行恶意载荷、下载文件或代理执行以绕过应用白名单和防御规避控制的行为，可构建面向 EDR/SIEM 的检测规则。"
 examples_zh:
   - "给 EDR 写检测规则，重点盯 certutil、mshta、rundll32 通过 HTTP 下载或执行脚本的父进程"
   - "排查终端日志里合法签名工具被用来代理执行 payload 的 LOLBins 活动"
+examples_ar:
+  - "استخدم صيد ثنائيات LOLBins لهذه المهمة"
+  - "ساعدني في تطبيق صيد ثنائيات LOLBins على مشروعي الحالي"
 ---
 
 # Hunting for Living-off-the-Land Binaries (LOLBins)

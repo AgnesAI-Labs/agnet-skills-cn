@@ -1,5 +1,6 @@
 ---
 name: "language"
+name_ar: "مجلة Language (LSA)"
 description: >-
   Use when targeting Language (the Linguistic Society of America journal) or deciding whether a linguistics manuscript fits this discipline-wide flagship. Encodes the journal's fit across all subfields, the claim-plus-data bar, theoretical and cross-linguistic expectations, house style, glossing and double-blind norms, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,16 +9,21 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - language
 examples:
   - Use language for this task
   - Help me apply language to my current project
 name_zh: "《Language》期刊定位"
+description_ar: "استخدم هذه المهارة عند الاستهداف لمجلة Language (مجلة جمعية اللسانيات الأمريكية) أو عند تحديد ما إذا كانت مخطوطة لسانيات تناسب هذه المجلة الرائدة على مستوى التخصص. ترمّز ملاءمة المجلة عبر جميع المجالات الفرعية، ومعيار الادعاء مع البيانات، والتوقعات النظرية وعبر اللغوية، وأسلوب المجلة، وأعراف الشرح والتعمية المزدوجة، وإعادة الفحص الرسمي قبل التقديم، واستدلالات الرفض من المكتب."
 description_zh: "评估语言学稿件是否适合美国语言学会旗舰刊《Language》，涵盖其跨子领域的选稿标准、主张加数据的门槛、理论与跨语言期待、期刊体例、标注和双盲规范，以及高频桌拒情形。"
 examples_zh:
   - "我这篇句法论文适不适合投 Language，还是改投子刊"
   - "帮我按 Language 的选稿标准判断这篇语音学论文的匹配度"
+examples_ar:
+  - "استخدم مجلة Language (LSA) لهذه المهمة"
+  - "ساعدني في تطبيق مجلة Language (LSA) على مشروعي الحالي"
 ---
 
 # Language (language)

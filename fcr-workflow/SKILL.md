@@ -1,5 +1,6 @@
 ---
 name: "fcr-workflow"
+name_ar: "سير عمل FCR"
 description: >-
   Use as the entry point for any Field Crops Research (FCR) manuscript. Routes to the right FCR sub-skill based on where you are in the lifecycle and which article type (Original Research Paper, Review, Short Communication, Opinion, Loomis Review) fits. It checks scope-fit first — FCR rejects controlled-environment-only and single-site single-season work — then dispatches; it does not draft content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - fcr
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use fcr workflow for this task
   - Help me apply fcr workflow to my current project
 name_zh: "《Field Crops Research》项目流程"
+description_ar: "استخدم كنقطة دخول لأي مخطوطة Field Crops Research (FCR). يوجّه إلى المهارة الفرعية المناسبة لـ FCR حسب موقعك في دورة الحياة وأي نوع مقال (Original Research Paper، Review، Short Communication، Opinion، Loomis Review) يناسب. يفحص ملاءمة النطاق أولاً — ترفض FCR العمل المحكم البيئة فقط والموقع الواحد الموسم الواحد — ثم يوزّع؛ ولا يصوغ المحتوى."
 description_zh: "Field Crops Research 投稿的总入口，先按田间多季多环境的范围门槛判断是否契合，再根据稿件阶段和文章类型（原创论文、综述、短通讯、观点、Loomis 综述）分流到对应的 FCR 子技能。"
 examples_zh:
   - "我刚准备写一篇目标 Field Crops Research 的论文，该从哪个环节开始？"
   - "手上数据在 FCR 范围内吗？帮我判断下一步该做什么"
+examples_ar:
+  - "استخدم سير عمل FCR لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل FCR على مشروعي الحالي"
 ---
 
 # FCR Workflow Router (fcr-workflow)

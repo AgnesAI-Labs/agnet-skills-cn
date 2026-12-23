@@ -1,5 +1,6 @@
 ---
 name: "jqte-measurement"
+name_ar: "القياس في JQTE"
 description: >-
   Use when the contribution of a 《数量经济技术经济研究》 (JQTE) manuscript is productivity / efficiency / index measurement — TFP, Malmquist, DEA, SFA, technical-progress decomposition, or index construction. Enforces transparent, reproducible construction plus sensitivity to method and parameter choices. This is the centerpiece skill for the journal's measurement track.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jqte
   - measurement
@@ -15,10 +17,14 @@ examples:
   - Use jqte measurement for this task
   - Help me apply jqte measurement to my current project
 name_zh: "《数量经济技术经济研究》测度"
+description_ar: "استخدم هذه المهارة عندما تكون مساهمة مخطوطة 《数量经济技术经济研究》 (JQTE) قياس الإنتاجية أو الكفاءة أو المؤشرات — TFP، وMalmquist، وDEA، وSFA، وتفكيك التقدم التقني، أو بناء المؤشرات. تفرض بناءً شفافاً قابلاً للتكرار مع الحساسية لخيارات الطريقة والمعاملات. هذه هي المهارة المحورية لمسار القياس في المجلة."
 description_zh: "针对《数量经济技术经济研究》的测度类贡献把关：TFP、Malmquist、DEA、SFA、技术进步分解或指数构建的构造要透明可复现，并检验对方法和参数选择的敏感性。这是该刊测度赛道的核心技能。"
 examples_zh:
   - "我的 DEA 效率论文构造讲不清，帮我补规模报酬假设和投入产出变量依据"
   - "帮我检查 TFP 测算的折旧率、基期和价格平减是否交代完整"
+examples_ar:
+  - "استخدم القياس في JQTE لهذه المهمة"
+  - "ساعدني في تطبيق القياس في JQTE على مشروعي الحالي"
 ---
 
 # 测度（jqte-measurement）

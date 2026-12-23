@@ -1,5 +1,6 @@
 ---
 name: "eccv-author-response"
+name_ar: "رد مؤلف ECCV"
 description: >-
   Use when drafting an ECCV rebuttal — the optional one-page, two-column PDF answering three-plus reviews inside a nine-day window (reviews May 2, rebuttal due May 11 in 2026), with references counted inside the page, no venue-forbidden extras, and arguments sized for the area-chair discussion that follows.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - eccv
   - author
@@ -16,10 +18,14 @@ examples:
   - Use eccv author response for this task
   - Help me apply eccv author response to my current project
 name_zh: "ECCV 审稿回复"
+description_ar: "استخدمها عند صياغة اعتراض ECCV — ملف PDF اختياري من صفحة واحدة وعمودين يجيب على ثلاثة مراجعين أو أكثر داخل نافذة تسعة أيام (المراجعات 2 مايو، والاعتراض مستحق 11 مايو في 2026)، مع احتساب المراجع داخل الصفحة، ودون إضافات تحظرها المنصة، وحجج بمستوى نقاش رئيس المجال الذي يلي."
 description_zh: "起草 ECCV 的一页双栏审稿回复PDF（含参考文献也计入页数）：在约九天窗口内回应三位以上审稿人的意见，避免使用会议禁止的附加材料，并让每条论证都能直接进入领域主席的讨论和 meta-review。"
 examples_zh:
   - "ECCV 审稿人给了三条负面意见，帮我在一页双栏 rebuttal 里逐条回应"
   - "ECCV 的 rebuttal 只有一页还要含参考文献，帮我挑出最该回应的审稿意见并控制篇幅"
+examples_ar:
+  - "استخدم رد مؤلف ECCV لهذه المهمة"
+  - "ساعدني في تطبيق رد مؤلف ECCV على مشروعي الحالي"
 ---
 
 # ECCV Author Response

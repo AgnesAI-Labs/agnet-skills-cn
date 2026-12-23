@@ -1,5 +1,6 @@
 ---
 name: "orgstud-theory-development"
+name_ar: "تطوير نظرية OrgStud"
 description: >-
   Use when building the theoretical engine for an Organization Studies (OS) manuscript — the mechanism, process model, or conceptual move that constitutes the contribution. Builds the argument; it does not select methods or run analysis.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - orgstud
   - theory
@@ -16,10 +18,14 @@ examples:
   - Use orgstud theory development for this task
   - Help me apply orgstud theory development to my current project
 name_zh: "《Organization Studies》理论构建"
+description_ar: "استخدمه عند بناء المحرك النظري لمخطوطة Organization Studies (OS) — الآلية أو نموذج العملية أو الخطوة المفاهيمية التي تشكّل المساهمة. يبني الحجة؛ ولا يختار المناهج أو يشغّل التحليل."
 description_zh: "为《Organization Studies》（OS）稿件搭建理论引擎：界定贡献所依托的机制、过程模型或概念推进，把现象整理成同行能识别的理论贡献，而不是罗列主题或画方框箭头。不负责选方法或跑分析。"
 examples_zh:
   - "审稿人说我的 Organization Studies 论文理论太薄，帮我构建一个有生成机制的过程模型"
   - "我的现象很有意思但没有理论框架，帮我把贡献整理成新构念还是边界条件"
+examples_ar:
+  - "استخدم تطوير نظرية OrgStud لهذه المهمة"
+  - "ساعدني في تطبيق تطوير نظرية OrgStud على مشروعي الحالي"
 ---
 
 # Theory Development (orgstud-theory-development)

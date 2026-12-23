@@ -1,5 +1,6 @@
 ---
 name: pydantic-ai
+name_ar: "PydanticAI"
 description: >-
   Builds type-safe AI agents in Python with PydanticAI, the agent framework from
   the Pydantic team. Use when a user asks to create an LLM agent with validated
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - agent
   - pydantic
@@ -22,11 +24,15 @@ examples:
   - Use pydantic ai for this task
   - Help me apply pydantic ai to my current project
 name_zh: "PydanticAI 智能体框架"
+description_ar: "يبني وكلاء ذكاء اصطناعي آمنين بالأنواع في Python باستخدام PydanticAI، إطار عمل الوكلاء من فريق Pydantic. استخدمه عندما يطلب المستخدم إنشاء وكيل LLM بمخرجات منظمة متحقق منها، أو إضافة أدوات بحقن التبعيات، أو بث الردود، أو التبديل بين نماذج OpenAI أو Anthropic أو Gemini أو Ollama، أو اختبار وكيل دون استدعاء نموذج حقيقي."
 description_zh: >-
   使用 PydanticAI 在 Python 中构建类型安全的 AI 智能体，支持经校验的结构化输出、带依赖注入的工具、流式响应、多模型切换以及不调用真实模型的离线测试。
 examples_zh:
   - "用 PydanticAI 写一个从发票文本提取结构化数据的智能体，输出用 Pydantic 模型校验"
   - "帮我给这个 PydanticAI 智能体加一个数据库查询工具，并在离线状态下测试"
+examples_ar:
+  - "استخدم PydanticAI لهذه المهمة"
+  - "ساعدني في تطبيق PydanticAI على مشروعي الحالي"
 ---
 
 # PydanticAI — Agent Framework by Pydantic Team

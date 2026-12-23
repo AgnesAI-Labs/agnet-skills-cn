@@ -1,5 +1,6 @@
 ---
 name: simulation-orchestrator
+name_ar: "منظّم المحاكاة"
 description: >-
   Orchestrate multi-simulation campaigns — generate parameter sweep
   configurations (grid, linspace, or Latin Hypercube sampling), initialize and
@@ -16,6 +17,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - simulation
   - orchestrator
@@ -23,11 +25,15 @@ examples:
   - Use simulation orchestrator for this task
   - Help me apply simulation orchestrator to my current project
 name_zh: "多仿真任务编排"
+description_ar: "تنسيق حملات المحاكاة المتعددة — توليد إعدادات مسح المعاملات (شبكة، linspace، أو أخذ عينات Latin Hypercube)، وتهيئة حملات الوظائف الدفعية وتتبعها، ومراقبة اكتمال الوظائف، وتجميع النتائج بإحصاءات موجزة عبر كل التشغيلات. يُستخدم عند إجراء دراسة معاملات على dt أو kappa أو مدخلات محاكاة أخرى، وإدارة عشرات أو مئات إعدادات المحاكاة، ودمج مخرجات الدفعات المكتملة لإيجاد أفضل نتيجة، أو أتمتة سير عمل التوليد-التشغيل-الجمع للدراسات المنهجية، حتى لو قال المستخدم فقط «أحتاج تجربة تركيبات معاملات كثيرة» أو «كيف أنظّم مسحًا»."
 description_zh: >-
   编排多仿真实验活动：生成网格、linspace 或拉丁超立方参数扫描配置，初始化并跟踪批量作业，汇总各次运行结果并计算统计指标以找出最佳参数组合。
 examples_zh:
   - "给 dt 和 kappa 生成一组参数扫描并启动批量仿真任务"
   - "把已完成的几十个仿真结果汇总，统计哪组参数效果最好"
+examples_ar:
+  - "استخدم منظّم المحاكاة لهذه المهمة"
+  - "ساعدني في تطبيق منظّم المحاكاة على مشروعي الحالي"
 ---
 
 # Simulation Orchestrator

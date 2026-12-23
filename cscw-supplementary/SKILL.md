@@ -1,5 +1,6 @@
 ---
 name: "cscw-supplementary"
+name_ar: "ملاحق CSCW"
 description: >-
   Use when assembling supplementary materials for a CSCW submission — appendices, codebooks, interview guides, survey instruments, analysis code, and data extracts — deciding what accompanies a journal-model paper, anonymized end to end and consistent across R&R rounds.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cscw
   - supplementary
@@ -15,10 +17,14 @@ examples:
   - Use cscw supplementary for this task
   - Help me apply cscw supplementary to my current project
 name_zh: "ACM CSCW 补充材料"
+description_ar: "استخدمه عند تجميع المواد التكميلية لتقديم CSCW — الملاحق، ودفاتر الترميز، وأدلة المقابلات، وأدوات المسح، وكود التحليل، ومقتطفات البيانات — لتقرير ما يرافق ورقة بنموذج المجلة، مجهولة الهوية من البداية للنهاية ومتسقة عبر جولات R&R."
 description_zh: "为 CSCW 投稿组织补充材料：附录、编码本、访谈提纲、问卷工具、分析代码和数据摘录，判断哪些进正文、哪些进附录或单独文件，并要求端到端匿名、各轮 R&R 之间保持一致版本。因为返修送回同一批审稿人，补充材料也是可逐轮比对的版本记录。"
 examples_zh:
   - "CSCW 的访谈提纲和编码本分别该放正文附录还是单独的补充材料？"
   - "帮我检查 CSCW 补充材料里有没有会暴露作者身份的痕迹"
+examples_ar:
+  - "استخدم ملاحق CSCW لهذه المهمة"
+  - "ساعدني في تطبيق ملاحق CSCW على مشروعي الحالي"
 ---
 
 # CSCW Supplementary Materials

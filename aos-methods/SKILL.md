@@ -1,5 +1,6 @@
 ---
 name: "aos-methods"
+name_ar: "مناهج AOS"
 description: >-
   Use when designing the study for an Accounting, Organizations and Society (AOS) manuscript — qualitative field studies (access, case logic, interviews, observation), behavioral experiments, surveys, historical/archival inquiry, or theory-laden archival designs, each with the ethics and site-anonymity groundwork done early. Designs the inquiry; it does not run the coding or estimation (aos-data-analysis).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - aos
   - methods
@@ -15,10 +17,14 @@ examples:
   - Use aos methods for this task
   - Help me apply aos methods to my current project
 name_zh: "《Accounting, Organizations and Society》研究设计"
+description_ar: "يُستخدم عند تصميم الدراسة لمخطوطة Accounting, Organizations and Society (AOS) — دراسات ميدانية نوعية (الوصول ومنطق الحالة والمقابلات والملاحظة)، أو تجارب سلوكية، أو مسوحات، أو استقصاء تاريخي/أرشيفي، أو تصاميم أرشيفية محمّلة نظريًا، مع إنجاز أسس الأخلاقيات وسرية الموقع مبكرًا لكل منها. يصمم الاستقصاء؛ ولا ينجز الترميز أو التقدير (aos-data-analysis)."
 description_zh: "为《Accounting, Organizations and Society》（AOS）稿件设计研究方案，覆盖定性田野研究（田野准入、案例逻辑、访谈与观察）、行为实验、问卷、历史与档案研究以及理论驱动的档案设计，并提醒尽早完成伦理审批、知情同意和站点匿名安排；不负责编码与估计。"
 examples_zh:
   - "我准备投 AOS 的田野研究，帮我看案例选择和访谈观察方案会不会被审稿人质疑"
   - "AOS 的行为实验要怎么设计操纵和参与者样本，伦理与匿名安排什么时候开始准备？"
+examples_ar:
+  - "استخدم مناهج AOS لهذه المهمة"
+  - "ساعدني في تطبيق مناهج AOS على مشروعي الحالي"
 ---
 
 # Research Design & Methods (aos-methods)

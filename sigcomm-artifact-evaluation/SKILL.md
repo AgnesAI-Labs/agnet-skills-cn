@@ -1,5 +1,6 @@
 ---
 name: "sigcomm-artifact-evaluation"
+name_ar: "تقييم المصنوعات في SIGCOMM"
 description: >-
   Use when packaging an ACM SIGCOMM paper's code, traces, topologies, and configuration for the artifact-evaluation committee — choosing ACM badges (Artifacts Available and Evaluated - Functional in the latest published call; Results Reproduced only where an edition offers it) as claim calibration, building downscaled topologies and trace substitutes, and making a networking testbed result rebuildable by a reviewer.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - sigcomm
   - artifact
@@ -16,10 +18,14 @@ examples:
   - Use sigcomm artifact evaluation for this task
   - Help me apply sigcomm artifact evaluation to my current project
 name_zh: "ACM SIGCOMM 产物评估"
+description_ar: "يُستخدم عند تجهيز شيفرة ورقة ACM SIGCOMM وآثارها وطوبولوجياتها وتهيئتها للجنة تقييم المصنوعات — اختيار شارات ACM (المصنوعات المتاحة والمقيَّمة - الوظيفية في أحدث نداء منشور؛ والنتائج المستنسخة فقط حيث تتيحها طبعة) لمعايرة الادعاءات، وبناء طوبولوجيات مصغّرة وبدائل للآثار، وجعل نتيجة منصة اختبار شبكية قابلة لإعادة البناء من قبل مراجع."
 description_zh: "为 ACM SIGCOMM 论文整理代码、轨迹、拓扑和配置送交产物评估委员会，以 Available 与 Evaluated Functional 等 ACM 徽章校准主张，构建缩尺拓扑与轨迹替代，让审稿人能重建网络测试床结果。"
 examples_zh:
   - "帮我把 SIGCOMM 论文的代码和轨迹整理成可评估产物"
   - "我不想承诺 Results Reproduced，SIGCOMM 产物该选哪个徽章？"
+examples_ar:
+  - "استخدم تقييم المصنوعات في SIGCOMM لهذه المهمة"
+  - "ساعدني في تطبيق تقييم المصنوعات في SIGCOMM على مشروعي الحالي"
 ---
 
 # SIGCOMM Artifact Evaluation

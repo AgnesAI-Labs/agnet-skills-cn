@@ -1,5 +1,6 @@
 ---
 name: seo-optimizer
+name_ar: "محسّن SEO"
 description: >-
   Optimize content for search engines with keyword analysis, readability
   scoring, meta descriptions, and competitor comparison. Use this when users
@@ -11,6 +12,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - seo
   - optimizer
@@ -18,11 +20,15 @@ examples:
   - Use seo optimizer for this task
   - Help me apply seo optimizer to my current project
 name_zh: "SEO 内容优化"
+description_ar: "يحسّن المحتوى لمحركات البحث بتحليل الكلمات المفتاحية، وتقييم قابلية القراءة، والأوصاف الوصفية، والمقارنة مع المنافسين. يُستخدم عندما يريد المستخدمون تحسين SEO أو تحسين منشورات المدونة أو تحليل المحتوى لأداء البحث."
 description_zh: >-
   从关键词布局、标题层级、可读性评分、元描述和竞品对比等维度分析并优化网页内容，给出可执行的 SEO 改进建议和综合评分。
 examples_zh:
   - "优化这篇博客的关键词密度、标题层级和元描述"
   - "分析这个落地页的 SEO 问题，并和竞品对比一下还差什么"
+examples_ar:
+  - "استخدم محسّن SEO لهذه المهمة"
+  - "ساعدني في تطبيق محسّن SEO على مشروعي الحالي"
 ---
 
 # SEO Content Optimizer

@@ -1,17 +1,23 @@
 ---
 name: stripe-docs
+name_ar: "وثائق Stripe"
 name_zh: "Stripe 文档查询"
+description_ar: "استخدمه عندما يحتاج المستخدم أو الوكيل إلى قراءة وثائق Stripe أو مرجع API أو البحث فيهما. فضّله على curl أو WebFetch لأي محتوى على docs.stripe.com. استخدمه لجلب الوثائق المقيّدة."
 description: Use when the user or agent needs to read, search, or look up Stripe documentation or API reference. Prefer this over curl or WebFetch for any docs.stripe.com content. Use to fetch gated documentation.
 description_zh: "读取、搜索或查阅 Stripe 文档与 API 参考：用 stripe docs CLI 替代 curl/WebFetch 直接抓取 docs.stripe.com，可取回受限文档。查 Stripe 文档时使用。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 examples:
   - "Look up the webhook retry behavior in Stripe docs"
   - "Search the Stripe API reference for this field"
 examples_zh:
   - "查一下 Stripe 文档里 webhook 的重试机制"
   - "在 Stripe API 参考里搜一下这个字段"
+examples_ar:
+  - "ابحث عن سلوك إعادة محاولة webhook في وثائق Stripe"
+  - "ابحث في مرجع Stripe API عن هذا الحقل"
 author: Stripe
 version: 1.0.0
 tags:

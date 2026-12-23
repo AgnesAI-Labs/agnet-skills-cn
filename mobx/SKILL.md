@@ -1,5 +1,6 @@
 ---
 name: mobx
+name_ar: "MobX"
 description: >-
   MobX is a state management library for JavaScript and React that makes state
   observable, so computed values and components update automatically when it
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - react
   - state-management
@@ -23,11 +25,15 @@ examples:
   - Use mobx for this task
   - Help me apply mobx to my current project
 name_zh: "MobX 状态管理"
+description_ar: "MobX مكتبة إدارة حالة لـ JavaScript وReact تجعل الحالة قابلة للملاحظة، فتُحدَّث القيم المحسوبة والمكونات تلقائيًا عند تغيّرها. استخدمه عندما يطلب المستخدم إضافة MobX إلى تطبيق React، أو إنشاء مخزن بـ makeAutoObservable، أو تغليف المكونات بـ observer، أو كتابة قيم محسوبة أو إجراءات أو تفاعلات أو flow، أو إصلاح مكوّن MobX لا يعيد العرض، أو الترحيل من MobX 6 إلى MobX 7."
 description_zh: >-
   基于响应式编程的 JavaScript 与 React 状态管理库，让状态可观察并自动驱动计算值和组件更新，涵盖 makeAutoObservable、observer、computed、actions、reactions、flow 及 MobX 6 到 7 迁移。
 examples_zh:
   - "给这个 React 购物车加上 MobX，用 makeAutoObservable 建一个 store"
   - "升级到 MobX 7 后组件不重新渲染了，帮我检查 observer 和装饰器写法"
+examples_ar:
+  - "استخدم MobX لهذه المهمة"
+  - "ساعدني في تطبيق MobX على مشروعي الحالي"
 ---
 
 # MobX — Reactive State Management

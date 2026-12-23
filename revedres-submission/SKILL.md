@@ -1,5 +1,6 @@
 ---
 name: "revedres-submission"
+name_ar: "RER — ما قبل الإرسال"
 description: >-
   Use when running the final pre-submission preflight for a Review of Educational Research (RER) manuscript via Manuscript Central — masking, APA 7, the 150-word abstract, file set, and reporting-standard attachments. Checks readiness to submit; it does not negotiate scope (revedres-editor-strategy) or handle the decision letter (revedres-revision).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - revedres
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use revedres submission for this task
   - Help me apply revedres submission to my current project
 name_zh: "《Review of Educational Research》投稿检查"
+description_ar: "يُستخدم عند إجراء الفحص النهائي قبل الإرسال لمخطوطة Review of Educational Research (RER) عبر Manuscript Central — إخفاء الهوية، وAPA 7، والملخص المكون من 150 كلمة، ومجموعة الملفات، ومرفقات معايير الإبلاغ. يتحقق من الجاهزية للإرسال؛ ولا يتفاوض على النطاق (revedres-editor-strategy) ولا يتعامل مع خطاب القرار (revedres-revision)."
 description_zh: "在 Manuscript Central 提交《Review of Educational Research》（RER）稿件前的最终检查：匿名遮蔽、APA 7 格式、150 词摘要、文件清单和报告规范附件。"
 examples_zh:
   - "我下周要在 Manuscript Central 提交 RER，帮我做投稿前最后检查"
   - "帮我核对 RER 的摘要字数、盲审稿和需要上传的文件"
+examples_ar:
+  - "استخدم RER — ما قبل الإرسال لهذه المهمة"
+  - "ساعدني في تطبيق RER — ما قبل الإرسال على مشروعي الحالي"
 ---
 
 # Submission Preflight (revedres-submission)

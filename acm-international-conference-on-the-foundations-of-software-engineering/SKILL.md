@@ -1,5 +1,6 @@
 ---
 name: "acm-international-conference-on-the-foundations-of-software-engineering"
+name_ar: "مؤتمر FSE لهندسة البرمجيات"
 description: >-
   Use when targeting ACM International Conference on the Foundations of Software Engineering (FSE) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for software engineering flagship.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - acm
   - international
@@ -19,10 +21,14 @@ examples:
   - Use acm international conference on the foundations of software engineering for this task
   - Help me apply acm international conference on the foundations of software engineering to my current project
 name_zh: "ACM FSE 会议匹配"
+description_ar: "يُستخدم عند استهداف ACM International Conference on the Foundations of Software Engineering (FSE) أو تقرير مدى ملاءمة مخطوطة علوم حاسوب لهذا المحفل. يضبط ملاءمة المؤتمر، والتأطير، وعتبة الأدلة، وفحوص دورة التقديم، وموقف الرد، ومخاطر الرفض السريع (desk-reject) لهندسة البرمجيات (الحدث الرائد)."
 description_zh: "软件工程基础、工具、实证研究、程序分析与测试、AI for SE 方向论文投 ACM FSE 合不合适？技能要求方法与工具新颖性以及超越个例的证据，同时覆盖定位改写、投稿周期核查、审稿回复与桌拒风险。"
 examples_zh:
   - "我这篇自动化测试生成工具的实证评估适合投 FSE 吗？"
   - "帮我按 FSE 的标准补强这篇程序分析论文的工具实现和实验规模"
+examples_ar:
+  - "استخدم مؤتمر FSE لهندسة البرمجيات لهذه المهمة"
+  - "ساعدني في تطبيق مؤتمر FSE لهندسة البرمجيات على مشروعي الحالي"
 ---
 
 # ACM International Conference on the Foundations of Software Engineering (FSE)

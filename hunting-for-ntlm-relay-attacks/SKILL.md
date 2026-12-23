@@ -1,5 +1,6 @@
 ---
 name: "hunting-for-ntlm-relay-attacks"
+name_ar: "صيد هجمات NTLM Relay"
 description: >-
   Detects NTLM relay attacks (MITRE T1557.001) by analyzing Windows Event ID 4624 logon type 3 with NTLMSSP authentication, flagging IP-to-hostname mismatches, Responder/LLMNR poisoning signatures, SMB signing status, and anomalous cross-domain authentication patterns. Use when investigating credential-relay activity in Active Directory or building detections for NTLM relay and coercion-based attacks.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - ntlm
   - relay
@@ -16,10 +18,14 @@ examples:
   - Use hunting for ntlm relay attacks for this task
   - Help me apply hunting for ntlm relay attacks to my current project
 name_zh: "NTLM 中继攻击检测"
+description_ar: "يكتشف هجمات NTLM relay (MITRE T1557.001) بتحليل Windows Event ID 4624 لنوع الدخول 3 بمصادقة NTLMSSP، والإشارة إلى عدم تطابق IP مع اسم المضيف وتوقيعات تسميم Responder/LLMNR وحالة توقيع SMB وأنماط المصادقة الشاذة عبر النطاقات. استخدمه عند التحقيق في نشاط ترحيل بيانات الاعتماد في Active Directory أو بناء كشوفات لهجمات NTLM relay وهجمات الإكراه."
 description_zh: "分析 Windows 事件 ID 4624 的 type 3 网络登录与 NTLMSSP 认证，识别 WorkstationName 与源 IP 不匹配、Responder/LLMNR 投毒特征、SMB 签名缺失及异常跨域认证模式，以检测 NTLM 中继与强制认证攻击（MITRE T1557.001）。"
 examples_zh:
   - "在 4624 type 3 日志里找 WorkstationName 和来源 IP 不一致的 NTLM 登录，判断有没有中继"
   - "审计域内主机的 SMB 签名配置，并排查针对 Responder 和 ntlmrelayx 的中继迹象"
+examples_ar:
+  - "استخدم صيد هجمات NTLM Relay لهذه المهمة"
+  - "ساعدني في تطبيق صيد هجمات NTLM Relay على مشروعي الحالي"
 ---
 
 # Hunting for NTLM Relay Attacks

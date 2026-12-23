@@ -1,5 +1,6 @@
 ---
 name: "micro-reproducibility"
+name_ar: "قابلية تكرار MICRO"
 description: >-
   Use when hardening a MICRO paper's results for re-derivation — pinning simulator commits and configs, recording workload trace provenance and SimPoint recipes, versioning power/area models, capturing RTL toolchain state, and writing the run manifests that later survive MICRO's post-acceptance artifact evaluation.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - micro
   - reproducibility
@@ -15,10 +17,14 @@ examples:
   - Use micro reproducibility for this task
   - Help me apply micro reproducibility to my current project
 name_zh: "MICRO 可复现性"
+description_ar: "استخدمه عند تقوية نتائج ورقة MICRO لإعادة الاشتقاق — تثبيت إصدارات المحاكي وإعداداته، وتسجيل مصدر أثر حمل العمل ووصفات SimPoint، وتوثيق إصدارات نماذج الطاقة/المساحة، والتقاط حالة سلسلة أدوات RTL، وكتابة بيانات تشغيل التبويب التي تصمد لاحقًا في تقييم القطع الأثرية بعد القبول في MICRO."
 description_zh: "加固 MICRO 论文结果的可重推性，固定模拟器提交版本与配置、记录负载轨迹来源和 SimPoint 方案、给功耗面积模型定版、保存 RTL 工具链状态，并编写能撑过产后产物评估的运行清单。"
 examples_zh:
   - "帮我给 MICRO 论文写运行清单，固定模拟器版本、配置和轨迹来源"
   - "审稿人质疑我的图统计不可重推，帮我补齐 SimPoint 和工具链记录"
+examples_ar:
+  - "استخدم قابلية تكرار MICRO لهذه المهمة"
+  - "ساعدني في تطبيق قابلية تكرار MICRO على مشروعي الحالي"
 ---
 
 # MICRO Reproducibility

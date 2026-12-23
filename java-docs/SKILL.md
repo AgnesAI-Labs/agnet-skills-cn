@@ -1,17 +1,23 @@
 ---
 name: java-docs
+name_ar: "توثيق Java"
 name_zh: "Javadoc 文档"
+description_ar: "التأكد من توثيق أنواع Java بتعليقات Javadoc واتباع أفضل الممارسات في التوثيق."
 description: Ensure that Java types are documented with Javadoc comments and follow best practices for documentation.
 description_zh: "确保 Java 类型用 Javadoc 注释文档化并遵循文档最佳实践：只写代码实际做的事，不臆造行为、阈值、线程安全或空值约定。给 Java API 补文档时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Document these classes with Javadoc"
   - "Fix the inaccurate Javadoc comments"
 examples_zh:
   - "给这些类补 Javadoc"
   - "把不准的 Javadoc 修正"
+examples_ar:
+  - "وثّق هذه الفئات بـ Javadoc"
+  - "أصلح تعليقات Javadoc غير الدقيقة"
 author: GitHub
 version: 1.0.0
 tags:

@@ -1,5 +1,6 @@
 ---
 name: "jais-topic-selection"
+name_ar: "JAIS: اختيار الموضوع"
 description: >-
   Use when deciding whether a question fits the Journal of the Association for Information Systems (JAIS) and which of its seven manuscript categories to target. Locks the IS phenomenon, the unit of analysis, and the category before theory work begins; it does not build the theory (jais-theory-development) or invent citations.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jais
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use jais topic selection for this task
   - Help me apply jais topic selection to my current project
 name_zh: "《Journal of the Association for Information Systems》选题定位"
+description_ar: "يُستخدم عند تقرير ما إذا كان سؤال ما يناسب Journal of the Association for Information Systems (JAIS) وأي فئة من فئاته السبع يستهدف. يثبّت ظاهرة نظم المعلومات ووحدة التحليل والفئة قبل بدء العمل النظري؛ ولا يبني النظرية (jais-theory-development) أو يختلق الاستشهادات."
 description_zh: "判断一个研究问题是否适合《Journal of the Association for Information Systems》（JAIS）并选定七个稿件栏目之一，在理论工作开始前锁定 IS 现象、分析单元和栏目；不负责构建理论或编造引用。"
 examples_zh:
   - "我有一个 IS 新现象的研究想法，帮我判断适不适合 JAIS、该投哪个栏目"
   - "帮我判断这个题目该投 JAIS 还是 MISQ、ISR，并确定分析单元"
+examples_ar:
+  - "استخدم JAIS: اختيار الموضوع لهذه المهمة"
+  - "ساعدني في تطبيق JAIS: اختيار الموضوع على مشروعي الحالي"
 ---
 
 # Topic & Category Selection (jais-topic-selection)

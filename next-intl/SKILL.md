@@ -1,5 +1,6 @@
 ---
 name: next-intl
+name_ar: "next-intl"
 description: >-
   next-intl adds internationalization to Next.js App Router apps:
   locale-prefixed routing, ICU message translation, and locale-aware date,
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 tags:
   - i18n
   - next-intl
@@ -22,11 +24,15 @@ examples:
   - Use next intl for this task
   - Help me apply next intl to my current project
 name_zh: "next-intl 国际化"
+description_ar: "يضيف next-intl التدويل لتطبيقات Next.js App Router: توجيه بادئة اللغة، وترجمة رسائل ICU، وتنسيق التاريخ والأرقام والقوائم الواعي باللغة في مكونات الخادم والعميل. استخدمه عندما يطلب المستخدم إضافة دعم متعدد اللغات، أو ترجمة موقع Next.js، أو إعداد مسارات /de أو /fr، أو تبديل اللغة، أو تنسيق التواريخ والجمع حسب اللغة."
 description_zh: >-
   为 Next.js App Router 添加国际化支持，包括带语言前缀的路由、ICU 消息翻译，以及在服务端和客户端组件中按语言格式化日期、数字和列表。
 examples_zh:
   - "给 Next.js 应用加上 next-intl，支持 /de 和 /fr 路由并切换语言"
   - "用 next-intl 按语言格式化日期和复数文案，服务端组件里怎么取翻译？"
+examples_ar:
+  - "استخدم next-intl لهذه المهمة"
+  - "ساعدني في تطبيق next-intl على مشروعي الحالي"
 ---
 
 # next-intl

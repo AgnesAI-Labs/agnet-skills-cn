@@ -1,5 +1,6 @@
 ---
 name: "acmmm-related-work"
+name_ar: "الأعمال ذات الصلة ACM MM"
 description: >-
   Use when building or auditing the related-work section of an ACM MM (ACM Multimedia) paper — covering the multimedia literature spread across vision, audio/speech, language, HCI/QoE, and systems, handling arXiv-speed concurrency, keeping citations double-blind, and verifying that cited "ACM MM papers" are ACM MM and not ICMR, MMSys, CVPR, or TOMM.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - acmmm
   - related
@@ -16,10 +18,14 @@ examples:
   - Use acmmm related work for this task
   - Help me apply acmmm related work to my current project
 name_zh: "ACM MM 相关工作"
+description_ar: "يُستخدم عند بناء أو تدقيق قسم الأعمال ذات الصلة في ورقة ACM MM (ACM Multimedia) — يغطي أدبيات الوسائط المتعددة الموزعة على الرؤية، والصوت/الكلام، واللغة، والتفاعل/QoE، والأنظمة، ويتعامل مع التزامن بسرعة arXiv، ويحافظ على إخفاء الهوية المزدوج للاستشهادات، ويتحقق من أن «أوراق ACM MM» المستشهد بها هي فعلًا ACM MM لا ICMR أو MMSys أو CVPR أو TOMM."
 description_zh: "帮助构建或审查 ACM MM 论文的相关工作：覆盖视觉、音频语音、语言、HCI/QoE 与多媒体系统五类文献，应对 arXiv 快速更新带来的并发、保持引用双盲，并核实所引的「ACM MM 论文」确属 ACM MM 而非 ICMR、CVPR 或 TOMM。"
 examples_zh:
   - "帮我补全这篇多模态论文的相关工作，别只引自己领域的文献"
   - "检查一下我引用的这些「ACM MM 论文」是不是其实来自 ICMR 或 CVPR"
+examples_ar:
+  - "استخدم الأعمال ذات الصلة ACM MM لهذه المهمة"
+  - "ساعدني في تطبيق الأعمال ذات الصلة ACM MM على مشروعي الحالي"
 ---
 
 # ACM MM Related Work

@@ -1,17 +1,23 @@
 ---
 name: presentation-creator
+name_ar: "منشئ العروض التقديمية"
 name_zh: "Sentry 幻灯片制作"
+description_ar: "إنشاء شرائح عروض مدفوعة بالبيانات باستخدام React وVite وRecharts بهوية Sentry. يُستخدم عند طلب \"أنشئ عرضًا تقديميًا\" أو \"ابنِ شرائح\" أو \"اصنع عرضًا\" أو \"أنشئ عرضًا للبيانات\" أو \"ابنِ عرض Sentry\". يهيّئ تطبيق شرائح كاملًا مع رسوم بيانية وحركات وإخراج HTML بملف واحد."
 description: "Create data-driven presentation slides using React, Vite, and Recharts with Sentry branding. Use when asked to \"create a presentation\", \"build slides\", \"make a deck\", \"create a data presentation\", \"build a Sentry presentation\". Scaffolds a complete slide-based app with charts, animations, and single-file HTML output."
 description_zh: "用 React + Vite + Recharts 创建数据驱动的演示幻灯片（Sentry 品牌样式），带图表与动画，构建为单文件 HTML 交付。要做数据演示时使用。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 examples:
   - "Build a metrics deck for our launch review"
   - "Add charts to this presentation"
 examples_zh:
   - "为发布评审做一份数据演示"
   - "给这份演示加图表"
+examples_ar:
+  - "ابنِ عرض مقاييس لمراجعة الإطلاق"
+  - "أضف رسومًا بيانية إلى هذا العرض"
 author: Sentry
 version: 1.0.0
 tags:

@@ -1,5 +1,6 @@
 ---
 name: "aistats-submission"
+name_ar: "تقديم AISTATS"
 description: >-
   Use when auditing an AISTATS submission for OpenReview readiness, abstract/full-paper deadlines, the 8-page submission body, double-blind anonymity, supplementary material, reproducibility checklist, dual-submission policy, reviewer volunteer requirements, desk-reject triggers, and final-week submission sequencing.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - aistats
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use aistats submission for this task
   - Help me apply aistats submission to my current project
 name_zh: "AISTATS 投稿检查"
+description_ar: "يُستخدم عند تدقيق تقديم AISTATS من حيث جاهزية OpenReview، ومواعيد الملخص/الورقة الكاملة، ومتن التقديم من 8 صفحات، وإخفاء الهوية المزدوج، والمواد التكميلية، وقائمة فحص قابلية التكرار، وسياسة التقديم المزدوج، ومتطلبات تطوّع المحكمين، ومحفزات الرفض السريع، وتسلسل تقديم الأسبوع الأخير."
 description_zh: "对 AISTATS 投稿做 OpenReview 提交前审计：摘要与全文截止时间、8 页正文、双盲匿名、补充材料、可复现性清单、并行投稿政策、审稿志愿者要求、自动退稿触发条件和最后一周提交顺序。"
 examples_zh:
   - "明天是 AISTATS 全文截止，帮我核对 OpenReview 上的 8 页限制和匿名要求"
   - "AISTATS 投稿前要确认哪些事项才不会触发 desk reject？"
+examples_ar:
+  - "استخدم تقديم AISTATS لهذه المهمة"
+  - "ساعدني في تطبيق تقديم AISTATS على مشروعي الحالي"
 ---
 
 # AISTATS Submission

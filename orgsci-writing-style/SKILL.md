@@ -1,5 +1,6 @@
 ---
 name: "orgsci-writing-style"
+name_ar: "أسلوب كتابة OrgSci"
 description: >-
   Use when polishing the prose of an Organization Science manuscript — front-loading the organizational argument and contribution, writing for an interdisciplinary micro-to-macro audience, and conforming to INFORMS author-date house style. Late-stage polish; do not invoke while the theoretical contribution is still unsettled.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - orgsci
   - style
@@ -15,10 +17,14 @@ examples:
   - Use orgsci writing style for this task
   - Help me apply orgsci writing style to my current project
 name_zh: "《Organization Science》写作规范"
+description_ar: "استخدمه عند صقل نثر مخطوطة Organization Science — تقديم الحجة التنظيمية والمساهمة في المقدمة، والكتابة لجمهور متعدد التخصصات من الجزئي إلى الكلي، والالتزام بأسلوب المؤلف-التاريخ في INFORMS. صقل متأخر المرحلة؛ لا تستدعيه بينما المساهمة النظرية لم تستقر بعد."
 description_zh: "润色 Organization Science 稿件的行文：把组织现象、参与的学术对话和贡献前置到开篇，面向跨微观到宏观的跨学科读者写作，并遵循 INFORMS 作者-日期格式等版式规范。属于理论贡献定型后的后期打磨，不建议在贡献尚未确定时使用。"
 examples_zh:
   - "我的 Organization Science 稿子把贡献埋在了讨论部分，帮我重写开篇把论证前置"
   - "按 INFORMS 的作者-日期格式和 Organization Science 的写作习惯帮我润色全文"
+examples_ar:
+  - "استخدم أسلوب كتابة OrgSci لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب كتابة OrgSci على مشروعي الحالي"
 ---
 
 # Writing Style (orgsci-writing-style)

@@ -1,5 +1,6 @@
 ---
 name: onboarding-cro
+name_ar: "تحسين معدل التحويل في الإعداد"
 description: >-
   Use when activation, time-to-value or a first-run experience after signup
   needs work, before redesigning it. Finds the activation drop-off with
@@ -10,6 +11,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - onboarding
   - cro
@@ -17,11 +19,15 @@ examples:
   - Use onboarding cro for this task
   - Help me apply onboarding cro to my current project
 name_zh: "新用户激活优化"
+description_ar: "استخدمها عندما يحتاج التفعيل أو الوقت حتى تحقيق القيمة أو تجربة الاستخدام الأول بعد التسجيل إلى تحسين، قبل إعادة تصميمها. يحدد نقطة التوقف في التفعيل باستخدام activation_funnel_analyzer.py."
 description_zh: >-
   优化注册后的用户激活与首次使用体验，定位激活漏斗中的流失点，围绕最短价值路径设计引导流程、清单、空状态和工具提示。
 examples_zh:
   - "我们的新用户注册后总是不激活，帮我分析激活漏斗的流失点。"
   - "帮我重新设计产品的首次使用引导，让用户尽快到达 aha moment。"
+examples_ar:
+  - "استخدم تحسين معدل التحويل في الإعداد لهذه المهمة"
+  - "ساعدني في تطبيق تحسين معدل التحويل في الإعداد على مشروعي الحالي"
 ---
 
 # Onboarding CRO

@@ -1,5 +1,6 @@
 ---
 name: cloud-security
+name_ar: "أمان السحابة"
 description: >-
   Use when checking AWS, Azure or GCP for security misconfigurations: IAM
   privilege escalation, public buckets, open security groups, IaC gaps. Runs
@@ -10,6 +11,7 @@ license: MIT
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - cloud
   - security
@@ -17,11 +19,15 @@ examples:
   - Use cloud security for this task
   - Help me apply cloud security to my current project
 name_zh: "云安全配置检查"
+description_ar: "تُستخدم عند فحص AWS أو Azure أو GCP بحثًا عن إعدادات أمان خاطئة: تصعيد صلاحيات IAM، ودلاء عامة، ومجموعات أمان مفتوحة، وفجوات IaC. تشغّل cloud_posture_check.py وتربط النتائج بـ MITRE ATT&CK."
 description_zh: >-
   检查 AWS、Azure 或 GCP 的安全配置错误，包括 IAM 权限提升、公开存储桶、开放安全组和 IaC 缺口，并用脚本把发现映射到 MITRE ATT&CK。
 examples_zh:
   - "检查我们的 AWS IAM 策略，看看有没有权限提升路径"
   - "排查 GCP 上有没有公开的存储桶和放开的防火墙规则"
+examples_ar:
+  - "استخدم أمان السحابة لهذه المهمة"
+  - "ساعدني في تطبيق أمان السحابة على مشروعي الحالي"
 ---
 
 # Cloud Security

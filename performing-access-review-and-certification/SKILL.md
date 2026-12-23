@@ -1,5 +1,6 @@
 ---
 name: "performing-access-review-and-certification"
+name_ar: "مراجعة واعتماد الوصول"
 description: >-
   Designs and runs access review and certification campaigns-scoping, reviewer selection, risk-based prioritization, micro-certification, and remediation tracking-to verify user access matches job roles for SOX, HIPAA, and PCI DSS compliance. Use when planning or executing periodic access recertification or preparing evidence for an IAM compliance audit.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - access
   - review
@@ -16,10 +18,14 @@ examples:
   - Use performing access review and certification for this task
   - Help me apply performing access review and certification to my current project
 name_zh: "访问审查与权限认证"
+description_ar: "يصمم حملات مراجعة واعتماد الوصول ويشغّلها — تحديد النطاق، واختيار المراجعين، والأولوية بحسب المخاطر، والاعتماد المصغّر، وتتبع المعالجة — للتحقق من تطابق وصول المستخدمين مع أدوارهم الوظيفية لامتثال SOX وHIPAA وPCI DSS. استخدمه عند تخطيط إعادة اعتماد دورية للوصول أو تنفيذها، أو إعداد أدلة لتدقيق امتثال IAM."
 description_zh: "设计和执行访问审查与认证活动，涵盖审查范围界定、审阅人选择、基于风险的优先级排序、微认证和整改跟踪，验证用户权限与岗位匹配并产出 SOX、HIPAA、PCI DSS 合规证据。"
 examples_zh:
   - "帮我设计一套年度访问审查流程，包括审阅人选择和风险分级"
   - "为 SOX 审计准备访问认证证据，跟踪不恰当权限的整改闭环"
+examples_ar:
+  - "استخدم مراجعة واعتماد الوصول لهذه المهمة"
+  - "ساعدني في تطبيق مراجعة واعتماد الوصول على مشروعي الحالي"
 ---
 # Performing Access Review and Certification
 

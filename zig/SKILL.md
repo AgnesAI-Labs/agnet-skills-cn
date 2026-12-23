@@ -1,5 +1,6 @@
 ---
 name: zig
+name_ar: "لغة Zig"
 description: >-
   Zig is a systems programming language with compile-time evaluation, seamless C
   interop, no hidden control flow and no garbage collector. Use when writing,
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 tags:
   - zig
   - systems
@@ -23,11 +25,15 @@ examples:
   - Use zig for this task
   - Help me apply zig to my current project
 name_zh: "Zig 系统编程"
+description_ar: "Zig لغة برمجة أنظمة ذات تقييم وقت الترجمة، وتشغيل بيني سلس مع C، وبلا تدفق تحكم مخفي وبلا جامع قمامة. يُستخدم عند كتابة أو بناء أو اختبار أو ترجمة متقاطعة لشيفرة Zig، أو نقل مشاريع C، أو إصلاح شيفرة تعطّلت في إصدار Zig جديد (std.Io، Writergate، إزالة @cImport). يغطي zig init، وzig build، والأجناس العامة بـ comptime، والموزّعات الصريحة، وخادم HTTP على Zig 0.17."
 description_zh: >-
   Zig 是支持编译期求值、无缝 C 互操作、无隐藏控制流和垃圾回收的系统编程语言。适用于编写、构建、测试和交叉编译 Zig 代码，移植 C 项目，或修复因 Zig 版本升级（如 std.Io、Writergate）而编译失败的代码。
 examples_zh:
   - "帮我修复这段 Zig 代码，升级到 0.17 后 std.io 相关 API 编译不过了"
   - "在 Mac 上用 Zig 交叉编译出 Linux 和 Windows 的可执行文件"
+examples_ar:
+  - "استخدم لغة Zig لهذه المهمة"
+  - "ساعدني في تطبيق لغة Zig على مشروعي الحالي"
 ---
 
 # Zig — Modern Systems Programming Language

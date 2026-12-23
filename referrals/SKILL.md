@@ -1,17 +1,23 @@
 ---
 name: referrals
+name_ar: "الإحالات"
 name_zh: "推荐裂变设计"
+description_ar: "عندما يريد المستخدم برامج إحالة وتسويق بالعمولة أو التسويق الشفهي، أو يسأل عمّا يجب مكافأته أو كم يجب الدفع أو بأي حلقة يبدأ: حوافز إحالة صديق، وعمولات ومدفوعات، وبرامج شركاء، وشارات «made with»، وحملات مراجعات. لانتشار الإطلاق، راجع launch. لصفقات المبدعين، راجع influencer-marketing."
 description: "When the user wants referral and affiliate programs or word of mouth, or asks what to reward, how much to pay, or which loop to start with: refer-a-friend incentives, commissions and payouts, partner programs, 'made with' badges, review campaigns. For launch virality, see launch. For creator deals, see influencer-marketing."
 description_zh: "设计与优化推荐/联盟计划和口碑机制：好友推荐激励、佣金与结算、伙伴计划、made with 徽章与评价活动，并回答奖什么、付多少、先跑哪个循环。做裂变增长时使用。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 examples:
   - "Design a refer-a-friend incentive"
   - "What commission should affiliates earn?"
 examples_zh:
   - "设计一个好友推荐激励机制"
   - "联盟伙伴的佣金该给多少？"
+examples_ar:
+  - "صمم حافز إحالة صديق"
+  - "ما العمولة التي يجب أن يحصل عليها المسوّقون بالعمولة؟"
 author: Corey Haines
 version: 2.2.7
 tags:

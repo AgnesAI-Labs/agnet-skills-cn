@@ -1,5 +1,6 @@
 ---
 name: cantera
+name_ar: "Cantera"
 description: >-
   Runs Cantera homogeneous chemical reactors and evaluates ignition delay with
   mechanism provenance, conservation checks, and numerical refinement. Use for
@@ -12,17 +13,22 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cantera
 examples:
   - Use cantera for this task
   - Help me apply cantera to my current project
 name_zh: "Cantera 燃烧模拟"
+description_ar: "يشغّل مفاعلات كيميائية متجانسة في Cantera ويقيّم تأخير الإشعال مع مصدر الآلية وفحوصات الحفظ والتنقيح العددي. تُستخدم لحركية الاحتراق، أو إشعال غاز مثالي كاظم للحماء بحجم ثابت أو ضغط ثابت، أو تواريخ الحرارة، أو مقارنات تأخير الإشعال الخاصة بآلية."
 description_zh: >-
   用 Cantera 运行封闭绝热均相理想气体反应器，评估点火延迟，涵盖机理来源、守恒检查和数值细化，适用于燃烧动力学、定容或定压点火、温度历程和不同机理的点火延迟对比。
 examples_zh:
   - "用 Cantera 算一下甲烷在 1200K 下的定容绝热点火延迟"
   - "对比两个详细机理在相同工况下的点火延迟差异，并检查能量守恒"
+examples_ar:
+  - "استخدم Cantera لهذه المهمة"
+  - "ساعدني في تطبيق Cantera على مشروعي الحالي"
 ---
 
 # Cantera: homogeneous ignition calculations

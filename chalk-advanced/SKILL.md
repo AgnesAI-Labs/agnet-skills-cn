@@ -1,5 +1,6 @@
 ---
 name: chalk-advanced
+name_ar: "Chalk المتقدم"
 description: >-
   Chalk colors and styles text in the terminal with a chainable API for Node.js
   (bold, underline, 16/256/truecolor, backgrounds). Use when adding colors to
@@ -11,6 +12,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - chalk
   - cli
@@ -21,11 +23,15 @@ examples:
   - Use chalk advanced for this task
   - Help me apply chalk advanced to my current project
 name_zh: "Chalk 终端配色"
+description_ar: "Chalk يلوّن ويُنسّق النص في الطرفية بـ API قابل للتسلسل لـ Node.js (غامق، تسطير، 16/256/ألوان حقيقية، خلفيات). تُستخدم عند إضافة ألوان إلى مخرجات CLI، أو تنسيق رسائل السجل، أو تنسيق الأخطاء والتحذيرات، أو احترام --no-color وFORCE_COLOR، أو بناء أدوات مطورين بمخرجات مقروءة."
 description_zh: >-
   使用 Chalk 在 Node.js 终端中给文本加颜色、加粗和下划线，支持链式样式、256 色与真彩色，并正确处理 --no-color 和 FORCE_COLOR。
 examples_zh:
   - "给我的 CLI 测试结果输出加上绿红配色，并支持 --no-color"
   - "用 Chalk 给日志里的错误和警告加不同颜色样式"
+examples_ar:
+  - "استخدم Chalk المتقدم لهذه المهمة"
+  - "ساعدني في تطبيق Chalk المتقدم على مشروعي الحالي"
 ---
 
 # Chalk

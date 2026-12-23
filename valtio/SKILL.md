@@ -1,5 +1,6 @@
 ---
 name: valtio
+name_ar: "مكتبة Valtio لإدارة حالة React"
 description: >-
   Valtio is a proxy-based state library for React: wrap an object in proxy(),
   mutate it like plain JavaScript, and components that read it through
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - state
   - valtio
@@ -24,11 +26,15 @@ examples:
   - Use valtio for this task
   - Help me apply valtio to my current project
 name_zh: "Valtio 状态管理"
+description_ar: "Valtio مكتبة حالة قائمة على البروكسي لـ React: لفّ كائنًا في proxy()، وعدّله كـ JavaScript عادي، وستُعيد المكونات التي تقرأه عبر useSnapshot التصيير فقط للخصائص التي استخدمتها. يُستخدم عندما يطلب أحدهم «إدارة حالة React بسيطة» أو «Valtio» أو «حالة بروكسي» أو «حالة قابلة للتغيير في React» أو «بديل عن Zustand/Redux» أو «إدارة حالة بلا كود زائد». يغطي Valtio 2: حالة البروكسي، واللقطات، والاشتراكات، والحاسبات، والقيم غير المتزامنة مع خطاف use في React، وproxyMap/proxySet، وأدوات التطوير."
 description_zh: >-
   Valtio 是基于 Proxy 的 React 状态库，用 proxy() 包裹对象后可直接修改，通过 useSnapshot 读取的组件只在所用属性变化时重渲染，无需 reducer 或 action 样板代码。
 examples_zh:
   - "用 Valtio 写一个购物车状态，加减数量时只重渲染相关组件"
   - "把主题和布局偏好做成 Valtio 的 proxy 状态并支持本地持久化"
+examples_ar:
+  - "استخدم مكتبة Valtio لإدارة حالة React لهذه المهمة"
+  - "ساعدني في تطبيق مكتبة Valtio لإدارة حالة React على مشروعي الحالي"
 ---
 
 # Valtio

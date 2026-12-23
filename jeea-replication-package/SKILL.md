@@ -1,5 +1,6 @@
 ---
 name: "jeea-replication-package"
+name_ar: "حزمة التكرار — JEEA"
 description: >-
   Use when assembling the data and code replication package for a Journal of the European Economic Association (JEEA) manuscript so it clears the JEEA Data Editor's pre-acceptance verification under the DCAS standard. Builds the package and README; it does not run the analysis.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jeea
   - replication
@@ -16,10 +18,14 @@ examples:
   - Use jeea replication package for this task
   - Help me apply jeea replication package to my current project
 name_zh: "《Journal of the European Economic Association》复现包"
+description_ar: "استخدمها عند تجميع حزمة تكرار البيانات والكود لمخطوطة Journal of the European Economic Association (JEEA) بحيث تجتاز التحقق المسبق للقبول من محرر البيانات في JEEA وفق معيار DCAS. تبني الحزمة وREADME؛ ولا تجري التحليل."
 description_zh: "按 JEEA 采用的数据与代码可用性标准（DCAS）整理数据和代码复现包及 README，涵盖数据文档、计算步骤和可一键复现的脚本，以通过数据编辑在录用前的核验。"
 examples_zh:
   - "把 JEEA 论文的数据和代码整理成能通过数据编辑核验的复现包"
   - "这篇论文的复现包 README 该怎么写才能满足 JEEA 的 DCAS 要求"
+examples_ar:
+  - "استخدم حزمة التكرار — JEEA لهذه المهمة"
+  - "ساعدني في تطبيق حزمة التكرار — JEEA على مشروعي الحالي"
 ---
 
 # Replication Package (jeea-replication-package)

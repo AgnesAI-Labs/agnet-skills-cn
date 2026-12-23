@@ -1,17 +1,23 @@
 ---
 name: azure-ai-voicelive-ts
+name_ar: "Azure AI Voice Live (TS)"
 name_zh: "Azure 实时语音 TS"
+description_ar: "Azure AI Voice Live SDK لـ JavaScript/TypeScript. يبني تطبيقات AI صوتية فورية باتصال WebSocket ثنائي الاتجاه. يُستخدم للمساعدات الصوتية وAI المحادثي وتحويل الكلام إلى كلام الفوري والمحادثات المدعومة صوتيًا في Node.js أو المتصفح. التشغيلات: «voice live» و«real-time voice» و«VoiceLiveClient» و«VoiceLiveSession» و«voice assistant TypeScript» و«bidirectional audio» و«speech-to-speech JavaScript»."
 description: "Azure AI Voice Live SDK for JavaScript/TypeScript. Build real-time voice AI applications with bidirectional WebSocket communication. Use for voice assistants, conversational AI, real-time speech-to-speech, and voice-enabled chatbots in Node.js or browser environments. Triggers: \"voice live\", \"real-time voice\", \"VoiceLiveClient\", \"VoiceLiveSession\", \"voice assistant TypeScript\", \"bidirectional audio\", \"speech-to-speech JavaScript\"."
 description_zh: "Azure AI Voice Live JavaScript/TypeScript SDK：基于双向 WebSocket 构建实时语音 AI 应用，适用于 Node.js 和浏览器环境。需要实时语音助手或语音互译时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Build a voice chatbot in TypeScript"
   - "Stream bidirectional audio in the browser"
 examples_zh:
   - "用 TypeScript 做一个语音聊天机器人"
   - "在浏览器里做双向音频流"
+examples_ar:
+  - "ابنِ روبوت محادثة صوتيًا في TypeScript"
+  - "ابث صوتًا ثنائي الاتجاه في المتصفح"
 author: Microsoft
 version: 1.0.0
 tags:

@@ -1,5 +1,6 @@
 ---
 name: contact-hunter
+name_ar: "صائد جهات الاتصال"
 description: >-
   Search and extract contact information for people or companies including
   names, phone numbers, emails, job titles, and LinkedIn profiles. Aggregates
@@ -12,6 +13,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - contact
   - hunter
@@ -19,11 +21,15 @@ examples:
   - Use contact hunter for this task
   - Help me apply contact hunter to my current project
 name_zh: "联系人信息查找"
+description_ar: "ابحث واستخرج معلومات الاتصال للأشخاص أو الشركات بما في ذلك الأسماء وأرقام الهواتف وعناوين البريد الإلكتروني والمسميات الوظيفية وملفات LinkedIn. يجمع البيانات من مصادر متعددة ويوفر تفاصيل اتصال مُثراة. استخدمه عندما يحتاج المستخدمون إلى إيجاد معلومات الاتصال أو بناء قوائم عملاء محتملين أو إثراء بيانات الاتصال الحالية."
 description_zh: >-
   从多个公开来源搜索并补充个人或公司的联系方式，包括姓名、电话、邮箱、职位和 LinkedIn 资料，并附完整来源标注。
 examples_zh:
   - "帮我找一下这家公司 CTO 的邮箱和 LinkedIn"
   - "把这批潜在客户名单补全联系人和职位信息"
+examples_ar:
+  - "استخدم صائد جهات الاتصال لهذه المهمة"
+  - "ساعدني في تطبيق صائد جهات الاتصال على مشروعي الحالي"
 ---
 
 # Contact Hunter

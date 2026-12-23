@@ -1,5 +1,6 @@
 ---
 name: "sf-literature-positioning"
+name_ar: "تحديد موقع الأدبيات لمجلة Social Forces"
 description: >-
   Use when positioning a Social Forces (SF) manuscript against the literature so it reads as a contribution to a general social-science audience. Because SF caps the manuscript at 10,000 words including the reference list, positioning must be sharp and economical. Stakes the contribution; it does not write the lit review.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - sf
   - literature
@@ -16,10 +18,14 @@ examples:
   - Use sf literature positioning for this task
   - Help me apply sf literature positioning to my current project
 name_zh: "《Social Forces》文献定位"
+description_ar: "يُستخدم عند تحديد موقع مخطوطة Social Forces (SF) إزاء الأدبيات بحيث تُقرأ كمساهمة لجمهور عام في العلوم الاجتماعية. ولأن SF تحدّ المخطوطة عند 10,000 كلمة شاملة قائمة المراجع، يجب أن يكون التحديد دقيقًا ومقتصدًا. يبلور المساهمة ولا يكتب مراجعة الأدبيات."
 description_zh: "帮助《Social Forces》稿件面向广泛社会科学读者做紧凑的文献定位，在含参考文献1万字上限内凸显对学科整体而非狭窄领域的贡献。"
 examples_zh:
   - "这篇《社会力量》稿件的文献综述太散，怎么在1万字限制内做出精准定位？"
   - "帮我梳理 Social Forces 稿件的文献贡献陈述，突出对广泛社会科学读者的意义"
+examples_ar:
+  - "استخدم تحديد موقع الأدبيات لمجلة Social Forces لهذه المهمة"
+  - "ساعدني في تطبيق تحديد موقع الأدبيات لمجلة Social Forces على مشروعي الحالي"
 ---
 
 # Literature Positioning (sf-literature-positioning)

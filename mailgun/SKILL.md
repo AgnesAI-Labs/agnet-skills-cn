@@ -1,5 +1,6 @@
 ---
 name: mailgun
+name_ar: "Mailgun"
 description: >-
   Mailgun is an email API for sending, receiving and tracking transactional and
   bulk email. Use when a user asks to send email through Mailgun, send batch
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
+category_name_ar: "إنتاجية المكتب"
 tags:
   - mailgun
   - email
@@ -22,11 +24,15 @@ examples:
   - Use mailgun for this task
   - Help me apply mailgun to my current project
 name_zh: "Mailgun 邮件 API"
+description_ar: "Mailgun هو API بريد إلكتروني لإرسال وتلقي وتتبع البريد التعاملي والجماعي. استخدمه عندما يطلب المستخدم إرسال بريد عبر Mailgun أو إرسال رسائل جماعية بمتغيرات لكل مستلم أو إعداد مسارات واردة أو التحقق من عناوين البريد الإلكتروني أو التحقق من خطافات Mailgun لحدث التسليم أو الفتح أو النقر أو الارتداد."
 description_zh: >-
   使用 Mailgun 发送、接收和追踪事务性及批量邮件，涵盖收件人变量批量发送、入站路由、邮箱地址校验，以及送达、打开、点击和退信 Webhook 验签。
 examples_zh:
   - "在 Node 应用里用 Mailgun 给订单发货后发一封通知邮件"
   - "配置 Mailgun 入站路由，把收到的邮件转发到我的接口"
+examples_ar:
+  - "استخدم Mailgun لهذه المهمة"
+  - "ساعدني في تطبيق Mailgun على مشروعي الحالي"
 ---
 
 # Mailgun

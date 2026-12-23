@@ -1,5 +1,6 @@
 ---
 name: "aaag-review-process"
+name_ar: "عملية المراجعة AAAG"
 description: >-
   Use when you need to understand how the Annals of the American Association of Geographers evaluates a manuscript — double-anonymous review routed through a subject editor by area, 1-3 referees (one being the editor or designate), decision categories, and what desk-rejects a paper. Sets expectations; it does not write the paper or the response letter.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - aaag
   - review
@@ -16,10 +18,14 @@ examples:
   - Use aaag review process for this task
   - Help me apply aaag review process to my current project
 name_zh: "《Annals of the American Association of Geographers》审稿流程"
+description_ar: "يُستخدم عند الحاجة إلى فهم كيفية تقييم Annals of the American Association of Geographers للمخطوطة — مراجعة مزدوجة مجهولة الهوية عبر محرر مسؤول حسب المجال، و1-3 محكّمين (أحدهم المحرر أو من ينيبه)، وفئات القرار، وما الذي يُرفض به البحث سريعًا (desk reject). يضع التوقعات؛ ولا يكتب الورقة أو خطاب الرد."
 description_zh: "说明《Annals of the American Association of Geographers》如何评审稿件：按四个领域分派学科编辑、双匿名评审、1–3 位审稿人（其中一位为编辑或其代表）、决定类别以及哪些情况会被直接拒稿。适合投稿前预判审稿意见或解释决定信。"
 examples_zh:
   - "投稿 Annals 前想了解一下它的双匿名审稿流程和 desk reject 的常见原因"
   - "我这篇稿子应该选 Annals 的哪个领域，审稿人和决定流程会有什么不同？"
+examples_ar:
+  - "استخدم عملية المراجعة AAAG لهذه المهمة"
+  - "ساعدني في تطبيق عملية المراجعة AAAG على مشروعي الحالي"
 ---
 
 # Review Process (aaag-review-process)

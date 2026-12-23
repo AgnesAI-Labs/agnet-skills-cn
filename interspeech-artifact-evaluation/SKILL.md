@@ -1,5 +1,6 @@
 ---
 name: "interspeech-artifact-evaluation"
+name_ar: "تقييم مواد INTERSPEECH"
 description: >-
   Use when packaging code, models, and audio artifacts for an INTERSPEECH paper — anonymous demo pages and sample audio during double-blind review, public release at camera-ready, checkpoint and recipe distribution, voice-data licensing and speaker-consent hygiene, and the ethics of releasing synthesis or cloning systems.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - interspeech
   - artifact
@@ -16,10 +18,14 @@ examples:
   - Use interspeech artifact evaluation for this task
   - Help me apply interspeech artifact evaluation to my current project
 name_zh: "INTERSPEECH 产物评估"
+description_ar: "استخدمه عند تجهيز الشيفرة والنماذج ومواد الصوت لورقة INTERSPEECH — صفحات عرض توضيحية مجهولة الهوية وعينات صوتية أثناء المراجعة المزدوجة التعمية، والإصدار العام عند النسخة النهائية (camera-ready)، وتوزيع نقاط التحقق والوصفات، ونظافة ترخيص بيانات الصوت وموافقة المتحدثين، وأخلاقيات إصدار أنظمة التوليف أو الاستنساخ."
 description_zh: "为 INTERSPEECH 论文打包代码、模型和音频产物：评审期提供匿名演示页与样例音频，最终版公开释放，分发检查点与训练配方，并处理语音数据许可、说话人同意以及合成与克隆系统的伦理问题。"
 examples_zh:
   - "我的 INTERSPEECH 语音合成论文要准备匿名 demo 页和样例音频，怎么打包？"
   - "INTERSPEECH 录用后要公开模型和音频数据，授权和说话人同意要注意什么？"
+examples_ar:
+  - "استخدم تقييم مواد INTERSPEECH لهذه المهمة"
+  - "ساعدني في تطبيق تقييم مواد INTERSPEECH على مشروعي الحالي"
 ---
 
 # INTERSPEECH Artifact Evaluation

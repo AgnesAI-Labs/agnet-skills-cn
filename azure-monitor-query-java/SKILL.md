@@ -1,6 +1,8 @@
 ---
 name: azure-monitor-query-java
+name_ar: "Azure Monitor Query (Java)"
 name_zh: "Monitor 查询 Java"
+description_ar: "Azure Monitor Query SDK لـ Java. نفّذ استعلامات Kusto على مساحات عمل Log Analytics واستعلم عن مقاييس موارد Azure. التشغيلات: «LogsQueryClient java» و«MetricsQueryClient java» و«kusto query java» و«log analytics java» و«azure monitor query java». ملاحظة: هذه الحزمة مهجورة. رحّل إلى azure-monitor-query-logs وazure-monitor-query-metrics."
 description: |-
   Azure Monitor Query SDK for Java. Execute Kusto queries against Log Analytics workspaces and query metrics from Azure resources.
   Triggers: "LogsQueryClient java", "MetricsQueryClient java", "kusto query java", "log analytics java", "azure monitor query java".
@@ -9,12 +11,16 @@ description_zh: "Azure Monitor Query Java SDK：对 Log Analytics 工作区执�
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 examples:
   - "Query Log Analytics from Java"
   - "Fetch metrics for this VM"
 examples_zh:
   - "在 Java 里查 Log Analytics"
   - "拉取这台虚拟机的指标"
+examples_ar:
+  - "استعلم عن Log Analytics من Java"
+  - "اجلب مقاييس هذا VM"
 author: Microsoft
 version: 1.0.0
 tags:

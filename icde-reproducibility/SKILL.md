@@ -1,5 +1,6 @@
 ---
 name: "icde-reproducibility"
+name_ar: "قابلية استنساخ ICDE"
 description: >-
   Use when strengthening reproducibility evidence for an IEEE ICDE data-engineering paper: pinning hardware, storage devices, software versions, datasets and workload generators, seeds, and variance protocol; ensuring baseline-tuning fairness; tracing figures to raw logs; and packaging supplemental material whose availability ICDE scores.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - icde
   - reproducibility
@@ -15,10 +17,14 @@ examples:
   - Use icde reproducibility for this task
   - Help me apply icde reproducibility to my current project
 name_zh: "ICDE 可复现性"
+description_ar: "استخدمه عند تقوية أدلة قابلية الاستنساخ لورقة هندسة بيانات في IEEE ICDE: تثبيت العتاد وأجهزة التخزين وإصدارات البرمجيات ومجموعات البيانات ومولّدات أحمال العمل والبذور وبروتوكول التباين؛ وضمان نزاهة ضبط خطوط الأساس؛ وتتبع الأشكال إلى السجلات الخام؛ وتعبئة مواد تكميلية يُقيّم ICDE توفرها."
 description_zh: "强化 IEEE ICDE 数据工程论文的可复现证据：固定硬件、存储设备、软件版本、数据集与工作负载生成器、随机种子和方差协议，保证基线调优公平，把图表追溯到原始日志，并打包成 ICDE 会评分的补充材料。"
 examples_zh:
   - "ICDE 审稿人问到我的环境配置，帮我把 CPU、NVMe、内核和数据库版本整理清楚"
   - "帮我把论文里的性能图追溯到实验日志，做成可复现的补充材料"
+examples_ar:
+  - "استخدم قابلية استنساخ ICDE لهذه المهمة"
+  - "ساعدني في تطبيق قابلية استنساخ ICDE على مشروعي الحالي"
 ---
 
 # ICDE Reproducibility

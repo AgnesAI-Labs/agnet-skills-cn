@@ -1,5 +1,6 @@
 ---
 name: quiz-maker
+name_ar: "منشئ الاختبارات"
 description: >-
   Create multiple choice, true/false, fill-in-blank, matching quizzes.
   Auto-generate plausible distractors. Instant grading with explanations.
@@ -9,6 +10,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - quiz
   - maker
@@ -16,11 +18,15 @@ examples:
   - Use quiz maker for this task
   - Help me apply quiz maker to my current project
 name_zh: "测验题生成"
+description_ar: "أنشئ اختبارات اختيار من متعدد، وصحيح/خطأ، وملء الفراغ، ومطابقة. توليد مشتتات معقولة تلقائيًا. تصحيح فوري مع تفسيرات."
 description_zh: >-
   生成单选、多选、判断、填空和匹配题等测验，自动设计合理的干扰项，并提供即时评分与逐题答案解析。
 examples_zh:
   - "根据这篇关于光合作用的文章出一套 10 道题的随堂测验，附答案解析"
   - "给我做一份英语不规则动词的填空和匹配练习，带评分标准"
+examples_ar:
+  - "استخدم منشئ الاختبارات لهذه المهمة"
+  - "ساعدني في تطبيق منشئ الاختبارات على مشروعي الحالي"
 ---
 
 # Quiz Maker

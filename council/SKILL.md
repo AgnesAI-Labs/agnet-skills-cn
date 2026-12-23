@@ -1,17 +1,23 @@
 ---
 name: council
+name_ar: "المجلس"
 name_zh: "四声部决策会"
+description_ar: "يجمع مجلساً من أربعة أصوات للقرارات الغامضة والمقايضات وقرارات المتابعة/التوقف. استخدمه عندما توجد مسارات صالحة متعددة وتحتاج إلى اعتراض منظم قبل الاختيار."
 description: 曖昧な決定、トレードオフ、ゴー/ノーゴーの判断のために4つの声のカウンシルを召集します。複数の有効なパスが存在し、選択前に構造化された異議が必要な場合に使用します。
 description_zh: "为模糊决策、权衡取舍和是否拍板召集四声部议会：当前语境的 Claude、怀疑论者、现实主义者与批评家四个子代理。存在多条可行路径、需要结构化异见后再选时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Convene the council on this decision"
   - "Weigh the trade-offs before we commit"
 examples_zh:
   - "为这个决定开一次决策会"
   - "拍板之前先把利弊辩一辩"
+examples_ar:
+  - "اجمع المجلس حول هذا القرار"
+  - "زِن المقايضات قبل أن نلتزم"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

@@ -1,5 +1,6 @@
 ---
 name: "fast-experiments"
+name_ar: "تجارب FAST"
 description: >-
   Use when designing or auditing a USENIX FAST storage evaluation, covering real devices and firmware, device-state control (aging, preconditioning, fill, TRIM), standard workloads and traces (SNIA IOTTA, YCSB, filebench, fio), write amplification, tail latency, endurance and wear, crash-consistency testing, fair baselines, and matching the metric to the shape of each storage claim.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - fast
   - experiments
@@ -15,10 +17,14 @@ examples:
   - Use fast experiments for this task
   - Help me apply fast experiments to my current project
 name_zh: "FAST 实验设计"
+description_ar: "استخدم عند تصميم أو تدقيق تقييم تخزين لـ USENIX FAST، ويغطي الأجهزة الثابتة والبرمجيات الداخلية، والتحكم بحالة الجهاز (التعتيق، التهيئة المسبقة، الملء، TRIM)، وأحمال العمل الشائعة والآثار (SNIA IOTTA، YCSB، filebench، fio)، وتضخيم الكتابة، وزمن الذيل، والتحمل والبلى، واختبار اتساق الأعطال، وخطوط الأساس العادلة، ومطابقة المقياس لشكل كل ادعاء تخزيني."
 description_zh: "设计或审查 FAST 存储评估：真实设备与固件、设备状态控制（老化、预处理、填充、TRIM）、标准工作负载与 trace（SNIA IOTTA、YCSB、filebench、fio）、写放大、尾延迟、耐久磨损、崩溃一致性测试与公平基线。"
 examples_zh:
   - "FAST 审稿人嫌我用新盘跑吞吐，存储实验该怎么重新设计？"
   - "如何测试 SSD 的写放大和尾延迟，基线要不要调优？"
+examples_ar:
+  - "استخدم تجارب FAST لهذه المهمة"
+  - "ساعدني في تطبيق تجارب FAST على مشروعي الحالي"
 ---
 
 # FAST Experiments

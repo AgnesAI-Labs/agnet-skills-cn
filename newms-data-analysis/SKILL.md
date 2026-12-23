@@ -1,5 +1,6 @@
 ---
 name: "newms-data-analysis"
+name_ar: "تحليل البيانات في NM&S"
 description: >-
   Use when conducting and reporting the analysis of a New Media & Society (NM&S) manuscript across qualitative, content/discourse, computational, and mixed methods — making inference transparent and defensible on each tradition's own terms. Strengthens analysis and reporting; it does not collect data.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - newms
   - data
@@ -16,10 +18,14 @@ examples:
   - Use newms data analysis for this task
   - Help me apply newms data analysis to my current project
 name_zh: "《New Media & Society》数据分析"
+description_ar: "استخدمه عند إجراء وتقرير تحليل مخطوطة New Media & Society (NM&S) عبر المناهج النوعية والمحتوى/الخطاب والحسابية والمختلطة — جعل الاستدلال شفافًا وقابلًا للدفاع وفق شروط كل تقليد. يقوّي التحليل والتقرير؛ ولا يجمع البيانات."
 description_zh: "指导并规范《New Media & Society》稿件的分析报告，覆盖质性访谈与民族志、内容/话语分析、计算方法与混合方法。重点是在每种方法自身标准下做到推断透明、可信、可靠，并如实报告不确定性与局限；只强化分析与报告，不涉及数据收集。"
 examples_zh:
   - "审稿人问我质性编码的可靠性怎么证明，按 NM&S 标准该怎么报告？"
   - "我的计算分析和访谈结论有点对不上，帮我理清推断和局限怎么写"
+examples_ar:
+  - "استخدم تحليل البيانات في NM&S لهذه المهمة"
+  - "ساعدني في تطبيق تحليل البيانات في NM&S على مشروعي الحالي"
 ---
 
 # Data & Analysis (newms-data-analysis)

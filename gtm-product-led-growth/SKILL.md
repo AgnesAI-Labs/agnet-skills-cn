@@ -1,17 +1,23 @@
 ---
 name: gtm-product-led-growth
+name_ar: "النمو المدفوع بالمنتج"
 name_zh: "产品驱动增长"
+description_ar: "ابنِ أنشطة الاستحواذ والتوسع بالخدمة الذاتية. استخدمه عند الاختيار بين PLG والقيادة بالمبيعات، أو تحسين التنشيط، أو دفع تحويل freemium، أو بناء معادلات النمو، أو إدراك أن تعقيد المنتج يتطلب لمسة بشرية. يتضمن الاختبار الموازي الذي فاز فيه البيع القيادي (sales-led) بـ 10x في الإيرادات."
 description: Build self-serve acquisition and expansion motions. Use when deciding PLG vs sales-led, optimizing activation, driving freemium conversion, building growth equations, or recognizing when product complexity demands human touch. Includes the parallel test where sales-led won 10x on revenue.
 description_zh: "构建自助式获客与扩张机制：PLG 还是销售驱动的判断、激活优化、免费转付费、增长公式，以及产品复杂到需要人工介入时的识别（含销售驱动收入 10 倍于 PLG 的平行测试）。做增长机制时使用。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 examples:
   - "Is PLG right for our product?"
   - "Improve free-to-paid conversion"
 examples_zh:
   - "我们的产品适合 PLG 吗？"
   - "把免费转付费的转化做上去"
+examples_ar:
+  - "هل PLG مناسب لمنتجنا؟"
+  - "حسّن التحويل من المجاني إلى المدفوع"
 author: "Smit Patel (https://linkedin.com/in/smitkpatel)"
 version: 1.0.0
 tags:

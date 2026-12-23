@@ -1,5 +1,6 @@
 ---
 name: "analyzing-windows-shellbag-artifacts"
+name_ar: "تحليل آثار Windows Shellbag"
 description: >-
   Analyze Windows Shellbag (BagMRU) registry artifacts with SBECmd and Shellbags Explorer to reconstruct folder browsing activity and prove user interaction with directories, including removable media and network shares, even after the folders are deleted. Use when reconstructing a user's folder access history or proving access to a since-removed directory in DFIR work.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - windows
   - shellbag
@@ -16,10 +18,14 @@ examples:
   - Use analyzing windows shellbag artifacts for this task
   - Help me apply analyzing windows shellbag artifacts to my current project
 name_zh: "Windows Shellbag 痕迹分析"
+description_ar: "يحلل آثار سجل Windows Shellbag (BagMRU) باستخدام SBECmd وShellbags Explorer لإعادة بناء نشاط تصفح المجلدات وإثبات تفاعل المستخدم مع الأدلة، بما في ذلك الوسائط القابلة للإزالة ومشاركات الشبكة، حتى بعد حذف المجلدات. يُستخدم عند إعادة بناء سجل وصول المستخدم إلى المجلدات أو إثبات الوصول إلى دليل أُزيل لاحقًا في أعمال DFIR."
 description_zh: "用 SBECmd 和 Shellbags Explorer 分析 Windows Shellbag（BagMRU）注册表痕迹，还原用户在资源管理器中浏览过的文件夹，包括已删除的目录、移动介质和网络共享，证明用户对特定目录的访问行为。"
 examples_zh:
   - "分析这个用户的 Shellbag 记录，看看他浏览过哪些移动硬盘和网络共享目录"
   - "用 SBECmd 解析 NTUSER.DAT 的 BagMRU，证明该用户访问过已删除的文件夹"
+examples_ar:
+  - "استخدم تحليل آثار Windows Shellbag لهذه المهمة"
+  - "ساعدني في تطبيق تحليل آثار Windows Shellbag على مشروعي الحالي"
 ---
 
 # Analyzing Windows Shellbag Artifacts

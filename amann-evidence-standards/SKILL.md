@@ -1,5 +1,6 @@
 ---
 name: "amann-evidence-standards"
+name_ar: "معايير الأدلة Annals"
 description: >-
   Use when appraising the cumulative evidence and ensuring balance in an Academy of Management Annals (Annals) review — weighing conflicting findings by credibility, steelmanning rival schools, and handling the author's own work even-handedly. Audits evidence quality and fairness; it does not design the framework (amann-organizing-framework) or build exhibits (amann-tables-figures).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - amann
   - evidence
@@ -16,10 +18,14 @@ examples:
   - Use amann evidence standards for this task
   - Help me apply amann evidence standards to my current project
 name_zh: "《Academy of Management Annals》证据标准"
+description_ar: "يُستخدم عند تقييم الأدلة التراكمية وضمان التوازن في مراجعة Academy of Management Annals (Annals) — وزن النتائج المتضاربة حسب المصداقية، وتقوية المدارس المنافسة، والتعامل المنصف مع عمل المؤلف نفسه. يدقّق جودة الأدلة والإنصاف؛ ولا يصمّم الإطار (amann-organizing-framework) أو يبني المعروضات (amann-tables-figures)."
 description_zh: "在年鉴综述中评估累积证据并保持平衡：按可信度权衡相互矛盾的发现、公平呈现竞争学派的主张、客观处理作者自己的研究，判断哪些文献该纳入、哪些该取舍。"
 examples_zh:
   - "这个领域有两派结论相反的研究，帮我按 Annals 的标准权衡并说明取舍"
   - "我自己也在这个领域发过文章，怎么在综述里公平处理不显得自吹"
+examples_ar:
+  - "استخدم معايير الأدلة Annals لهذه المهمة"
+  - "ساعدني في تطبيق معايير الأدلة Annals على مشروعي الحالي"
 ---
 
 # Evidence Standards — Appraisal & Balance (amann-evidence-standards)

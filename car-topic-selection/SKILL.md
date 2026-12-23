@@ -1,5 +1,6 @@
 ---
 name: "car-topic-selection"
+name_ar: "اختيار موضوع CAR"
 description: >-
   Use when choosing or sharpening a research question for a Contemporary Accounting Research (CAR) manuscript — testing fit with CAR's deliberately method-agnostic, all-topic-areas accounting scope and picking the research tradition (archival, experimental, analytical, field, qualitative) that the question demands.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - car
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use car topic selection for this task
   - Help me apply car topic selection to my current project
 name_zh: "《Contemporary Accounting Research》选题定位"
+description_ar: "تُستخدم عند اختيار أو شحذ سؤال بحثي لمخطوطة Contemporary Accounting Research (CAR) — اختبار الملاءمة مع نطاق CAR المحاسبي المحايد للمنهج عمدًا والشامل لكل الموضوعات، واختيار التقليد البحثي (أرشيفي، تجريبي، تحليلي، ميداني، نوعي) الذي يتطلبه السؤال."
 description_zh: "为 Contemporary Accounting Research 稿件选择或打磨会计研究问题，测试其与 CAR 不设方法门槛、覆盖全会计主题的范围是否契合，并确定档案、实验、分析、田野或定性等研究传统。"
 examples_zh:
   - "我这个会计现象适不适合投 CAR，该用哪种研究传统？"
   - "帮我把一个宽泛的数据集问题收窄成 CAR 认可的研究问题"
+examples_ar:
+  - "استخدم اختيار موضوع CAR لهذه المهمة"
+  - "ساعدني في تطبيق اختيار موضوع CAR على مشروعي الحالي"
 ---
 
 # Topic Selection & CAR Fit (car-topic-selection)

@@ -1,5 +1,6 @@
 ---
 name: "hri-artifact-evaluation"
+name_ar: "تقييم مواد HRI"
 description: >-
   Use when packaging the artifacts of an accepted ACM/IEEE HRI paper — code, robot behaviors, de-identified data, and study materials — for openness and any ACM badges the edition offers, while being honest about the limits of reproducing an embodied human-subjects study.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - hri
   - artifact
@@ -16,10 +18,14 @@ examples:
   - Use hri artifact evaluation for this task
   - Help me apply hri artifact evaluation to my current project
 name_zh: "ACM/IEEE HRI 产物评估"
+description_ar: "استخدمه عند تعبئة مواد ورقة مقبولة في ACM/IEEE HRI — الكود وسلوكيات الروبوت والبيانات منزوعة الهوية ومواد الدراسة — للانفتاح وأي شارات ACM توفرها الطبعة، مع الصدق بشأن حدود استنساخ دراسة بشرية مجسّدة."
 description_zh: "为录用后的 ACM/IEEE HRI 论文整理代码、机器人行为、去标识化数据和实验材料，提升开放性与可核查性，并如实说明具身人类被试研究在复现上的限度；若该届设有 ACM 徽章则按相应要求申报。"
 examples_zh:
   - "HRI 论文录用了，帮我整理机器人行为配置和去标识化的实验材料准备公开"
   - "HRI 的 artifact 评估没有统一流程，我要怎么打包才诚实又有可信度？"
+examples_ar:
+  - "استخدم تقييم مواد HRI لهذه المهمة"
+  - "ساعدني في تطبيق تقييم مواد HRI على مشروعي الحالي"
 ---
 
 # HRI Artifact Evaluation

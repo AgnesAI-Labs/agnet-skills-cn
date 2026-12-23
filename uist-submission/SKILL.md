@@ -1,5 +1,6 @@
 ---
 name: "uist-submission"
+name_ar: "تقديم UIST"
 description: >-
   Use when performing the final pre-upload audit of a UIST paper in PCS — the abstract-then-paper deadline pair, 10-page/5-page two-column limits with desk-reject enforcement, anonymous acmart options, video-figure and supplementary uploads, the prior-work overlap rule, and deadline-week sequencing.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - uist
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use uist submission for this task
   - Help me apply uist submission to my current project
 name_zh: "ACM UIST 投稿检查"
+description_ar: "يُستخدم عند إجراء التدقيق النهائي قبل الرفع لورقة UIST في PCS — زوج موعدي الملخص ثم الورقة، وحدود 10 صفحات/5 صفحات بعمودين مع تنفيذ الرفض الإداري، وخيارات acmart المجهولة، ورفع فيديو الشكل والمواد التكميلية، وقاعدة تداخل الأعمال السابقة، وترتيب العمل في أسبوع الموعد."
 description_zh: "在 PCS 上传前做 UIST 终检：摘要与论文两段截止时间、双栏 10 页或 5 页的页数限制及桌拒执行、匿名 acmart 选项、视频图与补充材料上传、与已有工作的重叠规则，以及截稿周的执行顺序。"
 examples_zh:
   - "UIST 截稿前帮我核对摘要、页数限制和匿名 acmart 选项"
   - "既有论文和 UIST 稿件有重叠，这个 prior-work overlap 规则怎么算？"
+examples_ar:
+  - "استخدم تقديم UIST لهذه المهمة"
+  - "ساعدني في تطبيق تقديم UIST على مشروعي الحالي"
 ---
 
 # UIST Submission

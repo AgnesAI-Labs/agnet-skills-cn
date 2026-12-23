@@ -1,5 +1,6 @@
 ---
 name: huggingface-accelerate
+name_ar: "Accelerate من Hugging Face"
 description: >-
   Simplest distributed training API. 4 lines to add distributed support to any
   PyTorch script. Unified API for DeepSpeed/FSDP/Megatron/DDP. Automatic device
@@ -11,6 +12,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - distributed training
   - huggingface
@@ -22,11 +24,15 @@ examples:
   - Use huggingface accelerate for this task
   - Help me apply huggingface accelerate to my current project
 name_zh: "Accelerate 分布式训练"
+description_ar: "أبسط واجهة API للتدريب الموزع. 4 أسطر لإضافة دعم التدريب الموزع إلى أي سكربت PyTorch. واجهة API موحدة لـ DeepSpeed/FSDP/Megatron/DDP. توزيع تلقائي للأجهزة، ودقة مختلطة (FP16/BF16/FP8). إعداد تفاعلي، وأمر تشغيل واحد. معيار منظومة HuggingFace."
 description_zh: >-
   Hugging Face Accelerate 用极少代码为 PyTorch 脚本加上分布式训练支持，统一封装 DeepSpeed、FSDP、Megatron 与 DDP，提供自动设备放置、混合精度和梯度累积，适合从单卡扩展到多卡。
 examples_zh:
   - "帮我把这个单卡 PyTorch 训练脚本改成 Accelerate 多卡启动"
   - "用 Accelerate 开启 BF16 混合精度和梯度累积，等效 batch size 调到 64"
+examples_ar:
+  - "استخدم Accelerate من Hugging Face لهذه المهمة"
+  - "ساعدني في تطبيق Accelerate من Hugging Face على مشروعي الحالي"
 ---
 
 # HuggingFace Accelerate - Unified Distributed Training

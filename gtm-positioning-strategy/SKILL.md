@@ -1,17 +1,23 @@
 ---
 name: gtm-positioning-strategy
+name_ar: "استراتيجية التموضع"
 name_zh: "市场定位策略"
+description_ar: "اعثر على موقع سوقي قابل للدفاع وامتلكه. استخدمه عندما تشبه الرسائل المنافسين، أو يكون التحويل ضعيفًا رغم الوعي، أو عند إعادة تموضع منتج، أو اختبار ادعاءات التموضع. يتضمن منهجية النشر Crawl-Walk-Run والكلمة التي غيّرت تقدم صفقات المؤسسات."
 description: Find and own a defensible market position. Use when messaging sounds like competitors, conversion is weak despite awareness, repositioning a product, or testing positioning claims. Includes Crawl-Walk-Run rollout methodology and the word change that improved enterprise deal progression.
 description_zh: "找到并守住可防守的市场定位：让话术与竞品拉开差距、弱转化下的重定位、宣称的可测验证，含 Crawl-Walk-Run 推进法。定位听起来像对手或转化乏力时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Our messaging sounds like competitors"
   - "Test whether this positioning resonates"
 examples_zh:
   - "我们的话术和竞品太像了"
   - "验证一下这个定位主张有没有共鸣"
+examples_ar:
+  - "رسائلنا تشبه المنافسين"
+  - "اختبر ما إذا كان هذا التموضع يلقى صدى"
 author: "Smit Patel (https://linkedin.com/in/smitkpatel)"
 version: 1.0.0
 tags:

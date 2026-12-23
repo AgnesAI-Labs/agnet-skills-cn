@@ -1,17 +1,23 @@
 ---
 name: csharp-testing
+name_ar: "اختبار C# و.NET"
 name_zh: "C# 测试模式"
+description_ar: "أنماط اختبار C# و.NET باستخدام xUnit وFluentAssertions والتزييف الوهمي (mocking) واختبارات التكامل وتنظيم الاختبارات وفق أفضل الممارسات."
 description: "xUnit、FluentAssertions、モッキング、統合テスト、テスト組織のベストプラクティスを使用したC#と.NETのテストパターン。"
 description_zh: "C#/.NET 测试模式：xUnit、FluentAssertions、Mock、集成测试与测试组织的最佳实践。给 .NET 应用写测试时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Write xUnit tests for this service"
   - "Set up mocking for our integration tests"
 examples_zh:
   - "给这个服务写 xUnit 测试"
   - "给集成测试配一套 Mock"
+examples_ar:
+  - "اكتب اختبارات xUnit لهذه الخدمة"
+  - "أعدّ التزييف الوهمي لاختبارات التكامل لدينا"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

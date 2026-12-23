@@ -1,5 +1,6 @@
 ---
 name: "performing-insider-threat-investigation"
+name_ar: "التحقيق في تهديدات المطلعين"
 description: >-
   'Investigates insider threat incidents involving employees, contractors, or trusted partners who misuse authorized access to steal data, sabotage systems, or violate security policies, combining digital forensics, user behavior analytics, and HR/legal coordination to build an evidence-based case. Use when DLP alerts flag large data transfers to personal cloud storage or USB devices, when UBA detects anomalous access patterns for a user account, or when investigating employee data theft, privilege misuse, or internal threat detection requests. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - insider
   - threat
@@ -16,10 +18,14 @@ examples:
   - Use performing insider threat investigation for this task
   - Help me apply performing insider threat investigation to my current project
 name_zh: "内部威胁调查"
+description_ar: "يحقّق في حوادث تهديد المطلعين التي تشمل الموظفين أو المتعاقدين أو الشركاء الموثوقين الذين يسيئون استخدام الوصول المصرّح به لسرقة البيانات أو تخريب الأنظمة أو انتهاك سياسات الأمان، بدمج الأدلة الجنائية الرقمية وتحليلات سلوك المستخدمين والتنسيق مع HR/القانونية لبناء قضية قائمة على الأدلة. استخدمه عندما تُظهر تنبيهات DLP نقل بيانات كبيرًا إلى تخزين سحابي شخصي أو أجهزة USB، أو عندما تكتشف UBA أنماط وصول شاذة لحساب مستخدم، أو عند التحقيق في سرقة بيانات موظفين أو إساءة استخدام الصلاحيات أو طلبات كشف التهديدات الداخلية."
 description_zh: "针对员工、承包商或可信伙伴滥用授权访问窃取数据、破坏系统或违反安全策略的事件，结合数字取证、用户行为分析与 HR/法务协同，基于 DLP 告警和 UBA 异常构建证据链。"
 examples_zh:
   - "DLP 报警说有人往个人云盘传了大量文件，帮我做一起内部威胁调查"
   - "一名离职员工疑似带走专有资料，结合 UBA 和终端日志梳理证据"
+examples_ar:
+  - "استخدم التحقيق في تهديدات المطلعين لهذه المهمة"
+  - "ساعدني في تطبيق التحقيق في تهديدات المطلعين على مشروعي الحالي"
 ---
 
 # Performing Insider Threat Investigation

@@ -1,5 +1,6 @@
 ---
 name: risk-management-specialist
+name_ar: "أخصائي إدارة المخاطر"
 description: >-
   Use for ISO 14971 medical device risk management: hazard analysis, FMEA, fault
   trees, risk controls, benefit-risk or residual risk. Runs fmea_analyzer.py and
@@ -10,6 +11,7 @@ license: MIT
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - risk
   - management
@@ -18,11 +20,15 @@ examples:
   - Use risk management specialist for this task
   - Help me apply risk management specialist to my current project
 name_zh: "ISO 14971 医疗器械风险管理"
+description_ar: "استخدمه لإدارة مخاطر الأجهزة الطبية وفق ISO 14971: تحليل المخاطر، وFMEA، وأشجار الأعطال، وضوابط المخاطر، وتحليل المنفعة-المخاطرة أو المخاطر المتبقية. يشغّل fmea_analyzer.py وrisk_matrix_calculator.py."
 description_zh: >-
   面向医疗器械全生命周期的 ISO 14971 风险管理，涵盖危害分析、FMEA、故障树、风险控制、剩余风险和收益风险评价，并提供风险矩阵计算工具。
 examples_zh:
   - "帮我按 ISO 14971 给这款器械做一份风险管理计划和 FMEA 分析"
   - "计算这些风险项的可接受性等级并给出控制措施建议"
+examples_ar:
+  - "استخدم أخصائي إدارة المخاطر لهذه المهمة"
+  - "ساعدني في تطبيق أخصائي إدارة المخاطر على مشروعي الحالي"
 ---
 
 # Risk Management Specialist

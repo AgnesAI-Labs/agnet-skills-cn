@@ -1,5 +1,6 @@
 ---
 name: "journal-of-banking-and-finance"
+name_ar: "مجلة المصارف والتمويل (JBF)"
 description: >-
   Use when targeting Journal of Banking and Finance (JBF) or deciding whether an applied banking / finance manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - banking
@@ -16,10 +18,14 @@ examples:
   - Use journal of banking and finance for this task
   - Help me apply journal of banking and finance to my current project
 name_zh: "《Journal of Banking & Finance》期刊匹配"
+description_ar: "استخدم هذه المهارة عند الاستهداف إلى Journal of Banking and Finance (JBF) أو تقرير مدى ملاءمة مخطوطة تطبيقية في المصارف/التمويل لهذه المنصة. ترمّز ملاءمة المجلة والتأطير ومعيار المنهج والأدلة والأسلوب الداخلي وإعادة الفحص الرسمي للتقديم واستدلالات الرفض المكتبي."
 description_zh: "《Journal of Banking & Finance》（JBF，Elsevier）覆盖银行风险与监管、信贷、市场、资产定价、公司金融和国际金融等广泛领域，属于看重扎实执行的应用研究的宽口径领域刊；这个技能评估应用银行与金融稿件是否契合，以及如何把定位调整到该刊层级。"
 examples_zh:
   - "我这篇银行监管与信贷的实证论文投 JBF 合适吗？帮我评估期刊层级和匹配"
   - "帮我把这篇应用金融研究按 Journal of Banking and Finance 的定位调整引言和贡献陈述"
+examples_ar:
+  - "استخدم مجلة المصارف والتمويل (JBF) لهذه المهمة"
+  - "ساعدني في تطبيق مجلة المصارف والتمويل (JBF) على مشروعي الحالي"
 ---
 
 # Journal of Banking and Finance (journal-of-banking-and-finance)

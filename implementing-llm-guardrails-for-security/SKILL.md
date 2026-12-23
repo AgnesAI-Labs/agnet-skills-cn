@@ -1,5 +1,6 @@
 ---
 name: "implementing-llm-guardrails-for-security"
+name_ar: "حواجز أمان نماذج LLM"
 description: >-
   'Implements input/output validation guardrails for LLM applications using NVIDIA NeMo Guardrails (Colang), custom Python validators for PII detection, and the Guardrails AI framework, intercepting user inputs (prompt injection, PII, off-topic queries) and model outputs (hallucinations, toxic content, schema compliance). Use when adding safety controls to an LLM app/chatbot/RAG pipeline or validating outputs conform to expected schemas. '
 author: "mukul975"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - llm
   - guardrails
@@ -16,10 +18,14 @@ examples:
   - Use implementing llm guardrails for security for this task
   - Help me apply implementing llm guardrails for security to my current project
 name_zh: "LLM 安全护栏"
+description_ar: "ينفذ حواجز تحقق للمدخلات/المخرجات في تطبيقات LLM باستخدام NVIDIA NeMo Guardrails (Colang)، ومدققين مخصصين بلغة Python لكشف PII، وإطار Guardrails AI، مع اعتراض مدخلات المستخدم (حقن المطالبات، PII، استعلامات خارج الموضوع) ومخرجات النموذج (الهلوسة، المحتوى السام، الامتثال للمخطط). يُستخدم عند إضافة ضوابط أمان إلى تطبيق LLM/روبوت محادثة/خط أنابيب RAG أو التحقق من توافق المخرجات مع المخططات المتوقعة."
 description_zh: "为 LLM 应用加上输入输出校验护栏，结合 NVIDIA NeMo Guardrails（Colang）、自定义 Python 校验器和 Guardrails AI，拦截提示注入、PII、跑题询问以及模型幻觉、有害内容和结构不符的输出。"
 examples_zh:
   - "给我们的客服机器人加输入输出护栏，拦住提示注入和敏感信息泄露"
   - "用 Guardrails AI 校验 RAG 的输出，不符合 JSON schema 就重试"
+examples_ar:
+  - "استخدم حواجز أمان نماذج LLM لهذه المهمة"
+  - "ساعدني في تطبيق حواجز أمان نماذج LLM على مشروعي الحالي"
 ---
 # Implementing LLM Guardrails for Security
 

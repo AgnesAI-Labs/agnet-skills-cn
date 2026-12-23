@@ -10,10 +10,17 @@ description_zh: 把 Markdown 转成带样式的 HTML，支持代码高亮与多�
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+description_ar: "يحوّل Markdown إلى HTML منسّق بسمات متوافقة مع WeChat. يدعم تمييز الشيفرة والرياضيات وMermaid (تُعرض كـPNG عبر Chrome بدون واجهة) وPlantUML والحواشي والتنبيهات والمخططات المعلوماتية والاستشهادات السفلية الاختيارية للروابط الخارجية. يُستخدم عندما يطلب المستخدم «markdown to html» أو «تحويل md إلى html» أو يحتاج إلى إخراج HTML منسّق من Markdown."
+name_ar: "تحويل Markdown إلى HTML منسّق BaoYu"
+category_name_ar: "تحليل البيانات"
 examples_zh:
   - 把这篇 Markdown 转成带样式的 HTML
   - 生成一份适合公众号排版的 HTML
   - 把文档转成网页，要带代码高亮
+examples_ar:
+  - "حوّل هذا Markdown إلى HTML منسّق"
+  - "أنشئ HTML مناسبًا لتنسيق مقال WeChat"
+  - "حوّل هذا المستند إلى صفحة ويب مع تمييز الشيفرة"
 examples:
   - Convert this Markdown to styled HTML
   - Generate styled HTML for a WeChat article

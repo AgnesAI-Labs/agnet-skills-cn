@@ -1,5 +1,6 @@
 ---
 name: scribiz
+name_ar: "Scribiz"
 description: >-
   Get the transcript, on-screen text, summary, and chapters of any video or
   audio with Scribiz. Use when the user wants to transcribe a YouTube, TikTok,
@@ -12,17 +13,22 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - scribiz
 examples:
   - Use scribiz for this task
   - Help me apply scribiz to my current project
 name_zh: "Scribiz 音视频转录"
+description_ar: "احصل على النص المكتوب والنص الظاهر على الشاشة والملخص والفصول لأي فيديو أو صوت باستخدام Scribiz. يُستخدم عندما يريد المستخدم تفريغ فيديو YouTube أو TikTok أو Instagram أو بودكاست أو ملف وسائط محلي، أو إنشاء ترجمات SRT أو VTT أو تلخيص فيديو أو طرح أسئلة حوله أو تحويل فيديو إلى منشور مدونة أو ملاحظات عرض أو منشورات اجتماعية."
 description_zh: >-
   通过 Scribiz 获取任意视频或音频的逐字稿、屏幕文字、摘要和章节，支持 YouTube、TikTok、播客和本地文件，可生成 SRT/VTT 字幕并基于内容问答。
 examples_zh:
   - "用 Scribiz 把这条 YouTube 访谈视频转成带时间戳的字幕和摘要"
   - "帮我总结这个播客单集的核心观点，并列出可以写进博客的要点"
+examples_ar:
+  - "استخدم Scribiz لهذه المهمة"
+  - "ساعدني في تطبيق Scribiz على مشروعي الحالي"
 ---
 
 # Scribiz

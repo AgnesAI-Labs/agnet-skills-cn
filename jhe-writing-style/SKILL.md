@@ -1,5 +1,6 @@
 ---
 name: "jhe-writing-style"
+name_ar: "أسلوب الكتابة — JHE"
 description: >-
   Use when the prose of a Journal of Health Economics (JHE) manuscript buries the question or the policy stakes — abstract, introduction, and the institutional setup. Shapes the writing so a health economist sees the contribution fast; it does not establish results or build exhibits.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jhe
   - style
@@ -15,10 +17,14 @@ examples:
   - Use jhe writing style for this task
   - Help me apply jhe writing style to my current project
 name_zh: "《Journal of Health Economics》写作规范"
+description_ar: "استخدمها عندما يطمر نص مخطوطة Journal of Health Economics (JHE) السؤال أو المخاطر السياسية — الملخص والمقدمة والإعداد المؤسسي. تشكّل الكتابة بحيث يرى اقتصادي الصحة المساهمة سريعًا؛ ولا تؤسس النتائج ولا تبني العروض."
 description_zh: "当《Journal of Health Economics》（JHE）稿件的摘要、引言或制度设定埋没了问题与政策意义时，重塑行文，让健康经济学者快速看到贡献，并补上能判断变动是否可信的制度背景。"
 examples_zh:
   - "我的 JHE 摘要只写了做了什么，没写对健康政策有什么新意，帮我重写"
   - "引言过了一页才提出问题，帮我按 JHE 的风格改得开门见山"
+examples_ar:
+  - "استخدم أسلوب الكتابة — JHE لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب الكتابة — JHE على مشروعي الحالي"
 ---
 
 # Writing Style (jhe-writing-style)

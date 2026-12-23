@@ -1,5 +1,6 @@
 ---
 name: dagster
+name_ar: "Dagster"
 description: >-
   Dagster is a data pipeline orchestrator built around the concept of
   software-defined assets.
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - dagster
   - data-pipeline
@@ -23,11 +25,15 @@ examples:
   - Use dagster for this task
   - Help me apply dagster to my current project
 name_zh: "Dagster 数据编排"
+description_ar: "Dagster منسق خطوط بيانات مبني حول مفهوم الأصول المعرّفة برمجياً. تعلّم تعريف الأصول والعمليات والوظائف والجداول والمستشعرات والموارد لبناء منصات بيانات قابلة للصيانة."
 description_zh: >-
   Dagster 是围绕软件定义资产的数据管道编排器，用 Python 声明资产及其血缘，支持资源、调度与传感器、分区资产和 Dagster UI，适合构建可增量计算的数据管道。
 examples_zh:
   - "用 Dagster 写一条每日营收的资产管道，按日期分区并接上定时调度"
   - "监听某个目录的新文件落地，触发 Dagster 资产重新计算"
+examples_ar:
+  - "استخدم Dagster لهذه المهمة"
+  - "ساعدني في تطبيق Dagster على مشروعي الحالي"
 ---
 
 # Dagster

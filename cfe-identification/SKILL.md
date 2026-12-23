@@ -1,5 +1,6 @@
 ---
 name: "cfe-identification"
+name_ar: "التحديد في CFE"
 description: >-
   Use when the empirical identification strategy is the bottleneck for a Journal-of-Finance-and-Economics manuscript — quasi-experimental designs (DID incl. staggered, IV, RDD, DML, PSM, event study). Stress-tests the design before drafting tables.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cfe
   - identification
@@ -15,10 +17,14 @@ examples:
   - Use cfe identification for this task
   - Help me apply cfe identification to my current project
 name_zh: "《财经研究》识别策略"
+description_ar: "تُستخدم عندما تكون استراتيجية التحديد التجريبي عنق الزجاجة لمخطوطة Journal of Finance and Economics — تصميمات شبه تجريبية (DID بما فيه المتدرج، IV، RDD، DML، PSM، event study). يختبر التصميم بقوة قبل صياغة الجداول."
 description_zh: "当实证识别成为《财经研究》稿件的瓶颈时，压力测试准实验设计：包括 DID（含交错处理）、IV、RDD、DML、PSM 和事件研究，在画回归表前处理平行趋势、弱工具和不可观测异质性等问题。"
 examples_zh:
   - "我的 DID 用了 TWFE，按《财经研究》审稿人的要求该补哪些异质性处理检验？"
   - "IV 第一阶段偏弱且有内生性疑虑，帮我重新审视识别策略"
+examples_ar:
+  - "استخدم التحديد في CFE لهذه المهمة"
+  - "ساعدني في تطبيق التحديد في CFE على مشروعي الحالي"
 ---
 
 # 因果识别策略（cfe-identification）

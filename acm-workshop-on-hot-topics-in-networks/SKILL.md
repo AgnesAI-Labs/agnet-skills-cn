@@ -1,5 +1,6 @@
 ---
 name: "acm-workshop-on-hot-topics-in-networks"
+name_ar: "ورشة HotNets"
 description: >-
   Use when targeting ACM Workshop on Hot Topics in Networks (HotNets) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for networking workshop.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - acm
   - workshop
@@ -18,10 +20,14 @@ examples:
   - Use acm workshop on hot topics in networks for this task
   - Help me apply acm workshop on hot topics in networks to my current project
 name_zh: "ACM HotNets 会议匹配"
+description_ar: "يُستخدم عند استهداف ACM Workshop on Hot Topics in Networks (HotNets) أو تقرير مدى ملاءمة مخطوطة علوم حاسوب لهذا المحفل. يضبط ملاءمة المؤتمر، والتأطير، وعتبة الأدلة، وفحوص دورة التقديم، وموقف الرد، ومخاطر الرفض السريع (desk-reject) لورشة الشبكات."
 description_zh: "判断早期网络新想法、有争议性的系统方向与简短立场论文是否适合投网络热点研讨会 ACM HotNets，看重鲜明论点与可信的早期证据而非系统成熟度，并提供投稿周期核查与桌拒风险判断。"
 examples_zh:
   - "我有个网络架构新想法，够不够投 HotNets？"
   - "HotNets 的立场论文该怎么组织论点和早期证据？"
+examples_ar:
+  - "استخدم ورشة HotNets لهذه المهمة"
+  - "ساعدني في تطبيق ورشة HotNets على مشروعي الحالي"
 ---
 
 # ACM Workshop on Hot Topics in Networks (HotNets)

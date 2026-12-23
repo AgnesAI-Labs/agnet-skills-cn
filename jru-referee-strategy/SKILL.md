@@ -1,5 +1,6 @@
 ---
 name: "jru-referee-strategy"
+name_ar: "استراتيجية التعامل مع المحكّمين في JRU"
 description: >-
   Use when anticipating likely referee objections for a Journal of Risk and Uncertainty (JRU) manuscript before submission. Wargames the report a risk/uncertainty specialist would write; it does not invent evidence or citations.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jru
   - referee
@@ -16,10 +18,14 @@ examples:
   - Use jru referee strategy for this task
   - Help me apply jru referee strategy to my current project
 name_zh: "《Journal of Risk and Uncertainty》审稿人策略"
+description_ar: "استخدم هذه المهارة عند توقع الاعتراضات المحتملة من المحكّمين لمخطوطة مجلة المخاطر وعدم اليقين (JRU) قبل التقديم. تحاكي التقرير الذي سيكتبه متخصص في المخاطر وعدم اليقين؛ ولا تبتكر أدلة أو استشهادات."
 description_zh: "投稿前预演《Journal of Risk and Uncertainty》（JRU）审稿人可能提出的质疑：从决策理论、实验风险和 VSL 与保险研究等审稿人池出发，提前安排哪些内容放正文、哪些放附录以化解可预见的批评。只做策略推演，不编造证据。"
 examples_zh:
   - "我的 JRU 稿子挑战了期望效用，帮我预演审稿人会怎么反驳并提前回应"
   - "投稿前帮我列出风险偏好领域的审稿人最可能质疑的三个点"
+examples_ar:
+  - "استخدم استراتيجية التعامل مع المحكّمين في JRU لهذه المهمة"
+  - "ساعدني في تطبيق استراتيجية التعامل مع المحكّمين في JRU على مشروعي الحالي"
 ---
 
 # Referee Strategy (jru-referee-strategy)

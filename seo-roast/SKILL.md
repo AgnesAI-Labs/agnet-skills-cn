@@ -1,5 +1,6 @@
 ---
 name: seo-roast
+name_ar: "التقييم الصارم لـ SEO"
 description: >-
   Runs a brutal, revenue-first SEO teardown of a site and its codebase, kills
   fatal crawl, programmatic, layout, authority, and AI-visibility blockers in a
@@ -13,6 +14,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - seo
   - roast
@@ -20,11 +22,15 @@ examples:
   - Use seo roast for this task
   - Help me apply seo roast to my current project
 name_zh: "SEO 深度诊断"
+description_ar: "يجري تحليلًا صارمًا يركز على الإيرادات لـ SEO لموقع وقاعدة كوده، ويزيل عوائق الزحف والبرمجة والتخطيط والسلطة والظهور في الذكاء الاصطناعي في PR إصلاح، ويسلّم seo/roast-roadmap.md مرتبة حسب الإيرادات (مع عرض اختياري للعميل). يُستخدم عندما يقول المستخدم «roast my SEO» أو «لماذا لا نتصدر» أو «دقّق موقعي» أو «SEO teardown»، أو يسأل لماذا الزيارات أو التسجيلات ثابتة، أو يريد مراجعة SEO تنتهي بإصلاحات بدل قائمة تحقق."
 description_zh: >-
   对站点和代码库做收入优先的激进 SEO 拆解，定位爬虫、程序化页面、布局、权威度和 AI 可见性等致命阻塞项，直接在修复 PR 中解决并输出按收益排序的路线图。
 examples_zh:
   - "帮我给我们的站点做一次 SEO 深度诊断，看看为什么流量和注册量一直起不来"
   - "审计这个站点，找出阻止收录的致命问题并直接提修复 PR"
+examples_ar:
+  - "استخدم التقييم الصارم لـ SEO لهذه المهمة"
+  - "ساعدني في تطبيق التقييم الصارم لـ SEO على مشروعي الحالي"
 ---
 
 # SEO Roast: Revenue-First Teardown That Ends in a Merged PR

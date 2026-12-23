@@ -1,5 +1,6 @@
 ---
 name: "detecting-qr-code-phishing-with-email-security"
+name_ar: "كشف تصيّد رموز QR"
 description: >-
   Detect and prevent QR code phishing (quishing) attacks that embed malicious URLs inside QR code images to bypass link-based email security, using image-based threat detection, OCR/QR decoding, and mobile-side scanning (Microsoft Defender for O365, Proofpoint TAP, Barracuda Multimodal AI). Use when configuring gateway rules against QR phishing or investigating suspicious emails containing QR codes.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - qr
   - code
@@ -18,10 +20,14 @@ examples:
   - Use detecting qr code phishing with email security for this task
   - Help me apply detecting qr code phishing with email security to my current project
 name_zh: "二维码钓鱼邮件检测"
+description_ar: "اكتشف وامنع هجمات تصيّد رموز QR (quishing) التي تضع عناوين URL خبيثة داخل صور رموز QR لتجاوز أمان البريد القائم على الروابط، باستخدام الكشف عن التهديدات بالصور، وفك OCR/QR، والفحص من جهة الجوال (Microsoft Defender for O365، Proofpoint TAP، Barracuda Multimodal AI). استخدمها عند تهيئة قواعد البوابة ضد تصيّد QR أو التحقيق في رسائل مشبوهة تحتوي رموز QR."
 description_zh: "识别把恶意 URL 藏在二维码图片里以绕过基于链接的邮件安全的二维码钓鱼（quishing），通过图片威胁检测、OCR/QR 解码和移动端扫描（Microsoft Defender for O365、Proofpoint TAP、Barracuda）进行防护。"
 examples_zh:
   - "检查这封带二维码图片的邮件里解码出来的链接是否指向钓鱼站点"
   - "帮邮件网关配置规则，识别图片里嵌入恶意 URL 的二维码钓鱼邮件"
+examples_ar:
+  - "استخدم كشف تصيّد رموز QR لهذه المهمة"
+  - "ساعدني في تطبيق كشف تصيّد رموز QR على مشروعي الحالي"
 ---
 # Detecting QR Code Phishing with Email Security
 

@@ -1,17 +1,23 @@
 ---
 name: frontend-patterns
+name_ar: "أنماط تطوير الواجهات"
 name_zh: "前端开发模式"
+description_ar: "أنماط تطوير الواجهات الأمامية لـ React وNext.js، وإدارة الحالة، وتحسين الأداء، وأفضل ممارسات واجهة المستخدم. استخدمه عند بناء أو مراجعة مكونات React أو Next.js، أو الحالة، أو أداء العرض."
 description: Frontend development patterns for React, Next.js, state management, performance optimization, and UI best practices. Use when building or reviewing React or Next.js components, state, or render performance.
 description_zh: "React、Next.js 的前端开发模式：状态管理、性能优化与 UI 最佳实践。构建或评审 React/Next.js 组件与渲染性能时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 examples:
   - "Optimize this component's re-renders"
   - "Structure state for this page properly"
 examples_zh:
   - "优化一下这个组件的重渲染"
   - "把这个页面的状态结构设计好"
+examples_ar:
+  - "حسّن إعادة عرض هذا المكوّن"
+  - "نظّم الحالة لهذه الصفحة بشكل صحيح"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

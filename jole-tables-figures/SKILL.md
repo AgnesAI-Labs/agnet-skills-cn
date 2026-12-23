@@ -1,5 +1,6 @@
 ---
 name: "jole-tables-figures"
+name_ar: "الجداول والأشكال — JOLE"
 description: >-
   Use when designing tables and figures for a Journal of Labor Economics (JOLE) manuscript under the journal's word economy — each full-page table or figure counts as 500 words toward the ~20,000-word limit. Makes exhibits earn their space; it does not run the analysis.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jole
   - tables
@@ -16,10 +18,14 @@ examples:
   - Use jole tables figures for this task
   - Help me apply jole tables figures to my current project
 name_zh: "《Journal of Labor Economics》图表制作"
+description_ar: "استخدمها عند تصميم جداول وأشكال لمخطوطة Journal of Labor Economics (JOLE) ضمن اقتصاد كلمات المجلة — كل جدول أو شكل بكامل الصفحة يُحسب 500 كلمة من حد ~20,000 كلمة. تجعل العروض تستحق مساحتها؛ ولا تجري التحليل."
 description_zh: "在《Journal of Labor Economics》（JOLE）的篇幅经济规则下设计表格与图：每张整页表图按 500 词计入约 20,000 词上限，需要判断每个结果该用表、图还是放附录，并让表注图注自含。"
 examples_zh:
   - "我的 JOLE 稿件表格太多快超两万词了，帮我决定哪些保留正文、哪些移到附录"
   - "帮我重排这篇劳动经济学论文的主表并写好自包含的表注，控制整页图表占用"
+examples_ar:
+  - "استخدم الجداول والأشكال — JOLE لهذه المهمة"
+  - "ساعدني في تطبيق الجداول والأشكال — JOLE على مشروعي الحالي"
 ---
 
 # Tables & Figures (jole-tables-figures)

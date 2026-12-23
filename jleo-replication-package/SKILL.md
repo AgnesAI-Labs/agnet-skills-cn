@@ -1,5 +1,6 @@
 ---
 name: "jleo-replication-package"
+name_ar: "حزمة التكرار — JLEO"
 description: >-
   Use when assembling the data and code replication package for a Journal of Law, Economics, and Organization (JLEO) manuscript — building reproducible paths from institutional/organizational/political data sources (court records, contracts, legislative data, firm-boundary data) to every exhibit. Builds the package; it does not run new analysis.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jleo
   - replication
@@ -16,10 +18,14 @@ examples:
   - Use jleo replication package for this task
   - Help me apply jleo replication package to my current project
 name_zh: "《Journal of Law, Economics, and Organization》复现包"
+description_ar: "استخدمها عند تجميع حزمة تكرار البيانات والكود لمخطوطة Journal of Law, Economics, and Organization (JLEO) — ببناء مسارات قابلة للتكرار من مصادر البيانات المؤسسية/التنظيمية/السياسية (سجلات المحاكم، والعقود، والبيانات التشريعية، وبيانات حدود الشركات) إلى كل عرض. تبني الحزمة؛ ولا تجري تحليلًا جديدًا."
 description_zh: "组装 JLEO 的数据代码复现包：从法院记录、合同、立法数据、企业边界数据等一手制度数据源到每个图表的可复现路径，并说明受限数据的访问条件。"
 examples_zh:
   - "帮我整理 JLEO 复现包，把手工采集的法院记录编码流程和代码路径写清楚"
   - "我们的企业合同数据有保密协议，帮我写 JLEO 复现包里的访问条款和说明"
+examples_ar:
+  - "استخدم حزمة التكرار — JLEO لهذه المهمة"
+  - "ساعدني في تطبيق حزمة التكرار — JLEO على مشروعي الحالي"
 ---
 
 # Replication Package (jleo-replication-package)

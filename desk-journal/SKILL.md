@@ -1,17 +1,23 @@
 ---
 name: desk-journal
+name_ar: "دفتر المكتب"
 name_zh: "工作台日志"
+description_ar: "اكتب مدخلات دفتر المكتب وألحقها أو اقرأها. الدفتر ذاكرة دائمة — ما يبقى عبر حدود الجلسات. المدخل الجيد يتضمن: ما أُنجز، والحالة الحالية، والخطوة التالية."
 description: "Write, append, or read desk journal entries. The journal is persistent memory — what survives session boundaries. A good entry has: what was done, current state, next step."
 description_zh: "写入、追加或读取工作台日志——跨会话持久存在的记忆。好的日志条目包含：做了什么、当前状态、下一步。需要延续之前会话的工作脉络时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Append today's progress to the journal"
   - "Read the journal before continuing work"
 examples_zh:
   - "把今天的进展追加到日志里"
   - "接着干活前先读一下日志"
+examples_ar:
+  - "ألحق تقدم اليوم بالدفتر"
+  - "اقرأ الدفتر قبل متابعة العمل"
 author: GitHub
 version: 1.0.0
 tags:

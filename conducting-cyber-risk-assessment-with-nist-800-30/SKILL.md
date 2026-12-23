@@ -1,5 +1,6 @@
 ---
 name: "conducting-cyber-risk-assessment-with-nist-800-30"
+name_ar: "تقييم المخاطر السيبرانية وفق NIST 800-30"
 description: >-
   Conduct a defensible cybersecurity risk assessment using the NIST SP 800-30 Rev 1 methodology: prepare scope and a risk model, identify threat sources and threat events, identify vulnerabilities and predisposing conditions, determine likelihood and impact, compute risk, and communicate results as a prioritized risk register. Use when an organization needs an actual risk *assessment* (not a maturity score), when a control framework (CSF, ISO 27001, RMF, SOC 2, PCI) requires a documented risk analysis as input, when leadership asks "what are our top risks and how bad are they", when assessing risk for a new system or major change, or when building a risk register from scratch. This is the methodology that feeds framework selection, ATO packages, and treatment decisions. Keywords: risk assessment, NIST 800-30, threat modeling, likelihood and impact, risk register, risk analysis, threat sources, vulnerabilities, risk determination, qualitative risk, risk matrix, residual risk, risk treatment.
 author: "andrewibrah"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - cyber
   - risk
@@ -19,10 +21,14 @@ examples:
   - Use conducting cyber risk assessment with nist 800 30 for this task
   - Help me apply conducting cyber risk assessment with nist 800 30 to my current project
 name_zh: "NIST 800-30 网络安全风险评估"
+description_ar: "أجرِ تقييماً دفاعياً لمخاطر الأمن السيبراني باستخدام منهجية NIST SP 800-30 Rev 1: جهّز النطاق ونموذج المخاطر، وحدد مصادر التهديد وأحداث التهديد، وحدد الثغرات والظروف المهيئة، وحدد الاحتمالية والأثر، واحسب المخاطر، ووصل النتائج كسجل مخاطر مرتب حسب الأولوية. استخدمه عندما تحتاج المؤسسة إلى «تقييم» مخاطر فعلي (لا درجة نضج)، أو عندما يتطلب إطار ضوابط (CSF، ISO 27001، RMF، SOC 2، PCI) تحليل مخاطر موثقاً كمدخل، أو عندما تسأل القيادة «ما أهم مخاطرنا وما مدى سوئها»، أو عند تقييم مخاطر نظام جديد أو تغيير كبير، أو عند بناء سجل مخاطر من الصفر. هذه هي المنهجية التي تغذي اختيار الإطار وحزم ATO وقرارات المعالجة. الكلمات المفتاحية: تقييم المخاطر، NIST 800-30، نمذجة التهديدات، الاحتمالية والأثر، سجل المخاطر، تحليل المخاطر، مصادر التهديد، الثغرات، تحديد المخاطر، المخاطر النوعية، مصفوفة المخاطر، المخاطر المتبقية، معالجة المخاطر."
 description_zh: "按 NIST SP 800-30 Rev 1 方法开展可辩护的网络安全风险评估：界定范围与风险模型、识别威胁源与威胁事件、脆弱性和诱发条件，评估可能性与影响并输出排序的风险登记表。"
 examples_zh:
   - "按 NIST SP 800-30 给公司做一次正式风险评估，形成带优先级排序的风险登记表"
   - "领导问我们最大的几项风险是什么，帮我用 800-30 方法评估新上线系统"
+examples_ar:
+  - "استخدم تقييم المخاطر السيبرانية وفق NIST 800-30 لهذه المهمة"
+  - "ساعدني في تطبيق تقييم المخاطر السيبرانية وفق NIST 800-30 على مشروعي الحالي"
 ---
 
 # Conducting a Cyber Risk Assessment with NIST SP 800-30

@@ -1,5 +1,6 @@
 ---
 name: typography-scale-builder
+name_ar: "باني مقياس الطباعة"
 description: >-
   Build a complete typographic system -- modular or fluid type scale,
   line-height and tracking per size, weight roles, and vertical rhythm --
@@ -12,6 +13,7 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - typography
   - scale
@@ -20,11 +22,15 @@ examples:
   - Use typography scale builder for this task
   - Help me apply typography scale builder to my current project
 name_zh: "排版字号系统构建"
+description_ar: "ابنِ نظاماً طباعياً متكاملاً — مقياس أحجام وحدات أو مرن، وارتفاع السطر والتتبّع لكل حجم، وأدوار الأوزان، والإيقاع الرأسي — صدّره كرموز (tokens) وإعداد Tailwind وCSS. يعمل مع font-pairing-suggester (الذي يختار الخطوط، وهذا يبني النظام الذي تعمل فيه)."
 description_zh: >-
   构建完整的排版系统，包括模块化或流式字号阶梯、各级行高与字距、字重角色和垂直节奏，并导出为设计令牌、Tailwind 配置和 CSS。
 examples_zh:
   - "帮我把这个应用的字体大小整理成一套 1.25 倍率的字号阶梯，并输出 Tailwind 配置"
   - "现有页面字号有 20 多种，帮我梳理角色并设计统一的流式排版比例"
+examples_ar:
+  - "استخدم باني مقياس الطباعة لهذه المهمة"
+  - "ساعدني في تطبيق باني مقياس الطباعة على مشروعي الحالي"
 ---
 
 # Typography Scale Builder

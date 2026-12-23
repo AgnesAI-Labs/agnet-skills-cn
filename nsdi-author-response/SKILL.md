@@ -1,5 +1,6 @@
 ---
 name: "nsdi-author-response"
+name_ar: "رد المؤلف في NSDI"
 description: >-
   Use when answering NSDI reviewers through the channel the venue actually provides — executing a one-shot revision against the required-issues list, writing the change memo and highlighted diff for the same reviewers, and pre-empting objections inside the submission when no response phase exists.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - nsdi
   - author
@@ -16,10 +18,14 @@ examples:
   - Use nsdi author response for this task
   - Help me apply nsdi author response to my current project
 name_zh: "NSDI 审稿回复"
+description_ar: "استخدمه عند الرد على مراجعي NSDI عبر القناة التي توفّرها المنصة فعلاً — تنفيذ مراجعة لمرة واحدة مقابل قائمة القضايا المطلوبة، وكتابة مذكرة التغييرات والفروق المبرزة للمراجعين أنفسهم، واستباق الاعتراضات داخل التقديم عندما لا توجد مرحلة رد."
 description_zh: "通过 NSDI 实际提供的渠道回应审稿人：一是投稿阶段就预埋对常见质疑的回答；二是在获得机会时，围绕 required-issues 清单提交一次性修改包，并附修改备忘与高亮 diff 给同一批审稿人。技能指出 NSDI 通常没有传统反驳阶段，帮助在无回应窗口时提前防守。"
 examples_zh:
   - "NSDI 没有 rebuttal 阶段，投稿时该怎么在 PDF 里预先回应审稿人质疑？"
   - "NSDI 给了 one-shot revision，帮我起草修改备忘和 diff 说明"
+examples_ar:
+  - "استخدم رد المؤلف في NSDI لهذه المهمة"
+  - "ساعدني في تطبيق رد المؤلف في NSDI على مشروعي الحالي"
 ---
 
 # NSDI Author Response

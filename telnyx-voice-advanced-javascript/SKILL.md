@@ -1,5 +1,6 @@
 ---
 name: "telnyx-voice-advanced-javascript"
+name_ar: "التحكم المتقدم في المكالمات — JavaScript SDK"
 description: >-
   Advanced call control features including DTMF sending, SIPREC recording, noise suppression, client state, and supervisor controls. This skill provides JavaScript SDK examples.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - voice
@@ -17,10 +19,14 @@ examples:
   - Use telnyx voice advanced javascript for this task
   - Help me apply telnyx voice advanced javascript to my current project
 name_zh: "Telnyx 高级语音控制（JavaScript）"
+description_ar: "ميزات تحكم متقدمة في المكالمات تشمل إرسال DTMF، وتسجيل SIPREC، وقمع الضوضاء، وحالة العميل، وضوابط المشرف. توفّر هذه المهارة أمثلة JavaScript SDK."
 description_zh: "JavaScript 集成 Telnyx 高级语音功能，可向通话发送 DTMF、开启 SIPREC 录音、调节噪声抑制、维护客户端状态并使用主管控制接口。"
 examples_zh:
   - "用 JavaScript 给通话发 DTMF 按键并开启 SIPREC 录音"
   - "Node.js 里怎么设置噪声抑制和查询客户端状态"
+examples_ar:
+  - "استخدم التحكم المتقدم في المكالمات — JavaScript SDK لهذه المهمة"
+  - "ساعدني في تطبيق التحكم المتقدم في المكالمات — JavaScript SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

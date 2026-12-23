@@ -1,5 +1,6 @@
 ---
 name: "corl-experiments"
+name_ar: "تجارب CoRL"
 description: >-
   Use when designing or auditing experiments for a CoRL robot-learning paper — seeds and evaluation-episode counts, task-suite breadth, real-robot versus simulation evidence, sim-to-real gap measurement, baseline fairness across BC/RL/VLA families, generalization splits, and statistics for success-rate claims.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - corl
   - experiments
@@ -15,10 +17,14 @@ examples:
   - Use corl experiments for this task
   - Help me apply corl experiments to my current project
 name_zh: "CoRL 实验设计"
+description_ar: "استخدمه عند تصميم أو تدقيق التجارب لورقة تعلم روبوتات في CoRL — البذور وأعداد حلقات التقييم، واتساع مجموعة المهام، وأدلة الروبوت الحقيقي مقابل المحاكاة، وقياس فجوة sim-to-real، وإنصاف خطوط الأساس عبر عائلات BC/RL/VLA، وتقسيمات التعميم، والإحصاءات لادعاءات معدل النجاح."
 description_zh: "设计或审查 CoRL 机器人学习论文的实验：多种子与评测回合数、任务套件广度、真机与仿真证据、sim-to-real gap 衡量、BC/RL/VLA 各系基线的公平性、泛化划分以及成功率统计。"
 examples_zh:
   - "审稿人说我的 CoRL 实验只跑了一个种子，帮我设计多种子和成功率统计"
   - "帮我审查 CoRL 论文里真机与仿真的证据比例和基线公平性"
+examples_ar:
+  - "استخدم تجارب CoRL لهذه المهمة"
+  - "ساعدني في تطبيق تجارب CoRL على مشروعي الحالي"
 ---
 
 # CoRL Experiments

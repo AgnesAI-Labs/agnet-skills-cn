@@ -1,5 +1,6 @@
 ---
 name: glance
+name_ar: "لوحة Glance"
 description: >-
   Glance is a lightweight self-hosted dashboard that shows RSS feeds, Hacker
   News, Reddit, release trackers, service uptime and more on one page,
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - glance
   - dashboard
@@ -24,11 +26,15 @@ examples:
   - Use glance for this task
   - Help me apply glance to my current project
 name_zh: "Glance 自托管仪表板"
+description_ar: "Glance لوحة تحكم خفيفة مستضافة ذاتيًا تعرض خلاصات RSS وHacker News وReddit ومتتبعات الإصدارات ووقت تشغيل الخدمات والمزيد في صفحة واحدة، وتُهيَّأ بالكامل في YAML. استخدم هذه المهارة لتثبيت ملف Go الثنائي الواحد أو صورة Docker، وكتابة glance.yml والتحقق منه، وإضافة مصادقة كلمة المرور، وربط الأدوات المصغّرة مثل rss وmonitor وreleases، والاحتفاظ بالأسرار في متغيرات البيئة. الكلمات المفتاحية: «صفحة بداية مستضافة ذاتيًا»، «لوحة تحكم RSS»، «glance.yml»، «لوحة تحكم homelab»، «اعرض كل خلاصاتي في صفحة واحدة»."
 description_zh: >-
   Glance 是轻量级自托管仪表板，用 YAML 配置即可在一个页面展示 RSS、Hacker News、服务可用性、版本追踪等小组件，支持密码认证和环境变量管理密钥。
 examples_zh:
   - "用 Docker 装一个 Glance，首页展示我的 RSS 订阅和几个服务的在线状态。"
   - "我的 glance.yml 启动报错了，检查配置并校验一下哪里写错。"
+examples_ar:
+  - "استخدم لوحة Glance لهذه المهمة"
+  - "ساعدني في تطبيق لوحة Glance على مشروعي الحالي"
 ---
 
 # Glance — a YAML-configured dashboard for feeds, releases and service status

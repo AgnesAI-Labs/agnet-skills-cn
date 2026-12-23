@@ -1,5 +1,6 @@
 ---
 name: inbox-triage
+name_ar: "فرز صندوق الوارد"
 description: >-
   Use when the user wants their inbox processed ('triage my inbox', 'check my
   email'). Classifies recent mail with the inbox-setup knowledge base, drafts
@@ -10,6 +11,7 @@ license: MIT
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
+category_name_ar: "إنتاجية المكتب"
 tags:
   - inbox
   - triage
@@ -17,11 +19,15 @@ examples:
   - Use inbox triage for this task
   - Help me apply inbox triage to my current project
 name_zh: "收件箱智能分拣"
+description_ar: "يُستخدم عندما يريد المستخدم معالجة صندوق الوارد («افرز بريدي»، «تحقق من بريدي»). يصنّف البريد الأخير مستعينًا بقاعدة معرفة inbox-setup، ويكتب مسودات ردود لا يرسلها أبدًا (يتحقق منها draft_safety_validator.py)، ويقدّم تقريرًا."
 description_zh: >-
   依据 inbox-setup 生成的知识库对近期邮件进行分类、研究新发件人、给出处理建议并起草回复（只起草不发送），最后输出报告并回写知识库，可定时或按需运行。
 examples_zh:
   - "帮我处理一下收件箱，把重要邮件挑出来并起草回复"
   - "看看今天有什么新邮件，哪些需要我马上处理"
+examples_ar:
+  - "استخدم فرز صندوق الوارد لهذه المهمة"
+  - "ساعدني في تطبيق فرز صندوق الوارد على مشروعي الحالي"
 ---
 
 # Inbox-Triage — Recurring Email Triage

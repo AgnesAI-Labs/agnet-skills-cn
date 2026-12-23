@@ -1,17 +1,23 @@
 ---
 name: competitive-platform-analysis
+name_ar: "تحليل المنصة التنافسية"
 name_zh: "竞品集合圈定"
+description_ar: "استخدمه عند تحديد نطاق المشهد التنافسي — تحديد مجموعة المنافسين وتصنيفها وفرزها بالدرجات قبل بدء أي مقارنة معيارية. يقرر من يُعد منافساً، وإلى أي فئة ينتمي، وأي المصادر يُستخرج منها. الخطوة الأولى في خط المنافسة المكون من ثلاث مهارات؛ تسبق benchmark-methodology."
 description: Use when scoping a competitive landscape — identifying, categorising, and score-filtering a competitor set before any benchmarking begins. Decides who counts as a competitor, which tier they belong to, and which sources to mine. First step in the three-skill competitive pipeline; precedes benchmark-methodology.
 description_zh: "竞品分析三部曲的第一步：在做任何基准评分之前，识别、分类并按分数筛选竞品集合，决定谁算竞品、属于哪一层、去哪里挖数据。先圈定范围再交给 benchmark-methodology。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 examples:
   - "Scope the competitive landscape for us"
   - "Which tier does this competitor belong to?"
 examples_zh:
   - "帮我们圈定竞品分析的范围"
   - "这家对手算哪个层级的竞品？"
+examples_ar:
+  - "حدد لنا نطاق المشهد التنافسي"
+  - "إلى أي فئة ينتمي هذا المنافس؟"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

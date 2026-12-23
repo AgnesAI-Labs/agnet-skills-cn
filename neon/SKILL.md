@@ -1,5 +1,6 @@
 ---
 name: neon
+name_ar: "Neon"
 description: >-
   Neon is serverless PostgreSQL with scale-to-zero compute and copy-on-write
   database branching. Use when setting up serverless databases, creating
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - neon
   - postgresql
@@ -22,11 +24,15 @@ examples:
   - Use neon for this task
   - Help me apply neon to my current project
 name_zh: "Neon 无服务器数据库"
+description_ar: "Neon هي PostgreSQL بلا خادم مع حوسبة تتقلص إلى الصفر وتفريع قاعدة بيانات بالنسخ عند الكتابة. استخدمه عند إعداد قواعد بيانات بلا خادم، أو إنشاء فروع لسير عمل التطوير، أو التكامل مع أزمنة تشغيل الحافة، أو تهيئة Prisma/Drizzle مع Neon. كلمات التشغيل: neon، serverless postgres، database branching، neon serverless driver، pgvector، neon database."
 description_zh: >-
   无服务器 PostgreSQL 服务，计算可缩容到零并支持写时复制的数据库分支，提供适配边缘运行时的 HTTP 驱动和 pgvector 等扩展，可与 Prisma、Drizzle 集成。
 examples_zh:
   - "用 Neon 给每个 Pull Request 自动创建一个独立的数据库分支"
   - "在 Next.js 路由里用 Drizzle 连接 Neon 的无服务器驱动，连接串该怎么选？"
+examples_ar:
+  - "استخدم Neon لهذه المهمة"
+  - "ساعدني في تطبيق Neon على مشروعي الحالي"
 ---
 
 # Neon

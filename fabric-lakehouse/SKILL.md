@@ -1,17 +1,23 @@
 ---
 name: fabric-lakehouse
+name_ar: "Fabric Lakehouse — بحيرة البيانات"
 name_zh: "Fabric Lakehouse"
+description_ar: "استخدم هذه المهارة للحصول على سياق حول Fabric Lakehouse وميزاته للأنظمة البرمجية والوظائف المدعومة بالذكاء الاصطناعي. تقدم أوصافًا لمكوّنات بيانات Lakehouse والتنظيم بالمخططات والاختصارات والتحكم في الوصول وأمثلة كود. تدعم المستخدمين في تصميم وبناء وتحسين حلول Lakehouse باستخدام أفضل الممارسات."
 description: Use this skill to get context about Fabric Lakehouse and its features for software systems and AI-powered functions. It offers descriptions of Lakehouse data components, organization with schemas and shortcuts, access control, and code examples. This skill supports users in designing, building, and optimizing Lakehouse solutions using best practices.
 description_zh: "Microsoft Fabric Lakehouse 的上下文与最佳实践：数据组件、schema 与 shortcut 组织、访问控制与代码示例。设计、构建和优化 Lakehouse 方案时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 examples:
   - "Design our lakehouse schema layout"
   - "Set up access control for the lakehouse"
 examples_zh:
   - "设计我们湖仓的 schema 布局"
   - "给湖仓配一套访问控制"
+examples_ar:
+  - "صمّم تخطيط مخطط Lakehouse لدينا"
+  - "أعدّ التحكم في الوصول لـ Lakehouse"
 author: tedvilutis
 version: 1.0
 tags:

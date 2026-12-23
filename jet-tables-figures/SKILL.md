@@ -1,5 +1,6 @@
 ---
 name: "jet-tables-figures"
+name_ar: "الجداول والأشكال — JET"
 description: >-
   Use when designing the exhibits in a Journal of Economic Theory (JET) paper — mostly schematic theory figures (best-response/phase diagrams, lattices, timing trees, mechanism flow) and small illustrative tables, kept consistent with the body's notation and rendered as vector graphics. Light for a theorem-proof journal; numerical tables only when grounded in theory.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jet
   - tables
@@ -16,10 +18,14 @@ examples:
   - Use jet tables figures for this task
   - Help me apply jet tables figures to my current project
 name_zh: "《Journal of Economic Theory》图表规范"
+description_ar: "استخدمها عند تصميم العروض في ورقة Journal of Economic Theory (JET) — معظمها رسوم نظرية تخطيطية (مخططات أفضل استجابة/الطور، والشبكات، وأشجار التوقيت، وتدفق الآلية) وجداول توضيحية صغيرة، متسقة مع ترميز المتن ومصيَّرة كرسوميات متجهة. خفيفة لمجلة مبرهنات وبراهين؛ الجداول العددية فقط عندما تستند إلى النظرية."
 description_zh: "《Journal of Economic Theory》论文的图表以示意性理论图为主：最优反应与相位图、格图、博弈时序树、机制流程图和少量辅助说明理论的小数值表，符号与正文一致并输出矢量图。"
 examples_zh:
   - "帮我为 JET 论文画一张机制流程示意图并统一符号"
   - "这个博弈的扩展式树图该用什么样的图表规范，帮我按 JET 要求整理"
+examples_ar:
+  - "استخدم الجداول والأشكال — JET لهذه المهمة"
+  - "ساعدني في تطبيق الجداول والأشكال — JET على مشروعي الحالي"
 ---
 
 # Exhibits: Tables & Figures (jet-tables-figures)

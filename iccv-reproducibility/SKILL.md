@@ -1,5 +1,6 @@
 ---
 name: "iccv-reproducibility"
+name_ar: "قابلية استنساخ ICCV"
 description: >-
   Use when hardening the reproducibility story of an ICCV paper, covering full recipe disclosure without a mandated compute form, protocol pinning for foundation-model and zero-shot evaluations, seed and variance honesty at vision training scale, and writing results that stay checkable across the two-year gap to the next ICCV.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - iccv
   - reproducibility
@@ -15,10 +17,14 @@ examples:
   - Use iccv reproducibility for this task
   - Help me apply iccv reproducibility to my current project
 name_zh: "ICCV 可复现性"
+description_ar: "استخدمه عند تقوية قصة قابلية الاستنساخ لورقة ICCV، ويغطي الإفصاح عن الوصفة الكاملة دون نموذج حوسبة إلزامي، وتثبيت البروتوكول لتقييمات النماذج الأساسية والصفر-shot، وصدق البذور والتباين بمقياس تدريب الرؤية، وكتابة نتائج تبقى قابلة للفحص عبر فجوة السنتين حتى ICCV التالي."
 description_zh: "强化 ICCV 论文的可复现性声明：ICCV 不强制算力报告表，因此需要在完整复现配方、基础模型与零样本评测协议固定、大尺度视觉训练的种子与方差披露等方面自行把关，并让结果在两年后仍然可核查。"
 examples_zh:
   - "ICCV 没有算力报告模板，我的 GPU 训练成本该写在哪里、写多细"
   - "帮我把零样本评测的协议和随机种子整理成可复现的实验设置说明"
+examples_ar:
+  - "استخدم قابلية استنساخ ICCV لهذه المهمة"
+  - "ساعدني في تطبيق قابلية استنساخ ICCV على مشروعي الحالي"
 ---
 
 # ICCV Reproducibility

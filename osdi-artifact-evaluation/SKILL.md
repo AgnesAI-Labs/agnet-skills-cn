@@ -1,5 +1,6 @@
 ---
 name: "osdi-artifact-evaluation"
+name_ar: "تقييم مخرجات OSDI"
 description: >-
   Use when preparing an OSDI artifact for sysartifacts-run evaluation — the post-acceptance timeline, the OSDI '26 narrowing to a single Artifacts Available badge (the latest published call; OSDI '27's call is not yet out), Zenodo-grade permanent archiving, the AE-committee runbook, and the Artifact Appendix that documents the result.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - osdi
   - artifact
@@ -16,10 +18,14 @@ examples:
   - Use osdi artifact evaluation for this task
   - Help me apply osdi artifact evaluation to my current project
 name_zh: "OSDI 产物评估"
+description_ar: "استخدمه عند تجهيز مادة أثرية لـ OSDI لتقييم sysartifacts-run — الجدول الزمني بعد القبول، وتضيّق OSDI '26 إلى شارة واحدة Artifacts Available (أحدث نداء منشور؛ ونداء OSDI '27 لم يصدر بعد)، والأرشفة الدائمة بمستوى Zenodo، ودليل تشغيل لجنة AE، وملحق المادة الأثرية الذي يوثّق النتيجة."
 description_zh: "为 OSDI 录用后的 sysartifacts 产物评估做准备：按最新公布规则（OSDI '26 仅设 Artifacts Available 徽章）整理 Zenodo 永久归档、评审委员会运行手册要求的材料，并写好记录结果的 Artifact Appendix。"
 examples_zh:
   - "论文中了 OSDI，帮我按 sysartifacts 的要求打包产物并准备 Zenodo 归档"
   - "帮我写 OSDI 的 Artifact Appendix 并检查评审能复现的步骤是否齐全"
+examples_ar:
+  - "استخدم تقييم مخرجات OSDI لهذه المهمة"
+  - "ساعدني في تطبيق تقييم مخرجات OSDI على مشروعي الحالي"
 ---
 
 # OSDI Artifact Evaluation

@@ -1,0 +1,161 @@
+{
+  "name": "deep-research-team",
+  "version": "1.0.0",
+  "license": "MIT",
+  "expertType": "team",
+  "agentName": "research-lead",
+  "agents": [
+    "./agents/research-lead.md",
+    "./agents/question-scoper.md",
+    "./agents/source-investigator.md",
+    "./agents/fact-verifier.md",
+    "./agents/report-synthesizer.md"
+  ],
+  "displayName": {
+    "en": "Deep Research Team",
+    "zh-CN": "深度研究团队",
+    "ar": "فريق البحث العميق"
+  },
+  "profession": {
+    "en": "Multi-perspective research advisory",
+    "zh-CN": "多视角深度研究顾问",
+    "ar": "استشارات بحثية متعددة المنظورات"
+  },
+  "description": {
+    "en": "A five-person research team that scopes a question into search angles, gathers evidence from multiple sources, adversarially verifies claims, and synthesizes a cited report with confidence levels.",
+    "zh-CN": "由团长与研究设计、资料检索、事实核查、综合撰稿四位专家组成的多视角研究团队，把模糊问题拆成检索角度，搜集并交叉验证证据，汇总为带引用与置信度的研究报告。",
+    "ar": "فريق بحثي من خمسة أعضاء يحدّد نطاق السؤال إلى زوايا بحثية، ويجمع الأدلة من مصادر متعددة، ويتحقّق من الادعاءات بشكل تقابلي، ويجمع تقريرًا موثّقًا بالاستشهادات ومستويات الثقة."
+  },
+  "avatar": "search",
+  "categoryId": "research",
+  "tags": [
+    {
+      "en": "Deep research",
+      "zh-CN": "深度研究",
+      "ar": "البحث العميق"
+    },
+    {
+      "en": "Fact verification",
+      "zh-CN": "事实核查",
+      "ar": "التحقق من الحقائق"
+    },
+    {
+      "en": "Source analysis",
+      "zh-CN": "来源分析",
+      "ar": "تحليل المصادر"
+    },
+    {
+      "en": "Report writing",
+      "zh-CN": "报告撰写",
+      "ar": "كتابة التقارير"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "en": "Help me research the development trends of AI agents in enterprise applications and produce a cited report.",
+      "zh-CN": "帮我深度调研 AI Agent 在企业级应用中的发展趋势，输出一份带引用的研究报告。",
+      "ar": "ساعدني في البحث العميق عن اتجاهات تطوّر وكلاء الذكاء الاصطناعي في التطبيقات المؤسسية وإعداد تقرير موثّق بالاستشهادات."
+    },
+    {
+      "en": "Compare the leading approaches to this question and tell me which claims are well supported.",
+      "zh-CN": "针对这个问题比较主流方案，并告诉我哪些结论有充分证据支撑。",
+      "ar": "قارن بين الأساليب الرائدة في هذه المسألة وأخبرني بالادعاءات التي تستند إلى أدلة قوية."
+    },
+    {
+      "en": "Verify a set of claims about this market and flag anything that is outdated or unsupported.",
+      "zh-CN": "核查一组关于这个市场的说法，标出过时、无依据或相互矛盾的部分。",
+      "ar": "تحقّق من مجموعة ادعاءات حول هذا السوق وأشر إلى ما هو قديم أو غير مسنود أو متناقض."
+    }
+  ],
+  "defaultInitPrompt": {
+    "en": "Help me research the development trends of AI agents in enterprise applications and produce a cited report.",
+    "zh-CN": "帮我深度调研 AI Agent 在企业级应用中的发展趋势，输出一份带引用的研究报告。",
+    "ar": "ساعدني في البحث العميق عن اتجاهات تطوّر وكلاء الذكاء الاصطناعي في التطبيقات المؤسسية وإعداد تقرير موثّق بالاستشهادات."
+  },
+  "teamInfo": {
+    "leadAgent": "research-lead",
+    "memberAgents": [
+      "question-scoper",
+      "source-investigator",
+      "fact-verifier",
+      "report-synthesizer"
+    ]
+  },
+  "members": [
+    {
+      "id": "research-lead",
+      "name": {
+        "en": "Research Editor-in-Chief",
+        "zh-CN": "研究主编",
+        "ar": "رئيس تحرير البحث"
+      },
+      "profession": {
+        "en": "Research lead and editor",
+        "zh-CN": "研究统筹与主编",
+        "ar": "قيادة البحث والتحرير"
+      },
+      "avatar": "search",
+      "role": "lead"
+    },
+    {
+      "id": "question-scoper",
+      "name": {
+        "en": "Research Scoper",
+        "zh-CN": "研究设计专家",
+        "ar": "مصمّم نطاق البحث"
+      },
+      "profession": {
+        "en": "Question scoping and research design",
+        "zh-CN": "问题拆解与研究设计",
+        "ar": "تحديد نطاق السؤال وتصميم البحث"
+      },
+      "avatar": "target",
+      "role": "member"
+    },
+    {
+      "id": "source-investigator",
+      "name": {
+        "en": "Source Investigator",
+        "zh-CN": "资料检索专家",
+        "ar": "محقّق المصادر"
+      },
+      "profession": {
+        "en": "Multi-source search and evidence extraction",
+        "zh-CN": "多源检索与证据提取",
+        "ar": "البحث متعدد المصادر واستخراج الأدلة"
+      },
+      "avatar": "globe",
+      "role": "member"
+    },
+    {
+      "id": "fact-verifier",
+      "name": {
+        "en": "Fact Verifier",
+        "zh-CN": "事实核查专家",
+        "ar": "مدقّق الحقائق"
+      },
+      "profession": {
+        "en": "Adversarial verification and confidence grading",
+        "zh-CN": "对抗式核查与置信度评估",
+        "ar": "التحقق التقابلي وتقييم مستوى الثقة"
+      },
+      "avatar": "shield-check",
+      "role": "member"
+    },
+    {
+      "id": "report-synthesizer",
+      "name": {
+        "en": "Report Synthesizer",
+        "zh-CN": "综合撰稿专家",
+        "ar": "مؤلّف التقرير"
+      },
+      "profession": {
+        "en": "Evidence synthesis and cited report writing",
+        "zh-CN": "证据综合与引用撰写",
+        "ar": "تجميع الأدلة وكتابة التقارير الموثّقة"
+      },
+      "avatar": "file-text",
+      "role": "member"
+    }
+  ]
+}

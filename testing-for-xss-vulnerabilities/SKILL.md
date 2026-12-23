@@ -1,5 +1,6 @@
 ---
 name: "testing-for-xss-vulnerabilities"
+name_ar: "اختبار ثغرات XSS"
 description: >-
   Tests web applications for reflected, stored, and DOM-based Cross-Site Scripting by injecting JavaScript payloads with Burp Suite (XSS extensions, Active Scan++) and browser tools, then bypassing sanitization and CSP to demonstrate session hijacking and user impersonation. Use for OWASP WSTG client-side injection testing or when evaluating input sanitization and output encoding coverage.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - xss
   - vulnerabilities
@@ -15,10 +17,14 @@ examples:
   - Use testing for xss vulnerabilities for this task
   - Help me apply testing for xss vulnerabilities to my current project
 name_zh: "跨站脚本漏洞测试"
+description_ar: "يختبر تطبيقات الويب بحثًا عن البرمجة النصية عبر المواقع المنعكسة والمخزنة والقائمة على DOM عبر حقن حمولات JavaScript باستخدام Burp Suite (إضافات XSS وActive Scan++) وأدوات المتصفح، ثم تجاوز التعقيم وCSP لإثبات اختطاف الجلسات وانتحال هوية المستخدمين. يُستخدم لاختبار الحقن من جانب العميل وفق OWASP WSTG أو عند تقييم تعقيم الإدخال وتغطية ترميز الإخراج."
 description_zh: "按 OWASP WSTG 测试 Web 应用的反射型、存储型和 DOM 型跨站脚本：用 Burp Suite 扩展和浏览器工具注入 JavaScript 载荷、绕过过滤与 CSP，演示会话劫持和用户冒充的影响。"
 examples_zh:
   - "按 OWASP WSTG 测试这个 SPA 应用的 DOM 型 XSS"
   - "这个评论区的输出过滤能绕过吗？帮我测试存储型 XSS 并演示影响"
+examples_ar:
+  - "استخدم اختبار ثغرات XSS لهذه المهمة"
+  - "ساعدني في تطبيق اختبار ثغرات XSS على مشروعي الحالي"
 ---
 # Testing for XSS Vulnerabilities
 

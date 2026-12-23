@@ -1,5 +1,6 @@
 ---
 name: error-boundary-creator
+name_ar: "منشئ حدود الأخطاء"
 description: >-
   Create error boundaries, error handling, and fallback UIs for React
   applications. Use when implementing error handling, creating fallback
@@ -10,6 +11,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - error
   - boundary
@@ -18,11 +20,15 @@ examples:
   - Use error boundary creator for this task
   - Help me apply error boundary creator to my current project
 name_zh: "React 错误边界创建"
+description_ar: "إنشاء حدود الأخطاء ومعالجة الأخطاء وواجهات التراجع الاحتياطية لتطبيقات React. استخدمه عند تنفيذ معالجة الأخطاء، أو إنشاء مكونات احتياطية، أو إعداد الإبلاغ عن الأخطاء."
 description_zh: >-
   为 React 与 Next.js 应用创建错误边界、兜底界面和异步错误处理，并接入统一的错误上报流程。
 examples_zh:
   - "给我的 React 应用加一个错误边界，出错时显示可重置的兜底页面"
   - "Next.js App Router 项目里补上 error.tsx 和全局错误页，并把错误上报到 Sentry"
+examples_ar:
+  - "استخدم منشئ حدود الأخطاء لهذه المهمة"
+  - "ساعدني في تطبيق منشئ حدود الأخطاء على مشروعي الحالي"
 ---
 
 # Error Boundary Creator

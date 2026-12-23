@@ -1,5 +1,6 @@
 ---
 name: "performing-active-directory-forest-trust-attack"
+name_ar: "هجوم علاقات ثقة غابات AD"
 description: >-
   Enumerate and audit Active Directory forest trust relationships using Impacket for SID filtering analysis, trust key extraction, cross-forest SID history abuse detection, and inter-realm Kerberos ticket assessment. Use when red-teaming multi-forest AD environments or auditing forest trusts for cross-forest privilege escalation and trust ticket forgery exposure.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - active
   - directory
@@ -18,10 +20,14 @@ examples:
   - Use performing active directory forest trust attack for this task
   - Help me apply performing active directory forest trust attack to my current project
 name_zh: "Active Directory 林信任安全审计"
+description_ar: "عدّد علاقات ثقة غابات Active Directory ودقّقها باستخدام Impacket لتحليل تصفية SID، واستخراج مفاتيح الثقة، واكتشاف إساءة استخدام سجل SID عبر الغابات، وتقييم تذاكر Kerberos بين النطاقات. استخدمه عند الاختبار الأحمر لبيئات AD متعددة الغابات أو تدقيق ثقات الغابات لتصعيد الصلاحيات عبر الغابات وتعرّض تزوير تذاكر الثقة."
 description_zh: "用 Impacket 和 ldap3 枚举并审计 Active Directory 林信任关系，分析 SID 过滤配置、提取信任密钥、检测跨林 SID 历史滥用，并评估域间 Kerberos 信任票据伪造风险，用于多林环境的红队评估。"
 examples_zh:
   - "审计我们两个 AD 林之间的信任关系，检查 SID 过滤是否配置正确"
   - "用 Impacket 枚举林信任提取信任密钥并评估跨林权限提升风险"
+examples_ar:
+  - "استخدم هجوم علاقات ثقة غابات AD لهذه المهمة"
+  - "ساعدني في تطبيق هجوم علاقات ثقة غابات AD على مشروعي الحالي"
 ---
 
 # Performing Active Directory Forest Trust Attack

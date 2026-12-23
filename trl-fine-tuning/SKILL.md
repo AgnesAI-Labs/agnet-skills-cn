@@ -1,5 +1,6 @@
 ---
 name: fine-tuning-with-trl
+name_ar: "الضبط الدقيق لنماذج LLM بـ TRL"
 description: >-
   Fine-tune LLMs using reinforcement learning with TRL - SFT for instruction
   tuning, DPO for preference alignment, PPO/GRPO for reward optimization, and
@@ -11,6 +12,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - post-training
   - trl
@@ -22,11 +24,15 @@ examples:
   - Use fine tuning with trl for this task
   - Help me apply fine tuning with trl to my current project
 name_zh: "TRL 强化学习微调"
+description_ar: "ضبط نماذج LLM دقيقًا باستخدام التعلم المعزز مع TRL — SFT لضبط التعليمات، وDPO لمواءمة التفضيلات، وPPO/GRPO لتحسين المكافآت، وتدريب نموذج المكافأة. يُستخدم عند الحاجة إلى RLHF، أو مواءمة النموذج مع التفضيلات، أو التدريب من تعليقات البشر. يعمل مع HuggingFace Transformers."
 description_zh: >-
   使用 TRL 对大语言模型进行强化学习后训练，涵盖指令微调 SFT、偏好对齐 DPO、奖励优化的 PPO/GRPO 以及奖励模型训练，适合 RLHF 和基于人类反馈的对齐任务，兼容 Hugging Face Transformers。
 examples_zh:
   - "用 TRL 对基础模型做 SFT 指令微调，再用 DPO 做偏好对齐"
   - "想用 GRPO 做显存友好的在线强化学习，帮我搭好训练配置"
+examples_ar:
+  - "استخدم الضبط الدقيق لنماذج LLM بـ TRL لهذه المهمة"
+  - "ساعدني في تطبيق الضبط الدقيق لنماذج LLM بـ TRL على مشروعي الحالي"
 ---
 
 # TRL - Transformer Reinforcement Learning

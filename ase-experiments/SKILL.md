@@ -1,5 +1,6 @@
 ---
 name: "ase-experiments"
+name_ar: "تجارب ASE"
 description: >-
   Use when designing or auditing the evaluation of an ASE (IEEE/ACM Automated Software Engineering) paper, covering real subject systems, fair runnable tool baselines, task-matched effectiveness metrics, ablations that isolate a learned component, oracle and correctness validation, contamination-aware LLM handling, and provenance for mining.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ase
   - experiments
@@ -15,10 +17,14 @@ examples:
   - Use ase experiments for this task
   - Help me apply ase experiments to my current project
 name_zh: "ASE 实验设计"
+description_ar: "يُستخدم عند تصميم أو تدقيق تقييم ورقة ASE (IEEE/ACM Automated Software Engineering)، بما يغطي أنظمة الهدف الحقيقية وخطوط أساس أدوات قابلة للتشغيل وعادلة ومقاييس فعالية مطابقة للمهمة واختبارات إزالة تعزل مكوّنًا متعلّمًا والتحقق من الصحة والأوراكل ومعالجة LLM الواعية بالتلوث وأصل البيانات للتعدين."
 description_zh: "设计或审查 ASE 论文的评估：用真实对象系统、能公平运行的工具基线、与任务匹配的有效性指标、隔离学习组件的消融、正确性判定与预言机验证，以及挖掘类工作的来源追溯和 LLM 污染意识。"
 examples_zh:
   - "审稿人质疑我的 ASE 工具只跟不可运行的基线比，帮我重设计公平的对照实验"
   - "我的代码修复工具有验证检查，ASE 的消融实验该怎么设计才算充分？"
+examples_ar:
+  - "استخدم تجارب ASE لهذه المهمة"
+  - "ساعدني في تطبيق تجارب ASE على مشروعي الحالي"
 ---
 
 # ASE Experiments

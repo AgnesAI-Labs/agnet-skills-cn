@@ -1,5 +1,6 @@
 ---
 name: "china-accounting-review"
+name_ar: "مجلة الصين للمحاسبة (中国会计评论)"
 description: >-
   Use when targeting 《中国会计评论》(China Accounting Review — 北京大学等高校发起、依托北京大学光华管理学院、实行匿名审稿的会计学术季刊) or deciding whether a Chinese accounting/finance manuscript fits this venue. Encodes the journal's fit, framing, anonymous-review house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - china
   - accounting
@@ -16,10 +18,14 @@ examples:
   - Use china accounting review for this task
   - Help me apply china accounting review to my current project
 name_zh: "《中国会计评论》期刊定位"
+description_ar: "تُستخدم عند استهداف 《中国会计评论》(China Accounting Review — مجلة فصلية أكاديمية محاسبية أسستها جامعات منها جامعة بكين وتستند إلى كلية Guanghua للإدارة بجامعة بكين وتعتمد مراجعة مجهولة) أو تحديد ما إذا كانت مخطوطة محاسبة/مالية صينية تناسب هذه الجهة. ترمّز ملاءمة المجلة والتأطير وأسلوب الدار في المراجعة المجهولة وإعادة الفحص الرسمي قبل الإرسال واستدلالات الرفض المكتبي."
 description_zh: "判断中文会计或财务稿件是否适合《中国会计评论》：该刊是北京大学等高校发起、依托北大光华管理学院的匿名审稿会计学术季刊，偏学术规范化的财务会计、资本市场会计、审计与披露研究，并提供定位、行文和投稿复核建议。"
 examples_zh:
   - "这篇资本市场会计实证稿适合投《中国会计评论》吗？"
   - "按《中国会计评论》匿名审稿的偏好帮我调整论文框架"
+examples_ar:
+  - "استخدم مجلة الصين للمحاسبة (中国会计评论) لهذه المهمة"
+  - "ساعدني في تطبيق مجلة الصين للمحاسبة (中国会计评论) على مشروعي الحالي"
 ---
 
 # 《中国会计评论》投稿（china-accounting-review）

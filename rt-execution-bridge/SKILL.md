@@ -1,5 +1,6 @@
 ---
 name: "rt-execution-bridge"
+name_ar: "جسر تنفيذ التحليلات"
 description: >-
   Use when an empirical analysis should be RUN and audited, not just advised — DiD, IV, RDD, synthetic control, DML, multiple-testing, sensitivity. Maps the design to the concrete StatsPAI / Stata MCP tools in this environment and reports the fitted, audited number. Defers result placement and house style to the target journal's pack.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - rt
   - execution
@@ -16,10 +18,14 @@ examples:
   - Use rt execution bridge for this task
   - Help me apply rt execution bridge to my current project
 name_zh: "实证分析执行桥接"
+description_ar: "يُستخدم عندما يجب تشغيل تحليل تجريبي وتدقيقه لا مجرد تقديم المشورة — DiD وIV وRDD والتحكم الاصطناعي وDML والاختبارات المتعددة والحساسية. يربط التصميم بأدوات StatsPAI / Stata MCP الملموسة في هذه البيئة ويُبلغ الرقم المُقدَّر والمُدقق. يؤجل موضع النتائج وأسلوب الدار إلى حزمة المجلة المستهدفة."
 description_zh: "把「该用异质性稳健 DID、弱工具变量稳健置信区间或多重检验校正」的建议真正跑出来：把实证设计映射到本环境的 StatsPAI / Stata MCP 工具，返回拟合并审计后的估计结果。"
 examples_zh:
   - "帮我把这个 DID 设计用 StatsPAI 跑出来，并检查交错处理的稳健估计"
   - "我不想只看建议，帮我把弱工具变量稳健置信区间实际执行出来"
+examples_ar:
+  - "استخدم جسر تنفيذ التحليلات لهذه المهمة"
+  - "ساعدني في تطبيق جسر تنفيذ التحليلات على مشروعي الحالي"
 ---
 
 # Execution Bridge (rt-execution-bridge)

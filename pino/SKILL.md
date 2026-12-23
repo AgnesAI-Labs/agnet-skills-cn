@@ -1,5 +1,6 @@
 ---
 name: pino
+name_ar: "Pino"
 description: >-
   Pino is a fast Node.js logger that writes structured JSON, one object per
   line. Use when a user asks to add structured logging, replace console.log,
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - pino
   - logging
@@ -22,11 +24,15 @@ examples:
   - Use pino for this task
   - Help me apply pino to my current project
 name_zh: "Pino 结构化日志"
+description_ar: "Pino مسجّل Node.js سريع يكتب JSON منظّمًا، كائنًا واحدًا لكل سطر. استخدمه عندما يطلب المستخدم إضافة تسجيل منظّم، أو استبدال console.log، أو ضبط مستويات السجل، أو إخفاء الأسرار من السجلات، أو تسجيل طلبات HTTP في Express أو Fastify، أو طباعة السجلات بشكل جميل في التطوير، أو شحن السجلات إلى Datadog أو Loki أو Elasticsearch."
 description_zh: >-
   Pino 是高性能的 Node.js 日志库，按行输出结构化 JSON 日志，支持日志级别、敏感信息脱敏、Express/Fastify 请求日志和输出到 Datadog、Loki 等平台。适用于替换 console.log、接入结构化日志。
 examples_zh:
   - "把这个 Express 项目里的 console.log 换成 Pino 结构化日志"
   - "配置 Pino 在日志里隐藏密码和 token 字段"
+examples_ar:
+  - "استخدم Pino لهذه المهمة"
+  - "ساعدني في تطبيق Pino على مشروعي الحالي"
 ---
 
 # Pino

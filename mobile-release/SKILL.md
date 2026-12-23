@@ -1,5 +1,6 @@
 ---
 name: mobile-release
+name_ar: "إصدار تطبيقات الهاتف"
 description: >-
   Use when shipping an iOS or Android app update to the App Store or Google Play
   - Apple or Google rejected or warned about a build (ITMS-91053 privacy
@@ -15,6 +16,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - mobile
   - release
@@ -22,11 +24,15 @@ examples:
   - Use mobile release for this task
   - Help me apply mobile release to my current project
 name_zh: "移动应用上架检查"
+description_ar: "استخدمه عند شحن تحديث تطبيق iOS أو Android إلى App Store أو Google Play — رفض أو تحذير Apple أو Google بشأن بناء (ITMS-91053 بيان الخصوصية، API السبب المطلوب، وصف استخدام مفقود، مستوى API المستهدف، حجم صفحة 16 KB، نشاط مُصدَّر، إذن SMS أو سجل المكالمات، أمان البيانات)، أو فحص جاهزية قبل تقديم إصدار iOS أو Android أو Flutter أو React Native، أو تقرير إيقاف أو إيقاف كلي أو توسيع إطلاق مرحلي/متدرّج من معدل الأعطال أو معدل ANR أو حدود السلوك السيئ في Play. يفحص المشروع بنصوص المكتبة القياسية."
 description_zh: >-
   面向 App Store 和 Google Play 发布前的检查与决策，排查隐私清单、required reason API、权限描述、target API 级别、16 KB 页大小和 Data safety 等拒审项，并依据崩溃率和 ANR 判断分阶段发布是否调整。
 examples_zh:
   - "帮我检查这个 Android 项目能否通过 Google Play 审核，重点看 targetSdk 和权限"
   - "iOS 构建被拒 ITMS-91053 了，帮我核对隐私清单和 required reason API"
+examples_ar:
+  - "استخدم إصدار تطبيقات الهاتف لهذه المهمة"
+  - "ساعدني في تطبيق إصدار تطبيقات الهاتف على مشروعي الحالي"
 ---
 
 # Mobile Release

@@ -1,5 +1,6 @@
 ---
 name: neurokit2
+name_ar: "NeuroKit2"
 description: >-
   Builds and audits reproducible NeuroKit2 research workflows for physiological
   time-series preprocessing, event/interval analysis, multimodal alignment,
@@ -12,17 +13,22 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - neurokit2
 examples:
   - Use neurokit2 for this task
   - Help me apply neurokit2 to my current project
 name_zh: "NeuroKit2 生理信号分析"
+description_ar: "يبني ويدقق سير عمل أبحاث NeuroKit2 القابلة للتكرار لمعالجة السلاسل الزمنية الفسيولوجية، وتحليل الأحداث/الفترات، والمواءمة متعددة الوسائط، والتغير، والتعقيد. استخدمه عندما يستورد الكود neurokit2 أو يحتاج واجهاته ومخططاته الحالية والتحقق الواعي بالمنهج — لا للتشخيص أو التحقق من الأجهزة."
 description_zh: >-
   基于 NeuroKit2 构建可复现的生理时间序列研究流程，涵盖 ECG、EDA 等信号的预处理、事件与区间分析、多模态对齐、心率变异性及复杂度计算，不用于诊断。
 examples_zh:
   - "用 NeuroKit2 处理一段 ECG 数据，检测 R 峰并计算 HRV 指标"
   - "写一个可复现的 NeuroKit2 流程，对 EDA 信号做分解和基线校正"
+examples_ar:
+  - "استخدم NeuroKit2 لهذه المهمة"
+  - "ساعدني في تطبيق NeuroKit2 على مشروعي الحالي"
 ---
 
 # NeuroKit2

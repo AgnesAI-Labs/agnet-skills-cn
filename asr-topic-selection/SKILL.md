@@ -1,5 +1,6 @@
 ---
 name: "asr-topic-selection"
+name_ar: "اختيار موضوع ASR"
 description: >-
   Use when deciding whether a sociology project fits the American Sociological Review (ASR) and whether to write a full Article or a Comment/Reply. ASR is sociology's general flagship, so the test is broad significance and theoretical payoff across subfields, not novelty within one. Frames the question; it does not collect data.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - asr
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use asr topic selection for this task
   - Help me apply asr topic selection to my current project
 name_zh: "《American Sociological Review》选题定位"
+description_ar: "يُستخدم عند تحديد ما إذا كان مشروع سوسيولوجيا يناسب American Sociological Review (ASR) وما إذا كان يجب كتابة مقال كامل أو تعليق/رد. ASR هي المنصة العامة الرائدة للسوسيولوجيا، لذا الاختبار هو الأهمية الواسعة والعائد النظري عبر التخصصات الفرعية، لا الجِدة داخل تخصص واحد. يؤطر السؤال؛ ولا يجمع البيانات."
 description_zh: "评估一个社会学项目是否适合 American Sociological Review，并判断应写成完整 Article 还是 Comment/Reply；ASR 作为综合旗舰刊重视跨子领域的广泛意义与理论回报。"
 examples_zh:
   - "我这个社会学选题投 ASR 够不够格，该写 Article 还是 Comment？"
   - "帮我把一个子领域课题重新框定为 ASR 关心的广泛意义问题"
+examples_ar:
+  - "استخدم اختيار موضوع ASR لهذه المهمة"
+  - "ساعدني في تطبيق اختيار موضوع ASR على مشروعي الحالي"
 ---
 
 # Topic Selection & Fit (asr-topic-selection)

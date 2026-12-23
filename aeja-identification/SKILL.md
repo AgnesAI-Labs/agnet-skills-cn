@@ -1,5 +1,6 @@
 ---
 name: "aeja-identification"
+name_ar: "التعريف السببي AEJ: Applied"
 description: >-
   Use when the causal identification argument is the bottleneck for an American Economic Journal: Applied Economics (AEJ: Applied) manuscript — RCT, difference-in-differences/event study, regression discontinuity, IV, or shift-share. Stress-tests the data-to-causal-estimate mapping to the AEJ: Applied credibility bar before exhibits are finalized; it does not write the prose or build the package.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - aeja
   - identification
@@ -15,10 +17,14 @@ examples:
   - Use aeja identification for this task
   - Help me apply aeja identification to my current project
 name_zh: "《American Economic Journal: Applied Economics》因果识别"
+description_ar: "يُستخدم عندما تكون حجة التعريف السببي هي عنق الزجاجة لمخطوطة American Economic Journal: Applied Economics (AEJ: Applied) — RCT، أو الفروق في الفروق/دراسة الحدث، أو انقطاع الانحدار، أو IV، أو shift-share. يجهد ربط البيانات بالتقدير السببي مقابل عتبة المصداقية في AEJ: Applied قبل إنهاء المعروضات؛ ولا يكتب النثر أو يبني الحزمة."
 description_zh: "当因果识别成为 AEJ: Applied 稿件瓶颈时，压力测试从数据到因果估计的映射：覆盖 RCT、双重差分与事件研究、断点回归、工具变量和 shift-share，要求设计显式、可辩护且可证伪。"
 examples_zh:
   - "我的交错 DID 用了 TWFE，怎么回应异质性处理偏误的质疑？"
   - "审稿人说我的工具变量排他性只是断言，帮我补强识别论证"
+examples_ar:
+  - "استخدم التعريف السببي AEJ: Applied لهذه المهمة"
+  - "ساعدني في تطبيق التعريف السببي AEJ: Applied على مشروعي الحالي"
 ---
 
 # Identification Strategy (aeja-identification)

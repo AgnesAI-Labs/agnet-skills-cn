@@ -1,5 +1,6 @@
 ---
 name: gdpr-audit-prep
+name_ar: "التحضير لتدقيق GDPR"
 description: >-
   Use for /compliance-os:gdpr-audit-prep, or before a GDPR review, post-breach
   audit or DPA investigation.
@@ -9,6 +10,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - gdpr
   - audit
@@ -17,11 +19,15 @@ examples:
   - Use gdpr audit prep for this task
   - Help me apply gdpr audit prep to my current project
 name_zh: "GDPR 审计准备"
+description_ar: "يُستخدم لأمر /compliance-os:gdpr-audit-prep، أو قبل مراجعة GDPR أو تدقيق ما بعد الاختراق أو تحقيق في اتفاقية معالجة البيانات (DPA)."
 description_zh: >-
   在 GDPR 内部审计、数据泄露后审查或 DPA 调查前，按 GDPR 条款用六个 DPO 视角问题压力测试隐私合规工作并整理所需证据。
 examples_zh:
   - "年度 GDPR 内部审计前，帮我检查第 30 条处理活动记录是否完整"
   - "数据泄露事件后要应对监管调查，帮我梳理泄露日志和响应时间线"
+examples_ar:
+  - "استخدم التحضير لتدقيق GDPR لهذه المهمة"
+  - "ساعدني في تطبيق التحضير لتدقيق GDPR على مشروعي الحالي"
 ---
 
 # /compliance-os:gdpr-audit-prep — GDPR DPO Forcing Questions

@@ -1,17 +1,23 @@
 ---
 name: azure-ai-vision-imageanalysis-java
+name_ar: "Azure AI Vision Image Analysis (Java)"
 name_zh: "Azure 图像分析 Java"
+description_ar: "يبني تطبيقات تحليل الصور باستخدام Azure AI Vision SDK لـ Java. يُستخدم عند تنفيذ تسمية الصور واستخراج نص OCR واكتشاف الكائنات والوسوم أو الاقتصاص الذكي."
 description: Build image analysis applications with Azure AI Vision SDK for Java. Use when implementing image captioning, OCR text extraction, object detection, tagging, or smart cropping.
 description_zh: "用 Azure AI Vision Java SDK 构建图像分析应用：图像描述生成、OCR 文字提取、目标检测、打标签和智能裁剪。在 Java 中做计算机视觉任务时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 examples:
   - "Extract text from this image with OCR"
   - "Detect objects and tags in Java"
 examples_zh:
   - "用 OCR 抽取这张图里的文字"
   - "在 Java 里做目标检测和打标签"
+examples_ar:
+  - "استخرج النص من هذه الصورة بـ OCR"
+  - "اكتشف الكائنات والوسوم في Java"
 author: Microsoft
 version: 1.0.0
 tags:

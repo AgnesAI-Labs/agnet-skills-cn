@@ -1,5 +1,6 @@
 ---
 name: "deploying-software-defined-perimeter"
+name_ar: "المحيط الشبكي المعرّف بالبرمجيات"
 description: >-
   Deploys a Software-Defined Perimeter per the CSA v2.0 specification, configuring Single Packet Authorization, mutual TLS, and SDP controller/gateway components to enforce zero trust network access. Use when building or hardening zero trust network architecture, implementing SPA-based "invisible" infrastructure that cloaks services from unauthenticated scanning, or meeting compliance requirements for zero trust network access.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - software
   - defined
@@ -16,10 +18,14 @@ examples:
   - Use deploying software defined perimeter for this task
   - Help me apply deploying software defined perimeter to my current project
 name_zh: "软件定义边界 SDP 部署"
+description_ar: "ينشر محيطًا شبكيًا معرّفًا بالبرمجيات وفق مواصفات CSA v2.0، ويُهيّئ التفويض أحادي الحزمة (SPA) وmTLS ومكوّنات متحكم/بوابة SDP لفرض الوصول الشبكي بالثقة الصفرية. استخدمها عند بناء أو تقوية بنية شبكة الثقة الصفرية، أو تنفيذ بنية «غير مرئية» قائمة على SPA تحجب الخدمات عن الفحص غير المصادق، أو تلبية متطلبات الامتثال للوصول الشبكي بالثقة الصفرية."
 description_zh: "按 CSA v2.0 规范部署软件定义边界，配置单包授权（SPA）、双向 TLS 以及 SDP 控制器和网关组件，实现对未认证扫描不可见的零信任网络访问。"
 examples_zh:
   - "按 CSA SDP 2.0 规范帮我部署控制器和网关，启用单包授权隐藏内部服务"
   - "用 SDP 和 mTLS 对内部管理后台做零信任加固，让未认证扫描看不到端口"
+examples_ar:
+  - "استخدم المحيط الشبكي المعرّف بالبرمجيات لهذه المهمة"
+  - "ساعدني في تطبيق المحيط الشبكي المعرّف بالبرمجيات على مشروعي الحالي"
 ---
 
 # Deploying Software-Defined Perimeter

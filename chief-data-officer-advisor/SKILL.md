@@ -1,5 +1,6 @@
 ---
 name: chief-data-officer-advisor
+name_ar: "مستشار مسؤول البيانات"
 description: >-
   Use for data strategy decisions: training models on customer data, warehouse
   vs lakehouse vs mesh, valuing data for a raise or M&A, or data hiring order.
@@ -11,6 +12,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - chief
   - data
@@ -20,11 +22,15 @@ examples:
   - Use chief data officer advisor for this task
   - Help me apply chief data officer advisor to my current project
 name_zh: "首席数据官顾问"
+description_ar: "تُستخدم لقرارات استراتيجية البيانات: تدريب النماذج على بيانات العملاء، ومستودع البيانات مقابل lakehouse مقابل mesh، وتقييم البيانات لأجل جمع تمويل أو اندماج واستحواذ، أو ترتيب التوظيف في البيانات. تشغّل ai_training_data_audit.py وdata_product_strategy_picker.py وdata_asset_valuator.py."
 description_zh: >-
   面向首席数据官的策略支持，覆盖能否用客户数据训练模型、数仓与湖仓架构选择、数据资产估值以及数据团队招聘规划。
 examples_zh:
   - "我们打算用历史客户数据训练推荐模型，先帮我梳理数据来源和授权风险"
   - "准备融资，帮我估算一下公司客户数据的资产价值"
+examples_ar:
+  - "استخدم مستشار مسؤول البيانات لهذه المهمة"
+  - "ساعدني في تطبيق مستشار مسؤول البيانات على مشروعي الحالي"
 ---
 
 # Chief Data Officer Advisor

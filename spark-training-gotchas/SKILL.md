@@ -1,5 +1,6 @@
 ---
 name: spark-training-gotchas
+name_ar: "مزالق تدريب DGX Spark"
 description: >-
   Preflight and diagnose the ten known failure modes for ML training on NVIDIA
   DGX Spark. Use when a training run on DGX Spark fails to start, OOMs below the
@@ -11,6 +12,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - spark
   - training
@@ -19,11 +21,15 @@ examples:
   - Use spark training gotchas for this task
   - Help me apply spark training gotchas to my current project
 name_zh: "DGX Spark 训练避坑"
+description_ar: "افحص مسبقًا وشخّص أنماط الفشل العشرة المعروفة لتدريب تعلم الآلة على NVIDIA DGX Spark. استخدمه عندما يفشل تشغيل تدريب على DGX Spark في البدء، أو تنفد الذاكرة دون حد 128GB، أو يتباطأ في منتصف التشغيل، أو قبل أي مهمة تدريب تستمر ساعات على GB10."
 description_zh: >-
   在 NVIDIA DGX Spark 上训练前预检并诊断十类已知故障模式，包括 CUDA ABI 不匹配、flash-attn 构建、UMA OOM、热降频和带宽上限等。
 examples_zh:
   - "DGX Spark 上的训练一启动就段错误，帮我对照十个已知问题排查"
   - "长时间训练中途变慢，检查是不是热降频或带宽上限"
+examples_ar:
+  - "استخدم مزالق تدريب DGX Spark لهذه المهمة"
+  - "ساعدني في تطبيق مزالق تدريب DGX Spark على مشروعي الحالي"
 ---
 
 # Spark Training Gotchas

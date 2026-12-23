@@ -1,5 +1,6 @@
 ---
 name: "demog-submission"
+name_ar: "تقديم إلى Demography"
 description: >-
   Use when running the final pre-submission preflight for Demography (PAA / Duke University Press) via ScholarOne Manuscripts — article-type selection, double-blind preparation, word/abstract/highlights/keywords limits, house-style formatting, the $35 submission fee, and the open-access (Subscribe to Open) model. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - demog
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use demog submission for this task
   - Help me apply demog submission to my current project
 name_zh: "《Demography》投稿检查"
+description_ar: "استخدمها عند إجراء الفحص النهائي قبل التقديم إلى Demography (PAA / Duke University Press) عبر ScholarOne Manuscripts — اختيار نوع المقال، وإعداد التعمية المزدوجة، وحدود الكلمات/الملخص/أبرز النقاط/الكلمات المفتاحية، والتنسيق وفق أسلوب المجلة، ورسوم التقديم البالغة 35 دولارًا، ونموذج الوصول المفتوح (Subscribe to Open). فحوص نهائية ولا تصوغ المحتوى."
 description_zh: "通过 ScholarOne Manuscripts 投递《Demography》前的最终预检：选择文章类型，准备双盲稿件（排除可识别自引），核对正文、摘要、highlights、关键词字数上限和体例格式，确认 35 美元投稿费及 Subscribe to Open 开放获取模式。"
 examples_zh:
   - "明天在 ScholarOne 提交 Demography，帮我检查双盲、字数和摘要关键词限制"
   - "Demography 投稿费是多少？帮我过一遍提交前的文件清单和匿名检查"
+examples_ar:
+  - "استخدم تقديم إلى Demography لهذه المهمة"
+  - "ساعدني في تطبيق تقديم إلى Demography على مشروعي الحالي"
 ---
 
 # Submission Preflight (demog-submission)

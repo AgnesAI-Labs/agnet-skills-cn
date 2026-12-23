@@ -1,5 +1,6 @@
 ---
 name: "aamas-supplementary"
+name_ar: "المواد التكميلية AAMAS"
 description: >-
   Use when preparing AAMAS supplementary material - proofs, extended game and mechanism definitions, extra multiagent experiments, opponent-set details, and the anonymized artifact zip - under the size cap, anonymity, and reviewer-discretion limits, including how to split a game-theory-plus-experiments paper across the 8-page body and the supplement.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - aamas
   - supplementary
@@ -15,10 +17,14 @@ examples:
   - Use aamas supplementary for this task
   - Help me apply aamas supplementary to my current project
 name_zh: "AAMAS 补充材料"
+description_ar: "يُستخدم عند إعداد المواد التكميلية لـ AAMAS — البراهين، وتعريفات الألعاب والآليات الموسعة، وتجارب متعددة الوكلاء إضافية، وتفاصيل مجموعة الخصوم، وملف ZIP المجهول للمخرجات — ضمن حد الحجم، وإخفاء الهوية، وحدود تقدير المحكمين، بما في ذلك كيفية تقسيم ورقة تجمع نظرية الألعاب والتجارب بين متن من 8 صفحات والملحق."
 description_zh: "组织 AAMAS 补充材料：完整证明、扩展的博弈与机制定义、额外的多智能体实验、对手集合说明和匿名制品 zip，在大小上限、匿名和审稿人自行取舍的限制下，决定哪些内容留在 8 页正文。"
 examples_zh:
   - "这篇博弈论加实验的 AAMAS 论文，哪些证明该放正文哪些放补充材料？"
   - "帮我整理 AAMAS 的匿名补充材料 zip，附上对手集合和额外实验"
+examples_ar:
+  - "استخدم المواد التكميلية AAMAS لهذه المهمة"
+  - "ساعدني في تطبيق المواد التكميلية AAMAS على مشروعي الحالي"
 ---
 
 # AAMAS Supplementary

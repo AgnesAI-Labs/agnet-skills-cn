@@ -1,5 +1,6 @@
 ---
 name: prettier
+name_ar: "Prettier"
 description: >-
   Prettier is an opinionated code formatter that enforces a consistent style
   across your entire codebase. Unlike linters that flag problems for you to fix,
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - formatting
   - code-style
@@ -23,11 +25,15 @@ examples:
   - Use prettier for this task
   - Help me apply prettier to my current project
 name_zh: "Prettier 代码格式化"
+description_ar: "Prettier منسّق شفرة ذو آراء صارمة يفرض أسلوبًا متسقًا عبر قاعدة الشفرة بأكملها. بخلاف المدقّقات التي تنبّهك إلى المشكلات لتصلحها، يعيد Prettier كتابة شفرتك تلقائيًا. يدعم JavaScript وTypeScript وHTML وCSS وJSON وMarkdown وYAML ولغات أخرى كثيرة. بإزالة الجدال حول الأسلوب من مراجعة الشفرة، يتيح Prettier للفرق التركيز على المنطق والبنية بدل الجدال حول المسافات أو الفواصل الأخيرة."
 description_zh: >-
   Prettier 是固执己见的代码格式化工具，按固定规则自动重写 JavaScript、TypeScript、HTML、CSS、JSON、Markdown、YAML 等代码，统一团队风格，并可与 ESLint 集成、在 CI 中强制执行。
 examples_zh:
   - "帮我在现有仓库里接入 Prettier 并配好 ESLint 集成"
   - "ESLint 和 Prettier 规则冲突了，帮我调整配置让它们不打架"
+examples_ar:
+  - "استخدم Prettier لهذه المهمة"
+  - "ساعدني في تطبيق Prettier على مشروعي الحالي"
 ---
 
 # Prettier — Code Formatting

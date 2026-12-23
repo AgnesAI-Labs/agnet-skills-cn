@@ -1,5 +1,6 @@
 ---
 name: "finman-writing-style"
+name_ar: "أسلوب الكتابة (Financial Management)"
 description: >-
   Use when the prose, abstract, or introduction of a Financial Management (FM) manuscript buries the idea or its managerial/market payoff — FM's brand is "articles people actually read." Shapes exposition for a general finance audience; it does not establish results (finman-identification) or run the submission preflight (finman-submission).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - finman
   - style
@@ -15,10 +17,14 @@ examples:
   - Use finman writing style for this task
   - Help me apply finman writing style to my current project
 name_zh: "《Financial Management》写作风格"
+description_ar: "يُستخدم عندما يطمر نص مخطوطة Financial Management (FM) أو ملخصها أو مقدمتها الفكرة أو عائدها الإداري/السوقي — فعلامة FM هي «مقالات يقرأها الناس فعلًا». يشكّل العرض لجمهور تمويل عام؛ ولا يثبت النتائج (finman-identification) ولا ينفذ فحص التقديم المسبق (finman-submission)."
 description_zh: "按 Financial Management “让人真正读下去”的品牌打磨摘要、引言和正文表达，面向一般金融读者与实务人士，把想法和管理或市场意义放在前面，避免写成密不透风的技术报告。"
 examples_zh:
   - "我的 Financial Management 论文摘要只写了做了什么，帮我改成突出读者为什么关心"
   - "帮我把引言重写得更像写给实务读者的金融文章而不是技术报告"
+examples_ar:
+  - "استخدم أسلوب الكتابة (Financial Management) لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب الكتابة (Financial Management) على مشروعي الحالي"
 ---
 
 # Writing Style (finman-writing-style)

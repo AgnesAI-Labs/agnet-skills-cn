@@ -1,5 +1,6 @@
 ---
 name: "dac-topic-selection"
+name_ar: "اختيار موضوع DAC"
 description: >-
   Use when deciding whether an EDA or chip-design project belongs at the ACM/IEEE Design Automation Conference (DAC) and, if so, in the double-blind archival Research Manuscript track versus the industry-facing Engineering Track — or whether it should route to a sibling EDA venue (ICCAD, DATE, ASP-DAC) or a computer-architecture venue (ISCA/MICRO/HPCA), decided by contribution shape, QoR evidence maturity, and the November calendar.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - dac
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use dac topic selection for this task
   - Help me apply dac topic selection to my current project
 name_zh: "DAC 选题定位"
+description_ar: "استخدمه عند تقرير ما إذا كان مشروع EDA أو تصميم رقائق ينتمي إلى ACM/IEEE Design Automation Conference (DAC) وإذا كان كذلك، إلى مسار Research Manuscript الأرشيفي المزدوج التعمية مقابل Engineering Track الموجه للصناعة — أو ما إذا كان يجب توجيهه إلى منصة EDA شقيقة (ICCAD، DATE، ASP-DAC) أو منصة معمارية حاسوبية (ISCA/MICRO/HPCA)، ويُحسم بشكل المساهمة ونضج أدلة QoR وتقويم نوفمبر."
 description_zh: "判断 EDA 或芯片设计项目该不该投 DAC，以及投双盲归档的 Research Manuscript 还是面向工业的 Engineering Track，或转投 ICCAD、DATE、ASP-DAC 及 ISCA、MICRO、HPCA 等体系结构会议；依据贡献形态、QoR 证据成熟度和 11 月时间表做选择。"
 examples_zh:
   - "我这个 EDA 项目该投 DAC 的 Research Manuscript 还是 Engineering Track？"
   - "帮我判断这项工作更适合 DAC 还是 ICCAD，或者转投 ISCA"
+examples_ar:
+  - "استخدم اختيار موضوع DAC لهذه المهمة"
+  - "ساعدني في تطبيق اختيار موضوع DAC على مشروعي الحالي"
 ---
 
 # DAC Topic Selection

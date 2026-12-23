@@ -1,17 +1,23 @@
 ---
 name: knowledge-claim-consolidation
+name_ar: "دمج ادعاءات المعرفة"
 name_zh: "知识条目整合"
+description_ar: "راجع ادعاءات المعرفة وادمجها ضمن نطاق مختار - البقايا غير المرتبطة بعد إعادة الربط، أو الادعاءات الموجودة في محور واحد أو صفحة تجاوزت الميزانية، أو الادعاءات حول موضوع واحد منذ تاريخ معين. أدرج الادعاءات في صفحة موضوعها الأكثر تخصصًا، وأنشئ صفحات للمواضيع الجوهرية، وأزل التكرارات، واستبدل لقطات الحالة والادعاءات المستبدلة بادعاء موجود، وراجع الصفحات بحيث تُقرأ كل منها كتفسير حالي لموضوعها، مع ترك الصفحات الحالية كما هي. استخدمه لتنظيف الادعاءات أو دمجها أو مراجعة الصفحات، أو لكاتب دمج المعرفة (Knowledge Consolidation)."
 description: Review and consolidate Knowledge claims over a chosen scope - the unlinked residue after relinking, the claims on one hub or over-budget page, or the claims about one subject since a date. File claims on their most specific subject page, create pages for substantial subjects, retire duplicates, supersede status snapshots and replaced claims by an existing claim, and review pages so each reads as a current explanation of its subject, leaving current pages alone. Use for claim cleanup, consolidation, page review, or the Knowledge Consolidation scribe.
 description_zh: "在选定范围内评审并整合 Knowledge 条目：把散落的条目归档到最具体的主题页、为重要主题建页、退役重复项、用既有条目取代旧状态快照，并复审页面让每页成为当前状态的解释。做条目清理或页面复审时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Consolidate the unlinked claims"
   - "Clean up duplicate knowledge entries"
 examples_zh:
   - "整合一下没归页的散落条目"
   - "清理重复的知识条目"
+examples_ar:
+  - "دمج الادعاءات غير المرتبطة"
+  - "تنظيف إدخالات المعرفة المكررة"
 author: OpenClaw
 version: 1.0.0
 tags:

@@ -1,6 +1,8 @@
 ---
 name: azure-ai-agents-persistent-java
+name_ar: "Azure AI Agents Persistent (Java)"
 name_zh: "Azure 持久智能体 Java"
+description_ar: "Azure AI Agents Persistent SDK لـ Java. SDK منخفض المستوى لإنشاء وإدارة وكلاء AI بالخيوط والرسائل والتشغيلات والأدوات. التشغيلات: «PersistentAgentsClient» و«persistent agents java» و«agent threads java» و«agent runs java» و«streaming agents java»."
 description: |-
   Azure AI Agents Persistent SDK for Java. Low-level SDK for creating and managing AI agents with threads, messages, runs, and tools.
   Triggers: "PersistentAgentsClient", "persistent agents java", "agent threads java", "agent runs java", "streaming agents java".
@@ -8,12 +10,16 @@ description_zh: "Azure AI Agents Persistent SDK for Java：创建和管理带线
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Create persistent agents with threads in Java"
   - "Stream responses from an Azure agent in Java"
 examples_zh:
   - "在 Java 里建一个带会话线程的持久智能体"
   - "让 Java 端的 Azure 智能体流式返回"
+examples_ar:
+  - "أنشئ وكلاء دائمين بالخيوط في Java"
+  - "ابث الاستجابات من وكيل Azure في Java"
 author: Microsoft
 version: 1.0.0
 tags:

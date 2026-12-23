@@ -1,5 +1,6 @@
 ---
 name: "jedpsych-tables-figures"
+name_ar: "الجداول والأشكال — JEP"
 description: >-
   Use when building tables and figures for a Journal of Educational Psychology manuscript. JEP uses APA 7th-edition style and expects exhibits that report multilevel/SEM model results, effect sizes with uncertainty, and growth trajectories clearly, and that are anonymized for masked review. Designs exhibits; it does not run the analysis.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jedpsych
   - tables
@@ -16,10 +18,14 @@ examples:
   - Use jedpsych tables figures for this task
   - Help me apply jedpsych tables figures to my current project
 name_zh: "《Journal of Educational Psychology》图表规范"
+description_ar: "استخدمها عند بناء جداول وأشكال لمخطوطة Journal of Educational Psychology. تستخدم JEP أسلوب APA الإصدار السابع وتتوقع عروضًا تقرر نتائج النماذج متعددة المستويات/SEM، وأحجام الأثر مع عدم اليقين، ومسارات النمو بوضوح، ومجهولة الهوية للمراجعة المخفية. تصمم العروض؛ ولا تجري التحليل."
 description_zh: "制作《Journal of Educational Psychology》的表格与图，按 APA 第 7 版规范呈现多层或 SEM 模型结果、带不确定性的效应量、中介路径和增长轨迹，并为盲审清除学校名称等可识别身份的信息。"
 examples_zh:
   - "把这个多层模型结果整理成教育心理学杂志风格的 APA 表格"
   - "我的增长轨迹图会暴露学校名称，怎么改才能通过教育心理学杂志的匿名评审"
+examples_ar:
+  - "استخدم الجداول والأشكال — JEP لهذه المهمة"
+  - "ساعدني في تطبيق الجداول والأشكال — JEP على مشروعي الحالي"
 ---
 
 # Tables & Figures (jedpsych-tables-figures)

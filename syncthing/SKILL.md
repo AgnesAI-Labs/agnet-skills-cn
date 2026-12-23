@@ -1,5 +1,6 @@
 ---
 name: syncthing
+name_ar: "Syncthing"
 description: >-
   Syncthing keeps folders identical across your own computers and servers over
   encrypted peer-to-peer connections, with no cloud account or central server.
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - syncthing
   - file-sync
@@ -24,11 +26,15 @@ examples:
   - Use syncthing for this task
   - Help me apply syncthing to my current project
 name_zh: "Syncthing 文件同步"
+description_ar: "يبقي Syncthing المجلدات متطابقة عبر حواسيبك وخوادمك الخاصة عبر اتصالات نظير إلى نظير مشفّرة، دون حساب سحابي أو خادم مركزي. استخدمه عندما يريد المستخدم \"مزامنة مجلد بين جهازين\" أو \"استبدال Dropbox بشيء مستضاف ذاتيًا\" أو \"نسخ مجلد حاسوب محمول احتياطيًا إلى خادم\" أو \"إضافة جهاز أو مجلد من سطر الأوامر\" أو \"التحقق مما إذا كان جهاز بعيد متزامنًا بالكامل\" أو \"تجاهل ملفات في مجلد متزامن\". يغطي التثبيت، والإعداد بلا شاشة، وsyncthing cli وREST API."
 description_zh: >-
   使用点对点文件同步工具 Syncthing 在自有设备间加密同步文件夹，支持命令行配对设备与共享文件夹、状态检查、忽略规则、文件版本控制和 REST API。
 examples_zh:
   - "用 syncthing CLI 把两台机器配对并共享 Projects 文件夹"
   - "检查远端设备是否已经完成同步，并忽略 node_modules 目录"
+examples_ar:
+  - "استخدم Syncthing لهذه المهمة"
+  - "ساعدني في تطبيق Syncthing على مشروعي الحالي"
 ---
 
 # Syncthing — continuous peer-to-peer folder sync

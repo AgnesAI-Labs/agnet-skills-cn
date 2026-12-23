@@ -1,5 +1,6 @@
 ---
 name: "securing-kubernetes-on-cloud"
+name_ar: "تأمين Kubernetes على السحابة"
 description: >-
   'Hardens managed Kubernetes clusters on EKS, AKS, and GKE by implementing Pod Security Standards, network policies, workload identity (IRSA for EKS, Workload Identity for GKE, Managed Identities for AKS), RBAC scoping, image admission controls, and runtime security monitoring. Use when deploying a new managed Kubernetes cluster with security requirements or hardening an existing EKS, AKS, or GKE cluster after an audit or pentest finding. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - kubernetes
   - cloud
@@ -15,10 +17,14 @@ examples:
   - Use securing kubernetes on cloud for this task
   - Help me apply securing kubernetes on cloud to my current project
 name_zh: "云上托管 Kubernetes 安全加固"
+description_ar: "يقوي عناقيد Kubernetes المُدارة على EKS وAKS وGKE بتطبيق معايير أمان Pods، وسياسات الشبكة، وهوية أحمال العمل (IRSA لـ EKS، وWorkload Identity لـ GKE، وManaged Identities لـ AKS)، وتقييد RBAC، وضوابط قبول الصور، ومراقبة أمان التشغيل. يُستخدم عند نشر عنقود Kubernetes مُدار جديد بمتطلبات أمنية أو تقوية عنقود EKS أو AKS أو GKE قائم بعد التدقيق أو نتيجة اختبار اختراق."
 description_zh: "加固 EKS、AKS 和 GKE 托管 Kubernetes 集群：实施 Pod Security Standards、网络策略、工作负载身份（IRSA/GKE Workload Identity/AKS Managed Identities）、RBAC 收敛、镜像准入控制和运行时监控。"
 examples_zh:
   - "帮我把 EKS 集群的 Pod 安全标准切到 restricted 并配上 IRSA"
   - "给我们的 GKE 集群设计网络策略和镜像准入控制，防止容器逃逸"
+examples_ar:
+  - "استخدم تأمين Kubernetes على السحابة لهذه المهمة"
+  - "ساعدني في تطبيق تأمين Kubernetes على السحابة على مشروعي الحالي"
 ---
 
 # Securing Kubernetes on Cloud

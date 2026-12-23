@@ -1,5 +1,6 @@
 ---
 name: git-commit-pro
+name_ar: "رسائل التزام Git الاحترافية"
 description: >-
   Write well-structured git commit messages following the Conventional Commits
   standard. Use when a user asks to commit changes, write a commit message,
@@ -11,6 +12,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - git
   - commits
@@ -21,11 +23,15 @@ examples:
   - Use git commit pro for this task
   - Help me apply git commit pro to my current project
 name_zh: "Git 规范提交信息"
+description_ar: "اكتب رسائل التزام Git جيدة البنية وفق معيار Conventional Commits. يُستخدم عندما يطلب المستخدم التزام التغييرات، أو كتابة رسالة التزام، أو تجهيز والتزام، أو تحسين رسالة التزام، أو اتباع اصطلاحات الالتزام. يحلّل الفروق لإنتاج رسائل التزام دقيقة وذات معنى."
 description_zh: >-
   分析暂存区的实际改动，按 Conventional Commits 规范生成提交信息，准确说明改了什么以及为什么改，并指导如何挑选文件、执行提交和验证结果。
 examples_zh:
   - "根据暂存区的改动写一条规范的 Conventional Commits 提交信息并提交。"
   - "这条提交信息太含糊了，改成符合规范、说清改动和原因的写法。"
+examples_ar:
+  - "استخدم رسائل التزام Git الاحترافية لهذه المهمة"
+  - "ساعدني في تطبيق رسائل التزام Git الاحترافية على مشروعي الحالي"
 ---
 
 # Git Commit Pro

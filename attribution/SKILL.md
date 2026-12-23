@@ -1,17 +1,23 @@
 ---
 name: attribution
+name_ar: "الإسناد التسويقي"
 name_zh: "营销归因分析"
+description_ar: "يُستخدم عندما يريد المستخدم معرفة التسويق الذي يدرّ الإيرادات، أو يسأل هل تعمل قناة فعليًا، أو أي أرقام نثق بها، أو كيفية نسبة البودكاست والوسائط الاجتماعية الخفية: نماذج الإسناد والمنصات التي تبالغ في الادعاء وMMM واختبارات التزايد والإبعاد والإسناد المُبلَّغ ذاتيًا. للتتبع وUTMs، انظر analytics. للبكسلات وCAPI، انظر conversion-tracking. لإيرادات CRM، انظر revops. لنقاط البحث بالذكاء الاصطناعي غير المرئية، انظر ai-seo."
 description: "When the user wants to work out which marketing drives revenue, or asks whether a channel is really working, which numbers to trust, or how to credit podcasts and dark social: attribution models, platforms that over-claim, MMM, incrementality and holdout tests, self-reported attribution. For tracking and UTMs, see analytics. For pixels and CAPI, see conversion-tracking. For CRM revenue, see revops. For AI search blind spots, see ai-seo."
 description_zh: "厘清哪些营销真正带来收入：归因模型、夸大转化的平台口径、MMM、增量与留出测试、自报告归因，以及播客和暗社媒的记功方法。质疑渠道是否真的有效时使用。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 examples:
   - "Is this channel actually driving revenue?"
   - "How should we credit podcast conversions?"
 examples_zh:
   - "这个渠道真的带来收入了吗？"
   - "播客带来的转化该怎么记功？"
+examples_ar:
+  - "هل تدرّ هذه القناة الإيرادات فعلًا؟"
+  - "كيف ينبغي أن ننسب تحويلات البودكاست؟"
 author: Corey Haines
 version: 1.1.10
 tags:

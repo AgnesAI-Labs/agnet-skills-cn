@@ -1,5 +1,6 @@
 ---
 name: "european-symposium-on-research-in-computer-security"
+name_ar: "مؤتمر ESORICS للأمن الحاسوبي"
 description: >-
   Use when targeting European Symposium on Research in Computer Security (ESORICS) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for security.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - european
   - symposium
@@ -18,10 +20,14 @@ examples:
   - Use european symposium on research in computer security for this task
   - Help me apply european symposium on research in computer security to my current project
 name_zh: "ESORICS 会议匹配"
+description_ar: "استخدمه عند استهداف الندوة الأوروبية لأبحاث أمن الحاسوب (ESORICS) أو تقرير ما إذا كانت مخطوطة في علوم الحاسوب تناسب هذه المنصة. يرمّز ملاءمة المؤتمر، والتأطير، ومعيار الأدلة، وفحوص دورة التقديم، ووضعية الرد، ومخاطر الرفض المكتبي في الأمن."
 description_zh: "面向欧洲计算机安全研究会议 ESORICS 评估安全稿件契合度，覆盖隐私、系统安全、密码学与应用安全，检查贡献定位、证据标准、投稿周期和初筛拒稿风险。"
 examples_zh:
   - "这篇系统安全论文投 ESORICS 合适吗？"
   - "按 ESORICS 的审稿偏好帮我检查一下这篇隐私保护稿件"
+examples_ar:
+  - "استخدم مؤتمر ESORICS للأمن الحاسوبي لهذه المهمة"
+  - "ساعدني في تطبيق مؤتمر ESORICS للأمن الحاسوبي على مشروعي الحالي"
 ---
 
 # European Symposium on Research in Computer Security (ESORICS)

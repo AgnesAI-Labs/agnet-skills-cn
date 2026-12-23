@@ -1,5 +1,6 @@
 ---
 name: "agsy-impact-and-implications"
+name_ar: "الأثر والآثار AgSy"
 description: >-
   Use when articulating why an Agricultural Systems (AgSy) result matters — its relevance for farm design, management, decision support, or policy. AgSy values systems analysis that informs a decision, so this is what separates an AgSy paper from a methods demo. It frames implications honestly within the model's scope; it does not over-claim or invent impact.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - agsy
   - impact
@@ -16,10 +18,14 @@ examples:
   - Use agsy impact and implications for this task
   - Help me apply agsy impact and implications to my current project
 name_zh: "《Agricultural Systems》影响与启示"
+description_ar: "يُستخدم عند بيان لماذا تهم نتيجة Agricultural Systems (AgSy) — صلتها بتصميم المزرعة أو الإدارة أو دعم القرار أو السياسة. تقدّر AgSy تحليل الأنظمة الذي يوجّه قرارًا، وهذا ما يفصل ورقة AgSy عن عرض للمنهج. يؤطّر الآثار بصدق ضمن نطاق النموذج؛ ولا يبالغ في الادعاء أو يختلق أثرًا."
 description_zh: "帮《Agricultural Systems》稿件说清研究结果的决策意义：对农场设计、管理、决策支持或政策的作用，在模型适用边界内诚实提炼启示，避免只像方法演示或过度宣称政策影响。"
 examples_zh:
   - "审稿人说我的 AgSy 论文没有应用价值，怎么在讨论部分写出决策启示？"
   - "这个模型结果能对农户和管理者提什么具体建议，又不至于过度承诺？"
+examples_ar:
+  - "استخدم الأثر والآثار AgSy لهذه المهمة"
+  - "ساعدني في تطبيق الأثر والآثار AgSy على مشروعي الحالي"
 ---
 
 # Impact & Implications (agsy-impact-and-implications)

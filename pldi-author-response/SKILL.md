@@ -1,5 +1,6 @@
 ---
 name: "pldi-author-response"
+name_ar: "رد مؤلف PLDI"
 description: >-
   Use when drafting a PLDI author response inside the short February window — triaging reviewer objections about soundness, baselines, and benchmark validity, correcting factual errors with pointers into the submitted PDF, and committing to feasible revisions without promising new systems work.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - pldi
   - author
@@ -16,10 +18,14 @@ examples:
   - Use pldi author response for this task
   - Help me apply pldi author response to my current project
 name_zh: "PLDI 作者答复"
+description_ar: "استخدمه عند صياغة رد مؤلف PLDI ضمن نافذة فبراير القصيرة — فرز اعتراضات المراجعين حول السلامة وخطوط الأساس وصلاحية المعايير، وتصحيح الأخطاء الواقعية بإشارات إلى PDF المقدّم، والالتزام بمراجعات قابلة للتنفيذ دون الوعد بعمل أنظمة جديد."
 description_zh: "在 PLDI 短暂的 2 月回应窗口内起草作者答复：对审稿人关于可靠性、基线和基准有效性的质疑做分类，用指向已提交 PDF 的方式纠正事实错误，并承诺可实现的修改而不许诺新系统工作。"
 examples_zh:
   - "PLDI 审稿意见来了，帮我在五天窗口内写作者答复"
   - "审稿人质疑我的基准不公平，帮我起草有针对性且不承诺新实验的 PLDI 回复"
+examples_ar:
+  - "استخدم رد مؤلف PLDI لهذه المهمة"
+  - "ساعدني في تطبيق رد مؤلف PLDI على مشروعي الحالي"
 ---
 
 # PLDI Author Response

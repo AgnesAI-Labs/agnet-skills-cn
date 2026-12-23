@@ -1,17 +1,23 @@
 ---
 name: wiki-ado-convert
+name_ar: "تحويل الويكي إلى تنسيق ADO"
 name_zh: "ADO Wiki 转换"
+description_ar: "يحوّل ويكي Markdown بصيغة VitePress/GFM إلى تنسيق متوافق مع Azure DevOps Wiki. يولّد سكربت بناء Node.js يحوّل صيغة Mermaid، ويزيل البيانات الأمامية (front matter)، ويصلح الروابط، ويخرج نسخًا متوافقة مع ADO إلى dist/ado-wiki/."
 description: Converts VitePress/GFM wiki markdown to Azure DevOps Wiki-compatible format. Generates a Node.js build script that transforms Mermaid syntax, strips front matter, fixes links, and outputs ADO-compatible copies to dist/ado-wiki/.
 description_zh: "把 VitePress/GFM 的 wiki markdown 转成 Azure DevOps Wiki 兼容格式：生成 Node.js 构建脚本处理 Mermaid、剥离 front matter、修链接，输出到 dist/ado-wiki/，源文件不动。要同步文档到 ADO Wiki 时使用。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 examples:
   - "Convert our wiki for Azure DevOps"
   - "Fix the Mermaid diagrams for ADO"
 examples_zh:
   - "把我们的 wiki 转成 ADO 兼容格式"
   - "处理一下 ADO 不支持的 Mermaid 图"
+examples_ar:
+  - "حوّل الويكي الخاص بنا إلى Azure DevOps"
+  - "أصلح مخططات Mermaid من أجل ADO"
 author: Microsoft
 version: 1.0.0
 tags:

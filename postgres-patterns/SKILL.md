@@ -1,17 +1,23 @@
 ---
 name: postgres-patterns
+name_ar: "أنماط PostgreSQL"
 name_zh: "PostgreSQL 模式"
+description_ar: "أنماط قواعد PostgreSQL لتحسين الاستعلامات وتصميم المخططات والفهرسة والأمان. مرجع سريع للأنماط الشائعة وأنواع الفهارس وأنواع البيانات وكشف الأنماط المضادة. مبني على أفضل ممارسات Supabase."
 description: PostgreSQL database patterns for query optimization, schema design, indexing, and security. Quick reference for common patterns, index types, data types, and anti-pattern detection. Based on Supabase best practices.
 description_zh: "PostgreSQL 数据库模式速查：查询优化、schema 设计、索引与安全，含常见反模式识别（基于 Supabase 最佳实践）。写 SQL 或设计表结构时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 examples:
   - "Which index type fits this query?"
   - "Review this schema for anti-patterns"
 examples_zh:
   - "这条查询该用哪种索引？"
   - "检查一下这个 schema 有没有反模式"
+examples_ar:
+  - "أي نوع فهرس يناسب هذا الاستعلام؟"
+  - "راجع هذا المخطط بحثًا عن أنماط مضادة"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

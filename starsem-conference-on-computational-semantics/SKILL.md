@@ -1,5 +1,6 @@
 ---
 name: "starsem-conference-on-computational-semantics"
+name_ar: "مؤتمر StarSem للدلالات الحاسوبية"
 description: >-
   Use when targeting StarSem Conference on Computational Semantics (*SEM) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for computational semantics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - starsem
   - conference
@@ -17,10 +19,14 @@ examples:
   - Use starsem conference on computational semantics for this task
   - Help me apply starsem conference on computational semantics to my current project
 name_zh: "StarSem 会议匹配"
+description_ar: "استخدمه عند استهداف StarSem Conference on Computational Semantics (*SEM) أو تقرير ما إذا كانت مخطوطة في علوم الحاسوب تناسب هذا المنفذ. يرمّز ملاءمة المؤتمر وتأطيره ومعيار الأدلة وفحوصات دورة التقديم وموقف الرد ومخاطر الرفض المكتبي في الدلالات الحاسوبية."
 description_zh: "判断计算语义学稿件是否适合投 StarSem 计算语义学会议（*SEM）：覆盖语义表示、语义解析、推理与语义评测等方向的会议定位、贡献框定、证据门槛、投稿周期核查和直接拒稿风险，帮助选会与改投重定位。"
 examples_zh:
   - "这篇语义解析和语义表示方向的文章适合投 StarSem *SEM 会议吗"
   - "按 StarSem 计算语义学会议的标准帮我框定论文贡献，评估有没有桌拒风险"
+examples_ar:
+  - "استخدم مؤتمر StarSem للدلالات الحاسوبية لهذه المهمة"
+  - "ساعدني في تطبيق مؤتمر StarSem للدلالات الحاسوبية على مشروعي الحالي"
 ---
 
 # StarSem Conference on Computational Semantics (*SEM)

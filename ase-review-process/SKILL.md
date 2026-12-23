@@ -1,5 +1,6 @@
 ---
 name: "ase-review-process"
+name_ar: "عملية مراجعة ASE"
 description: >-
   Use when reasoning about how an ASE (IEEE/ACM Automated Software Engineering) research submission is evaluated, covering double-anonymous review, the early-rejection stage before rebuttal, the Accept / Major revision / Reject outcomes, the criteria-bound revision round, and how ASE's process differs from FSE's PACMSE Major Revision, ICSE's cycles, and ISSTA's rounds.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ase
   - review
@@ -16,10 +18,14 @@ examples:
   - Use ase review process for this task
   - Help me apply ase review process to my current project
 name_zh: "ASE 审稿流程"
+description_ar: "يُستخدم عند التفكير في كيفية تقييم تقديم بحثي في ASE (IEEE/ACM Automated Software Engineering)، بما يغطي المراجعة مزدوجة إخفاء الهوية ومرحلة الرفض المبكر قبل الرد ونتائج القبول/المراجعة الكبرى/الرفض وجولة المراجعة المقيّدة بالمعايير وكيف تختلف عملية ASE عن PACMSE Major Revision في FSE ودورات ICSE وجولات ISSTA."
 description_zh: "解释 ASE 研究轨道的评审机制：双匿名评审、审稿回复前的早期拒稿门槛、Accept/Major revision/Reject 结果、按预设标准评审的修订轮，以及它与 FSE、ICSE、ISSTA 评审流程的差异。"
 examples_zh:
   - "ASE 的早期拒稿门槛是怎么触发的，如何判断我的稿子会不会在 rebuttal 前被拒？"
   - "ASE 的 Major Revision 轮和 ICSE 的周期有什么不同，修订时要准备什么？"
+examples_ar:
+  - "استخدم عملية مراجعة ASE لهذه المهمة"
+  - "ساعدني في تطبيق عملية مراجعة ASE على مشروعي الحالي"
 ---
 
 # ASE Review Process

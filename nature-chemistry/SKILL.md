@@ -1,5 +1,6 @@
 ---
 name: "nature-chemistry"
+name_ar: "Nature Chemistry"
 description: >-
   Use when targeting Nature Chemistry (Nat Chem) or deciding whether a chemistry manuscript fits this Springer Nature venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - nature
   - chemistry
@@ -15,10 +17,14 @@ examples:
   - Use nature chemistry for this task
   - Help me apply nature chemistry to my current project
 name_zh: "《Nature Chemistry》期刊匹配"
+description_ar: "استخدمه عند استهداف Nature Chemistry (Nat Chem) أو تقرير ما إذا كانت مخطوطة كيمياء تناسب هذه المنصة من Springer Nature. يشفّر ملاءمة المجلة، والتأطير، ومعيار المنهج والأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، وقواعد الرفض المكتبي."
 description_zh: "化学稿件是否契合 Nature Chemistry：该刊追求跨化学各领域的观念冲击、新范式或与更广泛科学问题的连接，而非子领域内的常规新颖性，并核对叙事口吻、体例与初筛风险。"
 examples_zh:
   - "我的有机合成方法学论文投 Nature Chemistry 需要怎样的概念高度？"
   - "按 Nature Chemistry 的口吻和体例评估这篇催化研究的匹配度"
+examples_ar:
+  - "استخدم Nature Chemistry لهذه المهمة"
+  - "ساعدني في تطبيق Nature Chemistry على مشروعي الحالي"
 ---
 
 # Nature Chemistry (nature-chemistry)

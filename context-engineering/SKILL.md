@@ -1,16 +1,23 @@
 ---
 name: context-engineering
+name_ar: "هندسة السياق"
 name_zh: 上下文工程
+description_ar: "يحسّن إعداد سياق الوكيل. استخدمه عند بدء جلسة جديدة، أو عندما تتدهور جودة مخرجات الوكيل، أو عند التنقل بين المهام، أو عندما تحتاج إلى تكوين ملفات القواعد والسياق لمشروع."
 description: Optimizes agent context setup. Use when starting a new session, when agent output quality degrades, when switching between tasks, or when you need to configure rules files and context for a project.
 description_zh: >-
   让 AI 在正确的时机拿到正确的信息：整理项目规则文件、安排上下文层级、规划任务切换方式，解决输出质量下滑、不守项目约定、跨模块切换后跑偏的问题。适合开新会话或者配置 AGENTS.md 的时候。
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples_zh:
   - 帮我整理项目的规则文件
   - 它老是不按我们的约定写
   - 换个任务之后就开始跑偏了
+examples_ar:
+  - "نظّف ملفات القواعد لدينا"
+  - "الوكيل يستمر في تجاهل اصطلاحاتنا"
+  - "تدهورت جودة المخرجات بعد التنقل بين المهام"
 examples:
   - Clean up our rules files
   - The agent keeps ignoring our conventions

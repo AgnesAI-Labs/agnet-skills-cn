@@ -1,5 +1,6 @@
 ---
 name: maps-geolocation
+name_ar: "الخرائط والموقع الجغرافي"
 description: >-
   Build location-based features with mapping APIs. Use when a user asks to
   integrate Google Maps, Mapbox, or Leaflet, implement geocoding and reverse
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - maps
   - geolocation
@@ -24,11 +26,15 @@ examples:
   - Use maps geolocation for this task
   - Help me apply maps geolocation to my current project
 name_zh: "地图与地理定位"
+description_ar: "ابنِ ميزات قائمة على الموقع باستخدام واجهات برمجة الخرائط. استخدمه عندما يطلب المستخدم دمج Google Maps أو Mapbox أو Leaflet، أو تنفيذ الترميز الجغرافي والعكسي، أو حساب المسارات والمسافات، أو بناء محدد مواقع المتاجر، أو إضافة خرائط تفاعلية إلى تطبيقات الويب، أو تنفيذ السياج الجغرافي، أو العمل مع GeoJSON، أو بناء أنظمة تتبع التوصيل، أو تحسين مسارات الأسطول، أو عرض الخرائط الحرارية، أو تنفيذ الإكمال التلقائي للعناوين، أو بناء أي تطبيق واعٍ بالموقع. يغطي Google Maps Platform وMapbox وLeaflet وOpenStreetMap/Nominatim."
 description_zh: >-
   集成 Google Maps Platform、Mapbox、Leaflet 和 OpenStreetMap/Nominatim，实现地理编码、路线规划、围栏、门店查询、热力图和地址自动补全。
 examples_zh:
   - "给咖啡连锁做一个带地址搜索的门店查询页"
   - "给配送车队做路线优化并加上地理围栏告警"
+examples_ar:
+  - "استخدم الخرائط والموقع الجغرافي لهذه المهمة"
+  - "ساعدني في تطبيق الخرائط والموقع الجغرافي على مشروعي الحالي"
 ---
 
 # Maps & Geolocation

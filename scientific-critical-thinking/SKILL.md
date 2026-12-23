@@ -1,5 +1,6 @@
 ---
 name: scientific-critical-thinking
+name_ar: "التفكير النقدي العلمي"
 description: >-
   Evaluates scientific claims and evidence quality. Applies to experimental
   design validity, biases and confounders, statistical interpretation, evidence
@@ -12,6 +13,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - scientific
   - critical
@@ -20,11 +22,15 @@ examples:
   - Use scientific critical thinking for this task
   - Help me apply scientific critical thinking to my current project
 name_zh: "科学批判性思维"
+description_ar: "يقيّم الادعاءات العلمية وجودة الأدلة. ينطبق على صلاحية تصميم التجارب والتحيزات والمتغيرات الملبِسة والتفسير الإحصائي وأطر تصنيف الأدلة (GRADE، Cochrane Risk of Bias) وتعليم التحليل النقدي. يدعم نقد الأدلة وتحديد العيوب؛ أما كتابة المراجعة النظيرة الرسمية فتنتمي إلى peer-review."
 description_zh: >-
   系统评估科学论断与证据质量，涵盖实验设计有效性、偏差与混杂因素、统计解读，以及 GRADE、Cochrane 偏倚风险等证据分级框架，适合文献审读与科研教学。
 examples_zh:
   - "帮我按 GRADE 框架评估这篇临床研究结论的证据等级和主要局限"
   - "检查这个实验设计是否存在选择偏差和未控制的混杂变量"
+examples_ar:
+  - "استخدم التفكير النقدي العلمي لهذه المهمة"
+  - "ساعدني في تطبيق التفكير النقدي العلمي على مشروعي الحالي"
 ---
 
 # Scientific Critical Thinking

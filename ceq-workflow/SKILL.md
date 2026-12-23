@@ -1,5 +1,6 @@
 ---
 name: "ceq-workflow"
+name_ar: "سير عمل CEQ"
 description: >-
   Use when deciding which ceq-* sub-skill to invoke next, or when sequencing manuscript work from fit judgment through rebuttal for 《经济学(季刊)》 (China Economic Quarterly, CEQ). Routes — does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ceq
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use ceq workflow for this task
   - Help me apply ceq workflow to my current project
 name_zh: "《经济学(季刊)》项目流程"
+description_ar: "تُستخدم عند تقرير أي مهارة فرعية ceq-* تستدعيها تاليًا، أو عند تسلسل عمل المخطوطة من الحكم على الملاءمة حتى الرد لـ 《经济学(季刊)》(China Economic Quarterly، CEQ). توجّه — ولا تحل محل — المهارات المتخصصة."
 description_zh: "《经济学(季刊)》稿件写作的路由器：按当前所处阶段（匹配度判断、选题、文献、识别、统计推断、图表、英文摘要、投稿或回复）推荐该用的 ceq-* 子技能，不替代专门技能。"
 examples_zh:
   - "《经济学(季刊)》的稿子不知道该先改识别还是先改英文摘要，下一步做什么？"
   - "帮我把 CEQ 从选题到回复信的各阶段排个流程"
+examples_ar:
+  - "استخدم سير عمل CEQ لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل CEQ على مشروعي الحالي"
 ---
 
 # 《经济学(季刊)》工作流（ceq-workflow）

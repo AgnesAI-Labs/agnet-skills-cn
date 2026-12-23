@@ -1,5 +1,6 @@
 ---
 name: "jeea-submission"
+name_ar: "التقديم — JEEA"
 description: >-
   Use when running the final pre-submission preflight for the Journal of the European Economic Association (JEEA) via the EEA submission system — EEA membership gate, submission fee, single-blind format, online appendix, the no-asterisks house style, and the data-policy declarations. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jeea
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use jeea submission for this task
   - Help me apply jeea submission to my current project
 name_zh: "《Journal of the European Economic Association》投稿检查"
+description_ar: "استخدمها عند إجراء الفحص النهائي قبل التقديم إلى Journal of the European Economic Association (JEEA) عبر نظام تقديم EEA — بوابة عضوية EEA، ورسم التقديم، وتنسيق أحادي التعمية، والملحق الإلكتروني، وأسلوب المجلة بلا نجمات، وإقرارات سياسة البيانات. فحوصات نهائية؛ ولا تصوغ المحتوى."
 description_zh: "通过 EEA 投稿系统提交 JEEA 前的最终核查：通讯作者须为在籍 EEA 会员、100 欧元投稿费、单盲格式、在线附录、禁用显著性星号的版式要求以及数据政策声明。"
 examples_zh:
   - "明天要投 JEEA，帮我检查会员资格、投稿费、文件和声明是否齐全"
   - "JEEA 要求不用显著性星号，帮我把表格和正文的版式核查一遍"
+examples_ar:
+  - "استخدم التقديم — JEEA لهذه المهمة"
+  - "ساعدني في تطبيق التقديم — JEEA على مشروعي الحالي"
 ---
 
 # Submission Preflight (jeea-submission)

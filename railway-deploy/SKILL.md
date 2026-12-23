@@ -1,5 +1,6 @@
 ---
 name: railway-deploy
+name_ar: "نشر التطبيقات على Railway"
 description: >-
   Deploys and manages apps on Railway with the Railway CLI: project setup,
   deploys, services, databases, environment variables, logs and scaling. Use
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - railway
   - deploy
@@ -23,11 +25,15 @@ examples:
   - Use railway deploy for this task
   - Help me apply railway deploy to my current project
 name_zh: "Railway 部署"
+description_ar: "ينشر التطبيقات ويديرها على Railway باستخدام Railway CLI: إعداد المشروع، والنشر، والخدمات، وقواعد البيانات، ومتغيرات البيئة، والسجلات، والتوسيع. استخدمها عندما يطلب المستخدم النشر على Railway، أو التحقق من حالة النشر، أو تعيين متغيرات البيئة على Railway، أو عرض سجلات Railway، أو ربط مشروع Railway، أو إضافة قاعدة بيانات على Railway، أو توسيع خدمة Railway، أو إدارة بيئات Railway، أو إعادة النشر، أو تشغيل الأوامر بمتغيرات بيئة Railway."
 description_zh: >-
   使用 Railway CLI 在 Railway 平台上部署和管理应用，涵盖项目关联、部署发布、服务与数据库、环境变量、日志查看和扩缩容。
 examples_zh:
   - "帮我把这个 Node 项目部署到 Railway，并加上一个 PostgreSQL 数据库"
   - "查看 Railway 上这个服务的最近日志，看看部署为什么失败"
+examples_ar:
+  - "استخدم نشر التطبيقات على Railway لهذه المهمة"
+  - "ساعدني في تطبيق نشر التطبيقات على Railway على مشروعي الحالي"
 ---
 
 # Railway Deploy

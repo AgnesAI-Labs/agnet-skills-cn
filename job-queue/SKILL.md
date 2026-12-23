@@ -1,5 +1,6 @@
 ---
 name: job-queue
+name_ar: "قوائم انتظار المهام"
 description: >-
   Build job queues and background worker systems using BullMQ, Celery, or
   Sidekiq. Use when you need to offload slow tasks from request handlers — email
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - job-queue
   - background-workers
@@ -24,11 +26,15 @@ examples:
   - Use job queue for this task
   - Help me apply job queue to my current project
 name_zh: "作业队列"
+description_ar: "ابنِ قوائم انتظار مهام وأنظمة عمال خلفية باستخدام BullMQ أو Celery أو Sidekiq. استخدمها عندما تحتاج إلى تفريغ المهام البطيئة من معالجات الطلبات — إرسال البريد، وتوليد PDF، ومعالجة الصور، وتصدير البيانات، أو أي عمل يستغرق أكثر من بضع مئات من المللي ثانية. تغطي أولويات المهام، والتحكم في التزامن، والمهام المجدولة، وتتبع التقدم، والإيقاف اللطيف. الكلمات المفتاحية: background job، worker، queue، async task، BullMQ، Celery، cron job، scheduled task، job retry."
 description_zh: >-
   使用 BullMQ、Celery 或 Sidekiq 构建后台任务队列和 Worker 系统，支持任务优先级、并发控制、定时任务、进度追踪和优雅关闭。
 examples_zh:
   - "帮我用 BullMQ 搭一个 PDF 报告生成的后台任务队列"
   - "用 Celery 实现图片处理流水线，支持重试和并发控制"
+examples_ar:
+  - "استخدم قوائم انتظار المهام لهذه المهمة"
+  - "ساعدني في تطبيق قوائم انتظار المهام على مشروعي الحالي"
 ---
 
 # Job Queue

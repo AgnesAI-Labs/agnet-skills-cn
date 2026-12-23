@@ -1,5 +1,6 @@
 ---
 name: free-tool-strategy
+name_ar: "استراتيجية الأدوات المجانية"
 description: >-
   Use when considering a free calculator, grader, checker or generator as a
   marketing asset, before building it. Estimates traffic, leads and ROI with
@@ -10,6 +11,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - free
   - tool
@@ -18,11 +20,15 @@ examples:
   - Use free tool strategy for this task
   - Help me apply free tool strategy to my current project
 name_zh: "免费工具引流策略"
+description_ar: "استخدمه عند التفكير في آلة حاسبة أو مُقيّم أو مدقّق أو مولّد مجاني كأصل تسويقي، قبل بنائه. يقدّر الزيارات والعملاء المحتملين والعائد على الاستثمار باستخدام tool_roi_estimator.py، ويقيّم الفكرة من حيث طلب البحث وملاءمتها."
 description_zh: >-
   在动手开发免费计算器、评分器、检测器或生成器等营销工具前，评估其搜索需求、引流潜力和投入产出比，并指导工具设计、上线与效果衡量。
 examples_zh:
   - "我想做个免费的房贷计算器给网站引流，先帮我评估值不值得做"
   - "用 tool_roi_estimator.py 估算一下这个免费检测工具能带来多少线索"
+examples_ar:
+  - "استخدم استراتيجية الأدوات المجانية لهذه المهمة"
+  - "ساعدني في تطبيق استراتيجية الأدوات المجانية على مشروعي الحالي"
 ---
 
 # Free Tool Strategy

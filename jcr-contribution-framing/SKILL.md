@@ -1,5 +1,6 @@
 ---
 name: "jcr-contribution-framing"
+name_ar: "صياغة المساهمة — JCR"
 description: >-
   Use when writing or sharpening the conceptual contribution of a Journal of Consumer Research (JCR) manuscript and drafting the mandatory 300-word Consumer Relevance and Contribution Statement. Turns results into an explicit theory contribution about consumption; it does not run the studies (jcr-data-analysis).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jcr
   - contribution
@@ -16,10 +18,14 @@ examples:
   - Use jcr contribution framing for this task
   - Help me apply jcr contribution framing to my current project
 name_zh: "《Journal of Consumer Research》贡献凝练"
+description_ar: "استخدمها عند كتابة أو صقل المساهمة المفاهيمية لمخطوطة Journal of Consumer Research (JCR) وصياغة بيان أهمية ومساهمة المستهلك الإلزامي المكوّن من 300 كلمة. تحوّل النتائج إلى مساهمة نظرية صريحة عن الاستهلاك؛ ولا تجري الدراسات (jcr-data-analysis)."
 description_zh: "撰写或打磨 Journal of Consumer Research 稿件的概念贡献，并起草投稿必需的 300 词 Consumer Relevance and Contribution Statement，把结果转化为关于消费的明确理论贡献。"
 examples_zh:
   - "帮我写这篇 JCR 稿件投稿要交的 300 词 Consumer Relevance and Contribution Statement"
   - "审稿人说贡献太描述性，帮我按 Journal of Consumer Research 的标准提炼概念贡献"
+examples_ar:
+  - "استخدم صياغة المساهمة — JCR لهذه المهمة"
+  - "ساعدني في تطبيق صياغة المساهمة — JCR على مشروعي الحالي"
 ---
 
 # Contribution Framing (jcr-contribution-framing)

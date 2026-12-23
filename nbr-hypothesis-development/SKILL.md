@@ -1,5 +1,6 @@
 ---
 name: "nbr-hypothesis-development"
+name_ar: "تطوير الفرضيات في 南开管理评论"
 description: >-
   Use to develop hypotheses for 《南开管理评论》 (Nankai Business Review) so each is backed by an explicit theoretical mechanism, not intuition. Use when hypotheses read as "we expect a positive relationship", when mediation/moderation logic is asserted without a mechanism, or when the hypothesis set is not derived from the theory invoked in the introduction.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - nbr
   - hypothesis
@@ -16,10 +18,14 @@ examples:
   - Use nbr hypothesis development for this task
   - Help me apply nbr hypothesis development to my current project
 name_zh: "《南开管理评论》假设推演"
+description_ar: "استخدمه لتطوير الفرضيات لـ《南开管理评论》(Nankai Business Review) بحيث تستند كل فرضية إلى آلية نظرية صريحة لا إلى الحدس. استخدمه عندما تُقرأ الفرضيات كـ«نتوقع علاقة إيجابية»، أو يُؤكَّد منطق الوساطة/التعديل دون آلية، أو لا تُشتق مجموعة الفرضيات من النظرية المستشهد بها في المقدمة."
 description_zh: "推演《南开管理评论》稿件的假设：每条假设都要讲清可命名的理论机制，主效应、中介、调节和被调节的中介各有推演要求，并核对假设集与引言所用理论是否一致。"
 examples_zh:
   - "我的假设只写了 X 与 Y 正相关，按《南开管理评论》要求怎么补机制链？"
   - "帮我把被调节的中介假设重新推演，说明调节的是哪一段机制"
+examples_ar:
+  - "استخدم تطوير الفرضيات في 南开管理评论 لهذه المهمة"
+  - "ساعدني في تطبيق تطوير الفرضيات في 南开管理评论 على مشروعي الحالي"
 ---
 
 # 假设推演（nbr-hypothesis-development）

@@ -1,5 +1,6 @@
 ---
 name: rspec-skill
+name_ar: "RSpec"
 description: >-
   Generates RSpec tests in Ruby with describe/context/it blocks, matchers,
   let/before hooks, and mocking. Use when user mentions "RSpec", "describe do",
@@ -11,6 +12,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - rspec
   - skill
@@ -18,11 +20,15 @@ examples:
   - Use rspec skill for this task
   - Help me apply rspec skill to my current project
 name_zh: "RSpec 测试"
+description_ar: "يولّد اختبارات RSpec بلغة Ruby مع كتل describe/context/it، والمطابقات (matchers)، وخطافات let/before، والمحاكاة (mocking). استخدمه عندما يذكر المستخدم \"RSpec\" أو \"describe do\" أو \"expect().to\" أو \"Ruby test\". يُفعّل عند: \"RSpec\" و\"expect().to eq()\" و\"describe do\" و\"Ruby test\" و\"spec file\"."
 description_zh: >-
   使用 describe、context、it 块、匹配器、let 和 before 钩子以及 mock 生成 Ruby RSpec 测试，覆盖单元测试、共享示例和常见反模式。
 examples_zh:
   - "给 User 模型写一份 RSpec 测试，包含验证和回调"
   - "用 RSpec 的 stub 和 shared_examples 重构这个订单测试"
+examples_ar:
+  - "استخدم RSpec لهذه المهمة"
+  - "ساعدني في تطبيق RSpec على مشروعي الحالي"
 ---
 
 # RSpec Testing Skill

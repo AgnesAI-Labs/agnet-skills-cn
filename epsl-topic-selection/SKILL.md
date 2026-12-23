@@ -1,5 +1,6 @@
 ---
 name: "epsl-topic-selection"
+name_ar: "اختيار موضوع EPSL"
 description: >-
   Use when deciding whether a result fits Earth and Planetary Science Letters (EPSL) and how to frame it. EPSL takes concise, high-significance Letters on physical, chemical and mechanical processes of the Earth and planets, and desk-declines regional case studies without process-level insight, so this skill pressure-tests the frontier claim before you invest. It frames the contribution; it does not run analyses.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - epsl
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use epsl topic selection for this task
   - Help me apply epsl topic selection to my current project
 name_zh: "《Earth and Planetary Science Letters》选题定位"
+description_ar: "استخدمها عند تقرير ما إذا كانت النتيجة تناسب Earth and Planetary Science Letters (EPSL) وكيفية تأطيرها. تقبل EPSL رسائل موجزة عالية الأهمية حول العمليات الفيزيائية والكيميائية والميكانيكية للأرض والكواكب، وترفض مكتبيًا دراسات الحالة الإقليمية دون رؤية على مستوى العمليات، لذا تختبر هذه المهارة ادعاء الحدود قبل أن تستثمر. تؤطّر الإسهام؛ ولا تنفّذ التحليلات."
 description_zh: "判断一项结果是否适合投 Earth and Planetary Science Letters 以及如何框定：EPSL 只收关于地球和行星物理、化学与力学过程的简洁高意义 Letters，无过程洞察的区域案例会被桌拒；帮助在投入前检验前沿主张并定位贡献。"
 examples_zh:
   - "我这篇某造山带的区域案例研究能投 EPSL 吗，还是该选专业期刊？"
   - "帮我判断这个同位素数据能不能提炼成 Earth and Planetary Science Letters 要的过程层面问题"
+examples_ar:
+  - "استخدم اختيار موضوع EPSL لهذه المهمة"
+  - "ساعدني في تطبيق اختيار موضوع EPSL على مشروعي الحالي"
 ---
 
 # Topic Selection & Fit (epsl-topic-selection)

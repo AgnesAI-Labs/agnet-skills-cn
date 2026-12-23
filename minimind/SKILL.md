@@ -1,5 +1,6 @@
 ---
 name: minimind
+name_ar: "MiniMind"
 description: >-
   MiniMind is an open-source PyTorch project that trains a 64M-parameter
   GPT-style language model from scratch on one GPU in about two hours. Use when
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - llm-training
   - gpt
@@ -22,11 +24,15 @@ examples:
   - Use minimind for this task
   - Help me apply minimind to my current project
 name_zh: "MiniMind 模型训练"
+description_ar: "MiniMind مشروع PyTorch مفتوح المصدر يدرّب نموذجًا لغويًا بأسلوب GPT بـ64 مليون معلمة من الصفر على GPU واحد في نحو ساعتين. استخدمه عندما يريد المستخدم تعلّم كيفية عمل LLMs ببناء واحد، أو التدريب المسبق والضبط الدقيق لنموذج صغير، أو تشغيل تجارب LoRA أو DPO أو PPO/GRPO على نموذج صغير، أو تقديم نقطة تحقق MiniMind عبر API متوافق مع OpenAI."
 description_zh: >-
   MiniMind 开源 PyTorch 项目，可在单张消费级 GPU 上约两小时从零训练 64M 参数的 GPT 风格语言模型，支持 SFT、LoRA、DPO 和 PPO/GRPO。
 examples_zh:
   - "在一张 GPU 上从零训练一个 MiniMind 小模型并跑通对话"
   - "用自己的问答数据对 MiniMind 做 LoRA 微调并部署成 API"
+examples_ar:
+  - "استخدم MiniMind لهذه المهمة"
+  - "ساعدني في تطبيق MiniMind على مشروعي الحالي"
 ---
 
 # MiniMind

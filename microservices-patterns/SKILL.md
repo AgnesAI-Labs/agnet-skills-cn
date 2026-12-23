@@ -1,5 +1,6 @@
 ---
 name: microservices-patterns
+name_ar: "أنماط الخدمات المصغّرة"
 description: >-
   Design microservices architectures with service boundaries, event-driven
   communication, and resilience patterns. Use when building distributed systems,
@@ -10,6 +11,7 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - microservices
   - patterns
@@ -17,11 +19,15 @@ examples:
   - Use microservices patterns for this task
   - Help me apply microservices patterns to my current project
 name_zh: "微服务架构模式"
+description_ar: "صمّم معماريات الخدمات المصغّرة بحدود الخدمات والتواصل القائم على الأحداث وأنماط المرونة. استخدمه عند بناء أنظمة موزعة أو تفكيك الأنظمة الأحادية أو تنفيذ الخدمات المصغّرة."
 description_zh: >-
   设计微服务架构，涵盖服务边界划分、事件驱动通信、分布式数据管理和熔断重试等弹性模式，适用于拆分单体或构建分布式系统。
 examples_zh:
   - "帮我按业务能力把这套单体应用拆分成微服务边界"
   - "给订单服务设计事件驱动通信和熔断降级的容错方案"
+examples_ar:
+  - "استخدم أنماط الخدمات المصغّرة لهذه المهمة"
+  - "ساعدني في تطبيق أنماط الخدمات المصغّرة على مشروعي الحالي"
 ---
 
 # Microservices Patterns

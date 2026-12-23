@@ -1,5 +1,6 @@
 ---
 name: "conducting-api-security-testing"
+name_ar: "اختبار أمان API"
 description: >-
   'Conducts security testing of REST, GraphQL, and gRPC APIs to identify vulnerabilities in authentication, authorization, rate limiting, input validation, and business logic. The tester uses the OWASP API Security Top 10 as the testing framework, combining Burp Suite interception with Postman collections and custom scripts to test endpoint security at every privilege level. Activates for requests involving API security testing, REST API pentest, GraphQL security assessment, or API vulnerability testing. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - api
   - security
@@ -15,10 +17,14 @@ examples:
   - Use conducting api security testing for this task
   - Help me apply conducting api security testing to my current project
 name_zh: "API 安全测试"
+description_ar: "يجري اختبار أمان لواجهات REST وGraphQL وgRPC API لتحديد الثغرات في المصادقة والتصريح وتحديد المعدل والتحقق من المدخلات ومنطق الأعمال. يستخدم المختبر OWASP API Security Top 10 كإطار اختبار، ويجمع اعتراض Burp Suite مع مجموعات Postman وسكربتات مخصصة لاختبار أمان نقاط النهاية في كل مستوى صلاحيات. يُفعّل للطلبات المتعلقة باختبار أمان API أو اختبار اختراق REST API أو تقييم أمان GraphQL أو اختبار ثغرات API."
 description_zh: "依据 OWASP API Security Top 10 对 REST、GraphQL 和 gRPC API 做安全测试，借助 Burp Suite、Postman 和自定义脚本在多个权限级别下检查认证、授权、限流、输入校验和业务逻辑漏洞。"
 examples_zh:
   - "按 OWASP API Top 10 给我们的 REST 和 GraphQL 接口做一次渗透测试"
   - "用 Burp 和 Postman 在不同权限 token 下测这组 API 有没有越权访问"
+examples_ar:
+  - "استخدم اختبار أمان API لهذه المهمة"
+  - "ساعدني في تطبيق اختبار أمان API على مشروعي الحالي"
 ---
 # Conducting API Security Testing
 

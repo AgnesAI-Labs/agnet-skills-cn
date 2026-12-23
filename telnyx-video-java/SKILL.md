@@ -1,5 +1,6 @@
 ---
 name: "telnyx-video-java"
+name_ar: "الفيديو — Java SDK"
 description: >-
   Create and manage video rooms for real-time video communication and conferencing. This skill provides Java SDK examples.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - video
@@ -16,10 +18,14 @@ examples:
   - Use telnyx video java for this task
   - Help me apply telnyx video java to my current project
 name_zh: "Telnyx 视频会议室（Java）"
+description_ar: "أنشئ وأدِر غرف الفيديو للتواصل المرئي الفوري والمؤتمرات. توفّر هذه المهارة أمثلة Java SDK."
 description_zh: "Java 项目集成 Telnyx Video，调用 SDK 创建和管理视频房间，用于搭建实时视频通话与多方会议功能。"
 examples_zh:
   - "Java 里怎么用 SDK 创建和管理 Telnyx 视频房间"
   - "用 Java SDK 查询视频房间列表并删除旧房间"
+examples_ar:
+  - "استخدم الفيديو — Java SDK لهذه المهمة"
+  - "ساعدني في تطبيق الفيديو — Java SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

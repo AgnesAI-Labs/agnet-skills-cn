@@ -1,5 +1,6 @@
 ---
 name: "detecting-living-off-the-land-attacks"
+name_ar: "كشف هجمات العيش على موارد الجهاز"
 description: >-
   'Detect abuse of legitimate Windows binaries (LOLBins) used for living off the land attacks. Monitors process creation, command-line arguments, and parent-child relationships to identify suspicious LOLBin execution patterns. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - living
   - off
@@ -17,10 +19,14 @@ examples:
   - Use detecting living off the land attacks for this task
   - Help me apply detecting living off the land attacks to my current project
 name_zh: "就地取材攻击检测"
+description_ar: "اكتشف إساءة استخدام ملفات Windows الثنائية الشرعية (LOLBins) المستخدمة في هجمات العيش على موارد الجهاز. يراقب إنشاء العمليات ومعاملات سطر الأوامر وعلاقات الأب-الابن لتحديد أنماط تنفيذ LOLBin المشبوهة."
 description_zh: "监控进程创建、命令行参数和父子进程关系，发现攻击者滥用 certutil、PowerShell 等合法 Windows 二进制（LOLBins）实施就地取材攻击的可疑执行模式。"
 examples_zh:
   - "检查进程创建日志里有没有可疑的 certutil 下载命令"
   - "分析父子进程关系，找出 Office 程序启动的异常 LOLBin 命令"
+examples_ar:
+  - "استخدم كشف هجمات العيش على موارد الجهاز لهذه المهمة"
+  - "ساعدني في تطبيق كشف هجمات العيش على موارد الجهاز على مشروعي الحالي"
 ---
 
 # Detecting Living Off the Land Attacks

@@ -1,5 +1,6 @@
 ---
 name: selenium
+name_ar: "Selenium"
 description: >-
   When the user wants to automate browser testing across multiple browsers using
   Selenium WebDriver. Also use when the user mentions "selenium," "WebDriver,"
@@ -11,6 +12,7 @@ license: Apache-2.0
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
+category_name_ar: "إنتاجية المكتب"
 tags:
   - browser-automation
   - e2e-testing
@@ -21,11 +23,15 @@ examples:
   - Use selenium for this task
   - Help me apply selenium to my current project
 name_zh: "Selenium 浏览器自动化"
+description_ar: "يُستخدم عندما يريد المستخدم أتمتة اختبار المتصفح عبر متصفحات متعددة باستخدام Selenium WebDriver. يُستخدم أيضًا عندما يذكر المستخدم «selenium» أو «WebDriver» أو «أتمتة المتصفح» أو «اختبار عبر المتصفحات» أو «اختبار المتصفح» أو «اختبار Chrome بلا واجهة» أو «Selenium Grid». لاختبار الجوال، راجع appium."
 description_zh: >-
   用 Selenium WebDriver 编写跨浏览器自动化测试，支持 JavaScript、Python、Java 和 C#，涵盖页面对象模式、等待处理、Selenium Grid 并行执行和 CI 集成。
 examples_zh:
   - "用 Python 和 pytest 写一套 Chrome 与 Firefox 的跨浏览器登录测试"
   - "帮我用 Docker 搭建 Selenium Grid，让测试在多个浏览器上并行运行"
+examples_ar:
+  - "استخدم Selenium لهذه المهمة"
+  - "ساعدني في تطبيق Selenium على مشروعي الحالي"
 ---
 
 # Selenium

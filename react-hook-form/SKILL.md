@@ -1,5 +1,6 @@
 ---
 name: react-hook-form
+name_ar: "React Hook Form"
 description: >-
   React Hook Form is a React library for building forms with uncontrolled
   inputs, so typing does not re-render the whole form. Use when the user wants
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - react-hook-form
   - forms
@@ -22,11 +24,15 @@ examples:
   - Use react hook form for this task
   - Help me apply react hook form to my current project
 name_zh: "React Hook Form 表单"
+description_ar: "React Hook Form مكتبة React لبناء النماذج بمدخلات غير خاضعة للتحكم، بحيث لا يعيد الكتابة عرض النموذج بأكمله. استخدمها عندما يريد المستخدم التحقق من النماذج في React أو Next.js، أو نموذج تسجيل أو دفع مع Zod، أو قوائم حقول ديناميكية باستخدام useFieldArray، أو أخطاء من الخادم تُربط بالحقول، أو إعادة عرض أقل من watch."
 description_zh: >-
   使用 React Hook Form 构建非受控输入表单以减少重渲染，支持 Zod 校验、useFieldArray 动态字段、服务端错误映射和 Next.js Server Actions。
 examples_zh:
   - "帮我用 React Hook Form 和 Zod 写一个注册表单，带校验和错误提示"
   - "这个表单有动态增删的收货地址字段，用 useFieldArray 实现"
+examples_ar:
+  - "استخدم React Hook Form لهذه المهمة"
+  - "ساعدني في تطبيق React Hook Form على مشروعي الحالي"
 ---
 
 # React Hook Form

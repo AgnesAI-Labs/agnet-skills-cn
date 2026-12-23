@@ -1,5 +1,6 @@
 ---
 name: "collecting-threat-intelligence-with-misp"
+name_ar: "جمع استخبارات التهديدات عبر MISP"
 description: >-
   Deploy MISP, configure threat feeds (MISP community, freetext, TAXII, CSV), and use the PyMISP API to programmatically fetch, add, and search events and IOCs, building automated collection pipelines that aggregate indicators from community and commercial sources. Use when gathering, storing, or correlating IOCs and threat intelligence, or when scripting MISP ingestion via PyMISP.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - collecting
   - threat
@@ -17,10 +19,14 @@ examples:
   - Use collecting threat intelligence with misp for this task
   - Help me apply collecting threat intelligence with misp to my current project
 name_zh: "MISP 威胁情报收集"
+description_ar: "انشر MISP، وكوّن موجزات التهديدات (مجتمع MISP، freetext، TAXII، CSV)، واستخدم PyMISP API لجلب الأحداث وIOCs وإضافتها والبحث فيها برمجياً، وبناء خطوط جمع آلية تجمع المؤشرات من المصادر المجتمعية والتجارية. استخدمه عند جمع IOCs واستخبارات التهديدات أو تخزينها أو ربطها، أو عند كتابة سكربتات إدخال MISP عبر PyMISP."
 description_zh: "部署 MISP 并配置 MISP 社区、freetext、TAXII、CSV 等情报源，使用 PyMISP API 以编程方式拉取、添加和检索事件与 IOC，构建自动化情报采集管道。"
 examples_zh:
   - "用 PyMISP 写脚本从 MISP 社区源定时拉取事件并同步到内部实例"
   - "帮我在 MISP 里配好 feed 并在 Python 里按类型和标签检索 IOC"
+examples_ar:
+  - "استخدم جمع استخبارات التهديدات عبر MISP لهذه المهمة"
+  - "ساعدني في تطبيق جمع استخبارات التهديدات عبر MISP على مشروعي الحالي"
 ---
 # Collecting Threat Intelligence with MISP
 

@@ -1,5 +1,6 @@
 ---
 name: "telnyx-webrtc-python"
+name_ar: "WebRTC — Python SDK"
 description: >-
   Manage WebRTC credentials and mobile push notification settings. Use when building browser-based or mobile softphone applications. This skill provides Python SDK examples.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - webrtc
@@ -16,10 +18,14 @@ examples:
   - Use telnyx webrtc python for this task
   - Help me apply telnyx webrtc python to my current project
 name_zh: "Telnyx WebRTC 凭据管理（Python）"
+description_ar: "أدِر بيانات اعتماد WebRTC وإعدادات إشعارات الدفع للجوال. استخدمه عند بناء تطبيقات هاتف ناعم للمتصفح أو الجوال. توفّر هذه المهارة أمثلة Python SDK."
 description_zh: "用 Python SDK 管理 Telnyx WebRTC 凭据与移动推送通知设置，包括生成凭据、查询和撤销，用于软电话应用的后端配置。"
 examples_zh:
   - "用 Python SDK 生成 WebRTC 凭据并查看列表"
   - "Python 里怎么配置 Telnyx 的推送通知设置"
+examples_ar:
+  - "استخدم WebRTC — Python SDK لهذه المهمة"
+  - "ساعدني في تطبيق WebRTC — Python SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

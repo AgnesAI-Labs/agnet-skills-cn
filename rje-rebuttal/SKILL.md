@@ -1,5 +1,6 @@
 ---
 name: "rje-rebuttal"
+name_ar: "الرد على المحكمين لـ RJE"
 description: >-
   Use when responding to a revise-and-resubmit from The RAND Journal of Economics (RJE) — answering the two anonymous referees and the handling Editor on an industrial-organization manuscript while respecting the hard page caps and RJE house style. Strategy for the response letter; it does not rewrite the article.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - rje
   - rebuttal
@@ -15,10 +17,14 @@ examples:
   - Use rje rebuttal for this task
   - Help me apply rje rebuttal to my current project
 name_zh: "《The RAND Journal of Economics》审稿回复"
+description_ar: "استخدمه عند الرد على طلب مراجعة وإعادة تقديم من The RAND Journal of Economics (RJE) — الإجابة عن المحكمين المجهولين والمحرر المسؤول عن مخطوطة تنظيم صناعي مع احترام سقف الصفحات الصارم وأسلوب RJE. استراتيجية لخطاب الرد؛ ولا يعيد كتابة المقال."
 description_zh: "应对《The RAND Journal of Economics》（RJE）的修回决定：围绕处理编辑的综合意见和两位匿名审稿人的报告起草回复策略，在 50 页硬性上限内协调相互冲突的修改要求。"
 examples_zh:
   - "帮我分析 RJE 修回信，处理编辑最看重哪些点？"
   - "两个 RJE 审稿人的要求互相打架，还卡着 50 页上限，怎么取舍和回复？"
+examples_ar:
+  - "استخدم الرد على المحكمين لـ RJE لهذه المهمة"
+  - "ساعدني في تطبيق الرد على المحكمين لـ RJE على مشروعي الحالي"
 ---
 
 # R&R Rebuttal Strategy (rje-rebuttal)

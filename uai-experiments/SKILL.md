@@ -1,5 +1,6 @@
 ---
 name: "uai-experiments"
+name_ar: "تجارب UAI"
 description: >-
   Use when designing or auditing UAI experiments where inference quality is the endpoint, covering calibration and coverage measurement, posterior diagnostics, structure-recovery metrics for causal and graphical models, seeded repeated runs, baselines from both sampling and optimization families, and mapping each claim to its evidence.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - uai
   - experiments
@@ -15,10 +17,14 @@ examples:
   - Use uai experiments for this task
   - Help me apply uai experiments to my current project
 name_zh: "UAI 实验设计"
+description_ar: "يُستخدم عند تصميم تجارب UAI أو تدقيقها عندما تكون جودة الاستدلال هي محور القياس، بما يشمل المعايرة وقياس التغطية وتشخيص التوزيعات الخلفية ومقاييس استرداد البنية للنماذج السببية والرسومية والتكرارات المتعددة ببذور محددة وخطوط أساس من عائلتي العينات والتحسين وربط كل ادعاء بدليله."
 description_zh: "在实验设计尚未定型时审计 UAI 论文的实证方案。UAI 的评估对象通常是推断过程，重点在校准与覆盖度、后验诊断、因果与图模型的结构恢复指标、带种子的重复运行、采样与优化两类基线，以及每条论断对应的证据。"
 examples_zh:
   - "帮我的 UAI 后验推断实验设计校准误差、覆盖度和重复种子"
   - "审稿人说我的 UAI 实验缺少后验诊断和优化类基线，该补哪些实验？"
+examples_ar:
+  - "استخدم تجارب UAI لهذه المهمة"
+  - "ساعدني في تطبيق تجارب UAI على مشروعي الحالي"
 ---
 
 # UAI Experiments

@@ -1,5 +1,6 @@
 ---
 name: "deploying-cloud-deception-with-decoy-resources"
+name_ar: "الخداع السحابي بالموارد الخادعة"
 description: >-
   Deploy cloud-native deception across AWS, Azure, and GCP using decoy (honey) resources whose only purpose is to generate a high-fidelity alert the instant an attacker touches them: canary IAM access keys, permission-less decoy users/roles/service principals, honey object-storage buckets, and decoy secrets in Secrets Manager / Key Vault / Secret Manager. Wires detection through CloudTrail + EventBridge, Azure Sentinel honeytoken watchlists + Defender, and GCP Cloud Audit Logs, so any use of a decoy is routed to the SOC with near-zero false positives. Use when protecting cloud accounts and data stores, when an org has only on-prem honeypots and needs cloud coverage, when seeding fake AWS keys to catch credential theft and code-leak exposure, or when detecting cloud reconnaissance and lateral movement. Keywords: cloud deception, canary token AWS, honey S3 bucket, decoy IAM credentials, CloudTrail alert, GuardDuty, Sentinel honeytoken, decoy secret, honey service account, cloud honeypot, breach detection.
 author: "andrewibrah"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - cloud
   - deception
@@ -17,10 +19,14 @@ examples:
   - Use deploying cloud deception with decoy resources for this task
   - Help me apply deploying cloud deception with decoy resources to my current project
 name_zh: "云原生诱饵资源欺骗"
+description_ar: "انشر خداعًا سحابيًا أصليًا عبر AWS وAzure وGCP باستخدام موارد خادعة (عسلية) غرضها الوحيد توليد تنبيه عالي الدقة فور ملامسة المهاجم لها: مفاتيح وصول IAM خدّاعة، ومستخدمون/أدوار/مديرو خدمة خادعون بلا أذونات، وحزم تخزين كائنات عسلية، وأسرار خادعة في Secrets Manager / Key Vault / Secret Manager. تربط الكشف عبر CloudTrail + EventBridge، وقوائم مراقبة رموز Sentinel العسلية + Defender في Azure، وسجلات تدقيق GCP Cloud، بحيث يُوجّه أي استخدام لفخ إلى SOC دون إيجابيات كاذبة تقريبًا. استخدمها عند حماية حسابات ومخازن بيانات السحابة، أو عندما تملك المؤسسة مصائد محلية فقط وتحتاج تغطية سحابية، أو عند زرع مفاتيح AWS مزيفة لكشف سرقة بيانات الاعتماد والتعرض من تسرّب الكود، أو عند كشف الاستطلاع السحابي والحركة الجانبية. الكلمات المفتاحية: cloud deception، canary token AWS، honey S3 bucket، decoy IAM credentials، CloudTrail alert، GuardDuty، Sentinel honeytoken، decoy secret، honey service account، cloud honeypot، breach detection."
 description_zh: "在 AWS、Azure、GCP 中部署诱饵资源，包括 canary IAM 密钥、无权限诱饵用户/角色、蜜罐对象桶和 Secrets Manager/Key Vault 假密钥，通过 CloudTrail/EventBridge、Sentinel 和审计日志告警。"
 examples_zh:
   - "帮我在 AWS 里放一对假的 IAM 访问密钥和蜜罐 S3 桶，一旦被用就通过 EventBridge 告警"
   - "给 Azure 和 GCP 账号部署诱饵服务主体和假密钥，把触碰事件接到 Sentinel 和 SOC"
+examples_ar:
+  - "استخدم الخداع السحابي بالموارد الخادعة لهذه المهمة"
+  - "ساعدني في تطبيق الخداع السحابي بالموارد الخادعة على مشروعي الحالي"
 ---
 
 # Deploying Cloud Deception with Decoy Resources

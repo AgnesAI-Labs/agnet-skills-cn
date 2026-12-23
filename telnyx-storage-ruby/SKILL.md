@@ -1,5 +1,6 @@
 ---
 name: "telnyx-storage-ruby"
+name_ar: "التخزين — Ruby SDK"
 description: >-
   Manage cloud storage buckets and objects using the S3-compatible Telnyx Storage API. This skill provides Ruby SDK examples.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - storage
@@ -16,10 +18,14 @@ examples:
   - Use telnyx storage ruby for this task
   - Help me apply telnyx storage ruby to my current project
 name_zh: "Telnyx 云存储（Ruby）"
+description_ar: "أدِر دلاء التخزين السحابي وكائناته باستخدام واجهة Telnyx Storage API المتوافقة مع S3. توفّر هذه المهارة أمثلة Ruby SDK."
 description_zh: "通过 Ruby SDK 调用 Telnyx Storage 的 S3 兼容 API，完成存储桶与对象的列出、读写、复制和删除，适合把文件托管接入 Ruby 服务。"
 examples_zh:
   - "用 Ruby 列出 Telnyx Storage 的存储桶并下载其中一个对象"
   - "怎么在 Ruby 里用 Telnyx Storage API 创建桶并上传文件"
+examples_ar:
+  - "استخدم التخزين — Ruby SDK لهذه المهمة"
+  - "ساعدني في تطبيق التخزين — Ruby SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

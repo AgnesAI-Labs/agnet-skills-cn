@@ -1,5 +1,6 @@
 ---
 name: "cn-journal-workflow"
+name_ar: "سير عمل المجلات الصينية"
 description: >-
   Use when deciding which Chinese social-science/economics/management journal skill to invoke next, comparing fit across the 100-journal Chinese roadmap plus 中国社会科学 and 社会学研究, or routing a manuscript before venue-specific rewriting.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cn
   - journal
@@ -16,10 +18,14 @@ examples:
   - Use cn journal workflow for this task
   - Help me apply cn journal workflow to my current project
 name_zh: "中文经管社科期刊工作流"
+description_ar: "تُستخدم عند تقرير أي مهارة مجلة صينية للعلوم الاجتماعية/الاقتصاد/الإدارة تستدعيها تاليًا، أو مقارنة الملاءمة عبر خارطة الطريق الصينية للمجلات المئة إضافة إلى 中国社会科学 و社会学研究، أو توجيه مخطوطة قبل إعادة الكتابة الخاصة بالجهة."
 description_zh: "中文经管社科期刊的投稿路由：先判断稿件的学科、问题层级、方法形态和读者对象，在中文期刊名单与中国社会科学、社会学研究等刊物之间比较契合度，再转入对应的单刊技能做改写。"
 examples_zh:
   - "我有一篇讲产业政策的实证文章，帮我判断该投哪本中文经管期刊"
   - "帮我在多个中文社科期刊之间比较这篇稿件的契合度再决定投稿目标"
+examples_ar:
+  - "استخدم سير عمل المجلات الصينية لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل المجلات الصينية على مشروعي الحالي"
 ---
 
 # 中文经管社科期刊工作流（cn-journal-workflow）

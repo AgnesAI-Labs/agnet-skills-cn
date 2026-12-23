@@ -1,5 +1,6 @@
 ---
 name: "jop-review-process"
+name_ar: "عملية المراجعة في JOP"
 description: >-
   Use to understand how The Journal of Politics (JOP) evaluates a manuscript — double-blind review, desk screening for fit and general interest, an efficiency-minded review process, and acceptance that is contingent on replicability checked by a JOP replication analyst. Sets expectations and shapes the paper to survive review; it does not contact editors.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jop
   - review
@@ -16,10 +18,14 @@ examples:
   - Use jop review process for this task
   - Help me apply jop review process to my current project
 name_zh: "《The Journal of Politics》审稿流程"
+description_ar: "استخدم هذه المهارة لفهم كيفية تقييم مجلة السياسة (The Journal of Politics، JOP) للمخطوطة — المراجعة المزدوجة السرية، والفحص المكتبي للملاءمة والاهتمام العام، وعملية مراجعة تهتم بالكفاءة، وقبول مشروط بقابلية التكرار يتحقق منها محلل التكرار في JOP. تضبط التوقعات وتشكّل الورقة لتجتاز المراجعة؛ ولا تتواصل مع المحررين."
 description_zh: "了解《The Journal of Politics》（JOP）如何评估稿件：双盲评审、针对一般读者兴趣和契合度的编辑初筛、偏高效的审稿流程，以及最终录用以复现分析员核查为条件。"
 examples_zh:
   - "投 JOP 前想知道编辑初筛看什么、多久给决定，帮我梳理审稿流程"
   - "JOP 的审稿人说方法没问题但兴趣不够，帮我理解编辑口中的一般读者兴趣标准"
+examples_ar:
+  - "استخدم عملية المراجعة في JOP لهذه المهمة"
+  - "ساعدني في تطبيق عملية المراجعة في JOP على مشروعي الحالي"
 ---
 
 # Review Process (jop-review-process)

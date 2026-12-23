@@ -1,5 +1,6 @@
 ---
 name: "etp-methods"
+name_ar: "مناهج ETP البحثية"
 description: >-
   Use when designing or defending the research design for an Entrepreneurship Theory and Practice (ETP) manuscript — matching a method to an entrepreneurial question and handling the selection, survivorship, and process-observation problems unique to new ventures.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - etp
   - methods
@@ -15,10 +17,14 @@ examples:
   - Use etp methods for this task
   - Help me apply etp methods to my current project
 name_zh: "《Entrepreneurship Theory and Practice》研究设计"
+description_ar: "استخدمه عند تصميم أو الدفاع عن التصميم البحثي لمخطوطة في Entrepreneurship Theory and Practice (ETP) — مطابقة المنهج مع سؤال ريادي والتعامل مع مشكلات الانتقاء والبقاء ومراقبة العمليات الفريدة للمشاريع الجديدة."
 description_zh: "选择并辩护 ETP 稿件的研究方法：让设计匹配创业过程问题，处理创业进入的选择效应、生存者偏差、抽样框不清等新创企业特有难题，并权衡定性归纳、实验、档案面板或混合方法。"
 examples_zh:
   - "我的理论讲的是创业过程，但设计是横截面问卷，怎么调整或辩护？"
   - "审稿人说我的样本有生存者偏差，研究设计上该怎么补救？"
+examples_ar:
+  - "استخدم مناهج ETP البحثية لهذه المهمة"
+  - "ساعدني في تطبيق مناهج ETP البحثية على مشروعي الحالي"
 ---
 
 # Methods & Research Design (etp-methods)

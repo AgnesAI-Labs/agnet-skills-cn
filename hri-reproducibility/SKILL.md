@@ -1,5 +1,6 @@
 ---
 name: "hri-reproducibility"
+name_ar: "قابلية استنساخ HRI"
 description: >-
   Use when building the openness and replicability story for an ACM/IEEE HRI full paper — sharing study materials, robot-behavior specifications, de-identified data, and analysis code; reporting Wizard-of-Oz and pre-registration; and stating honestly what can and cannot be reproduced in an embodied human-subjects study.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - hri
   - reproducibility
@@ -15,10 +17,14 @@ examples:
   - Use hri reproducibility for this task
   - Help me apply hri reproducibility to my current project
 name_zh: "ACM/IEEE HRI 可复现性"
+description_ar: "استخدمه عند بناء قصة الانفتاح وقابلية التكرار لورقة كاملة في ACM/IEEE HRI — مشاركة مواد الدراسة ومواصفات سلوك الروبوت والبيانات منزوعة الهوية وكود التحليل؛ والإبلاغ عن Wizard-of-Oz والتسجيل المسبق؛ والتصريح بصدق بما يمكن وما لا يمكن استنساخه في دراسة بشرية مجسّدة."
 description_zh: "构建 ACM/IEEE HRI 论文的开放与可复现叙事：共享研究材料、机器人行为规范、去标识化数据与分析代码，报告 Wizard-of-Oz 流程和预注册情况，并诚实说明具身人类被试研究中能复现与不能复现的边界。"
 examples_zh:
   - "HRI 论文的开放材料该怎么整理，哪些能公开哪些要说明无法复现？"
   - "帮我写论文里的可复现性部分，说明 Wizard-of-Oz 流程、预注册和去标识化数据"
+examples_ar:
+  - "استخدم قابلية استنساخ HRI لهذه المهمة"
+  - "ساعدني في تطبيق قابلية استنساخ HRI على مشروعي الحالي"
 ---
 
 # HRI Reproducibility

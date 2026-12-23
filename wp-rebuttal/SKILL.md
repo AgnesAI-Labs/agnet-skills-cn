@@ -1,5 +1,6 @@
 ---
 name: "wp-rebuttal"
+name_ar: "الردّ في World Politics"
 description: >-
   Use when writing the response to a World Politics revise-and-resubmit. World Politics suggests author response memos not exceed about five pages single-spaced, and revised articles may exceed the word limit only when growth results from responding to reviewers; the response must convert each anonymous reviewer while keeping the editors confident. Structures the response; it does not fabricate new results.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - wp
   - rebuttal
@@ -15,10 +17,14 @@ examples:
   - Use wp rebuttal for this task
   - Help me apply wp rebuttal to my current project
 name_zh: "《World Politics》审稿回复"
+description_ar: "يُستخدم عند كتابة الرد على مراجعة وإعادة تقديم في World Politics. تقترح World Politics ألا تتجاوز مذكرات رد المؤلفين نحو خمس صفحات بتباعد سطر واحد، ويجوز أن تتجاوز المقالات المراجعة حد الكلمات فقط عندما ينتج النمو عن الرد على المراجعين؛ ويجب أن يحوّل الرد كل مراجع مجهول الهوية مع الحفاظ على ثقة المحررين. يبني بنية الرد؛ ولا يلفّق نتائج جديدة."
 description_zh: "撰写《World Politics》修改重投阶段的作者回复备忘，在三盲审稿下把约五页单倍行距的回复写得紧凑完整，逐条争取匿名审稿人并让编辑相信修改方向一致。"
 examples_zh:
   - "收到 World Politics 的 R&R，帮我写五页以内的回复备忘，把三个审稿人的冲突要求理顺"
   - "审稿人各说各话，帮我判断哪些要求必须照做、哪些要礼貌说明"
+examples_ar:
+  - "استخدم الردّ في World Politics لهذه المهمة"
+  - "ساعدني في تطبيق الردّ في World Politics على مشروعي الحالي"
 ---
 
 # R&R Rebuttal (wp-rebuttal)

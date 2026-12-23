@@ -1,17 +1,23 @@
 ---
 name: prd
+name_ar: "وثيقة متطلبات المنتج (PRD)"
 name_zh: "PRD 撰写"
+description_ar: "إنشاء وثائق متطلبات منتج (PRD) عالية الجودة للأنظمة البرمجية والميزات المدعومة بالذكاء الاصطناعي. تشمل الملخصات التنفيذية وقصص المستخدمين والمواصفات التقنية وتحليل المخاطر."
 description: Generate high-quality Product Requirements Documents (PRDs) for software systems and AI-powered features. Includes executive summaries, user stories, technical specifications, and risk analysis.
 description_zh: "为软件系统与 AI 特性生成高质量产品需求文档：执行摘要、用户故事、技术规格与风险分析，衔接业务愿景与技术落地。要写 PRD 时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Write a PRD for this AI feature"
   - "Include user stories and risk analysis"
 examples_zh:
   - "给这个 AI 特性写一份 PRD"
   - "把用户故事和风险分析都补上"
+examples_ar:
+  - "اكتب وثيقة PRD لهذه الميزة الذكية"
+  - "أدرج قصص المستخدمين وتحليل المخاطر"
 author: GitHub
 version: 1.0.0
 tags:

@@ -1,5 +1,6 @@
 ---
 name: "environmental-health-perspectives"
+name_ar: "Environmental Health Perspectives"
 description: >-
   Use when targeting Environmental Health Perspectives or deciding whether an environmental-health manuscript fits this venue. Encodes the journal's fit, the public-health-relevance and methodological-rigor bar, epidemiological/toxicological expectations, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - environmental
   - health
@@ -16,10 +18,14 @@ examples:
   - Use environmental health perspectives for this task
   - Help me apply environmental health perspectives to my current project
 name_zh: "《Environmental Health Perspectives》期刊匹配"
+description_ar: "استخدمها عند استهداف Environmental Health Perspectives أو تقرير ما إذا كانت مخطوطة صحة بيئية تناسب هذه المنصة. ترمّز ملاءمة المجلة، ومعيار الصلة بالصحة العامة والصرامة المنهجية، وتوقعات وبائية/سمومية، وأسلوبها الداخلي، وإعادة التحقق الرسمي عند التقديم، واستدلالات الرفض المكتبي."
 description_zh: "判断环境健康稿件是否适合 Environmental Health Perspectives（EHP）：该刊由美国 NIEHS 支持，要求有公共卫生意义并建立在严谨的环境流行病学或毒理学证据之上，强调对健康保护和监管政策的启示及透明可复现。"
 examples_zh:
   - "我的环境流行病学研究适合投 Environmental Health Perspectives 还是 Environment International？"
   - "EHP 很看重公共健康意义，帮我强调这篇毒性研究对监管政策的启示"
+examples_ar:
+  - "استخدم Environmental Health Perspectives لهذه المهمة"
+  - "ساعدني في تطبيق Environmental Health Perspectives على مشروعي الحالي"
 ---
 
 # Environmental Health Perspectives (environmental-health-perspectives)

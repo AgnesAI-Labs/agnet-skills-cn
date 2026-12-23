@@ -1,5 +1,6 @@
 ---
 name: "jape-workflow"
+name_ar: "سير عمل JAE"
 description: >-
   Use when planning the full Journal of Applied Econometrics (JAE) manuscript lifecycle end to end — confirming an applied (not pure-theory) fit, running reproducible analysis under the 35-page limit, and staging the mandatory JAE Data Archive deposit. Orchestrator skill; routes to the other eleven.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jape
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use jape workflow for this task
   - Help me apply jape workflow to my current project
 name_zh: "《Journal of Applied Econometrics》项目流程"
+description_ar: "يُستخدم عند تخطيط دورة حياة مخطوطة Journal of Applied Econometrics (JAE) كاملة من البداية للنهاية — تأكيد الملاءمة التطبيقية (لا النظرية البحتة)، وإجراء تحليل قابل للتكرار ضمن حد 35 صفحة، وتجهيز الإيداع الإلزامي في أرشيف بيانات JAE. مهارة تنسيقية؛ توجه إلى المهارات الإحدى عشرة الأخرى."
 description_zh: "统筹《Journal of Applied Econometrics》稿件全生命周期：确认应用而非纯理论定位，在 35 页限制内做可复现分析，并安排强制性的 JAE Data Archive 归档；作为编排技能分流到其余十一项。"
 examples_zh:
   - "我准备投 Journal of Applied Econometrics，帮我把从选题到归档的完整路径规划一下"
   - "这篇应用计量论文现在做到一半，帮我确认下一步该用哪个专项技能"
+examples_ar:
+  - "استخدم سير عمل JAE لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل JAE على مشروعي الحالي"
 ---
 
 # JAE Manuscript Workflow (jape-workflow)

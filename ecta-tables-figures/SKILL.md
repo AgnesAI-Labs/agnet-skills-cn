@@ -1,5 +1,6 @@
 ---
 name: "ecta-tables-figures"
+name_ar: "جداول ورسوم Econometrica"
 description: >-
   Use when finalizing the simulation tables and any empirical / illustrative exhibits in an Econometrica manuscript so each is self-contained, precise, and reproducible. Formats and audits exhibits; it does not design the Monte Carlo (use ecta-robustness) or run the estimation.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ecta
   - tables
@@ -16,10 +18,14 @@ examples:
   - Use ecta tables figures for this task
   - Help me apply ecta tables figures to my current project
 name_zh: "《Econometrica》图表规范"
+description_ar: "استخدمها عند وضع اللمسات الأخيرة على جداول المحاكاة وأي معروضات تجريبية/توضيحية في مخطوطة Econometrica بحيث يكون كل منها مكتفيًا ذاتيًا ودقيقًا وقابلًا للتكرار. تنسّق المعروضات وتدققها؛ ولا تصمّم مونتي كارلو (استخدم ecta-robustness) أو تشغّل التقدير."
 description_zh: "定稿并审查 Econometrica 的模拟表和实证展示：每张表自成一体且标明样本量、名义水平与所报告的量，图配全坐标轴和图例，所有数字能追溯到具体脚本和随机种子。"
 examples_zh:
   - "帮我检查这张 Econometrica 蒙特卡洛表，表注没写清报告的是 size 还是 coverage"
   - "我的功效曲线图缺图例和坐标轴，按 Econometrica 的展示标准该怎么改并保证可追溯？"
+examples_ar:
+  - "استخدم جداول ورسوم Econometrica لهذه المهمة"
+  - "ساعدني في تطبيق جداول ورسوم Econometrica على مشروعي الحالي"
 ---
 
 # Tables and Figures (ecta-tables-figures)

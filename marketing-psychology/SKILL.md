@@ -1,17 +1,23 @@
 ---
 name: marketing-psychology
+name_ar: "علم نفس التسويق"
 name_zh: "营销心理学"
+description_ar: "عندما يريد المستخدم تطبيق علم النفس على التسويق، أو يسأل لماذا يتصرف المشترون أو يقيّمون الأشياء كما يفعلون، أو ما إذا كان أسلوب إقناع صادقًا: التحيّزات، النماذج الذهنية، الإرساء، الدليل الاجتماعي، الندرة، النفور من الخسارة، التأطير. للصفحة، راجع cro. لتكتيكات التسعير، راجع pricing. للنصوص، راجع copywriting."
 description: "When the user wants to apply psychology to marketing, or asks why buyers behave or value things as they do, or whether a persuasion tactic is honest: biases, mental models, anchoring, social proof, scarcity, loss aversion, framing. For a page, see cro. For pricing tactics, see pricing. For copy, see copywriting."
 description_zh: "把心理学原理应用于营销：认知偏差、锚定、社会证明、稀缺、损失厌恶与框架效应，并评估说服手段是否诚实。想理解买家为什么这样决策时使用；页面优化走 cro。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 examples:
   - "Why does scarcity boost our conversion?"
   - "Is this persuasion tactic honest?"
 examples_zh:
   - "为什么稀缺感提升了转化？"
   - "这个说服套路算不算不诚实？"
+examples_ar:
+  - "لماذا ترفع الندرة معدل تحويلنا؟"
+  - "هل أسلوب الإقناع هذا صادق؟"
 author: Corey Haines
 version: 2.0.3
 tags:

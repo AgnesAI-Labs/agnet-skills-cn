@@ -1,5 +1,6 @@
 ---
 name: "msom-literature-positioning"
+name_ar: "تحديد موقع الأدبيات في M&SOM"
 description: >-
   Use when positioning a Manufacturing & Service Operations Management (M&SOM) manuscript within the operations-management literature — engaging the canonical OM streams (inventory, queueing, supply-chain contracting, revenue management, service operations, empirical OM), selecting the target editorial Department, and stating the operational conversation the paper joins.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - msom
   - literature
@@ -16,10 +18,14 @@ examples:
   - Use msom literature positioning for this task
   - Help me apply msom literature positioning to my current project
 name_zh: "《Manufacturing & Service Operations Management》文献定位"
+description_ar: "استخدمه عند تحديد موقع مخطوطة Manufacturing & Service Operations Management (M&SOM) في أدبيات إدارة العمليات — التفاعل مع تيارات OM الكلاسيكية (المخزون، الطوابير، تعاقد سلاسل الإمداد، إدارة الإيرادات، عمليات الخدمة، OM التجريبي)، واختيار القسم التحريري المستهدف، وبيان المحادثة العملياتية التي تنضم إليها الورقة."
 description_zh: "把 MSOM 稿件放进运营管理文献：对接库存、排队、供应链契约、收益管理、服务运营、实证 OM 等经典脉络，选择合适的编辑部门，并说清论文加入的是哪一场运营管理对话。"
 examples_zh:
   - "审稿人说我没接上运营管理文献，帮我梳理这篇供应链契约论文该对话的 OM stream"
   - "帮我判断这篇服务运营文章的 related work 指向 M&SOM 六个 Department 中的哪一个"
+examples_ar:
+  - "استخدم تحديد موقع الأدبيات في M&SOM لهذه المهمة"
+  - "ساعدني في تطبيق تحديد موقع الأدبيات في M&SOM على مشروعي الحالي"
 ---
 
 # Literature Positioning (msom-literature-positioning)

@@ -1,17 +1,23 @@
 ---
 name: create-technical-spike
+name_ar: "إنشاء مسار تقني محدد الوقت"
 name_zh: "技术 Spike 文档"
+description_ar: "أنشئ وثائق مسار تقني (technical spike) محددة الوقت لبحث وحل قرارات التطوير الحرجة قبل التنفيذ."
 description: Create time-boxed technical spike documents for researching and resolving critical development decisions before implementation.
 description_zh: "为实现前必须回答的关键技术问题创建限时的技术 spike 文档：聚焦具体决策、带明确交付物与时间线。开发推进前需要先研究某个决策时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Create a spike for the database choice"
   - "Time-box this technical question"
 examples_zh:
   - "为选型建一个技术 spike"
   - "给这个技术问题限时做个调研"
+examples_ar:
+  - "أنشئ spike لاختيار قاعدة البيانات"
+  - "حدّد وقتاً لهذا السؤال التقني"
 author: GitHub
 version: 1.0.0
 tags:

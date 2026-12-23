@@ -1,5 +1,6 @@
 ---
 name: "amanthro-workflow"
+name_ar: "سير عمل AA"
 description: >-
   Use when starting or navigating any American Anthropologist (AA) manuscript as the entry point. Routes to the right AA sub-skill based on lifecycle stage, subfield (sociocultural, archaeology, biological, linguistic), and section type (Research Article, Vital Topics Forum, World/Public/Multimodal Anthropologies, Review Essay). It dispatches; it does not draft content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - amanthro
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use amanthro workflow for this task
   - Help me apply amanthro workflow to my current project
 name_zh: "《American Anthropologist》投稿流程"
+description_ar: "يُستخدم عند البدء بمخطوطة American Anthropologist (AA) أو التنقل فيها كنقطة دخول. يوجّه إلى المهارة الفرعية الصحيحة في AA بناءً على مرحلة دورة الحياة، والمجال الفرعي (اجتماعي-ثقافي، أثري، بيولوجي، لغوي)، ونوع القسم (Research Article، Vital Topics Forum، World/Public/Multimodal Anthropologies، Review Essay). يرسل المهام؛ ولا يصوغ المحتوى."
 description_zh: "AA 稿件的总入口路由，按论文阶段、子领域（社会文化、考古、生物、语言）和栏目类型（研究论文、专题论坛、世界/公共/多模态人类学、书评文章）指向合适的子技能。"
 examples_zh:
   - "我刚写完一篇生物人类学论文准备投 AA，该从哪个技能开始"
   - "这篇 AA 稿件是继续投研究论文，还是改投 World Anthropologies 栏目"
+examples_ar:
+  - "استخدم سير عمل AA لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل AA على مشروعي الحالي"
 ---
 
 # AA Workflow Router (amanthro-workflow)

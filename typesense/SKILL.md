@@ -1,5 +1,6 @@
 ---
 name: typesense
+name_ar: "محرك بحث Typesense"
 description: >-
   Typesense is an open-source, typo-tolerant search engine for instant search:
   sub-50ms queries, filters, facets, geo search and synonyms, self-hosted or in
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - typesense
   - search-engine
@@ -23,11 +25,15 @@ examples:
   - Use typesense for this task
   - Help me apply typesense to my current project
 name_zh: "Typesense 搜索引擎"
+description_ar: "Typesense محرك بحث مفتوح المصدر يتحمّل الأخطاء المطبعية للبحث الفوري: استعلامات في أقل من 50 مللي ثانية، وعوامل تصفية وفئات ونطاقات وتوسيع جغرافي ومرادفات، مستضاف ذاتياً أو في Typesense Cloud. يُستخدم عندما يريد المستخدم تشغيل Typesense مع Docker أو تعريف مخطط مجموعة أو فهرسة المستندات أو البحث من Node.js أو Python أو إضافة مرادفات أو نتائج مثبّتة أو إنشاء مفاتيح API للبحث فقط أو استبدال Algolia أو Elasticsearch في بحث الموقع."
 description_zh: >-
   Typesense 是开源、容错的即时搜索引擎，支持亚 50 毫秒查询、筛选、分面、地理位置搜索、同义词和结果置顶，可自托管或使用 Typesense Cloud，适用于站点搜索和替代 Algolia 或 Elasticsearch。
 examples_zh:
   - "用 Docker 起一个 Typesense，给商品建集合，实现拼写容错的站内搜索"
   - "给笔记本搜索结果配置同义词，把最畅销的那款置顶到 best laptop 查询里"
+examples_ar:
+  - "استخدم محرك بحث Typesense لهذه المهمة"
+  - "ساعدني في تطبيق محرك بحث Typesense على مشروعي الحالي"
 ---
 
 # Typesense

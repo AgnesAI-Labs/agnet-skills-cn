@@ -1,5 +1,6 @@
 ---
 name: evaluating-llms-harness
+name_ar: "مقايسة نماذج LLM"
 description: >-
   Evaluates LLMs across 60+ academic benchmarks (MMLU, HumanEval, GSM8K,
   TruthfulQA, HellaSwag). Use when benchmarking model quality, comparing models,
@@ -12,6 +13,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - evaluation
   - lm evaluation harness
@@ -23,11 +25,15 @@ examples:
   - Use evaluating llms harness for this task
   - Help me apply evaluating llms harness to my current project
 name_zh: "lm-evaluation-harness 基准评测"
+description_ar: "يقيّم نماذج LLM عبر أكثر من 60 معيارًا أكاديميًا (MMLU وHumanEval وGSM8K وTruthfulQA وHellaSwag). استخدمه عند قياس جودة النماذج أو مقارنتها أو الإبلاغ عن نتائج أكاديمية أو تتبع تقدم التدريب. معيار صناعي تستخدمه EleutherAI وHuggingFace والمختبرات الكبرى. يدعم HuggingFace وvLLM وواجهات API."
 description_zh: >-
   使用 EleutherAI 的 lm-evaluation-harness 在 MMLU、HumanEval、GSM8K、TruthfulQA 等 60 多个学术基准上评测大模型，支持 HuggingFace、vLLM 和 API 模型，用于对比模型质量、跟踪训练进展和报告学术结果。
 examples_zh:
   - "用 lm-evaluation-harness 给 Qwen 7B 跑 MMLU 和 GSM8K 基准"
   - "帮我用 vLLM 加速评测这个微调后的模型，和基座模型做个对比"
+examples_ar:
+  - "استخدم مقايسة نماذج LLM لهذه المهمة"
+  - "ساعدني في تطبيق مقايسة نماذج LLM على مشروعي الحالي"
 ---
 
 # lm-evaluation-harness - LLM Benchmarking

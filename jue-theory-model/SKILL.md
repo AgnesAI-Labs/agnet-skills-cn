@@ -1,5 +1,6 @@
 ---
 name: "jue-theory-model"
+name_ar: "النظرية والنموذج في JUE"
 description: >-
   Use when a Journal of Urban Economics (JUE) manuscript needs a spatial model to interpret its mechanism — a spatial-equilibrium frame, a sorting model, or a quantitative spatial model (QSM) for counterfactuals. Builds the theory that disciplines the empirics; it does not establish the identification (jue-identification) or run robustness (jue-robustness).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jue
   - theory
@@ -16,10 +18,14 @@ examples:
   - Use jue theory model for this task
   - Help me apply jue theory model to my current project
 name_zh: "《Journal of Urban Economics》理论模型"
+description_ar: "استخدم هذه المهارة عندما تحتاج مخطوطة مجلة الاقتصاد الحضري (JUE) إلى نموذج مكاني لتفسير آليتها — إطار توازن مكاني، أو نموذج فرز، أو نموذج مكاني كمي (QSM) للسيناريوهات المضادة. تبني النظرية التي تضبط العمل التجريبي؛ ولا تثبت التحديد (jue-identification) ولا تجري المتانة (jue-robustness)."
 description_zh: "构建《Journal of Urban Economics》（JUE）稿件中能解释机制的空间模型：空间均衡框架、排序模型或用于反事实的定量空间模型（QSM），让模型约束实证结果的解释。不负责识别或稳健性。"
 examples_zh:
   - "我的 JUE 实证结果需要一个能解释数量级的排序模型，帮我搭框架"
   - "审稿人问均衡下政策反事实含义，帮我选一个合适的 QSM 并说清设定"
+examples_ar:
+  - "استخدم النظرية والنموذج في JUE لهذه المهمة"
+  - "ساعدني في تطبيق النظرية والنموذج في JUE على مشروعي الحالي"
 ---
 
 # Spatial Theory & Model Craft (jue-theory-model)

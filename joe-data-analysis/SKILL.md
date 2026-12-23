@@ -1,5 +1,6 @@
 ---
 name: "joe-data-analysis"
+name_ar: "تحليل البيانات — JoE"
 description: >-
   Use when designing the Monte Carlo study and empirical illustration that demonstrate a Journal of Econometrics (JoE) method works in finite samples. Covers size/power simulation design, DGP stress tests, and the role of the applied illustration relative to the theory.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - joe
   - data
@@ -16,10 +18,14 @@ examples:
   - Use joe data analysis for this task
   - Help me apply joe data analysis to my current project
 name_zh: "《Journal of Econometrics》蒙特卡洛与实证示例"
+description_ar: "استخدمها عند تصميم دراسة Monte Carlo والتوضيح التجريبي اللذين يثبتان عمل طريقة في Journal of Econometrics (JoE) في العينات المحدودة. تغطي تصميم محاكاة الحجم/الطاقة، واختبارات إجهاد DGP، ودور التوضيح التطبيقي نسبيًا إلى النظرية."
 description_zh: "设计《Journal of Econometrics》（JoE）方法论文的有限样本验证：蒙特卡洛模拟中的 size/power 设计、数据生成过程（DGP）压力测试，以及应用实证示例相对于理论应当承担的角色。"
 examples_zh:
   - "帮我的计量经济学论文设计一组涵盖 size 和 power 的蒙特卡洛实验并做 DGP 压力测试"
   - "JoE 稿件里的实证示例被审稿人说定位不对，帮我重新界定它和理论的关系"
+examples_ar:
+  - "استخدم تحليل البيانات — JoE لهذه المهمة"
+  - "ساعدني في تطبيق تحليل البيانات — JoE على مشروعي الحالي"
 ---
 
 # Monte Carlo & Empirical Illustration (joe-data-analysis)

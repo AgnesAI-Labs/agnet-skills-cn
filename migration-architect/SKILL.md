@@ -1,5 +1,6 @@
 ---
 name: migration-architect
+name_ar: "مهندس الترحيل"
 description: >-
   Plan a migration with zero or minimal downtime: phased plan, compatibility
   check, rollback scripts, for schemas, databases and services. Load whenever
@@ -11,6 +12,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - migration
   - architect
@@ -18,11 +20,15 @@ examples:
   - Use migration architect for this task
   - Help me apply migration architect to my current project
 name_zh: "零停机迁移架构"
+description_ar: "خطّط لترحيل بتوقف صفري أو أدنى: خطة مرحلية، وفحص توافق، ونصوص تراجع، للمخططات وقواعد البيانات والخدمات. استخدمه كلما احتاج المستخدم إلى تغيير جدول حي أو نقل قاعدة بيانات أو تبديل دون توقف."
 description_zh: >-
   为表结构、数据库和服务变更规划零停机或低停机迁移，提供分阶段方案、兼容性检查和回滚脚本生成。
 examples_zh:
   - "我们需要在线修改订单表结构，帮我规划一个零停机迁移方案"
   - "设计数据库从 MySQL 迁移到 PostgreSQL 的分阶段方案和回滚脚本"
+examples_ar:
+  - "استخدم مهندس الترحيل لهذه المهمة"
+  - "ساعدني في تطبيق مهندس الترحيل على مشروعي الحالي"
 ---
 
 # Migration Architect

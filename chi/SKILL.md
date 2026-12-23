@@ -1,5 +1,6 @@
 ---
 name: chi
+name_ar: "Chi (راوتر Go)"
 description: >-
   Chi is a lightweight Go HTTP router built on net/http, with composable
   middleware, route groups, URL parameters and sub-routers. Use when building a
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - go
   - router
@@ -22,11 +24,15 @@ examples:
   - Use chi for this task
   - Help me apply chi to my current project
 name_zh: "Chi Go HTTP 路由"
+description_ar: "Chi راوتر HTTP خفيف لـ Go مبني على net/http، مع وسيط قابل للتركيب ومجموعات مسارات ومعاملات URL وراوترات فرعية. تُستخدم عند بناء REST API أو خدمة ويب في Go، أو إضافة وسيط (تسجيل، مهلات، مصادقة، CORS، IP العميل)، أو تضمين مسارات تحت /api، أو تحميل مورد إلى سياق الطلب، أو الترحيل من gorilla/mux أو ServeMux القياسي."
 description_zh: >-
   基于 Go 标准库 net/http 的轻量路由器，支持可组合中间件、路由分组、URL 参数和子路由，适合构建 REST API 或从 gorilla/mux 迁移。
 examples_zh:
   - "用 chi 给 Go 服务加一个带认证中间件和上下文加载的 users API"
   - "帮我把这个项目从 gorilla/mux 迁移到 chi 路由器"
+examples_ar:
+  - "استخدم Chi (راوتر Go) لهذه المهمة"
+  - "ساعدني في تطبيق Chi (راوتر Go) على مشروعي الحالي"
 ---
 
 # Chi - Lightweight Go HTTP Router

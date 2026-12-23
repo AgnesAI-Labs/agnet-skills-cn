@@ -1,5 +1,6 @@
 ---
 name: porter
+name_ar: "منصة النشر Porter"
 description: >-
   Porter is a platform as a service that gives a Heroku-style deploy experience
   on your own AWS, GCP or Azure account, running apps on a managed Kubernetes
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - paas
   - kubernetes
@@ -23,11 +25,15 @@ examples:
   - Use porter for this task
   - Help me apply porter to my current project
 name_zh: "Porter 应用部署"
+description_ar: "Porter منصة كخدمة تمنح تجربة نشر بأسلوب Heroku على حساب AWS أو GCP أو Azure الخاص بك، وتشغّل التطبيقات على عنقود Kubernetes مُدار توفره لك. استخدمها حين يطلب شخص نشر تطبيق على Porter، أو كتابة porter.yaml، أو تشغيل `porter apply`، أو متابعة السجلات، أو تشغيل أمر لمرة واحدة، أو إعداد مجموعات بيئة، أو إضافة Postgres أو Redis، أو إعداد بيئات معاينة، أو النشر من CI."
 description_zh: >-
   Porter 是运行在自有 AWS、GCP 或 Azure 账户上的 PaaS 平台，底层托管 Kubernetes 集群，支持编写 porter.yaml、用 CLI 部署应用、查看日志、配置环境变量组、添加 Postgres 或 Redis 以及预览环境。
 examples_zh:
   - "帮我写一份 porter.yaml，部署一个 Node API 服务加定时任务"
   - "Porter 上的服务一直崩溃重启，帮我拉日志排查原因"
+examples_ar:
+  - "استخدم منصة النشر Porter لهذه المهمة"
+  - "ساعدني في تطبيق منصة النشر Porter على مشروعي الحالي"
 ---
 
 # Porter — PaaS on Your Own Cloud

@@ -1,5 +1,6 @@
 ---
 name: "jf-writing-style"
+name_ar: "أسلوب الكتابة — JF"
 description: >-
   Use when polishing the prose of a The Journal of Finance (JF) manuscript for accessible, general-interest exposition that reaches the broad AFA flagship readership. Tightens the introduction so question, finding, and economic magnitude land on page one, trims hedging, and offloads notation to the Internet Appendix; it does not change results or run analyses.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jf
   - style
@@ -15,10 +17,14 @@ examples:
   - Use jf writing style for this task
   - Help me apply jf writing style to my current project
 name_zh: "《The Journal of Finance》写作规范"
+description_ar: "استخدمها عند صقل نص مخطوطة The Journal of Finance (JF) لعرض متاح وذا اهتمام عام يصل إلى جمهور علم AFA العريض. تشدّ المقدمة بحيث يصل السؤال والنتيجة والحجم الاقتصادي في الصفحة الأولى، وتقلّص التحفظات، وتنقل الترميز إلى ملحق الإنترنت؛ ولا تغيّر النتائج ولا تجري التحليلات."
 description_zh: "打磨《The Journal of Finance》（JF）文稿的可读性和通识表达：让研究问题、发现和经济量级在第一页就落地，减少过度对冲和行话，把繁琐的符号推导转移到 Internet Appendix。不改结果也不跑分析。"
 examples_zh:
   - "帮我把引言改得更像 AFA 广泛读者能读懂的样子，第一页就说清核心发现和量级"
   - "我的讨论段落全是“可能、也许”的对冲句，怎么改得既有底气又不夸张？"
+examples_ar:
+  - "استخدم أسلوب الكتابة — JF لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب الكتابة — JF على مشروعي الحالي"
 ---
 
 # Writing Style & Exposition (jf-writing-style)

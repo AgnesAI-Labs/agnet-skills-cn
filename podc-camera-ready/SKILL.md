@@ -1,5 +1,6 @@
 ---
 name: "podc-camera-ready"
+name_ar: "النسخة النهائية PODC"
 description: >-
   Use when preparing an accepted ACM PODC paper for the proceedings — de-anonymizing after lightweight double-blind, compressing to the 10-page two-column ACM proceedings format without losing the proof map, completing ACM rights/eRights metadata and CCS concepts, and posting the synchronized full version with all proofs to arXiv.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - podc
   - camera
@@ -16,10 +18,14 @@ examples:
   - Use podc camera ready for this task
   - Help me apply podc camera ready to my current project
 name_zh: "PODC 最终版准备"
+description_ar: "يُستخدم عند إعداد ورقة ACM PODC المقبولة للمطبوعات — إزالة السرية بعد التعمية المزدوجة الخفيفة، والضغط إلى تنسيق مطبوعات ACM بعمودين من 10 صفحات دون فقدان خريطة البرهان، وإكمال بيانات حقوق ACM/eRights ومفاهيم CCS، ونشر النسخة الكاملة المتزامنة مع جميع البراهين على arXiv."
 description_zh: "录取后的 ACM PODC 论文最终版制作：在轻双盲后恢复作者信息，把无页数限制的投稿压缩进 10 页双栏 ACM 会议版式而不丢证明脉络，完成 ACM 版权与 CCS 信息，并把含全部证明的完整版同步发到 arXiv。"
 examples_zh:
   - "PODC 论文录用了，帮我按 10 页双栏会议版式压缩并保留证明主线"
   - "PODC camera-ready 要填 eRights、CCS，还要发 arXiv 完整版，怎么安排？"
+examples_ar:
+  - "استخدم النسخة النهائية PODC لهذه المهمة"
+  - "ساعدني في تطبيق النسخة النهائية PODC على مشروعي الحالي"
 ---
 
 # PODC Camera-Ready

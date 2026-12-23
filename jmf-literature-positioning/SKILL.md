@@ -1,5 +1,6 @@
 ---
 name: "jmf-literature-positioning"
+name_ar: "تحديد الموقع في الأدبيات — JMF"
 description: >-
   Use when positioning a Journal of Marriage and Family (JMF) manuscript against the literature so it reads as a family-science contribution. JMF readers span sociology, psychology, demography, and family studies, so the paper must engage the family literatures they expect across disciplines. Stakes the contribution; it does not write the literature review.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jmf
   - literature
@@ -16,10 +18,14 @@ examples:
   - Use jmf literature positioning for this task
   - Help me apply jmf literature positioning to my current project
 name_zh: "《Journal of Marriage and Family》文献定位"
+description_ar: "استخدمها عند تحديد موقع مخطوطة Journal of Marriage and Family (JMF) مقابل الأدبيات بحيث تُقرأ كمساهمة في علم الأسرة. يمتد قراء JMF عبر علم الاجتماع وعلم النفس والديموغرافيا ودراسات الأسرة، لذا يجب أن تخاطب الورقة أدبيات الأسرة التي يتوقعونها عبر التخصصات. تثبت المساهمة؛ ولا تكتب مراجعة الأدبيات."
 description_zh: "把《Journal of Marriage and Family》（JMF）的稿件放进跨学科家庭科学对话中，覆盖人口学、家庭社会学、关系与发展心理学等读者熟悉的分支文献，讲清研究缺口与本文的推进，而不是只沿用单一学科的文献综述。"
 examples_zh:
   - "引言只引了社会学的家庭研究，怎么补充心理学和人口学文献让 JMF 审稿人认可"
   - "帮我重写贡献段，把我的发现和家庭科学里关于亲子关系的争论连起来"
+examples_ar:
+  - "استخدم تحديد الموقع في الأدبيات — JMF لهذه المهمة"
+  - "ساعدني في تطبيق تحديد الموقع في الأدبيات — JMF على مشروعي الحالي"
 ---
 
 # Literature Positioning (jmf-literature-positioning)

@@ -1,5 +1,6 @@
 ---
 name: "jmgmt-writing-style"
+name_ar: "أسلوب الكتابة — JOM"
 description: >-
   Use when the prose, introduction, or abstract is the bottleneck for a Journal of Management (JOM) manuscript — the theory-forward intro, the 250-word abstract, the 15-word title, JOM Style Guide conventions, and enforcing the 50-page (inclusive) limit. Polishes the writing; it does not build the contribution (jmgmt-contribution-framing) or fix exhibits (jmgmt-tables-figures).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jmgmt
   - style
@@ -15,10 +17,14 @@ examples:
   - Use jmgmt writing style for this task
   - Help me apply jmgmt writing style to my current project
 name_zh: "《Journal of Management》写作规范"
+description_ar: "استخدمها عندما يكون النص أو المقدمة أو الملخص هو العقبة لمخطوطة Journal of Management (JOM) — المقدمة النظرية أولًا، وملخص من 250 كلمة، وعنوان من 15 كلمة، واصطلاحات دليل أسلوب JOM، وفرض حد 50 صفحة (الشامل). تصقل الكتابة؛ ولا تبني المساهمة (jmgmt-contribution-framing) ولا تصلح العروض (jmgmt-tables-figures)."
 description_zh: "润色《Journal of Management》（Journal of Management，JOM）稿件的文字、引言或摘要：写出理论先行的引言、250 词以内的摘要与 15 词以内的标题，遵循 JOM 格式指南并守住 50 页含全部内容的总上限。"
 examples_zh:
   - "帮我把这篇 JOM 稿件的引言改写成先亮出谜题和理论贡献的开头"
   - "JOM 摘要超过 250 词了，帮我压缩并检查 JOM Style Guide 的格式细节"
+examples_ar:
+  - "استخدم أسلوب الكتابة — JOM لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب الكتابة — JOM على مشروعي الحالي"
 ---
 
 # Writing Style (jmgmt-writing-style)

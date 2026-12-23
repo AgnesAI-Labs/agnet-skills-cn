@@ -1,5 +1,6 @@
 ---
 name: markdown-html-orchestrator
+name_ar: "منسّق Markdown إلى HTML"
 description: >-
   Use when the user wants a markdown file turned into a single-file interactive
   HTML page (document, code review or slide deck). Classifies it with
@@ -10,6 +11,7 @@ license: MIT
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
+category_name_ar: "إنتاجية المكتب"
 tags:
   - markdown
   - html
@@ -21,11 +23,15 @@ examples:
   - Use markdown html orchestrator for this task
   - Help me apply markdown html orchestrator to my current project
 name_zh: "Markdown 转 HTML 编排"
+description_ar: "استخدمه عندما يريد المستخدم تحويل ملف Markdown إلى صفحة HTML تفاعلية بملف واحد (مستند أو مراجعة كود أو عرض شرائح). يصنّفه باستخدام doctype_classifier.py ويوجّهه إلى md-document أو md-review أو md-slides."
 description_zh: >-
   把 Markdown 文件转成单文件交互式 HTML 页面，先用分类脚本判定是文档、代码评审还是幻灯片，再路由到对应的转换子技能。
 examples_zh:
   - "把这份设计文档转成单文件交互式 HTML 页面"
   - "这份代码评审 Markdown 适合转成网页还是幻灯片"
+examples_ar:
+  - "استخدم منسّق Markdown إلى HTML لهذه المهمة"
+  - "ساعدني في تطبيق منسّق Markdown إلى HTML على مشروعي الحالي"
 ---
 
 # Markdown → HTML — Domain Orchestrator

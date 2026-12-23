@@ -1,17 +1,23 @@
 ---
 name: verify-observability-fix
+name_ar: "التحقق من إصلاح المراقبة"
 name_zh: "可观测修复验证"
+description_ar: "تحقق من تعافي حادث تشغيلي لوكلاء Azure web/API أو Foundry بعد تغيير معتمد فعلي، باستخدام أدلة ما قبل التغيير وما بعده المقدمة وعتبات الأعراض/الضوابط المتفق عليها. ليس تحققًا عامًا من إصلاح الكود أو جاهزية النشر أو إنشاء الموارد. الأسئلة المفاهيمية لا تحتاج إلى رحلة. لا تنشر ولا تشخّص ولا تشغّل تقييمات ولا تستنتج السببية."
 description: Verify operational incident recovery for Azure web/API or Foundry agents after an actual approved change, using supplied original/post-change evidence and agreed symptom/guardrail thresholds. Not generic code-fix validation, deployment readiness or resource creation. Conceptual questions need no journey. Never deploy, diagnose, run evaluations or infer causation.
 description_zh: "在真实获批的变更之后验证 Azure Web/API 或 Foundry 智能体的运维恢复：使用变更前后的证据与商定的症状/护栏阈值；不做泛代码修复验证、部署就绪或资源创建，绝不部署、诊断或推断因果。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Verify the incident recovery after this change"
   - "Check symptoms against the agreed thresholds"
 examples_zh:
   - "验证这次变更之后事故真的恢复了"
   - "对照商定的阈值核对症状"
+examples_ar:
+  - "تحقق من تعافي الحادث بعد هذا التغيير"
+  - "طابق الأعراض مع العتبات المتفق عليها"
 author: Microsoft
 version: 1.0.1
 tags:

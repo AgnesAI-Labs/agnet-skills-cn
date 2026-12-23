@@ -1,17 +1,23 @@
 ---
 name: adobe-illustrator-scripting
+name_ar: "برمجة Adobe Illustrator"
 name_zh: "Illustrator 脚本编写"
+description_ar: "يكتب ويصحّح ويحسّن سكربتات أتمتة Adobe Illustrator باستخدام ExtendScript (JavaScript/JSX). يُستخدم عند إنشاء أو تعديل سكربتات تتعامل مع المستندات والطبقات والمسارات وإطارات النص والألوان والرموز وألواح العمل أو أي كائنات في DOM الخاص بـ Illustrator. يغطي نموذج الكائنات الكامل في JavaScript، ونظام الإحداثيات، ووحدات القياس، وسير عمل التصدير، وأفضل ممارسات البرمجة."
 description: Write, debug, and optimize Adobe Illustrator automation scripts using ExtendScript (JavaScript/JSX). Use when creating or modifying scripts that manipulate documents, layers, paths, text frames, colors, symbols, artboards, or any Illustrator DOM objects. Covers the complete JavaScript object model, coordinate system, measurement units, export workflows, and scripting best practices.
 description_zh: "用 ExtendScript（JavaScript/JSX）编写、调试和优化 Adobe Illustrator 自动化脚本，覆盖文档、图层、路径、文本、颜色、画板等 DOM 对象模型与导出流程。在创建或修改 Illustrator 脚本时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 examples:
   - "Write a JSX script to batch-rename layers"
   - "Fix this Illustrator ExtendScript export routine"
 examples_zh:
   - "写一个批量重命名图层的 JSX 脚本"
   - "修一下这段 Illustrator 导出脚本"
+examples_ar:
+  - "اكتب سكربت JSX لإعادة تسمية الطبقات دفعةً"
+  - "أصلح روتين التصدير هذا في ExtendScript لـ Illustrator"
 author: GitHub
 version: 1.0.0
 tags:

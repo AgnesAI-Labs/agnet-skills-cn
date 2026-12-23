@@ -1,5 +1,6 @@
 ---
 name: "acm-conference-on-computer-and-communications-security"
+name_ar: "مؤتمر CCS للأمن"
 description: >-
   Use when targeting ACM Conference on Computer and Communications Security (CCS) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for security flagship.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - acm
   - conference
@@ -18,10 +20,14 @@ examples:
   - Use acm conference on computer and communications security for this task
   - Help me apply acm conference on computer and communications security to my current project
 name_zh: "ACM CCS 会议匹配"
+description_ar: "يُستخدم عند استهداف ACM Conference on Computer and Communications Security (CCS) أو تقرير مدى ملاءمة مخطوطة علوم حاسوب لهذا المحفل. يضبط ملاءمة المؤتمر، والتأطير، وعتبة الأدلة، وفحوص دورة التقديم، وموقف الرد، ومخاطر الرفض السريع (desk-reject) للأمن (الحدث الرائد)."
 description_zh: "ACM CCS 安全旗舰的选会参考：确认隐私、密码学、软件与系统安全、Web 与网络安全论文是否契合，并提供贡献重定位、证据标准、投稿周期核查、审稿回复准备与桌拒风险提示。"
 examples_zh:
   - "我的系统安全漏洞检测论文投 ACM CCS 有没有戏，需要补什么证据？"
   - "帮我对照 ACM CCS 的评审标准重构这篇隐私保护方案的威胁模型和评估"
+examples_ar:
+  - "استخدم مؤتمر CCS للأمن لهذه المهمة"
+  - "ساعدني في تطبيق مؤتمر CCS للأمن على مشروعي الحالي"
 ---
 
 # ACM Conference on Computer and Communications Security (CCS)

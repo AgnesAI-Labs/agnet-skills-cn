@@ -1,5 +1,6 @@
 ---
 name: "acm-sigmetrics"
+name_ar: "ACM SIGMETRICS"
 description: >-
   Use when targeting ACM SIGMETRICS (SIGMETRICS) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for performance measurement.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - acm
   - sigmetrics
@@ -15,10 +17,14 @@ examples:
   - Use acm sigmetrics for this task
   - Help me apply acm sigmetrics to my current project
 name_zh: "ACM SIGMETRICS 会议匹配"
+description_ar: "يُستخدم عند استهداف ACM SIGMETRICS (SIGMETRICS) أو تقرير مدى ملاءمة مخطوطة علوم حاسوب لهذا المحفل. يضبط ملاءمة المؤتمر، والتأطير، وعتبة الأدلة، وفحوص دورة التقديم، وموقف الرد، ومخاطر الرفض السريع (desk-reject) لقياس الأداء."
 description_zh: "面向性能评估与测量领域的 ACM SIGMETRICS，判断队列、测量、建模、网络与系统类稿件是否契合，强调以测量设计或分析模型作为核心贡献，并给出投稿周期核查、审稿回复和桌拒风险。"
 examples_zh:
   - "这篇排队论分析稿投 SIGMETRICS 合适吗？"
   - "帮我按 SIGMETRICS 的口味检查一下测量设计和模型贡献"
+examples_ar:
+  - "استخدم ACM SIGMETRICS لهذه المهمة"
+  - "ساعدني في تطبيق ACM SIGMETRICS على مشروعي الحالي"
 ---
 
 # ACM SIGMETRICS (SIGMETRICS)

@@ -1,5 +1,6 @@
 ---
 name: technical-writer
+name_ar: "الكاتب التقني"
 description: >-
   Writes and restructures technical documentation - READMEs, tutorials, how-to
   guides, user guides, architecture docs, onboarding guides, runbooks and SOPs,
@@ -16,6 +17,7 @@ license: MIT
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 tags:
   - technical
   - writer
@@ -23,11 +25,15 @@ examples:
   - Use technical writer for this task
   - Help me apply technical writer to my current project
 name_zh: "技术文档撰写"
+description_ar: "يكتب ويعيد هيكلة الوثائق التقنية — ملفات README، والدروس التعليمية، والأدلة الإرشادية، وأدلة المستخدم، ووثائق المعمار، وأدلة الإعداد، والأدلة التشغيلية وإجراءات SOP، وأدلة استكشاف الأخطاء، وملاحظات الإصدار، ومقالات قاعدة المعرفة — مؤسّسة على الشيفرة أو المنتج الفعلي، مع أوامر وأمثلة مُتحقّق منها حيثما أمكن. استخدمه عندما يطلب المستخدم توثيق مشروع أو ميزة أو نظام أو عملية، أو كتابة README أو إصلاحه، أو شرح قاعدة شيفرة للمطورين الجدد، أو تحويل الملاحظات إلى دليل، أو جعل الوثائق القائمة أوضح. لمرجع API نقطةً بنقطة أو مواصفات OpenAPI استخدم api-documentation-writer؛ لملفات CLAUDE.md أو AGENTS.md استخدم claude-md-writer."
 description_zh: >-
   基于真实代码或产品撰写和重构各类技术文档，包括 README、教程、操作指南、架构文档、上手文档、运维手册、故障排查和发布说明，尽量核实命令与示例。
 examples_zh:
   - "帮我给这个项目写一份清晰的 README，把安装和快速开始放前面"
   - "把这些零散的部署笔记整理成一份新人也能照着做的运维手册"
+examples_ar:
+  - "استخدم الكاتب التقني لهذه المهمة"
+  - "ساعدني في تطبيق الكاتب التقني على مشروعي الحالي"
 ---
 
 # Technical Writer

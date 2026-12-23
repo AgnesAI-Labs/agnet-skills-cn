@@ -1,5 +1,6 @@
 ---
 name: "performing-open-source-intelligence-gathering"
+name_ar: "جمع الاستخبارات مفتوحة المصدر"
 description: >-
   Open Source Intelligence (OSINT) gathering is the first active phase of a red team engagement, where operators collect publicly available information about the target organization to identify attack s
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - open
   - source
@@ -17,10 +19,14 @@ examples:
   - Use performing open source intelligence gathering for this task
   - Help me apply performing open source intelligence gathering to my current project
 name_zh: "红队开源情报侦察"
+description_ar: "جمع الاستخبارات مفتوحة المصدر (OSINT) هو المرحلة النشطة الأولى في مهمة الفريق الأحمر، حيث يجمع المشغّلون معلومات متاحة للعامة عن المؤسسة المستهدفة لتحديد سطح الهجوم."
 description_zh: "作为红队行动的第一阶段，系统收集目标组织公开可获取的信息，识别攻击面、社会工程目标、技术栈与人员线索，为后续侦察和攻击路径规划提供依据。"
 examples_zh:
   - "红队项目启动，先对这个目标组织做一轮开源情报收集"
   - "从公开渠道梳理目标公司的技术栈、邮箱格式和员工信息"
+examples_ar:
+  - "استخدم جمع الاستخبارات مفتوحة المصدر لهذه المهمة"
+  - "ساعدني في تطبيق جمع الاستخبارات مفتوحة المصدر على مشروعي الحالي"
 ---
 # Performing Open Source Intelligence Gathering
 

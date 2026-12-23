@@ -1,5 +1,6 @@
 ---
 name: "the-journal-of-roman-studies"
+name_ar: "مجلة The Journal of Roman Studies (JRS)"
 description: >-
   Use when targeting The Journal of Roman Studies (JRS) or deciding whether a Roman history, archaeology, epigraphy, literature, or material-culture manuscript fits this venue. Encodes the journal's Roman-world fit, the primary-evidence argument bar, epigraphic/archaeological and original-language expectations, classics house style and anonymization norms, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - roman
@@ -16,10 +18,14 @@ examples:
   - Use the journal of roman studies for this task
   - Help me apply the journal of roman studies to my current project
 name_zh: "《The Journal of Roman Studies》期刊匹配"
+description_ar: "يُستخدم عند استهداف مجلة The Journal of Roman Studies (JRS) أو تحديد ما إذا كانت مخطوطة في التاريخ الروماني أو الآثار أو النقوش أو الأدب أو الثقافة المادية تناسب هذه الوجهة. يشفّر ملاءمة المجلة للعالم الروماني ومعيار حجة الأدلة الأولية وتوقعات النقوش/الآثار واللغة الأصلية وأسلوب Classics ومعايير إخفاء الهوية وإعادة فحص التقديم الرسمي وتقارير الرفض الإداري."
 description_zh: "判断罗马史、考古、铭文学、文学与物质文化稿件是否适合投《The Journal of Roman Studies》（JRS）：该刊要求基于一手证据的论证，考察铭文与考古材料、原文语言功底、古典学体例与匿名规范以及投稿前核查事项。"
 examples_zh:
   - "这篇用铭文材料研究罗马帝国行省社会的论文适合投 JRS 吗"
   - "按《罗马研究杂志》的一手证据要求帮我检查这篇罗马考古稿件的论证"
+examples_ar:
+  - "استخدم مجلة The Journal of Roman Studies (JRS) لهذه المهمة"
+  - "ساعدني في تطبيق مجلة The Journal of Roman Studies (JRS) على مشروعي الحالي"
 ---
 
 # The Journal of Roman Studies (the-journal-of-roman-studies)

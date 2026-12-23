@@ -1,17 +1,23 @@
 ---
 name: channel-message-flows
+name_ar: "تدفقات رسائل القنوات"
 name_zh: "频道消息验证"
+description_ar: "التحقق من تسلسل تسليم مسودات Telegram والنهائي في QA Lab باستخدام QA Channel أو Crabline Telegram."
 description: Verify Telegram draft and final delivery sequencing in QA Lab with QA Channel or Crabline Telegram.
 description_zh: "在 QA Lab 中用 QA Channel 或 Crabline Telegram 验证 Telegram 草稿与最终消息的投递时序。验证消息通道投递行为时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Verify Telegram draft delivery order"
   - "Run the channel QA flow"
 examples_zh:
   - "验证一下 Telegram 草稿的投递顺序"
   - "跑一遍频道消息的 QA 流程"
+examples_ar:
+  - "تحقق من ترتيب تسليم مسودات Telegram"
+  - "شغّل تدفق اختبار القناة"
 author: OpenClaw
 version: 1.0.0
 tags:

@@ -1,5 +1,6 @@
 ---
 name: "eurosys-writing-style"
+name_ar: "أسلوب كتابة EuroSys"
 description: >-
   Use when drafting or revising EuroSys prose — building the problem-to-mechanism arc systems reviewers expect, budgeting the 12 technical pages across design and evaluation, writing figure-first evaluation sections, keeping claims measurement-scoped, and maintaining double-blind voice in the acmart sigplan format.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - eurosys
   - style
@@ -15,10 +17,14 @@ examples:
   - Use eurosys writing style for this task
   - Help me apply eurosys writing style to my current project
 name_zh: "EuroSys 写作规范"
+description_ar: "استخدمه عند صياغة أو تنقيح نثر EuroSys — بناء قوس المشكلة إلى الآلية الذي يتوقعه مراجعو الأنظمة، وتوزيع الصفحات التقنية الـ12 على التصميم والتقييم، وكتابة أقسام تقييم تبدأ بالأشكال، وإبقاء الادعاءات محصورة في حدود القياس، والحفاظ على صوت التعمية المزدوجة بصيغة acmart sigplan."
 description_zh: "按系统类审稿人的期待打磨 EuroSys 稿件：构建从问题到机制的论证弧、在设计与评估间分配 12 页技术内容、写出图表先行的评估章节、让结论限定在测量范围内，并保持 acmart sigplan 双盲语气。"
 examples_zh:
   - "帮我把 EuroSys 引言改成问题到机制的连贯论证"
   - "EuroSys 12 页不够用，设计和评估章节怎么分配篇幅？"
+examples_ar:
+  - "استخدم أسلوب كتابة EuroSys لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب كتابة EuroSys على مشروعي الحالي"
 ---
 
 # EuroSys Writing Style

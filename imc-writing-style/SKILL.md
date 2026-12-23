@@ -1,5 +1,6 @@
 ---
 name: "imc-writing-style"
+name_ar: "أسلوب كتابة IMC"
 description: >-
   Use when drafting or revising the prose of an ACM IMC measurement paper, covering the first-page measurement finding, making vantage points and methodology auditable, longitudinal framing for a moving Internet, arguing limitations rather than reciting them, writing the Ethics section early, and acmart page-budget discipline.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - imc
   - style
@@ -15,10 +17,14 @@ examples:
   - Use imc writing style for this task
   - Help me apply imc writing style to my current project
 name_zh: "IMC 写作风格"
+description_ar: "استخدمه عند صياغة أو مراجعة نثر ورقة قياس ACM IMC، ويغطي نتيجة القياس في الصفحة الأولى، وجعل نقاط الرؤية والمنهجية قابلة للتدقيق، والتأطير الطولي لإنترنت متحرك، ومناقشة القيود بدل تلاوتها، وكتابة قسم الأخلاقيات مبكرًا، وانضباط ميزانية صفحات acmart."
 description_zh: "起草或修改 ACM IMC 测量论文的正文：第一页就给出测量发现，让观测点与方法可审计，用长时窗叙事呈现动态互联网，论证而非罗列局限，尽早写好 Ethics 章节，并遵守 acmart 的页数预算。"
 examples_zh:
   - "帮我重写 IMC 论文的第一页，让测量发现和观测点信息一眼可见"
   - "IMC 审稿人总说我局限只是罗列，正文里该怎么论证局限性？"
+examples_ar:
+  - "استخدم أسلوب كتابة IMC لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب كتابة IMC على مشروعي الحالي"
 ---
 
 # IMC Writing Style

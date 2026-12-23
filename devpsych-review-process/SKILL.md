@@ -1,5 +1,6 @@
 ---
 name: "devpsych-review-process"
+name_ar: "عملية مراجعة علم النفس التنموي"
 description: >-
   Use when you need to understand how Developmental Psychology (APA) evaluates a manuscript — masked peer review, editorial weighting of developmental significance, design rigor (age/cohort, invariance, attrition), JARS reporting, and TOP transparency. Use when stress-testing a paper before submission or interpreting a decision letter. Sets expectations and shapes the paper to survive review; it does not contact editors.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - devpsych
   - review
@@ -16,10 +18,14 @@ examples:
   - Use devpsych review process for this task
   - Help me apply devpsych review process to my current project
 name_zh: "《Developmental Psychology》审稿流程"
+description_ar: "استخدمها عندما تحتاج إلى فهم كيفية تقييم Developmental Psychology (APA) للمخطوطة — المراجعة التعمية، والوزن التحريري للأهمية التنموية، وصرامة التصميم (العمر/الفوج، والثبات، والتسرب)، وإفصاح JARS، وشفافية TOP. استخدمها عند اختبار ورقة قبل التقديم أو تفسير خطاب قرار. تضبط التوقعات وتصوغ الورقة لتجاوز المراجعة؛ ولا تتواصل مع المحررين."
 description_zh: "解释《Developmental Psychology》如何评审：所有投稿采用匿名评审，编辑与审稿人不仅看发现是否有趣，还审视发展性主张是否可信（年龄与队列混淆、测量不变性、流失）、报告是否符合 JARS、透明度是否符合 TOP，帮助投稿前规避常见拒稿原因。"
 examples_zh:
   - "投稿前帮我按 Developmental Psychology 的评审关注点压力测试发展性主张和透明度"
   - "帮我匿名化稿件和共享链接以符合 Developmental Psychology 的匿名评审要求"
+examples_ar:
+  - "استخدم عملية مراجعة علم النفس التنموي لهذه المهمة"
+  - "ساعدني في تطبيق عملية مراجعة علم النفس التنموي على مشروعي الحالي"
 ---
 
 # Review Process (devpsych-review-process)

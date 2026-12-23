@@ -1,5 +1,6 @@
 ---
 name: "jppm-contribution-framing"
+name_ar: "صياغة المساهمة في JPP&M"
 description: >-
   Use when sharpening the policy contribution of a Journal of Public Policy & Marketing (JPP&M) manuscript — the 300-word Policy Contribution Statement, regulator-actionable implications, and the line between evidence and advocacy. Frames the contribution; it does not produce the estimates (jppm-data-analysis).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jppm
   - contribution
@@ -16,10 +18,14 @@ examples:
   - Use jppm contribution framing for this task
   - Help me apply jppm contribution framing to my current project
 name_zh: "《Journal of Public Policy & Marketing》贡献凝练"
+description_ar: "استخدم هذه المهارة عند شحذ المساهمة في السياسة العامة لمخطوطة في Journal of Public Policy & Marketing (JPP&M) — بيان المساهمة في السياسة العامة المكوّن من 300 كلمة، والآثار القابلة للتنفيذ من المنظمين، والخط بين الأدلة والمناصرة. تؤطر المساهمة؛ ولا تنتج التقديرات (jppm-data-analysis)."
 description_zh: "打磨《Journal of Public Policy & Marketing》（JPP&M）稿件的政策贡献，重点写好不超过 300 词的政策贡献声明，把结论转成监管者或政策制定者能采取的具体行动，并守住证据与倡导之间的界线。只做贡献框定，不负责估计结果。"
 examples_zh:
   - "帮我重写 JPP&M 要求放在开头的那段 300 词政策贡献声明"
   - "审稿人说我写成了倡议书，帮我把握证据和政策建议的分寸"
+examples_ar:
+  - "استخدم صياغة المساهمة في JPP&M لهذه المهمة"
+  - "ساعدني في تطبيق صياغة المساهمة في JPP&M على مشروعي الحالي"
 ---
 
 # Contribution Framing (jppm-contribution-framing)

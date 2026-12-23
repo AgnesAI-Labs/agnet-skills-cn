@@ -1,5 +1,6 @@
 ---
 name: "jcf-replication-and-data-policy"
+name_ar: "سياسة التكرار والبيانات — JCF"
 description: >-
   Use when preparing the data-availability statement and code/data archive for a Journal of Corporate Finance (JCF) submission under Elsevier "Research Data" Option C — stating data availability at submission and depositing or explaining why data cannot be shared. It builds the data/code deliverables; it is not a substitute for vendor-license compliance.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jcf
   - replication
@@ -17,10 +19,14 @@ examples:
   - Use jcf replication and data policy for this task
   - Help me apply jcf replication and data policy to my current project
 name_zh: "《Journal of Corporate Finance》复现包与数据政策"
+description_ar: "استخدمها عند إعداد بيان توفر البيانات وأرشيف الكود/البيانات لتقديم إلى Journal of Corporate Finance (JCF) وفق خيار Elsevier «Research Data» C — بذكر توفر البيانات عند التقديم والإيداع أو شرح لماذا لا يمكن مشاركة البيانات. تبني مخرجات البيانات/الكود؛ وليست بديلًا عن الامتثال لترخيص المورد."
 description_zh: "按 Elsevier Research Data 的 Option C 准备 Journal of Corporate Finance 投稿的数据可用性声明及代码数据归档：在投稿时说明数据能否获取，能共享的入库，不能共享的解释受 vendor 许可等限制的原因。"
 examples_zh:
   - "我们的 CRSP 和 DealScan 数据有授权限制，Journal of Corporate Finance 的数据可用性声明该怎么写？"
   - "帮我把这篇 JCF 论文的回归代码和分析数据整理成符合 Option C 的复现归档包"
+examples_ar:
+  - "استخدم سياسة التكرار والبيانات — JCF لهذه المهمة"
+  - "ساعدني في تطبيق سياسة التكرار والبيانات — JCF على مشروعي الحالي"
 ---
 
 # Replication & Data Policy (jcf-replication-and-data-policy)

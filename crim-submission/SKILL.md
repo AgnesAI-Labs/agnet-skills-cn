@@ -1,5 +1,6 @@
 ---
 name: "crim-submission"
+name_ar: "تقديم Criminology"
 description: >-
   Use when running the final pre-submission preflight for Criminology (ASC / Wiley) via the official online submission link — anonymized main document plus separate title page, APA-based formatting, bias-free language, double-anonymized review, single-submission commitment, Wiley ACT ORCID/OA/preprint fields, and live length/abstract caps. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - crim
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use crim submission for this task
   - Help me apply crim submission to my current project
 name_zh: "《Criminology》投稿检查"
+description_ar: "استخدمه عند تشغيل الفحص النهائي قبل التقديم لـ Criminology ‏(ASC / Wiley) عبر رابط التقديم الرسمي الإلكتروني — وثيقة رئيسية مجهولة الهوية مع صفحة عنوان منفصلة، والتنسيق القائم على APA، ولغة خالية من التحيز، ومراجعة مزدوجة مجهولة، والتزام تقديم واحد، وحقول Wiley ACT ORCID/OA/preprint، وحدود الطول/الملخص الحية. فحوصات أخيرة؛ ولا يصوغ المحتوى."
 description_zh: "通过 ASC/Wiley 官方投稿系统提交 Criminology 前的最终预检：匿名正文加单独标题页、APA 格式、无偏见语言、双匿名、单投承诺、Wiley ACT 的 ORCID/OA/预印本字段与最新字数摘要上限。"
 examples_zh:
   - "明天要投 Criminology，帮我做投稿前最后一遍检查"
   - "帮我核对 Criminology 的匿名标题页、APA 格式和 ORCID 信息"
+examples_ar:
+  - "استخدم تقديم Criminology لهذه المهمة"
+  - "ساعدني في تطبيق تقديم Criminology على مشروعي الحالي"
 ---
 
 # Submission Preflight (crim-submission)

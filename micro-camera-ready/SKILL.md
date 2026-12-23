@@ -1,5 +1,6 @@
 ---
 name: "micro-camera-ready"
+name_ar: "النسخة النهائية لـ MICRO"
 description: >-
   Use when a MICRO paper is accepted and the camera-ready is due — the nine-week July-to-September window in the 2026 cycle, de-anonymization and acknowledgments restoration, keeping the all-author reference rule, integrating rebuttal promises, the optional post-AE artifact appendix, and IEEE/ACM publication logistics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - micro
   - camera
@@ -16,10 +18,14 @@ examples:
   - Use micro camera ready for this task
   - Help me apply micro camera ready to my current project
 name_zh: "MICRO 最终版准备"
+description_ar: "استخدمه عند قبول ورقة MICRO واستحقاق النسخة النهائية — نافذة الأسابيع التسعة من يوليو إلى سبتمبر في دورة 2026، وإزالة إخفاء الهوية واستعادة الشكر، والحفاظ على قاعدة الاستشهاد بجميع المؤلفين، ودمج وعود الرد، وملحق القطع الأثرية الاختياري بعد AE، ولوجستيات نشر IEEE/ACM."
 description_zh: "MICRO 论文录用后的最终版筹备，利用 7 月到 9 月的九周窗口完成去匿名、恢复致谢、遵守全作者引用规则、落实反驳中承诺的修改、准备可选产物附录并处理 IEEE 与 ACM 出版流程。"
 examples_zh:
   - "MICRO 录用了，帮我排一个九周的最终版工作计划"
   - "反驳时承诺的修改要落到最终版，帮我整理清单并处理匿名和致谢"
+examples_ar:
+  - "استخدم النسخة النهائية لـ MICRO لهذه المهمة"
+  - "ساعدني في تطبيق النسخة النهائية لـ MICRO على مشروعي الحالي"
 ---
 
 # MICRO Camera-Ready

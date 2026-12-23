@@ -1,5 +1,6 @@
 ---
 name: "ipsn-camera-ready"
+name_ar: "النسخة النهائية لمؤتمر IPSN"
 description: >-
   Use when preparing an accepted IPSN-lineage paper for camera-ready, covering de-anonymization, the ACM Primary Article Template and the dual ACM/IEEE metadata (CCS concepts, ORCID, DOI, IEEE PDF eXpress/e-copyright), integrating required changes without scope creep, permanentizing dataset/firmware links, and the artifact-award handoff.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ipsn
   - camera
@@ -16,10 +18,14 @@ examples:
   - Use ipsn camera ready for this task
   - Help me apply ipsn camera ready to my current project
 name_zh: "IPSN 最终版准备"
+description_ar: "استخدم عند إعداد ورقة مقبولة من سلالة IPSN للنسخة النهائية، بما يغطي إزالة التعمية، وقالب ACM Primary Article Template والبيانات الوصفية المزدوجة ACM/IEEE (مفاهيم CCS وORCID وDOI وIEEE PDF eXpress/e-copyright)، ودمج التغييرات المطلوبة دون توسيع النطاق، وتثبيت روابط مجموعات البيانات/البرامج الثابتة، وتسليم جائزة المخرجات."
 description_zh: "准备录用的 IPSN 论文最终版：完成去匿名、套用 ACM Primary Article Template 并补齐 CCS 概念、ORCID、DOI 等元数据，同时走 IEEE PDF eXpress 与电子版权流程，合并审稿要求的修改并把数据集和固件链接永久化。"
 examples_zh:
   - "IPSN 论文录用了，帮我把匿名稿改成终稿并检查 ACM 和 IEEE 两边的元数据"
   - "最终版要补 CCS 概念和 ORCID，还要合并审稿人要求的实验，帮我列个清单"
+examples_ar:
+  - "استخدم النسخة النهائية لمؤتمر IPSN لهذه المهمة"
+  - "ساعدني في تطبيق النسخة النهائية لمؤتمر IPSN على مشروعي الحالي"
 ---
 
 # IPSN Camera Ready

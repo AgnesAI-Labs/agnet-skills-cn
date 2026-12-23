@@ -1,17 +1,23 @@
 ---
 name: expo-module
+name_ar: "وحدات Expo الأصلية"
 name_zh: "Expo 原生模块"
+description_ar: "دليل لإنشاء وكتابة وحدات وعروض Expo الأصلية باستخدام Expo Modules API ‏(Swift وKotlin وTypeScript). يغطي DSL تعريف الوحدة والعروض الأصلية والكائنات المشتركة وإضافات التكوين وخطافات دورة الحياة والربط التلقائي ونظام الأنواع. يُستخدم عند بناء أو تعديل وحدات أصلية لـ Expo. غير مخصص لترحيل وحدة Swift موجودة من DSL التعريف إلى ماكرو Expo Modules API 2.0؛ استخدم expo-migrate-module (من إضافة expo-experiments) لذلك."
 description: Guide for creating and writing Expo native modules and views using the Expo Modules API (Swift, Kotlin, TypeScript). Covers module definition DSL, native views, shared objects, config plugins, lifecycle hooks, autolinking, and type system. Use when building or modifying native modules for Expo. Not for migrating an existing Swift module from the definition DSL to the Expo Modules API 2.0 macros; use expo-migrate-module (from the expo-experiments plugin) for that.
 description_zh: "用 Expo Modules API 创建和编写 Expo 原生模块与原生视图：模块定义 DSL、共享对象、config plugins、生命周期钩子、自动链接与类型系统，覆盖 Swift、Kotlin 与 TypeScript。写新的原生模块时使用。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 examples:
   - "Create a native module for camera access"
   - "Add a native view with the modules API"
 examples_zh:
   - "写一个访问相机的原生模块"
   - "用 Modules API 加一个原生视图"
+examples_ar:
+  - "أنشئ وحدة أصلية للوصول إلى الكاميرا"
+  - "أضف عرضًا أصليًا باستخدام modules API"
 author: Expo
 version: 1.0.0
 tags:

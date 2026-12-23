@@ -1,5 +1,6 @@
 ---
 name: "cc-figures-tables"
+name_ar: "رسوم وجداول Cancer Cell"
 description: >-
   Use when building or auditing multi-panel mechanistic figures and tables for a Cancer Cell (Cell Press) manuscript — quantification of images, panel logic, image integrity, and legends. It shapes display items; it does not choose statistical tests or write the abstract.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cc
   - figures
@@ -16,10 +18,14 @@ examples:
   - Use cc figures tables for this task
   - Help me apply cc figures tables to my current project
 name_zh: "《Cancer Cell》图表制作"
+description_ar: "تُستخدم عند بناء أو تدقيق رسوم متعددة اللوحات ميكانيكية وجداول لمخطوطة Cancer Cell (Cell Press) — تكميم الصور، ومنطق اللوحات، وسلامة الصور، والتسميات التوضيحية. يشكّل عناصر العرض؛ ولا يختار الاختبارات الإحصائية أو يكتب الملخص."
 description_zh: "为 Cancer Cell 稿件构建或审查多面板机制图和表格，关注图像定量、面板逻辑、图像完整性（拼接与过度处理）以及图注和图形摘要的设计。"
 examples_zh:
   - "帮我检查 Cancer Cell 多面板图的逻辑和图像完整性风险"
   - "Western blot 代表性图像需要定量，Cancer Cell 图注怎么写？"
+examples_ar:
+  - "استخدم رسوم وجداول Cancer Cell لهذه المهمة"
+  - "ساعدني في تطبيق رسوم وجداول Cancer Cell على مشروعي الحالي"
 ---
 
 # Figures & Tables (cc-figures-tables)

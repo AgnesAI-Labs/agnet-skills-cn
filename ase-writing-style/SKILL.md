@@ -1,5 +1,6 @@
 ---
 name: "ase-writing-style"
+name_ar: "أسلوب كتابة ASE"
 description: >-
   Use when shaping the prose and structure of an ASE (IEEE/ACM Automated Software Engineering) research paper, covering the automation-first first-page arc, stating the automated task precisely, keeping the tool runnable and the model-swap test in mind, threats-as-argument, and the 10+2 page discipline on the IEEE IEEEtran conference template (ASE 2027).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ase
   - style
@@ -15,10 +17,14 @@ examples:
   - Use ase writing style for this task
   - Help me apply ase writing style to my current project
 name_zh: "ASE 写作规范"
+description_ar: "يُستخدم عند تشكيل نثر وبنية ورقة بحثية في ASE (IEEE/ACM Automated Software Engineering)، بما يغطي قوس الصفحة الأولى القائم على الأتمتة أولًا وبيان المهمة الآلية بدقة وإبقاء الأداة قابلة للتشغيل واختبار تبديل النموذج في الاعتبار والتهديدات كحجة وانضباط 10+2 صفحة على قالب مؤتمر IEEEtran (ASE 2027)."
 description_zh: "塑造 ASE 研究论文的行文和结构：首页按自动化任务、现状不足、自动化设计展开，精确陈述被自动化的任务，保持工具可运行并考虑模型可替换性测试，把有效性威胁当论证写，并遵守 IEEEtran 模板的 10+2 页纪律。"
 examples_zh:
   - "帮我把 ASE 论文首页改成先讲清自动化任务、再展开贡献的写法"
   - "ASE 的威胁有效性部分怎么写才像论证而不是免责声明？"
+examples_ar:
+  - "استخدم أسلوب كتابة ASE لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب كتابة ASE على مشروعي الحالي"
 ---
 
 # ASE Writing Style

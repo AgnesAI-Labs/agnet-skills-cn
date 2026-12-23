@@ -1,5 +1,6 @@
 ---
 name: "ieeesp-supplementary"
+name_ar: "مواد IEEE S&P التكميلية"
 description: >-
   Use when deciding what goes in an IEEE S&P (Oakland) paper's appendix versus the 13-page body, including the 5-page references-and-appendices allowance, the rule that reviewers need not read appendices, marking requirements past page 13, and what must never be relegated out of the reviewed body.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ieeesp
   - supplementary
@@ -15,10 +17,14 @@ examples:
   - Use ieeesp supplementary for this task
   - Help me apply ieeesp supplementary to my current project
 name_zh: "IEEE S&P 补充材料"
+description_ar: "استخدمه عند تحديد ما يدخل في ملحق ورقة IEEE S&P (Oakland) مقابل المتن ذي 13 صفحة، بما في ذلك سماح 5 صفحات للمراجع والملاحق، وقاعدة أن المراجعين ليسوا مضطرين لقراءة الملاحق، ومتطلبات الوسم بعد الصفحة 13، وما لا يجوز أبدًا تنحيه خارج المتن المراجَع."
 description_zh: "决定 IEEE S&P（Oakland）论文什么放正文、什么放附录：正文最多 13 页，另有至多 5 页参考文献与附录，超过 13 页的内容需明确标为附录且审稿人没有义务阅读，同时指出哪些材料绝不能移出正文。"
 examples_zh:
   - "哪些证明和实验细节必须留在 IEEE S&P 论文前 13 页内？"
   - "帮我规划这篇文章超过 13 页的部分该怎么标成附录"
+examples_ar:
+  - "استخدم مواد IEEE S&P التكميلية لهذه المهمة"
+  - "ساعدني في تطبيق مواد IEEE S&P التكميلية على مشروعي الحالي"
 ---
 
 # IEEE S&P Supplementary Material

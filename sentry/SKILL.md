@@ -1,5 +1,6 @@
 ---
 name: sentry
+name_ar: "Sentry"
 description: >-
   Sentry captures application errors, traces performance, records session
   replays and tracks release health. Use this skill when integrating Sentry
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - sentry
   - error-monitoring
@@ -23,11 +25,15 @@ examples:
   - Use sentry for this task
   - Help me apply sentry to my current project
 name_zh: "Sentry 错误监控"
+description_ar: "Sentry يلتقط أخطاء التطبيقات، ويتتبع الأداء، ويسجل إعادة تشغيل الجلسات، ويتابع صحة الإصدارات. تُستخدم هذه المهارة عند تكامل حِزم SDK الخاصة بـ Sentry، أو تهيئة التنبيهات، أو تحليل آثار المكدس، أو رفع خرائط المصدر، أو تتبع صحة الإصدارات في الإنتاج. الكلمات المحفزة: sentry، مراقبة الأخطاء، تتبع الأخطاء، مراقبة الأداء، خرائط المصدر، إعادة تشغيل الجلسات."
 description_zh: >-
   Sentry 是应用错误监控与性能追踪平台，捕获未处理异常、跟踪 Web Vitals 性能、记录会话回放并监测版本健康度，支持 JavaScript、Python、Go 及移动端 SDK 集成与告警配置。
 examples_zh:
   - "帮我给这个 Next.js 项目接入 Sentry 并配置 source map 上传"
   - "分析这条 Sentry 报错堆栈，看看生产环境为什么频繁抛异常"
+examples_ar:
+  - "استخدم Sentry لهذه المهمة"
+  - "ساعدني في تطبيق Sentry على مشروعي الحالي"
 ---
 
 # Sentry

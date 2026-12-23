@@ -1,5 +1,6 @@
 ---
 name: "nbr-china-context"
+name_ar: "السياق الصيني في 南开管理评论"
 description: >-
   Use to contextualize theory for 《南开管理评论》 (Nankai Business Review) — showing how the China context changes construct meanings, mechanisms, or boundary conditions, rather than using China merely as a sampling site. Use when the China context appears only in the sample description, or when the paper asserts "Chinese characteristics" without specifying how the context alters the theory.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - nbr
   - china
@@ -16,10 +18,14 @@ examples:
   - Use nbr china context for this task
   - Help me apply nbr china context to my current project
 name_zh: "《南开管理评论》中国情境化"
+description_ar: "استخدمه لتأطير النظرية سياقيًا لـ《南开管理评论》(Nankai Business Review) — إظهار كيف يغيّر السياق الصيني معاني البنى أو الآليات أو شروط الحدود، بدلاً من استخدام الصين لمجرد موقع أخذ العينات. استخدمه عندما يظهر السياق الصيني فقط في وصف العينة، أو عندما تدّعي الورقة «خصائص صينية» دون تحديد كيف يغيّر السياق النظرية."
 description_zh: "把中国情境真正写进《南开管理评论》的理论而非只当采样地：说明情境如何改变构念含义、机制或边界条件，用可测的情境变量做调节或对比，并提供情境化深度分级自评，避免两种极端。"
 examples_zh:
   - "审稿人说我的中国情境只是样本背景，按《南开管理评论》要求怎么让情境进入理论？"
   - "论文讲中国情境但说不清改变了什么，帮我按 L0 到 L3 分级改写成调节机制"
+examples_ar:
+  - "استخدم السياق الصيني في 南开管理评论 لهذه المهمة"
+  - "ساعدني في تطبيق السياق الصيني في 南开管理评论 على مشروعي الحالي"
 ---
 
 # 中国情境化（nbr-china-context）

@@ -1,5 +1,6 @@
 ---
 name: "journal-of-international-money-and-finance"
+name_ar: "دليل التقديم إلى مجلة النقد والتمويل الدوليين (JIMF)"
 description: >-
   Use when targeting Journal of International Money and Finance (JIMF) or deciding whether an international-finance manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - international
@@ -17,10 +19,14 @@ examples:
   - Use journal of international money and finance for this task
   - Help me apply journal of international money and finance to my current project
 name_zh: "《Journal of International Money and Finance》期刊匹配"
+description_ar: "استخدم هذه المهارة عند استهداف مجلة النقد والتمويل الدوليين (JIMF) أو عند تحديد ما إذا كانت مخطوطة في التمويل الدولي تناسب هذه المجلة. تضمّن ملاءمة المجلة، وصياغة الإطار، ومعيار المنهج والأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، ومبادئ الرفض المكتبي."
 description_zh: "评估汇率、资本流动、国际货币政策、外汇市场与跨境金融联系等国际金融稿件是否适合 Journal of International Money and Finance，定位在强领域期刊档，帮助框定主题、匹配方法证据门槛并完成投稿前复核。"
 examples_zh:
   - "这篇跨境资本流动与汇率联动的稿子适合投 JIMF 吗？"
   - "按 Journal of International Money and Finance 的要求检查投稿前清单"
+examples_ar:
+  - "استخدم دليل التقديم إلى مجلة النقد والتمويل الدوليين (JIMF) لهذه المهمة"
+  - "ساعدني في تطبيق دليل التقديم إلى مجلة النقد والتمويل الدوليين (JIMF) على مشروعي الحالي"
 ---
 
 # Journal of International Money and Finance (journal-of-international-money-and-finance)

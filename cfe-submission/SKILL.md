@@ -1,5 +1,6 @@
 ---
 name: "cfe-submission"
+name_ar: "إرسال CFE"
 description: >-
   Use when running the final pre-submission preflight for 《财经研究》 (Journal of Finance and Economics) — format, word count, double-blind, references, anti-plagiarism, author info, and supplementary files.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cfe
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use cfe submission for this task
   - Help me apply cfe submission to my current project
 name_zh: "《财经研究》投稿检查"
+description_ar: "تُستخدم عند تنفيذ الفحص النهائي قبل الإرسال إلى 《财经研究》(Journal of Finance and Economics) — التنسيق، وعدد الكلمات، والتعمية المزدوجة، والمراجع، ومكافحة الانتحال، ومعلومات المؤلف، والملفات التكميلية."
 description_zh: "《财经研究》投稿前预检：核对格式、字数、双盲、参考文献、查重、作者信息和补充材料等是否准备齐全，适合点提交按钮前逐项确认，具体数值以官网当年投稿须知为准。"
 examples_zh:
   - "投《财经研究》前帮我核对格式、字数、双盲和匿名作者信息"
   - "投稿系统需要哪些附件和补充材料，帮我做一遍提交前检查"
+examples_ar:
+  - "استخدم إرسال CFE لهذه المهمة"
+  - "ساعدني في تطبيق إرسال CFE على مشروعي الحالي"
 ---
 
 # 投稿前 Preflight（cfe-submission）

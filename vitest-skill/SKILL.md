@@ -1,5 +1,6 @@
 ---
 name: vitest-skill
+name_ar: "كتابة اختبارات Vitest"
 description: >-
   Generates Vitest tests in JavaScript/TypeScript with Vite-native speed.
   Jest-compatible API with ESM support and HMR. Use when user mentions "Vitest",
@@ -11,6 +12,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - vitest
   - skill
@@ -18,11 +20,15 @@ examples:
   - Use vitest skill for this task
   - Help me apply vitest skill to my current project
 name_zh: "Vitest 测试用例编写"
+description_ar: "يولّد اختبارات Vitest بلغة JavaScript/TypeScript بسرعة Vite الأصلية. واجهة برمجية متوافقة مع Jest مع دعم ESM وHMR. يُستخدم عندما يذكر المستخدم \"Vitest\" أو \"vi.mock\" أو \"vitest.config\". المحفّزات: \"Vitest\"، \"vi.mock\"، \"vi.fn\"، \"Vite test\"، \"vitest config\"."
 description_zh: >-
   用 Vitest 为 JavaScript 和 TypeScript 项目编写测试，涵盖基础断言、用 vi.mock 和 vi.fn 做模块与函数模拟、快照测试、源码内测试以及 React 组件测试。
 examples_zh:
   - "给这个工具函数模块写一组 Vitest 单元测试，并用 vi.mock 隔离网络请求"
   - "帮我把这几个 React 组件的测试从 Jest 写法改成 Vitest 的 vi.fn"
+examples_ar:
+  - "استخدم كتابة اختبارات Vitest لهذه المهمة"
+  - "ساعدني في تطبيق كتابة اختبارات Vitest على مشروعي الحالي"
 ---
 
 # Vitest Testing Skill

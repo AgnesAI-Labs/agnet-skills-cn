@@ -1,5 +1,6 @@
 ---
 name: senior-secops
+name_ar: "مهندس SecOps الأول"
 description: >-
   Find and fix application security problems: security reviews, CVE remediation,
   hardening, secrets and auth, SOC 2, PCI-DSS, HIPAA and GDPR checks. Use
@@ -11,6 +12,7 @@ license: MIT
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - senior
   - secops
@@ -18,11 +20,15 @@ examples:
   - Use senior secops for this task
   - Help me apply senior secops to my current project
 name_zh: "安全运维与合规审计"
+description_ar: "العثور على مشكلات أمان التطبيقات وإصلاحها: المراجعات الأمنية، ومعالجة CVE، والتقوية، والأسرار والمصادقة، وفحوصات SOC 2 وPCI-DSS وHIPAA وGDPR. يُستخدم كلما سأل المستخدم هل تطبيقه آمن، أو احتاج لترقيع تبعية ثغرة، أو استعد للتدقيق."
 description_zh: >-
   面向应用安全运维的全套工具与流程，涵盖安全代码扫描、漏洞评估与 CVE 修复、密钥和认证加固，并对照 SOC 2、PCI-DSS、HIPAA、GDPR 开展合规检查。
 examples_zh:
   - "帮我扫描代码里的硬编码密钥和 SQL 注入风险并给出修复方案"
   - "我们要准备 SOC 2 审计，检查一下应用还缺哪些安全控制"
+examples_ar:
+  - "استخدم مهندس SecOps الأول لهذه المهمة"
+  - "ساعدني في تطبيق مهندس SecOps الأول على مشروعي الحالي"
 ---
 
 # Senior SecOps Engineer

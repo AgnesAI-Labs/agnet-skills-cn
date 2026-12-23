@@ -1,5 +1,6 @@
 ---
 name: babylonjs
+name_ar: "Babylon.js"
 description: >-
   Babylon.js is an open-source 3D engine for the browser that renders with WebGL
   or WebGPU and includes a scene graph, PBR materials, glTF loading, Havok
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - 3d
   - game-engine
@@ -23,11 +25,15 @@ examples:
   - Use babylonjs for this task
   - Help me apply babylonjs to my current project
 name_zh: "Babylon.js 3D 引擎"
+description_ar: "Babylon.js محرك ثلاثي الأبعاد مفتوح المصدر للمتصفح يرسم عبر WebGL أو WebGPU ويتضمن scene graph ومواد PBR وتحميل glTF وفيزياء Havok وطبقة GUI وWebXR. تُستخدم عندما يطلب المستخدم بناء مشهد ثلاثي الأبعاد أو لعبة أو أداة تهيئة منتج أو تجربة VR/AR باستخدام Babylon.js، أو تحميل نموذج glTF/GLB، أو إضافة فيزياء أو واجهة داخل المشهد، أو التبديل إلى WebGPU، أو تقليص حزمة Babylon.js."
 description_zh: >-
   Babylon.js 是浏览器端开源 3D 引擎，支持 WebGL 与 WebGPU 渲染，包含场景图、PBR 材质、glTF 加载、Havok 物理、GUI 和 WebXR，可构建 3D 场景、游戏和 VR 体验。
 examples_zh:
   - "用 Babylon.js 做一个可以旋转查看的 3D 产品模型展示页"
   - "帮我给这个 Babylon.js 场景加上 Havok 物理碰撞"
+examples_ar:
+  - "استخدم Babylon.js لهذه المهمة"
+  - "ساعدني في تطبيق Babylon.js على مشروعي الحالي"
 ---
 
 # Babylon.js — Professional 3D Engine for the Web

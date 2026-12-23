@@ -1,5 +1,6 @@
 ---
 name: "jimf-robustness"
+name_ar: "المتانة — JIMF"
 description: >-
   Use when a Journal of International Money and Finance (JIMF) result must be shown stable across samples, regimes, measures, and inference choices. Designs the robustness layer mapped to international-finance threats; it does not establish the design (jimf-identification / jimf-empirical-design).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jimf
   - robustness
@@ -15,10 +17,14 @@ examples:
   - Use jimf robustness for this task
   - Help me apply jimf robustness to my current project
 name_zh: "《Journal of International Money and Finance》稳健性检验"
+description_ar: "استخدمها عندما يجب إظهار استقرار نتيجة Journal of International Money and Finance (JIMF) عبر العينات والأنظمة والمقاييس وخيارات الاستدلال. تصمم طبقة المتانة المرتبطة بتهديدات التمويل الدولي؛ ولا تؤسس التصميم (jimf-identification / jimf-empirical-design)."
 description_zh: "设计按威胁组织的 JIMF 稳健性检验：样本、时期、制度、测量与推断选择，针对单一危机事件、美国主导、制度依赖和跨国相关性等国际金融威胁逐项回应。"
 examples_zh:
   - "帮我设计 JIMF 稳健性检验，覆盖全球金融危机时期、美国样本和替代汇率口径"
   - "审稿人问标准误是否考虑了跨国相关，帮我补上双向聚类等推断检验"
+examples_ar:
+  - "استخدم المتانة — JIMF لهذه المهمة"
+  - "ساعدني في تطبيق المتانة — JIMF على مشروعي الحالي"
 ---
 
 # Robustness Strategy (jimf-robustness)

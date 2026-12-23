@@ -1,5 +1,6 @@
 ---
 name: "jcr-topic-selection"
+name_ar: "اختيار الموضوع — JCR"
 description: >-
   Use when shaping or stress-testing a research question for the Journal of Consumer Research (JCR) — confirming it is a genuine consumer-behavior question with a conceptual contribution, and that JCR (not JCP, JMR, or JM) is the right venue.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jcr
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use jcr topic selection for this task
   - Help me apply jcr topic selection to my current project
 name_zh: "《Journal of Consumer Research》选题定位"
+description_ar: "استخدمها عند تشكيل أو اختبار سؤال بحثي لـ Journal of Consumer Research (JCR) — بتأكيد أنه سؤال حقيقي عن سلوك المستهلك بمساهمة مفاهيمية، وأن JCR (لا JCP ولا JMR ولا JM) هي المنفذ الصحيح."
 description_zh: "塑造并检验 Journal of Consumer Research 的研究问题：确认它是真正的消费者行为问题且有概念贡献，并判断 JCR 而不是 JCP、JMR 或 JM 才是合适去处。"
 examples_zh:
   - "我这个消费现象能写成 JCR 的问题吗，还是更适合投 JCP？"
   - "合作者问够不够概念化，帮我按 Journal of Consumer Research 的标准检验选题"
+examples_ar:
+  - "استخدم اختيار الموضوع — JCR لهذه المهمة"
+  - "ساعدني في تطبيق اختيار الموضوع — JCR على مشروعي الحالي"
 ---
 
 # Topic Selection & JCR Fit (jcr-topic-selection)

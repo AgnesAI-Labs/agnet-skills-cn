@@ -1,5 +1,6 @@
 ---
 name: "natural-language-and-linguistic-theory"
+name_ar: "Natural Language & Linguistic Theory"
 description: >-
   Use when targeting Natural Language & Linguistic Theory (Springer) or deciding whether a theoretical-syntax/morphology manuscript fits this venue. Encodes the journal's fit in formal analysis grounded in rich cross-linguistic data, the empirical-grounding bar, house style, glossing and double-blind norms, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - natural
   - language
@@ -17,10 +19,14 @@ examples:
   - Use natural language and linguistic theory for this task
   - Help me apply natural language and linguistic theory to my current project
 name_zh: "《Natural Language & Linguistic Theory》期刊匹配"
+description_ar: "استخدمه عند استهداف Natural Language & Linguistic Theory (Springer) أو تقرير ما إذا كانت مخطوطة نظرية في النحو/الصرف تناسب هذه المنصة. يشفّر ملاءمة المجلة للتحليل الشكلي المؤسّس في بيانات لغوية غنية عبر اللغات، ومعيار التأصيل التجريبي، وأسلوب المجلة وأعراف الشرح والتعمية المزدوجة، وإعادة التحقق الرسمي من التقديم، وقواعد الرفض المكتبي."
 description_zh: "理论句法或形态学稿件投 Natural Language & Linguistic Theory（NLLT，Springer）：要求形式分析建立在丰富语料尤其是冷门语言数据之上，并核对跨语言证据强度、行间注释、双盲规范与体例。"
 examples_zh:
   - "我的句法分析只用了英语语料，投 NLLT 会不会被嫌证据太薄？"
   - "按 Natural Language & Linguistic Theory 的要求检查我的行间注释和双盲格式"
+examples_ar:
+  - "استخدم Natural Language & Linguistic Theory لهذه المهمة"
+  - "ساعدني في تطبيق Natural Language & Linguistic Theory على مشروعي الحالي"
 ---
 
 # Natural Language & Linguistic Theory (natural-language-and-linguistic-theory)

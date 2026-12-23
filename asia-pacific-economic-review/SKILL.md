@@ -1,5 +1,6 @@
 ---
 name: "asia-pacific-economic-review"
+name_ar: "Asia-Pacific Economic Review"
 description: >-
   Use when targeting 《亚太经济》(Asia-Pacific Economic Review — 福建社会科学院主办的双月刊, 1984 创刊, CN 35-1014/F, 不收版面费/审稿费) or deciding whether an Asia-Pacific regional-economics manuscript fits this venue. Encodes the journal's fee-free policy, fit, house style, official re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - asia
   - pacific
@@ -17,10 +19,14 @@ examples:
   - Use asia pacific economic review for this task
   - Help me apply asia pacific economic review to my current project
 name_zh: "《亚太经济》期刊匹配"
+description_ar: "يُستخدم عند استهداف «亚太经济» (Asia-Pacific Economic Review — مجلة ثنائية الشهر يصدرها معهد فوجيان لعلوم الاجتماع، تأسست 1984، CN 35-1014/F، لا تتقاضى رسوم نشر/تحكيم) أو تحديد ما إذا كانت مخطوطة اقتصاد إقليمي لآسيا والمحيط الهادئ تناسب هذا المنبر. يضم سياسة المجلة بلا رسوم والملاءمة والأسلوب الداخلي وإعادة التحقق الرسمي واستدلالات الرفض المكتبي."
 description_zh: "判断亚太区域经济研究是否适合投福建社科院主办的《亚太经济》：该刊聚焦亚太区域合作（RCEP、产业链）、国别经济、贸易投资和跨境金融，要求数据可靠、有比较框架且避免时事评论化；涵盖不收版面费政策、写作风格、官方核对和拒稿风险。"
 examples_zh:
   - "我这篇 RCEP 产业链重构的稿子投《亚太经济》合不合适，该怎么改成比较分析框架？"
   - "帮我看这篇中国与东盟贸易投资文章符不符合《亚太经济》的选题和方法偏好"
+examples_ar:
+  - "استخدم Asia-Pacific Economic Review لهذه المهمة"
+  - "ساعدني في تطبيق Asia-Pacific Economic Review على مشروعي الحالي"
 ---
 
 # 《亚太经济》投稿（asia-pacific-economic-review）

@@ -1,5 +1,6 @@
 ---
 name: "journal-of-management-information-systems"
+name_ar: "دليل التقديم إلى مجلة أنظمة المعلومات الإدارية (JMIS)"
 description: >-
   Use when targeting Journal of Management Information Systems (JMIS) or deciding whether an information-systems management / IT-business-value / IS-strategy manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - management
@@ -17,10 +19,14 @@ examples:
   - Use journal of management information systems for this task
   - Help me apply journal of management information systems to my current project
 name_zh: "《Journal of Management Information Systems》期刊匹配"
+description_ar: "استخدم هذه المهارة عند استهداف مجلة أنظمة المعلومات الإدارية (JMIS) أو عند تحديد ما إذا كانت مخطوطة في إدارة نظم المعلومات أو قيمة تقنية المعلومات للأعمال أو استراتيجية نظم المعلومات تناسب هذه المجلة. تضمّن ملاءمة المجلة، وصياغة الإطار، ومعيار المنهج والأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، ومبادئ الرفض المكتبي."
 description_zh: "判断信息系统管理、IT 商业价值与 IS 战略稿件是否适合 Journal of Management Information Systems（AIS Basket 八刊成员），涵盖行为、经济、分析与设计研究，强调理论贡献与管理相关性，并提示写作体例与投稿复核。"
 examples_zh:
   - "这篇 IT 商业价值的实证稿能投 Journal of Management Information Systems 吗？"
   - "按 JMIS 的标准检查 IS 战略稿子的理论贡献和管理相关性"
+examples_ar:
+  - "استخدم دليل التقديم إلى مجلة أنظمة المعلومات الإدارية (JMIS) لهذه المهمة"
+  - "ساعدني في تطبيق دليل التقديم إلى مجلة أنظمة المعلومات الإدارية (JMIS) على مشروعي الحالي"
 ---
 
 # Journal of Management Information Systems (journal-of-management-information-systems)

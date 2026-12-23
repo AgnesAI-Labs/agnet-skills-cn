@@ -1,5 +1,6 @@
 ---
 name: "interspeech-submission"
+name_ar: "تدقيق تقديم INTERSPEECH"
 description: >-
   Use when auditing an INTERSPEECH submission before the paper deadline — the strict 4-page-plus-2 format (8 + 2 for Long Papers), double-anonymous rules and current preprint policy, the two-first-author-papers cap, scientific-area and metadata choices, the post-deadline paper-update window, dual-submission policy, and the desk-reject triggers (format, AI-written papers, non-existing references) specific to ISCA's flagship.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - interspeech
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use interspeech submission for this task
   - Help me apply interspeech submission to my current project
 name_zh: "INTERSPEECH 投稿检查"
+description_ar: "استخدم عند تدقيق تقديم إلى INTERSPEECH قبل موعد تقديم الورقة — صيغة 4 صفحات صارمة مع 2 إضافيتين (8 + 2 للأوراق الطويلة)، وقواعد المراجعة المزدوجة التعمية وسياسة المسودات الأولية الحالية، وحد الورقتين للمؤلف الأول، واختيار المجال العلمي والبيانات الوصفية، ونافذة تحديث الورقة بعد الموعد، وسياسة التقديم المزدوج، وأسباب الرفض المكتبي (التنسيق، الأوراق المكتوبة بالذكاء الاصطناعي، المراجع غير الموجودة) الخاصة بالحدث الرئيسي لـ ISCA."
 description_zh: "在截稿前审计 INTERSPEECH 投稿：严格的 4 页正文加 2 页格式（Long Paper 为 8+2）、双盲匿名和当届预印本政策、前两位作者篇数限制、科学领域与元数据选择、截稿后更新窗口、双投规则以及格式、AI 代写和虚构引用等桌拒触发条件。"
 examples_zh:
   - "帮我检查 INTERSPEECH 投稿的 4+2 页格式、双盲匿名和作者篇数限制"
   - "INTERSPEECH 截稿后还有更新窗口吗，常见桌拒触发点有哪些？"
+examples_ar:
+  - "استخدم تدقيق تقديم INTERSPEECH لهذه المهمة"
+  - "ساعدني في تطبيق تدقيق تقديم INTERSPEECH على مشروعي الحالي"
 ---
 
 # INTERSPEECH Submission

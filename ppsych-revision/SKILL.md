@@ -1,5 +1,6 @@
 ---
 name: "ppsych-revision"
+name_ar: "مراجعة وتنقيح أوراق PoPS"
 description: >-
   Use when responding to a Perspectives on Psychological Science (PoPS) editor and reviewer decision letter — coverage gaps, balance/fairness complaints, framework/argument asks, accessibility, and open-science requests. Drafts the response and revision plan; it does not run the submission preflight (ppsych-submission) or redesign the spine from scratch (ppsych-organizing-framework).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ppsych
   - revision
@@ -15,10 +17,14 @@ examples:
   - Use ppsych revision for this task
   - Help me apply ppsych revision to my current project
 name_zh: "《Perspectives on Psychological Science》审稿回复"
+description_ar: "يُستخدم عند الرد على خطاب قرار المحرر والمراجعين في Perspectives on Psychological Science (PoPS): فجوات التغطية، وشكاوى التوازن/الإنصاف، ومطالب الإطار/الحجة، وإمكانية الوصول، وطلبات العلم المفتوح. يصوغ الرد وخطة المراجعة؛ ولا يدير الفحص المسبق للتقديم (ppsych-submission) ولا يعيد تصميم الهيكل من الصفر (ppsych-organizing-framework)."
 description_zh: "面对《Perspectives on Psychological Science》（PoPS）编辑与审稿人的决定信时使用：处理覆盖缺口、平衡性或公平性质疑、框架与论证要求、可读性及开放科学方面的修改意见，起草逐条答复信和修订计划。它不负责重新设计论证主线，也不替代投稿前预检。"
 examples_zh:
   - "PoPS 给了大修，审稿人说我只引了自己领域的文献，帮我写一份逐条回复和修订计划"
   - "编辑要求我加强开放科学部分并让论证更公平，帮我把回复信起草出来"
+examples_ar:
+  - "استخدم مراجعة وتنقيح أوراق PoPS لهذه المهمة"
+  - "ساعدني في تطبيق مراجعة وتنقيح أوراق PoPS على مشروعي الحالي"
 ---
 
 # Revision & Response for a Perspective (ppsych-revision)

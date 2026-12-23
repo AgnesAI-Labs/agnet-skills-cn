@@ -1,17 +1,23 @@
 ---
 name: azure-storage-file-share-ts
+name_ar: "Azure File Share لـ JavaScript/TypeScript"
 name_zh: "文件共享 TypeScript"
+description_ar: "SDK الخاص بـ Azure File Share لـ JavaScript/TypeScript (@azure/storage-file-share) لعمليات مشاركات ملفات SMB. تُستخدم لإنشاء المشاركات وإدارة الأدلة ورفع/تنزيل الملفات والتعامل مع بيانات الملفات الوصفية. يدعم سيناريوهات بروتوكول Azure Files SMB. المحفزات: «file share»، «@azure/storage-file-share»، «ShareServiceClient»، «ShareClient»، «SMB»، «Azure Files»."
 description: "Azure File Share JavaScript/TypeScript SDK (@azure/storage-file-share) for SMB file share operations. Use for creating shares, managing directories, uploading/downloading files, and handling file metadata. Supports Azure Files SMB protocol scenarios. Triggers: \"file share\", \"@azure/storage-file-share\", \"ShareServiceClient\", \"ShareClient\", \"SMB\", \"Azure Files\"."
 description_zh: "Azure File Share JavaScript/TypeScript SDK（@azure/storage-file-share）：创建共享、管理目录、上传下载文件与元数据，支持 Azure Files SMB 场景。在 Node/TS 中操作文件共享时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Create a file share in TypeScript"
   - "Handle file metadata on Azure Files"
 examples_zh:
   - "在 TS 里创建一个文件共享"
   - "处理 Azure Files 的文件元数据"
+examples_ar:
+  - "أنشئ مشاركة ملفات في TypeScript"
+  - "تعامل مع بيانات الملفات الوصفية على Azure Files"
 author: Microsoft
 version: 1.0.0
 tags:

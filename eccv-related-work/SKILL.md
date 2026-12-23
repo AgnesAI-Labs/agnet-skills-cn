@@ -1,5 +1,6 @@
 ---
 name: "eccv-related-work"
+name_ar: "العمل ذو الصلة في ECCV"
 description: >-
   Use when positioning an ECCV submission in the literature — covering the two intervening CVPR/ICCV cycles since the last ECCV, March-deadline concurrent-work conventions, the no-self-repo citation rule, Springer-vs-CVF venue attribution hygiene, and turning a numbered LNCS bibliography into an argument.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - eccv
   - related
@@ -16,10 +18,14 @@ examples:
   - Use eccv related work for this task
   - Help me apply eccv related work to my current project
 name_zh: "ECCV 相关工作"
+description_ar: "استخدمها عند تحديد موقع تقديم ECCV في الأدبيات — تغطية دورتي CVPR/ICCV المتخللتين منذ آخر ECCV، واصطلاحات العمل المتزامن لموعد مارس، وقاعدة عدم الاستشهاد بالمستودع الذاتي، ونظافة إسناد المنصة Springer مقابل CVF، وتحويل ببليوغرافيا LNCS المرقّمة إلى حجة."
 description_zh: "为 ECCV 投稿做文献定位：覆盖上一届 ECCV 之后的两届 CVPR 和一届 ICCV 工作，按 3 月截稿惯例处理同期论文，遵守不引用自有仓库的规则，区分 Springer 与 CVF 出处，并把编号参考文献写成论证。"
 examples_zh:
   - "帮我把这篇 ECCV 论文的 related work 更新到涵盖最近两届 CVPR 和 ICCV 的文献"
   - "ECCV 投稿的相关工作该怎么区分 Springer 和 CVF 版本的引用并写出对比论证？"
+examples_ar:
+  - "استخدم العمل ذو الصلة في ECCV لهذه المهمة"
+  - "ساعدني في تطبيق العمل ذو الصلة في ECCV على مشروعي الحالي"
 ---
 
 # ECCV Related Work

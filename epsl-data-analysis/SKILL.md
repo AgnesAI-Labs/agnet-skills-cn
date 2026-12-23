@@ -1,5 +1,6 @@
 ---
 name: "epsl-data-analysis"
+name_ar: "تحليل بيانات EPSL"
 description: >-
   Use when reducing and reporting data for an Earth and Planetary Science Letters (EPSL) manuscript — full analytical-uncertainty budgets for isotope and geochronology data, defensible statistics (MSWD, weighted means, Bayesian age models), and inversion/model diagnostics. It guides reduction and reporting norms; it does not fabricate results.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - epsl
   - data
@@ -16,10 +18,14 @@ examples:
   - Use epsl data analysis for this task
   - Help me apply epsl data analysis to my current project
 name_zh: "《Earth and Planetary Science Letters》数据分析"
+description_ar: "استخدمها عند تقليل البيانات والإبلاغ عنها لمخطوطة Earth and Planetary Science Letters (EPSL) — ميزانيات عدم اليقين التحليلي الكاملة لبيانات النظائر والتأريخ الجغرافي، وإحصاءات قابلة للدفاع (MSWD، والمتوسطات الموزونة، ونماذج العمر البايزية)، وتشخيصات الانعكاس/النموذج. توجّه معايير التقليل والإبلاغ؛ ولا تختلق النتائج."
 description_zh: "为 Earth and Planetary Science Letters 稿件整理和报告数据：同位素与年代学数据的完整不确定度预算、MSWD、加权平均、贝叶斯年龄模型等可辩护的统计方法，以及反演和模型的分辨率诊断；不编造结果。"
 examples_zh:
   - "帮我给这组同位素年代学数据算完整的误差预算和 MSWD，按 EPSL 的标准报告"
   - "审稿人要我的 Earth and Planetary Science Letters 模型给出分辨率检验，帮我设计诊断"
+examples_ar:
+  - "استخدم تحليل بيانات EPSL لهذه المهمة"
+  - "ساعدني في تطبيق تحليل بيانات EPSL على مشروعي الحالي"
 ---
 
 # Data Analysis (epsl-data-analysis)

@@ -1,5 +1,6 @@
 ---
 name: social-media-osint
+name_ar: "استخبارات وسائل التواصل الاجتماعي"
 description: >-
   Social media OSINT techniques and tools for gathering intelligence from public
   profiles across Twitter/X, LinkedIn, Instagram, and Facebook. Use when:
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 tags:
   - social-media
   - sherlock
@@ -22,11 +24,15 @@ examples:
   - Use social media osint for this task
   - Help me apply social media osint to my current project
 name_zh: "社媒 OSINT 情报"
+description_ar: "تقنيات وأدوات OSINT لوسائل التواصل الاجتماعي لجمع المعلومات من الملفات العامة عبر Twitter/X وLinkedIn وInstagram وFacebook. استخدمه عند: التحقيق في أفراد أو شركات، أو إيجاد الأثر الاجتماعي، أو ربط أسماء المستخدمين عبر المنصات، أو رسم الشبكات المهنية، أو تحديد الموظفين ونشاطهم العلني."
 description_zh: >-
   利用 Sherlock、Instaloader、搜索引擎语法和 Wayback Machine 等工具，从 Twitter/X、LinkedIn、Instagram、Facebook 等公开资料中收集、关联和分析社媒情报。
 examples_zh:
   - "用 Sherlock 查一下这个用户名在哪些社交平台有账号"
   - "帮我把这家公司高管在 LinkedIn 和 X 上的公开足迹整理成报告"
+examples_ar:
+  - "استخدم استخبارات وسائل التواصل الاجتماعي لهذه المهمة"
+  - "ساعدني في تطبيق استخبارات وسائل التواصل الاجتماعي على مشروعي الحالي"
 ---
 
 # Social Media OSINT

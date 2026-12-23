@@ -1,17 +1,23 @@
 ---
 name: image-annotations
+name_ar: "تعليقات الصور"
 name_zh: "图片标注"
+description_ar: "علّق على لقطات الشاشة والرسوم والصور بمستطيلات نداء وأسهم وتسميات وتمييزات ملوّنة باستخدام PIL. يتضمن قواعد لتعليقات GIF المتحركة مع التوقيت والإيقاع."
 description: Annotate screenshots, diagrams, and images with callout rectangles, arrows, labels, and color-coded highlights using PIL. Includes rules for animated GIF annotations with timing and pacing.
 description_zh: "用 PIL 给截图、图表与图片加视觉标注：标注框、箭头、标签与配色高亮，还支持带节奏的动图标注，让评审一眼看到变化点。需要给图片加说明性标注时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 examples:
   - "Annotate what changed in this screenshot"
   - "Add arrows and labels to this diagram"
 examples_zh:
   - "标出这张截图里改了哪里"
   - "给这张图加箭头和文字说明"
+examples_ar:
+  - "علّق على ما تغيّر في لقطة الشاشة هذه"
+  - "أضف أسهمًا وتسميات إلى هذا الرسم"
 author: GitHub
 version: 1.0.0
 tags:

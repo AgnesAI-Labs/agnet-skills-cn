@@ -1,5 +1,6 @@
 ---
 name: swiftui-view-refactor
+name_ar: "إعادة هيكلة عرض SwiftUI"
 description: >-
   Restructures an existing SwiftUI view without changing what the user sees:
   splits an oversized body into small view types with narrow inputs, moves
@@ -17,6 +18,7 @@ license: Apache-2.0
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - swiftui
   - refactoring
@@ -27,11 +29,15 @@ examples:
   - Use swiftui view refactor for this task
   - Help me apply swiftui view refactor to my current project
 name_zh: "SwiftUI 视图重构"
+description_ar: "يعيد هيكلة عرض SwiftUI قائم دون تغيير ما يراه المستخدم: يقسّم body المفرط إلى أنواع عروض صغيرة بمدخلات ضيقة، وينقل الإجراءات ومنطق العمل خارج العرض، ويستبدل محو الأنواع والفروع المكررة، ويصلح ملكية الحالة، ويرحّل نماذج ObservableObject إلى ماكرو Observable. يعمل بخطوات صغيرة كل منها يبنى، ويبلّغ بما انتقل وما قد يتصرف بشكل مختلف. استخدمه عندما يقول المستخدم \"نظّف عرض SwiftUI هذا\" أو \"هذا الـ body فيه 300 سطر\" أو \"قسّم هذا العرض إلى عروض فرعية\" أو \"أخرج المنطق من العرض\" أو \"رحّل إلى @Observable\" أو \"أزل AnyViews\"، أو يطلب إعادة هيكلة ملف SwiftUI بلا تغيير في الميزة."
 description_zh: >-
   在不改变界面表现的前提下重构 SwiftUI 视图，拆分过大的 body、把逻辑移出视图、修复状态归属并将 ObservableObject 迁移到 @Observable 宏，小步修改并逐步构建。
 examples_zh:
   - "这个 SwiftUI 视图的 body 有 300 行，帮我拆分成子视图"
   - "把这个 ObservableObject 设置模型迁移到 @Observable 宏"
+examples_ar:
+  - "استخدم إعادة هيكلة عرض SwiftUI لهذه المهمة"
+  - "ساعدني في تطبيق إعادة هيكلة عرض SwiftUI على مشروعي الحالي"
 ---
 
 # SwiftUI View Refactor

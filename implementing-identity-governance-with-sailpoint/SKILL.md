@@ -1,5 +1,6 @@
 ---
 name: "implementing-identity-governance-with-sailpoint"
+name_ar: "تنفيذ حوكمة الهوية باستخدام SailPoint"
 description: >-
   Deploys SailPoint IdentityNow or IdentityIQ for identity governance and administration, covering identity lifecycle management, access request workflows, certification campaigns, role mining, separation-of-duties (SOD) policy enforcement, and compliance reporting. Use when standing up or tuning an identity governance program, automating access certifications, or enforcing SOD policies across enterprise IAM.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - identity
   - governance
@@ -16,10 +18,14 @@ examples:
   - Use implementing identity governance with sailpoint for this task
   - Help me apply implementing identity governance with sailpoint to my current project
 name_zh: "SailPoint 身份治理"
+description_ar: "ينشر SailPoint IdentityNow أو IdentityIQ لحوكمة الهوية وإدارتها، بما يشمل إدارة دورة حياة الهوية وسير عمل طلبات الوصول وحملات الشهادات وتنقيب الأدوار وإنفاذ سياسات فصل المهام (SOD) وتقارير الامتثال. استخدمه عند إنشاء أو ضبط برنامج حوكمة هوية أو أتمتة شهادات الوصول أو إنفاذ سياسات SOD عبر IAM المؤسسي."
 description_zh: "部署 SailPoint IdentityNow 或 IdentityIQ 做身份治理与行政管理，涵盖身份生命周期管理、访问申请流程、权限认证活动、角色挖掘、职责分离（SOD）策略执行和合规报表。"
 examples_zh:
   - "在 SailPoint IdentityNow 里建一套季度权限复核活动，并自动回收没人复核的权限"
   - "用 SailPoint 配 SOD 策略，禁止同一人同时拥有采购审批和付款权限"
+examples_ar:
+  - "استخدم تنفيذ حوكمة الهوية باستخدام SailPoint لهذه المهمة"
+  - "ساعدني في تطبيق تنفيذ حوكمة الهوية باستخدام SailPoint على مشروعي الحالي"
 ---
 # Implementing Identity Governance with SailPoint
 

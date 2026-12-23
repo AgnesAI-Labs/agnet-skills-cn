@@ -1,5 +1,6 @@
 ---
 name: "rand-journal-of-economics"
+name_ar: "مجلة RAND للاقتصاد"
 description: >-
   Use when targeting RAND Journal of Economics or deciding whether an industrial-organization manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - rand
   - journal
@@ -16,10 +18,14 @@ examples:
   - Use rand journal of economics for this task
   - Help me apply rand journal of economics to my current project
 name_zh: "《The RAND Journal of Economics》期刊匹配"
+description_ar: "تُستخدم عند استهداف RAND Journal of Economics أو تقييم مدى ملاءمة مخطوطة تنظيم صناعي لهذه الدورية. تضبط معايير الملاءمة والتأطير والدليل المنهجي والأسلوب التحريري وإعادة التحقق من التقديم الرسمي وتقديرات الرفض المكتبي."
 description_zh: "评估产业组织领域的理论与实证稿件是否匹配 RAND Journal of Economics：围绕企业行为、市场结构、监管与反垄断等主题检查问题框架、方法证据门槛和写作体例，并提醒官方投稿复核事项与直接拒稿风险。"
 examples_zh:
   - "这篇关于平台反垄断的产业组织论文适不适合投 RAND Journal of Economics？"
   - "RAND 的审稿人通常怎么看实证识别，我的稿子需要补什么证据？"
+examples_ar:
+  - "استخدم مجلة RAND للاقتصاد لهذه المهمة"
+  - "ساعدني في تطبيق مجلة RAND للاقتصاد على مشروعي الحالي"
 ---
 
 # RAND Journal of Economics (rand-journal-of-economics)

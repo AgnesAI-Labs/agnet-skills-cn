@@ -1,5 +1,6 @@
 ---
 name: "jcp-topic-selection"
+name_ar: "اختيار الموضوع — JCP"
 description: >-
   Use when deciding whether a consumer phenomenon belongs at the Journal of Consumer Psychology (JCP) versus a sibling, and which JCP manuscript type fits, before theory and studies are locked. Sets scope and outlet fit; it does not build the mechanism (jcp-theory-development).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jcp
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use jcp topic selection for this task
   - Help me apply jcp topic selection to my current project
 name_zh: "《Journal of Consumer Psychology》选题定位"
+description_ar: "استخدمها عند تقرير ما إذا كانت ظاهرة استهلاكية تنتمي إلى Journal of Consumer Psychology (JCP) أم إلى مجلة شقيقة، وأي نوع مخطوطة JCP يناسبها، قبل تثبيت النظرية والدراسات. تحدد النطاق وملاءمة المنفذ؛ ولا تبني الآلية (jcp-theory-development)."
 description_zh: "在理论和研究定稿之前，判断一个消费者现象是否属于 Journal of Consumer Psychology 而不是兄弟刊物，以及适合该刊哪种稿件类型，同时框定研究范围与投稿去向。"
 examples_zh:
   - "这个消费者行为发现适合投 Journal of Consumer Psychology 还是 JCR？"
   - "我的结果小而干净，按 JCP 的类型能写成 Research Report 吗？"
+examples_ar:
+  - "استخدم اختيار الموضوع — JCP لهذه المهمة"
+  - "ساعدني في تطبيق اختيار الموضوع — JCP على مشروعي الحالي"
 ---
 
 # Topic Selection (jcp-topic-selection)

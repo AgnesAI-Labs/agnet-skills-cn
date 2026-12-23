@@ -1,5 +1,6 @@
 ---
 name: "jie-tables-figures"
+name_ar: "الجداول والأشكال — JIE"
 description: >-
   Use when building or auditing tables and figures for a Journal of International Economics (JIE) manuscript — gravity/coefficient tables, event-study and pass-through impulse-response plots, structural counterfactual charts, and self-contained notes that an international-trade or open-economy-macro referee can read standalone. Shapes exhibits; it does not generate results.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jie
   - tables
@@ -16,10 +18,14 @@ examples:
   - Use jie tables figures for this task
   - Help me apply jie tables figures to my current project
 name_zh: "《Journal of International Economics》图表制作"
+description_ar: "استخدمها عند بناء أو تدقيق جداول وأشكال مخطوطة Journal of International Economics (JIE) — جداول الجاذبية/المعاملات، ورسوم دراسات الأحداث واستجابة الصدمات للتمرير، ومخططات السيناريو المضاد البنيوية، وملاحظات مستقلة يستطيع محكم التجارة الدولية أو الاقتصاد الكلي للاقتصاد المفتوح قراءتها بمفردها. تشكّل العروض؛ ولا تولّد النتائج."
 description_zh: "制作和审查 JIE 稿件的表格与图：引力与系数表、事件研究和汇率传递脉冲响应图、结构反事实图，以及让贸易或宏观金融审稿人能独立读懂的图表注释。"
 examples_zh:
   - "帮我按 JIE 要求重做引力回归表，标清 PPML、固定效应和零值保留数"
   - "这张汇率传递 IRF 图审稿人说看不懂，帮我补上单位、置信带和说明"
+examples_ar:
+  - "استخدم الجداول والأشكال — JIE لهذه المهمة"
+  - "ساعدني في تطبيق الجداول والأشكال — JIE على مشروعي الحالي"
 ---
 
 # Tables & Figures (jie-tables-figures)

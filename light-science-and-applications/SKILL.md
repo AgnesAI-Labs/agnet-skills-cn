@@ -1,5 +1,6 @@
 ---
 name: "light-science-and-applications"
+name_ar: "الملاءمة لمجلة Light: Science & Applications"
 description: >-
   Use when targeting Light: Science & Applications or deciding whether a photonics manuscript fits this venue. Encodes the journal's fit, the Nature-Portfolio significance bar, optical-measurement rigor, open-access house style, the Light-vs-Optica-vs-review routing, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - light
   - science
@@ -16,10 +18,14 @@ examples:
   - Use light science and applications for this task
   - Help me apply light science and applications to my current project
 name_zh: "《Light: Science & Applications》选刊定位"
+description_ar: "استخدمها عند الاستهداف في Light: Science & Applications أو عند تقرير ما إذا كانت مخطوطة في الفوتونيات تناسب هذه المجلة. يرمّز ملاءمة المجلة ومعيار الأهمية في Nature Portfolio وصِحّة القياس البصري وأسلوب المجلة مفتوحة الوصول والتوجيه بين Light وOptica والأوراق المراجعة وإعادة فحص التقديم الرسمي واستدلالات الرفض المكتبي."
 description_zh: "评估光子学稿件是否适合 Nature Portfolio 与中科院长春光机所合办的开放获取期刊 Light: Science & Applications，对照 Nature 系列的重要性门槛、光学测量严谨度、开放获取体例以及改投 Optica 或综述刊的路径。"
 examples_zh:
   - "我这篇超表面成像论文能冲 Light: Science & Applications 吗"
   - "帮我评估这篇光学测量研究是否符合该刊的广泛影响力要求"
+examples_ar:
+  - "استخدم الملاءمة لمجلة Light: Science & Applications لهذه المهمة"
+  - "ساعدني في تطبيق الملاءمة لمجلة Light: Science & Applications على مشروعي الحالي"
 ---
 
 # Light: Science & Applications (light-science-and-applications)

@@ -1,17 +1,23 @@
 ---
 name: pdftk-server
+name_ar: "PDFtk Server"
 name_zh: "PDFtk 命令行"
+description_ar: "مهارة لاستخدام أداة سطر الأوامر pdftk (PDFtk Server) للتعامل مع ملفات PDF. استخدمه عند طلب دمج ملفات PDF، أو تقسيمها، أو تدوير الصفحات، أو تشفيرها أو فك تشفيرها، أو ملء نماذج PDF، أو تطبيق علامات مائية، أو ختم التراكبات، أو استخراج البيانات الوصفية، أو تفكيك المستندات إلى صفحات، أو إصلاح ملفات PDF التالفة، أو إرفاق الملفات أو استخراجها، أو أي معالجة لـ PDF من سطر الأوامر."
 description: Skill for using the command-line tool pdftk (PDFtk Server) for working with PDF files. Use when asked to merge PDFs, split PDFs, rotate pages, encrypt or decrypt PDFs, fill PDF forms, apply watermarks, stamp overlays, extract metadata, burst documents into pages, repair corrupted PDFs, attach or extract files, or perform any PDF manipulation from the command line.
 description_zh: "用命令行工具 PDFtk Server 处理 PDF：合并、拆分、旋转、加解密、填表单、加水印、提取元数据、拆页与修复损坏文件。需要命令行操作 PDF 时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Merge these three PDFs into one"
   - "Fill this PDF form from a CSV"
 examples_zh:
   - "把这三个 PDF 合并成一个"
   - "按 CSV 数据填一下这份 PDF 表单"
+examples_ar:
+  - "ادمج ملفات PDF الثلاثة هذه في ملف واحد"
+  - "املأ نموذج PDF هذا من ملف CSV"
 author: GitHub
 version: 1.0.0
 tags:

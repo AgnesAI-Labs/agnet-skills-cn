@@ -1,5 +1,6 @@
 ---
 name: "jim-literature-positioning"
+name_ar: "تحديد الموقع في الأدبيات — JIM"
 description: >-
   Use when locating a Journal of International Marketing (JIM) manuscript inside the international marketing literature — mapping the conversation, building the positioning table, and pre-empting the "incremental extension" verdict. It positions the claim; jim-contribution-framing writes the payoff.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jim
   - literature
@@ -16,10 +18,14 @@ examples:
   - Use jim literature positioning for this task
   - Help me apply jim literature positioning to my current project
 name_zh: "《Journal of International Marketing》文献定位"
+description_ar: "استخدمها عند تحديد موقع مخطوطة Journal of International Marketing (JIM) داخل أدبيات التسويق الدولي — برسم خريطة الحوار، وبناء جدول تحديد الموقع، واستباق حكم «التمديد التزايدي». تحدد موقع الادعاء؛ وjim-contribution-framing تكتب المكسب."
 description_zh: "将 JIM 稿件放进国际营销的具体学术对话中，梳理所属文献流派、绘制定位表，并预先化解增量式延伸的评审结论。"
 examples_zh:
   - "帮我整理 JIM 稿件的文献定位表，说清我们接的是出口营销绩效哪条脉络"
   - "审稿人可能说我们只是 Cavusgil 和 Zou 换了新数据，帮我重写文献缺口"
+examples_ar:
+  - "استخدم تحديد الموقع في الأدبيات — JIM لهذه المهمة"
+  - "ساعدني في تطبيق تحديد الموقع في الأدبيات — JIM على مشروعي الحالي"
 ---
 
 # Literature Positioning (jim-literature-positioning)

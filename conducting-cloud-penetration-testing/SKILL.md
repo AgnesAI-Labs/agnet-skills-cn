@@ -1,5 +1,6 @@
 ---
 name: "conducting-cloud-penetration-testing"
+name_ar: "اختبار اختراق السحابة"
 description: >-
   'This skill outlines methodologies for performing authorized penetration testing against AWS, Azure, and GCP cloud environments. It covers understanding the shared responsibility model for testing scope, leveraging cloud-specific attack tools like Pacu and ScoutSuite, exploiting IAM misconfigurations, testing for SSRF to cloud metadata services, and reporting findings aligned to MITRE ATT&CK Cloud matrix. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - cloud
   - penetration
@@ -15,10 +17,14 @@ examples:
   - Use conducting cloud penetration testing for this task
   - Help me apply conducting cloud penetration testing to my current project
 name_zh: "云环境渗透测试"
+description_ar: "تحدد هذه المهارة منهجيات إجراء اختبارات اختراق مصرح بها ضد بيئات AWS وAzure وGCP السحابية. تغطي فهم نموذج المسؤولية المشتركة لنطاق الاختبار، والاستفادة من أدوات الهجوم الخاصة بالسحابة مثل Pacu وScoutSuite، واستغلال أخطاء إعداد IAM، واختبار SSRF على خدمات بيانات وصف السحابة، والإبلاغ عن النتائج وفق مصفوفة MITRE ATT&CK Cloud."
 description_zh: "对 AWS、Azure、GCP 授权云环境开展渗透测试，理解共享责任模型下的测试边界，使用 Pacu、ScoutSuite、Prowler 等工具测试 IAM 配置错误、SSRF 访问元数据服务等风险并按 MITRE ATT&CK Cloud 矩阵报告。"
 examples_zh:
   - "对我们的 AWS 测试账号做一次授权渗透测试，重点看 IAM 配置和元数据 SSRF"
   - "用 ScoutSuite 和 Pacu 评估 Azure 和 GCP 环境，并按 ATT&CK Cloud 矩阵出报告"
+examples_ar:
+  - "استخدم اختبار اختراق السحابة لهذه المهمة"
+  - "ساعدني في تطبيق اختبار اختراق السحابة على مشروعي الحالي"
 ---
 
 # Conducting Cloud Penetration Testing

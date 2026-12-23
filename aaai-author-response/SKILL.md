@@ -1,5 +1,6 @@
 ---
 name: "aaai-author-response"
+name_ar: "استجابة المؤلف AAAI"
 description: >-
   Use when drafting an AAAI author response (rebuttal) under the single short character-limited author-feedback window, the no-URL rule, no-new-results guidance, AI-generated-review handling, and the AAAI two-phase review process where Phase-2 papers receive one feedback round before SPC/AC discussion.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - aaai
   - author
@@ -16,10 +18,14 @@ examples:
   - Use aaai author response for this task
   - Help me apply aaai author response to my current project
 name_zh: "AAAI 作者答复"
+description_ar: "يُستخدم عند صياغة استجابة المؤلف (الرد) في AAAI ضمن نافذة التعليقات القصيرة المحدودة بعدد الأحرف، وقاعدة عدم إدراج روابط URL، وإرشادات عدم تقديم نتائج جديدة، والتعامل مع المراجعات المولّدة بالذكاء الاصطناعي، وعملية مراجعة AAAI ذات المرحلتين حيث تتلقى أوراق المرحلة الثانية جولة تعليقات واحدة قبل نقاش SPC/AC."
 description_zh: "针对 AAAI 的短篇字符受限作者反馈窗口起草审稿回复，遵守禁止 URL、不引入新结果等规则，并应对 AI 生成审稿意见以及两阶段评审中第二阶段反馈的机制。帮助在有限篇幅内优先纠正影响决定的事实错误。"
 examples_zh:
   - "AAAI 审稿意见出来了，只有 2500 字符，帮我起草一份聚焦关键问题的 rebuttal"
   - "有一条 AI 生成的审稿意见明显误读了我的实验，回复里该怎么处理？"
+examples_ar:
+  - "استخدم استجابة المؤلف AAAI لهذه المهمة"
+  - "ساعدني في تطبيق استجابة المؤلف AAAI على مشروعي الحالي"
 ---
 
 # AAAI Author Response

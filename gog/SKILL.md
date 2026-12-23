@@ -1,17 +1,23 @@
 ---
 name: gog
+name_ar: "gog"
 name_zh: "Google Workspace CLI"
+description_ar: "أداة سطر أوامر لـ Google Workspace لإدارة Gmail وCalendar وDrive وContacts وSheets وDocs."
 description: Google Workspace CLI for Gmail, Calendar, Drive, Contacts, Sheets, and Docs.
 description_zh: "Google Workspace 命令行工具 gog：Gmail、日历、Drive、联系人、Sheets 与 Docs，需要 OAuth 配置；多个账号可能匹配时先确定目标账号再发送或写入。需要用终端操作 Google 全家桶时使用。"
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
+category_name_ar: "إنتاجية المكتب"
 examples:
   - "Send this email via gog"
   - "Add an event to my Google Calendar"
 examples_zh:
   - "用 gog 发这封邮件"
   - "在我的 Google 日历里加一个日程"
+examples_ar:
+  - "أرسل هذا البريد الإلكتروني عبر gog"
+  - "أضف حدثًا إلى Google Calendar"
 author: OpenClaw
 version: 1.0.0
 tags:

@@ -1,5 +1,6 @@
 ---
 name: "hunting-for-domain-fronting-c2-traffic"
+name_ar: "صيد حركة C2 عبر Domain Fronting"
 description: >-
   Detects domain fronting C2 traffic by analyzing SNI-vs-HTTP-Host-header mismatches in proxy logs and inspecting TLS certificate discrepancies with pyOpenSSL. Use when hunting for command-and-control traffic hidden behind legitimate CDN domains, or when investigating proxy/TLS logs for signs of domain fronting evasion.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - domain
   - fronting
@@ -17,10 +19,14 @@ examples:
   - Use hunting for domain fronting c2 traffic for this task
   - Help me apply hunting for domain fronting c2 traffic to my current project
 name_zh: "域前置 C2 流量检测"
+description_ar: "يكتشف حركة C2 بتقنية domain fronting بتحليل عدم تطابق SNI مقابل ترويسة HTTP Host في سجلات الوكيل وفحص اختلافات شهادات TLS بـ pyOpenSSL. استخدمه عند صيد حركة القيادة والتحكم المخفية خلف نطاقات CDN شرعية، أو عند التحقيق في سجلات الوكيل/TLS بحثًا عن آثار تهرب domain fronting."
 description_zh: "通过比对代理日志中 TLS SNI 与 HTTP Host 头的不一致，并用 pyOpenSSL 检查证书差异，检测借用合法 CDN 域名隐藏 C2 的域前置（MITRE ATT&CK T1090.004）流量。"
 examples_zh:
   - "检查代理日志里 SNI 是高信誉 CDN 域名但 Host 头指向陌生域名的连接"
   - "用 pyOpenSSL 看一下这些 TLS 握手证书和 SNI 是否匹配，判断有没有域前置 C2"
+examples_ar:
+  - "استخدم صيد حركة C2 عبر Domain Fronting لهذه المهمة"
+  - "ساعدني في تطبيق صيد حركة C2 عبر Domain Fronting على مشروعي الحالي"
 ---
 
 # Hunting for Domain Fronting C2 Traffic

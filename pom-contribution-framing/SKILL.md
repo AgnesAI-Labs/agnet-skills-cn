@@ -1,5 +1,6 @@
 ---
 name: "pom-contribution-framing"
+name_ar: "تأطير مساهمة POM"
 description: >-
   Use when framing the contribution of a Production and Operations Management (POM) manuscript — stating the managerial insight for practicing operations managers and the advance to OM knowledge, tied to the target Department. Frames the contribution; it does not run the analysis (pom-data-analysis) or polish prose (pom-writing-style).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - pom
   - contribution
@@ -16,10 +18,14 @@ examples:
   - Use pom contribution framing for this task
   - Help me apply pom contribution framing to my current project
 name_zh: "《Production and Operations Management》贡献凝练"
+description_ar: "يُستخدم عند تأطير مساهمة مخطوطة Production and Operations Management (POM) — صياغة البصيرة الإدارية لمديري العمليات الممارسين والتقدم في معرفة OM، مرتبطة بالقسم المستهدف. يؤطر المساهمة؛ ولا يجري التحليل (pom-data-analysis) ولا يصقل النثر (pom-writing-style)."
 description_zh: "帮助《Production and Operations Management》（POM）稿件把贡献说清楚：向实践中的运营管理者讲明管理启示，同时说明对运营管理知识的推进，并与目标 Department 的定位一致。只做贡献框定，不跑分析也不润色行文。"
 examples_zh:
   - "审稿人说我的 POM 论文贡献增量且不贴近实践，怎么重写贡献陈述？"
   - "帮我把这篇 POM 稿件的一句话管理启示和理论贡献提炼出来"
+examples_ar:
+  - "استخدم تأطير مساهمة POM لهذه المهمة"
+  - "ساعدني في تطبيق تأطير مساهمة POM على مشروعي الحالي"
 ---
 
 # Contribution Framing (pom-contribution-framing)

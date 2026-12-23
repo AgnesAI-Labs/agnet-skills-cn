@@ -1,5 +1,6 @@
 ---
 name: "collecting-volatile-evidence-from-compromised-host"
+name_ar: "جمع الأدلة المتطايرة من مضيف مخترق"
 description: >-
   Collect volatile forensic evidence from a compromised host by following the order of volatility, preserving memory, network connections, running processes, and system state with documented chain of custody before they are lost. Use before isolating, shutting down, or remediating a compromised host, especially when fileless or memory-resident malware is suspected, root cause analysis is needed, or the evidence must hold up in legal proceedings.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - collecting
   - volatile
@@ -18,10 +20,14 @@ examples:
   - Use collecting volatile evidence from compromised host for this task
   - Help me apply collecting volatile evidence from compromised host to my current project
 name_zh: "失陷主机易失证据采集"
+description_ar: "اجمع الأدلة الجنائية المتطايرة من مضيف مخترق باتباع ترتيب التطاير، مع الحفاظ على الذاكرة واتصالات الشبكة والعمليات قيد التشغيل وحالة النظام مع سلسلة حيازة موثقة قبل فقدانها. استخدمه قبل عزل مضيف مخترق أو إيقاف تشغيله أو معالجته، خاصة عند الاشتباه ببرمجيات خبيثة عديمة الملفات أو مقيمة في الذاكرة، أو الحاجة إلى تحليل السبب الجذري، أو وجوب صمود الأدلة في الإجراءات القانونية."
 description_zh: "按易失性顺序从失陷主机采集内存、网络连接、运行进程和系统状态等易失性取证证据，记录保管链，在隔离关机或修复前尽量保留用于无文件恶意软件分析和法律取证的数据。"
 examples_zh:
   - "这台主机疑似中了无文件恶意软件，先帮我按易失性顺序采集内存、连接和进程信息"
   - "在隔离失陷主机之前，怎么规范采集易失证据并记录完整保管链"
+examples_ar:
+  - "استخدم جمع الأدلة المتطايرة من مضيف مخترق لهذه المهمة"
+  - "ساعدني في تطبيق جمع الأدلة المتطايرة من مضيف مخترق على مشروعي الحالي"
 ---
 
 # Collecting Volatile Evidence from Compromised Hosts

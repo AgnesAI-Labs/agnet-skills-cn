@@ -1,5 +1,6 @@
 ---
 name: "pmla-review-process"
+name_ar: "عملية مراجعة PMLA"
 description: >-
   Use to understand how PMLA (Publications of the Modern Language Association) evaluates an essay — anonymous (blind) review with at least two reviewers, the Editorial Board's final decision, the Advisory Committee's reports, MLA-membership eligibility, and how anonymity is maintained. Sets expectations and shapes the essay to survive review; it does not contact editors.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - pmla
   - review
@@ -16,10 +18,14 @@ examples:
   - Use pmla review process for this task
   - Help me apply pmla review process to my current project
 name_zh: "《PMLA》审稿流程"
+description_ar: "استخدمه لفهم كيفية تقييم PMLA (Publications of the Modern Language Association) لمقال — مراجعة مجهولة من مراجعين اثنين على الأقل، والقرار النهائي لهيئة التحرير، وتقارير اللجنة الاستشارية، وأهلية عضوية MLA، وكيف تُحفظ المجهولية. يضع التوقعات ويشكّل المقال ليصمد للمراجعة؛ ولا يتواصل مع المحررين."
 description_zh: "了解 PMLA 如何评审论文：至少两位审稿人的匿名盲审、编辑委员会最终决定、顾问委员会报告、MLA 会员资格要求以及匿名如何维持，帮助投稿前预判审稿关注点。"
 examples_zh:
   - "帮我解释 PMLA 的盲审流程和编辑委员会在决定中的角色"
   - "投稿 PMLA 前帮我了解它的会员资格要求和匿名评审标准"
+examples_ar:
+  - "استخدم عملية مراجعة PMLA لهذه المهمة"
+  - "ساعدني في تطبيق عملية مراجعة PMLA على مشروعي الحالي"
 ---
 
 # Review Process (pmla-review-process)

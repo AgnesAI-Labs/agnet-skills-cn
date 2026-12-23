@@ -1,5 +1,6 @@
 ---
 name: "icra-related-work"
+name_ar: "أعمال ICRA ذات الصلة"
 description: >-
   Use when building or auditing the related-work section of an ICRA paper — covering the conference's own recent proceedings plus IROS, RSS, CoRL, RA-L, and T-RO lanes, handling arXiv-only robotics work, citing your own platform papers under ICRA's double-anonymous rules, and positioning against commercial systems.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - icra
   - related
@@ -16,10 +18,14 @@ examples:
   - Use icra related work for this task
   - Help me apply icra related work to my current project
 name_zh: "ICRA 相关工作"
+description_ar: "استخدمه عند بناء أو تدقيق قسم الأعمال ذات الصلة في ورقة ICRA — تغطية وقائع المؤتمر الحديثة نفسها إضافة إلى مسارات IROS وRSS وCoRL وRA-L وT-RO، والتعامل مع أعمال الروبوتات على arXiv فقط، والاستشهاد بأوراق منصتك تحت قواعد ICRA مزدوجة المجهولة، والتموضع مقابل الأنظمة التجارية."
 description_zh: "ICRA 论文的相关工作构建与审查：覆盖近三届 ICRA/IROS 及 RSS、CoRL、RA-L、T-RO 等方向，处理仅有 arXiv 的机器人工作，在 ICRA 双匿名规则下引用自己的平台论文，并与商业系统做定位对比。"
 examples_zh:
   - "帮我检查 ICRA 的相关工作有没有漏掉近三年 IROS 和 CoRL 的同任务竞品"
   - "ICRA 双盲评审下要引用我自己之前的平台论文，该怎么匿名引用"
+examples_ar:
+  - "استخدم أعمال ICRA ذات الصلة لهذه المهمة"
+  - "ساعدني في تطبيق أعمال ICRA ذات الصلة على مشروعي الحالي"
 ---
 
 # ICRA Related Work

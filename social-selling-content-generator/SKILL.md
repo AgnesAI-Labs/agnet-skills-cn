@@ -1,5 +1,6 @@
 ---
 name: social-selling-content-generator
+name_ar: "مولّد محتوى البيع الاجتماعي"
 description: >-
   Generate 30+ LinkedIn posts that attract your target prospects. Creates
   industry insights, thought leadership, engagement prompts, and comment
@@ -11,6 +12,7 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - social
   - selling
@@ -20,11 +22,15 @@ examples:
   - Use social selling content generator for this task
   - Help me apply social selling content generator to my current project
 name_zh: "社交获客内容生成"
+description_ar: "ولّد أكثر من 30 منشور LinkedIn يجذب عملاءك المحتملين المستهدفين. ينشئ رؤى قطاعية وقيادة فكرية ومحفّزات تفاعل واستراتيجيات تعليق. استخدمه عند بناء علامة شخصية لجذب عملاء محتملين عبر البيع الاجتماعي."
 description_zh: >-
   生成 30 天 LinkedIn 内容日历和互动策略，围绕行业洞察、思想领导力和评论引导，帮助打造个人品牌并获取 B2B 潜在客户。
 examples_zh:
   - "帮我生成 30 天的 LinkedIn 内容日历，目标是吸引 B2B 潜在客户"
   - "我卖的是数据分析 SaaS，给我一套吸引销售总监的帖子和评论策略"
+examples_ar:
+  - "استخدم مولّد محتوى البيع الاجتماعي لهذه المهمة"
+  - "ساعدني في تطبيق مولّد محتوى البيع الاجتماعي على مشروعي الحالي"
 ---
 
 # Social Selling Content Generator

@@ -1,5 +1,6 @@
 ---
 name: "atc-topic-selection"
+name_ar: "اختيار موضوع ATC"
 description: >-
   Use when deciding whether a computer-systems project belongs at ATC (ACM SIGOPS Annual Technical Conference, formerly USENIX ATC) or should be routed to OSDI, SOSP, NSDI, EuroSys, FAST, or a workshop like HotOS/HotStorage — distinguishing ATC by its broad practical scope, its Operational Systems Track, the breadth-vs-selectivity trade, the two-submissions-per-author cap, and the January-deadline / June–July-conference calendar of ATC 2027.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - atc
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use atc topic selection for this task
   - Help me apply atc topic selection to my current project
 name_zh: "ATC 选题定位"
+description_ar: "يُستخدم عند تحديد ما إذا كان مشروع أنظمة حاسوب ينتمي إلى ATC (ACM SIGOPS Annual Technical Conference، سابقًا USENIX ATC) أو يجب توجيهه إلى OSDI أو SOSP أو NSDI أو EuroSys أو FAST أو ورشة مثل HotOS/HotStorage — مع تمييز ATC بنطاقه العملي الواسع ومسار Operational Systems Track ومقايضة الاتساع مقابل الانتقائية وحد تقديمين لكل مؤلف وتقويم الموعد في يناير / المؤتمر في يونيو–يوليو لـ ATC 2027."
 description_zh: "判断计算机系统项目应投 ATC 还是 OSDI、SOSP、NSDI、EuroSys、FAST 或 HotOS/HotStorage 等 workshop，结合 ATC 的广泛实践定位、Operational Systems Track、投稿数限制与 2027 年时间表做选择。"
 examples_zh:
   - "我这个系统实现项目更适合投 ATC 还是 OSDI？"
   - "帮我比较一下投 ATC 和 EuroSys 的定位差异和录用取舍"
+examples_ar:
+  - "استخدم اختيار موضوع ATC لهذه المهمة"
+  - "ساعدني في تطبيق اختيار موضوع ATC على مشروعي الحالي"
 ---
 
 # ATC Topic Selection

@@ -1,5 +1,6 @@
 ---
 name: "vis-writing-style"
+name_ar: "أسلوب كتابة IEEE VIS"
 description: >-
   Use when revising an IEEE VIS paper for a task-grounded visualization contribution on the first page, a design rationale that ties each visual encoding and interaction to a task, evaluation matched to the contribution type, honest limitations, and disciplined use of the VGTC/TVCG 9+2 page budget for a paper that will be read as an IEEE TVCG journal article.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - vis
   - style
@@ -15,10 +17,14 @@ examples:
   - Use vis writing style for this task
   - Help me apply vis writing style to my current project
 name_zh: "IEEE VIS 写作规范"
+description_ar: "يُستخدم عند مراجعة ورقة IEEE VIS لمساهمة تصور مرتكزة على المهمة في الصفحة الأولى، ومبرر تصميم يربط كل ترميز بصري وتفاعل بمهمة، وتقييم مطابق لنوع المساهمة، وحدود صادقة، واستخدام منضبط لميزانية 9+2 صفحة لـ VGTC/TVCG لورقة ستُقرأ كمقالة في مجلة IEEE TVCG."
 description_zh: "修改 IEEE VIS 论文，让首页呈现以任务为锚的可视化贡献：设计理由要把每个视觉编码和交互都对应到任务，评估要与贡献类型匹配，局限性要诚实，并在 VGTC/TVCG 9+2 页预算内精打细算，因为论文会被当作 IEEE TVCG 期刊文章来读。"
 examples_zh:
   - "帮我改写 VIS 论文首页，把任务驱动的可视化贡献和设计理由讲清楚"
   - "审稿人说我的 VIS 论文像漂亮的图片集，帮我重写设计理由和评估对应关系"
+examples_ar:
+  - "استخدم أسلوب كتابة IEEE VIS لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب كتابة IEEE VIS على مشروعي الحالي"
 ---
 
 # VIS Writing Style

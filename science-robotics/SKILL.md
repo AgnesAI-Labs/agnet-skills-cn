@@ -1,5 +1,6 @@
 ---
 name: "science-robotics"
+name_ar: "Science Robotics"
 description: >-
   Use when targeting Science Robotics (Sci Robot) or deciding whether a robotics manuscript fits this AAAS venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - science
   - robotics
@@ -15,10 +17,14 @@ examples:
   - Use science robotics for this task
   - Help me apply science robotics to my current project
 name_zh: "《Science Robotics》选题定位"
+description_ar: "يُستخدم عند استهداف مجلة Science Robotics (Sci Robot) أو تقرير ما إذا كانت مخطوطة في مجال الروبوتات تناسب هذه المنصة التابعة لـ AAAS. يرمّز ملاءمة الدورية والتأطير ومعيار المنهج والأدلة والأسلوب الداخلي وإعادة فحص التقديم الرسمي واستدلالات الرفض المكتبي السريع."
 description_zh: "面向 AAAS 旗下 Science Robotics 的选刊与定位，考察机器人研究是否在真实或挑战性环境中展现能力突破并具备广泛科学或社会意义，梳理方法证据门槛、写作体例与直接拒稿风险。"
 examples_zh:
   - "这个机械臂论文只有仿真结果，投 Science Robotics 够格吗？"
   - "帮我按 Science Robotics 的定位重写贡献段，突出真实环境中的能力突破"
+examples_ar:
+  - "استخدم Science Robotics لهذه المهمة"
+  - "ساعدني في تطبيق Science Robotics على مشروعي الحالي"
 ---
 
 # Science Robotics (science-robotics)

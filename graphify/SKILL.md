@@ -1,5 +1,6 @@
 ---
 name: graphify
+name_ar: "Graphify"
 description: >-
   Turns a folder of code, docs, PDFs and images into a knowledge graph that
   coding agents can query from the command line instead of re-reading files. Use
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 tags:
   - knowledge-graph
   - codebase
@@ -24,11 +26,15 @@ examples:
   - Use graphify for this task
   - Help me apply graphify to my current project
 name_zh: "graphify 代码知识图谱"
+description_ar: "يحوّل مجلدًا من الكود والوثائق وملفات PDF والصور إلى رسم معرفي يمكن لوكلاء البرمجة الاستعلام عنه من سطر الأوامر بدل إعادة قراءة الملفات. استخدمه عندما يطلب المستخدم رسم خريطة لقاعدة أكواد، أو بناء رسم لمستودع ووثائقه، أو معرفة ما يعتمد على دالة، أو تتبع المسار بين مفهومين، أو تقليل الرموز التي يستهلكها الوكيل في استكشاف المشروع، أو إبقاء الرسم محدثًا مع كل commit. يغطي أداة graphify CLI واستعلامات graph.json وخطافات git وتكامل الوكلاء."
 description_zh: >-
   把代码、文档、PDF 和图片文件夹构建成知识图谱，让编码智能体用命令行查询依赖、路径和受影响范围，减少重复读文件消耗的 token，并可用 git hook 保持更新。
 examples_zh:
   - "用 graphify 给这个仓库和设计文档建图谱，查一下改 VAT 逻辑会影响哪些模块。"
   - "在每次提交后自动更新 graphify 图谱，并解释 graph.json 里这条边的依据。"
+examples_ar:
+  - "استخدم Graphify لهذه المهمة"
+  - "ساعدني في تطبيق Graphify على مشروعي الحالي"
 ---
 
 # graphify — a queryable knowledge graph of your code and docs

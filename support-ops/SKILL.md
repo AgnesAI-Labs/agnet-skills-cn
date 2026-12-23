@@ -1,5 +1,6 @@
 ---
 name: support-ops
+name_ar: "عمليات الدعم"
 description: >-
   Use for any customer support operations question - SLA attainment and breaches
   (first response, resolution, business hours, weekends, tickets about to
@@ -14,6 +15,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - support
   - ops
@@ -21,11 +23,15 @@ examples:
   - Use support ops for this task
   - Help me apply support ops to my current project
 name_zh: "客服运营分析"
+description_ar: "استخدمه لأي سؤال عن عمليات دعم العملاء — تحقيق اتفاقيات مستوى الخدمة والانتهاكات (الرد الأول، الحل، ساعات العمل، عطلات نهاية الأسبوع، التذاكر التي أوشكت على الانتهاك)، أو كم موظفًا يجب جدولتهم في الساعة لطابور هاتف أو دردشة أو بريد إلكتروني وأين تضعف الجدولة (Erlang C، مستوى الخدمة، زمن المعالجة، التقلّص، الإشغال، التراكم)، أو أي موضوعات تذاكر تُصرَف بمقالات مركز المساعدة أو تُؤتمت بماكرو أو تُصلح كأخطاء منتج. يعمل من تصدير تذاكر مكتب الدعم بسكربتات المكتبة القياسية."
 description_zh: >-
   基于客服工单导出数据用标准库脚本计算 SLA 达成率与违约风险，用 Erlang C 测算电话、聊天、邮件排队所需人力，并区分可用帮助文章分流或需产品修复的工单主题。
 examples_zh:
   - "分析这份工单导出，看看哪些高优先级工单即将超出 SLA"
   - "根据每小时来电量和平均处理时长，计算下周日班需要排多少客服"
+examples_ar:
+  - "استخدم عمليات الدعم لهذه المهمة"
+  - "ساعدني في تطبيق عمليات الدعم على مشروعي الحالي"
 ---
 
 # Support Ops

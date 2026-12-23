@@ -1,5 +1,6 @@
 ---
 name: "orgsci-workflow"
+name_ar: "سير عمل OrgSci"
 description: >-
   Use when deciding which orgsci-* sub-skill to invoke next, or when sequencing manuscript work from topic selection through rebuttal for an Organization Science manuscript. Routes — it does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - orgsci
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use orgsci workflow for this task
   - Help me apply orgsci workflow to my current project
 name_zh: "《Organization Science》项目流程"
+description_ar: "استخدمه عند تحديد أي مهارة فرعية orgsci-* تستدعيها تالياً، أو عند ترتيب عمل المخطوطة من اختيار الموضوع حتى الرد على المراجعين لمخطوطة Organization Science. يوجّه — ولا يستبدل — المهارات المتخصصة."
 description_zh: "投 Organization Science 时的流程路由器：根据当前阶段判断该调用哪个 orgsci 子技能，并从选题、理论构建、研究设计、分析到审稿回复给出顺序。它不替代各专项技能，适合不知道该先改理论还是先补分析、或刚收到修改决定时理清下一步。"
 examples_zh:
   - "我的 Organization Science 稿子被说理论单薄，接下来该用哪个子技能？"
   - "帮我排一下 Organization Science 从选题到 R&R 回复的完整流程"
+examples_ar:
+  - "استخدم سير عمل OrgSci لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل OrgSci على مشروعي الحالي"
 ---
 
 # Organization Science Workflow (orgsci-workflow)

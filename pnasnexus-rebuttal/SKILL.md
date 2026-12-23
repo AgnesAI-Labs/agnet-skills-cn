@@ -1,5 +1,6 @@
 ---
 name: "pnasnexus-rebuttal"
+name_ar: "رد المؤلف PNAS Nexus"
 description: >-
   Use after PNAS Nexus reviews arrive to triage the decision, prioritize experiments, and draft a point-by-point response that is respectful, evidence-led, and honest about limits. Covers the case where reviews were carried over from a PNAS transfer. Do not run before the main text is actually revised.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - pnasnexus
   - rebuttal
@@ -15,10 +17,14 @@ examples:
   - Use pnasnexus rebuttal for this task
   - Help me apply pnasnexus rebuttal to my current project
 name_zh: "《PNAS Nexus》审稿回复"
+description_ar: "يُستخدم بعد وصول مراجعات PNAS Nexus لفرز قرار المجلة وتحديد أولويات التجارب وصياغة رد نقطة بنقطة محترم وقائم على الأدلة وصريح بشأن القيود. يغطي حالة نقل المراجعات من PNAS. لا تشغّله قبل مراجعة النص الرئيسي فعلياً."
 description_zh: "收到 PNAS Nexus 审稿意见后，先判断决定类型并排出补充实验的优先级，再起草尊重审稿人、以证据为先、坦承局限的逐条回复信；也处理从 PNAS 转来时沿用原审稿意见的情况。"
 examples_zh:
   - "PNAS Nexus 给大修，帮我把三位审稿人的意见整理成逐条回复策略"
   - "有一份是 PNAS 转过来的旧审稿意见，这次回复该怎么区分处理？"
+examples_ar:
+  - "استخدم رد المؤلف PNAS Nexus لهذه المهمة"
+  - "ساعدني في تطبيق رد المؤلف PNAS Nexus على مشروعي الحالي"
 ---
 
 # Reviewer Rebuttal (pnasnexus-rebuttal)

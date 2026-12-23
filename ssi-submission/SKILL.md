@@ -1,5 +1,6 @@
 ---
 name: "ssi-submission"
+name_ar: "تقديم إلى SSI"
 description: >-
   当需要按《中国科学：信息科学》(Scientia Sinica Informationis, SSI) 的要求对一篇中文稿件做投稿前完整审计时调用。覆盖官网作者账户注册与 PDF 上传、LaTeX 官方模板排版、栏目自选（评述/论文/快报/学术介绍）、中英文双语摘要与关键词、参考文献与中图分类号、基金著录、版面费与样刊、伦理与学术规范（一稿多投与中英文姊妹刊 Science China Information Sciences 择一投稿），以及退稿/退修高风险项的排查。适用于投稿前最后一轮把关。
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ssi
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use ssi submission for this task
   - Help me apply ssi submission to my current project
 name_zh: "《中国科学：信息科学》投稿检查"
+description_ar: "يُستدعى عند إجراء تدقيق كامل قبل التقديم لمخطوطة صينية وفق متطلبات 《中国科学：信息科学》(Scientia Sinica Informationis, SSI). يغطي تسجيل حساب المؤلف على الموقع الرسمي ورفع PDF، وتنسيق قالب LaTeX الرسمي، واختيار العمود (مراجعة/ورقة/رسالة سريعة/تقديم أكاديمي)، والملخص والكلمات المفتاحية ثنائيي اللغة الصينية والإنجليزية، والمراجع ورقم تصنيف المكتبة الصينية، وإدراج المنح، ورسوم الصفحات والعدد النموذجي، والأخلاقيات والمعايير الأكاديمية (منع التقديم المزدوج والاختيار بين هذه المجلة والمجلة الشقيقة الإنجليزية Science China Information Sciences)، وفحص المخاطر العالية للرفض/التنقيح. ينطبق على الجولة النهائية من الفحص قبل التقديم."
 description_zh: "按《中国科学：信息科学》（SSI）要求做投稿前完整审计：作者账户注册与 PDF 上传、LaTeX 官方模板、栏目选择、中英文摘要与关键词、参考文献与中图分类号、基金著录、版面费以及一稿多投与中英文姊妹刊择一投稿等规范。"
 examples_zh:
   - "准备投《中国科学：信息科学》，帮我按官网须知把投稿材料和格式全查一遍"
   - "这篇中文稿的 LaTeX 模板、中英文摘要和中图分类号符不符合 SSI 要求"
+examples_ar:
+  - "استخدم تقديم إلى SSI لهذه المهمة"
+  - "ساعدني في تطبيق تقديم إلى SSI على مشروعي الحالي"
 ---
 
 # 《中国科学：信息科学》投稿审计（Submission）

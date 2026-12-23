@@ -1,5 +1,6 @@
 ---
 name: "smj-submission"
+name_ar: "تقديم المخطوطة إلى SMJ"
 description: >-
   Use when running the final pre-submission preflight for a Strategic Management Journal (SMJ) manuscript via Wiley Research Exchange — format, anonymization, files, and cover letter. Checks readiness; it does not write the paper or the rebuttal.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - smj
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use smj submission for this task
   - Help me apply smj submission to my current project
 name_zh: "《Strategic Management Journal》投稿检查"
+description_ar: "استخدمه عند إجراء الفحص النهائي قبل التقديم لمخطوطة في Strategic Management Journal (SMJ) عبر Wiley Research Exchange — التنسيق وإخفاء الهوية والملفات وخطاب التغطية. يتحقق من الجاهزية؛ ولا يكتب الورقة أو الرد."
 description_zh: "在 Wiley Research Exchange 提交 SMJ 稿件前做最后预检：核对正文格式、匿名化、上传文件与元数据、投稿信和推荐审稿人，并提醒重新核对官网最新作者指南。"
 examples_zh:
   - "明天就要在 Wiley 系统提交 SMJ 了，帮我做一遍投稿前检查"
   - "帮我按 SMJ 要求检查匿名化、文件清单和 cover letter"
+examples_ar:
+  - "استخدم تقديم المخطوطة إلى SMJ لهذه المهمة"
+  - "ساعدني في تطبيق تقديم المخطوطة إلى SMJ على مشروعي الحالي"
 ---
 
 # Submission Preflight (smj-submission)

@@ -1,5 +1,6 @@
 ---
 name: "auditing-gcp-iam-permissions"
+name_ar: "تدقيق أذونات GCP IAM"
 description: >-
   'Auditing Google Cloud Platform IAM permissions to identify overly permissive bindings, primitive role usage, service account key proliferation, and cross-project access risks using gcloud CLI, Policy Analyzer, and IAM Recommender. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - gcp
   - iam
@@ -16,10 +18,14 @@ examples:
   - Use auditing gcp iam permissions for this task
   - Help me apply auditing gcp iam permissions to my current project
 name_zh: "GCP IAM 权限审计"
+description_ar: "يدقق أذونات Google Cloud Platform IAM لتحديد الارتباطات المفرطة في السماح واستخدام الأدوار البدائية وتضخم مفاتيح حسابات الخدمة ومخاطر الوصول عبر المشاريع باستخدام gcloud CLI وPolicy Analyzer وIAM Recommender."
 description_zh: "使用 gcloud CLI、Policy Analyzer 和 IAM Recommender 审计 Google Cloud Platform 的 IAM 权限，识别过度宽松的绑定、primitive 角色滥用、服务账号密钥泛滥以及跨项目访问风险。"
 examples_zh:
   - "用 gcloud 列出 GCP 项目里所有 primitive role 绑定和持有者过多的服务账号"
   - "用 IAM Recommender 找出权限过大且长期未使用的服务账号并给出收敛建议"
+examples_ar:
+  - "استخدم تدقيق أذونات GCP IAM لهذه المهمة"
+  - "ساعدني في تطبيق تدقيق أذونات GCP IAM على مشروعي الحالي"
 ---
 
 # Auditing GCP IAM Permissions

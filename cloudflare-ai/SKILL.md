@@ -1,5 +1,6 @@
 ---
 name: cloudflare-ai
+name_ar: "Cloudflare Workers AI"
 description: >-
   Cloudflare Workers AI runs open-source AI models (LLMs, embeddings, image
   generation, speech-to-text, translation) on Cloudflare's GPU network and calls
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - cloudflare
   - workers-ai
@@ -23,11 +25,15 @@ examples:
   - Use cloudflare ai for this task
   - Help me apply cloudflare ai to my current project
 name_zh: "Cloudflare Workers AI"
+description_ar: "تشغّل Cloudflare Workers AI نماذج AI مفتوحة (LLMs، وتضمينات، وتوليد صور، وتحويل كلام إلى نص، وترجمة) على شبكة GPU الخاصة بـ Cloudflare وتستدعيها من ارتباط Worker أو REST API أو نقطة نهاية متوافقة مع OpenAI. تُستخدم عندما يطلب المستخدم إضافة استدلال AI بدون خادم إلى Worker، أو استدعاء env.AI.run، أو بناء RAG بـ Vectorize، أو بث مخرجات LLM، أو نسخ صوت أو توليد صور دون إدارة GPUs، أو تقدير تكاليف Neuron."
 description_zh: >-
   Cloudflare Workers AI 在边缘 GPU 网络上运行开源大语言模型、向量嵌入、图像生成、语音转文字和翻译，可通过 Worker 绑定、REST API 或兼容 OpenAI 的接口调用。
 examples_zh:
   - "在 Worker 里用 env.AI.run 调用一个开源模型实现流式聊天接口"
   - "用 Workers AI 和 Vectorize 搭一个帮助中心文档问答的 RAG"
+examples_ar:
+  - "استخدم Cloudflare Workers AI لهذه المهمة"
+  - "ساعدني في تطبيق Cloudflare Workers AI على مشروعي الحالي"
 ---
 
 # Cloudflare Workers AI

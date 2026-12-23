@@ -1,5 +1,6 @@
 ---
 name: "ajps-rebuttal"
+name_ar: "ردّ AJPS"
 description: >-
   Use when writing the response to an American Journal of Political Science (AJPS) revise-and-resubmit. The revised manuscript stays double-blind, the response memorandum is submitted anonymized, and any new analyses must keep the replication package re-runnable for the third-party verifier at acceptance. Structures the response; it does not fabricate new results.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ajps
   - rebuttal
@@ -15,10 +17,14 @@ examples:
   - Use ajps rebuttal for this task
   - Help me apply ajps rebuttal to my current project
 name_zh: "《American Journal of Political Science》审稿回复"
+description_ar: "يُستخدم عند كتابة الرد على مراجعة وإعادة تقديم في American Journal of Political Science (AJPS). تبقى المخطوطة المعدلة مزدوجة الإخفاء، وتُقدَّم مذكرة الرد مجهولة الهوية، ويجب أن تُبقي أي تحليلات جديدة حزمة التكرار قابلة لإعادة التشغيل للمدقّق المستقل عند القبول. يهيكل الرد؛ ولا يختلق نتائج جديدة."
 description_zh: "撰写《American Journal of Political Science》（AJPS）R&R 的回复备忘录：修改稿和答复都需保持双盲匿名，逐条回应审稿人并让编辑相信修改趋同，新增分析还必须让复现包可供第三方核验者重跑。"
 examples_zh:
   - "AJPS 给了 R&R，帮我把审稿意见整理成匿名的回复备忘录"
   - "新增分析会不会影响 AJPS 的第三方复现核验，回复信里该怎么交代？"
+examples_ar:
+  - "استخدم ردّ AJPS لهذه المهمة"
+  - "ساعدني في تطبيق ردّ AJPS على مشروعي الحالي"
 ---
 
 # R&R Rebuttal (ajps-rebuttal)

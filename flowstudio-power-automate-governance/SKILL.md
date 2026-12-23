@@ -1,17 +1,23 @@
 ---
 name: flowstudio-power-automate-governance
+name_ar: "حوكمة Power Automate"
 name_zh: "Power Automate 治理"
+description_ar: "حوكمة تدفقات Power Automate وPower Apps على نطاق واسع باستخدام مخزن FlowStudio MCP المخبّأ مؤقتًا. صنّف التدفقات حسب الأثر على الأعمال، واكتشف الموارد اليتيمة، ودقّق استخدام الموصلات، وفرض معايير الامتثال، وأدر قواعد الإشعارات، واحسب درجات الحوكمة — كل ذلك دون Dataverse أو CoE Starter Kit. حمّل هذه المهارة عند الطلب لـ: وسم التدفقات أو تصنيفها، تعيين الأثر على الأعمال، إسناد الملكية، اكتشاف اليتيم، تدقيق الموصلات، فحص الامتثال، حساب درجات الأرشفة، إدارة قواعد الإشعارات، إجراء مراجعة حوكمة، إنشاء تقرير امتثال، إخراج صانع، أو أي مهمة تنطوي على كتابة بيانات وصفية للحوكمة إلى التدفقات. يتطلب اشتراك MCP Pro+ — انظر https://mcp.flowstudio.app"
 description: "Govern Power Automate flows and Power Apps at scale using the FlowStudio MCP cached store. Classify flows by business impact, detect orphaned resources, audit connector usage, enforce compliance standards, manage notification rules, and compute governance scores — all without Dataverse or the CoE Starter Kit. Load this skill when asked to: tag or classify flows, set business impact, assign ownership, detect orphans, audit connectors, check compliance, compute archive scores, manage notification rules, run a governance review, generate a compliance report, offboard a maker, or any task that involves writing governance metadata to flows. Requires an MCP Pro+ subscription — see https://mcp.flowstudio.app"
 description_zh: "用 FlowStudio MCP 缓存存储规模化治理流与 Power Apps：按业务影响分类、识别孤儿资源、审计连接器、执行合规标准与治理评分，无需 Dataverse 或 CoE Kit。批量打标与合规审查时使用。需要 MCP Pro+。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 examples:
   - "Classify our flows by business impact"
   - "Find orphaned flows without owners"
 examples_zh:
   - "按业务影响给我们的流分类"
   - "找出没有负责人的孤儿流"
+examples_ar:
+  - "صنّف تدفقاتنا حسب الأثر على الأعمال"
+  - "اعثر على التدفقات اليتيمة بلا مالكين"
 author: GitHub
 version: 1.0.0
 tags:

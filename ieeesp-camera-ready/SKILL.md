@@ -1,5 +1,6 @@
 ---
 name: "ieeesp-camera-ready"
+name_ar: "نسخة IEEE S&P النهائية"
 description: >-
   Use when converting an IEEE S&P (Oakland) acceptance into a final paper, including working the shepherd against the draft meta-review's concern list, adding the ethics section, de-anonymizing and restoring disclosure specifics, IEEE compsoc and Xplore requirements, and coordinating artifact submission.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ieeesp
   - camera
@@ -16,10 +18,14 @@ examples:
   - Use ieeesp camera ready for this task
   - Help me apply ieeesp camera ready to my current project
 name_zh: "IEEE S&P 最终版准备"
+description_ar: "استخدمه عند تحويل قبول IEEE S&P (Oakland) إلى ورقة نهائية، بما في ذلك العمل مع الراعي (shepherd) مقابل قائمة مخاوف المراجعة الفوقية المسودة، وإضافة قسم الأخلاقيات، وإزالة التعمية واستعادة تفاصيل الإفصاح، ومتطلبات IEEE compsoc وXplore، وتنسيق تقديم المواد."
 description_zh: "把 IEEE S&P（Oakland）录用论文整理成最终版：与 shepherd 逐项解决 draft meta-review 列出的关切、补写伦理章节、去匿名并恢复披露信息，满足 IEEE Computer Society 与 Xplore 要求并协调产物提交。"
 examples_zh:
   - "IEEE S&P 录用了，帮我对 shepherd 提出的问题清单准备修改稿"
   - "最终版要补伦理章节和利益冲突声明，帮我检查还缺什么"
+examples_ar:
+  - "استخدم نسخة IEEE S&P النهائية لهذه المهمة"
+  - "ساعدني في تطبيق نسخة IEEE S&P النهائية على مشروعي الحالي"
 ---
 
 # IEEE S&P Camera-Ready

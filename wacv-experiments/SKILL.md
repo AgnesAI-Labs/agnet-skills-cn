@@ -1,5 +1,6 @@
 ---
 name: "wacv-experiments"
+name_ar: "تجارب WACV"
 description: >-
   Use when designing or auditing WACV experiments, covering Applications-track systems evidence (latency, power, robustness under real constraints) versus Algorithms-track matched-baseline novelty, comparative assessment under the deployed condition, uncertainty over seeds and sessions, ablations, and evidence that survives the two-round review.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - wacv
   - experiments
@@ -15,10 +17,14 @@ examples:
   - Use wacv experiments for this task
   - Help me apply wacv experiments to my current project
 name_zh: "WACV 实验设计"
+description_ar: "يُستخدم عند تصميم أو تدقيق تجارب WACV، ويغطي أدلة أنظمة مسار التطبيقات (الكمون، الطاقة، المتانة في ظل قيود حقيقية) مقابل جِدّة مسار الخوارزميات ذات خط أساس مطابق، والتقييم المقارن في ظل ظرف التشغيل، وعدم اليقين عبر البذور والجلسات، والتجارب الاستئصالية، والأدلة التي تصمد أمام المراجعة ذات الدورتين."
 description_zh: "设计或审计 WACV 实验：应用赛道重延迟、功耗、真实约束下的鲁棒性等系统证据，算法赛道重与匹配基线对比的新颖性；还要在部署条件下做对比评估、报告跨种子和会话的不确定性、补消融实验，并让证据经得起两轮评审。"
 examples_zh:
   - "我的 WACV 论文投应用赛道，实验要怎么测延迟、功耗和真实约束下的鲁棒性？"
   - "审稿人说 WACV 算法赛道的基线没对齐，帮我检查实验对比是否公平"
+examples_ar:
+  - "استخدم تجارب WACV لهذه المهمة"
+  - "ساعدني في تطبيق تجارب WACV على مشروعي الحالي"
 ---
 
 # WACV Experiments

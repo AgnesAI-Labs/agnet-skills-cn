@@ -1,5 +1,6 @@
 ---
 name: "webconf-related-work"
+name_ar: "المراجع ذات الصلة لمؤتمر WWW"
 description: >-
   Use when positioning a Web Conference (WWW) submission against prior literature — tracing lineage through three decades of WWW proceedings, contrasting with the WSDM/CIKM/SIGIR/KDD sibling circuit, handling the venue's preprint-non-citation rule, and budgeting references against the shared 12-page PDF tail.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - webconf
   - related
@@ -16,10 +18,14 @@ examples:
   - Use webconf related work for this task
   - Help me apply webconf related work to my current project
 name_zh: "WWW 相关工作"
+description_ar: "يُستخدم عند تحديد موقع تقديم إلى مؤتمر الويب (WWW) مقابل الأدبيات السابقة — تتبع النسل عبر ثلاثة عقود من وقائع WWW، والمقارنة مع الدائرة الشقيقة WSDM/CIKM/SIGIR/KDD، والتعامل مع قاعدة عدم الاستشهاد بالمسودات المسبقة في المؤتمر، وضبط ميزانية المراجع ضمن ذيل PDF المشترك المكوّن من 12 صفحة."
 description_zh: "帮 WWW 投稿梳理贯穿 1994 年以来历届会议的研究谱系，与 WSDM、CIKM、SIGIR、KDD 同圈会议划清界线，处理会议不引预印本的规定，并在 12 页 PDF 尾部预算内安排参考文献。"
 examples_zh:
   - "帮我把 WWW 投稿的相关工作按点击模型到图神经网络的谱系重写，并和 WSDM、SIGIR 的工作划清区别"
   - "我的参考文献已经 90 条了，12 页 PDF 里还要放附录，相关工作怎么压缩"
+examples_ar:
+  - "استخدم المراجع ذات الصلة لمؤتمر WWW لهذه المهمة"
+  - "ساعدني في تطبيق المراجع ذات الصلة لمؤتمر WWW على مشروعي الحالي"
 ---
 
 # Web Conference Related Work

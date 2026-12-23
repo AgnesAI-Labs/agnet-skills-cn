@@ -1,5 +1,6 @@
 ---
 name: billing-automation
+name_ar: "أتمتة الفوترة"
 description: >-
   Build automated billing systems for recurring payments, invoicing,
   subscription lifecycle, and dunning management. Use when implementing
@@ -11,6 +12,7 @@ license: MIT
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
+category_name_ar: "إنتاجية المكتب"
 tags:
   - billing
   - automation
@@ -18,11 +20,15 @@ examples:
   - Use billing automation for this task
   - Help me apply billing automation to my current project
 name_zh: "自动化计费系统"
+description_ar: "بناء أنظمة فوترة آلية للمدفوعات المتكررة والفواتير ودورة حياة الاشتراكات وإدارة المطالبات (dunning). تُستخدم عند تنفيذ فوترة الاشتراكات أو أتمتة إصدار الفواتير أو إدارة أنظمة الدفع المتكرر."
 description_zh: >-
   构建自动化计费系统，覆盖周期扣费、发票生成、订阅生命周期、催缴重试、按比例计费和税费计算，适用于 SaaS 订阅计费场景。
 examples_zh:
   - "帮我设计一个 SaaS 订阅计费流程，包括升级套餐时的按比例计费"
   - "实现扣款失败后的催缴重试和宽限期通知逻辑"
+examples_ar:
+  - "استخدم أتمتة الفوترة لهذه المهمة"
+  - "ساعدني في تطبيق أتمتة الفوترة على مشروعي الحالي"
 ---
 
 # Billing Automation

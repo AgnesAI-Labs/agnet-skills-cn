@@ -1,5 +1,6 @@
 ---
 name: "dac-experiments"
+name_ar: "تجارب DAC"
 description: >-
   Use when designing or auditing the empirical evaluation of an ACM/IEEE Design Automation Conference (DAC) Research Manuscript, covering standard EDA benchmark suites (ISPD, EPFL, ISCAS/ITC, TAU, CircuitNet, OpenROAD flows), fair state-of-the-art baselines, QoR/PPA reporting with runtime, per-benchmark honesty, ablations that isolate the mechanism, and contamination-aware ML-for-EDA evaluation.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - dac
   - experiments
@@ -15,10 +17,14 @@ examples:
   - Use dac experiments for this task
   - Help me apply dac experiments to my current project
 name_zh: "DAC 实验设计"
+description_ar: "استخدمه عند تصميم أو تدقيق التقييم التجريبي لمخطوطة بحثية في ACM/IEEE Design Automation Conference (DAC)، ويغطي مجموعات معايير EDA القياسية (ISPD، EPFL، ISCAS/ITC، TAU، CircuitNet، تدفقات OpenROAD)، وخطوط أساس عادلة للتقنيات الحديثة، والإبلاغ عن QoR/PPA مع زمن التشغيل، والصدق لكل معيار، والاستئصالات التي تعزل الآلية، وتقييم ML-for-EDA الواعي بالتلوث."
 description_zh: "设计或审计 DAC Research Manuscript 的实验评估：选用 ISPD、EPFL、ISCAS/ITC、TAU、CircuitNet、OpenROAD 等标准 EDA 基准，设置公平的 SOTA 基线，按基准逐一报告 QoR/PPA 与运行时间，做隔离机制的消融，并在 ML-for-EDA 中防范基准污染。DAC 审稿人主要看 QoR 比较是否公平、标准和可复现。"
 examples_zh:
   - "帮我检查 DAC 论文的布局布线评估：基准套件、基线和 QoR 报告符不符合审稿人期待？"
   - "我的 ML-for-EDA 实验可能和训练基准重叠，怎么设计防污染的评估协议？"
+examples_ar:
+  - "استخدم تجارب DAC لهذه المهمة"
+  - "ساعدني في تطبيق تجارب DAC على مشروعي الحالي"
 ---
 
 # DAC Experiments

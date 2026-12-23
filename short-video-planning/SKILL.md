@@ -1,6 +1,8 @@
 ---
 name: short-video-planning
+name_ar: "تخطيط الفيديوهات القصيرة"
 name_zh: 短视频账号策划
+description_ar: "لا مزيد من التحديثات المتشتتة المستوحاة من الإلهام. أدخل نشاطك التجاري وجمهورك وقيود الموارد فقط لترسم تموضعًا واضحًا وشخصية وأعمدة محتوى وإطارًا لسلاسل طويلة الأمد لحساب الفيديوهات القصيرة، مع إبقاء اتجاه المحتوى أكثر ثباتًا ومنح تعاون الفريق أساسًا متينًا. مثالي لبدء حساب جديد من الصفر، أو إعادة تموضع حساب قائم، أو ترتيب اتجاه محتوى مرتبك."
 description: >-
   No more scattered, inspiration-driven updates. Simply enter your business, audience, and
   resource constraints to map out a clear positioning, persona, content pillars, and long-term
@@ -12,8 +14,11 @@ description_zh: >-
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 examples_zh:
   - 我想为一家本地烘焙店梳理短视频账号定位和三个长期栏目。
+examples_ar:
+  - "أريد ترتيب تموضع حساب فيديوهات قصيرة وثلاث سلاسل طويلة الأمد لمخبز محلي."
 examples:
   - I want to sort out the short-video account positioning and three long-term series for a local bakery.
 license: MIT

@@ -1,5 +1,6 @@
 ---
 name: "jpam-literature-positioning"
+name_ar: "تحديد موقع الأدبيات في JPAM"
 description: >-
   Use when positioning a Journal of Policy Analysis and Management (JPAM) manuscript against prior work — the policy-evaluation evidence base, the relevant economics / political-science / public-management literatures, and the policy/program record. Frames the gap and contribution; it does not design the study or write the full review.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jpam
   - literature
@@ -16,10 +18,14 @@ examples:
   - Use jpam literature positioning for this task
   - Help me apply jpam literature positioning to my current project
 name_zh: "《Journal of Policy Analysis and Management》文献定位"
+description_ar: "استخدم هذه المهارة عند تحديد موقع مخطوطة في Journal of Policy Analysis and Management (JPAM) في مواجهة الأعمال السابقة — قاعدة أدلة تقييم السياسات، والأدبيات ذات الصلة في الاقتصاد / العلوم السياسية / الإدارة العامة، وسجل السياسات/البرامج. تؤطر الفجوة والمساهمة؛ ولا تصمم الدراسة ولا تكتب المراجعة الكاملة."
 description_zh: "帮 JPAM 稿件在政策评估证据、经济政治学与公共管理文献以及政策项目记录中定位：说明证据空白与决策相关贡献，适合撰写或修改引言和相关工作部分。"
 examples_zh:
   - "审稿人说我的 JPAM 引言没接上政策评估文献，帮我重写定位"
   - "帮我在政策项目记录和经济学文献之间说清 JPAM 稿件的证据空白"
+examples_ar:
+  - "استخدم تحديد موقع الأدبيات في JPAM لهذه المهمة"
+  - "ساعدني في تطبيق تحديد موقع الأدبيات في JPAM على مشروعي الحالي"
 ---
 
 # Literature Positioning (jpam-literature-positioning)

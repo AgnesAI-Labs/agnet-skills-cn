@@ -1,17 +1,23 @@
 ---
 name: public-relations
+name_ar: "العلاقات العامة"
 name_zh: "公关与媒体"
+description_ar: "عندما يريد المستخدم تغطية صحفية وإعلامية، أو يسأل عما يقوله لمراسل، أو ما إذا كانت قصة تستحق النشر، أو كيف يتعامل مع أزمة: العروض الصحفية، والبيانات الصحفية، وقوائم الإعلام، وHARO، ومقالات الرأي، والاستعداد لضيف بودكاست، وNewsjacking (علاقات عامة، لا طلبات سحب). للأدلة، راجع directory-submissions. للإطلاقات، راجع launch. للتواصل البارد مع العملاء المحتملين، راجع cold-email."
 description: "When the user wants press and media coverage, or asks what to say to a reporter, whether a story is newsworthy, or how to handle a crisis: pitches, press releases, media lists, HARO, op-eds, podcast guest prep, newsjacking (public relations, not pull requests). For directories, see directory-submissions. For launches, see launch. For cold outreach to prospects, see cold-email."
 description_zh: "获取媒体报道：pitch、新闻稿、媒体名单、HARO、评论文章、播客做客准备与热点借势，并回答故事有没有新闻价值、危机怎么应对。做公关时使用；潜客冷触达走 cold-email。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 examples:
   - "Pitch this story to TechCrunch"
   - "Is this announcement newsworthy?"
 examples_zh:
   - "给 TechCrunch 投个选题"
   - "这条公告有新闻价值吗？"
+examples_ar:
+  - "اعرض هذه القصة على TechCrunch"
+  - "هل لهذا الإعلان قيمة إخبارية؟"
 author: Corey Haines
 version: 1.3.1
 tags:

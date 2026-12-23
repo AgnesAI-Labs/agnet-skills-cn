@@ -1,17 +1,23 @@
 ---
 name: conventional-branch
+name_ar: "الفروع التقليدية"
 name_zh: "分支命名规范"
+description_ar: "أنشئ فروع Git وفق مواصفة Conventional Branch ‏(feature/، bugfix/، hotfix/، release/، chore/، بالإضافة إلى بادئات وكلاء AI: ai/، copilot/، cursor/، claude/، codex/). استخدمه عند إنشاء فرع جديد، أو تسمية فرع، أو التحقق من أن اسم فرع يمتثل للمواصفة."
 description: Create Git branches following the Conventional Branch specification (feature/, bugfix/, hotfix/, release/, chore/, plus AI agent prefixes ai/, copilot/, cursor/, claude/, codex/). Use when creating a new branch, naming a branch, or checking whether a branch name complies with the spec.
 description_zh: "按 Conventional Branch 规范创建 Git 分支：feature/、bugfix/、hotfix/、release/、chore/ 加 AI 代理前缀（ai/、copilot/、cursor/、claude/、codex/）。建分支、命名或校验分支名时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Create a feature branch for this work"
   - "Is my branch name compliant?"
 examples_zh:
   - "按规范建一个 feature 分支"
   - "我的分支名符合规范吗？"
+examples_ar:
+  - "أنشئ فرع feature لهذا العمل"
+  - "هل اسم فرعي متوافق؟"
 author: GitHub
 version: 1.0.0
 tags:

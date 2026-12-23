@@ -1,5 +1,6 @@
 ---
 name: ghidra
+name_ar: "Ghidra للهندسة العكسية"
 description: >-
   Ghidra is an open-source reverse engineering suite from the NSA that
   disassembles and decompiles compiled programs so their behaviour can be read
@@ -15,6 +16,7 @@ license: Apache-2.0
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - reverse-engineering
   - decompiler
@@ -25,11 +27,15 @@ examples:
   - Use ghidra for this task
   - Help me apply ghidra to my current project
 name_zh: "Ghidra 逆向分析"
+description_ar: "Ghidra مجموعة أدوات هندسة عكسية مفتوحة المصدر من NSA تفكّك وتستخرج الشيفرة من البرامج المصرّفة بحيث يمكن قراءة سلوكها وبرمجته. يُستخدم عندما يطلب المستخدم تحليل ملف ثنائي بـ Ghidra من سطر الأوامر، أو تشغيل analyzeHeadless، أو استيراد عيّنات برامج ثابتة أو برمجيات خبيثة دفعةً واحدة إلى مشروع Ghidra، أو فك ترجمة الدوال إلى C، أو كتابة سكربت Ghidra بـ Java أو Python، أو أتمتة التحليل بـ PyGhidra. للعمل المصرّح به فقط: تحليل البرمجيات الخبيثة وبحوث الثغرات والبرامج الثابتة التي يملكها المستخدم وتحديات CTF."
 description_zh: >-
   使用 NSA 开源逆向工具 Ghidra 反汇编和反编译二进制程序，支持 analyzeHeadless 无头分析、批量导入固件、反编译为 C 代码以及用 Java 或 Python 脚本自动化。
 examples_zh:
   - "用 Ghidra 无头模式分析这个固件，列出所有识别到的函数"
   - "把这个 CTF 二进制反编译成 C 代码，并写个 Ghidra 脚本导出函数列表"
+examples_ar:
+  - "استخدم Ghidra للهندسة العكسية لهذه المهمة"
+  - "ساعدني في تطبيق Ghidra للهندسة العكسية على مشروعي الحالي"
 ---
 
 # Ghidra — Scriptable reverse engineering from the command line

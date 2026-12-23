@@ -1,11 +1,14 @@
 ---
 name: muta-millennium
+name_ar: "Muta Millennium"
 name_zh: 木塔千年 · AGH 展品复现
+description_ar: "أنشئ أو أعد إنتاج أو خصّص إضافة AGH «Muta Millennium» (باغودا Yingxian الخشبية) — معرض معماري ثلاثي الأبعاد تفاعلي بسبعة فصول. استخدمه عندما يطلب المستخدم صراحة بناء أو إعادة إنتاج عرض Muta Millennium الرسمي؛ ولا تعمّمه على مبانٍ أخرى."
 description: Generate, reproduce, or customize the "Muta Millennium" (Yingxian Wooden Pagoda) AGH plugin—a seven-chapter interactive 3D architectural exhibit. Use when the user explicitly asks to build or reproduce the official Muta Millennium showcase; do not generalize to other buildings.
 description_zh: 生成、复现或个性化修改「木塔千年」AGH 插件（应县木塔、佛宫寺释迦塔的七章交互式三维结构展品）。用于用户明确要求制作木塔千年或复现此官方案例；不泛化为其他建筑或普通历史问答。
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 author: agnes
 version: "0.1.2"
 tags:
@@ -21,6 +24,9 @@ examples:
 examples_zh:
   - "帮我制作一个木塔千年插件"
   - "把木塔千年插件的文案和配色微调一下"
+examples_ar:
+  - "ابنِ إضافة Muta Millennium ثلاثية الأبعاد"
+  - "خصّص نص وسمة ألوان إضافة Muta Millennium"
 ---
 
 # 木塔千年 · AGH 精品案例

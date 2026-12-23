@@ -1,5 +1,6 @@
 ---
 name: "international-symposium-on-research-in-attacks-intrusions-and-defenses"
+name_ar: "الندوة الدولية لأبحاث الهجمات والاختراقات والدفاعات"
 description: >-
   Use when targeting International Symposium on Research in Attacks, Intrusions and Defenses (RAID) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for attacks and defenses.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - international
   - symposium
@@ -19,10 +21,14 @@ examples:
   - Use international symposium on research in attacks intrusions and defenses for this task
   - Help me apply international symposium on research in attacks intrusions and defenses to my current project
 name_zh: "RAID 会议匹配"
+description_ar: "استخدمه عند الاستهداف في الندوة الدولية لأبحاث الهجمات والاختراقات والدفاعات (RAID) أو عند تقرير مدى ملاءمة مخطوطة علوم حاسوب لهذه المنصة. يرمّز ملاءمة المؤتمر وتأطيره ومستوى الأدلة وفحوص دورة التقديم ونهج الرد على المراجعات ومخاطر الرفض الأولي للهجمات والدفاعات."
 description_zh: "判断入侵检测、攻击、恶意软件、防御、网络犯罪测量与安全运营论文是否适合投 RAID：要求真实的评估和实际安全运营相关性，并梳理会议定位、投稿周期、审稿回复策略与桌拒风险。"
 examples_zh:
   - "我的恶意软件检测论文适合投 RAID 吗？"
   - "按 RAID 对真实评估的要求帮我检查这篇入侵检测工作的实验设计"
+examples_ar:
+  - "استخدم الندوة الدولية لأبحاث الهجمات والاختراقات والدفاعات لهذه المهمة"
+  - "ساعدني في تطبيق الندوة الدولية لأبحاث الهجمات والاختراقات والدفاعات على مشروعي الحالي"
 ---
 
 # International Symposium on Research in Attacks, Intrusions and Defenses (RAID)

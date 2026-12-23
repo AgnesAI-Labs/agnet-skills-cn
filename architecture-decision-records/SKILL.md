@@ -1,17 +1,23 @@
 ---
 name: architecture-decision-records
+name_ar: "سجلات قرارات البنية (ADR)"
 name_zh: "架构决策记录"
+description_ar: "يسجل قرارات البنية كـ ADRs منظمة أثناء جلسات البرمجة، ويكتشف لحظة القرار تلقائيًا، ويسجل السياق والبدائل المدروسة والمبررات. يحافظ على سجل ADR لفهم المطورين لاحقًا سبب تشكّل قاعدة الكود."
 description: コーディングセッション中にアーキテクチャ決定を構造化ADRとして記録し、自動的に決定の瞬間を検出し、コンテキスト、検討された代替案、根拠を記録します。今後の開発者がコードベースの形成理由を理解するためのADRログを維持します。
 description_zh: "在编码会话中把架构决策记录成结构化 ADR，自动识别决策时刻并记录上下文、备选方案与理由，维护供后续开发者理解的 ADR 日志。当你说记录这个决策或创建 ADR 时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Record this architecture decision as an ADR"
   - "Document why we chose event sourcing"
 examples_zh:
   - "把这次架构决策记成 ADR"
   - "记录一下我们为什么选事件溯源"
+examples_ar:
+  - "سجّل قرار البنية هذا كـ ADR"
+  - "وثّق لماذا اخترنا event sourcing"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

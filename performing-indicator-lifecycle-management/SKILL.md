@@ -1,5 +1,6 @@
 ---
 name: "performing-indicator-lifecycle-management"
+name_ar: "إدارة دورة حياة المؤشرات"
 description: >-
   Tracks IOCs through discovery, enrichment/validation (VirusTotal, Shodan, passive DNS), deployment to SIEM/IDS watchlists, hit-rate and false-positive monitoring, confidence-score decay, and automated expiration using MISP/OpenCTI and STIX. Use when building or maintaining a threat intelligence indicator lifecycle process, aging out stale IOCs, or reducing analyst fatigue from low-quality indicators.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - indicator
   - lifecycle
@@ -16,10 +18,14 @@ examples:
   - Use performing indicator lifecycle management for this task
   - Help me apply performing indicator lifecycle management to my current project
 name_zh: "威胁指标生命周期管理"
+description_ar: "يتتبع مؤشرات الاختراق (IOCs) عبر الاكتشاف والإثراء/التحقق (VirusTotal، Shodan، DNS السلبي)، والنشر إلى قوائم مراقبة SIEM/IDS، ومراقبة معدل الإصابة والإيجابيات الكاذبة، وتقادم درجة الثقة، وانتهاء الصلاحية الآلي باستخدام MISP/OpenCTI وSTIX. استخدمه عند بناء أو صيانة عملية دورة حياة مؤشرات استخبارات التهديد، أو إخراج IOCs القديمة، أو تقليل إجهاد المحللين من المؤشرات منخفضة الجودة."
 description_zh: "管理 IOC 从发现、富化验证（VirusTotal、Shodan、被动 DNS）、下发到 SIEM/IDS 观察名单到置信度衰减和自动过期的全生命周期，基于 MISP/OpenCTI 与 STIX 减少低质量指标造成的告警疲劳。"
 examples_zh:
   - "我们的威胁情报指标越积越多，帮我设计一套 IOC 老化与置信度衰减机制"
   - "用 MISP 管理这些 IOC 的过期策略，统计命中率和误报情况"
+examples_ar:
+  - "استخدم إدارة دورة حياة المؤشرات لهذه المهمة"
+  - "ساعدني في تطبيق إدارة دورة حياة المؤشرات على مشروعي الحالي"
 ---
 # Performing Indicator Lifecycle Management
 

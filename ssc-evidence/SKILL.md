@@ -1,5 +1,6 @@
 ---
 name: "ssc-evidence"
+name_ar: "الأدلة في 《中国社会科学》"
 description: >-
   Use when handling empirical evidence in a 《中国社会科学》 (Social Sciences in China) manuscript — choosing among quantitative, qualitative, and historical-comparative methods so the method serves the proposition, and translating any analysis (including regressions) into a thesis-level finding rather than a coefficient dump. Use when evidence feels disconnected from the argument or reads as method-flexing.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ssc
   - evidence
@@ -15,10 +17,14 @@ examples:
   - Use ssc evidence for this task
   - Help me apply ssc evidence to my current project
 name_zh: "《中国社会科学》经验证据"
+description_ar: "استخدمه عند التعامل مع الأدلة التجريبية في مخطوطة 《中国社会科学》(Social Sciences in China) — الاختيار بين المناهج الكمية والنوعية والتاريخية-المقارنة بحيث يخدم المنهج القضية، وترجمة أي تحليل (بما في ذلك الانحدارات) إلى نتيجة بمستوى الأطروحة لا إلى سرد للمعاملات. استخدمه عندما تبدو الأدلة منفصلة عن الحجة أو تُقرأ كاستعراض للمنهج."
 description_zh: "处理《中国社会科学》稿件中的经验证据：在定量、定性与历史比较方法之间按命题需要选择证据形态，并把回归系数等方法结果翻译成命题层面的思想发现，避免方法堆砌与证据和论证脱节。"
 examples_zh:
   - "我这篇稿子用了回归但说不清支撑了什么命题，帮我翻译成思想发现"
   - "这个《中国社会科学》选题该用定量、定性还是历史比较？帮我把证据形态选对"
+examples_ar:
+  - "استخدم الأدلة في 《中国社会科学》 لهذه المهمة"
+  - "ساعدني في تطبيق الأدلة في 《中国社会科学》 على مشروعي الحالي"
 ---
 
 # 经验证据（ssc-evidence）

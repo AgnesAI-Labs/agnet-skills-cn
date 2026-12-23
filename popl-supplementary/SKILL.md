@@ -1,5 +1,6 @@
 ---
 name: "popl-supplementary"
+name_ar: "الملحق التكميلي لـ POPL"
 description: >-
   Use when splitting a POPL paper across the 25-page body, the proof appendix, and anonymous supplementary material — deciding which proofs and auxiliary judgments leave the text, packaging proof scripts without identity leaks under full double-blind, and keeping every artifact self-consistent with the submission PDF.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - popl
   - supplementary
@@ -15,10 +17,14 @@ examples:
   - Use popl supplementary for this task
   - Help me apply popl supplementary to my current project
 name_zh: "POPL 补充材料"
+description_ar: "استخدمها عند تقسيم ورقة POPL بين متن من 25 صفحة وملحق البرهان ومواد تكميلية مجهولة — تقرير أي البراهين والأحكام المساعدة تخرج من النص، وتغليف سكربتات البرهان دون تسريب هوية في التعمية المزدوجة الكاملة، وإبقاء كل دليل متسق ذاتيًا مع PDF المقدّم."
 description_zh: "把 POPL 投稿拆到 25 页正文、证明附录和匿名补充材料中：决定哪些证明与辅助判断移出正文，在完全双盲下打包证明脚本而不泄露身份，并保持产物与投稿 PDF 一致。"
 examples_zh:
   - "POPL 正文 25 页放不下证明，帮我决定哪些移进附录和匿名补充材料"
   - "我的 POPL 补充材料里的证明脚本带了用户名路径，怎么匿名化？"
+examples_ar:
+  - "استخدم الملحق التكميلي لـ POPL لهذه المهمة"
+  - "ساعدني في تطبيق الملحق التكميلي لـ POPL على مشروعي الحالي"
 ---
 
 # POPL Supplementary Material

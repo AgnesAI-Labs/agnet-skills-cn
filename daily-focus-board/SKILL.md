@@ -1,17 +1,23 @@
 ---
 name: daily-focus-board
+name_ar: "لوحة التركيز اليومية"
 name_zh: "每日专注看板"
+description_ar: "أنشئ لوحة تركيز يومية شخصية محفزة تُعرض في لوحة متصفح (canvas) ويقودها المستخدم بالتحدث إلى شريكه الذكي. تتبع المهام الحالة (للتنفيذ ← قيد التنفيذ ← منجز) بملاحظات تقدم مؤرخة، وتتجمع في موجز «زخم اليوم»؛ وتظهر المهام ذات الأهداف الرقمية (صفحات، بومودورو، تكرارات) كعدادات أشرطة تقدم. مصممة لتكون صديقة للوظائف التنفيذية/التنوع العصبي: وضع التركيز، وترحيل لطيف لـ«ليس اليوم» (بلا عار تأخير)، وصندوق تفريغ الأفكار، وتقليل الحركة، وعدادات مواعيد نهائية لطيفة. أضف المهام وأعد ترتيبها وأعد تسميتها مباشرة، وخصّص أولوية أيزنهاور (افعل أولاً / جدول / فوّض / لاحقاً)، وافتح بمراجعة فوق/تحت الخط وشعار يومي، واحفظ ملخص نهاية اليوم. استخدمه عندما يريد أحد تخطيط يومه، أو البقاء مركزاً، أو بدء جلسة عمل، أو تتبع التقدم. يستمر التقدم في المتصفح (localStorage)."
 description: "Spin up a personal, motivating daily focus board that renders in a browser canvas and that the user drives by talking to their AI partner. Tasks track status (to-do → in progress → done) with timestamped progress notes and roll up into a \"today's momentum\" feed; numeric-goal tasks (pages, pomodoros, reps) render as progress-bar counters. Executive-function / neurodivergent-friendly by design: Focus mode, kind \"not today\" carryover (no overdue-shaming), a brain-dump box, reduced-motion, and gentle deadline countdowns. Add, reorder, and relabel tasks live, assign Eisenhower priority (Do first / Schedule / Delegate / Later), open with an above/below-the-line check-in and a daily mantra, and save an end-of-day recap. Use when someone wants to plan their day, stay focused, kick off a work session, or track progress. Progress persists in the browser (localStorage)."
 description_zh: "创建一个由对话驱动的个人每日专注看板：浏览器渲染、任务状态流转、带时间戳进度注记与今日势头流；支持专注模式、温和的未完成顺延、脑暴盒子与低动效设计，对执行功能障碍和神经多样性人群友好。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 examples:
   - "Set up my daily focus board"
   - "Add a task and mark it in progress"
 examples_zh:
   - "帮我建一个今日专注看板"
   - "加一个任务并标成进行中"
+examples_ar:
+  - "أعدّ لوحة التركيز اليومية لدي"
+  - "أضف مهمة وعلّمها قيد التنفيذ"
 author: GitHub
 version: 1.0.0
 tags:

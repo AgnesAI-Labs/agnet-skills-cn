@@ -1,5 +1,6 @@
 ---
 name: code-review-excellence
+name_ar: "التميز في مراجعة الكود"
 description: >-
   Master effective code review practices to provide constructive feedback, catch
   bugs early, and foster knowledge sharing while maintaining team morale. Use
@@ -11,6 +12,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - code
   - review
@@ -19,11 +21,15 @@ examples:
   - Use code review excellence for this task
   - Help me apply code review excellence to my current project
 name_zh: "高效代码评审"
+description_ar: "إتقان ممارسات مراجعة الكود الفعّالة لتقديم ملاحظات بناءة، واكتشاف الأخطاء مبكرًا، وتعزيز مشاركة المعرفة مع الحفاظ على معنويات الفريق. تُستخدم عند مراجعة طلبات السحب، أو وضع معايير المراجعة، أو إرشاد المطورين."
 description_zh: >-
   系统化的代码评审实践，覆盖评审心态、反馈方式、评审范围与分阶段流程，帮助在发现 bug 的同时促进知识共享和团队氛围。
 examples_zh:
   - "帮我制定团队的代码评审标准和检查清单"
   - "审一下这个 PR，给出有建设性的反馈而不是只挑毛病"
+examples_ar:
+  - "استخدم التميز في مراجعة الكود لهذه المهمة"
+  - "ساعدني في تطبيق التميز في مراجعة الكود على مشروعي الحالي"
 ---
 
 # Code Review Excellence

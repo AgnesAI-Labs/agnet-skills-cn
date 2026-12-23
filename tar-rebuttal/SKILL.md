@@ -1,5 +1,6 @@
 ---
 name: "tar-rebuttal"
+name_ar: "الرد على المحكّمين في TAR"
 description: >-
   Use when drafting the revision and response letter after a The Accounting Review (TAR) revise-and-resubmit — structuring point-by-point responses to the editor and the (minimum two) reviewers across a multi-round developmental process, including identification, contribution, and data-authenticity demands. Drafts the response after revisions; it does not interpret the decision letter (tar-review-process).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - tar
   - rebuttal
@@ -15,10 +17,14 @@ examples:
   - Use tar rebuttal for this task
   - Help me apply tar rebuttal to my current project
 name_zh: "《The Accounting Review》审稿回复"
+description_ar: "استخدمه عند صياغة التنقيح وخطاب الرد بعد قرار المراجعة وإعادة التقديم في The Accounting Review (TAR) — تنظيم ردود نقطةً بنقطة على المحرر والمحكّمين (اثنين على الأقل) عبر عملية تطويرية متعددة الجولات، بما في ذلك متطلبات التعريف والمساهمة وأصالة البيانات. يصوغ الرد بعد التنقيحات؛ ولا يفسّر خطاب القرار (tar-review-process)."
 description_zh: "收到《The Accounting Review》（TAR）的 revise-and-resubmit 后，在修订正文与代码之后起草给编辑和至少两位审稿人的逐条回复与修改说明，覆盖识别策略、贡献和数据真实性要求，并协调审稿人之间相互冲突的意见。"
 examples_zh:
   - "收到 TAR 的 R&R 了，帮我逐条回复编辑和两位审稿人的意见并标出修改位置"
   - "两位 TAR 审稿人要求互相冲突，回复信里该怎么写才能让编辑裁决"
+examples_ar:
+  - "استخدم الرد على المحكّمين في TAR لهذه المهمة"
+  - "ساعدني في تطبيق الرد على المحكّمين في TAR على مشروعي الحالي"
 ---
 
 # R&R Response & Rebuttal (tar-rebuttal)

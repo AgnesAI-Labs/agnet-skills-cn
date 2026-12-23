@@ -1,5 +1,6 @@
 ---
 name: immich
+name_ar: "Immich"
 description: >-
   Immich is a self-hosted photo and video library with a web app, mobile backup,
   face and object search, and a REST API. Use this skill to deploy Immich with
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - immich
   - photos
@@ -24,11 +26,15 @@ examples:
   - Use immich for this task
   - Help me apply immich to my current project
 name_zh: "Immich 自托管相册"
+description_ar: "Immich مكتبة صور وفيديو مستضافة ذاتيًا بتطبيق ويب ونسخ احتياطي للجوال والبحث بالوجه والكائنات وREST API. استخدم هذه المهارة لنشر Immich بـ Docker Compose، أو الاستيراد الجماعي لأرشيف صور موجود بـ immich CLI، أو إنشاء مفاتيح API محدودة النطاق، أو استدعاء API من النصوص، أو نسخ قاعدة البيانات والوسائط احتياطيًا. المحفزات: «استضافة Google Photos ذاتيًا»، «immich docker compose»، «immich upload folder»، «immich API key»، «immich backup and restore»، «مكتبة صور على خادمي الخاص»."
 description_zh: >-
   Immich 是自托管的照片和视频库，提供网页端、移动端自动备份、人脸和物体搜索及 REST API，可用 Docker Compose 部署、CLI 批量导入、创建 API 密钥并备份数据库和媒体。
 examples_zh:
   - "用 Docker Compose 部署 Immich，并把这个 40GB 的旧照片库批量导入"
   - "帮我给 Immich 配置每天夜间把数据库和媒体备份到异地"
+examples_ar:
+  - "استخدم Immich لهذه المهمة"
+  - "ساعدني في تطبيق Immich على مشروعي الحالي"
 ---
 
 # Immich — self-hosted photo and video library

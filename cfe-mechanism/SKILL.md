@@ -1,5 +1,6 @@
 ---
 name: "cfe-mechanism"
+name_ar: "الآلية في CFE"
 description: >-
   Use when designing or writing mechanism analyses for a Journal-of-Finance-and-Economics (《财经研究》) empirical manuscript — mechanism tests are near-mandatory for the journal's empirical submissions. 使用时机：主回归已稳健但机制缺位、中介效应只跑了 Sobel 检验、审稿人追问"为什么会有这个效应"、或机制小节需要按本刊惯例独立成节并排除竞争性解释时。Covers 路径 A/B/C 的选择、时间一致性与可证伪性三原则、机制表呈现惯例与解读句改写。
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cfe
   - mechanism
@@ -15,10 +17,14 @@ examples:
   - Use cfe mechanism for this task
   - Help me apply cfe mechanism to my current project
 name_zh: "《财经研究》机制分析"
+description_ar: "تُستخدم عند تصميم أو كتابة تحليلات الآلية لمخطوطة تجريبية في Journal of Finance and Economics (《财经研究》) — اختبارات الآلية شبه إلزامية للمساهمات التجريبية في المجلة. أوقات الاستخدام: عندما يكون الانحدار الرئيسي متينًا لكن الآلية غائبة، أو يقتصر اختبار الوساطة على اختبار Sobel، أو يسأل المراجع «لماذا يوجد هذا الأثر»، أو يحتاج قسم الآلية إلى أن يكون قسمًا مستقلًا حسب عرف المجلة ويستبعد التفسيرات المتنافسة. يغطي اختيار المسار A/B/C، ومبادئ الاتساق الزمني والقابلية للتكذيب والقواعد الثلاث، وعرف عرض جدول الآلية وإعادة كتابة جمل التفسير."
 description_zh: "为《财经研究》实证稿件设计机制分析：该刊实证投稿几乎必备机制检验，需在路径 A/B/C 之间选择，遵循时间一致性与可证伪性原则，排除竞争性解释，并按本刊惯例把机制独立成节并写好机制表解读。"
 examples_zh:
   - "主回归稳健但没有机制，帮我按《财经研究》的惯例设计机制检验"
   - "只跑了 Sobel 检验，审稿人追问为什么会有这个效应，该怎么补？"
+examples_ar:
+  - "استخدم الآلية في CFE لهذه المهمة"
+  - "ساعدني في تطبيق الآلية في CFE على مشروعي الحالي"
 ---
 
 # 机制分析（cfe-mechanism）

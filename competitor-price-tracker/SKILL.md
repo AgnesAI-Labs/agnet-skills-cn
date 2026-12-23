@@ -1,5 +1,6 @@
 ---
 name: competitor-price-tracker
+name_ar: "متتبع أسعار المنافسين"
 description: >-
   Monitor competitor pricing pages and send alerts when prices change. Track
   discount patterns, promotional cycles, and pricing strategy shifts.
@@ -9,6 +10,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - competitor
   - price
@@ -17,11 +19,15 @@ examples:
   - Use competitor price tracker for this task
   - Help me apply competitor price tracker to my current project
 name_zh: "竞品价格追踪"
+description_ar: "راقب صفحات تسعير المنافسين وأرسل تنبيهات عند تغير الأسعار. تتبّع أنماط الخصومات ودورات العروض وتحولات استراتيجية التسعير."
 description_zh: >-
   监控竞品定价页面并在价格变动时发出提醒，追踪折扣模式、促销周期和定价策略变化，为定价决策提供依据。
 examples_zh:
   - "帮我盯着竞品的定价页，价格一变就通知我"
   - "分析竞品过去半年的折扣和促销规律"
+examples_ar:
+  - "استخدم متتبع أسعار المنافسين لهذه المهمة"
+  - "ساعدني في تطبيق متتبع أسعار المنافسين على مشروعي الحالي"
 ---
 
 # Competitor Price Tracker

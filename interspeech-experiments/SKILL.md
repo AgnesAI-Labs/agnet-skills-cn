@@ -1,5 +1,6 @@
 ---
 name: "interspeech-experiments"
+name_ar: "تجارب INTERSPEECH"
 description: >-
   Use when designing or auditing the experimental evidence for an INTERSPEECH paper — task-correct metrics (WER/CER, MOS/CMOS, EER/minDCF, PESQ/STOI), baselines reviewers accept, significance testing over utterances and seeds, condition coverage across speakers/noise/languages, and data hygiene for speech corpora.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - interspeech
   - experiments
@@ -15,10 +17,14 @@ examples:
   - Use interspeech experiments for this task
   - Help me apply interspeech experiments to my current project
 name_zh: "INTERSPEECH 实验设计"
+description_ar: "استخدمه عند تصميم أو تدقيق الدليل التجريبي لورقة INTERSPEECH — مقاييس صحيحة للمهمة (WER/CER، MOS/CMOS، EER/minDCF، PESQ/STOI)، وخطوط أساس يقبلها المراجعون، واختبار الدلالة عبر النطق والبذور، وتغطية الشروط عبر المتحدثين والضجيج واللغات، ونظافة البيانات لمدونات الكلام."
 description_zh: "设计或审查 INTERSPEECH 论文的实验证据：按任务选对指标（WER/CER、MOS/CMOS、EER/minDCF、PESQ/STOI），使用审稿人认可的基线，在语句和随机种子上做显著性检验，并覆盖说话人、噪声和语言条件与语料卫生。"
 examples_zh:
   - "帮我按 INTERSPEECH 的规范审查这篇 ASR 论文的 WER 显著性检验和基线"
   - "我的语音增强实验缺少哪些指标和条件覆盖才够 INTERSPEECH 的要求？"
+examples_ar:
+  - "استخدم تجارب INTERSPEECH لهذه المهمة"
+  - "ساعدني في تطبيق تجارب INTERSPEECH على مشروعي الحالي"
 ---
 
 # INTERSPEECH Experiments

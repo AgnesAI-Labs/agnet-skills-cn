@@ -1,5 +1,6 @@
 ---
 name: "icdt-writing-style"
+name_ar: "أسلوب كتابة ICDT"
 description: >-
   Use when shaping the prose of an ICDT (International Conference on Database Theory) paper — the theorem-proof structure, stating the data model and computation model precisely, leading with the result and its data-management consequence, proof-sketch-then-appendix discipline within the lipics-v2021 15-page budget, and the notation conventions a database-theory referee expects.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - icdt
   - style
@@ -15,10 +17,14 @@ examples:
   - Use icdt writing style for this task
   - Help me apply icdt writing style to my current project
 name_zh: "ICDT 写作规范"
+description_ar: "استخدمه عند تشكيل نثر ورقة ICDT (International Conference on Database Theory) — بنية النظرية-الإثبات، وذكر نموذج البيانات ونموذج الحساب بدقة، والبدء بالنتيجة وتبعاتها على إدارة البيانات، وانضباط مخطط الإثبات ثم الملحق ضمن ميزانية lipics-v2021 ذات 15 صفحة، وأعراف الترميز التي يتوقعها محكم نظرية قواعد البيانات."
 description_zh: "按 ICDT 偏好塑造论文写作：定理与证明结构、精确陈述数据模型与计算模型、先给出结果及其对数据管理的意义，在 lipics-v2021 的 15 页预算内做到正文给证明梗概、细节进附录，并使用数据库理论审稿人熟悉的记号约定。"
 examples_zh:
   - "帮我把 ICDT 论文的引言改写成先给定理结果再说明数据管理意义"
   - "我的 ICDT 论文符号太乱，帮我统一数据模型和复杂度记号的写法"
+examples_ar:
+  - "استخدم أسلوب كتابة ICDT لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب كتابة ICDT على مشروعي الحالي"
 ---
 
 # ICDT Writing Style

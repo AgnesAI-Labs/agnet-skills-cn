@@ -1,5 +1,6 @@
 ---
 name: "lang-review-process"
+name_ar: "عملية المراجعة في مجلة Language"
 description: >-
   Use when anticipating how a Language (LSA) manuscript will be judged — the double-anonymous review, the general-audience and cross-framework bar, the desk-return filters (descriptive data dump, single-framework parochialism, undocumented data), and the decision categories. Sets expectations and stress-tests before submission; it does not write the paper.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - lang
   - review
@@ -16,10 +18,14 @@ examples:
   - Use lang review process for this task
   - Help me apply lang review process to my current project
 name_zh: "《Language》审稿流程"
+description_ar: "استخدم هذه المهارة عند توقّع كيفية تقييم مخطوطة في مجلة Language التابعة لجمعية LSA — المراجعة مزدوجة التعمية، ومعيار الجمهور العام وعبر الأطر، وفلاتر الإرجاع من المكتب (سرد البيانات الوصفية، والانحصار في إطار واحد، والبيانات غير الموثّقة)، وفئات القرار. تضبط التوقعات وتختبر الضغط قبل التقديم؛ ولا تكتب الورقة."
 description_zh: "预判《Language》如何评审稿件，包括双盲审稿、面向广泛读者和跨框架的门槛、描述性数据堆砌或单一框架偏狭等直接退稿筛选，以及各类决定；帮助在投稿前做压力测试，不代写论文。"
 examples_zh:
   - "帮我预判这篇 Language 论文会不会在初审就被退回"
   - "Language 双盲审稿最看重什么，帮我按评审视角找出稿件的短板"
+examples_ar:
+  - "استخدم عملية المراجعة في مجلة Language لهذه المهمة"
+  - "ساعدني في تطبيق عملية المراجعة في مجلة Language على مشروعي الحالي"
 ---
 
 # Review Process (lang-review-process)

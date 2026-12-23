@@ -10,10 +10,17 @@ description_zh: 生成小红书图文卡片，12 种视觉风格、8 种布局�
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+description_ar: "يولّد سلسلة بطاقات صور معلوماتية بـ12 أسلوبًا بصريًا و8 تخطيطات و3 لوحات ألوان. يقسّم المحتوى إلى 1-10 بطاقات صور بأسلوب كرتوني محسّنة للتفاعل على وسائل التواصل. يُستخدم عندما يذكر المستخدم «صور Xiaohongshu» أو «منشور Xiaohongshu» أو «بطاقات صور» أو يريد سلسلة صور معلوماتية اجتماعية."
+name_ar: "صور Xiaohongshu BaoYu"
+category_name_ar: "التصميم والإبداع"
 examples_zh:
   - 做一套小红书图文，主题是露营装备清单
   - 把这个链接的文章转成小红书卡片
   - 做 6 张小红书图片，风格清新一点
+examples_ar:
+  - "أنشئ سلسلة بطاقات Xiaohongshu عن معدات التخييم"
+  - "حوّل مقال هذا الرابط إلى بطاقات Xiaohongshu"
+  - "اصنع 6 صور Xiaohongshu بأسلوب منعش"
 examples:
   - Create a Xiaohongshu card series about camping gear
   - Turn this article into Xiaohongshu cards

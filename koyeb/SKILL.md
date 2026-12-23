@@ -1,5 +1,6 @@
 ---
 name: koyeb
+name_ar: "Koyeb"
 description: >-
   Koyeb is a serverless cloud platform that runs web services, workers and
   databases from a Git repository or Docker image, with autoscaling,
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - paas
   - serverless
@@ -22,11 +24,15 @@ examples:
   - Use koyeb for this task
   - Help me apply koyeb to my current project
 name_zh: "Koyeb 无服务器部署"
+description_ar: "Koyeb منصة سحابية بلا خوادم تشغّل خدمات الويب وworkers وقواعد البيانات من مستودع Git أو صورة Docker، مع توسّع تلقائي ونشر متعدد المناطق وPostgres مُدارة. استخدم هذه المهارة عند طلب نشر تطبيق على Koyeb، أو استخدام koyeb CLI، أو تعيين الأسرار والمتغيرات البيئية، أو إضافة فحوص الصحة، أو نطاق مخصص، أو توسيع خدمة عبر المناطق."
 description_zh: >-
   在 Koyeb 无服务器云平台从 Git 仓库或 Docker 镜像部署 Web 服务、worker 和数据库，支持自动扩缩容、多区域、密钥管理、健康检查和托管 Postgres。
 examples_zh:
   - "用 koyeb CLI 把这个 Node API 部署上线，配置密钥和健康检查"
   - "把这个 Koyeb 服务扩到三个区域并设置自动扩缩容范围"
+examples_ar:
+  - "استخدم Koyeb لهذه المهمة"
+  - "ساعدني في تطبيق Koyeb على مشروعي الحالي"
 ---
 
 # Koyeb — Global Serverless Platform

@@ -1,5 +1,6 @@
 ---
 name: "restat-referee-strategy"
+name_ar: "استراتيجية المحكّمين (REStat)"
 description: >-
   Use when anticipating the objections a The Review of Economics and Statistics (REStat) referee will raise for a given design, and pre-empting them in the manuscript before submission. Maps threats to defenses; it does not draft the post-decision response letter (that is restat-rebuttal).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - restat
   - referee
@@ -16,10 +18,14 @@ examples:
   - Use restat referee strategy for this task
   - Help me apply restat referee strategy to my current project
 name_zh: "《The Review of Economics and Statistics》审稿人策略"
+description_ar: "يُستخدم عند توقع الاعتراضات التي سيثيرها محكّم The Review of Economics and Statistics (REStat) لتصميم معين، واستباقها في المخطوطة قبل التقديم. يربط التهديدات بالدفاعات؛ لا يصوغ رسالة الرد بعد القرار (تلك restat-rebuttal)."
 description_zh: "在投稿前站在《The Review of Economics and Statistics》（REStat）审稿人角度预演可能的第一轮质疑：他们通常先攻识别和测量，因此可据此梳理威胁与防御、决定哪些稳健性检查进正文、哪些放在线附录，并提前在引言和稳健性部分作答。"
 examples_zh:
   - "投 REStat 前帮我站在审稿人角度找出识别和测量上最容易被攻击的点"
   - "哪些稳健性检验该放进 REStat 正文，哪些放在线附录？帮我规划"
+examples_ar:
+  - "استخدم استراتيجية المحكّمين (REStat) لهذه المهمة"
+  - "ساعدني في تطبيق استراتيجية المحكّمين (REStat) على مشروعي الحالي"
 ---
 
 # Referee Strategy (restat-referee-strategy)

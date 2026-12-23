@@ -1,5 +1,6 @@
 ---
 name: "jm-data-analysis"
+name_ar: "تحليل البيانات — JM"
 description: >-
   Use when running and reporting the statistical analysis for a Journal of Marketing (JM) manuscript — the right estimator for a big-tent design, JM's exact p-value / standard-error / effect-size reporting mandate, identification and robustness, and the JM Dataverse replication packet. Executes and reports the analysis; it does not design the study (jm-methods) or frame the contribution (jm-contribution-framing).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jm
   - data
@@ -16,10 +18,14 @@ examples:
   - Use jm data analysis for this task
   - Help me apply jm data analysis to my current project
 name_zh: "《Journal of Marketing》数据分析"
+description_ar: "استخدمها عند إجراء وتقرير التحليل الإحصائي لمخطوطة Journal of Marketing (JM) — المقدّر الصحيح لتصميم واسع الخيمة، ومتطلب JM لتقرير القيمة الاحتمالية الدقيقة/الخطأ المعياري/حجم الأثر، والتحديد والمتانة، وحزمة التكرار في JM Dataverse. تنفّذ وتقرر التحليل؛ ولا تصمم الدراسة (jm-methods) ولا تؤطّر المساهمة (jm-contribution-framing)."
 description_zh: "选择和报告 JM 稿件的统计分析：匹配大帐篷设计的估计方法，满足精确 p 值、标准误与效应量的报告要求，处理识别稳健性并整理 JM Dataverse 复现包。"
 examples_zh:
   - "帮我检查这篇 JM 稿件的实验和面板估计，按精确 p 值要求重做结果表"
   - "JM 条件接收了，帮我整理 JM Dataverse 的复现数据包和代码"
+examples_ar:
+  - "استخدم تحليل البيانات — JM لهذه المهمة"
+  - "ساعدني في تطبيق تحليل البيانات — JM على مشروعي الحالي"
 ---
 
 # Data Analysis & Reporting (jm-data-analysis)

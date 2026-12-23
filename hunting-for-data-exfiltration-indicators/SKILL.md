@@ -1,5 +1,6 @@
 ---
 name: "hunting-for-data-exfiltration-indicators"
+name_ar: "صيد مؤشرات تسريب البيانات"
 description: >-
   Hunt for data exfiltration by analyzing Zeek and Suricata network telemetry for unusual data flows, DNS tunneling via large/frequent TXT queries, uploads to personal cloud storage, and encrypted-channel abuse, correlated against threat intel on destination domains. Use when hunting for data theft in a compromised environment, investigating unusual outbound data volumes, or determining what data was stolen during incident response.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - data
   - exfiltration
@@ -16,10 +18,14 @@ examples:
   - Use hunting for data exfiltration indicators for this task
   - Help me apply hunting for data exfiltration indicators to my current project
 name_zh: "数据外传迹象狩猎"
+description_ar: "اصطد تسريب البيانات بتحليل تتبع الشبكة من Zeek وSuricata لتدفقات بيانات غير معتادة، وأنفاق DNS عبر استعلامات TXT كبيرة/متكررة، والرفع إلى التخزين السحابي الشخصي، وإساءة استخدام القنوات المشفرة، بالربط مع استخبارات التهديدات حول النطاقات الوجهة. استخدمه عند صيد سرقة البيانات في بيئة مخترقة، أو التحقيق في أحجام بيانات صادرة غير معتادة، أو تحديد ما سُرق من بيانات أثناء الاستجابة للحوادث."
 description_zh: "分析 Zeek 与 Suricata 网络遥测，寻找异常数据流、大流量或高频 TXT 查询的 DNS 隧道、上传个人云存储和加密通道滥用等数据外传迹象，并与目的域名威胁情报关联。"
 examples_zh:
   - "检查 Zeek dns.log 里有没有大量 TXT 查询指向同一个域名，判断是不是 DNS 隧道外传"
   - "分析近一周的 Suricata 日志，找出异常大数据量上传到个人网盘的主机"
+examples_ar:
+  - "استخدم صيد مؤشرات تسريب البيانات لهذه المهمة"
+  - "ساعدني في تطبيق صيد مؤشرات تسريب البيانات على مشروعي الحالي"
 ---
 
 # Hunting for Data Exfiltration Indicators

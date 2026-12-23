@@ -1,17 +1,23 @@
 ---
 name: cisco-ios-patterns
+name_ar: "أنماط Cisco IOS"
 name_zh: "Cisco IOS 审查"
+description_ar: "أنماط مراجعة Cisco IOS وIOS-XE لأوامر show، وتسلسل التهيئة، وأقنعة wildcard، ومواضع ACL، ونظافة الواجهات، والتحقق قبل نافذة التغيير."
 description: showコマンド、コンフィグ階層、ワイルドカードマスク、ACL配置、インターフェースハイジーン、安全な変更ウィンドウ検証のためのCisco IOSおよびIOS-XEレビューパターン。
 description_zh: "Cisco IOS/IOS-XE 的评审模式：show 命令、配置层级、通配符掩码、ACL 放置、接口卫生与安全变更窗口验证。在计划变更前审查网络配置或收集证据时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Review this IOS config before the change window"
   - "Collect evidence without making the incident worse"
 examples_zh:
   - "变更窗口前审查一下这段 IOS 配置"
   - "在不恶化事故的前提下收集设备证据"
+examples_ar:
+  - "راجع تهيئة IOS هذه قبل نافذة التغيير"
+  - "اجمع الأدلة دون تفاقم الحادث"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

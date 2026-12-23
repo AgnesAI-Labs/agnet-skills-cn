@@ -1,5 +1,6 @@
 ---
 name: just
+name_ar: "أداة تشغيل الأوامر just"
 description: >-
   just is a command runner that saves project commands in a justfile and runs
   them with `just <recipe>`, like make without the build-system baggage. Use
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: fun
 category_name: Fun
 category_name_zh: 趣味
+category_name_ar: "الترفيه"
 tags:
   - just
   - command-runner
@@ -22,11 +24,15 @@ examples:
   - Use just for this task
   - Help me apply just to my current project
 name_zh: "just 命令运行器"
+description_ar: "just أداة لتشغيل الأوامر تحفظ أوامر المشروع في ملف justfile وتشغّلها عبر `just <recipe>`، مثل make لكن دون أعباء نظام البناء. استخدمه عندما يطلب المستخدم تعريف أوامر المشروع، أو استبدال Makefile، أو إنشاء أداة لتشغيل الأوامر، أو توحيد نصوص التطوير، أو إضافة وسائط إلى الوصفات (recipes)، أو تحميل ملفات .env، أو تقسيم الوصفات إلى وحدات."
 description_zh: >-
   just 是轻量的命令运行器，把项目常用命令写进 justfile 并用 just 执行，类似 make 但不跟踪文件时间戳，支持参数、.env 加载和模块拆分。
 examples_zh:
   - "帮我把这个 Node 项目的 Makefile 改写成 justfile"
   - "给 justfile 加一个带确认提示的部署命令"
+examples_ar:
+  - "استخدم أداة تشغيل الأوامر just لهذه المهمة"
+  - "ساعدني في تطبيق أداة تشغيل الأوامر just على مشروعي الحالي"
 ---
 
 # just

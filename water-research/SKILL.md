@@ -1,5 +1,6 @@
 ---
 name: "water-research"
+name_ar: "مجلة Water Research"
 description: >-
   Use when targeting Water Research (Water Res) or deciding whether a water-science or water-engineering manuscript fits this flagship water venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - water
   - research
@@ -15,10 +17,14 @@ examples:
   - Use water research for this task
   - Help me apply water research to my current project
 name_zh: "《Water Research》期刊匹配"
+description_ar: "يُستخدم عند استهداف مجلة Water Research (Water Res) أو تحديد ما إذا كانت مخطوطة في علوم المياه أو هندسة المياه تناسب هذه المنصة الرائدة. يرمّز مدى ملاءمة المجلة، وتأطير العمل، ومعيار المنهج والأدلة، والأسلوب البيتي للمجلة، والتحقق الرسمي عند التقديم، واستدلالات الرفض الإداري."
 description_zh: "评估水科学与工程稿件与《Water Research》的匹配度。该刊由 Elsevier 与国际水协会（IWA）合办，覆盖处理工艺、水质与废水、污染物迁移归趋、微生物学、再生利用等方向，看重技术深度与严谨证据；技能检查定位框定、方法证据门槛、体例与桌拒风险。"
 examples_zh:
   - "我的污水处理工艺论文适不适合投 Water Research？"
   - "按 Water Research 的标准检查我的污染物归趋研究的证据深度"
+examples_ar:
+  - "استخدم مجلة Water Research لهذه المهمة"
+  - "ساعدني في تطبيق مجلة Water Research على مشروعي الحالي"
 ---
 
 # Water Research (water-research)

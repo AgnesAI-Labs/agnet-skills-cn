@@ -1,5 +1,6 @@
 ---
 name: "eursr-transparency-and-data"
+name_ar: "شفافية البيانات في ESR"
 description: >-
   Use when preparing the Data Availability Statement and the replication package for a European Sociological Review (ESR) manuscript. ESR requires a Data Availability Statement for every manuscript and (for submissions from 1 January 2025) a replication package for statistical/computational work upon conditional acceptance; qualitative work is exempt. Prepares documentation; it does not over-state or under-state the policy.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - eursr
   - transparency
@@ -16,10 +18,14 @@ examples:
   - Use eursr transparency and data for this task
   - Help me apply eursr transparency and data to my current project
 name_zh: "《European Sociological Review》数据透明与共享"
+description_ar: "يُستخدم عند إعداد بيان توفر البيانات وحزمة التكرار لمخطوطة European Sociological Review (ESR). تشترط ESR بيان توفر البيانات لكل مخطوطة و(للمخطوطات المقدمة من 1 يناير 2025) حزمة تكرار للعمل الإحصائي/الحسابي عند القبول المشروط؛ والعمل النوعي معفى. يعد التوثيق؛ ولا يبالغ في السياسة أو يقلل منها."
 description_zh: "准备 ESR 稿件的数据可用性声明与复现包：每篇稿件都必须有数据可用性声明，2025 年 1 月 1 日起统计或计算方法的研究需在条件录用时存缴复现包，定性研究可豁免。"
 examples_zh:
   - "ESR 要求提交复现包，我的 Stata 代码和说明文档该怎么整理？"
   - "定性研究在 ESR 能豁免复现包吗，数据可用性声明要怎么写？"
+examples_ar:
+  - "استخدم شفافية البيانات في ESR لهذه المهمة"
+  - "ساعدني في تطبيق شفافية البيانات في ESR على مشروعي الحالي"
 ---
 
 # Transparency & Data (eursr-transparency-and-data)

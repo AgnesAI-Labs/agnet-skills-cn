@@ -1,5 +1,6 @@
 ---
 name: "analyzing-email-headers-for-phishing-investigation"
+name_ar: "تحليل ترويسات البريد للتصيد"
 description: >-
   Parse and analyze email headers (Received chain, Return-Path, Message-ID) to trace the true origin of a phishing email and validate SPF, DKIM, and DMARC results to confirm or rule out sender spoofing. Use when triaging a suspicious or reported email, investigating a phishing incident, or verifying whether a message's sender domain was spoofed.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - email
   - headers
@@ -17,10 +19,14 @@ examples:
   - Use analyzing email headers for phishing investigation for this task
   - Help me apply analyzing email headers for phishing investigation to my current project
 name_zh: "邮件头钓鱼溯源分析"
+description_ar: "يحلل ترويسات البريد (سلسلة Received، وReturn-Path، وMessage-ID) لتتبّع المنشأ الحقيقي لرسالة تصيد والتحقق من نتائج SPF وDKIM وDMARC لتأكيد أو نفي انتحال المرسل. يُستخدم عند فرز رسالة مشبوهة أو مُبلَّغ عنها، أو التحقيق في حادث تصيد، أو التحقق مما إذا كان نطاق مُرسِل الرسالة منتحلًا."
 description_zh: "解析邮件的 Received 链、Return-Path、Message-ID 等头部字段，追溯钓鱼邮件的真实来源，并校验 SPF、DKIM 与 DMARC 对齐结果，确认或排除发件人伪造；适用于可疑邮件分诊、钓鱼事件调查和伪造核验。"
 examples_zh:
   - "收到一封冒充财务的钓鱼邮件，帮我分析原始邮件头找出真实发件源"
   - "验证这封邮件的 SPF、DKIM、DMARC 结果，确认发件域名是不是被伪造了"
+examples_ar:
+  - "استخدم تحليل ترويسات البريد للتصيد لهذه المهمة"
+  - "ساعدني في تطبيق تحليل ترويسات البريد للتصيد على مشروعي الحالي"
 ---
 
 # Analyzing Email Headers for Phishing Investigation

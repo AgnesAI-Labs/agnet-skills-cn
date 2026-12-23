@@ -1,5 +1,6 @@
 ---
 name: "hunting-for-registry-run-key-persistence"
+name_ar: "صيد ثبات مفاتيح Run"
 description: >-
   Detect MITRE ATT&CK T1547.001 registry Run key persistence by analyzing Sysmon Event ID 13 logs and registry queries to identify malicious auto-start entries.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - registry
   - run
@@ -17,10 +19,14 @@ examples:
   - Use hunting for registry run key persistence for this task
   - Help me apply hunting for registry run key persistence to my current project
 name_zh: "注册表 Run 键持久化检测"
+description_ar: "اكشف ثبات مفاتيح Run في السجل (MITRE ATT&CK T1547.001) بتحليل سجلات Sysmon Event ID 13 واستعلامات السجل لتحديد إدخالات بدء تشغيل تلقائي خبيثة."
 description_zh: "通过分析 Sysmon 事件 ID 13 注册表值设置日志与注册表查询，识别 HKLM/HKCU 的 Run、RunOnce 键下的恶意自启动项，检测 MITRE ATT&CK T1547.001 持久化。"
 examples_zh:
   - "用 Sysmon 13 日志找写入 Run 和 RunOnce 键的进程，看看是不是恶意自启动项"
   - "对比这批主机的 HKCU Run 键基线，找出新出现的自启动程序"
+examples_ar:
+  - "استخدم صيد ثبات مفاتيح Run لهذه المهمة"
+  - "ساعدني في تطبيق صيد ثبات مفاتيح Run على مشروعي الحالي"
 ---
 # Hunting for Registry Run Key Persistence
 

@@ -1,17 +1,23 @@
 ---
 name: ssma-console
+name_ar: "وحدة تحكم SSMA"
 name_zh: "SSMA 控制台迁移"
+description_ar: "استخدمه عند: عمليات وحدة تحكم SSMA — إنشاء مشروع، أو توليد تقرير تقييم، أو تحويل مخطط، أو ترحيل بيانات، أو الترحيل من Oracle إلى SQL Server، أو تحويل المخطط، أو ترحيل البيانات."
 description: "Use when: SSMA console operations — create project, generate assessment report, convert schema, migrate data, Oracle to SQL Server migration, schema conversion, data migration"
 description_zh: "用 SSMA 控制台做 Oracle 到 SQL Server 的迁移：生成 XML 配置并直接调用 SSMAforOracleConsole.exe，按序执行建项目、评估报告、schema 转换与数据迁移。跑 SSMA 自动迁移时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 examples:
   - "Run the SSMA assessment report first"
   - "Convert the schema then migrate the data"
 examples_zh:
   - "先生成 SSMA 评估报告"
   - "先转 schema 再迁数据"
+examples_ar:
+  - "شغّل تقرير تقييم SSMA أولًا"
+  - "حوّل المخطط ثم رحّل البيانات"
 author: GitHub
 version: 1.0.0
 tags:

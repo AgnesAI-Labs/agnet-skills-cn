@@ -1,5 +1,6 @@
 ---
 name: bull-mq
+name_ar: "BullMQ"
 description: >-
   Runs background jobs in Node.js with BullMQ, a job queue library backed by
   Redis (or PostgreSQL since v6): delayed and prioritized jobs, retries with
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - queue
   - redis
@@ -23,11 +25,15 @@ examples:
   - Use bull mq for this task
   - Help me apply bull mq to my current project
 name_zh: "BullMQ 后台任务队列"
+description_ar: "يشغّل مهام الخلفية في Node.js باستخدام BullMQ، مكتبة قوائم انتظار مدعومة بـ Redis (أو PostgreSQL منذ v6): مهام مؤجلة وذات أولوية، وإعادة محاولات مع backoff، وتحديد المعدل، ومجدولات مهام بنمط cron، وتدفقات أب-ابن، والتحكم في التزامن. تُستخدم عندما يطلب المستخدم إضافة عامل خلفية، أو وضع البريد أو webhooks في قوائم انتظار، أو جدولة مهام متكررة، أو إعادة محاولة المهام الفاشلة، أو تحديد معدل عميل API، أو الترحيل من Bull أو من مهام BullMQ 5 القابلة للتكرار."
 description_zh: >-
   在 Node.js 中用基于 Redis（v6 起也支持 PostgreSQL）的 BullMQ 运行后台任务，支持延迟与优先级任务、退避重试、限流、cron 定时调度、父子任务流和并发控制，也涵盖从 Bull 或 BullMQ 5 的迁移。
 examples_zh:
   - "用 BullMQ 把注册欢迎邮件放到后台队列里异步发送，失败自动重试"
   - "把项目里 BullMQ 5 的 repeatable jobs 迁移成新的 job scheduler 写法"
+examples_ar:
+  - "استخدم BullMQ لهذه المهمة"
+  - "ساعدني في تطبيق BullMQ على مشروعي الحالي"
 ---
 
 # BullMQ — Redis-Based Job Queue for Node.js

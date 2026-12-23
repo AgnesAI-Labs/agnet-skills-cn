@@ -1,5 +1,6 @@
 ---
 name: "performing-log-source-onboarding-in-siem"
+name_ar: "إدخال مصادر السجلات إلى SIEM"
 description: >-
   Perform structured log source onboarding into SIEM platforms (Splunk, Elastic, Sentinel, QRadar, or similar) by prioritizing sources with a tiered value framework, configuring collectors, building parsers, normalizing fields to a common schema (e.g. CIM), and validating data quality. Use when planning or executing the integration of new log sources — such as Active Directory, firewalls, EDR, VPN, DNS, or cloud audit logs — into a SIEM for security monitoring and detection.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - log
   - source
@@ -17,10 +19,14 @@ examples:
   - Use performing log source onboarding in siem for this task
   - Help me apply performing log source onboarding in siem to my current project
 name_zh: "SIEM 日志源接入"
+description_ar: "نفّذ إدخال مصادر السجلات المنظم إلى منصات SIEM (Splunk أو Elastic أو Sentinel أو QRadar أو ما شابه) بترتيب أولويات المصادر بإطار قيمة متدرج، وضبط المجمّعات، وبناء المحللات، وتوحيد الحقول إلى مخطط مشترك (مثل CIM)، والتحقق من جودة البيانات. استخدمه عند تخطيط أو تنفيذ دمج مصادر سجلات جديدة — مثل Active Directory أو جدران الحماية أو EDR أو VPN أو DNS أو سجلات تدقيق السحابة — في SIEM للمراقبة الأمنية والكشف."
 description_zh: "按分级价值框架为 Splunk、Elastic、Sentinel、QRadar 等 SIEM 规划并接入新的日志源，配置采集器、编写解析器、按 CIM 等通用模式规范化字段并校验数据质量。"
 examples_zh:
   - "帮我把 Active Directory 和防火墙日志接入 Splunk，并配置好 CIM 字段映射"
   - "规划一下 EDR、VPN、DNS 和云审计日志接入 SIEM 的优先级和采集方案"
+examples_ar:
+  - "استخدم إدخال مصادر السجلات إلى SIEM لهذه المهمة"
+  - "ساعدني في تطبيق إدخال مصادر السجلات إلى SIEM على مشروعي الحالي"
 ---
 
 # Performing Log Source Onboarding in SIEM

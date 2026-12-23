@@ -1,5 +1,6 @@
 ---
 name: "mathfin-topic-selection"
+name_ar: "اختيار موضوع التمويل الرياضي"
 description: >-
   Use when choosing or sharpening a problem for Mathematical Finance (Wiley) — tests whether the question is a methodologically novel, rigorously tractable contribution to financial modelling (stochastic analysis, pricing, risk, portfolio, microstructure) rather than a routine computational application to data.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - mathfin
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use mathfin topic selection for this task
   - Help me apply mathfin topic selection to my current project
 name_zh: "《Mathematical Finance》选题定位"
+description_ar: "استخدمه عند اختيار مشكلة Mathematical Finance (Wiley) أو شحذها — يختبر ما إذا كان السؤال مساهمة جديدة منهجيًا وقابلة للمعالجة بصرامة في النمذجة المالية (تحليل تصادفي، تسعير، مخاطر، محفظة، بنية سوق) بدلاً من تطبيق حسابي روتيني على البيانات."
 description_zh: "选择或打磨投向 Mathematical Finance 的问题，检验它是否在随机分析、定价、风险、组合或微观结构上具有方法论新颖性和可严格求解性，而不是对数据的常规计算应用。"
 examples_zh:
   - "我这个关于最优投资组合的题目适合投 Mathematical Finance 吗"
   - "帮我判断这个结果是不是只是常规数值研究，够不够新颖"
+examples_ar:
+  - "استخدم اختيار موضوع التمويل الرياضي لهذه المهمة"
+  - "ساعدني في تطبيق اختيار موضوع التمويل الرياضي على مشروعي الحالي"
 ---
 
 # Problem Selection (mathfin-topic-selection)

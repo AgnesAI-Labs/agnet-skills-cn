@@ -1,17 +1,23 @@
 ---
 name: sms
+name_ar: "التسويق عبر SMS وMMS وWhatsApp"
 name_zh: "短信营销"
+description_ar: "عندما يريد المستخدم التسويق عبر SMS أو MMS أو WhatsApp، أو يسأل عمّا إذا كانت الرسائل النصية مجدية أو كان إرسال رسالة مسموحًا: رسائل السلات المتروكة واستعادة العملاء والعروض الترويجية، وقوالب WhatsApp ونوافذه، والامتثال لـ TCPA وA2P 10DLC، ومقارنة SMS بالبريد الإلكتروني. للبريد الإلكتروني انظر emails. لنوافذ التقاط الهاتف انظر popups."
 description: "When the user wants SMS, MMS, or WhatsApp marketing, or asks whether texting is worth it or a message is allowed: abandoned cart, win-back, and promo texts, WhatsApp templates and windows, TCPA and A2P 10DLC compliance, SMS vs email. For email, see emails. For phone capture popups, see popups."
 description_zh: "SMS/MMS/WhatsApp 营销：弃购挽回、召回与促销短信、WhatsApp 模板与窗口、TCPA 与 A2P 10DLC 合规、短信还是邮件的选择。做短信触达时使用；邮件走 emails。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 examples:
   - "Plan an abandoned cart SMS flow"
   - "Is this promo text TCPA compliant?"
 examples_zh:
   - "设计一条弃购挽回的短信流"
   - "这条促销短信符合 TCPA 合规吗？"
+examples_ar:
+  - "خطّط سير عمل رسائل SMS للسلات المتروكة"
+  - "هل هذا النص الترويجي متوافق مع TCPA؟"
 author: Corey Haines
 version: 1.1.4
 tags:

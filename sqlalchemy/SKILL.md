@@ -1,5 +1,6 @@
 ---
 name: sqlalchemy
+name_ar: "SQLAlchemy"
 description: >-
   SQLAlchemy is the Python SQL toolkit and ORM: tables are declared as typed
   Python classes and queried with select() statements on sync or asyncio
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - sqlalchemy
   - python
@@ -23,11 +25,15 @@ examples:
   - Use sqlalchemy for this task
   - Help me apply sqlalchemy to my current project
 name_zh: "SQLAlchemy ORM 开发"
+description_ar: "SQLAlchemy هو عدة SQL وORM لـ Python: تُعلن الجداول كأصناف Python محدّدة الأنواع وتُستعلم بعبارات select() على محركات متزامنة أو asyncio. استخدمه عندما يطلب المستخدم إعداد ORM لـ Python، أو تعريف نماذج قاعدة بيانات، أو كتابة استعلامات قاعدة بيانات غير متزامنة، أو إصلاح مشكلات MissingGreenlet أو N+1، أو إدارة الترحيلات بـ Alembic، أو الترقية إلى SQLAlchemy 2.1، أو الاختيار بين SQLAlchemy وDjango ORM."
 description_zh: >-
   SQLAlchemy 是 Python 的 SQL 工具包与 ORM，用带类型注解的类声明模型并以 select() 查询同步或异步引擎。涵盖异步配置、模型定义、Alembic 迁移、MissingGreenlet 与 N+1 排查以及 2.1 升级要点。
 examples_zh:
   - "帮我用 SQLAlchemy 2.1 异步模式建一个项目跟踪器的模型和首次 Alembic 迁移"
   - "查询关系属性时报 MissingGreenlet 错误，帮我定位并修复"
+examples_ar:
+  - "استخدم SQLAlchemy لهذه المهمة"
+  - "ساعدني في تطبيق SQLAlchemy على مشروعي الحالي"
 ---
 
 # SQLAlchemy

@@ -1,17 +1,23 @@
 ---
 name: dataverse-python-usecase-builder
+name_ar: "باني حالات استخدام Dataverse بـ Python"
 name_zh: "Dataverse 方案设计"
+description_ar: "أنشئ حلولًا كاملة لحالات استخدام محددة في Dataverse SDK مع توصيات معمارية."
 description: Generate complete solutions for specific Dataverse SDK use cases with architecture recommendations
 description_zh: "为具体的 Dataverse SDK 用例生成完整方案与架构建议：分析需求的数据模型、操作与约束，设计解决方案并给出代码。描述业务需求想落到 Dataverse 时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Design a solution for our CRM sync use case"
   - "Build this Dataverse workflow end to end"
 examples_zh:
   - "为我们同步 CRM 的用例设计一个方案"
   - "把这个 Dataverse 流程完整实现出来"
+examples_ar:
+  - "صمّم حلًا لحالة استخدام مزامنة CRM لدينا"
+  - "ابنِ سير عمل Dataverse هذا من البداية إلى النهاية"
 author: GitHub
 version: 1.0.0
 tags:

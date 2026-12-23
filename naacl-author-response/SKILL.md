@@ -1,5 +1,6 @@
 ---
 name: "naacl-author-response"
+name_ar: "رد المؤلف في NAACL"
 description: >-
   Use when writing the ARR author response for a paper headed to NAACL — deciding which reviewer objections to spend the window on, drafting replies that give the action editor a citable meta-review sentence, and protecting the score record that NAACL's committee will later read at commitment.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - naacl
   - author
@@ -16,10 +18,14 @@ examples:
   - Use naacl author response for this task
   - Help me apply naacl author response to my current project
 name_zh: "NAACL 审稿回复"
+description_ar: "استخدمه عند كتابة رد المؤلف في ARR لورقة متوجهة إلى NAACL — تقرير اعتراضات أي مراجعين تصرف عليهم النافذة، وصياغة ردود تمنح محرر الإجراء جملة مراجعة وصفية قابلة للاستشهاد، وحماية سجل الدرجات الذي ستقرأه لجنة NAACL لاحقًا عند الالتزام."
 description_zh: "在 ARR 响应窗口内为投 NAACL 的论文写作者答复：按下游代价给审稿意见排序，优先回应可靠性与覆盖范围质疑并给出可指认的证据，留下编辑能直接引用的回复句，保护后续承诺阶段的评分记录。"
 examples_zh:
   - "NAACL 的 ARR 作者答复窗口很短，哪些审稿意见应该优先回复？"
   - "审稿人质疑我的评估有漏洞，帮我写一段能被编辑直接引用的回复"
+examples_ar:
+  - "استخدم رد المؤلف في NAACL لهذه المهمة"
+  - "ساعدني في تطبيق رد المؤلف في NAACL على مشروعي الحالي"
 ---
 
 # NAACL Author Response

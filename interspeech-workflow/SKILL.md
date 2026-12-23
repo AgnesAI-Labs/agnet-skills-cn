@@ -1,5 +1,6 @@
 ---
 name: "interspeech-workflow"
+name_ar: "سير عمل INTERSPEECH"
 description: >-
   Use when managing an INTERSPEECH project across the annual ISCA cycle — backward-planning from the February deadline (9 February 2027) through the update window, April rebuttal, June notification, camera-ready and registration coupling, and the late-summer conference (São Paulo, 29 August – 2 September 2027).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - interspeech
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use interspeech workflow for this task
   - Help me apply interspeech workflow to my current project
 name_zh: "INTERSPEECH 项目流程"
+description_ar: "استخدم عند إدارة مشروع INTERSPEECH عبر دورة ISCA السنوية — التخطيط العكسي من موعد فبراير (9 فبراير 2027) حتى نافذة التحديث، والرد في أبريل، والإشعار في يونيو، وربط النسخة النهائية بالتسجيل، والمؤتمر في أواخر الصيف (ساو باولو، 29 أغسطس – 2 سبتمبر 2027)."
 description_zh: "按 ISCA 年度周期管理 INTERSPEECH 投稿：从二月截稿倒排计划，经过截稿后更新窗口、四月审稿回复、六月通知、最终版与注册联动，直到夏末的会议周（2027 年圣保罗）。"
 examples_zh:
   - "帮我按 INTERSPEECH 2027 的二月截稿倒排实验和写作时间线"
   - "INTERSPEECH 从投稿到 rebuttal、通知和 camera-ready 的关键节点是什么？"
+examples_ar:
+  - "استخدم سير عمل INTERSPEECH لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل INTERSPEECH على مشروعي الحالي"
 ---
 
 # INTERSPEECH Workflow

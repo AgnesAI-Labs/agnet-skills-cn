@@ -1,5 +1,6 @@
 ---
 name: canva
+name_ar: "Canva"
 description: >-
   Automate Canva from an agent — via the AI Connector MCP server (generate,
   find, edit, export designs in natural language) or the Connect REST API (OAuth
@@ -15,6 +16,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - canva
   - design-automation
@@ -25,11 +27,15 @@ examples:
   - Use canva for this task
   - Help me apply canva to my current project
 name_zh: "Canva 设计自动化"
+description_ar: "أتمتة Canva من الوكيل — عبر خادم AI Connector MCP (توليد التصاميم والعثور عليها وتعديلها وتصديرها باللغة الطبيعية) أو Connect REST API (OAuth 2.0 + PKCE، وملء قوالب العلامة تلقائيًا، ورفع الأصول، والتصدير، والمجلدات، والتعليقات). تُستخدم عند: ربط الوكيل بـ Canva، أو إنتاج منشورات اجتماعية أو عروض دفعيًا من قالب علامة وجدول بيانات، أو تصدير التصاميم إلى PDF/PNG/PPTX/MP4، أو رفع الأصول إلى حساب Canva، أو بناء تكامل Canva، أو عندما يذكر المستخدم «Canva» أو «brand template» أو «autofill» أو «Connect API» أو «Canva MCP»."
 description_zh: >-
   通过 Canva AI Connector MCP 服务器或 Connect REST API（OAuth 2.0 + PKCE）自动化设计，支持按品牌模板批量生成、查找、编辑、导出设计，上传素材和管理文件夹、评论，适用于批量制作社媒图或演示文稿。
 examples_zh:
   - "用 Canva 品牌模板和一份表格批量生成 240 张本地化社媒海报"
   - "把这份设计导出成 PPTX，并把新素材上传到 Canva 账号"
+examples_ar:
+  - "استخدم Canva لهذه المهمة"
+  - "ساعدني في تطبيق Canva على مشروعي الحالي"
 ---
 
 # Canva — Design Automation via MCP and the Connect API

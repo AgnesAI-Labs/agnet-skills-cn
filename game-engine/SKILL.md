@@ -1,17 +1,23 @@
 ---
 name: game-engine
+name_ar: "محرك الألعاب"
 name_zh: "Web 游戏引擎"
+description_ar: "مهارة خبيرة لبناء محركات ألعاب وألعاب على الويب باستخدام HTML5 وCanvas وWebGL وJavaScript. تُستخدم عند طلب إنشاء ألعاب أو بناء محركات ألعاب أو تنفيذ فيزياء الألعاب أو معالجة كشف التصادم أو إعداد حلقات اللعبة أو إدارة الجسيمات (sprites) أو إضافة عناصر تحكم اللعبة أو العمل مع العرض ثنائي/ثلاثي الأبعاد. يغطي تقنيات ألعاب المنصات والألعاب من نوع breakout وألعاب المتاهات والخرائط البلاطية والصوت واللعب الجماعي عبر WebRTC ونشر الألعاب."
 description: Expert skill for building web-based game engines and games using HTML5, Canvas, WebGL, and JavaScript. Use when asked to create games, build game engines, implement game physics, handle collision detection, set up game loops, manage sprites, add game controls, or work with 2D/3D rendering. Covers techniques for platformers, breakout-style games, maze games, tilemaps, audio, multiplayer via WebRTC, and publishing games.
 description_zh: "用 HTML5 Canvas、WebGL 与 JavaScript 构建 Web 游戏和游戏引擎：物理、碰撞检测、游戏循环、精灵、平台跳跃/打砖块/迷宫、tilemap、音频、WebRTC 多人与发布。做网页游戏时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 examples:
   - "Build a breakout-style game"
   - "Add sprite collision detection"
 examples_zh:
   - "做一个打砖块游戏"
   - "加上精灵的碰撞检测"
+examples_ar:
+  - "ابنِ لعبة من نوع breakout"
+  - "أضف كشف تصادم للجسيمات"
 author: GitHub
 version: 1.0.0
 tags:

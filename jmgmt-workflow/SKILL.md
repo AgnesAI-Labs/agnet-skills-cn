@@ -1,5 +1,6 @@
 ---
 name: "jmgmt-workflow"
+name_ar: "سير العمل — JOM"
 description: >-
   Use when deciding which jmgmt-* sub-skill to invoke next, or when sequencing manuscript work from topic selection through rebuttal for a Journal of Management (JOM) submission. Routes — it does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jmgmt
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use jmgmt workflow for this task
   - Help me apply jmgmt workflow to my current project
 name_zh: "《Journal of Management》项目流程"
+description_ar: "استخدمها عند تقرير مهارة jmgmt-* الفرعية التي تستدعيها تاليًا، أو عند ترتيب عمل المخطوطة من اختيار الموضوع حتى الرد على المحكمين لتقديم إلى Journal of Management (JOM). توجّه — ولا تحل محل — المهارات المتخصصة."
 description_zh: "在《Journal of Management》（Journal of Management，JOM）的写作周期中判断下一步该调用哪个 jmgmt-* 子技能，把选题定位、理论构建、方法、数据分析、写作、图表、投稿到审稿回复按依赖顺序串起来，不代替这些专用技能。"
 examples_zh:
   - "我的 JOM 稿件刚拿到结果，下一步是该做贡献凝练还是先整理图表？"
   - "按 JOM 投稿全流程，帮我排一份从选题到 rebuttal 的子技能调用顺序"
+examples_ar:
+  - "استخدم سير العمل — JOM لهذه المهمة"
+  - "ساعدني في تطبيق سير العمل — JOM على مشروعي الحالي"
 ---
 
 # JOM Workflow Router (jmgmt-workflow)

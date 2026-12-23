@@ -1,17 +1,23 @@
 ---
 name: ecc-contribution-review
+name_ar: "مراجعة مساهمات ECC"
 name_zh: "ECC 贡献送审"
+description_ar: "جهّز مساهمة مهارة ECC للمراجعة بتنظيم ملاحظات المستودع وسطح التثبيت والتوافق بين الأدوات والتحقق والأمان والالتزام في مقترح محلي. استخدمها عند إعداد مساهمة مهارة للمراجعة."
 description: Prepare an ECC skill contribution for review by organizing repository, install-surface, cross-harness, validation, security, and commit observations into a local proposal. Use when preparing a skill contribution for review.
 description_zh: "把仓库、安装面、跨 harness、校验、安全与提交层面的观察组织成本地提案，为 ECC 技能贡献准备送审材料。贡献新技能准备评审时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Prepare my skill contribution for review"
   - "Compile the review packet for maintainers"
 examples_zh:
   - "把我的技能贡献整理成送审材料"
   - "给维护者准备一份评审包"
+examples_ar:
+  - "جهّز مساهمة مهارتي للمراجعة"
+  - "اجمع حزمة المراجعة للمشرفين"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

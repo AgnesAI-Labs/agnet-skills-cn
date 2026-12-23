@@ -1,5 +1,6 @@
 ---
 name: dexter-finance
+name_ar: "Dexter للمال والأعمال"
 description: >-
   Build autonomous financial research agents that analyze stocks, SEC filings,
   earnings calls, and market data to produce investment reports. Use when:
@@ -11,6 +12,7 @@ license: Apache-2.0
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - finance
   - stocks
@@ -21,11 +23,15 @@ examples:
   - Use dexter finance for this task
   - Help me apply dexter finance to my current project
 name_zh: "Dexter 金融研究"
+description_ar: "ابنِ وكلاء أبحاث مالية مستقلين يحلّلون الأسهم وإيداعات SEC ومكالمات الأرباح وبيانات السوق لإنتاج تقارير استثمارية. استخدمها عند: أتمتة أبحاث الاستثمار، أو بناء تحليل أسهم مدعوم بالذكاء الاصطناعي، أو إنشاء وكلاء العناية الواجبة المالية."
 description_zh: >-
   基于 Dexter 智能体框架构建自主金融研究流程，分析股票、SEC 文件、财报电话会和市场数据，生成投资备忘录和每日市场简报。
 examples_zh:
   - "用 Dexter 对 META 做一次完整研究，输出投资备忘录。"
   - "帮我搭一个每日市场简报流程，跟踪我自选股列表的最新动态。"
+examples_ar:
+  - "استخدم Dexter للمال والأعمال لهذه المهمة"
+  - "ساعدني في تطبيق Dexter للمال والأعمال على مشروعي الحالي"
 ---
 
 # Dexter Finance

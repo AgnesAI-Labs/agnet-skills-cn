@@ -1,5 +1,6 @@
 ---
 name: "jcr-rebuttal"
+name_ar: "الرد على المحكمين — JCR"
 description: >-
   Use when responding to a Journal of Consumer Research (JCR) revise-and-resubmit — planning the revision, running new studies or analyses, satisfying the transparency requirements that become mandatory at invited revision, and drafting a point-by-point response letter for double-anonymized re-review. Drafts the response after the revision is real; it does not interpret the decision (jcr-review-process).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jcr
   - rebuttal
@@ -15,10 +17,14 @@ examples:
   - Use jcr rebuttal for this task
   - Help me apply jcr rebuttal to my current project
 name_zh: "《Journal of Consumer Research》审稿回复"
+description_ar: "استخدمها عند الرد على مراجعة وإعادة تقديم من Journal of Consumer Research (JCR) — التخطيط للمراجعة، وإجراء دراسات أو تحليلات جديدة، وتلبية متطلبات الشفافية التي تصبح إلزامية عند المراجعة المدعوة، وصياغة خطاب رد نقطة بنقطة لإعادة المراجعة مزدوجة التعمية. تصوغ الرد بعد أن تصبح المراجعة حقيقية؛ ولا تفسر القرار (jcr-review-process)."
 description_zh: "收到 Journal of Consumer Research 返修邀请后，规划修改、补跑新研究或分析、满足受邀修回阶段强制要求的透明度承诺，并为双匿名复审起草逐条回复信；需在修改真正完成后动笔。"
 examples_zh:
   - "收到 JCR 的 R&R 了，审稿人要补两个新研究，帮我规划修改并起草回复信"
   - "Journal of Consumer Research 返修阶段新加的透明度要求要交什么，怎么在回复信里说明？"
+examples_ar:
+  - "استخدم الرد على المحكمين — JCR لهذه المهمة"
+  - "ساعدني في تطبيق الرد على المحكمين — JCR على مشروعي الحالي"
 ---
 
 # Revision & Rebuttal (jcr-rebuttal)

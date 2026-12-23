@@ -1,5 +1,6 @@
 ---
 name: "arecon-proposal-framing"
+name_ar: "تأطير مقترح ARE"
 description: >-
   Use when getting a review topic in front of the Annual Review of Economics (ARE) Editorial Committee or shaping an accepted invitation — the commissioned/invited intake route, how to suggest a topic, and what a Committee-ready pitch contains. Frames the commission; it does not gather the literature (arecon-literature-synthesis) or run the delivery preflight (arecon-submission).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - arecon
   - proposal
@@ -16,10 +18,14 @@ examples:
   - Use arecon proposal framing for this task
   - Help me apply arecon proposal framing to my current project
 name_zh: "《Annual Review of Economics》选题邀约"
+description_ar: "يُستخدم عند عرض موضوع مراجعة على اللجنة التحريرية في Annual Review of Economics (ARE) أو تشكيل دعوة مقبولة — مسار الاستقبال المكلّف/المدعو، وكيفية اقتراح موضوع، وما يحتويه العرض الجاهز للجنة. يؤطر التكليف؛ ولا يجمع الأدبيات (arecon-literature-synthesis) أو يجري الفحص النهائي للتسليم (arecon-submission)."
 description_zh: "把综述选题推到《Annual Review of Economics》编辑委员会面前或细化已收到的约稿：解释该刊的约稿制（不接受自由投稿）、如何建议选题以及委员会认可的提案应包含什么，提高获得约稿的机会。"
 examples_zh:
   - "我想向经济学年度评论建议一个综述选题，提案里应该写哪些内容？"
   - "收到 Annual Review of Economics 的约稿邀请，怎么在开始读文献前把角度和范围锁定？"
+examples_ar:
+  - "استخدم تأطير مقترح ARE لهذه المهمة"
+  - "ساعدني في تطبيق تأطير مقترح ARE على مشروعي الحالي"
 ---
 
 # Invitation & Commissioning (arecon-proposal-framing)

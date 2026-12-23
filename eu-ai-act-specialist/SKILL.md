@@ -1,5 +1,6 @@
 ---
 name: eu-ai-act-specialist
+name_ar: "أخصائي قانون الذكاء الاصطناعي الأوروبي"
 description: >-
   Use for EU AI Act (Regulation 2024/1689) compliance work: classifying an AI
   system's risk tier, planning the Art. 43 conformity route and Annex IV file,
@@ -12,6 +13,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - eu
   - ai
@@ -21,11 +23,15 @@ examples:
   - Use eu ai act specialist for this task
   - Help me apply eu ai act specialist to my current project
 name_zh: "欧盟 AI 法案合规"
+description_ar: "استخدمه لأعمال الامتثال لقانون الذكاء الاصطناعي الأوروبي (اللائحة 2024/1689): تصنيف مستوى مخاطر نظام الذكاء الاصطناعي، أو تخطيط مسار المطابقة وفق المادة 43 وملف الملحق IV، أو سرد الالتزامات حسب الدور. يشغّل ai_system_risk_classifier.py وconformity_assessment_planner.py وai_act_obligation_tracker.py، مع الاستشهاد بالمواد."
 description_zh: >-
   依据欧盟 AI 法案（Regulation 2024/1689）对 AI 系统做风险分级、规划第 43 条合格评定路径与 Annex IV 技术文档，并按角色列出合规义务。
 examples_zh:
   - "判断我们这个招聘筛选 AI 系统属于欧盟 AI 法案的哪个风险等级"
   - "帮高风险系统准备 Annex IV 技术文档清单和各角色义务对照表"
+examples_ar:
+  - "استخدم أخصائي قانون الذكاء الاصطناعي الأوروبي لهذه المهمة"
+  - "ساعدني في تطبيق أخصائي قانون الذكاء الاصطناعي الأوروبي على مشروعي الحالي"
 ---
 
 # EU AI Act Compliance Specialist

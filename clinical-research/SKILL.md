@@ -1,5 +1,6 @@
 ---
 name: clinical-research
+name_ar: "البحث السريري"
 description: >-
   Use when designing a prospective clinical study: choosing primary and
   secondary endpoints, estimating sample size and power, or scoring feasibility
@@ -11,6 +12,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - research-ops
   - clinical-research
@@ -22,11 +24,15 @@ examples:
   - Use clinical research for this task
   - Help me apply clinical research to my current project
 name_zh: "临床研究方案设计"
+description_ar: "تُستخدم عند تصميم دراسة سريرية استباقية: اختيار النقاط النهائية الأساسية والثانوية، أو تقدير حجم العينة والقوة، أو تقييم الجدوى قبل الإرسال. تشغّل endpoint_selector.py وsample_size_estimator.py وphase_gate_scorer.py؛ والمخرجات تقديرات يؤكدها إحصائي حيوي."
 description_zh: >-
   面向前瞻性临床研究设计，辅助选择主要和次要终点、估算样本量与检验效能、评估阶段门控可行性，并说明估算假设，结果需由生物统计学家确认。
 examples_zh:
   - "我要设计一项双盲试验，帮我选主次终点并估算样本量"
   - "评估这个临床研究方案的可行性和阶段门控得分，列出需要确认的假设"
+examples_ar:
+  - "استخدم البحث السريري لهذه المهمة"
+  - "ساعدني في تطبيق البحث السريري على مشروعي الحالي"
 ---
 
 # clinical-research

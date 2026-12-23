@@ -1,5 +1,6 @@
 ---
 name: malloy
+name_ar: "Malloy"
 description: >-
   Malloy is an open-source semantic modeling and query language that compiles to
   SQL and runs on DuckDB, BigQuery, Snowflake, PostgreSQL, MySQL, Trino, Presto
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - sql
   - analytics
@@ -23,11 +25,15 @@ examples:
   - Use malloy for this task
   - Help me apply malloy to my current project
 name_zh: "Malloy 语义建模"
+description_ar: "Malloy لغة نمذجة دلالية واستعلام مفتوحة المصدر تُصرَّف إلى SQL وتعمل على DuckDB وBigQuery وSnowflake وPostgreSQL وMySQL وTrino وPresto وDatabricks. استخدمه عندما يريد المستخدم كتابة نماذج Malloy أو المصادر أو العروض أو الصلات أو الاستعلامات المتداخلة، أو تشغيل ملفات ‎.malloy من امتداد VS Code أو سطر أوامر malloy-cli أو Node.js، أو استبدال تحليلات SQL المتكررة بمقاييس قابلة لإعادة الاستخدام."
 description_zh: >-
   用开源语义建模与查询语言 Malloy 编写 source、维度、度量、连接和嵌套查询，编译为 SQL 运行在 DuckDB、BigQuery、Snowflake、PostgreSQL 等引擎上。
 examples_zh:
   - "把这个 SQL 报表改写成可复用的 Malloy view"
   - "写个 Malloy 模型查询订单表，按地区统计销售额"
+examples_ar:
+  - "استخدم Malloy لهذه المهمة"
+  - "ساعدني في تطبيق Malloy على مشروعي الحالي"
 ---
 
 # Malloy — Semantic Data Language

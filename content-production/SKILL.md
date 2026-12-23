@@ -1,5 +1,6 @@
 ---
 name: content-production
+name_ar: "إنتاج المحتوى"
 description: >-
   Write a blog post, article or guide end to end: research, outline, draft, SEO
   pass and quality gates. Use whenever the user asks to write a blog post, draft
@@ -10,6 +11,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - content
   - production
@@ -17,11 +19,15 @@ examples:
   - Use content production for this task
   - Help me apply content production to my current project
 name_zh: "长文全流程创作"
+description_ar: "اكتب منشور مدونة أو مقالاً أو دليلاً من البداية للنهاية: البحث، والمخطط، والمسودة، وتمرير SEO، وبوابات الجودة. استخدمه كلما طلب المستخدم كتابة منشور مدونة، أو صياغة مقال حول موضوع، أو تحويل ملاحظات إلى قطعة كاملة."
 description_zh: >-
   端到端写出一篇博客、文章或指南，覆盖竞品调研、内容简报、大纲、初稿、SEO 优化和质量检查全流程。
 examples_zh:
   - "帮我写一篇关于 AI 代码评审的博客，目标关键词是 AI code review"
   - "把我这份会议笔记扩写成一篇完整的指南文章"
+examples_ar:
+  - "استخدم إنتاج المحتوى لهذه المهمة"
+  - "ساعدني في تطبيق إنتاج المحتوى على مشروعي الحالي"
 ---
 
 # Content Production

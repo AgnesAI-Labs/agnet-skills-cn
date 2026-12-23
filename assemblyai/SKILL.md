@@ -1,5 +1,6 @@
 ---
 name: assemblyai
+name_ar: "AssemblyAI"
 description: >-
   AssemblyAI is a hosted speech-to-text API that transcribes audio and video
   files or live streams and adds speaker labels, sentiment, entity detection,
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - assemblyai
   - transcription
@@ -23,11 +25,15 @@ examples:
   - Use assemblyai for this task
   - Help me apply assemblyai to my current project
 name_zh: "AssemblyAI 语音转写"
+description_ar: "AssemblyAI واجهة API مستضافة لتحويل الكلام إلى نص تنسخ ملفات الصوت والفيديو أو البث المباشر وتضيف تسميات المتحدثين والمشاعر واكتشاف الكيانات وإخفاء PII وتحليل النص بـ LLM. يُستخدم عندما يطلب المستخدم نسخ تسجيل أو تسمية من قال ماذا أو تحليل مشاعر المكالمة أو إخفاء البيانات الشخصية أو بث النسخ المباشر أو تلخيص نص ومساءلته بـ LLM Gateway (بديل LeMUR)."
 description_zh: >-
   使用 AssemblyAI 语音转文本 API 转写音视频文件或实时流，支持说话人分离、情感分析、实体识别、PII 脱敏，以及基于 LLM Gateway 的摘要和问答。
 examples_zh:
   - "帮我用 AssemblyAI 把这期播客转成带说话人标注的文字稿和摘要"
   - "把这段客服通话转写并去掉客户个人信息，再分析一下情绪"
+examples_ar:
+  - "استخدم AssemblyAI لهذه المهمة"
+  - "ساعدني في تطبيق AssemblyAI على مشروعي الحالي"
 ---
 
 # AssemblyAI

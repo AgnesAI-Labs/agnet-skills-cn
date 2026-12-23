@@ -1,17 +1,23 @@
 ---
 name: remember
+name_ar: "تذكّر"
 name_zh: "经验记忆固化"
+description_ar: "يحوّل الدروس المستفادة إلى تعليمات ذاكرة منظّمة حسب المجال (عالمية أو مساحة عمل). الصيغة: `/remember [>domain [scope]] lesson clue` حيث scope هو `global` (الافتراضي)، أو `user`، أو `workspace`، أو `ws`."
 description: "Transforms lessons learned into domain-organized memory instructions (global or workspace). Syntax: `/remember [>domain [scope]] lesson clue` where scope is `global` (default), `user`, `workspace`, or `ws`."
 description_zh: "把学到的教训转成按领域组织的记忆指令（全局或工作区范围），语法为 /remember [>domain [scope]] lesson clue；自动按领域分类并按需新建记忆文件。要把教训存成长期记忆时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Remember to always run tests before push"
   - "Save this lesson under the frontend domain"
 examples_zh:
   - "记住推送前一定要先跑测试"
   - "把这条教训记到前端领域里"
+examples_ar:
+  - "تذكّر دائمًا بتشغيل الاختبارات قبل الدفع"
+  - "احفظ هذا الدرس تحت مجال الواجهة الأمامية"
 author: GitHub
 version: 1.0.0
 tags:

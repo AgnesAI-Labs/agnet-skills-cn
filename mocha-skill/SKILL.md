@@ -1,5 +1,6 @@
 ---
 name: mocha-skill
+name_ar: "اختبارات Mocha"
 description: >-
   Generates Mocha tests in JavaScript with Chai assertions and Sinon mocking.
   Use when user mentions "Mocha", "Chai", "sinon", "describe/it (not Jest)".
@@ -10,6 +11,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - mocha
   - skill
@@ -17,11 +19,15 @@ examples:
   - Use mocha skill for this task
   - Help me apply mocha skill to my current project
 name_zh: "Mocha 测试编写"
+description_ar: "يولّد اختبارات Mocha بـ JavaScript مع تأكيدات Chai وتزييف Sinon. استخدمه عندما يذكر المستخدم «Mocha» أو «Chai» أو «sinon» أو «describe/it (not Jest)». المحفزات: «Mocha»، «Chai»، «sinon»، «mocha test»."
 description_zh: >-
   生成 JavaScript 的 Mocha 测试代码，搭配 Chai 断言与 Sinon 模拟，覆盖基础用例、异步测试、生命周期和常见反模式。
 examples_zh:
   - "给这个工具函数写一组 Mocha 测试，用 Chai 断言和 Sinon 模拟依赖"
   - "这个异步模块需要测试错误分支，帮我补上 describe/it 用例"
+examples_ar:
+  - "استخدم اختبارات Mocha لهذه المهمة"
+  - "ساعدني في تطبيق اختبارات Mocha على مشروعي الحالي"
 ---
 
 # Mocha Testing Skill

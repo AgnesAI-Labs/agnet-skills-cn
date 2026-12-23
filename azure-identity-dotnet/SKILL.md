@@ -1,17 +1,23 @@
 ---
 name: azure-identity-dotnet
+name_ar: "Azure Identity (.NET)"
 name_zh: "Azure 认证 .NET"
+description_ar: "مكتبة Azure Identity لـ .NET. مكتبة مصادقة لعملاء Azure SDK باستخدام Microsoft Entra ID. تُستخدم لـ DefaultAzureCredential والهوية المُدارة ومديري الخدمة وبيانات اعتماد المطورين. التشغيلات: «Azure Identity» و«DefaultAzureCredential» و«ManagedIdentityCredential» و«ClientSecretCredential» و«authentication .NET» و«Azure auth» و«credential chain»."
 description: "Azure Identity library for .NET. Authentication library for Azure SDK clients using Microsoft Entra ID. Use for DefaultAzureCredential, managed identity, service principals, and developer credentials. Triggers: \"Azure Identity\", \"DefaultAzureCredential\", \"ManagedIdentityCredential\", \"ClientSecretCredential\", \"authentication .NET\", \"Azure auth\", \"credential chain\"."
 description_zh: "Azure Identity .NET 库：基于 Microsoft Entra ID 的 Azure SDK 客户端认证，覆盖 DefaultAzureCredential、托管标识、服务主体与开发者凭据链。在 .NET 中配置 Azure 认证时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Configure DefaultAzureCredential for this app"
   - "Use managed identity instead of secrets"
 examples_zh:
   - "给这个应用配上 DefaultAzureCredential"
   - "改用托管标识替代密钥"
+examples_ar:
+  - "اضبط DefaultAzureCredential لهذا التطبيق"
+  - "استخدم الهوية المُدارة بدلًا من الأسرار"
 author: Microsoft
 version: 1.0.0
 tags:

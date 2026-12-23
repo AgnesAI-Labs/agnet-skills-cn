@@ -1,5 +1,6 @@
 ---
 name: "implementing-container-network-policies-with-calico"
+name_ar: "تنفيذ سياسات شبكة الحاويات باستخدام Calico"
 description: >-
   Uses Calico's own policy CRDs beyond the upstream Kubernetes API - GlobalNetworkPolicy, HostEndpoint, NetworkSet, policy tiers, and DNS-based egress rules - applied and audited with calicoctl. Use when a policy must span namespaces or protect the host itself, when egress has to be expressed by domain name, or when ordering policies into tiers. Keywords: calicoctl, GlobalNetworkPolicy, HostEndpoint, NetworkSet, tier, DNS egress, order. Do not use for portable upstream NetworkPolicy - use implementing-network-policies-for-kubernetes; for installing Calico and writing standard policy with it use implementing-kubernetes-network-policy-with-calico.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - container
   - network
@@ -17,10 +19,14 @@ examples:
   - Use implementing container network policies with calico for this task
   - Help me apply implementing container network policies with calico to my current project
 name_zh: "Calico 扩展网络策略"
+description_ar: "يستخدم CRDs الخاصة بسياسات Calico بما يتجاوز واجهة Kubernetes API الأصلية — GlobalNetworkPolicy وHostEndpoint وNetworkSet وطبقات السياسات وقواعد الخروج القائمة على DNS — وتُطبق وتُدقق باستخدام calicoctl. استخدمه عندما يجب أن تمتد السياسة عبر مساحات أسماء أو تحمي المضيف نفسه، أو عندما يجب التعبير عن الخروج باسم نطاق، أو عند ترتيب السياسات في طبقات. الكلمات المفتاحية: calicoctl، GlobalNetworkPolicy، HostEndpoint، NetworkSet، tier، خروج DNS، ترتيب. لا تستخدمه لـ NetworkPolicy الأصلية القابلة للنقل — استخدم implementing-network-policies-for-kubernetes؛ ولتثبيت Calico وكتابة سياسات قياسية به استخدم implementing-kubernetes-network-policy-with-calico."
 description_zh: "使用 calicoctl 编写和审计 Calico 自有策略资源 GlobalNetworkPolicy、HostEndpoint、NetworkSet、策略分层（tier）和基于域名的 DNS 出口规则，适合策略需跨命名空间或保护宿主机本身、或用域名表达出口限制的场景。"
 examples_zh:
   - "写一条 Calico GlobalNetworkPolicy，禁止所有命名空间访问外网，只放行内部域名"
   - "用 calicoctl 审计现有的 HostEndpoint 和策略分层，看哪些规则顺序写反了"
+examples_ar:
+  - "استخدم تنفيذ سياسات شبكة الحاويات باستخدام Calico لهذه المهمة"
+  - "ساعدني في تطبيق تنفيذ سياسات شبكة الحاويات باستخدام Calico على مشروعي الحالي"
 ---
 # Implementing Container Network Policies with Calico
 

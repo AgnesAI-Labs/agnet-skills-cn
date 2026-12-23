@@ -1,17 +1,23 @@
 ---
 name: meme-maker
+name_ar: "صانع الميمات"
 name_zh: "梗图制作"
+description_ar: "ابحث عن قوالب الميمات، واقترح التنسيقات، وأنشئ صور ميمات محلية أو مستضافة."
 description: Search meme templates, suggest formats, and generate local or hosted image memes.
 description_zh: "搜索梗图模板、推荐合适的格式，并生成保存到本地或托管成链接的梗图，模板注册表不捆绑版权图。想做梗图时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 examples:
   - "Make a meme from this template"
   - "Suggest a meme format for this joke"
 examples_zh:
   - "用这个模板做一张梗图"
   - "给这个段子推荐一个梗图格式"
+examples_ar:
+  - "اصنع ميمًا من هذا القالب"
+  - "اقترح تنسيق ميم لهذه النكتة"
 author: OpenClaw
 version: 1.0.0
 tags:

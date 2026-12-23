@@ -1,5 +1,6 @@
 ---
 name: "detecting-container-runtime-threats-with-falco"
+name_ar: "تهديدات الحاويات في وقت التشغيل بـ Falco"
 description: >-
   Deploys and operates Falco with the modern eBPF driver in Kubernetes and Docker, covering driver selection, Helm installation, output channels, and the built-in ruleset that detects container escape, namespace abuse, privileged mounts, and anomalous syscalls. Use when standing Falco up on a cluster, choosing between the eBPF and kernel-module drivers, routing Falco alerts into a SIEM or Falcosidekick, or upgrading an existing deployment. Keywords: Falco, modern_ebpf, kernel module, Helm, Falcosidekick, runtime security, syscall. Do not use for authoring individual escape rules - use detecting-container-escape-with-falco-rules.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - container
   - runtime
@@ -17,10 +19,14 @@ examples:
   - Use detecting container runtime threats with falco for this task
   - Help me apply detecting container runtime threats with falco to my current project
 name_zh: "Falco 容器运行时威胁部署"
+description_ar: "ينشر Falco ويشغّله بمشغّل eBPF الحديث في Kubernetes وDocker، بما يغطي اختيار المشغّل، وتثبيت Helm، وقنوات الإخراج، ومجموعة القواعد المدمجة التي تكشف الهروب من الحاويات وإساءة استخدام namespaces والوصلات المتميزة ونداءات النظام الشاذة. استخدمها عند إقامة Falco على عنقود، أو الاختيار بين مشغّلي eBPF ووحدة kernel، أو توجيه تنبيهات Falco إلى SIEM أو Falcosidekick، أو ترقية نشر موجود. الكلمات المفتاحية: Falco، modern_ebpf، kernel module، Helm، Falcosidekick، runtime security، syscall. لا تستخدمها لتأليف قواعد هروب فردية — استخدم detecting-container-escape-with-falco-rules."
 description_zh: "在 Kubernetes 和 Docker 中部署并运维使用现代 eBPF 驱动的 Falco，涵盖驱动选型、Helm 安装、告警输出渠道以及内置规则集，可检测容器逃逸、命名空间滥用、特权挂载和异常系统调用。"
 examples_zh:
   - "帮我在 Kubernetes 集群上用 Helm 部署 Falco 并选用 modern eBPF 驱动"
   - "把 Falco 告警通过 Falcosidekick 转发到 SIEM"
+examples_ar:
+  - "استخدم تهديدات الحاويات في وقت التشغيل بـ Falco لهذه المهمة"
+  - "ساعدني في تطبيق تهديدات الحاويات في وقت التشغيل بـ Falco على مشروعي الحالي"
 ---
 # Detecting Container Runtime Threats with Falco
 

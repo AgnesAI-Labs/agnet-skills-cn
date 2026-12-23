@@ -1,5 +1,6 @@
 ---
 name: "revedres-topic-selection"
+name_ar: "RER — اختيار الموضوع"
 description: >-
   Use when deciding whether a question is synthesis-worthy and RER-scale before committing to a Review of Educational Research (RER) review or meta-analysis. Tests fit and frames the contribution; it does not run the search (revedres-literature-synthesis) or write the protocol (revedres-proposal-and-commissioning).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - revedres
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use revedres topic selection for this task
   - Help me apply revedres topic selection to my current project
 name_zh: "《Review of Educational Research》选题定位"
+description_ar: "يُستخدم عند تقرير ما إذا كان سؤال ما يستحق التوليف وبمقياس RER قبل الالتزام بمراجعة أو تحليل ميتا في Review of Educational Research (RER). يختبر الملاءمة ويؤطر المساهمة؛ ولا يجري البحث (revedres-literature-synthesis) ولا يكتب البروتوكول (revedres-proposal-and-commissioning)."
 description_zh: "判断一个教育综述选题是否值得写、够不够《Review of Educational Research》（RER）的规模，用四项契合测试筛查主题并凝练贡献，也帮助区分 AERJ 等同类期刊。"
 examples_zh:
   - "这个教育主题适不适合做 RER 综述，帮我过一遍四项契合测试"
   - "我这个文献综述题目是不是太窄了，RER 会不会觉得不值得写？"
+examples_ar:
+  - "استخدم RER — اختيار الموضوع لهذه المهمة"
+  - "ساعدني في تطبيق RER — اختيار الموضوع على مشروعي الحالي"
 ---
 
 # Topic Selection (revedres-topic-selection)

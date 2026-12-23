@@ -1,5 +1,6 @@
 ---
 name: "rof-rebuttal"
+name_ar: "الرد على المحكمين لـ RoF"
 description: >-
   Use when drafting a Review of Finance response letter and revision plan after an R&R, especially under the two-round philosophy, top-three-finance standards, code/data conditions, and page-cap constraints.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - rof
   - rebuttal
@@ -15,10 +17,14 @@ examples:
   - Use rof rebuttal for this task
   - Help me apply rof rebuttal to my current project
 name_zh: "《Review of Finance》审稿回复"
+description_ar: "استخدمه عند صياغة خطاب رد وخطة مراجعة لـ Review of Finance بعد R&R، خاصة في ظل فلسفة الجولتين، ومعايير أفضل ثلاث دوريات تمويل، وشروط الشيفرة/البيانات، وقيود سقف الصفحات."
 description_zh: "在《Review of Finance》（RoF）修回后起草逐条回复和修订计划：针对该刊争取两轮内终审的取向，第一轮就要把主要问题一次说透，并应对代码数据条件和 60 页上限约束。"
 examples_zh:
   - "RoF 给了 R&R，帮我起草第一轮回复信，争取第二轮就接受"
   - "第二轮审稿人又提了新问题，RoF 这种情况我该怎么回应？"
+examples_ar:
+  - "استخدم الرد على المحكمين لـ RoF لهذه المهمة"
+  - "ساعدني في تطبيق الرد على المحكمين لـ RoF على مشروعي الحالي"
 ---
 
 # Review of Finance Rebuttal

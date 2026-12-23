@@ -1,5 +1,6 @@
 ---
 name: "jeea-writing-style"
+name_ar: "أسلوب الكتابة — JEEA"
 description: >-
   Use when revising the prose, abstract, and introduction of a Journal of the European Economic Association (JEEA) manuscript so the idea lands for a general-interest readership. Shapes how the argument reads; it does not change the result, identification, or exhibits.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jeea
   - style
@@ -15,10 +17,14 @@ examples:
   - Use jeea writing style for this task
   - Help me apply jeea writing style to my current project
 name_zh: "《Journal of the European Economic Association》写作风格"
+description_ar: "استخدمها عند مراجعة نص وملخص ومقدمة مخطوطة Journal of the European Economic Association (JEEA) بحيث تصل الفكرة إلى جمهور الاهتمام العام. تشكّل كيفية قراءة الحجة؛ ولا تغيّر النتيجة أو التحديد أو العروض."
 description_zh: "修改 JEEA 稿件的摘要、引言与行文，让问题和结论在首页就能被非本领域经济学家读懂：先给主结果及单位与标准误或置信集，摘要简短且结论先行，避免以估计方法或模型求解开场。"
 examples_zh:
   - "我的 JEEA 引言一上来就讲工具变量，帮我改成面向广泛读者的写法"
   - "帮我把 JEEA 稿件的摘要改写成结论先行、简短有力的版本"
+examples_ar:
+  - "استخدم أسلوب الكتابة — JEEA لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب الكتابة — JEEA على مشروعي الحالي"
 ---
 
 # Writing Style (jeea-writing-style)

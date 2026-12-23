@@ -1,5 +1,6 @@
 ---
 name: envoy
+name_ar: "Envoy"
 description: >-
   Configures Envoy, the high-performance C++ edge and service proxy, as an API
   gateway, load balancer or service mesh sidecar with L4/L7 routing, retries,
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - envoy
   - proxy
@@ -23,11 +25,15 @@ examples:
   - Use envoy for this task
   - Help me apply envoy to my current project
 name_zh: "Envoy 服务代理配置"
+description_ar: "يهيّئ Envoy، الوسيط عالي الأداء للطرف والخدمات بلغة C++، كبوابة API أو موازن أحمال أو حاوية جانبية لشبكة خدمات مع توجيه L4/L7، وإعادة المحاولة، وقطع الدائرة، وتحديد المعدل، وTLS، والمراقبة. استخدمها عندما يطلب المستخدم إعداد Envoy، أو كتابة envoy.yaml، أو توجيه الحركة إلى الخلفيات، أو إضافة فحوص صحة أو حدود معدل، أو إجراء تقسيم كناري، أو قراءة إحصاءات إدارة Envoy، أو فهم الوسيط وراء Istio وEnvoy Gateway."
 description_zh: >-
   配置高性能 C++ 代理 Envoy，用作 API 网关、负载均衡器或服务网格边车，支持 L4/L7 路由、重试、熔断、限流、TLS 和可观测性。
 examples_zh:
   - "写一份 envoy.yaml，把 /api 流量路由到后端并加上限流和健康检查"
   - "帮我用 Envoy 把 10% 的 /api/users 流量灰度切到新版本"
+examples_ar:
+  - "استخدم Envoy لهذه المهمة"
+  - "ساعدني في تطبيق Envoy على مشروعي الحالي"
 ---
 
 # Envoy Proxy — Cloud-Native Edge and Service Proxy

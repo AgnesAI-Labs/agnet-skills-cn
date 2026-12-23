@@ -1,5 +1,6 @@
 ---
 name: "telnyx-account-notifications-ruby"
+name_ar: "إشعارات الحساب — Ruby SDK"
 description: >-
   Configure notification channels and settings for account alerts and events. This skill provides Ruby SDK examples.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - account
@@ -17,10 +19,14 @@ examples:
   - Use telnyx account notifications ruby for this task
   - Help me apply telnyx account notifications ruby to my current project
 name_zh: "Telnyx 账户通知设置（Ruby）"
+description_ar: "هيّئ قنوات الإشعارات وإعداداتها لتنبيهات الحساب وأحداثه. توفّر هذه المهارة أمثلة Ruby SDK."
 description_zh: "在 Ruby 项目中用 Telnyx SDK 管理账户通知渠道以及告警事件的通知开关。"
 examples_zh:
   - "用 Ruby SDK 配置 Telnyx 账户告警通知"
   - "用 Ruby 查看账户通知设置"
+examples_ar:
+  - "استخدم إشعارات الحساب — Ruby SDK لهذه المهمة"
+  - "ساعدني في تطبيق إشعارات الحساب — Ruby SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

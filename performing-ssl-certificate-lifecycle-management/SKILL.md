@@ -1,5 +1,6 @@
 ---
 name: "performing-ssl-certificate-lifecycle-management"
+name_ar: "إدارة دورة حياة شهادات SSL"
 description: >-
   Automates the full SSL/TLS certificate lifecycle, including generating Certificate Signing Requests, issuing, deploying, monitoring, renewing, and revoking X.509 certificates, using Python and ACME protocol tools. Use when managing certificate issuance or renewal, preventing certificate-expiry outages, or building automated PKI/ACME workflows.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - ssl
   - certificate
@@ -17,10 +19,14 @@ examples:
   - Use performing ssl certificate lifecycle management for this task
   - Help me apply performing ssl certificate lifecycle management to my current project
 name_zh: "SSL 证书生命周期管理"
+description_ar: "يؤتمت دورة حياة شهادات SSL/TLS كاملة، بما فيها توليد طلبات توقيع الشهادات (CSRs)، وإصدار شهادات X.509 ونشرها ومراقبتها وتجديدها وإلغاؤها، باستخدام Python وأدوات بروتوكول ACME. استخدمه عند إدارة إصدار الشهادات أو تجديدها، أو منع انقطاعات انتهاء صلاحية الشهادات، أو بناء تدفقات PKI/ACME آلية."
 description_zh: "使用 Python 和 ACME 协议工具自动化 X.509 证书的全生命周期，包括生成 CSR、签发、部署、监控、续期和吊销，防止证书过期导致的服务中断并构建自动化的 PKI 工作流。"
 examples_zh:
   - "用 ACME 协议给我们的域名自动签发和续期 Let's Encrypt 证书，并加过期告警"
   - "帮我把全公司证书的监控、续期和吊销流程自动化起来"
+examples_ar:
+  - "استخدم إدارة دورة حياة شهادات SSL لهذه المهمة"
+  - "ساعدني في تطبيق إدارة دورة حياة شهادات SSL على مشروعي الحالي"
 ---
 # Performing SSL Certificate Lifecycle Management
 

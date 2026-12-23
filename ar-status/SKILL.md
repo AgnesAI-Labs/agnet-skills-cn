@@ -1,5 +1,6 @@
 ---
 name: ar-status
+name_ar: "ar-status"
 description: >-
   Show autoresearch results and progress. Use when asked how an experiment runs,
   or /ar-status.
@@ -9,6 +10,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - ar
   - status
@@ -16,11 +18,15 @@ examples:
   - Use ar status for this task
   - Help me apply ar status to my current project
 name_zh: "自动研究进度查看"
+description_ar: "يعرض نتائج البحث الآلي وتقدمه. يُستخدم عند السؤال عن كيفية سير التجربة، أو /ar-status."
 description_zh: >-
   查看自动研究实验的结果、活跃循环和整体进展，支持单实验、领域视图、完整仪表板和导出结果。
 examples_zh:
   - "看看现在自动研究实验都跑到哪一步了，有哪些还在循环中"
   - "导出一份所有自动研究实验的结果汇总给我"
+examples_ar:
+  - "استخدم ar-status لهذه المهمة"
+  - "ساعدني في تطبيق ar-status على مشروعي الحالي"
 ---
 
 # /ar-status — Experiment Dashboard

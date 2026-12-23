@@ -1,5 +1,6 @@
 ---
 name: "performing-security-headers-audit"
+name_ar: "تدقيق ترويسات الأمان"
 description: >-
   Auditing HTTP security headers including CSP, HSTS, X-Frame-Options, and cookie attributes to identify missing or misconfigured browser-level protections.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - security
   - headers
@@ -16,10 +18,14 @@ examples:
   - Use performing security headers audit for this task
   - Help me apply performing security headers audit to my current project
 name_zh: "HTTP 安全响应头审计"
+description_ar: "تدقيق ترويسات أمان HTTP بما فيها CSP وHSTS وX-Frame-Options وسمات ملفات التعريف لاكتشاف حمايات المتصفح المفقودة أو المعَدّة بشكل خاطئ."
 description_zh: "审计 HTTP 安全响应头，包括 CSP、HSTS、X-Frame-Options 和 Cookie 属性，找出缺失或配置错误的浏览器端防护，评估对 XSS、点击劫持和数据泄露的防护效果。"
 examples_zh:
   - "检查这个站点缺少哪些安全响应头，HSTS 和 CSP 配置对不对"
   - "审计一下 Cookie 的 Secure、HttpOnly 和 SameSite 属性设置"
+examples_ar:
+  - "استخدم تدقيق ترويسات الأمان لهذه المهمة"
+  - "ساعدني في تطبيق تدقيق ترويسات الأمان على مشروعي الحالي"
 ---
 
 # Performing Security Headers Audit

@@ -1,5 +1,6 @@
 ---
 name: "anmath-results-framing"
+name_ar: "تأطير نتائج Annals of Mathematics"
 description: >-
   Use when stating the main theorem(s) of a pure-mathematics manuscript precisely, establishing their significance, and positioning them against prior work for an Annals of Mathematics submission. Crafts statements and positioning; does not write the proof (see anmath-methods).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - anmath
   - results
@@ -16,10 +18,14 @@ examples:
   - Use anmath results framing for this task
   - Help me apply anmath results framing to my current project
 name_zh: "《Annals of Mathematics》主定理表述"
+description_ar: "يُستخدم عند صياغة النتيجة (أو النتائج) الرئيسية لمخطوطة رياضيات بحتة بدقة وإثبات أهميتها وموقعها مقابل الأعمال السابقة لتقديمها إلى Annals of Mathematics. يصوغ العبارات ويحدد الموقع؛ ولا يكتب البرهان (انظر anmath-methods)."
 description_zh: "为 Annals of Mathematics 投稿精确陈述主定理、阐明其意义并相对于已有工作定位，让读者第一页就看出哪个是核心结果、哪些是推论；不负责写证明。"
 examples_zh:
   - "我的主结果在导言里只用一段话描述了，帮我改成精确的定理陈述并定位与已有工作的差距"
   - "帮我理清哪个结果该作为主定理、哪些只是推论，并重写导言的意义说明"
+examples_ar:
+  - "استخدم تأطير نتائج Annals of Mathematics لهذه المهمة"
+  - "ساعدني في تطبيق تأطير نتائج Annals of Mathematics على مشروعي الحالي"
 ---
 
 # Stating the Main Theorem(s) (anmath-results-framing)

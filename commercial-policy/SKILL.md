@@ -1,5 +1,6 @@
 ---
 name: commercial-policy
+name_ar: "السياسة التجارية"
 description: >-
   Use when writing or revising discount rules: discount matrix, approver
   thresholds, exception flows and the deal framework sales works under. Builds
@@ -11,6 +12,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - commercial
   - discount-policy
@@ -22,11 +24,15 @@ examples:
   - Use commercial policy for this task
   - Help me apply commercial policy to my current project
 name_zh: "折扣政策设计"
+description_ar: "استخدمه عند كتابة أو مراجعة قواعد الخصم: مصفوفة الخصم، وحدود المعتمدين، وتدفقات الاستثناء، وإطار الصفقات الذي يعمل ضمنه فريق المبيعات. يبني المصفوفة باستخدام discount_matrix_builder.py، ويوجّه الاستثناءات باستخدام exception_router.py، ويفحص السياسة باستخدام policy_linter.py."
 description_zh: >-
   制定或修订折扣规则，包括折扣矩阵、审批人阈值、例外流程和交易框架，配套矩阵构建、例外路由和政策检查脚本。
 examples_zh:
   - "帮我设计一套按 ARR 档位、合同期限和付款条件划分的折扣审批矩阵"
   - "这个客户要 30% 折扣超出了矩阵，该走什么例外审批流程？"
+examples_ar:
+  - "استخدم السياسة التجارية لهذه المهمة"
+  - "ساعدني في تطبيق السياسة التجارية على مشروعي الحالي"
 ---
 
 # commercial-policy

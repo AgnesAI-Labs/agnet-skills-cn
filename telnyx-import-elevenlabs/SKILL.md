@@ -1,5 +1,6 @@
 ---
 name: "telnyx-import-elevenlabs"
+name_ar: "استيراد وكلاء ElevenLabs"
 description: >-
   Import ElevenLabs conversational AI agents into Telnyx. Preserves instructions, voice settings, tools, and call analysis. Supports all SDK languages.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - import
@@ -16,10 +18,14 @@ examples:
   - Use telnyx import elevenlabs for this task
   - Help me apply telnyx import elevenlabs to my current project
 name_zh: "Telnyx 导入 ElevenLabs 智能体"
+description_ar: "استورد وكلاء ElevenLabs المحادثين بالذكاء الاصطناعي إلى Telnyx. يحافظ على التعليمات وإعدادات الصوت والأدوات وتحليل المكالمات. يدعم جميع لغات SDK."
 description_zh: "把 ElevenLabs 的对话式 AI 智能体迁移到 Telnyx：用 ElevenLabs API 密钥拉取配置并重建为 Telnyx AI 助手，保留指令、语音设置、工具和通话分析，支持各 SDK 语言。"
 examples_zh:
   - "把我在 ElevenLabs 上的对话智能体导入 Telnyx，保留语音和工具配置"
   - "用 Telnyx API 把 ElevenLabs 智能体转成 Telnyx AI 助手并核对导入结果"
+examples_ar:
+  - "استخدم استيراد وكلاء ElevenLabs لهذه المهمة"
+  - "ساعدني في تطبيق استيراد وكلاء ElevenLabs على مشروعي الحالي"
 ---
 
 # Import ElevenLabs Agents into Telnyx

@@ -1,5 +1,6 @@
 ---
 name: "jleo-tables-figures"
+name_ar: "الجداول والأشكال — JLEO"
 description: >-
   Use when designing tables and figures for a Journal of Law, Economics, and Organization (JLEO) manuscript — making exhibits carry the institutional/organizational comparison cleanly for an OUP economics audience. Improves the exhibits; it does not run the analysis (jleo-robustness) or write the prose (jleo-writing-style).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jleo
   - tables
@@ -16,10 +18,14 @@ examples:
   - Use jleo tables figures for this task
   - Help me apply jleo tables figures to my current project
 name_zh: "《Journal of Law, Economics, and Organization》图表制作"
+description_ar: "استخدمها عند تصميم جداول وأشكال لمخطوطة Journal of Law, Economics, and Organization (JLEO) — بجعل العروض تحمل المقارنة المؤسسية/التنظيمية بوضوح لجمهور اقتصاد OUP. تحسّن العروض؛ ولا تجري التحليل (jleo-robustness) ولا تكتب النص (jleo-writing-style)."
 description_zh: "设计能清楚承载制度或组织比较的 JLEO 图表，面向 OUP 经济学读者，让治理形式对比或制度效应在图表中直接可见，注释自足。"
 examples_zh:
   - "我这 JLEO 主表有十五列，帮我重做让治理形式对比一眼可见"
   - "这个制度改革的比较静态用表看不出来，帮我改画成 JLEO 风格的事件研究图"
+examples_ar:
+  - "استخدم الجداول والأشكال — JLEO لهذه المهمة"
+  - "ساعدني في تطبيق الجداول والأشكال — JLEO على مشروعي الحالي"
 ---
 
 # Tables & Figures (jleo-tables-figures)

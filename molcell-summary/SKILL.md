@@ -1,5 +1,6 @@
 ---
 name: "molcell-summary"
+name_ar: "ملخص Molecular Cell"
 description: >-
   Use to write Molecular Cell's Summary — a single unstructured paragraph (~150 words; re-check on the official site) that conveys the molecular question, the mechanism, and its physiological consequence, named and quantified for a molecular-biology readership. Late-stage polish.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - molcell
   - summary
@@ -15,10 +17,14 @@ examples:
   - Use molcell summary for this task
   - Help me apply molcell summary to my current project
 name_zh: "《Molecular Cell》摘要撰写"
+description_ar: "استخدمه لكتابة Summary في Molecular Cell — فقرة واحدة غير منظمة (~150 كلمة؛ أعد التحقق على الموقع الرسمي) تنقل السؤال الجزيئي والآلية ونتيجتها الفسيولوجية، مسمّاة ومقاسة كميًا لجمهور علم الأحياء الجزيئي. تلميع متأخر."
 description_zh: "撰写 Molecular Cell 的 Summary：一段不分小标题、无引用、约 150 词以内的单段式摘要，向分子生物学读者说清分子问题、所证明的机制及其生理后果，并给出关键对象的名称和定量结果。"
 examples_zh:
   - "帮我按 Molecular Cell 的 Summary 要求写一段 150 词内的摘要，点明机制和定量结果"
   - "我的摘要像方法回顾，没讲清分子机制，按 Molecular Cell 的口味重写一下"
+examples_ar:
+  - "استخدم ملخص Molecular Cell لهذه المهمة"
+  - "ساعدني في تطبيق ملخص Molecular Cell على مشروعي الحالي"
 ---
 
 # Summary / Abstract (molcell-summary)

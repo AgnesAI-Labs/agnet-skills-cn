@@ -1,5 +1,6 @@
 ---
 name: "stoc-writing-style"
+name_ar: "أسلوب كتابة STOC"
 description: >-
   Use when drafting or revising a STOC (ACM Symposium on Theory of Computing) paper — the theorem-forward first page, informal/formal statement pairing, the technical-overview section that carries acceptance, notation economy for a cross-area committee, and prose that survives the twelve guaranteed pages.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - stoc
   - style
@@ -15,10 +17,14 @@ examples:
   - Use stoc writing style for this task
   - Help me apply stoc writing style to my current project
 name_zh: "STOC 写作规范"
+description_ar: "استخدمه عند صياغة أو تنقيح ورقة STOC (ACM Symposium on Theory of Computing) — الصفحة الأولى التي تتقدّم بالمبرهنة، واقتران الصياغة غير الرسمية/الرسمية، وقسم النظرة التقنية الذي يحمل القبول، واقتصاد الترميز للجنة عابرة للمجالات، ونثرًا يصمد في الصفحات الاثنتي عشرة المضمونة."
 description_zh: "撰写或修改 STOC（ACM 计算理论研讨会）论文写作：首屏即呈现定理，非正式表述与正式定理成对出现，用技术概述节承载录用关键，为跨领域委员会控制符号量，并让行文在 12 页保证阅读窗口内成立。"
 examples_zh:
   - "帮我改这篇 STOC 稿件的开头，让定理和贡献在第一页就立住"
   - "按 STOC 的阅读习惯调整技术概述和符号，让非本方向的程序委员也能看懂"
+examples_ar:
+  - "استخدم أسلوب كتابة STOC لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب كتابة STOC على مشروعي الحالي"
 ---
 
 # STOC Writing Style

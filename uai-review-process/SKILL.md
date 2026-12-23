@@ -1,5 +1,6 @@
 ---
 name: "uai-review-process"
+name_ar: "عملية مراجعة UAI"
 description: >-
   Use when reasoning about UAI peer review on OpenReview, including bidding, double-blind evaluation against the correctness, novelty, backing, and clarity criteria, the author-response window, the reviewer-and-area-chair discussion that follows it, decision timing, spotlight versus poster outcomes, and PMLR publication of accepted papers.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - uai
   - review
@@ -16,10 +18,14 @@ examples:
   - Use uai review process for this task
   - Help me apply uai review process to my current project
 name_zh: "UAI 审稿流程"
+description_ar: "يُستخدم عند التفكير في مراجعة الأقران لـ UAI على OpenReview، بما يشمل التصويت والمزايدة والتقييم المزدوج الإخفاء وفق معايير الصحة والحداثة والدعم والوضوح ونافذة ردود المؤلفين ونقاش المراجعين ورؤساء الجلسات بعده وتوقيت القرار ونتائج العرض المميز مقابل الملصق ونشر الأوراق المقبولة في PMLR."
 description_zh: "梳理 UAI 在 OpenReview 上的审稿机制：bidding、按正确性/新颖性/证据支撑/清晰度四项标准的双盲评审、作者答复窗口、随后审稿人与领域主席的讨论、出结果时间、spotlight 与 poster 的区别，以及录用论文的 PMLR 出版安排。"
 examples_zh:
   - "UAI 从投稿到出结果大概是什么流程，作者答复之后还有哪些环节？"
   - "UAI 的 spotlight 和 poster 有什么区别，什么时候能知道自己的录用类型？"
+examples_ar:
+  - "استخدم عملية مراجعة UAI لهذه المهمة"
+  - "ساعدني في تطبيق عملية مراجعة UAI على مشروعي الحالي"
 ---
 
 # UAI Review Process

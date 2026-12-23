@@ -1,5 +1,6 @@
 ---
 name: "wp-review-process"
+name_ar: "عملية مراجعة World Politics"
 description: >-
   Use to understand how World Politics evaluates a manuscript — triple-blind review with author anonymity preserved through the editorial decision, at least two non-Princeton reviewers and often an editor, a roughly four-month decision target, scope screening, and the APSA human-subjects requirement. Sets expectations and shapes the paper to survive review; it does not contact editors.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - wp
   - review
@@ -16,10 +18,14 @@ examples:
   - Use wp review process for this task
   - Help me apply wp review process to my current project
 name_zh: "《World Politics》审稿流程"
+description_ar: "يُستخدم لفهم كيفية تقييم World Politics للمخطوطة — مراجعة ثلاثية التعمية مع الحفاظ على سرية المؤلف حتى القرار التحريري، ومُراجعَين اثنين على الأقل من خارج Princeton وغالبًا محرر، وهدف قرار بنحو أربعة أشهر، فحص النطاق، ومتطلب APSA لحماية المشاركين في البحوث البشرية. يضبط التوقعات ويصوغ الورقة لتجتاز المراجعة؛ ولا يتواصل مع المحررين."
 description_zh: "解释《World Politics》的三盲评审如何运作：至少两位非普林斯顿审稿人加编辑、约四个月决定周期、范围初审和 APSA 人类受试者要求，帮助作者预期并规避常见失败点。"
 examples_zh:
   - "World Politics 的三盲评审是怎么运作的？投前帮我对照范围和方法标准自测"
   - "帮我理解世界政治的决定信，并确认稿子是否需要 APSA 人类受试者声明"
+examples_ar:
+  - "استخدم عملية مراجعة World Politics لهذه المهمة"
+  - "ساعدني في تطبيق عملية مراجعة World Politics على مشروعي الحالي"
 ---
 
 # Review Process (wp-review-process)

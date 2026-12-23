@@ -1,5 +1,6 @@
 ---
 name: api-tester
+name_ar: "اختبار API"
 description: >-
   Test REST and GraphQL API endpoints with structured assertions and reporting.
   Use when a user asks to test an API, hit an endpoint, check if an API works,
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - api
   - testing
@@ -22,11 +24,15 @@ examples:
   - Use api tester for this task
   - Help me apply api tester to my current project
 name_zh: "API 接口测试"
+description_ar: "يختبر نقاط نهاية REST وGraphQL API بتوكيدات وتقارير منظمة. يُستخدم عندما يطلب المستخدم اختبار API أو الاتصال بنقطة نهاية أو التحقق من عمل API أو التحقق من صحة استجابة أو تصحيح استدعاء API أو اختبار تدفقات المصادقة أو التحقق من عقود API. يدعم GET وPOST وPUT وPATCH وDELETE مع الترويسات والجسم والمصادقة والتحقق من الاستجابة."
 description_zh: >-
   发送 HTTP 请求测试 REST 和 GraphQL 端点，校验状态码、响应头和返回内容，支持鉴权、自定义请求体与结构化断言，适合调试接口调用和验证接口契约。
 examples_zh:
   - "帮我调一下这个创建订单的接口，看看返回 401 是不是 token 有问题"
   - "测试一下登录接口的完整 CRUD 流程，并逐项校验响应字段"
+examples_ar:
+  - "استخدم اختبار API لهذه المهمة"
+  - "ساعدني في تطبيق اختبار API على مشروعي الحالي"
 ---
 
 # API Tester

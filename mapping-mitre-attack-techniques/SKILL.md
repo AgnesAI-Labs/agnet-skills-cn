@@ -1,5 +1,6 @@
 ---
 name: "mapping-mitre-attack-techniques"
+name_ar: "مطابقة تقنيات MITRE ATT&CK"
 description: >-
   'Maps observed adversary behaviors, security alerts, and detection rules to MITRE ATT&CK techniques and sub-techniques to quantify detection coverage and guide control prioritization. Use when building an ATT&CK-based coverage heatmap, tagging SIEM alerts with technique IDs, aligning security controls to adversary playbooks, or reporting threat exposure to executives. Activates for requests involving ATT&CK Navigator, Sigma rules, MITRE D3FEND, or coverage gap analysis. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - mitre
   - attack
@@ -16,10 +18,14 @@ examples:
   - Use mapping mitre attack techniques for this task
   - Help me apply mapping mitre attack techniques to my current project
 name_zh: "MITRE ATT&CK 技术映射"
+description_ar: "يطابق سلوكيات الخصوم المرصودة وتنبيهات الأمان وقواعد الكشف مع تقنيات MITRE ATT&CK وتقنياتها الفرعية لقياس تغطية الكشف وتوجيه أولوية الضوابط. استخدمه عند بناء خريطة حرارية للتغطية قائمة على ATT&CK، أو وسم تنبيهات SIEM بمعرّفات التقنيات، أو مواءمة الضوابط الأمنية مع أدلة تشغيل الخصوم، أو إبلاغ الإدارة عن التعرض للتهديدات. يُفعَّل للطلبات المتعلقة بـ ATT&CK Navigator أو قواعد Sigma أو MITRE D3FEND أو تحليل فجوات التغطية."
 description_zh: "把观测到的对手行为、安全告警和检测规则映射到 MITRE ATT&CK 技术与子技术，生成 ATT&CK Navigator 覆盖热力图、给 Sigma 规则和 SIEM 用例打技术标签，并量化检测覆盖缺口。"
 examples_zh:
   - "给现有 Splunk 检测规则打上 MITRE ATT&CK 技术编号并生成覆盖热力图"
   - "用 ATT&CK Navigator 分析我们检测覆盖缺口，对照本行业常见攻击组织排序"
+examples_ar:
+  - "استخدم مطابقة تقنيات MITRE ATT&CK لهذه المهمة"
+  - "ساعدني في تطبيق مطابقة تقنيات MITRE ATT&CK على مشروعي الحالي"
 ---
 # Mapping MITRE ATT&CK Techniques
 

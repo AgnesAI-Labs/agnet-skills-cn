@@ -7,11 +7,18 @@ description_zh: >-
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+description_ar: "قائمة تحقق شاملة لمراجعة الشيفرة في طلبات السحب."
+name_ar: "مساعد مراجعة الشيفرة بالذكاء الاصطناعي"
+category_name_ar: "أدوات المطوّرين"
 sort: 1
 examples_zh:
   - 审查一下这个 PR 的改动
   - 帮我看看这段代码有没有问题
   - 按清单过一遍这次提交
+examples_ar:
+  - "راجع التغييرات في طلب السحب هذا"
+  - "تحقّق من وجود مشكلات في هذه الشيفرة"
+  - "راجع هذا الإيداع وفق قائمة التحقق لدينا"
 examples:
   - Review the changes in this PR
   - Check this code for issues

@@ -1,5 +1,6 @@
 ---
 name: "pldi-related-work"
+name_ar: "الأعمال ذات الصلة في PLDI"
 description: >-
   Use when positioning a PLDI paper against the SIGPLAN family and systems neighbors — stating technical deltas per cited line, covering the last few PLDI/POPL/OOPSLA/ICFP cycles, citing PACMPL-era papers in journal form, and verifying every venue attribution on dblp before it ships.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - pldi
   - related
@@ -16,10 +18,14 @@ examples:
   - Use pldi related work for this task
   - Help me apply pldi related work to my current project
 name_zh: "PLDI 相关工作"
+description_ar: "استخدمه عند وضع ورقة PLDI مقابل عائلة SIGPLAN والأنظمة المجاورة — بيان الفروق التقنية لكل عمل مستشهد به، وتغطية دورات PLDI/POPL/OOPSLA/ICFP الأخيرة، والاستشهاد بأوراق عصر PACMPL بصيغة دورية، والتحقق من كل نسبة جهة على dblp قبل النشر."
 description_zh: "为 PLDI 论文做相关工作定位：针对 PLDI/POPL/OOPSLA/ICFP 近几届工作和系统邻居逐条写出技术差异，按 PACMPL 期刊形式引用同期论文，并在定稿前用 dblp 核实每条会议归属。"
 examples_zh:
   - "帮我把 PLDI 论文的相关工作改写成每条引用都带机制差异的段落"
   - "检查我的 PLDI 参考文献是否按 PACMPL 期刊形式著录并在 dblp 上核实"
+examples_ar:
+  - "استخدم الأعمال ذات الصلة في PLDI لهذه المهمة"
+  - "ساعدني في تطبيق الأعمال ذات الصلة في PLDI على مشروعي الحالي"
 ---
 
 # PLDI Related Work

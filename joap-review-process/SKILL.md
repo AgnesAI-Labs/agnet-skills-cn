@@ -1,5 +1,6 @@
 ---
 name: "joap-review-process"
+name_ar: "عملية المراجعة — JAP"
 description: >-
   Use when you need to understand how the Journal of Applied Psychology (JAP) evaluates a manuscript — masked (anonymized) peer review, the action-editor model, the dual gate of theoretical contribution and measurement/design rigor, and common desk-reject patterns. Use when stress-testing a paper before submission or interpreting a decision letter. Sets expectations and shapes the paper to survive review; it does not contact editors.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - joap
   - review
@@ -16,10 +18,14 @@ examples:
   - Use joap review process for this task
   - Help me apply joap review process to my current project
 name_zh: "《Journal of Applied Psychology》审稿流程"
+description_ar: "استخدمها عندما تحتاج إلى فهم كيفية تقييم Journal of Applied Psychology (JAP) للمخطوطة — مراجعة أقران مخفية (مجهولة الهوية)، ونموذج محرر الإجراءات، والعتبة المزدوجة للمساهمة النظرية وصرامة القياس/التصميم، وأنماط الرفض المكتبي الشائعة. استخدمها عند اختبار ورقة قبل التقديم أو تفسير خطاب قرار. تضبط التوقعات وتشكّل الورقة لتصمد في المراجعة؛ ولا تتواصل مع المحررين."
 description_zh: "弄清《Journal of Applied Psychology》（JAP）如何评审稿件：匿名同行评审、行动编辑模式、理论贡献与测量/设计严谨性双重关卡，以及常见的直接拒稿模式，适合投稿前压力测试或解读决定信。"
 examples_zh:
   - "投稿前想了解 JAP 常见的直接拒稿原因有哪些，帮我对照自查"
   - "JAP 的行动编辑和匿名审稿人各扮演什么角色，决定信该怎么读？"
+examples_ar:
+  - "استخدم عملية المراجعة — JAP لهذه المهمة"
+  - "ساعدني في تطبيق عملية المراجعة — JAP على مشروعي الحالي"
 ---
 
 # Review Process (joap-review-process)

@@ -1,5 +1,6 @@
 ---
 name: dagger
+name_ar: "Dagger"
 description: >-
   Write CI/CD pipelines as code with Dagger — portable, cacheable,
   container-based pipelines that run locally and in any CI system. Use when
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - ci-cd
   - containers
@@ -24,11 +26,15 @@ examples:
   - Use dagger for this task
   - Help me apply dagger to my current project
 name_zh: "Dagger CI/CD 流水线"
+description_ar: "اكتب خطوط CI/CD ككود باستخدام Dagger — خطوط محمولة وقابلة للتخزين المؤقت وقائمة على الحاويات تعمل محلياً وفي أي نظام CI. استخدمه عندما يطلب أحد «اكتب خط CI بلغة TypeScript»، «CI/CD محمول»، «شغّل GitHub Actions محلياً»، «خط أنابيب Dagger»، «CI ككود»، «خط بناء محوّل إلى حاويات»، أو «اختبر CI الخاص بي محلياً قبل الدفع». يغطي Dagger SDK ‏(TypeScript/Python)، وتأليف الخط، والتخزين المؤقت، والأسرار، والبناء متعدد المراحل."
 description_zh: >-
   用 Dagger 以 TypeScript、Python 或 Go 编写容器化的 CI/CD 流水线，在本地和 GitHub Actions、GitLab CI、Jenkins 中行为一致，支持完整缓存、密钥管理和多阶段构建。
 examples_zh:
   - "用 Dagger 的 TypeScript SDK 给这个仓库写一条可本地运行的 CI 流水线"
   - "帮我把现有的 GitHub Actions YAML 改写成 Dagger 流水线，推之前先在本地测一遍"
+examples_ar:
+  - "استخدم Dagger لهذه المهمة"
+  - "ساعدني في تطبيق Dagger على مشروعي الحالي"
 ---
 
 # Dagger

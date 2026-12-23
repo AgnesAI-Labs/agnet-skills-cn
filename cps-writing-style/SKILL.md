@@ -1,5 +1,6 @@
 ---
 name: "cps-writing-style"
+name_ar: "أسلوب كتابة CPS"
 description: >-
   Use when drafting or polishing the prose of a Comparative Political Studies (CPS) manuscript so it reaches comparativists, fits the 11,000-word limit, and follows CPS house formatting. Improves writing and formatting; it does not change the analysis.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cps
   - style
@@ -15,10 +17,14 @@ examples:
   - Use cps writing style for this task
   - Help me apply cps writing style to my current project
 name_zh: "《Comparative Political Studies》写作规范"
+description_ar: "استخدمه عند صياغة أو تلميع نثر مخطوطة Comparative Political Studies (CPS) بحيث تصل إلى المقارنين وتناسب حد 11,000 كلمة وتتبع تنسيق CPS الداخلي. يحسّن الكتابة والتنسيق؛ ولا يغيّر التحليل."
 description_zh: "按 CPS 体例打磨稿件行文，让不同区域的比较政治学者都能看懂论证与比较杠杆，控制 11,000 词上限，遵循 APA 作者-年份引用和 150 词非结构化摘要等 SAGE 格式。"
 examples_zh:
   - "帮我把 CPS 稿子压到 11,000 词以内并改成 APA 作者-年份引用"
   - "按比较政治学读者能读懂的写法重写 CPS 论文引言和摘要"
+examples_ar:
+  - "استخدم أسلوب كتابة CPS لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب كتابة CPS على مشروعي الحالي"
 ---
 
 # Writing Style (cps-writing-style)

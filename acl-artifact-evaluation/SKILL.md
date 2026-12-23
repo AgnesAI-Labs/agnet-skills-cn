@@ -1,5 +1,6 @@
 ---
 name: "acl-artifact-evaluation"
+name_ar: "تقييم مخرجات ACL"
 description: >-
   Use when packaging code, datasets, prompts, model outputs, or annotation materials for an ACL submission under ACL Rolling Review, covering anonymized supplement archives, scientific-artifact items of the Responsible NLP checklist, licensing and intended-use documentation, data statements, and post-acceptance public release.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - acl
   - artifact
@@ -16,10 +18,14 @@ examples:
   - Use acl artifact evaluation for this task
   - Help me apply acl artifact evaluation to my current project
 name_zh: "ACL 产物评估"
+description_ar: "يُستخدم عند تغليف الشيفرة أو مجموعات البيانات أو المطالبات (prompts) أو مخرجات النماذج أو مواد التعليق التوضيحي لتقديم إلى ACL ضمن ACL Rolling Review، ويغطي أرشيفات الملاحق المجهولة، وعناصر المخرجات العلمية في قائمة Responsible NLP، وتوثيق التراخيص والاستخدام المقصود، وبيانات البيانات (data statements)، والإصدار العام بعد القبول."
 description_zh: "为 ACL Rolling Review 稿件打包代码、数据、提示词、模型输出或标注材料：整理匿名补充归档、Responsible NLP 清单的科研制品条目、许可说明及数据声明，并规划录用后公开。ACL 无单独 artifact badge，制品审查并入补充材料与清单评审。"
 examples_zh:
   - "投 ARR 时我的代码和数据集要怎么匿名打包，Responsible NLP 清单 B 节怎么填？"
   - "帮我给这篇 ACL 论文补数据声明和许可说明，规划录用后的公开发布"
+examples_ar:
+  - "استخدم تقييم مخرجات ACL لهذه المهمة"
+  - "ساعدني في تطبيق تقييم مخرجات ACL على مشروعي الحالي"
 ---
 
 # ACL Artifact Evaluation

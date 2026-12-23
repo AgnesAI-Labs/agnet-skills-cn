@@ -1,5 +1,6 @@
 ---
 name: "socc-workflow"
+name_ar: "سير عمل SoCC"
 description: >-
   Use when planning an ACM SoCC project timeline from venue fit through the two-round abstract+paper deadlines, the rebuttal, notification, camera-ready, and presentation, with backward-planning offsets for a cloud-systems measurement paper and honest handling of the two-rounds-per-year cadence and the no-cross-round-resubmission rule.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - socc
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use socc workflow for this task
   - Help me apply socc workflow to my current project
 name_zh: "ACM SoCC 项目流程"
+description_ar: "استخدمه عند تخطيط الجدول الزمني لمشروع ACM SoCC من ملاءمة المنفذ عبر موعدي الملخص والورقة في جولتين، والرد، والإشعار، والنسخة النهائية، والعرض، مع إزاحات تخطيط عكسي لورقة قياس أنظمة السحابة، والتعامل الصادق مع إيقاع الجولتين سنويًا وقاعدة عدم إعادة التقديم عبر الجولات."
 description_zh: "规划 SoCC 投稿项目的时间线，从会议匹配到每年两轮的摘要与全文截止、作者答复、录用通知、最终版和会议报告，给出云系统测量论文的倒排节点，并提醒禁止跨轮重投的规则。"
 examples_zh:
   - "帮我按 SoCC 两轮的时间表倒排这篇论文的投稿计划"
   - "SoCC 被拒后能不能下一轮再投，帮我看看项目节奏怎么安排"
+examples_ar:
+  - "استخدم سير عمل SoCC لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل SoCC على مشروعي الحالي"
 ---
 
 # SoCC Workflow

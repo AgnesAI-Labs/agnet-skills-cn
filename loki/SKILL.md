@@ -1,5 +1,6 @@
 ---
 name: loki
+name_ar: "Loki"
 description: >-
   Loki is a horizontally scalable log aggregation system built by Grafana Labs.
   Unlike traditional log platforms that index the full text of every log line,
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - logging
   - observability
@@ -22,11 +24,15 @@ examples:
   - Use loki for this task
   - Help me apply loki to my current project
 name_zh: "Grafana Loki 日志聚合"
+description_ar: "Loki هو نظام تجميع سجلات قابل للتوسع أفقيًا من تطوير Grafana Labs. بخلاف منصات السجلات التقليدية التي تفهرس النص الكامل لكل سطر سجل، يفهرس Loki تسميات البيانات الوصفية فقط، مما يجعله أقل تكلفة بكثير في التشغيل. استخدمه عندما يُطلب «إعداد Loki» أو «إرسال سجلات Docker إلى Loki» أو «كتابة استعلام LogQL» أو «استبدال Promtail بـ Alloy» أو «عرض السجلات في Grafana»."
 description_zh: >-
   使用 Grafana Labs 的水平扩展日志聚合系统 Loki，部署单节点 Docker 环境、用 Grafana Alloy 采集日志、编写 LogQL 查询并接入 Grafana。
 examples_zh:
   - "用 Docker Compose 搭一套 Loki 和 Alloy，把容器日志收进来"
   - "帮我写一条 LogQL 查询，找出报错最多的服务"
+examples_ar:
+  - "استخدم Loki لهذه المهمة"
+  - "ساعدني في تطبيق Loki على مشروعي الحالي"
 ---
 
 # Loki

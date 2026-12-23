@@ -1,5 +1,6 @@
 ---
 name: "aeri-theory-model"
+name_ar: "النموذج النظري AER: Insights"
 description: >-
   Use when a model — a full theory paper's argument or the structural/conceptual scaffolding behind an empirical AER: Insights short-format manuscript — needs to be made minimal, so it carries the single insight in a few pages. Keeps only what the insight requires; it does not develop a general framework.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - aeri
   - theory
@@ -16,10 +18,14 @@ examples:
   - Use aeri theory model for this task
   - Help me apply aeri theory model to my current project
 name_zh: "《American Economic Review: Insights》理论模型"
+description_ar: "يُستخدم عندما يحتاج نموذج — حجة ورقة نظرية كاملة أو البنية البنيوية/المفاهيمية خلف مخطوطة تجريبية قصيرة الصيغة في AER: Insights — إلى أن يصبح أدنى حد، بحيث يحمل الفكرة الوحيدة في بضع صفحات. يُبقي فقط ما تتطلبه الفكرة؛ ولا يطوّر إطارًا عامًا."
 description_zh: "把《American Economic Review: Insights》（AER: Insights）短稿的理论模型压缩到最小：只保留支撑单一洞见的设定、关键结果与直觉，删去一般性拓展并将稳健性放入补充附录，避免机器过重。"
 examples_zh:
   - "审稿人说这个模型太复杂，帮我按 AER Insights 的口味精简成只讲一个洞见"
   - "理论部分占了太多篇幅，怎样保留主定理的同时把扩展挪进附录？"
+examples_ar:
+  - "استخدم النموذج النظري AER: Insights لهذه المهمة"
+  - "ساعدني في تطبيق النموذج النظري AER: Insights على مشروعي الحالي"
 ---
 
 # Theory / Model — Minimal to Carry One Insight (aeri-theory-model)

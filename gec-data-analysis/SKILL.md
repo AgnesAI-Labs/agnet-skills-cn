@@ -1,5 +1,6 @@
 ---
 name: "gec-data-analysis"
+name_ar: "تحليل البيانات لمجلة GEC"
 description: >-
   Use when executing and reporting the analysis for a Global Environmental Change (GEC) manuscript so it survives expert, interdisciplinary review — honest uncertainty, robustness, and triangulation appropriate to quantitative, qualitative, or mixed-methods work. Guides analysis norms; it does not fabricate results.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - gec
   - data
@@ -16,10 +18,14 @@ examples:
   - Use gec data analysis for this task
   - Help me apply gec data analysis to my current project
 name_zh: "《Global Environmental Change》数据分析"
+description_ar: "يُستخدم عند تنفيذ وتقرير التحليل لمخطوطة Global Environmental Change (GEC) بحيث ينجح في المراجعة الخبيرة متعددة التخصصات — عدم يقين صادق، ومتانة، وتثليث مناسب للعمل الكمي أو النوعي أو المختلط. يرشد إلى معايير التحليل؛ ولا يختلق النتائج."
 description_zh: "按 Global Environmental Change 的跨学科审稿标准执行和报告分析，覆盖定量、定性与混合方法，强调诚实的不确定性、稳健性、异质性检验与方法三角互证。"
 examples_zh:
   - "我的 GEC 混合方法论文里定量和定性结果对不上，怎么分析和呈现？"
   - "审稿人要求 Global Environmental Change 稿件补充稳健性检验，帮我设计方案"
+examples_ar:
+  - "استخدم تحليل البيانات لمجلة GEC لهذه المهمة"
+  - "ساعدني في تطبيق تحليل البيانات لمجلة GEC على مشروعي الحالي"
 ---
 
 # Data Analysis (gec-data-analysis)

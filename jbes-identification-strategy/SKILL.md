@@ -1,5 +1,6 @@
 ---
 name: "jbes-identification-strategy"
+name_ar: "استراتيجية التحديد — JBES"
 description: >-
   Use when the methodological core of a Journal of Business & Economic Statistics (JBES) paper is the bottleneck — assumptions, regularity conditions, asymptotic theory, and Monte Carlo design for a new estimator, test, or algorithm. Stress-tests the method's validity, not a causal design.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jbes
   - identification
@@ -16,10 +18,14 @@ examples:
   - Use jbes identification strategy for this task
   - Help me apply jbes identification strategy to my current project
 name_zh: "《Journal of Business & Economic Statistics》识别策略"
+description_ar: "استخدمها عندما يكون المنهج الأساسي لورقة في Journal of Business & Economic Statistics (JBES) هو العقبة — الافتراضات وشروط الانتظام والنظرية المقاربة وتصميم Monte Carlo لمقدّر أو اختبار أو خوارزمية جديدة. تختبر صلاحية الطريقة، لا تصميمًا سببيًا."
 description_zh: "压力测试《Journal of Business & Economic Statistics》（JBES）新估计量、检验或算法的方法有效性：假设与正则条件、渐近理论以及蒙特卡洛设计，确保方法在何处成立、何处失效都有说明。"
 examples_zh:
   - "我的 JBES 新估计量还没写清正则条件和渐近分布，帮我补全理论验证"
   - "帮我设计蒙特卡洛模拟，检验这个 JBES 方法在什么条件下会失效"
+examples_ar:
+  - "استخدم استراتيجية التحديد — JBES لهذه المهمة"
+  - "ساعدني في تطبيق استراتيجية التحديد — JBES على مشروعي الحالي"
 ---
 
 # Method Validity & Asymptotics (jbes-identification-strategy)

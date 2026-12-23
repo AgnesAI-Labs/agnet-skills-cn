@@ -1,5 +1,6 @@
 ---
 name: react-native-reanimated
+name_ar: "React Native Reanimated"
 description: >-
   React Native Reanimated is an animation library for React Native that runs
   animations on the UI thread through worklets and shared values, so they stay
@@ -15,6 +16,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - react-native
   - animation
@@ -25,11 +27,15 @@ examples:
   - Use react native reanimated for this task
   - Help me apply react native reanimated to my current project
 name_zh: "React Native Reanimated 动画"
+description_ar: "React Native Reanimated مكتبة رسوم متحركة لـ React Native تشغّل الرسوم على خيط واجهة المستخدم عبر worklets وshared values، فتظل سلسة بينما خيط JavaScript مشغول. استخدمها عندما يُطلب «تحريك الرسوم في React Native»، أو «Reanimated»، أو «رسوم جوال سلسة»، أو «رسوم الإيماءات»، أو «انتقالات العناصر المشتركة»، أو «رسوم React Native بمعدل 60fps»، أو الترقية من Reanimated 3 إلى 4. تغطي Reanimated 4: worklets، وshared values، ورسوم التخطيط، وانتقالات CSS، والإيماءات، والرسوم المدفوعة بالتمرير."
 description_zh: >-
   React Native Reanimated 动画库，通过 worklets 和共享值在 UI 线程运行动画，覆盖 Reanimated 4 的布局动画、CSS 过渡、手势动画和滚动驱动效果。
 examples_zh:
   - "用 Reanimated 4 实现一个滚动时渐变的头部视差效果"
   - "这个列表项的布局动画用 Reanimated 写，要保持 60fps"
+examples_ar:
+  - "استخدم React Native Reanimated لهذه المهمة"
+  - "ساعدني في تطبيق React Native Reanimated على مشروعي الحالي"
 ---
 
 # React Native Reanimated

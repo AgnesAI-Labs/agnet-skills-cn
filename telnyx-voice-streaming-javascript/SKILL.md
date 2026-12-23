@@ -1,5 +1,6 @@
 ---
 name: "telnyx-voice-streaming-javascript"
+name_ar: "بث الصوت — JavaScript SDK"
 description: >-
   Stream call audio in real-time, fork media to external destinations, and transcribe speech live. Use for real-time analytics and AI integrations. This skill provides JavaScript SDK examples.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - voice
@@ -17,10 +19,14 @@ examples:
   - Use telnyx voice streaming javascript for this task
   - Help me apply telnyx voice streaming javascript to my current project
 name_zh: "Telnyx 语音流媒体（JavaScript）"
+description_ar: "ابثّ صوت المكالمة في الوقت الفعلي، وفرّع الوسائط إلى وجهات خارجية، وفرّغ الكلام مباشرة. استخدمه للتحليلات الفورية وتكاملات الذكاء الاصطناعي. توفّر هذه المهارة أمثلة JavaScript SDK."
 description_zh: "JavaScript 项目接入 Telnyx 实时语音流，订阅通话音频、将媒体 fork 到外部目标并获取实时转写结果，用于分析和 AI 集成。"
 examples_zh:
   - "用 JavaScript 订阅呼叫音频流并实时转写"
   - "Node.js 里怎么把媒体 fork 到外部目标做实时分析"
+examples_ar:
+  - "استخدم بث الصوت — JavaScript SDK لهذه المهمة"
+  - "ساعدني في تطبيق بث الصوت — JavaScript SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

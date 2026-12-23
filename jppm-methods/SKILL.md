@@ -1,5 +1,6 @@
 ---
 name: "jppm-methods"
+name_ar: "المنهجية في JPP&M"
 description: >-
   Use when choosing and designing the evidence for a Journal of Public Policy & Marketing (JPP&M) manuscript — experiments with policy-realistic stimuli, quasi-experimental policy evaluation (DiD, RDD, synthetic control), surveys, field data, or meta-analysis. Designs the studies; it does not estimate them (jppm-data-analysis).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jppm
   - methods
@@ -15,10 +17,14 @@ examples:
   - Use jppm methods for this task
   - Help me apply jppm methods to my current project
 name_zh: "《Journal of Public Policy & Marketing》研究设计"
+description_ar: "استخدم هذه المهارة عند اختيار وتصميم الأدلة لمخطوطة في Journal of Public Policy & Marketing (JPP&M) — التجارب بمثيرات واقعية من حيث السياسة العامة، وتقييم السياسات شبه التجريبي (DiD، RDD، التحكم التوليفي)، والاستقصاءات، وبيانات الميدان، أو التحليل البعدي. تصمم الدراسات؛ ولا تقدّرها (jppm-data-analysis)."
 description_zh: "为 JPP&M 稿件选择和设计证据方案：政策情境写实的实验、DiD/RDD/合成控制等准实验评估、调查、田野数据或元分析，强调刺激材料与样本要贴合真实政策。负责研究设计，不负责估计结果。"
 examples_zh:
   - "我的标签披露实验刺激物太理想化，帮我改成政策真能实施的样子"
   - "这项政策刚落地，帮我设计一个可行的准实验评估方案投 JPP&M"
+examples_ar:
+  - "استخدم المنهجية في JPP&M لهذه المهمة"
+  - "ساعدني في تطبيق المنهجية في JPP&M على مشروعي الحالي"
 ---
 
 # Methods & Evaluation Design (jppm-methods)

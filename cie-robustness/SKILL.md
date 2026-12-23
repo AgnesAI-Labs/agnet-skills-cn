@@ -1,5 +1,6 @@
 ---
 name: "cie-robustness"
+name_ar: "المتانة في CIE"
 description: >-
   Use when building or auditing the robustness section of a 《中国工业经济》 (China Industrial Economics) manuscript — the journal's signature "arms race." Drives an exhaustive checklist: alternative measures, dropping competing policies, PSM-DID, changing windows/samples, placebo, winsorizing, and explicitly ruling out alternative explanations. Doing this thoroughly is the norm, not the exception.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cie
   - robustness
@@ -15,10 +17,14 @@ examples:
   - Use cie robustness for this task
   - Help me apply cie robustness to my current project
 name_zh: "《中国工业经济》稳健性检验"
+description_ar: "تُستخدم عند بناء أو تدقيق قسم المتانة لمخطوطة 《中国工业经济》(China Industrial Economics) — «سباق التسليح» المميز للمجلة. يقود قائمة تحقق شاملة: مقاييس بديلة، إسقاط السياسات المتنافسة، PSM-DID، تغيير النوافذ/العينات، placebo، winsorizing، واستبعاد صريح للتفسيرات البديلة. إتمام ذلك شاملًا هو القاعدة لا الاستثناء."
 description_zh: "为《中国工业经济》稿件搭建该刊招牌式的稳健性「军备竞赛」清单：替换变量度量、剔除竞争性政策、调整样本窗口、PSM-DID、安慰剂、缩尾处理，并逐条排除竞争性解释。"
 examples_zh:
   - "帮我按中国工业经济的稳健性清单逐项检查我的 DID 稿子还缺哪些检验"
   - "审稿人要求再补稳健性，帮我设计替换度量、剔除同期政策和安慰剂检验"
+examples_ar:
+  - "استخدم المتانة في CIE لهذه المهمة"
+  - "ساعدني في تطبيق المتانة في CIE على مشروعي الحالي"
 ---
 
 # 稳健性"军备竞赛"（cie-robustness）

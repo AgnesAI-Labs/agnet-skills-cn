@@ -1,5 +1,6 @@
 ---
 name: "aejmac-writing-style"
+name_ar: "أسلوب الكتابة AEJ: Macro"
 description: >-
   Use when revising prose, the abstract, or the introduction of an American Economic Journal: Macroeconomics (AEJ: Macro) manuscript for AEA house style and the broad-interest macro arc. Late-stage polish on framing and clarity; it does not fix identification, the model, or exhibits.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - aejmac
   - style
@@ -15,10 +17,14 @@ examples:
   - Use aejmac writing style for this task
   - Help me apply aejmac writing style to my current project
 name_zh: "《American Economic Journal: Macroeconomics》写作规范"
+description_ar: "يُستخدم عند مراجعة نثر أو ملخص أو مقدمة مخطوطة American Economic Journal: Macroeconomics (AEJ: Macro) لتوافق أسلوب AEA الداخلي والقوس السردي للاقتصاد الكلي ذي الاهتمام الواسع. صقل متأخر للتأطير والوضوح؛ ولا يصلح التعريف أو النموذج أو المعروضات."
 description_zh: "按 AEA 文风和广泛兴趣宏观的行文弧线修订 AEJ: Macro 稿件的摘要与引言：先用一般宏观经济学家能懂的语言提出问题和核心数量，再展开 DSGE 符号或 SVAR 方法，并遵守不超过 100 词的摘要限制。"
 examples_zh:
   - "帮我重写 AEJ Macro 引言，先讲清宏观问题再上模型符号"
   - "我的摘要超过 100 词了，怎么压缩又不丢核心数量？"
+examples_ar:
+  - "استخدم أسلوب الكتابة AEJ: Macro لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب الكتابة AEJ: Macro على مشروعي الحالي"
 ---
 
 # Writing Style (aejmac-writing-style)

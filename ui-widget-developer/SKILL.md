@@ -1,6 +1,8 @@
 ---
 name: ui-widget-developer
+name_ar: "مطوّر عناصر واجهة MCP"
 name_zh: "Copilot UI 挂件"
+description_ar: "ابنِ خوادم MCP لـ Copilot Chat باستخدام OpenAI Apps SDK أو دعم عرض عناصر واجهة MCP Apps SDK (بأي لغة). استخدم هذه المهارة عند: إنشاء خوادم MCP تتكامل مع الوكلاء التعريفيين لـ M365 Copilot؛ بناء عناصر واجهة تفاعلية غنية (React + Fluent UI) تُعرض في Copilot Chat؛ تنفيذ أدوات تُعيد structuredContent لعرض العنصر؛ تكييف خادم MCP موجود لدعم عرض عناصر Copilot؛ إعداد devtunnels لكشف خادم MCP المحلي على localhost؛ إعداد ملفات mcpPlugin.json مع وقت تشغيل RemoteMCPServer. لا تستخدم هذه المهارة لتطوير الوكلاء العام (الهياكل والبيانات والنشر) — استخدم declarative-agent-developer بدلاً منها. هذه المهارة فقط لتطوير خادم MCP + العنصر. المحفّزات: «خادم MCP لـ Copilot»، «OpenAI Apps SDK»، «عنصر Copilot»، «structuredContent»، «إضافة MCP»، «devtunnels MCP»، «تطبيق OAI»، «عرض العنصر»، «عنصر واجهة المستخدم»."
 description: |-
   Build MCP servers for Copilot Chat using the OpenAI Apps SDK or MCP Apps SDK widget rendering support (any language). Use this skill when:
   - Creating MCP servers that integrate with M365 Copilot declarative agents
@@ -15,12 +17,16 @@ description_zh: "用 OpenAI Apps SDK 或 MCP Apps SDK 的挂件渲染能力为 C
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 examples:
   - "Build a widget for our MCP tool"
   - "Expose localhost via a devtunnel"
 examples_zh:
   - "给我们的 MCP 工具做个挂件 UI"
   - "用 devtunnel 把本地服务暴露出去"
+examples_ar:
+  - "ابنِ عنصر واجهة لأداة MCP لدينا"
+  - "اكشف localhost عبر devtunnel"
 author: Microsoft
 version: 1.0.0
 tags:

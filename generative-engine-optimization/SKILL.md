@@ -1,5 +1,6 @@
 ---
 name: generative-engine-optimization
+name_ar: "تحسين محركات التوليد"
 description: >-
   Audits and improves how a website is found and cited by AI answer engines
   (Google AI Overviews and AI Mode, ChatGPT search, Perplexity, Claude,
@@ -15,6 +16,7 @@ license: Apache-2.0
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - geo
   - ai-search
@@ -25,11 +27,15 @@ examples:
   - Use generative engine optimization for this task
   - Help me apply generative engine optimization to my current project
 name_zh: "生成式引擎优化 GEO"
+description_ar: "يدقّق ويحسّن كيفية العثور على موقع ويب واستشهاده من محركات إجابات الذكاء الاصطناعي (Google AI Overviews وAI Mode، وبحث ChatGPT، وPerplexity، وClaude، وCopilot). يُستخدم لـ Generative Engine Optimization (GEO وAEO و«AI SEO»): «الحصول على استشهاد من ChatGPT»، «هل حُجب زواحف الذكاء الاصطناعي»، «ظهور AI Overviews»، «llms.txt»، «هل سترى روبوتات الذكاء الاصطناعي موقعي». يفحص وصول الزواحف في robots.txt والمحتوى المُصيَّر من الخادم وترميز الكيانات والكتابة الجاهزة للإجابات، ويوضح أي النتائج موثّقة وأيها استدلالية. لا يتعلق بالجغرافيا. للتصنيف الكلاسيكي استخدم seo-audit؛ ولمعجم JSON-LD استخدم schema-markup."
 description_zh: >-
   审查并改进网站在 Google AI Overviews、ChatGPT、Perplexity 等 AI 答案引擎中的可见性与引用，检查爬虫访问、服务端渲染内容、实体标记和 llms.txt。
 examples_zh:
   - "为什么我的网站在 ChatGPT 里搜不到，帮我检查 robots.txt 和 AI 爬虫权限"
   - "给这个文档站做一次 GEO 审计，看看 AI Overviews 可见性和 llms.txt 怎么改"
+examples_ar:
+  - "استخدم تحسين محركات التوليد لهذه المهمة"
+  - "ساعدني في تطبيق تحسين محركات التوليد على مشروعي الحالي"
 ---
 
 # Generative Engine Optimization (GEO)

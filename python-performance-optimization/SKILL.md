@@ -1,5 +1,6 @@
 ---
 name: python-performance-optimization
+name_ar: "تحسين أداء Python"
 description: >-
   Profile and optimize Python code using cProfile, memory profilers, and
   performance best practices. Use when debugging slow Python code, optimizing
@@ -10,6 +11,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - python
   - performance
@@ -18,11 +20,15 @@ examples:
   - Use python performance optimization for this task
   - Help me apply python performance optimization to my current project
 name_zh: "Python 性能优化"
+description_ar: "حلّل شيفرة Python وحسّنها باستخدام cProfile وأدوات تحليل الذاكرة وأفضل ممارسات الأداء. استخدمها عند تصحيح شيفرة Python بطيئة أو تحسين الاختناقات أو تحسين أداء التطبيق."
 description_zh: >-
   使用 cProfile、内存分析器等工具定位和优化 Python 性能瓶颈，涵盖 CPU 与内存分析、I/O 与数据库查询优化以及高性能实现建议。
 examples_zh:
   - "这个 Python 脚本跑得太慢，用 cProfile 找出瓶颈并优化"
   - "帮我分析这个服务的内存占用，找出泄漏点并减少内存消耗"
+examples_ar:
+  - "استخدم تحسين أداء Python لهذه المهمة"
+  - "ساعدني في تطبيق تحسين أداء Python على مشروعي الحالي"
 ---
 
 # Python Performance Optimization

@@ -1,5 +1,6 @@
 ---
 name: "wsdm-submission"
+name_ar: "تقديم WSDM"
 description: >-
   Use when auditing a WSDM submission before the August deadlines - EasyChair setup, the abstract-then-paper week, the appendix-inclusive page budget, the required ethical-considerations section, anonymization that survives Associate-Chair metadata visibility, and desk-reject exposure at a no-rebuttal venue.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - wsdm
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use wsdm submission for this task
   - Help me apply wsdm submission to my current project
 name_zh: "WSDM 投稿检查"
+description_ar: "يُستخدم عند تدقيق تقديم WSDM قبل مواعيد أغسطس — إعداد EasyChair، وأسبوع الملخص ثم الورقة، وميزانية الصفحات الشاملة للملحق، وقسم الاعتبارات الأخلاقية المطلوب، وإخفاء الهوية الذي يصمد أمام رؤية رؤساء البرنامج للبيانات الوصفية، والتعرّض للرفض الإداري في مؤتمر بلا جولة رد."
 description_zh: "在八月截止前审查 WSDM 投稿：EasyChair 设置、摘要与全文相隔一周的节奏、含附录的页数预算、必备伦理章节、能经受副编辑元数据可见性的匿名化，以及无审稿回复下的直接拒稿风险。"
 examples_zh:
   - "八月的 WSDM 截止快到了，帮我审一下 EasyChair 稿件有没有匿名泄漏和页数超标"
   - "WSDM 要求必须写伦理章节，附录又算在 9 页里，帮我检查整体篇幅合规"
+examples_ar:
+  - "استخدم تقديم WSDM لهذه المهمة"
+  - "ساعدني في تطبيق تقديم WSDM على مشروعي الحالي"
 ---
 
 # WSDM Submission

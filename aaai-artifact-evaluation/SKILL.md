@@ -1,5 +1,6 @@
 ---
 name: "aaai-artifact-evaluation"
+name_ar: "تقييم المخرجات AAAI"
 description: >-
   Use when packaging AAAI code, data, multimedia appendices, technical appendices, reproducibility evidence, and post-acceptance artifact releases without violating double-blind or immutable-supplement rules.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - aaai
   - artifact
@@ -16,10 +18,14 @@ examples:
   - Use aaai artifact evaluation for this task
   - Help me apply aaai artifact evaluation to my current project
 name_zh: "AAAI 产物评估"
+description_ar: "يُستخدم عند تغليف شيفرة AAAI وبياناتها وملاحقها المتعددة الوسائط والتقنية وأدلة قابلية التكرار وإصدارات المخرجات بعد القبول دون خرق قواعد المراجعة المزدوجة المجهولة أو الملحق غير القابل للتعديل."
 description_zh: "为 AAAI 投稿打包代码、数据、多媒体附录、技术附录和可复现证据，并规划录用后的公开产物发布。强调双盲匿名、补充材料提交即不可更改、ZIP 完整性以及供非深度学习背景审稿人快速查看的说明。"
 examples_zh:
   - "帮我按 AAAI 要求整理代码和数据 ZIP，确保双盲审查时不含作者信息"
   - "我的 AAAI 补充材料里有路径和仓库历史，提交前该怎么清理并检查完整性？"
+examples_ar:
+  - "استخدم تقييم المخرجات AAAI لهذه المهمة"
+  - "ساعدني في تطبيق تقييم المخرجات AAAI على مشروعي الحالي"
 ---
 
 # AAAI Artifact Evaluation

@@ -1,5 +1,6 @@
 ---
 name: "fcr-figures-and-tables"
+name_ar: "أشكال وجداول FCR"
 description: >-
   Use when building tables and figures for a Field Crops Research (FCR) manuscript so exhibits are self-contained, quantitatively complete, and agronomically informative — yield and response curves, AMMI/GGE biplots, observed-vs-simulated plots, and weather-vs-phenology series. FCR exhibits must show units, error (SED/LSD), and sample structure. Designs exhibits; it does not run the analysis.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - fcr
   - figures
@@ -16,10 +18,14 @@ examples:
   - Use fcr figures and tables for this task
   - Help me apply fcr figures and tables to my current project
 name_zh: "《Field Crops Research》图表制作"
+description_ar: "استخدم عند بناء الجداول والأشكال لمخطوطة Field Crops Research (FCR) كي تكون العناصر مكتفية ذاتياً ومكتملة كمياً ومفيدة زراعياً — منحنيات المحصول والاستجابة، ومخططات AMMI/GGE ثنائية الأبعاد، ومخططات الملاحظ مقابل المحاكاة، وسلاسل الطقس مقابل الظواهر الفينولوجية. يجب أن تُظهر عناصر FCR الوحدات والخطأ (SED/LSD) وبنية العينة. يصمم العناصر؛ ولا يشغّل التحليل."
 description_zh: "为 FCR 稿件设计自包含、定量完整且具农学信息量的图表：产量与响应曲线、AMMI/GGE 双标图、观测与模拟对比图、天气与物候序列，并注明单位、误差（SED/LSD）和样本结构。"
 examples_zh:
   - "帮我画一张 FCR 认可的 AMMI 双标图，标清 SED 和单位"
   - "产量响应曲线图该怎样设计才够自包含？"
+examples_ar:
+  - "استخدم أشكال وجداول FCR لهذه المهمة"
+  - "ساعدني في تطبيق أشكال وجداول FCR على مشروعي الحالي"
 ---
 
 # Figures & Tables (fcr-figures-and-tables)

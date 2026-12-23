@@ -1,17 +1,23 @@
 ---
 name: flowstudio-power-automate-debug
+name_ar: "تصحيح تدفقات Power Automate"
 name_zh: "Power Automate 调试"
+description_ar: "تصحيح تدفقات Power Automate السحابية الفاشلة باستخدام خادم FlowStudio MCP. يعرض Graph API رموز الحالة العليا فقط. تمنح هذه المهارة وكيلك مدخلات ومخرجات على مستوى الإجراء للعثور على السبب الجذري الفعلي. حمّل هذه المهارة عند الطلب لـ: تصحيح تدفق، التحقيق في تشغيل فاشل، لماذا يفشل هذا التدفق، فحص مخرجات الإجراءات، إيجاد السبب الجذري لخطأ تدفق، إصلاح تدفق Power Automate معطل، تشخيص مهلة، تتبع DynamicOperationRequestFailure، فحص أخطاء مصادقة الموصل، قراءة تفاصيل الخطأ من تشغيل، أو استكشاف أخطاء التعبيرات. يتطلب اشتراك FlowStudio MCP — انظر https://mcp.flowstudio.app"
 description: "Debug failing Power Automate cloud flows using the FlowStudio MCP server. The Graph API only shows top-level status codes. This skill gives your agent action-level inputs and outputs to find the actual root cause. Load this skill when asked to: debug a flow, investigate a failed run, why is this flow failing, inspect action outputs, find the root cause of a flow error, fix a broken Power Automate flow, diagnose a timeout, trace a DynamicOperationRequestFailure, check connector auth errors, read error details from a run, or troubleshoot expression failures. Requires a FlowStudio MCP subscription — see https://mcp.flowstudio.app"
 description_zh: "用 FlowStudio MCP 调试失败的 Power Automate 云端流：Graph API 只显示顶层状态码，本技能给出动作级的输入输出以定位真实根因，覆盖超时、表达式失败与连接器认证错误。流跑挂了排查用。需要订阅。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Why is this flow failing on step 3?"
   - "Trace the DynamicOperationRequestFailure"
 examples_zh:
   - "这条流为什么在第三步挂了？"
   - "追一下这个表达式报错的根因"
+examples_ar:
+  - "لماذا يفشل هذا التدفق في الخطوة 3؟"
+  - "تتبّع DynamicOperationRequestFailure"
 author: GitHub
 version: 1.0.0
 tags:

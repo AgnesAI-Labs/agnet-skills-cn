@@ -1,5 +1,6 @@
 ---
 name: "analyzing-campaign-attribution-evidence"
+name_ar: "تحليل أدلة إسناد الحملات"
 description: >-
   Systematically evaluate cyber-campaign evidence to attribute an operation to a threat actor, using the Diamond Model and Analysis of Competing Hypotheses (ACH) to weigh infrastructure overlaps, TTP consistency, malware code similarity, and timing/language artifacts into confidence-weighted attribution assessments. Use when an incident investigation needs a defensible attribution confidence level.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - campaign
   - attribution
@@ -16,10 +18,14 @@ examples:
   - Use analyzing campaign attribution evidence for this task
   - Help me apply analyzing campaign attribution evidence to my current project
 name_zh: "网络攻击归因证据评估"
+description_ar: "يقيّم منهجيًا أدلة الحملات الإلكترونية لإسناد عملية إلى فاعل تهديد، باستخدام نموذج الماس (Diamond Model) وتحليل الفرضيات المتنافسة (ACH) لوزن تداخلات البنية التحتية، واتساق TTP، وتشابه شيفرة البرمجيات الخبيثة، وآثار التوقيت/اللغة في تقييمات إسناد موزونة بالثقة. يُستخدم عندما يحتاج تحقيق حادث إلى مستوى ثقة إسناد قابل للدفاع."
 description_zh: "基于 Diamond Model 与竞争假设分析（ACH）系统评估网络战役证据，权衡基础设施重叠、TTP 一致性、恶意代码相似度以及时间与语言特征，给出带置信度的攻击归因评估，适用于需要可辩护归因结论的事件调查。"
 examples_zh:
   - "手上有一批 IOCs 和样本，帮我用 ACH 方法评估这次攻击最可能来自哪个组织"
   - "从基础设施重叠、TTP 和代码相似度评估这次行动的归因置信度"
+examples_ar:
+  - "استخدم تحليل أدلة إسناد الحملات لهذه المهمة"
+  - "ساعدني في تطبيق تحليل أدلة إسناد الحملات على مشروعي الحالي"
 ---
 # Analyzing Campaign Attribution Evidence
 

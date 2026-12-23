@@ -7,10 +7,17 @@ description_zh: >-
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+description_ar: "إعداد تكامل واجهة API مع الإعدادات والنصوص البرمجية المساعدة."
+name_ar: "مساعد إعداد تكامل API"
+category_name_ar: "أدوات المطوّرين"
 examples_zh:
   - 帮我接入这个 API，包括配置和调用示例
   - 为新的第三方服务建立 API 集成
   - 按规范补一份 API 接入说明
+examples_ar:
+  - "أعدّ تكامل واجهة API هذه مع الإعدادات وأمثلة الاستخدام"
+  - "أنشئ تكاملًا لخدمة طرف ثالث جديدة"
+  - "اكتب وثائق إعداد API وفق اصطلاحاتنا"
 examples:
   - Set up this API with config and usage examples
   - Create an integration for a new third-party service

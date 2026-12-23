@@ -1,5 +1,6 @@
 ---
 name: "itcs-writing-style"
+name_ar: "أسلوب كتابة ITCS"
 description: >-
   Use when drafting or revising an ITCS paper's abstract, introduction, and technical presentation so the conceptual innovation lands before any theorem, the model is motivated as a lens rather than a tweak, scope and limitations are owned up front, and complete proofs are deferred cleanly — matching the ITCS emphasis on new ideas over technical depth.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - itcs
   - style
@@ -15,10 +17,14 @@ examples:
   - Use itcs writing style for this task
   - Help me apply itcs writing style to my current project
 name_zh: "ITCS 写作风格"
+description_ar: "يُستخدم عند صياغة أو مراجعة ملخص ورقة ITCS ومقدمتها وعرضها التقني بحيث تصل الابتكارات المفاهيمية قبل أي مبرهنة، ويُحفّز النموذج كعدسة لا كتعديل، ويعترف بالنطاق والقيود مسبقاً، وتُؤجّل البراهين الكاملة بنظافة — بما يطابق تركيز ITCS على الأفكار الجديدة فوق العمق التقني."
 description_zh: "撰写或修改 ITCS 论文的摘要、引言和技术呈现：让概念创新先于任何定理被看见，把模型作为观察视角而非小改动来论证，主动交代范围与局限，并干净地引至完整证明，符合 ITCS 重想法轻技术堆叠的取向。"
 examples_zh:
   - "帮我把 ITCS 论文的摘要和引言改到开头就突出新模型、新问题"
   - "审稿说像 STOC 深度论文，帮我按 ITCS 的风格重写引言"
+examples_ar:
+  - "استخدم أسلوب كتابة ITCS لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب كتابة ITCS على مشروعي الحالي"
 ---
 
 # ITCS Writing Style

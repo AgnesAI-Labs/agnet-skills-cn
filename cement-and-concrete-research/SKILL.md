@@ -1,5 +1,6 @@
 ---
 name: "cement-and-concrete-research"
+name_ar: "مجلة Cement and Concrete Research"
 description: >-
   Use when targeting Cement and Concrete Research or deciding whether a cementitious-materials manuscript fits this venue. Encodes the journal's materials-science fit, the mechanism-plus-characterization bar, the distinction from mix-design optimization, characterization rigor, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cement
   - concrete
@@ -16,10 +18,14 @@ examples:
   - Use cement and concrete research for this task
   - Help me apply cement and concrete research to my current project
 name_zh: "《Cement and Concrete Research》期刊定位"
+description_ar: "تُستخدم عند استهداف Cement and Concrete Research أو تحديد ما إذا كانت مخطوطة مواد إسمنتية تناسب هذه الجهة. ترمّز ملاءمة المجلة لعلوم المواد، ومعيار الآلية + التوصيف، والتمييز عن تحسين تصميم الخلطات، وصرامة التوصيف، وأسلوب الدار، وإعادة الفحص الرسمي قبل الإرسال، واستدلالات الرفض المكتبي."
 description_zh: "判断水泥基材料稿件是否适合 Cement and Concrete Research：解读该刊的材料科学定位、机制与表征并重的门槛、与配合比优化类研究的区别、表征严谨性、行文体例、官方投稿复核及桌拒判据。"
 examples_zh:
   - "我的水泥水化机理稿件适合投 Cement and Concrete Research 吗？"
   - "帮我按该刊要求补强表征部分的论证，别写成配合比优化报告"
+examples_ar:
+  - "استخدم مجلة Cement and Concrete Research لهذه المهمة"
+  - "ساعدني في تطبيق مجلة Cement and Concrete Research على مشروعي الحالي"
 ---
 
 # Cement and Concrete Research (cement-and-concrete-research)

@@ -1,17 +1,23 @@
 ---
 name: control-ui
+name_ar: "واجهة التحكم"
 name_zh: "Control UI 运维"
+description_ar: "تشغيل استكشاف أخطاء OpenClaw Control UI: التنقل بين العملاء المتصلين، وتنظيم الجلسات، وبناء لوحات معلومات الجلسات، والتعامل مع بوابات Gateway المباشرة أو المستضافة عبر Tailscale."
 description: "Operate and troubleshoot the OpenClaw Control UI: navigate connected clients, organize sessions, build session dashboards, and handle direct or Tailscale-hosted Gateways."
 description_zh: "操作和排障 OpenClaw Control UI：导航已连接客户端、整理会话、构建会话仪表盘，处理直连或经 Tailscale 托管的 Gateway。用类型化 UI 工具操作状态与布局。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 examples:
   - "Organize my sessions in the Control UI"
   - "Build a dashboard for these agents"
 examples_zh:
   - "在 Control UI 里整理我的会话"
   - "给这些智能体做一个仪表盘"
+examples_ar:
+  - "نظّم جلساتي في واجهة التحكم"
+  - "ابنِ لوحة معلومات لهؤلاء الوكلاء"
 author: OpenClaw
 version: 1.0.0
 tags:

@@ -1,17 +1,23 @@
 ---
 name: azure-ai-translation-ts
+name_ar: "Azure AI Translation (TS)"
 name_zh: "Azure 翻译 TypeScript"
+description_ar: "يبني تطبيقات الترجمة باستخدام Azure Translation SDKs لـ JavaScript (@azure-rest/ai-translation-text و@azure-rest/ai-translation-document). يُستخدم عند تنفيذ ترجمة النص أو النسخ الصوتي أو اكتشاف اللغة أو ترجمة المستندات دفعيًا."
 description: "Build translation applications using Azure Translation SDKs for JavaScript (@azure-rest/ai-translation-text, @azure-rest/ai-translation-document). Use when implementing text translation, transliteration, language detection, or batch document translation."
 description_zh: "用 Azure 翻译 TypeScript REST SDK 构建翻译应用：文本翻译、音译转写、语种检测与批量文档翻译。在 Node/TS 中接入翻译能力时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Translate user messages in TypeScript"
   - "Batch translate these documents"
 examples_zh:
   - "在 TypeScript 里翻译用户消息"
   - "批量翻译这批文档"
+examples_ar:
+  - "ترجم رسائل المستخدم في TypeScript"
+  - "ترجم هذه المستندات دفعيًا"
 author: Microsoft
 version: 1.0.0
 tags:

@@ -1,5 +1,6 @@
 ---
 name: "psci-workflow"
+name_ar: "سير عمل Psychological Science"
 description: >-
   Use when starting or navigating any Psychological Science manuscript and you are unsure which sub-skill applies. Use when choosing among manuscript types or returning with a decision letter. Routes by lifecycle stage and manuscript type (Research Article, Registered Report Stage 1/2, Registered Report with Existing Data, Commentary), and flags the journal's tight word format and open-science requirements. It dispatches; it does not draft content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - psci
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use psci workflow for this task
   - Help me apply psci workflow to my current project
 name_zh: "《Psychological Science》项目流程"
+description_ar: "يُستخدم عند بدء أي مخطوطة Psychological Science أو التنقل فيها وعند التردد في أي مهارة فرعية تنطبق. يُستخدم عند الاختيار بين أنواع المخطوطات أو العودة بخطاب قرار. يوجّه حسب مرحلة دورة الحياة ونوع المخطوطة (مقالة بحثية، تقرير مسجل المرحلة 1/2، تقرير مسجل ببيانات موجودة، تعليق)، ويُبرز صيغة الكلمات المقتضبة ومتطلبات العلم المفتوح. يوزّع المهام؛ ولا يصوغ المحتوى."
 description_zh: "《Psychological Science》投稿的总调度：根据研究阶段和稿件类型（研究论文、注册报告第一/二阶段、基于已有数据的注册报告、评论文章）路由到相应子技能，并提醒该刊的紧字数格式与开放科学要求。只负责分发，不直接起草内容。"
 examples_zh:
   - "我刚开始准备一篇 Psychological Science 稿件，不确定该用哪个技能"
   - "我手里有一封《心理科学》的决定信，接下来该走哪个流程"
+examples_ar:
+  - "استخدم سير عمل Psychological Science لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل Psychological Science على مشروعي الحالي"
 ---
 
 # Psychological Science Workflow Router (psci-workflow)

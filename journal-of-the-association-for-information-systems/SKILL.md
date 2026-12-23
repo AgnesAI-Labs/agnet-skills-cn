@@ -1,5 +1,6 @@
 ---
 name: "journal-of-the-association-for-information-systems"
+name_ar: "مجلة جمعية نظم المعلومات (JAIS)"
 description: >-
   Use when targeting Journal of the Association for Information Systems (JAIS) or deciding whether a theory-rich, methodologically broad information-systems manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - association
@@ -17,10 +19,14 @@ examples:
   - Use journal of the association for information systems for this task
   - Help me apply journal of the association for information systems to my current project
 name_zh: "《Journal of the Association for Information Systems》期刊匹配"
+description_ar: "استخدم هذه المهارة عند استهداف مجلة جمعية نظم المعلومات (JAIS) أو عند تقييم مدى ملاءمة مخطوطة غنية نظرياً وواسعة منهجياً في نظم المعلومات لهذه الجهة. توضح مدى ملاءمة المجلة، وصياغة المساهمة، ومعيار المنهج والأدلة، وأسلوب المجلة الداخلي، وإعادة التحقق الرسمي من التقديم، واستدلالات الرفض المكتبي."
 description_zh: "判断信息系统稿件是否适合 AIS 旗舰刊 Journal of the Association for Information Systems，该刊以理论丰富、方法多元著称，欢迎概念与理论构建、行为、经济、设计科学与定性研究，帮助评估理论雄心并完成投稿前检查。"
 examples_zh:
   - "这篇设计科学的信息系统理论稿适合投 JAIS 吗？"
   - "投 Journal of the Association for Information Systems 前检查理论雄心"
+examples_ar:
+  - "استخدم مجلة جمعية نظم المعلومات (JAIS) لهذه المهمة"
+  - "ساعدني في تطبيق مجلة جمعية نظم المعلومات (JAIS) على مشروعي الحالي"
 ---
 
 # Journal of the Association for Information Systems (journal-of-the-association-for-information-systems)

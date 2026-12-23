@@ -1,5 +1,6 @@
 ---
 name: business-operations-skills
+name_ar: "مهارات عمليات الأعمال"
 description: >-
   Route internal operations requests to the right BizOps skill: process,
   vendors, capacity, internal comms, SOPs, procurement. Use whenever the user
@@ -10,6 +11,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - bizops
   - operations
@@ -21,11 +23,15 @@ examples:
   - Use business operations skills for this task
   - Help me apply business operations skills to my current project
 name_zh: "商业运营技能路由"
+description_ar: "توجيه طلبات العمليات الداخلية إلى مهارة BizOps المناسبة: العمليات، والمورّدون، والسعة، والتواصل الداخلي، وSOPs، والمشتريات. تُستخدم كلما سأل المستخدم عن موقع عنق الزجاجة أو عن صحة المورّد."
 description_zh: >-
   把内部运营问题路由到合适的 BizOps 子技能，覆盖流程、供应商、产能、内部沟通、SOP 和采购，适用于排查瓶颈、评估供应商健康度等场景。
 examples_zh:
   - "我们交付流程老卡住，帮我找出瓶颈并路由到对应的运营技能"
   - "帮我评估一下几个核心供应商的健康度和风险"
+examples_ar:
+  - "استخدم مهارات عمليات الأعمال لهذه المهمة"
+  - "ساعدني في تطبيق مهارات عمليات الأعمال على مشروعي الحالي"
 ---
 
 # Business Operations — Domain Orchestrator

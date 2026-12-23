@@ -1,5 +1,6 @@
 ---
 name: "acm-conference-on-fairness-accountability-and-transparency"
+name_ar: "مؤتمر FAccT للعدالة والمساءلة"
 description: >-
   Use when targeting ACM Conference on Fairness, Accountability, and Transparency (FAccT) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for responsible AI.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - acm
   - conference
@@ -18,10 +20,14 @@ examples:
   - Use acm conference on fairness accountability and transparency for this task
   - Help me apply acm conference on fairness accountability and transparency to my current project
 name_zh: "ACM FAccT 会议匹配"
+description_ar: "يُستخدم عند استهداف ACM Conference on Fairness, Accountability, and Transparency (FAccT) أو تقرير مدى ملاءمة مخطوطة علوم حاسوب لهذا المحفل. يضبط ملاءمة المؤتمر، والتأطير، وعتبة الأدلة، وفحوص دورة التقديم، وموقف الرد، ومخاطر الرفض السريع (desk-reject) للذكاء الاصطناعي المسؤول."
 description_zh: "投 ACM FAccT 前用它判断公平性、问责制、透明度、算法审计与负责任 AI 论文是否契合该会，梳理跨学科贡献框架与实证/规范证据标准，并检查投稿周期、rebuttal 应对和桌拒风险。"
 examples_zh:
   - "我这篇大模型招聘系统的公平性审计适合投 FAccT 吗？"
   - "帮我按 FAccT 的跨学科标准重构这篇算法透明度论文的贡献和评估"
+examples_ar:
+  - "استخدم مؤتمر FAccT للعدالة والمساءلة لهذه المهمة"
+  - "ساعدني في تطبيق مؤتمر FAccT للعدالة والمساءلة على مشروعي الحالي"
 ---
 
 # ACM Conference on Fairness, Accountability, and Transparency (FAccT)

@@ -1,17 +1,23 @@
 ---
 name: aws-resource-health-diagnose
+name_ar: "تشخيص صحة موارد AWS"
 name_zh: "AWS 资源健康诊断"
+description_ar: "يحلل صحة موارد AWS ويشخّص المشكلات من سجلات ومقاييس CloudWatch ويُنشئ خطة معالجة للمشكلات المحددة."
 description: Analyze AWS resource health, diagnose issues from CloudWatch logs and metrics, and create a remediation plan for identified problems.
 description_zh: "分析指定 AWS 资源的健康状态，用 CloudWatch 日志和指标诊断问题，并为发现的问题制定完整的修复计划。排查 AWS 资源异常时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 examples:
   - "Diagnose why this Lambda is failing"
   - "Check the health of our RDS instance"
 examples_zh:
   - "诊断一下这个 Lambda 为什么一直失败"
   - "看看我们 RDS 实例的健康状态"
+examples_ar:
+  - "شخّص سبب فشل Lambda هذه"
+  - "افحص صحة مثيل RDS لدينا"
 author: GitHub
 version: 1.0.0
 tags:

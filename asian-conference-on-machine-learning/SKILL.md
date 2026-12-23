@@ -1,5 +1,6 @@
 ---
 name: "asian-conference-on-machine-learning"
+name_ar: "مؤتمر ACML"
 description: >-
   Use when targeting Asian Conference on Machine Learning (ACML) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for AI/ML regional flagship.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - asian
   - conference
@@ -17,10 +19,14 @@ examples:
   - Use asian conference on machine learning for this task
   - Help me apply asian conference on machine learning to my current project
 name_zh: "ACML 会议匹配"
+description_ar: "يُستخدم عند استهداف Asian Conference on Machine Learning (ACML) أو تحديد ما إذا كانت مخطوطة علوم حاسوب تناسب هذا المنبر. يضم ملاءمة المؤتمر والتأطير ومعيار الأدلة وفحوصات دورة التقديم ونهج الرد ومخاطر الرفض المكتبي للمنصة الإقليمية الرائدة في AI/ML."
 description_zh: "判断机器学习方法、理论或应用研究是否适合投亚洲机器学习会议（ACML）这一亚太地区国际会议，覆盖选会定位、贡献框架、证据门槛、投稿周期核对、审稿回复策略和初审拒稿风险。"
 examples_zh:
   - "我这篇机器学习理论论文投 ACML 合适还是投 ICML？"
   - "帮我按 ACML 的定位检查稿子的实验证据和贡献够不够"
+examples_ar:
+  - "استخدم مؤتمر ACML لهذه المهمة"
+  - "ساعدني في تطبيق مؤتمر ACML على مشروعي الحالي"
 ---
 
 # Asian Conference on Machine Learning (ACML)

@@ -1,5 +1,6 @@
 ---
 name: librechat
+name_ar: "LibreChat للدردشة المستضافة ذاتيًا"
 description: >-
   LibreChat is a self-hosted, ChatGPT-style web chat that puts OpenAI,
   Anthropic, Google, OpenRouter, Ollama and other providers behind one login,
@@ -15,6 +16,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - librechat
   - self-hosted
@@ -25,11 +27,15 @@ examples:
   - Use librechat for this task
   - Help me apply librechat to my current project
 name_zh: "LibreChat 自托管部署"
+description_ar: "LibreChat محادثة ويب مستضافة ذاتيًا بنمط ChatGPT تجمع OpenAI وAnthropic وGoogle وOpenRouter وOllama ومزودين آخرين خلف تسجيل دخول واحد، مع وكلاء وأدوات MCP وبحث في الملفات وميزانيات إنفاق لكل مستخدم. استخدم هذه المهارة عند نشر LibreChat باستخدام Docker Compose أو تحرير librechat.yaml أو .env أو إضافة نقطة نهاية مخصصة أو ربط خوادم MCP أو إغلاق التسجيل أو إضافة SSO أو إنشاء مستخدمين أو تحديث نسخة. عبارات التشغيل: «set up LibreChat» و«self-hosted ChatGPT for the team» و«add Claude and GPT to one chat UI» و«add an MCP server to LibreChat» و«update LibreChat»."
 description_zh: >-
   部署和配置自托管的 ChatGPT 风格聊天平台 LibreChat，把 OpenAI、Anthropic、Google、Ollama 等多家模型接入同一登录入口，支持智能体、MCP 工具、文件检索、用户预算，以及 Docker Compose、SSO 和版本更新。
 examples_zh:
   - "用 Docker Compose 搭个 LibreChat，让团队在同一界面用 Claude 和 GPT"
   - "帮我修改 librechat.yaml 接入 OpenRouter，并连上一个 MCP 服务器"
+examples_ar:
+  - "استخدم LibreChat للدردشة المستضافة ذاتيًا لهذه المهمة"
+  - "ساعدني في تطبيق LibreChat للدردشة المستضافة ذاتيًا على مشروعي الحالي"
 ---
 
 # LibreChat — Self-Hosted Chat UI for Many Model Providers

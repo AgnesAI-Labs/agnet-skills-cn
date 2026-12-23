@@ -1,5 +1,6 @@
 ---
 name: "misq-submission"
+name_ar: "تقديم MISQ"
 description: >-
   Use for the final pre-submission preflight of a MIS Quarterly manuscript — confirming the ScholarOne workflow, template-based file format, double-anonymous compliance, the correct manuscript category and its page limit, the pluralistic transparency commitment uploaded at Step 2, and the reviewer-service agreement. Verifies submission readiness; it does not polish prose (misq-writing-style) or interpret decisions (misq-review-process).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - misq
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use misq submission for this task
   - Help me apply misq submission to my current project
 name_zh: "《MIS Quarterly》投稿检查"
+description_ar: "استخدمه للفحص النهائي قبل التقديم لمخطوطة MIS Quarterly — تأكيد سير عمل ScholarOne، وصيغة الملف القائمة على القالب، والامتثال للتعمية المزدوجة، وفئة المخطوطة الصحيحة وحد صفحاتها، والتزام الشفافية التعددية المرفوع في الخطوة 2، واتفاقية خدمة المراجعة. يتحقق من جاهزية التقديم؛ ولا يلمّع النثر (misq-writing-style) ولا يفسّر القرارات (misq-review-process)."
 description_zh: "MISQ 投稿前的最终合规预检：核对 ScholarOne 流程、Word/LaTeX 模板格式、双匿名要求、稿件类别与页数上限、第二步要上传的多元透明度承诺，以及审稿服务协议，避免还没送审就被行政退回。"
 examples_zh:
   - "这周要往 MISQ 的 ScholarOne 提交了，帮我把页数、匿名化和透明度材料逐项检查一遍"
   - "我该按 Research Article 还是 Research Note 投 MISQ？帮我核对类别和 55 页上限"
+examples_ar:
+  - "استخدم تقديم MISQ لهذه المهمة"
+  - "ساعدني في تطبيق تقديم MISQ على مشروعي الحالي"
 ---
 
 # Submission Preflight (misq-submission)

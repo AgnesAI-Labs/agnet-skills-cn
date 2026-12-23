@@ -1,17 +1,23 @@
 ---
 name: triage-frontend-issues
+name_ar: "تصنيف مشكلات واجهة Sentry"
 name_zh: "前端 issue 归档分诊"
+description_ar: "تصنيف البلاغات الجديدة في مشروع Sentry ‏`javascript` عبر أرشفة الضجيج غير القابل للتنفيذ. يُستخدم عند الطلب: «صنّف البلاغات» أو «صنّف مشروع javascript» أو «أرشف البلاغات غير القابلة للتنفيذ» أو «صنّف مشكلات الواجهة الأمامية الجديدة» أو «نظّف قائمة انتظار sentry/javascript». يعمل فقط على مشروع sentry/javascript، ويؤرشف فقط (لا يحل أبدًا)، ويؤرشف دائمًا باستخدام `untilEscalating`."
 description: "Triage new issues in the Sentry `javascript` project by archiving non-actionable noise. Use when asked to \"triage issues\", \"triage the javascript project\", \"archive non-actionable issues\", \"triage new frontend issues\", or \"clean up the sentry/javascript queue\". Operates only on the sentry/javascript project, only archives (never resolves), and always archives with `untilEscalating`."
 description_zh: "分诊 sentry/javascript 项目的新 issue：归档不可行动的噪声（只归档不解决，一律 untilEscalating 并附理由）；在代码里可行动或无法确定的 issue 必须跳过。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 examples:
   - "Triage the javascript issue queue"
   - "Archive the non-actionable noise"
 examples_zh:
   - "分诊一下 javascript 项目的 issue 队列"
   - "把不可行动的噪声归档掉"
+examples_ar:
+  - "صنّف قائمة انتظار بلاغات javascript"
+  - "أرشف الضجيج غير القابل للتنفيذ"
 author: Sentry
 version: 1.0.0
 tags:

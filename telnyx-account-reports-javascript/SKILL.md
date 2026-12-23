@@ -1,5 +1,6 @@
 ---
 name: "telnyx-account-reports-javascript"
+name_ar: "تقارير الحساب — JavaScript SDK"
 description: >-
   Generate and retrieve usage reports for billing, analytics, and reconciliation. This skill provides JavaScript SDK examples.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - account
@@ -17,10 +19,14 @@ examples:
   - Use telnyx account reports javascript for this task
   - Help me apply telnyx account reports javascript to my current project
 name_zh: "Telnyx 账户用量报表（JavaScript）"
+description_ar: "ولّد واسترجع تقارير الاستخدام للفوترة والتحليلات والمواءمة. توفّر هذه المهارة أمثلة JavaScript SDK."
 description_zh: "用 Telnyx Node.js SDK 获取 Telnyx 账户用量报表，用于月度账单核对和用量统计。"
 examples_zh:
   - "用 JS SDK 拉取这个月的账户用量报表"
   - "帮我用 Node 生成 Telnyx 对账用的用量报表"
+examples_ar:
+  - "استخدم تقارير الحساب — JavaScript SDK لهذه المهمة"
+  - "ساعدني في تطبيق تقارير الحساب — JavaScript SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

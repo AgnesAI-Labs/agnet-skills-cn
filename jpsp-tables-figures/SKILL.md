@@ -1,5 +1,6 @@
 ---
 name: "jpsp-tables-figures"
+name_ar: "الجداول والأشكال في JPSP"
 description: >-
   Use when building tables and figures for a Journal of Personality and Social Psychology (JPSP) manuscript in APA 7th edition style — embedded in the text, self-contained, and covering a multi-study package including the internal meta-analysis forest plot. Guides exhibit design; it does not generate data.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jpsp
   - tables
@@ -16,10 +18,14 @@ examples:
   - Use jpsp tables figures for this task
   - Help me apply jpsp tables figures to my current project
 name_zh: "《Journal of Personality and Social Psychology》图表制作"
+description_ar: "استخدم هذه المهارة عند إعداد الجداول والأشكال لمخطوطة مجلة الشخصية وعلم النفس الاجتماعي (JPSP) بأسلوب APA 7th — مضمنة في النص، ومكتفية بذاتها، وشاملة حزمة متعددة الدراسات بما في ذلك رسم الغابة للتحليل البَعدي الداخلي. توجّه تصميم العروض؛ ولا تولّد البيانات."
 description_zh: "按 APA 第七版规范为 JPSP 稿件制作表格与图：需嵌入正文、可独立读懂，并覆盖多研究组合及内部元分析森林图。指导图表设计，不负责生成数据。"
 examples_zh:
   - "帮我把 JPSP 多研究的结果整理成 APA 7 风格的表格并嵌入正文"
   - "检查我 JPSP 论文的图表是否自洽，森林图格式符合 APA 要求吗"
+examples_ar:
+  - "استخدم الجداول والأشكال في JPSP لهذه المهمة"
+  - "ساعدني في تطبيق الجداول والأشكال في JPSP على مشروعي الحالي"
 ---
 
 # Tables & Figures — APA 7th (jpsp-tables-figures)

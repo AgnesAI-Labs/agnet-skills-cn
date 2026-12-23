@@ -1,5 +1,6 @@
 ---
 name: "journal-of-the-american-chemical-society"
+name_ar: "مجلة الجمعية الكيميائية الأمريكية (JACS)"
 description: >-
   Use when targeting Journal of the American Chemical Society (JACS) or deciding whether a chemistry manuscript fits this ACS venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - american
@@ -17,10 +19,14 @@ examples:
   - Use journal of the american chemical society for this task
   - Help me apply journal of the american chemical society to my current project
 name_zh: "《Journal of the American Chemical Society》期刊匹配"
+description_ar: "استخدم هذه المهارة عند استهداف مجلة الجمعية الكيميائية الأمريكية (JACS) أو عند تقييم مدى ملاءمة مخطوطة في الكيمياء لهذه الجهة التابعة لـ ACS. توضح مدى ملاءمة المجلة، وصياغة المساهمة، ومعيار المنهج والأدلة، وأسلوب المجلة الداخلي، وإعادة التحقق الرسمي من التقديم، واستدلالات الرفض المكتبي."
 description_zh: "评估化学各分支稿件是否适合美国化学会旗舰刊 JACS，覆盖有机、无机、物理、生物、材料与计算化学，要求同时具备科学重要性与广泛化学读者兴趣，并区分 Communication 与 Article 两类文章的定位、体例和投稿前检查。"
 examples_zh:
   - "这篇有机催化机理研究的稿子适合投 JACS 吗？"
   - "投 JACS 前判断该走 Communication 还是 Article，并核对格式"
+examples_ar:
+  - "استخدم مجلة الجمعية الكيميائية الأمريكية (JACS) لهذه المهمة"
+  - "ساعدني في تطبيق مجلة الجمعية الكيميائية الأمريكية (JACS) على مشروعي الحالي"
 ---
 
 # Journal of the American Chemical Society (journal-of-the-american-chemical-society)

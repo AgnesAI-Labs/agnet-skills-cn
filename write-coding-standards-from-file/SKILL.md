@@ -1,17 +1,23 @@
 ---
 name: write-coding-standards-from-file
+name_ar: "كتابة معايير البرمجة من الملفات"
 name_zh: "编码规范提取"
+description_ar: "كتابة وثيقة معايير برمجية لمشروع باستخدام أنماط البرمجة من الملف (الملفات) و/أو المجلد (المجلدات) الممررة كوسائط في المطالبة."
 description: Write a coding standards document for a project using the coding styles from the file(s) and/or folder(s) passed as arguments in the prompt.
 description_zh: "以传入的文件或文件夹中的既有代码风格为基础，为项目撰写编码规范与风格指南文档：逐文件循环提取风格数据后归纳成标准。要从现有代码反推规范时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Derive coding standards from this codebase"
   - "Write a style guide from our best files"
 examples_zh:
   - "从这份代码里提炼编码规范"
   - "按我们写得最好的文件写一份风格指南"
+examples_ar:
+  - "استخرج معايير البرمجة من قاعدة الشيفرة هذه"
+  - "اكتب دليل أسلوب من أفضل ملفاتنا"
 author: GitHub
 version: 1.0.0
 tags:

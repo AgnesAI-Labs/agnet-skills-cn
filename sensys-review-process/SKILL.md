@@ -1,5 +1,6 @@
 ---
 name: "sensys-review-process"
+name_ar: "عملية مراجعة SenSys"
 description: >-
   Use when interpreting SenSys's two-deadline, self-contained review model — what a first-deadline outcome means, that a reject may return at the second deadline only with a substantive revision and Response to Reviewers, how systems reviewers weigh energy and deployment evidence, and how to classify a notification before drafting a response.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - sensys
   - review
@@ -16,10 +18,14 @@ examples:
   - Use sensys review process for this task
   - Help me apply sensys review process to my current project
 name_zh: "SenSys 审稿流程"
+description_ar: "يُستخدم عند تفسير نموذج المراجعة ذي الموعدين النهائيين والمستقل في SenSys — ماذا يعني نتيجة الموعد الأول، وأن الرفض قد يعود في الموعد الثاني فقط بمراجعة جوهرية ورد للمراجعين، وكيف يزن مراجعو الأنظمة أدلة الطاقة والنشر، وكيف تصنّف الإشعار قبل صياغة الرد."
 description_zh: "解读 SenSys 的双截稿自包含评审制度，说明首截稿结果的含义、被拒后仅凭实质修改与回复信可在第二截稿重投，以及系统审稿人如何权衡能耗与部署证据。"
 examples_zh:
   - "SenSys 第一截稿被拒还能在第二截稿重投吗？"
   - "帮我判断这个 SenSys 评审结果是拒稿还是有机会，并解释双截稿规则"
+examples_ar:
+  - "استخدم عملية مراجعة SenSys لهذه المهمة"
+  - "ساعدني في تطبيق عملية مراجعة SenSys على مشروعي الحالي"
 ---
 
 # SenSys Review Process

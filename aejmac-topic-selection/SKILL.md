@@ -1,5 +1,6 @@
 ---
 name: "aejmac-topic-selection"
+name_ar: "اختيار الموضوع AEJ: Macro"
 description: >-
   Use when deciding whether a macro paper fits the American Economic Journal: Macroeconomics (AEJ: Macro) rather than AER, J. Monetary Economics, RED, or AEJ: Applied. Tests the broad-interest macro bar and venue fit; it does not write the paper or fix identification.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - aejmac
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use aejmac topic selection for this task
   - Help me apply aejmac topic selection to my current project
 name_zh: "《American Economic Journal: Macroeconomics》选题定位"
+description_ar: "يُستخدم عند تقرير ما إذا كانت ورقة اقتصاد كلي تناسب American Economic Journal: Macroeconomics (AEJ: Macro) بدل AER أو J. Monetary Economics أو RED أو AEJ: Applied. يختبر عتبة الاقتصاد الكلي ذي الاهتمام الواسع وملاءمة المحفل؛ ولا يكتب الورقة أو يصلح التعريف."
 description_zh: "判断宏观论文是否适合 AEJ: Macro 而非 AER、J. Monetary Economics、RED 或 AEJ: Applied：从广泛兴趣的宏观问题、方法上的定量纪律和政策相关性三方面检验匹配度。"
 examples_zh:
   - "我这篇财政乘数论文该投 AEJ Macro 还是 JME？"
   - "这个选题技术上很有趣但很窄，能过 AEJ Macro 的广泛兴趣门槛吗？"
+examples_ar:
+  - "استخدم اختيار الموضوع AEJ: Macro لهذه المهمة"
+  - "ساعدني في تطبيق اختيار الموضوع AEJ: Macro على مشروعي الحالي"
 ---
 
 # Topic Selection & Venue Fit (aejmac-topic-selection)

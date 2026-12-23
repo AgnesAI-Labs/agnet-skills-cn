@@ -1,5 +1,6 @@
 ---
 name: "world-economic-studies"
+name_ar: "مجلة World Economic Studies"
 description: >-
   Use when targeting 《世界经济研究》(World Economic Studies — 上海社会科学院世界经济研究所主办、上海世界经济学会协办的月刊, 1982 创刊, CSSCI) or deciding whether an international-economics/open-strategy manuscript fits this venue. Encodes the journal's fit, house style, official re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - world
   - economic
@@ -16,10 +18,14 @@ examples:
   - Use world economic studies for this task
   - Help me apply world economic studies to my current project
 name_zh: "《世界经济》研究投稿匹配"
+description_ar: "يُستخدم عند الاستهداف لمجلة World Economic Studies (مجلة شهرية يصدرها معهد اقتصاديات العالم بأكاديمية Shanghai للعلوم الاجتماعية بالتعاون مع جمعية Shanghai لاقتصاديات العالم، تأسست عام 1982، ومصنفة CSSCI) أو عند تحديد ما إذا كانت مخطوطة في الاقتصاد الدولي أو الاستراتيجية المفتوحة تناسب هذا المنفذ. يرمّز ملاءمة المجلة والأسلوب الداخلي وإعادة الفحص الرسمي واستدلالات الرفض المكتبي."
 description_zh: "面向上海社会科学院《世界经济研究》的选刊与改写工具，帮助判断开放战略、国际贸易投资与国别区域经济稿件是否契合，并提示该刊定位、稿件体例要求和改投方向。"
 examples_zh:
   - "帮我判断这篇关于 RCEP 的稿子投《世界经济研究》合不合适"
   - "按《世界经济研究》的偏好，把这篇全球价值链论文的框架改一改"
+examples_ar:
+  - "استخدم مجلة World Economic Studies لهذه المهمة"
+  - "ساعدني في تطبيق مجلة World Economic Studies على مشروعي الحالي"
 ---
 
 # 《世界经济研究》投稿（world-economic-studies）

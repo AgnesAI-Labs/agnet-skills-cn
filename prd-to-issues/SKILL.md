@@ -1,5 +1,6 @@
 ---
 name: prd-to-issues
+name_ar: "تحويل PRD إلى مهام"
 description: >-
   Converts a product requirements document into a reviewed set of GitHub issues:
   end-to-end increments sized for one pull request, each with checkable
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - prd
   - github-issues
@@ -24,11 +26,15 @@ examples:
   - Use prd to issues for this task
   - Help me apply prd to issues to my current project
 name_zh: "PRD 拆解为 GitHub Issues"
+description_ar: "يحوّل وثيقة متطلبات المنتج إلى مجموعة مراجَعة من مهام GitHub: زيادات شاملة من البداية إلى النهاية بحجم طلب سحب واحد، لكل منها معايير قبول قابلة للتحقق، ومتتبعة عائدة إلى متطلبات PRD ومربوطة كمهام فرعية بعلاقات حجب. يُستخدم عندما يقول المستخدم \"قسّم وثيقة PRD هذه إلى مهام\" أو \"أنشئ تذاكر من PRD\" أو \"حوّل المواصفات إلى قائمة أولويات\" أو \"قسّم هذه الميزة إلى عناصر عمل\"، أو يسأل عن الأجزاء التي يمكن بناؤها بالتوازي."
 description_zh: >-
   把产品需求文档拆解成经评审的 GitHub issues 集合，每个增量适配单个 PR 并带可校验的验收标准，可追溯回 PRD 需求，并建立子 issue 与阻塞关系。
 examples_zh:
   - "把这份 PRD 拆成一组 GitHub issues，并标好依赖顺序"
   - "根据这个需求文档生成任务清单，看看哪些部分可以并行开发"
+examples_ar:
+  - "استخدم تحويل PRD إلى مهام لهذه المهمة"
+  - "ساعدني في تطبيق تحويل PRD إلى مهام على مشروعي الحالي"
 ---
 
 # PRD to Issues

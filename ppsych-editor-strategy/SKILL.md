@@ -1,5 +1,6 @@
 ---
 name: "ppsych-editor-strategy"
+name_ar: "استراتيجية المحرر في PoPS"
 description: >-
   Use when working with the Perspectives on Psychological Science (PoPS) editor and editorial team — proposal-stage scope, what review referees of a perspective evaluate, suggesting reviewers, and the author–editor relationship. Plans the interaction; it does not run the submission preflight (ppsych-submission) or draft the response letter (ppsych-revision).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ppsych
   - editor
@@ -16,10 +18,14 @@ examples:
   - Use ppsych editor strategy for this task
   - Help me apply ppsych editor strategy to my current project
 name_zh: "《Perspectives on Psychological Science》编辑沟通策略"
+description_ar: "يُستخدم عند التعامل مع محرر مجلة Perspectives on Psychological Science (PoPS) والفريق التحريري: نطاق مرحلة المقترح، وما يقيّمه محكّمو مراجعة المنظور، واقتراح المراجعين، وعلاقة المؤلف بالمحرر. يخطط للتفاعل؛ ولا يدير الفحص المسبق للتقديم (ppsych-submission) ولا يصوغ خطاب الرد (ppsych-revision)."
 description_zh: "规划与《Perspectives on Psychological Science》（PoPS）主编和编辑团队的互动：提案阶段如何界定范围、视角类稿件的审稿人会追问什么、如何拟定推荐审稿人，以及作者与编辑关系如何维护。只安排编辑沟通策略，不代替投稿前检查，也不代写回复信。"
 examples_zh:
   - "我的 PoPS 提案被编辑要求收窄范围，帮我分析该怎么回应并重定框架"
   - "准备投一篇 Perspectives on Psychological Science 的视角文章，帮我想怎么提请哪些审稿人"
+examples_ar:
+  - "استخدم استراتيجية المحرر في PoPS لهذه المهمة"
+  - "ساعدني في تطبيق استراتيجية المحرر في PoPS على مشروعي الحالي"
 ---
 
 # Editor & Editorial Strategy (ppsych-editor-strategy)

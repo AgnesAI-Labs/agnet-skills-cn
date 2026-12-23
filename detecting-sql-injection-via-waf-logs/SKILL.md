@@ -1,5 +1,6 @@
 ---
 name: "detecting-sql-injection-via-waf-logs"
+name_ar: "كشف حقن SQL عبر سجلات WAF"
 description: >-
   Analyze WAF (ModSecurity/AWS WAF/Cloudflare) logs to detect SQL injection attack campaigns. Parses ModSecurity audit logs and JSON WAF event logs to identify SQLi patterns (UNION SELECT, OR 1=1, SLEEP(), BENCHMARK()), tracks attack sources, correlates multi-stage injection attempts, and generates incident reports with OWASP classification.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - sql
   - injection
@@ -17,10 +19,14 @@ examples:
   - Use detecting sql injection via waf logs for this task
   - Help me apply detecting sql injection via waf logs to my current project
 name_zh: "WAF 日志 SQL 注入检测"
+description_ar: "حلّل سجلات WAF (ModSecurity/AWS WAF/Cloudflare) لكشف حملات حقن SQL. يحلّل سجلات تدقيق ModSecurity وسجلات أحداث WAF بصيغة JSON لتحديد أنماط SQLi (UNION SELECT، OR 1=1، SLEEP()، BENCHMARK())، ويتتبّع مصادر الهجوم، ويربط محاولات الحقن متعددة المراحل، ويولّد تقارير حوادث مع تصنيف OWASP."
 description_zh: "解析 ModSecurity 审计日志以及 AWS WAF、Cloudflare 的 JSON 事件日志，识别 UNION SELECT、OR 1=1、SLEEP()、BENCHMARK() 等 SQL 注入模式，追踪攻击来源，关联多阶段注入尝试并生成带 OWASP 分类的事件报告。"
 examples_zh:
   - "分析这批 ModSecurity 审计日志，找出 SQL 注入攻击活动和来源 IP"
   - "关联 Cloudflare WAF 日志里的多阶段注入尝试并生成事件报告"
+examples_ar:
+  - "استخدم كشف حقن SQL عبر سجلات WAF لهذه المهمة"
+  - "ساعدني في تطبيق كشف حقن SQL عبر سجلات WAF على مشروعي الحالي"
 ---
 
 

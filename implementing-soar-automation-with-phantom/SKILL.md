@@ -1,5 +1,6 @@
 ---
 name: "implementing-soar-automation-with-phantom"
+name_ar: "تنفيذ أتمتة SOAR باستخدام Phantom"
 description: >-
   'Implements Security Orchestration, Automation, and Response (SOAR) workflows using Splunk SOAR (formerly Phantom) to automate alert triage, IOC enrichment, containment actions, and incident response playbooks. Use when SOC teams need to reduce manual analyst work, standardize response procedures, or integrate multiple security tools into automated workflows. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - soar
   - automation
@@ -16,10 +18,14 @@ examples:
   - Use implementing soar automation with phantom for this task
   - Help me apply implementing soar automation with phantom to my current project
 name_zh: "Splunk SOAR 编排自动化"
+description_ar: "ينفّذ سير عمل التنسيق والأتمتة والاستجابة الأمنية (SOAR) باستخدام Splunk SOAR (المعروف سابقًا بـ Phantom) لأتمتة فرز التنبيهات وإثراء مؤشرات الاختراق وإجراءات الاحتواء وكتيبات الاستجابة للحوادث. يُستخدم عندما تحتاج فرق SOC إلى تقليل العمل اليدوي للمحللين، أو توحيد إجراءات الاستجابة، أو دمج أدوات أمنية متعددة في تدفقات عمل آلية."
 description_zh: "使用 Splunk SOAR（原 Phantom）编排安全运营工作流，把 SIEM、EDR、防火墙和威胁情报告警串成自动化的告警分诊、IOC 富化、遏制动作与事件响应剧本，并在高风险操作前保留人工审批节点。"
 examples_zh:
   - "在 Splunk SOAR 里把 VirusTotal 富化和 CrowdStrike 主机隔离串成一个告警响应剧本"
   - "给 SOAR 配置 Splunk ES 告警接入和 ServiceNow 工单自动创建"
+examples_ar:
+  - "استخدم تنفيذ أتمتة SOAR باستخدام Phantom لهذه المهمة"
+  - "ساعدني في تطبيق تنفيذ أتمتة SOAR باستخدام Phantom على مشروعي الحالي"
 ---
 # Implementing SOAR Automation with Phantom
 

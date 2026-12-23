@@ -1,5 +1,6 @@
 ---
 name: "jcp-literature-positioning"
+name_ar: "تحديد الموقع في الأدبيات — JCP"
 description: >-
   Use when staking a Journal of Consumer Psychology (JCP) manuscript's contribution against the consumer-psychology literature and its siblings (JCR, JMR, Marketing Science, Psychological Science). Positions the mechanism as new; it does not build the theory (jcp-theory-development) or design studies (jcp-methods).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jcp
   - literature
@@ -16,10 +18,14 @@ examples:
   - Use jcp literature positioning for this task
   - Help me apply jcp literature positioning to my current project
 name_zh: "《Journal of Consumer Psychology》文献定位"
+description_ar: "استخدمها عند تثبيت مساهمة مخطوطة Journal of Consumer Psychology (JCP) أمام أدبيات علم نفس المستهلك ونظيراتها (JCR وJMR وMarketing Science وPsychological Science). تحدد الآلية كجديدة؛ ولا تبني النظرية (jcp-theory-development) ولا تصمم الدراسات (jcp-methods)."
 description_zh: "把 Journal of Consumer Psychology 稿件与消费者心理文献及其兄弟刊物 JCR、JMR、Marketing Science、Psychological Science 划清边界，论证机制是新的；不负责理论构建或实验设计。"
 examples_zh:
   - "审稿人问我这跟经典效应有什么区别，帮我按 Journal of Consumer Psychology 的定位写清楚新意"
   - "这篇 JCP 稿子容易被看成该投 JCR，怎么在引言里占住消费者心理这条线？"
+examples_ar:
+  - "استخدم تحديد الموقع في الأدبيات — JCP لهذه المهمة"
+  - "ساعدني في تطبيق تحديد الموقع في الأدبيات — JCP على مشروعي الحالي"
 ---
 
 # Literature Positioning (jcp-literature-positioning)

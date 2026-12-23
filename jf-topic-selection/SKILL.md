@@ -1,5 +1,6 @@
 ---
 name: "jf-topic-selection"
+name_ar: "اختيار الموضوع — JF"
 description: >-
   Use when judging whether a research question is general-interest and economically significant enough for The Journal of Finance (JF), and when sharpening the framing. Tests fit and contribution; it does not design the empirics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jf
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use jf topic selection for this task
   - Help me apply jf topic selection to my current project
 name_zh: "《The Journal of Finance》选题定位"
+description_ar: "استخدمها عند الحكم على ما إذا كان سؤال بحثي ذا اهتمام عام وأهمية اقتصادية كافية لـ The Journal of Finance (JF)، وعند صقل التأطير. تختبر الملاءمة والمساهمة؛ ولا تصمم التجريبيات."
 description_zh: "判断一个研究问题是否够得上《The Journal of Finance》（JF）所要求的广泛兴趣与经济重要性，并帮助打磨框架：是留在 JF 还是改投 JFE、RFS 等专业刊。只测契合度与贡献，不设计实证。"
 examples_zh:
   - "这个关于共同基金费率的问题够不够投 Journal of Finance，还是更适合 JFE？"
   - "想法本身不错但有点窄，怎么调整才符合 JF 的广泛读者定位？"
+examples_ar:
+  - "استخدم اختيار الموضوع — JF لهذه المهمة"
+  - "ساعدني في تطبيق اختيار الموضوع — JF على مشروعي الحالي"
 ---
 
 # Topic Selection & General-Interest Fit (jf-topic-selection)

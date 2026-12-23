@@ -1,5 +1,6 @@
 ---
 name: dvc
+name_ar: "DVC لإدارة البيانات"
 description: >-
   DVC (Data Version Control) tracks large datasets and models next to Git,
   builds reproducible ML pipelines and compares experiments. Use when the user
@@ -11,6 +12,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - data-versioning
   - ml-pipelines
@@ -21,11 +23,15 @@ examples:
   - Use dvc for this task
   - Help me apply dvc to my current project
 name_zh: "DVC 数据版本控制"
+description_ar: "يتتبع DVC (Data Version Control) مجموعات البيانات الكبيرة والنماذج بجانب Git، ويبني خطوط ML قابلة للتكرار ويقارن التجارب. استخدمها عندما يقول المستخدم «version my dataset» أو «dvc add» أو «dvc repro» أو «track ML experiments» أو «push data to S3 or GCS»، أو يريد إعادة إنتاج نموذج من التزام Git."
 description_zh: >-
   DVC 在 Git 旁管理大型数据集和模型，构建可复现的机器学习流水线并对比实验，支持将数据推送到 S3、GCS 等远程存储。
 examples_zh:
   - "用 DVC 给我的 5GB 图片数据集做版本管理，并推到 S3 给团队共享"
   - "帮我跑三组不同学习率的 DVC 实验，比较指标后保留最好的"
+examples_ar:
+  - "استخدم DVC لإدارة البيانات لهذه المهمة"
+  - "ساعدني في تطبيق DVC لإدارة البيانات على مشروعي الحالي"
 ---
 
 # DVC (Data Version Control)

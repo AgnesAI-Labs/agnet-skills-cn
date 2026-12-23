@@ -1,5 +1,6 @@
 ---
 name: "mgsci-contribution-framing"
+name_ar: "تأطير مساهمة Management Science"
 description: >-
   Use when writing the explicit contribution statement for a Management Science (INFORMS) manuscript — turning an analytical result or empirical finding into a decision-relevant insight that travels across departments, and showing why it belongs in Management Science rather than a sister INFORMS journal. It frames the "so what"; it does not run the analysis (mgsci-data-analysis) or position the literature (mgsci-literature-positioning).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - mgsci
   - contribution
@@ -16,10 +18,14 @@ examples:
   - Use mgsci contribution framing for this task
   - Help me apply mgsci contribution framing to my current project
 name_zh: "《Management Science》贡献凝练"
+description_ar: "استخدمه عند كتابة بيان المساهمة الصريح لمخطوطة Management Science (INFORMS) — تحويل نتيجة تحليلية أو اكتشاف تجريبي إلى رؤية ذات صلة بالقرار تمتد عبر الأقسام، وإظهار سبب انتمائها إلى Management Science بدلاً من مجلة INFORMS شقيقة. يؤطّر «ما المغزى»؛ ولا يشغّل التحليل (mgsci-data-analysis) ولا يحدد موقع الأدبيات (mgsci-literature-positioning)."
 description_zh: "为投 Management Science 的稿件撰写明确的贡献陈述，把解析结果或实证发现转成跨系可传播、与决策相关的洞见，并说明为何属于本刊而非兄弟 INFORMS 期刊；只框定价值，不做分析。"
 examples_zh:
   - "我的模型结果出来了，帮我把贡献写成能打动管理学系编辑的表述"
   - "帮我判断这篇论文的贡献为什么该投 Management Science 而不是 M&SOM"
+examples_ar:
+  - "استخدم تأطير مساهمة Management Science لهذه المهمة"
+  - "ساعدني في تطبيق تأطير مساهمة Management Science على مشروعي الحالي"
 ---
 
 # Contribution Framing (mgsci-contribution-framing)

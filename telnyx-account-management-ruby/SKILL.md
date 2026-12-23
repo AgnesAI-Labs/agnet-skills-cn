@@ -1,5 +1,6 @@
 ---
 name: "telnyx-account-management-ruby"
+name_ar: "إدارة الحسابات — Ruby SDK"
 description: >-
   Manage sub-accounts for reseller and enterprise scenarios. This skill provides Ruby SDK examples.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - account
@@ -17,10 +19,14 @@ examples:
   - Use telnyx account management ruby for this task
   - Help me apply telnyx account management ruby to my current project
 name_zh: "Telnyx 子账户管理（Ruby）"
+description_ar: "أدِر الحسابات الفرعية لسيناريوهات إعادة البيع والمؤسسات. توفّر هذه المهارة أمثلة Ruby SDK."
 description_zh: "在 Ruby 中通过 Telnyx SDK 管理经销商子账户的创建、查询和属性更新。"
 examples_zh:
   - "用 Ruby SDK 查看 Telnyx 子账户详情"
   - "用 Ruby 更新子账户的联系邮箱"
+examples_ar:
+  - "استخدم إدارة الحسابات — Ruby SDK لهذه المهمة"
+  - "ساعدني في تطبيق إدارة الحسابات — Ruby SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

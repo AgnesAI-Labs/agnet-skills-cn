@@ -1,5 +1,6 @@
 ---
 name: "ectj-rebuttal"
+name_ar: "رد Econometrics Journal"
 description: >-
   Use when drafting a The Econometrics Journal response letter and revision plan after a referee report, especially for assumptions, proofs, Monte Carlo evidence, empirical application, 20-page compression, resubmission timing, and replication-package conditions.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ectj
   - rebuttal
@@ -15,10 +17,14 @@ examples:
   - Use ectj rebuttal for this task
   - Help me apply ectj rebuttal to my current project
 name_zh: "《The Econometrics Journal》审稿回复"
+description_ar: "استخدمها عند صياغة خطاب رد وخطة مراجعة لـ The Econometrics Journal بعد تقرير محكّم، وخصوصًا للافتراضات والبراهين وأدلة مونتي كارلو والتطبيق التجريبي وضغط 20 صفحة وتوقيت إعادة التقديم وشروط حزمة التكرار."
 description_zh: "收到 The Econometrics Journal 决定信后规划修订并起草逐点回复信：优先回应假设与证明质疑，处理 Monte Carlo 和实证补充、20 页篇幅压缩、RES 重投时间窗及复现包条件。"
 examples_zh:
   - "刚收到 EctJ 的 R&R，帮我按审稿意见整理修订计划并写回复信"
   - "审稿人要求加大样本但 EctJ 只有 20 页，帮我决定哪些放正文、哪些放线上附录"
+examples_ar:
+  - "استخدم رد Econometrics Journal لهذه المهمة"
+  - "ساعدني في تطبيق رد Econometrics Journal على مشروعي الحالي"
 ---
 
 # EctJ Rebuttal

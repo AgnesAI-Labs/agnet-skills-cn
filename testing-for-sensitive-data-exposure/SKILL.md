@@ -1,5 +1,6 @@
 ---
 name: "testing-for-sensitive-data-exposure"
+name_ar: "اختبار كشف البيانات الحساسة"
 description: >-
   Identifying sensitive data exposure vulnerabilities including API key leakage, PII in responses, insecure storage, and unprotected data transmission during security assessments.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - sensitive
   - data
@@ -16,10 +18,14 @@ examples:
   - Use testing for sensitive data exposure for this task
   - Help me apply testing for sensitive data exposure to my current project
 name_zh: "敏感数据泄露测试"
+description_ar: "تحديد ثغرات كشف البيانات الحساسة بما في ذلك تسريب مفاتيح API والبيانات الشخصية في الاستجابات والتخزين غير الآمن ونقل البيانات غير المحمي أثناء التقييمات الأمنية."
 description_zh: "识别敏感数据暴露问题：API 响应中的密钥和 PII、本地存储中的明文数据、传输未加密等，并用 trufflehog、gitleaks 和 testssl.sh 检查密钥泄露、存储与加密配置，适用于合规测试。"
 examples_zh:
   - "用 trufflehog 和 gitleaks 扫一下仓库，看有没有泄露的 API key"
   - "帮我检查这个接口的响应里有没有多余返回的手机号和身份证号"
+examples_ar:
+  - "استخدم اختبار كشف البيانات الحساسة لهذه المهمة"
+  - "ساعدني في تطبيق اختبار كشف البيانات الحساسة على مشروعي الحالي"
 ---
 
 # Testing for Sensitive Data Exposure

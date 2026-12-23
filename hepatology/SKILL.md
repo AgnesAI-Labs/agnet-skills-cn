@@ -1,5 +1,6 @@
 ---
 name: "hepatology"
+name_ar: "مجلة Hepatology"
 description: >-
   Use when targeting Hepatology or deciding whether a liver-biology or liver-disease study fits this venue. Encodes the journal's fit, the AASLD clinical-and-basic/translational evidence bar, reporting-guideline and registration requirements, AASLD/Wiley house style, official-submission re-check, and desk-reject heuristics. Venue-fit aid only, not clinical advice.
 author: "brycewang-stanford"
@@ -8,16 +9,21 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - hepatology
 examples:
   - Use hepatology for this task
   - Help me apply hepatology to my current project
 name_zh: "《Hepatology》期刊匹配"
+description_ar: "استخدمه عند الاستهداف لمجلة Hepatology أو عند تحديد ما إذا كانت دراسة في بيولوجيا الكبد أو أمراض الكبد تناسب هذه المنصة. يرمّز ملاءمة المجلة ومعيار الأدلة السريرية والأساسية/الترجمة لعيادة AASLD ومتطلبات إرشادات الإبلاغ والتسجيل وأسلوب AASLD/Wiley وإعادة فحص التقديم الرسمي وتقديرات الرفض المكتبي. مساعد ملاءمة للمنصة فقط، وليس نصيحة سريرية."
 description_zh: "评估肝脏生物学或肝病研究是否适合 AASLD 旗舰刊 Hepatology，覆盖病毒性肝炎、脂肪性肝病、肝硬化、肝癌与肝移植等方向，梳理基础/转化与临床证据标准、报告指南与注册要求、AASLD 写作体例及初审拒稿风险；不提供临床建议。"
 examples_zh:
   - "我这篇肝细胞癌机制的动物实验研究适不适合投 Hepatology？"
   - "Hepatology 对临床研究有注册和报告指南要求，帮我核对稿件还缺哪些材料？"
+examples_ar:
+  - "استخدم مجلة Hepatology لهذه المهمة"
+  - "ساعدني في تطبيق مجلة Hepatology على مشروعي الحالي"
 ---
 
 # Hepatology (hepatology)

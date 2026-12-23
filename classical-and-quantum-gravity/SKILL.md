@@ -1,5 +1,6 @@
 ---
 name: "classical-and-quantum-gravity"
+name_ar: "Classical and Quantum Gravity (CQG)"
 description: >-
   Use when targeting Classical and Quantum Gravity (CQG) or deciding whether a gravitation, general relativity, cosmology, quantum gravity, or gravitational-wave manuscript fits this IOP venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - classical
   - quantum
@@ -16,10 +18,14 @@ examples:
   - Use classical and quantum gravity for this task
   - Help me apply classical and quantum gravity to my current project
 name_zh: "《Classical and Quantum Gravity》期刊匹配"
+description_ar: "تُستخدم عند استهداف Classical and Quantum Gravity (CQG) أو تحديد ما إذا كانت مخطوطة جاذبية أو نسبية عامة أو علم كونيات أو جاذبية كمومية أو موجات جاذبية تناسب جهة IOP هذه. ترمّز ملاءمة المجلة والتأطير ومعيار المنهج والأدلة وأسلوب الدار وإعادة الفحص الرسمي قبل الإرسال واستدلالات الرفض المكتبي."
 description_zh: "判断引力、广义相对论、宇宙学、量子引力或引力波稿件是否适合投 IOP 的 Classical and Quantum Gravity，并帮助按该刊的完整性与技术严谨标准重新框定，说明投稿格式与桌拒情形。"
 examples_zh:
   - "这篇修改引力理论的文章适不适合投 Classical and Quantum Gravity？帮我评估匹配度"
   - "帮我按 CQG 的完整性和技术严谨要求重新组织这篇数值相对论论文的摘要和引言"
+examples_ar:
+  - "استخدم Classical and Quantum Gravity (CQG) لهذه المهمة"
+  - "ساعدني في تطبيق Classical and Quantum Gravity (CQG) على مشروعي الحالي"
 ---
 
 # Classical and Quantum Gravity (classical-and-quantum-gravity)

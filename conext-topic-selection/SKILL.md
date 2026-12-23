@@ -1,5 +1,6 @@
 ---
 name: "conext-topic-selection"
+name_ar: "اختيار موضوع CoNEXT"
 description: >-
   Use when deciding whether a networking project belongs at ACM CoNEXT or should be routed to SIGCOMM, NSDI, IMC, SIGMETRICS, MobiCom, or HotNets, and when using CoNEXT's two-cycles-per-year calendar and PACMNET journal-style fit to choose the venue and the cycle by contribution shape and evidence maturity.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - conext
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use conext topic selection for this task
   - Help me apply conext topic selection to my current project
 name_zh: "ACM CoNEXT 选题定位"
+description_ar: "استخدمه عند تقرير ما إذا كان مشروع شبكات ينتمي إلى ACM CoNEXT أم يجب توجيهه إلى SIGCOMM أو NSDI أو IMC أو SIGMETRICS أو MobiCom أو HotNets، وعند استخدام تقويم CoNEXT ذي الدورتين سنوياً وملاءمة أسلوب مجلة PACMNET لاختيار المنصة والدورة حسب شكل المساهمة ونضج الأدلة."
 description_zh: "判断网络研究项目应投 ACM CoNEXT 还是 SIGCOMM、NSDI、IMC、SIGMETRICS、MobiCom 或 HotNets，并结合 CoNEXT 每年两个投稿周期和 PACMNET 期刊式定位，按贡献形态与证据成熟度选择会议和周期。"
 examples_zh:
   - "我这篇网络测量论文该投 CoNEXT、IMC 还是 SIGMETRICS？"
   - "帮我根据证据成熟度选择投 CoNEXT 的 12 月周期还是 6 月周期"
+examples_ar:
+  - "استخدم اختيار موضوع CoNEXT لهذه المهمة"
+  - "ساعدني في تطبيق اختيار موضوع CoNEXT على مشروعي الحالي"
 ---
 
 # CoNEXT Topic Selection

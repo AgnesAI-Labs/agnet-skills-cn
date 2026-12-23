@@ -1,5 +1,6 @@
 ---
 name: "icra-experiments"
+name_ar: "تجارب ICRA"
 description: >-
   Use when designing or auditing the experimental section of an ICRA paper — real-robot versus simulation-only evidence, trial counts and success-rate reporting, task distributions and resets, baseline fairness on shared hardware, sim-to-real transfer claims, failure-mode analysis, and the statistics robotics reviewers actually expect.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - icra
   - experiments
@@ -15,10 +17,14 @@ examples:
   - Use icra experiments for this task
   - Help me apply icra experiments to my current project
 name_zh: "ICRA 实验设计"
+description_ar: "استخدمه عند تصميم أو تدقيق القسم التجريبي لورقة ICRA — الأدلة بالروبوت الحقيقي مقابل المحاكاة فقط، وأعداد التجارب والإبلاغ عن معدل النجاح، وتوزيعات المهام وإعادة التعيين، ونزاهة خطوط الأساس على عتاد مشترك، وادعاءات نقل sim-to-real، وتحليل أنماط الفشل، والإحصاءات التي يتوقعها مراجعو الروبوتات فعلًا."
 description_zh: "设计或审查 ICRA 实验部分：真机与纯仿真的证据层级、试验次数与成功率报告、任务分布与重置、共享硬件上的基线公平性、sim-to-real 迁移声明、失败模式分析，以及机器人审稿人真正期待的错误统计方法。"
 examples_zh:
   - "ICRA 审稿人说我只有一个成功视频，帮我设计带试验次数和成功率置信区间的实验"
   - "我的 ICRA 论文只有仿真结果，该怎么补真机实验或说明 sim-to-real 证据"
+examples_ar:
+  - "استخدم تجارب ICRA لهذه المهمة"
+  - "ساعدني في تطبيق تجارب ICRA على مشروعي الحالي"
 ---
 
 # ICRA Experiments

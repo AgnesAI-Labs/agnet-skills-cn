@@ -1,5 +1,6 @@
 ---
 name: "nejm-workflow"
+name_ar: "سير عمل NEJM"
 description: >-
   Use when deciding which nejm-* sub-skill to invoke next, or when sequencing a clinical manuscript from significance test through response to reviewers for The New England Journal of Medicine. Routes — it does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - nejm
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use nejm workflow for this task
   - Help me apply nejm workflow to my current project
 name_zh: "《The New England Journal of Medicine》项目流程"
+description_ar: "استخدمه عند تقرير أي مهارة nejm-* فرعية تستدعيها تاليًا، أو عند ترتيب مخطوطة سريرية من اختبار الأهمية إلى الرد على المراجعين لـ The New England Journal of Medicine. يوجّه — ولا يستبدل — المهارات المتخصصة."
 description_zh: "NEJM 投稿的路由器：根据稿件当前阶段（意义评估、研究设计、写作、投稿预检、审稿回复）判断该调用哪个 nejm 子技能并理清顺序。它不替代各专项技能，只在临床稿写到一半、不知下一步做什么，或收到 NEJM 审稿意见需要切换模式时指路。"
 examples_zh:
   - "我的临床试验稿写到一半，接下来该按什么顺序做？"
   - "刚收到 NEJM 的审稿意见，完整流程里先处理哪一步？"
+examples_ar:
+  - "استخدم سير عمل NEJM لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل NEJM على مشروعي الحالي"
 ---
 
 # NEJM Workflow Router (nejm-workflow)

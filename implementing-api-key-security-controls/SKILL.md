@@ -1,5 +1,6 @@
 ---
 name: "implementing-api-key-security-controls"
+name_ar: "أمان مفاتيح API"
 description: >-
   'Implements secure API key generation with sufficient entropy, server-side hashing (SHA-256/bcrypt) instead of plaintext storage, per-key scoping to endpoints/IPs/rate limits, zero-downtime rotation, and automated leak monitoring across GitHub repos, logs, and client-side code. Use when designing API key formats, building key rotation or revocation workflows, or protecting server-to-server API credentials from leakage, brute force, and abuse.'
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - api
   - key
@@ -17,10 +19,14 @@ examples:
   - Use implementing api key security controls for this task
   - Help me apply implementing api key security controls to my current project
 name_zh: "API 密钥安全管控"
+description_ar: "ينفذ توليد مفاتيح API آمنًا بإنتروبيا كافية، وتجزئة من جانب الخادم (SHA-256/bcrypt) بدل التخزين النصي، وتحديد نطاق لكل مفتاح لنقاط النهاية/IPs/حدود المعدل، وتدوير دون توقف، ومراقبة تسرب آلية عبر مستودعات GitHub والسجلات وكود العميل. استخدمه عند تصميم صيغ مفاتيح API، أو بناء سير عمل تدوير أو إبطال المفاتيح، أو حماية بيانات اعتماد API من خادم إلى خادم من التسرب والحشو القسري والإساءة."
 description_zh: "实施高熵 API 密钥生成、服务端哈希存储（SHA-256/bcrypt）、按端点/IP/限流范围的作用域限制、零停机轮换以及 GitHub 仓库、日志和客户端代码中的密钥泄露自动监测。"
 examples_zh:
   - "设计带前缀的 API key 格式并改成 SHA-256 哈希存库，同时支持新旧密钥轮换"
   - "帮我排查 GitHub 仓库和日志里有没有泄露我们服务的 API key，并设计泄露监测告警"
+examples_ar:
+  - "استخدم أمان مفاتيح API لهذه المهمة"
+  - "ساعدني في تطبيق أمان مفاتيح API على مشروعي الحالي"
 ---
 # Implementing API Key Security Controls
 

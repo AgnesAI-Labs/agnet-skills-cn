@@ -1,5 +1,6 @@
 ---
 name: "wp-theory-building"
+name_ar: "بناء النظرية في World Politics"
 description: >-
   Use when building the theoretical argument of a World Politics manuscript so it travels across cases. World Politics rewards arguments that significantly advance theoretical debates in comparative politics and international relations, with explicit mechanisms and scope conditions that generalize beyond one case. Structures the argument; it does not run analyses.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - wp
   - theory
@@ -15,10 +17,14 @@ examples:
   - Use wp theory building for this task
   - Help me apply wp theory building to my current project
 name_zh: "《World Politics》理论构建"
+description_ar: "يُستخدم عند بناء الحجة النظرية لمخطوطة في World Politics بحيث تنتقل عبر الحالات. تكافئ World Politics الحجج التي تقدّم بشكل جوهري النقاشات النظرية في السياسة المقارنة والعلاقات الدولية، بآليات صريحة وشروط نطاق تتعمم بما يتجاوز حالة واحدة. يبني الحجة؛ ولا يشغّل التحليلات."
 description_zh: "帮助《World Politics》稿件把案例证据提炼为能跨案例传播的理论论点：明确机制、假设与适用范围，使研究真正推进比较政治与国际关系理论争论。"
 examples_zh:
   - "世界政治的审稿人说我的文章缺乏理论，帮我从案例里提炼可跨案例的机制和范围条件"
   - "帮我把这篇单案例研究的论证提升到比较政治理论争论的层面"
+examples_ar:
+  - "استخدم بناء النظرية في World Politics لهذه المهمة"
+  - "ساعدني في تطبيق بناء النظرية في World Politics على مشروعي الحالي"
 ---
 
 # Theory & Argument Building (wp-theory-building)

@@ -1,5 +1,6 @@
 ---
 name: cowork-medical-bill-auditor
+name_ar: "مدقق الفواتير الطبية"
 description: >-
   Point Cowork at a folder of medical bills and insurance EOBs -- matches every
   bill to its explanation of benefits, catches duplicate charges,
@@ -11,6 +12,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - cowork
   - medical
@@ -20,11 +22,15 @@ examples:
   - Use cowork medical bill auditor for this task
   - Help me apply cowork medical bill auditor to my current project
 name_zh: "医疗账单核查"
+description_ar: "وجّه Cowork إلى مجلد فواتير طبية وEOBs التأمين — يطابق كل فاتورة مع شرح المزايا الخاص بها، ويلتقط الرسوم المكررة، والفوترة المتبقية، والفواتير التي تتجاهل تأمينك، ثم يصوغ خطابات الخلاف ونصوص المكالمات. معظم الفواتير الطبية تحتوي أخطاء؛ هذا يجدها."
 description_zh: >-
   把医疗账单与保险福利说明（EOB）逐笔配对，找出重复收费、余额转嫁和忽略保险的账单错误，并起草争议信和电话沟通话术。
 examples_zh:
   - "帮我把这些医院账单和保险 EOB 对一遍，找出多收和重复收费的项目"
   - "根据核查结果给保险公司起草一封争议信，说明账单金额和 EOB 不符"
+examples_ar:
+  - "استخدم مدقق الفواتير الطبية لهذه المهمة"
+  - "ساعدني في تطبيق مدقق الفواتير الطبية على مشروعي الحالي"
 ---
 
 # Cowork Medical Bill Auditor

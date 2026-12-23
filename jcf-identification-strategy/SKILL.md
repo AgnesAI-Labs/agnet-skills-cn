@@ -1,5 +1,6 @@
 ---
 name: "jcf-identification-strategy"
+name_ar: "استراتيجية التحديد — JCF"
 description: >-
   Use when designing or defending the causal identification strategy for a Journal of Corporate Finance (JCF) empirical paper — choosing and stressing a design (DID/staggered shocks, IV/GMM, RDD, event study, matching) for firm-level data with endogenous corporate decisions. It evaluates and hardens the design; it does not run the regressions.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jcf
   - identification
@@ -16,10 +18,14 @@ examples:
   - Use jcf identification strategy for this task
   - Help me apply jcf identification strategy to my current project
 name_zh: "《Journal of Corporate Finance》识别策略"
+description_ar: "استخدمها عند تصميم أو الدفاع عن استراتيجية التحديد السببي لورقة تجريبية في Journal of Corporate Finance (JCF) — باختيار واختبار تصميم (DID/صدمات متدرجة، IV/GMM، RDD، دراسة حدث، matching) لبيانات على مستوى الشركة بقرارات مؤسسية داخلية. تقيّم التصميم وتقوّيه؛ ولا تشغّل الانحدارات."
 description_zh: "设计或辩护 Journal of Corporate Finance 实证论文的因果识别：针对内生公司决策，在 DID 与交错冲击、IV/GMM、RDD、事件研究和匹配之间选择并施压检验，提前回应内生性与反向因果质疑。"
 examples_zh:
   - "审稿人说我的资本结构回归有反向因果，帮我按 Journal of Corporate Finance 的标准加固识别策略"
   - "并购公告的事件研究窗口怎么设才经得起 JCF 审稿人的质疑？"
+examples_ar:
+  - "استخدم استراتيجية التحديد — JCF لهذه المهمة"
+  - "ساعدني في تطبيق استراتيجية التحديد — JCF على مشروعي الحالي"
 ---
 
 # Identification Strategy (jcf-identification-strategy)

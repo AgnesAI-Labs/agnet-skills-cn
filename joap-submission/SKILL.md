@@ -1,5 +1,6 @@
 ---
 name: "joap-submission"
+name_ar: "التقديم — JAP"
 description: >-
   Use when running the final pre-submission preflight for the Journal of Applied Psychology (JAP) via Editorial Manager — APA 7th-edition style, the APA submission/masking checklist, anonymization for masked review, the structured abstract, the data-availability/TOP statement, and persistent identifiers for data/materials/code. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - joap
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use joap submission for this task
   - Help me apply joap submission to my current project
 name_zh: "《Journal of Applied Psychology》投稿检查"
+description_ar: "استخدمها عند إجراء الفحص النهائي قبل التقديم إلى Journal of Applied Psychology (JAP) عبر Editorial Manager — أسلوب APA الإصدار السابع، وقائمة تحقق التقديم/الإخفاء في APA، والإخفاء للمراجعة المخفية، والملخص المهيكل، وبيان توفر البيانات/TOP، والمعرّفات الدائمة للبيانات/المواد/الكود. فحوصات نهائية؛ ولا تصوغ المحتوى."
 description_zh: "在通过 Editorial Manager 投出《Journal of Applied Psychology》（JAP）稿件前做最终检查：APA 第 7 版格式、APA 投稿与匿名清单、盲审匿名化、结构化摘要、数据可用性与 TOP 声明，以及数据、材料和代码的持久标识符。"
 examples_zh:
   - "明天投 JAP，帮我按 APA 第 7 版和匿名清单检查稿件"
   - "JAP 要求数据可用性声明和持久标识符，帮我检查这些材料是否齐全"
+examples_ar:
+  - "استخدم التقديم — JAP لهذه المهمة"
+  - "ساعدني في تطبيق التقديم — JAP على مشروعي الحالي"
 ---
 
 # Submission Preflight (joap-submission)

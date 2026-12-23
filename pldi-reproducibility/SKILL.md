@@ -1,5 +1,6 @@
 ---
 name: "pldi-reproducibility"
+name_ar: "قابلية تكرار PLDI"
 description: >-
   Use when hardening a PLDI paper's measurements against the SIGPLAN Empirical Evaluation Guidelines — warmup and steady-state discipline, variance and confidence reporting, principled benchmark choice, pinned toolchains, cross-platform validity, and a measurement log that survives artifact evaluation.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - pldi
   - reproducibility
@@ -15,10 +17,14 @@ examples:
   - Use pldi reproducibility for this task
   - Help me apply pldi reproducibility to my current project
 name_zh: "PLDI 可复现性"
+description_ar: "استخدمه عند تقوية قياسات ورقة PLDI وفق إرشادات التقييم التجريبي من SIGPLAN — انضباط الإحماء والحالة المستقرة، والإبلاغ عن التباين والثقة، واختيار المعايير المنهجي، وسلاسل الأدوات المثبتة، وصلاحية المنصات المتعددة، وسجل قياس يصمد أمام تقييم المخرجات."
 description_zh: "按 SIGPLAN 实证评估指南强化 PLDI 论文的测量：规范预热与稳态、报告方差与置信区间、合理选择基准、固定工具链、验证跨平台有效性，并留下能经受产物评估的测量日志。"
 examples_zh:
   - "帮我把 PLDI 的测量记录按 SIGPLAN 实证评估清单补齐"
   - "审稿人说我的编译时间测量没写方差和预热设置，帮我修正并补日志"
+examples_ar:
+  - "استخدم قابلية تكرار PLDI لهذه المهمة"
+  - "ساعدني في تطبيق قابلية تكرار PLDI على مشروعي الحالي"
 ---
 
 # PLDI Reproducibility

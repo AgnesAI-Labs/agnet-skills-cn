@@ -1,5 +1,6 @@
 ---
 name: chroma
+name_ar: "Chroma"
 description: >-
   Open-source embedding database for AI applications. Store embeddings and
   metadata, perform vector and full-text search, filter by metadata. Simple
@@ -12,6 +13,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - rag
   - chroma
@@ -23,11 +25,15 @@ examples:
   - Use chroma for this task
   - Help me apply chroma to my current project
 name_zh: "Chroma 向量数据库"
+description_ar: "قاعدة بيانات تضمينات مفتوحة المصدر لتطبيقات AI. تخزّن التضمينات والبيانات الوصفية، وتنفذ البحث المتجهي والنصي الكامل، وتصفّي حسب البيانات الوصفية. API بسيط من 4 دوال. تتوسع من دفاتر الملاحظات إلى مجموعات الإنتاج. تُستخدم للبحث الدلالي أو تطبيقات RAG أو استرجاع المستندات. الأفضل للتطوير المحلي والمشاريع مفتوحة المصدر."
 description_zh: >-
   面向 AI 应用的开源向量数据库，存储嵌入和元数据并支持向量与全文检索、元数据过滤，适合 RAG、语义搜索和本地开发。
 examples_zh:
   - "用 Chroma 搭一个文档问答的 RAG 检索层，支持按来源过滤"
   - "帮我把这批文章向量化存入 Chroma，并做相似度查询"
+examples_ar:
+  - "استخدم Chroma لهذه المهمة"
+  - "ساعدني في تطبيق Chroma على مشروعي الحالي"
 ---
 
 # Chroma - Open-Source Embedding Database

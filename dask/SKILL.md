@@ -1,5 +1,6 @@
 ---
 name: dask
+name_ar: "Dask"
 description: >-
   Scales pandas, NumPy, and custom Python research workflows beyond memory or
   across clusters with Dask. Covers DataFrames, Arrays, Bags, Futures, chunking,
@@ -12,17 +13,22 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - dask
 examples:
   - Use dask for this task
   - Help me apply dask to my current project
 name_zh: "Dask 并行计算"
+description_ar: "يتوسع بـ pandas وNumPy وتدفقات بحثية Python مخصصة بما يتجاوز الذاكرة أو عبر العناقيد باستخدام Dask. يغطي DataFrames وArrays وBags وFutures والتقسيم والمجدولات والتشخيص الموزع. استخدمه لمعالجة ملفات مقسمة، أو حساب مصفوفات علمية، أو مهام متوازية تتطلب بنيتها في الذاكرة والاعتماديات استخدام Dask."
 description_zh: >-
   用 Dask 把 pandas、NumPy 和自定义 Python 工作流扩展到内存之外或跨集群运行，覆盖 DataFrame、Array、Bag、Futures、分块、调度器和分布式诊断，适合大文件分区处理和科学数组计算。
 examples_zh:
   - "这份数据比内存大，用 Dask DataFrame 分块处理并做聚合统计"
   - "用 Dask 把 NumPy 数组计算并行化，在多台机器上跑分布式调度"
+examples_ar:
+  - "استخدم Dask لهذه المهمة"
+  - "ساعدني في تطبيق Dask على مشروعي الحالي"
 ---
 
 # Dask

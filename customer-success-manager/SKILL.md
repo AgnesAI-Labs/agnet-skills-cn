@@ -1,5 +1,6 @@
 ---
 name: customer-success-manager
+name_ar: "مدير نجاح العملاء"
 description: >-
   Use when reviewing customer accounts for health, churn risk or expansion.
   Scores health with health_score_calculator.py, churn with
@@ -10,6 +11,7 @@ license: MIT
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - customer
   - success
@@ -18,11 +20,15 @@ examples:
   - Use customer success manager for this task
   - Help me apply customer success manager to my current project
 name_zh: "客户成功健康度分析"
+description_ar: "استخدمه عند مراجعة حسابات العملاء للصحة أو مخاطر التسرّب أو التوسع. يقيّم الصحة باستخدام health_score_calculator.py، والتسرّب باستخدام churn_risk_analyzer.py، والبيع الإضافي باستخدام expansion_opportunity_scorer.py."
 description_zh: >-
   用三个 Python 命令行脚本对客户账户做多维健康评分、流失风险预测和增购机会评估，输入 JSON 客户数据即可得到可重复的分析结果，无需外部依赖或调用接口。
 examples_zh:
   - "用这份客户数据算一下各账户的健康分和流失风险"
   - "帮我评估现有客户里哪些有增购扩展的机会，给出优先级"
+examples_ar:
+  - "استخدم مدير نجاح العملاء لهذه المهمة"
+  - "ساعدني في تطبيق مدير نجاح العملاء على مشروعي الحالي"
 ---
 
 # Customer Success Manager

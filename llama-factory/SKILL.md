@@ -1,5 +1,6 @@
 ---
 name: llama-factory
+name_ar: "الضبط الدقيق مع LLaMA-Factory"
 description: >-
   Expert guidance for fine-tuning LLMs with LLaMA-Factory - WebUI no-code, 100+
   models, 2/3/4/5/6/8-bit QLoRA, multimodal support
@@ -9,6 +10,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - fine-tuning
   - llama factory
@@ -20,11 +22,15 @@ examples:
   - Use llama factory for this task
   - Help me apply llama factory to my current project
 name_zh: "LLaMA-Factory 微调指南"
+description_ar: "إرشاد خبير للضبط الدقيق لنماذج LLM باستخدام LLaMA-Factory — واجهة WebUI بلا شيفرة، وأكثر من 100 نموذج، وQLoRA بدقة 2/3/4/5/6/8 بت، ودعم متعدد الوسائط."
 description_zh: >-
   基于 LLaMA-Factory 官方文档提供微调大模型的指导，支持 WebUI 无代码操作、100 多种模型、2 到 8 位 QLoRA 以及多模态训练，适合查询功能、配置方法和排查问题。
 examples_zh:
   - "用 LLaMA-Factory 的 WebUI 配置一次 Qwen 的 4 位 QLoRA 微调"
   - "LLaMA-Factory 里怎么用 LLaMA Board 启动多模态模型训练？"
+examples_ar:
+  - "استخدم الضبط الدقيق مع LLaMA-Factory لهذه المهمة"
+  - "ساعدني في تطبيق الضبط الدقيق مع LLaMA-Factory على مشروعي الحالي"
 ---
 
 # Llama-Factory Skill

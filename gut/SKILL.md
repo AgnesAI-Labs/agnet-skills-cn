@@ -1,5 +1,6 @@
 ---
 name: "gut"
+name_ar: "مجلة Gut"
 description: >-
   Use when targeting Gut (BMJ) or deciding whether a GI/hepatology manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,16 +9,21 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - gut
 examples:
   - Use gut for this task
   - Help me apply gut to my current project
 name_zh: "《Gut》期刊匹配"
+description_ar: "استخدمه عند الاستهداف لمجلة Gut (BMJ) أو عند تحديد ما إذا كانت مخطوطة في الجهاز الهضمي/الكبد تناسب هذه المنصة. يرمّز ملاءمة المجلة وتأطيرها ومعيار المنهج والأدلة وأسلوبها المعتمد وإعادة فحص التقديم الرسمي وتقديرات الرفض المكتبي."
 description_zh: "判断消化病学或肝病学稿件是否契合 BMJ 出版的 Gut：该刊结合临床消化病学、肝病学、胰腺病学与转化机制研究，强调循证医学证据和临床相关性，也欢迎紧扣疾病的机制研究；梳理匹配度、框架和桌拒风险。"
 examples_zh:
   - "我这篇肠道菌群与炎症性肠病的临床研究投 Gut 合适吗，还是更适合 Gastroenterology？"
   - "帮我按 Gut 的定位改写这篇肝病机制论文的摘要和引言"
+examples_ar:
+  - "استخدم مجلة Gut لهذه المهمة"
+  - "ساعدني في تطبيق مجلة Gut على مشروعي الحالي"
 ---
 
 # Gut (gut)

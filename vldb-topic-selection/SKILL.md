@@ -1,5 +1,6 @@
 ---
 name: "vldb-topic-selection"
+name_ar: "اختيار موضوع PVLDB"
 description: >-
   Use when deciding whether a project belongs at VLDB and in which PVLDB category, applying the data-management-primitive test, choosing among Regular, EA&B, Scalable Data Science, and Vision papers, and routing against SIGMOD, ICDE, CIDR, EDBT, PODS, KDD, systems venues, and The VLDB Journal.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - vldb
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use vldb topic selection for this task
   - Help me apply vldb topic selection to my current project
 name_zh: "VLDB 选题定位"
+description_ar: "يُستخدم عند تحديد ما إذا كان المشروع ينتمي إلى VLDB وفي أي فئة من فئات PVLDB، مع تطبيق اختبار البدائية في إدارة البيانات، والاختيار بين أوراق Regular وEA&B وScalable Data Science وVision، وتوجيهه مقارنةً بـ SIGMOD وICDE وCIDR وEDBT وPODS وKDD والأماكن المختصة بالأنظمة ومجلة The VLDB Journal."
 description_zh: "决定项目是否属于 VLDB 以及该投哪个 PVLDB 类别：用数据管理原语检验契合度，在 Regular、EA&B、Scalable Data Science 和 Vision 之间选择，并对照 SIGMOD、ICDE、CIDR、EDBT、PODS、KDD、系统会议和 The VLDB Journal 分流。"
 examples_zh:
   - "我的索引结构论文该投 PVLDB 的 Regular 还是 Scalable Data Science？"
   - "帮我判断这篇数据系统工作该投 VLDB 还是 SIGMOD"
+examples_ar:
+  - "استخدم اختيار موضوع PVLDB لهذه المهمة"
+  - "ساعدني في تطبيق اختيار موضوع PVLDB على مشروعي الحالي"
 ---
 
 # VLDB Topic Selection

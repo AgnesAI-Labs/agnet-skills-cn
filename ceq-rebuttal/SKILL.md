@@ -1,5 +1,6 @@
 ---
 name: "ceq-rebuttal"
+name_ar: "رد CEQ"
 description: >-
   Use when drafting the response letter for a revise-and-resubmit (R&R) at 《经济学(季刊)》 (China Economic Quarterly, CEQ) — where reviewers are typically field-trained and press hardest on identification, modern-DID compliance, and inference. Structures a point-by-point reply that concedes or rebuts with evidence. Use only after the manuscript itself has been revised.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ceq
   - rebuttal
@@ -15,10 +17,14 @@ examples:
   - Use ceq rebuttal for this task
   - Help me apply ceq rebuttal to my current project
 name_zh: "《经济学(季刊)》审稿回复"
+description_ar: "تُستخدم عند صياغة خطاب الرد لمراجعة وإعادة إرسال (R&R) في 《经济学(季刊)》(China Economic Quarterly، CEQ) — حيث يكون المراجعون عادة مدربين ميدانيًا ويضغطون أشد على التحديد والتوافق مع DID الحديث والاستدلال. يهيكل ردًا نقطة بنقطة يذعن أو يدحض بالأدلة. استخدمه فقط بعد مراجعة المخطوطة نفسها."
 description_zh: "为《经济学(季刊)》修改重投（R&R）撰写回复信：该刊审稿人多为海外训练的领域学者，火力集中在识别、现代 DID 合规与统计推断，需要逐条以证据承认或反驳；只应在正文修订完成后使用。"
 examples_zh:
   - "收到《经济学(季刊)》的 R&R，正文已改完，帮我起草逐条回复信"
   - "审稿人质疑交错 DID 和聚类标准误，回复信该怎么组织证据"
+examples_ar:
+  - "استخدم رد CEQ لهذه المهمة"
+  - "ساعدني في تطبيق رد CEQ على مشروعي الحالي"
 ---
 
 # 外审回复信（ceq-rebuttal）

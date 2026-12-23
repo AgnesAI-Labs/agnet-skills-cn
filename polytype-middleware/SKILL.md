@@ -1,17 +1,23 @@
 ---
 name: polytype-middleware
+name_ar: "وسيط PolyType"
 name_zh: "PolyType 中间件 API"
+description_ar: "تصميم أو مراجعة API العام لمكتبة وسيط PolyType بحيث تظل كاملة على net472 وnetstandard2.0 بينما يستخدم المستدعون على .NET الحديث where T : IShapeable<T> بلا شاهد. يُستخدم عند إضافة طرق عامة أو أحمال زائدة للشاهد أو TProvider أو أعضاء امتداد أو تقسيم #if NET / #if !NET."
 description: "Design or review the public API of a PolyType middleware library so it stays complete on net472 and netstandard2.0 while modern .NET callers use where T : IShapeable<T> with no witness. Use when adding generic methods, witness or TProvider overloads, extension members, or a #if NET / #if !NET split."
 description_zh: "设计或评审 PolyType 中间件库的公共 API：在 net472/netstandard2.0 上保持完整，同时让现代 .NET 调用方使用免 witness 的 IShapeable<T> 泛型方法、重载与 #if NET 分割。维护多目标包 API 时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 examples:
   - "Add a generic overload that works on net472"
   - "Review the API for downlevel completeness"
 examples_zh:
   - "加一个 net472 上也能用的泛型重载"
   - "检查一下 API 在旧框架上的完整性"
+examples_ar:
+  - "أضف حملاً زائداً عاماً يعمل على net472"
+  - "راجع API لاكتمال المستويات الأدنى"
 author: GitHub
 version: 1.0.0
 tags:

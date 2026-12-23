@@ -1,17 +1,23 @@
 ---
 name: agent-eval
+name_ar: "تقييم الوكلاء"
 name_zh: "智能体对比评测"
+description_ar: "يقارن وكلاء البرمجة (Claude Code، Aider، Codex، وغيرها) وجهًا لوجه على مهام مخصصة، ويقيس مقاييس معدل النجاح والتكلفة والوقت والاتساق."
 description: カスタムタスクでコーディングエージェント（Claude Code、Aider、Codex など）をヘッドツーヘッドで比較し、合格率、コスト、時間、一貫性のメトリクスを測定します
 description_zh: "用自定义任务对 Claude Code、Aider、Codex 等编码智能体做同题对比，测量通过率、成本、耗时和一致性指标。在决定选用哪个编码智能体时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 examples:
   - "Compare Claude Code vs Codex on my tasks"
   - "Measure pass rate and cost for each coding agent"
 examples_zh:
   - "在我的任务上对比 Claude Code 和 Codex"
   - "测一下各编码智能体的通过率和成本"
+examples_ar:
+  - "قارن Claude Code مع Codex على مهامي"
+  - "قِس معدل النجاح والتكلفة لكل وكيل برمجة"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

@@ -1,5 +1,6 @@
 ---
 name: "jimf-empirical-design"
+name_ar: "التصميم التجريبي — JIMF"
 description: >-
   Use when the cross-country/time-series data construction, sample, frequency, or measurement of a Journal of International Money and Finance (JIMF) manuscript is the bottleneck. Builds the international dataset and measurement; it does not establish causality (jimf-identification) or run robustness (jimf-robustness).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jimf
   - empirical
@@ -16,10 +18,14 @@ examples:
   - Use jimf empirical design for this task
   - Help me apply jimf empirical design to my current project
 name_zh: "《Journal of International Money and Finance》实证设计"
+description_ar: "استخدمها عندما يكون بناء البيانات عبر البلدان/السلاسل الزمنية أو العينة أو التردد أو القياس هو العقبة لمخطوطة Journal of International Money and Finance (JIMF). تبني مجموعة البيانات الدولية والقياس؛ ولا تؤسس السببية (jimf-identification) ولا تجري المتانة (jimf-robustness)."
 description_zh: "整理 JIMF 稿件的跨国与时间序列数据：样本、频率、变量测量和可比性（汇率口径、资本流动、主权利差、传递效应），解决不同数据源拼接与制度分期问题。"
 examples_zh:
   - "我的跨国面板把发达和新兴市场混在一起了，帮我检查 JIMF 实证设计的样本和测量"
   - "日度汇率和季度宏观数据频率不匹配，帮我设计 JIMF 稿件的对齐方案"
+examples_ar:
+  - "استخدم التصميم التجريبي — JIMF لهذه المهمة"
+  - "ساعدني في تطبيق التصميم التجريبي — JIMF على مشروعي الحالي"
 ---
 
 # Empirical Design (jimf-empirical-design)

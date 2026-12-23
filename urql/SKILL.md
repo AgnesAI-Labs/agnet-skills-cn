@@ -1,5 +1,6 @@
 ---
 name: urql
+name_ar: "عميل GraphQL urql"
 description: >-
   urql is a small, extensible GraphQL client for React, Preact, Vue, Svelte,
   Solid and plain JavaScript that sends queries, mutations and subscriptions and
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - graphql
   - react
@@ -23,11 +25,15 @@ examples:
   - Use urql for this task
   - Help me apply urql to my current project
 name_zh: "urql GraphQL 客户端"
+description_ar: "urql عميل GraphQL صغير وقابل للتوسيع لـ React وPreact وVue وSvelte وSolid وJavaScript العادي، يرسل الاستعلامات والطفرات والاشتراكات ويخزّن النتائج مؤقتاً. يُستخدم عندما يطلب المستخدم إضافة عميل GraphQL إلى الواجهة الأمامية أو جلب البيانات بـ useQuery أو useMutation أو إعداد تخزين مؤقت مُعيّر بـ Graphcache أو إضافة مصادقة أو إعادة محاولة أو تبادلات اشتراك أو استبدال Apollo Client بشيء أخف أو الترقية إلى urql 5."
 description_zh: >-
   urql 是轻量可扩展的 GraphQL 客户端，支持 React、Vue、Svelte 等框架的查询、变更与订阅，可通过 Graphcache 实现规范化缓存，并支持认证、重试等 exchange 扩展。
 examples_zh:
   - "帮我在这个 React 项目里接入 urql，用 useQuery 拉取文章列表"
   - "用 Graphcache 配置规范化缓存，让修改文章后列表自动同步"
+examples_ar:
+  - "استخدم عميل GraphQL urql لهذه المهمة"
+  - "ساعدني في تطبيق عميل GraphQL urql على مشروعي الحالي"
 ---
 
 # urql — Lightweight GraphQL Client

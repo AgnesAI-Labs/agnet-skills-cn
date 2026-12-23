@@ -1,5 +1,6 @@
 ---
 name: "telnyx-kit-twilio-switch"
+name_ar: "الانتقال من Twilio إلى Telnyx"
 description: >-
   Orient fast when moving from Twilio to Telnyx: concept and name mapping, the differences that silently break ported code, and when to hand off to the full telnyx-twilio-migration skill. Use when the user mentions Twilio, TwiML, a Messaging Service, or pasting Twilio code to convert.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - kit
@@ -17,10 +19,14 @@ examples:
   - Use telnyx kit twilio switch for this task
   - Help me apply telnyx kit twilio switch to my current project
 name_zh: "Telnyx 从 Twilio 迁移对照"
+description_ar: "توجّه بسرعة عند الانتقال من Twilio إلى Telnyx: تعيين المفاهيم والأسماء، والاختلافات التي تكسر الشيفرة المنقولة بصمت، ومتى تسلّم إلى مهارة telnyx-twilio-migration الكاملة. استخدمه عندما يذكر المستخدم Twilio أو TwiML أو Messaging Service، أو يلصق شيفرة Twilio للتحويل."
 description_zh: "从 Twilio 转到 Telnyx 时的快速对照：概念和名称映射（Account SID、TwiML、Messaging Service、Verify 等）、会导致移植代码静默失效的差异，以及何时应改用完整的 telnyx-twilio-migration 技能。"
 examples_zh:
   - "我有一段 Twilio 发短信代码，帮我对照改成 Telnyx 的写法"
   - "Twilio 的 Messaging Service SID 在 Telnyx 里对应什么"
+examples_ar:
+  - "استخدم الانتقال من Twilio إلى Telnyx لهذه المهمة"
+  - "ساعدني في تطبيق الانتقال من Twilio إلى Telnyx على مشروعي الحالي"
 ---
 
 # Coming from Twilio

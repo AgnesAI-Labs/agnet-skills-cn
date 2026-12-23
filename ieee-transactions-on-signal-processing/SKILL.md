@@ -1,5 +1,6 @@
 ---
 name: "ieee-transactions-on-signal-processing"
+name_ar: "مجلة IEEE Transactions on Signal Processing"
 description: >-
   Use when targeting IEEE Transactions on Signal Processing or deciding whether a signal-processing methods manuscript fits this venue. Encodes the journal's fit, the algorithm-plus-analysis bar, the baseline-and-guarantee expectation, the regular-paper-vs-correspondence framing, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ieee
   - transactions
@@ -17,10 +19,14 @@ examples:
   - Use ieee transactions on signal processing for this task
   - Help me apply ieee transactions on signal processing to my current project
 name_zh: "《IEEE Transactions on Signal Processing》期刊匹配"
+description_ar: "استخدمه عند الاستهداف لمجلة IEEE Transactions on Signal Processing أو عند تحديد ما إذا كانت مخطوطة مناهج معالجة إشارات تناسب هذه المنصة. يرمّز ملاءمة المجلة، ومعيار الخوارزمية + التحليل، وتوقع خط الأساس والضمان، وتأطير الورقة العادية مقابل المراسلة، وأسلوب المجلة، وإعادة فحص التقديم الرسمي، وتقديرات الرفض المكتبي."
 description_zh: "评估信号处理方法论文是否契合 IEEE 信号处理汇刊，要求新方法伴随理论分析或性能界，基线公平且可对照，并帮助区分常规论文与 Correspondence 的写法。"
 examples_zh:
   - "我的稀疏信号恢复论文投 IEEE Transactions on Signal Processing 合适吗？"
   - "这篇采样重构论文按 TSP 该写成长文还是 correspondence？"
+examples_ar:
+  - "استخدم مجلة IEEE Transactions on Signal Processing لهذه المهمة"
+  - "ساعدني في تطبيق مجلة IEEE Transactions on Signal Processing على مشروعي الحالي"
 ---
 
 # IEEE Transactions on Signal Processing (ieee-transactions-on-signal-processing)

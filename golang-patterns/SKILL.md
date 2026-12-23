@@ -1,17 +1,23 @@
 ---
 name: golang-patterns
+name_ar: "أنماط Go"
 name_zh: "Go 语言模式"
+description_ar: "أنماط تصميم وممارسات أفضل خاصة بلغة Go، تشمل functional options والواجهات الصغيرة وحقن التبعيات وأنماط التزامن ومعالجة الأخطاء وتنظيم الحزم. استخدمه عند العمل على كود Go لتطبيق أنماط Go المتعارف عليها."
 description: Go-specific design patterns and best practices including functional options, small interfaces, dependency injection, concurrency patterns, error handling, and package organization. Use when working with Go code to apply idiomatic Go patterns.
 description_zh: "Go 特有的设计模式与最佳实践：函数式选项、小接口、依赖注入、并发模式、错误处理与包组织。写 Go 代码需要惯用模式时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 examples:
   - "Apply functional options to this constructor"
   - "Review our goroutine error handling"
 examples_zh:
   - "给这个构造函数用函数式选项模式"
   - "看一下我们 goroutine 的错误处理"
+examples_ar:
+  - "طبّق functional options على هذا المُنشئ"
+  - "راجع معالجة الأخطاء في goroutines لدينا"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

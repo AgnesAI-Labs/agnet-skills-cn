@@ -1,5 +1,6 @@
 ---
 name: "spq-data-and-transparency"
+name_ar: "البيانات والشفافية في SPQ"
 description: >-
   Use when preparing the data, materials, and transparency posture for a Social Psychology Quarterly (SPQ) manuscript. SPQ ENCOURAGES sharing data, code, and materials but does NOT require it, and willingness to share has no impact on acceptance; the journal follows the ASA data-sharing norm and Code of Ethics. Covers quantitative and qualitative/interpretive transparency and confidentiality. Prepares the posture; it does not invent requirements.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - spq
   - data
@@ -16,10 +18,14 @@ examples:
   - Use spq data and transparency for this task
   - Help me apply spq data and transparency to my current project
 name_zh: "《Social Psychology Quarterly》数据与透明度"
+description_ar: "استخدمه عند إعداد البيانات والمواد وموقف الشفافية لمخطوطة في Social Psychology Quarterly (SPQ). تشجّع SPQ مشاركة البيانات والشيفرة والمواد لكنها لا تشترطها، ولا يؤثر الاستعداد للمشاركة على القبول؛ وتتبع المجلة معيار ASA لمشاركة البيانات ومدونة الأخلاقيات. يغطي شفافية الكمي والنوعي/التفسيري والسرية. يجهّز الموقف؛ ولا يختلق متطلبات."
 description_zh: "准备《Social Psychology Quarterly》（SPQ）的数据、材料和透明度安排：该刊鼓励但不强制共享，是否公开分享不影响录用，遵循 ASA 数据共享规范和伦理准则，分别处理定量与定性材料的保密与匿名。"
 examples_zh:
   - "SPQ 不强制公开数据，帮我写一份合适的数据与材料可用性声明"
   - "帮我检查定性访谈材料的匿名和保密安排是否符合 SPQ 透明度要求"
+examples_ar:
+  - "استخدم البيانات والشفافية في SPQ لهذه المهمة"
+  - "ساعدني في تطبيق البيانات والشفافية في SPQ على مشروعي الحالي"
 ---
 
 # Data & Transparency (spq-data-and-transparency)

@@ -1,17 +1,23 @@
 ---
 name: dotnet-timezone
+name_ar: "المناطق الزمنية في .NET"
 name_zh: ".NET 时区处理"
+description_ar: "إرشاد لمعالجة المناطق الزمنية في .NET لتطبيقات C#. استخدمها عند العمل مع TimeZoneInfo أو DateTimeOffset أو NodaTime أو التحويل إلى UTC أو التوقيت الصيفي أو الجدولة عبر المناطق الزمنية أو معرّفات المناطق الزمنية Windows/IANA عبر المنصات، أو عندما يحتاج مستخدم .NET إلى المنطقة الزمنية لمدينة أو عنوان أو منطقة أو بلد مع كود C# جاهز للنسخ واللصق."
 description: ".NET timezone handling guidance for C# applications. Use when working with TimeZoneInfo, DateTimeOffset, NodaTime, UTC conversion, daylight saving time, scheduling across timezones, cross-platform Windows/IANA timezone IDs, or when a .NET user needs the timezone for a city, address, region, or country and copy-paste-ready C# code."
 description_zh: ".NET/C# 时区处理指引：TimeZoneInfo、DateTimeOffset、NodaTime、UTC 转换、夏令时、跨时区排程与 Windows/IANA 时区 ID 映射，附可直接复制的代码。处理时区问题时使用。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 examples:
   - "Convert this UTC time to Tokyo time safely"
   - "Map IANA zone IDs on Windows"
 examples_zh:
   - "把这个 UTC 时间安全地转成东京时间"
   - "在 Windows 上映射 IANA 时区 ID"
+examples_ar:
+  - "حوّل وقت UTC هذا إلى وقت طوكيو بأمان"
+  - "اربط معرّفات مناطق IANA على Windows"
 author: GitHub
 version: 1.0.0
 tags:

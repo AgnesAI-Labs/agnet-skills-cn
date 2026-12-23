@@ -1,5 +1,6 @@
 ---
 name: "cvpr-writing-style"
+name_ar: "أسلوب كتابة CVPR"
 description: >-
   Use when writing or revising a CVPR paper's prose and figures, covering the 8-page budget where figures and tables count against the limit, the page-1 teaser figure convention, benchmark-table craft, claim calibration for a skeptical vision audience, and taking responsibility for tool-assisted text under CVPR's rules.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cvpr
   - style
@@ -15,10 +17,14 @@ examples:
   - Use cvpr writing style for this task
   - Help me apply cvpr writing style to my current project
 name_zh: "CVPR 写作规范"
+description_ar: "استخدمه عند كتابة أو مراجعة نثر وأشكال ورقة CVPR، ويغطي ميزانية 8 صفحات حيث تُحتسب الأشكال والجداول ضد الحد، واصطلاح شكل التشويق (teaser) في الصفحة 1، وحرفة جدول المعايير، ومعايرة الادعاءات لجمهور رؤية متشكك، وتحمل مسؤولية النص المدعوم بالأدوات وفق قواعد CVPR."
 description_zh: "撰写和修改 CVPR 论文正文与图表：在含图表 8 页的预算内写好第一页 teaser 图、基准表格和面向怀疑态度视觉审稿人的主张校准，让读者先 90 秒翻图表就能看懂问题—思路—收益，同时按 CVPR 规则对工具辅助文字负责。"
 examples_zh:
   - "CVPR 只有 8 页，帮我重排第一页 teaser 图和主表，让审稿人扫一眼就懂"
   - "帮我精简 CVPR 论文正文并检查图表占页和主张表述是否过头"
+examples_ar:
+  - "استخدم أسلوب كتابة CVPR لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب كتابة CVPR على مشروعي الحالي"
 ---
 
 # CVPR Writing Style

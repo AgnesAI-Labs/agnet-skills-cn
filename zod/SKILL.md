@@ -1,5 +1,6 @@
 ---
 name: zod
+name_ar: "التحقق من المخططات بـ Zod"
 description: >-
   Zod is a TypeScript-first schema library that validates data at runtime and
   infers static types from the same schema. Use when validating API request
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - validation
   - schema
@@ -23,11 +25,15 @@ examples:
   - Use zod for this task
   - Help me apply zod to my current project
 name_zh: "Zod 类型校验"
+description_ar: "Zod مكتبة مخططات موجّهة أولًا لـ TypeScript تتحقق من البيانات وقت التشغيل وتستنتج أنواعًا ساكنة من المخطط نفسه. يُستخدم عند التحقق من أجسام طلبات API، أو مدخلات النماذج، أو متغيرات البيئة أو ملفات الإعداد، أو تحليل JSON غير موثوق، أو الترحيل من Zod 3 إلى Zod 4. يغطي z.object، وsafeParse، وz.infer، والإكراه (coercion)، والاتحادات المميّزة، والتنقيحات (refinements)، وإخراج JSON Schema، وتغييرات API في v4."
 description_zh: >-
   Zod 是 TypeScript 优先的模式校验库，用同一份 schema 同时完成运行时校验和静态类型推断。适用于校验 API 请求体、表单输入、环境变量和配置文件，解析不可信 JSON，以及从 Zod 3 迁移到 Zod 4。
 examples_zh:
   - "用 Zod 4 给注册接口的请求体写 schema，并用 z.infer 导出类型"
   - "在启动时校验环境变量，缺失或格式错误就立即报错退出"
+examples_ar:
+  - "استخدم التحقق من المخططات بـ Zod لهذه المهمة"
+  - "ساعدني في تطبيق التحقق من المخططات بـ Zod على مشروعي الحالي"
 ---
 
 # Zod

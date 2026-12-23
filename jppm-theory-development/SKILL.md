@@ -1,5 +1,6 @@
 ---
 name: "jppm-theory-development"
+name_ar: "تطوير النظرية في JPP&M"
 description: >-
   Use when building the conceptual backbone of a Journal of Public Policy & Marketing (JPP&M) manuscript — theorizing why a policy lever changes marketplace behavior, for whom, and with what unintended effects. Builds the theory of the lever; it does not design the studies (jppm-methods).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jppm
   - theory
@@ -16,10 +18,14 @@ examples:
   - Use jppm theory development for this task
   - Help me apply jppm theory development to my current project
 name_zh: "《Journal of Public Policy & Marketing》理论构建"
+description_ar: "استخدم هذه المهارة عند بناء العمود الفقري المفاهيمي لمخطوطة في Journal of Public Policy & Marketing (JPP&M) — تنظير سبب تغيير رافعة السياسة العامة لسلوك السوق، ولمن، وبأي آثار غير مقصودة. تبني نظرية الرافعة؛ ولا تصمم الدراسات (jppm-methods)."
 description_zh: "为 JPP&M 稿件搭建概念框架：解释某项政策工具为何、对谁、通过什么机制改变市场行为，以及可能带来哪些意外后果，如替代效应或信息过载。只构建政策工具的理论，不负责研究设计。"
 examples_zh:
   - "我的稿子只说政策会有效，帮我补上为什么有效、对谁有效的机制框架"
   - "帮我推导平台或企业会如何回应这项规则，并写成 JPP&M 可接受的理论假设"
+examples_ar:
+  - "استخدم تطوير النظرية في JPP&M لهذه المهمة"
+  - "ساعدني في تطبيق تطوير النظرية في JPP&M على مشروعي الحالي"
 ---
 
 # Theory Development (jppm-theory-development)

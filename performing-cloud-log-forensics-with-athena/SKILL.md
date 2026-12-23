@@ -1,5 +1,6 @@
 ---
 name: "performing-cloud-log-forensics-with-athena"
+name_ar: "الأدلة الجنائية للسجلات بـ Athena"
 description: >-
   'Uses AWS Athena to query CloudTrail, VPC Flow Logs, S3 access logs, and ALB logs for forensic investigation. Covers CREATE TABLE DDL with partition projection, forensic SQL queries for detecting unauthorized access, data exfiltration, lateral movement, and privilege escalation. Use when investigating AWS security incidents or building cloud-native forensic workflows at scale. '
 author: "mukul975"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - cloud
   - log
@@ -17,10 +19,14 @@ examples:
   - Use performing cloud log forensics with athena for this task
   - Help me apply performing cloud log forensics with athena to my current project
 name_zh: "AWS Athena 云日志取证"
+description_ar: "يستخدم AWS Athena للاستعلام عن CloudTrail وVPC Flow Logs وسجلات وصول S3 وسجلات ALB للتحقيق الجنائي. يغطي CREATE TABLE DDL بإسقاط الأقسام، واستعلامات SQL جنائية لاكتشاف الوصول غير المصرّح به وتسريب البيانات والحركة الجانبية وتصعيد الصلاحيات. استخدمه عند التحقيق في حوادث أمن AWS أو بناء تدفقات تحقيق جنائي سحابية على نطاق واسع."
 description_zh: "用 AWS Athena 查询 CloudTrail、VPC Flow Logs、S3 访问日志和 ALB 日志，包含分区投影的 CREATE TABLE DDL 和用于检测未授权访问、数据外传、横向移动和提权的 SQL 查询，适合大规模云取证分析。"
 examples_zh:
   - "在 Athena 里建带分区投影的 CloudTrail 表并排查未授权 API 调用"
   - "写一段 Athena SQL 分析 VPC Flow Logs 和 S3 访问日志，找出数据外传迹象"
+examples_ar:
+  - "استخدم الأدلة الجنائية للسجلات بـ Athena لهذه المهمة"
+  - "ساعدني في تطبيق الأدلة الجنائية للسجلات بـ Athena على مشروعي الحالي"
 ---
 
 # Performing Cloud Log Forensics with AWS Athena

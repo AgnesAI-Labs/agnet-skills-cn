@@ -1,17 +1,23 @@
 ---
 name: azure-eventgrid-dotnet
+name_ar: "Azure Event Grid (.NET)"
 name_zh: "Event Grid .NET"
+description_ar: "Azure Event Grid SDK لـ .NET. مكتبة عميل لنشر واستهلاك الأحداث مع Azure Event Grid. تُستخدم للبنى الحدثية ومراسلة النشر/الاشتراك وCloudEvents وEventGridEvents. التشغيلات: «Event Grid» و«EventGridPublisherClient» و«CloudEvent» و«EventGridEvent» و«publish events .NET» و«event-driven» و«pub/sub»."
 description: "Azure Event Grid SDK for .NET. Client library for publishing and consuming events with Azure Event Grid. Use for event-driven architectures, pub/sub messaging, CloudEvents, and EventGridEvents. Triggers: \"Event Grid\", \"EventGridPublisherClient\", \"CloudEvent\", \"EventGridEvent\", \"publish events .NET\", \"event-driven\", \"pub/sub\"."
 description_zh: "Azure Event Grid .NET 客户端库：向主题、域和命名空间发布事件，支持 CloudEvents 与 EventGridEvents，用于事件驱动架构和发布订阅。在 .NET 中接入事件总线时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Publish an event to our Event Grid topic"
   - "Set up pub/sub with CloudEvents"
 examples_zh:
   - "往我们的 Event Grid 主题发一条事件"
   - "用 CloudEvents 搭一套发布订阅"
+examples_ar:
+  - "انشر حدثًا إلى موضوع Event Grid لدينا"
+  - "أعد pub/sub مع CloudEvents"
 author: Microsoft
 version: 1.0.0
 tags:

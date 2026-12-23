@@ -1,17 +1,23 @@
 ---
 name: rhino3d-scripts
+name_ar: "برمجة Rhinoceros 3D"
 name_zh: "Rhino 3D 脚本"
+description_ar: "كتابة وتصحيح أخطاء الشيفرات النصية لـ Rhinoceros 3D (Rhino 8 وما بعده). استخدمه عند طلب كتابة RhinoScript (VBScript / .rvb / .vbs) أو RhinoPython أو شيفرات مبنية على RhinoCommon؛ أتمتة مهام النمذجة في Rhino؛ بناء وحدات ماكرو للأوامر؛ التعامل مع مجسمات Rhino وطبقاتها وكتلها وعناصر مستنداتها؛ اختيار العناصر من مساحة العرض؛ التحكم في إعادة الرسم والتراجع؛ أو تحميل الشيفرات وتشغيلها من محرر Rhino Script Editor. يغطي rhinoscriptsyntax وscriptcontext ونطاقات Rhino.* من RhinoCommon (Rhino.Geometry، Rhino.DocObjects، Rhino.Input، Rhino.UI، Rhino.Display، Rhino.FileIO) ومحرر Rhino 8 الموحد Script Editor."
 description: "Authoring and debugging scripts for Rhinoceros 3D (Rhino 8 and later). Use when asked to write RhinoScript (VBScript / .rvb / .vbs), RhinoPython, or RhinoCommon-based scripts; automate Rhino modeling tasks; build command macros; manipulate Rhino geometry, layers, blocks, or document objects; pick objects from the viewport; control redraw and undo; or load and run scripts from the Rhino Script Editor. Covers `rhinoscriptsyntax`, `scriptcontext`, the `Rhino.*` RhinoCommon namespaces (`Rhino.Geometry`, `Rhino.DocObjects`, `Rhino.Input`, `Rhino.UI`, `Rhino.Display`, `Rhino.FileIO`), and the Rhino 8 unified Script Editor."
 description_zh: "编写和调试 Rhinoceros 3D（Rhino 8+）脚本：RhinoScript、RhinoPython 与 RhinoCommon，自动化建模、命令宏、几何/图层/块操作、视口拾取与撤销控制。写 Rhino 自动化脚本时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 examples:
   - "Write a RhinoPython script for this model"
   - "Automate layer creation with RhinoCommon"
 examples_zh:
   - "写一个 RhinoPython 脚本建这个模型"
   - "用 RhinoCommon 批量建图层"
+examples_ar:
+  - "اكتب شيفرة RhinoPython لهذا النموذج"
+  - "أتمت إنشاء الطبقات باستخدام RhinoCommon"
 author: GitHub
 version: 1.0.0
 tags:

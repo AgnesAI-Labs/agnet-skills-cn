@@ -1,5 +1,6 @@
 ---
 name: "telnyx-cli"
+name_ar: "Telnyx CLI"
 description: >-
   Use the Telnyx CLI to manage phone numbers, send messages, make calls, and access all Telnyx APIs from the terminal. 946 commands auto-generated from the OpenAPI spec — every API endpoint is a CLI command.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - cli
@@ -15,10 +17,14 @@ examples:
   - Use telnyx cli for this task
   - Help me apply telnyx cli to my current project
 name_zh: "Telnyx 命令行工具"
+description_ar: "استخدم Telnyx CLI لإدارة أرقام الهاتف، وإرسال الرسائل، وإجراء المكالمات، والوصول إلى جميع واجهات Telnyx API من الطرفية. 946 أمرًا مولّدًا تلقائيًا من مواصفة OpenAPI — كل نقطة نهاية API هي أمر CLI."
 description_zh: "通过 Telnyx CLI 在终端管理电话号码、发送消息、发起通话并访问全部 Telnyx API；946 条命令由 OpenAPI 规范自动生成，每个 API 端点对应一条 CLI 命令。"
 examples_zh:
   - "用 telnyx CLI 查一下账户下的号码列表"
   - "在终端用 telnyx 命令发一条测试短信并查看通话记录"
+examples_ar:
+  - "استخدم Telnyx CLI لهذه المهمة"
+  - "ساعدني في تطبيق Telnyx CLI على مشروعي الحالي"
 ---
 
 # Telnyx CLI

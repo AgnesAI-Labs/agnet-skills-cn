@@ -1,5 +1,6 @@
 ---
 name: "sci-submission"
+name_ar: "تقديم Science"
 description: >-
   Use as the final preflight before submitting to Science (AAAS) — a complete checklist across significance, format, figures, statistics, data availability, references, and required submission files, so nothing that triggers an editorial bounce is left unresolved. Bundles ready-to-fill templates.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - sci
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use sci submission for this task
   - Help me apply sci submission to my current project
 name_zh: "《Science》投稿检查"
+description_ar: "يُستخدم كفحص نهائي قبل التقديم إلى Science (AAAS): قائمة تحقق شاملة تغطي الأهمية والتنسيق والأشكال والإحصاءات وتوافر البيانات والمراجع وملفات التقديم المطلوبة، حتى لا يبقى شيء يسبب ارتجاعًا تحريريًا دون حل. يتضمن قوالب جاهزة للتعبئة."
 description_zh: "作为向 Science（AAAS）投稿前的最终闸口，覆盖广泛意义、格式、图表、统计、数据可用性、参考文献和必需提交文件的完整检查清单，并附可直接填写的模板。"
 examples_zh:
   - "准备投 Science 了，帮我过一遍投稿前总检查清单"
   - "帮我检查 Science 投稿文件是否齐全，别被编辑退回"
+examples_ar:
+  - "استخدم تقديم Science لهذه المهمة"
+  - "ساعدني في تطبيق تقديم Science على مشروعي الحالي"
 ---
 
 # Submission Preflight (sci-submission)

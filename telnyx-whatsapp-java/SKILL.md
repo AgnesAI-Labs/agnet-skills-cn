@@ -1,5 +1,6 @@
 ---
 name: "telnyx-whatsapp-java"
+name_ar: "WhatsApp — Java SDK"
 description: >-
   Send WhatsApp messages, manage templates, WABAs, and phone numbers via the Telnyx WhatsApp Business API.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - whatsapp
@@ -16,10 +18,14 @@ examples:
   - Use telnyx whatsapp java for this task
   - Help me apply telnyx whatsapp java to my current project
 name_zh: "Telnyx WhatsApp 消息（Java）"
+description_ar: "أرسل رسائل WhatsApp، وأدِر القوالب وWABAs وأرقام الهاتف عبر Telnyx WhatsApp Business API."
 description_zh: "Java 项目使用 Telnyx SDK 发送 WhatsApp 消息，并管理模板、WABA 商业账户与 WhatsApp 电话号码资源。"
 examples_zh:
   - "Java 里怎么通过 Telnyx 发 WhatsApp 消息"
   - "用 Java SDK 管理 WABA 账号和模板"
+examples_ar:
+  - "استخدم WhatsApp — Java SDK لهذه المهمة"
+  - "ساعدني في تطبيق WhatsApp — Java SDK على مشروعي الحالي"
 ---
 
 # Telnyx WhatsApp Business API - Java

@@ -1,17 +1,23 @@
 ---
 name: azure-validate
+name_ar: "التحقق من تهيئة Azure"
 name_zh: "Azure 部署校验"
+description_ar: "تحقق قبل النشر من جاهزية Azure. شغّل فحوصات معمّقة للتهيئة والبنية التحتية (Bicep أو Terraform) وتعيينات أدوار RBAC وصلاحيات managed identity والمتطلبات الأساسية قبل النشر. متى: تحقق من تطبيقي، افحص جاهزية النشر، شغّل فحوصات preflight، تحقق من التهيئة، افحص إن كان جاهزًا للنشر، تحقق من azure.yaml، تحقق من Bicep، اختبر قبل النشر، استكشف أخطاء النشر وأصلحها، تحقق من Azure Functions، تحقق من تطبيق الدوال، تحقق من النشر بدون خادم، تحقق من أدوار RBAC، افحص تعيينات الأدوار، راجع صلاحيات managed identity، تحليل what-if، تحقق من نشر Container Apps."
 description: "Pre-deployment validation for Azure readiness. Run deep checks on configuration, infrastructure (Bicep or Terraform), RBAC role assignments, managed identity permissions, and prerequisites before deploying. WHEN: validate my app, check deployment readiness, run preflight checks, verify configuration, check if ready to deploy, validate azure.yaml, validate Bicep, test before deploying, troubleshoot deployment errors, validate Azure Functions, validate function app, validate serverless deployment, verify RBAC roles, check role assignments, review managed identity permissions, what-if analysis, validate Container Apps deployment."
 description_zh: "部署前的 Azure 就绪校验：深度检查配置、基建（Bicep/Terraform）、RBAC 角色分配、托管标识权限与前置条件，含 what-if 分析。部署前想知道能不能部署成功时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Validate this app is ready to deploy"
   - "Verify RBAC roles before deployment"
 examples_zh:
   - "校验一下这个应用能不能部署"
   - "部署前核对 RBAC 角色分配"
+examples_ar:
+  - "تحقق من أن هذا التطبيق جاهز للنشر"
+  - "تحقق من أدوار RBAC قبل النشر"
 author: Microsoft
 version: 1.2.5
 tags:

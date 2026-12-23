@@ -1,5 +1,6 @@
 ---
 name: "ppopp-related-work"
+name_ar: "العمل ذو الصلة في PPoPP"
 description: >-
   Use when writing or auditing a PPoPP paper's related-work and positioning, covering the parallel-programming literature lanes (concurrent data structures, runtimes/schedulers, GPU/accelerators, memory models, parallel algorithms), delta-first comparison against the nearest competitor, double-blind self-citation, and separating PPoPP work from CGO/PLDI/POPL/SC neighbors.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ppopp
   - related
@@ -16,10 +18,14 @@ examples:
   - Use ppopp related work for this task
   - Help me apply ppopp related work to my current project
 name_zh: "PPoPP 相关工作"
+description_ar: "يُستخدم عند كتابة أو تدقيق العمل ذو الصلة وتحديد موقع ورقة PPoPP، ويغطي مسارات أدبيات البرمجة المتوازية (البنى البيانات المتزامنة، وأنظمة التشغيل/المجدولات، وGPU/المسرّعات، ونماذج الذاكرة، والخوارزميات المتوازية)، والمقارنة القائمة على الدلتا مع أقرب منافس، والاستشهاد الذاتي في السرية المزدوجة، وفصل أعمال PPoPP عن أعمال CGO/PLDI/POPL/SC المجاورة."
 description_zh: "撰写或审查 PPoPP 论文的相关工作定位：覆盖并发数据结构、运行时与调度器、GPU 与加速器、内存模型和并行算法等文献脉络，用可度量的差异对比最近竞争者，保持双盲自引，并区分 PPoPP 与 CGO、PLDI、POPL、SC 的工作。"
 examples_zh:
   - "帮我按差异优先的写法重写 PPoPP 相关工作，对比最近的并发数据结构"
   - "这篇论文更像 CGO 的工作，在 PPoPP 里怎么划清相关工作和定位？"
+examples_ar:
+  - "استخدم العمل ذو الصلة في PPoPP لهذه المهمة"
+  - "ساعدني في تطبيق العمل ذو الصلة في PPoPP على مشروعي الحالي"
 ---
 
 # PPoPP Related Work

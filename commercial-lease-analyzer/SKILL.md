@@ -1,5 +1,6 @@
 ---
 name: commercial-lease-analyzer
+name_ar: "محلل العقود التجارية"
 description: >-
   Decode a commercial lease before signing or renewing -- true all-in occupancy
   cost (base rent plus NNN/CAM plus escalations), the clauses that hurt small
@@ -12,6 +13,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - commercial
   - lease
@@ -20,11 +22,15 @@ examples:
   - Use commercial lease analyzer for this task
   - Help me apply commercial lease analyzer to my current project
 name_zh: "商业租约分析"
+description_ar: "فكّك عقد الإيجار التجاري قبل التوقيع أو التجديد — التكلفة الإجمالية الحقيقية للإشغال (الإيجار الأساسي زائد NNN/CAM زائد الزيادات)، والبنود التي تضر المستأجرين الصغار (الضمانات الشخصية، الانتقال، الترميم)، والمطالب التفاوضية التي يمنحها المالكون عادة. عقد الإيجار هو أكبر تكلفة ثابتة لمعظم الشركات الصغيرة والمتوسطة وأقل مستند يُقرأ."
 description_zh: >-
   签约或续约前解析商业租约，计算含基础租金、NNN/CAM 费用和逐年递增的真实总占用成本，识别对小租户不利的条款并给出常见谈判诉求。
 examples_zh:
   - "帮我读一下这份商铺租约 PDF，算算每年的实际占用成本是多少"
   - "这个租约里有个人担保和恢复原状条款，我该怎么跟房东谈？"
+examples_ar:
+  - "استخدم محلل العقود التجارية لهذه المهمة"
+  - "ساعدني في تطبيق محلل العقود التجارية على مشروعي الحالي"
 ---
 
 # Commercial Lease Analyzer

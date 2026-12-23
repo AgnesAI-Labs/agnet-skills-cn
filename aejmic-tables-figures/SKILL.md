@@ -1,5 +1,6 @@
 ---
 name: "aejmic-tables-figures"
+name_ar: "جداول ورسوم AEJ: Micro"
 description: >-
   Use when presenting results for an American Economic Journal: Microeconomics (AEJ: Micro) manuscript — propositions, numerical examples, schematic theory figures, and empirical/experimental tables. Builds exhibits to AEA house norms; it does not derive the results (see aejmic-theory-model).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - aejmic
   - tables
@@ -16,10 +18,14 @@ examples:
   - Use aejmic tables figures for this task
   - Help me apply aejmic tables figures to my current project
 name_zh: "《American Economic Journal: Microeconomics》图表制作"
+description_ar: "يُستخدم عند عرض النتائج لمخطوطة American Economic Journal: Microeconomics (AEJ: Micro) — القضايا (propositions)، والأمثلة العددية، والأشكال النظرية التخطيطية، والجداول التجريبية/التجريبية. يبني المعروضات وفق أعراف AEA الداخلية؛ ولا يشتق النتائج (راجع aejmic-theory-model)."
 description_zh: "设计和呈现《American Economic Journal: Microeconomics》（AEJ: Micro）稿件中的命题、数值算例、示意图与实证表格，遵循 AEA 版式，如用括号标准误而非显著性星号。适合结果被埋在文字里、需要让形式化结论直观可读时使用。"
 examples_zh:
   - "帮我把这几个命题整理成 AEJ Micro 规范的编号形式并配上数值算例"
   - "按 AEA 体例重做这张回归表，去掉显著性星号改用标准误"
+examples_ar:
+  - "استخدم جداول ورسوم AEJ: Micro لهذه المهمة"
+  - "ساعدني في تطبيق جداول ورسوم AEJ: Micro على مشروعي الحالي"
 ---
 
 # Result Presentation: Propositions, Examples & Exhibits (aejmic-tables-figures)

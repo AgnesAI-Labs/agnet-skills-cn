@@ -1,5 +1,6 @@
 ---
 name: "stoc-reproducibility"
+name_ar: "قابلية إعادة الإنتاج في STOC"
 description: >-
   Use when hardening a STOC (ACM Symposium on Theory of Computing) paper so its results can be independently checked — proof completeness across the extended-abstract/full-version split, single-source builds that prevent statement drift between the two documents, and determinism for any computation a claim relies on.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - stoc
   - reproducibility
@@ -15,10 +17,14 @@ examples:
   - Use stoc reproducibility for this task
   - Help me apply stoc reproducibility to my current project
 name_zh: "STOC 可复现性"
+description_ar: "استخدمه عند تقوية ورقة STOC (ACM Symposium on Theory of Computing) ليتمكن من فحص نتائجها باستقلال — اكتمال البرهان عبر تقسيم الملخص الممتد/النسخة الكاملة، والبناء من مصدر واحد الذي يمنع انحراف الصياغة بين الوثيقتين، والحتمية لأي حساب يعتمد عليه ادعاء."
 description_zh: "让 STOC（ACM 计算理论研讨会）论文的结论可被第三方独立核验：处理 12 页扩展摘要与 arXiv/ECCC 完整版之间证明完整性和陈述一致性，用单一来源构建避免两份文档漂移，并保证依赖的计算可确定性复现。"
 examples_zh:
   - "帮我对一下 STOC 投稿的正文摘要和完整版证明，有没有定理陈述不一致"
   - "我的证明依赖一段计算，怎么保证别人能独立复现这个结果"
+examples_ar:
+  - "استخدم قابلية إعادة الإنتاج في STOC لهذه المهمة"
+  - "ساعدني في تطبيق قابلية إعادة الإنتاج في STOC على مشروعي الحالي"
 ---
 
 # STOC Reproducibility

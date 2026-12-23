@@ -1,5 +1,6 @@
 ---
 name: "reform-of-economic-system"
+name_ar: "مجلة إصلاح النظام الاقتصادي"
 description: >-
   Use when targeting 《经济体制改革》(Reform of Economic System — 四川省社会科学院主管主办的经济理论 CSSCI 双月刊, 1983 年创刊, FounderSS 在线投审稿) or deciding whether a Chinese social-science/econ/management manuscript fits this journal. Applies the journal's fit, framing, abstract/keyword house-style, official-submission-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - reform
   - economic
@@ -16,10 +18,14 @@ examples:
   - Use reform of economic system for this task
   - Help me apply reform of economic system to my current project
 name_zh: "《经济体制改革》期刊匹配"
+description_ar: "استخدمه عند الاستهداف لمجلة 《经济体制改革》(Reform of Economic System — مجلة كل شهرين CSSCI في النظرية الاقتصادية تشرف عليها وتديرها أكاديمية سيتشوان للعلوم الاجتماعية، أُسست عام 1983، تقديم ومراجعة عبر FounderSS) أو عند تحديد ما إذا كانت مخطوطة صينية في العلوم الاجتماعية/الاقتصاد/الإدارة تناسب هذه المجلة. يطبق ملاءمة المجلة والتأطير وأسلوب الملخص/الكلمات المفتاحية وفحص التقديم الرسمي وتوجيهات الرفض المكتبي."
 description_zh: "针对《经济体制改革》这本四川省社科院主办的 CSSCI 双月刊，判断中文经管稿是否适合投递并调整叙事：该刊偏重体制机制改革、要素市场、营商环境、国企改革与区域试点，要求讲清政策背景、试点选择和反事实，摘要约 150 字、关键词 3–6 个，走 FounderSS 在线投稿。"
 examples_zh:
   - "帮我判断这篇营商环境改革稿件适不适合投《经济体制改革》"
   - "按《经济体制改革》的要求改一下摘要、关键词和引言框架"
+examples_ar:
+  - "استخدم مجلة إصلاح النظام الاقتصادي لهذه المهمة"
+  - "ساعدني في تطبيق مجلة إصلاح النظام الاقتصادي على مشروعي الحالي"
 ---
 
 # 《经济体制改革》投稿（reform-of-economic-system）

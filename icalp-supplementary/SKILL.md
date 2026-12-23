@@ -1,5 +1,6 @@
 ---
 name: "icalp-supplementary"
+name_ar: "مواد ICALP التكميلية"
 description: >-
   Use when splitting an ICALP (EATCS) theory paper between the first ten pages after the title page (which every referee reads) and the rest of the full-version submission (read at the committee's discretion; there is no page limit) — deciding what a referee must see early versus what may be deferred, ensuring every deferred proof is actually present and findable, and keeping the split consistent with lightweight double-blind review.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - icalp
   - supplementary
@@ -15,10 +17,14 @@ examples:
   - Use icalp supplementary for this task
   - Help me apply icalp supplementary to my current project
 name_zh: "ICALP 补充材料"
+description_ar: "استخدمه عند تقسيم ورقة نظرية في ICALP (EATCS) بين العشر صفحات الأولى بعد صفحة العنوان (التي يقرأها كل مراجع) وبقية تقديم النسخة الكاملة (تُقرأ حسب تقدير اللجنة؛ لا يوجد حد صفحات) — تحديد ما يجب أن يراه المراجع مبكرًا مقابل ما يمكن تأجيله، وضمان وجود كل إثبات مؤجل وإمكان العثور عليه فعليًا، وإبقاء التقسيم متسقًا مع المراجعة مزدوجة التعمية الخفيفة."
 description_zh: "为 ICALP 理论论文划分标题页后前十页（每位审稿人必读）与其余无页数限制的完整版内容（委员会酌情阅读），决定哪些证明必须前置、哪些可以后置且确实可找到，并保持与轻量双盲审稿一致。"
 examples_zh:
   - "ICALP 投稿没有页数上限，帮我把必须放前十页的定理和可后置的证明分开"
   - "审稿人只读前十页，我的关键引理该放哪里才能在 ICALP 初筛时被看到？"
+examples_ar:
+  - "استخدم مواد ICALP التكميلية لهذه المهمة"
+  - "ساعدني في تطبيق مواد ICALP التكميلية على مشروعي الحالي"
 ---
 
 # ICALP Supplementary (the body / appendix / full-version split)

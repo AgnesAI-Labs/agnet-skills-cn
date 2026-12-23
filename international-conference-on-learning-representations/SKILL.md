@@ -1,5 +1,6 @@
 ---
 name: "international-conference-on-learning-representations"
+name_ar: "المؤتمر الدولي لتمثيلات التعلم"
 description: >-
   Use when targeting International Conference on Learning Representations (ICLR) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for AI/ML flagship.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - international
   - conference
@@ -17,10 +19,14 @@ examples:
   - Use international conference on learning representations for this task
   - Help me apply international conference on learning representations to my current project
 name_zh: "ICLR 会议匹配"
+description_ar: "استخدمه عند الاستهداف في المؤتمر الدولي لتمثيلات التعلم (ICLR) أو عند تقرير مدى ملاءمة مخطوطة علوم حاسوب لهذه المنصة. يرمّز ملاءمة المؤتمر وتأطيره ومستوى الأدلة وفحوص دورة التقديم ونهج الرد على المراجعات ومخاطر الرفض الأولي للحدث الرائد في الذكاء الاصطناعي/تعلم الآلة."
 description_zh: "判断表示学习、深度学习、生成模型和优化论文是否适合投 ICLR：要求工作能经受公开评审、修改和快速演进的前沿对比，并梳理会议定位、投稿周期、审稿回复策略与桌拒风险。"
 examples_zh:
   - "我的生成模型新方法适合投 ICLR 吗？"
   - "按 ICLR 公开评审的特点帮我评估这篇表示学习论文的定位"
+examples_ar:
+  - "استخدم المؤتمر الدولي لتمثيلات التعلم لهذه المهمة"
+  - "ساعدني في تطبيق المؤتمر الدولي لتمثيلات التعلم على مشروعي الحالي"
 ---
 
 # International Conference on Learning Representations (ICLR)

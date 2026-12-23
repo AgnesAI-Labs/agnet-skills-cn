@@ -1,5 +1,6 @@
 ---
 name: "executing-phishing-simulation-campaign"
+name_ar: "تنفيذ حملات التصيّد المحاكاة"
 description: >-
   'Executes authorized phishing simulation campaigns to assess an organization''s susceptibility to email-based social engineering attacks. The tester designs realistic phishing scenarios, builds credential harvesting infrastructure, sends targeted phishing emails, and tracks open rates, click-through rates, and credential submission rates to measure human security awareness. Activates for requests involving phishing simulation, social engineering assessment, email security testing, or security awareness measurement. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - executing
   - phishing
@@ -17,10 +19,14 @@ examples:
   - Use executing phishing simulation campaign for this task
   - Help me apply executing phishing simulation campaign to my current project
 name_zh: "钓鱼模拟演练执行"
+description_ar: "ينفذ حملات تصيّد محاكاة مصرحًا بها لتقييم قابلية المؤسسة للوقوع في هجمات الهندسة الاجتماعية القائمة على البريد الإلكتروني. يصمم المختبِر سيناريوهات تصيّد واقعية، ويبني بنية تحتية لجمع بيانات الاعتماد، ويرسل رسائل تصيّد موجهة، ويتتبع معدلات الفتح والنقر وإرسال بيانات الاعتماد لقياس الوعي الأمني البشري. يُفعّل للطلبات المتعلقة بمحاكاة التصيّد، أو تقييم الهندسة الاجتماعية، أو اختبار أمن البريد الإلكتروني، أو قياس الوعي الأمني."
 description_zh: "在获得书面授权后设计和执行钓鱼模拟活动，用 GoPhish 等平台搭建凭据收集基础设施、发送定向钓鱼邮件，并跟踪打开率、点击率和凭据提交率来衡量员工安全意识。"
 examples_zh:
   - "用 GoPhish 设计并执行一次面向财务部门的授权钓鱼模拟，统计点击和提交凭据比例"
   - "搭建一套钓鱼演练域名和落地页，评估员工对可疑邮件的报告率"
+examples_ar:
+  - "استخدم تنفيذ حملات التصيّد المحاكاة لهذه المهمة"
+  - "ساعدني في تطبيق تنفيذ حملات التصيّد المحاكاة على مشروعي الحالي"
 ---
 # Executing Phishing Simulation Campaign
 

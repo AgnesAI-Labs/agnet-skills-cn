@@ -1,5 +1,6 @@
 ---
 name: worldmonitor
+name_ar: "لوحة World Monitor"
 description: >-
   World Monitor is an open-source real-time global intelligence dashboard that
   aggregates news, conflict, market, maritime, aviation, cyber and
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - intelligence
   - news-aggregation
@@ -23,11 +25,15 @@ examples:
   - Use worldmonitor for this task
   - Help me apply worldmonitor to my current project
 name_zh: "World Monitor 情报监控"
+description_ar: "World Monitor لوحة استخبارات عالمية فورية مفتوحة المصدر تجمع بيانات الأخبار والصراعات والأسواق والملاحة البحرية والطيران والأمن السيبراني والبنية التحتية وتقدمها عبر خادم MCP وواجهة REST API وCLI ومجموعات SDK. يُستخدم عندما يطلب المستخدم الاستعلام عن World Monitor من سكربت أو وكيل، أو الحصول على درجة مخاطر دولة أو موجز، أو سحب تدفقات الصراعات أو الأمن السيبراني أو العقوبات أو الأسواق، أو ربط خادم World Monitor MCP، أو استضافة اللوحة ذاتيًا."
 description_zh: >-
   World Monitor 开源实时全球情报看板，聚合新闻、冲突、市场、海运、航空、网络和基础设施数据，可通过 MCP 服务器、REST API、CLI 和 SDK 查询。
 examples_zh:
   - "通过 World Monitor 的 MCP 服务器查某个国家的风险评分"
   - "从 World Monitor 拉取最新的冲突和网络攻击情报数据"
+examples_ar:
+  - "استخدم لوحة World Monitor لهذه المهمة"
+  - "ساعدني في تطبيق لوحة World Monitor على مشروعي الحالي"
 ---
 
 # World Monitor

@@ -1,0 +1,12 @@
+{
+  "mode": "multi-perspective",
+  "allowSubagents": false,
+  "allowParallel": false,
+  "maxConcurrency": 1,
+  "maxSubagents": 0,
+  "allowNestedSubagents": false,
+  "maxRounds": 8,
+  "timeoutMs": 600000,
+  "maxRetries": 1,
+  "budget": 200000
+}

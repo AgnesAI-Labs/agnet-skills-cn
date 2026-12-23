@@ -1,17 +1,23 @@
 ---
 name: embedding-anisotropy-check
+name_ar: "فحص تباين التضمينات"
 name_zh: "向量各向异性校验"
+description_ar: "استخدمها قبل الإبلاغ عن أي تشابه جيبي محسوب على تضمينات أو حالات مخفية لمحوّل، سواء حسب الوكيل المتجهات أو حمّلها. تقيس تباين كل جهة، وتوسّط بوسط المجتمع، وتقيّم الأزواج المتطابقة مقابل أرضية تبديلية مأخوذة من المقارنة نفسها. استخدمها عند مقارنة تضمينات نموذج واحد عبر الدقات أو بيئات التشغيل أو الطبقات، أو عند تقييم الاسترجاع أو المجسات أو المحوّلات، أو قبل وصف تشابه بأنه مرتفع، أو شرطين بالاتفاق، أو فجوة صغيرة بأنها عدمية."
 description: "Use before reporting any cosine similarity computed over embeddings or transformer hidden states, whether the agent computed the vectors or loaded them. Measures the anisotropy of each side, centres by the population mean, and scores matched pairs against a permuted floor taken from the same comparison. Use when comparing one model's embeddings across precisions, runtimes or layers, when evaluating retrieval, probes or adapters, or before calling a similarity high, two conditions in agreement, or a small gap a null."
 description_zh: "在报告任何基于 embedding 或 transformer 隐藏态的余弦相似度之前使用：测量两侧各向异性、按总体均值居中、用同一比较的置换下限给匹配对打分。对比不同精度/运行时/层的模型向量或评估检索效果时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 examples:
   - "Check anisotropy before reporting similarity"
   - "Compare embeddings across two layers properly"
 examples_zh:
   - "报相似度之前先校验一下各向异性"
   - "正确对比两层之间的向量"
+examples_ar:
+  - "تحقق من التباين قبل الإبلاغ عن التشابه"
+  - "قارن التضمينات عبر طبقتين بشكل صحيح"
 author: GitHub
 version: 1.0.0
 tags:

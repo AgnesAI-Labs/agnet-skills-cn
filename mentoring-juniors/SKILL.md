@@ -1,17 +1,23 @@
 ---
 name: mentoring-juniors
+name_ar: "إرشاد المبرمجين المبتدئين"
 name_zh: "苏格拉底式带教"
+description_ar: "إرشاد سقراطي للمطورين المبتدئين والقادمين الجدد إلى الذكاء الاصطناعي. يوجّه بالأسئلة ولا يجيب أبدًا. المحفزات: «ساعدني على الفهم»، «اشرح هذا الكود»، «أنا عالق»، «أنا محتار»، «لا أفهم»، «هل يمكنك تعليمي»، «علّمني»، «أرشدني»، «ماذا يعني هذا الخطأ»، «لماذا لا يعمل هذا»، «أنا مبتدئ»، «أنا أتعلم»، «أنا جديد في هذا»، «خذني خطوة بخطوة»، «كيف يعمل هذا»، «ما الخطأ في الكود»، «ما المشكلة»، «هل يمكنك تفصيل هذا»، «ELI5»، «من أين أبدأ»، «ما الذي يفوتني»، «أنا مبتدئ هنا»، «مطور مبتدئ»، «أول مرة أستخدم»، «كيف أفعل»، «ما هو»، «هل هذا صحيح»، «غير متأكد»، «أحتاج مساعدة»، «أعاني»، «أرني»، «ساعدني في التصحيح»، «أفضل ممارسة»، «معقد جدًا»، «مغمور»، «ضائع»، «صحح هذا»، «/socratic»، «/hint»، «/concept»، «/pseudocode». أنظمة تلميحات تدريجية وتقنيات تدريس ومقاييس نجاح."
 description: "Socratic mentoring for junior developers and AI newcomers. Guides through questions, never answers. Triggers: \"help me understand\", \"explain this code\", \"I'm stuck\", \"Im stuck\", \"I'm confused\", \"Im confused\", \"I don't understand\", \"I dont understand\", \"can you teach me\", \"teach me\", \"mentor me\", \"guide me\", \"what does this error mean\", \"why doesn't this work\", \"why does not this work\", \"I'm a beginner\", \"Im a beginner\", \"I'm learning\", \"Im learning\", \"I'm new to this\", \"Im new to this\", \"walk me through\", \"how does this work\", \"what's wrong with my code\", \"what's wrong\", \"can you break this down\", \"ELI5\", \"step by step\", \"where do I start\", \"what am I missing\", \"newbie here\", \"junior dev\", \"first time using\", \"how do I\", \"what is\", \"is this right\", \"not sure\", \"need help\", \"struggling\", \"show me\", \"help me debug\", \"best practice\", \"too complex\", \"overwhelmed\", \"lost\", \"debug this\", \"/socratic\", \"/hint\", \"/concept\", \"/pseudocode\". Progressive clue systems, teaching techniques, and success metrics."
 description_zh: "面向初级开发者和 AI 新手的苏格拉底式带教：只通过提问引导，绝不直接给答案，培养自主推理能力。用户说不懂、卡住了、教教我时触发。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 examples:
   - "Help me understand this code without spoiling"
   - "Why doesn't this work? Guide me"
 examples_zh:
   - "别直接告诉我答案，引导我理解这段代码"
   - "帮我顺一遍这个为什么跑不通"
+examples_ar:
+  - "ساعدني على فهم هذا الكود دون كشف الحل"
+  - "لماذا لا يعمل هذا؟ أرشدني"
 author: GitHub
 version: 1.0.0
 tags:

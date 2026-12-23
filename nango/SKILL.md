@@ -1,5 +1,6 @@
 ---
 name: nango
+name_ar: "Nango"
 description: >-
   Nango is an integration platform that handles OAuth, API-key storage, token
   refresh and authenticated API calls for 1,000+ third-party APIs, plus a
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 tags:
   - nango
   - oauth
@@ -24,11 +26,15 @@ examples:
   - Use nango for this task
   - Help me apply nango to my current project
 name_zh: "Nango 集成平台"
+description_ar: "Nango منصة تكامل تتعامل مع OAuth وتخزين مفاتيح API وتجديد الرموز والاستدعاءات المصادَق عليها لـ1000+ API طرف ثالث، إضافة إلى زمن تشغيل TypeScript لدوال المزامنة والإجراءات. استخدمه عندما يطلب المستخدم «دع عملائي يربطون حساب HubSpot أو GitHub» أو «أضف OAuth إلى منتجي» أو «وكّل الطلبات إلى API عميل» أو «زامن السجلات من API خارجي» أو «امنح وكيل AI وصولاً إلى أدوات SaaS للمستخدم» دون كتابة كود مصادقة لكل مزوّد."
 description_zh: >-
   Nango 集成平台为 1000 多个第三方 API 处理 OAuth、API Key 存储、令牌刷新和鉴权调用，并提供 TypeScript 运行时编写同步与动作函数，无需为每个服务商单独实现认证代码。
 examples_zh:
   - "让我的用户能连接他们的 HubSpot 账号并列出联系人，不用自己写 OAuth"
   - "帮我用 Nango 代理请求，在客户的 GitHub 仓库里创建 issue"
+examples_ar:
+  - "استخدم Nango لهذه المهمة"
+  - "ساعدني في تطبيق Nango على مشروعي الحالي"
 ---
 
 # Nango — managed auth, proxy and functions for product integrations

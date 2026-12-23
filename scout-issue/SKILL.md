@@ -1,17 +1,23 @@
 ---
 name: scout-issue
+name_ar: "استكشاف مشكلات GitHub"
 name_zh: "开源任务侦察"
+description_ar: "يُستخدم عندما يريد مطور العثور على أفضل مشكلات GitHub للمساهمة فيها في مستودع. استدعِه عبر /scout-issue أو اطلب العثور على مشكلات جيدة للمبتدئين أو مناسبة للبداية أو عمل مفتوح المصدر. يسأل عن مستوى الخبرة والمهارات التقنية والوقت ونوع المساهمة، ثم يبحث في مشكلات GitHub ويقيّمها ويعرض توصيات مرتبة مع تحليل المطابقة."
 description: Use when a developer wants to find the best GitHub issues to contribute to in a repository. Invoke with /scout-issue or ask to find good first issues, beginner-friendly issues, or open source work. Asks about experience level, technical skills, time, and contribution type, then searches GitHub issues, scores them, and presents ranked recommendations with match analysis.
 description_zh: "帮开发者找到最合适的 GitHub 贡献 issue：询问经验、技能、时间与贡献类型后检索并给 issue 评分，输出带匹配分析的排序推荐；默认只读。想开始做开源贡献时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Find good first issues for me"
   - "Which open issues match my skills?"
 examples_zh:
   - "帮我找几个适合新手的好 issue"
   - "哪些 open issue 和我的技能匹配？"
+examples_ar:
+  - "ابحث لي عن مشكلات جيدة للمبتدئين"
+  - "ما المشكلات المفتوحة التي تناسب مهاراتي؟"
 author: GitHub
 version: 1.0.0
 tags:

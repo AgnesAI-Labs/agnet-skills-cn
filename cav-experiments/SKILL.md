@@ -1,5 +1,6 @@
 ---
 name: "cav-experiments"
+name_ar: "تجارب CAV"
 description: >-
   Use when designing or auditing a CAV (Computer Aided Verification) empirical evaluation, covering standard benchmark sets (SV-COMP/SMT-COMP/HWMCC/VNN-COMP), fair baseline solvers with pinned versions and equal resource limits, timeout-dominated comparisons, soundness cross-checks and proof witnesses, cactus/scatter reporting, and matching evidence to the shape of each verification claim.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cav
   - experiments
@@ -15,10 +17,14 @@ examples:
   - Use cav experiments for this task
   - Help me apply cav experiments to my current project
 name_zh: "CAV 实验设计"
+description_ar: "تُستخدم عند تصميم أو تدقيق تقييم تجريبي لـ CAV (Computer Aided Verification)، بما يغطي مجموعات المعايير القياسية (SV-COMP/SMT-COMP/HWMCC/VNN-COMP)، وحلّالات خط أساس عادلة بإصدارات مثبّتة وحدود موارد متساوية، ومقارنات تغلب عليها المهلات، وفحوصات السلامة المتقاطعة وشواهد الإثبات، وتقارير cactus/scatter، ومطابقة الأدلة لشكل كل ادعاء تحقق."
 description_zh: "设计或审查 CAV 验证论文的实证评估，使用 SV-COMP、SMT-COMP、HWMCC、VNN-COMP 等标准基准集、固定版本且资源限制对等的基线求解器、超时主导下的 cactus/scatter 报告、soundness 交叉检查与证明见证。"
 examples_zh:
   - "帮我审查 CAV 论文的 benchmark 选择和基线求解器资源限制是否公平"
   - "CAV 验证实验该怎么报告超时情况和 cactus 图？"
+examples_ar:
+  - "استخدم تجارب CAV لهذه المهمة"
+  - "ساعدني في تطبيق تجارب CAV على مشروعي الحالي"
 ---
 
 # CAV Experiments

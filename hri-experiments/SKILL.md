@@ -1,5 +1,6 @@
 ---
 name: "hri-experiments"
+name_ar: "تجارب HRI"
 description: >-
   Use when designing or auditing the human-subjects study at the heart of an ACM/IEEE HRI full paper — choosing between/within-subjects designs, running Wizard-of-Oz honestly, powering the sample, reporting statistics with effect sizes and qualitative rigor, selecting validated scales, adding manipulation checks, pre-registering, and meeting HRI's human-participants ethics obligations.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - hri
   - experiments
@@ -15,10 +17,14 @@ examples:
   - Use hri experiments for this task
   - Help me apply hri experiments to my current project
 name_zh: "ACM/IEEE HRI 实验设计"
+description_ar: "استخدمه عند تصميم أو تدقيق دراسة بشرية في قلب ورقة كاملة في ACM/IEEE HRI — الاختيار بين التصاميم بين/داخل المشاركين، وتشغيل Wizard-of-Oz بأمانة، وتمكين حجم العينة، والإبلاغ عن الإحصاءات بأحجام التأثير والصرامة النوعية، واختيار المقاييس المتحقق منها، وإضافة فحوص التلاعب، والتسجيل المسبق، وتلبية التزامات أخلاقيات المشاركين البشريين في HRI."
 description_zh: "设计或审计 HRI 全论文核心的人类被试研究：被试间/被试内设计、Wizard-of-Oz 实验的诚实操作、样本量功效、带效应量的统计与定性严谨性、成熟量表、操纵检验、预注册以及 HRI 的人类参与者伦理要求。"
 examples_zh:
   - "我这个 HRI 机器人陪伴研究该用被试内还是被试间设计，样本量怎么估？"
   - "审稿人质疑我的 Wizard-of-Oz 实验和统计报告，帮我按 HRI 的标准检查实验设计"
+examples_ar:
+  - "استخدم تجارب HRI لهذه المهمة"
+  - "ساعدني في تطبيق تجارب HRI على مشروعي الحالي"
 ---
 
 # HRI Experiments

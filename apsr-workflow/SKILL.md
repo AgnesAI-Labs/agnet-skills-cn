@@ -1,5 +1,6 @@
 ---
 name: "apsr-workflow"
+name_ar: "سير عمل APSR"
 description: >-
   Use as the entry point for any American Political Science Review (APSR) manuscript. Routes to the right APSR sub-skill based on where you are in the lifecycle and which of the five tracks (Regular Article, Research Note, Replication/Reappraisal, Synthesis, Registered Report) fits. It dispatches; it does not draft content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - apsr
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use apsr workflow for this task
   - Help me apply apsr workflow to my current project
 name_zh: "《American Political Science Review》投稿流程"
+description_ar: "يُستخدم كنقطة دخول لأي مخطوطة American Political Science Review (APSR). يوجّه إلى المهارة الفرعية الصحيحة من APSR بحسب موقعك في دورة الحياة وأي من المسارات الخمسة (Regular Article وResearch Note وReplication/Reappraisal وSynthesis وRegistered Report) يناسب. يوزّع المهام؛ ولا يصوغ المحتوى."
 description_zh: "《American Political Science Review》投稿的总入口，根据稿件所处阶段与五类轨道（常规论文、研究笔记、复现与重审、综述、注册报告）把用户路由到对应的 APSR 子技能，本身不撰写内容。"
 examples_zh:
   - "我想给 APSR 投一篇综述类的文章，该从哪个技能开始？"
   - "APSR 稿件写完在犹豫投常规论文还是研究笔记，帮我看下一步走哪个流程"
+examples_ar:
+  - "استخدم سير عمل APSR لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل APSR على مشروعي الحالي"
 ---
 
 # APSR Workflow Router (apsr-workflow)

@@ -1,5 +1,6 @@
 ---
 name: changelog-automation
+name_ar: "أتمتة سجل التغييرات"
 description: >-
   Automate changelog generation from commits, PRs, and releases following Keep a
   Changelog format. Use when setting up release workflows, generating release
@@ -10,6 +11,7 @@ license: MIT
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
+category_name_ar: "إنتاجية المكتب"
 tags:
   - changelog
   - automation
@@ -17,11 +19,15 @@ examples:
   - Use changelog automation for this task
   - Help me apply changelog automation to my current project
 name_zh: "变更日志自动化"
+description_ar: "أتمتة توليد سجل التغييرات من الالتزامات وPRs والإصدارات وفق تنسيق Keep a Changelog. تُستخدم عند إعداد سير عمل الإصدارات، أو توليد ملاحظات الإصدار، أو توحيد اتفاقيات الالتزام."
 description_zh: >-
   按 Keep a Changelog 规范从提交、PR 和发布记录自动生成变更日志与发布说明，并支持 Conventional Commits 规范和语义化版本管理。
 examples_zh:
   - "帮我按 Keep a Changelog 格式配置从提交记录自动生成更新日志的流程"
   - "制定团队的 Conventional Commits 规范并配置发布说明工作流"
+examples_ar:
+  - "استخدم أتمتة سجل التغييرات لهذه المهمة"
+  - "ساعدني في تطبيق أتمتة سجل التغييرات على مشروعي الحالي"
 ---
 
 # Changelog Automation

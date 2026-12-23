@@ -1,17 +1,23 @@
 ---
 name: breakdown-epic-arch
+name_ar: "تفكيك معمارية Epic"
 name_zh: "Epic 架构拆解"
+description_ar: "موجز لإنشاء المعمارية التقنية عالية المستوى لـ Epic بناءً على وثيقة متطلبات المنتج."
 description: Prompt for creating the high-level technical architecture for an Epic, based on a Product Requirements Document.
 description_zh: "基于产品需求文档（PRD）为 Epic 生成高层技术架构说明，勾勒主要组件与指导后续开发。拿到 Epic PRD 后需要技术架构时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Draft the technical architecture for this epic"
   - "Outline the major components from the PRD"
 examples_zh:
   - "给这个 Epic 写一份技术架构说明"
   - "根据 PRD 勾勒主要组件"
+examples_ar:
+  - "اكتب مسودة المعمارية التقنية لهذا الـ epic"
+  - "حدّد المكوّنات الرئيسية من PRD"
 author: GitHub
 version: 1.0.0
 tags:

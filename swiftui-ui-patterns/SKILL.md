@@ -1,5 +1,6 @@
 ---
 name: swiftui-ui-patterns
+name_ar: "أنماط واجهة SwiftUI"
 description: >-
   Builds SwiftUI screens and app structure from a small set of proven patterns:
   who owns each piece of state, a tab-and-navigation-stack app shell,
@@ -16,6 +17,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - swiftui
   - ios
@@ -26,11 +28,15 @@ examples:
   - Use swiftui ui patterns for this task
   - Help me apply swiftui ui patterns to my current project
 name_zh: "SwiftUI 界面模式"
+description_ar: "يبني شاشات SwiftUI وبنية التطبيق من مجموعة صغيرة من الأنماط المجرّبة: من يملك كل جزء من الحالة، وهيكل تطبيق بتبويبات ومكدسة تنقّل، ومسارات وأغطية مدفوعة بـ enum، وتحميل غير متزامن بمراحل صريحة، وقوائم قابلة للبحث، وأغطية نماذج ومعاينات لكل حالة. يذكر أقل نظام تشغيل لكل API ويقدّم البديل للأهداف الأقدم. استخدمه عندما يقول المستخدم \"ابنِ هذه الشاشة بـ SwiftUI\" أو \"أعدّ التنقّل لتطبيقي\" أو \"TabView مع NavigationStack\" أو \"كيف أمرّر هذا النموذج للأسفل\" أو \"اعرض غطاءً من صف في قائمة\" أو \"تعامل مع حالات التحميل والخطأ\" أو \"أضف روابط عميقة\"، أو يبدأ تطبيق SwiftUI جديدًا."
 description_zh: >-
   用一组经过验证的模式搭建 SwiftUI 界面与应用结构，包括状态归属、TabView 与 NavigationStack 导航、枚举路由与弹窗、异步加载阶段、搜索列表和预览。
 examples_zh:
   - "用 SwiftUI 搭一个带 TabView 和 NavigationStack 的应用外壳"
   - "列表里点击一行弹出 sheet，并处理加载和错误状态"
+examples_ar:
+  - "استخدم أنماط واجهة SwiftUI لهذه المهمة"
+  - "ساعدني في تطبيق أنماط واجهة SwiftUI على مشروعي الحالي"
 ---
 
 # SwiftUI UI Patterns

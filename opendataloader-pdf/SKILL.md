@@ -1,5 +1,6 @@
 ---
 name: opendataloader-pdf
+name_ar: "OpenDataLoader PDF"
 description: >-
   OpenDataLoader PDF converts PDF files into Markdown, JSON with bounding boxes,
   HTML or plain text, and can add accessibility tags to untagged PDFs. It runs
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - pdf
   - parsing
@@ -22,11 +24,15 @@ examples:
   - Use opendataloader pdf for this task
   - Help me apply opendataloader pdf to my current project
 name_zh: "OpenDataLoader PDF 解析"
+description_ar: "يحوّل OpenDataLoader PDF ملفات PDF إلى Markdown أو JSON مع مربعات محيطة أو HTML أو نص عادي، ويمكنه إضافة وسوم إمكانية الوصول إلى ملفات PDF غير الموسومة. يعمل محليًا على Java مع CLI وواجهات Python وNode.js وJava. استخدمه عندما يطلب المستخدم تحليل ملفات PDF لـ RAG، أو تحويل PDF إلى Markdown، أو استخراج الجداول أو العناوين مع إحداثيات الصفحة، أو نسخ ملفات PDF الممسوحة ضوئيًا، أو إنتاج ملفات PDF موسومة."
 description_zh: >-
   OpenDataLoader PDF 在本地把 PDF 转换为 Markdown、带坐标的 JSON、HTML 或纯文本，还能为无标签 PDF 添加无障碍标签，支持 CLI 以及 Python、Node.js、Java API，适合 RAG 解析、表格提取和扫描件 OCR。
 examples_zh:
   - "把这份扫描版 PDF 转成 Markdown，表格要保留结构"
   - "用 OpenDataLoader 解析这批 PDF，输出带页面坐标的 JSON 供 RAG 引用"
+examples_ar:
+  - "استخدم OpenDataLoader PDF لهذه المهمة"
+  - "ساعدني في تطبيق OpenDataLoader PDF على مشروعي الحالي"
 ---
 
 # OpenDataLoader PDF — AI-Ready Document Parsing

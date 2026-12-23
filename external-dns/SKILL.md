@@ -1,5 +1,6 @@
 ---
 name: external-dns
+name_ar: "إدارة DNS بـ ExternalDNS"
 description: >-
   ExternalDNS automatically creates and updates DNS records for Kubernetes
   Services, Ingresses, Gateway API routes and Istio resources in providers such
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - external-dns
   - dns
@@ -23,11 +25,15 @@ examples:
   - Use external dns for this task
   - Help me apply external dns to my current project
 name_zh: "ExternalDNS 域名同步"
+description_ar: "ينشئ ExternalDNS سجلات DNS لخدمات Kubernetes وIngresses ومسارات Gateway API وموارد Istio ويحدّثها تلقائيًا لدى موفرين مثل Route 53 وCloud DNS وCloudflare. يُستخدم عندما يطلب أحد «توجيه اسم مضيف إلى خدمة Kubernetes لدي تلقائيًا» أو «تثبيت external-dns باستخدام Helm» أو «مزامنة مضيفي Ingress مع Route 53 أو Cloudflare» أو «إصلاح external-dns الذي يحذف السجلات أو لا ينشئها»."
 description_zh: >-
   在 Kubernetes 集群中部署 ExternalDNS，根据 Service、Ingress、Gateway API 等资源自动在 Route 53、Cloud DNS、Cloudflare 中创建和更新 DNS 记录。
 examples_zh:
   - "用 Helm 安装 external-dns，把 Ingress 的主机名自动同步到 Route 53"
   - "升级后 external-dns 不再创建记录，帮我排查权限和注解前缀"
+examples_ar:
+  - "استخدم إدارة DNS بـ ExternalDNS لهذه المهمة"
+  - "ساعدني في تطبيق إدارة DNS بـ ExternalDNS على مشروعي الحالي"
 ---
 
 # ExternalDNS

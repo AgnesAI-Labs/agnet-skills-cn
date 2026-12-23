@@ -1,17 +1,23 @@
 ---
 name: expo-upgrade
+name_ar: "ترقية Expo"
 name_zh: "Expo SDK 升级"
+description_ar: "إرشادات لترقية إصدارات Expo SDK وإصلاح مشكلات الاعتماديات."
 description: Guidelines for upgrading Expo SDK versions and fixing dependency issues
 description_zh: "Expo SDK 版本升级与依赖修复指南：React 19 变更、新架构迁移、React Compiler 等各 SDK 阶段的注意事项。升级 Expo SDK 时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Upgrade our app to the latest Expo SDK"
   - "Fix the dependency issues after upgrading"
 examples_zh:
   - "把我们的应用升到最新 Expo SDK"
   - "升级后修一下依赖问题"
+examples_ar:
+  - "رقِّ تطبيقنا إلى أحدث Expo SDK"
+  - "أصلح مشكلات الاعتماديات بعد الترقية"
 author: Expo
 version: 1.0.0
 tags:

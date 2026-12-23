@@ -1,5 +1,6 @@
 ---
 name: monaco-editor
+name_ar: "Monaco Editor"
 description: >-
   Monaco Editor is the code editor that powers VS Code, packaged as a browser
   component with syntax highlighting, IntelliSense, diagnostics and a diff view.
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - monaco-editor
   - code-editor
@@ -24,11 +26,15 @@ examples:
   - Use monaco editor for this task
   - Help me apply monaco editor to my current project
 name_zh: "Monaco 编辑器"
+description_ar: "Monaco Editor هو محرر الكود الذي يشغّل VS Code، مضمّنًا كمكوّن متصفح مع تلوين الصيغة وIntelliSense والتشخيصات وعرض الفروق. استخدمه عندما يطلب المستخدم «تضمين محرر كود في تطبيق الويب» أو «إضافة Monaco إلى مشروع React أو Vite» أو «إظهار محرر JSON أو YAML مع تحقق» أو «بناء عارض فروق» أو «إعداد عمال الويب في Monaco» أو «استخدام @monaco-editor/react دون CDN». يغطي إعداد المجمّع والنماذج واللغات والعلامات ومحرر الفروق."
 description_zh: >-
   VS Code 背后的代码编辑器核心，以浏览器组件形式提供语法高亮、智能补全、诊断和 diff 视图，涵盖打包配置、web workers、模型与语言服务、自定义标记以及 React 集成。
 examples_zh:
   - "在 Vite 项目里嵌入 Monaco 编辑器，做一个带 JSON 校验的设置面板"
   - "用 @monaco-editor/react 做一个对比两个配置版本的 diff 查看页"
+examples_ar:
+  - "استخدم Monaco Editor لهذه المهمة"
+  - "ساعدني في تطبيق Monaco Editor على مشروعي الحالي"
 ---
 
 # Monaco Editor — the VS Code editor in the browser

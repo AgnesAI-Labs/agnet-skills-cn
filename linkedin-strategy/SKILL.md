@@ -1,5 +1,6 @@
 ---
 name: linkedin-strategy
+name_ar: "استراتيجية LinkedIn"
 description: >-
   Build a LinkedIn plan rather than a post: content pillars, positioning, a
   sustainable cadence, whether to start a newsletter. Use whenever the user asks
@@ -10,6 +11,7 @@ license: MIT
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 tags:
   - linkedin
   - strategy
@@ -17,11 +19,15 @@ examples:
   - Use linkedin strategy for this task
   - Help me apply linkedin strategy to my current project
 name_zh: "领英增长策略"
+description_ar: "ابنِ خطة LinkedIn لا منشورًا فحسب: ركائز المحتوى والتموضع والوتيرة المستدامة وما إذا كان ينبغي بدء نشرة بريدية. استخدمها كلما سأل المستخدم عن ماذا ينشر أو كم مرة أو كيف ينمو."
 description_zh: >-
   制定 LinkedIn 整体增长方案而非单条帖子，包括定位与编辑方针、2 到 4 个内容支柱、可持续的发帖节奏，以及是否值得开 newsletter，并给出可衡量的 90 天目标。
 examples_zh:
   - "我想把 LinkedIn 做成获客渠道，帮我定内容支柱和每周发帖节奏"
   - "我在考虑要不要开领英 newsletter，先帮我做一份整体内容策略"
+examples_ar:
+  - "استخدم استراتيجية LinkedIn لهذه المهمة"
+  - "ساعدني في تطبيق استراتيجية LinkedIn على مشروعي الحالي"
 ---
 
 # LinkedIn Strategy — brief, cadence, newsletter

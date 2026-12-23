@@ -1,17 +1,23 @@
 ---
 name: aws-cdk-python-setup
+name_ar: "إعداد AWS CDK بـ Python"
 name_zh: "AWS CDK Python 初始化"
+description_ar: "دليل إعداد وتهيئة لتطوير تطبيقات AWS CDK (Cloud Development Kit) في Python. تمكّن هذه المهارة المستخدمين من تهيئة متطلبات البيئة وإنشاء مشاريع CDK جديدة وإدارة التبعيات والنشر إلى AWS."
 description: Setup and initialization guide for developing AWS CDK (Cloud Development Kit) applications in Python. This skill enables users to configure environment prerequisites, create new CDK projects, manage dependencies, and deploy to AWS.
 description_zh: "AWS CDK Python 开发的环境准备与项目初始化指南：配置前置环境、创建新 CDK 项目、管理依赖并部署到 AWS。开始用 Python 写 CDK 时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Initialize a new CDK project in Python"
   - "Set up the environment and deploy this stack"
 examples_zh:
   - "用 Python 初始化一个新的 CDK 项目"
   - "配好环境然后部署这个栈"
+examples_ar:
+  - "هيّئ مشروع CDK جديدًا في Python"
+  - "أعد البيئة وانشر هذا المكدس"
 author: GitHub
 version: 1.0.0
 tags:

@@ -1,5 +1,6 @@
 ---
 name: dlt
+name_ar: "dlt لتحميل البيانات"
 description: >-
   dlt (data load tool) is an open-source Python library that loads data from
   APIs, files and databases into warehouses and lakes, inferring the schema and
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - data-pipeline
   - python
@@ -23,11 +25,15 @@ examples:
   - Use dlt for this task
   - Help me apply dlt to my current project
 name_zh: "dlt 数据加载"
+description_ar: "dlt (data load tool) مكتبة Python مفتوحة المصدر تحمّل البيانات من APIs والملفات وقواعد البيانات إلى المستودعات والبحيرات، وتستنتج المخطط وتتتبع الحالة التزايدية نيابةً عنك. استخدمها عندما يطلب المستخدم بناء خط بيانات في Python، أو تحميل REST API إلى DuckDB أو BigQuery أو Snowflake أو Postgres، أو إعداد تحميل تزايدي أو دمج، أو فرض عقد مخطط، أو استبدال سكربت ETL مكتوب يدويًا أو موصل ELT مستضاف."
 description_zh: >-
   dlt 是开源的 Python 数据加载库，可从 API、文件和数据库向数据仓库或数据湖加载数据，自动推断模式并跟踪增量状态，适合构建增量或合并加载的数据管道。
 examples_zh:
   - "用 dlt 写一个从 REST API 加载数据到 DuckDB 并保持增量同步的管道。"
   - "帮我给这个 dlt 管道加上数据契约，API 新增字段时自动报错。"
+examples_ar:
+  - "استخدم dlt لتحميل البيانات لهذه المهمة"
+  - "ساعدني في تطبيق dlt لتحميل البيانات على مشروعي الحالي"
 ---
 
 # dlt (Data Load Tool) — Python-First Data Ingestion

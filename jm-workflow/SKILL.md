@@ -1,5 +1,6 @@
 ---
 name: "jm-workflow"
+name_ar: "سير العمل — JM"
 description: >-
   Use when deciding which jm-* sub-skill to invoke next, or when sequencing manuscript work from topic selection through rebuttal for a Journal of Marketing (JM) manuscript. Routes — it does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jm
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use jm workflow for this task
   - Help me apply jm workflow to my current project
 name_zh: "《Journal of Marketing》项目流程"
+description_ar: "استخدمها عند تقرير مهارة jm-* الفرعية التي تستدعيها تاليًا، أو عند ترتيب عمل المخطوطة من اختيار الموضوع حتى الرد على المحكمين لمخطوطة Journal of Marketing (JM). توجّه — ولا تحل محل — المهارات المتخصصة."
 description_zh: "JM 稿件的流程路由：从选题、理论、方法、数据分析到图表、投稿和审稿回复，指出当前该用哪个 jm-* 子技能。"
 examples_zh:
   - "我的 JM 稿子方法定下来了，下一步该用哪个 jm 技能"
   - "帮我梳理投 JM 从选题到 rebuttal 的标准技能顺序"
+examples_ar:
+  - "استخدم سير العمل — JM لهذه المهمة"
+  - "ساعدني في تطبيق سير العمل — JM على مشروعي الحالي"
 ---
 
 # Journal of Marketing Workflow (jm-workflow)

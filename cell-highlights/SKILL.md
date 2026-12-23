@@ -1,5 +1,6 @@
 ---
 name: "cell-highlights"
+name_ar: "Highlights في Cell"
 description: >-
   Use to produce the three signature Cell front-matter artifacts — Highlights (3–4 bullets, each ≤85 characters), the eTOC/In Brief blurb (~50 words, third-person), and the Graphical Abstract (single-panel visual summary). Late-stage polish.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cell
   - highlights
@@ -15,10 +17,14 @@ examples:
   - Use cell highlights for this task
   - Help me apply cell highlights to my current project
 name_zh: "《Cell》亮点与图文摘要"
+description_ar: "تُستخدم لإنتاج عناصر المقدمة الأمامية الثلاثة المميزة في Cell — Highlights (3-4 نقاط، كل منها ≤85 حرفًا)، وeTOC/In Brief blurb (~50 كلمة، بضمير الغائب)، والملخص الرسومي (ملخص بصري بلوحة واحدة). صقل في مرحلة متأخرة."
 description_zh: "制作 Cell 特有的三项前置材料：3–4 条每句不超过 85 字符的 Highlights、约 50 词第三人称的 eTOC/In Brief 简介，以及单幅总结性的 Graphical Abstract，属于投稿后期的收尾打磨。"
 examples_zh:
   - "帮我把 Cell 稿件的 Highlights 压到 4 条且每条 85 字符以内"
   - "按 Cell 风格写一段 50 词的 eTOC 简介并构思图形摘要"
+examples_ar:
+  - "استخدم Highlights في Cell لهذه المهمة"
+  - "ساعدني في تطبيق Highlights في Cell على مشروعي الحالي"
 ---
 
 # Highlights, eTOC Blurb & Graphical Abstract (cell-highlights)

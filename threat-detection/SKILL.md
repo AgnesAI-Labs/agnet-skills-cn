@@ -1,5 +1,6 @@
 ---
 name: threat-detection
+name_ar: "كشف التهديدات"
 description: >-
   Use when hunting threats, sweeping IOCs or looking for anomalies in logs and
   telemetry. Ranks ATT&CK-mapped signals and z-score anomalies with
@@ -10,6 +11,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - threat
   - detection
@@ -17,11 +19,15 @@ examples:
   - Use threat detection for this task
   - Help me apply threat detection to my current project
 name_zh: "威胁检测分析"
+description_ar: "يُستخدم عند البحث عن التهديدات أو فحص مؤشرات الاختراق (IOCs) أو التماس الشذوذ في السجلات والقياس عن بُعد. يرتّب إشارات ATT&CK المُخطَّطة والشذوذ بدرجات z باستخدام threat_signal_analyzer.py."
 description_zh: >-
   通过假设驱动的威胁狩猎、IOC 分析和行为异常检测主动发现攻击者活动，对 ATT&CK 映射信号和 z-score 异常进行排序，适用于日志与遥测排查。
 examples_zh:
   - "帮我用这个威胁检测技能扫描一批日志，找出可疑的 IOC 命中"
   - "根据这些遥测事件做异常检测，按 ATT&CK 信号排个优先级"
+examples_ar:
+  - "استخدم كشف التهديدات لهذه المهمة"
+  - "ساعدني في تطبيق كشف التهديدات على مشروعي الحالي"
 ---
 
 # Threat Detection

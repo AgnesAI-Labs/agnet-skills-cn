@@ -1,5 +1,6 @@
 ---
 name: "jppm-review-process"
+name_ar: "عملية المراجعة في JPP&M"
 description: >-
   Use when calibrating expectations for the Journal of Public Policy & Marketing (JPP&M) review cycle — desk-screen logic, the mixed reviewer pool, decision types, and what an R&R typically demands. Reads the process and the letter; drafting the response is jppm-rebuttal.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jppm
   - review
@@ -16,10 +18,14 @@ examples:
   - Use jppm review process for this task
   - Help me apply jppm review process to my current project
 name_zh: "《Journal of Public Policy & Marketing》审稿流程"
+description_ar: "استخدم هذه المهارة عند معايرة التوقعات لدورة المراجعة في Journal of Public Policy & Marketing (JPP&M) — منطق الفحص المكتبي، ومجموع المحكّمين المختلط، وأنواع القرارات، وما تطلبه المراجعة وإعادة التقديم عادةً. تقرأ العملية والخطاب؛ وصياغة الرد هي jppm-rebuttal."
 description_zh: "解读 JPP&M 的审稿周期与决定机制：编辑初筛逻辑、营销与政策背景混合的审稿人池、各类决定的含义，以及拿到返修后通常需要补哪些工作。帮助预判风险、读懂决定信，不负责起草回复。"
 examples_zh:
   - "刚收到 JPP&M 的决定信，帮我看编辑到底要求补哪些内容"
   - "投 JPP&M 前帮我评估一下直接拒稿的风险和编辑初筛会看什么"
+examples_ar:
+  - "استخدم عملية المراجعة في JPP&M لهذه المهمة"
+  - "ساعدني في تطبيق عملية المراجعة في JPP&M على مشروعي الحالي"
 ---
 
 # Review Process (jppm-review-process)

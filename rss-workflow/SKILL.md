@@ -1,5 +1,6 @@
 ---
 name: "rss-workflow"
+name_ar: "سير عمل RSS"
 description: >-
   Use when planning an RSS (Robotics: Science and Systems) campaign end to end — the RSS 2027 two-stage calendar (December Extended Abstract, February rebuttal and Extension Charter, April final paper and decisions), July conference week — and when placing RSS inside the year-round ICRA/IROS/RSS/CoRL robotics deadline calendar.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - rss
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use rss workflow for this task
   - Help me apply rss workflow to my current project
 name_zh: "RSS 项目流程"
+description_ar: "يُستخدم عند تخطيط حملة RSS (Robotics: Science and Systems) من البداية للنهاية — تقويم RSS 2027 على مرحلتين (الملخص الموسّع في ديسمبر، والردود وميثاق التمديد في فبراير، والورقة النهائية والقرارات في أبريل)، وأسبوع المؤتمر في يوليو — وعند وضع RSS داخل تقويم مواعيد ICRA/IROS/RSS/CoRL على مدار السنة."
 description_zh: "按真实日历整体规划 RSS（Robotics: Science and Systems）投稿：RSS 2027 两阶段时间表（12 月扩展摘要、2 月审稿回复与扩展章程、4 月终稿与录用、7 月会期），以及放在全年 ICRA/IROS/RSS/CoRL 截稿日程中的位置。"
 examples_zh:
   - "帮我按 RSS 2027 的日历倒排投稿计划"
   - "今年在 ICRA、IROS 和 RSS 之间怎么排投稿节奏？"
+examples_ar:
+  - "استخدم سير عمل RSS لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل RSS على مشروعي الحالي"
 ---
 
 # RSS Workflow

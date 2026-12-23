@@ -1,5 +1,6 @@
 ---
 name: "amj-data-analysis"
+name_ar: "تحليل البيانات AMJ"
 description: >-
   Use when running and reporting the statistical analysis for an Academy of Management Journal (AMJ) manuscript — measurement validity, common-method bias, the right estimator (HLM, SEM, panel, experiments), endogeneity, and robustness. Executes and reports the analysis; it does not design the study (amj-methods) or frame the contribution (amj-contribution-framing).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - amj
   - data
@@ -16,10 +18,14 @@ examples:
   - Use amj data analysis for this task
   - Help me apply amj data analysis to my current project
 name_zh: "《Academy of Management Journal》数据分析"
+description_ar: "يُستخدم عند تشغيل والإبلاغ عن التحليل الإحصائي لمخطوطة Academy of Management Journal (AMJ) — صدق القياس، وتحيز الطريقة المشتركة، والمقدّر الصحيح (HLM، SEM، panel، تجارب)، والتسبب الداخلي، والمتانة. ينفّذ التحليل ويبلّغ عنه؛ ولا يصمّم الدراسة (amj-methods) أو يؤطّر الإسهام (amj-contribution-framing)."
 description_zh: "为 AMJ 稿件执行和报告统计分析：测量效度、共同方法偏差、合适估计方法（HLM、SEM、面板、实验）、内生性与稳健性检验，并正确检验和报告交互与中介效应。"
 examples_zh:
   - "我的嵌套数据该用 HLM 还是普通回归，帮我按 AMJ 标准定估计方法"
   - "审稿人质疑共同方法偏差和内生性，帮我补分析和稳健性检验"
+examples_ar:
+  - "استخدم تحليل البيانات AMJ لهذه المهمة"
+  - "ساعدني في تطبيق تحليل البيانات AMJ على مشروعي الحالي"
 ---
 
 # Data Analysis & Validity (amj-data-analysis)

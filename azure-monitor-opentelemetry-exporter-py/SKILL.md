@@ -1,6 +1,8 @@
 ---
 name: azure-monitor-opentelemetry-exporter-py
+name_ar: "Azure Monitor OTel Exporter (Python)"
 name_zh: "Monitor OTel 导出 Python"
+description_ar: "Azure Monitor OpenTelemetry Exporter لـ Python. يُستخدم لتصدير OpenTelemetry منخفض المستوى إلى Application Insights. التشغيلات: «azure-monitor-opentelemetry-exporter» و«AzureMonitorTraceExporter» و«AzureMonitorMetricExporter» و«AzureMonitorLogExporter»."
 description: |-
   Azure Monitor OpenTelemetry Exporter for Python. Use for low-level OpenTelemetry export to Application Insights.
   Triggers: "azure-monitor-opentelemetry-exporter", "AzureMonitorTraceExporter", "AzureMonitorMetricExporter", "AzureMonitorLogExporter".
@@ -8,12 +10,16 @@ description_zh: "Azure Monitor OpenTelemetry 导出器 Python 版：底层导出
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Export OTel traces to Application Insights"
   - "Configure metric and log exporters separately"
 examples_zh:
   - "把 OTel 追踪导出到 Application Insights"
   - "分别配置指标和日志导出器"
+examples_ar:
+  - "صدّر آثار OTel إلى Application Insights"
+  - "هيّئ مصدّري المقاييس والسجلات بشكل منفصل"
 author: Microsoft
 version: 1.0.0
 tags:

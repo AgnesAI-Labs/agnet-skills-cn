@@ -1,5 +1,6 @@
 ---
 name: "iccv-experiments"
+name_ar: "تجارب ICCV"
 description: >-
   Use when designing the experimental program for an ICCV paper against the early-March deadline, covering benchmark-drift audits across the two-year gap, baseline fairness in the foundation-model era, ablations that isolate mechanisms, qualitative and failure evidence, and sequencing runs so the decisive result lands before the deadline, not after.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - iccv
   - experiments
@@ -15,10 +17,14 @@ examples:
   - Use iccv experiments for this task
   - Help me apply iccv experiments to my current project
 name_zh: "ICCV 实验设计"
+description_ar: "استخدمه عند تصميم البرنامج التجريبي لورقة ICCV مقابل موعد أوائل مارس، ويغطي تدقيقات انحراف المعايير عبر الفجوة البالغة سنتين، ونزاهة خطوط الأساس في عصر النماذج الأساسية، والاستئصال الذي يعزل الآليات، والأدلة النوعية وأدلة الفشل، وترتيب التشغيلات بحيث تصل النتيجة الحاسمة قبل الموعد لا بعده."
 description_zh: "围绕 ICCV 三月初截止设计实验方案：先审计两年间隔带来的基准漂移，在基础模型时代保证基线比较公平，设计隔离机理的消融、定性结果与失败案例分析，并把决定性的实验排到截稿之前完成。"
 examples_zh:
   - "距离 ICCV 截稿还有六周，帮我把消融和主结果实验排个先后顺序"
   - "审稿人可能说我的基线没调好，ICCV 论文里基础模型基线该怎么做公平比较？"
+examples_ar:
+  - "استخدم تجارب ICCV لهذه المهمة"
+  - "ساعدني في تطبيق تجارب ICCV على مشروعي الحالي"
 ---
 
 # ICCV Experiments

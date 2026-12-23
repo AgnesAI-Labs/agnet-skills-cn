@@ -1,5 +1,6 @@
 ---
 name: iso13485-audit-prep
+name_ar: "التحضير لتدقيق ISO 13485"
 description: >-
   Use for /compliance-os:iso13485-audit-prep, or before an ISO 13485 internal
   audit or DHF closure.
@@ -9,6 +10,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - iso13485
   - audit
@@ -17,11 +19,15 @@ examples:
   - Use iso13485 audit prep for this task
   - Help me apply iso13485 audit prep to my current project
 name_zh: "ISO 13485 审核准备"
+description_ar: "يُستخدم لـ /compliance-os:iso13485-audit-prep، أو قبل تدقيق داخلي وفق ISO 13485 أو إغلاق ملف DHF."
 description_zh: >-
   在 ISO 13485 内审或 DHF 归档前，用六个关键问题压力测试医疗器械 QMS，覆盖设计验证与确认、CAPA、过程确认、风险管理、上市后监督和管理评审。
 examples_zh:
   - "帮我抽查三个 DHF，检查设计验证和确认证据是否齐全"
   - "准备 ISO 13485 内审，检查最近 5 个 CAPA 的有效性验证"
+examples_ar:
+  - "استخدم التحضير لتدقيق ISO 13485 لهذه المهمة"
+  - "ساعدني في تطبيق التحضير لتدقيق ISO 13485 على مشروعي الحالي"
 ---
 
 # /compliance-os:iso13485-audit-prep — ISO 13485 QMS Forcing Questions

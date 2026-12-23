@@ -1,5 +1,6 @@
 ---
 name: alphagenome
+name_ar: "AlphaGenome"
 description: >-
   Looks up precomputed AlphaGenome Atlas effects for any GRCh38
   single-nucleotide variant (AVI score with Phred and 18 SHAP feature
@@ -19,17 +20,22 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - alphagenome
 examples:
   - Use alphagenome for this task
   - Help me apply alphagenome to my current project
 name_zh: "AlphaGenome 变异效应分析"
+description_ar: "يبحث عن تأثيرات AlphaGenome Atlas المحسوبة مسبقًا لأي متغير أحادي النوكليوتيد على GRCh38 (درجة AVI مع Phred و18 إسناد ميزة SHAP، بالإضافة إلى درجات خام وكمّية لمسارات RNA-seq وDNase وATAC وChIP-TF وChIP-histone وCAGE وPRO-cap والتشذيب (splicing) وpolyadenylation وخرائط التلامس)، وينقّط المتغيرات أو يمسح النوافذ عند الطلب بنموذج AlphaGenome للإنسان والفأر (تنقيط المتغيرات، والتطفير الحاسوبي، والتنبؤ بمسار REF مقابل ALT)، ويبني روابط عميقة لموقع Atlas. يُستخدم عندما يذكر المستخدم AlphaGenome أو AlphaGenome Atlas أو AVI أو AlphaGenome Variant Impact أو التنبؤ بتأثير المتغيرات من DeepMind، أو يريد ترتيب أو تفسير ميكانيكي للتأثيرات غير المشفّرة أو التنظيمية أو التشذيبية أو المحسّنة أو المحفّزة أو وصول الكروماتين للـSNVs من VCF أو مجموعة موثوقة أو منطقة. للاستخدام البحثي فقط؛ وليس أداة سريرية."
 description_zh: >-
   查询 AlphaGenome Atlas 预计算的 GRCh38 单核苷酸变异效应（AVI 评分与 18 项 SHAP 归因），或用 AlphaGenome 模型按需打分和预测人类与小鼠的调控、剪接及染色质轨道，仅用于科研。
 examples_zh:
   - "帮我用 AlphaGenome Atlas 查这个 VCF 里非编码区 SNV 的 AVI 评分并排序"
   - "对候选变异集做计算机模拟突变，预测它们对剪接和增强子轨道的影响"
+examples_ar:
+  - "استخدم AlphaGenome لهذه المهمة"
+  - "ساعدني في تطبيق AlphaGenome على مشروعي الحالي"
 ---
 
 # AlphaGenome and the AlphaGenome Atlas

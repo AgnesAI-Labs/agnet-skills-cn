@@ -1,5 +1,6 @@
 ---
 name: "mobisys-review-process"
+name_ar: "عملية مراجعة MobiSys"
 description: >-
   Use when explaining or planning around MobiSys peer review — the two-round process with an early-reject cut after round 1, the round-2 rebuttal window (500 words), single-blind HotCRP mechanics (since 2026), conditional acceptance with anonymous shepherding and a one-page public review, the systems-and-services reviewer pool, and decision criteria for on-device claims, so response strategy fits how MobiSys decides.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - mobisys
   - review
@@ -16,10 +18,14 @@ examples:
   - Use mobisys review process for this task
   - Help me apply mobisys review process to my current project
 name_zh: "MobiSys 审稿流程"
+description_ar: "استخدمه عند شرح مراجعة الأقران في MobiSys أو التخطيط حولها — العملية ذات الجولتين مع قطع رفض مبكر بعد الجولة الأولى، ونافذة رد الجولة الثانية (500 كلمة)، وأليات HotCRP أحادية التعمية (منذ 2026)، والقبول المشروط برعاية مجهولة ومراجعة عامة بصفحة واحدة، ومجمّع مراجعي الأنظمة والخدمات، ومعايير القرار للادعاءات على الجهاز، لتلائم استراتيجية الرد طريقة قرار MobiSys."
 description_zh: "讲清 MobiSys 的同行评审：自 2026 年起单盲的 HotCRP 流程、两轮评审与第一轮后的 early reject 截断、第二轮 500 词审稿回复窗口、有条件录用与匿名 shepherd 加一页公开评审、系统与服务领域审稿人池，以及端侧主张的评审标准。"
 examples_zh:
   - "MobiSys 的审稿是单盲还是双盲？两轮评审分别在什么时间节点？"
   - "MobiSys 录用后的匿名 shepherd 是什么流程？一页 public review 怎么准备？"
+examples_ar:
+  - "استخدم عملية مراجعة MobiSys لهذه المهمة"
+  - "ساعدني في تطبيق عملية مراجعة MobiSys على مشروعي الحالي"
 ---
 
 # MobiSys Review Process

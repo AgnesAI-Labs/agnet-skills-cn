@@ -1,5 +1,6 @@
 ---
 name: "implementing-code-signing-for-artifacts"
+name_ar: "تنفيذ توقيع الشيفرة للمخرجات"
 description: >-
   'Implements code signing for build artifacts (binaries, packages, containers) using GPG, Sigstore, and platform-specific signing tools, establishing trust chains and verifying signatures in deployment pipelines. Use when establishing artifact integrity checks against supply-chain tampering, proving authenticity to customers, building zero-trust pipelines that reject unsigned artifacts, or meeting SLSA Level 2+ provenance requirements. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - code
   - signing
@@ -16,10 +18,14 @@ examples:
   - Use implementing code signing for artifacts for this task
   - Help me apply implementing code signing for artifacts to my current project
 name_zh: "制品代码签名"
+description_ar: "ينفّذ توقيع الشيفرة لمخرجات البناء (الملفات التنفيذية والحزم والحاويات) باستخدام GPG وSigstore وأدوات التوقيع الخاصة بالمنصات، مع إنشاء سلاسل ثقة والتحقق من التوقيعات في مسارات النشر. استخدمه لإنشاء فحوص سلامة المخرجات ضد التلاعب في سلسلة التوريد أو إثبات الأصالة للعملاء أو بناء مسارات ثقة صفرية ترفض المخرجات غير الموقعة أو تلبية متطلبات مصدر SLSA المستوى 2+."
 description_zh: "用 GPG、Sigstore 和平台签名工具为二进制、软件包和容器等构建产物签名，建立信任链并在部署流水线中验签，可防供应链篡改、证明发布者身份并满足 SLSA 2 级以上来源证明要求。"
 examples_zh:
   - "用 Sigstore 给 CI 产出的二进制和容器镜像签名，并在部署前强制验签"
   - "怎么用 GPG 给发布包签名，让客户能验证是我们发布的且没被篡改？"
+examples_ar:
+  - "استخدم تنفيذ توقيع الشيفرة للمخرجات لهذه المهمة"
+  - "ساعدني في تطبيق تنفيذ توقيع الشيفرة للمخرجات على مشروعي الحالي"
 ---
 
 # Implementing Code Signing for Artifacts

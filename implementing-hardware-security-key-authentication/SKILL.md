@@ -1,5 +1,6 @@
 ---
 name: "implementing-hardware-security-key-authentication"
+name_ar: "تنفيذ المصادقة بمفتاح أمان مادي"
 description: >-
   'Builds a FIDO2/WebAuthn relying party server with the python-fido2 library, covering registration and authentication ceremonies, YubiKey enrollment, resident key (discoverable credential/passkey) workflows, and user verification policies. Use when implementing phishing-resistant MFA with hardware security keys, building a WebAuthn relying party, enrolling YubiKeys for a workforce, or migrating password-based authentication to passkeys. '
 author: "mukul975"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - hardware
   - security
@@ -17,10 +19,14 @@ examples:
   - Use implementing hardware security key authentication for this task
   - Help me apply implementing hardware security key authentication to my current project
 name_zh: "FIDO2 硬件安全密钥认证"
+description_ar: "يبني خادم طرف معتمد FIDO2/WebAuthn باستخدام مكتبة python-fido2، بما يشمل مراسم التسجيل والمصادقة وتسجيل YubiKey وسير عمل المفاتيح المقيمة (بيانات اعتماد قابلة للاكتشاف/passkey) وسياسات التحقق من المستخدم. استخدمه عند تنفيذ MFA مقاوم للتصيد بمفاتيح أمان مادية أو بناء طرف معتمد WebAuthn أو تسجيل YubiKeys للقوى العاملة أو الترحيل من المصادقة بكلمة المرور إلى passkeys."
 description_zh: "用 python-fido2 构建 FIDO2/WebAuthn 认证方服务器，实现注册和认证流程、YubiKey 注册、常驻密钥（可发现凭据/passkey）以及用户验证策略，用于抗钓鱼 MFA 和密码迁移。"
 examples_zh:
   - "用 python-fido2 写一个 WebAuthn 服务端，支持 YubiKey 注册和登录"
   - "给管理员账号强制绑定 FIDO2 安全密钥，并支持用 passkey 登录"
+examples_ar:
+  - "استخدم تنفيذ المصادقة بمفتاح أمان مادي لهذه المهمة"
+  - "ساعدني في تطبيق تنفيذ المصادقة بمفتاح أمان مادي على مشروعي الحالي"
 ---
 # Implementing Hardware Security Key Authentication
 

@@ -1,5 +1,6 @@
 ---
 name: "wber-submission"
+name_ar: "تقديم الأوراق إلى WBER"
 description: >-
   Use when running the final pre-submission preflight for The World Bank Economic Review (WBER) via the ScholarOne ManuscriptCentral portal — the 40-page total cap, single-anonymized title page, abstract/JEL, data availability statement with DOI, and house format. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - wber
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use wber submission for this task
   - Help me apply wber submission to my current project
 name_zh: "《The World Bank Economic Review》投稿检查"
+description_ar: "يُستخدم عند إجراء الفحص النهائي قبل التقديم إلى The World Bank Economic Review (WBER) عبر بوابة ScholarOne ManuscriptCentral — حدّ 40 صفحة إجمالًا، وصفحة عنوان أحادية إخفاء الهوية، والملخص/JEL، وبيان توفر البيانات مع DOI، والصيغة البيتية. فحوص نهائية؛ ولا يصوغ المحتوى."
 description_zh: "在 ScholarOne ManuscriptCentral 提交 WBER 前做最终预检：总额 40 页上限、单盲标题页、摘要与 JEL 分类、带 DOI 的数据可用性声明和刊物体例，并确认全文与短文轨道的选择；只做检查，不撰写内容。"
 examples_zh:
   - "明天要在 ScholarOne 提交 WBER，帮我最后核对 40 页上限和各项格式要求"
   - "WBER 投稿的标题页和摘要、JEL、数据可用性声明都齐了吗？帮我检查"
+examples_ar:
+  - "استخدم تقديم الأوراق إلى WBER لهذه المهمة"
+  - "ساعدني في تطبيق تقديم الأوراق إلى WBER على مشروعي الحالي"
 ---
 
 # Submission Preflight (wber-submission)

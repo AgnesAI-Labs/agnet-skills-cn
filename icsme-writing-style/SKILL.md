@@ -1,5 +1,6 @@
 ---
 name: "icsme-writing-style"
+name_ar: "أسلوب كتابة ICSME"
 description: >-
   Use when revising an IEEE ICSME paper for a maintenance/evolution contribution stated on the first page, research-question contracts, a threats-to-validity section that argues rather than recites, evidence proportional to the claim, double-anonymous wording, and disciplined use of the IEEEtran two-column 10-page budget.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - icsme
   - style
@@ -15,10 +17,14 @@ examples:
   - Use icsme writing style for this task
   - Help me apply icsme writing style to my current project
 name_zh: "ICSME 写作风格"
+description_ar: "استخدمه عند مراجعة ورقة IEEE ICSME لمساهمة صيانة/تطور معلنة في الصفحة الأولى، وعقود أسئلة البحث، وقسم تهديدات الصحة الذي يحاجج بدل أن يتلو، وأدلة متناسبة مع الادعاء، وصياغة مزدوجة المجهولة، واستخدام منضبط لميزانية IEEEtran ذات العمودين و10 صفحات."
 description_zh: "按 ICSME 审稿口味改写论文：第一页就点明软件维护或演化贡献、研究问题与证据形成明确对应、效度威胁要论证而非复述、论断强度与证据相称、措辞符合双匿名，并在 IEEEtran 双栏十页内控制篇幅。"
 examples_zh:
   - "帮我把 ICSME 论文第一页改成一眼能看出维护演化贡献的写法"
   - "我的效度威胁章节读起来像模板，帮我改成有论证的版本"
+examples_ar:
+  - "استخدم أسلوب كتابة ICSME لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب كتابة ICSME على مشروعي الحالي"
 ---
 
 # ICSME Writing Style

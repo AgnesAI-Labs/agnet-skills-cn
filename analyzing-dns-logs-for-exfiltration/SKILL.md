@@ -1,5 +1,6 @@
 ---
 name: "analyzing-dns-logs-for-exfiltration"
+name_ar: "تحليل سجلات DNS للتسريب"
 description: >-
   'Analyzes DNS query logs to detect data exfiltration via DNS tunneling, DGA domain communication, and covert C2 channels using entropy analysis, query volume anomalies, and subdomain length detection in SIEM platforms. Use when SOC teams need to identify DNS-based threats that bypass traditional network security controls. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - dns
   - logs
@@ -16,10 +18,14 @@ examples:
   - Use analyzing dns logs for exfiltration for this task
   - Help me apply analyzing dns logs for exfiltration to my current project
 name_zh: "DNS 日志外泄检测"
+description_ar: "يحلل سجلات استعلام DNS لكشف تسريب البيانات عبر أنفاق DNS، وتواصل نطاقات DGA، وقنوات C2 الخفية باستخدام تحليل الإنتروبيا، وشذوذ حجم الاستعلامات، وكشف طول النطاقات الفرعية في منصات SIEM. يُستخدم عندما تحتاج فرق SOC إلى تحديد تهديدات DNS التي تتجاوز ضوابط أمن الشبكة التقليدية."
 description_zh: "分析 DNS 查询日志，通过信息熵、查询量异常和子域名长度检测 DNS 隧道、DGA 域名通信等隐蔽 C2 信道；当 SOC 怀疑有人利用 DNS 绕过防火墙或代理窃取数据时使用，可在 SIEM 中落地检测规则。"
 examples_zh:
   - "排查这几台主机的 DNS 日志有没有隧道外传，重点关注超长子域名"
   - "在 Splunk 里写条规则检测 DGA 域名和异常 DNS 查询量"
+examples_ar:
+  - "استخدم تحليل سجلات DNS للتسريب لهذه المهمة"
+  - "ساعدني في تطبيق تحليل سجلات DNS للتسريب على مشروعي الحالي"
 ---
 # Analyzing DNS Logs for Exfiltration
 

@@ -1,5 +1,6 @@
 ---
 name: "gcb-writing-style"
+name_ar: "أسلوب الكتابة لمجلة GCB"
 description: >-
   Use when drafting or polishing the prose of a Global Change Biology (GCB) manuscript so it reads for a broad ecology / biogeochemistry / Earth-system audience within the journal's length and abstract limits. GCB rewards a clear mechanism, quantified results, and global-change significance. Guides style; it does not ghost-write the science.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - gcb
   - style
@@ -15,10 +17,14 @@ examples:
   - Use gcb writing style for this task
   - Help me apply gcb writing style to my current project
 name_zh: "《Global Change Biology》写作风格"
+description_ar: "يُستخدم عند صياغة أو صقل نثر مخطوطة Global Change Biology (GCB) ليُقرأ لجمهور واسع في علم البيئة / الكيمياء الجيولوجية الحيوية / علوم نظام الأرض ضمن حدود الطول والملخص للمجلة. تكافئ GCB الآلية الواضحة والنتائج المكممة وأهمية التغير العالمي. يرشد إلى الأسلوب؛ ولا يكتب العلم نيابة عنك."
 description_zh: "打磨 Global Change Biology 稿件文字，使其面向生态、生物地球化学和地球系统广泛读者：突出机理与全球变化意义、量化所有结果，并遵守篇幅和摘要上限。"
 examples_zh:
   - "帮我把 GCB 稿件的摘要改成先讲机理和全球变化意义"
   - "这篇 Global Change Biology 论文超出字数上限，帮我精简同时保留关键数据"
+examples_ar:
+  - "استخدم أسلوب الكتابة لمجلة GCB لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب الكتابة لمجلة GCB على مشروعي الحالي"
 ---
 
 # Writing Style (gcb-writing-style)

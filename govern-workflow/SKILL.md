@@ -1,5 +1,6 @@
 ---
 name: "govern-workflow"
+name_ar: "دليل سير عمل مجلة Governance"
 description: >-
   Use when starting or navigating any Governance: An International Journal of Policy, Administration, and Institutions manuscript and you need the entry point that routes to the right govern- sub-skill based on lifecycle stage and the comparative/institutional fit of the paper. It dispatches; it does not draft content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - govern
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use govern workflow for this task
   - Help me apply govern workflow to my current project
 name_zh: "《Governance: An International Journal of Policy, Administration, and Institutions》项目流程"
+description_ar: "استخدمه عند بدء أو تنقل أي مخطوطة في مجلة Governance: An International Journal of Policy, Administration, and Institutions والحاجة إلى نقطة الدخول التي توجّه إلى المهارة الفرعية المناسبة من govern- وفق مرحلة دورة الحياة وملاءمة الورقة المقارنة/المؤسسية. يوزّع المهام؛ ولا يصوغ المحتوى."
 description_zh: "作为 Governance 稿件全流程的入口路由，根据论文所处的生命周期阶段和比较/制度契合度，判断该调用哪个 govern- 子技能，涵盖选题、研究设计、写作、投稿、审稿回复等环节；只做分派，不撰写内容。"
 examples_zh:
   - "我刚有一篇 Governance 投稿的想法，接下来该按什么顺序用这些技能？"
   - "Governance 稿子收到 R&R 了，我不知道该先用哪个技能，帮我理一下流程"
+examples_ar:
+  - "استخدم دليل سير عمل مجلة Governance لهذه المهمة"
+  - "ساعدني في تطبيق دليل سير عمل مجلة Governance على مشروعي الحالي"
 ---
 
 # Governance Workflow Router (govern-workflow)

@@ -1,6 +1,8 @@
 ---
 name: azure-identity-py
+name_ar: "Azure Identity (Python)"
 name_zh: "Azure 认证 Python"
+description_ar: "Azure Identity SDK لمصادقة Python مع Microsoft Entra ID. يُستخدم لـ DefaultAzureCredential والهوية المُدارة ومديري الخدمة وتخزين الرموز مؤقتًا. التشغيلات: «azure-identity» و«DefaultAzureCredential» و«authentication» و«managed identity» و«service principal» و«credential»."
 description: |-
   Azure Identity SDK for Python authentication with Microsoft Entra ID. Use for DefaultAzureCredential, managed identity, service principals, and token caching.
   Triggers: "azure-identity", "DefaultAzureCredential", "authentication", "managed identity", "service principal", "credential".
@@ -8,12 +10,16 @@ description_zh: "Azure Identity Python SDK：基于 Microsoft Entra ID 的认证
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Use DefaultAzureCredential for local dev and prod"
   - "Authenticate with managed identity in Python"
 examples_zh:
   - "本地开发和生产环境共用 DefaultAzureCredential"
   - "在 Python 里用托管标识认证"
+examples_ar:
+  - "استخدم DefaultAzureCredential للتطوير المحلي والإنتاج"
+  - "صادِق بالهوية المُدارة في Python"
 author: Microsoft
 version: 1.0.0
 tags:

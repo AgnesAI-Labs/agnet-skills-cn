@@ -1,5 +1,6 @@
 ---
 name: python-testing-patterns
+name_ar: "أنماط اختبار Python"
 description: >-
   Implement comprehensive testing strategies with pytest, fixtures, mocking, and
   test-driven development. Use when writing Python tests, setting up test
@@ -10,6 +11,7 @@ license: MIT
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 tags:
   - python
   - testing
@@ -18,11 +20,15 @@ examples:
   - Use python testing patterns for this task
   - Help me apply python testing patterns to my current project
 name_zh: "Python 测试策略"
+description_ar: "نفّذ استراتيجيات اختبار شاملة باستخدام pytest وfixtures والمحاكاة والتطوير القائم على الاختبارات. استخدمها عند كتابة اختبارات Python أو إعداد أجنحة اختبار أو تنفيذ أفضل ممارسات الاختبار."
 description_zh: >-
   系统介绍 Python 测试策略，涵盖单元测试与集成测试、AAA 结构、测试隔离、mock 与参数化、覆盖率以及测试驱动开发实践。
 examples_zh:
   - "帮我给这个模块搭一套测试，覆盖单元测试、集成测试和 mock 外部服务"
   - "这个项目还没测试，按 AAA 结构和测试隔离原则给我一个测试方案"
+examples_ar:
+  - "استخدم أنماط اختبار Python لهذه المهمة"
+  - "ساعدني في تطبيق أنماط اختبار Python على مشروعي الحالي"
 ---
 
 # Python Testing Patterns

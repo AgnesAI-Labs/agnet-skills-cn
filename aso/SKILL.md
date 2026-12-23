@@ -1,17 +1,23 @@
 ---
 name: aso
+name_ar: "تحسين ASO"
 name_zh: "应用商店优化"
+description_ar: "يُستخدم عندما يريد المستخدم تدقيق أو تحسين قائمة App Store أو Google Play، أو يسأل عن أي عنوان أو كلمات مفتاحية أو لقطات شاشة يختار أو لماذا التنزيلات منخفضة: العنوان الفرعي والوصف والتقييمات ومقارنة القوائم بالمنافسين."
 description: "When the user wants to audit or optimize an App Store or Google Play listing, or asks which title, keywords, or screenshots to pick or why downloads are low: subtitle, description, ratings, and comparing listings with competitors."
 description_zh: "按 ASO 最佳实践审查和优化 App Store / Google Play 商店页：标题、副标题、关键词、截图、描述与评分，并对比竞品给出优先级行动计划。下载量低或商店页需改进时使用。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 examples:
   - "Audit our App Store listing"
   - "Which keywords should we target next?"
 examples_zh:
   - "审查一下我们的 App Store 商店页"
   - "下一步该重点优化哪些关键词？"
+examples_ar:
+  - "دقّق قائمة App Store لدينا"
+  - "أي الكلمات المفتاحية ينبغي أن نستهدفها تاليًا؟"
 author: Corey Haines
 version: 2.1.0
 tags:

@@ -1,5 +1,6 @@
 ---
 name: weekly-review
+name_ar: "المراجعة الأسبوعية"
 description: >-
   Use when someone wants to run a weekly review, close open loops, audit stalled
   projects and commitments, get their system back to trusted, restart a lapsed
@@ -13,6 +14,7 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - weekly
   - review
@@ -20,11 +22,15 @@ examples:
   - Use weekly review for this task
   - Help me apply weekly review to my current project
 name_zh: "GTD 每周回顾"
+description_ar: "يُستخدم عندما يريد شخص إجراء مراجعة أسبوعية، أو إغلاق الحلقات المفتوحة، أو تدقيق المشاريع والالتزامات المتعثرة، أو إعادة نظامه إلى حالة موثوقة، أو استئناف عادة مراجعة متوقفة، أو يقول \"/cs-weekly-review\". يمشي في حلقة David Allen ثلاثية المراحل — GET CLEAR وGET CURRENT وGET CREATIVE — باستخدام سكربتات حتمية تجرد الحلقات المفتوحة، وتبوّب قائمة التحقق بفجوات مسمّاة، وتقيّم صحة الالتزام من 0 إلى 100."
 description_zh: >-
   按 David Allen 的三阶段流程清空收集、梳理现状、创造性规划来执行每周回顾，盘点未闭环事项、审计停滞项目并给承诺健康度打分，恢复可信赖的个人管理系统。
 examples_zh:
   - "带我走一遍每周回顾，把悬着的项目和未闭环事项理清楚"
   - "最近三周没做回顾了，帮我重启这个习惯并盘点当前承诺"
+examples_ar:
+  - "استخدم المراجعة الأسبوعية لهذه المهمة"
+  - "ساعدني في تطبيق المراجعة الأسبوعية على مشروعي الحالي"
 ---
 
 # Weekly Review — GTD Loop → Trusted System

@@ -1,5 +1,6 @@
 ---
 name: "wber-identification"
+name_ar: "التعريف السببي في WBER"
 description: >-
   Use when the causal identification argument is the bottleneck for a The World Bank Economic Review (WBER) manuscript — RCT/program evaluation, DiD/event study around a reform, regression discontinuity, or IV in a developing-country setting. Stress-tests the data-to-estimate mapping AND the external-validity/policy-interpretation step to the WBER bar; it does not write prose or build the package.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - wber
   - identification
@@ -15,10 +17,14 @@ examples:
   - Use wber identification for this task
   - Help me apply wber identification to my current project
 name_zh: "《The World Bank Economic Review》识别策略"
+description_ar: "يُستخدم عندما تكون حجة التعريف السببي عنق الزجاجة في مخطوطة لمجلة The World Bank Economic Review (WBER) — التجارب العشوائية/تقييم البرامج، أو DiD/دراسة الحدث حول إصلاح، أو الانقطاع في الانحدار، أو المتغيرات الأدواتية (IV) في سياق دولة نامية. يختبر بإجهاد ربط البيانات بالتقدير وكذلك خطوة الصلاحية الخارجية/التفسير السياسي وفق معيار WBER؛ ولا يكتب النثر ولا يبني الحزمة."
 description_zh: "为《The World Bank Economic Review》（WBER）稿件打磨因果识别论证：覆盖发展中国家的 RCT/项目评估、改革前后的双重差分与事件研究、断点回归和工具变量，同时按 WBER 标准压力测试从数据到估计的映射以及外部效度与政策解读。"
 examples_zh:
   - "我的 WBER 稿件用双重差分评估教育改革，识别假设怎么经得起审稿人挑刺？"
   - "帮我压力测试这个工具变量设计的一阶段强度和排他性约束"
+examples_ar:
+  - "استخدم التعريف السببي في WBER لهذه المهمة"
+  - "ساعدني في تطبيق التعريف السببي في WBER على مشروعي الحالي"
 ---
 
 # Identification Strategy (wber-identification)

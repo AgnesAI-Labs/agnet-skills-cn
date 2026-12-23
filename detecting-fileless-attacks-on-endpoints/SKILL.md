@@ -1,5 +1,6 @@
 ---
 name: "detecting-fileless-attacks-on-endpoints"
+name_ar: "كشف الهجمات غير الملفية على نقاط النهاية"
 description: >-
   'Detects fileless malware and in-memory attacks that execute entirely in RAM without writing persistent files to disk, evading traditional antivirus. Use when building detections for PowerShell-based attacks, reflective DLL injection, WMI persistence, and registry-resident malware. Activates for requests involving fileless malware detection, in-memory attacks, PowerShell exploitation, or living-off-the-land techniques. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - fileless
   - attacks
@@ -16,10 +18,14 @@ examples:
   - Use detecting fileless attacks on endpoints for this task
   - Help me apply detecting fileless attacks on endpoints to my current project
 name_zh: "终端无文件攻击检测"
+description_ar: "يكشف البرمجيات الخبيثة غير الملفية والهجمات في الذاكرة التي تُنفّذ بالكامل في RAM دون كتابة ملفات دائمة على القرص، متفاديةً مكافح الفيروسات التقليدي. استخدمها عند بناء كشف للهجمات القائمة على PowerShell، وحقن DLL الانعكاسي، واستمرار WMI، والبرمجيات الخبيثة المقيمة في السجل. يتفعّل للطلبات المتعلقة بكشف البرمجيات غير الملفية، أو الهجمات في الذاكرة، أو استغلال PowerShell، أو تقنيات العيش على موارد الجهاز."
 description_zh: "检测完全在内存中运行、不落盘的恶意软件与攻击，覆盖基于 PowerShell 的攻击、反射式 DLL 注入、WMI 持久化以及驻留在注册表中的恶意代码，用于发现绕过传统杀毒的内存威胁。"
 examples_zh:
   - "检查这台主机的日志里有没有反射式 DLL 注入或 WMI 持久化的痕迹"
   - "分析可疑的 PowerShell 内存执行和无文件恶意软件行为"
+examples_ar:
+  - "استخدم كشف الهجمات غير الملفية على نقاط النهاية لهذه المهمة"
+  - "ساعدني في تطبيق كشف الهجمات غير الملفية على نقاط النهاية على مشروعي الحالي"
 ---
 # Detecting Fileless Attacks on Endpoints
 

@@ -1,5 +1,6 @@
 ---
 name: bitbucket
+name_ar: "Bitbucket"
 description: >-
   Manage repositories, pipelines, and code review with Bitbucket Cloud. Use when
   a user asks to set up Bitbucket repositories, configure Bitbucket Pipelines
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - bitbucket
   - atlassian
@@ -24,11 +26,15 @@ examples:
   - Use bitbucket for this task
   - Help me apply bitbucket to my current project
 name_zh: "Bitbucket 代码托管"
+description_ar: "إدارة المستودعات وخطوط الأنابيب ومراجعة الكود مع Bitbucket Cloud. تُستخدم عندما يطلب المستخدم إعداد مستودعات Bitbucket، أو تهيئة Bitbucket Pipelines لـ CI/CD، أو إدارة طلبات السحب، أو إعداد أذونات الفروع، أو استخدام Bitbucket REST API 2.0، أو إنشاء webhooks، أو إدارة بيئات النشر، أو إعداد سير عمل مراجعة الكود، أو التكامل مع Jira، أو تهيئة فحوصات الدمج، أو أتمتة عمليات المستودع. تغطي إدارة المستودعات وخطوط أنابيب CI/CD ومراجعة الكود والنشر والتكامل مع منظومة Atlassian."
 description_zh: >-
   管理 Bitbucket Cloud 的仓库、Pipelines CI/CD、拉取请求、分支权限、部署环境和 Webhook，并支持 REST API 2.0 与 Jira 集成。
 examples_zh:
   - "在 FINTECH 工作区新建一个私有仓库，配置 CI 流水线和分支保护"
   - "帮我把 Bitbucket 的合并检查配成需要两个审批，并关联 Jira 问题"
+examples_ar:
+  - "استخدم Bitbucket لهذه المهمة"
+  - "ساعدني في تطبيق Bitbucket على مشروعي الحالي"
 ---
 
 # Bitbucket

@@ -1,5 +1,6 @@
 ---
 name: "journal-of-international-trade"
+name_ar: "دليل التقديم إلى مجلة قضايا التجارة الدولية"
 description: >-
   Use when targeting 《国际贸易问题》(Journal of International Trade — 对外经济贸易大学主办、国家社科基金首批资助、不收费的国际贸易核心刊) or deciding whether a Chinese trade/open-economy manuscript fits this venue. Encodes the journal's fit, fee-free policy, online-only submission, house style, official re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - international
@@ -16,10 +18,14 @@ examples:
   - Use journal of international trade for this task
   - Help me apply journal of international trade to my current project
 name_zh: "《国际贸易问题》期刊匹配"
+description_ar: "استخدم هذه المهارة عند استهداف 《国际贸易问题》 (Journal of International Trade — مجلة أساسية في التجارة الدولية تصدرها جامعة الدراسات الاقتصادية والتجارية الدولية، ومن أوائل المجلات الممولة من الصندوق الوطني للعلوم الاجتماعية، وغير مفروضة الرسوم) أو عند تحديد ما إذا كانت مخطوطة صينية في التجارة/الاقتصاد المفتوح تناسب هذه المجلة. تضمّن ملاءمة المجلة، وسياسة المجانية، والتقديم الإلكتروني فقط، وأسلوب المجلة، وإعادة التحقق الرسمي، ومبادئ الرفض المكتبي."
 description_zh: "判断国际贸易与开放经济中文稿件是否适合《国际贸易问题》，涵盖贸易政策、关税摩擦、企业进出口、服务贸易、数字贸易、FDI 与全球价值链，并核实其不收版面费与审稿费、仅在线投稿等政策以及格式和桌拒风险。"
 examples_zh:
   - "这篇数字贸易规则的稿子适合投《国际贸易问题》吗？"
   - "投稿前确认《国际贸易问题》的在线投稿流程和摘要格式"
+examples_ar:
+  - "استخدم دليل التقديم إلى مجلة قضايا التجارة الدولية لهذه المهمة"
+  - "ساعدني في تطبيق دليل التقديم إلى مجلة قضايا التجارة الدولية على مشروعي الحالي"
 ---
 
 # 《国际贸易问题》投稿（journal-of-international-trade）

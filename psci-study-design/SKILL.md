@@ -1,5 +1,6 @@
 ---
 name: "psci-study-design"
+name_ar: "تصميم دراسة Psychological Science"
 description: >-
   Use when designing studies for a Psychological Science manuscript so they meet the journal's standards for power, sample-size justification, preregistration, and confound control. Strengthens the design and pre-analysis plan; it does not write code.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - psci
   - study
@@ -16,10 +18,14 @@ examples:
   - Use psci study design for this task
   - Help me apply psci study design to my current project
 name_zh: "《Psychological Science》研究设计"
+description_ar: "يُستخدم عند تصميم دراسات لمخطوطة Psychological Science لتلبية معايير المجلة في القوة والتبرير لحجم العينة والتسجيل المسبق والتحكم في المتغيرات المربكة. يقوي التصميم وخطة التحليل المسبق؛ ولا يكتب شيفرة."
 description_zh: "按《Psychological Science》的标准设计研究：要求统计功效充分、样本量有正式论证、计划透明并能控制混淆，同时写好预注册或分析前计划及注册报告第一阶段。技能在收集数据前加固设计，不编写分析代码。"
 examples_zh:
   - "帮我为这篇准备投 Psychological Science 的研究写样本量功效论证和预注册方案"
   - "审稿人质疑我的研究设计有混淆，帮我检查实验设计和停止规则"
+examples_ar:
+  - "استخدم تصميم دراسة Psychological Science لهذه المهمة"
+  - "ساعدني في تطبيق تصميم دراسة Psychological Science على مشروعي الحالي"
 ---
 
 # Study Design (psci-study-design)

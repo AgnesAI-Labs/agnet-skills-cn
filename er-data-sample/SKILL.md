@@ -1,5 +1,6 @@
 ---
 name: "er-data-sample"
+name_ar: "بيانات وعينة ER"
 description: >-
   Use when writing the data and sample section of an Economic-Research manuscript — naming databases, building variable-definition and descriptive-statistics tables, and leaving an auditable sample-filtering trail to 发表级.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - er
   - data
@@ -16,10 +18,14 @@ examples:
   - Use er data sample for this task
   - Help me apply er data sample to my current project
 name_zh: "《经济研究》数据与样本"
+description_ar: "استخدمها عند كتابة قسم البيانات والعينة لمخطوطة Economic Research — تسمية قواعد البيانات، وبناء جداول تعريف المتغيرات والإحصاء الوصفي، وترك أثر فرز عينة قابل للتدقيق حتى مستوى النشر."
 description_zh: "撰写《经济研究》论文的数据与样本一节：点名数据库、给出变量定义表与计算公式、制作描述性统计表，并留下可复现的样本筛选留痕（剔除金融业、ST、缺失值、缩尾与多源合并键）。"
 examples_zh:
   - "帮我起草《经济研究》的“数据与样本”开头段，写清 CSMAR 来源、筛选标准和缩尾处理"
   - "审稿人质疑变量定义含糊，帮我把变量定义表改成带公式的版本并补样本筛选流程"
+examples_ar:
+  - "استخدم بيانات وعينة ER لهذه المهمة"
+  - "ساعدني في تطبيق بيانات وعينة ER على مشروعي الحالي"
 ---
 
 # 数据与样本（er-data-sample）

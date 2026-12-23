@@ -1,5 +1,6 @@
 ---
 name: "chinese-journal-of-management-science"
+name_ar: "المجلة الصينية لعلوم الإدارة (中国管理科学)"
 description: >-
   Use when targeting 《中国管理科学》(Chinese Journal of Management Science — 中国优选法统筹法与经济数学研究会与中科院科技战略咨询研究院主办的管理科学与工程类月刊, 中科院主管) or deciding whether a Chinese management-science manuscript fits this venue. Encodes the journal's fit, framing, abstract/citation house style, fee note, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - chinese
   - journal
@@ -17,10 +19,14 @@ examples:
   - Use chinese journal of management science for this task
   - Help me apply chinese journal of management science to my current project
 name_zh: "《中国管理科学》期刊定位"
+description_ar: "تُستخدم عند استهداف 《中国管理科学》(Chinese Journal of Management Science — مجلة تصدر كل شهرين لعلوم الإدارة وهندستها تصدرها الجمعية الصينية لتحسين الطرق والتخطيط والاقتصاد الرياضي ومعهد الاستشارات الاستراتيجية العلمية والتقنية التابع للأكاديمية الصينية للعلوم، وتشرف عليها الأكاديمية) أو تحديد ما إذا كانت مخطوطة علوم إدارة صينية تناسب هذه الجهة. ترمّز ملاءمة المجلة والتأطير وأسلوب الدار في الملخص/الاستشهاد وملاحظة الرسوم وإعادة الفحص الرسمي قبل الإرسال واستدلالات الرفض المكتبي."
 description_zh: "判断管理科学与工程稿件是否适合《中国管理科学》：该刊由中科院主管、中国科学院科技战略咨询研究院等主办的月刊，聚焦运筹优化、决策分析、风险管理、金融工程、供应链运营与复杂系统，重视模型、定理或算法层面的方法贡献。"
 examples_zh:
   - "我的供应链优化模型论文适合投《中国管理科学》吗？"
   - "按《中国管理科学》的摘要引用体例和模型贡献要求检查投稿"
+examples_ar:
+  - "استخدم المجلة الصينية لعلوم الإدارة (中国管理科学) لهذه المهمة"
+  - "ساعدني في تطبيق المجلة الصينية لعلوم الإدارة (中国管理科学) على مشروعي الحالي"
 ---
 
 # 《中国管理科学》投稿（chinese-journal-of-management-science）

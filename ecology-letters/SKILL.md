@@ -1,5 +1,6 @@
 ---
 name: "ecology-letters"
+name_ar: "Ecology Letters"
 description: >-
   Use when targeting Ecology Letters (Ecol Lett) or deciding whether an ecology manuscript fits this high-impact short-format venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ecology
   - letters
@@ -15,10 +17,14 @@ examples:
   - Use ecology letters for this task
   - Help me apply ecology letters to my current project
 name_zh: "《Ecology Letters》期刊匹配"
+description_ar: "استخدمها عند استهداف Ecology Letters (Ecol Lett) أو تقرير ما إذا كانت مخطوطة بيئية تناسب هذه المنصة عالية التأثير قصيرة الصيغة. ترمّز ملاءمة المجلة، وتأطيرها، ومعيار الطريقة والأدلة، وأسلوبها الداخلي، وإعادة التحقق الرسمي عند التقديم، واستدلالات الرفض المكتبي."
 description_zh: "判断生态学稿件是否适合投 Ecology Letters 这一高影响力短篇幅期刊：强调概念上的雄心和简洁表达（单一清晰观点）、理论与数据整合的门槛、Wiley 格式规范，以及初审拒稿风险。"
 examples_zh:
   - "我这篇提出新生态学理论的论文适合投 Ecology Letters 吗？篇幅会成问题吗？"
   - "按 Ecology Letters 的短篇要求检查我的稿件，帮我把核心观点提炼得更单一清晰"
+examples_ar:
+  - "استخدم Ecology Letters لهذه المهمة"
+  - "ساعدني في تطبيق Ecology Letters على مشروعي الحالي"
 ---
 
 # Ecology Letters (ecology-letters)

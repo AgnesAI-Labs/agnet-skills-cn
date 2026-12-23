@@ -1,5 +1,6 @@
 ---
 name: "sci-figures"
+name_ar: "أشكال Science"
 description: >-
   Use to finalize Science display items — panel/word budget, column-width sizing, minimum font sizes, color-accessibility, and showing the data (points over bars). Enforces figure rigor before submission.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - sci
   - figures
@@ -15,10 +17,14 @@ examples:
   - Use sci figures for this task
   - Help me apply sci figures to my current project
 name_zh: "《Science》图表规范"
+description_ar: "يُستخدم لإنهاء عناصر العرض في Science: ميزانية الألواح والكلمات، والتحجيم بعرض العمود، والحد الأدنى لأحجام الخطوط، وإمكانية الوصول اللونية، وعرض البيانات (النقاط بدل الأعمدة). يفرض صرامة الأشكال قبل التقديم."
 description_zh: "定稿 Science（AAAS）的图表：按单栏约 5.5 厘米、双栏约 12 厘米的印刷宽度设计，控制面板数与字数预算、最小字号和色盲友好配色，并用散点叠加而非纯柱状图展示数据。"
 examples_zh:
   - "帮我按 Science 的栏宽和字号要求调整主图"
   - "这几张图颜色分不清且柱子遮住了数据点，帮我按 Science 规范重做"
+examples_ar:
+  - "استخدم أشكال Science لهذه المهمة"
+  - "ساعدني في تطبيق أشكال Science على مشروعي الحالي"
 ---
 
 # Display Items (sci-figures)

@@ -1,5 +1,6 @@
 ---
 name: "aejmac-rebuttal"
+name_ar: "ردّ AEJ: Macro"
 description: >-
   Use when an American Economic Journal: Macroeconomics (AEJ: Macro) decision letter has arrived (R&R or reject-with-comments) and you need a response-letter strategy and revision plan. Plans the rebuttal and revision; it does not run new identification, model, or robustness work itself (route to those skills).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - aejmac
   - rebuttal
@@ -15,10 +17,14 @@ examples:
   - Use aejmac rebuttal for this task
   - Help me apply aejmac rebuttal to my current project
 name_zh: "《American Economic Journal: Macroeconomics》审稿回复"
+description_ar: "يُستخدم عند وصول خطاب قرار من American Economic Journal: Macroeconomics (AEJ: Macro) (R&R أو رفض مع تعليقات) وتحتاج إلى استراتيجية خطاب رد وخطة مراجعة. يخطط الرد والمراجعة؛ ولا ينفّذ عمل التعريف أو النموذج أو المتانة الجديد بنفسه (وجّه إلى تلك المهارات)."
 description_zh: "收到 AEJ: Macro 的 R&R 或带意见拒稿决定信后，规划回复信策略与修改计划：以主编/副主编的指示为约束，协调相互冲突的审稿意见，并证明广泛兴趣的宏观贡献经受住了质疑。"
 examples_zh:
   - "AEJ Macro 给了 R&R，帮我制定回复策略和修改计划"
   - "两位审稿人意见冲突，而副主编的意见更偏向一方，回复信该怎么写？"
+examples_ar:
+  - "استخدم ردّ AEJ: Macro لهذه المهمة"
+  - "ساعدني في تطبيق ردّ AEJ: Macro على مشروعي الحالي"
 ---
 
 # Rebuttal & Response Letter (aejmac-rebuttal)

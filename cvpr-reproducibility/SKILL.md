@@ -1,5 +1,6 @@
 ---
 name: "cvpr-reproducibility"
+name_ar: "قابلية تكرار CVPR"
 description: >-
   Use when hardening a CVPR paper's reproducibility story, covering the Compute Reporting Form's hardware and compute sections, training-recipe disclosure, benchmark protocol and split hygiene, seed and variance reporting for vision experiments, and closing the gaps reviewers probe at a benchmark-driven venue.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cvpr
   - reproducibility
@@ -15,10 +17,14 @@ examples:
   - Use cvpr reproducibility for this task
   - Help me apply cvpr reproducibility to my current project
 name_zh: "CVPR 可复现性"
+description_ar: "استخدمه عند تقوية قصة قابلية التكرار في ورقة CVPR، ويغطي أقسام العتاد والحوسبة في Compute Reporting Form، والإفصاح عن وصفة التدريب، ونظافة بروتوكول المعايير والتقسيم، والإبلاغ عن البذور والتباين لتجارب الرؤية، وسد الفجوات التي يتحرى عنها المراجعون في منصة مدفوعة بالمعايير."
 description_zh: "加固 CVPR 论文的可复现性叙事：如实填写 Compute Reporting Form 的硬件和算力部分、披露训练配方、说明基准协议与数据划分、报告随机种子和方差，同时兼顾匿名补充材料和 LLM 使用声明等会议机制，堵住基准驱动评审最常追问的漏洞。"
 examples_zh:
   - "帮我按 CVPR 2026 的 Compute Reporting Form 填写硬件和训练算力信息"
   - "审稿人质疑我的提升复现不了，检查训练配方、数据划分和种子方差有没有写全"
+examples_ar:
+  - "استخدم قابلية تكرار CVPR لهذه المهمة"
+  - "ساعدني في تطبيق قابلية تكرار CVPR على مشروعي الحالي"
 ---
 
 # CVPR Reproducibility

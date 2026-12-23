@@ -1,5 +1,6 @@
 ---
 name: "detecting-spearphishing-with-email-gateway"
+name_ar: "كشف التصيّد المخصص ببوابة البريد"
 description: >-
   Detect and block spearphishing emails that use personalized, researched content to evade generic spam filters, by configuring email security gateway (SEG) impersonation protection, URL rewriting, attachment sandboxing, and custom detection rules in Microsoft Defender for Office 365, Proofpoint, Mimecast, or Barracuda. Use when hardening a mail gateway against targeted phishing or investigating a suspected spearphishing campaign.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - spearphishing
   - email
@@ -16,10 +18,14 @@ examples:
   - Use detecting spearphishing with email gateway for this task
   - Help me apply detecting spearphishing with email gateway to my current project
 name_zh: "邮件网关鱼叉钓鱼检测"
+description_ar: "اكتشف واحظر رسائل التصيّد المخصص التي تستخدم محتوى شخصيًا مدروسًا لتجاوز مرشحات الرسائل المزعجة العامة، عبر تهيئة حماية الانتحال في بوابة أمان البريد (SEG)، وإعادة كتابة URL، وصندوق رمل للمرفقات، وقواعد كشف مخصصة في Microsoft Defender for Office 365 أو Proofpoint أو Mimecast أو Barracuda. استخدمها عند تقوية بوابة البريد ضد التصيّد المستهدف أو التحقيق في حملة تصيّد مخصصة مشتبه بها."
 description_zh: "在 Microsoft Defender for Office 365、Proofpoint、Mimecast 或 Barracuda 等邮件安全网关上配置冒充防护、URL 重写、附件沙箱和自定义检测规则，识别并拦截经过定制包装、绕过通用垃圾过滤的鱼叉钓鱼邮件。"
 examples_zh:
   - "在 Mimecast 上配置冒充防护规则，拦截冒充高管的鱼叉钓鱼邮件"
   - "调查这批针对财务部门的定向钓鱼邮件，分析发件伪装和附件沙箱结果"
+examples_ar:
+  - "استخدم كشف التصيّد المخصص ببوابة البريد لهذه المهمة"
+  - "ساعدني في تطبيق كشف التصيّد المخصص ببوابة البريد على مشروعي الحالي"
 ---
 # Detecting Spearphishing with Email Gateway
 

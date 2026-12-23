@@ -1,5 +1,6 @@
 ---
 name: "cpa-topic-selection"
+name_ar: "اختيار الموضوع في CPA"
 description: >-
   Use when a 《中国行政管理》 manuscript is at the topic-selection stage and the public-administration theory frame, the research question, or the venue match are unsettled. Produces the theory-frame checklist and the research-question / contribution template; does not design the empirics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cpa
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use cpa topic selection for this task
   - Help me apply cpa topic selection to my current project
 name_zh: "《中国行政管理》选题定位"
+description_ar: "استخدمه عندما تكون مخطوطة 《中国行政管理》 في مرحلة اختيار الموضوع ويكون الإطار النظري للإدارة العامة أو سؤال البحث أو ملاءمة المنصة غير محسوم. ينتج قائمة تحقق للإطار النظري وقالب سؤال البحث/المساهمة؛ ولا يصمم الجانب التجريبي."
 description_zh: "在选题阶段为《中国行政管理》稿件落实公共管理理论定位，把宏大议题收敛成可研究的问题并核对期刊匹配，产出理论框架清单和研究问题与贡献模板。"
 examples_zh:
   - "我想投《中国行政管理》，国家治理现代化这个选题太大怎么收敛？"
   - "帮我判断这个基层治理选题能不能挂上公共管理理论并生成贡献陈述"
+examples_ar:
+  - "استخدم اختيار الموضوع في CPA لهذه المهمة"
+  - "ساعدني في تطبيق اختيار الموضوع في CPA على مشروعي الحالي"
 ---
 
 # 中国行政管理选题（cpa-topic-selection）

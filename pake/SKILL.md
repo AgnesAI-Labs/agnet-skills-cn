@@ -1,5 +1,6 @@
 ---
 name: pake
+name_ar: "Pake"
 description: >-
   Pake packages a website or a static web build into a small native desktop app
   (typically under 10 MB) using Tauri and the system WebView instead of a
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
+category_name_ar: "إنتاجية المكتب"
 tags:
   - pake
   - tauri
@@ -24,11 +26,15 @@ examples:
   - Use pake for this task
   - Help me apply pake to my current project
 name_zh: "Pake 网页转桌面应用"
+description_ar: "يحزم Pake موقعًا إلكترونيًا أو بناء ويب ثابتًا في تطبيق سطح مكتب أصلي صغير (عادة أقل من 10 ميغابايت) باستخدام Tauri وWebView النظام بدلاً من Chromium مضمّن. استخدمه عندما يقول المستخدم «حوّل هذا الموقع إلى تطبيق سطح مكتب» أو «غلّف تطبيق ويب كتطبيق Mac/Windows/Linux» أو «حزم ./dist كمثبّت» أو «اصنع بديلاً لـ Electron لأداة ويب» أو يريد نافذة مخصصة لخدمة ويب. يغطي أعلام pake-cli ومخرجات JSON للأتمتة وملفات الإعداد التصريحية وأهداف البناء."
 description_zh: >-
   Pake 基于 Tauri 和系统 WebView 把网站或静态前端构建打包成体积很小的原生桌面应用，支持 macOS、Windows、Linux 安装包，无需内置 Chromium。
 examples_zh:
   - "把公司内部状态看板用 Pake 打包成 Mac 桌面应用"
   - "帮我把这个静态前端 dist 目录打包成 Windows 和 Linux 安装包"
+examples_ar:
+  - "استخدم Pake لهذه المهمة"
+  - "ساعدني في تطبيق Pake على مشروعي الحالي"
 ---
 
 # Pake — Turn any website into a lightweight desktop app

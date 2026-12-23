@@ -1,5 +1,6 @@
 ---
 name: "psychrev-boundary-conditions"
+name_ar: "الشروط الحدية في Psychological Review"
 description: >-
   Use when setting the scope of a Psychological Review theory — what it explains, what it does NOT, and (for formal models) whether its parameters are identifiable. Bounds the theory; it does NOT derive its predictions (psychrev-argument-development) or frame its advance over rivals (psychrev-contribution-framing).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - psychrev
   - boundary
@@ -16,10 +18,14 @@ examples:
   - Use psychrev boundary conditions for this task
   - Help me apply psychrev boundary conditions to my current project
 name_zh: "《Psychological Review》边界条件"
+description_ar: "يُستخدم عند تحديد نطاق نظرية Psychological Review — ما تفسره، وما لا تفسره، و(للنماذج الصورية) ما إذا كانت معالمها قابلة للتعرّف. يحدّ النظرية؛ ولا يستخلص تنبؤاتها (psychrev-argument-development) أو يؤطر تقدمها على المنافسين (psychrev-contribution-framing)."
 description_zh: "界定《Psychological Review》理论的适用范围：它能解释什么、不能解释什么，以及形式化模型的参数是否可识别。技能帮助作者主动声明理论边界，避免稿件显得能解释一切而被审稿人质疑，不负责推导预测或框定贡献。"
 examples_zh:
   - "帮我把这篇 Psychological Review 理论的适用范围和不能解释的现象明确写出来"
   - "我的形式模型参数估计出来了，帮我检查这些参数是否可识别"
+examples_ar:
+  - "استخدم الشروط الحدية في Psychological Review لهذه المهمة"
+  - "ساعدني في تطبيق الشروط الحدية في Psychological Review على مشروعي الحالي"
 ---
 
 # Boundary Conditions, Scope & Identifiability (psychrev-boundary-conditions)

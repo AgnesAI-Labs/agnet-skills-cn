@@ -1,5 +1,6 @@
 ---
 name: moe-training
+name_ar: "تدريب MoE"
 description: >-
   Train Mixture of Experts (MoE) models using DeepSpeed or HuggingFace. Use when
   training large-scale models with limited compute (5× cost reduction vs dense
@@ -13,6 +14,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - emerging techniques
   - moe
@@ -24,11 +26,15 @@ examples:
   - Use moe training for this task
   - Help me apply moe training to my current project
 name_zh: "MoE 混合专家训练"
+description_ar: "درّب نماذج مزيج الخبراء (MoE) باستخدام DeepSpeed أو HuggingFace. استخدمه عند تدريب نماذج كبيرة بحوسبة محدودة (خفض تكلفة 5× مقابل النماذج الكثيفة)، أو تنفيذ معماريات متفرقة مثل Mixtral 8x7B أو DeepSeek-V3، أو توسيع سعة النموذج دون زيادة حوسبة متناسبة. يغطي معماريات MoE وآليات التوجيه وموازنة الحمل وتوازي الخبراء وتحسين الاستدلال."
 description_zh: >-
   使用 DeepSpeed 或 HuggingFace 训练混合专家（MoE）模型，涵盖 Mixtral、DeepSeek-V3 等稀疏架构、路由机制、负载均衡、专家并行、训练配置和推理优化。
 examples_zh:
   - "用 DeepSpeed 训练一个 Mixtral 风格的 MoE 模型，帮我配置专家并行和负载均衡"
   - "算力有限，帮我评估用 MoE 架构替代稠密模型能省多少训练成本"
+examples_ar:
+  - "استخدم تدريب MoE لهذه المهمة"
+  - "ساعدني في تطبيق تدريب MoE على مشروعي الحالي"
 ---
 
 # MoE Training: Mixture of Experts

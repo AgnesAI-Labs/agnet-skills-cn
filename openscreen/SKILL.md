@@ -1,5 +1,6 @@
 ---
 name: openscreen
+name_ar: "OpenScreen"
 description: >-
   Create stunning screen recordings and product demos with OpenScreen —
   open-source, no watermarks, free for commercial use. Use when: recording
@@ -11,6 +12,7 @@ license: Apache-2.0
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - screen-recording
   - demo
@@ -21,11 +23,15 @@ examples:
   - Use openscreen for this task
   - Help me apply openscreen to my current project
 name_zh: "OpenScreen 录屏演示"
+description_ar: "أنشئ تسجيلات شاشة وعروضًا توضيحية للمنتجات مذهلة باستخدام OpenScreen — مفتوح المصدر، بلا علامات مائية، ومجاني للاستخدام التجاري. استخدمه عند: تسجيل عروض المنتجات، أو إنشاء فيديوهات تعليمية، أو إنتاج محتوى تسويقي، أو تسجيل الشاشة مع تأثيرات معالجة لاحقة."
 description_zh: >-
   OpenScreen 是开源无水印的屏幕录制与产品演示工具，免费商用，支持缩放、光标样式、背景、动态模糊和字幕等后期效果，适合制作产品演示和教程视频。
 examples_zh:
   - "用 OpenScreen 录一段产品功能演示，加上自动缩放和背景"
   - "帮我把这段录屏做成带字幕的社交媒体宣传视频"
+examples_ar:
+  - "استخدم OpenScreen لهذه المهمة"
+  - "ساعدني في تطبيق OpenScreen على مشروعي الحالي"
 ---
 
 # OpenScreen

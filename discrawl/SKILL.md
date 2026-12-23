@@ -1,17 +1,23 @@
 ---
 name: discrawl
+name_ar: "Discrawl"
 name_zh: "Discord 档案检索"
+description_ar: "أرشيف Discord: البحث، وحداثة المزامنة، والرسائل المباشرة، والملخصات، وTUI، وعمل المستودع/الإصدار."
 description: "Discord archive: search, sync freshness, DMs, summaries, TUI, repo/release work."
 description_zh: "本地 Discord 档案的搜索、同步新鲜度检查、私信、摘要与 TUI：先查本地，近期问题用 status 确认新鲜度，只在过期或明确要求时刷新。查 Discord 历史时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Search the Discord archive for that topic"
   - "Is my archive up to date?"
 examples_zh:
   - "在 Discord 档案里搜一下这个话题"
   - "我的档案数据是最新的吗？"
+examples_ar:
+  - "ابحث في أرشيف Discord عن ذلك الموضوع"
+  - "هل أرشيفي محدّث؟"
 author: OpenClaw
 version: 1.0.0
 tags:

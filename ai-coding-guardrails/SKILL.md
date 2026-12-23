@@ -1,5 +1,6 @@
 ---
 name: ai-coding-guardrails
+name_ar: "حواجز أمان البرمجة بالذكاء الاصطناعي"
 description: >-
   Use when an AI coding agent is writing or refactoring production code and its
   known failure modes need to be held in check — over-engineering, silent scope
@@ -13,6 +14,7 @@ license: MIT
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 tags:
   - ai
   - coding
@@ -21,11 +23,15 @@ examples:
   - Use ai coding guardrails for this task
   - Help me apply ai coding guardrails to my current project
 name_zh: "AI 编程防错护栏"
+description_ar: "يُستخدم عندما يكتب وكيل برمجة بالذكاء الاصطناعي شيفرة إنتاجية أو يعيد هيكلتها وتحتاج إلى كبح أنماط فشله المعروفة — الهندسة المفرطة، والزحف الصامت لنطاق العمل، وواجهات API مُختلقة، والادعاء بإنجاز العمل دون تحقق، وحذف الاختبارات لتمريرها. يُفعّل عندما يطلب المستخدم شيفرة حذرة أو بمستوى إنتاجي أو مراجَعة، أو عندما أنتج تشغيل وكيل سابق مخرجات واثقة تبين أنها خاطئة."
 description_zh: >-
   在 AI 编程代理编写或重构生产代码时约束常见失误，如过度设计、悄悄扩大改动范围、臆造 API、未验证就宣称完成以及删测试凑通过，适用于要求严谨、可审查代码的场景。
 examples_zh:
   - "按生产级标准重构这个支付模块，改完前逐条检查有没有臆造的 API 或遗漏的测试"
   - "上次那个代理说已经修好了，帮我复查它的改动是否偷偷改了范围或删了测试"
+examples_ar:
+  - "استخدم حواجز أمان البرمجة بالذكاء الاصطناعي لهذه المهمة"
+  - "ساعدني في تطبيق حواجز أمان البرمجة بالذكاء الاصطناعي على مشروعي الحالي"
 ---
 
 # AI Coding Guardrails

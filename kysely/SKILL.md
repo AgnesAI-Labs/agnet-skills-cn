@@ -1,5 +1,6 @@
 ---
 name: kysely
+name_ar: "Kysely"
 description: >-
   Write type-safe SQL with Kysely query builder. Use when a user asks to write
   raw SQL with TypeScript safety, build queries without an ORM, use a
@@ -10,6 +11,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - kysely
   - sql
@@ -20,11 +22,15 @@ examples:
   - Use kysely for this task
   - Help me apply kysely to my current project
 name_zh: "Kysely 类型安全 SQL"
+description_ar: "اكتب SQL آمناً بالأنواع باستخدام مُنشئ استعلامات Kysely. استخدم هذه المهارة عندما يطلب المستخدم كتابة SQL خام بأمان TypeScript، أو بناء استعلامات دون ORM، أو استخدام مُنشئ SQL خفيف، أو الترحيل من Knex مع أمان الأنواع."
 description_zh: >-
   Kysely 是 TypeScript 类型安全的 SQL 查询构建器，不隐藏 SQL，提供编译期查询校验、自动补全和迁移支持，适合不引入 ORM 或从 Knex 迁移。
 examples_zh:
   - "用 Kysely 写一个带分页和作者名的帖子查询，保证类型安全"
   - "把这段 Knex 查询改写成 Kysely，并补上表类型定义"
+examples_ar:
+  - "استخدم Kysely لهذه المهمة"
+  - "ساعدني في تطبيق Kysely على مشروعي الحالي"
 ---
 
 # Kysely

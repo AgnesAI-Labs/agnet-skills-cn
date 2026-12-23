@@ -1,17 +1,23 @@
 ---
 name: block-kit
+name_ar: "Slack Block Kit"
 name_zh: "Slack Block Kit"
+description_ar: "تُستخدم بشكل استباقي لردود Slack المنظمة أو التفاعلية، وعند طلب إنشاء أو التحقق من JSON الأصلي لـ Slack Block Kit."
 description: Use proactively for structured or interactive Slack replies, and when asked to author or validate native Slack Block Kit JSON.
 description_zh: "在 Slack 回复需要结构化或可交互时主动使用，编写和校验原生 Slack Block Kit JSON，让消息更原生、可一键跟进。需要在 Slack 里发富消息时使用。"
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
+category_name_ar: "إنتاجية المكتب"
 examples:
   - "Build a Block Kit layout for this report"
   - "Validate this Slack block JSON"
 examples_zh:
   - "给这份报告做一个 Block Kit 布局"
   - "校验一下这段 Slack 区块 JSON"
+examples_ar:
+  - "ابنِ تخطيط Block Kit لهذا التقرير"
+  - "تحقق من JSON كتلة Slack هذا"
 author: OpenClaw
 version: 1.0.0
 tags:

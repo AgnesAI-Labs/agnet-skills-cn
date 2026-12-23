@@ -1,5 +1,6 @@
 ---
 name: thanos
+name_ar: "Thanos للتخزين طويل الأمد"
 description: >-
   Thanos extends Prometheus with long-term metric storage in object storage, a
   global query view across many Prometheus servers, downsampling and
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - thanos
   - prometheus
@@ -23,11 +25,15 @@ examples:
   - Use thanos for this task
   - Help me apply thanos to my current project
 name_zh: "Thanos 指标长期存储"
+description_ar: "يمدّ Thanos نطاق Prometheus بتخزين طويل الأمد للقياسات في التخزين الكائني وعرض استعلام عالمي عبر عدة خوادم Prometheus وتقليل العينات (downsampling) وإزالة التكرار بين أزواج التوفر العالي. يُستخدم عند طلب الاحتفاظ بقياسات Prometheus لأشهر أو سنوات أو الاستعلام من عدة عناقيد من مكان واحد أو تشغيل Prometheus بتوفر عالٍ أو إعداد sidecar أو query أو store gateway أو compactor أو ruler في Thanos."
 description_zh: >-
   Thanos 为 Prometheus 扩展对象存储中的长期指标存储、跨多个 Prometheus 的全局查询视图，以及高可用实例的下采样和去重，涵盖 sidecar、querier、store gateway、compactor 和 ruler 组件。
 examples_zh:
   - "帮我把 Prometheus 的指标保留两年，用 Thanos 上传到对象存储"
   - "我有多个集群的 Prometheus，想用一个 Thanos Querier 统一查询"
+examples_ar:
+  - "استخدم Thanos للتخزين طويل الأمد لهذه المهمة"
+  - "ساعدني في تطبيق Thanos للتخزين طويل الأمد على مشروعي الحالي"
 ---
 
 # Thanos

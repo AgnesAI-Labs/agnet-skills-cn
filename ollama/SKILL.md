@@ -1,5 +1,6 @@
 ---
 name: ollama
+name_ar: "Ollama"
 description: >-
   Runs LLMs locally with Ollama. Use when a user asks to run AI models locally,
   self-host a language model, use Gemma, Qwen, Llama or Mistral on their
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - ollama
   - local-llm
@@ -24,11 +26,15 @@ examples:
   - Use ollama for this task
   - Help me apply ollama to my current project
 name_zh: "Ollama 本地大模型部署"
+description_ar: "يشغّل نماذج LLM محليًا باستخدام Ollama. استخدمها عندما يطلب المستخدم تشغيل نماذج AI محليًا، أو استضافة نموذج لغوي ذاتيًا، أو استخدام Gemma أو Qwen أو Llama أو Mistral على جهازه، أو تشغيل AI دون اتصال، أو بناء روبوت محادثة محلي، أو تجنب إرسال البيانات إلى مزودي AI السحابيين، أو توليد النصوص دون تكاليف API، أو تخصيص النماذج المحلية، أو إعداد خادم استدلال AI خاص. يغطي إدارة النماذج وواجهات API الأصلية والمتوافقة مع OpenAI والمخرجات المهيكلة والتضمينات وتخصيص Modelfile وطول السياق وإعداد GPU."
 description_zh: >-
   在本机运行 Ollama 托管开源大语言模型，覆盖模型管理、原生与 OpenAI 兼容 API、结构化输出、嵌入、Modelfile 定制以及上下文长度和 GPU 配置。
 examples_zh:
   - "帮我在本机用 Ollama 跑一个 Qwen 模型，并写段 Python 调用它。"
   - "不想把数据发到云端，给我搭一个本地私有聊天助手。"
+examples_ar:
+  - "استخدم Ollama لهذه المهمة"
+  - "ساعدني في تطبيق Ollama على مشروعي الحالي"
 ---
 
 # Ollama

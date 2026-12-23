@@ -1,5 +1,6 @@
 ---
 name: gitops-workflow
+name_ar: "سير عمل GitOps"
 description: >-
   Implement GitOps workflows with ArgoCD and Flux for automated, declarative
   Kubernetes deployments with continuous reconciliation. Use when implementing
@@ -11,6 +12,7 @@ license: MIT
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
+category_name_ar: "إنتاجية المكتب"
 tags:
   - gitops
   - workflow
@@ -18,11 +20,15 @@ examples:
   - Use gitops workflow for this task
   - Help me apply gitops workflow to my current project
 name_zh: "GitOps 工作流"
+description_ar: "نفّذ سير عمل GitOps باستخدام ArgoCD وFlux لنشر Kubernetes الآلي التعريفي مع المصالحة المستمرة. يُستخدم عند تنفيذ ممارسات GitOps، أو أتمتة نشر Kubernetes، أو إعداد إدارة بنية تحتية تعريفية."
 description_zh: >-
   基于 ArgoCD 或 Flux CD 实现声明式、以 Git 为源的 Kubernetes 持续交付与自动同步，遵循 OpenGitOps 原则，支持多集群、渐进式发布和密钥管理。
 examples_zh:
   - "用 ArgoCD 搭一套 GitOps 流程，把应用部署从 Git 仓库自动同步到集群。"
   - "给 Flux CD 配置自动同步策略，让 Kustomization 变更后自动应用。"
+examples_ar:
+  - "استخدم سير عمل GitOps لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل GitOps على مشروعي الحالي"
 ---
 
 # GitOps Workflow

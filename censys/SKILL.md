@@ -1,5 +1,6 @@
 ---
 name: censys
+name_ar: "Censys"
 description: >-
   Censys search engine for internet-connected hosts, TLS certificates, and web
   properties. Use when: certificate transparency monitoring, finding hosts by
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - censys
   - certificates
@@ -22,11 +24,15 @@ examples:
   - Use censys for this task
   - Help me apply censys to my current project
 name_zh: "Censys 网络资产搜索"
+description_ar: "محرك بحث Censys للمضيفين المتصلين بالإنترنت وشهادات TLS وخصائص الويب. تُستخدم عند: مراقبة شفافية الشهادات، أو العثور على مضيفين ببصمة شهادة، أو بديل لـ Shodan لتحليل TLS/SSL، أو اكتشاف مضيفين يشغّلون خدمات محددة، أو تتبع تغييرات البنية التحتية عبر إصدار الشهادات."
 description_zh: >-
   使用 Censys 搜索互联网主机、TLS 证书和 Web 资产，基于证书透明度和证书指纹发现目标基础设施，适合安全侦察与 TLS 分析。
 examples_zh:
   - "用 Censys 找出所有为 beacontowersecurity.com 提供 TLS 证书的 IP，包括子域名"
   - "统计我们 ASN 里运行 nginx 的主机主要分布在哪些国家"
+examples_ar:
+  - "استخدم Censys لهذه المهمة"
+  - "ساعدني في تطبيق Censys على مشروعي الحالي"
 ---
 
 # Censys

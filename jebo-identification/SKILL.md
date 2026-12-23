@@ -1,5 +1,6 @@
 ---
 name: "jebo-identification"
+name_ar: "التحديد — JEBO"
 description: >-
   Use when the design that isolates a behavioral mechanism is the bottleneck for a Journal of Economic Behavior & Organization (JEBO) manuscript — lab/field experiment, observational causal design, or simulation. Stress-tests experimental and observational identification to JEBO's behavioral-credibility bar; it does not write prose or build the deposit.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jebo
   - identification
@@ -15,10 +17,14 @@ examples:
   - Use jebo identification for this task
   - Help me apply jebo identification to my current project
 name_zh: "《Journal of Economic Behavior & Organization》识别策略"
+description_ar: "استخدمها عندما يكون التصميم الذي يعزل آلية سلوكية هو العقبة لمخطوطة Journal of Economic Behavior & Organization (JEBO) — تجربة مخبرية/ميدانية، أو تصميم سببي رصدي، أو محاكاة. تختبر التحديد التجريبي والرصدي مقابل معيار المصداقية السلوكية في JEBO؛ ولا تكتب النص ولا تبني الإيداع."
 description_zh: "当隔离行为机制的设计成为投 Journal of Economic Behavior & Organization 的瓶颈时，对实验室与田野实验、观察性因果设计和仿真做识别压力测试：查实验需求效应、激励与理解、欺骗伦理以及观察性设计的平行趋势与工具变量。"
 examples_zh:
   - "审稿人说我的实验室结果可能是实验者需求效应，按 JEBO 的要求该怎么加强识别设计？"
   - "这篇行为观察研究的 OLS 加控制被质疑，帮我按 Journal of Economic Behavior & Organization 的标准重做识别"
+examples_ar:
+  - "استخدم التحديد — JEBO لهذه المهمة"
+  - "ساعدني في تطبيق التحديد — JEBO على مشروعي الحالي"
 ---
 
 # Identification Strategy (jebo-identification)

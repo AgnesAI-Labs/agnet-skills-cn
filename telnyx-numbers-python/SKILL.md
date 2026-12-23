@@ -1,5 +1,6 @@
 ---
 name: "telnyx-numbers-python"
+name_ar: "أرقام الهاتف — Python SDK"
 description: >-
   Search, order, and manage phone numbers by location, features, and coverage.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - numbers
@@ -16,10 +18,14 @@ examples:
   - Use telnyx numbers python for this task
   - Help me apply telnyx numbers python to my current project
 name_zh: "Telnyx 号码搜索与订购（Python）"
+description_ar: "ابحث عن أرقام هاتف واطلبها وأدِرها حسب الموقع والميزات والتغطية."
 description_zh: "通过 Telnyx Python SDK 按地区、功能和覆盖范围搜索可用电话号码，下单订购并管理已购号码，附带客户端初始化与 429/422/401 错误捕获。"
 examples_zh:
   - "用 Python SDK 按地区搜索可用的美国本地号码并下单购买"
   - "用 Python SDK，查一下带短信和语音功能的号码库存，再管理我刚买的号码"
+examples_ar:
+  - "استخدم أرقام الهاتف — Python SDK لهذه المهمة"
+  - "ساعدني في تطبيق أرقام الهاتف — Python SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

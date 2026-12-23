@@ -1,5 +1,6 @@
 ---
 name: "arsoc-topic-selection"
+name_ar: "اختيار موضوع ARSoc"
 description: >-
   Use when judging whether a sociology literature is an Annual Review of Sociology (ARSoc)-scale review topic — mature, broadly important, and genuinely in need of an authoritative cross-subfield synthesis — and framing the review's animating question. Decides fit; it does not gather the literature (arsoc-literature-synthesis) or pitch the Committee (arsoc-proposal-and-commissioning).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - arsoc
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use arsoc topic selection for this task
   - Help me apply arsoc topic selection to my current project
 name_zh: "《Annual Review of Sociology》选题定位"
+description_ar: "يُستخدم عند الحكم على ما إذا كانت أدبيات سوسيولوجية موضوع مراجعة بمقياس Annual Review of Sociology (ARSoc) — ناضجة ومهمة على نطاق واسع وتحتاج فعلًا إلى توليف موثوق عبر التخصصات الفرعية — وتأطير السؤال المحرّك للمراجعة. يقرر الملاءمة؛ ولا يجمع الأدبيات (arsoc-literature-synthesis) أو يعرض على اللجنة (arsoc-proposal-and-commissioning)."
 description_zh: "判断一个社会学文献领域是否适合做《Annual Review of Sociology》规模的综述：成熟、跨子领域重要且确实需要权威综合，并提炼综述的核心问题，同时与 ASR、AJS 实证论文或理论期刊等区分。"
 examples_zh:
   - "这个社会学方向够不够大到写成社会学年度评论的综述？"
   - "我该投社会学年度评论，还是拆成一篇实证论文投 ASR？"
+examples_ar:
+  - "استخدم اختيار موضوع ARSoc لهذه المهمة"
+  - "ساعدني في تطبيق اختيار موضوع ARSoc على مشروعي الحالي"
 ---
 
 # Topic Selection for an ARSoc Review (arsoc-topic-selection)

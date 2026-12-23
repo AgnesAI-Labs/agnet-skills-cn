@@ -1,5 +1,6 @@
 ---
 name: geomaster
+name_ar: "Geomaster للاستشعار المكاني"
 description: >-
   Supports geospatial research workflows for remote sensing, vector and raster
   GIS, spatial statistics, terrain and network analysis, and machine learning
@@ -13,17 +14,22 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - geomaster
 examples:
   - Use geomaster for this task
   - Help me apply geomaster to my current project
 name_zh: "地理空间遥感与 GIS 分析"
+description_ar: "يدعم سير عمل الأبحاث المكانية للاستشعار عن بُعد ونظم GIS المتجهية والشبكية والإحصاء المكاني وتحليل التضاريس والشبكات والتعلّم الآلي لمراقبة الأرض. يُستخدم عند معالجة صور الأقمار الاصطناعية، أو مواءمة أنظمة الإحداثيات والشبكات النقطية، أو الوصول إلى فهارس STAC، أو تحليل السلاسل الزمنية المكانية، أو تنفيذ سير عمل GIS العلمية بلغات Python وR وJulia وJavaScript وC++ وJava وGo وRust."
 description_zh: >-
   支持遥感影像、矢量与栅格 GIS、空间统计、地形与网络分析以及地球观测机器学习等地理空间研究工作流，可处理卫星影像和 STAC 目录。
 examples_zh:
   - "用 Python 读取这份卫星影像计算 NDVI，并对比两个时间点的变化"
   - "帮我把这些栅格数据统一到同一坐标系，再从 STAC 目录检索更多影像"
+examples_ar:
+  - "استخدم Geomaster للاستشعار المكاني لهذه المهمة"
+  - "ساعدني في تطبيق Geomaster للاستشعار المكاني على مشروعي الحالي"
 ---
 
 # GeoMaster

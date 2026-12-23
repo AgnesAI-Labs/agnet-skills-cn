@@ -1,5 +1,6 @@
 ---
 name: "jim-submission"
+name_ar: "التقديم — JIM"
 description: >-
   Use when running the final preflight for a Journal of International Marketing (JIM) submission — the ScholarOne portal, the two-file anonymized package, formatting caps, and declarations. It clears the runway; post-decision strategy belongs to jim-rebuttal.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jim
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use jim submission for this task
   - Help me apply jim submission to my current project
 name_zh: "《Journal of International Marketing》投稿检查"
+description_ar: "استخدمها عند إجراء الفحص النهائي لتقديم إلى Journal of International Marketing (JIM) — بوابة ScholarOne، وحزمة الملفين المجهولة الهوية، وحدود التنسيق، والإقرارات. تمهّد المدرج؛ واستراتيجية ما بعد القرار تنتمي إلى jim-rebuttal."
 description_zh: "JIM 投稿前的最后检查：ScholarOne 门户、两文件匿名化打包、格式与含图表 50 页上限、声明材料，以及 Insight 或特刊投稿的额外要求。"
 examples_zh:
   - "这周要交 JIM，帮我按 ScholarOne 要求检查匿名文件拆分和 50 页上限"
   - "帮我核对 JIM 投稿需要的摘要字数、声明材料和格式是否符合最新规定"
+examples_ar:
+  - "استخدم التقديم — JIM لهذه المهمة"
+  - "ساعدني في تطبيق التقديم — JIM على مشروعي الحالي"
 ---
 
 # Submission Preflight (jim-submission)

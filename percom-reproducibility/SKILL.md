@@ -1,5 +1,6 @@
 ---
 name: "percom-reproducibility"
+name_ar: "قابلية تكرار PerCom"
 description: >-
   Use when strengthening IEEE PerCom reproducibility and open-data evidence for human-subjects sensing, covering the dataset-availability statement, de-identified datasets with IRB/consent handling, sensing provenance (devices, sampling, labeling), cross-subject reproducibility, honest degrees of reproducibility, and consistency between what the paper says and what the dataset contains.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - percom
   - reproducibility
@@ -15,10 +17,14 @@ examples:
   - Use percom reproducibility for this task
   - Help me apply percom reproducibility to my current project
 name_zh: "IEEE PerCom 可复现性"
+description_ar: "استخدمه عند تقوية قابلية التكرار وأدلة البيانات المفتوحة في IEEE PerCom لاستشعار البشر، مع تغطية بيان توفر مجموعة البيانات، ومجموعات البيانات منزوعة الهوية مع التعامل مع IRB/الموافقة، ومصدر الاستشعار (الأجهزة، وأخذ العينات، والوسم)، والتكرار عبر المشاركين، ودرجات الصدق في قابلية التكرار، والاتساق بين ما تقوله الورقة وما تحتويه مجموعة البيانات."
 description_zh: "强化 IEEE PerCom 面向人类被试传感的可复现性与开放数据证据：撰写数据可用性声明，处理带 IRB 与知情同意的去标识化数据集，记录设备、采样与标注来源，说明跨被试复现的真实程度并保持论文与数据集一致。"
 examples_zh:
   - "帮我写 PerCom 的数据可用性声明并检查数据集与论文描述是否一致"
   - "我的 PerCom 传感数据涉及人类被试，帮我在伦理允许范围内整理可复现材料"
+examples_ar:
+  - "استخدم قابلية تكرار PerCom لهذه المهمة"
+  - "ساعدني في تطبيق قابلية تكرار PerCom على مشروعي الحالي"
 ---
 
 # PerCom Reproducibility

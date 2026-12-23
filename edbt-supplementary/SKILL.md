@@ -1,5 +1,6 @@
 ---
 name: "edbt-supplementary"
+name_ar: "ملحق EDBT"
 description: >-
   Use when deciding what belongs in an EDBT paper body versus its artifact and appendices, covering the per-shape page budget with unlimited references, the rule that decision-critical evidence stays inside the reviewed pages, and how to split a database-systems paper between body and reproducible package.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - edbt
   - supplementary
@@ -15,10 +17,14 @@ examples:
   - Use edbt supplementary for this task
   - Help me apply edbt supplementary to my current project
 name_zh: "EDBT 补充材料"
+description_ar: "استخدمها عند تقرير ما ينتمي إلى متن ورقة EDBT مقابل الأثر والملاحق، بما يغطي ميزانية الصفحات لكل شكل مع مراجع غير محدودة، وقاعدة أن الأدلة الحاسمة للقرار تبقى داخل الصفحات المراجَعة، وكيفية تقسيم ورقة أنظمة قواعد بيانات بين المتن والحزمة القابلة للتكرار."
 description_zh: "划分 EDBT 论文正文与 artifact、附录的边界：各稿件形态的页数预算（参考文献不计）、决定成败的证据必须留在评审页面内，并说明数据库系统论文如何把正文与可复现包拆开。"
 examples_zh:
   - "这个 EDBT 论文的详细实验表该放正文还是 artifact，帮我按页数预算划一下界限"
   - "EDBT 审稿人只按正文页数判断，帮我检查结论依赖的证据是不是都在正文里"
+examples_ar:
+  - "استخدم ملحق EDBT لهذه المهمة"
+  - "ساعدني في تطبيق ملحق EDBT على مشروعي الحالي"
 ---
 
 # EDBT Supplementary

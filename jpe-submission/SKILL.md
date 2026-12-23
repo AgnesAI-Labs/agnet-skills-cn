@@ -1,5 +1,6 @@
 ---
 name: "jpe-submission"
+name_ar: "التقديم في JPE"
 description: >-
   Use when running the final pre-submission preflight for a Journal of Political Economy (JPE) manuscript via Editorial Manager — manuscript format, Chicago author-date references, the $250/$125 submission fee, single-blind review, exhibits, the Micro/Macro companion-journal choice, and supplementary files. Final mechanical gate; it does not improve the economic argument.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jpe
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use jpe submission for this task
   - Help me apply jpe submission to my current project
 name_zh: "《Journal of Political Economy》投稿检查"
+description_ar: "استخدم هذه المهارة عند إجراء الفحص النهائي قبل التقديم لمخطوطة في Journal of Political Economy (JPE) عبر Editorial Manager — تنسيق المخطوطة، ومراجع التاريخ-المؤلف الشيكاغية، ورسوم التقديم 250/125 دولاراً، والمراجعة أحادية التعمية، والمعروضات، واختيار المجلة المصاحبة للجزئي/الكلي، والملفات التكميلية. بوابة ميكانيكية نهائية؛ ولا تحسن الحجة الاقتصادية."
 description_zh: "《Journal of Political Economy》（JPE）经 Editorial Manager 投稿前的最后机械核对：稿件格式、Chicago 作者-年份参考文献、250/125 美元投稿费及减免、单盲评审下无需匿名、图表与补充文件，以及 JPE 本体和 Micro/Macro 子刊的选择。定稿冲刺时用来查漏，不改动经济论证。"
 examples_zh:
   - "明天就要投 JPE 了，帮我把 Editorial Manager 的投稿前检查清单过一遍"
   - "我的 JPE 稿子参考文献是 APA 格式，想确认能不能用 Chicago 作者-年份格式"
+examples_ar:
+  - "استخدم التقديم في JPE لهذه المهمة"
+  - "ساعدني في تطبيق التقديم في JPE على مشروعي الحالي"
 ---
 
 # Submission Preflight (jpe-submission)

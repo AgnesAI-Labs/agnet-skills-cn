@@ -1,5 +1,6 @@
 ---
 name: "building-adversary-infrastructure-tracking-system"
+name_ar: "نظام تتبع بنية الخصم"
 description: >-
   Build an automated adversary infrastructure tracking system in Python (dnspython, python-whois, shodan, networkx) that pivots across passive DNS, certificate transparency logs, WHOIS records, and IP enrichment to map threat-actor C2 networks and flag newly registered domains matching known patterns. Use when pivoting from known indicators to discover related C2 infrastructure or maintaining a continuously updated map of a threat actor's network.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - adversary
   - infrastructure
@@ -16,10 +18,14 @@ examples:
   - Use building adversary infrastructure tracking system for this task
   - Help me apply building adversary infrastructure tracking system to my current project
 name_zh: "攻击者基础设施追踪系统构建"
+description_ar: "بناء نظام آلي لتتبع بنية الخصم في Python (dnspython، python-whois، shodan، networkx) يتنقل عبر DNS السلبي وسجلات شفافية الشهادات وسجلات WHOIS وإثراء IP لرسم شبكات C2 للجهات الخبيثة وتمييز النطاقات المسجّلة حديثًا المطابقة لأنماط معروفة. تُستخدم عند التنقل من مؤشرات معروفة لاكتشاف بنية C2 ذات صلة أو صيانة خريطة محدّثة باستمرار لشبكة فاعل تهديد."
 description_zh: "用 Python（dnspython、python-whois、shodan、networkx）构建自动化攻击者基础设施追踪系统，沿被动 DNS、证书透明度日志、WHOIS 记录和 IP 富化做关联扩展，测绘威胁组织的 C2 网络并标记新注册的可疑域名。"
 examples_zh:
   - "写个 Python 工具从已知 C2 域名出发，沿被动 DNS、WHOIS 和 CT 日志找出关联基础设施"
   - "搭个持续追踪系统，发现有符合这个团伙命名规律的新注册域名就提醒"
+examples_ar:
+  - "استخدم نظام تتبع بنية الخصم لهذه المهمة"
+  - "ساعدني في تطبيق نظام تتبع بنية الخصم على مشروعي الحالي"
 ---
 # Building Adversary Infrastructure Tracking System
 

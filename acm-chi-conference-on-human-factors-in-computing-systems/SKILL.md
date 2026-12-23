@@ -1,5 +1,6 @@
 ---
 name: "acm-chi-conference-on-human-factors-in-computing-systems"
+name_ar: "مؤتمر CHI لعوامل الإنسان"
 description: >-
   Use when targeting ACM CHI Conference on Human Factors in Computing Systems (CHI) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for HCI flagship.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - acm
   - chi
@@ -20,10 +22,14 @@ examples:
   - Use acm chi conference on human factors in computing systems for this task
   - Help me apply acm chi conference on human factors in computing systems to my current project
 name_zh: "ACM CHI 会议匹配"
+description_ar: "يُستخدم عند استهداف ACM CHI Conference on Human Factors in Computing Systems (CHI) أو تقرير مدى ملاءمة مخطوطة علوم حاسوب لهذا المحفل. يضبط ملاءمة المؤتمر، والتأطير، وعتبة الأدلة، وفحوص دورة التقديم، وموقف الرد، ومخاطر الرفض السريع (desk-reject) للتفاعل بين الإنسان والحاسوب (الحدث الرائد في HCI)."
 description_zh: "CHI 人机交互旗舰会议的投稿匹配：看用户体验、社会计算、交互技术与设计类稿件是否契合，梳理其偏好的贡献类型和证据要求，并提示投稿周期检查、审稿回复策略与常见桌拒原因。"
 examples_zh:
   - "我这篇关于老年人使用语音助手的用户研究适合投 CHI 吗？"
   - "帮我按 CHI 的贡献类型和写作偏好重写这篇交互论文的摘要和引言"
+examples_ar:
+  - "استخدم مؤتمر CHI لعوامل الإنسان لهذه المهمة"
+  - "ساعدني في تطبيق مؤتمر CHI لعوامل الإنسان على مشروعي الحالي"
 ---
 
 # ACM CHI Conference on Human Factors in Computing Systems (CHI)

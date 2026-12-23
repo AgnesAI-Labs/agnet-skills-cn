@@ -1,5 +1,6 @@
 ---
 name: "jfi-replication-and-data-policy"
+name_ar: "سياسة التكرار والبيانات — JFI"
 description: >-
   Use when preparing the research-data materials a Journal of Financial Intermediation (JFI) submission expects under Elsevier Option C — deposited, cited, and linked research data where possible; an explanation where sharing is impossible; a Data Statement; [dataset]-tagged references; and a credible access route for restricted supervisory or credit-register data. It prepares the package; it does not deposit for you.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jfi
   - replication
@@ -17,10 +19,14 @@ examples:
   - Use jfi replication and data policy for this task
   - Help me apply jfi replication and data policy to my current project
 name_zh: "《Journal of Financial Intermediation》复现与数据政策"
+description_ar: "استخدمها عند إعداد مواد بيانات البحث التي يتوقعها تقديم إلى Journal of Financial Intermediation (JFI) وفق خيار Elsevier C — بيانات بحث مودعة ومستشهد بها ومرتبطة حيث أمكن؛ وشرح حيث تتعذر المشاركة؛ وبيان بيانات؛ ومراجع موسومة بـ [dataset]؛ ومسار وصول موثوق لبيانات رقابية أو سجلات ائتمان مقيّدة. تجهّز الحزمة؛ ولا تودع نيابة عنك."
 description_zh: "准备《Journal of Financial Intermediation》（JFI）遵循 Elsevier Option C 的研究数据材料：数据存储与引用、无法共享时的说明、Data Statement、带 [dataset] 标签的参考文献，以及受限监管或征信数据的获取路径。"
 examples_zh:
   - "JFI 要求交 Data Statement，用监管微观数据不能公开分享该怎么写说明？"
   - "帮我整理投稿 JFI 要附的代码和数据集引用，以及受限数据的访问途径"
+examples_ar:
+  - "استخدم سياسة التكرار والبيانات — JFI لهذه المهمة"
+  - "ساعدني في تطبيق سياسة التكرار والبيانات — JFI على مشروعي الحالي"
 ---
 
 # Replication & Data Policy (jfi-replication-and-data-policy)

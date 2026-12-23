@@ -1,5 +1,6 @@
 ---
 name: "psychrev-workflow"
+name_ar: "سير عمل Psychological Review"
 description: >-
   Use when deciding which psychrev-* sub-skill to invoke next, or when sequencing a theory or formal-model manuscript from problem framing through review and revision for a Psychological Review submission. Routes — does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - psychrev
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use psychrev workflow for this task
   - Help me apply psychrev workflow to my current project
 name_zh: "《Psychological Review》项目流程"
+description_ar: "استخدمه عند تقرير المهارة الفرعية psychrev-* التي ينبغي استدعاؤها تاليًا، أو عند ترتيب مراحل مخطوطة نظرية أو نموذج شكلي من تأطير المشكلة حتى المراجعة والتنقيح لتقديمها إلى Psychological Review. يوجّه — ولا يحل محل — المهارات المتخصصة."
 description_zh: "决定下一步该调用哪个 psychrev 子技能，或把一篇《Psychological Review》理论或形式模型稿件从问题框定排到审稿修订的整个流程。只做路由，不替代各专项技能。"
 examples_zh:
   - "刚开始写一篇 Psychological Review 理论文章，该按什么顺序推进"
   - "我的《心理学评论》稿件卡在预测推导部分，下一步该用哪个技能"
+examples_ar:
+  - "استخدم سير عمل Psychological Review لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل Psychological Review على مشروعي الحالي"
 ---
 
 # Psychological Review Theory Workflow (psychrev-workflow)

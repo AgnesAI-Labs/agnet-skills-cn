@@ -1,17 +1,23 @@
 ---
 name: convert-plaintext-to-md
+name_ar: "تحويل النص العادي إلى Markdown"
 name_zh: "纯文本转 Markdown"
+description_ar: "حوّل وثيقة نصية إلى markdown وفق تعليمات المطالبة، أو إذا مُرّر خيار موثق، اتبع تعليمات ذلك الخيار."
 description: Convert a text-based document to markdown following instructions from prompt, or if a documented option is passed, follow the instructions for that option.
 description_zh: "按提示中的指令（或传入的文档化选项）把纯文本/普通文本文档转成格式规范的 Markdown。把旧文档迁移到 Markdown 时使用。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 examples:
   - "Convert this text doc to Markdown"
   - "Follow option B for this conversion"
 examples_zh:
   - "把这份文本文档转成 Markdown"
   - "这次转换按选项 B 的规则来"
+examples_ar:
+  - "حوّل وثيقة النص هذه إلى Markdown"
+  - "اتبع الخيار B لهذا التحويل"
 author: GitHub
 version: 1.0.0
 tags:

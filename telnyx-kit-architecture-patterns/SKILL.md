@@ -1,5 +1,6 @@
 ---
 name: "telnyx-kit-architecture-patterns"
+name_ar: "أنماط معمارية Telnyx"
 description: >-
   Reference architectures for Telnyx builds: AI voice agents, high-volume messaging, webhook processing, and multi-product apps. Use when DESIGNING a system (before code) to pick components, data flow, and failure handling. Do not use for a fixed-design guardrail review, a runtime incident diagnosis, or a channel/product comparison that does not request system architecture.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - kit
@@ -17,10 +19,14 @@ examples:
   - Use telnyx kit architecture patterns for this task
   - Help me apply telnyx kit architecture patterns to my current project
 name_zh: "Telnyx 架构模式参考"
+description_ar: "معماريات مرجعية لبناء Telnyx: وكلاء الصوت بالذكاء الاصطناعي، والمراسلة عالية الحجم، ومعالجة webhooks، والتطبيقات متعددة المنتجات. استخدمه عند تصميم نظام (قبل الشيفرة) لاختيار المكوّنات وتدفق البيانات ومعالجة الإخفاقات. لا تستخدمه لمراجعة ضوابط تصميم ثابت، أو تشخيص حادث تشغيل، أو مقارنة قناة/منتج لا تطلب معمارية نظام."
 description_zh: "Telnyx 系统设计的参考架构，覆盖 AI 语音智能体、高并发消息、webhook 处理和多产品组合应用，帮助在写代码前选定组件、数据流与故障处理方式。"
 examples_zh:
   - "我准备用 Telnyx 做一个高并发短信系统，帮我先选一下架构模式"
   - "设计一个结合 AI 语音智能体和 webhook 的 Telnyx 应用架构"
+examples_ar:
+  - "استخدم أنماط معمارية Telnyx لهذه المهمة"
+  - "ساعدني في تطبيق أنماط معمارية Telnyx على مشروعي الحالي"
 ---
 
 # Telnyx Architecture Patterns

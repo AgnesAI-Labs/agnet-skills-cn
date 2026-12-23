@@ -1,5 +1,6 @@
 ---
 name: node
+name_ar: "Node.js"
 description: >-
   Node.js is the JavaScript runtime that runs servers, command-line tools and
   build scripts outside the browser. Use this skill when a user asks which
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - nodejs
   - javascript
@@ -24,11 +26,15 @@ examples:
   - Use node for this task
   - Help me apply node to my current project
 name_zh: "Node.js 运行时"
+description_ar: "Node.js بيئة تشغيل JavaScript التي تشغّل الخوادم وأدوات سطر الأوامر ونصوص البناء خارج المتصفح. استخدم هذه المهارة عندما يسأل المستخدم أي إصدار Node.js يشغّل، أو كيف يختبر بـ `node --test`، أو يعيد التشغيل عند التغيير بـ `--watch`، أو يحمّل ملف `.env`، أو يشغّل ملفات TypeScript دون خطوة بناء، أو يقيّد نصًا بنموذج الأذونات، أو يمزج ESM وCommonJS، أو يربط مصححًا بـ `--inspect`. يغطي خطوط إصدار 2026 (26 Active LTS، و24 و22 للصيانة) والوحدات المدمجة التي تستبدل حزم npm الشائعة."
 description_zh: >-
   Node.js JavaScript 运行时，覆盖版本选择、内置测试运行器、--watch 监听、.env 加载、直接运行 TypeScript、权限模型和调试等内置能力，以及替代常见 npm 包的内置模块。
 examples_zh:
   - "项目想不用 Jest 和 dotenv，直接用 Node.js 内置测试运行器和 --env-file"
   - "帮我在 Node.js 里不经过编译直接运行一个 TypeScript 文件"
+examples_ar:
+  - "استخدم Node.js لهذه المهمة"
+  - "ساعدني في تطبيق Node.js على مشروعي الحالي"
 ---
 
 # Node.js — run JavaScript and TypeScript with the batteries included

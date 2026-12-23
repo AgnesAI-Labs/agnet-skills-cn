@@ -1,17 +1,23 @@
 ---
 name: stripe-implementation-planner
+name_ar: "مخطط تنفيذ Stripe"
 name_zh: "Stripe 集成规划"
+description_ar: "يخطط اختيار منتجات Stripe وبنية التكامل لإعداد Stripe أولي أو توسعة كبيرة لإعداد قائم. استخدمه عندما يحتاج المستخدم توصيات مخصصة حسب نموذج عمله أو أنماط دفعه أو قنوات بيعه أو جغرافيته أو متطلبات منصته، بما في ذلك طلبات تخطيط وبناء تكامل. لا تستخدمه لترقيات إصدار API، أو أسئلة توافر المنتجات، أو تصحيح تكامل قائم، أو استكشاف أخطاء webhook، أو تغييرات شيفرة ضيقة، أو شروح المنتجات، أو مراجعة طلب دمج وحدها، أو تخطيط تنفيذ غير ذي صلة، أو عندما يطلب المستخدم صراحةً تخطي التخطيط."
 description: "Plans Stripe product selection and integration architecture for an initial Stripe setup or a material expansion of an existing setup. Use when the user needs personalized recommendations based on their business model, payment models, sales channels, geography, or platform requirements, including requests to plan and build an integration. Don't use for API-version upgrades, product-availability questions, existing-integration debugging, webhook troubleshooting, narrow code changes, product explanations, PR review alone, unrelated implementation planning, or when the user explicitly asks to skip planning."
 description_zh: "为初次接入 Stripe 或重大扩展做产品选型与集成架构规划：基于业务模式、支付模式、销售渠道、地域与平台需求给出个性化建议（用 stripe tools plan），写集成代码之前先规划。窄代码改动或纯咨询不适用。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 examples:
   - "Plan our first Stripe integration"
   - "Which Stripe products fit our business model?"
 examples_zh:
   - "规划一下我们的首次 Stripe 接入"
   - "按我们的业务模式选哪些 Stripe 产品？"
+examples_ar:
+  - "خطّط أول تكامل Stripe لنا"
+  - "أي منتجات Stripe تناسب نموذج عملنا؟"
 author: Stripe
 version: 1.0.0
 tags:

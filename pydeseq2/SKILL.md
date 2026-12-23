@@ -1,5 +1,6 @@
 ---
 name: pydeseq2
+name_ar: "PyDESeq2"
 description: >-
   Performs bulk RNA-seq differential expression analysis with PyDESeq2,
   including count validation, formula designs, explicit contrasts, Wald tests,
@@ -11,17 +12,22 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - pydeseq2
 examples:
   - Use pydeseq2 for this task
   - Help me apply pydeseq2 to my current project
 name_zh: "PyDESeq2 差异表达分析"
+description_ar: "يُجري تحليل التعبير التفاضلي لبيانات RNA-seq المجمعة باستخدام PyDESeq2، بما يشمل التحقق من العدّات، وتصاميم الصيغ، والمقارنات الصريحة، واختبارات Wald، وتصحيح FDR، وتقليص LFC المطابق للمعاملات، وتصوّر النتائج. استخدمه لسير عمل PyDESeq2 أو DESeq2 بلغة Python مع مكررات بيولوجية."
 description_zh: >-
   使用 PyDESeq2 对批量 RNA-seq 数据进行差异表达分析，涵盖计数校验、公式设计、显式对比、Wald 检验、FDR 校正、系数匹配的 LFC 收缩以及结果可视化。
 examples_zh:
   - "用 PyDESeq2 对这份 RNA-seq 计数矩阵做差异表达分析，指定对照组和实验组对比"
   - "帮我检查这个 PyDESeq2 分析的公式设计和 LFC 收缩设置是否合理"
+examples_ar:
+  - "استخدم PyDESeq2 لهذه المهمة"
+  - "ساعدني في تطبيق PyDESeq2 على مشروعي الحالي"
 ---
 
 # PyDESeq2

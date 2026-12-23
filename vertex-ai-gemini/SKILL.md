@@ -1,5 +1,6 @@
 ---
 name: vertex-ai-gemini
+name_ar: "Vertex AI Gemini على Google Cloud"
 description: >-
   Google Cloud Vertex AI (now Gemini Enterprise Agent Platform) for running
   Gemini models with Google Cloud IAM, fine-tuning and batch jobs. Use when
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - vertex-ai
   - google-cloud
@@ -22,11 +24,15 @@ examples:
   - Use vertex ai gemini for this task
   - Help me apply vertex ai gemini to my current project
 name_zh: "Vertex AI Gemini 服务"
+description_ar: "Google Cloud Vertex AI (المعروفة الآن بـ Gemini Enterprise Agent Platform) لتشغيل نماذج Gemini مع Google Cloud IAM والضبط الدقيق والمهام الدُفعية. يُستخدم عند نشر Gemini في بيئات GCP الأصلية، أو تشغيل مهام الضبط الدقيق، أو الحاجة إلى عناصر تحكم IAM للمؤسسات، أو عزل VPC، أو التنبؤ الدُفعي على نطاق واسع، أو خطوط أنابيب تعلم الآلة الإنتاجية على Google Cloud."
 description_zh: >-
   在 Google Cloud 的 Vertex AI（现更名为 Gemini Enterprise Agent Platform）上运行 Gemini 模型，支持 Google Cloud IAM 鉴权、监督微调、批量预测、VPC 隔离和企业级 ML 流水线。
 examples_zh:
   - "在 GCP 上用 google-genai SDK 调用 Gemini 做流式对话，并配好 IAM 权限"
   - "把 500 万条商品标题的翻译任务提交到 Vertex AI 批量推理"
+examples_ar:
+  - "استخدم Vertex AI Gemini على Google Cloud لهذه المهمة"
+  - "ساعدني في تطبيق Vertex AI Gemini على Google Cloud على مشروعي الحالي"
 ---
 
 # Vertex AI — Gemini on Google Cloud

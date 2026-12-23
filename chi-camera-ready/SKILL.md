@@ -1,5 +1,6 @@
 ---
 name: "chi-camera-ready"
+name_ar: "نسخة CHI النهائية"
 description: >-
   Use when preparing an accepted ACM CHI paper for publication — the TAPS source upload, the PCS publication-ready package, mandatory accessibility work (alt text, screen-reader-friendly PDFs, table headers), video previews, ACM's open-access model, e-rights, and registration deadlines.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - chi
   - camera
@@ -16,10 +18,14 @@ examples:
   - Use chi camera ready for this task
   - Help me apply chi camera ready to my current project
 name_zh: "ACM CHI 最终版准备"
+description_ar: "تُستخدم عند تجهيز ورقة ACM CHI مقبولة للنشر — رفع مصادر TAPS، وحزمة PCS الجاهزة للنشر، وعمل إمكانية الوصول الإلزامي (نص بديل، PDFs صديقة لقارئ الشاشة، رؤوس الجداول)، ومعاينات الفيديو، ونموذج ACM المفتوح الوصول، وe-rights، ومواعيد التسجيل."
 description_zh: "准备录用的 CHI 论文出版材料：通过 TAPS 上传源文件、完成 PCS publication-ready 打包、落实强制的无障碍要求（替代文本、屏幕阅读器友好 PDF、表头）、视频预览、ACM 开放获取与 eRights 和注册截止。"
 examples_zh:
   - "CHI 论文录用了，帮我按 TAPS 和 PCS 的要求准备最终版和源文件"
   - "CHI 强制的无障碍要求包括哪些，帮我把 PDF 和图表改到合格"
+examples_ar:
+  - "استخدم نسخة CHI النهائية لهذه المهمة"
+  - "ساعدني في تطبيق نسخة CHI النهائية على مشروعي الحالي"
 ---
 
 # CHI Camera-Ready

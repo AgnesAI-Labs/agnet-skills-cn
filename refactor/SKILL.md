@@ -1,17 +1,23 @@
 ---
 name: refactor
+name_ar: "إعادة هيكلة الكود"
 name_zh: "外科手术式重构"
+description_ar: "إعادة هيكلة جراحية للكود لتحسين قابلية الصيانة دون تغيير السلوك. تغطي استخراج الدوال وإعادة تسمية المتغيرات وتفكيك الدوال العملاقة وتحسين أمان الأنواع وإزالة روائح الكود وتطبيق أنماط التصميم. أقل جذرية من repo-rebuilder؛ استخدمه للتحسينات التدريجية."
 description: Surgical code refactoring to improve maintainability without changing behavior. Covers extracting functions, renaming variables, breaking down god functions, improving type safety, eliminating code smells, and applying design patterns. Less drastic than repo-rebuilder; use for gradual improvements.
 description_zh: "在不改变行为的前提下改善可维护性：提取函数、重命名、拆解上帝函数、提升类型安全、消除代码异味与应用设计模式；渐进演化而非推倒重写。做渐进改进时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 examples:
   - "Refactor this god function gradually"
   - "Improve type safety without changing behavior"
 examples_zh:
   - "渐进地拆掉这个上帝函数"
   - "不改行为地提升类型安全"
+examples_ar:
+  - "أعد هيكلة هذه الدالة العملاقة تدريجيًا"
+  - "حسّن أمان الأنواع دون تغيير السلوك"
 author: GitHub
 version: 1.0.0
 tags:

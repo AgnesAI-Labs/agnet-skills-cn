@@ -1,5 +1,6 @@
 ---
 name: "telnyx-voice-media-curl"
+name_ar: "وسائط الصوت — REST API (curl)"
 description: >-
   Play audio files, use text-to-speech, and record calls. Use when building IVR systems, playing announcements, or recording conversations. This skill provides REST API (curl) examples.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - voice
@@ -17,10 +19,14 @@ examples:
   - Use telnyx voice media curl for this task
   - Help me apply telnyx voice media curl to my current project
 name_zh: "Telnyx 语音媒体播放（cURL）"
+description_ar: "شغّل ملفات صوتية، واستخدم تحويل النص إلى كلام، وسجّل المكالمات. استخدمه عند بناء أنظمة IVR أو تشغيل إعلانات أو تسجيل المحادثات. توفّر هذه المهارة أمثلة REST API (curl)."
 description_zh: "通过 curl 使用 Telnyx Voice 媒体接口，在通话中播放音频文件、合成语音播报以及录制通话内容，适用于 IVR 系统、公告播报和通话录音。"
 examples_zh:
   - "用 curl 在通话中播放一段音频文件"
   - "怎么用 curl 开启通话录音并做 TTS 播报"
+examples_ar:
+  - "استخدم وسائط الصوت — REST API (curl) لهذه المهمة"
+  - "ساعدني في تطبيق وسائط الصوت — REST API (curl) على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

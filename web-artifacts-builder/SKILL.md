@@ -1,5 +1,7 @@
 ---
 name: web-artifacts-builder
+description_ar: "مجموعة أدوات لإنشاء عناصر HTML معقدة ومتعددة المكوّنات في claude.ai باستخدام تقنيات الويب الحديثة للواجهة الأمامية (React وTailwind CSS وshadcn/ui). يُستخدم للعناصر المعقدة التي تتطلب إدارة حالة أو توجيهًا أو مكوّنات shadcn/ui — وليس لعناصر HTML/JSX البسيطة ذات الملف الواحد."
+name_ar: "بناء عناصر الويب"
 description: >-
   Suite of tools for creating elaborate, multi-component claude.ai HTML
   artifacts using modern frontend web technologies (React, Tailwind CSS,
@@ -9,10 +11,15 @@ description_zh: 用 React 和 Tailwind 做可交互网页产物
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples_zh:
   - 做一个能在浏览器里交互的页面
   - 把这个想法做成可点击的原型
   - 生成一个能直接打开的网页小工具
+examples_ar:
+  - "ابنِ صفحة تفاعلية في المتصفح"
+  - "حوّل هذه الفكرة إلى نموذج أولي قابل للنقر"
+  - "أنشئ أداة ويب مستقلة"
 examples:
   - Build an interactive page in the browser
   - Turn this idea into a clickable prototype

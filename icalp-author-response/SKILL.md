@@ -1,5 +1,6 @@
 ---
 name: "icalp-author-response"
+name_ar: "رد المؤلف على ICALP"
 description: >-
   Use when writing an ICALP (EATCS) Track B rebuttal in response to initial reviews, or when handling a Track A correctness query — correcting reviewer misreadings of a proof, pointing to the exact lemma or step that answers an objection, conceding real gaps honestly, and staying within the lightweight double-blind rules and the short rebuttal window.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - icalp
   - author
@@ -16,10 +18,14 @@ examples:
   - Use icalp author response for this task
   - Help me apply icalp author response to my current project
 name_zh: "ICALP 审稿回复"
+description_ar: "استخدمه عند كتابة رد Track B في ICALP (EATCS) رجوعًا إلى المراجعات الأولية، أو عند التعامل مع استفسار صحة Track A — تصحيح قراءات المراجع الخاطئة لإثبات، والإشارة إلى اللمة أو الخطوة الدقيقة التي تجيب عن اعتراض، والاعتراف بصدق بالفجوات الحقيقية، والبقاء ضمن قواعد التعمية المزدوجة الخفيفة ونافذة الرد القصيرة."
 description_zh: "撰写 ICALP Track B 的审稿回复或回应 Track A 的正确性询问：纠正审稿人对证明的误读，指明具体引理或步骤回应质疑，诚实承认真实漏洞，并遵守轻量双盲规则与较短的回复窗口。"
 examples_zh:
   - "收到 ICALP Track B 的三份审稿意见，帮我起草 rebuttal，逐条对应到引理"
   - "Track A 编辑来信说证明第 4 步可能有误，我该怎么在回复里澄清？"
+examples_ar:
+  - "استخدم رد المؤلف على ICALP لهذه المهمة"
+  - "ساعدني في تطبيق رد المؤلف على ICALP على مشروعي الحالي"
 ---
 
 # ICALP Author Response

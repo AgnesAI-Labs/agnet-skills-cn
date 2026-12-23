@@ -1,5 +1,6 @@
 ---
 name: env-setup-wizard
+name_ar: "معالج إعداد البيئة"
 description: >-
   Set up environment variables, .env files, and configuration management. Use
   when configuring environment variables, creating .env files, or managing app
@@ -10,6 +11,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - env
   - setup
@@ -18,11 +20,15 @@ examples:
   - Use env setup wizard for this task
   - Help me apply env setup wizard to my current project
 name_zh: "环境配置初始化"
+description_ar: "أعدّ متغيرات البيئة وملفات .env وإدارة التهيئة. استخدمها عند ضبط متغيرات البيئة، أو إنشاء ملفات .env، أو إدارة تهيئة التطبيق."
 description_zh: >-
   配置环境变量、.env 文件和类型安全的应用配置，生成 .env.example 模板，使用 Zod 或 T3 Env 做启动校验，并遵循安全最佳实践。
 examples_zh:
   - "帮我给这个 Next.js 项目配置环境变量，用 Zod 做类型校验"
   - "生成一份 .env.example 和 .gitignore 规则，确保密钥不会被提交"
+examples_ar:
+  - "استخدم معالج إعداد البيئة لهذه المهمة"
+  - "ساعدني في تطبيق معالج إعداد البيئة على مشروعي الحالي"
 ---
 
 # Environment Setup Wizard

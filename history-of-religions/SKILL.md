@@ -1,5 +1,6 @@
 ---
 name: "history-of-religions"
+name_ar: "مجلة History of Religions"
 description: >-
   Use when targeting History of Religions or deciding whether a comparative-historical religious-studies manuscript fits this venue. Encodes the journal's fit, its comparative-method and primary-source bar, textual/philological and morphological expectations, house style and review norms, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - history
   - religions
@@ -15,10 +17,14 @@ examples:
   - Use history of religions for this task
   - Help me apply history of religions to my current project
 name_zh: "《History of Religions》期刊匹配"
+description_ar: "استخدمه عند الاستهداف لمجلة History of Religions أو عند تحديد ما إذا كانت مخطوطة في الدراسات الدينية التاريخية المقارنة تناسب هذه المنصة. يرمّز ملاءمة المجلة ومعيار المنهج المقارن والمصادر الأولية وتوقعات النصوص/الفيلولوجيا والمورفولوجيا وأسلوب المجلة وأعراف المراجعة وإعادة فحص التقديم الرسمي وتقديرات الرفض المكتبي."
 description_zh: "评估比较历史宗教学稿件是否契合芝加哥大学出版社的 History of Religions：该刊强调跨文化比较与形态学分析，要求在神话、仪式、象征和宇宙观等主题上既有原始语言的一手文献考证，又能提出比较或历史论证；含选题定位和桌拒风险提示。"
 examples_zh:
   - "我这篇跨文化比较仪式象征的论文投 History of Religions 合适吗？"
   - "帮我把这篇单一宗教传统的考证研究改写成 History of Religions 更看重的比较形态学论文"
+examples_ar:
+  - "استخدم مجلة History of Religions لهذه المهمة"
+  - "ساعدني في تطبيق مجلة History of Religions على مشروعي الحالي"
 ---
 
 # History of Religions (history-of-religions)

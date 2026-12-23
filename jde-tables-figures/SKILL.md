@@ -1,5 +1,6 @@
 ---
 name: "jde-tables-figures"
+name_ar: "الجداول والأشكال — JDE"
 description: >-
   Use when designing the main exhibits for a Journal of Development Economics (JDE) manuscript — figure-forward presentation of treatment effects, heterogeneity, and event studies for development settings, with self-contained notes. Shapes exhibits; it does not run the estimation.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jde
   - tables
@@ -16,10 +18,14 @@ examples:
   - Use jde tables figures for this task
   - Help me apply jde tables figures to my current project
 name_zh: "《Journal of Development Economics》图表制作"
+description_ar: "استخدمها عند تصميم العروض الرئيسية لمخطوطة Journal of Development Economics (JDE) — عرض معتمد على الأشكال لآثار المعالجة وعدم التجانس ودراسات الأحداث لبيئات التنمية، مع ملاحظات مستقلة. تشكّل العروض؛ ولا تجري التقدير."
 description_zh: "为 Journal of Development Economics 稿件设计主展示图：用图为主呈现处理效应、异质性和发展情境下的事件研究，并配上自足的表注；估算本身另由数据分析技能负责。"
 examples_zh:
   - "帮我把九列的回归表改造成 Journal of Development Economics 偏好的处理效应图和异质性图"
   - "JDE 稿件的事件研究预趋势图怎么画和加注才符合该刊的图表标准？"
+examples_ar:
+  - "استخدم الجداول والأشكال — JDE لهذه المهمة"
+  - "ساعدني في تطبيق الجداول والأشكال — JDE على مشروعي الحالي"
 ---
 
 # Tables & Figures (jde-tables-figures)

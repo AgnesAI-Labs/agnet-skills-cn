@@ -1,5 +1,6 @@
 ---
 name: "joap-open-science-and-transparency"
+name_ar: "العلم المفتوح والشفافية — JAP"
 description: >-
   Use when meeting the Journal of Applied Psychology (JAP) open-science requirements. JAP holds empirical work (including meta-analyses) to the TOP framework — data, materials, and code availability with persistent identifiers, a data-transparency / data-availability statement, and preregistration weighed in evaluation. Prepares compliance; it does not waive requirements.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - joap
   - open
@@ -17,10 +19,14 @@ examples:
   - Use joap open science and transparency for this task
   - Help me apply joap open science and transparency to my current project
 name_zh: "《Journal of Applied Psychology》开放科学透明"
+description_ar: "استخدمها عند تلبية متطلبات العلم المفتوح لـ Journal of Applied Psychology (JAP). تُخضع JAP العمل التجريبي (بما في ذلك التحليلات البعدية) لإطار TOP — توفر البيانات والمواد والكود بمعرّفات دائمة، وبيان شفافية/توفر البيانات، والتسجيل المسبق الذي يُوزن في التقييم. تجهّز الامتثال؛ ولا تعفي من المتطلبات."
 description_zh: "满足《Journal of Applied Psychology》（JAP）的开放科学要求：按 TOP 框架公开数据、材料和代码并提供持久标识符，撰写数据透明度/数据可用性声明，说明预注册情况，把透明度纳入投稿评估。"
 examples_zh:
   - "JAP 要求 TOP 框架，帮我把数据、材料和代码的持久标识符与可用性声明准备好"
   - "我的元分析投 JAP，预注册和透明度声明该怎么写才符合要求？"
+examples_ar:
+  - "استخدم العلم المفتوح والشفافية — JAP لهذه المهمة"
+  - "ساعدني في تطبيق العلم المفتوح والشفافية — JAP على مشروعي الحالي"
 ---
 
 # Open Science & Transparency (joap-open-science-and-transparency)

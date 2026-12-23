@@ -1,5 +1,6 @@
 ---
 name: "socc-reproducibility"
+name_ar: "قابلية إعادة الإنتاج في SoCC"
 description: >-
   Use when strengthening ACM SoCC reproducibility, covering the testbed and workload description, released code and traces, provenance pinning for measurement studies, reproducing tail-latency and cost (not just the mean), claim-to-evidence mapping, honest degrees of reproducibility, and consistency between what the paper reports and what the artifact regenerates.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - socc
   - reproducibility
@@ -15,10 +17,14 @@ examples:
   - Use socc reproducibility for this task
   - Help me apply socc reproducibility to my current project
 name_zh: "ACM SoCC 可复现性"
+description_ar: "استخدمه عند تعزيز قابلية إعادة الإنتاج في ACM SoCC، ويغطي وصف بيئة الاختبار والحمل، والشيفرة والتتبعات المنشورة، وتثبيت المصدر لدراسات القياس، وإعادة إنتاج زمن التأخير الذيل والتكلفة (لا المتوسط فقط)، وربط الادعاءات بالأدلة، ودرجات إعادة الإنتاج الصادقة، والاتساق بين ما تذكره الورقة وما تعيد المخرجات توليده."
 description_zh: "加强 SoCC 投稿的可复现性：交代测试床与负载、发布代码和 trace、固定测量数据的来源版本，复现尾延迟与成本而不只报均值，建立主张与证据的对应，并如实说明可复现程度及论文数字与产物的一致性。"
 examples_zh:
   - "帮我逐一核对 SoCC 论文里的数字和发布产物能否对得上"
   - "SoCC 论文的可复现材料还缺什么，按 tail latency 和成本复现要求帮我列出来"
+examples_ar:
+  - "استخدم قابلية إعادة الإنتاج في SoCC لهذه المهمة"
+  - "ساعدني في تطبيق قابلية إعادة الإنتاج في SoCC على مشروعي الحالي"
 ---
 
 # SoCC Reproducibility

@@ -1,5 +1,6 @@
 ---
 name: "harvard-theological-review"
+name_ar: "مجلة Harvard Theological Review"
 description: >-
   Use when targeting Harvard Theological Review or deciding whether a religious-studies manuscript fits this venue. Encodes the journal's fit, its textual/philological and historical argument bar, primary-source and original-language expectations, house style and review norms, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - harvard
   - theological
@@ -16,10 +18,14 @@ examples:
   - Use harvard theological review for this task
   - Help me apply harvard theological review to my current project
 name_zh: "《Harvard Theological Review》期刊匹配"
+description_ar: "استخدمه عند الاستهداف لمجلة Harvard Theological Review أو عند تحديد ما إذا كانت مخطوطة في الدراسات الدينية تناسب هذه المنصة. يرمّز ملاءمة المجلة ومعيار الحجة النصية/الفيلولوجية والتاريخية وتوقعات المصادر الأولية واللغة الأصلية وأسلوب المجلة وأعراف المراجعة وإعادة فحص التقديم الرسمي وتقديرات الرفض المكتبي."
 description_zh: "评估宗教学稿件是否适合 Harvard Theological Review：该刊由哈佛神学院与剑桥大学出版社合办，侧重神学、圣经研究、早期基督教、犹太教与宗教史的文本、语文学和历史研究，要求使用原始语言的一手文献和严谨考证，并提示写作体例与初审拒稿风险。"
 examples_zh:
   - "我这篇关于早期基督教手稿的文本考证论文，投 Harvard Theological Review 的匹配度如何？"
   - "Harvard Theological Review 审稿人看重一手文献和原始语言能力，帮我检查稿子够不够格"
+examples_ar:
+  - "استخدم مجلة Harvard Theological Review لهذه المهمة"
+  - "ساعدني في تطبيق مجلة Harvard Theological Review على مشروعي الحالي"
 ---
 
 # Harvard Theological Review (harvard-theological-review)

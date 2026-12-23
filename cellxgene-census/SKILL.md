@@ -1,5 +1,6 @@
 ---
 name: cellxgene-census
+name_ar: "CZ CELLxGENE Census"
 description: >-
   Queries the CZ CELLxGENE Census programmatically for versioned public
   single-cell and spatial transcriptomics data. Use when you need
@@ -14,6 +15,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - cellxgene
   - census
@@ -21,11 +23,15 @@ examples:
   - Use cellxgene census for this task
   - Help me apply cellxgene census to my current project
 name_zh: "CELLxGENE Census 单细胞查询"
+description_ar: "يستعلم برمجيًا عن CZ CELLxGENE Census لبيانات النسخ أحادي الخلية والمكاني العامة المُرقّمة. تُستخدم عند الحاجة إلى بيانات وصفية للخلايا بمقياس السكان، أو شرائح تعبير جيني، أو أعداد ملخص Census، أو URIs/تنزيلات H5AD المصدرية، أو تضمينات، أو بيانات Census مكانية، أو مقارنات أطلس مرجعي عبر الكائنات والأنسجة والأمراض والمقايسات وأنواع الخلايا. لتحليل بيانات أحادية الخلية محلية استخدم scanpy أو anndata أو scvi-tools."
 description_zh: >-
   通过编程方式查询 CZ CELLxGENE Census 的版本化公共单细胞与空间转录组数据，支持元数据筛选、基因表达切片、嵌入和来源 H5AD 下载。
 examples_zh:
   - "从 CELLxGENE Census 查人类肝脏的细胞类型计数和基因表达切片"
   - "比较不同组织里某基因的细胞表达，并导出对应数据集信息"
+examples_ar:
+  - "استخدم CZ CELLxGENE Census لهذه المهمة"
+  - "ساعدني في تطبيق CZ CELLxGENE Census على مشروعي الحالي"
 ---
 
 # CZ CELLxGENE Census

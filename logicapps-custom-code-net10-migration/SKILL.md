@@ -1,17 +1,23 @@
 ---
 name: logicapps-custom-code-net10-migration
+name_ar: "ترحيل الكود المخصص في Logic Apps إلى .NET 10"
 name_zh: "Logic Apps 迁 .NET 10"
+description_ar: "رحّل مشاريع الكود المخصص للدوال المحلية في Azure Logic Apps Standard من .NET 8 إلى .NET 10. استخدمه لترقية مساحات عمل الكود المخصص لـ Logic Apps القديمة، وإعداد المشروع والحزمة، وإعدادات العامل المخصص، والنشر، والتصحيح المدمج في VS Code. ليس لتطبيقات .NET العادية أو Azure Functions المستقلة أو سير عمل Consumption أو النشر السحابي."
 description: Migrate Azure Logic Apps Standard local-function custom-code projects from .NET 8 to .NET 10. Use for legacy Logic Apps custom-code workspace upgrades, project/package configuration, custom-worker settings, publication, and integrated VS Code debugging. Not for ordinary .NET applications, standalone Azure Functions, Consumption workflows, or cloud deployment.
 description_zh: "把 Azure Logic Apps Standard 的本地函数自定义代码项目从 .NET 8 迁移到 .NET 10：工程与包配置、custom-worker 设置、发布与 VS Code 调试集成。仅适用于 Logic Apps 自定义代码，不适用于普通 .NET 应用或 Consumption 工作流。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Migrate our Logic Apps custom code to .NET 10"
   - "Update the custom-worker settings after migration"
 examples_zh:
   - "把 Logic Apps 自定义代码迁到 .NET 10"
   - "迁移后更新一下 custom-worker 设置"
+examples_ar:
+  - "رحّل الكود المخصص في Logic Apps الخاص بنا إلى .NET 10"
+  - "حدّث إعدادات العامل المخصص بعد الترحيل"
 author: GitHub
 version: 1.0.0
 tags:

@@ -1,5 +1,6 @@
 ---
 name: "eer-workflow"
+name_ar: "سير عمل EER"
 description: >-
   Use when deciding which eer-* sub-skill to invoke next, or when sequencing manuscript work from topic selection through rebuttal for a European Economic Review (EER) submission. Routes — it does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - eer
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use eer workflow for this task
   - Help me apply eer workflow to my current project
 name_zh: "《European Economic Review》投稿流程"
+description_ar: "استخدمها عند تقرير أي مهارة فرعية eer-* تستدعيها تاليًا، أو عند تسلسل عمل المخطوطة من اختيار الموضوع إلى الرد لتقديم European Economic Review (EER). توجّه — ولا تحلّ محل — المهارات المتخصصة."
 description_zh: "European Economic Review 稿件的工作流路由器：根据当前阶段决定下一个调用哪个 eer-* 子技能，串联选题定位、识别策略、理论模型、稳健性、图表、写作、投稿与审稿回复。"
 examples_zh:
   - "准备投 EER 的一篇实证论文现在卡住了，帮我判断该下一步用哪个技能"
   - "European Economic Review 从选题到 rebuttal 的完整流程是什么，帮我排个序"
+examples_ar:
+  - "استخدم سير عمل EER لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل EER على مشروعي الحالي"
 ---
 
 # EER Workflow Router (eer-workflow)

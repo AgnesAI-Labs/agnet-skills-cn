@@ -1,5 +1,6 @@
 ---
 name: "organization-science"
+name_ar: "Organization Science"
 description: >-
   Use when targeting Organization Science (OrgSci) or deciding whether an organization theory / behavior / innovation manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - organization
   - science
@@ -15,10 +17,14 @@ examples:
   - Use organization science for this task
   - Help me apply organization science to my current project
 name_zh: "《Organization Science》期刊匹配"
+description_ar: "استخدمه عند استهداف Organization Science (OrgSci) أو تقرير ما إذا كانت مخطوطة في نظرية أو سلوك أو ابتكار التنظيم تناسب هذه الجهة. يتضمن ملاءمة الدورية والتأطير ومعيار المنهجية والأدلة وأسلوب الدورية وإعادة الفحص الرسمي عند الإرسال وتقنيات الرفض المكتبي."
 description_zh: "组织理论、组织行为或创新稿件投 INFORMS 的 Organization Science（《Organization Science》）是否合适？该刊跨学科、方法论多元，以理论贡献为核心，接受形式建模、计算模拟、质性民族志、实验和大样本定量等研究；技能评估期刊契合度、贡献来源、证据门槛与初筛风险。"
 examples_zh:
   - "我的组织创新研究适合投 Organization Science 还是 ASQ 或 AMJ？"
   - "按 Organization Science 的标准评估这篇质性研究的理论贡献够不够"
+examples_ar:
+  - "استخدم Organization Science لهذه المهمة"
+  - "ساعدني في تطبيق Organization Science على مشروعي الحالي"
 ---
 
 # Organization Science (organization-science)

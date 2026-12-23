@@ -1,5 +1,6 @@
 ---
 name: "smj-data-analysis"
+name_ar: "تحليل البيانات في SMJ"
 description: >-
   Use when estimating models and defeating endogeneity for a Strategic Management Journal (SMJ) manuscript — the single highest bar at SMJ. Executes and stress-tests the identification design from smj-methods; it does not design the study or build exhibits.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - smj
   - data
@@ -16,10 +18,14 @@ examples:
   - Use smj data analysis for this task
   - Help me apply smj data analysis to my current project
 name_zh: "《Strategic Management Journal》数据分析"
+description_ar: "استخدمه عند تقدير النماذج والتغلّب على الداخلية (endogeneity) في مخطوطة لمجلة Strategic Management Journal (SMJ) — وهو أعلى معيار في SMJ. ينفّذ تصميم التعريف من smj-methods ويختبره بصرامة؛ ولا يصمّم الدراسة أو يبني المعروضات."
 description_zh: "针对 Strategic Management Journal 最高的方法门槛，执行并压力测试内生性与因果识别设计，覆盖 DID、工具变量、匹配与选择模型、机制检验和稳健性组合，避免数据挖掘式回归。"
 examples_zh:
   - "审稿人质疑我的回归有内生性，按 SMJ 的要求该怎么处理？"
   - "帮我给这篇 SMJ 稿件设计 DID 和工具变量的稳健性检验组合"
+examples_ar:
+  - "استخدم تحليل البيانات في SMJ لهذه المهمة"
+  - "ساعدني في تطبيق تحليل البيانات في SMJ على مشروعي الحالي"
 ---
 
 # Data Analysis & Endogeneity (smj-data-analysis)

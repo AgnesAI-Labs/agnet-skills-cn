@@ -1,5 +1,6 @@
 ---
 name: board-deck-generator
+name_ar: "مولّد عرض مجلس الإدارة"
 description: >-
   Generates professional board meeting presentation content (board-deck.md) with
   executive summary, financials, product updates, GTM metrics, team/hiring,
@@ -12,6 +13,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - board
   - deck
@@ -20,11 +22,15 @@ examples:
   - Use board deck generator for this task
   - Help me apply board deck generator to my current project
 name_zh: "董事会汇报文档生成"
+description_ar: "يولّد محتوى عروض اجتماعات مجلس الإدارة الاحترافية (board-deck.md) مع ملخص تنفيذي وبيانات مالية وتحديثات المنتج ومقاييس GTM والفريق/التوظيف والقرارات الاستراتيجية والملحق. يدعم صيغ المرحلة المبكرة ومرحلة النمو وما قبل الطرح العام. تُستخدم عند إعداد مواد اجتماعات مجلس الإدارة أو التحديثات الربع سنوية للمجلس أو عروض المستثمرين."
 description_zh: >-
   生成专业董事会会议汇报文档 board-deck.md，包含执行摘要、财务、产品更新、GTM 指标、团队招聘和战略决策，支持早期、成长期和 IPO 前模板。
 examples_zh:
   - "根据我提供的这些数据生成一份完整的季度董事会汇报文档"
   - "按成长期公司的格式，写一份包含财务和招聘情况的董事会材料"
+examples_ar:
+  - "استخدم مولّد عرض مجلس الإدارة لهذه المهمة"
+  - "ساعدني في تطبيق مولّد عرض مجلس الإدارة على مشروعي الحالي"
 ---
 
 # Board Deck Generator

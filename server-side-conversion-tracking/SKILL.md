@@ -1,17 +1,23 @@
 ---
 name: server-side-conversion-tracking
+name_ar: "تتبّع التحويلات من جانب الخادم"
 name_zh: "服务端转化上报"
+description_ar: "إعداد تتبّع التحويلات من جانب الخادم بحيث تُبلَّغ المشتريات بدقة إلى Facebook وTikTok وGoogle وBing رغم قيود iOS وحاصرات الإعلانات وفقدان ملفات تعريف الارتباط. استخدمه عندما تكون التحويلات أقل من الواقع، أو عندما لا تتطابق المشتريات المبلَّغ عنها مع الطلبات الفعلية، أو عند السؤال عن Conversions API / Events API / التحويلات دون اتصال / CAPI، أو تمرير معرّف النقر (fbclid وttclid وgclid وmsclkid)، أو عندما تتدهور تحسينات الإعلانات بعد تغييرات التتبّع."
 description: Set up server-side conversion tracking so purchases are reported accurately to Facebook, TikTok, Google and Bing despite iOS restrictions, ad blockers and cookie loss. Use when conversions are under-reported, when platform-reported purchases do not match real orders, when asked about Conversions API / Events API / offline conversions / CAPI, click id passthrough (fbclid, ttclid, gclid, msclkid), or when ad optimization has degraded after tracking changes.
 description_zh: "搭建服务端转化上报：对抗 iOS 限制、广告拦截与 Cookie 丢失，把购买准确上报给 Facebook、TikTok、Google 与 Bing，覆盖 CAPI/Events API、click id 透传（fbclid/gclid 等）。转化漏报或广告优化变差时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Our Meta conversions are under-reported"
   - "Set up CAPI with click id passthrough"
 examples_zh:
   - "我们 Meta 的转化老是少报"
   - "配一下 CAPI 并透传 click id"
+examples_ar:
+  - "تحويلاتنا في Meta أقل من الواقع"
+  - "إعداد CAPI مع تمرير معرّف النقر"
 author: GitHub
 version: 1.0.0
 tags:

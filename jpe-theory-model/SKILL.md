@@ -1,5 +1,6 @@
 ---
 name: "jpe-theory-model"
+name_ar: "النموذج النظري في JPE"
 description: >-
   Use when a Journal of Political Economy (JPE) manuscript needs an explicit economic model or mechanism — either a theory paper's model, or the framework that gives a reduced-form empirical result its economic meaning. Builds and disciplines the economic argument; it does not run estimation (see jpe-identification).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jpe
   - theory
@@ -16,10 +18,14 @@ examples:
   - Use jpe theory model for this task
   - Help me apply jpe theory model to my current project
 name_zh: "《Journal of Political Economy》理论模型"
+description_ar: "استخدم هذه المهارة عندما تحتاج مخطوطة في Journal of Political Economy (JPE) إلى نموذج أو آلية اقتصادية صريحة — إما نموذج ورقة نظرية، أو الإطار الذي يمنح نتيجة تجريبية مختزلة معناها الاقتصادي. تبني الحجة الاقتصادية وتهذبها؛ ولا تجري التقدير (راجع jpe-identification)."
 description_zh: "构建或打磨《Journal of Political Economy》（JPE）稿件的显式经济模型与机制：无论是理论论文的模型设定，还是给简约式实证结果补上提供经济含义的框架，都会检验假设、比较静态与机制是否站得住。只管理论框架，不做估计。"
 examples_zh:
   - "我的 JPE 稿子只有回归结果，帮我补一个能解释机制的价格理论模型"
   - "审稿人问我的实证结果背后是什么经济力量，帮我整理模型里的比较静态"
+examples_ar:
+  - "استخدم النموذج النظري في JPE لهذه المهمة"
+  - "ساعدني في تطبيق النموذج النظري في JPE على مشروعي الحالي"
 ---
 
 # Theory & Mechanism Model (jpe-theory-model)

@@ -1,5 +1,6 @@
 ---
 name: "eursr-rebuttal"
+name_ar: "الرد على مراجعات ESR"
 description: >-
   Use when writing the response to a European Sociological Review (ESR) revise-and-resubmit. ESR R&Rs typically demand substantial revision and reviewers focus on comparative design, measurement equivalence, and modeling, so the response must convert each reviewer while keeping the editor confident. Structures the response letter; it does not fabricate new results.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - eursr
   - rebuttal
@@ -15,10 +17,14 @@ examples:
   - Use eursr rebuttal for this task
   - Help me apply eursr rebuttal to my current project
 name_zh: "《European Sociological Review》审稿回复"
+description_ar: "يُستخدم عند كتابة الرد على قرار التعديل وإعادة الإرسال في European Sociological Review (ESR). تتطلب قرارات R&R في ESR عادةً تعديلًا جوهريًا، ويركز المراجعون على التصميم المقارن وتكافؤ القياس والنمذجة، لذا يجب أن يحوّل الرد كل مراجع مع الحفاظ على ثقة المحرر. ينظّم خطاب الرد؛ ولا يختلق نتائج جديدة."
 description_zh: "起草 ESR 的 R&R 回复信：围绕比较设计、测量等值性和模型设定（层级、聚类、少聚类推断）逐条说服定量审稿人，同时让编辑对修改保持信心，不编造新结果。"
 examples_zh:
   - "收到 ESR 的 R&R，审稿人质疑测量等值性，回复信怎么写？"
   - "帮我把三位审稿人的意见整理成 ESR 回复信并规划修改"
+examples_ar:
+  - "استخدم الرد على مراجعات ESR لهذه المهمة"
+  - "ساعدني في تطبيق الرد على مراجعات ESR على مشروعي الحالي"
 ---
 
 # R&R Rebuttal (eursr-rebuttal)

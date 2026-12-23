@@ -1,5 +1,6 @@
 ---
 name: "the-cryosphere"
+name_ar: "مجلة The Cryosphere (TC)"
 description: >-
   Use when targeting The Cryosphere (TC) or deciding whether a snow, ice, glacier, permafrost, or sea-ice manuscript fits this EGU open-access venue with interactive public peer review. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,16 +9,21 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cryosphere
 examples:
   - Use the cryosphere for this task
   - Help me apply the cryosphere to my current project
 name_zh: "《The Cryosphere》期刊匹配"
+description_ar: "يُستخدم عند استهداف مجلة The Cryosphere (TC) أو تحديد ما إذا كانت مخطوطة في الثلوج أو الجليد أو الأنهار الجليدية أو التربة الصقيعية أو جليد البحر تناسب وجهة EGU المفتوحة الوصول ذات المراجعة العامة التفاعلية. يشفّر ملاءمة المجلة وتأطير العمل ومعيار المنهج والأدلة وأسلوب المجلة وإعادة فحص التقديم الرسمي وتقارير الرفض الإداري."
 description_zh: "判断积雪、冰川、冻土或海冰研究是否适合投 EGU 开放获取期刊《The Cryosphere》：说明该刊交互式公开同行评审流程，考察冰冻圈研究契合度、观测与模式方法证据、行文体例等投稿要点。"
 examples_zh:
   - "这篇格陵兰冰盖质量平衡的论文适合投 The Cryosphere 吗"
   - "按《冰冻圈》的公开互动评审流程帮我准备投稿和回应审稿人评论"
+examples_ar:
+  - "استخدم مجلة The Cryosphere (TC) لهذه المهمة"
+  - "ساعدني في تطبيق مجلة The Cryosphere (TC) على مشروعي الحالي"
 ---
 
 # The Cryosphere (the-cryosphere)

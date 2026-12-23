@@ -1,5 +1,6 @@
 ---
 name: "implementing-pam-for-database-access"
+name_ar: "PAM للوصول إلى قواعد البيانات"
 description: >-
   Deploy privileged access management for database systems including Oracle, SQL Server, PostgreSQL, and MySQL, covering session proxy configuration, credential vaulting, query auditing, dynamic credential generation, and least-privilege database roles. Use when securing DBA access, implementing database PAM controls, or auditing privileged database sessions.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - pam
   - database
@@ -16,10 +18,14 @@ examples:
   - Use implementing pam for database access for this task
   - Help me apply implementing pam for database access to my current project
 name_zh: "数据库特权访问管理"
+description_ar: "ينشر إدارة الوصول المميز لقواعد بيانات منها Oracle وSQL Server وPostgreSQL وMySQL، ويغطي إعداد وكيل الجلسة، وخزن بيانات الاعتماد، وتدقيق الاستعلامات، وتوليد بيانات اعتماد ديناميكية، وأدوار قواعد البيانات بأقل صلاحية. يُستخدم عند تأمين وصول مسؤولي قواعد البيانات، أو تنفيذ ضوابط PAM لقواعد البيانات، أو تدقيق جلسات قواعد البيانات المميزة."
 description_zh: "为 Oracle、SQL Server、PostgreSQL、MySQL 等数据库部署特权访问管理，涵盖会话代理、凭据保险库、查询审计、动态凭据生成和最小权限数据库角色，用于保护 DBA 访问和审计特权会话。"
 examples_zh:
   - "给我们的 Oracle 和 PostgreSQL 数据库加会话代理和查询审计，满足 PAM 要求"
   - "怎么让外包 DBA 通过跳板代理连接数据库并记录他执行的每条 SQL？"
+examples_ar:
+  - "استخدم PAM للوصول إلى قواعد البيانات لهذه المهمة"
+  - "ساعدني في تطبيق PAM للوصول إلى قواعد البيانات على مشروعي الحالي"
 ---
 # Implementing PAM for Database Access
 

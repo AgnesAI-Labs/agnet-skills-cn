@@ -1,5 +1,6 @@
 ---
 name: marketing-demand-acquisition
+name_ar: "توليد الطلب والاستحواذ"
 description: >-
   Use when planning demand generation, paid acquisition across Google, LinkedIn
   and Meta, or a marketing budget, before allocating spend. Computes blended and
@@ -10,6 +11,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - marketing
   - demand
@@ -18,11 +20,15 @@ examples:
   - Use marketing demand acquisition for this task
   - Help me apply marketing demand acquisition to my current project
 name_zh: "需求生成与付费获客"
+description_ar: "استخدمه عند التخطيط لتوليد الطلب أو الاستحواذ المدفوع عبر Google وLinkedIn وMeta أو لميزانية تسويقية، قبل تخصيص الإنفاق. يحسب CAC المجمّع ولكل قناة باستخدام calculate_cac.py ويضبط انتقالات MQL إلى SQL."
 description_zh: >-
   规划需求生成、Google、LinkedIn 和 Meta 付费获客及营销预算，计算混合及各渠道 CAC，并设计 MQL 到 SQL 的交接流程。
 examples_zh:
   - "帮我规划下个月 Google 和 LinkedIn 的付费获客预算分配"
   - "算一下各渠道的 CAC 和 MQL 到 SQL 转化率"
+examples_ar:
+  - "استخدم توليد الطلب والاستحواذ لهذه المهمة"
+  - "ساعدني في تطبيق توليد الطلب والاستحواذ على مشروعي الحالي"
 ---
 
 # Marketing Demand & Acquisition

@@ -1,17 +1,23 @@
 ---
 name: openclaw-writing
+name_ar: "كتابة OpenClaw"
 name_zh: "OpenClaw 文案规范"
+description_ar: "اكتب أو عدّل نصوص واجهة OpenClaw، ورسائل القنوات وCLI، وردود أوامر الشرطة المائلة، ونصوص أخطاء الأدوات، وأخطاء الخادم التي تصل إلى القارئ، وصفحات الوثائق، أو ملفات تعليمات الوكلاء."
 description: Write or edit OpenClaw UI copy, channel and CLI messages, slash command replies, tool error text, server errors that reach a reader, docs pages, or agent instruction files.
 description_zh: "撰写或编辑 OpenClaw 的 UI 文案、渠道与 CLI 消息、斜杠命令回复、工具错误文本与文档：像一位看到现场的冷静同事——说发生了什么、对你意味着什么、你现在能做什么，然后就停。写产品文案时使用。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 examples:
   - "Write the error copy for this tool failure"
   - "Improve this docs page's voice"
 examples_zh:
   - "给这个工具报错写一下文案"
   - "把这篇文档的语气调一下"
+examples_ar:
+  - "اكتب نص الخطأ لفشل هذه الأداة"
+  - "حسّن نبرة صفحة الوثائق هذه"
 author: OpenClaw
 version: 1.0.0
 tags:

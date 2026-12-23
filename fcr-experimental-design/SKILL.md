@@ -1,5 +1,6 @@
 ---
 name: "fcr-experimental-design"
+name_ar: "تصميم تجارب FCR"
 description: >-
   Use when designing or defending the field-experiment or modelling design of a Field Crops Research (FCR) manuscript — multi-environment trials, randomization and replication, blocking and split-plot layouts, genotype-by-environment (G×E) structure, and crop-model calibration/validation. FCR expects field experiments to span at least two seasons and/or multiple environments. Strengthens the design; it does not write code.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - fcr
   - experimental
@@ -16,10 +18,14 @@ examples:
   - Use fcr experimental design for this task
   - Help me apply fcr experimental design to my current project
 name_zh: "《Field Crops Research》实验设计"
+description_ar: "استخدم عند تصميم أو الدفاع عن التصميم الحقلي أو النمذجي لمخطوطة Field Crops Research (FCR) — التجارب متعددة البيئات، والعشوائية والتكرار، وتخطيطات القطاعات والقطع المنقسمة، وبنية التفاعل الوراثي-البيئي (G×E)، ومعايرة/تحقق نماذج المحاصيل. تتوقع FCR أن تمتد التجارب الحقلية موسمين على الأقل و/أو بيئات متعددة. يقوّي التصميم؛ ولا يكتب شيفرة."
 description_zh: "设计或辩护 FCR 的田间试验与模型设计：多环境试验、随机化与重复、区组与裂区布局、基因型×环境结构和作物模型校准验证；该刊要求田间试验通常至少跨两季或多环境。"
 examples_zh:
   - "帮我设计一个跨多点的品种试验，满足 FCR 的两季要求"
   - "审稿人质疑我的裂区设计，实验设计该怎么辩护？"
+examples_ar:
+  - "استخدم تصميم تجارب FCR لهذه المهمة"
+  - "ساعدني في تطبيق تصميم تجارب FCR على مشروعي الحالي"
 ---
 
 # Experimental Design (fcr-experimental-design)

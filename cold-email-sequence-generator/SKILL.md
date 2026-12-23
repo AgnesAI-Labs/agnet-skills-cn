@@ -1,5 +1,6 @@
 ---
 name: cold-email-sequence-generator
+name_ar: "منشئ تسلسل البريد البارد"
 description: >-
   Generate personalized cold email sequences (7-14 emails) with A/B test subject
   lines, follow-up timing recommendations, and integrated social proof. Creates
@@ -11,6 +12,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - cold
   - email
@@ -20,11 +22,15 @@ examples:
   - Use cold email sequence generator for this task
   - Help me apply cold email sequence generator to my current project
 name_zh: "冷邮件序列生成"
+description_ar: "ولّد تسلسلات بريد بارد مخصصة (7-14 رسالة) مع سطور موضوع لاختبار A/B وتوصيات لتوقيت المتابعة وإثبات اجتماعي مدمج. ينشئ حملات متعددة القنوات محسّنة لمعدلات الاستجابة. استخدمه عندما يحتاج المستخدمون حملات بريد صادر أو تسلسلات مبيعات أو رسائل توليد عملاء محتملين."
 description_zh: >-
   生成 7 到 14 封个性化冷邮件序列，附带 A/B 测试主题行、跟进时间建议和嵌入式社会证明，打造以提升回复率为目标的多触点外呼活动。
 examples_zh:
   - "给这批 SaaS 决策人生成一套 10 封的冷邮件序列，含主题行 A/B 测试"
   - "帮我写一个 7 天跟进节奏的外呼邮件序列，突出客户案例"
+examples_ar:
+  - "استخدم منشئ تسلسل البريد البارد لهذه المهمة"
+  - "ساعدني في تطبيق منشئ تسلسل البريد البارد على مشروعي الحالي"
 ---
 
 # Cold Email Sequence Generator

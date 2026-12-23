@@ -1,5 +1,6 @@
 ---
 name: "telnyx-kit-product-navigator"
+name_ar: "دليل منتجات Telnyx"
 description: >-
   Pick the right Telnyx product and API for a job before writing code. Use at the START of any Telnyx build: maps use cases (notifications, 2FA, voice agents, contact centers, email, IoT, video, fax, Twilio migration) to the correct product, API surface, and companion skill. Do not use for a fixed-design compliance review, a runtime incident diagnosis, or a task where the Telnyx product has already been selected.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - kit
@@ -17,10 +19,14 @@ examples:
   - Use telnyx kit product navigator for this task
   - Help me apply telnyx kit product navigator to my current project
 name_zh: "Telnyx 产品选型导航"
+description_ar: "اختر منتج Telnyx وواجهة API الصحيحين لمهمة قبل كتابة الشيفرة. استخدمه في بداية أي بناء Telnyx: يربط حالات الاستخدام (الإشعارات، و2FA، ووكلاء الصوت، ومراكز الاتصال، والبريد الإلكتروني، وIoT، والفيديو، والفاكس، والترحيل من Twilio) بالمنتج الصحيح وسطح API والمهارة المرافقة. لا تستخدمه لمراجعة امتثال تصميم ثابت، أو تشخيص حادث تشغيل، أو مهمة اختير فيها منتج Telnyx مسبقًا."
 description_zh: "在写代码前按场景挑选合适的 Telnyx 产品和 API：把通知、2FA、语音智能体、联络中心、邮件、IoT、视频、传真、Twilio 迁移等需求映射到对应产品、API 接口和配套技能。"
 examples_zh:
   - "我想做短信验证码和语音验证码登录，Telnyx 该用哪个产品"
   - "从 Twilio 迁到 Telnyx 做联络中心，应该选哪些产品和 API"
+examples_ar:
+  - "استخدم دليل منتجات Telnyx لهذه المهمة"
+  - "ساعدني في تطبيق دليل منتجات Telnyx على مشروعي الحالي"
 ---
 
 # Telnyx Product Navigator

@@ -1,17 +1,23 @@
 ---
 name: gitcrawl
+name_ar: "Gitcrawl لأرشيف GitHub"
 name_zh: "GitHub 档案检索"
+description_ar: "أرشيف GitHub: البحث في القضايا/طلبات السحب، وحداثة المزامنة، وعناقيد التكرار، والتسليم الحالي لـ GitHub، وأعمال مستودع Gitcrawl."
 description: "GitHub archive: issue/PR search, sync freshness, duplicate clusters, current GitHub handoff, and Gitcrawl repo work."
 description_zh: "本地 GitHub 档案的 issue/PR 搜索、同步新鲜度、重复聚类与当前态交接：先查本地做发现，维护者决策或公开变更前再核验 GitHub 实时状态。查 GitHub 历史时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Search the archive for similar issues"
   - "Are my archived PRs up to date?"
 examples_zh:
   - "在档案里搜一下类似的 issue"
   - "我存的 PR 数据是最新的吗？"
+examples_ar:
+  - "ابحث في الأرشيف عن قضايا مشابهة"
+  - "هل طلبات السحب المؤرشفة لدي محدّثة؟"
 author: OpenClaw
 version: 1.0.0
 tags:

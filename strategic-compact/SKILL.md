@@ -1,17 +1,23 @@
 ---
 name: strategic-compact
+name_ar: "الضغط الاستراتيجي للسياق"
 name_zh: "策略性压缩"
+description_ar: "يقترح ضغط السياق يدويًا في فواصل منطقية للحفاظ على السياق عبر مراحل المهمة بدلًا من الضغط التلقائي العشوائي. استخدمه عندما تقترب الجلسة من حد السياق وتكون مرحلة المهمة موضعًا طبيعيًا للضغط."
 description: Suggests manual context compaction at logical intervals to preserve context through task phases rather than arbitrary auto-compaction. Use when a session is approaching a context limit and a task phase is a natural place to compact.
 description_zh: "在任务阶段的逻辑节点建议手动 /compact，而非依赖随机的自动压缩：长会话逼近上下文上限（200K+ token）且任务阶段是天然压缩点时使用，保住阶段间的上下文连续性。"
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
+category_name_ar: "إنتاجية المكتب"
 examples:
   - "Should we compact before this phase?"
   - "Context is almost at the limit"
 examples_zh:
   - "这个阶段开始前要不要压缩一下？"
   - "上下文快到上限了"
+examples_ar:
+  - "هل نضغط السياق قبل هذه المرحلة؟"
+  - "السياق يقترب من الحد"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

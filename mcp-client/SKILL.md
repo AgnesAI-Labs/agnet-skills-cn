@@ -1,5 +1,6 @@
 ---
 name: mcp-client
+name_ar: "عميل MCP"
 description: >-
   Connect to and consume MCP servers from applications. Use when: integrating
   MCP servers into your app, building AI agents that use MCP tools, testing MCP
@@ -11,6 +12,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - mcp
   - model-context-protocol
@@ -20,11 +22,15 @@ examples:
   - Use mcp client for this task
   - Help me apply mcp client to my current project
 name_zh: "MCP 客户端接入"
+description_ar: "اتصل بخوادم MCP واستهلكها من التطبيقات. استخدمه عند: دمج خوادم MCP في تطبيقك، أو بناء وكلاء ذكاء اصطناعي يستخدمون أدوات MCP، أو اختبار تطبيقات خوادم MCP، أو استدعاء أدوات MCP وقراءة الموارد برمجيًا."
 description_zh: >-
   在应用中连接并调用 MCP 服务器，发现其工具、资源与提示词，适用于为 AI 智能体接入工具、测试自建 MCP 服务或读取服务器资源。
 examples_zh:
   - "在 Python 应用里连接本地 MCP 服务器并列出可用工具"
   - "给智能体接入远程 MCP 服务，实现工具调用和资源读取"
+examples_ar:
+  - "استخدم عميل MCP لهذه المهمة"
+  - "ساعدني في تطبيق عميل MCP على مشروعي الحالي"
 ---
 
 # MCP Client

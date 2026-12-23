@@ -1,5 +1,6 @@
 ---
 name: "jeem-workflow"
+name_ar: "سير العمل — JEEM"
 description: >-
   Use when deciding which jeem-* sub-skill to invoke next, or when sequencing manuscript work from scoping through rebuttal for a Journal of Environmental Economics and Management (JEEM) submission. Routes — it does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jeem
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use jeem workflow for this task
   - Help me apply jeem workflow to my current project
 name_zh: "《Journal of Environmental Economics and Management》项目流程"
+description_ar: "استخدمها عند تقرير مهارة jeem-* الفرعية التي تستدعيها تاليًا، أو عند ترتيب عمل المخطوطة من تحديد النطاق حتى الرد على المحكمين لتقديم إلى Journal of Environmental Economics and Management (JEEM). توجّه — ولا تحل محل — المهارات المتخصصة."
 description_zh: "JEEM 投稿全流程的路由器，从选题定位、识别、稳健性、复现包、图表到投稿和回复，按稿件阶段指向对应的 jeem 子技能，并提醒该刊作为领域期刊的核心标准。"
 examples_zh:
   - "我打算投 JEEM，帮我排一下从选题到 rebuttal 的步骤"
   - "JEEM 稿件卡在稳健性上，接下来该用哪个技能继续"
+examples_ar:
+  - "استخدم سير العمل — JEEM لهذه المهمة"
+  - "ساعدني في تطبيق سير العمل — JEEM على مشروعي الحالي"
 ---
 
 # JEEM Workflow Router (jeem-workflow)

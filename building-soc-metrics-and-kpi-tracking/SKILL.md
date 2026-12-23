@@ -1,5 +1,6 @@
 ---
 name: "building-soc-metrics-and-kpi-tracking"
+name_ar: "مقاييس SOC وتتبع KPI"
 description: >-
   'Builds SOC performance metrics and KPI tracking dashboards measuring Mean Time to Detect (MTTD), Mean Time to Respond (MTTR), alert quality ratios, analyst productivity, and detection coverage using SIEM data. Use when SOC leadership needs operational visibility, continuous improvement tracking, or executive-level reporting on security operations effectiveness. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - soc
   - metrics
@@ -16,10 +18,14 @@ examples:
   - Use building soc metrics and kpi tracking for this task
   - Help me apply building soc metrics and kpi tracking to my current project
 name_zh: "SOC 指标与 KPI 跟踪"
+description_ar: "يبني لوحات قياس أداء SOC وتتبع KPIs قياس Mean Time to Detect (MTTD) وMean Time to Respond (MTTR) ونسب جودة التنبيهات وإنتاجية المحللين وتغطية الكشف باستخدام بيانات SIEM. تُستخدم عندما تحتاج قيادة SOC إلى رؤية تشغيلية، أو تتبع التحسين المستمر، أو تقارير تنفيذية عن فعالية عمليات الأمان."
 description_zh: "基于 SIEM 数据搭建 SOC 绩效指标与 KPI 看板，跟踪平均检测时间（MTTD）、平均响应时间（MTTR）、告警质量比、分析师产能和检测覆盖率，用于运营改进与高管汇报。"
 examples_zh:
   - "帮 SOC 领导层做一套 MTTD、MTTR 和告警误报率的 KPI 跟踪看板"
   - "统计最近 90 天的安全运营指标，生成给管理层看的效果汇报"
+examples_ar:
+  - "استخدم مقاييس SOC وتتبع KPI لهذه المهمة"
+  - "ساعدني في تطبيق مقاييس SOC وتتبع KPI على مشروعي الحالي"
 ---
 # Building SOC Metrics and KPI Tracking
 

@@ -1,5 +1,6 @@
 ---
 name: "telnyx-messaging-profiles-python"
+name_ar: "ملفات تعريف المراسلة — Python SDK"
 description: >-
   Create and manage messaging profiles with number pools, sticky sender, and geomatch features. Configure short codes for high-volume messaging. This skill provides Python SDK examples.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - messaging
@@ -17,10 +19,14 @@ examples:
   - Use telnyx messaging profiles python for this task
   - Help me apply telnyx messaging profiles python to my current project
 name_zh: "Telnyx 消息配置文件（Python）"
+description_ar: "أنشئ وأدِر ملفات تعريف المراسلة بمجموعات أرقام، ومرسل ثابت (sticky sender)، وميزات geomatch. هيّئ الرموز القصيرة للمراسلة عالية الحجم. توفّر هذه المهارة أمثلة Python SDK."
 description_zh: "通过 Telnyx Python SDK 创建和管理消息配置文件，配置号码池、粘性发送（sticky sender）、地理位置匹配（geomatch）和短代码，附带客户端初始化与 429/422/401 错误捕获。"
 examples_zh:
   - "用 Python SDK 新建一个消息配置文件，配置号码池、粘性发送和地理位置匹配"
   - "用 Python SDK，给高量短信活动配置带短代码的 messaging profile 并绑定号码"
+examples_ar:
+  - "استخدم ملفات تعريف المراسلة — Python SDK لهذه المهمة"
+  - "ساعدني في تطبيق ملفات تعريف المراسلة — Python SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

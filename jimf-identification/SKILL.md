@@ -1,5 +1,6 @@
 ---
 name: "jimf-identification"
+name_ar: "التحديد — JIMF"
 description: >-
   Use when the identification argument is the bottleneck for a Journal of International Money and Finance (JIMF) manuscript — open-economy causal designs, high-frequency policy/FX surprises, capital-control natural experiments, or parameter identification in an open-economy model. Stress-tests the strategy to JIMF's international-finance bar.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jimf
   - identification
@@ -15,10 +17,14 @@ examples:
   - Use jimf identification for this task
   - Help me apply jimf identification to my current project
 name_zh: "《Journal of International Money and Finance》识别策略"
+description_ar: "استخدمها عندما تكون حجة التحديد هي العقبة لمخطوطة Journal of International Money and Finance (JIMF) — تصاميم سببية لاقتصاد مفتوح، ومفاجآت السياسة/سعر الصرف عالية التردد، وتجارب طبيعية لضوابط رأس المال، أو تحديد المعلمات في نموذج اقتصاد مفتوح. تختبر الاستراتيجية مقابل معيار التمويل الدولي في JIMF."
 description_zh: "按国际金融标准检验 JIMF 稿件的识别：开放经济因果设计、高频政策与汇率意外、资本管制自然实验、开放经济模型参数识别，并应对全球共同冲击与政策内生性。"
 examples_zh:
   - "审稿人会说我的结果只是全球金融周期，帮我强化 JIMF 的识别论证"
   - "帮我评估这个资本管制事件研究，控制组和高频意外测度能不能过 JIMF 标准"
+examples_ar:
+  - "استخدم التحديد — JIMF لهذه المهمة"
+  - "ساعدني في تطبيق التحديد — JIMF على مشروعي الحالي"
 ---
 
 # Identification Strategy (jimf-identification)

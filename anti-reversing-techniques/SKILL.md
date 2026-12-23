@@ -1,5 +1,6 @@
 ---
 name: anti-reversing-techniques
+name_ar: "تقنيات مقاومة الهندسة العكسية"
 description: >-
   Understand anti-reversing, obfuscation, and protection techniques encountered
   during software analysis. Use this skill when analyzing malware evasion
@@ -12,6 +13,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - anti
   - reversing
@@ -20,11 +22,15 @@ examples:
   - Use anti reversing techniques for this task
   - Help me apply anti reversing techniques to my current project
 name_zh: "反逆向与混淆技术"
+description_ar: "يفهم تقنيات مقاومة الهندسة العكسية والتشويش والحماية التي تُصادف أثناء تحليل البرمجيات. استخدم هذه المهارة عند تحليل تقنيات تهرب البرمجيات الخبيثة، أو تنفيذ حمايات anti-debugging لتحديات CTF، أو الهندسة العكسية للثنائيات المغلفة، أو بناء أدوات بحث أمني تحتاج إلى اكتشاف البيئات الافتراضية."
 description_zh: >-
   讲解软件分析中遇到的反逆向、混淆与保护技术，包括反调试、加壳检测和虚拟环境识别等模式，适用于恶意软件分析、CTF 题目和授权安全研究中的对抗与实现。
 examples_zh:
   - "这个二进制有反调试和加壳，帮我识别用了哪些反逆向技术并分析绕过思路"
   - "在 CTF 题目里实现一个检测虚拟机环境的反调试保护，需要注意什么"
+examples_ar:
+  - "استخدم تقنيات مقاومة الهندسة العكسية لهذه المهمة"
+  - "ساعدني في تطبيق تقنيات مقاومة الهندسة العكسية على مشروعي الحالي"
 ---
 
 > **AUTHORIZED USE ONLY**: This skill contains dual-use security techniques. Before proceeding with any bypass or analysis:

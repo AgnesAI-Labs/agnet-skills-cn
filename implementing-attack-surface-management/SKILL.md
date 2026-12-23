@@ -1,5 +1,6 @@
 ---
 name: "implementing-attack-surface-management"
+name_ar: "تنفيذ إدارة سطح الهجوم"
 description: >-
   'Implements external attack surface management (EASM) using Shodan, Censys, and ProjectDiscovery tools (subfinder, httpx, nuclei) for asset discovery, subdomain enumeration, service fingerprinting, and exposure scoring. Includes a weighted risk scoring algorithm based on OWASP attack surface analysis methodology and the Relative Attack Surface Quotient (RSQ). Use when building continuous ASM programs or performing external reconnaissance for security assessments. '
 author: "mukul975"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - attack
   - surface
@@ -16,10 +18,14 @@ examples:
   - Use implementing attack surface management for this task
   - Help me apply implementing attack surface management to my current project
 name_zh: "外部攻击面管理实施"
+description_ar: "ينفّذ إدارة سطح الهجوم الخارجي (EASM) باستخدام أدوات Shodan وCensys وProjectDiscovery (subfinder وhttpx وnuclei) لاكتشاف الأصول وتعداد النطاقات الفرعية وتحديد بصمة الخدمات وتقييم التعرض. يتضمن خوارزمية تقييم مخاطر مرجحة تستند إلى منهجية تحليل سطح الهجوم من OWASP وحاصل سطح الهجوم النسبي (RSQ). استخدمه عند بناء برامج إدارة سطح هجوم مستمرة أو إجراء استطلاع خارجي لتقييمات الأمن."
 description_zh: "使用 Shodan、Censys 与 ProjectDiscovery 工具（subfinder、httpx、nuclei）实施外部攻击面管理（EASM），完成资产发现、子域枚举、服务指纹识别和暴露评分，并基于 OWASP 攻击面分析方法和相对攻击面商（RSQ）做加权风险评分。"
 examples_zh:
   - "用 subfinder、httpx 和 nuclei 搭一条自动化外部资产发现流水线，并给发现的资产算 RSQ 风险分"
   - "用 Shodan 和 Censys 盘点公司暴露在公网的资产，按风险评分排优先级"
+examples_ar:
+  - "استخدم تنفيذ إدارة سطح الهجوم لهذه المهمة"
+  - "ساعدني في تطبيق تنفيذ إدارة سطح الهجوم على مشروعي الحالي"
 ---
 
 # Implementing Attack Surface Management

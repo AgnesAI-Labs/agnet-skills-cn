@@ -1,5 +1,6 @@
 ---
 name: media-buying
+name_ar: "شراء الوسائط"
 description: >-
   Plan and execute media buying across digital and traditional channels —
   programmatic advertising, DSP platforms, direct buys, and budget allocation.
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - media-buying
   - programmatic
@@ -23,11 +25,15 @@ examples:
   - Use media buying for this task
   - Help me apply media buying to my current project
 name_zh: "媒介投放策略"
+description_ar: "خطّط ونفّذ شراء الوسائط عبر القنوات الرقمية والتقليدية — الإعلان البرمجي، ومنصات DSP، والشراء المباشر، وتخصيص الميزانية. استخدمه عندما تتضمن المهام شراء الإعلانات البرمجي، والمزايدة في الوقت الحقيقي (RTB)، وإعداد منصة جانب الطلب، وإنشاء خطة وسائط، وتحسين CPM/CPC/CPA، وتخصيص الميزانية عبر القنوات، وتقسيم الجمهور للوسائط المدفوعة، أو التفاوض على المواضع الإعلانية المباشرة."
 description_zh: >-
   规划并执行数字与传统渠道的媒介投放，涵盖程序化广告、DSP 平台、实时竞价、预算分配、跨渠道优化和直接采购谈判。
 examples_zh:
   - "帮我制定一份 Q2 跨渠道媒介投放计划和预算分配"
   - "优化程序化广告的 CPM 和 CPA，给出跨渠道预算调整建议"
+examples_ar:
+  - "استخدم شراء الوسائط لهذه المهمة"
+  - "ساعدني في تطبيق شراء الوسائط على مشروعي الحالي"
 ---
 
 # Media Buying

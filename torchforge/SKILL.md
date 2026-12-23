@@ -1,5 +1,6 @@
 ---
 name: torchforge-rl-training
+name_ar: "torchforge للتعلم المعزز الوكيلي"
 description: >-
   Provides guidance for PyTorch-native agentic RL using torchforge, Meta's
   library separating infra from algorithms. Use when you want clean RL
@@ -11,6 +12,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - reinforcement learning
   - pytorch
@@ -22,11 +24,15 @@ examples:
   - Use torchforge rl training for this task
   - Help me apply torchforge rl training to my current project
 name_zh: "TorchForge 强化学习训练"
+description_ar: "يقدّم إرشادات للتعلم المعزز الوكيلي الأصيل في PyTorch باستخدام torchforge، مكتبة Meta التي تفصل البنية التحتية عن الخوارزميات. يُستخدم عندما تريد تجريدات تعلم معزز نظيفة، أو تجربة خوارزميات بسهولة، أو تدريبًا قابلًا للتوسع باستخدام Monarch وTorchTitan."
 description_zh: >-
   介绍 Meta 的 PyTorch 原生智能体强化学习库 torchforge，它把基础设施与算法解耦，支持 GRPO、DAPO、SAPO 等算法实验，并可结合 Monarch 与 TorchTitan 进行可扩展的分布式训练。
 examples_zh:
   - "用 torchforge 写一个 GRPO 训练配置，并自定义奖励函数"
   - "想用 torchforge 做 SFT 和 GRPO 训练，多卡环境该怎么搭？"
+examples_ar:
+  - "استخدم torchforge للتعلم المعزز الوكيلي لهذه المهمة"
+  - "ساعدني في تطبيق torchforge للتعلم المعزز الوكيلي على مشروعي الحالي"
 ---
 
 # torchforge: PyTorch-Native Agentic RL Library

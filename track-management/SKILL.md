@@ -1,5 +1,6 @@
 ---
 name: track-management
+name_ar: "إدارة مسارات Conductor"
 description: >-
   Use this skill when creating, managing, or working with Conductor tracks - the
   logical work units for features, bugs, and refactors. Applies to spec.md,
@@ -10,6 +11,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - track
   - management
@@ -17,11 +19,15 @@ examples:
   - Use track management for this task
   - Help me apply track management to my current project
 name_zh: "Conductor Track 管理"
+description_ar: "استخدم هذه المهارة عند إنشاء مسارات Conductor (tracks) أو إدارتها أو العمل معها — وحدات العمل المنطقية للميزات والأخطاء وإعادة الهيكلة. تنطبق على spec.md وplan.md وعمليات دورة حياة المسار."
 description_zh: >-
   用于创建、管理和推进 Conductor 中的 track，即组织功能、缺陷修复和重构的逻辑工作单元，涵盖编写与审阅 spec.md、维护 plan.md、跟踪生命周期状态标记以及更新 tracks.md 注册表。
 examples_zh:
   - "帮我为这次重构新建一个 Conductor track，并写出对应的 spec.md"
   - "这个功能 track 的 plan.md 该更新了，帮我补上实施步骤并标记状态"
+examples_ar:
+  - "استخدم إدارة مسارات Conductor لهذه المهمة"
+  - "ساعدني في تطبيق إدارة مسارات Conductor على مشروعي الحالي"
 ---
 
 # Track Management

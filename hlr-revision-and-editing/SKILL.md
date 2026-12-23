@@ -1,5 +1,6 @@
 ---
 name: "hlr-revision-and-editing"
+name_ar: "مراجعة وتحرير HLR"
 description: >-
   Use when working through the Harvard Law Review (HLR) post-acceptance editing cycle — successive substantive and technical edit rounds, responding to editor markups, and page proofs to publication. Drives the edit cycle to completion; it does not manage the offer/expedite phase (hlr-placement-strategy) or the first editor handshake (hlr-student-editor-review).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - hlr
   - revision
@@ -16,10 +18,14 @@ examples:
   - Use hlr revision and editing for this task
   - Help me apply hlr revision and editing to my current project
 name_zh: "《Harvard Law Review》修订编辑"
+description_ar: "استخدمه عند العمل في دورة التحرير بعد القبول في Harvard Law Review (HLR) — جولات تحرير موضوعية وتقنية متتالية والرد على ملاحظات المحررين وتصحيحات الصفحات حتى النشر. يقود دورة التحرير حتى الإكمال؛ ولا يدير مرحلة العرض/التسريع (hlr-placement-strategy) ولا المصافحة الأولى مع المحرر (hlr-student-editor-review)."
 description_zh: "指导哈佛法律评论录用后的多轮编辑流程：跟进实质修改、技术性行文编辑、Bluebook 引注核查与校样，回应学生编辑的修改标注和 query，保护论点在各轮中不走样；不处理 offer 或 expedite 阶段。"
 examples_zh:
   - "我的 HLR 文章录用了，学生编辑发来第一轮 substantive edit 标注，该怎么逐条回应？"
   - "哈佛法律评论进入 Bluebook 核查和校样阶段，帮我梳理各轮截止时间和修改重点"
+examples_ar:
+  - "استخدم مراجعة وتحرير HLR لهذه المهمة"
+  - "ساعدني في تطبيق مراجعة وتحرير HLR على مشروعي الحالي"
 ---
 
 # Revision and Editing (hlr-revision-and-editing)

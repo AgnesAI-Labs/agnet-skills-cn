@@ -1,5 +1,6 @@
 ---
 name: "jfm-writing-style"
+name_ar: "أسلوب الكتابة — JFM"
 description: >-
   Use when the prose, intro, and abstract are the bottleneck for a Journal of Financial Markets (JFM) manuscript — making the trading mechanism land for microstructure insiders. Late-stage polish; it does not invent evidence or citations.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jfm
   - style
@@ -15,10 +17,14 @@ examples:
   - Use jfm writing style for this task
   - Help me apply jfm writing style to my current project
 name_zh: "《Journal of Financial Markets》写作规范"
+description_ar: "استخدمها عندما يكون النص والمقدمة والملخص هم العقبة لمخطوطة Journal of Financial Markets (JFM) — بجعل آلية التداول تصل إلى المطلعين على البنية الدقيقة. صقل متأخر؛ ولا تختلق أدلة أو استشهادات."
 description_zh: "打磨《Journal of Financial Markets》（JFM）稿件定稿前的文字：让摘要直接给出微观结构结果，引言第一段就表明这是市场微观结构研究，并把订单类型、交易规则等制度细节写准确。"
 examples_zh:
   - "我的 JFM 摘要只讲了数据和办法，没说出微观结构发现，帮我重写"
   - "帮我把引言改得像微观结构论文，机构细节写得再精确些"
+examples_ar:
+  - "استخدم أسلوب الكتابة — JFM لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب الكتابة — JFM على مشروعي الحالي"
 ---
 
 # Writing Style (jfm-writing-style)

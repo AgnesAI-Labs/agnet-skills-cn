@@ -1,5 +1,6 @@
 ---
 name: "eacl-experiments"
+name_ar: "تجارب EACL"
 description: >-
   Use when designing or auditing the empirical evidence for an EACL paper, covering tuned and LLM baselines, multilingual breadth matched to the claim, significance and variance floors, human-evaluation agreement, data-contamination controls, ablations, and error taxonomies, so that every stated result is measured rather than asserted.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - eacl
   - experiments
@@ -15,10 +17,14 @@ examples:
   - Use eacl experiments for this task
   - Help me apply eacl experiments to my current project
 name_zh: "EACL 实验设计"
+description_ar: "استخدمها عند تصميم أو تدقيق الدليل التجريبي لورقة EACL، بما يغطي خطوط أساس منسّقة وLLMs، واتساع متعدد اللغات مطابق للادعاء، وحدود الدلالة والتباين، واتفاق التقييم البشري، وضوابط تلوث البيانات، والاستئصال (ablation)، وتصنيفات الأخطاء، بحيث تكون كل نتيجة معلنة مقيسة لا مُدّعاة."
 description_zh: "设计或审查 EACL 论文的实证部分：包括调优基线与 LLM 基线、与主张匹配的多语言覆盖、显著性与方差下限、人工评测一致性、数据污染控制、消融实验和错误分类体系。"
 examples_zh:
   - "帮我审查这篇 EACL 投稿的实验设计，基线有没有调优、显著性检验和消融够不够？"
   - "审稿人质疑训练数据污染，我该补哪些控制和误差分析来支撑 EACL 论文的结果？"
+examples_ar:
+  - "استخدم تجارب EACL لهذه المهمة"
+  - "ساعدني في تطبيق تجارب EACL على مشروعي الحالي"
 ---
 
 # EACL Experiments

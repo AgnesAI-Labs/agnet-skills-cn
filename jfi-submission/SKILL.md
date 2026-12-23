@@ -1,5 +1,6 @@
 ---
 name: "jfi-submission"
+name_ar: "التقديم — JFI"
 description: >-
   Use when running the final pre-submission preflight for the Journal of Financial Intermediation (JFI) via Editorial Manager — the US$500 non-refundable new-submission fee, the system-built review PDF, a <=250-word abstract, 1-7 English keywords, optional Highlights and SSRN preprint, Option C data links/statements, and the mandatory generative-AI disclosure. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jfi
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use jfi submission for this task
   - Help me apply jfi submission to my current project
 name_zh: "《Journal of Financial Intermediation》投稿检查"
+description_ar: "استخدمها عند إجراء الفحص النهائي قبل التقديم إلى Journal of Financial Intermediation (JFI) عبر Editorial Manager — رسم التقديم الجديد غير القابل للاسترداد US$500، وملف PDF للمراجعة الذي يبنيه النظام، وملخص من <=250 كلمة، و1-7 كلمات مفتاحية إنجليزية، وHighlights ومسودة SSRN اختيارية، وروابط/بيانات الخيار C، وإفصاح الذكاء الاصطناعي التوليدي الإلزامي. فحوصات نهائية؛ ولا تصوغ المحتوى."
 description_zh: "通过 Editorial Manager 向《Journal of Financial Intermediation》（JFI）提交前的最终预检：500 美元不退还的新稿投稿费、系统合并的评审 PDF、250 词以内摘要、1–7 个英文关键词、Option C 数据链接和强制的生成式 AI 披露。"
 examples_zh:
   - "明天投 JFI，帮我核一遍 Editorial Manager 要填的摘要字数、关键词和 AI 披露"
   - "提交 JFI 要交 500 美元，退费规则和要上传的文件有哪些？"
+examples_ar:
+  - "استخدم التقديم — JFI لهذه المهمة"
+  - "ساعدني في تطبيق التقديم — JFI على مشروعي الحالي"
 ---
 
 # Submission Preflight (jfi-submission)

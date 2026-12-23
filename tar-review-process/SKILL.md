@@ -1,5 +1,6 @@
 ---
 name: "tar-review-process"
+name_ar: "عملية المراجعة في TAR"
 description: >-
   Use when understanding how The Accounting Review (TAR) review and decisions work, or when reading a TAR decision letter — the editor routing, double-blind two-reviewer model, decision types, and post-publication integrity rules. Explains and interprets the process; it does not draft the revision and response (tar-rebuttal).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - tar
   - review
@@ -16,10 +18,14 @@ examples:
   - Use tar review process for this task
   - Help me apply tar review process to my current project
 name_zh: "《The Accounting Review》审稿流程"
+description_ar: "استخدمه عند فهم كيفية عمل مراجعة وقرارات The Accounting Review (TAR)، أو عند قراءة خطاب قرار TAR — توجيه المحرر، ونموذج المحكّمين الاثنين مزدوج الإخفاء، وأنواع القرارات، وقواعد النزاهة بعد النشر. يشرح العملية ويفسّرها؛ ولا يصوغ التنقيح والرد (tar-rebuttal)."
 description_zh: "说明《The Accounting Review》（TAR）的评审与决定机制：编辑分派、双盲两位审稿人模型、各类决定结果以及发表后诚信规则，并帮助读懂 TAR 决定信里的信号，为等待或回复评审结果设定合理预期。"
 examples_zh:
   - "刚收到 TAR 的编辑决定信，帮我读懂修回和拒稿信号分别是什么意思"
   - "投《会计评论》前我想了解它的双盲两位审稿人流程和一般在审时间"
+examples_ar:
+  - "استخدم عملية المراجعة في TAR لهذه المهمة"
+  - "ساعدني في تطبيق عملية المراجعة في TAR على مشروعي الحالي"
 ---
 
 # Understanding TAR Review (tar-review-process)

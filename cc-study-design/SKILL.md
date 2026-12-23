@@ -1,5 +1,6 @@
 ---
 name: "cc-study-design"
+name_ar: "تصميم دراسة Cancer Cell"
 description: >-
   Use when designing or auditing the experimental plan for a Cancer Cell (Cell Press) study — orthogonal validation across in vitro, in vivo, and human tumor systems, with controls, replicates, power, randomization, and blinding. It plans design; it does not run statistics or write figures.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cc
   - study
@@ -16,10 +18,14 @@ examples:
   - Use cc study design for this task
   - Help me apply cc study design to my current project
 name_zh: "《Cancer Cell》实验设计"
+description_ar: "تُستخدم عند تصميم أو تدقيق الخطة التجريبية لدراسة Cancer Cell (Cell Press) — تحقق متعامد عبر أنظمة in vitro وin vivo وأورام بشرية، مع ضوابط وتكرارات وقوة وعشوائية وتعمية. يخطط التصميم؛ ولا ينفذ الإحصاءات أو يكتب الرسوم."
 description_zh: "设计或审查 Cancer Cell 研究的实验方案，要求在体外、体内和人体肿瘤系统中进行正交验证，并处理对照、重复、样本量、随机化和盲法。"
 examples_zh:
   - "我的机制只在细胞系验证，Cancer Cell 审稿人会要哪些体内和人体验证？"
   - "帮我审查 Cancer Cell 实验设计的对照、重复和盲法安排"
+examples_ar:
+  - "استخدم تصميم دراسة Cancer Cell لهذه المهمة"
+  - "ساعدني في تطبيق تصميم دراسة Cancer Cell على مشروعي الحالي"
 ---
 
 # Experimental Design (cc-study-design)

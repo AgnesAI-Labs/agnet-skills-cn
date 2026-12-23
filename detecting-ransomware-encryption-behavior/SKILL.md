@@ -1,5 +1,6 @@
 ---
 name: "detecting-ransomware-encryption-behavior"
+name_ar: "كشف سلوك تشفير برامج الفدية"
 description: >-
   'Detects ransomware encryption activity in real time using entropy analysis, file system I/O monitoring (Sysmon, watchdog, psutil), and behavioral scoring to identify mass file modification, abnormal entropy spikes in written data, and suspicious process behavior characteristic of encryption routines. Use when building real-time ransomware detection, tuning entropy thresholds, or investigating suspected active encryption on an endpoint. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - ransomware
   - encryption
@@ -16,10 +18,14 @@ examples:
   - Use detecting ransomware encryption behavior for this task
   - Help me apply detecting ransomware encryption behavior to my current project
 name_zh: "勒索软件加密行为检测"
+description_ar: "يكشف نشاط تشفير برامج الفدية في الوقت الفعلي باستخدام تحليل الإنتروبيا، ومراقبة إدخال/إخراج نظام الملفات (Sysmon، watchdog، psutil)، والتقييم السلوكي لتحديد التعديل الجماعي للملفات، وارتفاعات الإنتروبيا غير الطبيعية في البيانات المكتوبة، وسلوك العمليات المشبوه المميز لروتينات التشفير. استخدمها عند بناء كشف فوري لبرامج الفدية، أو ضبط عتبات الإنتروبيا، أو التحقيق في تشفير نشط مشتبه به على نقطة نهاية."
 description_zh: "利用熵值分析、文件系统 I/O 监控（Sysmon、watchdog、psutil）和行为评分实时检测勒索软件加密活动，识别大量文件修改、写入数据熵值异常飙升和加密流程的可疑进程行为。"
 examples_zh:
   - "实时监控这台主机，发现大量文件被改写且写入数据熵值飙升就告警"
   - "调整勒索软件检测的熵值阈值，减少对压缩文件写入的误报"
+examples_ar:
+  - "استخدم كشف سلوك تشفير برامج الفدية لهذه المهمة"
+  - "ساعدني في تطبيق كشف سلوك تشفير برامج الفدية على مشروعي الحالي"
 ---
 
 # Detecting Ransomware Encryption Behavior

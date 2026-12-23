@@ -1,5 +1,6 @@
 ---
 name: "detecting-container-drift-at-runtime"
+name_ar: "كشف انحراف الحاويات في وقت التشغيل"
 description: >-
   Detects unauthorized runtime drift in containers by monitoring binary execution, filesystem changes, and configuration deviation from the original immutable image, using Falco and Microsoft Defender for Containers. Use when validating immutable-infrastructure controls, hunting for unexpected package installs or binaries written inside a running container, or determining whether a container diverged from the image it was built from. Keywords: drift, immutable infrastructure, new binary executed, package install, image mismatch, Falco. Do not use for detecting breakout from the container to the host - use detecting-container-escape-attempts.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - container
   - drift
@@ -16,10 +18,14 @@ examples:
   - Use detecting container drift at runtime for this task
   - Help me apply detecting container drift at runtime to my current project
 name_zh: "容器运行时漂移检测"
+description_ar: "يكشف الانحراف غير المصرح به في وقت التشغيل داخل الحاويات بمراقبة تنفيذ الملفات الثنائية وتغييرات نظام الملفات وانحراف التهيئة عن الصورة الأصلية غير القابلة للتغيير، باستخدام Falco وMicrosoft Defender for Containers. استخدمها عند التحقق من ضوابط البنية التحتية غير القابلة للتغيير، أو البحث عن تثبيت حزم غير متوقع أو ملفات ثنائية تُكتب داخل حاوية قيد التشغيل، أو تحديد ما إذا كانت الحاوية انحرفت عن الصورة التي بُنيت منها. الكلمات المفتاحية: drift، immutable infrastructure، new binary executed، package install، image mismatch، Falco. لا تستخدمها لكشف الهروب من الحاوية إلى المضيف — استخدم detecting-container-escape-attempts."
 description_zh: "用 Falco 和 Microsoft Defender for Containers 监控容器内二进制执行、文件系统变更和配置偏离，发现运行中的容器与原始不可变镜像之间的漂移，适合验证不可变基础设施控制或排查异常装包与写入的二进制。"
 examples_zh:
   - "检查这个运行中的容器有没有新装的软件包或新写入的可执行文件"
   - "用 Falco 规则监控容器运行时与镜像不一致的配置漂移"
+examples_ar:
+  - "استخدم كشف انحراف الحاويات في وقت التشغيل لهذه المهمة"
+  - "ساعدني في تطبيق كشف انحراف الحاويات في وقت التشغيل على مشروعي الحالي"
 ---
 
 # Detecting Container Drift at Runtime

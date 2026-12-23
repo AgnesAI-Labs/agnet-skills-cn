@@ -1,17 +1,23 @@
 ---
 name: github-issue-creator
+name_ar: "إنشاء قضايا GitHub"
 name_zh: "杂料转 Issue"
+description_ar: "يحوّل الملاحظات الخام وسجلات الأخطاء والإملاء الصوتي ولقطات الشاشة إلى تقارير قضايا Markdown بأسلوب GitHub واضح. يُستخدم عندما يلصق المستخدم معلومات خطأ أو رسائل خطأ أو أوصافًا غير رسمية ويريد قضية GitHub منظمة. يدعم الصور/GIF كدليل بصري."
 description: Convert raw notes, error logs, voice dictation, or screenshots into crisp GitHub-flavored markdown issue reports. Use when the user pastes bug info, error messages, or informal descriptions and wants a structured GitHub issue. Supports images/GIFs for visual evidence.
 description_zh: "把零散输入（报错日志、语音转写、截图、随口描述）转成结构清晰的 GitHub markdown issue，支持附图作视觉证据。手里有乱糟糟的 bug 信息要建单时使用。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 examples:
   - "Turn this error log into an issue"
   - "File a bug from my voice notes"
 examples_zh:
   - "把这段报错日志整理成 issue"
   - "根据我口述的内容建一个 bug 单"
+examples_ar:
+  - "حوّل سجل الأخطاء هذا إلى قضية"
+  - "أنشئ بلاغ خطأ من ملاحظاتي الصوتية"
 author: Microsoft
 version: 1.0.0
 tags:

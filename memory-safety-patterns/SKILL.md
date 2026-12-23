@@ -1,5 +1,6 @@
 ---
 name: memory-safety-patterns
+name_ar: "أنماط أمان الذاكرة"
 description: >-
   Implement memory-safe programming with RAII, ownership, smart pointers, and
   resource management across Rust, C++, and C. Use when writing safe systems
@@ -10,6 +11,7 @@ license: MIT
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 tags:
   - memory
   - safety
@@ -18,11 +20,15 @@ examples:
   - Use memory safety patterns for this task
   - Help me apply memory safety patterns to my current project
 name_zh: "内存安全编程模式"
+description_ar: "نفّذ برمجة آمنة للذاكرة باستخدام RAII والملكية والمؤشرات الذكية وإدارة الموارد عبر Rust وC++ وC. استخدمه عند كتابة كود أنظمة آمن أو إدارة الموارد أو منع أخطاء الذاكرة."
 description_zh: >-
   跨 Rust、C++ 和 C 的内存安全编程模式，涵盖 RAII、所有权、智能指针和资源管理，防止释放后使用与内存泄漏。
 examples_zh:
   - "用 RAII 和智能指针改写这段 C++ 代码，避免内存泄漏"
   - "审查这段 Rust FFI 代码的内存安全风险并给出改进方案"
+examples_ar:
+  - "استخدم أنماط أمان الذاكرة لهذه المهمة"
+  - "ساعدني في تطبيق أنماط أمان الذاكرة على مشروعي الحالي"
 ---
 
 # Memory Safety Patterns

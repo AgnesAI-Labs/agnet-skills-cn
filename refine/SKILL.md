@@ -1,5 +1,6 @@
 ---
 name: refine
+name_ar: "Refine"
 description: >-
   Build data-intensive React applications with Refine. Use when a user asks to
   create admin panels, dashboards, or CRUD interfaces using Refine with REST,
@@ -10,6 +11,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - admin-panel
   - crud
@@ -20,11 +22,15 @@ examples:
   - Use refine for this task
   - Help me apply refine to my current project
 name_zh: "Refine 管理后台框架"
+description_ar: "ابنِ تطبيقات React كثيفة البيانات باستخدام Refine. استخدمه عندما يطلب المستخدم إنشاء لوحات إدارة أو لوحات معلومات أو واجهات CRUD باستخدام Refine مع REST أو GraphQL أو موفري بيانات مخصصين وAnt Design أو Material UI."
 description_zh: >-
   使用 Refine 开源 React 框架构建管理后台、仪表盘和 CRUD 等数据密集型应用，支持 REST、GraphQL 等数据源以及 Ant Design、Material UI 等界面库。
 examples_zh:
   - "用 Refine 和 Ant Design 搭一个订单管理后台的 CRUD 页面"
   - "帮我把 Refine 4 的项目升级到 v5 并接上 GraphQL 数据源"
+examples_ar:
+  - "استخدم Refine لهذه المهمة"
+  - "ساعدني في تطبيق Refine على مشروعي الحالي"
 ---
 
 # Refine — React Framework for Admin Panels

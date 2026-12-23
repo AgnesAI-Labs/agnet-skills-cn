@@ -1,5 +1,6 @@
 ---
 name: schemathesis
+name_ar: "Schemathesis"
 description: >-
   Schemathesis automatically tests APIs by generating test cases from their
   OpenAPI or GraphQL schemas. Use when tasks involve API fuzzing, finding edge
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - api-testing
   - fuzzing
@@ -23,11 +25,15 @@ examples:
   - Use schemathesis for this task
   - Help me apply schemathesis to my current project
 name_zh: "Schemathesis API 模糊测试"
+description_ar: "يختبر Schemathesis واجهات API تلقائيًا عبر توليد حالات اختبار من مخططات OpenAPI أو GraphQL. يُستخدم في اختبار API العشوائي واكتشاف الحالات الطرفية في واجهات REST أو GraphQL واختبار امتثال المخطط وتوليد اختبارات قائمة على الخصائص من مواصفات API واكتشاف الأعطال وأخطاء 500 والتحقق من عقود API. يولد Schemathesis آلاف حالات الاختبار من المخطط ويكتشف أخطاء يفوتها الاختبار اليدوي."
 description_zh: >-
   Schemathesis 根据 OpenAPI 或 GraphQL 规范自动生成测试用例对 API 做模糊测试，发现边界值、异常类型、畸形载荷导致的崩溃和 500 错误，并验证接口契约。
 examples_zh:
   - "用 Schemathesis 对这个 OpenAPI 接口做模糊测试，找出 500 错误"
   - "把 API 模糊测试加进 CI 流水线，失败时输出 JUnit 报告"
+examples_ar:
+  - "استخدم Schemathesis لهذه المهمة"
+  - "ساعدني في تطبيق Schemathesis على مشروعي الحالي"
 ---
 
 # Schemathesis

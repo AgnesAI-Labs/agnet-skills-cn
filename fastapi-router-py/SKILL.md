@@ -1,17 +1,23 @@
 ---
 name: fastapi-router-py
+name_ar: "موجّهات FastAPI"
 name_zh: "FastAPI 路由构建"
+description_ar: "أنشئ موجّهات FastAPI بعمليات CRUD، واعتماديات المصادقة، ونماذج استجابة مناسبة. استخدم عند بناء نقاط نهاية REST API، أو إنشاء مسارات جديدة، أو تنفيذ عمليات CRUD، أو إضافة نقاط نهاية مُصادَقة في تطبيقات FastAPI."
 description: Create FastAPI routers with CRUD operations, authentication dependencies, and proper response models. Use when building REST API endpoints, creating new routes, implementing CRUD operations, or adding authenticated endpoints in FastAPI applications.
 description_zh: "创建带 CRUD、认证依赖与规范响应模型的 FastAPI 路由：按既有模式写 REST 端点、新路由与认证接口。在 FastAPI 中加接口时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Add a CRUD router for products"
   - "Create an authenticated endpoint"
 examples_zh:
   - "给商品加一个 CRUD 路由"
   - "建一个需要登录的接口"
+examples_ar:
+  - "أضف موجّهاً بعمليات CRUD للمنتجات"
+  - "أنشئ نقطة نهاية مُصادَقة"
 author: Microsoft
 version: 1.0.0
 tags:

@@ -1,5 +1,6 @@
 ---
 name: docker-development
+name_ar: "تطوير Docker"
 description: >-
   Use for any Dockerfile or docker-compose file to write, optimize or review,
   before editing it. Checks layers, caching, size and security with
@@ -10,6 +11,7 @@ license: MIT
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - docker
   - development
@@ -17,11 +19,15 @@ examples:
   - Use docker development for this task
   - Help me apply docker development to my current project
 name_zh: "Docker 构建优化与安全审计"
+description_ar: "استخدمها مع أي Dockerfile أو ملف docker-compose لكتابته أو تحسينه أو مراجعته قبل التحرير. تفحص الطبقات والتخزين المؤقت والحجم والأمان باستخدام dockerfile_analyzer.py، وتتحقق من ملفات compose باستخدام compose_validator.py."
 description_zh: >-
   审查和优化 Dockerfile 与 docker-compose，检查分层缓存、镜像体积和容器安全，提供多阶段构建模式，并用脚本校验 compose 配置。
 examples_zh:
   - "帮我优化这个 Dockerfile，减少镜像体积并加快构建速度"
   - "检查一下我的 Dockerfile 有没有安全隐患，顺便验证 compose 文件"
+examples_ar:
+  - "استخدم تطوير Docker لهذه المهمة"
+  - "ساعدني في تطبيق تطوير Docker على مشروعي الحالي"
 ---
 
 # Docker Development

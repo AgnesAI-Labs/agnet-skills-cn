@@ -1,5 +1,6 @@
 ---
 name: "poq-review-process"
+name_ar: "عملية المراجعة لمجلة POQ"
 description: >-
   Use to understand how Public Opinion Quarterly (POQ) evaluates a manuscript — double-blind review via ScholarOne Manuscripts, typically two to three referees, the survey-methodology and AAPOR-disclosure bar reviewers apply, and how associate editors may request code/data during review. Sets expectations and shapes the paper to survive review; it does not contact editors.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - poq
   - review
@@ -16,10 +18,14 @@ examples:
   - Use poq review process for this task
   - Help me apply poq review process to my current project
 name_zh: "《Public Opinion Quarterly》审稿流程"
+description_ar: "استخدمها لفهم كيفية تقييم Public Opinion Quarterly (POQ) للمخطوطة — مراجعة مزدوجة التعمية عبر ScholarOne Manuscripts، ومراجعان إلى ثلاثة عادة، ومعيار منهجية المسح وإفصاح AAPOR الذي يطبقه المراجعون، وكيف قد يطلب المحررون المساعدون الكود/البيانات خلال المراجعة. تضبط التوقعات وتشكّل الورقة لتصمد أمام المراجعة؛ ولا تتواصل مع المحررين."
 description_zh: "解释《Public Opinion Quarterly》（POQ）的评审方式：通过 ScholarOne Manuscripts 双盲评审、通常两到三位调查方法审稿人、对调查误差与 AAPOR 披露的严格标准，以及副编辑在审稿中可要求代码和数据。"
 examples_zh:
   - "POQ 审稿通常几位审稿人，会重点查什么？"
   - "POQ 的副编辑在评审阶段要我的代码，这是什么流程？"
+examples_ar:
+  - "استخدم عملية المراجعة لمجلة POQ لهذه المهمة"
+  - "ساعدني في تطبيق عملية المراجعة لمجلة POQ على مشروعي الحالي"
 ---
 
 # Review Process (poq-review-process)

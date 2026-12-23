@@ -1,5 +1,6 @@
 ---
 name: architecture-patterns
+name_ar: "أنماط البنية"
 description: >-
   Implement proven backend architecture patterns including Clean Architecture,
   Hexagonal Architecture, and Domain-Driven Design. Use this skill when
@@ -13,6 +14,7 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - architecture
   - patterns
@@ -20,11 +22,15 @@ examples:
   - Use architecture patterns for this task
   - Help me apply architecture patterns to my current project
 name_zh: "后端架构模式"
+description_ar: "يطبّق أنماط بنية خلفية مجربة بما في ذلك Clean Architecture وHexagonal Architecture وDomain-Driven Design. استخدم هذه المهارة عند تصميم بنية نظيفة لخدمة مصغرة جديدة، أو إعادة هيكلة نظام متكامل لاستخدام سياقات محدودة، أو تنفيذ أنماط البنية السداسية أو البصلية، أو تصحيح دورات الاعتماديات بين طبقات التطبيق."
 description_zh: >-
   实现 Clean Architecture、六边形架构和领域驱动设计等成熟后端架构模式，涵盖分层依赖规则、端口适配器、限界上下文和可测试性设计。
 examples_zh:
   - "帮我用六边形架构设计这个新微服务的分层和端口接口"
   - "这个单体应用业务逻辑和 ORM 混在一起了，帮我按 DDD 拆分限界上下文"
+examples_ar:
+  - "استخدم أنماط البنية لهذه المهمة"
+  - "ساعدني في تطبيق أنماط البنية على مشروعي الحالي"
 ---
 
 # Architecture Patterns

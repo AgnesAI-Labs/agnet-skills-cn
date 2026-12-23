@@ -1,5 +1,6 @@
 ---
 name: "jaar-scholarly-positioning"
+name_ar: "JAAR: تحديد الموقع العلمي"
 description: >-
   Use when positioning a Journal of the American Academy of Religion (JAAR) article in the scholarly conversation so it reads as a contribution to the study of religion broadly, not a footnote to one subfield. Stakes the intervention across traditions and methods; it does not write the literature review.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jaar
   - scholarly
@@ -16,10 +18,14 @@ examples:
   - Use jaar scholarly positioning for this task
   - Help me apply jaar scholarly positioning to my current project
 name_zh: "《Journal of the American Academy of Religion》学术定位"
+description_ar: "يُستخدم عند تحديد موقع مقال في مجلة الجمعية الأمريكية لأكاديمية الدين (JAAR) داخل النقاش العلمي، بحيث يُقرأ كمشاركة في دراسة الدين عمومًا لا كحاشية لمجال فرعي واحد. يبلور مدى التدخل عبر التقاليد والمناهج، ولا يكتب مراجعة الأدبيات."
 description_zh: "把 JAAR 论文放进宗教学界的学术对话中，让文章看起来是对整个宗教研究领域的贡献，而不只是某个子领域的脚注：跨越传统与方法说明介入点与意义，不负责撰写文献综述。"
 examples_zh:
   - "审稿人说我只和本子领域对话，帮我重新写 JAAR 论文引言里的学术定位"
   - "帮我说明这篇 JAAR 论文对整个宗教研究而不只是佛教研究的价值所在"
+examples_ar:
+  - "استخدم JAAR: تحديد الموقع العلمي لهذه المهمة"
+  - "ساعدني في تطبيق JAAR: تحديد الموقع العلمي على مشروعي الحالي"
 ---
 
 # Scholarly Positioning (jaar-scholarly-positioning)

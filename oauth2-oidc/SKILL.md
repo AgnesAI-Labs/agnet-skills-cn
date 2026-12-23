@@ -1,5 +1,6 @@
 ---
 name: oauth2-oidc
+name_ar: "OAuth 2.0 وOIDC"
 description: >-
   Assists with implementing OAuth 2.0 and OpenID Connect for secure
   authentication and authorization. Use when configuring authorization flows,
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - oauth2
   - oidc
@@ -23,11 +25,15 @@ examples:
   - Use oauth2 oidc for this task
   - Help me apply oauth2 oidc to my current project
 name_zh: "OAuth 2.0 与 OIDC 认证"
+description_ar: "يساعد في تنفيذ OAuth 2.0 وOpenID Connect للمصادقة والتفويض الآمنين. استخدمه عند تهيئة تدفقات التفويض، أو التحقق من الرموز، أو تنفيذ PKCE للعملاء العامين، أو إعداد تسجيل اجتماعي، أو بناء معالجة آمنة للرموز في SPAs وتطبيقات الهواتف وAPIs. كلمات التشغيل: oauth، oidc، openid connect، authorization code، pkce، jwt، access token، refresh token."
 description_zh: >-
   指导实现 OAuth 2.0 与 OpenID Connect 的认证授权流程，包括授权码加 PKCE、JWT 令牌校验、刷新令牌轮换、社交登录和单点登录集成。
 examples_zh:
   - "给这个 Next.js 应用加上 Google 社交登录，用授权码加 PKCE 流程。"
   - "帮我写一个校验 JWT 的中间件，保护这个 REST API 的接口。"
+examples_ar:
+  - "استخدم OAuth 2.0 وOIDC لهذه المهمة"
+  - "ساعدني في تطبيق OAuth 2.0 وOIDC على مشروعي الحالي"
 ---
 
 # OAuth 2.0 / OpenID Connect

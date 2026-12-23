@@ -1,5 +1,6 @@
 ---
 name: design-style-installer
+name_ar: "مثبّت أنماط التصميم"
 description: >-
   Install a complete design-token theme into any project in one pass -- pulls a
   style from the Open Agent Stack design-styles collection (aurora-mesh, cirrus,
@@ -12,6 +13,7 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - design
   - style
@@ -20,11 +22,15 @@ examples:
   - Use design style installer for this task
   - Help me apply design style installer to my current project
 name_zh: "设计风格安装"
+description_ar: "يثبّت سمة كاملة من رموز التصميم في أي مشروع دفعة واحدة — يجلب نمطًا من مجموعة تصميم Open Agent Stack (aurora-mesh، cirrus، liquid-glass، mono-brutalist، neo-terminal، sand-terra، tidal) أو من ملف tokens.json محلي، ويربطه بـ Tailwind/CSS، ويعيد طلاء المكوّنات الحالية لتتوافق."
 description_zh: >-
   将完整的 design token 主题一键接入项目，从 Open Agent Stack 的预设风格或本地 tokens.json 读取样式，接入 Tailwind 或 CSS，并把现有组件重新配色。
 examples_zh:
   - "帮我给这个项目套用 liquid-glass 风格主题，并改好现有的按钮和卡片。"
   - "把本地这份 tokens.json 接入 Tailwind 配置，同时更新组件的颜色和字体。"
+examples_ar:
+  - "استخدم مثبّت أنماط التصميم لهذه المهمة"
+  - "ساعدني في تطبيق مثبّت أنماط التصميم على مشروعي الحالي"
 ---
 
 # Design Style Installer

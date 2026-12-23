@@ -1,5 +1,6 @@
 ---
 name: "detecting-api-enumeration-attacks"
+name_ar: "كشف هجمات تعداد API"
 description: >-
   Detect API enumeration attacks (BOLA/IDOR, OWASP API1:2023) by writing SIEM detection rules that flag sequential or UUID identifier iteration, parameter tampering, and mixed 200/401/403 response patterns from API gateway and WAF logs. Use when investigating suspected object-level authorization abuse, building threat-hunting queries for API access-control bypass, or hardening API logging/rate-limiting against enumeration.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - api
   - enumeration
@@ -16,10 +18,14 @@ examples:
   - Use detecting api enumeration attacks for this task
   - Help me apply detecting api enumeration attacks to my current project
 name_zh: "API 枚举攻击检测"
+description_ar: "اكتشف هجمات تعداد API (BOLA/IDOR، OWASP API1:2023) بكتابة قواعد كشف SIEM تشير إلى تكرار المعرفات التسلسلي أو UUID، والتلاعب بالمعاملات، وأنماط استجابة مختلطة 200/401/403 من سجلات بوابة API وWAF. استخدمها عند التحقيق في اشتباه إساءة استخدام التفويض على مستوى الكائن، أو بناء استعلامات صيد تهديدات لتجاوز التحكم في الوصول إلى API، أو تقوية تسجيل/تحديد معدل API ضد التعداد."
 description_zh: "针对 BOLA/IDOR（OWASP API1:2023）检测 API 枚举攻击，编写 SIEM 规则识别顺序或 UUID 标识遍历、参数篡改以及网关与 WAF 日志中混合出现的 200/401/403 响应模式。"
 examples_zh:
   - "从 API 网关日志里写检测规则，抓出对订单 ID 做顺序遍历的越权探测"
   - "帮我分析这批 WAF 日志里的 200/403 混合请求，判断是不是 API 枚举攻击"
+examples_ar:
+  - "استخدم كشف هجمات تعداد API لهذه المهمة"
+  - "ساعدني في تطبيق كشف هجمات تعداد API على مشروعي الحالي"
 ---
 
 # Detecting API Enumeration Attacks

@@ -1,5 +1,6 @@
 ---
 name: readme-polish
+name_ar: "تحسين README"
 description: >-
   Use when an existing README must be upgraded, audited, or made scannable:
   polish/美化/升级/优化/打磨 README, add badges, mermaid, callouts, or collapsible
@@ -13,6 +14,7 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - readme
   - polish
@@ -20,11 +22,15 @@ examples:
   - Use readme polish for this task
   - Help me apply readme polish to my current project
 name_zh: "README 优化升级"
+description_ar: "استخدمه عندما يحتاج README موجود إلى ترقية أو تدقيق أو جعله سهل التصفح: تحسين/美化/升级/优化/打磨 README، أو إضافة شارات أو mermaid أو تنبيهات أو أقسام قابلة للطي، أو المقارنة مع أفضل المستودعات في النظام البيئي نفسه، أو إصلاح شاشة أولى بسيطة أو قبيحة. يضبط النبرة على فئة المستودع نفسه، ويعيد كتابة العنوان الرئيسي والتسلسل الهرمي للمعلومات، ويفرض بوابة lint حتمية. ليس لإنشاء README جديدة من الصفر أو لتصميم صورة الغلاف."
 description_zh: >-
   对已有 README 做信息层级梳理和可扫描性优化，添加徽章、Mermaid 图、提示块和折叠区，对标同生态头部仓库并执行确定性 lint 检查。
 examples_zh:
   - "帮我优化这个项目的 README，首屏太空了，加上徽章和一张 Mermaid 架构图"
   - "看看我们仓库的 README 和同类头部项目比还差什么，帮我重写结构"
+examples_ar:
+  - "استخدم تحسين README لهذه المهمة"
+  - "ساعدني في تطبيق تحسين README على مشروعي الحالي"
 ---
 
 # README Polish

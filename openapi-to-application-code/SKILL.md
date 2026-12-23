@@ -1,17 +1,23 @@
 ---
 name: openapi-to-application-code
+name_ar: "توليد تطبيق من OpenAPI"
 name_zh: "OpenAPI 转应用"
+description_ar: "ولّد تطبيقًا كاملًا جاهزًا للإنتاج من مواصفة OpenAPI."
 description: Generate a complete, production-ready application from an OpenAPI specification
 description_zh: "从 OpenAPI 规范生成完整、生产就绪的应用：按当前框架的约定与最佳实践生成代码。拿到 OpenAPI/Swagger 文件想直接产出应用时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Generate an app from this OpenAPI spec"
   - "Scaffold the service from our Swagger file"
 examples_zh:
   - "根据这份 OpenAPI 规范生成应用"
   - "照着 Swagger 文件搭出服务"
+examples_ar:
+  - "أنشئ تطبيقًا من مواصفة OpenAPI هذه"
+  - "هيّئ الخدمة من ملف Swagger الخاص بنا"
 author: GitHub
 version: 1.0.0
 tags:

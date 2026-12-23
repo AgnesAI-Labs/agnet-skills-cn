@@ -1,5 +1,6 @@
 ---
 name: "performing-soap-web-service-security-testing"
+name_ar: "اختبار أمان خدمات SOAP"
 description: >-
   Performs security testing of SOAP web services by analyzing WSDL definitions and testing for XML injection, XXE, WS-Security bypass, SOAPAction spoofing, and XPath injection. Use when assessing a SOAP/WSDL-based API endpoint for XML-related vulnerabilities during a penetration test.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - soap
   - web
@@ -17,10 +19,14 @@ examples:
   - Use performing soap web service security testing for this task
   - Help me apply performing soap web service security testing to my current project
 name_zh: "SOAP Web 服务安全测试"
+description_ar: "ينفّذ اختبارًا أمنيًا لخدمات SOAP الويب بتحليل تعريفات WSDL واختبار حقن XML وXXE وتجاوز WS-Security وانتحال SOAPAction وحقن XPath. استخدمه عند تقييم نقطة نهاية API قائمة على SOAP/WSDL لثغرات XML أثناء اختبار اختراق."
 description_zh: "分析 WSDL 定义并对 SOAP 接口做安全测试，检测 XML 注入、XXE、XPath 注入、XML 炸弹、WS-Security 绕过和 SOAPAction 伪造等与 XML 相关的问题。"
 examples_zh:
   - "分析这个 WSDL 并测试 SOAP 接口的 XXE 和 XPath 注入"
   - "检查这个金融系统的 WS-Security 实现和 SOAPAction 头校验有没有问题"
+examples_ar:
+  - "استخدم اختبار أمان خدمات SOAP لهذه المهمة"
+  - "ساعدني في تطبيق اختبار أمان خدمات SOAP على مشروعي الحالي"
 ---
 
 # Performing SOAP Web Service Security Testing

@@ -1,5 +1,6 @@
 ---
 name: "advmat-methods"
+name_ar: "طرق Advanced Materials"
 description: >-
   Use when deciding what characterization and experimental detail an Advanced Materials manuscript must show to prove its structure–property claim, and what belongs in the Experimental Section and Supporting Information. Partitions and stress-tests methods; does not design figures or run analysis.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - advmat
   - methods
@@ -15,10 +17,14 @@ examples:
   - Use advmat methods for this task
   - Help me apply advmat methods to my current project
 name_zh: "《Advanced Materials》方法表征"
+description_ar: "يُستخدم عند تقرير تفاصيل التوصيف والتجربة التي يجب أن تُظهرها مخطوطة Advanced Materials لإثبات ادعاء البنية–الخاصية، وما ينتمي إلى قسم التجارب والمعلومات الداعمة. يقسّم الطرق ويجهدها؛ ولا يصمّم الرسوم أو ينفّذ التحليل."
 description_zh: "判断 Advanced Materials 稿件证明结构—性能主张所需的表征与实验细节，决定哪些进实验部分、哪些放补充信息：坚持多种互补技术三角互证，检查对标、合成来源、批次间差异与统计是否充分。"
 examples_zh:
   - "我只用一张 XRD 证明物相，够不够 Advanced Materials 的要求？"
   - "帮我梳理哪些表征数据放正文实验部分、哪些放 Supporting Information"
+examples_ar:
+  - "استخدم طرق Advanced Materials لهذه المهمة"
+  - "ساعدني في تطبيق طرق Advanced Materials على مشروعي الحالي"
 ---
 
 # Advanced Materials Methods & Characterization (advmat-methods)

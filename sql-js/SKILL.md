@@ -1,5 +1,6 @@
 ---
 name: sql-js
+name_ar: "sql.js"
 description: >-
   sql.js is SQLite compiled to WebAssembly, so a browser page or a Node.js
   script can create, load, query and export a real SQLite database with no
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - sqlite
   - wasm
@@ -24,11 +26,15 @@ examples:
   - Use sql js for this task
   - Help me apply sql js to my current project
 name_zh: "sql.js 浏览器 SQLite"
+description_ar: "sql.js هو SQLite مترجم إلى WebAssembly، لذا يمكن لصفحة متصفح أو سكربت Node.js إنشاء قاعدة بيانات SQLite حقيقية وتحميلها والاستعلام منها وتصديرها دون خادم ودون وحدة أصلية. استخدمه عندما يريد المستخدم \"فتح ملف .sqlite في المتصفح\" أو \"تشغيل SQL على العميل\" أو \"الاستعلام من SQLite في Node بلا واجهات أصلية\" أو \"تصدير قاعدة بيانات إلى ملف\" أو \"إضافة دوال SQL مخصصة في JavaScript\". يغطي initSqlJs وexec والعبارات المعدّة والتصدير وكيفية التعامل مع الاستمرارية."
 description_zh: >-
   sql.js 是把 SQLite 编译为 WebAssembly 的库，可在浏览器页面或 Node.js 脚本中直接创建、加载、查询和导出 SQLite 数据库，无需服务器和原生模块。涵盖 initSqlJs、预处理语句、export 以及持久化处理方式。
 examples_zh:
   - "帮我在浏览器页面里打开用户上传的 .sqlite 文件并查询前 10 条记录"
   - "在 Node.js 里用 sql.js 跑内存 SQLite 并导出成文件，不想装原生依赖"
+examples_ar:
+  - "استخدم sql.js لهذه المهمة"
+  - "ساعدني في تطبيق sql.js على مشروعي الحالي"
 ---
 
 # sql.js — SQLite in WebAssembly for the browser and Node.js

@@ -1,16 +1,23 @@
 ---
 name: mcp-builder
+name_ar: "بناء خوادم MCP"
 name_zh: MCP 服务开发
+description_ar: "دليل لإنشاء خوادم MCP (بروتوكول سياق النموذج) عالية الجودة تمكن نماذج LLM من التفاعل مع الخدمات الخارجية عبر أدوات مصممة جيدًا. استخدمه عند بناء خوادم MCP لدمج واجهات API أو خدمات خارجية، سواء بـ Python (FastMCP) أو Node/TypeScript (MCP SDK)."
 description: Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. Use when building MCP servers to integrate external APIs or services, whether in Python (FastMCP) or Node/TypeScript (MCP SDK).
 description_zh: >-
   从零开发 MCP 服务：选 Python FastMCP 还是 Node/TypeScript SDK，设计工具与参数，处理传输方式，用 MCP Inspector 调试，再按评估指南检查工具质量。适合要把外部服务接给 AI 使用的时候。
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples_zh:
   - 帮我写一个 MCP 服务
   - 把这个 API 做成 MCP 工具
   - 我这个 MCP 服务怎么测
+examples_ar:
+  - "ابنِ خادم MCP لواجهة API هذه"
+  - "حوّل هذه الخدمة إلى أدوات MCP"
+  - "كيف أختبر خادم MCP الخاص بي؟"
 examples:
   - Build an MCP server for this API
   - Turn this service into MCP tools

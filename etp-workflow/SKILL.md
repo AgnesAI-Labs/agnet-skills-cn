@@ -1,5 +1,6 @@
 ---
 name: "etp-workflow"
+name_ar: "سير عمل ETP"
 description: >-
   Use when deciding which etp-* sub-skill to invoke next, or when sequencing manuscript work from topic selection through rebuttal for an Entrepreneurship Theory and Practice (ETP) submission.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - etp
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use etp workflow for this task
   - Help me apply etp workflow to my current project
 name_zh: "《Entrepreneurship Theory and Practice》投稿流程"
+description_ar: "استخدمه عند تقرير أي مهارة فرعية etp-* ينبغي استدعاؤها تاليًا، أو عند ترتيب عمل المخطوطة من اختيار الموضوع حتى الرد على المراجعين لتقديم إلى Entrepreneurship Theory and Practice (ETP)."
 description_zh: "ETP 投稿的总路由：说明当前处于选题、理论构建、研究设计、写作、投稿还是审稿回复阶段，并指向对应的 etp-* 子技能，适用于 SAGE 旗下、USASBE 官方期刊的稿件。"
 examples_zh:
   - "刚开始准备 ETP 投稿，帮我看看现在该用哪个环节的技能"
   - "这篇 ETP 稿子改到一半，下一步该做什么？"
+examples_ar:
+  - "استخدم سير عمل ETP لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل ETP على مشروعي الحالي"
 ---
 
 # ETP Workflow Router (etp-workflow)

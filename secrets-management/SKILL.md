@@ -1,5 +1,6 @@
 ---
 name: secrets-management
+name_ar: "إدارة الأسرار"
 description: >-
   Implement secure secrets management for CI/CD pipelines using Vault, AWS
   Secrets Manager, or native platform solutions. Use when handling sensitive
@@ -10,6 +11,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - secrets
   - management
@@ -17,11 +19,15 @@ examples:
   - Use secrets management for this task
   - Help me apply secrets management to my current project
 name_zh: "密钥安全管理"
+description_ar: "ينفذ إدارة آمنة للأسرار في خطوط أنابيب CI/CD باستخدام Vault أو AWS Secrets Manager أو حلول المنصات الأصلية. يُستخدم عند التعامل مع بيانات اعتماد حساسة أو تدوير الأسرار أو تأمين بيئات CI/CD."
 description_zh: >-
   为 CI/CD 流水线实现安全的密钥管理，覆盖 Vault、AWS Secrets Manager、Azure Key Vault 和 Google Secret Manager 的接入、密钥轮换、最小权限与审计日志。
 examples_zh:
   - "帮我在 GitHub Actions 中接入 HashiCorp Vault，避免把数据库密码写进仓库"
   - "设计一套 API 密钥自动轮换方案，并配置最小权限访问策略"
+examples_ar:
+  - "استخدم إدارة الأسرار لهذه المهمة"
+  - "ساعدني في تطبيق إدارة الأسرار على مشروعي الحالي"
 ---
 
 # Secrets Management

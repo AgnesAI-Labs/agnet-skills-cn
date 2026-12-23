@@ -1,5 +1,6 @@
 ---
 name: financial-parser
+name_ar: "تحليل المستندات المالية"
 description: >-
   Extract and analyze data from invoices, receipts, bank statements, and
   financial documents. Categorize expenses, track recurring charges, and
@@ -10,6 +11,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - financial
   - parser
@@ -17,11 +19,15 @@ examples:
   - Use financial parser for this task
   - Help me apply financial parser to my current project
 name_zh: "财务单据解析"
+description_ar: "استخراج وتحليل البيانات من الفواتير والإيصالات وكشوف الحسابات البنكية والمستندات المالية. تصنيف المصروفات وتتبع الرسوم المتكررة وإنشاء تقارير المصروفات. يُستخدم عندما يقدّم المستخدم ملفات PDF أو صورًا مالية."
 description_zh: >-
   从发票、收据、银行对账单等财务 PDF 或图片中提取结构化数据，自动识别单据类型和明细行，完成费用分类、周期性扣费跟踪并生成费用报告。
 examples_zh:
   - "帮我解析这张发票，把明细、税额和总额都提取出来"
   - "把这几张银行对账单汇总一下，按类别统计每月支出"
+examples_ar:
+  - "استخدم تحليل المستندات المالية لهذه المهمة"
+  - "ساعدني في تطبيق تحليل المستندات المالية على مشروعي الحالي"
 ---
 
 # Financial Document Parser

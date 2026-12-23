@@ -1,5 +1,6 @@
 ---
 name: ar-loop
+name_ar: "ar-loop"
 description: >-
   Use for /ar-loop, or to run an autoresearch experiment on a schedule (10 min
   to monthly) with CronCreate.
@@ -9,6 +10,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - ar
   - loop
@@ -16,11 +18,15 @@ examples:
   - Use ar loop for this task
   - Help me apply ar loop to my current project
 name_zh: "自动研究循环调度"
+description_ar: "يُستخدم للأمر /ar-loop، أو لتشغيل تجربة بحث آلي وفق جدول زمني (من 10 دقائق إلى شهري) باستخدام CronCreate."
 description_zh: >-
   通过 /ar-loop 命令按指定周期（10 分钟到每月）创建自动研究实验的循环任务，基于 CronCreate 调度，并支持停止循环与管理循环元数据。
 examples_zh:
   - "帮我给这个自动研究实验设置每 30 分钟运行一次的循环任务"
   - "停止订单预测实验的自动循环，并告诉我已经完成了多少轮实验"
+examples_ar:
+  - "استخدم ar-loop لهذه المهمة"
+  - "ساعدني في تطبيق ar-loop على مشروعي الحالي"
 ---
 
 # /ar-loop — Autonomous Experiment Loop

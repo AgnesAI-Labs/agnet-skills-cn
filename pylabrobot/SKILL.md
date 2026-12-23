@@ -1,5 +1,6 @@
 ---
 name: pylabrobot
+name_ar: "PyLabRobot"
 description: >-
   Develops and reviews PyLabRobot lab-automation resources, liquid-handling
   plans, offline simulations, and supported-device integrations. Supports
@@ -11,17 +12,22 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - pylabrobot
 examples:
   - Use pylabrobot for this task
   - Help me apply pylabrobot to my current project
 name_zh: "PyLabRobot 实验室自动化"
+description_ar: "يطوّر ويراجع موارد أتمتة المختبرات في PyLabRobot، وخطط معالجة السوائل، والمحاكاة دون اتصال، وتكاملات الأجهزة المدعومة. يدعم بروتوكولات PyLabRobot وأسئلة API؛ وأبقِ التنفيذ المادي خلف بوابة سلامة صريحة للمشغّل."
 description_zh: >-
   开发和审查 PyLabRobot 实验室自动化资源、移液计划、离线仿真与设备后端集成，支持协议与 API 问题排查，物理执行须经过显式的操作员安全确认。
 examples_zh:
   - "用 PyLabRobot 写一个移液流程并先用离线 chatterbox 后端模拟验证"
   - "帮我审查这段 PyLabRobot 液体处理脚本，确认资源树和设备后端用法正确"
+examples_ar:
+  - "استخدم PyLabRobot لهذه المهمة"
+  - "ساعدني في تطبيق PyLabRobot على مشروعي الحالي"
 ---
 
 # PyLabRobot

@@ -1,17 +1,23 @@
 ---
 name: azure-eventhub-dotnet
+name_ar: "Azure Event Hubs (.NET)"
 name_zh: "Event Hubs .NET"
+description_ar: "Azure Event Hubs SDK لـ .NET. يُستخدم لبث الأحداث عالي الإنتاجية: إرسال الأحداث (EventHubProducerClient وEventHubBufferedProducerClient) واستقبالها (EventProcessorClient مع نقاط التحقق) وإدارة الأقسام واستيعاب البيانات الفوري. التشغيلات: «Event Hubs» و«event streaming» و«EventHubProducerClient» و«EventProcessorClient» و«send events» و«receive events» و«checkpointing» و«partition»."
 description: "Azure Event Hubs SDK for .NET. Use for high-throughput event streaming: sending events (EventHubProducerClient, EventHubBufferedProducerClient), receiving events (EventProcessorClient with checkpointing), partition management, and real-time data ingestion. Triggers: \"Event Hubs\", \"event streaming\", \"EventHubProducerClient\", \"EventProcessorClient\", \"send events\", \"receive events\", \"checkpointing\", \"partition\"."
 description_zh: "Azure Event Hubs .NET SDK：高吞吐事件流，覆盖发送（含缓冲生产者）、接收（EventProcessorClient 带检查点）、分区管理与实时数据摄入。在 .NET 中做事件流处理时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 examples:
   - "Stream events into Event Hubs from .NET"
   - "Add checkpointing to my event processor"
 examples_zh:
   - "在 .NET 里把事件流接入 Event Hubs"
   - "给事件处理器加上检查点"
+examples_ar:
+  - "ابث الأحداث إلى Event Hubs من .NET"
+  - "أضف نقاط تحقق إلى معالج الأحداث لدي"
 author: Microsoft
 version: 1.0.0
 tags:

@@ -1,5 +1,6 @@
 ---
 name: hub-status
+name_ar: "حالة AgentHub"
 description: >-
   Use for /hub-status, or to check AgentHub agent progress, branches and DAG
   state.
@@ -9,6 +10,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - hub
   - status
@@ -16,11 +18,15 @@ examples:
   - Use hub status for this task
   - Help me apply hub status to my current project
 name_zh: "AgentHub 状态查询"
+description_ar: "استخدمه لـ /hub-status، أو للتحقق من تقدم وكلاء AgentHub وفروعهم وحالة DAG."
 description_zh: >-
   查看 AgentHub 会话当前状态，包括各智能体分支、提交数量、前沿进展和看板更新，并给出评估或继续等待等下一步建议。
 examples_zh:
   - "用 /hub-status 看看各个智能体分支的进度和提交数"
   - "所有智能体都跑完了吗，帮我查一下 AgentHub 会话状态"
+examples_ar:
+  - "استخدم حالة AgentHub لهذه المهمة"
+  - "ساعدني في تطبيق حالة AgentHub على مشروعي الحالي"
 ---
 
 # /hub-status — Session Status

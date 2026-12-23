@@ -1,5 +1,6 @@
 ---
 name: "msom-methods"
+name_ar: "منهجيات M&SOM"
 description: >-
   Use when matching the method and identification to the operations problem for a Manufacturing & Service Operations Management (M&SOM) manuscript — selecting the analytical model class and solution approach, or the empirical identification strategy. Designs the study; msom-data-analysis executes and reports it.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - msom
   - methods
@@ -15,10 +17,14 @@ examples:
   - Use msom methods for this task
   - Help me apply msom methods to my current project
 name_zh: "《Manufacturing & Service Operations Management》方法设计"
+description_ar: "استخدمه عند مطابقة المنهج والتحديد لمشكلة العمليات لمخطوطة Manufacturing & Service Operations Management (M&SOM) — اختيار فئة النموذج التحليلي وطريقة الحل، أو استراتيجية التحديد التجريبي. يصمم الدراسة؛ وmsom-data-analysis ينفّذها ويبلّغ عنها."
 description_zh: "让方法与运营问题匹配：为 MSOM 稿件选择分析模型类别与求解方法（闭式结构、数值计算或优化），或选择实证研究的识别策略，确保方法真正能产出关于运营决策的洞察。"
 examples_zh:
   - "我该走分析建模求闭式解，还是做实证识别？MSOM 的审稿人会怎么看？"
   - "审稿人质疑我的方法支撑不了运营洞察，帮我重新论证模型类别和识别策略"
+examples_ar:
+  - "استخدم منهجيات M&SOM لهذه المهمة"
+  - "ساعدني في تطبيق منهجيات M&SOM على مشروعي الحالي"
 ---
 
 # Methods & Identification (msom-methods)

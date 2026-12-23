@@ -1,5 +1,6 @@
 ---
 name: "telnyx-voice-media-java"
+name_ar: "وسائط الصوت — Java SDK"
 description: >-
   Play audio files, use text-to-speech, and record calls. Use when building IVR systems, playing announcements, or recording conversations. This skill provides Java SDK examples.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - voice
@@ -17,10 +19,14 @@ examples:
   - Use telnyx voice media java for this task
   - Help me apply telnyx voice media java to my current project
 name_zh: "Telnyx 语音媒体播放（Java）"
+description_ar: "شغّل ملفات صوتية، واستخدم تحويل النص إلى كلام، وسجّل المكالمات. استخدمه عند بناء أنظمة IVR أو تشغيل إعلانات أو تسجيل المحادثات. توفّر هذه المهارة أمثلة Java SDK."
 description_zh: "Java 项目集成 Telnyx 媒体接口，在呼叫中播放音频、下发 TTS 语音并录制对话，用于语音公告和通话存档。"
 examples_zh:
   - "Java 里怎么播放音频文件并录制通话"
   - "用 Java SDK 给通话做 TTS 语音播报"
+examples_ar:
+  - "استخدم وسائط الصوت — Java SDK لهذه المهمة"
+  - "ساعدني في تطبيق وسائط الصوت — Java SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

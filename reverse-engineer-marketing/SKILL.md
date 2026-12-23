@@ -1,17 +1,23 @@
 ---
 name: reverse-engineer-marketing
+name_ar: "هندسة التسويق العكسية"
 name_zh: "营销逆向还原"
+description_ar: "يُستخدم عندما يريد المستخدم معرفة كيف نمت شركة أخرى وما الذي يمكن نسخه، أو يسأل عما فعله منافس ومتى: سجل مؤرخ لتحركاتهم مقابل زياراتهم من بيانات عامة وأرشيفات وإعلانات وظائف ومراجعات وقمعهم، مقارنًا ببيانات المستخدم، وينتهي بأفعال موجهة إلى مهارات أخرى. يجد أيضًا مواطن ضعف المنافسين. للملف اللقطي راجع competitor-profiling، ولصفحات المقارنة راجع competitors."
 description: "When the user wants to know how another company grew and what to copy, or asks what a competitor did and when: a dated log of their moves against their traffic from public data, archives, job posts, reviews, and their funnel, compared with the user's data, ending in plays routed to other skills. Also finds where competitors are weak. For a snapshot profile, see competitor-profiling. For comparison pages, see competitors."
 description_zh: "从公开证据还原对手的增长路径：带日期的动作日志对照其流量（来自归档、招聘、评论与漏斗），与自身数据对比后给出可执行的打法并转交对应技能；同时找出对手的薄弱处。想知道对手怎么长大的时使用。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 examples:
   - "How did this competitor grow last year?"
   - "Reverse-engineer their growth playbook"
 examples_zh:
   - "这家竞品去年是怎么增长的？"
   - "把他们的增长打法逆向还原一下"
+examples_ar:
+  - "كيف نما هذا المنافس العام الماضي؟"
+  - "اهندس دليل نموهم بشكل عكسي"
 author: Corey Haines
 version: 1.2.0
 tags:

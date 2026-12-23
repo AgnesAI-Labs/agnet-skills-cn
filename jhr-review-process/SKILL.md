@@ -1,5 +1,6 @@
 ---
 name: "jhr-review-process"
+name_ar: "عملية المراجعة — JHR"
 description: >-
   Use when you need to understand and plan around the Journal of Human Resources (JHR) editorial process — single-anonymous review, the fast desk-reject without outside review, the reconciliation requirement, and the optional review-recycling shortcut. Sets expectations; it does not draft the paper.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jhr
   - review
@@ -16,10 +18,14 @@ examples:
   - Use jhr review process for this task
   - Help me apply jhr review process to my current project
 name_zh: "《Journal of Human Resources》审稿流程"
+description_ar: "استخدمها عند الحاجة إلى فهم العملية التحريرية لـ Journal of Human Resources (JHR) والتخطيط حولها — المراجعة أحادية السرية، والرفض المكتبي السريع بدون مراجعة خارجية، ومتطلب المصالحة، واختصار إعادة تدوير المراجعة الاختياري. تضبط التوقعات؛ ولا تصوغ الورقة."
 description_zh: "解释《Journal of Human Resources》（JHR）的编辑流程：单匿名评审、不经外审的快速直接拒稿、对前人估计的对照要求，以及可选的旧审稿报告转用捷径，帮助预期审稿节奏。"
 examples_zh:
   - "投 JHR 前想了解它的直接拒稿和单盲评审规则，帮我梳理一下"
   - "上一篇期刊的审稿报告能直接附给 JHR 加快审稿吗？"
+examples_ar:
+  - "استخدم عملية المراجعة — JHR لهذه المهمة"
+  - "ساعدني في تطبيق عملية المراجعة — JHR على مشروعي الحالي"
 ---
 
 # Editorial Process (jhr-review-process)

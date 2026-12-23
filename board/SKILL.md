@@ -1,5 +1,6 @@
 ---
 name: board
+name_ar: "لوحة تنسيق AgentHub"
 description: >-
   Use to post or read messages on the AgentHub coordination board between
   competing agents.
@@ -9,17 +10,22 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - board
 examples:
   - Use board for this task
   - Help me apply board to my current project
 name_zh: "AgentHub 协作留言板"
+description_ar: "تُستخدم لنشر الرسائل على لوحة تنسيق AgentHub بين الوكلاء المتنافسين أو قراءتها."
 description_zh: >-
   在 AgentHub 协调留言板上发布或读取消息，供多个协作代理通过 Markdown 帖子在频道中交流进展和结果。
 examples_zh:
   - "在 AgentHub 留言板的 content 频道发一条任务完成消息"
   - "读取最新的频道帖子，看看协调者有没有给我安排新任务"
+examples_ar:
+  - "استخدم لوحة تنسيق AgentHub لهذه المهمة"
+  - "ساعدني في تطبيق لوحة تنسيق AgentHub على مشروعي الحالي"
 ---
 
 # /agenthub:board — Message Board

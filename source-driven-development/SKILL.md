@@ -1,6 +1,8 @@
 ---
 name: source-driven-development
+name_ar: "التطوير المدفوع بالمصادر"
 name_zh: 官方文档驱动开发
+description_ar: "يؤسّس كل قرار تنفيذ على الوثائق الرسمية. استخدمه عندما تريد التحقق من نهج مقابل الوثائق الرسمية قبل تنفيذه، أو عندما تريد شيفرة موثوقة مستشهدًا بمصادرها وخالية من الأنماط القديمة. استخدمه عند البناء بأي إطار أو مكتبة تكون فيها الصحة مهمة."
 description: >-
   Grounds every implementation decision in official documentation. Use when
   you want to verify an approach against the official docs before implementing
@@ -12,10 +14,15 @@ description_zh: >-
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples_zh:
   - 照着官方文档来写
   - 这个 API 现在该怎么用，先查文档
   - 别凭记忆写，先确认一下写法
+examples_ar:
+  - "تحقّق من هذا مقابل الوثائق الرسمية"
+  - "نفّذه من الوثائق لا من الذاكرة"
+  - "تحقّق من استخدام API الحالي"
 examples:
   - Verify this against the official docs
   - Implement it from the docs, not memory

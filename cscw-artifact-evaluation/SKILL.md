@@ -1,5 +1,6 @@
 ---
 name: "cscw-artifact-evaluation"
+name_ar: "تقييم مخرجات CSCW"
 description: >-
   Use when packaging what stands behind a CSCW paper — systems, analysis pipelines, codebooks, instruments, datasets from real communities — for review-time scrutiny and post-acceptance release, where community-data ethics constrain release more than any badge checklist.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cscw
   - artifact
@@ -16,10 +18,14 @@ examples:
   - Use cscw artifact evaluation for this task
   - Help me apply cscw artifact evaluation to my current project
 name_zh: "ACM CSCW 产物评估"
+description_ar: "استخدمه عند تجهيز ما يقف خلف ورقة CSCW — الأنظمة وخطوط تحليل pipelines ودفاتر الترميز والأدوات ومجموعات البيانات من مجتمعات حقيقية — لتدقيق وقت المراجعة والإصدار بعد القبول، حيث تقيد أخلاقيات بيانات المجتمع الإصدار أكثر من أي قائمة شارات."
 description_zh: "把 CSCW 论文背后的系统、分析流水线、编码本、研究工具和真实社区数据集整理成评审期可查、录用后可发布的材料。CSCW 没有发徽章的产物评审委员会，更受社区数据伦理约束，技能帮助判断哪些匿名进补充材料、哪些公开以及如何脱敏。"
 examples_zh:
   - "CSCW 投稿的访谈编码本和调查问卷该怎么匿名放进补充材料？"
   - "这篇 CSCW 论文的社区数据集录用后能释放哪些、需要做哪些伦理脱敏？"
+examples_ar:
+  - "استخدم تقييم مخرجات CSCW لهذه المهمة"
+  - "ساعدني في تطبيق تقييم مخرجات CSCW على مشروعي الحالي"
 ---
 
 # CSCW Artifact Packaging

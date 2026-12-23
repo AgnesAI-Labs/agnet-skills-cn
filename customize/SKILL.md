@@ -1,5 +1,6 @@
 ---
 name: customize
+name_ar: "تخصيص النشر"
 description: >-
   Interactive guided deployment flow for Azure OpenAI models with full
   customization control. Step-by-step selection of model version, SKU
@@ -15,17 +16,22 @@ license: MIT
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 tags:
   - customize
 examples:
   - Use customize for this task
   - Help me apply customize to my current project
 name_zh: "Azure OpenAI 自定义部署"
+description_ar: "تدفق نشر موجه تفاعلي لنماذج Azure OpenAI مع تحكم كامل في التخصيص. اختيار خطوة بخطوة لإصدار النموذج، وSKU ‏(GlobalStandard/Standard/ProvisionedManaged)، والسعة، وسياسة RAI (فلتر المحتوى)، والخيارات المتقدمة (الحصة الديناميكية، والمعالجة ذات الأولوية، والتدفق الفائض). استخدمه من أجل: النشر المخصص، وتخصيص نشر النموذج، واختيار الإصدار، واختيار SKU، وضبط السعة، وتكوين فلتر المحتوى، وسياسة RAI، وخيارات النشر، والنشر المفصل، والنشر المتقدم، ونشر PTU، والإنتاجية المخصصة. لا تستخدمه من أجل: النشر السريع إلى المنطقة المثلى (استخدم preset)."
 description_zh: >-
   交互式引导完成 Azure OpenAI 模型部署，逐步选择模型版本、SKU（GlobalStandard、Standard 或 ProvisionedManaged）、容量、RAI 内容过滤策略以及动态配额、优先级处理、溢出等高级选项。
 examples_zh:
   - "帮我用自定义流程部署一个 Azure OpenAI 模型，我要指定 PTU 容量和内容过滤策略"
   - "选一个非最新的模型版本，按 GlobalStandard SKU 配好容量再部署"
+examples_ar:
+  - "استخدم تخصيص النشر لهذه المهمة"
+  - "ساعدني في تطبيق تخصيص النشر على مشروعي الحالي"
 ---
 
 # Customize Model Deployment

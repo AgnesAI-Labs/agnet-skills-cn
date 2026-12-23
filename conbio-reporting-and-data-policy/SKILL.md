@@ -1,5 +1,6 @@
 ---
 name: "conbio-reporting-and-data-policy"
+name_ar: "سياسة الإبلاغ والبيانات في Conservation Biology"
 description: >-
   Use when preparing the data-availability statement and the data/code archive for a Conservation Biology manuscript. The journal (Wiley/SCB) requires a data-availability statement for research/synthesis articles, encourages data sharing, and requires sensitive species data to be protected. Prepares the package; it does not waive requirements.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - conbio
   - reporting
@@ -17,10 +19,14 @@ examples:
   - Use conbio reporting and data policy for this task
   - Help me apply conbio reporting and data policy to my current project
 name_zh: "《Conservation Biology》数据政策"
+description_ar: "استخدمه عند تجهيز بيان توافر البيانات وأرشيف البيانات/الكود لمخطوطة Conservation Biology. تشترط المجلة (Wiley/SCB) بيان توافر البيانات لمقالات البحث/التوليف، وتشجع مشاركة البيانات، وتشترط حماية بيانات الأنواع الحساسة. يجهز الحزمة؛ ولا يعفي من المتطلبات."
 description_zh: "为《Conservation Biology》（Wiley/SCB）稿件准备数据可用性声明和数据/代码存档，按期刊的鼓励共享层级把数据存入 Dryad、Zenodo、Figshare 或 GenBank 等仓库并附持久标识，同时保护敏感物种数据。"
 examples_zh:
   - "帮我写 Conservation Biology 要求的数据可用性声明"
   - "这篇稿件快录用了，帮我把数据和代码整理进 Dryad 并处理敏感物种位置限制"
+examples_ar:
+  - "استخدم سياسة الإبلاغ والبيانات في Conservation Biology لهذه المهمة"
+  - "ساعدني في تطبيق سياسة الإبلاغ والبيانات في Conservation Biology على مشروعي الحالي"
 ---
 
 # Reporting & Data Policy (conbio-reporting-and-data-policy)

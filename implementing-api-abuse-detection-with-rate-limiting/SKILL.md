@@ -1,5 +1,6 @@
 ---
 name: "implementing-api-abuse-detection-with-rate-limiting"
+name_ar: "كشف إساءة API بتحديد المعدل"
 description: >-
   Implements API abuse detection using token bucket, sliding window, and fixed window rate-limiting algorithms backed by Redis, including adaptive limits that tighten during detected attacks and relax during normal traffic. Use when defending APIs against DDoS, brute force login attempts, credential stuffing, or scraping abuse and you need to design or tune rate-limiting logic.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - api
   - abuse
@@ -18,10 +20,14 @@ examples:
   - Use implementing api abuse detection with rate limiting for this task
   - Help me apply implementing api abuse detection with rate limiting to my current project
 name_zh: "基于限流的 API 滥用检测"
+description_ar: "ينفذ كشف إساءة استخدام API باستخدام خوارزميات تحديد معدل دلو الرموز والنافذة المنزلقة والنافذة الثابتة المدعومة بـ Redis، بما في ذلك حدود تكيفية تشدد أثناء الهجمات المكتشفة وترتخي أثناء الحركة الطبيعية. استخدمه عند الدفاع عن APIs ضد DDoS أو محاولات دخول الحشو القسري أو حشو بيانات الاعتماد أو إساءة الاستخلاص عند الحاجة إلى تصميم أو ضبط منطق تحديد المعدل."
 description_zh: "使用 Redis 支撑的令牌桶、滑动窗口和固定窗口算法实现 API 滥用检测与限流，并支持在检测到攻击时自动收紧、正常流量时放宽的自适应限制，防范 DDoS、暴力破解、撞库与爬虫滥用。"
 examples_zh:
   - "用 Redis 实现令牌桶限流中间件，并给登录接口加自适应阈值应对撞库"
   - "设计一套滑动窗口限流策略，区分正常爬虫和恶意 API 滥用"
+examples_ar:
+  - "استخدم كشف إساءة API بتحديد المعدل لهذه المهمة"
+  - "ساعدني في تطبيق كشف إساءة API بتحديد المعدل على مشروعي الحالي"
 ---
 
 # Implementing API Abuse Detection with Rate Limiting

@@ -1,17 +1,23 @@
 ---
 name: security-triage
+name_ar: "فرز التنبيهات الأمنية"
 name_zh: "安全公告分诊"
+description_ar: "يفرز التنبيهات الأمنية والمسودات وتقارير GHSA الخاصة بـ OpenClaw مع إثبات وسم الإصدار ونموذج الثقة."
 description: Triage OpenClaw security advisories, drafts, and GHSA reports with shipped-tag and trust-model proof.
 description_zh: "分诊 OpenClaw 安全公告、草稿与 GHSA 报告，以已发布 tag 与信任模型为证据：目标是高置信度分诊——不误关真问题、不引入不必要的回归。处理安全公告时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 examples:
   - "Triage this security advisory"
   - "Is this GHSA report reproducible?"
 examples_zh:
   - "分诊一下这条安全公告"
   - "这份 GHSA 报告能复现吗？"
+examples_ar:
+  - "افرز هذا التنبيه الأمني"
+  - "هل تقرير GHSA هذا قابل لإعادة الإنتاج؟"
 author: OpenClaw
 version: 1.0.0
 tags:

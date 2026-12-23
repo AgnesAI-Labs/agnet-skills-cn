@@ -1,17 +1,23 @@
 ---
 name: agent-harness-construction
+name_ar: "بناء أدوات تشغيل الوكلاء"
 name_zh: "智能体运行框架构建"
+description_ar: "يصمّم ويحسّن فضاء أفعال وكيل الذكاء الاصطناعي وتعريفات الأدوات وتنسيق الملاحظات لرفع معدل الإنجاز."
 description: AI エージェントのアクション空間、ツール定義、観測フォーマットを設計・最適化して完了率を向上させます。
 description_zh: "设计并优化智能体的动作空间、工具定义和观测格式，以提升任务完成率。在需要改善智能体的规划、工具调用、错误恢复和完成收敛时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Improve my agent's tool-call success rate"
   - "Design the action space for a coding agent"
 examples_zh:
   - "提升我智能体的工具调用成功率"
   - "为一个编码智能体设计动作空间"
+examples_ar:
+  - "حسّن معدل نجاح استدعاءات الأدوات لوكيلي"
+  - "صمّم فضاء الأفعال لوكيل برمجة"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

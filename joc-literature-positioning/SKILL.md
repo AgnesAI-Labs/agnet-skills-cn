@@ -1,5 +1,6 @@
 ---
 name: "joc-literature-positioning"
+name_ar: "تحديد الموقع في الأدبيات — JoC"
 description: >-
   Use when positioning a Journal of Communication (JoC) manuscript against the literature so it reads as a field-wide contribution. JoC readers span communication subfields and traditions, so the paper must engage the literatures they expect rather than only a single platform or topic niche. Stakes the contribution; it does not write the lit review.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - joc
   - literature
@@ -16,10 +18,14 @@ examples:
   - Use joc literature positioning for this task
   - Help me apply joc literature positioning to my current project
 name_zh: "《Journal of Communication》文献定位"
+description_ar: "استخدمها عند تحديد موقع مخطوطة Journal of Communication (JoC) مقابل الأدبيات بحيث تُقرأ كمساهمة على مستوى المجال. يمتد قراء JoC عبر التخصصات الفرعية والتقاليد في الاتصال، لذا يجب أن تخاطب الورقة الأدبيات التي يتوقعونها لا منصة واحدة أو خانة موضوع ضيقة فقط. تثبت المساهمة؛ ولا تكتب مراجعة الأدبيات."
 description_zh: "把《Journal of Communication》（JoC）稿件放进整个传播学领域的文献图谱，超越单一平台或小话题的狭窄文献，让跨子领域的读者看到研究缺口和本文的推进。"
 examples_zh:
   - "审稿人说我的论文只引了一个小圈子的文献，帮我补充跨子领域的传播学定位"
   - "帮我改写引言，把这篇社交媒体研究和传播学的大争论连接起来"
+examples_ar:
+  - "استخدم تحديد الموقع في الأدبيات — JoC لهذه المهمة"
+  - "ساعدني في تطبيق تحديد الموقع في الأدبيات — JoC على مشروعي الحالي"
 ---
 
 # Literature Positioning (joc-literature-positioning)

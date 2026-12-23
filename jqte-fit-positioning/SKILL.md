@@ -1,5 +1,6 @@
 ---
 name: "jqte-fit-positioning"
+name_ar: "ملاءمة البحث وتحديد موقعه في JQTE"
 description: >-
   Use to judge whether a manuscript fits 《数量经济技术经济研究》 (JQTE) and to decide how to frame its contribution — measurement, forecasting, or method-application versus clean causal inference — before investing in revision. The most common save: stopping a strong measurement paper from being dressed up as a weak causal study, and routing genuinely clean-causal work elsewhere.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jqte
   - fit
@@ -16,10 +18,14 @@ examples:
   - Use jqte fit positioning for this task
   - Help me apply jqte fit positioning to my current project
 name_zh: "《数量经济技术经济研究》匹配定位"
+description_ar: "استخدم هذه المهارة للحكم على مدى ملاءمة مخطوطة لـ 《数量经济技术经济研究》 (JQTE) وتقرير كيفية تأطير مساهمتها — القياس أو التنبؤ أو تطبيق الطريقة مقابل الاستدلال السببي النظيف — قبل الاستثمار في المراجعة. الفائدة الأكثر شيوعاً: منع ورقة قياس قوية من أن تُلبَّس ثوب دراسة سببية ضعيفة، وتوجيه العمل السببي النظيف فعلاً إلى مكان آخر."
 description_zh: "判断稿件是否适合《数量经济技术经济研究》，并在动笔大改前确定贡献框架：测度、预测、方法应用还是干净因果。最常见用途是避免把扎实的测度论文硬包装成弱因果研究，并引导真正干净因果的稿件改投他刊。"
 examples_zh:
   - "我有 TFP 测度结果，纠结该按测度投本刊还是包装成因果"
   - "这篇稿子是因果识别很强的论文，帮我判断投《数量经济技术经济研究》对不对口"
+examples_ar:
+  - "استخدم ملاءمة البحث وتحديد موقعه في JQTE لهذه المهمة"
+  - "ساعدني في تطبيق ملاءمة البحث وتحديد موقعه في JQTE على مشروعي الحالي"
 ---
 
 # 匹配度与贡献定位（jqte-fit-positioning）

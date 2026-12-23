@@ -1,5 +1,6 @@
 ---
 name: generate
+name_ar: "توليد الاختبارات"
 description: >-
   Use when asked to write Playwright or e2e tests for a page, component or
   feature ('write tests', 'add tests for', 'e2e test').
@@ -9,17 +10,22 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - generate
 examples:
   - Use generate for this task
   - Help me apply generate to my current project
 name_zh: "Playwright E2E 测试生成"
+description_ar: "يُستخدم عند الطلب كتابة اختبارات Playwright أو اختبارات e2e لصفحة أو مكوّن أو ميزة («اكتب اختبارات»، «أضف اختبارات لـ»، «اختبار e2e»)."
 description_zh: >-
   根据用户故事、URL、组件路径或功能描述生成生产级 Playwright 端到端测试，并遵循项目已有的测试配置和夹具约定。
 examples_zh:
   - "给结账流程写一组 Playwright 端到端测试，覆盖成功支付和优惠码失败"
   - "给 UserProfile 组件生成测试，先看看现有测试的写法保持风格一致"
+examples_ar:
+  - "استخدم توليد الاختبارات لهذه المهمة"
+  - "ساعدني في تطبيق توليد الاختبارات على مشروعي الحالي"
 ---
 
 # Generate Playwright Tests

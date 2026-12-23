@@ -1,5 +1,6 @@
 ---
 name: "hlr-preemption-check"
+name_ar: "فحص السبق في HLR"
 description: >-
   Use when verifying that a Harvard Law Review (HLR) argument has not already been made — the law-review "preemption check" run across SSRN, Westlaw/Lexis, HeinOnline, and Google Scholar BEFORE drafting. Confirms originality and refines the claim; it does not draft the thesis (hlr-thesis-and-contribution) or the literature engagement in the body.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - hlr
   - preemption
@@ -16,10 +18,14 @@ examples:
   - Use hlr preemption check for this task
   - Help me apply hlr preemption check to my current project
 name_zh: "《Harvard Law Review》选题查新"
+description_ar: "استخدمه عند التحقق من أن حجة في Harvard Law Review (HLR) لم تُطرح بالفعل — «فحص السبق» القانوني عبر SSRN وWestlaw/Lexis وHeinOnline وGoogle Scholar قبل الصياغة. يؤكد الأصالة وينقّح الادعاء؛ ولا يصوغ الأطروحة (hlr-thesis-and-contribution) ولا التفاعل مع الأدبيات في المتن."
 description_zh: "在动笔前为哈佛法律评论选题做 preemption check，跨 SSRN、Westlaw/Lexis、HeinOnline 和 Google Scholar 排查是否已有相同论证，确认原创性并据此收窄或强化主张；不负责起草论点或正文文献对话。"
 examples_zh:
   - "我有个宪法学选题准备投 HLR，动笔前帮我做一次 preemption check 看有没有人写过"
   - "我想声称这是首次讨论某问题，帮我查查 SSRN 和 HeinOnline 上是否已有相同论证"
+examples_ar:
+  - "استخدم فحص السبق في HLR لهذه المهمة"
+  - "ساعدني في تطبيق فحص السبق في HLR على مشروعي الحالي"
 ---
 
 # Preemption Check (hlr-preemption-check)

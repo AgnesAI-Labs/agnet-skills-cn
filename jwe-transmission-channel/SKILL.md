@@ -1,5 +1,6 @@
 ---
 name: "jwe-transmission-channel"
+name_ar: "قناة الانتقال في مجلة الاقتصاد العالمي"
 description: >-
   Use when a 《世界经济》 (The Journal of World Economy) manuscript stops at "it promoted exports" without showing how an external shock propagates — making the trade / investment / financial / expectation channel explicit and testable, not a hand-wavy mechanism paragraph.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jwe
   - transmission
@@ -16,10 +18,14 @@ examples:
   - Use jwe transmission channel for this task
   - Help me apply jwe transmission channel to my current project
 name_zh: "《世界经济》传导渠道分析"
+description_ar: "استخدمها عندما تتوقف مخطوطة لمجلة الاقتصاد العالمي (《世界经济》) عند «أنها عززت الصادرات» من دون إظهار كيفية انتقال الصدمة الخارجية — بجعل قناة التجارة / الاستثمار / المال / التوقعات صريحة وقابلة للاختبار، لا فقرة آلية غامضة."
 description_zh: "把《世界经济》稿件里停在“促进了出口”的机制段落做实，明确贸易、投资、金融或预期四条跨境传导渠道中的至少一条，并给出可检验的代理变量与分样本或交互检验设计。"
 examples_zh:
   - "审稿人说我的机制只写了促进出口，帮我补一条可检验的跨境传导渠道"
   - "帮我用外汇敞口和进口依赖度把汇率冲击的金融和贸易渠道检验设计出来"
+examples_ar:
+  - "استخدم قناة الانتقال في مجلة الاقتصاد العالمي لهذه المهمة"
+  - "ساعدني في تطبيق قناة الانتقال في مجلة الاقتصاد العالمي على مشروعي الحالي"
 ---
 
 # 传导渠道分析（jwe-transmission-channel）

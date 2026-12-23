@@ -1,5 +1,6 @@
 ---
 name: "telnyx-account-management-python"
+name_ar: "إدارة الحسابات — Python SDK"
 description: >-
   Manage sub-accounts for reseller and enterprise scenarios. This skill provides Python SDK examples.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - account
@@ -17,10 +19,14 @@ examples:
   - Use telnyx account management python for this task
   - Help me apply telnyx account management python to my current project
 name_zh: "Telnyx 子账户管理（Python）"
+description_ar: "أدِر الحسابات الفرعية لسيناريوهات إعادة البيع والمؤسسات. توفّر هذه المهارة أمثلة Python SDK."
 description_zh: "使用 Telnyx Python SDK 为经销商或企业场景创建和管理子账户，查询子账户列表与详情并更新配置。"
 examples_zh:
   - "用 Python SDK 创建一个经销商子账户"
   - "用 Python 查询子账户列表和账单设置"
+examples_ar:
+  - "استخدم إدارة الحسابات — Python SDK لهذه المهمة"
+  - "ساعدني في تطبيق إدارة الحسابات — Python SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

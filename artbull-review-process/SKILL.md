@@ -1,5 +1,6 @@
 ---
 name: "artbull-review-process"
+name_ar: "عملية المراجعة في Art Bulletin"
 description: >-
   Use to understand how The Art Bulletin evaluates a submission — double-blind peer review, what referees and the editor look for in art-historical work, and the likely decision outcomes. Helps anticipate review; it does not contact editors or simulate a specific referee.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - artbull
   - review
@@ -16,10 +18,14 @@ examples:
   - Use artbull review process for this task
   - Help me apply artbull review process to my current project
 name_zh: "《The Art Bulletin》审稿流程"
+description_ar: "يُستخدم لفهم كيفية تقييم The Art Bulletin للمقدّم — مراجعة أقران مزدوجة التعمية، وما يبحث عنه المحكمون والمحرر في العمل التاريخي للفن، والنتائج المحتملة للقرار. يساعد على استباق المراجعة؛ ولا يتواصل مع المحررين أو يحاكي محكمًا محددًا."
 description_zh: "解释《The Art Bulletin》如何评审投稿：双盲同行评审、评审人和编辑在艺术史作品中看重什么以及可能的决定结果，帮助投稿前对照可能的审稿异议做准备，不联系编辑也不模拟具体审稿人。"
 examples_zh:
   - "投艺术通报之前想了解它的双盲评审流程和审稿人主要看什么"
   - "艺术通报的决定信该怎么解读，被拒后还有哪些可能的选择？"
+examples_ar:
+  - "استخدم عملية المراجعة في Art Bulletin لهذه المهمة"
+  - "ساعدني في تطبيق عملية المراجعة في Art Bulletin على مشروعي الحالي"
 ---
 
 # Review Process (artbull-review-process)

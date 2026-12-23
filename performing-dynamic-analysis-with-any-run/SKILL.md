@@ -1,5 +1,6 @@
 ---
 name: "performing-dynamic-analysis-with-any-run"
+name_ar: "التحليل الديناميكي بـ ANY.RUN"
 description: >-
   'Perform interactive dynamic malware analysis using the ANY.RUN cloud sandbox to detonate samples, observe real-time execution behavior, interact with malware prompts such as dialogs and CAPTCHAs, and capture process trees, network traffic, and system changes. Use when a suspicious file or URL needs live, interactive behavioral detonation in a cloud sandbox rather than static analysis alone. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - dynamic
   - analysis
@@ -17,10 +19,14 @@ examples:
   - Use performing dynamic analysis with any run for this task
   - Help me apply performing dynamic analysis with any run to my current project
 name_zh: "ANY.RUN 交互式动态分析"
+description_ar: "نفّذ تحليلًا ديناميكيًا تفاعليًا للبرمجيات الخبيثة باستخدام صندوق السحابة ANY.RUN لتشغيل العينات، ومراقبة سلوك التنفيذ الفوري، والتفاعل مع مطالبات البرمجيات الخبيثة مثل الحوارات وCAPTCHA، والتقاط أشجار العمليات وحركة الشبكة وتغييرات النظام. استخدمه عندما يحتاج ملف أو URL مشبوه إلى تفجير سلوكي حيّ وتفاعلي في صندوق سحابي بدلاً من التحليل الساكن وحده."
 description_zh: "使用 ANY.RUN 云沙箱引爆可疑样本或 URL，实时观察进程树、网络流量和系统变更，人工点击对话框、输入凭据或处理验证码以绕过反沙箱检测，适合需要交互的恶意软件行为分析。"
 examples_zh:
   - "这个带宏的文档要在 ANY.RUN 里手动点启用内容，帮我分析它的行为"
   - "把可疑样本丢到 ANY.RUN 跑一遍，提取进程树和 C2 网络指标"
+examples_ar:
+  - "استخدم التحليل الديناميكي بـ ANY.RUN لهذه المهمة"
+  - "ساعدني في تطبيق التحليل الديناميكي بـ ANY.RUN على مشروعي الحالي"
 ---
 
 # Performing Dynamic Analysis with ANY.RUN

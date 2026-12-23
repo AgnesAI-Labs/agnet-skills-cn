@@ -1,5 +1,6 @@
 ---
 name: "micro-writing-style"
+name_ar: "أسلوب كتابة MICRO"
 description: >-
   Use when drafting or revising a MICRO paper's prose and structure — building the characterization-motivated introduction, budgeting 11 appendix-free pages, drawing the mechanism walkthrough a microarchitect can re-implement, and pairing every speedup claim with its area, storage, and power cost line.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - micro
   - style
@@ -15,10 +17,14 @@ examples:
   - Use micro writing style for this task
   - Help me apply micro writing style to my current project
 name_zh: "MICRO 写作风格"
+description_ar: "استخدمه عند صياغة أو مراجعة نثر ورقة MICRO وبنيتها — بناء مقدمة مدفوعة بالتوصيف، وتخصيص 11 صفحة بلا ملحق، ورسم جولة الآلية التي يمكن لمصمّم المعمارية إعادة تنفيذها، وربط كل ادعاء تسريع بسطر كلفة المساحة والتخزين والطاقة."
 description_zh: "起草或修改 MICRO 论文的结构与行文，围绕特征刻画动机开篇、为 11 页无附录的篇幅做预算、写出微体系结构同行能照着复现的机制讲解，并让每个加速比声明都附带面积、存储和功耗成本。"
 examples_zh:
   - "帮我按 MICRO 四拍论证结构重写引言"
   - "我的加速比段落没写面积和功耗代价，帮我按 MICRO 风格补齐"
+examples_ar:
+  - "استخدم أسلوب كتابة MICRO لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب كتابة MICRO على مشروعي الحالي"
 ---
 
 # MICRO Writing Style

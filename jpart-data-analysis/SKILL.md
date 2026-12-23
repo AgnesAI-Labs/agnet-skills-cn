@@ -1,5 +1,6 @@
 ---
 name: "jpart-data-analysis"
+name_ar: "تحليل البيانات في JPART"
 description: >-
   Use when executing and reporting the analysis for a Journal of Public Administration Research and Theory (JPART) manuscript so it survives expert, double-blind review and the journal's mandatory data-and-code release. Covers honest uncertainty, robustness, and the PA-specific traps (common-method bias, selection). Guides analysis norms; it does not fabricate results.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jpart
   - data
@@ -16,10 +18,14 @@ examples:
   - Use jpart data analysis for this task
   - Help me apply jpart data analysis to my current project
 name_zh: "《Journal of Public Administration Research and Theory》数据分析"
+description_ar: "استخدم هذه المهارة عند تنفيذ وتقرير التحليل لمخطوطة في Journal of Public Administration Research and Theory (JPART) بحيث يصمد أمام المراجعة المزدوجة التعمية الخبيرة والإصدار الإلزامي للبيانات والكود في المجلة. تغطي عدم اليقين الصادق والمتانة والمزالق الخاصة بالإدارة العامة (تحيز الطريقة المشتركة، الانتقاء). توجّه معايير التحليل؛ ولا تختلق النتائج."
 description_zh: "执行并报告 JPART 稿件的分析以经受专家双盲评审和强制数据代码公开：强调如实呈现不确定性、稳健性，并避开共同方法偏差与选择等公共管理常见陷阱，不捏造结果。"
 examples_zh:
   - "帮我把 JPART 稿件的稳健性检验和共同方法偏差诊断补全"
   - "JPART 要求公开数据代码，帮我整理可复现的结果报告"
+examples_ar:
+  - "استخدم تحليل البيانات في JPART لهذه المهمة"
+  - "ساعدني في تطبيق تحليل البيانات في JPART على مشروعي الحالي"
 ---
 
 # Data Analysis (jpart-data-analysis)

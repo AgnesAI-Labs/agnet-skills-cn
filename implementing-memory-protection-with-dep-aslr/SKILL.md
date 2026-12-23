@@ -1,5 +1,6 @@
 ---
 name: "implementing-memory-protection-with-dep-aslr"
+name_ar: "حماية الذاكرة باستخدام DEP وASLR"
 description: >-
   'Implements memory protection mechanisms including DEP (Data Execution Prevention), ASLR (Address Space Layout Randomization), CFG (Control Flow Guard), and other exploit mitigations to prevent memory corruption attacks. Use when hardening endpoints against buffer overflow exploits, ROP chains, and code injection. Activates for requests involving memory protection, exploit mitigation, DEP, ASLR, or CFG configuration. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - memory
   - protection
@@ -17,10 +19,14 @@ examples:
   - Use implementing memory protection with dep aslr for this task
   - Help me apply implementing memory protection with dep aslr to my current project
 name_zh: "DEP 与 ASLR 内存保护"
+description_ar: "ينفذ آليات حماية الذاكرة بما في ذلك DEP (منع تنفيذ البيانات)، وASLR (عشوائية تخطيط مساحة العناوين)، وCFG (حارس تدفق التحكم)، وغيرها من تخفيفات الاستغلال لمنع هجمات إفساد الذاكرة. يُستخدم عند تقوية نقاط النهاية ضد استغلال طفح المخزن المؤقت وسلاسل ROP وحقن الشيفرة. يُفعَّل للطلبات المتعلقة بحماية الذاكرة أو تخفيف الاستغلال أو إعداد DEP أو ASLR أو CFG."
 description_zh: "在 Windows 上配置 DEP、ASLR、CFG（控制流保护）等漏洞缓解机制，支持系统级和应用级 Exploit Protection 设置，防止缓冲区溢出、ROP 链和代码注入攻击。"
 examples_zh:
   - "用 Windows Exploit Protection 给浏览器进程单独开启 CFG 和强制 ASLR"
   - "检查我们终端上 DEP 和 ASLR 是否全局启用，并给出加固配置"
+examples_ar:
+  - "استخدم حماية الذاكرة باستخدام DEP وASLR لهذه المهمة"
+  - "ساعدني في تطبيق حماية الذاكرة باستخدام DEP وASLR على مشروعي الحالي"
 ---
 # Implementing Memory Protection with DEP and ASLR
 

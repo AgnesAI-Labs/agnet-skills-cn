@@ -1,5 +1,6 @@
 ---
 name: "telnyx-porting-in-javascript"
+name_ar: "ترحيل الأرقام إلى الداخل — JavaScript SDK"
 description: >-
   Port phone numbers into Telnyx. Check portability, create port orders, upload LOA documents, and track porting status. This skill provides JavaScript SDK examples.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - porting
@@ -16,10 +18,14 @@ examples:
   - Use telnyx porting in javascript for this task
   - Help me apply telnyx porting in javascript to my current project
 name_zh: "Telnyx 号码携入（JavaScript）"
+description_ar: "رحّل أرقام الهاتف إلى Telnyx. تحقّق من قابلية الترحيل، وأنشئ أوامر الترحيل، وارفع مستندات LOA، وتتبّع حالة الترحيل. توفّر هذه المهارة أمثلة JavaScript SDK."
 description_zh: "使用 Telnyx JavaScript SDK 检查号码可携转性、创建携入订单、上传授权书（LOA）等文件并跟踪号码携入状态，含客户端初始化、API Key 配置与错误处理。"
 examples_zh:
   - "用 JavaScript SDK 检查这个号码能不能携入 Telnyx 并创建携入订单"
   - "用 JavaScript SDK，上传号码携入的 LOA 文件并跟踪携转进度"
+examples_ar:
+  - "استخدم ترحيل الأرقام إلى الداخل — JavaScript SDK لهذه المهمة"
+  - "ساعدني في تطبيق ترحيل الأرقام إلى الداخل — JavaScript SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

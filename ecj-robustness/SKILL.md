@@ -1,5 +1,6 @@
 ---
 name: "ecj-robustness"
+name_ar: "متانة EJ"
 description: >-
   Use when the main result of a The Economic Journal (EJ) manuscript rests on a single specification and you need to pre-empt the alternative-explanation and fragility objections a demanding referee will raise. Builds the robustness battery and the falsification logic; it does not establish the primary identification (see ecj-identification).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ecj
   - robustness
@@ -15,10 +17,14 @@ examples:
   - Use ecj robustness for this task
   - Help me apply ecj robustness to my current project
 name_zh: "《The Economic Journal》稳健性检验"
+description_ar: "استخدمها عندما تستند النتيجة الرئيسية لمخطوطة The Economic Journal (EJ) إلى مواصفة واحدة وتحتاج إلى استباق اعتراضات التفسير البديل والهشاشة التي سيثيرها محكّم صارم. تبني بطارية المتانة ومنطق التكذيب؛ ولا تثبت التحديد الأساسي (انظر ecj-identification)."
 description_zh: "当 The Economic Journal 稿件的主要结果只依赖一种设定时，构建稳健性检验组合和证伪逻辑，提前回应审稿人关于替代解释、样本脆弱性和机制归属的质疑。"
 examples_zh:
   - "我的 EJ 论文核心结果只跑了一个回归，帮我设计一套能挡住替代解释质疑的稳健性检验"
   - "审稿人可能说结果脆弱或是别的机制，帮我按 The Economic Journal 的标准补做稳健性分析"
+examples_ar:
+  - "استخدم متانة EJ لهذه المهمة"
+  - "ساعدني في تطبيق متانة EJ على مشروعي الحالي"
 ---
 
 # Robustness & Alternative Explanations (ecj-robustness)

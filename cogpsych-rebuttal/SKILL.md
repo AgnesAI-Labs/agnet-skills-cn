@@ -1,5 +1,6 @@
 ---
 name: "cogpsych-rebuttal"
+name_ar: "الرد على المراجعين"
 description: >-
   Use when writing the response to a Cognitive Psychology (Elsevier) major/minor revision. Reviews here often demand added experiments, more model comparisons, recovery analyses, or fuller reproducibility, so the response must address every point and strengthen the model-driven inference. Structures the response letter; it does not fabricate new results or model fits.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cogpsych
   - rebuttal
@@ -15,10 +17,14 @@ examples:
   - Use cogpsych rebuttal for this task
   - Help me apply cogpsych rebuttal to my current project
 name_zh: "《Cognitive Psychology》审稿回复"
+description_ar: "استخدمه عند كتابة الرد على مراجعة كبرى أو صغرى في Cognitive Psychology (Elsevier). غالباً ما تطلب المراجعات هنا تجارب إضافية أو مقارنات نماذج أكثر أو تحليلات استعادة أو قابلية تكرار أوفى، لذا يجب أن يعالج الرد كل نقطة ويقوي الاستدلال القائم على النماذج. ينظم خطاب الرد؛ ولا يختلق نتائج جديدة أو ملاءمات نماذج."
 description_zh: "撰写 Cognitive Psychology 大修或小修回复信：逐条回应审稿人新增实验、更多模型比较、参数恢复和可复现代码等要求，把编辑来信当作评分标准，强化模型裁决论证，但不编造新结果或模型拟合。"
 examples_zh:
   - "Cognitive Psychology 给了大修，审稿人要补实验和模型比较，帮我组织逐条回复信"
   - "帮我按编辑来信的要点重写答辩策略，并规划需要补的模型恢复分析"
+examples_ar:
+  - "استخدم الرد على المراجعين لهذه المهمة"
+  - "ساعدني في تطبيق الرد على المراجعين على مشروعي الحالي"
 ---
 
 # Revision Rebuttal (cogpsych-rebuttal)

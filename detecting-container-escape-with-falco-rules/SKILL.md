@@ -1,5 +1,6 @@
 ---
 name: "detecting-container-escape-with-falco-rules"
+name_ar: "قواعد Falco للهروب من الحاويات"
 description: >-
   Writes and tunes Falco rule syntax for container escape detection - conditions, macros, lists, priorities, and output fields - covering host filesystem mounts, sensitive host path access, kernel module loading, and privileged capability abuse, including how to drive down false positives. Use when authoring or tuning a specific Falco rule for breakout behaviour, or triaging a noisy escape-related Falco alert. Keywords: Falco rule, macro, list, condition, priority, falco_rules.local.yaml, tuning, false positive. Do not use for deploying and operating Falco itself - use detecting-container-runtime-threats-with-falco; for tool-agnostic escape signals use detecting-container-escape-attempts.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - container
   - escape
@@ -17,10 +19,14 @@ examples:
   - Use detecting container escape with falco rules for this task
   - Help me apply detecting container escape with falco rules to my current project
 name_zh: "Falco 容器逃逸规则编写"
+description_ar: "يكتب قواعد Falco ويضبطها لكشف الهروب من الحاويات — الشروط والماكروز والقوائم والأولويات وحقول المخرجات — بما يغطي وصلات نظام ملفات المضيف، والوصول إلى مسار مضيف حساس، وتحميل وحدة kernel، وإساءة استخدام القدرات المتميزة، بما في ذلك كيفية تقليل الإيجابيات الكاذبة. استخدمها عند تأليف أو ضبط قاعدة Falco محددة لسلوك الهروب، أو فرز تنبيه Falco صاخب متعلق بالهروب. الكلمات المفتاحية: Falco rule، macro، list، condition، priority، falco_rules.local.yaml، tuning، false positive. لا تستخدمها لنشر Falco وتشغيله نفسه — استخدم detecting-container-runtime-threats-with-falco؛ لإشارات الهروب المستقلة عن الأداة استخدم detecting-container-escape-attempts."
 description_zh: "编写和调优检测容器逃逸的 Falco 规则语法，涵盖 condition、macro、list、priority 和 output 字段，针对宿主机文件系统挂载、敏感路径访问、内核模块加载和特权能力滥用，并降低误报。"
 examples_zh:
   - "写一条 Falco 规则检测容器里挂载宿主机根文件系统的行为"
   - "这条检测内核模块加载的 Falco 告警误报太多，帮我调优规则"
+examples_ar:
+  - "استخدم قواعد Falco للهروب من الحاويات لهذه المهمة"
+  - "ساعدني في تطبيق قواعد Falco للهروب من الحاويات على مشروعي الحالي"
 ---
 
 # Detecting Container Escape with Falco Rules

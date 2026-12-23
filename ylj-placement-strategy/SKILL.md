@@ -1,5 +1,6 @@
 ---
 name: "ylj-placement-strategy"
+name_ar: "استراتيجية النشر في المجلات القانونية"
 description: >-
   Use when planning where and when to submit a law-review piece and how to handle an expedite, with The Yale Law Journal (YLJ) as a target. It covers multi-submission timing, season strategy, and YLJ's specific expedite rules; it does not run the final upload preflight (ylj-submission).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ylj
   - placement
@@ -16,10 +18,14 @@ examples:
   - Use ylj placement strategy for this task
   - Help me apply ylj placement strategy to my current project
 name_zh: "《The Yale Law Journal》投稿布局策略"
+description_ar: "يُستخدم عند تخطيط أين ومتى تُقدّم مقالة مراجعة قانونية وكيفية التعامل مع التسريع (expedite)، مع The Yale Law Journal (YLJ) كهدف. يغطي توقيت التقديم المتعدد، واستراتيجية الموسم، وقواعد التسريع الخاصة بـ YLJ؛ ولا ينفذ الفحص النهائي للرفع (ylj-submission)."
 description_zh: "规划法律评论文章的投稿组合与时机：多刊同时投稿的节奏、二月至三月主场与八月小季策略，以及拿到其他刊物录用后向 YLJ 申请加急评审的特有规则。"
 examples_zh:
   - "我手上有一个排名稍低的法学期刊 offer，帮我想想怎么向耶鲁法律杂志申请加急评审"
   - "帮我规划这届法学院文章的投稿组合和二月投还是八月投"
+examples_ar:
+  - "استخدم استراتيجية النشر في المجلات القانونية لهذه المهمة"
+  - "ساعدني في تطبيق استراتيجية النشر في المجلات القانونية على مشروعي الحالي"
 ---
 
 # Placement Strategy (ylj-placement-strategy)

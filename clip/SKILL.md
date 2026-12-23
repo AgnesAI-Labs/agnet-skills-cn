@@ -1,5 +1,6 @@
 ---
 name: clip
+name_ar: "CLIP"
 description: >-
   OpenAI's model connecting vision and language. Enables zero-shot image
   classification, image-text matching, and cross-modal retrieval. Trained on
@@ -12,6 +13,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - multimodal
   - clip
@@ -23,11 +25,15 @@ examples:
   - Use clip for this task
   - Help me apply clip to my current project
 name_zh: "CLIP 图文模型"
+description_ar: "نموذج OpenAI الذي يربط الرؤية واللغة. يتيح تصنيف الصور zero-shot، ومطابقة الصورة-النص، والاسترجاع متعدد الوسائط. دُرّب على 400 مليون زوج صورة-نص. تُستخدم لبحث الصور، أو مراجعة المحتوى، أو مهام الرؤية واللغة دون ضبط دقيق. الأفضل لفهم الصور عام الغرض."
 description_zh: >-
   OpenAI 的视觉-语言模型，基于 4 亿图文对训练，支持零样本图像分类、图文相似度匹配和跨模态检索，适合图像搜索与内容审核。
 examples_zh:
   - "用 CLIP 对这批商品图片做零样本分类，不需要训练数据"
   - "写个脚本用 CLIP 计算图片和文本的相似度，实现语义图片搜索"
+examples_ar:
+  - "استخدم CLIP لهذه المهمة"
+  - "ساعدني في تطبيق CLIP على مشروعي الحالي"
 ---
 
 # CLIP - Contrastive Language-Image Pre-Training

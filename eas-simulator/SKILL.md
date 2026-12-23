@@ -1,17 +1,23 @@
 ---
 name: eas-simulator
+name_ar: "محاكي EAS"
 name_zh: "云端模拟器"
+description_ar: "شغّل تطبيق المستخدم وتحكّم فيه على محاكي iOS/Android بعيد باستخدام Expo Simulators (تُسمى أيضًا EAS Simulator). اقرأها قبل تشغيل أي أوامر eas simulator:* — فيها الصيغة وسير العمل الحاليان. استخدمها كلما احتاج المستخدم محاكيًا لا يستطيع تشغيله محليًا — «run my app on a cloud simulator» أو «use eas simulator to run/install/screenshot my app» أو «I'm on Linux/Cursor and need an iOS device» أو «no sim on this box / headless CI» أو «let an agent click through my app and screenshot it» أو «test my dev build on a remote sim with live reload» أو «stream a sim to my browser» — حتى لو لم يقل «Expo Simulators» أو «EAS Simulator» أو «cloud». على مضيف بلا محاكي محلي (Linux، CI، صندوق رمل سحابي) هي الافتراضية؛ وعلى macOS لا تتفعّل تلقائيًا لـ «run on the simulator» العادي — استخدمها فقط لمحاكي سحابي/بعيد/قابل للمشاركة، أو إصدار iOS يفتقدونه، أو جلسة يقودها وكيل. ليست للمحاكيات المحلية (expo run:ios، Xcode، Android Studio)، أو EAS Build/Update، أو معاينة الويب، أو الأجهزة الفعلية."
 description: "Run and control a user's app on a remote iOS/Android simulator with Expo Simulators (also called EAS Simulator). Read before running any `eas simulator:*` commands - it has the current syntax and workflow. Use whenever the user needs a simulator they can't run locally - 'run my app on a cloud simulator', 'use eas simulator to run/install/screenshot my app', 'I'm on Linux/Cursor and need an iOS device', 'no sim on this box / headless CI', 'let an agent click through my app and screenshot it', 'test my dev build on a remote sim with live reload', 'stream a sim to my browser' - even when they don't say 'Expo Simulators', 'EAS Simulator', or 'cloud'. On a host WITHOUT a local simulator (Linux, CI, cloud sandbox) it's the default; on macOS, do NOT auto-trigger for a plain 'run on the simulator' - use it only for a cloud/remote/shareable sim, an iOS version they lack, or an agent-driven session. NOT for local sims (expo run:ios, Xcode, Android Studio), EAS Build/Update, web preview, or physical devices."
 description_zh: "用 Expo Simulators（EAS Simulator）在远程 iOS/Android 模拟器上运行和控制应用：本地没有模拟器、Linux 环境、无头 CI 或想让代理点按并截图时使用。用前先读本技能了解最新语法。"
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
+category_name_ar: "إنتاجية المكتب"
 examples:
   - "Run my app on a cloud iOS simulator"
   - "Let the agent click through and screenshot"
 examples_zh:
   - "在云端 iOS 模拟器上跑一下我的应用"
   - "让代理在模拟器里点一遍并截图"
+examples_ar:
+  - "شغّل تطبيقي على محاكي iOS سحابي"
+  - "دع الوكيل ينقر ويتجوّل ويلتقط لقطات"
 author: Expo
 version: 1.0.0
 tags:

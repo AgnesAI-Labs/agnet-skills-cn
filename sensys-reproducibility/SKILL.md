@@ -1,5 +1,6 @@
 ---
 name: "sensys-reproducibility"
+name_ar: "إمكانية إعادة إنتاج SenSys"
 description: >-
   Use when making a SenSys result reproducible across a different testbed — capturing energy-measurement method, hardware and firmware provenance, sensor ground-truth protocol, and deployment conditions while the testbed is still live, and deciding early which traces and firmware can legally and safely ship.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - sensys
   - reproducibility
@@ -15,10 +17,14 @@ examples:
   - Use sensys reproducibility for this task
   - Help me apply sensys reproducibility to my current project
 name_zh: "SenSys 可复现性"
+description_ar: "يُستخدم لجعل نتيجة SenSys قابلة لإعادة الإنتاج على بيئة اختبار مختلفة — توثيق طريقة قياس الطاقة، ومنشأ العتاد والبرمجيات الثابتة، وبروتوكول الحقيقة الأرضية للمستشعرات، وظروف النشر بينما لا تزال بيئة الاختبار فعّالة، وتحديد الآثار والبرمجيات الثابتة التي يمكن شحنها قانونيًا وبأمان مبكرًا."
 description_zh: "趁测试床仍在运行，记录 SenSys 结果的能耗测量方法、硬件与固件来源、传感真值协议和部署条件，并提前判断哪些轨迹与固件可以合法安全地公开。"
 examples_zh:
   - "测试床还开着，帮我记录 SenSys 能耗测量方法和硬件固件来源"
   - "这篇 SenSys 论文哪些轨迹和固件可以公开？帮我判断并写进复现材料"
+examples_ar:
+  - "استخدم إمكانية إعادة إنتاج SenSys لهذه المهمة"
+  - "ساعدني في تطبيق إمكانية إعادة إنتاج SenSys على مشروعي الحالي"
 ---
 
 # SenSys Reproducibility

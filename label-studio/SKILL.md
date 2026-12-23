@@ -1,5 +1,6 @@
 ---
 name: label-studio
+name_ar: "Label Studio"
 description: >-
   Open-source data labeling and annotation platform for ML projects. Supports
   text, image,
@@ -20,6 +21,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - data-labeling
   - annotation
@@ -30,11 +32,15 @@ examples:
   - Use label studio for this task
   - Help me apply label studio to my current project
 name_zh: "Label Studio 数据标注"
+description_ar: "منصة مفتوحة المصدر لوسم البيانات وتأشيرها لمشاريع التعلّم الآلي. تدعم البيانات النصية والصور والصوت والفيديو والسلاسل الزمنية. تتميز بواجهات وسم قابلة للتخصيص ووسم بمساعدة ML وتعاون الفريق وتكامل API لسير العمل الآلي. استخدم هذه المهارة عندما يطلب المستخدم «وسم البيانات» أو «تأشير الصور أو النصوص» أو «إعداد Label Studio» أو «تصدير التأشيرات للتدريب» أو «الوسم المسبق باستخدام نموذج»."
 description_zh: >-
   开源数据标注平台 Label Studio 的安装、配置与使用，涵盖标注模板、文本图像等数据标注、REST API 与 Python SDK、导入导出以及 ML 后端预标注。
 examples_zh:
   - "用 Docker 部署 Label Studio 并连上 PostgreSQL，导入客户评论做情感标注"
   - "配置一个 ML 后端先给图片预标注，然后人工修正后导出训练数据"
+examples_ar:
+  - "استخدم Label Studio لهذه المهمة"
+  - "ساعدني في تطبيق Label Studio على مشروعي الحالي"
 ---
 
 # Label Studio

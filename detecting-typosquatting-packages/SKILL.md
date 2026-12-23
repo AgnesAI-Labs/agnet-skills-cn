@@ -1,5 +1,6 @@
 ---
 name: "detecting-typosquatting-packages"
+name_ar: "كشف الحزم المتشابهة إملائيًا"
 description: >-
   Flag misspelled, brandjacked, and typosquatted package names across npm, PyPI, and crates.io before installation, using edit-distance, keyboard-proximity, and known-target corpus matching with typomania, Microsoft OSSGadget's oss-find-squats, and pypi-scan. Use before adding a new dependency, as a CI/CD gate on pull requests, when reviewing an AI-generated ("slopsquatting") dependency list, or when auditing a lockfile diff for a swapped package.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - typosquatting
   - packages
@@ -15,10 +17,14 @@ examples:
   - Use detecting typosquatting packages for this task
   - Help me apply detecting typosquatting packages to my current project
 name_zh: "软件包名称仿冒检测"
+description_ar: "أشر إلى أسماء الحزم ذات الأخطاء الإملائية والانتحال التجاري والتشابه الإملائي عبر npm وPyPI وcrates.io قبل التثبيت، باستخدام مسافة التحرير وقرب لوحة المفاتيح ومطابقة مدونة الأهداف المعروفة بأدوات typomania وoss-find-squats من Microsoft OSSGadget وpypi-scan. استخدمها قبل إضافة تبعية جديدة، أو كبوابة CI/CD على طلبات السحب، أو عند مراجعة قائمة تبعيات مولّدة بالذكاء الاصطناعي («slopsquatting»)، أو عند تدقيق فرق ملف قفل بحثًا عن حزمة مستبدلة."
 description_zh: "在安装前用编辑距离、键盘邻近度和已知目标语料匹配，借助 typomania、oss-find-squats 和 pypi-scan，标记 npm、PyPI、crates.io 上的拼写错误、品牌劫持和仿冒包名，包括审查 AI 生成依赖清单的 slopsquatting。"
 examples_zh:
   - "安装前检查这几个依赖名是不是拼错或被抢注的仿冒包"
   - "审查这份 AI 生成的依赖清单有没有 slopsquatting 风险，并接入 CI/CD 门禁"
+examples_ar:
+  - "استخدم كشف الحزم المتشابهة إملائيًا لهذه المهمة"
+  - "ساعدني في تطبيق كشف الحزم المتشابهة إملائيًا على مشروعي الحالي"
 ---
 # Detecting Typosquatting Packages
 

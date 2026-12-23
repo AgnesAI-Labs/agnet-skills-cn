@@ -1,5 +1,6 @@
 ---
 name: "telnyx-10dlc-curl"
+name_ar: "تسجيل 10DLC — REST API (curl)"
 description: >-
   10DLC brand and campaign registration for US A2P messaging compliance. Assign phone numbers to campaigns.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - 10dlc
@@ -16,10 +18,14 @@ examples:
   - Use telnyx 10dlc curl for this task
   - Help me apply telnyx 10dlc curl to my current project
 name_zh: "Telnyx 10DLC 品牌活动注册（cURL）"
+description_ar: "تسجيل العلامات والحملات في 10DLC للامتثال لرسائل A2P في الولايات المتحدة. عيّن أرقام الهاتف للحملات."
 description_zh: "通过 Telnyx REST API（curl）完成美国 A2P 短信 10DLC 合规注册：创建品牌（POST /v2/10dlc/brand）、提交活动申请，并把电话号码绑定到活动。"
 examples_zh:
   - "用 curl 调用 Telnyx API 给美国业务创建 10DLC 品牌和活动"
   - "用 curl 查一下 10DLC 活动审核状态和已绑定号码"
+examples_ar:
+  - "استخدم تسجيل 10DLC — REST API (curl) لهذه المهمة"
+  - "ساعدني في تطبيق تسجيل 10DLC — REST API (curl) على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

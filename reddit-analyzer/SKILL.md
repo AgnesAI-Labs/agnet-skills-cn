@@ -1,5 +1,6 @@
 ---
 name: reddit-analyzer
+name_ar: "محلل Reddit"
 description: >-
   Analyze Reddit threads for sentiment, consensus opinions, top arguments, and
   discussion patterns. Use this when users want to understand Reddit community
@@ -11,6 +12,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - reddit
   - analyzer
@@ -18,11 +20,15 @@ examples:
   - Use reddit analyzer for this task
   - Help me apply reddit analyzer to my current project
 name_zh: "Reddit 舆情分析"
+description_ar: "حلّل خيوط Reddit للمشاعر وآراء الإجماع وأهم الحجج وأنماط النقاش. استخدمه عندما يريد المستخدمون فهم آراء مجتمع Reddit أو تحليل النقاشات أو جمع رؤى من محادثات المجتمعات الفرعية."
 description_zh: >-
   分析 Reddit 帖子与评论的整体情绪、社区共识、主要正反观点和争议话题，并提取讨论模式，输出结构化的社区舆论分析结果。
 examples_zh:
   - "帮我分析这个 Reddit 帖子里大家的情绪和主要争议点"
   - "总结这个 subreddit 讨论中支持者和反对者的核心论点"
+examples_ar:
+  - "استخدم محلل Reddit لهذه المهمة"
+  - "ساعدني في تطبيق محلل Reddit على مشروعي الحالي"
 ---
 
 # Reddit Thread Analyzer

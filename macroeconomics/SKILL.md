@@ -1,5 +1,6 @@
 ---
 name: "macroeconomics"
+name_ar: "الاقتصاد الكلي في مجلة «أبحاث الاقتصاد الكلي»"
 description: >-
   Use when targeting 《宏观经济研究》(Macroeconomics — 国家发改委主管、中国宏观经济研究院主办的综合性经济理论 CSSCI 月刊, 1955 年创刊) or deciding whether a Chinese social-science/econ/management manuscript fits this journal. Applies the journal's fit, macro-policy framing, house-style, official-submission-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,16 +9,21 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - macroeconomics
 examples:
   - Use macroeconomics for this task
   - Help me apply macroeconomics to my current project
 name_zh: "《宏观经济研究》选刊定位"
+description_ar: "استخدمه عند استهداف مجلة 《宏观经济研究》 (Macroeconomics — مجلة شهرية نظرية اقتصادية شاملة مصنفة CSSCI، تشرف عليها لجنة التنمية والإصلاح الوطنية وتصدرها الأكاديمية الصينية لأبحاث الاقتصاد الكلي، تأسست عام 1955) أو تقرير ما إذا كانت مخطوطة صينية في العلوم الاجتماعية أو الاقتصاد أو الإدارة تناسب هذه المجلة. يطبّق ملاءمة المجلة وصياغة إطار السياسة الكلية وأسلوبها الداخلي والفحص الرسمي للتقديم واستدلالات الرفض المكتبي."
 description_zh: "评估中文经管稿件是否适合国家发改委主管、中国宏观经济研究院主办的 CSSCI 月刊《宏观经济研究》，考察其宏观经济运行、调控与产业政策定位、宏观口径透明与可复现要求、体例及拒稿风险。"
 examples_zh:
   - "我这篇宏观调控政策评估稿适合投《宏观经济研究》吗"
   - "帮我按《宏观经济研究》的偏好改写一篇区域战略论文的框架"
+examples_ar:
+  - "استخدم الاقتصاد الكلي في مجلة «أبحاث الاقتصاد الكلي» لهذه المهمة"
+  - "ساعدني في تطبيق الاقتصاد الكلي في مجلة «أبحاث الاقتصاد الكلي» على مشروعي الحالي"
 ---
 
 # 《宏观经济研究》投稿（macroeconomics）

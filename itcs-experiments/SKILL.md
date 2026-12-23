@@ -1,5 +1,6 @@
 ---
 name: "itcs-experiments"
+name_ar: "أدلة ITCS التجريبية"
 description: >-
   Use when deciding what counts as evidence for an ITCS theory claim — proofs as the primary evidence, worked examples and separations that make a model concrete, and the rare, well-scoped illustrative computation or simulation — and how to keep any computational content checkable and subordinate to the mathematics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - itcs
   - experiments
@@ -15,10 +17,14 @@ examples:
   - Use itcs experiments for this task
   - Help me apply itcs experiments to my current project
 name_zh: "ITCS 理论证据"
+description_ar: "يُستخدم عند تقرير ما يُعد دليلاً لادعاء نظري في ITCS — البراهين كدليل أولي، وأمثلة محلولة وفواصل تجعل النموذج ملموساً، والحساب أو المحاكاة التوضيحية النادرة المحددة النطاق — وكيفية إبقاء أي محتوى حسابي قابلاً للفحص وتابعاً للرياضيات."
 description_zh: "界定 ITCS 理论主张算什么样的证据：以证明为首要证据，用具体例子和分离结果让模型落地，偶尔辅以范围明确的说明性计算或仿真，并确保任何计算内容可核查且从属于数学论证。"
 examples_zh:
   - "ITCS 论文里要不要放实验数据？帮我判断这个理论结论需要什么证据"
   - "我想加一段小规模计算验证定理假设，怎么写得让评审觉得它从属于证明？"
+examples_ar:
+  - "استخدم أدلة ITCS التجريبية لهذه المهمة"
+  - "ساعدني في تطبيق أدلة ITCS التجريبية على مشروعي الحالي"
 ---
 
 # ITCS Experiments

@@ -1,17 +1,23 @@
 ---
 name: azure-communication-sms-java
+name_ar: "Azure Communication SMS (Java)"
 name_zh: "Azure 短信 Java"
+description_ar: "يرسل رسائل SMS باستخدام Azure Communication Services SMS Java SDK. يُستخدم عند تنفيذ إشعارات SMS أو التنبيهات أو تسليم OTP أو الرسائل الجماعية أو تقارير التسليم."
 description: Send SMS messages with Azure Communication Services SMS Java SDK. Use when implementing SMS notifications, alerts, OTP delivery, bulk messaging, or delivery reports.
 description_zh: "用 Azure Communication Services SMS Java SDK 发送短信：单发/群发、送达报告，适合通知、告警、OTP 验证码与批量消息。在 Java 中发短信时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Send an SMS notification in Java"
   - "Deliver OTP codes over SMS"
 examples_zh:
   - "在 Java 里发一条短信通知"
   - "用短信下发验证码"
+examples_ar:
+  - "أرسل إشعار SMS في Java"
+  - "سلّم رموز OTP عبر SMS"
 author: Microsoft
 version: 1.0.0
 tags:

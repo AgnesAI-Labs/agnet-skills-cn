@@ -1,5 +1,6 @@
 ---
 name: "wsdm-writing-style"
+name_ar: "أسلوب كتابة WSDM"
 description: >-
   Use when drafting or revising prose for a WSDM paper - the practical-yet-principled register, user-and-platform-grounded framing, self-containment writing for a no-rebuttal review, ethical-considerations craft, limitation sentences that protect borderline papers, and compression into the appendix-inclusive page cap.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - wsdm
   - style
@@ -15,10 +17,14 @@ examples:
   - Use wsdm writing style for this task
   - Help me apply wsdm writing style to my current project
 name_zh: "WSDM 写作风格"
+description_ar: "يُستخدم عند صياغة أو مراجعة النثر لورقة WSDM — السجل العملي-مع-المبدئي، والتأطير المرتكز على المستخدم والمنصة، وكتابة مكتفية بذاتها لمراجعة بلا جولة رد، وصنعة الاعتبارات الأخلاقية، وجمل القيود التي تحمي الأوراق الحدّية، والضغط ضمن حد الصفحات الشامل للملحق."
 description_zh: "把 WSDM 稿件改写成务实而有原则的语域：从用户与平台行为问题起笔，面向无审稿回复评审做到自洽，写好伦理章节与保护边缘论文的局限句，并压缩进含附录的页数上限。"
 examples_zh:
   - "帮我按 WSDM 务实而有原则的语域改写开头，从用户点击行为问题切入"
   - "这篇 WSDM 投稿的局限和伦理部分写得太敷衍，帮我补强并压缩篇幅"
+examples_ar:
+  - "استخدم أسلوب كتابة WSDM لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب كتابة WSDM على مشروعي الحالي"
 ---
 
 # WSDM Writing Style

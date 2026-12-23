@@ -1,17 +1,23 @@
 ---
 name: java-refactoring-remove-parameter
+name_ar: "إعادة هيكلة: إزالة معامل في Java"
 name_zh: "Java 移除参数重构"
+description_ar: "إعادة الهيكلة باستخدام Remove Parameter في لغة Java"
 description: Refactoring using Remove Parameter in Java Language
 description_zh: "用移除参数（Remove Parameter）手法重构 Java 方法，参考前后对照示例执行。需要清理无用参数时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Remove the unused parameter from this method"
   - "Simplify this method signature"
 examples_zh:
   - "把这个方法里没用的参数删掉"
   - "简化一下这个方法签名"
+examples_ar:
+  - "أزل المعامل غير المستخدم من هذه الدالة"
+  - "بسّط توقيع هذه الدالة"
 author: GitHub
 version: 1.0.0
 tags:

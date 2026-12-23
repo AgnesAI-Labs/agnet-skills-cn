@@ -1,5 +1,6 @@
 ---
 name: "telnyx-voice-streaming-python"
+name_ar: "بث الصوت — Python SDK"
 description: >-
   Stream call audio in real-time, fork media to external destinations, and transcribe speech live. Use for real-time analytics and AI integrations. This skill provides Python SDK examples.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - voice
@@ -17,10 +19,14 @@ examples:
   - Use telnyx voice streaming python for this task
   - Help me apply telnyx voice streaming python to my current project
 name_zh: "Telnyx 语音流媒体（Python）"
+description_ar: "ابثّ صوت المكالمة في الوقت الفعلي، وفرّع الوسائط إلى وجهات خارجية، وفرّغ الكلام مباشرة. استخدمه للتحليلات الفورية وتكاملات الذكاء الاصطناعي. توفّر هذه المهارة أمثلة Python SDK."
 description_zh: "用 Python SDK 订阅 Telnyx 通话实时音频流、把媒体分叉到外部目的地并实时转写，支撑实时语音分析和 AI 集成场景。"
 examples_zh:
   - "用 Python SDK 订阅实时通话音频流并转写"
   - "Python 里怎么把音频分叉给外部 AI 服务"
+examples_ar:
+  - "استخدم بث الصوت — Python SDK لهذه المهمة"
+  - "ساعدني في تطبيق بث الصوت — Python SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

@@ -1,17 +1,23 @@
 ---
 name: kotlin-springboot
+name_ar: "Spring Boot مع Kotlin"
 name_zh: "Spring Boot Kotlin"
+description_ar: "احصل على أفضل الممارسات لتطوير التطبيقات باستخدام Spring Boot وKotlin."
 description: Get best practices for developing applications with Spring Boot and Kotlin.
 description_zh: "Spring Boot + Kotlin 应用开发最佳实践：构建工具与插件配置、项目结构、惯用写法。用 Kotlin 写 Spring Boot 应用时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Set up a Spring Boot Kotlin project properly"
   - "Review our Kotlin Spring idioms"
 examples_zh:
   - "把 Spring Boot Kotlin 项目配规范"
   - "看一下我们的 Kotlin Spring 写法"
+examples_ar:
+  - "أعدّ مشروع Spring Boot بلغة Kotlin بشكل صحيح"
+  - "راجع اصطلاحات Kotlin مع Spring لدينا"
 author: GitHub
 version: 1.0.0
 tags:

@@ -1,5 +1,6 @@
 ---
 name: "cvpr-camera-ready"
+name_ar: "نسخة CVPR النهائية"
 description: >-
   Use when preparing the final version of an accepted CVPR paper, covering de-anonymization, the dataset-release-by-camera-ready obligation, CVF open access versus the IEEE Xplore version of record, oral/highlight/poster preparation at conference scale, and arXiv/preprint synchronization after acceptance.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cvpr
   - camera
@@ -16,10 +18,14 @@ examples:
   - Use cvpr camera ready for this task
   - Help me apply cvpr camera ready to my current project
 name_zh: "CVPR 最终版准备"
+description_ar: "استخدمه عند تجهيز النسخة النهائية لورقة CVPR المقبولة، ويغطي إلغاء إخفاء الهوية، والتزام إصدار مجموعة البيانات بحلول النسخة النهائية، وCVF open access مقابل نسخة السجل في IEEE Xplore، وتحضير oral/highlight/poster على مقياس المؤتمر، ومزامنة arXiv/preprint بعد القبول."
 description_zh: "处理 CVPR 录用后的最终版流程：去匿名并恢复作者信息、履行 camera-ready 前公开数据集的义务、区分 CVF 开放获取版本与 IEEE Xplore 正式出版版本、准备口头/亮点/海报展示材料，以及录用后同步 arXiv 预印本。"
 examples_zh:
   - "CVPR 录用了，帮我做去匿名化并确认数据集的 camera-ready 发布要求"
   - "CVPR 最终版要交 IEEE 版权表，CVF 和 IEEE Xplore 的版本关系怎么处理？"
+examples_ar:
+  - "استخدم نسخة CVPR النهائية لهذه المهمة"
+  - "ساعدني في تطبيق نسخة CVPR النهائية على مشروعي الحالي"
 ---
 
 # CVPR Camera-Ready

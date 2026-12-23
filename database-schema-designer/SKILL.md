@@ -1,5 +1,6 @@
 ---
 name: database-schema-designer
+name_ar: "مصمم مخطط قاعدة البيانات"
 description: >-
   Use when asked for an ERD, table relationships, normalization or a schema
   migration plan. Produces the ERD and normalized DDL with migration steps.
@@ -9,6 +10,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - database
   - schema
@@ -17,11 +19,15 @@ examples:
   - Use database schema designer for this task
   - Help me apply database schema designer to my current project
 name_zh: "表结构与 ERD"
+description_ar: "استخدمه عند الطلب للـ ERD أو علاقات الجداول أو التطبيع أو خطة ترحيل المخطط. ينتج ERD وDDL مطبعاً بخطوات ترحيل."
 description_zh: >-
   从需求出发设计关系型数据库 schema，生成规范化 DDL、Mermaid ERD、迁移步骤、TypeScript/Python 类型、种子数据和行级安全策略，支持多租户、软删除、审计追踪和版本管理。
 examples_zh:
   - "根据这个任务管理 SaaS 的需求，画出 ERD 并生成带 RLS 策略的建表语句"
   - "给现有表结构补一份 Drizzle 迁移，加上审计字段和索引"
+examples_ar:
+  - "استخدم مصمم مخطط قاعدة البيانات لهذه المهمة"
+  - "ساعدني في تطبيق مصمم مخطط قاعدة البيانات على مشروعي الحالي"
 ---
 
 # Database Schema Designer

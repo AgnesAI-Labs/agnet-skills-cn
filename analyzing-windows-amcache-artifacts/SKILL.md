@@ -1,5 +1,6 @@
 ---
 name: "analyzing-windows-amcache-artifacts"
+name_ar: "تحليل آثار Windows Amcache"
 description: >-
   'Parses the Windows Amcache.hve registry hive with Eric Zimmerman''s AmcacheParser and Timeline Explorer to extract evidence of program execution, application installation, and driver loading, including SHA-1 hash correlation with threat intel and timeline reconstruction. Use for Amcache forensics, program execution evidence gathering, or application compatibility cache investigations in DFIR work. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - windows
   - amcache
@@ -16,10 +18,14 @@ examples:
   - Use analyzing windows amcache artifacts for this task
   - Help me apply analyzing windows amcache artifacts to my current project
 name_zh: "Windows Amcache 痕迹分析"
+description_ar: "يحلل خلية السجل Windows Amcache.hve باستخدام AmcacheParser وTimeline Explorer من Eric Zimmerman لاستخراج أدلة تنفيذ البرامج وتثبيت التطبيقات وتحميل برامج التشغيل، بما في ذلك ربط تجزئات SHA-1 مع استخبارات التهديد وإعادة بناء الخط الزمني. يُستخدم للتحليل الجنائي لـ Amcache أو جمع أدلة تنفيذ البرامج أو التحقيق في ذاكرة توافق التطبيقات في أعمال DFIR."
 description_zh: "用 Eric Zimmerman 的 AmcacheParser 和 Timeline Explorer 解析 Windows Amcache.hve 注册表文件，提取程序执行、应用安装与驱动加载证据，关联 SHA-1 哈希做威胁情报比对并重建时间线。"
 examples_zh:
   - "用 AmcacheParser 解析这个 Amcache.hve，把可疑程序的 SHA-1 拿出来查情报"
   - "根据 Amcache 里的安装记录，看这台机器曾经出现过哪些便携应用"
+examples_ar:
+  - "استخدم تحليل آثار Windows Amcache لهذه المهمة"
+  - "ساعدني في تطبيق تحليل آثار Windows Amcache على مشروعي الحالي"
 ---
 
 # Analyzing Windows Amcache Artifacts

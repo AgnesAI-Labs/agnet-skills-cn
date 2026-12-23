@@ -1,5 +1,6 @@
 ---
 name: bash-defensive-patterns
+name_ar: "أنماط Bash الدفاعية"
 description: >-
   Master defensive Bash programming techniques for production-grade scripts. Use
   when writing robust shell scripts, CI/CD pipelines, or system utilities
@@ -10,6 +11,7 @@ license: MIT
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 tags:
   - bash
   - defensive
@@ -18,11 +20,15 @@ examples:
   - Use bash defensive patterns for this task
   - Help me apply bash defensive patterns to my current project
 name_zh: "Bash 防御式编程"
+description_ar: "إتقان تقنيات برمجة Bash الدفاعية للسكربتات الجاهزة للإنتاج. تُستخدم عند كتابة سكربتات shell قوية أو خطوط أنابيب CI/CD أو أدوات نظام تتطلب تحمّل الأخطاء والأمان."
 description_zh: >-
   讲解防御式 Bash 编程模式，涵盖错误处理、安全最佳实践和容错设计，适合编写生产级 shell 脚本、CI/CD 流水线和系统运维工具。
 examples_zh:
   - "帮我写一个部署脚本，出错就立即停止并清理临时文件"
   - "我的 CI 脚本遇到空变量会误删文件，怎么加上安全防护"
+examples_ar:
+  - "استخدم أنماط Bash الدفاعية لهذه المهمة"
+  - "ساعدني في تطبيق أنماط Bash الدفاعية على مشروعي الحالي"
 ---
 
 # Bash Defensive Patterns

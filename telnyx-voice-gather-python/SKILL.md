@@ -1,5 +1,6 @@
 ---
 name: "telnyx-voice-gather-python"
+name_ar: "جمع المدخلات الصوتية — Python SDK"
 description: >-
   Collect DTMF input and speech from callers using standard gather or AI-powered gather. Build interactive voice menus and AI voice assistants. This skill provides Python SDK examples.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - voice
@@ -17,10 +19,14 @@ examples:
   - Use telnyx voice gather python for this task
   - Help me apply telnyx voice gather python to my current project
 name_zh: "Telnyx 语音采集（Python）"
+description_ar: "اجمع مدخلات DTMF والكلام من المتصلين باستخدام gather القياسي أو المدعوم بالذكاء الاصطناعي. ابنِ قوائم صوتية تفاعلية ومساعدين صوتيين بالذكاء الاصطناعي. توفّر هذه المهارة أمثلة Python SDK."
 description_zh: "用 Python SDK 收集来电者的 DTMF 按键或语音，支持标准 gather 与 AI gather 两种模式，用于 IVR 菜单和 AI 语音助手流程。"
 examples_zh:
   - "用 Python SDK 创建标准 gather 收集用户按键"
   - "Python 里怎么用 AI gather 收集语音输入"
+examples_ar:
+  - "استخدم جمع المدخلات الصوتية — Python SDK لهذه المهمة"
+  - "ساعدني في تطبيق جمع المدخلات الصوتية — Python SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

@@ -1,5 +1,6 @@
 ---
 name: "qe-workflow"
+name_ar: "سير عمل QE"
 description: >-
   Use when deciding which qe-* sub-skill to invoke next, or when sequencing manuscript work from topic selection through rebuttal for a Quantitative Economics (QE) submission. Routes — it does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - qe
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use qe workflow for this task
   - Help me apply qe workflow to my current project
 name_zh: "《Quantitative Economics》项目流程"
+description_ar: "استخدمها عند تحديد أي مهارة فرعية qe-* تستدعيها بعد ذلك، أو عند ترتيب عمل المخطوطة من اختيار الموضوع حتى الرد على المحكمين لتقديم إلى الاقتصاد الكمي (QE). توجّه — ولا تستبدل — المهارات المتخصصة."
 description_zh: "《Quantitative Economics》（QE）投稿的项目导航：根据当前稿件所处阶段指出下一步该调用哪个 qe-* 子技能，从选题定位、写作规范、图表到投稿检查与审稿回复按顺序推进。只做技能路由与阶段排序，不替代各个专项技能。"
 examples_zh:
   - "我开始准备 QE 投稿了，现在这个阶段该用哪个 qe 子技能？"
   - "从选题到审稿回复，QE 这一套流程按什么顺序推进？"
+examples_ar:
+  - "استخدم سير عمل QE لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل QE على مشروعي الحالي"
 ---
 
 # QE Workflow Router (qe-workflow)

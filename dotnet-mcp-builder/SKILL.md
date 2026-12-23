@@ -1,17 +1,23 @@
 ---
 name: dotnet-mcp-builder
+name_ar: "بناء خوادم .NET MCP"
 name_zh: ".NET MCP 服务器开发"
+description_ar: "ابنِ خوادم Model Context Protocol (MCP) بـ C#/.NET مقابل حزم NuGet الحالية ModelContextProtocol 2.x. يساعد في الحالات التي يخطئ فيها النموذج دون إرشاد — الإصدارات القديمة (0.x preview أو افتراضات عصر 1.x)، وانقلاب HTTP عديم الحالة افتراضيًا في v2، وإهمالات مواصفة 2026-07-28 (roots/sampling/logging)، وحزم إضافات MCP Apps وTasks، ووضع URL للاستنباط (elicitation)، وربط HTTP لكل جلسة، وتفاصيل النشر بـ OAuth والبروكسي العكسي، وتنقيح أخطاء MapMcp / STDIO / Streamable-HTTP. يغطي أيضًا النقل STDIO وStreamable HTTP (SSE مهمل)، والأدوات، والمطالبات، والموارد، والإكمالات، وعميل MCP بسيطًا في .NET. يتفعّل عندما يقول المستخدم أو يلمّح إلى أي عمل خادم MCP في .NET: ModelContextProtocol، McpServerTool، MapMcp، WithStdioServerTransport، «MCP server in C#»، «MCP tool in dotnet»، «expose this as MCP»، أو يسمّي عنصرًا (prompt/resource/elicitation/MCP App) في سياق .NET. تخطَّها لعمل MCP بلغات أخرى."
 description: "Build Model Context Protocol (MCP) servers in C#/.NET against the current ModelContextProtocol 2.x NuGet packages. Helps with cases the model gets wrong without guidance — stale versions (0.x preview or 1.x-era defaults), the v2 stateless-by-default HTTP flip, the 2026-07-28 spec deprecations (roots/sampling/logging), MCP Apps and Tasks extension packages, elicitation URL mode, per-session HTTP wiring, OAuth and reverse-proxy deploy specifics, and debugging MapMcp / STDIO / Streamable-HTTP errors. Also covers STDIO and Streamable HTTP transports (SSE is deprecated), tools, prompts, resources, completions, and a basic .NET MCP client. Trigger when the user says or implies any .NET MCP server work: ModelContextProtocol, McpServerTool, MapMcp, WithStdioServerTransport, \"MCP server in C#\", \"MCP tool in dotnet\", \"expose this as MCP\", or names a primitive (prompt/resource/elicitation/MCP App) in a .NET context. Skip for MCP work in other languages."
 description_zh: "用官方 ModelContextProtocol 2.x NuGet 包在 C#/.NET 中构建 MCP 服务器与基础客户端：v2 默认无状态 HTTP、STDIO/Streamable HTTP 传输、工具与提示词、OAuth 与反向代理部署及调试。写 .NET MCP 服务器时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 examples:
   - "Build an MCP server in C#"
   - "Wire up Streamable HTTP transport"
 examples_zh:
   - "用 C# 做一个 MCP 服务器"
   - "接一下 Streamable HTTP 传输"
+examples_ar:
+  - "ابنِ خادم MCP بـ C#"
+  - "اربط نقل Streamable HTTP"
 author: GitHub
 version: 1.0.0
 tags:

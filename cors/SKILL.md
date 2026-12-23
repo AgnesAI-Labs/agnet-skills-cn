@@ -1,5 +1,6 @@
 ---
 name: cors
+name_ar: "CORS"
 description: >-
   Configure CORS for web APIs. Use when a user asks to fix CORS errors, allow
   cross-origin requests, configure CORS headers, handle preflight requests, or
@@ -10,6 +11,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - cors
   - security
@@ -20,11 +22,15 @@ examples:
   - Use cors for this task
   - Help me apply cors to my current project
 name_zh: "CORS 跨域配置"
+description_ar: "كوّن CORS لواجهات API الويب. استخدمه عندما يطلب مستخدم إصلاح أخطاء CORS، أو السماح بطلبات عبر المصادر، أو تكوين ترويسات CORS، أو التعامل مع طلبات preflight، أو تأمين وصول API من نطاقات مختلفة."
 description_zh: >-
   配置 Web API 的跨域资源共享，修复 CORS 报错、设置允许来源与预检响应头，并给出 Express、Next.js 等框架的安全配置方式，避免过严或过宽。
 examples_zh:
   - "我们的 React 前端调用 Express API 被 CORS 拦了，帮我配置允许来源并保留凭证"
   - "Next.js API 路由在 Postman 能调通但浏览器不行，帮我排查并修好 CORS 头"
+examples_ar:
+  - "استخدم CORS لهذه المهمة"
+  - "ساعدني في تطبيق CORS على مشروعي الحالي"
 ---
 
 # CORS (Cross-Origin Resource Sharing)

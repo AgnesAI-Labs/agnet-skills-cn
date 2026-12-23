@@ -1,5 +1,6 @@
 ---
 name: team-communications
+name_ar: "تواصل الفريق"
 description: >-
   Use for any internal communication: 3P updates, weekly or status reports,
   newsletters, FAQs, incident reports, leadership updates ('write my update').
@@ -10,6 +11,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - team
   - communications
@@ -17,11 +19,15 @@ examples:
   - Use team communications for this task
   - Help me apply team communications to my current project
 name_zh: "团队内部沟通写作"
+description_ar: "استخدمه لأي تواصل داخلي: تحديثات 3P، أو تقارير أسبوعية أو حالة، أو رسائل إخبارية، أو أسئلة شائعة، أو تقارير حوادث، أو تحديثات قيادية ('write my update'). يصوغه بالصيغة المناسبة للجمهور."
 description_zh: >-
   起草各类内部沟通内容，包括 3P 更新、周报与状态报告、内部通讯、FAQ、事故报告和面向管理层的更新，并按受众匹配合适格式。
 examples_zh:
   - "帮我写一份本周的 3P 进展更新发给团队"
   - "根据这次线上事故的经过写一份事故复盘报告"
+examples_ar:
+  - "استخدم تواصل الفريق لهذه المهمة"
+  - "ساعدني في تطبيق تواصل الفريق على مشروعي الحالي"
 ---
 
 # Internal Comms

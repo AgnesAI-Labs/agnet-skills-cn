@@ -1,5 +1,6 @@
 ---
 name: "implementing-kubernetes-network-policy-with-calico"
+name_ar: "سياسات شبكة Kubernetes باستخدام Calico"
 description: >-
   Installs Calico as the cluster CNI and writes standard Kubernetes NetworkPolicy under it, covering default-deny baselines, policy ordering and precedence, service-account-based selectors, and verifying that policy is genuinely being enforced. Use when adopting Calico as the enforcement CNI, establishing a default-deny baseline, or debugging why a NetworkPolicy is not taking effect under Calico. Keywords: Calico CNI, NetworkPolicy, default deny, policy order, Felix, service account selector. Do not use for Calico-only CRDs such as GlobalNetworkPolicy or DNS egress - use implementing-container-network-policies-with-calico; for CNI-agnostic policy use implementing-network-policies-for-kubernetes.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - kubernetes
   - network
@@ -17,10 +19,14 @@ examples:
   - Use implementing kubernetes network policy with calico for this task
   - Help me apply implementing kubernetes network policy with calico to my current project
 name_zh: "Calico Kubernetes 网络策略"
+description_ar: "يثبت Calico كـ CNI للعنقود ويكتب NetworkPolicy القياسية في Kubernetes فوقه، ويغطي خطوط الأساس بالرفض الافتراضي، وترتيب السياسات وأولويتها، والمحددات القائمة على حساب الخدمة، والتحقق من أن السياسة مطبقة فعليًا. يُستخدم عند اعتماد Calico كـ CNI للتنفيذ، أو إنشاء خط أساس بالرفض الافتراضي، أو تشخيص سبب عدم سريان NetworkPolicy في Calico. كلمات مفتاحية: Calico CNI، NetworkPolicy، الرفض الافتراضي، ترتيب السياسات، Felix، محدد حساب الخدمة. لا يُستخدم لموارد CRD الخاصة بـ Calico مثل GlobalNetworkPolicy أو خروج DNS — استخدم implementing-container-network-policies-with-calico؛ وللسياسات المستقلة عن CNI استخدم implementing-network-policies-for-kubernetes."
 description_zh: "安装 Calico 作为集群 CNI 并编写标准 Kubernetes NetworkPolicy，建立默认拒绝基线、理解策略顺序与优先级、使用 service account 选择器，并验证策略确实被 Felix 执行。"
 examples_zh:
   - "把 Calico 装成集群 CNI，先建 default-deny 基线再逐步放行必要的服务间流量"
   - "我写的 NetworkPolicy 在 Calico 集群上好像没生效，帮我排查原因"
+examples_ar:
+  - "استخدم سياسات شبكة Kubernetes باستخدام Calico لهذه المهمة"
+  - "ساعدني في تطبيق سياسات شبكة Kubernetes باستخدام Calico على مشروعي الحالي"
 ---
 
 # Implementing Kubernetes Network Policy with Calico

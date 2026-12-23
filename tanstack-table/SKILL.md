@@ -1,5 +1,6 @@
 ---
 name: tanstack-table
+name_ar: "TanStack Table"
 description: >-
   TanStack Table is a headless table library for React, Vue, Svelte, Solid,
   Angular and Lit that handles sorting, filtering, pagination, row selection and
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - table
   - data-grid
@@ -23,11 +25,15 @@ examples:
   - Use tanstack table for this task
   - Help me apply tanstack table to my current project
 name_zh: "TanStack Table 表格"
+description_ar: "TanStack Table مكتبة جداول بلا رأس (headless) لـ React وVue وSvelte وSolid وAngular وLit تدير الفرز والتصفية والترقيم واختيار الصفوف وحالة الأعمدة بينما تكتب أنت الترميز. استخدمه عندما يطلب أحد \"بناء جدول بيانات\" أو \"TanStack Table\" أو \"جدول قابل للفرز\" أو \"شبكة بيانات قابلة للتصفية\" أو \"جدول مرقّم\" أو \"ترقيم من جهة الخادم\" أو \"جدول React\" أو \"مكتبة جداول بلا رأس\"، أو عند ترحيل الشيفرة من `useReactTable` في v8."
 description_zh: >-
   使用无头表格库 TanStack Table 管理排序、筛选、分页、行选择和列状态，自行渲染标记，支持 React、Vue、Svelte 等框架及 v9 新 API。
 examples_zh:
   - "用 TanStack Table 做一个带搜索、排序和分页的用户管理表格"
   - "实现服务端分页和排序的订单表格，并把代码从 v8 迁移到 v9"
+examples_ar:
+  - "استخدم TanStack Table لهذه المهمة"
+  - "ساعدني في تطبيق TanStack Table على مشروعي الحالي"
 ---
 
 # TanStack Table

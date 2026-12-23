@@ -1,5 +1,6 @@
 ---
 name: roadmap-communicator
+name_ar: "تواصل خريطة الطريق"
 description: >-
   Write roadmap narratives, release notes, changelogs, stakeholder updates. Use
   whenever the user explains plans to execs, engineers or customers.
@@ -9,6 +10,7 @@ license: MIT
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
+category_name_ar: "إنتاجية المكتب"
 tags:
   - roadmap
   - communicator
@@ -16,11 +18,15 @@ examples:
   - Use roadmap communicator for this task
   - Help me apply roadmap communicator to my current project
 name_zh: "路线图沟通写作"
+description_ar: "اكتب سرديات خريطة الطريق، وملاحظات الإصدار، وسجلات التغيير، وتحديثات أصحاب المصلحة. استخدمه كلما شرح المستخدم خططًا للمديرين أو المهندسين أو العملاء."
 description_zh: >-
   撰写路线图叙事、发布说明、变更日志和利益相关者更新，面向高管、工程师或客户清晰传达产品计划与进展，也支持从 git 历史生成变更日志。
 examples_zh:
   - "根据这份季度计划写一份给高管看的路线图说明"
   - "把最近的 git 提交整理成面向用户的发布说明"
+examples_ar:
+  - "استخدم تواصل خريطة الطريق لهذه المهمة"
+  - "ساعدني في تطبيق تواصل خريطة الطريق على مشروعي الحالي"
 ---
 
 # Roadmap Communicator

@@ -1,5 +1,6 @@
 ---
 name: "wacv-workflow"
+name_ar: "سير عمل WACV"
 description: >-
   Use when planning a WACV campaign calendar across the two-round model, from track and round choice through the Round 1 submission, rebuttal, and Accept/Revise-and-Resubmit/Reject decision, into the Round 2 revision and decision, camera-ready, and the winter conference — with the branch points that a single-deadline plan misses.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - wacv
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use wacv workflow for this task
   - Help me apply wacv workflow to my current project
 name_zh: "WACV 项目流程"
+description_ar: "يُستخدم عند تخطيط تقويم حملة WACV وفق نموذج الدورتين، بدءًا من اختيار المسار والجولة مرورًا بتقديم الجولة الأولى والرد والقرار قبول/مراجعة وإعادة تقديم/رفض، وصولًا إلى مراجعة الجولة الثانية وقرارها، ثم النسخة النهائية، ومؤتمر الشتاء — مع نقاط التفرّع التي تفوتها خطة الموعد الواحد."
 description_zh: "规划 WACV 的两轮制项目日历：从赛道与轮次选择，到第一轮投稿、审稿回复、Accept/Revise-and-Resubmit/Reject 决策，再到第二轮修订与决策、最终版和冬季会议，并标出单截止计划会遗漏的分支点。"
 examples_zh:
   - "帮我排一份 WACV 两轮制的完整项目日历，包括 Revise-and-Resubmit 分支"
   - "WACV 可能进第二轮修订，项目时间线该怎么预留分支缓冲？"
+examples_ar:
+  - "استخدم سير عمل WACV لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل WACV على مشروعي الحالي"
 ---
 
 # WACV Workflow

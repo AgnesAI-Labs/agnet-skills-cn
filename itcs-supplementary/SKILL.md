@@ -1,5 +1,6 @@
 ---
 name: "itcs-supplementary"
+name_ar: "المواد التكميلية لـ ITCS"
 description: >-
   Use when splitting an ITCS paper's content between the body, the appendix, and the arXiv/ECCC/ePrint full version — deciding by what a reviewer must verify, so no central proof lives only in a preprint the PC is not obligated to read, while keeping the first-10-pages merits window clean.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - itcs
   - supplementary
@@ -15,10 +17,14 @@ examples:
   - Use itcs supplementary for this task
   - Help me apply itcs supplementary to my current project
 name_zh: "ITCS 附录与完整版"
+description_ar: "يُستخدم عند تقسيم محتوى ورقة ITCS بين المتن والملحق والنسخة الكاملة على arXiv/ECCC/ePrint — التقرير وفق ما يجب على المراجع التحقق منه، فلا يعيش أي برهان محوري فقط في مسودة أولية غير ملزمة للجنة البرنامج، مع إبقاء نافذة الجدارة في أول 10 صفحات نظيفة."
 description_zh: "在 ITCS 论文正文、附录和 arXiv/ECCC/ePrint 完整版之间划分内容：评审判断论文所需的一切都必须放进投稿 PDF，不能让关键证明只留在审稿人没有义务阅读的预印本里，同时保持前 10 页的亮点窗口干净。"
 examples_zh:
   - "ITCS 的完整证明该放正文、附录还是 arXiv 完整版？帮我划分"
   - "前 10 页要留给概念贡献，那证明细节放到哪里才符合 ITCS 的评审要求？"
+examples_ar:
+  - "استخدم المواد التكميلية لـ ITCS لهذه المهمة"
+  - "ساعدني في تطبيق المواد التكميلية لـ ITCS على مشروعي الحالي"
 ---
 
 # ITCS Supplementary

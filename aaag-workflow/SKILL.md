@@ -1,5 +1,6 @@
 ---
 name: "aaag-workflow"
+name_ar: "سير عمل AAAG"
 description: >-
   Use when starting or navigating any Annals of the American Association of Geographers (Annals of the AAG) manuscript and you need the entry point. Routes to the right sub-skill based on lifecycle stage and which of the journal's four areas (plus the cross-disciplinary track) the paper targets. It dispatches; it does not draft content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - aaag
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use aaag workflow for this task
   - Help me apply aaag workflow to my current project
 name_zh: "《Annals of the American Association of Geographers》投稿流程"
+description_ar: "يُستخدم عند البدء بمخطوطة Annals of the American Association of Geographers (Annals of the AAG) أو التنقل فيها عند الحاجة إلى نقطة الدخول. يوجّه إلى المهارة الفرعية الصحيحة بناءً على مرحلة دورة الحياة وأي من مجالات المجلة الأربعة (إضافةً إلى المسار متعدد التخصصات) التي تستهدفها الورقة. يرسل المهام؛ ولا يصوغ المحتوى."
 description_zh: "《Annals of the American Association of Geographers》投稿的入口路由技能：根据稿件所处阶段（选题、写作、投稿、修回）和目标领域（方法、人文、自然与社会、自然地理或综合方向）引导到对应的子技能。适合刚开始准备或中途不确定下一步时使用。"
 examples_zh:
   - "我准备投 Annals，现在在写引言阶段，该用哪些流程？"
   - "稿件刚收到大修意见，按 Annals 的工作流接下来该做什么？"
+examples_ar:
+  - "استخدم سير عمل AAAG لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل AAAG على مشروعي الحالي"
 ---
 
 # Annals of the AAG Workflow Router (aaag-workflow)

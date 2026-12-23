@@ -1,5 +1,6 @@
 ---
 name: mineru
+name_ar: "MinerU"
 description: >-
   Converts PDFs, scanned pages, images and Office files into Markdown or
   structured JSON with MinerU, keeping headings, reading order, tables and
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - pdf-to-markdown
   - ocr
@@ -24,11 +26,15 @@ examples:
   - Use mineru for this task
   - Help me apply mineru to my current project
 name_zh: "MinerU 文档解析"
+description_ar: "يحوّل MinerU ملفات PDF والصفحات الممسوحة والصور وملفات Office إلى Markdown أو JSON منظم، مع الحفاظ على العناوين وترتيب القراءة والجداول والصيغ. استخدمه عندما يطلب المستخدم تحويل PDF معقد أو ممسوح إلى Markdown، أو استخراج جداول من تقرير PDF، أو OCR لمستند لـ LLM، أو تحويل مجلد أوراق أو تقارير دفعة واحدة، أو ترك وكيل يقرأ مستندًا طويلًا صفحة بصفحة بمواقع قابلة للاستشهاد. يعمل محليًا على CPU أو GPU؛ التحليل السحابي فقط عند الطلب صراحة."
 description_zh: >-
   使用 MinerU 将 PDF、扫描件、图片和 Office 文件转换为 Markdown 或结构化 JSON，保留标题、阅读顺序、表格和公式，可本地运行。
 examples_zh:
   - "把这份扫描版 PDF 报告转成 Markdown，保留表格和公式"
   - "批量转换这个文件夹里的论文，并让智能体按页引用定位"
+examples_ar:
+  - "استخدم MinerU لهذه المهمة"
+  - "ساعدني في تطبيق MinerU على مشروعي الحالي"
 ---
 
 # MinerU — Layout-Aware PDF and Document Parsing

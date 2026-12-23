@@ -1,5 +1,6 @@
 ---
 name: distributed-tracing
+name_ar: "التتبع الموزع"
 description: >-
   Implement distributed tracing with Jaeger and Tempo to track requests across
   microservices and identify performance bottlenecks. Use when debugging
@@ -11,6 +12,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - distributed
   - tracing
@@ -18,11 +20,15 @@ examples:
   - Use distributed tracing for this task
   - Help me apply distributed tracing to my current project
 name_zh: "分布式链路追踪"
+description_ar: "نفّذ التتبع الموزع باستخدام Jaeger وTempo لتتبع الطلبات عبر الخدمات المصغرة وتحديد عنق الزجاجة في الأداء. استخدمها عند تنقيح الخدمات المصغرة، أو تحليل تدفقات الطلبات، أو تنفيذ المراقبة للأنظمة الموزعة."
 description_zh: >-
   使用 Jaeger 和 Tempo 实现分布式链路追踪，跨微服务跟踪请求流转、分析延迟和依赖关系、定位性能瓶颈和错误传播路径，并给出采样和上下文传播等最佳实践。
 examples_zh:
   - "帮我给微服务接入 Jaeger，追踪订单接口跨服务的延迟瓶颈。"
   - "我们想把链路追踪数据接到 Tempo，并让日志和 trace ID 关联起来。"
+examples_ar:
+  - "استخدم التتبع الموزع لهذه المهمة"
+  - "ساعدني في تطبيق التتبع الموزع على مشروعي الحالي"
 ---
 
 # Distributed Tracing

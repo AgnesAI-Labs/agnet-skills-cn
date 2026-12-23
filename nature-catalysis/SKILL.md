@@ -1,5 +1,6 @@
 ---
 name: "nature-catalysis"
+name_ar: "Nature Catalysis"
 description: >-
   Use when targeting Nature Catalysis (Nat Catal) or deciding whether a catalysis manuscript fits this Springer Nature venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - nature
   - catalysis
@@ -15,10 +17,14 @@ examples:
   - Use nature catalysis for this task
   - Help me apply nature catalysis to my current project
 name_zh: "《Nature Catalysis》期刊匹配"
+description_ar: "استخدمه عند استهداف Nature Catalysis (Nat Catal) أو تقرير ما إذا كانت مخطوطة محفّزات تناسب هذه المنصة من Springer Nature. يشفّر ملاءمة المجلة، والتأطير، ومعيار المنهج والأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، وقواعد الرفض المكتبي."
 description_zh: "催化领域稿件能否达到 Nature Catalysis 的标准：要求多相、均相、生物或电催化工作在机理认识或设计原则上取得突破、影响超出具体反应体系，并核查机理证据、性能对比与体例。"
 examples_zh:
   - "我这篇电催化剂研究只是性能提升，投 Nature Catalysis 会不会不够新？"
   - "按 Nature Catalysis 的要求检查论文的机理证据和编辑初筛风险"
+examples_ar:
+  - "استخدم Nature Catalysis لهذه المهمة"
+  - "ساعدني في تطبيق Nature Catalysis على مشروعي الحالي"
 ---
 
 # Nature Catalysis (nature-catalysis)

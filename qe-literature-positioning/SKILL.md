@@ -1,5 +1,6 @@
 ---
 name: "qe-literature-positioning"
+name_ar: "تحديد موقع الأدبيات في QE"
 description: >-
   Use to stake a Quantitative Economics (QE) manuscript's contribution against the frontier — what quantitative gap it closes relative to prior empirical, structural, and methodological work, and against its Econometric Society siblings. Positions the paper; it does not write a standalone literature survey.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - qe
   - literature
@@ -16,10 +18,14 @@ examples:
   - Use qe literature positioning for this task
   - Help me apply qe literature positioning to my current project
 name_zh: "《Quantitative Economics》文献定位"
+description_ar: "استخدمها لإرساء مساهمة مخطوطة في الاقتصاد الكمي (QE) مقابل الحدود المعرفية — الفجوة الكمية التي تسدّها مقارنة بالأعمال التجريبية والهيكلية والمنهجية السابقة ومقابل شقيقاتها في Econometric Society. تحدد موضع الورقة؛ ولا تكتب مسحاً مستقلاً للأدبيات."
 description_zh: "定位《Quantitative Economics》（QE）稿件相对研究前沿的贡献：它相对既有实证、结构与方法论工作补上了什么定量空白，以及在计量经济学会姊妹刊中处于什么位置；审稿人关心的是是否推进了一个定量问题，而不是文献综述是否详尽。技能只做定位，不撰写独立综述。"
 examples_zh:
   - "帮我把这篇 QE 论文的贡献放到文献前沿里讲清楚，对比最接近的两三篇实证和结构论文"
   - "审稿人问我和之前的结构估计论文相比新在哪里，帮我重写文献定位段落"
+examples_ar:
+  - "استخدم تحديد موقع الأدبيات في QE لهذه المهمة"
+  - "ساعدني في تطبيق تحديد موقع الأدبيات في QE على مشروعي الحالي"
 ---
 
 # Literature Positioning (qe-literature-positioning)

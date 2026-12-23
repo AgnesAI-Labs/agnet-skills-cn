@@ -1,5 +1,6 @@
 ---
 name: popup-cro
+name_ar: "تحسين معدل تحويل النوافذ المنبثقة"
 description: >-
   Use when creating or fixing a popup, modal, exit-intent, slide-in or banner
   meant to convert. Sets trigger, frequency, offer and copy rules that avoid
@@ -10,6 +11,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - popup
   - cro
@@ -17,11 +19,15 @@ examples:
   - Use popup cro for this task
   - Help me apply popup cro to my current project
 name_zh: "弹窗转化率优化"
+description_ar: "استخدمها عند إنشاء أو إصلاح نافذة منبثقة أو مشروطة أو خروج-نية أو شريحة منزلقة أو لافتة تهدف إلى التحويل. تضع قواعد المشغّل والتكرار والعرض والنص التي تتجنب إضرار الصفحة."
 description_zh: >-
   用于创建或优化弹窗、模态框、退出意图提示、滑入面板和横幅，制定触发时机、展示频率、优惠方案与文案规则，在不打扰用户、不损害品牌的前提下提升转化率。
 examples_zh:
   - "帮我设计一个退出意图弹窗，提升 Newsletter 订阅转化"
   - "这个电商网站的弹窗跳出率太高了，帮我检查触发频率和文案并给优化建议"
+examples_ar:
+  - "استخدم تحسين معدل تحويل النوافذ المنبثقة لهذه المهمة"
+  - "ساعدني في تطبيق تحسين معدل تحويل النوافذ المنبثقة على مشروعي الحالي"
 ---
 
 # Popup CRO

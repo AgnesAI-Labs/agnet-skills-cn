@@ -1,5 +1,6 @@
 ---
 name: "dac-artifact-evaluation"
+name_ar: "تقييم مخرجات DAC"
 description: >-
   Use when packaging the code, benchmarks, and flows behind an ACM/IEEE Design Automation Conference (DAC) Research Manuscript into a credible, reusable artifact — given that DAC runs no formal artifact-evaluation or badge-issuing track (none in the DAC 2027 call; verify per cycle), so the goal is reviewer credibility and community reuse via open EDA flows and DOI-archived releases, not an ACM badge.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - dac
   - artifact
@@ -16,10 +18,14 @@ examples:
   - Use dac artifact evaluation for this task
   - Help me apply dac artifact evaluation to my current project
 name_zh: "DAC 产物评估"
+description_ar: "استخدمه عند تجهيز الكود والمعايير والتدفقات خلف مخطوطة بحثية في ACM/IEEE Design Automation Conference (DAC) كـ مخرجات موثوقة وقابلة لإعادة الاستخدام — نظراً لأن DAC لا يشغّل مسار تقييم مخرجات رسمياً أو إصدار شارات (لا يوجد في دعوة DAC 2027؛ تحقق لكل دورة)، لذا الهدف مصداقية المراجعة وإعادة استخدام المجتمع عبر تدفقات EDA المفتوحة وإصدارات مؤرشفة بـ DOI، لا شارة ACM."
 description_zh: "打包 DAC Research Manuscript 背后的可信、可复用代码、基准和设计流程。DAC 不设正式的 artifact 评估或徽章机制，因此目标不是拿 ACM 徽章，而是让挑剔的 EDA 审稿人相信你的 QoR 数字，并通过开源 EDA 流程和 DOI 归档的发布让社区能复用与引用。"
 examples_zh:
   - "DAC 没有 artifact 徽章，我的 OpenROAD 流程和基准脚本该怎么打包才让审稿人信服？"
   - "帮我把 DAC 论文的评估代码和基准做成 DOI 归档的可复用产物"
+examples_ar:
+  - "استخدم تقييم مخرجات DAC لهذه المهمة"
+  - "ساعدني في تطبيق تقييم مخرجات DAC على مشروعي الحالي"
 ---
 
 # DAC Artifact Evaluation

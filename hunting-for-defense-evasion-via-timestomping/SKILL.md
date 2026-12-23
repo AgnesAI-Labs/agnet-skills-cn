@@ -1,5 +1,6 @@
 ---
 name: "hunting-for-defense-evasion-via-timestomping"
+name_ar: "صيد التهرب عبر تعديل الطوابع الزمنية"
 description: >-
   'Detect NTFS timestamp manipulation (MITRE T1070.006) by comparing $STANDARD_INFORMATION vs $FILE_NAME timestamps in the MFT. Uses analyzeMFT and Python to identify files with anomalous temporal patterns indicating anti-forensic timestomping activity. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - defense
   - evasion
@@ -16,10 +18,14 @@ examples:
   - Use hunting for defense evasion via timestomping for this task
   - Help me apply hunting for defense evasion via timestomping to my current project
 name_zh: "时间戳篡改狩猎"
+description_ar: "اكشف التلاعب بطوابع NTFS الزمنية (MITRE T1070.006) بمقارنة طوابع $STANDARD_INFORMATION مقابل $FILE_NAME في MFT. يستخدم analyzeMFT وPython لتحديد الملفات بأنماط زمنية شاذة تشير إلى نشاط timestomping المضاد للطب الشرعي."
 description_zh: "通过比较 NTFS MFT 中 $STANDARD_INFORMATION 与 $FILE_NAME 时间戳的差异，用 analyzeMFT 和 Python 识别异常时间模式，检测攻击者篡改文件时间戳的防取证行为（MITRE T1070.006）。"
 examples_zh:
   - "用 analyzeMFT 解析这份 MFT，找出 $STANDARD_INFORMATION 早于 $FILE_NAME 创建时间的可疑文件"
   - "排查有没有恶意样本的时间戳比系统安装时间还早这种 timestomping 痕迹"
+examples_ar:
+  - "استخدم صيد التهرب عبر تعديل الطوابع الزمنية لهذه المهمة"
+  - "ساعدني في تطبيق صيد التهرب عبر تعديل الطوابع الزمنية على مشروعي الحالي"
 ---
 
 # Hunting for Defense Evasion via Timestomping

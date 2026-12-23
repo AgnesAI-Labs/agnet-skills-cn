@@ -1,5 +1,6 @@
 ---
 name: "jpsp-review-process"
+name_ar: "عملية المراجعة في JPSP"
 description: >-
   Use to understand how a Journal of Personality and Social Psychology (JPSP) manuscript is judged — per-section editors, masked review, the theoretical-innovation gate, central vs. peripheral limitations, and decision categories. Sets expectations; it does not predict any specific editor's or reviewer's verdict.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jpsp
   - review
@@ -16,10 +18,14 @@ examples:
   - Use jpsp review process for this task
   - Help me apply jpsp review process to my current project
 name_zh: "《Journal of Personality and Social Psychology》审稿流程"
+description_ar: "استخدم هذه المهارة لفهم كيفية تقييم مخطوطة مجلة الشخصية وعلم النفس الاجتماعي (JPSP) — المحررون بحسب القسم، والمراجعة المقنّعة، وبوابة الابتكار النظري، والمحدوديات المركزية مقابل الطرفية، وفئات القرار. تحدد التوقعات؛ ولا تتوقع حكماً معيناً من محرر أو محكّم."
 description_zh: "说明 JPSP 稿件的评审与判断标准：各栏目独立编辑、双向匿名评审、理论创新门槛、核心局限与次要局限的区分以及决定类别，帮助投稿前建立合理预期。只解释流程，不预测具体审稿结果。"
 examples_zh:
   - "JPSP 编辑信里说的 central limitation 和 peripheral limitation 是什么意思"
   - "投稿 JPSP 前想知道评审最看重什么、有哪些决定类别"
+examples_ar:
+  - "استخدم عملية المراجعة في JPSP لهذه المهمة"
+  - "ساعدني في تطبيق عملية المراجعة في JPSP على مشروعي الحالي"
 ---
 
 # Review Process — Per Section (jpsp-review-process)

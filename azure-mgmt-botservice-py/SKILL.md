@@ -1,6 +1,8 @@
 ---
 name: azure-mgmt-botservice-py
+name_ar: "Azure Bot Service (Python)"
 name_zh: "Bot Service 管理 Python"
+description_ar: "Azure Bot Service Management SDK لـ Python. يُستخدم لإنشاء وإدارة وتهيئة موارد Azure Bot Service. التشغيلات: «azure-mgmt-botservice» و«AzureBotService» و«bot management» و«conversational AI» و«bot channels»."
 description: |-
   Azure Bot Service Management SDK for Python. Use for creating, managing, and configuring Azure Bot Service resources.
   Triggers: "azure-mgmt-botservice", "AzureBotService", "bot management", "conversational AI", "bot channels".
@@ -8,12 +10,16 @@ description_zh: "Azure Bot Service 管理 Python SDK：创建、管理和配置 
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Configure bot channels in Python"
   - "Update the bot's connection settings"
 examples_zh:
   - "用 Python 配置机器人渠道"
   - "更新机器人的连接设置"
+examples_ar:
+  - "هيّئ قنوات الروبوت في Python"
+  - "حدّث إعدادات اتصال الروبوت"
 author: Microsoft
 version: 1.0.0
 tags:

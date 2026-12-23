@@ -1,5 +1,6 @@
 ---
 name: "testing-for-host-header-injection"
+name_ar: "اختبار حقن ترويسة المضيف"
 description: >-
   Test web applications for HTTP Host header injection vulnerabilities to identify password reset poisoning, web cache poisoning, SSRF, and virtual host routing manipulation risks.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - host
   - header
@@ -16,10 +18,14 @@ examples:
   - Use testing for host header injection for this task
   - Help me apply testing for host header injection to my current project
 name_zh: "Host 头注入漏洞测试"
+description_ar: "يختبر تطبيقات الويب بحثًا عن ثغرات حقن ترويسة HTTP Host لتحديد مخاطر تسميم إعادة تعيين كلمة المرور وتسميم ذاكرة التخزين المؤقت للويب وSSRF والتلاعب بتوجيه المضيفات الافتراضية."
 description_zh: "测试 Web 应用的 HTTP Host 头注入，识别密码找回投毒、Web 缓存投毒、SSRF 和虚拟主机路由操纵风险，也会尝试 X-Forwarded-Host 等替代头与带外探测。"
 examples_zh:
   - "帮我测试找回密码功能有没有 Host 头注入导致的重置链接投毒"
   - "用 X-Forwarded-Host 改 Host 头，看缓存和路由会不会被影响"
+examples_ar:
+  - "استخدم اختبار حقن ترويسة المضيف لهذه المهمة"
+  - "ساعدني في تطبيق اختبار حقن ترويسة المضيف على مشروعي الحالي"
 ---
 
 # Testing for Host Header Injection

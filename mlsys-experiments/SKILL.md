@@ -1,5 +1,6 @@
 ---
 name: "mlsys-experiments"
+name_ar: "تجارب MLSys"
 description: >-
   Use when designing or auditing the evaluation of an MLSys paper, selecting representative workloads and hardware, tuning baselines symmetrically, reporting throughput, latency tails, memory, cost, and quality together, structuring ablations that attribute gains to mechanisms, and building scaling and sensitivity evidence reviewers trust.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - mlsys
   - experiments
@@ -15,10 +17,14 @@ examples:
   - Use mlsys experiments for this task
   - Help me apply mlsys experiments to my current project
 name_zh: "MLSys 实验设计"
+description_ar: "استخدمه عند تصميم أو تدقيق تقييم ورقة MLSys، باختيار أحمال عمل وعتاد تمثيليين، وضبط خطوط الأساس بشكل متماثل، والإبلاغ عن الإنتاجية وذيول الكمون والذاكرة والكلفة والجودة معًا، وهيكلة استبعادات تنسب المكاسب إلى الآليات، وبناء أدلة توسع وحساسية يثق بها المراجعون."
 description_zh: "设计或审查 MLSys 论文的评估：选有代表性的工作负载和硬件，对称调优基线，同时报告吞吐、延迟尾部分布、内存、成本和模型质量，用消融实验把增益归因到具体机制，并补齐扩展性与敏感性证据。"
 examples_zh:
   - "审稿人说我们的工作负载不具代表性，按 MLSys 的标准该怎么补实验和基线调优？"
   - "帮我把这篇 MLSys 的消融实验重新设计，让每个优化机制的增益都能单独归因"
+examples_ar:
+  - "استخدم تجارب MLSys لهذه المهمة"
+  - "ساعدني في تطبيق تجارب MLSys على مشروعي الحالي"
 ---
 
 # MLSys Experiments

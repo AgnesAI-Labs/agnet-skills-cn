@@ -1,5 +1,6 @@
 ---
 name: isms-audit-expert
+name_ar: "خبير تدقيق ISMS"
 description: >-
   Use for ISO 27001 audit work: internal or surveillance audits, Annex A control
   evidence, Statement of Applicability, nonconformities, Stage 1 and 2 prep.
@@ -10,6 +11,7 @@ license: MIT
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - isms
   - audit
@@ -18,11 +20,15 @@ examples:
   - Use isms audit expert for this task
   - Help me apply isms audit expert to my current project
 name_zh: "ISMS 内审专家"
+description_ar: "يُستخدم لأعمال تدقيق ISO 27001: التدقيق الداخلي أو الدوري، وأدلة ضوابط الملحق A، وبيان القابلية للتطبيق، وحالات عدم المطابقة، والتحضير للمرحلتين 1 و2. يخطط عمليات تدقيق قائمة على المخاطر باستخدام isms_audit_scheduler.py."
 description_zh: >-
   面向 ISO 27001 审核工作，覆盖内审与监督审核、附录 A 控制证据、适用性声明、不符合项及第一二阶段认证准备，并规划基于风险的审核计划。
 examples_zh:
   - "帮我制定下一年度 ISO 27001 基于风险的审核计划"
   - "准备监督审核需要的附录 A 控制证据和不符合项清单"
+examples_ar:
+  - "استخدم خبير تدقيق ISMS لهذه المهمة"
+  - "ساعدني في تطبيق خبير تدقيق ISMS على مشروعي الحالي"
 ---
 
 # ISMS Audit Expert

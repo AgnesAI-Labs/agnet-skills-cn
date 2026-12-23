@@ -1,5 +1,6 @@
 ---
 name: "prl-methods"
+name_ar: "منهجيات PRL"
 description: >-
   Use when deciding what methodological detail belongs in a Physical Review Letters body versus Supplemental Material, so a physicist can trust the result without the Letter becoming a long paper. Partitions methods; does not design figures or run analysis.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - prl
   - methods
@@ -15,10 +17,14 @@ examples:
   - Use prl methods for this task
   - Help me apply prl methods to my current project
 name_zh: "《Physical Review Letters》方法编排"
+description_ar: "يُستخدم عند تحديد التفاصيل المنهجية التي تنتمي إلى متن Physical Review Letters مقابل Supplemental Material، ليتمكن فيزيائي من الوثوق بالنتيجة دون أن تصبح الرسالة ورقة طويلة. يقسّم المنهجيات؛ ولا يصمم الأشكال أو يجري التحليل."
 description_zh: "决定 Physical Review Letters（PRL）稿件哪些方法细节留在正文、哪些移入补充材料：正文方法只需让同行物理学家相信核心结论，完整复现细节放到 SM，避免 Letter 写成长文。技能按信任最小原则拆分装置、样本与推导细节，不设计图表，也不运行分析。"
 examples_zh:
   - "我的 PRL 方法部分写了好几段装置和样本细节，帮我区分哪些必须留正文、哪些进补充材料"
   - "帮我把这段推导按物理评论快报的原则压缩，把证明步骤移到 SM"
+examples_ar:
+  - "استخدم منهجيات PRL لهذه المهمة"
+  - "ساعدني في تطبيق منهجيات PRL على مشروعي الحالي"
 ---
 
 # PRL Methods (prl-methods)

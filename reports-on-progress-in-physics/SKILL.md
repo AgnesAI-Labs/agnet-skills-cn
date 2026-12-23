@@ -1,5 +1,6 @@
 ---
 name: "reports-on-progress-in-physics"
+name_ar: "Reports on Progress in Physics"
 description: >-
   Use when targeting Reports on Progress in Physics (RoPP) or deciding whether a physics review manuscript fits this IOP authoritative progress-report venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - reports
   - progress
@@ -16,10 +18,14 @@ examples:
   - Use reports on progress in physics for this task
   - Help me apply reports on progress in physics to my current project
 name_zh: "《Reports on Progress in Physics》期刊匹配"
+description_ar: "يُستخدم عند الاستهداف بمجلة Reports on Progress in Physics (RoPP) أو عند تقرير ما إذا كانت مخطوطة مراجعة فيزيائية تناسب هذه الدورية التقدمية المرجعية من IOP. يرمّز ملاءمة الدورية، والتأطير، ومعيار المنهج والأدلة، وأسلوب الدورية، والفحص الرسمي لإعادة التقديم، واستدلالات الرفض المكتبي."
 description_zh: "判断物理综述稿件是否适合投 IOP 旗下的 Reports on Progress in Physics（RoPP）：该刊以特邀的权威进展综述为主，要求系统梳理一个领域的既有共识、争议焦点和前沿问题，而非发表原创结果。检查选题定位、综述深度与体例，并提示投稿复核要点。"
 examples_zh:
   - "我写的二维材料综述适不适合投 Reports on Progress in Physics？"
   - "RoPP 主要发特邀综述，我的物理进展综述该怎么定位才不会被直接拒稿？"
+examples_ar:
+  - "استخدم Reports on Progress in Physics لهذه المهمة"
+  - "ساعدني في تطبيق Reports on Progress in Physics على مشروعي الحالي"
 ---
 
 # Reports on Progress in Physics (reports-on-progress-in-physics)

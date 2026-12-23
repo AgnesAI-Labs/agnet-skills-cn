@@ -1,5 +1,6 @@
 ---
 name: "china-economic-quarterly"
+name_ar: "الاقتصاد الصيني الفصلي (经济学(季刊))"
 description: >-
   Use when targeting 《经济学(季刊)》(China Economic Quarterly, CEQ), the Peking University / CCER journal closest to international top-field economics standards in China. Apply to enforce a clean structural model or credibly identified causal design, rigorous econometric exposition, frontier-aligned framing, and CEQ formatting. Strictest on methodology among Chinese econ journals.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - china
   - economic
@@ -16,10 +18,14 @@ examples:
   - Use china economic quarterly for this task
   - Help me apply china economic quarterly to my current project
 name_zh: "《经济学(季刊)》期刊定位"
+description_ar: "تُستخدم عند استهداف 《经济学(季刊)》(China Economic Quarterly، CEQ)، مجلة جامعة بكين / CCER الأقرب لمعايير الاقتصاد الميداني الدولية العليا في الصين. تُستخدم لفرض نموذج بنيوي نظيف أو تصميم سببي موثوق التحديد، وعرض اقتصادي قياسي صارم، وتأطير محاذٍ للحدود البحثية، وتنسيق CEQ. الأشد صرامة في المنهجية بين المجلات الاقتصادية الصينية."
 description_zh: "判断稿件是否适合《经济学(季刊)》：该刊由北大 CCER 主办，是国内最贴近国际经济学主流范式、方法规范要求最严的中文刊，适合需要干净结构模型或可信因果识别、严谨计量表达和前沿框架的研究。"
 examples_zh:
   - "这篇用准实验识别政策的稿子投《经济学(季刊)》对口吗？"
   - "按《经济学(季刊)》对方法规范的要求检查我的实证设计"
+examples_ar:
+  - "استخدم الاقتصاد الصيني الفصلي (经济学(季刊)) لهذه المهمة"
+  - "ساعدني في تطبيق الاقتصاد الصيني الفصلي (经济学(季刊)) على مشروعي الحالي"
 ---
 
 # 《经济学(季刊)》投稿（china-economic-quarterly）

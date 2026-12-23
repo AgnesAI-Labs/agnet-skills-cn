@@ -1,5 +1,6 @@
 ---
 name: "fse-related-work"
+name_ar: "الأعمال ذات الصلة في ESEC/FSE"
 description: >-
   Use when positioning an ESEC/FSE submission against the software-engineering literature across ICSE, FSE, ASE, ISSTA, MSR, and the SE journals (EMSE, TSE, TOSEM), writing delta-first contrast rather than a citation catalog, keeping self-citations double-anonymous, and handling concurrent, preprint, and prior-version overlap.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - fse
   - related
@@ -16,10 +18,14 @@ examples:
   - Use fse related work for this task
   - Help me apply fse related work to my current project
 name_zh: "ACM FSE 相关工作"
+description_ar: "استخدمه عند تحديد موقع تقديم ESEC/FSE مقابل أدبيات هندسة البرمجيات عبر ICSE وFSE وASE وISSTA وMSR ومجلات هندسة البرمجيات (EMSE، TSE، TOSEM)، وكتابة تباين قائم على الفارق أولًا بدل كتالوج استشهادات، والحفاظ على الاستشهادات الذاتية مزدوجة المجهولية، والتعامل مع التداخل المتزامن والمطبوعات المسبقة والإصدارات السابقة."
 description_zh: "围绕 ICSE、FSE、ASE、ISSTA、MSR 及 EMSE、TSE、TOSEM 等软件工程文献定位投稿差异，以 delta-first 对比代替文献罗列，处理双盲自引、同期预印本和旧版本重叠。"
 examples_zh:
   - "帮我把 FSE 论文的相关工作从引用清单改写成清晰的差异对比"
   - "FSE 投稿怎么处理与前作重叠和同期预印本的说明？"
+examples_ar:
+  - "استخدم الأعمال ذات الصلة في ESEC/FSE لهذه المهمة"
+  - "ساعدني في تطبيق الأعمال ذات الصلة في ESEC/FSE على مشروعي الحالي"
 ---
 
 # FSE Related Work

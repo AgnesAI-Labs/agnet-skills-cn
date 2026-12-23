@@ -1,5 +1,6 @@
 ---
 name: "jfr-heterogeneity"
+name_ar: "عدم التجانس — 金融研究"
 description: >-
   Use when the heterogeneity analysis of a 《金融研究》 (Journal of Financial Research) manuscript is too coarse or atheoretical — to cut along finance-relevant dimensions (ownership, bank type, market segment, financing constraint, region) that the mechanism predicts, not arbitrary splits.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jfr
   - heterogeneity
@@ -15,10 +17,14 @@ examples:
   - Use jfr heterogeneity for this task
   - Help me apply jfr heterogeneity to my current project
 name_zh: "《金融研究》异质性分析"
+description_ar: "استخدمها عندما يكون تحليل عدم التجانس في مخطوطة 《金融研究》 (Journal of Financial Research) خشنًا أو غير نظري — للقطع على أبعاد ذات صلة بالتمويل (الملكية، ونوع البنك، وشريحة السوق، وقيود التمويل، والمنطقة) تتوقعها الآلية، لا تقسيمات اعتباطية."
 description_zh: "针对《金融研究》稿件的异质性分析，要求沿所有制、银行类型、融资约束、市场板块、区域等与金融机制相关的维度切分，并且切分方向要能由渠道机制事前预测，而不是随意试切。"
 examples_zh:
   - "审稿人问我这个效应在哪些企业更强，帮我按融资约束和所有制设计异质性检验"
   - "我只按东中西部做了异质性，帮我改成有金融机制预期的切分维度"
+examples_ar:
+  - "استخدم عدم التجانس — 金融研究 لهذه المهمة"
+  - "ساعدني في تطبيق عدم التجانس — 金融研究 على مشروعي الحالي"
 ---
 
 # 异质性分析（jfr-heterogeneity）

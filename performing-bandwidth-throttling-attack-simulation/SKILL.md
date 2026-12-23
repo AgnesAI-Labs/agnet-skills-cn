@@ -1,5 +1,6 @@
 ---
 name: "performing-bandwidth-throttling-attack-simulation"
+name_ar: "محاكاة هجوم خنق النطاق"
 description: >-
   'Simulate bandwidth throttling and network degradation attacks using tc, iperf3, and Scapy in authorized lab environments to test QoS controls, application resilience, and monitoring detection of traffic manipulation. Use when validating how VoIP, video, or other real-time applications and network monitoring tools respond to degraded bandwidth or slowloris-style throttling attacks. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - bandwidth
   - throttling
@@ -17,10 +19,14 @@ examples:
   - Use performing bandwidth throttling attack simulation for this task
   - Help me apply performing bandwidth throttling attack simulation to my current project
 name_zh: "带宽限速攻击模拟"
+description_ar: "حاكِ هجمات خنق النطاق وتدهور الشبكة باستخدام tc وiperf3 وScapy في مختبرات مصرّح بها لاختبار ضوابط QoS ومرونة التطبيقات واكتشاف المراقبة للتلاعب بحركة المرور. استخدمه عند التحقق من استجابة VoIP أو الفيديو أو التطبيقات الفورية الأخرى وأدوات مراقبة الشبكة لنطاق منخفض أو هجمات خنق بأسلوب slowloris."
 description_zh: "在授权实验环境中用 tc、iperf3 和 Scapy 模拟带宽限制与网络降级攻击，测试 QoS 策略、VoIP/视频等实时应用的韧性，以及网络监控工具对慢速限流和异常带宽的检测能力。"
 examples_zh:
   - "在实验室里用 tc netem 和 iperf3 模拟带宽下降，测试 VoIP 应用的抗压能力"
   - "验证我们的网络监控能不能发现 slowloris 式的带宽限速攻击"
+examples_ar:
+  - "استخدم محاكاة هجوم خنق النطاق لهذه المهمة"
+  - "ساعدني في تطبيق محاكاة هجوم خنق النطاق على مشروعي الحالي"
 ---
 # Performing Bandwidth Throttling Attack Simulation
 

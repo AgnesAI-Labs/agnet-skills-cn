@@ -1,5 +1,6 @@
 ---
 name: db-backup
+name_ar: "نسخ قواعد البيانات الاحتياطي"
 description: >-
   Sets up automated database backup, restore, and disaster recovery procedures
   for PostgreSQL, MySQL, MongoDB, and Redis. Use when you need to implement
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - database
   - backup
@@ -23,11 +25,15 @@ examples:
   - Use db backup for this task
   - Help me apply db backup to my current project
 name_zh: "数据库备份与容灾"
+description_ar: "يهيّئ إجراءات آلية لنسخ قواعد البيانات احتياطيًا واستعادتها والتعافي من الكوارث لـ PostgreSQL وMySQL وMongoDB وRedis. استخدمها عند الحاجة إلى تنفيذ جداول النسخ الاحتياطي أو الاستعادة إلى نقطة زمنية أو النسخ عبر المناطق أو التحقق من النسخ الاحتياطي أو أدلة التعافي من الكوارث. كلمات التفعيل: database backup، وpg_dump، وmysqldump، وmongodump، وdisaster recovery، وpoint-in-time recovery، وWAL archiving، وbackup rotation، وrestore database، وRTO، وRPO، وbackup verification."
 description_zh: >-
   为 PostgreSQL、MySQL、MongoDB 和 Redis 搭建自动备份、恢复与容灾流程，覆盖备份调度、时间点恢复、WAL 归档、跨区域复制、备份校验和灾难恢复手册，依据 RPO/RTO 制定策略。
 examples_zh:
   - "给 PostgreSQL 设计一套每日备份到 S3 并自动校验可恢复性的方案"
   - "帮我写一份 MySQL 误删库后的灾难恢复手册，包含恢复步骤"
+examples_ar:
+  - "استخدم نسخ قواعد البيانات الاحتياطي لهذه المهمة"
+  - "ساعدني في تطبيق نسخ قواعد البيانات الاحتياطي على مشروعي الحالي"
 ---
 
 # Database Backup

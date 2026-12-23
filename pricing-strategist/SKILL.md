@@ -1,5 +1,6 @@
 ---
 name: pricing-strategist
+name_ar: "استراتيجي التسعير"
 description: >-
   Use when choosing or revisiting pricing: seat, usage, value-based, freemium or
   hybrid, Van Westendorp willingness-to-pay analysis, or Good/Better/Best tiers.
@@ -11,6 +12,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - commercial
   - pricing
@@ -22,11 +24,15 @@ examples:
   - Use pricing strategist for this task
   - Help me apply pricing strategist to my current project
 name_zh: "定价模型与套餐设计"
+description_ar: "يُستخدم عند اختيار التسعير أو مراجعته: لكل مقعد، أو الاستخدام، أو القائم على القيمة، أو المجاني مع الميزات، أو المختلط، أو تحليل Van Westendorp للاستعداد للدفع، أو طبقات Good/Better/Best. يشغّل pricing_model_picker.py وwtp_analyzer.py وpackaging_designer.py ويعيد نطاقًا لا رقمًا واحدًا."
 description_zh: >-
   在新产品或成熟产品定价时选择订阅席位、按量、价值定价、免费增值或混合模式，用 Van Westendorp 价格敏感度分析测算付费意愿，并设计 Good/Better/Best 套餐分层，输出价格区间而非单一数字。
 examples_zh:
   - "新 SaaS 产品该用按席位还是按用量的定价模型？帮我测算价格区间"
   - "我有一份 Van Westendorp 调研数据，帮我分析客户可接受的价格范围"
+examples_ar:
+  - "استخدم استراتيجي التسعير لهذه المهمة"
+  - "ساعدني في تطبيق استراتيجي التسعير على مشروعي الحالي"
 ---
 
 # pricing-strategist

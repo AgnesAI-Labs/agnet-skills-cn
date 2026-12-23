@@ -1,17 +1,23 @@
 ---
 name: mvvm-toolkit
+name_ar: "MVVM Toolkit"
 name_zh: "MVVM Toolkit 核心"
+description_ar: "جوهر CommunityToolkit.Mvvm (MVVM Toolkit): مولّدات المصدر ([ObservableProperty]، [RelayCommand]، [NotifyPropertyChangedFor]، [NotifyCanExecuteChangedFor]، [NotifyDataErrorInfo])، والفئات الأساسية (ObservableObject / ObservableValidator / ObservableRecipient)، والأوامر (RelayCommand / AsyncRelayCommand)، والتحقق. مهارات مصاحبة: mvvm-toolkit-messenger للنشر/الاشتراك، وmvvm-toolkit-di لربط Microsoft.Extensions.DependencyInjection. يعمل عبر WPF وWinUI 3 وMAUI وUno وAvalonia."
 description: "CommunityToolkit.Mvvm (the MVVM Toolkit) core: source generators ([ObservableProperty], [RelayCommand], [NotifyPropertyChangedFor], [NotifyCanExecuteChangedFor], [NotifyDataErrorInfo]), base classes (ObservableObject / ObservableValidator / ObservableRecipient), commands (RelayCommand / AsyncRelayCommand), and validation. Companion skills: mvvm-toolkit-messenger for pub/sub, mvvm-toolkit-di for Microsoft.Extensions.DependencyInjection wiring. Works across WPF, WinUI 3, MAUI, Uno, and Avalonia."
 description_zh: "CommunityToolkit.Mvvm 核心用法：源生成器（[ObservableProperty]、[RelayCommand] 等）、基类、命令与校验，适用于 WPF、WinUI 3、MAUI、Uno、Avalonia。写 ViewModel 时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Refactor this ViewModel with [ObservableProperty]"
   - "Add validation to our form ViewModel"
 examples_zh:
   - "用 [ObservableProperty] 重构这个 ViewModel"
   - "给表单的 ViewModel 加校验"
+examples_ar:
+  - "أعد هيكلة ViewModel هذا بـ [ObservableProperty]"
+  - "أضف التحقق إلى ViewModel النموذج لدينا"
 author: GitHub
 version: 1.0.0
 tags:

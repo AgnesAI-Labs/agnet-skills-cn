@@ -1,5 +1,6 @@
 ---
 name: "ijcai-review-process"
+name_ar: "عملية مراجعة IJCAI"
 description: >-
   Use when explaining or planning around IJCAI or IJCAI-ECAI two-phase review, summary rejection, PC/SPC/AC/SAC roles, author response visibility, reviewer confidentiality, conflict-of-interest policy, ethics checks, and decision dynamics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ijcai
   - review
@@ -16,10 +18,14 @@ examples:
   - Use ijcai review process for this task
   - Help me apply ijcai review process to my current project
 name_zh: "IJCAI 审稿流程"
+description_ar: "استخدمه عند شرح مراجعة IJCAI أو IJCAI-ECAI ذات المرحلتين أو التخطيط حولها، والرفض الملخص، وأدوار PC/SPC/AC/SAC، وظهور رد المؤلف، وسرية المراجع، وسياسة تضارب المصالح، وفحوص الأخلاقيات، وديناميكيات القرار."
 description_zh: "解释 IJCAI、IJCAI-ECAI 的两阶段评审、summary rejection、PC/SPC/AC/SAC 角色分工、作者回复可见性、审稿人保密与利益冲突政策、伦理审查及录用动态，帮助安排投稿策略。"
 examples_zh:
   - "IJCAI 的两阶段评审是怎么筛选的，summary reject 一般发生在什么时候？"
   - "IJCAI 的作者回复评委会看到多少？互审义务没完成会怎样？"
+examples_ar:
+  - "استخدم عملية مراجعة IJCAI لهذه المهمة"
+  - "ساعدني في تطبيق عملية مراجعة IJCAI على مشروعي الحالي"
 ---
 
 # IJCAI Review Process

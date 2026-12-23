@@ -1,5 +1,6 @@
 ---
 name: "cjms-workflow"
+name_ar: "سير عمل CJMS"
 description: >-
   Use when deciding which cjms-* sub-skill to invoke next, or when sequencing a 《中国管理科学》 (Chinese Journal of Management Science) manuscript from topic selection through rebuttal. The key fork is 优化建模 vs 数据驱动预测 vs 金融工程实证 — three strands the journal publishes side by side. Routes — does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cjms
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use cjms workflow for this task
   - Help me apply cjms workflow to my current project
 name_zh: "《中国管理科学》项目流程"
+description_ar: "تُستخدم عند تقرير أي مهارة فرعية cjms-* تستدعيها تاليًا، أو عند تسلسل مخطوطة 《中国管理科学》(Chinese Journal of Management Science) من اختيار الموضوع حتى الرد. التفرع الرئيسي هو 优化建模 مقابل 数据驱动预测 مقابل 金融工程实证 — ثلاثة مسارات تنشرها المجلة جنبًا إلى جنب. توجّه — ولا تحل محل — المهارات المتخصصة."
 description_zh: "《中国管理科学》稿件全流程路由：先判断属于优化建模、数据驱动预测还是金融工程实证三条主线之一，再按阶段把作者导向选题、模型、算法、实验、投稿和审稿回复等对应 cjms-* 子技能。"
 examples_zh:
   - "我的稿件投中国管理科学不知道走哪条主线，帮我判断并推荐下一个子技能"
   - "模型和算例都有了，帮我按中国管理科学工作流梳理还剩哪些环节"
+examples_ar:
+  - "استخدم سير عمل CJMS لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل CJMS على مشروعي الحالي"
 ---
 
 # 《中国管理科学》工作流（cjms-workflow）

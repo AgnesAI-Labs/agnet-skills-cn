@@ -1,5 +1,6 @@
 ---
 name: "cps-workflow"
+name_ar: "سير عمل CPS"
 description: >-
   Use when starting or navigating any Comparative Political Studies (CPS) manuscript and you need the right next sub-skill, chosen by lifecycle stage and whether the paper makes a genuinely comparative claim across countries or over time. It dispatches; it does not draft content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cps
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use cps workflow for this task
   - Help me apply cps workflow to my current project
 name_zh: "《Comparative Political Studies》投稿流程"
+description_ar: "استخدمه عند البدء بمخطوطة Comparative Political Studies (CPS) أو التنقل فيها وتحتاج إلى المهارة الفرعية التالية الصحيحة، المختارة حسب مرحلة دورة الحياة وما إذا كانت الورقة تقدم ادعاءً مقارناً حقيقياً عبر البلدان أو عبر الزمن. يوزّع المهام؛ ولا يصوغ المحتوى."
 description_zh: "CPS 投稿的总入口，根据稿件生命周期阶段以及是否具备真正的跨国、次国家或跨时间比较论证，把用户分派到对应的 cps 子技能，不直接撰写内容。"
 examples_zh:
   - "我刚起笔一篇比较政治论文，CPS 的流程该从哪开始？"
   - "帮我判断这份 CPS 稿件现在卡在哪个阶段、下一步用哪个子技能"
+examples_ar:
+  - "استخدم سير عمل CPS لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل CPS على مشروعي الحالي"
 ---
 
 # CPS Workflow Router (cps-workflow)

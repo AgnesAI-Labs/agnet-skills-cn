@@ -1,5 +1,6 @@
 ---
 name: sherlock
+name_ar: "Sherlock"
 description: >-
   Search for social media accounts by username across 400+ platforms using
   Sherlock. Use when: OSINT investigations, finding online presence by username,
@@ -10,6 +11,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - osint
   - social-media
@@ -19,11 +21,15 @@ examples:
   - Use sherlock for this task
   - Help me apply sherlock to my current project
 name_zh: "Sherlock 用户名追踪"
+description_ar: "ابحث عن حسابات التواصل الاجتماعي بواسطة اسم المستخدم عبر أكثر من 400 منصة باستخدام Sherlock. استخدمه في: تحقيقات OSINT، والعثور على التواجد الإلكتروني باسم المستخدم، وتحليل البصمة الرقمية، ومراقبة العلامات التجارية عبر منصات التواصل."
 description_zh: >-
   使用 Sherlock 在 400 多个社交网络和网站上按用户名搜索账号，用于 OSINT 调查、网络足迹分析和品牌监测，结果需人工核实。
 examples_zh:
   - "用 Sherlock 查一下这个用户名在哪些社交平台上有账号"
   - "做品牌监测，看看有没有人冒用这个用户名注册账号"
+examples_ar:
+  - "استخدم Sherlock لهذه المهمة"
+  - "ساعدني في تطبيق Sherlock على مشروعي الحالي"
 ---
 
 # Sherlock

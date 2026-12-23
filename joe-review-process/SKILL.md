@@ -1,5 +1,6 @@
 ---
 name: "joe-review-process"
+name_ar: "عملية المراجعة — JoE"
 description: >-
   Use to understand and navigate the Journal of Econometrics (JoE) editorial process — single-anonymized review, editor screening before a minimum of two referees, the three submission tracks (Regular/Annals/Themed), Guest Associate Editors, and what referees of a methods paper look for.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - joe
   - review
@@ -16,10 +18,14 @@ examples:
   - Use joe review process for this task
   - Help me apply joe review process to my current project
 name_zh: "《Journal of Econometrics》审稿流程"
+description_ar: "استخدمها لفهم والتنقل في العملية التحريرية لـ Journal of Econometrics (JoE) — مراجعة أحادية التعمية، وفحص المحرر قبل محكمين اثنين على الأقل، ومسارات التقديم الثلاثة (عادي/Annals/موضوعي)، ومحررين مشاركين ضيوف، وما يبحث عنه محكمو ورقة منهجية."
 description_zh: "梳理《Journal of Econometrics》（JoE）的编辑与评审机制：单盲评审、编辑初筛后至少送两位审稿人、Regular/Annals/Themed 三类投稿通道及客座副编辑的分工，以及方法论文审稿人重点看什么。"
 examples_zh:
   - "帮我梳理 JoE 的单盲评审流程，以及 Regular、Annals 和 Themed 三类投稿通道怎么选"
   - "投 Journal of Econometrics 前想知道编辑初筛后送几位审稿人、由谁做最终决定"
+examples_ar:
+  - "استخدم عملية المراجعة — JoE لهذه المهمة"
+  - "ساعدني في تطبيق عملية المراجعة — JoE على مشروعي الحالي"
 ---
 
 # Review Process (joe-review-process)

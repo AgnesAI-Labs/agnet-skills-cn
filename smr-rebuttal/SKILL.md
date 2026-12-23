@@ -1,5 +1,6 @@
 ---
 name: "smr-rebuttal"
+name_ar: "الرد على المحكّمين في SMR"
 description: >-
   Use when responding to a Sociological Methods & Research (SMR) decision letter — drafting the point-by-point response and revision plan for properties, simulations, the empirical illustration, software, and exposition under SMR's verbatim-comment response format. Plans the response; does not run new analyses itself.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - smr
   - rebuttal
@@ -15,10 +17,14 @@ examples:
   - Use smr rebuttal for this task
   - Help me apply smr rebuttal to my current project
 name_zh: "《Sociological Methods & Research》审稿回复"
+description_ar: "استخدمه عند الرد على خطاب قرار Sociological Methods & Research (SMR) — صياغة الرد نقطةً بنقطة وخطة تنقيح للخصائص والمحاكاة والتوضيح التجريبي والبرمجيات والعرض وفق صيغة الرد بالتعليقات الحرفية لدى SMR. يخطط للرد؛ ولا ينفّذ تحليلات جديدة بنفسه."
 description_zh: "回应 SMR 决定信，按该刊逐字复制审稿意见并在下方作答的格式撰写逐条回复与修改计划，针对性质推导、模拟、实证示例、软件和论述分别给出可核查的改动；不代替新分析。"
 examples_zh:
   - "收到 SMR 审稿意见，帮我按逐字引用的格式写回复信"
   - "SMR 审稿人要求补模拟和推导，帮我规划每条意见对应哪些修订"
+examples_ar:
+  - "استخدم الرد على المحكّمين في SMR لهذه المهمة"
+  - "ساعدني في تطبيق الرد على المحكّمين في SMR على مشروعي الحالي"
 ---
 
 # SMR Rebuttal

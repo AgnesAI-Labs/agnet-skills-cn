@@ -1,5 +1,6 @@
 ---
 name: "operations-research"
+name_ar: "بحوث العمليات"
 description: >-
   Use when targeting Operations Research (OR) or deciding whether an optimization / stochastic-models / queueing / applied-mathematical-modeling manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - operations
   - research
@@ -15,10 +17,14 @@ examples:
   - Use operations research for this task
   - Help me apply operations research to my current project
 name_zh: "《Operations Research》期刊匹配"
+description_ar: "استخدمه عند استهداف Operations Research (OR) أو تقرير ما إذا كانت مخطوطة تحسين أو نماذج عشوائية أو صفوف انتظار أو نمذجة رياضية تطبيقية تناسب هذه الجهة. يتضمن مدى ملاءمة الدورية والتأطير ومعيار المنهجية والأدلة وأسلوب الدورية وإعادة الفحص الرسمي عند الإرسال وتقنيات الرفض المكتبي."
 description_zh: "优化、随机模型、排队论或应用数学建模稿件投 INFORMS 方法论旗舰刊 Operations Research 的适配评估：该刊看重运筹学方法本身的深度、正确性与重要性，而非单纯应用；技能检查选题契合、框定、方法与证据门槛、写作风格和初筛风险。"
 examples_zh:
   - "我的排队论论文适合投 Operations Research 还是应用型运筹期刊？"
   - "按 Operations Research 的标准看看我的数学模型贡献够不够分量"
+examples_ar:
+  - "استخدم بحوث العمليات لهذه المهمة"
+  - "ساعدني في تطبيق بحوث العمليات على مشروعي الحالي"
 ---
 
 # Operations Research (operations-research)

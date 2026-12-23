@@ -1,5 +1,6 @@
 ---
 name: "finance-and-trade-economics"
+name_ar: "اقتصاد المالية والتجارة (Finance and Trade Economics)"
 description: >-
   Use when targeting 《财贸经济》(Finance and Trade Economics — 中国社会科学院主管、财经战略研究院主办的月刊, 2016 年起仅网络在线投稿) or deciding whether a public-finance/tax/trade-circulation manuscript fits this venue. Encodes the journal's online-only submission, 匿名正文/顺序编码制 house style, official re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - finance
   - trade
@@ -16,10 +18,14 @@ examples:
   - Use finance and trade economics for this task
   - Help me apply finance and trade economics to my current project
 name_zh: "《财贸经济》期刊定位"
+description_ar: "يُستخدم عند استهداف مجلة«اقتصاد المالية والتجارة»(Finance and Trade Economics — مجلة شهرية تشرف عليها الأكاديمية الصينية للعلوم الاجتماعية وتنشرها أكاديمية الإستراتيجية المالية والاقتصادية، وتقبل التقديم الإلكتروني فقط منذ 2016) أو عند تقرير مدى ملاءمة مخطوطة في المالية العامة أو الضرائب أو التجارة والتداول لهذه المجلة. يوثّق التقديم الإلكتروني فقط، وأسلوب النص المجهول ونظام الترقيم التسلسلي، والتحقق الرسمي، وقواعد الرفض المكتبي."
 description_zh: "面向《财贸经济》的选刊定位与改写指导：判断财政税收、地方债、国内贸易流通与开放贸易稿件是否契合这本中国社科院财经战略研究院主办的月刊，并提示仅网络投稿、正文匿名、题名 20 字以内与顺序编码制等要求。"
 examples_zh:
   - "我的地方债与消费流通论文适合投《财贸经济》吗？"
   - "帮我把这篇贸易政策稿件改写成符合《财贸经济》匿名投稿要求的版本"
+examples_ar:
+  - "استخدم اقتصاد المالية والتجارة (Finance and Trade Economics) لهذه المهمة"
+  - "ساعدني في تطبيق اقتصاد المالية والتجارة (Finance and Trade Economics) على مشروعي الحالي"
 ---
 
 # 《财贸经济》投稿（finance-and-trade-economics）

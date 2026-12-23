@@ -1,5 +1,6 @@
 ---
 name: "configuring-hsm-for-key-storage"
+name_ar: "تهيئة HSM لتخزين المفاتيح"
 description: >-
   Configures Hardware Security Modules for cryptographic key storage using the PKCS#11 standard interface, covering key generation, signing, encryption, and key management on physical HSMs and SoftHSM2 for development. Use when protecting cryptographic keys so they never leave a hardened device boundary, or when building and testing PKCS#11-based key management workflows.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - hsm
   - key
@@ -16,10 +18,14 @@ examples:
   - Use configuring hsm for key storage for this task
   - Help me apply configuring hsm for key storage to my current project
 name_zh: "HSM 密钥存储配置"
+description_ar: "يكوّن وحدات الأمان العتادية (HSM) لتخزين مفاتيح التشفير باستخدام الواجهة المعيارية PKCS#11، ويغطي توليد المفاتيح والتوقيع والتشفير وإدارة المفاتيح على وحدات HSM الفعلية وSoftHSM2 للتطوير. استخدمه عند حماية مفاتيح التشفير بحيث لا تغادر حدود جهاز محصّن أبداً، أو عند بناء واختبار تدفقات إدارة مفاتيح قائمة على PKCS#11."
 description_zh: "通过 PKCS#11 标准接口配置硬件安全模块进行密钥存储，覆盖物理 HSM 和开发用 SoftHSM2 上的密钥生成、签名、加密和密钥管理，保证密钥不离开加固设备边界。"
 examples_zh:
   - "帮我配置 SoftHSM2 作为开发环境 PKCS#11 提供方，并实现密钥生成和签名流程"
   - "怎么用 PKCS#11 把签名密钥放进 HSM，让应用只通过句柄完成签名和解密"
+examples_ar:
+  - "استخدم تهيئة HSM لتخزين المفاتيح لهذه المهمة"
+  - "ساعدني في تطبيق تهيئة HSM لتخزين المفاتيح على مشروعي الحالي"
 ---
 # Configuring HSM for Key Storage
 

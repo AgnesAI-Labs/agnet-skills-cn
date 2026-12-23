@@ -1,5 +1,6 @@
 ---
 name: "revacc-workflow"
+name_ar: "RAST — سير العمل"
 description: >-
   Use when deciding which revacc-* sub-skill to invoke next, or when sequencing manuscript work from topic selection through rebuttal for a Review of Accounting Studies (RAST) submission. Routes — it does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - revacc
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use revacc workflow for this task
   - Help me apply revacc workflow to my current project
 name_zh: "《Review of Accounting Studies》项目流程"
+description_ar: "يُستخدم عند تحديد أي مهارة فرعية revacc-* يجب استدعاؤها تاليًا، أو عند ترتيب عمل المخطوطة من اختيار الموضوع حتى الرد على المحكمين لإرسال إلى Review of Accounting Studies (RAST). يوجّه المهارات المتخصصة دون أن يحل محلها."
 description_zh: "为《Review of Accounting Studies》（RAST）投稿梳理全流程，判断选题定位、写作、图表、投稿到审稿回复各阶段该调用哪个 revacc 子技能。适合不确定下一步该做什么，或需要安排整篇稿件推进顺序时使用。"
 examples_zh:
   - "我准备投 RAST，现在该从哪个环节开始？"
   - "这篇会计稿子写到一半卡住了，帮我按 RAST 的流程排一下下一步"
+examples_ar:
+  - "استخدم RAST — سير العمل لهذه المهمة"
+  - "ساعدني في تطبيق RAST — سير العمل على مشروعي الحالي"
 ---
 
 # RAST Workflow Router (revacc-workflow)

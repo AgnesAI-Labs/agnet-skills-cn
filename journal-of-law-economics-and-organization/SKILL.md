@@ -1,5 +1,6 @@
 ---
 name: "journal-of-law-economics-and-organization"
+name_ar: "دليل التقديم إلى مجلة القانون والاقتصاد والتنظيم (JLEO)"
 description: >-
   Use when targeting Journal of Law, Economics, and Organization (JLEO) or deciding whether a manuscript at the intersection of law, economics, and organization fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - law
@@ -17,10 +19,14 @@ examples:
   - Use journal of law economics and organization for this task
   - Help me apply journal of law economics and organization to my current project
 name_zh: "《Journal of Law, Economics, and Organization》期刊匹配"
+description_ar: "استخدم هذه المهارة عند استهداف مجلة القانون والاقتصاد والتنظيم (JLEO) أو عند تحديد ما إذا كانت مخطوطة في تقاطع القانون والاقتصاد والتنظيم تناسب هذه المجلة. تضمّن ملاءمة المجلة، وصياغة الإطار، ومعيار المنهج والأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، ومبادئ الرفض المكتبي."
 description_zh: "判断法律、经济与组织交叉领域稿件是否契合 Journal of Law, Economics, and Organization，覆盖实证政治理论、合同与制度经济学、组织经济学，强调法律规则、政治制度与组织安排如何塑造行为，并提示框定与投稿检查。"
 examples_zh:
   - "这篇合同不完全性与组织设计的稿子适合投 JLEO 吗？"
   - "投 JLEO 前看看法律、经济与组织三者的交叉贡献是否立得住"
+examples_ar:
+  - "استخدم دليل التقديم إلى مجلة القانون والاقتصاد والتنظيم (JLEO) لهذه المهمة"
+  - "ساعدني في تطبيق دليل التقديم إلى مجلة القانون والاقتصاد والتنظيم (JLEO) على مشروعي الحالي"
 ---
 
 # Journal of Law, Economics, and Organization (journal-of-law-economics-and-organization)

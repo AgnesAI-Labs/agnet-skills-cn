@@ -1,5 +1,6 @@
 ---
 name: "ssi-artifact-evaluation"
+name_ar: "تقييم المخرجات في SSI"
 description: >-
   当为《中国科学：信息科学》(Scientia Sinica Informationis, SSI) 稿件准备代码与数据可用性材料、需要判断本刊是否设有独立"制品评审/Artifact Evaluation"环节及如何据实处理时调用。本刊作为中文信息科学综合旗舰，并未采用英文会议式的独立制品徽章流程（现状：待核实/以官网当期为准），本技能说明如何在没有强制徽章制度的前提下，主动提供可用、可查、可复现的代码与数据，撰写诚实的可用性声明，并与英文姊妹刊 Science China Information Sciences 的开放科学要求对照。适用于计算机、控制、通信、微电子等各子学科稿件。
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ssi
   - artifact
@@ -16,10 +18,14 @@ examples:
   - Use ssi artifact evaluation for this task
   - Help me apply ssi artifact evaluation to my current project
 name_zh: "《中国科学：信息科学》代码与数据可用性"
+description_ar: "يُستدعى عند إعداد مواد توافر الشيفرة والبيانات لمخطوطة في 《中国科学：信息科学》(Scientia Sinica Informationis, SSI)، أو عند الحاجة إلى تقرير ما إذا كانت المجلة تشغّل مسار تقييم مخرجات مستقلًا وكيفية التعامل معه بصدق. بصفتها المنشور الصيني الرائد الشامل في علوم المعلومات، لا تتبنى المجلة عملية شارات تقييم مخرجات مستقلة على غرار المؤتمرات الإنجليزية (الحالة: قيد التحقق/يُرجَع إلى الموقع الرسمي الحالي)، وتشرح هذه المهارة كيفية تقديم شيفرة وبيانات قابلة للاستخدام والفحص وإعادة الإنتاج طوعًا في غياب نظام شارات إلزامي، وكتابة بيان توافر صادق، ومقارنته بمتطلبات العلم المفتوح في المجلة الشقيقة الإنجليزية Science China Information Sciences. تنطبق على مخطوطات علوم الحاسوب والتحكم والاتصالات والإلكترونيات الدقيقة وغيرها من التخصصات الفرعية."
 description_zh: "为《中国科学：信息科学》（SSI）稿件主动准备可用的代码与数据：说明该刊并无英文会议式的独立制品徽章评审，指导撰写诚实的可用性声明、做可复现材料，并与英文姊妹刊 Science China Information Sciences 的开放科学要求对照。"
 examples_zh:
   - "投《中国科学：信息科学》要不要做制品评审？先帮我把代码和数据的可用性声明写好"
   - "这篇 SSI 稿件的代码仓库和复现说明该怎么整理，才符合开放科学要求"
+examples_ar:
+  - "استخدم تقييم المخرجات في SSI لهذه المهمة"
+  - "ساعدني في تطبيق تقييم المخرجات في SSI على مشروعي الحالي"
 ---
 
 # 《中国科学：信息科学》代码与数据可用性（Artifact Evaluation）

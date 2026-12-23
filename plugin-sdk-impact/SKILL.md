@@ -1,17 +1,23 @@
 ---
 name: plugin-sdk-impact
+name_ar: "أثر Plugin SDK"
 name_zh: "Plugin SDK 影响面"
+description_ar: "عدّ مستهلكي Plugin SDK عبر إصدارات ClawHub الحية وإضافات OpenClaw المضمّنة قبل الإهمال أو الإزالة أو تغييرات السلوك؛ يدعم عوامل تصفية تواريخ الإصدار العامة."
 description: Count Plugin SDK consumers across live ClawHub releases and bundled OpenClaw plugins before deprecation, removal, or behavior changes; supports public release-date filters.
 description_zh: "在废弃、移除或变更行为前，统计 Plugin SDK 在 ClawHub 线上发布与 OpenClaw 内置插件（含未上架者）中的消费方数量，支持按公开发布日期过滤；静态使用只证明依赖关系，不证明运行时可靠性。评估 SDK 变更影响时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Count consumers before deprecating this API"
   - "Which plugins use the removed event?"
 examples_zh:
   - "废弃这个 API 前先数一下有多少消费方"
   - "哪些插件在用被移除的事件？"
+examples_ar:
+  - "عدّ المستهلكين قبل إهمال هذه API"
+  - "أي الإضافات تستخدم الحدث المحذوف؟"
 author: OpenClaw
 version: 1.0.0
 tags:

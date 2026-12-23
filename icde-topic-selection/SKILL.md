@@ -1,5 +1,6 @@
 ---
 name: "icde-topic-selection"
+name_ar: "اختيار موضوع ICDE"
 description: >-
   Use when deciding whether a project is a strong IEEE ICDE fit, routing among the three database venues from ICDE's seat (SIGMOD's quarterly rounds vs PVLDB's monthly deadlines vs ICDE's two rounds), choosing ICDE research vs industry track, applying the data-management-primitive test, and comparing with TKDE, EDBT, or systems venues.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - icde
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use icde topic selection for this task
   - Help me apply icde topic selection to my current project
 name_zh: "ICDE 选题定位"
+description_ar: "استخدمه عند تحديد ما إذا كان المشروع ملاءمة قوية لـ IEEE ICDE، والتوجيه بين منصات قواعد البيانات الثلاث من مقعد ICDE (جولات SIGMOD الفصلية مقابل مواعيد PVLDB الشهرية مقابل جولتي ICDE)، واختيار مسار ICDE للأبحاث مقابل الصناعة، وتطبيق اختبار البدائية الأساسية لإدارة البيانات، والمقارنة مع TKDE أو EDBT أو منصات الأنظمة."
 description_zh: "从 ICDE 的视角判断项目是否合适：在 SIGMOD 的季度轮次、PVLDB 的月度截止与 ICDE 的两轮之间做选择，区分研究赛道与工业赛道，用数据管理原语检验贡献，并与 TKDE、EDBT 或系统会议比较。"
 examples_zh:
   - "我的数据管理系统论文该投 ICDE、SIGMOD 还是 PVLDB？"
   - "我的工作偏工程落地，ICDE 的研究赛道和工业赛道哪个更合适？"
+examples_ar:
+  - "استخدم اختيار موضوع ICDE لهذه المهمة"
+  - "ساعدني في تطبيق اختيار موضوع ICDE على مشروعي الحالي"
 ---
 
 # ICDE Topic Selection

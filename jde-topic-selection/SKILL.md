@@ -1,5 +1,6 @@
 ---
 name: "jde-topic-selection"
+name_ar: "اختيار الموضوع — JDE"
 description: >-
   Use when judging whether a research question fits the Journal of Development Economics (JDE) — a first-order question about low- and middle-income economies and the process of economic development. Tests topic fit before identification or drafting begins.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jde
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use jde topic selection for this task
   - Help me apply jde topic selection to my current project
 name_zh: "《Journal of Development Economics》选题定位"
+description_ar: "استخدمها عند الحكم على مدى ملاءمة سؤال بحثي لـ Journal of Development Economics (JDE) — سؤال من الدرجة الأولى عن اقتصادات الدخل المنخفض والمتوسط وعملية التنمية الاقتصادية. تختبر ملاءمة الموضوع قبل بدء التحديد أو الصياغة."
 description_zh: "判断研究问题是否属于 Journal of Development Economics 关心的一流发展经济学议题：中低收入经济体和经济发展过程，在识别和写作之前先检验选题契合度。"
 examples_zh:
   - "这个关于农村信贷可得性的选题够不够得上 Journal of Development Economics 的核心问题？"
   - "帮我判断这个题目适合投 JDE 还是普通劳动经济学期刊"
+examples_ar:
+  - "استخدم اختيار الموضوع — JDE لهذه المهمة"
+  - "ساعدني في تطبيق اختيار الموضوع — JDE على مشروعي الحالي"
 ---
 
 # Topic Selection (jde-topic-selection)

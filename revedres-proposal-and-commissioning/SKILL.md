@@ -1,5 +1,6 @@
 ---
 name: "revedres-proposal-and-commissioning"
+name_ar: "RER — البروتوكول والتكليف"
 description: >-
   Use when writing the protocol, fixing scope and eligibility, and (where applicable) preregistering a systematic review or meta-analysis before searching, for a Review of Educational Research (RER) manuscript. Produces the a-priori plan; it does not run the search (revedres-literature-synthesis) or impose the conceptual spine (revedres-organizing-framework).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - revedres
   - proposal
@@ -16,10 +18,14 @@ examples:
   - Use revedres proposal and commissioning for this task
   - Help me apply revedres proposal and commissioning to my current project
 name_zh: "《Review of Educational Research》方案与预注册"
+description_ar: "يُستخدم عند كتابة البروتوكول وتثبيت النطاق والأهلية و(حيث ينطبق) التسجيل المسبق لمراجعة منهجية أو تحليل ميتا قبل البحث لمخطوطة Review of Educational Research (RER). ينتج الخطة المسبقة؛ ولا يجري البحث (revedres-literature-synthesis) ولا يفرض العمود الفقري المفاهيمي (revedres-organizing-framework)."
 description_zh: "在检索前为《Review of Educational Research》（RER）系统综述或元分析锁定研究范围、纳入排除标准与先验方案，并指导完成 PROSPERO 或 OSF 预注册。"
 examples_zh:
   - "帮我写 RER 综述的协议和纳入排除标准，并准备 PROSPERO 预注册"
   - "审稿人问纳入标准是不是看完结果才定的，帮我补一份先验方案"
+examples_ar:
+  - "استخدم RER — البروتوكول والتكليف لهذه المهمة"
+  - "ساعدني في تطبيق RER — البروتوكول والتكليف على مشروعي الحالي"
 ---
 
 # Protocol & Preregistration (revedres-proposal-and-commissioning)

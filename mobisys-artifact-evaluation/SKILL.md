@@ -1,5 +1,6 @@
 ---
 name: "mobisys-artifact-evaluation"
+name_ar: "تقييم قطع MobiSys"
 description: >-
   Use when packaging a MobiSys artifact for the Artifact Evaluation Committee — choosing among the three independent ACM badges (Available, Evaluated–Functional, Results Reproduced), building the workflow scripts the single-blind AEC runs on its own machines, and providing a hardware-optional path for evaluators who lack the exact phone, wearable, or board.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - mobisys
   - artifact
@@ -16,10 +18,14 @@ examples:
   - Use mobisys artifact evaluation for this task
   - Help me apply mobisys artifact evaluation to my current project
 name_zh: "MobiSys 产物评估"
+description_ar: "استخدمه عند تجميع قطعة أثرية لـ MobiSys للجنة تقييم القطع الأثرية — الاختيار بين شارات ACM المستقلة الثلاث (Available، Evaluated–Functional، Results Reproduced)، وبناء نصوص سير العمل التي تشغّلها AEC أحادية التعمية على أجهزتها، وتوفير مسار اختياري العتاد للمقيّمين الذين يفتقدون الهاتف أو الجهاز القابل للارتداء أو اللوحة المحددة."
 description_zh: "按 MobiSys 产物评估委员会的要求打包 artifact：在三枚独立 ACM 徽章（Available、Evaluated-Functional、Results Reproduced）中选择目标，编写单盲 AEC 能在自己的机器上运行的工作流脚本，并为缺少同款手机、可穿戴设备或板卡的评审提供替代路径。"
 examples_zh:
   - "MobiSys 录用了，帮我写一套 artifact evaluation 能在自己机器上跑的 workflow 脚本"
   - "评审没有我们用的那块开发板，帮我设计一个不依赖特定硬件的 artifact 复现路径"
+examples_ar:
+  - "استخدم تقييم قطع MobiSys لهذه المهمة"
+  - "ساعدني في تطبيق تقييم قطع MobiSys على مشروعي الحالي"
 ---
 
 # MobiSys Artifact Evaluation

@@ -1,5 +1,6 @@
 ---
 name: "pnas-rebuttal"
+name_ar: "رد المراجعة في PNAS"
 description: >-
   Use after PNAS reviews arrive to triage the decision, prioritize experiments, and draft a point-by-point response that is respectful, evidence-led, and honest about limits. Do not run before the main text is actually revised.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - pnas
   - rebuttal
@@ -15,10 +17,14 @@ examples:
   - Use pnas rebuttal for this task
   - Help me apply pnas rebuttal to my current project
 name_zh: "《Proceedings of the National Academy of Sciences》审稿回复"
+description_ar: "استخدمه بعد وصول مراجعات PNAS لفرز القرار، وترتيب أولويات التجارب، وصياغة رد نقطة بنقطة محترم وقائم على الأدلة وصادق بشأن القيود. لا تشغّله قبل أن يُراجع النص الرئيسي فعلاً."
 description_zh: "PNAS 审稿意见到达后，梳理决定、排定补做实验的优先级，并起草尊重、以证据为先且坦诚交代局限的逐条回复，应在正文实际修改后再写。"
 examples_zh:
   - "PNAS 审稿意见回来了，帮我制定回复策略并排一下该补哪些实验"
   - "帮我起草 PNAS 的逐条审稿回复，语气要尊重并诚实说明局限"
+examples_ar:
+  - "استخدم رد المراجعة في PNAS لهذه المهمة"
+  - "ساعدني في تطبيق رد المراجعة في PNAS على مشروعي الحالي"
 ---
 
 # Reviewer Rebuttal (pnas-rebuttal)

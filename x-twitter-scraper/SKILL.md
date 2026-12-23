@@ -1,17 +1,23 @@
 ---
 name: x-twitter-scraper
+name_ar: "استخراج بيانات X/Twitter"
 name_zh: "X 数据采集集成"
+description_ar: "بناء سير عمل GitHub Copilot مع Xquik X API SDKs، ونقاط نهاية REST، وتشغيلات Apify Actor المستضافة، وأدوات MCP، وتثبيت إضافة TweetClaw لـ OpenClaw، وwebhooks الموقعة، والبحث في التغريدات، والبحث عن المستخدمين، وتصدير المتابعين، وإجراءات الوسائط، وأتمتة الوكلاء."
 description: Build GitHub Copilot workflows with Xquik X API SDKs, REST endpoints, hosted Apify Actor runs, MCP tools, TweetClaw OpenClaw plugin installs, signed webhooks, tweet search, user lookup, follower exports, media actions, and agent automation.
 description_zh: "用 Xquik SDK 为应用、脚本、数据管道或 AI 代理工作流集成 X 数据能力：REST 端点、Apify 托管运行、MCP 工具、TweetClaw 插件、签名 webhook、推文搜索、用户查询与粉丝导出。"
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
+category_name_ar: "إنتاجية المكتب"
 examples:
   - "Search tweets and export followers"
   - "Integrate the scraper into our pipeline"
 examples_zh:
   - "搜推文并导出粉丝列表"
   - "把采集能力接进我们的管道"
+examples_ar:
+  - "ابحث في التغريدات وصدّر المتابعين"
+  - "ادمج أداة الاستخراج في خط أنابيبنا"
 author: GitHub
 version: 1.0.0
 tags:

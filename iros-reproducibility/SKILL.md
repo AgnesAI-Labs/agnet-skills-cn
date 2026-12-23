@@ -1,5 +1,6 @@
 ---
 name: "iros-reproducibility"
+name_ar: "قابلية استنساخ IROS"
 description: >-
   Use when strengthening IROS reproducibility evidence — splitting rerunnable claims from auditable-only real-robot claims, the hardware specification ledger, calibration and parameter disclosure, log capture discipline, honest code/data availability statements, and sim-to-real accounting, all inside a page budget with no supplementary PDF.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - iros
   - reproducibility
@@ -15,10 +17,14 @@ examples:
   - Use iros reproducibility for this task
   - Help me apply iros reproducibility to my current project
 name_zh: "IROS 可复现性"
+description_ar: "استخدم عند تقوية أدلة قابلية استنساخ IROS — فصل الادعاءات القابلة لإعادة التشغيل عن ادعاءات الروبوت الحقيقي القابلة للتدقيق فقط، وسجل مواصفات العتاد، والمعايرة والإفصاح عن المعلمات، وضبط التقاط السجلات، وبيانات صدق إتاحة الكود/البيانات، ومحاسبة المحاكاة إلى الواقع، وكل ذلك ضمن ميزانية صفحات دون ملف PDF تكميلي."
 description_zh: "提升 IROS 可复现性证据：把主张拆成可重跑（代码或仿真）与只能核查（日志和硬件规格）两类，整理硬件规格清单、标定与参数披露、日志记录规范、诚实的代码数据可用性声明以及仿真与真机差异核算，并适应无补充 PDF 的页数限制。"
 examples_zh:
   - "帮我给 IROS 论文的每条结论标注是可重跑还是只能靠日志核查"
   - "论文没有补充材料，硬件参数和标定细节该怎么塞进正文？"
+examples_ar:
+  - "استخدم قابلية استنساخ IROS لهذه المهمة"
+  - "ساعدني في تطبيق قابلية استنساخ IROS على مشروعي الحالي"
 ---
 
 # IROS Reproducibility

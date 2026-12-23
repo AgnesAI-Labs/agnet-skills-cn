@@ -1,17 +1,23 @@
 ---
 name: java-add-graalvm-native-image-support
+name_ar: "دعم GraalVM Native Image في Java"
 name_zh: "GraalVM 原生镜像接入"
+description_ar: "مهارة GraalVM Native Image لـ Spring Boot وMicronaut وJava العادي: تكتشف أداة البناء والإطار، وتضيف دعم الصورة الأصلية، وتبني الملف التنفيذي، وتحلل الأخطاء، وتكرر حتى ينجح البناء الأصلي ويجري الملف الثنائي بشكل صحيح. لمشاريع Quarkus تقوم فقط بالتوجيه إلى مهارة quarkus-native-and-container."
 description: "GraalVM Native Image skill for Spring Boot, Micronaut and plain Java: detects the build tool and framework, adds native image support, builds the executable, analyzes errors, and iterates until the native build succeeds and the binary runs correctly. For Quarkus projects it only dispatches to the quarkus-native-and-container skill."
 description_zh: "给 Java 项目（Spring Boot、Micronaut 或普通 Java）添加 GraalVM Native Image 支持：识别构建工具与框架、加配置、构建、分析报错并迭代到原生构建成功且二进制可正确运行。Quarkus 项目只做转派。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 examples:
   - "Add native image support to our Spring Boot app"
   - "Build a native executable and fix the errors"
 examples_zh:
   - "给我们的 Spring Boot 应用加原生镜像支持"
   - "打一个原生可执行文件并修掉报错"
+examples_ar:
+  - "أضف دعم native image إلى تطبيق Spring Boot لدينا"
+  - "ابنِ ملفًا تنفيذيًا أصليًا وأصلح الأخطاء"
 author: GitHub
 version: 1.0.0
 tags:

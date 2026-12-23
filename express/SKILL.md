@@ -1,5 +1,6 @@
 ---
 name: express
+name_ar: "إطار Express"
 description: >-
   Express is the minimal web framework for Node.js: routes, middleware, a Router
   for grouping endpoints, and helpers like res.json. Use when a user asks to
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - nodejs
   - express
@@ -23,11 +25,15 @@ examples:
   - Use express for this task
   - Help me apply express to my current project
 name_zh: "Express Web 框架"
+description_ar: "Express هو إطار الويب الأدنى لـ Node.js: مسارات ووسيط وراوتر لتجميع النقاط ودوال مساعدة مثل res.json. يُستخدم عندما يطلب المستخدم «بناء REST API باستخدام Express» أو «إضافة مسار أو وسيط» أو «تحليل أجسام JSON» أو «معالجة الأخطاء في Express» أو «تقديم ملفات ثابتة» أو «كتابة مسار شامل» أو «الترقية من Express 4 إلى 5». يستهدف Express 5 حيث تصل أخطاء المعالجات غير المتزامنة إلى وسيط الأخطاء وتغيرت أنماط المسارات."
 description_zh: >-
   使用 Express 5 构建 Node.js Web 服务和 REST API，涵盖路由、中间件、Router、错误处理、静态文件及从 Express 4 升级的破坏性变更。
 examples_zh:
   - "用 Express 5 写一个带 JSON 校验和统一错误处理的 REST API"
   - "帮我从 Express 4 升级到 5，修复通配路由和可选参数写法"
+examples_ar:
+  - "استخدم إطار Express لهذه المهمة"
+  - "ساعدني في تطبيق إطار Express على مشروعي الحالي"
 ---
 
 # Express — minimal web framework for Node.js

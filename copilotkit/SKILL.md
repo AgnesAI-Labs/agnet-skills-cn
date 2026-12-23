@@ -1,5 +1,6 @@
 ---
 name: copilotkit
+name_ar: "CopilotKit"
 description: >-
   CopilotKit is an open-source framework for putting AI agents inside React
   apps: a chat sidebar or popup, tools the agent can call in the browser or on
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - copilotkit
   - react
@@ -24,11 +26,15 @@ examples:
   - Use copilotkit for this task
   - Help me apply copilotkit to my current project
 name_zh: "CopilotKit 应用内 AI 助手"
+description_ar: "CopilotKit إطار مفتوح المصدر لوضع وكلاء الذكاء الاصطناعي داخل تطبيقات React: شريط دردشة جانبي أو منبثق، وأدوات يمكن للوكيل استدعاؤها في المتصفح أو على الخادم، وحالة تطبيق مشتركة مع الوكيل، وموافقات بإنسان في الحلقة. استخدمه عندما يطلب مستخدم إضافة مساعد ذكاء اصطناعي أو شريط دردشة إلى تطبيق React أو Next.js، أو السماح لوكيل بقراءة حالة التطبيق أو إطلاق إجراءات واجهة المستخدم، أو توصيل LangGraph أو وكيل AG-UI آخر بواجهة أمامية، أو الترحيل من كود CopilotKit v1 ‏(useCopilotAction، useCopilotReadable، OpenAIAdapter) إلى واجهة v2 API."
 description_zh: >-
   CopilotKit 是开源框架，用于在 React 应用中嵌入 AI 智能体：聊天侧边栏或弹窗、浏览器端与服务端工具调用、共享应用状态和人工审批，可接入 LangGraph 等 AG-UI 智能体，并支持从 v1 迁移到 v2 API。
 examples_zh:
   - "给这个 Next.js 应用加一个能读取当前页面数据并创建任务的 CopilotKit 聊天侧边栏"
   - "帮我把 CopilotKit v1 的 useCopilotAction 代码迁移到 v2 API"
+examples_ar:
+  - "استخدم CopilotKit لهذه المهمة"
+  - "ساعدني في تطبيق CopilotKit على مشروعي الحالي"
 ---
 
 # CopilotKit — In-App AI Copilots for React

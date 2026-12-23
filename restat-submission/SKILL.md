@@ -1,5 +1,6 @@
 ---
 name: "restat-submission"
+name_ar: "التقديم (REStat)"
 description: >-
   Use when running the final pre-submission preflight for The Review of Economics and Statistics (REStat) via Editorial Express — format rules, abstract limit, online-appendix cap, article categories, submission fee, the proprietary-data fee hold, and house style. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - restat
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use restat submission for this task
   - Help me apply restat submission to my current project
 name_zh: "《The Review of Economics and Statistics》投稿检查"
+description_ar: "يُستخدم لإجراء الفحص النهائي قبل التقديم إلى The Review of Economics and Statistics (REStat) عبر Editorial Express — قواعد التنسيق، وحد الملخص، وسقف الملحق الإلكتروني، وفئات المقالات، ورسوم التقديم، وتجميد رسوم البيانات الاحتكارية، وأسلوب الدورية. فحوصات نهائية؛ لا يصوغ المحتوى."
 description_zh: "通过 Editorial Express 投《The Review of Economics and Statistics》（REStat）前的最后核查：核对 PDF 双倍行距 12 磅格式、摘要字数限制、在线附录页数上限、文章类别、投稿费以及使用专有数据时的费用暂缓规定和体例要求。不代写内容。"
 examples_zh:
   - "明天要在 Editorial Express 投 REStat，帮我检查格式、摘要和在线附录页数"
   - "REStat 对使用专有数据的投稿费有什么特殊规定？帮我核对投稿清单"
+examples_ar:
+  - "استخدم التقديم (REStat) لهذه المهمة"
+  - "ساعدني في تطبيق التقديم (REStat) على مشروعي الحالي"
 ---
 
 # Submission Preflight (restat-submission)

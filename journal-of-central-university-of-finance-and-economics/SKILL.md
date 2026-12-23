@@ -1,5 +1,6 @@
 ---
 name: "journal-of-central-university-of-finance-and-economics"
+name_ar: "مجلة جامعة وسط المالية والاقتصاد"
 description: >-
   Use when targeting 《中央财经大学学报》(Journal of Central University of Finance and Economics — 教育部主管、中央财经大学主办的综合性经济理论刊物, 1981 创刊, 自有网上投稿平台 xbbjb.cufe.edu.cn) or deciding whether a Chinese econ/management manuscript fits this venue. Encodes the journal's fit, framing, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - central
@@ -18,10 +20,14 @@ examples:
   - Use journal of central university of finance and economics for this task
   - Help me apply journal of central university of finance and economics to my current project
 name_zh: "《中央财经大学学报》期刊匹配"
+description_ar: "استخدم هذه المهارة عند الاستهداف إلى مجلة جامعة وسط المالية والاقتصاد (《中央财经大学学报》，Journal of Central University of Finance and Economics — دورية نظرية اقتصادية شاملة تشرف عليها وزارة التعليم وتصدرها جامعة وسط المالية والاقتصاد، تأسست عام 1981، منصتها الإلكترونية للتقديم xbbjb.cufe.edu.cn) أو تقرير مدى ملاءمة مخطوطة صينية في الاقتصاد/الإدارة لهذه المنصة. ترمّز ملاءمة المجلة والتأطير والأسلوب الداخلي وإعادة الفحص الرسمي للتقديم واستدلالات الرفض المكتبي."
 description_zh: "《中央财经大学学报》（教育部主管、中央财经大学主办的综合性理论刊物）较对口财政税收、金融监管与资本市场、会计审计、宏观经济与收入分配等议题；该技能帮助判断中文经济管理稿件是否契合本刊，并提醒与上海财经大学旗下刊物区分、全文一般 1 万字左右。"
 examples_zh:
   - "这篇财政收入分配论文适合投《中央财经大学学报》吗？帮我评估选题和篇幅"
   - "帮我把这篇金融监管稿件按《中央财经大学学报》的体例和选题偏好调整框架"
+examples_ar:
+  - "استخدم مجلة جامعة وسط المالية والاقتصاد لهذه المهمة"
+  - "ساعدني في تطبيق مجلة جامعة وسط المالية والاقتصاد على مشروعي الحالي"
 ---
 
 # 《中央财经大学学报》投稿（journal-of-central-university-of-finance-and-economics）

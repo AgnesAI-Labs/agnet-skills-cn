@@ -1,5 +1,6 @@
 ---
 name: "elife"
+name_ar: "eLife"
 description: >-
   Use when targeting eLife or deciding whether a life-sciences manuscript fits this open-access life-sciences journal. Encodes eLife's unique Reviewed-Preprint model, fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,16 +9,21 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - elife
 examples:
   - Use elife for this task
   - Help me apply elife to my current project
 name_zh: "《eLife》期刊匹配"
+description_ar: "استخدمها عند استهداف eLife أو تقرير ما إذا كانت مخطوطة علوم حياة تناسب مجلة علوم الحياة هذه مفتوحة الوصول. ترمّز نموذج Reviewed-Preprint الفريد في eLife، وملاءمتها، وتأطيرها، ومعيار الطريقة والأدلة، وأسلوبها الداخلي، وإعادة التحقق الرسمي عند التقديم، واستدلالات الرفض المكتبي."
 description_zh: "评估生命科学稿件是否适合 eLife 并据此重构：解读其 Reviewed-Preprint 模式——论文以 bioRxiv 预印本加公开评审报告和 eLife assessment（landmark、fundamental、important 等分级）呈现，不做传统录用/拒绝决定；覆盖契合度、定位、方法证据门槛与桌拒判断。"
 examples_zh:
   - "我的生物医学论文适合走 eLife 的 Reviewed-Preprint 模式吗？"
   - "帮我按 eLife assessment 的分级语言重写这篇稿件的意义与证据表述"
+examples_ar:
+  - "استخدم eLife لهذه المهمة"
+  - "ساعدني في تطبيق eLife على مشروعي الحالي"
 ---
 
 # eLife (elife)

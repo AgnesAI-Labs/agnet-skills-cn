@@ -1,17 +1,23 @@
 ---
 name: fluentui-blazor
+name_ar: "Fluent UI في Blazor"
 name_zh: "Fluent UI Blazor"
+description_ar: "إرشاد لاستخدام مكتبة مكونات Microsoft Fluent UI Blazor (حزمة NuGet باسم Microsoft.FluentUI.AspNetCore.Components) في تطبيقات Blazor. يُستخدم عندما يبني المستخدم تطبيق Blazor بمكونات Fluent UI، أو يعدّ المكتبة، أو يستخدم مكونات مثل FluentButton وFluentDataGrid وFluentDialog وFluentToast وFluentNavMenu وFluentTextField وFluentSelect وFluentAutocomplete وFluentDesignTheme، أو أي مكون ببادئة «Fluent». يُستخدم أيضًا لاستكشاف أخطاء المزوّدات المفقودة أو مشكلات تشغيل JS البيني أو السمات."
 description: "Guide for using the Microsoft Fluent UI Blazor component library (Microsoft.FluentUI.AspNetCore.Components NuGet package) in Blazor applications. Use this when the user is building a Blazor app with Fluent UI components, setting up the library, using FluentUI components like FluentButton, FluentDataGrid, FluentDialog, FluentToast, FluentNavMenu, FluentTextField, FluentSelect, FluentAutocomplete, FluentDesignTheme, or any component prefixed with \"Fluent\". Also use when troubleshooting missing providers, JS interop issues, or theming."
 description_zh: "在 Blazor 应用中使用 Microsoft Fluent UI Blazor 组件库：FluentButton、FluentDataGrid、FluentDialog 等组件的用法，以及缺 provider、JS interop 与主题问题的排障。用 Fluent UI 开发 Blazor 时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 examples:
   - "Set up Fluent UI in this Blazor app"
   - "Fix the missing FluentDialog provider"
 examples_zh:
   - "给这个 Blazor 应用配好 Fluent UI"
   - "修一下 FluentDialog 缺 provider 的报错"
+examples_ar:
+  - "أعدّ Fluent UI في تطبيق Blazor هذا"
+  - "أصلح مزوّد FluentDialog المفقود"
 author: GitHub
 version: 1.0.0
 tags:

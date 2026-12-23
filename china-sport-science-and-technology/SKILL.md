@@ -1,5 +1,6 @@
 ---
 name: "china-sport-science-and-technology"
+name_ar: "العلوم والتكنولوجيا الرياضية الصينية (中国体育科技)"
 description: >-
   Use when targeting 《中国体育科技》(China Sport Science and Technology) — the CSSCI applied/competitive sport-science journal from the China Institute of Sport Science (国家体育总局体育科学研究所), sibling to 《体育科学》. Best for competitive sport, sports training practice, talent identification, physical conditioning, technical/tactical analysis, training-load and physiological/biochemical monitoring, anti-doping, and sports rehabilitation — i.e. application-oriented exercise science. Route theory-heavy or综合 contributions to 《体育科学》, and sport-as-case econ/clinical papers out of sport venues.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - china
   - sport
@@ -17,10 +19,14 @@ examples:
   - Use china sport science and technology for this task
   - Help me apply china sport science and technology to my current project
 name_zh: "《中国体育科技》期刊定位"
+description_ar: "تُستخدم عند استهداف 《中国体育科技》(China Sport Science and Technology) — مجلة CSSCI التطبيقية/التنافسية لعلوم الرياضة من المعهد الصيني للعلوم الرياضية (国家体育总局体育科学研究所)، شقيقة 《体育科学》. الأفضل للرياضة التنافسية وممارسة التدريب الرياضي وتحديد المواهب والإعداد البدني والتحليل الفني/التكتيكي ومراقبة حمل التدريب والفسيولوجيا/الكيمياء الحيوية ومكافحة المنشطات والتأهيل الرياضي — أي علوم التمرين الموجهة تطبيقيًا. وجّه المساهمات النظرية/الشاملة إلى 《体育科学》，وأخرج الأوراق الاقتصادية/السريرية التي تتخذ الرياضة حالة إلى خارج جهات الرياضة."
 description_zh: "判断应用或竞技体育科学稿件是否适合《中国体育科技》：该刊由国家体育总局体育科学研究所主办，偏竞技体育、训练实战、选材、体能与技战术分析、负荷监控和反兴奋剂，要求面向训练备战真问题的可落地证据，并给出定位与投稿复核建议。"
 examples_zh:
   - "这篇运动员训练负荷监控研究适合投《中国体育科技》吗？"
   - "我的稿子偏理论综述，该投《体育科学》还是《中国体育科技》？"
+examples_ar:
+  - "استخدم العلوم والتكنولوجيا الرياضية الصينية (中国体育科技) لهذه المهمة"
+  - "ساعدني في تطبيق العلوم والتكنولوجيا الرياضية الصينية (中国体育科技) على مشروعي الحالي"
 ---
 
 # 《中国体育科技》投稿（china-sport-science-and-technology）

@@ -1,5 +1,6 @@
 ---
 name: "jmr-tables-figures"
+name_ar: "الجداول والأشكال — JMR"
 description: >-
   Use when building exhibits for a Journal of Marketing Research (JMR) manuscript — result tables, study-flow figures, interaction plots, and model summaries in AMA style, and deciding the split between main-text exhibits (inside the 50-page limit) and 'W'-prefixed Web Appendix exhibits (outside it). Enforces JMR's exact-statistics conventions inside every table.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jmr
   - tables
@@ -16,10 +18,14 @@ examples:
   - Use jmr tables figures for this task
   - Help me apply jmr tables figures to my current project
 name_zh: "《Journal of Marketing Research》图表制作"
+description_ar: "استخدمها عند بناء عروض لمخطوطة Journal of Marketing Research (JMR) — جداول النتائج، وأشكال تدفق الدراسة، ورسوم التفاعل، وملخصات النموذج بأسلوب AMA، وتقرير الفصل بين عروض المتن (ضمن حد 50 صفحة) وعروض الملحق الإلكتروني المسبوق بـ 'W' (خارجه). تفرض اصطلاحات JMR للإحصاءات الدقيقة داخل كل جدول."
 description_zh: "制作《Journal of Marketing Research》（JMR）稿件所需的 AMA 格式结果表、研究流程图、交互图与模型摘要，并决定哪些图表放进计入 50 页的正文、哪些放进不计页数的 W 前缀网络附录，同时落实精确统计量的报告惯例。"
 examples_zh:
   - "帮我判断这张交互图该放 JMR 正文还是 Web Appendix"
   - "JMR 表里不想用星号标显著性，帮我把系数表改成精确 p 值和标准误"
+examples_ar:
+  - "استخدم الجداول والأشكال — JMR لهذه المهمة"
+  - "ساعدني في تطبيق الجداول والأشكال — JMR على مشروعي الحالي"
 ---
 
 # Tables & Figures (jmr-tables-figures)

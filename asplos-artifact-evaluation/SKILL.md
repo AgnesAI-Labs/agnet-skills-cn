@@ -1,5 +1,6 @@
 ---
 name: "asplos-artifact-evaluation"
+name_ar: "تقييم مصنوعات ASPLOS"
 description: >-
   Use when preparing an ASPLOS artifact for the post-acceptance evaluation committee — writing the ae.tex Artifact Appendix with software/hardware/dataset dependencies, targeting the Available / Functional / Reproducible badges, archiving on a public repository, and planning the collaborative back-and-forth with evaluators.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - asplos
   - artifact
@@ -16,10 +18,14 @@ examples:
   - Use asplos artifact evaluation for this task
   - Help me apply asplos artifact evaluation to my current project
 name_zh: "ASPLOS 产物评估"
+description_ar: "يُستخدم عند تجهيز مصنوع ASPLOS للجنة التقييم بعد القبول — كتابة Artifact Appendix بصيغة ae.tex مع تبعيات البرمجيات/الأجهزة/مجموعات البيانات، واستهداف شارات Available / Functional / Reproducible، والأرشفة في مستودع عام، وتخطيط التفاعل التعاوني مع المقيّمين."
 description_zh: "为 ASPLOS 录用后的产物评估做准备：撰写 ae.tex 产物附录并说明软件、硬件和数据集依赖，争取 Available、Functional、Reproducible 三个徽章，存入带 DOI 的公共归档库，并规划与评估员的协作式往返。"
 examples_zh:
   - "我的 ASPLOS 论文录用了，帮我写 ae.tex 产物附录并列出软硬件依赖"
   - "ASPLOS 的 Available、Functional、Reproducible 三个徽章分别要达到什么标准？"
+examples_ar:
+  - "استخدم تقييم مصنوعات ASPLOS لهذه المهمة"
+  - "ساعدني في تطبيق تقييم مصنوعات ASPLOS على مشروعي الحالي"
 ---
 
 # ASPLOS Artifact Evaluation

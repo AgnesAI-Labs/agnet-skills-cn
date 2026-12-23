@@ -1,5 +1,6 @@
 ---
 name: "telnyx-migration"
+name_ar: "الترحيل إلى Telnyx"
 description: >-
   Plan a migration to Telnyx from Twilio, Bandwidth, Plivo, SignalWire, Vonage, Sinch, Vapi, ElevenLabs or a mix of them. Scans the codebase locally (server code in any language, web and mobile apps), has you classify each communications flow (IVRs, forwarding, queues, SMS, WhatsApp, verification, voice AI agents, browser and app calling, speech APIs and more), then generates a tailored agent prompt, a migration guide and a shareable cost and effort report. Use when someone wants to move off another CPaaS or voice AI provider.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - migration
@@ -15,10 +17,14 @@ examples:
   - Use telnyx migration for this task
   - Help me apply telnyx migration to my current project
 name_zh: "Telnyx 迁移规划"
+description_ar: "خطّط للترحيل إلى Telnyx من Twilio أو Bandwidth أو Plivo أو SignalWire أو Vonage أو Sinch أو Vapi أو ElevenLabs أو مزيج منها. يفحص قاعدة الشيفرة محليًا (شيفرة الخادم بأي لغة، وتطبيقات الويب والجوال)، ويطلب منك تصنيف كل تدفق اتصالات (IVRs والتحويل والطوابير وSMS وWhatsApp والتحقق ووكلاء الصوت بالذكاء الاصطناعي والاتصال من المتصفح والتطبيقات وواجهات الكلام وغيرها)، ثم يولّد موجّه وكيلًا مخصصًا ودليل ترحيل وتقرير تكلفة وجهد قابلًا للمشاركة. استخدمه عندما يريد أحد الانتقال من مزوّد CPaaS أو صوت ذكاء اصطناعي آخر."
 description_zh: "规划从 Twilio、Bandwidth、Vonage 等供应商迁移到 Telnyx：用 telnyx-migrate CLI 扫描代码库并归类 IVR、呼叫转移、队列、SMS、WhatsApp、语音 AI 等流程，生成 agent 提示词、迁移指南和成本报告。"
 examples_zh:
   - "帮我评估从 Twilio 迁移到 Telnyx 要改哪些代码和大概多少成本"
   - "扫描这个仓库并生成从 Vonage 和 SignalWire 迁到 Telnyx 的迁移指南"
+examples_ar:
+  - "استخدم الترحيل إلى Telnyx لهذه المهمة"
+  - "ساعدني في تطبيق الترحيل إلى Telnyx على مشروعي الحالي"
 ---
 
 # Plan a migration to Telnyx

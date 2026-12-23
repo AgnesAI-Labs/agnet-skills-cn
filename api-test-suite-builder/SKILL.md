@@ -1,5 +1,6 @@
 ---
 name: api-test-suite-builder
+name_ar: "بناء مجموعة اختبار API"
 description: >-
   Use when asked to write API, integration or contract tests for REST endpoints.
   Builds the suite from the routes: happy paths, auth, validation errors and
@@ -10,6 +11,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - api
   - test
@@ -19,11 +21,15 @@ examples:
   - Use api test suite builder for this task
   - Help me apply api test suite builder to my current project
 name_zh: "API 测试套件构建"
+description_ar: "يُستخدم عند طلب كتابة اختبارات API أو تكامل أو عقد لنقاط نهاية REST. يبني المجموعة من المسارات: المسارات الناجحة والمصادقة وأخطاء التحقق والحالات الحدية لكل نقطة نهاية."
 description_zh: >-
   扫描 Next.js、Express、FastAPI、Django REST 等框架的路由定义，自动生成覆盖鉴权、输入校验、错误码、分页、文件上传和限流的接口测试套件。
 examples_zh:
   - "扫描一下这个 Express 项目的路由，给每个接口生成鉴权和参数校验测试"
   - "帮我的 FastAPI 接口补一套 pytest 集成测试，覆盖 400、404 和 422 场景"
+examples_ar:
+  - "استخدم بناء مجموعة اختبار API لهذه المهمة"
+  - "ساعدني في تطبيق بناء مجموعة اختبار API على مشروعي الحالي"
 ---
 
 # API Test Suite Builder

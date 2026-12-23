@@ -1,5 +1,6 @@
 ---
 name: nixpacks
+name_ar: "Nixpacks"
 description: >-
   Nixpacks builds a container image from an application's source directory
   without a Dockerfile: it detects the language, installs dependencies from Nix
@@ -15,6 +16,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - buildpacks
   - docker
@@ -25,11 +27,15 @@ examples:
   - Use nixpacks for this task
   - Help me apply nixpacks to my current project
 name_zh: "Nixpacks 镜像构建"
+description_ar: "يبني Nixpacks صورة حاوية من مجلد مصدر تطبيق دون Dockerfile: يكشف اللغة، ويثبّت التبعيات من Nix، وينتج صورة OCI بـ Docker. المشروع في وضع الصيانة ويوصي القائمون عليه بـ Railpack للأعمال الجديدة. استخدمه عندما يطلب المستخدم بناء صورة بـ Nixpacks، أو كتابة أو إصلاح nixpacks.toml، أو تصحيح بناء Nixpacks على Railway أو Coolify أو Dokploy، أو تثبيت إصدار Node أو Python لـ Nixpacks، أو إضافة حزم نظام مثل ffmpeg إلى بناء Nixpacks، أو تقرير الانتقال من Nixpacks إلى Railpack."
 description_zh: >-
   无需 Dockerfile 即可从源码目录构建容器镜像，自动识别语言、用 Nix 安装依赖并通过 Docker 生成 OCI 镜像；项目已进入维护模式，官方建议新项目转向 Railpack。
 examples_zh:
   - "这个用 Nixpacks 部署在 Railway 上的 Node 服务需要 ffmpeg，nixpacks.toml 怎么写？"
   - "Nixpacks 构建时 Node 版本不对，怎么在 nixpacks.toml 里固定版本？"
+examples_ar:
+  - "استخدم Nixpacks لهذه المهمة"
+  - "ساعدني في تطبيق Nixpacks على مشروعي الحالي"
 ---
 
 # Nixpacks — App Source to Docker Image

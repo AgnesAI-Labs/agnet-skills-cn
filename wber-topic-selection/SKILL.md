@@ -1,5 +1,6 @@
 ---
 name: "wber-topic-selection"
+name_ar: "اختيار الموضوع في WBER"
 description: >-
   Use when deciding whether a development-economics question fits The World Bank Economic Review (WBER) — and how to frame it so both halves of the WBER bar (credible empirics AND policy relevance) are visible. Locks the question and outlet; it does not run the analysis or write the prose.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - wber
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use wber topic selection for this task
   - Help me apply wber topic selection to my current project
 name_zh: "《The World Bank Economic Review》选题定位"
+description_ar: "يُستخدم عند تحديد ما إذا كان سؤال اقتصاديات التنمية يناسب The World Bank Economic Review (WBER) — وكيفية تأطيره بحيث يظهر نصبا معيار WBER (تجريبيات موثوقة وصلاحية للسياسات معًا). يثبّت السؤال والمنفذ؛ ولا يجري التحليل ولا يكتب النثر."
 description_zh: "判断一个发展经济学问题是否适合投 WBER，并帮助把研究框定到 WBER 的双重门槛上：可信的实证与清晰的政策相关性缺一不可；技能帮你在 JDE、World Development、Research Observer 与 WBER 之间选定出口并锁定问题。"
 examples_zh:
   - "我这个发展经济学题目该投 WBER 还是 JDE，帮我判断"
   - "我的研究像单个项目报告，怎么框定成有政策和机制含义的 WBER 论文？"
+examples_ar:
+  - "استخدم اختيار الموضوع في WBER لهذه المهمة"
+  - "ساعدني في تطبيق اختيار الموضوع في WBER على مشروعي الحالي"
 ---
 
 # Topic Selection (wber-topic-selection)

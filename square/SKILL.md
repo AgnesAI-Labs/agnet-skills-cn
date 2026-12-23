@@ -1,5 +1,6 @@
 ---
 name: square
+name_ar: "Square"
 description: >-
   Square is a payments and commerce platform with REST APIs and SDKs for online
   card payments, in-person POS, catalog, inventory, subscriptions, invoices and
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - square
   - payments
@@ -22,11 +24,15 @@ examples:
   - Use square for this task
   - Help me apply square to my current project
 name_zh: "Square 支付平台"
+description_ar: "Square منصة مدفوعات وتجارة مع واجهات REST وSDK للمدفوعات الإلكترونية بالبطاقة، ونقاط البيع الحضورية، والكتالوج، والمخزون، والاشتراكات، والفواتير، والعملاء. استخدمه عندما يطلب المستخدم قبول المدفوعات الحضورية والإلكترونية، أو معالجة بطاقات الائتمان، أو إدارة المخزون، أو التعامل مع الاشتراكات، أو التحقق من webhooks الخاصة بـ Square، أو بناء تكامل مع نقاط البيع."
 description_zh: >-
   Square 是支付与商务平台，提供 REST API 和 SDK，覆盖线上刷卡、线下 POS、商品目录、库存、订阅、发票和客户管理，以及 Webhook 验签与 POS 集成开发。
 examples_zh:
   - "帮我用 Square Node SDK 接入线上信用卡支付和退款"
   - "我想做一个 POS 集成，同步 Square 的商品目录和库存"
+examples_ar:
+  - "استخدم Square لهذه المهمة"
+  - "ساعدني في تطبيق Square على مشروعي الحالي"
 ---
 
 # Square

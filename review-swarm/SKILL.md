@@ -1,5 +1,6 @@
 ---
 name: review-swarm
+name_ar: "مراجعة بسرب وكلاء"
 description: >-
   Reviews a diff with several independent read-only reviewer agents running at
   the same time, each looking through one lens (correctness, security, data,
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - code-review
   - multi-agent
@@ -24,11 +26,15 @@ examples:
   - Use review swarm for this task
   - Help me apply review swarm to my current project
 name_zh: "多智能体并行代码评审"
+description_ar: "يراجع فرقًا (diff) بعدة وكلاء مراجعة مستقلين للقراءة فقط يعملون في وقت واحد، كل منهم من منظور واحد (الصحة، الأمان، البيانات، التزامن، التوافق، الاختبارات)، ثم يتحقق من كل ادعاء مقابل الكود ويدمج ما ينجو في تقرير واحد مرتب حسب الأولوية. يُستخدم عندما يقول المستخدم «سرب مراجعة» أو «راجع هذا الفرع بوكلاء متوازيين» أو «مراجعة كود متعددة الوكلاء» أو «اجلب عدة مراجعين على التغيير» أو يريد مراجعة أعمق قبل الدمج مما يقدمه تمرير واحد. يبلّغ عن المشكلات ولا يعدّل الكود."
 description_zh: >-
   用多个只读评审代理并行审查同一份 diff，分别从正确性、安全、数据、并发、兼容性和测试等视角检查，再核对每条结论并合并成按优先级排序的报告。
 examples_zh:
   - "用多个代理并行评审我这个分支的改动，重点看安全和并发问题"
   - "提交前帮我对这份 diff 做一次深度多视角代码评审"
+examples_ar:
+  - "استخدم مراجعة بسرب وكلاء لهذه المهمة"
+  - "ساعدني في تطبيق مراجعة بسرب وكلاء على مشروعي الحالي"
 ---
 
 # Review Swarm

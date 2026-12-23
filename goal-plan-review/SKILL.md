@@ -12,8 +12,13 @@ description_zh: >-
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
+description_ar: "بناءً على الأهداف والمواعيد والموارد المتاحة والتقدم الحالي، حلّل جدوى الأهداف وقسّمها إلى نتائج مرحلية وإجراءات محددة. يدعم فحص تقدم التنفيذ، ومراجعة المراحل، وتعديل الخطة، والتعافي من الانقطاع، وترتيب أولويات عدة أهداف — مناسب لبناء العادات، والتعلم والنمو، والتطوير الشخصي، ومشاريع العمل."
+name_ar: "تخطيط الأهداف والمراجعة"
+category_name_ar: "إنتاجية المكتب"
 examples_zh:
   - 我想在30天内做出一个可以演示的AI产品原型，每天能投入2小时，请帮我判断可行性并拆成阶段计划。
+examples_ar:
+  - "أريد نموذجًا أوليًا لمنتج ذكاء اصطناعي جاهزًا للعرض خلال 30 يومًا بمعدل ساعتين يوميًا. احكم على الجدوى وقسّمه إلى مراحل."
 examples:
   - I want a demo-ready AI product prototype in 30 days with 2 hours a day. Judge feasibility and break it into stages.
 license: MIT

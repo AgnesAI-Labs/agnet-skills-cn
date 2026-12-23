@@ -1,5 +1,6 @@
 ---
 name: linkedin-profile-optimizer
+name_ar: "تحسين ملف LinkedIn"
 description: >-
   Audit and rewrite your LinkedIn profile to attract the right people. Scores
   each section, rewrites headline and about copy, and includes an AI visibility
@@ -12,6 +13,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - linkedin
   - profile
@@ -20,11 +22,15 @@ examples:
   - Use linkedin profile optimizer for this task
   - Help me apply linkedin profile optimizer to my current project
 name_zh: "领英主页诊断改写"
+description_ar: "دقّق ملفك على LinkedIn وأعد كتابته لجذب الأشخاص المناسبين. تقيّم كل قسم، وتعيد كتابة العنوان ونص About، وتتضمن قائمة تحقق لظهور الذكاء الاصطناعي لتظهر في بحث ChatGPT وPerplexity وClaude. استخدمها عندما يقول أحدهم «حسّن ملفي على LinkedIn» أو «مساعدة في ملف LinkedIn» أو «أعد كتابة قسم about» أو «كيف أظهر في بحث الذكاء الاصطناعي»."
 description_zh: >-
   对 LinkedIn 个人主页逐项打分并重写，包括标题和 About 自我介绍，并提供 AI 可见性清单，帮助你在 ChatGPT、Perplexity 和 Claude 搜索中更容易被找到。
 examples_zh:
   - "帮我诊断我的领英主页，重写标题和 About，让目标客户更容易找到我"
   - "怎么让我的 LinkedIn 主页出现在 ChatGPT 和 Perplexity 的搜索结果里？"
+examples_ar:
+  - "استخدم تحسين ملف LinkedIn لهذه المهمة"
+  - "ساعدني في تطبيق تحسين ملف LinkedIn على مشروعي الحالي"
 ---
 
 # LinkedIn Profile Optimizer

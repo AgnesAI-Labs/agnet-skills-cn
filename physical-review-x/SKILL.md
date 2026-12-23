@@ -1,5 +1,6 @@
 ---
 name: "physical-review-x"
+name_ar: "Physical Review X"
 description: >-
   Use when targeting Physical Review X (PRX) or deciding whether a physics manuscript fits this open-access, high-impact, cross-subfield, longer-form APS venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - physical
   - review
@@ -15,10 +17,14 @@ examples:
   - Use physical review x for this task
   - Help me apply physical review x to my current project
 name_zh: "《Physical Review X》期刊匹配"
+description_ar: "استخدمه عند استهداف Physical Review X (PRX) أو تقرير ما إذا كانت مخطوطة فيزيائية تناسب هذه الجهة من APS المفتوحة الوصول عالية التأثير المتعددة المجالات ذات الشكل الأطول. يتضمن ملاءمة الدورية والتأطير ومعيار المنهجية والأدلة وأسلوب الدورية وإعادة الفحص الرسمي عند الإرسال وتقنيات الرفض المكتبي."
 description_zh: "评估物理稿件是否适合 APS 开放获取旗舰 Physical Review X：该刊发表跨子领域重要且比快报有更多篇幅的较长论文，编辑标准看工作是否会被本领域之外广泛阅读和引用，并检查定位与体例。"
 examples_zh:
   - "我的凝聚态研究适合投 Physical Review X 吗，相比 PRL 怎么样"
   - "按 PRX 的跨领域影响标准帮我评估这篇稿件的意义和形式"
+examples_ar:
+  - "استخدم Physical Review X لهذه المهمة"
+  - "ساعدني في تطبيق Physical Review X على مشروعي الحالي"
 ---
 
 # Physical Review X (physical-review-x)

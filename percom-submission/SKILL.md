@@ -1,5 +1,6 @@
 ---
 name: "percom-submission"
+name_ar: "إرسال PerCom"
 description: >-
   Use when auditing an IEEE PerCom research-track submission for HotCRP readiness, covering the mandatory paper-registration step, the IEEEtran 9+1 two-column page budget, double-blind anonymization, the open-data / human-subjects plan, IEEE Xplore publication, and desk-reject triage before the AoE cutoff.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - percom
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use percom submission for this task
   - Help me apply percom submission to my current project
 name_zh: "IEEE PerCom 投稿检查"
+description_ar: "استخدمه عند تدقيق إرسال مسار البحث في IEEE PerCom لجاهزية HotCRP، مع تغطية خطوة تسجيل الورقة الإلزامية، وميزانية صفحات IEEEtran بعمودين 9+1، وإخفاء الهوية المزدوج، وخطة البيانات المفتوحة/البشر، ونشر IEEE Xplore، وفرز الرفض المكتبي قبل موعد AoE."
 description_zh: "审计 IEEE PerCom 研究赛道投稿的 HotCRP 准备情况：强制论文注册、IEEEtran 9+1 双栏页数、双盲匿名、开放数据与人类被试计划、IEEE Xplore 发表要求，以及 AoE 截止前的直接拒稿排查。"
 examples_zh:
   - "PerCom 截止前帮我核对注册、页数、双盲和人类被试声明"
   - "帮我把 PerCom 投稿在 HotCRP 上过一遍，看看有没有直接拒稿的隐患"
+examples_ar:
+  - "استخدم إرسال PerCom لهذه المهمة"
+  - "ساعدني في تطبيق إرسال PerCom على مشروعي الحالي"
 ---
 
 # PerCom Submission

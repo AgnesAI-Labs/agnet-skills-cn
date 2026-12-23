@@ -1,5 +1,6 @@
 ---
 name: "jm-contribution-framing"
+name_ar: "صياغة المساهمة — JM"
 description: >-
   Use when stating the contribution of a Journal of Marketing (JM) manuscript — making the substantive insight explicit and discharging JM's dual mandate of managerial, policy, and societal relevance. Frames the contribution; it does not run the analysis (jm-data-analysis) or polish the prose (jm-writing-style).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jm
   - contribution
@@ -16,10 +18,14 @@ examples:
   - Use jm contribution framing for this task
   - Help me apply jm contribution framing to my current project
 name_zh: "《Journal of Marketing》贡献凝练"
+description_ar: "استخدمها عند بيان مساهمة مخطوطة Journal of Marketing (JM) — بجعل الرؤية الجوهرية صريحة واستيفاء تفويض JM المزدوج للملاءمة الإدارية والسياسية والمجتمعية. تؤطّر المساهمة؛ ولا تجري التحليل (jm-data-analysis) ولا تصقل النص (jm-writing-style)."
 description_zh: "帮 JM 稿件明确实质性洞见并满足管理、政策与社会相关性的双重使命，写出结果究竟改变管理者哪个决策，避免被批为增量或新情境复制。"
 examples_zh:
   - "审稿人说我们的贡献只是新情境复制，帮我按 JM 的管理者相关性重写贡献"
   - "帮我写出这篇 JM 论文具体改变了营销管理者什么决策"
+examples_ar:
+  - "استخدم صياغة المساهمة — JM لهذه المهمة"
+  - "ساعدني في تطبيق صياغة المساهمة — JM على مشروعي الحالي"
 ---
 
 # Contribution Framing, Dual Mandate (jm-contribution-framing)

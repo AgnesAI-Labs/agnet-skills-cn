@@ -1,5 +1,6 @@
 ---
 name: diffdock
+name_ar: "DiffDock"
 description: >-
   Predicts protein-small-molecule binding poses with DiffDock and DiffDock-L
   from PDB or sequence plus SMILES/SDF/MOL2. Covers batch docking, pose triage,
@@ -11,17 +12,22 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - diffdock
 examples:
   - Use diffdock for this task
   - Help me apply diffdock to my current project
 name_zh: "DiffDock 分子对接"
+description_ar: "يتنبأ بأوضاع ارتباط البروتين-الجزيء الصغير باستخدام DiffDock وDiffDock-L من PDB أو التسلسل مع SMILES/SDF/MOL2. يغطي الإرساء الدفعي، وفرز الأوضاع، وتفسير الثقة، والتحقق. استخدمها لإرساء الجزيئات وتوليد أوضاع الفرز الافتراضي، لا للتنبؤ بألفة الارتباط."
 description_zh: >-
   用 DiffDock 和 DiffDock-L 从 PDB 或序列加 SMILES/SDF/MOL2 预测蛋白与小分子的结合姿态，支持批量对接、姿态筛选和置信度解读，用于虚拟筛选的姿态生成而非结合亲和力预测。
 examples_zh:
   - "用 DiffDock 预测这个靶点蛋白和候选配体的结合姿态并排序。"
   - "帮我批量跑一批 SMILES 分子的对接，并按模型置信度筛出值得看的姿态。"
+examples_ar:
+  - "استخدم DiffDock لهذه المهمة"
+  - "ساعدني في تطبيق DiffDock على مشروعي الحالي"
 ---
 
 # DiffDock: protein-small-molecule docking

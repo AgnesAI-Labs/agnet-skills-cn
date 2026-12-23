@@ -1,5 +1,6 @@
 ---
 name: "jle-workflow"
+name_ar: "سير العمل — JLE"
 description: >-
   Use when deciding which jle-* sub-skill to invoke next, or when sequencing manuscript work from topic selection through rebuttal for a The Journal of Law and Economics (JLE) submission. Routes — it does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jle
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use jle workflow for this task
   - Help me apply jle workflow to my current project
 name_zh: "《The Journal of Law and Economics》项目流程"
+description_ar: "استخدمها عند تقرير مهارة jle-* الفرعية التي تستدعيها تاليًا، أو عند ترتيب عمل المخطوطة من اختيار الموضوع حتى الرد على المحكمين لتقديم إلى The Journal of Law and Economics (JLE). توجّه — ولا تحل محل — المهارات المتخصصة."
 description_zh: "JLE 稿件从选题到审稿回复的流程路由，按所在阶段提示下一个应使用的 jle-* 子技能，不替代各专项技能。"
 examples_zh:
   - "我的 JLE 稿子写完识别了，下一步该做稳健性检验还是图表"
   - "帮我列出投 JLE 从选题到回复信的 jle 技能使用顺序"
+examples_ar:
+  - "استخدم سير العمل — JLE لهذه المهمة"
+  - "ساعدني في تطبيق سير العمل — JLE على مشروعي الحالي"
 ---
 
 # JLE Workflow Router (jle-workflow)

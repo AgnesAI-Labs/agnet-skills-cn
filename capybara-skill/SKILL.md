@@ -1,5 +1,6 @@
 ---
 name: capybara-skill
+name_ar: "اختبارات Capybara لـ Ruby"
 description: >-
   Generates Capybara E2E tests in Ruby with RSpec integration. Acceptance
   testing DSL for web apps. Use when user mentions "Capybara", "visit",
@@ -11,6 +12,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - capybara
   - skill
@@ -18,11 +20,15 @@ examples:
   - Use capybara skill for this task
   - Help me apply capybara skill to my current project
 name_zh: "Capybara 测试"
+description_ar: "يولّد اختبارات Capybara E2E في Ruby مع تكامل RSpec. DSL لاختبار القبول لتطبيقات الويب. تُستخدم عندما يذكر المستخدم «Capybara» أو «visit» أو «fill_in» أو «click_button» أو «Ruby E2E». المحفزات: «Capybara»، «Ruby acceptance test»، «fill_in»، «click_button»، «have_content»."
 description_zh: >-
   用 Ruby 和 Capybara 结合 RSpec 编写 Web 应用的端到端验收测试，涵盖 visit、fill_in、click_button、have_content 等 DSL 用法，并支持接入 TestMu AI 云端浏览器运行。
 examples_zh:
   - "用 Capybara 和 RSpec 给用户登录流程写一个 E2E 测试"
   - "帮我用 Capybara 的 fill_in 和 click_button 写一个注册表单的验收测试并跑起来"
+examples_ar:
+  - "استخدم اختبارات Capybara لـ Ruby لهذه المهمة"
+  - "ساعدني في تطبيق اختبارات Capybara لـ Ruby على مشروعي الحالي"
 ---
 
 # Capybara Automation Skill

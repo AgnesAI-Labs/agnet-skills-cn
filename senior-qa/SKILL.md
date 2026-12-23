@@ -1,5 +1,6 @@
 ---
 name: senior-qa
+name_ar: "مهندس ضمان الجودة الأول"
 description: >-
   Write and improve tests for React or Next.js apps: Jest, React Testing
   Library, MSW mocks, Playwright E2E, coverage gaps. Use whenever the user asks
@@ -11,6 +12,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - senior
   - qa
@@ -18,11 +20,15 @@ examples:
   - Use senior qa for this task
   - Help me apply senior qa to my current project
 name_zh: "React 测试与覆盖率"
+description_ar: "كتابة وتحسين الاختبارات لتطبيقات React أو Next.js: Jest، وReact Testing Library، وMSW mocks، وPlaywright E2E، وفجوات التغطية. يُستخدم كلما طلب المستخدم إضافة اختبارات لمكون أو صفحة، أو mock لـ API، أو إعداد اختبارات شاملة، أو رفع التغطية."
 description_zh: >-
   为 React 和 Next.js 应用编写与完善测试，覆盖 Jest、React Testing Library、MSW 接口模拟和 Playwright 端到端测试，生成测试骨架并分析覆盖率缺口。
 examples_zh:
   - "给这个 React 表单组件补上 Jest 和 React Testing Library 测试"
   - "用 MSW 模拟接口并给 Next.js 页面写 Playwright 端到端测试"
+examples_ar:
+  - "استخدم مهندس ضمان الجودة الأول لهذه المهمة"
+  - "ساعدني في تطبيق مهندس ضمان الجودة الأول على مشروعي الحالي"
 ---
 
 # Senior QA Engineer

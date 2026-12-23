@@ -1,5 +1,6 @@
 ---
 name: "telnyx-fax-curl"
+name_ar: "الفاكس — REST API (curl)"
 description: >-
   Send and receive faxes programmatically. Manage fax applications and media. This skill provides REST API (curl) examples.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - fax
@@ -16,10 +18,14 @@ examples:
   - Use telnyx fax curl for this task
   - Help me apply telnyx fax curl to my current project
 name_zh: "Telnyx 传真收发（cURL）"
+description_ar: "أرسل واستقبل الفاكسات برمجيًا. أدِر تطبيقات الفاكس ووسائطه. توفّر هذه المهارة أمثلة REST API (curl)."
 description_zh: "用 curl 调用 Telnyx 传真 REST API 发送和接收传真，管理传真应用（fax applications）与传真媒体文件。"
 examples_zh:
   - "用 curl 发送一份 PDF 传真到客户号码"
   - "用 curl 查一下最近收到的传真和媒体下载链接"
+examples_ar:
+  - "استخدم الفاكس — REST API (curl) لهذه المهمة"
+  - "ساعدني في تطبيق الفاكس — REST API (curl) على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

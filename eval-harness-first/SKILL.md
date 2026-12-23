@@ -1,5 +1,6 @@
 ---
 name: eval-harness-first
+name_ar: "التقييم أولًا"
 description: >-
   Build the evaluation harness that gates every fine-tuning run — golden sets,
   per-failure-mode graders, judge calibration, and base-model baselines. Use
@@ -11,6 +12,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - eval
   - harness
@@ -19,11 +21,15 @@ examples:
   - Use eval harness first for this task
   - Help me apply eval harness first to my current project
 name_zh: "微调评测基座构建"
+description_ar: "ابنِ إطار التقييم الذي يبوّب كل عملية ضبط دقيق — المجموعات الذهبية، والمقيمات لكل نمط فشل، ومعايرة المحكم، وخطوط أساس النموذج الأساسي. يُستخدم عند بدء جهد ضبط دقيق، أو تحويل الآثار إلى مجموعة تقييم، أو معايرة محكم مقابل تسميات بشرية."
 description_zh: >-
   在开始微调前搭建评测基座，包括黄金测试集、按失败模式划分的评分器、评审校准与基座模型基线，用评测门槛把关每次训练。
 examples_zh:
   - "我要开始微调一个客服模型，先帮我设计黄金测试集和评分器"
   - "把这些线上对话 trace 转成评测集，并校准 LLM 评审和人工标注的一致性"
+examples_ar:
+  - "استخدم التقييم أولًا لهذه المهمة"
+  - "ساعدني في تطبيق التقييم أولًا على مشروعي الحالي"
 ---
 
 # Eval Harness First

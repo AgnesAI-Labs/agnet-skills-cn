@@ -1,17 +1,23 @@
 ---
 name: kotlin-testing
+name_ar: "اختبار Kotlin"
 name_zh: "Kotlin 测试模式"
+description_ar: "أنماط اختبار Kotlin باستخدام Kotest وMockK واختبار coroutines والاختبار القائم على الخصائص وتغطية Kover. تتبع منهجية TDD مع ممارسات Kotlin الأصيلة."
 description: Kotlin testing patterns with Kotest, MockK, coroutine testing, property-based testing, and Kover coverage. Follows TDD methodology with idiomatic Kotlin practices.
 description_zh: "Kotlin 测试模式：Kotest、MockK、协程测试、属性测试与 Kover 覆盖率，遵循 TDD 方法论。给 Kotlin 写测试时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Write Kotest tests for this class"
   - "Test this coroutine-based flow"
 examples_zh:
   - "给这个类写 Kotest 测试"
   - "测一下这个协程流程"
+examples_ar:
+  - "اكتب اختبارات Kotest لهذا الصنف"
+  - "اختبر هذا التدفق القائم على coroutines"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

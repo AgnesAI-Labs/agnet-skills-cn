@@ -1,5 +1,6 @@
 ---
 name: "jme-writing-style"
+name_ar: "أسلوب الكتابة — JME"
 description: >-
   Use when applying Journal of Monetary Economics (JME) house style — the 100-word abstract that may not begin with "This paper" or "We", author-date references with journal titles spelled out, double-spaced 12-point formatting with line numbers, footnotes not endnotes, up to five keywords, and at least one JEL code.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jme
   - style
@@ -15,10 +17,14 @@ examples:
   - Use jme writing style for this task
   - Help me apply jme writing style to my current project
 name_zh: "《Journal of Monetary Economics》写作规范"
+description_ar: "استخدمها عند تطبيق أسلوب Journal of Monetary Economics (JME) — الملخص المكوّن من 100 كلمة الذي لا يجوز أن يبدأ بـ «This paper» أو «We»، ومراجع المؤلف-التاريخ بأسماء المجلات كاملة، وتنسيق 12 نقطة بتباعد مزدوج مع أرقام أسطر، وحواشي سفلية لا نهاية، وحتى خمس كلمات مفتاحية، وكود JEL واحد على الأقل."
 description_zh: "对照《Journal of Monetary Economics》（JME）的投稿体例打磨稿件：摘要不超过 100 词且不能用“This paper”或“We”开头，参考文献用作者—年份并写全刊名，12 磅双倍行距加行号，脚注而非尾注，关键词至多五个并至少给一个 JEL 分类号。"
 examples_zh:
   - "帮我把这篇货币经济学论文的摘要压到 100 词以内，开头别用 This paper"
   - "按 JME 的体例检查参考文献和脚注格式，投 Editorial Manager 前再核对一遍"
+examples_ar:
+  - "استخدم أسلوب الكتابة — JME لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب الكتابة — JME على مشروعي الحالي"
 ---
 
 # JME House Style (jme-writing-style)

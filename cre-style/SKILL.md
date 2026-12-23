@@ -1,5 +1,6 @@
 ---
 name: "cre-style"
+name_ar: "أسلوب الكتابة في CRE"
 description: >-
   Use when polishing the language and rhetoric of a 《中国农村经济》 manuscript — eliminating empty-significance phrases, fixing the "加强完善推进" policy formula, replacing method-flexing with household mechanism, and aligning tense / person / hedging with CSSCI house style. 本技能服务于《中国农村经济》(China Rural Economy, CRE)。
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cre
   - style
@@ -15,10 +17,14 @@ examples:
   - Use cre style for this task
   - Help me apply cre style to my current project
 name_zh: "《中国农村经济》语言风格"
+description_ar: "استخدمه عند تلميع لغة وبلاغة مخطوطة في 《中国农村经济》 — إزالة عبارات الأهمية الفارغة، وإصلاح صيغة السياسة «تعزيز وتحسين ودفع»، واستبدال استعراض المنهج بآلية الأسرة، ومواءمة الزمن/الضمير/التحفظ مع أسلوب CSSCI. هذه المهارة تخدم 《中国农村经济》(China Rural Economy, CRE)."
 description_zh: "打磨《中国农村经济》稿件的语言与修辞：清除空洞意义和“加强完善推进”四件套，用农户机制替代方法堆砌，统一时态、人称与 CSSCI 体例，并让表格数字落到农户经济含义。"
 examples_zh:
   - "我的稿子读起来像三农政策文件，按《中国农村经济》风格帮我润色"
   - "帮我把文中“具有重要意义”和四件套建议改成有数据支撑的表述"
+examples_ar:
+  - "استخدم أسلوب الكتابة في CRE لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب الكتابة في CRE على مشروعي الحالي"
 ---
 
 # 语言风格（cre-style）

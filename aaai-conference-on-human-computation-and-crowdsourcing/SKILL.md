@@ -1,5 +1,6 @@
 ---
 name: "aaai-conference-on-human-computation-and-crowdsourcing"
+name_ar: "مؤتمر HCOMP"
 description: >-
   Use when targeting AAAI Conference on Human Computation and Crowdsourcing (HCOMP) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for human computation.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - aaai
   - conference
@@ -18,10 +20,14 @@ examples:
   - Use aaai conference on human computation and crowdsourcing for this task
   - Help me apply aaai conference on human computation and crowdsourcing to my current project
 name_zh: "HCOMP 会议匹配"
+description_ar: "يُستخدم عند استهداف مؤتمر AAAI Conference on Human Computation and Crowdsourcing (HCOMP) أو تقرير مدى ملاءمة مخطوطة علوم حاسوب لهذا المحفل. يضبط ملاءمة المؤتمر، والتأطير، وعتبة الأدلة، وفحوص دورة التقديم، وموقف الرد، ومخاطر الرفض السريع للحوسبة البشرية والتعهيد الجماعي."
 description_zh: "评估关于众包、人类计算、数据标注、人机协作或群体智能的论文是否适合投 AAAI Conference on Human Computation and Crowdsourcing（HCOMP），并给出会议匹配、证据要求、投稿周期与审稿回复准备建议。"
 examples_zh:
   - "我这篇众包标注质量控制的研究适不适合投 HCOMP？"
   - "帮我按 HCOMP 的偏好重新定位这篇人机协作论文的贡献"
+examples_ar:
+  - "استخدم مؤتمر HCOMP لهذه المهمة"
+  - "ساعدني في تطبيق مؤتمر HCOMP على مشروعي الحالي"
 ---
 
 # AAAI Conference on Human Computation and Crowdsourcing (HCOMP)

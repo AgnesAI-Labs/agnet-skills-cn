@@ -1,5 +1,6 @@
 ---
 name: "restat-rebuttal"
+name_ar: "الرد على المحكّمين (REStat)"
 description: >-
   Use when a The Review of Economics and Statistics (REStat) decision letter (R&R or reject-and-resubmit) has arrived and the manuscript needs a response-to-referees letter and a revision plan. Drafts the response strategy; it does not run new analysis (route that to the analysis skills).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - restat
   - rebuttal
@@ -15,10 +17,14 @@ examples:
   - Use restat rebuttal for this task
   - Help me apply restat rebuttal to my current project
 name_zh: "《The Review of Economics and Statistics》审稿回复"
+description_ar: "يُستخدم عندما تصل رسالة قرار من The Review of Economics and Statistics (REStat) (مراجعة وإعادة تقديم أو رفض وإعادة تقديم) وتحتاج المخطوطة إلى رسالة رد على المحكّمين وخطة مراجعة. يصوغ استراتيجية الرد؛ لا يشغّل تحليلًا جديدًا (وجّه ذلك إلى مهارات التحليل)."
 description_zh: "收到《The Review of Economics and Statistics》（REStat）的 R&R 或拒稿重投决定信后，起草审稿回复信与修改方案：把最棘手的识别和测量质疑作为中心议题逐条回应，并指向正文中的具体改动。只做回应策略，新的分析需另走相关技能。"
 examples_zh:
   - "REStat 给了 R&R，帮我把识别和测量质疑放在中心起草回复信和修改计划"
   - "两位审稿人对我的测量方式意见相反，怎么在 REStat 回复里处理好？"
+examples_ar:
+  - "استخدم الرد على المحكّمين (REStat) لهذه المهمة"
+  - "ساعدني في تطبيق الرد على المحكّمين (REStat) على مشروعي الحالي"
 ---
 
 # Rebuttal & Response Letter (restat-rebuttal)

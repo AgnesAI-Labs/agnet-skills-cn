@@ -1,5 +1,6 @@
 ---
 name: "aejmac-tables-figures"
+name_ar: "جداول ورسوم AEJ: Macro"
 description: >-
   Use when building or revising exhibits for an American Economic Journal: Macroeconomics (AEJ: Macro) manuscript — impulse-response figures, fan charts, model-fit overlays, and regression/moment tables — to AEA house standards and macro conventions. Formatting and clarity; it does not generate the underlying estimates.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - aejmac
   - tables
@@ -16,10 +18,14 @@ examples:
   - Use aejmac tables figures for this task
   - Help me apply aejmac tables figures to my current project
 name_zh: "《American Economic Journal: Macroeconomics》表格图表"
+description_ar: "يُستخدم عند بناء أو مراجعة معروضات مخطوطة American Economic Journal: Macroeconomics (AEJ: Macro) — رسوم استجابة التأثير، ومخططات المروحة (fan charts)، وتراكبات ملاءمة النموذج، وجداول الانحدار/العزوم — وفق معايير AEA الداخلية وأعراف الاقتصاد الكلي. تنسيق ووضوح؛ ولا يولّد التقديرات الأساسية."
 description_zh: "按 AEA 排版规范和宏观惯例制作或修订 AEJ: Macro 图表：为脉冲响应图补置信带、单位和期限轴，整理模型拟合对比与矩匹配表，让乘数、峰值响应、福利成本等核心数量能从图中直接读出。"
 examples_zh:
   - "我的脉冲响应图没有置信带和期限轴，帮我按 AEA 规范改"
   - "怎么在表里清楚展示数据与模型的矩匹配拟合效果？"
+examples_ar:
+  - "استخدم جداول ورسوم AEJ: Macro لهذه المهمة"
+  - "ساعدني في تطبيق جداول ورسوم AEJ: Macro على مشروعي الحالي"
 ---
 
 # Tables & Figures (aejmac-tables-figures)

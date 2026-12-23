@@ -1,5 +1,6 @@
 ---
 name: "jme-submission"
+name_ar: "التقديم — JME"
 description: >-
   Use when running the final pre-submission preflight for the Journal of Monetary Economics (JME) via Elsevier Editorial Manager — the US$350 (US$200 PhD) up-front fee, single-anonymized review, the 40-page / ≤10 tables-and-figures cap, 100-word abstract, line numbers, author-date references, JEL codes, and the supplementary-materials deposit. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jme
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use jme submission for this task
   - Help me apply jme submission to my current project
 name_zh: "《Journal of Monetary Economics》投稿检查"
+description_ar: "استخدمها عند إجراء الفحص النهائي قبل التقديم إلى Journal of Monetary Economics (JME) عبر Elsevier Editorial Manager — الرسم المسبق US$350 (US$200 لطلاب الدكتوراه)، والمراجعة أحادية التعمية، وسقف 40 صفحة / ≤10 جداول وأشكال، وملخص من 100 كلمة، وأرقام الأسطر، ومراجع المؤلف-التاريخ، وأكواد JEL، وإيداع المواد التكميلية. فحوصات نهائية؛ ولا تصوغ المحتوى."
 description_zh: "提交 JME 前在 Editorial Manager 完成最后检查：350 美元（博士生 200 美元）预付费、单匿名、40 页且图表合计不超过 10 个、100 词摘要、行号、作者-年份引用、JEL 代码和补充材料存放。"
 examples_zh:
   - "明天在 Editorial Manager 交 JME，帮我核对 40 页上限、摘要字数和投稿费"
   - "帮我检查 JME 稿件的图表总数是否超过 10 个，以及 JEL 代码和行号是否齐全"
+examples_ar:
+  - "استخدم التقديم — JME لهذه المهمة"
+  - "ساعدني في تطبيق التقديم — JME على مشروعي الحالي"
 ---
 
 # Submission Preflight (jme-submission)

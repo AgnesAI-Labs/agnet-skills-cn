@@ -1,5 +1,6 @@
 ---
 name: "testing-mobile-api-authentication"
+name_ar: "اختبار مصادقة API لتطبيقات الجوال"
 description: >-
   'Tests authentication and authorization mechanisms in mobile application APIs to identify broken authentication, insecure token management, session fixation, privilege escalation, and IDOR vulnerabilities. Use when performing API security assessments against mobile app backends, testing JWT implementations, evaluating OAuth flows, or assessing session management. Activates for requests involving mobile API auth testing, token security assessment, OAuth mobile flow testing, or API authorization bypass. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - mobile
   - api
@@ -16,10 +18,14 @@ examples:
   - Use testing mobile api authentication for this task
   - Help me apply testing mobile api authentication to my current project
 name_zh: "移动应用 API 认证测试"
+description_ar: "يختبر آليات المصادقة والتخويل في واجهات API لتطبيقات الجوال لتحديد انكسار المصادقة وإدارة الرموز غير الآمنة وتثبيت الجلسة وتصعيد الامتيازات وثغرات IDOR. يُستخدم عند إجراء تقييمات أمان API لخدمات تطبيقات الجوال الخلفية أو اختبار تنفيذات JWT أو تقييم تدفقات OAuth أو تقييم إدارة الجلسات. يُفعَّل للطلبات المتعلقة باختبار مصادقة API للجوال أو تقييم أمان الرموز أو اختبار تدفق OAuth للجوال أو تجاوز تخويل API."
 description_zh: "测试移动应用后端 API 的认证与授权机制，识别认证失效、令牌管理不当、会话固定、权限提升和 IDOR 漏洞，覆盖 JWT、OAuth 流程以及 BOLA 场景，适用于移动 API 渗透测试。"
 examples_zh:
   - "抓取这个 App 的流量，测试它的登录接口和令牌刷新机制有没有问题"
   - "检查移动端 OAuth 流程的 PKCE 和 redirect 校验，以及接口的 IDOR"
+examples_ar:
+  - "استخدم اختبار مصادقة API لتطبيقات الجوال لهذه المهمة"
+  - "ساعدني في تطبيق اختبار مصادقة API لتطبيقات الجوال على مشروعي الحالي"
 ---
 # Testing Mobile API Authentication
 

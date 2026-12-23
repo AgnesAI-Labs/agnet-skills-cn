@@ -1,17 +1,23 @@
 ---
 name: continuous-learning
+name_ar: "التعلم المستمر (v1 مهجور)"
 name_zh: "持续学习 v1"
+description_ar: "[OBSOLETO - usar continuous-learning-v2] مستخرج مهارات بخطاف Stop v1 قديم. v2 مجموعة شاملة صريحة مع تعلم قائم على الغرائز، ونطاق مشروع، وخطافات موثوقة. لا تستدعِ v1؛ وجّه طلبات التعلم المستمر وتعلم الجلسة واستخراج الأنماط إلى continuous-learning-v2."
 description: "[OBSOLETO - usar continuous-learning-v2] Extractor de skill por hook Stop v1 heredado. v2 es un superconjunto estricto con aprendizaje basado en instintos, con alcance de proyecto y hooks confiables. No invocar v1; dirigir solicitudes de aprendizaje continuo, aprendizaje de sesión y extracción de patrones a continuous-learning-v2."
 description_zh: "已废弃的 v1 版持续学习技能（基于 Stop hook 的模式提取），v2 是其严格超集。所有持续学习、会话学习与模式提取请求请改用 continuous-learning-v2。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Where did continuous learning v1 go?"
   - "Migrate my v1 setup to v2"
 examples_zh:
   - "持续学习 v1 去哪了？"
   - "把我的 v1 配置迁到 v2"
+examples_ar:
+  - "إلى أين ذهب continuous learning v1؟"
+  - "رحّل إعداد v1 الخاص بي إلى v2"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

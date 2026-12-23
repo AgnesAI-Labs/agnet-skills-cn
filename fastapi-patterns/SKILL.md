@@ -1,17 +1,23 @@
 ---
 name: fastapi-patterns
+name_ar: "أنماط FastAPI"
 name_zh: "FastAPI 模式"
+description_ar: "أنماط FastAPI لواجهات API غير المتزامنة، وحقن الاعتماديات، ونماذج الطلب والاستجابة في Pydantic، وتوثيق OpenAPI، والاختبارات، والأمان، والجاهزية للإنتاج."
 description: FastAPI patterns for async APIs, dependency injection, Pydantic request and response models, OpenAPI docs, tests, security, and production readiness.
 description_zh: "FastAPI 生产模式：异步 API、依赖注入、Pydantic 请求/响应模型、OpenAPI 文档、测试、安全与生产就绪。构建或评审 FastAPI 应用时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Structure this FastAPI service properly"
   - "Review our dependency injection setup"
 examples_zh:
   - "把这个 FastAPI 服务的结构理顺"
   - "评审一下我们的依赖注入配置"
+examples_ar:
+  - "نظّم خدمة FastAPI هذه بشكل صحيح"
+  - "راجع إعداد حقن الاعتماديات لدينا"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

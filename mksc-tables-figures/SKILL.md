@@ -1,5 +1,6 @@
 ---
 name: "mksc-tables-figures"
+name_ar: "الجداول والأشكال في Marketing Science"
 description: >-
   Use when building the exhibits for a Marketing Science manuscript — estimate tables, model-fit tables, comparative-statics figures, and counterfactual/policy-simulation exhibits in INFORMS house style. Designs the exhibits; it does not run the estimation (mksc-data-analysis) or write the prose (mksc-writing-style).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - mksc
   - tables
@@ -16,10 +18,14 @@ examples:
   - Use mksc tables figures for this task
   - Help me apply mksc tables figures to my current project
 name_zh: "《Marketing Science》图表制作"
+description_ar: "استخدمه عند بناء المعروضات لمخطوطة Marketing Science — جداول التقدير، وجداول ملاءمة النموذج، وأشكال الإحصاءات المقارنة، ومعروضات الحالات المضادة للواقع/محاكاة السياسات بأسلوب INFORMS. يصمم المعروضات؛ ولا يشغّل التقدير (mksc-data-analysis) ولا يكتب النثر (mksc-writing-style)."
 description_zh: "按 INFORMS 体例设计 Marketing Science 稿件的图表：结构参数估计表、模型拟合对比表、比较静态图和反事实政策模拟图，把需求与供给、弹性与隐含加成说清楚，让模型机制和结论一目了然。"
 examples_zh:
   - "我的比较静态结果都埋在正文里，帮我画一张能看清价格随参数变化的图"
   - "按 INFORMS 排版要求重做这篇 Marketing Science 稿件的估计表和模型拟合表"
+examples_ar:
+  - "استخدم الجداول والأشكال في Marketing Science لهذه المهمة"
+  - "ساعدني في تطبيق الجداول والأشكال في Marketing Science على مشروعي الحالي"
 ---
 
 # Tables & Figures (mksc-tables-figures)

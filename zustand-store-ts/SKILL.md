@@ -1,17 +1,23 @@
 ---
 name: zustand-store-ts
+name_ar: "متاجر Zustand مع TypeScript"
 name_zh: "Zustand Store"
+description_ar: "إنشاء متاجر Zustand بـ TypeScript، مع وسيط subscribeWithSelector وفصل صحيح بين الحالة والإجراء. يُستخدم عند بناء إدارة حالة في React، أو إنشاء متاجر عالمية، أو تنفيذ أنماط حالة تفاعلية بـ Zustand."
 description: Create Zustand stores with TypeScript, subscribeWithSelector middleware, and proper state/action separation. Use when building React state management, creating global stores, or implementing reactive state patterns with Zustand.
 description_zh: "用 TypeScript 创建 Zustand store：subscribeWithSelector 中间件与规范的状态/动作分离，面向全局状态与响应式状态模式。做 React 状态管理时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Create a typed store for our cart"
   - "Wire subscribeWithSelector into this store"
 examples_zh:
   - "给购物车建一个类型化的 store"
   - "给这个 store 接上 subscribeWithSelector"
+examples_ar:
+  - "أنشئ متجرًا منسوخ الأنواع لسلة مشترياتنا"
+  - "اربط subscribeWithSelector بهذا المتجر"
 author: Microsoft
 version: 1.0.0
 tags:

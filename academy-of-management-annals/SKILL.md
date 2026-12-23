@@ -1,5 +1,6 @@
 ---
 name: "academy-of-management-annals"
+name_ar: "Academy of Management Annals"
 description: >-
   Use when targeting Academy of Management Annals (AMA) or deciding whether a management / organizational review or integrative article fits this venue. Encodes the journal's fit, framing, contribution bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - academy
   - management
@@ -16,10 +18,14 @@ examples:
   - Use academy of management annals for this task
   - Help me apply academy of management annals to my current project
 name_zh: "《Academy of Management Annals》匹配"
+description_ar: "يُستخدم عند استهداف Academy of Management Annals (AMA) أو تقرير مدى ملاءمة مراجعة إدارية/تنظيمية أو مقالة تكاملية لهذا المحفل. يضبط ملاءمة المجلة، والتأطير، وعتبة الإسهام، والأسلوب الداخلي، وإعادة فحص التقديم الرسمي، ومحددات الرفض السريع."
 description_zh: "判断管理或组织领域的综述与整合性文章是否适合投 Academy of Management Annals（AMA）：该刊只发长篇、议程设置型的综述而非原创理论（AMR）或实证（AMJ），技能给出来源定位、贡献门槛、体例要求、官方投稿复核与桌拒经验。"
 examples_zh:
   - "我这篇组织行为学的整合综述适不适合投 Academy of Management Annals？"
   - "AMJ 和 AMA 都叫管理学会期刊，我的综述型论文该投哪一本？"
+examples_ar:
+  - "استخدم Academy of Management Annals لهذه المهمة"
+  - "ساعدني في تطبيق Academy of Management Annals على مشروعي الحالي"
 ---
 
 # Academy of Management Annals (academy-of-management-annals)

@@ -1,5 +1,6 @@
 ---
 name: "jpart-writing-style"
+name_ar: "أسلوب الكتابة في JPART"
 description: >-
   Use when drafting or polishing a Journal of Public Administration Research and Theory (JPART) manuscript so it reads as theory-plus-rigor, follows OUP author-date style, and fits the ~12,000-word cap that includes the abstract, tables, and references. Tightens prose and format; it does not invent content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jpart
   - style
@@ -15,10 +17,14 @@ examples:
   - Use jpart writing style for this task
   - Help me apply jpart writing style to my current project
 name_zh: "《Journal of Public Administration Research and Theory》写作规范"
+description_ar: "استخدم هذه المهارة عند صياغة أو تنقيح مخطوطة في Journal of Public Administration Research and Theory (JPART) بحيث تُقرأ كنظرية مع صرامة، وتتبع نمط OUP للتاريخ-المؤلف، وتتوافق مع سقف ~12,000 كلمة الذي يشمل الملخص والجداول والمراجع. تشدد النثر والتنسيق؛ ولا تختلق المحتوى."
 description_zh: "打磨 JPART 稿件文字，使其呈现理论加严谨证据、遵循 OUP 作者年份体例并控制在含摘要、表格和参考文献约 12000 词的上限内，摘要按理论、方法数据、结果、理论启示的顺序行文。"
 examples_zh:
   - "帮我把 JPART 摘要按理论、方法、结果、理论启示的顺序重写"
   - "JPART 稿件超过 12000 词，帮我压缩行文又不丢论证"
+examples_ar:
+  - "استخدم أسلوب الكتابة في JPART لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب الكتابة في JPART على مشروعي الحالي"
 ---
 
 # Writing Style (jpart-writing-style)

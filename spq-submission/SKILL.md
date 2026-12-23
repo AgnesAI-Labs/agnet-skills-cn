@@ -1,5 +1,6 @@
 ---
 name: "spq-submission"
+name_ar: "تقديم إلى SPQ"
 description: >-
   Use when running the final pre-submission preflight for Social Psychology Quarterly (SPQ) via SageTrack / ScholarOne Manuscript Central — article type, blinded manuscript plus separate title page, word/abstract caps, keywords, ASA Style Guide formatting, the $25 processing fee and its waivers, and ethics. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - spq
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use spq submission for this task
   - Help me apply spq submission to my current project
 name_zh: "《Social Psychology Quarterly》投稿检查"
+description_ar: "استخدمه عند إجراء الفحص النهائي قبل التقديم إلى Social Psychology Quarterly (SPQ) عبر SageTrack / ScholarOne Manuscript Central — نوع المقال، والمخطوطة المجهولة مع صفحة عنوان منفصلة، وحدود الكلمات/الملخص، والكلمات المفتاحية، وتنسيق دليل أسلوب ASA، ورسوم المعالجة 25$ وإعفاءاتها، والأخلاقيات. فحوصات نهائية؛ ولا يصوغ المحتوى."
 description_zh: "在 SageTrack/ScholarOne 提交 SPQ 稿件前做预检：核对文章类型、匿名正文与单独标题页、篇幅与摘要上限、关键词、ASA 格式、25 美元处理费及减免和伦理声明。"
 examples_zh:
   - "投 SPQ 前帮我检查匿名稿、标题页和摘要字数"
   - "SPQ 投稿系统要交哪些文件，帮我核对处理费和 ASA 格式"
+examples_ar:
+  - "استخدم تقديم إلى SPQ لهذه المهمة"
+  - "ساعدني في تطبيق تقديم إلى SPQ على مشروعي الحالي"
 ---
 
 # Submission Preflight (spq-submission)

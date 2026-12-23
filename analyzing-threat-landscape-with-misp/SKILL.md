@@ -1,5 +1,6 @@
 ---
 name: "analyzing-threat-landscape-with-misp"
+name_ar: "تحليل مشهد التهديدات بـ MISP"
 description: >-
   Query a MISP (Malware Information Sharing Platform) instance via PyMISP to compute event statistics, IOC type breakdowns, threat actor galaxy clusters, and tag trends, and generate threat landscape reports with temporal trends. Use when asked to analyze threat intelligence data, summarize top threat actors or malware families, or produce a CTI landscape report from MISP events.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - threat
   - landscape
@@ -16,10 +18,14 @@ examples:
   - Use analyzing threat landscape with misp for this task
   - Help me apply analyzing threat landscape with misp to my current project
 name_zh: "MISP 威胁态势分析"
+description_ar: "يستعلم عن مثيل MISP (Malware Information Sharing Platform) عبر PyMISP لحساب إحصاءات الأحداث وتوزيعات أنواع IOC وعناقيد مجرات جهات التهديد واتجاهات الوسوم، ويولّد تقارير مشهد التهديدات مع اتجاهات زمنية. يُستخدم عند طلب تحليل بيانات استخبارات التهديد أو تلخيص أبرز جهات التهديد أو عائلات البرمجيات الخبيثة أو إنتاج تقرير مشهد CTI من أحداث MISP."
 description_zh: "通过 PyMISP 查询 MISP 实例，统计事件数量、IOC 类型分布、威胁组织 galaxy 聚类和标签趋势，并生成带时间趋势的威胁态势报告，适合总结主要威胁组织或恶意家族。"
 examples_zh:
   - "用 PyMISP 拉一下最近三个月的事件，统计主要威胁组织和恶意家族排名"
   - "基于 MISP 数据生成一份带时间趋势的威胁态势报告"
+examples_ar:
+  - "استخدم تحليل مشهد التهديدات بـ MISP لهذه المهمة"
+  - "ساعدني في تطبيق تحليل مشهد التهديدات بـ MISP على مشروعي الحالي"
 ---
 
 

@@ -1,5 +1,6 @@
 ---
 name: cookie-consent
+name_ar: "موافقة ملفات تعريف الارتباط"
 description: >-
   Implement GDPR and ePrivacy-compliant cookie consent: a banner with equal
   Accept and Reject buttons, per-category choices, stored consent records,
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - cookie-consent
   - gdpr
@@ -23,11 +25,15 @@ examples:
   - Use cookie consent for this task
   - Help me apply cookie consent to my current project
 name_zh: "Cookie 同意合规"
+description_ar: "نفّذ موافقة على ملفات تعريف الارتباط متوافقة مع GDPR وePrivacy: لافتة بأزرار قبول ورفض متساوية، وخيارات لكل فئة، وسجلات موافقة مخزنة، وتحليلات مشروطة بالموافقة مع Google Consent Mode v2، وGlobal Privacy Control. استخدمه عند إضافة لافتة ملفات تعريف الارتباط، أو إدارة الموافقة التسويقية، أو تحقيق امتثال GDPR لمستخدمي الاتحاد الأوروبي، أو دمج الموافقة مع منصات التحليلات."
 description_zh: >-
   实现符合 GDPR 与 ePrivacy 的 cookie 同意机制，包括接受与拒绝按钮对等的横幅、按类别授权、同意记录存储、Google Consent Mode v2 的同意门控分析以及 Global Privacy Control 支持。
 examples_zh:
   - "给 Next.js 网站加一个 GDPR 合规的 cookie 横幅，拒绝按钮要和接受一样明显"
   - "把我们的 GA4 分析配置成默认拒绝，只在用户同意后才加载，并记录同意日志"
+examples_ar:
+  - "استخدم موافقة ملفات تعريف الارتباط لهذه المهمة"
+  - "ساعدني في تطبيق موافقة ملفات تعريف الارتباط على مشروعي الحالي"
 ---
 
 # Cookie Consent

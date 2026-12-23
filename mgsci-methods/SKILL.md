@@ -1,5 +1,6 @@
 ---
 name: "mgsci-methods"
+name_ar: "منهجيات Management Science"
 description: >-
   Use when choosing and defending the method for a Management Science (INFORMS) manuscript — selecting an analytical modeling approach (optimization, stochastic, game/economic theory) or an empirical design (econometric identification, lab/field experiment, structural, data science) that matches the question and the Department's standards. It designs; it does not execute the analysis (mgsci-data-analysis).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - mgsci
   - methods
@@ -15,10 +17,14 @@ examples:
   - Use mgsci methods for this task
   - Help me apply mgsci methods to my current project
 name_zh: "《Management Science》研究方法"
+description_ar: "استخدمه عند اختيار المنهج والدفاع عنه لمخطوطة Management Science (INFORMS) — اختيار منهج نمذجة تحليلية (تحسين، عشوائي، نظرية الألعاب/الاقتصاد) أو تصميم تجريبي (تحديد اقتصادي قياسي، تجربة مختبَرية/ميدانية، بنيوي، علم بيانات) يناسب السؤال ومعايير القسم. يصمّم؛ ولا ينفّذ التحليل (mgsci-data-analysis)."
 description_zh: "为 Management Science 稿件选择并论证研究方法，在优化、随机模型、博弈与经济学理论等解析方法，或计量识别、实验室与田野实验、结构模型和数据科学等实证设计间做匹配，符合目标学系标准。"
 examples_zh:
   - "帮我判断这个研究问题该用解析模型还是实证设计"
   - "审稿人质疑我的识别策略撑不起因果主张，帮我论证或更换方法"
+examples_ar:
+  - "استخدم منهجيات Management Science لهذه المهمة"
+  - "ساعدني في تطبيق منهجيات Management Science على مشروعي الحالي"
 ---
 
 # Methods & Design (mgsci-methods)

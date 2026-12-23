@@ -1,5 +1,6 @@
 ---
 name: "advmat-supplementary"
+name_ar: "المعلومات الداعمة Advanced Materials"
 description: >-
   Use when partitioning content between an Advanced Materials main text and its Supporting Information, ensuring the paper stands alone while extended data, full experimental detail, and secondary characterization live in the SI. Organizes the Supporting Information; does not write the main text.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - advmat
   - supplementary
@@ -15,10 +17,14 @@ examples:
   - Use advmat supplementary for this task
   - Help me apply advmat supplementary to my current project
 name_zh: "《Advanced Materials》补充材料"
+description_ar: "يُستخدم عند تقسيم المحتوى بين المتن الرئيسي لـ Advanced Materials ومعلوماته الداعمة، مع ضمان أن تقف الورقة بذاتها بينما تعيش البيانات الموسعة وتفاصيل التجارب الكاملة والتوصيف الثانوي في SI. ينظّم المعلومات الداعمة؛ ولا يكتب المتن الرئيسي."
 description_zh: "划分 Advanced Materials 正文与 Supporting Information 的内容边界：正文必须能独立说服读者，扩展数据、完整实验细节和次要表征放入 SI，避免 SI 成为中心进展的承重墙。"
 examples_zh:
   - "这篇 Advanced Materials 正文超页数了，帮我决定哪些内容移去 Supporting Information"
   - "我的补充材料是不是太关键了，正文离开 SI 还能读得懂吗？"
+examples_ar:
+  - "استخدم المعلومات الداعمة Advanced Materials لهذه المهمة"
+  - "ساعدني في تطبيق المعلومات الداعمة Advanced Materials على مشروعي الحالي"
 ---
 
 # Advanced Materials Supporting Information (advmat-supplementary)

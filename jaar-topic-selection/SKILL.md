@@ -1,5 +1,6 @@
 ---
 name: "jaar-topic-selection"
+name_ar: "JAAR: اختيار الموضوع"
 description: >-
   Use when deciding whether a project fits the Journal of the American Academy of Religion (JAAR) and how to frame it. JAAR's bar is broad and fundamental interest to the study of religion across traditions and methods — a contribution only to one subfield will be returned for reframing before review. Frames the question; it does not do the research.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jaar
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use jaar topic selection for this task
   - Help me apply jaar topic selection to my current project
 name_zh: "《Journal of the American Academy of Religion》选题定位"
+description_ar: "يُستخدم عند تقرير ما إذا كان مشروع ما يناسب مجلة الجمعية الأمريكية لأكاديمية الدين (JAAR) وكيفية تأطيره. معيار JAAR هو الاهتمام الواسع والأساسي بدراسة الدين عبر التقاليد والمناهج؛ والمساهمة في مجال فرعي واحد فقط تُعاد لإعادة التأطير قبل المراجعة. يؤطر السؤال، ولا يجري البحث."
 description_zh: "判断项目是否契合 JAAR 并以该刊标准重新框定：JAAR 要求选题对跨传统、跨方法的宗教研究具有广泛而根本的意义，只面向单一子领域的稿件会在评审前被退回要求重新框定；本技能只处理选题与问题设定，不做研究。"
 examples_zh:
   - "我这个研究只对基督教史专家有意义，帮我按 JAAR 的标准重新框定选题"
   - "这篇文章适不适合投 JAAR，还是要改投宗教学子领域期刊？"
+examples_ar:
+  - "استخدم JAAR: اختيار الموضوع لهذه المهمة"
+  - "ساعدني في تطبيق JAAR: اختيار الموضوع على مشروعي الحالي"
 ---
 
 # Topic Selection & Reframing (jaar-topic-selection)

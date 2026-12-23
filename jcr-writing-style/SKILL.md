@@ -1,5 +1,6 @@
 ---
 name: "jcr-writing-style"
+name_ar: "أسلوب الكتابة — JCR"
 description: >-
   Use when polishing the prose of a Journal of Consumer Research (JCR) manuscript — front-loading the consumer insight, writing for an interdisciplinary readership, and conforming to JCR/Chicago house style, the 200-word abstract, and double-anonymized anonymization. Late-stage polish; do not use it to rescue a thin contribution (jcr-contribution-framing).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jcr
   - style
@@ -15,10 +17,14 @@ examples:
   - Use jcr writing style for this task
   - Help me apply jcr writing style to my current project
 name_zh: "《Journal of Consumer Research》写作规范"
+description_ar: "استخدمها عند صقل نص مخطوطة Journal of Consumer Research (JCR) — تقديم رؤية المستهلك في المقدمة، والكتابة لجمهور متعدد التخصصات، والالتزام بأسلوب JCR/Chicago، وملخص من 200 كلمة، والإخفاء مزدوج التعمية. صقل متأخر؛ لا تستخدمها لإنقاذ مساهمة رقيقة (jcr-contribution-framing)."
 description_zh: "润色 Journal of Consumer Research 稿件：把消费者洞见前置、为跨学科读者写作，并符合 JCR 与 Chicago 的体例、200 词摘要和双匿名要求。"
 examples_zh:
   - "帮我按 Journal of Consumer Research 的 Chicago 体例和 200 词限制改写摘要与标题层级"
   - "审稿人说另一个学科读不懂我的论证，帮我按 JCR 的跨学科读者定位重写引言"
+examples_ar:
+  - "استخدم أسلوب الكتابة — JCR لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب الكتابة — JCR على مشروعي الحالي"
 ---
 
 # Writing Style (jcr-writing-style)

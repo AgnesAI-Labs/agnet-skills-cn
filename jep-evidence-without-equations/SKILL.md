@@ -1,5 +1,6 @@
 ---
 name: "jep-evidence-without-equations"
+name_ar: "الأدلة دون معادلات — JEP"
 description: >-
   Use when presenting empirical or theoretical evidence credibly in a Journal of Economic Perspectives (JEP) article with minimal math — intuition, examples, well-chosen numbers, and honest caveats. Handles how evidence is conveyed in prose; defer figures/tables to jep-exhibits-for-general-readers and fairness across studies to jep-balance-and-objectivity.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jep
   - evidence
@@ -16,10 +18,14 @@ examples:
   - Use jep evidence without equations for this task
   - Help me apply jep evidence without equations to my current project
 name_zh: "《Journal of Economic Perspectives》无公式证据呈现"
+description_ar: "استخدمها عند عرض أدلة تجريبية أو نظرية بجدارة في مقالة Journal of Economic Perspectives (JEP) بحد أدنى من الرياضيات — الحدس، والأمثلة، والأرقام المختارة جيدًا، والتحفظات الصادقة. تتولى كيفية نقل الأدلة في النص؛ وأرجئ الأشكال/الجداول إلى jep-exhibits-for-general-readers والإنصاف بين الدراسات إلى jep-balance-and-objectivity."
 description_zh: "在《Journal of Economic Perspectives》文章里几乎不用公式地呈现实证或理论证据：靠直觉、实例、精心挑选的数字和诚实的保留条件说明效应大小、学界把握程度和可能的漏洞。"
 examples_zh:
   - "我的 JEP 段落满屏显著性水平，帮我改成平实语言讲清效应大小"
   - "帮我从这一堆估计里挑出三四个最能说明问题的数字并讲清量级"
+examples_ar:
+  - "استخدم الأدلة دون معادلات — JEP لهذه المهمة"
+  - "ساعدني في تطبيق الأدلة دون معادلات — JEP على مشروعي الحالي"
 ---
 
 # Evidence Without Equations (jep-evidence-without-equations)

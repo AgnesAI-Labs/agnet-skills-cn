@@ -1,5 +1,6 @@
 ---
 name: "auditing-cloud-with-cis-benchmarks"
+name_ar: "تدقيق السحابة بمعايير CIS"
 description: >-
   Audit AWS, Azure, and GCP environments against the CIS Foundations Benchmarks by running automated scans with tools like Prowler and ScoutSuite, interpreting failed controls, and tracking remediation for continuous compliance. Use when conducting a cloud security audit, validating CIS benchmark compliance (CIS v5 AWS, v4 Azure, v4 GCP), or setting up continuous cloud compliance monitoring.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - cloud
   - cis
@@ -16,10 +18,14 @@ examples:
   - Use auditing cloud with cis benchmarks for this task
   - Help me apply auditing cloud with cis benchmarks to my current project
 name_zh: "CIS 基准云环境合规审计"
+description_ar: "يدقق بيئات AWS وAzure وGCP مقابل CIS Foundations Benchmarks عبر تشغيل فحوصات آلية بأدوات مثل Prowler وScoutSuite، وتفسير الضوابط الفاشلة، وتتبع المعالجة للامتثال المستمر. يُستخدم عند إجراء تدقيق أمان سحابي أو التحقق من امتثال معيار CIS (CIS v5 AWS وv4 Azure وv4 GCP) أو إعداد مراقبة امتثال سحابية مستمرة."
 description_zh: "用 Prowler、ScoutSuite 等工具对 AWS、Azure 和 GCP 执行自动化扫描，对照 CIS Foundations Benchmarks（AWS v5、Azure v4、GCP v4）解读未通过的控制项并跟踪修复，以持续满足合规要求。"
 examples_zh:
   - "用 Prowler 按 CIS AWS v5 基准跑一遍我们账号，汇总所有 FAIL 的控制项"
   - "对照 CIS Azure v4 做云合规审计并生成修复跟踪清单"
+examples_ar:
+  - "استخدم تدقيق السحابة بمعايير CIS لهذه المهمة"
+  - "ساعدني في تطبيق تدقيق السحابة بمعايير CIS على مشروعي الحالي"
 ---
 
 # Auditing Cloud with CIS Benchmarks

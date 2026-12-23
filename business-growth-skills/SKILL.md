@@ -1,5 +1,6 @@
 ---
 name: business-growth-skills
+name_ar: "مهارات نمو الأعمال"
 description: >-
   Use when a growth request needs routing between customer-success-manager,
   sales-engineer, revenue-operations, contract-and-proposal-writer and
@@ -10,6 +11,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - business
   - customer-success
@@ -20,11 +22,15 @@ examples:
   - Use business growth skills for this task
   - Help me apply business growth skills to my current project
 name_zh: "业务增长技能路由"
+description_ar: "تُستخدم عندما يحتاج طلب نمو إلى توجيه بين customer-success-manager وsales-engineer وrevenue-operations وcontract-and-proposal-writer وsupport-ops."
 description_zh: >-
   增长类需求的路由入口，根据请求分发到客户成功经理、销售工程师、营收运营、合同与方案撰写、支持运营五个子技能，并说明各自适用场景与调用规则。
 examples_zh:
   - "我们续约率在下降，应该用哪个技能来诊断客户成功问题"
   - "有客户要报价合同，帮我路由到合同与方案撰写相关的技能"
+examples_ar:
+  - "استخدم مهارات نمو الأعمال لهذه المهمة"
+  - "ساعدني في تطبيق مهارات نمو الأعمال على مشروعي الحالي"
 ---
 
 # Business & Growth Skills — Router

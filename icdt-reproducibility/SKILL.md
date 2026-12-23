@@ -1,5 +1,6 @@
 ---
 name: "icdt-reproducibility"
+name_ar: "قابلية استنساخ ICDT"
 description: >-
   Use when strengthening the verifiability of an ICDT (International Conference on Database Theory) paper — the theory-venue analogue of reproducibility — covering complete and self-contained proofs, exact models and assumptions, claim-to-proof mapping, matching upper and lower bounds, consistency between the LIPIcs paper and the arXiv full version, and honest labeling of what is proved versus conjectured.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - icdt
   - reproducibility
@@ -15,10 +17,14 @@ examples:
   - Use icdt reproducibility for this task
   - Help me apply icdt reproducibility to my current project
 name_zh: "ICDT 可复现性"
+description_ar: "استخدمه عند تقوية قابلية التحقق من ورقة ICDT (International Conference on Database Theory) — النظير في منصة النظرية لقابلية الاستنساخ — ويغطي الأدلة الكاملة القائمة بذاتها، والنماذج والافتراضات الدقيقة، وربط الادعاء بالإثبات، والحدود العليا والدنيا المطابقة، واتساق ورقة LIPIcs مع النسخة الكاملة على arXiv، ووسم ما هو مُثبَت مقابل ما هو مُحدَّس بأمانة."
 description_zh: "在理论会议语境下提升 ICDT 论文的可验证性：证明完整自洽、精确陈述模型与假设、把每个结论对应到证明、确保上下界匹配、保持 LIPIcs 论文与 arXiv 完整版一致，并诚实区分已证明与猜想的内容。"
 examples_zh:
   - "帮我把 ICDT 论文里的每个定理和引理对应到附录中的完整证明"
   - "我的 LIPIcs 版本和 arXiv 完整版的定理编号不一致，怎么对齐"
+examples_ar:
+  - "استخدم قابلية استنساخ ICDT لهذه المهمة"
+  - "ساعدني في تطبيق قابلية استنساخ ICDT على مشروعي الحالي"
 ---
 
 # ICDT Reproducibility

@@ -1,5 +1,6 @@
 ---
 name: cowork-deal-room
+name_ar: "غرفة الصفقة"
 description: >-
   Uses Cowork-style multi-step analysis to process deal room documents --
   contracts, financials, org charts. Outputs risk assessment, term comparison,
@@ -10,6 +11,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - cowork
   - deal
@@ -18,11 +20,15 @@ examples:
   - Use cowork deal room for this task
   - Help me apply cowork deal room to my current project
 name_zh: "交易资料室尽调"
+description_ar: "يستخدم تحليلاً متعدد الخطوات بأسلوب Cowork لمعالجة وثائق غرفة الصفقة — العقود والبيانات المالية والمخططات التنظيمية. ينتج تقييم مخاطر ومقارنة شروط ونتائج رئيسية وتوصيات تفاوض."
 description_zh: >-
   按 Cowork 多步协作方式处理交易资料室中的合同、财务和架构文件，从法律、财务、组织等角度产出风险评估、条款对比、关键发现和谈判建议。
 examples_zh:
   - "帮我分析这个并购资料室里的合同和财务报表，出一份尽调风险报告和谈判建议"
   - "对比资料室里几份供应商合同的条款差异，标出对我们不利的条款"
+examples_ar:
+  - "استخدم غرفة الصفقة لهذه المهمة"
+  - "ساعدني في تطبيق غرفة الصفقة على مشروعي الحالي"
 ---
 
 # Cowork Deal Room Analyzer

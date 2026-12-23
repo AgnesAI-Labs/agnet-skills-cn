@@ -1,5 +1,6 @@
 ---
 name: ai-readiness-assessment
+name_ar: "تقييم جاهزية الذكاء الاصطناعي"
 description: >-
   Assesses how ready a business is for AI adoption across six dimensions.
   Evaluates data maturity, tech stack, team skills, process documentation,
@@ -12,6 +13,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - ai
   - readiness
@@ -20,11 +22,15 @@ examples:
   - Use ai readiness assessment for this task
   - Help me apply ai readiness assessment to my current project
 name_zh: "AI 就绪度评估"
+description_ar: "يقيّم مدى جاهزية عمل ما لتبنّي الذكاء الاصطناعي عبر ستة أبعاد. يقيّم نضج البيانات، ومكدس التقنية، ومهارات الفريق، وتوثيق العمليات، والميزانية، والثقافة. يولّد تقريرًا شاملًا ai-readiness-report.md بالدرجات وتحليل الفجوات ونقاط البداية الموصى بها. متوافق مع منهجية تدقيق OneWave AI."
 description_zh: >-
   从数据成熟度、技术栈、团队技能、流程文档、预算和文化六个维度评估企业采用 AI 的就绪程度，输出包含评分、差距分析和优先行动建议的 ai-readiness-report.md 报告。
 examples_zh:
   - "帮我们公司做一次 AI 就绪度评估，重点看数据成熟度和团队技能并给出评分"
   - "根据这份访谈和代码库情况生成 ai-readiness-report.md，列出最该先做的三件事"
+examples_ar:
+  - "استخدم تقييم جاهزية الذكاء الاصطناعي لهذه المهمة"
+  - "ساعدني في تطبيق تقييم جاهزية الذكاء الاصطناعي على مشروعي الحالي"
 ---
 
 # AI Readiness Assessment Skill

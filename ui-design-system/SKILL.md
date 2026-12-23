@@ -1,5 +1,6 @@
 ---
 name: ui-design-system
+name_ar: "نظام التصميم للواجهة"
 description: >-
   Use when building a design system: tokens, component docs, responsive scales
   or developer handoff. Generates tokens with design_token_generator.py.
@@ -9,6 +10,7 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - ui
   - design
@@ -17,11 +19,15 @@ examples:
   - Use ui design system for this task
   - Help me apply ui design system to my current project
 name_zh: "UI 设计系统搭建"
+description_ar: "يُستخدم عند بناء نظام تصميم: الرموز وتوثيق المكوّنات والمقاييس المتجاوبة أو التسليم للمطورين. يولّد الرموز باستخدام design_token_generator.py."
 description_zh: >-
   搭建 UI 设计系统，包括生成设计令牌和配色、计算字体与间距比例、建立组件体系、规划响应式设计并产出开发者交接文档。
 examples_zh:
   - "帮我生成一套包含主色阶和间距的 CSS 变量设计令牌"
   - "给这个组件库做一份响应式规范和开发交接文档"
+examples_ar:
+  - "استخدم نظام التصميم للواجهة لهذه المهمة"
+  - "ساعدني في تطبيق نظام التصميم للواجهة على مشروعي الحالي"
 ---
 
 # UI Design System

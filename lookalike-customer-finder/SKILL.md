@@ -1,5 +1,6 @@
 ---
 name: lookalike-customer-finder
+name_ar: "البحث عن عملاء مشابهين"
 description: >-
   Input your best customers and find 100+ companies that match the profile. Uses
   firmographic data, tech stack, growth signals, and similarity scoring to
@@ -11,6 +12,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - lookalike
   - customer
@@ -19,11 +21,15 @@ examples:
   - Use lookalike customer finder for this task
   - Help me apply lookalike customer finder to my current project
 name_zh: "相似客户挖掘"
+description_ar: "أدخل أفضل عملائك واعثر على أكثر من 100 شركة تطابق الملف التعريفي. يستخدم بيانات الشركات وحزمة التقنيات وإشارات النمو والتنقيط بالتشابه لتحديد العملاء المحتملين المثاليين. استخدمه عند بناء قوائم الحسابات المستهدفة أو التوسع إلى أسواق جديدة."
 description_zh: >-
   根据现有最佳客户的特征，结合企业画像、技术栈和增长信号做相似度评分，挖掘 100 家以上高匹配度的目标客户并生成分级名单。
 examples_zh:
   - "以我们签下的 10 家大客户为样本，找一批相似的公司"
   - "帮我生成一份带相似度评分的 B2B 目标客户名单"
+examples_ar:
+  - "استخدم البحث عن عملاء مشابهين لهذه المهمة"
+  - "ساعدني في تطبيق البحث عن عملاء مشابهين على مشروعي الحالي"
 ---
 
 # Lookalike Customer Finder

@@ -1,5 +1,6 @@
 ---
 name: contract-redliner
+name_ar: "محرر العقود المتتبع"
 description: >-
   Reads a contract and generates redline suggestions with replacement language.
   Identifies unfavorable terms, missing protections, ambiguous language,
@@ -13,6 +14,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - contract
   - redliner
@@ -20,11 +22,15 @@ examples:
   - Use contract redliner for this task
   - Help me apply contract redliner to my current project
 name_zh: "合同修订标红"
+description_ar: "يقرأ عقداً ويولّد اقتراحات تعديل متتبعة بلغة بديلة. يحدد البنود غير المواتية، والحمايات المفقودة، واللغة الغامضة، والتعرض للمسؤولية، ومخاطر الملكية الفكرية، وفخاخ الإنهاء، ومزالق التجديد التلقائي. ينتج contract-review.md بتحليل بنداً ببند، وتقييمات المخاطر، وتنسيق التغييرات المتتبعة، ونقاط حوار التفاوض. استخدمه عندما يريد المستخدم علامات التعديل المتتبعة أو تعليمات العقد أو تعديلات مقترحة للعقد."
 description_zh: >-
   阅读合同并生成带替换措辞的修订建议，识别不利条款、缺失保护、歧义表述、责任风险、知识产权问题和自动续约陷阱，输出逐条分析和谈判要点。
 examples_zh:
   - "帮我把这份服务合同里不公平的条款标出来，并给出替换措辞"
   - "这份合同有自动续约陷阱，帮我写几条谈判要点"
+examples_ar:
+  - "استخدم محرر العقود المتتبع لهذه المهمة"
+  - "ساعدني في تطبيق محرر العقود المتتبع على مشروعي الحالي"
 ---
 
 # Contract Redliner

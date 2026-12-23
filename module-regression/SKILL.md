@@ -1,17 +1,23 @@
 ---
 name: module-regression
+name_ar: "الانحدار بين الوحدات"
 name_zh: "模块回归台账"
+description_ar: "أدِر الانحدار بين الوحدات في المستودعات الكبيرة بسجل REGRESSION.md يسجّل مستهلكي كل وحدة اللاحقة وأمر القبول القابل للتنفيذ. بعد التغيير، شغّل الوحدة المتغيرة وكل أمر لاحق متأثر، واستخدم أكواد الخروج المرصودة كدليل انحدار ضمن سياسة التسليم للمشروع. استخدمه لانحدار الوحدات وسجلات الانحدار وتدقيق الأثر والتحقق اللاحق والتغييرات التي قد يؤدي تعديل A فيها إلى كسر B."
 description: "Govern cross-module regression in large repositories with a REGRESSION.md ledger that records each module's downstream consumers and executable acceptance command. After a change, run the changed module and every affected downstream command, and use observed exit codes as regression evidence under the project's delivery policy. Use for module regression, regression ledgers, impact audits, downstream verification, and changes where modifying A may break B."
 description_zh: "用 REGRESSION.md 台账治理大型仓库的跨模块回归：记录每个模块的下游消费方与可执行的验收命令，变更后运行受影响的所有下游命令、以退出码作为回归证据。改了 A 可能弄坏 B 的场景使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Verify downstream modules after this change"
   - "Maintain our regression ledger"
 examples_zh:
   - "这次改动之后把下游模块都验证一遍"
   - "维护一下我们的回归台账"
+examples_ar:
+  - "تحقق من الوحدات اللاحقة بعد هذا التغيير"
+  - "حافظ على سجل الانحدار لدينا"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

@@ -1,5 +1,6 @@
 ---
 name: "performing-ransomware-response"
+name_ar: "الاستجابة للفدية"
 description: >-
   'Executes a structured ransomware incident response from detection through containment, forensic analysis, decryption assessment, recovery, and post-incident hardening, covering ransom negotiation, backup integrity verification, and regulatory notification. Use when actively responding to a ransomware outbreak or crypto-ransomware infection, or deciding on ransom payment and containment steps. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - ransomware
   - response
@@ -15,10 +17,14 @@ examples:
   - Use performing ransomware response for this task
   - Help me apply performing ransomware response to my current project
 name_zh: "勒索软件事件响应"
+description_ar: "ينفّذ استجابة منظمة لحوادث برامج الفدية من الكشف عبر الاحتواء والتحليل الجنائي وتقييم فك التشفير والتعافي وتقوية ما بعد الحادث، بما يغطي التفاوض على الفدية والتحقق من سلامة النسخ الاحتياطية والإشعار التنظيمي. استخدمه عند الاستجابة الفعلية لتفشي برامج الفدية أو إصابة crypto-ransomware، أو تقرير دفع الفدية وخطوات الاحتواء."
 description_zh: "执行从检测、遏制、取证分析、解密评估、恢复到事后加固的勒索软件响应流程，涵盖赎金谈判决策、备份完整性验证和监管通报要求。"
 examples_zh:
   - "生产环境正在被勒索软件加密，帮我按标准流程做遏制、取证和恢复决策"
   - "发现勒索信后，怎么评估能不能用备份恢复、要不要考虑支付赎金"
+examples_ar:
+  - "استخدم الاستجابة للفدية لهذه المهمة"
+  - "ساعدني في تطبيق الاستجابة للفدية على مشروعي الحالي"
 ---
 
 # Performing Ransomware Response

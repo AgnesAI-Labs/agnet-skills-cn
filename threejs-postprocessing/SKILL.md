@@ -1,5 +1,6 @@
 ---
 name: threejs-postprocessing
+name_ar: "المعالجة اللاحقة في Three.js"
 description: >-
   Three.js post-processing: composer pass chains, built-in renderer effects, and
   the WebGPU/TSL node pipeline — bloom, depth of field, ambient occlusion,
@@ -11,6 +12,7 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - threejs
   - postprocessing
@@ -18,11 +20,15 @@ examples:
   - Use threejs postprocessing for this task
   - Help me apply threejs postprocessing to my current project
 name_zh: "Three.js 后处理"
+description_ar: "المعالجة اللاحقة في Three.js: سلاسل تمرير المُركِّب، وتأثيرات المُصيّر المدمجة، وخط أنابيب عُقد WebGPU/TSL — التوهج (bloom)، وعمق الميدان، والانسداد المحيطي، وتأثيرات الشاشة المخصصة. يُستخدم عند إضافة تأثيرات بصرية أو تصحيح الألوان أو التمويه أو التوهج أو شيدرات الشاشة، على WebGL أو بـ WebGPU وTSL."
 description_zh: >-
   讲解 Three.js 后处理管线，包括 composer 通道链、内置渲染器特效和 WebGPU/TSL 节点管线，涵盖泛光、景深、环境光遮蔽与自定义屏幕特效，适合在 WebGL 或 WebGPU 场景中添加视觉效果和色彩分级。
 examples_zh:
   - "给 Three.js 场景加上泛光和景深，并说明各个后处理 pass 的正确顺序"
   - "我想把现有的屏幕特效改成 WebGPU 下的 TSL 节点材质，该怎么迁移"
+examples_ar:
+  - "استخدم المعالجة اللاحقة في Three.js لهذه المهمة"
+  - "ساعدني في تطبيق المعالجة اللاحقة في Three.js على مشروعي الحالي"
 ---
 
 # Three.js Post-Processing

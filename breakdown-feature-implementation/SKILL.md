@@ -1,17 +1,23 @@
 ---
 name: breakdown-feature-implementation
+name_ar: "تفكيك تنفيذ الميزة"
 name_zh: "特性实现计划"
+description_ar: "موجز لإنشاء خطط تنفيذ تفصيلية للميزات، متبعًا بنية monorepo الخاصة بـ Epoch."
 description: Prompt for creating detailed feature implementation plans, following Epoch monorepo structure.
 description_zh: "按 Epoch monorepo 结构生成详细的特性实现计划。拿到特性 PRD 后需要落地为技术实施步骤时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Create an implementation plan for this feature"
   - "Break this feature into implementation steps"
 examples_zh:
   - "给这个特性写一份实现计划"
   - "把这个特性拆成实施步骤"
+examples_ar:
+  - "أنشئ خطة تنفيذ لهذه الميزة"
+  - "قسّم هذه الميزة إلى خطوات تنفيذ"
 author: GitHub
 version: 1.0.0
 tags:

@@ -1,5 +1,6 @@
 ---
 name: "pnasnexus-abstract"
+name_ar: "ملخص PNAS Nexus"
 description: >-
   Use to write the PNAS Nexus abstract — a single self-contained paragraph of up to 250 words, with no headings, quantified and accessible to a broad scientific audience. Distinguishes the abstract (what/how/found, for scientists) from the 50–120-word Significance Statement (why-it-matters, for everyone). Late-stage polish.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - pnasnexus
   - abstract
@@ -15,10 +17,14 @@ examples:
   - Use pnasnexus abstract for this task
   - Help me apply pnasnexus abstract to my current project
 name_zh: "《PNAS Nexus》摘要"
+description_ar: "يُستخدم لكتابة ملخص PNAS Nexus: فقرة واحدة مستقلة لا تتجاوز 250 كلمة، بلا عناوين، كمية وميسرة لجمهور علمي واسع. يميز الملخص (ماذا/كيف/النتائج، للعلماء) عن بيان الأهمية المكون من 50–120 كلمة (لماذا يهم، للجميع). لصقل المراحل المتأخرة."
 description_zh: "打磨 PNAS Nexus 的摘要：写成不超过 250 词、无小标题的单段自足文字，结果量化且面向广泛科学读者，并与 50–120 词的意义声明区分开。适合投稿后期的摘要精修。"
 examples_zh:
   - "帮我把 PNAS Nexus 摘要压到 250 词以内并改成单段无标题"
   - "我的摘要读起来像方法回顾，能按 PNAS Nexus 要求重写成有结果的摘要吗？"
+examples_ar:
+  - "استخدم ملخص PNAS Nexus لهذه المهمة"
+  - "ساعدني في تطبيق ملخص PNAS Nexus على مشروعي الحالي"
 ---
 
 # Abstract (pnasnexus-abstract)

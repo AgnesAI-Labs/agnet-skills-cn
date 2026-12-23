@@ -1,5 +1,6 @@
 ---
 name: "jhe-identification"
+name_ar: "التحديد — JHE"
 description: >-
   Use when the identification argument is the bottleneck for a Journal of Health Economics (JHE) manuscript — quasi-experimental health-policy variation, selection into insurance/treatment, eligibility RD, or structural identification of demand/provider parameters. Stress-tests the data-to-estimand mapping to the JHE bar before exhibits are finalized; it does not write prose or build the package.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jhe
   - identification
@@ -15,10 +17,14 @@ examples:
   - Use jhe identification for this task
   - Help me apply jhe identification to my current project
 name_zh: "《Journal of Health Economics》识别策略"
+description_ar: "استخدمها عندما تكون حجة التحديد هي العقبة لمخطوطة Journal of Health Economics (JHE) — تباين شبه تجريبي في السياسة الصحية، أو الاختيار في التأمين/العلاج، أو RD الأهلية، أو التحديد البنيوي لمعلمات الطلب/المقدم. تختبر ربط البيانات بالمقدار المستهدف إلى معيار JHE قبل إنهاء العروض؛ ولا تكتب النص ولا تبني الحزمة."
 description_zh: "当《Journal of Health Economics》（JHE）稿件的识别论证卡壳时，审视准实验健康政策变动、保险或治疗选择、资格断点回归以及需求与供方参数的结构识别，检查从数据到估计量的对应是否达到该刊标准。"
 examples_zh:
   - "我的医保参保效应被选择偏误污染了，怎么按 JHE 的要求做识别设计？"
   - "用 65 岁 Medicare 资格断点做 RD，需要准备哪些检验和辩护？"
+examples_ar:
+  - "استخدم التحديد — JHE لهذه المهمة"
+  - "ساعدني في تطبيق التحديد — JHE على مشروعي الحالي"
 ---
 
 # Identification Strategy (jhe-identification)

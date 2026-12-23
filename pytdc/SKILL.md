@@ -1,5 +1,6 @@
 ---
 name: pytdc
+name_ar: "PyTDC"
 description: >-
   Provides Therapeutics Data Commons workflows through PyTDC for registry
   discovery, dataset access, task-aware splits, evaluator metrics, benchmark
@@ -11,17 +12,22 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - pytdc
 examples:
   - Use pytdc for this task
   - Help me apply pytdc to my current project
 name_zh: "PyTDC 治疗学数据"
+description_ar: "يوفر تدفقات عمل Therapeutics Data Commons عبر PyTDC لاكتشاف السجل، والوصول إلى مجموعات البيانات، والتقسيمات الواعية بالمهام، ومقاييس المُقيّم، ومجموعات المعايير، وتقييم أوراكل الجزيئي المحدود. استخدمه عند العمل مع مجموعات بيانات أو معايير التعلم الآلي العلاجي في TDC."
 description_zh: >-
   通过 PyTDC 访问 Therapeutics Data Commons，涵盖任务发现、数据集加载、按任务划分数据、评估指标、基准分组以及有边界的分子 oracle 打分。
 examples_zh:
   - "用 PyTDC 加载这个治疗学数据集，按任务要求划分训练测试集并计算评估指标"
   - "帮我用 PyTDC 的分子 oracle 给这批候选分子打分并查看基准分组"
+examples_ar:
+  - "استخدم PyTDC لهذه المهمة"
+  - "ساعدني في تطبيق PyTDC على مشروعي الحالي"
 ---
 
 # PyTDC (Therapeutics Data Commons)

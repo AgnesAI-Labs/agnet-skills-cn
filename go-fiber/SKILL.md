@@ -1,5 +1,6 @@
 ---
 name: go-fiber
+name_ar: "إطار Fiber لـ Go"
 description: >-
   Fiber is an Express.js-inspired web framework for Go built on Fasthttp. Use it
   when a user asks to "build a REST API in Go with Fiber", "add middleware or
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - go
   - fiber
@@ -23,11 +25,15 @@ examples:
   - Use go fiber for this task
   - Help me apply go fiber to my current project
 name_zh: "Go Fiber Web 框架"
+description_ar: "Fiber إطار عمل ويب للغة Go مستوحى من Express.js ومبني على Fasthttp. استخدمه عندما يطلب المستخدم «بناء REST API بلغة Go باستخدام Fiber» أو «إضافة برمجيات وسيطة أو تحديد معدل الطلبات إلى تطبيق Fiber» أو «ربط JSON والتحقق منه في Fiber» أو «ترحيل Fiber v2 إلى v3» أو «تنظيم المسارات باستخدام مجموعات». يغطي الإعداد والمعالجات وربط الطلبات والبرمجيات الوسيطة ومعالجة الأخطاء والإغلاق السلس في Fiber v3، مع ذكر اختلافات v2."
 description_zh: >-
   Fiber 是基于 Fasthttp、风格类似 Express 的 Go Web 框架，用于构建 REST API，支持路由分组、请求绑定校验、中间件、限流和优雅关闭，并说明 v2 到 v3 的差异。
 examples_zh:
   - "用 Fiber v3 写一个带 Bearer Token 鉴权和限流的用户 REST API。"
   - "我的 Fiber 代码从 v2 升到 v3 后处理函数编译不过，帮我迁移。"
+examples_ar:
+  - "استخدم إطار Fiber لـ Go لهذه المهمة"
+  - "ساعدني في تطبيق إطار Fiber لـ Go على مشروعي الحالي"
 ---
 
 # Fiber

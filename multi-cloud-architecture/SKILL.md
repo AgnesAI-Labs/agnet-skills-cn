@@ -1,5 +1,6 @@
 ---
 name: multi-cloud-architecture
+name_ar: "معمارية السحابة المتعددة"
 description: >-
   Design multi-cloud architectures using a decision framework to select and
   integrate services across AWS, Azure, GCP, and OCI. Use when building
@@ -11,6 +12,7 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - multi
   - cloud
@@ -19,11 +21,15 @@ examples:
   - Use multi cloud architecture for this task
   - Help me apply multi cloud architecture to my current project
 name_zh: "多云架构设计"
+description_ar: "صمّم معماريات سحابة متعددة بإطار قرار لاختيار ودمج الخدمات عبر AWS وAzure وGCP وOCI. استخدمه عند بناء أنظمة سحابة متعددة، أو تجنب الارتباط بالمورّد، أو الاستفادة من أفضل الخدمات من عدة مزودين."
 description_zh: >-
   提供在 AWS、Azure、GCP 和 OCI 之间选择与整合服务的决策框架和架构模式，用于设计多云系统、避免厂商锁定或组合各云厂商的最佳服务。
 examples_zh:
   - "帮我设计一个跨 AWS 和 GCP 的多云架构，避免被单一厂商锁定"
   - "对比 AWS、Azure、GCP 的数据库服务，为这个业务选型并说明理由"
+examples_ar:
+  - "استخدم معمارية السحابة المتعددة لهذه المهمة"
+  - "ساعدني في تطبيق معمارية السحابة المتعددة على مشروعي الحالي"
 ---
 
 # Multi-Cloud Architecture

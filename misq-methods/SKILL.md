@@ -1,5 +1,6 @@
 ---
 name: "misq-methods"
+name_ar: "منهجيات MISQ"
 description: >-
   Use when choosing and defending the research design for a MIS Quarterly manuscript — a behavioral survey/experiment, an economics-of-IS identification strategy, a design-science build-and-evaluate cycle, or an organizational/qualitative design. Matches the method to the IS claim and the manuscript category; it designs the study and hands estimation/evaluation to misq-data-analysis.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - misq
   - methods
@@ -15,10 +17,14 @@ examples:
   - Use misq methods for this task
   - Help me apply misq methods to my current project
 name_zh: "《MIS Quarterly》研究设计"
+description_ar: "استخدمه عند اختيار وتبرير تصميم البحث لمخطوطة MIS Quarterly — مسح/تجربة سلوكية، أو استراتيجية تحديد لاقتصاد نظم المعلومات، أو دورة بناء وتقييم لعلم التصميم، أو تصميم تنظيمي/نوعي. يطابق المنهج مع ادعاء نظم المعلومات وفئة المخطوطة؛ يصمم الدراسة ويسلّم التقدير/التقييم إلى misq-data-analysis."
 description_zh: "为 MISQ 稿件选择和辩护研究设计：在行为实验或问卷、信息经济学识别策略、设计科学的构建—评估循环、组织或质性设计之间做取舍，使方法与 IS 主张和稿件类别匹配，并把估计与评估交给数据分析环节。"
 examples_zh:
   - "我想下因果结论但手头只有横截面问卷，按 MISQ 的要求这个研究设计该怎么改？"
   - "帮我论证为什么这个设计科学研究用构建—评估循环来检验 IT 产物是合理的"
+examples_ar:
+  - "استخدم منهجيات MISQ لهذه المهمة"
+  - "ساعدني في تطبيق منهجيات MISQ على مشروعي الحالي"
 ---
 
 # Research Design & Methods (misq-methods)

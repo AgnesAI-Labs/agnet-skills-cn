@@ -1,5 +1,6 @@
 ---
 name: "ccs-camera-ready"
+name_ar: "نسخة CCS النهائية"
 description: >-
   Use when preparing an accepted ACM CCS paper for the ACM Digital Library proceedings, covering de-anonymization, the ACM sigconf final format, ACM rights and eRights forms, badge placement from artifact evaluation, incorporation of shepherd and minor-revision requirements, disclosure-timing coordination, registration, and in-person presentation.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ccs
   - camera
@@ -16,10 +18,14 @@ examples:
   - Use ccs camera ready for this task
   - Help me apply ccs camera ready to my current project
 name_zh: "ACM CCS 最终版准备"
+description_ar: "تُستخدم عند تجهيز ورقة ACM CCS مقبولة لمجريات ACM Digital Library، بما يغطي إزالة التعمية، والصيغة النهائية ACM sigconf، ونماذج حقوق ACM وeRights، وموضع الشارة من تقييم المخرجات، ودمج متطلبات الراعي والتعديلات الطفيفة، وتنسيق توقيت الإفصاح، والتسجيل، والعرض حضوريًا."
 description_zh: "帮助 ACM CCS 录用论文完成最终版：去除匿名、按 ACM sigconf 模板排版、填写 ACM 版权与 eRights 表、放置产物评估徽章、落实 shepherd 和小修要求，并协调漏洞披露时间、会议注册与现场报告安排。"
 examples_zh:
   - "CCS 论文录用了，帮我按 ACM sigconf 格式和 eRights 表准备 camera-ready"
   - "论文有产物评估徽章，camera-ready 里徽章该放在哪一页？"
+examples_ar:
+  - "استخدم نسخة CCS النهائية لهذه المهمة"
+  - "ساعدني في تطبيق نسخة CCS النهائية على مشروعي الحالي"
 ---
 
 # CCS Camera Ready

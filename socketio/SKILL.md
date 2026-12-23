@@ -1,5 +1,6 @@
 ---
 name: socketio
+name_ar: "Socket.IO"
 description: >-
   Socket.IO is a Node.js library for bidirectional, event-based real-time
   communication between browsers (or other clients) and a server, with WebSocket
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - socketio
   - websocket
@@ -24,11 +26,15 @@ examples:
   - Use socketio for this task
   - Help me apply socketio to my current project
 name_zh: "Socket.IO 实时通信"
+description_ar: "Socket.IO مكتبة Node.js للتواصل الفوري ثنائي الاتجاه القائم على الأحداث بين المتصفحات (أو العملاء الآخرين) والخادم، مع نقل WebSocket، وبديل HTTP long-polling، وإعادة اتصال تلقائية، وغرف ونطاقات أسماء. استخدمه عندما يطلب المستخدم بناء دردشة أو إشعارات مباشرة أو لوحة معلومات فورية أو مؤشرات حضور أو تحرير تعاوني أو مراسلة نشر/اشتراك، أو إضافة تواصل WebSocket، أو مصادقة اتصالات المقابس، أو توسيع Socket.IO عبر عدة خوادم بمهايئ Redis."
 description_zh: >-
   Socket.IO 是 Node.js 的双向事件驱动实时通信库，支持 WebSocket 与 HTTP 长轮询回退、房间、命名空间和自动重连，可用于聊天、实时通知、在线状态和协作编辑。
 examples_zh:
   - "用 Socket.IO 和 Express 写一个支持房间的群聊服务，带 JWT 鉴权"
   - "Socket.IO 怎么用 Redis 适配器在多台服务器间扩展并显示在线状态"
+examples_ar:
+  - "استخدم Socket.IO لهذه المهمة"
+  - "ساعدني في تطبيق Socket.IO على مشروعي الحالي"
 ---
 
 # Socket.IO

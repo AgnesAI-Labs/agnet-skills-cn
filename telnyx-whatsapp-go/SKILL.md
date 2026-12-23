@@ -1,5 +1,6 @@
 ---
 name: "telnyx-whatsapp-go"
+name_ar: "WhatsApp — Go SDK"
 description: >-
   Send WhatsApp messages, manage templates, WABAs, and phone numbers via the Telnyx WhatsApp Business API.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - whatsapp
@@ -16,10 +18,14 @@ examples:
   - Use telnyx whatsapp go for this task
   - Help me apply telnyx whatsapp go to my current project
 name_zh: "Telnyx WhatsApp 消息（Go）"
+description_ar: "أرسل رسائل WhatsApp، وأدِر القوالب وWABAs وأرقام الهاتف عبر Telnyx WhatsApp Business API."
 description_zh: "Go SDK 对接 Telnyx WhatsApp Business API，发送文本及模板 WhatsApp 消息，管理 WABA、消息模板和绑定号码。"
 examples_zh:
   - "用 Go SDK 发送 Telnyx WhatsApp 消息"
   - "Go 里怎么管理 WhatsApp 模板和 WABA"
+examples_ar:
+  - "استخدم WhatsApp — Go SDK لهذه المهمة"
+  - "ساعدني في تطبيق WhatsApp — Go SDK على مشروعي الحالي"
 ---
 
 # Telnyx WhatsApp Business API - Go

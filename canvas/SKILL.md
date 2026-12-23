@@ -1,17 +1,23 @@
 ---
 name: canvas
+name_ar: "Canvas"
 name_zh: "挂件面板"
+description_ar: "عرض مستندات الأدوات المستضافة على لوحة macOS متصلة والتحكم في ظهور اللوحة أو التنقل."
 description: Present hosted widget documents on a connected macOS panel and control panel visibility or navigation.
 description_zh: "把托管的 widget 文档展示在已连接的 macOS 面板上，控制面板的可见性与导航。需要在 Mac 面板上展示可视化挂件时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 examples:
   - "Show this widget on the Mac panel"
   - "Hide the canvas panel"
 examples_zh:
   - "把这个挂件展示到 Mac 面板上"
   - "把画布面板收起来"
+examples_ar:
+  - "اعرض هذه الأداة على لوحة Mac"
+  - "أخفِ لوحة canvas"
 author: OpenClaw
 version: 1.0.0
 tags:

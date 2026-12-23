@@ -1,5 +1,6 @@
 ---
 name: "performing-bluetooth-security-assessment"
+name_ar: "تقييم أمان Bluetooth"
 description: >-
   Assess Bluetooth Low Energy (BLE) device security using Python's bleak asyncio library to discover nearby devices, enumerate GATT services and characteristics, and flag unencrypted or unauthenticated read/write access to sensitive data. Use when auditing IoT, healthcare, fitness, or smart-home BLE devices for weak pairing configurations or known vulnerable device fingerprints.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - bluetooth
   - security
@@ -16,10 +18,14 @@ examples:
   - Use performing bluetooth security assessment for this task
   - Help me apply performing bluetooth security assessment to my current project
 name_zh: "蓝牙 BLE 安全评估"
+description_ar: "قيّم أمان أجهزة Bluetooth Low Energy (BLE) باستخدام مكتبة bleak asyncio في Python لاكتشاف الأجهزة القريبة، وتعداد خدمات GATT وخصائصها، ووضع علامة على الوصول غير المشفر أو غير المصادق للقراءة/الكتابة إلى البيانات الحساسة. استخدمه عند تدقيق أجهزة BLE في إنترنت الأشياء أو الرعاية الصحية أو اللياقة أو المنزل الذكي لاكتشاف إعدادات الاقتران الضعيفة أو بصمات الأجهزة المعروفة بالضعف."
 description_zh: "用 Python 的 bleak 异步库发现附近蓝牙低功耗设备，枚举 GATT 服务与特征，标记未加密或未认证即可读写敏感数据的特征，审计 IoT、医疗、健身和智能家居设备的配对配置与已知弱指纹。"
 examples_zh:
   - "用 bleak 扫描附近的 BLE 设备并枚举 GATT 特征，看看有没有未认证可写的特征"
   - "评估这款智能手环的 BLE 配对配置和 GATT 服务是否存在安全风险"
+examples_ar:
+  - "استخدم تقييم أمان Bluetooth لهذه المهمة"
+  - "ساعدني في تطبيق تقييم أمان Bluetooth على مشروعي الحالي"
 ---
 
 

@@ -1,5 +1,6 @@
 ---
 name: "icse-author-response"
+name_ar: "رد المؤلف على ICSE"
 description: >-
   Use when drafting an ICSE author response or executing a Major Revision, covering criterion-targeted replies to research-track reviews, the September response window, the four-week revision sprint to the November deadline, response-letter structure, and change tracking that survives PC re-review.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - icse
   - author
@@ -16,10 +18,14 @@ examples:
   - Use icse author response for this task
   - Help me apply icse author response to my current project
 name_zh: "ICSE 审稿回复"
+description_ar: "استخدمه عند صياغة رد مؤلف ICSE أو تنفيذ مراجعة كبرى، ويغطي الردود الموجهة بمعيار لمراجعات مسار الأبحاث، ونافذة الرد في سبتمبر، وسبرنت المراجعة لمدة أربعة أسابيع حتى موعد نوفمبر، وبنية خطاب الرد، وتتبع التغييرات الذي يصمد أمام إعادة مراجعة اللجنة."
 description_zh: "起草 ICSE 作者回复或执行 Major Revision：针对研究赛道审稿人按五项评审标准逐条作答，把握九月回复窗口与到十一月截止的四周修订冲刺，组织回复信结构并跟踪修改以便程序委员会复审。"
 examples_zh:
   - "ICSE 给了 Major Revision，帮我规划四周修订期内要补哪些实验和怎么写回复信"
   - "ICSE 正式回复只有三天，帮我按审稿标准把审稿人意见分组并起草回复"
+examples_ar:
+  - "استخدم رد المؤلف على ICSE لهذه المهمة"
+  - "ساعدني في تطبيق رد المؤلف على ICSE على مشروعي الحالي"
 ---
 
 # ICSE Author Response

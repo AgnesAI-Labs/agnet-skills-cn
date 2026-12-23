@@ -1,5 +1,6 @@
 ---
 name: "jibs-rebuttal"
+name_ar: "الرد على المحكمين — JIBS"
 description: >-
   Use when planning revisions and drafting the point-by-point response letter after a Journal of International Business Studies (JIBS) revise-and-resubmit — prioritizing by the area editor's letter, executing the cross-national measurement, CMV, and (dynamic-)endogeneity work reviewers demand, and citing the relevant methods editorials. Drafts the revision and response; it does not interpret the decision (jibs-review-process).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jibs
   - rebuttal
@@ -15,10 +17,14 @@ examples:
   - Use jibs rebuttal for this task
   - Help me apply jibs rebuttal to my current project
 name_zh: "《Journal of International Business Studies》审稿回复"
+description_ar: "استخدمها عند تخطيط المراجعات وصياغة خطاب الرد نقطة بنقطة بعد مراجعة وإعادة تقديم في Journal of International Business Studies (JIBS) — بإعطاء الأولوية حسب خطاب محرر المجال، وتنفيذ عمل القياس عبر الأمم وCMV و(الداخلية) الديناميكية الذي يطلبه المراجعون، والاستشهاد بالتحريرات المنهجية ذات الصلة. تصوغ المراجعة والرد؛ ولا تفسر القرار (jibs-review-process)."
 description_zh: "规划《Journal of International Business Studies》（JIBS）修回：按领域编辑的信排定优先级，执行审稿人要求的跨国测量、共同方法偏差和动态内生性分析，并在回复中引用相关的方法社论。"
 examples_zh:
   - "收到 JIBS 的大修意见，审稿人要求补测量不变性和内生性检验，帮我安排修订和回复信"
   - "回复信里怎么引用 JIBS 的 From the Editors 方法社论来支持我的做法？"
+examples_ar:
+  - "استخدم الرد على المحكمين — JIBS لهذه المهمة"
+  - "ساعدني في تطبيق الرد على المحكمين — JIBS على مشروعي الحالي"
 ---
 
 # R&R Revision & Response Letter (jibs-rebuttal)

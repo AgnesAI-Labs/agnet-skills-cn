@@ -1,5 +1,6 @@
 ---
 name: "podc-related-work"
+name_ar: "الأعمال ذات الصلة PODC"
 description: >-
   Use when writing the related-work and positioning of an ACM PODC paper — covering the distributed-computing literature lanes (PODC/DISC/SPAA and the JACM / Distributed Computing journals), writing a model-and-bound-precise delta over prior results, distinguishing your model from neighboring ones, and keeping self-citation safe under lightweight double-blind review.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - podc
   - related
@@ -16,10 +18,14 @@ examples:
   - Use podc related work for this task
   - Help me apply podc related work to my current project
 name_zh: "PODC 相关工作"
+description_ar: "يُستخدم عند كتابة الأعمال ذات الصلة وتحديد موقع ورقة ACM PODC — يغطي مسارات أدبيات الحوسبة الموزعة (PODC/DISC/SPAA ومجلتا JACM / Distributed Computing)، وكتابة فرق دقيق في النموذج والحد فوق النتائج السابقة، وتمييز نموذجك عن النماذج المجاورة، وإبقاء الاستشهاد الذاتي آمناً تحت المراجعة المزدوجة الخفيفة."
 description_zh: "写好 ACM PODC 论文的相关工作与定位：覆盖 PODC、DISC、SPAA 及 JACM、Distributed Computing 等文献脉络，用模型—问题—代价度量—界的方式精确说明相对前人的推进，区分相邻模型并保护轻双盲下的自引。"
 examples_zh:
   - "帮我把 PODC 相关工作按模型加界的格式对比最近的前人结果"
   - "在轻双盲下我该怎么引用自己的会议论文才不泄露身份？"
+examples_ar:
+  - "استخدم الأعمال ذات الصلة PODC لهذه المهمة"
+  - "ساعدني في تطبيق الأعمال ذات الصلة PODC على مشروعي الحالي"
 ---
 
 # PODC Related Work

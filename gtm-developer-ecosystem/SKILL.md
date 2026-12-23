@@ -1,17 +1,23 @@
 ---
 name: gtm-developer-ecosystem
+name_ar: "نظام المطورين"
 name_zh: "开发者生态建设"
+description_ar: "ابنِ التبني الذي يقوده المطورون ووسّعه عبر برامج النظام البيئي. استخدمه عند الاختيار بين نظام بيئي مفتوح أو منسّق، أو بناء برامج المطورين، أو توسيع تبني المنصة، أو تصميم خطوط برامج الطلاب."
 description: Build and scale developer-led adoption through ecosystem programs. Use when deciding open vs curated ecosystems, building developer programs, scaling platform adoption, or designing student program pipelines.
 description_zh: "通过生态计划、社区与合作伙伴驱动开发者主导的采用：开放式与精选生态的取舍、开发者计划搭建、平台采用规模化与学生计划管道。建开发者生态时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Should our ecosystem be open or curated?"
   - "Design a developer program from scratch"
 examples_zh:
   - "我们的生态该开放还是精选？"
   - "从零设计一个开发者计划"
+examples_ar:
+  - "هل يجب أن يكون نظامنا البيئي مفتوحًا أم منسّقًا؟"
+  - "صمم برنامج مطورين من الصفر"
 author: "Smit Patel (https://linkedin.com/in/smitkpatel)"
 version: 1.0.0
 tags:

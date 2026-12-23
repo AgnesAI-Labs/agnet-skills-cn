@@ -1,5 +1,6 @@
 ---
 name: "red-submission"
+name_ar: "فحص تقديم RED"
 description: >-
   Use when running the final pre-submission preflight for the Review of Economic Dynamics (RED) — the current Elsevier Guide's USD 195 fee (USD 100 all-student; waived on second-and-later resubmissions) that gates review, submission via ScienceDirect/Editorial Manager, the ≤250-word abstract, 1-6 keywords, author-year references, single-anonymized format, AI declaration, Option C data statement, and optional SSRN preprint. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - red
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use red submission for this task
   - Help me apply red submission to my current project
 name_zh: "《Review of Economic Dynamics》投稿检查"
+description_ar: "استخدمه عند إجراء فحص ما قبل التقديم النهائي لـ Review of Economic Dynamics (RED) — رسوم دليل Elsevier الحالي البالغة 195 دولارًا أمريكيًا (100 دولار لجميع الطلاب؛ معفاة في إعادة التقديم الثانية واللاحقة) التي تسبق المراجعة، والتقديم عبر ScienceDirect/Editorial Manager، وملخص ≤250 كلمة، و1-6 كلمات مفتاحية، ومراجع أسلوب المؤلف-السنة، وتنسيق الإخفاء الأحادي، وإقرار الذكاء الاصطناعي، وبيان بيانات Option C، ومسودة SSRN اختيارية. فحوصات نهائية؛ لا تصوغ المحتوى."
 description_zh: "通过 ScienceDirect 或 Editorial Manager 投《Review of Economic Dynamics》（RED）前做最后核查：确认 Elsevier 指南规定的 195 美元投稿费（全学生作者 100 美元，二次及以后重投免费）、不超 250 词的摘要、1–6 个关键词、作者—年份引用、单匿名格式、AI 声明、Option C 数据声明及可选 SSRN 预印本。"
 examples_zh:
   - "明天要投 RED，帮我检查摘要字数、关键词、数据声明和 195 美元投稿费"
   - "RED 投稿需要匿名吗？帮我把投稿清单和 AI 使用声明核对一遍"
+examples_ar:
+  - "استخدم فحص تقديم RED لهذه المهمة"
+  - "ساعدني في تطبيق فحص تقديم RED على مشروعي الحالي"
 ---
 
 # Submission Preflight for RED (red-submission)

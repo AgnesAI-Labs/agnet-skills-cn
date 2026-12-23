@@ -1,5 +1,6 @@
 ---
 name: mcp-server-builder
+name_ar: "منشئ خوادم MCP"
 description: >-
   Use when exposing an API as an MCP server or scaffolding a new MCP server in
   Python or TypeScript, before hand-writing tool wrappers. Generates tools from
@@ -10,6 +11,7 @@ license: MIT
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 tags:
   - mcp
   - server
@@ -18,11 +20,15 @@ examples:
   - Use mcp server builder for this task
   - Help me apply mcp server builder to my current project
 name_zh: "MCP 服务构建"
+description_ar: "استخدمه عند كشف واجهة API كخادم MCP أو تجهيز هيكل خادم MCP جديد بـ Python أو TypeScript، قبل كتابة أغلفة الأدوات يدويًا. يولّد الأدوات من OpenAPI عبر openapi_to_mcp.py ويتحقق منها عبر mcp_validator.py."
 description_zh: >-
   从 OpenAPI 接口生成 MCP 服务器脚手架和工具定义，支持 Python 与 TypeScript，并提供清单校验和版本兼容性检查，替代手写工具封装。
 examples_zh:
   - "根据这份 OpenAPI 文档生成一个 TypeScript MCP 服务器脚手架"
   - "把公司内部的 REST API 暴露成 MCP 工具并校验工具定义"
+examples_ar:
+  - "استخدم منشئ خوادم MCP لهذه المهمة"
+  - "ساعدني في تطبيق منشئ خوادم MCP على مشروعي الحالي"
 ---
 
 # MCP Server Builder

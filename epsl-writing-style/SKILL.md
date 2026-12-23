@@ -1,5 +1,6 @@
 ---
 name: "epsl-writing-style"
+name_ar: "أسلوب كتابة EPSL"
 description: >-
   Use when drafting or compressing prose for an Earth and Planetary Science Letters (EPSL) manuscript. The letters format demands a main text near the 6,500-word cap, a process-forward title and abstract, and prose legible to geochemists, geophysicists, and planetary scientists at once. It guides writing and cutting; it does not invent content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - epsl
   - style
@@ -15,10 +17,14 @@ examples:
   - Use epsl writing style for this task
   - Help me apply epsl writing style to my current project
 name_zh: "《Earth and Planetary Science Letters》写作规范"
+description_ar: "استخدمها عند صياغة أو ضغط نثر مخطوطة Earth and Planetary Science Letters (EPSL). تتطلب صيغة الرسائل متنًا رئيسيًا قرب حد 6,500 كلمة، وعنوانًا وملخصًا يقدّمان العمليات، ونثرًا يُقرأ لعلماء الجيوكيمياء والجيوفيزياء وعلوم الكواكب معًا. توجّه الكتابة والتقليص؛ ولا تختلق المحتوى."
 description_zh: "为 Earth and Planetary Science Letters 稿件起草或压缩文字：正文接近 6,500 词上限、标题和摘要以过程为先、行文同时让地球化学、地球物理和行星科学读者读懂，并按作者-年份格式引用；不虚构内容。"
 examples_zh:
   - "我的 EPSL 草稿超了 6,500 词，帮我压缩并保持跨学科读者能读懂"
   - "帮我把这篇 Earth and Planetary Science Letters 论文的标题和摘要改成以地质过程为主线"
+examples_ar:
+  - "استخدم أسلوب كتابة EPSL لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب كتابة EPSL على مشروعي الحالي"
 ---
 
 # Writing Style (epsl-writing-style)

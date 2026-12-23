@@ -1,5 +1,6 @@
 ---
 name: "isr-data-analysis"
+name_ar: "تحليل البيانات في ISR"
 description: >-
   Use when executing and reporting the analysis for an Information Systems Research (ISR) manuscript — identification and validity for empirical work, proof discipline and comparative statics for analytical work, and rigorous evaluation for design-science work, with overflow routed to the electronic companion. Runs and reports the analysis; it does not design the study (isr-methods) or frame the contribution (isr-contribution-framing).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - isr
   - data
@@ -16,10 +18,14 @@ examples:
   - Use isr data analysis for this task
   - Help me apply isr data analysis to my current project
 name_zh: "《Information Systems Research》数据分析"
+description_ar: "يُستخدم عند تنفيذ وتقرير التحليل لمخطوطة Information Systems Research (ISR) — التحديد والصلاحية للأعمال التجريبية، وانضباط البرهان والإحصاء المقارن للأعمال التحليلية، والتقييم الصارم لأعمال علم التصميم، مع توجيه الفائض إلى الملحق الإلكتروني. يُشغّل ويقرّ التحليل؛ ولا يصمم الدراسة (isr-methods) ولا يؤطّر المساهمة (isr-contribution-framing)."
 description_zh: "执行并报告 ISR 稿件的数据分析：实证研究重点讲识别策略与构念效度，解析模型强调证明规范与比较静态，设计科学研究关注严谨评估，结果放不下时把溢出内容转入电子附录；不负责研究设计本身。"
 examples_zh:
   - "帮我检查 ISR 实证论文的识别策略和稳健性检验是否足以支撑因果结论"
   - "ISR 解析模型需要把比较静态推导写规范，帮我梳理证明和附录分工"
+examples_ar:
+  - "استخدم تحليل البيانات في ISR لهذه المهمة"
+  - "ساعدني في تطبيق تحليل البيانات في ISR على مشروعي الحالي"
 ---
 
 # Analysis, Identification & Proof (isr-data-analysis)

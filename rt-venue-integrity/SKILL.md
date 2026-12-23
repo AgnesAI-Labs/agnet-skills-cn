@@ -1,5 +1,6 @@
 ---
 name: "rt-venue-integrity"
+name_ar: "التحقق من نزاهة مكان النشر"
 description: >-
   Use before submitting to a venue this repository does not cover, one that arrived by email solicitation, or one whose indexing status matters for a tenure or degree requirement. Runs a source-by-source verification protocol — indexing, publisher, editorial board, fees, retraction history — and reports what each primary source says. It never labels a journal; it reports checks.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - rt
   - venue
@@ -16,10 +18,14 @@ examples:
   - Use rt venue integrity for this task
   - Help me apply rt venue integrity to my current project
 name_zh: "期刊会议资质核查"
+description_ar: "يُستخدم قبل التقديم إلى مكان نشر لا يغطيه هذا المستودع، أو وصل عبر استدراج بالبريد، أو مهم حالة فهرسته لمتطلب تثبيت أو درجة. يشغّل بروتوكول تحقق مصدراً بمصدر — الفهرسة، والناشر، والهيئة التحريرية، والرسوم، وسجل السحب — ويُبلغ ما يقوله كل مصدر أولي. لا يصنّف أي مجلة أبداً؛ بل يُبلغ بالفحوصات."
 description_zh: "投稿到尚未收录的期刊、邮件邀约期刊，或索引状态会影响考核和学位的期刊前，逐项核查索引情况、出版社、编委会、收费和撤稿历史，只报告各一手来源的证据而不给期刊贴标签。"
 examples_zh:
   - "我收到一封期刊邀稿邮件，帮我核一下它是不是正规期刊"
   - "这个期刊的 SCI 收录和编委会情况能帮我逐项查证吗？"
+examples_ar:
+  - "استخدم التحقق من نزاهة مكان النشر لهذه المهمة"
+  - "ساعدني في تطبيق التحقق من نزاهة مكان النشر على مشروعي الحالي"
 ---
 
 # Venue Integrity Check (rt-venue-integrity)

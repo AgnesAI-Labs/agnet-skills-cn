@@ -1,5 +1,6 @@
 ---
 name: agent-swarm-orchestration
+name_ar: "تنسيق أسراب الوكلاء"
 description: >-
   Coordinate multiple AI agents working together on complex tasks — routing,
   handoffs, consensus, memory sharing, and quality gates. Use when tasks involve
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - agents
   - multi-agent
@@ -24,11 +26,15 @@ examples:
   - Use agent swarm orchestration for this task
   - Help me apply agent swarm orchestration to my current project
 name_zh: "多智能体协同编排"
+description_ar: "ينسّق عدة وكلاء ذكاء اصطناعي يعملون معًا على مهام معقدة — التوجيه، والتسليم، والإجماع، ومشاركة الذاكرة، وبوابات الجودة. يُستخدم عندما تتضمن المهام بناء أنظمة متعددة الوكلاء، أو تنسيق وكلاء متخصصين في خط أنابيب، أو تنفيذ تواصل وكيل-إلى-وكيل، أو تصميم معماريات الأسراب، أو إعداد أطر تنسيق الوكلاء، أو بناء فرق وكلاء مستقلة بإشراف وجودة. يغطي الطوبولوجيات الهرمية والشبكية وخطوط الأنابيب."
 description_zh: >-
   协调多个 AI 智能体协作完成复杂任务，涵盖任务路由、交接、共识、共享记忆和质量门禁，支持层级式、网状和流水线拓扑。适用于构建多智能体系统、专家流水线和带监督的自主智能体团队。
 examples_zh:
   - "帮我设计一个代码审查多智能体流水线，写完后由质量门禁把关再合并"
   - "搭一个研究智能体集群，用网状拓扑共享资料并汇总结论"
+examples_ar:
+  - "استخدم تنسيق أسراب الوكلاء لهذه المهمة"
+  - "ساعدني في تطبيق تنسيق أسراب الوكلاء على مشروعي الحالي"
 ---
 
 # Agent Swarm Orchestration

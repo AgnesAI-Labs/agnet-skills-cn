@@ -1,5 +1,6 @@
 ---
 name: "cc-reporting-standards"
+name_ar: "معايير الإبلاغ في Cancer Cell"
 description: >-
   Use when assembling STAR Methods and the Key Resources Table for a Cancer Cell (Cell Press) manuscript, and when ensuring rigor / reproducibility (cell-line authentication, mycoplasma, antibody validation, ARRIVE animal reporting, data/code deposition). It governs reporting; it does not design experiments.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cc
   - reporting
@@ -16,10 +18,14 @@ examples:
   - Use cc reporting standards for this task
   - Help me apply cc reporting standards to my current project
 name_zh: "《Cancer Cell》报告规范"
+description_ar: "تُستخدم عند تجميع STAR Methods وجدول Key Resources لمخطوطة Cancer Cell (Cell Press)، وعند ضمان الصرامة/قابلية إعادة الإنتاج (توثيق خطوط الخلايا، والميكوبلازما، والتحقق من الأجسام المضادة، وإبلاغ حيوانات ARRIVE، وإيداع البيانات/الكود). يحكم الإبلاغ؛ ولا يصمم التجارب."
 description_zh: "为 Cancer Cell 稿件整理 STAR Methods 和 Key Resources Table，确保细胞系鉴定、支原体检测、抗体验证、ARRIVE 动物报告以及数据代码存档等可重复性要求得到满足。"
 examples_zh:
   - "帮我按 Cell Press 要求搭建 STAR Methods 和 Key Resources Table"
   - "细胞系鉴定和抗体验证信息该怎么写进 Cancer Cell 方法部分？"
+examples_ar:
+  - "استخدم معايير الإبلاغ في Cancer Cell لهذه المهمة"
+  - "ساعدني في تطبيق معايير الإبلاغ في Cancer Cell على مشروعي الحالي"
 ---
 
 # Rigor, Reproducibility & STAR Methods (cc-reporting-standards)

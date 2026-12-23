@@ -1,5 +1,6 @@
 ---
 name: "issta-submission"
+name_ar: "تقديم ورقة إلى ISSTA"
 description: >-
   Use when auditing an ISSTA submission for HotCRP readiness, the 18-page (excluding references and Data Availability) limit, ACM acmsmall plus screen, review and anonymous formatting, the required Data Availability section, double-anonymous integrity, the January abstract and paper deadlines, artifact intent, track choice among research/experience/replicability, and desk-reject triggers before the phase-one upload.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - issta
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use issta submission for this task
   - Help me apply issta submission to my current project
 name_zh: "ISSTA 投稿检查"
+description_ar: "يُستخدم عند تدقيق تقديم ISSTA لجهوزية HotCRP، وحد الـ18 صفحة (باستثناء المراجع وتوافر البيانات)، وتنسيق ACM acmsmall plus screen وreview وanonymous، وقسم توافر البيانات المطلوب، وسلامة التعمية المزدوجة، ومواعيد الملخص والورقة في يناير، ونية المنتج، واختيار المسار بين research/experience/replicability، ومحفّزات الرفض المكتبي قبل رفع المرحلة الأولى."
 description_zh: "核查 ISSTA 在 HotCRP 上的投稿准备：不含参考文献和数据可用性声明的 18 页上限，acmsmall 及盲审、评审、匿名版式选择，必需的数据可用性章节，双盲完整性，1 月摘要与全文截止，产物意向，以及研究、经验、可复现等轨道的选择。"
 examples_zh:
   - "帮我在 HotCRP 提交前检查 ISSTA 论文的页数、盲审版式和数据可用性声明"
   - "ISSTA 有 research、experience 和 replicability 几个轨道，我的论文该选哪个？"
+examples_ar:
+  - "استخدم تقديم ورقة إلى ISSTA لهذه المهمة"
+  - "ساعدني في تطبيق تقديم ورقة إلى ISSTA على مشروعي الحالي"
 ---
 
 # ISSTA Submission

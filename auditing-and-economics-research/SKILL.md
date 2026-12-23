@@ -1,5 +1,6 @@
 ---
 name: "auditing-and-economics-research"
+name_ar: "Auditing and Economics Research"
 description: >-
   Use when targeting 《审计与经济研究》(Auditing and Economics Research — 南京审计大学主办、专家匿名审稿、不收审稿费/版面费的审计经济双月刊) or deciding whether a Chinese auditing/accounting/econ manuscript fits this venue. Encodes the journal's fit, framing, anonymous-review house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - economics
   - research
@@ -15,10 +17,14 @@ examples:
   - Use auditing and economics research for this task
   - Help me apply auditing and economics research to my current project
 name_zh: "《审计与经济研究》选刊定位"
+description_ar: "يُستخدم عند استهداف «审计与经济研究» (Auditing and Economics Research — مجلة ثنائية الشهر للتدقيق والاقتصاد تصدرها جامعة نانجينغ للتدقيق، مراجعة خبراء مجهولة، لا تتقاضى رسوم تحكيم/نشر) أو تحديد ما إذا كانت مخطوطة صينية في التدقيق/المحاسبة/الاقتصاد تناسب هذا المنبر. يضم معايير الملاءمة للمجلة والتأطير والأسلوب الداخلي للمراجعة المجهولة وإعادة التحقق الرسمي واستدلالات الرفض المكتبي."
 description_zh: "针对《审计与经济研究》的判断与改写工具，评估审计、会计、经济与治理交叉稿件与南京审计大学主办 CSSCI 双月刊的匹配度，梳理选题框架、识别策略要求与桌拒风险。"
 examples_zh:
   - "这篇审计治理论文投《审计与经济研究》合适吗？"
   - "帮我把一篇会计与公司治理稿件改写成《审计与经济研究》偏好的叙事"
+examples_ar:
+  - "استخدم Auditing and Economics Research لهذه المهمة"
+  - "ساعدني في تطبيق Auditing and Economics Research على مشروعي الحالي"
 ---
 
 # 《审计与经济研究》投稿（auditing-and-economics-research）

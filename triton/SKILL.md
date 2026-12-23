@@ -1,5 +1,6 @@
 ---
 name: triton
+name_ar: "NVIDIA Triton Inference Server لاستدلال النماذج"
 description: >-
   Serves trained machine-learning models over HTTP and gRPC with NVIDIA Triton
   Inference Server: one server for ONNX, TensorRT, PyTorch, TensorFlow, OpenVINO
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - inference-server
   - model-serving
@@ -23,11 +25,15 @@ examples:
   - Use triton for this task
   - Help me apply triton to my current project
 name_zh: "NVIDIA Triton 推理服务"
+description_ar: "يقدّم نماذج تعلّم آلي مُدرَّبة عبر HTTP وgRPC باستخدام NVIDIA Triton Inference Server: خادم واحد لنماذج ONNX وTensorRT وPyTorch وTensorFlow وOpenVINO وPython، مع تجميع ديناميكي، ومجموعات نماذج، وإصدارات، ومقاييس Prometheus، على GPU أو CPU. يُستخدم عندما يطلب المستخدم نشر نموذج للاستدلال في الإنتاج، أو كتابة config.pbtxt، أو تجميع الطلبات لإنتاجية GPU، أو ربط المعالجة المسبقة بنموذج، أو استدعاء Triton من Python."
 description_zh: >-
   使用 NVIDIA Triton Inference Server 通过 HTTP 和 gRPC 部署训练好的模型，一个服务可同时托管 ONNX、TensorRT、PyTorch、TensorFlow、OpenVINO 和 Python 模型，支持动态批处理、模型集成、版本管理和 Prometheus 指标。
 examples_zh:
   - "用 Triton 在一张 GPU 上部署导出的 ONNX 模型，并写 config.pbtxt"
   - "在 Triton 里把预处理和后处理串成模型集成，并开启动态批处理提升吞吐"
+examples_ar:
+  - "استخدم NVIDIA Triton Inference Server لاستدلال النماذج لهذه المهمة"
+  - "ساعدني في تطبيق NVIDIA Triton Inference Server لاستدلال النماذج على مشروعي الحالي"
 ---
 
 # NVIDIA Triton Inference Server

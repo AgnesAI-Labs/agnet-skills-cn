@@ -1,5 +1,6 @@
 ---
 name: serenity-bdd-skill
+name_ar: "اختبارات Serenity BDD"
 description: >-
   Generates Serenity BDD tests in Java with Screenplay pattern, rich reporting,
   and Cucumber integration. Use when user mentions "Serenity", "Screenplay",
@@ -11,6 +12,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - serenity
   - bdd
@@ -19,11 +21,15 @@ examples:
   - Use serenity bdd skill for this task
   - Help me apply serenity bdd skill to my current project
 name_zh: "Serenity BDD 测试"
+description_ar: "يولّد اختبارات Serenity BDD بلغة Java بنمط Screenplay وتقارير غنية وتكامل Cucumber. استخدمه عندما يذكر المستخدم «Serenity» أو «Screenplay» أو «@Steps» أو «Serenity BDD». يُستدعى عند: «Serenity BDD»، «Screenplay pattern»، «@Steps»، «Serenity report»."
 description_zh: >-
   用 Java 生成 Serenity BDD 测试，采用 Screenplay 模式、@Steps 步骤库、Cucumber 集成和丰富的活文档报告，并支持在 TestMu AI 云端执行。
 examples_zh:
   - "用 Screenplay 模式写一个登录流程的 Serenity BDD 测试"
   - "把现有的 Cucumber 用例改写成带 @Steps 的 Serenity 测试"
+examples_ar:
+  - "استخدم اختبارات Serenity BDD لهذه المهمة"
+  - "ساعدني في تطبيق اختبارات Serenity BDD على مشروعي الحالي"
 ---
 
 # Serenity BDD Skill

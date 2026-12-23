@@ -1,5 +1,6 @@
 ---
 name: "jibs-data-analysis"
+name_ar: "تحليل البيانات — JIBS"
 description: >-
   Use when running and reporting the empirical analysis for a Journal of International Business Studies (JIBS) manuscript — cross-national measurement equivalence, common-method-variance checks, the right multilevel/dynamic-panel estimator, endogeneity and dynamic-endogeneity identification, and robustness aligned to the JIBS methods-editorial canon. Executes and reports; it does not design the study (jibs-methods) or frame the contribution (jibs-contribution-framing).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jibs
   - data
@@ -16,10 +18,14 @@ examples:
   - Use jibs data analysis for this task
   - Help me apply jibs data analysis to my current project
 name_zh: "《Journal of International Business Studies》数据分析"
+description_ar: "استخدمها عند إجراء وتقرير التحليل التجريبي لمخطوطة Journal of International Business Studies (JIBS) — تكافؤ القياس عبر الأمم، وفحوص تباين الطريقة الشائعة، والمقدّر الصحيح متعدد المستويات/اللوحة الديناميكية، وتحديد الداخلية والداخلية الديناميكية، والمتانة المتوافقة مع قانون تحرير الطرق في JIBS. تنفّذ وتقرر؛ ولا تصمم الدراسة (jibs-methods) ولا تؤطّر المساهمة (jibs-contribution-framing)."
 description_zh: "为《Journal of International Business Studies》（JIBS）稿件执行并报告实证分析：跨国测量等价性、共同方法偏差检验、匹配嵌套结构的多层或动态面板估计、内生性与动态内生性识别，以及符合该刊方法社论的稳健性。"
 examples_zh:
   - "我的跨国数据要先做测量等价性检验，帮我规划并报告这部分"
   - "审稿人引用了 JIBS 的方法社论质疑我的内生性，我该怎么补估计？"
+examples_ar:
+  - "استخدم تحليل البيانات — JIBS لهذه المهمة"
+  - "ساعدني في تطبيق تحليل البيانات — JIBS على مشروعي الحالي"
 ---
 
 # Data Analysis & Cross-National Validity (jibs-data-analysis)

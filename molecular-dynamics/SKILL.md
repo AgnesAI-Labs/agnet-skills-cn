@@ -1,5 +1,6 @@
 ---
 name: molecular-dynamics
+name_ar: "الديناميكا الجزيئية"
 description: >-
   Runs and analyzes molecular dynamics simulations with OpenMM and MDAnalysis.
   Sets up protein/small molecule systems, defines force fields, runs energy
@@ -12,6 +13,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - molecular
   - dynamics
@@ -19,11 +21,15 @@ examples:
   - Use molecular dynamics for this task
   - Help me apply molecular dynamics to my current project
 name_zh: "分子动力学模拟"
+description_ar: "يشغّل ويحلل محاكيات الديناميكا الجزيئية باستخدام OpenMM وMDAnalysis. يهيّئ أنظمة البروتين/الجزيئات الصغيرة، ويعرّف حقول القوى، ويشغّل تقليل الطاقة وإنتاج MD، ويحلل المسارات (RMSD، RMSF، خرائط التلامس، أسطح الطاقة الحرة). لعلم البنية الأحيائية وارتباط الأدوية والفيزياء الحيوية."
 description_zh: >-
   使用 OpenMM 和 MDAnalysis 搭建并分析分子动力学模拟，包括蛋白与小分子体系准备、力场定义、能量最小化、平衡与生产模拟，以及 RMSD、RMSF、接触图和自由能面等轨迹分析。
 examples_zh:
   - "用 OpenMM 搭建一个蛋白质-小分子体系，跑能量最小化和 NPT 平衡"
   - "用 MDAnalysis 分析轨迹，计算 RMSD、RMSF 和蛋白配体接触图"
+examples_ar:
+  - "استخدم الديناميكا الجزيئية لهذه المهمة"
+  - "ساعدني في تطبيق الديناميكا الجزيئية على مشروعي الحالي"
 ---
 
 # Molecular Dynamics

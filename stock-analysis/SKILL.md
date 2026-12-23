@@ -1,5 +1,6 @@
 ---
 name: stock-analysis
+name_ar: "تحليل الأسهم"
 description: >-
   Analyze, research or value a listed stock or company (US, global, NSE or BSE)
   with verified data, ratios, scores and valuation. Use whenever asked if a
@@ -10,6 +11,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - stock
   - analysis
@@ -17,11 +19,15 @@ examples:
   - Use stock analysis for this task
   - Help me apply stock analysis to my current project
 name_zh: "股票研究与估值"
+description_ar: "حلّل أو ابحث أو قيّم سهمًا مدرجًا أو شركة (أمريكية أو عالمية أو NSE أو BSE) ببيانات ونسب ودرجات وتقييم موثّقة. استخدمه كلما سُئلت هل السهم شراء، أو كم قيمته، أو كيف تبدو الشركة."
 description_zh: >-
   基于可核验的数据对上市公司或股票进行基本面分析和估值，覆盖美股、全球市场以及印度 NSE、BSE，输出对标同行的研究报告与评分卡，并给出买入判断参考，强调区分分析与投资建议。
 examples_zh:
   - "帮我分析一下英伟达的财报和估值，现在值不值得买入"
   - "给这家印度上市公司做一份同行对比的基本面研究报告"
+examples_ar:
+  - "استخدم تحليل الأسهم لهذه المهمة"
+  - "ساعدني في تطبيق تحليل الأسهم على مشروعي الحالي"
 ---
 
 # Stock Analysis

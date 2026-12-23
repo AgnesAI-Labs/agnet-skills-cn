@@ -1,5 +1,6 @@
 ---
 name: excalidraw
+name_ar: "السبورة Excalidraw"
 description: >-
   Excalidraw is an open-source virtual whiteboard, shipped as a React component,
   for hand-drawn style diagrams. Use it to embed a whiteboard in a React or
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - whiteboard
   - diagrams
@@ -23,11 +25,15 @@ examples:
   - Use excalidraw for this task
   - Help me apply excalidraw to my current project
 name_zh: "Excalidraw 白板"
+description_ar: "Excalidraw لوحة بيضاء افتراضية مفتوحة المصدر، تُوزع كمكوّن React، للرسوم التخطيطية بأسلوب الرسم اليدوي. يُستخدم لتضمين لوحة بيضاء في تطبيق React أو Next.js، أو توليد رسوم تخطيطية من الشيفرة أو نص Mermaid، أو تصدير ملفات PNG/SVG/.excalidraw، أو ربط التعاون. كلمات التفعيل: «أضف Excalidraw إلى تطبيقي»، «ولّد رسمًا معماريًا»، «صدّر رسمًا بصيغة SVG»."
 description_zh: >-
   将 Excalidraw 手绘风格虚拟白板嵌入 React 或 Next.js 应用，或用代码和 Mermaid 生成图表、导出 PNG/SVG/.excalidraw 文件并接入协作。
 examples_zh:
   - "在我的 Next.js 应用里加一个 Excalidraw 白板页面"
   - "把这份 Mermaid 流程图转成 Excalidraw 图并导出 SVG"
+examples_ar:
+  - "استخدم السبورة Excalidraw لهذه المهمة"
+  - "ساعدني في تطبيق السبورة Excalidraw على مشروعي الحالي"
 ---
 
 # Excalidraw — Hand-Drawn Whiteboard SDK

@@ -1,5 +1,6 @@
 ---
 name: "implementing-api-threat-protection-with-apigee"
+name_ar: "حماية API بـ Apigee"
 description: >-
   Implements API threat protection using Google Apigee reverse-proxy policies, including JSON/XML threat protection, OAuth 2.0 enforcement, SpikeArrest rate limiting, regex-based threat detection, and Advanced API Security for detecting malicious clients. Use when shielding APIs proxied through Apigee against OWASP API Security Top 10 threats and malicious client abuse patterns.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - api
   - threat
@@ -17,10 +19,14 @@ examples:
   - Use implementing api threat protection with apigee for this task
   - Help me apply implementing api threat protection with apigee to my current project
 name_zh: "Apigee API 威胁防护"
+description_ar: "ينفذ حماية تهديدات API باستخدام سياسات الوكيل العكسي في Google Apigee، بما في ذلك حماية تهديدات JSON/XML وفرض OAuth 2.0 وتحديد معدل SpikeArrest والكشف عن التهديدات بالتعبيرات النمطية وAdvanced API Security لاكتشاف العملاء الخبيثين. استخدمه عند درع APIs المقدم وكيلًا عبر Apigee ضد تهديدات OWASP API Security Top 10 وأنماط إساءة العملاء الخبيثين."
 description_zh: "使用 Google Apigee 反向代理策略实施 API 威胁防护，包括 JSON/XML 威胁防护、OAuth 2.0 强制校验、SpikeArrest 限流、正则威胁检测以及用于识别恶意客户端的 Advanced API Security。"
 examples_zh:
   - "在 Apigee 代理里加上 JSONThreatProtection 和 OAuthV2 策略，挡住异常嵌套的请求体"
   - "用 Apigee 的 SpikeArrest 和正则威胁检测策略抵御 OWASP API Top 10 攻击"
+examples_ar:
+  - "استخدم حماية API بـ Apigee لهذه المهمة"
+  - "ساعدني في تطبيق حماية API بـ Apigee على مشروعي الحالي"
 ---
 
 # Implementing API Threat Protection with Apigee

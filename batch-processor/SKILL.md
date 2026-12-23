@@ -1,5 +1,6 @@
 ---
 name: batch-processor
+name_ar: "معالج الدفعات"
 description: >-
   Process multiple documents in bulk with parallel execution. Use when a user
   asks to batch process files, convert many documents at once, run parallel file
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - batch
   - parallel
@@ -22,11 +24,15 @@ examples:
   - Use batch processor for this task
   - Help me apply batch processor to my current project
 name_zh: "批量文件并行处理"
+description_ar: "معالجة مستندات متعددة بشكل جماعي مع تنفيذ متوازٍ. تُستخدم عندما يطلب المستخدم معالجة ملفات على دفعات، أو تحويل مستندات كثيرة دفعة واحدة، أو تنفيذ عمليات ملفات متوازية، أو إعادة تسمية جماعية، أو تحويل جماعي، أو معالجة دليل ملفات بشكل متزامن. تغطي التنفيذ المتوازي ومعالجة الأخطاء وتتبع التقدم."
 description_zh: >-
   并行批量处理大量文档和文件，支持格式转换、数据提取、批量重命名与校验，提供并发控制、错误恢复和进度跟踪。
 examples_zh:
   - "把 docs 目录下 200 个 Markdown 文件全部转成 PDF，限制同时跑 4 个"
   - "批量给几百张图片提取文字，汇总成一份 CSV 表格"
+examples_ar:
+  - "استخدم معالج الدفعات لهذه المهمة"
+  - "ساعدني في تطبيق معالج الدفعات على مشروعي الحالي"
 ---
 
 # Batch Processor

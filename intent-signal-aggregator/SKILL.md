@@ -1,5 +1,6 @@
 ---
 name: intent-signal-aggregator
+name_ar: "مجمّع إشارات النوايا"
 description: >-
   Monitor buyer intent signals across the web including job postings, tech
   changes, funding rounds, and leadership changes. Alerts when prospects show
@@ -11,6 +12,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - intent
   - signal
@@ -19,11 +21,15 @@ examples:
   - Use intent signal aggregator for this task
   - Help me apply intent signal aggregator to my current project
 name_zh: "采购意向信号聚合"
+description_ar: "يراقب إشارات نية المشترين عبر الويب بما في ذلك إعلانات الوظائف والتغييرات التقنية وجولات التمويل وتغييرات القيادة. ينبّه عندما تُظهر العملاء المحتملون إشارات شراء ويرتّب الحسابات «الساخنة» حسب الأولوية. استخدمه للتنبؤ بالتوقيت في البحث عن العملاء."
 description_zh: >-
   监测招聘信息、技术栈变化、融资轮次和领导层变动等公开买家意向信号，在潜在客户出现购买信号时提醒，并按紧迫程度优先排序热账户。
 examples_zh:
   - "帮我监控这批目标客户最近的融资和招聘信号，找出最可能近期采购的"
   - "根据这周抓到的意向信号，整理一份热账户优先级清单"
+examples_ar:
+  - "استخدم مجمّع إشارات النوايا لهذه المهمة"
+  - "ساعدني في تطبيق مجمّع إشارات النوايا على مشروعي الحالي"
 ---
 
 # Intent Signal Aggregator

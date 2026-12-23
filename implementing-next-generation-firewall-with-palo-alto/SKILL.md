@@ -1,5 +1,6 @@
 ---
 name: "implementing-next-generation-firewall-with-palo-alto"
+name_ar: "جدار ناري من الجيل التالي مع Palo Alto"
 description: >-
   Configures and deploys Palo Alto Networks next-generation firewalls end-to-end, covering App-ID application-aware policies, User-ID identity-based enforcement, zone-based security rules, SSL decryption for encrypted traffic visibility, and Content-ID threat prevention profiles. Use when moving an enterprise from port-based firewall rules to application- and identity-aware NGFW policy on Palo Alto hardware.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - next
   - generation
@@ -18,10 +20,14 @@ examples:
   - Use implementing next generation firewall with palo alto for this task
   - Help me apply implementing next generation firewall with palo alto to my current project
 name_zh: "Palo Alto 下一代防火墙"
+description_ar: "يضبط وينشر جدران Palo Alto Networks النارية من الجيل التالي كاملًا، ويغطي سياسات App-ID المدركة للتطبيقات، وفرض User-ID القائم على الهوية، وقواعد الأمان القائمة على المناطق، وفك تشفير SSL لرؤية الحركة المشفرة، وملفات تعريف منع التهديدات Content-ID. يُستخدم عند انتقال مؤسسة من قواعد الجدار الناري القائمة على المنافذ إلى سياسة NGFW مدركة للتطبيقات والهوية على أجهزة Palo Alto."
 description_zh: "端到端配置 Palo Alto Networks 下一代防火墙，涵盖 App-ID 应用感知策略、User-ID 身份识别、基于区域的安全规则、SSL 解密以及 Content-ID 威胁防护配置文件，从端口式规则迁移到应用与身份感知策略。"
 examples_zh:
   - "把现有基于端口的防火墙规则翻译成 Palo Alto 的 App-ID 应用策略"
   - "在 Palo Alto NGFW 上开启 SSL 解密并配置 Content-ID 防护配置文件"
+examples_ar:
+  - "استخدم جدار ناري من الجيل التالي مع Palo Alto لهذه المهمة"
+  - "ساعدني في تطبيق جدار ناري من الجيل التالي مع Palo Alto على مشروعي الحالي"
 ---
 
 # Implementing Next-Generation Firewall with Palo Alto

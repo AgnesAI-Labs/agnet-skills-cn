@@ -1,5 +1,6 @@
 ---
 name: "siggraph-experiments"
+name_ar: "تجارب SIGGRAPH"
 description: >-
   Use when designing or auditing the evaluation of a SIGGRAPH / TOG paper, covering head-to-head comparisons against the strongest prior method, ablations, performance/timing reporting with hardware, image/geometry quality metrics, perceptual and user studies, and matching the evidence to the graphics claim shape.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - siggraph
   - experiments
@@ -15,10 +17,14 @@ examples:
   - Use siggraph experiments for this task
   - Help me apply siggraph experiments to my current project
 name_zh: "SIGGRAPH 实验设计"
+description_ar: "يُستخدم عند تصميم تقييم ورقة SIGGRAPH / TOG أو تدقيقه، ويغطي المقارنات المباشرة مع أقوى طريقة سابقة، والاستئصال، والإبلاغ عن الأداء/التوقيت مع العتاد، ومقاييس جودة الصورة/الهندسة، والدراسات الإدراكية والمستخدمين، ومطابقة الأدلة لشكل ادعاء الرسوميات."
 description_zh: "设计或审查 SIGGRAPH / TOG 论文的评估，覆盖与最强前人方法的正面对比、消融、带硬件说明的性能与计时报告、图像几何质量指标和感知用户研究，使证据形态匹配图形学主张。"
 examples_zh:
   - "帮我审查这篇 SIGGRAPH 评估，对比基线和消融够不够"
   - "按 SIGGRAPH 的要求补感知用户研究和带硬件说明的计时"
+examples_ar:
+  - "استخدم تجارب SIGGRAPH لهذه المهمة"
+  - "ساعدني في تطبيق تجارب SIGGRAPH على مشروعي الحالي"
 ---
 
 # SIGGRAPH Experiments

@@ -1,5 +1,6 @@
 ---
 name: "performing-asset-criticality-scoring-for-vulns"
+name_ar: "تقييم حرجية الأصول للثغرات"
 description: >-
   Build a multi-factor asset criticality scoring model—incorporating data sensitivity, business function dependency, regulatory scope, network exposure, and recoverability—to produce a 1-5 criticality tier that weights vulnerability prioritization and remediation SLAs. Use when prioritizing vulnerability remediation by business impact or aligning CMDB asset data with risk-based patching timelines.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - asset
   - criticality
@@ -17,10 +19,14 @@ examples:
   - Use performing asset criticality scoring for vulns for this task
   - Help me apply performing asset criticality scoring for vulns to my current project
 name_zh: "漏洞优先级资产重要性评分"
+description_ar: "ابنِ نموذج تقييم حرجية أصول متعدد العوامل — يدمج حساسية البيانات واعتماد وظائف العمل والنطاق التنظيمي والتعرّض الشبكي وقابلية الاستعادة — لإنتاج مستوى حرجية من 1 إلى 5 يرجّح أولويات معالجة الثغرات واتفاقيات مستوى الخدمة (SLAs). استخدمه عند ترتيب أولويات معالجة الثغرات حسب أثر العمل أو مواءمة بيانات أصول CMDB مع جداول زمنية للترقيع قائمة على المخاطر."
 description_zh: "构建多因子资产重要性评分模型，综合数据敏感性、业务功能依赖、合规范围、网络暴露和可恢复性给出 1-5 级关键性分层，用来加权漏洞修复优先级并调整 SLA 时限、对齐 CMDB 资产数据。"
 examples_zh:
   - "帮我建立一个 1-5 级的资产重要性评分模型，用于调整漏洞修复优先级"
   - "结合 CMDB 资产数据按业务影响给漏洞扫描结果重新排序"
+examples_ar:
+  - "استخدم تقييم حرجية الأصول للثغرات لهذه المهمة"
+  - "ساعدني في تطبيق تقييم حرجية الأصول للثغرات على مشروعي الحالي"
 ---
 # Performing Asset Criticality Scoring for Vulns
 

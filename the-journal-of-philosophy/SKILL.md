@@ -1,5 +1,6 @@
 ---
 name: "the-journal-of-philosophy"
+name_ar: "مجلة The Journal of Philosophy"
 description: >-
   Use when targeting The Journal of Philosophy or deciding whether an analytic philosophy manuscript fits this venue. Encodes the journal's fit as a top generalist venue for agenda-setting articles, the argument-rigor and broad-significance bar, dialectical-engagement expectations, house style and double-blind norms, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - philosophy
@@ -15,10 +17,14 @@ examples:
   - Use the journal of philosophy for this task
   - Help me apply the journal of philosophy to my current project
 name_zh: "《The Journal of Philosophy》期刊匹配"
+description_ar: "يُستخدم عند استهداف مجلة The Journal of Philosophy أو تحديد ما إذا كانت مخطوطة في الفلسفة التحليلية تناسب هذه الوجهة. يشفّر ملاءمة المجلة كوجهة عامة رائدة للمقالات التي تحدد الأجندة ومعيار صرامة الحجة والأهمية الواسعة وتوقعات التفاعل الجدلي وأسلوب المجلة ومعايير التحكيم المزدوج وإعادة فحص التقديم الرسمي وتقارير الرفض الإداري."
 description_zh: "判断分析哲学稿件是否适合投《The Journal of Philosophy》：该刊偏好提出新问题、创造新区分或重构争论的议程设置型文章，考察论证严谨、辩证回应与广泛意义、行文体例以及初筛关注点。"
 examples_zh:
   - "这篇提出新区分来分析知识归属的论文适合投 The Journal of Philosophy 吗"
   - "按《哲学杂志》的议程设置标准帮我评估这篇文章的论证和对话性"
+examples_ar:
+  - "استخدم مجلة The Journal of Philosophy لهذه المهمة"
+  - "ساعدني في تطبيق مجلة The Journal of Philosophy على مشروعي الحالي"
 ---
 
 # The Journal of Philosophy (the-journal-of-philosophy)

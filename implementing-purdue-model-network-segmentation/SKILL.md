@@ -1,5 +1,6 @@
 ---
 name: "implementing-purdue-model-network-segmentation"
+name_ar: "تقسيم شبكة نموذج Purdue"
 description: >-
   'Implement network segmentation based on the Purdue Enterprise Reference Architecture (PERA) model, separating ICS networks into hierarchical security zones from Level 0 physical process through Level 5 enterprise and enforcing strict traffic control through IEC 62443-aligned DMZs between OT and IT domains. Use when designing ICS/SCADA network zones or segmenting OT from IT networks. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - purdue
   - model
@@ -17,10 +19,14 @@ examples:
   - Use implementing purdue model network segmentation for this task
   - Help me apply implementing purdue model network segmentation to my current project
 name_zh: "Purdue 模型网络分段"
+description_ar: "ينفذ تقسيم الشبكة استنادًا إلى نموذج Purdue Enterprise Reference Architecture (PERA)، مع تقسيم شبكات ICS إلى مناطق أمان هرمية من المستوى 0 للعملية الفيزيائية حتى المستوى 5 للمؤسسة، وفرض تحكم صارم في الحركة عبر DMZs متوافقة مع IEC 62443 بين نطاقي OT وIT. يُستخدم عند تصميم مناطق شبكة ICS/SCADA أو فصل شبكات OT عن شبكات IT."
 description_zh: "按 Purdue 企业参考架构（PERA）把 ICS 网络划分为 Level 0 到 Level 5 的分层安全区，并在 OT 与 IT 域之间部署符合 IEC 62443 的 DMZ 实施严格流量控制。"
 examples_zh:
   - "按 Purdue 模型把工厂 ICS 网络划成 Level 0 到 Level 5 并设计 3.5 层的 IT/OT DMZ"
   - "怎么在棕地工厂里落地 Purdue 分层和 IEC 62443 区域通道要求？"
+examples_ar:
+  - "استخدم تقسيم شبكة نموذج Purdue لهذه المهمة"
+  - "ساعدني في تطبيق تقسيم شبكة نموذج Purdue على مشروعي الحالي"
 ---
 
 # Implementing Purdue Model Network Segmentation

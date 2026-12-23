@@ -1,5 +1,6 @@
 ---
 name: "acmmm-reproducibility"
+name_ar: "قابلية التكرار ACM MM"
 description: >-
   Use when strengthening the reproducibility of an ACM MM (ACM Multimedia) paper or preparing for the ACM MM Reproducibility track and ACM artifact badging — capturing environments, media/data access, seeds, and multimodal pipelines so an independent reviewer can rebuild results and reach Artifacts Evaluated or Results Reproduced badges.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - acmmm
   - reproducibility
@@ -15,10 +17,14 @@ examples:
   - Use acmmm reproducibility for this task
   - Help me apply acmmm reproducibility to my current project
 name_zh: "ACM MM 可复现性"
+description_ar: "يُستخدم عند تعزيز قابلية تكرار ورقة ACM MM (ACM Multimedia) أو التحضير لمسار قابلية التكرار في ACM MM وشارات مخرجات ACM — توثيق البيئات، والوصول إلى الوسائط/البيانات، والبذور، وخطوط أنابيب الوسائط المتعددة، حتى يستطيع محكم مستقل إعادة بناء النتائج وبلوغ شارات Artifacts Evaluated أو Results Reproduced."
 description_zh: "强化 ACM MM 论文的可复现性并准备可复现性赛道与 ACM 产物徽章：记录环境、媒体数据获取、随机种子和多模态流程，让独立审稿人能重跑结果并达到 Artifacts Evaluated 或 Results Reproduced。"
 examples_zh:
   - "我想冲 ACM MM 的 Results Reproduced 徽章，环境配置和媒体数据该怎么打包？"
   - "审稿人跑不通我的视频处理流程，复现包该补哪些内容？"
+examples_ar:
+  - "استخدم قابلية التكرار ACM MM لهذه المهمة"
+  - "ساعدني في تطبيق قابلية التكرار ACM MM على مشروعي الحالي"
 ---
 
 # ACM MM Reproducibility

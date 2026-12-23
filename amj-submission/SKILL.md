@@ -1,5 +1,6 @@
 ---
 name: "amj-submission"
+name_ar: "تقديم AMJ"
 description: >-
   Use when running the final pre-submission preflight for an Academy of Management Journal (AMJ) manuscript — ScholarOne portal, anonymization for double-blind review, AOM house-style formatting, files, and ethics declarations. Checks readiness to submit; it does not handle the post-decision response (amj-rebuttal).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - amj
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use amj submission for this task
   - Help me apply amj submission to my current project
 name_zh: "《Academy of Management Journal》投稿检查"
+description_ar: "يُستخدم عند إجراء الفحص النهائي قبل تقديم مخطوطة Academy of Management Journal (AMJ) — بوابة ScholarOne، وإخفاء الهوية للمراجعة المزدوجة الإخفاء، وتنسيق أسلوب AOM، والملفات، وإقرارات الأخلاقيات. يفحص جاهزية التقديم؛ ولا يتناول الرد بعد القرار (amj-rebuttal)."
 description_zh: "在 ScholarOne 门户为 AMJ 投稿做最终提交前检查，包括双盲匿名化、AOM 体例格式、所需文件与伦理声明，确认稿件可随时提交。"
 examples_zh:
   - "这周要投 AMJ，帮我检查 ScholarOne 需要的匿名稿、标题页和封面材料是否齐"
   - "帮我核对 AMJ 稿件是否符合 AOM 最新格式和伦理声明要求"
+examples_ar:
+  - "استخدم تقديم AMJ لهذه المهمة"
+  - "ساعدني في تطبيق تقديم AMJ على مشروعي الحالي"
 ---
 
 # Pre-Submission Preflight (amj-submission)

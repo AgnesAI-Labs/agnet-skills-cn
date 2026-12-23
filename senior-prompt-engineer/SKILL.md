@@ -1,5 +1,6 @@
 ---
 name: senior-prompt-engineer
+name_ar: "مهندس الأوامر الأول"
 description: >-
   Improve prompts and measure LLM quality: fix inconsistent prompts, build eval
   sets, score RAG retrieval, check agent tool configs. Use whenever the user's
@@ -10,6 +11,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - senior
   - prompt
@@ -18,11 +20,15 @@ examples:
   - Use senior prompt engineer for this task
   - Help me apply senior prompt engineer to my current project
 name_zh: "提示词工程与 LLM 评测"
+description_ar: "تحسين الأوامر النصية وقياس جودة LLM: إصلاح الأوامر غير المتسقة، وبناء مجموعات التقييم، وتقييم استرجاع RAG، وفحص تهيئة أدوات الوكيل. يُستخدم كلما كانت الأوامر أو ردود chatbot أو RAG غير موثوقة أو سأل المستخدم عن كيفية اختبارها."
 description_zh: >-
   以评测驱动的方式优化提示词并衡量大语言模型质量：先建立基线评测集，再对比迭代效果、评分 RAG 检索与回答质量，并审查智能体工具配置，适用于提示词、聊天机器人或 RAG 回答不稳定的场景。
 examples_zh:
   - "我的 RAG 机器人回答经常不一致，帮我建立评测集并对比优化提示词"
   - "帮我审查这个智能体的工具配置，找出导致回答不稳定的问题"
+examples_ar:
+  - "استخدم مهندس الأوامر الأول لهذه المهمة"
+  - "ساعدني في تطبيق مهندس الأوامر الأول على مشروعي الحالي"
 ---
 
 # Senior Prompt Engineer

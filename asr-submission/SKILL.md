@@ -1,5 +1,6 @@
 ---
 name: "asr-submission"
+name_ar: "تقديم ASR"
 description: >-
   Use when running the final pre-submission preflight for the American Sociological Review (ASR) via Sage Track — masked-manuscript preparation, the separate title page, word/abstract caps, ASA Style Guide formatting, the $25 processing fee, and ethics declarations. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - asr
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use asr submission for this task
   - Help me apply asr submission to my current project
 name_zh: "《American Sociological Review》投稿检查"
+description_ar: "يُستخدم عند إجراء الفحص النهائي قبل التقديم لـ American Sociological Review (ASR) عبر Sage Track — تجهيز المخطوطة المقنّعة وصفحة العنوان المنفصلة وحدود الكلمات/الملخص وتنسيق ASA Style Guide ورسوم المعالجة 25 دولارًا وإقرارات الأخلاقيات. فحوصات نهائية؛ ولا يصوغ المحتوى."
 description_zh: "通过 Sage Track 投稿 American Sociological Review 前的最终核对，涵盖匿名稿件与独立标题页、字数和摘要上限、ASA 格式、25 美元处理费及伦理声明的准备。"
 examples_zh:
   - "明天要投 ASR，帮我检查匿名稿和单独标题页齐不齐"
   - "ASR 投稿的摘要字数、ASA 引用格式和费用要求有哪些？"
+examples_ar:
+  - "استخدم تقديم ASR لهذه المهمة"
+  - "ساعدني في تطبيق تقديم ASR على مشروعي الحالي"
 ---
 
 # Submission Preflight (asr-submission)

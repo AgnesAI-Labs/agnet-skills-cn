@@ -1,5 +1,6 @@
 ---
 name: "performing-access-recertification-with-saviynt"
+name_ar: "إعادة اعتماد الوصول عبر Saviynt"
 description: >-
   Configure and execute access recertification campaigns in Saviynt Enterprise Identity Cloud to validate user entitlements, revoke excessive access, and maintain compliance with SOX, SOC 2, and HIPAA. Use when launching or managing certification campaigns for users/entitlements, remediating access review findings, or documenting identity governance evidence for an audit.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - access
   - recertification
@@ -16,10 +18,14 @@ examples:
   - Use performing access recertification with saviynt for this task
   - Help me apply performing access recertification with saviynt to my current project
 name_zh: "Saviynt 权限再认证"
+description_ar: "اضبط حملات إعادة اعتماد الوصول في Saviynt Enterprise Identity Cloud وشغّلها للتحقق من استحقاقات المستخدمين، وسحب الصلاحيات المفرطة، والحفاظ على الامتثال لـ SOX وSOC 2 وHIPAA. استخدمه عند إطلاق حملات اعتماد للمستخدمين/الاستحقاقات أو إدارتها، أو معالجة نتائج مراجعة الوصول، أو توثيق أدلة حوكمة الهوية للتدقيق."
 description_zh: "在 Saviynt Enterprise Identity Cloud 中配置并执行访问再认证活动，审阅用户权限、撤销过度授权，利用风险评分、使用分析和同行组分析辅助决策，满足 SOX、SOC 2 和 HIPAA 审计要求。"
 examples_zh:
   - "在 Saviynt EIC 里创建季度访问再认证活动并分配给各部门经理审批"
   - "用 Saviynt 的权限风险评分排查过度授权并跟踪撤销进度"
+examples_ar:
+  - "استخدم إعادة اعتماد الوصول عبر Saviynt لهذه المهمة"
+  - "ساعدني في تطبيق إعادة اعتماد الوصول عبر Saviynt على مشروعي الحالي"
 ---
 
 # Performing Access Recertification with Saviynt

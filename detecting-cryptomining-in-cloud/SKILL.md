@@ -1,5 +1,6 @@
 ---
 name: "detecting-cryptomining-in-cloud"
+name_ar: "كشف تعدين العملات في السحابة"
 description: >-
   'This skill teaches security teams how to detect and respond to unauthorized cryptocurrency mining operations in cloud environments. It covers identifying cryptomining indicators through compute usage anomalies, network traffic patterns to mining pools, GuardDuty CryptoCurrency findings, and runtime process monitoring on EC2, ECS, EKS, and Azure Automation workloads. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - cryptomining
   - cloud
@@ -15,10 +17,14 @@ examples:
   - Use detecting cryptomining in cloud for this task
   - Help me apply detecting cryptomining in cloud to my current project
 name_zh: "云环境挖矿行为检测"
+description_ar: "تعلّم هذه المهارة فرق الأمان كيفية اكتشاف عمليات تعدين العملات المشفرة غير المصرح بها والاستجابة لها في البيئات السحابية. تغطي تحديد مؤشرات التعدين عبر شذوذ استخدام الحوسبة، وأنماط حركة الشبكة إلى تجمعات التعدين، ونتائج GuardDuty CryptoCurrency، ومراقبة العمليات في وقت التشغيل على أحمال EC2 وECS وEKS وAzure Automation."
 description_zh: "帮助安全团队发现并响应云环境中未授权的加密货币挖矿，通过计算资源用量异常、矿池网络流量、GuardDuty CryptoCurrency 发现以及 EC2、ECS、EKS 和 Azure Automation 的运行时进程监控识别挖矿迹象。"
 examples_zh:
   - "看看 EC2 和 EKS 里有没有算力异常飙升、疑似被拿去挖矿的实例"
   - "分析 GuardDuty 的 CryptoCurrency 发现，确认哪些主机连了矿池"
+examples_ar:
+  - "استخدم كشف تعدين العملات في السحابة لهذه المهمة"
+  - "ساعدني في تطبيق كشف تعدين العملات في السحابة على مشروعي الحالي"
 ---
 
 # Detecting Cryptomining in Cloud

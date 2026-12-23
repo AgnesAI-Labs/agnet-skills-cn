@@ -1,17 +1,23 @@
 ---
 name: pr-artifact-explorer
+name_ar: "مستكشف مخرجات PR"
 name_zh: "PR 产物画布"
+description_ar: "يفتح وينشر ويفحص طلبات الدمج في GitHub والمشكلات وتشغيلات سير العمل (بما في ذلك التشغيلات المجدولة واليدوية وغيرها التي بلا طلب دمج)، ومخرجات Actions، والمعاينات المحلية أو عبر HTTP(S) في لوحة Artifact Explorer، مع إعدادات مسبقة لمنفذ العرض والتكبير ولقطات الشاشة ومهام تنزيل قابلة للاسترداد."
 description: Open, share, and inspect GitHub PRs, issues, workflow runs (including scheduled, manual and other runs with no PR), Actions artifacts, and local or HTTP(S) web previews in the Artifact Explorer canvas, with viewport presets, zoom, screenshots, and recoverable download jobs.
 description_zh: "在 Artifact Explorer 画布中打开、分享与检查 GitHub PR、issue、工作流运行（含无 PR 的定时/手动运行）、Actions 产物与网页预览：视口预设、缩放、截图与可恢复的下载任务。要可视化审查 PR 产物时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 examples:
   - "Show this PR's build artifacts on canvas"
   - "Share the preview with my reviewer"
 examples_zh:
   - "在画布里打开这个 PR 的构建产物"
   - "把预览分享给评审人"
+examples_ar:
+  - "اعرض مخرجات بناء طلب الدمج هذا على اللوحة"
+  - "شارك المعاينة مع المراجع"
 author: GitHub
 version: 1.0.0
 tags:

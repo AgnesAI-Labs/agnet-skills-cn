@@ -1,5 +1,6 @@
 ---
 name: "telnyx-networking-ruby"
+name_ar: "الشبكات — Ruby SDK"
 description: >-
   Configure private networks, WireGuard VPN gateways, internet gateways, and virtual cross connects. This skill provides Ruby SDK examples.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - networking
@@ -16,10 +18,14 @@ examples:
   - Use telnyx networking ruby for this task
   - Help me apply telnyx networking ruby to my current project
 name_zh: "Telnyx 网络与 WireGuard 网关（Ruby）"
+description_ar: "هيّئ الشبكات الخاصة، وبوابات WireGuard VPN، وبوابات الإنترنت، والتوصيلات المتقاطعة الافتراضية. توفّر هذه المهارة أمثلة Ruby SDK."
 description_zh: "Telnyx Ruby SDK 示例，配置私有网络、WireGuard VPN 网关、互联网网关和虚拟交叉连接（virtual cross connect），说明 API Key 读取与错误处理方式。"
 examples_zh:
   - "用 Ruby SDK 创建一个私有网络并添加 WireGuard VPN 网关"
   - "用 Ruby SDK，配置到云厂商的虚拟交叉连接并检查私有网络网关状态"
+examples_ar:
+  - "استخدم الشبكات — Ruby SDK لهذه المهمة"
+  - "ساعدني في تطبيق الشبكات — Ruby SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

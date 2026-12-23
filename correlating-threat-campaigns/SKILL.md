@@ -1,5 +1,6 @@
 ---
 name: "correlating-threat-campaigns"
+name_ar: "ربط حملات التهديدات"
 description: >-
   'Correlates disparate security incidents, IOCs, and adversary behaviors across time and organizations to identify unified threat campaigns, attribute them to common threat actors, and extract shared indicators for improved detection. Use when multiple incidents exhibit overlapping indicators, when sector-wide attack campaigns require cross-organizational analysis, or when building campaign-level intelligence products. Activates for requests involving campaign analysis, incident clustering, cross-organizational IOC correlation, or MISP correlation engine. '
 author: "team-cybersecurity"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - correlating
   - threat
@@ -16,10 +18,14 @@ examples:
   - Use correlating threat campaigns for this task
   - Help me apply correlating threat campaigns to my current project
 name_zh: "威胁活动关联分析"
+description_ar: "يربط الحوادث الأمنية المتباينة وIOCs وسلوكيات الخصم عبر الزمن والمؤسسات لتحديد حملات تهديد موحدة، ونسبتها إلى جهات فاعلة مشتركة، واستخراج مؤشرات مشتركة لتحسين الكشف. استخدمه عندما تُظهر حوادث متعددة مؤشرات متداخلة، أو عندما تتطلب حملات هجوم على مستوى القطاع تحليلاً عبر المؤسسات، أو عند بناء منتجات استخبارات على مستوى الحملة. يُفعّل للطلبات المتعلقة بتحليل الحملات، أو تجميع الحوادث، أو ربط IOC عبر المؤسسات، أو محرك الربط في MISP."
 description_zh: "跨时间和组织关联零散的安全事件、失陷指标与攻击者行为，归并成统一的威胁活动并关联到共同的行为体，提取共享指标用于检测，适用于疑似同源事件簇分析和 ISAC 跨组织情报协作。"
 examples_zh:
   - "这几起看起来无关的事件都用了同一个 C2 IP，帮我做关联分析确认是不是同一场活动"
   - "把 MISP 里的历史事件按指标和 TTP 聚类，整理成一份威胁活动报告"
+examples_ar:
+  - "استخدم ربط حملات التهديدات لهذه المهمة"
+  - "ساعدني في تطبيق ربط حملات التهديدات على مشروعي الحالي"
 ---
 # Correlating Threat Campaigns
 

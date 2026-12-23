@@ -1,5 +1,6 @@
 ---
 name: webmcp
+name_ar: "بروتوكول WebMCP"
 description: >-
   Exposes a web page's functionality to AI agents as callable tools with WebMCP,
   a draft browser API (document.modelContext) from the W3C Web Machine Learning
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - webmcp
   - mcp
@@ -21,11 +23,15 @@ examples:
   - Use webmcp for this task
   - Help me apply webmcp to my current project
 name_zh: "WebMCP 浏览器工具"
+description_ar: "يكشف وظائف صفحة ويب للوكلاء الذكيين كأدوات قابلة للاستدعاء عبر WebMCP، وهي واجهة API مسودة للمتصفح (document.modelContext) من مجموعة W3C Web Machine Learning Community Group. يُستخدم عندما يطلب المستخدم \"جعل تطبيق الويب جاهزًا للوكلاء\" أو \"السماح للوكلاء الذكيين بإضافة عناصر أو البحث على موقعي\" أو \"تسجيل الأدوات في المتصفح\" أو \"استخدام document.modelContext.registerTool\" أو \"اختبار WebMCP في Chrome\"."
 description_zh: >-
   通过 W3C WebMCP 草案浏览器 API（document.modelContext）把网页功能注册为 AI 智能体可直接调用的工具，让浏览器内智能体搜索、添加条目而无需模拟点击。
 examples_zh:
   - "给这个待办事项网页注册添加和列出任务的 WebMCP 工具"
   - "在 Chrome 里测试 document.modelContext.registerTool 能否被智能体发现"
+examples_ar:
+  - "استخدم بروتوكول WebMCP لهذه المهمة"
+  - "ساعدني في تطبيق بروتوكول WebMCP على مشروعي الحالي"
 ---
 
 # WebMCP

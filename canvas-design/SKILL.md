@@ -1,5 +1,7 @@
 ---
 name: canvas-design
+description_ar: "إنشاء فن بصري جميل في مستندات .png و.pdf باستخدام فلسفة التصميم. يجب استخدام هذه المهارة عندما يطلب المستخدم إنشاء ملصق، أو عمل فني، أو تصميم، أو أي عمل ثابت آخر. أنشئ تصاميم بصرية أصلية، ولا تنسخ أعمال فنانين موجودين لتجنب انتهاك حقوق النشر."
+name_ar: "تصميم Canvas"
 description: >-
   Create beautiful visual art in .png and .pdf documents using design
   philosophy. You should use this skill when the user asks to create a poster,
@@ -9,10 +11,15 @@ description_zh: 生成海报与视觉稿，输出 PNG 和 PDF
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 examples_zh:
   - 做一张 A4 的活动海报
   - 生成一张简约风格的视觉稿
   - 给我一张适合做头图的设计图
+examples_ar:
+  - "صمّم ملصق فعالية بمقاس A4"
+  - "أنشئ تصميمًا بصريًا بسيطًا"
+  - "اصنع تصميم صورة ترويسة"
 examples:
   - Design an A4 event poster
   - Create a minimal visual design

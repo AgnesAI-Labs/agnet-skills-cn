@@ -1,5 +1,6 @@
 ---
 name: 3x-ui
+name_ar: "3x-ui"
 description: >-
   Deploys and operates 3x-ui, a web control panel for Xray-core proxy servers,
   and scripts it through its REST API: create inbounds, add clients with traffic
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - 3x-ui
   - xray
@@ -23,11 +25,15 @@ examples:
   - Use 3x ui for this task
   - Help me apply 3x ui to my current project
 name_zh: "3x-ui 代理面板"
+description_ar: "ينشر ويشغّل 3x-ui، وهي لوحة تحكم ويب لخوادم Xray-core الوكيلة، ويكتب سكربتاتها عبر REST API: إنشاء المداخل (inbounds)، وإضافة عملاء بحصص حركة وتاريخ انتهاء وحدود IP، وقراءة الاستخدام، وإعادة تشغيل Xray. يُستخدم عند طلب «تثبيت 3x-ui» أو «تشغيل لوحة Xray في Docker» أو «إضافة مستخدم وكيل بحد 50 GB» أو «أتمتة 3x-ui عبر API» أو «إعادة تعيين بيانات اعتماد 3x-ui» أو «نسخ اللوحة احتياطيًا». لملفات إعداد Xray المكتوبة يدويًا استخدم مهارة xray بدلًا من ذلك."
 description_zh: >-
   部署并运维 Xray-core 的 Web 管理面板 3x-ui，并通过 REST API 自动化操作，如创建入站、添加带流量配额和到期时间的客户端、读取用量和重启 Xray。适用于安装面板、Docker 部署与凭据重置等场景。
 examples_zh:
   - "在一台新 VPS 上安装 3x-ui，改掉默认账号密码并开启 HTTPS"
   - "用 3x-ui 的 API 给外包同事开一个 50GB 流量的 VLESS 客户端"
+examples_ar:
+  - "استخدم 3x-ui لهذه المهمة"
+  - "ساعدني في تطبيق 3x-ui على مشروعي الحالي"
 ---
 
 # 3x-ui — web panel and API for Xray-core servers

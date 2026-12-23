@@ -1,5 +1,6 @@
 ---
 name: "jfm-submission"
+name_ar: "التقديم — JFM"
 description: >-
   Use when running the final pre-submission preflight for a Journal of Financial Markets (JFM) manuscript via Elsevier Editorial Manager — file set, blinding, declarations, data statement, and house formatting. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jfm
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use jfm submission for this task
   - Help me apply jfm submission to my current project
 name_zh: "《Journal of Financial Markets》投稿检查"
+description_ar: "استخدمها عند إجراء الفحص النهائي قبل التقديم لمخطوطة Journal of Financial Markets (JFM) عبر Elsevier Editorial Manager — مجموعة الملفات، والإخفاء، والإقرارات، وبيان البيانات، وتنسيق المجلة. فحوصات نهائية؛ ولا تصوغ المحتوى."
 description_zh: "通过 Elsevier Editorial Manager 向《Journal of Financial Markets》（JFM）提交前的最终核查：文件清单、盲审设置、声明、数据可用性声明和馆内排版格式。"
 examples_zh:
   - "这周要投 JFM，帮我核对 Editorial Manager 需要的文件和盲审处理"
   - "JFM 要填的利益冲突、数据声明和 AI 使用说明有哪些？帮我检查一遍"
+examples_ar:
+  - "استخدم التقديم — JFM لهذه المهمة"
+  - "ساعدني في تطبيق التقديم — JFM على مشروعي الحالي"
 ---
 
 # Submission Preflight (jfm-submission)

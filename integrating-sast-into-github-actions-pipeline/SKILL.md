@@ -1,5 +1,6 @@
 ---
 name: "integrating-sast-into-github-actions-pipeline"
+name_ar: "دمج SAST في خطوط أنابيب GitHub Actions"
 description: >-
   Integrates CodeQL and Semgrep SAST scanning into GitHub Actions, covering scans on pull requests/pushes, rule tuning to cut false positives, SARIF upload to GitHub Advanced Security, and merge-blocking quality gates for high-severity findings. Use when adding automated code vulnerability detection to CI, enforcing consistent SAST org-wide, or producing SOC 2/PCI DSS/NIST SSDF compliance evidence.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - sast
   - github
@@ -17,10 +19,14 @@ examples:
   - Use integrating sast into github actions pipeline for this task
   - Help me apply integrating sast into github actions pipeline to my current project
 name_zh: "GitHub Actions 接入 SAST 扫描"
+description_ar: "يكامل فحص CodeQL وSemgrep SAST في GitHub Actions، ويغطي الفحوصات على طلبات السحب/الدفعات، وضبط القواعد لتقليل الإيجابيات الكاذبة، ورفع SARIF إلى GitHub Advanced Security، وبوابات جودة تمنع الدمج عند وجود نتائج عالية الخطورة. استخدمه عند إضافة كشف آلي لثغرات الشيفرة إلى CI، أو فرض SAST متسق على مستوى المؤسسة، أو إنتاج أدلة امتثال SOC 2/PCI DSS/NIST SSDF."
 description_zh: "把 CodeQL 和 Semgrep 集成进 GitHub Actions，在 PR 和推送时自动扫描代码漏洞，调优规则降低误报，上传 SARIF 到 GitHub Advanced Security，并对高危发现设置阻断合并的门禁。"
 examples_zh:
   - "给仓库加上 CodeQL 和 Semgrep 的 PR 扫描并把 SARIF 上传到 GitHub 安全页"
   - "配置 SAST 质量门禁，发现高危漏洞时阻止 PR 合并"
+examples_ar:
+  - "استخدم دمج SAST في خطوط أنابيب GitHub Actions لهذه المهمة"
+  - "ساعدني في تطبيق دمج SAST في خطوط أنابيب GitHub Actions على مشروعي الحالي"
 ---
 
 # Integrating SAST into GitHub Actions Pipeline

@@ -1,5 +1,6 @@
 ---
 name: "aej-macroeconomics"
+name_ar: "AEJ: Macroeconomics"
 description: >-
   Use when targeting American Economic Journal: Macroeconomics or deciding whether a macroeconomics manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - aej
   - macroeconomics
@@ -15,10 +17,14 @@ examples:
   - Use aej macroeconomics for this task
   - Help me apply aej macroeconomics to my current project
 name_zh: "《American Economic Journal: Macroeconomics》期刊匹配"
+description_ar: "يُستخدم عند استهداف American Economic Journal: Macroeconomics أو تقرير مدى ملاءمة مخطوطة اقتصاد كلي لهذا المحفل. يضبط ملاءمة المجلة، والتأطير، وعتبة الطريقة والأدلة، والأسلوب الداخلي، وإعادة فحص التقديم الرسمي، ومحددات الرفض السريع."
 description_zh: "判断宏观经济学稿件是否适合 American Economic Journal: Macroeconomics：涵盖宏观、货币、增长与商业周期研究，兼收 DSGE、HANK 等定量结构模型和实证宏观，要求模型纪律或实证识别达到一流水准。"
 examples_zh:
   - "我的货币政策 DSGE 论文投 AEJ Macro 匹配度如何？"
   - "AEJ Macro 和 JME 的定位有什么区别，这篇稿子该投哪边？"
+examples_ar:
+  - "استخدم AEJ: Macroeconomics لهذه المهمة"
+  - "ساعدني في تطبيق AEJ: Macroeconomics على مشروعي الحالي"
 ---
 
 # American Economic Journal: Macroeconomics (aej-macroeconomics)

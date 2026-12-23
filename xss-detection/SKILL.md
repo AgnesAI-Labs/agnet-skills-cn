@@ -1,5 +1,6 @@
 ---
 name: xss-detection
+name_ar: "اكتشاف ثغرات XSS"
 description: >-
   Detect and prevent Cross-Site Scripting (XSS) vulnerabilities in web
   applications. Use when tasks involve testing for reflected, stored, or
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 tags:
   - xss
   - web-security
@@ -23,11 +25,15 @@ examples:
   - Use xss detection for this task
   - Help me apply xss detection to my current project
 name_zh: "XSS 漏洞检测与防护"
+description_ar: "اكتشاف ثغرات Cross-Site Scripting (XSS) ومنعها في تطبيقات الويب. يُستخدم عندما تتضمن المهام اختبار XSS المنعكس أو المخزّن أو القائم على DOM على أنظمة مُصرَّح لك باختبارها، أو الفحص بـ dalfox، أو مراجعة الكود لبحث مصارف DOM الخطرة، أو تنفيذ Content Security Policy، أو ترميز الإخراج، أو تعقيم مدخلات المستخدم، أو تدقيق تطبيقات الويب بحثًا عن ثغرات الحقن. يغطي الاكتشاف والمعالجة."
 description_zh: >-
   检测和防范 Web 应用中的反射型、存储型和 DOM 型跨站脚本（XSS）漏洞，包括手工测试、dalfox 扫描、危险 DOM 汇点审查、CSP 和输出编码修复。
 examples_zh:
   - "用 dalfox 扫描这个已授权的测试站点是否存在 XSS"
   - "检查这段前端代码里可能导致 DOM 型 XSS 的写入位置并修复"
+examples_ar:
+  - "استخدم اكتشاف ثغرات XSS لهذه المهمة"
+  - "ساعدني في تطبيق اكتشاف ثغرات XSS على مشروعي الحالي"
 ---
 
 # XSS Detection

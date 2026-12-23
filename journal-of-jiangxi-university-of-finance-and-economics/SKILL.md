@@ -1,5 +1,6 @@
 ---
 name: "journal-of-jiangxi-university-of-finance-and-economics"
+name_ar: "دليل التقديم إلى مجلة جامعة جيانغشي للتمويل والاقتصاد"
 description: >-
   Use when targeting 《江西财经大学学报》(Journal of Jiangxi University of Finance and Economics — 江西财经大学主办的双月刊, 1999 创刊, 双向匿名审稿, 不收审稿费/版面费且发稿酬, 采编系统 cfejxufe.magtech.com.cn) or deciding whether a Chinese econ/management manuscript fits this venue. Encodes the journal's fit, framing, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - jiangxi
@@ -18,10 +20,14 @@ examples:
   - Use journal of jiangxi university of finance and economics for this task
   - Help me apply journal of jiangxi university of finance and economics to my current project
 name_zh: "《江西财经大学学报》期刊匹配"
+description_ar: "استخدم هذه المهارة عند استهداف 《江西财经大学学报》 (Journal of Jiangxi University of Finance and Economics — مجلة تصدر كل شهرين عن جامعة جيانغشي للتمويل والاقتصاد، تأسست عام 1999، تحكيم مزدوج مجهول الهوية، لا تفرض رسوم تحكيم أو نشر وتدفع مكافآت نشر، ونظام التحرير cfejxufe.magtech.com.cn) أو عند تحديد ما إذا كانت مخطوطة اقتصادية/إدارية صينية تناسب هذه المجلة. تضمّن ملاءمة المجلة، وصياغة الإطار، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، ومبادئ الرفض المكتبي."
 description_zh: "评估财经理论、区域经济、会计金融与管理类稿件是否适合《江西财经大学学报》这一校本综合双月刊，区别于《当代财经》，并说明其双向匿名审稿、不收审稿费与版面费且发放稿酬的政策及投稿前核对要点。"
 examples_zh:
   - "这篇区域金融发展的稿子适合投《江西财经大学学报》吗？"
   - "帮我看这篇稿子该投《当代财经》还是《江西财经大学学报》"
+examples_ar:
+  - "استخدم دليل التقديم إلى مجلة جامعة جيانغشي للتمويل والاقتصاد لهذه المهمة"
+  - "ساعدني في تطبيق دليل التقديم إلى مجلة جامعة جيانغشي للتمويل والاقتصاد على مشروعي الحالي"
 ---
 
 # 《江西财经大学学报》投稿（journal-of-jiangxi-university-of-finance-and-economics）

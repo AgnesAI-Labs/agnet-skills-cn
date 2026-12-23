@@ -1,5 +1,6 @@
 ---
 name: "aes-related-work"
+name_ar: "الأعمال ذات الصلة AES"
 description: >-
   在为《电子学报》(Acta Electronica Sinica, AES) 稿件撰写相关工作与文献综述时调用。覆盖如何界定领域范围、系统检索中外文献(CNKI/万方/IEEE/dblp)、按技术脉络而非流水账组织综述、突出与本文的区别与本文创新点、恰当引用本刊及英文姊妹刊 Chinese Journal of Electronics 的相关论文、GB/T 7714 引用规范、以及双盲阶段自引匿名化。帮助电子/信息/信号处理方向作者写出既显示学科视野、又清晰定位本文贡献的相关工作章节，避免因综述薄弱或漏引关键文献被外审质疑创新性。
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - aes
   - related
@@ -16,10 +18,14 @@ examples:
   - Use aes related work for this task
   - Help me apply aes related work to my current project
 name_zh: "《电子学报》相关工作"
+description_ar: "يُستخدم عند كتابة الأعمال ذات الصلة ومراجعة الأدبيات لمخطوطة Acta Electronica Sinica (AES). يغطي تحديد نطاق المجال، والبحث المنهجي في الأدبيات الصينية والأجنبية (CNKI/Wanfang/IEEE/dblp)، وتنظيم المراجعة حسب الخط التقني لا كتقرير متسلسل، وإبراز الفروقات عن هذه الورقة وابتكاراتها، والاستشهاد الملائم بأوراق ذات صلة من المجلة ومجلة Chinese Journal of Electronics الشقيقة بالإنجليزية، ومعيار الاستشهاد GB/T 7714، وإخفاء هوية الاقتباس الذاتي في مرحلة الإخفاء المزدوج. يساعد المؤلفين في الإلكترونيات/المعلومات/معالجة الإشارات على كتابة قسم يعرض الرؤية التخصصية ويحدد الإسهام بوضوح، وتجنب التشكيك في الابتكار بسبب ضعف المراجعة أو إغفال أدبيات رئيسية."
 description_zh: "撰写《电子学报》相关工作与文献综述：界定子问题范围、检索 CNKI/万方/IEEE/dblp 中外文献、按技术脉络而非时间罗列组织，点明与本文的区别，并恰当引用本刊及 Chinese Journal of Electronics 论文。"
 examples_zh:
   - "帮我按技术脉络重写《电子学报》稿件的相关工作，别再写成人名流水账"
   - "需要引用哪些本刊和 CJE 的相近论文，才能体现与《电子学报》学术脉络的对话？"
+examples_ar:
+  - "استخدم الأعمال ذات الصلة AES لهذه المهمة"
+  - "ساعدني في تطبيق الأعمال ذات الصلة AES على مشروعي الحالي"
 ---
 
 # 《电子学报》相关工作与文献综述

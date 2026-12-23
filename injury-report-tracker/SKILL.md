@@ -1,5 +1,6 @@
 ---
 name: injury-report-tracker
+name_ar: "متتبع تقارير الإصابات"
 description: >-
   Monitor injury news across leagues. Fantasy impact analysis, backup player
   analysis, return timeline estimates.
@@ -9,6 +10,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - injury
   - report
@@ -17,11 +19,15 @@ examples:
   - Use injury report tracker for this task
   - Help me apply injury report tracker to my current project
 name_zh: "体育伤病追踪"
+description_ar: "يراقب أخبار الإصابات عبر الدوريات. تحليل أثر الخيال، وتحليل اللاعبين البدلاء، وتقديرات الجدول الزمني للعودة."
 description_zh: >-
   追踪各联赛的伤病新闻，分析对梦幻体育阵容的影响、评估替补球员表现并预测伤员回归时间线。
 examples_zh:
   - "查一下这周 NBA 有哪些球员受伤，对梦幻阵容有什么影响"
   - "主队首发控卫受伤了，帮我分析替补球员数据并估计回归时间"
+examples_ar:
+  - "استخدم متتبع تقارير الإصابات لهذه المهمة"
+  - "ساعدني في تطبيق متتبع تقارير الإصابات على مشروعي الحالي"
 ---
 
 # Injury Report Tracker

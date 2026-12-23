@@ -1,5 +1,6 @@
 ---
 name: "amann-literature-synthesis"
+name_ar: "تركيب الأدبيات Annals"
 description: >-
   Use when systematically gathering, coding, and synthesizing a management/organization literature for an Academy of Management Annals (Annals) review — the search-and-coverage methodology and the choice of narrative vs. systematic vs. bibliometric integration. Builds the corpus and synthesis notes; it does not impose the organizing spine (amann-organizing-framework) or write prose.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - amann
   - literature
@@ -16,10 +18,14 @@ examples:
   - Use amann literature synthesis for this task
   - Help me apply amann literature synthesis to my current project
 name_zh: "《Academy of Management Annals》文献综合"
+description_ar: "يُستخدم عند جمع وترميز وتركيب أدبيات الإدارة/التنظيم منهجيًا لمراجعة Academy of Management Annals (Annals) — منهجية البحث والتغطية واختيار التكامل السردي مقابل المنهجي مقابل القياسي الببليومتري. يبني المجموعة وملاحظات التركيب؛ ولا يفرض العمود الفقري التنظيمي (amann-organizing-framework) أو يكتب النثر."
 description_zh: "为管理学会年鉴综述系统检索、编码和综合管理与组织文献，涵盖检索与覆盖方法论以及叙述性、系统性和文献计量式整合方法的选择，产出文献语料和综合笔记。"
 examples_zh:
   - "帮我给这个管理学研究领域设计一套可复查的检索与编码流程"
   - "我的 Annals 综述该做叙述性、系统性还是文献计量整合，帮我判断"
+examples_ar:
+  - "استخدم تركيب الأدبيات Annals لهذه المهمة"
+  - "ساعدني في تطبيق تركيب الأدبيات Annals على مشروعي الحالي"
 ---
 
 # Literature Synthesis Methodology (amann-literature-synthesis)

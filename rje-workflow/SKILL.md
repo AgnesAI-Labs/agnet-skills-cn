@@ -1,5 +1,6 @@
 ---
 name: "rje-workflow"
+name_ar: "سير عمل RJE"
 description: >-
   Use when routing a RAND Journal of Economics (RJE) manuscript to the right rje-* skill across the industrial-organization lifecycle — from IO topic fit through structural or reduced-form identification, exhibit design, Wiley Research Exchange submission, the editor screen, and the two-referee response. Use this as the entry-point dispatcher when you are unsure which RJE specialist skill a task needs; it dispatches, it does not itself frame, estimate, or write.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - rje
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use rje workflow for this task
   - Help me apply rje workflow to my current project
 name_zh: "《The RAND Journal of Economics》项目流程"
+description_ar: "استخدمه عند توجيه مخطوطة RAND Journal of Economics (RJE) إلى مهارة rje-* المناسبة عبر دورة حياة التنظيم الصناعي — من ملاءمة موضوع IO مرورًا بالتحديد الهيكلي أو المختزل، وتصميم المعروضات، والتقديم إلى Wiley Research Exchange، وفرز المحرر، ورد المحكمين الاثنين. استخدمه كموزّع نقطة الدخول عندما لا تكون متأكدًا من مهارة RJE المتخصصة التي تحتاجها المهمة؛ فهو يوجّه ولا يؤطر أو يقدّر أو يكتب بنفسه."
 description_zh: "在《The RAND Journal of Economics》（RJE）产业组织全生命周期中分派合适的 rje-* 子技能，从选题契合、结构或简化式识别、图表设计到 Wiley 投稿、编辑初筛和两位审稿人回复。"
 examples_zh:
   - "我刚起步写 RJE 稿件，帮我规划下一步和对应技能"
   - "审稿人的这条意见该用哪个 RJE 子技能来处理？"
+examples_ar:
+  - "استخدم سير عمل RJE لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل RJE على مشروعي الحالي"
 ---
 
 # RJE Workflow Router (rje-workflow)

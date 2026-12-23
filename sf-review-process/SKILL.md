@@ -1,5 +1,6 @@
 ---
 name: "sf-review-process"
+name_ar: "عملية مراجعة Social Forces"
 description: >-
   Use to understand how Social Forces (SF) evaluates a manuscript — double-anonymized review via ScholarOne, what expert reviewers weigh (rigor, general significance, theoretical grounding), the typical decision categories, and the journal's reported review timeline. Sets expectations and shapes the paper to survive review; it does not contact editors.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - sf
   - review
@@ -16,10 +18,14 @@ examples:
   - Use sf review process for this task
   - Help me apply sf review process to my current project
 name_zh: "《Social Forces》审稿流程"
+description_ar: "يُستخدم لفهم كيفية تقييم Social Forces (SF) للمخطوطات — المراجعة المزدوجة التعمية عبر ScholarOne، وما يزنّه المراجعون الخبراء (الصرامة، الأهمية العامة، الأساس النظري)، وفئات القرار المعتادة، والجدول الزمني للمراجعة الذي تعلنه المجلة. يضبط التوقعات ويشكّل الورقة لتصمد أمام المراجعة ولا يتصل بالمحررين."
 description_zh: "说明《Social Forces》经由 ScholarOne 的双匿名评审流程、专家审稿人关注的方法严谨性与普遍意义、典型决定类别和公布审稿周期，帮助预判评审并调整稿件。"
 examples_zh:
   - "Social Forces 是双匿名评审吗？一般多久给决定？"
   - "帮我看懂 ScholarOne 里 Social Forces 的审稿流程和常见决定类型"
+examples_ar:
+  - "استخدم عملية مراجعة Social Forces لهذه المهمة"
+  - "ساعدني في تطبيق عملية مراجعة Social Forces على مشروعي الحالي"
 ---
 
 # Review Process (sf-review-process)

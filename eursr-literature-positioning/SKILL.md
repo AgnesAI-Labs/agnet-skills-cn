@@ -1,5 +1,6 @@
 ---
 name: "eursr-literature-positioning"
+name_ar: "تموضع أدبيات ESR"
 description: >-
   Use when positioning a European Sociological Review (ESR) manuscript against the literature so it reads as a contribution to a comparative, theory-driven quantitative debate rather than a national note. Stakes the contribution in a European sociological debate and names the closest prior estimates; it does not write the literature review.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - eursr
   - literature
@@ -16,10 +18,14 @@ examples:
   - Use eursr literature positioning for this task
   - Help me apply eursr literature positioning to my current project
 name_zh: "《European Sociological Review》文献定位"
+description_ar: "يُستخدم عند تموضع مخطوطة لمجلة European Sociological Review (ESR) إزاء الأدبيات بحيث تُقرأ كمساهمة في جدال كمي مقارن مدفوع بالنظرية لا كملاحظة وطنية. يحدد المساهمة في جدال سوسيولوجي أوروبي ويسمّي أقرب التقديرات السابقة؛ ولا يكتب مراجعة الأدبيات."
 description_zh: "把 ESR 稿件定位为对比较的、理论驱动的定量社会学争论的贡献，而非单个国家的描述性报告：点明所参与的欧洲社会学辩论、给出最接近的既有估计并说明本文改变了什么。"
 examples_zh:
   - "审稿人说我的论文只是一个国家的注脚，文献定位怎么改？"
   - "帮我找出这篇分层研究最该对话的欧洲社会学辩论和已有估计"
+examples_ar:
+  - "استخدم تموضع أدبيات ESR لهذه المهمة"
+  - "ساعدني في تطبيق تموضع أدبيات ESR على مشروعي الحالي"
 ---
 
 # Literature Positioning (eursr-literature-positioning)

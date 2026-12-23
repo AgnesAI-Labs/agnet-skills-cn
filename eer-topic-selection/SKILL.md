@@ -1,5 +1,6 @@
 ---
 name: "eer-topic-selection"
+name_ar: "اختيار موضوع EER"
 description: >-
   Use when deciding whether a question is a fit for the European Economic Review (EER) — general-interest across all of economics — rather than a field journal, JEEA, or The Economic Journal. Diagnoses fit and reframes for breadth; it does not build the identification or the model.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - eer
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use eer topic selection for this task
   - Help me apply eer topic selection to my current project
 name_zh: "《European Economic Review》选题定位"
+description_ar: "استخدمها عند تقرير ما إذا كان السؤال يناسب European Economic Review (EER) — اهتمام عام عبر الاقتصاد كله — بدل مجلة مجال أو JEEA أو The Economic Journal. تشخّص الملاءمة وتعيد التأطير للاتساع؛ ولا تبني التحديد أو النموذج."
 description_zh: "判断研究问题是否适合 European Economic Review 这类覆盖全经济学领域的一般兴趣期刊，还是应投向领域期刊、JEEA 或 The Economic Journal；诊断契合度并帮助重写以扩大读者面，不负责识别或建模。"
 examples_zh:
   - "同事说我的选题太窄只对领域内专家有意义，能投 EER 吗？"
   - "帮我把这篇 EER 论文的选题重新定位成对整个经济学界都关心的问题"
+examples_ar:
+  - "استخدم اختيار موضوع EER لهذه المهمة"
+  - "ساعدني في تطبيق اختيار موضوع EER على مشروعي الحالي"
 ---
 
 # Topic Selection & Fit (eer-topic-selection)

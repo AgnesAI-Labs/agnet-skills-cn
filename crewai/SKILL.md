@@ -1,5 +1,6 @@
 ---
 name: crewai-multi-agent
+name_ar: "CrewAI"
 description: >-
   Multi-agent orchestration framework for autonomous AI collaboration. Use when
   building teams of specialized agents working together on complex tasks, when
@@ -12,6 +13,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - agents
   - crewai
@@ -23,11 +25,15 @@ examples:
   - Use crewai multi agent for this task
   - Help me apply crewai multi agent to my current project
 name_zh: "CrewAI 多智能体"
+description_ar: "إطار تنسيق متعدد الوكلاء للتعاون الذاتي للذكاء الاصطناعي. استخدمه عند بناء فرق من وكلاء متخصصين يعملون معاً على مهام معقدة، أو عندما تحتاج إلى تعاون وكلاء قائم على الأدوار مع ذاكرة، أو لسير عمل إنتاجي يتطلب تنفيذاً متسلسلاً/هرمياً. مبني بلا اعتماديات LangChain لتنفيذ خفيف وسريع."
 description_zh: >-
   CrewAI 多智能体编排框架，用于构建分工明确的 AI 智能体团队协作完成复杂任务，支持角色设定、记忆、工具调用以及顺序或层级执行流程，且不依赖 LangChain。
 examples_zh:
   - "用 CrewAI 搭一个由研究员、写手和审核员组成的团队，协作完成一份行业报告"
   - "帮我用 CrewAI 写一个带记忆和工具调用的多智能体工作流，采用层级执行模式"
+examples_ar:
+  - "استخدم CrewAI لهذه المهمة"
+  - "ساعدني في تطبيق CrewAI على مشروعي الحالي"
 ---
 
 # CrewAI - Multi-Agent Orchestration Framework

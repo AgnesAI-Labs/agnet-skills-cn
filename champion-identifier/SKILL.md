@@ -1,5 +1,6 @@
 ---
 name: champion-identifier
+name_ar: "محدد الأبطال الداخليين"
 description: >-
   Analyze LinkedIn profiles in target accounts to identify potential internal
   champions. Evaluates role, career path, mutual connections, interests, and
@@ -11,6 +12,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - champion
   - identifier
@@ -18,11 +20,15 @@ examples:
   - Use champion identifier for this task
   - Help me apply champion identifier to my current project
 name_zh: "内部支持者识别"
+description_ar: "يحلل ملفات LinkedIn الشخصية في الحسابات المستهدفة لتحديد الأبطال الداخليين المحتملين. يقيّم الدور والمسار المهني والاتصالات المشتركة والاهتمامات ويقترح نهج التخصيص. تُستخدم عندما تحتاج إلى معرفة من سيكون بطلًا لحلك داخليًا."
 description_zh: >-
   分析目标客户的 LinkedIn 资料，从职位、职业路径、共同人脉和兴趣等维度评估并识别最可能支持你方案的内部拥护者，并给出沟通建议。
 examples_zh:
   - "帮我分析 Acme 公司的几位负责人，找出谁最可能成为内部支持者"
   - "根据这个 LinkedIn 资料判断对方是否是关键决策影响者，并给开场话术"
+examples_ar:
+  - "استخدم محدد الأبطال الداخليين لهذه المهمة"
+  - "ساعدني في تطبيق محدد الأبطال الداخليين على مشروعي الحالي"
 ---
 
 # Champion Identifier

@@ -1,5 +1,6 @@
 ---
 name: "ndss-experiments"
+name_ar: "تجارب NDSS"
 description: >-
   Use when designing or auditing the evaluation of an NDSS paper — attack demonstrations, defense evaluations under adaptive adversaries, and Internet measurements — choosing between testbed, emulation, and live experiments and meeting NDSS's deployment-realism evidence bar.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ndss
   - experiments
@@ -15,10 +17,14 @@ examples:
   - Use ndss experiments for this task
   - Help me apply ndss experiments to my current project
 name_zh: "NDSS 实验设计"
+description_ar: "استخدمه عند تصميم أو تدقيق تقييم ورقة NDSS — عروض الهجمات، وتقييمات الدفاع أمام خصوم متكيفين، وقياسات الإنترنت — والاختيار بين منصة الاختبار والمحاكاة والتجارب الحية، وتلبية معيار أدلة واقعية النشر في NDSS."
 description_zh: "设计或审查 NDSS 论文的评估方案：攻击演示、自适应对手下的防护评估和互联网测量，比较测试床、仿真与真实网络实验，并满足 NDSS 对部署真实性的证据门槛。"
 examples_zh:
   - "我的攻击演示只在自建测试床验证，NDSS 审稿人会要求补真实网络证据吗？"
   - "按 NDSS 的评估标准检查这项防护工作的自适应对手实验和基线"
+examples_ar:
+  - "استخدم تجارب NDSS لهذه المهمة"
+  - "ساعدني في تطبيق تجارب NDSS على مشروعي الحالي"
 ---
 
 # NDSS Experiments

@@ -1,5 +1,6 @@
 ---
 name: bioservices
+name_ar: "BioServices"
 description: >-
   Provides a Python interface to bioinformatics services including UniProt,
   KEGG, ChEMBL, Reactome, QuickGO, and UniChem. Used for cross-database protein
@@ -11,17 +12,22 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - bioservices
 examples:
   - Use bioservices for this task
   - Help me apply bioservices to my current project
 name_zh: "BioServices 生物数据接口"
+description_ar: "توفّر واجهة Python لخدمات المعلوماتية الحيوية بما فيها UniProt وKEGG وChEMBL وReactome وQuickGO وUniChem. تُستخدم لتوحيد التعليقات على البروتينات عبر قواعد البيانات واسترجاع المسارات وتعيين المعرفات الكيميائية وسير عمل البيانات البيولوجية المتكاملة مع BioServices."
 description_zh: >-
   通过 BioServices 的 Python 接口访问 UniProt、KEGG、ChEMBL、Reactome、QuickGO 等生信服务，用于跨库蛋白注释、通路检索和化合物标识映射。
 examples_zh:
   - "用 BioServices 查 TP53 在 UniProt 的序列，并映射到 KEGG 通路"
   - "把一批化合物的 PubChem ID 通过 UniChem 转换成 ChEMBL ID"
+examples_ar:
+  - "استخدم BioServices لهذه المهمة"
+  - "ساعدني في تطبيق BioServices على مشروعي الحالي"
 ---
 
 # BioServices

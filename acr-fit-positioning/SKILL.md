@@ -1,5 +1,6 @@
 ---
 name: "acr-fit-positioning"
+name_ar: "تحديد ملاءمة ACR"
 description: >-
   Use when judging whether a manuscript's landing point is an ACCOUNTING issue (accounting information / disclosure / audit / standards) versus a corporate-finance mechanism, before drafting for 《会计研究》 (Accounting Research). Use this to decide fit and to re-route finance-mechanism papers to a finance journal before any other acr-* skill.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - acr
   - fit
@@ -16,10 +18,14 @@ examples:
   - Use acr fit positioning for this task
   - Help me apply acr fit positioning to my current project
 name_zh: "《会计研究》会计与金融定位"
+description_ar: "يُستخدم عند تقييم ما إذا كانت نقطة استقرار المخطوطة مسألة محاسبية (معلومات محاسبية / إفصاح / تدقيق / معايير) أم آلية تمويل شركات، قبل الصياغة لمجلة Accounting Research. يُستخدم لتقرير الملاءمة وإعادة توجيه أوراق آليات التمويل إلى مجلة مالية قبل أي مهارة acr-* أخرى."
 description_zh: "在动笔写《会计研究》稿前判断稿件的落点究竟是会计议题（会计信息、披露、审计、准则）还是公司金融机制：因变量落在会计信息产出端才对口，纯定价或融资机制应改投金融类期刊。"
 examples_zh:
   - "我用上市公司数据跑了个回归，怎么判断它属于会计问题还是公司金融问题？"
   - "这篇写数字化转型对融资约束影响的稿子能投《会计研究》吗？"
+examples_ar:
+  - "استخدم تحديد ملاءمة ACR لهذه المهمة"
+  - "ساعدني في تطبيق تحديد ملاءمة ACR على مشروعي الحالي"
 ---
 
 # 会计 vs 金融定位判断（acr-fit-positioning）

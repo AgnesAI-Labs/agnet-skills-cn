@@ -1,5 +1,6 @@
 ---
 name: "implementing-container-image-minimal-base-with-distroless"
+name_ar: "بناء صورة حاوية بأساس distroless بسيط"
 description: >-
   Reduces container attack surface by building application images on Google distroless base images that ship only the application runtime - no shell, package manager, or OS utilities - using multi-stage build patterns plus debugging and scanning techniques adapted to distroless. Use when hardening container images, cutting attack surface in a container architecture, or answering an assessment finding about bloated base images. Keywords: distroless, multi-stage build, no shell, nonroot tag, debug image, scratch, attack surface. Do not use for scanning an image for known CVEs - use scanning-docker-images-with-trivy.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - container
   - image
@@ -18,10 +20,14 @@ examples:
   - Use implementing container image minimal base with distroless for this task
   - Help me apply implementing container image minimal base with distroless to my current project
 name_zh: "Distroless 容器镜像瘦身"
+description_ar: "يقلل سطح هجوم الحاويات عبر بناء صور التطبيقات على صور Google distroless الأساسية التي تشحن فقط وقت تشغيل التطبيق — بلا shell أو مدير حزم أو أدوات نظام — باستخدام أنماط البناء متعدد المراحل وتقنيات التنقيح والفحص المكيّفة مع distroless. استخدمه عند تقوية صور الحاويات أو تقليل سطح الهجوم في بنية الحاويات أو الرد على ملاحظة تقييم عن صور أساسية منتفخة. الكلمات المفتاحية: distroless، بناء متعدد المراحل، بلا shell، وسم nonroot، صورة تنقيح، scratch، سطح الهجوم. لا تستخدمه لفحص صورة بحثاً عن CVEs معروفة — استخدم scanning-docker-images-with-trivy."
 description_zh: "采用 Google distroless 基础镜像和多阶段构建，只保留应用运行时，去掉 shell、包管理器和系统工具，并配合适配 distroless 的调试与扫描方法，显著缩小容器镜像的攻击面。"
 examples_zh:
   - "把我们的 Java 服务镜像改成 distroless 多阶段构建，去掉 curl 和 bash"
   - "安全评估说基础镜像太臃肿，怎么用 distroless 和 nonroot 标签重构 Dockerfile？"
+examples_ar:
+  - "استخدم بناء صورة حاوية بأساس distroless بسيط لهذه المهمة"
+  - "ساعدني في تطبيق بناء صورة حاوية بأساس distroless بسيط على مشروعي الحالي"
 ---
 
 # Implementing Container Image Minimal Base with Distroless

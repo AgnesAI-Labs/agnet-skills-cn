@@ -1,5 +1,6 @@
 ---
 name: "performing-adversary-in-the-middle-phishing-detection"
+name_ar: "كشف تصيّد AiTM"
 description: >-
   Detect and respond to Adversary-in-the-Middle (AiTM) phishing attacks that use reverse proxy kits like EvilProxy, Evilginx, and Tycoon 2FA to bypass MFA and steal session tokens, correlating Azure AD/Entra sign-in logs, SIEM alerts, and EDR telemetry. Use when investigating suspected MFA-bypass phishing or session token theft, or building detection and response playbooks against reverse-proxy phishing kits.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - adversary
   - middle
@@ -17,10 +19,14 @@ examples:
   - Use performing adversary in the middle phishing detection for this task
   - Help me apply performing adversary in the middle phishing detection to my current project
 name_zh: "AiTM 中间人钓鱼检测"
+description_ar: "اكتشف وهاجم ضد هجمات التصيّد الرجل-في-الوسط (AiTM) التي تستخدم حزم وكيل عكسي مثل EvilProxy وEvilginx وTycoon 2FA لتجاوز MFA وسرقة رموز الجلسات، بربط سجلات تسجيل الدخول في Azure AD/Entra وتنبيهات SIEM وتلمترية EDR. استخدمه عند التحقيق في تصيّد مشتبه بتجاوز MFA أو سرقة رمز جلسة، أو بناء أدلة تشغيل وكشف ضد حزم التصيّد بالوكيل العكسي."
 description_zh: "检测和响应利用 EvilProxy、Evilginx、Tycoon 2FA 等反向代理工具绕过 MFA 并窃取会话令牌的中间人（AiTM）钓鱼攻击，关联 Entra ID 登录日志、SIEM 告警和 EDR 遥测，建立检测与响应剧本。"
 examples_zh:
   - "排查一起可疑的 MFA 绕过登录，检查 Entra ID 登录日志里有没有 AiTM 代理特征"
   - "帮我们写一套检测 Evilginx 类反向代理钓鱼的登录告警规则"
+examples_ar:
+  - "استخدم كشف تصيّد AiTM لهذه المهمة"
+  - "ساعدني في تطبيق كشف تصيّد AiTM على مشروعي الحالي"
 ---
 # Performing Adversary-in-the-Middle Phishing Detection
 

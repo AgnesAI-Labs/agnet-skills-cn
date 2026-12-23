@@ -1,5 +1,6 @@
 ---
 name: "implementing-siem-correlation-rules-for-apt"
+name_ar: "قواعد ارتباط SIEM لأنماط APT"
 description: >-
   Write multi-event correlation rules in Splunk SPL and Sigma format that detect APT lateral movement by chaining Windows authentication events (4624, 4648), process execution (4688, Sysmon Event 1), and network connections (Sysmon Event 3) across hosts within sliding time windows. Use when building SIEM correlation searches to surface multi-stage attack sequences that single-event detections miss, such as pass-the-hash or lateral movement chains.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - siem
   - correlation
@@ -17,10 +19,14 @@ examples:
   - Use implementing siem correlation rules for apt for this task
   - Help me apply implementing siem correlation rules for apt to my current project
 name_zh: "APT 横向移动 SIEM 关联规则"
+description_ar: "اكتب قواعد ارتباط متعددة الأحداث بصيغة Splunk SPL وSigma لكشف الحركة الجانبية لـ APT عبر ربط أحداث مصادقة Windows (4624، 4648) وتنفيذ العمليات (4688، Sysmon Event 1) واتصالات الشبكة (Sysmon Event 3) عبر المضيفين ضمن نوافذ زمنية منزلقة. يُستخدم عند بناء عمليات بحث ارتباط SIEM لإظهار تسلسلات هجوم متعددة المراحل تفوتها الكشوفات أحادية الحدث، مثل pass-the-hash أو سلاسل الحركة الجانبية."
 description_zh: "用 Splunk SPL 和 Sigma 编写多事件关联规则，在滑动时间窗口内串联 Windows 登录事件（4624、4648）、进程创建（4688、Sysmon 1）与网络连接（Sysmon 3），识别哈希传递、PsExec 式横向移动等单事件检测漏掉的攻击链。"
 examples_zh:
   - "写一条 Sigma 规则检测 4624 类型 3 登录后立刻创建后续攻击进程的行为"
   - "用 Splunk SPL 做跨主机的 RDP 登录后服务安装关联检测"
+examples_ar:
+  - "استخدم قواعد ارتباط SIEM لأنماط APT لهذه المهمة"
+  - "ساعدني في تطبيق قواعد ارتباط SIEM لأنماط APT على مشروعي الحالي"
 ---
 
 

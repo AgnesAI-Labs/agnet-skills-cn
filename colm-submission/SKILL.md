@@ -1,5 +1,6 @@
 ---
 name: "colm-submission"
+name_ar: "تقديم COLM"
 description: >-
   Use when preparing or auditing a COLM submission on OpenReview — the late-March abstract and full-paper deadlines, the strict 9-page main text, double-blind rules banning acknowledgments and identity links, the Code of Ethics acknowledgment, LLM-usage disclosure, reciprocal-reviewer nomination, and pre-upload risk triage.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - colm
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use colm submission for this task
   - Help me apply colm submission to my current project
 name_zh: "COLM 投稿检查"
+description_ar: "استخدمه عند إعداد أو تدقيق تقديم COLM على OpenReview — مواعيد الملخص والورقة الكاملة في أواخر مارس، والنص الرئيسي الصارم من 9 صفحات، وقواعد التعمية المزدوجة التي تحظر الشكر وروابط الهوية، وإقرار مدونة الأخلاقيات، والإفصاح عن استخدام LLM، وترشيح مراجع متبادل، وفرز مخاطر ما قبل الرفع."
 description_zh: "COLM 投稿的 OpenReview 准备与审计：3 月底摘要和全文截止、严格 9 页正文、禁止致谢和身份链接的双盲规则、Code of Ethics 确认、LLM 使用披露、互审提名及上传前风险分诊。"
 examples_zh:
   - "帮我审计 COLM 投稿：9 页正文、双盲匿名和 LLM 使用披露是否合规"
   - "COLM 摘要和全文截止隔一周，帮我列上传前 OpenReview 资料和互审提名清单"
+examples_ar:
+  - "استخدم تقديم COLM لهذه المهمة"
+  - "ساعدني في تطبيق تقديم COLM على مشروعي الحالي"
 ---
 
 # COLM Submission

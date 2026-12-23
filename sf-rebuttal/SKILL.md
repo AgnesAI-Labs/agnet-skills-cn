@@ -1,5 +1,6 @@
 ---
 name: "sf-rebuttal"
+name_ar: "الرد على المراجعين لمجلة Social Forces"
 description: >-
   Use when writing the response to a Social Forces (SF) revise-and-resubmit. SF reviewers prize methodological rigor and general significance, and most published papers go through at least one R&R, so the response must convert each reviewer without alienating the editor — all while keeping the revision within the reference-inclusive 10,000-word and 10-panel limits. Structures the response letter; it does not fabricate new results.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - sf
   - rebuttal
@@ -15,10 +17,14 @@ examples:
   - Use sf rebuttal for this task
   - Help me apply sf rebuttal to my current project
 name_zh: "《Social Forces》审稿回复"
+description_ar: "يُستخدم عند كتابة الرد على طلب التعديل وإعادة الإرسال من Social Forces (SF). يقدّر مراجعو SF الصرامة المنهجية والأهمية العامة، ومعظم الأوراق المنشورة تمر بدورة تعديل وإعادة إرسال واحدة على الأقل، لذا يجب أن يحوّل الرد كل مراجع دون تنفير المحرر — مع إبقاء التعديل ضمن حد 10,000 كلمة شاملة المراجع و10 ألواح عرض. يبني خطاب الرد ولا يختلق نتائج جديدة."
 description_zh: "指导撰写《Social Forces》修改后再审的回复信，逐条回应审稿人对方法严谨性与普遍意义的关切，在说服审稿人的同时保持修改篇幅不超过含文献1万字和10个图表面板。"
 examples_zh:
   - "收到 Social Forces 的修改后再审意见，帮我写逐条回复信"
   - "按《社会力量》R&R 的要求，把审稿人的方法学质疑转成修改清单并控制在10个图表内"
+examples_ar:
+  - "استخدم الرد على المراجعين لمجلة Social Forces لهذه المهمة"
+  - "ساعدني في تطبيق الرد على المراجعين لمجلة Social Forces على مشروعي الحالي"
 ---
 
 # R&R Rebuttal (sf-rebuttal)

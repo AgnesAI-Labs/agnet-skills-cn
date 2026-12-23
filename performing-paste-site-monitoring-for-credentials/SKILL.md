@@ -1,5 +1,6 @@
 ---
 name: "performing-paste-site-monitoring-for-credentials"
+name_ar: "مراقبة مواقع اللصق لبيانات الاعتماد"
 description: >-
   Monitor paste sites like Pastebin and GitHub Gists for leaked credentials, API keys, and sensitive data dumps using automated scraping and keyword matching to detect breaches early.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - paste
   - site
@@ -16,10 +18,14 @@ examples:
   - Use performing paste site monitoring for credentials for this task
   - Help me apply performing paste site monitoring for credentials to my current project
 name_zh: "Paste 站点凭据泄露监控"
+description_ar: "راقب مواقع اللصق مثل Pastebin وGitHub Gists بحثًا عن بيانات اعتماد مسربة ومفاتيح API وتفريغات بيانات حساسة باستخدام الكشط الآلي ومطابقة الكلمات المفتاحية لاكتشاف الاختراقات مبكرًا."
 description_zh: "监控 Pastebin、GitHub Gists 等 paste 站点，通过自动抓取和关键词匹配发现泄露的凭据、API 密钥和敏感数据转储，在数据被进一步扩散前实现早期泄露预警。"
 examples_zh:
   - "搭个监控脚本盯着 Pastebin 和 GitHub Gist 上出现我们公司域名和邮箱的泄露内容"
   - "用关键词匹配排查最近的 paste 内容里有没有我们的 API 密钥泄露"
+examples_ar:
+  - "استخدم مراقبة مواقع اللصق لبيانات الاعتماد لهذه المهمة"
+  - "ساعدني في تطبيق مراقبة مواقع اللصق لبيانات الاعتماد على مشروعي الحالي"
 ---
 # Performing Paste Site Monitoring for Credentials
 

@@ -1,5 +1,6 @@
 ---
 name: "cie-rebuttal"
+name_ar: "رد CIE"
 description: >-
   Use when responding to external-review / R&R comments for 《中国工业经济》 (China Industrial Economics). Builds a point-by-point response letter that prioritizes identification and the robustness arms race, revises the manuscript first, and supplies the data/code the journal requires. Do not generate the letter before the text is revised.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cie
   - rebuttal
@@ -15,10 +17,14 @@ examples:
   - Use cie rebuttal for this task
   - Help me apply cie rebuttal to my current project
 name_zh: "《中国工业经济》审稿回复"
+description_ar: "تُستخدم عند الرد على تعليقات المراجعة الخارجية / R&R لـ 《中国工业经济》(China Industrial Economics). يبني خطاب رد نقطة بنقطة يعطي أولوية للتحديد وسباق التسليح في المتانة، وينقح المخطوطة أولًا، ويقدم البيانات/الكود التي تتطلبها المجلة. لا تولّد الخطاب قبل تنقيح النص."
 description_zh: "针对《中国工业经济》外审意见和退修通知，按「先改正文再写回复」的原则生成逐条点对点答复信，优先回应识别的平行趋势、交错处理与安慰剂问题，并备好期刊要求的数据和程序代码。"
 examples_zh:
   - "收到中国工业经济的外审意见，帮我按识别、稳健性、机制的顺序写逐条回复信"
   - "审稿人质疑我的平行趋势和交错处理，帮我规划补充检验并写答复说明"
+examples_ar:
+  - "استخدم رد CIE لهذه المهمة"
+  - "ساعدني في تطبيق رد CIE على مشروعي الحالي"
 ---
 
 # 外审回复 / R&R（cie-rebuttal）

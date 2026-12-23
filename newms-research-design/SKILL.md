@@ -1,5 +1,6 @@
 ---
 name: "newms-research-design"
+name_ar: "تصميم البحث في NM&S"
 description: >-
   Use when defending the research design of a New Media & Society (NM&S) manuscript — informant/site logic for interviews and digital ethnography, sampling and coding for content/discourse analysis, data construction and validation for computational work, and integration logic for mixed methods. NM&S judges each tradition on its own terms. Strengthens the design; it does not write code.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - newms
   - research
@@ -16,10 +18,14 @@ examples:
   - Use newms research design for this task
   - Help me apply newms research design to my current project
 name_zh: "《New Media & Society》研究设计"
+description_ar: "استخدمه عند الدفاع عن تصميم البحث لمخطوطة New Media & Society (NM&S) — منطق المخبر/الموقع للمقابلات والإثنوغرافيا الرقمية، والتأخذ بالعينات والترميز لتحليل المحتوى/الخطاب، وبناء البيانات والتحقق للعمل الحسابي، ومنطق التكامل للمناهج المختلطة. تحكم NM&S على كل تقليد بشروطه. يقوّي التصميم؛ ولا يكتب الكود."
 description_zh: "论证《New Media & Society》稿件研究设计的合理性：访谈与数字民族志的受访者和田野选择逻辑、内容/话语分析的抽样与编码、计算研究的数据构建与效度、混合方法的整合逻辑。该刊按各方法传统自身标准评判，技能帮助把设计与论点及竞争解释衔接起来，不写代码。"
 examples_zh:
   - "审稿人质疑我的访谈样本代表性，按 NM&S 标准该怎么补强研究设计？"
   - "我用混合方法做了 NM&S 研究，两种数据怎么在方法部分说清整合逻辑？"
+examples_ar:
+  - "استخدم تصميم البحث في NM&S لهذه المهمة"
+  - "ساعدني في تطبيق تصميم البحث في NM&S على مشروعي الحالي"
 ---
 
 # Research Design (newms-research-design)

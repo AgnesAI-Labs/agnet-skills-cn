@@ -1,5 +1,6 @@
 ---
 name: "performing-ssl-tls-inspection-configuration"
+name_ar: "إعداد فحص SSL/TLS"
 description: >-
   Configure SSL/TLS break-and-inspect on next-generation firewalls and forward proxies to decrypt, inspect, and re-encrypt HTTPS traffic for malware and exfiltration detection, including deploying trusted CA certificates, managing exemptions for certificate-pinned apps, and privacy compliance. Use when setting up or auditing TLS inspection on network security devices to close the encrypted-traffic blind spot.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - ssl
   - tls
@@ -17,10 +19,14 @@ examples:
   - Use performing ssl tls inspection configuration for this task
   - Help me apply performing ssl tls inspection configuration to my current project
 name_zh: "SSL/TLS 解密检测配置"
+description_ar: "اضبط فحص SSL/TLS (break-and-inspect) على جدران الحماية من الجيل التالي والوكلاء الأماميين لفك تشفير حركة HTTPS وفحصها وإعادة تشفيرها لاكتشاف البرمجيات الخبيثة والتسريب، بما فيه نشر شهادات CA الموثوقة، وإدارة الاستثناءات للتطبيقات المثبتة للشهادات، والامتثال للخصوصية. استخدمه عند إعداد أو تدقيق فحص TLS على أجهزة أمن الشبكة لسد نقطة العمى في حركة المرور المشفرة."
 description_zh: "在下一代防火墙和正向代理上配置 SSL/TLS 解密检测（break-and-inspect），解密并检查 HTTPS 明文流量以发现恶意软件和数据外带，涵盖受信 CA 部署、证书绑定应用豁免和隐私合规。"
 examples_zh:
   - "帮我在防火墙上配置 HTTPS 解密检测，并给证书绑定的 App 加豁免策略"
   - "规划 SSL/TLS 解密检测方案，处理受信 CA 分发和隐私合规问题"
+examples_ar:
+  - "استخدم إعداد فحص SSL/TLS لهذه المهمة"
+  - "ساعدني في تطبيق إعداد فحص SSL/TLS على مشروعي الحالي"
 ---
 
 # Performing SSL/TLS Inspection Configuration

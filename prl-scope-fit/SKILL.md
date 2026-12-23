@@ -1,5 +1,6 @@
 ---
 name: "prl-scope-fit"
+name_ar: "ملاءمة نطاق PRL"
 description: >-
   Use when deciding whether a physics result clears Physical Review Letters' importance-and-broad-interest gate, or whether it belongs in Physical Review A–E / PR Research. Diagnoses venue fit; does not write or frame the result.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - prl
   - scope
@@ -16,10 +18,14 @@ examples:
   - Use prl scope fit for this task
   - Help me apply prl scope fit to my current project
 name_zh: "《Physical Review Letters》期刊匹配"
+description_ar: "يُستخدم عند تحديد ما إذا كانت نتيجة فيزيائية تجتاز بوابة الأهمية والاهتمام الواسع لدى Physical Review Letters، أو ما إذا كانت تنتمي إلى Physical Review A–E / PR Research. يشخّص ملاءمة المحفل؛ ولا يكتب النتيجة أو يؤطرها."
 description_zh: "判断一项物理成果能否通过 Physical Review Letters（PRL）的「重要性与广泛兴趣」双重门槛，还是应投 Physical Review A–E 或 Physical Review Research：技能围绕结论是否实质推进领域、非本子领域物理学家是否关心来做选刊诊断。只判断期刊契合度，不撰写或框定结果。"
 examples_zh:
   - "我这个凝聚态结果够不够 PRL 的重要性与广泛兴趣门槛，还是该投 PRB"
   - "帮我评估这篇物理评论快报备选稿件的广泛性，并提出若改投 PR Research 该怎么调整"
+examples_ar:
+  - "استخدم ملاءمة نطاق PRL لهذه المهمة"
+  - "ساعدني في تطبيق ملاءمة نطاق PRL على مشروعي الحالي"
 ---
 
 # PRL Scope Fit (prl-scope-fit)

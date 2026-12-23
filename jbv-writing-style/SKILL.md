@@ -1,5 +1,6 @@
 ---
 name: "jbv-writing-style"
+name_ar: "أسلوب الكتابة — JBV"
 description: >-
   Use when polishing the prose of a Journal of Business Venturing (JBV) manuscript — front-loading the entrepreneurial phenomenon, writing for a multidisciplinary audience, honoring JBV's openness to narrative/interpretive voice, and applying Elsevier reference conventions and a ≤250-word abstract. Late-stage polish; do not use as a substitute for a real entrepreneurship-theory contribution (jbv-contribution-framing).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jbv
   - style
@@ -15,10 +17,14 @@ examples:
   - Use jbv writing style for this task
   - Help me apply jbv writing style to my current project
 name_zh: "《Journal of Business Venturing》写作规范"
+description_ar: "استخدمها عند صقل نص مخطوطة Journal of Business Venturing (JBV) — بتقديم الظاهرة الريادية في المقدمة، والكتابة لجمهور متعدد التخصصات، واحترام انفتاح JBV على الصوت السردي/التفسيري، وتطبيق اصطلاحات مراجع Elsevier وملخص من ≤250 كلمة. صقل متأخر؛ لا تستخدمها بديلًا عن مساهمة حقيقية في نظرية ريادة الأعمال (jbv-contribution-framing)."
 description_zh: "润色 Journal of Business Venturing 稿件文字：把创业现象前置、为跨学科读者写作、保留 JBV 对叙事与解释性文风的包容，并落实 Elsevier 参考文献格式和不超过 250 词的摘要。"
 examples_zh:
   - "我的 JBV 引言第一段从文献缺口开头，帮我改成先讲创业现象"
   - "按 Journal of Business Venturing 的要求把摘要压到 250 词以内并调整参考文献格式"
+examples_ar:
+  - "استخدم أسلوب الكتابة — JBV لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب الكتابة — JBV على مشروعي الحالي"
 ---
 
 # Writing Style (jbv-writing-style)

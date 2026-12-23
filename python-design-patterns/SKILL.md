@@ -1,5 +1,6 @@
 ---
 name: python-design-patterns
+name_ar: "أنماط تصميم Python"
 description: >-
   Python design patterns including KISS, Separation of Concerns, Single
   Responsibility, and composition over inheritance. Use this skill when
@@ -16,6 +17,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - python
   - design
@@ -24,11 +26,15 @@ examples:
   - Use python design patterns for this task
   - Help me apply python design patterns to my current project
 name_zh: "Python 设计模式"
+description_ar: "أنماط تصميم Python بما يشمل KISS، وفصل الاهتمامات، والمسؤولية الواحدة، والتكوين بدلًا من الوراثة. استخدم هذه المهارة عند تصميم خدمة أو مكوّن جديد من الصفر واختيار طريقة تكديس المسؤوليات، أو عند إعادة هيكلة صنف إلهي (God class) أو دالة متجانسة كبرت أكثر من اللازم، أو عند تقرير إضافة تجريد جديد أو التعايش مع التكرار، أو عند تقييم طلب سحب لمشكلات بنيوية مثل الاقتران الشديد أو تسريب الأنواع الداخلية، أو عند الاختيار بين الوراثة والتكوين لتسلسل أصناف جديد، أو عندما يصبح من الصعب اختبار قاعدة كود بسبب تشابك الإدخال/الإخراج ومنطق العمل."
 description_zh: >-
   介绍 Python 设计原则与模式，包括 KISS、单一职责、关注点分离和组合优于继承，帮助设计新组件、重构复杂代码并判断何时引入抽象。
 examples_zh:
   - "这个类太臃肿了，帮我按单一职责原则拆分并判断要不要引入新抽象"
   - "帮我评审这个 PR 的结构设计，看看耦合和继承用法是否合理"
+examples_ar:
+  - "استخدم أنماط تصميم Python لهذه المهمة"
+  - "ساعدني في تطبيق أنماط تصميم Python على مشروعي الحالي"
 ---
 
 # Python Design Patterns

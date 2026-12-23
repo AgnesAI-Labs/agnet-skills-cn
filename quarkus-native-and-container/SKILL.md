@@ -1,17 +1,23 @@
 ---
 name: quarkus-native-and-container
+name_ar: "Quarkus native والحاويات"
 name_zh: "Quarkus 原生与容器"
+description_ar: "ابنِ الملفات التنفيذية الأصلية لـ Quarkus (Mandrel/GraalVM)، وأصلح أعطال البناء الأصلي عبر تسجيل الانعكاس، واختبر الثنائي الأصلي، وأنتج صور الحاويات وبيانات Kubernetes/OpenShift. استخدمها لأعمال البناء الأصلي أو Docker أو Jib أو Kubernetes في مشروع Quarkus."
 description: Build Quarkus native executables (Mandrel/GraalVM), fix native failures with reflection registration, test the native binary, and produce container images and Kubernetes/OpenShift manifests. Use for native, Docker, Jib or Kubernetes work in a Quarkus project.
 description_zh: "构建 Quarkus 原生可执行文件（Mandrel/GraalVM）：用反射注册修原生构建失败、测试二进制，并产出容器镜像与 Kubernetes/OpenShift 清单。做原生或容器化时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Build the native executable for this service"
   - "Fix the reflection error in the native build"
 examples_zh:
   - "给这个服务打原生可执行文件"
   - "修一下原生构建里的反射报错"
+examples_ar:
+  - "ابنِ الملف التنفيذي الأصلي لهذه الخدمة"
+  - "أصلح خطأ الانعكاس في البناء الأصلي"
 author: GitHub
 version: 1.0.0
 tags:

@@ -1,17 +1,23 @@
 ---
 name: brainstorming
+name_ar: "العصف الذهني"
 name_zh: "需求头脑风暴"
+description_ar: "يجب عليك استخدامها قبل أي عمل إبداعي — إنشاء ميزات، أو بناء مكوّنات، أو إضافة وظائف، أو تعديل سلوك، أو التخطيط لأي شيء جديد، في البرمجيات أو خارجها (محاضرة، عمل تجاري، تجديد)."
 description: You MUST use this before any creative work - creating features, building components, adding functionality, modifying behavior, or planning anything new, in software or out of it (a talk, a business, a renovation).
 description_zh: "任何创造性工作之前必须先做：创建功能、构建组件、增加能力、修改行为或规划新事物，包括软件之外的演讲、业务、装修。先弄清用户真正想要什么、为什么，再动手构建。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Brainstorm this feature before building"
   - "Help me figure out what I actually want"
 examples_zh:
   - "动手之前先帮我把这个功能想清楚"
   - "帮我梳理一下我真正想要的是什么"
+examples_ar:
+  - "اعصف ذهنيًا هذه الميزة قبل البناء"
+  - "ساعدني في معرفة ما أريده فعلًا"
 author: Jesse Vincent
 version: 1.0.0
 tags:

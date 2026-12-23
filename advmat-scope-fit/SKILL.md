@@ -1,5 +1,6 @@
 ---
 name: "advmat-scope-fit"
+name_ar: "ملاءمة النطاق Advanced Materials"
 description: >-
   Use when deciding whether a materials result clears Advanced Materials' advance-and-broad-impact gate, or whether it belongs in Advanced Functional Materials, Advanced Science, Small, or Advanced Materials Interfaces. Diagnoses venue fit; does not write or characterize the material.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - advmat
   - scope
@@ -16,10 +18,14 @@ examples:
   - Use advmat scope fit for this task
   - Help me apply advmat scope fit to my current project
 name_zh: "《Advanced Materials》范围适配"
+description_ar: "يُستخدم عند تقرير ما إذا كانت نتيجة مواد تجتاز عتبة التقدم والأثر الواسع في Advanced Materials، أم تنتمي إلى Advanced Functional Materials أو Advanced Science أو Small أو Advanced Materials Interfaces. يشخّص ملاءمة المحفل؛ ولا يكتب أو يوصّف المادة."
 description_zh: "诊断材料结果能否通过 Advanced Materials 的「真实进展 + 广泛影响」双重门槛，还是更适合 AFM、Advanced Science、Small 或 Advanced Materials Interfaces，给出投稿前的选刊判断。"
 examples_zh:
   - "我这篇工作够不够 Advanced Materials，还是投 AFM 更稳？"
   - "帮我做一下投稿前的有点击/不投判断，看看该选哪个 Advanced 子刊"
+examples_ar:
+  - "استخدم ملاءمة النطاق Advanced Materials لهذه المهمة"
+  - "ساعدني في تطبيق ملاءمة النطاق Advanced Materials على مشروعي الحالي"
 ---
 
 # Advanced Materials Scope Fit (advmat-scope-fit)

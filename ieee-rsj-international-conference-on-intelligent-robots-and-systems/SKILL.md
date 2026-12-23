@@ -1,5 +1,6 @@
 ---
 name: "ieee-rsj-international-conference-on-intelligent-robots-and-systems"
+name_ar: "مؤتمر IROS"
 description: >-
   Use when targeting IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for robotics flagship.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ieee
   - rsj
@@ -20,10 +22,14 @@ examples:
   - Use ieee rsj international conference on intelligent robots and systems for this task
   - Help me apply ieee rsj international conference on intelligent robots and systems to my current project
 name_zh: "IROS 投稿适配"
+description_ar: "استخدمه عند الاستهداف لمؤتمر IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS) أو عند تحديد ما إذا كانت مخطوطة علوم حاسوب تناسب هذه المنصة. يرمّز ملاءمة المؤتمر وتأطيره ومعيار الأدلة وفحوص دورة التقديم وموقف الرد ومخاطر الرفض المكتبي للرائدة في الروبوتات."
 description_zh: "评估智能机器人与系统论文是否契合 IEEE/RSJ 智能机器人与系统国际会议（IROS），覆盖具身系统、感知、导航、操作和人机交互，要求系统级验证和可信的机器人实验。"
 examples_zh:
   - "我的移动机器人导航论文投 IROS 还是 ICRA 更合适？"
   - "按 IROS 的标准检查这篇机器人操作论文的系统验证"
+examples_ar:
+  - "استخدم مؤتمر IROS لهذه المهمة"
+  - "ساعدني في تطبيق مؤتمر IROS على مشروعي الحالي"
 ---
 
 # IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)

@@ -1,17 +1,23 @@
 ---
 name: m365-agents-py
+name_ar: "وكلاء Microsoft 365 لـ Python"
 name_zh: "M365 Agents SDK Python"
+description_ar: "Microsoft 365 Agents SDK لـ Python. ابنِ وكلاء متعددي القنوات لـ Teams/M365/Copilot Studio مع استضافة aiohttp وتوجيه AgentApplication واستجابات متدفقة ومصادقة قائمة على MSAL. كلمات التشغيل: «Microsoft 365 Agents SDK»، «microsoft_agents»، «AgentApplication»، «start_agent_process»، «TurnContext»، «Copilot Studio client»، «CloudAdapter»."
 description: "Microsoft 365 Agents SDK for Python. Build multichannel agents for Teams/M365/Copilot Studio with aiohttp hosting, AgentApplication routing, streaming responses, and MSAL-based auth. Triggers: \"Microsoft 365 Agents SDK\", \"microsoft_agents\", \"AgentApplication\", \"start_agent_process\", \"TurnContext\", \"Copilot Studio client\", \"CloudAdapter\"."
 description_zh: "Microsoft 365 Agents SDK for Python：构建面向 Teams/M365/Copilot Studio 的多渠道智能体，含 aiohttp 托管、AgentApplication 路由、流式响应与 MSAL 认证。用 Python 开发 M365 智能体时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Create a M365 agent in Python"
   - "Add streaming responses to our agent"
 examples_zh:
   - "用 Python 建一个 M365 智能体"
   - "给我们的智能体加上流式响应"
+examples_ar:
+  - "أنشئ وكيل M365 بلغة Python"
+  - "أضف استجابات متدفقة إلى وكيلنا"
 author: Microsoft
 version: 1.0.0
 tags:

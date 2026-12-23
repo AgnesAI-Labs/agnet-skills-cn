@@ -1,5 +1,6 @@
 ---
 name: workflow-patterns
+name_ar: "أنماط سير العمل"
 description: >-
   Use this skill when implementing tasks according to Conductor's TDD workflow,
   handling phase checkpoints, managing git commits for tasks, or understanding
@@ -10,6 +11,7 @@ license: MIT
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
+category_name_ar: "إنتاجية المكتب"
 tags:
   - workflow
   - patterns
@@ -17,11 +19,15 @@ examples:
   - Use workflow patterns for this task
   - Help me apply workflow patterns to my current project
 name_zh: "Conductor TDD 工作流"
+description_ar: "استخدم هذه المهارة عند تنفيذ المهام وفق سير عمل TDD الخاص بـ Conductor، أو التعامل مع نقاط تفتيش المراحل، أو إدارة commits في Git للمهام، أو فهم بروتوكول التحقق."
 description_zh: >-
   按 Conductor 的测试驱动开发工作流推进任务，处理阶段检查点、为每个任务管理 git 提交并遵循验证协议。
 examples_zh:
   - "按 Conductor 的 TDD 流程实现这个新功能并处理阶段检查点"
   - "这个任务完成后该怎么提交 git 并通过验证协议"
+examples_ar:
+  - "استخدم أنماط سير العمل لهذه المهمة"
+  - "ساعدني في تطبيق أنماط سير العمل على مشروعي الحالي"
 ---
 
 # Workflow Patterns

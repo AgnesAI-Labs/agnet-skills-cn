@@ -1,5 +1,6 @@
 ---
 name: pw-review
+name_ar: "مراجعة اختبارات Playwright"
 description: >-
   Use when reviewing Playwright tests for quality ('review tests', 'audit
   tests', 'playwright best practices check').
@@ -9,6 +10,7 @@ license: MIT
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - pw
   - review
@@ -16,11 +18,15 @@ examples:
   - Use pw review for this task
   - Help me apply pw review to my current project
 name_zh: "Playwright 测试审查"
+description_ar: "استخدمه عند مراجعة اختبارات Playwright من حيث الجودة («review tests»، «audit tests»، «playwright best practices check»)."
 description_zh: >-
   系统审查 Playwright 测试文件，按反模式清单检查等待超时、非 web-first 断言、硬编码 URL、选择器与共享状态等问题，逐文件评分并给出修复建议。
 examples_zh:
   - "审查一下 tests/e2e 目录下的 Playwright 测试，看看有没有反模式和缺失的断言"
   - "给这个 Playwright 测试文件打分，重点检查 waitForTimeout 和选择器用法"
+examples_ar:
+  - "استخدم مراجعة اختبارات Playwright لهذه المهمة"
+  - "ساعدني في تطبيق مراجعة اختبارات Playwright على مشروعي الحالي"
 ---
 
 # Review Playwright Tests

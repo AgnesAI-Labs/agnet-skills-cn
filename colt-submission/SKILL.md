@@ -1,5 +1,6 @@
 ---
 name: "colt-submission"
+name_ar: "تقديم COLT"
 description: >-
   Use when auditing a COLT (Conference on Learning Theory) submission for CMT readiness, the 12-page PMLR-format main body, single-PDF assembly with unlimited appendix, double-anonymous formatting, the parallel-submission ban covering journals and proceedings venues, and the ordered final-week checks before the AoE deadline.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - colt
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use colt submission for this task
   - Help me apply colt submission to my current project
 name_zh: "COLT 投稿检查"
+description_ar: "استخدمه عند تدقيق تقديم COLT (Conference on Learning Theory) من أجل جاهزية CMT، والهيكل الرئيسي من 12 صفحة بتنسيق PMLR، وتجميع PDF واحد مع ملحق غير محدود، وتنسيق التعمية المزدوجة، وحظر التقديم المتوازي الذي يشمل المجلات ومنصات الوقائع، والفحوصات المرتبة للأسبوع الأخير قبل موعد AoE."
 description_zh: "审计 COLT 投稿的 CMT 就绪度：12 页 PMLR 格式正文、单 PDF 含不限页数附录、双匿名格式、禁止与期刊和会议论文集并投的规则，以及 AoE 截止前最后一周的有序检查。"
 examples_zh:
   - "帮我按 COLT 2027 CFP 检查投稿 PDF 的 12 页正文和匿名格式"
   - "帮我列一份 COLT 截止前最后一周的检查清单，包含并投规则和 CMT 上传"
+examples_ar:
+  - "استخدم تقديم COLT لهذه المهمة"
+  - "ساعدني في تطبيق تقديم COLT على مشروعي الحالي"
 ---
 
 # COLT Submission

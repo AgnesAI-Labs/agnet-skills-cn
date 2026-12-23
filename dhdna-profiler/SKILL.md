@@ -1,5 +1,6 @@
 ---
 name: dhdna-profiler
+name_ar: "ملف DHDNA"
 description: >-
   Applies the DHDNA framework as an exploratory rubric for reasoning and writing
   patterns in supplied text. Used for explicit requests for DHDNA,
@@ -12,6 +13,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - dhdna
   - profiler
@@ -19,11 +21,15 @@ examples:
   - Use dhdna profiler for this task
   - Help me apply dhdna profiler to my current project
 name_zh: "DHDNA 文本思维画像"
+description_ar: "يطبّق إطار DHDNA كمعيار استكشافي لأنماط الاستدلال والكتابة في النص المقدّم. يُستخدم لطلبات صريحة لـ DHDNA، أو تأمل في النمط المعرفي، أو ملف أنماط تفكير، أو مقارنات للاستدلال النصي. تصف الدرجات الأدلة في العينة، لا سمات نفسية مُتحققة أو هوية شخصية."
 description_zh: >-
   以 DHDNA 框架作为探索性评分标准，分析给定文本中的推理和写作模式，生成思维风格画像或对比不同文本的推理特征；评分仅描述样本证据，不代表经过验证的心理特质。
 examples_zh:
   - "帮我用 DHDNA 框架分析这篇文章的推理模式和写作风格。"
   - "对比这两份报告在论证方式上的思维特征差异。"
+examples_ar:
+  - "استخدم ملف DHDNA لهذه المهمة"
+  - "ساعدني في تطبيق ملف DHDNA على مشروعي الحالي"
 ---
 
 # DHDNA Profiler — Text Pattern Annotation

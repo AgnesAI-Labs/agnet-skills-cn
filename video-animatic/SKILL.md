@@ -1,5 +1,6 @@
 ---
 name: video-animatic
+name_ar: "الرسوم المتحركة للفيديو (Animatic)"
 description: >-
   Use when building an animation, motion graphic, kinetic type, animated chart
   from data, or animatic with code and rendering it to MP4 frame-exact. Compiles
@@ -12,6 +13,7 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - video
   - animatic
@@ -19,11 +21,15 @@ examples:
   - Use video animatic for this task
   - Help me apply video animatic to my current project
 name_zh: "代码动画渲染"
+description_ar: "يُستخدم عند بناء رسوم متحركة أو جرافيك حركي أو تايبوغرافيا حركية أو مخطط متحرك من البيانات أو animatic بالكود وتصييره إلى MP4 مطابق للإطارات. يترجم سيناريو scene.v1 JSON إلى خط زمني HTML قابل للتنقل، ويفحص قابلية القراءة والوميض والتباين، ويصيّر بـ Playwright، ويصدّر إطارات مفتاحية نظيفة لترقيات اللقطات بالذكاء الاصطناعي."
 description_zh: >-
   用代码制作动画、动态图形、动态文字或数据图表并逐帧精确渲染为 MP4，把 scene.v1 JSON 编译成可定位的 HTML 时间线，自动检查可读性、闪烁与对比度，并导出干净的关键帧。
 examples_zh:
   - "根据这份 scene.json 渲染一段 1080p 动画，并检查字幕是否超出安全区"
   - "把这个季度营收数据做成 30 秒的动态柱状图动画并导出关键帧"
+examples_ar:
+  - "استخدم الرسوم المتحركة للفيديو (Animatic) لهذه المهمة"
+  - "ساعدني في تطبيق الرسوم المتحركة للفيديو (Animatic) على مشروعي الحالي"
 ---
 
 # Video Animatic

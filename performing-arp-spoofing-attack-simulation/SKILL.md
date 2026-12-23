@@ -1,5 +1,6 @@
 ---
 name: "performing-arp-spoofing-attack-simulation"
+name_ar: "محاكاة هجوم ARP Spoofing"
 description: >-
   'Simulates ARP spoofing/cache-poisoning attacks in authorized lab or pentest environments using arpspoof, Ettercap, and Scapy to demonstrate man-in-the-middle risk and validate Dynamic ARP Inspection, port security, and network monitoring detections. Use when testing whether switches, IDS/IPS, or a SIEM detect ARP spoofing under written authorization; do not use on production networks without explicit approval. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - arp
   - spoofing
@@ -17,10 +19,14 @@ examples:
   - Use performing arp spoofing attack simulation for this task
   - Help me apply performing arp spoofing attack simulation to my current project
 name_zh: "ARP 欺骗攻击模拟"
+description_ar: "يحاكي هجمات ARP spoofing/تسميم ذاكرة التخزين المؤقت في مختبرات أو بيئات اختبار اختراق مصرّح بها باستخدام arpspoof وEttercap وScapy لإثبات خطر الرجل-في-الوسط والتحقق من Dynamic ARP Inspection وأمان المنافذ واكتشافات مراقبة الشبكة. استخدمه عند اختبار ما إذا كانت المحوّلات أو IDS/IPS أو SIEM تكشف ARP spoofing بموجب تفويض كتابي؛ لا تستخدمه على شبكات الإنتاج دون موافقة صريحة."
 description_zh: "在授权的实验或渗透环境中用 arpspoof、Ettercap 和 Scapy 模拟 ARP 欺骗与缓存投毒，演示中间人风险，并验证动态 ARP 检测（DAI）、端口安全和 IDS/IPS、SIEM 监控能否发现此类攻击。"
 examples_zh:
   - "在隔离实验网里用 arpspoof 和 Scapy 模拟 ARP 缓存投毒，验证交换机 DAI 是否生效"
   - "测试我们的 IDS 和 SIEM 能不能检测到 ARP 欺骗流量"
+examples_ar:
+  - "استخدم محاكاة هجوم ARP Spoofing لهذه المهمة"
+  - "ساعدني في تطبيق محاكاة هجوم ARP Spoofing على مشروعي الحالي"
 ---
 # Performing ARP Spoofing Attack Simulation
 

@@ -1,5 +1,6 @@
 ---
 name: "jole-review-process"
+name_ar: "عملية المراجعة — JOLE"
 description: >-
   Use to understand how the Journal of Labor Economics (JOLE) actually reviews a paper — single-blind refereeing, the non-refundable submission fee, Editorial Manager, the SOLE society tie, and what labor referees expect. Explains the process; it does not draft the manuscript.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jole
   - review
@@ -16,10 +18,14 @@ examples:
   - Use jole review process for this task
   - Help me apply jole review process to my current project
 name_zh: "《Journal of Labor Economics》审稿流程"
+description_ar: "استخدمها لفهم كيفية مراجعة Journal of Labor Economics (JOLE) للورقة فعلًا — تحكيم أحادي التعمية، ورسم التقديم غير القابل للاسترداد، وEditorial Manager، والارتباط بجمعية SOLE، وما يتوقعه محكمو العمل. تشرح العملية؛ ولا تصوغ المخطوطة."
 description_zh: "解释《Journal of Labor Economics》（JOLE）实际怎么审稿：单盲评审、不可退的投稿费、Editorial Manager 流程和 SOLE 学会背景，以及劳动经济学审稿人与编辑通常看重什么。"
 examples_zh:
   - "JOLE 是不是双盲？投稿费多少、什么时候给决定？帮我理清这套审稿流程"
   - "帮我按 SOLE 旗下 JOLE 的单盲和非匿名投稿要求预估 R&R 与拒稿的可能性"
+examples_ar:
+  - "استخدم عملية المراجعة — JOLE لهذه المهمة"
+  - "ساعدني في تطبيق عملية المراجعة — JOLE على مشروعي الحالي"
 ---
 
 # Review Process (jole-review-process)

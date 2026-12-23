@@ -1,5 +1,6 @@
 ---
 name: poetry
+name_ar: "Poetry"
 description: >-
   Manage Python projects with Poetry. Use when a user asks to manage Python
   dependencies, create virtual environments, publish packages to PyPI, handle
@@ -10,6 +11,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - poetry
   - python
@@ -20,11 +22,15 @@ examples:
   - Use poetry for this task
   - Help me apply poetry to my current project
 name_zh: "Poetry Python 依赖管理"
+description_ar: "إدارة مشاريع Python باستخدام Poetry. يُستخدم عندما يطلب المستخدم إدارة تبعيات Python، أو إنشاء بيئات افتراضية، أو نشر الحزم إلى PyPI، أو التعامل مع حل التبعيات، أو إعداد هيكل مشروع Python."
 description_zh: >-
   使用 Poetry 管理 Python 项目，包括创建虚拟环境、解析依赖并生成锁文件、按 PEP 621 配置 pyproject.toml、搭建项目结构以及发布包到 PyPI。
 examples_zh:
   - "用 Poetry 新建一个 FastAPI 项目，并添加 dev 依赖组"
   - "帮我用 Poetry 打包并发布这个库到 PyPI，顺便构建一个不含 Poetry 的瘦身 Docker 镜像"
+examples_ar:
+  - "استخدم Poetry لهذه المهمة"
+  - "ساعدني في تطبيق Poetry على مشروعي الحالي"
 ---
 
 # Poetry

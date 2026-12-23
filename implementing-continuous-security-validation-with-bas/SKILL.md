@@ -1,5 +1,6 @@
 ---
 name: "implementing-continuous-security-validation-with-bas"
+name_ar: "تنفيذ التحقق الأمني المستمر باستخدام BAS"
 description: >-
   Deploys Breach and Attack Simulation (BAS) platforms such as SafeBreach, AttackIQ, Picus, Cymulate, Pentera, or SCYTHE to continuously validate endpoint, network, email-gateway, SIEM, and incident-response effectiveness by safely emulating MITRE ATT&CK techniques. Use when moving beyond point-in-time pentesting to continuous control validation, or standing up automated adversary emulation.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - continuous
   - security
@@ -17,10 +19,14 @@ examples:
   - Use implementing continuous security validation with bas for this task
   - Help me apply implementing continuous security validation with bas to my current project
 name_zh: "BAS 持续安全验证"
+description_ar: "ينشر منصات محاكاة الاختراق والهجوم (BAS) مثل SafeBreach وAttackIQ وPicus وCymulate وPentera أو SCYTHE للتحقق المستمر من فعالية الأجهزة الطرفية والشبكة وبوابة البريد وSIEM والاستجابة للحوادث عبر محاكاة آمنة لتقنيات MITRE ATT&CK. استخدمه عند الانتقال من اختبار الاختراق اللحظي إلى التحقق المستمر من الضوابط أو إنشاء محاكاة آلية للخصوم."
 description_zh: "部署 SafeBreach、AttackIQ、Picus、Cymulate、Pentera 或 SCYTHE 等入侵与攻击模拟（BAS）平台，安全地持续模拟 MITRE ATT&CK 技术，验证终端、网络、邮件网关、SIEM 和事件响应控制是否真正有效。"
 examples_zh:
   - "选型 SafeBreach 还是 AttackIQ 来持续验证我们的端点检测和邮件网关？"
   - "用 BAS 平台模拟一轮 MITRE ATT&CK 战术，看看 SOC 哪些告警没触发"
+examples_ar:
+  - "استخدم تنفيذ التحقق الأمني المستمر باستخدام BAS لهذه المهمة"
+  - "ساعدني في تطبيق تنفيذ التحقق الأمني المستمر باستخدام BAS على مشروعي الحالي"
 ---
 # Implementing Continuous Security Validation with BAS
 

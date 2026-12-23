@@ -1,5 +1,6 @@
 ---
 name: "ajps-replication-and-verification"
+name_ar: "التكرار والتحقق AJPS"
 description: >-
   Use when building the replication package for an American Journal of Political Science (AJPS) manuscript. AJPS is famous for MANDATORY third-party PRE-publication verification — an independent verifier re-runs your deposited code and confirms it reproduces the numerical results in the main text before the article is published, with materials deposited to the AJPS Dataverse on Harvard Dataverse. Prepares the package; it does not waive requirements.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ajps
   - replication
@@ -16,10 +18,14 @@ examples:
   - Use ajps replication and verification for this task
   - Help me apply ajps replication and verification to my current project
 name_zh: "《American Journal of Political Science》复现与核验"
+description_ar: "يُستخدم عند بناء حزمة التكرار لمخطوطة American Journal of Political Science (AJPS). تشتهر AJPS بالتحقق الإلزامي قبل النشر من طرف ثالث — مدقّق مستقل يعيد تشغيل شيفرتك المودعة ويؤكد أنها تعيد إنتاج النتائج العددية في المتن قبل نشر المقالة، مع إيداع المواد في AJPS Dataverse على Harvard Dataverse. يُعدّ الحزمة؛ ولا يعفي من المتطلبات."
 description_zh: "构建《American Journal of Political Science》（AJPS）的复现包，满足其强制性的出版前第三方核验：独立核验者会实际重跑存放的代码并核对正文数字，材料需上传 Harvard Dataverse 的 AJPS Dataverse，不通过就不发表。"
 examples_zh:
   - "帮我把 AJPS 论文的代码和数据整理成能通过第三方出版前核验的复现包"
   - "AJPS 要求材料上传到 Harvard Dataverse，受限数据该怎么处理才能通过核验？"
+examples_ar:
+  - "استخدم التكرار والتحقق AJPS لهذه المهمة"
+  - "ساعدني في تطبيق التكرار والتحقق AJPS على مشروعي الحالي"
 ---
 
 # Replication & Verification (ajps-replication-and-verification)

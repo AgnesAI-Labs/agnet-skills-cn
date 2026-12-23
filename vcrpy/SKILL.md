@@ -1,5 +1,6 @@
 ---
 name: vcrpy
+name_ar: "مكتبة VCR.py لتسجيل استدعاءات HTTP"
 description: >-
   VCR.py records the HTTP calls a Python test makes into a cassette file and
   replays them on later runs, so tests that depend on third-party APIs become
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - python
   - testing
@@ -23,11 +25,15 @@ examples:
   - Use vcrpy for this task
   - Help me apply vcrpy to my current project
 name_zh: "VCR.py HTTP 录制回放"
+description_ar: "يسجّل VCR.py استدعاءات HTTP التي يجريها اختبار Python في ملف كاسيت ويعيد تشغيلها في الجولات اللاحقة، فتصبح الاختبارات المعتمدة على واجهات طرف ثالث سريعة وغير متصلة وحتمية. يُستخدم عندما يطلب المستخدم إيقاف وصول الاختبارات إلى API حقيقي، أو تسجيل HTTP أو إعادة تشغيله في pytest، أو إصلاح اختبارات الشبكة المتقلبة، أو إبعاد مفاتيح API عن تركيبات التسجيل، أو إعادة تسجيل الكاسيتات القديمة، أو يقول «vcr» أو «vcrpy» أو «cassette» أو «pytest-recording»."
 description_zh: >-
   VCR.py 把 Python 测试发出的 HTTP 请求录制到 cassette 文件并在后续运行中回放，让依赖第三方 API 的测试快速、离线且结果稳定，支持 pytest-recording 插件、记录模式、请求匹配控制和敏感信息脱敏。
 examples_zh:
   - "让计费测试不要再请求真实汇率 API，用 cassette 录制一次后离线回放"
   - "把 pytest 里的外部 HTTP 交互录下来，避免 CI 因第三方接口不稳定而失败"
+examples_ar:
+  - "استخدم مكتبة VCR.py لتسجيل استدعاءات HTTP لهذه المهمة"
+  - "ساعدني في تطبيق مكتبة VCR.py لتسجيل استدعاءات HTTP على مشروعي الحالي"
 ---
 
 # VCR.py — record and replay HTTP in Python tests

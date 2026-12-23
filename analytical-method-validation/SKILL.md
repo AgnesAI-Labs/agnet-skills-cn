@@ -1,5 +1,6 @@
 ---
 name: analytical-method-validation
+name_ar: "التحقق من الطرق التحليلية"
 description: >-
   Plans, executes, and documents validation, verification, and transfer of
   analytical procedures under the governing framework - ICH Q2(R2) and Q14, USP
@@ -21,6 +22,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - analytical
   - method
@@ -29,11 +31,15 @@ examples:
   - Use analytical method validation for this task
   - Help me apply analytical method validation to my current project
 name_zh: "分析方法验证与转移"
+description_ar: "يخطط وينفّذ ويوثّق التحقق والتحقق الداخلي ونقل الإجراءات التحليلية تحت الإطار الحاكم — ICH Q2(R2) وQ14، وUSP <1220>/<1225>/<1226>، وICH M10 للمقايسات الحيوية، وCLSI EP، أو ISO/IEC 17025. يُستخدم لـ HPLC وLC-MS/MS وGC وCE وICP-MS والذوبان وqNMR وqPCR وNIR ومقايسات ربط الليجند أو الخلايا كلما كان السؤال هو ما إذا كان الإجراء ملائمًا لغرضه المقصود. تُفعّل عند «method validation» أو «analytical method validation» أو «AMV» أو «validation protocol» أو «acceptance criteria» أو «linearity» أو «reportable range» أو «accuracy and precision» أو «repeatability» أو «intermediate precision» أو «recovery» أو «LOD» أو «LOQ» أو «detection limit» أو «quantitation limit» أو «specificity» أو «robustness» أو «method transfer» أو «method comparison» أو «Deming» أو «Passing-Bablok» أو «Bland-Altman» أو «equivalence testing» أو «OOS investigation» أو «ICH Q2» أو «Q2(R2)» أو «Q14» أو «USP 1225» أو «ICH M10» أو «incurred sample reanalysis» أو «ISR» أو «CLSI EP»، وأي طلب لإثبات أن مقايسة تعمل."
 description_zh: >-
   按 ICH Q2(R2)、Q14、USP、ICH M10、CLSI 或 ISO/IEC 17025 等框架规划、执行并记录分析方法验证、确认与方法转移，覆盖线性、精密度、准确度、检出限、定量限等指标。
 examples_zh:
   - "帮我们按 ICH Q2(R2) 为这个 HPLC 含量测定方法设计一份验证方案和接受标准"
   - "把这家实验室的 LC-MS/MS 方法转移到另一台仪器，需要做哪些验证和对比"
+examples_ar:
+  - "استخدم التحقق من الطرق التحليلية لهذه المهمة"
+  - "ساعدني في تطبيق التحقق من الطرق التحليلية على مشروعي الحالي"
 ---
 
 # Analytical Method Validation

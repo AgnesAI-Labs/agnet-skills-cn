@@ -1,5 +1,6 @@
 ---
 name: "eer-replication-package"
+name_ar: "حزمة تكرار EER"
 description: >-
   Use when assembling the data and code deposit for a European Economic Review (EER) manuscript under Elsevier's mandatory replication policy. Builds a reproducible package and README; it does not run the analysis or write the paper.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - eer
   - replication
@@ -16,10 +18,14 @@ examples:
   - Use eer replication package for this task
   - Help me apply eer replication package to my current project
 name_zh: "《European Economic Review》复现包"
+description_ar: "استخدمها عند تجميع إيداع البيانات والكود لمخطوطة European Economic Review (EER) وفق سياسة التكرار الإلزامية لـ Elsevier. تبني حزمة قابلة للتكرار وREADME؛ ولا تشغّل التحليل أو تكتب الورقة."
 description_zh: "按 Elsevier 强制复现政策为 European Economic Review 稿件整理数据与代码存档：编写 README、整理变量文档和种子，并选择 Mendeley Data、Zenodo 等仓库链接到文章；不运行分析也不写论文。"
 examples_zh:
   - "帮我按 EER 的强制复现政策整理数据和代码包，并写一份 README"
   - "European Economic Review 录用后要求存缴复现材料，帮我打包并选好仓库"
+examples_ar:
+  - "استخدم حزمة تكرار EER لهذه المهمة"
+  - "ساعدني في تطبيق حزمة تكرار EER على مشروعي الحالي"
 ---
 
 # Replication Package (eer-replication-package)

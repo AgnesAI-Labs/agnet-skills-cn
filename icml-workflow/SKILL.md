@@ -1,5 +1,6 @@
 ---
 name: "icml-workflow"
+name_ar: "سير عمل ICML"
 description: >-
   Use when planning or sequencing an ICML manuscript workflow end to end - from topic selection and drafting through OpenReview submission, double-blind review, author response, camera-ready, PMLR publication, public original-submission release, and rerouting decisions. Use when you need the next ICML skill, the official page to reopen, or the blocking gap for the current stage.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - icml
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use icml workflow for this task
   - Help me apply icml workflow to my current project
 name_zh: "ICML 项目流程"
+description_ar: "استخدمه عند تخطيط أو ترتيب سير عمل مخطوطة ICML من البداية إلى النهاية - من اختيار الموضوع والصياغة عبر تقديم OpenReview والمراجعة مزدوجة التعمية ورد المؤلف والنسخة النهائية ونشر PMLR وإصدار التقديم الأصلي العام وقرارات إعادة التوجيه. استخدمه عندما تحتاج إلى مهارة ICML التالية، أو الصفحة الرسمية لإعادة الفتح، أو الفجوة الحاجزة للمرحلة الحالية."
 description_zh: "端到端规划 ICML 稿件流程：从选题和起草到 OpenReview 投稿、双盲评审、作者回复、最终版、PMLR 出版、原始投稿公开与改投决策，并指出当前阶段下一步该用哪个 ICML 技能、需要重新查看的官方页面和阻塞缺口。"
 examples_zh:
   - "我准备投 ICML，现在该从哪一步开始、后面每个阶段要做什么？"
   - "帮我用 ICML 的流程检查我现在卡在投稿前哪一步，还缺什么材料"
+examples_ar:
+  - "استخدم سير عمل ICML لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل ICML على مشروعي الحالي"
 ---
 
 # ICML Workflow

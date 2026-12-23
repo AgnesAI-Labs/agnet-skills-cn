@@ -1,5 +1,6 @@
 ---
 name: "ylj-student-editor-review"
+name_ar: "مراجعة المحررين الطلاب في YLJ"
 description: >-
   Use when working with The Yale Law Journal (YLJ) student editors during evaluation and acceptance — the Articles & Essays Committee read, the Notes Development process for student authors, and the source-pull. It explains how the student-edited model works; it does not run the intensive line-edit cycle (ylj-revision-and-editing).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ylj
   - student
@@ -17,10 +19,14 @@ examples:
   - Use ylj student editor review for this task
   - Help me apply ylj student editor review to my current project
 name_zh: "《The Yale Law Journal》学生编辑评审"
+description_ar: "يُستخدم عند العمل مع المحررين الطلاب في The Yale Law Journal (YLJ) خلال التقييم والقبول — قراءة لجنة Articles & Essays، وعملية تطوير الملاحظات (Notes Development) لمؤلفي الطلاب، وسحب المصادر. يشرح كيف يعمل نموذج التحرير الطلابي؛ ولا يشغّل دورة التحرير المكثفة سطرًا بسطر (ylj-revision-and-editing)."
 description_zh: "解释《The Yale Law Journal》完全由耶鲁法学院学生编辑、非同行评审的评审模式：Articles & Essays 委员会的匿名阅读、学生作者的 Note 开发流程以及来源核查如何进行。"
 examples_zh:
   - "耶鲁法律杂志的学生编辑是怎么匿名评审文章的？让我知道该准备到什么程度"
   - "我是耶鲁法学院学生想写一篇 Note，帮我理一下 Notes Development 流程"
+examples_ar:
+  - "استخدم مراجعة المحررين الطلاب في YLJ لهذه المهمة"
+  - "ساعدني في تطبيق مراجعة المحررين الطلاب في YLJ على مشروعي الحالي"
 ---
 
 # Student-Editor Review (ylj-student-editor-review)

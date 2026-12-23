@@ -1,17 +1,23 @@
 ---
 name: structured-autonomy-plan
+name_ar: "تخطيط الاستقلالية المنظّمة"
 name_zh: "开发计划共创"
+description_ar: "موجّه تخطيط الاستقلالية المنظّمة."
 description: Structured Autonomy Planning Prompt
 description_zh: "结构化自治的规划者：与用户协作设计开发计划——研究、分析并产出清晰路径，此阶段不写任何代码。动工前需要一份开发计划时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Plan this feature before coding"
   - "Design the development plan with me"
 examples_zh:
   - "写代码之前先一起做计划"
   - "和我共创一份开发计划"
+examples_ar:
+  - "خطّط لهذه الميزة قبل البرمجة"
+  - "صمّم خطة التطوير معي"
 author: GitHub
 version: 1.0.0
 tags:

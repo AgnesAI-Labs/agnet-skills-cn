@@ -1,5 +1,6 @@
 ---
 name: "ieee-transactions-on-industrial-electronics"
+name_ar: "مجلة TIE"
 description: >-
   Use when targeting IEEE Transactions on Industrial Electronics (TIE) or deciding whether an industrial-application electronics, drives, or control manuscript fits this venue. Encodes the journal's fit, the experimentally-validated industrial-application bar, hardware-evidence rigor, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ieee
   - transactions
@@ -17,10 +19,14 @@ examples:
   - Use ieee transactions on industrial electronics for this task
   - Help me apply ieee transactions on industrial electronics to my current project
 name_zh: "《IEEE Transactions on Industrial Electronics》期刊匹配"
+description_ar: "استخدمه عند الاستهداف لمجلة IEEE Transactions on Industrial Electronics (TIE) أو عند تحديد ما إذا كانت مخطوطة في إلكترونيات التطبيقات الصناعية أو المحركات أو التحكم تناسب هذه المنصة. يرمّز ملاءمة المجلة، ومعيار التطبيق الصناعي المتحقق منه تجريبيًا، وصرامة أدلة العتاد، وأسلوب المجلة، وإعادة فحص التقديم الرسمي، وتقديرات الرفض المكتبي."
 description_zh: "判断工业电子、驱动或控制论文是否适合投 IEEE 工业电子汇刊（TIE），要求在真实工业问题上展示清晰的工程进展并经硬件实验验证，同时核查期刊风格和直接拒稿条件。"
 examples_zh:
   - "我的电机驱动控制论文投 IEEE TIE 合适吗？"
   - "按 TIE 的标准检查这篇工业逆变器论文的硬件验证够不够"
+examples_ar:
+  - "استخدم مجلة TIE لهذه المهمة"
+  - "ساعدني في تطبيق مجلة TIE على مشروعي الحالي"
 ---
 
 # IEEE Transactions on Industrial Electronics (ieee-transactions-on-industrial-electronics)

@@ -1,17 +1,23 @@
 ---
 name: azure-storage-blob-java
+name_ar: "Azure Blob Storage لـ Java"
 name_zh: "Blob 存储 Java"
+description_ar: "بناء تطبيقات تخزين blob باستخدام SDK الخاص بـ Azure Storage Blob لـ Java. تُستخدم عند رفع الملفات أو تنزيلها أو إدارتها في Azure Blob Storage، أو العمل مع الحاويات، أو تنفيذ عمليات البيانات المتدفقة."
 description: Build blob storage applications with Azure Storage Blob SDK for Java. Use when uploading, downloading, or managing files in Azure Blob Storage, working with containers, or implementing streaming data operations.
 description_zh: "用 Azure Storage Blob Java SDK 构建 Blob 应用：上传、下载、管理文件、容器操作与流式数据处理。在 Java 中操作 Blob 存储时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 examples:
   - "Upload a file to blob storage in Java"
   - "Stream a large blob download"
 examples_zh:
   - "在 Java 里把文件上传到 Blob 存储"
   - "流式下载一个大 Blob"
+examples_ar:
+  - "ارفع ملفًا إلى تخزين blob في Java"
+  - "شغّل تنزيل blob كبير كتدفق"
 author: Microsoft
 version: 1.0.0
 tags:

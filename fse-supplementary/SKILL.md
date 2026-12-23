@@ -1,5 +1,6 @@
 ---
 name: "fse-supplementary"
+name_ar: "ملحق ESEC/FSE"
 description: >-
   Use when deciding what belongs in an ESEC/FSE paper body versus its anonymized artifact and appendices, covering the ACM-template page budget, the rule that decision-critical evidence stays inside the reviewed pages, double-anonymous supplementary material, and how to split an empirical-SE paper between body and package.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - fse
   - supplementary
@@ -15,10 +17,14 @@ examples:
   - Use fse supplementary for this task
   - Help me apply fse supplementary to my current project
 name_zh: "ACM FSE 补充材料"
+description_ar: "استخدمه عند تقرير ما ينتمي إلى متن ورقة ESEC/FSE مقابل أثرها المجهول وملاحقها، ويغطي ميزانية صفحات قالب ACM، وقاعدة أن الأدلة الحاسمة للقرار تبقى داخل الصفحات المراجعة، والمواد التكميلية مزدوجة المجهولية، وكيفية تقسيم ورقة هندسة برمجيات تجريبية بين المتن والحزمة."
 description_zh: "划分 ESEC/FSE 论文正文与匿名 artifact、附录的内容边界：决定成败的证据必须留在受评审页数内，附录与制品只起支撑作用，并规划实证论文正文与代码包的拆分。"
 examples_zh:
   - "FSE 论文里的附加结果该放正文还是 artifact，怎么判断？"
   - "帮我按仅凭正文页数即可判断的原则整理 FSE 的补充材料"
+examples_ar:
+  - "استخدم ملحق ESEC/FSE لهذه المهمة"
+  - "ساعدني في تطبيق ملحق ESEC/FSE على مشروعي الحالي"
 ---
 
 # FSE Supplementary

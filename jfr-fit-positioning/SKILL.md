@@ -1,5 +1,6 @@
 ---
 name: "jfr-fit-positioning"
+name_ar: "الملاءمة وتحديد الموقع — 金融研究"
 description: >-
   Use to judge whether a manuscript fits 《金融研究》 (Journal of Financial Research) and to settle the line — macro-finance vs micro corporate-finance — re-routing to industrial-economics or accounting journals when the paper is not really a finance-mechanism paper.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jfr
   - fit
@@ -16,10 +18,14 @@ examples:
   - Use jfr fit positioning for this task
   - Help me apply jfr fit positioning to my current project
 name_zh: "《金融研究》期刊匹配"
+description_ar: "استخدمها للحكم على مدى ملاءمة مخطوطة لـ《金融研究》 (Journal of Financial Research) وحسم الخط — تمويل كلي مقابل تمويل شركات جزئي — وإعادة التوجيه إلى مجلات الاقتصاد الصناعي أو المحاسبة عندما لا تكون الورقة فعلًا عن آلية مالية."
 description_zh: "判断稿件是否契合《金融研究》并敲定线别：是宏观金融（货币政策、银行、金融稳定、监管）还是微观公司金融，若实质是产业政策、会计或一般管理研究，则建议改投相应期刊。"
 examples_zh:
   - "我这篇讲银行信贷和公司投资的，投《金融研究》算宏观线还是微观线？"
   - "帮我判断这篇稿子的金融机理够不够《金融研究》的门槛，还是该转投会计或产业期刊？"
+examples_ar:
+  - "استخدم الملاءمة وتحديد الموقع — 金融研究 لهذه المهمة"
+  - "ساعدني في تطبيق الملاءمة وتحديد الموقع — 金融研究 على مشروعي الحالي"
 ---
 
 # 匹配度与线别定位（jfr-fit-positioning）

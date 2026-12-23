@@ -1,5 +1,6 @@
 ---
 name: "telnyx-account-notifications-go"
+name_ar: "إشعارات الحساب — Go SDK"
 description: >-
   Configure notification channels and settings for account alerts and events. This skill provides Go SDK examples.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - account
@@ -17,10 +19,14 @@ examples:
   - Use telnyx account notifications go for this task
   - Help me apply telnyx account notifications go to my current project
 name_zh: "Telnyx 账户通知设置（Go）"
+description_ar: "هيّئ قنوات الإشعارات وإعداداتها لتنبيهات الحساب وأحداثه. توفّر هذه المهارة أمثلة Go SDK."
 description_zh: "在 Go 里用 Telnyx Go SDK 设置账户通知渠道和通知偏好，控制告警与账户事件推送到哪里。"
 examples_zh:
   - "用 Go SDK 把 Telnyx 账户余额告警发到我们的 webhook"
   - "用 Go 列出 Telnyx 账户的通知渠道"
+examples_ar:
+  - "استخدم إشعارات الحساب — Go SDK لهذه المهمة"
+  - "ساعدني في تطبيق إشعارات الحساب — Go SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

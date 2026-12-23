@@ -1,17 +1,23 @@
 ---
 name: expo-migrate-module
+name_ar: "ترحيل وحدة Expo"
 name_zh: "Expo 模块迁移"
+description_ar: "ترحيل وحدة Expo أصلية موجودة لـ Apple/Swift من DSL تعريف Expo Modules API 1.0 إلى واجهة الماكرو 2.0 (تسمى أحيانًا v2) مع الحفاظ على عقد JavaScript وTypeScript. يُستخدم عند تحويل أو اعتماد @ExpoModule أو @JS أو @Event أو @SharedObject أو @Record تدريجيًا في وحدة موجودة. لا يُستخدم لإنشاء وحدة جديدة أو ترقيات Expo SDK العامة أو ترحيل Android/Kotlin."
 description: "Migrate an existing Apple/Swift Expo native module from the Expo Modules API 1.0 definition DSL to the 2.0 macro API (sometimes called v2) while preserving its JavaScript and TypeScript contract. Use when converting or incrementally adopting @ExpoModule, @JS, @Event, @SharedObject, or @Record in an existing module. Do not use for creating a new module, general Expo SDK upgrades, or Android/Kotlin migrations."
 description_zh: "把既有的 Apple/Swift Expo 原生模块从 Expo Modules API 1.0 定义 DSL 迁移到 2.0 宏 API（@ExpoModule、@JS、@Event 等），保持 JS/TS 契约不变。仅适用于 Swift 模块迁移；新建模块走 expo-module。"
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 examples:
   - "Migrate this module to the 2.0 macro API"
   - "Adopt @ExpoModule in our Swift module"
 examples_zh:
   - "把这个模块迁到 2.0 宏 API"
   - "在我们的 Swift 模块里用上 @ExpoModule"
+examples_ar:
+  - "رحّل هذه الوحدة إلى واجهة الماكرو 2.0"
+  - "اعتمد @ExpoModule في وحدة Swift لدينا"
 author: Expo
 version: 1.0.0
 tags:

@@ -1,5 +1,6 @@
 ---
 name: "acmmm-artifact-evaluation"
+name_ar: "تقييم مخرجات ACM MM"
 description: >-
   Use when packaging code, models, datasets, or media as ACM MM (ACM Multimedia) artifacts — building the anonymous review package versus the public release, and choosing between the Open Source Software Competition, the Dataset track, the Reproducibility track, and main-track supplementary evidence, each with its own blinding and expectations.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - acmmm
   - artifact
@@ -16,10 +18,14 @@ examples:
   - Use acmmm artifact evaluation for this task
   - Help me apply acmmm artifact evaluation to my current project
 name_zh: "ACM MM 产物评估"
+description_ar: "يُستخدم عند تغليف الشيفرة أو النماذج أو مجموعات البيانات أو الوسائط كمخرجات ACM MM (ACM Multimedia) — بناء حزمة المراجعة المجهولة مقابل الإصدار العام، والاختيار بين مسابقة البرمجيات مفتوحة المصدر، ومسار مجموعات البيانات، ومسار قابلية التكرار، والأدلة التكميلية للمسار الرئيسي، ولكل منها إخفاء هويته وتوقعاته الخاصة."
 description_zh: "指导把代码、模型、数据集或媒体打包成 ACM Multimedia 的产物，区分匿名评审包与公开发布包，并在开源软件竞赛、数据集赛道、可复现性赛道和主会补充材料之间选择，理清各自的盲审和评审标准。"
 examples_zh:
   - "我的 ACM MM 论文代码该投开源软件竞赛还是作为主会补充材料？"
   - "帮我准备数据集赛道的匿名评审包和公开版本"
+examples_ar:
+  - "استخدم تقييم مخرجات ACM MM لهذه المهمة"
+  - "ساعدني في تطبيق تقييم مخرجات ACM MM على مشروعي الحالي"
 ---
 
 # ACM MM Artifact Evaluation

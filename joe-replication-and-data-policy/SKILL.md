@@ -1,5 +1,6 @@
 ---
 name: "joe-replication-and-data-policy"
+name_ar: "سياسة التكرار والبيانات — JoE"
 description: >-
   Use to prepare code and data materials for a Journal of Econometrics (JoE) submission under Elsevier's data-citation and availability norms, including reproducible Monte Carlo and the [dataset] reference tag. Reflects that JoE has no mandatory central replication archive — replication is encouraged, not universally mandated.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - joe
   - replication
@@ -17,10 +19,14 @@ examples:
   - Use joe replication and data policy for this task
   - Help me apply joe replication and data policy to my current project
 name_zh: "《Journal of Econometrics》复现与数据政策"
+description_ar: "استخدمها لإعداد مواد الكود والبيانات لتقديم إلى Journal of Econometrics (JoE) وفق معايير استشهاد البيانات وتوفرها في Elsevier، بما في ذلك Monte Carlo القابل للتكرار ووسم المرجع [dataset]. تعكس أن JoE لا تملك أرشيف تكرار مركزيًا إلزاميًا — التكرار مشجَّع لا مفروض عالميًا."
 description_zh: "按 Elsevier 的数据引用与可用性规范，为《Journal of Econometrics》（JoE）投稿准备代码和数据材料，包括可复现的蒙特卡洛模拟和 [dataset] 引用标注；该刊没有强制统一复现仓库，复现是鼓励而非硬性要求。"
 examples_zh:
   - "帮我把 JoE 投稿的蒙特卡洛代码和数据整理成可复现材料并写好数据可用性声明"
   - "在 JoE 论文中引用数据集时，帮我按 Elsevier 规范补上 [dataset] 格式的参考文献"
+examples_ar:
+  - "استخدم سياسة التكرار والبيانات — JoE لهذه المهمة"
+  - "ساعدني في تطبيق سياسة التكرار والبيانات — JoE على مشروعي الحالي"
 ---
 
 # Replication & Data Policy (joe-replication-and-data-policy)

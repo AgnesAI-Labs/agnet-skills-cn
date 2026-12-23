@@ -1,5 +1,6 @@
 ---
 name: "building-super-timelines-with-plaso"
+name_ar: "الخطوط الزمنية الفائقة بـ Plaso"
 description: >-
   Generate forensic super-timelines with Plaso's log2timeline.py, pinfo.py, psort.py, and psteal.py CLI tools (fusing file-system MACB, registry, EVTX, browser history, prefetch, LNK, and more), then triage and filter the results in Timesketch. Use when reconstructing the full sequence of events on a compromised or forensically imaged host during a DFIR investigation.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - super
   - timelines
@@ -16,10 +18,14 @@ examples:
   - Use building super timelines with plaso for this task
   - Help me apply building super timelines with plaso to my current project
 name_zh: "Plaso 超级时间线构建"
+description_ar: "توليد خطوط زمنية فائقة للطب الشرعي باستخدام أدوات CLI لـ Plaso: log2timeline.py وpinfo.py وpsort.py وpsteal.py (بدمج MACB لنظام الملفات والسجل وEVTX وسجل المتصفح وprefetch وLNK وغيرها)، ثم فرز النتائج وتصفيتها في Timesketch. تُستخدم عند إعادة بناء التسلسل الكامل للأحداث على مضيف مخترق أو مصوّر جنائيًا أثناء تحقيق DFIR."
 description_zh: "使用 Plaso 的 log2timeline.py、pinfo.py、psort.py 和 psteal.py 融合文件系统 MACB、注册表、EVTX、浏览器历史、Prefetch、LNK 等痕迹生成取证超级时间线，并在 Timesketch 中筛选研判。"
 examples_zh:
   - "用 log2timeline 从这台主机的磁盘镜像生成 .plaso 超级时间线并导出 CSV"
   - "把这台被入侵主机的时间线导入 Timesketch，筛选出攻击当晚的异常活动"
+examples_ar:
+  - "استخدم الخطوط الزمنية الفائقة بـ Plaso لهذه المهمة"
+  - "ساعدني في تطبيق الخطوط الزمنية الفائقة بـ Plaso على مشروعي الحالي"
 ---
 # Building Super Timelines with Plaso
 

@@ -1,5 +1,6 @@
 ---
 name: "jom-workflow"
+name_ar: "سير العمل في JOM"
 description: >-
   Use when deciding which jom-* sub-skill to invoke next, or when sequencing manuscript work from topic selection through rebuttal for a Journal of Operations Management (JOM) submission. Routes — it does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jom
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use jom workflow for this task
   - Help me apply jom workflow to my current project
 name_zh: "《Journal of Operations Management》项目流程"
+description_ar: "استخدم هذه المهارة عند تقرير أي مهارة فرعية jom-* تستدعيها تالياً، أو عند ترتيب عمل المخطوطة من اختيار الموضوع حتى الرد على المحكّمين لتقديم إلى مجلة أبحاث العمليات (Journal of Operations Management، JOM). توجّه بين المهارات المتخصصة ولا تحل محلها."
 description_zh: "《Journal of Operations Management》（JOM）投稿的阶段路由技能：根据稿件当前阶段（选题、理论、方法、数据分析、写作、图表、投稿到审稿回复）推荐该调用哪个 jom-* 子技能，本身不替代具体技能。"
 examples_zh:
   - "我准备投 JOM，帮我根据当前完成的章节理清先后该用哪些子技能"
   - "JOM 稿件理论部分和图表都待处理，帮我排个从选题到审稿回复的流程"
+examples_ar:
+  - "استخدم سير العمل في JOM لهذه المهمة"
+  - "ساعدني في تطبيق سير العمل في JOM على مشروعي الحالي"
 ---
 
 # Journal of Operations Management Workflow (jom-workflow)

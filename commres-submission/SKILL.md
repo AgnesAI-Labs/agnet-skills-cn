@@ -1,5 +1,6 @@
 ---
 name: "commres-submission"
+name_ar: "تجهيز تقديم أبحاث الاتصال"
 description: >-
   Use when running the final pre-submission preflight for Communication Research (CR) via SAGE Track (ScholarOne) — double-anonymized preparation, the 45-page limit, APA reporting, the data-availability statement, ORCID, and declarations. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - commres
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use commres submission for this task
   - Help me apply commres submission to my current project
 name_zh: "《Communication Research》投稿检查"
+description_ar: "استخدمه عند تشغيل الفحص النهائي قبل التقديم لـ Communication Research (CR) عبر SAGE Track (ScholarOne) — التحضير للتعمية المزدوجة، وحد 45 صفحة، والإبلاغ بأسلوب APA، وبيان توافر البيانات، وORCID، والإقرارات. فحوصات أخيرة؛ ولا يصوغ المحتوى."
 description_zh: "Communication Research 经 SAGE Track（ScholarOne）的投稿前检查：双匿名准备（正文和补充材料都要匿名）、45 页限制、APA 报告、数据可用性声明、ORCID 和各类声明。"
 examples_zh:
   - "明天要投 Communication Research，帮我检查 SAGE Track 需要上传的匿名文件和声明"
   - "帮我做投稿前预检：45 页限制、双匿名和 ORCID 是否都补齐"
+examples_ar:
+  - "استخدم تجهيز تقديم أبحاث الاتصال لهذه المهمة"
+  - "ساعدني في تطبيق تجهيز تقديم أبحاث الاتصال على مشروعي الحالي"
 ---
 
 # Submission Preflight (commres-submission)

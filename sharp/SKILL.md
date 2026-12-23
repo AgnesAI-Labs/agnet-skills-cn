@@ -1,5 +1,6 @@
 ---
 name: sharp
+name_ar: "Sharp لمعالجة الصور"
 description: >-
   Process and transform images with Sharp for Node.js. Use when a user asks to
   resize images, convert image formats (WebP, AVIF, PNG, JPEG), compress images,
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - sharp
   - image
@@ -23,11 +25,15 @@ examples:
   - Use sharp for this task
   - Help me apply sharp to my current project
 name_zh: "Sharp 图像处理"
+description_ar: "معالجة الصور وتحويلها باستخدام Sharp لـ Node.js. استخدمه عندما يطلب المستخدم تغيير حجم الصور، أو تحويل صيغها (WebP وAVIF وPNG وJPEG)، أو ضغطها، أو قصّها أو تدويرها، أو إنشاء صور مصغّرة، أو إضافة علامات مائية، أو تحسينها للويب، أو معالجتها دفعة واحدة، أو إنشاء نسخ متجاوبة، أو استخراج بياناتها الوصفية، أو بناء خطوط معالجة الصور. يغطي تغيير الحجم وتحويل الصيغ والضغط والقص والتركيب واستخراج البيانات الوصفية."
 description_zh: >-
   用 Sharp 在 Node.js 中处理和转换图像，支持缩放、WebP 与 AVIF 格式转换、压缩、裁剪旋转、缩略图、水印合成、元数据提取和批量处理管道。
 examples_zh:
   - "用 Sharp 给用户上传的头像生成 200x200 缩略图并转成 WebP"
   - "写一个批量压缩图片并生成多尺寸响应式变体的脚本"
+examples_ar:
+  - "استخدم Sharp لمعالجة الصور لهذه المهمة"
+  - "ساعدني في تطبيق Sharp لمعالجة الصور على مشروعي الحالي"
 ---
 
 # Sharp

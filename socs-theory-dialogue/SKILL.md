@@ -1,5 +1,6 @@
 ---
 name: "socs-theory-dialogue"
+name_ar: "الحوار النظري في 《社会学研究》"
 description: >-
   Use to build genuine dialogue with classic and contemporary sociological theory for 《社会学研究》 (Sociological Studies) — entering a theoretical lineage (stratification, networks, institutions, culture, action) rather than piling up recent empirical citations. Use when the literature review is a variable list, not a conversation.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - socs
   - theory
@@ -16,10 +18,14 @@ examples:
   - Use socs theory dialogue for this task
   - Help me apply socs theory dialogue to my current project
 name_zh: "《社会学研究》理论对话"
+description_ar: "استخدمه لبناء حوار حقيقي مع النظرية السوسيولوجية الكلاسيكية والمعاصرة لمجلة 《社会学研究》(Sociological Studies) — الدخول في سلالة نظرية (التراتب، الشبكات، المؤسسات، الثقافة، الفعل) بدلًا من تكديس اقتباسات تجريبية حديثة. استخدمه عندما تكون مراجعة الأدبيات قائمة متغيرات لا محادثة."
 description_zh: "让《社会学研究》稿件的文献综述与经典和当代社会学理论真正对话：进入分层与阶级、网络、制度、文化或行动等理论脉络，说明继承、修正或推进了什么，而不是堆近五年实证引用清单。"
 examples_zh:
   - "我的文献综述只是近五年实证列表，帮我补上社会学理论脉络"
   - "帮我梳理这篇稿子该跟哪条社会学理论传统对话"
+examples_ar:
+  - "استخدم الحوار النظري في 《社会学研究》 لهذه المهمة"
+  - "ساعدني في تطبيق الحوار النظري في 《社会学研究》 على مشروعي الحالي"
 ---
 
 # 理论对话（socs-theory-dialogue）

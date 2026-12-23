@@ -1,5 +1,6 @@
 ---
 name: "trends-in-ecology-and-evolution"
+name_ar: "مجلة Trends in Ecology & Evolution (TREE)"
 description: >-
   Use when targeting Trends in Ecology & Evolution (TREE) or deciding whether a forward-looking ecology/evolution synthesis fits this invited review-and-opinion venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - trends
   - ecology
@@ -16,10 +18,14 @@ examples:
   - Use trends in ecology and evolution for this task
   - Help me apply trends in ecology and evolution to my current project
 name_zh: "《Trends in Ecology & Evolution》期刊匹配"
+description_ar: "يُستخدم عند الاستهداف في مجلة Trends in Ecology & Evolution (TREE) أو تحديد ما إذا كان تركيب استشرافي في البيئة/التطور يتناسب مع هذا المنبر للمراجعات والآراء المدعوة. يضمّن ملاءمة المجلة، والتأطير، وعتبة المنهج والدليل، ونمط المجلة، وإعادة التحقق الرسمية من التقديم، واستدلالات الرفض الإداري."
 description_zh: "判断生态学或进化生物学综述是否适合投《Trends in Ecology & Evolution》（TREE）。该刊不发表原创研究，只登综述、观点与论坛文章，要求对某领域做前瞻性综合并框定新兴方向；技能覆盖定位框定、证据尺度、体例与桌拒风险。"
 examples_zh:
   - "我这篇关于城市生态学新方向的综述投 TREE 合不合适？"
   - "Trends in Ecology & Evolution 只收综述和观点，帮我检查文章的框架和前瞻性"
+examples_ar:
+  - "استخدم مجلة Trends in Ecology & Evolution (TREE) لهذه المهمة"
+  - "ساعدني في تطبيق مجلة Trends in Ecology & Evolution (TREE) على مشروعي الحالي"
 ---
 
 # Trends in Ecology & Evolution (trends-in-ecology-and-evolution)

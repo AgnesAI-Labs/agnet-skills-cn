@@ -1,17 +1,23 @@
 ---
 name: 1password
+name_ar: "1Password"
 name_zh: "1Password CLI"
+description_ar: "إعداد واستخدام 1Password CLI لتسجيل الدخول والتكامل مع سطح المكتب وقراءة الأسرار أو حقنها."
 description: Set up and use 1Password CLI for sign-in, desktop integration, and reading or injecting secrets.
 description_zh: "配置和使用 1Password CLI，涵盖登录、桌面应用集成，以及读取或注入密钥。当需要用 1Password 管理凭据、向配置文件注入 API 密钥时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Set up 1Password CLI on this machine"
   - "Inject the API key from 1Password into my shell config"
 examples_zh:
   - "帮我在这台机器上配置 1Password CLI"
   - "把 1Password 里的 API 密钥注入到我的 shell 配置"
+examples_ar:
+  - "إعداد 1Password CLI على هذا الجهاز"
+  - "حقن مفتاح API من 1Password في إعدادات الصدفة"
 author: OpenClaw
 version: 1.0.0
 tags:

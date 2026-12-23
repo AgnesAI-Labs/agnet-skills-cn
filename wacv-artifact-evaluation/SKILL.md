@@ -1,5 +1,6 @@
 ---
 name: "wacv-artifact-evaluation"
+name_ar: "تقييم المنتجات المرافقة في WACV"
 description: >-
   Use when packaging code, data, and models for a WACV paper, covering the anonymous review artifact versus the public post-acceptance release, reproducing constraint-based applications claims (latency, power, robustness) not just accuracy, dataset licensing and release, and keeping the artifact in sync across the two-round Revise-and-Resubmit lap.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - wacv
   - artifact
@@ -16,10 +18,14 @@ examples:
   - Use wacv artifact evaluation for this task
   - Help me apply wacv artifact evaluation to my current project
 name_zh: "WACV 产物评估"
+description_ar: "يُستخدم عند تجهيز الأكواد والبيانات والنماذج لورقة WACV، ويغطي المنتج المرافق للمراجعة المجهولة مقابل الإصدار العام بعد القبول، وإعادة إنتاج ادعاءات التطبيقات القائمة على القيود (الكمون، الطاقة، المتانة) وليس الدقة فقط، وترخيص مجموعات البيانات وإصدارها، وإبقاء المنتج المرافق متزامنًا عبر جولة المراجعة وإعادة التقديم ذات الدورتين."
 description_zh: "为 WACV 论文准备两套产物：评审用的封存匿名包与录用后的公开发布。WACV 的应用导向要求产物能复现部署中的主张（延迟、功耗、鲁棒性），而不只是精度；还涉及数据集许可与发布，以及两轮 Revise-and-Resubmit 之间保持产物与论文同步。"
 examples_zh:
   - "帮我给 WACV 论文准备匿名评审包和录用后的开源版本"
   - "WACV 应用赛道论文的产物要复现延迟和功耗，我该记录哪些指标？"
+examples_ar:
+  - "استخدم تقييم المنتجات المرافقة في WACV لهذه المهمة"
+  - "ساعدني في تطبيق تقييم المنتجات المرافقة في WACV على مشروعي الحالي"
 ---
 
 # WACV Artifact Evaluation

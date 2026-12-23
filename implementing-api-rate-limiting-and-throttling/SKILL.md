@@ -1,5 +1,6 @@
 ---
 name: "implementing-api-rate-limiting-and-throttling"
+name_ar: "تحديد معدل وخنق API"
 description: >-
   'Implements API rate limiting and throttling with token bucket, sliding window, and fixed window algorithms, configuring per-user, per-IP, and per-endpoint limits via Redis-backed counters, API gateway plugins, or middleware, and returning proper HTTP 429 responses with Retry-After headers. Use when setting up request quota management or preventing brute force, credential stuffing, and resource exhaustion attacks against APIs.'
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - api
   - rate
@@ -17,10 +19,14 @@ examples:
   - Use implementing api rate limiting and throttling for this task
   - Help me apply implementing api rate limiting and throttling to my current project
 name_zh: "API 限流与节流实施"
+description_ar: "ينفذ تحديد معدل API والخنق بخوارزميات دلو الرموز والنافذة المنزلقة والنافذة الثابتة، ويضبط حدود لكل مستخدم ولكل IP ولكل نقطة نهاية عبر عدادات مدعومة بـ Redis أو إضافات بوابة API أو برمجيات وسيطة، ويعيد استجابات HTTP 429 المناسبة مع ترويسات Retry-After. استخدمه عند إعداد إدارة حصص الطلبات أو منع الحشو القسري وحشو بيانات الاعتماد وهجمات استنفاد الموارد على APIs."
 description_zh: "用令牌桶、滑动窗口和固定窗口算法实施 API 限流与节流，通过 Redis 计数器、API 网关插件或中间件配置按用户、IP、端点的配额，并返回规范的 HTTP 429 与 Retry-After 响应头。"
 examples_zh:
   - "给我们的 REST API 加上按用户和按 IP 的双层限流，超限返回 429 和 Retry-After"
   - "用 Redis 滑动窗口实现免费、付费、企业分层的 API 配额控制"
+examples_ar:
+  - "استخدم تحديد معدل وخنق API لهذه المهمة"
+  - "ساعدني في تطبيق تحديد معدل وخنق API على مشروعي الحالي"
 ---
 # Implementing API Rate Limiting and Throttling
 

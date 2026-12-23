@@ -1,5 +1,6 @@
 ---
 name: "contemporary-finance-and-economics"
+name_ar: "المالية والاقتصاد المعاصر"
 description: >-
   Use when targeting 《当代财经》(Contemporary Finance and Economics — 江西财经大学主办的综合财经月刊, 双向匿名审稿, 不收审稿费/版面费且发稿酬, 摘要须含研究方法名、关键词含方法名, 文内引用同采“作者—出版年”制与“顺序编码制”) or deciding whether a Chinese econ/management manuscript fits this venue. Encodes the journal's fit, framing, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - contemporary
   - finance
@@ -16,10 +18,14 @@ examples:
   - Use contemporary finance and economics for this task
   - Help me apply contemporary finance and economics to my current project
 name_zh: "《当代财经》期刊匹配"
+description_ar: "استخدمه عند استهداف 《当代财经》(Contemporary Finance and Economics — مجلة مالية واقتصادية شاملة شهرية تصدرها جامعة 江西财经大学، مراجعة مزدوجة مجهولة، لا رسوم تحكيم/نشر وتمنح مكافأة نشر، يجب أن يتضمن الملخص اسم منهج البحث وأن تتضمن الكلمات المفتاحية اسم المنهج، والاستشهادات الداخلية تجمع بين نظام «المؤلف—سنة النشر» ونظام «الترقيم المتسلسل») أو تقرير ما إذا كانت مخطوطة صينية في الاقتصاد/الإدارة تناسب هذه المنصة. يشفّر ملاءمة المجلة والتأطير والأسلوب المنزلي وإعادة الفحص الرسمي للتقديم واستدلالات الرفض المكتبي."
 description_zh: "判断中文财经或经管稿件是否适合投江西财经大学主办的《当代财经》（双向匿名审稿的综合性财经月刊），核对选题契合、摘要须含研究方法名、关键词与引用体例，并提示与《江西财经大学学报》的区分及退稿风险。"
 examples_zh:
   - "我这篇区域金融发展的稿子适合投《当代财经》吗？"
   - "帮我按《当代财经》要求补上摘要里的研究方法名并调整引用体例"
+examples_ar:
+  - "استخدم المالية والاقتصاد المعاصر لهذه المهمة"
+  - "ساعدني في تطبيق المالية والاقتصاد المعاصر على مشروعي الحالي"
 ---
 
 # 《当代财经》投稿（contemporary-finance-and-economics）

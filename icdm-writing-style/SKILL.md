@@ -1,5 +1,6 @@
 ---
 name: "icdm-writing-style"
+name_ar: "أسلوب كتابة ICDM"
 description: >-
   Use when drafting or revising prose for an ICDM (IEEE International Conference on Data Mining) paper - the data-regime-first register, the named-mechanism discipline, measured-scale language instead of scalability adjectives, discovery-validity sentences, triple-blind-safe self-reference, and compression into the single 10-page IEEE all-inclusive cap.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - icdm
   - style
@@ -15,10 +17,14 @@ examples:
   - Use icdm writing style for this task
   - Help me apply icdm writing style to my current project
 name_zh: "ICDM 写作规范"
+description_ar: "استخدمه عند صياغة أو مراجعة نثر ورقة ICDM (IEEE International Conference on Data Mining) - أسلوب نظام البيانات أولًا، وانضباط الآلية المسمّاة، ولغة المقياس المقيس بدل صفات قابلية التوسع، وجمل صحة الاكتشاف، والإشارة الذاتية الآمنة للتعمية الثلاثية، والضغط داخل حد 10 صفحات الشامل في IEEE."
 description_zh: "按 ICDM 审稿人偏好的语域修改论文：从数据形态而非模型家族切入，把具名的数据挖掘机理讲清楚，用实测的规模表述代替可扩展之类形容词，写出发现有效性论证，保持三盲安全的自我引用，并压进 10 页含附录的 IEEE 双栏篇幅。"
 examples_zh:
   - "帮我把 ICDM 稿件里 scalable 之类的形容词都换成实测数据"
   - "ICDM 论文开头该怎么从数据形态切入而不是从模型结构讲起？"
+examples_ar:
+  - "استخدم أسلوب كتابة ICDM لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب كتابة ICDM على مشروعي الحالي"
 ---
 
 # ICDM Writing Style

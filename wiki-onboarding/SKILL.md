@@ -1,17 +1,23 @@
 ---
 name: wiki-onboarding
+name_ar: "أدلة الإعداد والتأهيل"
 name_zh: "分层入门指南"
+description_ar: "يولّد أربعة أدلة إعداد وتأهيل مخصصة للجمهور في مجلد onboarding/ — للمساهم، وكبير المهندسين، والإداري، ومدير المنتج. يُستخدم عندما يريد المستخدم توثيق الإعداد والتأهيل لقاعدة شيفرة."
 description: Generates four audience-tailored onboarding guides in an onboarding/ folder — Contributor, Staff Engineer, Executive, and Product Manager. Use when the user wants onboarding documentation for a codebase.
 description_zh: "生成四份面向不同受众的入门指南（贡献者、资深工程师、高管、产品经理）放入 onboarding/ 目录，各得所需。要给代码库写分层 onboarding 文档时使用。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 examples:
   - "Generate onboarding guides for all audiences"
   - "Write the executive onboarding doc"
 examples_zh:
   - "给四类受众各生成一份入门指南"
   - "先写高管版的上手文档"
+examples_ar:
+  - "ولّد أدلة الإعداد والتأهيل لجميع الجماهير"
+  - "اكتب مستند الإعداد والتأهيل للإداريين"
 author: Microsoft
 version: 1.0.0
 tags:

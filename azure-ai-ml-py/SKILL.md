@@ -1,6 +1,8 @@
 ---
 name: azure-ai-ml-py
+name_ar: "Azure Machine Learning SDK v2 (Python)"
 name_zh: "Azure ML Python"
+description_ar: "Azure Machine Learning SDK v2 لـ Python. يُستخدم لمساحات ML والمهام والنماذج ومجموعات البيانات والحوسبة وخطوط الأنابيب. التشغيلات: «azure-ai-ml» و«MLClient» و«workspace» و«model registry» و«training jobs» و«datasets»."
 description: |-
   Azure Machine Learning SDK v2 for Python. Use for ML workspaces, jobs, models, datasets, compute, and pipelines.
   Triggers: "azure-ai-ml", "MLClient", "workspace", "model registry", "training jobs", "datasets".
@@ -8,12 +10,16 @@ description_zh: "Azure Machine Learning SDK v2 for Python：管理工作区、�
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 examples:
   - "Submit a training job to Azure ML"
   - "Register this model in the workspace registry"
 examples_zh:
   - "给 Azure ML 提交一个训练作业"
   - "把这个模型注册到工作区模型库"
+examples_ar:
+  - "أرسل مهمة تدريب إلى Azure ML"
+  - "سجّل هذا النموذج في سجل مساحة العمل"
 author: Microsoft
 version: 1.0.0
 tags:

@@ -1,5 +1,6 @@
 ---
 name: "acmmm-supplementary"
+name_ar: "المواد التكميلية ACM MM"
 description: >-
   Use when organizing the ACM MM (ACM Multimedia) supplementary material due after the paper deadline — deciding what belongs in the 6-8 page body versus the supplement, packaging video/audio/interactive demos that render on a reviewer's machine, keeping all assets anonymous for double-blind tracks, and pointing to code and data.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - acmmm
   - supplementary
@@ -15,10 +17,14 @@ examples:
   - Use acmmm supplementary for this task
   - Help me apply acmmm supplementary to my current project
 name_zh: "ACM MM 补充材料"
+description_ar: "يُستخدم عند تنظيم المواد التكميلية لـ ACM MM (ACM Multimedia) المستحقة بعد موعد الورقة — تقرير ما ينتمي إلى متن 6-8 صفحات مقابل الملحق، وتغليف عروض الفيديو/الصوت/التفاعل التي تُعرض على جهاز المحكم، وإبقاء كل الأصول مجهولة للمسارات مزدوجة الإخفاء، والإشارة إلى الشيفرة والبيانات."
 description_zh: "规划 ACM MM 在论文截止后单独提交的补充材料：判断哪些内容留在 6–8 页正文、哪些放进附录，打包能在审稿人机器上正常播放的视频、音频和交互演示，双盲赛道保持全部素材匿名并指向代码数据。"
 examples_zh:
   - "ACM MM 补充材料里视频该用什么格式才能让审稿人顺利播放？"
   - "帮我决定哪些实验细节放正文、哪些放补充材料"
+examples_ar:
+  - "استخدم المواد التكميلية ACM MM لهذه المهمة"
+  - "ساعدني في تطبيق المواد التكميلية ACM MM على مشروعي الحالي"
 ---
 
 # ACM MM Supplementary Material

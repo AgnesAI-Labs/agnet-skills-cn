@@ -1,5 +1,6 @@
 ---
 name: "interspeech-review-process"
+name_ar: "عملية مراجعة INTERSPEECH"
 description: >-
   Use when reasoning about how INTERSPEECH review actually works — area-based assignment inside ISCA's scientific program, multi-reviewer scoring and meta-review in the review portal, what the rebuttal can and cannot move, oral/poster allocation, ISCA best student paper selection, and reading a decision letter for next-cycle strategy.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - interspeech
   - review
@@ -16,10 +18,14 @@ examples:
   - Use interspeech review process for this task
   - Help me apply interspeech review process to my current project
 name_zh: "INTERSPEECH 审稿流程"
+description_ar: "استخدمه عند التفكير في كيفية عمل مراجعة INTERSPEECH فعليًا — التوزيع حسب المجال داخل البرنامج العلمي لـ ISCA، والتحكيم متعدد المراجعين والمراجعة التلخيصية في بوابة المراجعة، وما يمكن للرد أن يغيّره وما لا يمكنه، وتوزيع العروض الشفهية/الملصقات، واختيار أفضل ورقة طالب في ISCA، وقراءة خطاب القرار لاستراتيجية الدورة التالية."
 description_zh: "说明 INTERSPEECH 的评审机制：按科学领域分配审稿人、多位审稿人打分与领域主席 meta-review、rebuttal 能改变与不能改变的内容、口头与海报名额、ISCA 最佳学生论文评选，以及如何解读决定信。"
 examples_zh:
   - "INTERSPEECH 的 rebuttal 能影响最终录用吗，审稿流程是怎样的？"
   - "帮我解读 INTERSPEECH 的审稿意见和决定信，判断下一届要不要再投"
+examples_ar:
+  - "استخدم عملية مراجعة INTERSPEECH لهذه المهمة"
+  - "ساعدني في تطبيق عملية مراجعة INTERSPEECH على مشروعي الحالي"
 ---
 
 # INTERSPEECH Review Process

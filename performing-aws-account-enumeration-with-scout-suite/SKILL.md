@@ -1,5 +1,6 @@
 ---
 name: "performing-aws-account-enumeration-with-scout-suite"
+name_ar: "تعداد حساب AWS بـ ScoutSuite"
 description: >-
   Run the agentless, open-source ScoutSuite tool (via pip install and the `scout` CLI) against an AWS account to enumerate resources across services, identify misconfigurations, and generate an interactive HTML security report. Use when assessing an AWS account's overall security posture with read-only IAM credentials, such as during a cloud security audit or compliance review.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - aws
   - account
@@ -18,10 +20,14 @@ examples:
   - Use performing aws account enumeration with scout suite for this task
   - Help me apply performing aws account enumeration with scout suite to my current project
 name_zh: "ScoutSuite AWS 账号资源枚举"
+description_ar: "شغّل أداة ScoutSuite مفتوحة المصدر وبلا وكيل (عبر pip install و`scout` CLI) على حساب AWS لتعداد الموارد عبر الخدمات، وتحديد الإعدادات الخاطئة، وتوليد تقرير أمان HTML تفاعلي. استخدمه عند تقييم الوضع الأمني العام لحساب AWS ببيانات اعتماد IAM للقراءة فقط، مثلًا أثناء تدقيق أمن سحابي أو مراجعة امتثال."
 description_zh: "用无代理开源工具 ScoutSuite（scout CLI）以只读 IAM 凭据枚举 AWS 账号各服务资源，识别错误配置并生成交互式 HTML 安全报告，适用于云安全审计和合规审查。"
 examples_zh:
   - "用只读凭据跑 ScoutSuite 枚举我们 AWS 账号并生成 HTML 安全报告"
   - "分析 ScoutSuite 的扫描结果，列出 AWS 账号里最严重的高风险配置项"
+examples_ar:
+  - "استخدم تعداد حساب AWS بـ ScoutSuite لهذه المهمة"
+  - "ساعدني في تطبيق تعداد حساب AWS بـ ScoutSuite على مشروعي الحالي"
 ---
 
 # Performing AWS Account Enumeration with ScoutSuite

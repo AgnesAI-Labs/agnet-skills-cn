@@ -1,5 +1,6 @@
 ---
 name: "implementing-alert-fatigue-reduction"
+name_ar: "تقليل إنهاك التنبيهات"
 description: >-
   'Implements strategies to reduce SOC alert fatigue by tuning detection rules, consolidating duplicate alerts, implementing risk-based alerting, and measuring alert quality metrics to maintain analyst effectiveness and prevent critical alert dismissal. Use when SOC teams face overwhelming alert volumes, high false positive rates, or declining analyst performance. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - alert
   - fatigue
@@ -16,10 +18,14 @@ examples:
   - Use implementing alert fatigue reduction for this task
   - Help me apply implementing alert fatigue reduction to my current project
 name_zh: "SOC 告警疲劳治理"
+description_ar: "ينفذ استراتيجيات لتقليل إنهاك التنبيهات في SOC بضبط قواعد الكشف وتجميع التنبيهات المكررة وتنفيذ تنبيه قائم على المخاطر وقياس مقاييس جودة التنبيه للحفاظ على فعالية المحلل ومنع تجاهل التنبيهات الحرجة. استخدمه عندما تواجه فرق SOC أحجام تنبيهات ساحقة أو معدلات إيجابيات كاذبة عالية أو أداء محلل متراجعًا."
 description_zh: "通过调优检测规则、合并重复告警、实施基于风险的告警和度量告警质量指标来降低 SOC 告警疲劳，维持分析师效率并避免关键告警被忽略。"
 examples_zh:
   - "SOC 分析师每人每班要处理 200 多条告警，帮我梳理误报率最高的规则并设计降噪方案"
   - "给我们设计基于风险的告警排序和告警质量指标，减少无效告警"
+examples_ar:
+  - "استخدم تقليل إنهاك التنبيهات لهذه المهمة"
+  - "ساعدني في تطبيق تقليل إنهاك التنبيهات على مشروعي الحالي"
 ---
 # Implementing Alert Fatigue Reduction
 

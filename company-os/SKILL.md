@@ -1,5 +1,6 @@
 ---
 name: company-os
+name_ar: "نظام تشغيل الشركة"
 description: >-
   Use when choosing or setting up how the company runs: EOS, Scaling Up or OKRs,
   accountability chart, scorecard, meeting rhythm, quarterly rocks.
@@ -9,6 +10,7 @@ license: MIT
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
+category_name_ar: "إنتاجية المكتب"
 tags:
   - company
   - os
@@ -16,11 +18,15 @@ examples:
   - Use company os for this task
   - Help me apply company os to my current project
 name_zh: "公司运营体系设计"
+description_ar: "استخدمه عند اختيار أو إعداد طريقة إدارة الشركة: EOS أو Scaling Up أو OKRs، ومخطط المساءلة، وبطاقة الأداء، وإيقاع الاجتماعات، وصخور الربع."
 description_zh: >-
   选择或搭建公司运营体系，覆盖 EOS、Scaling Up 和 OKR 等框架，以及责任分工表、记分卡、会议节奏和季度目标等核心机制。
 examples_zh:
   - "我们团队每周都在重复讨论同样的问题，帮我设计一套 EOS 运营节奏"
   - "帮我搭建 OKR 体系，包括季度目标、周记分卡和会议安排"
+examples_ar:
+  - "استخدم نظام تشغيل الشركة لهذه المهمة"
+  - "ساعدني في تطبيق نظام تشغيل الشركة على مشروعي الحالي"
 ---
 
 # Company Operating System

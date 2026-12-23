@@ -1,5 +1,6 @@
 ---
 name: mlx-vlm
+name_ar: "MLX-VLM"
 description: >-
   Runs and fine-tunes vision language models (image, audio and video plus text)
   locally on Apple Silicon Macs with MLX, from a CLI, a Python API or an
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - mlx
   - vision
@@ -23,11 +25,15 @@ examples:
   - Use mlx vlm for this task
   - Help me apply mlx vlm to my current project
 name_zh: "MLX-VLM 视觉语言模型"
+description_ar: "يشغّل ويضبط نماذج الرؤية واللغة (صور وصوت وفيديو مع نص) محليًا على أجهزة Mac بمعالج Apple Silicon باستخدام MLX، من سطر أوامر أو Python API أو خادم متوافق مع OpenAI. استخدمه عند تثبيت mlx-vlm، أو وصف الصور أو استخراج النص منها بنموذج محلي، أو معالجة الصور دفعة واحدة، أو تقديم VLM محلي عبر HTTP، أو الضبط الدقيق بـ LoRA لنموذج رؤية، أو مقارنة VLM محلي بواجهات الرؤية السحابية."
 description_zh: >-
   在 Apple Silicon Mac 上通过 MLX 本地运行和微调视觉语言模型，支持图像、音频、视频与文本输入，提供 CLI、Python API 和 OpenAI 兼容服务，并可量化和 LoRA 微调。
 examples_zh:
   - "在 M 系列 Mac 上用 mlx-vlm 批量描述文件夹里的商品图片并导出 CSV"
   - "给本地脚本搭一个 OpenAI 兼容的视觉模型服务，离线识别发票文字"
+examples_ar:
+  - "استخدم MLX-VLM لهذه المهمة"
+  - "ساعدني في تطبيق MLX-VLM على مشروعي الحالي"
 ---
 
 # MLX-VLM — Vision Language Models on Apple Silicon

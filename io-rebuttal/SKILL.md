@@ -1,5 +1,6 @@
 ---
 name: "io-rebuttal"
+name_ar: "رد على مراجعة IO"
 description: >-
   Use when writing the response to an International Organization (IO) revise-and-resubmit. IO R&Rs come from expert IR referees whose anonymous reviews the editors return with a decision letter, and the editor adjudicates. The response must convert each reviewer on the IR theory and design without alienating the editor, keep the manuscript double-blind, and keep results and proofs re-runnable for IO's pre-final-acceptance verification. Structures the response; it does not fabricate new results.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - io
   - rebuttal
@@ -15,10 +17,14 @@ examples:
   - Use io rebuttal for this task
   - Help me apply io rebuttal to my current project
 name_zh: "《International Organization》审稿回复"
+description_ar: "استخدم عند كتابة الرد على طلب تنقيح وإعادة تقديم من International Organization (IO). تصدر طلبات IO من محكمين خبراء IR تعيد المحررون مراجعاتهم المجهولة مع خطاب القرار، ويحكم المحرر. يجب أن يحوّل الرد كل مراجع في نظرية IR وتصميمها دون تنفير المحرر، ويحفظ المخطوطة مزدوجة التعمية، ويبقي النتائج والبراهين قابلة لإعادة التشغيل لتحقق IO قبل القبول النهائي. ينظم الرد؛ ولا يلفق نتائج جديدة."
 description_zh: "撰写 International Organization 的 R&R 回复：专家 IR 审稿人的匿名意见由编辑裁决，回复需在理论和设计上逐一争取审稿人、不疏远编辑、保持双盲，并确保结果和证明可被最终录用前的核验重跑。"
 examples_zh:
   - "收到 International Organization 的 R&R，理性主义和建构主义审稿人意见相反，怎么回复？"
   - "帮我给 IO 编辑写修改说明信，把两位审稿人的修改要求逐条对应"
+examples_ar:
+  - "استخدم رد على مراجعة IO لهذه المهمة"
+  - "ساعدني في تطبيق رد على مراجعة IO على مشروعي الحالي"
 ---
 
 # R&R Rebuttal (io-rebuttal)

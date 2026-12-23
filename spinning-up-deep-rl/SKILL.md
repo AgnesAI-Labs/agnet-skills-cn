@@ -1,5 +1,6 @@
 ---
 name: spinning-up-deep-rl
+name_ar: "التعلم المعزز العميق مع Spinning Up"
 description: >-
   Learn or apply deep reinforcement learning with OpenAI Spinning Up: policy
   gradients, VPG, PPO, SAC, TD3, DDPG, TRPO. Use whenever an RL agent will not
@@ -10,6 +11,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - spinning
   - up
@@ -19,11 +21,15 @@ examples:
   - Use spinning up deep rl for this task
   - Help me apply spinning up deep rl to my current project
 name_zh: "深度强化学习"
+description_ar: "تعلّم أو طبّق التعلم المعزز العميق مع OpenAI Spinning Up: تدرجات السياسة، وVPG، وPPO، وSAC، وTD3، وDDPG، وTRPO. استخدمه كلما فشل وكيل تعلم معزز في التعلم، أو بقي التابع ثابتًا، أو سأل المستخدم كيف يعمل PPO أو SAC."
 description_zh: >-
   基于 OpenAI Spinning Up 学习与应用深度强化学习，涵盖策略梯度、VPG、PPO、SAC、TD3、DDPG、TRPO 等算法，并帮助排查智能体不学习、奖励不上升等问题。
 examples_zh:
   - "我的 PPO 智能体奖励一直不涨，帮我看看哪里出了问题"
   - "讲讲 SAC 和 TD3 的区别，以及 PPO 的策略梯度是怎么工作的"
+examples_ar:
+  - "استخدم التعلم المعزز العميق مع Spinning Up لهذه المهمة"
+  - "ساعدني في تطبيق التعلم المعزز العميق مع Spinning Up على مشروعي الحالي"
 ---
 
 # Spinning Up in Deep RL

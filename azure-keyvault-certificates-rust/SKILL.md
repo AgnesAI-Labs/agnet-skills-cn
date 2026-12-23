@@ -1,6 +1,8 @@
 ---
 name: azure-keyvault-certificates-rust
+name_ar: "Azure Key Vault Certificates (Rust)"
 name_zh: "Key Vault 证书 Rust"
+description_ar: "مكتبة Azure Key Vault Certificates لـ Rust. أنشئ شهادات X.509 وأدرها واستخدمها بما في ذلك ذاتية التوقيع والصادرة من CA. التشغيلات: «keyvault certificates rust» و«CertificateClient rust» و«create certificate rust» و«self-signed certificate rust» و«X.509 rust»."
 description: |-
   Azure Key Vault Certificates library for Rust. Create, manage, and use X.509 certificates including self-signed and CA-issued.
   Triggers: "keyvault certificates rust", "CertificateClient rust", "create certificate rust", "self-signed certificate rust", "X.509 rust".
@@ -8,12 +10,16 @@ description_zh: "Azure Key Vault Certificates Rust 库：创建和管理 X.509 �
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Create a self-signed certificate in Key Vault"
   - "Renew a CA-issued certificate from Rust"
 examples_zh:
   - "在 Key Vault 里建一个自签名证书"
   - "在 Rust 里续签 CA 证书"
+examples_ar:
+  - "أنشئ شهادة ذاتية التوقيع في Key Vault"
+  - "جدّد شهادة صادرة من CA من Rust"
 author: Microsoft
 version: 1.0.0
 tags:

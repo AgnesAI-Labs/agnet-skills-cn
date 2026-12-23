@@ -1,5 +1,6 @@
 ---
 name: "jos-reproducibility"
+name_ar: "قابلية التكرار في JOS"
 description: >-
   当你要为投向《软件学报》(Journal of Software, JOS) 的软件学科稿件建立可复现性与实验可重复保障时使用。覆盖数据/代码可用性声明、环境与依赖固定、随机性与种子控制、挖掘与大模型实验的出处锁定与输出缓存、可复现材料的目录组织与 README，以及"可根据要求提供"这类弱表述的规避，帮助你让《软件学报》(Journal of Software) 审稿人相信你的实验结果可被他人重复得到。
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jos
   - reproducibility
@@ -15,10 +17,14 @@ examples:
   - Use jos reproducibility for this task
   - Help me apply jos reproducibility to my current project
 name_zh: "《软件学报》可复现性"
+description_ar: "استخدم هذه المهارة عند بناء قابلية التكرار وضمان إعادة التجارب لمخطوطة في علوم البرمجيات مقدّمة إلى مجلة البرمجيات (Journal of Software، JOS). تغطي إفصاح توافر البيانات/الكود، وتثبيت البيئة والتبعيات، والتحكم في العشوائية والبذور، وتثبيت المصدر والتخزين المؤقت للمخرجات في تجارب التعدين والنماذج الكبيرة، وتنظيم دليل مواد التكرار وREADME، وتجنّب الصيغ الضعيفة مثل «مقدمة عند الطلب»؛ ليقنع المحكّمون بأن النتائج قابلة للإعادة."
 description_zh: "建立《软件学报》稿件的可复现性与实验可重复保障：规范数据与代码可用性声明、固定环境和依赖、控制随机种子、锁定挖掘与大模型实验的出处和数据缓存、组织可复现材料目录与 README，并避免「可根据要求提供」这类弱表述。"
 examples_zh:
   - "帮我把《软件学报》稿件的代码和数据整理成目录清晰、带 README 的可复现包"
   - "审稿人质疑我的大模型实验不可重复，帮我固定种子、出处和数据缓存并改掉弱表述"
+examples_ar:
+  - "استخدم قابلية التكرار في JOS لهذه المهمة"
+  - "ساعدني في تطبيق قابلية التكرار في JOS على مشروعي الحالي"
 ---
 
 # 《软件学报》可复现性与实验可重复 (Journal of Software Reproducibility)

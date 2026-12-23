@@ -1,5 +1,6 @@
 ---
 name: nextra
+name_ar: "Nextra"
 description: >-
   Builds documentation and content sites with Nextra, the Next.js-based static
   site generator. Use when a user asks to create docs sites, configure Nextra
@@ -10,6 +11,7 @@ license: Apache-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 tags:
   - documentation
   - next-js
@@ -20,11 +22,15 @@ examples:
   - Use nextra for this task
   - Help me apply nextra to my current project
 name_zh: "Nextra 文档站"
+description_ar: "يبني مواقع التوثيق والمحتوى بـ Nextra، مولّد المواقع الثابتة القائم على Next.js. استخدمه عندما يطلب المستخدم إنشاء مواقع توثيق، أو تهيئة سمات Nextra، أو إضافة محتوى MDX، أو إعداد البحث، أو نشر مشاريع Nextra."
 description_zh: >-
   基于 Next.js 的静态站点生成器，用 Markdown/MDX 构建文档或博客站点，自动生成侧边栏、目录、语法高亮、暗色模式、多语言和全文搜索。
 examples_zh:
   - "用 Nextra 4 搭一个带自动侧边栏和全文搜索的文档站"
   - "给现有 Nextra 项目加一个自定义主题和 MDX 组件"
+examples_ar:
+  - "استخدم Nextra لهذه المهمة"
+  - "ساعدني في تطبيق Nextra على مشروعي الحالي"
 ---
 
 # Nextra — Next.js Documentation Framework

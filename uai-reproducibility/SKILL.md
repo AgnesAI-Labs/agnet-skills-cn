@@ -1,5 +1,6 @@
 ---
 name: "uai-reproducibility"
+name_ar: "قابلية استنساخ UAI"
 description: >-
   Use when hardening reproducibility evidence for a UAI paper, including seeds, sampler convergence diagnostics, ELBO and calibration traces, dataset and hyperparameter disclosure, compute reporting, and honest code-availability statements, since UAI strongly encourages released code and data and reviews whether claims are convincingly backed.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - uai
   - reproducibility
@@ -15,10 +17,14 @@ examples:
   - Use uai reproducibility for this task
   - Help me apply uai reproducibility to my current project
 name_zh: "UAI 可复现性"
+description_ar: "يُستخدم عند تقوية أدلة قابلية الاستنساخ لورقة UAI، بما يشمل البذور وتشخيصات تقارب العيّنات وتتبّعات ELBO والمعايرة والإفصاح عن البيانات ومجموعات المعاملات الفائقة والإبلاغ عن موارد الحوسبة وبيانات توافر الشيفرة الصادقة، لأن UAI يشجّع بقوة على إتاحة الشيفرة والبيانات ويراجع ما إذا كانت الادعاءات مدعومة بإقناع."
 description_zh: "强化 UAI 论文的可复现证据：种子设置、采样器收敛诊断、ELBO 与校准曲线、数据集和超参数披露、算力报告以及诚实的代码可用性声明。UAI 强烈鼓励公开代码与数据，并由审稿人判断论断是否得到令人信服的支撑。"
 examples_zh:
   - "按 UAI 的期望帮我检查种子、采样器收敛诊断和算力报告写全了没有"
   - "帮我给 UAI 论文写一段代码和数据可用性声明，同时补上 ELBO 追踪"
+examples_ar:
+  - "استخدم قابلية استنساخ UAI لهذه المهمة"
+  - "ساعدني في تطبيق قابلية استنساخ UAI على مشروعي الحالي"
 ---
 
 # UAI Reproducibility

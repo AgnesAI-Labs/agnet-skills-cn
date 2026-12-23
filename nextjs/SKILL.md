@@ -1,5 +1,6 @@
 ---
 name: nextjs
+name_ar: "Next.js"
 description: >-
   Assists with building production-grade React applications using Next.js 16.
   Use when working with the App Router, Server Components, Server Actions, the
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - nextjs
   - react
@@ -22,11 +24,15 @@ examples:
   - Use nextjs for this task
   - Help me apply nextjs to my current project
 name_zh: "Next.js 开发"
+description_ar: "يساعد في بناء تطبيقات React إنتاجية باستخدام Next.js 16. استخدمه عند العمل مع App Router، أو Server Components، أو Server Actions، أو ملف proxy (سابقًا middleware)، أو Cache Components، أو النشر إلى Vercel أو بيئات مستضافة ذاتيًا. كلمات التشغيل: nextjs، next.js، app router، server components، server actions، use cache، proxy.ts، react framework، ssr، isr."
 description_zh: >-
   基于 Next.js 16 构建生产级 React 应用，覆盖 App Router、Server Components、Server Actions、proxy 文件、Cache Components 和 Vercel 或自托管部署。
 examples_zh:
   - "用 Next.js 16 的商品详情页做一个带缓存外壳和实时库存的页面"
   - "帮我把 Next.js 14 项目升级到 16，处理 middleware 改名和 params 异步访问"
+examples_ar:
+  - "استخدم Next.js لهذه المهمة"
+  - "ساعدني في تطبيق Next.js على مشروعي الحالي"
 ---
 
 # Next.js

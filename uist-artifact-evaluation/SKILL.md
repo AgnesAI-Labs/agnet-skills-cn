@@ -1,5 +1,6 @@
 ---
 name: "uist-artifact-evaluation"
+name_ar: "تقييم مواد UIST"
 description: >-
   Use when packaging the artifacts behind a UIST paper — code, toolkits, hardware design files, and datasets — first as anonymous review-time evidence that the system is real, then as a public release engineered for reuse, in a venue with no formal badge committee doing the checking for you.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - uist
   - artifact
@@ -16,10 +18,14 @@ examples:
   - Use uist artifact evaluation for this task
   - Help me apply uist artifact evaluation to my current project
 name_zh: "ACM UIST 产物评估"
+description_ar: "يُستخدم عند تجهيز المواد الداعمة لورقة UIST — الشيفرة ومجموعات الأدوات وملفات تصميم العتاد ومجموعات البيانات — أولاً كأدلة مجهولة الهوية وقت المراجعة تثبت أن النظام حقيقي، ثم كإصدار عام مهندَس لإعادة الاستخدام، في مؤتمر لا توجد فيه لجنة شارات رسمية تتحقق عنك."
 description_zh: "为 UIST 论文整理代码、工具包、硬件设计文件与数据集，先作为匿名评审证据证明系统真实存在，再做成便于他人复用的公开发布。UIST 没有正式的产物评审委员会，论文必须能独立成立，产物更多靠视频与文档自证。"
 examples_zh:
   - "帮我把 UIST 论文的工具包和硬件设计文件整理成匿名评审包，再准备公开版本"
   - "UIST 没有 artifact badge，我该怎么打包代码和视频才能让审稿人相信系统真的能用？"
+examples_ar:
+  - "استخدم تقييم مواد UIST لهذه المهمة"
+  - "ساعدني في تطبيق تقييم مواد UIST على مشروعي الحالي"
 ---
 
 # UIST Artifact Evaluation

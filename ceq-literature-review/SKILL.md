@@ -1,5 +1,6 @@
 ---
 name: "ceq-literature-review"
+name_ar: "مراجعة أدبيات CEQ"
 description: >-
   Use when positioning a 《经济学(季刊)》 (China Economic Quarterly, CEQ) manuscript's contribution against the literature — benchmarking the precise method/result delta versus specific field papers (English + Chinese), not piling citations. Use after the topic is set and before/alongside identification.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ceq
   - literature
@@ -16,10 +18,14 @@ examples:
   - Use ceq literature review for this task
   - Help me apply ceq literature review to my current project
 name_zh: "《经济学(季刊)》文献综述"
+description_ar: "تُستخدم عند تموضع مساهمة مخطوطة 《经济学(季刊)》(China Economic Quarterly، CEQ) مقابل الأدبيات — قياس فارق المنهج/النتيجة الدقيق مقابل أوراق ميدانية محددة (إنجليزية + صينية)، لا تكديس استشهادات. تُستخدم بعد تثبيت الموضوع وقبل/بالتوازي مع التحديد."
 description_zh: "把《经济学(季刊)》稿件的贡献放进文献脉络：对标具体的中英文领域论文，说清方法与结果上的精确增量，而不是堆砌近年国内回归；适合选题确定后、与识别策略同步进行。"
 examples_zh:
   - "帮我重写《经济学(季刊)》的文献综述，说清相对某篇顶刊论文的增量"
   - "审稿人说综述只是堆砌文献，帮我改成贡献定位式的写法"
+examples_ar:
+  - "استخدم مراجعة أدبيات CEQ لهذه المهمة"
+  - "ساعدني في تطبيق مراجعة أدبيات CEQ على مشروعي الحالي"
 ---
 
 # 文献与贡献定位（ceq-literature-review）

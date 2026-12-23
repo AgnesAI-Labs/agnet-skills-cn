@@ -1,5 +1,6 @@
 ---
 name: msgpack
+name_ar: "MessagePack"
 description: >-
   Encodes and decodes MessagePack, a compact binary serialization format that
   carries the same data types as JSON plus raw bytes and timestamps. Use when
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - serialization
   - binary
@@ -22,11 +24,15 @@ examples:
   - Use msgpack for this task
   - Help me apply msgpack to my current project
 name_zh: "MessagePack 序列化"
+description_ar: "يشفّر ويفك تشفير MessagePack، صيغة تسلسل ثنائية مدمجة تحمل أنواع البيانات نفسها التي يحملها JSON زائد البايتات الخام والطوابع الزمنية. استخدمه عندما يطلب شخص «استبدال JSON بـ MessagePack» أو «التسلسل إلى ثنائي» أو «إرسال msgpack عبر WebSocket» أو «تخزين msgpack في Redis» أو «فك تشفير تدفق msgpack» في JavaScript أو TypeScript أو Python أو Go."
 description_zh: >-
   在 JavaScript、TypeScript、Python 和 Go 中编码与解码 MessagePack 二进制格式，支持 JSON 数据类型外加原始字节、扩展类型和时间戳，适用于 WebSocket、Redis 缓存与流式传输。
 examples_zh:
   - "把 WebSocket 里的 JSON 消息换成 MessagePack 编码，TypeScript 客户端和服务端都改"
   - "在 Python 里用 msgpack 把缓存对象存进 Redis 并支持流式解码"
+examples_ar:
+  - "استخدم MessagePack لهذه المهمة"
+  - "ساعدني في تطبيق MessagePack على مشروعي الحالي"
 ---
 
 # MessagePack

@@ -1,17 +1,23 @@
 ---
 name: expo-animation
+name_ar: "حركات Expo"
 name_zh: "Expo 动画"
+description_ar: "بناء الحركات في React Native وExpo مع اتخاذ القرارات بالترتيب الذي يحدد ما إذا كانت تبدو صحيحة — هل يجب أن تتحرك، وعلى أي خيط تعمل، وأي الخصائص، زنبرك أم توقيت، وكيف تُسلّم الإيماءة، وكيف تتدهور. يكتب التنفيذ باستخدام Reanimated وGesture Handler وExpo Router وexpo-haptics. يُستخدم عند تحريك أي شيء في تطبيق Expo أو إضافة إيماءات أو أوراق أو انتقالات شاشة أو استجابة للضغط أو اهتزازات، أو إصلاح حركة متقطعة على الجهاز. لحركة الويب استخدم `animate`."
 description: "Build animations in React Native and Expo, making the decisions in the order that determines whether they feel right — should it animate, which thread it runs on, which properties, spring or timing, how the gesture hands off, how it degrades. Writes the implementation with Reanimated, Gesture Handler, Expo Router and expo-haptics. Use when animating anything in an Expo app, adding gestures, sheets, screen transitions, press feedback or haptics, or fixing motion that stutters on device. For web animation use `animate`."
 description_zh: "在 React Native 和 Expo 中做动画：按该不该动、跑在哪条线程、动哪些属性、弹簧还是时序、手势如何交接、如何降级的顺序决策，用 Reanimated、Gesture Handler、Expo Router 与 expo-haptics 实现。做动效、手势或修卡顿时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 examples:
   - "Add a spring sheet animation"
   - "Fix the stutter on this screen transition"
 examples_zh:
   - "给底部抽屉加一个弹簧动画"
   - "修一下这个页面切换的卡顿"
+examples_ar:
+  - "أضف حركة ورقة زنبركية"
+  - "أصلح التقطيع في انتقال هذه الشاشة"
 author: Expo
 version: 1.0.0
 tags:

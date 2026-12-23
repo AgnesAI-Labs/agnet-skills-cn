@@ -1,5 +1,6 @@
 ---
 name: "joe-topic-selection"
+name_ar: "اختيار الموضوع — JoE"
 description: >-
   Use when deciding whether a project is a genuine methodological contribution for the Journal of Econometrics (JoE) versus a purely applied result better placed elsewhere. Pressure-tests the idea against JoE's theory-plus-applied-methods scope before months are spent.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - joe
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use joe topic selection for this task
   - Help me apply joe topic selection to my current project
 name_zh: "《Journal of Econometrics》选题定位"
+description_ar: "استخدمها عند تقرير ما إذا كان المشروع مساهمة منهجية حقيقية لـ Journal of Econometrics (JoE) أم نتيجة تطبيقية محضة أفضل في مكان آخر. تختبر الفكرة مقابل نطاق JoE النظري والطرق التطبيقية قبل إنفاق أشهر."
 description_zh: "在投入数月前判断一个选题是否构成《Journal of Econometrics》（JoE）要求的方法论贡献，还是更适合投向领域期刊或纯理论刊，并用该刊「理论加应用方法」的范围门槛压测你的想法。"
 examples_zh:
   - "我手上有个实证发现，想知道里面能不能做出够格投 Journal of Econometrics 的方法论文"
   - "帮我对照 JoE 的选题门槛评估这个新估计量，判断该投 JoE 还是领域期刊"
+examples_ar:
+  - "استخدم اختيار الموضوع — JoE لهذه المهمة"
+  - "ساعدني في تطبيق اختيار الموضوع — JoE على مشروعي الحالي"
 ---
 
 # Methodological Topic Selection (joe-topic-selection)

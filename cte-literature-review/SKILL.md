@@ -1,5 +1,6 @@
 ---
 name: "cte-literature-review"
+name_ar: "مراجعة الأدبيات في CTE"
 description: >-
   Use when drafting or revising the literature-review section for a 《财贸经济》 manuscript, when the Chinese / English reference balance is off, or when canonical fiscal / financial / trade theory references are missing. 本技能服务于《财贸经济》(Finance & Trade Economics, CTE)。
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cte
   - literature
@@ -16,10 +18,14 @@ examples:
   - Use cte literature review for this task
   - Help me apply cte literature review to my current project
 name_zh: "《财贸经济》文献综述"
+description_ar: "استخدمه عند صياغة أو مراجعة قسم مراجعة الأدبيات لمخطوطة في 《财贸经济》، أو عندما يكون توازن المراجع الصينية/الإنجليزية غير متوازن، أو عندما تكون مراجع نظرية المالية/المصرفية/التجارة الأساسية مفقودة. هذه المهارة تخدم 《财贸经济》(Finance & Trade Economics, CTE)."
 description_zh: "撰写或修改《财贸经济》稿件的文献综述：按理论文献、财经领域实证文献、本文定位三层结构组织，要求中外文献配比合理（中文约 40%–60%、理论文献不低于 20%、近五年文献不低于 40%），同时对话国内财经权威期刊和中国制度背景，避免罗列式堆砌。"
 examples_zh:
   - "我的《财贸经济》文献综述全是英文顶刊，怎么补中文财经文献和理论根基？"
   - "帮我把按时间罗列的综述改成理论—实证—本文位置的三层对话结构"
+examples_ar:
+  - "استخدم مراجعة الأدبيات في CTE لهذه المهمة"
+  - "ساعدني في تطبيق مراجعة الأدبيات في CTE على مشروعي الحالي"
 ---
 
 # 财贸经济文献综述（cte-literature-review）

@@ -1,17 +1,23 @@
 ---
 name: django-tdd
+name_ar: "اختبار Django (TDD)"
 name_zh: "Django TDD"
+description_ar: "استراتيجيات اختبار Django مع pytest-django، ومنهجية TDD، وfactory_boy، والتزييف (mocking)، والتغطية، واختبار واجهات Django REST Framework."
 description: Django testing strategies with pytest-django, TDD methodology, factory_boy, mocking, coverage, and testing Django REST Framework APIs.
 description_zh: "Django 测试驱动开发：pytest-django、factory_boy、Mock、覆盖率与 DRF API 测试策略。写新的 Django 应用时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Write tests first for this endpoint"
   - "Set up factory_boy fixtures"
 examples_zh:
   - "先写测试再实现这个接口"
   - "用 factory_boy 配一套测试数据"
+examples_ar:
+  - "اكتب الاختبارات أولًا لنقطة النهاية هذه"
+  - "أعدّ تجهيزات factory_boy"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

@@ -1,5 +1,6 @@
 ---
 name: marketing-context
+name_ar: "سياق التسويق"
 description: >-
   Use at the start of any marketing project, or when ICP, positioning or brand
   voice are missing, before other marketing skills. Writes the shared context
@@ -10,6 +11,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - marketing
   - context
@@ -17,11 +19,15 @@ examples:
   - Use marketing context for this task
   - Help me apply marketing context to my current project
 name_zh: "营销上下文构建"
+description_ar: "استخدمه في بداية أي مشروع تسويقي، أو عندما يكون ICP أو التموضع أو نبرة العلامة مفقودًا، قبل مهارات التسويق الأخرى. يكتب ملف السياق المشترك الذي تقرأه المهارات الأخرى ويتحقق منه باستخدام context_validator.py."
 description_zh: >-
   在营销项目开始时梳理产品定位、目标受众、用户画像、痛点和品牌调性，生成所有其他营销技能共用的上下文文件并校验。
 examples_zh:
   - "开始做营销前，先根据这个仓库整理一份产品营销上下文"
   - "通过问答帮我补齐 ICP、定位和品牌语调"
+examples_ar:
+  - "استخدم سياق التسويق لهذه المهمة"
+  - "ساعدني في تطبيق سياق التسويق على مشروعي الحالي"
 ---
 
 # Marketing Context

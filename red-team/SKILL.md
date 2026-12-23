@@ -1,5 +1,6 @@
 ---
 name: red-team
+name_ar: "الفريق الأحمر"
 description: >-
   Use when planning or running an authorized red team engagement or attack path
   analysis. Plans the kill chain with engagement_planner.py: MITRE ATT&CK
@@ -10,6 +11,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - red
   - team
@@ -17,11 +19,15 @@ examples:
   - Use red team for this task
   - Help me apply red team to my current project
 name_zh: "授权红队演练"
+description_ar: "استخدمه عند التخطيط أو تشغيل مهمة فريق أحمر مصرّح بها أو تحليل مسار هجوم. يخطط سلسلة القتل باستخدام engagement_planner.py: تقنيات MITRE ATT&CK ونقاط الاختناق ومخاطر OPSEC والأصول الأكثر قيمة."
 description_zh: >-
   用于已授权的红队演练规划与攻击路径分析，借助 engagement_planner.py 规划杀伤链、MITRE ATT&CK 技术、关键卡点、OPSEC 风险与核心资产目标。
 examples_zh:
   - "帮我规划一次授权红队演练的杀伤链和关键卡点"
   - "评估这次演练的 OPSEC 风险并给 MITRE ATT&CK 技术排优先级"
+examples_ar:
+  - "استخدم الفريق الأحمر لهذه المهمة"
+  - "ساعدني في تطبيق الفريق الأحمر على مشروعي الحالي"
 ---
 
 # Red Team

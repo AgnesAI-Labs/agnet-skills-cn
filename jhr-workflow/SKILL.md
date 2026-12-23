@@ -1,5 +1,6 @@
 ---
 name: "jhr-workflow"
+name_ar: "سير العمل — JHR"
 description: >-
   Use when deciding which jhr-* sub-skill to invoke next, or when sequencing manuscript work from topic selection through rebuttal for a Journal of Human Resources (JHR) submission. Routes — it does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jhr
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use jhr workflow for this task
   - Help me apply jhr workflow to my current project
 name_zh: "《Journal of Human Resources》项目流程"
+description_ar: "استخدمها عند تقرير مهارة jhr-* الفرعية التي تستدعيها تاليًا، أو عند ترتيب عمل المخطوطة من اختيار الموضوع حتى الرد على المحكمين لتقديم إلى Journal of Human Resources (JHR). توجّه — ولا تحل محل — المهارات المتخصصة."
 description_zh: "面向《Journal of Human Resources》（JHR）投稿的路由技能：按当前阶段从选题、贡献凝练、识别、数据分析、图表、写作、复现、审稿流程、投稿到回复中推荐下一个 jhr-* 技能。"
 examples_zh:
   - "准备投 JHR，不确定现在先做识别还是先写贡献，帮我指个方向"
   - "给我一份 JHR 投稿的全流程技能导航"
+examples_ar:
+  - "استخدم سير العمل — JHR لهذه المهمة"
+  - "ساعدني في تطبيق سير العمل — JHR على مشروعي الحالي"
 ---
 
 # JHR Workflow Router (jhr-workflow)

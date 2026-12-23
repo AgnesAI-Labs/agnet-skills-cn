@@ -1,5 +1,6 @@
 ---
 name: chatwoot
+name_ar: "Chatwoot"
 description: >-
   Deploys and integrates Chatwoot, an open-source customer support platform with
   live chat and a shared multi-channel inbox. Use when a user asks to set up
@@ -11,6 +12,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - chatwoot
   - chat
@@ -21,11 +23,15 @@ examples:
   - Use chatwoot for this task
   - Help me apply chatwoot to my current project
 name_zh: "Chatwoot 客服系统部署"
+description_ar: "ينشر Chatwoot ويكامله، منصة دعم عملاء مفتوحة المصدر بدردشة مباشرة وصندوق بريد مشترك متعدد القنوات. تُستخدم عندما يطلب المستخدم إعداد دعم عملاء مفتوح المصدر، أو إضافة دردشة مباشرة بدون تكاليف SaaS، أو بناء صندوق بريد متعدد القنوات، أو نشر بديل مجاني لـ Intercom."
 description_zh: >-
   部署并集成开源客服平台 Chatwoot，支持网站实时聊天、多渠道共享收件箱、帮助中心和 AI 客服，可作为 Intercom 的自托管替代。
 examples_zh:
   - "帮我在自己的服务器上用 Docker 部署 Chatwoot 并接入网站聊天窗口"
   - "把新注册用户同步到 Chatwoot，并验证聊天组件的身份签名"
+examples_ar:
+  - "استخدم Chatwoot لهذه المهمة"
+  - "ساعدني في تطبيق Chatwoot على مشروعي الحالي"
 ---
 
 # Chatwoot

@@ -1,5 +1,6 @@
 ---
 name: "ahr-argument-development"
+name_ar: "بناء الحجة AHR"
 description: >-
   Use when turning archival findings into a sustained historical argument for The American Historical Review (AHR). The AHR rewards a clear thesis that earns its claims from evidence while remaining alert to contingency and complexity. Builds the argument and its stakes; it does not gather new sources or fabricate evidence.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ahr
   - argument
@@ -16,10 +18,14 @@ examples:
   - Use ahr argument development for this task
   - Help me apply ahr argument development to my current project
 name_zh: "《The American Historical Review》论点构建"
+description_ar: "يُستخدم عند تحويل نتائج الأرشيف إلى حجة تاريخية ممتدة لمجلة The American Historical Review (AHR). تكافئ AHR أطروحة واضحة تكسب ادعاءاتها من الأدلة مع بقائها يقظة للطارئ والتعقيد. يبني الحجة ورصيدها؛ ولا يجمع مصادر جديدة أو يختلق أدلة."
 description_zh: "帮《The American Historical Review》（AHR）稿件把档案发现转化为持续的历史论证：凝练可争议的中心论点，用一手证据支撑，同时留意历史偶然性与复杂性，避免写成只叙述发生了什么的编年史。"
 examples_zh:
   - "我有一堆档案材料但说不出论点，怎么提炼一个 AHR 级别的核心主张？"
   - "审稿人说我的稿子只是描述史实，帮我把它改写成有论点的文章"
+examples_ar:
+  - "استخدم بناء الحجة AHR لهذه المهمة"
+  - "ساعدني في تطبيق بناء الحجة AHR على مشروعي الحالي"
 ---
 
 # Argument Development (ahr-argument-development)

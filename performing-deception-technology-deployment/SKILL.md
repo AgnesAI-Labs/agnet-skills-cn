@@ -1,5 +1,6 @@
 ---
 name: "performing-deception-technology-deployment"
+name_ar: "نشر تقنية الخداع"
 description: >-
   'Deploys deception technology including honeypots, honeytokens, and decoy systems to detect attackers who have bypassed perimeter defenses, providing high-fidelity alerts with near-zero false positive rates. Use when SOC teams need early warning of lateral movement, credential abuse, or internal reconnaissance by deploying convincing traps across the network. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - deception
   - technology
@@ -16,10 +18,14 @@ examples:
   - Use performing deception technology deployment for this task
   - Help me apply performing deception technology deployment to my current project
 name_zh: "欺骗技术部署"
+description_ar: "ينشر تقنية الخداع بما فيها المصائد الرقمية وhoneytokens والأنظمة الوهمية لاكتشاف المهاجمين الذين تجاوزوا دفاعات المحيط، مع تنبيهات عالية الدقة وبمعدلات إيجابية كاذبة قريبة من الصفر. استخدمه عندما تحتاج فرق SOC إلى إنذار مبكر للحركة الجانبية أو إساءة استخدام بيانات الاعتماد أو الاستطلاع الداخلي بنشر أفخاخ مقنعة عبر الشبكة."
 description_zh: "在网络中部署蜜罐、蜜标（honeytoken）和诱饵系统，以近乎零误报的高保真告警发现绕过边界防御的攻击者，感知横向移动、凭据滥用和内部侦察行为。"
 examples_zh:
   - "帮我们在核心网段部署几台蜜罐和假凭据蜜标，用来发现横向移动"
   - "设计一套欺骗防御方案，给绕过边界设备的攻击者设诱饵"
+examples_ar:
+  - "استخدم نشر تقنية الخداع لهذه المهمة"
+  - "ساعدني في تطبيق نشر تقنية الخداع على مشروعي الحالي"
 ---
 # Performing Deception Technology Deployment
 

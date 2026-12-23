@@ -1,5 +1,6 @@
 ---
 name: "icml-supplementary"
+name_ar: "مواد ICML التكميلية"
 description: >-
   Use when deciding what ICML material belongs in the main 8-page body, same-PDF appendices, supplementary manuscript, code/data supplement, anonymous concurrent-submission PDF, or public camera-ready artifact.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - icml
   - supplementary
@@ -15,10 +17,14 @@ examples:
   - Use icml supplementary for this task
   - Help me apply icml supplementary to my current project
 name_zh: "ICML 补充材料"
+description_ar: "استخدمه عند تحديد ما تنتمي إليه مادة ICML: المتن الرئيسي ذو 8 صفحات، أم ملاحق PDF نفسه، أم مخطوطة تكميلية، أم ملحق كود/بيانات، أم PDF تقديم متزامن مجهول، أم مادة عامة للنسخة النهائية."
 description_zh: "决定 ICML 材料如何放置：哪些留在 8 页正文，哪些放同一 PDF 的附录、补充手稿、代码数据附件、匿名同期投稿 PDF 或公开的最终版产物；因为审稿人可选择是否查看补充材料，关键评估内容应留在正文。"
 examples_zh:
   - "ICML 允许同一 PDF 放无限附录，我的证明和扩展实验该怎么在正文和附录间分配？"
   - "帮我把 ICML 的代码补充包和同期投稿 PDF 整理成符合匿名要求的附件"
+examples_ar:
+  - "استخدم مواد ICML التكميلية لهذه المهمة"
+  - "ساعدني في تطبيق مواد ICML التكميلية على مشروعي الحالي"
 ---
 
 # ICML Supplementary

@@ -1,5 +1,6 @@
 ---
 name: "european-chapter-of-the-association-for-computational-linguistics"
+name_ar: "مؤتمر EACL"
 description: >-
   Use when targeting Conference of the European Chapter of the Association for Computational Linguistics (EACL) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for NLP regional flagship.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - european
   - chapter
@@ -18,10 +20,14 @@ examples:
   - Use european chapter of the association for computational linguistics for this task
   - Help me apply european chapter of the association for computational linguistics to my current project
 name_zh: "EACL 会议匹配"
+description_ar: "استخدمه عند استهداف مؤتمر الفرع الأوروبي لجمعية اللغويات الحاسوبية (EACL) أو تقرير ما إذا كانت مخطوطة في علوم الحاسوب تناسب هذه المنصة. يرمّز ملاءمة المؤتمر، والتأطير، ومعيار الأدلة، وفحوص دورة التقديم، ووضعية الرد، ومخاطر الرفض المكتبي في معالجة اللغات الطبيعية الإقليمية الرائدة."
 description_zh: "评估自然语言处理与计算语言学稿件是否匹配 EACL（欧洲 ACL 分会年会），从议题契合度、贡献框架、实验证据要求、投稿周期到审稿回复准备与编辑初筛风险给出判断。"
 examples_zh:
   - "我的 NLP 论文更适合 EACL 还是 ACL 主会？"
   - "按 EACL 的审稿口味帮我检查这篇稿件有没有初筛风险"
+examples_ar:
+  - "استخدم مؤتمر EACL لهذه المهمة"
+  - "ساعدني في تطبيق مؤتمر EACL على مشروعي الحالي"
 ---
 
 # Conference of the European Chapter of the Association for Computational Linguistics (EACL)

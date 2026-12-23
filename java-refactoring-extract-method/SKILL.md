@@ -1,17 +1,23 @@
 ---
 name: java-refactoring-extract-method
+name_ar: "إعادة هيكلة: استخراج دالة في Java"
 name_zh: "Java 提取方法重构"
+description_ar: "إعادة الهيكلة باستخدام Extract Methods في لغة Java"
 description: Refactoring using Extract Methods in Java Language
 description_zh: "用提取方法（Extract Method）手法重构 Java 代码，参考前后对照示例执行。需要拆分过长方法时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Extract method from this long function"
   - "Refactor this block into a helper method"
 examples_zh:
   - "从这个长方法里提取方法"
   - "把这段逻辑抽成一个辅助方法"
+examples_ar:
+  - "استخرج دالة من هذه الدالة الطويلة"
+  - "أعد هيكلة هذه الكتلة إلى دالة مساعدة"
 author: GitHub
 version: 1.0.0
 tags:

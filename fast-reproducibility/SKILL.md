@@ -1,5 +1,6 @@
 ---
 name: "fast-reproducibility"
+name_ar: "قابلية استنساخ FAST"
 description: >-
   Use when strengthening USENIX FAST reproducibility and open-science evidence, covering device and firmware provenance, device-state disclosure, trace availability and replay, claim-to-evidence mapping, honest degrees of reproducibility on hardware that ages and varies, and consistency between what the paper says and what the artifact contains.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - fast
   - reproducibility
@@ -15,10 +17,14 @@ examples:
   - Use fast reproducibility for this task
   - Help me apply fast reproducibility to my current project
 name_zh: "FAST 可复现性"
+description_ar: "استخدم عند تقوية أدلة قابلية الاستنساخ والعلوم المفتوحة في USENIX FAST، ويغطي مصدر الأجهزة والبرمجيات الداخلية، والكشف عن حالة الجهاز، وتوفر الآثار وإعادة تشغيلها، وربط الادعاءات بالأدلة، ودرجات الصدق لقابلية الاستنساخ على أجهزة تتقادم وتتباين، والاتساق بين ما تقوله الورقة وما يحتويه الدليل."
 description_zh: "强化 FAST 论文的可复现性与开放科学证据：记录设备与固件来源、披露设备状态、保证 trace 可得与可重放、建立主张到证据的映射，并诚实说明会老化、会波动的硬件上的可复现程度。"
 examples_zh:
   - "FAST 审稿人问别人能不能复现我的实验，我需要报告哪些设备信息？"
   - "帮我建立论文主张到实验证据的对应表，方便 artifact 评估"
+examples_ar:
+  - "استخدم قابلية استنساخ FAST لهذه المهمة"
+  - "ساعدني في تطبيق قابلية استنساخ FAST على مشروعي الحالي"
 ---
 
 # FAST Reproducibility

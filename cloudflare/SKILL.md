@@ -1,5 +1,6 @@
 ---
 name: cloudflare
+name_ar: "Cloudflare"
 description: >-
   Cloudflare is a global network that sits in front of a website or API to
   provide DNS, CDN caching, DDoS protection, TLS and WAF, and runs serverless
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - cloudflare
   - cdn
@@ -22,11 +24,15 @@ examples:
   - Use cloudflare for this task
   - Help me apply cloudflare to my current project
 name_zh: "Cloudflare 站点与网络管理"
+description_ar: "Cloudflare شبكة عالمية تجلس أمام موقع أو API لتوفير DNS وتخزين CDN المؤقت وحماية DDoS وTLS وWAF، وتشغّل كودًا بدون خادم على الحافة عبر Workers. تُستخدم هذه المهارة عندما يطلب المستخدم وضع موقع خلف Cloudflare، أو إنشاء سجلات DNS أو برمجتها، أو اختيار وضع تشفير SSL/TLS، أو إدارة Cloudflare بـ Terraform، أو نشر Worker."
 description_zh: >-
   Cloudflare 全球网络提供 DNS、CDN 缓存、DDoS 防护、TLS、WAF 和 Workers 边缘计算，本技能覆盖 DNS 记录、SSL/TLS 模式、Terraform 管理和 Worker 部署。
 examples_zh:
   - "帮我把新域名接入 Cloudflare，配好 DNS 记录和 SSL/TLS 加密模式"
   - "用 Terraform 管理 Cloudflare 的 DNS 记录和 WAF 规则"
+examples_ar:
+  - "استخدم Cloudflare لهذه المهمة"
+  - "ساعدني في تطبيق Cloudflare على مشروعي الحالي"
 ---
 
 # Cloudflare

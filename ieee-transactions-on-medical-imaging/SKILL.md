@@ -1,5 +1,6 @@
 ---
 name: "ieee-transactions-on-medical-imaging"
+name_ar: "مجلة TMI"
 description: >-
   Use when targeting IEEE Transactions on Medical Imaging (TMI) or deciding whether a medical-imaging methods manuscript fits this venue. Encodes the journal's fit, the imaging-specific-method-with-proper-validation bar, dataset and evaluation rigor, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ieee
   - transactions
@@ -17,10 +19,14 @@ examples:
   - Use ieee transactions on medical imaging for this task
   - Help me apply ieee transactions on medical imaging to my current project
 name_zh: "《IEEE Transactions on Medical Imaging》期刊匹配"
+description_ar: "استخدمه عند الاستهداف لمجلة IEEE Transactions on Medical Imaging (TMI) أو عند تحديد ما إذا كانت مخطوطة منهج تصوير طبي تناسب هذه المنصة. يرمّز ملاءمة المجلة، ومعيار المنهج الخاص بالتصوير مع التحقق المناسب، وصرامة مجموعة البيانات والتقييم، وأسلوب المجلة، وإعادة فحص التقديم الرسمي، وتقديرات الرفض المكتبي."
 description_zh: "判断医学影像方法论文是否契合 IEEE 医学成像汇刊（TMI），要求贡献具体针对医学成像并配以规范的数据集、评估指标和必要的临床验证，涵盖重建、配准、分割与量化等方向。"
 examples_zh:
   - "我的 MRI 重建网络论文投 IEEE TMI 合适吗？"
   - "按 TMI 的标准检查这篇影像分割论文的数据和临床评估"
+examples_ar:
+  - "استخدم مجلة TMI لهذه المهمة"
+  - "ساعدني في تطبيق مجلة TMI على مشروعي الحالي"
 ---
 
 # IEEE Transactions on Medical Imaging (ieee-transactions-on-medical-imaging)

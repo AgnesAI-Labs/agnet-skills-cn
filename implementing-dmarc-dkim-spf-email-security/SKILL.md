@@ -1,5 +1,6 @@
 ---
 name: "implementing-dmarc-dkim-spf-email-security"
+name_ar: "تنفيذ أمن البريد DMARC وDKIM وSPF"
 description: >-
   Configures SPF, DKIM, and DMARC DNS TXT records to authenticate outbound email, prevent domain spoofing, and enforce a rejection/quarantine policy on unauthenticated mail, including auditing a domain's current DNS state. Use when hardening a domain's email security posture or defending against phishing and spoofing attacks.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - dmarc
   - dkim
@@ -18,10 +20,14 @@ examples:
   - Use implementing dmarc dkim spf email security for this task
   - Help me apply implementing dmarc dkim spf email security to my current project
 name_zh: "SPF、DKIM 与 DMARC 邮件认证"
+description_ar: "يهيئ سجلات DNS TXT الخاصة بـ SPF وDKIM وDMARC لمصادقة البريد الصادر ومنع انتحال النطاق وفرض سياسة رفض/حجر على البريد غير الموثق، بما يشمل تدقيق الحالة الحالية لسجلات DNS للنطاق. استخدمه عند تقوية أمان البريد لنطاق أو الدفاع ضد هجمات التصيد والانتحال."
 description_zh: "配置 SPF、DKIM 和 DMARC 的 DNS TXT 记录来认证出站邮件，设定拒绝或隔离策略，同时能审计域名当前的 DNS 认证状态，用于防止域名仿冒、钓鱼和欺骗攻击。"
 examples_zh:
   - "帮我查一下我们域名的 SPF、DKIM 和 DMARC 记录现在配得对不对"
   - "给公司新域名配好三件套，并先把 DMARC 设成 p=none 观察报告"
+examples_ar:
+  - "استخدم تنفيذ أمن البريد DMARC وDKIM وSPF لهذه المهمة"
+  - "ساعدني في تطبيق تنفيذ أمن البريد DMARC وDKIM وSPF على مشروعي الحالي"
 ---
 # Implementing DMARC, DKIM, and SPF Email Security
 

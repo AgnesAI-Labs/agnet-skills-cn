@@ -1,5 +1,6 @@
 ---
 name: "fse-artifact-evaluation"
+name_ar: "تقييم آثار ESEC/FSE"
 description: >-
   Use when packaging an ESEC/FSE artifact for the ACM Artifact Review and Badging scheme (Artifacts Available, Evaluated Functional and Reusable, Results Reproduced), covering what SIGSOFT evaluators check first, DOI-issuing archives, evaluator-proof documentation, and the separate post-acceptance artifact deadline.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - fse
   - artifact
@@ -16,10 +18,14 @@ examples:
   - Use fse artifact evaluation for this task
   - Help me apply fse artifact evaluation to my current project
 name_zh: "ACM FSE 产物评估"
+description_ar: "استخدمه عند حزم أثر ESEC/FSE لمخطط مراجعة وشارات الآثار في ACM (Artifacts Available، Evaluated Functional and Reusable، Results Reproduced)، ويغطي ما يفحصه مقيّمو SIGSOFT أولًا، والأرشيفات المانحة لـ DOI، والوثائق المقاومة للاختبار، وموعد الآثار المنفصل بعد القبول."
 description_zh: "为 ESEC/FSE 论文打包 ACM Artifact Review and Badging 材料，说明 Available、Functional、Reusable、Results Reproduced 徽章要求、DOI 归档、评审文档及录用后的 artifact 截止时间。"
 examples_zh:
   - "FSE 录用后我要申请 artifact badge，需要准备哪些归档和文档？"
   - "怎么让我的 FSE artifact 同时满足评审匿名版和永久存档版的要求？"
+examples_ar:
+  - "استخدم تقييم آثار ESEC/FSE لهذه المهمة"
+  - "ساعدني في تطبيق تقييم آثار ESEC/FSE على مشروعي الحالي"
 ---
 
 # FSE Artifact Evaluation

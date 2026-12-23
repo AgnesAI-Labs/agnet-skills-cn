@@ -1,5 +1,6 @@
 ---
 name: "iccv-review-process"
+name_ar: "عملية مراجعة ICCV"
 description: >-
   Use when reasoning about ICCV's review pipeline and where authors have leverage, covering the March-to-June OpenReview timeline, the every-author-reviews contract and its 2025 desk-reject enforcement, the reviewer LLM prohibition, decision statistics at 24% acceptance, oral and Highlight tiers, and the post-decision Findings outlet.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - iccv
   - review
@@ -16,10 +18,14 @@ examples:
   - Use iccv review process for this task
   - Help me apply iccv review process to my current project
 name_zh: "ICCV 审稿流程"
+description_ar: "استخدمه عند التفكير في خط أنابيب مراجعة ICCV وأين يملك المؤلفون نفوذًا، ويغطي الجدول الزمني لـ OpenReview من مارس إلى يونيو، وعقد مراجعة كل مؤلف وإنفاذه بالرفض المكتبي في 2025، وحظر LLM للمراجعين، وإحصاءات القرارات عند قبول 24%، وطبقات الشفهي وHighlight، ومنفذ Findings بعد القرار."
 description_zh: "解读 ICCV 从三月到六月的 OpenReview 审稿流程和作者可施加影响之处：每位作者都要参与审稿的契约及其拒稿执行、审稿人禁用大模型的规定、约 24% 录用率下的决定统计、口头与 Highlight 档次及会后 Findings 去向。"
 examples_zh:
   - "ICCV 的 every-author 审稿义务缺席会怎样？我只是第四作者也要注册吗"
   - "ICCV 录用率大概 24%，我现在的稿子投过去现实吗？流程里哪些环节能争取"
+examples_ar:
+  - "استخدم عملية مراجعة ICCV لهذه المهمة"
+  - "ساعدني في تطبيق عملية مراجعة ICCV على مشروعي الحالي"
 ---
 
 # ICCV Review Process

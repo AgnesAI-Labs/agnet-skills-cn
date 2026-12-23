@@ -1,5 +1,6 @@
 ---
 name: "building-incident-timeline-with-timesketch"
+name_ar: "الخط الزمني للحوادث بـ Timesketch"
 description: >-
   Build collaborative forensic incident timelines using Timesketch to ingest, normalize, and analyze multi-source event data (including Plaso output) for attack chain reconstruction and investigation documentation. Use when reconstructing the sequence of events during an incident investigation or when multiple analysts need to jointly tag, annotate, and search a shared DFIR timeline.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - incident
   - timeline
@@ -16,10 +18,14 @@ examples:
   - Use building incident timeline with timesketch for this task
   - Help me apply building incident timeline with timesketch to my current project
 name_zh: "Timesketch 事件时间线"
+description_ar: "بناء خطوط زمنية تعاونية للطب الشرعي للحوادث باستخدام Timesketch لاستيعاب بيانات أحداث متعددة المصادر (بما فيها مخرجات Plaso) وتوحيدها وتحليلها لإعادة بناء سلسلة الهجوم وتوثيق التحقيق. تُستخدم عند إعادة بناء تسلسل الأحداث أثناء تحقيق حادث أو عندما يحتاج محللون متعددون إلى وسم خط زمني DFIR مشترك والتعليق عليه والبحث فيه بشكل جماعي."
 description_zh: "用 Timesketch 摄入并归一化多源事件数据（含 Plaso 输出），构建可协作的取证时间线，支持多名分析师共同打标签、批注、搜索并还原攻击链。"
 examples_zh:
   - "把这批 Plaso 导出和云端日志导入 Timesketch，重建这次入侵的时间线"
   - "几个分析师一起在 Timesketch 的 sketch 里标注可疑登录和横向移动事件"
+examples_ar:
+  - "استخدم الخط الزمني للحوادث بـ Timesketch لهذه المهمة"
+  - "ساعدني في تطبيق الخط الزمني للحوادث بـ Timesketch على مشروعي الحالي"
 ---
 
 # Building Incident Timeline with Timesketch

@@ -1,5 +1,6 @@
 ---
 name: "jqte-implications"
+name_ar: "دلالات السياسة العامة والعملية في JQTE"
 description: >-
   Use when writing the policy / practice implications of a 《数量经济技术经济研究》 (JQTE) manuscript — translating measurement, forecasting, or decomposition results into concrete guidance for planning, forecasting, industrial, or technology decisions. JQTE expects a substantive policy section (≥ 1000 characters, except pure-method papers) grounded in the paper's own quantitative findings.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jqte
   - implications
@@ -15,10 +17,14 @@ examples:
   - Use jqte implications for this task
   - Help me apply jqte implications to my current project
 name_zh: "《数量经济技术经济研究》实践含义"
+description_ar: "استخدم هذه المهارة عند كتابة دلالات السياسة العامة أو الممارسة لمخطوطة 《数量经济技术经济研究》 (JQTE) — ترجمة نتائج القياس أو التنبؤ أو التفكيك إلى إرشادات ملموسة لقرارات التخطيط أو التنبؤ أو الصناعة أو التقنية. تتوقع JQTE قسماً موضوعياً للسياسات (≥ 1000 حرف، باستثناء الأوراق المنهجية المحضة) مستنداً إلى النتائج الكمية للورقة نفسها."
 description_zh: "撰写《数量经济技术经济研究》稿件的政策与实践含义：把测度、预测或分解结果转成规划、预测、产业或技术决策的具体建议，本刊要求政策部分有实质篇幅（一般不少于 1000 字，体例要求 1200 字）且立足本文量化结果。"
 examples_zh:
   - "我的测度结果已经出来了，帮我写不少于 1200 字、每条都由数据支撑的政策建议"
   - "文末政策含义太空泛，帮我改成针对具体行业和决策的条款"
+examples_ar:
+  - "استخدم دلالات السياسة العامة والعملية في JQTE لهذه المهمة"
+  - "ساعدني في تطبيق دلالات السياسة العامة والعملية في JQTE على مشروعي الحالي"
 ---
 
 # 实践含义（jqte-implications）

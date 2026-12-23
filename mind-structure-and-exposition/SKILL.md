@@ -1,5 +1,6 @@
 ---
 name: "mind-structure-and-exposition"
+name_ar: "البنية والعرض في Mind"
 description: >-
   Use when organizing a Mind article so the argument unfolds in the clearest possible order within the ~8,000-word limit. The job is architecture, not prose polish — a roadmap, the right order of premises, signposting, and a conclusion that claims exactly what was earned. Structures the paper; it does not write the sentences (see mind-writing-style).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - mind
   - structure
@@ -16,10 +18,14 @@ examples:
   - Use mind structure and exposition for this task
   - Help me apply mind structure and exposition to my current project
 name_zh: "《Mind》结构与论述"
+description_ar: "استخدمه عند تنظيم مقال في Mind بحيث تتكشف الحجة بأوضح ترتيب ممكن ضمن حد 8,000 كلمة تقريبًا. المهم هو البنية لا تلميع النثر — خريطة طريق، وترتيب المقدمات الصحيح، والإشارات الإرشادية، وخاتمة تدّعي بالضبط ما أُثبت. يبني هيكل الورقة؛ ولا يكتب الجمل (راجع mind-writing-style)."
 description_zh: "在大约 8000 词的篇幅内安排 Mind 论文的论证顺序，做好路线图、前提次序、路标指引，并让结论只声称已被证明的内容；负责篇章架构，而非逐句润色。"
 examples_zh:
   - "我的 Mind 论文论点很好但读起来很乱，帮我重新安排章节顺序"
   - "帮我给这篇 8000 词的 Mind 论文写结构路线图和路标指引"
+examples_ar:
+  - "استخدم البنية والعرض في Mind لهذه المهمة"
+  - "ساعدني في تطبيق البنية والعرض في Mind على مشروعي الحالي"
 ---
 
 # Structure & Exposition (mind-structure-and-exposition)

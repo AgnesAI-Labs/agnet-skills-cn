@@ -1,5 +1,6 @@
 ---
 name: "amanthro-research-design"
+name_ar: "تصميم البحث AA"
 description: >-
   Use when defending the research design of an American Anthropologist (AA) manuscript — fieldwork and participant observation, interview and archival design for ethnographic/qualitative work, material/contextual analysis for archaeology, and appropriate lab/quantitative design for biological anthropology. AA judges each mode on its own terms with reflexivity. Strengthens the design; it does not write code or run fieldwork.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - amanthro
   - research
@@ -16,10 +18,14 @@ examples:
   - Use amanthro research design for this task
   - Help me apply amanthro research design to my current project
 name_zh: "《American Anthropologist》研究设计"
+description_ar: "يُستخدم عند الدفاع عن تصميم البحث لمخطوطة American Anthropologist (AA) — العمل الميداني والملاحظة بالمشاركة، وتصميم المقابلة والأرشيف للعمل الإثنوغرافي/النوعي، والتحليل المادي/السياقي للآثار، والتصميم المخبري/الكمي المناسب للأنثروبولوجيا البيولوجية. تحكم AA على كل نمط بمقاييسه الخاصة مع الانعكاسية. يقوّي التصميم؛ ولا يكتب الشيفرة أو ينفّذ العمل الميداني."
 description_zh: "论证 AA 稿件的研究设计：田野调查与参与观察、质性访谈与档案设计、考古学的材料与情境分析，以及生物人类学的实验室和定量设计，强调反身性与伦理，按各传统自身标准评估。"
 examples_zh:
   - "我的田野调查设计被 AA 审稿人批评不够反身，帮我补强方法论证"
   - "这篇考古学论文的器物分析设计怎么写才符合 AA 的四领域评审标准"
+examples_ar:
+  - "استخدم تصميم البحث AA لهذه المهمة"
+  - "ساعدني في تطبيق تصميم البحث AA على مشروعي الحالي"
 ---
 
 # Research Design (amanthro-research-design)

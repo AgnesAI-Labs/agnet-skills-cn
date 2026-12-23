@@ -1,5 +1,6 @@
 ---
 name: react-aria
+name_ar: "React Aria"
 description: >-
   Build accessible UI components with React Aria. Use when creating accessible
   form controls, implementing ARIA patterns, building design systems, or fixing
@@ -10,6 +11,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - react-aria
   - accessibility
@@ -20,11 +22,15 @@ examples:
   - Use react aria for this task
   - Help me apply react aria to my current project
 name_zh: "React Aria 无障碍组件"
+description_ar: "ابنِ مكونات واجهة مستخدم يمكن الوصول إليها باستخدام React Aria. استخدمها عند إنشاء عناصر تحكم نماذج يمكن الوصول إليها، أو تنفيذ أنماط ARIA، أو بناء أنظمة تصميم، أو إصلاح مشكلات إمكانية الوصول."
 description_zh: >-
   使用 React Aria 构建无障碍 React UI 组件，提供表单控件、ARIA 模式、焦点管理、键盘导航和国际化支持，可搭配自定义样式构建设计系统。
 examples_zh:
   - "用 React Aria 写一个支持键盘操作和屏幕阅读器的无障碍日期选择器"
   - "基于 react-aria-components 搭一套自定义主题的表单组件"
+examples_ar:
+  - "استخدم React Aria لهذه المهمة"
+  - "ساعدني في تطبيق React Aria على مشروعي الحالي"
 ---
 
 # React Aria

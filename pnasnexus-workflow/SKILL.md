@@ -1,5 +1,6 @@
 ---
 name: "pnasnexus-workflow"
+name_ar: "سير عمل PNAS Nexus"
 description: >-
   Use when deciding which pnasnexus-* sub-skill to invoke next, or when sequencing a manuscript from scope/significance test through reviewer rebuttal for PNAS Nexus (the fully open-access sibling journal of PNAS, published by Oxford University Press for the U.S. National Academy of Sciences). Routes — it does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - pnasnexus
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use pnasnexus workflow for this task
   - Help me apply pnasnexus workflow to my current project
 name_zh: "《PNAS Nexus》项目流程"
+description_ar: "يُستخدم عند تقرير أي مهارة فرعية pnasnexus-* تستدعيها تالياً، أو عند ترتيب مخطوطة من اختبار النطاق/الأهمية حتى رد المراجعين لـ PNAS Nexus (المجلة الشقيقة مفتوحة الوصول بالكامل لـ PNAS، تنشرها Oxford University Press لأكاديمية العلوم الوطنية الأمريكية). يوجه — ولا يستبدل — المهارات المتخصصة."
 description_zh: "PNAS Nexus 稿件的流程路由器：根据当前阶段告诉你该调用哪个 pnasnexus-* 子技能，并把从范围与意义评估、开放获取、写作、统计到审稿回复的顺序串起来。PNAS Nexus 是 PNAS 的完全开放获取姊妹刊，由牛津大学出版社代表美国国家科学院出版。"
 examples_zh:
   - "我刚开始准备 PNAS Nexus 投稿，整个流程该按什么顺序走？"
   - "PNAS Nexus 稿件已经改完一轮，下一步该用哪个技能？"
+examples_ar:
+  - "استخدم سير عمل PNAS Nexus لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل PNAS Nexus على مشروعي الحالي"
 ---
 
 # PNAS Nexus Workflow Router (pnasnexus-workflow)

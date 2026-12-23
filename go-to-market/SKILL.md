@@ -1,5 +1,6 @@
 ---
 name: go-to-market
+name_ar: "استراتيجية الوصول إلى السوق"
 description: >-
   Expert guidance for go-to-market strategy, helping product teams plan
   launches, choose distribution channels, design growth loops, define ideal
@@ -11,6 +12,7 @@ license: Apache-2.0
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - gtm
   - launch
@@ -21,11 +23,15 @@ examples:
   - Use go to market for this task
   - Help me apply go to market to my current project
 name_zh: "Go-to-Market 上市策略"
+description_ar: "إرشاد خبير لاستراتيجية الوصول إلى السوق، يساعد فرق المنتجات على تخطيط الإطلاقات واختيار قنوات التوزيع وتصميم حلقات النمو وتحديد ملف العملاء المثاليين وتنفيذ أنشطة GTM. يطبّق أطر النمو المدفوع بالمنتج (PLG) والنمو المدفوع بالمبيعات والنمو المدفوع بالمجتمع والحلقات الفيروسية."
 description_zh: >-
   为产品团队制定上市策略，包括发布规划、分发渠道选择、增长循环设计、理想客户画像定义，以及 PLG、销售驱动、社区驱动和病毒循环等增长模式。
 examples_zh:
   - "给一款新 SaaS 产品制定上市策略，选合适的渠道并定义理想客户画像。"
   - "评估我们现有的 GTM 计划，看看 ICP 够不够具体、渠道和定价是否匹配。"
+examples_ar:
+  - "استخدم استراتيجية الوصول إلى السوق لهذه المهمة"
+  - "ساعدني في تطبيق استراتيجية الوصول إلى السوق على مشروعي الحالي"
 ---
 
 # Go-to-Market — Launch, Distribute, and Grow

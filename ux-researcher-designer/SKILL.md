@@ -1,5 +1,6 @@
 ---
 name: ux-researcher-designer
+name_ar: "باحث ومصمم تجربة المستخدم"
 description: >-
   UX research: personas, journey maps, usability test plans, synthesis. Use
   whenever the user asks who their users are or why they struggle.
@@ -9,6 +10,7 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - ux
   - researcher
@@ -17,11 +19,15 @@ examples:
   - Use ux researcher designer for this task
   - Help me apply ux researcher designer to my current project
 name_zh: "UX 用户研究与设计"
+description_ar: "بحث تجربة المستخدم: الشخصيات، وخرائط الرحلة، وخطط اختبار قابلية الاستخدام، والتوليف. يُستخدم كلما سأل المستخدم من هم مستخدموه أو لماذا يواجهون صعوبات."
 description_zh: >-
   生成用户画像、绘制用户旅程图、规划可用性测试，并将研究结果综合为可执行的设计建议。
 examples_zh:
   - "根据这些调研数据帮我生成两个核心用户画像"
   - "给我们的注册流程画一张用户旅程图，标出痛点环节"
+examples_ar:
+  - "استخدم باحث ومصمم تجربة المستخدم لهذه المهمة"
+  - "ساعدني في تطبيق باحث ومصمم تجربة المستخدم على مشروعي الحالي"
 ---
 
 # UX Researcher & Designer

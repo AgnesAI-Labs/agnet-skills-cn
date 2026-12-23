@@ -1,5 +1,6 @@
 ---
 name: python-type-safety
+name_ar: "أمان الأنواع في Python"
 description: >-
   Python type safety with type hints, generics, protocols, and strict type
   checking. Use when adding type annotations, implementing generic classes,
@@ -10,6 +11,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - python
   - type
@@ -18,11 +20,15 @@ examples:
   - Use python type safety for this task
   - Help me apply python type safety to my current project
 name_zh: "Python 类型安全"
+description_ar: "أمان الأنواع في Python باستخدام تلميحات الأنواع والأجناس والبروتوكولات والتحقق الصارم من الأنواع. استخدمها عند إضافة تعليقات الأنواع أو تنفيذ فئات عامة أو تعريف واجهات هيكلية أو إعداد mypy/pyright."
 description_zh: >-
   利用类型注解、泛型、Protocol 和类型收窄提升 Python 代码的类型安全，涵盖 mypy/pyright 严格检查配置以及结构化接口定义。
 examples_zh:
   - "给这个库的公共 API 加上类型注解和泛型，并配置 mypy 严格模式"
   - "帮我用 Protocol 定义一个结构化接口，替代这个基类"
+examples_ar:
+  - "استخدم أمان الأنواع في Python لهذه المهمة"
+  - "ساعدني في تطبيق أمان الأنواع في Python على مشروعي الحالي"
 ---
 
 # Python Type Safety

@@ -1,5 +1,6 @@
 ---
 name: "analyzing-ethereum-smart-contract-vulnerabilities"
+name_ar: "تحليل ثغرات عقود Ethereum الذكية"
 description: >-
   Perform static and symbolic analysis of Solidity smart contracts using Slither and Mythril to detect reentrancy, integer overflow, access control, and other vulnerability classes before deployment to Ethereum mainnet.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - ethereum
   - smart
@@ -17,10 +19,14 @@ examples:
   - Use analyzing ethereum smart contract vulnerabilities for this task
   - Help me apply analyzing ethereum smart contract vulnerabilities to my current project
 name_zh: "以太坊智能合约漏洞分析"
+description_ar: "ينفّذ تحليلًا ساكنًا ورمزيًا لعقود Solidity الذكية باستخدام Slither وMythril لكشف إعادة الدخول (reentrancy)، وطفح الأعداد الصحيحة، والتحكم في الوصول، وفئات ثغرات أخرى قبل النشر على شبكة Ethereum الرئيسية."
 description_zh: "用 Slither 和 Mythril 对 Solidity 智能合约做静态与符号执行分析，发现重入、整数溢出、访问控制缺陷等漏洞，并在部署到以太坊主网前分诊定级、生成审计报告。"
 examples_zh:
   - "部署前用 Slither 和 Mythril 扫一下这个 Solidity 合约的重入和溢出问题"
   - "分析这个以太坊合约的访问控制漏洞，并按严重程度输出审计报告"
+examples_ar:
+  - "استخدم تحليل ثغرات عقود Ethereum الذكية لهذه المهمة"
+  - "ساعدني في تطبيق تحليل ثغرات عقود Ethereum الذكية على مشروعي الحالي"
 ---
 
 # Analyzing Ethereum Smart Contract Vulnerabilities

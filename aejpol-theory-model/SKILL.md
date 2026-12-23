@@ -1,5 +1,6 @@
 ---
 name: "aejpol-theory-model"
+name_ar: "النموذج النظري AEJ: Policy"
 description: >-
   Use when an AEJ: Economic Policy manuscript needs a framework that maps reduced-form estimates into a welfare, cost-benefit, or distributional policy object — sufficient statistics, MVPF, optimal-policy, or a small applied model. Builds the estimate-to-welfare bridge and states its assumptions; it does not run the empirical estimation or write the prose.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - aejpol
   - theory
@@ -16,10 +18,14 @@ examples:
   - Use aejpol theory model for this task
   - Help me apply aejpol theory model to my current project
 name_zh: "《American Economic Journal: Economic Policy》福利模型"
+description_ar: "يُستخدم عندما تحتاج مخطوطة AEJ: Economic Policy إلى إطار يربط التقديرات المختصرة بكائن سياساتي للرفاهية أو تحليل التكلفة–العائد أو التوزيع — إحصاءات كافية، أو MVPF، أو سياسة مثلى، أو نموذج تطبيقي صغير. يبني الجسر من التقدير إلى الرفاهية ويذكر افتراضاته؛ ولا ينفّذ التقدير التجريبي أو يكتب النثر."
 description_zh: "在《American Economic Journal: Economic Policy》（AEJ: Economic Policy）稿件中搭建从简约式估计到福利、成本收益或分配效应的桥梁：充分统计量、MVPF、最优政策或小型应用模型，并明确假设，让政策解读有据可依。"
 examples_zh:
   - "我有一个可信的处理效应，但不知道怎么推出福利含义，该用 MVPF 还是成本收益框架？"
   - "审稿人说福利结论是拍脑袋的，帮我补一个透明的最简福利模型"
+examples_ar:
+  - "استخدم النموذج النظري AEJ: Policy لهذه المهمة"
+  - "ساعدني في تطبيق النموذج النظري AEJ: Policy على مشروعي الحالي"
 ---
 
 # Theory / Welfare Model — Estimate-to-Policy Bridge (aejpol-theory-model)

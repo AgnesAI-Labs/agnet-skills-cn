@@ -1,5 +1,6 @@
 ---
 name: "aerj-review-process"
+name_ar: "عملية مراجعة AERJ"
 description: >-
   Use to understand how an American Educational Research Journal (AERJ) manuscript will be judged — masked/double-anonymous peer review, desk screening, integrated-journal fit, and decision categories. Sets expectations and informs strategy; it does not contact editors or reviewers.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - aerj
   - review
@@ -16,10 +18,14 @@ examples:
   - Use aerj review process for this task
   - Help me apply aerj review process to my current project
 name_zh: "《American Educational Research Journal》审稿流程"
+description_ar: "يُستخدم لفهم كيفية الحكم على مخطوطة American Educational Research Journal (AERJ) — مراجعة أقران مجهولة/مزدوجة الإخفاء، وفحص مكتبي، وملاءمة المجلة المتكاملة، وفئات القرار. يضع التوقعات ويوجّه الاستراتيجية؛ ولا يتواصل مع المحررين أو المحكمين."
 description_zh: "说明《American Educational Research Journal》（AERJ）如何评判稿件：匿名/双盲评审、初审筛选、整合后全领域期刊的契合度以及决定类别，帮助作者预判退稿原因、理解 R&R 信号并规划投稿策略。"
 examples_zh:
   - "AERJ 为什么把我的稿子直接拒了？帮我理解它的初审和匿名评审流程"
   - "收到 AERJ 的 R&R，这个决定意味着录用概率有多大？"
+examples_ar:
+  - "استخدم عملية مراجعة AERJ لهذه المهمة"
+  - "ساعدني في تطبيق عملية مراجعة AERJ على مشروعي الحالي"
 ---
 
 # Review Process (aerj-review-process)

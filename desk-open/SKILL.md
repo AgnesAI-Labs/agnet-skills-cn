@@ -1,17 +1,23 @@
 ---
 name: desk-open
+name_ar: "فتح مكتب"
 name_zh: "开新工作台"
+description_ar: "أنشئ مكتبًا جديدًا في ورشة العمل وافتحه. يهيّئ بنية المجلدات والدفتر الأولي وهوية المكتب كي تجد الجلسة التالية التي تجلس أثره."
 description: Create and open a new desk in the workshop. Sets up the folder structure, initial journal, and desk identity so the next session that sits down finds the trail.
 description_zh: "在工作坊里创建并打开一个新工作台：建立目录结构、初始日志与台位标识，让下一个接手的会话能找到线索。想开启一条新工作流时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Open a new desk for this workstream"
   - "Set up the desk structure"
 examples_zh:
   - "为这条工作流开一个新工作台"
   - "把工作台的结构搭好"
+examples_ar:
+  - "افتح مكتبًا جديدًا لمسار العمل هذا"
+  - "أعدّ بنية المكتب"
 author: GitHub
 version: 1.0.0
 tags:

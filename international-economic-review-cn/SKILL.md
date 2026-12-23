@@ -1,5 +1,6 @@
 ---
 name: "international-economic-review-cn"
+name_ar: "مجلة «المراجعة الاقتصادية الدولية» (الصين)"
 description: >-
   Use when targeting 《国际经济评论》(International Economic Review — 中国社会科学院主管、世界经济与政治研究所主办的双月刊, 1993 创刊, CN 11-3799/F) or deciding whether a theory/policy-oriented international-economics manuscript fits this venue. Encodes the journal's review-essay 定位, 顺序编码制 house style, official re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - international
   - economic
@@ -17,10 +19,14 @@ examples:
   - Use international economic review cn for this task
   - Help me apply international economic review cn to my current project
 name_zh: "《国际经济评论》投稿定位"
+description_ar: "استخدمه عند الاستهداف في مجلة «المراجعة الاقتصادية الدولية» (International Economic Review — مجلة تصدر كل شهرين تشرف عليها الأكاديمية الصينية للعلوم الاجتماعية وتصدرها أكاديمية الاقتصاد العالمي والسياسة، تأسست 1993، CN 11-3799/F) أو عند تقرير مدى ملاءمة مخطوطة في الاقتصاد الدولي ذات توجه نظري/سياسات لهذه المنصة. يرمّز صيغة مراجعة المقالات (review-essay) للمجلة وأسلوبها الداخلي للترقيم التسلسلي وإعادة التحقق الرسمي واستدلالات الرفض الأولي."
 description_zh: "为中国社科院世界经济与政治研究所主办的《国际经济评论》投稿做定位：该双月刊偏重国际经济格局、全球治理与开放政策的评论型和理论政策分析，核对顺序编码制体例与官方投稿要求并提示桌拒风险。"
 examples_zh:
   - "我的国际经贸格局评论文章适合投《国际经济评论》吗？"
   - "帮我把这篇开放经济政策稿改成《国际经济评论》的评论型叙事"
+examples_ar:
+  - "استخدم مجلة «المراجعة الاقتصادية الدولية» (الصين) لهذه المهمة"
+  - "ساعدني في تطبيق مجلة «المراجعة الاقتصادية الدولية» (الصين) على مشروعي الحالي"
 ---
 
 # 《国际经济评论》投稿（international-economic-review-cn）

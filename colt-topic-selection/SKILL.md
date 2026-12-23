@@ -1,5 +1,6 @@
 ---
 name: "colt-topic-selection"
+name_ar: "اختيار موضوع COLT"
 description: >-
   Use when deciding whether a result is COLT-shaped (Conference on Learning Theory) — a theorem-first learning-theory contribution — versus better routed to ALT, STOC/FOCS, NeurIPS/ICML/AISTATS, JMLR, or a statistics journal, and whether the right vehicle is a full paper or a COLT open-problem piece.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - colt
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use colt topic selection for this task
   - Help me apply colt topic selection to my current project
 name_zh: "COLT 选题定位"
+description_ar: "استخدمه عند تقرير ما إذا كانت نتيجة ذات شكل COLT (Conference on Learning Theory) — مساهمة نظرية تعلم تقدم المبرهنة أولاً — أم الأفضل توجيهها إلى ALT أو STOC/FOCS أو NeurIPS/ICML/AISTATS أو JMLR أو مجلة إحصائية، وما إذا كانت الوسيلة الصحيحة ورقة كاملة أم قطعة مسألة مفتوحة في COLT."
 description_zh: "判断一项结果是否 COLT 形状的理论贡献：要求头条结论是数学定理（速率、分离、刻画、硬度或算法保证），并比较 COLT 与 ALT、STOC/FOCS、NeurIPS/ICML、JMLR 或统计期刊，以及全文与 open problem 的选择。"
 examples_zh:
   - "我这个结果是定理驱动但偏经验，帮我判断投 COLT 还是 ICML"
   - "帮我用 COLT 的三问测试评估这个学习理论结果适不适合投"
+examples_ar:
+  - "استخدم اختيار موضوع COLT لهذه المهمة"
+  - "ساعدني في تطبيق اختيار موضوع COLT على مشروعي الحالي"
 ---
 
 # COLT Topic Selection

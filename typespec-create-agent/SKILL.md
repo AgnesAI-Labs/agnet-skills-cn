@@ -1,17 +1,23 @@
 ---
 name: typespec-create-agent
+name_ar: "إنشاء وكيل بـ TypeSpec"
 name_zh: "TypeSpec 声明式智能体"
+description_ar: "أنشئ وكيلاً تعريفيّاً (declarative agent) كاملاً بـ TypeSpec يتضمن التعليمات والقدرات ومحفّزات المحادثة لـ Microsoft 365 Copilot."
 description: Generate a complete TypeSpec declarative agent with instructions, capabilities, and conversation starters for Microsoft 365 Copilot
 description_zh: "用 TypeSpec 生成面向 M365 Copilot 的完整声明式智能体：指令、能力与对话开场白，产出 main.tsp。要用 TypeSpec 建声明式智能体时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Create a declarative agent with TypeSpec"
   - "Add conversation starters to our agent"
 examples_zh:
   - "用 TypeSpec 建一个声明式智能体"
   - "给智能体加上对话开场白"
+examples_ar:
+  - "أنشئ وكيلاً تعريفياً باستخدام TypeSpec"
+  - "أضف محفّزات محادثة إلى وكيلنا"
 author: GitHub
 version: 1.0.0
 tags:

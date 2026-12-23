@@ -1,5 +1,6 @@
 ---
 name: "issta-camera-ready"
+name_ar: "النسخة النهائية لـ ISSTA"
 description: >-
   Use when preparing an accepted ISSTA paper for the PACMSE (ACM Digital Library) camera-ready, covering de-anonymization, the final ACM acmsmall layout without the review/anonymous options, ACM rights forms, the ACM OPEN/APC step and DOI, metadata and CCS concepts, the artifact DOI and badge display, and the registration and presentation requirements.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - issta
   - camera
@@ -16,10 +18,14 @@ examples:
   - Use issta camera ready for this task
   - Help me apply issta camera ready to my current project
 name_zh: "ISSTA 最终版准备"
+description_ar: "يُستخدم عند إعداد ورقة ISSTA مقبولة لنسخة PACMSE النهائية (ACM Digital Library)، بما يغطي إزالة التعمية، وتنسيق ACM acmsmall النهائي دون خيارات المراجعة/التعمية، ونماذج حقوق ACM، وخطوة ACM OPEN/APC وDOI، والبيانات الوصفية ومفاهيم CCS، وDOI المنتج وعرض الشارة، ومتطلبات التسجيل والعرض."
 description_zh: "准备录用的 ISSTA 论文在 PACMSE 的最终版：完成去匿名，套用不含评审选项的 ACM acmsmall 版式，填写 ACM 版权表并走 ACM OPEN 或 APC 流程拿 DOI，补齐元数据、CCS 概念和产物 DOI 与徽章展示，同时满足注册与报告要求。"
 examples_zh:
   - "ISSTA 论文录用了，帮我把匿名稿改成 acmsmall 最终版并核对版权流程"
   - "最终版要展示产物徽章和 DOI，帮我检查 ACM 元数据里都填了没"
+examples_ar:
+  - "استخدم النسخة النهائية لـ ISSTA لهذه المهمة"
+  - "ساعدني في تطبيق النسخة النهائية لـ ISSTA على مشروعي الحالي"
 ---
 
 # ISSTA Camera Ready

@@ -1,5 +1,6 @@
 ---
 name: fastmcp
+name_ar: "بناء خوادم MCP بـ FastMCP"
 description: >-
   FastMCP is a Python framework for building Model Context Protocol (MCP)
   servers and clients: a decorated Python function becomes a tool, resource or
@@ -16,6 +17,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - fastmcp
   - mcp
@@ -26,11 +28,15 @@ examples:
   - Use fastmcp for this task
   - Help me apply fastmcp to my current project
 name_zh: "FastMCP 服务开发"
+description_ar: "FastMCP إطار بايثون لبناء خوادم وعملاء Model Context Protocol (MCP): دالة بايثون مزخرفة تصبح أداة أو مورداً أو موجه طلب يستطيع وكيل ذكاء اصطناعي استدعاءه، مع مخطط يُولَّد من تلميحات الأنواع. استخدم عندما يُطلب \"build an MCP server in Python\" أو \"create a FastMCP server\" أو \"expose this function to Claude as a tool\" أو \"turn our OpenAPI spec into MCP tools\" أو \"test my MCP server\" أو \"call an MCP server from Python\" أو \"install my server into Claude Code or Cursor\". يغطي الأدوات والموارد والموجهات، ونقل stdio وHTTP، وfastmcp CLI، والاختبارات في الذاكرة، ومصادقة الرموز، والتوليد من OpenAPI."
 description_zh: >-
   使用 FastMCP 框架构建 MCP 服务器和客户端，把 Python 函数暴露为 AI 智能体可调用的工具、资源或提示词，支持 stdio、HTTP 传输和 OpenAPI 生成。
 examples_zh:
   - "用 FastMCP 写一个 MCP 服务器，把仓库库存查询函数暴露成工具"
   - "把这个 REST API 的只读接口转成 MCP 工具，并安装到 Claude Code 里"
+examples_ar:
+  - "استخدم بناء خوادم MCP بـ FastMCP لهذه المهمة"
+  - "ساعدني في تطبيق بناء خوادم MCP بـ FastMCP على مشروعي الحالي"
 ---
 
 # FastMCP — Build MCP servers and clients in Python

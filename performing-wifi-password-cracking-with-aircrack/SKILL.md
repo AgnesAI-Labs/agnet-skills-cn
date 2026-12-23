@@ -1,5 +1,6 @@
 ---
 name: "performing-wifi-password-cracking-with-aircrack"
+name_ar: "تخمين كلمات مرور WiFi بـ aircrack"
 description: >-
   'Captures WPA/WPA2 handshakes and performs offline password cracking using aircrack-ng, hashcat, and dictionary attacks during authorized wireless security assessments to evaluate passphrase strength and wireless network security posture. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - wifi
   - password
@@ -17,10 +19,14 @@ examples:
   - Use performing wifi password cracking with aircrack for this task
   - Help me apply performing wifi password cracking with aircrack to my current project
 name_zh: "Aircrack-ng WiFi 密码破解"
+description_ar: "يلتقط مصافحات WPA/WPA2 وينفّذ تخمين كلمات المرور دون اتصال باستخدام aircrack-ng وhashcat وهجمات القواميس أثناء تقييمات أمان لاسلكي مصرّح بها لتقييم قوة عبارة المرور والوضع الأمني للشبكة اللاسلكية."
 description_zh: "在授权无线评估中捕获 WPA/WPA2 四次握手或 PMKID，用 aircrack-ng、hashcat 配合字典离线破解密码，检验无线口令强度和 WPA/WPA3 配置是否可靠。"
 examples_zh:
   - "在测试环境用 aircrack-ng 抓一个 WPA2 握手然后用 rockyou 字典跑一下"
   - "帮我用 hcxdumptool 抓 PMKID 再用 hashcat 验证这个 WiFi 密码强度"
+examples_ar:
+  - "استخدم تخمين كلمات مرور WiFi بـ aircrack لهذه المهمة"
+  - "ساعدني في تطبيق تخمين كلمات مرور WiFi بـ aircrack على مشروعي الحالي"
 ---
 # Performing WiFi Password Cracking with Aircrack-ng
 

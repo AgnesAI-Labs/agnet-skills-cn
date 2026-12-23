@@ -1,5 +1,6 @@
 ---
 name: azure-cloud-architect
+name_ar: "مهندس سحابة Azure"
 description: >-
   Use when designing or costing an Azure architecture (AKS, App Service,
   Functions, Cosmos DB, Bicep or ARM, Azure DevOps, migration to Azure). Designs
@@ -11,6 +12,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - azure
   - cloud
@@ -19,11 +21,15 @@ examples:
   - Use azure cloud architect for this task
   - Help me apply azure cloud architect to my current project
 name_zh: "Azure 架构设计"
+description_ar: "يُستخدم عند تصميم أو تقدير تكلفة بنية Azure (AKS وApp Service وFunctions وCosmos DB وBicep أو ARM وAzure DevOps والترحيل إلى Azure). يصممها بـ architecture_designer.py ويولّد Bicep بـ bicep_generator.py ويجد الوفورات بـ cost_optimizer.py."
 description_zh: >-
   设计和估算 Azure 架构成本，覆盖 AKS、App Service、Functions、Cosmos DB 等方案，生成 Bicep 基础设施代码并给出成本优化建议。
 examples_zh:
   - "帮我为创业公司设计一个基于 AKS 的微服务架构并估算成本"
   - "根据需求推荐 Azure 架构模式并生成对应的 Bicep 模板"
+examples_ar:
+  - "استخدم مهندس سحابة Azure لهذه المهمة"
+  - "ساعدني في تطبيق مهندس سحابة Azure على مشروعي الحالي"
 ---
 
 # Azure Cloud Architect

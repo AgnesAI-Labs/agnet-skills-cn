@@ -1,5 +1,6 @@
 ---
 name: "jms-submission"
+name_ar: "التقديم — JMS"
 description: >-
   Use when running the final pre-submission preflight for a Journal of Management Studies (JMS) manuscript via the Wiley ScholarOne portal — anonymisation for double-blind review, Harvard referencing, the inclusive word count, article type, and the anonymous title page. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jms
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use jms submission for this task
   - Help me apply jms submission to my current project
 name_zh: "《Journal of Management Studies》投稿检查"
+description_ar: "استخدمها عند إجراء الفحص النهائي قبل التقديم لمخطوطة Journal of Management Studies (JMS) عبر بوابة Wiley ScholarOne — الإخفاء للمراجعة مزدوجة التعمية، ومراجع Harvard، وعدد الكلمات الشامل، ونوع المقال، وصفحة العنوان المجهولة. فحوصات نهائية؛ ولا تصوغ المحتوى."
 description_zh: "在通过 Wiley ScholarOne 提交《Journal of Management Studies》（JMS）稿件前做预检：双盲匿名、Harvard 引用格式、计入上限的字数、文章类型选择以及独立的匿名标题页。"
 examples_zh:
   - "明天投 JMS，帮我检查双盲匿名、Harvard 引用和匿名标题页"
   - "JMS 的字数限制包括哪些部分，摘要和参考文献算不算在内？"
+examples_ar:
+  - "استخدم التقديم — JMS لهذه المهمة"
+  - "ساعدني في تطبيق التقديم — JMS على مشروعي الحالي"
 ---
 
 # Submission Preflight (jms-submission)

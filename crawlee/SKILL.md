@@ -1,5 +1,6 @@
 ---
 name: crawlee
+name_ar: "Crawlee"
 description: >-
   Build reliable web scrapers and crawlers with Crawlee — Apify's open-source
   framework for structured web scraping. Use when someone asks to "scrape a
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - scraping
   - crawling
@@ -23,11 +25,15 @@ examples:
   - Use crawlee for this task
   - Help me apply crawlee to my current project
 name_zh: "Crawlee 网页爬虫框架"
+description_ar: "ابنِ كاشطات وزواحف ويب موثوقة باستخدام Crawlee — إطار Apify مفتوح المصدر للكشط المنظم للويب. استخدمه عندما يطلب أحد «اكشط موقعاً»، «ابنِ زاحفاً»، «Crawlee»، «كشط ويب على نطاق واسع»، «اكشط صفحات معروضة بـ JavaScript»، «ازحف باستخدام Playwright/Puppeteer»، أو «استخرج بيانات من المواقع بموثوقية». يغطي زحف HTTP، وزحف المتصفح، وقوائم الطلبات، وتدوير الوكلاء، وتصدير البيانات."
 description_zh: >-
   用 Apify 开源的 Crawlee 构建可靠的网页爬虫，支持 HTTP 抓取与 Playwright/Puppeteer 浏览器抓取、请求队列、代理轮换、重试和数据集导出，可扩展到百万级 URL。
 examples_zh:
   - "用 Crawlee 写一个爬虫，抓取这个电商网站的商品名称和价格并导出 CSV"
   - "帮我搭一个监控竞品价格的爬虫，用代理轮换处理 JavaScript 渲染的页面"
+examples_ar:
+  - "استخدم Crawlee لهذه المهمة"
+  - "ساعدني في تطبيق Crawlee على مشروعي الحالي"
 ---
 
 # Crawlee

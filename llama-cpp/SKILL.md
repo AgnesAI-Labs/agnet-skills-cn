@@ -1,5 +1,6 @@
 ---
 name: llama-cpp
+name_ar: "تشغيل النماذج المحلية بـ llama.cpp"
 description: >-
   Runs LLM inference on CPU, Apple Silicon, and consumer GPUs without NVIDIA
   hardware. Use for edge deployment, M1/M2/M3 Macs, AMD/Intel GPUs, or when CUDA
@@ -11,6 +12,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - inference serving
   - llama.cpp
@@ -22,11 +24,15 @@ examples:
   - Use llama cpp for this task
   - Help me apply llama cpp to my current project
 name_zh: "llama.cpp 本地推理"
+description_ar: "يشغّل استدلال LLM على المعالج وApple Silicon ووحدات معالجة الرسومات الاستهلاكية دون عتاد NVIDIA. استخدمه للنشر على الحافة أو أجهزة Mac ‏M1/M2/M3 أو وحدات AMD/Intel أو عندما تكون CUDA غير متاحة. يدعم تكميم GGUF من 1.5 إلى 8 بت لتقليل الذاكرة وتسريع 4-10 أضعاف مقارنة بـ PyTorch على المعالج."
 description_zh: >-
   在没有 NVIDIA 硬件的 CPU、Apple Silicon 和消费级 GPU 上运行大模型推理，支持 GGUF 量化（1.5 到 8 位）以降低内存占用并提速，适合边缘部署、Mac 和 AMD/Intel 显卡场景。
 examples_zh:
   - "在 M3 Mac 上用 llama.cpp 跑量化后的 Qwen 模型，并开一个本地服务"
   - "没有 CUDA 的 AMD 显卡怎么用 llama.cpp 做推理加速？"
+examples_ar:
+  - "استخدم تشغيل النماذج المحلية بـ llama.cpp لهذه المهمة"
+  - "ساعدني في تطبيق تشغيل النماذج المحلية بـ llama.cpp على مشروعي الحالي"
 ---
 
 # llama.cpp

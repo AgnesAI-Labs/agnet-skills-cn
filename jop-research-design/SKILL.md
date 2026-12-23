@@ -1,5 +1,6 @@
 ---
 name: "jop-research-design"
+name_ar: "تصميم البحث في JOP"
 description: >-
   Use when defending the research design of a The Journal of Politics (JOP) manuscript — causal identification for quantitative work, experimental and survey-experimental design, formal-empirical linkage, or case selection and process tracing for qualitative work. JOP is methodologically diverse and makes acceptance contingent on replicability, so design with reproducibility in mind. Strengthens the design; it does not write code.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jop
   - research
@@ -16,10 +18,14 @@ examples:
   - Use jop research design for this task
   - Help me apply jop research design to my current project
 name_zh: "《The Journal of Politics》研究设计"
+description_ar: "استخدم هذه المهارة عند الدفاع عن تصميم البحث لمخطوطة في مجلة السياسة (The Journal of Politics، JOP) — التحديد السببي للعمل الكمي، والتصميم التجريبي وتجريبي المسح، والربط بين الشكلي والتجريبي، أو اختيار الحالات وتتبع العمليات للعمل النوعي. JOP متنوعة منهجياً وتجعل القبول مشروطاً بقابلية التكرار، فصمّم مع مراعاة قابلية التكرار. تقوّي التصميم ولا تكتب الكود."
 description_zh: "为《The Journal of Politics》（JOP）稿件加固研究设计：定量工作的因果识别、实验与调查实验设计、形式模型与实证的衔接，或定性研究的案例选择与过程追踪，同时考虑可复现核查要求。"
 examples_zh:
   - "审稿人质疑我的 JOP 论文因果识别，帮我加固 DID 和稳健性设计"
   - "我的 JOP 研究是定性案例，帮我论证案例选择与过程追踪能撑住因果推断"
+examples_ar:
+  - "استخدم تصميم البحث في JOP لهذه المهمة"
+  - "ساعدني في تطبيق تصميم البحث في JOP على مشروعي الحالي"
 ---
 
 # Research Design (jop-research-design)

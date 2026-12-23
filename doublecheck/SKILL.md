@@ -1,17 +1,23 @@
 ---
 name: doublecheck
+name_ar: "التحقق المزدوج"
 name_zh: "AI 输出核验"
+description_ar: "خط أنابيب تحقق ثلاثي الطبقات لمخرجات AI. يستخرج الادعاءات القابلة للتحقق، ويجد مصادر داعمة أو معارضة عبر البحث على الويب، ويجري مراجعة خصومية لأنماط الهلوسة، وينتج تقرير تحقق منظمًا بروابط المصادر للمراجعة البشرية."
 description: Three-layer verification pipeline for AI output. Extracts verifiable claims, finds supporting or contradicting sources via web search, runs adversarial review for hallucination patterns, and produces a structured verification report with source links for human review.
 description_zh: "对 AI 输出跑三层核验流水线：抽取可验证的论断、经网络搜索找支持或反驳的来源、以对抗方式审查幻觉迹象，产出带来源链接的结构化核验报告。对 AI 结论不放心时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Verify the claims in this AI answer"
   - "Doublecheck these numbers with sources"
 examples_zh:
   - "核验一下这个 AI 回答里的说法"
   - "带来源地复核这些数字"
+examples_ar:
+  - "تحقق من الادعاءات في إجابة AI هذه"
+  - "تحقق من هذه الأرقام بالمصادر"
 author: GitHub
 version: 1.0.0
 tags:

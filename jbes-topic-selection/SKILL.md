@@ -1,5 +1,6 @@
 ---
 name: "jbes-topic-selection"
+name_ar: "اختيار الموضوع — JBES"
 description: >-
   Use when deciding whether a project fits the Journal of Business & Economic Statistics (JBES) — the methods-with-empirics fit test. Checks methodological novelty plus clear empirical relevance before time is sunk; it does not develop the method itself.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jbes
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use jbes topic selection for this task
   - Help me apply jbes topic selection to my current project
 name_zh: "《Journal of Business & Economic Statistics》选题定位"
+description_ar: "استخدمها عند تقرير مدى ملاءمة مشروع لـ Journal of Business & Economic Statistics (JBES) — اختبار ملاءمة الطرق مع الجانب التجريبي. تتحقق من الجِدّة المنهجية والأهمية التجريبية الواضحة قبل استثمار الوقت؛ ولا تطوّر الطريقة نفسها."
 description_zh: "判断项目是否适合《Journal of Business & Economic Statistics》（JBES），用方法创新加实证相关的标准在投入前完成适配测试；不负责发展方法本身。"
 examples_zh:
   - "我这个有方法创新但应用只有玩具例子的项目，适合投 JBES 吗"
   - "帮我按 JBES 的标准评估这个机器学习统计方法是否兼具新意和实证价值"
+examples_ar:
+  - "استخدم اختيار الموضوع — JBES لهذه المهمة"
+  - "ساعدني في تطبيق اختيار الموضوع — JBES على مشروعي الحالي"
 ---
 
 # Topic / Scope Fit (jbes-topic-selection)

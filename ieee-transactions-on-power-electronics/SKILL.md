@@ -1,5 +1,6 @@
 ---
 name: "ieee-transactions-on-power-electronics"
+name_ar: "مجلة TPEL"
 description: >-
   Use when targeting IEEE Transactions on Power Electronics (TPEL) or deciding whether a power-conversion manuscript fits this venue. Encodes the journal's fit, the hardware-validation bar, the converter-and-control scope, the TPEL-vs-TIE routing, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ieee
   - transactions
@@ -17,10 +19,14 @@ examples:
   - Use ieee transactions on power electronics for this task
   - Help me apply ieee transactions on power electronics to my current project
 name_zh: "《IEEE Transactions on Power Electronics》期刊匹配"
+description_ar: "استخدمه عند الاستهداف لمجلة IEEE Transactions on Power Electronics (TPEL) أو عند تحديد ما إذا كانت مخطوطة تحويل الطاقة تناسب هذه المنصة. يرمّز ملاءمة المجلة، ومعيار التحقق العتادي، ونطاق المحوّل والتحكم، وتوجيه TPEL مقابل TIE، وأسلوب المجلة، وإعادة فحص التقديم الرسمي، وتقديرات الرفض المكتبي."
 description_zh: "判断功率变换论文是否契合 IEEE 功率电子汇刊（TPEL），覆盖变换器与逆变器拓扑、控制、磁件、宽禁带器件和能量系统，要求实验样机验证的功率变换进展，并帮助区分 TPEL 与 TIE。"
 examples_zh:
   - "我的双向 DC-DC 变换器论文投 TPEL 还是 TIE？"
   - "按 TPEL 的标准检查这篇功率电子论文的样机实验"
+examples_ar:
+  - "استخدم مجلة TPEL لهذه المهمة"
+  - "ساعدني في تطبيق مجلة TPEL على مشروعي الحالي"
 ---
 
 # IEEE Transactions on Power Electronics (ieee-transactions-on-power-electronics)

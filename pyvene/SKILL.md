@@ -1,5 +1,6 @@
 ---
 name: pyvene-interventions
+name_ar: "تدخلات pyvene"
 description: >-
   Provides guidance for performing causal interventions on PyTorch models using
   pyvene's declarative intervention framework. Use when conducting causal
@@ -11,6 +12,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - causal intervention
   - pyvene
@@ -21,11 +23,15 @@ examples:
   - Use pyvene interventions for this task
   - Help me apply pyvene interventions to my current project
 name_zh: "pyvene 因果干预"
+description_ar: "يوفر إرشاداً لإجراء تدخلات سببية على نماذج PyTorch باستخدام إطار التدخل التصريحي في pyvene. استخدمها عند إجراء التتبع السببي أو ترقيع التنشيطات أو تدريب تدخل التبادل أو اختبار فرضيات سببية حول سلوك النموذج."
 description_zh: >-
   使用 pyvene 的声明式干预框架对 PyTorch 模型进行因果干预，支持因果追踪、激活修补、互换干预训练以及模型行为的因果假设检验。
 examples_zh:
   - "用 pyvene 对这个 GPT 模型做激活修补实验，定位某个行为的因果电路"
   - "帮我用 pyvene 的互换干预训练（IIT）复现这个因果追踪实验"
+examples_ar:
+  - "استخدم تدخلات pyvene لهذه المهمة"
+  - "ساعدني في تطبيق تدخلات pyvene على مشروعي الحالي"
 ---
 
 # pyvene: Causal Interventions for Neural Networks

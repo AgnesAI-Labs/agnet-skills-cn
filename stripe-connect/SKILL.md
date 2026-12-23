@@ -1,5 +1,6 @@
 ---
 name: stripe-connect
+name_ar: "Stripe Connect"
 description: >-
   Build marketplace and platform payment flows with Stripe Connect. Use when:
   building two-sided marketplaces, splitting payments between buyers and
@@ -11,6 +12,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - stripe
   - stripe-connect
@@ -21,11 +23,15 @@ examples:
   - Use stripe connect for this task
   - Help me apply stripe connect to my current project
 name_zh: "Stripe Connect 平台支付"
+description_ar: "ابنِ تدفقات مدفوعات الأسواق والمنصات باستخدام Stripe Connect. استخدمه عند: بناء أسواق ثنائية الجانب، أو تقسيم المدفوعات بين المشترين والبائعين، أو إلحاق البائعين/المزوّدين لقبول المدفوعات، أو التعامل مع رسوم المنصة والمدفوعات الصادرة، أو إدارة الحسابات المتصلة لمنصة."
 description_zh: >-
   使用 Stripe Connect 搭建市场平台支付流程，覆盖双向市场、买卖双方分账、卖家入驻与 KYC、平台佣金和打款，以及连接账户管理，采用推荐的 Accounts v2 API。
 examples_zh:
   - "帮我用 Stripe Connect 给自由职业者做入驻，并抽 15% 平台费"
   - "想让平台先托管货款，等服务完成后再打款给卖家"
+examples_ar:
+  - "استخدم Stripe Connect لهذه المهمة"
+  - "ساعدني في تطبيق Stripe Connect على مشروعي الحالي"
 ---
 
 # Stripe Connect

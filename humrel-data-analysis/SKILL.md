@@ -1,5 +1,6 @@
 ---
 name: "humrel-data-analysis"
+name_ar: "تحليل بيانات Human Relations"
 description: >-
   Use when executing and reporting the analysis for a Human Relations (HR) manuscript — qualitative coding and data-to-theory construction, critical interpretation, or quantitative estimation and robustness. Makes the evidence-to-theory link transparent; it does not design the study (see humrel-methods).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - humrel
   - data
@@ -16,10 +18,14 @@ examples:
   - Use humrel data analysis for this task
   - Help me apply humrel data analysis to my current project
 name_zh: "《Human Relations》数据分析"
+description_ar: "استخدمه عند تنفيذ وتحليل تقرير مخطوطة في Human Relations (HR) — الترميز النوعي وبناء البيانات إلى النظرية، أو التفسير النقدي، أو التقدير الكمي والمتانة. يجعل رابط الأدلة إلى النظرية شفافًا؛ ولا يصمم الدراسة (انظر humrel-methods)."
 description_zh: "为 Human Relations 稿件执行并报告分析：涵盖定性编码与从数据到理论的建构、批判性诠释，以及定量估计与稳健性检验，重点让从证据到理论的推论路径可审计；不负责研究设计。"
 examples_zh:
   - "我的 HR 定性研究访谈编码没有文档，审稿人说看不到从数据到理论的路径，帮我补上"
   - "这篇 Human Relations 定量论文停在系数上，帮我完善分析报告并把发现理论化"
+examples_ar:
+  - "استخدم تحليل بيانات Human Relations لهذه المهمة"
+  - "ساعدني في تطبيق تحليل بيانات Human Relations على مشروعي الحالي"
 ---
 
 # Data Analysis & Evidence (humrel-data-analysis)

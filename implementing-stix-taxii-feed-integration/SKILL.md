@@ -1,5 +1,6 @@
 ---
 name: "implementing-stix-taxii-feed-integration"
+name_ar: "تنفيذ تكامل تلقيم STIX/TAXII"
 description: >-
   Implements a STIX 2.1/TAXII 2.1 threat-intelligence feed consumer and producer in Python, covering TAXII server discovery, collection polling, parsing STIX bundles with the stix2 library, and standing up a local TAXII server with Medallion. Use when integrating a STIX/TAXII CTI feed into a SIEM or TIP, writing a TAXII client to poll for new indicators, or setting up TAXII collections for indicator exchange.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - stix
   - taxii
@@ -17,10 +19,14 @@ examples:
   - Use implementing stix taxii feed integration for this task
   - Help me apply implementing stix taxii feed integration to my current project
 name_zh: "STIX/TAXII 情报源接入"
+description_ar: "ينفّذ مستهلكًا ومنتجًا لتلقيم استخبارات التهديدات STIX 2.1/TAXII 2.1 بلغة Python، ويغطي اكتشاف خادم TAXII، والاستقصاء الدوري للمجموعات، وتحليل حزم STIX باستخدام مكتبة stix2، وإقامة خادم TAXII محلي باستخدام Medallion. يُستخدم عند دمج تلقيم CTI من نوع STIX/TAXII في SIEM أو TIP، أو كتابة عميل TAXII للاستقصاء عن مؤشرات جديدة، أو إعداد مجموعات TAXII لتبادل المؤشرات."
 description_zh: "用 Python 实现 STIX 2.1/TAXII 2.1 威胁情报源的消费与生产，包括 TAXII 服务器发现、集合轮询、用 stix2 解析 bundle，以及用 Medallion 搭建本地 TAXII 服务并对接 SIEM/TIP。"
 examples_zh:
   - "写一个 Python 客户端定时轮询 TAXII 2.1 集合，把新指标解析后导入 SIEM"
   - "用 Medallion 在本地起一个 TAXII 2.1 服务器发布我们的 STIX 情报集合"
+examples_ar:
+  - "استخدم تنفيذ تكامل تلقيم STIX/TAXII لهذه المهمة"
+  - "ساعدني في تطبيق تنفيذ تكامل تلقيم STIX/TAXII على مشروعي الحالي"
 ---
 # Implementing STIX/TAXII Feed Integration
 

@@ -1,5 +1,6 @@
 ---
 name: "jams-rebuttal"
+name_ar: "الرد على المراجعين لـ JAMS"
 description: >-
   Use when planning a revision and drafting the point-by-point response letter for a Journal of the Academy of Marketing Science (JAMS) R&R — prioritizing the editor's decisive concerns, strengthening both the theoretical and managerial contribution, and preserving double-anonymized rules. Plans and drafts the response; it does not interpret the original decision (jams-review-process).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jams
   - rebuttal
@@ -15,10 +17,14 @@ examples:
   - Use jams rebuttal for this task
   - Help me apply jams rebuttal to my current project
 name_zh: "《Journal of the Academy of Marketing Science》审稿回复"
+description_ar: "يُستخدم عند التخطيط لمراجعة وصياغة خطاب الرد نقطة بنقطة لـ R&R في Journal of the Academy of Marketing Science (JAMS) — إعطاء الأولوية لمخاوف المحرر الحاسمة، وتقوية المساهمة النظرية والإدارية معًا، والحفاظ على قواعد إخفاء الهوية المزدوج. يخطط ويصوغ الرد؛ ولا يفسر القرار الأصلي (jams-review-process)."
 description_zh: "为《Journal of the Academy of Marketing Science》（JAMS）修改再投阶段规划修订并撰写逐条回复信，优先处理编辑最关切的意见，同时强化理论和管理贡献，并遵守双盲匿名规则。"
 examples_zh:
   - "收到 JAMS 大修，帮我先排修订优先级，再起草逐条回复信"
   - "审稿人质疑我的 JAMS 论文管理相关性和构念效度，帮我把修改和回复写扎实"
+examples_ar:
+  - "استخدم الرد على المراجعين لـ JAMS لهذه المهمة"
+  - "ساعدني في تطبيق الرد على المراجعين لـ JAMS على مشروعي الحالي"
 ---
 
 # R&R Revision & Response (jams-rebuttal)

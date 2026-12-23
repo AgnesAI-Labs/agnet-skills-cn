@@ -1,5 +1,6 @@
 ---
 name: "journal-of-consumer-psychology"
+name_ar: "مجلة علم النفس الاستهلاكي (JCP)"
 description: >-
   Use when targeting Journal of Consumer Psychology (JCP) or deciding whether a consumer-psychology manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - consumer
@@ -16,10 +18,14 @@ examples:
   - Use journal of consumer psychology for this task
   - Help me apply journal of consumer psychology to my current project
 name_zh: "《Journal of Consumer Psychology》期刊匹配"
+description_ar: "استخدم هذه المهارة عند الاستهداف إلى Journal of Consumer Psychology (JCP) أو تقرير مدى ملاءمة مخطوطة في علم النفس الاستهلاكي لهذه المنصة. ترمّز ملاءمة المجلة والتأطير ومعيار المنهج والأدلة والأسلوب الداخلي وإعادة الفحص الرسمي للتقديم واستدلالات الرفض المكتبي."
 description_zh: "《Journal of Consumer Psychology》（JCP，消费者心理学会官方刊）比 JCR 更偏向心理机制，要求以干净实验推进心理学理论并证明底层过程；该技能评估消费者心理稿件是否契合，适合基于心理理论的消费者判断、情感、动机和行为实验研究。"
 examples_zh:
   - "我的消费者决策实验适合投 JCP 还是 JCR？帮我比较两本刊的偏好"
   - "帮我把这篇消费者心理稿件的机制实验按《消费者心理学杂志》的理论和过程证据要求重新设计"
+examples_ar:
+  - "استخدم مجلة علم النفس الاستهلاكي (JCP) لهذه المهمة"
+  - "ساعدني في تطبيق مجلة علم النفس الاستهلاكي (JCP) على مشروعي الحالي"
 ---
 
 # Journal of Consumer Psychology (journal-of-consumer-psychology)

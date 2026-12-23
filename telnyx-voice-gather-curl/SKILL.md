@@ -1,5 +1,6 @@
 ---
 name: "telnyx-voice-gather-curl"
+name_ar: "جمع المدخلات الصوتية — REST API (curl)"
 description: >-
   Collect DTMF input and speech from callers using standard gather or AI-powered gather. Build interactive voice menus and AI voice assistants. This skill provides REST API (curl) examples.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - voice
@@ -17,10 +19,14 @@ examples:
   - Use telnyx voice gather curl for this task
   - Help me apply telnyx voice gather curl to my current project
 name_zh: "Telnyx 语音采集（cURL）"
+description_ar: "اجمع مدخلات DTMF والكلام من المتصلين باستخدام gather القياسي أو المدعوم بالذكاء الاصطناعي. ابنِ قوائم صوتية تفاعلية ومساعدين صوتيين بالذكاء الاصطناعي. توفّر هذه المهارة أمثلة REST API (curl)."
 description_zh: "使用 curl 调用 Telnyx 语音采集接口，通过标准 gather 或 AI 增强 gather 收集呼叫方的 DTMF 按键和语音输入，用于构建交互式语音菜单与 AI 语音助手。"
 examples_zh:
   - "用 curl 让通话收集用户按下的 DTMF 数字"
   - "怎么用 curl 配一个 AI gather 收集语音回答"
+examples_ar:
+  - "استخدم جمع المدخلات الصوتية — REST API (curl) لهذه المهمة"
+  - "ساعدني في تطبيق جمع المدخلات الصوتية — REST API (curl) على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

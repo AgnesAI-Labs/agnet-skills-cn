@@ -1,5 +1,6 @@
 ---
 name: "cvpr-topic-selection"
+name_ar: "اختيار موضوع CVPR"
 description: >-
   Use when deciding whether a project belongs at CVPR or should route elsewhere, covering what counts as a vision contribution at the field's flagship, fit tests for methods, datasets, and application papers, realistic odds at 25% acceptance and 16k submissions, and routing to ICCV, ECCV, WACV, 3DV, NeurIPS, or a journal.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cvpr
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use cvpr topic selection for this task
   - Help me apply cvpr topic selection to my current project
 name_zh: "CVPR 选题定位"
+description_ar: "استخدمه عند تقرير ما إذا كان مشروع ينتمي إلى CVPR أم يجب توجيهه في مكان آخر، ويغطي ما يُعد مساهمة رؤية في رائد المجال، واختبارات الملاءمة للطرق ومجموعات البيانات والأوراق التطبيقية، والاحتمالات الواقعية عند قبول 25% و16 ألف تقديم، والتوجيه إلى ICCV أو ECCV أو WACV أو 3DV أو NeurIPS أو مجلة."
 description_zh: "判断一个项目该投 CVPR 还是分流到其他会议：核心问题是贡献是否关于视觉数据或视觉计算，区分方法、数据集和应用论文的契合度，评估在 16k 投稿、25% 录取率下的现实胜算，并在 ICCV、ECCV、WACV、3DV、NeurIPS 或期刊之间做去向选择。"
 examples_zh:
   - "我这篇视觉语言推理论文是冲 CVPR 还是投 NeurIPS 更合适？"
   - "帮我评估这个新视觉数据集的贡献够不够投 CVPR，要不要转投 ECCV？"
+examples_ar:
+  - "استخدم اختيار موضوع CVPR لهذه المهمة"
+  - "ساعدني في تطبيق اختيار موضوع CVPR على مشروعي الحالي"
 ---
 
 # CVPR Topic Selection

@@ -1,5 +1,6 @@
 ---
 name: "jcrd-submission"
+name_ar: "التقديم — JCRD"
 description: >-
   在向《计算机研究与发展》(Journal of Computer Research and Development, JCRD) 正式提交稿件前做投稿就绪审计时调用。覆盖官网 crad.ict.ac.cn 在线投稿系统、只收中文稿规则、双盲评审的匿名清扫（正文/致谢/基金号/自引/文件属性）、官方 Word/LaTeX 模板、中英文题名摘要关键词与中图分类号(TP)、GB/T 7714 参考文献、稿件类型与栏目/专题归属、学术不端自查与一稿多投规避，并在提交前做退稿风险分诊。适用于把一份计算机学科的中文原创或综述稿件打磨到符合本刊双盲多轮同行评审门槛的场景。
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jcrd
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use jcrd submission for this task
   - Help me apply jcrd submission to my current project
 name_zh: "《计算机研究与发展》投稿检查"
+description_ar: "استخدمها عند إجراء تدقيق جاهزية التقديم قبل إرسال المخطوطة رسميًا إلى Journal of Computer Research and Development (JCRD). تغطي نظام التقديم الإلكتروني crad.ict.ac.cn، وقاعدة قبول المخطوطات بالصينية فقط، وتنظيف الإخفاء للمراجعة مزدوجة التعمية (المتن/الشكر/أرقام التمويل/الاستشهاد الذاتي/خصائص الملفات)، وقوالب Word/LaTeX الرسمية، والعنوان والملخص والكلمات المفتاحية بالصينية والإنجليزية ورقم تصنيف المكتبة الصينية (TP)، ومراجع GB/T 7714، ونوع المخطوطة وانتماء القسم/الموضوع، والفحص الذاتي للانتحال الأكاديمي وتجنب التقديم المزدوج، وتصنيف خطر الرفض قبل التقديم. مناسبة لصقل مخطوطة أصلية أو مراجعة حاسوبية صينية لتلبية عتبة المراجعة متعددة الجولات مزدوجة التعمية في المجلة."
 description_zh: "在官网 crad.ict.ac.cn 提交《计算机研究与发展》稿件前做就绪审计：中文稿要求、双盲匿名清扫（正文、致谢、基金号、自引、文件属性）、官方 Word/LaTeX 模板、中英文题名摘要关键词与 TP 中图分类号、GB/T 7714 参考文献、栏目或专题归属以及查重与一稿多投自查。"
 examples_zh:
   - "帮我按《计算机研究与发展》的投稿模板和双盲要求检查这份 Word 稿件的文件属性和致谢"
   - "这篇中文论文准备投 JCRD 专题，投稿前还有哪些栏目归属和格式项要核对？"
+examples_ar:
+  - "استخدم التقديم — JCRD لهذه المهمة"
+  - "ساعدني في تطبيق التقديم — JCRD على مشروعي الحالي"
 ---
 
 # 《计算机研究与发展》投稿就绪审计 (JCRD Submission)

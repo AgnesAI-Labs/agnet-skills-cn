@@ -1,5 +1,6 @@
 ---
 name: istio-traffic-management
+name_ar: "إدارة مرور Istio"
 description: >-
   Configure Istio traffic management including routing, load balancing, circuit
   breakers, and canary deployments. Use when implementing service mesh traffic
@@ -10,6 +11,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - istio
   - traffic
@@ -18,11 +20,15 @@ examples:
   - Use istio traffic management for this task
   - Help me apply istio traffic management to my current project
 name_zh: "Istio 流量管理"
+description_ar: "تكوين إدارة مرور Istio بما في ذلك التوجيه وموازنة الحمل وقواطع الدائرة والنشر الكناري. يُستخدم عند تنفيذ سياسات مرور شبكة الخدمات أو التسليم التدريجي أو أنماط المرونة."
 description_zh: >-
   配置 Istio 流量管理，包括服务路由、负载均衡、熔断、重试超时、流量镜像、故障注入和金丝雀发布。
 examples_zh:
   - "帮我给订单服务配置 Istio 金丝雀发布，先切 10% 流量"
   - "给这个微服务加上超时、重试和熔断策略"
+examples_ar:
+  - "استخدم إدارة مرور Istio لهذه المهمة"
+  - "ساعدني في تطبيق إدارة مرور Istio على مشروعي الحالي"
 ---
 
 # Istio Traffic Management

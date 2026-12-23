@@ -1,17 +1,23 @@
 ---
 name: microsoft-store-publisher
+name_ar: "ناشر متجر Microsoft"
 name_zh: "Microsoft Store 上架"
+description_ar: "جهّز وتحقق وقدّم وراقب تطبيقات سطح المكتب لـ Windows في Microsoft Partner Center. استخدمه لتغليف MSIX وهوية المتجر والقوائم وWACK وأتمتة Partner Center والشهادة والنشر."
 description: Prepare, validate, submit, and monitor Windows desktop apps in Microsoft Partner Center. Use for MSIX packaging, Store identity, listings, WACK, Partner Center automation, certification, and publishing.
 description_zh: "在 Microsoft Partner Center 准备、校验、提交并监控 Windows 桌面应用：MSIX 打包、商店身份、商品页、WACK、认证问题响应与发布状态。要把应用上架 Microsoft Store 时使用。"
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
+category_name_ar: "إنتاجية المكتب"
 examples:
   - "Package this app as MSIX and submit"
   - "Respond to the certification findings"
 examples_zh:
   - "把应用打成 MSIX 并提交审核"
   - "处理一下认证阶段提出的问题"
+examples_ar:
+  - "غلّف هذا التطبيق بصيغة MSIX وقدّمه"
+  - "استجب لنتائج الشهادة"
 author: GitHub
 version: 1.0.0
 tags:

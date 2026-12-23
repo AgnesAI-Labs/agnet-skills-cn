@@ -1,5 +1,6 @@
 ---
 name: latchbio-integration
+name_ar: "تكامل Latch"
 description: >-
   Builds, registers, debugs, and operates bioinformatics workflows on Latch
   using the Python SDK, CLI, Latch Data and Registry, Nextflow, Snakemake,
@@ -12,6 +13,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - latchbio
   - integration
@@ -19,11 +21,15 @@ examples:
   - Use latchbio integration for this task
   - Help me apply latchbio integration to my current project
 name_zh: "Latch 生信工作流集成"
+description_ar: "يبني ويسجّل ويصحّح ويشغّل سير عمل المعلوماتية الحيوية على Latch باستخدام Python SDK وCLI وLatch Data وRegistry وNextflow وSnakemake والتنفيذ البرمجي وLatch MCP. استخدم هذه المهارة عند تأليف أو نشر سير عمل Latch، أو إعداد الموارد أو الواجهات، أو نقل البيانات، أو دمج Registry، أو إطلاق التشغيلات ومراقبتها."
 description_zh: >-
   在 Latch 平台上编写、注册、调试并运行生物信息学工作流，涵盖 Python SDK、CLI、Latch Data 与 Registry、Nextflow、Snakemake 以及 Latch MCP，适用于工作流部署、资源配置、数据搬运和运行监控。
 examples_zh:
   - "帮我把这个 Nextflow 流程注册到 Latch 并配置好运行资源"
   - "用 Latch SDK 写一个处理 FASTQ 的 Python 工作流并试运行"
+examples_ar:
+  - "استخدم تكامل Latch لهذه المهمة"
+  - "ساعدني في تطبيق تكامل Latch على مشروعي الحالي"
 ---
 
 # LatchBio Integration

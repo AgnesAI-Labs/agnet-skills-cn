@@ -1,5 +1,6 @@
 ---
 name: uvicorn
+name_ar: "خادم Uvicorn لـ ASGI"
 description: >-
   Deploy Python ASGI apps with Uvicorn. Use when a user asks to run FastAPI in
   production, configure an ASGI server, set up Gunicorn with Uvicorn workers, or
@@ -10,6 +11,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - uvicorn
   - asgi
@@ -20,11 +22,15 @@ examples:
   - Use uvicorn for this task
   - Help me apply uvicorn to my current project
 name_zh: "Uvicorn ASGI 服务器"
+description_ar: "انشر تطبيقات Python ASGI باستخدام Uvicorn. يُستخدم عندما يطلب المستخدم تشغيل FastAPI في الإنتاج، أو تهيئة خادم ASGI، أو إعداد Gunicorn مع عمال Uvicorn، أو تحسين أداء خادم الويب في Python."
 description_zh: >-
   使用 Uvicorn 部署 Python ASGI 应用，涵盖 FastAPI 生产环境运行、多进程 worker 配置、Gunicorn 配合 uvicorn-worker 以及 Docker 部署和性能优化。
 examples_zh:
   - "帮我把这个 FastAPI 应用以 4 个 worker 的生产配置跑起来"
   - "把 Gunicorn 的旧 UvicornWorker 换成 uvicorn-worker 包并更新启动命令"
+examples_ar:
+  - "استخدم خادم Uvicorn لـ ASGI لهذه المهمة"
+  - "ساعدني في تطبيق خادم Uvicorn لـ ASGI على مشروعي الحالي"
 ---
 
 # Uvicorn

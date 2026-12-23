@@ -1,5 +1,6 @@
 ---
 name: "performing-sca-dependency-scanning-with-snyk"
+name_ar: "فحص تبعيات SCA بـ Snyk"
 description: >-
   'This skill covers implementing Software Composition Analysis (SCA) using Snyk to detect vulnerable open-source dependencies in CI/CD pipelines. It addresses scanning package manifests and lockfiles, automated fix pull request generation, license compliance checking, continuous monitoring of deployed applications, and integration with GitHub, GitLab, and Jenkins pipelines. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - sca
   - dependency
@@ -16,10 +18,14 @@ examples:
   - Use performing sca dependency scanning with snyk for this task
   - Help me apply performing sca dependency scanning with snyk to my current project
 name_zh: "Snyk SCA 依赖扫描"
+description_ar: "تغطي هذه المهارة تنفيذ تحليل تركيب البرمجيات (SCA) باستخدام Snyk لاكتشاف تبعيات المصادر المفتوحة الضعيفة في خطوط CI/CD. تتناول فحص بيانات الحزم وملفات القفل، وتوليد طلبات سحب إصلاح آلية، وفحص امتثال التراخيص، والمراقبة المستمرة للتطبيقات المنشورة، والتكامل مع GitHub وGitLab وخطوط Jenkins."
 description_zh: "使用 Snyk 在 CI/CD 流水线中实施软件成分分析，扫描依赖清单和锁文件中的已知漏洞，自动生成修复 PR，检查开源许可证合规并持续监控已部署依赖的新披露漏洞。"
 examples_zh:
   - "把 Snyk 接入 GitHub Actions，扫描依赖漏洞并自动提修复 PR"
   - "检查这个项目的 lockfile 有没有高危依赖和许可证合规问题"
+examples_ar:
+  - "استخدم فحص تبعيات SCA بـ Snyk لهذه المهمة"
+  - "ساعدني في تطبيق فحص تبعيات SCA بـ Snyk على مشروعي الحالي"
 ---
 
 # Performing SCA Dependency Scanning with Snyk

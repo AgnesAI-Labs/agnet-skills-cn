@@ -1,5 +1,6 @@
 ---
 name: "physics-reports"
+name_ar: "Physics Reports"
 description: >-
   Use when targeting Physics Reports (Phys Rep) or deciding whether a long, comprehensive invited review across any area of physics fits this Elsevier review journal (Physics Letters C heritage). Encodes the journal's fit, framing, evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - physics
   - reports
@@ -15,10 +17,14 @@ examples:
   - Use physics reports for this task
   - Help me apply physics reports to my current project
 name_zh: "《Physics Reports》期刊匹配"
+description_ar: "استخدمه عند استهداف Physics Reports (Phys Rep) أو تقرير ما إذا كانت مراجعة مستدعاة طويلة وشاملة في أي مجال من الفيزياء تناسب دورية المراجعات هذه من Elsevier (إرث Physics Letters C). يتضمن ملاءمة الدورية والتأطير ومعيار الأدلة وأسلوب الدورية وإعادة الفحص الرسمي عند الإرسال وتقنيات الرفض المكتبي."
 description_zh: "评估某领域的物理学详尽长篇综述是否适合 Elsevier 的 Physics Reports：该刊承接 Physics Letters C 传统，发表专著式深度、旨在成为标准参考的受邀为主综述，并梳理定位、证据标准与体例。"
 examples_zh:
   - "我打算写一篇关于拓扑超导的长篇综述，适合投 Physics Reports 吗"
   - "帮我按 Physics Reports 的标准规划综述的深度、覆盖范围和参考结构"
+examples_ar:
+  - "استخدم Physics Reports لهذه المهمة"
+  - "ساعدني في تطبيق Physics Reports على مشروعي الحالي"
 ---
 
 # Physics Reports (physics-reports)

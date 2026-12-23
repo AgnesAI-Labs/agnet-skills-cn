@@ -1,5 +1,6 @@
 ---
 name: "est-cover-letter"
+name_ar: "رسالة الغلاف وبيانات ES&T"
 description: >-
   Use when writing the cover letter and editor-facing metadata for an Environmental Science & Technology (ES&T) submission. ES&T editors desk-screen heavily, so the cover letter must make the environmental significance and fit obvious, name the article type, and supply suggested reviewers. It drafts the letter and metadata; it does not contact editors.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - est
   - cover
@@ -16,10 +18,14 @@ examples:
   - Use est cover letter for this task
   - Help me apply est cover letter to my current project
 name_zh: "《Environmental Science & Technology》投稿信"
+description_ar: "استخدمه عند كتابة رسالة الغلاف والبيانات الوصفية الموجهة للمحرر لتقديم إلى Environmental Science & Technology (ES&T). يخضع محررو ES&T لفحص مكتبي مكثف، لذا يجب أن توضّح الرسالة الأهمية البيئية والملاءمة بوضوح، وتحدد نوع المقال، وتقترح مراجعين. تصوغ الرسالة والبيانات الوصفية؛ ولا تتواصل مع المحررين."
 description_zh: "撰写投 Environmental Science & Technology（ES&T）的投稿信和面向编辑的元数据：该刊编辑桌拒比例高，投稿信要在两三句内突出环境意义与契合度、点明稿件类型（Article、Perspective 等），并提供无冲突的推荐审稿人。"
 examples_zh:
   - "帮我给 ES&T 写一封能让编辑一眼看出环境意义和契合度的投稿信"
   - "Environmental Science & Technology 要求推荐审稿人，帮我整理带利益冲突声明的名单"
+examples_ar:
+  - "استخدم رسالة الغلاف وبيانات ES&T لهذه المهمة"
+  - "ساعدني في تطبيق رسالة الغلاف وبيانات ES&T على مشروعي الحالي"
 ---
 
 # Cover Letter & Editor Pitch (est-cover-letter)

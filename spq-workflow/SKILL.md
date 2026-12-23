@@ -1,5 +1,6 @@
 ---
 name: "spq-workflow"
+name_ar: "سير عمل SPQ"
 description: >-
   Use as the entry point for any Social Psychology Quarterly (SPQ) manuscript. Routes to the right SPQ sub-skill based on where you are in the lifecycle and which sociological-social-psychology tradition (symbolic interaction, social structure and personality, group processes, status/affect, identity) and article type (Article vs. Note) fit. It dispatches; it does not draft content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - spq
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use spq workflow for this task
   - Help me apply spq workflow to my current project
 name_zh: "《Social Psychology Quarterly》项目流程"
+description_ar: "استخدمه كنقطة دخول لأي مخطوطة في Social Psychology Quarterly (SPQ). يوجّه إلى مهارة SPQ الفرعية المناسبة بناءً على مرحلة دورة الحياة والتقليد في علم النفس الاجتماعي السوسيولوجي (التفاعل الرمزي، البنية الاجتماعية والشخصية، عمليات الجماعة، المكانة/الوجدان، الهوية) ونوع المقال (Article مقابل Note). يوزّع العمل؛ ولا يصوغ المحتوى."
 description_zh: "作为 SPQ 稿件入口路由器：先判断所处阶段、所属社会学社会心理学传统（符号互动、社会结构与人格、群体过程、地位与情感、认同）和文章类型，再分派给匹配的 SPQ 子技能，本身不撰写内容。"
 examples_zh:
   - "我要投 SPQ，不确定该用哪个子技能，帮我判断阶段和传统"
   - "帮我按 SPQ 的流程梳理从选题到投稿的下一步"
+examples_ar:
+  - "استخدم سير عمل SPQ لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل SPQ على مشروعي الحالي"
 ---
 
 # SPQ Workflow Router (spq-workflow)

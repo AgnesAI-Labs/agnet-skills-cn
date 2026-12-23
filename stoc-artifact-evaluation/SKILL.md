@@ -1,5 +1,6 @@
 ---
 name: "stoc-artifact-evaluation"
+name_ar: "تقييم المخرجات في STOC"
 description: >-
   Use when deciding what evidence objects a STOC (ACM Symposium on Theory of Computing) paper must ship, given that STOC runs no artifact-evaluation track — the durable artifact is the public full version on arXiv/ECCC, plus verifiable certificates whenever a proof leans on computation, and optional mechanization.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - stoc
   - artifact
@@ -16,10 +18,14 @@ examples:
   - Use stoc artifact evaluation for this task
   - Help me apply stoc artifact evaluation to my current project
 name_zh: "STOC 产物评估"
+description_ar: "استخدمه عند تقرير أي كائنات أدلة يجب أن ترسلها ورقة STOC (ACM Symposium on Theory of Computing)، باعتبار أن STOC لا تشغّل مسار تقييم مخرجات — المخرج الدائم هو النسخة الكاملة العامة على arXiv/ECCC، إضافة إلى شهادات قابلة للتحقق كلما استند برهان إلى حساب، والأتمتة الميكانيكية الاختيارية."
 description_zh: "STOC（ACM 计算理论研讨会）不设制品评审通道和徽章，该技能说明理论论文真正需要交付的证据物：最终版全文须上传 arXiv 或 ECCC，证明依赖计算时附可验证证书，并可选提供形式化机检材料。"
 examples_zh:
   - "STOC 论文没有制品评审，我的代码和证明证书该怎么准备并放在哪里"
   - "这篇 STOC 论文的证明用到枚举计算，怎么提供可验证的证书和公开全文"
+examples_ar:
+  - "استخدم تقييم المخرجات في STOC لهذه المهمة"
+  - "ساعدني في تطبيق تقييم المخرجات في STOC على مشروعي الحالي"
 ---
 
 # STOC Artifact Evaluation

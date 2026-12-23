@@ -1,5 +1,6 @@
 ---
 name: "dac-submission"
+name_ar: "تقديم DAC"
 description: >-
   Use when auditing an ACM/IEEE Design Automation Conference (DAC) Research-Manuscript submission for Softconf readiness, covering the two-stage abstract-then-manuscript deadline, the 6+1-page IEEE-template double-column page budget with its references-only last page, the double-blind anonymization sweep (including PDF metadata), TPC conflict-of-interest declaration, the AI-content disclosure, and desk-reject triage before the mid-November cutoff.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - dac
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use dac submission for this task
   - Help me apply dac submission to my current project
 name_zh: "DAC 投稿检查"
+description_ar: "استخدمه عند تدقيق تقديم مخطوطة بحثية في ACM/IEEE Design Automation Conference (DAC) من أجل جاهزية Softconf، ويغطي موعدي الملخص ثم المخطوطة، وميزانية الصفحات 6+1 بقالب IEEE ذي العمودين مع صفحة أخيرة للمراجع فقط، ومسح إخفاء الهوية المزدوج (بما في ذلك بيانات PDF الوصفية)، وإقرار تضارب المصالح في TPC، والإفصاح عن محتوى AI، وفرز الرفض المكتبي قبل موعد منتصف نوفمبر."
 description_zh: "在 DAC Softconf/START 提交前审计 Research Manuscript：两阶段摘要—全文截止、IEEE 模板 6+1 页双栏（末页仅参考文献）、包含 PDF 元数据在内的双盲去标识扫描、TPC 利益冲突声明和 AI 内容披露，并在 11 月中旬截稿前做桌拒风险排查。"
 examples_zh:
   - "DAC 截稿前帮我检查 6+1 页格式、双盲匿名和 PDF 元数据有没有漏作者信息"
   - "DAC 的两阶段摘要和全文截止分别是什么时候，提交前还要交哪些声明？"
+examples_ar:
+  - "استخدم تقديم DAC لهذه المهمة"
+  - "ساعدني في تطبيق تقديم DAC على مشروعي الحالي"
 ---
 
 # DAC Submission

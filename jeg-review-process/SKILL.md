@@ -1,5 +1,6 @@
 ---
 name: "jeg-review-process"
+name_ar: "عملية المراجعة — JEG"
 description: >-
   Use when navigating the Journal of Economic Growth (JEG) editorial process — the Springer Nature submission path, editor screening for growth-and-development fit, theory and empirics referee expectations, desk-reject patterns, and decision-stage planning across review rounds.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jeg
   - review
@@ -16,10 +18,14 @@ examples:
   - Use jeg review process for this task
   - Help me apply jeg review process to my current project
 name_zh: "《Journal of Economic Growth》审稿流程"
+description_ar: "استخدمها عند التنقل في العملية التحريرية لـ Journal of Economic Growth (JEG) — مسار التقديم في Springer Nature، وفحص المحرر لملاءمة النمو والتنمية، وتوقعات محكمي النظرية والتجريبيات، وأنماط الرفض المكتبي، والتخطيط لمراحل القرار عبر جولات المراجعة."
 description_zh: "梳理《Journal of Economic Growth》的 Springer Nature 投稿流程、编辑对增长与发展契合度的初筛、理论与实证审稿人的关注点、直接拒稿模式和修改阶段的决策节奏。"
 examples_zh:
   - "投稿前想了解 JEG 编辑会怎么初筛以及审稿人最看重什么"
   - "JEG 在审的稿件，帮我推测审稿人会关注哪些理论和识别问题"
+examples_ar:
+  - "استخدم عملية المراجعة — JEG لهذه المهمة"
+  - "ساعدني في تطبيق عملية المراجعة — JEG على مشروعي الحالي"
 ---
 
 # Review Process (jeg-review-process)

@@ -1,5 +1,6 @@
 ---
 name: "mksc-writing-style"
+name_ar: "أسلوب الكتابة في Marketing Science"
 description: >-
   Use when polishing the prose of a Marketing Science manuscript — front-loading model intuition before notation, managing the formal apparatus for readability, and following INFORMS author-year style and formatting. Late-stage polish; do not invoke while the model or identification is still unsettled.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - mksc
   - style
@@ -15,10 +17,14 @@ examples:
   - Use mksc writing style for this task
   - Help me apply mksc writing style to my current project
 name_zh: "《Marketing Science》写作规范"
+description_ar: "استخدمه عند تلميع نثر مخطوطة Marketing Science — تقديم حدس النموذج قبل الترميز، وإدارة الجهاز الرسمي لتحسين القراءة، واتباع أسلوب INFORMS مؤلف-سنة والتنسيق. تلميع متأخر؛ لا تستدعيه بينما النموذج أو التحديد غير مستقر."
 description_zh: "打磨 Marketing Science 稿件的文字：先讲模型直觉再上符号，精简并统一记号，让编辑在前几页就能抓住贡献，同时遵循 INFORMS 作者—年份引用和格式规范。"
 examples_zh:
   - "我的 Marketing Science 稿件一上来全是符号和公式，帮我把直觉前置并精简记号"
   - "按 INFORMS 的作者—年份格式检查我投稿的引用和排版"
+examples_ar:
+  - "استخدم أسلوب الكتابة في Marketing Science لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب الكتابة في Marketing Science على مشروعي الحالي"
 ---
 
 # Writing Style (mksc-writing-style)

@@ -1,5 +1,6 @@
 ---
 name: "jpube-replication-and-data-policy"
+name_ar: "سياسة التكرار والبيانات في JPubE"
 description: >-
   Use when assembling data and code for a Journal of Public Economics (JPubE) manuscript under Elsevier's Option C research-data framework — data-availability statements, repository deposit/citation/linking, restricted administrative data, and a reproducible package. It does not run the analysis.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jpube
   - replication
@@ -17,10 +19,14 @@ examples:
   - Use jpube replication and data policy for this task
   - Help me apply jpube replication and data policy to my current project
 name_zh: "《Journal of Public Economics》复现与数据政策"
+description_ar: "استخدم هذه المهارة عند تجميع البيانات والشيفرة لمخطوطة مجلة الاقتصاد العام (JPubE) في إطار الخيار C لإدارة بيانات البحث لدى Elsevier — بيانات توفر البيانات، وإيداع المستودع والاستشهاد والربط، والبيانات الإدارية المقيدة، وحزمة قابلة للتكرار. لا تجري التحليل."
 description_zh: "按 Elsevier Option C 数据政策准备 JPubE 的复现材料：数据可得性声明、仓库存储与引用链接、受限行政数据的访问说明，以及可复现分析包。指导组装合规材料，不负责运行分析。"
 examples_zh:
   - "用受限税务数据写的 JPubE 论文，数据可得性声明该怎么写"
   - "帮我把 JPubE 稿子的代码和数据整理成符合 Option C 的可复现包"
+examples_ar:
+  - "استخدم سياسة التكرار والبيانات في JPubE لهذه المهمة"
+  - "ساعدني في تطبيق سياسة التكرار والبيانات في JPubE على مشروعي الحالي"
 ---
 
 # Replication & Data Policy (jpube-replication-and-data-policy)

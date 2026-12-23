@@ -1,5 +1,6 @@
 ---
 name: "wsdm-artifact-evaluation"
+name_ar: "تقييم الأدلة الفنية لمؤتمر WSDM"
 description: >-
   Use when packaging code, data, and models as evidence for a WSDM paper - anonymous repositories cited in the PDF, the proprietary-log dilemma of web-scale research, public-benchmark substitution tiers, WSDM Cup datasets, and what credible artifact release looks like at a venue without a formal badge process.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - wsdm
   - artifact
@@ -16,10 +18,14 @@ examples:
   - Use wsdm artifact evaluation for this task
   - Help me apply wsdm artifact evaluation to my current project
 name_zh: "WSDM 产物评估"
+description_ar: "يُستخدم عند تجهيز الكود والبيانات والنماذج كأدلة لورقة WSDM — المستودعات المجهولة المشار إليها في PDF، ومأزق السجلات الاحتكارية في أبحاث نطاق الويب، ومستويات استبدال المعايير العامة، ومجموعات بيانات WSDM Cup، وكيف يبدو إصدار الأدلة ذو المصداقية في مؤتمر بلا عملية شارات رسمية."
 description_zh: "在 WSDM 没有正式产物评审徽章流程的情况下，把代码、数据和模型打包成审稿人可查验、发表后可复用的证据：PDF 引用的匿名仓库、Web 规模研究的专有日志难题、公开基准替代层级与 WSDM Cup 数据集。"
 examples_zh:
   - "WSDM 没有产物评审徽章，帮我把匿名仓库整理成审稿人十分钟能看完的结构"
   - "我的实验数据来自公司日志不能公开，论文里怎么论证可复现和替代基准"
+examples_ar:
+  - "استخدم تقييم الأدلة الفنية لمؤتمر WSDM لهذه المهمة"
+  - "ساعدني في تطبيق تقييم الأدلة الفنية لمؤتمر WSDM على مشروعي الحالي"
 ---
 
 # WSDM Artifact Evaluation

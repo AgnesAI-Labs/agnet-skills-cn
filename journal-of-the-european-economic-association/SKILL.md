@@ -1,5 +1,6 @@
 ---
 name: "journal-of-the-european-economic-association"
+name_ar: "مجلة الرابطة الاقتصادية الأوروبية (JEEA)"
 description: >-
   Use when targeting Journal of the European Economic Association (JEEA) or deciding whether a general-interest economics manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - european
@@ -17,10 +19,14 @@ examples:
   - Use journal of the european economic association for this task
   - Help me apply journal of the european economic association to my current project
 name_zh: "《Journal of the European Economic Association》期刊匹配"
+description_ar: "استخدم هذه المهارة عند استهداف مجلة الرابطة الاقتصادية الأوروبية (JEEA) أو عند تقييم مدى ملاءمة مخطوطة في الاقتصاد ذات الاهتمام العام لهذه الجهة. توضح مدى ملاءمة المجلة، وصياغة المساهمة، ومعيار المنهج والأدلة، وأسلوب المجلة الداخلي، وإعادة التحقق الرسمي من التقديم، واستدلالات الرفض المكتبي."
 description_zh: "评估一般兴趣经济学稿件能否达到 Journal of the European Economic Association 接近前五刊的要求，强调一阶问题、干净方法与超越子领域的普遍意义，帮助提炼贡献并了解该刊的欧陆学术底色与投稿前核查。"
 examples_zh:
   - "这篇一般均衡模型的稿子能投 JEEA 吗？"
   - "投 Journal of the European Economic Association 前检查问题是否有一阶重要性"
+examples_ar:
+  - "استخدم مجلة الرابطة الاقتصادية الأوروبية (JEEA) لهذه المهمة"
+  - "ساعدني في تطبيق مجلة الرابطة الاقتصادية الأوروبية (JEEA) على مشروعي الحالي"
 ---
 
 # Journal of the European Economic Association (journal-of-the-european-economic-association)

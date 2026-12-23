@@ -1,5 +1,6 @@
 ---
 name: "micro-experiments"
+name_ar: "تجارب MICRO"
 description: >-
   Use when designing or auditing the evaluation of a MICRO paper — choosing the right instrument on the ladder from analytical model to cycle-level simulator to RTL to silicon, tuning baselines the PC will respect, selecting workload suites, running ablations and sensitivity sweeps, and reporting geomeans with full overhead accounting.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - micro
   - experiments
@@ -15,10 +17,14 @@ examples:
   - Use micro experiments for this task
   - Help me apply micro experiments to my current project
 name_zh: "MICRO 实验设计"
+description_ar: "استخدمه عند تصميم أو تدقيق تقييم ورقة MICRO — اختيار الأداة المناسبة على السلم من النموذج التحليلي إلى المحاكي بمستوى الدورات إلى RTL إلى السيليكون، وضبط خطوط الأساس التي سيحترمها PC، واختيار مجموعات أحمال العمل، وتشغيل الاستبعادات ومسوحات الحساسية، والإبلاغ عن المتوسطات الهندسية مع حساب كامل للنفقات."
 description_zh: "设计或审计 MICRO 论文的评估，在解析模型、周期级模拟、RTL 到真实芯片的量具阶梯上选匹配手段，挑选评审认可的基线、负载套件，做消融与敏感性扫描，并用几何平均完整报告开销。"
 examples_zh:
   - "帮我检查 MICRO 论文的模拟器基线调参合不合评审胃口"
   - "我的加速比只报了均值，帮我按 MICRO 要求补几何平均和面积功耗开销"
+examples_ar:
+  - "استخدم تجارب MICRO لهذه المهمة"
+  - "ساعدني في تطبيق تجارب MICRO على مشروعي الحالي"
 ---
 
 # MICRO Experiments

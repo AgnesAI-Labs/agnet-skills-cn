@@ -1,17 +1,23 @@
 ---
 name: copilot-instructions-blueprint-generator
+name_ar: "مولد مخطط تعليمات Copilot"
 name_zh: "Copilot 指令蓝图"
+description_ar: "مولد مخطط محايد تقنياً لإنشاء ملفات copilot-instructions.md شاملة توجه GitHub Copilot لإنتاج كود متسق مع معايير المشروع وأنماط المعمارية وإصدارات التقنية الدقيقة عبر تحليل أنماط قاعدة الكود القائمة وتجنب الافتراضات."
 description: Technology-agnostic blueprint generator for creating comprehensive copilot-instructions.md files that guide GitHub Copilot to produce code consistent with project standards, architecture patterns, and exact technology versions by analyzing existing codebase patterns and avoiding assumptions.
 description_zh: "技术无关的蓝图生成器：分析现有代码库的模式，生成完整的 copilot-instructions.md，让 Copilot 输出符合项目标准、架构模式与确切技术版本的代码，避免臆断。配置 Copilot 项目指令时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Generate copilot-instructions.md from our codebase"
   - "Make Copilot follow our .NET conventions"
 examples_zh:
   - "根据代码库生成 copilot-instructions.md"
   - "让 Copilot 遵守我们的 .NET 约定"
+examples_ar:
+  - "ولّد copilot-instructions.md من قاعدة الكود لدينا"
+  - "اجعل Copilot يتبع اصطلاحات .NET لدينا"
 author: GitHub
 version: 1.0.0
 tags:

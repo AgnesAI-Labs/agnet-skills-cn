@@ -1,17 +1,23 @@
 ---
 name: springboot-verification
+name_ar: "التحقق من Spring Boot"
 name_zh: "Spring Boot 发布校验"
+description_ar: "حلقة تحقق لمشاريع Spring Boot: البناء، والتحليل الساكن، والاختبارات مع التغطية، وفحوصات الأمان، ومراجعة الفروق قبل الإصدار أو طلب الدمج."
 description: "Bucle de verificación para proyectos Spring Boot: build, análisis estático, pruebas con cobertura, escaneos de seguridad y revisión de diff antes del lanzamiento o PR."
 description_zh: "Spring Boot 项目验证循环：构建、静态分析、带覆盖率测试、安全扫描与 diff 评审。PR 前、大改动后或部署前使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Run the verification loop before the PR"
   - "Check security scans in the loop"
 examples_zh:
   - "提 PR 前跑一遍校验循环"
   - "把安全扫描加进校验里"
+examples_ar:
+  - "شغّل حلقة التحقق قبل طلب الدمج"
+  - "تحقّق من فحوصات الأمان في الحلقة"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

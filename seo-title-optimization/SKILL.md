@@ -1,5 +1,6 @@
 ---
 name: seo-title-optimization
+name_ar: "تحسين عناوين SEO"
 description: >-
   Rewrite and audit SEO page titles, title tags, MDX frontmatter titles, H1
   alignment, and bulk title improvements. Use when the user mentions titles,
@@ -11,6 +12,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - seo
   - title
@@ -19,11 +21,15 @@ examples:
   - Use seo title optimization for this task
   - Help me apply seo title optimization to my current project
 name_zh: "SEO 标题优化"
+description_ar: "يعيد كتابة وتدقيق عناوين صفحات SEO، ووسوم العناوين، وعناوين frontmatter في MDX، ومواءمة H1، وتحسين العناوين بالجملة. يُستخدم عندما يذكر المستخدم العناوين أو وسوم العناوين أو عناوين SERP أو عناوين البيانات الوصفية أو عناوين SEO أو CTR أو الاقتطاع أو يطلب تحسين العناوين عبر الصفحات."
 description_zh: >-
   重写和审查页面标题、title 标签、MDX frontmatter 标题与 H1 一致性，围绕目标搜索词提升排名和点击率，支持批量优化整站标题。
 examples_zh:
   - "把这 20 个页面的 SEO 标题重写一遍，避免搜索结果被截断"
   - "检查博客文章的 title 和 H1 是否一致，并给出优化后的标题"
+examples_ar:
+  - "استخدم تحسين عناوين SEO لهذه المهمة"
+  - "ساعدني في تطبيق تحسين عناوين SEO على مشروعي الحالي"
 ---
 
 # SEO title optimization

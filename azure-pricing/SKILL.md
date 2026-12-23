@@ -1,17 +1,23 @@
 ---
 name: azure-pricing
+name_ar: "تسعير Azure"
 name_zh: "Azure 价格查询"
+description_ar: "يجلب أسعار Azure للبيع بالتجزئة في الوقت الفعلي عبر Azure Retail Prices API (prices.azure.com) ويقدّر استهلاك أرصدة وكلاء Copilot Studio. استخدمها عندما يسأل المستخدم عن تكلفة أي خدمة Azure، أو يريد مقارنة أسعار SKU، أو يحتاج بيانات تسعير لتقدير التكلفة، أو يذكر تسعير Azure أو تكاليف Azure أو فوترة Azure، أو يسأل عن تسعير Copilot Studio أو Copilot Credits أو تقدير استخدام الوكلاء. يغطي الحوسبة والتخزين والشبكات وقواعد البيانات والذكاء الاصطناعي وCopilot Studio وسائر عائلات خدمات Azure."
 description: Fetches real-time Azure retail pricing using the Azure Retail Prices API (prices.azure.com) and estimates Copilot Studio agent credit consumption. Use when the user asks about the cost of any Azure service, wants to compare SKU prices, needs pricing data for a cost estimate, mentions Azure pricing, Azure costs, Azure billing, or asks about Copilot Studio pricing, Copilot Credits, or agent usage estimation. Covers compute, storage, networking, databases, AI, Copilot Studio, and all other Azure service families.
 description_zh: "通过 Azure Retail Prices API 实时查询 Azure 各服务的零售价格并估算 Copilot Studio 智能体积分消耗，覆盖计算、存储、网络、数据库、AI 等全部服务族，无需认证。想了解或对比 Azure 价格时使用。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 examples:
   - "How much does a D4s v5 VM cost per month?"
   - "Compare Premium vs Standard SKU pricing"
 examples_zh:
   - "D4s v5 虚拟机每月多少钱？"
   - "对比一下 Premium 和 Standard 的价格"
+examples_ar:
+  - "كم تكلفة جهاز VM من نوع D4s v5 شهريًا؟"
+  - "قارن تسعير SKU من فئة Premium مقابل Standard"
 author: anthonychu
 version: 1.2
 tags:

@@ -1,17 +1,23 @@
 ---
 name: expo-data-fetching
+name_ar: "جلب البيانات في Expo"
 name_zh: "Expo 数据请求"
+description_ar: "تنفيذ أو تصحيح جلب البيانات في تطبيقات Expo. يُستخدم لاستدعاءات fetch API وReact Query وSWR والطلبات الموثقة والتخزين المؤقت وإعادة المحاولات ودعم عدم الاتصال وحالات التحميل والخطأ أو محمّلات بيانات Expo Router ‏(useLoaderData)."
 description: Implement or debug data fetching in Expo apps. Use for fetch API calls, React Query, SWR, authenticated requests, caching, retries, offline support, loading and error states, or Expo Router data loaders (useLoaderData).
 description_zh: "Expo 应用中数据请求的实现与调试：fetch 调用、React Query、SWR、认证请求、缓存、重试、离线支持、加载与错误态，以及 Expo Router 的 useLoaderData。所有网络相关工作必用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 examples:
   - "Add React Query for this data fetching"
   - "Handle offline mode and retries"
 examples_zh:
   - "用 React Query 接一下这份数据"
   - "处理一下离线模式和重试"
+examples_ar:
+  - "أضف React Query لجلب البيانات هذا"
+  - "تعامل مع وضع عدم الاتصال وإعادة المحاولات"
 author: Expo
 version: 1.0.0
 tags:

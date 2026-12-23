@@ -1,5 +1,6 @@
 ---
 name: cco-review
+name_ar: "مراجعة CCO"
 description: >-
   Challenge a churn, retention, segment or CS hiring plan. Use whenever asked or
   /c-level-agents:cco-review.
@@ -9,6 +10,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - cco
   - review
@@ -16,11 +18,15 @@ examples:
   - Use cco review for this task
   - Help me apply cco review to my current project
 name_zh: "CCO 客户成功评审"
+description_ar: "تحدَّ خطة تسرّب أو احتفاظ أو تقسيم أو توظيف CS. تُستخدم كلما طُلب ذلك أو عند /c-level-agents:cco-review."
 description_zh: >-
   以首席客户官视角对留存、客户分层或客户成功团队扩张计划提出六项尖锐质疑，适合在董事会汇报或重要招聘前做压力测试。
 examples_zh:
   - "帮我用 CCO 视角挑战一下这份客户分层调整方案"
   - "我们准备扩招 CSM，先帮我按留存和覆盖模型过一遍"
+examples_ar:
+  - "استخدم مراجعة CCO لهذه المهمة"
+  - "ساعدني في تطبيق مراجعة CCO على مشروعي الحالي"
 ---
 
 # /c-level-agents:cco-review — CCO Forcing Questions

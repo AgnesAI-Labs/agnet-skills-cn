@@ -1,5 +1,6 @@
 ---
 name: "performing-content-security-policy-bypass"
+name_ar: "تجاوز سياسة أمان المحتوى"
 description: >-
   Analyze Content-Security-Policy headers and bypass them to achieve cross-site scripting by exploiting unsafe-inline/unsafe-eval, whitelisted JSONP endpoints, base-uri and form-action gaps, and nonce/hash weaknesses, then exfiltrate data even without script-src control. Use during web application security assessments or bug bounty hunting when XSS is found but blocked by CSP, or when auditing CSP header configuration for weaknesses.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - content
   - security
@@ -17,10 +19,14 @@ examples:
   - Use performing content security policy bypass for this task
   - Help me apply performing content security policy bypass to my current project
 name_zh: "CSP 策略绕过"
+description_ar: "حلّل ترويسات Content-Security-Policy وتجاوزها لتحقيق XSS عبر استغلال unsafe-inline/unsafe-eval ونقاط نهاية JSONP المدرجة في القائمة البيضاء وثغرات base-uri وform-action وضعف nonce/hash، ثم تهريب البيانات حتى دون التحكم بـ script-src. استخدمه أثناء تقييمات أمان تطبيقات الويب أو مكافآت الأخطاء عندما تُكتشف XSS لكن CSP يحجبها، أو عند تدقيق إعداد ترويسة CSP بحثًا عن ضعف."
 description_zh: "分析站点的 CSP 响应头，利用 unsafe-inline/unsafe-eval、白名单 JSONP 端点、base-uri 与 form-action 缺口及 nonce/hash 弱点绕过限制，在 XSS 被拦截时完成脚本执行与数据外带，适用于 Web 渗透测试与 CSP 配置审计。"
 examples_zh:
   - "这个站点的 XSS 被 CSP 拦住了，帮我找绕过方式并尝试外带数据"
   - "审计一下目标应用的 CSP 响应头有哪些可利用的缺口"
+examples_ar:
+  - "استخدم تجاوز سياسة أمان المحتوى لهذه المهمة"
+  - "ساعدني في تطبيق تجاوز سياسة أمان المحتوى على مشروعي الحالي"
 ---
 
 # Performing Content Security Policy Bypass

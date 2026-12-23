@@ -1,5 +1,6 @@
 ---
 name: "jcadcg-experiments"
+name_ar: "التجارب — JCAD&CG"
 description: >-
   在为《计算机辅助设计与图形学学报》(Journal of Computer-Aided Design & Computer Graphics, JCAD&CG) 设计与呈现实验证据时调用。覆盖图形学/CAD 论文特有的证据：几何精度指标(Chamfer/Hausdorff)、渲染质量(PSNR/SSIM/LPIPS)、可视化有效性与用户研究、公平基线与相同预算对比、消融、时间与显存开销、渲染图与几何误差色图呈现、以及主客观评测与统计口径。适用于把方法主张与图形/几何证据一一绑定、避免"只有指标无视觉对比"或"基线不公平"在外审被质疑的场景。
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jcadcg
   - experiments
@@ -15,10 +17,14 @@ examples:
   - Use jcadcg experiments for this task
   - Help me apply jcadcg experiments to my current project
 name_zh: "《计算机辅助设计与图形学学报》实验设计"
+description_ar: "استخدمها عند تصميم وعرض الأدلة التجريبية لورقة في Journal of Computer-Aided Design & Computer Graphics (JCAD&CG). تغطي الأدلة الخاصة بأوراق الرسوميات/CAD: مقاييس الدقة الهندسية (Chamfer/Hausdorff)، وجودة التصيير (PSNR/SSIM/LPIPS)، وفعالية التصور ودراسات المستخدمين، والمقارنات العادلة مع خطوط أساس وبنفس الميزانية، والاستئصال (ablation)، وتكاليف الوقت وذاكرة GPU، وعرض صور التصيير وخرائط ألوان الخطأ الهندسي، والتقييمات الذاتية والموضوعية والمعايير الإحصائية. مناسبة لربط ادعاءات الطريقة بأدلة الرسوميات/الهندسة واحدًا لواحد وتجنب الاعتراضات في المراجعة الخارجية مثل «مقاييس بلا مقارنة بصرية» أو «خط أساس غير عادل»."
 description_zh: "设计《计算机辅助设计与图形学学报》的图形与几何实验并呈现证据：Chamfer/Hausdorff 几何精度、PSNR/SSIM/LPIPS 渲染质量、可视化有效性与用户研究、同预算公平基线、消融、时间与显存开销，以及几何误差色图和主客观评测口径。"
 examples_zh:
   - "帮我检查这篇渲染论文的实验，看看《计算机辅助设计与图形学学报》外审会不会说只有指标没有视觉对比"
   - "几何处理论文的消融和开销实验怎么组织，才能符合《计算机辅助设计与图形学学报》的要求？"
+examples_ar:
+  - "استخدم التجارب — JCAD&CG لهذه المهمة"
+  - "ساعدني في تطبيق التجارب — JCAD&CG على مشروعي الحالي"
 ---
 
 # 《计算机辅助设计与图形学学报》实验设计与呈现

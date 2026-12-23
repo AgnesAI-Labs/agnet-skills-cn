@@ -1,5 +1,6 @@
 ---
 name: "jep-writing-style"
+name_ar: "أسلوب الكتابة — JEP"
 description: >-
   Use when revising sentence-level voice and the abstract/opening for a Journal of Economic Perspectives (JEP) article — engaging, clear, authoritative-but-readable, minimal notation. Polishes prose and front matter; defer structure to jep-narrative-arc and evidence framing to jep-evidence-without-equations.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jep
   - style
@@ -15,10 +17,14 @@ examples:
   - Use jep writing style for this task
   - Help me apply jep writing style to my current project
 name_zh: "《Journal of Economic Perspectives》写作风格"
+description_ar: "استخدمها عند مراجعة صوت الجملة والملخص/الافتتاحية لمقالة Journal of Economic Perspectives (JEP) — جاذبة وواضحة وموثوقة لكن مقروءة، بترميز أدنى. تصقل النص والمقدمات؛ وأرجئ البنية إلى jep-narrative-arc وتأطير الأدلة إلى jep-evidence-without-equations."
 description_zh: "打磨《Journal of Economic Perspectives》句子层面的声音与摘要、开头：主动语态、平实动词、引人入胜又权威易读，少符号少术语，避免摘要写成带方法和结果的论文摘要。"
 examples_zh:
   - "我的 JEP 摘要写得像论文摘要，帮我改成有钩子的通俗版本"
   - "帮我改掉 JEP 稿件里的被动句、模糊限制语和残余的数学符号"
+examples_ar:
+  - "استخدم أسلوب الكتابة — JEP لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب الكتابة — JEP على مشروعي الحالي"
 ---
 
 # JEP Writing Style (jep-writing-style)

@@ -1,5 +1,6 @@
 ---
 name: practice-plan-creator
+name_ar: "مُنشئ خطط التدريب"
 description: >-
   Design sport-specific practice sessions. Drills by skill level and time,
   warm-up, skill work, scrimmage, cool-down.
@@ -9,6 +10,7 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - practice
   - plan
@@ -17,11 +19,15 @@ examples:
   - Use practice plan creator for this task
   - Help me apply practice plan creator to my current project
 name_zh: "运动训练计划生成"
+description_ar: "يصمّم جلسات تدريب خاصة بالرياضة: تمارين حسب مستوى المهارة والوقت، والإحماء، والعمل المهاري، والمباراة التجريبية، والتهدئة."
 description_zh: >-
   按运动项目设计训练课，根据技能水平和可用时间安排热身、技术练习、对抗赛和放松环节，并给出合理的训练节奏和进阶方案。
 examples_zh:
   - "帮我设计一节 90 分钟的青少年篮球训练课，包含热身和对抗练习"
   - "给周末的足球训练安排一套适合初学者的带球和传球练习"
+examples_ar:
+  - "استخدم مُنشئ خطط التدريب لهذه المهمة"
+  - "ساعدني في تطبيق مُنشئ خطط التدريب على مشروعي الحالي"
 ---
 
 # Practice Plan Creator

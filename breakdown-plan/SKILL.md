@@ -1,17 +1,23 @@
 ---
 name: breakdown-plan
+name_ar: "تفكيك الخطة"
 name_zh: "项目计划拆解"
+description_ar: "موجز تخطيط المشكلات والأتمتة يولّد خطط مشاريع شاملة بتسلسل Epic > Feature > Story/Enabler > Test، والتبعيات، والأولويات، والتتبع الآلي."
 description: "Issue Planning and Automation prompt that generates comprehensive project plans with Epic > Feature > Story/Enabler > Test hierarchy, dependencies, priorities, and automated tracking."
 description_zh: "生成带 Epic > Feature > Story/Enabler > Test 层级的完整项目计划，包含依赖关系、优先级与自动化追踪。把特性物料转成 GitHub 项目计划时使用。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 examples:
   - "Generate a project plan with epic hierarchy"
   - "Break these features into tracked issues"
 examples_zh:
   - "生成一份带层级结构的项目计划"
   - "把这些特性拆成可追踪的 issue"
+examples_ar:
+  - "ولّد خطة مشروع بتسلسل epic هرمي"
+  - "قسّم هذه الميزات إلى مشكلات متتبعة"
 author: GitHub
 version: 1.0.0
 tags:

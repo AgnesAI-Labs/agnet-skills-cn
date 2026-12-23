@@ -1,5 +1,6 @@
 ---
 name: "jedpsych-data-analysis"
+name_ar: "تحليل البيانات — JEP"
 description: >-
   Use when analyzing and reporting results for a Journal of Educational Psychology manuscript. JEP expects analyses that respect nesting (multilevel/SEM/growth models), report educationally meaningful effect sizes with confidence intervals, test mechanisms (mediation/moderation), and follow JARS with full disclosure. Guides analysis norms; it does not fabricate results.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jedpsych
   - data
@@ -16,10 +18,14 @@ examples:
   - Use jedpsych data analysis for this task
   - Help me apply jedpsych data analysis to my current project
 name_zh: "《Journal of Educational Psychology》数据分析"
+description_ar: "استخدمها عند تحليل وتقرير النتائج لمخطوطة Journal of Educational Psychology. تتوقع JEP تحليلات تحترم التداخل (نماذج متعددة المستويات/SEM/النمو)، وتقرير أحجام أثر ذات دلالة تربوية مع فترات ثقة، واختبار الآليات (الوساطة/التعديل)، واتباع JARS مع إفصاح كامل. توجّه معايير التحليل؛ ولا تختلق النتائج."
 description_zh: "分析《Journal of Educational Psychology》稿件的结果时，需用多层模型、SEM 或增长模型处理学生嵌套于班级和学校的结构，报告带置信区间的教育意义效应量，检验中介或调节机制，并按 JARS 完整披露。"
 examples_zh:
   - "这份教育心理学投稿的多层模型结果和效应量该怎么报告"
   - "审稿人要求补做机制检验和 JARS 披露，帮我梳理分析方案"
+examples_ar:
+  - "استخدم تحليل البيانات — JEP لهذه المهمة"
+  - "ساعدني في تطبيق تحليل البيانات — JEP على مشروعي الحالي"
 ---
 
 # Data Analysis (jedpsych-data-analysis)

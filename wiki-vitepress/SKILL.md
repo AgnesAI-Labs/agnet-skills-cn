@@ -1,17 +1,23 @@
 ---
 name: wiki-vitepress
+name_ar: "ويكي VitePress"
 name_zh: "VitePress 打包"
+description_ar: "يحزم ويكي Markdown المولّد في موقع ثابت VitePress بسمة داكنة، ومخططات Mermaid للوضع الداكن مع تكبير بالنقر، ومخرجات بناء للإنتاج. يُستخدم عندما يريد المستخدم إنشاء موقع قابل للتصفح من صفحات الويكي المولّدة."
 description: Packages generated wiki Markdown into a VitePress static site with dark theme, dark-mode Mermaid diagrams with click-to-zoom, and production build output. Use when the user wants to create a browsable website from generated wiki pages.
 description_zh: "把生成的 wiki markdown 打包成 VitePress 静态站：暗色主题、支持点击放大的暗色 Mermaid 图与生产构建产物。要把 wiki 变成可浏览网站时使用。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 examples:
   - "Package our wiki as a VitePress site"
   - "Build the docs for production"
 examples_zh:
   - "把我们的 wiki 打包成 VitePress 站点"
   - "做一次生产构建"
+examples_ar:
+  - "احزم الويكي الخاص بنا كموقع VitePress"
+  - "ابنِ التوثيق للإنتاج"
 author: Microsoft
 version: 1.0.0
 tags:

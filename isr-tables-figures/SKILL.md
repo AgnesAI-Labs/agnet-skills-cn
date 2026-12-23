@@ -1,5 +1,6 @@
 ---
 name: "isr-tables-figures"
+name_ar: "الجداول والأشكال في ISR"
 description: >-
   Use when designing the exhibits for an Information Systems Research (ISR) manuscript — correlation/measurement tables, estimation results, model/equilibrium figures, design-science evaluation tables, and the split between main text and the electronic companion under ISR's 32-page text / 38-page total cap. Finalizes exhibits; it does not run the analysis (isr-data-analysis) or polish prose (isr-writing-style).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - isr
   - tables
@@ -16,10 +18,14 @@ examples:
   - Use isr tables figures for this task
   - Help me apply isr tables figures to my current project
 name_zh: "《Information Systems Research》图表规范"
+description_ar: "يُستخدم عند تصميم المعروضات لمخطوطة Information Systems Research (ISR) — جداول الارتباط/القياس، ونتائج التقدير، وأشكال النماذج/التوازن، وجداول تقييم علم التصميم، والفصل بين النص الرئيسي والملحق الإلكتروني وفق سقف ISR البالغ 32 صفحة نص / 38 صفحة إجمالاً. يُنهي المعروضات؛ ولا يشغّل التحليل (isr-data-analysis) ولا يصقل النثر (isr-writing-style)."
 description_zh: "设计 ISR 稿件的表格与图件：包括相关与测量表、估计结果表、模型与均衡图、设计科学评估表，并在正文 32 页、全文 38 页的上限下决定哪些进正文、哪些移入电子附录，确保图表自足且符合 INFORMS 版式。"
 examples_zh:
   - "ISR 正文超页了，帮我判断哪些表格和证明可以移到电子附录"
   - "帮我按 INFORMS 排版风格整理 ISR 论文的估计结果表和模型图"
+examples_ar:
+  - "استخدم الجداول والأشكال في ISR لهذه المهمة"
+  - "ساعدني في تطبيق الجداول والأشكال في ISR على مشروعي الحالي"
 ---
 
 # Tables, Figures & the Electronic Companion (isr-tables-figures)

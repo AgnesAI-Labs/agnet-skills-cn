@@ -1,5 +1,6 @@
 ---
 name: "mathfin-workflow"
+name_ar: "سير عمل التمويل الرياضي"
 description: >-
   Router for a Mathematical Finance (Wiley) manuscript — decides which mathfin sub-skill to use next across the theorem-first lifecycle, from problem selection through Wiley Research Exchange submission and revision. Use when orienting a financial-mathematics paper built on stochastic analysis and full proofs, or when unsure which stage is the current bottleneck.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - mathfin
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use mathfin workflow for this task
   - Help me apply mathfin workflow to my current project
 name_zh: "《Mathematical Finance》项目流程"
+description_ar: "موجّه لمخطوطة Mathematical Finance (Wiley) — يقرر أي مهارة mathfin فرعية تستخدم تاليًا عبر دورة الحياة النظرية أولاً، من اختيار المشكلة إلى التقديم والمراجعة في Wiley Research Exchange. استخدمه عند توجيه ورقة رياضيات مالية مبنية على التحليل التصادفي وبراهين كاملة، أو عند عدم اليقين بشأن المرحلة التي تشكل العقبة الحالية."
 description_zh: "数理金融投稿全生命周期的路由器，从选题、定理构建、写作、数值实验到 Wiley Research Exchange 投稿与修改，根据当前瓶颈把稿件导向对应的 mathfin 子技能。"
 examples_zh:
   - "我的数理金融论文写了半年，不知道现在该先补定理还是攻略读"
   - "帮我梳理投 Mathematical Finance 的完整阶段和当前该用的子技能"
+examples_ar:
+  - "استخدم سير عمل التمويل الرياضي لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل التمويل الرياضي على مشروعي الحالي"
 ---
 
 # Workflow Router (mathfin-workflow)

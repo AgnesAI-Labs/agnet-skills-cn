@@ -1,17 +1,23 @@
 ---
 name: folder-structure-blueprint-generator
+name_ar: "مولّد مخطط بنية المجلدات"
 name_zh: "目录结构蓝图"
+description_ar: "مطالبة شاملة مستقلة عن التقنية لتحليل وتوثيق بنى مجلدات المشاريع. تكتشف أنواع المشاريع تلقائيًا (.NET، Java، React، Angular، Python، Node.js، Flutter)، وتولّد مخططات مفصلة مع خيارات التصور، وأعراف التسمية، وأنماط وضع الملفات، وقوالب الامتداد للحفاظ على تنظيم متسق للشيفرة عبر طوابق تقنية متنوعة."
 description: Comprehensive technology-agnostic prompt for analyzing and documenting project folder structures. Auto-detects project types (.NET, Java, React, Angular, Python, Node.js, Flutter), generates detailed blueprints with visualization options, naming conventions, file placement patterns, and extension templates for maintaining consistent code organization across diverse technology stacks.
 description_zh: "分析和文档化项目目录结构的提示词生成器：自动识别 .NET、Java、React、Python 等技术栈，产出带可视化、命名约定与文件归属模式的详细蓝图，保持多技术栈代码组织一致。规划目录结构规范时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Generate a folder structure blueprint"
   - "Document our repo's directory conventions"
 examples_zh:
   - "生成一份目录结构蓝图"
   - "把仓库的目录约定文档化"
+examples_ar:
+  - "توليد مخطط لبنية المجلدات"
+  - "وثّق أعراف المجلدات في مستودعنا"
 author: GitHub
 version: 1.0.0
 tags:

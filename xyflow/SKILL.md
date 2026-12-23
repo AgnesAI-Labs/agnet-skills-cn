@@ -1,5 +1,6 @@
 ---
 name: xyflow
+name_ar: "مكتبات xyflow للرسوم العقدية"
 description: >-
   xyflow is the library family behind React Flow (@xyflow/react) and Svelte Flow
   (@xyflow/svelte) for building node-based editors: draggable nodes, connectable
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
+category_name_ar: "إنتاجية المكتب"
 tags:
   - react-flow
   - xyflow
@@ -24,11 +26,15 @@ examples:
   - Use xyflow for this task
   - Help me apply xyflow to my current project
 name_zh: "xyflow 节点编辑器"
+description_ar: "xyflow هي عائلة المكتبات وراء React Flow (@xyflow/react) وSvelte Flow (@xyflow/svelte) لبناء محررات قائمة على العقد: عقد قابلة للسحب، وحواف قابلة للربط، وتكبير وتحريك. يُستخدم عندما يطلب المستخدم «بناء محرر سير عمل»، «إضافة رسم عقدي أو مخطط انسيابي إلى التطبيق»، «إنشاء منشئ خطوط أنابيب بالسحب والإفلات»، «إنشاء عقد مخصصة بمقابض»، أو «حفظ واستعادة مخطط React Flow». يغطي إعداد v12، والحالة المتحكم بها، والعقد المخصصة، والمقابض، والموفّرين، والحفظ الدائم."
 description_zh: >-
   使用 React Flow（@xyflow/react）和 Svelte Flow 背后的 xyflow 库族构建节点式编辑器，实现可拖拽节点、可连接边、缩放平移、自定义节点与状态持久化。
 examples_zh:
   - "用 React Flow 做一个可拖拽节点的审批流程编辑器"
   - "给这个 xyflow 画布添加带多个连接点的自定义节点并支持保存恢复"
+examples_ar:
+  - "استخدم مكتبات xyflow للرسوم العقدية لهذه المهمة"
+  - "ساعدني في تطبيق مكتبات xyflow للرسوم العقدية على مشروعي الحالي"
 ---
 
 # xyflow — node-based editors for React and Svelte

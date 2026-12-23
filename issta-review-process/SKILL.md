@@ -1,5 +1,6 @@
 ---
 name: "issta-review-process"
+name_ar: "عملية مراجعة ISSTA"
 description: >-
   Use when explaining or planning around ISSTA peer review, covering double-anonymous reviewing, the two-phase review with early rejection (two or three PC reviews), the Accept/Major-Revision/Reject outcome model, the phase-two major-revision resubmission, the named evaluation criteria, how the decision is actually synthesized, and how earlier editions ran multiple rolling deadlines.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - issta
   - review
@@ -16,10 +18,14 @@ examples:
   - Use issta review process for this task
   - Help me apply issta review process to my current project
 name_zh: "ISSTA 审稿流程"
+description_ar: "يُستخدم لشرح أو التخطيط حول المراجعة المفتوحة في ISSTA، بما يغطي المراجعة مزدوجة التعمية، والمراجعة على مرحلتين مع الرفض المبكر (مراجعتا أو ثلاث لجنة برنامج)، ونموذج Accept/Major-Revision/Reject، وإعادة تقديم المراجعة الكبرى في المرحلة الثانية، ومعايير التقييم المسماة، وكيفية تركيب القرار فعلاً، وكيف شغّلت الطبعات السابقة مواعيد متعددة متدحرجة."
 description_zh: "解释并规划 ISSTA 评审：双匿名审稿、带早期拒稿的两阶段评审（先有两三位程序委员评审）、Accept/Major Revision/Reject 的结果模型、第二阶段大修再交、明确列出的评估标准、决定如何综合，以及往年多轮滚动截止的做法。"
 examples_zh:
   - "ISSTA 的两阶段审稿和早期拒稿是怎么运作的？帮我判断论文处于哪个阶段"
   - "ISSTA 为什么会有 Major Revision，我需要为它提前准备什么？"
+examples_ar:
+  - "استخدم عملية مراجعة ISSTA لهذه المهمة"
+  - "ساعدني في تطبيق عملية مراجعة ISSTA على مشروعي الحالي"
 ---
 
 # ISSTA Review Process

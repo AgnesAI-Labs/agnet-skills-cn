@@ -1,5 +1,6 @@
 ---
 name: "acm-siggraph-eurographics-symposium-on-computer-animation"
+name_ar: "مؤتمر SCA لرسوم الحاسوب المتحركة"
 description: >-
   Use when targeting ACM SIGGRAPH/Eurographics Symposium on Computer Animation (SCA) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for computer animation.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - acm
   - siggraph
@@ -19,10 +21,14 @@ examples:
   - Use acm siggraph eurographics symposium on computer animation for this task
   - Help me apply acm siggraph eurographics symposium on computer animation to my current project
 name_zh: "SCA 会议匹配"
+description_ar: "يُستخدم عند استهداف ACM SIGGRAPH/Eurographics Symposium on Computer Animation (SCA) أو تقرير مدى ملاءمة مخطوطة علوم حاسوب لهذا المحفل. يضبط ملاءمة المؤتمر، والتأطير، وعتبة الأدلة، وفحوص دورة التقديم، وموقف الرد، ومخاطر الرفض السريع (desk-reject) لرسوم الحاسوب المتحركة."
 description_zh: "动画、角色运动、物理仿真、控制、群体与可变形模型方向论文的 SCA 匹配：强调以运动质量和技术机理展示贡献，并覆盖 ACM SIGGRAPH/Eurographics 计算动画研讨会的定位改写、投稿周期核查、审稿回复与桌拒风险。"
 examples_zh:
   - "我这篇角色运动合成和物理仿真论文适合投 SCA 吗？"
   - "帮我按 SCA 的口味重写这篇群体动画论文的贡献陈述和运动质量评估"
+examples_ar:
+  - "استخدم مؤتمر SCA لرسوم الحاسوب المتحركة لهذه المهمة"
+  - "ساعدني في تطبيق مؤتمر SCA لرسوم الحاسوب المتحركة على مشروعي الحالي"
 ---
 
 # ACM SIGGRAPH/Eurographics Symposium on Computer Animation (SCA)

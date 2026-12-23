@@ -1,5 +1,6 @@
 ---
 name: contentful
+name_ar: "Contentful"
 description: >-
   Contentful is an API-first headless CMS: content lives in typed content models
   and is served through the Content Delivery API (published, CDN), the Content
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - headless-cms
   - contentful
@@ -24,11 +26,15 @@ examples:
   - Use contentful for this task
   - Help me apply contentful to my current project
 name_zh: "Contentful 无头 CMS"
+description_ar: "Contentful هو CMS بلا رأس قائم على API أولاً: يعيش المحتوى في نماذج محتوى مطبوعة ويُقدم عبر Content Delivery API (منشور، CDN)، وContent Preview API (مسودات) وContent Management API (كتابات). استخدمه عندما يريد المستخدم جلب إدخالات Contentful في موقع أو تطبيق، أو كتابة أنواعها في TypeScript، أو عرض النص الغني، أو حل الإدخالات والأصول المرتبطة، أو معاينة المسودات، أو كتابة/نشر الإدخالات من سكربت، أو إطلاق عمليات إعادة بناء بخطافات الويب."
 description_zh: >-
   Contentful 是 API 优先的无头 CMS，通过 Delivery、Preview 和 Management API 读写类型化内容，支持 TypeScript 类型、富文本渲染、关联资源解析和草稿预览。
 examples_zh:
   - "帮我在首页显示最新的 5 篇文章和作者名，数据从 Contentful 取"
   - "怎么用 Contentful 渲染文章正文里的嵌入图片？"
+examples_ar:
+  - "استخدم Contentful لهذه المهمة"
+  - "ساعدني في تطبيق Contentful على مشروعي الحالي"
 ---
 
 # Contentful

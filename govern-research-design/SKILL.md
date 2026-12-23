@@ -1,5 +1,6 @@
 ---
 name: "govern-research-design"
+name_ar: "تصميم البحث لمجلة Governance"
 description: >-
   Use when defending the research design of a Governance: An International Journal of Policy, Administration, and Institutions manuscript — comparative/causal designs for governance & institutions, qualitative & comparative-historical case logic, mixed methods, and the measurement of governance/institutions. Governance judges each tradition on its own terms. Strengthens the design; it does not write code.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - govern
   - research
@@ -16,10 +18,14 @@ examples:
   - Use govern research design for this task
   - Help me apply govern research design to my current project
 name_zh: "《Governance: An International Journal of Policy, Administration, and Institutions》研究设计"
+description_ar: "استخدمه عند الدفاع عن تصميم البحث لمخطوطة في مجلة Governance: An International Journal of Policy, Administration, and Institutions — التصاميم المقارنة/السببية للحوكمة والمؤسسات، ومنطق الحالة النوعية والتاريخية المقارنة، والأساليب المختلطة، وقياس الحوكمة/المؤسسات. تحكم المجلة على كل تقليد وفق مصطلحاته الخاصة. يقوّي التصميم؛ ولا يكتب الكود."
 description_zh: "为 Governance 稿件辩护研究设计，覆盖治理与制度的比较因果设计、定性与比较历史案例逻辑、混合方法和治理与制度测量，强调该刊对每种研究传统的自有评判标准；能强化设计，不写代码。"
 examples_zh:
   - "我打算用比较历史分析研究两国的地方政府改革，Governance 审稿人会怎么看我的案例设计？"
   - "Governance 投稿的比较研究混合方法部分，怎么论证定量和定性证据的衔接？"
+examples_ar:
+  - "استخدم تصميم البحث لمجلة Governance لهذه المهمة"
+  - "ساعدني في تطبيق تصميم البحث لمجلة Governance على مشروعي الحالي"
 ---
 
 # Research Design (govern-research-design)

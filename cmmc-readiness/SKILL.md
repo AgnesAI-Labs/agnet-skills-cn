@@ -1,5 +1,6 @@
 ---
 name: cmmc-readiness
+name_ar: "جاهزية CMMC"
 description: >-
   Use when a defense contractor or subcontractor is preparing for a CMMC 2.0
   Level 2 self-assessment or C3PAO assessment, calculating or checking an SPRS
@@ -14,6 +15,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - cmmc
   - readiness
@@ -21,11 +23,15 @@ examples:
   - Use cmmc readiness for this task
   - Help me apply cmmc readiness to my current project
 name_zh: "CMMC 2.0 合规就绪"
+description_ar: "تُستخدم عندما يستعد مقاول دفاع أو مقاول من الباطن لتقييم CMMC 2.0 Level 2 الذاتي أو تقييم C3PAO، أو يحسب درجة SPRS أو يفحصها مقابل NIST SP 800-171 Rev 2، أو يقرر ما يمكن وضعه في POA&M، أو يتتبع إغلاق POA&M قبل انتهاء حالة Conditional، أو يحدد نطاق الأصول والأحواض ومزوّدي السحابة الذين يتعاملون مع CUI. يقيّم جميع المتطلبات الـ 110 بأوزان 32 CFR 170.24، ويمنع الفجوات التي لا يمكن تأجيلها أبدًا، ويصنّف جرد الأصول في فئات أصول CMMC."
 description_zh: >-
   帮助国防承包商准备 CMMC 2.0 Level 2 自评或 C3PAO 评估，按 NIST SP 800-171 Rev 2 核算 SPRS 分数、判断哪些缺口可放入 POA&M、跟踪整改期限并划定 CUI 资产范围。
 examples_zh:
   - "按 32 CFR 170.24 权重帮我们核算这 110 项 CMMC 要求的 SPRS 分数"
   - "整理 CUI 资产清单并划分 CMMC 资产类别，标出不能延期的缺口"
+examples_ar:
+  - "استخدم جاهزية CMMC لهذه المهمة"
+  - "ساعدني في تطبيق جاهزية CMMC على مشروعي الحالي"
 ---
 
 # CMMC Readiness

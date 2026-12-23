@@ -1,17 +1,23 @@
 ---
 name: docs-sync-audit
+name_ar: "تدقيق مزامنة المستندات"
 name_zh: "文档漂移审计"
+description_ar: "شغّل تدقيق انحراف توثيق للقراءة فقط لميزة أو PR أو فرع أو إصدار أو API أو تغيير تهيئة أو سير عمل أو CLI أو حزمة أو منطقة مستودع. استخدمها عندما يسأل المستخدم ما إذا كانت المستندات قديمة أو ناقصة أو غير متسقة مع الكود أو تحتاج إلى تحديث بعد تغييرات الكود. تفحص ملفات README وأدلة الإعداد ومستندات API ومستندات البيئة وسجلات التغيير والأمثلة والتعليقات والمستندات المولّدة والتعليمات الموجهة للمستخدم. ليست مراجعة كود عامة؛ بل تقارن ما تدّعيه المستندات بما يفعله الكود."
 description: Run a read-only documentation drift audit for a feature, PR, branch, release, API, configuration change, workflow, CLI, package, or repository area. Use when the user asks whether docs are stale, missing, inconsistent with code, or need updates after code changes. Checks README files, setup guides, API docs, env docs, changelogs, examples, comments, generated docs, and user-facing instructions. This is not a general code review; it compares what the docs claim against what the code does.
 description_zh: "对特性、PR、发布、API 或配置变更做只读的文档漂移审计：对照代码检查 README、指南、API 文档、环境变量、changelog、示例等是否过期或不一致，只报告差异不写代码。怀疑文档和代码不同步时使用。"
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 examples:
   - "Are our docs stale after this change?"
   - "Audit docs against the new API behavior"
 examples_zh:
   - "这次改动后文档过期了吗？"
   - "对照新 API 行为审计一下文档"
+examples_ar:
+  - "هل مستنداتنا قديمة بعد هذا التغيير؟"
+  - "دقّق المستندات مقابل سلوك API الجديد"
 author: GitHub
 version: 1.0.0
 tags:

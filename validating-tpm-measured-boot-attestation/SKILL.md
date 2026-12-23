@@ -1,5 +1,6 @@
 ---
 name: "validating-tpm-measured-boot-attestation"
+name_ar: "التحقق من إثبات الإقلاع المقيس بـ TPM"
 description: >-
   Verifies TPM 2.0 measured-boot integrity and remote attestation with tpm2-tools -- reading PCRs (tpm2_pcrread), replaying the boot event log, generating and checking signed quotes (tpm2_quote/tpm2_checkquote), and sealing secrets to a PCR policy. Use to confirm a system booted trusted firmware/kernel for Zero Trust device posture, detect boot-chain tampering via PCR drift, or build a golden-value baseline for fleet attestation.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - tpm
   - measured
@@ -17,10 +19,14 @@ examples:
   - Use validating tpm measured boot attestation for this task
   - Help me apply validating tpm measured boot attestation to my current project
 name_zh: "TPM 2.0 度量启动与远程证明验证"
+description_ar: "يتحقق من سلامة الإقلاع المقيس في TPM 2.0 والإثبات البعيد باستخدام tpm2-tools — قراءة PCRs (tpm2_pcrread)، وإعادة تشغيل سجل أحداث الإقلاع، وتوليد عروض موقّعة وفحصها (tpm2_quote/tpm2_checkquote)، وختم الأسرار وفق سياسة PCR. يُستخدم للتأكد من إقلاع نظام ببرمجية ثابتة/نواة موثوقة لوضعية أجهزة Zero Trust، أو كشف التلاعب بسلسلة الإقلاع عبر انحراف PCR، أو بناء خط أساس قيمي ذهبي لإثبات أسطول الأجهزة."
 description_zh: "用 tpm2-tools 验证 TPM 2.0 度量启动的完整性：读取 PCR、回放启动事件日志、生成并校验签名 quote、把秘密密封到 PCR 策略，用于确认系统启动链可信、发现 PCR 漂移和建立设备基线。"
 examples_zh:
   - "用 tpm2_pcrread 和 tpm2_eventlog 检查这台机器的启动链有没有被篡改"
   - "生成一个 TPM quote 并校验签名，为设备可信状态做远程证明"
+examples_ar:
+  - "استخدم التحقق من إثبات الإقلاع المقيس بـ TPM لهذه المهمة"
+  - "ساعدني في تطبيق التحقق من إثبات الإقلاع المقيس بـ TPM على مشروعي الحالي"
 ---
 # Validating TPM Measured Boot and Attestation
 

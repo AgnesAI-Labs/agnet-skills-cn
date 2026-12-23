@@ -1,5 +1,6 @@
 ---
 name: "cc-structured-abstract"
+name_ar: "الملخص المنظم لـ Cancer Cell"
 description: >-
   Use when writing the Cancer Cell (Cell Press) front matter — the Summary, eTOC blurb, Highlights, and graphical abstract. It crafts these short items for accuracy and impact; it does not write Results or calibrate statistics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cc
   - structured
@@ -16,10 +18,14 @@ examples:
   - Use cc structured abstract for this task
   - Help me apply cc structured abstract to my current project
 name_zh: "《Cancer Cell》摘要与亮点"
+description_ar: "تُستخدم عند كتابة المقدمة الأمامية لـ Cancer Cell (Cell Press) — Summary وeTOC blurb وHighlights والملخص الرسومي. يصوغ هذه العناصر القصيرة للدقة والأثر؛ ولا يكتب النتائج أو يعاير الإحصاءات."
 description_zh: "撰写 Cancer Cell 的前置短文本，包括 Summary 摘要、eTOC 简介、Highlights 要点和图形摘要，在准确与影响力之间打磨这些短文，不负责结果或统计。"
 examples_zh:
   - "帮我写 Cell Press 要求的 Cancer Cell Summary 和 Highlights"
   - "帮我打磨 Cancer Cell 的 eTOC blurb 和图形摘要思路"
+examples_ar:
+  - "استخدم الملخص المنظم لـ Cancer Cell لهذه المهمة"
+  - "ساعدني في تطبيق الملخص المنظم لـ Cancer Cell على مشروعي الحالي"
 ---
 
 # Summary, Highlights & Graphical Abstract (cc-structured-abstract)

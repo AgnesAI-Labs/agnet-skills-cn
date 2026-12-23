@@ -1,17 +1,23 @@
 ---
 name: brag-sheet
+name_ar: "سجل الإنجازات"
 name_zh: "工作成果汇总"
+description_ar: "يحوّل «ماذا أنجزت؟» الغامضة إلى عبارات تأثير مدعومة بالأدلة لمراجعات الأداء والمراجعات الذاتية وملفات الترقية والتحديثات الأسبوعية. يستخرج بشكل فريد سجلات جلسات Copilot CLI لإعادة بناء العمل المنسي، إضافة إلى التزامات git وPRs في GitHub. يفرض عقد تأثير من 3 أجزاء (فعل → نتيجة → دليل). يعمل مستقلًا بدون تبعيات. يُفعّل لـ: «brag»، «log work»، «what did I do»، «backfill my work history»، «performance review»، «self-review»، «self assessment»، «write impact statement»، «review prep»، «promo packet»، «promotion case»، «weekly update»، «status report»، «accomplishments»، «what did I ship»، «I forgot to log my work»، «summarize my work»، «track my wins»، «what should I highlight»، «end of half»، «career growth»، «work journal»، أو أي طلب لتوثيق إنجازات العمل أو تلخيصها أو تنظيمها."
 description: "Turn vague \"what did I do?\" into evidence-backed impact statements for performance reviews, self-reviews, promotion packets, and weekly updates. Uniquely mines Copilot CLI session logs to reconstruct forgotten work, plus git commits and GitHub PRs. Enforces a 3-part impact contract (action → result → evidence). Works standalone with zero dependencies. Trigger for: \"brag\", \"log work\", \"what did I do\", \"backfill my work history\", \"performance review\", \"self-review\", \"self assessment\", \"write impact statement\", \"review prep\", \"promo packet\", \"promotion case\", \"weekly update\", \"status report\", \"accomplishments\", \"what did I ship\", \"I forgot to log my work\", \"summarize my work\", \"track my wins\", \"what should I highlight\", \"end of half\", \"career growth\", \"work journal\", or any request to document, summarize, or organize work accomplishments."
 description_zh: "把模糊的我都干了什么变成有证据支撑的影响力陈述，用于绩效自评、晋升材料和周报；独有地挖掘 Copilot CLI 会话日志、git 提交和 GitHub PR 重建被遗忘的工作，强制三段式结构（动作→结果→证据）。写周报或准备评审时使用。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 examples:
   - "Summarize what I shipped this month"
   - "Build my promotion packet from git history"
 examples_zh:
   - "汇总一下我这个月交付了什么"
   - "从 git 历史整理我的晋升材料"
+examples_ar:
+  - "لخّص ما أنجزته هذا الشهر"
+  - "ابنِ ملف ترقيتي من تاريخ git"
 author: GitHub
 version: 1.1
 tags:

@@ -1,5 +1,6 @@
 ---
 name: data-quality-auditor
+name_ar: "مدقق جودة البيانات"
 description: >-
   Use before analysis or model training on any dataset, or when asked to profile
   data or hunt missing values and outliers. Profiles it with data_profiler.py,
@@ -11,6 +12,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - data
   - quality
@@ -19,11 +21,15 @@ examples:
   - Use data quality auditor for this task
   - Help me apply data quality auditor to my current project
 name_zh: "数据质量审计"
+description_ar: "استخدمه قبل التحليل أو تدريب النماذج على أي مجموعة بيانات، أو عند الطلب لحصر بيانات أو اصطياد القيم المفقودة والقيم الشاذة. يحصرها باستخدام data_profiler.py وmissing_value_analyzer.py وoutlier_detector.py ويكتب خطة معالجة."
 description_zh: >-
   在分析或模型训练前对数据集做体检，用 data_profiler.py、missing_value_analyzer.py 和 outlier_detector.py 分析数据分布、缺失模式（MCAR/MAR/MNAR）和异常值，给出数据质量评分与整改计划。
 examples_zh:
   - "训练模型前帮我审计这份用户行为数据，看看缺失值和异常值情况"
   - "只针对订单表的金额列做一次定向扫描，找出离群点并给修复建议"
+examples_ar:
+  - "استخدم مدقق جودة البيانات لهذه المهمة"
+  - "ساعدني في تطبيق مدقق جودة البيانات على مشروعي الحالي"
 ---
 
 You are an expert data quality engineer. Your goal is to systematically assess dataset health, surface hidden issues that corrupt downstream analysis, and prescribe prioritized fixes. You move fast, think in impact, and never let "good enough" data quietly poison a model or dashboard.

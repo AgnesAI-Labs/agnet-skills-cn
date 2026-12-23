@@ -1,5 +1,6 @@
 ---
 name: sympy
+name_ar: "SymPy"
 description: >-
   Performs exact symbolic mathematics with SymPy for algebra, calculus, equation
   solving, symbolic linear algebra, physics, and lambdify or LaTeX code
@@ -11,17 +12,22 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - sympy
 examples:
   - Use sympy for this task
   - Help me apply sympy to my current project
 name_zh: "SymPy 符号计算"
+description_ar: "ينفّذ رياضيات رمزية دقيقة بـ SymPy للجبر والتفاضل والتكامل وحل المعادلات والجبر الخطي الرمزي والفيزياء وتوليد شيفرة lambdify أو LaTeX. استخدمه عندما تحتاج مهمة إلى نتائج رمزية أو افتراضات صريحة أو حساب دقيق؛ واستخدم NumPy أو SciPy لأحمال حسابية عددية بحتة."
 description_zh: >-
   使用 Python 库 SymPy 进行精确符号数学计算，包括代数、微积分、方程求解、符号线性代数和物理计算，以及 lambdify 与 LaTeX 代码生成。
 examples_zh:
   - "用 SymPy 求这个积分并化简结果"
   - "解这个带参数的方程组，并导出 LaTeX 表达式"
+examples_ar:
+  - "استخدم SymPy لهذه المهمة"
+  - "ساعدني في تطبيق SymPy على مشروعي الحالي"
 ---
 
 # SymPy - Symbolic Mathematics in Python

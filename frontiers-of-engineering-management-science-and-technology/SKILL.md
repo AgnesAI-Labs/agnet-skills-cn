@@ -1,5 +1,6 @@
 ---
 name: "frontiers-of-engineering-management-science-and-technology"
+name_ar: "حدود إدارة الهندسة والعلوم والتقنية"
 description: >-
   Use when targeting 《工程管理科技前沿》(Frontiers of Engineering Management Science and Technology — 合肥工业大学主办、教育部主管的管理类双月刊, 由《预测》于 2022 年更名, 1982 年创刊, 国自然管理科学 A 级, 双盲匿名审稿) or deciding whether a Chinese engineering-management/forecasting manuscript fits this venue. Encodes the journal's fit, framing, blind-review house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - frontiers
   - engineering
@@ -18,10 +20,14 @@ examples:
   - Use frontiers of engineering management science and technology for this task
   - Help me apply frontiers of engineering management science and technology to my current project
 name_zh: "《工程管理科技前沿》期刊定位"
+description_ar: "استخدمه عند استهداف «آفاق علوم وتقنية إدارة الهندسة» (Frontiers of Engineering Management Science and Technology — مجلة كل شهرين للإدارة تصدرها جامعة خفي للتقنية وتشرف عليها وزارة التعليم، تغيّر اسمها من «التنبؤ» في 2022، تأسست 1982، مصنّفة A في إدارة العلوم الوطنية الصينية، تحكيم مزدوج التعمية مجهول) أو تقرير ما إذا كانت مخطوطة صينية لإدارة الهندسة/التنبؤ تناسب هذه الجهة. يشفّر ملاءمة المجلة، والتأطير، وأسلوب المراجعة المجهولة، وإعادة الفحص الرسمي للتقديم، واستدلالات الرفض المكتبي."
 description_zh: "面向《工程管理科技前沿》（原《预测》）的投稿定位指南，判断工程管理、项目治理、重大工程与预测分析稿件是否契合这本合肥工业大学主办的双月刊，提示双盲匿名审稿、官方核查和拒稿风险。"
 examples_zh:
   - "这篇重大工程项目治理研究适合投《工程管理科技前沿》吗？"
   - "帮我按原《预测》现名期刊的偏好重写这篇工程管理论文的定位"
+examples_ar:
+  - "استخدم حدود إدارة الهندسة والعلوم والتقنية لهذه المهمة"
+  - "ساعدني في تطبيق حدود إدارة الهندسة والعلوم والتقنية على مشروعي الحالي"
 ---
 
 # 《工程管理科技前沿》投稿（frontiers-of-engineering-management-science-and-technology）

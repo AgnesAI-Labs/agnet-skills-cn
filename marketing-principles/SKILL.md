@@ -1,5 +1,6 @@
 ---
 name: marketing-principles
+name_ar: "مبادئ التسويق"
 description: >-
   Apply timeless marketing and business principles to any problem. Use when
   someone needs strategic thinking, wants to evaluate a marketing decision,
@@ -12,6 +13,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - marketing
   - principles
@@ -19,11 +21,15 @@ examples:
   - Use marketing principles for this task
   - Help me apply marketing principles to my current project
 name_zh: "营销决策原则"
+description_ar: "طبّق مبادئ التسويق والأعمال الخالدة على أي مشكلة. استخدمه عندما يحتاج شخص ما إلى تفكير استراتيجي، أو يريد تقييم قرار تسويقي، أو يحتاج إطارًا لخيار صعب، أو يذكر «المبادئ الأولى» أو «هل عليّ فعل X» أو «ما الذي سينجح هنا»، أو يريد التفكير في مشكلة تسويقية بشكل منهجي."
 description_zh: >-
   运用 Drucker、Ogilvy、Godin 等大师的经典营销与商业原则分析问题，提供战略思考框架和系统化的营销决策方法。
 examples_zh:
   - "这个营销决策拿不准，用第一性原理帮我分析一下"
   - "从定位和差异化角度评估我要不要做这个新渠道"
+examples_ar:
+  - "استخدم مبادئ التسويق لهذه المهمة"
+  - "ساعدني في تطبيق مبادئ التسويق على مشروعي الحالي"
 ---
 
 # Marketing Principles

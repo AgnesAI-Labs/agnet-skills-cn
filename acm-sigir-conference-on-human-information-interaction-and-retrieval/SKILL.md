@@ -1,5 +1,6 @@
 ---
 name: "acm-sigir-conference-on-human-information-interaction-and-retrieval"
+name_ar: "مؤتمر CHIIR للتفاعل والاسترجاع"
 description: >-
   Use when targeting ACM SIGIR Conference on Human Information Interaction and Retrieval (CHIIR) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for interactive IR.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - acm
   - sigir
@@ -20,10 +22,14 @@ examples:
   - Use acm sigir conference on human information interaction and retrieval for this task
   - Help me apply acm sigir conference on human information interaction and retrieval to my current project
 name_zh: "ACM SIGIR CHIIR 会议匹配"
+description_ar: "يُستخدم عند استهداف ACM SIGIR Conference on Human Information Interaction and Retrieval (CHIIR) أو تقرير مدى ملاءمة مخطوطة علوم حاسوب لهذا المحفل. يضبط ملاءمة المؤتمر، والتأطير، وعتبة الأدلة، وفحوص دورة التقديم، وموقف الرد، ومخاطر الرفض السريع (desk-reject) للاسترجاع التفاعلي للمعلومات."
 description_zh: "判断人机信息交互与检索方向的研究（搜索行为、交互式检索、探索式搜索、以用户为中心的 IR）是否适合投 ACM SIGIR CHIIR，并说明该会如何要求把用户行为与交互设计纳入证据，附带投稿周期与审稿回复建议。"
 examples_zh:
   - "我的交互式检索用户实验适合投 CHIIR 吗？"
   - "CHIIR 对搜索行为研究的证据要求是什么，帮我对照检查一下"
+examples_ar:
+  - "استخدم مؤتمر CHIIR للتفاعل والاسترجاع لهذه المهمة"
+  - "ساعدني في تطبيق مؤتمر CHIIR للتفاعل والاسترجاع على مشروعي الحالي"
 ---
 
 # ACM SIGIR Conference on Human Information Interaction and Retrieval (CHIIR)

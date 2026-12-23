@@ -1,5 +1,6 @@
 ---
 name: "jhr-data-analysis"
+name_ar: "تحليل البيانات — JHR"
 description: >-
   Use when building or auditing Journal of Human Resources (JHR) empirical pipelines — sample construction, design-based causal estimates with correct clustering, robustness, comparative estimation against prior published work, online appendix material, and reproducible analysis.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jhr
   - data
@@ -16,10 +18,14 @@ examples:
   - Use jhr data analysis for this task
   - Help me apply jhr data analysis to my current project
 name_zh: "《Journal of Human Resources》数据分析"
+description_ar: "استخدمها عند بناء أو تدقيق خطوط أنابيب Journal of Human Resources (JHR) التجريبية — بناء العينة، والتقديرات السببية المبنية على التصميم مع التجميع الصحيح، والمتانة، والتقدير المقارن مقابل الأعمال المنشورة سابقًا، ومواد الملحق الإلكتروني، والتحليل القابل للتكرار."
 description_zh: "构建或审查《Journal of Human Resources》（JHR）的实证流水线：样本构建、设计导向的因果估计与正确的聚类、稳健性、与前人已发表结果的对照估计、在线附录材料和可复现分析。"
 examples_zh:
   - "帮我梳理 JHR 稿子的样本流失和合并规则，并把前人估计对照表补齐"
   - "我的实证代码还没到能复现的程度，按 JHR 的要求该补哪些环节？"
+examples_ar:
+  - "استخدم تحليل البيانات — JHR لهذه المهمة"
+  - "ساعدني في تطبيق تحليل البيانات — JHR على مشروعي الحالي"
 ---
 
 # Data Analysis (jhr-data-analysis)

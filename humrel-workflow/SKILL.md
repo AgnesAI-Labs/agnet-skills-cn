@@ -1,5 +1,6 @@
 ---
 name: "humrel-workflow"
+name_ar: "سير عمل Human Relations"
 description: >-
   Use when deciding which humrel-* sub-skill to invoke next, or when sequencing manuscript work from topic through rebuttal for a Human Relations (HR) submission. Routes — it does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - humrel
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use humrel workflow for this task
   - Help me apply humrel workflow to my current project
 name_zh: "《Human Relations》项目流程"
+description_ar: "استخدمه عند تحديد أي مهارة فرعية humrel-* تستدعيها تاليًا، أو عند ترتيب عمل المخطوطة من الموضوع إلى الرد لتقديم Human Relations (HR). يوجّه — ولا يستبدل — المهارات المتخصصة."
 description_zh: "Human Relations 投稿流程的路由器：告诉你当前阶段该用哪个 humrel- 子技能，并从选题、理论、方法、分析、图表、写作、投稿到审稿回复排好顺序；不替代各专项技能。"
 examples_zh:
   - "我刚开始准备投 Human Relations，现在这个阶段该用哪个子技能？"
   - "Human Relations 稿件写完要投了，接下来按流程该调用哪些 humrel 技能？"
+examples_ar:
+  - "استخدم سير عمل Human Relations لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل Human Relations على مشروعي الحالي"
 ---
 
 # Human Relations Workflow Router (humrel-workflow)

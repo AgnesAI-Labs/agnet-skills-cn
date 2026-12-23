@@ -1,5 +1,6 @@
 ---
 name: "rss-supplementary"
+name_ar: "المواد التكميلية لـ RSS"
 description: >-
   Use when assembling RSS (Robotics: Science and Systems) supplementary material — in RSS 2027 accepted only at Stage 2 (zip, 100MB, three days after the final paper) — deciding what leaves the self-contained main PDF, cutting robot video that functions as evidence rather than promotion, anonymizing footage and archives, and packaging appendices and trial logs.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - rss
   - supplementary
@@ -15,10 +17,14 @@ examples:
   - Use rss supplementary for this task
   - Help me apply rss supplementary to my current project
 name_zh: "RSS 补充材料"
+description_ar: "يُستخدم عند تجميع المواد التكميلية لـ RSS (Robotics: Science and Systems) — في RSS 2027 تُقبل فقط في المرحلة الثانية (ملف zip بحجم 100MB، بعد ثلاثة أيام من الورقة النهائية) — لتحديد ما يُترك خارج PDF الرئيسي المكتفي بذاته، واختصار فيديو الروبوت الذي يخدم كدليل لا كترويج، وتجهيل اللقطات والأرشيفات، وحزم الملاحق وسجلات التجارب."
 description_zh: "组装 RSS（Robotics: Science and Systems）补充材料：RSS 2027 仅在第二阶段接收（100MB 压缩包、终稿后三天截止），判断哪些内容应留在自包含正文外，剪辑作为证据的机器人视频并匿名化。"
 examples_zh:
   - "帮我整理 RSS 第二阶段要交的 100MB 补充材料压缩包"
   - "这段机器人视频该怎么剪成证据补充材料并去掉作者信息？"
+examples_ar:
+  - "استخدم المواد التكميلية لـ RSS لهذه المهمة"
+  - "ساعدني في تطبيق المواد التكميلية لـ RSS على مشروعي الحالي"
 ---
 
 # RSS Supplementary

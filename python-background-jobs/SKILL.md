@@ -1,5 +1,6 @@
 ---
 name: python-background-jobs
+name_ar: "مهام الخلفية في Python"
 description: >-
   Python background job patterns including task queues, workers, and
   event-driven architecture. Use when implementing async task processing, job
@@ -11,6 +12,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - python
   - background
@@ -19,11 +21,15 @@ examples:
   - Use python background jobs for this task
   - Help me apply python background jobs to my current project
 name_zh: "Python 后台任务"
+description_ar: "أنماط مهام الخلفية في Python بما يشمل قوائم المهام، والعمّال، والبنية المعمارية المدفوعة بالأحداث. استخدمه عند تنفيذ معالجة المهام غير المتزامنة، أو قوائم المهام، أو العمليات طويلة الأمد، أو فصل العمل عن دورات الطلب/الاستجابة."
 description_zh: >-
   介绍 Python 后台任务设计模式，涵盖任务队列、worker、幂等性、任务状态机与至少一次投递，用于把耗时或不可靠的操作从请求响应周期中解耦。
 examples_zh:
   - "这个导出报表接口太慢了，帮我改成 Celery 后台任务并立即返回任务 ID"
   - "帮我设计一个幂等的后台任务状态机，处理任务重试和失败"
+examples_ar:
+  - "استخدم مهام الخلفية في Python لهذه المهمة"
+  - "ساعدني في تطبيق مهام الخلفية في Python على مشروعي الحالي"
 ---
 
 # Python Background Jobs & Task Queues

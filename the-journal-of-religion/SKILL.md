@@ -1,5 +1,6 @@
 ---
 name: "the-journal-of-religion"
+name_ar: "مجلة The Journal of Religion"
 description: >-
   Use when targeting The Journal of Religion or deciding whether a religious-studies manuscript fits this venue. Encodes the journal's fit, its argument/evidence bar, textual/comparative and constructive-analytic expectations, house style and review norms, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - religion
@@ -15,10 +17,14 @@ examples:
   - Use the journal of religion for this task
   - Help me apply the journal of religion to my current project
 name_zh: "《The Journal of Religion》期刊匹配"
+description_ar: "يُستخدم عند استهداف مجلة The Journal of Religion أو تحديد ما إذا كانت مخطوطة في الدراسات الدينية تناسب هذه الوجهة. يشفّر ملاءمة المجلة ومعيار الحجة والأدلة وتوقعات النصية/المقارنية والتحليل البنائي وأسلوب المجلة ومعايير المراجعة وإعادة فحص التقديم الرسمي وتقارير الرفض الإداري."
 description_zh: "判断宗教学稿件是否适合投芝加哥大学出版社的《The Journal of Religion》：覆盖神学、宗教哲学、宗教伦理、宗教史和宗教与文化，兼收建构性、分析性与历史性研究，评估论证证据、体例要求与选刊建议。"
 examples_zh:
   - "这篇比较基督教与佛教伦理的论文适合投 The Journal of Religion 吗"
   - "按《宗教杂志》的标准帮我评估这篇宗教史稿件的论证和文献基础"
+examples_ar:
+  - "استخدم مجلة The Journal of Religion لهذه المهمة"
+  - "ساعدني في تطبيق مجلة The Journal of Religion على مشروعي الحالي"
 ---
 
 # The Journal of Religion (the-journal-of-religion)

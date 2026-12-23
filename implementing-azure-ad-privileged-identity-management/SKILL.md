@@ -1,5 +1,6 @@
 ---
 name: "implementing-azure-ad-privileged-identity-management"
+name_ar: "تنفيذ إدارة الهوية المميزة في Azure AD"
 description: >-
   Configure Microsoft Entra Privileged Identity Management (PIM) to convert standing privileged assignments into eligible, time-bound roles requiring justification, MFA, and approval, covering Entra roles, Azure resource roles, and PIM for Groups, plus access reviews. Use for role-assignment audits, just-in-time admin activation, or Zero Trust identity governance in Entra/Azure AD.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - azure
   - ad
@@ -18,10 +20,14 @@ examples:
   - Use implementing azure ad privileged identity management for this task
   - Help me apply implementing azure ad privileged identity management to my current project
 name_zh: "Entra 特权身份管理配置"
+description_ar: "يهيئ Microsoft Entra Privileged Identity Management (PIM) لتحويل التعيينات المميزة الدائمة إلى أدوار مؤهلة محدودة زمنياً تتطلب تبريراً وMFA وموافقة، ويغطي أدوار Entra وأدوار موارد Azure وPIM for Groups، إضافة إلى مراجعات الوصول. استخدمه لتدقيق تعيينات الأدوار أو التفعيل الإداري في الوقت المناسب أو حوكمة الهوية في Entra/Azure AD وفق مبدأ الثقة الصفرية."
 description_zh: "配置 Microsoft Entra Privileged Identity Management（PIM），把常驻高权限分配转为需要理由、MFA 和审批的限时激活角色，覆盖 Entra 角色、Azure 资源角色和 PIM for Groups，并配置访问评审。"
 examples_zh:
   - "把全局管理员从永久分配改成 PIM 符合条件角色，要求 MFA、审批和 4 小时时限"
   - "审计 Azure 订阅的 Owner 角色分配，用 PIM 加上访问评审和到期时间"
+examples_ar:
+  - "استخدم تنفيذ إدارة الهوية المميزة في Azure AD لهذه المهمة"
+  - "ساعدني في تطبيق تنفيذ إدارة الهوية المميزة في Azure AD على مشروعي الحالي"
 ---
 
 # Implementing Azure AD Privileged Identity Management

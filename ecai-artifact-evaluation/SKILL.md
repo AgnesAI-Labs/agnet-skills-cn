@@ -1,5 +1,6 @@
 ---
 name: "ecai-artifact-evaluation"
+name_ar: "تقييم آثار ECAI"
 description: >-
   Use when planning the reproducibility/artifact story for an ECAI paper — noting that ECAI/FAIA has NO ACM/IEEE-style artifact-badging committee, so credibility is carried by the paper and its supplement and judged by the same reviewers, and adapting an ML-style reproducibility package (or a complete proof appendix for theory work) to that reality.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ecai
   - artifact
@@ -16,10 +18,14 @@ examples:
   - Use ecai artifact evaluation for this task
   - Help me apply ecai artifact evaluation to my current project
 name_zh: "ECAI 产物评估"
+description_ar: "استخدمها عند تخطيط قصة قابلية التكرار/الآثار لورقة ECAI — مع ملاحظة أن ECAI/FAIA ليس لديها لجنة منح شارات آثار بأسلوب ACM/IEEE، لذا فالمصداقية تحملها الورقة وملحقها ويحكمها المراجعون أنفسهم، وتكييف حزمة قابلية تكرار بأسلوب ML (أو ملحق برهان كامل للعمل النظري) مع هذا الواقع."
 description_zh: "为 ECAI 论文规划可复现与产物策略：ECAI 没有 ACM/IEEE 式产物徽章评审，审稿人依据论文与补充材料判断可信度，因此要按投稿时材料准备代码数据包，理论工作则准备完整证明附录。"
 examples_zh:
   - "ECAI 有 artifact evaluation 吗？我该怎么准备代码和补充材料让审稿人相信结果"
   - "帮我把这篇 ECAI 理论论文的证明整理成补充材料，补上可复现性证据"
+examples_ar:
+  - "استخدم تقييم آثار ECAI لهذه المهمة"
+  - "ساعدني في تطبيق تقييم آثار ECAI على مشروعي الحالي"
 ---
 
 # ECAI Artifact Evaluation

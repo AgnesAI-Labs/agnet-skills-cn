@@ -1,5 +1,6 @@
 ---
 name: svelte
+name_ar: "Svelte"
 description: >-
   Svelte is a compiler-based UI framework that turns components into minimal
   vanilla JavaScript with no virtual DOM; SvelteKit adds routing, SSR and
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - svelte
   - frontend
@@ -23,11 +25,15 @@ examples:
   - Use svelte for this task
   - Help me apply svelte to my current project
 name_zh: "Svelte 前端框架"
+description_ar: "Svelte إطار واجهات قائم على المصرّف يحوّل المكوّنات إلى JavaScript خالصة بالغة الصغر بلا DOM افتراضي؛ ويضيف SvelteKit التوجيه وSSR ومهايئات النشر. يغطي runes في Svelte 5 ($state و$derived و$effect و$props و$bindable و$inspect)، والمقتطفات، والمخازن، والانتقالات والأفعال، إضافة إلى إعداد SvelteKit 3. استخدمه عند بناء تطبيقات Svelte، أو الترحيل من Svelte 4، أو العمل مع SvelteKit."
 description_zh: >-
   介绍编译型 UI 框架 Svelte 与 SvelteKit，覆盖 Svelte 5 的 runes（$state、$derived、$effect 等）、snippets、stores、过渡动画以及从 Svelte 4 迁移。
 examples_zh:
   - "用 Svelte 5 runes 重写这个购物车组件的状态逻辑"
   - "帮我把项目里的 Svelte 4 store 迁移到 runes 写法"
+examples_ar:
+  - "استخدم Svelte لهذه المهمة"
+  - "ساعدني في تطبيق Svelte على مشروعي الحالي"
 ---
 
 # Svelte — Compile-Time Reactive UI Framework

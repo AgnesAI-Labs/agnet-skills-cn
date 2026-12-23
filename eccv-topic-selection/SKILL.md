@@ -1,5 +1,6 @@
 ---
 name: "eccv-topic-selection"
+name_ar: "اختيار موضوع ECCV"
 description: >-
   Use when deciding whether a computer-vision project should target ECCV — weighing the two-year even-year cadence against CVPR, ICCV, WACV, BMVC, ACCV, NeurIPS, and journal routes, testing whether the work matches ECCV's breadth from geometry to vision-language, and reading the Koenderink Prize lineage as a durability signal.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - eccv
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use eccv topic selection for this task
   - Help me apply eccv topic selection to my current project
 name_zh: "ECCV 选题定位"
+description_ar: "استخدمها عند تقرير ما إذا كان مشروع رؤية حاسوبية ينبغي أن يستهدف ECCV — بموازنة الإيقاع كل سنتين (السنوات الزوجية) مقابل CVPR وICCV وWACV وBMVC وACCV وNeurIPS ومسارات المجلات، واختبار ما إذا كان العمل يطابق اتساع ECCV من الهندسة إلى رؤية-لغة، وقراءة سلالة جائزة Koenderink كمؤشر متانة."
 description_zh: "判断视觉项目是否值得押注 ECCV：权衡两年一次的偶数年周期与 CVPR、ICCV、WACV、BMVC、NeurIPS 等替代会议，考察工作是否契合从三维几何到视觉语言的广度，并以 Koenderink 奖脉络作为持久性信号。"
 examples_zh:
   - "我的三维重建项目该投 ECCV 还是 CVPR，两年一次的时间成本值得等吗？"
   - "帮我评估这篇视觉语言模型论文是不是 ECCV 风格的选题，有没有更合适的会议"
+examples_ar:
+  - "استخدم اختيار موضوع ECCV لهذه المهمة"
+  - "ساعدني في تطبيق اختيار موضوع ECCV على مشروعي الحالي"
 ---
 
 # ECCV Topic Selection

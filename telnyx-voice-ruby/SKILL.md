@@ -1,5 +1,6 @@
 ---
 name: "telnyx-voice-ruby"
+name_ar: "الصوت — Ruby SDK"
 description: >-
   Programmatic call control: make/receive calls, transfer, bridge, gather DTMF, stream audio. Real-time call events via webhooks.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - voice
@@ -16,10 +18,14 @@ examples:
   - Use telnyx voice ruby for this task
   - Help me apply telnyx voice ruby to my current project
 name_zh: "Telnyx 语音呼叫控制（Ruby）"
+description_ar: "تحكم برمجي في المكالمات: إجراء/استقبال المكالمات، والتحويل، والربط، وجمع DTMF، وبث الصوت. أحداث مكالمات فورية عبر webhooks."
 description_zh: "Ruby 调用 Telnyx 语音 API 完成呼叫控制，覆盖拨号、来电应答、转接桥接、按键采集和音频流，并接收实时呼叫 Webhook。"
 examples_zh:
   - "Ruby 里怎么发起 Telnyx 呼叫"
   - "用 Ruby SDK 处理来电转接和桥接"
+examples_ar:
+  - "استخدم الصوت — Ruby SDK لهذه المهمة"
+  - "ساعدني في تطبيق الصوت — Ruby SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

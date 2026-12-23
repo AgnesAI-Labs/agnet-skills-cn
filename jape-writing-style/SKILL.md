@@ -1,5 +1,6 @@
 ---
 name: "jape-writing-style"
+name_ar: "أسلوب الكتابة لـ JAE"
 description: >-
   Use when drafting or polishing prose for a Journal of Applied Econometrics (JAE) manuscript to its house conventions — a 100-word citation-free summary, up to six keywords, sectioned structure, a conflict-of-interest statement, acknowledgments that do not thank reviewers, and citation-style-agnostic Free Format references.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jape
   - style
@@ -15,10 +17,14 @@ examples:
   - Use jape writing style for this task
   - Help me apply jape writing style to my current project
 name_zh: "《Journal of Applied Econometrics》写作风格"
+description_ar: "يُستخدم عند صياغة أو صقل نثر مخطوطة Journal of Applied Econometrics (JAE) وفق أعرافها — ملخص من 100 كلمة خالٍ من الاقتباسات، وما يصل إلى ست كلمات مفتاحية، وهيكل مقسم إلى أقسام، وبيان تضارب المصالح، وشكر لا يشكر المراجعين، ومراجع بصيغة Free Format غير المرتبطة بأسلوب استشهاد."
 description_zh: "按《Journal of Applied Econometrics》版式要求起草或润色稿件：不超过 100 词且不含引用的摘要、至多六个关键词、分节结构、利益冲突声明、不感谢审稿人的致谢，以及不限定引用格式的 Free Format 参考文献。"
 examples_zh:
   - "帮我把这篇应用计量论文的摘要压到 100 词以内，并去掉所有引用"
   - "检查我 Journal of Applied Econometrics 稿件的关键词、利益冲突声明和致谢是否符合规范"
+examples_ar:
+  - "استخدم أسلوب الكتابة لـ JAE لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب الكتابة لـ JAE على مشروعي الحالي"
 ---
 
 # Writing Style for JAE (jape-writing-style)

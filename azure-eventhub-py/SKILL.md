@@ -1,6 +1,8 @@
 ---
 name: azure-eventhub-py
+name_ar: "Azure Event Hubs (Python)"
 name_zh: "Event Hubs Python"
+description_ar: "Azure Event Hubs SDK لبث Python. يُستخدم لاستيعاب الأحداث عالي الإنتاجية والمنتجين والمستهلكين ونقاط التحقق. التشغيلات: «event hubs» و«EventHubProducerClient» و«EventHubConsumerClient» و«streaming» و«partitions»."
 description: |-
   Azure Event Hubs SDK for Python streaming. Use for high-throughput event ingestion, producers, consumers, and checkpointing.
   Triggers: "event hubs", "EventHubProducerClient", "EventHubConsumerClient", "streaming", "partitions".
@@ -8,12 +10,16 @@ description_zh: "Azure Event Hubs Python SDK：高吞吐事件摄入的生产者
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Send events to Event Hubs in Python"
   - "Consume from a specific partition with checkpoints"
 examples_zh:
   - "在 Python 里往 Event Hubs 发事件"
   - "按分区消费并记录检查点"
+examples_ar:
+  - "أرسل الأحداث إلى Event Hubs في Python"
+  - "استهلك من قسم محدد بنقاط تحقق"
 author: Microsoft
 version: 1.0.0
 tags:

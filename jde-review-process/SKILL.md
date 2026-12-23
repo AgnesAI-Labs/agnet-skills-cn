@@ -1,5 +1,6 @@
 ---
 name: "jde-review-process"
+name_ar: "عملية المراجعة — JDE"
 description: >-
   Use when choosing a submission route or understanding how peer review works at the Journal of Development Economics (JDE) — the full-length, AER-Insights-style short-paper, and pre-results review (Registered Reports) tracks, single-anonymized review, timelines, and the submission cap. Explains the pipeline; it is not the final preflight.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jde
   - review
@@ -16,10 +18,14 @@ examples:
   - Use jde review process for this task
   - Help me apply jde review process to my current project
 name_zh: "《Journal of Development Economics》审稿流程"
+description_ar: "استخدمها عند اختيار مسار التقديم أو فهم آلية مراجعة الأقران في Journal of Development Economics (JDE) — المسار الكامل، والورقة القصيرة بأسلوب AER-Insights، ومراجعة النتائج المسبقة (التقارير المسجلة)، والمراجعة أحادية التعمية، والجداول الزمنية، وسقف التقديم. تشرح المسار؛ وليست الفحص النهائي."
 description_zh: "帮助在 Journal of Development Economics 选择投稿通道并理解评审方式：全长论文、AER Insights 式短论文和预结果评审（注册报告）三条路线、单匿名评审、时间线与投稿数量上限。"
 examples_zh:
   - "我的田野实验还没开始，投 Journal of Development Economics 的预结果评审通道合适吗？"
   - "JDE 的全长论文和 short paper 审稿周期有什么差别？"
+examples_ar:
+  - "استخدم عملية المراجعة — JDE لهذه المهمة"
+  - "ساعدني في تطبيق عملية المراجعة — JDE على مشروعي الحالي"
 ---
 
 # Review Process (jde-review-process)

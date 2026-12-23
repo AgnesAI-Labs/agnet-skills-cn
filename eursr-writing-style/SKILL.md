@@ -1,5 +1,6 @@
 ---
 name: "eursr-writing-style"
+name_ar: "أسلوب كتابة ESR"
 description: >-
   Use when drafting or polishing a European Sociological Review (ESR) manuscript so it reads for a comparative quantitative audience, follows OUP/ESR conventions, and fits the limits (Articles around 8,000 words including endnotes and references; abstract at most 200 words). Tightens prose and format; it does not invent content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - eursr
   - style
@@ -15,10 +17,14 @@ examples:
   - Use eursr writing style for this task
   - Help me apply eursr writing style to my current project
 name_zh: "《European Sociological Review》写作规范"
+description_ar: "يُستخدم عند صياغة أو تنقيح مخطوطة European Sociological Review (ESR) بحيث تُقرأ لجمهور كمي مقارن، وتتبع أعراف OUP/ESR، وتلتزم بالحدود (المقالات نحو 8,000 كلمة شاملة الحواشي والمراجع؛ الملخص 200 كلمة كحد أقصى). يشدد النثر والتنسيق؛ ولا يختلق المحتوى."
 description_zh: "按牛津大学出版社与 ESR 体例打磨稿件文字，让比较定量读者顺畅阅读：Article 约 8,000 词且含尾注与参考文献，摘要不超过 200 词，帮助在压缩篇幅时保住论证。"
 examples_zh:
   - "ESR 稿件超了 8,000 词，帮我删减又不丢论证"
   - "帮我把 ESR 摘要压到 200 词以内并突出比较贡献"
+examples_ar:
+  - "استخدم أسلوب كتابة ESR لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب كتابة ESR على مشروعي الحالي"
 ---
 
 # Writing Style (eursr-writing-style)

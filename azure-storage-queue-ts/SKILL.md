@@ -1,17 +1,23 @@
 ---
 name: azure-storage-queue-ts
+name_ar: "Azure Queue Storage لـ JavaScript/TypeScript"
 name_zh: "队列存储 TypeScript"
+description_ar: "SDK الخاص بـ Azure Queue Storage لـ JavaScript/TypeScript (@azure/storage-queue) لعمليات قوائم انتظار الرسائل. تُستخدم لإرسال الرسائل واستقبالها ومعاينتها وحذفها في قوائم الانتظار. يدعم مهلة الرؤية وترميز الرسائل والعمليات الدفعية. المحفزات: «queue storage»، «@azure/storage-queue»، «QueueServiceClient»، «QueueClient»، «send message»، «receive message»، «dequeue»، «visibility timeout»."
 description: "Azure Queue Storage JavaScript/TypeScript SDK (@azure/storage-queue) for message queue operations. Use for sending, receiving, peeking, and deleting messages in queues. Supports visibility timeout, message encoding, and batch operations. Triggers: \"queue storage\", \"@azure/storage-queue\", \"QueueServiceClient\", \"QueueClient\", \"send message\", \"receive message\", \"dequeue\", \"visibility timeout\"."
 description_zh: "Azure Queue Storage JavaScript/TypeScript SDK（@azure/storage-queue）：发送、接收、窥视和删除队列消息，支持可见性超时、消息编码与批量操作。在 Node/TS 中操作消息队列时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Dequeue messages with visibility timeout"
   - "Batch-send messages in TypeScript"
 examples_zh:
   - "带可见性超时取出消息"
   - "在 TypeScript 里批量发消息"
+examples_ar:
+  - "أخرج الرسائل من قائمة الانتظار مع مهلة الرؤية"
+  - "أرسل رسائل دفعة واحدة في TypeScript"
 author: Microsoft
 version: 1.0.0
 tags:

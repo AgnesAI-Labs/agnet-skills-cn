@@ -1,5 +1,6 @@
 ---
 name: "nsdi-workflow"
+name_ar: "سير عمل NSDI"
 description: >-
   Use when planning an NSDI campaign across the spring and fall deadlines — sequencing abstract and paper gates, notification waits, one-shot revision windows, artifact evaluation, and the May symposium — so a networked-systems project always knows which of the two yearly gates it is really building toward.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - nsdi
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use nsdi workflow for this task
   - Help me apply nsdi workflow to my current project
 name_zh: "NSDI 项目流程"
+description_ar: "استخدمه عند تخطيط حملة NSDI عبر موعدي الربيع والخريف — ترتيب بوابات الملخص والورقة، وانتظارات الإشعار، ونوافذ المراجعة لمرة واحدة، وتقييم القطع الأثرية، وندوة مايو — حتى يعرف مشروع الأنظمة الشبكية دائمًا أي بوابتي العامين يبني نحوها فعلاً."
 description_zh: "规划 NSDI 跨春季与秋季两轮截止的投稿战役：排序摘要与全文闸门、等待通知、一次性修改窗口、产物评估和五月研讨会，让网络系统项目清楚自己瞄准哪一道年度关口。技能给出当年周期的日期快照和需重新核对的页面。"
 examples_zh:
   - "帮我排一个投 NSDI 秋季截止日的完整时间表"
   - "NSDI 一年两次截止，我的项目该定春季还是秋季，后续 revision 怎么安排？"
+examples_ar:
+  - "استخدم سير عمل NSDI لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل NSDI على مشروعي الحالي"
 ---
 
 # NSDI Workflow

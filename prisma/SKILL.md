@@ -1,5 +1,6 @@
 ---
 name: prisma
+name_ar: "Prisma"
 description: >-
   Prisma ORM is a TypeScript database toolkit with a declarative schema, a
   generated type-safe client, and a migration system for PostgreSQL,
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - orm
   - database
@@ -23,11 +25,15 @@ examples:
   - Use prisma for this task
   - Help me apply prisma to my current project
 name_zh: "Prisma ORM 数据库工具"
+description_ar: "Prisma ORM هي مجموعة أدوات قواعد بيانات لـ TypeScript بمخطط تصريحي وعميل مُولّد آمن الأنواع ونظام ترحيل لـ PostgreSQL وMySQL/MariaDB وSQLite وSQL Server وCockroachDB وMongoDB. يُستخدم عندما يطلب أحدهم \"إعداد Prisma\" أو \"كتابة مخطط Prisma\" أو \"تشغيل ترحيل Prisma\" أو \"الاستعلام باستخدام Prisma Client\" أو \"إصلاح أخطاء محوّل Prisma 7\" أو \"الترقية من prisma-client-js\"."
 description_zh: >-
   Prisma ORM 是面向 TypeScript 的数据库工具包，通过声明式 schema 生成类型安全的查询客户端和 SQL 迁移，支持 PostgreSQL、MySQL、SQLite、MongoDB 等，覆盖 Prisma 7 的驱动适配器与升级问题。
 examples_zh:
   - "帮我用 Prisma 7 初始化一个 SQLite 项目并写好 schema"
   - "升级后报错说 PrismaClient 需要 adapter，帮我修复这个配置"
+examples_ar:
+  - "استخدم Prisma لهذه المهمة"
+  - "ساعدني في تطبيق Prisma على مشروعي الحالي"
 ---
 
 # Prisma — TypeScript ORM

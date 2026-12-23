@@ -1,5 +1,6 @@
 ---
 name: nis2-readiness
+name_ar: "جاهزية NIS2"
 description: >-
   Use when a cyberattack, ransomware or outage hits a hospital, utility,
   transport, digital-infrastructure or other EU company and it must report under
@@ -15,6 +16,7 @@ license: MIT
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 tags:
   - nis2
   - readiness
@@ -22,11 +24,15 @@ examples:
   - Use nis2 readiness for this task
   - Help me apply nis2 readiness to my current project
 name_zh: "NIS2 合规准备"
+description_ar: "استخدمه عند وقوع هجوم سيبراني أو فدية أو انقطاع على مستشفى أو مرفق أو نقل أو بنية رقمية أو شركة EU أخرى ويجب الإبلاغ بموجب NIS2 (التوجيه 2022/2555) أو NIS2UmsuCG/BSIG الألماني — إنذار مبكر 24 ساعة، وإشعار 72 ساعة، وتقرير نهائي خلال شهر. وأيضًا لتقرير ما إذا كانت الشركة كيانًا أساسيًا أو مهمًا، وتسجيل BSI، ومسؤولية مجلس الإدارة والتدريب (المادة 20)، وتحليل فجوات المادة 21، أو حادث واحد يطلق أيضًا تقارير DORA أو CRA أو GDPR. أربعة نصوص حتمية بمواد مستشهد بها."
 description_zh: >-
   依据欧盟 NIS2 指令（2022/2555）和德国 NIS2UmsuCG/BSIG，帮助医院、能源、交通等实体完成 24 小时预警、72 小时通报等事件上报，以及实体分级、BSI 注册和条款差距分析。
 examples_zh:
   - "医院遭遇勒索软件攻击，按 NIS2 的 24 小时预警和 72 小时通报该怎么准备材料？"
   - "帮我们判断公司是否属于 NIS2 关键实体，并做第 21 条措施的差距分析"
+examples_ar:
+  - "استخدم جاهزية NIS2 لهذه المهمة"
+  - "ساعدني في تطبيق جاهزية NIS2 على مشروعي الحالي"
 ---
 
 # NIS2 Readiness

@@ -1,5 +1,6 @@
 ---
 name: unittest-skill
+name_ar: "مهارة unittest في Python"
 description: >-
   Generates Python unittest tests. Built-in testing framework with TestCase,
   setUp/tearDown, and assertion methods. Use when user mentions "unittest",
@@ -11,6 +12,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - unittest
   - skill
@@ -18,11 +20,15 @@ examples:
   - Use unittest skill for this task
   - Help me apply unittest skill to my current project
 name_zh: "unittest 单元测试"
+description_ar: "يولّد اختبارات unittest في Python. إطار الاختبار المدمج مع TestCase وsetUp/tearDown وطرق التأكيد. يُستخدم عندما يذكر المستخدم «unittest» أو «TestCase» أو «self.assertEqual» أو «Python unittest». يُفعَّل عند: «unittest»، «TestCase»، «self.assertEqual»، «Python unittest» (وليس pytest)."
 description_zh: >-
   生成 Python 标准库 unittest 测试，涵盖 TestCase 写法、setUp 与 tearDown 生命周期、各类断言、子测试参数化和 Mock 用法，以及测试发现与运行命令。
 examples_zh:
   - "帮我给这个订单计算模块写一组 unittest 测试，覆盖正常和异常情况"
   - "用 unittest 的 subTest 把这个函数的多个参数组合都测一遍"
+examples_ar:
+  - "استخدم مهارة unittest في Python لهذه المهمة"
+  - "ساعدني في تطبيق مهارة unittest في Python على مشروعي الحالي"
 ---
 
 # Python unittest Skill

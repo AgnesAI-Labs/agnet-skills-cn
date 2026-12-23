@@ -1,5 +1,6 @@
 ---
 name: "bjps-writing-style"
+name_ar: "أسلوب الكتابة في BJPS"
 description: >-
   Use when drafting or polishing a British Journal of Political Science (BJPS) manuscript so it reads for a broad, international political-science audience, follows Cambridge's house (Harvard author-date) style, and fits the word caps (Research Articles ~10,000 words; Letters ~4,000; abstract <= 150 words). Tightens prose and format; it does not invent content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - bjps
   - style
@@ -15,10 +17,14 @@ examples:
   - Use bjps writing style for this task
   - Help me apply bjps writing style to my current project
 name_zh: "《British Journal of Political Science》写作规范"
+description_ar: "تُستخدم عند صياغة أو تنقيح مخطوطة British Journal of Political Science (BJPS) بحيث تُقرأ لجمهور سياسي واسع ودولي، وتتبع أسلوب الدار في Cambridge (Harvard author-date)، وتناسب حدود الكلمات (Research Articles ~10,000 كلمة؛ Letters ~4,000؛ الملخص <= 150 كلمة). تشدّ النثر والتنسيق؛ ولا تختلق المحتوى."
 description_zh: "润色 British Journal of Political Science 稿件，使非本子领域和外国读者都能读懂，遵循 Cambridge 的 Harvard 作者-年份体例，并守住 Article 约 1 万词、Letter 约 4000 词、摘要 150 词的字数上限。"
 examples_zh:
   - "帮我按 BJPS 的 1 万词上限和 Harvard 体例压缩润色文章"
   - "BJPS 摘要必须 150 词以内，帮我重写并检查全文格式"
+examples_ar:
+  - "استخدم أسلوب الكتابة في BJPS لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب الكتابة في BJPS على مشروعي الحالي"
 ---
 
 # Writing Style (bjps-writing-style)

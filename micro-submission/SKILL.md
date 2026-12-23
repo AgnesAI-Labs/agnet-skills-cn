@@ -1,5 +1,6 @@
 ---
 name: "micro-submission"
+name_ar: "تقديم MICRO"
 description: >-
   Use when auditing a MICRO submission before HotCRP upload — the 11-page-plus-references limit with no appendix allowed, EDT (not AoE) deadline arithmetic, the abstract-registration gate a week before the paper, minimum 9pt fonts, mandatory page numbers, all-author reference entries, and MICRO's visual-plus-automated format inspection.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - micro
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use micro submission for this task
   - Help me apply micro submission to my current project
 name_zh: "MICRO 投稿检查"
+description_ar: "استخدمه عند تدقيق تقديم MICRO قبل الرفع إلى HotCRP — حد 11 صفحة زائد المراجع دون ملحق مسموح، وحساب الموعد بتوقيت EDT (لا AoE)، وبوابة تسجيل الملخص قبل الورقة بأسبوع، وحد أدنى 9pt للخطوط، وأرقام صفحات إلزامية، ومدخلات مراجع بجميع المؤلفين، وفحص التنسيق البصري والآلي في MICRO."
 description_zh: "在 HotCRP 上传前审计 MICRO 投稿，包括 11 页正文加不限页数参考文献且禁止附录、按美国东部时间计算的截止日、提前一周的摘要登记、最小 9 磅字体、强制页码、全作者引用条目及格式人工与自动检查。"
 examples_zh:
   - "帮我按 MICRO 投稿规则检查 PDF 的页数、字体和页码"
   - "MICRO 截止按美东时间算，帮我核对摘要登记和终稿时间"
+examples_ar:
+  - "استخدم تقديم MICRO لهذه المهمة"
+  - "ساعدني في تطبيق تقديم MICRO على مشروعي الحالي"
 ---
 
 # MICRO Submission

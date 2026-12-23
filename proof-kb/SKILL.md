@@ -1,5 +1,6 @@
 ---
 name: proof-kb
+name_ar: "قاعدة أدلة الإثبات"
 description: >-
   Build and maintain an atomic First-Hand Proof Knowledge Base (seo/kb/) inside
   a repository, draft or upgrade pages with Consensus + Proof Card architecture,
@@ -14,6 +15,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - proof
   - kb
@@ -21,11 +23,15 @@ examples:
   - Use proof kb for this task
   - Help me apply proof kb to my current project
 name_zh: "一手实证知识库"
+description_ar: "بناء وصيانة قاعدة معرفة أدلة إثبات مباشرة ذرية (seo/kb/) داخل المستودع، وصياغة أو ترقية الصفحات بمعمارية Consensus + Proof Card، ونشر المعايير أو الحقائق الجديدة عبر كل صفحة مطابقة بواسطة route-fact. يُستخدم عند هيكلة seo/kb/، أو استخراج أدلة المؤسس من النصوص أو المقابلات، أو ترقية منشورات SEO الهزيلة بإيصالات حقيقية، أو توجيه معيار أو إنجاز عميل أو تغيير تسعير عبر عدة صفحات."
 description_zh: >-
   在仓库中搭建并维护原子化的一手实证知识库（seo/kb/），用共识与 Proof Card 结构起草和升级页面，并把新的基准数据或事实通过 route-fact 同步到所有相关页面。
 examples_zh:
   - "帮我在这个仓库初始化 seo/kb 知识库，并把创始人的访谈内容整理成实证卡片"
   - "我们刚测出一组新的性能数据，帮我同步更新到所有相关对比页和博客"
+examples_ar:
+  - "استخدم قاعدة أدلة الإثبات لهذه المهمة"
+  - "ساعدني في تطبيق قاعدة أدلة الإثبات على مشروعي الحالي"
 ---
 
 # First-hand proof knowledge base (`seo/kb/`)

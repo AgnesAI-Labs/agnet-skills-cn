@@ -1,17 +1,23 @@
 ---
 name: bench-read
+name_ar: "قراءة الطاولة المشتركة (bench)"
 name_zh: "共享台读取"
+description_ar: "قراءة المخرجات من الطاولة المشتركة — مساحة العمل حيث تترك المكاتب النتائج والأحكام ومنتجات العمل لبعضها وللمشغّل."
 description: Read artifacts from the shared bench — the workspace where desks leave findings, verdicts, and work products for each other and the operator.
 description_zh: "读取共享台（bench）中的产物——各台位把发现、结论和工作成果留给彼此和操作员查阅。需要获取其他台位留下的成果时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Read the findings left on the bench"
   - "Check the verdicts from the other desks"
 examples_zh:
   - "读一下共享台上的发现记录"
   - "看看其他台位留下的结论"
+examples_ar:
+  - "اقرأ النتائج المتروكة على الطاولة"
+  - "افحص أحكام المكاتب الأخرى"
 author: GitHub
 version: 1.0.0
 tags:

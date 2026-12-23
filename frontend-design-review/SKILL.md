@@ -1,17 +1,23 @@
 ---
 name: frontend-design-review
+name_ar: "مراجعة تصميم الواجهات"
 name_zh: "前端设计评审"
+description_ar: "راجع وأنشئ واجهات أمامية مميزة بمستوى الإنتاج بجودة تصميم عالية وامتثال لنظام التصميم. يقيّم عبر ثلاثة أعمدة: البصيرة إلى الإجراء دون احتكاك، وجودة الحرفة، والبناء الموثوق. للاستخدام في: مراجعات PR، ومراجعات التصميم، وتدقيقات إمكانية الوصول، وفحوص امتثال نظام التصميم، والتصميم الإبداعي للواجهات، ومراجعة شيفرة UI، ومراجعة المكونات، وفحوص التصميم المتجاوب، واختبار السمات، وإنشاء واجهات لا تُنسى. لا تستخدمه لـ: مراجعات API الخلفية، ومراجعة مخططات قواعد البيانات، والعمل على البنية التحتية أو DevOps، ومنطق الأعمال المحض دون واجهة، أو الشيفرة غير الأمامية."
 description: "Review and create distinctive, production-grade frontend interfaces with high design quality and design system compliance. Evaluates using three pillars: frictionless insight-to-action, quality craft, and trustworthy building. USE FOR: PR reviews, design reviews, accessibility audits, design system compliance checks, creative frontend design, UI code review, component reviews, responsive design checks, theme testing, and creating memorable UI. DO NOT USE FOR: Backend API reviews, database schema reviews, infrastructure or DevOps work, pure business logic without UI, or non-frontend code."
 description_zh: "评审或创建高设计质量、符合设计系统的前端界面：无摩擦的洞察到行动、工艺质量、可信赖构建三大支柱。做 PR 设计评审、无障碍审计、设计系统合规检查或创作级 UI 时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 examples:
   - "Review this UI against our design system"
   - "Audit accessibility on this component"
 examples_zh:
   - "按我们的设计系统评审这个界面"
   - "对这个组件做无障碍审计"
+examples_ar:
+  - "راجع واجهة المستخدم هذه مقابل نظام التصميم لدينا"
+  - "دقّق إمكانية الوصول في هذا المكوّن"
 author: Microsoft
 version: 1.0.0
 tags:

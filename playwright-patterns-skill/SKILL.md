@@ -1,5 +1,6 @@
 ---
 name: playwright-patterns-skill
+name_ar: "أنماط Playwright"
 description: >-
   Review and hardening rules for Playwright tests: locator priority, web-first
   assertions, test isolation, network mocking, config and a pre-merge checklist.
@@ -14,6 +15,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - playwright
   - patterns
@@ -22,11 +24,15 @@ examples:
   - Use playwright patterns skill for this task
   - Help me apply playwright patterns skill to my current project
 name_zh: "Playwright 测试规范与加固"
+description_ar: "قواعد مراجعة وتقوية لاختبارات Playwright: أولوية المحددات، وتأكيدات الويب أولاً، وعزل الاختبارات، ومحاكاة الشبكة، والإعداد، وقائمة تحقق قبل الدمج. استخدمه عند مراجعة أو إصلاح أو تثبيت مواصفات Playwright الحالية أو كائنات الصفحة أو الـ fixtures أو playwright.config، أو عندما يقول المستخدم «راجع اختبار Playwright الخاص بي» أو «أفضل ممارسات Playwright» أو «استراتيجية المحددات» أو «انتهاك الوضع الصارم» أو «اختبار Playwright الخاص بي ينتهي وقته دائماً». لإنشاء مشروع Playwright جديد أو التشغيل على سحابة TestMu AI، استخدم playwright-skill."
 description_zh: >-
   用于审查和加固现有 Playwright 测试的规则集，覆盖定位器优先级、web-first 断言、测试隔离、网络 mock、配置以及合并前检查清单，帮助排查超时和严格模式报错。
 examples_zh:
   - "帮我审查一下这个 Playwright 测试文件，为什么一直超时"
   - "这个 locator 触发了 strict mode violation，帮我按最佳实践改一下"
+examples_ar:
+  - "استخدم أنماط Playwright لهذه المهمة"
+  - "ساعدني في تطبيق أنماط Playwright على مشروعي الحالي"
 ---
 
 # Playwright patterns

@@ -1,5 +1,6 @@
 ---
 name: "mis-quarterly"
+name_ar: "MIS Quarterly"
 description: >-
   Use when targeting MIS Quarterly (MISQ) or deciding whether an information-systems behavioral / design-science / economics-of-IS manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - mis
   - quarterly
@@ -15,10 +17,14 @@ examples:
   - Use mis quarterly for this task
   - Help me apply mis quarterly to my current project
 name_zh: "《MIS Quarterly》期刊匹配"
+description_ar: "استخدمه عند استهداف MIS Quarterly (MISQ) أو تقرير ما إذا كانت مخطوطة سلوكية/علم تصميم/اقتصاد نظم معلومات تناسب هذه المنصة. يشفّر ملاءمة المجلة، والتأطير، ومعيار المنهج والأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، وقواعد الرفض المكتبي."
 description_zh: "判断信息系统行为研究、设计科学或信息经济学稿件是否适合投 MIS Quarterly：该刊是信息系统学科旗舰刊，要求论文提供 IS 理论或知识贡献而非单纯套用方法；技能覆盖期刊定位、贡献与证据门槛、house style、官方投稿复核要点和桌拒风险。"
 examples_zh:
   - "我这篇用问卷研究 IT 使用行为的稿子投 MISQ 合适吗？"
   - "帮我判断这篇算法论文有没有 IS 理论贡献，够不够得上 MIS Quarterly"
+examples_ar:
+  - "استخدم MIS Quarterly لهذه المهمة"
+  - "ساعدني في تطبيق MIS Quarterly على مشروعي الحالي"
 ---
 
 # MIS Quarterly (mis-quarterly)

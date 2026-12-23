@@ -1,5 +1,6 @@
 ---
 name: caio-review
+name_ar: "مراجعة CAIO"
 description: >-
   Use for /c-level-agents:caio-review, or to challenge a plan involving AI (no
   eval set, API vs fine-tune vs self-host, EU AI Act class).
@@ -9,6 +10,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - caio
   - review
@@ -16,11 +18,15 @@ examples:
   - Use caio review for this task
   - Help me apply caio review to my current project
 name_zh: "CAIO AI 方案评审"
+description_ar: "تُستخدم لـ /c-level-agents:caio-review، أو لتحدي خطة تتضمن AI (لا مجموعة تقييم، API مقابل الضبط الدقيق مقابل الاستضافة الذاتية، فئة EU AI Act)."
 description_zh: >-
   以首席 AI 官视角用六个问题审视任何涉及 AI 的计划：评估标准、错误率与降级方案、EU AI Act 风险等级、API 与微调或自建选择、12 个月成本轨迹和关键岗位。适用于 AI 功能上线、供应商签约和团队扩张前。
 examples_zh:
   - "我们准备上线一个 AI 客服功能，帮我用 CAIO 六问做一次评审"
   - "这个 AI 项目打算微调自研模型，帮我评估 EU AI Act 风险等级和成本"
+examples_ar:
+  - "استخدم مراجعة CAIO لهذه المهمة"
+  - "ساعدني في تطبيق مراجعة CAIO على مشروعي الحالي"
 ---
 
 # /c-level-agents:caio-review — CAIO Forcing Questions

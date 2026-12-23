@@ -1,5 +1,6 @@
 ---
 name: protractor-skill
+name_ar: "اختبارات Protractor"
 description: >-
   Generates Protractor E2E tests for Angular/AngularJS apps in JS/TS. NOTE:
   Protractor is officially deprecated — recommend Playwright or Cypress. Use
@@ -12,6 +13,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - protractor
   - skill
@@ -19,11 +21,15 @@ examples:
   - Use protractor skill for this task
   - Help me apply protractor skill to my current project
 name_zh: "Protractor E2E 测试"
+description_ar: "توليد اختبارات Protractor الشاملة للتطبيقات Angular/AngularJS بلغتي JS/TS. ملاحظة: Protractor مهجورة رسمياً — يُنصح باستخدام Playwright أو Cypress. يُستخدم عندما يذكر المستخدم «Protractor» أو «element(by.model())» أو «Angular E2E». يفعّل عند: «Protractor» أو «element(by.model)» أو «اختبار Angular E2E» أو «protractor.conf»."
 description_zh: >-
   为 Angular/AngularJS 应用生成 Protractor 端到端测试（JS/TS），包含定位器、Page Object 和配置模板；注意 Protractor 已停止维护，新项目建议改用 Playwright 或 Cypress。
 examples_zh:
   - "给这个 Angular 页面写几个 Protractor E2E 测试用例"
   - "把现有的 Protractor 测试迁移到 Playwright 该怎么改？"
+examples_ar:
+  - "استخدم اختبارات Protractor لهذه المهمة"
+  - "ساعدني في تطبيق اختبارات Protractor على مشروعي الحالي"
 ---
 
 # Protractor Automation Skill (Deprecated)

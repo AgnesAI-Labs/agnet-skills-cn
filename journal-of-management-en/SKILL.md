@@ -1,5 +1,6 @@
 ---
 name: "journal-of-management-en"
+name_ar: "دليل التقديم إلى مجلة الإدارة (JOM، SAGE)"
 description: >-
   Use when targeting Journal of Management (JOM, SAGE) or deciding whether a broad management / organizational behavior manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - management
@@ -16,10 +18,14 @@ examples:
   - Use journal of management en for this task
   - Help me apply journal of management en to my current project
 name_zh: "《Journal of Management》期刊匹配"
+description_ar: "استخدم هذه المهارة عند استهداف مجلة الإدارة (JOM، SAGE) أو عند تحديد ما إذا كانت مخطوطة واسعة في الإدارة أو السلوك التنظيمي تناسب هذه المجلة. تضمّن ملاءمة المجلة، وصياغة الإطار، ومعيار المنهج والأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، ومبادئ الرفض المكتبي."
 description_zh: "评估组织行为、人力资源管理、战略、创业与组织理论等广义管理稿件是否适合 SAGE 出版的 Journal of Management（JOM），该刊看重清晰理论贡献与严谨识别，也收高影响力元分析与综述，并给出投稿前检查建议。"
 examples_zh:
   - "这篇组织行为实证稿适合投 Journal of Management 吗？"
   - "投 JOM 前检查理论贡献是否足够清晰、跨子领域可传播"
+examples_ar:
+  - "استخدم دليل التقديم إلى مجلة الإدارة (JOM، SAGE) لهذه المهمة"
+  - "ساعدني في تطبيق دليل التقديم إلى مجلة الإدارة (JOM، SAGE) على مشروعي الحالي"
 ---
 
 # Journal of Management (journal-of-management-en)

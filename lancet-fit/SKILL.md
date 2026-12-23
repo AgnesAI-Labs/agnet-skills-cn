@@ -1,5 +1,6 @@
 ---
 name: "lancet-fit"
+name_ar: "ملاءمة البحث لمجلة The Lancet"
 description: >-
   Use when scoping a project and before any writing, to stress-test whether a study clears The Lancet's bar — clinically or public-health important, globally relevant, and likely to change practice or policy, often with an equity lens. Decides The Lancet vs a Lancet family title vs another general medical journal.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - lancet
   - fit
@@ -15,10 +17,14 @@ examples:
   - Use lancet fit for this task
   - Help me apply lancet fit to my current project
 name_zh: "《The Lancet》选刊定位"
+description_ar: "استخدم هذه المهارة عند تحديد نطاق مشروع وقبل أي كتابة، لاختبار ما إذا كانت الدراسة تستوفي معيار The Lancet — أهمية سريرية أو للصحة العامة، وملاءمة عالمية، واحتمال تغيير الممارسة أو السياسة، غالباً بمنظور إنصاف. تقرر بين The Lancet وعناوين عائلة Lancet ومجلة طبية عامة أخرى."
 description_zh: "在动笔前压力测试研究是否够得上《The Lancet》的门槛：是否具有临床或公共卫生重要性、全球相关性并能改变实践或政策，常带公平性视角；据此判断该投《The Lancet》、其子刊还是其他综合医学期刊。"
 examples_zh:
   - "我这个单中心随机试验能冲柳叶刀吗，还是投子刊更现实"
   - "帮我评估这篇研究有没有改变临床实践和政策的分量"
+examples_ar:
+  - "استخدم ملاءمة البحث لمجلة The Lancet لهذه المهمة"
+  - "ساعدني في تطبيق ملاءمة البحث لمجلة The Lancet على مشروعي الحالي"
 ---
 
 # Scope & Significance Fit (lancet-fit)

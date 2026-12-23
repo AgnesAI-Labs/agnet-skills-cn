@@ -1,5 +1,6 @@
 ---
 name: test-coverage-improver
+name_ar: "مُحسِّن تغطية الاختبارات"
 description: >-
   Analyze test coverage gaps and generate tests to improve coverage. Use when
   improving test coverage, finding untested code, or writing missing tests.
@@ -9,6 +10,7 @@ license: MIT
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 tags:
   - test
   - coverage
@@ -17,11 +19,15 @@ examples:
   - Use test coverage improver for this task
   - Help me apply test coverage improver to my current project
 name_zh: "测试覆盖率提升"
+description_ar: "يحلل فجوات تغطية الاختبار ويولّد اختبارات لتحسين التغطية. يُستخدم عند تحسين تغطية الاختبار أو العثور على كود غير مُختبر أو كتابة اختبارات مفقودة."
 description_zh: >-
   分析测试覆盖率报告并找出未被测试的代码，优先为关键和复杂路径生成测试，覆盖分支、异常处理和边界情况，验证覆盖率提升。
 examples_zh:
   - "帮我看看这个项目的测试覆盖率，给没覆盖到的分支补上单元测试"
   - "生成覆盖率报告并针对未测试的核心模块写 Jest 测试"
+examples_ar:
+  - "استخدم مُحسِّن تغطية الاختبارات لهذه المهمة"
+  - "ساعدني في تطبيق مُحسِّن تغطية الاختبارات على مشروعي الحالي"
 ---
 
 # Test Coverage Improver

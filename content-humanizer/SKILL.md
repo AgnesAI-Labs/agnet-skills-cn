@@ -1,5 +1,6 @@
 ---
 name: content-humanizer
+name_ar: "إضفاء الطابع البشري على المحتوى"
 description: >-
   Make a draft sound less like AI: fix generic, robotic text with rhythm,
   specifics, personality and brand voice. Use whenever the user says copy sounds
@@ -10,6 +11,7 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - content
   - humanizer
@@ -17,11 +19,15 @@ examples:
   - Use content humanizer for this task
   - Help me apply content humanizer to my current project
 name_zh: "内容去 AI 味润色"
+description_ar: "اجعل المسودة تبدو أقل شبهاً بالذكاء الاصطناعي: أصلح النص العام والآلي بالإيقاع والتفاصيل والشخصية وصوت العلامة التجارية. استخدمه كلما قال المستخدم إن النص يبدو مثل ChatGPT أو باهتاً أو متصلباً أو لا يشبهه."
 description_zh: >-
   让草稿听起来不像 AI 写的，通过调整节奏、加入具体细节、个性和品牌口吻，去除空泛机械的表达，适用于文案生硬或缺乏人味的场景。
 examples_zh:
   - "这段文案读起来太像 ChatGPT 了，帮我改得自然一点"
   - "把这篇产品介绍润色成我们品牌的口吻，别那么模板化"
+examples_ar:
+  - "استخدم إضفاء الطابع البشري على المحتوى لهذه المهمة"
+  - "ساعدني في تطبيق إضفاء الطابع البشري على المحتوى على مشروعي الحالي"
 ---
 
 # Content Humanizer

@@ -1,17 +1,23 @@
 ---
 name: apple-notes
+name_ar: "Apple Notes"
 name_zh: "Apple 备忘录"
+description_ar: "إنشاء ملاحظات Apple Notes وعرضها وتحريرها وحذفها والبحث فيها ونقلها وتصديرها عبر أداة سطر الأوامر memo على macOS."
 description: Create, view, edit, delete, search, move, or export Apple Notes via the memo CLI on macOS.
 description_zh: "在 macOS 上通过 memo CLI 创建、查看、编辑、删除、搜索、移动和导出 Apple 备忘录，支持导出 HTML/Markdown。需要用终端管理 Apple Notes 时使用。"
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
+category_name_ar: "إنتاجية المكتب"
 examples:
   - "Create a new note with today's meeting notes"
   - "Export my project notes to Markdown"
 examples_zh:
   - "新建一条今天的会议备忘录"
   - "把我的项目笔记导出成 Markdown"
+examples_ar:
+  - "أنشئ ملاحظة جديدة تحتوي محضر اجتماع اليوم"
+  - "صدّر ملاحظات مشروعي إلى Markdown"
 author: OpenClaw
 version: 1.0.0
 tags:

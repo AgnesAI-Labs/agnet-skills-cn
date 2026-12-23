@@ -1,5 +1,6 @@
 ---
 name: "telnyx-voice-advanced-curl"
+name_ar: "التحكم المتقدم في المكالمات — REST API (curl)"
 description: >-
   Advanced call control features including DTMF sending, SIPREC recording, noise suppression, client state, and supervisor controls. This skill provides REST API (curl) examples.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - voice
@@ -17,10 +19,14 @@ examples:
   - Use telnyx voice advanced curl for this task
   - Help me apply telnyx voice advanced curl to my current project
 name_zh: "Telnyx 高级语音控制（cURL）"
+description_ar: "ميزات تحكم متقدمة في المكالمات تشمل إرسال DTMF، وتسجيل SIPREC، وقمع الضوضاء، وحالة العميل، وضوابط المشرف. توفّر هذه المهارة أمثلة REST API (curl)."
 description_zh: "面向 curl 的 Telnyx 高级呼叫控制接口示例，涵盖发送 DTMF 按键、SIPREC 录音、噪声抑制、客户端状态维护以及主管监听/干预等坐席管理操作。"
 examples_zh:
   - "用 curl 给正在进行的通话发送 DTMF 按键"
   - "怎么用 curl 开启 SIPREC 录音并调整噪声抑制"
+examples_ar:
+  - "استخدم التحكم المتقدم في المكالمات — REST API (curl) لهذه المهمة"
+  - "ساعدني في تطبيق التحكم المتقدم في المكالمات — REST API (curl) على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

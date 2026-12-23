@@ -1,5 +1,6 @@
 ---
 name: "automatica"
+name_ar: "Automatica"
 description: >-
   Use when targeting Automatica or deciding whether a systems-and-control manuscript fits this venue. Encodes the journal's fit, the methodological-breadth-with-guarantees bar, theory rigor, the Automatica-vs-TAC routing, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,16 +9,21 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - automatica
 examples:
   - Use automatica for this task
   - Help me apply automatica to my current project
 name_zh: "《Automatica》期刊匹配"
+description_ar: "يُستخدم عند استهداف Automatica أو تحديد ما إذا كانت مخطوطة أنظمة وتحكم تناسب هذا المنبر. يضم معايير الملاءمة للمجلة ومعيار الاتساع المنهجي مع الضمانات وصرامة النظرية وتوجيه Automatica مقابل TAC والأسلوب الداخلي وإعادة التحقق الرسمية قبل التقديم واستدلالات الرفض المكتبي."
 description_zh: "判断系统与控制领域稿件是否适合 IFAC 旗舰刊 Automatica，考察理论保证下的方法贡献广度与深度、控制估计优化等主题匹配、与 TAC 的分流及桌拒风险。"
 examples_zh:
   - "我这篇带稳定性证明的控制论文更适合投 Automatica 还是 TAC？"
   - "帮我按 Automatica 的理论严谨性要求审查论文贡献定位"
+examples_ar:
+  - "استخدم Automatica لهذه المهمة"
+  - "ساعدني في تطبيق Automatica على مشروعي الحالي"
 ---
 
 # Automatica (automatica)

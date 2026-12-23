@@ -1,5 +1,6 @@
 ---
 name: "jppm-submission"
+name_ar: "التقديم في JPP&M"
 description: >-
   Use when running the final preflight for a Journal of Public Policy & Marketing (JPP&M) submission — the two-file split, double-anonymization, 50-page cap, Policy Contribution Statement, abstract/keywords, and the SageTrack portal. Final checks only; it does not draft content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jppm
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use jppm submission for this task
   - Help me apply jppm submission to my current project
 name_zh: "《Journal of Public Policy & Marketing》投稿检查"
+description_ar: "استخدم هذه المهارة عند إجراء الفحص النهائي قبل التقديم لـ Journal of Public Policy & Marketing (JPP&M) — تقسيم الملفين، والإخفاء المزدوج للهوية، وسقف 50 صفحة، وبيان المساهمة في السياسة العامة، والملخص/الكلمات المفتاحية، وبوابة SageTrack. فحوصات نهائية فقط؛ ولا تكتب المحتوى."
 description_zh: "JPP&M 投稿前最终核对：主文档与网络附录的两文件拆分、双向匿名、50 页总页数上限、政策贡献声明、摘要与关键词，以及 SageTrack 系统的上传要求。只做机械检查，不改内容。"
 examples_zh:
   - "这周要投 JPP&M 了，帮我把 50 页上限和双匿名要求逐项核对"
   - "我的附录算进 50 页上限吗？帮我整理 SageTrack 上传需要的文件"
+examples_ar:
+  - "استخدم التقديم في JPP&M لهذه المهمة"
+  - "ساعدني في تطبيق التقديم في JPP&M على مشروعي الحالي"
 ---
 
 # Submission Preflight (jppm-submission)

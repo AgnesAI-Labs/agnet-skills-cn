@@ -1,5 +1,6 @@
 ---
 name: "jpart-topic-selection"
+name_ar: "اختيار الموضوع في JPART"
 description: >-
   Use when deciding whether a public-administration project fits the Journal of Public Administration Research and Theory (JPART) rather than a sibling venue (PAR, JPAM, Governance). JPART rewards a contribution to public-management theory tested with rigor, not a stand-alone policy finding. Helps frame the question; it does not collect data.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jpart
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use jpart topic selection for this task
   - Help me apply jpart topic selection to my current project
 name_zh: "《Journal of Public Administration Research and Theory》选题定位"
+description_ar: "استخدم هذه المهارة عند تحديد ما إذا كان مشروع إدارة عامة يناسب Journal of Public Administration Research and Theory (JPART) بدلاً من جهة شقيقة (PAR، JPAM، Governance). تكافئ JPART المساهمة في نظرية الإدارة العامة المختبرة بصرامة، لا النتيجة السياسية المستقلة. تساعد في تأطير السؤال؛ ولا تجمع البيانات."
 description_zh: "判断一个公共管理项目是否适合 JPART 而非 PAR、JPAM 或 Governance：该刊要求对公共管理理论作出严谨检验的贡献，而非孤立的政策发现，帮助在投入前检验选题契合度。"
 examples_zh:
   - "这个公共管理项目投 JPART 还是 PAR 更合适？"
   - "审稿人说我的稿子像项目评估不像理论贡献，帮我检查 JPART 契合度"
+examples_ar:
+  - "استخدم اختيار الموضوع في JPART لهذه المهمة"
+  - "ساعدني في تطبيق اختيار الموضوع في JPART على مشروعي الحالي"
 ---
 
 # Topic Selection & Fit (jpart-topic-selection)

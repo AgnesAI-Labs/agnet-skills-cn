@@ -1,5 +1,6 @@
 ---
 name: "psychrev-conceptual-exhibits"
+name_ar: "المعروضات المفاهيمية في Psychological Review"
 description: >-
   Use when designing the figures of a Psychological Review manuscript — model/architecture diagrams and simulation-of-model-behavior plots (NOT experiments). Builds the exhibits; it does NOT derive the predictions they display (psychrev-argument-development) or set the model's scope (psychrev-boundary-conditions).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - psychrev
   - conceptual
@@ -16,10 +18,14 @@ examples:
   - Use psychrev conceptual exhibits for this task
   - Help me apply psychrev conceptual exhibits to my current project
 name_zh: "《Psychological Review》概念图表"
+description_ar: "يُستخدم عند تصميم أشكال مخطوطة Psychological Review — مخططات النموذج/البنية ومخططات محاكاة سلوك النموذج (وليست تجارب). يبني المعروضات؛ ولا يستخلص التنبؤات التي تعرضها (psychrev-argument-development) أو يحدد نطاق النموذج (psychrev-boundary-conditions)."
 description_zh: "为《Psychological Review》稿件设计图表：模型架构图，以及展示模型模拟行为的图（不是实验数据图），让理论结构及其动态可被看见。技能只构建理论图表，不推导图表所呈现的预测，也不界定模型范围。"
 examples_zh:
   - "帮我把这篇心理学评论文章的理论模型画成清晰的架构图"
   - "我的形式模型没有展示模拟行为的图，帮我设计模型行为曲线图"
+examples_ar:
+  - "استخدم المعروضات المفاهيمية في Psychological Review لهذه المهمة"
+  - "ساعدني في تطبيق المعروضات المفاهيمية في Psychological Review على مشروعي الحالي"
 ---
 
 # Conceptual Exhibits: Model Diagrams & Simulation Figures (psychrev-conceptual-exhibits)

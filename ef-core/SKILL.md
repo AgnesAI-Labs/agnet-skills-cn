@@ -1,17 +1,23 @@
 ---
 name: ef-core
+name_ar: "EF Core"
 name_zh: "EF Core 最佳实践"
+description_ar: "احصل على أفضل ممارسات Entity Framework Core."
 description: Get best practices for Entity Framework Core
 description_zh: "Entity Framework Core 最佳实践：DbContext 设计、查询优化、迁移与性能。用 EF Core 写数据层时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Review our EF Core query patterns"
   - "Fix this slow EF Core query"
 examples_zh:
   - "评审一下我们的 EF Core 查询写法"
   - "修一下这条慢的 EF Core 查询"
+examples_ar:
+  - "راجع أنماط استعلامات EF Core لدينا"
+  - "أصلح استعلام EF Core البطيء هذا"
 author: GitHub
 version: 1.0.0
 tags:

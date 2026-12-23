@@ -1,5 +1,6 @@
 ---
 name: "rss-submission"
+name_ar: "تقديم ورقة إلى RSS"
 description: >-
   Use when auditing an RSS (Robotics: Science and Systems) submission for OpenReview readiness — the RSS 2027 two-stage cascade (5+1-page Extended Abstract, then an 8-page-excluding-references final paper), double-blind compliance, PDF self-containment, the no-links-until-camera-ready rule, the hallucinated-citation desk reject, and dual-submission exposure.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - rss
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use rss submission for this task
   - Help me apply rss submission to my current project
 name_zh: "RSS 投稿检查"
+description_ar: "يُستخدم عند تدقيق تقديم ورقة RSS (Robotics: Science and Systems) لجهوزية OpenReview — التدرّج على مرحلتين في RSS 2027 (ملخص موسّع من 5+1 صفحات، ثم ورقة نهائية من 8 صفحات دون المراجع)، والامتثال للتجهيل المزدوج، واكتفاء PDF بذاته، وقاعدة منع الروابط حتى نسخة الكاميرا، والرفض المكتبي للمراجع المختلقة، والتعرض للتقديم المزدوج."
 description_zh: "在 OpenReview 提交 RSS（Robotics: Science and Systems）前的审核：RSS 2027 两阶段流程（5+1 页扩展摘要、正文 8 页不计参考文献）、双盲合规、PDF 自包含、终稿前不放链接、防幻觉引用与重复投稿风险。"
 examples_zh:
   - "帮我按 RSS 2027 要求检查 OpenReview 投稿的页数和双盲合规"
   - "RSS 投稿不允许放外部链接，帮我逐项排查会触发直接拒稿的问题"
+examples_ar:
+  - "استخدم تقديم ورقة إلى RSS لهذه المهمة"
+  - "ساعدني في تطبيق تقديم ورقة إلى RSS على مشروعي الحالي"
 ---
 
 # RSS Submission

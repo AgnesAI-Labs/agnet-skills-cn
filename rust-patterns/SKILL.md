@@ -1,17 +1,23 @@
 ---
 name: rust-patterns
+name_ar: "أنماط Rust"
 name_zh: "Rust 惯用模式"
+description_ar: "أنماط Rust الأصيلة، والملكية، ومعالجة الأخطاء، والسمات، والتزامن، وأفضل الممارسات لبناء تطبيقات آمنة وعالية الأداء."
 description: Idiomatic Rust patterns, ownership, error handling, traits, concurrency, and best practices for building safe, performant applications.
 description_zh: "Rust 惯用模式与最佳实践：所有权、错误处理、trait、并发，构建安全高性能的应用。写新 Rust 代码时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Design the error type idiomatically"
   - "Apply ownership rules to this struct"
 examples_zh:
   - "按惯例设计一下错误类型"
   - "把这个结构体的所有权设计对"
+examples_ar:
+  - "تصميم نوع الخطأ بأسلوب أصيل"
+  - "تطبيق قواعد الملكية على هذه البنية"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

@@ -1,5 +1,6 @@
 ---
 name: "jama-surgery"
+name_ar: "ملاءمة JAMA Surgery"
 description: >-
   Use when targeting JAMA Surgery or deciding whether a surgical-outcomes or surgical-trial study fits this venue. Encodes the journal's fit, the surgical-trial and perioperative evidence bar, surgical-reporting challenges, reporting-guideline and trial-registration requirements, JAMA Network house style, official-submission re-check, and desk-reject heuristics. Venue-fit aid only, not clinical advice.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jama
   - surgery
@@ -15,10 +17,14 @@ examples:
   - Use jama surgery for this task
   - Help me apply jama surgery to my current project
 name_zh: "《JAMA Surgery》期刊匹配"
+description_ar: "يُستخدم عند استهداف JAMA Surgery أو عند تقييم مدى ملاءمة دراسة عن النتائج الجراحية أو تجربة جراحية لهذه المنصة. يشفّر ملاءمة المجلة، ومعيار الأدلة للتجارب الجراحية والرعاية المحيطة بالجراحة، وتحديات التقارير الجراحية، ومتطلبات إرشادات التقارير وتسجيل التجارب، وأسلوب رسائل JAMA Network، وإعادة الفحص الرسمي عند التقديم، واستدلالات الرفض المكتبي. مساعد لملاءمة المنصة فقط، وليس نصيحة سريرية."
 description_zh: "评估外科结局或外科试验研究是否适合投向 JAMA Surgery，涵盖栏目定位、外科试验与围术期证据门槛、外科报告难点、报告规范和试验注册要求及桌拒风险；仅作选刊参考，不是临床建议。"
 examples_zh:
   - "我这个围术期结局的登记数据分析，投 JAMA Surgery 合适吗"
   - "对照 JAMA Surgery 的证据和报告要求，帮我评估这篇外科试验的匹配度"
+examples_ar:
+  - "استخدم ملاءمة JAMA Surgery لهذه المهمة"
+  - "ساعدني في تطبيق ملاءمة JAMA Surgery على مشروعي الحالي"
 ---
 
 # JAMA Surgery (jama-surgery)

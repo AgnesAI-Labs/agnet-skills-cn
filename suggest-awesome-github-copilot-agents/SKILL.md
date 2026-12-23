@@ -1,17 +1,23 @@
 ---
 name: suggest-awesome-github-copilot-agents
+name_ar: "اقتراح وكلاء GitHub Copilot"
 name_zh: "Copilot 代理推荐"
+description_ar: "اقترح ملفات GitHub Copilot Custom Agents ذات الصلة من مستودع awesome-copilot بناءً على سياق المستودع الحالي وسجل المحادثة، مع تجنّب التكرار مع الوكلاء المخصصين القائمين في هذا المستودع، وتحديد الوكلاء القديمة التي تحتاج إلى تحديث."
 description: Suggest relevant GitHub Copilot Custom Agents files from the awesome-copilot repository based on current repository context and chat history, avoiding duplicates with existing custom agents in this repository, and identifying outdated agents that need updates.
 description_zh: "根据仓库上下文从 awesome-copilot 仓库推荐相关的 Copilot Custom Agents 文件：避开与现有 agents 重复，并识别需要更新的过期 agents。想补充仓库的 Copilot 代理配置时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Suggest useful custom agents for this repo"
   - "Which agents are outdated here?"
 examples_zh:
   - "推荐几个适合这个仓库的 Copilot 代理"
   - "看看哪些 agents 过期该更新"
+examples_ar:
+  - "اقترح وكلاء مخصصين مفيدين لهذا المستودع"
+  - "أي الوكلاء قديم هنا؟"
 author: GitHub
 version: 1.0.0
 tags:

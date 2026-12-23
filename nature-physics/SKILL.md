@@ -1,5 +1,6 @@
 ---
 name: "nature-physics"
+name_ar: "Nature Physics"
 description: >-
   Use when targeting Nature Physics (Nat Phys) or deciding whether a physics manuscript fits this conceptual-advance, broad-audience Nature-family venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - nature
   - physics
@@ -15,10 +17,14 @@ examples:
   - Use nature physics for this task
   - Help me apply nature physics to my current project
 name_zh: "《Nature Physics》期刊匹配"
+description_ar: "استخدمه عند استهداف Nature Physics (Nat Phys) أو تقرير ما إذا كانت مخطوطة فيزياء تناسب هذه المنصة ذات التقدم المفاهيمي والجمهور الواسع من عائلة Nature. يشفّر ملاءمة المجلة، والتأطير، ومعيار المنهج والأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، وقواعد الرفض المكتبي."
 description_zh: "物理稿件与 Nature Physics 是否匹配：要求各子领域出现真正的概念推进，并能向广泛的物理学读者清楚讲述，强调对非本方向专家的框架表达而非精度上的增量。"
 examples_zh:
   - "我的凝聚态实验投 Nature Physics 需要怎样的概念提升？"
   - "按该刊要求评估这篇量子信息论文的广泛意义和叙事方式"
+examples_ar:
+  - "استخدم Nature Physics لهذه المهمة"
+  - "ساعدني في تطبيق Nature Physics على مشروعي الحالي"
 ---
 
 # Nature Physics (nature-physics)

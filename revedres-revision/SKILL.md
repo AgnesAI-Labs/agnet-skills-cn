@@ -1,5 +1,6 @@
 ---
 name: "revedres-revision"
+name_ar: "RER — المراجعة والتعديل"
 description: >-
   Use when an editor/reviewer decision letter arrives on a Review of Educational Research (RER) review or meta-analysis and you must plan the revision and response. Turns the letter into action and a point-by-point reply; it does not run the submission preflight (revedres-submission) or re-architect the framework from scratch (revedres-organizing-framework).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - revedres
   - revision
@@ -15,10 +17,14 @@ examples:
   - Use revedres revision for this task
   - Help me apply revedres revision to my current project
 name_zh: "《Review of Educational Research》修订回复"
+description_ar: "يُستخدم عند وصول خطاب قرار من المحرر/المراجع حول مراجعة أو تحليل ميتا في Review of Educational Research (RER) ويتعين التخطيط للمراجعة والرد. يحول الخطاب إلى أفعال ورد نقطة بنقطة؛ ولا يجري الفحص النهائي للإرسال (revedres-submission) ولا يعيد هندسة الإطار من الصفر (revedres-organizing-framework)."
 description_zh: "收到《Review of Educational Research》（RER）决定信后，把审稿意见归类成修订计划并起草逐条回复，判断哪些要求要采纳、哪些可以有理有据地说明。"
 examples_zh:
   - "RER 给了大修，帮我读一下决定信并列出修订计划"
   - "审稿人要求扩大检索、补编码细节，帮我写逐条回复信"
+examples_ar:
+  - "استخدم RER — المراجعة والتعديل لهذه المهمة"
+  - "ساعدني في تطبيق RER — المراجعة والتعديل على مشروعي الحالي"
 ---
 
 # Revision (revedres-revision)

@@ -1,5 +1,6 @@
 ---
 name: full-codebase-migrator
+name_ar: "ترحيل قاعدة الشيفرة بالكامل"
 description: >-
   Uses 1M context window to ingest an entire codebase and output a file-by-file
   migration plan. Supports JS to TS, React class to hooks, framework migrations,
@@ -11,6 +12,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - full
   - codebase
@@ -19,11 +21,15 @@ examples:
   - Use full codebase migrator for this task
   - Help me apply full codebase migrator to my current project
 name_zh: "全代码库迁移规划"
+description_ar: "يستخدم نافذة سياق بحجم 1M لاستيعاب قاعدة شيفرة كاملة وإخراج خطة ترحيل ملفًا بملف. يدعم JS إلى TS، وفئات React إلى hooks، وترحيل الأطر، وغير ذلك. يولّد migration-plan.md مع جرد الملفات، ومخطط الاعتماديات، وترتيب الترحيل، والتغييرات لكل ملف، والجهد المقدّر، وتقييم المخاطر."
 description_zh: >-
   利用大上下文窗口通读整个代码库，生成逐文件的迁移计划，涵盖文件清单、依赖图、迁移顺序、具体改动、工作量估算和风险评估。
 examples_zh:
   - "把这个 JavaScript 项目迁移到 TypeScript，先出一份逐文件迁移计划"
   - "我们要从旧框架迁到新框架，帮我梳理依赖顺序和风险点写成 migration-plan.md"
+examples_ar:
+  - "استخدم ترحيل قاعدة الشيفرة بالكامل لهذه المهمة"
+  - "ساعدني في تطبيق ترحيل قاعدة الشيفرة بالكامل على مشروعي الحالي"
 ---
 
 # Full Codebase Migrator

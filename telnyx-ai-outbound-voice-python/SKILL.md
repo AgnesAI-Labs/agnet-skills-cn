@@ -1,5 +1,6 @@
 ---
 name: "telnyx-ai-outbound-voice-python"
+name_ar: "المكالمات الصادرة بالذكاء الاصطناعي"
 description: >-
   End-to-end setup for making a Telnyx AI assistant call a phone number. Covers provisioning a phone number, creating a TeXML application, assigning the number, configuring telephony settings, whitelisting destination countries, and triggering outbound calls via scheduled events. Use this skill (not telnyx-ai-assistants-python) when the task involves an AI assistant placing, making, or triggering an outbound phone call to a user.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - ai
@@ -18,10 +20,14 @@ examples:
   - Use telnyx ai outbound voice python for this task
   - Help me apply telnyx ai outbound voice python to my current project
 name_zh: "Telnyx AI 助手外呼配置（Python）"
+description_ar: "إعداد شامل لجعل مساعد Telnyx AI يتصل برقم هاتف. يغطي توفير رقم هاتف، وإنشاء تطبيق TeXML، وتعيين الرقم، وتهيئة إعدادات الاتصالات الهاتفية، وإدراج بلدان الوجهة في القائمة البيضاء، وتفعيل المكالمات الصادرة عبر أحداث مجدولة. استخدم هذه المهارة (لا telnyx-ai-assistants-python) عندما تتضمن المهمة مساعد ذكاء اصطناعي يُجري أو يفعّل مكالمة هاتفية صادرة إلى مستخدم."
 description_zh: "用 Telnyx Python SDK 打通 AI 助手外呼全流程：购买号码、创建 TeXML 应用并绑定号码、配置 telephony_settings 与可拨打国家白名单，再通过定时事件触发 AI 助手拨打电话。"
 examples_zh:
   - "用 Python SDK 配好 AI 助手外呼，让它给这个客户号码打个电话"
   - "AI 助手外呼报 422，帮我检查号码、TeXML 应用和目的地国家白名单"
+examples_ar:
+  - "استخدم المكالمات الصادرة بالذكاء الاصطناعي لهذه المهمة"
+  - "ساعدني في تطبيق المكالمات الصادرة بالذكاء الاصطناعي على مشروعي الحالي"
 ---
 
 # Telnyx AI Outbound Voice Calls - Python

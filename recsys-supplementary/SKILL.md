@@ -1,5 +1,6 @@
 ---
 name: "recsys-supplementary"
+name_ar: "المواد التكميلية في RecSys"
 description: >-
   Use when organizing ACM RecSys supporting material under the venue's no-separate-supplement convention — how to split a recommender paper between the body, the appendix that counts inside the page budget, and the anonymous in-paper repository, so tuning grids, extra datasets, and ablations land where reviewers use them.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - recsys
   - supplementary
@@ -15,10 +17,14 @@ examples:
   - Use recsys supplementary for this task
   - Help me apply recsys supplementary to my current project
 name_zh: "ACM RecSys 补充材料"
+description_ar: "استخدمه عند تنظيم المواد الداعمة لـ ACM RecSys وفق عرف المكان الخالي من الملاحق المنفصلة — كيفية تقسيم ورقة التوصية بين المتن والملحق الذي يُحتسب ضمن ميزانية الصفحات والمستودع المجهول داخل الورقة، بحيث تصل شبكات الضبط ومجموعات البيانات الإضافية وتجارب الاستئصال إلى حيث يستخدمها المراجعون."
 description_zh: "按 ACM RecSys 不设独立匿名补充文件的惯例安排支撑材料：决定哪些内容留在正文、哪些进计入页数预算的附录、哪些放进论文链接的匿名仓库，让调参网格、额外数据集和消融实验出现在审稿人真正会看的位置。适合整理附录与仓库分工时使用。"
 examples_zh:
   - "RecSys 没有单独补充文件，帮我决定调参网格和额外数据集该放附录还是仓库"
   - "我的 RecSys 论文正文 8 页已经满了，附录和匿名仓库怎么拆分？"
+examples_ar:
+  - "استخدم المواد التكميلية في RecSys لهذه المهمة"
+  - "ساعدني في تطبيق المواد التكميلية في RecSys على مشروعي الحالي"
 ---
 
 # RecSys Supplementary

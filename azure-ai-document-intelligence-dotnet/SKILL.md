@@ -1,17 +1,23 @@
 ---
 name: azure-ai-document-intelligence-dotnet
+name_ar: "Azure AI Document Intelligence (.NET)"
 name_zh: "Azure 文档智能 .NET"
+description_ar: "Azure AI Document Intelligence SDK لـ .NET. يستخرج النص والجداول والبيانات المنظمة من المستندات باستخدام نماذج جاهزة ومخصصة. يُستخدم لمعالجة الفواتير واستخراج الإيصالات وتحليل وثائق الهوية ونماذج المستندات المخصصة. التشغيلات: «Document Intelligence» و«DocumentIntelligenceClient» و«form recognizer» و«invoice extraction» و«receipt OCR» و«document analysis .NET»."
 description: "Azure AI Document Intelligence SDK for .NET. Extract text, tables, and structured data from documents using prebuilt and custom models. Use for invoice processing, receipt extraction, ID document analysis, and custom document models. Triggers: \"Document Intelligence\", \"DocumentIntelligenceClient\", \"form recognizer\", \"invoice extraction\", \"receipt OCR\", \"document analysis .NET\"."
 description_zh: "Azure AI Document Intelligence .NET SDK：用预置和自定义模型从文档中抽取文本、表格和结构化数据，适合发票、收据、证件处理。在 .NET 中做文档解析时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 examples:
   - "Extract fields from these invoices in .NET"
   - "Build a custom document model"
 examples_zh:
   - "在 .NET 里从这批发票抽取字段"
   - "建一个自定义文档模型"
+examples_ar:
+  - "استخرج الحقول من هذه الفواتير في .NET"
+  - "ابنِ نموذج مستند مخصصًا"
 author: Microsoft
 version: 1.0.0
 tags:

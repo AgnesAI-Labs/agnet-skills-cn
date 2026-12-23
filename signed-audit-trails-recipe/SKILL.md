@@ -1,5 +1,6 @@
 ---
 name: signed-audit-trails-recipe
+name_ar: "وصفة مسارات التدقيق الموقعة"
 description: >-
   Step-by-step cookbook for setting up cryptographically signed audit trails on
   Claude Code tool calls. Use when explaining, evaluating, or demonstrating the
@@ -12,6 +13,7 @@ license: MIT
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - signed
   - audit
@@ -21,11 +23,15 @@ examples:
   - Use signed audit trails recipe for this task
   - Help me apply signed audit trails recipe to my current project
 name_zh: "签名审计轨迹指南"
+description_ar: "دليل تطبيقي خطوة بخطوة لإعداد مسارات تدقيق موقعة تشفيريًا على استدعاءات أدوات Claude Code. يُستخدم عند شرح النمط أو تقييمه أو عرضه قبل الالتزام بخطافات وقت التشغيل protect-mcp. يغطي سياسة Cedar، وإيصالات Ed25519، والتحقق دون اتصال، وكشف التلاعب، وتكامل CI/CD، وتركيب SLSA."
 description_zh: >-
   为 Claude Code 工具调用配置密码学签名审计轨迹的实操教程，涵盖 Cedar 策略、Ed25519 收据、离线验证、篡改检测、CI/CD 集成和 SLSA 来源证明组合。
 examples_zh:
   - "演示一下怎么给 Claude Code 的每次工具调用生成可离线验证的签名收据"
   - "写一条 Cedar 策略并演示如何检测审计记录被篡改"
+examples_ar:
+  - "استخدم وصفة مسارات التدقيق الموقعة لهذه المهمة"
+  - "ساعدني في تطبيق وصفة مسارات التدقيق الموقعة على مشروعي الحالي"
 ---
 
 # Signed Audit Trails for Claude Code Tool Calls

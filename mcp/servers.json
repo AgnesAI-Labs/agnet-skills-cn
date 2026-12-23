@@ -16,11 +16,15 @@
         "name": "AGENTQL_API_KEY",
         "description": "Required environment variable",
         "required": true,
-        "description_zh": "必需的环境变量"
+        "description_zh": "必需的环境变量",
+        "description_ar": "متغير بيئة مطلوب"
       }
     ],
     "description_zh": "将非结构化网页内容转换为结构化数据",
-    "installation_notes_zh": "使用 npx 包管理器安装。"
+    "installation_notes_zh": "使用 npx 包管理器安装。",
+    "description_ar": "حوّل محتوى الويب غير المنظم إلى بيانات منظمة",
+    "installation_notes_ar": "التثبيت باستخدام مدير الحزم npx.",
+    "category_name_ar": "المجالات المهنية"
   },
   {
     "id": "apify",
@@ -39,11 +43,15 @@
         "name": "APIFY_TOKEN",
         "description": "Required environment variable",
         "required": true,
-        "description_zh": "必需的环境变量"
+        "description_zh": "必需的环境变量",
+        "description_ar": "متغير بيئة مطلوب"
       }
     ],
     "description_zh": "借助 Apify Store 上数以千计的爬虫与自动化工具，从任意网站提取数据 ⚡",
-    "installation_notes_zh": "使用 npx 安装。需要 Apify API token。"
+    "installation_notes_zh": "使用 npx 安装。需要 Apify API token。",
+    "description_ar": "استخرج البيانات من أي موقع إلكتروني بآلاف أدوات الكشط والزحف والتشغيل الآلي على Apify Store ⚡",
+    "installation_notes_ar": "التثبيت باستخدام npx. يتطلب رمز وصول Apify API.",
+    "category_name_ar": "المجالات المهنية"
   },
   {
     "id": "asana-mcp",
@@ -62,11 +70,15 @@
         "name": "ASANA_ACCESS_TOKEN",
         "description": "Required environment variable",
         "required": true,
-        "description_zh": "必需的环境变量"
+        "description_zh": "必需的环境变量",
+        "description_ar": "متغير بيئة مطلوب"
       }
     ],
     "description_zh": "任务自动化、项目跟踪与团队协作",
-    "installation_notes_zh": "使用 npx 包管理器安装。"
+    "installation_notes_zh": "使用 npx 包管理器安装。",
+    "description_ar": "أتمتة المهام وتتبع المشاريع والتعاون بين الفرق",
+    "installation_notes_ar": "التثبيت باستخدام مدير الحزم npx.",
+    "category_name_ar": "إنتاجية المكتب"
   },
   {
     "id": "autovisualiser",
@@ -82,7 +94,10 @@
     "category_name_zh": "设计创意",
     "environmentVariables": [],
     "description_zh": "通过 MCP-UI 实现自动化数据可视化",
-    "installation_notes_zh": "这是 agnes 内置扩展，无需安装。"
+    "installation_notes_zh": "这是 agnes 内置扩展，无需安装。",
+    "description_ar": "تصوّر البيانات تلقائيًا عبر MCP-UI",
+    "installation_notes_ar": "هذا امتداد مدمج مرفق مع agnes. لا يلزم التثبيت.",
+    "category_name_ar": "التصميم والإبداع"
   },
   {
     "id": "beads",
@@ -98,7 +113,10 @@
     "category_name_zh": "办公效率",
     "environmentVariables": [],
     "description_zh": "基于 Git 的问题跟踪器，用于 AI 智能体任务管理",
-    "installation_notes_zh": "使用 uvx 包管理器安装。需要先安装 uv。"
+    "installation_notes_zh": "使用 uvx 包管理器安装。需要先安装 uv。",
+    "description_ar": "متتبّع مشكلات مدعوم بـ Git لإدارة مهام وكلاء الذكاء الاصطناعي",
+    "installation_notes_ar": "التثبيت باستخدام مدير الحزم uvx. يتطلب تثبيت uv.",
+    "category_name_ar": "إنتاجية المكتب"
   },
   {
     "id": "bilibili-mcp",
@@ -117,19 +135,22 @@
         "name": "BILIBILI_SESSDATA",
         "description": "Optional, enables account features",
         "required": false,
-        "description_zh": "可选，启用账号相关功能"
+        "description_zh": "可选，启用账号相关功能",
+        "description_ar": "اختياري، يفعّل ميزات الحساب"
       },
       {
         "name": "BILIBILI_BILI_JCT",
         "description": "Optional, enables account features",
         "required": false,
-        "description_zh": "可选，启用账号相关功能"
+        "description_zh": "可选，启用账号相关功能",
+        "description_ar": "اختياري، يفعّل ميزات الحساب"
       },
       {
         "name": "BILIBILI_DEDE_USER_ID",
         "description": "Optional, enables account features",
         "required": false,
-        "description_zh": "可选，启用账号相关功能"
+        "description_zh": "可选，启用账号相关功能",
+        "description_ar": "اختياري، يفعّل ميزات الحساب"
       }
     ],
     "description_zh": "搜索 B 站视频、字幕、弹幕与评论，把视频内容变成可用素材",
@@ -137,7 +158,10 @@
     "sort": 1,
     "recommend_cards": [
       "plugin-content"
-    ]
+    ],
+    "description_ar": "ابحث في فيديوهات Bilibili والترجمات والتعليقات والمنشورات وحوّل محتوى الفيديو إلى مواد قابلة للاستخدام",
+    "installation_notes_ar": "التثبيت باستخدام npx. لا يلزم إعداد؛ يمكن لميزات الحساب تسجيل الدخول عبر أدوات تسجيل الدخول QR من Bilibili.",
+    "category_name_ar": "إنشاء المحتوى"
   },
   {
     "id": "blender-mcp",
@@ -153,7 +177,10 @@
     "category_name_zh": "设计创意",
     "environmentVariables": [],
     "description_zh": "3D 建模与动画集成（需本地服务端设置）",
-    "installation_notes_zh": "使用 uvx 包管理器安装。你必须先下载 Blender、安装 Blender MCP 插件并启动 Blender MCP 服务端。"
+    "installation_notes_zh": "使用 uvx 包管理器安装。你必须先下载 Blender、安装 Blender MCP 插件并启动 Blender MCP 服务端。",
+    "description_ar": "تكامل النمذجة والرسوم المتحركة ثلاثية الأبعاد (يتطلب إعداد خادم محلي)",
+    "installation_notes_ar": "التثبيت باستخدام مدير الحزم uvx. يجب أولًا تنزيل Blender وإضافة Blender MCP addon وتشغيل خادم Blender MCP.",
+    "category_name_ar": "التصميم والإبداع"
   },
   {
     "id": "browserbase-mcp",
@@ -172,11 +199,15 @@
         "name": "BROWSERBASE_API_KEY",
         "description": "Required environment variable",
         "required": true,
-        "description_zh": "必需的环境变量"
+        "description_zh": "必需的环境变量",
+        "description_ar": "متغير بيئة مطلوب"
       }
     ],
     "description_zh": "浏览器自动化与网页抓取",
-    "installation_notes_zh": "使用 npx 包管理器安装。"
+    "installation_notes_zh": "使用 npx 包管理器安装。",
+    "description_ar": "أتمتة المتصفح والكشط من الويب",
+    "installation_notes_ar": "التثبيت باستخدام مدير الحزم npx.",
+    "category_name_ar": "المجالات المهنية"
   },
   {
     "id": "chrome-devtools-mcp",
@@ -192,7 +223,10 @@
     "category_name_zh": "开发工具",
     "environmentVariables": [],
     "description_zh": "控制并检查实时 Chrome 浏览器",
-    "installation_notes_zh": "使用 npx 包管理器安装。"
+    "installation_notes_zh": "使用 npx 包管理器安装。",
+    "description_ar": "تحكّم في متصفح Chrome الحيّ وافحصه",
+    "installation_notes_ar": "التثبيت باستخدام مدير الحزم npx.",
+    "category_name_ar": "أدوات المطوّرين"
   },
   {
     "id": "cloudinary-asset-management-mcp",
@@ -211,11 +245,15 @@
         "name": "CLOUDINARY_URL",
         "description": "Your Cloudinary URL (cloudinary://api_key:api_secret@cloud_name)",
         "required": true,
-        "description_zh": "你的 Cloudinary URL（cloudinary://api_key:api_secret@cloud_name）"
+        "description_zh": "你的 Cloudinary URL（cloudinary://api_key:api_secret@cloud_name）",
+        "description_ar": "رابط Cloudinary الخاص بك (cloudinary://api_key:api_secret@cloud_name)"
       }
     ],
     "description_zh": "云端图片与视频管理",
-    "installation_notes_zh": "需要 Node.js v20 或更高版本。从 Cloudinary 控制台获取你的 Cloudinary URL（https://console.cloudinary.com/settings/api-keys）。"
+    "installation_notes_zh": "需要 Node.js v20 或更高版本。从 Cloudinary 控制台获取你的 Cloudinary URL（https://console.cloudinary.com/settings/api-keys）。",
+    "description_ar": "إدارة الصور والفيديو عبر السحابة",
+    "installation_notes_ar": "يتطلب Node.js الإصدار 20 أو أحدث. احصل على رابط Cloudinary من وحدة تحكم Cloudinary (https://console.cloudinary.com/settings/api-keys).",
+    "category_name_ar": "تحليل البيانات"
   },
   {
     "id": "cognee-mcp",
@@ -235,11 +273,15 @@
         "name": "LLM_API_KEY",
         "description": "API key for your LLM provider",
         "required": true,
-        "description_zh": "你的 LLM 提供商的 API key"
+        "description_zh": "你的 LLM 提供商的 API key",
+        "description_ar": "مفتاح API لمزوّد نموذج اللغة لديك"
       }
     ],
     "description_zh": "知识图谱与认知 AI 能力（需本地服务端设置）",
-    "installation_notes_zh": "这是本地扩展。使用前必须先在本机克隆并安装 Cognee MCP 服务端。运行 \"agnes session\" 命令前请更新占位路径。"
+    "installation_notes_zh": "这是本地扩展。使用前必须先在本机克隆并安装 Cognee MCP 服务端。运行 \"agnes session\" 命令前请更新占位路径。",
+    "description_ar": "قدرات الرسم المعرفي والذكاء الاصطناعي الإدراكي (يتطلب إعداد خادم محلي)",
+    "installation_notes_ar": "هذا امتداد محلي. يجب أولًا استنساخ خادم Cognee MCP وتثبيته محليًا قبل استخدام هذا الامتداد. حدّث مسار العنصر النائب قبل تشغيل الأمر 'agnes session'.",
+    "category_name_ar": "تحليل البيانات"
   },
   {
     "id": "computercontroller",
@@ -255,7 +297,10 @@
     "category_name_zh": "专业领域",
     "environmentVariables": [],
     "description_zh": "内置计算机控制，用于网页抓取、文件缓存与自动化",
-    "installation_notes_zh": "这是 agnes 内置扩展，无需安装。"
+    "installation_notes_zh": "这是 agnes 内置扩展，无需安装。",
+    "description_ar": "أدوات تحكم حاسوبية مدمجة للكشط من الويب وتخزين الملفات مؤقتًا والتشغيل الآلي",
+    "installation_notes_ar": "هذا امتداد مدمج مرفق مع agnes. لا يلزم التثبيت.",
+    "category_name_ar": "المجالات المهنية"
   },
   {
     "id": "context7",
@@ -272,7 +317,10 @@
     "sort": 1,
     "environmentVariables": [],
     "description_zh": "获取最新代码与文档",
-    "installation_notes_zh": "使用 npx 包管理器安装。"
+    "installation_notes_zh": "使用 npx 包管理器安装。",
+    "description_ar": "استخدم أحدث الشيفرات والوثائق",
+    "installation_notes_ar": "التثبيت باستخدام مدير الحزم npx.",
+    "category_name_ar": "أدوات المطوّرين"
   },
   {
     "id": "council-of-mine",
@@ -289,7 +337,10 @@
     "environmentVariables": [],
     "description_zh": "由 9 个不同人格组成的 LLM 议会辩论，辅助决策",
     "installation_notes_zh": "需要先安装 uv（https://github.com/astral-sh/uv）。通过 uvx 从 GitHub 安装。",
-    "sort": 1
+    "sort": 1,
+    "description_ar": "مناظرة مجلس ذكاء اصطناعي مع 9 شخصيات متميزة لدعم اتخاذ القرار",
+    "installation_notes_ar": "يتطلب تثبيت uv (https://github.com/astral-sh/uv). يُثبّت عبر uvx من GitHub.",
+    "category_name_ar": "إنتاجية المكتب"
   },
   {
     "id": "datahub-mcp",
@@ -308,17 +359,22 @@
         "name": "DATAHUB_GMS_URL",
         "description": "DataHub GMS URL (e.g., https://your-instance.acryl.io or http://localhost:8080)",
         "required": true,
-        "description_zh": "DataHub GMS URL（例如 https://your-instance.acryl.io 或 http://localhost:8080）"
+        "description_zh": "DataHub GMS URL（例如 https://your-instance.acryl.io 或 http://localhost:8080）",
+        "description_ar": "رابط DataHub GMS (مثل https://your-instance.acryl.io أو http://localhost:8080)"
       },
       {
         "name": "DATAHUB_GMS_TOKEN",
         "description": "DataHub Personal Access Token for authentication",
         "required": true,
-        "description_zh": "用于认证的 DataHub Personal Access Token"
+        "description_zh": "用于认证的 DataHub Personal Access Token",
+        "description_ar": "رمز الوصول الشخصي في DataHub للمصادقة"
       }
     ],
     "description_zh": "用于探索数据集、血缘与查询的数据发现和元数据平台",
-    "installation_notes_zh": "使用 uvx 包管理器安装。需要 Python 3.10+ 与 uv。兼容 DataHub Cloud 与自托管 DataHub 实例。"
+    "installation_notes_zh": "使用 uvx 包管理器安装。需要 Python 3.10+ 与 uv。兼容 DataHub Cloud 与自托管 DataHub 实例。",
+    "description_ar": "منصة اكتشاف البيانات وبياناتها الوصفية لاستكشاف مجموعات البيانات والتتبّع والاستعلامات",
+    "installation_notes_ar": "التثبيت باستخدام مدير الحزم uvx. يتطلب Python 3.10+ وuv. يعمل مع DataHub Cloud وإصدارات DataHub المستضافة ذاتيًا.",
+    "category_name_ar": "تحليل البيانات"
   },
   {
     "id": "code_execution",
@@ -334,7 +390,10 @@
     "category_name_zh": "开发工具",
     "environmentVariables": [],
     "description_zh": "执行 JavaScript 代码，高效地与 MCP 工具交互",
-    "installation_notes_zh": "这是 agnes 内置平台扩展，无需安装。"
+    "installation_notes_zh": "这是 agnes 内置平台扩展，无需安装。",
+    "description_ar": "نفّذ شيفرة JavaScript للتفاعل مع أدوات MCP بكفاءة",
+    "installation_notes_ar": "هذا امتداد مدمج للمنصة مرفق مع agnes. لا يلزم التثبيت.",
+    "category_name_ar": "أدوات المطوّرين"
   },
   {
     "id": "developer",
@@ -350,7 +409,10 @@
     "category_name_zh": "开发工具",
     "environmentVariables": [],
     "description_zh": "内置开发者工具，支持文件编辑与 Shell 命令执行",
-    "installation_notes_zh": "这是 agnes 内置扩展，默认启用，无需安装。"
+    "installation_notes_zh": "这是 agnes 内置扩展，默认启用，无需安装。",
+    "description_ar": "أدوات تطوير مدمجة لتحرير الملفات وتنفيذ أوامر الصدفة",
+    "installation_notes_ar": "هذا امتداد مدمج مرفق مع agnes ومفعّل افتراضيًا. لا يلزم التثبيت.",
+    "category_name_ar": "أدوات المطوّرين"
   },
   {
     "id": "dev.to",
@@ -367,7 +429,10 @@
     "environmentVariables": [],
     "type": "streamable-http",
     "description_zh": "访问 Dev.to 文章与内容（需本地服务端设置）",
-    "installation_notes_zh": "这是本地扩展。添加前必须先在本机克隆、安装并运行 Dev.to MCP 服务端。"
+    "installation_notes_zh": "这是本地扩展。添加前必须先在本机克隆、安装并运行 Dev.to MCP 服务端。",
+    "description_ar": "الوصول إلى مقالات ومحتوى Dev.to (يتطلب إعداد خادم محلي)",
+    "installation_notes_ar": "هذا امتداد محلي. يجب أولًا استنساخ خادم Dev.to MCP وتثبيته وتشغيله محليًا قبل إضافة هذا الامتداد.",
+    "category_name_ar": "المجالات المهنية"
   },
   {
     "id": "elevenlabs-mcp",
@@ -386,11 +451,15 @@
         "name": "ELEVENLABS_API_KEY",
         "description": "Required environment variable",
         "required": true,
-        "description_zh": "必需的环境变量"
+        "description_zh": "必需的环境变量",
+        "description_ar": "متغير بيئة مطلوب"
       }
     ],
     "description_zh": "文本转语音与语音合成",
-    "installation_notes_zh": "使用 uvx 包管理器安装。"
+    "installation_notes_zh": "使用 uvx 包管理器安装。",
+    "description_ar": "تحويل النص إلى كلام وتوليف الصوت",
+    "installation_notes_ar": "التثبيت باستخدام مدير الحزم uvx.",
+    "category_name_ar": "التصميم والإبداع"
   },
   {
     "id": "exa",
@@ -409,11 +478,15 @@
         "name": "EXA_API_KEY",
         "description": "API key for Exa web search service",
         "required": true,
-        "description_zh": "Exa 网页搜索服务的 API key"
+        "description_zh": "Exa 网页搜索服务的 API key",
+        "description_ar": "مفتاح API لخدمة البحث على الويب Exa"
       }
     ],
     "description_zh": "支持神经搜索与关键词搜索的 AI 网页搜索",
-    "installation_notes_zh": "使用 npx 包管理器安装。需要 Exa API key。"
+    "installation_notes_zh": "使用 npx 包管理器安装。需要 Exa API key。",
+    "description_ar": "بحث ويب مدعوم بالذكاء الاصطناعي بقدرات عصبية وكلمات مفتاحية",
+    "installation_notes_ar": "التثبيت باستخدام مدير الحزم npx. يتطلب مفتاح Exa API.",
+    "category_name_ar": "المجالات المهنية"
   },
   {
     "id": "excalidraw-mcp-app",
@@ -428,7 +501,9 @@
     "category_name_zh": "设计创意",
     "environmentVariables": [],
     "type": "streamable-http",
-    "description_zh": "用于绘图的 Excalidraw MCP 应用"
+    "description_zh": "用于绘图的 Excalidraw MCP 应用",
+    "description_ar": "تطبيق Excalidraw MCP لإنشاء المخططات",
+    "category_name_ar": "التصميم والإبداع"
   },
   {
     "id": "excel-mcp",
@@ -445,7 +520,10 @@
     "environmentVariables": [],
     "description_zh": "读写 Excel 工作簿：文本、公式与新建工作表",
     "installation_notes_zh": "使用 npx 安装。直接读写 xlsx 文件；实时编辑仅支持 Windows。",
-    "sort": 4
+    "sort": 4,
+    "description_ar": "اقرأ مصنّفات Excel واكتب فيها: القيم النصية والصيغ والأوراق الجديدة",
+    "installation_notes_ar": "التثبيت باستخدام npx. يقرأ ملفات xlsx ويكتب فيها مباشرةً؛ التحرير المباشر متاح على Windows فقط.",
+    "category_name_ar": "عمليات الأعمال"
   },
   {
     "id": "fetch",
@@ -465,7 +543,10 @@
     "sort": 1,
     "recommend_cards": [
       "plugin-business"
-    ]
+    ],
+    "description_ar": "قدرات جلب محتوى الويب ومعالجته",
+    "installation_notes_ar": "التثبيت باستخدام مدير الحزم uvx. ملاحظة: قد تحظر بعض المواقع الوصول عبر robots.txt.",
+    "category_name_ar": "عمليات الأعمال"
   },
   {
     "id": "figma",
@@ -482,7 +563,10 @@
     "type": "streamable-http",
     "environmentVariables": [],
     "description_zh": "将 Figma 设计稿转换为代码并提取设计上下文（需本地设置）",
-    "installation_notes_zh": "必须保持 Figma 桌面应用运行并启用 MCP 服务端。"
+    "installation_notes_zh": "必须保持 Figma 桌面应用运行并启用 MCP 服务端。",
+    "description_ar": "حوّل تصاميم Figma إلى شيفرة واستخرج سياق التصميم (يتطلب إعدادًا محليًا)",
+    "installation_notes_ar": "يجب أن يكون تطبيق Figma لسطح المكتب قيد التشغيل مع تفعيل خادم MCP.",
+    "category_name_ar": "التصميم والإبداع"
   },
   {
     "id": "github-mcp",
@@ -503,12 +587,16 @@
         "name": "Authorization",
         "description": "Bearer <YOUR_GITHUB_PERSONAL_ACCESS_TOKEN>",
         "required": true,
-        "description_zh": "Bearer <YOUR_GITHUB_PERSONAL_ACCESS_TOKEN>"
+        "description_zh": "Bearer <YOUR_GITHUB_PERSONAL_ACCESS_TOKEN>",
+        "description_ar": "Bearer <YOUR_GITHUB_PERSONAL_ACCESS_TOKEN>"
       }
     ],
     "type": "streamable-http",
     "description_zh": "GitHub 仓库管理与操作",
-    "installation_notes_zh": "这是远程扩展，需要将 GitHub Personal Access Token 作为请求头，例如 Authorization: Bearer <YOUR_GITHUB_PERSONAL_ACCESS_TOKEN>。"
+    "installation_notes_zh": "这是远程扩展，需要将 GitHub Personal Access Token 作为请求头，例如 Authorization: Bearer <YOUR_GITHUB_PERSONAL_ACCESS_TOKEN>。",
+    "description_ar": "إدارة مستودعات GitHub والعمليات عليها",
+    "installation_notes_ar": "هذا امتداد بعيد يتطلب رمز وصول شخصي في GitHub كترويسة طلب، مثل Authorization: Bearer <YOUR_GITHUB_PERSONAL_ACCESS_TOKEN>.",
+    "category_name_ar": "أدوات المطوّرين"
   },
   {
     "id": "gitmcp",
@@ -522,7 +610,9 @@
     "category_name": "Developer Tools",
     "category_name_zh": "开发工具",
     "environmentVariables": [],
-    "description_zh": "获取任意 GitHub 项目的最新文档"
+    "description_zh": "获取任意 GitHub 项目的最新文档",
+    "description_ar": "احصل على أحدث الوثائق لأي مشروع على GitHub",
+    "category_name_ar": "أدوات المطوّرين"
   },
   {
     "id": "agnes-docs",
@@ -536,7 +626,9 @@
     "category_name": "Developer Tools",
     "category_name_zh": "开发工具",
     "environmentVariables": [],
-    "description_zh": "面向 agnes 文档的 GitMCP"
+    "description_zh": "面向 agnes 文档的 GitMCP",
+    "description_ar": "GitMCP لوثائق agnes",
+    "category_name_ar": "أدوات المطوّرين"
   },
   {
     "id": "gotoHuman-mcp",
@@ -553,7 +645,10 @@
     "environmentVariables": [],
     "description_zh": "为你的工作流添加人工审批",
     "installation_notes_zh": "使用 npx 包管理器安装。",
-    "sort": 2
+    "sort": 2,
+    "description_ar": "أضف موافقات بشرية إلى سير عملك",
+    "installation_notes_ar": "التثبيت باستخدام مدير الحزم npx.",
+    "category_name_ar": "إنتاجية المكتب"
   },
   {
     "id": "knowledge_graph_memory",
@@ -569,7 +664,10 @@
     "category_name_zh": "数据分析",
     "environmentVariables": [],
     "description_zh": "基于图结构的记忆系统，用于持久化知识存储",
-    "installation_notes_zh": "使用 npx 包管理器安装。注意：npx 安装模块后，默认记忆图谱位置可能难以查找。"
+    "installation_notes_zh": "使用 npx 包管理器安装。注意：npx 安装模块后，默认记忆图谱位置可能难以查找。",
+    "description_ar": "نظام ذاكرة قائم على الرسوم البيانية لتخزين المعرفة بشكل دائم",
+    "installation_notes_ar": "التثبيت باستخدام مدير الحزم npx. ملاحظة: قد يصعب العثور على الموقع الافتراضي لرسم الذاكرة حيث يثبّت npx الوحدة.",
+    "category_name_ar": "تحليل البيانات"
   },
   {
     "id": "linux-mcp-server",
@@ -589,23 +687,29 @@
         "name": "LINUX_MCP_USER",
         "description": "Default username for SSH connections",
         "required": false,
-        "description_zh": "SSH 连接的默认用户名"
+        "description_zh": "SSH 连接的默认用户名",
+        "description_ar": "اسم المستخدم الافتراضي لاتصالات SSH"
       },
       {
         "name": "LINUX_MCP_SSH_KEY_PATH",
         "description": "Path to SSH private key",
         "required": false,
-        "description_zh": "SSH 私钥路径"
+        "description_zh": "SSH 私钥路径",
+        "description_ar": "مسار المفتاح الخاص بـ SSH"
       },
       {
         "name": "LINUX_MCP_VERIFY_HOST_KEYS",
         "description": "Verify remote host identity via known_hosts",
         "required": false,
-        "description_zh": "通过 known_hosts 验证远程主机身份"
+        "description_zh": "通过 known_hosts 验证远程主机身份",
+        "description_ar": "التحقق من هوية المضيف البعيد عبر known_hosts"
       }
     ],
     "description_zh": "让 LLM 客户端远程操作 Linux 系统的工具集",
-    "installation_notes_zh": "使用 uvx 包管理器安装。注意：这是只读 MCP 服务端，用于发现并操作远程/本地系统。"
+    "installation_notes_zh": "使用 uvx 包管理器安装。注意：这是只读 MCP 服务端，用于发现并操作远程/本地系统。",
+    "description_ar": "أدوات تتيح لعملاء نماذج اللغة التفاعل مع أنظمة Linux عن بُعد",
+    "installation_notes_ar": "التثبيت باستخدام مدير الحزم uvx. ملاحظة: هذا خادم mcp للقراءة فقط لاكتشاف الأنظمة البعيدة/المحلية والتفاعل معها.",
+    "category_name_ar": "أدوات المطوّرين"
   },
   {
     "id": "memory",
@@ -621,7 +725,10 @@
     "category_name_zh": "数据分析",
     "environmentVariables": [],
     "description_zh": "内置记忆系统，用于持久化上下文与信息存储",
-    "installation_notes_zh": "这是 agnes 内置扩展，无需安装。"
+    "installation_notes_zh": "这是 agnes 内置扩展，无需安装。",
+    "description_ar": "نظام ذاكرة مدمج للسياق الدائم وتخزين المعلومات",
+    "installation_notes_ar": "هذا امتداد مدمج مرفق مع agnes. لا يلزم التثبيت.",
+    "category_name_ar": "تحليل البيانات"
   },
   {
     "id": "mongodb",
@@ -637,7 +744,10 @@
     "category_name_zh": "数据分析",
     "environmentVariables": [],
     "description_zh": "MongoDB 数据库集成",
-    "installation_notes_zh": "使用 npx 包管理器安装。请按你的 MongoDB 环境调整连接字符串。"
+    "installation_notes_zh": "使用 npx 包管理器安装。请按你的 MongoDB 环境调整连接字符串。",
+    "description_ar": "تكامل قاعدة بيانات MongoDB",
+    "installation_notes_ar": "التثبيت باستخدام مدير الحزم npx. حدّث connectionString حسب الحاجة لتطابق بيئة MongoDB لديك.",
+    "category_name_ar": "تحليل البيانات"
   },
   {
     "id": "nano-banana-mcp",
@@ -656,11 +766,15 @@
         "name": "GEMINI_API_KEY",
         "description": "API key from Google AI Studio",
         "required": true,
-        "description_zh": "来自 Google AI Studio 的 API key"
+        "description_zh": "来自 Google AI Studio 的 API key",
+        "description_ar": "مفتاح API من Google AI Studio"
       }
     ],
     "description_zh": "AI 图像生成与编辑",
-    "installation_notes_zh": "使用 npx 包管理器安装。"
+    "installation_notes_zh": "使用 npx 包管理器安装。",
+    "description_ar": "توليد الصور وتحريرها بالذكاء الاصطناعي",
+    "installation_notes_ar": "التثبيت باستخدام مدير الحزم npx.",
+    "category_name_ar": "التصميم والإبداع"
   },
   {
     "id": "neon",
@@ -677,7 +791,10 @@
     "category_name_zh": "数据分析",
     "environmentVariables": [],
     "description_zh": "管理 Neon Postgres 数据库、项目与分支",
-    "installation_notes_zh": "Streamable HTTP 扩展，通过 OAuth 浏览器认证登录你的 Neon 账号。"
+    "installation_notes_zh": "Streamable HTTP 扩展，通过 OAuth 浏览器认证登录你的 Neon 账号。",
+    "description_ar": "أدر قواعد بيانات Neon Postgres والمشاريع والفروع",
+    "installation_notes_ar": "امتداد Streamable HTTP مع مصادقة OAuth عبر المتصفح لحساب Neon.",
+    "category_name_ar": "تحليل البيانات"
   },
   {
     "id": "netlify-mcp",
@@ -696,11 +813,15 @@
         "name": "NETLIFY_ACCESS_TOKEN",
         "description": "Required environment variable",
         "required": true,
-        "description_zh": "必需的环境变量"
+        "description_zh": "必需的环境变量",
+        "description_ar": "متغير بيئة مطلوب"
       }
     ],
     "description_zh": "网页部署与托管自动化",
-    "installation_notes_zh": "使用 npx 包管理器安装。"
+    "installation_notes_zh": "使用 npx 包管理器安装。",
+    "description_ar": "أتمتة نشر الويب والاستضافة",
+    "installation_notes_ar": "التثبيت باستخدام مدير الحزم npx.",
+    "category_name_ar": "أدوات المطوّرين"
   },
   {
     "id": "nostrbook-mcp",
@@ -716,7 +837,10 @@
     "category_name_zh": "专业领域",
     "environmentVariables": [],
     "description_zh": "Nostr 协议集成，用于去中心化社交",
-    "installation_notes_zh": "使用 npx 包管理器安装。"
+    "installation_notes_zh": "使用 npx 包管理器安装。",
+    "description_ar": "تكامل بروتوكول Nostr للشبكات الاجتماعية اللامركزية",
+    "installation_notes_ar": "التثبيت باستخدام مدير الحزم npx.",
+    "category_name_ar": "المجالات المهنية"
   },
   {
     "id": "openmetadata",
@@ -735,11 +859,15 @@
         "name": "AUTH_HEADER",
         "description": "OpenMetadata Personal Access Token",
         "required": true,
-        "description_zh": "OpenMetadata Personal Access Token"
+        "description_zh": "OpenMetadata Personal Access Token",
+        "description_ar": "رمز الوصول الشخصي في OpenMetadata"
       }
     ],
     "description_zh": "将 OpenMetadata 的数据单一事实来源带给 AI 智能体",
-    "installation_notes_zh": "使用 npx 包管理器安装。"
+    "installation_notes_zh": "使用 npx 包管理器安装。",
+    "description_ar": "وفّر مصدر الحقيقة الموحّد من OpenMetadata لأنظمتك البيانية للوكلاء",
+    "installation_notes_ar": "التثبيت باستخدام مدير الحزم npx.",
+    "category_name_ar": "تحليل البيانات"
   },
   {
     "id": "ophis",
@@ -756,7 +884,10 @@
     "category_name_zh": "专业领域",
     "environmentVariables": [],
     "description_zh": "面向 AI 智能体的自然语言意图 DEX 聚合器，提供免密钥 MCP 服务端",
-    "installation_notes_zh": "Streamable HTTP 扩展。无需 API key 或环境变量。"
+    "installation_notes_zh": "Streamable HTTP 扩展。无需 API key 或环境变量。",
+    "description_ar": "مجمّع DEX للنوايا باللغة الطبيعية مع خادم MCP بدون مفاتيح لوكلاء الذكاء الاصطناعي",
+    "installation_notes_ar": "امتداد Streamable HTTP. لا يلزم مفتاح API أو متغيرات بيئة.",
+    "category_name_ar": "المجالات المهنية"
   },
   {
     "id": "pdf_read",
@@ -772,7 +903,10 @@
     "category_name_zh": "专业领域",
     "environmentVariables": [],
     "description_zh": "阅读大型复杂 PDF 文档",
-    "installation_notes_zh": "使用 uvx 包管理器安装。"
+    "installation_notes_zh": "使用 uvx 包管理器安装。",
+    "description_ar": "اقرأ مستندات PDF الكبيرة والمعقدة",
+    "installation_notes_ar": "التثبيت باستخدام مدير الحزم uvx.",
+    "category_name_ar": "المجالات المهنية"
   },
   {
     "id": "pieces",
@@ -788,7 +922,10 @@
     "category_name_zh": "数据分析",
     "environmentVariables": [],
     "description_zh": "访问你的 Pieces 长期记忆。使用前需要先安装 Pieces。",
-    "installation_notes_zh": "请先安装 PiecesOS。"
+    "installation_notes_zh": "请先安装 PiecesOS。",
+    "description_ar": "وفّر الوصول إلى الذاكرة طويلة المدى في Pieces. تحتاج إلى تثبيت Pieces لاستخدام هذا.",
+    "installation_notes_ar": "ثبّت PiecesOS أولًا.",
+    "category_name_ar": "تحليل البيانات"
   },
   {
     "id": "playwright",
@@ -805,7 +942,10 @@
     "sort": 2,
     "environmentVariables": [],
     "description_zh": "使用 Playwright 通过结构化无障碍快照与网页交互",
-    "installation_notes_zh": "使用 npx 包管理器安装。"
+    "installation_notes_zh": "使用 npx 包管理器安装。",
+    "description_ar": "تفاعل مع صفحات الويب عبر لقطات إمكانية الوصول المنظمة باستخدام Playwright",
+    "installation_notes_ar": "التثبيت باستخدام مدير الحزم npx.",
+    "category_name_ar": "أدوات المطوّرين"
   },
   {
     "id": "pptx-viewer-mcp",
@@ -824,12 +964,16 @@
         "name": "PPTX_TOOLS_ROOT",
         "description": "Optional, root directory for pptx files",
         "required": false,
-        "description_zh": "可选，pptx 文件的根目录"
+        "description_zh": "可选，pptx 文件的根目录",
+        "description_ar": "اختياري، الدليل الجذر لملفات pptx"
       }
     ],
     "description_zh": "创建与编辑 PowerPoint 演示文稿，内置 73 个编辑工具",
     "installation_notes_zh": "使用 npx 安装。工具读写的 pptx 文件位于 PPTX_TOOLS_ROOT，默认是工作目录。",
-    "sort": 5
+    "sort": 5,
+    "description_ar": "أنشئ عروض PowerPoint التقديمية وحرّرها باستخدام 73 أداة تحرير",
+    "installation_notes_ar": "التثبيت باستخدام npx. تقرأ الأدوات ملفات pptx من PPTX_TOOLS_ROOT وتكتب فيها، والافتراضي هو دليل العمل.",
+    "category_name_ar": "إنشاء المحتوى"
   },
   {
     "id": "prompts-chat-mcp",
@@ -848,7 +992,8 @@
         "name": "PROMPTS_API_KEY",
         "description": "API Key to save and list private prompts on prompts.chat",
         "required": false,
-        "description_zh": "用于在 prompts.chat 保存和列出私有提示词的 API Key"
+        "description_zh": "用于在 prompts.chat 保存和列出私有提示词的 API Key",
+        "description_ar": "مفتاح API لحفظ المطالبات الخاصة وسردها على prompts.chat"
       }
     ],
     "description_zh": "在 AI 助手中直接访问数千个 AI 提示词",
@@ -856,7 +1001,10 @@
     "sort": 3,
     "recommend_cards": [
       "plugin-content"
-    ]
+    ],
+    "description_ar": "الوصول إلى آلاف مطالبات الذكاء الاصطناعي مباشرةً في مساعدك",
+    "installation_notes_ar": "التثبيت باستخدام مدير الحزم npx.",
+    "category_name_ar": "إنشاء المحتوى"
   },
   {
     "id": "reddit-mcp",
@@ -875,17 +1023,22 @@
         "name": "REDDIT_CLIENT_ID",
         "description": "Required environment variable",
         "required": true,
-        "description_zh": "必需的环境变量"
+        "description_zh": "必需的环境变量",
+        "description_ar": "متغير بيئة مطلوب"
       },
       {
         "name": "REDDIT_CLIENT_SECRET",
         "description": "Required environment variable",
         "required": true,
-        "description_zh": "必需的环境变量"
+        "description_zh": "必需的环境变量",
+        "description_ar": "متغير بيئة مطلوب"
       }
     ],
     "description_zh": "Reddit API 集成，用于帖子与评论",
-    "installation_notes_zh": "使用 uvx 包管理器安装。需要先安装 uv。"
+    "installation_notes_zh": "使用 uvx 包管理器安装。需要先安装 uv。",
+    "description_ar": "تكامل واجهة Reddit API للمنشورات والتعليقات",
+    "installation_notes_ar": "التثبيت باستخدام uvx. يتطلب تثبيت uv.",
+    "category_name_ar": "المجالات المهنية"
   },
   {
     "id": "rendex-mcp",
@@ -905,13 +1058,17 @@
         "name": "Authorization",
         "description": "Bearer <YOUR_RENDEX_API_KEY>",
         "required": true,
-        "description_zh": "Bearer <YOUR_RENDEX_API_KEY>"
+        "description_zh": "Bearer <YOUR_RENDEX_API_KEY>",
+        "description_ar": "Bearer <YOUR_RENDEX_API_KEY>"
       }
     ],
     "show_install_command": false,
     "type": "streamable-http",
     "description_zh": "通过 AI 智能体截取截图、生成 PDF 并将 HTML 渲染为图片",
-    "installation_notes_zh": "这是远程扩展，需要将来自 https://rendex.dev/dashboard/keys 的 Rendex API key 作为请求头，例如 Authorization: Bearer <YOUR_RENDEX_API_KEY>。免费额度每月 500 次调用，无需信用卡。"
+    "installation_notes_zh": "这是远程扩展，需要将来自 https://rendex.dev/dashboard/keys 的 Rendex API key 作为请求头，例如 Authorization: Bearer <YOUR_RENDEX_API_KEY>。免费额度每月 500 次调用，无需信用卡。",
+    "description_ar": "التقط لقطات شاشة، وأنشئ ملفات PDF، وحوّل HTML إلى صور عبر وكلاء الذكاء الاصطناعي",
+    "installation_notes_ar": "هذا امتداد بعيد يتطلب مفتاح Rendex API من https://rendex.dev/dashboard/keys كترويسة طلب، مثل Authorization: Bearer <YOUR_RENDEX_API_KEY>. تشمل الخطة المجانية 500 استدعاء شهريًا، دون الحاجة إلى بطاقة ائتمان.",
+    "category_name_ar": "التصميم والإبداع"
   },
   {
     "id": "repomix-mcp",
@@ -927,7 +1084,10 @@
     "category_name_zh": "开发工具",
     "environmentVariables": [],
     "description_zh": "仓库分析与代码整理",
-    "installation_notes_zh": "使用 npx 包管理器安装。"
+    "installation_notes_zh": "使用 npx 包管理器安装。",
+    "description_ar": "تحليل المستودعات وتنظيم الشيفرة",
+    "installation_notes_ar": "التثبيت باستخدام مدير الحزم npx.",
+    "category_name_ar": "أدوات المطوّرين"
   },
   {
     "id": "selenium-mcp",
@@ -943,7 +1103,10 @@
     "category_name_zh": "开发工具",
     "environmentVariables": [],
     "description_zh": "Web 浏览器自动化与测试",
-    "installation_notes_zh": "使用 npx 包管理器安装。"
+    "installation_notes_zh": "使用 npx 包管理器安装。",
+    "description_ar": "أتمتة متصفح الويب واختباره",
+    "installation_notes_ar": "التثبيت باستخدام مدير الحزم npx.",
+    "category_name_ar": "أدوات المطوّرين"
   },
   {
     "id": "square-mcp",
@@ -962,17 +1125,22 @@
         "name": "ACCESS_TOKEN",
         "description": "Required environment variable",
         "required": true,
-        "description_zh": "必需的环境变量"
+        "description_zh": "必需的环境变量",
+        "description_ar": "متغير بيئة مطلوب"
       },
       {
         "name": "SANDBOX",
         "description": "Required environment variable",
         "required": true,
-        "description_zh": "必需的环境变量"
+        "description_zh": "必需的环境变量",
+        "description_ar": "متغير بيئة مطلوب"
       }
     ],
     "description_zh": "用于支付与业务管理的 Square API",
-    "installation_notes_zh": "使用 npx 包管理器安装。"
+    "installation_notes_zh": "使用 npx 包管理器安装。",
+    "description_ar": "واجهة Square API للمدفوعات وإدارة الأعمال",
+    "installation_notes_ar": "التثبيت باستخدام مدير الحزم npx.",
+    "category_name_ar": "إنتاجية المكتب"
   },
   {
     "id": "stock-sdk",
@@ -989,7 +1157,10 @@
     "environmentVariables": [],
     "description_zh": "A 股、港股、美股的实时行情、K 线与基本面数据",
     "installation_notes_zh": "使用 npx 安装。无需 API 密钥或额外配置。",
-    "sort": 3
+    "sort": 3,
+    "description_ar": "أسعار فورية ورسوم K-line وبيانات أساسية لأسواق A-share وهونغ كونغ والولايات المتحدة",
+    "installation_notes_ar": "التثبيت باستخدام npx. لا يلزم مفتاح API أو إعداد إضافي.",
+    "category_name_ar": "عمليات الأعمال"
   },
   {
     "id": "summon",
@@ -1005,7 +1176,10 @@
     "category_name_zh": "办公效率",
     "environmentVariables": [],
     "description_zh": "加载技能并将任务委派给子智能体",
-    "installation_notes_zh": "这是 agnes 内置平台扩展，无需安装。"
+    "installation_notes_zh": "这是 agnes 内置平台扩展，无需安装。",
+    "description_ar": "حمّل المهارات وفوّض المهام إلى وكلاء فرعيين",
+    "installation_notes_ar": "هذا امتداد مدمج للمنصة مرفق مع agnes. لا يلزم التثبيت.",
+    "category_name_ar": "إنتاجية المكتب"
   },
   {
     "id": "supabase",
@@ -1025,11 +1199,15 @@
         "name": "SUPABASE_PERSONAL_ACCESS_TOKEN",
         "description": "Personal access token (optional; use if not authenticating via browser OAuth)",
         "required": false,
-        "description_zh": "Personal access token（可选；未通过浏览器 OAuth 认证时使用）"
+        "description_zh": "Personal access token（可选；未通过浏览器 OAuth 认证时使用）",
+        "description_ar": "رمز وصول شخصي (اختياري؛ استخدمه إذا لم تتم المصادقة عبر متصفح OAuth)"
       }
     ],
     "description_zh": "将 Supabase 项目连接到 AI 助手。直接通过 MCP 客户端管理数据表、查询数据、部署 Edge Functions 并与 Supabase 后端交互。",
-    "installation_notes_zh": "Streamable HTTP 扩展，通过 OAuth 浏览器认证登录你的 Supabase 账号。"
+    "installation_notes_zh": "Streamable HTTP 扩展，通过 OAuth 浏览器认证登录你的 Supabase 账号。",
+    "description_ar": "اربط مشاريع Supabase بمساعدي الذكاء الاصطناعي. أدر الجداول، واستعلم عن البيانات، وانشر Edge Functions، وتفاعل مع خلفية Supabase مباشرةً من عميل MCP.",
+    "installation_notes_ar": "امتداد Streamable HTTP مع مصادقة OAuth عبر المتصفح لحساب Supabase.",
+    "category_name_ar": "تحليل البيانات"
   },
   {
     "id": "sugar",
@@ -1048,11 +1226,15 @@
         "name": "SUGAR_PROJECT_ROOT",
         "description": "Project directory for Sugar operations (defaults to current directory)",
         "required": false,
-        "description_zh": "Sugar 操作的项目目录（默认为当前目录）"
+        "description_zh": "Sugar 操作的项目目录（默认为当前目录）",
+        "description_ar": "دليل مشروع عمليات Sugar (الافتراضي هو الدليل الحالي)"
       }
     ],
     "description_zh": "自主 AI 开发系统——委派任务、7×24 小时运行，自动从报错与 GitHub Issue 中发现工作",
-    "installation_notes_zh": "需要 Python 3.11+ 与 Sugar CLI：pip install sugarai && sugar init"
+    "installation_notes_zh": "需要 Python 3.11+ 与 Sugar CLI：pip install sugarai && sugar init",
+    "description_ar": "نظام تطوير ذكاء اصطناعي مستقل — فوّض المهام، وشغّله على مدار الساعة، واكتشف الأعمال تلقائيًا من الأخطاء ومشكلات GitHub",
+    "installation_notes_ar": "يتطلب Python 3.11+ وأداة Sugar CLI: pip install sugarai && sugar init",
+    "category_name_ar": "أدوات المطوّرين"
   },
   {
     "id": "tavily",
@@ -1071,11 +1253,15 @@
         "name": "TAVILY_API_KEY",
         "description": "API key for Tavily web search service",
         "required": true,
-        "description_zh": "Tavily 网页搜索服务的 API key"
+        "description_zh": "Tavily 网页搜索服务的 API key",
+        "description_ar": "مفتاح API لخدمة البحث على الويب Tavily"
       }
     ],
     "description_zh": "由 Tavily 驱动的网页搜索能力",
-    "installation_notes_zh": "使用 npx 包管理器安装。需要 Tavily API key。"
+    "installation_notes_zh": "使用 npx 包管理器安装。需要 Tavily API key。",
+    "description_ar": "قدرات بحث الويب المدعومة من Tavily",
+    "installation_notes_ar": "التثبيت باستخدام مدير الحزم npx. يتطلب مفتاح Tavily API.",
+    "category_name_ar": "المجالات المهنية"
   },
   {
     "id": "tom",
@@ -1094,17 +1280,22 @@
         "name": "AGNES_MOIM_MESSAGE_TEXT",
         "description": "Literal text injected into working memory each turn",
         "required": false,
-        "description_zh": "每轮注入工作记忆的文本内容"
+        "description_zh": "每轮注入工作记忆的文本内容",
+        "description_ar": "نص حرفي يُدرج في الذاكرة العاملة في كل دور"
       },
       {
         "name": "AGNES_MOIM_MESSAGE_FILE",
         "description": "Path to a file whose contents are injected (supports ~/)",
         "required": false,
-        "description_zh": "注入文件内容的路径（支持 ~/）"
+        "description_zh": "注入文件内容的路径（支持 ~/）",
+        "description_ar": "مسار ملف يُدرج محتواه (يدعم ~/)"
       }
     ],
     "description_zh": "每一轮对话都将持久指令注入 agnes 的工作记忆",
-    "installation_notes_zh": "这是 agnes 内置平台扩展，默认启用。可通过 AGNES_MOIM_MESSAGE_TEXT 或 AGNES_MOIM_MESSAGE_FILE 环境变量配置。"
+    "installation_notes_zh": "这是 agnes 内置平台扩展，默认启用。可通过 AGNES_MOIM_MESSAGE_TEXT 或 AGNES_MOIM_MESSAGE_FILE 环境变量配置。",
+    "description_ar": "أدخل تعليمات دائمة في الذاكرة العاملة لـ agnes في كل دور",
+    "installation_notes_ar": "هذا امتداد مدمج للمنصة مرفق مع agnes ومفعّل افتراضيًا. يُعدّ عبر متغيري البيئة AGNES_MOIM_MESSAGE_TEXT أو AGNES_MOIM_MESSAGE_FILE.",
+    "category_name_ar": "إنتاجية المكتب"
   },
   {
     "id": "tutorial-mcp",
@@ -1120,7 +1311,10 @@
     "category_name_zh": "办公效率",
     "environmentVariables": [],
     "description_zh": "内置教程与学习管理系统",
-    "installation_notes_zh": "这是 agnes 内置扩展，无需安装。"
+    "installation_notes_zh": "这是 agnes 内置扩展，无需安装。",
+    "description_ar": "نظام إدارة الدروس والتعلم المدمج",
+    "installation_notes_ar": "هذا امتداد مدمج مرفق مع agnes. لا يلزم التثبيت.",
+    "category_name_ar": "إنتاجية المكتب"
   },
   {
     "id": "youtube-transcript-mcp",
@@ -1140,7 +1334,10 @@
     "sort": 2,
     "recommend_cards": [
       "plugin-business"
-    ]
+    ],
+    "description_ar": "استخراج نصوص فيديوهات YouTube",
+    "installation_notes_ar": "التثبيت باستخدام مدير الحزم uvx.",
+    "category_name_ar": "عمليات الأعمال"
   },
   {
     "id": "scholar-sidekick",
@@ -1159,16 +1356,21 @@
         "name": "SCHOLAR_API_KEY",
         "description": "Optional first-party API key (ssk_) from https://scholar-sidekick.com/account; raises rate limits. Sent as Authorization: Bearer.",
         "required": false,
-        "description_zh": "来自 https://scholar-sidekick.com/account 的可选第一方 API key（ssk_），可提高频率限制。以 Authorization: Bearer 方式发送。"
+        "description_zh": "来自 https://scholar-sidekick.com/account 的可选第一方 API key（ssk_），可提高频率限制。以 Authorization: Bearer 方式发送。",
+        "description_ar": "مفتاح API أصلي اختياري (ssk_) من https://scholar-sidekick.com/account؛ يرفع حدود المعدل. يُرسل بترويسة Authorization: Bearer."
       },
       {
         "name": "RAPIDAPI_KEY",
         "description": "Optional RapidAPI key for paid/managed tiers; routes calls through the RapidAPI gateway.",
         "required": false,
-        "description_zh": "付费/托管层级的可选 RapidAPI key；调用将通过 RapidAPI 网关路由。"
+        "description_zh": "付费/托管层级的可选 RapidAPI key；调用将通过 RapidAPI 网关路由。",
+        "description_ar": "مفتاح RapidAPI اختياري للمستويات المدفوعة/المدارة؛ يوجّه الاستدعاءات عبر بوابة RapidAPI."
       }
     ],
     "description_zh": "解析、格式化、导出与验证学术引用（DOI、PMID、ISBN、arXiv），并支持撤稿与开放获取核查",
-    "installation_notes_zh": "无需 API key——在免费的限流层级匿名可用。可选设置 SCHOLAR_API_KEY（来自 https://scholar-sidekick.com/account 的免费 ssk_ 密钥）以获得更高限额，或通过 RapidAPI 使用 RAPIDAPI_KEY 付费层级。"
+    "installation_notes_zh": "无需 API key——在免费的限流层级匿名可用。可选设置 SCHOLAR_API_KEY（来自 https://scholar-sidekick.com/account 的免费 ssk_ 密钥）以获得更高限额，或通过 RapidAPI 使用 RAPIDAPI_KEY 付费层级。",
+    "description_ar": "حلّ الاستشهادات الأكاديمية وتنسيقها وتصديرها والتحقق منها (DOI وPMID وISBN وarXiv) بالإضافة إلى فحوصات السحب والأعمال المفتوحة",
+    "installation_notes_ar": "لا يلزم مفتاح API — يعمل مجهولًا على خطة مجانية محدودة المعدل. اختياريًا عيّن SCHOLAR_API_KEY (مفتاح ssk_ أصلي مجاني من https://scholar-sidekick.com/account) للحصول على حدود أعلى، أو RAPIDAPI_KEY للخطط المدفوعة عبر RapidAPI.",
+    "category_name_ar": "المجالات المهنية"
   }
 ]

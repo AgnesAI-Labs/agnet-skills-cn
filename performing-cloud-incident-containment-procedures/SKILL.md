@@ -1,5 +1,6 @@
 ---
 name: "performing-cloud-incident-containment-procedures"
+name_ar: "إجراءات احتواء الحوادث السحابية"
 description: >-
   Execute cloud-native incident containment across AWS, Azure, and GCP using platform CLIs to revoke or disable compromised IAM credentials, isolate resources with security groups and network ACLs, and preserve forensic evidence via snapshots. Use when responding to a cloud security incident that requires stopping lateral movement while keeping evidence intact for later investigation.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - cloud
   - incident
@@ -17,10 +19,14 @@ examples:
   - Use performing cloud incident containment procedures for this task
   - Help me apply performing cloud incident containment procedures to my current project
 name_zh: "云安全事件遏制流程"
+description_ar: "نفّذ احتواء حوادث سحابيًا أصليًا عبر AWS وAzure وGCP باستخدام CLIs المنصات لإلغاء بيانات اعتماد IAM المخترقة أو تعطيلها، وعزل الموارد بمجموعات الأمان وقوائم ACL الشبكية، والحفاظ على الأدلة الجنائية عبر اللقطات. استخدمه عند الاستجابة لحادث أمني سحابي يتطلب إيقاف الحركة الجانبية مع إبقاء الأدلة سليمة للتحقيق اللاحق."
 description_zh: "用平台原生 CLI 在 AWS、Azure、GCP 执行云事件遏制：吊销或禁用失陷 IAM 凭据、通过安全组和网络 ACL 隔离资源、用快照保全取证证据，在阻止横向移动的同时保持证据完整。"
 examples_zh:
   - "云账号发现泄露的访问密钥，帮我吊销凭据并隔离受影响主机同时打快照取证"
   - "按流程对 Azure 上失陷的虚拟网络做隔离并保留磁盘证据"
+examples_ar:
+  - "استخدم إجراءات احتواء الحوادث السحابية لهذه المهمة"
+  - "ساعدني في تطبيق إجراءات احتواء الحوادث السحابية على مشروعي الحالي"
 ---
 
 # Performing Cloud Incident Containment Procedures

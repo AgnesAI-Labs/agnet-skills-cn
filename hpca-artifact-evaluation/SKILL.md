@@ -1,5 +1,6 @@
 ---
 name: "hpca-artifact-evaluation"
+name_ar: "تقييم مواد HPCA"
 description: >-
   Use when packaging an HPCA artifact for the voluntary post-acceptance evaluation on the separate AE HotCRP: scoping reproducibility tiers, preparing simulator- and silicon-heavy workflows for cold-start evaluators, budgeting their wall-clock time, and earning IEEE reproducibility badges.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - hpca
   - artifact
@@ -16,10 +18,14 @@ examples:
   - Use hpca artifact evaluation for this task
   - Help me apply hpca artifact evaluation to my current project
 name_zh: "HPCA 产物评估"
+description_ar: "استخدمه عند تعبئة مواد HPCA للتقييم الطوعي بعد القبول على HotCRP منفصل لـ AE: تحديد نطاقات قابلية الاستنساخ، وتجهيز سير عمل كثيف المحاكي والعتاد لمقيّمي البدء البارد، ووضع ميزانية لوقتهم الفعلي، ونيل شارات قابلية الاستنساخ من IEEE."
 description_zh: "为 HPCA 录用论文打包自愿参与的录用后产物评估材料，在独立的 AE HotCRP 上申报可复现层级，准备模拟器与真实芯片实验流程供冷启动评估者复现，合理安排评估耗时并争取 IEEE 可复现徽章。"
 examples_zh:
   - "HPCA 论文录用了，帮我规划 artifact evaluation 的复现层级和需要打包的模拟器材料"
   - "评估者没接触过我们的 gem5 环境，怎么打包镜像和说明才能拿到 IEEE 徽章？"
+examples_ar:
+  - "استخدم تقييم مواد HPCA لهذه المهمة"
+  - "ساعدني في تطبيق تقييم مواد HPCA على مشروعي الحالي"
 ---
 
 # HPCA Artifact Evaluation

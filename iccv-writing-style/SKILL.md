@@ -1,5 +1,6 @@
 ---
 name: "iccv-writing-style"
+name_ar: "أسلوب كتابة ICCV"
 description: >-
   Use when drafting or revising the prose and figures of an ICCV paper, covering writing for an international generalist reviewer pool, the inclusive 8-page economy, mechanism-first exposition, calibrated claims that survive a one-page rebuttal cycle, and captions and figures that carry the paper for readers who skim first.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - iccv
   - style
@@ -15,10 +17,14 @@ examples:
   - Use iccv writing style for this task
   - Help me apply iccv writing style to my current project
 name_zh: "ICCV 写作规范"
+description_ar: "استخدمه عند صياغة أو مراجعة نثر ورسوم ورقة ICCV، ويغطي الكتابة لمجمع مراجعين دوليين من عموميين، واقتصاد 8 صفحات الشامل، والعرض المبدوء بالآلية، والادعاءات المعايَرة التي تصمد لدورة رد من صفحة واحدة، والتسميات والرسوم التي تحمل الورقة للقراء الذين يتصفحون أولًا."
 description_zh: "按 ICCV 面向国际化通用审稿人池的定位打磨正文与图表：在包含参考文献的 8 页篇幅内以机理为先展开、定义子领域术语、校准结论措辞以经得起一页审稿回复的考验，并让图注和图表在读者快速浏览时就能撑起论文。"
 examples_zh:
   - "帮我把 ICCV 稿件改写得让非本子领域的视觉审稿人也能看懂"
   - "ICCV 只有 8 页，我的图表和图注怎么组织才更利于速读"
+examples_ar:
+  - "استخدم أسلوب كتابة ICCV لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب كتابة ICCV على مشروعي الحالي"
 ---
 
 # ICCV Writing Style

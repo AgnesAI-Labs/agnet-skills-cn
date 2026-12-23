@@ -1,5 +1,6 @@
 ---
 name: "rt-workflow"
+name_ar: "سير عمل البحث"
 description: >-
   Use to sequence a manuscript across venues — which cross-journal toolkit skill to invoke next, from picking a target journal through execution, submission-readiness, simulated review, rebuttal, and the replication package. Routes; it does not replace the per-journal depth packs or the specialized toolkit skills.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - rt
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use rt workflow for this task
   - Help me apply rt workflow to my current project
 name_zh: "跨期刊投稿流程"
+description_ar: "يُستخدم لتسلسل مخطوطة عبر أماكن النشر — أي مهارة عدة عبر المجلات يتم استدعاؤها بعد ذلك، من اختيار المجلة المستهدفة عبر التنفيذ والجهوزية للتقديم والمراجعة المحاكاة والرد وحزمة الاستنساخ. يوجّه؛ ولا يحل محل حزم العمق الخاصة بكل مجلة أو مهارات العدة المتخصصة."
 description_zh: "串联跨期刊的稿件推进阶段：选定目标期刊、执行实证分析、投稿准备度检查、模拟审稿、回复审稿人，直到复现包整理，指出下一步该用哪个跨刊工具技能。"
 examples_zh:
   - "我有一份稿子想从选刊一路做到投稿，帮我排一下全流程"
   - "被拒之后不知道下一步该干嘛，帮我梳理跨期刊的推进顺序"
+examples_ar:
+  - "استخدم سير عمل البحث لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل البحث على مشروعي الحالي"
 ---
 
 # Cross-Journal Workflow Router (rt-workflow)

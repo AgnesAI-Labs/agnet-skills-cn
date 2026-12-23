@@ -1,5 +1,6 @@
 ---
 name: "acmmm-topic-selection"
+name_ar: "اختيار الموضوع ACM MM"
 description: >-
   Use when deciding whether a project is a genuine ACM MM (ACM Multimedia) contribution rather than single-modality work, choosing a thematic area, and routing between ACM MM, CVPR/ICCV, ACL/EMNLP, ICMR, MMSys, NeurIPS/ICLR, and the ACM TOMM journal by finding the cross-modal or media-systems core of the contribution.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - acmmm
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use acmmm topic selection for this task
   - Help me apply acmmm topic selection to my current project
 name_zh: "ACM MM 选题定位"
+description_ar: "يُستخدم عند تقرير ما إذا كان المشروع إسهامًا حقيقيًا في ACM MM (ACM Multimedia) لا عملًا بنمط وسائط واحد، واختيار المجال الموضوعي، والتوجيه بين ACM MM وCVPR/ICCV وACL/EMNLP وICMR وMMSys وNeurIPS/ICLR ومجلة ACM TOMM بإيجاد جوهر الإسهام المتعدد الأنماط أو أنظمة الوسائط."
 description_zh: "判断项目是否构成真正的 ACM MM 贡献而非单模态工作，确定主题领域，并在 ACM MM、CVPR/ICCV、ACL/EMNLP、ICMR、MMSys、NeurIPS/ICLR 与 ACM TOMM 之间选刊选会，核心是找准跨模态或媒体系统的落脚点。"
 examples_zh:
   - "我这篇多模态融合论文该投 ACM MM 还是 CVPR？"
   - "项目涉及音频和文本，怎么判断有没有 ACM MM 要的跨模态内核？"
+examples_ar:
+  - "استخدم اختيار الموضوع ACM MM لهذه المهمة"
+  - "ساعدني في تطبيق اختيار الموضوع ACM MM على مشروعي الحالي"
 ---
 
 # ACM MM Topic Selection

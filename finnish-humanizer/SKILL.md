@@ -1,17 +1,23 @@
 ---
 name: finnish-humanizer
+name_ar: "إضفاء الطبيعية على الفنلندية"
 name_zh: "芬兰语去 AI 化"
+description_ar: "يكتشف ويزيل مؤشرات النص المولّد بالذكاء الاصطناعي من النصوص الفنلندية، ليبدو النص وكأن متحدثًا فنلنديًا أصليًا كتبه. يُستخدم عند الطلب لـ «بشريته» أو «طبيعته» أو «إزالة الطابع الآلي» من النص الفنلندي، أو عند تحرير ملفات .md/.txt تحتوي محتوى فنلنديًا. يحدد 26 نمطًا (12 خاصًا بالفنلندية + 14 عامًا) و4 مؤشرات أسلوبية."
 description: "Detect and remove AI-generated markers from Finnish text, making it sound like a native Finnish speaker wrote it. Use when asked to \"humanize\", \"naturalize\", or \"remove AI feel\" from Finnish text, or when editing .md/.txt files containing Finnish content. Identifies 26 patterns (12 Finnish-specific + 14 universal) and 4 style markers."
 description_zh: "检测并移除芬兰语文本中的 AI 痕迹，使其读起来像母语者写的：识别 26 种模式（12 个芬兰语特有 + 14 个通用）与 4 种风格标记。要求 humanize 或去除 AI 味时使用。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 examples:
   - "Remove the AI feel from this Finnish text"
   - "Make this post sound natively Finnish"
 examples_zh:
   - "把这段芬兰语文本的 AI 味去掉"
   - "让这篇帖子读起来像芬兰本地人写的"
+examples_ar:
+  - "أزل الطابع الآلي من هذا النص الفنلندي"
+  - "اجعل هذا المنشور يبدو فنلنديًا أصليًا"
 author: GitHub
 version: 1.0.0
 tags:

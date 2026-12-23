@@ -1,5 +1,6 @@
 ---
 name: "edbt-topic-selection"
+name_ar: "اختيار موضوع EDBT"
 description: >-
   Use when deciding whether a data-management project belongs at EDBT or should be routed to SIGMOD, VLDB/PVLDB, ICDE, the co-located ICDT theory venue, or a database journal, and when choosing the EDBT paper shape (Regular / Experiments-&-Analysis / Vision) and the nearest submission cycle.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - edbt
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use edbt topic selection for this task
   - Help me apply edbt topic selection to my current project
 name_zh: "EDBT 选题定位"
+description_ar: "استخدمها عند تقرير ما إذا كان مشروع إدارة بيانات ينتمي إلى EDBT أو ينبغي توجيهه إلى SIGMOD أو VLDB/PVLDB أو ICDE أو منصة نظرية ICDT المصاحبة أو مجلة قواعد بيانات، وعند اختيار شكل ورقة EDBT (Regular / Experiments-&-Analysis / Vision) وأقرب دورة تقديم."
 description_zh: "判断数据管理项目是否适合投 EDBT，还是应转向 SIGMOD、VLDB/PVLDB、ICDE、同址 ICDT 或数据库期刊；同时帮选 EDBT 稿件形态（Regular / Experiments & Analysis / Vision）和最接近的投稿周期。"
 examples_zh:
   - "我的数据库系统论文更适合投 EDBT 还是 VLDB，帮我比较两个会的偏好"
   - "这个偏系统的项目在 EDBT 该按 Regular 还是 Vision 投，选哪个周期？"
+examples_ar:
+  - "استخدم اختيار موضوع EDBT لهذه المهمة"
+  - "ساعدني في تطبيق اختيار موضوع EDBT على مشروعي الحالي"
 ---
 
 # EDBT Topic Selection

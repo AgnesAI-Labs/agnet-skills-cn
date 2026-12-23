@@ -1,5 +1,6 @@
 ---
 name: "testing-api-authentication-weaknesses"
+name_ar: "اختبار ثغرات مصادقة API"
 description: >-
   'Tests API authentication mechanisms for weaknesses including broken token validation, missing authentication on endpoints, weak password policies, credential stuffing susceptibility, token leakage in URLs or logs, and session management flaws. The tester evaluates JWT implementation, API key handling, OAuth flows, and session token entropy to identify authentication bypasses. Maps to OWASP API2:2023 Broken Authentication. Activates for requests involving API authentication testing, token validation assessment, credential security testing, or API auth bypass. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - api
   - authentication
@@ -16,10 +18,14 @@ examples:
   - Use testing api authentication weaknesses for this task
   - Help me apply testing api authentication weaknesses to my current project
 name_zh: "API 认证弱点测试"
+description_ar: "يختبر آليات مصادقة API بحثًا عن نقاط ضعف تشمل التحقق المعطوب من الرموز (token) وغياب المصادقة على نقاط النهاية وسياسات كلمات المرور الضعيفة وقابلية حشو بيانات الاعتماد (credential stuffing) وتسريب الرموز في عناوين URL أو السجلات وعيوب إدارة الجلسات. يقيّم المُختبِر تنفيذ JWT ومعالجة مفاتيح API وتدفقات OAuth وعشوائية رموز الجلسة لتحديد طرق تجاوز المصادقة. يرتبط بـ OWASP API2:2023 Broken Authentication. يُفعَّل للطلبات المتعلقة باختبار مصادقة API أو تقييم التحقق من الرموز أو الاختبار الأمني لبيانات الاعتماد أو تجاوز مصادقة API."
 description_zh: "测试 API 认证机制中的薄弱点：令牌校验缺陷、端点缺少认证、弱密码策略、撞库风险、URL 或日志中的令牌泄露和会话管理问题，覆盖 JWT、API Key 与 OAuth 流程，对应 OWASP API2:2023。"
 examples_zh:
   - "帮我测试这个 REST API 的认证，看看有没有端点漏了鉴权和 JWT none 算法问题"
   - "用 Burp 检查 API 的令牌校验、过期和刷新机制有没有漏洞"
+examples_ar:
+  - "استخدم اختبار ثغرات مصادقة API لهذه المهمة"
+  - "ساعدني في تطبيق اختبار ثغرات مصادقة API على مشروعي الحالي"
 ---
 # Testing API Authentication Weaknesses
 

@@ -1,5 +1,6 @@
 ---
 name: grants
+name_ar: "منح NIH"
 description: >-
   Use for any NIH funding question ('find grants for my research', 'which NIH
   institute'). Maps the idea to institutes, study sections and NOSIs via
@@ -11,17 +12,22 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - grants
 examples:
   - Use grants for this task
   - Help me apply grants to my current project
 name_zh: "NIH 基金申请策略"
+description_ar: "استخدمه لأي سؤال عن تمويل NIH («اعثر على منح لبحثي»، «أي معهد NIH»). يربط الفكرة بالمعاهد وأقسام الدراسة وNOSIs عبر RePORTER، ويطابق الآليات بـ mechanism_matcher.py، ويكتب استراتيجية .docx. لـ NIH فقط."
 description_zh: >-
   面向 NIH 资助的科研基金策略工具，把研究想法映射到对应研究所、评审组和 NOSI，匹配资助机制并生成可编辑的 .docx 策略文档。
 examples_zh:
   - "我有个关于肿瘤免疫的研究想法，找一下合适的 NIH 研究所和资助机制。"
   - "根据我的职业阶段和前期数据，生成一份 NIH 基金申请策略文档。"
+examples_ar:
+  - "استخدم منح NIH لهذه المهمة"
+  - "ساعدني في تطبيق منح NIH على مشروعي الحالي"
 ---
 
 # Grants — NIH Funding Intelligence

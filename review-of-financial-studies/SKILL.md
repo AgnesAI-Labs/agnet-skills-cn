@@ -1,5 +1,6 @@
 ---
 name: "review-of-financial-studies"
+name_ar: "Review of Financial Studies"
 description: >-
   Use when targeting Review of Financial Studies (RFS) or deciding whether a finance manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - review
   - financial
@@ -16,10 +18,14 @@ examples:
   - Use review of financial studies for this task
   - Help me apply review of financial studies to my current project
 name_zh: "《The Review of Financial Studies》期刊匹配"
+description_ar: "يُستخدم عند الاستهداف في Review of Financial Studies (RFS) أو تقرير ما إذا كانت مخطوطة مالية تناسب هذا المنبر. يشفّر ملاءمة المجلة والتأطير ومعيار المنهج والأدلة والأسلوب الداخلي وإعادة التحقق الرسمي من الإرسال واستدلالات الرفض المكتبي."
 description_zh: "评估金融学稿件与《The Review of Financial Studies》（RFS）的匹配度：该刊是金融前三刊中最强调方法与理论创新的，设有注册报告通道，要求研究能影响更广泛的金融学界。"
 examples_zh:
   - "我的资产定价论文够不够投 RFS？"
   - "帮我对照 Review of Financial Studies 的偏好判断这篇稿件的契合度"
+examples_ar:
+  - "استخدم Review of Financial Studies لهذه المهمة"
+  - "ساعدني في تطبيق Review of Financial Studies على مشروعي الحالي"
 ---
 
 # Review of Financial Studies (review-of-financial-studies)

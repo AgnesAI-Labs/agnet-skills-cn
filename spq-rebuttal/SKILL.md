@@ -1,5 +1,6 @@
 ---
 name: "spq-rebuttal"
+name_ar: "الرد على المحكّمين في SPQ"
 description: >-
   Use when writing the response to a Social Psychology Quarterly (SPQ) revise-and-resubmit. SPQ reviewers come from different sociological-social-psychology traditions and may pull in different directions, so the response must convert each reviewer without alienating the editor while protecting the structure–individual contribution. Structures the response letter; it does not fabricate new results.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - spq
   - rebuttal
@@ -15,10 +17,14 @@ examples:
   - Use spq rebuttal for this task
   - Help me apply spq rebuttal to my current project
 name_zh: "《Social Psychology Quarterly》审稿回复"
+description_ar: "استخدمه عند كتابة الرد على مراجعة وإعادة تقديم في Social Psychology Quarterly (SPQ). يأتي محكّمو SPQ من تقاليد مختلفة في علم النفس الاجتماعي السوسيولوجي وقد يسحبون في اتجاهات مختلفة، لذا يجب أن يحوّل الرد كل محكّم دون تنفير المحرر مع حماية مساهمة البنية–الفرد. يبني خطاب الرد؛ ولا يختلق نتائج جديدة."
 description_zh: "撰写 SPQ 修改再投的回复信：审稿人来自社会学社会心理学的不同传统、标准可能各异，需要逐一说服又不让编辑觉得修改方向发散，同时守住结构与个体联系的核心贡献，不编造新结果。"
 examples_zh:
   - "收到 SPQ 修改再投意见，帮我写回应不同传统审稿人的回复信"
   - "两个 SPQ 审稿人要求相反，帮我组织回复并保护我的核心贡献"
+examples_ar:
+  - "استخدم الرد على المحكّمين في SPQ لهذه المهمة"
+  - "ساعدني في تطبيق الرد على المحكّمين في SPQ على مشروعي الحالي"
 ---
 
 # R&R Rebuttal (spq-rebuttal)

@@ -1,6 +1,8 @@
 ---
 name: azure-containerregistry-py
+name_ar: "Azure Container Registry (Python)"
 name_zh: "ACR 镜像仓库 Python"
+description_ar: "Azure Container Registry SDK لـ Python. يُستخدم لإدارة صور الحاويات والمصنوعات والمستودعات. التشغيلات: «azure-containerregistry» و«ContainerRegistryClient» و«container images» و«docker registry» و«ACR»."
 description: |-
   Azure Container Registry SDK for Python. Use for managing container images, artifacts, and repositories.
   Triggers: "azure-containerregistry", "ContainerRegistryClient", "container images", "docker registry", "ACR".
@@ -8,12 +10,16 @@ description_zh: "Azure Container Registry Python SDK：管理容器镜像、制�
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "List images in our container registry"
   - "Delete tagged artifacts via Python"
 examples_zh:
   - "列出我们镜像仓库里的镜像"
   - "用 Python 删掉指定标签的制品"
+examples_ar:
+  - "اعرض الصور في سجل الحاويات لدينا"
+  - "احذف المصنوعات الموسومة عبر Python"
 author: Microsoft
 version: 1.0.0
 tags:

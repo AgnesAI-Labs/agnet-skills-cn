@@ -1,5 +1,6 @@
 ---
 name: "colm-artifact-evaluation"
+name_ar: "تقييم مخرجات COLM"
 description: >-
   Use when packaging the artifacts of a COLM paper — model weights, training data, prompts, evaluation sets, and cached model outputs — for anonymous review and public post-acceptance release, navigating licenses, API terms-of-service limits, and the absence of a formal COLM artifact track.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - colm
   - artifact
@@ -16,10 +18,14 @@ examples:
   - Use colm artifact evaluation for this task
   - Help me apply colm artifact evaluation to my current project
 name_zh: "COLM 产物评估"
+description_ar: "استخدمه عند تجهيز مخرجات ورقة COLM — أوزان النموذج وبيانات التدريب والمطالبات ومجموعات التقييم ومخرجات النماذج المخزنة — للمراجعة المجهولة والإصدار العام بعد القبول، مع التعامل مع التراخيص وحدود شروط خدمة API وغياب مسار مخرجات رسمي في COLM."
 description_zh: "为 COLM 论文打包模型权重、训练数据、提示词、评估集和缓存输出：虽然 COLM 没有正式 artifact track，仍需按匿名评审和录用后公开的要求处理许可证、API 服务条款限制，并按五类制品清单准备发布。"
 examples_zh:
   - "帮我规划这篇 COLM 论文的匿名代码、提示词和评估集打包，注意模型权重托管"
   - "COLM 没有 artifact track，帮我按评审可访问和录用后可公开两套要求整理制品"
+examples_ar:
+  - "استخدم تقييم مخرجات COLM لهذه المهمة"
+  - "ساعدني في تطبيق تقييم مخرجات COLM على مشروعي الحالي"
 ---
 
 # COLM Artifact Evaluation

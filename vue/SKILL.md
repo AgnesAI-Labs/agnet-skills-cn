@@ -1,5 +1,6 @@
 ---
 name: vue
+name_ar: "إطار Vue.js"
 description: >-
   Vue.js is a progressive JavaScript framework for building web interfaces with
   single-file components, the Composition API and fine-grained reactivity. Use
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - javascript
   - typescript
@@ -23,11 +25,15 @@ examples:
   - Use vue for this task
   - Help me apply vue to my current project
 name_zh: "Vue.js 开发"
+description_ar: "Vue.js هو إطار عمل JavaScript تقدّمي لبناء واجهات الويب باستخدام مكوّنات الملف الواحد، وواجهة Composition API، والتفاعلية دقيقة الحبيبات. يُستخدم عندما يطلب المستخدم إنشاء تطبيق Vue 3، أو كتابة مكوّن `script setup`، أو استخدام ref/computed/watch وprops وemits وdefineModel ومخازن Pinia وحرّاس Vue Router والـ composables أو provide/inject، أو إعداد مشروع باستخدام Vite وTypeScript."
 description_zh: >-
   使用 Vue 3 构建 Web 界面，涵盖单文件组件、Composition API、ref/computed/watch 响应式、props 与 emits、Pinia 状态管理、Vue Router 路由守卫以及组合式函数。
 examples_zh:
   - "写一个 Vue 3 的可搜索文章列表组件，用 script setup 和 computed 过滤"
   - "给后台管理区加一个路由守卫，未登录用户跳转到登录页"
+examples_ar:
+  - "استخدم إطار Vue.js لهذه المهمة"
+  - "ساعدني في تطبيق إطار Vue.js على مشروعي الحالي"
 ---
 
 # Vue

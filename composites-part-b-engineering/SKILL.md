@@ -1,5 +1,6 @@
 ---
 name: "composites-part-b-engineering"
+name_ar: "Composites Part B: Engineering"
 description: >-
   Use when targeting Composites Part B: Engineering or deciding whether a composite-materials or composite-structures manuscript fits this venue. Encodes the journal's fit, the composites-science bar spanning materials and structures, characterization and validation rigor, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - composites
   - part
@@ -16,10 +18,14 @@ examples:
   - Use composites part b engineering for this task
   - Help me apply composites part b engineering to my current project
 name_zh: "《Composites Part B: Engineering》期刊匹配"
+description_ar: "استخدمه عند استهداف Composites Part B: Engineering أو تقرير ما إذا كانت مخطوطة مواد مركبة أو هياكل مركبة تناسب هذه المنصة. يشفّر ملاءمة المجلة، ومعيار علم المواد المركبة الذي يشمل المواد والهياكل، وصرامة التوصيف والتحقق، وإعادة الفحص الرسمي للتقديم، واستدلالات الرفض المكتبي."
 description_zh: "判断复合材料或复合结构稿件是否适合投 Elsevier 的 Composites Part B: Engineering，该刊覆盖材料与结构、力学、制造、表征、多功能与生物基复合材料；核对从材料到结构的真实复合材料科学贡献、表征验证严谨度与退稿风险。"
 examples_zh:
   - "我的碳纤维层合板失效机理研究适合投 Composites Part B 吗？"
   - "帮我按 Composites Part B 的验证要求梳理复合材料的实验表征证据"
+examples_ar:
+  - "استخدم Composites Part B: Engineering لهذه المهمة"
+  - "ساعدني في تطبيق Composites Part B: Engineering على مشروعي الحالي"
 ---
 
 # Composites Part B: Engineering (composites-part-b-engineering)

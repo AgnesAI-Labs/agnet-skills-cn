@@ -1,5 +1,6 @@
 ---
 name: "issta-related-work"
+name_ar: "الأعمال ذات الصلة في ISSTA"
 description: >-
   Use when positioning an ISSTA submission against the testing and analysis literature, covering the sibling venues (ICSE, FSE, ASE, ICST, PLDI, CAV), delta-first framing against the nearest technique, double-anonymous self-citation, distinguishing the closest tool baseline, and avoiding the venue-confusion of citing a paper to the wrong conference.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - issta
   - related
@@ -16,10 +18,14 @@ examples:
   - Use issta related work for this task
   - Help me apply issta related work to my current project
 name_zh: "ISSTA 相关工作"
+description_ar: "يُستخدم عند تحديد موقع تقديم ISSTA مقابل أدبيات الاختبار والتحليل، بما يغطي المؤتمرات الشقيقة (ICSE، FSE، ASE، ICST، PLDI، CAV)، والتأطير المبني على الفرق مقابل أقرب تقنية، والاستشهاد الذاتي في التعمية المزدوجة، والتمييز بين أقرب خط أساس أداة، وتجنّب الخلط بين المؤتمرات عند الاستشهاد بورقة في مؤتمر خاطئ."
 description_zh: "把 ISSTA 投稿放在测试与分析文献中定位：覆盖 ICSE、FSE、ASE、ICST、PLDI、CAV 等邻近会议，以 delta 优先说明与最接近技术的区别，区分最相似的工具基线，在双盲下处理自引，并避免把论文引到错误的会议。"
 examples_zh:
   - "帮我写 ISSTA 论文的相关工作，重点区分和最接近的动态分析工具"
   - "我引用的几篇文献会议名可能写错了，帮我核对相关工作里的引用出处"
+examples_ar:
+  - "استخدم الأعمال ذات الصلة في ISSTA لهذه المهمة"
+  - "ساعدني في تطبيق الأعمال ذات الصلة في ISSTA على مشروعي الحالي"
 ---
 
 # ISSTA Related Work

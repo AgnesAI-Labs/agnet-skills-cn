@@ -1,5 +1,6 @@
 ---
 name: "commres-writing-style"
+name_ar: "أسلوب كتابة أبحاث الاتصال"
 description: >-
   Use when drafting or polishing a Communication Research (CR) manuscript so it reads as cumulative social science, follows APA style, and fits the limits (manuscript no more than 45 double-spaced pages inclusive of references). Tightens prose and format; it does not invent content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - commres
   - style
@@ -15,10 +17,14 @@ examples:
   - Use commres writing style for this task
   - Help me apply commres writing style to my current project
 name_zh: "《Communication Research》写作规范"
+description_ar: "استخدمه عند صياغة أو تنقيح مخطوطة Communication Research (CR) بحيث تُقرأ كعلم اجتماع تراكمي، وتتبع أسلوب APA، وتناسب الحدود (المخطوطة لا تتجاوز 45 صفحة بتباعد مزدوج شاملة المراجع). يشدّ النثر والتنسيق؛ ولا يبتكر المحتوى."
 description_zh: "润色 Communication Research 稿件，使其读起来是累积性社会科学：清晰的理论到假设建构、APA 格式、45 页双倍行距含参考文献的限制内压缩，并让引言前列贡献。"
 examples_zh:
   - "帮我按 Communication Research 的 APA 风格润色稿件并压到 45 页双倍行距以内"
   - "帮我重写 Communication Research 引言，让问题、理论、假设和意义前置"
+examples_ar:
+  - "استخدم أسلوب كتابة أبحاث الاتصال لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب كتابة أبحاث الاتصال على مشروعي الحالي"
 ---
 
 # Writing Style (commres-writing-style)

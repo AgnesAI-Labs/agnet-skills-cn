@@ -1,5 +1,6 @@
 ---
 name: "conducting-network-penetration-test"
+name_ar: "اختبار اختراق الشبكات"
 description: >-
   'Conducts comprehensive network penetration tests against authorized target environments by performing host discovery, port scanning, service enumeration, vulnerability identification, and controlled exploitation to assess the security posture of network infrastructure. The tester follows PTES methodology from reconnaissance through post-exploitation and reporting. Activates for requests involving network pentest, infrastructure security assessment, internal network testing, or external perimeter testing. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - network
   - penetration
@@ -16,10 +18,14 @@ examples:
   - Use conducting network penetration test for this task
   - Help me apply conducting network penetration test to my current project
 name_zh: "网络渗透测试"
+description_ar: "يجري اختبارات اختراق شبكية شاملة ضد بيئات أهداف مصرح بها عبر اكتشاف المضيفين وفحص المنافذ وحصر الخدمات وتحديد الثغرات والاستغلال المضبوط لتقييم الوضع الأمني للبنية التحتية للشبكة. يتبع المختبر منهجية PTES من الاستطلاع عبر الاستغلال اللاحق والإبلاغ. يُفعّل للطلبات المتعلقة باختبار اختراق الشبكات، أو تقييم أمان البنية التحتية، أو اختبار الشبكة الداخلية، أو اختبار المحيط الخارجي."
 description_zh: "遵循 PTES 方法对授权网络环境开展全面渗透测试，涵盖主机发现、端口扫描、服务枚举、漏洞识别与受控利用，从侦察到后渗透和报告，评估网络基础设施安全状况。"
 examples_zh:
   - "按 PTES 流程对这批目标网段做一次授权网络渗透测试并输出报告"
   - "帮我测试外网边界和内网的防火墙规则、分段以及可被利用的服务漏洞"
+examples_ar:
+  - "استخدم اختبار اختراق الشبكات لهذه المهمة"
+  - "ساعدني في تطبيق اختبار اختراق الشبكات على مشروعي الحالي"
 ---
 # Conducting Network Penetration Test
 

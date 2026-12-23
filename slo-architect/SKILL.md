@@ -1,5 +1,6 @@
 ---
 name: slo-architect
+name_ar: "مصمّم SLO"
 description: >-
   Use when defining or reviewing SLOs, SLIs, error budgets or burn-rate alerts.
   Designs SLOs with slo_designer.py, computes budgets and multi-window burn-rate
@@ -11,6 +12,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - slo
   - sli
@@ -22,11 +24,15 @@ examples:
   - Use slo architect for this task
   - Help me apply slo architect to my current project
 name_zh: "SLO 设计与审查"
+description_ar: "استخدمه عند تعريف أو مراجعة اتفاقيات SLO ومؤشرات SLI وميزانيات الخطأ وتنبيهات معدل الاستهلاك. يصمّم اتفاقيات SLO باستخدام slo_designer.py، ويحسب الميزانيات وحدود معدل الاستهلاك متعددة النوافذ باستخدام error_budget_calculator.py، ويكتشف أخطاء SLO الشائعة باستخدام slo_review.py."
 description_zh: >-
   定义或审查 SLO、SLI、错误预算与燃烧率告警，用脚本设计 SLO、计算错误预算和多窗口燃烧率阈值，并检查常见的 SLO 设计缺陷。
 examples_zh:
   - "给这个订单服务设计 SLO，选合适的 SLI 并算一下错误预算"
   - "审查现有的 SLO 定义，看看有哪些常见错误和燃烧率告警问题"
+examples_ar:
+  - "استخدم مصمّم SLO لهذه المهمة"
+  - "ساعدني في تطبيق مصمّم SLO على مشروعي الحالي"
 ---
 
 # SLO Architect

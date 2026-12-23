@@ -1,17 +1,23 @@
 ---
 name: speak-summary
+name_ar: "قراءة الملخص صوتيًا"
 name_zh: "文字转语音摘要"
+description_ar: "حوّل نصًا أو Markdown أو ملخصًا أنتجته مهارة أخرى إلى MP3 قابل للاستماع باستخدام تحويل نص إلى كلام عصبي محلي على CPU فقط. يعيد كتابة النثر المكتوب ليلائم الأذن قبل التوليد. استخدمه عندما يطلب المستخدم \"اقرأ هذا بصوت عالٍ\" أو \"حوّل هذا إلى صوت\" أو \"أنشئ MP3\" أو \"أريد الاستماع إلى هذا\" أو \"نسخة بودكاست\" أو يريد ملخصًا منطوقًا للتنقل أو الفطور."
 description: "Convert text, markdown, or a summary produced by another skill into a listenable MP3 using local CPU-only neural text-to-speech. Rewrites written prose for the ear before synthesising. Use when the user asks to \"read this out\", \"turn this into audio\", \"make an MP3\", \"I want to listen to this\", \"podcast version\", or wants a spoken digest for a commute or breakfast."
 description_zh: "把文本、markdown 或其他技能产出的摘要转成可听的 MP3：用本地纯 CPU 神经 TTS，先按听觉习惯改写书面语再合成；适合通勤或早餐时听的语音版。被要求读出来或做成音频时使用。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 examples:
   - "Turn this summary into an MP3"
   - "Make a podcast version of today's report"
 examples_zh:
   - "把这份摘要转成 MP3"
   - "把今天的报告做成可以听的版本"
+examples_ar:
+  - "حوّل هذا الملخص إلى MP3"
+  - "أنشئ نسخة بودكاست من تقرير اليوم"
 author: GitHub
 version: 1.0.0
 tags:

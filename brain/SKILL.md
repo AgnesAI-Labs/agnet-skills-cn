@@ -1,5 +1,6 @@
 ---
 name: "brain"
+name_ar: "مجلة Brain"
 description: >-
   Use when targeting Brain or deciding whether a clinical-neurology or translational-neuroscience study fits this venue. Encodes the journal's fit, the mechanistic-depth-with-clinical-relevance evidence bar, reporting-guideline and registration requirements, Guarantors of Brain/OUP house style, official-submission re-check, and desk-reject heuristics. Venue-fit aid only, not clinical advice.
 author: "brycewang-stanford"
@@ -8,16 +9,21 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - brain
 examples:
   - Use brain for this task
   - Help me apply brain to my current project
 name_zh: "《Brain》期刊匹配"
+description_ar: "تُستخدم عند استهداف Brain أو تحديد ما إذا كانت دراسة في علم الأعصاب السريري أو الترجمي تناسب هذه الجهة. ترمّز ملاءمة المجلة، ومعيار عمق الآلية مع الصلة السريرية، ومتطلبات إرشادات الإبلاغ والتسجيل، وأسلوب Guarantors of Brain/OUP، وإعادة الفحص الرسمي قبل الإرسال، واستدلالات الرفض المكتبي. أداة ملاءمة للجهة فقط، وليست نصيحة سريرية."
 description_zh: "评估临床神经病学或转化神经科学稿件是否契合 Guarantors of Brain 与牛津大学出版社的 Brain，强调机制深度与临床相关性并重，同时核对报告指南、注册要求和桌拒风险。"
 examples_zh:
   - "我这个神经退行性疾病研究适不适合投 Brain？"
   - "帮我检查 Brain 稿件的报告指南、注册和格式是否符合要求"
+examples_ar:
+  - "استخدم مجلة Brain لهذه المهمة"
+  - "ساعدني في تطبيق مجلة Brain على مشروعي الحالي"
 ---
 
 # Brain (brain)

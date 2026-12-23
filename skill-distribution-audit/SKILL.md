@@ -1,17 +1,23 @@
 ---
 name: skill-distribution-audit
+name_ar: "تدقيق توزيع المهارات"
 name_zh: "技能分发审计"
+description_ar: "تدقيق مجموعة مهارات قبل الإصدار أو التحقيق في إغفال المثبّت، وتسرب المؤرشف/القوالب، وتكرار الهويات، وانحراف المانيفست. مطابقة مجموعة المصدر العامة المقصودة، ومانيفست التوزيع، ومخرجات الاكتشاف الفعلية لإصدار مستهلك محدد. يتضمن مساعدًا حتميًا لمقارنة المجموعات."
 description: Audit a skill collection before release or investigate installer omissions, archived/template leakage, duplicate identities, and manifest drift. Reconcile the intended public source set, distribution manifest, and actual discovery output for a specified consumer version. Includes a deterministic set-comparison helper.
 description_zh: "发布前审计技能集合或排查安装遗漏、归档/模板泄漏、重复身份与 manifest 漂移：从源修订与目标消费版本出发对齐预期公共源集合、分发 manifest 与实际发现结果，附确定性的集合比对工具。"
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 examples:
   - "Audit our skill collection before release"
   - "Which skills are missing from the manifest?"
 examples_zh:
   - "发布前审计一下技能集合"
   - "manifest 里漏了哪些技能？"
+examples_ar:
+  - "دقّق مجموعة مهاراتنا قبل الإصدار"
+  - "أي المهارات مفقودة من المانيفست؟"
 author: GitHub
 version: 1.0.0
 tags:

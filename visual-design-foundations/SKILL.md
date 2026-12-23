@@ -1,5 +1,6 @@
 ---
 name: visual-design-foundations
+name_ar: "أسس التصميم البصري"
 description: >-
   Apply typography, color theory, spacing systems, and iconography principles to
   create cohesive visual designs. Use when establishing design tokens, building
@@ -10,6 +11,7 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - visual
   - design
@@ -18,11 +20,15 @@ examples:
   - Use visual design foundations for this task
   - Help me apply visual design foundations to my current project
 name_zh: "视觉设计基础"
+description_ar: "طبّق مبادئ الطباعة ونظرية الألوان وأنظمة التباعد والأيقونات لإنشاء تصاميم بصرية متجانسة. يُستخدم عند إنشاء رموز التصميم (design tokens)، أو بناء أدلة الأنماط، أو تحسين التسلسل الهرمي البصري والاتساق."
 description_zh: >-
   运用字体排印、色彩理论、间距系统和图标设计原则构建协调的视觉体系，适用于建立设计令牌、编写样式指南、改善视觉层级以及落地暗色模式。
 examples_zh:
   - "给这个新项目定一套设计令牌，包括字体比例、8 点间距和语义化颜色"
   - "帮我检查这个页面的色彩对比度是否满足 WCAG，并给出暗色模式配色建议"
+examples_ar:
+  - "استخدم أسس التصميم البصري لهذه المهمة"
+  - "ساعدني في تطبيق أسس التصميم البصري على مشروعي الحالي"
 ---
 
 # Visual Design Foundations

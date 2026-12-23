@@ -1,5 +1,6 @@
 ---
 name: "jmcb-tables-figures"
+name_ar: "الجداول والأشكال — JMCB"
 description: >-
   Use when exhibits — IRF plots, coefficient/event-study figures, balance-sheet and regression tables — are the bottleneck for a Journal of Money, Credit and Banking (JMCB) manuscript. Makes each exhibit answer the question on its own; it does not re-run the analysis or write the prose.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jmcb
   - tables
@@ -16,10 +18,14 @@ examples:
   - Use jmcb tables figures for this task
   - Help me apply jmcb tables figures to my current project
 name_zh: "《Journal of Money, Credit and Banking》图表制作"
+description_ar: "استخدمها عندما تكون العروض — رسوم IRF، وأشكال المعاملات/دراسات الأحداث، وجداول الميزانية والانحدار — هي العقبة لمخطوطة Journal of Money, Credit and Banking (JMCB). تجعل كل عرض يجيب على السؤال بمفرده؛ ولا تعيد تشغيل التحليل ولا تكتب النص."
 description_zh: "制作能独立回答问题的 JMCB 图表：IRF 图、系数与事件研究图、银行资产负债表和回归表，清楚标注冲击、单位、期限和经济显著性。"
 examples_zh:
   - "我这 JMCB 的 IRF 图没有写清冲击和单位，帮我补齐图例和置信带"
   - "帮我重排 JMCB 回归表，标出头列主结果并加上经济幅度解读"
+examples_ar:
+  - "استخدم الجداول والأشكال — JMCB لهذه المهمة"
+  - "ساعدني في تطبيق الجداول والأشكال — JMCB على مشروعي الحالي"
 ---
 
 # Tables and Figures (jmcb-tables-figures)

@@ -1,5 +1,6 @@
 ---
 name: "qe-rebuttal"
+name_ar: "الرد على المحكمين في QE"
 description: >-
   Use when a Quantitative Economics (QE) decision letter arrives (R&R or major/conditional revision) and a response strategy and letter are needed. Structures the revision and response; it does not redo the analysis (route to the relevant qe-* skill for that).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - qe
   - rebuttal
@@ -15,10 +17,14 @@ examples:
   - Use qe rebuttal for this task
   - Help me apply qe rebuttal to my current project
 name_zh: "《Quantitative Economics》审稿回复"
+description_ar: "استخدمها عندما يصلك خطاب قرار من الاقتصاد الكمي (QE) (R&R أو مراجعة كبيرة/مشروطة) وتحتاج إلى استراتيجية رد وخطاب. تنظم المراجعة والرد؛ ولا تعيد التحليل (وجّه ذلك إلى مهارة qe-* ذات الصلة)."
 description_zh: "收到《Quantitative Economics》（QE）的修改重投或有条件大修决定后，制定修订策略并撰写答复信：QE 的处理联合主编会在信中给审稿意见排序，明确哪些是必须回应的约束项、哪些可选，修订窗口通常约 12 个月。技能只组织修订和答复，不重做分析。"
 examples_zh:
   - "QE 给了修改机会，两位审稿人意见冲突，帮我制定修订优先级并写回复信"
   - "帮我解读 Quantitative Economics 处理编辑的来信，确定哪些意见必须满足并规划 12 个月修订"
+examples_ar:
+  - "استخدم الرد على المحكمين في QE لهذه المهمة"
+  - "ساعدني في تطبيق الرد على المحكمين في QE على مشروعي الحالي"
 ---
 
 # Rebuttal & Revision (qe-rebuttal)

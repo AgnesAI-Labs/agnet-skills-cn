@@ -1,17 +1,23 @@
 ---
 name: coding-agent
+name_ar: "وكيل البرمجة"
 name_zh: "编码代理委派"
+description_ar: "فوّض أعمال البرمجة إلى Codex أو Claude Code أو OpenCode كعاملين في الخلفية؛ وليس للتعديلات البسيطة أو البحث عن الكود للقراءة فقط."
 description: Delegate coding work to Codex, Claude Code, or OpenCode as background workers; not simple edits or read-only code lookup.
 description_zh: "把编码工作委派给 Codex、Claude Code 或 OpenCode 作为后台 worker：后台特性开发、PR 评审、大型重构与 issue 到 PR 的闭环。不适合简单编辑和只读查询。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Delegate this refactor to a coding agent"
   - "Run the PR review in the background"
 examples_zh:
   - "把这个重构交给编码代理后台跑"
   - "让编码代理在后台评审这个 PR"
+examples_ar:
+  - "فوّض إعادة الهيكلة هذه إلى وكيل برمجة"
+  - "شغّل مراجعة طلب السحب في الخلفية"
 author: OpenClaw
 version: 1.0.0
 tags:

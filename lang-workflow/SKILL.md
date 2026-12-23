@@ -1,5 +1,6 @@
 ---
 name: "lang-workflow"
+name_ar: "سير عمل مهارات مجلة Language"
 description: >-
   Use when starting or navigating any manuscript aimed at Language (Linguistic Society of America) and unsure which skill applies — it reads your stage and piece type (General Research Article, Research Report, Review Article, Discussion Note, or an online-only section: Perspectives, Phonological Analysis, Language and Public Policy, Teaching Linguistics) and routes you to the matching sub-skill. It dispatches; it does not draft analysis.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - lang
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use lang workflow for this task
   - Help me apply lang workflow to my current project
 name_zh: "《Language》项目流程"
+description_ar: "استخدم هذه المهارة عند بدء أي مخطوطة تستهدف مجلة Language التابعة لجمعية اللسانيات الأمريكية أو التنقل فيها مع عدم اليقين من المهارة المناسبة — تقرأ مرحلتك ونوع العمل (General Research Article أو Research Report أو Review Article أو Discussion Note أو قسم منشور عبر الإنترنت فقط: Perspectives أو Phonological Analysis أو Language and Public Policy أو Teaching Linguistics) وتوجّهك إلى المهارة الفرعية المطابقة. توزّع المهام؛ ولا تصوغ التحليل."
 description_zh: "为投《Language》的稿件提供导航，按当前阶段和稿件类型（普通研究论文、研究报告、综述、讨论短文，以及 Perspectives、音系分析、语言与公共政策、语言学教学等在线栏目）路由到对应子技能。"
 examples_zh:
   - "我准备给 Language 投一篇 Perspective，帮我看看该用哪些技能"
   - "我的 Language 综述文章刚开题，下一步该做文献定位还是研究设计"
+examples_ar:
+  - "استخدم سير عمل مهارات مجلة Language لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل مهارات مجلة Language على مشروعي الحالي"
 ---
 
 # Language Workflow Router (lang-workflow)

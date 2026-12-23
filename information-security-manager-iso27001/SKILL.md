@@ -1,5 +1,6 @@
 ---
 name: information-security-manager-iso27001
+name_ar: "مدير أمن المعلومات ISO 27001"
 description: >-
   Use when designing or running an ISO 27001 ISMS in HealthTech or MedTech: risk
   assessment, control implementation, certification or security incidents.
@@ -11,6 +12,7 @@ license: MIT
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - information
   - security
@@ -20,11 +22,15 @@ examples:
   - Use information security manager iso27001 for this task
   - Help me apply information security manager iso27001 to my current project
 name_zh: "ISO 27001 信息安全管理"
+description_ar: "يُستخدم عند تصميم أو تشغيل نظام إدارة أمن المعلومات ISO 27001 في HealthTech أو MedTech: تقييم المخاطر، وتنفيذ الضوابط، وإدارة الاعتماد أو الحوادث الأمنية. يقيّم المخاطر عبر risk_assessment.py ويفحص الضوابط عبر compliance_checker.py."
 description_zh: >-
   面向医疗科技和医疗器械企业，按 ISO 27001:2022 及医疗监管要求建立和运行信息安全管理体系，包括风险评估、控制措施落实、合规差距检查和认证准备。
 examples_zh:
   - "帮我们公司按 ISO 27001:2022 做一次安全风险评估，输出资产清单和风险评分"
   - "检查我们现有的安全控制离 ISO 27001 认证还差哪些项"
+examples_ar:
+  - "استخدم مدير أمن المعلومات ISO 27001 لهذه المهمة"
+  - "ساعدني في تطبيق مدير أمن المعلومات ISO 27001 على مشروعي الحالي"
 ---
 
 # Information Security Manager - ISO 27001

@@ -1,5 +1,6 @@
 ---
 name: "aejmac-replication-package"
+name_ar: "حزمة التكرار AEJ: Macro"
 description: >-
   Use when assembling the data, code, and documentation package for an American Economic Journal: Macroeconomics (AEJ: Macro) manuscript to pass the AEA Data and Code Availability Policy and the AEA Data Editor's pre-publication reproducibility check. Covers macro specifics (simulation/calibration code, restricted-access data); it does not write the analysis itself.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - aejmac
   - replication
@@ -16,10 +18,14 @@ examples:
   - Use aejmac replication package for this task
   - Help me apply aejmac replication package to my current project
 name_zh: "《American Economic Journal: Macroeconomics》复现包"
+description_ar: "يُستخدم عند تجميع حزمة البيانات والشيفرة والتوثيق لمخطوطة American Economic Journal: Macroeconomics (AEJ: Macro) لاجتياز سياسة توفر البيانات والشيفرة في AEA وفحص قابلية التكرار قبل النشر لمحرر البيانات في AEA. يغطي خصوصيات الاقتصاد الكلي (شيفرة المحاكاة/المعايرة، والبيانات محدودة الوصول)؛ ولا يكتب التحليل نفسه."
 description_zh: "为 AEJ: Macro 稿件整理数据、代码与文档复现包以通过 AEA 数据与代码可用性政策和 AEA 数据编辑的出版前可复现检查：涵盖模拟与校准代码、受限访问数据的处理以及 AEA 数据仓库存放。"
 examples_zh:
   - "我的 DSGE 模拟和校准代码还没打包，帮我按 AEA 数据编辑要求整理"
   - "论文用了受限的微观数据，AEJ Macro 的复现包该怎么规划？"
+examples_ar:
+  - "استخدم حزمة التكرار AEJ: Macro لهذه المهمة"
+  - "ساعدني في تطبيق حزمة التكرار AEJ: Macro على مشروعي الحالي"
 ---
 
 # Replication Package (aejmac-replication-package)

@@ -1,5 +1,6 @@
 ---
 name: "performing-kubernetes-cis-benchmark-with-kube-bench"
+name_ar: "معيار CIS Kubernetes بـ kube-bench"
 description: >-
   Turns kube-bench output into a finished CIS Kubernetes Benchmark audit: interpreting PASS/FAIL/WARN per control, judging which failures are genuine on a managed cluster, writing remediation, and packaging evidence for SOC 2 or PCI DSS. Use when conducting a scheduled compliance audit, triaging kube-bench results, deciding which controls are not applicable on EKS, GKE, or AKS, or producing hardening evidence for an auditor. Keywords: CIS Kubernetes Benchmark, control plane, remediation, compliance evidence, SOC 2, PCI DSS, managed cluster exception. Do not use for installing and running the tool - use benchmarking-kubernetes-with-kube-bench.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - kubernetes
   - cis
@@ -18,10 +20,14 @@ examples:
   - Use performing kubernetes cis benchmark with kube bench for this task
   - Help me apply performing kubernetes cis benchmark with kube bench to my current project
 name_zh: "kube-bench CIS 基准评估"
+description_ar: "يحوّل مخرجات kube-bench إلى تدقيق مكتمل لمعيار CIS Kubernetes Benchmark: تفسير PASS/FAIL/WARN لكل ضابط، والحكم على أي الإخفاقات حقيقية في عنقود مُدار، وكتابة المعالجة، وحزم الأدلة لـ SOC 2 أو PCI DSS. استخدمه عند إجراء تدقيق امتثال مجدول، أو فرز نتائج kube-bench، أو تقرير أي الضوابط غير منطبقة على EKS أو GKE أو AKS، أو إنتاج أدلة تقوية للمدقق. كلمات مفتاحية: CIS Kubernetes Benchmark، control plane، remediation، compliance evidence، SOC 2، PCI DSS، managed cluster exception. لا تستخدمه لتثبيت الأداة وتشغيلها — استخدم benchmarking-kubernetes-with-kube-bench."
 description_zh: "解读 kube-bench 输出的 CIS Kubernetes Benchmark 审计结果，逐控制项分析 PASS/FAIL/WARN，判断托管集群中哪些失败项真实适用，编写修复建议并为 SOC 2 或 PCI DSS 准备合规证据。"
 examples_zh:
   - "这是 kube-bench 的输出，帮我判断 EKS 上哪些 FAIL 项不适用并整理整改建议"
   - "为年度合规审计整理 kube-bench 的 CIS 基线评估证据"
+examples_ar:
+  - "استخدم معيار CIS Kubernetes بـ kube-bench لهذه المهمة"
+  - "ساعدني في تطبيق معيار CIS Kubernetes بـ kube-bench على مشروعي الحالي"
 ---
 
 # Performing Kubernetes CIS Benchmark with kube-bench

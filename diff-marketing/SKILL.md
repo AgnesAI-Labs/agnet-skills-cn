@@ -1,5 +1,6 @@
 ---
 name: diff-marketing
+name_ar: "تسويق الفروقات"
 description: >-
   Generate customer-focused marketing content from recent git changes, commits,
   merged pull requests, and shipped features. Use when the user invokes
@@ -11,6 +12,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - diff
   - marketing
@@ -18,11 +20,15 @@ examples:
   - Use diff marketing for this task
   - Help me apply diff marketing to my current project
 name_zh: "变更营销文案"
+description_ar: "أنشئ محتوى تسويقيًا يركز على العملاء من تغييرات git الأخيرة والالتزامات وطلبات السحب المدمجة والميزات المُطلقة. استخدمها عندما يستدعي المستخدم /diff-marketing أو /marketing، أو يطلب منشورات مدونة أو تغريدات أو سجلات تغيير أو رسائل بريد إلكتروني حول ما أُطلق."
 description_zh: >-
   根据近期的 git 提交、合并的 PR 和已上线功能生成面向客户的营销内容，包括博客文章、推文、更新日志、邮件和新闻稿。
 examples_zh:
   - "看看这周合入的功能，帮我写一篇发布博客和一条推文。"
   - "根据最近一周的提交记录生成一份产品更新日志邮件。"
+examples_ar:
+  - "استخدم تسويق الفروقات لهذه المهمة"
+  - "ساعدني في تطبيق تسويق الفروقات على مشروعي الحالي"
 ---
 
 # Diff marketing

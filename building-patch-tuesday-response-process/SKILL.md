@@ -1,5 +1,6 @@
 ---
 name: "building-patch-tuesday-response-process"
+name_ar: "عملية استجابة Patch Tuesday"
 description: >-
   Establish a repeatable operational process for triaging, testing, and deploying Microsoft Patch Tuesday security updates (Windows, Office, Exchange, SQL Server, Azure) via WSUS/SCCM within risk-based remediation SLAs, from advisory review through validation. Use when building or improving a monthly patch management workflow or prioritizing which CVEs to remediate first.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - patch
   - tuesday
@@ -17,10 +19,14 @@ examples:
   - Use building patch tuesday response process for this task
   - Help me apply building patch tuesday response process to my current project
 name_zh: "Patch Tuesday 补丁响应流程"
+description_ar: "إنشاء عملية تشغيلية قابلة للتكرار لفرز واختبار ونشر تحديثات Microsoft Patch Tuesday الأمنية (Windows، Office، Exchange، SQL Server، Azure) عبر WSUS/SCCM ضمن اتفاقيات مستوى خدمة معالجة قائمة على المخاطر، من مراجعة الاستشارة حتى التحقق. تُستخدم عند بناء أو تحسين سير عمل إدارة التصحيحات الشهري أو تحديد أولويات CVEs للإصلاح."
 description_zh: "建立可重复的微软每月 Patch Tuesday 安全更新处置流程，覆盖从 MSRC 公告研判、测试验证到通过 WSUS/SCCM 部署 Windows、Office、Exchange、SQL Server 等补丁，并按风险 SLA 排优先级。"
 examples_zh:
   - "这个月 Patch Tuesday 出了几个在野利用的漏洞，帮我排一下修复优先级和测试计划"
   - "梳理一套从公告评审到 WSUS 灰度发布的月度补丁管理流程"
+examples_ar:
+  - "استخدم عملية استجابة Patch Tuesday لهذه المهمة"
+  - "ساعدني في تطبيق عملية استجابة Patch Tuesday على مشروعي الحالي"
 ---
 # Building Patch Tuesday Response Process
 

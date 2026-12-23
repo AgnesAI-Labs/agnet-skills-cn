@@ -1,17 +1,23 @@
 ---
 name: verification-before-completion
+name_ar: "التحقق قبل الإعلان عن الإنجاز"
 name_zh: "完成前验证"
+description_ar: "يُستخدم عند اقتراب ادّعاء اكتمال العمل أو إصلاحه أو نجاحه، قبل الالتزام أو إنشاء طلبات السحب — يتطلب تشغيل أوامر التحقق وتأكيد المخرجات قبل أي ادعاء بالنجاح؛ الأدلة قبل التأكيدات دائمًا"
 description: Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification commands and confirming output before making any success claims; evidence before assertions always
 description_zh: "在声称工作已完成、已修复或通过之前，必须先运行验证命令并确认输出——先有证据再有结论，任何成功断言之前都要验证。提交或开 PR 前的纪律要求。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Verify it actually works before you say done"
   - "Run the checks before claiming the fix"
 examples_zh:
   - "说完成之前先验证真的能跑"
   - "宣布修好之前把检查跑一遍"
+examples_ar:
+  - "تحقق من أنه يعمل فعلًا قبل أن تقول إنه تم"
+  - "شغّل الفحوص قبل الادعاء بأن الإصلاح تم"
 author: Jesse Vincent
 version: 1.0.0
 tags:

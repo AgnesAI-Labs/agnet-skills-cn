@@ -1,5 +1,6 @@
 ---
 name: "cre-literature-review"
+name_ar: "مراجعة الأدبيات في CRE"
 description: >-
   Use when drafting or revising the literature-review section for a 《中国农村经济》 manuscript, when the Chinese / English reference balance is off, or when canonical 三农 theory references are missing. 本技能服务于《中国农村经济》(China Rural Economy, CRE)。
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cre
   - literature
@@ -16,10 +18,14 @@ examples:
   - Use cre literature review for this task
   - Help me apply cre literature review to my current project
 name_zh: "《中国农村经济》文献综述"
+description_ar: "استخدمه عند صياغة أو مراجعة قسم مراجعة الأدبيات لمخطوطة في 《中国农村经济》، أو عندما يكون توازن المراجع الصينية/الإنجليزية غير متوازن، أو عندما تكون مراجع نظرية 三农 الأساسية مفقودة. هذه المهارة تخدم 《中国农村经济》(China Rural Economy, CRE)."
 description_zh: "为《中国农村经济》稿件撰写或修改文献综述，按理论文献（中外并重）、三农实证文献（中文为主）、本文位置三层结构搭建，补齐农户行为、土地制度等经典中文文献与理论根基。"
 examples_zh:
   - "我的综述全是英文文献，按《中国农村经济》要求补上国内三农经典"
   - "帮我按三层结构重写这篇土地流转论文的文献综述"
+examples_ar:
+  - "استخدم مراجعة الأدبيات في CRE لهذه المهمة"
+  - "ساعدني في تطبيق مراجعة الأدبيات في CRE على مشروعي الحالي"
 ---
 
 # 中国农村经济文献综述（cre-literature-review）

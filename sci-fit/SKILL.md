@@ -1,5 +1,6 @@
 ---
 name: "sci-fit"
+name_ar: "ملاءمة Science"
 description: >-
   Use before any writing to stress-test whether a result clears Science's (AAAS) desk-reject filter — broad significance and general interest across disciplines. Decides Science vs Science Advances vs a specialist journal before you invest in prose.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - sci
   - fit
@@ -15,10 +17,14 @@ examples:
   - Use sci fit for this task
   - Help me apply sci fit to my current project
 name_zh: "《Science》期刊匹配评估"
+description_ar: "يُستخدم قبل أي كتابة لاختبار ما إذا كانت النتيجة تعبر مرشح الرفض المكتبي في Science (AAAS): أهمية واسعة واهتمام عام عبر التخصصات. يقرر بين Science وScience Advances أو دورية متخصصة قبل الاستثمار في الكتابة."
 description_zh: "在动笔前检验研究成果能否通过 Science（AAAS）的编辑初筛：是否具有跨学科的广泛意义与普遍兴趣，并帮助判断该投 Science、Science Advances 还是专业期刊。"
 examples_zh:
   - "这篇成果够不够 Science 的广泛兴趣门槛，还是该投 Science Advances？"
   - "帮我评估这个研究投 Science 被直接拒稿的风险有多大"
+examples_ar:
+  - "استخدم ملاءمة Science لهذه المهمة"
+  - "ساعدني في تطبيق ملاءمة Science على مشروعي الحالي"
 ---
 
 # Scope & Significance Fit (sci-fit)

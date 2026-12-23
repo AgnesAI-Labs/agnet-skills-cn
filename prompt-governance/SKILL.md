@@ -1,5 +1,6 @@
 ---
 name: prompt-governance
+name_ar: "حوكمة الأوامر"
 description: >-
   Use when prompts run in production and need versioning, a registry, A/B tests,
   regression checks or an eval pipeline. Sets up the release process for
@@ -10,6 +11,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - prompt
   - governance
@@ -17,11 +19,15 @@ examples:
   - Use prompt governance for this task
   - Help me apply prompt governance to my current project
 name_zh: "提示词治理"
+description_ar: "يُستخدم عندما تعمل الأوامر في بيئة الإنتاج وتحتاج إلى إصدارات وسجل واختبارات A/B وفحوص انحدار وخط تقييم. يضبط عملية الإصدار للأوامر؛ لجودة الأمر الواحد: senior-prompt-engineer."
 description_zh: >-
   为生产环境中的提示词建立版本管理、注册表、A/B 测试、回归检查和评测流水线，把提示词当作代码一样发布和迭代，防止质量回退。
 examples_zh:
   - "我们有很多线上提示词，帮我搭建一个带版本记录的提示词注册表"
   - "给这套提示词设计评测流水线和黄金数据集，防止改动导致效果回退"
+examples_ar:
+  - "استخدم حوكمة الأوامر لهذه المهمة"
+  - "ساعدني في تطبيق حوكمة الأوامر على مشروعي الحالي"
 ---
 
 # Prompt Governance

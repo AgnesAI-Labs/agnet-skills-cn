@@ -1,5 +1,6 @@
 ---
 name: fastify
+name_ar: "إطار Fastify"
 description: >-
   Fastify is a fast Node.js web framework for building JSON APIs, with JSON
   Schema validation and serialization, an encapsulated plugin system and
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - node
   - javascript
@@ -22,11 +24,15 @@ examples:
   - Use fastify for this task
   - Help me apply fastify to my current project
 name_zh: "Fastify Web 框架"
+description_ar: "Fastify إطار ويب سريع لـ Node.js لبناء JSON APIs، مع تحقق وتسلسل JSON Schema، ونظام إضافات مُغلَّف وخطافات دورة حياة. استخدم عندما يريد المستخدم بناء أو اختبار REST API بـ Fastify 5، أو إضافة تحقق من المخطط، أو JWT auth، أو إضافة قاعدة بيانات، أو CORS، أو خطافات أو معالجة أخطاء، أو يسأل عن بنية مشروع Fastify وتغليف الإضافات."
 description_zh: >-
   使用 Fastify 5 构建 Node.js JSON API，涵盖 JSON Schema 校验与序列化、插件封装、生命周期钩子、JWT 认证和错误处理。
 examples_zh:
   - "用 Fastify 5 加一个带 JSON Schema 校验的分页列表接口"
   - "帮我配置 Fastify 插件封装和钩子，统一处理鉴权和错误"
+examples_ar:
+  - "استخدم إطار Fastify لهذه المهمة"
+  - "ساعدني في تطبيق إطار Fastify على مشروعي الحالي"
 ---
 
 # Fastify

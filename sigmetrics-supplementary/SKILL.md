@@ -1,5 +1,6 @@
 ---
 name: "sigmetrics-supplementary"
+name_ar: "ملاحق SIGMETRICS"
 description: >-
   Use when deciding what belongs in an ACM SIGMETRICS paper body versus its appendices and anonymized artifact, covering the 20-page single-column acmsmall budget, the rule that decision-critical claims (theorem statements, assumptions, headline validation) stay inside the reviewed pages, full proofs in appendices, double-anonymous supplementary material, and how to split a proof-plus-measurement paper.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - sigmetrics
   - supplementary
@@ -15,10 +17,14 @@ examples:
   - Use sigmetrics supplementary for this task
   - Help me apply sigmetrics supplementary to my current project
 name_zh: "ACM SIGMETRICS 补充材料"
+description_ar: "يُستخدم عند تحديد ما ينتمي إلى متن ورقة ACM SIGMETRICS مقابل ملاحقها وأثرها مجهول الهوية، ويغطي ميزانية 20 صفحة بعمود واحد بصيغة acmsmall، وقاعدة بقاء الادعاءات الحاسمة للقرار (نصوص النظريات، الافتراضات، التحقق الرئيسي) داخل الصفحات المراجعة، والبراهين الكاملة في الملاحق، والمواد التكميلية مزدوجة التعمية، وكيفية تقسيم ورقة برهان وقياس."
 description_zh: "划分 ACM SIGMETRICS 论文正文、附录与匿名产物的内容，在20页单栏 acmsmall 预算下把定理陈述、假设和核心验证留在评审页内，完整证明放附录并保持补充材料双盲。"
 examples_zh:
   - "SIGMETRICS 论文的完整证明放正文还是附录？"
   - "帮我划分20页篇幅，确保定理陈述和核心验证留在评审页内"
+examples_ar:
+  - "استخدم ملاحق SIGMETRICS لهذه المهمة"
+  - "ساعدني في تطبيق ملاحق SIGMETRICS على مشروعي الحالي"
 ---
 
 # SIGMETRICS Supplementary

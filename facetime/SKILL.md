@@ -1,17 +1,23 @@
 ---
 name: facetime
+name_ar: "اتصال FaceTime"
 name_zh: "FaceTime 通话"
+description_ar: "افحص المراحل الداخلية لـ FaceTime، وابدأ مكالمة معتمدة إلى معرف مالك مُهيأ، واطلب إنهاء المكالمة عبر facetime_call."
 description: Inspect FaceTime internal stages, place an approved call to a configured owner handle, and request hangup through facetime_call.
 description_zh: "检查 FaceTime 内部阶段、向配置的机主号码发起已批准的通话，并通过 facetime_call 请求挂断；只用 facetime_call，只读检查用 get_status。需要发起 FaceTime 通话时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Call my partner on FaceTime"
   - "Check if FaceTime is ready"
 examples_zh:
   - "用 FaceTime 给我对象打个电话"
   - "检查一下 FaceTime 是否就绪"
+examples_ar:
+  - "اتصل بشريكي عبر FaceTime"
+  - "تحقق مما إذا كان FaceTime جاهزاً"
 author: OpenClaw
 version: 1.0.0
 tags:

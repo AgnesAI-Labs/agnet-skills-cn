@@ -1,5 +1,6 @@
 ---
 name: "icassp-review-process"
+name_ar: "عملية مراجعة ICASSP"
 description: >-
   Use when reasoning about ICASSP peer review — the IEEE Signal Processing Society technical-committee pipeline, EDICS-based assignment, single-blind reviewing, the recently added short rebuttal, oral-versus-poster allocation, the roughly-even acceptance rate, and how a signal-processing decision is actually made and should be decoded.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - icassp
   - review
@@ -16,10 +18,14 @@ examples:
   - Use icassp review process for this task
   - Help me apply icassp review process to my current project
 name_zh: "ICASSP 审稿流程"
+description_ar: "استخدمه عند التفكير في مراجعة الأقران في ICASSP — خط أنابيب اللجنة التقنية لجمعية معالجة الإشارات IEEE، والإسناد القائم على EDICS، والمراجعة أحادية التعمية، والرد القصير المضاف حديثًا، وتوزيع الشفهي مقابل الملصق، ومعدل القبول المتوازن تقريبًا، وكيف يُتخذ قرار معالجة الإشارات فعليًا وكيف ينبغي فكّ شفرته."
 description_zh: "梳理 ICASSP 由 IEEE 信号处理学会技术委员会组织的审稿机制：按 EDICS 主题分配、单盲评审、新增的简短作者答复、口头与海报录用分配，以及近年大体稳定的录用率。适合判断阶段策略、解读审稿意见与录用结果。"
 examples_zh:
   - "ICASSP 是单盲评审，我在回复里可以怎么利用作者身份信息？"
   - "ICASSP 的 short rebuttal 很短，审稿人质疑基线不公平该怎么取舍重点？"
+examples_ar:
+  - "استخدم عملية مراجعة ICASSP لهذه المهمة"
+  - "ساعدني في تطبيق عملية مراجعة ICASSP على مشروعي الحالي"
 ---
 
 # ICASSP Review Process

@@ -1,5 +1,6 @@
 ---
 name: "cell-metabolism"
+name_ar: "مجلة Cell Metabolism"
 description: >-
   Use when targeting Cell Metabolism or deciding whether a metabolism/physiology manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cell
   - metabolism
@@ -15,10 +17,14 @@ examples:
   - Use cell metabolism for this task
   - Help me apply cell metabolism to my current project
 name_zh: "《Cell Metabolism》期刊定位"
+description_ar: "تُستخدم عند استهداف Cell Metabolism أو تحديد ما إذا كانت مخطوطة أيض/فسيولوجيا تناسب هذه الجهة. ترمّز ملاءمة المجلة والتأطير ومعيار المنهج والأدلة وأسلوب الدار وإعادة الفحص الرسمي قبل الإرسال واستدلالات الرفض المكتبي."
 description_zh: "判断代谢或生理学稿件是否适合 Cell Metabolism：解读该刊对体内生理与疾病意义的机制研究偏好、框架与证据标准、行文体例、官方投稿复核要点和桌拒判据。"
 examples_zh:
   - "这篇代谢组学加小鼠表型的稿子适合投 Cell Metabolism 吗？"
   - "按 Cell Metabolism 的定位帮我调整研究的框架和证据呈现"
+examples_ar:
+  - "استخدم مجلة Cell Metabolism لهذه المهمة"
+  - "ساعدني في تطبيق مجلة Cell Metabolism على مشروعي الحالي"
 ---
 
 # Cell Metabolism (cell-metabolism)

@@ -1,5 +1,6 @@
 ---
 name: "ppopp-topic-selection"
+name_ar: "اختيار موضوع PPoPP"
 description: >-
   Use when deciding whether a parallel/concurrent-computing project belongs at PPoPP or should be routed to PLDI, CGO, POPL, ASPLOS, HPCA, SC, SPAA, or OOPSLA, and when distinguishing PPoPP's "the parallelism is the point" scope from a compiler contribution (CGO/PLDI), a concurrency logic (POPL), or a microarchitecture result (ASPLOS/HPCA).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ppopp
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use ppopp topic selection for this task
   - Help me apply ppopp topic selection to my current project
 name_zh: "PPoPP 选题定位"
+description_ar: "يُستخدم عند تقرير ما إذا كان مشروع الحوسبة المتوازية/المتزامنة ينتمي إلى PPoPP أم ينبغي توجيهه إلى PLDI أو CGO أو POPL أو ASPLOS أو HPCA أو SC أو SPAA أو OOPSLA، وعند التمييز بين نطاق PPoPP المتمثل في \"التوازي هو الهدف\" وبين مساهمة المترجمات (CGO/PLDI) أو منطق التزامن (POPL) أو نتيجة البنية الدقيقة (ASPLOS/HPCA)."
 description_zh: "判断并行或并发计算项目该投 PPoPP，还是转向 PLDI、CGO、POPL、ASPLOS、HPCA、SC、SPAA、OOPSLA，并区分 PPoPP 以并行为核心的范围与编译器、并发逻辑或微架构贡献。"
 examples_zh:
   - "我这个并行算法项目该投 PPoPP 还是 SPAA？"
   - "这篇论文的贡献偏编译器优化，投 PPoPP 还是 CGO 更合适？"
+examples_ar:
+  - "استخدم اختيار موضوع PPoPP لهذه المهمة"
+  - "ساعدني في تطبيق اختيار موضوع PPoPP على مشروعي الحالي"
 ---
 
 # PPoPP Topic Selection

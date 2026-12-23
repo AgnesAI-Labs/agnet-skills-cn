@@ -1,5 +1,6 @@
 ---
 name: "ors-data-analysis"
+name_ar: "تحليل بيانات ORS"
 description: >-
   Use when running and reporting the computational study for an Operations Research (OR) manuscript — benchmark instances, baselines, reproducible experiments, statistical care for stochastic output, and the ORJournal code-and-data reproducibility workflow. Executes and reports the numerical evidence; it does not prove the results (ors-methods) or lay out the exhibits (ors-tables-figures).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ors
   - data
@@ -16,10 +18,14 @@ examples:
   - Use ors data analysis for this task
   - Help me apply ors data analysis to my current project
 name_zh: "《Operations Research》数据分析"
+description_ar: "استخدمه عند تنفيذ الدراسة الحاسوبية والإبلاغ عنها لمخطوطة Operations Research (OR) — حالات معيارية، وخطوط أساس، وتجارب قابلة للتكرار، وعناية إحصائية بالمخرجات العشوائية، وسير عمل إعادة إنتاج الشيفرة والبيانات في ORJournal. ينفّذ الدليل العددي ويبلّغ عنه؛ ولا يبرهن النتائج (ors-methods) ولا يرتّب المعروضات (ors-tables-figures)."
 description_zh: "为《Operations Research》稿件设计并报告计算研究：选用 MIPLIB、TSPLIB 等基准实例和可信基线，控制随机性输出与统计，完成 ORJournal 代码与数据可复现审核所需的提交。"
 examples_zh:
   - "我在做 Operations Research 的计算实验，帮我把基准实例、基线和可复现流程定下来"
   - "帮我整理计算实验的结果和代码数据包，准备 ORJournal 的可复现性审核"
+examples_ar:
+  - "استخدم تحليل بيانات ORS لهذه المهمة"
+  - "ساعدني في تطبيق تحليل بيانات ORS على مشروعي الحالي"
 ---
 
 # Computational Study & Reproducibility (ors-data-analysis)

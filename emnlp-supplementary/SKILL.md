@@ -1,5 +1,6 @@
 ---
 name: "emnlp-supplementary"
+name_ar: "ملحق EMNLP"
 description: >-
   Use when dividing an EMNLP paper between content pages, uncounted Limitations and ethics sections, appendices, and ACL Rolling Review supplementary uploads — deciding what reviewers are owed in the body, what belongs in appendix prompts-and-tables territory, and what ships as anonymous code and data archives.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - emnlp
   - supplementary
@@ -15,10 +17,14 @@ examples:
   - Use emnlp supplementary for this task
   - Help me apply emnlp supplementary to my current project
 name_zh: "EMNLP 补充材料"
+description_ar: "استخدمها عند تقسيم ورقة EMNLP بين صفحات المحتوى، وقسمَي Limitations والأخلاقيات غير المحتسبين، والملاحق، ورفعات ACL Rolling Review التكميلية — تقرير ما يستحق المراجعون رؤيته في المتن، وما ينتمي إلى منطقة المطالبات والجداول في الملحق، وما يُسلّم كأرشيف كود وبيانات مجهول الهوية."
 description_zh: "划分 EMNLP 论文的内容页、不计页数的 Limitations 与伦理章节、附录和 ARR 补充上传：判断哪些评审必须读、哪些属提示词与完整结果表所在的附录区、哪些作为匿名代码和数据压缩包提交。"
 examples_zh:
   - "我的 EMNLP 论文附录塞了太多东西，帮我按 ARR 的四个层次重新分配内容"
   - "这些完整结果表和 prompt 应该放 EMNLP 附录还是 supplementary 上传，帮我分一下"
+examples_ar:
+  - "استخدم ملحق EMNLP لهذه المهمة"
+  - "ساعدني في تطبيق ملحق EMNLP على مشروعي الحالي"
 ---
 
 # EMNLP Supplementary

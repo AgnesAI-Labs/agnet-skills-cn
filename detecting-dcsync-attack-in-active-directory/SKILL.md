@@ -1,5 +1,6 @@
 ---
 name: "detecting-dcsync-attack-in-active-directory"
+name_ar: "كشف هجوم DCSync في Active Directory"
 description: >-
   Detect DCSync attacks (MITRE T1003.006) where adversaries abuse Active Directory replication privileges to extract password hashes, by auditing Event ID 4662 for the DS-Replication-Get-Changes GUIDs and flagging non-domain-controller accounts issuing DsGetNCChanges RPC calls. Use when hunting for credential theft via Mimikatz lsadump::dcsync or Impacket secretsdump, investigating lateral movement with domain admin credentials, or auditing AD replication permissions.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - dcsync
   - attack
@@ -17,10 +19,14 @@ examples:
   - Use detecting dcsync attack in active directory for this task
   - Help me apply detecting dcsync attack in active directory to my current project
 name_zh: "DCSync 攻击检测"
+description_ar: "اكتشف هجمات DCSync (MITRE T1003.006) حيث يسوء الخصوم استخدام امتيازات مزامنة Active Directory لاستخراج تجزئات كلمات المرور، بتدقيق Event ID 4662 بحثًا عن GUIDs الخاصة بـ DS-Replication-Get-Changes، والإشارة إلى الحسابات غير التابعة لمتحكم المجال التي تصدر نداءات RPC من نوع DsGetNCChanges. استخدمها عند البحث عن سرقة بيانات الاعتماد عبر Mimikatz lsadump::dcsync أو Impacket secretsdump، أو التحقيق في الحركة الجانبية ببيانات اعتماد مسؤول المجال، أو تدقيق أذونات مزامنة AD."
 description_zh: "针对滥用 Active Directory 复制权限提取密码哈希的 DCSync 攻击（MITRE T1003.006），审计事件 ID 4662 中的 DS-Replication-Get-Changes GUID，并标记非域控账户发起的 DsGetNCChanges RPC 调用。"
 examples_zh:
   - "审计域控事件日志，找出非域控账户发起的 DCSync 复制请求"
   - "检查有哪些账户被授予了 DS-Replication-Get-Changes 权限"
+examples_ar:
+  - "استخدم كشف هجوم DCSync في Active Directory لهذه المهمة"
+  - "ساعدني في تطبيق كشف هجوم DCSync في Active Directory على مشروعي الحالي"
 ---
 
 # Detecting DCSync Attack in Active Directory

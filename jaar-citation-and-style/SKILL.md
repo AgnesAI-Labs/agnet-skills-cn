@@ -1,5 +1,6 @@
 ---
 name: "jaar-citation-and-style"
+name_ar: "الاستشهاد والأسلوب في JAAR"
 description: >-
   Use when formatting citations and references for a Journal of the American Academy of Religion (JAAR) article. JAAR's distinctive rule is IN-TEXT author-date citations (NOT footnote citations) with an alphabetized year-keyed reference list; footnotes are reserved for substantive points. Handles reference apparatus; it does not write the argument.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jaar
   - citation
@@ -16,10 +18,14 @@ examples:
   - Use jaar citation and style for this task
   - Help me apply jaar citation and style to my current project
 name_zh: "《Journal of the American Academy of Religion》引文与格式"
+description_ar: "يُستخدم عند تنسيق الاستشهادات والمراجع لمقالة في Journal of the American Academy of Religion (JAAR). قاعدة JAAR المميزة هي الاستشهادات داخل النص بطريقة المؤلف-التاريخ (لا حاشية مرجعية) مع قائمة مراجع مرتبة أبجدياً بمفتاح السنة؛ الحواشي مخصصة للنقاط الجوهرية. يتولى جهاز المراجع؛ ولا يكتب الحجة."
 description_zh: "按 JAAR 要求处理引文与参考文献：该刊的标志性规则是正文内作者-年份引用而非脚注引用，参考文献按字母排序、以年份为键，脚注只用于实质性补充；同时处理一手文献、译作等条目的著录形式。"
 examples_zh:
   - "帮我把 JAAR 稿子里的脚注引用全部改成正文内作者-年份格式"
   - "JAAR 的参考文献表怎么排？帮我按作者-年份重新整理一遍"
+examples_ar:
+  - "استخدم الاستشهاد والأسلوب في JAAR لهذه المهمة"
+  - "ساعدني في تطبيق الاستشهاد والأسلوب في JAAR على مشروعي الحالي"
 ---
 
 # Citation & Style (jaar-citation-and-style)

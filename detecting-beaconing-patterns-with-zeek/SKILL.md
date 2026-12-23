@@ -1,5 +1,6 @@
 ---
 name: "detecting-beaconing-patterns-with-zeek"
+name_ar: "كشف أنماط المنارة بـ Zeek"
 description: >-
   'Performs statistical analysis of Zeek conn.log connection intervals to detect C2 beaconing patterns. Uses the ZAT library to load Zeek logs into Pandas DataFrames, calculates inter-arrival time standard deviation, and flags periodic connections with low jitter. Use when hunting for command-and-control callbacks in network data. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - beaconing
   - patterns
@@ -16,10 +18,14 @@ examples:
   - Use detecting beaconing patterns with zeek for this task
   - Help me apply detecting beaconing patterns with zeek to my current project
 name_zh: "Zeek 信标通信检测"
+description_ar: "يجري تحليلًا إحصائيًا لفترات اتصال Zeek conn.log لكشف أنماط منارة C2. يستخدم مكتبة ZAT لتحميل سجلات Zeek في DataFrames في Pandas، ويحسب الانحراف المعياري لزمن الوصول البيني، ويشير إلى الاتصالات الدورية ذات التذبذب المنخفض. استخدمها عند البحث عن نداءات استجابة C2 في بيانات الشبكة."
 description_zh: "用 ZAT 把 Zeek conn.log 加载到 Pandas，统计连接间隔并计算到达时间标准差，标记低抖动、周期性的外连，从而发现 C2 信标回连模式。"
 examples_zh:
   - "用 Zeek conn.log 找出内网主机周期性回连 C2 的信标通信"
   - "分析这份网络连接日志里抖动很低的定时外连"
+examples_ar:
+  - "استخدم كشف أنماط المنارة بـ Zeek لهذه المهمة"
+  - "ساعدني في تطبيق كشف أنماط المنارة بـ Zeek على مشروعي الحالي"
 ---
 
 # Detecting Beaconing Patterns with Zeek

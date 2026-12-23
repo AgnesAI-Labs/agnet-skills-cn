@@ -1,5 +1,6 @@
 ---
 name: "implementing-scim-provisioning-with-okta"
+name_ar: "توفير SCIM مع Okta"
 description: >-
   Implement automated user lifecycle provisioning and deprovisioning using the SCIM 2.0 protocol with Okta as the identity provider. Use when automating account creation, attribute sync, or deactivation across downstream applications through Okta SCIM integration, or when troubleshooting SCIM provisioning failures.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - scim
   - provisioning
@@ -16,10 +18,14 @@ examples:
   - Use implementing scim provisioning with okta for this task
   - Help me apply implementing scim provisioning with okta to my current project
 name_zh: "Okta SCIM 用户生命周期同步"
+description_ar: "ينفذ التوفير وإلغاء التوفير الآليين لدورة حياة المستخدمين باستخدام بروتوكول SCIM 2.0 مع Okta كمزود هوية. يُستخدم عند أتمتة إنشاء الحسابات أو مزامنة السمات أو تعطيلها عبر تطبيقات المصب من خلال تكامل Okta SCIM، أو عند استكشاف أعطال توفير SCIM."
 description_zh: "基于 SCIM 2.0 协议在 Okta 与下游应用之间实现自动化的用户创建、属性同步、停用和组管理，包括编写符合 RFC 7644 的 SCIM API 端点、配置 Okta SCIM 集成以及排查同步失败。"
 examples_zh:
   - "给我们的自研 SaaS 写一个 SCIM 2.0 接口并接入 Okta 做账号开通和停用"
   - "Okta SCIM provisioning 一直报 409 冲突，帮我定位问题"
+examples_ar:
+  - "استخدم توفير SCIM مع Okta لهذه المهمة"
+  - "ساعدني في تطبيق توفير SCIM مع Okta على مشروعي الحالي"
 ---
 
 # Implementing SCIM Provisioning with Okta

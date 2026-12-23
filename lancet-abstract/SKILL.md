@@ -1,5 +1,6 @@
 ---
 name: "lancet-abstract"
+name_ar: "الملخص البنيوي في The Lancet"
 description: >-
   Use to write The Lancet's structured abstract — ≤300 words under the exact headings Background, Methods, Findings, Interpretation, Funding — leading with the clinical question, reporting the primary outcome with effect size and 95% CI, citing the registration number, and naming the funder.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - lancet
   - abstract
@@ -15,10 +17,14 @@ examples:
   - Use lancet abstract for this task
   - Help me apply lancet abstract to my current project
 name_zh: "《The Lancet》结构化摘要"
+description_ar: "استخدم هذه المهارة لكتابة الملخص البنيوي لمجلة The Lancet — بما لا يزيد على 300 كلمة تحت العناوين الدقيقة: Background وMethods وFindings وInterpretation وFunding — مع البدء بالسؤال السريري، والإبلاغ عن النتيجة الأساسية بحجم الأثر وفاصل الثقة 95%، وذكر رقم التسجيل، وتسمية الممول."
 description_zh: "按《The Lancet》要求撰写不超过 300 词的结构化摘要，严格使用 Background、Methods、Findings、Interpretation、Funding 五个标题，以临床问题开篇，报告主要结局的效应量与 95% 置信区间，并写明注册号和资助方。"
 examples_zh:
   - "帮我把这篇柳叶刀论文的摘要改成 300 词以内的五段式结构"
   - "审稿人说我摘要里用了 Results 和 Conclusions，帮我按 Findings 和 Interpretation 重写并补注册号"
+examples_ar:
+  - "استخدم الملخص البنيوي في The Lancet لهذه المهمة"
+  - "ساعدني في تطبيق الملخص البنيوي في The Lancet على مشروعي الحالي"
 ---
 
 # Structured Abstract (lancet-abstract)

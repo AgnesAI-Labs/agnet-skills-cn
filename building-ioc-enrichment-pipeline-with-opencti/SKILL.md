@@ -1,5 +1,6 @@
 ---
 name: "building-ioc-enrichment-pipeline-with-opencti"
+name_ar: "إثراء IOC بـ OpenCTI"
 description: >-
   Build an automated IOC enrichment pipeline on OpenCTI (STIX 2.1 native threat intel platform) using its internal enrichment connectors to pull context from VirusTotal, Shodan, AbuseIPDB, and GreyNoise, correlate indicators with known actors/campaigns, and score them for analyst prioritization. Use when deploying OpenCTI or automating enrichment and confidence scoring of newly ingested indicators.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - ioc
   - enrichment
@@ -17,10 +19,14 @@ examples:
   - Use building ioc enrichment pipeline with opencti for this task
   - Help me apply building ioc enrichment pipeline with opencti to my current project
 name_zh: "OpenCTI IOC 富化流水线"
+description_ar: "بناء خط أنابيب آلي لإثراء IOC على OpenCTI (منصة استخبارات تهديد أصلية لـ STIX 2.1) باستخدام موصّلات الإثراء الداخلية لسحب السياق من VirusTotal وShodan وAbuseIPDB وGreyNoise، وربط المؤشرات بفاعلين/حملات معروفة، وتقييمها لأجل ترتيب أولويات المحلل. تُستخدم عند نشر OpenCTI أو أتمتة الإثراء وتقييم الثقة للمؤشرات المستوعبة حديثًا."
 description_zh: "基于原生支持 STIX 2.1 的 OpenCTI 搭建自动化失陷指标富化流水线，通过内部连接器对接 VirusTotal、Shodan、AbuseIPDB 和 GreyNoise，关联已知攻击者与活动并打分排序。"
 examples_zh:
   - "在 OpenCTI 里给新入库的 IP 和哈希自动调用 VirusTotal、Shodan 富化并打分"
   - "配一套 OpenCTI 连接器流水线，把新指标关联到已知威胁活动并按置信度排序"
+examples_ar:
+  - "استخدم إثراء IOC بـ OpenCTI لهذه المهمة"
+  - "ساعدني في تطبيق إثراء IOC بـ OpenCTI على مشروعي الحالي"
 ---
 # Building IOC Enrichment Pipeline with OpenCTI
 

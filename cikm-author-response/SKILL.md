@@ -1,5 +1,6 @@
 ---
 name: "cikm-author-response"
+name_ar: "رد المؤلف CIKM"
 description: >-
   Use when preparing author-side communication around CIKM reviews — drafting for a response window if a cycle offers one (the 2026 review schedule had none), writing camera-ready revision notes that answer reviewer concerns, handling post-decision chair correspondence, and converting rejection reviews into a resubmission brief.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cikm
   - author
@@ -16,10 +18,14 @@ examples:
   - Use cikm author response for this task
   - Help me apply cikm author response to my current project
 name_zh: "CIKM 作者答复"
+description_ar: "تُستخدم عند إعداد تواصل جانب المؤلف حول مراجعات CIKM — الصياغة لنافذة رد إن وُجدت في دورة (جدول مراجعات 2026 لم يتضمنها)، وكتابة ملاحظات مراجعة camera-ready تجيب قلق المراجعين، والتعامل مع مراسلات الرئيس بعد القرار، وتحويل مراجعات الرفض إلى موجز إعادة إرسال."
 description_zh: "处理 CIKM 审稿后的作者侧沟通：在可能存在的 response 窗口内撰写回复（2026 年无此环节），录用后写 camera-ready 修改说明回应审稿人关切，与程序主席沟通，并把拒稿意见整理成改投稿的 resubmission brief。"
 examples_zh:
   - "CIKM 审稿意见出来了但没有 response 窗口，帮我规划录用了怎么写修改说明"
   - "这篇 CIKM 被拒了，帮我把审稿意见拆解成下一次投稿的 resubmission brief"
+examples_ar:
+  - "استخدم رد المؤلف CIKM لهذه المهمة"
+  - "ساعدني في تطبيق رد المؤلف CIKM على مشروعي الحالي"
 ---
 
 # CIKM Author Response

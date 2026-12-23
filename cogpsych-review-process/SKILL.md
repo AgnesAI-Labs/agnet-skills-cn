@@ -1,5 +1,6 @@
 ---
 name: "cogpsych-review-process"
+name_ar: "فهم عملية المراجعة"
 description: >-
   Use when you need to understand how Cognitive Psychology (Elsevier) evaluates a manuscript — editorial triage for theoretical impact and fit, expert review weighing model rigor, recovery, design, and reproducibility, and the long revision cycles typical of a model-driven journal. Use when stress-testing a paper before submission or interpreting a decision letter. Sets expectations and shapes the paper to survive review; it does not contact editors.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cogpsych
   - review
@@ -16,10 +18,14 @@ examples:
   - Use cogpsych review process for this task
   - Help me apply cogpsych review process to my current project
 name_zh: "《Cognitive Psychology》审稿流程"
+description_ar: "استخدمه عندما تحتاج إلى فهم كيفية تقييم Cognitive Psychology (Elsevier) للمخطوطة — الفرز التحريري للأثر النظري والملاءمة، والمراجعة الخبيرة التي تزن صرامة النموذج والاستعادة والتصميم وقابلية التكرار، ودورات المراجعة الطويلة النموذجية لمجلة قائمة على النماذج. استخدمه عند اختبار ورقة قبل التقديم أو تفسير خطاب القرار. يضع التوقعات ويشكل الورقة لتصمد أمام المراجعة؛ ولا يتواصل مع المحررين."
 description_zh: "解释 Cognitive Psychology 的评审机制：编辑先按理论影响力做分流筛选，外审专家重点看模型设定可识别、实验能否区分解释和可复现性，以及模型驱动期刊常见的长修回周期，帮助投稿前自查和理解决定信。"
 examples_zh:
   - "帮我按 Cognitive Psychology 的审稿标准预判这篇稿子会不会在编辑初筛被拒"
   - "收到 Cognitive Psychology 的决定信，帮我理解外审关注点和下一轮期待"
+examples_ar:
+  - "استخدم فهم عملية المراجعة لهذه المهمة"
+  - "ساعدني في تطبيق فهم عملية المراجعة على مشروعي الحالي"
 ---
 
 # Review Process (cogpsych-review-process)

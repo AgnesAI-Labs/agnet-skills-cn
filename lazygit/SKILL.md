@@ -1,5 +1,6 @@
 ---
 name: lazygit
+name_ar: "lazygit — واجهة Git الطرفية"
 description: >-
   lazygit is a keyboard-driven terminal interface for Git that makes staging
   single lines, interactive rebase, cherry-picking, bisecting and undoing
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - git
   - terminal-ui
@@ -23,11 +25,15 @@ examples:
   - Use lazygit for this task
   - Help me apply lazygit to my current project
 name_zh: "Lazygit 终端界面"
+description_ar: "lazygit واجهة طرفية لـ Git تُدار بلوحة المفاتيح تجعل تجهيز الأسطر الفردية وإعادة الأساس التفاعلية والانتقاء الانتقائي والتقسيم إلى نصفين والتراجع عن الأخطاء مسألة بضع ضغطات مفاتيح. استخدمها عندما يطلب المستخدم تثبيت lazygit أو إعداد config.yml أو إضافة أوامر مخصصة أو تغيير اختصارات المفاتيح أو ضبط delta كعارض للفروقات أو معرفة المفاتيح اللازمة لدمج الالتزامات (squash) أو تعديلها (amend) أو انتقائها (cherry-pick) أو التراجع عنها في lazygit."
 description_zh: >-
   lazygit 是键盘驱动的终端 Git 界面，能快速完成单行暂存、交互式变基、cherry-pick、二分查找和撤销操作；该技能可协助安装、编写 config.yml、添加自定义命令与快捷键，并说明具体按键操作。
 examples_zh:
   - "帮我在 macOS 上安装 lazygit 并配置 delta 作为 diff 渲染器"
   - "lazygit 里想把最近三个提交压缩成一个，该按哪些键？"
+examples_ar:
+  - "استخدم lazygit — واجهة Git الطرفية لهذه المهمة"
+  - "ساعدني في تطبيق lazygit — واجهة Git الطرفية على مشروعي الحالي"
 ---
 
 # lazygit — Terminal UI for everyday and advanced Git

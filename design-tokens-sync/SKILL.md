@@ -1,5 +1,6 @@
 ---
 name: design-tokens-sync
+name_ar: "مزامنة رموز التصميم"
 description: >-
   Audit and sync design tokens between the source of truth (tokens.json, Figma
   variables export) and the code that should consume them (Tailwind config, CSS
@@ -11,6 +12,7 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - design
   - tokens
@@ -19,11 +21,15 @@ examples:
   - Use design tokens sync for this task
   - Help me apply design tokens sync to my current project
 name_zh: "设计令牌同步"
+description_ar: "دقّق رموز التصميم وزامنها بين مصدر الحقيقة (tokens.json، أو تصدير متغيرات Figma) والكود الذي يفترض أن يستهلكها (إعداد Tailwind، أو خصائص CSS المخصصة، أو ملفات السمات). يكتشف الانحراف — القيم المكتوبة يدويًا، والرموز اليتيمة، والنسخ القديمة — ويصلحه في الاتجاه الصحيح."
 description_zh: >-
   审计并同步 design token 的真实来源（tokens.json、Figma 变量导出）与代码消费端（Tailwind 配置、CSS 变量、主题文件）之间的偏差，找出硬编码值、孤立 token 和过期副本并修正。
 examples_zh:
   - "检查一下 tokens.json 和 Tailwind 配置有没有不一致的地方并帮我同步。"
   - "项目里有些颜色写死了，帮我找出偏离设计 token 的地方并统一。"
+examples_ar:
+  - "استخدم مزامنة رموز التصميم لهذه المهمة"
+  - "ساعدني في تطبيق مزامنة رموز التصميم على مشروعي الحالي"
 ---
 
 # Design Tokens Sync

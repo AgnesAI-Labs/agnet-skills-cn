@@ -1,6 +1,8 @@
 ---
 name: azure-messaging-webpubsubservice-py
+name_ar: "Azure Web PubSub Service (Python)"
 name_zh: "Web PubSub Python"
+description_ar: "Azure Web PubSub Service SDK لـ Python. يُستخدم للمراسلة الفورية واتصالات WebSocket وأنماط النشر/الاشتراك. التشغيلات: «azure-messaging-webpubsubservice» و«WebPubSubServiceClient» و«real-time» و«WebSocket» و«pub/sub»."
 description: |-
   Azure Web PubSub Service SDK for Python. Use for real-time messaging, WebSocket connections, and pub/sub patterns.
   Triggers: "azure-messaging-webpubsubservice", "WebPubSubServiceClient", "real-time", "WebSocket", "pub/sub".
@@ -8,12 +10,16 @@ description_zh: "Azure Web PubSub Service Python SDK：大规模实时消息、W
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Broadcast messages to WebSocket clients"
   - "Build pub/sub groups for live updates"
 examples_zh:
   - "给 WebSocket 客户端广播消息"
   - "为实时更新建发布订阅分组"
+examples_ar:
+  - "ابث الرسائل إلى عملاء WebSocket"
+  - "ابنِ مجموعات نشر/اشتراك للتحديثات الحية"
 author: Microsoft
 version: 1.0.0
 tags:

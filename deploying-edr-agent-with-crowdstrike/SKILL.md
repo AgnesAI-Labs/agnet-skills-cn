@@ -1,5 +1,6 @@
 ---
 name: "deploying-edr-agent-with-crowdstrike"
+name_ar: "نشر وكيل CrowdStrike EDR"
 description: >-
   'Deploys and configures CrowdStrike Falcon EDR agents across enterprise endpoints to enable real-time threat detection, behavioral analysis, and automated response. Use when onboarding endpoints to EDR coverage, configuring detection policies, or integrating Falcon telemetry with SIEM platforms. Activates for requests involving CrowdStrike deployment, Falcon sensor installation, EDR policy configuration, or endpoint detection and response. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - edr
   - agent
@@ -16,10 +18,14 @@ examples:
   - Use deploying edr agent with crowdstrike for this task
   - Help me apply deploying edr agent with crowdstrike to my current project
 name_zh: "CrowdStrike EDR 代理部署"
+description_ar: "ينشر وكلاء CrowdStrike Falcon EDR ويُهيّئها عبر نقاط النهاية المؤسسية لتمكين الكشف الفوري عن التهديدات والتحليل السلوكي والاستجابة الآلية. استخدمها عند إدراج نقاط النهاية في تغطية EDR، أو تهيئة سياسات الكشف، أو دمج بيانات Falcon القياسية مع منصات SIEM. يتفعّل للطلبات المتعلقة بنشر CrowdStrike، أو تثبيت Falcon sensor، أو تهيئة سياسة EDR، أو الكشف عن التهديدات والاستجابة على نقاط النهاية."
 description_zh: "在企业终端上部署并配置 CrowdStrike Falcon EDR 代理，开启实时威胁检测、行为分析和自动响应，按终端组配置检测策略，并把 Falcon 遥测接入 Splunk、Elastic、Sentinel 等 SIEM。"
 examples_zh:
   - "帮我通过 Intune 给 Windows 和 macOS 终端批量部署 CrowdStrike Falcon 传感器"
   - "给服务器组配置 Falcon 的预防和检测策略，并把遥测转发到 Splunk"
+examples_ar:
+  - "استخدم نشر وكيل CrowdStrike EDR لهذه المهمة"
+  - "ساعدني في تطبيق نشر وكيل CrowdStrike EDR على مشروعي الحالي"
 ---
 # Deploying EDR Agent with CrowdStrike
 

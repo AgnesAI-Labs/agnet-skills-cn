@@ -1,5 +1,6 @@
 ---
 name: "stoc-camera-ready"
+name_ar: "النسخة النهائية لـ STOC"
 description: >-
   Use when converting a STOC (ACM Symposium on Theory of Computing) acceptance into publishable form — the ACM proceedings version, de-anonymization, rights forms, the CFP-level expectation that the full paper with proofs goes public on arXiv or ECCC by the camera-ready deadline, and TheoryFest talk preparation.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - stoc
   - camera
@@ -16,10 +18,14 @@ examples:
   - Use stoc camera ready for this task
   - Help me apply stoc camera ready to my current project
 name_zh: "STOC 最终版准备"
+description_ar: "استخدمه عند تحويل قبول في STOC (ACM Symposium on Theory of Computing) إلى صيغة قابلة للنشر — نسخة وقائع ACM، وإزالة إخفاء الهوية، ونماذج الحقوق، والتوقع المعلن في CFP بأن الورقة الكاملة بالبراهين تُنشر علنًا على arXiv أو ECCC بحلول موعد النسخة النهائية، والتحضير لحديث TheoryFest."
 description_zh: "把 STOC（ACM 计算理论研讨会）的录用论文转成可出版版本：按 ACM 论文集格式排版、去除匿名、填写版权表，在最终版截止前把含全部证明的全文公开到 arXiv 或 ECCC，并准备 TheoryFest 报告。"
 examples_zh:
   - "STOC 录用了，帮我把 ACM 论文集版本、去匿名和版权表这些定稿事项理清楚"
   - "STOC 最终版要求把完整证明放到 arXiv，我的 arXiv 版本该怎么整理"
+examples_ar:
+  - "استخدم النسخة النهائية لـ STOC لهذه المهمة"
+  - "ساعدني في تطبيق النسخة النهائية لـ STOC على مشروعي الحالي"
 ---
 
 # STOC Camera-Ready

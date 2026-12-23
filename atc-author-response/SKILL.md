@@ -1,5 +1,6 @@
 ---
 name: "atc-author-response"
+name_ar: "رد المؤلفين في ATC"
 description: >-
   Use when writing the ATC (ACM SIGOPS Annual Technical Conference, formerly USENIX ATC) 72-hour author response, the resubmission change summary, or the shepherd's description-of-changes — the response that may only correct factual errors and answer reviewer questions (no new data or promises), the one-page summary of improvements for a previously rejected paper, and the point-by-point revision record a conditional-acceptance shepherd checks before final acceptance.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - atc
   - author
@@ -16,10 +18,14 @@ examples:
   - Use atc author response for this task
   - Help me apply atc author response to my current project
 name_zh: "ATC 作者答复"
+description_ar: "يُستخدم عند كتابة رد المؤلفين خلال 72 ساعة في ATC (ACM SIGOPS Annual Technical Conference، سابقًا USENIX ATC)، أو ملخص تغييرات إعادة التقديم، أو وصف الراعي للتغييرات — الرد الذي يجوز أن يصحح فقط الأخطاء الواقعية ويجيب أسئلة المحكمين (لا بيانات جديدة أو وعود)، وملخص صفحة واحدة للتحسينات لورقة رُفضت سابقًا، وسجل المراجعة نقطة بنقطة الذي يفحصه راعي القبول المشروط قبل القبول النهائي."
 description_zh: "处理 ATC 三种答复写作：72 小时作者答复（仅澄清事实错误、回答审稿问题）、重投稿件的重投变更摘要，以及有条件录用后给 shepherd 的逐项修改说明。"
 examples_zh:
   - "ATC 72 小时 rebuttal 只有时间澄清事实错误，帮我起草回复"
   - "帮我写一页重投变更摘要，说明上次被拒后改了什么"
+examples_ar:
+  - "استخدم رد المؤلفين في ATC لهذه المهمة"
+  - "ساعدني في تطبيق رد المؤلفين في ATC على مشروعي الحالي"
 ---
 
 # ATC Author Response

@@ -1,5 +1,6 @@
 ---
 name: "cre-abstract"
+name_ar: "ملخص CRE"
 description: >-
   Use when drafting or revising the 中文摘要 or 英文 abstract for a 《中国农村经济》(China Rural Economy, CRE) manuscript — the CSSCI 权威三农期刊 run by 中国社会科学院农村发展研究所. 当摘要写成"为乡村振兴提供新视角"式套话、缺核心数据 / 识别策略 / 量化发现、或中英文语义不对齐时使用。Enforces the five-sentence pattern, requires quantified household-survey findings (CHIP / CFPS / CLDS / CRRS), and forbids empty-significance phrases.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cre
   - abstract
@@ -15,10 +17,14 @@ examples:
   - Use cre abstract for this task
   - Help me apply cre abstract to my current project
 name_zh: "《中国农村经济》摘要写作"
+description_ar: "استخدمه عند صياغة أو مراجعة الملخص الصيني 中文摘要 أو الملخص الإنجليزي abstract لمخطوطة في 《中国农村经济》(China Rural Economy, CRE) — مجلة CSSCI المرجعية في قضايا 三农 التي تديرها 中国社会科学院农村发展研究所. استخدمه عندما يُكتب الملخص بعبارات إنشائية مثل «يقدم منظوراً جديداً لتنشيط الريف»، أو يفتقد البيانات الأساسية/استراتيجية التحديد/النتائج الكمية، أو يكون المعنى الصيني والإنجليزي غير متوافق. يفرض نمط الجمل الخمس، ويشترط نتائج مسح أسري مُكمَّمة (CHIP / CFPS / CLDS / CRRS)، ويمنع عبارات الأهمية الفارغة."
 description_zh: "按《中国农村经济》要求起草或改写中英文摘要，采用五句法，写清调查数据（CHIP、CFPS、CLDS、CRRS 等）、识别策略和带方向的量化发现，禁止“为乡村振兴提供新视角”式空话并保证中英文对齐。"
 examples_zh:
   - "我的摘要只写了“对乡村振兴具有重要意义”，按《中国农村经济》五句法帮我重写"
   - "帮我检查这篇三农论文的中英文摘要是否对齐并补上 CFPS 数据来源"
+examples_ar:
+  - "استخدم ملخص CRE لهذه المهمة"
+  - "ساعدني في تطبيق ملخص CRE على مشروعي الحالي"
 ---
 
 # 摘要写作（cre-abstract）

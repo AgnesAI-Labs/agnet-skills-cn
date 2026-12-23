@@ -1,5 +1,6 @@
 ---
 name: "sigir-author-response"
+name_ar: "ردود المؤلفين لـ SIGIR"
 description: >-
   Use when reviews arrive for a SIGIR submission and the authors must decide how to answer — triaging IR-reviewer objections (weak baselines, missing significance tests, collection choice), writing within whatever response mechanism the current SIGIR cycle actually offers, and planning the resubmission path if the answer is no.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - sigir
   - author
@@ -16,10 +18,14 @@ examples:
   - Use sigir author response for this task
   - Help me apply sigir author response to my current project
 name_zh: "ACM SIGIR 审稿回复"
+description_ar: "يُستخدم عند وصول المراجعات إلى مساهمة في SIGIR وحاجة المؤلفين إلى تحديد طريقة الرد — فرز اعتراضات مراجعي استرجاع المعلومات (الخطوط الأساسية الضعيفة، اختبارات الدلالة المفقودة، اختيار المجموعة)، والكتابة ضمن آلية الرد المتاحة فعليًا في الدورة الحالية لـ SIGIR، وتخطيط مسار إعادة التقديم عند الرفض."
 description_zh: "审稿意见到位后决定如何答复 SIGIR 审稿人，对基线不足、缺少显著性检验、测试集选择等 IR 评审异议分诊，在当期提供的答复机制内撰写，并在拒稿时规划重投路径。"
 examples_zh:
   - "SIGIR 审稿人质疑基线太弱和缺少显著性检验，该怎么答复？"
   - "SIGIR 回复窗口很短，帮我分诊审稿意见并起草回复"
+examples_ar:
+  - "استخدم ردود المؤلفين لـ SIGIR لهذه المهمة"
+  - "ساعدني في تطبيق ردود المؤلفين لـ SIGIR على مشروعي الحالي"
 ---
 
 # SIGIR Author Response

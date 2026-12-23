@@ -1,5 +1,6 @@
 ---
 name: braintrust
+name_ar: "Braintrust"
 description: >-
   Braintrust is a hosted platform for evaluating and tracing LLM applications:
   it runs a task over a dataset, scores the outputs, stores each run as an
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - evaluation
   - llm
@@ -24,11 +26,15 @@ examples:
   - Use braintrust for this task
   - Help me apply braintrust to my current project
 name_zh: "Braintrust 评测与追踪"
+description_ar: "Braintrust منصة مستضافة لتقييم تطبيقات LLM وتتبعها: تشغّل مهمة على مجموعة بيانات، وتقيّم المخرجات، وتخزّن كل تشغيل كتجربة، وتسجّل تتبعات الإنتاج. تُستخدم عندما يطلب المستخدم كتابة أو تشغيل تقييم Braintrust، أو تقييم مخرجات LLM بـ autoevals، أو مقارنة إصدارات الموجزات أو النماذج كتجارب، أو تشغيل التقييمات في CI والفشل عند التراجعات، أو تتبع استدعاءات OpenAI أو Anthropic بـ Braintrust، أو إدارة مجموعات بيانات التقييم، أو استخدام bt CLI."
 description_zh: >-
   Braintrust 是托管的大语言模型应用评测与追踪平台，可对数据集运行任务并用 autoevals 打分、将每次运行存为实验以比较提示词或模型版本、记录生产追踪，并支持在 CI 中运行评测，配套 bt CLI 和 TypeScript/Python SDK。
 examples_zh:
   - "用 Braintrust 写一个评测，对比新旧两版提示词在测试集上的得分"
   - "给我们的 Python RAG 服务接入 Braintrust 追踪，并在 CI 里对回归自动报错"
+examples_ar:
+  - "استخدم Braintrust لهذه المهمة"
+  - "ساعدني في تطبيق Braintrust على مشروعي الحالي"
 ---
 
 # Braintrust — AI Evaluation and Observability

@@ -1,5 +1,6 @@
 ---
 name: post-processing
+name_ar: "معالجة مخرجات المحاكاة"
 description: >-
   Extract, analyze, and summarize simulation output data — pull spatial fields
   at specific timesteps, compute time-series trends and detect steady state,
@@ -18,6 +19,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - post
   - processing
@@ -25,11 +27,15 @@ examples:
   - Use post processing for this task
   - Help me apply post processing to my current project
 name_zh: "仿真结果后处理分析"
+description_ar: "استخرج وحلّل ولخّص بيانات مخرجات المحاكاة — اسحب الحقول المكانية عند خطوات زمنية محددة، واحسب اتجاهات السلاسل الزمنية واكشف الحالة المستقرة، واستخرج ملامح الخط عبر المجال، وأنشئ ملخصات وتوزيعات إحصائية، واحسب كميات مشتقة (تدرجات، تدفقات، كسور حجمية، مساحة السطح البيني)، وقارن النتائج مع حلول تحليلية أو بيانات تجريبية، وأنتج تقارير تحليل آلية. استخدمها عند تفسير نتائج محاكاة منتهية، أو فحص حفظ الكتلة أو الطاقة، أو مقارنة تشغيلين أو شبكتين، أو استخراج ملامح السطح البيني من مخرجات طور-الحقل، أو إعداد تحليل بمستوى النشر، حتى لو قال المستخدم فقط «كيف تبدو نتائجي» أو «هل وصلت محاكاتي إلى الحالة المستقرة»."
 description_zh: >-
   对仿真输出数据做提取与分析，按时间步提取空间场、计算时间序列趋势并判断稳态、提取线剖面、统计分布、计算梯度与通量等派生量，并与解析解或实验数据对比生成报告。
 examples_zh:
   - "帮我分析这批仿真结果，看看温度场是否达到稳态并画出时间曲线"
   - "对比两套网格的仿真输出，检查质量守恒并生成分析报告"
+examples_ar:
+  - "استخدم معالجة مخرجات المحاكاة لهذه المهمة"
+  - "ساعدني في تطبيق معالجة مخرجات المحاكاة على مشروعي الحالي"
 ---
 
 # Post-Processing Skill

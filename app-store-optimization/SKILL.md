@@ -1,5 +1,6 @@
 ---
 name: app-store-optimization
+name_ar: "تحسين ظهور التطبيقات (ASO)"
 description: >-
   Use for any App Store or Google Play listing, keyword, ranking or review
   question, before writing metadata. Scores the listing with aso_scorer.py and
@@ -11,6 +12,7 @@ license: MIT
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 tags:
   - app
   - store
@@ -19,11 +21,15 @@ examples:
   - Use app store optimization for this task
   - Help me apply app store optimization to my current project
 name_zh: "应用商店 ASO 优化"
+description_ar: "يُستخدم لأي سؤال عن قائمة App Store أو Google Play أو الكلمات المفتاحية أو الترتيب أو المراجعات، قبل كتابة البيانات الوصفية. يقيّم القائمة بـ aso_scorer.py ويفحص الكلمات المفتاحية والمنافسين وحدود العنوان والعنوان الفرعي والمراجعات بواسطة سكربتات ASO الثمانية الخاصة به."
 description_zh: >-
   为 App Store 和 Google Play 提供关键词研究、元数据优化、竞品分析和评分检查，配套 8 个 ASO 脚本与 aso_scorer.py 评估列表质量。
 examples_zh:
   - "帮我给这款记账 App 做 ASO 关键词研究，并优化标题和副标题"
   - "对比一下我们和竞品的应用商店列表，看看关键词还缺什么"
+examples_ar:
+  - "استخدم تحسين ظهور التطبيقات (ASO) لهذه المهمة"
+  - "ساعدني في تطبيق تحسين ظهور التطبيقات (ASO) على مشروعي الحالي"
 ---
 
 # App Store Optimization (ASO)

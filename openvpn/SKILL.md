@@ -1,5 +1,6 @@
 ---
 name: openvpn
+name_ar: "OpenVPN"
 description: >-
   OpenVPN is an open-source VPN daemon that builds encrypted TLS tunnels for
   remote access and site-to-site links. Use when a user asks to set up a VPN
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - openvpn
   - vpn
@@ -23,11 +25,15 @@ examples:
   - Use openvpn for this task
   - Help me apply openvpn to my current project
 name_zh: "OpenVPN 服务部署"
+description_ar: "OpenVPN خدمة VPN مفتوحة المصدر تبني أنفاق TLS مشفرة للوصول عن بُعد والروابط بين المواقع. استخدمه عندما يطلب المستخدم إعداد خادم VPN، أو إنشاء شهادات العملاء، أو ضبط أنفاق بين المواقع، أو إعداد التوجيه المنفصل، أو إدارة PKI باستخدام EasyRSA، أو تقوية أمان OpenVPN، أو أتمتة تجهيز العملاء، أو ضبط التوجيه وNAT، أو إعداد MFA لـ VPN، أو مراقبة العملاء المتصلين، أو إلغاء عميل، أو استكشاف مشكلات اتصال VPN."
 description_zh: >-
   OpenVPN 是开源的 VPN 守护进程，通过 TLS 加密隧道实现远程访问和站点间互联，覆盖 EasyRSA PKI 搭建、客户端证书管理、分流、站点互联、MFA、吊销与监控。
 examples_zh:
   - "帮我搭建 OpenVPN 服务器，并用 EasyRSA 签发客户端证书"
   - "给现有 OpenVPN 服务加上 TOTP 双因素认证，并吊销一个客户端"
+examples_ar:
+  - "استخدم OpenVPN لهذه المهمة"
+  - "ساعدني في تطبيق OpenVPN على مشروعي الحالي"
 ---
 
 # OpenVPN

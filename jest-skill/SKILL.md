@@ -1,5 +1,6 @@
 ---
 name: jest-skill
+name_ar: "مهارة Jest"
 description: >-
   Generates Jest unit and integration tests in JavaScript or TypeScript. Covers
   mocking, snapshots, async testing, and React component testing. Use when user
@@ -12,6 +13,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - jest
   - skill
@@ -19,11 +21,15 @@ examples:
   - Use jest skill for this task
   - Help me apply jest skill to my current project
 name_zh: "Jest 单元测试生成"
+description_ar: "تولّد اختبارات وحدات وتكامل بـ Jest في JavaScript أو TypeScript. تغطي المحاكاة واللقطات والاختبار غير المتزامن واختبار مكوّنات React. استخدمها عندما يذكر المستخدم «Jest» أو «describe/it/expect» أو «jest.mock» أو «toMatchSnapshot». محفزات: «Jest»، «expect().toBe()»، «jest.mock»، «snapshot test»، «JS test»، «React test»."
 description_zh: >-
   为 JavaScript 或 TypeScript 项目生成 Jest 单元测试和集成测试，覆盖 Mock、快照、异步测试和 React 组件测试。
 examples_zh:
   - "给这个工具函数写 Jest 单元测试并覆盖边界情况"
   - "用 jest.mock 模拟接口，测试这个数据请求模块"
+examples_ar:
+  - "استخدم مهارة Jest لهذه المهمة"
+  - "ساعدني في تطبيق مهارة Jest على مشروعي الحالي"
 ---
 
 # Jest Testing Skill

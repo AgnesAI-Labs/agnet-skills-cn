@@ -1,5 +1,6 @@
 ---
 name: miles-rl-training
+name_ar: "Miles"
 description: >-
   Provides guidance for enterprise-grade RL training using miles, a
   production-ready fork of slime. Use when training large MoE models with
@@ -11,6 +12,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - reinforcement learning
   - moe
@@ -22,11 +24,15 @@ examples:
   - Use miles rl training for this task
   - Help me apply miles rl training to my current project
 name_zh: "Miles 强化学习训练"
+description_ar: "يوفّر إرشادات لتدريب RL على مستوى المؤسسات باستخدام miles، وهو fork جاهز للإنتاج من slime. استخدمه عند تدريب نماذج MoE كبيرة بـ FP8/INT4، أو الحاجة إلى محاذاة التدريب والاستدلال، أو الحاجة إلى RL تخميني لأقصى إنتاجية."
 description_zh: >-
   使用 miles 进行企业级强化学习训练，这是 slime 的生产级分支，支持大规模 MoE 模型的 FP8/INT4 低精度训练、训推对齐和投机式 RL。
 examples_zh:
   - "用 miles 训练 DeepSeek V3 规模 MoE 模型，开启 FP8 低精度"
   - "配置训推一致对齐并启用投机式强化学习提升吞吐"
+examples_ar:
+  - "استخدم Miles لهذه المهمة"
+  - "ساعدني في تطبيق Miles على مشروعي الحالي"
 ---
 
 # miles: Enterprise-Grade RL for Large-Scale Model Training

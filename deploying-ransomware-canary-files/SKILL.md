@@ -1,5 +1,6 @@
 ---
 name: "deploying-ransomware-canary-files"
+name_ar: "كناري برامج الفدية"
 description: >-
   Deploys and monitors ransomware canary files using Python's watchdog library, placing decoy files mimicking high-value targets (financial records, credentials, database exports) where ransomware enumerates first, and alerting via email, Slack, or syslog on any read/modify/rename/delete. Use for early-warning ransomware detection on file servers, NAS, or endpoints, or to supplement EDR where agents can't be deployed.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - ransomware
   - canary
@@ -16,10 +18,14 @@ examples:
   - Use deploying ransomware canary files for this task
   - Help me apply deploying ransomware canary files to my current project
 name_zh: "勒索软件金丝雀文件监控"
+description_ar: "ينشر ملفات الكناري الخاصة ببرامج الفدية ويراقبها باستخدام مكتبة Python watchdog، ويضع ملفات خادعة تحاكي أهدافًا عالية القيمة (سجلات مالية، وبيانات اعتماد، وتصديرات قواعد بيانات) حيث تبدأ برامج الفدية بالتعداد أولًا، وينبّه عبر البريد الإلكتروني أو Slack أو syslog عند أي قراءة/تعديل/إعادة تسمية/حذف. استخدمها للكشف المبكر عن برامج الفدية على خوادم الملفات أو NAS أو نقاط النهاية، أو لاستكمال EDR حيث لا يمكن نشر الوكلاء."
 description_zh: "使用 Python watchdog 库部署和监控勒索软件 canary 文件，在勒索软件常枚举的目录放置仿高价值目标的诱饵文件，对读取、修改、重命名或删除行为发送邮件、Slack 或 syslog 告警。"
 examples_zh:
   - "用 Python watchdog 写个金丝雀文件监控服务，文件被加密时发 Slack 和邮件告警"
   - "在 NAS 共享盘和备份卷里放置像 Passwords.xlsx 这样的诱饵文件并监控访问"
+examples_ar:
+  - "استخدم كناري برامج الفدية لهذه المهمة"
+  - "ساعدني في تطبيق كناري برامج الفدية على مشروعي الحالي"
 ---
 # Deploying Ransomware Canary Files
 

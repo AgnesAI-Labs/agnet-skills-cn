@@ -1,5 +1,6 @@
 ---
 name: browserbase
+name_ar: "Browserbase"
 description: >-
   Browserbase runs managed headless Chromium sessions in the cloud, so browser
   automation, AI agents and scraping jobs need no browser infrastructure of
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - browser-automation
   - cloud-browser
@@ -24,11 +26,15 @@ examples:
   - Use browserbase for this task
   - Help me apply browserbase to my current project
 name_zh: "Browserbase 云端浏览器"
+description_ar: "يشغّل Browserbase جلسات Chromium بلا واجهة مُدارة في السحابة، لذا لا تحتاج أتمتة المتصفح ووكلاء AI ومهام الكشط إلى بنية متصفح خاصة. تُستخدم عندما يطلب أحدهم «run Playwright in the cloud» أو «Browserbase session» أو «headless browsers at scale» أو «scrape with proxies and CAPTCHA solving» أو «persist a login across browser sessions» أو «use Stagehand with Browserbase». تغطي الجلسات والوكلاء (proxies) والسياقات والتشغيل المتوازي والإعادات."
 description_zh: >-
   Browserbase 提供托管的云端无头 Chromium 会话，可通过 REST API 或 Node SDK 创建会话并用 Playwright、Puppeteer、Selenium 驱动，内置代理、验证码识别、会话录制和持久上下文，适用于大规模浏览器自动化和 AI 智能体。
 examples_zh:
   - "帮我在 Browserbase 上开一个云端会话，用 Playwright 抓取会拦截机房 IP 的页面"
   - "怎么在 Browserbase 里持久保存登录上下文，下次直接复用已登录会话"
+examples_ar:
+  - "استخدم Browserbase لهذه المهمة"
+  - "ساعدني في تطبيق Browserbase على مشروعي الحالي"
 ---
 
 # BrowserBase — Cloud Browser Infrastructure for AI Agents

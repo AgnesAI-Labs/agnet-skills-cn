@@ -1,5 +1,6 @@
 ---
 name: "asplos-review-process"
+name_ar: "عملية مراجعة ASPLOS"
 description: >-
   Use when reasoning about how an ASPLOS submission will be judged — the two-page rapid-review screen and what it filters, full double-blind review, the author-response window, the Accept / Major Revision / Reject outcome set, how revisions are re-reviewed as submissions, and where authors actually hold leverage in each stage.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - asplos
   - review
@@ -16,10 +18,14 @@ examples:
   - Use asplos review process for this task
   - Help me apply asplos review process to my current project
 name_zh: "ASPLOS 审稿流程"
+description_ar: "يُستخدم عند التفكير في كيفية الحكم على تقديم ASPLOS — فحص المراجعة السريع المكوّن من صفحتين وما يصفّيه، والمراجعة الكاملة مزدوجة التعمية، ونافذة رد المؤلفين، ومجموعة نتائج القبول/المراجعة الكبرى/الرفض، وكيف تُراجع المراجعات كتقديمات جديدة، وأين يملك المؤلفون نفوذًا فعليًا في كل مرحلة."
 description_zh: "解释 ASPLOS 投稿将如何被评审：只读前两页的快速评审筛选、完整双匿名评审、作者答复窗口、Accept/Major Revision/Reject 结果、修订稿按投稿重新评审，以及作者在各阶段真正能施加影响的地方。"
 examples_zh:
   - "ASPLOS 只读前两页的 rapid review 会筛掉什么，我的引言前两页该怎么写？"
   - "ASPLOS 的 Major Revision 重新评审怎么进行，作者在哪些阶段有影响力？"
+examples_ar:
+  - "استخدم عملية مراجعة ASPLOS لهذه المهمة"
+  - "ساعدني في تطبيق عملية مراجعة ASPLOS على مشروعي الحالي"
 ---
 
 # ASPLOS Review Process

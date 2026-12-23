@@ -1,5 +1,6 @@
 ---
 name: keycloak
+name_ar: "Keycloak لإدارة الهوية"
 description: >-
   Keycloak is an open-source identity and access management server that gives
   applications single sign-on with OAuth 2.0, OpenID Connect and SAML 2.0. Use
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - identity
   - authentication
@@ -23,11 +25,15 @@ examples:
   - Use keycloak for this task
   - Help me apply keycloak to my current project
 name_zh: "Keycloak 身份认证"
+description_ar: "Keycloak خادم مفتوح المصدر لإدارة الهوية والوصول يمنح التطبيقات تسجيل دخول موحّدًا عبر OAuth 2.0 وOpenID Connect وSAML 2.0. استخدمه عندما يطلب المستخدم إعداد Keycloak أو استضافته ذاتيًا، أو إضافة SSO أو تسجيل الدخول عبر الشبكات الاجتماعية، أو إنشاء نطاق (realm) أو عميل، أو ربط LDAP أو Active Directory، أو فرض MFA، أو تسجيل الدخول إلى تطبيق Next.js باستخدام Keycloak، أو إدارة المستخدمين عبر kcadm أو Admin REST API."
 description_zh: >-
   部署和配置开源身份与访问管理服务 Keycloak，实现 OAuth 2.0、OIDC 和 SAML 单点登录，涵盖 Realm、客户端、LDAP 联邦、多因素认证与 Admin API。
 examples_zh:
   - "帮我把 Keycloak 跑起来，建一个 realm 让 Next.js 应用接入 SSO"
   - "给这个 Keycloak 配置 LDAP 联邦和强制 MFA，并写脚本用 Admin API 批量建用户"
+examples_ar:
+  - "استخدم Keycloak لإدارة الهوية لهذه المهمة"
+  - "ساعدني في تطبيق Keycloak لإدارة الهوية على مشروعي الحالي"
 ---
 
 # Keycloak — Open-Source Identity and Access Management

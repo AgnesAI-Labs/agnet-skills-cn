@@ -1,5 +1,6 @@
 ---
 name: "ecta-referee-strategy"
+name_ar: "استراتيجية محكّمي Econometrica"
 description: >-
   Use to red-team an Econometrica manuscript before submission and to anticipate co-editor and referee objections — proof gaps, generality, missing finite-sample evidence, and competing methods. Predicts and pre-empts attacks; it does not draft the response letter after reports arrive (use ecta-rebuttal).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ecta
   - referee
@@ -16,10 +18,14 @@ examples:
   - Use ecta referee strategy for this task
   - Help me apply ecta referee strategy to my current project
 name_zh: "《Econometrica》审稿人策略"
+description_ar: "استخدمها لاختبار مخطوطة Econometrica بفريق أحمر قبل التقديم وتوقّع اعتراضات المحرر المشارك والمحكّمين — ثغرات البراهين، والعمومية، وغياب أدلة العينات المنتهية، والأساليب المنافسة. تتوقع الهجمات وتستبقها؛ ولا تصوغ خطاب الرد بعد وصول التقارير (استخدم ecta-rebuttal)."
 description_zh: "在投 Econometrica 前做红队预演：从副主编和审稿人视角攻击证明缺口、一般性、有限样本证据和竞争方法，提前决定哪些内容放正文、哪些放补充材料以化解质疑。"
 examples_zh:
   - "投稿前帮我挑这篇 Econometrica 稿件的漏洞：证明哪一步最可能被审稿人抓住"
   - "哪些额外证明和模拟该放正文、哪些放补充材料，才能挡住 Econometrica 审稿人的质疑？"
+examples_ar:
+  - "استخدم استراتيجية محكّمي Econometrica لهذه المهمة"
+  - "ساعدني في تطبيق استراتيجية محكّمي Econometrica على مشروعي الحالي"
 ---
 
 # Referee and Co-Editor Strategy (ecta-referee-strategy)

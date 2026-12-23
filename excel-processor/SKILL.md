@@ -1,5 +1,6 @@
 ---
 name: excel-processor
+name_ar: "معالج Excel"
 description: >-
   Read, transform, analyze, and generate Excel and CSV files. Use when a user
   asks to open a spreadsheet, process Excel data, merge CSVs, create pivot
@@ -11,6 +12,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - excel
   - csv
@@ -21,11 +23,15 @@ examples:
   - Use excel processor for this task
   - Help me apply excel processor to my current project
 name_zh: "Excel 表格处理"
+description_ar: "اقرأ ملفات Excel وCSV وحوّلها وحللها وولّدها. يُستخدم عندما يطلب المستخدم فتح جدول بيانات، أو معالجة بيانات Excel، أو دمج ملفات CSV، أو إنشاء جداول محورية، أو تنظيف البيانات، أو التحويل بين Excel وCSV، أو إضافة صيغ، أو تصفية الصفوف، أو توليد تقارير من البيانات الجدولية. يتعامل مع .xlsx و.xls و.csv."
 description_zh: >-
   用 Python 读取、清洗、转换、分析并生成 Excel 与 CSV 文件，支持筛选、聚合、透视表、公式和报表导出，处理 .xlsx、.xls、.csv。
 examples_zh:
   - "帮我清洗 customers.xlsx，按邮箱去重并把电话格式统一"
   - "把这几份月度 CSV 合并，生成按区域汇总的透视表"
+examples_ar:
+  - "استخدم معالج Excel لهذه المهمة"
+  - "ساعدني في تطبيق معالج Excel على مشروعي الحالي"
 ---
 
 # Excel Processor

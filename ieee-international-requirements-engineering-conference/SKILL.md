@@ -1,5 +1,6 @@
 ---
 name: "ieee-international-requirements-engineering-conference"
+name_ar: "مؤتمر RE"
 description: >-
   Use when targeting IEEE International Requirements Engineering Conference (RE) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for requirements engineering.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ieee
   - international
@@ -18,10 +20,14 @@ examples:
   - Use ieee international requirements engineering conference for this task
   - Help me apply ieee international requirements engineering conference to my current project
 name_zh: "IEEE RE 投稿适配"
+description_ar: "استخدمه عند الاستهداف لمؤتمر IEEE International Requirements Engineering Conference (RE) أو عند تحديد ما إذا كانت مخطوطة علوم حاسوب تناسب هذه المنصة. يرمّز ملاءمة المؤتمر وتأطيره ومعيار الأدلة وفحوص دورة التقديم وموقف الرد ومخاطر الرفض المكتبي لهندسة المتطلبات."
 description_zh: "评估需求工程论文是否适合投 IEEE 需求工程国际会议（RE），覆盖需求获取、建模、可追溯性、验证和利益相关者研究，要求有利益相关者、流程或建模方面的实质证据。"
 examples_zh:
   - "我的需求可追溯性论文适合投 RE 会议吗？"
   - "按 RE 的评审标准检查这篇需求建模论文的证据"
+examples_ar:
+  - "استخدم مؤتمر RE لهذه المهمة"
+  - "ساعدني في تطبيق مؤتمر RE على مشروعي الحالي"
 ---
 
 # IEEE International Requirements Engineering Conference (RE)

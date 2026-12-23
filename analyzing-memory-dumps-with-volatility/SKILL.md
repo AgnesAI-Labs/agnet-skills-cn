@@ -1,5 +1,6 @@
 ---
 name: "analyzing-memory-dumps-with-volatility"
+name_ar: "تحليل صور الذاكرة بـ Volatility"
 description: >-
   'Analyzes RAM memory dumps from compromised systems using the Volatility framework to identify malicious processes, injected code, network connections, loaded modules, and extracted credentials. Supports Windows, Linux, and macOS memory forensics. Activates for requests involving memory forensics, RAM analysis, volatile data examination, process injection detection, or memory-resident malware investigation. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - memory
   - dumps
@@ -16,10 +18,14 @@ examples:
   - Use analyzing memory dumps with volatility for this task
   - Help me apply analyzing memory dumps with volatility to my current project
 name_zh: "Volatility 内存转储分析"
+description_ar: "يحلل صور ذاكرة RAM من الأنظمة المخترقة باستخدام إطار Volatility لتحديد العمليات الخبيثة والشيفرة المحقونة واتصالات الشبكة والوحدات المحمّلة وبيانات الاعتماد المستخرجة. يدعم التحليل الجنائي للذاكرة في Windows وLinux وmacOS. يُفعَّل مع الطلبات المتعلقة بالتحليل الجنائي للذاكرة أو تحليل RAM أو فحص البيانات المتطايرة أو كشف حقن العمليات أو التحقيق في برمجيات خبيثة مقيمة في الذاكرة."
 description_zh: "用 Volatility 框架分析失陷系统的 RAM 转储，识别恶意进程、注入代码、网络连接、已加载模块并提取凭据，支持 Windows、Linux 和 macOS 内存取证；适用于文件无落地的内存驻留恶意代码和进程注入调查。"
 examples_zh:
   - "分析这份内存转储，用 Volatility 找出可疑进程和注入的 DLL"
   - "用 Volatility 查一下内存里的网络连接并提取进程中的凭据"
+examples_ar:
+  - "استخدم تحليل صور الذاكرة بـ Volatility لهذه المهمة"
+  - "ساعدني في تطبيق تحليل صور الذاكرة بـ Volatility على مشروعي الحالي"
 ---
 
 # Analyzing Memory Dumps with Volatility

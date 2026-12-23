@@ -1,17 +1,23 @@
 ---
 name: expo-project-structure
+name_ar: "هيكل مشروع Expo"
 name_zh: "Expo 项目结构"
+description_ar: "بنية المجلدات لتطبيق Expo جديد. يُستخدم عند إنشاء مشروع Expo جديد بـ Expo Router أو تخطيطه أو تحديد مكان ملف فيه. للمشاريع الجديدة فقط — لا تُعد هيكلة تطبيق موجود لتطابقه أبدًا."
 description: Folder structure for a new Expo app. Use when scaffolding or laying out a new Expo project with Expo Router, or deciding where a file should live in one. For new projects only — never restructure an existing app to match.
 description_zh: "新 Expo 应用的目录骨架：配合 Expo Router 规划文件夹布局和文件归属。仅用于新建项目，不得为套用骨架而重构既有应用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Scaffold a new Expo app structure"
   - "Where should this file live?"
 examples_zh:
   - "搭一个新 Expo 应用的目录结构"
   - "这个文件该放在哪个目录？"
+examples_ar:
+  - "أنشئ هيكل تطبيق Expo جديد"
+  - "أين يجب أن يوجد هذا الملف؟"
 author: Expo
 version: 1.0.0
 tags:

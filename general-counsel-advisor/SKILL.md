@@ -1,5 +1,6 @@
 ---
 name: general-counsel-advisor
+name_ar: "مستشار الشؤون القانونية"
 description: >-
   Legal review of contracts and term sheets (MSA, SaaS, NDA, DPA, employment),
   IP strategy and regulatory exposure (HIPAA, GDPR, FDA, fintech). Use whenever
@@ -11,6 +12,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - general
   - counsel
@@ -19,11 +21,15 @@ examples:
   - Use general counsel advisor for this task
   - Help me apply general counsel advisor to my current project
 name_zh: "总法律顾问审查顾问"
+description_ar: "مراجعة قانونية للعقود ووثائق الشروط (MSA وSaaS وNDA وDPA والتوظيف)، واستراتيجية الملكية الفكرية والتعرّض التنظيمي (HIPAA وGDPR وFDA والتقنية المالية). يُستخدم كلما سأل المستخدم عما إذا كان عقد ما محفوفًا بالمخاطر أو ما يجب الانتباه إليه في صفقة؛ وليس بديلًا عن محامٍ مرخّص."
 description_zh: >-
   为初创公司创始人和总法律顾问提供合同与条款清单审查、知识产权策略及 HIPAA、GDPR 等监管风险评估，帮助识别陷阱但不可替代执业律师。
 examples_zh:
   - "帮我审一下这份 SaaS 合同，看看责任限制和终止条款有什么风险"
   - "解读这份融资条款清单里的清算优先权和反稀释条款"
+examples_ar:
+  - "استخدم مستشار الشؤون القانونية لهذه المهمة"
+  - "ساعدني في تطبيق مستشار الشؤون القانونية على مشروعي الحالي"
 ---
 
 # General Counsel Advisor

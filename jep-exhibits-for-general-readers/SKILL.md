@@ -1,5 +1,6 @@
 ---
 name: "jep-exhibits-for-general-readers"
+name_ar: "العروض للقراء العامين — JEP"
 description: >-
   Use when designing figures and tables for a Journal of Economic Perspectives (JEP) article aimed at a broad audience — clarity over density, self-explanatory exhibits. Handles exhibit design; defer prose evidence to jep-evidence-without-equations and overall structure to jep-narrative-arc.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jep
   - exhibits
@@ -17,10 +19,14 @@ examples:
   - Use jep exhibits for general readers for this task
   - Help me apply jep exhibits for general readers to my current project
 name_zh: "《Journal of Economic Perspectives》大众图表"
+description_ar: "استخدمها عند تصميم أشكال وجداول لمقالة Journal of Economic Perspectives (JEP) موجهة لجمهور واسع — الوضوح فوق الكثافة، وعروض تفسر نفسها. تتولى تصميم العروض؛ وأرجئ أدلة النص إلى jep-evidence-without-equations والبنية العامة إلى jep-narrative-arc."
 description_zh: "《Journal of Economic Perspectives》的图表要面向广泛读者且一目了然：一张图只讲一个论点、图注自足、不用系数表和显著性星号，而是直观展示核心思想。"
 examples_zh:
   - "这张表是从论文里直接搬的回归表，帮我改成 JEP 读者看得懂的图"
   - "帮我把这些图精简，只保留真正推动文章论点的那几张"
+examples_ar:
+  - "استخدم العروض للقراء العامين — JEP لهذه المهمة"
+  - "ساعدني في تطبيق العروض للقراء العامين — JEP على مشروعي الحالي"
 ---
 
 # Exhibits for General Readers (jep-exhibits-for-general-readers)

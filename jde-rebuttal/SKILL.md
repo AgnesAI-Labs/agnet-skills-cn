@@ -1,5 +1,6 @@
 ---
 name: "jde-rebuttal"
+name_ar: "الرد على المحكمين — JDE"
 description: >-
   Use when responding to a Journal of Development Economics (JDE) decision — drafting the response letter and revision plan for a single-anonymized R&R, including the short-paper track's limited-revision structure. Strategy for the response; it does not rewrite the manuscript.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jde
   - rebuttal
@@ -15,10 +17,14 @@ examples:
   - Use jde rebuttal for this task
   - Help me apply jde rebuttal to my current project
 name_zh: "《Journal of Development Economics》审稿回复"
+description_ar: "استخدمها عند الرد على قرار Journal of Development Economics (JDE) — صياغة خطاب الرد وخطة المراجعة لـ R&R أحادي التعمية، بما في ذلك بنية المراجعة المحدودة في مسار الأوراق القصيرة. استراتيجية للرد؛ ولا تعيد كتابة المخطوطة."
 description_zh: "回应 Journal of Development Economics 决定信的策略：为单匿名返修起草回复信与修改计划，并应对短论文通道只有有限修回轮次的结构限制；只给策略，不改写正文。"
 examples_zh:
   - "收到 JDE 的返修，某个审稿人要求补一个大规模田野实验，帮我评估怎么回复和取舍"
   - "我投的是 Journal of Development Economics 的短论文，只有一轮修回该怎么规划回复信？"
+examples_ar:
+  - "استخدم الرد على المحكمين — JDE لهذه المهمة"
+  - "ساعدني في تطبيق الرد على المحكمين — JDE على مشروعي الحالي"
 ---
 
 # Rebuttal & R&R Strategy (jde-rebuttal)

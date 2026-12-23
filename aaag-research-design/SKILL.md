@@ -1,5 +1,6 @@
 ---
 name: "aaag-research-design"
+name_ar: "تصميم البحث AAAG"
 description: >-
   Use when defending the research design of an Annals of the American Association of Geographers manuscript — spatial/quantitative analysis and GIScience, remote-sensing and physical-environmental methods, qualitative human-geography inference, or nature-society mixed methods. The Annals judges each tradition on its own terms. Strengthens the design; it does not write code.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - aaag
   - research
@@ -16,10 +18,14 @@ examples:
   - Use aaag research design for this task
   - Help me apply aaag research design to my current project
 name_zh: "《Annals of the American Association of Geographers》研究设计"
+description_ar: "يُستخدم عند الدفاع عن تصميم البحث لمخطوطة Annals of the American Association of Geographers — التحليل المكاني/الكمي وعلم المعلومات الجغرافية، وطرق الاستشعار عن بعد والبيئة الفيزيائية، والاستدلال النوعي في الجغرافيا البشرية، أو المنهج المختلط بين الطبيعة والمجتمع. تحكم Annals على كل تقليد بمقاييسه الخاصة. يقوّي التصميم؛ ولا يكتب الشيفرة."
 description_zh: "为《Annals of the American Association of Geographers》稿件辩护研究设计，按空间/定量与 GIScience、遥感与自然地理、人文地理定性推断、自然与社会混合方法分别给出标准。重点处理空间依赖、MAUP、投影与验证等设计问题，帮助回应审稿人对识别与测量的质疑。"
 examples_zh:
   - "审稿人质疑我的网格尺度会受 MAUP 影响，帮我补强研究设计的论证"
   - "我的遥感研究设计该怎么说明独立验证样本和投影选择？"
+examples_ar:
+  - "استخدم تصميم البحث AAAG لهذه المهمة"
+  - "ساعدني في تطبيق تصميم البحث AAAG على مشروعي الحالي"
 ---
 
 # Research Design (aaag-research-design)

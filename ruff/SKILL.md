@@ -1,5 +1,6 @@
 ---
 name: ruff
+name_ar: "Ruff لفحص وتنسيق Python"
 description: >-
   Lint and format Python with Ruff. Use when a user asks to set up Python
   linting, replace flake8/black/isort, configure code quality rules, or speed up
@@ -10,6 +11,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - ruff
   - linting
@@ -20,11 +22,15 @@ examples:
   - Use ruff for this task
   - Help me apply ruff to my current project
 name_zh: "Ruff 代码检查与格式化"
+description_ar: "يفحص وينسّق Python باستخدام Ruff. يُستخدم عندما يطلب مستخدم إعداد فحص Python، أو استبدال flake8/black/isort، أو ضبط قواعد جودة الكود، أو تسريع تنسيق كود Python."
 description_zh: >-
   Ruff 是用 Rust 编写的极速 Python 代码检查与格式化工具，可替代 flake8、black、isort 等工具，支持规则配置、pre-commit 钩子和 CI 集成。
 examples_zh:
   - "把项目里的 flake8、isort 和 black 全部换成 Ruff"
   - "给这个老项目配置 Ruff 并开启自动修复和 pre-commit"
+examples_ar:
+  - "استخدم Ruff لفحص وتنسيق Python لهذه المهمة"
+  - "ساعدني في تطبيق Ruff لفحص وتنسيق Python على مشروعي الحالي"
 ---
 
 # Ruff

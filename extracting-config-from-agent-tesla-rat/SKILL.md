@@ -1,5 +1,6 @@
 ---
 name: "extracting-config-from-agent-tesla-rat"
+name_ar: "استخراج التكوين من Agent Tesla"
 description: >-
   Extracts embedded configuration from Agent Tesla RAT samples, including SMTP/FTP/Telegram exfiltration credentials, keylogger settings, and C2 endpoints, via .NET decompilation and memory analysis. Use when analyzing a suspected or confirmed Agent Tesla sample and you need to recover its exfiltration channel and C2 configuration for threat intelligence or incident response.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - config
   - agent
@@ -17,10 +19,14 @@ examples:
   - Use extracting config from agent tesla rat for this task
   - Help me apply extracting config from agent tesla rat to my current project
 name_zh: "Agent Tesla 木马配置提取"
+description_ar: "يستخرج التكوين المضمّن من عينات Agent Tesla RAT، بما فيه بيانات اعتماد تسريب SMTP/FTP/Telegram وإعدادات مسجل ضغطات المفاتيح ونقاط C2، عبر إزالة تجميع .NET وتحليل الذاكرة. يُستخدم عند تحليل عينة Agent Tesla مشتبه بها أو مؤكدة وتحتاج إلى استعادة قناة التسريب وتكوين C2 لاستخبارات التهديدات أو الاستجابة للحوادث."
 description_zh: "从 Agent Tesla RAT 样本中提取内嵌配置，包括 SMTP/FTP/Telegram 外传凭据、键盘记录设置与 C2 地址，通过 dnSpy/ILSpy 的 .NET 反编译和内存分析还原其外传通道。"
 examples_zh:
   - "分析这个疑似 Agent Tesla 的 .NET 样本，用 dnSpy 找到配置解密函数并提取 SMTP 和 C2"
   - "这个样本做了字符串加密，帮我提取 Agent Tesla 的 Telegram Bot 外传配置"
+examples_ar:
+  - "استخدم استخراج التكوين من Agent Tesla لهذه المهمة"
+  - "ساعدني في تطبيق استخراج التكوين من Agent Tesla على مشروعي الحالي"
 ---
 # Extracting Config from Agent Tesla RAT
 

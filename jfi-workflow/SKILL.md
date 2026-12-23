@@ -1,5 +1,6 @@
 ---
 name: "jfi-workflow"
+name_ar: "سير العمل — JFI"
 description: >-
   Use when routing a Journal of Financial Intermediation (JFI) manuscript through its lifecycle — given where you are in the banking/intermediation paper pipeline, it names the next jfi-* skill to invoke and separates the theory-led path from the empirics-led path. It coordinates; it does not draft content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jfi
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use jfi workflow for this task
   - Help me apply jfi workflow to my current project
 name_zh: "《Journal of Financial Intermediation》项目流程"
+description_ar: "استخدمها عند توجيه مخطوطة Journal of Financial Intermediation (JFI) عبر دورة حياتها — بناءً على موقعك في مسار ورقة العمل المصرفي/الوساطة، تسمي مهارة jfi-* التالية التي تستدعيها وتفصل المسار المقود بالنظرية عن المسار المقود بالتجريبيات. تنسّق؛ ولا تصوغ المحتوى."
 description_zh: "导航《Journal of Financial Intermediation》（JFI）稿件的生命周期：根据你在银行与中介论文流程中的位置推荐下一个 jfi-* 技能，并区分理论主导和实证主导两条路径。"
 examples_zh:
   - "准备写一篇投 JFI 的文章，该从哪一步开始？"
   - "我在做 JFI 的稿子，理论路径和实证路径的下一步分别是什么？"
+examples_ar:
+  - "استخدم سير العمل — JFI لهذه المهمة"
+  - "ساعدني في تطبيق سير العمل — JFI على مشروعي الحالي"
 ---
 
 # JFI Workflow Router (jfi-workflow)

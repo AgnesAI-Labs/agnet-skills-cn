@@ -1,5 +1,6 @@
 ---
 name: "performing-physical-intrusion-assessment"
+name_ar: "تقييم الاقتحام المادي"
 description: >-
   Conduct authorized physical penetration testing against facilities, server rooms, and restricted areas using tailgating, RFID badge cloning, lock bypassing, rogue network device deployment, and security-guard procedure testing. Use as part of a full-scope red team engagement to evaluate physical security controls and their path to network access, always under signed client authorization.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - physical
   - intrusion
@@ -16,10 +18,14 @@ examples:
   - Use performing physical intrusion assessment for this task
   - Help me apply performing physical intrusion assessment to my current project
 name_zh: "物理入侵评估"
+description_ar: "أجرِ اختبار اختراق مادي مصرّح به للمرافق وغرف الخوادم والمناطق المقيّدة باستخدام التطفّل الخلفي واستنساخ شارات RFID وتجاوز الأقفال ونشر أجهزة شبكة غير مصرّح بها واختبار إجراءات حراس الأمن. استخدمه كجزء من مهمة فريق أحمر شامل النطاق لتقييم ضوابط الأمن المادي ومسارها إلى الوصول للشبكة، دائمًا بموجب تفويض موقّع من العميل."
 description_zh: "在签署授权的红队项目中评估设施、机房和限制区域的物理安全控制，尝试尾随进入、克隆 RFID 门禁卡、绕过门锁、部署 rogue 网络设备并检验保安处置流程。"
 examples_zh:
   - "这次全范围红队演练包含物理入侵，帮我制定尾随进入和克隆门禁卡的测试计划"
   - "测试办公楼的物理安防，看看能不能绕过门禁进入机房并接入网络"
+examples_ar:
+  - "استخدم تقييم الاقتحام المادي لهذه المهمة"
+  - "ساعدني في تطبيق تقييم الاقتحام المادي على مشروعي الحالي"
 ---
 
 # Performing Physical Intrusion Assessment

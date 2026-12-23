@@ -1,5 +1,6 @@
 ---
 name: "popl-submission"
+name_ar: "تقديم أوراق POPL"
 description: >-
   Use when preparing a POPL submission for the single July HotCRP deadline — auditing the 25-pages-of-text acmsmall cap, summary-rejection format rules, full double-blind hygiene for theory papers with public proof repositories, dual-submission exposure, and the final-days upload order before the AoE cutoff.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - popl
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use popl submission for this task
   - Help me apply popl submission to my current project
 name_zh: "POPL 投稿检查"
+description_ar: "استخدمها عند تحضير تقديم POPL للموعد الوحيد في يوليو على HotCRP — تدقيق حد 25 صفحة نصية بصيغة acmsmall، وقواعد صيغة الرفض الملخص، والنظافة الكاملة مزدوجة التعمية للأوراق النظرية ذات مستودعات البرهان العامة، والتعرض للتقديم المزدوج، وترتيب الرفع في الأيام الأخيرة قبل موعد AoE."
 description_zh: "为 POPL 唯一的 7 月 HotCRP 截稿做投稿审计：检查 acmsmall 25 页正文上限、格式不合即直接退回的规则、含公开证明仓库的理论论文如何保持全双盲、重复投稿风险，以及 AoE 截止前的上传顺序。"
 examples_zh:
   - "明天是 POPL 截稿，帮我检查 25 页正文和匿名要求"
   - "我的 POPL 投稿附了公开的 Coq 仓库，怎么处理才不泄露身份？"
+examples_ar:
+  - "استخدم تقديم أوراق POPL لهذه المهمة"
+  - "ساعدني في تطبيق تقديم أوراق POPL على مشروعي الحالي"
 ---
 
 # POPL Submission

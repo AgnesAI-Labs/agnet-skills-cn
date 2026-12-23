@@ -1,5 +1,6 @@
 ---
 name: "administrative-science-quarterly"
+name_ar: "Administrative Science Quarterly"
 description: >-
   Use when targeting Administrative Science Quarterly (ASQ) or deciding whether an organization theory / sociology-of-organizations manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - administrative
   - science
@@ -16,10 +18,14 @@ examples:
   - Use administrative science quarterly for this task
   - Help me apply administrative science quarterly to my current project
 name_zh: "《Administrative Science Quarterly》期刊匹配"
+description_ar: "يُستخدم عند استهداف Administrative Science Quarterly (ASQ) أو تقرير مدى ملاءمة مخطوطة نظرية منظمات / سوسيولوجيا المنظمات لهذا المحفل. يضبط ملاءمة المجلة، والتأطير، وعتبة الطريقة والأدلة، والأسلوب الداخلي، وإعادة فحص التقديم الرسمي، ومحددات الرفض السريع."
 description_zh: "判断组织理论与社会学类稿件是否适合 Administrative Science Quarterly（ASQ）：该刊看重对组织作为社会系统的重大理论贡献，偏重概念性和高工艺水准的定性或定量研究，而非增量假设微调或应用型结果。"
 examples_zh:
   - "我的组织社会学民族志研究适合投 ASQ 吗？"
   - "ASQ 对理论贡献的要求和我这篇管理学期刊稿件有什么不同？"
+examples_ar:
+  - "استخدم Administrative Science Quarterly لهذه المهمة"
+  - "ساعدني في تطبيق Administrative Science Quarterly على مشروعي الحالي"
 ---
 
 # Administrative Science Quarterly (administrative-science-quarterly)

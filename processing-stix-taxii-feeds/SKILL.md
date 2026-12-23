@@ -1,5 +1,6 @@
 ---
 name: "processing-stix-taxii-feeds"
+name_ar: "معالجة تدفقات STIX/TAXII"
 description: >-
   'Processes STIX 2.1 threat intelligence bundles delivered via TAXII 2.1 servers, normalizing objects into platform-native schemas and routing them to appropriate consuming systems. Use when onboarding new TAXII collection endpoints, automating bi-directional intelligence sharing with ISACs, or building pipeline validation for malformed STIX bundles. Activates for requests involving OASIS STIX, TAXII server configuration, MISP TAXII, or Cortex XSOAR feed integrations. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - processing
   - stix
@@ -17,10 +19,14 @@ examples:
   - Use processing stix taxii feeds for this task
   - Help me apply processing stix taxii feeds to my current project
 name_zh: "STIX/TAXII 情报源处理"
+description_ar: "يعالج حزم استخبارات التهديدات STIX 2.1 المُسلّمة عبر خوادم TAXII 2.1، ويوحّد الكائنات إلى مخططات المنصة الأصلية ويوجّهها إلى أنظمة الاستهلاك المناسبة. يُستخدم عند إدماج نقاط نهاية مجموعات TAXII الجديدة، أو أتمتة تبادل الاستخبارات ثنائي الاتجاه مع ISAC. ينشط للطلبات المتعلقة بـ OASIS STIX أو إعداد خادم TAXII أو MISP TAXII أو تكامل تدفقات Cortex XSOAR."
 description_zh: "通过 taxii2client 和 stix2 处理 TAXII 2.1 服务器下发的 STIX 2.1 威胁情报 bundle，校验对象结构、归一化为 MISP/OpenCTI 等消费系统格式，并自动投递给 SIEM 或 TIP。"
 examples_zh:
   - "帮我把 CISA AIS 的 TAXII 2.1 情报源接入进来并解析成 STIX 对象"
   - "写个脚本校验这批 STIX bundle 是否符合 2.1 规范并导入 MISP"
+examples_ar:
+  - "استخدم معالجة تدفقات STIX/TAXII لهذه المهمة"
+  - "ساعدني في تطبيق معالجة تدفقات STIX/TAXII على مشروعي الحالي"
 ---
 # Processing STIX/TAXII Feeds
 

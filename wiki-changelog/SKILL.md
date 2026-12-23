@@ -1,17 +1,23 @@
 ---
 name: wiki-changelog
+name_ar: "سجل تغييرات الويكي"
 name_zh: "Git 变更日志生成"
+description_ar: "يحلل سجل commit في Git ويولّد سجلات تغييرات منظمة مصنفة حسب نوع التغيير. يُستخدم عندما يسأل المستخدم عن التغييرات الأخيرة، أو يريد سجل تغييرات، أو يحتاج إلى فهم ما تغيّر في المستودع."
 description: Analyzes git commit history and generates structured changelogs categorized by change type. Use when the user asks about recent changes, wants a changelog, or needs to understand what changed in the repository.
 description_zh: "分析 git 提交历史生成按变更类型分类的结构化 changelog：先确定源仓库上下文再生成。要回顾仓库最近改了什么时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Generate a changelog from our commits"
   - "What changed in the last release?"
 examples_zh:
   - "根据提交历史生成 changelog"
   - "看看上个版本都改了什么"
+examples_ar:
+  - "ولّد سجل تغييرات من الـ commits الخاصة بنا"
+  - "ما الذي تغيّر في الإصدار الأخير؟"
 author: Microsoft
 version: 1.0.0
 tags:

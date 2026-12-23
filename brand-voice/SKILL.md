@@ -1,17 +1,23 @@
 ---
 name: brand-voice
+name_ar: "صوت العلامة التجارية"
 name_zh: "品牌语气画像"
+description_ar: "يبني ملف تعريف لأسلوب الكتابة مستمدًا من منشورات ومقالات وملاحظات إطلاق ووثائق ونصوص موقع حقيقية، ثم يعيد استخدام ذلك الملف عبر سير عمل المحتوى والتواصل الخارجي والتواصل الاجتماعي. تُستخدم عندما يريد المستخدم اتساقًا في الصوت دون أنماط الكتابة AI العامة."
 description: Build a source-derived writing style profile from real posts, essays, launch notes, docs, or site copy, then reuse that profile across content, outreach, and social workflows. Use when the user wants voice consistency without generic AI writing tropes.
 description_zh: "从真实帖子、文章、发布说明、文档或站点文案构建源自素材的写作风格画像，并复用到内容、外联与社媒工作流中，避免通用 AI 腔。想要语气统一的内容输出时使用。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 examples:
   - "Build a voice profile from our best posts"
   - "Keep our outreach on-brand"
 examples_zh:
   - "从我们最好的文章里提炼语气画像"
   - "让外联文案保持品牌语气"
+examples_ar:
+  - "ابنِ ملف صوت من أفضل منشوراتنا"
+  - "أبقِ تواصلنا الخارجي متسقًا مع العلامة"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

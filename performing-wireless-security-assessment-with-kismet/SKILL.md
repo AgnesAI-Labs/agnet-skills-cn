@@ -1,5 +1,6 @@
 ---
 name: "performing-wireless-security-assessment-with-kismet"
+name_ar: "تقييم الأمان اللاسلكي بـ Kismet"
 description: >-
   Conduct wireless network security assessments using Kismet to detect rogue access points, hidden SSIDs, weak encryption, and unauthorized clients through passive RF monitoring.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - wireless
   - security
@@ -17,10 +19,14 @@ examples:
   - Use performing wireless security assessment with kismet for this task
   - Help me apply performing wireless security assessment with kismet to my current project
 name_zh: "Kismet 无线安全评估"
+description_ar: "أجرِ تقييمات أمنية للشبكات اللاسلكية باستخدام Kismet لاكتشاف نقاط الوصول المزيفة وSSIDs المخفية والتشفير الضعيف والعملاء غير المصرّح بهم عبر مراقبة RF السلبية."
 description_zh: "用 Kismet 以被动监听模式采集原始 802.11 帧，在不发送任何数据包的情况下发现流氓接入点、隐藏 SSID、弱加密和未授权客户端，适合隐蔽的无线安全体检与 WIDS 检测。"
 examples_zh:
   - "用 Kismet 在只监听模式扫一圈办公室，看有没有隐藏 SSID 和流氓 AP"
   - "帮我分析 Kismet 的抓包结果，找出用弱加密的接入点和可疑客户端"
+examples_ar:
+  - "استخدم تقييم الأمان اللاسلكي بـ Kismet لهذه المهمة"
+  - "ساعدني في تطبيق تقييم الأمان اللاسلكي بـ Kismet على مشروعي الحالي"
 ---
 
 # Performing Wireless Security Assessment with Kismet

@@ -1,5 +1,6 @@
 ---
 name: slurm-job-script-generator
+name_ar: "مولّد سكربتات مهام SLURM"
 description: >-
   Generate correct, copy-pasteable SLURM sbatch job scripts and sanity-check HPC
   resource requests — configure nodes, MPI tasks, OpenMP threads, memory
@@ -16,6 +17,7 @@ license: Apache-2.0
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - slurm
   - job
@@ -25,11 +27,15 @@ examples:
   - Use slurm job script generator for this task
   - Help me apply slurm job script generator to my current project
 name_zh: "SLURM 作业脚本生成器"
+description_ar: "أنشئ سكربتات مهام SLURM sbatch صحيحة قابلة للنسخ واللصق، وتحقّق من طلبات موارد HPC — اضبط العُقد ومهام MPI وخيوط OpenMP والذاكرة (لكل عقدة أو لكل نواة) وGPU ووقت التشغيل والأقسام والوحدات ومتغيرات البيئة، مع اكتشاف تلقائي للتوجيهات المتعارضة والإفراط في التخصيص. استخدمه عند إعداد سكربت إرسال SLURM، أو الاختيار بين MPI الخالص وتخطيط MPI+OpenMP الهجين، أو توحيد توجيهات #SBATCH في الفريق، أو تشخيص سبب فشل إطلاق المهمة أو قتلها، أو إعداد مهام محاكاة مسرّعة بـ GPU، حتى لو قال المستخدم فقط \"أحتاج إلى تشغيل هذا على العنقود\" أو \"مهمتي تُقتل باستمرار\"."
 description_zh: >-
   为 HPC 集群生成可直接提交的 SLURM sbatch 作业脚本，配置节点、MPI 任务、OpenMP 线程、内存、GPU、时限和分区，并自动检测指令冲突与资源超配。
 examples_zh:
   - "帮我写一个提交到 GPU 分区的 SLURM 作业脚本，申请 2 块 GPU 和 64G 内存"
   - "我的混合 MPI 加 OpenMP 作业总是启动就挂，看看 sbatch 指令哪里冲突了"
+examples_ar:
+  - "استخدم مولّد سكربتات مهام SLURM لهذه المهمة"
+  - "ساعدني في تطبيق مولّد سكربتات مهام SLURM على مشروعي الحالي"
 ---
 
 # SLURM Job Script Generator

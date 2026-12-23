@@ -1,5 +1,6 @@
 ---
 name: deepchem
+name_ar: "DeepChem للكيمياء"
 description: >-
   Builds molecular property prediction and MoleculeNet workflows with DeepChem,
   including SMILES featurization, scaffold or grouped holdouts, masked labels,
@@ -12,17 +13,22 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - deepchem
 examples:
   - Use deepchem for this task
   - Help me apply deepchem to my current project
 name_zh: "DeepChem 分子性质预测"
+description_ar: "يبني توقّع خصائص الجزيئات وسير عمل MoleculeNet باستخدام DeepChem، بما في ذلك تمثيل SMILES، والفصل الهيكلي أو المجمّع، والتسميات المقنّعة، ونماذج الرسوم البيانية، ونقل المشفرات المدرّبة مسبقًا بشكل صريح. يُستخدم لـ ADMET والسمية والذوبان والتعلم الآلي الكيميائي عندما تكون هناك حاجة إلى عقود بيانات/نماذج DeepChem والتحقق العلمي."
 description_zh: >-
   基于 DeepChem 构建分子性质预测和 MoleculeNet 工作流，涵盖 SMILES 特征化、支架或分组留出、掩码标签、图模型和预训练编码器迁移，适用于 ADMET、毒性、溶解度等化学机器学习任务。
 examples_zh:
   - "用 DeepChem 搭一个预测分子水溶性的流程，注意按支架划分数据集。"
   - "帮我检查这个 MoleculeNet 任务的掩码标签和验证方式是否规范。"
+examples_ar:
+  - "استخدم DeepChem للكيمياء لهذه المهمة"
+  - "ساعدني في تطبيق DeepChem للكيمياء على مشروعي الحالي"
 ---
 
 # DeepChem

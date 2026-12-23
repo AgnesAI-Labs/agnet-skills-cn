@@ -6,7 +6,19 @@
   "description_zh": "把一个题目真正查透：通过 Exa 连接器从多个角度检索，持续跟进相关新闻，最后把结论写成带链接的 Notion 文档，而不是散在对话里。",
   "version": "1.0.0",
   "category": "research",
-  "tags": ["research", "news", "notion"],
-  "skills": ["deep-research", "news-monitor", "notion-research-documentation"],
-  "connectors": ["exa"]
+  "tags": [
+    "research",
+    "news",
+    "notion"
+  ],
+  "skills": [
+    "deep-research",
+    "news-monitor",
+    "notion-research-documentation"
+  ],
+  "connectors": [
+    "exa"
+  ],
+  "name_ar": "البحث العميق",
+  "description_ar": "ادرس موضوعًا دراسة معمّقة: ابحث من زوايا متعددة عبر موصل Exa، وتابع الأخبار المتعلقة به باستمرار، واكتب النتائج في صفحة Notion مرتبطة بدلًا من سجل محادثة."
 }

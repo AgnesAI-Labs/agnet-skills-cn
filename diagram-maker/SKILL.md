@@ -1,17 +1,23 @@
 ---
 name: diagram-maker
+name_ar: "صانع المخططات"
 name_zh: "图表生成"
+description_ar: "أنشئ مخططات SVG/HTML أو Excalidraw للمفاهيم والهندسة والتدفقات والسبورات."
 description: Create SVG/HTML or Excalidraw diagrams for concepts, architecture, flows, and whiteboards.
 description_zh: "为概念、架构、流程和白板创建 SVG/HTML 或 Excalidraw 图表：教学概念用 clean-svg，软件/云/基建拓扑用 architecture-svg。需要把想法画成图时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 examples:
   - "Draw the system architecture as SVG"
   - "Make an Excalidraw diagram of this flow"
 examples_zh:
   - "把系统架构画成 SVG 图"
   - "用 Excalidraw 画一下这个流程"
+examples_ar:
+  - "ارسم هندسة النظام بصيغة SVG"
+  - "أنشئ مخطط Excalidraw لهذا التدفق"
 author: OpenClaw
 version: 1.0.0
 tags:

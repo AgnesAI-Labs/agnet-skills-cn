@@ -1,5 +1,6 @@
 ---
 name: "rof-identification-strategy"
+name_ar: "استراتيجية التحديد لـ RoF"
 description: >-
   Use when the credibility core of a Review of Finance (RoF) manuscript is the bottleneck — causal identification for empirical finance (DID, IV, RDD, event study, natural experiments) OR assumptions, results, and proof exposition for theoretical finance. Stress-tests the design or model to the top-three-finance-journal standard.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - rof
   - identification
@@ -16,10 +18,14 @@ examples:
   - Use rof identification strategy for this task
   - Help me apply rof identification strategy to my current project
 name_zh: "《Review of Finance》识别策略"
+description_ar: "استخدمه عندما يكون جوهر المصداقية في مخطوطة Review of Finance (RoF) عنق الزجاجة — التحديد السببي للتمويل التجريبي (DID وIV وRDD ودراسة الأحداث والتجارب الطبيعية) أو الافتراضات والنتائج وعرض البرهان للتمويل النظري. يختبر التصميم أو النموذج بمعيار أفضل ثلاث دوريات تمويل."
 description_zh: "压力测试《Review of Finance》（RoF）稿件的可信度核心：实证金融的 DID、IV、RDD、事件研究或自然实验等因果识别，或理论金融的假设、推导与证明表述，按金融前三刊标准把关。"
 examples_zh:
   - "我的 RoF 稿件交错 DID 没用新估计量，帮我检查识别有没有问题"
   - "这篇理论金融论文的假设和证明被说不够严谨，帮我压力测试"
+examples_ar:
+  - "استخدم استراتيجية التحديد لـ RoF لهذه المهمة"
+  - "ساعدني في تطبيق استراتيجية التحديد لـ RoF على مشروعي الحالي"
 ---
 
 # Identification & Theory Strategy (rof-identification-strategy)

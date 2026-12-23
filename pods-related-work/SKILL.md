@@ -1,5 +1,6 @@
 ---
 name: "pods-related-work"
+name_ar: "الأعمال ذات الصلة PODS"
 description: >-
   Use when positioning an ACM PODS submission against the database-theory literature across PODS, ICDT, LICS, and the journals (TODS, LMCS, JACM, VLDBJ), writing delta-first contrast that compares results rather than cataloging citations, keeping self-citations double-anonymous, and handling concurrent, arXiv-preprint, and prior-version overlap.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - pods
   - related
@@ -16,10 +18,14 @@ examples:
   - Use pods related work for this task
   - Help me apply pods related work to my current project
 name_zh: "PODS 相关工作"
+description_ar: "يُستخدم عند تحديد موقع تقديم ACM PODS إزاء أدبيات نظرية قواعد البيانات عبر PODS وICDT وLICS والمجلات (TODS وLMCS وJACM وVLDBJ)، وكتابة تباين يبدأ بالفرق يقارن النتائج بدلاً من فهرسة الاستشهادات، وإبقاء الاستشهادات الذاتية مجهولة مزدوجاً، والتعامل مع التداخل المتزامن ومسودات arXiv والنسخ السابقة."
 description_zh: "将 ACM PODS 投稿放在 PODS、ICDT、LICS 及 TODS、LMCS、JACM、VLDBJ 等数据库理论文献中定位：写结果对比式的差异而非文献目录，保持双盲自引，并处理并发工作、arXiv 预印本和旧版本重叠。"
 examples_zh:
   - "帮我按结论差异重写 PODS 相关工作，而不是罗列引用"
   - "有篇 arXiv 预印本和我结论几乎一样，PODS 投稿该怎么处理和引用？"
+examples_ar:
+  - "استخدم الأعمال ذات الصلة PODS لهذه المهمة"
+  - "ساعدني في تطبيق الأعمال ذات الصلة PODS على مشروعي الحالي"
 ---
 
 # PODS Related Work

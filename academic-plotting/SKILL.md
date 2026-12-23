@@ -1,5 +1,6 @@
 ---
 name: academic-plotting
+name_ar: "رسم الأشكال الأكاديمية"
 description: >-
   Generates publication-quality figures for ML papers from research context.
   Given a paper section or description, extracts system components and
@@ -12,6 +13,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - academic writing
   - visualization
@@ -23,11 +25,15 @@ examples:
   - Use academic plotting for this task
   - Help me apply academic plotting to my current project
 name_zh: "学术论文绘图"
+description_ar: "ينتج أشكالًا بجودة النشر لأوراق التعلم الآلي من سياق البحث. عند إعطائه قسمًا من الورقة أو وصفًا، يستخرج مكوّنات النظام وعلاقاتها لتوليد مخططات المعمارية عبر Gemini. وعند إعطائه نتائج تجارب أو بيانات، يختار نوع المخطط تلقائيًا ويولّد أشكالًا قائمة على البيانات عبر matplotlib/seaborn. يُستخدم عند إنشاء أي شكل لورقة مؤتمر."
 description_zh: >-
   为机器学习论文生成出版级图表，根据论文段落或描述提取系统组件与关系并用 Gemini 绘制架构图，或根据实验数据自动选择图表类型并用 matplotlib/seaborn 生成数据图。适用于会议论文插图制作。
 examples_zh:
   - "根据这段方法描述，画一张模型整体架构图用于论文插图"
   - "把这些消融实验数据做成适合 NeurIPS 排版的折线图"
+examples_ar:
+  - "استخدم رسم الأشكال الأكاديمية لهذه المهمة"
+  - "ساعدني في تطبيق رسم الأشكال الأكاديمية على مشروعي الحالي"
 ---
 
 # Academic Plotting for ML Papers

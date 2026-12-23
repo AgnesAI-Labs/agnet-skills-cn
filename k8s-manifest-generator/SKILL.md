@@ -1,5 +1,6 @@
 ---
 name: k8s-manifest-generator
+name_ar: "مولّد بيانات Kubernetes الوصفية"
 description: >-
   Create production-ready Kubernetes manifests for Deployments, Services,
   ConfigMaps, and Secrets following best practices and security standards. Use
@@ -11,6 +12,7 @@ license: MIT
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - k8s
   - manifest
@@ -19,11 +21,15 @@ examples:
   - Use k8s manifest generator for this task
   - Help me apply k8s manifest generator to my current project
 name_zh: "Kubernetes 清单生成"
+description_ar: "ينشئ بيانات Kubernetes الوصفية (manifests) جاهزة للإنتاج لـ Deployments وServices وConfigMaps وSecrets وفق أفضل الممارسات ومعايير الأمان. استخدمه عند توليد بيانات YAML الوصفية لـ Kubernetes، أو إنشاء موارد K8s، أو تنفيذ تهيئات Kubernetes بمستوى الإنتاج."
 description_zh: >-
   按云原生最佳实践生成生产级 Kubernetes YAML 清单，覆盖 Deployment、Service、ConfigMap、Secret 和 PVC，包含资源限制、健康检查与命名规范。
 examples_zh:
   - "帮我写一份带健康检查和资源限制的 Deployment 加 Service 清单"
   - "给这个应用生成 ConfigMap 和 Secret，并配好 PersistentVolumeClaim"
+examples_ar:
+  - "استخدم مولّد بيانات Kubernetes الوصفية لهذه المهمة"
+  - "ساعدني في تطبيق مولّد بيانات Kubernetes الوصفية على مشروعي الحالي"
 ---
 
 # Kubernetes Manifest Generator

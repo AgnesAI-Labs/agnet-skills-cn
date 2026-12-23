@@ -1,5 +1,6 @@
 ---
 name: "jim-workflow"
+name_ar: "سير العمل — JIM"
 description: >-
   Use when starting or unblocking a Journal of International Marketing (JIM) manuscript and you need to pick the right jim-* sub-skill for the current stage, from first idea through the response letter. It routes to the specialist skills; it does not do their work.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jim
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use jim workflow for this task
   - Help me apply jim workflow to my current project
 name_zh: "《Journal of International Marketing》项目流程"
+description_ar: "استخدمها عند بدء مخطوطة Journal of International Marketing (JIM) أو إزالة عوائقها وعليك اختيار مهارة jim-* الفرعية الصحيحة للمرحلة الحالية، من الفكرة الأولى حتى خطاب الرد. توجّه إلى المهارات المتخصصة؛ ولا تؤدي عملها."
 description_zh: "JIM 稿件起步或卡壳时的路由：从最初构想到回复信，根据当前阶段选出应使用的 jim-* 子技能，不替代各专项技能的工作。"
 examples_zh:
   - "我刚有个国际营销的点子，想投 JIM，该从哪个 jim 技能开始"
   - "JIM 稿件的文献和理论都写完了，帮我确定接下来用哪个技能"
+examples_ar:
+  - "استخدم سير العمل — JIM لهذه المهمة"
+  - "ساعدني في تطبيق سير العمل — JIM على مشروعي الحالي"
 ---
 
 # JIM Workflow Router (jim-workflow)

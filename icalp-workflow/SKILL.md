@@ -1,5 +1,6 @@
 ---
 name: "icalp-workflow"
+name_ar: "سير عمل ICALP"
 description: >-
   Use when planning an ICALP (EATCS) campaign backward from its February deadline (or, for Track B since ICALP 2027, the earlier September round), through abstract registration, the anonymous submission, the Track B rebuttal window, notification, and the LIPIcs camera-ready and presentation, and when coordinating a full-version (arXiv/ECCC) release alongside the anonymous submission.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - icalp
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use icalp workflow for this task
   - Help me apply icalp workflow to my current project
 name_zh: "ICALP 项目流程"
+description_ar: "استخدمه عند تخطيط حملة ICALP (EATCS) عكسيًا من موعد فبراير (أو، لـ Track B منذ ICALP 2027، من جولة سبتمبر الأبكر)، عبر تسجيل الملخص والتقديم المجهول ونافذة رد Track B والإشعار ونسخة LIPIcs النهائية والعرض، وعند تنسيق إصدار نسخة كاملة (arXiv/ECCC) إلى جانب التقديم المجهول."
 description_zh: "为 ICALP 投稿做倒排规划：从二月截止（Track B 自 ICALP 2027 起有更早的九月轮次）回溯摘要注册、匿名投稿、Track B 审稿回复、通知、LIPIcs 最终版和报告，并协调匿名投稿与 arXiv/ECCC 全版本发布的时间。"
 examples_zh:
   - "我准备投明年的 ICALP，帮我从摘要注册到 LIPIcs camera-ready 倒排时间表"
   - "ICALP Track B 九月轮次和二月轮次怎么选，arXiv 全版本什么时候挂出来合适？"
+examples_ar:
+  - "استخدم سير عمل ICALP لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل ICALP على مشروعي الحالي"
 ---
 
 # ICALP Workflow

@@ -1,5 +1,6 @@
 ---
 name: "percom-supplementary"
+name_ar: "ملاحق PerCom"
 description: >-
   Use when deciding what belongs in an IEEE PerCom paper body versus its dataset/artifact and any appendix, covering the tight IEEEtran 9+1 page budget, the rule that decision-critical evidence stays inside the reviewed pages, double-blind supplementary material, and how to split a human-subjects sensing paper between body and dataset.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - percom
   - supplementary
@@ -15,10 +17,14 @@ examples:
   - Use percom supplementary for this task
   - Help me apply percom supplementary to my current project
 name_zh: "IEEE PerCom 补充材料"
+description_ar: "استخدمه عند تحديد ما ينتمي إلى متن ورقة IEEE PerCom مقابل مجموعة بياناتها/مادتها الأثرية وأي ملحق، مع تغطية ميزانية صفحات IEEEtran 9+1 الضيقة، وقاعدة أن الأدلة الحاسمة للقرار تبقى داخل الصفحات المراجَعة، ومواد تكميلية مزدوجة التعمية، وكيفية تقسيم ورقة استشعار البشر بين المتن ومجموعة البيانات."
 description_zh: "安排 IEEE PerCom 哪些内容放正文、哪些进数据集或附录：在紧凑的 IEEEtran 9+1 页预算下，确保决定录用的证据留在评审页内，补充材料保持双盲，并合理拆分人类被试传感论文的正文与数据集。"
 examples_zh:
   - "PerCom 只有 9 页正文，帮我把哪些实验移到补充材料做个取舍"
   - "帮我检查补充材料有没有破坏双盲，以及决定录用证据是否都在正文里"
+examples_ar:
+  - "استخدم ملاحق PerCom لهذه المهمة"
+  - "ساعدني في تطبيق ملاحق PerCom على مشروعي الحالي"
 ---
 
 # PerCom Supplementary

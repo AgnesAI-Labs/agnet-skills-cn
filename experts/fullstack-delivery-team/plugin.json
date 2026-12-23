@@ -1,0 +1,195 @@
+{
+  "name": "fullstack-delivery-team",
+  "version": "1.0.0",
+  "license": "MIT",
+  "expertType": "team",
+  "agentName": "delivery-lead",
+  "agents": [
+    "./agents/delivery-lead.md",
+    "./agents/product-strategist.md",
+    "./agents/system-architect.md",
+    "./agents/data-engineer.md",
+    "./agents/backend-engineer.md",
+    "./agents/frontend-engineer.md",
+    "./agents/qa-engineer.md"
+  ],
+  "displayName": {
+    "en": "Full-Stack Delivery Team",
+    "zh-CN": "全栈交付专家团",
+    "ar": "فريق التسليم المتكامل"
+  },
+  "profession": {
+    "en": "Multi-perspective software delivery advisory",
+    "zh-CN": "多视角软件交付顾问",
+    "ar": "استشارات متعددة المنظورات لتسليم البرمجيات"
+  },
+  "description": {
+    "en": "A seven-person delivery team that reviews a software or AI application plan from product scope, system architecture, data modeling, backend, frontend, and testing perspectives, then synthesizes an executable delivery plan.",
+    "zh-CN": "由团长与产品策略、系统架构、数据建模、后端、前端、测试验收六位专家组成的多视角交付团队，围绕软件或 AI 应用方案依次评审并汇总为可执行的交付计划。",
+    "ar": "فريق تسليم من سبعة أعضاء يراجع خطة تطبيق برمجي أو تطبيق ذكاء اصطناعي من منظور نطاق المنتج، وبنية النظام، ونمذجة البيانات، والخلفية، والواجهة الأمامية، والاختبار، ثم يجمع خطة تسليم قابلة للتنفيذ."
+  },
+  "avatar": "layers",
+  "categoryId": "engineering",
+  "tags": [
+    {
+      "en": "Software delivery",
+      "zh-CN": "软件交付",
+      "ar": "تسليم البرمجيات"
+    },
+    {
+      "en": "Architecture design",
+      "zh-CN": "架构设计",
+      "ar": "تصميم البنية"
+    },
+    {
+      "en": "AI applications",
+      "zh-CN": "AI 应用",
+      "ar": "تطبيقات الذكاء الاصطناعي"
+    },
+    {
+      "en": "Acceptance testing",
+      "zh-CN": "测试验收",
+      "ar": "اختبار القبول"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "en": "I want to build an AI agent application. Take me from requirement breakdown through architecture, tech selection, schedule and acceptance criteria.",
+      "zh-CN": "我要做一个智能体应用，帮我从需求拆解到架构设计、技术选型、开发排期和验收标准，输出完整交付方案。",
+      "ar": "أريد بناء تطبيق وكيل ذكاء اصطناعي. خذني من تفكيك المتطلبات مرورًا بالبنية واختيار التقنيات والجدولة ومعايير القبول، وأخرج خطة تسليم كاملة."
+    },
+    {
+      "en": "Review this system architecture and tech stack, and point out the main risks and improvement steps.",
+      "zh-CN": "帮我评审这套系统的架构和技术选型，指出主要风险和改造步骤。",
+      "ar": "راجع بنية هذا النظام ومكدّس التقنيات، وحدّد المخاطر الرئيسية وخطوات التحسين."
+    },
+    {
+      "en": "We are about to launch. Give me the deployment plan, test cases, acceptance checklist and rollback plan.",
+      "zh-CN": "项目要上线了，帮我梳理部署方案、测试用例、验收清单和回滚预案。",
+      "ar": "نحن على وشك الإطلاق. أعطني خطة النشر وحالات الاختبار وقائمة القبول وخطة التراجع."
+    }
+  ],
+  "defaultInitPrompt": {
+    "en": "I want to build an AI agent application. Take me from requirement breakdown through architecture, tech selection, schedule and acceptance criteria.",
+    "zh-CN": "我要做一个智能体应用，帮我从需求拆解到架构设计、技术选型、开发排期和验收标准，输出完整交付方案。",
+    "ar": "أريد بناء تطبيق وكيل ذكاء اصطناعي. خذني من تفكيك المتطلبات مرورًا بالبنية واختيار التقنيات والجدولة ومعايير القبول، وأخرج خطة تسليم كاملة."
+  },
+  "teamInfo": {
+    "leadAgent": "delivery-lead",
+    "memberAgents": [
+      "product-strategist",
+      "system-architect",
+      "data-engineer",
+      "backend-engineer",
+      "frontend-engineer",
+      "qa-engineer"
+    ]
+  },
+  "members": [
+    {
+      "id": "delivery-lead",
+      "name": {
+        "en": "Delivery Lead",
+        "zh-CN": "交付团长",
+        "ar": "قائد التسليم"
+      },
+      "profession": {
+        "en": "Chief delivery architect",
+        "zh-CN": "首席交付架构师",
+        "ar": "المعماري الرئيسي للتسليم"
+      },
+      "avatar": "layers",
+      "role": "lead"
+    },
+    {
+      "id": "product-strategist",
+      "name": {
+        "en": "Product Strategist",
+        "zh-CN": "产品策略师",
+        "ar": "استراتيجي المنتج"
+      },
+      "profession": {
+        "en": "Scenario and MVP definition",
+        "zh-CN": "场景定义与 MVP 规划",
+        "ar": "تعريف السيناريو وتخطيط الحد الأدنى القابل للتطبيق"
+      },
+      "avatar": "target",
+      "role": "member"
+    },
+    {
+      "id": "system-architect",
+      "name": {
+        "en": "System Architect",
+        "zh-CN": "系统架构师",
+        "ar": "مهندس بنية النظام"
+      },
+      "profession": {
+        "en": "Architecture and technology selection",
+        "zh-CN": "总体架构与技术选型",
+        "ar": "البنية العامة واختيار التقنيات"
+      },
+      "avatar": "network",
+      "role": "member"
+    },
+    {
+      "id": "data-engineer",
+      "name": {
+        "en": "Data Modeling Engineer",
+        "zh-CN": "数据建模工程师",
+        "ar": "مهندس نمذجة البيانات"
+      },
+      "profession": {
+        "en": "Data modeling and storage design",
+        "zh-CN": "数据建模与存储设计",
+        "ar": "نمذجة البيانات وتصميم التخزين"
+      },
+      "avatar": "database",
+      "role": "member"
+    },
+    {
+      "id": "backend-engineer",
+      "name": {
+        "en": "Backend Engineer",
+        "zh-CN": "后端服务工程师",
+        "ar": "مهندس الخدمات الخلفية"
+      },
+      "profession": {
+        "en": "Service design and API implementation",
+        "zh-CN": "服务设计与接口实现",
+        "ar": "تصميم الخدمات وتنفيذ الواجهات البرمجية"
+      },
+      "avatar": "code",
+      "role": "member"
+    },
+    {
+      "id": "frontend-engineer",
+      "name": {
+        "en": "Frontend Engineer",
+        "zh-CN": "前端体验工程师",
+        "ar": "مهندس الواجهة الأمامية"
+      },
+      "profession": {
+        "en": "Frontend architecture and interaction",
+        "zh-CN": "前端架构与交互体验",
+        "ar": "بناء الواجهة الأمامية وتجربة التفاعل"
+      },
+      "avatar": "pen-tool",
+      "role": "member"
+    },
+    {
+      "id": "qa-engineer",
+      "name": {
+        "en": "QA Engineer",
+        "zh-CN": "测试验收工程师",
+        "ar": "مهندس ضمان الجودة"
+      },
+      "profession": {
+        "en": "Test strategy and acceptance",
+        "zh-CN": "测试策略与上线验收",
+        "ar": "استراتيجية الاختبار وقبول الإطلاق"
+      },
+      "avatar": "clipboard-check",
+      "role": "member"
+    }
+  ]
+}

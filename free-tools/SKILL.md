@@ -1,17 +1,23 @@
 ---
 name: free-tools
+name_ar: "الأدوات المجانية"
 name_zh: "免费工具营销"
+description_ar: "عندما يريد المستخدم تخطيط أو بناء أداة مجانية للتسويق، أو يسأل عما إذا كانت فكرة أداة تستحق البناء أو أيها يختار: الآلات الحاسبة، والمقيّمات، والمولّدات، والأدوات التفاعلية الأخرى للعملاء المحتملين وتحسين محركات البحث والروابط. للحوامل القابلة للتنزيل، انظر lead-magnets."
 description: "When the user wants to plan or build a free tool as marketing, or asks whether a tool idea is worth building or which one to pick: calculators, graders, generators, and other interactive tools for leads, SEO, and links. For downloadable lead magnets, see lead-magnets."
 description_zh: "规划以工程换营销的免费工具：计算器、评分器、生成器等互动工具，用于获取线索、SEO 和外链，并评估工具创意值不值得做。想做获客工具时使用。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 examples:
   - "Would a pricing calculator bring leads?"
   - "Which free tool should we build first?"
 examples_zh:
   - "做一个报价计算器能带来线索吗？"
   - "我们该先做哪个免费工具？"
+examples_ar:
+  - "هل تجلب حاسبة التسعير عملاء محتملين؟"
+  - "أي أداة مجانية يجب أن نبنيها أولًا؟"
 author: Corey Haines
 version: 2.0.6
 tags:

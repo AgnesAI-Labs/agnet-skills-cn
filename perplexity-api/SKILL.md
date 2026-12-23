@@ -1,5 +1,6 @@
 ---
 name: perplexity-api
+name_ar: "Perplexity API"
 description: >-
   Perplexity API gives LLM answers grounded in live web search, with cited
   sources. Use when you need up-to-date information in AI responses, research
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - perplexity
   - web-search
@@ -22,11 +24,15 @@ examples:
   - Use perplexity api for this task
   - Help me apply perplexity api to my current project
 name_zh: "Perplexity API 联网问答"
+description_ar: "يمنح Perplexity API إجابات LLM مستندة إلى بحث ويب حي مع مصادر مستشهد بها. استخدمه عندما تحتاج إلى معلومات محدّثة في استجابات AI، أو مساعدي بحث، أو التحقق من الحقائق، أو تغطية الأحداث الجارية، أو أي مهمة تتطلب معرفة تتجاوز حد تدريب LLM. يعيد مصادر مستشهد بها إلى جانب الإجابات."
 description_zh: >-
   调用 Perplexity API 获得基于实时联网搜索并附带引用来源的大语言模型回答。适用于需要最新信息的 AI 响应、研究助手、事实核查、时事报道等超出模型训练截止时间的任务。
 examples_zh:
   - "用 Perplexity API 写一个带引用来源的研究助手"
   - "调用 Perplexity 搜索今天的行业新闻并返回来源链接"
+examples_ar:
+  - "استخدم Perplexity API لهذه المهمة"
+  - "ساعدني في تطبيق Perplexity API على مشروعي الحالي"
 ---
 
 # Perplexity API

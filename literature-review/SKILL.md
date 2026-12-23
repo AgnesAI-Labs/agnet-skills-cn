@@ -1,5 +1,6 @@
 ---
 name: literature-review
+name_ar: "مراجعة الأدبيات"
 description: >-
   Conducts systematic, scoping, and narrative literature reviews using PubMed,
   arXiv, bioRxiv, Semantic Scholar, and other appropriate sources. Use for
@@ -13,6 +14,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - literature
   - review
@@ -20,11 +22,15 @@ examples:
   - Use literature review for this task
   - Help me apply literature review to my current project
 name_zh: "科研文献综述"
+description_ar: "يجري مراجعات أدبيات منهجية واستطلاعية وسردية باستخدام PubMed وarXiv وbioRxiv وSemantic Scholar ومصادر مناسبة أخرى. استخدمه لتوليف الأبحاث والبحث القابل للتكرار في الأدبيات وفحص العناوين والتحقق من الاستشهادات وإعداد مراجعات Markdown وPDF. يتتبع تغطية البحث والسجلات مقابل الدراسات وحدود الأدلة؛ يدعم تخطيط التحليل التلوي لكنه لا يوفر محرك تحليل تلوي."
 description_zh: >-
   基于 PubMed、arXiv、bioRxiv、Semantic Scholar 等数据库开展系统综述、范围综述和叙述性综述，支持可复现检索、筛选、引文核查和 Markdown/PDF 报告撰写，并记录检索覆盖范围与证据局限。
 examples_zh:
   - "帮我做一个关于大模型辅助诊断的系统综述，按 PRISMA 流程筛选文献"
   - "检索近五年关于肠道菌群与抑郁的研究，核实引用并整理成综述报告"
+examples_ar:
+  - "استخدم مراجعة الأدبيات لهذه المهمة"
+  - "ساعدني في تطبيق مراجعة الأدبيات على مشروعي الحالي"
 ---
 
 # Literature Review

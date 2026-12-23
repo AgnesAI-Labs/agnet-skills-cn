@@ -1,5 +1,6 @@
 ---
 name: "kdd-writing-style"
+name_ar: "أسلوب الكتابة في KDD"
 description: >-
   Use when revising a KDD paper into the venue's register, where the first page names a data regime, a mechanism, and scale evidence, efficiency adjectives trace to design decisions, and two-column sigconf pages punish sprawl. Covers Research vs ADS voice, dataset-size discipline, assertive contribution bullets, and 8-page compression.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - kdd
   - style
@@ -15,10 +17,14 @@ examples:
   - Use kdd writing style for this task
   - Help me apply kdd writing style to my current project
 name_zh: "KDD 写作风格"
+description_ar: "استخدمها عند مراجعة ورقة KDD لتناسب أسلوب المنتدى، حيث تسمي الصفحة الأولى نظام البيانات والآلية وأدلة الحجم، وتُربط صفات الكفاءة بقرارات التصميم، وتعاقب صفحات sigconf ذات العمودين التوسع المفرط. تغطي نبرة Research مقابل ADS، وانضباط حجم مجموعة البيانات، ونقاط المساهمة الحازمة، وضغط الورقة إلى 8 صفحات."
 description_zh: "把 KDD 稿件改成该会议的表达风格，要求首页就交代数据形态、机制与规模证据，每个效率形容词都对应设计决策，双栏 sigconf 排版下控制篇幅，涵盖 Research 与 ADS 的语气差异、数据集规模写法、贡献要点和 8 页压缩。"
 examples_zh:
   - "帮我按 KDD 风格重写引言，把数据规模和机制放在第一页"
   - "帮我压缩这篇 KDD 论文到 8 页并改写贡献列表"
+examples_ar:
+  - "استخدم أسلوب الكتابة في KDD لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب الكتابة في KDD على مشروعي الحالي"
 ---
 
 # KDD Writing Style

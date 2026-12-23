@@ -1,5 +1,6 @@
 ---
 name: leaflet
+name_ar: "الخرائط التفاعلية مع Leaflet"
 description: >-
   Builds interactive maps with Leaflet.js, the open-source JavaScript library
   that shows tile maps with markers, popups and vector shapes. Use when a user
@@ -11,6 +12,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - maps
   - open-source
@@ -21,11 +23,15 @@ examples:
   - Use leaflet for this task
   - Help me apply leaflet to my current project
 name_zh: "Leaflet 交互地图"
+description_ar: "يبني خرائط تفاعلية باستخدام Leaflet.js، مكتبة JavaScript مفتوحة المصدر تعرض خرائط البلاطات مع العلامات والنوافذ المنبثقة والأشكال المتجهة. استخدم هذه المهارة عندما يطلب المستخدم إنشاء تطبيقات قائمة على الخرائط أو إضافة علامات ونوافذ منبثقة أو رسم أشكال أو التعامل مع تحديد الموقع الجغرافي أو دمج طبقات البلاطات في تطبيقات الويب."
 description_zh: >-
   使用开源 JavaScript 库 Leaflet.js 构建交互式地图，支持瓦片图层、标记、弹窗、矢量图形、GeoJSON 和地理定位，可在普通网页、React（react-leaflet）和 Next.js 应用中集成。
 examples_zh:
   - "在纯 HTML 页面里用 Leaflet 标出我们五个办公室的位置和弹窗介绍"
   - "用 react-leaflet 做一个地图，点击就能落标记并带定位到我当前位置的按钮"
+examples_ar:
+  - "استخدم الخرائط التفاعلية مع Leaflet لهذه المهمة"
+  - "ساعدني في تطبيق الخرائط التفاعلية مع Leaflet على مشروعي الحالي"
 ---
 
 # Leaflet — Lightweight Open-Source Maps

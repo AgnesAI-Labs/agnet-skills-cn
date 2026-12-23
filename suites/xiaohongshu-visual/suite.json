@@ -6,7 +6,17 @@
   "description_zh": "从图片规划到文案一起做小红书笔记：排好配图顺序，写好图上文字和正文，再把措辞收紧，读起来像人写的而不是模板腔。",
   "version": "1.0.1",
   "category": "content",
-  "tags": ["xiaohongshu", "social", "copywriting"],
-  "skills": ["baoyu-xhs-images", "ecommerce-visual-copywriting", "copy-editing"],
-  "connectors": []
+  "tags": [
+    "xiaohongshu",
+    "social",
+    "copywriting"
+  ],
+  "skills": [
+    "baoyu-xhs-images",
+    "ecommerce-visual-copywriting",
+    "copy-editing"
+  ],
+  "connectors": [],
+  "name_ar": "حزمة Xiaohongshu المرئية",
+  "description_ar": "خطّط لمنشور Xiaohongshu من البداية إلى النهاية: رتّب مجموعة الصور، واكتب النصوص على الصور والتعليقات للمنتج أو الموضوع، ثم حسّن الصياغة لتقرأ كأن إنسانًا كتبها."
 }

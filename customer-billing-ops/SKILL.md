@@ -1,17 +1,23 @@
 ---
 name: customer-billing-ops
+name_ar: "عمليات فوترة العملاء"
 name_zh: "客户计费运营"
+description_ar: "شغّل تدفقات فوترة العملاء مثل الاشتراكات والاسترداد وفرز الاعتراضات واستعادة بوابة الفوترة وتحليل الخطط باستخدام أدوات فوترة متصلة مثل Stripe. استخدمه عند الرغبة في مساعدة العملاء، أو فحص حالة الاشتراك، أو إدارة عمليات الفوترة المؤثرة على الإيرادات."
 description: Stripeなどの接続された請求ツールを使用して、サブスクリプション、返金、チャーントリアージ、請求ポータルの回復、プラン分析などの顧客請求ワークフローを操作します。顧客を助けたい、サブスクリプション状態を検査したい、または収益に影響する請求操作を管理したい場合に使用します。
 description_zh: "用 Stripe 等已连接的计费工具处理客户计费工作流：订阅检查、退款、扣费分诊、计费门户恢复与套餐分析，帮助回答这个客户是谁、发生了什么、最安全的处理是什么。处理收入相关的计费操作时使用。"
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 examples:
   - "Refund this customer's duplicate charge"
   - "Investigate why their subscription lapsed"
 examples_zh:
   - "给这位客户的重复扣款退款"
   - "查一下他的订阅为什么失效了"
+examples_ar:
+  - "استرد المبلغ للرسم المكرر لهذا العميل"
+  - "حقّق لماذا انقطع اشتراكهم"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

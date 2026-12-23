@@ -1,17 +1,23 @@
 ---
 name: codebase-memory-mcp
+name_ar: "ذاكرة قاعدة الكود عبر MCP"
 name_zh: "代码库记忆图谱"
+description_ar: "استخدمه عند استكشاف كود غير مألوف، ورسم خريطة المعمارية، والعثور على الرموز أو العلاقات، وتتبع المستدعين والمستدعين إليه وتدفق البيانات والاعتماديات، وتقييم الأثر، وتدقيق الكود الميت أو المعقد، أو التعامل مع طلبات Codebase Memory الصريحة. خلاف ذلك تخطَّ المهام المحصورة في ملف معروف مقدم، أو فحص ملف واحد صغير، أو قيمة حرفية دقيقة، أو قيمة إعداد، أو سلسلة خطأ، أو نص غير برمجي."
 description: Use when exploring unfamiliar code, mapping architecture, finding symbols or relationships, tracing callers, callees, data flow or dependencies, assessing impact, auditing dead or complex code, or handling explicit Codebase Memory requests. Otherwise skip tasks confined to a supplied known file, tiny one-file check, exact literal, configuration value, error string, or non-code text.
 description_zh: "把 Codebase Memory 图谱用作代码探索加速器：陌生代码分析、架构映射、符号与调用关系追踪、数据流与影响评估、死代码审计。图谱结论须用源码片段确认后才可编辑代码。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 examples:
   - "Trace who calls this function"
   - "Map the architecture of this unfamiliar code"
 examples_zh:
   - "查一下谁调用了这个函数"
   - "梳理这段陌生代码的架构"
+examples_ar:
+  - "تتبع من يستدعي هذه الدالة"
+  - "ارسم خريطة معمارية هذا الكود غير المألوف"
 author: GitHub
 version: 1.0.0
 tags:

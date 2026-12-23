@@ -1,5 +1,6 @@
 ---
 name: "china-rural-economy"
+name_ar: "الاقتصاد الريفي الصيني (中国农村经济)"
 description: >-
   Use when targeting 《中国农村经济》(China Rural Economy — 中国社会科学院农村发展研究所主办、CASS 主管的三农经济旗舰月刊, 1985 年创刊, 双向匿名、零审稿/版面费) or deciding whether a Chinese 三农 econ manuscript fits this venue. Encodes the journal's fit, framing, fee-free anonymous-review policy, abstract/keyword/citation house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - china
   - rural
@@ -16,10 +18,14 @@ examples:
   - Use china rural economy for this task
   - Help me apply china rural economy to my current project
 name_zh: "《中国农村经济》期刊定位"
+description_ar: "تُستخدم عند استهداف 《中国农村经济》(China Rural Economy — المجلة الشهرية الرائدة لاقتصاد قضايا الزراعة والريف والفلاحين (三农)، تصدرها معهد تنمية الريف التابع للأكاديمية الصينية للعلوم الاجتماعية وتشرف عليه CASS، تأسست 1985، مجهولة الطرفين وبدون رسوم مراجعة/نشر) أو تحديد ما إذا كانت مخطوطة صينية في اقتصاد三农 تناسب هذه الجهة. ترمّز ملاءمة المجلة والتأطير وسياسة المراجعة المجهولة بدون رسوم وأسلوب الدار في الملخص/الكلمات المفتاحية/الاستشهاد وإعادة الفحص الرسمي قبل الإرسال واستدلالات الرفض المكتبي."
 description_zh: "判断三农经济稿件是否适合《中国农村经济》：该刊是中国社科院农村发展研究所主办的三农旗舰月刊，双向匿名、不收审稿费和版面费，重视土地制度、粮食安全、农民收入、农村金融与乡村治理等经济学研究，并提供摘要引用体例与投稿复核。"
 examples_zh:
   - "这篇农村土地制度的经济学论文适合投《中国农村经济》吗？"
   - "按《中国农村经济》的摘要和引用体例检查我的三农稿件"
+examples_ar:
+  - "استخدم الاقتصاد الريفي الصيني (中国农村经济) لهذه المهمة"
+  - "ساعدني في تطبيق الاقتصاد الريفي الصيني (中国农村经济) على مشروعي الحالي"
 ---
 
 # 《中国农村经济》投稿（china-rural-economy）

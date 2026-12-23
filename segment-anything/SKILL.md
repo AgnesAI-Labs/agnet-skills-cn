@@ -1,5 +1,6 @@
 ---
 name: segment-anything-model
+name_ar: "نموذج Segment Anything"
 description: >-
   Foundation model for image segmentation with zero-shot transfer. Use when you
   need to segment any object in images using points, boxes, or masks as prompts,
@@ -10,6 +11,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - multimodal
   - image segmentation
@@ -20,11 +22,15 @@ examples:
   - Use segment anything model for this task
   - Help me apply segment anything model to my current project
 name_zh: "SAM 图像分割模型"
+description_ar: "نموذج أساسي لتجزئة الصور مع نقل بدون تدريب. يُستخدم عندما تحتاج إلى تجزئة أي كائن في الصور باستخدام نقاط أو مربعات أو أقنعة كموجّهات، أو توليد جميع أقنعة الكائنات في صورة تلقائيًا."
 description_zh: >-
   基于 Meta 的 Segment Anything 模型做零样本图像分割，支持点、框或掩码提示，也能自动生成图像中所有对象掩码，覆盖 ViT-B/L/H 多种规格和 ONNX 部署。
 examples_zh:
   - "用 SAM 通过点提示把这张图里的每只动物单独分割出来"
   - "帮我自动生成这批医学图像的候选掩码，并导出为训练数据"
+examples_ar:
+  - "استخدم نموذج Segment Anything لهذه المهمة"
+  - "ساعدني في تطبيق نموذج Segment Anything على مشروعي الحالي"
 ---
 
 # Segment Anything Model (SAM)

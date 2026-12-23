@@ -1,6 +1,8 @@
 ---
 name: azure-appconfiguration-java
+name_ar: "Azure App Configuration (Java)"
 name_zh: "Azure 应用配置 Java"
+description_ar: "Azure App Configuration SDK لـ Java. إدارة مركزية لإعدادات التطبيق بإعدادات قيمة-مفتاح وأعلام الميزات واللقطات. التشغيلات: «ConfigurationClient java» و«app configuration java» و«feature flag java» و«configuration setting java» و«azure config java»."
 description: |-
   Azure App Configuration SDK for Java. Centralized application configuration management with key-value settings, feature flags, and snapshots.
   Triggers: "ConfigurationClient java", "app configuration java", "feature flag java", "configuration setting java", "azure config java".
@@ -8,12 +10,16 @@ description_zh: "Azure App Configuration Java SDK：集中管理应用配置，�
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Read feature flags from App Configuration in Java"
   - "Manage configuration snapshots"
 examples_zh:
   - "在 Java 里从 App Configuration 读特性开关"
   - "管理一下配置快照"
+examples_ar:
+  - "اقرأ أعلام الميزات من App Configuration في Java"
+  - "أدر لقطات الإعداد"
 author: Microsoft
 version: 1.0.0
 tags:

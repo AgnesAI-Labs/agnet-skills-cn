@@ -1,17 +1,23 @@
 ---
 name: quarkus-dev-services-and-testing
+name_ar: "خدمات Dev Services والاختبار في Quarkus"
 name_zh: "Quarkus 测试"
+description_ar: "خدمات Dev Services والاختبار في Quarkus: حاويات بلا إعداد، و@QuarkusTest، و@QuarkusIntegrationTest، وموارد الاختبار، وRestAssured، و@InjectMock، والملفات التعريفية، والاختبار المستمر. استخدمها عند كتابة الاختبارات أو إصلاحها في مشروع Quarkus."
 description: "Quarkus Dev Services and testing: zero-config containers, @QuarkusTest, @QuarkusIntegrationTest, test resources, RestAssured, @InjectMock, profiles and continuous testing. Use when writing or fixing tests in a Quarkus project."
 description_zh: "Quarkus Dev Services 与测试：零配置容器、@QuarkusTest、@QuarkusIntegrationTest、test resources、RestAssured、@InjectMock、profile 与持续测试。写或修 Quarkus 测试时使用。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 examples:
   - "Add @QuarkusTest coverage for this endpoint"
   - "Fix the flaky integration test"
 examples_zh:
   - "给这个接口补 @QuarkusTest 覆盖"
   - "修一下这个抖动的集成测试"
+examples_ar:
+  - "أضف تغطية @QuarkusTest لنقطة النهاية هذه"
+  - "أصلح اختبار التكامل المتقطع"
 author: GitHub
 version: 1.0.0
 tags:

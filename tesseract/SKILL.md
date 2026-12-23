@@ -1,5 +1,6 @@
 ---
 name: tesseract
+name_ar: "Tesseract لاستخراج النصوص"
 description: >-
   Tesseract is an open-source OCR engine that reads printed text out of images
   (PNG, JPEG, TIFF) and writes plain text, searchable PDF, hOCR, TSV or ALTO
@@ -15,6 +16,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - ocr
   - text-recognition
@@ -25,11 +27,15 @@ examples:
   - Use tesseract for this task
   - Help me apply tesseract to my current project
 name_zh: "Tesseract OCR 识别"
+description_ar: "Tesseract هو محرك OCR مفتوح المصدر يقرأ النص المطبوع من الصور (PNG وJPEG وTIFF) ويكتب نصًا عاديًا أو PDF قابلًا للبحث أو hOCR أو TSV أو ALTO XML. يُستخدم عندما يطلب أحدهم «استخراج النص من صورة» أو «إجراء OCR لهذه المسحة» أو «جعل ملف PDF ممسوحًا قابلًا للبحث» أو «قراءة إيصال أو رقم تسلسلي من صورة» أو «الحصول على مربعات إحاطة الكلمات ومستوى الثقة»، أو عند ذكر tesseract أو pytesseract أو tesseract.js. يغطي سطر أوامر tesseract وبيانات اللغة وأوضاع تقسيم الصفحات وواجهة pytesseract بلغة Python والمعالجة المسبقة عبر OpenCV وtesseract.js."
 description_zh: >-
   Tesseract 是开源 OCR 引擎，可从 PNG、JPEG、TIFF 等图片中识别印刷文字并输出纯文本、可搜索 PDF、hOCR、TSV 或 ALTO XML，支持语言数据、页面分割模式和 OpenCV 预处理，也有 pytesseract 与 tesseract.js 封装。
 examples_zh:
   - "帮我把这张收据图片里的文字识别出来，顺便给出每个词的置信度"
   - "用 Tesseract 把这个扫描版 PDF 转成可搜索文本，中文和英文都要识别"
+examples_ar:
+  - "استخدم Tesseract لاستخراج النصوص لهذه المهمة"
+  - "ساعدني في تطبيق Tesseract لاستخراج النصوص على مشروعي الحالي"
 ---
 
 # Tesseract — Open-Source OCR Engine

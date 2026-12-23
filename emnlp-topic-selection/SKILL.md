@@ -1,5 +1,6 @@
 ---
 name: "emnlp-topic-selection"
+name_ar: "اختيار موضوع EMNLP"
 description: >-
   Use when deciding whether a project belongs at EMNLP, weighing its empirical-NLP identity against ACL, NAACL, EACL, AACL, CoNLL, LREC-COLING, TACL, and ML venues, matching the contribution to EMNLP's welcomed paper types including negative results and reproductions, and choosing between main conference, Findings, industry, and demo pipelines.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - emnlp
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use emnlp topic selection for this task
   - Help me apply emnlp topic selection to my current project
 name_zh: "EMNLP 选题定位"
+description_ar: "استخدمها عند تقرير ما إذا كان المشروع ينتمي إلى EMNLP، بموازنة هويتها التجريبية في NLP مقابل ACL وNAACL وEACL وAACL وCoNLL وLREC-COLING وTACL ومنصات ML، ومطابقة الإسهام لأنواع الأوراق المرحّب بها في EMNLP بما فيها النتائج السلبية والتكرارات، والاختيار بين المؤتمر الرئيسي وFindings والصناعة ومسارات العروض."
 description_zh: "判断项目是否适合投 EMNLP，并与 ACL、NAACL、EACL、AACL、CoNLL、LREC-COLING、TACL 及 ML 会议比较；匹配 EMNLP 欢迎的实证论文类型（含负面结果与复现），并在主会、Findings、industry 和 demo 轨道间选择。"
 examples_zh:
   - "我的 NLP 项目偏实证分析，该投 EMNLP 还是 ACL 或 NAACL？"
   - "这个复现研究有负面结果，EMNLP 接受吗？该走主会还是 Findings？"
+examples_ar:
+  - "استخدم اختيار موضوع EMNLP لهذه المهمة"
+  - "ساعدني في تطبيق اختيار موضوع EMNLP على مشروعي الحالي"
 ---
 
 # EMNLP Topic Selection

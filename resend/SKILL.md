@@ -1,5 +1,6 @@
 ---
 name: resend
+name_ar: "Resend"
 description: >-
   Resend is an email API for developers: send transactional and marketing email
   from Node.js, Python and other SDKs, with React Email templates, webhooks for
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - email
   - api
@@ -22,11 +24,15 @@ examples:
   - Use resend for this task
   - Help me apply resend to my current project
 name_zh: "Resend 邮件发送"
+description_ar: "Resend واجهة برمجة تطبيقات للبريد الإلكتروني للمطورين: إرسال البريد المعاملاتي والتسويقي من Node.js وPython وحزم SDK الأخرى، مع قوالب React Email، وخطافات ويب لأحداث التسليم، والإرسال المجمّع، وبث جهات الاتصال. يُستخدم عندما يطلب شخص \"إرسال بريد إلكتروني عبر Resend\"، أو \"إعداد خطافات ويب Resend\"، أو \"بناء قالب React Email\"، أو \"إرسال دفعة رسائل بريد\"، أو الانتقال من SendGrid أو Mailgun."
 description_zh: >-
   通过 REST API 和官方 SDK 发送事务性与营销邮件，支持 React Email 模板、投递事件 Webhook、批量发送和联系人群发，可用于从 SendGrid 或 Mailgun 迁移。
 examples_zh:
   - "用 Resend 给用户发送带 PDF 发票的邮件并加上标签"
   - "帮我配置 Resend 的 Webhook，在邮件退信时自动停止发送"
+examples_ar:
+  - "استخدم Resend لهذه المهمة"
+  - "ساعدني في تطبيق Resend على مشروعي الحالي"
 ---
 
 # Resend — Modern Email API for Developers

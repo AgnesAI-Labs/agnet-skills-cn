@@ -1,5 +1,6 @@
 ---
 name: "jedpsych-topic-selection"
+name_ar: "اختيار الموضوع — JEP"
 description: >-
   Use when deciding whether an educational-psychology project fits the Journal of Educational Psychology and which manuscript type to target. JEP wants original, primary psychological research on learning and instruction that matters for real educational settings; it does not typically publish single-instrument reliability/validity studies. Frames the question; it does not collect data.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jedpsych
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use jedpsych topic selection for this task
   - Help me apply jedpsych topic selection to my current project
 name_zh: "《Journal of Educational Psychology》选题定位"
+description_ar: "استخدمها عند تقرير ما إذا كان مشروع في علم النفس التربوي يناسب Journal of Educational Psychology وأي نوع مخطوطة تستهدفه. تريد JEP بحثًا نفسيًا أصليًا أوليًا عن التعلم والتعليم يهم السياقات التعليمية الحقيقية؛ ولا تنشر عادة دراسات موثوقية/صلاحية أداة واحدة. تؤطر السؤال؛ ولا تجمع البيانات."
 description_zh: "判断一项教育心理学研究是否适合投《Journal of Educational Psychology》：该刊要求关于学习与教学、对真实教育场景有意义的原创实证心理研究，通常不发表单一量表信效度研究。"
 examples_zh:
   - "我这个项目是实验室里的记忆实验，够不够资格投教育心理学杂志"
   - "帮我评估这个教育干预选题适不适合教育心理学杂志，还是更适合别的刊"
+examples_ar:
+  - "استخدم اختيار الموضوع — JEP لهذه المهمة"
+  - "ساعدني في تطبيق اختيار الموضوع — JEP على مشروعي الحالي"
 ---
 
 # Topic Selection & Fit (jedpsych-topic-selection)

@@ -1,5 +1,6 @@
 ---
 name: "cancer-discovery"
+name_ar: "مجلة Cancer Discovery"
 description: >-
   Use when targeting Cancer Discovery (AACR) or deciding whether a cancer biology or translational oncology manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cancer
   - discovery
@@ -15,10 +17,14 @@ examples:
   - Use cancer discovery for this task
   - Help me apply cancer discovery to my current project
 name_zh: "《Cancer Discovery》匹配"
+description_ar: "تُستخدم عند استهداف Cancer Discovery (AACR) أو تحديد ما إذا كانت مخطوطة بيولوجيا سرطانية أو أورام ترجمية تناسب هذه الجهة. ترمّز ملاءمة المجلة والتأطير ومعيار المنهج والأدلة وأسلوب الدار وإعادة الفحص الرسمي قبل الإرسال واستدلالات الرفض المكتبي."
 description_zh: "判断肿瘤生物学或转化肿瘤学稿件是否适合 AACR 旗舰刊 Cancer Discovery，聚焦驱动癌基因、抑癌机制、克隆演化、耐药和免疫逃逸等能根本推进理解并具即刻转化意义的高影响发现。"
 examples_zh:
   - "我这篇免疫逃逸机制论文适合投 Cancer Discovery 吗？"
   - "帮我评估结果是够 Cancer Discovery 的高影响标准，还是该投专科刊"
+examples_ar:
+  - "استخدم مجلة Cancer Discovery لهذه المهمة"
+  - "ساعدني في تطبيق مجلة Cancer Discovery على مشروعي الحالي"
 ---
 
 # Cancer Discovery (cancer-discovery)

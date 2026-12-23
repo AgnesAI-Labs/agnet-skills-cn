@@ -1,5 +1,6 @@
 ---
 name: xquik-twitter
+name_ar: "عمليات Xquik على X/Twitter"
 description: >-
   Provides Xquik-backed X/Twitter workflows for Hermes Agent through Hermes
   Tweet. Use when tasks mention searching tweets, reading tweet replies, looking
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - xquik
   - twitter
@@ -22,11 +24,15 @@ examples:
   - Use xquik twitter for this task
   - Help me apply xquik twitter to my current project
 name_zh: "Xquik 推文检索"
+description_ar: "يوفر سير عمل X/Twitter مدعومًا بـ Xquik لـ Hermes Agent عبر Hermes Tweet. يُستخدم عندما تذكر المهام البحث في التغريدات، أو قراءة ردود التغريدات، أو البحث عن المستخدمين، أو سرد المتابعين، أو تصدير المتابعين، أو مراقبة الحسابات أو الكلمات المفتاحية، أو أبحاث Xquik على Twitter والاستماع الاجتماعي. للقراءة فقط: هذا الإصدار من الإضافة لا ينشر ولا يرد ولا يعجب ولا يرسل رسائل مباشرة."
 description_zh: >-
   通过 Hermes Tweet 为 Hermes Agent 提供基于 Xquik 的 X/Twitter 检索流程，支持搜索推文、读取回复、查询用户、导出粉丝和监控关键词，仅只读不发布。
 examples_zh:
   - "用 Xquik 搜一下最近关于某个开源项目的推文和回复"
   - "导出这个 X 账号的粉丝列表并监控相关关键词提及"
+examples_ar:
+  - "استخدم عمليات Xquik على X/Twitter لهذه المهمة"
+  - "ساعدني في تطبيق عمليات Xquik على X/Twitter على مشروعي الحالي"
 ---
 
 # Xquik Twitter

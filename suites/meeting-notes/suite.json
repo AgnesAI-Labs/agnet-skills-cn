@@ -6,7 +6,19 @@
   "description_zh": "把一场会或一堆 Office 文件变成能查的记录：先转录，再整理成有条理的纪要，把原始文档转成 Markdown，最后归到 Notion 里。",
   "version": "1.0.0",
   "category": "productivity",
-  "tags": ["meetings", "transcription", "documents", "knowledge-base"],
-  "skills": ["meeting-notes", "transcription-automation", "office-to-md", "notion-knowledge-capture"],
-  "connectors": []
+  "tags": [
+    "meetings",
+    "transcription",
+    "documents",
+    "knowledge-base"
+  ],
+  "skills": [
+    "meeting-notes",
+    "transcription-automation",
+    "office-to-md",
+    "notion-knowledge-capture"
+  ],
+  "connectors": [],
+  "name_ar": "ملاحظات الاجتماعات والأرشفة",
+  "description_ar": "حوّل تسجيلًا أو مجموعة ملفات Office إلى سجل دائم: انسخ الاجتماع نصيًا، ودوّن ملاحظات منظّمة، وحوّل المستندات المصدر إلى Markdown، وأرشف النتيجة في Notion."
 }

@@ -1,5 +1,6 @@
 ---
 name: screenshot-to-code
+name_ar: "من لقطة الشاشة إلى الشفرة"
 description: >-
   Turns a screenshot, mockup, Figma export, or photo of a UI into working
   front-end code - React + Tailwind CSS v4 by default, or Next.js, Vue, or plain
@@ -14,6 +15,7 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - screenshot
   - to
@@ -22,11 +24,15 @@ examples:
   - Use screenshot to code for this task
   - Help me apply screenshot to code to my current project
 name_zh: "截图转前端代码"
+description_ar: "يحوّل لقطة شاشة أو نموذج تصميم أو تصدير Figma أو صورة لواجهة مستخدم إلى شفرة واجهة أمامية عاملة — React + Tailwind CSS v4 افتراضيًا، أو Next.js أو Vue أو HTML/CSS عاديًا — بمطابقة التخطيط والتباعد والألوان والطباعة، ثم يعرض النتيجة ويقارنها بالصورة لسد الفجوات البصرية. يُستخدم كلما شارك المستخدم صورة لموقع أو شاشة تطبيق أو لوحة معلومات أو مكوّن أو مخطط أولي وطلب بناءه أو استنساخه أو إعادة إنشائه أو تحويله إلى واقع، أو قال «اكتب شفرته» أو «ابنِ هذا التصميم» أو «طابق لقطة الشاشة هذه»."
 description_zh: >-
   把截图、设计稿、Figma 导出或界面照片还原成可运行的前端代码，默认 React 加 Tailwind CSS v4，也可用 Next.js、Vue 或纯 HTML/CSS，并渲染对比原图修正视觉偏差。
 examples_zh:
   - "根据这张仪表盘截图生成 React 和 Tailwind 页面，布局和配色尽量还原"
   - "把这个登录页设计稿转成响应式 HTML 和 CSS，并对照原图检查间距"
+examples_ar:
+  - "استخدم من لقطة الشاشة إلى الشفرة لهذه المهمة"
+  - "ساعدني في تطبيق من لقطة الشاشة إلى الشفرة على مشروعي الحالي"
 ---
 
 # Screenshot to Code

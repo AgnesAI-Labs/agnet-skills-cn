@@ -1,17 +1,23 @@
 ---
 name: expo-native-ui
+name_ar: "واجهة Expo الأصلية"
 name_zh: "Expo 原生 UI"
+description_ar: "بناء شاشات Expo جميلة بإحساس أصلي. يغطي تنسيق Apple HIG والألوان الدلالية وعناصر التحكم الأصلية وSF Symbols والوسائط والتأثيرات البصرية والتدرجات والتخزين والتخطيط المتجاوب. للتوجيه والتنقل استخدم مهارة expo-router؛ للحركة والتحريك استخدم مهارة expo-animation."
 description: Build beautiful, native-feeling Expo screens. Covers Apple HIG styling, semantic colors, native controls, SF Symbols, media, visual effects, gradients, storage, and responsive layout. For routing and navigation, use the expo-router skill; for motion and animation, use the expo-animation skill.
 description_zh: "构建有原生质感的 Expo 屏幕：Apple HIG 风格、语义化颜色、原生控件、SF Symbols、媒体、视觉特效、渐变与响应式布局。路由用 expo-router，动效用 expo-animation。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 examples:
   - "Style this screen following Apple HIG"
   - "Use SF Symbols and native controls here"
 examples_zh:
   - "按 Apple HIG 给这个页面做样式"
   - "这里用 SF Symbols 和原生控件"
+examples_ar:
+  - "نسّق هذه الشاشة وفق Apple HIG"
+  - "استخدم SF Symbols وعناصر التحكم الأصلية هنا"
 author: Expo
 version: 1.0.0
 tags:

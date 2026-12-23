@@ -1,5 +1,6 @@
 ---
 name: new-api
+name_ar: "New API"
 description: >-
   New API is a self-hosted AI gateway that puts many LLM providers behind one
   OpenAI-compatible endpoint, with a web console for channels, API keys, quotas
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - llm-gateway
   - api-gateway
@@ -23,11 +25,15 @@ examples:
   - Use new api for this task
   - Help me apply new api to my current project
 name_zh: "New API 大模型网关"
+description_ar: "New API بوابة AI مستضافة ذاتيًا تضع مزوّدي LLM كثيرين خلف نقطة نهاية واحدة متوافقة مع OpenAI، مع وحدة تحكم ويب للقنوات ومفاتيح API والحصص وسجلات الاستخدام. استخدمه عندما يطلب المستخدم «استضافة بوابة LLM ذاتيًا» أو «منح كل فريق مفتاح API وميزانية خاصة» أو «توجيه الطلبات عبر عدة مزودين علويين مع تحويل عند الفشل» أو «نشر new-api» أو «توجيه عميل OpenAI إلى بوابتي». استخدام قانوني بمفاتيحك العلوية فقط."
 description_zh: >-
   自托管的大模型 API 网关，将 OpenAI、Anthropic、Gemini 等多家上游渠道统一到一个 OpenAI 兼容端点，带网页控制台管理渠道、密钥、配额、分组和用量日志，支持故障切换。
 examples_zh:
   - "部署一个 New API 网关，把 OpenAI 和 DeepSeek 渠道配好并给团队发各自的密钥"
   - "给 New API 里的某个 API Key 设置每月额度上限和渠道重试"
+examples_ar:
+  - "استخدم New API لهذه المهمة"
+  - "ساعدني في تطبيق New API على مشروعي الحالي"
 ---
 
 # New API — a self-hosted gateway for your LLM providers

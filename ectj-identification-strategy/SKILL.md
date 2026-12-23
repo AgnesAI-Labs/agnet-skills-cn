@@ -1,5 +1,6 @@
 ---
 name: "ectj-identification-strategy"
+name_ar: "استراتيجية تحديد Econometrics Journal"
 description: >-
   Use when stress-testing identification, assumptions, asymptotics, regularity conditions, and proofs in a The Econometrics Journal (EctJ) submission, including proof placement under RES printed-appendix rules and pairing every asymptotic claim with finite-sample evidence referees can audit.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ectj
   - identification
@@ -16,10 +18,14 @@ examples:
   - Use ectj identification strategy for this task
   - Help me apply ectj identification strategy to my current project
 name_zh: "《The Econometrics Journal》识别策略"
+description_ar: "استخدمها عند اختبار التحديد والافتراضات والمقاربات وشروط الانتظام والبراهين في تقديم The Econometrics Journal (EctJ)، بما في ذلك موضع البرهان وفق قواعد الملحق المطبوع لمجلة RES، وربط كل ادعاء مقارب بدليل عينات منتهية يمكن للمحكّمين تدقيقه."
 description_zh: "压力测试 The Econometrics Journal 稿件的识别、假设、渐近性质、正则条件和证明：按 RES 印刷附录规定安置证明，并给每条渐近结论配上审稿人可核查的有限样本证据。"
 examples_zh:
   - "审稿人质疑我的正则条件藏得太深，帮我按 EctJ 的标准逐条标注每条假设的作用"
   - "EctJ 要求证明不能只放线上附录，帮我检查现在的证明位置是否符合 RES 规定"
+examples_ar:
+  - "استخدم استراتيجية تحديد Econometrics Journal لهذه المهمة"
+  - "ساعدني في تطبيق استراتيجية تحديد Econometrics Journal على مشروعي الحالي"
 ---
 
 # EctJ Identification Strategy

@@ -1,17 +1,23 @@
 ---
 name: applicationinsights-web-ts
+name_ar: "Application Insights للويب (TS)"
 name_zh: "App Insights 前端埋点"
+description_ar: "يزوّد تطبيقات المتصفح/الويب بـ Application Insights JavaScript SDK (@microsoft/applicationinsights-web). يُستخدم لمراقبة المستخدم الحقيقي (RUM) — مشاهدات الصفحات والنقرات وتبعيات AJAX/fetch والاستثناءات والأحداث المخصصة وآثار وكلاء GenAI من جهة المتصفح المرتبطة بآثار OpenTelemetry الخلفية. يغطي SDK Loader Script وإعداد npm وإضافات الأطر (React وReact Native وAngular) وClick Analytics ومُهيّئات التتبع واصطلاحات OTel GenAI الدلالية لمجالات الوكيل/الأداة/النموذج المنبعثة من المتصفح."
 description: "Instrument browser/web apps with the Application Insights JavaScript SDK (@microsoft/applicationinsights-web). Use for Real User Monitoring (RUM) — page views, clicks, AJAX/fetch dependencies, exceptions, custom events, and browser-side GenAI agent traces correlated to backend OpenTelemetry traces. Covers SDK Loader Script and npm setup, framework extensions (React, React Native, Angular), Click Analytics, telemetry initializers, and OTel GenAI semantic conventions for agent/tool/model spans emitted from the browser."
 description_zh: "用 Application Insights JavaScript SDK 给浏览器应用接入真实用户监控：页面浏览、点击、AJAX/fetch 依赖、异常、自定义事件，以及与后端 OpenTelemetry 关联的浏览器侧 GenAI 追踪。给 TypeScript Web 应用接入 RUM 时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 examples:
   - "Add Application Insights to this React app"
   - "Send agent traces from the browser to App Insights"
 examples_zh:
   - "给这个 React 应用接入 Application Insights"
   - "把浏览器侧的智能体追踪上报到 App Insights"
+examples_ar:
+  - "أضف Application Insights إلى تطبيق React هذا"
+  - "أرسل آثار الوكيل من المتصفح إلى App Insights"
 author: Microsoft
 version: 1.0.0
 tags:

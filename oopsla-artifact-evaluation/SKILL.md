@@ -1,5 +1,6 @@
 ---
 name: "oopsla-artifact-evaluation"
+name_ar: "تقييم مخرجات OOPSLA"
 description: >-
   Use when packaging an artifact for an accepted OOPSLA paper under the SPLASH artifact-evaluation track — surviving the kick-the-tires phase, earning the Functional and Reusable badges, depositing a Zenodo snapshot with a DOI for Available, and aligning artifact claims with the paper's Data-Availability Statement.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - oopsla
   - artifact
@@ -16,10 +18,14 @@ examples:
   - Use oopsla artifact evaluation for this task
   - Help me apply oopsla artifact evaluation to my current project
 name_zh: "OOPSLA 产物评估"
+description_ar: "استخدمه عند تجهيز مادة أثرية لورقة OOPSLA مقبولة ضمن مسار تقييم المخرجات في SPLASH — اجتياز مرحلة kick-the-tires، والحصول على شارات Functional وReusable، وإيداع لقطة Zenodo مع DOI لشارة Available، ومواءمة مزاعم المادة الأثرية مع بيان توفر البيانات في الورقة."
 description_zh: "已录用或小修的 OOPSLA 论文如何做 SPLASH 产物评估：通过 kick-the-tires 阶段，争取 Functional 与 Reusable 徽章，在 Zenodo 存入带 DOI 的快照以拿 Available，并让产物声明与论文的数据可用性声明一致。覆盖两轮截止和单盲评审要求。"
 examples_zh:
   - "我的 OOPSLA 论文录用了，artifact 怎么准备才能拿到 Functional 和 Reusable？"
   - "OOPSLA 产物评估的 kick-the-tires 和 Zenodo DOI 快照该怎么安排？"
+examples_ar:
+  - "استخدم تقييم مخرجات OOPSLA لهذه المهمة"
+  - "ساعدني في تطبيق تقييم مخرجات OOPSLA على مشروعي الحالي"
 ---
 
 # OOPSLA Artifact Evaluation

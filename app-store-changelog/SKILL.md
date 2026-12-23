@@ -1,5 +1,6 @@
 ---
 name: app-store-changelog
+name_ar: "سجل تغييرات App Store"
 description: >-
   Writes the App Store "What's New in This Version" text for an app update from
   the repository's commit history: finds the range since the last shipped
@@ -15,6 +16,7 @@ license: Apache-2.0
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
+category_name_ar: "إنتاجية المكتب"
 tags:
   - app-store
   - release-notes
@@ -25,11 +27,15 @@ examples:
   - Use app store changelog for this task
   - Help me apply app store changelog to my current project
 name_zh: "App Store 更新说明"
+description_ar: "يكتب نص «What's New in This Version» في App Store لتحديث تطبيق من سجل التزامات المستودع: يجد النطاق منذ آخر إصدار منشور، ويفصل التغييرات التي يلاحظها المستخدم عن العمل الداخلي، ويصوغ ملاحظات نصية ضمن حد Apple البالغ 4,000 حرف وإرشادات المراجعة، ويعيد تتبعًا من كل جملة إلى التزاماتها. يُستخدم عندما يطلب شخص «كتابة ملاحظات الإصدار لـ App Store» أو «توليد What's New من git» أو «تلخيص التغييرات منذ آخر وسم لقائمة المتجر» أو يحتاج الملاحظات نفسها مقتطعة إلى 500 حرف لـ Google Play."
 description_zh: >-
   根据 Git 提交历史撰写 App Store 版本更新说明，区分用户可感知的变化与内部工作，在 4,000 字符限制内生成纯文本文案并附逐句提交溯源，也可压缩为 Google Play 的 500 字符版本。
 examples_zh:
   - "根据 v2.3.0 以来的提交记录，帮我写一版 App Store 更新说明"
   - "把这些 git 提交总结成 Google Play 商店的 500 字符更新日志"
+examples_ar:
+  - "استخدم سجل تغييرات App Store لهذه المهمة"
+  - "ساعدني في تطبيق سجل تغييرات App Store على مشروعي الحالي"
 ---
 
 # App Store Changelog

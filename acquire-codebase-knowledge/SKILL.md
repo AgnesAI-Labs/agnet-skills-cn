@@ -1,6 +1,8 @@
 ---
 name: acquire-codebase-knowledge
+name_ar: "اكتساب معرفة قاعدة الشيفرة"
 name_zh: 代码库摸底
+description_ar: "استخدم هذه المهارة عندما يطلب المستخدم صراحةً رسم خريطة قاعدة شيفرة قائمة أو توثيقها أو التأهيل عليها. تُفعّل مع مطالبات مثل «map this codebase» أو «document this architecture» أو «onboard me to this repo» أو «create codebase docs». لا تُفعّل لتنفيذ الميزات الروتيني أو إصلاح الأخطاء أو التعديلات الضيقة ما لم يطلب المستخدم استكشافًا على مستوى المستودع."
 description: >-
   Use this skill when the user explicitly asks to map, document, or onboard
   into an existing codebase. Trigger for prompts like "map this codebase",
@@ -13,10 +15,15 @@ description_zh: >-
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples_zh:
   - 帮我摸清这个代码库
   - 带我熟悉这个仓库
   - 把这个项目的架构整理成文档
+examples_ar:
+  - "ارسم خريطة قاعدة الشيفرة هذه"
+  - "أهّلني على هذا المستودع"
+  - "وثّق المعمارية هنا"
 examples:
   - Map this codebase
   - Onboard me to this repo

@@ -1,5 +1,6 @@
 ---
 name: "jegeo-identification"
+name_ar: "التحديد — JEG"
 description: >-
   Use when the inference argument is the bottleneck for a Journal of Economic Geography (JEG) manuscript — spatial causal designs, quantitative-spatial model identification, or case-based geographic inference. Stress-tests the strategy to JEG's two-community bar before exhibits are finalized.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jegeo
   - identification
@@ -15,10 +17,14 @@ examples:
   - Use jegeo identification for this task
   - Help me apply jegeo identification to my current project
 name_zh: "《Journal of Economic Geography》识别策略"
+description_ar: "استخدمها عندما تكون حجة الاستدلال هي العقبة لمخطوطة Journal of Economic Geography (JEG) — التصاميم السببية المكانية، أو تحديد النماذج الكمية المكانية، أو الاستدلال الجغرافي القائم على الحالات. تختبر الاستراتيجية مقابل معيار المجتمعين في JEG قبل إنهاء العروض."
 description_zh: "检验《Journal of Economic Geography》稿件的推断论证，要求同时说服经济学家和地理学家：应对空间自相关、空间溢出与 SUTVA 违背、定量空间模型的弹性识别以及案例比较的推断逻辑。"
 examples_zh:
   - "我的空间 DID 处理效应会溢出到邻近地区，帮我按 JEG 标准检查识别"
   - "定量空间模型的贸易弹性到底靠什么识别，帮我回应地理学审稿人"
+examples_ar:
+  - "استخدم التحديد — JEG لهذه المهمة"
+  - "ساعدني في تطبيق التحديد — JEG على مشروعي الحالي"
 ---
 
 # Identification Strategy (jegeo-identification)

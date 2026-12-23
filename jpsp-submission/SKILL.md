@@ -1,5 +1,6 @@
 ---
 name: "jpsp-submission"
+name_ar: "التقديم إلى JPSP"
 description: >-
   Use when running the final pre-submission preflight for the Journal of Personality and Social Psychology (JPSP) — section choice and correct Editorial Manager portal, masked-manuscript preparation, word/study caps, abstract, JARS, and TOP-Level-2 disclosures. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jpsp
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use jpsp submission for this task
   - Help me apply jpsp submission to my current project
 name_zh: "《Journal of Personality and Social Psychology》投稿检查"
+description_ar: "استخدم هذه المهارة عند إجراء فحص ما قبل التقديم النهائي لمجلة الشخصية وعلم النفس الاجتماعي (JPSP) — اختيار القسم وبوابة Editorial Manager الصحيحة، وإعداد المخطوطة المقنّعة، وحدود الكلمات والدراسات، والملخص، ومعايير JARS، وإفصاحات TOP-Level-2. فحوصات نهائية؛ ولا تكتب المحتوى."
 description_zh: "JPSP 投稿前最终核对：确认三个栏目中正确的一个及其 Editorial Manager 入口、匿名稿处理、摘要与字数及研究数量上限、JARS 报告和 TOP 二级披露。只做终检，不改正文内容。"
 examples_zh:
   - "明天要投 JPSP，帮我把匿名稿和 TOP Level 2 披露逐项检查一遍"
   - "我的稿子该投 ASC、IRGP 还是 PPID？对应的投稿入口和字数上限是什么"
+examples_ar:
+  - "استخدم التقديم إلى JPSP لهذه المهمة"
+  - "ساعدني في تطبيق التقديم إلى JPSP على مشروعي الحالي"
 ---
 
 # Submission Preflight (jpsp-submission)

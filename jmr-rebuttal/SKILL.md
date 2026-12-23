@@ -1,5 +1,6 @@
 ---
 name: "jmr-rebuttal"
+name_ar: "الرد على المحكمين — JMR"
 description: >-
   Use when a Journal of Marketing Research (JMR) Revise-and-Resubmit arrives — planning the revision and drafting a point-by-point response that satisfies two independent reviewers and the Coeditor, addresses rigor-bar concerns (identification, exact statistics, replication) and substance-bar concerns (contribution), and uses the 'W'-prefixed Web Appendix to absorb new analyses without breaking the 50-page limit.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jmr
   - rebuttal
@@ -15,10 +17,14 @@ examples:
   - Use jmr rebuttal for this task
   - Help me apply jmr rebuttal to my current project
 name_zh: "《Journal of Marketing Research》审稿回复"
+description_ar: "استخدمها عند وصول مراجعة وإعادة تقديم من Journal of Marketing Research (JMR) — تخطيط المراجعة وصياغة رد نقطة بنقطة يرضي مراجعين مستقلين اثنين والمحرر المشارك، ويعالج مخاوف عتبة الصرامة (التحديد، الإحصاءات الدقيقة، التكرار) وعتبة الجوهر (المساهمة)، ويستخدم الملحق الإلكتروني المسبوق بـ 'W' لاستيعاب التحليلات الجديدة دون كسر حد 50 صفحة."
 description_zh: "收到《Journal of Marketing Research》（JMR）返修决定后，规划修订并起草逐条回复信：同时说服两位独立审稿人和共同主编，回应识别、精确统计和复现等严格性关切以及贡献层面的实质关切，并用 W 前缀的网络附录（Web Appendix）吸收新增分析而不破坏正文页数。"
 examples_zh:
   - "收到 JMR 的 R&R，两位审稿人一个要更多稳健性一个说贡献不够，怎么统筹修订和回复？"
   - "新增的分析放不进 JMR 正文 50 页，帮我规划怎么挪到 W 开头的 Web Appendix 并写回复"
+examples_ar:
+  - "استخدم الرد على المحكمين — JMR لهذه المهمة"
+  - "ساعدني في تطبيق الرد على المحكمين — JMR على مشروعي الحالي"
 ---
 
 # R&R Revision & Response (jmr-rebuttal)

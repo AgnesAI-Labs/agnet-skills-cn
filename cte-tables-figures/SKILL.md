@@ -1,5 +1,6 @@
 ---
 name: "cte-tables-figures"
+name_ar: "جداول وأشكال CTE"
 description: >-
   Use when finalizing regression tables and figures for a 《财贸经济》 manuscript. Enforces three-line table style, footnote conventions, column-count discipline, transparent data sourcing, and figure aesthetics. 本技能服务于《财贸经济》(Finance & Trade Economics, CTE)。
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cte
   - tables
@@ -16,10 +18,14 @@ examples:
   - Use cte tables figures for this task
   - Help me apply cte tables figures to my current project
 name_zh: "《财贸经济》图表制作"
+description_ar: "استخدمه عند إنهاء جداول الانحدار والأشكال لمخطوطة في 《财贸经济》. يفرض نمط الجدول ثلاثي الخطوط، واصطلاحات الحواشي، وانضباط عدد الأعمدة، ومصادر البيانات الشفافة، وجماليات الأشكال. هذه المهارة تخدم 《财贸经济》(Finance & Trade Economics, CTE)."
 description_zh: "定稿《财贸经济》稿件的回归表和图形：强制三线表、规范表注与聚类稳健标准误说明、控制列数和信息密度，要求在数据来源处点名具体数据库或年鉴、避免“公开渠道”这种模糊说法，并检查图形分辨率、配色和专业性，禁止直接贴 Stata 截图。"
 examples_zh:
   - "帮我把《财贸经济》的主回归表改成规范的三线表并补上数据来源和聚类标准误注释"
   - "审稿人嫌我的表 8 列信息太密，帮我精简并检查图形配色和分辨率"
+examples_ar:
+  - "استخدم جداول وأشكال CTE لهذه المهمة"
+  - "ساعدني في تطبيق جداول وأشكال CTE على مشروعي الحالي"
 ---
 
 # 表格与图形（cte-tables-figures）

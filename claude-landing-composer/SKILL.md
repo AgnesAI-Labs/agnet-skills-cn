@@ -1,5 +1,6 @@
 ---
 name: claude-landing-composer
+name_ar: "مؤلّف صفحات الهبوط Claude"
 description: >-
   Compose a premium, animated landing page section by section in Next.js +
   Tailwind + Motion (Framer Motion) — built on a real design system, with
@@ -13,6 +14,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - claude
   - landing
@@ -21,11 +23,15 @@ examples:
   - Use claude landing composer for this task
   - Help me apply claude landing composer to my current project
 name_zh: "落地页分步构建"
+description_ar: "تركيب صفحة هبوط فاخرة متحركة قسمًا بقسم في Next.js + Tailwind + Motion (Framer Motion) — مبنية على نظام تصميم حقيقي، بنص تحريري وحركة تبدو مصنوعة بشريًا لا مولّدة من قالب. تُستخدم عند بناء أو إعادة بناء صفحة هبوط، أو موقع تسويقي، أو أقسام hero/ميزات/تسعير/CTA تحتاج إلى مظهر جاهز للإنتاج ومخصّص من اليوم الأول."
 description_zh: >-
   用 Next.js、Tailwind 和 Motion（Framer Motion）基于设计系统逐段搭建高端动态落地页，含编辑感文案和有意图的动效，避免模板化的 AI 生成感。
 examples_zh:
   - "用 Next.js 和 Tailwind 帮我逐段搭一个产品落地页，包含 hero、功能和定价"
   - "重写这个营销页的 hero 和 CTA 区块，让它看起来不像 AI 生成的"
+examples_ar:
+  - "استخدم مؤلّف صفحات الهبوط Claude لهذه المهمة"
+  - "ساعدني في تطبيق مؤلّف صفحات الهبوط Claude على مشروعي الحالي"
 ---
 
 # Claude Landing Composer

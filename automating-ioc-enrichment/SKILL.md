@@ -1,5 +1,6 @@
 ---
 name: "automating-ioc-enrichment"
+name_ar: "أتمتة إثراء IOC"
 description: >-
   'Automates the enrichment of raw indicators of compromise with multi-source threat intelligence context using SOAR platforms, Python pipelines, or TIP playbooks to reduce analyst triage time and standardize enrichment outputs. Use when building automated enrichment workflows integrated with SIEM alerts, email submission pipelines, or bulk IOC processing from threat feeds. Activates for requests involving SOAR enrichment, Cortex XSOAR, Splunk SOAR, TheHive, Python enrichment pipelines, or automated IOC processing. '
 author: "team-cybersecurity"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - ioc
   - enrichment
@@ -15,10 +17,14 @@ examples:
   - Use automating ioc enrichment for this task
   - Help me apply automating ioc enrichment to my current project
 name_zh: "IOC 情报富化自动化"
+description_ar: "يؤتمت إثراء مؤشرات الاختراق الخام بسياق استخبارات تهديد متعدد المصادر باستخدام منصات SOAR أو خطوط Python أو دفاتر TIP لتقليل وقت فرز المحلل وتوحيد مخرجات الإثراء. يُستخدم عند بناء تدفقات إثراء آلية مدمجة مع تنبيهات SIEM أو خطوط إرسال البريد أو معالجة IOC بالجملة من خلاصات التهديد. يُفعَّل مع الطلبات المتعلقة بإثراء SOAR أو Cortex XSOAR أو Splunk SOAR أو TheHive أو خطوط الإثراء بـ Python أو معالجة IOC الآلية."
 description_zh: "用 SOAR 平台（Cortex XSOAR、Splunk SOAR、TheHive）或 Python 管线自动为原始 IOC 富化多源威胁情报上下文，把 VirusTotal、Shodan、MISP 结果标准化输出并接入 SIEM 告警，减少分析师分诊时间。"
 examples_zh:
   - "写个 Python 管线把钓鱼邮件提交的 IOC 自动查 VirusTotal、Shodan 和 MISP 并回填告警"
   - "在 XSOAR 里配个 playbook，告警触发时自动富化 IOC 上下文再派给分析员"
+examples_ar:
+  - "استخدم أتمتة إثراء IOC لهذه المهمة"
+  - "ساعدني في تطبيق أتمتة إثراء IOC على مشروعي الحالي"
 ---
 # Automating IOC Enrichment
 

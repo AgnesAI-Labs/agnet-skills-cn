@@ -1,5 +1,6 @@
 ---
 name: "lang-writing-style"
+name_ar: "أسلوب الكتابة في مجلة Language"
 description: >-
   Use when polishing the prose and house style of a Language (LSA) manuscript so it reads for a general linguistics audience and conforms to the Language Style Sheet / Unified Style Sheet for Linguistics. Language prizes analysis legible across frameworks and subfields; jargon and single-formalism prose lose readers. Polishes and conforms; it does not build the argument.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - lang
   - style
@@ -15,10 +17,14 @@ examples:
   - Use lang writing style for this task
   - Help me apply lang writing style to my current project
 name_zh: "《Language》写作风格"
+description_ar: "استخدم هذه المهارة عند صقل النثر والأسلوب البيتي لمخطوطة في مجلة Language التابعة لجمعية LSA بحيث تُقرأ لجمهور لسانياتي عام وتتوافق مع Language Style Sheet / Unified Style Sheet for Linguistics. تقدّر Language التحليل المقروء عبر الأطر والمجالات الفرعية؛ والمصطلحات الخاصة والنثر داخل صيغة واحدة يفقدان القراء. تصقل وتوافق؛ ولا تبني الحجة."
 description_zh: "打磨《Language》稿件的行文与体例，使论证对通识语言学读者清晰可读，符合 Language Style Sheet 和语言学统一体例的引用格式，避免行话和单一形式体系腔调；只润色与统一体例，不构建论证。"
 examples_zh:
   - "帮我把这篇 Language 稿件改写成跨子领域读者也能读懂的写法"
   - "帮我按 Language Style Sheet 统一引用和格式"
+examples_ar:
+  - "استخدم أسلوب الكتابة في مجلة Language لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب الكتابة في مجلة Language على مشروعي الحالي"
 ---
 
 # Writing Style & House Style (lang-writing-style)

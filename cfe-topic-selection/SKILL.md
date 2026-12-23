@@ -1,5 +1,6 @@
 ---
 name: "cfe-topic-selection"
+name_ar: "اختيار موضوع CFE"
 description: >-
   Use when a Journal-of-Finance-and-Economics manuscript is at the topic-selection stage and the theoretical grounding, China-reality fit, marginal-contribution sentences, or venue match are unsettled. Produces the contribution-sentence template and the topic-fit checklist.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cfe
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use cfe topic selection for this task
   - Help me apply cfe topic selection to my current project
 name_zh: "《财经研究》选题定位"
+description_ar: "تُستخدم عندما تكون مخطوطة Journal of Finance and Economics في مرحلة اختيار الموضوع وتكون الأرضية النظرية أو الملاءمة للواقع الصيني أو جمل المساهمة الحدية أو ملاءمة الجهة غير محسومة. ينتج قالب جملة المساهمة وقائمة تحقق ملاءمة الموضوع."
 description_zh: "为《财经研究》稿件做选题阶段把关：检查理论根基、中国现实契合度、边际贡献句和刊物匹配度，给出贡献句模板与选题匹配清单，帮作者在《财经研究》《经济研究》和《管理世界》之间做选择。"
 examples_zh:
   - "我想冲《财经研究》，但边际贡献段写不出来，帮我用模板理清"
   - "这个选题更该投《财经研究》、《经济研究》还是《管理世界》？"
+examples_ar:
+  - "استخدم اختيار موضوع CFE لهذه المهمة"
+  - "ساعدني في تطبيق اختيار موضوع CFE على مشروعي الحالي"
 ---
 
 # 财经研究选题（cfe-topic-selection）

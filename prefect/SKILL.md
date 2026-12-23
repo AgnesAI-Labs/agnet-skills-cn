@@ -1,5 +1,6 @@
 ---
 name: prefect
+name_ar: "Prefect"
 description: >-
   Prefect is a Python workflow orchestration framework that turns functions into
   observable, retryable, schedulable data pipelines. Use when asked to
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - prefect
   - workflow-orchestration
@@ -24,11 +26,15 @@ examples:
   - Use prefect for this task
   - Help me apply prefect to my current project
 name_zh: "Prefect 工作流编排"
+description_ar: "Prefect إطار لتنسيق سير عمل Python يحوّل الدوال إلى خطوط بيانات قابلة للمراقبة وإعادة المحاولة والجدولة. يُستخدم عند طلب \"تنسيق خط Python\" أو \"جدولة تدفق بـ cron\" أو \"إضافة إعادة المحاولة والتخزين المؤقت للمهام\" أو \"نشر تدفق Prefect\" أو \"تشغيل عامل\" أو \"تنبيه عند فشل التدفق\". يغطي تدفقات ومهام Prefect 3.x وسياسات التخزين المؤقت وflow.serve ومجمعات العمل مع العمال وأداة prefect deploy وكتل المتغيرات وخطّافات الفشل."
 description_zh: >-
   Prefect 是 Python 工作流编排框架，能把普通函数变成可观测、可重试、可调度的数据管道，覆盖 Prefect 3.x 的 flow 与 task、缓存策略、work pool、部署 CLI 和失败告警。
 examples_zh:
   - "用 Prefect 给这个 ETL 流程加上每 30 分钟调度和 API 失败重试"
   - "把夜间任务部署成 Prefect flow，失败时给团队发告警"
+examples_ar:
+  - "استخدم Prefect لهذه المهمة"
+  - "ساعدني في تطبيق Prefect على مشروعي الحالي"
 ---
 
 # Prefect

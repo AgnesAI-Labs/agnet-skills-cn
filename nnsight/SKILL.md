@@ -1,5 +1,6 @@
 ---
 name: nnsight-remote-interpretability
+name_ar: "nnsight"
 description: >-
   Provides guidance for interpreting and manipulating neural network internals
   using nnsight with optional NDIF remote execution. Use when needing to run
@@ -11,6 +12,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - nnsight
   - ndif
@@ -21,11 +23,15 @@ examples:
   - Use nnsight remote interpretability for this task
   - Help me apply nnsight remote interpretability to my current project
 name_zh: "nnsight 模型内部解释"
+description_ar: "يوفّر إرشادات لتفسير ومعالجة البنى الداخلية للشبكات العصبية باستخدام nnsight مع تنفيذ بعيد اختياري عبر NDIF. استخدمه عند الحاجة إلى تشغيل تجارب قابلية تفسير على نماذج ضخمة (70B+) دون موارد GPU محلية، أو عند العمل مع أي معمارية PyTorch."
 description_zh: >-
   用 nnsight 检查并干预 PyTorch 模型内部激活，支持激活分析和激活修补实验，并可借助 NDIF 远程在 70B 以上大模型上运行同一份代码。
 examples_zh:
   - "用 nnsight 写一个对 GPT-2 中间层激活做分析的实验"
   - "本地没有 GPU，怎么通过 NDIF 远程对 70B 模型做激活修补？"
+examples_ar:
+  - "استخدم nnsight لهذه المهمة"
+  - "ساعدني في تطبيق nnsight على مشروعي الحالي"
 ---
 
 # nnsight: Transparent Access to Neural Network Internals

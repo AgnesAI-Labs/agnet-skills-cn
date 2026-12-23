@@ -1,5 +1,6 @@
 ---
 name: "chemical-reviews"
+name_ar: "مجلة Chemical Reviews"
 description: >-
   Use when targeting Chemical Reviews (Chem Rev) or deciding whether a chemistry review manuscript fits this ACS venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics. NOTE: Chemical Reviews is a largely INVITED venue; unsolicited primary-data manuscripts will be desk-rejected.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - chemical
   - reviews
@@ -15,10 +17,14 @@ examples:
   - Use chemical reviews for this task
   - Help me apply chemical reviews to my current project
 name_zh: "《Chemical Reviews》期刊定位"
+description_ar: "تُستخدم عند استهداف Chemical Reviews (Chem Rev) أو تحديد ما إذا كانت مخطوطة مراجعة كيميائية تناسب جهة ACS هذه. ترمّز ملاءمة المجلة والتأطير ومعيار المنهج والأدلة وأسلوب الدار وإعادة الفحص الرسمي قبل الإرسال واستدلالات الرفض المكتبي. ملاحظة: Chemical Reviews جهة بالدعوة في الغالب؛ المخطوطات غير المدعوة ذات البيانات الأولية ستُرفض مكتبيًا."
 description_zh: "判断化学综述稿件是否适合 ACS 旗下的 Chemical Reviews：解读该刊对权威大综述的定位、框架、行文体例和投稿复核要求，并提醒该刊多为约稿、未经邀请的原始数据论文会被直接拒稿。"
 examples_zh:
   - "我自荐写一篇 Chemical Reviews 综述，哪些情况和要求需要先知道？"
   - "这篇综述够不够 Chemical Reviews 的深度和覆盖度？"
+examples_ar:
+  - "استخدم مجلة Chemical Reviews لهذه المهمة"
+  - "ساعدني في تطبيق مجلة Chemical Reviews على مشروعي الحالي"
 ---
 
 # Chemical Reviews (chemical-reviews)

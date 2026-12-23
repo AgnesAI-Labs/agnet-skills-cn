@@ -1,5 +1,6 @@
 ---
 name: "annual-review-of-environment-and-resources"
+name_ar: "Annual Review of Environment and Resources"
 description: >-
   Use when targeting the Annual Review of Environment and Resources or deciding whether an environment-and-resources synthesis fits this invited-review venue. Encodes the journal's invited-review fit, the authoritative-synthesis bar, structure expectations, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - annual
   - review
@@ -17,10 +19,14 @@ examples:
   - Use annual review of environment and resources for this task
   - Help me apply annual review of environment and resources to my current project
 name_zh: "《Annual Review of Environment and Resources》匹配"
+description_ar: "يُستخدم عند استهداف Annual Review of Environment and Resources أو تحديد ما إذا كانت مراجعة تركيبية في البيئة والموارد تناسب منبر المراجعات المدعوة هذا. يضم معايير الملاءمة للمراجعات المدعوة ومعيار التركيب الموثوق وتوقعات البنية وإعادة التحقق الرسمية قبل التقديم واستدلالات الرفض المكتبي."
 description_zh: "环境与资源领域的综述是否适合投 Annual Review of Environment and Resources (AREAR)？该刊以邀稿综述为主，综合气候、能源、水、土地、生物多样性、生态系统与污染等议题，技能涵盖结构预期与桌拒判断。"
 examples_zh:
   - "我想为气候适应领域写综述，AREAR 的邀稿流程和结构要求是什么"
   - "帮我按 AREAR 的标准评估这份能源政策综述提案的权威性"
+examples_ar:
+  - "استخدم Annual Review of Environment and Resources لهذه المهمة"
+  - "ساعدني في تطبيق Annual Review of Environment and Resources على مشروعي الحالي"
 ---
 
 # Annual Review of Environment and Resources (annual-review-of-environment-and-resources)

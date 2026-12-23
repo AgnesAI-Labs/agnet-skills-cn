@@ -1,5 +1,6 @@
 ---
 name: "implementing-hashicorp-vault-dynamic-secrets"
+name_ar: "تنفيذ الأسرار الديناميكية في HashiCorp Vault"
 description: >-
   'Configures HashiCorp Vault dynamic secrets engines for database credentials, AWS IAM keys, and PKI certificates, with automatic generation, lease management, and rotation to eliminate static secrets in application configuration. Use when eliminating long-lived static credentials, configuring a Vault secrets engine, generating ephemeral database or cloud credentials, or automating credential rotation for compliance (PCI-DSS, NIST 800-53 IA-5). '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - hashicorp
   - vault
@@ -17,10 +19,14 @@ examples:
   - Use implementing hashicorp vault dynamic secrets for this task
   - Help me apply implementing hashicorp vault dynamic secrets to my current project
 name_zh: "HashiCorp Vault 动态凭据"
+description_ar: "يهيئ محركات الأسرار الديناميكية في HashiCorp Vault لبيانات اعتماد قواعد البيانات ومفاتيح AWS IAM وشهادات PKI، مع التوليد الآلي وإدارة الإيجار والتدوير لإزالة الأسرار الثابتة من إعدادات التطبيقات. استخدمه عند القضاء على بيانات الاعتماد الثابتة طويلة الأمد أو تكوين محرك أسرار Vault أو توليد بيانات اعتماد سحابية أو قاعدة بيانات مؤقتة أو أتمتة تدوير بيانات الاعتماد للامتثال (PCI-DSS وNIST 800-53 IA-5)."
 description_zh: "配置 HashiCorp Vault 动态密钥引擎，为数据库、AWS IAM 和 PKI 按需生成短期凭据并管理租约与自动轮换，消除配置文件里的长期静态密钥，符合 PCI-DSS、NIST 800-53 IA-5 等要求。"
 examples_zh:
   - "配置 Vault 数据库动态凭据引擎，让应用每次启动拿到短期数据库账号"
   - "把应用里写死的 AWS Access Key 换成 Vault 动态生成的 IAM 凭据"
+examples_ar:
+  - "استخدم تنفيذ الأسرار الديناميكية في HashiCorp Vault لهذه المهمة"
+  - "ساعدني في تطبيق تنفيذ الأسرار الديناميكية في HashiCorp Vault على مشروعي الحالي"
 ---
 
 # Implementing HashiCorp Vault Dynamic Secrets

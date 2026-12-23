@@ -1,5 +1,6 @@
 ---
 name: "telnyx-account-ruby"
+name_ar: "الحساب — Ruby SDK"
 description: >-
   Manage account balance, payments, invoices, webhooks, and view audit logs and detail records. This skill provides Ruby SDK examples.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - account
@@ -16,10 +18,14 @@ examples:
   - Use telnyx account ruby for this task
   - Help me apply telnyx account ruby to my current project
 name_zh: "Telnyx 账户账单与审计（Ruby）"
+description_ar: "أدِر رصيد الحساب والمدفوعات والفواتير وwebhooks، واعرض سجلات التدقيق وسجلات التفاصيل. توفّر هذه المهارة أمثلة Ruby SDK."
 description_zh: "通过 Telnyx Ruby SDK 管理账户余额、付款、发票和 webhook，并拉取审计日志及明细记录。"
 examples_zh:
   - "用 Ruby SDK 查账户余额和最近的审计日志"
   - "用 Ruby 管理 Telnyx 的 webhook 订阅"
+examples_ar:
+  - "استخدم الحساب — Ruby SDK لهذه المهمة"
+  - "ساعدني في تطبيق الحساب — Ruby SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

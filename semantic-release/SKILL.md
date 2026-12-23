@@ -1,5 +1,6 @@
 ---
 name: semantic-release
+name_ar: "الإصدار الدلالي التلقائي"
 description: >-
   Automates versioning and publishing: reads commit messages, picks the next
   semantic version, writes release notes and a changelog, tags the commit,
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
+category_name_ar: "إنتاجية المكتب"
 tags:
   - semantic-release
   - versioning
@@ -22,11 +24,15 @@ examples:
   - Use semantic release for this task
   - Help me apply semantic release to my current project
 name_zh: "semantic-release 自动发布"
+description_ar: "يؤتمت الإصدار والنشر: يقرأ رسائل الالتزام، ويختار الإصدار الدلالي التالي، ويكتب ملاحظات الإصدار وسجل التغييرات، ويضع وسمًا على الالتزام، وينشر إلى npm وينشئ إصدار GitHub. يُستخدم عندما يطلب المستخدم أتمتة النشر إلى npm أو إعداد semantic-release في GitHub Actions أو توليد CHANGELOG أو التوقف عن رفع الإصدارات يدويًا."
 description_zh: >-
   自动完成版本号管理和发布流程，根据提交信息判断下一个语义化版本，生成发布说明与变更日志、打标签、发布到 npm 并创建 GitHub Release。
 examples_zh:
   - "帮我在 GitHub Actions 里配置 semantic-release，推送后自动发 npm 包"
   - "把这个仓库的版本发布改成自动生成 CHANGELOG 和 GitHub Release"
+examples_ar:
+  - "استخدم الإصدار الدلالي التلقائي لهذه المهمة"
+  - "ساعدني في تطبيق الإصدار الدلالي التلقائي على مشروعي الحالي"
 ---
 
 # semantic-release

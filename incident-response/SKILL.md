@@ -1,5 +1,6 @@
 ---
 name: incident-response
+name_ar: "الاستجابة للحوادث"
 description: >-
   Handle a suspected security breach: triage, SEV1-SEV4 severity, escalation and
   forensic evidence, per NIST SP 800-61. Use whenever the user thinks they were
@@ -10,6 +11,7 @@ license: MIT
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - incident
   - response
@@ -17,11 +19,15 @@ examples:
   - Use incident response for this task
   - Help me apply incident response to my current project
 name_zh: "安全事件响应"
+description_ar: "يتعامل مع اختراق أمني مشتبه به: الفرز، والخطورة من SEV1 إلى SEV4، والتصعيد والأدلة الجنائية، وفق NIST SP 800-61. يُستخدم عندما يعتقد المستخدم أنه تعرّض للاختراق، أو يرى نشاطًا مريبًا أو مفتاحًا مسرّبًا. للانقطاعات: incident-commander."
 description_zh: >-
   按 NIST SP 800-61 处理疑似安全入侵，包括初步分诊、SEV1 到 SEV4 分级、升级路径、取证证据收集和监管通报义务，适用于怀疑被黑、发现异常活动或密钥泄露的场景。
 examples_zh:
   - "我们怀疑数据库被入侵了，帮我按 NIST 流程做初步分诊和分级"
   - "发现一个 API 密钥泄露，需要收集取证证据并判断要通知谁"
+examples_ar:
+  - "استخدم الاستجابة للحوادث لهذه المهمة"
+  - "ساعدني في تطبيق الاستجابة للحوادث على مشروعي الحالي"
 ---
 
 # Incident Response

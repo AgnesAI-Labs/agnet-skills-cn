@@ -1,17 +1,23 @@
 ---
 name: eas-update
+name_ar: "تحديث EAS"
 name_zh: "EAS 热更新"
+description_ar: "اضبط EAS Update واستخدمه لتحديثات JavaScript والأصول عبر الهواء مع expo-updates وEAS CLI. استخدمها عند إعداد تحديثات OTA، أو تهيئة الفروع/القنوات/إصدارات وقت التشغيل، أو النشر إلى معاينة/تصدير/إنتاج، أو اختبار التحديثات، أو تنقيح سبب استمرار بناء مثبت في إظهار الكود القديم. حمّلها لتحديثات TestFlight أو المعاينة أو الإنتاج التي لا تظهر، بما في ذلك أسئلة حول الإقلاعات الباردة أو إعادة فتح التطبيق. ليست لمقاييس صحة التحديث؛ استخدم eas-update-insights للتبني والأعطال ومراقبة الإطلاق."
 description: Configure and use EAS Update for over-the-air JavaScript and asset updates with expo-updates and EAS CLI. Use when setting up OTA updates, configuring branches/channels/runtime versions, publishing to preview/staging/production, testing updates, or debugging why an installed build still shows old code. Load for TestFlight, preview, or production updates that do not appear, including questions about cold launches or reopening the app. Not for update health metrics; use eas-update-insights for adoption, crashes, and rollout monitoring.
 description_zh: "配置和使用 EAS Update 做原生外 OTA 更新：expo-updates 与 EAS CLI、分支/渠道/runtime 版本配置、发布到预览/预发/生产，以及排查安装包仍显示旧代码的问题。发布 OTA 更新或排查更新不生效时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 examples:
   - "Publish an OTA update to production"
   - "Why does my build still show old code?"
 examples_zh:
   - "发布一次 OTA 更新到生产"
   - "为什么装好的包还是旧代码？"
+examples_ar:
+  - "انشر تحديث OTA إلى الإنتاج"
+  - "لماذا يظهر بنائي الكود القديم بعد؟"
 author: Expo
 version: 1.0.0
 tags:

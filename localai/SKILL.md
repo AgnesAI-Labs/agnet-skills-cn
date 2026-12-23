@@ -1,5 +1,6 @@
 ---
 name: localai
+name_ar: "LocalAI"
 description: >-
   Expert guidance for LocalAI, the open-source drop-in replacement for OpenAI's
   API that runs locally. Helps developers self-host LLMs, image generators,
@@ -11,6 +12,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - local-llm
   - self-hosted
@@ -21,11 +23,15 @@ examples:
   - Use localai for this task
   - Help me apply localai to my current project
 name_zh: "LocalAI 本地推理"
+description_ar: "إرشادات خبيرة حول LocalAI، البديل مفتوح المصدر والمتوافق تمامًا مع API الخاص بـ OpenAI والذي يعمل محليًا. يساعد المطورين على استضافة نماذج LLMs ومولدات الصور ونسخ الصوت إلى نص ونماذج تحويل النص إلى كلام بأنفسهم عبر API متوافقة مع OpenAI — دون الحاجة إلى GPU، وبشكل غير متصل بالكامل ومع خصوصية تامة."
 description_zh: >-
   指导部署开源的 LocalAI，用兼容 OpenAI 的本地 API 运行大语言模型、图像生成、语音转写和文本转语音，无需 GPU 且完全离线。
 examples_zh:
   - "怎么用 Docker 起一个 LocalAI 服务，给现有应用提供 OpenAI 兼容接口"
   - "在本地跑一个 embedding 模型给 RAG 管道用"
+examples_ar:
+  - "استخدم LocalAI لهذه المهمة"
+  - "ساعدني في تطبيق LocalAI على مشروعي الحالي"
 ---
 
 # LocalAI — Self-Hosted OpenAI Alternative

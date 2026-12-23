@@ -1,5 +1,6 @@
 ---
 name: "commres-tables-figures"
+name_ar: "جداول وأشكال أبحاث الاتصال"
 description: >-
   Use when building tables and figures for a Communication Research (CR) manuscript so exhibits are self-contained, accessible, and formatted to APA. CR is quantitative, so exhibits must show effect sizes and uncertainty, not just stars. Designs exhibits; it does not run the analysis.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - commres
   - tables
@@ -16,10 +18,14 @@ examples:
   - Use commres tables figures for this task
   - Help me apply commres tables figures to my current project
 name_zh: "《Communication Research》图表规范"
+description_ar: "استخدمه عند بناء الجداول والأشكال لمخطوطة Communication Research (CR) بحيث تكون المعروضات مكتفية بذاتها ومتاحة ومنسقة بأسلوب APA. CR كمية، لذا يجب أن تُظهر المعروضات أحجام التأثير وعدم اليقين، لا النجوم فقط. يصمم المعروضات؛ ولا يشغّل التحليل."
 description_zh: "为 Communication Research 设计符合 APA 的表格和图件：每张表图自包含、可读、展示效应量和不确定性而不只是星号，清晰呈现中介、调节和测量结果。"
 examples_zh:
   - "帮我按 APA 重新设计 Communication Research 的结果表，加上置信区间和效应量"
   - "我的中介分析图太乱，帮我改成自包含、带不确定性的图件"
+examples_ar:
+  - "استخدم جداول وأشكال أبحاث الاتصال لهذه المهمة"
+  - "ساعدني في تطبيق جداول وأشكال أبحاث الاتصال على مشروعي الحالي"
 ---
 
 # Tables & Figures (commres-tables-figures)

@@ -1,5 +1,6 @@
 ---
 name: adversarial-reviewer
+name_ar: "المراجع العدائي"
 description: >-
   Tough, critical review of a diff or PR before merge, through hostile reviewer
   personas that catch shared blind spots. Use whenever the user wants a change
@@ -10,6 +11,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - adversarial
   - reviewer
@@ -17,11 +19,15 @@ examples:
   - Use adversarial reviewer for this task
   - Help me apply adversarial reviewer to my current project
 name_zh: "对抗式代码审查"
+description_ar: "مراجعة قاسية ونقدية لفرق (diff) أو PR قبل الدمج، عبر شخصيات مراجع معادية تكشف النقاط العمياء المشتركة. يُستخدم كلما أراد المستخدم تمزيق تغيير ما، أو رأيًا ثانيًا قاسيًا، أو شعر أن المراجعة الذاتية كانت متوافقة أكثر من اللازم."
 description_zh: >-
   合并前用三种敌意审查者角色（破坏者、新人、安全审计员）对 diff 或 PR 做严苛审查，强制每人至少找出一个问题，按严重程度分级并在多个角色同时命中时升级等级，避免走过场的审查。
 examples_zh:
   - "帮我把这个 PR 往死里审一遍，找出合并前必须修的问题"
   - "我的自审总觉得没问题，用对抗式审查从安全和可维护性角度挑刺"
+examples_ar:
+  - "استخدم المراجع العدائي لهذه المهمة"
+  - "ساعدني في تطبيق المراجع العدائي على مشروعي الحالي"
 ---
 
 # Adversarial Code Reviewer

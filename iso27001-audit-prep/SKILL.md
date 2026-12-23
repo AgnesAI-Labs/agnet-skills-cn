@@ -1,5 +1,6 @@
 ---
 name: iso27001-audit-prep
+name_ar: "التحضير لتدقيق ISO 27001"
 description: >-
   Use for /compliance-os:iso27001-audit-prep, or before an ISO 27001 internal,
   surveillance or stage 1 audit.
@@ -9,6 +10,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - iso27001
   - audit
@@ -17,11 +19,15 @@ examples:
   - Use iso27001 audit prep for this task
   - Help me apply iso27001 audit prep to my current project
 name_zh: "ISO 27001 审核准备"
+description_ar: "يُستخدم لـ /compliance-os:iso27001-audit-prep، أو قبل تدقيق داخلي أو دوري أو تدقيق المرحلة 1 وفق ISO 27001."
 description_zh: >-
   在 ISO 27001 内审、监督审核或一阶段审核前，通过六个抽样问题检查审核范围与三年覆盖、风险登记册、权限评审、供应商、事件响应和管理评审证据。
 examples_zh:
   - "帮我准备 ISO 27001 监督审核，检查最近四个季度的权限评审记录"
   - "核对风险登记册和附录 A 控制措施的对应关系"
+examples_ar:
+  - "استخدم التحضير لتدقيق ISO 27001 لهذه المهمة"
+  - "ساعدني في تطبيق التحضير لتدقيق ISO 27001 على مشروعي الحالي"
 ---
 
 # /compliance-os:iso27001-audit-prep — ISO 27001 ISMS Audit Forcing Questions

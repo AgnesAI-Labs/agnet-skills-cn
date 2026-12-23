@@ -1,5 +1,6 @@
 ---
 name: "prl-length-management"
+name_ar: "إدارة طول PRL"
 description: >-
   Use when a Physical Review Letters manuscript exceeds the strict deductible length limit, where figures, tables, and displayed equations count as word equivalents against the 3750-word budget. Triages what to cut, compress, or move to Supplemental Material; does not rewrite content from scratch.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - prl
   - length
@@ -16,10 +18,14 @@ examples:
   - Use prl length management for this task
   - Help me apply prl length management to my current project
 name_zh: "《Physical Review Letters》篇幅管理"
+description_ar: "يُستخدم عندما تتجاوز مخطوطة Physical Review Letters حد الطول الصارم القابل للخصم، حيث تُحتسب الأشكال والجداول والمعادلات المعروضة كمعادلات كلمات مقابل ميزانية 3750 كلمة. يفرز ما يجب قصّه أو ضغطه أو نقله إلى Supplemental Material؛ ولا يعيد كتابة المحتوى من الصفر."
 description_zh: "当 Physical Review Letters（PRL）稿件超出 3750 词核心字数额度时使用：PRL 把图、表和独立公式都按等价词数计入篇幅，技能帮你判定每张图或公式实际占多少空间，并决定哪些内容该删、压缩或移到补充材料与 End Matter。只做篇幅取舍，不重写内容。"
 examples_zh:
   - "我的 PRL 正文超了 3750 词，帮我算一下图表和公式占了多少额度并给删减方案"
   - "这篇物理评论快报马上要截稿，帮我判断哪些段落和公式可以挪到补充材料"
+examples_ar:
+  - "استخدم إدارة طول PRL لهذه المهمة"
+  - "ساعدني في تطبيق إدارة طول PRL على مشروعي الحالي"
 ---
 
 # PRL Length Management (prl-length-management)

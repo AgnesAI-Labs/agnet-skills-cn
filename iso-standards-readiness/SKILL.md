@@ -1,5 +1,6 @@
 ---
 name: iso-standards-readiness
+name_ar: "جاهزية معايير ISO"
 description: >-
   Prepares and structurally reviews readiness evidence for ISO management-system
   and laboratory-competence standards - ISO 13485 medical device QMS, ISO 14971
@@ -17,6 +18,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - iso
   - standards
@@ -25,11 +27,15 @@ examples:
   - Use iso standards readiness for this task
   - Help me apply iso standards readiness to my current project
 name_zh: "ISO 标准就绪证据整理"
+description_ar: "يُعد ويراجع هيكلياً أدلة الجاهزية لمعايير أنظمة الإدارة ISO والكفاءة المخبرية — نظام إدارة الجودة للأجهزة الطبية ISO 13485، وإدارة مخاطر الأجهزة ISO 14971، ومختبرات الاختبار والمعايرة ISO/IEC 17025، والمختبرات الطبية ISO 15189. يُستخدم عند تنظيم النطاق المعلن، والوثائق المضبوطة، وملفات إدارة المخاطر، ونطاق الاعتماد، والتتبعية، وCAPA، وضوابط المزوّدين الخارجيين، وبيانات الأدلة المحلية المحدودة، وعند فصل شهادة ISO عن اعتماد المختبرات، وتفتيش FDA QMSR، وشهادة CLIA، وMDSAP، وحدود أدلة EU MDR/IVDR. ليس لتحديد الإلزام القانوني أو قرارات الامتثال أو الشهادات أو الاعتماد؛ ولا يحتوي على نصوص البنود."
 description_zh: >-
   针对 ISO 13485、ISO 14971、ISO/IEC 17025 和 ISO 15189 等管理体系与实验室能力标准，整理并结构化审查范围、受控文件、风险管理文件、CAPA 与可追溯性等就绪证据。
 examples_zh:
   - "帮我把 ISO 13485 的受控文件和风险管理文件整理成就绪证据清单"
   - "为 ISO/IEC 17025 实验室认可准备可追溯性证据清单"
+examples_ar:
+  - "استخدم جاهزية معايير ISO لهذه المهمة"
+  - "ساعدني في تطبيق جاهزية معايير ISO على مشروعي الحالي"
 ---
 
 # ISO Standards Readiness Evidence Preparation

@@ -1,5 +1,6 @@
 ---
 name: paddle
+name_ar: "Paddle"
 description: >-
   Paddle is a merchant-of-record payments platform that sells software on a
   company's behalf and handles checkout, subscriptions, sales tax, VAT and
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - paddle
   - payments
@@ -23,11 +25,15 @@ examples:
   - Use paddle for this task
   - Help me apply paddle to my current project
 name_zh: "Paddle 订阅计费"
+description_ar: "Paddle منصة مدفوعات بصفة تاجر مسجّل تبيع البرمجيات نيابة عن الشركة وتتولى الدفع والاشتراكات وضرائب المبيعات وVAT والفوترة. استخدمه عندما يطلب المستخدم إضافة فوترة اشتراكات دون التعامل مع الامتثال الضريبي، أو قبول مدفوعات دولية، أو دمج Paddle Checkout أو webhooks، أو بناء نظام فوترة SaaS على Paddle Billing، أو السماح للعملاء بإدارة الاشتراكات وإلغائها."
 description_zh: >-
   Paddle 是记录商户模式的支付平台，代为处理结账、订阅、税费和发票，可用于接入 Paddle Checkout、处理 Webhook 并构建 SaaS 订阅计费系统。
 examples_zh:
   - "在 Next.js 应用里用 Paddle Billing 卖 Pro 订阅，先在沙箱测试"
   - "帮我接入 Paddle Webhook，同步用户订阅状态并生成客户门户管理链接"
+examples_ar:
+  - "استخدم Paddle لهذه المهمة"
+  - "ساعدني في تطبيق Paddle على مشروعي الحالي"
 ---
 
 # Paddle

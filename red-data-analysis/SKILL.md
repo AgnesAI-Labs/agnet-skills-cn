@@ -1,5 +1,6 @@
 ---
 name: "red-data-analysis"
+name_ar: "تحليل البيانات في RED"
 description: >-
   Use when building or auditing the quantitative analysis behind a Review of Economic Dynamics (RED) manuscript — calibration, moment-matching, structural estimation, and numerical-solution discipline for dynamic models, plus reproducible-computation hygiene that the RED code-first culture expects. Lighter on raw empirics for purely theoretical papers; focused on numerical examples and reproducible computation there.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - red
   - data
@@ -16,10 +18,14 @@ examples:
   - Use red data analysis for this task
   - Help me apply red data analysis to my current project
 name_zh: "《Review of Economic Dynamics》数据分析"
+description_ar: "استخدمه عند بناء أو تدقيق التحليل الكمي وراء مخطوطة Review of Economic Dynamics (RED) — المعايرة ومطابقة العزوم والتقدير البنيوي وانضباط الحل العددي للنماذج الديناميكية، إضافة إلى نظافة الحساب القابل للتكرار التي تتوقعها ثقافة RED القائمة على الكود أولًا. أخف على التجريب الخام للأوراق النظرية البحتة؛ ويركز هناك على الأمثلة العددية والحساب القابل للتكرار."
 description_zh: "构建或审查《Review of Economic Dynamics》（RED）稿件背后的定量分析：涵盖校准、矩匹配、结构估计和动态模型的数值求解规范，以及 RED 代码优先文化要求的可复现计算；纯理论论文则侧重数值示例与可复现性。适合整理模型拟合和计算流程时使用。"
 examples_zh:
   - "帮我检查 RED 论文的校准表和矩匹配过程，参数来源有没有交代清楚"
   - "我的动态模型数值求解结果不可复现，帮我按 RED 的代码优先要求整理计算流程"
+examples_ar:
+  - "استخدم تحليل البيانات في RED لهذه المهمة"
+  - "ساعدني في تطبيق تحليل البيانات في RED على مشروعي الحالي"
 ---
 
 # Quantitative Analysis for RED (red-data-analysis)

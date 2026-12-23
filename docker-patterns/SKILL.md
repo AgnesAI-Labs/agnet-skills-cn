@@ -1,17 +1,23 @@
 ---
 name: docker-patterns
+name_ar: "أنماط Docker"
 name_zh: "Docker 模式"
+description_ar: "أنماط Docker وDocker Compose للتطوير المحلي، وأمان الحاويات، والشبكات، واستراتيجيات الأحجام، وتنسيق الخدمات المتعددة. استخدمها عند إعداد بيئات تطوير محوّلة إلى حاويات أو مراجعة تهيئات Docker."
 description: Docker and Docker Compose patterns for local development, container security, networking, volume strategies, and multi-service orchestration. Use when setting up containerized development environments or reviewing Docker configurations.
 description_zh: "Docker 与 Docker Compose 模式：本地开发环境、容器安全、网络、卷策略与多服务编排。搭建容器化开发环境或评审 Docker 配置时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Set up Docker Compose for local dev"
   - "Review our Dockerfile for security issues"
 examples_zh:
   - "给本地开发配一套 Docker Compose"
   - "检查一下我们的 Dockerfile 有没有安全问题"
+examples_ar:
+  - "أعدّ Docker Compose للتطوير المحلي"
+  - "راجع Dockerfile لدينا بحثًا عن مشكلات أمنية"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

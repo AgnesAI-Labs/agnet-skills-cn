@@ -1,5 +1,6 @@
 ---
 name: "conext-workflow"
+name_ar: "سير عمل CoNEXT"
 description: >-
   Use when planning an ACM CoNEXT campaign backward from a deadline, covering the choice between the December and June submission cycles, the mandatory registration step, the one-shot major-revision window, the reproducibility badge opt-in due at submission, PACMNET camera-ready, and presentation — all on CoNEXT's distinctive two-cycles-per-year calendar.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - conext
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use conext workflow for this task
   - Help me apply conext workflow to my current project
 name_zh: "ACM CoNEXT 投稿流程"
+description_ar: "استخدمه عند تخطيط حملة ACM CoNEXT عكسياً من موعد نهائي، ويغطي الاختيار بين دورتي التقديم في ديسمبر ويونيو، وخطوة التسجيل الإلزامية، ونافذة المراجعة الكبرى لمرة واحدة، والموافقة الاختيارية على شارة قابلية التكرار المستحقة عند التقديم، ونسخة PACMNET النهائية، والعرض — كل ذلك على تقويم CoNEXT المميز ذي الدورتين سنوياً."
 description_zh: "从截稿日倒排整个 ACM CoNEXT 投稿计划，覆盖 12 月与 6 月双周期选择、强制注册、one-shot major revision 窗口、截稿时的可复现徽章 opt-in、PACMNET camera-ready 与会议报告。"
 examples_zh:
   - "帮我按 CoNEXT 12 月截稿倒排一份从注册到 camera-ready 的时间表"
   - "CoNEXT 从投稿到开会各阶段的关键节点和风险帮我列出来"
+examples_ar:
+  - "استخدم سير عمل CoNEXT لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل CoNEXT على مشروعي الحالي"
 ---
 
 # CoNEXT Workflow

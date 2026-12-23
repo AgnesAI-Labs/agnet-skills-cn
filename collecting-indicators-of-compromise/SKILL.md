@@ -1,5 +1,6 @@
 ---
 name: "collecting-indicators-of-compromise"
+name_ar: "جمع مؤشرات الاختراق"
 description: >-
   'Systematically collects, categorizes, and distributes indicators of compromise (IOCs) during and after security incidents to enable detection, blocking, and threat intelligence sharing. Covers network, host, email, and behavioral indicators using STIX/TAXII formats and threat intelligence platforms. Activates for requests involving IOC collection, indicator extraction, threat indicator sharing, compromise indicators, STIX export, or IOC enrichment. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - collecting
   - indicators
@@ -16,10 +18,14 @@ examples:
   - Use collecting indicators of compromise for this task
   - Help me apply collecting indicators of compromise to my current project
 name_zh: "失陷指标收集与共享"
+description_ar: "يجمع ويصنّف ويوزع مؤشرات الاختراق (IOCs) بشكل منهجي أثناء الحوادث الأمنية وبعدها لتمكين الاكتشاف والحجب ومشاركة استخبارات التهديدات. يغطي مؤشرات الشبكة والمضيف والبريد والسلوك باستخدام تنسيقات STIX/TAXII ومنصات استخبارات التهديدات. يُفعّل للطلبات المتعلقة بجمع IOC أو استخراج المؤشرات أو مشاركة مؤشرات التهديد أو مؤشرات الاختراق أو تصدير STIX أو إثراء IOC."
 description_zh: "在安全事件期间及事后系统收集、分类和分发失陷指标（IOC），覆盖网络、主机、邮件和行为指标，支持 STIX/TAXII 格式与 MISP、OpenCTI 等威胁情报平台，并可做 IOC 富化与风险评分。"
 examples_zh:
   - "从这次事件的主机日志和流量里提取网络、主机、邮箱类 IOC 并导出 STIX"
   - "把整理好的失陷指标富化后共享给行业 ISAC 和内部 SIEM 检测规则"
+examples_ar:
+  - "استخدم جمع مؤشرات الاختراق لهذه المهمة"
+  - "ساعدني في تطبيق جمع مؤشرات الاختراق على مشروعي الحالي"
 ---
 
 # Collecting Indicators of Compromise

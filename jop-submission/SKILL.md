@@ -1,5 +1,6 @@
 ---
 name: "jop-submission"
+name_ar: "التقديم إلى JOP"
 description: >-
   Use when running the final pre-submission preflight for The Journal of Politics (JOP) via Editorial Manager — category selection, double-blind preparation, the page budget (Research Article <= 35 / Short Article <= 10, double-spaced 12-point), the Online Appendix <= 25 pages, abstract and keywords, and JOP Style Guide formatting. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jop
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use jop submission for this task
   - Help me apply jop submission to my current project
 name_zh: "《The Journal of Politics》投稿检查"
+description_ar: "استخدم هذه المهارة عند إجراء الفحص النهائي قبل التقديم إلى مجلة السياسة (The Journal of Politics، JOP) عبر Editorial Manager — اختيار الفئة، وإعداد السرية المزدوجة، وحد الصفحات (Research Article ≤35 / Short Article ≤10، تباعد مزدوج بحجم 12 نقطة)، والملحق الإلكتروني ≤25 صفحة، والملخص والكلمات المفتاحية، وتنسيق دليل أسلوب JOP. فحوص نهائية؛ ولا تصوغ المحتوى."
 description_zh: "通过 Editorial Manager 向《The Journal of Politics》（JOP）提交前的最终预检：选文章类别、做双盲匿名、控制页数（研究论文 35 页、短文 10 页、双倍行距 12 号字）、在线附录 25 页上限，以及摘要关键词和 JOP 格式指南。"
 examples_zh:
   - "明天要提交 JOP，帮我把 Research Article 的页数、双盲和在线附录逐项检查一遍"
   - "帮我看这篇 JOP 短文是否超过 10 页，并检查摘要关键词和格式指南"
+examples_ar:
+  - "استخدم التقديم إلى JOP لهذه المهمة"
+  - "ساعدني في تطبيق التقديم إلى JOP على مشروعي الحالي"
 ---
 
 # Submission Preflight (jop-submission)

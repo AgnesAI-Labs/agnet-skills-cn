@@ -1,5 +1,6 @@
 ---
 name: "jpe-topic-selection"
+name_ar: "اختيار الموضوع في JPE"
 description: >-
   Use when scoping or framing a research question for a Journal of Political Economy (JPE) manuscript and you need to test whether it is "JPE-shaped" — i.e., a mechanism-driven economic question, not an atheoretical correlation. Diagnoses fit and frames the contribution; it does not design the empirics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jpe
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use jpe topic selection for this task
   - Help me apply jpe topic selection to my current project
 name_zh: "《Journal of Political Economy》选题定位"
+description_ar: "استخدم هذه المهارة عند تحديد نطاق سؤال بحثي أو تأطيره لمخطوطة في Journal of Political Economy (JPE) وعندما تحتاج إلى اختبار ما إذا كان «على شكل JPE» — أي سؤال اقتصادي مدفوع بالآلية، لا ارتباط بلا نظرية. تشخص الملاءمة وتؤطر المساهمة؛ ولا تصمم الأعمال التجريبية."
 description_zh: "判断研究问题是否具有 JPE 强调的机制驱动与价格理论内核，对标 JPE 本体和 2023 年新设的 JPE Microeconomics、JPE Macroeconomics 子刊，诊断选题契合度并框定贡献。适合投稿前定方向、排查仅停留在相关关系的选题。"
 examples_zh:
   - "这个题目只有 X 与 Y 的相关性，帮我判断够不够 JPE 的机制驱动标准"
   - "我的论文在 JPE 本体和 JPE Microeconomics 之间该投哪个"
+examples_ar:
+  - "استخدم اختيار الموضوع في JPE لهذه المهمة"
+  - "ساعدني في تطبيق اختيار الموضوع في JPE على مشروعي الحالي"
 ---
 
 # Topic Selection & Fit (jpe-topic-selection)

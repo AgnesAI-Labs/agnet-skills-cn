@@ -1,5 +1,6 @@
 ---
 name: haystack
+name_ar: "Haystack"
 description: >-
   Haystack is an open-source Python framework by deepset for building RAG
   pipelines, search systems and LLM agents from composable components (document
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - rag
   - pipeline
@@ -23,11 +25,15 @@ examples:
   - Use haystack for this task
   - Help me apply haystack to my current project
 name_zh: "Haystack RAG 框架"
+description_ar: "Haystack إطار عمل Python مفتوح المصدر من deepset لبناء خطوط RAG وأنظمة البحث ووكلاء LLM من مكوّنات قابلة للتركيب (مخازن المستندات والاسترجاع ومُنشئات المطالبات ومولّدات المحادثة والوكلاء). استخدمه عندما يريد المستخدم بناء خط أنابيب Haystack أو تصحيحه، أو كتابة مكوّن مخصص، أو فهرسة المستندات للاسترجاع، أو بناء وكيل بأدوات، أو ترحيل الكود من Haystack 2.x إلى 3.x."
 description_zh: >-
   Haystack 是 deepset 开源的 Python 框架，用可组合组件搭建 RAG 管线、搜索系统和带工具的 LLM 智能体，支持自定义组件、文档索引及 2.x 到 3.x 迁移。
 examples_zh:
   - "用 Haystack 搭一个基于发布说明文档的 RAG 问答管线"
   - "写一个自定义 Haystack 过滤组件，不调用 API 也能测试"
+examples_ar:
+  - "استخدم Haystack لهذه المهمة"
+  - "ساعدني في تطبيق Haystack على مشروعي الحالي"
 ---
 
 # Haystack — LLM Application Framework by deepset

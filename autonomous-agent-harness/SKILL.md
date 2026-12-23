@@ -1,17 +1,23 @@
 ---
 name: autonomous-agent-harness
+name_ar: "إطار الوكلاء المستقلين"
 name_zh: "自主智能体框架"
+description_ar: "يحوّل Claude Code إلى نظام وكلاء آلي بالكامل بمذاكرة دائمة وعمليات مجدولة واستخدام كمبيوتر وقائمة انتظار مهام. يستبدل أطر الوكلاء المستقلة (Hermes وAutoGPT) بالاستفادة من crons الأصلية في Claude Code وdispatch وأدوات MCP والذاكرة. يُستخدم عندما يريد المستخدم تشغيلًا آليًا مستمرًا أو مهام مجدولة أو حلقات وكلاء ذاتية التوجيه."
 description: Claude Codeを永続的なメモリ、スケジュール済み操作、コンピュータ使用、タスクキューイングを備えた完全自動エージェントシステムに変換します。スタンドアロンエージェントフレームワーク（Hermes、AutoGPT）を、Claude Codeのネイティブcrons、dispatch、MCPツール、メモリを活用して置き換えます。ユーザーが継続的な自動操作、スケジュール済みタスク、または自己指令エージェントループを望む場合に使用します。
 description_zh: "仅用原生能力与 MCP 服务器把 Claude Code 变成持久的自主智能体系统：持久记忆、定时任务、计算机使用与任务排队，替代独立智能体框架。需要持续自动操作或自我指令循环时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Turn Claude Code into an autonomous agent"
   - "Schedule self-directed tasks with persistent memory"
 examples_zh:
   - "把 Claude Code 改造成自主智能体"
   - "配上持久记忆和定时自派任务"
+examples_ar:
+  - "حوّل Claude Code إلى وكيل مستقل"
+  - "جدول مهام ذاتية التوجيه بمذاكرة دائمة"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

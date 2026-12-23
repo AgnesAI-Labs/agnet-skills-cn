@@ -1,5 +1,6 @@
 ---
 name: "correlating-security-events-in-qradar"
+name_ar: "ربط الأحداث الأمنية في QRadar"
 description: >-
   'Correlates security events in IBM QRadar SIEM using AQL (Ariel Query Language), custom rules, building blocks, and offense management to detect multi-stage attacks across network, endpoint, and application log sources. Use when SOC analysts need to investigate QRadar offenses, build correlation rules, or tune detection logic for reducing false positives. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - correlating
   - security
@@ -17,10 +19,14 @@ examples:
   - Use correlating security events in qradar for this task
   - Help me apply correlating security events in qradar to my current project
 name_zh: "QRadar 安全事件关联"
+description_ar: "يربط الأحداث الأمنية في IBM QRadar SIEM باستخدام AQL ‏(Ariel Query Language)، والقواعد المخصصة، ووحدات البناء، وإدارة الهجمات لاكتشاف الهجمات متعددة المراحل عبر مصادر سجلات الشبكة ونقاط النهاية والتطبيقات. استخدمه عندما يحتاج محللو SOC إلى التحقيق في هجمات QRadar، أو بناء قواعد ارتباط، أو ضبط منطق الكشف لتقليل الإنذارات الكاذبة."
 description_zh: "在 IBM QRadar SIEM 中用 AQL 查询、自定义关联规则、building blocks 和 offense 管理，跨网络、终端与应用日志识别多阶段攻击，并调优检测逻辑降低误报。"
 examples_zh:
   - "帮我用一个 AQL 查询梳理这个 QRadar offense 的全部关联事件和时间线"
   - "写几条 QRadar 自定义关联规则来识别跨日志源的多阶段攻击，并压低误报"
+examples_ar:
+  - "استخدم ربط الأحداث الأمنية في QRadar لهذه المهمة"
+  - "ساعدني في تطبيق ربط الأحداث الأمنية في QRadar على مشروعي الحالي"
 ---
 # Correlating Security Events in QRadar
 

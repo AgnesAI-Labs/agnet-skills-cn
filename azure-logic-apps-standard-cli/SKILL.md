@@ -1,17 +1,23 @@
 ---
 name: azure-logic-apps-standard-cli
+name_ar: "Azure Logic Apps Standard (CLI)"
 name_zh: "Logic Apps CLI"
+description_ar: "ينشئ ويفحص ويتحقق ويختبر ويشغّل ويصحح ويحزم وينشر مشاريع Azure Logic Apps Standard باستخدام امتداد logicapp في Azure CLI. يُستخدم لتأليف سير عمل Standard ومساحات العمل الاختيارية واكتشاف الموصّلات والاتصالات القائمة على الهوية وأوقات التشغيل المحلية واختبارات سير العمل الأصلية وعمليات دورة الحياة السحابية المعتمدة. ليس لتطوير سير عمل Consumption فقط."
 description: Create, inspect, validate, test, run, debug, package, and deploy Azure Logic Apps Standard projects using the Azure CLI logicapp extension. Use for Standard workflow authoring, optional workspaces, connector discovery, identity-based connections, local runtimes, native workflow tests, and approved cloud lifecycle operations. Not for Consumption-only workflow development.
 description_zh: "用 Azure CLI logicapp 扩展创建、检查、验证、测试、运行、调试、打包和部署 Logic Apps Standard 项目：工作流编写、连接器发现、基于身份的连接、本地运行时与云端生命周期操作。不适用于 Consumption 工作流。"
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
+category_name_ar: "إنتاجية المكتب"
 examples:
   - "Run this Logic Apps Standard workflow locally"
   - "Validate and package the project before deploying"
 examples_zh:
   - "本地跑一下这个 Logic Apps Standard 工作流"
   - "部署前验证并打包这个项目"
+examples_ar:
+  - "شغّل سير عمل Logic Apps Standard هذا محليًا"
+  - "تحقق من المشروع واحزمه قبل النشر"
 author: GitHub
 version: 1.0.0
 tags:

@@ -1,5 +1,6 @@
 ---
 name: "telnyx-whatsapp-ruby"
+name_ar: "WhatsApp — Ruby SDK"
 description: >-
   Send WhatsApp messages, manage templates, WABAs, and phone numbers via the Telnyx WhatsApp Business API.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - whatsapp
@@ -16,10 +18,14 @@ examples:
   - Use telnyx whatsapp ruby for this task
   - Help me apply telnyx whatsapp ruby to my current project
 name_zh: "Telnyx WhatsApp 消息（Ruby）"
+description_ar: "أرسل رسائل WhatsApp، وأدِر القوالب وWABAs وأرقام الهاتف عبر Telnyx WhatsApp Business API."
 description_zh: "Ruby 客户端发送 WhatsApp 消息并管理 Telnyx WhatsApp 模板、WABA 与号码配置。"
 examples_zh:
   - "Ruby 里怎么通过 Telnyx 发 WhatsApp 消息"
   - "用 Ruby SDK 创建和管理 WhatsApp 模板"
+examples_ar:
+  - "استخدم WhatsApp — Ruby SDK لهذه المهمة"
+  - "ساعدني في تطبيق WhatsApp — Ruby SDK على مشروعي الحالي"
 ---
 
 # Telnyx WhatsApp Business API - Ruby

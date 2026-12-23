@@ -1,5 +1,6 @@
 ---
 name: "medical-image-computing-and-computer-assisted-intervention"
+name_ar: "الحوسبة في الصور الطبية والتدخل بمساعدة الحاسوب"
 description: >-
   Use when targeting International Conference on Medical Image Computing and Computer Assisted Intervention (MICCAI) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for medical imaging AI.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - medical
   - image
@@ -19,10 +21,14 @@ examples:
   - Use medical image computing and computer assisted intervention for this task
   - Help me apply medical image computing and computer assisted intervention to my current project
 name_zh: "MICCAI 投稿定位"
+description_ar: "استخدمه عند استهداف المؤتمر الدولي لحوسبة الصور الطبية والتدخل بمساعدة الحاسوب (MICCAI) أو تقرير ما إذا كانت مخطوطة علوم حاسوب تناسب هذه المنصة. يشفّر ملاءمة المؤتمر، والتأطير، ومعيار الأدلة، وفحوص دورة التقديم، وموقف الرد، ومخاطر الرفض المكتبي للذكاء الاصطناعي في التصوير الطبي."
 description_zh: "评估医学影像人工智能稿件是否适合 MICCAI 会议，关注医学影像分析、影像引导干预、计算解剖和临床验证，考察临床任务落点、稳健验证和效用表述，并提示投稿周期、反驳与桌拒风险。"
 examples_zh:
   - "我这个医学影像分割论文适合投 MICCAI 吗"
   - "帮我按 MICCAI 的评审标准检查临床验证设计是不是过于乐观"
+examples_ar:
+  - "استخدم الحوسبة في الصور الطبية والتدخل بمساعدة الحاسوب لهذه المهمة"
+  - "ساعدني في تطبيق الحوسبة في الصور الطبية والتدخل بمساعدة الحاسوب على مشروعي الحالي"
 ---
 
 # International Conference on Medical Image Computing and Computer Assisted Intervention (MICCAI)

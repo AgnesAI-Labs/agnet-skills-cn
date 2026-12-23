@@ -1,5 +1,6 @@
 ---
 name: "systems-engineering-theory-and-practice"
+name_ar: "نظرية وممارسة هندسة الأنظمة"
 description: >-
   Use when targeting 《系统工程理论与实践》(Systems Engineering Theory and Practice — 中国系统工程学会会刊, 中国科协主管, 1981 年创刊月刊, 国自然管理科学 A 级 / EI 收录) or deciding whether a Chinese systems-engineering/management-science manuscript fits this venue. Encodes the journal's fit, framing, abstract/citation house style, review timeline, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - systems
   - engineering
@@ -17,10 +19,14 @@ examples:
   - Use systems engineering theory and practice for this task
   - Help me apply systems engineering theory and practice to my current project
 name_zh: "《系统工程理论与实践》期刊匹配"
+description_ar: "استخدمه عند استهداف 《系统工程理论与实践》(Systems Engineering Theory and Practice — مجلة الجمعية الصينية لهندسة الأنظمة، بإشراف الجمعية الصينية للعلوم والتكنولوجيا، شهرية تأسست 1981، صنف A في العلوم الإدارية للمؤسسة الوطنية للعلوم الطبيعية / مفهرسة في EI) أو تقرير ما إذا كانت مخطوطة صينية في هندسة الأنظمة/علوم الإدارة تناسب هذا المنفذ. يرمّز ملاءمة المجلة وتأطيرها وأسلوب الملخص/الاقتباس والجدول الزمني للمراجعة وإعادة الفحص الرسمي للتقديم وقواعد الرفض المكتبي."
 description_zh: "判断系统建模、优化、复杂系统与决策支持类稿件是否适合投《系统工程理论与实践》：考察模型或算法贡献与实践验证、摘要与引用体例、审稿周期及该刊与管理科学 A 级期刊的要求，并提示高频拒稿风险。"
 examples_zh:
   - "这篇用优化模型做应急调度的论文投《系统工程理论与实践》合适吗"
   - "按《系统工程理论与实践》的要求帮我检查摘要格式、引用体例和模型贡献"
+examples_ar:
+  - "استخدم نظرية وممارسة هندسة الأنظمة لهذه المهمة"
+  - "ساعدني في تطبيق نظرية وممارسة هندسة الأنظمة على مشروعي الحالي"
 ---
 
 # 《系统工程理论与实践》投稿（systems-engineering-theory-and-practice）

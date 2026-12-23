@@ -1,5 +1,6 @@
 ---
 name: market-sizing
+name_ar: "قياس حجم السوق"
 description: >-
   TAM/SAM/SOM calculator with deep market research. Produces comprehensive
   market-sizing.md with top-down and bottom-up estimates, methodology, data
@@ -13,6 +14,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - market
   - sizing
@@ -20,11 +22,15 @@ examples:
   - Use market sizing for this task
   - Help me apply market sizing to my current project
 name_zh: "TAM/SAM/SOM 市场测算"
+description_ar: "حاسبة TAM/SAM/SOM مع بحث سوقي عميق. تنتج ملف market-sizing.md شاملًا يتضمن تقديرات من الأعلى إلى الأسفل ومن الأسفل إلى الأعلى والمنهجية ومصادر البيانات والافتراضات ونطاقات الحساسية وتوقعات النمو والمشهد التنافسي ومرئيات Mermaid. استخدمه عندما يحتاج المستخدم إلى تقديرات حجم السوق أو تحليل السوق القابل للاستهداف أو قياس حجم السوق للانطلاق أو تحليل سوق جاهز للمستثمرين أو التحقق السوقي من خطة عمل."
 description_zh: >-
   结合宏观行业数据与自下而上单位经济模型做 TAM/SAM/SOM 测算，产出带方法论、数据来源、假设、敏感性区间和竞争格局的市场规模报告。
 examples_zh:
   - "写一份投资人级 TAM/SAM/SOM 分析，附数据来源和敏感性区间"
   - "评估我们新产品线的可寻址市场规模并做三角验证"
+examples_ar:
+  - "استخدم قياس حجم السوق لهذه المهمة"
+  - "ساعدني في تطبيق قياس حجم السوق على مشروعي الحالي"
 ---
 
 # Market Sizing Agent

@@ -1,5 +1,6 @@
 ---
 name: "performing-threat-hunting-with-elastic-siem"
+name_ar: "صيد التهديدات في Elastic SIEM"
 description: >-
   'Performs proactive threat hunting in Elastic Security SIEM using KQL/EQL queries, detection rules, and Timeline investigation to identify threats that evade automated detection. Use when SOC teams need to hunt for specific ATT&CK techniques, investigate anomalous behaviors, or validate detection coverage gaps using Elasticsearch and Kibana Security. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - threat
   - elastic
@@ -16,10 +18,14 @@ examples:
   - Use performing threat hunting with elastic siem for this task
   - Help me apply performing threat hunting with elastic siem to my current project
 name_zh: "Elastic SIEM 威胁狩猎"
+description_ar: "ينفّذ صيدًا استباقيًا للتهديدات في Elastic Security SIEM باستخدام استعلامات KQL/EQL وقواعد الكشف وتحقيق Timeline لتحديد التهديدات التي تتجاوز الكشف الآلي. استخدمه عندما تحتاج فرق SOC إلى صيد تقنيات ATT&CK محددة، أو التحقيق في سلوكيات شاذة، أو التحقق من فجوات تغطية الكشف باستخدام Elasticsearch وKibana Security."
 description_zh: "在 Elastic Security SIEM 中用 KQL/EQL 查询、检测规则和 Timeline 开展主动威胁狩猎，围绕 ATT&CK 技术构建假设并翻查历史数据，发现绕过自动化规则的异常行为与检测盲区。"
 examples_zh:
   - "假设攻击者用 certutil 下载文件，帮我写 EQL 在 Elastic 里狩猎最近 30 天的日志"
   - "用 Kibana Timeline 查一下有没有绕过现有检测规则的横向移动行为"
+examples_ar:
+  - "استخدم صيد التهديدات في Elastic SIEM لهذه المهمة"
+  - "ساعدني في تطبيق صيد التهديدات في Elastic SIEM على مشروعي الحالي"
 ---
 # Performing Threat Hunting with Elastic SIEM
 

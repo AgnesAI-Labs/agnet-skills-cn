@@ -1,5 +1,6 @@
 ---
 name: microsoft-word
+name_ar: "Microsoft Word"
 description: >-
   Create, edit, and manipulate Word documents (.docx) programmatically. Use when
   someone asks to "generate a Word document", "create a report in docx", "mail
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
+category_name_ar: "إنتاجية المكتب"
 tags:
   - microsoft-word
   - docx
@@ -23,11 +25,15 @@ examples:
   - Use microsoft word for this task
   - Help me apply microsoft word to my current project
 name_zh: "Word 文档生成"
+description_ar: "أنشئ وحرّر وعالج مستندات Word (.docx) برمجيًا. استخدمه عندما يطلب شخص «إنشاء مستند Word» أو «إنشاء تقرير بصيغة docx» أو «دمج بريدي» أو «تعبئة قالب Word» أو «استخراج نص من Word» أو «تحويل Markdown إلى Word» أو «إضافة جداول إلى Word» أو «أتمتة إنشاء المستندات». يغطي python-docx لمعالجة الملفات وdocxtpl للقوالب وMicrosoft Graph API للمستندات السحابية."
 description_zh: >-
   使用 python-docx、docxtpl 和 Microsoft Graph API 以编程方式创建、编辑 Word 文档，支持模板填充、邮件合并和文本表格提取。
 examples_zh:
   - "用 python-docx 生成一份带表格和图表的季度业务报告"
   - "根据 CSV 名单批量填充 Word 模板，生成个性化录用通知"
+examples_ar:
+  - "استخدم Microsoft Word لهذه المهمة"
+  - "ساعدني في تطبيق Microsoft Word على مشروعي الحالي"
 ---
 
 # Microsoft Word

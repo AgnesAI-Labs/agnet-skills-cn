@@ -1,5 +1,6 @@
 ---
 name: senior-architect
+name_ar: "المهندس المعماري الأول"
 description: >-
   System architecture decisions with a written rationale: monolith vs
   microservices, database choice, scaling limits, ADRs, Mermaid diagrams. Load
@@ -11,6 +12,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - senior
   - architect
@@ -18,11 +20,15 @@ examples:
   - Use senior architect for this task
   - Help me apply senior architect to my current project
 name_zh: "资深系统架构师"
+description_ar: "قرارات بنية النظام مع تبرير مكتوب: البنية المتجانسة مقابل الخدمات المصغرة، واختيار قاعدة البيانات، وحدود التوسع، وسجلات ADR، ومخططات Mermaid. يُحمّل كلما سأل المستخدم هل نقسّم أو أي قاعدة بيانات أو هل سيتوسع أو أراد ADR."
 description_zh: >-
   辅助系统架构决策并记录论证依据，覆盖单体与微服务取舍、数据库选型、扩展性评估、ADR 撰写以及 Mermaid 架构图生成。
 examples_zh:
   - "我们该不该把单体拆成微服务？帮我分析利弊并写一份架构决策记录"
   - "这个订单系统预估要支撑十倍流量，帮我评估数据库选型和扩展瓶颈"
+examples_ar:
+  - "استخدم المهندس المعماري الأول لهذه المهمة"
+  - "ساعدني في تطبيق المهندس المعماري الأول على مشروعي الحالي"
 ---
 
 # Senior Architect

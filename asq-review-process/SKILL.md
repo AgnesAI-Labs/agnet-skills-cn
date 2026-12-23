@@ -1,5 +1,6 @@
 ---
 name: "asq-review-process"
+name_ar: "عملية مراجعة ASQ"
 description: >-
   Use when understanding and navigating Administrative Science Quarterly's (ASQ) developmental, multi-round review process — decision types, reviewer/editor roles, and what each stage expects. Explains the process; it does not draft the response letter (see asq-rebuttal).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - asq
   - review
@@ -16,10 +18,14 @@ examples:
   - Use asq review process for this task
   - Help me apply asq review process to my current project
 name_zh: "《Administrative Science Quarterly》审稿流程"
+description_ar: "يُستخدم عند فهم والتنقل في عملية المراجعة التطويرية متعددة الجولات في Administrative Science Quarterly (ASQ) — أنواع القرارات وأدوار المحكم/المحرر وما تتوقعه كل مرحلة. يشرح العملية؛ ولا يصوغ خطاب الرد (انظر asq-rebuttal)."
 description_zh: "解释 Administrative Science Quarterly 发展性、多轮双盲审稿机制的决策类型、编辑与审稿人角色及各阶段期待，帮助判断录用信号、返修邀请和应对策略。"
 examples_zh:
   - "ASQ 的 developmental review 是怎么运作的，收到大修意味着什么？"
   - "帮我解读 ASQ 的 decision letter，看看下一步该不该接受返修邀请"
+examples_ar:
+  - "استخدم عملية مراجعة ASQ لهذه المهمة"
+  - "ساعدني في تطبيق عملية مراجعة ASQ على مشروعي الحالي"
 ---
 
 # Review Process Navigation (asq-review-process)

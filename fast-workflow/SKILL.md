@@ -1,5 +1,6 @@
 ---
 name: "fast-workflow"
+name_ar: "سير عمل FAST"
 description: >-
   Use when planning a USENIX FAST project timeline from venue fit through choosing a Spring or Fall deadline, double-blind submission, the author-response period, shepherding or a one-shot revision, artifact evaluation, and the open-access camera-ready, with backward-planning offsets tuned to storage evaluation and honest handling of the two-deadline cycle.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - fast
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use fast workflow for this task
   - Help me apply fast workflow to my current project
 name_zh: "FAST 项目流程"
+description_ar: "استخدم عند تخطيط الجدول الزمني لمشروع USENIX FAST من ملاءمة المكان عبر اختيار موعد الربيع أو الخريف، والتقديم مزدوج الإخفاء، وفترة رد المؤلف، والرعاية أو التعديل الموحد، وتقييم الدليل، والنسخة النهائية مفتوحة الوصول، مع إزاحات تخطيط عكسي مخصصة لتقييم التخزين وتعامل صادق مع دورة الموعدين."
 description_zh: "为 FAST 投稿做端到端项目规划：选择春秋截止轮次、双盲提交、作者答复期、shepherding 或 one-shot revision、产物评估到开放获取最终版，并针对存储实验倒排时间、应对一年两轮的节奏。"
 examples_zh:
   - "帮我从 FAST 截稿日倒排存储实验和写作的时间表"
   - "FAST 有两次截止机会，怎么规划才能赶上秋季轮？"
+examples_ar:
+  - "استخدم سير عمل FAST لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل FAST على مشروعي الحالي"
 ---
 
 # FAST Workflow

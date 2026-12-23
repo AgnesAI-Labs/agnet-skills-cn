@@ -1,5 +1,6 @@
 ---
 name: "international-semantic-web-conference"
+name_ar: "المؤتمر الدولي للويب الدلالي"
 description: >-
   Use when targeting International Semantic Web Conference (ISWC) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for semantic web.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - international
   - semantic
@@ -17,10 +19,14 @@ examples:
   - Use international semantic web conference for this task
   - Help me apply international semantic web conference to my current project
 name_zh: "ISWC 会议匹配"
+description_ar: "استخدمه عند الاستهداف في المؤتمر الدولي للويب الدلالي (ISWC) أو عند تقرير مدى ملاءمة مخطوطة علوم حاسوب لهذه المنصة. يرمّز ملاءمة المؤتمر وتأطيره ومستوى الأدلة وفحوص دورة التقديم ونهج الرد على المراجعات ومخاطر الرفض الأولي للويب الدلالي."
 description_zh: "判断语义网、知识图谱、本体、关联数据、推理与网络规模知识基础设施论文是否适合投 ISWC：要求语义互操作与真实数据使用，并覆盖会议定位、周期核查、审稿回复策略和桌拒风险。"
 examples_zh:
   - "我的知识图谱本体对齐论文适合投 ISWC 吗？"
   - "帮我按 ISWC 的评审标准评估这篇关联数据推理工作的定位"
+examples_ar:
+  - "استخدم المؤتمر الدولي للويب الدلالي لهذه المهمة"
+  - "ساعدني في تطبيق المؤتمر الدولي للويب الدلالي على مشروعي الحالي"
 ---
 
 # International Semantic Web Conference (ISWC)

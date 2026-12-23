@@ -1,5 +1,6 @@
 ---
 name: "qje-submission"
+name_ar: "تقديم QJE"
 description: >-
   Use when running the final pre-submission preflight for the Quarterly Journal of Economics (QJE) via Editorial Express — single-PDF format, first-page author/word-count/abstract/JEL rules, author-date references, the no-fee policy, and supplementary files. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - qje
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use qje submission for this task
   - Help me apply qje submission to my current project
 name_zh: "《Quarterly Journal of Economics》投稿检查"
+description_ar: "استخدمها عند إجراء الفحص النهائي قبل التقديم إلى Quarterly Journal of Economics (QJE) عبر Editorial Express — تنسيق PDF واحد وقواعد الصفحة الأولى للمؤلف/عدد الكلمات/الملخص/JEL والمراجع بأسلوب المؤلف-التاريخ وسياسة عدم الرسوم والملفات التكميلية. فحوصات نهائية؛ ولا تصوغ المحتوى."
 description_zh: "通过 Editorial Express 投《Quarterly Journal of Economics》（QJE）前的最终检查：核对单 PDF 格式、首页作者信息与字数、不超 250 词的摘要、JEL 分类、作者—年份引用体例、免收投稿费政策以及补充材料与声明要求。适合提交前一天逐项过一遍。"
 examples_zh:
   - "明天要在 Editorial Express 投 QJE，帮我检查单 PDF 格式、首页信息和摘要字数"
   - "QJE 不收投稿费，但补充材料和声明要准备哪些？帮我做个清单"
+examples_ar:
+  - "استخدم تقديم QJE لهذه المهمة"
+  - "ساعدني في تطبيق تقديم QJE على مشروعي الحالي"
 ---
 
 # Submission Preflight (qje-submission)

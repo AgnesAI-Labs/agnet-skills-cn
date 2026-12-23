@@ -1,5 +1,6 @@
 ---
 name: "operating-sliver-c2"
+name_ar: "تشغيل Sliver C2"
 description: >-
   Stand up a Sliver C2 server and mTLS listeners, generate cross-platform implants and beacons, and run post-exploitation, pivoting, and BOF/.NET tooling via the Armory for adversary emulation. Use during authorized, rules-of-engagement-bound red-team engagements that need a full open-source C2 lifecycle spanning server setup, implant generation, and post-exploitation tradecraft.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - operating
   - sliver
@@ -16,10 +18,14 @@ examples:
   - Use operating sliver c2 for this task
   - Help me apply operating sliver c2 to my current project
 name_zh: "Sliver C2 服务器与植入体运营"
+description_ar: "أنشئ خادم Sliver C2 ومستمعات mTLS، وولّد غراسات ومنارات متعددة المنصات، وشغّل الاستغلال اللاحق والتكميل وأدوات BOF/.NET عبر Armory لمحاكاة الخصم. استخدمه خلال مهام الفريق الأحمر المصرّح بها والمقيّدة بقواعد الاشتراك التي تحتاج دورة حياة C2 مفتوحة المصدر كاملة تمتد عبر إعداد الخادم وتوليد الغراسات وتقنيات الاستغلال اللاحق."
 description_zh: "搭建 Sliver C2 服务端和 mTLS 监听器，生成跨平台 implant 与 beacon，通过 Armory 加载 BOF 和 .NET 工具，在授权红队演练中完成服务端配置、植入体生成、后渗透与跳板操作。"
 examples_zh:
   - "用 Sliver 起一个 mTLS 监听器并生成 Windows 和 Linux 的 beacon"
   - "在 Sliver Armory 里安装 seatbelt 和 rubeus 并在会话里做内存执行"
+examples_ar:
+  - "استخدم تشغيل Sliver C2 لهذه المهمة"
+  - "ساعدني في تطبيق تشغيل Sliver C2 على مشروعي الحالي"
 ---
 # Operating Sliver C2
 

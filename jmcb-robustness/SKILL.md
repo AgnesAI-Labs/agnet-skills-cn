@@ -1,5 +1,6 @@
 ---
 name: "jmcb-robustness"
+name_ar: "المتانة — JMCB"
 description: >-
   Use when a Journal of Money, Credit and Banking (JMCB) result may be specification-, sample-, or inference-sensitive and you need to plan checks that each kill a specific threat. Builds a threat-mapped robustness suite; it does not re-run the core identification or write the prose.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jmcb
   - robustness
@@ -15,10 +17,14 @@ examples:
   - Use jmcb robustness for this task
   - Help me apply jmcb robustness to my current project
 name_zh: "《Journal of Money, Credit and Banking》稳健性检验"
+description_ar: "استخدمها عندما قد تكون نتيجة Journal of Money, Credit and Banking (JMCB) حساسة للمواصفات أو العينة أو الاستدلال وتحتاج إلى تخطيط فحوص يقتل كل منها تهديدًا محددًا. تبني حزمة متانة مرتبطة بالتهديدات؛ ولا تعيد تشغيل التحديد الأساسي ولا تكتب النص."
 description_zh: "构建按威胁对应检验的 JMCB 稳健性：滞后阶数、递归排序、样本窗口、时期与制度（危机、零利率下限）稳定性，以及银行×时间面板和序列相关下的推断。"
 examples_zh:
   - "帮我检查 JMCB 的 IRF 会不会随排序和滞后阶数翻转，设计对应稳健性检验"
   - "我的银行面板标准误可能过小了，帮我补上双向聚类和子样本稳定性检验"
+examples_ar:
+  - "استخدم المتانة — JMCB لهذه المهمة"
+  - "ساعدني في تطبيق المتانة — JMCB على مشروعي الحالي"
 ---
 
 # Robustness Strategy (jmcb-robustness)

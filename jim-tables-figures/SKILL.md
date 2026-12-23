@@ -1,5 +1,6 @@
 ---
 name: "jim-tables-figures"
+name_ar: "الجداول والأشكال — JIM"
 description: >-
   Use when building or pruning the exhibits of a Journal of International Marketing (JIM) manuscript — the invariance table, per-country descriptives, cross-level model figures, and fitting everything inside the 50-page all-inclusive cap. It shapes exhibits; jim-data-analysis produced the numbers.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jim
   - tables
@@ -16,10 +18,14 @@ examples:
   - Use jim tables figures for this task
   - Help me apply jim tables figures to my current project
 name_zh: "《Journal of International Marketing》图表制作"
+description_ar: "استخدمها عند بناء أو تقليم عروض مخطوطة Journal of International Marketing (JIM) — جدول الثبات، والوصفية لكل بلد، ورسوم النموذج عبر المستويات، واحتواء كل شيء ضمن سقف 50 صفحة الشامل. تشكّل العروض؛ وjim-data-analysis أنتجت الأرقام."
 description_zh: "设计或精简 JIM 稿件的图表：测量不变性表、分国描述统计、跨层次模型图，并把全部图表控制进 50 页的总篇幅上限。"
 examples_zh:
   - "帮我重做 JIM 稿件的图表集，把国家样本表和跨层次模型图整理得清楚可读"
   - "稿子超过 JIM 的 50 页上限了，帮我决定哪些表留正文、哪些移附录"
+examples_ar:
+  - "استخدم الجداول والأشكال — JIM لهذه المهمة"
+  - "ساعدني في تطبيق الجداول والأشكال — JIM على مشروعي الحالي"
 ---
 
 # Tables, Figures & the Page Budget (jim-tables-figures)

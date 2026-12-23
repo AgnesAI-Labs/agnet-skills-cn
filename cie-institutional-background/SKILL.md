@@ -1,5 +1,6 @@
 ---
 name: "cie-institutional-background"
+name_ar: "الخلفية المؤسسية في CIE"
 description: >-
   Use when the policy / institutional background section of a 《中国工业经济》 (China Industrial Economics) manuscript needs accurate detail — exact document names, effective dates, pilot batches and city lists, and the assignment rule that justifies the quasi-experiment. Sloppy policy detail is a frequent desk-reject trigger here.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cie
   - institutional
@@ -16,10 +18,14 @@ examples:
   - Use cie institutional background for this task
   - Help me apply cie institutional background to my current project
 name_zh: "《中国工业经济》制度背景"
+description_ar: "تُستخدم عندما يحتاج قسم الخلفية السياسية/المؤسسية لمخطوطة 《中国工业经济》(China Industrial Economics) إلى تفاصيل دقيقة — أسماء الوثائق الدقيقة، وتواريخ السريان، ودفعات التجربة وقوائم المدن، وقاعدة التعيين التي تبرر شبه التجربة. التفاصيل السياسية المتساهلة محفز متكرر للرفض المكتبي هنا."
 description_zh: "帮作者把《中国工业经济》稿件的政策与制度背景写准，核对政策文件名称、发文机关、生效时点、分批试点名单和分配规则，并把这些细节接到 DID 处理组设定与外生性论证上，避免因政策细节马虎被拒。"
 examples_zh:
   - "帮我核对低碳城市试点政策的文件名称、批复批次和城市名单，写进制度背景"
   - "DID 处理时点说不清来源，帮我按中国工业经济的制度背景要求补齐分配规则"
+examples_ar:
+  - "استخدم الخلفية المؤسسية في CIE لهذه المهمة"
+  - "ساعدني في تطبيق الخلفية المؤسسية في CIE على مشروعي الحالي"
 ---
 
 # 制度背景（cie-institutional-background）

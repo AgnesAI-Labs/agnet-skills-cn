@@ -1,5 +1,6 @@
 ---
 name: "journal-of-management-sciences-china"
+name_ar: "دليل التقديم إلى مجلة علوم الإدارة في الصين"
 description: >-
   Use when targeting 《管理科学学报》(Journal of Management Sciences in China) — the NSFC-flagship for quantitative / mathematical management science (operations research, decision analysis, mathematical finance, behavioral operations, system modeling). Apply when a paper needs rigorous models, proofs, or algorithms — NOT empirical-survey or case work (that is 管理世界 / 南开管理评论).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - management
@@ -17,10 +19,14 @@ examples:
   - Use journal of management sciences china for this task
   - Help me apply journal of management sciences china to my current project
 name_zh: "《管理科学学报》期刊匹配"
+description_ar: "استخدم هذه المهارة عند استهداف 《管理科学学报》 (Journal of Management Sciences in China) — المجلة الرائدة المموّلة من اللجنة الوطنية للعلوم الطبيعية في علوم الإدارة الكمية/الرياضية (بحوث العمليات، وتحليل القرار، والتمويل الرياضي، والعمليات السلوكية، ونمذجة الأنظمة). طبّقها حين تحتاج الورقة إلى نماذج أو براهين أو خوارزميات صارمة — وليس الأعمال الاستقصائية التجريبية أو دراسات الحالة (تلك لـ 《管理世界》/《南开管理评论》)."
 description_zh: "判断中文管理稿件是否契合《管理科学学报》以模型、证明、算法、优化为核心的数量管理科学定位，覆盖运筹优化、决策理论、数理金融、行为运作与系统建模，帮助区分该刊与偏经验研究的《管理世界》并列出投稿前核对要点。"
 examples_zh:
   - "这篇排队定价的模型加算法稿适合投《管理科学学报》吗？"
   - "帮我判断这篇行为运作实验稿该投《管理科学学报》还是《管理世界》"
+examples_ar:
+  - "استخدم دليل التقديم إلى مجلة علوم الإدارة في الصين لهذه المهمة"
+  - "ساعدني في تطبيق دليل التقديم إلى مجلة علوم الإدارة في الصين على مشروعي الحالي"
 ---
 
 # 《管理科学学报》投稿（journal-of-management-sciences-china）

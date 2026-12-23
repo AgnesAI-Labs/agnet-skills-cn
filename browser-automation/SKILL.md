@@ -1,5 +1,7 @@
 ---
 name: browser-automation
+description_ar: "أتمتة تفاعلات متصفح الويب والكشط والاختبار وأتمتة سير العمل باستخدام Puppeteer/Playwright."
+name_ar: "أتمتة المتصفح"
 description: >-
   Automate web browser interactions, scraping, testing, and workflow automation
   with Puppeteer/Playwright
@@ -7,10 +9,15 @@ description_zh: 浏览器自动化操作
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 examples_zh:
   - 帮我自动填一下这个网页的表单
   - 打开这个网站，把表格数据抓下来
   - 自动完成这个网站的重复操作
+examples_ar:
+  - "املأ نموذج الويب هذا تلقائيًا"
+  - "افتح هذا الموقع واكشط الجدول"
+  - "أتمت هذه المهمة الويب المتكررة"
 examples:
   - Fill out this web form automatically
   - Open this site and scrape the table

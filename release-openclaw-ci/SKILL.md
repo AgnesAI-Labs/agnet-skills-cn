@@ -1,17 +1,23 @@
 ---
 name: release-openclaw-ci
+name_ar: "CI إصدار OpenClaw"
 name_zh: "OpenClaw 发布 CI"
+description_ar: "تشغيل CI الكامل لإصدار OpenClaw ومراقبته وتصحيح أخطائه وتلخيصه، وفحوصات الإصدار، وبوابات المزودين الحية، وأدلة التثبيت/التحديث، والفحوصات المسبقة لأسرار الإصدار."
 description: Run, watch, debug, and summarize OpenClaw full release CI, release checks, live provider gates, install/update proofs, and release-secret preflights.
 description_zh: "运行、观察、调试并汇总 OpenClaw 的完整发布 CI、发布检查、真实供应商门禁、安装/升级证明与发布密钥预检。要验证发布候选或恢复发布 CI 时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Run the full release CI for the candidate"
   - "Summarize the release checks outcome"
 examples_zh:
   - "给发布候选跑一遍完整 CI"
   - "汇总一下发布检查的结果"
+examples_ar:
+  - "شغّل CI الكامل لإصدار المرشح"
+  - "لخّص نتيجة فحوصات الإصدار"
 author: OpenClaw
 version: 1.0.0
 tags:

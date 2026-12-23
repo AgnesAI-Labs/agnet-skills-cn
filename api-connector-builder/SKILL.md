@@ -1,17 +1,23 @@
 ---
 name: api-connector-builder
+name_ar: "بناء موصّل API"
 name_zh: "API 连接器构建"
+description_ar: "يبني موصّل API أو مزوّدًا جديدًا يطابق بدقة أنماط التكامل الموجودة في المستودع المستهدف. يُستخدم عند إضافة تكامل واحد أو أكثر دون اختراع معمارية ثانية."
 description: ターゲット リポジトリの既存統合パターンに正確に一致する新しい API コネクターまたはプロバイダーを構築します。2 番目のアーキテクチャを発明せずに、1 つ以上の統合を追加するときに使用します。
 description_zh: "构建与目标仓库现有集成模式精确一致的新 API 连接器或 provider，避免发明第二套架构。在给仓库追加一个或多个集成时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Add a new provider connector matching our patterns"
   - "Build an integration following this repo's connector layout"
 examples_zh:
   - "按现有模式加一个新的 provider 连接器"
   - "照着这个仓库的连接器结构做一个新集成"
+examples_ar:
+  - "أضف موصّل مزوّد جديدًا يطابق أنماطنا"
+  - "ابنِ تكاملًا وفق تخطيط الموصّلات في هذا المستودع"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

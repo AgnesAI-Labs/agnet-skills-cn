@@ -1,5 +1,6 @@
 ---
 name: "resources-conservation-and-recycling"
+name_ar: "Resources, Conservation & Recycling"
 description: >-
   Use when targeting Resources, Conservation & Recycling or deciding whether a resource-efficiency/circular-economy manuscript fits this venue. Encodes the journal's fit, the materials-and-waste circularity contribution bar, material-flow-analysis expectations, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - resources
   - conservation
@@ -16,10 +18,14 @@ examples:
   - Use resources conservation and recycling for this task
   - Help me apply resources conservation and recycling to my current project
 name_zh: "《Resources, Conservation & Recycling》期刊匹配"
+description_ar: "يُستخدم عند الاستهداف بمجلة Resources, Conservation & Recycling أو عند تقرير ما إذا كانت مخطوطة عن كفاءة الموارد/الاقتصاد الدائري تناسب هذه الدورية. يرمّز ملاءمة الدورية، ومعيار إسهام المواد والنفايات الدائري، وتوقعات تحليل تدفق المواد، وأسلوب الدورية، والفحص الرسمي لإعادة التقديم، واستدلالات الرفض المكتبي."
 description_zh: "评估资源效率、废物管理与循环经济稿件是否适合投 Resources, Conservation & Recycling（RCR）：该刊强调物质流与物质循环视角，要求给出可量化的材料节约、回收或再利用贡献，并按其体例和投稿要求复核，不适合纯管理随笔或无量化产出的回收案例。"
 examples_zh:
   - "这篇废旧电池材料回收的物质流分析适不适合投 Resources, Conservation & Recycling？"
   - "RCR 要求量化材料循环贡献，帮我检查数据和方法还差什么"
+examples_ar:
+  - "استخدم Resources, Conservation & Recycling لهذه المهمة"
+  - "ساعدني في تطبيق Resources, Conservation & Recycling على مشروعي الحالي"
 ---
 
 # Resources, Conservation & Recycling (resources-conservation-and-recycling)

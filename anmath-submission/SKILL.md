@@ -1,5 +1,6 @@
 ---
 name: "anmath-submission"
+name_ar: "فحص ما قبل تقديم Annals of Mathematics"
 description: >-
   Use when running the final pre-submission preflight for an Annals of Mathematics manuscript — AMS-LaTeX compile, theorem environments, abstract and MSC, references, arXiv, figures, and portal logistics. Checks readiness; does not assess significance (anmath-scope-fit) or correctness (anmath-referee-strategy).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - anmath
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use anmath submission for this task
   - Help me apply anmath submission to my current project
 name_zh: "《Annals of Mathematics》投稿检查"
+description_ar: "يُستخدم عند إجراء الفحص النهائي قبل التقديم لمخطوطة Annals of Mathematics — تصريف AMS-LaTeX وبيئات المبرهنات والملخص وMSC والمراجع وarXiv والأشكال واللوجستيات الخاصة بالبوابة. يتحقق من الجاهزية؛ ولا يقيّم الأهمية (anmath-scope-fit) أو الصحة (anmath-referee-strategy)."
 description_zh: "对 Annals of Mathematics 稿件做提交前检查：AMS-LaTeX 编译、定理环境、摘要与 MSC 分类、参考文献、arXiv、图形以及投稿系统流程和所需元数据。"
 examples_zh:
   - "明天要投 Annals of Mathematics，帮我检查 LaTeX 编译、定理环境和 MSC 分类是否齐全"
   - "帮我核对数学年刊投稿系统需要哪些文件和元数据"
+examples_ar:
+  - "استخدم فحص ما قبل تقديم Annals of Mathematics لهذه المهمة"
+  - "ساعدني في تطبيق فحص ما قبل تقديم Annals of Mathematics على مشروعي الحالي"
 ---
 
 # Pre-Submission Preflight (anmath-submission)

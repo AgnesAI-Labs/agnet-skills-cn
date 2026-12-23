@@ -1,17 +1,23 @@
 ---
 name: incident-postmortem
+name_ar: "تحليل ما بعد الحادث"
 name_zh: "事故复盘报告"
+description_ar: "يُستخدم عند وقوع انقطاع أو حادثة إنتاج أو تدهور كبير في الخدمة وتحتاج الفريق إلى وثيقة ما بعد الحادث بلا لوم / RCA بصيغة Google SRE. يُفعّل بعبارات مثل «اكتب تحليل ما بعد الحادث» أو «مراجعة الحادثة» أو «ما الذي حدث خطأ» أو «تقرير الانقطاع» أو «تحليل السبب الجذري» أو «RCA» أو «عظم السمكة». يجمع مدخلات الحادثة من المستخدم، ويستخدم مخطط عظم السمكة (Ishikawa) لاستخلاص الأسباب المحتملة، ويتعمق في أقوى الفروع عبر 5 Whys، ويُنتج بنود عمل مصنفة. المخرجات Markdown افتراضيًا، مع HTML أو DOCX أو PDF عند الطلب."
 description: "Use when an outage, production incident, or significant service degradation has occurred and the team needs a blameless post-mortem / RCA document in the Google SRE format. Triggers on phrases like \"write a post-mortem\", \"incident review\", \"what went wrong\", \"outage report\", \"root cause analysis\", \"RCA\", or \"fishbone\". Collects incident inputs from the user, uses a fishbone (Ishikawa) diagram to surface candidate causes, drills the strongest branches with 5 Whys, and produces typed action items. Outputs Markdown by default, with HTML, DOCX, or PDF on request."
 description_zh: "按 Google SRE 格式产出无指责的事故复盘/RCA 文档：收集事故输入、用鱼骨图展开候选原因、以 5 Whys 下钻最强分支、产出分类的行动项，默认输出 Markdown。故障或严重降级发生后使用。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 examples:
   - "Write a post-mortem for last night's outage"
   - "Run a blameless RCA with the team"
 examples_zh:
   - "给昨晚的故障写一份复盘"
   - "和团队做一次无指责的根因分析"
+examples_ar:
+  - "اكتب تحليل ما بعد الحادث لانقطاع ليلة أمس"
+  - "أجرِ تحليل سبب جذري بلا لوم مع الفريق"
 author: GitHub
 version: 1.0.0
 tags:

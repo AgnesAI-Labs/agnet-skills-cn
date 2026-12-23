@@ -1,5 +1,6 @@
 ---
 name: "cte-rebuttal"
+name_ar: "الرد في CTE"
 description: >-
   Use when responding to reviewer reports for a 《财贸经济》 R&R. Produces the point-by-point response letter and aligned manuscript edits. 本技能服务于《财贸经济》(Finance & Trade Economics, CTE)。
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cte
   - rebuttal
@@ -15,10 +17,14 @@ examples:
   - Use cte rebuttal for this task
   - Help me apply cte rebuttal to my current project
 name_zh: "《财贸经济》审稿回复"
+description_ar: "استخدمه عند الرد على تقارير المراجعين لمراجعة وإعادة تقديم في 《财贸经济》. ينتج خطاب الرد نقطة بنقطة وتعديلات مخطوطة متوافقة. هذه المهارة تخدم 《财贸经济》(Finance & Trade Economics, CTE)."
 description_zh: "收到《财贸经济》R&R 后组织修订与回复信：先改正文再写回复信，逐条照抄审稿意见，按完全接受、部分接受、不接受三种模式回应并标注正文页码段落，从理论、实证和中国财经制度场景给出依据，同时兼顾编辑或编委意见。"
 examples_zh:
   - "收到《财贸经济》R&R 了，帮我先梳理三位审稿人的修改点再起草回复信"
   - "有一条审稿意见我打算不接受，按《财贸经济》的风格该怎么写论证？"
+examples_ar:
+  - "استخدم الرد في CTE لهذه المهمة"
+  - "ساعدني في تطبيق الرد في CTE على مشروعي الحالي"
 ---
 
 # 修改回复（cte-rebuttal）

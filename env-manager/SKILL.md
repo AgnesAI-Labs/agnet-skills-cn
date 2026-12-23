@@ -1,5 +1,6 @@
 ---
 name: env-manager
+name_ar: "مدير البيئات"
 description: >-
   Manage environment variables and secrets across development, staging, and
   production environments. Use when someone needs to audit env vars, sync
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - environment-variables
   - secrets
@@ -23,11 +25,15 @@ examples:
   - Use env manager for this task
   - Help me apply env manager to my current project
 name_zh: "环境变量管理"
+description_ar: "أدر متغيرات البيئة والأسرار عبر بيئات التطوير والتصدير والإنتاج. استخدمها عندما يحتاج شخص إلى تدقيق متغيرات البيئة، أو مزامنة الأسرار بين البيئات، أو كشف المتغيرات المفقودة أو غير المتطابقة، أو تدوير بيانات الاعتماد، أو إعداد بيئة جديدة من بيئة قائمة. كلمات التفعيل: env vars، environment variables، secrets، .env file، dotenv، config management، secret rotation، missing variable، environment sync."
 description_zh: >-
   管理开发、预发和生产环境的环境变量与密钥，审计缺失或不一致的变量，检测暴露的密钥，并在不中断服务的前提下轮换凭证。
 examples_zh:
   - "帮我审计代码里引用的环境变量，找出 .env.example 里缺失的项"
   - "对比一下 staging 和 production 的环境变量差异并同步"
+examples_ar:
+  - "استخدم مدير البيئات لهذه المهمة"
+  - "ساعدني في تطبيق مدير البيئات على مشروعي الحالي"
 ---
 
 # Environment Manager

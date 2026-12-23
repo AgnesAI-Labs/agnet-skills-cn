@@ -1,5 +1,6 @@
 ---
 name: geniml
+name_ar: "Geniml للتحليل الجينومي"
 description: >-
   Supports audited local Geniml genomic-interval workflows: validate BED and
   universe contracts, plan Region2Vec or scEmbed runs, inspect model/tokenizer
@@ -10,17 +11,22 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - geniml
 examples:
   - Use geniml for this task
   - Help me apply geniml to my current project
 name_zh: "Geniml 基因组区间工作流"
+description_ar: "يدعم سير عمل Geniml المحلية المدقّقة للفواصل الجينومية: التحقق من عقود BED وuniverse، وتخطيط تشغيلات Region2Vec أو scEmbed، وفحص توافق النموذج/المُرمِّز، وتقييم أكوان الإجماع."
 description_zh: >-
   面向本地 Geniml 基因组区间工作流，校验 BED 与 universe 约定、规划 Region2Vec 或 scEmbed 运行、检查模型与分词器兼容性并评估共识 universe。
 examples_zh:
   - "帮我校验这批 BED 文件和 universe 是否兼容，再规划一次 Region2Vec 运行"
   - "检查 Geniml 0.8.4 升级后模型和分词器还能不能正常加载"
+examples_ar:
+  - "استخدم Geniml للتحليل الجينومي لهذه المهمة"
+  - "ساعدني في تطبيق Geniml للتحليل الجينومي على مشروعي الحالي"
 ---
 
 # Geniml

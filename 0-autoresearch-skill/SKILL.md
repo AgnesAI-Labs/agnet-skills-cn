@@ -1,5 +1,6 @@
 ---
 name: autoresearch
+name_ar: "البحث الذاتي"
 description: >-
   Orchestrates end-to-end autonomous AI research projects using a two-loop
   architecture. The inner loop runs rapid experiment iterations with clear
@@ -15,6 +16,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - autonomous research
   - two-loop architecture
@@ -25,11 +27,15 @@ examples:
   - Use autoresearch for this task
   - Help me apply autoresearch to my current project
 name_zh: "自主科研编排"
+description_ar: "ينسّق مشاريع بحث ذكاء اصطناعي مستقلة من البداية إلى النهاية باستخدام معمارية بحلقتين. تشغّل الحلقة الداخلية تكرارات تجريبية سريعة بأهداف تحسين واضحة. وتُجمّع الحلقة الخارجية النتائج وتكتشف الأنماط وتوجّه اتجاه البحث. يوجّه المهام إلى مهارات متخصصة حسب المجال للتنفيذ، ويدعم تشغيل الوكيل المستمر عبر Claude Code /loop ونبض OpenClaw، وينتج عروضًا تقديمية وأوراقًا بحثية. يُستخدم عند بدء مشروع بحثي أو تشغيل تجارب مستقلة أو إدارة جهد بحثي متعدد الفرضيات."
 description_zh: >-
   用双循环架构编排端到端的自主 AI 科研项目，内循环快速迭代实验，外循环汇总结果并调整研究方向，支持调用领域技能执行，并能产出演示文稿与论文。适合启动科研项目、运行自主实验或管理多假设研究。
 examples_zh:
   - "帮我启动一个关于图神经网络剪枝的自主研究项目，先做文献调研再设计实验"
   - "用自主科研模式跑一轮超参数优化实验，并把结果整理成研究演示文稿"
+examples_ar:
+  - "استخدم البحث الذاتي لهذه المهمة"
+  - "ساعدني في تطبيق البحث الذاتي على مشروعي الحالي"
 ---
 
 # Autoresearch

@@ -1,5 +1,6 @@
 ---
 name: "jmgmt-contribution-framing"
+name_ar: "صياغة المساهمة — JOM"
 description: >-
   Use when turning results into an explicit theoretical contribution for a Journal of Management (JOM) manuscript — the "what new theory do we learn?" statement and the discussion section. Frames the contribution; it does not build the original theory (jmgmt-theory-development) or run the analysis (jmgmt-data-analysis).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jmgmt
   - contribution
@@ -16,10 +18,14 @@ examples:
   - Use jmgmt contribution framing for this task
   - Help me apply jmgmt contribution framing to my current project
 name_zh: "《Journal of Management》贡献凝练"
+description_ar: "استخدمها عند تحويل النتائج إلى مساهمة نظرية صريحة لمخطوطة Journal of Management (JOM) — عبارة «أي نظرية جديدة نتعلم؟» وقسم المناقشة. تؤطّر المساهمة؛ ولا تبني النظرية الأصلية (jmgmt-theory-development) ولا تجري التحليل (jmgmt-data-analysis)."
 description_zh: "把《Journal of Management》（Journal of Management，JOM）的结果提炼为明确的理论贡献，写好“读者能学到什么新理论”的陈述与讨论部分，避免讨论只复述发现，并回应审稿人关于贡献增量或描述性的批评。"
 examples_zh:
   - "JOM 审稿人说我的讨论只是在重复结果，帮我写出真正的理论贡献段"
   - "帮我用一句话讲清楚这篇组织行为研究对管理学理论推进了什么"
+examples_ar:
+  - "استخدم صياغة المساهمة — JOM لهذه المهمة"
+  - "ساعدني في تطبيق صياغة المساهمة — JOM على مشروعي الحالي"
 ---
 
 # Contribution Framing & Discussion (jmgmt-contribution-framing)

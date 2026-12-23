@@ -1,5 +1,6 @@
 ---
 name: "jmcb-empirical-design"
+name_ar: "التصميم التجريبي — JMCB"
 description: >-
   Use when bank/central-bank data construction, measurement, or sample design is the bottleneck for a Journal of Money, Credit and Banking (JMCB) manuscript. Hardens how the dataset is built and measured so the identification can do its job; it does not re-argue the causal strategy or write prose.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jmcb
   - empirical
@@ -16,10 +18,14 @@ examples:
   - Use jmcb empirical design for this task
   - Help me apply jmcb empirical design to my current project
 name_zh: "《Journal of Money, Credit and Banking》实证设计"
+description_ar: "استخدمها عندما يكون بناء بيانات البنوك/البنوك المركزية أو القياس أو تصميم العينة هو العقبة لمخطوطة Journal of Money, Credit and Banking (JMCB). تقوّي كيفية بناء مجموعة البيانات وقياسها حتى يستطيع التحديد أداء عمله؛ ولا تعيد الجدال في الاستراتيجية السببية ولا تكتب النص."
 description_zh: "检查并夯实 JMCB 稿件的银行与央行数据构建、测量和样本设计：Call Reports、Y-9C、监管和信用登记数据，以及货币冲击、资本比率、信贷供给等构造变量的定义。"
 examples_zh:
   - "我用 Call Reports 和 Y-9C 拼了银行面板，帮我检查 JMCB 实证设计的变量构造"
   - "审稿人会质疑货币冲击和信贷供给的测量，帮我重新定义并论证样本选择"
+examples_ar:
+  - "استخدم التصميم التجريبي — JMCB لهذه المهمة"
+  - "ساعدني في تطبيق التصميم التجريبي — JMCB على مشروعي الحالي"
 ---
 
 # Empirical Design (jmcb-empirical-design)

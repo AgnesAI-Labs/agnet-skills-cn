@@ -1,5 +1,6 @@
 ---
 name: "jom-contribution-framing"
+name_ar: "صياغة المساهمة — JOM"
 description: >-
   Use when articulating the theoretical and practical contribution of a Journal of Operations Management (JOM) manuscript — stating what new OM theory the study delivers, why operations is central to the contribution, and what it means for operations managers, in the intro and discussion.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jom
   - contribution
@@ -16,10 +18,14 @@ examples:
   - Use jom contribution framing for this task
   - Help me apply jom contribution framing to my current project
 name_zh: "《Journal of Operations Management》贡献凝练"
+description_ar: "استخدمها عند صياغة المساهمة النظرية والعملية لمخطوطة Journal of Operations Management (JOM) — ببيان أي نظرية عمليات جديدة تقدمها الدراسة، ولماذا العمليات مركزية للمساهمة، وماذا تعني لمديري العمليات، في المقدمة والمناقشة."
 description_zh: "凝练《Journal of Operations Management》（JOM）稿件的理论与管理贡献：说明研究贡献了哪些新的运营管理理论、为什么运营是贡献核心，以及对运营管理者意味着什么，用于引言和讨论部分。"
 examples_zh:
   - "审稿人说实证扎实但贡献不清楚，帮我把这篇 JOM 论文的理论和管理贡献写明白"
   - "帮我把这篇运营管理研究的实践启示从泛泛而谈改成 JOM 审稿人认可的具体贡献"
+examples_ar:
+  - "استخدم صياغة المساهمة — JOM لهذه المهمة"
+  - "ساعدني في تطبيق صياغة المساهمة — JOM على مشروعي الحالي"
 ---
 
 # Contribution Framing for JOM (jom-contribution-framing)

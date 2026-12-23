@@ -1,5 +1,6 @@
 ---
 name: "ectheory-submission"
+name_ar: "تقديم Econometric Theory"
 description: >-
   Use when running the final pre-submission preflight for Econometric Theory (ET) via ScholarOne / Manuscript Central — single embedded-font PDF, single-anonymous (no double-blind anonymization), APA author-date references, the 50-page ceiling, the optional cover letter, and the Supplementary Material file.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ectheory
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use ectheory submission for this task
   - Help me apply ectheory submission to my current project
 name_zh: "《Econometric Theory》投稿检查"
+description_ar: "استخدمها عند إجراء الفحص النهائي قبل تقديم Econometric Theory (ET) عبر ScholarOne / Manuscript Central — PDF واحد بخطوط مضمّنة، وأحادي التعمية (دون إخفاء هوية مزدوج)، واستشهادات APA مؤلف-تاريخ، وسقف 50 صفحة، وخطاب تغطية اختياري، وملف المواد التكميلية."
 description_zh: "通过 ScholarOne/Manuscript Central 向 Econometric Theory 投稿前的最终核查：单一内嵌字体 PDF、单匿名不做双盲匿名、APA 作者-年份参考文献、正文 50 页上限、可选投稿信以及 Supplementary Material 文件的准备。"
 examples_zh:
   - "明天要投 Econometric Theory 了，帮我按 ScholarOne 的要求做一遍投稿前检查"
   - "核对我的 ET 稿件有没有超过 50 页上限，参考文献是不是 APA 格式"
+examples_ar:
+  - "استخدم تقديم Econometric Theory لهذه المهمة"
+  - "ساعدني في تطبيق تقديم Econometric Theory على مشروعي الحالي"
 ---
 
 # Submission Preflight (ectheory-submission)

@@ -1,5 +1,6 @@
 ---
 name: "the-lancet-neurology"
+name_ar: "مجلة The Lancet Neurology"
 description: >-
   Use when targeting The Lancet Neurology or deciding whether a clinical neurology manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - lancet
   - neurology
@@ -15,10 +17,14 @@ examples:
   - Use the lancet neurology for this task
   - Help me apply the lancet neurology to my current project
 name_zh: "《The Lancet Neurology》期刊匹配"
+description_ar: "يُستخدم عند استهداف مجلة The Lancet Neurology أو تحديد ما إذا كانت مخطوطة في طب الأعصاب السريري تناسب هذه الوجهة. يشفّر ملاءمة المجلة وتأطير العمل ومعيار المنهج والأدلة وأسلوب المجلة وإعادة فحص التقديم الرسمي وتقارير الرفض الإداري."
 description_zh: "评估临床神经病学稿件是否适合投《The Lancet Neurology》：偏好改变临床实践的神经病学试验、神经系统疾病负担研究、与临床相关的转化进展和政策分析，评估证据门槛、行文体例以及直接拒稿风险。"
 examples_zh:
   - "这篇急性卒中二级预防的临床试验适合投 The Lancet Neurology 吗"
   - "按《柳叶刀神经病学》对改变实践试验的要求帮我评估这篇神经病学稿件"
+examples_ar:
+  - "استخدم مجلة The Lancet Neurology لهذه المهمة"
+  - "ساعدني في تطبيق مجلة The Lancet Neurology على مشروعي الحالي"
 ---
 
 # The Lancet Neurology (the-lancet-neurology)

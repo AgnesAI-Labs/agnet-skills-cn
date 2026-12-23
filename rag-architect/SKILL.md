@@ -1,5 +1,6 @@
 ---
 name: rag-architect
+name_ar: "مهندس بنية RAG"
 description: >-
   Design a RAG pipeline: chunk size, embedding model, vector database and
   retrieval quality metrics. Use whenever the user builds search over their
@@ -10,6 +11,7 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - rag
   - architect
@@ -17,11 +19,15 @@ examples:
   - Use rag architect for this task
   - Help me apply rag architect to my current project
 name_zh: "RAG 管线架构设计"
+description_ar: "صمّم خط أنابيب RAG: حجم القطع، ونموذج التضمين، وقاعدة البيانات المتجهية، ومقاييس جودة الاسترجاع. استخدمها كلما بنى المستخدم بحثًا فوق مستنداته، أو اختار مخزنًا متجهيًا، أو وجد أن الإجابات تفتقد السياق الصحيح."
 description_zh: >-
   设计并评估生产级 RAG 管线，确定分块大小、嵌入模型层级、向量数据库和检索质量指标，强调基于真实语料和评测工具验证，而不是凭直觉选型。
 examples_zh:
   - "帮我为这批产品文档设计 RAG 管线，并评估分块大小和检索召回率"
   - "我们准备换向量数据库，帮我比较几种方案并给出评测指标"
+examples_ar:
+  - "استخدم مهندس بنية RAG لهذه المهمة"
+  - "ساعدني في تطبيق مهندس بنية RAG على مشروعي الحالي"
 ---
 
 # RAG Architect

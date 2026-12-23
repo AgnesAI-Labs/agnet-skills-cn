@@ -1,5 +1,6 @@
 ---
 name: "io-review-process"
+name_ar: "عملية مراجعة IO"
 description: >-
   Use to understand how International Organization (IO) evaluates a manuscript — double-blind peer review, expert IR referees, anonymous reviews returned to the author, the decision and revise-and-resubmit process, and IO's distinctive verification of quantitative results and formal proofs before final acceptance. Sets expectations and shapes the paper to survive review; it does not contact editors.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - io
   - review
@@ -16,10 +18,14 @@ examples:
   - Use io review process for this task
   - Help me apply io review process to my current project
 name_zh: "《International Organization》审稿流程"
+description_ar: "استخدم لفهم كيف تقيّم International Organization (IO) المخطوطة — المراجعة المزدوجة التعمية، ومحكمو IR الخبراء، والمراجعات المجهولة المعادة للمؤلف، وعملية القرار وتنقيح وإعادة التقديم، وتحقق IO المميز من النتائج الكمية والبراهين الرسمية قبل القبول النهائي. يضع التوقعات ويكيّف الورقة لتجتاز المراجعة؛ ولا يتواصل مع المحررين."
 description_zh: "解释 International Organization 如何评审稿件：双盲同行评审、专家 IR 审稿人、匿名意见返回作者、决定与 R&R 流程，以及该刊在最终录用前对定量结果和形式证明的独特核验步骤。"
 examples_zh:
   - "International Organization 从条件录用到最终录用还要核验什么？"
   - "帮我了解 IO 的双盲审稿和 R&R 流程，好安排投稿与修改时间"
+examples_ar:
+  - "استخدم عملية مراجعة IO لهذه المهمة"
+  - "ساعدني في تطبيق عملية مراجعة IO على مشروعي الحالي"
 ---
 
 # Review Process (io-review-process)

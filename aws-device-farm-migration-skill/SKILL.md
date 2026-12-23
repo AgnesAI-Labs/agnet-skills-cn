@@ -1,5 +1,6 @@
 ---
 name: aws-device-farm-migration-skill
+name_ar: "الترحيل من AWS Device Farm"
 description: >-
   Migrate test automation from AWS Device Farm to TestMu AI (formerly
   LambdaTest) in any language or framework. Covers Device Farm desktop browser
@@ -19,6 +20,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - aws
   - device
@@ -29,11 +31,15 @@ examples:
   - Use aws device farm migration skill for this task
   - Help me apply aws device farm migration skill to my current project
 name_zh: "AWS Device Farm 迁移"
+description_ar: "يرحّل أتمتة الاختبار من AWS Device Farm إلى TestMu AI (سابقًا LambdaTest) بأي لغة أو إطار. يغطي اختبار متصفح سطح المكتب في Device Farm (create_test_grid_url) والتشغيل المحمول بمواصفة YAML للاختبار ومتغيرات بيئة DEVICEFARM_* ومجموعات الأجهزة ورفع Appium/Espresso/XCUITest/instrumentation. يُستخدم كلما أراد شخص نقل أو تبديل أو توجيه اختبارات من AWS Device Farm إلى TestMu AI أو LambdaTest، أو سأل عن مكافئ TestMu أو LT:Options لقدرة أو إعداد أو علم CLI أو API من AWS Device Farm، أو ذكر create_test_grid_url أو CreateTestGridUrl أو boto3 devicefarm أو DEVICEFARM_DEVICE_NAME أو DEVICEFARM_APP_PATH أو test spec YAML بمراحل install/pre_test/test أو appium --base-path أو 127.0.0.1:4723 داخل حزمة Device Farm، أو أراد خطة ترحيل أو تقديرًا أو PR أو قائمة تحقق لمستودع حالي على AWS Device Farm، حتى دون كلمة migrate."
 description_zh: >-
   把自动化测试从 AWS Device Farm 迁移到 TestMu AI（原 LambdaTest），覆盖浏览器测试与移动端 Appium、Espresso、XCUITest 运行配置、环境变量与设备池。
 examples_zh:
   - "帮我把这个仓库的 Device Farm 测试配置迁移到 TestMu AI"
   - "AWS Device Farm 的 test spec YAML 在 TestMu AI 里对应什么配置"
+examples_ar:
+  - "استخدم الترحيل من AWS Device Farm لهذه المهمة"
+  - "ساعدني في تطبيق الترحيل من AWS Device Farm على مشروعي الحالي"
 ---
 
 # AWS Device Farm to TestMu AI migration

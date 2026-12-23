@@ -1,5 +1,6 @@
 ---
 name: "ier-robustness"
+name_ar: "متانة IER"
 description: >-
   Use when an International Economic Review (IER) result may be sensitive to specification, sample, functional form, calibration, or inference choices. Organizes robustness by threat to the load-bearing assumption; it does not run the regressions.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ier
   - robustness
@@ -15,10 +17,14 @@ examples:
   - Use ier robustness for this task
   - Help me apply ier robustness to my current project
 name_zh: "《International Economic Review》稳健性检验"
+description_ar: "استخدمه عندما قد تكون نتيجة في International Economic Review (IER) حساسة لاختيارات المواصفات أو العينة أو الشكل الدالي أو المعايرة أو الاستدلال. ينظم المتانة حسب التهديد للافتراض الحامل؛ ولا يشغّل الانحدارات."
 description_zh: "当 International Economic Review 稿件的结论可能受设定、样本、函数形式、标定或推断方式影响时，按对核心假设的威胁来组织稳健性检验，不代跑回归。"
 examples_zh:
   - "审稿人问结果稳健吗，帮我按 IER 的要求设计有说服力的稳健性检验而不是堆附录"
   - "我的双重差分聚类太少标准误不稳，该怎么补稳健性分析？"
+examples_ar:
+  - "استخدم متانة IER لهذه المهمة"
+  - "ساعدني في تطبيق متانة IER على مشروعي الحالي"
 ---
 
 # Robustness Strategy (ier-robustness)

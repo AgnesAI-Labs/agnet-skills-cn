@@ -1,5 +1,6 @@
 ---
 name: "recsys-artifact-evaluation"
+name_ar: "تقييم مستلزمات أبحاث RecSys"
 description: >-
   Use when packaging ACM RecSys code, datasets, splits, trained models, propensity logs, and seeds as an anonymous in-paper repository during review or a public archive after acceptance, even though RecSys has no separate artifact badge — covering what recommender reviewers open first and how to make a top-N ranking table regenerable end to end.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - recsys
   - artifact
@@ -16,10 +18,14 @@ examples:
   - Use recsys artifact evaluation for this task
   - Help me apply recsys artifact evaluation to my current project
 name_zh: "ACM RecSys 产物评估"
+description_ar: "استخدمه عند تغليف كود ACM RecSys ومجموعات البيانات والتقسيمات والنماذج المدربة وسجلات الميل والبدايات العشوائية (seeds) كمستودع مجهول الهوية داخل الورقة أثناء المراجعة أو كأرشيف عام بعد القبول، مع أن RecSys لا يملك شارة مستلزمات منفصلة — يغطي ما يفتحه مراجعو أنظمة التوصية أولًا وكيفية جعل جدول ترتيب top-N قابلًا لإعادة التوليد من البداية إلى النهاية."
 description_zh: "为 ACM RecSys 稿件打包审稿期匿名仓库或接收后的公开归档：该会没有单独的产物徽章，但审稿人会查看仓库能否端到端重跑 top-N 排序表，因此需整理数据版本、划分脚本、基线配置、调参网格、模型检查点和随机种子，并清除身份线索。适合在审稿和录用前后整理代码数据时使用。"
 examples_zh:
   - "按 RecSys 要求整理匿名仓库，让 top-N 排序表能一键复现"
   - "RecSys 审稿人会先看仓库里哪些文件？帮我列一份清单"
+examples_ar:
+  - "استخدم تقييم مستلزمات أبحاث RecSys لهذه المهمة"
+  - "ساعدني في تطبيق تقييم مستلزمات أبحاث RecSys على مشروعي الحالي"
 ---
 
 # RecSys Artifact Evaluation

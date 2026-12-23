@@ -1,5 +1,6 @@
 ---
 name: "mgsci-submission"
+name_ar: "تقديم Management Science"
 description: >-
   Use when running the final pre-submission preflight for a Management Science (INFORMS) manuscript — ScholarOne seven-step upload, double-anonymization, author-year house style, the $79 submission fee and waivers, the Data and Code Disclosure package and project-page URL, and conference-proceedings disclosure. It checks readiness to submit; it does not handle the post-decision response (mgsci-rebuttal).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - mgsci
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use mgsci submission for this task
   - Help me apply mgsci submission to my current project
 name_zh: "《Management Science》投稿检查"
+description_ar: "استخدمه عند تشغيل فحص ما قبل التقديم النهائي لمخطوطة Management Science (INFORMS) — رفع ScholarOne ذي الخطوات السبع، وإخفاء الهوية المزدوج، وأسلوب الاستشهاد مؤلف-سنة، ورسوم التقديم البالغة 79 دولارًا والإعفاءات، وحزمة Data and Code Disclosure ورابط صفحة المشروع، والإفصاح عن وقائع المؤتمرات. يفحص الجاهزية للتقديم؛ ولا يتولى الرد بعد القرار (mgsci-rebuttal)."
 description_zh: "在 ScholarOne 提交 Management Science 前的最终预检，包括七步上传流程、双盲匿名、作者-年份体例、79 美元投稿费及减免、数据与代码披露包和项目页链接、会议论文集披露。"
 examples_zh:
   - "这周要交 Management Science，帮我过一遍 ScholarOne 投稿检查清单"
   - "帮我确认数据代码披露包和双盲匿名都符合 Management Science 要求"
+examples_ar:
+  - "استخدم تقديم Management Science لهذه المهمة"
+  - "ساعدني في تطبيق تقديم Management Science على مشروعي الحالي"
 ---
 
 # Pre-Submission Preflight (mgsci-submission)

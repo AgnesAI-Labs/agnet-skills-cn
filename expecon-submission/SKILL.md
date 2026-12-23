@@ -1,5 +1,6 @@
 ---
 name: "expecon-submission"
+name_ar: "تقديم ExpEcon"
 description: >-
   Use when running the final pre-submission preflight for an Experimental Economics (ExpEcon) manuscript via the Editorial Manager portal — the no-deception/incentive gates, instructions-at-submission rule, anonymous review, and ESA data-deposit prep. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - expecon
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use expecon submission for this task
   - Help me apply expecon submission to my current project
 name_zh: "《Experimental Economics》投稿检查"
+description_ar: "يُستخدم عند إجراء الفحص النهائي قبل التقديم لمخطوطة Experimental Economics (ExpEcon) عبر بوابة Editorial Manager — بوابات حظر الخداع/الحوافز، وقاعدة التعليمات عند التقديم، والمراجعة المجهولة، وإعداد إيداع بيانات ESA. فحوصات نهائية؛ ولا يصوغ المحتوى."
 description_zh: "通过 Editorial Manager 提交 ExpEcon 稿件前的最终核对：非欺骗与激励声明、投稿必附的被试指令、双盲匿名、以及 ESA 数据存缴准备。"
 examples_zh:
   - "明天要交 Experimental Economics，帮我按 Editorial Manager 要求过一遍"
   - "ExpEcon 投稿必须附被试指令吗？匿名化要注意什么？"
+examples_ar:
+  - "استخدم تقديم ExpEcon لهذه المهمة"
+  - "ساعدني في تطبيق تقديم ExpEcon على مشروعي الحالي"
 ---
 
 # Submission Preflight (expecon-submission)

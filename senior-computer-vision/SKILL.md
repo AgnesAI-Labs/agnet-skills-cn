@@ -1,5 +1,6 @@
 ---
 name: senior-computer-vision
+name_ar: "خبير الرؤية الحاسوبية الأول"
 description: >-
   Computer vision models: object detection, segmentation, training a custom
   model, and optimizing or deploying inference (YOLO, DETR, SAM, ONNX,
@@ -11,6 +12,7 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - senior
   - computer
@@ -19,11 +21,15 @@ examples:
   - Use senior computer vision for this task
   - Help me apply senior computer vision to my current project
 name_zh: "资深计算机视觉工程师"
+description_ar: "نماذج الرؤية الحاسوبية: كشف الكائنات، والتجزئة، وتدريب نموذج مخصص، وتحسين الاستنباط أو نشره (YOLO، DETR، SAM، ONNX، TensorRT). يُستخدم كلما أراد المستخدم كشف الكائنات في الصور أو الفيديو، أو التدريب على صوره المصنفة، أو تسريع نموذج رؤية بطيء."
 description_zh: >-
   面向生产环境的计算机视觉工程，覆盖目标检测、图像分割、自定义数据集训练、模型评估以及 ONNX/TensorRT 推理优化与部署。
 examples_zh:
   - "用 YOLO 在我自己标注的缺陷图片上训练一个目标检测模型"
   - "这个视觉模型推理太慢，帮我用 ONNX 或 TensorRT 优化并给出基准对比"
+examples_ar:
+  - "استخدم خبير الرؤية الحاسوبية الأول لهذه المهمة"
+  - "ساعدني في تطبيق خبير الرؤية الحاسوبية الأول على مشروعي الحالي"
 ---
 
 # Senior Computer Vision Engineer

@@ -1,5 +1,6 @@
 ---
 name: "colt-workflow"
+name_ar: "سير عمل COLT"
 description: >-
   Use when planning a COLT (Conference on Learning Theory) submission calendar backward from the single AoE paper deadline — proof-completion and verification milestones, writing and appendix-assembly passes, CMT logistics, the rebuttal window, decision aftermath, and PMLR camera-ready with conference presentation in early summer.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - colt
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use colt workflow for this task
   - Help me apply colt workflow to my current project
 name_zh: "COLT 项目流程"
+description_ar: "استخدمه عند تخطيط تقويم تقديم COLT (Conference on Learning Theory) بشكل عكسي من موعد الورقة الواحد بنظام AoE — معالم إكمال البرهان والتحقق، وجولات الكتابة وتجميع الملحق، ولوجستيات CMT، ونافذة الرد، وما بعد القرار، ونسخة PMLR النهائية مع العرض في المؤتمر في أوائل الصيف."
 description_zh: "规划 COLT 投稿日历：从 1 月底唯一 AoE 截止倒排证明完成与验证、写作和附录装配、CMT 流程、3–4 月审稿回复、5 月决定、PMLR camera-ready 和初夏会议报告。"
 examples_zh:
   - "帮我从 COLT 2027 的 1 月 29 日截止倒排证明冻结和附录装配计划"
   - "我的学习理论论文准备投 COLT，帮我安排 rebuttal 和 camera-ready 的时间表"
+examples_ar:
+  - "استخدم سير عمل COLT لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل COLT على مشروعي الحالي"
 ---
 
 # COLT Workflow

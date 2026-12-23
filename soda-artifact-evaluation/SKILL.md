@@ -1,5 +1,6 @@
 ---
 name: "soda-artifact-evaluation"
+name_ar: "تقييم المخرجات في SODA"
 description: >-
   Use when deciding how code, computations, or data attach to a SODA (ACM-SIAM Symposium on Discrete Algorithms) paper — SODA itself runs no artifact track, so this skill covers computer-assisted proof evidence, implementation companions, and when to route the artifact to co-located ALENEX's formal artifact evaluation instead.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - soda
   - artifact
@@ -16,10 +18,14 @@ examples:
   - Use soda artifact evaluation for this task
   - Help me apply soda artifact evaluation to my current project
 name_zh: "SODA 产物评估"
+description_ar: "استخدمه عند تقرير كيف ترتبط الشيفرة أو الحسابات أو البيانات بورقة SODA (ACM-SIAM Symposium on Discrete Algorithms) — SODA نفسها لا تشغّل مسار مخرجات، لذا تغطي هذه المهارة أدلة البرهان بمساعدة الحاسوب، ومرافقات التنفيذ، ومتى يجب توجيه المخرجات إلى التقييم الرسمي للمخرجات في ALENEX المنعقدة بالتوازي بدلًا من ذلك."
 description_zh: "说明代码、计算或数据如何附着于 SODA 论文：SODA 本身不设产物评审轨道，需要区分计算机辅助证明证据与实现配套，并判断何时应把产物送往同址的 ALENEX 正式产物评审。"
 examples_zh:
   - "我的 SODA 论文有验证程序，该放 appendix 还是投 ALENEX 的 artifact 评审"
   - "帮我判断这个计算实验结果在 SODA 论文里算不算可提交的产物证据"
+examples_ar:
+  - "استخدم تقييم المخرجات في SODA لهذه المهمة"
+  - "ساعدني في تطبيق تقييم المخرجات في SODA على مشروعي الحالي"
 ---
 
 # SODA Artifact Evaluation

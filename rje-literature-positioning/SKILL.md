@@ -1,5 +1,6 @@
 ---
 name: "rje-literature-positioning"
+name_ar: "تحديد موقع الأدبيات لـ RJE"
 description: >-
   Use to position a manuscript against the industrial-organization frontier for The RAND Journal of Economics (RJE) — staking the contribution against prior IO work without a standalone survey, and citing in the RJE author-date style (no page numbers, no issue numbers). Positioning, not a literature review.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - rje
   - literature
@@ -16,10 +18,14 @@ examples:
   - Use rje literature positioning for this task
   - Help me apply rje literature positioning to my current project
 name_zh: "《The RAND Journal of Economics》文献定位"
+description_ar: "استخدمه لتحديد موقع مخطوطة مقابل حدود التنظيم الصناعي في The RAND Journal of Economics (RJE) — تثبيت المساهمة مقابل أعمال IO السابقة دون مسح مستقل، والاستشهاد بأسلوب المؤلف-التاريخ في RJE (بلا أرقام صفحات ولا أرقام أعداد). تحديد الموقع، وليس مراجعة أدبيات."
 description_zh: "在《The RAND Journal of Economics》（RJE）稿件中把贡献钉在产业组织研究前沿，不做独立综述，并让引用符合该刊作者-年份体例，省去页码与期号。"
 examples_zh:
   - "帮我按 RJE 的风格改写文献部分，现在像综述不像定位论证"
   - "RJE 的引用体例要求不写页码和期号，帮我检查参考文献"
+examples_ar:
+  - "استخدم تحديد موقع الأدبيات لـ RJE لهذه المهمة"
+  - "ساعدني في تطبيق تحديد موقع الأدبيات لـ RJE على مشروعي الحالي"
 ---
 
 # Literature Positioning (rje-literature-positioning)

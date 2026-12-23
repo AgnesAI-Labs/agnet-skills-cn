@@ -1,5 +1,6 @@
 ---
 name: "human-relations"
+name_ar: "مجلة Human Relations"
 description: >-
   Use when targeting Human Relations or deciding whether an interdisciplinary social-science-of-work / organizations manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - human
   - relations
@@ -15,10 +17,14 @@ examples:
   - Use human relations for this task
   - Help me apply human relations to my current project
 name_zh: "《Human Relations》期刊匹配"
+description_ar: "استخدمه عند الاستهداف لمجلة Human Relations أو عند تحديد ما إذا كانت مخطوطة متعددة التخصصات في علم اجتماع العمل/المنظمات تناسب هذه المنصة. يرمّز ملاءمة المجلة وتأطيرها ومعيار المنهج والأدلة وأسلوبها وإعادة فحص التقديم الرسمي وتقديرات الرفض المكتبي."
 description_zh: "判断跨学科的工作、就业与组织社会科学稿件是否适合 SAGE 与塔维斯托克研究所的 Human Relations：该刊融合组织行为、社会学、心理学、劳动关系与批判管理研究，重视理论贡献与对人与社会维度的关怀，并给出框架建议和桌拒提示。"
 examples_zh:
   - "我这篇关于平台劳动者身份认同的定性研究适不适合投 Human Relations？"
   - "帮我按 Human Relations 的跨学科定位检查稿件的理论贡献和方法匹配度"
+examples_ar:
+  - "استخدم مجلة Human Relations لهذه المهمة"
+  - "ساعدني في تطبيق مجلة Human Relations على مشروعي الحالي"
 ---
 
 # Human Relations (human-relations)

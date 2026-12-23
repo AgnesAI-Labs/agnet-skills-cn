@@ -1,5 +1,6 @@
 ---
 name: "optica"
+name_ar: "Optica"
 description: >-
   Use when targeting Optica or deciding whether an optics-and-photonics manuscript fits this venue. Encodes the journal's fit, the high-impact concise-advance bar, measurement and characterization rigor, house style, the Optica-vs-specialty-journal routing, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,16 +9,21 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - optica
 examples:
   - Use optica for this task
   - Help me apply optica to my current project
 name_zh: "《Optica》期刊匹配"
+description_ar: "استخدمه عند استهداف Optica أو تقرير ما إذا كانت مخطوطة في البصريات والفوتونيات تناسب هذه الجهة. يتضمن مدى ملاءمة الدورية ومعيار التقدم المختصر عالي التأثير وصرامة القياس والتوصيف وأسلوب الدورية وتوجيه Optica مقابل الدوريات المتخصصة وإعادة الفحص الرسمي عند الإرسال وتقنيات الرفض المكتبي."
 description_zh: "光学与光子学稿件投 Optica Publishing Group 旗舰刊 Optica 的评估：该刊以简洁的高影响力形式发表能推动整个光学领域的重要进展，重视测量与表征的严谨性。技能帮助判断投 Optica 还是专科期刊、如何框定成果，并覆盖写作风格与初筛风险。"
 examples_zh:
   - "我这个光学器件成果够不够 Optica 的重大进展门槛，还是该投专科期刊？"
   - "按 Optica 的标准帮我评估实验表征的严谨性和稿件匹配度"
+examples_ar:
+  - "استخدم Optica لهذه المهمة"
+  - "ساعدني في تطبيق Optica على مشروعي الحالي"
 ---
 
 # Optica (optica)

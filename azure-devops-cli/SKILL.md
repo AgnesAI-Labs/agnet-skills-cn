@@ -1,17 +1,23 @@
 ---
 name: azure-devops-cli
+name_ar: "Azure DevOps CLI"
 name_zh: "Azure DevOps CLI"
+description_ar: "يدير موارد Azure DevOps عبر CLI بما في ذلك المشاريع والمستودعات وخطوط الأنابيب والبنى وطلبات السحب وعناصر العمل والمصنوعات ونقاط نهاية الخدمة. يُستخدم عند العمل مع Azure DevOps أو أوامر az أو أتمتة devops أو CI/CD أو عندما يذكر المستخدم Azure DevOps CLI."
 description: Manage Azure DevOps resources via CLI including projects, repos, pipelines, builds, pull requests, work items, artifacts, and service endpoints. Use when working with Azure DevOps, az commands, devops automation, CI/CD, or when user mentions Azure DevOps CLI.
 description_zh: "通过 Azure CLI 与 DevOps 扩展管理 Azure DevOps 资源：项目、仓库、流水线、构建、PR、工作项、制品和服务端点。需要命令行操作 Azure DevOps 或做 CI/CD 自动化时使用。"
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
+category_name_ar: "إنتاجية المكتب"
 examples:
   - "List pipelines in this Azure DevOps project"
   - "Create a work item from the CLI"
 examples_zh:
   - "列出这个 DevOps 项目里的流水线"
   - "用命令行建一个工作项"
+examples_ar:
+  - "اعرض خطوط الأنابيب في مشروع Azure DevOps هذا"
+  - "أنشئ عنصر عمل من CLI"
 author: GitHub
 version: 1.0.0
 tags:

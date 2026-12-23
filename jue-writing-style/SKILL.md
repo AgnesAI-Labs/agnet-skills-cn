@@ -1,5 +1,6 @@
 ---
 name: "jue-writing-style"
+name_ar: "أسلوب الكتابة في مجلة الاقتصاد الحضري"
 description: >-
   Use when the prose of a Journal of Urban Economics (JUE) manuscript buries the spatial mechanism, or the intro/abstract do not land for an urban-economics audience. Sharpens the writing to JUE house voice; it does not run analysis or build exhibits. Late-stage — invoke after identification and the mechanism settle.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jue
   - style
@@ -15,10 +17,14 @@ examples:
   - Use jue writing style for this task
   - Help me apply jue writing style to my current project
 name_zh: "《Journal of Urban Economics》写作规范"
+description_ar: "استخدم هذه المهارة عندما تطمس نصوص مخطوطة لمجلة الاقتصاد الحضري (JUE) الآلية المكانية، أو عندما لا تصل المقدمة/الملخص إلى جمهور اقتصاديات الحضر. تصقل الأسلوب وفق أسلوب المجلة، ولا تجري التحليل ولا تبني الجداول والأشكال. مرحلة متأخرة — استدعها بعد أن يستقر التحديد السببي والآلية."
 description_zh: "当《Journal of Urban Economics》（JUE）稿件把空间机制埋在数据和方法里、摘要和引言没抓住城市经济学读者时，按 JUE 的行文风格打磨表达：以空间问题开篇、一句话讲清城市机制、避免滥用空间计量术语。识别和机制确定后使用。"
 examples_zh:
   - "我的 JUE 引言先讲数据集和方法，帮我改成以空间问题开篇"
   - "这篇摘要删掉空间二字也读得通，帮我重写突出城市经济学机制"
+examples_ar:
+  - "استخدم أسلوب الكتابة في مجلة الاقتصاد الحضري لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب الكتابة في مجلة الاقتصاد الحضري على مشروعي الحالي"
 ---
 
 # Writing Style (jue-writing-style)

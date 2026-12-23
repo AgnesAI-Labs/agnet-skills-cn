@@ -1,5 +1,6 @@
 ---
 name: rowan
+name_ar: "Rowan"
 description: >-
   Rowan is a cloud-native molecular modeling and medicinal-chemistry workflow
   platform with a Python API. Use for pKa and macropKa prediction, conformer and
@@ -14,17 +15,22 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - rowan
 examples:
   - Use rowan for this task
   - Help me apply rowan to my current project
 name_zh: "Rowan 分子建模"
+description_ar: "Rowan منصة سحابية أصلًا للنمذجة الجزيئية وسير عمل الكيمياء الطبية مع واجهة Python API. استخدمه للتنبؤ بـ pKa وmacropKa، ومجموعات المتشكلات (conformers) والتوتومرات، والإرساء والإرساء المماثل، والطي المشترك للبروتين-الليجند، وتوليد MSA، والديناميكا الجزيئية، والنفاذية، وسير عمل الواصفات، ومهام النمذجة المماثلة للجزيئات الصغيرة أو البروتينات. مثالي للفرز الدفعي البرمجي، وخطوط أنابيب الكيمياء متعددة الخطوات، وسير العمل التي كانت ستتطلب صيانة بنية HPC/GPU محلية."
 description_zh: >-
   Rowan 是云端分子建模与药物化学工作流平台，提供 Python API，用于 pKa 预测、构象与互变异构体枚举、分子对接、蛋白-配体共折叠、分子动力学和性质预测等任务。
 examples_zh:
   - "用 Rowan 对这批 SMILES 分子批量预测 pKa"
   - "在 Rowan 里跑一个蛋白-配体共折叠任务并查看结果"
+examples_ar:
+  - "استخدم Rowan لهذه المهمة"
+  - "ساعدني في تطبيق Rowan على مشروعي الحالي"
 ---
 
 # Rowan: Cloud-Native Molecular-Modeling and Drug-Design Workflows

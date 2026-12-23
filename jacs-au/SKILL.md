@@ -1,5 +1,6 @@
 ---
 name: "jacs-au"
+name_ar: "JACS Au"
 description: >-
   Use when targeting JACS Au or deciding whether a chemistry manuscript fits this gold open-access, broad, high-quality sister journal of JACS. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jacs
   - au
@@ -15,10 +17,14 @@ examples:
   - Use jacs au for this task
   - Help me apply jacs au to my current project
 name_zh: "《JACS Au》投稿定位"
+description_ar: "يُستخدم عند استهداف JACS Au أو تقرير ما إذا كانت مخطوطة كيمياء تناسب هذه المجلة الشقيقة لـ JACS المفتوحة الوصول ذات النطاق الواسع والجودة العالية. يرمّز ملاءمة المجلة والتأطير ومعيار المنهج والأدلة وأسلوب المجلة وإعادة التحقق الرسمي من التقديم واستدلالات الرفض المكتبي."
 description_zh: "针对 JACS Au 的定位与投稿判断：这是美国化学会出版的金色开放获取期刊，沿用 JACS 的质量标准并覆盖化学全领域；技能帮助判断稿件的广泛兴趣与方法证据是否达标，说明选题框定、写作风格、编辑初筛规则及官网投稿复核要点。"
 examples_zh:
   - "我这篇催化剂的稿子投 JACS Au 合适吗？帮我对照它的定位判断"
   - "JACS Au 要求开放获取，帮我检查论文的框架和证据够不够它的门槛"
+examples_ar:
+  - "استخدم JACS Au لهذه المهمة"
+  - "ساعدني في تطبيق JACS Au على مشروعي الحالي"
 ---
 
 # JACS Au (jacs-au)

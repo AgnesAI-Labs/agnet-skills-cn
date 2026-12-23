@@ -1,5 +1,6 @@
 ---
 name: hashicorp-vault
+name_ar: "HashiCorp Vault"
 description: >-
   Assists with managing secrets, encryption keys, and dynamic credentials using
   HashiCorp Vault. Use when configuring secret engines, setting up dynamic
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - hashicorp-vault
   - secrets
@@ -23,11 +25,15 @@ examples:
   - Use hashicorp vault for this task
   - Help me apply hashicorp vault to my current project
 name_zh: "HashiCorp Vault 密钥管理"
+description_ar: "يساعد على إدارة الأسرار ومفاتيح التشفير وبيانات الاعتماد الديناميكية باستخدام HashiCorp Vault. استخدمه عند إعداد محركات الأسرار، أو إعداد بيانات اعتماد ديناميكية لقواعد البيانات، أو تنفيذ سياسات الوصول، أو التكامل مع Kubernetes، أو استخدام Transit للتشفير كخدمة. كلمات التشغيل: vault، إدارة الأسرار، أسرار ديناميكية، transit engine، pki، approle، vault agent."
 description_zh: >-
   管理 HashiCorp Vault 中的密钥、加密密钥和动态凭证，涵盖 KV v2、策略与 AppRole、Transit 加密服务、动态数据库凭证、Kubernetes 认证和审计配置。
 examples_zh:
   - "用 Vault 给 API 服务配置短生命周期的 PostgreSQL 动态凭证"
   - "用 Transit 引擎加密客户数据并配置对应的访问策略"
+examples_ar:
+  - "استخدم HashiCorp Vault لهذه المهمة"
+  - "ساعدني في تطبيق HashiCorp Vault على مشروعي الحالي"
 ---
 
 # HashiCorp Vault

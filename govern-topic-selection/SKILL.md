@@ -1,5 +1,6 @@
 ---
 name: "govern-topic-selection"
+name_ar: "اختيار الموضوع لمجلة Governance"
 description: >-
   Use when deciding whether a project fits Governance: An International Journal of Policy, Administration, and Institutions and how to frame it. The test is comparative/institutional significance for how the state governs — not single-country administrative novelty. Helps frame the question; it does not collect data.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - govern
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use govern topic selection for this task
   - Help me apply govern topic selection to my current project
 name_zh: "《Governance: An International Journal of Policy, Administration, and Institutions》选题定位"
+description_ar: "استخدمه عند تحديد ما إذا كان المشروع يناسب مجلة Governance: An International Journal of Policy, Administration, and Institutions وكيفية تأطيره. الاختبار هو الأهمية المقارنة/المؤسسية لكيفية حكم الدولة — وليس الجِدّة الإدارية لدولة واحدة. يساعد في تأطير السؤال؛ ولا يجمع البيانات."
 description_zh: "判断一个研究项目是否契合 Governance: An International Journal of Policy, Administration, and Institutions，并帮助框定问题：该刊看重的是国家治理方式的比较与制度意义，而非单一国家的行政新现象；不负责收集数据。"
 examples_zh:
   - "我研究某市政务服务改革，这个题目投 Governance 会不会显得只是单国行政案例？"
   - "帮我把这个政策执行研究框成 Governance 更看重的比较制度治理问题"
+examples_ar:
+  - "استخدم اختيار الموضوع لمجلة Governance لهذه المهمة"
+  - "ساعدني في تطبيق اختيار الموضوع لمجلة Governance على مشروعي الحالي"
 ---
 
 # Topic Selection & Fit (govern-topic-selection)

@@ -1,5 +1,6 @@
 ---
 name: "analyzing-prefetch-files-for-execution-history"
+name_ar: "تحليل ملفات Prefetch لسجل التشغيل"
 description: >-
   Parse Windows Prefetch files (versions 17, 23, 26, 30) with tools like PECmd, WinPrefetchView, or python-prefetch to determine program execution history, including run counts, execution timestamps, and referenced files/DLLs. Use when building a timeline of program execution on a Windows system, confirming whether a suspicious binary ran, or correlating execution evidence with other forensic artifacts during an investigation.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - prefetch
   - files
@@ -17,10 +19,14 @@ examples:
   - Use analyzing prefetch files for execution history for this task
   - Help me apply analyzing prefetch files for execution history to my current project
 name_zh: "Windows Prefetch 执行痕迹分析"
+description_ar: "يحلل ملفات Windows Prefetch (الإصدارات 17 و23 و26 و30) بأدوات مثل PECmd وWinPrefetchView أو python-prefetch لتحديد سجل تشغيل البرامج، بما في ذلك عدد مرات التشغيل وطوابع أوقات التنفيذ والملفات/DLLs المشار إليها. يُستخدم عند بناء خط زمني لتشغيل البرامج على نظام Windows، أو تأكيد ما إذا كان ثنائي مشبوه قد عمل، أو ربط أدلة التنفيذ بآثار جنائية أخرى أثناء التحقيق."
 description_zh: "用 PECmd、WinPrefetchView 或 python-prefetch 解析 Windows Prefetch 文件（版本 17、23、26、30），获取程序运行次数、执行时间和关联文件与 DLL；适用于构建程序执行时间线、确认可疑二进制是否运行过。"
 examples_zh:
   - "解析这块镜像里的 Prefetch 文件，看看这个可疑程序运行过几次、什么时候运行的"
   - "用 PECmd 生成程序执行时间线，确认勒索加密开始前执行了哪些程序"
+examples_ar:
+  - "استخدم تحليل ملفات Prefetch لسجل التشغيل لهذه المهمة"
+  - "ساعدني في تطبيق تحليل ملفات Prefetch لسجل التشغيل على مشروعي الحالي"
 ---
 
 # Analyzing Prefetch Files for Execution History

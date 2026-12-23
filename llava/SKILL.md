@@ -1,5 +1,6 @@
 ---
 name: llava
+name_ar: "مساعد الرؤية واللغة LLaVA"
 description: >-
   Large Language and Vision Assistant. Enables visual instruction tuning and
   image-based conversations. Combines CLIP vision encoder with Vicuna/LLaMA
@@ -12,6 +13,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - llava
   - vision-language
@@ -23,11 +25,15 @@ examples:
   - Use llava for this task
   - Help me apply llava to my current project
 name_zh: "LLaVA 视觉对话"
+description_ar: "مساعد اللغة والرؤية الكبير. يمكّن الضبط التعليمي البصري والمحادثات القائمة على الصور. يجمع مشفر الرؤية CLIP مع نماذج لغوية Vicuna/LLaMA. يدعم محادثة الصور متعددة الأدوار والإجابة عن الأسئلة البصرية واتباع التعليمات. استخدمه لروبوتات الدردشة البصرية-اللغوية أو مهام فهم الصور. الأفضل لتحليل الصور الحواري."
 description_zh: >-
   LLaVA 是开源的视觉语言模型，结合 CLIP 视觉编码器与 Vicuna/LLaMA 语言模型，支持多轮图像对话、视觉问答、图像描述和文档理解，适合构建多模态聊天机器人和图像分析应用。
 examples_zh:
   - "用 LLaVA 7B 做一个能多轮聊天的图片理解助手，帮我描述这张产品图"
   - "用 LLaVA 识别这张收据里的金额和日期并整理成结构化数据"
+examples_ar:
+  - "استخدم مساعد الرؤية واللغة LLaVA لهذه المهمة"
+  - "ساعدني في تطبيق مساعد الرؤية واللغة LLaVA على مشروعي الحالي"
 ---
 
 # LLaVA - Large Language and Vision Assistant

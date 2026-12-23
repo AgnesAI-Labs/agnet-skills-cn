@@ -1,5 +1,6 @@
 ---
 name: "expecon-writing-style"
+name_ar: "أسلوب كتابة ExpEcon"
 description: >-
   Use when the prose of an Experimental Economics (ExpEcon) manuscript buries the design or the result, or when the intro/abstract do not land for an experimentalist reader. Polishes structure and voice; it does not change the analysis.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - expecon
   - style
@@ -15,10 +17,14 @@ examples:
   - Use expecon writing style for this task
   - Help me apply expecon writing style to my current project
 name_zh: "《Experimental Economics》写作规范"
+description_ar: "يُستخدم عندما يدفن نثر مخطوطة Experimental Economics (ExpEcon) التصميم أو النتيجة، أو عندما لا تصل المقدمة/الملخص إلى قارئ تجريبي. يصقل البنية والصوت؛ ولا يغيّر التحليل."
 description_zh: "打磨 ExpEcon 稿件的结构与叙述，让实验经济学读者能看清处理对照与核心结果：摘要明确处理对比，先讲清被试实际做了什么，过程部分集中呈现实验设计，不写成行为经济学随笔或理论论文。"
 examples_zh:
   - "我的 Experimental Economics 摘要只说了主题，怎么改成点明处理效应？"
   - "审稿人说读起来像 JEBO 随笔，帮我把设计部分改写成实验方法论文"
+examples_ar:
+  - "استخدم أسلوب كتابة ExpEcon لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب كتابة ExpEcon على مشروعي الحالي"
 ---
 
 # Writing Style (expecon-writing-style)

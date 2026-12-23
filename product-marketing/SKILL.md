@@ -1,17 +1,23 @@
 ---
 name: product-marketing
+name_ar: "تسويق المنتج"
 name_zh: "产品营销底稿"
+description_ar: "عندما يريد المستخدم إنشاء أو تحديث مستند سياق تسويق المنتج (.agents/product-marketing.md)، أو يسأل عمّا ينتمي إليه أو ما إذا كان التموضع أو ICP واضحًا بما يكفي: المنتج، ICP، التموضع، المنافسون، لغة العملاء، صوت العلامة. استخدمه قبل مهارات التسويق الأخرى في مشروع جديد، وعند تغيّر الجمهور أو التموضع، ولتسجيل الدروس المستفادة."
 description: "When the user wants to create or update the product marketing context doc (.agents/product-marketing.md), or asks what belongs in it or whether positioning or ICP is clear enough: product, ICP, positioning, competitors, customer language, brand voice. Use it before other marketing skills on a new project, when the audience or positioning changes, and to log learnings."
 description_zh: "创建或更新产品营销语境文档（.agents/product-marketing.md）：产品、ICP、定位、竞品、客户语言与品牌语气，供其他营销技能引用避免重复陈述。新项目开营销前、受众或定位变化时使用。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 examples:
   - "Set up our product marketing context doc"
   - "Is our positioning clear enough?"
 examples_zh:
   - "建一下我们的产品营销底稿"
   - "我们的定位够不够清晰？"
+examples_ar:
+  - "أعدّ مستند سياق تسويق منتجنا"
+  - "هل تموضعنا واضح بما يكفي؟"
 author: Corey Haines
 version: 2.2.3
 tags:

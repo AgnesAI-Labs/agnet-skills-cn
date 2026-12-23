@@ -1,5 +1,6 @@
 ---
 name: "jhe-topic-selection"
+name_ar: "اختيار الموضوع — JHE"
 description: >-
   Use when deciding whether a question is a Journal of Health Economics (JHE) paper at all — is it a genuine health-economics contribution, not a public-finance or labor paper with health as a thin application. Frames the question and audience; it does not run the analysis or invent citations.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jhe
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use jhe topic selection for this task
   - Help me apply jhe topic selection to my current project
 name_zh: "《Journal of Health Economics》选题定位"
+description_ar: "استخدمها عند تقرير ما إذا كان سؤال ورقة Journal of Health Economics (JHE) أصلًا — هل هو مساهمة حقيقية في اقتصاديات الصحة، لا ورقة مالية عامة أو عمل، الصحة فيها تطبيق رقيق. تؤطر السؤال والجمهور؛ ولا تجري التحليل ولا تختلق استشهادات."
 description_zh: "判断一个选题是不是《Journal of Health Economics》（JHE）意义上的健康经济学论文，而不是拿健康数据做应用稿的公共财政或劳动论文，并框定研究问题与目标读者。"
 examples_zh:
   - "我的论文用了健康数据，但会不会更像公共财政论文，适不适合 JHE？"
   - "帮我判断这个题目有没有达到 JHE 关于健康价值、生产或分配的选题门槛"
+examples_ar:
+  - "استخدم اختيار الموضوع — JHE لهذه المهمة"
+  - "ساعدني في تطبيق اختيار الموضوع — JHE على مشروعي الحالي"
 ---
 
 # Topic Selection (jhe-topic-selection)

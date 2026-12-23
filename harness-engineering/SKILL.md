@@ -1,17 +1,23 @@
 ---
 name: harness-engineering
+name_ar: "هندسة الحزانة (Harness)"
 name_zh: "Harness 工程"
+description_ar: "اعتمد هندسة الحزانة على مستوى المستودع لوكلاء البرمجة. استخدمه عندما يريد المستخدم منع أخطاء وكلاء البرمجة بالذكاء الاصطناعي المتكررة عبر تحويل الإخفاقات إلى تعليمات دائمة وفحوص انحراف واختبارات انحدار وذاكرة إخفاق وتقارير تبني مخصصة للمستودع المستهدف."
 description: Adopt repository-level harness engineering for coding agents. Use when a user wants to prevent repeated AI coding-agent mistakes by turning failures into durable instructions, drift checks, regression tests, failure memory, and adoption reports tailored to the target repository.
 description_zh: "面向目标仓库采用仓库级 harness 工程，把编码代理的反复犯错转成持久工件：指令、约束、漂移检查、回归测试、失败记忆与采纳报告。想根治代理重复犯错时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Stop the agent repeating this mistake"
   - "Turn our failures into durable instructions"
 examples_zh:
   - "让代理别再犯同一个错"
   - "把踩过的坑固化成仓库指令"
+examples_ar:
+  - "أوقف تكرار الوكيل لهذا الخطأ"
+  - "حوّل إخفاقاتنا إلى تعليمات دائمة"
 author: GitHub
 version: 1.0.0
 tags:

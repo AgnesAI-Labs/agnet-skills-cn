@@ -1,5 +1,6 @@
 ---
 name: aws-cli
+name_ar: "AWS CLI"
 description: >-
   The AWS Command Line Interface (v2) manages Amazon Web Services from the
   terminal. Use when the user needs to run S3, EC2, Lambda, CloudWatch, IAM or
@@ -11,6 +12,7 @@ license: Apache-2.0
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
+category_name_ar: "إنتاجية المكتب"
 tags:
   - aws
   - cli
@@ -21,11 +23,15 @@ examples:
   - Use aws cli for this task
   - Help me apply aws cli to my current project
 name_zh: "AWS CLI 管理"
+description_ar: "AWS Command Line Interface (v2) تدير Amazon Web Services من الطرفية. يُستخدم عندما يحتاج المستخدم إلى تشغيل أوامر S3 أو EC2 أو Lambda أو CloudWatch أو IAM أو أوامر AWS أخرى، أو تسجيل الدخول بـ SSO أو بيانات اعتماد قصيرة الأمد، أو كتابة سكربتات أتمتة AWS، أو تصحيح أمر `aws` ومخرجاته."
 description_zh: >-
   使用 AWS CLI v2 在终端管理 S3、EC2、Lambda、CloudWatch、IAM 等 AWS 服务，支持 SSO 登录、短期凭证、自动化脚本编写与命令排错。
 examples_zh:
   - "帮我列出生产环境所有正在运行的 EC2 实例和它们的 IP"
   - "写个 AWS CLI 脚本把本地目录增量同步到 S3 并排除日志文件"
+examples_ar:
+  - "استخدم AWS CLI لهذه المهمة"
+  - "ساعدني في تطبيق AWS CLI على مشروعي الحالي"
 ---
 
 # AWS CLI

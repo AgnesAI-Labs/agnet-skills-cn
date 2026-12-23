@@ -1,5 +1,6 @@
 ---
 name: "international-conference-on-advanced-visual-interfaces"
+name_ar: "المؤتمر الدولي للواجهات المرئية المتقدمة"
 description: >-
   Use when targeting International Conference on Advanced Visual Interfaces (AVI) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for visual interfaces.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - international
   - conference
@@ -18,10 +20,14 @@ examples:
   - Use international conference on advanced visual interfaces for this task
   - Help me apply international conference on advanced visual interfaces to my current project
 name_zh: "AVI 会议匹配"
+description_ar: "استخدمه عند الاستهداف في المؤتمر الدولي للواجهات المرئية المتقدمة (AVI) أو عند تقرير مدى ملاءمة مخطوطة علوم حاسوب لهذه المنصة. يرمّز ملاءمة المؤتمر وتأطيره ومستوى الأدلة وفحوص دورة التقديم ونهج الرد على المراجعات ومخاطر الرفض الأولي للواجهات المرئية."
 description_zh: "判断视觉交互、信息界面、交互式可视化、多模态界面和设计工具论文是否适合投 AVI：强调界面新颖性与具体用户或任务证据，并提供投稿周期核查、审稿回复策略和桌拒风险提示。"
 examples_zh:
   - "我的多模态交互界面论文适合投 AVI 吗？"
   - "按 AVI 的评审标准帮我检查这篇可视化设计研究的用户证据"
+examples_ar:
+  - "استخدم المؤتمر الدولي للواجهات المرئية المتقدمة لهذه المهمة"
+  - "ساعدني في تطبيق المؤتمر الدولي للواجهات المرئية المتقدمة على مشروعي الحالي"
 ---
 
 # International Conference on Advanced Visual Interfaces (AVI)

@@ -1,5 +1,6 @@
 ---
 name: "analyzing-indicators-of-compromise"
+name_ar: "تحليل مؤشرات الاختراق"
 description: >-
   'Analyzes indicators of compromise (IOCs) including IP addresses, domains, file hashes, URLs, and email artifacts to determine maliciousness confidence, campaign attribution, and blocking priority. Use when triaging IOCs from phishing emails, security alerts, or external threat feeds; enriching raw IOCs with multi-source intelligence; or making block/monitor/whitelist decisions. Activates for requests involving VirusTotal, AbuseIPDB, MalwareBazaar, MISP, or IOC enrichment pipelines. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - indicators
   - compromise
@@ -15,10 +17,14 @@ examples:
   - Use analyzing indicators of compromise for this task
   - Help me apply analyzing indicators of compromise to my current project
 name_zh: "失陷指标 IOC 研判"
+description_ar: "يحلل مؤشرات الاختراق (IOCs) بما في ذلك عناوين IP والنطاقات وتجزئات الملفات وعناوين URL ومصنوعات البريد لتحديد ثقة الخبث، وإسناد الحملة، وأولوية الحجب. يُستخدم عند فرز مؤشرات الاختراق من رسائل التصيد أو تنبيهات الأمان أو تدفقات التهديدات الخارجية؛ أو إثراء المؤشرات الخام باستخبارات متعددة المصادر؛ أو اتخاذ قرارات الحجب/المراقبة/القائمة البيضاء. يُفعّل للطلبات المتعلقة بـ VirusTotal أو AbuseIPDB أو MalwareBazaar أو MISP أو خطوط أنابيب إثراء IOC."
 description_zh: "研判 IP、域名、文件哈希、URL 和邮件痕迹等失陷指标，结合 VirusTotal、AbuseIPDB、MalwareBazaar 与 MISP 多源情报判定恶意置信度、活动归因和阻断优先级，支持钓鱼邮件分诊以及封禁、监控或白名单决策。"
 examples_zh:
   - "这封钓鱼邮件里提取出十个 IOC，帮我用 VirusTotal 和 AbuseIPDB 研判要不要封"
   - "批量富化 Threat Feed 里的 IOC 并给出阻断、监控或放行的优先级"
+examples_ar:
+  - "استخدم تحليل مؤشرات الاختراق لهذه المهمة"
+  - "ساعدني في تطبيق تحليل مؤشرات الاختراق على مشروعي الحالي"
 ---
 # Analyzing Indicators of Compromise
 

@@ -1,5 +1,6 @@
 ---
 name: uv-package-manager
+name_ar: "مدير الحزم uv"
 description: >-
   Master the uv package manager for fast Python dependency management, virtual
   environments, and modern Python project workflows. Use when setting up Python
@@ -11,6 +12,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - uv
   - package
@@ -19,11 +21,15 @@ examples:
   - Use uv package manager for this task
   - Help me apply uv package manager to my current project
 name_zh: "uv Python 包管理"
+description_ar: "أتقن مدير الحزم uv لإدارة اعتماديات Python بسرعة والبيئات الافتراضية وسير العمل الحديثة لمشاريع Python. يُستخدم عند إعداد مشاريع Python أو إدارة الاعتماديات أو تحسين سير عمل تطوير Python باستخدام uv."
 description_zh: >-
   讲解 uv 这个 Rust 编写的极速 Python 包管理与依赖解析工具，涵盖虚拟环境、依赖安装、解释器管理、锁文件以及与 pip、poetry 等工具的迁移对比。
 examples_zh:
   - "帮我用 uv 初始化一个新 Python 项目，安装 fastapi 并生成锁文件"
   - "把项目的 requirements.txt 迁移到 uv，并对比一下安装速度"
+examples_ar:
+  - "استخدم مدير الحزم uv لهذه المهمة"
+  - "ساعدني في تطبيق مدير الحزم uv على مشروعي الحالي"
 ---
 
 # UV Package Manager

@@ -1,5 +1,6 @@
 ---
 name: "jwe-rebuttal"
+name_ar: "الرد على المحكّمين في مجلة الاقتصاد العالمي"
 description: >-
   Use when responding to 《世界经济》 (The Journal of World Economy) referee reports (R&R) — structuring a point-by-point response letter that addresses the journal's characteristic challenges (open-economy fit, shift-share / gravity inference, transmission channel, GVC measurement). Use after the manuscript has actually been revised.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jwe
   - rebuttal
@@ -15,10 +17,14 @@ examples:
   - Use jwe rebuttal for this task
   - Help me apply jwe rebuttal to my current project
 name_zh: "《世界经济》审稿回复"
+description_ar: "استخدمها عند الرد على تقارير المحكّمين لمجلة الاقتصاد العالمي (《世界经济》) (R&R) — بهيكلة خطاب رد نقطة بنقطة يعالج التحديات المميزة للمجلة (ملاءمة الاقتصاد المفتوح، واستدلال shift-share / الجاذبية، وقناة الانتقال، وقياس سلاسل القيمة العالمية). استخدمها بعد أن تكون المخطوطة قد نُقّحت فعلًا."
 description_zh: "回应《世界经济》的返修意见：围绕开放维度是否足够、shift-share 或引力推断是否现代、机制是否真跨境等该刊常见质疑写逐条回复信；前提是正文已实际修改。"
 examples_zh:
   - "收到《世界经济》R&R，审稿人质疑开放维度不够，帮我起草回复信"
   - "帮我按意见原文、修改说明和正文位置的结构写《世界经济》审稿回复"
+examples_ar:
+  - "استخدم الرد على المحكّمين في مجلة الاقتصاد العالمي لهذه المهمة"
+  - "ساعدني في تطبيق الرد على المحكّمين في مجلة الاقتصاد العالمي على مشروعي الحالي"
 ---
 
 # 外审回复（jwe-rebuttal）

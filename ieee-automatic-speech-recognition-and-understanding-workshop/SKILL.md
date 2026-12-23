@@ -1,5 +1,6 @@
 ---
 name: "ieee-automatic-speech-recognition-and-understanding-workshop"
+name_ar: "ورشة ASRU"
 description: >-
   Use when targeting IEEE Automatic Speech Recognition and Understanding Workshop (ASRU) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for speech recognition.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ieee
   - automatic
@@ -19,10 +21,14 @@ examples:
   - Use ieee automatic speech recognition and understanding workshop for this task
   - Help me apply ieee automatic speech recognition and understanding workshop to my current project
 name_zh: "ASRU 投稿适配"
+description_ar: "استخدمه عند الاستهداف لورشة IEEE Automatic Speech Recognition and Understanding Workshop (ASRU) أو عند تحديد ما إذا كانت مخطوطة علوم حاسوب تناسب هذه المنصة. يرمّز ملاءمة المؤتمر وتأطيره ومعيار الأدلة وفحوص دورة التقديم وموقف الرد ومخاطر الرفض المكتبي للتعرف على الكلام."
 description_zh: "判断语音识别与理解论文是否适合投 IEEE 自动语音识别与理解研讨会（ASRU），聚焦语音识别、口语理解、低资源语音和语音基础模型，检查解码、数据与鲁棒性分析是否符合会议要求。"
 examples_zh:
   - "我的低资源语音识别论文适合投 ASRU 还是 ICASSP？"
   - "按 ASRU 的偏好看看我的解码和鲁棒性实验还缺什么"
+examples_ar:
+  - "استخدم ورشة ASRU لهذه المهمة"
+  - "ساعدني في تطبيق ورشة ASRU على مشروعي الحالي"
 ---
 
 # IEEE Automatic Speech Recognition and Understanding Workshop (ASRU)

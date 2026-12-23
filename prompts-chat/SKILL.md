@@ -1,5 +1,6 @@
 ---
 name: prompts-chat
+name_ar: "مكتبة prompts.chat"
 description: >-
   Browse, search, and self-host a community prompt library with 1000+ curated
   prompts. Use when: finding proven prompts for specific tasks, building a team
@@ -10,6 +11,7 @@ license: Apache-2.0
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - prompts
   - prompt-library
@@ -19,11 +21,15 @@ examples:
   - Use prompts chat for this task
   - Help me apply prompts chat to my current project
 name_zh: "Prompts.chat 提示词库"
+description_ar: "تصفح وابحث واستضف مكتبة أوامر مجتمعية تضم أكثر من 1000 أمر منتقى. يُستخدم عند: العثور على أوامر مجرّبة لمهام محددة، أو بناء مكتبة أوامر لفريق، أو تعلّم أنماط الأوامر من أمثلة اختبرها المجتمع."
 description_zh: >-
   浏览、搜索或自托管 Prompts.chat 社区提示词库，内含 1000 多条按分类整理的精选提示词，也适合为团队搭建私有提示词库。
 examples_zh:
   - "从 Prompts.chat 里找几个适合写周报的提示词"
   - "帮我把 Prompts.chat 私有部署到团队内网，建一个自己的提示词库"
+examples_ar:
+  - "استخدم مكتبة prompts.chat لهذه المهمة"
+  - "ساعدني في تطبيق مكتبة prompts.chat على مشروعي الحالي"
 ---
 
 # Prompts.chat

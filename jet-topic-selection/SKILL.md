@@ -1,5 +1,6 @@
 ---
 name: "jet-topic-selection"
+name_ar: "اختيار الموضوع — JET"
 description: >-
   Use when testing whether a project clears the Journal of Economic Theory (JET) scope gate — a rigorous, original theoretical contribution in a core theory area, with empirical/computational work only when firmly grounded in theory.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jet
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use jet topic selection for this task
   - Help me apply jet topic selection to my current project
 name_zh: "《Journal of Economic Theory》选题定位"
+description_ar: "استخدمها عند اختبار ما إذا كان المشروع يجتاز بوابة نطاق Journal of Economic Theory (JET) — مساهمة نظرية أصلية وصارمة في مجال نظري أساسي، مع العمل التجريبي/الحسابي فقط عندما يستند بقوة إلى النظرية."
 description_zh: "判断项目能否通过《Journal of Economic Theory》的范围门槛：核心机制设计、信息经济学、决策论、博弈论、匹配、市场设计、政治经济学或宏观金融理论中的原创严谨理论贡献，实证与计算必须牢固依托理论。"
 examples_zh:
   - "我这个带回归结果的选题能投 JET 吗，还是更适合实证期刊"
   - "帮我判断这个拍卖与机制设计结果够不够上 JET 的理论范围"
+examples_ar:
+  - "استخدم اختيار الموضوع — JET لهذه المهمة"
+  - "ساعدني في تطبيق اختيار الموضوع — JET على مشروعي الحالي"
 ---
 
 # Topic Selection (jet-topic-selection)

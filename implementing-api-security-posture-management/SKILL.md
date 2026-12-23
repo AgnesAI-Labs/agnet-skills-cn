@@ -1,5 +1,6 @@
 ---
 name: "implementing-api-security-posture-management"
+name_ar: "إدارة وضع أمان API"
 description: >-
   Implements API Security Posture Management (API-SPM) to continuously discover, classify, and risk-score APIs -- including internal, external, partner, and shadow endpoints -- while aggregating findings from DAST, SAST, SCA, and runtime monitoring into a unified risk view. Use when building continuous API inventory and risk-scoring, detecting configuration drift or policy violations, or unifying API risk visibility across an organization.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - api
   - security
@@ -17,10 +19,14 @@ examples:
   - Use implementing api security posture management for this task
   - Help me apply implementing api security posture management to my current project
 name_zh: "API 安全态势管理"
+description_ar: "ينفذ إدارة وضع أمان API (API-SPM) لاكتشاف APIs وتصنيفها وتقييم مخاطرها باستمرار -- بما في ذلك نقاط النهاية الداخلية والخارجية والشركاء والظلية -- مع تجميع النتائج من DAST وSAST وSCA ومراقبة وقت التشغيل في رؤية مخاطر موحدة. استخدمه عند بناء جرد مستمر لـ API وتقييم المخاطر، أو اكتشاف انحراف الإعداد أو انتهاكات السياسة، أو توحيد رؤية مخاطر API عبر المؤسسة."
 description_zh: "实施 API Security Posture Management（API-SPM），持续发现、分类并风险评分内部、外部、合作方及影子 API，聚合 DAST、SAST、SCA 与运行时监控结果形成统一风险视图。"
 examples_zh:
   - "帮我把 DAST、SAST 和运行时监控的 API 风险汇总到一个统一视图，并对影子 API 做风险评分"
   - "建立持续的 API 资产清单，检测配置漂移和新增未纳管端点"
+examples_ar:
+  - "استخدم إدارة وضع أمان API لهذه المهمة"
+  - "ساعدني في تطبيق إدارة وضع أمان API على مشروعي الحالي"
 ---
 
 # Implementing API Security Posture Management

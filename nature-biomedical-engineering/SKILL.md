@@ -1,5 +1,6 @@
 ---
 name: "nature-biomedical-engineering"
+name_ar: "Nature Biomedical Engineering"
 description: >-
   Use when targeting Nature Biomedical Engineering or deciding whether a biomedical-engineering / health-technology manuscript fits this venue. Encodes the journal's fit, the Nature-style biomedical-significance and translational bar, validation and evidence rigor, house style, the device-vs-biomaterials-vs-clinical routing, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - nature
   - biomedical
@@ -16,10 +18,14 @@ examples:
   - Use nature biomedical engineering for this task
   - Help me apply nature biomedical engineering to my current project
 name_zh: "《Nature Biomedical Engineering》期刊匹配"
+description_ar: "استخدمه عند استهداف Nature Biomedical Engineering أو تقرير ما إذا كانت مخطوطة هندسة طبية حيوية / تقنية صحية تناسب هذه المنصة. يشفّر ملاءمة المجلة، ومعيار الأهمية الطبية الحيوية والتحويلية بأسلوب Nature، وصرامة التحقق والأدلة، وأسلوب المجلة، وتوجيه الجهاز مقابل المواد الحيوية مقابل السريري، وإعادة التحقق الرسمي من التقديم، وقواعد الرفض المكتبي."
 description_zh: "生物医学工程或健康技术稿件与 Nature Biomedical Engineering 的契合度：看重对医学或生物学的实际意义和转化潜力，需要严谨的生物或临床验证而非仅台架演示，并可给出器件、生物材料或临床路径的定位。"
 examples_zh:
   - "我的可穿戴传感器论文只有体外实验，投 Nature Biomedical Engineering 合适吗？"
   - "按该刊要求，帮我梳理这篇诊断器件论文的转化意义和验证缺口"
+examples_ar:
+  - "استخدم Nature Biomedical Engineering لهذه المهمة"
+  - "ساعدني في تطبيق Nature Biomedical Engineering على مشروعي الحالي"
 ---
 
 # Nature Biomedical Engineering (nature-biomedical-engineering)

@@ -1,5 +1,6 @@
 ---
 name: "ssi-author-response"
+name_ar: "رد المؤلفين في SSI"
 description: >-
   当收到《中国科学：信息科学》(Scientia Sinica Informationis, SSI) 外审意见、需要撰写审稿意见答复信与修回说明时调用。指导如何逐条回应每位审稿人与编委的意见、在修改稿中标注对应位置、以数据与理由而非情绪回应质疑、区分"已修改/已澄清/保留并说明"、处理相互矛盾的意见、控制修回轮次与时限，并保持中文学术礼节。适用于退修（大修/小修）后的 revise-and-resubmit 阶段，与英文姊妹刊 Science China Information Sciences 的修回习惯相通但以本刊中文流程为准。
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ssi
   - author
@@ -16,10 +18,14 @@ examples:
   - Use ssi author response for this task
   - Help me apply ssi author response to my current project
 name_zh: "《中国科学：信息科学》审稿回复"
+description_ar: "يُستدعى عند استلام ملاحظات المراجعة الخارجية لمجلة 《中国科学：信息科学》(Scientia Sinica Informationis, SSI) والحاجة إلى كتابة خطاب الرد وتوضيح التنقيح. يوجّه كيفية الرد على ملاحظات كل محكّم ومحرر بندًا ببند، وتحديد المواضع المقابلة في النسخة المنقّحة، والرد على الاعتراضات بالبيانات والأسباب لا بالانفعال، والتمييز بين \"عُدّل/أُوضح/أُبقي مع توضيح\"، والتعامل مع الملاحظات المتعارضة، وضبط جولات التنقيح ومددها، والحفاظ على اللياقة الأكاديمية الصينية. ينطبق على مرحلة المراجعة وإعادة التقديم بعد قرار التنقيح (كبير/صغير)، ويتقاسم عادات المجلة الشقيقة الإنجليزية Science China Information Sciences لكنه يتبع الإجراءات الصينية لهذه المجلة."
 description_zh: "收到《中国科学：信息科学》（SSI）退修意见后，逐条拆解审稿人与编委意见并撰写答复说明和修改稿：用数据和理由回应质疑、标注修改位置、区分已修改、已澄清与保留说明，处理相互矛盾的意见并保持中文学术礼节。"
 examples_zh:
   - "《中国科学：信息科学》退修了，帮我给审稿人和编委逐条写答复说明"
   - "两位审稿人一个让我精简一个让我补充，这份修回说明该怎么写"
+examples_ar:
+  - "استخدم رد المؤلفين في SSI لهذه المهمة"
+  - "ساعدني في تطبيق رد المؤلفين في SSI على مشروعي الحالي"
 ---
 
 # 《中国科学：信息科学》审稿意见答复与修回（Author Response）

@@ -1,5 +1,6 @@
 ---
 name: "hrm-workflow"
+name_ar: "سير عمل HRM"
 description: >-
   Use when deciding which hrm-* sub-skill to invoke next, or when sequencing manuscript work from topic selection through rebuttal for a Human Resource Management (Wiley "HRM") submission. Routes — it does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - hrm
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use hrm workflow for this task
   - Help me apply hrm workflow to my current project
 name_zh: "《Human Resource Management》项目流程"
+description_ar: "استخدمه عند تحديد أي مهارة فرعية hrm-* تستدعيها تاليًا، أو عند ترتيب عمل المخطوطة من اختيار الموضوع إلى الرد لتقديم Human Resource Management (Wiley «HRM»). يوجّه — ولا يستبدل — المهارات المتخصصة."
 description_zh: "Human Resource Management 稿件的流程路由：判断当前该调用哪个 hrm- 子技能，并从选题定位、理论构建、研究设计、数据分析、图表、写作到审稿回复安排先后顺序。"
 examples_zh:
   - "我这篇 HRM 稿子刚开始选题，接下来按什么顺序推进，该先用哪个技能？"
   - "Human Resource Management 投稿全流程有哪些阶段，帮我排一下各阶段该用的子技能"
+examples_ar:
+  - "استخدم سير عمل HRM لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل HRM على مشروعي الحالي"
 ---
 
 # HRM Workflow Router (hrm-workflow)

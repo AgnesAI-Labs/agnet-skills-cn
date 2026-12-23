@@ -1,5 +1,6 @@
 ---
 name: openai-codex-cli
+name_ar: "OpenAI Codex CLI"
 description: >-
   OpenAI Codex CLI is an open-source terminal coding agent that reads your
   repository, edits files and runs commands inside an OS-enforced sandbox. Use
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - ai-coding
   - terminal
@@ -22,11 +24,15 @@ examples:
   - Use openai codex cli for this task
   - Help me apply openai codex cli to my current project
 name_zh: "OpenAI Codex CLI 编码代理"
+description_ar: "OpenAI Codex CLI وكيل برمجة طرفية مفتوح المصدر يقرأ مستودعك ويعدّل الملفات ويشغّل الأوامر داخل صندوق عزل يفرضه نظام التشغيل. استخدمه عندما يطلب المستخدم «تثبيت Codex CLI» أو «تشغيل codex في CI» أو «استخدام codex exec» أو «تعيين أوضاع الموافقة والعزل في Codex» أو «كتابة AGENTS.md لـ Codex» أو «مراجعة الفرق الخاص بي باستخدام Codex» أو «ضبط ~/.codex/config.toml»."
 description_zh: >-
   OpenAI Codex CLI 是终端编码智能体，在操作系统级沙箱中读取仓库、修改文件并执行命令，支持审批策略、AGENTS.md 项目说明、codex exec 非交互模式和 MCP。
 examples_zh:
   - "帮我在这个仓库里跑 codex，让它修复失败的单元测试。"
   - "写一个 CI 任务，用 codex exec 在夜间自动审查改动。"
+examples_ar:
+  - "استخدم OpenAI Codex CLI لهذه المهمة"
+  - "ساعدني في تطبيق OpenAI Codex CLI على مشروعي الحالي"
 ---
 
 # OpenAI Codex CLI — AI Coding Agent in Your Terminal

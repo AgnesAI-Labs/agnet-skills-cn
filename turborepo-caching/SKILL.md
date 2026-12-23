@@ -1,5 +1,6 @@
 ---
 name: turborepo-caching
+name_ar: "التخزين المؤقت في Turborepo"
 description: >-
   Configure Turborepo for efficient monorepo builds with local and remote
   caching. Use when setting up Turborepo, optimizing build pipelines, or
@@ -10,6 +11,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - turborepo
   - caching
@@ -17,11 +19,15 @@ examples:
   - Use turborepo caching for this task
   - Help me apply turborepo caching to my current project
 name_zh: "Turborepo 缓存配置"
+description_ar: "تهيئة Turborepo لعمليات بناء كفؤة لأحادي المستودعات مع تخزين مؤقت محلي وبعيد. يُستخدم عند إعداد Turborepo، أو تحسين خطوط أنابيب البناء، أو تنفيذ تخزين مؤقت موزع."
 description_zh: >-
   配置 Turborepo 以优化 monorepo 构建，涵盖 turbo.json 流水线定义、显式输入、本地与远程缓存、按包过滤和 CI 提速，也包含缓存未命中排查和常见最佳实践。
 examples_zh:
   - "帮我配置 turbo.json 的构建流水线，并启用 Vercel 远程缓存"
   - "CI 里总是缓存未命中，帮我排查 Turborepo 的 inputs 和输出配置"
+examples_ar:
+  - "استخدم التخزين المؤقت في Turborepo لهذه المهمة"
+  - "ساعدني في تطبيق التخزين المؤقت في Turborepo على مشروعي الحالي"
 ---
 
 # Turborepo Caching

@@ -1,6 +1,8 @@
 ---
 name: create-architectural-decision-record
+name_ar: "إنشاء سجل قرار معماري"
 name_zh: 架构决策记录
+description_ar: "أنشئ وثيقة Architectural Decision Record (ADR) لتوثيق القرارات المحسّن للذكاء الاصطناعي."
 description: >-
   Create an Architectural Decision Record (ADR) document for AI-optimized
   decision documentation.
@@ -10,10 +12,15 @@ description_zh: >-
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples_zh:
   - 给这个决定写份 ADR
   - 把这次架构选择记录下来
   - 写清楚为什么选这个方案
+examples_ar:
+  - "اكتب ADR لهذا القرار"
+  - "وثّق خيار المعمارية هذا"
+  - "سجّل لماذا اخترنا هذا"
 examples:
   - Write an ADR for this decision
   - Document this architecture choice

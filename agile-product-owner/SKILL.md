@@ -1,5 +1,6 @@
 ---
 name: agile-product-owner
+name_ar: "مالك المنتج الرشيق"
 description: >-
   Use for backlog work: writing user stories and acceptance criteria, splitting
   epics, estimating or prioritizing for a sprint. Generates stories with
@@ -10,6 +11,7 @@ license: MIT
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 tags:
   - agile
   - product
@@ -18,11 +20,15 @@ examples:
   - Use agile product owner for this task
   - Help me apply agile product owner to my current project
 name_zh: "敏捷产品负责人"
+description_ar: "يُستخدم لعمل قائمة الوظائف (backlog): كتابة قصص المستخدم ومعايير القبول، وتقسيم الملاحم، والتقدير أو تحديد الأولوية لدورة تطوير. يولّد القصص باستخدام user_story_generator.py."
 description_zh: >-
   面向产品负责人的需求池与迭代管理工具，涵盖用户故事编写、验收标准、史诗拆分、迭代容量估算和优先级排序，并可用脚本生成用户故事。适用于敏捷团队的需求梳理与冲刺规划。
 examples_zh:
   - "帮我根据这个功能需求写三条用户故事，并补上 Given-When-Then 验收标准"
   - "这个史诗太大了，帮我拆成两个迭代能完成的故事并估算工作量"
+examples_ar:
+  - "استخدم مالك المنتج الرشيق لهذه المهمة"
+  - "ساعدني في تطبيق مالك المنتج الرشيق على مشروعي الحالي"
 ---
 
 # Agile Product Owner

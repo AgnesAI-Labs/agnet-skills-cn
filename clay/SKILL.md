@@ -1,5 +1,6 @@
 ---
 name: clay
+name_ar: "Clay"
 description: >-
   Clay is a go-to-market data platform that finds companies and people, enriches
   them through many data providers (waterfalls), scores leads with AI and syncs
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - lead-enrichment
   - data-enrichment
@@ -23,11 +25,15 @@ examples:
   - Use clay for this task
   - Help me apply clay to my current project
 name_zh: "Clay 销售线索数据平台"
+description_ar: "Clay منصة بيانات go-to-market تجد الشركات والأشخاص، وتثريهم عبر مزوّدي بيانات كثيرين (waterfalls)، وتقيّم العملاء المحتملين بـ AI وتزامنهم مع CRM أو sequencer. تُستخدم عندما يطلب أحدهم «enrich leads with Clay» أو «build a prospect list» أو «set up a Clay table» أو «send data to a Clay webhook» أو «call the Clay API» أو «use the Clay CLI or plugin in Claude Code» أو «score leads against our ICP» أو «automate outbound research»."
 description_zh: >-
   Clay 是面向 B2B 销售的表格化数据平台，通过多个数据供应商瀑布式补全公司与联系人信息，用 AI 按 ICP 给线索打分，可同步到 CRM 或通过 API、Webhook 和 CLI 集成。
 examples_zh:
   - "用 Clay 建一张表，把这批公司按我们的 ICP 打分排序"
   - "把网站表单线索通过 webhook 推送到 Clay 并补全工作邮箱"
+examples_ar:
+  - "استخدم Clay لهذه المهمة"
+  - "ساعدني في تطبيق Clay على مشروعي الحالي"
 ---
 
 # Clay

@@ -1,5 +1,6 @@
 ---
 name: provider-actions
+name_ar: "إجراءات مزوّد Terraform"
 description: >-
   Implement Terraform Provider actions using the Plugin Framework. Use when
   developing imperative operations that execute at lifecycle events
@@ -10,6 +11,7 @@ license: MPL-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - provider
   - actions
@@ -17,11 +19,15 @@ examples:
   - Use provider actions for this task
   - Help me apply provider actions to my current project
 name_zh: "Terraform Provider Actions 开发"
+description_ar: "تنفيذ إجراءات مزوّد Terraform باستخدام Plugin Framework. يُستخدم عند تطوير عمليات أمرية تُنفَّذ عند أحداث دورة الحياة (قبل/بعد الإنشاء، التحديث، التدمير)."
 description_zh: >-
   使用 Terraform Plugin Framework 实现 Provider Actions，在创建、更新、销毁等生命周期事件前后执行命令式操作，涵盖 Action schema 定义、进度上报、超时与错误处理。
 examples_zh:
   - "帮我在 Terraform provider 里新增一个创建前执行的 Action 并定义 schema"
   - "这个 provider action 报错超时，帮我检查调用方法和超时处理"
+examples_ar:
+  - "استخدم إجراءات مزوّد Terraform لهذه المهمة"
+  - "ساعدني في تطبيق إجراءات مزوّد Terraform على مشروعي الحالي"
 ---
 
 # Terraform Provider Actions Implementation Guide

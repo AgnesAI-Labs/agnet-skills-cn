@@ -1,5 +1,6 @@
 ---
 name: "infocom-reproducibility"
+name_ar: "قابلية تكرار IEEE INFOCOM"
 description: >-
   Use when strengthening IEEE INFOCOM reproducibility even though the venue runs no formal artifact-evaluation track, covering pinned simulator setups, released code and datasets where possible, complete proofs and parameters within the page budget, IEEE reproducibility-badge options, and consistency between what the paper claims and what a reader could rebuild.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - infocom
   - reproducibility
@@ -15,10 +17,14 @@ examples:
   - Use infocom reproducibility for this task
   - Help me apply infocom reproducibility to my current project
 name_zh: "INFOCOM 可复现性"
+description_ar: "يُستخدم عند تقوية قابلية تكرار IEEE INFOCOM رغم أن القاعة لا تدير مسارًا رسميًا لتقييم المنتجات، ويغطي إعدادات المحاكي المثبّتة، ونشر الشيفرة ومجموعات البيانات حيثما أمكن، والبراهين والمعلمات الكاملة ضمن ميزانية الصفحات، وخيارات شارات IEEE القابلة للتكرار، والاتساق بين ما يدّعيه البحث وما يمكن للقارئ إعادة بنائه."
 description_zh: "在 IEEE INFOCOM 没有正式 artifact-evaluation 轨道的前提下提升可复现性：固定模拟器配置，尽量发布代码和数据，在页数预算内写全证明与参数，并让论文声明与读者能重建的证据保持一致。"
 examples_zh:
   - "INFOCOM 没有 artifact 评审，怎么在论文里证明我的实验可以被重建？"
   - "我的证明太长放不下，按 INFOCOM 的页数限制该怎么安排附录和外部材料？"
+examples_ar:
+  - "استخدم قابلية تكرار IEEE INFOCOM لهذه المهمة"
+  - "ساعدني في تطبيق قابلية تكرار IEEE INFOCOM على مشروعي الحالي"
 ---
 
 # INFOCOM Reproducibility

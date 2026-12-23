@@ -1,5 +1,6 @@
 ---
 name: "jbf-topic-selection"
+name_ar: "اختيار الموضوع — JBF"
 description: >-
   Use when deciding whether an empirical or theoretical finance manuscript fits the Journal of Banking & Finance (JBF) scope, especially banking, financial intermediation, financial institutions, capital markets, investments, corporate finance, or financial regulation.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jbf
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use jbf topic selection for this task
   - Help me apply jbf topic selection to my current project
 name_zh: "《Journal of Banking & Finance》选题定位"
+description_ar: "استخدمها عند تقرير مدى ملاءمة مخطوطة مالية تجريبية أو نظرية لنطاق Journal of Banking & Finance (JBF)، وخاصة العمل المصرفي والوساطة المالية والمؤسسات المالية وأسواق رأس المال والاستثمارات وتمويل الشركات أو التنظيم المالي."
 description_zh: "判断一篇实证或理论金融稿件是否落在 Journal of Banking & Finance 的范围内，重点考察银行、金融中介、金融机构、资本市场、投资、公司金融和金融监管等方向的贡献是否足够。"
 examples_zh:
   - "我这篇关于银行风险承担和监管的论文，投 Journal of Banking & Finance 还是 JFI 更合适？"
   - "帮我评估一下这个金融中介选题够不够 Journal of Banking & Finance 的门槛"
+examples_ar:
+  - "استخدم اختيار الموضوع — JBF لهذه المهمة"
+  - "ساعدني في تطبيق اختيار الموضوع — JBF على مشروعي الحالي"
 ---
 
 # Topic Selection (jbf-topic-selection)

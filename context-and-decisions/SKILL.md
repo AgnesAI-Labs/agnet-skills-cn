@@ -1,17 +1,23 @@
 ---
 name: context-and-decisions
+name_ar: "السياق والقرارات"
 name_zh: "领域语境与决策"
+description_ar: "احكم سياق المجال المستقر بملف CONTEXT.md ضيق النطاق عند الحاجة، ووجّه القرارات الصعبة العكس إلى مهارة architecture-decision-records الموجودة في ECC. استخدمه عندما تتطلب مصطلحات المجال تفسيراً متكرراً، أو لمصطلح واحد معانٍ متعددة، أو يؤدي غموض اللغة إلى أخطاء في حدود الوحدة، أو يجب أن تبقى دلالات المجال منفصلة عن قرارات المعمارية."
 description: "Govern stable domain context with a narrowly scoped CONTEXT.md when needed, and route hard-to-reverse decisions to ECC's existing architecture-decision-records skill. Use when domain terms require repeated explanation, one term has multiple meanings, unclear language causes module-boundary mistakes, or domain semantics must remain separate from architecture decisions."
 description_zh: "用窄范围的 CONTEXT.md 管理稳定的领域语境（业务术语含义），把难逆转的决策路由到 ECC 的 architecture-decision-records 技能。术语需要反复解释、一词多义或语义与架构决策必须分离时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Document our domain terms in CONTEXT.md"
   - "Record this architecture decision properly"
 examples_zh:
   - "把我们的领域术语写进 CONTEXT.md"
   - "把这个架构决策正规记录下来"
+examples_ar:
+  - "وثّق مصطلحات مجالنا في CONTEXT.md"
+  - "سجّل قرار المعمارية هذا بشكل صحيح"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

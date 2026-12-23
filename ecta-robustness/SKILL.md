@@ -1,5 +1,6 @@
 ---
 name: "ecta-robustness"
+name_ar: "متانة Econometrica"
 description: >-
   Use when an Econometrica manuscript needs finite-sample evidence and edge-case scrutiny — Monte Carlo design, finite-sample performance, regularity-condition stress tests, and degenerate cases. Designs and audits the simulation evidence; it does not derive the asymptotics (use ecta-identification) or format the resulting tables (use ecta-tables-figures).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ecta
   - robustness
@@ -15,10 +17,14 @@ examples:
   - Use ecta robustness for this task
   - Help me apply ecta robustness to my current project
 name_zh: "《Econometrica》稳健性检验"
+description_ar: "استخدمها عندما تحتاج مخطوطة Econometrica إلى أدلة عينات منتهية وتدقيق حالات حدية — تصميم مونتي كارلو، وأداء العينات المنتهية، واختبارات ضغط شروط الانتظام، والحالات المنحلّة. تصمّم أدلة المحاكاة وتدققها؛ ولا تشتق المقاربات (استخدم ecta-identification) أو تنسّق الجداول الناتجة (استخدم ecta-tables-figures)."
 description_zh: "给 Econometrica 稿件设计有限样本证据和边界情形检验：蒙特卡洛方案、有限样本表现、正则条件压力测试和退化情形，证明渐近理论在现实中站得住。"
 examples_zh:
   - "我的 Econometrica 论文只有渐近理论没有有限样本模拟，帮我设计一组蒙特卡洛实验"
   - "帮我检查正则条件在哪里失效、方法在极端样本下会怎样，并补上对应的边界测试"
+examples_ar:
+  - "استخدم متانة Econometrica لهذه المهمة"
+  - "ساعدني في تطبيق متانة Econometrica على مشروعي الحالي"
 ---
 
 # Monte Carlo and Finite-Sample Evidence (ecta-robustness)

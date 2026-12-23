@@ -1,5 +1,6 @@
 ---
 name: chartjs
+name_ar: "Chart.js"
 description: >-
   Chart.js draws bar, line, pie, doughnut, radar, scatter and bubble charts on
   an HTML canvas from a plain JavaScript config object. Use when a user asks to
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - chartjs
   - charts
@@ -24,11 +26,15 @@ examples:
   - Use chartjs for this task
   - Help me apply chartjs to my current project
 name_zh: "Chart.js 图表绘制"
+description_ar: "يرسم Chart.js مخططات أعمدة وخطوط ودوائر ومجموعات ورادار ومساحية وفقاعات على لوحة HTML canvas من كائن تهيئة JavaScript عادي. تُستخدم عندما يطلب المستخدم «add a chart to the page» أو «plot this data with Chart.js» أو «update a chart live» أو «make the chart responsive» أو «register Chart.js components for a smaller bundle» أو «use Chart.js in React». تغطي تسجيل v4 ESM وشكل التهيئة وتحديث البيانات والإضافات والتحجيم المتجاوب ومقاييس الوقت والتصدير إلى PNG."
 description_zh: >-
   用 Chart.js 在 HTML canvas 上绘制柱状图、折线图、饼图、雷达图等图表，覆盖 v4 按需注册、响应式布局、实时更新和导出 PNG。
 examples_zh:
   - "用 Chart.js 在页面上画一个展示月收入的柱状图，尽量减小打包体积"
   - "做一个实时延迟折线图，只保留最近 60 个数据点"
+examples_ar:
+  - "استخدم Chart.js لهذه المهمة"
+  - "ساعدني في تطبيق Chart.js على مشروعي الحالي"
 ---
 
 # Chart.js — canvas charts from a config object

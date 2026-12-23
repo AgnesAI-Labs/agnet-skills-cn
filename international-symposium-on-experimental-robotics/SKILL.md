@@ -1,5 +1,6 @@
 ---
 name: "international-symposium-on-experimental-robotics"
+name_ar: "الندوة الدولية للروبوتات التجريبية"
 description: >-
   Use when targeting International Symposium on Experimental Robotics (ISER) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for experimental robotics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - international
   - symposium
@@ -17,10 +19,14 @@ examples:
   - Use international symposium on experimental robotics for this task
   - Help me apply international symposium on experimental robotics to my current project
 name_zh: "ISER 会议匹配"
+description_ar: "استخدمه عند الاستهداف في الندوة الدولية للروبوتات التجريبية (ISER) أو عند تقرير مدى ملاءمة مخطوطة علوم حاسوب لهذه المنصة. يرمّز ملاءمة المؤتمر وتأطيره ومستوى الأدلة وفحوص دورة التقديم ونهج الرد على المراجعات ومخاطر الرفض الأولي للروبوتات التجريبية."
 description_zh: "判断实验机器人、野外机器人、操作、导航、具身学习与真实世界验证论文是否适合投 ISER：贡献必须落在实验证据与真实性能上，并给出投稿周期检查、审稿回复准备和桌拒风险。"
 examples_zh:
   - "我的机械臂操作实验论文适合投 ISER 吗？"
   - "帮我按 ISER 的标准检查这篇野外机器人导航工作的真实世界验证"
+examples_ar:
+  - "استخدم الندوة الدولية للروبوتات التجريبية لهذه المهمة"
+  - "ساعدني في تطبيق الندوة الدولية للروبوتات التجريبية على مشروعي الحالي"
 ---
 
 # International Symposium on Experimental Robotics (ISER)

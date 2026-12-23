@@ -1,5 +1,6 @@
 ---
 name: "ectj-submission"
+name_ar: "تقديم Econometrics Journal"
 description: >-
   Use when running the final The Econometrics Journal pre-submission check for Editorial Express, RES/OUP template compliance, 20-page printed-paper norm, 150-word summary, empirical application, proofs placement, submission fee, cover letter, and replication-policy disclosure.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ectj
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use ectj submission for this task
   - Help me apply ectj submission to my current project
 name_zh: "《The Econometrics Journal》投稿检查"
+description_ar: "استخدمها عند إجراء الفحص النهائي قبل تقديم The Econometrics Journal عبر Editorial Express، والامتثال لقالب RES/OUP، ومعيار الورقة المطبوعة من 20 صفحة، وملخص 150 كلمة، والتطبيق التجريبي، وموضع البراهين، ورسوم التقديم، وخطاب التغطية، والإفصاح عن سياسة التكرار."
 description_zh: "通过 Editorial Express 提交 The Econometrics Journal 前的最终检查：RES/OUP 模板合规、约 20 页印刷篇幅、150 词 summary、必须包含实证应用、证明不得只放线上附录、投稿费和复现政策披露。"
 examples_zh:
   - "明天要在 Editorial Express 提交 EctJ 了，帮我把模板、页数和 summary 字数全查一遍"
   - "我的 EctJ 论文是纯理论，要不要按 The Econometrics Journal 要求补实证应用并交 75 英镑投稿费？"
+examples_ar:
+  - "استخدم تقديم Econometrics Journal لهذه المهمة"
+  - "ساعدني في تطبيق تقديم Econometrics Journal على مشروعي الحالي"
 ---
 
 # EctJ Submission

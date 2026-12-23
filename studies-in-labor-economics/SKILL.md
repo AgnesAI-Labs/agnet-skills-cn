@@ -1,5 +1,6 @@
 ---
 name: "studies-in-labor-economics"
+name_ar: "دراسات اقتصاديات العمل"
 description: >-
   Use when targeting 《劳动经济研究》(Studies in Labor Economics) or deciding whether a Chinese social-science/econ/management manuscript fits this journal. Applies the journal's fit, framing, method, house-style, official-submission-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - studies
   - labor
@@ -16,10 +18,14 @@ examples:
   - Use studies in labor economics for this task
   - Help me apply studies in labor economics to my current project
 name_zh: "《劳动经济研究》期刊匹配"
+description_ar: "استخدمه عند استهداف 《劳动经济研究》(Studies in Labor Economics) أو تقرير ما إذا كانت مخطوطة صينية في العلوم الاجتماعية/الاقتصاد/الإدارة تناسب هذه المجلة. يطبّق ملاءمة المجلة وتأطيرها ومنهجها وأسلوبها وفحص التقديم الرسمي وقواعد الرفض المكتبي."
 description_zh: "评估劳动经济、经济社会学或管理学稿件是否适合投《劳动经济研究》：覆盖就业、工资、技能、人口、社保和劳动关系等选题偏好，考察问题意识、微观数据与 DID/IV/RDD 等方法强度以及高频拒稿风险。"
 examples_zh:
   - "这篇用微观调查数据研究技能工资溢价的稿件适合投《劳动经济研究》吗"
   - "帮我按《劳动经济研究》的口味把这篇通用经管稿的选题和框架改一改"
+examples_ar:
+  - "استخدم دراسات اقتصاديات العمل لهذه المهمة"
+  - "ساعدني في تطبيق دراسات اقتصاديات العمل على مشروعي الحالي"
 ---
 
 # 《劳动经济研究》投稿（studies-in-labor-economics）

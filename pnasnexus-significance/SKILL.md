@@ -1,5 +1,6 @@
 ---
 name: "pnasnexus-significance"
+name_ar: "بيان الأهمية PNAS Nexus"
 description: >-
   Use to write the PNAS Nexus Significance Statement — between 50 and 120 words, in plain language for a broad scientific audience, explaining why the work matters. Required for Research Reports and Stage 2 Registered Reports. Distinct from the abstract. One of the highest-value PNAS Nexus front-matter artifacts.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - pnasnexus
   - significance
@@ -15,10 +17,14 @@ examples:
   - Use pnasnexus significance for this task
   - Help me apply pnasnexus significance to my current project
 name_zh: "《PNAS Nexus》意义声明"
+description_ar: "يُستخدم لكتابة بيان الأهمية في PNAS Nexus — من 50 إلى 120 كلمة، بلغة بسيطة لجمهور علمي واسع، يشرح لماذا يهم العمل. مطلوب للتقارير البحثية والتقارير المسجلة من المرحلة الثانية. متميز عن الملخص. من أعلى المواد الأمامية قيمة في PNAS Nexus."
 description_zh: "撰写 PNAS Nexus 要求的意义声明：用 50–120 词平实语言向跨学科读者说明这项工作为何对科学和社会重要。研究报告和第二期注册报告都必须提交，且不能写成摘要的翻版。"
 examples_zh:
   - "帮我写一份 80 词左右的 PNAS Nexus Significance Statement"
   - "我的意义声明和摘要写得太像了，怎么改成讲清为什么重要？"
+examples_ar:
+  - "استخدم بيان الأهمية PNAS Nexus لهذه المهمة"
+  - "ساعدني في تطبيق بيان الأهمية PNAS Nexus على مشروعي الحالي"
 ---
 
 # Significance Statement (pnasnexus-significance)

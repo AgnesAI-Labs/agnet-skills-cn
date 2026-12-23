@@ -1,5 +1,6 @@
 ---
 name: job-application-optimizer
+name_ar: "مُحسِّن طلبات العمل"
 description: >-
   Optimize job applications by tailoring resumes to job postings, generating
   customized cover letters, and preparing role-specific interview questions.
@@ -12,6 +13,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - job
   - application
@@ -20,11 +22,15 @@ examples:
   - Use job application optimizer for this task
   - Help me apply job application optimizer to my current project
 name_zh: "求职申请优化"
+description_ar: "حسّن طلبات العمل بتخصيص السير الذاتية للإعلانات الوظيفية، وتوليد خطابات تغطية مخصصة، وإعداد أسئلة مقابلة خاصة بالوظيفة. تحلل أوصاف الوظائف لإبراز المهارات والخبرة ذات الصلة. استخدمها عندما يحتاج المستخدمون إلى التقديم لوظائف أو تخصيص سير ذاتية أو الاستعداد للمقابلات."
 description_zh: >-
   根据职位描述优化求职材料，定制简历和求职信，并生成针对该岗位的面试问题与技能差距分析。
 examples_zh:
   - "把这份简历按招聘启事的要求重新定制，突出相关经验"
   - "根据这个岗位 JD 帮我准备面试问题和自我介绍"
+examples_ar:
+  - "استخدم مُحسِّن طلبات العمل لهذه المهمة"
+  - "ساعدني في تطبيق مُحسِّن طلبات العمل على مشروعي الحالي"
 ---
 
 # Job Application Optimizer

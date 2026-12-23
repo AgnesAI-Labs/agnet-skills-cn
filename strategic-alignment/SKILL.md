@@ -1,5 +1,6 @@
 ---
 name: strategic-alignment
+name_ar: "المواءمة الاستراتيجية"
 description: >-
   Use when teams pull in different directions, OKRs don't connect or departments
   optimize locally. Maps the strategy cascade and finds orphan goals and silos
@@ -10,6 +11,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - strategic
   - alignment
@@ -17,11 +19,15 @@ examples:
   - Use strategic alignment for this task
   - Help me apply strategic alignment to my current project
 name_zh: "战略对齐检查"
+description_ar: "استخدمه عندما تسحب الفرق في اتجاهات مختلفة، أو لا تتصل OKRs، أو تحسّن الأقسام محليًا. يرسم سلسلة الاستراتيجية ويكتشف الأهداف اليتيمة والصوامع عبر alignment_checker.py."
 description_zh: >-
   当团队方向不一致、OKR 无法衔接或各部门各自为政时，梳理战略逐层分解路径，找出孤立目标和部门壁垒，分析沟通缺口并给出重新对齐的方案，还附带对齐评分检查脚本。
 examples_zh:
   - "我们的 OKR 各部门各定各的，帮我找出孤立目标和脱节的地方"
   - "帮我检查一下公司战略从 CEO 到一线是否对齐，并给出整改建议"
+examples_ar:
+  - "استخدم المواءمة الاستراتيجية لهذه المهمة"
+  - "ساعدني في تطبيق المواءمة الاستراتيجية على مشروعي الحالي"
 ---
 
 # Strategic Alignment Engine

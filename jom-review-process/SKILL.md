@@ -1,5 +1,6 @@
 ---
 name: "jom-review-process"
+name_ar: "عملية المراجعة في JOM"
 description: >-
   Use when understanding how Journal of Operations Management (JOM) evaluates submissions — the Department-routed structure, the asymmetric double-anonymous review, the Empirical Research Methods method check, and how to read a JOM decision letter before or after submitting.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jom
   - review
@@ -16,10 +18,14 @@ examples:
   - Use jom review process for this task
   - Help me apply jom review process to my current project
 name_zh: "《Journal of Operations Management》审稿流程"
+description_ar: "استخدم هذه المهارة عند فهم كيفية تقييم مجلة أبحاث العمليات (Journal of Operations Management، JOM) للتقديمات — البنية الموجّهة حسب القسم، والمراجعة المزدوجة المجهولة غير المتماثلة، وفحص المنهج في قسم مناهج البحث التجريبي، وكيفية قراءة خطاب القرار في JOM قبل التقديم أو بعده."
 description_zh: "讲清《Journal of Operations Management》（JOM）如何评审投稿：按 Department 分流、非对称双盲评审、实证研究方法部的方法检查，以及投稿前后该怎么解读 JOM 的决定信。"
 examples_zh:
   - "想了解 JOM 投稿后的双盲安排和方法检查流程，帮我梳理各环节"
   - "收到 JOM 决定信但看不懂评审流程，帮我解读 Department Editor 的角色和下一步"
+examples_ar:
+  - "استخدم عملية المراجعة في JOM لهذه المهمة"
+  - "ساعدني في تطبيق عملية المراجعة في JOM على مشروعي الحالي"
 ---
 
 # Understanding JOM Review (jom-review-process)

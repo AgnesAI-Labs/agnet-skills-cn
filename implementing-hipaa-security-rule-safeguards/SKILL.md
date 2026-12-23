@@ -1,5 +1,6 @@
 ---
 name: "implementing-hipaa-security-rule-safeguards"
+name_ar: "تنفيذ ضمانات قاعدة أمن HIPAA"
 description: >-
   Implement the HIPAA Security Rule (45 CFR Part 164 Subpart C) to protect electronic protected health information (ePHI): conduct the required risk analysis, deploy the administrative, physical, and technical safeguards, handle required vs addressable implementation specifications, execute Business Associate Agreements, and stand up breach-notification readiness. Use when an organization is a HIPAA covered entity or business associate, when protecting ePHI, when preparing for an OCR audit or responding to a breach, when performing a HIPAA Security Risk Analysis, when drafting or reviewing a BAA, or when mapping security controls to the §164.308/310/312/314/316 safeguards. Notes the 2025 NPRM proposed changes (not yet final). Keywords: HIPAA, HIPAA Security Rule, ePHI, PHI, 45 CFR 164, risk analysis, administrative safeguards, physical safeguards, technical safeguards, addressable, required, Business Associate Agreement, BAA, OCR, breach notification, HITECH, covered entity, business associate.
 author: "andrewibrah"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - hipaa
   - security
@@ -17,10 +19,14 @@ examples:
   - Use implementing hipaa security rule safeguards for this task
   - Help me apply implementing hipaa security rule safeguards to my current project
 name_zh: "HIPAA 安全规则合规"
+description_ar: "ينفّذ قاعدة أمن HIPAA (45 CFR Part 164 Subpart C) لحماية ePHI: تحليل المخاطر، والضوابط الإدارية والمادية والتقنية، ومواصفات التنفيذ المطلوبة والقابلة للتوجيه، واتفاقيات الشركاء التجاريين (BAA)، والاستعداد لإشعار الاختراق. استخدمه إذا كانت المؤسسة كياناً مغطى أو شريكاً تجارياً بموجب HIPAA، أو لحماية ePHI، أو الاستعداد لتدقيق OCR/الاستجابة لاختراق، أو تحليل مخاطر HIPAA، أو صياغة/مراجعة BAA، أو ربط الضوابط بضمانات §164.308/310/312/314/316. يذكر تغييرات NPRM المقترحة لعام 2025 (غير نهائية). كلمات مفتاحية: HIPAA، قاعدة أمن HIPAA، ePHI، PHI، 45 CFR 164، تحليل المخاطر، ضوابط إدارية/مادية/تقنية، قابل للتوجيه، مطلوب، BAA، OCR، إشعار الاختراق، HITECH، كيان مغطى، شريك تجاري."
 description_zh: "依据 HIPAA Security Rule（45 CFR Part 164 Subpart C）保护 ePHI：开展风险分析，落实行政、物理和技术保障措施，区分必需与可寻址条款，签署业务伙伴协议（BAA）并建立泄露通知流程，也提示 2025 年 NPRM 拟议变更。"
 examples_zh:
   - "帮我们做一次 HIPAA 安全风险分析并对照 §164.308/310/312 列出现有差距"
   - "准备和云服务商签 HIPAA BAA，需要重点审查哪些条款？"
+examples_ar:
+  - "استخدم تنفيذ ضمانات قاعدة أمن HIPAA لهذه المهمة"
+  - "ساعدني في تطبيق تنفيذ ضمانات قاعدة أمن HIPAA على مشروعي الحالي"
 ---
 
 # Implementing HIPAA Security Rule Safeguards

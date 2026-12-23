@@ -1,5 +1,6 @@
 ---
 name: "demog-research-design"
+name_ar: "تصميم أبحاث الديموغرافيا"
 description: >-
   Use when defending the research design of a Demography (PAA / Duke University Press) manuscript — choosing among demographic methods (life tables, decomposition, event-history/survival, age-period-cohort, multistate, microsimulation, projections) and, where the question is causal, defending identification. Demography judges each method on its own terms. Strengthens the design; it does not write code.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - demog
   - research
@@ -16,10 +18,14 @@ examples:
   - Use demog research design for this task
   - Help me apply demog research design to my current project
 name_zh: "《Demography》研究设计"
+description_ar: "استخدمها عند الدفاع عن تصميم البحث لمخطوطة Demography (PAA / Duke University Press) — الاختيار بين الأساليب الديموغرافية (جداول الحياة، والتفكيك، وتاريخ الأحداث/البقاء، والعمر-الفترة-الجيل، ومتعدد الحالات، والمحاكاة الدقيقة، والإسقاطات) وعند كون السؤال سببيًا، الدفاع عن التحديد. تحكم Demography على كل أسلوب وفق معاييره. تعزّز التصميم ولا تكتب الكود."
 description_zh: "论证《Demography》稿件的研究设计：在生命表、分解、事件史/生存分析、年龄-时期-队列、多状态模型、微观模拟和预测等人口学方法中选择真正回答问题的方案，因果问题需辩护识别策略，并回应审稿人对率构造、识别假设或预测前提的质疑。"
 examples_zh:
   - "帮我判断这个死亡不平等研究该用分解还是 APC 模型，并写好设计论证"
   - "审稿人质疑我的预测假设和识别策略，Demography 研究设计部分怎么补？"
+examples_ar:
+  - "استخدم تصميم أبحاث الديموغرافيا لهذه المهمة"
+  - "ساعدني في تطبيق تصميم أبحاث الديموغرافيا على مشروعي الحالي"
 ---
 
 # Research Design (demog-research-design)

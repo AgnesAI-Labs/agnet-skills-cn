@@ -1,5 +1,6 @@
 ---
 name: caprover
+name_ar: "CapRover"
 description: >-
   Expert guidance for CapRover, the open-source PaaS that turns any Linux server
   into a Heroku-like platform with automatic HTTPS, one-click app deployment,
@@ -11,6 +12,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - self-hosted
   - paas
@@ -21,11 +23,15 @@ examples:
   - Use caprover for this task
   - Help me apply caprover to my current project
 name_zh: "CapRover 自托管部署"
+description_ar: "إرشاد خبير لـ CapRover، منصة PaaS مفتوحة المصدر تحوّل أي خادم Linux إلى منصة شبيهة بـ Heroku مع HTTPS تلقائي ونشر التطبيقات بنقرة واحدة وحاويات قائمة على Docker. تساعد المطورين على نشر التطبيقات وتهيئة النطاقات المخصصة وإدارة مجموعة CapRover."
 description_zh: >-
   CapRover 是开源 PaaS，可把任意 Linux 服务器变成类 Heroku 平台，支持自动 HTTPS、一键应用部署和 Docker 容器化，涵盖 CLI 部署、自定义域名、持久存储和多机集群管理。
 examples_zh:
   - "用 CapRover 把这套 Node.js API 和 React 前端分别部署成两个应用"
   - "帮我排查 CapRover 上部署失败的原因，看看 captain-definition 有没有写错"
+examples_ar:
+  - "استخدم CapRover لهذه المهمة"
+  - "ساعدني في تطبيق CapRover على مشروعي الحالي"
 ---
 
 # CapRover — Self-Hosted PaaS with One-Click Apps

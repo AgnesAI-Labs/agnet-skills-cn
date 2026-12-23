@@ -1,5 +1,6 @@
 ---
 name: "usenixsec-camera-ready"
+name_ar: "النسخة النهائية لـ USENIX Security"
 description: >-
   Use when preparing final papers for the USENIX Security Symposium after acceptance — de-anonymizing, keeping the Open Science (and any Ethical Considerations) appendix current within the 20-page final limit, clearing the mandatory Phase-1 artifact availability check before finals are due, and meeting USENIX's open-access publication and presentation obligations.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - usenixsec
   - camera
@@ -16,10 +18,14 @@ examples:
   - Use usenixsec camera ready for this task
   - Help me apply usenixsec camera ready to my current project
 name_zh: "USENIX Security 最终版准备"
+description_ar: "يُستخدم عند إعداد الأوراق النهائية لندوة USENIX Security بعد القبول — إلغاء إخفاء الهوية، وإبقاء ملحق العلوم المفتوحة (وأي اعتبارات أخلاقية) محدثًا ضمن الحد النهائي البالغ 20 صفحة، وإتمام فحص توفر القطع الأثرية الإلزامي في المرحلة الأولى قبل موعد النسخ النهائية، والوفاء بالتزامات USENIX للنشر المفتوح الوصول والعرض."
 description_zh: "录用后准备 USENIX Security 最终论文：解除匿名，在 20 页最终版限制内保持 Open Science 附录和可能的伦理考量附录最新，在终稿截止前通过强制 Phase-1 产物可用性检查，并履行 USENIX 的开放获取与报告义务。"
 examples_zh:
   - "帮我列 USENIX Security 终稿前的待办：匿名、20 页限制和 Phase-1 产物检查"
   - "USENIX Security 录用后的 Open Science 附录要更新哪些内容？"
+examples_ar:
+  - "استخدم النسخة النهائية لـ USENIX Security لهذه المهمة"
+  - "ساعدني في تطبيق النسخة النهائية لـ USENIX Security على مشروعي الحالي"
 ---
 
 # USENIX Security Camera-Ready

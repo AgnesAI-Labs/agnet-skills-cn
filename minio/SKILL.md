@@ -1,5 +1,6 @@
 ---
 name: minio
+name_ar: "MinIO"
 description: >-
   Self-host S3-compatible object storage with MinIO. Use when a user asks to set
   up self-hosted object storage, create an S3-compatible API on their own
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - minio
   - s3
@@ -24,11 +26,15 @@ examples:
   - Use minio for this task
   - Help me apply minio to my current project
 name_zh: "MinIO 对象存储"
+description_ar: "استضف تخزين كائنات متوافقًا مع S3 ذاتيًا باستخدام MinIO. استخدمه عندما يطلب المستخدم إعداد تخزين كائنات مستضاف ذاتيًا، أو إنشاء API متوافق مع S3 على خادمه الخاص، أو تخزين ملفات دون AWS، أو إعداد تخزين سحابي خاص، أو إدارة الحزم والكائنات، أو تهيئة التخزين للنسخ الاحتياطية، أو استضافة أصول ثابتة، أو استبدال AWS S3 بحل مستضاف ذاتيًا. يغطي نشر العقدة الواحدة من المصدر، وإدارة الحزم، وعناوين URL الموقّعة مسبقًا، وسياسات دورة الحياة، والتكامل مع التطبيقات عبر S3 API."
 description_zh: >-
   自托管 S3 兼容对象存储 MinIO 的部署与使用，涵盖单节点部署、桶管理、预签名 URL、生命周期策略以及与应用的 S3 API 集成。
 examples_zh:
   - "在服务器上用 MinIO 搭建私有对象存储并创建用于上传的存储桶"
   - "给网站配置 MinIO 预签名直传和生命周期自动清理规则"
+examples_ar:
+  - "استخدم MinIO لهذه المهمة"
+  - "ساعدني في تطبيق MinIO على مشروعي الحالي"
 ---
 
 # MinIO

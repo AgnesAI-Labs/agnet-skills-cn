@@ -1,5 +1,6 @@
 ---
 name: "nature-reviews-chemistry"
+name_ar: "Nature Reviews Chemistry"
 description: >-
   Use when targeting Nature Reviews Chemistry (Nat Rev Chem) or deciding whether a chemistry review proposal fits this commissioned, authoritative-review venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - nature
   - reviews
@@ -16,10 +18,14 @@ examples:
   - Use nature reviews chemistry for this task
   - Help me apply nature reviews chemistry to my current project
 name_zh: "《Nature Reviews Chemistry》期刊匹配"
+description_ar: "استخدمه عند استهداف Nature Reviews Chemistry (Nat Rev Chem) أو تقرير ما إذا كان مقترح مراجعة كيميائية يناسب هذه المنصة للمراجعات المدعوّة الموثوقة. يشفّر ملاءمة المجلة، والتأطير، ومعيار المنهج والأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، وقواعد الرفض المكتبي."
 description_zh: "化学综述选题能否投 Nature Reviews Chemistry：该刊以编辑约稿为主、不发原创研究，看重对领域的概念性综合、把竞争观点组织成叙事并用图示做教学，技能也会说明约稿与选题提案路径。"
 examples_zh:
   - "我想给 Nature Reviews Chemistry 投一篇综述提案，需要满足什么条件？"
   - "按该刊的约稿标准评估我的有机合成综述选题和框架"
+examples_ar:
+  - "استخدم Nature Reviews Chemistry لهذه المهمة"
+  - "ساعدني في تطبيق Nature Reviews Chemistry على مشروعي الحالي"
 ---
 
 # Nature Reviews Chemistry (nature-reviews-chemistry)

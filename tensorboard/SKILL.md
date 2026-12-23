@@ -1,5 +1,6 @@
 ---
 name: tensorboard
+name_ar: "TensorBoard"
 description: >-
   Visualize training metrics, debug models with histograms, compare experiments,
   visualize model graphs, and profile performance with TensorBoard - Google's ML
@@ -10,6 +11,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - mlops
   - tensorboard
@@ -21,11 +23,15 @@ examples:
   - Use tensorboard for this task
   - Help me apply tensorboard to my current project
 name_zh: "TensorBoard 训练可视化"
+description_ar: "تصوّر مقاييس التدريب، وصحّح النماذج بالمدرّجات التكرارية، وقارن التجارب، وتصوّر مخططات النماذج، وقِس الأداء بـ TensorBoard — مجموعة أدوات التصوّر لتعلم الآلة من Google."
 description_zh: >-
   使用 Google 的 TensorBoard 可视化训练指标、通过直方图调试模型、对比多次实验、查看模型计算图、分析性能瓶颈，并把高维嵌入投影到二维或三维空间。
 examples_zh:
   - "帮我在训练脚本里接入 TensorBoard，记录 loss 和准确率曲线"
   - "用 TensorBoard 对比这几组超参实验，并把 embedding 投影出来看看"
+examples_ar:
+  - "استخدم TensorBoard لهذه المهمة"
+  - "ساعدني في تطبيق TensorBoard على مشروعي الحالي"
 ---
 
 # TensorBoard: Visualization Toolkit for ML

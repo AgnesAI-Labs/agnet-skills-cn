@@ -1,5 +1,6 @@
 ---
 name: interview-system-designer
+name_ar: "تصميم نظام المقابلات"
 description: >-
   Use when designing a hiring loop, competency matrix, scoring rubric or
   question bank, or checking interviewer calibration. Plans the loop per role
@@ -10,6 +11,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - interview
   - system
@@ -18,11 +20,15 @@ examples:
   - Use interview system designer for this task
   - Help me apply interview system designer to my current project
 name_zh: "面试体系设计"
+description_ar: "استخدم عند تصميم دورة توظيف أو مصفوفة كفاءات أو معيار تنقيط أو بنك أسئلة، أو عند التحقق من معايرة المحاورين. يخطط الدورة لكل دور باستخدام interview_planner.py."
 description_zh: >-
   按岗位和职级设计结构化面试流程、胜任力矩阵、评分标准和题库，并检查面试官的评分校准与流程一致性。
 examples_zh:
   - "帮我为高级后端工程师设计一套完整的面试轮次和评分表"
   - "检查我们现有面试题库和评分标准是否一致"
+examples_ar:
+  - "استخدم تصميم نظام المقابلات لهذه المهمة"
+  - "ساعدني في تطبيق تصميم نظام المقابلات على مشروعي الحالي"
 ---
 
 # Interview System Designer

@@ -1,5 +1,6 @@
 ---
 name: "nature-nanotechnology"
+name_ar: "Nature Nanotechnology"
 description: >-
   Use when targeting Nature Nanotechnology or deciding whether a nanotechnology manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - nature
   - nanotechnology
@@ -15,10 +17,14 @@ examples:
   - Use nature nanotechnology for this task
   - Help me apply nature nanotechnology to my current project
 name_zh: "《Nature Nanotechnology》期刊匹配"
+description_ar: "استخدمه عند استهداف Nature Nanotechnology أو تقرير ما إذا كانت مخطوطة تقنية نانوية تناسب هذه المنصة. يشفّر ملاءمة المجلة، والتأطير، ومعيار المنهج والأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، وقواعد الرفض المكتبي."
 description_zh: "纳米科学稿件与 Nature Nanotechnology 的契合度：该刊选择性强，要求开辟新方向、推翻既有假设或展示纳米尺度全新能力，而非渐进式性能提升，并核对体例与初筛风险。"
 examples_zh:
   - "我的纳米颗粒合成论文能达到 Nature Nanotechnology 的门槛吗？"
   - "按该刊要求评估这篇纳米尺度器件研究是否开创了新方向"
+examples_ar:
+  - "استخدم Nature Nanotechnology لهذه المهمة"
+  - "ساعدني في تطبيق Nature Nanotechnology على مشروعي الحالي"
 ---
 
 # Nature Nanotechnology (nature-nanotechnology)

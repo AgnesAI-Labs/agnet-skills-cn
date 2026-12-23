@@ -1,17 +1,23 @@
 ---
 name: structured-autonomy-generate
+name_ar: "توليد التنفيذ المستقل المنظّم"
 name_zh: "实施文档生成"
+description_ar: "موجّه توليد التنفيذ للاستقلالية المنظّمة."
 description: Structured Autonomy Implementation Generator Prompt
 description_zh: "结构化自治的实现文档生成器：接收完整的 PR 计划（plan.md），抽取所有实施步骤并产出可直接复制使用的完整实施文档。计划已定稿需要生成实施文档时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Generate the implementation doc from our plan"
   - "Turn plan.md into step-by-step instructions"
 examples_zh:
   - "按我们的计划生成实施文档"
   - "把 plan.md 变成逐步执行的说明"
+examples_ar:
+  - "ولّد وثيقة التنفيذ من خطتنا"
+  - "حوّل plan.md إلى تعليمات خطوة بخطوة"
 author: GitHub
 version: 1.0.0
 tags:

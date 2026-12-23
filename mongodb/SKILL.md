@@ -1,5 +1,6 @@
 ---
 name: mongodb
+name_ar: "MongoDB"
 description: >-
   Assists with designing document schemas, building aggregation pipelines,
   managing indexes, and operating MongoDB clusters. Use when working with
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - mongodb
   - nosql
@@ -22,11 +24,15 @@ examples:
   - Use mongodb for this task
   - Help me apply mongodb to my current project
 name_zh: "MongoDB 数据库"
+description_ar: "يساعد في تصميم مخططات المستندات وبناء خطوط التجميع وإدارة الفهارس وتشغيل عناقيد MongoDB. استخدمه عند العمل بمخططات مرنة ومستندات متداخلة وتوسيع أفقي وAtlas Search أو البحث المتجهي لتطبيقات AI. كلمات التشغيل: mongodb، mongo، document database، aggregation، atlas، nosql."
 description_zh: >-
   MongoDB 文档数据库的设计与运维指导，涵盖文档模式设计、聚合管道、各类索引管理、分片扩展、事务以及 Atlas Search 全文搜索和向量搜索。
 examples_zh:
   - "帮我设计一个电商商品目录的 MongoDB 文档结构，并写聚合管道统计销量"
   - "在 MongoDB Atlas 上配置全文搜索索引，实现商品关键词检索"
+examples_ar:
+  - "استخدم MongoDB لهذه المهمة"
+  - "ساعدني في تطبيق MongoDB على مشروعي الحالي"
 ---
 
 # MongoDB

@@ -1,5 +1,6 @@
 ---
 name: "aeri-literature-positioning"
+name_ar: "تحديد موقع الأدبيات AER: Insights"
 description: >-
   Use when positioning the contribution of an American Economic Review: Insights (AER: Insights) short-format manuscript against the closest published work in one or two tight paragraphs. Stakes the gap concisely; it does not write the full literature review (there is no room for one).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - aeri
   - literature
@@ -16,10 +18,14 @@ examples:
   - Use aeri literature positioning for this task
   - Help me apply aeri literature positioning to my current project
 name_zh: "《American Economic Review: Insights》文献定位"
+description_ar: "يُستخدم عند تحديد موقع إسهام مخطوطة American Economic Review: Insights (AER: Insights) قصيرة الصيغة مقابل أقرب عمل منشور في فقرة أو فقرتين مكثفتين. يثبت الفجوة بإيجاز؛ ولا يكتب مراجعة الأدبيات الكاملة (لا مجال لها)."
 description_zh: "帮《American Economic Review: Insights》（AER: Insights）短稿用一两段紧凑文字定位贡献：锁定最接近的已有结果，说明本文单一洞见新增、修正或推翻什么，避免写成长篇文献综述浪费字数预算。"
 examples_zh:
   - "审稿人说这个方法早有人用过，我该怎么在 AER Insights 里用两段话定位贡献？"
   - "帮我把三页文献综述压缩成 AER Insights 需要的一段定位"
+examples_ar:
+  - "استخدم تحديد موقع الأدبيات AER: Insights لهذه المهمة"
+  - "ساعدني في تطبيق تحديد موقع الأدبيات AER: Insights على مشروعي الحالي"
 ---
 
 # Literature Positioning — Compressed (aeri-literature-positioning)

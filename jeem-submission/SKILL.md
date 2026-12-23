@@ -1,5 +1,6 @@
 ---
 name: "jeem-submission"
+name_ar: "التقديم — JEEM"
 description: >-
   Use when running the final pre-submission preflight for a Journal of Environmental Economics and Management (JEEM) manuscript via Elsevier Editorial Manager — the scope/style desk-screen, submission fee, abstract/length limits, data-availability statement, and declarations. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jeem
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use jeem submission for this task
   - Help me apply jeem submission to my current project
 name_zh: "《Journal of Environmental Economics and Management》投稿检查"
+description_ar: "استخدمها عند إجراء الفحص النهائي قبل التقديم لمخطوطة Journal of Environmental Economics and Management (JEEM) عبر Elsevier Editorial Manager — الفحص المكتبي للنطاق/الأسلوب، ورسم التقديم، وحدود الملخص/الطول، وبيان توفر البيانات، والإقرارات. فحوصات نهائية؛ ولا تصوغ المحتوى."
 description_zh: "经由 Elsevier Editorial Manager 投 JEEM 前的终检：范围与风格初审、约 100 美元（学生 50 美元）投稿费、摘要与篇幅限制、数据可得性声明及各类声明文件。"
 examples_zh:
   - "明天要提交 JEEM，帮我检查投稿费、文件、声明和篇幅要求"
   - "怕在 JEEM 编辑初审就被拒，帮我检查选题范围和格式是否符合要求"
+examples_ar:
+  - "استخدم التقديم — JEEM لهذه المهمة"
+  - "ساعدني في تطبيق التقديم — JEEM على مشروعي الحالي"
 ---
 
 # Submission Preflight (jeem-submission)

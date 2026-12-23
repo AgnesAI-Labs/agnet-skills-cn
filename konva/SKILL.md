@@ -1,5 +1,6 @@
 ---
 name: konva
+name_ar: "رسم اللوحات التفاعلية باستخدام Konva"
 description: >-
   Builds interactive 2D canvas applications with Konva, a JavaScript library
   that draws shapes, text and images on HTML5 Canvas with layers, events and
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - canvas
   - 2d
@@ -22,11 +24,15 @@ examples:
   - Use konva for this task
   - Help me apply konva to my current project
 name_zh: "Konva 2D 画布开发"
+description_ar: "يبني تطبيقات لوحة رسم (canvas) ثنائية الأبعاد تفاعلية باستخدام Konva، وهي مكتبة JavaScript ترسم الأشكال والنصوص والصور على HTML5 Canvas مع طبقات وأحداث وسحب وإفلات. استخدمه عندما يطلب المستخدم إنشاء أدوات رسم، أو محرّرات صور، أو رسومات تفاعلية، أو واجهات سحب وإفلات، أو واجهات مستخدم قائمة على canvas باستخدام Konva أو react-konva."
 description_zh: >-
   使用 Konva 和 react-konva 构建交互式 2D 画布应用，涵盖图层、事件、拖拽、变换、动画和导出，适合绘图工具、图片标注和流程图编辑器。
 examples_zh:
   - "用 react-konva 做一个支持缩放平移和拖拽节点的白板"
   - "用 Konva 在服务端把标注后的图片导出成 PNG"
+examples_ar:
+  - "استخدم رسم اللوحات التفاعلية باستخدام Konva لهذه المهمة"
+  - "ساعدني في تطبيق رسم اللوحات التفاعلية باستخدام Konva على مشروعي الحالي"
 ---
 
 # Konva — 2D Canvas Graphics Framework

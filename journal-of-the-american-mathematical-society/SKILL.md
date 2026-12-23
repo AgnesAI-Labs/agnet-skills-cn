@@ -1,5 +1,6 @@
 ---
 name: "journal-of-the-american-mathematical-society"
+name_ar: "مجلة الجمعية الأمريكية للرياضيات (JAMS)"
 description: >-
   Use when targeting Journal of the American Mathematical Society (JAMS) or deciding whether a pure mathematics manuscript fits this AMS flagship venue. Encodes the journal's fit, framing, proof standard, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - american
@@ -17,10 +19,14 @@ examples:
   - Use journal of the american mathematical society for this task
   - Help me apply journal of the american mathematical society to my current project
 name_zh: "《Journal of the American Mathematical Society》期刊匹配"
+description_ar: "استخدم هذه المهارة عند استهداف مجلة الجمعية الأمريكية للرياضيات (JAMS) أو عند تقييم مدى ملاءمة مخطوطة في الرياضيات البحتة لهذه الجهة الرائدة التابعة لـ AMS. توضح مدى ملاءمة المجلة، وصياغة المساهمة، ومعيار الإثبات، وأسلوب المجلة الداخلي، وإعادة التحقق الرسمي من التقديم، واستدلالات الرفض المكتبي."
 description_zh: "评估纯数学与应用数学稿件是否够格投美国数学会旗舰刊 Journal of the American Mathematical Society，与 Annals、Inventiones 构成一般数学顶刊梯队，看重结果的最高重要性和证明标准，并给出投稿前核查要点。"
 examples_zh:
   - "这篇代数几何论文够不够投 Journal of the American Mathematical Society？"
   - "投 JAMS 前检查证明标准和高重要性定位"
+examples_ar:
+  - "استخدم مجلة الجمعية الأمريكية للرياضيات (JAMS) لهذه المهمة"
+  - "ساعدني في تطبيق مجلة الجمعية الأمريكية للرياضيات (JAMS) على مشروعي الحالي"
 ---
 
 # Journal of the American Mathematical Society (journal-of-the-american-mathematical-society)

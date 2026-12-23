@@ -1,17 +1,23 @@
 ---
 name: create-readme
+name_ar: "إنشاء README"
 name_zh: "README 撰写"
+description_ar: "أنشئ ملف README.md للمشروع"
 description: Create a README.md file for the project
 description_zh: "为项目撰写吸引人、信息完整、易读的 README.md。给仓库补或重写 README 时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Write a README for this project"
   - "Improve our project's README"
 examples_zh:
   - "给这个项目写一份 README"
   - "优化一下我们的 README"
+examples_ar:
+  - "اكتب README لهذا المشروع"
+  - "حسّن README مشروعنا"
 author: GitHub
 version: 1.0.0
 tags:

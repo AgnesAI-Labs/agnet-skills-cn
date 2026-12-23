@@ -1,5 +1,6 @@
 ---
 name: "pmla-structure-and-exposition"
+name_ar: "البنية والعرض في PMLA"
 description: >-
   Use when organizing a PMLA (Publications of the Modern Language Association) essay so the argument unfolds clearly within the 6,000–9,000-word range. PMLA prizes a concise, readable presentation that draws out implications; the structure must carry a generalist reader through close reading and argument. Shapes the architecture; it does not write the prose.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - pmla
   - structure
@@ -16,10 +18,14 @@ examples:
   - Use pmla structure and exposition for this task
   - Help me apply pmla structure and exposition to my current project
 name_zh: "《PMLA》结构与展开"
+description_ar: "استخدمه عند تنظيم مقال في PMLA (Publications of the Modern Language Association) لتتضح الحجة ضمن نطاق 6,000–9,000 كلمة. تقدّر PMLA عرضًا موجزًا ومقروءًا يستخلص النتائج؛ ويجب أن تنقل البنية قارئًا عامًا عبر القراءة الفاحصة والحجة. يشكّل المعمار؛ ولا يكتب النثر."
 description_zh: "在 6000 到 9000 词篇幅内组织 PMLA 论文结构：让论证从问题到命题再到意义清晰展开，使通识型读者能跟住细读与论证，避免结构散乱或冗余。"
 examples_zh:
   - "帮我把 PMLA 论文重新排一下结构，让论证从问题到结论层次清楚"
   - "我的 PMLA 稿件越写越乱，帮我在 9000 词内重组章节和细读位置"
+examples_ar:
+  - "استخدم البنية والعرض في PMLA لهذه المهمة"
+  - "ساعدني في تطبيق البنية والعرض في PMLA على مشروعي الحالي"
 ---
 
 # Structure & Exposition (pmla-structure-and-exposition)

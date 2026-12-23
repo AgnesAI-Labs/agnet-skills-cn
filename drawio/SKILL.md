@@ -1,17 +1,23 @@
 ---
 name: drawio
+name_ar: "draw.io"
 name_zh: "draw.io 绘图"
+description_ar: "أنشئ مخططات draw.io كملفات .drawio وصدّرها إلى PNG/SVG/PDF مع XML مضمّن."
 description: Generate draw.io diagrams as .drawio files and export to PNG/SVG/PDF with embedded XML
 description_zh: "生成 draw.io 图表（.drawio 文件）并导出为 PNG/SVG/PDF（内嵌 XML），可嵌入 Word 文档。需要用 draw.io 画图时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 examples:
   - "Create a draw.io architecture diagram"
   - "Export this diagram as PNG for the doc"
 examples_zh:
   - "画一张 draw.io 架构图"
   - "把这张图导出 PNG 放进文档"
+examples_ar:
+  - "أنشئ مخطط معمارية draw.io"
+  - "صدّر هذا المخطط كـ PNG للمستند"
 author: GitHub
 version: 1.0.0
 tags:

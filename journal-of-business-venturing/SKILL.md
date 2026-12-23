@@ -1,5 +1,6 @@
 ---
 name: "journal-of-business-venturing"
+name_ar: "مجلة ريادة الأعمال والمشروعات الجديدة (JBV)"
 description: >-
   Use when targeting Journal of Business Venturing (JBV) or deciding whether an entrepreneurship / new-venture manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - business
@@ -16,10 +18,14 @@ examples:
   - Use journal of business venturing for this task
   - Help me apply journal of business venturing to my current project
 name_zh: "《Journal of Business Venturing》期刊匹配"
+description_ar: "استخدم هذه المهارة عند الاستهداف إلى Journal of Business Venturing (JBV) أو تقرير مدى ملاءمة مخطوطة في ريادة الأعمال/المشروعات الجديدة لهذه المنصة. ترمّز ملاءمة المجلة والتأطير ومعيار المنهج والأدلة والأسلوب الداخلي وإعادة الفحص الرسمي للتقديم واستدلالات الرفض المكتبي."
 description_zh: "《Journal of Business Venturing》（JBV，Elsevier，两本旗舰创业刊之一）聚焦创业过程本身——新企业创建、机会识别与评估、创业者行为与认知；该技能检验创业与新创企业稿件是否贡献直指创业理论并有严谨实证或强概念发展，泛泛的小企业管理或在创业样本里做战略研究并不对口。"
 examples_zh:
   - "我的新创企业机会识别研究适合投 JBV 吗？帮我评估是否够创业理论贡献"
   - "帮我把这篇创业过程论文按 Journal of Business Venturing 的定位重写贡献和框架"
+examples_ar:
+  - "استخدم مجلة ريادة الأعمال والمشروعات الجديدة (JBV) لهذه المهمة"
+  - "ساعدني في تطبيق مجلة ريادة الأعمال والمشروعات الجديدة (JBV) على مشروعي الحالي"
 ---
 
 # Journal of Business Venturing (journal-of-business-venturing)

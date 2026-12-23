@@ -1,5 +1,6 @@
 ---
 name: "scientific-decision-making"
+name_ar: "صنع القرار العلمي"
 description: >-
   Use when targeting 《科学决策》(Scientific Decision Making — 中国航天系统科学与工程研究院等主办的决策科学月刊) or deciding whether a Chinese decision-science/policy-evaluation manuscript fits this venue. Encodes the journal's fit, framing, footnote house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - scientific
   - decision
@@ -16,10 +18,14 @@ examples:
   - Use scientific decision making for this task
   - Help me apply scientific decision making to my current project
 name_zh: "《科学决策》选题定位"
+description_ar: "يُستخدم عند استهداف مجلة «صنع القرار العلمي» (مجلة شهرية لعلوم القرار تصدرها أكاديمية علوم وهندسة الأنظمة الفضائية الصينية وجهات أخرى) أو عند تقييم ما إذا كانت مخطوطة صينية في علوم القرار أو تقييم السياسات تناسب هذه المنصة. يرمّز ملاءمة الدورية والتأطير وأسلوب الحواشي وإعادة فحص التقديم الرسمي واستدلالات الرفض المكتبي السريع."
 description_zh: "面向《科学决策》这本中国航天系统科学与工程研究院等主办的决策科学月刊，覆盖政策评估、决策模型、风险评估与治理工具，并提示页下注脚注体例、数字用法与版面费等信息。"
 examples_zh:
   - "这篇政策评估加系统建模的稿子适合投《科学决策》吗？"
   - "帮我按《科学决策》的页下注格式和选题偏好改写引言"
+examples_ar:
+  - "استخدم صنع القرار العلمي لهذه المهمة"
+  - "ساعدني في تطبيق صنع القرار العلمي على مشروعي الحالي"
 ---
 
 # 《科学决策》投稿（scientific-decision-making）

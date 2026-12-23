@@ -1,5 +1,6 @@
 ---
 name: dnanexus-integration
+name_ar: "تكامل DNAnexus"
 description: >-
   Builds and operates reproducible genomics workloads on DNAnexus with the dx
   CLI, dxpy, apps/applets, native workflows, dxCompiler, and Nextflow. Supports
@@ -11,6 +12,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - dnanexus
   - integration
@@ -18,11 +20,15 @@ examples:
   - Use dnanexus integration for this task
   - Help me apply dnanexus integration to my current project
 name_zh: "DNAnexus 基因组平台"
+description_ar: "يبني ويشغّل أحمالًا جينومية قابلة للتكرار على DNAnexus باستخدام dx CLI وdxpy والتطبيقات/applets وسير العمل الأصلية وdxCompiler وNextflow. يدعم نقل بيانات DNAnexus، وتطوير dxapp.json، ومراقبة التنفيذ، واستيراد سير العمل، وأتمتة المشاريع."
 description_zh: >-
   使用 dx CLI、dxpy、applet、原生工作流、dxCompiler 和 Nextflow 在 DNAnexus 上构建和运行可复现的基因组学任务，涵盖数据传输、dxapp.json 开发、作业监控和项目自动化。
 examples_zh:
   - "帮我把这批测序文件传到 DNAnexus 并启动一个分析工作流。"
   - "用 dxpy 写脚本批量监控 DNAnexus 上的作业状态和成本。"
+examples_ar:
+  - "استخدم تكامل DNAnexus لهذه المهمة"
+  - "ساعدني في تطبيق تكامل DNAnexus على مشروعي الحالي"
 ---
 
 # DNAnexus Integration

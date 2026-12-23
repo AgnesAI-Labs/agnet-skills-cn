@@ -1,5 +1,6 @@
 ---
 name: "jfi-rebuttal"
+name_ar: "الرد على المحكمين — JFI"
 description: >-
   Use when planning an R&R response letter for the Journal of Financial Intermediation (JFI) — single-blind review where referees know you, often a small number of expert reports, a narrow appeal path, and pushback centered on the intermediation channel. It structures the response; it does not fabricate results.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jfi
   - rebuttal
@@ -15,10 +17,14 @@ examples:
   - Use jfi rebuttal for this task
   - Help me apply jfi rebuttal to my current project
 name_zh: "《Journal of Financial Intermediation》审稿回复"
+description_ar: "استخدمها عند تخطيط خطاب رد R&R لـ Journal of Financial Intermediation (JFI) — مراجعة أحادية التعمية يعرف فيها المحكمون هويتك، وغالبًا عدد قليل من التقارير الخبيرة، ومسار استئناف ضيق، واعتراضات تتمركز على قناة الوساطة. تنظم الرد؛ ولا تختلق النتائج."
 description_zh: "起草《Journal of Financial Intermediation》（JFI）修回的回复策略：该刊采用单盲评审、可能仅一位专家审稿就决定成败，申诉渠道也有限；回复要围绕中介渠道回应，语气克制，避免无谓辩解。"
 examples_zh:
   - "收到 JFI 的 R&R 和一个审稿人的尖锐意见，帮我规划回复信的结构和语气"
   - "审稿人说没看出中介渠道的作用，回复时该怎么补证据又不显得辩解？"
+examples_ar:
+  - "استخدم الرد على المحكمين — JFI لهذه المهمة"
+  - "ساعدني في تطبيق الرد على المحكمين — JFI على مشروعي الحالي"
 ---
 
 # R&R Rebuttal Strategy (jfi-rebuttal)

@@ -1,5 +1,6 @@
 ---
 name: "telnyx-account-management-go"
+name_ar: "إدارة الحسابات — Go SDK"
 description: >-
   Manage sub-accounts for reseller and enterprise scenarios. This skill provides Go SDK examples.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - account
@@ -17,10 +19,14 @@ examples:
   - Use telnyx account management go for this task
   - Help me apply telnyx account management go to my current project
 name_zh: "Telnyx 子账户管理（Go）"
+description_ar: "أدِر الحسابات الفرعية لسيناريوهات إعادة البيع والمؤسسات. توفّر هذه المهارة أمثلة Go SDK."
 description_zh: "在 Go 项目中用 Telnyx Go SDK 管理经销商与企业子账户，涵盖创建子账户、查看状态和调整子账户配置。"
 examples_zh:
   - "用 Go SDK 创建 Telnyx 子账户并打印它的 ID"
   - "用 Go 查一下经销商子账户的状态"
+examples_ar:
+  - "استخدم إدارة الحسابات — Go SDK لهذه المهمة"
+  - "ساعدني في تطبيق إدارة الحسابات — Go SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

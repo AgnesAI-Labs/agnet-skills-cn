@@ -1,5 +1,6 @@
 ---
 name: "sigir-review-process"
+name_ar: "عملية مراجعة SIGIR"
 description: >-
   Use when reasoning about how SIGIR evaluates submissions — the per-track OpenReview/EasyChair machinery, double-blind full-paper review versus single-anonymous Resource and Demonstration review, the author-as-reviewer duty, what IR reviewers score (evaluation validity above novelty claims), the ACM Peer Review Policy layer, and how decisions land.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - sigir
   - review
@@ -16,10 +18,14 @@ examples:
   - Use sigir review process for this task
   - Help me apply sigir review process to my current project
 name_zh: "ACM SIGIR 审稿流程"
+description_ar: "يُستخدم عند تحليل كيفية تقييم SIGIR للمساهمات — بنية OpenReview/EasyChair لكل مسار، المراجعة مزدوجة التعمية للأوراق الكاملة مقابل المراجعة مجهولة المصدر الواحد لمساري الموارد والعروض، وواجب المؤلفين كمراجعين، وما يقيسه مراجعو استرجاع المعلومات (صحة التقييم فوق ادعاءات الجدة)، وطبقة سياسة ACM للمراجعة النظيرة، وكيف تتخذ القرارات."
 description_zh: "解释 SIGIR 按轨道的 OpenReview/EasyChair 评审机制、全文双盲与 Resource/Demo 单匿名评审、作者兼审稿义务、IR 审稿人重视评估有效性高于新颖性的评分取向以及最终决定方式。"
 examples_zh:
   - "SIGIR 的 OpenReview 和 EasyChair 评审是按轨道分开的吗？"
   - "帮我理解 SIGIR 双盲全文审稿和作者兼审稿人的要求"
+examples_ar:
+  - "استخدم عملية مراجعة SIGIR لهذه المهمة"
+  - "ساعدني في تطبيق عملية مراجعة SIGIR على مشروعي الحالي"
 ---
 
 # SIGIR Review Process

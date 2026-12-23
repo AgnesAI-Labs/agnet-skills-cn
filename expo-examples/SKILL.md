@@ -1,17 +1,23 @@
 ---
 name: expo-examples
+name_ar: "أمثلة Expo"
 name_zh: "Expo 官方示例库"
+description_ar: "مشاريع الأمثلة الرسمية لـ Expo — مستودع expo/examples الذي يضم نحو 70 تكامل `with-*` ‏(Stripe وClerk وSupabase وOpenAI والخرائط وReanimated وSQLite وSkia وNativeWind وغيرها). يُستخدم عند دمج مكتبة أو خدمة طرف ثالث في تطبيق Expo موجود وتريد النمط القياسي المطابق للإصدار لتكييفه، أو عند إنشاء مشروع جديد من أحدها باستخدام `new --example` في agent CLI."
 description: "Expo's official example projects - the expo/examples repo of ~70 `with-*` integrations (Stripe, Clerk, Supabase, OpenAI, maps, Reanimated, SQLite, Skia, NativeWind, and more). Use when integrating a third-party library or service into an existing Expo app and you want the canonical, version-matched pattern to adapt, or when scaffolding a new project from one with the agent CLI's `new --example`."
 description_zh: "Expo 官方示例库 expo/examples：约 70 个 with-* 集成示例（Stripe、Clerk、Supabase、OpenAI、地图、Reanimated、SQLite、Skia、NativeWind 等），每个围绕单一库，是版本匹配的标准集成模式。接第三方服务或用 new --example 起新项目时使用。"
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 examples:
   - "Find the official example for Stripe integration"
   - "Scaffold a new app from the maps example"
 examples_zh:
   - "找一下 Stripe 集成的官方示例"
   - "照着地图示例起一个新项目"
+examples_ar:
+  - "ابحث عن المثال الرسمي لتكامل Stripe"
+  - "أنشئ تطبيقًا جديدًا من مثال الخرائط"
 author: Expo
 version: 1.0.0
 tags:

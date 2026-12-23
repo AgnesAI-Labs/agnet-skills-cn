@@ -1,17 +1,23 @@
 ---
 name: crosspost
+name_ar: "النشر المتقاطع"
 name_zh: "多平台分发"
+description_ar: "توزيع محتوى متعدد المنصات عبر X وLinkedIn وThreads وBluesky. يكيّف المحتوى لكل منصة باستخدام أنماط content-engine. لا ينشر محتوى متطابقاً عبر المنصات أبداً. استخدمه عندما يريد المستخدم توزيع المحتوى عبر منصات التواصل."
 description: Multi-platform content distribution across X, LinkedIn, Threads, and Bluesky. Adapts content per platform using content-engine patterns. Never posts identical content cross-platform. Use when the user wants to distribute content across social platforms.
 description_zh: "把同一内容分发到 X、LinkedIn、Threads、Bluesky：按平台用 content-engine 模式改写，绝不发布完全相同的跨平台文案。想把内容同时发到多个社媒平台时使用。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 examples:
   - "Distribute this post to all our social channels"
   - "Adapt this thread for LinkedIn and Threads"
 examples_zh:
   - "把这篇内容分发到我们所有社媒渠道"
   - "把这条推文改写成 LinkedIn 和 Threads 版本"
+examples_ar:
+  - "وزّع هذا المنشور على كل قنواتنا الاجتماعية"
+  - "كيّف هذه السلسلة لـ LinkedIn وThreads"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

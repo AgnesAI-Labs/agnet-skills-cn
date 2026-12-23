@@ -1,5 +1,6 @@
 ---
 name: "psci-submission"
+name_ar: "إرسال Psychological Science"
 description: >-
   Use when running the final pre-submission preflight for Psychological Science via Manuscript Central — word-format compliance, the 150-word structured abstract, APA 7th-edition style, anonymization, the Research Transparency Statement, and open data/materials with DOIs. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - psci
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use psci submission for this task
   - Help me apply psci submission to my current project
 name_zh: "《Psychological Science》投稿检查"
+description_ar: "يُستخدم عند إجراء فحص ما قبل الإرسال النهائي لـ Psychological Science عبر Manuscript Central — توافق صيغة الكلمات، والملخص المنظم من 150 كلمة، وأسلوب APA الإصدار السابع، وإخفاء الهوية، وبيان الشفافية البحثية، والبيانات/المواد المفتوحة مع DOIs. فحوص نهائية؛ لا يصوغ المحتوى."
 description_zh: "通过 Manuscript Central 投递《Psychological Science》前的最后预检：字数格式合规（引言、讨论、脚注、致谢和附录合计不超过 2000 词）、150 词结构式摘要、APA 第 7 版格式、匿名化、研究透明声明以及带 DOI 的开放数据和材料。只做核查，不起草内容。"
 examples_zh:
   - "明天要在 Manuscript Central 提交 Psychological Science 稿件，帮我检查字数格式和摘要"
   - "帮我核对这篇《心理科学》投稿的匿名化、研究透明声明和数据 DOI 是否齐全"
+examples_ar:
+  - "استخدم إرسال Psychological Science لهذه المهمة"
+  - "ساعدني في تطبيق إرسال Psychological Science على مشروعي الحالي"
 ---
 
 # Submission Preflight (psci-submission)

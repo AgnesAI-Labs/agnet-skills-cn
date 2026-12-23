@@ -1,5 +1,6 @@
 ---
 name: "pldi-supplementary"
+name_ar: "ملاحق PLDI"
 description: >-
   Use when deciding what accompanies a PLDI submission beyond the 20 text pages — full proofs, extended benchmark data, anonymized code — and how to keep every extra byte double-blind, optional for reviewers, and consistent with the main PDF under summary-rejection formatting rules.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - pldi
   - supplementary
@@ -15,10 +17,14 @@ examples:
   - Use pldi supplementary for this task
   - Help me apply pldi supplementary to my current project
 name_zh: "PLDI 补充材料"
+description_ar: "استخدمه عند تحديد ما يرافق إرسال PLDI إضافة إلى 20 صفحة النص — البراهين الكاملة وبيانات المعايير الموسعة والشيفرة مجهولة الهوية — وكيف تبقي كل بايت إضافي مزدوج التعمية واختياريًا للمراجعين ومتسقًا مع PDF الرئيسي تحت قواعد الرفض الموجز."
 description_zh: "安排 PLDI 投稿正文 20 页之外应附带的内容：完整证明、扩展基准数据、匿名代码等，并保证每份额外材料保持双盲、对审稿人可选且与主 PDF 一致，不触碰摘要拒稿的格式规则。"
 examples_zh:
   - "PLDI 正文只有 20 页，帮我决定完整证明和扩展数据放附录还是另外上传"
   - "检查我的 PLDI 补充材料有没有泄露作者身份、是否和主文一致"
+examples_ar:
+  - "استخدم ملاحق PLDI لهذه المهمة"
+  - "ساعدني في تطبيق ملاحق PLDI على مشروعي الحالي"
 ---
 
 # PLDI Supplementary Material

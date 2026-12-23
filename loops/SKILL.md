@@ -1,5 +1,6 @@
 ---
 name: loops
+name_ar: "Loops"
 description: >-
   Send marketing and transactional emails with Loops. Use when a user asks to
   set up email marketing for a SaaS, create drip campaigns, send product update
@@ -10,6 +11,7 @@ license: Apache-2.0
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - loops
   - email
@@ -20,11 +22,15 @@ examples:
   - Use loops for this task
   - Help me apply loops to my current project
 name_zh: "Loops 邮件营销"
+description_ar: "أرسل رسائل بريد إلكتروني تسويقية وتعاملية باستخدام Loops. استخدمه عندما يطلب المستخدم إعداد التسويق عبر البريد الإلكتروني لمنتج SaaS أو إنشاء حملات تنقيط أو إرسال رسائل تحديث المنتج أو استخدام بديل حديث لـ Mailchimp للشركات الناشئة."
 description_zh: >-
   使用 Loops 为 SaaS 产品发送事务性邮件、事件触发的工作流邮件、一次性营销活动和联系人管理，通过 REST API 或官方 JavaScript SDK 集成。
 examples_zh:
   - "用户注册后自动发一封欢迎邮件，用 Loops 配一下"
   - "写个脚本通过 Loops API 给新注册用户发升级引导序列"
+examples_ar:
+  - "استخدم Loops لهذه المهمة"
+  - "ساعدني في تطبيق Loops على مشروعي الحالي"
 ---
 
 # Loops

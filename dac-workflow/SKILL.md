@@ -1,5 +1,6 @@
 ---
 name: "dac-workflow"
+name_ar: "سير عمل DAC"
 description: >-
   Use to plan a full ACM/IEEE Design Automation Conference (DAC) Research-Manuscript campaign backward from the mid-November manuscript deadline through the two-stage abstract-then-manuscript submission on Softconf, the winter review, the March notification, the end-of-March proceedings manuscript and IEEE copyright form for IEEE Xplore and the ACM Digital Library, the April registration and slide deadlines, and the July conference in San Jose — with the Engineering-Track side calendar.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - dac
   - workflow
@@ -15,10 +17,14 @@ examples:
   - Use dac workflow for this task
   - Help me apply dac workflow to my current project
 name_zh: "DAC 投稿流程"
+description_ar: "استخدمه لتخطيط حملة كاملة لمخطوطة بحثية في ACM/IEEE Design Automation Conference (DAC) عكسياً من موعد المخطوطة في منتصف نوفمبر عبر التقديم على مرحلتين: الملخص ثم المخطوطة على Softconf، ومراجعة الشتاء، وإشعار مارس، ومخطوطة وقائع نهاية مارس ونموذج حقوق IEEE لـ IEEE Xplore وACM Digital Library، ومواعيد تسجيل وعرض أبريل، ومؤتمر يوليو في سان خوسيه — مع تقويم جانبي للـ Engineering Track."
 description_zh: "从 11 月中旬全文截稿倒排整年 DAC Research Manuscript 计划：Softconf 两阶段摘要与全文提交、冬季评审、3 月通知、3 月底 proceedings 稿件与 IEEE 版权表、4 月注册和幻灯片截止、7 月圣何塞会议，并附 Engineering Track 的侧边时间表。"
 examples_zh:
   - "帮我从 DAC 2027 的 11 月 18 日截稿倒排一份全年投稿和准备计划"
   - "DAC 摘要和全文提交分两阶段，还有终稿、注册和会议，帮我理一遍时间线"
+examples_ar:
+  - "استخدم سير عمل DAC لهذه المهمة"
+  - "ساعدني في تطبيق سير عمل DAC على مشروعي الحالي"
 ---
 
 # DAC Workflow

@@ -1,17 +1,23 @@
 ---
 name: video
+name_ar: "الفيديو"
 name_zh: "视频内容策略"
+description_ar: "عندما يريد المستخدم إنشاء فيديو بأدوات الذكاء الاصطناعي أو بالكود، أو يسأل عن أي مقاربة يستخدم (تسجيل الشاشة، أفاتار بالذكاء الاصطناعي، مولّد، أو قالب) أو كيفية صنع الفيديوهات بشكل متكرر: عروض المنتج، والتوليد بالذكاء الاصطناعي (Veo وSora وHeyGen)، والفيديو البرمجي بـ Remotion. لما تنشره، انظر social. لإعلانات الفيديو، انظر ad-creative."
 description: "When the user wants to create video with AI tools or code, or asks which approach to use (screen recording, AI avatar, generated, or templated) or how to make videos repeatably: product demos, AI generation (Veo, Sora, HeyGen), programmatic video with Remotion. For what to post, see social. For video ads, see ad-creative."
 description_zh: "营销视频的生产策略：该用录屏、AI 数字人、AI 生成还是模板化路线，如何可复用地做视频，覆盖产品演示、AI 生成（Veo、Sora、HeyGen）与 Remotion 程序化视频。做视频内容时使用。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 examples:
   - "Make a product demo video programmatically"
   - "Which approach for our launch video?"
 examples_zh:
   - "用程序化方式做一支产品演示视频"
   - "我们的发布视频该走哪条路线？"
+examples_ar:
+  - "اصنع فيديو عرض للمنتج برمجيًا"
+  - "أي مقاربة نستخدم لفيديو الإطلاق؟"
 author: Corey Haines
 version: 2.4.7
 tags:

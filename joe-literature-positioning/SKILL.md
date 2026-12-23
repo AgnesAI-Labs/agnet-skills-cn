@@ -1,5 +1,6 @@
 ---
 name: "joe-literature-positioning"
+name_ar: "تحديد الموقع في الأدبيات — JoE"
 description: >-
   Use when the contribution of a Journal of Econometrics (JoE) manuscript relative to the econometrics literature is fuzzy or undersold. Locates the paper precisely against the nearest estimators, tests, and asymptotic results so referees see the methodological delta.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - joe
   - literature
@@ -16,10 +18,14 @@ examples:
   - Use joe literature positioning for this task
   - Help me apply joe literature positioning to my current project
 name_zh: "《Journal of Econometrics》文献定位"
+description_ar: "استخدمها عندما تكون مساهمة مخطوطة Journal of Econometrics (JoE) نسبيًا إلى أدبيات الاقتصاد القياسي غامضة أو مبخوسة. تحدد موقع الورقة بدقة مقابل أقرب المقدّرات والاختبارات والنتائج المقاربة حتى يرى المحكمون الفارق المنهجي."
 description_zh: "当《Journal of Econometrics》（JoE）稿件相对计量经济学文献的贡献模糊或被低估时，把论文精准对照最接近的估计量、检验和渐近结果，让审稿人一眼看出方法学增量，适合被问「与已有方法有何不同」却答不上来的情形。"
 examples_zh:
   - "审稿人问我的估计量和已有方法有什么区别，帮我给这篇 JoE 论文写清文献定位"
   - "我的相关工作只是罗列文献，帮我对照最接近的估计量和检验讲清方法学增量"
+examples_ar:
+  - "استخدم تحديد الموقع في الأدبيات — JoE لهذه المهمة"
+  - "ساعدني في تطبيق تحديد الموقع في الأدبيات — JoE على مشروعي الحالي"
 ---
 
 # Literature Positioning (joe-literature-positioning)

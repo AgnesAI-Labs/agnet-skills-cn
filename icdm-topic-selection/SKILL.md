@@ -1,5 +1,6 @@
 ---
 name: "icdm-topic-selection"
+name_ar: "اختيار موضوع ICDM"
 description: >-
   Use when deciding whether a project is a strong ICDM (IEEE International Conference on Data Mining) fit, choosing among its Research, Applied, and Blue Sky tracks, and comparing ICDM with KDD, SDM, CIKM, WSDM, WWW, ICDE, or the ML flagships by contribution type, sponsor community, and the data-mining routing calendar seen from ICDM's June deadline.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - icdm
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use icdm topic selection for this task
   - Help me apply icdm topic selection to my current project
 name_zh: "ICDM 选题定位"
+description_ar: "استخدمه عند تحديد ما إذا كان المشروع ملاءمة قوية لـ ICDM (IEEE International Conference on Data Mining)، والاختيار بين مساراته Research وApplied وBlue Sky، والمقارنة بين ICDM وKDD وSDM وCIKM وWSDM وWWW وICDE أو المنصات الرائدة للتعلم الآلي بحسب نوع المساهمة ومجتمع الراعي وتقويم توجيه تعدين البيانات المرئي من موعد ICDM في يونيو."
 description_zh: "判断项目是否契合 ICDM 并选择研究、应用或 Blue Sky 赛道：看重具名数据挖掘机理、明确挖掘任务、强基线以及可扩展性或发现有效性，并在 KDD、SDM、CIKM、WSDM、WWW、ICDE 与机器学习会议之间按贡献类型和截止日历做取舍。"
 examples_zh:
   - "我的图异常检测论文该投 ICDM 还是 KDD？"
   - "ICDM 的研究赛道、应用赛道和 Blue Sky 赛道分别适合什么样的工作"
+examples_ar:
+  - "استخدم اختيار موضوع ICDM لهذه المهمة"
+  - "ساعدني في تطبيق اختيار موضوع ICDM على مشروعي الحالي"
 ---
 
 # ICDM Topic Selection

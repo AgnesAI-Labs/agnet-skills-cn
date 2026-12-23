@@ -1,5 +1,6 @@
 ---
 name: "implementing-aws-security-hub"
+name_ar: "نشر AWS Security Hub"
 description: >-
   'Deploy AWS Security Hub as a centralized CSPM platform, backed by AWS Config, aggregating findings from GuardDuty, Inspector, Macie, and third-party tools; enable CIS Foundations, PCI-DSS, and NIST standards; automate remediation via EventBridge/Systems Manager; and produce Audit Manager evidence. Use for a centralized findings dashboard or compliance audit evidence; not for threat detection or container scanning. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - aws
   - security
@@ -16,10 +18,14 @@ examples:
   - Use implementing aws security hub for this task
   - Help me apply implementing aws security hub to my current project
 name_zh: "AWS Security Hub 集中部署"
+description_ar: "ينشر AWS Security Hub كمنصة CSPM مركزية مدعومة بـ AWS Config، تجمع النتائج من GuardDuty وInspector وMacie والأدوات الخارجية؛ ويمكّن معايير CIS Foundations وPCI-DSS وNIST؛ ويؤتمت الإصلاح عبر EventBridge/Systems Manager؛ وينتج أدلة Audit Manager. استخدمه للوحة نتائج مركزية أو أدلة تدقيق الامتثال؛ وليس لكشف التهديدات أو فحص الحاويات."
 description_zh: "部署 AWS Security Hub 作为集中式 CSPM 平台，以 AWS Config 为后盾聚合 GuardDuty、Inspector、Macie 及第三方工具发现，启用 CIS Foundations、PCI-DSS、NIST 等标准，通过 EventBridge/Systems Manager 自动修复，并用 Audit Manager 产出合规审计证据。"
 examples_zh:
   - "在新账号里一键启用 Security Hub、CIS 和 NIST 标准，并把发现汇总到管理者账号"
   - "配置 Security Hub 自动修复常见配置错误，并在 Audit Manager 里生成审计证据"
+examples_ar:
+  - "استخدم نشر AWS Security Hub لهذه المهمة"
+  - "ساعدني في تطبيق نشر AWS Security Hub على مشروعي الحالي"
 ---
 
 # Implementing AWS Security Hub

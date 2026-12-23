@@ -1,5 +1,6 @@
 ---
 name: "socc-topic-selection"
+name_ar: "اختيار موضوع SoCC"
 description: >-
   Use when deciding whether a cloud-computing project belongs at ACM SoCC or should be routed to OSDI, NSDI, EuroSys, USENIX ATC, SOSP, or a data venue (SIGMOD/VLDB), leaning on SoCC's unique joint SIGMOD+SIGOPS identity, its welcome of measurement and experience papers alongside systems-building, and the model-swap and re-label tests.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - socc
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use socc topic selection for this task
   - Help me apply socc topic selection to my current project
 name_zh: "ACM SoCC 选题定位"
+description_ar: "استخدمه عند تقرير ما إذا كان مشروع حوسبة سحابية ينتمي إلى ACM SoCC أم يجب توجيهه إلى OSDI أو NSDI أو EuroSys أو USENIX ATC أو SOSP أو منفذ بيانات (SIGMOD/VLDB)، مع الاستناد إلى الهوية المشتركة الفريدة SIGMOD+SIGOPS لدى SoCC، وترحيبها بأوراق القياس والتجربة إلى جانب بناء الأنظمة، واختباري تبديل النموذج وإعادة التسمية."
 description_zh: "决定云计算项目该投 SoCC 还是转投 OSDI、NSDI、EuroSys、ATC、SOSP 或 SIGMOD、VLDB 等数据会议：依据 SoCC 由 SIGMOD 与 SIGOPS 联合主办、欢迎测量与经验论文的特点，用换模型和换标签测试检验定位。"
 examples_zh:
   - "这个云系统项目该投 SoCC 还是 OSDI，帮我做个定位判断"
   - "我的论文偏测量和小规模经验总结，适合 SoCC 吗"
+examples_ar:
+  - "استخدم اختيار موضوع SoCC لهذه المهمة"
+  - "ساعدني في تطبيق اختيار موضوع SoCC على مشروعي الحالي"
 ---
 
 # SoCC Topic Selection

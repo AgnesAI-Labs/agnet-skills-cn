@@ -1,5 +1,6 @@
 ---
 name: "configuring-windows-defender-advanced-settings"
+name_ar: "تهيئة إعدادات Windows Defender المتقدمة"
 description: >-
   'Configures Microsoft Defender for Endpoint (MDE) advanced protection settings including attack surface reduction rules, controlled folder access, network protection, and exploit protection. Use when hardening Windows endpoints beyond default Defender settings, deploying enterprise-grade endpoint protection, or meeting compliance requirements for advanced malware defense. Activates for requests involving Windows Defender configuration, ASR rules, MDE tuning, or Microsoft endpoint security. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - windows
   - defender
@@ -17,10 +19,14 @@ examples:
   - Use configuring windows defender advanced settings for this task
   - Help me apply configuring windows defender advanced settings to my current project
 name_zh: "Windows Defender 高级防护配置"
+description_ar: "يكوّن إعدادات الحماية المتقدمة في Microsoft Defender for Endpoint (MDE) بما في ذلك قواعد تقليل سطح الهجوم، والتحكم في المجلدات، وحماية الشبكة، وحماية الاستغلال. استخدمه عند تحصين نقاط نهاية Windows بما يتجاوز إعدادات Defender الافتراضية، أو نشر حماية نقاط نهاية بمستوى المؤسسة، أو تلبية متطلبات الامتثال لدفاعات البرمجيات الخبيثة المتقدمة. يُفعّل للطلبات المتعلقة بتكوين Windows Defender أو قواعد ASR أو ضبط MDE أو أمان نقاط نهاية Microsoft."
 description_zh: "配置 Microsoft Defender for Endpoint 的高级防护，包括攻击面缩减规则、受控文件夹访问、网络保护和漏洞利用防护，可通过 Intune、SCCM 或组策略在终端规模部署。"
 examples_zh:
   - "帮我批量启用 Windows Defender 的 ASR 规则和受控文件夹访问，通过 Intune 下发"
   - "给安全合规审计配置 Defender for Endpoint 的网络保护和利用防护，并导出策略状态"
+examples_ar:
+  - "استخدم تهيئة إعدادات Windows Defender المتقدمة لهذه المهمة"
+  - "ساعدني في تطبيق تهيئة إعدادات Windows Defender المتقدمة على مشروعي الحالي"
 ---
 # Configuring Windows Defender Advanced Settings
 

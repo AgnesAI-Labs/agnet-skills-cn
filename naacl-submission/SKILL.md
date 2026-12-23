@@ -1,5 +1,6 @@
 ---
 name: "naacl-submission"
+name_ar: "تقديم NAACL"
 description: >-
   Use when a paper aimed at NAACL is about to be uploaded to an ACL Rolling Review cycle — verifying that the chosen cycle can still reach the next NAACL edition, that the PDF passes ARR's format and anonymization gates, and that every declaration on the OpenReview form survives a desk-reject audit.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - naacl
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use naacl submission for this task
   - Help me apply naacl submission to my current project
 name_zh: "NAACL 投稿检查"
+description_ar: "استخدمه عندما تكون ورقة موجهة إلى NAACL على وشك الرفع إلى دورة ACL Rolling Review — التحقق من أن الدورة المختارة لا تزال تصل إلى إصدار NAACL التالي، وأن PDF يجتاز بوابات الصيغة والتعمية في ARR، وأن كل إقرار على نموذج OpenReview يصمد لتدقيق الرفض المكتبي."
 description_zh: "在把投 NAACL 的论文上传到 ARR 周期前做核查：确认所选周期能赶上下一届 NAACL、PDF 通过格式与匿名审查、OpenReview 表单上的每项声明经得起直接拒稿复核，并提醒 NAACL 并非每年举办。"
 examples_zh:
   - "我打算投 ARR 这个周期，还赶得上 NAACL 2027 的承诺截止吗？"
   - "上传前帮我检查投 NAACL 的 PDF 匿名、页数和 OpenReview 声明"
+examples_ar:
+  - "استخدم تقديم NAACL لهذه المهمة"
+  - "ساعدني في تطبيق تقديم NAACL على مشروعي الحالي"
 ---
 
 # NAACL Submission

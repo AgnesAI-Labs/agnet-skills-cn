@@ -1,17 +1,23 @@
 ---
 name: update-specification
+name_ar: "تحديث المواصفات"
 name_zh: "规格文件更新"
+description_ar: "حدّث ملف مواصفات موجوداً للحل، محسّناً للاستهلاك من الذكاء الاصطناعي التوليدي بناءً على متطلبات جديدة أو تحديثات لأي شيفرة قائمة."
 description: Update an existing specification file for the solution, optimized for Generative AI consumption based on new requirements or updates to any existing code.
 description_zh: "基于新需求或既有代码的变更更新规格文件：明确、无歧义、结构化地定义需求、约束与接口，面向生成式 AI 阅读。规格需要随需求演进时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Update the spec with the new requirements"
   - "Reflect the API change in the specification"
 examples_zh:
   - "把新需求更新进规格文件"
   - "让规格反映 API 的变更"
+examples_ar:
+  - "حدّث المواصفات بالمتطلبات الجديدة"
+  - "اعكس تغيير API في المواصفات"
 author: GitHub
 version: 1.0.0
 tags:

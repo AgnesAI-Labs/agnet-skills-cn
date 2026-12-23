@@ -1,5 +1,6 @@
 ---
 name: startup-metrics-framework
+name_ar: "إطار مقاييس الشركات الناشئة"
 description: >-
   Track, calculate, and optimize key performance metrics for SaaS, marketplace,
   consumer, and B2B startups from seed through Series A, including unit
@@ -13,6 +14,7 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 tags:
   - startup
   - metrics
@@ -21,11 +23,15 @@ examples:
   - Use startup metrics framework for this task
   - Help me apply startup metrics framework to my current project
 name_zh: "初创企业指标体系"
+description_ar: "تتبّع وحساب وحسّن مقاييس الأداء الرئيسية لشركات SaaS والأسواق والشركات الاستهلاكية وB2B من البذرة حتى Series A، بما في ذلك اقتصاديات الوحدة وكفاءة النمو وإدارة النقد. استخدم هذه المهارة عند تحديد إطار مقاييس، أو حساب CAC/LTV/مضاعف الحرق، أو قياس صحة العمل مقارنةً بالمعايير، أو إعداد لوحات مقاييس للمستثمرين أو تقارير مجلس الإدارة."
 description_zh: >-
   针对 SaaS、交易平台、消费和 B2B 初创公司，梳理种子轮到 A 轮应追踪的关键指标，涵盖单位经济模型、增长效率与现金管理，如 CAC、LTV、burn multiple、GMV、留存曲线等，并用于对标和投资人仪表盘。
 examples_zh:
   - "帮我给公司定一套从种子轮到 A 轮的指标框架，算清 CAC 和 LTV"
   - "准备董事会汇报，帮我整理 SaaS 和交易平台各自该展示的核心指标"
+examples_ar:
+  - "استخدم إطار مقاييس الشركات الناشئة لهذه المهمة"
+  - "ساعدني في تطبيق إطار مقاييس الشركات الناشئة على مشروعي الحالي"
 ---
 
 # Startup Metrics Framework

@@ -1,5 +1,6 @@
 ---
 name: airflow
+name_ar: "Apache Airflow"
 description: >-
   Apache Airflow is a platform for authoring, scheduling and monitoring
   workflows as Python DAGs.
@@ -17,6 +18,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - airflow
   - workflow-orchestration
@@ -27,11 +29,15 @@ examples:
   - Use airflow for this task
   - Help me apply airflow to my current project
 name_zh: "Apache Airflow 工作流编排"
+description_ar: "Apache Airflow منصة لتأليف سير العمل وجدولتها ومراقبتها كمخططات DAG بلغة Python. يُستخدم عندما يريد المستخدم كتابة DAG، أو جدولة خط أنابيب ETL أو بيانات، أو استخدام TaskFlow API، أو إضافة اتصالات ومتغيرات، أو تشغيل Airflow محليًا أو بـ Docker Compose، أو ترقية DAG من Airflow 2 إلى Airflow 3."
 description_zh: >-
   Apache Airflow 是用 Python DAG 编写、调度和监控工作流的平台，本技能基于 Airflow 3.x 覆盖本地与 Docker 部署、TaskFlow API、动态任务映射、Provider 操作符以及常见版本差异。
 examples_zh:
   - "用 Airflow 3 写一个带动态任务映射的 DAG，把每日日志文件逐个处理"
   - "帮我在本地用 Docker Compose 启动 Airflow 3 并配置一个 Postgres 查询任务"
+examples_ar:
+  - "استخدم Apache Airflow لهذه المهمة"
+  - "ساعدني في تطبيق Apache Airflow على مشروعي الحالي"
 ---
 
 # Airflow

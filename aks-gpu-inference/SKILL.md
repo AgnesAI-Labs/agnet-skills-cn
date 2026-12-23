@@ -1,17 +1,23 @@
 ---
 name: aks-gpu-inference
+name_ar: "استدلال GPU في AKS"
 name_zh: "AKS GPU 推理诊断"
+description_ar: "يشخّص حوادث GPU وKAITO في اليوم الثاني من AKS باستخدام أدلة للقراءة فقط واعية بالملف التعريفي. متى تُستخدم: «Insufficient nvidia.com/gpu» أو Pod GPU في حالة Pending أو OOM عند تحميل النموذج أو DCGM/VRAM أو KAITO Workspace غير جاهز أو التوسع التلقائي لGPU. لا تُستخدم لـ: الإعداد (airunway-aks-setup)، أو حوادث غير GPU (aks-troubleshooting)، أو حصة VM المستقلة (azure-quotas)، أو التكلفة العامة (cost-analysis أو cost-optimization من إضافة azure-cost الاختيارية)."
 description: "Diagnose Day-2 AKS GPU and KAITO incidents using profile-aware, read-only evidence. WHEN: 'Insufficient nvidia.com/gpu', GPU pod Pending, model-load OOM, DCGM/VRAM, KAITO Workspace not ready, or GPU autoscaling. DO NOT USE FOR: setup (airunway-aks-setup), non-GPU incidents (aks-troubleshooting), standalone VM quota (azure-quotas), or generic cost (cost-analysis or cost-optimization from the optional azure-cost plugin)."
 description_zh: "基于配置感知的只读证据诊断 AKS 上 GPU 与 KAITO 的运维问题：GPU 分配不足、Pod Pending、模型加载 OOM、DCGM 显存、GPU 自动扩缩等。集群已建好后排查 GPU 故障时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 examples:
   - "GPU pods are stuck Pending on AKS"
   - "Diagnose KAITO Workspace not ready"
 examples_zh:
   - "AKS 上的 GPU Pod 一直 Pending，帮我排查"
   - "诊断一下 KAITO Workspace 未就绪的问题"
+examples_ar:
+  - "Pods GPU عالقة في Pending على AKS"
+  - "شخّص KAITO Workspace غير الجاهز"
 author: Microsoft
 version: 1.1.1
 tags:

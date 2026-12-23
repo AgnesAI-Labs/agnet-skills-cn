@@ -1,5 +1,6 @@
 ---
 name: "sigdial-conference-on-discourse-and-dialogue"
+name_ar: "مؤتمر SIGDIAL للخطاب والحوار"
 description: >-
   Use when targeting SIGDIAL Conference on Discourse and Dialogue (SIGDIAL) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for dialogue systems.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - sigdial
   - conference
@@ -17,10 +19,14 @@ examples:
   - Use sigdial conference on discourse and dialogue for this task
   - Help me apply sigdial conference on discourse and dialogue to my current project
 name_zh: "SIGDIAL 选题定位"
+description_ar: "يُستخدم عند استهداف مؤتمر SIGDIAL للخطاب والحوار (SIGDIAL) أو عند تقرير ما إذا كانت مخطوطة علوم حاسوب تناسب هذا المنفذ. يشفّر ملاءمة المؤتمر والتأطير ومعيار الأدلة وفحوص دورة الإرسال وموقف الرد ومخاطر الرفض المكتبي لأنظمة الحوار."
 description_zh: "面向 SIGDIAL Conference on Discourse and Dialogue 的会议选刊定位，评估对话系统、话语分析、会话智能体与口语交流稿件，强调交互感知评估而非孤立文本生成，并提示投稿与直接拒稿风险。"
 examples_zh:
   - "这篇多轮对话系统的论文投 SIGDIAL 要怎么强化交互评估？"
   - "按 SIGDIAL 的会议定位检查我的话语分析投稿，并判断它该投哪个会话会议"
+examples_ar:
+  - "استخدم مؤتمر SIGDIAL للخطاب والحوار لهذه المهمة"
+  - "ساعدني في تطبيق مؤتمر SIGDIAL للخطاب والحوار على مشروعي الحالي"
 ---
 
 # SIGDIAL Conference on Discourse and Dialogue (SIGDIAL)

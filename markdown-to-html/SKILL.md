@@ -1,17 +1,23 @@
 ---
 name: markdown-to-html
+name_ar: "تحويل Markdown إلى HTML"
 name_zh: "Markdown 转 HTML"
+description_ar: "حوّل ملفات Markdown إلى HTML على غرار `marked.js` أو `pandoc` أو `gomarkdown/markdown` أو أدوات مشابهة؛ أو كتابة سكربت مخصص لتحويل Markdown إلى HTML، و/أو العمل على أنظمة قوالب الويب مثل `jekyll/jekyll` أو `gohugoio/hugo` أو أنظمة قوالب ويب مشابهة تستخدم مستندات Markdown وتحوّلها إلى HTML. استخدمه عند طلب «تحويل Markdown إلى HTML» أو «تحويل md إلى html» أو «عرض Markdown» أو «توليد HTML من Markdown»، أو عند العمل بملفات ‎.md و/أو نظام قوالب ويب يحوّل Markdown إلى مخرجات HTML. يدعم سير عمل CLI وNode.js مع GFM وCommonMark وصيغ Markdown القياسية."
 description: "Convert Markdown files to HTML similar to `marked.js`, `pandoc`, `gomarkdown/markdown`, or similar tools; or writing custom script to convert markdown to html and/or working on web template systems like `jekyll/jekyll`, `gohugoio/hugo`, or similar web templating systems that utilize markdown documents, converting them to html. Use when asked to \"convert markdown to html\", \"transform md to html\", \"render markdown\", \"generate html from markdown\", or when working with .md files and/or web a templating system that converts markdown to HTML output. Supports CLI and Node.js workflows with GFM, CommonMark, and standard Markdown flavors."
 description_zh: "把 Markdown 转成 HTML（类似 marked.js、pandoc），或为 Jekyll、Hugo 等模板系统写转换脚本；支持 CLI 与 Node.js、GFM 与 CommonMark。要把 md 渲染成 HTML 时使用。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 examples:
   - "Convert this README to HTML"
   - "Render markdown inside our Hugo theme"
 examples_zh:
   - "把这个 README 转成 HTML"
   - "在 Hugo 模板里渲染我们的 markdown"
+examples_ar:
+  - "حوّل ملف README هذا إلى HTML"
+  - "اعرض Markdown داخل قالب Hugo لدينا"
 author: GitHub
 version: 1.0.0
 tags:

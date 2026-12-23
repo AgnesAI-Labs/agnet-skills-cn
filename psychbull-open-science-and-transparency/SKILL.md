@@ -1,5 +1,6 @@
 ---
 name: "psychbull-open-science-and-transparency"
+name_ar: "العلم المفتوح والشفافية في Psychological Bulletin"
 description: >-
   Use when planning and assembling the transparency package for a Psychological Bulletin submission — protocol preregistration (PROSPERO/OSF), TOP-compliant disclosure, and depositing the database, codebook, and analysis scripts. Covers transparency requirements; it does not run the analysis.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - psychbull
   - open
@@ -17,10 +19,14 @@ examples:
   - Use psychbull open science and transparency for this task
   - Help me apply psychbull open science and transparency to my current project
 name_zh: "《Psychological Bulletin》开放科学与透明"
+description_ar: "يُستخدم عند تخطيط وتجميع حزمة الشفافية لإرسال Psychological Bulletin — التسجيل المسبق للبروتوكول (PROSPERO/OSF)، والإفصاح المتوافق مع TOP، وإيداع قاعدة البيانات وكتاب الشيفرة ونصوص التحليل. يغطي متطلبات الشفافية؛ ولا يشغّل التحليل."
 description_zh: "为《Psychological Bulletin》投稿规划和整理透明材料：方案预注册（PROSPERO/OSF）、符合 TOP 指南的披露，以及将数据库、编码手册和分析脚本存入仓库；自 2022 年 2 月 1 日起该刊要求元分析作者提供这些材料并说明预注册情况。它不运行分析。"
 examples_zh:
   - "帮我准备 Psychological Bulletin 要求的透明材料，包括 PROSPERO 预注册和数据编码手册存放"
   - "帮我检查这篇元分析的 TOP 披露是否齐全，并组织要上传的数据库和脚本"
+examples_ar:
+  - "استخدم العلم المفتوح والشفافية في Psychological Bulletin لهذه المهمة"
+  - "ساعدني في تطبيق العلم المفتوح والشفافية في Psychological Bulletin على مشروعي الحالي"
 ---
 
 # Open Science & Transparency (psychbull-open-science-and-transparency)

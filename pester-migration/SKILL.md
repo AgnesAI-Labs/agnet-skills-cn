@@ -1,17 +1,23 @@
 ---
 name: pester-migration
+name_ar: "الترحيل في Pester"
 name_zh: "Pester 大版本迁移"
+description_ar: "مهارة ترحيل Pester لترقية مجموعات اختبار PowerShell Pester عبر الإصدارات الرئيسية — v3→v4 وv4→v5 وv5→v6. تغطي نموذج Discovery/Run ذا الطورين، ونقل الإعداد إلى BeforeAll، و$PSScriptRoot مقابل $MyInvocation، وتغييرات المحاكاة (Assert-MockCalled → Should -Invoke، وإزالة fall-through)، ومعاملات Invoke-Pester → PesterConfiguration، و-ForEach/-TestCases القائمة على البيانات، والتغييرات الكاسرة في v6. استخدمه عندما يطلب المستخدم ترقية أو ترحيل أو تحديث اختبارات Pester، أو إصلاح ملفات *.Tests.ps1 التي تعطّلت بعد رفع إصدار Pester، أو تحويل صيغة Should / Invoke-Pester القديمة."
 description: "Pester migration skill for upgrading PowerShell Pester test suites across major versions — v3→v4, v4→v5, and v5→v6. Covers the Discovery/Run two-phase model, moving setup into BeforeAll, $PSScriptRoot vs $MyInvocation, mock changes (Assert-MockCalled → Should -Invoke, removed fall-through), Invoke-Pester parameters → PesterConfiguration, data-driven -ForEach/-TestCases, and the v6 breaking changes. Use when the user asks to upgrade, migrate, or modernize Pester tests, fix *.Tests.ps1 files that broke after bumping the Pester version, or convert legacy Should / Invoke-Pester syntax."
 description_zh: "把 PowerShell Pester 测试套件跨大版本升级（v3→v4→v5→v6）：Discovery/Run 两阶段、BeforeAll 化的 setup、Mock 断言变化、数据驱动测试与 v6 破坏性变更。升级 Pester 或修升版后挂掉的测试时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 examples:
   - "Upgrade our suite to Pester 5"
   - "Fix the tests broken by the v5 bump"
 examples_zh:
   - "把我们的套件升到 Pester 5"
   - "修一下升到 v5 后挂掉的测试"
+examples_ar:
+  - "رقِّ مجموعتنا إلى Pester 5"
+  - "أصلح الاختبارات التي كسرها ترقية v5"
 author: GitHub
 version: 1.0.0
 tags:

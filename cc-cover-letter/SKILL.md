@@ -1,5 +1,6 @@
 ---
 name: "cc-cover-letter"
+name_ar: "خطاب تقديم Cancer Cell"
 description: >-
   Use when drafting the cover letter (and optional presubmission inquiry) for a Cancer Cell (Cell Press) submission — framing significance, fit, novelty, and suggested/excluded reviewers. It writes the letter; it does not edit the manuscript itself.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - cc
   - cover
@@ -16,10 +18,14 @@ examples:
   - Use cc cover letter for this task
   - Help me apply cc cover letter to my current project
 name_zh: "《Cancer Cell》投稿信"
+description_ar: "تُستخدم عند صياغة خطاب التقديم (واستفسار ما قبل الإرسال الاختياري) لإرسال إلى Cancer Cell (Cell Press) — تأطير الأهمية والملاءمة والجِدة والمراجعين المقترحين/المستبعدين. يكتب الخطاب؛ ولا يحرر المخطوطة نفسها."
 description_zh: "为 Cancer Cell（Cell Press）投稿起草 cover letter 及可选的 presubmission inquiry，突出研究意义、期刊契合度、新颖性，并建议或回避审稿人、声明专投与预印本状态。"
 examples_zh:
   - "帮我写一封投 Cancer Cell 的 cover letter，突出机制和转化意义"
   - "投稿前想先发 Cell Press 的 presubmission inquiry，该怎么写？"
+examples_ar:
+  - "استخدم خطاب تقديم Cancer Cell لهذه المهمة"
+  - "ساعدني في تطبيق خطاب تقديم Cancer Cell على مشروعي الحالي"
 ---
 
 # Cover Letter & Presubmission Inquiry (cc-cover-letter)

@@ -1,5 +1,6 @@
 ---
 name: "gcb-topic-selection"
+name_ar: "اختيار الموضوع لمجلة GCB"
 description: >-
   Use when deciding whether a research idea fits Global Change Biology (GCB) and how to frame its significance. GCB wants a mechanistic link between a global-change driver and a biological response, of broad relevance across systems. Tests fit and sharpens the question; it does not generate data or guarantee acceptance.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - gcb
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use gcb topic selection for this task
   - Help me apply gcb topic selection to my current project
 name_zh: "《Global Change Biology》选题定位"
+description_ar: "يُستخدم عند قرار ما إذا كانت فكرة بحثية تناسب Global Change Biology (GCB) وكيفية تأطير أهميتها. تريد GCB رابطًا ميكانيكيًا بين عامل محرك للتغير العالمي واستجابة بيولوجية ذات صلة واسعة عبر الأنظمة. يختبر الملاءمة ويشحذ السؤال؛ ولا يولد البيانات ولا يضمن القبول."
 description_zh: "判断研究想法是否适合 Global Change Biology 并打磨其意义：该刊要求全球变化驱动与生物系统响应之间存在具有跨系统广泛相关性的机理联系，技能帮助在投入设计前检验契合度。"
 examples_zh:
   - "我的研究能讲清全球变化驱动因子和生物响应的机理联系吗，适合 GCB 吗？"
   - "想投 Global Change Biology，帮我区分它和区域性或保护实践期刊的定位"
+examples_ar:
+  - "استخدم اختيار الموضوع لمجلة GCB لهذه المهمة"
+  - "ساعدني في تطبيق اختيار الموضوع لمجلة GCB على مشروعي الحالي"
 ---
 
 # Topic Selection & Fit (gcb-topic-selection)

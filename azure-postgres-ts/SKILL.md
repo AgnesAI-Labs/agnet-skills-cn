@@ -1,17 +1,23 @@
 ---
 name: azure-postgres-ts
+name_ar: "Azure PostgreSQL مع TypeScript"
 name_zh: "Azure PostgreSQL TS"
+description_ar: "الاتصال بـ Azure Database for PostgreSQL Flexible Server من Node.js/TypeScript باستخدام حزمة pg (node-postgres). تُستخدم لاستعلامات PostgreSQL وتجميع الاتصالات والمعاملات ومصادقة Microsoft Entra ID (بدون كلمة مرور). المحفزات: «PostgreSQL»، «postgres»، «pg client»، «node-postgres»، «Azure PostgreSQL connection»، «PostgreSQL TypeScript»، «pg Pool»، «passwordless postgres»."
 description: "Connect to Azure Database for PostgreSQL Flexible Server from Node.js/TypeScript using the pg (node-postgres) package. Use for PostgreSQL queries, connection pooling, transactions, and Microsoft Entra ID (passwordless) authentication. Triggers: \"PostgreSQL\", \"postgres\", \"pg client\", \"node-postgres\", \"Azure PostgreSQL connection\", \"PostgreSQL TypeScript\", \"pg Pool\", \"passwordless postgres\"."
 description_zh: "用 node-postgres（pg）从 Node.js/TypeScript 连接 Azure Database for PostgreSQL Flexible Server：查询、连接池、事务以及 Microsoft Entra ID 免密认证。在 TS 中连 Azure PostgreSQL 时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Connect with Entra ID passwordless auth"
   - "Set up a pg Pool for our Flex Server"
 examples_zh:
   - "用 Entra ID 免密方式连 PostgreSQL"
   - "给我们的 Flex Server 配一个 pg 连接池"
+examples_ar:
+  - "الاتصال بمصادقة Entra ID بدون كلمة مرور"
+  - "إعداد pg Pool لخادم Flex Server لدينا"
 author: Microsoft
 version: 1.0.0
 tags:

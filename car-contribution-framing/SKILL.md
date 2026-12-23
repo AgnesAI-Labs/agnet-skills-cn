@@ -1,5 +1,6 @@
 ---
 name: "car-contribution-framing"
+name_ar: "تأطير مساهمة CAR"
 description: >-
   Use when turning results into an explicit contribution for a Contemporary Accounting Research (CAR) manuscript — articulating what the paper adds to accounting knowledge and to practice/standard-setting, adapted to whether the contribution is archival evidence, an experimental mechanism, or an analytical insight. Frames the contribution; it does not position the literature (car-literature-positioning).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - car
   - contribution
@@ -16,10 +18,14 @@ examples:
   - Use car contribution framing for this task
   - Help me apply car contribution framing to my current project
 name_zh: "《Contemporary Accounting Research》贡献凝练"
+description_ar: "تُستخدم عند تحويل النتائج إلى مساهمة صريحة لمخطوطة Contemporary Accounting Research (CAR) — التعبير عما يضيفه البحث إلى المعرفة المحاسبية وإلى الممارسة/وضع المعايير، مع التكيّف بحسب ما إذا كانت المساهمة دليلًا أرشيفيًا أو آلية تجريبية أو رؤية تحليلية. يؤطّر المساهمة؛ ولا يموضع الأدبيات (car-literature-positioning)."
 description_zh: "把 Contemporary Accounting Research 稿件的实证结果凝练为明确的会计知识贡献与实践/准则启示，区分档案证据、实验机制或分析洞见三种路径，并在摘要中写出关键启示。"
 examples_zh:
   - "我的 CAR 稿子结果有了但会计贡献说不清，帮我凝练 contribution"
   - "审稿人说贡献只是增量描述，帮我重写讨论和摘要启示"
+examples_ar:
+  - "استخدم تأطير مساهمة CAR لهذه المهمة"
+  - "ساعدني في تطبيق تأطير مساهمة CAR على مشروعي الحالي"
 ---
 
 # Contribution Framing (car-contribution-framing)

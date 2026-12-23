@@ -1,5 +1,6 @@
 ---
 name: "operationalizing-misp-threat-feeds"
+name_ar: "تشغيل خلاصات تهديدات MISP"
 description: >-
   Stand up MISP, enable and cache curated threat feeds (CIRCL, abuse.ch, Feodo Tracker), apply warninglists to suppress false positives, query indicators with PyMISP, and export attributes as auto-generated Suricata/Sigma/Wazuh detection rules. Use when maturing a MISP instance to actively drive detection, curating threat feeds with quality controls, or automating IOC-to-detection pipelines for the SIEM/IDS.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - operationalizing
   - misp
@@ -17,10 +19,14 @@ examples:
   - Use operationalizing misp threat feeds for this task
   - Help me apply operationalizing misp threat feeds to my current project
 name_zh: "MISP 威胁情报源运营"
+description_ar: "أنشئ MISP، وفعّل خلاصات التهديد المنسّقة وخزّنها مؤقتًا (CIRCL، abuse.ch، Feodo Tracker)، وطبّق قوائم التحذير لكبت النتائج الإيجابية الكاذبة، واستعلم عن المؤشرات باستخدام PyMISP، وصدّر السمات كقواعد كشف Suricata/Sigma/Wazuh مولّدة تلقائيًا. استخدمه عند تطوير نسخة MISP لتقود الكشف بفعالية، أو تنسيق خلاصات التهديد بضوابط جودة، أو أتمتة مسارات IOC إلى الكشف لـ SIEM/IDS."
 description_zh: "部署 MISP 并启用、缓存 CIRCL、abuse.ch、Feodo Tracker 等精选情报源，使用 warninglist 抑制误报，通过 PyMISP 查询指标，并把属性自动导出为 Suricata、Sigma、Wazuh 检测规则。"
 examples_zh:
   - "在 MISP 里启用 abuse.ch 和 Feodo Tracker 源并配置 warninglist 过滤误报"
   - "用 PyMISP 把 MISP 里的恶意域名导出成 Suricata 规则和 Sigma 规则"
+examples_ar:
+  - "استخدم تشغيل خلاصات تهديدات MISP لهذه المهمة"
+  - "ساعدني في تطبيق تشغيل خلاصات تهديدات MISP على مشروعي الحالي"
 ---
 # Operationalizing MISP Threat Feeds
 

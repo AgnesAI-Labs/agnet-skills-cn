@@ -1,5 +1,6 @@
 ---
 name: "hunting-evtx-with-chainsaw"
+name_ar: "صيد EVTX باستخدام Chainsaw"
 description: >-
   Run Chainsaw against collected Windows EVTX files to hunt with the SigmaHQ rule corpus, built-in detection rules, and high-speed keyword/regex search, plus analyze shimcache, SRUM, and event-log gaps, outputting colorized tables, CSV, or JSON. Use during first-response triage for offline, SIEM-free detection over Windows event logs, or to quickly confirm a hunt hypothesis and produce reporting output.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - evtx
   - chainsaw
@@ -15,10 +17,14 @@ examples:
   - Use hunting evtx with chainsaw for this task
   - Help me apply hunting evtx with chainsaw to my current project
 name_zh: "Chainsaw EVTX 威胁狩猎"
+description_ar: "شغّل Chainsaw على ملفات Windows EVTX المُجمّعة للصيد بمجموعة قواعد SigmaHQ وقواعد الكشف المدمجة والبحث السريع بالكلمات المفتاحية/التعبيرات النمطية، مع تحليل shimcache وSRUM وفجوات سجل الأحداث، وإخراج جداول ملوّنة أو CSV أو JSON. استخدمه أثناء فرز الاستجابة الأولى للكشف دون اتصال وبلا SIEM على سجلات أحداث Windows، أو للتأكد سريعًا من فرضية صيد وإنتاج مخرجات تقارير."
 description_zh: "用 Chainsaw 对收集到的 Windows EVTX 日志使用 SigmaHQ 规则库、内置检测规则和高速关键词/正则搜索进行狩猎，并分析 shimcache、SRUM 数据库和事件日志缺口，输出彩色表格、CSV 或 JSON。"
 examples_zh:
   - "用 Chainsaw 的 sigma 规则跑一遍这批 EVTX，输出高风险事件到 JSON"
   - "用 Chainsaw 的 hunt 命令做关键词搜索，并顺便分析一下 SRUM 和 shimcache"
+examples_ar:
+  - "استخدم صيد EVTX باستخدام Chainsaw لهذه المهمة"
+  - "ساعدني في تطبيق صيد EVTX باستخدام Chainsaw على مشروعي الحالي"
 ---
 # Hunting EVTX with Chainsaw
 

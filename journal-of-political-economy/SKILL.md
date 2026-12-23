@@ -1,5 +1,6 @@
 ---
 name: "journal-of-political-economy"
+name_ar: "دليل التقديم إلى مجلة الاقتصاد السياسي (JPE)"
 description: >-
   Use when targeting Journal of Political Economy (JPE) or deciding whether an economics manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - political
@@ -16,10 +18,14 @@ examples:
   - Use journal of political economy for this task
   - Help me apply journal of political economy to my current project
 name_zh: "《Journal of Political Economy》期刊匹配"
+description_ar: "استخدم هذه المهارة عند استهداف مجلة الاقتصاد السياسي (JPE) أو عند تحديد ما إذا كانت مخطوطة في الاقتصاد تناسب هذه المجلة. تضمّن ملاءمة المجلة، وصياغة الإطار، ومعيار المنهج والأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، ومبادئ الرفض المكتبي."
 description_zh: "评估经济学稿件能否达到芝加哥编辑的 Journal of Political Economy 一般兴趣顶刊标准，重视价格理论传统、激励与均衡的经济逻辑，无论理论还是实证都需以清晰经济学框架回应广泛读者，并附投稿前检查。"
 examples_zh:
   - "这篇激励机制的实证稿能投 Journal of Political Economy 吗？"
   - "投 JPE 前检查是否用清晰的经济学逻辑回应广泛读者"
+examples_ar:
+  - "استخدم دليل التقديم إلى مجلة الاقتصاد السياسي (JPE) لهذه المهمة"
+  - "ساعدني في تطبيق دليل التقديم إلى مجلة الاقتصاد السياسي (JPE) على مشروعي الحالي"
 ---
 
 # Journal of Political Economy (journal-of-political-economy)

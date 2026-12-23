@@ -1,5 +1,6 @@
 ---
 name: "conext-camera-ready"
+name_ar: "نسخة CoNEXT النهائية"
 description: >-
   Use when preparing the camera-ready of an accepted ACM CoNEXT paper for its assigned PACMNET issue — systematically de-anonymizing, completing PACMNET journal metadata and ACM rights/CCS/keywords, permanentizing artifact and DOI links, applying any shepherd-required changes, and passing ACM production checks.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - conext
   - camera
@@ -16,10 +18,14 @@ examples:
   - Use conext camera ready for this task
   - Help me apply conext camera ready to my current project
 name_zh: "ACM CoNEXT 最终版准备"
+description_ar: "استخدمه عند تجهيز النسخة النهائية لورقة ACM CoNEXT المقبولة لعدد PACMNET المخصص لها — إلغاء الإخفاء بشكل منهجي، واستكمال بيانات مجلة PACMNET وحقوق ACM/CCS/الكلمات المفتاحية، وتوطين روابط المخرجات وDOI بشكل دائم، وتطبيق أي تغييرات يطلبها الراعي، واجتياز فحوصات إنتاج ACM."
 description_zh: "为录用的 ACM CoNEXT 论文准备发往 PACMNET 期次的 camera-ready：系统解除匿名、补全 PACMNET 期刊元数据与 ACM 版权/CCS/关键词，固化 artifact 与 DOI 链接，落实 shepherd 要求的修改并通过 ACM 制作检查。"
 examples_zh:
   - "CoNEXT 录用后要交 camera-ready，帮我逐项去匿名化"
   - "帮我把 CoNEXT 论文的 PACMNET 元数据和 ACM 版权字段补全"
+examples_ar:
+  - "استخدم نسخة CoNEXT النهائية لهذه المهمة"
+  - "ساعدني في تطبيق نسخة CoNEXT النهائية على مشروعي الحالي"
 ---
 
 # CoNEXT Camera-Ready

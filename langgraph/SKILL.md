@@ -1,5 +1,6 @@
 ---
 name: langgraph
+name_ar: "LangGraph"
 description: >-
   Build stateful, multi-step AI agents and workflows with LangGraph. Use when a
   user asks to create AI agents with complex logic, build multi-agent systems,
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - langgraph
   - agents
@@ -23,11 +25,15 @@ examples:
   - Use langgraph for this task
   - Help me apply langgraph to my current project
 name_zh: "LangGraph 智能体编排"
+description_ar: "ابنِ وكلاء وسير عمل ذكاء اصطناعي متعددة الخطوات وذات حالة باستخدام LangGraph. استخدم هذه المهارة عند طلب إنشاء وكلاء AI بمنطق معقد، أو بناء أنظمة متعددة الوكلاء، أو تنفيذ سير عمل بتدخل بشري (human-in-the-loop)، أو إنشاء آلات حالة لـ LLM، أو بناء RAG وكيلي، أو تنفيذ وكلاء يستدعون الأدوات بمنطق تشعّبي، أو إنشاء وكلاء تخطيط، أو أنماط supervisor/worker، أو تنسيق خطوط أنابيب AI متعددة الخطوات مع دورات واستمرارية وبثّ."
 description_zh: >-
   使用 LangGraph 构建有状态、多步骤的 AI 智能体和工作流，支持循环、分支、持久化、人工介入、多智能体协作和流式输出，适合复杂代理式应用。
 examples_zh:
   - "用 LangGraph 做一个带人工审批环节的多智能体研究流程"
   - "实现一个支持循环重试和状态持久化的工具调用智能体"
+examples_ar:
+  - "استخدم LangGraph لهذه المهمة"
+  - "ساعدني في تطبيق LangGraph على مشروعي الحالي"
 ---
 
 # LangGraph

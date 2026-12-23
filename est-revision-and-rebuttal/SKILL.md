@@ -1,5 +1,6 @@
 ---
 name: "est-revision-and-rebuttal"
+name_ar: "المراجعة والرد في ES&T"
 description: >-
   Use when writing the response to an Environmental Science & Technology (ES&T) revision decision. ES&T decisions are editor-led on the back of typically three expert reviews, so the response must convert each reviewer with evidence and QA/QC while keeping the editor confident. It structures the response letter and revision; it does not fabricate new results.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - est
   - revision
@@ -16,10 +18,14 @@ examples:
   - Use est revision and rebuttal for this task
   - Help me apply est revision and rebuttal to my current project
 name_zh: "《Environmental Science & Technology》审稿回复"
+description_ar: "استخدمه عند كتابة الرد على قرار مراجعة في Environmental Science & Technology (ES&T). قرارات ES&T بقيادة المحرر استنادًا عادةً إلى ثلاث مراجعات خبيرة، لذا يجب أن يحوّل الرد كل مراجع بالأدلة وضبط الجودة/ضمان الجودة مع إبقاء المحرر واثقًا. يهيكل رسالة الرد والمراجعة؛ ولا يلفّق نتائج جديدة."
 description_zh: "针对 ES&T 的修改决定撰写回复信并规划修订，逐条回应三位外审常提的 QA/QC、质量平衡、对照实验和环境意义问题，以证据让审稿人和编辑信服。"
 examples_zh:
   - "收到 ES&T 大修意见，帮我列一份逐条回复信的框架"
   - "审稿人要求补做 QA/QC 和空白对照，回复信里怎么说明？"
+examples_ar:
+  - "استخدم المراجعة والرد في ES&T لهذه المهمة"
+  - "ساعدني في تطبيق المراجعة والرد في ES&T على مشروعي الحالي"
 ---
 
 # Revision & Rebuttal (est-revision-and-rebuttal)

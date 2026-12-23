@@ -1,5 +1,6 @@
 ---
 name: nft-standards
+name_ar: "معايير NFT"
 description: >-
   Implement NFT standards (ERC-721, ERC-1155) with proper metadata handling,
   minting strategies, and marketplace integration. Use when creating NFT
@@ -10,6 +11,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - nft
   - standards
@@ -17,11 +19,15 @@ examples:
   - Use nft standards for this task
   - Help me apply nft standards to my current project
 name_zh: "NFT 合约标准"
+description_ar: "نفّذ معايير NFT (ERC-721، ERC-1155) بمعالجة صحيحة للبيانات الوصفية واستراتيجيات السك وتكامل الأسواق. استخدمه عند إنشاء عقود NFT، أو بناء أسواق NFT، أو تنفيذ أنظمة أصول رقمية."
 description_zh: >-
   实现 ERC-721 与 ERC-1155 标准，涵盖链上和 IPFS 链下元数据、铸造策略、市场集成、EIP-2981 版税和灵魂绑定等扩展模式。
 examples_zh:
   - "帮我写一个符合 ERC-721 的 NFT 合约，元数据存到 IPFS 并支持 EIP-2981 版税"
   - "设计一个 ERC-1155 游戏道具合约，支持批量铸造和可交易与不可交易道具"
+examples_ar:
+  - "استخدم معايير NFT لهذه المهمة"
+  - "ساعدني في تطبيق معايير NFT على مشروعي الحالي"
 ---
 
 # NFT Standards

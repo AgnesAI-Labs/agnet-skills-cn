@@ -1,5 +1,6 @@
 ---
 name: "jedpsych-literature-positioning"
+name_ar: "تحديد الموقع في الأدبيات — JEP"
 description: >-
   Use when positioning a Journal of Educational Psychology manuscript against the educational-psychology literature. JEP gives more room than a short-report journal (up to ~12,000 words), but the contribution must still be stated as a precise advance over the closest prior learning/instruction work, not a survey. Stakes the contribution; it does not write the literature review.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jedpsych
   - literature
@@ -16,10 +18,14 @@ examples:
   - Use jedpsych literature positioning for this task
   - Help me apply jedpsych literature positioning to my current project
 name_zh: "《Journal of Educational Psychology》文献定位"
+description_ar: "استخدمها عند تحديد موقع مخطوطة Journal of Educational Psychology مقابل أدبيات علم النفس التربوي. تمنح JEP مساحة أكبر من مجلة التقارير القصيرة (حتى ~12,000 كلمة)، لكن المساهمة يجب أن تُصاغ تقدمًا دقيقًا عن أقرب عمل سابق في التعلم/التعليم، لا مسحًا. تثبت المساهمة؛ ولا تكتب مراجعة الأدبيات."
 description_zh: "理清《Journal of Educational Psychology》稿件在学习与教学领域的开放问题、最接近的先前研究和本研究的确切推进，避免把引言写成文献综述，让领域专家一眼看出贡献。"
 examples_zh:
   - "审稿意见说我的研究只是增量贡献，帮我重新定位教育心理学杂志稿件的贡献"
   - "引言背景写得太长，帮我按教育心理学杂志的要求收束成清晰的问题与推进"
+examples_ar:
+  - "استخدم تحديد الموقع في الأدبيات — JEP لهذه المهمة"
+  - "ساعدني في تطبيق تحديد الموقع في الأدبيات — JEP على مشروعي الحالي"
 ---
 
 # Literature Positioning (jedpsych-literature-positioning)

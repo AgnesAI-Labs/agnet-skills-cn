@@ -1,17 +1,23 @@
 ---
 name: eval-harness
+name_ar: "إطار التقييم"
 name_zh: "Claude 评估框架"
+description_ar: "إطار تقييم رسمي لجلسات Claude Code يطبّق مبادئ التطوير المدفوع بالتقييم (EDD). يُستخدم عندما يحتاج سير عمل في Claude Code إلى تقييم رسمي قبل الوثوق به أو تغييره."
 description: Formal evaluation framework for Claude Code sessions implementing eval-driven development (EDD) principles. Use when a Claude Code workflow needs a formal eval before it is trusted or changed.
 description_zh: "面向 Claude Code 会话的正式评估框架，实现评估驱动开发（EDD）原则：工作流被信任或被改动之前先建立正式评估。给 AI 工作流加评估基线时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 examples:
   - "Build an eval harness for this workflow"
   - "Evaluate the agent before we change it"
 examples_zh:
   - "给这个工作流搭评估框架"
   - "改之前先给智能体做一次评估"
+examples_ar:
+  - "ابنِ إطار تقييم لسير العمل هذا"
+  - "قيّم الوكيل قبل أن نغيّره"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

@@ -1,5 +1,6 @@
 ---
 name: "jle-theory-model"
+name_ar: "النظرية والنموذج — JLE"
 description: >-
   Use when a The Journal of Law and Economics (JLE) manuscript needs a model of the legal rule — deterrence, liability, contracting, or regulation — to interpret estimates, generate testable predictions, or carry a theory contribution in the Chicago price-theory tradition. Calibrates how much theory belongs and where; it does not design the identification (jle-identification).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jle
   - theory
@@ -16,10 +18,14 @@ examples:
   - Use jle theory model for this task
   - Help me apply jle theory model to my current project
 name_zh: "《The Journal of Law and Economics》理论模型"
+description_ar: "استخدمها عندما تحتاج مخطوطة The Journal of Law and Economics (JLE) إلى نموذج للقاعدة القانونية — الردع، أو المسؤولية، أو التعاقد، أو التنظيم — لتفسير التقديرات، أو توليد تنبؤات قابلة للاختبار، أو حمل مساهمة نظرية في تقليد نظرية الأسعار في Chicago. تعاير مقدار النظرية وموضعها؛ ولا تصمم التحديد (jle-identification)."
 description_zh: "构建 JLE 稿件的法律规则模型：威慑、责任、契约或监管，用来解释估计结果、生成可检验预测，或在芝加哥价格理论传统下完成理论贡献。"
 examples_zh:
   - "审稿人问这个法律效应的经济机制是什么，帮我建一个 JLE 的威慑模型"
   - "帮我判断这篇 JLE 稿件需要多少理论模型，以及怎样用它推导比较静态"
+examples_ar:
+  - "استخدم النظرية والنموذج — JLE لهذه المهمة"
+  - "ساعدني في تطبيق النظرية والنموذج — JLE على مشروعي الحالي"
 ---
 
 # Theory & Model of the Legal Rule (jle-theory-model)

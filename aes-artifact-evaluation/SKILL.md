@@ -1,5 +1,6 @@
 ---
 name: "aes-artifact-evaluation"
+name_ar: "تقييم مخرجات AES"
 description: >-
   当你为《电子学报》(Acta Electronica Sinica, AES) 投稿准备代码、数据与硬件设计等研究制品(artifact)的可用性说明时使用。中文学报暂无独立的 artifact evaluation 徽章委员会，本技能说明本刊现状、如何自愿开放代码/数据以增强稿件可信度、如何在正文与附录中规范披露制品、如何在双盲阶段匿名托管仓库、以及电子/信号处理类工作(算法、电路、FPGA、数据集)的制品打包要点。帮助作者在没有强制徽章的前提下最大化《电子学报》稿件的可复现说服力。
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - aes
   - artifact
@@ -16,10 +18,14 @@ examples:
   - Use aes artifact evaluation for this task
   - Help me apply aes artifact evaluation to my current project
 name_zh: "《电子学报》研究制品"
+description_ar: "يُستخدم عند إعداد بيان توفر المخرجات البحثية (الشيفرة والبيانات وتصميم العتاد) لتقديم إلى Acta Electronica Sinica (AES). لا توجد للمجلة الصينية حاليًا لجنة مستقلة لشارات تقييم المخرجات (artifact evaluation)؛ توضح هذه المهارة وضع المجلة الحالي، وكيفية فتح الشيفرة/البيانات طوعًا لتعزيز مصداقية المخطوطة، وكيفية الكشف المنظم عن المخرجات في المتن والملحق، وكيفية استضافة المستودعات بشكل مجهول في مرحلة الإخفاء المزدوج، ونقاط تغليف المخرجات لأعمال الإلكترونيات/معالجة الإشارات (خوارزميات، دوائر، FPGA، مجموعات بيانات). تساعد المؤلفين على تعظيم الإقناع بقابلية التكرار لمخطوطات Acta Electronica Sinica دون شارات إلزامية."
 description_zh: "《电子学报》目前没有强制性的研究制品评审徽章，本技能说明如何自愿开放算法代码、数据集、仿真工程、FPGA/HDL 硬件设计等制品，并在正文、附录和双盲阶段规范披露与匿名托管，提升稿件可信度。"
 examples_zh:
   - "投《电子学报》想公开 FPGA 代码和数据集，正文和附录该怎么披露？"
   - "双盲评审期间要匿名托管 GitHub 仓库，怎么处理才不会暴露作者身份？"
+examples_ar:
+  - "استخدم تقييم مخرجات AES لهذه المهمة"
+  - "ساعدني في تطبيق تقييم مخرجات AES على مشروعي الحالي"
 ---
 
 # 《电子学报》研究制品与代码/数据可用性

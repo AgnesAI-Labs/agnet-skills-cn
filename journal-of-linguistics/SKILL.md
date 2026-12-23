@@ -1,5 +1,6 @@
 ---
 name: "journal-of-linguistics"
+name_ar: "دليل التقديم إلى مجلة اللسانيات"
 description: >-
   Use when targeting Journal of Linguistics (Cambridge University Press, for the Linguistics Association of Great Britain) or deciding whether a general theoretical-linguistics manuscript fits this framework-neutral venue. Encodes the journal's broad fit, the argument-and-data bar, framework-neutrality, house style, glossing and double-blind norms, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - linguistics
@@ -15,10 +17,14 @@ examples:
   - Use journal of linguistics for this task
   - Help me apply journal of linguistics to my current project
 name_zh: "《Journal of Linguistics》期刊匹配"
+description_ar: "استخدم هذه المهارة عند استهداف مجلة اللسانيات (Cambridge University Press، لصالح جمعية اللسانيات البريطانية) أو عند تحديد ما إذا كانت مخطوطة عامة في اللسانيات النظرية تناسب هذه المجلة المحايدة تجاه الأطر النظرية. تضمّن اتساع ملاءمة المجلة، ومعيار الحجة والبيانات، والحياد تجاه الأطر، وأسلوب المجلة، وقواعد الشرح اللغوي والتحكيم المزدوج المجهول، وإعادة التحقق الرسمي من التقديم، ومبادئ الرفض المكتبي."
 description_zh: "评估普通理论语言学稿件是否适合投 Cambridge 出版的 Journal of Linguistics，该刊刻意保持框架中立，覆盖音系、形态、句法、语义、语用与历史语言学，要求以清晰论证和扎实语料呈现跨学派可理解的理论贡献，并核对行间注释与双盲规范。"
 examples_zh:
   - "这篇框架中立的句法分析稿能投 Journal of Linguistics 吗？"
   - "按该刊的双盲和行间注释规范检查我的语言学稿件"
+examples_ar:
+  - "استخدم دليل التقديم إلى مجلة اللسانيات لهذه المهمة"
+  - "ساعدني في تطبيق دليل التقديم إلى مجلة اللسانيات على مشروعي الحالي"
 ---
 
 # Journal of Linguistics (journal-of-linguistics)

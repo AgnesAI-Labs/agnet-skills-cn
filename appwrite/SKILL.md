@@ -1,5 +1,6 @@
 ---
 name: appwrite
+name_ar: "Appwrite"
 description: >-
   Build backends with Appwrite — open-source Backend-as-a-Service. Use when a
   user asks to set up user authentication, manage a database without writing
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
+category_name_ar: "إنشاء المحتوى"
 tags:
   - appwrite
   - backend
@@ -23,11 +25,15 @@ examples:
   - Use appwrite for this task
   - Help me apply appwrite to my current project
 name_zh: "Appwrite 后端服务"
+description_ar: "ابنِ الخلفيات بـ Appwrite — Backend-as-a-Service مفتوحة المصدر. يُستخدم عندما يطلب المستخدم إعداد مصادقة المستخدمين أو إدارة قاعدة بيانات دون كتابة كود خلفي أو التعامل مع تخزين الملفات والرفع أو إضافة اشتراكات فورية أو إعداد الدوال السحابية أو بناء خلفية تطبيق محمول أو ويب أو استبدال Firebase ببديل مفتوح المصدر أو استضافة منصة BaaS ذاتيًا. يغطي المصادقة وقواعد البيانات والتخزين والدوال والفوري وتكامل SDK للويب والمحمول والخادم."
 description_zh: >-
   使用开源 Backend-as-a-Service 平台 Appwrite 搭建应用后端，涵盖自托管部署、用户认证、数据库操作、文件存储、云函数和实时订阅，可作为 Firebase 的开源替代。
 examples_zh:
   - "帮我用 Appwrite 给这个移动应用配置用户注册登录和头像上传"
   - "我想把项目的 Firebase 认证和数据库换成自托管的 Appwrite"
+examples_ar:
+  - "استخدم Appwrite لهذه المهمة"
+  - "ساعدني في تطبيق Appwrite على مشروعي الحالي"
 ---
 
 # Appwrite

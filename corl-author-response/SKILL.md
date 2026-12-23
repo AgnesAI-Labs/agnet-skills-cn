@@ -1,5 +1,6 @@
 ---
 name: "corl-author-response"
+name_ar: "رد مؤلفي CoRL"
 description: >-
   Use when drafting the CoRL rebuttal — a single-page PDF due days after reviews are released, aimed at reviewers, the Area Chair, and the discussion window that follows. Covers triage against the first-round gate, one-page layout economy, presenting new numbers compactly, and tone for an exchange that becomes public on acceptance.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - corl
   - author
@@ -16,10 +18,14 @@ examples:
   - Use corl author response for this task
   - Help me apply corl author response to my current project
 name_zh: "CoRL 作者答复"
+description_ar: "استخدمه عند صياغة رد CoRL — PDF من صفحة واحدة مستحق بعد أيام من إصدار المراجعات، موجه للمراجعين وقائد الجلسة ونافذة النقاش التالية. يغطي الفرز مقابل بوابة الجولة الأولى، واقتصاد تخطيط الصفحة الواحدة، وعرض الأرقام الجديدة بشكل مضغوط، والنبرة لتبادل يصبح عاماً عند القبول."
 description_zh: "起草 CoRL rebuttal——审稿意见公布后数日内提交的单页 PDF，面向审稿人、领域主席和随后讨论窗口，涵盖按首轮门槛做分诊、一页版面取舍、紧凑呈现新数字以及录用后公开讨论的措辞。"
 examples_zh:
   - "CoRL 审稿意见出来了，帮我规划一页 PDF rebuttal 的内容取舍"
   - "帮我把新补的实验结果压缩进 CoRL 的一页 rebuttal 模板"
+examples_ar:
+  - "استخدم رد مؤلفي CoRL لهذه المهمة"
+  - "ساعدني في تطبيق رد مؤلفي CoRL على مشروعي الحالي"
 ---
 
 # CoRL Author Response

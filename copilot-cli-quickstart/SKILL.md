@@ -1,17 +1,23 @@
 ---
 name: copilot-cli-quickstart
+name_ar: "بدء استخدام Copilot CLI"
 name_zh: "Copilot CLI 入门"
+description_ar: "استخدم هذه المهارة عندما يريد أحد تعلم GitHub Copilot CLI من الصفر. تقدم دروساً تفاعلية خطوة بخطوة بمسارين منفصلين للمطورين وغير المطورين، بالإضافة إلى أسئلة وأجوبة عند الطلب. فقط قل «ابدأ الدرس» أو اطرح سؤالاً! ملاحظة: تستهدف هذه المهارة GitHub Copilot CLI تحديداً وتستخدم أدوات خاصة بـ CLI ‏(ask_user، sql، fetch_copilot_cli_documentation)."
 description: "Use this skill when someone wants to learn GitHub Copilot CLI from scratch. Offers interactive step-by-step tutorials with separate Developer and Non-Developer tracks, plus on-demand Q&A. Just say \"start tutorial\" or ask a question! Note: This skill targets GitHub Copilot CLI specifically and uses CLI-specific tools (ask_user, sql, fetch_copilot_cli_documentation)."
 description_zh: "从零学习 GitHub Copilot CLI 的交互式教程：开发者与非开发者两条路线、按需问答，说 start tutorial 即开始。想快速上手 Copilot CLI 时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 examples:
   - "Start the Copilot CLI tutorial"
   - "Teach me the basics as a beginner"
 examples_zh:
   - "开始 Copilot CLI 教程"
   - "零基础教我用 Copilot CLI"
+examples_ar:
+  - "ابدأ درس Copilot CLI"
+  - "علّمني الأساسيات كمبتدئ"
 author: GitHub
 version: 1.0.0
 tags:

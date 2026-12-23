@@ -1,17 +1,23 @@
 ---
 name: continuous-learning-v2
+name_ar: "التعلم المستمر v2"
 name_zh: "持续学习 v2"
+description_ar: "نظام تعلم قائم على الغرائز يراقب الجلسات عبر الخطافات، وينشئ غرائز ذرية بدرجة ثقة، ويطوّرها إلى مهارات/أوامر/وكلاء. يضيف v2.1 غرائز بنطاق المشروع لمنع التلوث بين المشاريع."
 description: Sistema de aprendizaje basado en instintos que observa sesiones mediante hooks, crea instintos atómicos con puntuación de confianza y los evoluciona en skills/comandos/agentes. v2.1 agrega instintos con alcance de proyecto para prevenir contaminación entre proyectos.
 description_zh: "基于直觉（instinct）的持续学习系统：通过 hooks 观察会话，创建带置信度评分的原子直觉，并逐步演化为技能/命令/智能体；v2.1 加入项目级作用域防止跨项目污染。想让会话经验沉淀为可复用知识时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Extract instincts from this session"
   - "Turn my repeated fixes into a skill"
 examples_zh:
   - "从这次会话里提炼直觉"
   - "把我反复做的修复固化成技能"
+examples_ar:
+  - "استخرج الغرائز من هذه الجلسة"
+  - "حوّل إصلاحاتي المتكررة إلى مهارة"
 author: Affaan Mustafa
 version: 2.1.0
 tags:

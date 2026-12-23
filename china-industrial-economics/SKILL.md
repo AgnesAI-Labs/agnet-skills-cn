@@ -1,5 +1,6 @@
 ---
 name: "china-industrial-economics"
+name_ar: "الاقتصاد الصناعي الصيني (中国工业经济)"
 description: >-
   Use when targeting 《中国工业经济》(China Industrial Economics) — a top journal for industrial organization, firm behavior, regional/innovation/digital economy with empirical rigor and strong policy relevance. Apply when a paper needs exhaustive robustness, clean China-policy quasi-experiments, mechanism + heterogeneity, and actionable industrial-policy implications. Famous for methodological rigor norms.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - china
   - industrial
@@ -16,10 +18,14 @@ examples:
   - Use china industrial economics for this task
   - Help me apply china industrial economics to my current project
 name_zh: "《中国工业经济》期刊定位"
+description_ar: "تُستخدم عند استهداف 《中国工业经济》(China Industrial Economics) — مجلة رائدة في التنظيم الصناعي وسلوك الشركات والاقتصاد الإقليمي/الابتكاري/الرقمي بصرامة تجريبية وصلة سياسية قوية. تُستخدم عندما يحتاج البحث إلى متانة شاملة، وتجارب شبه تجريبية نظيفة لسياسات الصين، وآلية + عدم تجانس، وآثار سياسة صناعية قابلة للتنفيذ. مشهورة بأعراف الصرامة المنهجية."
 description_zh: "判断稿件是否适合《中国工业经济》：这家覆盖产业组织、企业行为与区域创新数字经济的顶刊以规范实证著称，要求干净的中国政策准实验、做满的稳健性、机制与异质性以及可落地的产业政策含义，并提供投稿复核与桌拒判据。"
 examples_zh:
   - "我的产业政策实证稿够不够《中国工业经济》的实证工程化标准？"
   - "这篇稿子偏理论，帮我判断是该投《中国工业经济》还是《经济研究》"
+examples_ar:
+  - "استخدم الاقتصاد الصناعي الصيني (中国工业经济) لهذه المهمة"
+  - "ساعدني في تطبيق الاقتصاد الصناعي الصيني (中国工业经济) على مشروعي الحالي"
 ---
 
 # 《中国工业经济》投稿（china-industrial-economics）

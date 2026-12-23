@@ -1,5 +1,6 @@
 ---
 name: "isr-submission"
+name_ar: "التقديم إلى ISR"
 description: >-
   Use when running the final pre-submission preflight for an Information Systems Research (ISR) manuscript — INFORMS ScholarOne portal, double-anonymization, the 32/38-page cap and formatting, the mandatory ~500-word contribution statement, and the required editor/reviewer nominations in the cover letter. Checks readiness to submit; it does not handle the post-decision response (isr-rebuttal).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - isr
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use isr submission for this task
   - Help me apply isr submission to my current project
 name_zh: "《Information Systems Research》投稿检查"
+description_ar: "يُستخدم عند إجراء الفحص النهائي قبل تقديم مخطوطة Information Systems Research (ISR) — بوابة INFORMS ScholarOne، والتعمية المزدوجة، وسقف 32/38 صفحة والتنسيق، وبيان المساهمة الإلزامي (~500 كلمة)، وترشيحات المحرر/المراجعين المطلوبة في الخطاب. يفحص جاهزية التقديم؛ ولا يتعامل مع الردّ بعد القرار (isr-rebuttal)."
 description_zh: "在投 ISR 前做最后一轮提交预检：核对 INFORMS ScholarOne 系统、双匿名处理、32 页正文与 38 页总篇幅上限及格式、投稿信里必需的约 500 词贡献陈述，以及编辑和审稿人提名信息。"
 examples_zh:
   - "这周就要交 ISR 了，帮我检查 ScholarOne 上传文件和匿名是否都到位"
   - "ISR 投稿信除了贡献陈述还要写审稿人提名吗？帮我核对要求"
+examples_ar:
+  - "استخدم التقديم إلى ISR لهذه المهمة"
+  - "ساعدني في تطبيق التقديم إلى ISR على مشروعي الحالي"
 ---
 
 # Pre-Submission Preflight (isr-submission)

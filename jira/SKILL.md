@@ -1,5 +1,6 @@
 ---
 name: jira
+name_ar: "Jira"
 description: >-
   Manage projects, issues, and workflows with Jira Cloud. Use when a user asks
   to set up Jira projects, create and manage issues, configure workflows, build
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
+category_name_ar: "إنتاجية المكتب"
 tags:
   - jira
   - atlassian
@@ -24,11 +26,15 @@ examples:
   - Use jira for this task
   - Help me apply jira to my current project
 name_zh: "Jira Cloud 项目管理"
+description_ar: "أدر المشاريع والقضايا وسير العمل باستخدام Jira Cloud. استخدمها عندما يطلب المستخدم إعداد مشاريع Jira، أو إنشاء القضايا وإدارتها، أو ضبط سير العمل، أو بناء تكاملات Jira، أو أتمتة انتقالات القضايا، أو إعداد اللوحات (Scrum/Kanban)، أو إدارة السبرنتات، أو استخدام Jira REST API v3، أو إنشاء webhooks، أو بناء استعلامات JQL مخصصة، أو ضبط الأذونات والمخططات، أو إعداد قواعد الأتمتة، أو دمج Jira مع خطوط أنابيب CI/CD. تغطي إدارة المشاريع، وتتبّع القضايا، واللوحات الرشيقة، وأتمتة API، وتطبيقات Atlassian Connect/Forge."
 description_zh: >-
   使用 Jira Cloud 管理项目、事务和工作流，支持 REST API v3 自动化、JQL 查询、Scrum 与看板、冲刺、Webhook 及 Forge 应用开发。
 examples_zh:
   - "帮我用 Jira API 创建一个新的 Scrum 项目并配置两周冲刺"
   - "生成一份本周长期未更新事务的周报"
+examples_ar:
+  - "استخدم Jira لهذه المهمة"
+  - "ساعدني في تطبيق Jira على مشروعي الحالي"
 ---
 
 # Jira

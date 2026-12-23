@@ -1,17 +1,23 @@
 ---
 name: laravel-security
+name_ar: "أمان Laravel"
 name_zh: "Laravel 安全加固"
+description_ar: "أفضل ممارسات الأمان في Laravel للمصادقة/التفويض والتحقق وCSRF والتعيين الجماعي ورفع الملفات والأسرار وتحديد المعدل والنشر الآمن."
 description: Buenas prácticas de seguridad en Laravel para autenticación/autorización, validación, CSRF, asignación masiva, subida de archivos, secretos, limitación de velocidad y despliegue seguro.
 description_zh: "Laravel 安全最佳实践：认证授权、验证、CSRF、批量赋值、文件上传、密钥管理、限流与安全部署。给 Laravel 应用做安全时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Harden our Laravel auth configuration"
   - "Review file upload security"
 examples_zh:
   - "加固一下我们的 Laravel 认证配置"
   - "检查一下文件上传的安全性"
+examples_ar:
+  - "حصّن إعداد المصادقة في Laravel"
+  - "راجع أمان رفع الملفات"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

@@ -1,5 +1,6 @@
 ---
 name: "building-attack-pattern-library-from-cti-reports"
+name_ar: "مكتبة أنماط الهجوم من تقارير CTI"
 description: >-
   Parse cyber threat intelligence reports (Mandiant, CrowdStrike, Talos, Microsoft) with stix2, mitreattack-python, and spaCy to extract adversary behaviors, map them to MITRE ATT&CK technique IDs, and build a searchable STIX 2.1 attack-pattern library with detection templates. Use when cataloging attack patterns from CTI reports for threat-informed detection engineering, or generating Sigma/YARA templates from documented behaviors.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - attack
   - pattern
@@ -18,10 +20,14 @@ examples:
   - Use building attack pattern library from cti reports for this task
   - Help me apply building attack pattern library from cti reports to my current project
 name_zh: "CTI 报告攻击模式库构建"
+description_ar: "يحلل تقارير استخبارات التهديد الإلكتروني (Mandiant، CrowdStrike، Talos، Microsoft) باستخدام stix2 وmitreattack-python وspaCy لاستخراج سلوكيات الخصم، وربطها بمعرفات تقنيات MITRE ATT&CK، وبناء مكتبة أنماط هجوم قابلة للبحث بصيغة STIX 2.1 مع قوالب كشف. تُستخدم عند فهرسة أنماط الهجوم من تقارير CTI لهندسة الكشف المستندة إلى التهديد، أو توليد قوالب Sigma/YARA من السلوكيات الموثقة."
 description_zh: "用 stix2、mitreattack-python 和 spaCy 解析 Mandiant、CrowdStrike、Talos、Microsoft 等厂商的威胁情报报告，抽取对手行为并映射到 MITRE ATT&CK 技术 ID，构建可检索的 STIX 2.1 攻击模式库并生成 Sigma/YARA 检测模板。"
 examples_zh:
   - "解析这份 Mandiant 报告，把里面描述的 TTP 抽取出来映射成 ATT&CK 技术 ID"
   - "把这些 CTI 报告整理成 STIX 2.1 攻击模式库，并按技术生成 Sigma 规则模板"
+examples_ar:
+  - "استخدم مكتبة أنماط الهجوم من تقارير CTI لهذه المهمة"
+  - "ساعدني في تطبيق مكتبة أنماط الهجوم من تقارير CTI على مشروعي الحالي"
 ---
 # Building Attack Pattern Library from CTI Reports
 

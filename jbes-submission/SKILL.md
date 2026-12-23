@@ -1,5 +1,6 @@
 ---
 name: "jbes-submission"
+name_ar: "التقديم — JBES"
 description: >-
   Use when running the final pre-submission preflight for the Journal of Business & Economic Statistics (JBES) — files, the data-and-code supplement, declarations, and the cover letter for a multi-Co-Editor methods journal. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jbes
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use jbes submission for this task
   - Help me apply jbes submission to my current project
 name_zh: "《Journal of Business & Economic Statistics》投稿检查"
+description_ar: "استخدمها عند إجراء الفحص النهائي قبل التقديم إلى Journal of Business & Economic Statistics (JBES) — الملفات، وملحق البيانات والكود، والإقرارات، وخطاب التغطية لمجلة طرق متعددة المحررين المشاركين. فحوصات نهائية؛ ولا تصوغ المحتوى."
 description_zh: "执行《Journal of Business & Economic Statistics》（JBES）投前最终检查：文件清单、数据与代码补充材料、各类声明，以及面向多位副主编方法期刊的投稿信。"
 examples_zh:
   - "明天要投 JBES，帮我检查文件、数据代码补充材料和声明是否备齐"
   - "帮我给 JBES 起草投稿信并核对初投要求的文件"
+examples_ar:
+  - "استخدم التقديم — JBES لهذه المهمة"
+  - "ساعدني في تطبيق التقديم — JBES على مشروعي الحالي"
 ---
 
 # Submission Preflight (jbes-submission)

@@ -1,5 +1,6 @@
 ---
 name: mapbox
+name_ar: "Mapbox"
 description: >-
   Mapbox is a platform for interactive web maps, geocoding and routing; Mapbox
   GL JS (v3) renders the maps in the browser. Use when a user asks to create
@@ -11,6 +12,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - maps
   - geospatial
@@ -21,11 +23,15 @@ examples:
   - Use mapbox for this task
   - Help me apply mapbox to my current project
 name_zh: "Mapbox 交互地图"
+description_ar: "Mapbox منصة لخرائط الويب التفاعلية والترميز الجغرافي والتوجيه؛ تعرض Mapbox GL JS (الإصدار 3) الخرائط في المتصفح. استخدمه عندما يطلب المستخدم إنشاء خرائط تفاعلية أو إضافة طبقات مخصصة أو تنفيذ الترميز الجغرافي أو بناء ميزات ملاحة أو تصور بيانات جغرافية مكانية باستخدام Mapbox."
 description_zh: >-
   使用 Mapbox 平台和 Mapbox GL JS v3 创建交互式 Web 地图，添加自定义图层、地理编码、路线导航和地理空间数据可视化。
 examples_zh:
   - "用 Mapbox 做一个面包店连锁门店查询地图"
   - "输入地址后在地图上画出驾车路线"
+examples_ar:
+  - "استخدم Mapbox لهذه المهمة"
+  - "ساعدني في تطبيق Mapbox على مشروعي الحالي"
 ---
 
 # Mapbox — Custom Interactive Maps

@@ -1,5 +1,6 @@
 ---
 name: "iccv-supplementary"
+name_ar: "مواد ICCV التكميلية"
 description: >-
   Use when planning or auditing ICCV supplementary material under the same-day paper-plus-supplement deadline, covering what moves out of the 8-page body, parallel production of videos and code from February onward, double-blind hygiene inside the archive, and making depth material navigable for reviewers who choose to open it.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - iccv
   - supplementary
@@ -15,10 +17,14 @@ examples:
   - Use iccv supplementary for this task
   - Help me apply iccv supplementary to my current project
 name_zh: "ICCV 补充材料"
+description_ar: "استخدمه عند تخطيط أو تدقيق مواد ICCV التكميلية تحت موعد الرفع نفسه للورقة مع الملحق، ويغطي ما ينتقل خارج متن 8 صفحات، والإنتاج المتوازي للفيديوهات والكود من فبراير فصاعدًا، ونظافة التعمية المزدوجة داخل الأرشيف، وجعل المواد العميقة قابلة للتنقل للمراجعين الذين يختارون فتحها."
 description_zh: "在 ICCV 论文与补充材料同日截稿的规则下规划补充材料：决定哪些内容移出 8 页正文、从二月起并行制作视频和代码、在压缩包内保持双盲清洁，并让愿意深入阅读的审稿人能快速导航。"
 examples_zh:
   - "ICCV 补充材料和正文同一天截止，视频和代码附件该怎么提前安排"
   - "帮我检查 ICCV 补充材料压缩包里有没有暴露作者身份的路径或元数据"
+examples_ar:
+  - "استخدم مواد ICCV التكميلية لهذه المهمة"
+  - "ساعدني في تطبيق مواد ICCV التكميلية على مشروعي الحالي"
 ---
 
 # ICCV Supplementary Material

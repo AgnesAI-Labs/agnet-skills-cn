@@ -1,5 +1,6 @@
 ---
 name: "ijoc-literature-positioning"
+name_ar: "تموضع أدبيات IJOC"
 description: >-
   Use when staking the computational/methodological contribution of an INFORMS Journal on Computing (IJOC) manuscript against OR/MS and CS prior art. Positions the advance relative to the right baselines and the right frontier; it does not invent citations.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - ijoc
   - literature
@@ -16,10 +18,14 @@ examples:
   - Use ijoc literature positioning for this task
   - Help me apply ijoc literature positioning to my current project
 name_zh: "《INFORMS Journal on Computing》文献定位"
+description_ar: "استخدمه عند تثبيت المساهمة الحسابية/المنهجية لمخطوطة في INFORMS Journal on Computing (IJOC) مقابل أعمال OR/MS وCS السابقة. يضع التقدم مقابل خطوط الأساس الصحيحة والحدود الصحيحة؛ ولا يختلق الاستشهادات."
 description_zh: "把 INFORMS Journal on Computing（IJOC）稿件的计算与方法贡献对照运筹管理科学和计算机科学两条前沿定位，选对真正要比较的基线，不编造引用。"
 examples_zh:
   - "审稿人说我的方法相对现有工作增量不明显，帮我重新做 IJOC 的文献定位"
   - "我的论文横跨运筹和算法，帮我理清它相对于哪条前沿在推进"
+examples_ar:
+  - "استخدم تموضع أدبيات IJOC لهذه المهمة"
+  - "ساعدني في تطبيق تموضع أدبيات IJOC على مشروعي الحالي"
 ---
 
 # Literature Positioning (ijoc-literature-positioning)

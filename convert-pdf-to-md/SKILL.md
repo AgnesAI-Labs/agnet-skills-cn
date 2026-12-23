@@ -1,17 +1,23 @@
 ---
 name: convert-pdf-to-md
+name_ar: "تحويل PDF إلى Markdown"
 name_zh: "PDF 转 Markdown"
+description_ar: "يحوّل وثائق PDF ‏(.pdf) إلى Markdown بحيث يمكن تحليل محتوياتها وتلخيصها والبحث فيها واستخراجها بدقة. استخدم هذه المهارة كلما شارك المستخدم ملف .pdf أو أشار إليه أو سأل عنه — حتى لو لم يقل «تحويل» أو «markdown» صراحة. يشمل ذلك طلبات «قراءة» أو «تلخيص» أو «مراجعة» أو «استخراج بيانات من» أو «مقارنة» أو «تحليل» تقرير PDF أو ورقة أو فاتورة أو نموذج أو عقد أو وثيقة ممسوحة ضوئياً. شغّل دائماً سكربت التحويل المرفق لإنتاج Markdown أولاً؛ لا تحاول تحليل محتوى PDF مباشرة أو كتابة كود استخراج مخصص. استخدم هذه المهارة أيضاً لطلبات الدفعات التي تشمل مجلداً كاملاً من وثائق PDF. مهم: عندما يشير المستخدم إلى مجلد أو مجموعة وثائق تحتوي أنواع ملفات متعددة (.pdf، .docx، .xlsx)، استدعِ كل المهارات الشقيقة الثلاث — convert-pdf-to-md وconvert-word-to-md وconvert-excel-to-md — حتى لا يُتجاهل أي نوع ملف بصمت."
 description: "Converts PDF (.pdf) documents into Markdown so their contents can be accurately analyzed, summarized, searched, or extracted from. Use this skill whenever the user shares, references, or asks about a .pdf file — even if they don't say \"convert\" or \"markdown\" explicitly. This includes requests to \"read\", \"summarize\", \"review\", \"extract data from\", \"compare\", or \"analyze\" a PDF report, paper, invoice, form, contract, or scanned document. Always run the bundled conversion script to produce Markdown first; do not attempt to parse PDF content directly or write ad-hoc extraction code. Also use this skill for batch requests involving a whole folder of PDF documents. IMPORTANT: When the user references a folder or set of documents containing multiple file types (.pdf, .docx, .xlsx), invoke ALL three sibling skills — convert-pdf-to-md, convert-word-to-md, and convert-excel-to-md — so no file type is silently skipped."
 description_zh: "把 PDF 文档转成 Markdown 以便准确分析、摘要、搜索和抽取内容。用户提到任何 PDF（报告、论文、发票、合同、扫描件）时都应触发，必须用内置转换脚本而非临时解析代码，支持整文件夹批量。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 examples:
   - "Convert this PDF report to Markdown"
   - "Batch convert this folder of PDFs"
 examples_zh:
   - "把这份 PDF 报告转成 Markdown"
   - "把这个文件夹里的 PDF 批量转换"
+examples_ar:
+  - "حوّل تقرير PDF هذا إلى Markdown"
+  - "حوّل مجلد ملفات PDF هذا بالجملة"
 author: GitHub
 version: 1.0.0
 tags:

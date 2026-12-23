@@ -1,5 +1,6 @@
 ---
 name: "jppm-writing-style"
+name_ar: "أسلوب الكتابة في JPP&M"
 description: >-
   Use when drafting or revising the prose of a Journal of Public Policy & Marketing (JPP&M) manuscript — the policy-problem-led introduction, the 200-word abstract, dual-audience clarity, and the evidence-not-advocacy voice. Polishes the writing; it does not change design, analysis, or framing decisions.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jppm
   - style
@@ -15,10 +17,14 @@ examples:
   - Use jppm writing style for this task
   - Help me apply jppm writing style to my current project
 name_zh: "《Journal of Public Policy & Marketing》写作规范"
+description_ar: "استخدم هذه المهارة عند صياغة أو مراجعة نثر مخطوطة في Journal of Public Policy & Marketing (JPP&M) — المقدمة المبنية على مشكلة السياسة العامة، والملخص المكوّن من 200 كلمة، والوضوح لجمهور مزدوج، وصوت الأدلة لا المناصرة. تنقّح الكتابة؛ ولا تغير قرارات التصميم أو التحليل أو التأطير."
 description_zh: "打磨 JPP&M 稿件文字：以政策问题开篇的引言、约 200 词摘要、面向学术与政策双读者的清晰表达，以及只陈述证据、不说教的语气。适用于设计和分析已稳定后的行文修改。"
 examples_zh:
   - "我的 JPP&M 引言从文献空白开头，帮我改成以政策问题切入"
   - "这段把方法术语堆得太满，政策读者看不懂，帮我改写"
+examples_ar:
+  - "استخدم أسلوب الكتابة في JPP&M لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب الكتابة في JPP&M على مشروعي الحالي"
 ---
 
 # Writing Style (jppm-writing-style)

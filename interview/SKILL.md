@@ -1,5 +1,6 @@
 ---
 name: interview
+name_ar: "مقابلة تحديد النطاق"
 description: >-
   Use when someone has an agent idea to scope before launch ('help me scope an
   agent'). Interviews them about the one job and writes a build sheet with
@@ -10,6 +11,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - cma
   - interview
@@ -21,11 +23,15 @@ examples:
   - Use interview for this task
   - Help me apply interview to my current project
 name_zh: "智能体需求访谈"
+description_ar: "استخدم عندما تكون لدى شخص فكرة وكيل يريد تحديد نطاقها قبل الإطلاق («ساعدني في تحديد نطاق وكيل»). يجري معه مقابلة حول الوظيفة الواحدة ويكتب ورقة بناء باستخدام build_sheet_builder.py، يتحقق منها primitives_validator.py؛ لا حاجة إلى مفتاح API."
 description_zh: >-
   通过六步访谈梳理用户的智能体想法，明确核心任务并生成构建规格表，用脚本校验基础原语，全程无需 API 密钥。
 examples_zh:
   - "帮我梳理一个客服智能体想法，输出可执行的构建规格表"
   - "我想做一个自动整理邮件的智能体，先帮我做需求访谈"
+examples_ar:
+  - "استخدم مقابلة تحديد النطاق لهذه المهمة"
+  - "ساعدني في تطبيق مقابلة تحديد النطاق على مشروعي الحالي"
 ---
 
 # Phase 1 — Interview → Plan

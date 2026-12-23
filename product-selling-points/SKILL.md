@@ -1,6 +1,8 @@
 ---
 name: product-selling-points
+name_ar: "نقاط بيع المنتج"
 name_zh: 产品卖点提炼
+description_ar: "أمام معاملات ومواد ووظائف وقيود استخدام متفرقة، رتّب بسرعة نقاط بيع المنتج القابلة للتتبع والسيناريوهات المناسبة واتجاهات الرسائل. تُعلَّم الاستنتاجات غير المتحقق منها بشكل منفصل لتجنب تقديم الادعاءات الترويجية كحقائق مؤكدة."
 description: >-
   Facing scattered parameters, materials, functions, and usage restrictions, quickly sort out
   traceable product selling points, applicable scenarios, and messaging directions. Unverified
@@ -10,8 +12,11 @@ description_zh: >-
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
+category_name_ar: "عمليات الأعمال"
 examples_zh:
   - 请根据这款折叠收纳凳的参数和使用限制，提炼核心卖点。
+examples_ar:
+  - "بناءً على مواصفات وقيود استخدام هذا المقعد التخزيني القابل للطي، استخرج نقاط بيعه الأساسية."
 examples:
   - Based on the specs and usage limits of this folding storage stool, extract its core selling points.
 license: MIT

@@ -1,5 +1,6 @@
 ---
 name: inbound-lead-qualifier
+name_ar: "تأهيل العملاء المحتملين الواردين"
 description: >-
   Analyze inbound leads (form fills, demo requests) and score based on ICP fit,
   intent, and urgency. Auto-generates qualification questions, routes to right
@@ -11,6 +12,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - inbound
   - lead
@@ -19,11 +21,15 @@ examples:
   - Use inbound lead qualifier for this task
   - Help me apply inbound lead qualifier to my current project
 name_zh: "进线线索资格评估"
+description_ar: "يحلل العملاء المحتملين الواردين (نماذج التعبئة، طلبات العرض التوضيحي) ويمنحهم درجات بناءً على ملاءمة ICP والنية والإلحاح. يولّد تلقائيًا أسئلة التأهيل، ويوجّههم إلى المندوب المناسب، ويقترح أول تواصل مخصص. يُستخدم لتأهيل وتوجيه العملاء المحتملين الواردين على نطاق واسع."
 description_zh: >-
   分析表单填写和预约演示等进线线索，按 ICP 匹配度、意向和紧迫度打分，自动生成资格确认问题、推荐负责人并给出个性化的首次触达话术。
 examples_zh:
   - "帮我给这批刚提交演示申请的线索打分分级，并分配给合适的销售"
   - "根据这条表单线索生成几个资格确认问题和第一封跟进邮件"
+examples_ar:
+  - "استخدم تأهيل العملاء المحتملين الواردين لهذه المهمة"
+  - "ساعدني في تطبيق تأهيل العملاء المحتملين الواردين على مشروعي الحالي"
 ---
 
 # Inbound Lead Qualifier & Router

@@ -1,5 +1,6 @@
 ---
 name: "testing-android-intents-for-vulnerabilities"
+name_ar: "اختبار ثغرات Android Intents"
 description: >-
   'Tests Android inter-process communication (IPC) through intents for vulnerabilities including intent injection, unauthorized component access, broadcast sniffing, pending intent hijacking, and content provider data leakage. Use when assessing Android app attack surface through exported components, testing intent-based data flows, or evaluating IPC security. Activates for requests involving Android intent security, IPC testing, exported component analysis, or Drozer assessment. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - android
   - intents
@@ -16,10 +18,14 @@ examples:
   - Use testing android intents for vulnerabilities for this task
   - Help me apply testing android intents for vulnerabilities to my current project
 name_zh: "Android Intent 漏洞测试"
+description_ar: "يختبر الاتصال بين العمليات (IPC) في Android عبر الـ intents بحثًا عن ثغرات تشمل حقن intent والوصول غير المصرح به إلى المكوّنات واعتراض البث (broadcast sniffing) واختطاف pending intent وتسريب بيانات موفّر المحتوى (content provider). يُستخدم عند تقييم سطح هجوم تطبيق Android عبر المكوّنات المصدّرة أو اختبار تدفقات البيانات القائمة على intent أو تقييم أمان IPC. يُفعَّل للطلبات المتعلقة بأمان intents في Android أو اختبار IPC أو تحليل المكوّنات المصدّرة أو تقييم Drozer."
 description_zh: "通过 Intent 测试 Android 应用进程间通信安全，排查 Intent 注入、未授权组件访问、广播窃听、PendingIntent 劫持和 Content Provider 数据泄露，使用 Drozer 与 Frida 评估导出组件的攻击面。"
 examples_zh:
   - "用 Drozer 枚举这个 APK 导出的 activity 和 broadcast receiver，看有没有未授权访问"
   - "帮我测试这个 Android 应用的 Intent 注入和 PendingIntent 劫持风险"
+examples_ar:
+  - "استخدم اختبار ثغرات Android Intents لهذه المهمة"
+  - "ساعدني في تطبيق اختبار ثغرات Android Intents على مشروعي الحالي"
 ---
 # Testing Android Intents for Vulnerabilities
 

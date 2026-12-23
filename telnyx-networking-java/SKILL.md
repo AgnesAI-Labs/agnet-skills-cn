@@ -1,5 +1,6 @@
 ---
 name: "telnyx-networking-java"
+name_ar: "الشبكات — Java SDK"
 description: >-
   Configure private networks, WireGuard VPN gateways, internet gateways, and virtual cross connects. This skill provides Java SDK examples.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - networking
@@ -16,10 +18,14 @@ examples:
   - Use telnyx networking java for this task
   - Help me apply telnyx networking java to my current project
 name_zh: "Telnyx 网络与 WireGuard 网关（Java）"
+description_ar: "هيّئ الشبكات الخاصة، وبوابات WireGuard VPN، وبوابات الإنترنت، والتوصيلات المتقاطعة الافتراضية. توفّر هذه المهارة أمثلة Java SDK."
 description_zh: "Telnyx Java SDK 示例，配置私有网络、WireGuard VPN 网关、互联网网关和虚拟交叉连接（virtual cross connect），覆盖客户端初始化与鉴权、限流错误处理。"
 examples_zh:
   - "用 Java SDK 创建一个私有网络并添加 WireGuard VPN 网关"
   - "用 Java SDK，配置到云厂商的虚拟交叉连接并检查私有网络网关状态"
+examples_ar:
+  - "استخدم الشبكات — Java SDK لهذه المهمة"
+  - "ساعدني في تطبيق الشبكات — Java SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

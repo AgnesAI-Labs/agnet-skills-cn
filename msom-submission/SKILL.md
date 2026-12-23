@@ -1,5 +1,6 @@
 ---
 name: "msom-submission"
+name_ar: "تقديم M&SOM"
 description: >-
   Use when running the final pre-submission preflight for a Manufacturing & Service Operations Management (M&SOM) manuscript — the ScholarOne portal, double-anonymous anonymization, the 32-page typeset cap on the official template, the structured abstract, author-chosen Department routing with two preferred Department Editors, and data/code disclosure. Checks readiness to submit; it does not handle the post-decision response (msom-rebuttal).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - msom
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use msom submission for this task
   - Help me apply msom submission to my current project
 name_zh: "《Manufacturing & Service Operations Management》投稿检查"
+description_ar: "استخدمه عند تشغيل الفحص النهائي قبل التقديم لمخطوطة Manufacturing & Service Operations Management (M&SOM) — بوابة ScholarOne، وإخفاء الهوية المزدوج، وحد 32 صفحة منسّقة على القالب الرسمي، والملخص المنظم، وتوجيه القسم المختار من المؤلف مع محررَي قسم مفضّلين، والإفصاح عن البيانات/الكود. يفحص جاهزية التقديم؛ ولا يتولى الرد بعد القرار (msom-rebuttal)."
 description_zh: "MSOM 通过 ScholarOne 投稿前的预检：双匿名匿名化、官方模板下 32 页排版上限、结构式摘要、作者自选 Department 及两位偏好 Department Editor、数据与代码披露，核对是否具备提交条件。"
 examples_zh:
   - "这周要交 MSOM 了，帮我确认排版在官方模板下不超过 32 页并完成双匿名"
   - "MSOM 投稿要选 Department 和两位 preferred Department Editors，帮我拟一份选择"
+examples_ar:
+  - "استخدم تقديم M&SOM لهذه المهمة"
+  - "ساعدني في تطبيق تقديم M&SOM على مشروعي الحالي"
 ---
 
 # Pre-Submission Preflight (msom-submission)

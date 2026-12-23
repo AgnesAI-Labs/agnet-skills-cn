@@ -1,5 +1,6 @@
 ---
 name: "building-ioc-defanging-and-sharing-pipeline"
+name_ar: "خط إزالة خطر IOC ومشاركتها"
 description: >-
   Build an automated pipeline that ingests raw IOCs (URLs, IPs, domains, emails), normalizes and deduplicates them, then produces defanged renderings for safe human reading alongside canonical STIX 2.1 bundles distributed via TAXII servers, MISP, or email reports. Use when preparing indicators of compromise for safe analyst sharing or automating threat intel distribution to TAXII/MISP feeds.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - ioc
   - defanging
@@ -17,10 +19,14 @@ examples:
   - Use building ioc defanging and sharing pipeline for this task
   - Help me apply building ioc defanging and sharing pipeline to my current project
 name_zh: "IOC 去活化与共享流水线"
+description_ar: "بناء خط أنابيب آلي يستوعب مؤشرات IOC الخام (عناوين URL، وIPs، ونطاقات، وعناوين بريد)، ويوحّدها ويزيل تكرارها، ثم ينتج صورًا مؤمّنة (defanged) للقراءة البشرية الآمنة إلى جانب حزم STIX 2.1 القياسية الموزعة عبر خوادم TAXII أو MISP أو تقارير البريد. تُستخدم عند تجهيز مؤشرات الاختراق للمشاركة الآمنة بين المحللين أو أتمتة توزيع استخبارات التهديد إلى تغذيات TAXII/MISP."
 description_zh: "搭建自动化流水线，摄入原始 URL、IP、域名和邮箱等失陷指标，完成归一化去重，生成可安全点击的 defang 展示文本与 STIX 2.1 包，并通过 TAXII、MISP 或邮件报告分发。"
 examples_zh:
   - "写个脚本把情报里的 URL 和域名批量 defang，同时导出 STIX 2.1 包推到 TAXII 服务器"
   - "把多家来源的 IOC 归一化去重后同步到 MISP，并生成安全的邮件简报"
+examples_ar:
+  - "استخدم خط إزالة خطر IOC ومشاركتها لهذه المهمة"
+  - "ساعدني في تطبيق خط إزالة خطر IOC ومشاركتها على مشروعي الحالي"
 ---
 # Building IOC Defanging and Sharing Pipeline
 

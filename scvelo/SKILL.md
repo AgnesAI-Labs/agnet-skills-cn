@@ -1,5 +1,6 @@
 ---
 name: scvelo
+name_ar: "scVelo"
 description: >-
   Performs RNA velocity analysis with scVelo from spliced and unspliced
   single-cell RNA counts. Fits deterministic or dynamical models, examines gene
@@ -13,17 +14,22 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - scvelo
 examples:
   - Use scvelo for this task
   - Help me apply scvelo to my current project
 name_zh: "scVelo RNA 速率分析"
+description_ar: "ينفذ تحليل سرعة RNA باستخدام scVelo من عدّات RNA أحادية الخلية المقطّعة وغير المقطّعة. يلائم النماذج الحتمية أو الديناميكية ويفحص صور أطوار الجينات ويبني رسوم السرعة ويقدّر الزمن الكامن النسبي ويرتب الجينات المرتبطة بالسرعة. يُستخدم لفرضيات المسارات الاتجاهية وتشخيصات النماذج الحركية إلى جانب Scanpy؛ السرعة وحدها لا تثبت مصير الخلية أو المحركات السببية."
 description_zh: >-
   用 scVelo 基于剪接与未剪接单细胞 RNA 计数做 RNA 速率分析，拟合稳态或动力学模型，查看基因相图、构建速率图并估计潜在时间，需配合 Scanpy 使用。
 examples_zh:
   - "用 scVelo 对这份单细胞数据做动力学 RNA 速率分析并画出 UMAP 速率箭头图"
   - "帮我检查这几个基因的相图，判断它们的转录动力学是否合理"
+examples_ar:
+  - "استخدم scVelo لهذه المهمة"
+  - "ساعدني في تطبيق scVelo على مشروعي الحالي"
 ---
 
 # scVelo RNA Velocity

@@ -1,5 +1,6 @@
 ---
 name: "sensys-related-work"
+name_ar: "الأعمال ذات الصلة في SenSys"
 description: >-
   Use when positioning a SenSys paper against the sensing, embedded, IoT, and on-device-AI literature — sweeping the right venue lanes after the SenSys/IPSN/IoTDI merger, proving each citation's venue via dblp/ACM DL against the MobiCom/NSDI/IPSN traps, distinguishing your mechanism from the nearest prior system, and self-citing blind-safely.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - sensys
   - related
@@ -16,10 +18,14 @@ examples:
   - Use sensys related work for this task
   - Help me apply sensys related work to my current project
 name_zh: "SenSys 相关工作"
+description_ar: "يُستخدم عند وضع ورقة SenSys في سياق أدبيات الاستشعار والأنظمة المدمجة وإنترنت الأشياء والذكاء الاصطناعي على الجهاز — مسح مسارات المؤتمرات الصحيحة بعد دمج SenSys/IPSN/IoTDI، وإثبات جهة كل استشهاد عبر dblp/ACM DL مقابل مصائد MobiCom/NSDI/IPSN، وتمييز آليتك من أقرب نظام سابق، والاستشهاد الذاتي بأمان في المراجعة العمياء."
 description_zh: "在 SenSys 与 IPSN、IoTDI 合并后的格局中梳理传感、嵌入式、IoT 与端侧 AI 文献，借助 dblp 和 ACM DL 核实每篇引用的发表场所，区分自身机制与最接近的前人系统并安全自引。"
 examples_zh:
   - "SenSys 投稿的相关工作怎么覆盖 IPSN 和 IoTDI 合并后的文献？"
   - "帮我用 dblp 核实这篇传感系统论文每篇引用的发表场所，避免会议误标"
+examples_ar:
+  - "استخدم الأعمال ذات الصلة في SenSys لهذه المهمة"
+  - "ساعدني في تطبيق الأعمال ذات الصلة في SenSys على مشروعي الحالي"
 ---
 
 # SenSys Related Work

@@ -1,5 +1,6 @@
 ---
 name: "recsys-experiments"
+name_ar: "تجارب RecSys"
 description: >-
   Use when designing or auditing ACM RecSys experiments centered on offline-versus-online evaluation — temporal splits, equal-budget baseline tuning, full-ranking versus sampled metrics, off-policy estimators (IPS, SNIPS, doubly robust), A/B tests, exposure and popularity bias, seeds and variance, and matching each recommendation claim to its evidence.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - recsys
   - experiments
@@ -15,10 +17,14 @@ examples:
   - Use recsys experiments for this task
   - Help me apply recsys experiments to my current project
 name_zh: "ACM RecSys 实验设计"
+description_ar: "استخدمه عند تصميم أو تدقيق تجارب ACM RecSys المتمحورة حول التقييم دون الاتصال مقابل الاتصال — التقسيمات الزمنية، وضبط خطوط الأساس بميزانية متساوية، والمقاييس على الترتيب الكامل مقابل المُعيّنة، وتقديرات السياسة الخارجية (IPS وSNIPS وdoubly robust)، واختبارات A/B، وانحياز التعرض والشعبية، والبدايات العشوائية والتباين، ومطابقة كل ادعاء توصية بأدلته."
 description_zh: "设计或审查 ACM RecSys 论文的实验部分：覆盖时间划分、等预算基线调优、全量排序与采样指标、IPS/SNIPS/双稳健离线策略估计、A/B 测试、曝光与流行度偏差、多种子与方差报告，并把每条推荐效果声明对应到具体表格或实验证据。"
 examples_zh:
   - "帮我审查这篇 RecSys 投稿的实验，检查基线是否等预算调优、划分有没有泄漏"
   - "离线排序涨点能说明问题吗？帮我按 RecSys 标准设计离在线评估和离线策略估计"
+examples_ar:
+  - "استخدم تجارب RecSys لهذه المهمة"
+  - "ساعدني في تطبيق تجارب RecSys على مشروعي الحالي"
 ---
 
 # RecSys Experiments

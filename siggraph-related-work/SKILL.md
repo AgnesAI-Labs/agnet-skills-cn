@@ -1,5 +1,6 @@
 ---
 name: "siggraph-related-work"
+name_ar: "الأعمال ذات الصلة في SIGGRAPH"
 description: >-
   Use when writing or auditing the related-work positioning of a SIGGRAPH / TOG paper, covering the computer-graphics literature lanes (rendering, geometry, animation, simulation, imaging, fabrication, learning-for-graphics), capability-delta positioning against the strongest prior method, and correct attribution across SIGGRAPH, SIGGRAPH Asia, TOG, EG/CGF, and sibling venues.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - siggraph
   - related
@@ -16,10 +18,14 @@ examples:
   - Use siggraph related work for this task
   - Help me apply siggraph related work to my current project
 name_zh: "SIGGRAPH 相关工作"
+description_ar: "يُستخدم عند كتابة أو تدقيق موقع الأعمال ذات الصلة لورقة SIGGRAPH / TOG، ويغطي مسارات أدبيات رسوميات الحاسوب (التصيير والهندسة والرسوم المتحركة والمحاكاة والتشكيل ونمذجة الصور والتعلّم للرسوميات)، وتحديد موقع فرق القدرات مقابل أقوى طريقة سابقة، والنسبة الصحيحة عبر SIGGRAPH وSIGGRAPH Asia وTOG وEG/CGF والمنافذ الشقيقة."
 description_zh: "撰写或审查 SIGGRAPH / TOG 论文的相关工作定位，覆盖渲染、几何、动画、仿真、成像、制造与图形学习等脉络，以能力增量对比最强前人方法，并正确归属 SIGGRAPH、TOG、Eurographics 等场所。"
 examples_zh:
   - "这篇图形学论文怎么定位到渲染和几何方向的文献脉络？"
   - "帮我核对 SIGGRAPH、TOG 和 Eurographics 的引用归属"
+examples_ar:
+  - "استخدم الأعمال ذات الصلة في SIGGRAPH لهذه المهمة"
+  - "ساعدني في تطبيق الأعمال ذات الصلة في SIGGRAPH على مشروعي الحالي"
 ---
 
 # SIGGRAPH Related Work

@@ -1,5 +1,6 @@
 ---
 name: "verifying-build-provenance-with-slsa-sigstore"
+name_ar: "التحقق من أصل البناء باستخدام SLSA وSigstore"
 description: >-
   Verifies artifact signatures and SLSA provenance using Sigstore's cosign (verify, verify-attestation, verify-blob-attestation) and slsa-verifier (verify-artifact), enforcing keyless OIDC builder identity and source repo against SLSA Build levels. Use in CI/CD before deploying artifacts, when consuming third-party attestations, establishing a SLSA Build L3 pipeline, or confirming provenance during incident response or admission control.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - verifying
   - build
@@ -18,10 +20,14 @@ examples:
   - Use verifying build provenance with slsa sigstore for this task
   - Help me apply verifying build provenance with slsa sigstore to my current project
 name_zh: "SLSA 与 Sigstore 构建来源验证"
+description_ar: "يتحقق من توقيعات القطع الأثرية وأصل SLSA باستخدام cosign من Sigstore (verify وverify-attestation وverify-blob-attestation) وslsa-verifier (verify-artifact)، مع فرض هوية باني OIDC بلا مفاتيح ومستودع المصدر مقابل مستويات SLSA Build. يُستخدم في CI/CD قبل نشر القطع الأثرية، أو عند استهلاك شهادات طرف ثالث، أو إنشاء خط أنابيب SLSA Build L3، أو تأكيد الأصل أثناء الاستجابة للحوادث أو التحكم في القبول."
 description_zh: "用 Sigstore 的 cosign（verify、verify-attestation、verify-blob-attestation）和 slsa-verifier 校验制品签名与 SLSA 来源证明，核对无密钥 OIDC 构建者身份和源仓库，确保产物确实由可信流水线构建且未被篡改。"
 examples_zh:
   - "在部署前用 cosign 和 slsa-verifier 验证这个镜像的签名和 SLSA 来源"
   - "帮我确认这个 release 制品是不是由我们信任的 GitHub Actions 工作流构建的"
+examples_ar:
+  - "استخدم التحقق من أصل البناء باستخدام SLSA وSigstore لهذه المهمة"
+  - "ساعدني في تطبيق التحقق من أصل البناء باستخدام SLSA وSigstore على مشروعي الحالي"
 ---
 # Verifying Build Provenance with SLSA and Sigstore
 

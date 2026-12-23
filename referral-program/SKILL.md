@@ -1,5 +1,6 @@
 ---
 name: referral-program
+name_ar: "برنامج الإحالة"
 description: >-
   Use when designing or fixing a referral, affiliate or ambassador program,
   before setting rewards. Models payout and ROI with referral_roi_calculator.py
@@ -10,6 +11,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - referral
   - program
@@ -17,11 +19,15 @@ examples:
   - Use referral program for this task
   - Help me apply referral program to my current project
 name_zh: "推荐与联盟计划设计"
+description_ar: "استخدمه عند تصميم أو إصلاح برنامج إحالة أو تسويق بالعمولة أو برنامج سفراء، قبل تحديد المكافآت. ينمذج الدفع وعائد الاستثمار باستخدام referral_roi_calculator.py ويصمم الآليات من البداية إلى النهاية."
 description_zh: >-
   设计或优化推荐、联盟与大使计划，覆盖触发时机、分享动作、转化奖励等环节，并用 referral_roi_calculator.py 测算奖励支出与投资回报。
 examples_zh:
   - "帮我设计一个 SaaS 产品的推荐返利计划，先算下 ROI"
   - "现有推荐计划转化率很低，帮我优化奖励机制和触发时机"
+examples_ar:
+  - "استخدم برنامج الإحالة لهذه المهمة"
+  - "ساعدني في تطبيق برنامج الإحالة على مشروعي الحالي"
 ---
 
 # Referral Program

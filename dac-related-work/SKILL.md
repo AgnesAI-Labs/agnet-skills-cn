@@ -1,5 +1,6 @@
 ---
 name: "dac-related-work"
+name_ar: "الأعمال ذات الصلة في DAC"
 description: >-
   Use when writing or auditing the related-work and positioning of an ACM/IEEE Design Automation Conference (DAC) Research Manuscript, covering the EDA literature lanes (DAC/ICCAD/DATE/ASP-DAC/TCAD/TODAES), delta-first positioning against the strongest prior tool, honest benchmark-suite lineage, and third-person self-citation under double-blind review within the six-page budget.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - dac
   - related
@@ -16,10 +18,14 @@ examples:
   - Use dac related work for this task
   - Help me apply dac related work to my current project
 name_zh: "DAC 相关工作"
+description_ar: "استخدمه عند كتابة أو تدقيق الأعمال ذات الصلة والتموضع لمخطوطة بحثية في ACM/IEEE Design Automation Conference (DAC)، ويغطي مسارات أدبيات EDA (DAC/ICCAD/DATE/ASP-DAC/TCAD/TODAES)، والتموضع الذي يبدأ بالفارق مقابل أقوى أداة سابقة، وسلالة مجموعات المعايير الصادقة، والاستشهاد الذاتي بضمير الغائب في ظل المراجعة المزدوجة التعمية ضمن ميزانية ست صفحات."
 description_zh: "撰写或审计 DAC Research Manuscript 的相关工作与定位：覆盖 DAC、ICCAD、DATE、ASP-DAC、TCAD、TODAES 等 EDA 文献主线，以 delta 优先对比最强先前工具，诚实交代基准套件谱系，并在双盲六页预算内使用第三人称自引。"
 examples_zh:
   - "帮我把 DAC 论文的相关工作改成 delta 优先，对比最强的先前布局工具"
   - "DAC 六页篇幅里相关工作怎么压缩，自引还要保持双盲？"
+examples_ar:
+  - "استخدم الأعمال ذات الصلة في DAC لهذه المهمة"
+  - "ساعدني في تطبيق الأعمال ذات الصلة في DAC على مشروعي الحالي"
 ---
 
 # DAC Related Work

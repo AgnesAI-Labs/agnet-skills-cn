@@ -1,5 +1,6 @@
 ---
 name: template-engine
+name_ar: "محرك القوالب"
 description: >-
   Auto-fill document templates with data. Use when a user asks to create a mail
   merge, fill templates with data, generate documents from a template, populate
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - template
   - mail-merge
@@ -22,11 +24,15 @@ examples:
   - Use template engine for this task
   - Help me apply template engine to my current project
 name_zh: "文档模板批量填充"
+description_ar: "املأ قوالب المستندات بالبيانات تلقائيًا. استخدمه عندما يطلب المستخدم إنشاء دمج بريدي، أو ملء قوالب بالبيانات، أو توليد مستندات من قالب، أو تعبئة العناصر النائبة، أو توليد خطابات أو فواتير بالجملة، أو ملء نماذج تلقائيًا من جدول حسابي. يدعم أي صيغة مستند بما في ذلك DOCX وPDF وHTML والنص الخالص."
 description_zh: >-
   用电子表格、数据库或 JSON 数据自动填充文档模板，实现 DOCX、PDF、HTML、Markdown 和纯文本的邮件合并，支持 Jinja2 占位符与循环条件，适合批量生成信函、发票和通知。
 examples_zh:
   - "根据这份 CSV 名单批量生成每个人的录用通知书 DOCX 文件"
   - "用这个 Jinja2 模板和 JSON 数据批量生成发票 PDF"
+examples_ar:
+  - "استخدم محرك القوالب لهذه المهمة"
+  - "ساعدني في تطبيق محرك القوالب على مشروعي الحالي"
 ---
 
 # Template Engine

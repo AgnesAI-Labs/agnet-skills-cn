@@ -1,5 +1,6 @@
 ---
 name: sglang
+name_ar: "SGLang"
 description: >-
   Fast structured generation and serving for LLMs with RadixAttention prefix
   caching. Use for JSON/regex outputs, constrained decoding, agentic workflows
@@ -11,6 +12,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - inference serving
   - sglang
@@ -22,11 +24,15 @@ examples:
   - Use sglang for this task
   - Help me apply sglang to my current project
 name_zh: "SGLang 结构化推理服务"
+description_ar: "توليد منظّم سريع وخدمة لنماذج LLM مع التخزين المؤقت للبادئات RadixAttention. استخدمه لمخرجات JSON/regex، وفك التشفير المقيّد، وسير عمل الوكلاء مع استدعاءات الأدوات، أو عندما تحتاج إلى استدلال أسرع 5× من vLLM مع مشاركة البادئات. يشغّل أكثر من 300,000 GPU لدى xAI وAMD وNVIDIA وLinkedIn."
 description_zh: >-
   基于 RadixAttention 前缀缓存的大语言模型与视觉语言模型高性能推理框架，支持 JSON、正则和语法约束的结构化输出、函数调用智能体工作流，适合共享前缀的高吞吐服务场景。
 examples_zh:
   - "用 SGLang 部署一个支持 JSON Schema 约束输出的 Qwen 推理服务"
   - "帮我用 SGLang 搭建带函数调用的智能体服务并开启前缀缓存"
+examples_ar:
+  - "استخدم SGLang لهذه المهمة"
+  - "ساعدني في تطبيق SGLang على مشروعي الحالي"
 ---
 
 # SGLang

@@ -1,5 +1,6 @@
 ---
 name: "implementing-zero-trust-in-cloud"
+name_ar: "الثقة الصفرية في السحابة"
 description: >-
   Guides zero trust implementation across AWS, Azure, and GCP per NIST SP 800-207 and BeyondCorp principles, covering identity-centric access, micro-segmentation, continuous verification, device trust assessment, and Identity-Aware Proxy deployment. Use when migrating from perimeter security to identity-centric access, removing VPN dependency, or designing micro-segmentation for multi-cloud workloads.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - zero
   - trust
@@ -16,10 +18,14 @@ examples:
   - Use implementing zero trust in cloud for this task
   - Help me apply implementing zero trust in cloud to my current project
 name_zh: "云环境零信任架构实施"
+description_ar: "يوجّه تنفيذ الثقة الصفرية عبر AWS وAzure وGCP وفق NIST SP 800-207 ومبادئ BeyondCorp، ويغطي الوصول المتمركز حول الهوية والتجزئة الدقيقة والتحقق المستمر وتقييم ثقة الأجهزة ونشر Identity-Aware Proxy. يُستخدم عند الانتقال من أمن المحيط إلى وصول متمركز حول الهوية، أو إزالة الاعتماد على VPN، أو تصميم التجزئة الدقيقة لأحمال العمل متعددة السحابات."
 description_zh: "按 NIST SP 800-207 与 BeyondCorp 原则在 AWS、Azure、GCP 落地零信任，涵盖以身份为中心的访问控制、微隔离、持续验证、设备信任评估和 Identity-Aware Proxy 部署，摆脱对 VPN 的依赖。"
 examples_zh:
   - "按 NIST SP 800-207 给我们的多云环境设计零信任架构和微隔离方案"
   - "帮助我们移除 VPN，改用身份感知代理让员工访问云上应用"
+examples_ar:
+  - "استخدم الثقة الصفرية في السحابة لهذه المهمة"
+  - "ساعدني في تطبيق الثقة الصفرية في السحابة على مشروعي الحالي"
 ---
 
 # Implementing Zero Trust in Cloud

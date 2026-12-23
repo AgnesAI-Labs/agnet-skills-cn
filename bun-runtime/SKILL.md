@@ -1,17 +1,23 @@
 ---
 name: bun-runtime
+name_ar: "بيئة تشغيل Bun"
 name_zh: "Bun 运行时"
+description_ar: "Bun كبيئة تشغيل ومدير حزم ومُجمّع ومشغّل اختبارات. متى تختار Bun مقابل Node، وملاحظات الترحيل، ودعم Vercel."
 description: Bun as runtime, package manager, bundler, and test runner. When to choose Bun vs Node, migration notes, and Vercel support.
 description_zh: "Bun 作为运行时、包管理器、打包器与测试跑器的使用指南：何时选 Bun 而非 Node、迁移注意事项与 Vercel 支持。评估或迁移到 Bun 时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 examples:
   - "Should we use Bun or Node for this project?"
   - "Migrate this script to Bun"
 examples_zh:
   - "这个项目该用 Bun 还是 Node？"
   - "把这个脚本迁到 Bun"
+examples_ar:
+  - "هل نستخدم Bun أم Node لهذا المشروع؟"
+  - "رحّل هذا السكربت إلى Bun"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

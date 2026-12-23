@@ -1,5 +1,6 @@
 ---
 name: "performing-ot-network-security-assessment"
+name_ar: "تقييم أمان شبكة OT"
 description: >-
   'This skill covers conducting comprehensive security assessments of Operational Technology (OT) networks including SCADA systems, DCS architectures, and industrial control system communication paths. It addresses the Purdue Reference Model layers, identifies IT/OT convergence risks, evaluates firewall rules between zones, and maps industrial protocol traffic (Modbus, DNP3, OPC UA, EtherNet/IP) to detect misconfigurations, unauthorized connections, and attack surfaces in critical infrastructure. '
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - ot
   - network
@@ -17,10 +19,14 @@ examples:
   - Use performing ot network security assessment for this task
   - Help me apply performing ot network security assessment to my current project
 name_zh: "OT 网络安全评估"
+description_ar: "تغطي هذه المهارة إجراء تقييمات أمنية شاملة لشبكات التقنية التشغيلية (OT) بما فيها أنظمة SCADA وبنى DCS ومسارات اتصال أنظمة التحكم الصناعية. تتناول طبقات Purdue Reference Model، وتحدد مخاطر تقارب IT/OT، وتقيّم قواعد جدران الحماية بين المناطق، وترسم حركة بروتوكولات الصناعة (Modbus وDNP3 وOPC UA وEtherNet/IP) لاكتشاف الإعدادات الخاطئة والاتصالات غير المصرّح بها وأسطح الهجوم في البنية التحتية الحرجة."
 description_zh: "评估 SCADA、DCS 和工业控制系统通信网络的整体安全，结合 Purdue 参考模型分层、IT/OT 融合风险、区域间防火墙规则以及 Modbus、DNP3、OPC UA、EtherNet/IP 协议流量，识别配置错误与未授权连接。"
 examples_zh:
   - "对照 Purdue 模型检查我们的 OT 网络分区和跨区防火墙规则"
   - "分析工业协议流量，找出 Modbus 和 DNP3 里的未授权连接和错误配置"
+examples_ar:
+  - "استخدم تقييم أمان شبكة OT لهذه المهمة"
+  - "ساعدني في تطبيق تقييم أمان شبكة OT على مشروعي الحالي"
 ---
 
 # Performing OT Network Security Assessment

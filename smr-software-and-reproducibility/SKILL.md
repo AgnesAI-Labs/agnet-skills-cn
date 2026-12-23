@@ -1,5 +1,6 @@
 ---
 name: "smr-software-and-reproducibility"
+name_ar: "البرمجيات وقابلية التكرار في SMR"
 description: >-
   Use when preparing the released software, code, data, and reproducibility materials for a Sociological Methods & Research (SMR) paper — a usable package plus scripts that recreate every table, figure, and simulation, and the SMR data-and-code availability statement. Builds the reproducibility layer; does not write the manuscript.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - smr
   - software
@@ -16,10 +18,14 @@ examples:
   - Use smr software and reproducibility for this task
   - Help me apply smr software and reproducibility to my current project
 name_zh: "《Sociological Methods & Research》软件与复现"
+description_ar: "استخدمه عند إعداد البرمجيات والشيفرة والبيانات ومواد قابلية التكرار المنشورة لورقة في Sociological Methods & Research (SMR) — حزمة قابلة للاستخدام مع سكربتات تعيد إنشاء كل جدول وشكل ومحاكاة، وبيان توافر البيانات والشيفرة الخاص بـ SMR. يبني طبقة قابلية التكرار؛ ولا يكتب المخطوطة."
 description_zh: "准备 SMR 论文的软件包、代码、数据与复现材料：提供接口清晰的 R、Stata 或 Python 实现和最小运行示例，用脚本重现每张表、图和模拟，并撰写该刊的数据与代码可用性声明。"
 examples_zh:
   - "帮我把 SMR 方法论文的估计量整理成可发布的 R 包并写复现脚本"
   - "SMR 要交代数据与代码可用性声明，帮我准备软件和复现材料清单"
+examples_ar:
+  - "استخدم البرمجيات وقابلية التكرار في SMR لهذه المهمة"
+  - "ساعدني في تطبيق البرمجيات وقابلية التكرار في SMR على مشروعي الحالي"
 ---
 
 # SMR Software and Reproducibility

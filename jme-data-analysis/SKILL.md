@@ -1,5 +1,6 @@
 ---
 name: "jme-data-analysis"
+name_ar: "تحليل البيانات — JME"
 description: >-
   Use when building or stress-testing the empirical/quantitative analysis for a Journal of Monetary Economics (JME) manuscript — VAR/SVAR, local projections, DSGE estimation, moment matching, IRFs, and FEVDs — to monetary-economics and macroeconomics norms. Covers estimation choices, inference, and robustness.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jme
   - data
@@ -16,10 +18,14 @@ examples:
   - Use jme data analysis for this task
   - Help me apply jme data analysis to my current project
 name_zh: "《Journal of Monetary Economics》数据分析"
+description_ar: "استخدمها عند بناء أو اختبار التحليل التجريبي/الكمي لمخطوطة Journal of Monetary Economics (JME) — VAR/SVAR، والإسقاطات المحلية، وتقدير DSGE، ومطابقة اللحظات، وIRFs، وFEVDs — وفق معايير اقتصاديات النقد والاقتصاد الكلي. تغطي خيارات التقدير والاستدلال والمتانة."
 description_zh: "构建并压力测试 JME 的实证与量化分析：VAR/SVAR、局部投影、DSGE 估计、矩匹配、脉冲响应与方差分解，并处理估计选择、推断和稳健性。"
 examples_zh:
   - "帮我在 VAR、代理 SVAR 和局部投影之间选一个适合 JME 论文的设定"
   - "这个 DSGE 估计的收敛和拟合诊断有问题，帮我按 JME 标准检查并补稳健性"
+examples_ar:
+  - "استخدم تحليل البيانات — JME لهذه المهمة"
+  - "ساعدني في تطبيق تحليل البيانات — JME على مشروعي الحالي"
 ---
 
 # Data & Quantitative Analysis (jme-data-analysis)

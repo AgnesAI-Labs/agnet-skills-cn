@@ -1,5 +1,6 @@
 ---
 name: tdd
+name_ar: "التطوير المدفوع بالاختبار"
 description: >-
   Guides building a feature or fixing a bug test-first with the
   red-green-refactor cycle: agree a list of behaviours, write one failing test,
@@ -15,6 +16,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - tdd
   - testing
@@ -25,11 +27,15 @@ examples:
   - Use tdd for this task
   - Help me apply tdd to my current project
 name_zh: "测试驱动开发"
+description_ar: "يوجّه بناء ميزة أو إصلاح خطأ بمنهج الاختبار أولًا ودورة أحمر-أخضر-إعادة هيكلة: اتفق على قائمة سلوكيات، واكتب اختبارًا فاشلًا واحدًا، واجعله ينجح بأقل شيفرة، ونظّف أثناء الأخضر، وكرّر. يغطي إعادة إنتاج الأخطاء باختبار فاشل، وتثبيت شيفرة قديمة غير مختبرة قبل تغييرها، واختيار ما يُستبدل ببدائل اختبار. استخدمه عندما يقول المستخدم \"استخدم TDD\" أو \"اكتب الاختبار أولًا\" أو \"أحمر-أخضر-إعادة هيكلة\" أو \"طوّر هذه الدالة بالاختبار\" أو \"أضف اختبار انحدار قبل الإصلاح\"، أو يسأل كيف يضيف اختبارات أثناء البناء."
 description_zh: >-
   按红-绿-重构循环以测试先行方式开发功能或修复缺陷，涵盖编写失败测试、最小实现通过、重构清理，以及为遗留代码补测试和选择测试替身。
 examples_zh:
   - "用 TDD 方式实现这个价格计算函数，先写失败的测试"
   - "修复这个 bug 之前先写一个能复现问题的回归测试"
+examples_ar:
+  - "استخدم التطوير المدفوع بالاختبار لهذه المهمة"
+  - "ساعدني في تطبيق التطوير المدفوع بالاختبار على مشروعي الحالي"
 ---
 
 # Test-Driven Development

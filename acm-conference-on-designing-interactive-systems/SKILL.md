@@ -1,5 +1,6 @@
 ---
 name: "acm-conference-on-designing-interactive-systems"
+name_ar: "مؤتمر DIS لأنظمة التفاعل"
 description: >-
   Use when targeting ACM Conference on Designing Interactive Systems (DIS) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for interaction design.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - acm
   - conference
@@ -17,10 +19,14 @@ examples:
   - Use acm conference on designing interactive systems for this task
   - Help me apply acm conference on designing interactive systems to my current project
 name_zh: "ACM DIS 会议匹配"
+description_ar: "يُستخدم عند استهداف ACM Conference on Designing Interactive Systems (DIS) أو تقرير مدى ملاءمة مخطوطة علوم حاسوب لهذا المحفل. يضبط ملاءمة المؤتمر، والتأطير، وعتبة الأدلة، وفحوص دورة التقديم، وموقف الرد، ومخاطر الرفض السريع (desk-reject) لتصميم التفاعل."
 description_zh: "交互设计、设计方法、批判性计算与原型设计类论文可用它评估是否适合 ACM DIS：说明该会对设计贡献和实践反思的偏好、证据要求，以及投稿周期核查、审稿回复策略与桌拒风险。"
 examples_zh:
   - "我这篇关于可穿戴设备原型的设计研究适不适合投 DIS？"
   - "帮我按 DIS 的口味把这篇论文从技术评估改写为设计贡献叙事"
+examples_ar:
+  - "استخدم مؤتمر DIS لأنظمة التفاعل لهذه المهمة"
+  - "ساعدني في تطبيق مؤتمر DIS لأنظمة التفاعل على مشروعي الحالي"
 ---
 
 # ACM Conference on Designing Interactive Systems (DIS)

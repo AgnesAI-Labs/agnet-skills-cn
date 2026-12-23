@@ -1,5 +1,6 @@
 ---
 name: "imfer-rebuttal"
+name_ar: "رد IMF Economic Review"
 description: >-
   Use when an IMF Economic Review (IMFER) R&R or decision letter arrived and you need a response-letter strategy for a dual academic/policy referee panel. Plans and drafts the response; it returns to imfer-submission for the resubmission preflight and does not re-run the original identification (imfer-identification).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - imfer
   - rebuttal
@@ -15,10 +17,14 @@ examples:
   - Use imfer rebuttal for this task
   - Help me apply imfer rebuttal to my current project
 name_zh: "《IMF Economic Review》审稿回复"
+description_ar: "استخدمه عند وصول R&R أو رسالة قرار من IMF Economic Review (IMFER) والحاجة إلى استراتيجية خطاب رد للجنة محكمين مزدوجة أكاديمية/سياسية. يخطط الرد ويصوغه؛ ويعود إلى imfer-submission لفحص إعادة التقديم ولا يعيد تشغيل التعريف الأصلي (imfer-identification)."
 description_zh: "收到 IMF Economic Review 的 R&R 或决定信后，规划面向学术与政策双重审稿人小组的回复信：读懂编辑信的重点排序，决定哪些让步、哪些反驳、哪些延后，并把审稿意见转成具体修改计划。"
 examples_zh:
   - "收到 IMF Economic Review 的 R&R，帮我按编辑信的重点起草逐条回复策略"
   - "审稿人要求补充新的识别检验，回复信里该答应还是解释现有证据已足够？"
+examples_ar:
+  - "استخدم رد IMF Economic Review لهذه المهمة"
+  - "ساعدني في تطبيق رد IMF Economic Review على مشروعي الحالي"
 ---
 
 # Rebuttal Strategy (imfer-rebuttal)

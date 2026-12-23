@@ -1,5 +1,6 @@
 ---
 name: "eer-theory-model"
+name_ar: "نموذج EER النظري"
 description: >-
   Use when a European Economic Review (EER) manuscript needs a theoretical model built or tightened — a pure-theory result, a quantitative/structural macro model, or a conceptual frame disciplining an empirical paper. Sharpens the model's contribution, assumptions, and link to data; it does not run the empirical identification or robustness.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - eer
   - theory
@@ -16,10 +18,14 @@ examples:
   - Use eer theory model for this task
   - Help me apply eer theory model to my current project
 name_zh: "《European Economic Review》理论模型"
+description_ar: "استخدمها عندما تحتاج مخطوطة European Economic Review (EER) إلى بناء نموذج نظري أو تشديده — نتيجة نظرية بحتة، أو نموذج كلي كمي/بنيوي، أو إطار مفاهيمي يضبط ورقة تجريبية. تشحذ إسهام النموذج وافتراضاته وصلته بالبيانات؛ ولا تشغّل التحديد التجريبي أو المتانة."
 description_zh: "为 European Economic Review 稿件构建或收紧理论模型：纯理论命题的清晰性与一般性、宏观/结构模型的校准估计与数据映射、或为实证论文提供机制框架，并说明假设合理性与模型的边际贡献；不做实证识别或稳健性。"
 examples_zh:
   - "审稿人说看不出我 EER 论文里的模型有什么用，帮我重写模型的贡献和与数据的联系"
   - "帮我检查这个 European Economic Review 理论模型的假设是不是太多、能否再收紧"
+examples_ar:
+  - "استخدم نموذج EER النظري لهذه المهمة"
+  - "ساعدني في تطبيق نموذج EER النظري على مشروعي الحالي"
 ---
 
 # Theory & Model Craft (eer-theory-model)

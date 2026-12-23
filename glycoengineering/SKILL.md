@@ -1,5 +1,6 @@
 ---
 name: glycoengineering
+name_ar: "هندسة الغليكوزيل البروتيني"
 description: >-
   Analyzes and engineers protein glycosylation by scanning canonical
   N-glycosylation sequons, describing S/T-rich regions, checking curated glycan
@@ -12,17 +13,22 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - glycoengineering
 examples:
   - Use glycoengineering for this task
   - Help me apply glycoengineering to my current project
 name_zh: "糖基化工程分析"
+description_ar: "يحلل جليكوزيل البروتينات ويهندسه بمسح تسلسلات N-غليكوزيل القياسية، ووصف المناطق الغنية بـ S/T، والتحقق من أدلة الجليكان المنسقة، وإعداد سير عمل NetNGlyc وNetOGlyc وGlycoSHIELD. استخدمه لهندسة البروتينات السكرية، وجليكوزيل Fc للأجسام المضادة، وتدريع الجليكان، وتفسير البيانات الجليكوبروتينية الخاصة بمواقع محددة."
 description_zh: >-
   扫描经典 N-糖基化序列并描述富含丝氨酸和苏氨酸的区域，结合数据库糖基化证据以及 NetNGlyc、NetOGlyc、GlycoSHIELD 流程分析抗体 Fc 糖基化和聚糖屏蔽。
 examples_zh:
   - "分析这个抗体序列的 N-糖基化位点，并比较不同糖型的屏蔽效果。"
   - "检查这条蛋白序列的 S/T 富集区域，判断哪些位点值得做 O-GalNAc 预测。"
+examples_ar:
+  - "استخدم هندسة الغليكوزيل البروتيني لهذه المهمة"
+  - "ساعدني في تطبيق هندسة الغليكوزيل البروتيني على مشروعي الحالي"
 ---
 
 # Glycoengineering

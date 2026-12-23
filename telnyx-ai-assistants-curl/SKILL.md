@@ -1,5 +1,6 @@
 ---
 name: "telnyx-ai-assistants-curl"
+name_ar: "مساعدو الذكاء الاصطناعي الصوتيون — REST API (curl)"
 description: >-
   AI voice assistants with custom instructions, knowledge bases, and tool integrations.
 author: "telnyx"
@@ -8,6 +9,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - ai
@@ -17,10 +19,14 @@ examples:
   - Use telnyx ai assistants curl for this task
   - Help me apply telnyx ai assistants curl to my current project
 name_zh: "Telnyx AI 语音助手配置（cURL）"
+description_ar: "مساعدو صوت بالذكاء الاصطناعي بتعليمات مخصصة وقواعد معرفة وتكاملات أدوات."
 description_zh: "用 curl 调用 Telnyx REST API 管理 AI 语音助手：创建和更新助手，配置自定义指令、模型、知识库以及工具集成。"
 examples_zh:
   - "用 curl 创建一个 Telnyx AI 语音助手并设置系统指令"
   - "用 curl 给现有 AI 助手挂一个新的知识库"
+examples_ar:
+  - "استخدم مساعدو الذكاء الاصطناعي الصوتيون — REST API (curl) لهذه المهمة"
+  - "ساعدني في تطبيق مساعدو الذكاء الاصطناعي الصوتيون — REST API (curl) على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

@@ -1,5 +1,6 @@
 ---
 name: "soda-writing-style"
+name_ar: "أسلوب كتابة SODA"
 description: >-
   Use when writing or revising a SODA (ACM-SIAM Symposium on Discrete Algorithms) paper — headline bounds stated exactly, the title-page abstract that wins bidding, a first-ten-pages overview for triage readers, prior-bound comparison tables, and prose discipline for an uncapped full-version document.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - soda
   - style
@@ -15,10 +17,14 @@ examples:
   - Use soda writing style for this task
   - Help me apply soda writing style to my current project
 name_zh: "SODA 写作风格"
+description_ar: "استخدمه عند كتابة أو تنقيح ورقة SODA (ACM-SIAM Symposium on Discrete Algorithms) — الحدود الرئيسية معلنة بدقة، وملخص صفحة العنوان الذي يفوز بالمزايدة، ونظرة عامة في أول عشر صفحات لقرّاء الفرز، وجداول مقارنة الحدود السابقة، وانضباط النثر لمستند نسخة كاملة بلا حدّ للصفحات."
 description_zh: "撰写或修改 SODA 论文：精确陈述核心界限，写好能吸引程序委员会分诊的标题页摘要，为快速审阅者准备前十页概览，用对比表呈现与既有界限的比较，并把握无页数限制完整版的层次组织。"
 examples_zh:
   - "帮我改写 SODA 论文的摘要和前几页概览以吸引分诊"
   - "帮我按 SODA 写作风格整理算法界限对比表和定理陈述"
+examples_ar:
+  - "استخدم أسلوب كتابة SODA لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب كتابة SODA على مشروعي الحالي"
 ---
 
 # SODA Writing Style

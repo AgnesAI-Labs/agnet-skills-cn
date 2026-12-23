@@ -1,5 +1,6 @@
 ---
 name: bookkeeping-automation
+name_ar: "أتمتة مسك الدفاتر"
 description: >-
   Automate bookkeeping workflows by parsing bank statements (CSV/OFX/QIF),
   categorizing transactions using rules or an LLM, reconciling accounts,
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - bookkeeping
   - bank-statements
@@ -22,11 +24,15 @@ examples:
   - Use bookkeeping automation for this task
   - Help me apply bookkeeping automation to my current project
 name_zh: "簿记自动化"
+description_ar: "أتمتة سير عمل مسك الدفاتر عبر تحليل كشوف الحسابات البنكية (CSV/OFX/QIF)، وتصنيف المعاملات بقواعد أو LLM، ومطابقة الحسابات، وإنشاء تقارير المصروفات، واكتشاف التكرارات. تُستخدم عند: أتمتة تصنيف المعاملات، أو بناء خطوط أنابيب المطابقة، أو معالجة صادرات البنوك، أو إنشاء ملخصات المصروفات دون إدخال يدوي."
 description_zh: >-
   自动化簿记流程，解析 CSV、OFX、QIF 银行对账单，按规则或用大语言模型对交易分类，完成对账、去重并生成费用报告。
 examples_zh:
   - "把这份三月的银行 CSV 对账单分类并生成费用汇总"
   - "帮我用 OFX 对账单和账面记录做一次余额对账"
+examples_ar:
+  - "استخدم أتمتة مسك الدفاتر لهذه المهمة"
+  - "ساعدني في تطبيق أتمتة مسك الدفاتر على مشروعي الحالي"
 ---
 
 # Bookkeeping Automation

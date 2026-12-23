@@ -1,5 +1,6 @@
 ---
 name: "colt-reproducibility"
+name_ar: "قابلية تكرار COLT"
 description: >-
   Use when strengthening the reproducibility of a COLT (Conference on Learning Theory) paper, where reproducing means re-deriving — complete proofs, explicit assumptions, tracked constants, correctly invoked external results, self-contained notation — plus seeds and scripts for any numerical illustration the paper carries.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - colt
   - reproducibility
@@ -15,10 +17,14 @@ examples:
   - Use colt reproducibility for this task
   - Help me apply colt reproducibility to my current project
 name_zh: "COLT 可复现性"
+description_ar: "استخدمه عند تقوية قابلية تكرار ورقة COLT (Conference on Learning Theory)، حيث يعني التكرار إعادة الاشتقاق — براهين كاملة، وافتراضات صريحة، وثوابت متتبعة، ونتائج خارجية مستدعاة بصحة، وترميز مكتفٍ بذاته — بالإضافة إلى البذور والسكربتات لأي توضيح عددي تحمله الورقة."
 description_zh: "强化 COLT 论文的可复现性：在该刊语境下复现意味着可重新推导，要求完整证明、显式假设、常数记账、正确引用外部结果、自足记号，以及为数值示意提供种子和脚本。"
 examples_zh:
   - "帮我审计 COLT 论文的证明附录是否自足可重新推导，假设和常数是否交代清楚"
   - "帮我整理 COLT 论文的外部定理引用和记号表，确保每个引理都能独立核对"
+examples_ar:
+  - "استخدم قابلية تكرار COLT لهذه المهمة"
+  - "ساعدني في تطبيق قابلية تكرار COLT على مشروعي الحالي"
 ---
 
 # COLT Reproducibility

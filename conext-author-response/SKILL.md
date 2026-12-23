@@ -1,5 +1,6 @@
 ---
 name: "conext-author-response"
+name_ar: "رد مؤلفي CoNEXT"
 description: >-
   Use when drafting ACM CoNEXT author responses, covering the initial-review rebuttal and — distinctively — the one-shot "major" revision response letter that must stay double-anonymous, map every "minimum necessary change" to a concrete tracked edit, and survive a single re-review by the original reviewers and a shepherd under PACMNET.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - conext
   - author
@@ -16,10 +18,14 @@ examples:
   - Use conext author response for this task
   - Help me apply conext author response to my current project
 name_zh: "ACM CoNEXT 审稿回复"
+description_ar: "استخدمه عند صياغة ردود مؤلفي ACM CoNEXT، ويغطي رد المراجعة الأولية — والمميز — خطاب رد المراجعة «الكبرى» لمرة واحدة الذي يجب أن يبقى مزدوج التعمية، ويربط كل «تغيير أدنى ضروري» بتعديل ملموس متتبع، ويصمد أمام مراجعة إعادة واحدة من المراجعين الأصليين وراعٍ تحت PACMNET."
 description_zh: "起草 ACM CoNEXT 的两类作者答复：初审审稿回复与一次性的 major revision 回复信，后者须保持双盲、把每条最小必要修改对应到具体修订位置，以通过原审稿人和 shepherd 的唯一一次复审。"
 examples_zh:
   - "CoNEXT 初审意见出来了，帮我写 rebuttal"
   - "CoNEXT 给了 one-shot major revision，帮我逐条对应修改并写回复信"
+examples_ar:
+  - "استخدم رد مؤلفي CoNEXT لهذه المهمة"
+  - "ساعدني في تطبيق رد مؤلفي CoNEXT على مشروعي الحالي"
 ---
 
 # CoNEXT Author Response

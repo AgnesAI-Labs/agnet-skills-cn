@@ -1,5 +1,6 @@
 ---
 name: testing-library
+name_ar: "Testing Library لاختبار الواجهات"
 description: >-
   Test UI components the way users interact with them using Testing Library —
   query by role, text, and label instead of implementation details. Use when
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - testing
   - react
@@ -23,11 +25,15 @@ examples:
   - Use testing library for this task
   - Help me apply testing library to my current project
 name_zh: "Testing Library 组件测试"
+description_ar: "اختبر مكوّنات واجهة المستخدم بالطريقة التي يتفاعل بها المستخدمون باستخدام Testing Library — استعلم بالدور والنص والتسمية بدل تفاصيل التنفيذ. يُستخدم عندما يطلب أحدهم «اختبار مكوّنات React» أو «Testing Library» أو «اختبار موجّه للمستخدم» أو «اختبار إمكانية الوصول» أو «الاختبار دون تفاصيل التنفيذ» أو «عرض المكوّنات والاستعلام عنها في الاختبارات». يغطي React Testing Library والاستعلامات وأحداث المستخدم والاختبار غير المتزامن وتأكيدات إمكانية الوصول."
 description_zh: >-
   使用 Testing Library 从用户视角测试 UI 组件，按角色、文本和标签查询而非实现细节，覆盖 React Testing Library、用户事件、异步测试和无障碍断言。
 examples_zh:
   - "帮我用 React Testing Library 给这个表单组件写测试，按 label 查询元素"
   - "这个组件测试依赖 test id，帮我改成基于角色和文本的查询方式"
+examples_ar:
+  - "استخدم Testing Library لاختبار الواجهات لهذه المهمة"
+  - "ساعدني في تطبيق Testing Library لاختبار الواجهات على مشروعي الحالي"
 ---
 
 # Testing Library

@@ -1,5 +1,6 @@
 ---
 name: chief-customer-officer-advisor
+name_ar: "مستشار مسؤول العملاء"
 description: >-
   Use for retention strategy, customer segmentation or CS team sizing decisions
   (GRR vs NRR, churn causes, pooled vs named CSMs). Runs
@@ -11,6 +12,7 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - chief
   - customer
@@ -20,11 +22,15 @@ examples:
   - Use chief customer officer advisor for this task
   - Help me apply chief customer officer advisor to my current project
 name_zh: "首席客户官顾问"
+description_ar: "تُستخدم لاستراتيجية الاحتفاظ أو تقسيم العملاء أو قرارات حجم فريق CS (GRR مقابل NRR، أسباب التسرّب، CSMs مجمّعون مقابل مسمّون). تشغّل retention_decomposition_analyzer.py وcustomer_segmentation_designer.py وcs_coverage_calculator.py."
 description_zh: >-
   面向首席客户官的客户战略支持，涵盖留存拆解、客户分层设计、CS 团队覆盖模型和招聘顺序，帮助判断毛留存与 NRR 是否真实健康。
 examples_zh:
   - "帮我拆解一下我们的留存数据，看看 GRR 和 NRR 差距背后的流失原因"
   - "客户越来越多，帮我们设计分层方案并算算需要多少客户成功经理"
+examples_ar:
+  - "استخدم مستشار مسؤول العملاء لهذه المهمة"
+  - "ساعدني في تطبيق مستشار مسؤول العملاء على مشروعي الحالي"
 ---
 
 # Chief Customer Officer Advisor

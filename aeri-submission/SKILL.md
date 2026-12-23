@@ -1,5 +1,6 @@
 ---
 name: "aeri-submission"
+name_ar: "تقديم AER: Insights"
 description: >-
   Use when running the final pre-submission preflight for American Economic Review: Insights (AER: Insights) via the AEA/ScholarOne submission system — the word-count and exhibit-count gates, abstract limit, fees, author metadata, declarations, and the AEA Data and Code Availability Policy. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - aeri
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use aeri submission for this task
   - Help me apply aeri submission to my current project
 name_zh: "《American Economic Review: Insights》投稿检查"
+description_ar: "يُستخدم عند إجراء الفحص النهائي قبل تقديم American Economic Review: Insights (AER: Insights) عبر نظام AEA/ScholarOne — بوابات عدد الكلمات وعدد المعروضات، وحد الملخص، والرسوم، وبيانات المؤلف، والإقرارات، وسياسة توفر البيانات والشيفرة في AEA. فحوص نهائية؛ ولا يصوغ المحتوى."
 description_zh: "通过 AEA/ScholarOne 投《American Economic Review: Insights》（AER: Insights）前的预检：正文 7000 词及每图扣 200 词、最多五个图表的硬门槛、100 词摘要、费用、作者元数据、声明与数据代码可用政策。"
 examples_zh:
   - "明天投 AER Insights，帮我核对字数和图表数量会不会触发自动退回"
   - "AER Insights 投稿需要哪些声明和文件？帮我列个投稿前清单"
+examples_ar:
+  - "استخدم تقديم AER: Insights لهذه المهمة"
+  - "ساعدني في تطبيق تقديم AER: Insights على مشروعي الحالي"
 ---
 
 # Submission Preflight (aeri-submission)

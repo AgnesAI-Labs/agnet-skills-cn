@@ -1,5 +1,6 @@
 ---
 name: "jpube-writing-style"
+name_ar: "أسلوب الكتابة في JPubE"
 description: >-
   Use when polishing prose for a Journal of Public Economics (JPubE / JPubEc) manuscript — a 250-word abstract stating purpose, results, and policy conclusion; an intro that lands the government-role question; author-date references; and clear translation of estimates into welfare terms. Late-stage polish; it does not change the analysis.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jpube
   - style
@@ -15,10 +17,14 @@ examples:
   - Use jpube writing style for this task
   - Help me apply jpube writing style to my current project
 name_zh: "《Journal of Public Economics》写作规范"
+description_ar: "استخدم هذه المهارة عند صقل نثر مخطوطة مجلة الاقتصاد العام (JPubE / JPubEc) — ملخص من 250 كلمة يحدد الغرض والنتائج واستنتاج السياسة العامة؛ ومقدمة تطرح سؤال دور الحكومة؛ ومراجع بنظام المؤلف-التاريخ؛ وترجمة واضحة للتقديرات إلى مفاهيم الرفاه. صقل في المرحلة المتأخرة؛ ولا يغيّر التحليل."
 description_zh: "润色 JPubE 稿件的英文行文：不超过 250 词且写明目的、主要结果和政策结论的摘要，直入政府角色问题的引言，作者-年份引用，以及把估计结果翻译成福利或财政代价。晚期润色，不改分析。"
 examples_zh:
   - "帮我把 JPubE 摘要压到 250 词并突出政策结论"
   - "这段还没说清公共经济学问题就先报结果了，帮我改写引言"
+examples_ar:
+  - "استخدم أسلوب الكتابة في JPubE لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب الكتابة في JPubE على مشروعي الحالي"
 ---
 
 # Writing Style (jpube-writing-style)

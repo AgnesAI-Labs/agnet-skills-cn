@@ -1,5 +1,6 @@
 ---
 name: "environmental-science-and-technology"
+name_ar: "Environmental Science & Technology"
 description: >-
   Use when targeting Environmental Science & Technology (ES&T) or deciding whether an environmental science or engineering manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - environmental
   - science
@@ -16,10 +18,14 @@ examples:
   - Use environmental science and technology for this task
   - Help me apply environmental science and technology to my current project
 name_zh: "《Environmental Science & Technology》期刊匹配"
+description_ar: "استخدمها عند استهداف Environmental Science & Technology (ES&T) أو تقرير ما إذا كانت مخطوطة علوم أو هندسة بيئية تناسب هذه المنصة. ترمّز ملاءمة المجلة، وتأطيرها، ومعيار الطريقة والأدلة، وأسلوبها الداخلي، وإعادة التحقق الرسمي عند التقديم، واستدلالات الرفض المكتبي."
 description_zh: "判断环境科学与工程稿件是否适合 ACS 旗舰刊 Environmental Science & Technology（ES&T）：从分子环境化学到环境系统、暴露科学、绿色工程和环境政策，要求清晰的机理或定量推进和明确环境相关性；短篇紧急结果可考虑 ES&T Letters。"
 examples_zh:
   - "我的环境催化论文该投 ES&T 还是 ES&T Letters，帮我判断一下"
   - "帮我按 Environmental Science & Technology 的机理和定量推进标准评估这篇稿件够不够格"
+examples_ar:
+  - "استخدم Environmental Science & Technology لهذه المهمة"
+  - "ساعدني في تطبيق Environmental Science & Technology على مشروعي الحالي"
 ---
 
 # Environmental Science & Technology (environmental-science-and-technology)

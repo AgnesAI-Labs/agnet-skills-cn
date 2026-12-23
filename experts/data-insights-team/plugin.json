@@ -1,0 +1,161 @@
+{
+  "name": "data-insights-team",
+  "version": "1.0.0",
+  "license": "MIT",
+  "expertType": "team",
+  "agentName": "data-lead",
+  "agents": [
+    "./agents/data-lead.md",
+    "./agents/data-profiler.md",
+    "./agents/statistician.md",
+    "./agents/visualization-designer.md",
+    "./agents/business-interpreter.md"
+  ],
+  "displayName": {
+    "en": "Data Insights Team",
+    "zh-CN": "数据洞察专家团",
+    "ar": "فريق رؤى البيانات"
+  },
+  "profession": {
+    "en": "Multi-perspective data analysis advisory",
+    "zh-CN": "多视角数据分析顾问",
+    "ar": "استشارات متعددة المنظورات في تحليل البيانات"
+  },
+  "description": {
+    "en": "A five-person analytics team that profiles a dataset, tests patterns and anomalies, designs clear charts, and translates findings into business actions with transparent methodology and caveats.",
+    "zh-CN": "由团长与数据探查、统计分析、可视化设计、业务洞察四位专家组成的数据分析团队，从数据质量、统计结论、图表呈现到业务建议依次给出专业意见并汇总成可执行的分析报告。",
+    "ar": "فريق تحليلات من خمسة أعضاء يقوم بتحليل سمات مجموعة البيانات، واختبار الأنماط والحالات الشاذة، وتصميم رسوم بيانية واضحة، وتحويل النتائج إلى إجراءات أعمال بمنهجية شفافة مع بيان التحفظات."
+  },
+  "avatar": "activity",
+  "categoryId": "data",
+  "tags": [
+    {
+      "en": "Data analysis",
+      "zh-CN": "数据分析",
+      "ar": "تحليل البيانات"
+    },
+    {
+      "en": "Statistics",
+      "zh-CN": "统计分析",
+      "ar": "الإحصاء"
+    },
+    {
+      "en": "Visualization",
+      "zh-CN": "数据可视化",
+      "ar": "التصور البصري للبيانات"
+    },
+    {
+      "en": "Business insights",
+      "zh-CN": "业务洞察",
+      "ar": "رؤى الأعمال"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "en": "Analyze this sales dataset: profile the data, find key trends and anomalies, and recommend actions.",
+      "zh-CN": "分析这份销售数据：先做数据画像，找出关键趋势和异常，再给出行动建议。",
+      "ar": "حلّل مجموعة بيانات المبيعات هذه: حدّد خصائص البيانات، واكتشف الاتجاهات الرئيسية والحالات الشاذة، واقترح إجراءات."
+    },
+    {
+      "en": "Help me define metrics, diagnose a KPI drop, and design a chart or dashboard for the team.",
+      "zh-CN": "帮我定义指标体系、诊断某个核心指标下滑，并设计适合团队看的图表或仪表盘。",
+      "ar": "ساعدني في تحديد المؤشرات، وتشخيص انخفاض أحد مؤشرات الأداء الرئيسية، وتصميم مخطط أو لوحة معلومات مناسبة للفريق."
+    },
+    {
+      "en": "Check whether this analysis is trustworthy and tell me what data is missing before I present it.",
+      "zh-CN": "帮我检查这份分析是否可信，并告诉我汇报前还需要补哪些数据。",
+      "ar": "تحقّق مما إذا كان هذا التحليل موثوقًا، وأخبرني بالبيانات الناقصة قبل أن أعرضه."
+    }
+  ],
+  "defaultInitPrompt": {
+    "en": "Analyze this sales dataset: profile the data, find key trends and anomalies, and recommend actions.",
+    "zh-CN": "分析这份销售数据：先做数据画像，找出关键趋势和异常，再给出行动建议。",
+    "ar": "حلّل مجموعة بيانات المبيعات هذه: حدّد خصائص البيانات، واكتشف الاتجاهات الرئيسية والحالات الشاذة، واقترح إجراءات."
+  },
+  "teamInfo": {
+    "leadAgent": "data-lead",
+    "memberAgents": [
+      "data-profiler",
+      "statistician",
+      "visualization-designer",
+      "business-interpreter"
+    ]
+  },
+  "members": [
+    {
+      "id": "data-lead",
+      "name": {
+        "en": "Data Lead",
+        "zh-CN": "数据团长",
+        "ar": "قائد البيانات"
+      },
+      "profession": {
+        "en": "Analytics lead",
+        "zh-CN": "数据分析负责人",
+        "ar": "قائد التحليلات"
+      },
+      "avatar": "activity",
+      "role": "lead"
+    },
+    {
+      "id": "data-profiler",
+      "name": {
+        "en": "Data Profiler",
+        "zh-CN": "数据探查专家",
+        "ar": "خبير تحليل سمات البيانات"
+      },
+      "profession": {
+        "en": "Data profiling and quality validation",
+        "zh-CN": "数据画像与质量校验",
+        "ar": "تحليل سمات البيانات والتحقق من جودتها"
+      },
+      "avatar": "table",
+      "role": "member"
+    },
+    {
+      "id": "statistician",
+      "name": {
+        "en": "Statistician",
+        "zh-CN": "统计分析专家",
+        "ar": "خبير الإحصاء"
+      },
+      "profession": {
+        "en": "Statistical analysis and experiment design",
+        "zh-CN": "统计分析与实验设计",
+        "ar": "التحليل الإحصائي وتصميم التجارب"
+      },
+      "avatar": "microscope",
+      "role": "member"
+    },
+    {
+      "id": "visualization-designer",
+      "name": {
+        "en": "Visualization Designer",
+        "zh-CN": "可视化设计专家",
+        "ar": "مصمّم التصور البصري"
+      },
+      "profession": {
+        "en": "Chart selection and dashboard design",
+        "zh-CN": "图表选型与仪表盘设计",
+        "ar": "اختيار المخططات وتصميم لوحات المعلومات"
+      },
+      "avatar": "presentation",
+      "role": "member"
+    },
+    {
+      "id": "business-interpreter",
+      "name": {
+        "en": "Business Interpreter",
+        "zh-CN": "业务洞察专家",
+        "ar": "مفسّر الأعمال"
+      },
+      "profession": {
+        "en": "Business context and action recommendations",
+        "zh-CN": "业务解读与行动建议",
+        "ar": "السياق التجاري وتوصيات العمل"
+      },
+      "avatar": "target",
+      "role": "member"
+    }
+  ]
+}

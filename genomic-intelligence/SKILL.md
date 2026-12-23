@@ -1,5 +1,6 @@
 ---
 name: genomic-intelligence
+name_ar: "نماذج Genomic Intelligence"
 description: >-
   Predicts regulatory features, gene structure, and expression directly from DNA
   sequence using Genomic Intelligence's hosted transformer DNA language models —
@@ -17,6 +18,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - genomic
   - intelligence
@@ -24,11 +26,15 @@ examples:
   - Use genomic intelligence for this task
   - Help me apply genomic intelligence to my current project
 name_zh: "Genomic Intelligence 序列预测"
+description_ar: "يتنبأ بالسمات التنظيمية وبنية الجينات والتعبير مباشرةً من تسلسل DNA باستخدام نماذج لغة DNA المحوّلة المستضافة لدى Genomic Intelligence — دون GPU محلي أو أوزان نموذج. ست مهام عبر REST API وخادم MCP مستضاف (عرض عام تجريبي بلا مفتاح): مناطق المحفّزات، ومواقع مانح/مستقبل splice، ونشاط المعزّز، وحالة الكروماتين، والتسلسل إلى التعبير (log TPM)، والتنميط الجيني de-novo، بالإضافة إلى سير عمل مركّب للعثور على الجينات ثم التنبؤ بالتعبير. يُستخدم عندما يملك المستخدم رمز جين أو منطقة جينومية أو تسلسل DNA/FASTA ويريد أيًّا من هذه التنبؤات، أو يذكر Genomic Intelligence أو genomicintelligence.ai أو api.genomicintelligence.ai أو mcp.genomicintelligence.ai."
 description_zh: >-
   通过 Genomic Intelligence 托管的 DNA 语言模型服务预测调控元件、剪接位点、增强子活性、染色质状态和表达水平，并进行从头基因注释，无需本地 GPU。
 examples_zh:
   - "用 Genomic Intelligence 预测这段启动子序列的增强子活性和染色质状态"
   - "给我这个基因符号的序列做剪接供体和受体位点预测"
+examples_ar:
+  - "استخدم نماذج Genomic Intelligence لهذه المهمة"
+  - "ساعدني في تطبيق نماذج Genomic Intelligence على مشروعي الحالي"
 ---
 
 # Genomic Intelligence — DNA Sequence Models

@@ -1,5 +1,6 @@
 ---
 name: "jmf-review-process"
+name_ar: "عملية المراجعة — JMF"
 description: >-
   Use to understand how the Journal of Marriage and Family (JMF) evaluates a manuscript — double-blind anonymous peer review, editor and reviewer roles (typically three reviewers, ~21-day review window), the revise-and-resubmit pathway, and what triggers desk handling. Sets expectations and shapes the paper to survive review; it does not contact editors.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jmf
   - review
@@ -16,10 +18,14 @@ examples:
   - Use jmf review process for this task
   - Help me apply jmf review process to my current project
 name_zh: "《Journal of Marriage and Family》审稿流程"
+description_ar: "استخدمها لفهم كيفية تقييم Journal of Marriage and Family (JMF) للمخطوطة — مراجعة أقران مجهولة مزدوجة التعمية، وأدوار المحرر والمراجعين (عادة ثلاثة مراجعين، نافذة مراجعة ~21 يومًا)، ومسار مراجعة وإعادة التقديم، وما يستدعي التعامل المكتبي. تضبط التوقعات وتشكّل الورقة لتصمد في المراجعة؛ ولا تتواصل مع المحررين."
 description_zh: "提前了解《Journal of Marriage and Family》（JMF）如何评审稿件：双盲匿名评审、编辑与通常三位审稿人的分工、约 21 天的审稿窗口、返修路径以及哪些情形会触发编辑直接处理稿件，帮助作者对照潜在审稿意见提前修改并预判周期。"
 examples_zh:
   - "JMF 投稿后一般多久出初审结果，返修和直接拒稿各是什么信号？"
   - "投稿前想知道 JMF 编辑在什么情况下会直接处理稿件，帮我梳理一下"
+examples_ar:
+  - "استخدم عملية المراجعة — JMF لهذه المهمة"
+  - "ساعدني في تطبيق عملية المراجعة — JMF على مشروعي الحالي"
 ---
 
 # Review Process (jmf-review-process)

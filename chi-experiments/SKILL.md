@@ -1,5 +1,6 @@
 ---
 name: "chi-experiments"
+name_ar: "تجارب CHI"
 description: >-
   Use when designing or auditing the studies behind an ACM CHI paper — matching evidence shape to contribution type, powering quantitative experiments, making qualitative work rigorous and auditable, reporting participants and ethics properly, and avoiding the ADR-Data and ADR-Method screening grounds.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - chi
   - experiments
@@ -15,10 +17,14 @@ examples:
   - Use chi experiments for this task
   - Help me apply chi experiments to my current project
 name_zh: "ACM CHI 实验设计"
+description_ar: "تُستخدم عند تصميم أو تدقيق الدراسات وراء ورقة ACM CHI — مطابقة شكل الأدلة لنوع المساهمة، وتزويد التجارب الكمية بالقوة المناسبة، وجعل العمل النوعي صارمًا وقابلًا للتدقيق، وإبلاغ المشاركين والأخلاقيات بشكل صحيح، وتجنب أسس الفحص ADR-Data وADR-Method."
 description_zh: "设计或审查 ACM CHI 论文背后的人因研究：让证据形式匹配贡献类型、为定量实验做效能分析、让定性研究严谨可审计、规范报告参与者与伦理，并避开 ADR-Data 与 ADR-Method 筛选退稿理由。"
 examples_zh:
   - "帮我审查这篇 CHI 论文的用户实验，是否会让 ADR-Method 筛掉？"
   - "CHI 的访谈研究怎么报告参与者和伦理信息才够严谨？"
+examples_ar:
+  - "استخدم تجارب CHI لهذه المهمة"
+  - "ساعدني في تطبيق تجارب CHI على مشروعي الحالي"
 ---
 
 # CHI Experiments and Studies

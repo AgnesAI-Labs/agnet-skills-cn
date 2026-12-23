@@ -1,5 +1,6 @@
 ---
 name: cpo-advisor
+name_ar: "مستشار المنتج"
 description: >-
   Product leadership: PMF measurement, product vision, portfolio investment,
   product org design, board product reporting. Use whenever the user asks if
@@ -10,6 +11,7 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
+category_name_ar: "التصميم والإبداع"
 tags:
   - cpo
   - advisor
@@ -17,11 +19,15 @@ examples:
   - Use cpo advisor for this task
   - Help me apply cpo advisor to my current project
 name_zh: "CPO 产品顾问"
+description_ar: "قيادة المنتج: قياس PMF، ورؤية المنتج، واستثمار المحفظة، وتصميم تنظيم المنتج، وتقارير المنتج لمجلس الإدارة. استخدمه كلما سأل المستخدم هل لديهم PMF أو كيف يوزعون الاستثمار بين المنتجات."
 description_zh: >-
   面向首席产品官的战略决策支持：产品市场匹配度 PMF 评估、产品愿景、产品组合投资分配、产品组织设计和董事会产品汇报。
 examples_zh:
   - "帮我从留存、参与度、满意度和增长几个维度评估我们的 PMF 处于什么水平"
   - "我们有四条产品线，帮我分析该怎么分配研发投入，哪些该加大哪些该收缩"
+examples_ar:
+  - "استخدم مستشار المنتج لهذه المهمة"
+  - "ساعدني في تطبيق مستشار المنتج على مشروعي الحالي"
 ---
 
 # CPO Advisor

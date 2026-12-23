@@ -1,5 +1,6 @@
 ---
 name: "hpca-reproducibility"
+name_ar: "قابلية استنساخ HPCA"
 description: >-
   Use when strengthening HPCA reproducibility: pinning the result chain from simulator commit through config, workload, sampled region, and statistics, building one manifest per figure, recording machine state for silicon runs, and keeping the environment resurrectable for the IEEE artifact-badging round.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - hpca
   - reproducibility
@@ -15,10 +17,14 @@ examples:
   - Use hpca reproducibility for this task
   - Help me apply hpca reproducibility to my current project
 name_zh: "HPCA 可复现性"
+description_ar: "استخدمه عند تعزيز قابلية استنساخ HPCA: تثبيت سلسلة النتائج من commit المحاكي عبر الإعداد وحمل العمل والمنطقة المأخوذة كعينة والإحصاءات، وبناء بيان manifest واحد لكل شكل، وتسجيل حالة الجهاز لتشغيلات العتاد، وإبقاء البيئة قابلة للإحياء في جولة شارات مواد IEEE."
 description_zh: "提升 HPCA 论文结果的可复现性：从模拟器 commit 到配置、负载、采样区和统计结果逐环锁定，为每张图建立 manifest，记录真实芯片的运行环境并保证环境可重建，服务 IEEE 产物徽章评审。"
 examples_zh:
   - "帮我给 HPCA 论文的每张图建 manifest，从模拟器 commit 到统计脚本都能追溯"
   - "我们做的是真实芯片实验，怎么记录机器状态才能让 artifact evaluator 复现？"
+examples_ar:
+  - "استخدم قابلية استنساخ HPCA لهذه المهمة"
+  - "ساعدني في تطبيق قابلية استنساخ HPCA على مشروعي الحالي"
 ---
 
 # HPCA Reproducibility

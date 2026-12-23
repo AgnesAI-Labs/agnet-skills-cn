@@ -1,17 +1,23 @@
 ---
 name: acreadiness-assess
+name_ar: "تقييم جاهزية AgentRC"
 name_zh: "AI 就绪度评估"
+description_ar: "يشغّل تقييم جاهزية AgentRC على المستودع الحالي وينتج لوحة معلومات HTML ثابتة في reports/index.html. يغلّف `npx github:microsoft/agentrc readiness` ويسلّم العرض إلى الوكيل المخصص @ai-readiness-reporter. يدعم السياسات (--policy) للتقييم الخاص بالمؤسسة. يُستخدم عند طلب تقييم أو تدقيق أو تنقيط جاهزية مستودع للذكاء الاصطناعي."
 description: "Run the AgentRC readiness assessment on the current repository and produce a static HTML dashboard at reports/index.html. Wraps `npx github:microsoft/agentrc readiness` and hands off rendering to the @ai-readiness-reporter custom agent. Supports policies (--policy) for org-specific scoring. Use when asked to assess, audit, or score the AI readiness of a repo."
 description_zh: "对当前仓库运行 AgentRC 就绪度评估并生成静态 HTML 报告仪表盘，支持组织级自定义评分策略。当被要求评估、审计或给仓库的 AI 就绪度打分时使用。"
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 examples:
   - "Assess how AI-ready this repo is"
   - "Score this repository for agent readiness"
 examples_zh:
   - "评估这个仓库的 AI 就绪度"
   - "给这个仓库的智能体就绪程度打分"
+examples_ar:
+  - "قيّم مدى جاهزية هذا المستودع للذكاء الاصطناعي"
+  - "نقّط هذا المستودع لجاهزية الوكلاء"
 author: GitHub
 version: 1.0.0
 tags:

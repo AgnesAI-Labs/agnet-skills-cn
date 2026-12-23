@@ -1,5 +1,6 @@
 ---
 name: "icde-related-work"
+name_ar: "أعمال ICDE ذات الصلة"
 description: >-
   Use when positioning an IEEE ICDE submission against the database canon and neighboring venues, running a reinvention audit across SIGMOD, VLDB, EDBT, and shipping systems, handling two-round concurrency, distinguishing engineering delta from genuine novelty, and covering both the literature and production systems an ICDE reviewer expects.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - icde
   - related
@@ -16,10 +18,14 @@ examples:
   - Use icde related work for this task
   - Help me apply icde related work to my current project
 name_zh: "ICDE 相关工作"
+description_ar: "استخدمه عند تموضع تقديم IEEE ICDE مقابل قانون قواعد البيانات والمنصات المجاورة، وإجراء تدقيق إعادة الاختراع عبر SIGMOD وVLDB وEDBT والأنظمة الشحيحة، والتعامل مع التزامن ذي الجولتين، وتمييز الفرق الهندسي عن الأصالة الحقيقية، وتغطية الأدبيات والأنظمة الإنتاجية التي يتوقعها مراجع ICDE."
 description_zh: "将 IEEE ICDE 投稿放到数据库经典文献与邻近会议的坐标中：对 SIGMOD、VLDB、EDBT 及实际部署系统做重造审计，处理两轮审稿的并发工作，区分工程增量与真正新意，并同时覆盖审稿人期待的学术文献与生产系统。"
 examples_zh:
   - "审稿人说我的索引方法像 90 年代的旧工作，帮我在 ICDE 相关工作中说清新意"
   - "帮我检查 ICDE 投稿的相关工作有没有漏掉 SIGMOD 和 VLDB 上最近的系统"
+examples_ar:
+  - "استخدم أعمال ICDE ذات الصلة لهذه المهمة"
+  - "ساعدني في تطبيق أعمال ICDE ذات الصلة على مشروعي الحالي"
 ---
 
 # ICDE Related Work

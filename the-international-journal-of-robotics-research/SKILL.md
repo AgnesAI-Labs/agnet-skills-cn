@@ -1,5 +1,6 @@
 ---
 name: "the-international-journal-of-robotics-research"
+name_ar: "مجلة The International Journal of Robotics Research (IJRR)"
 description: >-
   Use when targeting The International Journal of Robotics Research (IJRR) or deciding whether a robotics manuscript fits this venue. Encodes the journal's fit, the longer-form conceptually-framed-and-general contribution bar, depth-and-generality rigor, the IJRR-vs-T-RO routing, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - international
   - journal
@@ -17,10 +19,14 @@ examples:
   - Use the international journal of robotics research for this task
   - Help me apply the international journal of robotics research to my current project
 name_zh: "《The International Journal of Robotics Research》期刊匹配"
+description_ar: "يُستخدم عند استهداف مجلة The International Journal of Robotics Research (IJRR) أو تحديد ما إذا كانت مخطوطة في الروبوتات تناسب هذه الوجهة. يشفّر ملاءمة المجلة ومعيار المساهمة الأطول تأطيرًا مفهوميًا وعمومية وعمق الصرامة وعموميتها وتوجيه الاختيار بين IJRR وT-RO وأسلوب المجلة وإعادة فحص التقديم الرسمي وتقارير الرفض الإداري."
 description_zh: "判断机器人学稿件是否适合投《The International Journal of Robotics Research》（IJRR）：该刊偏好长篇幅、概念化且具有普遍性和深度的基础研究，而非单一演示，并比较 IJRR 与 IEEE T-RO 的分流、考察体例与投稿门槛。"
 examples_zh:
   - "这篇提出通用机器人操控框架的长文适合投 IJRR 吗，还是更适合 T-RO"
   - "按 IJRR 对深度和普适性的要求帮我评估这篇机器人学稿件"
+examples_ar:
+  - "استخدم مجلة The International Journal of Robotics Research (IJRR) لهذه المهمة"
+  - "ساعدني في تطبيق مجلة The International Journal of Robotics Research (IJRR) على مشروعي الحالي"
 ---
 
 # The International Journal of Robotics Research (the-international-journal-of-robotics-research)

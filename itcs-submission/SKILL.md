@@ -1,5 +1,6 @@
 ---
 name: "itcs-submission"
+name_ar: "تقديم ورقة إلى ITCS"
 description: >-
   Use when auditing an ITCS submission for HotCRP readiness — the early-September abstract-then-paper deadlines, single-column >= 11pt format with no hard page limit, the first-10-pages merits window, complete proofs of all central claims, the lightweight double-blind sweep, and the archival-prior-publication check.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - itcs
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use itcs submission for this task
   - Help me apply itcs submission to my current project
 name_zh: "ITCS 投稿检查"
+description_ar: "يُستخدم عند تدقيق تقديم ITCS لجهوزية HotCRP — مواعيد الملخص ثم الورقة في أوائل سبتمبر، وتنسيق بعمود واحد >= 11pt دون حد صارم للصفحات، ونافذة الجدارة في أول 10 صفحات، وبراهين كاملة لكل الادعاءات المحورية، ومسح التعمية المزدوجة الخفيف، وفحص النشر المسبق الأرشيفي."
 description_zh: "核查 ITCS 的 HotCRP 投稿准备：9 月上旬先摘要后全文的截止、单栏不小于 11 磅且无硬性页数上限、前 10 页的亮点窗口、所有核心主张的完整证明、轻量双盲清理，以及已发表工作的归档检查。"
 examples_zh:
   - "帮我对 ITCS 投稿做提交前检查，重点看双盲和完整证明有没有齐"
   - "ITCS 没有页数上限，那前 10 页应该怎么安排才让新颖性被看到？"
+examples_ar:
+  - "استخدم تقديم ورقة إلى ITCS لهذه المهمة"
+  - "ساعدني في تطبيق تقديم ورقة إلى ITCS على مشروعي الحالي"
 ---
 
 # ITCS Submission

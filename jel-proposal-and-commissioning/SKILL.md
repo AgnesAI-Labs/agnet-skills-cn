@@ -1,5 +1,6 @@
 ---
 name: "jel-proposal-and-commissioning"
+name_ar: "المقترح والتكليف — JEL"
 description: >-
   Use when pitching a survey to the Journal of Economic Literature (JEL) editor before writing it — the ~10-page proposal route, the pre-proposal email, and understanding the commissioning process. Builds the proposal; it does not write the survey or run the AEA portal preflight (jel-submission).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jel
   - proposal
@@ -16,10 +18,14 @@ examples:
   - Use jel proposal and commissioning for this task
   - Help me apply jel proposal and commissioning to my current project
 name_zh: "《Journal of Economic Literature》选题提案"
+description_ar: "استخدمها عند تقديم مقترح مسح إلى محرر Journal of Economic Literature (JEL) قبل كتابته — مسار المقترح من ~10 صفحات، والبريد قبل المقترح، وفهم عملية التكليف. تبني المقترح؛ ولا تكتب المسح ولا تجري فحص بوابة AEA (jel-submission)."
 description_zh: "在动笔前向《Journal of Economic Literature》编辑提交约 10 页的综述计划书或先发预提案邮件，了解约稿流程与自投稿件路径，论证该领域值得综述并说明你的写作能力。"
 examples_zh:
   - "我想给 JEL 写一篇综述，帮我起草 10 页左右计划书"
   - "给 JEL 编辑的预提案邮件怎么写才能试探选题是否受关注"
+examples_ar:
+  - "استخدم المقترح والتكليف — JEL لهذه المهمة"
+  - "ساعدني في تطبيق المقترح والتكليف — JEL على مشروعي الحالي"
 ---
 
 # Proposal & Commissioning (jel-proposal-and-commissioning)

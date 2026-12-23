@@ -1,5 +1,6 @@
 ---
 name: "conbio-revision-and-rebuttal"
+name_ar: "المراجعة والرد في Conservation Biology"
 description: >-
   Use when writing the response to a Conservation Biology revise-and-resubmit. Decisions weigh novelty, transferability, methodological soundness, and direct conservation relevance, so the response must convert each reviewer while keeping the handling editor confident. Structures the response letter; it does not fabricate new results.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - conbio
   - revision
@@ -16,10 +18,14 @@ examples:
   - Use conbio revision and rebuttal for this task
   - Help me apply conbio revision and rebuttal to my current project
 name_zh: "《Conservation Biology》审稿回复"
+description_ar: "استخدمه عند كتابة الرد على مراجعة وإعادة تقديم في Conservation Biology. تزن القرارات الحداثة وقابلية النقل والسلامة المنهجية وملاءمة الحفظ المباشرة، لذا يجب أن يحوّل الرد كل مراجع مع إبقاء المحرر المسؤول واثقاً. ينظم خطاب الرد؛ ولا يختلق نتائج جديدة."
 description_zh: "针对《Conservation Biology》修改重投决定撰写回复信和修订计划，围绕新颖性、可迁移性、方法可靠性和直接保护相关性逐条说服审稿人并让责任编辑确信修订收敛，全程保持双盲。"
 examples_zh:
   - "收到 Conservation Biology 的大修通知，帮我起草逐条回复信"
   - "两个审稿人意见互相冲突，帮我协调修改方案并写好回复"
+examples_ar:
+  - "استخدم المراجعة والرد في Conservation Biology لهذه المهمة"
+  - "ساعدني في تطبيق المراجعة والرد في Conservation Biology على مشروعي الحالي"
 ---
 
 # Revision & Rebuttal (conbio-revision-and-rebuttal)

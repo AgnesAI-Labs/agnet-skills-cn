@@ -1,5 +1,6 @@
 ---
 name: api-endpoint-scaffolder
+name_ar: "هيكلة نقاط نهاية API"
 description: >-
   Generate REST API endpoints with proper structure, validation, error handling,
   and types. Use when creating new API routes, endpoints, or backend services.
@@ -9,6 +10,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - api
   - endpoint
@@ -17,11 +19,15 @@ examples:
   - Use api endpoint scaffolder for this task
   - Help me apply api endpoint scaffolder to my current project
 name_zh: "API 端点脚手架"
+description_ar: "يولّد نقاط نهاية REST API بهيكل سليم وتحقق ومعالجة أخطاء وأنواع. يُستخدم عند إنشاء مسارات API أو نقاط نهاية أو خدمات خلفية جديدة."
 description_zh: >-
   按最佳实践生成 REST API 端点代码，包含输入校验、错误处理、类型定义和正确的 HTTP 状态码，支持 Next.js App Router、Express、FastAPI 等框架。
 examples_zh:
   - "在 Express 里给商品模块新增一个带 Zod 校验的 POST 创建接口"
   - "用 Next.js App Router 搭一个用户查询端点，包含错误处理和类型定义"
+examples_ar:
+  - "استخدم هيكلة نقاط نهاية API لهذه المهمة"
+  - "ساعدني في تطبيق هيكلة نقاط نهاية API على مشروعي الحالي"
 ---
 
 # API Endpoint Scaffolder

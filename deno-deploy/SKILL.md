@@ -1,5 +1,6 @@
 ---
 name: deno-deploy
+name_ar: "Deno Deploy"
 description: >-
   Deno Deploy is a serverless platform that runs JavaScript and TypeScript apps
   on Deno, with integrated builds, Deno KV databases, cron jobs and preview
@@ -12,6 +13,7 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
+category_name_ar: "أدوات المطوّرين"
 tags:
   - deno
   - serverless
@@ -22,11 +24,15 @@ examples:
   - Use deno deploy for this task
   - Help me apply deno deploy to my current project
 name_zh: "Deno Deploy 部署"
+description_ar: "Deno Deploy منصة بلا خادم تشغّل تطبيقات JavaScript وTypeScript على Deno، مع عمليات بناء مدمجة وقواعد بيانات Deno KV ومهام cron وعناوين URL للمعاينة. استخدمها عند نشر تطبيق Deno أو Node أو إطار عمل على console.deno.com، أو استخدام الأمر deno deploy، أو تعيين متغيرات البيئة حسب السياق، أو ربط Deno KV، أو الترحيل من Deploy Classic وdeployctl."
 description_zh: >-
   在 Deno Deploy 无服务器平台上部署 JavaScript 和 TypeScript 应用，支持自动构建、Deno KV 数据库、定时任务和预览链接，也可迁移旧版 Deploy Classic 项目。
 examples_zh:
   - "帮我把这个 Deno 应用部署到 Deno Deploy，并挂载一个 Deno KV 数据库。"
   - "这个项目还在用 deployctl，帮我迁移到新版 Deno Deploy 控制台。"
+examples_ar:
+  - "استخدم Deno Deploy لهذه المهمة"
+  - "ساعدني في تطبيق Deno Deploy على مشروعي الحالي"
 ---
 
 # Deno Deploy

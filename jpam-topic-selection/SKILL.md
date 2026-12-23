@@ -1,5 +1,6 @@
 ---
 name: "jpam-topic-selection"
+name_ar: "اختيار الموضوع في JPAM"
 description: >-
   Use when judging whether a research idea fits the Journal of Policy Analysis and Management (JPAM) — a credibly evaluable policy or program question with a decision-relevant takeaway that reaches across economics, political science, and public management. Tests fit and sharpens the question; it does not design the study or run analysis.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jpam
   - topic
@@ -16,10 +18,14 @@ examples:
   - Use jpam topic selection for this task
   - Help me apply jpam topic selection to my current project
 name_zh: "《Journal of Policy Analysis and Management》选题定位"
+description_ar: "استخدم هذه المهارة عند الحكم على مدى ملاءمة فكرة بحثية لـ Journal of Policy Analysis and Management (JPAM) — سؤال يتعلق بالسياسة العامة أو برنامج قابل للتقييم بموثوقية مع خلاصة ذات صلة بالقرار تمتد عبر الاقتصاد والعلوم السياسية والإدارة العامة. تختبر الملاءمة وتشحذ السؤال؛ ولا تصمم الدراسة ولا تجري التحليل."
 description_zh: "判断一个研究想法是否适合 JPAM：选题既要可用可信设计作因果回答，又要有 APPAM 读者认可的政策决策相关性，帮助检验契合度并打磨问题。"
 examples_zh:
   - "这个用双重差分评估医保改革的题目适合投 JPAM 吗？"
   - "同事说我的研究有意思但不够政策，帮我判断 JPAM 契合度"
+examples_ar:
+  - "استخدم اختيار الموضوع في JPAM لهذه المهمة"
+  - "ساعدني في تطبيق اختيار الموضوع في JPAM على مشروعي الحالي"
 ---
 
 # Topic Selection & Fit (jpam-topic-selection)

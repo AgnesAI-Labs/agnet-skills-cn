@@ -1,5 +1,6 @@
 ---
 name: tooljet
+name_ar: "ToolJet للأدوات الداخلية"
 description: >-
   ToolJet is an open-source (AGPL-3.0) low-code platform for building internal
   tools such as admin panels, dashboards and CRUD apps with a drag-and-drop
@@ -13,6 +14,7 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - internal-tools
   - low-code
@@ -23,11 +25,15 @@ examples:
   - Use tooljet for this task
   - Help me apply tooljet to my current project
 name_zh: "ToolJet 低代码内部工具"
+description_ar: "ToolJet منصة قليلة الشيفرة (AGPL-3.0) مفتوحة المصدر لبناء الأدوات الداخلية مثل لوحات الإدارة ولوحات المعلومات وتطبيقات CRUD بمنشئ سحب وإفلات، واستعلامات SQL وREST، وJavaScript أو Python. يُستخدم عندما يطلب المستخدم بناء أداة داخلية أو لوحة إدارة، أو ربط قاعدة بيانات أو API بتطبيق مرئي، أو كتابة استعلامات ومعالجات أحداث ToolJet، أو استضافة ToolJet ذاتيًا باستخدام Docker أو Helm."
 description_zh: >-
   ToolJet 是开源的（AGPL-3.0）低代码平台，用拖拽构建器、SQL 与 REST 查询以及 JavaScript 或 Python 搭建管理面板、仪表盘和 CRUD 应用，支持连接 80 多种数据源，并可用 Docker 或 Helm 自托管。
 examples_zh:
   - "用 ToolJet 搭一个订单管理后台，表格里能一键退款"
   - "用 Docker Compose 在内部服务器自托管 ToolJet 并接入 Postgres"
+examples_ar:
+  - "استخدم ToolJet للأدوات الداخلية لهذه المهمة"
+  - "ساعدني في تطبيق ToolJet للأدوات الداخلية على مشروعي الحالي"
 ---
 
 # ToolJet — Open-Source Low-Code App Builder

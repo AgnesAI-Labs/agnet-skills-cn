@@ -1,5 +1,6 @@
 ---
 name: "jcp-methods"
+name_ar: "المنهجية — JCP"
 description: >-
   Use when designing or stress-testing the experiments for a Journal of Consumer Psychology (JCP) manuscript — manipulations, controls and confounds, manipulation checks, power, the multi-study chain, and pre-registration. Designs the studies that test the process; it does not analyze them (jcp-data-analysis).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jcp
   - methods
@@ -15,10 +17,14 @@ examples:
   - Use jcp methods for this task
   - Help me apply jcp methods to my current project
 name_zh: "《Journal of Consumer Psychology》实验设计"
+description_ar: "استخدمها عند تصميم أو اختبار التجارب لمخطوطة Journal of Consumer Psychology (JCP) — التلاعبات، والضوابط والمتغيرات المشوّشة، وفحوص التلاعب، والقوة الإحصائية، وسلسلة الدراسات المتعددة، والتسجيل المسبق. تصمم الدراسات التي تختبر العملية؛ ولا تحللها (jcp-data-analysis)."
 description_zh: "设计或压力测试 Journal of Consumer Psychology 的实验：操纵、控制与混淆变量、操纵检验、统计功效、多研究链条和预注册，让研究能检验所提出的心理过程。"
 examples_zh:
   - "我这个 JCP 选题有机制假设了，帮我设计一条能排除替代解释的多研究实验链"
   - "审稿人质疑我的操纵没有真正启动构念，按 Journal of Consumer Psychology 的要求该怎么补操纵检验和功效分析？"
+examples_ar:
+  - "استخدم المنهجية — JCP لهذه المهمة"
+  - "ساعدني في تطبيق المنهجية — JCP على مشروعي الحالي"
 ---
 
 # Experimental Design & Methods (jcp-methods)

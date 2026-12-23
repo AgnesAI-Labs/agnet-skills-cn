@@ -1,5 +1,6 @@
 ---
 name: "jcf-submission"
+name_ar: "التقديم — JCF"
 description: >-
   Use when running the final pre-submission preflight for the Journal of Corporate Finance (JCF) via Editorial Manager — the US$340 non-refundable fee, single-anonymized (non-anonymized) manuscript, ≤250-word abstract, author-date "your paper, your way" references, Option C data statement, declarations, and the optional free SSRN preprint. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - jcf
   - submission
@@ -15,10 +17,14 @@ examples:
   - Use jcf submission for this task
   - Help me apply jcf submission to my current project
 name_zh: "《Journal of Corporate Finance》投稿检查"
+description_ar: "استخدمها عند إجراء الفحص النهائي قبل التقديم إلى Journal of Corporate Finance (JCF) عبر Editorial Manager — الرسم غير القابل للاسترداد US$340، والمخطوطة أحادية التعمية (غير مخفية الهوية)، وملخص من ≤250 كلمة، ومراجع «your paper, your way» بنمط المؤلف-التاريخ، وبيان البيانات للخيار C، والإقرارات، والمسودة المسبقة المجانية الاختيارية على SSRN. فحوصات نهائية؛ ولا تصوغ المحتوى."
 description_zh: "在 Editorial Manager 提交 Journal of Corporate Finance 稿件前做最终预检：340 美元不可退费用、单匿名正文、不超过 250 词的摘要、作者—年份的 your paper your way 参考文献、Option C 数据声明、各项声明和可选的免费 SSRN 预印本。"
 examples_zh:
   - "明天要投 Journal of Corporate Finance，帮我照 Editorial Manager 的要求把投稿材料过一遍"
   - "JCF 投稿的 340 美元费用和 SSRN 预印本选项怎么处理？帮我确认还有哪些没填"
+examples_ar:
+  - "استخدم التقديم — JCF لهذه المهمة"
+  - "ساعدني في تطبيق التقديم — JCF على مشروعي الحالي"
 ---
 
 # Submission Preflight (jcf-submission)

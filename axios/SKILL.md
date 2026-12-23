@@ -1,5 +1,6 @@
 ---
 name: axios
+name_ar: "Axios"
 description: >-
   Axios is a promise-based HTTP client for Node.js and browsers that sends
   requests, parses JSON, and rejects on error status codes. Use it when asked to
@@ -14,6 +15,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - axios
   - http-client
@@ -24,11 +26,15 @@ examples:
   - Use axios for this task
   - Help me apply axios to my current project
 name_zh: "Axios HTTP 客户端"
+description_ar: "Axios عميل HTTP قائم على الوعود لـ Node.js والمتصفحات يرسل الطلبات ويحلل JSON ويرفض عند رموز الحالة الخطأ. يُستخدم عند طلب «استدعاء REST API من Node» أو «إضافة عنوان أساسي وترويسة مصادقة لكل طلب» أو «إعادة المحاولة عند 503» أو «إلغاء طلب» أو «تعيين مهلة» أو «معالجة أخطاء axios» أو «ترقية axios بسبب تحذير أمني». يغطي النسخ والمقاطعات وإلغاء AbortController والمهلات ومعالجة الأخطاء ومحوّل fetch وحدود الحجم وأي الإصدارات يجب تجنبها."
 description_zh: >-
   Axios 是 Node.js 和浏览器的 Promise HTTP 客户端，支持实例配置、请求与响应拦截器、AbortController 取消、超时设置和错误处理，并提供 fetch 适配器。
 examples_zh:
   - "帮我给所有 Axios 请求统一加上 baseURL 和认证请求头"
   - "用 Axios 写一个遇到 503 自动重试并带超时的请求封装"
+examples_ar:
+  - "استخدم Axios لهذه المهمة"
+  - "ساعدني في تطبيق Axios على مشروعي الحالي"
 ---
 
 # Axios — promise-based HTTP client

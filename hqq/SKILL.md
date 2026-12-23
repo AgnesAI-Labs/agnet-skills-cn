@@ -1,5 +1,6 @@
 ---
 name: hqq-quantization
+name_ar: "التكميم نصف التربيعي (HQQ)"
 description: >-
   Half-Quadratic Quantization for LLMs without calibration data. Use when
   quantizing models to 4/3/2-bit precision without needing calibration datasets,
@@ -11,6 +12,7 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
+category_name_ar: "تحليل البيانات"
 tags:
   - quantization
   - hqq
@@ -22,11 +24,15 @@ examples:
   - Use hqq quantization for this task
   - Help me apply hqq quantization to my current project
 name_zh: "HQQ 无校准量化"
+description_ar: "التكميم نصف التربيعي (Half-Quadratic Quantization) لنماذج LLM دون بيانات معايرة. استخدمه عند تكميم النماذج بدقة 4/3/2 بت دون الحاجة إلى مجموعات معايرة، أو لسير عمل تكميم سريع، أو عند النشر بـ vLLM أو HuggingFace Transformers."
 description_zh: >-
   HQQ（Half-Quadratic Quantization）是无需校准数据的模型量化方法，支持 8/4/3/2/1 位精度和多种优化后端，可快速量化并配合 vLLM、HuggingFace Transformers 部署。
 examples_zh:
   - "用 HQQ 把 Llama 模型量化到 4 位，不需要校准数据集"
   - "加载预量化的 HQQ 模型并用 LoRA 做微调"
+examples_ar:
+  - "استخدم التكميم نصف التربيعي (HQQ) لهذه المهمة"
+  - "ساعدني في تطبيق التكميم نصف التربيعي (HQQ) على مشروعي الحالي"
 ---
 
 # HQQ - Half-Quadratic Quantization

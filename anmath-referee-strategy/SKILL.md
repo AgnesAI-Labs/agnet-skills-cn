@@ -1,5 +1,6 @@
 ---
 name: "anmath-referee-strategy"
+name_ar: "استباق أسئلة محكمي Annals of Mathematics"
 description: >-
   Use when anticipating how an expert Annals of Mathematics referee will verify a proof — stress-testing the argument for gaps, checking external dependencies, and pre-empting the questions a careful reader will ask. Hardens the manuscript before submission; does not write the rebuttal (anmath-revision).
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - anmath
   - referee
@@ -16,10 +18,14 @@ examples:
   - Use anmath referee strategy for this task
   - Help me apply anmath referee strategy to my current project
 name_zh: "《Annals of Mathematics》审稿人策略"
+description_ar: "يُستخدم عند استباق كيفية تحقق محكم خبير في Annals of Mathematics من البرهان — اختبار الحجة تحت الضغط بحثًا عن الثغرات وفحص الاعتماديات الخارجية واستباق الأسئلة التي سيطرحها القارئ الحريص. يقوّي المخطوطة قبل التقديم؛ ولا يكتب الرد (anmath-revision)."
 description_zh: "预判 Annals of Mathematics 专家审稿人如何核查证明：压力测试论证中的缺口、检查外部依赖，并预先回答细心读者会问的问题，帮助投稿前加固稿件；不负责撰写回复信。"
 examples_zh:
   - "帮我像 Annals of Mathematics 审稿人一样挑这份证明的漏洞和可疑步骤"
   - "这个引理依赖的外部结果我引用了，帮我检查审稿人可能会追问什么"
+examples_ar:
+  - "استخدم استباق أسئلة محكمي Annals of Mathematics لهذه المهمة"
+  - "ساعدني في تطبيق استباق أسئلة محكمي Annals of Mathematics على مشروعي الحالي"
 ---
 
 # Referee Strategy (anmath-referee-strategy)

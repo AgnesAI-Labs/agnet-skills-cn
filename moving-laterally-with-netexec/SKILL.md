@@ -1,5 +1,6 @@
 ---
 name: "moving-laterally-with-netexec"
+name_ar: "التحرك الجانبي بـ NetExec"
 description: >-
   Use NetExec (nxc) to validate credentials, enumerate SMB shares/users/policy, password-spray safely across lockout thresholds, execute commands, and dump SAM/LSA/NTDS credentials across SMB, WinRM, LDAP, MSSQL, SSH, and other protocol modules. Use during authorized internal penetration tests to find lateral-movement paths after obtaining credentials or hashes, or to conduct controlled password spraying and post-exploitation on in-scope hosts.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - moving
   - laterally
@@ -16,10 +18,14 @@ examples:
   - Use moving laterally with netexec for this task
   - Help me apply moving laterally with netexec to my current project
 name_zh: "NetExec 横向移动测试"
+description_ar: "استخدم NetExec (nxc) للتحقق من بيانات الاعتماد، وعد حزم/مستخدمي/سياسة SMB، ورش كلمات المرور بأمان عبر حدود القفل، وتنفيذ الأوامر، واستخراج بيانات اعتماد SAM/LSA/NTDS عبر SMB وWinRM وLDAP وMSSQL وSSH ووحدات بروتوكول أخرى. استخدمه في اختبارات الاختراق الداخلية المصرّح بها ليجد مسارات التحرك الجانبي بعد الحصول على بيانات اعتماد أو تجزئات، أو لإجراء رش كلمات مرور مضبوط واستغلال لاحق على مضيفات ضمن النطاق."
 description_zh: "使用 NetExec（nxc）在 SMB、WinRM、LDAP、MSSQL、SSH 等协议模块上验证凭据、枚举共享与用户和密码策略、安全密码喷洒、远程执行命令并导出 SAM/LSA/NTDS 凭据，用于授权的内网渗透与横向路径验证。"
 examples_zh:
   - "拿到一组域凭据后用 NetExec 枚举各主机的 SMB 共享和本地管理员权限"
   - "用 NetExec 在锁定阈值内对多个主机做受控密码喷洒并检查凭据有效性"
+examples_ar:
+  - "استخدم التحرك الجانبي بـ NetExec لهذه المهمة"
+  - "ساعدني في تطبيق التحرك الجانبي بـ NetExec على مشروعي الحالي"
 ---
 # Moving Laterally with NetExec
 

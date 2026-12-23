@@ -1,5 +1,6 @@
 ---
 name: "aejpol-writing-style"
+name_ar: "أسلوب الكتابة AEJ: Policy"
 description: >-
   Use when drafting or revising the prose of an AEJ: Economic Policy manuscript — especially the abstract and introduction — to translate causal estimates into a clear policy takeaway without overclaiming. Shapes the policy-first narrative and house style; it does not design identification or build the welfare model.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - aejpol
   - style
@@ -15,10 +17,14 @@ examples:
   - Use aejpol writing style for this task
   - Help me apply aejpol writing style to my current project
 name_zh: "《American Economic Journal: Economic Policy》写作规范"
+description_ar: "يُستخدم عند صياغة أو مراجعة نثر مخطوطة AEJ: Economic Policy — خاصة الملخص والمقدمة — لترجمة التقديرات السببية إلى خلاصة سياساتية واضحة دون مبالغة في الادعاء. يشكّل السرد الذي يبدأ بالسياسة والأسلوب الداخلي؛ ولا يصمّم التعريف أو يبني نموذج الرفاهية."
 description_zh: "按 AEA 文风打磨《American Economic Journal: Economic Policy》（AEJ: Economic Policy）稿件，尤其是摘要和引言：从政策问题、识别设计到因果估计与福利解读，最后落到具体且克制、不过度断言的政策启示。"
 examples_zh:
   - "我的 AEJ Policy 摘要只报了个系数，怎么改成有一句政策部门能用的结论？"
   - "引言被数据和估计方法埋住了，帮我按政策问题优先的结构重写"
+examples_ar:
+  - "استخدم أسلوب الكتابة AEJ: Policy لهذه المهمة"
+  - "ساعدني في تطبيق أسلوب الكتابة AEJ: Policy على مشروعي الحالي"
 ---
 
 # Writing Style — From Estimate to Policy Takeaway (aejpol-writing-style)

@@ -1,5 +1,6 @@
 ---
 name: pyzotero
+name_ar: "pyzotero"
 description: >-
   Manages Zotero reference libraries using the pyzotero Python client:
   retrieves, creates, updates, and deletes items, collections, tags, and
@@ -13,17 +14,22 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - pyzotero
 examples:
   - Use pyzotero for this task
   - Help me apply pyzotero to my current project
 name_zh: "PyZotero 文献库管理"
+description_ar: "يدير مكتبات المراجع في Zotero باستخدام عميل Python pyzotero: يجلب العناصر والمجموعات والوسوم والمرفقات وينشئها ويحدّثها ويحذفها عبر Zotero Web API v3 أو API المحلي. ينطبق عند العمل مع مكتبات Zotero برمجياً، أو إدارة المراجع الببليوغرافية، أو تصدير الاستشهادات، أو البحث في محتويات المكتبة، أو رفع مرفقات PDF، أو بناء سير عمل أتمتة أبحاث متكاملة مع Zotero."
 description_zh: >-
   使用 pyzotero 通过 Zotero Web API v3 或本地 API 管理文献库，支持检索、创建、更新和删除条目、分类、标签与附件，以及导出 BibTeX 引用。
 examples_zh:
   - "用 pyzotero 把这篇论文添加到 Zotero 的指定分类，并导出 BibTeX"
   - "帮我搜索 Zotero 文献库里关于 transformer 的条目并列出标签"
+examples_ar:
+  - "استخدم pyzotero لهذه المهمة"
+  - "ساعدني في تطبيق pyzotero على مشروعي الحالي"
 ---
 
 # Pyzotero

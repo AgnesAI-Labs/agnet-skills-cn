@@ -1,5 +1,6 @@
 ---
 name: "poq-survey-design-and-measurement"
+name_ar: "تصميم المسح والقياس لمجلة POQ"
 description: >-
   Use when defending the survey design and measurement of a Public Opinion Quarterly (POQ) manuscript through the Total Survey Error framework — coverage, sampling, nonresponse, measurement (question wording/order/scales), mode effects, and weighting. POQ is the leading survey-methodology journal and expects AAPOR-standard rigor. Strengthens the design; it does not write code.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - poq
   - survey
@@ -17,10 +19,14 @@ examples:
   - Use poq survey design and measurement for this task
   - Help me apply poq survey design and measurement to my current project
 name_zh: "《Public Opinion Quarterly》调查设计与测量"
+description_ar: "استخدمها عند الدفاع عن تصميم المسح وقياسه لمخطوطة Public Opinion Quarterly (POQ) عبر إطار إجمالي خطأ المسح — التغطية، المعاينة، عدم الاستجابة، القياس (صياغة السؤال/ترتيبه/مقاييسه)، تأثيرات الوضع، والترجيح. POQ هي المجلة الرائدة في منهجية المسح وتتوقع صرامة بمعيار AAPOR. تقوّي التصميم؛ ولا تكتب الكود."
 description_zh: "用总调查误差框架为《Public Opinion Quarterly》（POQ）稿件的调查设计与测量辩护：覆盖抽样框、抽样、无回答、测量（题干措辞、顺序、量表）、调查模式效应和加权，达到 AAPOR 标准严谨度。"
 examples_zh:
   - "帮我用总调查误差框架检查我的 POQ 调查设计，尤其是覆盖和无回答"
   - "审稿人质疑问卷措辞和模式效应，POQ 稿件该怎么补强测量论证？"
+examples_ar:
+  - "استخدم تصميم المسح والقياس لمجلة POQ لهذه المهمة"
+  - "ساعدني في تطبيق تصميم المسح والقياس لمجلة POQ على مشروعي الحالي"
 ---
 
 # Survey Design & Measurement (poq-survey-design-and-measurement)

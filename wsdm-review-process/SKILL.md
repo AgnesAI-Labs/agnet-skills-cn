@@ -1,5 +1,6 @@
 ---
 name: "wsdm-review-process"
+name_ar: "عملية مراجعة WSDM"
 description: >-
   Use when reasoning about how WSDM reviews and decides papers - the hybrid single/double-blind architecture with Associate-Chair metadata visibility, at-least-three PC reviews plus senior PC assessment, the absence of a rebuttal phase, the August-to-October window, and what ~17% selectivity at a single-track venue implies.
 author: "brycewang-stanford"
@@ -8,6 +9,7 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
+category_name_ar: "التعليم والبحث"
 tags:
   - wsdm
   - review
@@ -16,10 +18,14 @@ examples:
   - Use wsdm review process for this task
   - Help me apply wsdm review process to my current project
 name_zh: "WSDM 审稿流程"
+description_ar: "يُستخدم عند التفكير في كيفية مراجعة WSDM للأوراق واتخاذ قراراتها — بنية التعمية الهجينة الفردية/المزدوجة مع رؤية رؤساء البرنامج (Associate Chairs) للبيانات الوصفية، وثلاث مراجعات PC على الأقل بالإضافة إلى تقييم كبار PC، وغياب مرحلة الرد، ونافذة أغسطس إلى أكتوبر، وما تعنيه نسبة الانتقائية ~17% في مؤتمر بمسار واحد."
 description_zh: "说明 WSDM 评审与决策机制：单双盲混合且副编辑可见作者信息、至少三份 PC 评审加资深 PC 评议、没有审稿回复、八月投稿到十月通知，以及单 track 约 17% 接收率意味着什么。"
 examples_zh:
   - "WSDM 的评审是不是双盲加副编辑能看到作者？帮我看懂它的审稿和决策流程"
   - "WSDM 接收率只有 17% 左右又没 rebuttal，投稿策略该怎么调整"
+examples_ar:
+  - "استخدم عملية مراجعة WSDM لهذه المهمة"
+  - "ساعدني في تطبيق عملية مراجعة WSDM على مشروعي الحالي"
 ---
 
 # WSDM Review Process

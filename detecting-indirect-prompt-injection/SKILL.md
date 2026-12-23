@@ -1,5 +1,6 @@
 ---
 name: "detecting-indirect-prompt-injection"
+name_ar: "كشف حقن المطالبات غير المباشر"
 description: >-
   Detect and defend against indirect prompt injection hidden in web pages, documents, and images consumed by an agent, via content extraction (HTML/PDF/OCR), normalization, and scanning with LLM Guard's PromptInjection scanner or Hugging Face Prompt Guard 2. Use when an agent ingests untrusted external content and you need to screen it for injected instructions before the LLM processes it.
 author: "mahipal"
@@ -8,6 +9,7 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
+category_name_ar: "المجالات المهنية"
 tags:
   - indirect
   - prompt
@@ -16,10 +18,14 @@ examples:
   - Use detecting indirect prompt injection for this task
   - Help me apply detecting indirect prompt injection to my current project
 name_zh: "间接提示注入检测"
+description_ar: "اكتشف وادفع حقن المطالبات غير المباشر المخفي في صفحات الويب والمستندات والصور التي يستهلكها الوكيل، عبر استخراج المحتوى (HTML/PDF/OCR) وتطبيعِه وفحصِه بماسح PromptInjection في LLM Guard أو Hugging Face Prompt Guard 2. استخدمها عندما يستهلك الوكيل محتوى خارجيًا غير موثوق وتحتاج إلى فحصه بحثًا عن تعليمات محقونة قبل أن يعالجه LLM."
 description_zh: "针对智能体读取网页、文档、图片等外部内容时遭遇的间接提示注入（OWASP LLM01:2025），经 HTML/PDF/OCR 提取并规范化后，用 LLM Guard PromptInjection 扫描器或 Prompt Guard 2 筛选隐藏指令。"
 examples_zh:
   - "在把网页和 PDF 内容交给模型前，先扫描里面有没有隐藏的提示注入指令"
   - "用 Prompt Guard 2 检查这批带 OCR 文本的图片里是否夹带注入内容"
+examples_ar:
+  - "استخدم كشف حقن المطالبات غير المباشر لهذه المهمة"
+  - "ساعدني في تطبيق كشف حقن المطالبات غير المباشر على مشروعي الحالي"
 ---
 # Detecting Indirect Prompt Injection
 
