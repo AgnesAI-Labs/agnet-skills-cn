@@ -1,0 +1,70 @@
+{
+  "meta": {
+    "title": "线下家电门店全链路服务蓝图与 To-be 对照",
+    "subtitle": "覆盖进店体验、方案咨询、下单交付到售后维保",
+    "journey_type": "service_lifecycle",
+    "mode": "as_is_to_be",
+    "is_assumption_draft": false,
+    "persona": {
+      "name": "家庭改善型家电采购顾客",
+      "scenario": "周末线下门店对比并选购洗烘套装",
+      "goal": "选到尺寸适配、价格透明、安装省心的产品",
+      "scope_start": "线上查门店后进店",
+      "scope_end": "上门安装验收完成"
+    },
+    "evidence_sources": ["门店神秘客记录", "近90天400售后工单"],
+    "show_emotion_curve": true,
+    "show_service_blueprint": true
+  },
+  "stages": [
+    {
+      "id": "S1",
+      "name": "进店与样机体验",
+      "moment_of_truth": false,
+      "user_goal": "直观查看尺寸与静音效果",
+      "actions": [{"text": "对照线上收藏型号寻找样机并咨询导购", "evidence_level": "evidence", "source": "神秘客记录"}],
+      "touchpoints": ["小程序门店页", "门店展区", "导购"],
+      "emotion": {"score": 3.5, "label": "有期待", "evidence_level": "inference"},
+      "pain_points": [{"text": "线上显示有样机，到店发现已撤展", "severity": "medium", "breakpoint_type": "channel_gap", "evidence_level": "evidence"}],
+      "frontstage": ["导购接待与样机演示"],
+      "backstage": ["门店每周人工盘点展机"],
+      "support_processes": ["线下门店台账（未与小程序实时同步）"],
+      "opportunities": [{"text": "样机上下架扫码同步小程序展示状态", "priority": "P1", "metric": "到店空跑投诉率"}],
+      "to_be": {"experience_change": "出发前即可查到实时可体验样机与预约导购", "enabling_actions": "门店盘点扫码直连小程序库存接口"}
+    },
+    {
+      "id": "S2",
+      "name": "报价下单与约装",
+      "moment_of_truth": true,
+      "user_goal": "明确到手价、赠品与上门安装日期",
+      "actions": [{"text": "核对以旧换新补贴并付款预约送装", "evidence_level": "evidence", "source": "工单记录"}],
+      "touchpoints": ["收银台", "门店PAD", "纸质单据"],
+      "emotion": {"score": 2.5, "label": "担心隐性收费", "evidence_level": "evidence", "quote": "导购说全包，安装师傅来又收了一堆辅材费"},
+      "pain_points": [{"text": "门店导购与安装师傅收费标准口径不一致", "severity": "high", "breakpoint_type": "handoff", "evidence_level": "evidence"}],
+      "frontstage": ["导购口头说明费用与送装时间"],
+      "backstage": ["订单下发区域仓库与第三方安装商"],
+      "support_processes": ["POS系统与售后派单系统分离"],
+      "opportunities": [{"text": "下单前电子确认单明示标准辅材价目表与预约时段", "priority": "P0", "metric": "安装收费纠纷率"}],
+      "to_be": {"experience_change": "价格、补贴、辅材上限与送装进度一屏透明", "enabling_actions": "打通POS与派单系统，推送标准化电子确认单"}
+    },
+    {
+      "id": "S3",
+      "name": "上门安装与售后",
+      "moment_of_truth": true,
+      "user_goal": "一次按时安装完毕无返工",
+      "actions": [{"text": "请假在家等待送货与安装并验收", "evidence_level": "evidence", "source": "400工单"}],
+      "touchpoints": ["电话预约", "安装师傅", "400客服"],
+      "emotion": {"score": 2, "label": "焦躁无奈", "evidence_level": "evidence", "quote": "送货和安装分两天来，请了两次假"},
+      "pain_points": [{"text": "送货与安装未协同，顾客需两次请假等待", "severity": "high", "breakpoint_type": "wait", "evidence_level": "evidence"}],
+      "frontstage": ["配送员送货、安装师傅次日上门"],
+      "backstage": ["仓储物流排期与安装派单各自独立调度"],
+      "support_processes": ["独立TMS与安装工单系统"],
+      "opportunities": [{"text": "核心城区推行送装一体排班并开放2小时精准时段窗", "priority": "P0", "metric": "一次送装完成率"}],
+      "to_be": {"experience_change": "送装同日一次完成，实时查看师傅位置", "enabling_actions": "建立送装联合排班规则与微信实时进度通知"}
+    }
+  ],
+  "prioritized_opportunities": [
+    {"rank": 1, "stage_ref": "S3", "opportunity": "推行送装一体排班与精准时段窗", "impact": "high", "effort": "high", "evidence_level": "evidence", "metrics": ["一次送装完成率", "安装CSAT"]},
+    {"rank": 2, "stage_ref": "S2", "opportunity": "下单电子确认单明示辅材收费上限", "impact": "high", "effort": "low", "evidence_level": "evidence", "metrics": ["安装收费纠纷率"]}
+  ]
+}

@@ -1,0 +1,7 @@
+interface:
+  display_name: "竞品报告组装"
+  short_description: "将竞品档案和比较证据整理成报告"
+  brand_color: "#10B981"
+  default_prompt: "Use $competitor-report-assembly to assemble a competitive benchmarking report."
+policy:
+  allow_implicit_invocation: true

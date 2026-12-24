@@ -1,0 +1,5 @@
+event_date,channel,channel_type,campaign_id,account_id,company_name,contact_id,sent,bounced,replied,meeting_booked,meeting_held
+2026-12-15,cold_email,outbound,DEC-TEST,ACC-11,Recent Co 1,CON-11,1,0,1,1,0
+2026-12-16,cold_email,outbound,DEC-TEST,ACC-12,Recent Co 2,CON-12,1,1,0,0,0
+2026-12-17,cold_email,outbound,DEC-TEST,ACC-13,Recent Co 3,CON-13,1,0,0,0,0
+2026-12-18,cold_email,outbound,DEC-TEST,ACC-14,Recent Co 4,CON-14,1,0,0,0,0

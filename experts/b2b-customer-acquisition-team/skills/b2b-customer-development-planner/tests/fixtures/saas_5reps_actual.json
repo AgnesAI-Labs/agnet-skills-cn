@@ -1,0 +1,20 @@
+{
+  "business_model": "b2b",
+  "motion": "b2b_saas",
+  "target_type": "sqls",
+  "target_value": 10,
+  "currency": "CNY",
+  "acv": 90000,
+  "period_days": 30,
+  "sales_cycle_days": 45,
+  "team_size": 5,
+  "rep_role": "full_cycle_ae",
+  "outreach_intensity": "balanced",
+  "historical_rates": {
+    "reply": 0.10,
+    "meeting": 0.40,
+    "sql": 0.50,
+    "proposal": 0.70,
+    "win": 0.25
+  }
+}

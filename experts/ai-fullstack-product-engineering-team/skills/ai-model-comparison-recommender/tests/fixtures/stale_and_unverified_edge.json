@@ -1,0 +1,62 @@
+{
+  "meta": {
+    "title": "资料过期与待核实边界场景（示例夹具）",
+    "mode": "engineering",
+    "task_category": "speech_asr_tts",
+    "as_of_date": "2026-12-22",
+    "stale_threshold_days": 90,
+    "currency": "USD",
+    "has_live_credentials": false
+  },
+  "task_profile": {
+    "user_role": "客服平台负责人",
+    "business_goal": "中文电话录音离线转写与质检",
+    "input_modalities": ["audio"],
+    "output_modalities": ["text"],
+    "deployment_preference": "cloud_api",
+    "region": "CN",
+    "data_sensitivity": "confidential",
+    "workload": {"monthly_requests": 10000}
+  },
+  "hard_constraints": [
+    {"id": "HC1", "name": "支持中文方言与说话人分离", "type": "modality", "threshold": "官方支持 diarization"}
+  ],
+  "scoring_criteria": [
+    {"id": "quality", "name": "中文转写准确率", "weight": 0.6},
+    {"id": "cost", "name": "单小时转写成本", "weight": 0.4}
+  ],
+  "candidates": [
+    {
+      "id": "A1",
+      "name": "Speech-API-OldSource (超90天过期来源示例)",
+      "provider": "AudioVendor-A",
+      "version": "asr-v3",
+      "status": "unverified",
+      "access_type": "cloud_api",
+      "billing_unit": "per_minute_audio",
+      "license": "Proprietary API",
+      "hard_constraint_results": {"HC1": {"passed": true, "reason": "历史文档支持，需复核当前版本"}},
+      "scores": {"quality": 4.3, "cost": 4.1},
+      "evidence_level": "historical_note",
+      "sources": [{"label": "旧版价格页记录", "url": "https://example.com/asr-old", "verified_at": "2026-06-01", "status": "unverified"}],
+      "recommended_role": "primary"
+    },
+    {
+      "id": "A2",
+      "name": "Open-ASR-Large (最新核对开源示例)",
+      "provider": "OpenAudio",
+      "version": "asr-large-2026",
+      "status": "ga",
+      "access_type": "open_weights_local",
+      "billing_unit": "gpu_hour",
+      "license": "MIT",
+      "pricing": {"gpu_hourly_rate": 0.5, "estimated_gpu_hours_per_month": 200},
+      "local_hardware": {"params_billion": 1.6, "quant_bits": 16, "kv_overhead_factor": 1.3},
+      "hard_constraint_results": {"HC1": {"passed": true, "reason": "支持搭配开源说话人分离流水线"}},
+      "scores": {"quality": 4.2, "cost": 4.7},
+      "evidence_level": "official_doc",
+      "sources": [{"label": "OpenAudio 仓库与 MIT 许可", "url": "https://example.com/open-asr", "verified_at": "2026-12-20", "status": "verified"}],
+      "recommended_role": "backup"
+    }
+  ]
+}

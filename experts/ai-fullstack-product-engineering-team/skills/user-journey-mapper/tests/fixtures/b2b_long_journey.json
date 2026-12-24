@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "title": "B2B SaaS 企业客户全生命周期旅程（7阶段长旅程）",
+    "journey_type": "b2b_lifecycle",
+    "mode": "as_is",
+    "is_assumption_draft": false,
+    "persona": {
+      "name": "企业IT与业务采购负责人",
+      "scenario": "评估并引入年度企业级协作SaaS",
+      "goal": "顺利上线并让团队稳定用起来以达成续约价值",
+      "scope_start": "官网预约演示",
+      "scope_end": "年度续约与增购"
+    },
+    "evidence_sources": ["CRM流失复盘", "CS季度回访记录"],
+    "show_emotion_curve": false,
+    "show_service_blueprint": true
+  },
+  "stages": [
+    {"id": "S1", "name": "线索触达与预约", "user_goal": "确认产品匹配度", "actions": [{"text": "提交演示预约", "evidence_level": "evidence"}], "touchpoints": ["官网", "SDR"], "pain_points": [{"text": "响应超过24小时", "severity": "medium", "breakpoint_type": "wait", "evidence_level": "evidence"}], "frontstage": ["SDR外呼"], "backstage": ["线索人工分配"], "opportunities": [{"text": "自动路由+2小时SLA", "priority": "P1"}]},
+    {"id": "S2", "name": "方案演示与POC", "moment_of_truth": true, "user_goal": "验证核心业务流", "actions": [{"text": "组织业务部门参与POC", "evidence_level": "evidence"}], "touchpoints": ["AE", "售前"], "pain_points": [{"text": "测试环境数据准备耗时3天", "severity": "medium", "breakpoint_type": "wait", "evidence_level": "evidence"}], "frontstage": ["售前演示"], "backstage": ["人工搭建沙盒"], "opportunities": [{"text": "行业预置沙盒一键开通", "priority": "P1"}]},
+    {"id": "S3", "name": "商务法务签约", "user_goal": "走完合规与采购", "actions": [{"text": "审核安全问卷与合同", "evidence_level": "evidence"}], "touchpoints": ["合同", "法务"], "pain_points": [{"text": "安全材料分散多次补交", "severity": "medium", "breakpoint_type": "rework", "evidence_level": "evidence"}], "frontstage": ["AE跟进"], "backstage": ["法务逐单审核"], "opportunities": [{"text": "沉淀标准安全合规包", "priority": "P1"}]},
+    {"id": "S4", "name": "售前交接实施", "moment_of_truth": true, "user_goal": "快速启动落地", "actions": [{"text": "重新向CS复述全部需求", "evidence_level": "evidence"}], "touchpoints": ["启动会", "CS"], "pain_points": [{"text": "销售口头承诺未写入交接单导致期望落差", "severity": "high", "breakpoint_type": "handoff", "evidence_level": "evidence"}], "frontstage": ["CS主持启动会"], "backstage": ["CRM缺结构化交接字段"], "opportunities": [{"text": "强制启用销售->CS交接清单", "priority": "P0", "metric": "实施首月满意度"}]},
+    {"id": "S5", "name": "首月培训激活", "user_goal": "让一线员工用起来", "actions": [{"text": "组织内部培训", "evidence_level": "evidence"}], "touchpoints": ["帮助中心", "培训会"], "pain_points": [{"text": "缺少按角色拆分的实操手册", "severity": "medium", "breakpoint_type": "info_gap", "evidence_level": "inference"}], "frontstage": ["CS培训"], "backstage": ["通用PPT复用"], "opportunities": [{"text": "提供角色化5分钟微课", "priority": "P1"}]},
+    {"id": "S6", "name": "日常运营与价值复盘", "user_goal": "向管理层证明ROI", "actions": [{"text": "季度前手动拉数据做汇报", "evidence_level": "evidence"}], "touchpoints": ["后台报表", "QBR"], "pain_points": [{"text": "无自动使用价值报告，续约前才发现活跃度下降", "severity": "high", "breakpoint_type": "info_gap", "evidence_level": "evidence"}], "frontstage": ["CS季度复盘"], "backstage": ["人工导表统计"], "opportunities": [{"text": "上线健康度预警与季度价值简报", "priority": "P0", "metric": "季度健康度覆盖率"}]},
+    {"id": "S7", "name": "年度续约与增购", "moment_of_truth": true, "user_goal": "平滑续费并评估扩容", "actions": [{"text": "到期前30天仓促议价", "evidence_level": "evidence"}], "touchpoints": ["续约报价单", "AM"], "pain_points": [{"text": "到期前才启动续约，遇预算冻结流失", "severity": "high", "breakpoint_type": "wait", "evidence_level": "evidence"}], "frontstage": ["AM发续约单"], "backstage": ["提前30天提醒过晚"], "opportunities": [{"text": "提前90天触发价值复盘与续约预沟通", "priority": "P0", "metric": "GRR/NRR"}]}
+  ]
+}

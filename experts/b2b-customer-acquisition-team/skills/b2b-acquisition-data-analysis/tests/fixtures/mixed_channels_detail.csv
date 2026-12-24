@@ -1,0 +1,11 @@
+event_date,channel,channel_type,campaign_id,account_id,company_name,contact_id,email,country_region,industry,owner,sent,delivered,bounced,opened,replied,positive_reply,mql,meeting_booked,meeting_held,sql,deal_id,deal_closed,deal_won,revenue,lead_id,new_customer
+2026-09-10,cold_email,outbound,EM-Q3,ACC-01,Alpha GmbH,CON-01,c1@alpha.de,Germany,Machinery,Li,1,1,0,1,0,0,,0,0,0,,,,,LEAD-CON-01,0
+2026-09-13,cold_email,outbound,EM-Q3,ACC-01,Alpha GmbH,CON-01,c1@alpha.de,Germany,Machinery,Li,1,1,0,1,1,1,,1,1,1,OPP-01,1,1,120000,LEAD-CON-01,1
+2026-09-15,cold_email,outbound,EM-Q3,ACC-01,Alpha GmbH,CON-02,c2@alpha.de,Germany,Machinery,Li,1,1,0,0,0,0,,0,0,0,,,,,LEAD-CON-02,0
+2026-09-16,cold_email,outbound,EM-Q3,ACC-02,Beta AG,CON-03,c3@beta.de,Germany,Machinery,Li,1,0,1,0,0,0,,0,0,0,,,,,LEAD-CON-03,0
+2026-09-18,cold_email,outbound,EM-Q3,ACC-03,Gamma Ltd,CON-04,c4@gamma.uk,UK,Machinery,Wang,1,1,0,1,1,0,,0,0,0,,,,,LEAD-CON-04,0
+2026-09-20,trade_show,event,EXPO-26,ACC-01,Alpha GmbH,CON-02,c2@alpha.de,Germany,Machinery,Li,,,,,0,0,1,1,1,1,OPP-01,1,1,120000,LEAD-CON-02,1
+2026-09-21,trade_show,event,EXPO-26,ACC-04,Delta Corp,CON-05,c5@delta.us,USA,Packaging,Wang,,,,,0,0,1,1,0,0,,,,,LEAD-CON-05,0
+2026-09-22,website_form,inbound,WEB-SEO,ACC-05,Epsilon SG,CON-06,c6@epsilon.sg,Singapore,SaaS,Chen,,,,,0,0,1,1,1,1,OPP-02,1,1,80000,LEAD-CON-06,1
+2026-09-25,website_form,inbound,WEB-SEO,ACC-06,Zeta Inc,CON-07,c7@zeta.us,USA,SaaS,Chen,,,,,0,0,1,1,1,1,OPP-03,1,0,0,LEAD-CON-07,0
+2026-09-28,,,NO-UTM,ACC-07,Mystery Co,CON-08,c8@mystery.io,USA,Other,Chen,,,,,0,0,0,0,0,0,,,,,LEAD-CON-08,0

@@ -1,0 +1,59 @@
+{
+  "meta": {
+    "title": "新员工入职体验旅程图（假设版初稿）",
+    "subtitle": "缺少员工访谈原始资料，供 HR 与 IT 团队校准验证",
+    "journey_type": "employee",
+    "mode": "as_is",
+    "is_assumption_draft": true,
+    "persona": {
+      "name": "新入职研发/运营员工",
+      "scenario": "接受 Offer 后至入职首月转入正常工作",
+      "goal": "入职首日即可顺利拿到设备与权限并融入团队",
+      "scope_start": "签署电子 Offer",
+      "scope_end": "入职满 30 天完成首月回顾"
+    },
+    "evidence_sources": ["无原始员工访谈，基于常见企业入职流程推演（假设版）"],
+    "show_emotion_curve": false,
+    "show_service_blueprint": true
+  },
+  "stages": [
+    {
+      "id": "S1",
+      "name": "入职前准备",
+      "user_goal": "清楚首日报到材料与安排",
+      "actions": [{"text": "提交入职材料并等待报到通知", "evidence_level": "assumption"}],
+      "touchpoints": ["邮件", "HR微信"],
+      "pain_points": [{"text": "可能存在纸质与线上重复填写个人信息", "severity": "medium", "breakpoint_type": "rework", "evidence_level": "assumption"}],
+      "frontstage": ["HR 发送入职邮件"],
+      "backstage": ["HR 人工通知 IT 与行政准备工位电脑"],
+      "opportunities": [{"text": "Offer 签署后自动触发 HR/IT/行政联开工单", "priority": "P0", "metric": "首日设备就绪率"}]
+    },
+    {
+      "id": "S2",
+      "name": "入职首日与权限开通",
+      "moment_of_truth": true,
+      "user_goal": "当天拿到电脑、账号和基础系统权限",
+      "actions": [{"text": "领电脑后逐个提交权限申请单并等待审批", "evidence_level": "assumption"}],
+      "touchpoints": ["前台", "IT工单系统", "企业IM"],
+      "pain_points": [{"text": "权限分散在多个系统，首日可能无法开展工作", "severity": "high", "breakpoint_type": "wait", "evidence_level": "assumption"}],
+      "frontstage": ["IT 发放设备、导师接待"],
+      "backstage": ["各系统管理员人工逐项授权"],
+      "opportunities": [{"text": "按岗位打包默认权限模板，入职前1日自动开通", "priority": "P0", "metric": "首日权限就绪率"}]
+    },
+    {
+      "id": "S3",
+      "name": "首月融入与回顾",
+      "user_goal": "明确30天目标并获得反馈",
+      "actions": [{"text": "了解业务文档并与直属主管沟通首月目标", "evidence_level": "assumption"}],
+      "touchpoints": ["知识库", "1-on-1会议"],
+      "pain_points": [{"text": "文档分散过时，缺少30天清晰里程碑", "severity": "medium", "breakpoint_type": "info_gap", "evidence_level": "assumption"}],
+      "frontstage": ["主管与导师1对1沟通"],
+      "backstage": ["各团队自行维护文档"],
+      "opportunities": [{"text": "提供岗位30天入职清单与首月固定1-on-1模板", "priority": "P1", "metric": "30天入职满意度"}]
+    }
+  ],
+  "validation_questions": [
+    "抽访近 3 个月入职的 5-8 位新员工：首日等待最久的环节是设备领取、账号权限还是业务资料？",
+    "HR、IT 与用人部门之间目前是否存在重复收集入职信息的情况？"
+  ]
+}

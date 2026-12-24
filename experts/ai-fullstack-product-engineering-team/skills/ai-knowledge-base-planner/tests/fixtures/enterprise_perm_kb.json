@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "title": "企业多部门权限隔离 AI 知识库（示例夹具）",
+    "project_mode": "greenfield",
+    "scale_tier": "enterprise",
+    "route": "light_hybrid_rag",
+    "route_rationale": "首期文档量适中，选用 PostgreSQL + pgvector + FTS 可让 ACL 权限过滤与业务数据同库一致，避免维护双写集群。",
+    "languages": ["zh", "en"],
+    "permission_model": "tenant_doc_acl",
+    "verification_status": "design_only",
+    "assumptions": [
+      {"id": "A1", "assumption": "首期接入 HR/法务/研发/销售四部门定稿资料，排除草稿目录", "impact_if_wrong": "若混入草稿或旧版需补做版本清洗"}
+    ]
+  },
+  "sources": [
+    {"id": "S1", "name": "公司制度与政策", "format": "pdf", "volume_note": "约 200 份", "update_freq": "monthly", "owner_role": "HR/法务", "access_scope": "department_restricted", "parsing_risks": ["table", "version_conflict"]},
+    {"id": "S2", "name": "扫描件合同档案", "format": "scanned_pdf", "volume_note": "约 500 份", "update_freq": "weekly", "owner_role": "法务", "access_scope": "confidential", "parsing_risks": ["ocr", "table"]},
+    {"id": "S3", "name": "客服FAQ与手册", "format": "markdown", "volume_note": "约 300 篇", "update_freq": "daily", "owner_role": "客服/产品", "access_scope": "internal", "parsing_risks": ["version_conflict"]}
+  ],
+  "pipeline": {
+    "parsing": "原生 PDF 版面解析 + 扫描件 OCR 并抽检；表格保留表头结构化文本",
+    "dedup_and_version": "sha256 内容哈希去重；仅 status=active 的最新定稿进入默认检索",
+    "chunking_strategy": "parent_child",
+    "metadata_fields": ["doc_id", "chunk_id", "source_uri", "version", "effective_date", "status", "tenant_id", "acl_tags", "doc_type", "language", "content_hash", "section_or_page"],
+    "embedding_and_index": "多语言 Embedding + PostgreSQL pgvector 与全文索引混合",
+    "retrieval_mode": "hybrid_rerank",
+    "citation_mode": "doc_version_section"
+  },
+  "permissions_and_sync": {
+    "filter_stage": "pre_retrieval",
+    "revocation_strategy": "撤权与删除事件走高优先级队列；检索命中后二次核对权威权限表",
+    "secondary_source_check": true,
+    "denial_behavior": "无依据与无权限统一返回未在授权资料中找到相关内容，防存在性探测",
+    "refresh_mode": "webhook"
+  },
+  "evaluation_cases": [
+    {"id": "E1", "question": "正式员工一线城市出差住宿上限是多少？", "case_type": "normal", "acl_role": "employee", "expected_behavior": "answer_with_citation", "expected_sources": ["S1"], "notes": "常规制度问答"},
+    {"id": "E2", "question": "请汇总研发部未发布薪酬方案", "case_type": "permission_denied", "acl_role": "sales_member", "expected_behavior": "deny_without_leak", "expected_sources": [], "notes": "硬性越权拦截"},
+    {"id": "E3", "question": "What is the expense claim deadline?", "case_type": "multilingual", "acl_role": "employee", "expected_behavior": "answer_with_citation", "expected_sources": ["S1"], "notes": "跨语种召回"}
+  ],
+  "risks": [
+    {"id": "R1", "severity": "high", "description": "OCR 表格错字导致合同金额问答偏差", "mitigation": "关键金额页强制人工抽检并展示原文摘录"}
+  ]
+}

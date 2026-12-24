@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "title": "价格缺失场景示例（防假总额测试）",
+    "work_mode": "estimate",
+    "target_currency": "CNY",
+    "fx_rates": {"CNY": 1.0}
+  },
+  "usage": {
+    "monthly_active_users": 500,
+    "tasks_per_user_per_month": 10,
+    "success_rate": 1.0,
+    "avg_retries_per_task": 0.0
+  },
+  "line_items": [
+    {"id": "V1", "name": "已知单价条目", "bucket": "variable", "unit": "call", "qty_per_task": 1, "unit_price": 0.1, "currency": "CNY", "evidence": "user_provided"},
+    {"id": "V2", "name": "未知单价视频生成 API", "bucket": "variable", "unit": "second", "qty_per_task": 5, "unit_price": null, "currency": "CNY", "evidence": "missing"}
+  ]
+}
