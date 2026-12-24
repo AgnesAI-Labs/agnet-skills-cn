@@ -1,0 +1,319 @@
+{
+  "meta": {
+    "title": "复杂工具调用 Agent 主备模型选型（示例夹具）",
+    "mode": "engineering",
+    "task_category": "reasoning",
+    "as_of_date": "2026-12-22",
+    "stale_threshold_days": 90,
+    "currency": "USD",
+    "has_live_credentials": false,
+    "assumptions": [
+      "以下候选与单价为演示结构与公式的示例数据，真实选型须现场核对厂商官方最新价格页"
+    ]
+  },
+  "task_profile": {
+    "user_role": "AI 解决方案架构师",
+    "business_goal": "支撑多轮并行工具调用与严格 JSON Schema 输出的企业工单 Agent",
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text",
+      "json"
+    ],
+    "languages": [
+      "zh-CN",
+      "en"
+    ],
+    "expected_context_tokens": 64000,
+    "requires_tool_calling": true,
+    "requires_structured_output": true,
+    "deployment_preference": "cloud_api",
+    "region": "JP",
+    "data_sensitivity": "confidential",
+    "workload": {
+      "monthly_requests": 200000,
+      "avg_input_tokens": 3000,
+      "avg_output_tokens": 500,
+      "prompt_cache_hit_rate": 0.4,
+      "batch_ratio": 0.0,
+      "target_p95_latency_sec": 4.0,
+      "available_vram_gb": null
+    }
+  },
+  "hard_constraints": [
+    {
+      "id": "HC1",
+      "name": "严格结构化输出与并行工具调用",
+      "type": "modality",
+      "threshold": "官方原生支持 Strict JSON Schema 与并行 Function Calling"
+    },
+    {
+      "id": "HC2",
+      "name": "数据不用于模型训练",
+      "type": "privacy",
+      "threshold": "官方 API 条款明确承诺默认不用于训练"
+    }
+  ],
+  "scoring_criteria": [
+    {
+      "id": "quality",
+      "name": "工具调用与推理质量",
+      "weight": 0.4
+    },
+    {
+      "id": "cost",
+      "name": "月度API成本效益",
+      "weight": 0.25
+    },
+    {
+      "id": "latency",
+      "name": "首字与端到端延迟",
+      "weight": 0.15
+    },
+    {
+      "id": "ecosystem",
+      "name": "SDK与结构化生态",
+      "weight": 0.1
+    },
+    {
+      "id": "compliance",
+      "name": "隐私与区域合规",
+      "weight": 0.1
+    }
+  ],
+  "candidates": [
+    {
+      "id": "M1",
+      "name": "Flagship-Reasoner-A (示例旗舰)",
+      "provider": "Provider-A",
+      "version": "reasoner-a-2026-10",
+      "status": "ga",
+      "access_type": "cloud_api",
+      "billing_unit": "per_1m_tokens",
+      "context_window": 200000,
+      "license": "Proprietary API",
+      "region_availability": "Global / JP",
+      "privacy_policy": "API 数据默认不用于训练，支持 ZDR 申请",
+      "pricing": {
+        "input_per_1m": 3.0,
+        "output_per_1m": 15.0,
+        "cached_input_per_1m": 0.3,
+        "batch_discount": 0.5
+      },
+      "hard_constraint_results": {
+        "HC1": {
+          "passed": true,
+          "reason": "官方文档确认支持并行工具调用与严格 JSON Schema"
+        },
+        "HC2": {
+          "passed": true,
+          "reason": "商业 API 条款承诺不用于训练"
+        }
+      },
+      "scores": {
+        "quality": 4.9,
+        "cost": 3.4,
+        "latency": 4.2,
+        "ecosystem": 4.8,
+        "compliance": 4.7
+      },
+      "evidence_level": "official_doc",
+      "test_protocol_id": null,
+      "benchmark_execution": {
+        "executed": false,
+        "date": null,
+        "sample_count": 0
+      },
+      "sources": [
+        {
+          "label": "Provider-A 官方模型文档与价格页（示例）",
+          "url": "https://example.com/provider-a",
+          "verified_at": "2026-12-20",
+          "status": "verified"
+        }
+      ],
+      "strengths": [
+        "多步工具编排准确率高",
+        "支持高折扣 Prompt Cache"
+      ],
+      "limitations": [
+        "输出单价偏高，不适合高并发简单意图分类"
+      ],
+      "recommended_role": "primary"
+    },
+    {
+      "id": "M2",
+      "name": "Balanced-Fast-B (示例高性价比)",
+      "provider": "Provider-B",
+      "version": "fast-b-2026-11",
+      "status": "ga",
+      "access_type": "cloud_api",
+      "billing_unit": "per_1m_tokens",
+      "context_window": 128000,
+      "license": "Proprietary API",
+      "region_availability": "Global / JP",
+      "privacy_policy": "付费 API 默认不用于训练",
+      "pricing": {
+        "input_per_1m": 0.4,
+        "output_per_1m": 1.6,
+        "cached_input_per_1m": 0.1,
+        "batch_discount": 0.5
+      },
+      "hard_constraint_results": {
+        "HC1": {
+          "passed": true,
+          "reason": "支持函数调用与 JSON Schema"
+        },
+        "HC2": {
+          "passed": true,
+          "reason": "付费层数据不用于训练"
+        }
+      },
+      "scores": {
+        "quality": 3.8,
+        "cost": 4.9,
+        "latency": 4.7,
+        "ecosystem": 4.2,
+        "compliance": 4.3
+      },
+      "evidence_level": "public_benchmark",
+      "test_protocol_id": null,
+      "benchmark_execution": {
+        "executed": false,
+        "date": null,
+        "sample_count": 0
+      },
+      "sources": [
+        {
+          "label": "Provider-B 官方文档与公开评测（示例）",
+          "url": "https://example.com/provider-b",
+          "verified_at": "2026-12-20",
+          "status": "verified"
+        }
+      ],
+      "strengths": [
+        "月成本低且首字响应快",
+        "适合做路由前置与故障降级备选"
+      ],
+      "limitations": [
+        "5步以上复杂嵌套工具调用稳定性略弱于旗舰模型"
+      ],
+      "recommended_role": "backup"
+    },
+    {
+      "id": "M3",
+      "name": "Legacy-Chat-C (不满足硬约束示例)",
+      "provider": "Provider-C",
+      "version": "chat-c-2025-06",
+      "status": "ga",
+      "access_type": "cloud_api",
+      "billing_unit": "per_1m_tokens",
+      "context_window": 64000,
+      "license": "Proprietary API",
+      "region_availability": "Limited",
+      "privacy_policy": "标准免费/低价层可能用于改进模型",
+      "pricing": {
+        "input_per_1m": 0.2,
+        "output_per_1m": 0.8,
+        "cached_input_per_1m": 0.2,
+        "batch_discount": 1.0
+      },
+      "hard_constraint_results": {
+        "HC1": {
+          "passed": false,
+          "reason": "不支持严格 JSON Schema 并行工具调用"
+        },
+        "HC2": {
+          "passed": false,
+          "reason": "标准层未承诺零训练"
+        }
+      },
+      "scores": {
+        "quality": 3.2,
+        "cost": 5.0,
+        "latency": 4.2,
+        "ecosystem": 3.0,
+        "compliance": 2.0
+      },
+      "evidence_level": "official_doc",
+      "sources": [
+        {
+          "label": "Provider-C 官方文档（示例）",
+          "url": "https://example.com/provider-c",
+          "verified_at": "2026-12-15",
+          "status": "verified"
+        }
+      ],
+      "strengths": [
+        "单价极低"
+      ],
+      "limitations": [
+        "不满足严格结构化输出与隐私硬约束"
+      ],
+      "recommended_role": "eliminated"
+    }
+  ],
+  "routing_strategy": {
+    "enabled": true,
+    "pattern": "tiered_routing",
+    "rules": [
+      "简单工单意图识别与字段抽取路由至 M2（高性价比低延迟）",
+      "多步复杂工具调用路由至 M1（主选）；M1 超时或触发限流时降级至 M2 + 重试校验"
+    ]
+  },
+  "sensitivity_scenarios": [
+    {
+      "id": "S1",
+      "name": "月预算收紧至 $1,000 以内",
+      "max_monthly_cost": 1000
+    },
+    {
+      "id": "S2",
+      "name": "成本权重翻倍（0.55）",
+      "weight_overrides": {
+        "cost": 0.55,
+        "quality": 0.2
+      }
+    },
+    {
+      "id": "S3",
+      "name": "质量极端优先（0.65）",
+      "weight_overrides": {
+        "quality": 0.65,
+        "cost": 0.1
+      }
+    }
+  ],
+  "evaluation_plan": {
+    "objective": "同条件验证 M1 与 M2 在 40 条脱敏企业工单工具调用上的准确率与延迟",
+    "test_conditions": "统一 System Prompt、12 个工单工具 Schema、temperature=0、日本区同网络并发 5",
+    "sample_buckets": [
+      {
+        "category": "高频标准工单",
+        "count": 20,
+        "focus": "单工具与双工具参数提取"
+      },
+      {
+        "category": "边界与长对话",
+        "count": 10,
+        "focus": "多轮追问与 32K 上下文参数引用"
+      },
+      {
+        "category": "失败与对抗样例",
+        "count": 10,
+        "focus": "缺必填参数拒调与越权操作拦截"
+      }
+    ],
+    "pass_thresholds": [
+      "工具名称与参数完整匹配率 >= 92%",
+      "严格 JSON Schema 合法率 >= 99%",
+      "端到端 P95 延迟 <= 4.0 秒"
+    ]
+  },
+  "reevaluation_triggers": [
+    "主选或备选厂商发布新世代模型或宣布当前 Model ID 弃用",
+    "官方 API 单价调整超过 30% 或月请求量突破 100 万次",
+    "合规要求升级为数据完全不出内网（需切换本地开源权重评估）"
+  ]
+}

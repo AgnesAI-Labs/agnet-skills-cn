@@ -1,0 +1,128 @@
+{
+  "$schema_note": "S012 ai-application-architecture 可选结构化架构规范（供 scripts/validate_architecture.py 做一致性校验与 Mermaid/Markdown 导出）",
+  "meta": {
+    "title": "AI 应用架构标题（必填）",
+    "project_mode": "greenfield | brownfield | review | partial",
+    "scale_tier": "mvp | standard | enterprise",
+    "application_types": ["knowledge_base", "conversation"],
+    "execution_pattern": "direct_llm | workflow | single_agent | multi_agent | hybrid",
+    "pattern_rationale": "选择该应用类型组合与执行模式的理由，以及为何不选更重方案",
+    "verification_status": "design_only | partially_implemented | verified_with_metrics",
+    "assumptions": [
+      {
+        "id": "A1",
+        "assumption": "明确列出信息不足时采用的假设",
+        "impact_if_wrong": "若该假设不成立，架构哪些部分需要调整"
+      }
+    ]
+  },
+  "feasibility_and_cost": {
+    "team_fit": "团队现有能力匹配度说明",
+    "reusable_components": ["可复用的现有服务/平台/开源组件"],
+    "cost_drivers": ["模型调用 Token / 存储 / 检索计算 / 第三方接口 / 运维人力"],
+    "poc_items": ["正式研发前须通过 PoC 验证的技术假设"]
+  },
+  "trust_zones": [
+    {"id": "Z_USER", "name": "用户与终端区", "level": "untrusted"},
+    {"id": "Z_APP", "name": "应用与鉴权区", "level": "trusted_internal"},
+    {"id": "Z_AI", "name": "AI 执行与编排区", "level": "restricted"},
+    {"id": "Z_DATA", "name": "数据与知识存储区", "level": "sensitive_internal"},
+    {"id": "Z_EXT", "name": "外部模型与第三方服务区", "level": "external"}
+  ],
+  "components": [
+    {
+      "id": "C_WEB",
+      "name": "前端应用",
+      "layer": "interaction",
+      "zone_id": "Z_USER",
+      "change_type": "keep | modify | add | deprecate",
+      "responsibility": "核心职责与边界",
+      "tech_stack": "推荐技术栈（及备选）",
+      "dependencies": ["C_API"]
+    }
+  ],
+  "flows": [
+    {
+      "id": "F1",
+      "from": "C_WEB",
+      "to": "C_API",
+      "label": "流转说明",
+      "sync_mode": "sync | stream | async",
+      "auth_required": true,
+      "data_classification": "public | internal | confidential | regulated",
+      "timeout_ms": 30000,
+      "fallback": "失败时的降级或补偿措施"
+    }
+  ],
+  "sequence_diagrams": [
+    {
+      "id": "SEQ1",
+      "title": "核心链路时序标题",
+      "steps": [
+        {"order": 1, "from": "C_WEB", "to": "C_API", "action": "请求与鉴权说明", "type": "request | stream | async | response"}
+      ]
+    }
+  ],
+  "api_contracts": [
+    {
+      "id": "API1",
+      "component_id": "C_API",
+      "method": "POST",
+      "path": "/api/v1/example",
+      "auth": "可信认证方式与资源级权限",
+      "idempotency": "写操作或重试场景的幂等策略",
+      "timeout_ms": 30000,
+      "request_example": {},
+      "response_example": {},
+      "error_codes": ["401 UNAUTHORIZED", "403 FORBIDDEN", "429 RATE_LIMITED", "504 TIMEOUT"]
+    }
+  ],
+  "ai_quality_controls": [
+    {
+      "layer": "system_runtime | model_output | task_completion | user_experience | cost_efficiency",
+      "metric_or_check": "具体评估或校验项",
+      "fallback_action": "不达标时的重试、降级、人工处理或回滚动作"
+    }
+  ],
+  "security_controls": [
+    {
+      "domain": "authn_authz | tenant_isolation | secrets | prompt_injection | tool_safety | privacy_audit",
+      "control": "具体措施",
+      "owner_component": "C_API"
+    }
+  ],
+  "reliability_controls": [
+    {
+      "component_id": "C_API",
+      "timeout": "30s",
+      "retry": "重试策略与上限",
+      "fallback": "降级或人工介入策略",
+      "observability": "日志/指标/追踪字段"
+    }
+  ],
+  "roadmap": [
+    {
+      "phase": "P1 最小闭环",
+      "scope": "建设范围",
+      "dependencies": [],
+      "exit_criteria": "可核验的验收出口"
+    }
+  ],
+  "adrs": [
+    {
+      "id": "ADR-001",
+      "title": "关键技术决策标题",
+      "decision": "最终决定",
+      "alternatives": "考虑过的备选方案",
+      "consequences": "收益、代价与演进触发条件"
+    }
+  ],
+  "risks": [
+    {
+      "id": "R1",
+      "severity": "high | medium | low",
+      "description": "风险描述",
+      "mitigation": "缓解措施或待验证项"
+    }
+  ]
+}

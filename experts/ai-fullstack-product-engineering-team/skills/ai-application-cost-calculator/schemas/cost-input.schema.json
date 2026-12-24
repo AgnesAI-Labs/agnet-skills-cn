@@ -1,0 +1,63 @@
+{
+  "$schema_note": "S014 AI应用成本测算输入结构示例（供 scripts/cost_calculator.py 与 export_cost_workbook.py 使用）",
+  "meta": {
+    "title": "项目名称",
+    "work_mode": "estimate | compare | audit | partial",
+    "target_currency": "CNY | USD | JPY | EUR",
+    "period": "monthly",
+    "fx_rates": {"USD": 7.2, "CNY": 1.0},
+    "fx_date": "2026-12-22",
+    "tax_note": "不含税 / 含税说明",
+    "price_checked_date": "2026-12-22"
+  },
+  "usage": {
+    "monthly_active_users": 10000,
+    "tasks_per_user_per_month": 20,
+    "success_rate": 0.9,
+    "avg_retries_per_task": 0.1
+  },
+  "scenarios": {
+    "low": {"volume_multiplier": 0.5, "label": "低使用量"},
+    "base": {"volume_multiplier": 1.0, "label": "基准情景"},
+    "high": {"volume_multiplier": 2.0, "label": "高使用量"}
+  },
+  "line_items": [
+    {
+      "id": "L1",
+      "name": "主模型输入 Token",
+      "bucket": "one_time | fixed_monthly | variable | optional_ops",
+      "category": "llm_input | llm_output | cache_read | cache_write | multimodal | embedding | rerank | tool_api | infra | human_ops",
+      "unit": "1m_tokens | 1k_tokens | image | minute | second | call | month | hour | project",
+      "qty_per_task": 0.002,
+      "monthly_qty": null,
+      "unit_price": 2.5,
+      "currency": "USD",
+      "free_quota_per_month": 0,
+      "discount_factor": 1.0,
+      "included_in_plan": false,
+      "evidence": "verified | user_provided | assumed | missing",
+      "source_url": "https://example.com/pricing",
+      "price_date": "2026-12-22",
+      "notes": "备注说明"
+    }
+  ],
+  "local_gpu_comparison": {
+    "enabled": false,
+    "monthly_fixed_gpu_cost": 0,
+    "variable_cost_per_task": 0,
+    "currency": "CNY"
+  },
+  "commercial": {
+    "enabled": false,
+    "price_per_user_per_month": 0,
+    "currency": "CNY"
+  },
+  "optimizations": [
+    {
+      "name": "优化措施名称",
+      "mechanism": "省钱机制",
+      "impl_cost": "实施成本",
+      "trade_off": "质量/延迟/稳定性代价"
+    }
+  ]
+}

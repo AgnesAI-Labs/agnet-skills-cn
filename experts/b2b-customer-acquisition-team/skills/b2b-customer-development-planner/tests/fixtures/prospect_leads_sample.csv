@@ -1,0 +1,9 @@
+account_id,company_name,domain,industry,country_region,employees,estimated_acv,contact_name,job_title,buying_role,email,verification_status,icp_fit_score,signal_score,timing_score,disqualified,disqualified_reason
+,Nordic Precision GmbH,https://www.nordic-precision.de,Industrial Machinery,Germany,320,150000,Lukas Meyer,VP Operations,Decision Maker,l.meyer@nordic-precision.de,verified,5,4.5,4,no,
+,Nordic Precision GmbH,nordic-precision.de,Industrial Machinery,Germany,320,150000,Anna Schmidt,Head of Procurement,Procurement,a.schmidt@nordic-precision.de,verified,5,4.5,4,no,
+,Nordic Precision GmbH,nordic-precision.de,Industrial Machinery,Germany,320,150000,Jonas Weber,Plant Engineer,Evaluator,,unverified,5,4.5,4,no,
+,Pacific Pack Co,pacificpack.sg,Packaging,Singapore,180,85000,Wei Tan,Operations Director,Decision Maker,wei@pacificpack.sg,verified,4,3,3,no,
+,Atlas Metal Works,atlasmetal.mx,Metal Fabrication,Mexico,90,60000,Carlos Ruiz,Plant Manager,Champion,,unverified,3.5,3,2.5,no,
+,Mini Craft Workshop,minicraft.example,Handicrafts,Germany,8,12000,Tom Klein,Owner,Decision Maker,tom@minicraft.example,verified,2,1,1,no,
+,Sanctioned Heavy Ltd,sanctioned-heavy.example,Industrial Machinery,RestrictedRegion,500,200000,Ivan Petrov,Director,Decision Maker,ivan@sanctioned-heavy.example,verified,5,5,5,no,
+,Competitor Robotics Inc,comprobo.example,Direct Competitor,USA,400,100000,Alex Lee,VP Sales,Decision Maker,alex@comprobo.example,verified,1,1,1,yes,Direct competitor

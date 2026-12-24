@@ -1,0 +1,213 @@
+{
+  "$schema_note": "S011 ai-model-comparison-recommender 标准结构化选型输入格式（scripts/model_selection_engine.py 直接消费）",
+  "meta": {
+    "title": "选型项目标题（必填）",
+    "mode": "personal | engineering | hybrid",
+    "task_category": "general_llm | reasoning | coding | multimodal_understanding | image_video_audio_gen | speech_asr_tts | embedding | rerank | local_open_weights | multi_model_combo",
+    "as_of_date": "YYYY-MM-DD（本次分析基准日期，用于校验动态资料是否过期）",
+    "stale_threshold_days": 90,
+    "currency": "USD | CNY",
+    "fx_rate_to_usd": 1.0,
+    "has_live_credentials": false,
+    "assumptions": [
+      "当用户未提供完整约束时，明确列出本次分析采用的默认假设"
+    ]
+  },
+  "task_profile": {
+    "user_role": "个人创作者 / AI产品经理 / 解决方案架构师 / 企业采购等",
+    "business_goal": "要解决的真实任务与成功标准",
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "languages": [
+      "zh-CN",
+      "en"
+    ],
+    "expected_context_tokens": 32000,
+    "requires_tool_calling": false,
+    "requires_structured_output": false,
+    "deployment_preference": "consumer_app | cloud_api | vpc_private | local_gpu | edge_device | hybrid",
+    "region": "部署或使用地区（如 CN / JP / US / EU）",
+    "data_sensitivity": "public | internal | confidential | regulated",
+    "workload": {
+      "monthly_requests": 100000,
+      "avg_input_tokens": 2000,
+      "avg_output_tokens": 600,
+      "prompt_cache_hit_rate": 0.0,
+      "batch_ratio": 0.0,
+      "target_p95_latency_sec": 5.0,
+      "available_vram_gb": null,
+      "monthly_audio_minutes": null,
+      "monthly_images": null
+    }
+  },
+  "hard_constraints": [
+    {
+      "id": "HC1",
+      "name": "约束名称（如：必须支持商用开源协议 / 必须本地部署 / 单卡显存 <= 24GB）",
+      "type": "deployment | license | privacy | budget | context | modality | latency | region | custom",
+      "threshold": "可核验阈值说明"
+    }
+  ],
+  "scoring_criteria": [
+    {
+      "id": "quality",
+      "name": "任务质量与稳定性",
+      "weight": 0.4,
+      "description": "结合目标任务的准确性、指令遵循与输出一致性"
+    },
+    {
+      "id": "cost",
+      "name": "综合成本效益",
+      "weight": 0.25,
+      "description": "选型级月度成本或个人套餐性价比"
+    },
+    {
+      "id": "latency",
+      "name": "响应速度与吞吐",
+      "weight": 0.15,
+      "description": "首字延迟、端到端耗时与并发承载"
+    },
+    {
+      "id": "ecosystem",
+      "name": "工具/模态与生态适配",
+      "weight": 0.1,
+      "description": "工具调用、结构化输出、SDK/框架兼容性"
+    },
+    {
+      "id": "compliance",
+      "name": "隐私、区域与许可合规",
+      "weight": 0.1,
+      "description": "数据不用于训练承诺、地区可访问性、许可证清晰度"
+    }
+  ],
+  "candidates": [
+    {
+      "id": "M1",
+      "name": "候选模型或服务全称（须含具体版本/型号标识）",
+      "provider": "厂商或开源社区",
+      "version": "具体版本号或发布日期标识（不写泛称）",
+      "status": "ga | preview | deprecated | unverified",
+      "access_type": "cloud_api | consumer_subscription | open_weights_local | managed_vpc",
+      "billing_unit": "per_1m_tokens | monthly_subscription | gpu_hour | per_minute_audio | per_image | free_local",
+      "context_window": 128000,
+      "license": "Proprietary API | Apache-2.0 | MIT | Custom Commercial",
+      "region_availability": "可用地区或访问限制说明",
+      "privacy_policy": "API 数据留存与是否用于训练的官方政策摘要",
+      "pricing": {
+        "input_per_1m": 1.0,
+        "output_per_1m": 3.0,
+        "cached_input_per_1m": 0.25,
+        "batch_discount": 0.5,
+        "monthly_subscription_fee": null,
+        "gpu_hourly_rate": null,
+        "estimated_gpu_hours_per_month": null,
+        "unit_note": "价格单位与计费说明",
+        "currency": "USD | CNY（可选，默认继承 meta.currency；异币种须配 meta.fx_rate_to_usd）",
+        "price_per_minute": null,
+        "price_per_image": null
+      },
+      "local_hardware": {
+        "params_billion": null,
+        "quant_bits": 4,
+        "kv_overhead_factor": 1.25
+      },
+      "hard_constraint_results": {
+        "HC1": {
+          "passed": true,
+          "reason": "满足或不满足的具体依据"
+        }
+      },
+      "scores": {
+        "quality": 4.5,
+        "cost": 4.0,
+        "latency": 4.2,
+        "ecosystem": 4.5,
+        "compliance": 4.0
+      },
+      "evidence_level": "official_doc | public_benchmark | historical_note | live_benchmark",
+      "test_protocol_id": "同一测试条件下应一致（如 PROTO-A）；未实测时填 null",
+      "benchmark_execution": {
+        "executed": false,
+        "date": null,
+        "sample_count": 0,
+        "params": null
+      },
+      "sources": [
+        {
+          "label": "官方文档或价格页标题",
+          "url": "https://example.com/official-docs",
+          "verified_at": "YYYY-MM-DD",
+          "status": "verified | unverified"
+        }
+      ],
+      "strengths": [
+        "核心优势"
+      ],
+      "limitations": [
+        "明确短板或不适用场景"
+      ],
+      "recommended_role": "primary | backup | specialist | eliminated",
+      "subtask": "可选（multi_model_combo 多任务组合时用于分组排名，如 coding / asr / summary）"
+    }
+  ],
+  "routing_strategy": {
+    "enabled": false,
+    "pattern": "single_model | primary_backup | tiered_routing | multi_task_combo",
+    "rules": [
+      "如：简单分类与初筛路由至轻量模型，复杂多步工具调用路由至主选模型，主选超时或限流时自动降级至备选"
+    ]
+  },
+  "sensitivity_scenarios": [
+    {
+      "id": "S1",
+      "name": "预算收紧 50%（成本权重翻倍）",
+      "weight_overrides": {
+        "cost": 0.5,
+        "quality": 0.25
+      },
+      "max_monthly_cost": null,
+      "require_local": false
+    }
+  ],
+  "evaluation_plan": {
+    "objective": "验证主选与备选在真实业务样例上的准确率、稳定性与延迟",
+    "test_conditions": "统一系统提示词、temperature=0、同批次样本与同区域网络",
+    "sample_buckets": [
+      {
+        "category": "正常代表性样例",
+        "count": 20,
+        "focus": "覆盖核心业务高频输入"
+      },
+      {
+        "category": "边界与长上下文样例",
+        "count": 10,
+        "focus": "超长文档、多轮嵌套工具调用、中英混排"
+      },
+      {
+        "category": "失败与对抗/安全样例",
+        "count": 10,
+        "focus": "缺字段拒答、Prompt 注入、格式异常容错"
+      }
+    ],
+    "pass_thresholds": [
+      "核心任务准确率 >= 90%",
+      "JSON Schema 结构化输出合法率 >= 98%"
+    ],
+    "sample_examples": [
+      {
+        "category": "正常代表性样例",
+        "input": "脱敏后的真实业务输入示例",
+        "expected_rubric": "预期结构化输出或 1/3/5 分判据"
+      }
+    ]
+  },
+  "reevaluation_triggers": [
+    "主选或备选厂商发布新一世代模型或宣布当前版本弃用",
+    "API 单价变动超过 30% 或月调用量跨过本地自建盈亏平衡点",
+    "业务新增数据不出境、合规审计或新模态需求"
+  ]
+}

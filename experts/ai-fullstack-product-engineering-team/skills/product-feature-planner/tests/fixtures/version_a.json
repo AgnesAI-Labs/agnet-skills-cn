@@ -1,0 +1,7 @@
+{
+  "label": "Version A (Conservative)",
+  "features": [
+    {"id": "F01", "name": "会员等级与权益配置", "purpose": "配置基础权益", "priority": "Must", "target_release": "V1", "effort_days": 6, "dependencies": [], "acceptance_criteria": "后台可配置3档等级"},
+    {"id": "F02", "name": "旧版积分兑换入口", "purpose": "老版本遗留积分入口", "priority": "Later", "target_release": "V1", "effort_days": 4, "dependencies": [], "acceptance_criteria": "保持原状"}
+  ]
+}

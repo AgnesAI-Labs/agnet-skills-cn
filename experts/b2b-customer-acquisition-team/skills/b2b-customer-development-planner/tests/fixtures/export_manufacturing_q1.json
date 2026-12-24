@@ -1,0 +1,13 @@
+{
+  "business_model": "b2b",
+  "motion": "export_manufacturing",
+  "target_type": "deals",
+  "target_value": 4,
+  "currency": "USD",
+  "acv": 120000,
+  "period_days": 90,
+  "sales_cycle_days": 150,
+  "team_size": 3,
+  "rep_role": "full_cycle_ae",
+  "outreach_intensity": "tier1_focus"
+}

@@ -1,0 +1,8 @@
+{
+  "mode": "multi-perspective",
+  "allowSubagents": false,
+  "allowParallel": false,
+  "maxConcurrency": 1,
+  "maxSubagents": 0,
+  "maxRetries": 1
+}

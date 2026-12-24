@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "title": "企业 RAG 知识库月度成本测算（示例夹具-非真实报价）",
+    "work_mode": "estimate",
+    "target_currency": "CNY",
+    "period": "monthly",
+    "fx_rates": {"USD": 7.2, "CNY": 1.0},
+    "fx_date": "2026-12-22",
+    "tax_note": "不含税示例",
+    "price_checked_date": "2026-12-22"
+  },
+  "usage": {
+    "monthly_active_users": 1000,
+    "tasks_per_user_per_month": 50,
+    "success_rate": 0.9,
+    "avg_retries_per_task": 0.1
+  },
+  "scenarios": {
+    "low": {"volume_multiplier": 0.5, "label": "低使用量"},
+    "base": {"volume_multiplier": 1.0, "label": "基准情景"},
+    "high": {"volume_multiplier": 2.0, "label": "高使用量"}
+  },
+  "line_items": [
+    {"id": "O1", "name": "首轮文档 OCR 与解析（示例）", "bucket": "one_time", "category": "tool_api", "unit": "project", "monthly_qty": 1, "unit_price": 5000, "currency": "CNY", "evidence": "assumed", "notes": "一次性建设"},
+    {"id": "F1", "name": "托管 PostgreSQL + pgvector（示例）", "bucket": "fixed_monthly", "category": "infra", "unit": "month", "monthly_qty": 1, "unit_price": 1200, "currency": "CNY", "evidence": "assumed", "notes": "保底实例"},
+    {"id": "V1", "name": "主模型普通输入 Token（示例）", "bucket": "variable", "category": "llm_input", "unit": "1m_tokens", "qty_per_task": 0.002, "unit_price": 2.0, "currency": "USD", "free_quota_per_month": 10, "discount_factor": 1.0, "evidence": "assumed", "notes": "含免费额度扣减"},
+    {"id": "V2", "name": "主模型缓存读取 Token（示例）", "bucket": "variable", "category": "cache_read", "unit": "1m_tokens", "qty_per_task": 0.001, "unit_price": 0.5, "currency": "USD", "discount_factor": 1.0, "evidence": "assumed"},
+    {"id": "V3", "name": "主模型输出 Token（示例）", "bucket": "variable", "category": "llm_output", "unit": "1m_tokens", "qty_per_task": 0.0005, "unit_price": 8.0, "currency": "USD", "discount_factor": 1.0, "evidence": "assumed"},
+    {"id": "V4", "name": "基础监控额度（套餐已含示例）", "bucket": "variable", "category": "infra", "unit": "month", "monthly_qty": 1, "unit_price": 300, "currency": "CNY", "included_in_plan": true, "evidence": "assumed"},
+    {"id": "H1", "name": "人工抽检与评测维护（可选）", "bucket": "optional_ops", "category": "human_ops", "unit": "hour", "monthly_qty": 10, "unit_price": 150, "currency": "CNY", "evidence": "assumed"}
+  ],
+  "local_gpu_comparison": {
+    "enabled": true,
+    "monthly_fixed_gpu_cost": 18000,
+    "variable_cost_per_task": 0.01,
+    "currency": "CNY"
+  },
+  "optimizations": [
+    {"name": "提高 Prompt Caching 命中率", "mechanism": "固定系统提示与制度前缀复用缓存读价", "impl_cost": "低", "trade_off": "缓存写入首轮可能略贵，动态前缀会失效"},
+    {"name": "简单问答路由至轻量模型", "mechanism": "降低高频简单问题单价", "impl_cost": "中", "trade_off": "误路由可能降低复杂问题准确率"}
+  ]
+}

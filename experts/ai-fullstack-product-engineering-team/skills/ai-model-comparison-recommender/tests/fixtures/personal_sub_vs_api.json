@@ -1,0 +1,77 @@
+{
+  "meta": {
+    "title": "个人中文商业文案：订阅套餐 vs API 按量对比（示例夹具）",
+    "mode": "personal",
+    "task_category": "general_llm",
+    "as_of_date": "2026-12-22",
+    "currency": "USD",
+    "has_live_credentials": false
+  },
+  "task_profile": {
+    "user_role": "独立营销顾问",
+    "business_goal": "每周撰写 15 篇中文商业文案与社媒改写，兼顾自然语感与月度花费",
+    "input_modalities": ["text"],
+    "output_modalities": ["text"],
+    "languages": ["zh-CN"],
+    "deployment_preference": "consumer_app",
+    "region": "JP",
+    "data_sensitivity": "public",
+    "workload": {
+      "monthly_requests": 300,
+      "avg_input_tokens": 1500,
+      "avg_output_tokens": 1200
+    }
+  },
+  "hard_constraints": [
+    {"id": "HC1", "name": "中文商业文案自然无明显翻译腔", "type": "custom", "threshold": "中文母语自然度 >= 4.0"}
+  ],
+  "scoring_criteria": [
+    {"id": "quality", "name": "中文商业语感与说服力", "weight": 0.50},
+    {"id": "cost", "name": "个人月度费用性价比", "weight": 0.30},
+    {"id": "ecosystem", "name": "网页/App交互与附件体验", "weight": 0.20}
+  ],
+  "candidates": [
+    {
+      "id": "P1",
+      "name": "Creator-Pro 网页订阅套餐（示例）",
+      "provider": "Provider-A",
+      "version": "web-pro-2026",
+      "status": "ga",
+      "access_type": "consumer_subscription",
+      "billing_unit": "monthly_subscription",
+      "context_window": 200000,
+      "license": "Consumer ToS",
+      "region_availability": "JP 直连可用",
+      "privacy_policy": "设置中可关闭聊天记录用于训练",
+      "pricing": {"monthly_subscription_fee": 20.0},
+      "hard_constraint_results": {"HC1": {"passed": true, "reason": "中文文案表达自然"}},
+      "scores": {"quality": 4.7, "cost": 3.8, "ecosystem": 4.8},
+      "evidence_level": "official_doc",
+      "sources": [{"label": "Provider-A 个人订阅页（示例）", "url": "https://example.com/pro", "verified_at": "2026-12-21", "status": "verified"}],
+      "strengths": ["开箱即用，自带联网、文件上传与画布编辑"],
+      "limitations": ["轻度使用时固定月费 $20 高于按量 API"],
+      "recommended_role": "primary"
+    },
+    {
+      "id": "P2",
+      "name": "同款底层模型 API + 开源客户端（示例）",
+      "provider": "Provider-A",
+      "version": "model-a-2026-10",
+      "status": "ga",
+      "access_type": "cloud_api",
+      "billing_unit": "per_1m_tokens",
+      "context_window": 200000,
+      "license": "Proprietary API",
+      "region_availability": "JP 直连可用",
+      "privacy_policy": "API 默认不用于训练",
+      "pricing": {"input_per_1m": 3.0, "output_per_1m": 15.0},
+      "hard_constraint_results": {"HC1": {"passed": true, "reason": "同底层模型，中文质量一致"}},
+      "scores": {"quality": 4.7, "cost": 4.8, "ecosystem": 3.4},
+      "evidence_level": "official_doc",
+      "sources": [{"label": "Provider-A API 定价页（示例）", "url": "https://example.com/api", "verified_at": "2026-12-21", "status": "verified"}],
+      "strengths": ["每月 300 次调用仅约 $6.75，远低于 $20 订阅"],
+      "limitations": ["需自配客户端与充值 API 额度，缺少官网一体化联网与画布功能"],
+      "recommended_role": "backup"
+    }
+  ]
+}

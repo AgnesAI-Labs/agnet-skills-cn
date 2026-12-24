@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0.0",
+  "environment": "dev",
+  "provider": "deepseek",
+  "protocol_type": "openai_compatible",
+  "endpoint": {
+    "base_url": "https://api.deepseek.com/v1",
+    "endpoint_trust": "official",
+    "auth_scheme": "bearer_env",
+    "api_key_env": "DEEPSEEK_API_KEY",
+    "region": "",
+    "deployment_name": "",
+    "api_version": ""
+  },
+  "model": {
+    "model_id": "deepseek-chat",
+    "model_family": "chat",
+    "context_window": 64000,
+    "max_output_tokens": 8192
+  },
+  "capabilities": {
+    "text_generation": true,
+    "streaming": true,
+    "reasoning": false,
+    "structured_output": true,
+    "tool_calling": true,
+    "multimodal_image_input": false,
+    "video_generation_async": false
+  },
+  "requested_features": [
+    "text_generation",
+    "streaming",
+    "tool_calling"
+  ],
+  "runtime_parameters": {
+    "temperature": 0.2,
+    "max_tokens": 1024,
+    "timeout_ms": 45000,
+    "max_retries": 2,
+    "idempotency_supported": true,
+    "stream_terminator": "finish_reason_or_done"
+  },
+  "frontend_exposure": {
+    "server_key_in_frontend": false,
+    "streaming_transport": "backend_sse_proxy",
+    "supports_user_cancel": true
+  },
+  "doc_verification": {
+    "official_doc_checked": true,
+    "doc_source_note": "已核对 DeepSeek 官方 API 文档",
+    "checked_at": "2026-01-01"
+  }
+}

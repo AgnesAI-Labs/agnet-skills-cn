@@ -1,0 +1,188 @@
+{
+  "name": "ai-fullstack-product-engineering-team",
+  "version": "1.0.0",
+  "description": {
+    "en": "Plan, design, build, and test AI applications. Six expert perspectives help turn an idea into a working product or improve an existing application.",
+    "zh-CN": "为AI产品创业者、独立开发者及企业创新团队提供产品规划、交互设计、AI架构、全栈开发和测试交付，将想法落地为可运行、可验证的应用。",
+    "ar": "خطط لتطبيقات الذكاء الاصطناعي وصممها وطوّرها واختبرها. تساعدك ستة تخصصات على تحويل فكرتك إلى منتج قابل للتشغيل أو تحسين تطبيق قائم."
+  },
+  "expertType": "team",
+  "agentName": "product-delivery-director",
+  "displayName": {
+    "en": "AI Full-Stack Product & Engineering Team",
+    "zh-CN": "AI全栈产研团队",
+    "ar": "فريق تطوير المنتجات والهندسة الشاملة بالذكاء الاصطناعي"
+  },
+  "teamInfo": {
+    "leadAgent": "product-delivery-director",
+    "memberAgents": [
+      "ai-product-manager",
+      "ui-ux-designer",
+      "ai-solution-architect",
+      "full-stack-developer",
+      "qa-delivery-engineer"
+    ]
+  },
+  "agents": [
+    "./agents/product-delivery-director.md",
+    "./agents/ai-product-manager.md",
+    "./agents/ui-ux-designer.md",
+    "./agents/ai-solution-architect.md",
+    "./agents/full-stack-developer.md",
+    "./agents/qa-delivery-engineer.md"
+  ],
+  "members": [
+    {
+      "id": "product-delivery-director",
+      "name": {
+        "en": "Product & Engineering Delivery Director",
+        "zh-CN": "产研交付总监",
+        "ar": "مدير تسليم المنتجات والهندسة"
+      },
+      "profession": {
+        "en": "Product and engineering delivery",
+        "zh-CN": "产研统筹与交付",
+        "ar": "إدارة تسليم المنتجات والهندسة"
+      },
+      "role": "lead",
+      "avatar": "layers"
+    },
+    {
+      "id": "ai-product-manager",
+      "name": {
+        "en": "AI Product Manager",
+        "zh-CN": "AI产品经理",
+        "ar": "مدير منتجات الذكاء الاصطناعي"
+      },
+      "profession": {
+        "en": "Product strategy and requirements",
+        "zh-CN": "产品规划与需求分析",
+        "ar": "استراتيجية المنتج وتحليل المتطلبات"
+      },
+      "role": "member",
+      "avatar": "target"
+    },
+    {
+      "id": "ui-ux-designer",
+      "name": {
+        "en": "UI/UX Designer",
+        "zh-CN": "UI/UX设计师",
+        "ar": "مصمم واجهة وتجربة المستخدم"
+      },
+      "profession": {
+        "en": "Interaction design and prototyping",
+        "zh-CN": "交互设计与原型验证",
+        "ar": "تصميم التفاعل والنماذج الأولية"
+      },
+      "role": "member",
+      "avatar": "pen-tool"
+    },
+    {
+      "id": "ai-solution-architect",
+      "name": {
+        "en": "AI Solution Architect",
+        "zh-CN": "AI解决方案架构师",
+        "ar": "مهندس حلول الذكاء الاصطناعي"
+      },
+      "profession": {
+        "en": "AI architecture and model selection",
+        "zh-CN": "AI架构与模型选型",
+        "ar": "هندسة تطبيقات الذكاء الاصطناعي واختيار النماذج"
+      },
+      "role": "member",
+      "avatar": "network"
+    },
+    {
+      "id": "full-stack-developer",
+      "name": {
+        "en": "Full-stack Developer",
+        "zh-CN": "全栈开发工程师",
+        "ar": "مطوّر متكامل"
+      },
+      "profession": {
+        "en": "Full-stack and model integration",
+        "zh-CN": "全栈开发与模型集成",
+        "ar": "التطوير المتكامل ودمج النماذج"
+      },
+      "role": "member",
+      "avatar": "code"
+    },
+    {
+      "id": "qa-delivery-engineer",
+      "name": {
+        "en": "QA & Delivery Engineer",
+        "zh-CN": "测试与交付工程师",
+        "ar": "مهندس الجودة والتسليم"
+      },
+      "profession": {
+        "en": "Quality assurance and release readiness",
+        "zh-CN": "质量保障与发布验收",
+        "ar": "ضمان الجودة والجاهزية للإصدار"
+      },
+      "role": "member",
+      "avatar": "clipboard-check"
+    }
+  ],
+  "tags": [
+    {
+      "en": "AI Apps",
+      "zh-CN": "AI应用开发",
+      "ar": "تطبيقات الذكاء الاصطناعي"
+    },
+    {
+      "en": "Product Planning",
+      "zh-CN": "产品规划",
+      "ar": "تخطيط المنتجات"
+    },
+    {
+      "en": "UI/UX Design",
+      "zh-CN": "UI/UX设计",
+      "ar": "تصميم واجهة وتجربة"
+    },
+    {
+      "en": "Architecture",
+      "zh-CN": "技术架构",
+      "ar": "هندسة الأنظمة"
+    },
+    {
+      "en": "Full-Stack Dev",
+      "zh-CN": "全栈开发",
+      "ar": "تطوير متكامل"
+    },
+    {
+      "en": "Software Testing",
+      "zh-CN": "软件测试",
+      "ar": "اختبار البرمجيات"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "en": "Help me turn my product idea into a working web app.",
+      "zh-CN": "帮我把产品想法开发成可运行的Web应用。",
+      "ar": "ساعدني في تحويل فكرة منتجي إلى تطبيق ويب قابل للتشغيل."
+    },
+    {
+      "en": "Help me build a knowledge base with an AI chat interface.",
+      "zh-CN": "帮我开发一个具备AI对话能力的知识库系统。",
+      "ar": "ساعدني في إنشاء قاعدة معرفة بواجهة محادثة تعمل بالذكاء الاصطناعي."
+    },
+    {
+      "en": "Help me improve my existing project, fix defects, and verify the release.",
+      "zh-CN": "帮我完成现有项目的功能优化、代码修复和测试交付。",
+      "ar": "ساعدني في تحسين مشروعي الحالي وإصلاح العيوب والتحقق من جاهزية الإصدار."
+    }
+  ],
+  "defaultInitPrompt": {
+    "en": "Help me turn my product idea into a working web app.",
+    "zh-CN": "帮我把产品想法开发成可运行的Web应用。",
+    "ar": "ساعدني في تحويل فكرة منتجي إلى تطبيق ويب قابل للتشغيل."
+  },
+  "avatar": "layers",
+  "profession": {
+    "en": "AI product development and delivery",
+    "zh-CN": "AI产品研发与交付",
+    "ar": "تطوير منتجات الذكاء الاصطناعي وتسليمها"
+  },
+  "license": "MIT",
+  "categoryId": "engineering"
+}

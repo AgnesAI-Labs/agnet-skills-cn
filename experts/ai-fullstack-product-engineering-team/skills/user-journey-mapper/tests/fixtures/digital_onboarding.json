@@ -1,0 +1,96 @@
+{
+  "meta": {
+    "title": "新用户注册到首次完成核心任务旅程图",
+    "subtitle": "SaaS 协作工具 · 基于 12 份新用户访谈与首周埋点",
+    "journey_type": "task",
+    "mode": "as_is",
+    "is_assumption_draft": false,
+    "persona": {
+      "name": "中小团队运营负责人（首次接触）",
+      "scenario": "经同事推荐试用在线协作工具",
+      "goal": "15 分钟内创建首个项目并邀请 2 名成员协作",
+      "scope_start": "点击官网试用按钮",
+      "scope_end": "首个任务被团队成员更新状态"
+    },
+    "evidence_sources": ["12份新用户深度访谈", "2026年Q4新手引导漏斗埋点"],
+    "show_emotion_curve": true,
+    "show_service_blueprint": false
+  },
+  "stages": [
+    {
+      "id": "S1",
+      "name": "注册与验证",
+      "moment_of_truth": false,
+      "user_goal": "快速进入工作台体验产品",
+      "actions": [
+        {"text": "填写工作邮箱、手机号与 6 项团队调研问卷", "evidence_level": "evidence", "source": "埋点漏斗"}
+      ],
+      "touchpoints": ["官网落地页", "注册弹窗", "验证邮件"],
+      "emotion": {"score": 3, "label": "期待但略嫌繁琐", "evidence_level": "evidence", "quote": "还没看到产品长什么样就要填一堆公司信息"},
+      "pain_points": [
+        {"text": "强迫完成 6 题问卷且邮件验证码偶发延迟 2 分钟，此步流失 28%", "severity": "high", "breakpoint_type": "wait", "evidence_level": "evidence"}
+      ],
+      "opportunities": [
+        {"text": "将问卷改为可跳过 2 题，支持手机号/第三方一键登录", "priority": "P0", "metric": "注册完成率"}
+      ]
+    },
+    {
+      "id": "S2",
+      "name": "首次进入空白台",
+      "moment_of_truth": true,
+      "user_goal": "理解怎么上手搭建自己的项目",
+      "actions": [
+        {"text": "面对全空白工作台，不知道从哪一步开始", "evidence_level": "evidence", "source": "访谈#02/#07"}
+      ],
+      "touchpoints": ["Web 工作台首页", "新手引导气泡"],
+      "emotion": {"score": 2, "label": "迷茫且想退出", "evidence_level": "evidence", "quote": "进来一片空白，完全不知道怎么建第一个看板"},
+      "pain_points": [
+        {"text": "缺少行业示例模板与一键体验数据，冷启动认知门槛过高", "severity": "high", "breakpoint_type": "info_gap", "evidence_level": "evidence"}
+      ],
+      "opportunities": [
+        {"text": "按岗位预置 3 套可编辑示例项目，支持 1 键清空后自用", "priority": "P0", "metric": "首日核心任务创建率"}
+      ]
+    },
+    {
+      "id": "S3",
+      "name": "创建任务并邀请成员",
+      "moment_of_truth": true,
+      "user_goal": "拉同事一起试用验证协作价值",
+      "actions": [
+        {"text": "逐个手动输入同事邮箱发邀请，等待对方注册", "evidence_level": "evidence", "source": "访谈#05"}
+      ],
+      "touchpoints": ["邀请弹窗", "微信/飞书分享"],
+      "emotion": {"score": 3.5, "label": "看到价值但受阻", "evidence_level": "inference"},
+      "pain_points": [
+        {"text": "仅支持邮箱邀请不支持微信/链接直邀，受邀同事二次注册阻力大", "severity": "medium", "breakpoint_type": "channel_gap", "evidence_level": "evidence"}
+      ],
+      "opportunities": [
+        {"text": "新增免注册预览链接 + 微信/企微一键邀请入组", "priority": "P1", "metric": "邀请接受率"}
+      ]
+    },
+    {
+      "id": "S4",
+      "name": "首个协作闭环达成",
+      "moment_of_truth": false,
+      "user_goal": "确认工具比 Excel/微信群更省心",
+      "actions": [
+        {"text": "收到同事更新任务状态的通知并查看进度汇总", "evidence_level": "evidence", "source": "埋点"}
+      ],
+      "touchpoints": ["站内通知", "项目看板"],
+      "emotion": {"score": 4.5, "label": "认可效率提升", "evidence_level": "evidence", "quote": "终于不用在微信群里翻进度了"},
+      "pain_points": [
+        {"text": "移动端未同步强提醒，部分成员错过首条状态变更", "severity": "low", "breakpoint_type": "channel_gap", "evidence_level": "inference"}
+      ],
+      "opportunities": [
+        {"text": "补充微信服务号/企微轻量任务状态推送", "priority": "P2", "metric": "7日团队留存率"}
+      ]
+    }
+  ],
+  "prioritized_opportunities": [
+    {"rank": 1, "stage_ref": "S2", "opportunity": "首屏预置可编辑行业示例模板消除空白冷启动", "impact": "high", "effort": "medium", "evidence_level": "evidence", "metrics": ["首日核心任务完成率", "首次建项耗时"]},
+    {"rank": 2, "stage_ref": "S1", "opportunity": "精简注册问卷为可跳过并提供一键登录", "impact": "high", "effort": "low", "evidence_level": "evidence", "metrics": ["注册完成率"]}
+  ],
+  "validation_questions": [
+    "预置 3 套岗位模板后，首次创建核心任务的中位耗时能否降至 5 分钟以内？"
+  ]
+}

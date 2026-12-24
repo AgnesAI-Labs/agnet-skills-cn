@@ -1,0 +1,15 @@
+{
+  "mvp_artifact_type": "prototype",
+  "features": [
+    {"id": "F01", "name": "输入表单", "target_release": "V1", "value_path_node": "trigger"},
+    {"id": "F02", "name": "AI生成", "target_release": "V1", "value_path_node": "core_action"}
+  ],
+  "hypotheses": [
+    {
+      "id": "H01",
+      "statement": "卖家愿意每周使用AI合规检查",
+      "validation_method": "小范围试点",
+      "metric": "周留存率"
+    }
+  ]
+}
