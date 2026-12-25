@@ -1,6 +1,5 @@
 ---
 name: "music-theory-spectrum"
-name_ar: "Music Theory Spectrum"
 description: >-
   Use when targeting Music Theory Spectrum or deciding whether a music-theory manuscript fits this venue. Encodes the journal's fit, its argument and analytical-method bar, notational and close-analysis expectations, house style and review norms, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - music
   - theory
@@ -18,14 +16,10 @@ examples:
   - Use music theory spectrum for this task
   - Help me apply music theory spectrum to my current project
 name_zh: "《Music Theory Spectrum》期刊匹配"
-description_ar: "استخدمه عند استهداف Music Theory Spectrum أو تقرير ما إذا كانت مخطوطة نظرية موسيقية تناسب هذه المنصة. يشفّر ملاءمة المجلة، ومعيار الحجة والمنهج التحليلي، وتوقعات الترميز والتحليل الدقيق، وأسلوب المجلة وأعراف المراجعة، وإعادة التحقق الرسمي من التقديم، وقواعد الرفض المكتبي."
 description_zh: "音乐理论稿件是否适合投 Music Theory Spectrum（美国音乐理论学会会刊，牛津大学出版社）：核对分析性或理论性论证的深度、精确记谱的乐谱证据、谱例与近距离分析期待、刊物体例和审稿规范，并提示直接拒稿风险。"
 examples_zh:
   - "我这篇关于申克分析的稿子，投 Music Theory Spectrum 合适吗？"
   - "按 Music Theory Spectrum 的标准检查我的谱例格式和论证是否够分析深度"
-examples_ar:
-  - "استخدم Music Theory Spectrum لهذه المهمة"
-  - "ساعدني في تطبيق Music Theory Spectrum على مشروعي الحالي"
 ---
 
 # Music Theory Spectrum (music-theory-spectrum)

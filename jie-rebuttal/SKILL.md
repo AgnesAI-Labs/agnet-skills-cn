@@ -1,6 +1,5 @@
 ---
 name: "jie-rebuttal"
-name_ar: "الرد على المحكمين — JIE"
 description: >-
   Use when drafting the response letter for a revise-and-resubmit at the Journal of International Economics (JIE) — answering international-trade or open-economy-macro referees on gravity/structural specification, identification, and model discipline, and keeping the revision within JIE's scope and originality bar. Structures the rebuttal; it does not invent results.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jie
   - rebuttal
@@ -17,14 +15,10 @@ examples:
   - Use jie rebuttal for this task
   - Help me apply jie rebuttal to my current project
 name_zh: "《Journal of International Economics》审稿回复"
-description_ar: "استخدمها عند صياغة خطاب الرد لمراجعة وإعادة تقديم في Journal of International Economics (JIE) — بالرد على محكمي التجارة الدولية أو الاقتصاد الكلي للاقتصاد المفتوح حول مواصفات الجاذبية/البنيوية، والتحديد، وانضباط النموذج، وإبقاء المراجعة ضمن نطاق JIE ومعيار الأصالة. تنظم الرد؛ ولا تختلق النتائج."
 description_zh: "JIE 的 revise-and-resubmit 决定下来后起草回复信：回应国际贸易或开放经济宏观审稿人对引力/结构设定、识别和模型约束的质疑，并让修改保持在 JIE 范围与原创性门槛内。"
 examples_zh:
   - "拿到了 JIE 的 R&R，两位审稿人一个偏贸易一个偏宏观，帮我写逐条回复策略"
   - "审稿人质疑我的结构模型和数据对应关系，帮我起草 JIE 回复信"
-examples_ar:
-  - "استخدم الرد على المحكمين — JIE لهذه المهمة"
-  - "ساعدني في تطبيق الرد على المحكمين — JIE على مشروعي الحالي"
 ---
 
 # R&R Rebuttal (jie-rebuttal)

@@ -1,23 +1,17 @@
 ---
 name: signup
-name_ar: "التسجيل"
 name_zh: "注册流程优化"
-description_ar: "عندما يريد المستخدم تحسين مسارات التسجيل وإنشاء الحساب وبدء التجربة، أو يسأل عن الحقول أو الخطوات التي يمكن حذفها أو ما إذا كان يجب طلب بطاقة: SSO والانصراف قبل وجود الحساب. لما يحدث بعد التسجيل، راجع onboarding. لنماذج العملاء المحتملين التي لا تنشئ حسابًا، راجع cro."
 description: "When the user wants better signup, registration, and trial start flows, or asks which fields or steps to cut or whether to require a card: SSO and drop-off before an account exists. For what happens after signup, see onboarding. For lead forms that don't create an account, see cro."
 description_zh: "优化注册、登录与试用开始流程：该砍哪些字段和步骤、要不要要求绑卡、SSO 与建号前的流失。做注册 CRO 时使用；注册后的引导走 onboarding。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 examples:
   - "Should we require a card at signup?"
   - "Cut the drop-off in our registration"
 examples_zh:
   - "注册时要不要强制绑卡？"
   - "把注册流程的流失降下来"
-examples_ar:
-  - "هل يجب طلب بطاقة عند التسجيل؟"
-  - "قلّل الانصراف في عملية التسجيل لدينا"
 author: Corey Haines
 version: 2.0.3
 tags:

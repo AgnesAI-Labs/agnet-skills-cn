@@ -1,6 +1,5 @@
 ---
 name: "newms-workflow"
-name_ar: "سير عمل NM&S"
 description: >-
   Use as the entry point for any New Media & Society (NM&S) manuscript. Routes to the right NM&S sub-skill based on the lifecycle stage and the method (qualitative interviews/ethnography, critical-theoretical, content/discourse analysis, computational, or mixed). It dispatches; it does not draft content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - newms
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use newms workflow for this task
   - Help me apply newms workflow to my current project
 name_zh: "《New Media & Society》项目流程"
-description_ar: "استخدمه كنقطة دخول لأي مخطوطة New Media & Society (NM&S). يوجّه إلى مهارة NM&S الفرعية المناسبة حسب مرحلة دورة الحياة والمنهج (مقابلات نوعية/إثنوغرافيا، نظري نقدي، تحليل محتوى/خطاب، حسابي، أو مختلط). يوزّع؛ ولا يصوغ المحتوى."
 description_zh: "《New Media & Society》稿件的总入口：根据生命周期阶段和研究方法（质性访谈/民族志、批判理论、内容/话语分析、计算或混合方法）把用户路由到合适的 NM&S 子技能，避免在跨学科选刊和投稿规划上走弯路。它只负责分派，不代写内容。"
 examples_zh:
   - "我刚开始写一篇投 NM&S 的质性研究，应该从哪个技能一步步做起？"
   - "论文卡在方法阶段了，帮我判断该用 NM&S 的哪项子技能"
-examples_ar:
-  - "استخدم سير عمل NM&S لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل NM&S على مشروعي الحالي"
 ---
 
 # NM&S Workflow Router (newms-workflow)

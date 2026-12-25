@@ -1,6 +1,5 @@
 ---
 name: "pnas-writing"
-name_ar: "كتابة PNAS"
 description: >-
   Use to structure a PNAS main text and hold its length — Title, Significance Statement, Abstract, Introduction, Results, Discussion, in-text Materials and Methods, references — and to choose the required Classification (Biological/Physical/Social Sciences + minor subject) and keywords at submission.
 author: "brycewang-stanford"
@@ -9,21 +8,16 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - pnas
 examples:
   - Use pnas writing for this task
   - Help me apply pnas writing to my current project
 name_zh: "《Proceedings of the National Academy of Sciences》写作规范"
-description_ar: "استخدمه لبناء متن PNAS الرئيسي والالتزام بطوله — العنوان، وبيان الأهمية، والملخص، والمقدمة، والنتائج، والمناقشة، والمواد والطرق داخل النص، والمراجع — واختيار التصنيف المطلوب (علوم بيولوجية/فيزيائية/اجتماعية + موضوع فرعي) والكلمات المفتاحية عند الإرسال."
 description_zh: "组织 PNAS 正文结构并守住篇幅：按标题、意义声明、摘要、引言、结果、讨论、正文内 Materials and Methods 和参考文献的固定顺序排稿，选好学科分类（生物/物理/社会）与关键词。"
 examples_zh:
   - "帮我按 PNAS 的顺序检查正文，Methods 该不该留在正文里？"
   - "PNAS 要求选 Classification 和 keywords，我该填哪个大类和小类？"
-examples_ar:
-  - "استخدم كتابة PNAS لهذه المهمة"
-  - "ساعدني في تطبيق كتابة PNAS على مشروعي الحالي"
 ---
 
 # Main-Text Writing & Structure (pnas-writing)

@@ -1,6 +1,5 @@
 ---
 name: "telnyx-webrtc-client-js"
-name_ar: "عميل WebRTC — JavaScript"
 description: >-
   Build browser-based VoIP calling apps using Telnyx WebRTC JavaScript SDK. Covers authentication, voice calls, events, debugging, call quality metrics, and AI Agent integration. Use for web-based real-time communication.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - webrtc
@@ -19,14 +17,10 @@ examples:
   - Use telnyx webrtc client js for this task
   - Help me apply telnyx webrtc client js to my current project
 name_zh: "Telnyx WebRTC JavaScript 客户端"
-description_ar: "ابنِ تطبيقات اتصال VoIP قائمة على المتصفح باستخدام Telnyx WebRTC JavaScript SDK. يغطي المصادقة، ومكالمات الصوت، والأحداث، والتصحيح، ومقاييس جودة المكالمة، وتكامل AI Agent. استخدمه للتواصل الفوري عبر الويب."
 description_zh: "在浏览器中通过 @telnyx/webrtc JavaScript SDK 实现 VoIP 通话，覆盖认证、语音呼叫、事件监听与调试、通话质量指标以及 AI Agent 集成。"
 examples_zh:
   - "用 @telnyx/webrtc 在浏览器里发起和接听语音通话"
   - "帮我排查浏览器端 Telnyx WebRTC 呼叫事件收不到的问题"
-examples_ar:
-  - "استخدم عميل WebRTC — JavaScript لهذه المهمة"
-  - "ساعدني في تطبيق عميل WebRTC — JavaScript على مشروعي الحالي"
 ---
 
 # Telnyx WebRTC - JavaScript SDK

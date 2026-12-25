@@ -1,6 +1,5 @@
 ---
 name: "extracting-credentials-from-memory-dump"
-name_ar: "استخراج بيانات الاعتماد من تفريغ الذاكرة"
 description: >-
   Extracts cached credentials, password hashes, Kerberos tickets, and authentication tokens from Windows memory dumps using Volatility 3, Mimikatz, and pypykatz. Use when performing memory forensics or incident response on an LSASS or full memory dump and you need to recover credentials or Kerberos material for investigation.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - credentials
   - memory
@@ -18,14 +16,10 @@ examples:
   - Use extracting credentials from memory dump for this task
   - Help me apply extracting credentials from memory dump to my current project
 name_zh: "内存转储凭据提取"
-description_ar: "يستخرج بيانات الاعتماد المخزنة مؤقتًا وتجزئات كلمات المرور وتذاكر Kerberos ورموز المصادقة من تفريغات ذاكرة Windows باستخدام Volatility 3 وMimikatz وpypykatz. يُستخدم عند إجراء تحليل جنائي للذاكرة أو الاستجابة للحوادث على تفريغ LSASS أو تفريغ ذاكرة كامل وتحتاج إلى استعادة بيانات الاعتماد أو مواد Kerberos للتحقيق."
 description_zh: "借助 Volatility 3、Mimikatz 与 pypykatz 从 Windows 内存转储（LSASS 或完整内存）中提取缓存凭据、密码哈希、Kerberos 票据与认证令牌，用于事件响应和凭据泄露范围评估。"
 examples_zh:
   - "拿到一份 LSASS dump，用 pypykatz 把里面的 NTLM 哈希和明文密码提出来"
   - "用 Volatility 3 分析这台 Windows 主机的全内存镜像，找找残留的 Kerberos 票据"
-examples_ar:
-  - "استخدم استخراج بيانات الاعتماد من تفريغ الذاكرة لهذه المهمة"
-  - "ساعدني في تطبيق استخراج بيانات الاعتماد من تفريغ الذاكرة على مشروعي الحالي"
 ---
 
 # Extracting Credentials from Memory Dump

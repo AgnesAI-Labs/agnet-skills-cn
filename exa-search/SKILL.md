@@ -1,23 +1,17 @@
 ---
 name: exa-search
-name_ar: "بحث Exa"
 name_zh: "Exa 神经搜索"
-description_ar: "بحث عصبي عبر Exa MCP للويب والشيفرة وبحث الشركات. يُستخدم عندما يحتاج المستخدم إلى بحث ويب، أو أمثلة شيفرة، أو معلومات عن الشركات، أو البحث عن أشخاص، أو بحث معمق مدعوم بالذكاء الاصطناعي باستخدام محرك البحث العصبي من Exa."
 description: "Neural search via Exa MCP for web, code, and company research. Use when the user needs web search, code examples, company intel, people lookup, or AI-powered deep research with Exa's neural search engine."
 description_zh: "经 Exa MCP 做网页、代码与公司调研的神经搜索：查最新资讯、找代码示例、企业情报与人物检索。需要 AI 驱动的深度搜索时使用。"
 category: education
 category_name: "Education & Research"
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 examples:
   - "Search for recent news on this company"
   - "Find code examples for this API"
 examples_zh:
   - "搜一下这家公司最近的新闻"
   - "找一下这个 API 的代码示例"
-examples_ar:
-  - "ابحث في الأخبار الحديثة عن هذه الشركة"
-  - "اعثر على أمثلة شيفرة لهذا API"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

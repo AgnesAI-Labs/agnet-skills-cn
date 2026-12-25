@@ -1,6 +1,5 @@
 ---
 name: gptzero
-name_ar: "GPTZero"
 description: >-
   Integrates the GPTZero API for AI content detection: a hosted detector that
   classifies a text as human-written, AI-generated or mixed, with per-sentence
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 tags:
   - ai-detection
   - gptzero
@@ -23,15 +21,11 @@ examples:
   - Use gptzero for this task
   - Help me apply gptzero to my current project
 name_zh: "GPTZero AI 内容检测"
-description_ar: "يدمج GPTZero API لكشف المحتوى المُنشأ بالذكاء الاصطناعي: كاشف مُستضاف يصنّف النص باعتباره مكتوبًا بشريًا أو مُنشأً بالذكاء الاصطناعي أو مختلطًا، مع درجات احتمال لكل جملة — فحص النصوص ورفع الملفات والمعالجة الدفعية. استخدمه في: الفحص البرمجي للمحتوى المُنشأ بالذكاء الاصطناعي، وأدوات النزاهة الأكاديمية، وخطوط الإشراف على المحتوى."
 description_zh: >-
   接入 GPTZero API 检测文本是人工、AI 生成还是混合内容，提供逐句概率分数，支持单文本分析、文件上传和批量处理。
 examples_zh:
   - "用 GPTZero API 检测这篇学生作文，看看哪些句子疑似 AI 生成。"
   - "批量扫描这批稿件，把 AI 生成概率高的段落标出来。"
-examples_ar:
-  - "استخدم GPTZero لهذه المهمة"
-  - "ساعدني في تطبيق GPTZero على مشروعي الحالي"
 ---
 
 # GPTZero API Integration

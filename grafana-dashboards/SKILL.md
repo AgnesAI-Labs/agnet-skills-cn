@@ -1,6 +1,5 @@
 ---
 name: grafana-dashboards
-name_ar: "لوحات معلومات Grafana"
 description: >-
   Create and manage production Grafana dashboards for real-time visualization of
   system and application metrics. Use when building monitoring dashboards,
@@ -11,7 +10,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - grafana
   - dashboards
@@ -19,15 +17,11 @@ examples:
   - Use grafana dashboards for this task
   - Help me apply grafana dashboards to my current project
 name_zh: "Grafana 监控看板"
-description_ar: "أنشئ لوحات معلومات Grafana للإنتاج وأدرها لتصور مقاييس النظام والتطبيقات في الوقت الفعلي. استخدمه عند بناء لوحات معلومات مراقبة، أو تصور المقاييس، أو إنشاء واجهات رصد تشغيلي."
 description_zh: >-
   设计和维护生产级 Grafana 监控仪表板，用 RED 和 USE 方法组织面板，实时展示应用、基础设施和业务指标，支持变量与 SLO 看板。
 examples_zh:
   - "设计一个 Grafana 应用监控看板，包含请求速率、错误率和延迟面板。"
   - "给这个 Kubernetes 集群做个资源监控看板，按节点展示 CPU、内存和磁盘 IO。"
-examples_ar:
-  - "استخدم لوحات معلومات Grafana لهذه المهمة"
-  - "ساعدني في تطبيق لوحات معلومات Grafana على مشروعي الحالي"
 ---
 
 # Grafana Dashboards

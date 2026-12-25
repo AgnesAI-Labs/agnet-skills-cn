@@ -1,6 +1,5 @@
 ---
 name: lovable
-name_ar: "Lovable"
 description: >-
   Lovable (formerly GPT Engineer) is a browser-based AI app builder that turns a
   natural-language description into a working full-stack web app with a built-in
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - ai-coding
   - full-stack
@@ -25,15 +23,11 @@ examples:
   - Use lovable for this task
   - Help me apply lovable to my current project
 name_zh: "Lovable 应用构建"
-description_ar: "Lovable (سابقًا GPT Engineer) منشئ تطبيقات AI يعمل في المتصفح يحوّل وصفًا باللغة الطبيعية إلى تطبيق ويب متكامل يعمل بخادم خلفي مدمج ومصادقة وقاعدة بيانات ونشر بنقرة واحدة. استخدمه عندما يريد المستخدم إنشاء نموذج أولي أو إطلاق تطبيق ويب باستخدام Lovable، أو كتابة مطالبات فعالة لـ Lovable، أو ربط Supabase أو GitHub، أو مراجعة قواعد الأمان المولّدة، أو نقل مشروع Lovable إلى محرره الخاص."
 description_zh: >-
   用浏览器端 AI 应用构建器 Lovable 把自然语言描述变成全栈 Web 应用，涵盖提示词编写、Supabase 与 GitHub 连接、安全规则审查和代码迁移。
 examples_zh:
   - "用 Lovable 做一个带邀请奖励的候补名单页面"
   - "帮我审查一下 Lovable 生成项目的 Supabase 安全规则"
-examples_ar:
-  - "استخدم Lovable لهذه المهمة"
-  - "ساعدني في تطبيق Lovable على مشروعي الحالي"
 ---
 
 # Lovable — AI Full-Stack App Generator

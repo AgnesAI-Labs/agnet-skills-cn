@@ -1,23 +1,17 @@
 ---
 name: azure-mgmt-mongodbatlas-dotnet
-name_ar: "Azure MongoDB Atlas (.NET)"
 name_zh: "MongoDB Atlas Azure 管理"
-description_ar: "يدير مؤسسات MongoDB Atlas كموارد Azure ARM باستخدام Azure.ResourceManager.MongoDBAtlas SDK. يُستخدم عند إنشاء أو تحديث أو سرد أو حذف مؤسسات MongoDB Atlas عبر تكامل Azure Marketplace. يدير هذا SDK مورد المؤسسة من جهة Azure، لا عناقيد/قواعد Atlas مباشرة."
 description: Manage MongoDB Atlas Organizations as Azure ARM resources using Azure.ResourceManager.MongoDBAtlas SDK. Use when creating, updating, listing, or deleting MongoDB Atlas organizations through Azure Marketplace integration. This SDK manages the Azure-side organization resource, not Atlas clusters/databases directly.
 description_zh: "用 Azure.ResourceManager.MongoDBAtlas SDK 把 MongoDB Atlas 组织当作 Azure ARM 资源管理，经 Azure Marketplace 统一计费。管理 Azure 侧组织资源时使用，不直接管理 Atlas 集群。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Create a MongoDB Atlas organization on Azure"
   - "List our Atlas organization resources"
 examples_zh:
   - "在 Azure 上创建一个 MongoDB Atlas 组织"
   - "列出我们的 Atlas 组织资源"
-examples_ar:
-  - "أنشئ مؤسسة MongoDB Atlas على Azure"
-  - "اعرض موارد مؤسسة Atlas لدينا"
 author: Microsoft
 version: 1.0.0
 tags:

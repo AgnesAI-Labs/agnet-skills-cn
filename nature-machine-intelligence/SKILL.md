@@ -1,6 +1,5 @@
 ---
 name: "nature-machine-intelligence"
-name_ar: "Nature Machine Intelligence"
 description: >-
   Use when targeting Nature Machine Intelligence (Nat Mach Intell) or deciding whether an AI, ML, or robotics manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - nature
   - machine
@@ -18,14 +16,10 @@ examples:
   - Use nature machine intelligence for this task
   - Help me apply nature machine intelligence to my current project
 name_zh: "《Nature Machine Intelligence》期刊匹配"
-description_ar: "استخدمه عند استهداف Nature Machine Intelligence (Nat Mach Intell) أو تقرير ما إذا كانت مخطوطة AI أو ML أو روبوتات تناسب هذه المنصة. يشفّر ملاءمة المجلة، والتأطير، ومعيار المنهج والأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، وقواعد الرفض المكتبي."
 description_zh: "AI、机器学习或机器人学稿件是否适合投 Nature Machine Intelligence：看重概念意义或现实影响，并明确关注社会影响、伦理、公平与负责任发展，同时核对方法严谨与体例。"
 examples_zh:
   - "我的新优化算法投 Nature Machine Intelligence 还是 ICML 更合适？"
   - "按该刊要求评估这篇 AI 医疗应用的伦理讨论和现实意义"
-examples_ar:
-  - "استخدم Nature Machine Intelligence لهذه المهمة"
-  - "ساعدني في تطبيق Nature Machine Intelligence على مشروعي الحالي"
 ---
 
 # Nature Machine Intelligence (nature-machine-intelligence)

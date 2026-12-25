@@ -1,6 +1,5 @@
 ---
 name: openclaw
-name_ar: "OpenClaw"
 description: >-
   Deploy and manage OpenClaw, a self-hosted gateway bridging messaging platforms
   to AI coding agents. Use when a user asks to set up OpenClaw, connect WhatsApp
@@ -15,7 +14,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - openclaw
   - messaging
@@ -26,15 +24,11 @@ examples:
   - Use openclaw for this task
   - Help me apply openclaw to my current project
 name_zh: "OpenClaw 消息网关"
-description_ar: "انشر OpenClaw وأدره، وهو بوابة ذاتية الاستضافة تربط منصات المراسلة بوكلاء البرمجة بالذكاء الاصطناعي. استخدمه عندما يطلب المستخدم إعداد OpenClaw، أو ربط WhatsApp أو Telegram أو Discord بوكيل AI، أو ضبط التوجيه متعدد الوكلاء، أو جدولة مهام cron في OpenClaw، أو إعداد webhooks، أو إدارة قنوات OpenClaw، أو إقران حساب مراسلة، أو ضبط نبضات القلب، أو تشغيل وكلاء فرعيين، أو استكشاف مشكلات بوابة OpenClaw. يغطي التثبيت وإعداد القنوات وضبط الوكلاء وجدولة cron وwebhooks والوكلاء الفرعيين."
 description_zh: >-
   部署和管理自托管网关 OpenClaw，把 WhatsApp、Telegram、Discord、Slack 等消息平台接入 AI 智能体，支持多智能体路由、定时任务、Webhook 和子代理。
 examples_zh:
   - "帮我配置 OpenClaw，把 Telegram 接到一个个人 AI 助手并开启心跳。"
   - "在 OpenClaw 里设两个智能体按 Discord 频道分流，再加个每日站会定时任务。"
-examples_ar:
-  - "استخدم OpenClaw لهذه المهمة"
-  - "ساعدني في تطبيق OpenClaw على مشروعي الحالي"
 ---
 
 # OpenClaw

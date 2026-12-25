@@ -1,23 +1,17 @@
 ---
 name: laravel-patterns
-name_ar: "أنماط Laravel"
 name_zh: "Laravel 架构模式"
-description_ar: "أنماط معمارية Laravel والتوجيه/المتحكّمات وEloquent ORM وطبقات الخدمة وقوائم الانتظار والأحداث والتخزين المؤقت وموارد API لتطبيقات الإنتاج."
 description: Patrones de arquitectura Laravel, routing/controladores, Eloquent ORM, capas de servicio, colas, eventos, caché y API resources para aplicaciones en producción.
 description_zh: "Laravel 生产级架构模式：路由与控制器、Eloquent ORM、服务层、队列、事件、缓存与 API Resources。用 Laravel 构建 Web 应用或 API 时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Structure this Laravel app properly"
   - "Review our Eloquent usage patterns"
 examples_zh:
   - "把 Laravel 应用的结构理顺"
   - "看一下我们的 Eloquent 用法"
-examples_ar:
-  - "هيكل تطبيق Laravel هذا بشكل صحيح"
-  - "راجع أنماط استخدامنا لـ Eloquent"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

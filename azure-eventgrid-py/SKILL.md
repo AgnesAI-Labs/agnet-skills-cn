@@ -1,8 +1,6 @@
 ---
 name: azure-eventgrid-py
-name_ar: "Azure Event Grid (Python)"
 name_zh: "Event Grid Python"
-description_ar: "Azure Event Grid SDK لـ Python. يُستخدم لنشر الأحداث والتعامل مع CloudEvents والبنى الحدثية. التشغيلات: «event grid» و«EventGridPublisherClient» و«CloudEvent» و«EventGridEvent» و«publish events»."
 description: |-
   Azure Event Grid SDK for Python. Use for publishing events, handling CloudEvents, and event-driven architectures.
   Triggers: "event grid", "EventGridPublisherClient", "CloudEvent", "EventGridEvent", "publish events".
@@ -10,16 +8,12 @@ description_zh: "Azure Event Grid Python SDK：发布事件、处理 CloudEvents
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Publish a CloudEvent to Event Grid"
   - "Build an event-driven flow in Python"
 examples_zh:
   - "往 Event Grid 发一条 CloudEvent"
   - "在 Python 里搭一个事件驱动流程"
-examples_ar:
-  - "انشر CloudEvent إلى Event Grid"
-  - "ابنِ تدفقًا حدثيًا في Python"
 author: Microsoft
 version: 1.0.0
 tags:

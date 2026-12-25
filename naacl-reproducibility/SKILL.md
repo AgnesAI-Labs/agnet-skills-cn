@@ -1,6 +1,5 @@
 ---
 name: "naacl-reproducibility"
-name_ar: "قابلية تكرار NAACL"
 description: >-
   Use when hardening the reproducibility story of a NAACL submission — treating the Responsible NLP checklist as a binding contract, pinning model versions and API access dates, making multilingual evaluation re-runnable, and stating an honest release level instead of an aspirational one.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - naacl
   - reproducibility
@@ -17,14 +15,10 @@ examples:
   - Use naacl reproducibility for this task
   - Help me apply naacl reproducibility to my current project
 name_zh: "NAACL 可复现性"
-description_ar: "استخدمه عند تقوية قصة قابلية التكرار لتقديم NAACL — التعامل مع قائمة Responsible NLP كعقد ملزم، وتثبيت إصدارات النماذج وتواريخ الوصول إلى API، وجعل التقييم متعدد اللغات قابلًا لإعادة التشغيل، وبيان مستوى إصدار صادق بدلاً من طموح."
 description_zh: "加固投 NAACL 论文的可复现性：把 Responsible NLP 清单当作约束性契约逐项对照正文作答，固定模型版本与 API 访问日期，让多语言评测可重跑，并如实说明发布级别而非许下空头承诺。"
 examples_zh:
   - "Responsible NLP 清单里我有多项答不上来，按 NAACL 要求该怎么如实填写？"
   - "帮我把模型版本、API 日期和多语言评测脚本整理成可复现说明"
-examples_ar:
-  - "استخدم قابلية تكرار NAACL لهذه المهمة"
-  - "ساعدني في تطبيق قابلية تكرار NAACL على مشروعي الحالي"
 ---
 
 # NAACL Reproducibility

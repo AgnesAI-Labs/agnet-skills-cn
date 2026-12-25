@@ -1,6 +1,5 @@
 ---
 name: svix
-name_ar: "Svix"
 description: >-
   Svix is a webhook sending service (open source and hosted) that signs,
   delivers and retries webhooks to your customers' endpoints and gives them a
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - webhooks
   - svix
@@ -25,15 +23,11 @@ examples:
   - Use svix for this task
   - Help me apply svix to my current project
 name_zh: "Svix Webhook 服务"
-description_ar: "Svix خدمة إرسال webhook (مفتوحة المصدر ومستضافة) توقّع وترسل وتعيد محاولة webhooks إلى نقاط نهاية عملائك وتمنحهم بوابة بسجلات التسليم. استخدمه عند إضافة webhooks صادرة إلى منتج، أو التحقق من توقيعات Svix أو Standard Webhooks الواردة، أو إدارة نقاط نهاية العملاء وأنواع الأحداث، أو تضمين بوابة تطبيق Svix. يغطي Node SDK (svix)."
 description_zh: >-
   使用 Svix 发送、签名和重试 Webhook，验证 Standard Webhooks 签名，管理客户端点与事件类型，并嵌入交付日志门户。
 examples_zh:
   - "用 Svix Node SDK 给某个客户发送订单创建事件"
   - "在 Express 里验证来自 Svix 的 Webhook 签名"
-examples_ar:
-  - "استخدم Svix لهذه المهمة"
-  - "ساعدني في تطبيق Svix على مشروعي الحالي"
 ---
 
 # Svix

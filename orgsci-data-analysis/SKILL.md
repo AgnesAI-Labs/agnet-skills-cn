@@ -1,6 +1,5 @@
 ---
 name: "orgsci-data-analysis"
-name_ar: "تحليل بيانات OrgSci"
 description: >-
   Use when analyzing and reporting results for an Organization Science manuscript across its eclectic methods — establishing trustworthiness for qualitative work, the right estimator for quantitative/multilevel data, transparency for simulation/formal models, and mechanism-supported inference where causal identification is impossible. Executes and reports the analysis; it does not design the study (orgsci-methods) or frame the contribution (orgsci-contribution-framing).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - orgsci
   - data
@@ -18,14 +16,10 @@ examples:
   - Use orgsci data analysis for this task
   - Help me apply orgsci data analysis to my current project
 name_zh: "《Organization Science》数据分析"
-description_ar: "استخدمه عند تحليل النتائج والإبلاغ عنها لمخطوطة Organization Science عبر مناهجها المتنوعة — إرساء الموثوقية للعمل النوعي، والمقدّر المناسب للبيانات الكمية/متعددة المستويات، والشفافية لنماذج المحاكاة/الشكلية، والاستدلال المدعوم بالآلية حيثما يتعذر التعرّف السببي. ينفّذ التحليل ويبلّغ عنه؛ ولا يصمم الدراسة (orgsci-methods) ولا يؤطر المساهمة (orgsci-contribution-framing)."
 description_zh: "指导 Organization Science 稿件的分析执行与报告：质性研究用数据结构和审计轨迹建立可信度，定量与多层数据选择匹配设计的估计量，模拟与形式模型保持透明，在无法做因果识别时给出机制支撑的推断。只负责分析和报告，不设计研究或框定贡献。"
 examples_zh:
   - "审稿人说我的分析不足以支撑推断，按 Organization Science 的标准该怎么补强弱项？"
   - "我的多层数据该用哪种估计量，质性部分的可信度又该怎么报告？"
-examples_ar:
-  - "استخدم تحليل بيانات OrgSci لهذه المهمة"
-  - "ساعدني في تطبيق تحليل بيانات OrgSci على مشروعي الحالي"
 ---
 
 # Data Analysis & Transparency (orgsci-data-analysis)

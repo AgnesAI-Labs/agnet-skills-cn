@@ -1,6 +1,5 @@
 ---
 name: "imfer-tables-figures"
-name_ar: "جداول ورسوم IMF Economic Review"
 description: >-
   Use when an IMF Economic Review (IMFER) manuscript's exhibits must communicate an international-macro result to a dual academic/policy audience — transparent country coverage, readable cross-country panels, no significance asterisks. Builds the exhibits; it does not run the robustness behind them (imfer-robustness) or write the prose (imfer-writing-style).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - imfer
   - tables
@@ -18,14 +16,10 @@ examples:
   - Use imfer tables figures for this task
   - Help me apply imfer tables figures to my current project
 name_zh: "《IMF Economic Review》图表制作"
-description_ar: "استخدمه عندما يجب أن تنقل عروض مخطوطة IMF Economic Review (IMFER) نتيجة كلي دولية لجمهور مزدوج أكاديمي/سياسي — تغطية دول شفافة، ولوحات عبر الدول مقروءة، وبلا نجوم دلالة. يبني العروض؛ ولا يشغّل المتانة وراءها (imfer-robustness) ولا يكتب النثر (imfer-writing-style)."
 description_zh: "为 IMF Economic Review 稿件制作图表，让国际宏观结果同时面向学术与政策读者：透明列出国家和年份覆盖，用清晰的跨国面板、脉冲响应或溢出图呈现结果，并去掉显著性星号、用标准误或置信区间展示不确定性。"
 examples_zh:
   - "我的跨国回归表太密，帮我按 IMF Economic Review 的图表规范突出核心系数和国家覆盖"
   - "审稿人说看不出样本包含哪些经济体，帮我重做 IMF Economic Review 的图表"
-examples_ar:
-  - "استخدم جداول ورسوم IMF Economic Review لهذه المهمة"
-  - "ساعدني في تطبيق جداول ورسوم IMF Economic Review على مشروعي الحالي"
 ---
 
 # Tables and Figures (imfer-tables-figures)

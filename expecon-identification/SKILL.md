@@ -1,6 +1,5 @@
 ---
 name: "expecon-identification"
-name_ar: "التعريف السببي في ExpEcon"
 description: >-
   Use when the credibility of an Experimental Economics (ExpEcon) manuscript rests on experimental control — incentive compatibility, randomization, the no-deception gate, and clean treatment contrasts. Stress-tests design-based identification before exhibits are finalized; it does not draft prose.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - expecon
   - identification
@@ -17,14 +15,10 @@ examples:
   - Use expecon identification for this task
   - Help me apply expecon identification to my current project
 name_zh: "《Experimental Economics》识别策略"
-description_ar: "يُستخدم عندما تقوم مصداقية مخطوطة Experimental Economics (ExpEcon) على الضبط التجريبي — توافق الحوافز، والعشوائية، وبوابة حظر الخداع، والتباينات النظيفة للمعالجة. يختبر التعريف القائم على التصميم بإجهاد قبل اعتماد المعروضات؛ ولا يصوغ النثر."
 description_zh: "检验实验经济学（ExpEcon）稿件的实验控制与识别：激励相容、随机化、ESA 禁止欺骗规范以及干净的处理对照，在定稿图表前对基于设计的识别做压力测试。"
 examples_zh:
   - "审稿人质疑我的处理效应不是因果，识别策略该怎么检查？"
   - "这个实验的收益设置有没有激励相容问题，会不会违背禁止欺骗规范？"
-examples_ar:
-  - "استخدم التعريف السببي في ExpEcon لهذه المهمة"
-  - "ساعدني في تطبيق التعريف السببي في ExpEcon على مشروعي الحالي"
 ---
 
 # Experimental Control & Identification (expecon-identification)

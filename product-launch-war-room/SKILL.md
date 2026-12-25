@@ -1,6 +1,5 @@
 ---
 name: product-launch-war-room
-name_ar: "غرفة عمليات إطلاق المنتج"
 description: >-
   Run a go-to-market war room for a launch, repositioning, price change, or new
   product. Convenes opposing expert and customer-persona viewpoints to debate
@@ -13,7 +12,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - product
   - launch
@@ -23,15 +21,11 @@ examples:
   - Use product launch war room for this task
   - Help me apply product launch war room to my current project
 name_zh: "产品发布作战室"
-description_ar: "أدر غرفة عمليات للذهاب إلى السوق لإطلاق أو إعادة تموضع أو تغيير سعر أو منتج جديد. يجمع وجهات نظر خبراء وعملاء متعارضة للجدال في الخطة، ويكشف المخاطر التي تقتل الإطلاقات، ويعيد قرار go/no-go مع خطة طرح مرحلية بأصحاب وتسلسل ومعايير إيقاف. يُستخدم قبل أي إطلاق لا يمكن التراجع عنه بسهولة."
 description_zh: >-
   为新品发布、重新定位或调价召开上市作战室，组织对立视角的专家与客户画像辩论方案、做发布前预演，给出 go/no-go 结论以及分阶段上线计划、负责人和止损条件。
 examples_zh:
   - "下个月要上线新版本，帮我开一次发布作战室评审风险和上线节奏"
   - "我们准备调整价格，帮我做发布前风险推演并给出分阶段上线方案"
-examples_ar:
-  - "استخدم غرفة عمليات إطلاق المنتج لهذه المهمة"
-  - "ساعدني في تطبيق غرفة عمليات إطلاق المنتج على مشروعي الحالي"
 ---
 
 # Product Launch War Room

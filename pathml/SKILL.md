@@ -1,6 +1,5 @@
 ---
 name: pathml
-name_ar: "PathML"
 description: >-
   Supports local computational pathology research with PathML: slide loading and
   tiling, preprocessing and QC, h5path storage, multiplex quantification,
@@ -12,22 +11,17 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - pathml
 examples:
   - Use pathml for this task
   - Help me apply pathml to my current project
 name_zh: "PathML 计算病理学"
-description_ar: "يدعم أبحاث علم الأمراض الحاسوبية المحلية باستخدام PathML: تحميل الشرائح وتقسيمها إلى بلاطات، والمعالجة المسبقة ومراقبة الجودة، وتخزين h5path، والقياس الكمي المتعدد، والرسوم البيانية المكانية، والاستدلال المحدود للنماذج. استخدمه لتدفقات عمل الشرائح الكاملة H&E وCODEX وVectra وMesmer وHoVer-Net وHACTNet."
 description_zh: >-
   基于 PathML 的本地计算病理学研究流程，支持全切片加载与切块、预处理与质控、h5path 存储、多重免疫定量、空间图构建和模型推理。适用于 H&E、CODEX、Vectra、Mesmer、HoVer-Net、HACTNet 等分析，不用于临床诊断。
 examples_zh:
   - "用 PathML 把这几张 H&E 全切片切块并做质控"
   - "对 CODEX 数据做多重蛋白定量和空间图分析"
-examples_ar:
-  - "استخدم PathML لهذه المهمة"
-  - "ساعدني في تطبيق PathML على مشروعي الحالي"
 ---
 
 # PathML

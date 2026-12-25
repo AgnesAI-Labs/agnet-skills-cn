@@ -1,6 +1,5 @@
 ---
 name: "apsr-review-process"
-name_ar: "عملية مراجعة APSR"
 description: >-
   Use to understand how the American Political Science Review (APSR) evaluates a manuscript — double-anonymous review, desk-rejection screening (remit / ethics / substance), the reject / accept / revise-and-resubmit decision categories, editor discretion, and the Registered Reports route. Sets expectations and shapes the paper to survive review; it does not contact editors.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - apsr
   - review
@@ -18,14 +16,10 @@ examples:
   - Use apsr review process for this task
   - Help me apply apsr review process to my current project
 name_zh: "《American Political Science Review》审稿流程"
-description_ar: "يُستخدم لفهم كيفية تقييم American Political Science Review (APSR) للمخطوطة — المراجعة مزدوجة إخفاء الهوية، وفرز الرفض المكتبي (الاختصاص/الأخلاقيات/الجوهر)، وفئات قرار الرفض/القبول/المراجعة وإعادة التقديم، وتقدير المحرر، ومسار Registered Reports. يحدد التوقعات ويشكّل الورقة لتنجح في المراجعة؛ ولا يتواصل مع المحررين."
 description_zh: "解释《American Political Science Review》如何评审稿件：双匿名评审、约三分之二稿件在初审阶段被拒的桌面筛查（范围、伦理、实质）、拒稿/录用/修回等决定类别、编辑裁量以及注册报告通道，帮助投稿前预判失败点。"
 examples_zh:
   - "投 APSR 前想了解它的 desk rejection 有哪些硬性理由，我该重点检查什么？"
   - "APSR 的 Registered Reports 通道是怎么回事，适合我的研究吗？"
-examples_ar:
-  - "استخدم عملية مراجعة APSR لهذه المهمة"
-  - "ساعدني في تطبيق عملية مراجعة APSR على مشروعي الحالي"
 ---
 
 # Review Process (apsr-review-process)

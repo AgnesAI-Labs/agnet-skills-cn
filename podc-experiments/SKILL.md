@@ -1,6 +1,5 @@
 ---
 name: "podc-experiments"
-name_ar: "أدلة تجارب PODC"
 description: >-
   Use when building the evidence for an ACM PODC paper — where "evidence" is a proof, not a benchmark. Covers matching upper and lower bounds, tightness arguments, model and assumption stress-tests, adversary-strength calibration, and the honest, clearly-optional role of any simulation in a distributed-computing-theory paper.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - podc
   - experiments
@@ -17,14 +15,10 @@ examples:
   - Use podc experiments for this task
   - Help me apply podc experiments to my current project
 name_zh: "PODC 证明与证据"
-description_ar: "يُستخدم عند بناء الدليل لورقة ACM PODC — حيث «الدليل» هو برهان لا معيار قياس. يغطي مطابقة الحدود العليا والدنيا، وحجج الإحكام، واختبارات ضغط النموذج والافتراضات، ومعايرة قوة الخصم، والدور الصادق والاختياري بوضوح لأي محاكاة في ورقة نظرية الحوسبة الموزعة."
 description_zh: "为 ACM PODC 论文组织理论证据：上界与下界匹配、紧性论证、模型与假设的压力测试、对手能力标定，以及模拟在分布式计算理论论文中只作说明、明确可选的定位。"
 examples_zh:
   - "PODC 审稿人问下界是否紧，帮我检查上下界匹配的论证"
   - "我的分布式算法论文里加了一段模拟，PODC 风格下该怎么定位它？"
-examples_ar:
-  - "استخدم أدلة تجارب PODC لهذه المهمة"
-  - "ساعدني في تطبيق أدلة تجارب PODC على مشروعي الحالي"
 ---
 
 # PODC Experiments

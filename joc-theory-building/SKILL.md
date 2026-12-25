@@ -1,6 +1,5 @@
 ---
 name: "joc-theory-building"
-name_ar: "بناء النظرية — JoC"
 description: >-
   Use when building the theoretical argument of a Journal of Communication (JoC) manuscript into a field-level contribution — whether the work is mechanistic-empirical, computational, interpretive, or critical. JoC rewards a clear, portable communication-theory argument over a bare finding. Structures the argument; it does not run analyses.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - joc
   - theory
@@ -17,14 +15,10 @@ examples:
   - Use joc theory building for this task
   - Help me apply joc theory building to my current project
 name_zh: "《Journal of Communication》理论构建"
-description_ar: "استخدمها عند بناء الحجة النظرية لمخطوطة Journal of Communication (JoC) إلى مساهمة على مستوى المجال — سواء كان العمل ميكانيكيًا تجريبيًا أو حسابيًا أو تفسيريًا أو نقديًا. تكافئ JoC حجة نظرية اتصال واضحة وقابلة للنقل أكثر من مجرد نتيجة. تنظم الحجة؛ ولا تجري التحليلات."
 description_zh: "把《Journal of Communication》（JoC）稿件的论证提升为领域级贡献：无论是机理实证、计算、解释还是批判路径，都要给出清晰的传播学理论机制、范围条件和可观察含义，而不是只报告某个平台上的效应。"
 examples_zh:
   - "审稿人说我的论文只是报告了某个平台的效应，帮我补上可迁移的传播学理论论证"
   - "帮我把这项实验的发现提炼成带机制和范围条件的传播学理论贡献"
-examples_ar:
-  - "استخدم بناء النظرية — JoC لهذه المهمة"
-  - "ساعدني في تطبيق بناء النظرية — JoC على مشروعي الحالي"
 ---
 
 # Theory & Argument Building (joc-theory-building)

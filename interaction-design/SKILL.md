@@ -1,6 +1,5 @@
 ---
 name: interaction-design
-name_ar: "تصميم التفاعل"
 description: >-
   Design and implement microinteractions, motion design, transitions, and user
   feedback patterns. Use when adding polish to UI interactions, implementing
@@ -11,7 +10,6 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - interaction
   - design
@@ -19,15 +17,11 @@ examples:
   - Use interaction design for this task
   - Help me apply interaction design to my current project
 name_zh: "交互与动效设计"
-description_ar: "صمّم ونفّذ التفاعلات الدقيقة وتصميم الحركة والانتقالات وأنماط ملاحظات المستخدم. استخدمه عند إضافة لمسات تحسين لتفاعلات واجهة المستخدم، أو تنفيذ حالات التحميل، أو إنشاء تجارب مستخدم ممتعة."
 description_zh: >-
   设计和实现微交互、动效、状态过渡与用户反馈模式，用于打磨界面交互、实现加载状态和骨架屏、手势交互及滚动触发动画。
 examples_zh:
   - "给登录按钮加上点击反馈和加载状态"
   - "为页面切换设计平滑的过渡动效"
-examples_ar:
-  - "استخدم تصميم التفاعل لهذه المهمة"
-  - "ساعدني في تطبيق تصميم التفاعل على مشروعي الحالي"
 ---
 
 # Interaction Design

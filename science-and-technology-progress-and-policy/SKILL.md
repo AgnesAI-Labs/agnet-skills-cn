@@ -1,6 +1,5 @@
 ---
 name: "science-and-technology-progress-and-policy"
-name_ar: "التقدم والسياسة في العلوم والتكنولوجيا"
 description: >-
   Use when targeting 《科技进步与对策》(Science and Technology Progress and Policy — 湖北省科技信息研究院主办的科技创新政策半月刊, 1984 年创刊, 官网 kjjb.org 唯一在线投稿) or deciding whether a Chinese innovation-policy manuscript fits this venue. Encodes the journal's fit, framing, online-only submission house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - science
   - technology
@@ -19,14 +17,10 @@ examples:
   - Use science and technology progress and policy for this task
   - Help me apply science and technology progress and policy to my current project
 name_zh: "《科技进步与对策》期刊定位"
-description_ar: "يُستخدم عند استهداف مجلة «التقدم والسياسة في العلوم والتكنولوجيا» (مجلة نصف شهرية لسياسات الابتكار العلمي والتقني تصدرها أكاديمية هوباي للمعلومات العلمية والتقنية، تأسست عام 1984، وموقعها الرسمي kjjb.org هو قناة التقديم الإلكتروني الوحيدة) أو عند تقييم ما إذا كانت مخطوطة صينية في سياسات الابتكار تناسب هذه المنصة. يرمّز ملاءمة الدورية والتأطير وأسلوب التقديم الإلكتروني فقط وإعادة فحص التقديم الرسمي واستدلالات الرفض المكتبي السريع."
 description_zh: "判断中文创新管理或科技政策稿件是否适合《科技进步与对策》（湖北省科技信息研究院主办的科技创新政策半月刊，1984 年创刊，官网 kjjb.org 唯一在线投稿）：偏实践导向，看重对策可操作。"
 examples_zh:
   - "这篇区域创新政策研究适不适合投《科技进步与对策》？"
   - "帮我按《科技进步与对策》的偏好把这篇创新管理稿改得更有对策价值"
-examples_ar:
-  - "استخدم التقدم والسياسة في العلوم والتكنولوجيا لهذه المهمة"
-  - "ساعدني في تطبيق التقدم والسياسة في العلوم والتكنولوجيا على مشروعي الحالي"
 ---
 
 # 《科技进步与对策》投稿（science-and-technology-progress-and-policy）

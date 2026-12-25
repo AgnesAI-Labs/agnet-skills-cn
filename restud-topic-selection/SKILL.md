@@ -1,6 +1,5 @@
 ---
 name: "restud-topic-selection"
-name_ar: "REStud — اختيار الموضوع"
 description: >-
   Use when evaluating whether a research idea clears the REStud top-5 bar, or when sharpening a fuzzy idea into one clean original contribution for a The Review of Economic Studies (REStud) manuscript. Diagnoses fit and contribution; does not draft prose or design empirics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - restud
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use restud topic selection for this task
   - Help me apply restud topic selection to my current project
 name_zh: "《The Review of Economic Studies》选题定位"
-description_ar: "يُستخدم عند تقييم ما إذا كانت فكرة بحثية تجتاز معيار أفضل 5 مجلات لدى REStud، أو عند صقل فكرة غامضة إلى مساهمة أصلية واحدة واضحة لمخطوطة في The Review of Economic Studies (REStud). يشخّص الملاءمة والمساهمة؛ ولا يصوغ النص ولا يصمم التحليلات التجريبية."
 description_zh: "判断研究想法是否够得上《The Review of Economic Studies》（REStud）的 top-5 门槛，或把模糊想法收窄成一个干净且有原创性的贡献：该刊自 1933 年创立起对理论与应用同等看重。只做选题与贡献诊断，不撰写正文或设计实证。"
 examples_zh:
   - "帮我看这个想法够不够 REStud 的 top-5 门槛，还是投领域期刊更合适"
   - "我的选题有点散，帮我把 REStud 论文收窄成一个干净的原创贡献"
-examples_ar:
-  - "استخدم REStud — اختيار الموضوع لهذه المهمة"
-  - "ساعدني في تطبيق REStud — اختيار الموضوع على مشروعي الحالي"
 ---
 
 # REStud Topic Selection (restud-topic-selection)

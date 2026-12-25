@@ -1,6 +1,5 @@
 ---
 name: weave
-name_ar: "أداة Weave"
 description: >-
   Weave is Weights & Biases' toolkit for tracing and evaluating LLM applications
   and AI agents. Use when a user wants to trace OpenAI or Anthropic calls, log
@@ -12,7 +11,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - observability
   - evaluation
@@ -23,15 +21,11 @@ examples:
   - Use weave for this task
   - Help me apply weave to my current project
 name_zh: "Weave 评估追踪"
-description_ar: "Weave هي مجموعة أدوات Weights & Biases لتتبّع وتقييم تطبيقات LLM ووكلاء الذكاء الاصطناعي. يُستخدم عندما يريد المستخدم تتبّع استدعاءات OpenAI أو Anthropic، أو تسجيل دورات الوكلاء، أو تقييم المخرجات عبر التقييمات، أو مقارنة إصدارات المطالبات أو النماذج، أو تنقيح خط أنابيب ذكاء اصطناعي من لوحة معلومات."
 description_zh: >-
   Weave 是 Weights & Biases 的 LLM 应用与 AI 智能体追踪评估工具，可记录 OpenAI、Anthropic 调用和智能体运行轨迹，用评估给输出打分，比较提示词与模型版本并在仪表板中调试。
 examples_zh:
   - "给这个基于 Claude 的问答应用接入 Weave，追踪每次调用的耗时和成本"
   - "用 Weave 的评估功能对比两个版本的提示词，看哪个准确率更高"
-examples_ar:
-  - "استخدم أداة Weave لهذه المهمة"
-  - "ساعدني في تطبيق أداة Weave على مشروعي الحالي"
 ---
 
 # Weave — AI Application Tracking by Weights & Biases

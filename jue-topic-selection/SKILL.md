@@ -1,6 +1,5 @@
 ---
 name: "jue-topic-selection"
-name_ar: "اختيار الموضوع في JUE"
 description: >-
   Use when deciding whether a question is a genuinely spatial, urban-economics contribution that fits the Journal of Urban Economics (JUE) rather than a sibling venue. Locks the spatial question and outlet fit before positioning; it does not write the literature review or design the identification.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jue
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use jue topic selection for this task
   - Help me apply jue topic selection to my current project
 name_zh: "《Journal of Urban Economics》选题定位"
-description_ar: "استخدم هذه المهارة عند تقرير ما إذا كان سؤال ما مساهمة مكانية وحضرية حقيقية تناسب مجلة الاقتصاد الحضري (JUE) بدلاً من منصة شقيقة. تثبّت السؤال المكاني وملاءمة المنفذ قبل تحديد الموقع؛ ولا تكتب مراجعة الأدبيات ولا تصمم التحديد."
 description_zh: "判断一个研究问题是否真正具有空间性并属于《Journal of Urban Economics》（JUE），还是只用地理数据的劳动或公共经济学论文；同时厘清与 RSUE、Journal of Regional Science、JEG、JPubE 的边界和 JUE: Insights 的选择。"
 examples_zh:
   - "我的题目只是用了城市层面的数据，算不算 JUE 意义上的空间经济学问题"
   - "这篇稿子该投 JUE、RSUE 还是 Journal of Regional Science"
-examples_ar:
-  - "استخدم اختيار الموضوع في JUE لهذه المهمة"
-  - "ساعدني في تطبيق اختيار الموضوع في JUE على مشروعي الحالي"
 ---
 
 # Topic Selection (jue-topic-selection)

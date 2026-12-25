@@ -1,6 +1,5 @@
 ---
 name: n8n-workflow-sdk
-name_ar: "SDK سير عمل n8n"
 description: >-
   Build n8n workflows as TypeScript code with the official @n8n/workflow-sdk
   package: define nodes and connections, validate them, convert between n8n JSON
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - n8n
   - workflow
@@ -24,15 +22,11 @@ examples:
   - Use n8n workflow sdk for this task
   - Help me apply n8n workflow sdk to my current project
 name_zh: "n8n 工作流 SDK"
-description_ar: "ابنِ سير عمل n8n ككود TypeScript بحزمة @n8n/workflow-sdk الرسمية: عرّف العقد والوصلات، وتحقق منها، وحوّل بين JSON في n8n وكود SDK، وادفع النتيجة إلى مثيل n8n. استخدمه عندما يطلب المستخدم إنشاء سير عمل n8n برمجيًا، أو توليد JSON لسير العمل، أو إدارة إصدارات سير العمل، أو ترك وكيل AI يكتب سير عمل n8n."
 description_zh: >-
   使用官方 @n8n/workflow-sdk 以 TypeScript 代码构建 n8n 工作流，定义节点与连接、校验工作流、在 JSON 与代码之间转换并推送到 n8n 实例，适合版本化管理和让 AI 智能体生成工作流。
 examples_zh:
   - "用 @n8n/workflow-sdk 写一个 Webhook 工作流，把高意向线索路由给销售"
   - "把我们导出的 n8n 工作流 JSON 转成 TypeScript 代码纳入 Git 版本管理"
-examples_ar:
-  - "استخدم SDK سير عمل n8n لهذه المهمة"
-  - "ساعدني في تطبيق SDK سير عمل n8n على مشروعي الحالي"
 ---
 
 # n8n Workflow SDK

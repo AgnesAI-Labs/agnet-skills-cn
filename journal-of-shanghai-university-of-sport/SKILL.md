@@ -1,6 +1,5 @@
 ---
 name: "journal-of-shanghai-university-of-sport"
-name_ar: "دليل التقديم إلى مجلة جامعة شنغهاي للرياضة"
 description: >-
   Use when targeting 《上海体育大学学报》(Journal of Shanghai University of Sport, formerly 上海体育学院学报) — a top CSSCI comprehensive sport-science journal with a notably strong social-science / sport-management / policy profile and an internationalized outlook, while still publishing exercise science. Best for theoretically engaged sport social science, sport governance/industry/policy, and well-framed cross-disciplinary work; route applied/competitive training to 《中国体育科技》.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - shanghai
@@ -19,14 +17,10 @@ examples:
   - Use journal of shanghai university of sport for this task
   - Help me apply journal of shanghai university of sport to my current project
 name_zh: "《上海体育大学学报》期刊匹配"
-description_ar: "استخدم هذه المهارة عند استهداف 《上海体育大学学报》 (Journal of Shanghai University of Sport، وكان سابقًا 上海体育学院学报) — مجلة CSSCI رائدة وشاملة في علوم الرياضة ذات حضور لافت في العلوم الاجتماعية/إدارة الرياضة/السياسة وأفق دولي، مع استمرار نشرها علوم التمارين. الأنسب لعلوم الرياضة الاجتماعية المرتبطة نظريًا، وحوكمة الرياضة/صناعتها/سياساتها، والأعمال متعددة التخصصات جيدة التأطير؛ وجّه التدريب التطبيقي/التنافسي إلى 《中国体育科技》."
 description_zh: "判断体育人文社会学、体育管理与政策、体育产业及运动科学稿件是否适合《上海体育大学学报》，该刊理论对话和国际化意识较强，要求问题意识与方法规范，并提示纯应用训练稿件改投《中国体育科技》。"
 examples_zh:
   - "这篇体育产业政策评估的稿子适合投《上海体育大学学报》吗？"
   - "按该刊理论对话和国际化取向检查我的体育社科稿"
-examples_ar:
-  - "استخدم دليل التقديم إلى مجلة جامعة شنغهاي للرياضة لهذه المهمة"
-  - "ساعدني في تطبيق دليل التقديم إلى مجلة جامعة شنغهاي للرياضة على مشروعي الحالي"
 ---
 
 # 《上海体育大学学报》投稿（journal-of-shanghai-university-of-sport）

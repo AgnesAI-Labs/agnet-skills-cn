@@ -1,6 +1,5 @@
 ---
 name: "mobicom-supplementary"
-name_ar: "المواد التكميلية في MobiCom"
 description: >-
   Use when deciding what goes in the MobiCom 12-page double-column body versus references, optional appendices, and HotCRP fields — placing channel-model derivations, full protocols, and extended measurements outside the cap, keeping the contribution self-contained, and ensuring rebuttal and revision packets stay off the page count.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - mobicom
   - supplementary
@@ -17,14 +15,10 @@ examples:
   - Use mobicom supplementary for this task
   - Help me apply mobicom supplementary to my current project
 name_zh: "MobiCom 补充材料"
-description_ar: "استخدمه عند تقرير ما يذهب في متن MobiCom ذي الـ12 صفحة بعمودين مقابل المراجع والملاحق الاختيارية وحقول HotCRP — وضع اشتقاقات نموذج القناة والبروتوكولات الكاملة والقياسات الموسعة خارج الحد، وإبقاء المساهمة قائمة بذاتها، وضمان بقاء حزم الرد والمراجعة خارج عدد الصفحات."
 description_zh: "决定 MobiCom 内容放 12 页双栏正文、参考文献、可选附录还是 HotCRP 字段：信道模型推导、完整协议和扩展测量放正文之外，保证贡献在正文自洽，并让回复与修订材料不计入页数。"
 examples_zh:
   - "信道的推导和完整协议该放正文还是附录？帮我按 MobiCom 的 12 页限制划分"
   - "帮我把这篇 MobiCom 论文的附录重新组织，让正文只用 12 页就能自洽"
-examples_ar:
-  - "استخدم المواد التكميلية في MobiCom لهذه المهمة"
-  - "ساعدني في تطبيق المواد التكميلية في MobiCom على مشروعي الحالي"
 ---
 
 # MobiCom Supplementary Material

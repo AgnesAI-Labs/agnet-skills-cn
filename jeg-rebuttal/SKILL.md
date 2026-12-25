@@ -1,6 +1,5 @@
 ---
 name: "jeg-rebuttal"
-name_ar: "الرد على المحكمين — JEG"
 description: >-
   Use when responding after a Journal of Economic Growth revise-and-resubmit to organize responses about growth mechanisms, model assumptions, empirical identification, calibration sensitivity, data availability, and Springer revision files.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jeg
   - rebuttal
@@ -17,14 +15,10 @@ examples:
   - Use jeg rebuttal for this task
   - Help me apply jeg rebuttal to my current project
 name_zh: "《Journal of Economic Growth》审稿回复"
-description_ar: "استخدمها عند الرد بعد مراجعة وإعادة تقديم من Journal of Economic Growth لتنظيم الردود حول آليات النمو، وافتراضات النموذج، والتحديد التجريبي، وحساسية المعايرة، وتوفر البيانات، وملفات مراجعة Springer."
 description_zh: "针对《Journal of Economic Growth》的修改重投，整理关于增长机制、模型假设、实证识别、校准敏感性、数据可得性和 Springer 文件要求的逐条回复，并保持回复信与稿件修改一致。"
 examples_zh:
   - "JEG 大修意见回来了，审稿人要求加强机制和校准敏感性，帮我写回复信"
   - "帮我把 JEG 审稿意见按理论、实证和校准分类排优先级"
-examples_ar:
-  - "استخدم الرد على المحكمين — JEG لهذه المهمة"
-  - "ساعدني في تطبيق الرد على المحكمين — JEG على مشروعي الحالي"
 ---
 
 # R&R Rebuttal (jeg-rebuttal)

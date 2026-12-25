@@ -1,6 +1,5 @@
 ---
 name: "siggraph-author-response"
-name_ar: "رد المؤلف في SIGGRAPH"
 description: >-
   Use when writing the SIGGRAPH / SIGGRAPH Asia Technical Papers rebuttal, the single 1000-word text-only author response uploaded during the rebuttal window to correct factual errors and answer specific reviewer questions before the Technical Papers Committee meeting, and when planning the change list for a conditionally accepted paper's second-stage revision.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - siggraph
   - author
@@ -18,14 +16,10 @@ examples:
   - Use siggraph author response for this task
   - Help me apply siggraph author response to my current project
 name_zh: "SIGGRAPH 审稿回复"
-description_ar: "يُستخدم عند كتابة رد المؤلف لأوراق SIGGRAPH / SIGGRAPH Asia Technical Papers، وهو النص الوحيد المحدود بـ1000 كلمة الذي يُرفع خلال نافذة الرد لتصحيح الأخطاء الوقائعية والإجابة عن أسئلة المراجعين المحددة قبل اجتماع لجنة الأوراق التقنية، وعند تخطيط قائمة التغييرات لمرحلة التنقيح الثانية لورقة مقبولة مشروطًا."
 description_zh: "撰写 SIGGRAPH / SIGGRAPH Asia 技术论文回复，在审稿回复窗口提交单篇1000词纯文本作者答复以纠正事实错误并回答具体提问，同时规划有条件录用论文的二阶段修改清单。"
 examples_zh:
   - "SIGGRAPH 回复窗口到了，帮我写1000词纯文本 rebuttal"
   - "有条件录用的 SIGGRAPH 论文，帮我列二阶段修改清单"
-examples_ar:
-  - "استخدم رد المؤلف في SIGGRAPH لهذه المهمة"
-  - "ساعدني في تطبيق رد المؤلف في SIGGRAPH على مشروعي الحالي"
 ---
 
 # SIGGRAPH Author Response

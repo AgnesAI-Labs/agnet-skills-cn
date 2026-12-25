@@ -1,6 +1,5 @@
 ---
 name: pymatgen
-name_ar: "pymatgen"
 description: >-
   Analyzes, validates, converts, and transforms materials structures and
   computed materials data with pymatgen. Use for local phase diagrams, symmetry
@@ -11,22 +10,17 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - pymatgen
 examples:
   - Use pymatgen for this task
   - Help me apply pymatgen to my current project
 name_zh: "pymatgen 材料计算分析"
-description_ar: "يحلل ويتحقق ويحوّل ويسوّي بنى المواد وبيانات المواد المحسوبة باستخدام pymatgen. استخدمه لمخططات الأطوار المحلية، وحساسية التماثل، وإدخال/إخراج البنية الإلكترونية، واستعلامات Materials Project المحدودة."
 description_zh: >-
   使用 pymatgen 分析、校验、转换和变换材料结构与计算数据，涵盖相图、对称性、电子结构文件读写以及有边界的 Materials Project 查询。
 examples_zh:
   - "用 pymatgen 计算这个晶体结构的对称性和电子能带结构"
   - "帮我用 pymatgen 生成本地相图并转换这个 VASP 计算目录"
-examples_ar:
-  - "استخدم pymatgen لهذه المهمة"
-  - "ساعدني في تطبيق pymatgen على مشروعي الحالي"
 ---
 
 # pymatgen

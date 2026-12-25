@@ -7,17 +7,10 @@ description_zh: 新闻监控与汇总
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-description_ar: "أنشئ استراتيجيات مراقبة الأخبار، وحلّل التغطية الإخبارية، ولخّص الأحداث الجارية. أنشئ ملخصات إخبارية وتقارير تحليل إعلامي."
-name_ar: "مراقبة الأخبار"
-category_name_ar: "المجالات المهنية"
 examples_zh:
   - 盯一下这个行业最近的新闻
   - 帮我汇总今天关于这家公司的消息
   - 这个主题有什么新动态
-examples_ar:
-  - "راقب أحدث أخبار هذه الصناعة"
-  - "لخّص أخبار هذه الشركة اليوم"
-  - "ما الجديد في هذا الموضوع؟"
 examples:
   - Monitor recent news in this industry
   - Sum up today's news about this company

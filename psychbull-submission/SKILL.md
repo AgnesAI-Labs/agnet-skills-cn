@@ -1,6 +1,5 @@
 ---
 name: "psychbull-submission"
-name_ar: "إرسال Psychological Bulletin"
 description: >-
   Use when running the final pre-submission preflight for Psychological Bulletin via APA Editorial Manager — masking, the ≤ 250-word abstract, APA 7th style, MARS/PRISMA/JARS checklists, and the transparency package. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - psychbull
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use psychbull submission for this task
   - Help me apply psychbull submission to my current project
 name_zh: "《Psychological Bulletin》投稿检查"
-description_ar: "يُستخدم عند إجراء فحص ما قبل الإرسال النهائي لـ Psychological Bulletin عبر APA Editorial Manager — إخفاء الهوية، والملخص ≤ 250 كلمة، وأسلوب APA الإصدار السابع، وقوائم MARS/PRISMA/JARS، وحزمة الشفافية. فحوص نهائية؛ لا يصوغ المحتوى."
 description_zh: "通过 APA Editorial Manager 提交《Psychological Bulletin》前的预检：匿名掩码、不超过 250 词的摘要、APA 第 7 版格式、MARS/PRISMA/JARS 清单以及透明材料包。只做提交前核查，不撰写内容。"
 examples_zh:
   - "明天要往 Editorial Manager 提交 Psychological Bulletin 稿件，帮我检查匿名化和摘要字数"
   - "帮我核对这篇《心理学公报》稿件的 MARS 清单和透明材料包是否齐全"
-examples_ar:
-  - "استخدم إرسال Psychological Bulletin لهذه المهمة"
-  - "ساعدني في تطبيق إرسال Psychological Bulletin على مشروعي الحالي"
 ---
 
 # Submission Preflight (psychbull-submission)

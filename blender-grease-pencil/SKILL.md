@@ -1,6 +1,5 @@
 ---
 name: blender-grease-pencil
-name_ar: "Grease Pencil في Blender"
 description: >-
   Create 2D art and animation in Blender using Grease Pencil and Python. Use
   when the user wants to draw strokes programmatically, create 2D animations,
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - blender
   - grease-pencil
@@ -24,15 +22,11 @@ examples:
   - Use blender grease pencil for this task
   - Help me apply blender grease pencil to my current project
 name_zh: "Blender Grease Pencil 二维动画"
-description_ar: "إنشاء رسوم ورسوم متحركة ثنائية الأبعاد في Blender باستخدام Grease Pencil وPython. تُستخدم عندما يريد المستخدم رسم خطوط برمجيًا، أو إنشاء رسوم متحركة ثنائية الأبعاد، أو بناء كائنات Grease Pencil من الكود، أو إدارة طبقات وإطارات GP، أو تطبيق معدّلات GP، أو إعداد أدلة الرسم، أو برمجة أي سير عمل Grease Pencil في Blender."
 description_zh: >-
   在 Blender 中用 Grease Pencil 和 Python 创作二维绘画与动画，支持用代码绘制笔画、管理图层与帧、添加修改器和绘图参考线。
 examples_zh:
   - "用脚本生成一个漫画分镜面板和对话气泡的 Grease Pencil 对象"
   - "用 Build 修改器做一段手写文字逐渐显现的二维动画"
-examples_ar:
-  - "استخدم Grease Pencil في Blender لهذه المهمة"
-  - "ساعدني في تطبيق Grease Pencil في Blender على مشروعي الحالي"
 ---
 
 # Blender Grease Pencil

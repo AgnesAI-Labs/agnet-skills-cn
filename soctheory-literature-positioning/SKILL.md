@@ -1,6 +1,5 @@
 ---
 name: "soctheory-literature-positioning"
-name_ar: "تحديد موقع الأدبيات في Sociological Theory"
 description: >-
   Use when locating a Sociological Theory (ST) manuscript in a tradition and conversation — naming whose theory you extend, challenge, or synthesize, and avoiding sibling-journal misattribution. Positions the argument; it does NOT build the concepts (soctheory-theory-construction) or frame the novelty (soctheory-contribution-framing).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - soctheory
   - literature
@@ -18,14 +16,10 @@ examples:
   - Use soctheory literature positioning for this task
   - Help me apply soctheory literature positioning to my current project
 name_zh: "《Sociological Theory》文献定位"
-description_ar: "استخدمه عند تحديد موقع مخطوطة Sociological Theory (ST) في تقليد ومحادثة — تسمية نظرية من تبني أو تتحدى أو تدمج، وتجنّب النسبة الخاطئة إلى المجلات الشقيقة. يحدّد موقع الحجة؛ ولا يبني المفاهيم (soctheory-theory-construction) أو يؤطّر الجِدّة (soctheory-contribution-framing)."
 description_zh: "把《Sociological Theory》稿件放进它所延续、挑战或综合的理论传统与学术对话中，避免把参考文献排成扁平清单或误认近亲期刊，并在选文上理解 ST 与其他社会学刊的归属差别。"
 examples_zh:
   - "帮我按 ST 的文献定位写清我的理论在跟哪些传统对话"
   - "审稿人问我在跟谁的理论争辩，帮我梳理并重写定位段"
-examples_ar:
-  - "استخدم تحديد موقع الأدبيات في Sociological Theory لهذه المهمة"
-  - "ساعدني في تطبيق تحديد موقع الأدبيات في Sociological Theory على مشروعي الحالي"
 ---
 
 # Literature Positioning: Which Tradition, Which Conversation (soctheory-literature-positioning)

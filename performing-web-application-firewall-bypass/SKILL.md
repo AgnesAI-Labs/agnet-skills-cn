@@ -1,6 +1,5 @@
 ---
 name: "performing-web-application-firewall-bypass"
-name_ar: "تجاوز جدار حماية تطبيقات الويب"
 description: >-
   Bypasses Web Application Firewall protections using encoding tricks, HTTP method manipulation, parameter pollution, and payload obfuscation to smuggle SQL injection, XSS, and other exploit payloads past WAF detection rules. Use when a confirmed vulnerability is blocked by a WAF, during penetration tests or red team engagements requiring bypass of perimeter security controls, or when evaluating WAF rule effectiveness and bypass resistance.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - web
   - application
@@ -19,14 +17,10 @@ examples:
   - Use performing web application firewall bypass for this task
   - Help me apply performing web application firewall bypass to my current project
 name_zh: "WAF 绕过测试"
-description_ar: "يتجاوز حمايات WAF باستخدام حيل الترميز والتلاعب بطرق HTTP وتلويث المعاملات وتشويش الحمولات لتهريب حقن SQL وXSS وغيرها من حمولات الاستغلال عبر قواعد كشف WAF. استخدمه عندما تُحجب ثغرة مؤكدة بواسطة WAF، أو أثناء اختبارات الاختراق أو مهام الفريق الأحمر التي تتطلب تجاوز ضوابط أمان المحيط، أو عند تقييم فعالية قواعد WAF ومقاومة التجاوز."
 description_zh: "针对 WAF 防护，通过编码变形、HTTP 方法篡改、参数污染和 payload 混淆绕过检测规则，把 SQL 注入、XSS 等利用载荷送进后端，用于验证 WAF 规则的有效性和抗绕过能力。"
 examples_zh:
   - "SQL 注入被 WAF 拦了，帮我用编码和混淆试试能不能绕过去"
   - "用 wafw00f 识别一下目标用的 WAF 并测试它的规则抗绕过能力"
-examples_ar:
-  - "استخدم تجاوز جدار حماية تطبيقات الويب لهذه المهمة"
-  - "ساعدني في تطبيق تجاوز جدار حماية تطبيقات الويب على مشروعي الحالي"
 ---
 
 # Performing Web Application Firewall Bypass

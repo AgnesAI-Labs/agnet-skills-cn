@@ -1,6 +1,5 @@
 ---
 name: "lancet-study-design"
-name_ar: "تصميم الدراسات في The Lancet"
 description: >-
   Use to lock study design and mandatory prospective registration for a Lancet clinical manuscript — trial registration before enrollment, protocol + statistical analysis plan, and design rigor (randomization, allocation concealment, blinding, pre-specified endpoints, power, ITT). Covers observational design choices too.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - lancet
   - study
@@ -18,14 +16,10 @@ examples:
   - Use lancet study design for this task
   - Help me apply lancet study design to my current project
 name_zh: "《The Lancet》研究设计"
-description_ar: "استخدم هذه المهارة لتثبيت تصميم الدراسة والتسجيل المستقبلي الإلزامي لمخطوطة سريرية في The Lancet — تسجيل التجربة قبل التسجيل في الدراسة، والبروتوكول مع خطة التحليل الإحصائي، وصرامة التصميم (العشوائية وإخفاء التخصيص والتعمية ونقاط النهاية المحددة مسبقاً والقوة وITT). تغطي خيارات التصميم الرصدي أيضاً."
 description_zh: "锁定《The Lancet》临床稿的研究设计与强制前瞻性注册，包括入组前试验注册、研究方案与统计分析计划，以及随机化、分配隐藏、盲法、预设终点、把握度和意向性治疗等设计严谨性，也涵盖观察性设计选择。"
 examples_zh:
   - "帮我检查这篇柳叶刀临床试验的注册时间和统计分析计划是否合规"
   - "我的研究还没写方案，帮我按柳叶刀要求设计随机化和盲法"
-examples_ar:
-  - "استخدم تصميم الدراسات في The Lancet لهذه المهمة"
-  - "ساعدني في تطبيق تصميم الدراسات في The Lancet على مشروعي الحالي"
 ---
 
 # Study Design & Registration (lancet-study-design)

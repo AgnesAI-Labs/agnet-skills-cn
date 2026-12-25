@@ -1,23 +1,17 @@
 ---
 name: azure-monitor-opentelemetry-ts
-name_ar: "Azure Monitor OpenTelemetry (TS)"
 name_zh: "Monitor OTel 集成 TS"
-description_ar: "يزوّد التطبيقات بـ Azure Monitor وOpenTelemetry لـ JavaScript (@azure/monitor-opentelemetry). يُستخدم عند إضافة التتبع الموزع والمقاييس والسجلات إلى تطبيقات Node.js مع Application Insights."
 description: "Instrument applications with Azure Monitor and OpenTelemetry for JavaScript (@azure/monitor-opentelemetry). Use when adding distributed tracing, metrics, and logs to Node.js applications with Application Insights."
 description_zh: "用 Azure Monitor OpenTelemetry JavaScript SDK 给 Node.js 应用自动埋点：分布式追踪、指标和日志接入 Application Insights。给 Node 应用快速接入可观测性时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 examples:
   - "Instrument this Express app with OTel"
   - "Add distributed tracing to our Node service"
 examples_zh:
   - "给这个 Express 应用接入 OTel 埋点"
   - "给我们的 Node 服务加分布式追踪"
-examples_ar:
-  - "جهّز تطبيق Express هذا بـ OTel"
-  - "أضف تتبعًا موزعًا إلى خدمة Node لدينا"
 author: Microsoft
 version: 1.0.0
 tags:

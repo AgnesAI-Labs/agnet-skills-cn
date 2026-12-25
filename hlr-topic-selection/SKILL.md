@@ -1,6 +1,5 @@
 ---
 name: "hlr-topic-selection"
-name_ar: "اختيار موضوع HLR"
 description: >-
   Use when choosing or sharpening a topic for a Harvard Law Review (HLR) Article, Essay, or Book Review so it is timely, generalist-legible, and placeable in the student-edited law-review market. Judges fit and timing; it does not run the preemption search (that is hlr-preemption-check) or draft the claim.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - hlr
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use hlr topic selection for this task
   - Help me apply hlr topic selection to my current project
 name_zh: "《Harvard Law Review》选题定位"
-description_ar: "استخدمه عند اختيار أو شحذ موضوع لمقال أو مقال قصير أو مراجعة كتاب في Harvard Law Review (HLR) ليكون مواكبًا ومفهومًا للجمهور العام وقابلًا للنشر في سوق المجلات القانونية التي يحررها الطلاب. يحكم الملاءمة والتوقيت؛ ولا يجري بحث السبق (ذلك hlr-preemption-check) ولا يصوغ الادعاء."
 description_zh: "为哈佛法律评论的 Article、Essay 或 Book Review 选择或收窄题目，从跨领域重要性、时事时机和学生编辑通识可读性判断可投性，贴合学生主编的选稿口味；不负责查新或起草主张。"
 examples_zh:
   - "我手上有三个法律选题，哪个更适合投哈佛法律评论，怎么判断时机和普适性？"
   - "这个题目只有实务界关心，帮我改造成 HLR 学生编辑也看得懂、愿意读的选题"
-examples_ar:
-  - "استخدم اختيار موضوع HLR لهذه المهمة"
-  - "ساعدني في تطبيق اختيار موضوع HLR على مشروعي الحالي"
 ---
 
 # Topic Selection (hlr-topic-selection)

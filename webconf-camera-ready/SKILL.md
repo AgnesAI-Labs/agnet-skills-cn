@@ -1,6 +1,5 @@
 ---
 name: "webconf-camera-ready"
-name_ar: "النسخة النهائية لـ WWW"
 description: >-
   Use when preparing a Web Conference (WWW) camera-ready after acceptance, covering the uniform 12-page/8-content proceedings budget, de-anonymization and restored acknowledgements, ACM e-rights and TAPS production, ACM Open cost exposure, author registration, and the artifact-badging submission that rides along with the final files.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - webconf
   - camera
@@ -18,14 +16,10 @@ examples:
   - Use webconf camera ready for this task
   - Help me apply webconf camera ready to my current project
 name_zh: "WWW 最终版准备"
-description_ar: "يُستخدم عند إعداد النسخة النهائية لـ The Web Conference (WWW) بعد القبول، ويغطي ميزانية وقائع المؤتمر الموحّدة ذات 12 صفحة/8 صفحات محتوى، وإزالة إخفاء الهوية واستعادة قسم شكر وتقدير، وحقوق ACM الإلكترونية وإنتاج TAPS، وتعرّض التكلفة لـ ACM Open، وتسجيل المؤلفين، وتقديم شارات المنتجات المرافقة الذي يرافق الملفات النهائية."
 description_zh: "录用后准备 WWW camera-ready：统一 12 页中 8 页正文的篇幅预算、去匿名与致谢恢复、ACM e-rights 与 TAPS 制作流程、ACM Open 费用、作者注册以及随最终文件提交的产物徽章申请。"
 examples_zh:
   - "WWW 录用了，12 页里只有 8 页正文，帮我把 rebuttal 里承诺的基线实验安排进篇幅"
   - "帮我列一下 WWW camera-ready 去匿名、填 ACM 版权表、注册作者和提交产物徽章的先后顺序"
-examples_ar:
-  - "استخدم النسخة النهائية لـ WWW لهذه المهمة"
-  - "ساعدني في تطبيق النسخة النهائية لـ WWW على مشروعي الحالي"
 ---
 
 # Web Conference Camera-Ready

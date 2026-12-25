@@ -1,23 +1,17 @@
 ---
 name: pr-screenshots
-name_ar: "لقطات شاشة لطلب الدمج"
 name_zh: "PR 截图证据"
-description_ar: "يلتقط لقطات شاشة لواجهة Sentry في متصفح ويب، ويرتّبها في وصف طلب الدمج كجداول قبل/بعد، ويرفعها عبر `gh --attach`."
 description: "Capture screenshots of the Sentry UI in a web browser, lay them out in a pull request description as before/after tables, and upload them with `gh --attach`."
 description_zh: "在浏览器里截 Sentry UI 的界面图，按前后对比表排版进 PR 描述并用 gh --attach 上传：每张截图让从未打开页面的评审人也能看出改了什么。要给 PR 配 QA 截图时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 examples:
   - "Add before/after screenshots to this PR"
   - "Screenshot the fixed page in the browser"
 examples_zh:
   - "给这个 PR 加一组前后对比截图"
   - "在浏览器里把修复后的页面截下来"
-examples_ar:
-  - "أضف لقطات قبل/بعد إلى طلب الدمج هذا"
-  - "التقط شاشة الصفحة المُصلَحة في المتصفح"
 author: Sentry
 version: 1.0.0
 tags:

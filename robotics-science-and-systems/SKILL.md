@@ -1,6 +1,5 @@
 ---
 name: "robotics-science-and-systems"
-name_ar: "Robotics: Science and Systems"
 description: >-
   Use when targeting Robotics: Science and Systems (RSS) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for robotics flagship.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - robotics
   - science
@@ -18,14 +16,10 @@ examples:
   - Use robotics science and systems for this task
   - Help me apply robotics science and systems to my current project
 name_zh: "RSS 会议匹配"
-description_ar: "استخدمه عند الاستهداف في Robotics: Science and Systems (RSS) أو عند تقرير ما إذا كانت مخطوطة علوم حاسوب تناسب هذا المحفل. يحدد ملاءمة المؤتمر، والتأطير، ومعيار الأدلة، وفحوص دورة التقديم، ونهج الرد، ومخاطر الرفض المكتبي للمحفل الرائد في الروبوتات."
 description_zh: "判断机器人学稿件是否契合 Robotics: Science and Systems（RSS）这一旗舰会议：看重集中的科学创新与严谨的具身实验证据，并提示投稿周期、反驳信姿态和直接拒稿风险。"
 examples_zh:
   - "这篇操作臂学习论文够不够投 RSS？"
   - "帮我评估稿件和 Robotics Science and Systems 的匹配度，顺便看看直接拒稿风险"
-examples_ar:
-  - "استخدم Robotics: Science and Systems لهذه المهمة"
-  - "ساعدني في تطبيق Robotics: Science and Systems على مشروعي الحالي"
 ---
 
 # Robotics: Science and Systems (RSS)

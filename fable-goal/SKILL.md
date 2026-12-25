@@ -1,6 +1,5 @@
 ---
 name: fable-goal
-name_ar: "صياغة موجّه Fable Goal"
 description: >-
   Use when the user wants a /goal prompt rather than the build itself
   ('/fable-goal', 'turn this into a goal prompt', 'write the prompt that builds
@@ -12,7 +11,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - fable
   - goal
@@ -20,15 +18,11 @@ examples:
   - Use fable goal for this task
   - Help me apply fable goal to my current project
 name_zh: "目标提示词生成"
-description_ar: "يُستخدم عندما يريد المستخدم مطالبة /goal بدلًا من البناء نفسه ('/fable-goal' أو 'حوّل هذا إلى مطالبة هدف' أو 'اكتب المطالبة التي تبني X'). يحوّل كلامه غير المرتب إلى مطالبة واحدة للنسخ واللصق يفحصها goal_prompt_self_check.py."
 description_zh: >-
   将用户零散的需求描述整理成一条可直接粘贴的 /goal 提示词，补齐关键默认值并用自检脚本验证完整性。
 examples_zh:
   - "把我刚才这段零散想法写成一个可以直接粘贴给新会话的 /goal 提示词"
   - "帮我为这个项目写一条高质量的 goal prompt，而不是直接开始写代码"
-examples_ar:
-  - "استخدم صياغة موجّه Fable Goal لهذه المهمة"
-  - "ساعدني في تطبيق صياغة موجّه Fable Goal على مشروعي الحالي"
 ---
 
 # Fable Goal Prompt Writer

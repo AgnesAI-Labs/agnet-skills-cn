@@ -1,6 +1,5 @@
 ---
 name: "implementing-cisa-zero-trust-maturity-model"
-name_ar: "تنفيذ نموذج نضج الثقة الصفرية من CISA"
 description: >-
   Assess, gap-analyze, and progressively implement the CISA Zero Trust Maturity Model v2.0 across five pillars (Identity, Devices, Networks, Applications & Workloads, Data) and three cross-cutting capabilities (Visibility/Analytics, Automation/Orchestration, Governance), from Traditional through Optimal maturity. Use for a federal/enterprise ZTMM assessment, phased roadmap, or mapping controls to NIST SP 800-207 and EO 14028.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - cisa
   - zero
@@ -20,14 +18,10 @@ examples:
   - Use implementing cisa zero trust maturity model for this task
   - Help me apply implementing cisa zero trust maturity model to my current project
 name_zh: "CISA 零信任成熟度模型"
-description_ar: "يقيّم ويحلل الفجوات وينفّذ تدريجياً نموذج CISA لنضج الثقة الصفرية v2.0 عبر خمسة أعمدة (الهوية والأجهزة والشبكات والتطبيقات والأحمال والبيانات) وثلاث قدرات عرضية (الرؤية/التحليلات والأتمتة/التنسيق والحوكمة)، من التقليدي إلى النضج الأمثل. استخدمه لتقييم ZTMM في جهة فيدرالية/مؤسسية أو خارطة طريق مرحلية أو ربط الضوابط بـ NIST SP 800-207 وEO 14028."
 description_zh: "按 CISA 零信任成熟度模型 v2.0 的五大支柱（身份、设备、网络、应用与工作负载、数据）和三项横切能力，对联邦或企业环境做成熟度评估、差距分析并制定分阶段落地路线，可映射到 NIST SP 800-207 和 EO 14028。"
 examples_zh:
   - "按 CISA ZTMM v2.0 五个支柱评估我们单位现在的零信任成熟度，并给出差距分析"
   - "把我们的零信任改造路线图映射到 NIST SP 800-207 和 EO 14028 的要求"
-examples_ar:
-  - "استخدم تنفيذ نموذج نضج الثقة الصفرية من CISA لهذه المهمة"
-  - "ساعدني في تطبيق تنفيذ نموذج نضج الثقة الصفرية من CISA على مشروعي الحالي"
 ---
 
 # Implementing CISA Zero Trust Maturity Model

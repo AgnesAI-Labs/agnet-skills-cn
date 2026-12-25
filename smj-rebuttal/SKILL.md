@@ -1,6 +1,5 @@
 ---
 name: "smj-rebuttal"
-name_ar: "الرد على المحكّمين في SMJ"
 description: >-
   Use when drafting the response letter and revising a Strategic Management Journal (SMJ) manuscript after an R&R decision. Structures the point-by-point response; it assumes the revision plan from smj-review-process is set.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - smj
   - rebuttal
@@ -17,14 +15,10 @@ examples:
   - Use smj rebuttal for this task
   - Help me apply smj rebuttal to my current project
 name_zh: "《Strategic Management Journal》审稿回复"
-description_ar: "استخدمه عند صياغة خطاب الرد وتنقيح مخطوطة في Strategic Management Journal (SMJ) بعد قرار R&R. يبني الرد نقطةً بنقطة؛ ويفترض أن خطة التنقيح من smj-review-process محددة."
 description_zh: "在收到 SMJ 的修改再投决定后，为逐条回复信和修订稿搭建结构：先用 2 至 4 条概括最重要的修改，再针对每条审稿意见说明如何回应，包括对不认同意见的礼貌反驳，前提是修订已实际完成。"
 examples_zh:
   - "我收到 SMJ 的大修意见，帮我起草逐条回复信的结构"
   - "审稿人有一条意见我不同意，帮我写 SMJ 审稿回复里怎么回应"
-examples_ar:
-  - "استخدم الرد على المحكّمين في SMJ لهذه المهمة"
-  - "ساعدني في تطبيق الرد على المحكّمين في SMJ على مشروعي الحالي"
 ---
 
 # R&R Response & Rebuttal (smj-rebuttal)

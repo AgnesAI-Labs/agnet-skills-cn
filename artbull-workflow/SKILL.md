@@ -1,6 +1,5 @@
 ---
 name: "artbull-workflow"
-name_ar: "سير عمل Art Bulletin"
 description: >-
   Use as the entry point for any The Art Bulletin manuscript in art history. Routes to the right Art Bulletin sub-skill based on where you are in the lifecycle, with early attention to the image-and-permissions workload that art-historical publishing requires. It dispatches; it does not draft content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - artbull
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use artbull workflow for this task
   - Help me apply artbull workflow to my current project
 name_zh: "《The Art Bulletin》投稿流程"
-description_ar: "يُستخدم كنقطة دخول لأي مخطوطة The Art Bulletin في تاريخ الفن. يوجّه إلى المهارة الفرعية الصحيحة من Art Bulletin بحسب موقعك في دورة الحياة، مع اهتمام مبكر بعبء الصور والأذونات الذي يتطلبه النشر التاريخي للفن. يوزّع المهام؛ ولا يصوغ المحتوى."
 description_zh: "《The Art Bulletin》艺术史稿件的总入口，根据所处阶段把用户导向对应子技能，并特别提醒图像版权与高清图工作量大、必须在早期启动。"
 examples_zh:
   - "刚开始写艺术通报文章，不知道先用哪个技能，图像版权什么时候开始办？"
   - "艺术通报稿子写到一半，下一步该用学术史定位还是结构安排的技能？"
-examples_ar:
-  - "استخدم سير عمل Art Bulletin لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل Art Bulletin على مشروعي الحالي"
 ---
 
 # Art Bulletin Workflow Router (artbull-workflow)

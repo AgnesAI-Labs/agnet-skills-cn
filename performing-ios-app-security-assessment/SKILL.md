@@ -1,6 +1,5 @@
 ---
 name: "performing-ios-app-security-assessment"
-name_ar: "تقييم أمان تطبيقات iOS"
 description: >-
   'Performs comprehensive iOS application security assessments using Frida for dynamic instrumentation, Objection for runtime exploration, SSL pinning bypass for traffic interception, keychain extraction for credential analysis, and IPA static analysis for binary-level review. Use when conducting authorized iOS penetration tests, evaluating mobile app security posture against OWASP MASTG, or assessing iOS app data protection and transport security controls. Activates for requests involving iOS app pentesting, Frida-based iOS instrumentation, mobile app SSL pinning bypass, or IPA reverse engineering. '
 author: "mukul975"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - ios
   - app
@@ -19,14 +17,10 @@ examples:
   - Use performing ios app security assessment for this task
   - Help me apply performing ios app security assessment to my current project
 name_zh: "iOS 应用安全评估"
-description_ar: "ينفّذ تقييمات أمان شاملة لتطبيقات iOS باستخدام Frida للأدوات الديناميكية، وObjection لاستكشاف وقت التشغيل، وتجاوز تثبيت SSL لاعتراض حركة المرور، واستخراج سلسلة المفاتيح لتحليل بيانات الاعتماد، وتحليل IPA الساكن لمراجعة مستوى الثنائي. استخدمه عند إجراء اختبارات اختراق iOS مصرّح بها، أو تقييم الوضع الأمني لتطبيق جوال وفق OWASP MASTG، أو تقييم ضوابط حماية البيانات وأمان النقل في تطبيقات iOS. يُفعَّل للطلبات المتعلقة باختبار اختراق تطبيقات iOS، أو أدوات Frida لـ iOS، أو تجاوز تثبيت SSL في تطبيقات الجوال، أو الهندسة العكسية لـ IPA."
 description_zh: "对 iOS 应用开展综合安全评估，使用 Frida 动态插桩、Objection 探索运行时、绕过 SSL 绑定抓包、提取 keychain 凭据并做 IPA 静态分析，对照 OWASP MASTG 评估数据保护与传输安全。"
 examples_zh:
   - "对这个 iOS App 做一次安全评估，先绕过 SSL pinning 再抓包看接口"
   - "从 IPA 里提取 keychain 数据库和硬编码密钥，检查有没有敏感信息泄露"
-examples_ar:
-  - "استخدم تقييم أمان تطبيقات iOS لهذه المهمة"
-  - "ساعدني في تطبيق تقييم أمان تطبيقات iOS على مشروعي الحالي"
 ---
 # Performing iOS App Security Assessment
 

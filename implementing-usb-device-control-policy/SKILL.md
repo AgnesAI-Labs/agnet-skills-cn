@@ -1,6 +1,5 @@
 ---
 name: "implementing-usb-device-control-policy"
-name_ar: "سياسة التحكم في أجهزة USB"
 description: >-
   'Implements USB device control policies to restrict unauthorized removable media access on endpoints, preventing data exfiltration and malware introduction via USB devices. Use when deploying device control via Group Policy, Intune, or EDR platforms to enforce USB restrictions. Activates for requests involving USB control, removable media policy, device control, or data loss prevention via USB. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - usb
   - device
@@ -19,14 +17,10 @@ examples:
   - Use implementing usb device control policy for this task
   - Help me apply implementing usb device control policy to my current project
 name_zh: "USB 设备控制策略"
-description_ar: "ينفّذ سياسات التحكم بأجهزة USB لتقييد وصول الوسائط القابلة للإزالة غير المصرح بها على نقاط النهاية، ومنع تسريب البيانات وإدخال البرمجيات الخبيثة عبر أجهزة USB. يُستخدم عند نشر التحكم بالأجهزة عبر Group Policy أو Intune أو منصات EDR لفرض قيود USB. يُفعّل للطلبات المتعلقة بالتحكم بـ USB أو سياسة الوسائط القابلة للإزالة أو التحكم بالأجهزة أو منع فقدان البيانات عبر USB."
 description_zh: "通过组策略、Microsoft Intune 或 CrowdStrike、Defender for Endpoint 等 EDR 设备控制模块实施 USB 外设管控，盘点现有 USB 使用、建立授权设备白名单，阻止数据经可移动介质外泄或引入恶意软件。"
 examples_zh:
   - "用 Intune 给公司终端配置 USB 白名单策略，只允许授权存储设备"
   - "帮我查一下域内终端都在用哪些 USB 存储设备，并生成 GPO 管控规则"
-examples_ar:
-  - "استخدم سياسة التحكم في أجهزة USB لهذه المهمة"
-  - "ساعدني في تطبيق سياسة التحكم في أجهزة USB على مشروعي الحالي"
 ---
 # Implementing USB Device Control Policy
 

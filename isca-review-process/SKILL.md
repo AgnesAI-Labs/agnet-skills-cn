@@ -1,6 +1,5 @@
 ---
 name: "isca-review-process"
-name_ar: "عملية مراجعة ISCA"
 description: >-
   Use when reasoning about how an ISCA submission is evaluated — the two-round review structure with December and February reviewer waves, what the combined rebuttal-and-revision window means for decisions, PC-meeting dynamics at a flagship architecture venue, and how to read the eventual outcome.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - isca
   - review
@@ -18,14 +16,10 @@ examples:
   - Use isca review process for this task
   - Help me apply isca review process to my current project
 name_zh: "ISCA 审稿流程"
-description_ar: "يُستخدم لفهم كيفية تقييم تقديم ISCA — هيكل المراجعة على جولتين بموجتي المراجعين في ديسمبر وفبراير، ومعنى نافذة الردّ والمراجعة المدمجة للقرارات، وديناميكيات اجتماع لجنة البرنامج في مؤتمر عمارة رائد، وكيفية قراءة النتيجة النهائية."
 description_zh: "解释 ISCA 的评审流程：12 月和 2 月两轮审稿人评审、反驳与修改合并窗口对决定的影响、体系结构旗舰会议程序委员会会议的讨论特点，以及最终结果该如何解读。"
 examples_zh:
   - "ISCA 的两轮审稿是怎么安排的，二月份那轮会看修改后的版本吗？"
   - "收到 ISCA 的审稿意见后，我该怎么判断哪些意见真正影响最终决定？"
-examples_ar:
-  - "استخدم عملية مراجعة ISCA لهذه المهمة"
-  - "ساعدني في تطبيق عملية مراجعة ISCA على مشروعي الحالي"
 ---
 
 # ISCA Review Process

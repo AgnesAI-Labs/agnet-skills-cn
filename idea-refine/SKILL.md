@@ -1,8 +1,6 @@
 ---
 name: idea-refine
-name_ar: "تنقيح الأفكار"
 name_zh: 想法打磨
-description_ar: "ينقّح الأفكار الخام إلى مفاهيم حادة قابلة للتنفيذ عبر تفكير تباعدي وتقاربي منظم. استخدمه عندما تكون الفكرة ما زالت غامضة، أو عندما تحتاج إلى اختبار الافتراضات بصرامة قبل الالتزام بخطة، أو عندما تريد توسيع الخيارات قبل التقارب على واحد. يُفعّل عند «توليد الأفكار» أو «نقّح هذه الفكرة» أو «اختبر خطتي بصرامة»."
 description: >-
   Refines raw ideas into sharp, actionable concepts through structured
   divergent and convergent thinking. Use when an idea is still vague, when you
@@ -14,15 +12,10 @@ description_zh: >-
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 examples_zh:
   - 帮我打磨一下这个想法
   - 这个点子该怎么落地
   - 我只有个模糊方向，先聊聊
-examples_ar:
-  - "نقّح هذه الفكرة"
-  - "ساعدني في شحذ هذا المفهوم"
-  - "لدي فكرة خام، من أين أبدأ؟"
 examples:
   - Refine this idea
   - Help me sharpen this concept

@@ -1,6 +1,5 @@
 ---
 name: "jle-replication-package"
-name_ar: "حزمة التكرار — JLE"
 description: >-
   Use when assembling the data and code package for a The Journal of Law and Economics (JLE) manuscript to satisfy the journal's replication policy — data, programs, and computation details available for replication before publication. Builds the deposit and README; it does not run the analysis or write the paper.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jle
   - replication
@@ -18,14 +16,10 @@ examples:
   - Use jle replication package for this task
   - Help me apply jle replication package to my current project
 name_zh: "《The Journal of Law and Economics》复现包"
-description_ar: "استخدمها عند تجميع حزمة البيانات والكود لمخطوطة The Journal of Law and Economics (JLE) لتلبية سياسة التكرار في المجلة — بيانات وبرامج وتفاصيل حسابات متاحة للتكرار قبل النشر. تبني الإيداع وREADME؛ ولا تجري التحليل ولا تكتب الورقة."
 description_zh: "参考 JLE 复现政策整理数据代码包：组装数据、程序与计算说明，写好 README 和数据可用性声明，并处理封存法庭记录或专有企业数据等受限情形。"
 examples_zh:
   - "JLE 论文要接收了，帮我整理复现包和 README，说明计算环境"
   - "我的数据有封存法庭记录，帮我写 JLE 数据可用性声明和受限数据存放方案"
-examples_ar:
-  - "استخدم حزمة التكرار — JLE لهذه المهمة"
-  - "ساعدني في تطبيق حزمة التكرار — JLE على مشروعي الحالي"
 ---
 
 # Replication Package & JLE Data Policy (jle-replication-package)

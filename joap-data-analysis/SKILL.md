@@ -1,6 +1,5 @@
 ---
 name: "joap-data-analysis"
-name_ar: "تحليل البيانات — JAP"
 description: >-
   Use when analyzing and reporting results for a Journal of Applied Psychology (JAP) manuscript using SEM, multilevel (HLM) models, mediation/moderation, or meta-analysis. JAP requires effect sizes with confidence intervals, model-based indirect effects with bootstrap CIs, fit indices, full disclosure, and a clean confirmatory/exploratory split. Guides analysis norms; it does not fabricate results.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - joap
   - data
@@ -18,14 +16,10 @@ examples:
   - Use joap data analysis for this task
   - Help me apply joap data analysis to my current project
 name_zh: "《Journal of Applied Psychology》数据分析"
-description_ar: "استخدمها عند تحليل وتقرير النتائج لمخطوطة Journal of Applied Psychology (JAP) باستخدام SEM، أو النماذج متعددة المستويات (HLM)، أو الوساطة/التعديل، أو التحليل البعدي. تتطلب JAP أحجام أثر مع فترات ثقة، وآثارًا غير مباشرة قائمة على النموذج بفترات ثقة bootstrap، ومؤشرات ملاءمة، وإفصاحًا كاملًا، وفصلًا نظيفًا بين التأكيدي والاستكشافي. توجّه معايير التحليل؛ ولا تختلق النتائج."
 description_zh: "执行并报告《Journal of Applied Psychology》（JAP）稿件的分析：SEM/CFA、多层 HLM、中介与调节、元分析等工具，要求效应量及置信区间、bootstrap 间接效应区间、拟合指标、完整披露和清晰的验证性与探索性分析划分。"
 examples_zh:
   - "JAP 审稿人要求间接效应给 bootstrap 置信区间，帮我补上并整理结果表"
   - "我的多层数据没建嵌套模型，按《应用心理学杂志》要求该怎么重跑并报告拟合指标？"
-examples_ar:
-  - "استخدم تحليل البيانات — JAP لهذه المهمة"
-  - "ساعدني في تطبيق تحليل البيانات — JAP على مشروعي الحالي"
 ---
 
 # Data Analysis (joap-data-analysis)

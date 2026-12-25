@@ -1,6 +1,5 @@
 ---
 name: "percom-artifact-evaluation"
-name_ar: "تقييم مخرجات PerCom"
 description: >-
   Use when packaging an IEEE PerCom sensing artifact and dataset for reproducibility and any badging (IEEE Open Research Objects / Results Reproduced, IEEE DataPort or Zenodo deposit), covering what a ubicomp evaluator checks first for human-subjects sensing data, cross-subject reproduction, de-identification, and honest degrees of reproducibility.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - percom
   - artifact
@@ -18,14 +16,10 @@ examples:
   - Use percom artifact evaluation for this task
   - Help me apply percom artifact evaluation to my current project
 name_zh: "IEEE PerCom 产物评估"
-description_ar: "استخدمه عند حزم مادة أثرية ومجموعة بيانات استشعار لـ IEEE PerCom لإعادة الإنتاج وأي شارات (IEEE Open Research Objects / Results Reproduced، أو إيداع IEEE DataPort أو Zenodo)، مع تغطية ما يفحصه مقيّم الحوسبة الشاملة أولاً لبيانات استشعار البشر، وتكرار النتائج عبر المشاركين، وإزالة الهوية، ودرجات الصدق في قابلية التكرار."
 description_zh: "打包 IEEE PerCom 的传感产物与数据集用于复现和徽章申请：按 IEEE Open Research Objects / Results Reproduced 要求准备 IEEE DataPort 或 Zenodo 存档，处理人类被试传感数据的去标识化、跨被试复现与可复现程度说明。"
 examples_zh:
   - "帮我把 PerCom 论文的穿戴传感数据集去标识化并打包到 Zenodo"
   - "IEEE PerCom 有没有复现徽章，我的数据集要怎样整理才符合评估要求"
-examples_ar:
-  - "استخدم تقييم مخرجات PerCom لهذه المهمة"
-  - "ساعدني في تطبيق تقييم مخرجات PerCom على مشروعي الحالي"
 ---
 
 # PerCom Artifact Evaluation

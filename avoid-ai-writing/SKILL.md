@@ -1,8 +1,6 @@
 ---
 name: avoid-ai-writing
-name_ar: "تجنب أسلوب كتابة AI"
 name_zh: 英文去AI化改写
-description_ar: "يدقق ويعيد كتابة المحتوى لإزالة أنماط كتابة AI («AI-isms»). استخدم هذه المهارة عند طلب «إزالة AI-isms» أو «تنظيف كتابة AI» أو «تحرير الكتابة لأنماط AI» أو «تدقيق الكتابة بحثًا عن علامات AI» أو «اجعل هذا يبدو أقل شبيهًا بـ AI». يدعم وضع الكشف فقط ووضع التحرير في المكان للملفات وملف صوت اختياري (عادي / احترافي / تقني / دافئ / صريح) وتمريرة تكرار حتى التقارب."
 description: >-
   Audit and rewrite content to remove AI writing patterns ("AI-isms"). Use this skill when
   asked to "remove AI-isms," "clean up AI writing," "edit writing for AI patterns," "audit
@@ -14,11 +12,8 @@ description_zh: >-
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 examples_zh:
   - 帮我检查并润色这段英文，去掉明显的 AI 写作痕迹，让表达更自然、更像真人写的，同时保留原意。
-examples_ar:
-  - "افحص وصقل هذا النص الإنجليزي، وأزل آثار كتابة AI الواضحة، واجعل صوته أكثر طبيعية وبشرية مع الحفاظ على المعنى."
 examples:
   - Check and polish this English text, remove obvious AI writing traces, make it sound more natural and human while keeping the meaning.
 license: MIT

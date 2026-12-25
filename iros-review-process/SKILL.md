@@ -1,6 +1,5 @@
 ---
 name: "iros-review-process"
-name_ar: "عملية مراجعة IROS"
 description: >-
   Use when reasoning about IROS peer review — the PaperPlaza Associate-Editor/Editor pipeline, the traditional no-rebuttal single-notification model, how the video and embodied evidence steer reviewers, the 2026 double-anonymous posture, decision criteria for systems papers, and IEEE Xplore proceedings outcomes.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - iros
   - review
@@ -18,14 +16,10 @@ examples:
   - Use iros review process for this task
   - Help me apply iros review process to my current project
 name_zh: "IROS 审稿流程"
-description_ar: "استخدم عند التفكير في مراجعة الأقران في IROS — خط أنابيب PaperPlaza للمحرر المساعد/المحرر، ونموذج الإشعار الواحد دون رد التقليدي، وكيف يوجه الفيديو والدليل المتجسد المراجعين، ووضع التعمية المزدوجة لعام 2026، ومعايير القرار لأوراق الأنظمة، ونتائج وقائع IEEE Xplore."
 description_zh: "梳理 IROS 的同行评审流程：PaperPlaza 上由副编辑和编辑处理、传统的无反驳单次通知模式、视频和具身证据如何影响审稿、2026 年的双匿名政策、系统类论文的录用标准以及 IEEE Xplore 论文集产出。"
 examples_zh:
   - "IROS 审稿到底有没有反驳环节？帮我讲讲 PaperPlaza 的评审流程"
   - "IROS 审稿人看重视频证据吗，我该怎么安排论文和视频的分工？"
-examples_ar:
-  - "استخدم عملية مراجعة IROS لهذه المهمة"
-  - "ساعدني في تطبيق عملية مراجعة IROS على مشروعي الحالي"
 ---
 
 # IROS Review Process

@@ -1,23 +1,17 @@
 ---
 name: schema
-name_ar: "مخطط Schema (JSON-LD)"
 name_zh: "结构化数据标记"
-description_ar: "عندما يريد المستخدم إضافة ترميز Schema أو إصلاحه أو التحقق منه (JSON-LD)، أو يسأل عن النوع المناسب لصفحة أو ما إذا كان ترميز معين مسموحًا: المنتج، المراجعة، الوصفة، الأسئلة الشائعة، أهلية النتائج الغنية (لم تعد FAQ تحصل على نتائج غنية من Google)، أخطاء Search Console. لتحسين محركات البحث الأشمل راجع seo-audit، وللبحث بالذكاء الاصطناعي راجع ai-seo."
 description: "When the user wants to add, fix, or validate schema markup (JSON-LD), or asks which type fits a page or whether some markup is allowed: product, review, recipe, FAQ, rich result eligibility (FAQ no longer earns Google rich results), Search Console errors. For broader SEO, see seo-audit. For AI search, see ai-seo."
 description_zh: "新增、修复或校验 schema.org 结构化数据（JSON-LD）：产品、评价、食谱、FAQ 类型，判断哪种类型适合页面，注意 FAQ 已不再产生 Google 富结果，并排查 Search Console 报错。做富结果优化时使用。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 examples:
   - "Add Product schema to this page"
   - "Why does Search Console flag our FAQ markup?"
 examples_zh:
   - "给这个页面加 Product 结构化数据"
   - "Search Console 为什么提示我们的 FAQ 标记有问题？"
-examples_ar:
-  - "أضف ترميز Product إلى هذه الصفحة"
-  - "لماذا تُبلّغ Search Console عن ترميز FAQ لدينا؟"
 author: Corey Haines
 version: 2.0.5
 tags:

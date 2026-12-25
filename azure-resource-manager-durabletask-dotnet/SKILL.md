@@ -1,23 +1,17 @@
 ---
 name: azure-resource-manager-durabletask-dotnet
-name_ar: "Durable Task Scheduler عبر ARM لـ .NET"
 name_zh: "Durable Task 管理 .NET"
-description_ar: "SDK لـ Azure Resource Manager الخاص بـ Durable Task Scheduler في .NET. تُستخدم لعمليات مستوى الإدارة: إنشاء مجدولات Durable Task ومراكز المهام وسياسات الاستبقاء وإدارتها عبر Azure Resource Manager. المحفزات: «Durable Task Scheduler»، «create scheduler»، «task hub»، «DurableTaskSchedulerResource»، «provision Durable Task»، «orchestration scheduler»."
 description: "Azure Resource Manager SDK for Durable Task Scheduler in .NET. Use for MANAGEMENT PLANE operations: creating/managing Durable Task Schedulers, Task Hubs, and retention policies via Azure Resource Manager. Triggers: \"Durable Task Scheduler\", \"create scheduler\", \"task hub\", \"DurableTaskSchedulerResource\", \"provision Durable Task\", \"orchestration scheduler\"."
 description_zh: "Azure Durable Task Scheduler .NET 管理面 SDK：经 Resource Manager 创建和管理调度器、Task Hub 与保留策略。做编排调度资源开通时使用。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 examples:
   - "Create a Durable Task Scheduler instance"
   - "Configure retention policies for the task hub"
 examples_zh:
   - "创建一个 Durable Task 调度器实例"
   - "给 Task Hub 配置保留策略"
-examples_ar:
-  - "أنشئ نسخة Durable Task Scheduler"
-  - "كوّن سياسات الاستبقاء لمركز المهام"
 author: Microsoft
 version: 1.0.0
 tags:

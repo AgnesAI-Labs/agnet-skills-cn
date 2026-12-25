@@ -1,6 +1,5 @@
 ---
 name: "advanced-energy-materials"
-name_ar: "Advanced Energy Materials"
 description: >-
   Use when targeting Advanced Energy Materials (Adv. Energy Mater.) or deciding whether an energy-materials manuscript fits this high-impact Wiley venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - advanced
   - energy
@@ -18,14 +16,10 @@ examples:
   - Use advanced energy materials for this task
   - Help me apply advanced energy materials to my current project
 name_zh: "《Advanced Energy Materials》期刊匹配"
-description_ar: "يُستخدم عند استهداف Advanced Energy Materials (Adv. Energy Mater.) أو تقرير مدى ملاءمة مخطوطة مواد الطاقة لهذا المحفل عالي التأثير التابع لـ Wiley. يضبط ملاءمة المجلة، والتأطير، وعتبة الطريقة والأدلة، والأسلوب الداخلي، وإعادة فحص التقديم الرسمي، ومحددات الرفض السريع."
 description_zh: "判断能源材料稿件是否适合 Wiley 的 Advanced Energy Materials：覆盖电池、超级电容器、光伏、燃料电池、电催化、热电与氢能，要求材料本身的真实进展带来可对标的器件性能并有机理理解，并给出投稿复核与桌拒判断。"
 examples_zh:
   - "这篇固态电解质论文投 Advanced Energy Materials 匹配吗？"
   - "Advanced Energy Materials 对性能对标和机理的要求是什么？"
-examples_ar:
-  - "استخدم Advanced Energy Materials لهذه المهمة"
-  - "ساعدني في تطبيق Advanced Energy Materials على مشروعي الحالي"
 ---
 
 # Advanced Energy Materials (advanced-energy-materials)

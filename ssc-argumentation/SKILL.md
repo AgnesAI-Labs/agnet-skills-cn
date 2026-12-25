@@ -1,6 +1,5 @@
 ---
 name: "ssc-argumentation"
-name_ar: "الحجاج في 《中国社会科学》"
 description: >-
   Use when tightening the logical argument and conceptual rigor of a 《中国社会科学》 (Social Sciences in China) manuscript — making concept definitions explicit, ensuring each section advances the core proposition, and keeping theoretical / normative reasoning valid (not replaced by data tables). Applies to theoretical, normative, and historical-comparative papers as much as empirical ones.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ssc
   - argumentation
@@ -17,14 +15,10 @@ examples:
   - Use ssc argumentation for this task
   - Help me apply ssc argumentation to my current project
 name_zh: "《中国社会科学》论证与思辨"
-description_ar: "استخدمه عند إحكام الحجة المنطقية والصرامة المفهومية لمخطوطة في 《中国社会科学》(Social Sciences in China) — جعل تعريفات المفاهيم صريحة، وضمان أن كل قسم يدفع القضية الأساسية، والإبقاء على الاستدلال النظري/المعياري صحيحًا (لا مستبدلًا بجداول بيانات). ينطبق على الأوراق النظرية والمعيارية والتاريخية-المقارنة كالأوراق التجريبية."
 description_zh: "收紧《中国社会科学》稿件的逻辑论证与概念严谨性：要求关键概念显式界定、前后一致，每一节都推进核心命题，理论、规范与历史比较论证不能被数据表格替代，适用于思辨型与实证型各类稿件。"
 examples_zh:
   - "审一下我这篇《中国社会科学》投稿，各节是不是像专题拼盘，没指向同一个命题"
   - "帮我把文里的核心概念写成严格的界定句，再检查全文有没有语义漂移"
-examples_ar:
-  - "استخدم الحجاج في 《中国社会科学》 لهذه المهمة"
-  - "ساعدني في تطبيق الحجاج في 《中国社会科学》 على مشروعي الحالي"
 ---
 
 # 论证与思辨规范（ssc-argumentation）

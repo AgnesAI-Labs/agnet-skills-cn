@@ -1,6 +1,5 @@
 ---
 name: pytorch-lightning
-name_ar: "PyTorch Lightning"
 description: >-
   Deep learning framework (PyTorch Lightning / lightning package). Organize
   PyTorch code into LightningModules, configure Trainers for multi-GPU/TPU,
@@ -13,7 +12,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - pytorch
   - lightning
@@ -21,15 +19,11 @@ examples:
   - Use pytorch lightning for this task
   - Help me apply pytorch lightning to my current project
 name_zh: "PyTorch Lightning 训练框架"
-description_ar: "إطار تعلم عميق (PyTorch Lightning / حزمة lightning). نظّم شيفرة PyTorch في LightningModules، واضبط Trainers لوحدات GPU/TPU متعددة، ونفّذ خطوط أنابيب البيانات والاستدعاءات والتسجيل (W&B وTensorBoard وMLflow) والتدريب الموزع (DDP وFSDP وDeepSpeed) لتدريب شبكات عصبية قابل للتوسع."
 description_zh: >-
   使用 PyTorch Lightning 组织深度学习代码，将模型封装为 LightningModule，通过 Trainer 管理多 GPU/TPU 训练、数据模块、回调、日志记录以及 DDP、FSDP、DeepSpeed 等分布式策略。
 examples_zh:
   - "帮我把这个 PyTorch 脚本重构成 LightningModule，用 Trainer 跑多卡训练"
   - "用 Lightning 配置 TensorBoard 日志和回调，实现早停和检查点保存"
-examples_ar:
-  - "استخدم PyTorch Lightning لهذه المهمة"
-  - "ساعدني في تطبيق PyTorch Lightning على مشروعي الحالي"
 ---
 
 # PyTorch Lightning

@@ -1,6 +1,5 @@
 ---
 name: "apsr-research-design"
-name_ar: "تصميم البحث في APSR"
 description: >-
   Use when defending the research design of an American Political Science Review (APSR) manuscript — causal identification for quantitative work, case selection and process tracing for qualitative work, experimental and survey-experimental design, or formal-empirical linkage. APSR judges each tradition on its own terms. Strengthens the design; it does not write code.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - apsr
   - research
@@ -18,14 +16,10 @@ examples:
   - Use apsr research design for this task
   - Help me apply apsr research design to my current project
 name_zh: "《American Political Science Review》研究设计"
-description_ar: "يُستخدم عند الدفاع عن تصميم البحث لمخطوطة American Political Science Review (APSR) — التحديد السببي للعمل الكمي، واختيار الحالات وتتبع العملية للعمل النوعي، والتصميم التجريبي والاستقصائي التجريبي، أو الربط الشكلي-التجريبي. تحكم APSR على كل تقليد وفق منطقه الخاص. يقوّي التصميم؛ ولا يكتب كودًا."
 description_zh: "为《American Political Science Review》稿件辩护研究设计：定量因果识别、案例选择与过程追踪、实验与问卷实验设计以及形式模型与实证的对接，按各方法传统自身的标准回应审稿人对因果、个案选择或外部效度的质疑。"
 examples_zh:
   - "审稿人质疑我的 DID 设计识别不成立，帮我把平行趋势和估计量选择论证清楚"
   - "APSR 的案例研究稿子，怎么论证案例选择和过程追踪能支撑因果推断？"
-examples_ar:
-  - "استخدم تصميم البحث في APSR لهذه المهمة"
-  - "ساعدني في تطبيق تصميم البحث في APSR على مشروعي الحالي"
 ---
 
 # Research Design (apsr-research-design)

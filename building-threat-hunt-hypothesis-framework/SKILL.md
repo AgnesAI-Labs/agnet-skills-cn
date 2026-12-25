@@ -1,6 +1,5 @@
 ---
 name: "building-threat-hunt-hypothesis-framework"
-name_ar: "إطار فرضيات صيد التهديدات"
 description: >-
   Build a systematic threat-hunt workflow that turns threat intelligence and ATT&CK gap analysis into testable hypotheses, then executes and validates them via EDR/SIEM queries (CrowdStrike, Defender, Splunk, Elastic, Sysmon, Velociraptor, Sigma) and documents findings in a standardized hunt report. Use when planning or running a proactive threat hunt or scoping compromise from an intel- or anomaly-driven lead.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - threat
   - hunt
@@ -19,14 +17,10 @@ examples:
   - Use building threat hunt hypothesis framework for this task
   - Help me apply building threat hunt hypothesis framework to my current project
 name_zh: "威胁狩猎假设框架"
-description_ar: "بناء سير عمل منهجي لصيد التهديدات يحوّل استخبارات التهديد وتحليل فجوات ATT&CK إلى فرضيات قابلة للاختبار، ثم ينفذها ويتحقق منها عبر استعلامات EDR/SIEM (CrowdStrike، Defender، Splunk، Elastic، Sysmon، Velociraptor، Sigma) ويوثق النتائج في تقرير صيد موحد. تُستخدم عند تخطيط أو تشغيل صيد تهديدات استباقي أو تحديد نطاق اختراق من دليل مدفوع بالاستخبارات أو الشذوذ."
 description_zh: "建立系统化的威胁狩猎流程，把情报和 ATT&CK 缺口分析转化为可验证假设，用 CrowdStrike、Defender、Splunk、Elastic、Sysmon、Velociraptor、Sigma 等 EDR/SIEM 执行验证并输出标准化狩猎报告。"
 examples_zh:
   - "帮我根据最新情报线索写几条可测试的威胁狩猎假设和对应的 Splunk 查询"
   - "用 ATT&CK 覆盖缺口列一份威胁狩猎计划，并在 EDR 里执行验证"
-examples_ar:
-  - "استخدم إطار فرضيات صيد التهديدات لهذه المهمة"
-  - "ساعدني في تطبيق إطار فرضيات صيد التهديدات على مشروعي الحالي"
 ---
 
 # Building Threat Hunt Hypothesis Framework

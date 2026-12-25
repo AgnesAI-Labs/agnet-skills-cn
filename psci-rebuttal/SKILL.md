@@ -1,6 +1,5 @@
 ---
 name: "psci-rebuttal"
-name_ar: "ردود Psychological Science"
 description: >-
   Use when writing the response to a Psychological Science revise-and-resubmit. Reviews here often demand added robustness, fuller disclosure, or stronger transparency, so the response must address every point and strengthen credibility without breaking the tight format. Structures the response letter; it does not fabricate new results.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - psci
   - rebuttal
@@ -17,14 +15,10 @@ examples:
   - Use psci rebuttal for this task
   - Help me apply psci rebuttal to my current project
 name_zh: "《Psychological Science》审稿回复"
-description_ar: "يُستخدم عند كتابة الرد على مراجعة وتقديم من جديد في Psychological Science. كثيراً ما تطلب المراجعات هنا متانة إضافية أو إفصاحاً أكبر أو شفافية أقوى، لذا يجب أن يتناول الرد كل نقطة ويعزز المصداقية دون كسر الصيغة المقتضبة. يهيكل خطاب الرد؛ ولا يختلق نتائج جديدة."
 description_zh: "为《Psychological Science》的修改重投撰写答复信：审稿人常要求补充稳健性检验、更完整的数据披露或更强的透明性，同时全文仍受极紧字数格式约束。技能帮你逐条回应所有意见、在不突破格式的前提下增强可信度，不编造新结果。"
 examples_zh:
   - "《心理科学》给了 R&R，审稿人要求加稳健性分析和透明性材料，帮我写回复信"
   - "帮我起草这篇 Psychological Science 大修稿的逐条答复，同时控制在字数限制内"
-examples_ar:
-  - "استخدم ردود Psychological Science لهذه المهمة"
-  - "ساعدني في تطبيق ردود Psychological Science على مشروعي الحالي"
 ---
 
 # R&R Rebuttal (psci-rebuttal)

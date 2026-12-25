@@ -1,6 +1,5 @@
 ---
 name: "socc-experiments"
-name_ar: "التجارب في SoCC"
 description: >-
   Use when designing or auditing ACM SoCC evaluations, covering real or realistic deployments over simulation, production or representative workloads and traces, tail-latency and cost as first-class metrics, fair tuned baselines, scale and multi-tenancy behavior, reproducible measurement pipelines, and matching evidence to the shape of each cloud claim.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - socc
   - experiments
@@ -17,14 +15,10 @@ examples:
   - Use socc experiments for this task
   - Help me apply socc experiments to my current project
 name_zh: "ACM SoCC 实验设计"
-description_ar: "استخدمه عند تصميم أو تدقيق تقييمات ACM SoCC، ويغطي النشر الحقيقي أو الواقعي بدلًا من المحاكاة، والأحمال والتتبعات الإنتاجية أو التمثيلية، وزمن التأخير الذيل والتكلفة كمقياسين أساسيين، وخطوط أساس عادلة ومضبوطة، وسلوك الحجم وتعدد المستأجرين، وخطوط قياس قابلة لإعادة الإنتاج، ومطابقة الأدلة لشكل كل ادعاء سحابي."
 description_zh: "设计或审计 SoCC 的云系统评测：优先真实或贴近真实的部署，使用生产或代表性负载与 trace，把尾延迟和成本当作一等指标，配置调优公平的基线，并覆盖规模与多租户行为及可复现的测量流程。"
 examples_zh:
   - "帮我检查 SoCC 论文的实验是否该从模拟换成真实云部署"
   - "SoCC 审稿人质疑基线不公平、没报尾延迟，帮我重设实验方案"
-examples_ar:
-  - "استخدم التجارب في SoCC لهذه المهمة"
-  - "ساعدني في تطبيق التجارب في SoCC على مشروعي الحالي"
 ---
 
 # SoCC Experiments

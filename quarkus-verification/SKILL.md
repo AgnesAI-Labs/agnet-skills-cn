@@ -1,23 +1,17 @@
 ---
 name: quarkus-verification
-name_ar: "التحقق من مشاريع Quarkus"
 name_zh: "Quarkus 发布校验"
-description_ar: "حلقة تحقق لمشاريع Quarkus: البناء، والتحليل الساكن، والاختبارات مع التغطية، وفحوص الأمان، والتجميع الأصلي، ومراجعة الفرق قبل الإصدار أو طلب الدمج."
 description: "Bucle de verificación para proyectos Quarkus: build, análisis estático, pruebas con cobertura, escaneos de seguridad, compilación nativa y revisión de diff antes del lanzamiento o PR."
 description_zh: "Quarkus 项目验证循环：构建、静态分析、带覆盖率测试、安全扫描、原生编译与 diff 评审。PR 前、大改动后或部署前使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Run the verification loop before the PR"
   - "Check the native build in the loop"
 examples_zh:
   - "提 PR 前跑一遍校验循环"
   - "把原生编译加进校验里"
-examples_ar:
-  - "شغّل حلقة التحقق قبل طلب الدمج"
-  - "تحقق من البناء الأصلي في الحلقة"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

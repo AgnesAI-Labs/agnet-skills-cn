@@ -1,6 +1,5 @@
 ---
 name: "msom-theory-development"
-name_ar: "تطوير النظرية في M&SOM"
 description: >-
   Use when building the analytical model or operational mechanism at the core of a Manufacturing & Service Operations Management (M&SOM) manuscript — formulating the decision, objective, and uncertainty; deriving structural results; or specifying the operational mechanism behind an empirical hypothesis. Adapts theory work to M&SOM's dominant analytical/stochastic-modeling tradition.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - msom
   - theory
@@ -18,14 +16,10 @@ examples:
   - Use msom theory development for this task
   - Help me apply msom theory development to my current project
 name_zh: "《Manufacturing & Service Operations Management》模型构建"
-description_ar: "استخدمه عند بناء النموذج التحليلي أو الآلية العملياتية في قلب مخطوطة Manufacturing & Service Operations Management (M&SOM) — صياغة القرار والهدف وعدم اليقين؛ أو اشتقاق نتائج بنيوية؛ أو تحديد الآلية العملياتية وراء فرضية تجريبية. يكيّف العمل النظري مع تقليد M&SOM السائد للنمذجة التحليلية/العشوائية."
 description_zh: "为 MSOM 稿件构建分析模型或运营机制：明确决策变量、目标函数与不确定性来源，推导结构性结果，或为实证假设说明背后的运营机制，贴合该刊以分析/随机建模为主流的传统。"
 examples_zh:
   - "我的模型还是个回归，里面有运营决策吗？帮我按 MSOM 的分析建模传统重建模型"
   - "帮我把这个供应链问题写成决策变量、状态和不确定性都清楚的随机模型并推导结构性质"
-examples_ar:
-  - "استخدم تطوير النظرية في M&SOM لهذه المهمة"
-  - "ساعدني في تطبيق تطوير النظرية في M&SOM على مشروعي الحالي"
 ---
 
 # Model & Mechanism Development (msom-theory-development)

@@ -1,23 +1,17 @@
 ---
 name: meeting-minutes
-name_ar: "محضر الاجتماع"
 name_zh: "会议纪要生成"
-description_ar: "أنشئ محضر اجتماع موجزًا وقابلاً للتنفيذ للاجتماعات الداخلية. يشمل البيانات الوصفية والحضور وجدول الأعمال والقرارات وبنود العمل (المسؤول + تاريخ الاستحقاق) وخطوات المتابعة."
 description: Generate concise, actionable meeting minutes for internal meetings. Includes metadata, attendees, agenda, decisions, action items (owner + due date), and follow-up steps.
 description_zh: "为 60 分钟以内的内部会议生成简洁可行动的纪要：元数据、参会人、议程、决策、行动项（负责人+截止日期）与后续步骤，输出便于转入任务系统。要整理会议纪要时使用。"
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 examples:
   - "Write minutes for our sync meeting"
   - "Extract the action items with owners"
 examples_zh:
   - "给我们的同步会出一份纪要"
   - "把行动项和负责人整理出来"
-examples_ar:
-  - "اكتب محضر اجتماع التزامن لدينا"
-  - "استخرج بنود العمل مع المسؤولين"
 author: GitHub
 version: 1.0.0
 tags:

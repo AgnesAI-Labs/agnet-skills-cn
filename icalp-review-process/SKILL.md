@@ -1,6 +1,5 @@
 ---
 name: "icalp-review-process"
-name_ar: "عملية مراجعة ICALP"
 description: >-
   Use when reasoning about how an ICALP (EATCS) submission is evaluated, covering lightweight double-blind review, the separate Track A and Track B program committees, the asymmetric author interaction (Track B rebuttal vs Track A correctness-only contact), correctness-driven acceptance, the single accept/reject decision, and how ICALP's process differs from STOC/FOCS/SODA.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - icalp
   - review
@@ -18,14 +16,10 @@ examples:
   - Use icalp review process for this task
   - Help me apply icalp review process to my current project
 name_zh: "ICALP 审稿流程"
-description_ar: "استخدمه عند التفكير في كيفية تقييم تقديم إلى ICALP (EATCS)، ويغطي المراجعة مزدوجة التعمية الخفيفة، ولجنتي البرنامج المنفصلتين لـ Track A وTrack B، والتفاعل غير المتماثل مع المؤلف (رد Track B مقابل تواصل تصحيح فقط لـ Track A)، والقبول المدفوع بالصحة، وقرار القبول/الرفض الواحد، وكيف تختلف عملية ICALP عن STOC/FOCS/SODA."
 description_zh: "解释 ICALP 的评审机制：轻量双盲、Track A 与 Track B 各自独立的程序委员会、两者不对称的作者交互（Track B 有 rebuttal，Track A 仅正确性询问）、以正确性为核心的录用标准和单轮决定，并对比 STOC/FOCS/SODA 的差异。"
 examples_zh:
   - "ICALP 的 Track A 和 Track B 审稿流程有什么不同，为什么 Track A 没有 rebuttal？"
   - "ICALP 被拒了能改投下一轮吗，这个流程和 STOC 有什么区别？"
-examples_ar:
-  - "استخدم عملية مراجعة ICALP لهذه المهمة"
-  - "ساعدني في تطبيق عملية مراجعة ICALP على مشروعي الحالي"
 ---
 
 # ICALP Review Process

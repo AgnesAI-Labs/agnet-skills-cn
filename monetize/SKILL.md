@@ -1,6 +1,5 @@
 ---
 name: monetize
-name_ar: "تحقيق الدخل"
 description: >-
   Use when someone asks how to earn more from their own experience: side income,
   side hustle, monetizing a skill, salary ceiling, career leverage, 副业, 变现, 外快,
@@ -14,22 +13,17 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - monetize
 examples:
   - Use monetize for this task
   - Help me apply monetize to my current project
 name_zh: "个人副业变现规划"
-description_ar: "استخدمه عندما يسأل شخص كيف يكسب أكثر من خبرته: دخل جانبي، عمل جانبي، تحقيق الدخل من مهارة، سقف الراتب، رافعة مهنية، 副业، 变现، 外快، 技能变现، 薪资天花板، أو يلصق سيرة ذاتية يسأل عمّا يمكنه فعله بها. يبني خطة دخل جانبي لشخص واحد (تدقيق المهارات المخفية، مسح الفرص، التحويل إلى منتج، إجراء رافعة واحد، سقف الراتب، حزمة بداية AI) مع كل رقم موثّق المصدر أو موسوم، ويفحص التقرير بـ report_lint.py."
 description_zh: >-
   根据个人真实履历制定副业增收方案，包含隐性技能盘点、机会扫描、产品化、单一杠杆行动、薪资天花板分析和 AI 起步包，所有数字注明来源或标注，并输出可核查的报告。
 examples_zh:
   - "帮我看看我的简历，盘点有哪些技能可以做成副业并给出本周就能开始的一步"
   - "我一直在做副业但收入上不去，帮我分析薪资天花板和变现路径"
-examples_ar:
-  - "استخدم تحقيق الدخل لهذه المهمة"
-  - "ساعدني في تطبيق تحقيق الدخل على مشروعي الحالي"
 ---
 
 # Monetize

@@ -1,6 +1,5 @@
 ---
 name: simpo-training
-name_ar: "SimPO لتحسين التفضيلات"
 description: >-
   Simple Preference Optimization for LLM alignment. Reference-free alternative
   to DPO with better performance (+6.4 points on AlpacaEval 2.0). No reference
@@ -12,7 +11,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - post-training
   - simpo
@@ -24,15 +22,11 @@ examples:
   - Use simpo training for this task
   - Help me apply simpo training to my current project
 name_zh: "SimPO 偏好对齐训练"
-description_ar: "تحسين تفضيلات بسيط (SimPO) لمواءمة النماذج اللغوية الكبيرة. بديل بلا نموذج مرجعي لـ DPO بأداء أفضل (+6.4 نقطة على AlpacaEval 2.0). لا يحتاج نموذجًا مرجعيًا، وأكثر كفاءة من DPO. يُستخدم لمواءمة التفضيلات عند الرغبة في تدريب أبسط وأسرع من DPO/PPO."
 description_zh: >-
   SimPO 是无参考模型的 LLM 偏好优化方法，性能优于 DPO 且训练更简单高效，适合有 chosen 和 rejected 偏好数据、算力有限的偏好对齐训练场景。
 examples_zh:
   - "用 SimPO 在 Mistral 7B 上做偏好对齐训练，配置一个训练脚本"
   - "我有一批偏好对数据，比较一下 SimPO 和 DPO 哪个更适合单机训练"
-examples_ar:
-  - "استخدم SimPO لتحسين التفضيلات لهذه المهمة"
-  - "ساعدني في تطبيق SimPO لتحسين التفضيلات على مشروعي الحالي"
 ---
 
 # SimPO - Simple Preference Optimization

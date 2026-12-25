@@ -1,6 +1,5 @@
 ---
 name: "psci-open-science-and-transparency"
-name_ar: "العلم المفتوح والشفافية في Psychological Science"
 description: >-
   Use when meeting Psychological Science's open-science requirements. For submissions on or after 1 January 2024 the journal requires open data and materials (case-by-case exemptions), a Research Transparency Statement placed between the Introduction and Methods, persistent identifiers for shared content, and treats transparency limits and preregistration quality as factors in editorial decisions. Prepares compliance; it does not waive requirements.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - psci
   - open
@@ -19,14 +17,10 @@ examples:
   - Use psci open science and transparency for this task
   - Help me apply psci open science and transparency to my current project
 name_zh: "《Psychological Science》开放科学与透明"
-description_ar: "يُستخدم عند استيفاء متطلبات العلم المفتوح في Psychological Science. للإرسال في 1 يناير 2024 أو بعده تشترط المجلة البيانات والمواد المفتوحة (بإعفاءات تُدرس حالة بحالة)، وبيان الشفافية البحثية الموضوعة بين المقدمة والطرق، ومعرّفات دائمة للمحتوى المشترك، وتعامل حدود الشفافية وجودة التسجيل المسبق كعوامل في قرارات التحرير. يُعدّ الامتثال؛ ولا يعفي من المتطلبات."
 description_zh: "满足《Psychological Science》的开放科学要求：2024 年 1 月 1 日起投稿须开放数据与材料（可逐案申请豁免），在引言与方法之间放置研究透明声明，为共享内容使用持久标识符；透明性限制和预注册质量还会影响编辑决定。技能帮你组建合规材料，不替代政策豁免。"
 examples_zh:
   - "我准备投 Psychological Science，帮我写研究透明声明并规划数据和材料的开放方式"
   - "我的数据涉及隐私无法公开，怎么按《心理科学》的要求申请豁免并说明限制"
-examples_ar:
-  - "استخدم العلم المفتوح والشفافية في Psychological Science لهذه المهمة"
-  - "ساعدني في تطبيق العلم المفتوح والشفافية في Psychological Science على مشروعي الحالي"
 ---
 
 # Open Science & Transparency (psci-open-science-and-transparency)

@@ -1,6 +1,5 @@
 ---
 name: "recsys-workflow"
-name_ar: "سير عمل أبحاث RecSys"
 description: >-
   Use when planning an ACM RecSys project timeline from venue fit through abstract, full paper, the anonymous repository, rebuttal, decision, ACM camera-ready, registration, and presentation, with backward-planning offsets for an offline-evaluation recommender paper and per-track date awareness (Main, Reproducibility, Industry, Resource, R&P Notes).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - recsys
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use recsys workflow for this task
   - Help me apply recsys workflow to my current project
 name_zh: "ACM RecSys 项目流程"
-description_ar: "استخدمه عند التخطيط لجدول زمني لمشروع ACM RecSys من ملاءمة المكان مرورًا بالملخص والورقة الكاملة والمستودع المجهول والرد والقرار ونسخة ACM camera-ready والتسجيل والعرض، مع إزاحات للتخطيط العكسي لورقة توصية بتقييم دون اتصال ووعي بالتواريخ لكل مسار (Main وReproducibility وIndustry وResource وR&P Notes)."
 description_zh: "为 ACM RecSys 投稿做项目排期：从选会定位、摘要与全文、匿名仓库、作者答复、录用决定到 ACM 终稿、注册与报告，按截止日期倒推时间线，并区分 Main、Reproducibility、Industry、Resource、R&P Notes 各轨道的日期差异。"
 examples_zh:
   - "帮我把 RecSys 投稿从摘要到 camera-ready 按日期倒排一个时间表"
   - "RecSys 各轨道的截止日期不一样，我该按哪个时间线准备？"
-examples_ar:
-  - "استخدم سير عمل أبحاث RecSys لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل أبحاث RecSys على مشروعي الحالي"
 ---
 
 # RecSys Workflow

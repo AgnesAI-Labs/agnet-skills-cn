@@ -1,6 +1,5 @@
 ---
 name: huggingface-tokenizers
-name_ar: "Hugging Face Tokenizers"
 description: >-
   Fast tokenizers optimized for research and production. Rust-based
   implementation tokenizes 1GB in <20 seconds. Supports BPE, WordPiece, and
@@ -13,7 +12,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - tokenization
   - huggingface
@@ -25,15 +23,11 @@ examples:
   - Use huggingface tokenizers for this task
   - Help me apply huggingface tokenizers to my current project
 name_zh: "HuggingFace Tokenizers"
-description_ar: "مقطعات سريعة محسّنة للبحث والإنتاج. تنفيذ مبني على Rust يقطّع 1GB في أقل من 20 ثانية. يدعم خوارزميات BPE وWordPiece وUnigram. درّب مفردات مخصصة، وتتبع المحاذاة، وتعامل مع الحشو/القص. يتكامل بسلاسة مع transformers. استخدمه عندما تحتاج إلى تقطيع عالي الأداء أو تدريب مقطع مخصص."
 description_zh: >-
   HuggingFace Tokenizers 是高性能分词库，Rust 核心可在 20 秒内处理 1GB 文本，支持 BPE、WordPiece 和 Unigram，可训练自定义词表、追踪对齐并集成 transformers。
 examples_zh:
   - "用 HuggingFace Tokenizers 在自有语料上训练一个 BPE 分词器"
   - "批量编码文本并保留 token 到原文字符的对齐信息"
-examples_ar:
-  - "استخدم Hugging Face Tokenizers لهذه المهمة"
-  - "ساعدني في تطبيق Hugging Face Tokenizers على مشروعي الحالي"
 ---
 
 # HuggingFace Tokenizers - Fast Tokenization for NLP

@@ -1,6 +1,5 @@
 ---
 name: "jcf-literature-positioning"
-name_ar: "تحديد الموقع في الأدبيات — JCF"
 description: >-
   Use when positioning a manuscript within the corporate-finance literature for the Journal of Corporate Finance (JCF) — locating the paper in the right strand (capital structure, governance, payout, contracting, M&A, international) and stating the marginal contribution. It frames citations and gap statements; it does not draft full sections.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jcf
   - literature
@@ -18,14 +16,10 @@ examples:
   - Use jcf literature positioning for this task
   - Help me apply jcf literature positioning to my current project
 name_zh: "《Journal of Corporate Finance》文献定位"
-description_ar: "استخدمها عند تحديد موقع مخطوطة داخل أدبيات تمويل الشركات لـ Journal of Corporate Finance (JCF) — بوضع الورقة في الفرع الصحيح (هيكل رأس المال، الحوكمة، التوزيعات، التعاقد، الاندماج والاستحواذ، الدولية) وبيان المساهمة الحدية. تؤطّر الاستشهادات وبيانات الفجوة؛ ولا تصوغ أقسامًا كاملة."
 description_zh: "把稿件放进公司金融文献的合适分支（资本结构、公司治理、股利分配、契约、并购、国际公司金融等），说清边际贡献与文献缺口，用于打磨引用脉络和贡献陈述而非代写整节文献。"
 examples_zh:
   - "帮我判断这篇股利政策论文属于 Journal of Corporate Finance 的哪条文献线，并写出边际贡献句"
   - "JCF 的相关文献段落引得很杂，帮我重新定位到公司治理这条主线"
-examples_ar:
-  - "استخدم تحديد الموقع في الأدبيات — JCF لهذه المهمة"
-  - "ساعدني في تطبيق تحديد الموقع في الأدبيات — JCF على مشروعي الحالي"
 ---
 
 # Literature Positioning (jcf-literature-positioning)

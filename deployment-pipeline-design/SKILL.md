@@ -1,6 +1,5 @@
 ---
 name: deployment-pipeline-design
-name_ar: "تصميم خط أنابيب النشر"
 description: >-
   Design multi-stage CI/CD pipelines with approval gates, security checks, and
   deployment orchestration. Use this skill when designing zero-downtime
@@ -13,7 +12,6 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - deployment
   - pipeline
@@ -22,15 +20,11 @@ examples:
   - Use deployment pipeline design for this task
   - Help me apply deployment pipeline design to my current project
 name_zh: "部署流水线设计"
-description_ar: "صمّم خطوط CI/CD متعددة المراحل مع بوابات موافقة وفحوص أمنية وتنسيق للنشر. استخدم هذه المهارة عند تصميم خطوط نشر بلا توقف، أو تنفيذ استراتيجيات إطلاق كناري، أو إعداد مسارات ترقية متعددة البيئات، أو تنقيح بوابات نشر فاشلة في CI/CD."
 description_zh: >-
   设计带审批门禁、安全检查和多环境晋升流程的多阶段 CI/CD 流水线，覆盖零停机部署、金丝雀发布、蓝绿部署以及流水线门禁失败排查。
 examples_zh:
   - "帮我设计一条从测试到生产的 CI/CD 流水线，带审批和灰度发布。"
   - "我们的金丝雀发布一直没有晋升到 100%，帮我排查流水线配置。"
-examples_ar:
-  - "استخدم تصميم خط أنابيب النشر لهذه المهمة"
-  - "ساعدني في تطبيق تصميم خط أنابيب النشر على مشروعي الحالي"
 ---
 
 # Deployment Pipeline Design

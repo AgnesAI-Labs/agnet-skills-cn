@@ -1,6 +1,5 @@
 ---
 name: deploy-model
-name_ar: "نشر نماذج Azure OpenAI"
 description: >-
   Unified Azure OpenAI model deployment skill with intelligent intent-based
   routing. Handles quick preset deployments, fully customized deployments
@@ -17,7 +16,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - deploy
   - model
@@ -25,15 +23,11 @@ examples:
   - Use deploy model for this task
   - Help me apply deploy model to my current project
 name_zh: "Azure OpenAI 模型部署"
-description_ar: "مهارة موحّدة لنشر نماذج Azure OpenAI مع توجيه ذكي قائم على النية. تتولى عمليات النشر السريعة بالإعدادات المسبقة، والنشر المخصص بالكامل (الإصدار/SKU/السعة/سياسة RAI)، واكتشاف السعة عبر المناطق والمشاريع. استخدمها لـ: deploy model، deploy gpt، create deployment، model deployment، deploy openai model، set up model، provision model، find capacity، check model availability، where can I deploy، best region for model، capacity analysis. لا تستخدمها لـ: عرض عمليات النشر الحالية (استخدم أداة MCP foundry_models_deployments_list)، أو حذف عمليات النشر، أو إنشاء الوكلاء (استخدم agent/create)، أو إنشاء المشاريع (استخدم project/create)."
 description_zh: >-
   统一的 Azure OpenAI 模型部署技能，可根据意图路由到预设部署、自定义版本/SKU/容量/RAI 策略配置，以及跨区域和项目的容量查询。
 examples_zh:
   - "帮我在 East US 2 部署一个 gpt-4o 模型，先查一下还有多少可用容量。"
   - "我想自定义部署参数，帮我选个合适的区域并创建模型部署。"
-examples_ar:
-  - "استخدم نشر نماذج Azure OpenAI لهذه المهمة"
-  - "ساعدني في تطبيق نشر نماذج Azure OpenAI على مشروعي الحالي"
 ---
 
 # Deploy Model

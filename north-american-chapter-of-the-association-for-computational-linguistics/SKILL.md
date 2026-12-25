@@ -1,6 +1,5 @@
 ---
 name: "north-american-chapter-of-the-association-for-computational-linguistics"
-name_ar: "NAACL"
 description: >-
   Use when targeting Annual Conference of the North American Chapter of the Association for Computational Linguistics (NAACL) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for NLP regional flagship.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - north
   - american
@@ -21,14 +19,10 @@ examples:
   - Use north american chapter of the association for computational linguistics for this task
   - Help me apply north american chapter of the association for computational linguistics to my current project
 name_zh: "NAACL 会议匹配"
-description_ar: "استخدمه عند استهداف Annual Conference of the North American Chapter of the Association for Computational Linguistics (NAACL) أو تقرير ما إذا كانت مخطوطة علوم حاسوب تناسب هذه المنصة. يشفّر ملاءمة المؤتمر، والتأطير، ومعيار الأدلة، وفحوص دورة التقديم، وموقف الرد، ومخاطر الرفض المكتبي لمنصة NLP الإقليمية الرائدة."
 description_zh: "NLP 稿件投 NAACL 的会议评估：该会要求 ACL 级别的严谨度，又面向北美 ACL 社区与年会周期。技能分析会议契合度、贡献框定、证据门槛、投稿周期、审稿回复姿态，并提示 NLP 区域旗舰会议的桌拒风险。"
 examples_zh:
   - "我的 NLP 论文适合投 NAACL 还是 ACL 或 EMNLP？"
   - "按 NAACL 的评审标准，帮我看看证据和贡献框定还差什么"
-examples_ar:
-  - "استخدم NAACL لهذه المهمة"
-  - "ساعدني في تطبيق NAACL على مشروعي الحالي"
 ---
 
 # Annual Conference of the North American Chapter of the Association for Computational Linguistics (NAACL)

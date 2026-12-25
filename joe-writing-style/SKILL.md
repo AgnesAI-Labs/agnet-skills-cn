@@ -1,6 +1,5 @@
 ---
 name: "joe-writing-style"
-name_ar: "أسلوب الكتابة — JoE"
 description: >-
   Use to make a Journal of Econometrics (JoE) manuscript read in house style — a precise abstract under 250 words, a contribution-first introduction, legible theorem-and-proof exposition, and Elsevier elsarticle/[dataset] reference conventions. Late-stage polish; it does not invent results.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - joe
   - style
@@ -17,14 +15,10 @@ examples:
   - Use joe writing style for this task
   - Help me apply joe writing style to my current project
 name_zh: "《Journal of Econometrics》写作规范"
-description_ar: "استخدمها لجعل مخطوطة Journal of Econometrics (JoE) تُقرأ بأسلوب المجلة — ملخص دقيق تحت 250 كلمة، ومقدمة تقدّم المساهمة أولًا، وعرض واضح للمبرهنات والبراهين، واصطلاحات مراجع Elsevier elsarticle/[dataset]. صقل متأخر؛ ولا تختلق النتائج."
 description_zh: "让《Journal of Econometrics》（JoE）稿件符合刊物体例：250 词以内的精确摘要、贡献前置的引言、清楚的定理与证明铺陈，以及 Elsevier elsarticle 模板和 [dataset] 引用格式的收尾润色。"
 examples_zh:
   - "帮我把 JoE 稿件摘要压到 250 词以内并把方法贡献前置到第一段"
   - "我的定理证明写得太难懂，按 Journal of Econometrics 的写作习惯加一份证明路线图"
-examples_ar:
-  - "استخدم أسلوب الكتابة — JoE لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب الكتابة — JoE على مشروعي الحالي"
 ---
 
 # Writing Style (joe-writing-style)

@@ -1,6 +1,5 @@
 ---
 name: parameter-optimization
-name_ar: "تحسين المعاملات"
 description: >-
   Explore and optimize simulation parameters via design of experiments (DOE),
   sensitivity analysis, and optimizer selection — generate Latin Hypercube,
@@ -18,7 +17,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - parameter
   - optimization
@@ -26,15 +24,11 @@ examples:
   - Use parameter optimization for this task
   - Help me apply parameter optimization to my current project
 name_zh: "仿真参数优化"
-description_ar: "استكشف معاملات المحاكاة وحسّنها عبر تصميم التجارب (DOE) وتحليل الحساسية واختيار المحسّن — ولّد خطط عينات Latin Hypercube أو شبه عشوائية أو عامليّة، ورتّب تأثير المعاملات بدرجات الحساسية، واقترح تحسينًا بايزيًا أو CMA-ES أو طرقًا قائمة على التدرج بحسب البعد والميزانية، وملاءمة النماذج البديلة للتقييمات المكلفة. استخدمه عند معايرة خصائص المواد مقابل بيانات تجريبية، أو تخطيط مسح للمعاملات، أو تحديد كمّي لعدم اليقين، أو اختيار استراتيجية تحسين لمحاكاة بميزانية تقييم محدودة، حتى لو قال المستخدم فقط «أي المعاملات الأهم» أو «كيف أعاير نموذجي»."
 description_zh: >-
   通过实验设计（DOE）、敏感性分析和优化器选择来探索并优化仿真参数，生成拉丁超立方或因子采样方案，排序参数影响并推荐贝叶斯优化、CMA-ES 或梯度方法。
 examples_zh:
   - "帮我设计一组拉丁超立方采样，找出材料仿真里影响最大的参数"
   - "只有 50 次评估预算，帮我选择优化策略并拟合代理模型"
-examples_ar:
-  - "استخدم تحسين المعاملات لهذه المهمة"
-  - "ساعدني في تطبيق تحسين المعاملات على مشروعي الحالي"
 ---
 
 # Parameter Optimization

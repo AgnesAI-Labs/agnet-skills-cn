@@ -1,6 +1,5 @@
 ---
 name: testunit-skill
-name_ar: "اختبارات Test::Unit"
 description: >-
   Generates Test::Unit tests in Ruby. Classic xUnit-style testing with assert
   methods and test case classes. Use when user mentions "Test::Unit",
@@ -12,7 +11,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - testunit
   - skill
@@ -20,15 +18,11 @@ examples:
   - Use testunit skill for this task
   - Help me apply testunit skill to my current project
 name_zh: "Ruby TestUnit 测试"
-description_ar: "يولّد اختبارات Test::Unit بلغة Ruby. اختبار كلاسيكي بأسلوب xUnit مع دوال assert وفئات حالات الاختبار. يُستخدم عند ذكر المستخدم «Test::Unit» أو «assert_equal Ruby» أو «Ruby test-unit». يُفعَّل عند: «Test::Unit»، «Ruby test-unit»، «assert_equal Ruby» (وليس RSpec)."
 description_zh: >-
   生成 Ruby 的 Test::Unit 测试，采用经典 xUnit 风格的 assert 断言和测试用例类，涵盖夹具与测试组织，不适用于 RSpec。
 examples_zh:
   - "帮我用 Ruby 的 Test::Unit 给这个计算器类写测试，用 assert_equal 断言"
   - "把这个 RSpec 测试改写成 Test::Unit 风格"
-examples_ar:
-  - "استخدم اختبارات Test::Unit لهذه المهمة"
-  - "ساعدني في تطبيق اختبارات Test::Unit على مشروعي الحالي"
 ---
 
 # Test::Unit Ruby Skill

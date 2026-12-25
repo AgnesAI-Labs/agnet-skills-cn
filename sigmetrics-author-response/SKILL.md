@@ -1,6 +1,5 @@
 ---
 name: "sigmetrics-author-response"
-name_ar: "ردود المؤلفين لـ SIGMETRICS"
 description: >-
   Use when responding to ACM SIGMETRICS reviews, covering any initial rebuttal and — distinctively — the one-shot revision response letter that must map every item on the reviewers' required-changes list to a concrete change in the revised POMACS paper, resubmitted to a subsequent rolling deadline and re-reviewed once by the original reviewers under double-anonymity.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - sigmetrics
   - author
@@ -18,14 +16,10 @@ examples:
   - Use sigmetrics author response for this task
   - Help me apply sigmetrics author response to my current project
 name_zh: "ACM SIGMETRICS 审稿回复"
-description_ar: "يُستخدم عند الرد على مراجعات ACM SIGMETRICS، ويغطي أي رد أولي — وخطاب الرد بالمراجعة الواحدة المميز الذي يجب أن يربط كل بند في قائمة التغييرات المطلوبة من المراجعين بتغيير ملموس في ورقة POMACS المنقحة، المعاد تقديمها إلى موعد متجدد لاحق والمعاد مراجعتها مرة واحدة من المراجعين الأصليين في ظل التعمية المزدوجة."
 description_zh: "回应 ACM SIGMETRICS 审稿意见，涵盖初轮审稿回复以及特有的一次性修改回复信，把审稿人必改清单逐条映射到修订版 POMACS 论文的具体修改，并重投后续滚动截稿接受原审稿人复审。"
 examples_zh:
   - "SIGMETRICS 的 one-shot revision 回复信该怎么写到四页内？"
   - "帮我按审稿人必改清单逐条对应 POMACS 修订版的改动"
-examples_ar:
-  - "استخدم ردود المؤلفين لـ SIGMETRICS لهذه المهمة"
-  - "ساعدني في تطبيق ردود المؤلفين لـ SIGMETRICS على مشروعي الحالي"
 ---
 
 # SIGMETRICS Author Response

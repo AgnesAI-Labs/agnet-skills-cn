@@ -1,6 +1,5 @@
 ---
 name: "jue-workflow"
-name_ar: "سير العمل في مجلة الاقتصاد الحضري"
 description: >-
   Use when deciding which jue-* sub-skill to invoke next, or when sequencing manuscript work from topic through rebuttal for a Journal of Urban Economics (JUE) submission. Routes — it does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jue
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use jue workflow for this task
   - Help me apply jue workflow to my current project
 name_zh: "《Journal of Urban Economics》项目流程"
-description_ar: "استخدم هذه المهارة عند تحديد المهارة الفرعية jue-* التي ينبغي استدعاؤها تاليًا، أو عند ترتيب عمل المخطوطة من اختيار الموضوع حتى الرد على المحكّمين لتقديم إلى مجلة الاقتصاد الحضري (JUE). تقوم بالتوجيه ولا تحل محل المهارات المتخصصة."
 description_zh: "判断《Journal of Urban Economics》（JUE）稿件当前阶段应调用哪个 jue-* 子技能，并给从选题到审稿回复的流程顺序建议。只做路由指路，不代替各专项技能。"
 examples_zh:
   - "我的 JUE 稿子识别做完了，下一步该用哪个子技能"
   - "帮我推导投 JUE 从选题到回复信的完整工作顺序"
-examples_ar:
-  - "استخدم سير العمل في مجلة الاقتصاد الحضري لهذه المهمة"
-  - "ساعدني في تطبيق سير العمل في مجلة الاقتصاد الحضري على مشروعي الحالي"
 ---
 
 # JUE Workflow Router (jue-workflow)

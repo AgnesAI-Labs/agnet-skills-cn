@@ -1,6 +1,5 @@
 ---
 name: "mathfin-rebuttal"
-name_ar: "الرد على المحكّمين في التمويل الرياضي"
 description: >-
   Use when responding to a Mathematical Finance (Wiley) revise-and-resubmit — triages referee comments on theorem novelty, proof gaps, martingale and integrability conditions, assumption scope, counterexamples, exposition, numerical support, and financial-modelling relevance into a point-by-point letter plus aligned manuscript edits.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - mathfin
   - rebuttal
@@ -17,14 +15,10 @@ examples:
   - Use mathfin rebuttal for this task
   - Help me apply mathfin rebuttal to my current project
 name_zh: "《Mathematical Finance》审稿回复"
-description_ar: "استخدمه عند الرد على مراجعة وإعادة تقديم في Mathematical Finance (Wiley) — يفرز تعليقات المحكّمين حول جدة النظرية وفجوات البرهان وشروط المارتينغيل والتكامل ونطاق الافتراضات والأمثلة المضادة والعرض والدعم العددي وصلة النمذجة المالية إلى خطاب نقطة بنقطة وتعديلات منسقة على المخطوطة."
 description_zh: "回应数理金融期刊的修改再投意见，按定理新颖性、证明缺口、鞅与可积性条件、假设范围、反例、表达、数值支撑和金融建模相关性给审稿意见分类，并写成逐条回复信和配套修改。"
 examples_zh:
   - "Mathematical Finance 让我大修，帮我整理审稿意见并起草回复信"
   - "审稿人指出证明有缺口和假设不清，帮我列修改计划和逐点答复"
-examples_ar:
-  - "استخدم الرد على المحكّمين في التمويل الرياضي لهذه المهمة"
-  - "ساعدني في تطبيق الرد على المحكّمين في التمويل الرياضي على مشروعي الحالي"
 ---
 
 # R&R Rebuttal (mathfin-rebuttal)

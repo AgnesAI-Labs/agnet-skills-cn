@@ -1,6 +1,5 @@
 ---
 name: "journal-of-the-american-musicological-society"
-name_ar: "مجلة الجمعية الأمريكية لعلم الموسيقى"
 description: >-
   Use when targeting the Journal of the American Musicological Society or deciding whether a historical-musicology manuscript fits this venue. Encodes the journal's fit, its argument and music-analytic evidence bar, archival/critical and notational expectations, house style and review norms, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - american
@@ -19,14 +17,10 @@ examples:
   - Use journal of the american musicological society for this task
   - Help me apply journal of the american musicological society to my current project
 name_zh: "《Journal of the American Musicological Society》期刊匹配"
-description_ar: "استخدم هذه المهارة عند استهداف مجلة الجمعية الأمريكية لعلم الموسيقى أو عند تقييم مدى ملاءمة مخطوطة في علم الموسيقى التاريخي لهذه الجهة. توضح مدى ملاءمة المجلة، ومعيار الحجة والأدلة التحليلية الموسيقية، وتوقعات العمل الأرشيفي/النقدي والتدوين، وأسلوب المجلة وأعراف المراجعة، وإعادة التحقق الرسمي من التقديم، واستدلالات الرفض المكتبي."
 description_zh: "判断历史音乐学稿件是否适合 Journal of the American Musicological Society，要求原创论点让音乐本身成为焦点，结合档案、文献与记谱证据并超越单一曲目，帮助把握论证标准、体例与审稿要求。"
 examples_zh:
   - "这篇巴赫手稿的档案研究适合投 Journal of the American Musicological Society 吗？"
   - "按美国音乐学学会期刊的要求检查记谱证据和体例"
-examples_ar:
-  - "استخدم مجلة الجمعية الأمريكية لعلم الموسيقى لهذه المهمة"
-  - "ساعدني في تطبيق مجلة الجمعية الأمريكية لعلم الموسيقى على مشروعي الحالي"
 ---
 
 # Journal of the American Musicological Society (journal-of-the-american-musicological-society)

@@ -1,6 +1,5 @@
 ---
 name: "geometry-and-topology"
-name_ar: "مجلة Geometry & Topology"
 description: >-
   Use when targeting Geometry & Topology (Geom. Topol.) or deciding whether a geometry or topology manuscript fits this top-tier MSP journal. Encodes the journal's fit, framing, proof-and-rigor bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - geometry
   - topology
@@ -17,14 +15,10 @@ examples:
   - Use geometry and topology for this task
   - Help me apply geometry and topology to my current project
 name_zh: "《Geometry & Topology》期刊匹配"
-description_ar: "يُستخدم عند الاستهداف في Geometry & Topology (Geom. Topol.) أو عند تقرير ما إذا كانت مخطوطة هندسية أو طوبولوجية تناسب هذه المجلة من الفئة الأولى لدى MSP. يضمّن ملاءمة المجلة وتأطيرها ومعيار البرهان والصرامة وأسلوبها الداخلي وإعادة فحص التقديم الرسمي واستدلالات الرفض المكتبي."
 description_zh: "Geometry & Topology 的投稿契合评估：面向 MSP 的这本顶级期刊，考察微分、代数、辛几何、几何拓扑、低维拓扑、几何群论与规范场论等方向的深度、原创性和证明严谨性。"
 examples_zh:
   - "我的低维拓扑论文适合投 Geometry & Topology 吗？"
   - "对照 Geometry & Topology 的标准检查稿件的深度和证明完整度"
-examples_ar:
-  - "استخدم مجلة Geometry & Topology لهذه المهمة"
-  - "ساعدني في تطبيق مجلة Geometry & Topology على مشروعي الحالي"
 ---
 
 # Geometry & Topology (geometry-and-topology)

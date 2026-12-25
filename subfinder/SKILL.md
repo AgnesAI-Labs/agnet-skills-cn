@@ -1,6 +1,5 @@
 ---
 name: subfinder
-name_ar: "أداة subfinder"
 description: >-
   Discover subdomains of a target domain using passive and active enumeration
   techniques. Use when tasks involve subdomain enumeration, attack surface
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - subdomain
   - reconnaissance
@@ -25,15 +23,11 @@ examples:
   - Use subfinder for this task
   - Help me apply subfinder to my current project
 name_zh: "Subfinder 子域名枚举"
-description_ar: "اكتشف النطاقات الفرعية لنطاق هدف باستخدام تقنيات تعداد سلبية ونشطة. استخدمه عندما تتضمن المهام تعداد النطاقات الفرعية، أو رسم سطح الهجوم، أو الاستطلاع DNS، أو إيجاد خدمات مخفية، أو تحديد نطاقات فرعية منسية، أو توسيع نطاق تقييم أمني. يستخدم Subfinder مصادر سلبية (سجلات شفافية الشهادات، ومجموعات بيانات DNS، ومحركات البحث) لإيجاد النطاقات الفرعية دون لمس الهدف مباشرة."
 description_zh: >-
   通过证书透明度日志、DNS 数据集和搜索引擎等被动来源枚举目标域名的子域名，也可结合主动探测，适合攻击面测绘与 DNS 侦察。
 examples_zh:
   - "用 subfinder 枚举 example.com 的子域名并去重输出"
   - "帮我配置 subfinder 的 API Key 以获取更多子域名结果"
-examples_ar:
-  - "استخدم أداة subfinder لهذه المهمة"
-  - "ساعدني في تطبيق أداة subfinder على مشروعي الحالي"
 ---
 
 # Subfinder

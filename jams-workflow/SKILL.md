@@ -1,6 +1,5 @@
 ---
 name: "jams-workflow"
-name_ar: "سير عمل JAMS"
 description: >-
   Use when deciding which jams-* sub-skill to invoke next, or when sequencing manuscript work from question to rebuttal for a Journal of the Academy of Marketing Science (JAMS) submission. Routes — it does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jams
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use jams workflow for this task
   - Help me apply jams workflow to my current project
 name_zh: "《Journal of the Academy of Marketing Science》项目流程"
-description_ar: "يُستخدم عند تقرير أي مهارة فرعية jams-* تستدعى تاليًا، أو عند تسلسل عمل المخطوطة من السؤال حتى الرد على المراجعين لتقديم إلى Journal of the Academy of Marketing Science (JAMS). يوجه — ولا يحل محل — المهارات المتخصصة."
 description_zh: "作为《Journal of the Academy of Marketing Science》（JAMS）稿件的分流技能，判断当前阶段该调用哪个 jams 专项技能，并安排从研究问题到审稿回复的推进顺序。"
 examples_zh:
   - "我在写 JAMS 稿件，帮我按当前阶段列出该用哪个 jams 子技能"
   - "帮我把 JAMS 论文从选题、理论构建到投稿和回复的流程排一下"
-examples_ar:
-  - "استخدم سير عمل JAMS لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل JAMS على مشروعي الحالي"
 ---
 
 # JAMS Workflow Router (jams-workflow)

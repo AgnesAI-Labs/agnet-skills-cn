@@ -1,6 +1,5 @@
 ---
 name: "tar-literature-positioning"
-name_ar: "تحديد موقع الأدبيات في TAR"
 description: >-
   Use when the front end of a The Accounting Review (TAR) manuscript reads as gap-spotting or an incremental database extension — positioning the paper inside a live accounting conversation against the closest TAR/JAR/JAE/CAR work. Positions the contribution; it does not derive the mechanism (tar-theory-development) or write the contribution paragraph (tar-contribution-framing).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - tar
   - literature
@@ -18,14 +16,10 @@ examples:
   - Use tar literature positioning for this task
   - Help me apply tar literature positioning to my current project
 name_zh: "《The Accounting Review》文献定位"
-description_ar: "استخدمه عندما تُقرأ المقدمة في مخطوطة The Accounting Review (TAR) كاكتشاف فجوة أو توسعة تدريجية لقاعدة بيانات — تحديد موقع الورقة داخل محادثة محاسبية حيّة مقابل أقرب أعمال TAR/JAR/JAE/CAR. يحدّد موقع المساهمة؛ ولا يشتق الآلية (tar-theory-development) أو يكتب فقرة المساهمة (tar-contribution-framing)."
 description_zh: "把《The Accounting Review》（TAR）稿件的前言从找空白或扩展数据库的增量叙事，改写为参与会计学活跃对话的定位，针对最接近的 TAR、JAR、JAE、CAR 研究说明本文的新问题与推进，避免“换个更大样本重做”。"
 examples_zh:
   - "我的引言只说没人研究过 X，帮我把 TAR 稿件的文献定位改成加入一场学术争论"
   - "审稿人说这篇像 Smith (2015) 换了个更大样本，帮我重新定位与最近会计文献的差异"
-examples_ar:
-  - "استخدم تحديد موقع الأدبيات في TAR لهذه المهمة"
-  - "ساعدني في تطبيق تحديد موقع الأدبيات في TAR على مشروعي الحالي"
 ---
 
 # Literature Positioning (tar-literature-positioning)

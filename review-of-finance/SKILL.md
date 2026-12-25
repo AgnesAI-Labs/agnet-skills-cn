@@ -1,6 +1,5 @@
 ---
 name: "review-of-finance"
-name_ar: "Review of Finance"
 description: >-
   Use when targeting Review of Finance or deciding whether a finance manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - review
   - finance
@@ -17,14 +15,10 @@ examples:
   - Use review of finance for this task
   - Help me apply review of finance to my current project
 name_zh: "《Review of Finance》期刊匹配"
-description_ar: "يُستخدم عند الاستهداف في Review of Finance أو تقرير ما إذا كانت مخطوطة مالية تناسب هذا المنبر. يشفّر ملاءمة المجلة والتأطير ومعيار المنهج والأدلة والأسلوب الداخلي وإعادة التحقق الرسمي من الإرسال واستدلالات الرفض المكتبي."
 description_zh: "判断金融学稿件是否契合《Review of Finance》（RoF，欧洲金融协会旗舰刊）：覆盖资产定价、公司金融、银行与市场微观结构，偏好略窄于金融前三刊但同样扎实的研究。"
 examples_zh:
   - "这篇公司金融论文适合投 Review of Finance 吗？"
   - "帮我对照 RoF 的定位评估稿件，看看相对于金融前三刊差在哪"
-examples_ar:
-  - "استخدم Review of Finance لهذه المهمة"
-  - "ساعدني في تطبيق Review of Finance على مشروعي الحالي"
 ---
 
 # Review of Finance (review-of-finance)

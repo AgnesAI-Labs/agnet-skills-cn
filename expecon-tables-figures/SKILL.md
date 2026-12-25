@@ -1,6 +1,5 @@
 ---
 name: "expecon-tables-figures"
-name_ar: "جداول وأشكال ExpEcon"
 description: >-
   Use when an Experimental Economics (ExpEcon) manuscript's exhibits must make the treatment contrast and its uncertainty visible at a glance. Builds design-carrying tables and figures; it does not run analysis or draft prose.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - expecon
   - tables
@@ -18,14 +16,10 @@ examples:
   - Use expecon tables figures for this task
   - Help me apply expecon tables figures to my current project
 name_zh: "《Experimental Economics》图表制作"
-description_ar: "يُستخدم عندما يجب أن تجعل معروضات مخطوطة Experimental Economics (ExpEcon) تباين المعالجة وعدم يقينه مرئيين بنظرة واحدة. يبني جداول وأشكالًا تحمل التصميم؛ ولا يشغّل التحليل ولا يصوغ النثر."
 description_zh: "设计 ExpEcon 的图表，让处理对照及其不确定性一眼可见：主图直接呈现各处理组均值与分布、时间或轮次动态、正确的误差棒与推断层级。"
 examples_zh:
   - "我的主图看不出处理效应，帮我重新设计实验经济学的结果图"
   - "实验图表上误差棒和推断层级该怎么标才规范？"
-examples_ar:
-  - "استخدم جداول وأشكال ExpEcon لهذه المهمة"
-  - "ساعدني في تطبيق جداول وأشكال ExpEcon على مشروعي الحالي"
 ---
 
 # Tables and Figures (expecon-tables-figures)

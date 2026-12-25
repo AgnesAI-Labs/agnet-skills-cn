@@ -1,6 +1,5 @@
 ---
 name: "acl-writing-style"
-name_ar: "أسلوب الكتابة ACL"
 description: >-
   Use when revising an ACL paper for computational-linguistics house style, covering task-first framing, linguistic examples tied to quantitative error analysis, scoping language claims to tested languages, LLM-era claim discipline, anonymous self-reference, Limitations prose, and compressing into the 8-page or 4-page ACL format.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - acl
   - style
@@ -17,14 +15,10 @@ examples:
   - Use acl writing style for this task
   - Help me apply acl writing style to my current project
 name_zh: "ACL 写作规范"
-description_ar: "يُستخدم عند مراجعة ورقة ACL لتوافق أسلوب اللسانيات الحاسوبية الداخلي، ويغطي التأطير الذي يبدأ بالمهمة، والأمثلة اللغوية المرتبطة بتحليل الأخطاء الكمي، وتقييد الادعاءات اللغوية على اللغات المختبرة، وانضباط الادعاءات في عصر LLM، والإشارة الذاتية المجهولة، ونثر القيود، والضغط في صيغة ACL من 8 صفحات أو 4 صفحات."
 description_zh: "按计算语言学写作习惯修改 ACL 论文：以任务为先导框架、用贴合定量错误分析的语言学例子说明问题、把语言结论限定在实测语种范围内、注意 LLM 时代的表述纪律、匿名自引与 Limitations 写法，并压缩到 8 页或 4 页 ACL 格式。"
 examples_zh:
   - "帮我重写 ACL 论文的引言，把任务和语言现象放在最前面"
   - "这篇 ACL 稿件要压到 8 页，帮我精简同时保留语言例子和 Limitations"
-examples_ar:
-  - "استخدم أسلوب الكتابة ACL لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب الكتابة ACL على مشروعي الحالي"
 ---
 
 # ACL Writing Style

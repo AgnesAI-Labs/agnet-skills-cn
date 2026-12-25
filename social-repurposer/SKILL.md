@@ -1,6 +1,5 @@
 ---
 name: social-repurposer
-name_ar: "إعادة توظيف المحتوى للتواصل الاجتماعي"
 description: >-
   Convert content between platforms (blog to Twitter thread, article to LinkedIn
   post, etc.). Optimize for each platform's format, tone, and best practices.
@@ -11,7 +10,6 @@ license: MIT
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 tags:
   - social
   - repurposer
@@ -19,15 +17,11 @@ examples:
   - Use social repurposer for this task
   - Help me apply social repurposer to my current project
 name_zh: "社媒内容改写"
-description_ar: "حوّل المحتوى بين المنصات (مدونة إلى خيط Twitter، مقال إلى منشور LinkedIn، إلخ). حسّنه وفق صيغة كل منصة ونبرتها وأفضل ممارساتها. استخدمه عندما يريد المستخدم تكييف محتوى لمنصات تواصل اجتماعي مختلفة."
 description_zh: >-
   将博客、文章等内容改写为适配各平台的版本，如 Twitter/X 推文串、LinkedIn 帖子、Instagram 配文和 TikTok 脚本，并按平台优化格式、语气和标签。
 examples_zh:
   - "把这篇博客文章改写成一条 10 段的 Twitter/X 推文串"
   - "把这篇文章改写成 LinkedIn 帖子，并给出合适的标签"
-examples_ar:
-  - "استخدم إعادة توظيف المحتوى للتواصل الاجتماعي لهذه المهمة"
-  - "ساعدني في تطبيق إعادة توظيف المحتوى للتواصل الاجتماعي على مشروعي الحالي"
 ---
 
 # Social Media Content Repurposer

@@ -1,6 +1,5 @@
 ---
 name: "jeea-literature-positioning"
-name_ar: "تحديد الموقع في الأدبيات — JEEA"
 description: >-
   Use when the contribution of a Journal of the European Economic Association (JEEA) manuscript relative to the frontier is fuzzy, oversold, or undersold. Stakes the marginal contribution for a general-interest readership; it does not fix identification, the model, or prose.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jeea
   - literature
@@ -18,14 +16,10 @@ examples:
   - Use jeea literature positioning for this task
   - Help me apply jeea literature positioning to my current project
 name_zh: "《Journal of the European Economic Association》文献定位"
-description_ar: "استخدمها عندما تكون مساهمة مخطوطة Journal of the European Economic Association (JEEA) نسبيًا إلى الحدود المعرفية غامضة أو مبالغًا فيها أو مبخوسة. تثبت المساهمة الحدية لجمهور الاهتمام العام؛ ولا تصلح التحديد أو النموذج أو النص."
 description_zh: "理清《Journal of the European Economic Association》稿件相对于学术前沿的边际贡献，明确点出最接近的两三篇文献，并用一句话说明本文新在哪里，避免贡献对非本领域编辑显得模糊或言过其实。"
 examples_zh:
   - "我的引言写了首次研究，但可能站不住脚，帮我按 JEEA 要求重做文献定位"
   - "帮我给 JEEA 稿件写贡献段，说清和最接近几篇论文的区别"
-examples_ar:
-  - "استخدم تحديد الموقع في الأدبيات — JEEA لهذه المهمة"
-  - "ساعدني في تطبيق تحديد الموقع في الأدبيات — JEEA على مشروعي الحالي"
 ---
 
 # Literature Positioning (jeea-literature-positioning)

@@ -1,6 +1,5 @@
 ---
 name: optimizing-attention-flash
-name_ar: "تحسين الانتباه بـ Flash Attention"
 description: >-
   Optimizes transformer attention with Flash Attention for 2-4x speedup and
   10-20x memory reduction. Use when training/running transformers with long
@@ -13,7 +12,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - optimization
   - flash attention
@@ -25,15 +23,11 @@ examples:
   - Use optimizing attention flash for this task
   - Help me apply optimizing attention flash to my current project
 name_zh: "Flash Attention 注意力优化"
-description_ar: "يحسّن انتباه المحوّلات (transformer attention) باستخدام Flash Attention لتحقيق تسريع 2-4x وتقليل الذاكرة 10-20x. يُستخدم عند تدريب أو تشغيل المحوّلات بتسلسلات طويلة (>512 رمز)، أو عند مواجهة مشكلات ذاكرة GPU في الانتباه، أو الحاجة إلى استدلال أسرع. يدعم PyTorch SDPA الأصلي ومكتبة flash-attn وH100 FP8 وانتباه النافذة المنزلقة."
 description_zh: >-
   用 Flash Attention 优化 Transformer 注意力计算，实现 2 到 4 倍加速和 10 到 20 倍显存降低，支持 PyTorch 原生 SDPA、flash-attn 库、H100 FP8 和滑动窗口注意力，适合长序列训练和推理。
 examples_zh:
   - "我的模型序列长度 4K，注意力层显存爆了，怎么启用 Flash Attention"
   - "帮我把现有 PyTorch 模型的注意力换成 flash-attn 并验证精度一致"
-examples_ar:
-  - "استخدم تحسين الانتباه بـ Flash Attention لهذه المهمة"
-  - "ساعدني في تطبيق تحسين الانتباه بـ Flash Attention على مشروعي الحالي"
 ---
 
 # Flash Attention - Fast Memory-Efficient Attention

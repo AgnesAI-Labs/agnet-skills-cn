@@ -1,6 +1,5 @@
 ---
 name: "telnyx-whatsapp-curl"
-name_ar: "WhatsApp — REST API (curl)"
 description: >-
   Send WhatsApp messages, manage templates, WABAs, and phone numbers via the Telnyx WhatsApp Business API.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - whatsapp
@@ -18,14 +16,10 @@ examples:
   - Use telnyx whatsapp curl for this task
   - Help me apply telnyx whatsapp curl to my current project
 name_zh: "Telnyx WhatsApp 消息（cURL）"
-description_ar: "أرسل رسائل WhatsApp، وأدِر القوالب وWABAs وأرقام الهاتف عبر Telnyx WhatsApp Business API."
 description_zh: "通过 curl 调用 Telnyx WhatsApp Business API，发送 WhatsApp 消息并管理消息模板、WABA 账号和 WhatsApp 电话号码，接口位于 /v2/messages/whatsapp。"
 examples_zh:
   - "用 curl 通过 Telnyx 发送一条 WhatsApp 文本消息"
   - "怎么用 curl 提交一个 WhatsApp 消息模板审批"
-examples_ar:
-  - "استخدم WhatsApp — REST API (curl) لهذه المهمة"
-  - "ساعدني في تطبيق WhatsApp — REST API (curl) على مشروعي الحالي"
 ---
 
 # Telnyx WhatsApp Business API - curl

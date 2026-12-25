@@ -1,6 +1,5 @@
 ---
 name: "facct-review-process"
-name_ar: "عملية مراجعة FAccT"
 description: >-
   Use when reasoning about how an ACM FAccT submission is evaluated — mutually-anonymous review by a mixed CS+law+social-science pool matched via author-selected focus areas, Area Chairs and Senior Area Chairs, the Accept/Revise/Reject decision with a combined revision-plus-rebuttal round, and how FAccT's interdisciplinary process differs from a pure-ML conference's single-shot rebuttal.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - facct
   - review
@@ -18,14 +16,10 @@ examples:
   - Use facct review process for this task
   - Help me apply facct review process to my current project
 name_zh: "FAccT 审稿流程"
-description_ar: "استخدم عند تحليل كيفية تقييم أوراق ACM FAccT — مراجعة مجهولة متبادلة من قبل لجنة مختلطة من علوم الحاسوب والقانون والعلوم الاجتماعية تُطابَق عبر مجالات التركيز التي يختارها المؤلف، ورؤساء المجالات وكبار رؤساء المجالات، وقرار القبول/التعديل/الرفض مع جولة موحدة للتعديل والرد، وكيف تختلف العملية متعددة التخصصات في FAccT عن جولة الرد الواحدة في مؤتمر مخصص للتعلم الآلي."
 description_zh: "理解 FAccT 的评审机制：由作者选择焦点领域匹配的跨学科评审池、相互匿名评审、领域主席与高级领域主席、Accept/Revise/Reject 决定及合并修改与回复的 Revise 轮次，区别于纯机器学习会议的答复方式。"
 examples_zh:
   - "FAccT 的 Revise 是软拒还是真有机会？评审流程怎么走？"
   - "FAccT 跨学科评审池怎么匹配，我该选哪些焦点领域？"
-examples_ar:
-  - "استخدم عملية مراجعة FAccT لهذه المهمة"
-  - "ساعدني في تطبيق عملية مراجعة FAccT على مشروعي الحالي"
 ---
 
 # FAccT Review Process

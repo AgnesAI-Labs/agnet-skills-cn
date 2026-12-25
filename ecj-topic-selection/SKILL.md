@@ -1,6 +1,5 @@
 ---
 name: "ecj-topic-selection"
-name_ar: "اختيار موضوع EJ"
 description: >-
   Use when scoping or framing a research question for a The Economic Journal (EJ) manuscript and you need to test whether it is "EJ-shaped" — a substantial contribution of broad interest to economists at large, full-length or short-paper. Diagnoses fit and frames the contribution; it does not design the empirics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ecj
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use ecj topic selection for this task
   - Help me apply ecj topic selection to my current project
 name_zh: "《The Economic Journal》选题定位"
-description_ar: "استخدمها عند تحديد نطاق سؤال بحثي أو تأطيره لمخطوطة The Economic Journal (EJ) وتحتاج إلى اختبار ما إذا كان «بشكل EJ» — إسهام جوهري واسع الاهتمام لعلماء الاقتصاد عمومًا، طويل أو قصير. تشخّص الملاءمة وتؤطّر الإسهام؛ ولا تصمّم التجارب."
 description_zh: "评估研究问题是否具有 The Economic Journal 所需的广泛经济学兴趣和实质贡献，区分全文与短文（AER:Insights 风格）路径，诊断选题与期刊的契合度并提炼贡献表述。"
 examples_zh:
   - "我这篇论文的主题够不够 The Economic Journal 要求的广泛兴趣，还是更适合投领域期刊？"
   - "帮我判断这个题目该写成 The Economic Journal 的全文还是短文，并把贡献点讲清楚"
-examples_ar:
-  - "استخدم اختيار موضوع EJ لهذه المهمة"
-  - "ساعدني في تطبيق اختيار موضوع EJ على مشروعي الحالي"
 ---
 
 # Topic Selection & Fit (ecj-topic-selection)

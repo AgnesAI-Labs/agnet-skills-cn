@@ -1,6 +1,5 @@
 ---
 name: "revacc-contribution-framing"
-name_ar: "RAST — تأطير المساهمة"
 description: >-
   Use when results exist but the "so what for accounting" is thin for a Review of Accounting Studies (RAST) manuscript — turning estimates or propositions into one sharp, defensible accounting contribution. Sharpens the claim; it does not position against the literature (revacc-literature-positioning) or polish the prose (revacc-writing-style).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - revacc
   - contribution
@@ -18,14 +16,10 @@ examples:
   - Use revacc contribution framing for this task
   - Help me apply revacc contribution framing to my current project
 name_zh: "《Review of Accounting Studies》贡献凝练"
-description_ar: "يُستخدم عندما تكون النتائج موجودة لكن «ما يعنيه ذلك للمحاسبة» ضعيف في مخطوطة Review of Accounting Studies (RAST) — تحويل التقديرات أو الافتراضات إلى مساهمة محاسبية واحدة حادة وقابلة للدفاع. يشحذ الادعاء؛ ولا يموضعه مقابل الأدبيات (revacc-literature-positioning) ولا يصقل النص (revacc-writing-style)."
 description_zh: "帮《Review of Accounting Studies》（RAST）稿件说清对会计学的意义：把估计结果或命题凝练成一句明确可辩护的贡献，说明涉及的信息披露、准则制定、投资者、审计师或理论含义。只打磨贡献主张，文献定位和文字润色另有专门技能。"
 examples_zh:
   - "审稿人问我的 RAST 论文对会计学到底有什么启示，帮我重写贡献句"
   - "我的分析模型证了命题但说不出会计含义，帮我提炼成一句话贡献"
-examples_ar:
-  - "استخدم RAST — تأطير المساهمة لهذه المهمة"
-  - "ساعدني في تطبيق RAST — تأطير المساهمة على مشروعي الحالي"
 ---
 
 # Contribution Framing (revacc-contribution-framing)

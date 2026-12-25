@@ -1,6 +1,5 @@
 ---
 name: "edbt-submission"
-name_ar: "تقديم EDBT"
 description: >-
   Use when auditing an EDBT research-track submission for Microsoft CMT readiness, covering the cycle choice, the paper shape (Regular / Experiments-&-Analysis / Vision), the OpenProceedings/host LaTeX template and per-shape page budget, the 12-month resubmission ban, reproducibility items, and desk-reject triage before the cycle deadline.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - edbt
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use edbt submission for this task
   - Help me apply edbt submission to my current project
 name_zh: "EDBT 投稿检查"
-description_ar: "استخدمها عند تدقيق تقديم مسار البحث في EDBT من أجل جاهزية Microsoft CMT، بما يغطي اختيار الدورة، وشكل الورقة (Regular / Experiments-&-Analysis / Vision)، وقالب LaTeX الخاص بـ OpenProceedings/الجهة وميزانية الصفحات لكل شكل، وحظر إعادة التقديم 12 شهرًا، وبنود قابلية التكرار، وفرز الرفض المكتبي قبل موعد الدورة."
 description_zh: "在周期截稿前审查 EDBT 研究轨道投稿的 Microsoft CMT 就绪度：轮次选择、Regular / Experiments & Analysis / Vision 稿件形态、OpenProceedings 模板与各形态页数上限、12 个月重投禁令、可复现条目和桌拒风险。"
 examples_zh:
   - "准备投 EDBT 下一个轮次，帮我按 Regular 和 Experiments & Analysis 的页数预算检查稿件"
   - "EDBT 投稿前帮我做一遍 CMT 检查，看有没有触发桌拒或重投禁令的问题"
-examples_ar:
-  - "استخدم تقديم EDBT لهذه المهمة"
-  - "ساعدني في تطبيق تقديم EDBT على مشروعي الحالي"
 ---
 
 # EDBT Submission

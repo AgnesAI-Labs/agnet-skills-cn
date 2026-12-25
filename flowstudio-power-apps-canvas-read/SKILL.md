@@ -1,23 +1,17 @@
 ---
 name: flowstudio-power-apps-canvas-read
-name_ar: "فحص تطبيقات Power Apps"
 name_zh: "Power Apps 画布诊断"
-description_ar: "فحص وتدقيق وتشخيص تطبيقات Power Apps اللوحية عبر FlowStudio MCP: أشجار عناصر التحكم والصيغ ومصادر البيانات وأعمدتها وفحوص الصيغ ودرجة الجودة وفروق الإصدارات وما يحتويه التطبيق المنشور فعلًا. حمّل هذه المهارة عند الطلب لـ: العثور على الصيغة أو عنصر التحكم وراء سلوك ما، فحص الصيغ بحثًا عن أخطاء، سرد مصادر البيانات والأعمدة، تقييم جودة التطبيق، مقارنة الإصدارات، معرفة متى انكسر شيء، أو تأكيد ما يشغّله المستخدمون. يتطلب اشتراك FlowStudio MCP؛ انظر https://mcp.flowstudio.app"
 description: "Inspect, audit and diagnose Power Apps canvas apps through FlowStudio MCP: control trees, formulas, data sources and their columns, formula checks, a quality score, version diffs, and what the published app actually contains. Load this skill when asked to: find the formula or control behind a behavior, check formulas for errors, list data sources and columns, score an app's quality, compare versions, find when something broke, or confirm what users are running. Requires a FlowStudio MCP subscription; see https://mcp.flowstudio.app"
 description_zh: "通过 FlowStudio MCP 只读地检查、审计和诊断 Power Apps 画布应用：控件树、公式、数据源与列、公式检查、质量评分、版本 diff 以及线上应用实际内容。要定位行为背后的公式或比对版本时使用。需要订阅。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 examples:
   - "Find the formula behind this button behavior"
   - "Score the quality of this canvas app"
 examples_zh:
   - "找一下这个按钮行为背后的公式"
   - "给这个画布应用打个质量分"
-examples_ar:
-  - "اعثر على الصيغة وراء سلوك هذا الزر"
-  - "قيّم جودة تطبيق اللوحة هذا"
 author: GitHub
 version: 1.0.0
 tags:

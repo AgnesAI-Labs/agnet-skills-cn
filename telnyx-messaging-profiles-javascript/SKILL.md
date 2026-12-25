@@ -1,6 +1,5 @@
 ---
 name: "telnyx-messaging-profiles-javascript"
-name_ar: "ملفات تعريف المراسلة — JavaScript SDK"
 description: >-
   Create and manage messaging profiles with number pools, sticky sender, and geomatch features. Configure short codes for high-volume messaging. This skill provides JavaScript SDK examples.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - messaging
@@ -19,14 +17,10 @@ examples:
   - Use telnyx messaging profiles javascript for this task
   - Help me apply telnyx messaging profiles javascript to my current project
 name_zh: "Telnyx 消息配置文件（JavaScript）"
-description_ar: "أنشئ وأدِر ملفات تعريف المراسلة بمجموعات أرقام، ومرسل ثابت (sticky sender)، وميزات geomatch. هيّئ الرموز القصيرة للمراسلة عالية الحجم. توفّر هذه المهارة أمثلة JavaScript SDK."
 description_zh: "使用 Telnyx JavaScript SDK 创建和管理消息配置文件，配置号码池、粘性发送（sticky sender）、地理位置匹配（geomatch）和短代码，含客户端初始化、API Key 配置与错误处理。"
 examples_zh:
   - "用 JavaScript SDK 新建一个消息配置文件，配置号码池、粘性发送和地理位置匹配"
   - "用 JavaScript SDK，给高量短信活动配置带短代码的 messaging profile 并绑定号码"
-examples_ar:
-  - "استخدم ملفات تعريف المراسلة — JavaScript SDK لهذه المهمة"
-  - "ساعدني في تطبيق ملفات تعريف المراسلة — JavaScript SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

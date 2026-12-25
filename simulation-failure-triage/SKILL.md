@@ -1,6 +1,5 @@
 ---
 name: simulation-failure-triage
-name_ar: "فرز أعطال المحاكاة"
 description: >-
   First-response triage for cross-code (LAMMPS/VASP/QE/MOOSE) simulation
   failures: classifies the failure signature (nonconvergence, NaN/Inf, exploding
@@ -17,7 +16,6 @@ license: Apache-2.0
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - simulation
   - failure
@@ -26,15 +24,11 @@ examples:
   - Use simulation failure triage for this task
   - Help me apply simulation failure triage to my current project
 name_zh: "仿真失败应急分诊"
-description_ar: "استجابة أولى لفرز أعطال المحاكاة عبر الأكواد (LAMMPS/VASP/QE/MOOSE): يصنف بصمة الفشل (عدم التقارب، NaN/Inf، طاقة متفجرة، خطوة زمنية غير مستقرة، انفجار الضغط، إمكانات/شبه إمكانات مفقودة، استنفاد الذاكرة، انهيار العملية/segfault، مخرجات تالفة، تشغيلات غير مكتملة) ويقترح سلّم إعادة محاولة آمن بتغيير واحد في كل مرة مع شروط توقف صريحة، مع إعطاء الأولوية للحفاظ على الأدلة. يُستخدم كاستجابة أولى فورية لتشغيل فاشل أو مشبوه. للتحقق العميق لكل مرحلة، وفحوص الحفاظ/الحدود الفيزيائية، وتحليل «هل أثق بهذه النتائج»، راجع مهارة simulation-validator."
 description_zh: >-
   针对 LAMMPS、VASP、QE、MOOSE 等计算仿真失败的首次分诊，识别不收敛、NaN/Inf、能量发散、时间步不稳定、内存耗尽、段错误等故障特征，并给出安全的一次一变更重试阶梯和停止条件。
 examples_zh:
   - "我的 VASP 计算突然报 NaN，帮我分析失败原因和下一步重试方案"
   - "LAMMPS 跑着跑着就内存耗尽了，先保留证据并做故障分诊"
-examples_ar:
-  - "استخدم فرز أعطال المحاكاة لهذه المهمة"
-  - "ساعدني في تطبيق فرز أعطال المحاكاة على مشروعي الحالي"
 ---
 
 # Simulation Failure Triage

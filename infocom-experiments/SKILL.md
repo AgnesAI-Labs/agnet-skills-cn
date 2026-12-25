@@ -1,6 +1,5 @@
 ---
 name: "infocom-experiments"
-name_ar: "تجارب IEEE INFOCOM"
 description: >-
   Use when designing or auditing IEEE INFOCOM evaluations, covering analytical results with stated and justified assumptions, simulation with a named simulator and logged seeds, testbed and measurement studies with real traffic, honest and tuned baselines, and matching evidence to the shape of each networking claim across the analysis-simulation-testbed spectrum.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - infocom
   - experiments
@@ -17,14 +15,10 @@ examples:
   - Use infocom experiments for this task
   - Help me apply infocom experiments to my current project
 name_zh: "INFOCOM 实验设计"
-description_ar: "يُستخدم عند تصميم أو تدقيق تقييمات IEEE INFOCOM، ويغطي النتائج التحليلية بافتراضات معلنة ومبررة، والمحاكاة بمحاكٍ مسمّى وبذور مسجلة، ودراسات المنصة والقياس بحركة حقيقية، وخطوط أساس صادقة ومضبوطة، ومواءمة الأدلة مع شكل كل ادعاء شبكي عبر طيف التحليل-المحاكاة-المنصة."
 description_zh: "设计或审查 IEEE INFOCOM 的评估方案：解析结果要有明确假设和证明，仿真要说明模拟器并记录随机种子，测试床和测量用真实流量，基线要调优且公平，让证据强度匹配网络声明的形态。"
 examples_zh:
   - "审稿人质疑我的 INFOCOM 仿真基线不够公平，帮我审查评估设计"
   - "我的理论证明和实验验证该怎么配合才符合 INFOCOM 的实验标准？"
-examples_ar:
-  - "استخدم تجارب IEEE INFOCOM لهذه المهمة"
-  - "ساعدني في تطبيق تجارب IEEE INFOCOM على مشروعي الحالي"
 ---
 
 # INFOCOM Experiments

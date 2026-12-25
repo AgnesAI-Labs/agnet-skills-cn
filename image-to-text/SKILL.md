@@ -1,6 +1,5 @@
 ---
 name: image-to-text
-name_ar: "استخراج النص من الصور"
 description: >-
   Extracts text and its structure from an image by the route that fits the
   picture: an OCR engine for clean printed text, the agent's own vision for
@@ -16,7 +15,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - ocr
   - text-extraction
@@ -27,15 +25,11 @@ examples:
   - Use image to text for this task
   - Help me apply image to text to my current project
 name_zh: "图片文字提取"
-description_ar: "يستخرج النص وبنيته من صورة عبر المسار المناسب للصورة: محرك OCR للنص المطبوع النظيف، أو رؤية الوكيل نفسها للصور والجداول والنماذج والكتابة اليدوية، أو كلاهما، ثم يتحقق من النتيجة قبل تسليمها. استخدمه عندما يطلب أحد «اقرأ النص في لقطة الشاشة هذه» أو «انسخ هذه الصورة نصًا» أو «حوّل صورة الجدول هذه إلى CSV» أو «استخرج الحقول من هذا الإيصال» أو «ماذا يقول هذا الملصق» أو يحتاج إلى نسخ المبالغ والتواريخ والرموز بدقة. لخيارات المحرك انظر مهارة tesseract؛ لملفات PDF الممسوحة انظر pdf-ocr."
 description_zh: >-
   根据图片内容选择合适路径提取文字和结构：清晰印刷体走 OCR 引擎，照片、表格、表单和手写体交给视觉模型，或两者结合，并在交付前交叉校验结果。
 examples_zh:
   - "把这张购物小票照片里的日期、金额和单号准确提取出来"
   - "帮我把这张表格截图转成 CSV 并核对数字有没有错"
-examples_ar:
-  - "استخدم استخراج النص من الصور لهذه المهمة"
-  - "ساعدني في تطبيق استخراج النص من الصور على مشروعي الحالي"
 ---
 
 # Image to Text

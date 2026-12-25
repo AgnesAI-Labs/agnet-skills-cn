@@ -1,6 +1,5 @@
 ---
 name: "performing-dns-tunneling-detection"
-name_ar: "كشف أنفاق DNS"
 description: >-
   'Detects DNS tunneling by computing Shannon entropy of DNS query names, analyzing query length distributions, inspecting TXT record payloads, and identifying high subdomain cardinality. Uses scapy for packet capture analysis and statistical methods to distinguish legitimate DNS from covert channels. Use when hunting for data exfiltration. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - dns
   - tunneling
@@ -18,14 +16,10 @@ examples:
   - Use performing dns tunneling detection for this task
   - Help me apply performing dns tunneling detection to my current project
 name_zh: "DNS 隧道检测"
-description_ar: "يكشف أنفاق DNS بحساب إنتروبيا Shannon لأسماء استعلامات DNS، وتحليل توزيعات طول الاستعلام، وفحص حمولات سجلات TXT، وتحديد كثافة النطاقات الفرعية العالية. يستخدم scapy لتحليل التقاط الحزم والأساليب الإحصائية لتمييز DNS الشرعي من القنوات السرية. استخدمه عند البحث عن تسريب البيانات."
 description_zh: "通过计算 DNS 查询名的香农熵、分析查询长度分布、检查 TXT 记录载荷和子域基数，使用 scapy 做抓包分析与统计判定，从正常解析流量中识别隐蔽的 DNS 隧道外带通道。"
 examples_zh:
   - "这段 DNS 抓包里子域名字符串很怪，帮我跑一遍熵值分析看看是不是隧道"
   - "用 scapy 写个检测脚本，从 PCAP 中识别 DNS 隧道外带行为的指标"
-examples_ar:
-  - "استخدم كشف أنفاق DNS لهذه المهمة"
-  - "ساعدني في تطبيق كشف أنفاق DNS على مشروعي الحالي"
 ---
 
 # Performing DNS Tunneling Detection

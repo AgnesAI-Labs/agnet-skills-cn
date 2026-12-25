@@ -1,6 +1,5 @@
 ---
 name: "implementing-canary-tokens-for-network-intrusion"
-name_ar: "تنفيذ رموز canary لاختراق الشبكات"
 description: >-
   'Deploys DNS, HTTP, and AWS API key canary tokens across network infrastructure to detect unauthorized access and lateral movement. Integrates with webhook alerting (Slack, Teams, email, generic HTTP) for real-time intrusion notifications. Provides automated token generation, placement strategies, and monitoring for enterprise network environments. Use when building deception-based network intrusion detection with Canarytokens.org and Thinkst Canary platforms. '
 author: "mukul975"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - canary
   - tokens
@@ -19,14 +17,10 @@ examples:
   - Use implementing canary tokens for network intrusion for this task
   - Help me apply implementing canary tokens for network intrusion to my current project
 name_zh: "网络金丝雀令牌入侵检测"
-description_ar: "ينشر رموز canary لنطاقات DNS وعناوين HTTP ومفاتيح API في AWS عبر البنية الشبكية لكشف الوصول غير المصرح به والحركة الجانبية. يتكامل مع تنبيهات webhook (Slack وTeams والبريد الإلكتروني وHTTP عام) لإشعارات الاختراق الفورية. يوفر توليد رموز آلية واستراتيجيات نشر ومراقبة لبيئات الشبكات المؤسسية. استخدمه عند بناء كشف اختراق شبكي قائم على الخداع باستخدام Canarytokens.org ومنصات Thinkst Canary."
 description_zh: "在网络中部署 DNS、HTTP 和 AWS API Key 金丝雀令牌作为诱饵，一旦被访问即通过 Slack、Teams、邮件或通用 HTTP Webhook 实时告警，用于发现未授权访问和横向移动。提供令牌自动生成、布置策略以及与企业 SOC 流程的对接。"
 examples_zh:
   - "用 Canarytokens.org 生成一组假 AWS 凭证令牌，并接到 Slack 告警"
   - "怎么把 DNS 金丝雀令牌布到内网，用来发现横向移动？"
-examples_ar:
-  - "استخدم تنفيذ رموز canary لاختراق الشبكات لهذه المهمة"
-  - "ساعدني في تطبيق تنفيذ رموز canary لاختراق الشبكات على مشروعي الحالي"
 ---
 
 # Implementing Canary Tokens for Network Intrusion Detection

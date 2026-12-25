@@ -1,6 +1,5 @@
 ---
 name: cro-review
-name_ar: "مراجعة CRO"
 description: >-
   Challenge a forecast, win-rate drop or sales hires. Use whenever asked or
   /c-level-agents:cro-review.
@@ -10,7 +9,6 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - cro
   - review
@@ -18,15 +16,11 @@ examples:
   - Use cro review for this task
   - Help me apply cro review to my current project
 name_zh: "CRO 营收评审"
-description_ar: "تحدَّ توقعاً أو انخفاض معدل الفوز أو تعيينات المبيعات. استخدمه كلما طُلب ذلك أو لـ /c-level-agents:cro-review."
 description_zh: >-
   以 CRO 视角用六个问题审视收入预测、赢单率下滑或销售招聘决策，从管道覆盖、赢单率趋势、NRR 拆解、新人爬坡、折扣纪律和管道来源结构逐项压力测试。
 examples_zh:
   - "我们准备下季度招五个销售，帮我用 CRO 视角评审一下这个决定"
   - "下季度收入目标比现在高 40%，帮我检查管道覆盖和赢单率撑不撑得住"
-examples_ar:
-  - "استخدم مراجعة CRO لهذه المهمة"
-  - "ساعدني في تطبيق مراجعة CRO على مشروعي الحالي"
 ---
 
 # /c-level-agents:cro-review — CRO Forcing Questions

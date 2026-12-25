@@ -1,6 +1,5 @@
 ---
 name: "govern-tables-figures"
-name_ar: "الجداول والرسوم لمجلة Governance"
 description: >-
   Use when building tables and figures for a Governance: An International Journal of Policy, Administration, and Institutions manuscript so exhibits carry comparative/institutional arguments across countries and are self-contained, accessible, and grayscale-legible. Designs cross-national tables, regression tables, coefficient/event-study plots, and maps; it does not run the analysis.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - govern
   - tables
@@ -18,14 +16,10 @@ examples:
   - Use govern tables figures for this task
   - Help me apply govern tables figures to my current project
 name_zh: "《Governance: An International Journal of Policy, Administration, and Institutions》图表制作"
-description_ar: "استخدمه عند إعداد الجداول والرسوم لمخطوطة في مجلة Governance: An International Journal of Policy, Administration, and Institutions بحيث تنقل العروض الحجج المقارنة/المؤسسية عبر الدول وتكون قائمة بذاتها ومتاحة وقابلة للقراءة بتدرج الرمادي. يصمم جداول عبر الدول وجداول الانحدار ورسوم المعاملات/دراسة الحدث والخرائط؛ ولا يشغّل التحليل."
 description_zh: "为 Governance 稿件设计跨国比较与制度论证所需的表格和图表，包括跨国表格、回归表、系数与事件研究图及地图，确保图表自明、可访问、灰度打印仍清晰可读；不负责跑分析。"
 examples_zh:
   - "我这篇 Governance 论文的回归结果有 12 个模型，表格怎么排版才能让比较制度的主线一目了然？"
   - "帮我设计一张能同时展示多国政策改革时间线的事件研究图，符合 Governance 的图表规范"
-examples_ar:
-  - "استخدم الجداول والرسوم لمجلة Governance لهذه المهمة"
-  - "ساعدني في تطبيق الجداول والرسوم لمجلة Governance على مشروعي الحالي"
 ---
 
 # Tables & Figures (govern-tables-figures)

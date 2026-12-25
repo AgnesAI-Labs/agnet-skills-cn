@@ -1,6 +1,5 @@
 ---
 name: tweet-draft-reviewer
-name_ar: "مراجع مسودات التغريدات"
 description: >-
   Review tweet drafts in Claude Code against 8 voice rules. Scores 1-10, breaks
   down every rule, and rewrites anything that scores below 7.
@@ -10,7 +9,6 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - tweet
   - draft
@@ -19,15 +17,11 @@ examples:
   - Use tweet draft reviewer for this task
   - Help me apply tweet draft reviewer to my current project
 name_zh: "推文草稿审阅"
-description_ar: "راجع مسودات التغريدات في Claude Code وفق 8 قواعد أسلوب. يقيّم من 1 إلى 10، ويفصّل كل قاعدة، ويعيد كتابة أي شيء تقييمه أقل من 7."
 description_zh: >-
   按 8 条语气规则审阅推文草稿，给出 1 到 10 分的评分和逐条规则拆解，对低于 7 分的草稿自动重写，帮助避免机器人腔，适用于发推前的快速质量检查或批量扫描草稿文件夹。
 examples_zh:
   - "帮我审一下这条推文草稿，打个分并指出哪些地方读起来像 AI 写的"
   - "批量扫描这个文件夹里的推文草稿，低于 7 分的给我重写版本"
-examples_ar:
-  - "استخدم مراجع مسودات التغريدات لهذه المهمة"
-  - "ساعدني في تطبيق مراجع مسودات التغريدات على مشروعي الحالي"
 ---
 
 # Tweet Draft Reviewer

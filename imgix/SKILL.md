@@ -1,6 +1,5 @@
 ---
 name: imgix
-name_ar: "imgix"
 description: >-
   Optimize and transform images with imgix, a real-time image CDN driven by URL
   parameters. Use when serving responsive images, implementing an image CDN,
@@ -12,7 +11,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - imgix
   - images
@@ -23,15 +21,11 @@ examples:
   - Use imgix for this task
   - Help me apply imgix to my current project
 name_zh: "imgix 图片 CDN"
-description_ar: "حسّن الصور وحوّلها باستخدام imgix، شبكة CDN للصور في الوقت الفعلي يقودها معاملات URL. استخدمه عند تقديم صور متجاوبة، أو تنفيذ CDN للصور، أو توقيع عناوين URL للصور، أو إضافة تحويلات فورية، أو استخراج صور مصغرة للفيديو، أو تحسين Core Web Vitals عبر تسليم الصور."
 description_zh: >-
   imgix 是实时的图片处理 CDN，通过 URL 参数完成裁剪、缩放、格式转换和签名，无需预处理，还支持从视频提取缩略图，适合响应式图片和优化网页性能指标。
 examples_zh:
   - "用 imgix 给博客文章生成一张 1200x630 的 Open Graph 图片链接"
   - "帮我给商品列表写一套基于 srcset 的 imgix 响应式图片代码"
-examples_ar:
-  - "استخدم imgix لهذه المهمة"
-  - "ساعدني في تطبيق imgix على مشروعي الحالي"
 ---
 
 # imgix

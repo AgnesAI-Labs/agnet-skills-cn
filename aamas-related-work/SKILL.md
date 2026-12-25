@@ -1,6 +1,5 @@
 ---
 name: "aamas-related-work"
-name_ar: "الأعمال ذات الصلة AAMAS"
 description: >-
   Use when positioning an AAMAS submission against multiagent, game-theory, and reinforcement-learning literature spread across AAMAS, AAAI, IJCAI, NeurIPS, ICML, EC, and JAAMAS, including arXiv and workshop versions, concurrent submissions, prior conference versions, and the cross-community citation coverage AAMAS reviewers expect.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - aamas
   - related
@@ -18,14 +16,10 @@ examples:
   - Use aamas related work for this task
   - Help me apply aamas related work to my current project
 name_zh: "AAMAS 相关工作"
-description_ar: "يُستخدم عند تحديد موقع تقديم AAMAS مقابل أدبيات الوكلاء المتعددين ونظرية الألعاب والتعلم المعزز الموزعة على AAMAS وAAAI وIJCAI وNeurIPS وICML وEC وJAAMAS، بما في ذلك إصدارات arXiv وورش العمل، والتقديمات المتزامنة، وإصدارات المؤتمرات السابقة، وتغطية الاستشهادات العابرة للمجتمعات التي يتوقعها محكّمو AAMAS."
 description_zh: "帮助把 AAMAS 投稿放在多智能体、博弈论和强化学习文献中定位：覆盖 AAMAS、AAAI、IJCAI、NeurIPS、ICML、EC、JAAMAS 及 arXiv/workshop 版本，检查并发投稿、先前会议版本与跨社区引用覆盖。"
 examples_zh:
   - "帮我按 AAMAS、NeurIPS、EC 的文献重新梳理这篇多智能体论文的新颖性"
   - "这篇论文的方法去年发过 workshop，投 AAMAS 时相关工作该怎么写？"
-examples_ar:
-  - "استخدم الأعمال ذات الصلة AAMAS لهذه المهمة"
-  - "ساعدني في تطبيق الأعمال ذات الصلة AAMAS على مشروعي الحالي"
 ---
 
 # AAMAS Related Work

@@ -1,6 +1,5 @@
 ---
 name: "icdm-review-process"
-name_ar: "عملية مراجعة ICDM"
 description: >-
   Use when reasoning about the ICDM (IEEE International Conference on Data Mining) review machinery - the triple-blind mechanics, the Accept (Regular or Short) / Reject outcome space, the mixed data-mining reviewer pool, PC Co-Chair decision-making, the traditional no-rebuttal posture, and how to read an ICDM decision packet.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - icdm
   - review
@@ -18,14 +16,10 @@ examples:
   - Use icdm review process for this task
   - Help me apply icdm review process to my current project
 name_zh: "ICDM 审稿流程"
-description_ar: "استخدمه عند التفكير في آلية مراجعة ICDM (IEEE International Conference on Data Mining) - آليات التعمية الثلاثية، ومساحة النتائج Accept (Regular أو Short) / Reject، ومجمع المراجعين المختلط في تعدين البيانات، واتخاذ القرار من رئيسي اللجنة، والموقف التقليدي لغياب الرد، وكيفية قراءة حزمة قرار ICDM."
 description_zh: "理解 ICDM 的评审机器：研究赛道的三盲机制、Accept 分 Regular/Short 或 Reject 的结果空间、混合的数据挖掘审稿人池、程序委员会联席主席的决策方式、传统上不设审稿回复的姿态，以及如何解读 ICDM 的决定通知。"
 examples_zh:
   - "ICDM 是三盲审稿，审稿人之间能看到彼此意见吗？"
   - "我收到的是 ICDM 的 Short paper 录用，这在评审里意味着什么？"
-examples_ar:
-  - "استخدم عملية مراجعة ICDM لهذه المهمة"
-  - "ساعدني في تطبيق عملية مراجعة ICDM على مشروعي الحالي"
 ---
 
 # ICDM Review Process

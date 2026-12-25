@@ -1,6 +1,5 @@
 ---
 name: "triaging-security-incident"
-name_ar: "تصنيف الحوادث الأمنية"
 description: >-
   'Performs initial triage of security incidents using the NIST SP 800-61r3 and SANS PICERL frameworks, classifying incident type, assigning priority by business impact, and routing to the appropriate response team. Use when a SIEM/EDR alert needs human classification, concurrent alerts must be prioritized, or a user report or threat-intel IOC match requires initial incident categorization.'
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - triaging
   - security
@@ -18,14 +16,10 @@ examples:
   - Use triaging security incident for this task
   - Help me apply triaging security incident to my current project
 name_zh: "安全事件初步分诊"
-description_ar: "ينفّذ التصنيف الأولي للحوادث الأمنية باستخدام إطاري NIST SP 800-61r3 وSANS PICERL، بتصنيف نوع الحادث، وتعيين الأولوية حسب الأثر على الأعمال، وتوجيهه إلى فريق الاستجابة المناسب. يُستخدم عندما يحتاج تنبيه SIEM/EDR إلى تصنيف بشري، أو يجب ترتيب أولويات تنبيهات متزامنة، أو يتطلب تقرير مستخدم أو تطابق IOC مع استخبارات التهديدات تصنيفًا أوليًا للحادث."
 description_zh: "依据 NIST SP 800-61r3 和 SANS PICERL 框架对安全事件做初判：收集告警上下文、按业务影响定级并分派给相应响应团队，适用于 SIEM/EDR 告警的人工分类和用户报告或情报命中的处置。"
 examples_zh:
   - "EDR 报了一个可疑进程，帮我按 NIST 800-61r3 分类定级并决定要不要升级"
   - "用户报告疑似钓鱼邮件，帮我做初步分诊并判断处理优先级"
-examples_ar:
-  - "استخدم تصنيف الحوادث الأمنية لهذه المهمة"
-  - "ساعدني في تطبيق تصنيف الحوادث الأمنية على مشروعي الحالي"
 ---
 
 # Triaging Security Incidents

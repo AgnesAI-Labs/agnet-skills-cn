@@ -1,23 +1,17 @@
 ---
 name: azure-cosmos-db-py
-name_ar: "Azure Cosmos DB (Python/FastAPI)"
 name_zh: "Cosmos DB 服务实现"
-description_ar: "يبني خدمات Azure Cosmos DB NoSQL بـ Python/FastAPI وفق أنماط جاهزة للإنتاج. يُستخدم عند تنفيذ إعداد عميل قاعدة البيانات بمصادقة مزدوجة (DefaultAzureCredential + المحاكي) أو أصناف طبقة الخدمة بعمليات CRUD أو استراتيجيات مفاتيح التقسيم أو الاستعلامات ذات المعاملات أو أنماط TDD لـ Cosmos. يُفعَّل بعبارات مثل «Cosmos DB» و«NoSQL database» و«document store» و«add persistence» و«database service layer» أو «Python Cosmos SDK»."
 description: "Build Azure Cosmos DB NoSQL services with Python/FastAPI following production-grade patterns. Use when implementing database client setup with dual auth (DefaultAzureCredential + emulator), service layer classes with CRUD operations, partition key strategies, parameterized queries, or TDD patterns for Cosmos. Triggers on phrases like \"Cosmos DB\", \"NoSQL database\", \"document store\", \"add persistence\", \"database service layer\", or \"Python Cosmos SDK\"."
 description_zh: "用 Python/FastAPI 按生产级模式实现 Azure Cosmos DB NoSQL 服务：双认证客户端（DefaultAzureCredential + 模拟器）、CRUD 服务层、分区键策略、参数化查询与 TDD。给应用加文档存储持久层时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Add a Cosmos DB service layer to this FastAPI app"
   - "Pick a partition key strategy for our container"
 examples_zh:
   - "给这个 FastAPI 应用加一层 Cosmos DB 服务"
   - "帮我们的容器定一个分区键策略"
-examples_ar:
-  - "أضف طبقة خدمة Cosmos DB إلى تطبيق FastAPI هذا"
-  - "اختر استراتيجية مفتاح تقسيم لحاويتنا"
 author: Microsoft
 version: 1.0.0
 tags:

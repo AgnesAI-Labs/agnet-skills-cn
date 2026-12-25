@@ -1,6 +1,5 @@
 ---
 name: "testing-prompt-injection-in-rag-pipelines"
-name_ar: "اختبار حقن المطالبات في مسارات RAG"
 description: >-
   Probes Retrieval-Augmented Generation pipelines for indirect prompt injection via poisoned retrieved documents and embedding-space manipulation, using NVIDIA garak, Promptfoo red-team plugins, and Microsoft PyRIT against vector stores like FAISS, Chroma, Pinecone, or pgvector. Use when security-testing a RAG chatbot or document-Q&A system, validating retrieval guardrails, or gating CI/CD on prompt-template/retriever changes.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - prompt
   - injection
@@ -19,14 +17,10 @@ examples:
   - Use testing prompt injection in rag pipelines for this task
   - Help me apply testing prompt injection in rag pipelines to my current project
 name_zh: "RAG 管道提示注入测试"
-description_ar: "يفحص مسارات التوليد المعزز بالاسترجاع (RAG) بحثًا عن حقن المطالبات غير المباشر عبر مستندات مسترجعة مسمومة والتلاعب بفضاء التضمين (embedding)، باستخدام NVIDIA garak وإضافات الفريق الأحمر في Promptfoo وMicrosoft PyRIT ضد مخازن المتجهات مثل FAISS وChroma وPinecone أو pgvector. يُستخدم عند الاختبار الأمني لروبوت محادثة RAG أو نظام أسئلة وأجوبة على المستندات أو التحقق من حواجز الاسترجاع أو بوابة CI/CD على تغييرات قوالب المطالبات/المسترجع."
 description_zh: "探测检索增强生成（RAG）管道的间接提示注入：通过投毒检索文档和嵌入空间操纵影响模型输出，使用 garak、Promptfoo 和 Microsoft PyRIT 对 FAISS、Chroma、Pinecone、pgvector 等向量库做安全测试。"
 examples_zh:
   - "我们的文档问答机器人用了 RAG，帮我测试投毒文档能不能让模型越权输出"
   - "用 Promptfoo 和 PyRIT 给这个 RAG 管道做一轮提示注入红队测试"
-examples_ar:
-  - "استخدم اختبار حقن المطالبات في مسارات RAG لهذه المهمة"
-  - "ساعدني في تطبيق اختبار حقن المطالبات في مسارات RAG على مشروعي الحالي"
 ---
 # Testing Prompt Injection in RAG Pipelines
 

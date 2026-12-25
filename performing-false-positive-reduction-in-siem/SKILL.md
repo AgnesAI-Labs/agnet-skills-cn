@@ -1,6 +1,5 @@
 ---
 name: "performing-false-positive-reduction-in-siem"
-name_ar: "تقليل الإيجابيات الكاذبة في SIEM"
 description: >-
   Reduces SIEM false positives through systematic rule tuning, threshold adjustment, correlation logic refinement, allowlisting, and threat intelligence enrichment. Use when SOC analysts are overwhelmed by alert noise, when tuning noisy detection rules, or during a quarterly SIEM rule review to cut alert fatigue.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - false
   - positive
@@ -19,14 +17,10 @@ examples:
   - Use performing false positive reduction in siem for this task
   - Help me apply performing false positive reduction in siem to my current project
 name_zh: "SIEM 误报降噪"
-description_ar: "يقلل الإيجابيات الكاذبة في SIEM عبر ضبط القواعد المنهجي، وتعديل العتبات، وتحسين منطق الارتباط، والقوائم البيضاء، وإثراء استخبارات التهديد. استخدمه عندما يغرق محللو SOC بضجيج التنبيهات، أو عند ضبط قواعد كشف مزعجة، أو أثناء مراجعة ربع سنوية لقواعد SIEM لتقليل إجهاد التنبيهات."
 description_zh: "通过系统化规则调优、阈值调整、关联逻辑优化、白名单与威胁情报富化来降低 SIEM 误报，缓解 SOC 告警疲劳，并可用于季度规则评审。"
 examples_zh:
   - "我们 SIEM 每天几万条告警一半是误报，帮我做一轮规则降噪与阈值调优"
   - "对这几条误报最多的检测规则做分析，给出白名单和关联逻辑优化建议"
-examples_ar:
-  - "استخدم تقليل الإيجابيات الكاذبة في SIEM لهذه المهمة"
-  - "ساعدني في تطبيق تقليل الإيجابيات الكاذبة في SIEM على مشروعي الحالي"
 ---
 
 # Performing False Positive Reduction in SIEM

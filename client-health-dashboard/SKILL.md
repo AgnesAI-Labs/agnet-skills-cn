@@ -1,6 +1,5 @@
 ---
 name: client-health-dashboard
-name_ar: "لوحة صحة العملاء"
 description: >-
   Generates a comprehensive client health overview across all accounts. Reads
   CRM data, support tickets, usage metrics, billing, and engagement logs.
@@ -12,7 +11,6 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - client
   - health
@@ -21,15 +19,11 @@ examples:
   - Use client health dashboard for this task
   - Help me apply client health dashboard to my current project
 name_zh: "客户健康度看板"
-description_ar: "يولّد نظرة شاملة على صحة العملاء عبر جميع الحسابات. يقرأ بيانات CRM وتذاكر الدعم ومقاييس الاستخدام والفوترة وسجلات التفاعل. يحسب درجات الصحة واتجاه النمو وحالة RAG لكل عميل. يخرج تقرير مخاطر مرتبًا بإجراءات موصى بها."
 description_zh: >-
   汇总 CRM、工单、使用指标、账单和互动日志，为每个客户计算加权健康分、趋势和 RAG 状态，输出按风险排序并附行动建议的报告。
 examples_zh:
   - "汇总所有客户的健康度，按风险排序生成一份带 RAG 状态的报告"
   - "结合支持工单和产品使用数据，找出流失风险最高的客户并给出挽回建议"
-examples_ar:
-  - "استخدم لوحة صحة العملاء لهذه المهمة"
-  - "ساعدني في تطبيق لوحة صحة العملاء على مشروعي الحالي"
 ---
 
 # Client Health Dashboard

@@ -1,6 +1,5 @@
 ---
 name: "jfe-literature-positioning"
-name_ar: "تحديد الموقع في الأدبيات — JFE"
 description: >-
   Use when the related-work section of a Journal of Financial Economics (JFE) manuscript reads like a list and the marginal contribution relative to the top-3 finance frontier is not sharp. Builds the positioning argument; it does not assess identification or design.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jfe
   - literature
@@ -18,14 +16,10 @@ examples:
   - Use jfe literature positioning for this task
   - Help me apply jfe literature positioning to my current project
 name_zh: "《Journal of Financial Economics》文献定位"
-description_ar: "استخدمها عندما تُقرأ الأعمال ذات الصلة في مخطوطة Journal of Financial Economics (JFE) كقائمة ولا تكون المساهمة الحدية مقابل حدود التمويل الثلاثة الأولى حادة. تبني حجة تحديد الموقع؛ ولا تقيّم التحديد أو التصميم."
 description_zh: "让《Journal of Financial Economics》（JFE）稿件的相关文献部分不再像流水账，把边际贡献对准金融学顶三刊前沿：识别必须对话的文献脉络，并能用两句话讲清与最接近论文的区别。"
 examples_zh:
   - "我的文献综述只是按时间罗列，帮我改成能凸显与 JF/RFS/JFE 前沿差异的定位论证"
   - "审稿人说我的工作已经包含在某篇顶刊论文里，我该怎么在定位上回应？"
-examples_ar:
-  - "استخدم تحديد الموقع في الأدبيات — JFE لهذه المهمة"
-  - "ساعدني في تطبيق تحديد الموقع في الأدبيات — JFE على مشروعي الحالي"
 ---
 
 # Literature Positioning (jfe-literature-positioning)

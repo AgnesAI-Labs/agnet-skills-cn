@@ -1,6 +1,5 @@
 ---
 name: "jleo-rebuttal"
-name_ar: "الرد على المحكمين — JLEO"
 description: >-
   Use when a Journal of Law, Economics, and Organization (JLEO) decision letter has arrived and you need a response-letter strategy — triaging an institutional-economist referee's report into a credible revision and point-by-point reply. Plans the rebuttal; it does not redo the analysis (route back to the relevant jleo-* skill).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jleo
   - rebuttal
@@ -17,14 +15,10 @@ examples:
   - Use jleo rebuttal for this task
   - Help me apply jleo rebuttal to my current project
 name_zh: "《Journal of Law, Economics, and Organization》审稿回复"
-description_ar: "استخدمها عند وصول خطاب قرار من Journal of Law, Economics, and Organization (JLEO) والحاجة إلى استراتيجية خطاب رد — فرز تقرير محكم اقتصاديات المؤسسات إلى مراجعة موثوقة ورد نقطة بنقطة. تخطط للرد؛ ولا تعيد التحليل (وجّه إلى مهارة jleo-* ذات الصلة)."
 description_zh: "JLEO 决定信到达后规划回复：协调一位偏理论、一位偏实证的制度经济学审稿人，处理对制度机制或治理选择的识别质疑，写出逐条回复和可信的返修方案。"
 examples_zh:
   - "JLEO 两位审稿人一个要更多理论一个要更多实证，帮我梳理回复思路"
   - "审稿人质疑我们选择的治理形式有内生性，帮我起草 JLEO 回复信"
-examples_ar:
-  - "استخدم الرد على المحكمين — JLEO لهذه المهمة"
-  - "ساعدني في تطبيق الرد على المحكمين — JLEO على مشروعي الحالي"
 ---
 
 # Rebuttal Strategy (jleo-rebuttal)

@@ -1,6 +1,5 @@
 ---
 name: "qje-literature-positioning"
-name_ar: "تحديد موقع الأدبيات في QJE"
 description: >-
   Use when staking a Quarterly Journal of Economics (QJE) manuscript's contribution against the frontier — what it builds on, what it overturns, and why it belongs in a general-interest journal. Positions the contribution; it does not write the full literature survey.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - qje
   - literature
@@ -18,14 +16,10 @@ examples:
   - Use qje literature positioning for this task
   - Help me apply qje literature positioning to my current project
 name_zh: "《Quarterly Journal of Economics》文献定位"
-description_ar: "استخدمها عند إرساء مساهمة مخطوطة في Quarterly Journal of Economics (QJE) مقابل الحدود المعرفية — ما تبني عليه وما تنقلب عليه ولماذا تستحق مجلة عامة الاهتمام. تحدد موضع المساهمة؛ ولا تكتب المسح الكامل للأدبيات."
 description_zh: "帮《Quarterly Journal of Economics》（QJE）稿件在学术前沿中找准贡献位置：说清继承了什么、推翻了什么、为什么值得一本广义经济学期刊刊登，并把论证嵌入引言而非写成长篇文献综述。适合投稿前重写贡献段落或回应“与已有文献有何不同”的疑问。"
 examples_zh:
   - "帮我重写 QJE 论文引言的贡献段，让它跟最近五篇前沿文献真正拉开差距"
   - "审稿人说没看出来我的文章新在哪，怎么在文献定位上回应？"
-examples_ar:
-  - "استخدم تحديد موقع الأدبيات في QJE لهذه المهمة"
-  - "ساعدني في تطبيق تحديد موقع الأدبيات في QJE على مشروعي الحالي"
 ---
 
 # Literature Positioning (qje-literature-positioning)

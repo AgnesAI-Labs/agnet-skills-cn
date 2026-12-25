@@ -1,6 +1,5 @@
 ---
 name: "ecopol-submission"
-name_ar: "تقديم Economic Policy"
 description: >-
   Use when running the final preflight for an Economic Policy (EP) manuscript — the commissioning route, the conference-ready draft, and the camera-ready version (not an open submission portal). Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ecopol
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use ecopol submission for this task
   - Help me apply ecopol submission to my current project
 name_zh: "《Economic Policy》投稿检查"
-description_ar: "استخدمها عند إجراء الفحص النهائي لمخطوطة Economic Policy (EP) — مسار التكليف، والمسودة الجاهزة للمؤتمر، والنسخة النهائية (ليس بوابة تقديم مفتوحة). فحوص نهائية؛ ولا تصوغ المحتوى."
 description_zh: "Economic Policy 不走开放投稿系统而采用约稿制，此技能检查约稿邀请、可上会的会议版草稿和评论发表后的最终版三类材料的格式规范与最终提交要求。"
 examples_zh:
   - "我收到了 Economic Policy 的约稿邀请，帮我把会议版草稿做一遍提交前检查"
   - "想向 Economic Policy 主编提交选题提案争取约稿，提案该怎么写才算紧凑？"
-examples_ar:
-  - "استخدم تقديم Economic Policy لهذه المهمة"
-  - "ساعدني في تطبيق تقديم Economic Policy على مشروعي الحالي"
 ---
 
 # Submission / Commissioning Preflight (ecopol-submission)

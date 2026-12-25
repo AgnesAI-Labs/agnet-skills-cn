@@ -1,6 +1,5 @@
 ---
 name: ara-rigor-reviewer
-name_ar: "مراجع الصرامة المعرفية"
 description: >-
   Performs ARA Seal Level 2 semantic epistemic review on Agent-Native Research
   Artifacts, scoring six dimensions (evidence relevance, falsifiability, scope
@@ -15,7 +14,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ara
   - epistemic review
@@ -27,15 +25,11 @@ examples:
   - Use ara rigor reviewer for this task
   - Help me apply ara rigor reviewer to my current project
 name_zh: "ARA 研究严谨性评审"
-description_ar: "يجري مراجعة معرفية دلالية من ARA Seal المستوى 2 على مخرجات البحث الأصلية للوكلاء (Agent-Native Research Artifacts)، ويسجّل ستة أبعاد (صلة الأدلة، وقابلية التكذيب، ومعايرة النطاق، وتماسك الحجة، ونزاهة الاستكشاف، والصرامة المنهجية) وينتج تقريرًا بنّاءً مرتبًا حسب الخطورة مع توصية من قبول قوي إلى رفض. استخدمه بعد اجتياز التحقق البنيوي للمستوى 1، عندما يحتاج ARA إلى نقد معرفي موضوعي قبل النشر أو الإصدار."
 description_zh: >-
   对 Agent-Native Research Artifacts 执行 ARA Seal Level 2 语义认识论评审，从证据相关性、可证伪性、范围校准、论证一致性、探索完整性和方法严谨性六个维度打分并输出分级报告。
 examples_zh:
   - "帮我给这个 ARA 做 Level 2 严谨性评审并给出是否接收的建议"
   - "从证据相关性和可证伪性角度挑一下这份研究产物的毛病"
-examples_ar:
-  - "استخدم مراجع الصرامة المعرفية لهذه المهمة"
-  - "ساعدني في تطبيق مراجع الصرامة المعرفية على مشروعي الحالي"
 ---
 
 # ARA Seal Level 2: Semantic Epistemic Review

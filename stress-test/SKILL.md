@@ -1,6 +1,5 @@
 ---
 name: stress-test
-name_ar: "اختبار الإجهاد"
 description: >-
   Stress-test a plan built on untested assumptions. Use whenever the user bets
   on a hockey-stick model or long pilot.
@@ -10,7 +9,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - stress
   - test
@@ -18,15 +16,11 @@ examples:
   - Use stress test for this task
   - Help me apply stress test to my current project
 name_zh: "假设压力测试"
-description_ar: "اختبر خطة مبنية على افتراضات غير مختبَرة بصرامة. استخدمه كلما راهن المستخدم على نموذج عصا الهوكي أو تجربة طويلة."
 description_zh: >-
   针对建立在未经检验假设上的商业计划做压力测试，涵盖收入预测、市场规模、竞争壁垒、招聘速度和客户留存，逐步隔离假设、寻找反证、推演下行情景并计算敏感性，给出对冲建议。
 examples_zh:
   - "我的收入模型假设三年翻五倍，帮我做一次假设压力测试"
   - "帮我推演一下如果获客成本翻倍，这个商业计划的现金流会怎样"
-examples_ar:
-  - "استخدم اختبار الإجهاد لهذه المهمة"
-  - "ساعدني في تطبيق اختبار الإجهاد على مشروعي الحالي"
 ---
 
 # /executive-mentor:stress-test — Business Assumption Stress Testing

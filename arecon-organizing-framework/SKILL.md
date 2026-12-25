@@ -1,6 +1,5 @@
 ---
 name: "arecon-organizing-framework"
-name_ar: "الإطار التنظيمي في ARE"
 description: >-
   Use when imposing an analytical structure or taxonomy on a literature for an Annual Review of Economics (ARE) review — the "spine" that turns a reading list into an argument about the field. Designs the framework; it does not gather the literature (arecon-literature-synthesis) or appraise evidence and balance (arecon-evidence-standards).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - arecon
   - organizing
@@ -18,14 +16,10 @@ examples:
   - Use arecon organizing framework for this task
   - Help me apply arecon organizing framework to my current project
 name_zh: "《Annual Review of Economics》分析框架"
-description_ar: "يُستخدم عند فرض بنية تحليلية أو تصنيف على أدبيات لمراجعة Annual Review of Economics (ARE) — «العمود الفقري» الذي يحوّل قائمة القراءة إلى حجة عن المجال. يصمم الإطار؛ ولا يجمع الأدبيات (arecon-literature-synthesis) أو يقيّم الأدلة والتوازن (arecon-evidence-standards)."
 description_zh: "为《Annual Review of Economics》综述搭建统领全文的分析框架或分类体系，把文献清单变成关于该领域的论点，避免写成逐篇摘要的目录，并让相邻领域的经济学家也能一眼抓住主干。"
 examples_zh:
   - "我的经济学年度评论草稿像一篇篇摘要的拼盘，帮我设计一个能统领全文的框架"
   - "这个领域的综述该选哪种框架类型，分类、统一机制、问题序列还是简单模型？"
-examples_ar:
-  - "استخدم الإطار التنظيمي في ARE لهذه المهمة"
-  - "ساعدني في تطبيق الإطار التنظيمي في ARE على مشروعي الحالي"
 ---
 
 # Organizing Framework — the Review's Spine (arecon-organizing-framework)

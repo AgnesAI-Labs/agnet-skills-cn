@@ -1,6 +1,5 @@
 ---
 name: "mathfin-literature-positioning"
-name_ar: "تحديد موقع الأدبيات في التمويل الرياضي"
 description: >-
   Use when positioning a Mathematical Finance (Wiley) manuscript against the financial-mathematics frontier — stake the methodological contribution against prior stochastic-analysis, pricing, and control results, citing the precise theorem you sharpen, generalize, or supersede.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - mathfin
   - literature
@@ -18,14 +16,10 @@ examples:
   - Use mathfin literature positioning for this task
   - Help me apply mathfin literature positioning to my current project
 name_zh: "《Mathematical Finance》文献定位"
-description_ar: "استخدمه عند تحديد موقع مخطوطة Mathematical Finance (Wiley) مقابل حدود الرياضيات المالية — ثبّت المساهمة المنهجية أمام نتائج التحليل التصادفي والتسعير والتحكم السابقة، مع الاستشهاد بالنظرية الدقيقة التي تشحذها أو تعممها أو تحل محلها."
 description_zh: "把数理金融稿件定位到随机分析、定价与控制研究前沿，在定理层面说明本文精化、推广或替代了哪条已有结果，而不是泛泛综述主题，以便向熟悉测度论概率的读者交代方法论创新。"
 examples_zh:
   - "帮我找出我的定理是在哪条已有结果上做了推广并写进引言"
   - "审稿人说这个结果在更弱假设下已知，帮我核对并重写文献定位"
-examples_ar:
-  - "استخدم تحديد موقع الأدبيات في التمويل الرياضي لهذه المهمة"
-  - "ساعدني في تطبيق تحديد موقع الأدبيات في التمويل الرياضي على مشروعي الحالي"
 ---
 
 # Literature Positioning (mathfin-literature-positioning)

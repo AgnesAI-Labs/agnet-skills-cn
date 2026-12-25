@@ -1,6 +1,5 @@
 ---
 name: "journal-of-social-history"
-name_ar: "دليل التقديم إلى مجلة التاريخ الاجتماعي"
 description: >-
   Use when targeting the Journal of Social History or deciding whether a social-history manuscript on everyday life, class, gender, family, work, crime, or marginalized groups fits this venue. Encodes the journal's fit, its methodologically self-conscious social-history bar, primary-source and historiographical expectations, Chicago house style and double-blind norms, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - social
@@ -18,14 +16,10 @@ examples:
   - Use journal of social history for this task
   - Help me apply journal of social history to my current project
 name_zh: "《Journal of Social History》期刊匹配"
-description_ar: "استخدم هذه المهارة عند استهداف مجلة التاريخ الاجتماعي أو عند تحديد ما إذا كانت مخطوطة في التاريخ الاجتماعي حول الحياة اليومية، أو الطبقة، أو الجندر، أو الأسرة، أو العمل، أو الجريمة، أو الفئات المهمشة تناسب هذه المجلة. تضمّن ملاءمة المجلة، ومعيار التاريخ الاجتماعي الواعي منهجيًا، وتوقعات المصادر الأولية والكتابة التاريخية، وأسلوب Chicago والتحكيم المزدوج المجهول، وإعادة التحقق الرسمي من التقديم، ومبادئ الرفض المكتبي."
 description_zh: "评估日常生活、阶级、性别、家庭、劳动、犯罪与边缘群体等社会史稿件是否适合 Journal of Social History，强调方法论自觉、对原始史料的明确解读与社会史学术史立场，并核对芝加哥注释体例与双盲评审要求。"
 examples_zh:
   - "这篇研究 19 世纪城市底层生活的社会史稿适合投 Journal of Social History 吗？"
   - "按该刊的史料解读和芝加哥注释要求检查我的稿子"
-examples_ar:
-  - "استخدم دليل التقديم إلى مجلة التاريخ الاجتماعي لهذه المهمة"
-  - "ساعدني في تطبيق دليل التقديم إلى مجلة التاريخ الاجتماعي على مشروعي الحالي"
 ---
 
 # Journal of Social History (journal-of-social-history)

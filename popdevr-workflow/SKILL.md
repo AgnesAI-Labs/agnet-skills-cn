@@ -1,6 +1,5 @@
 ---
 name: "popdevr-workflow"
-name_ar: "دليل سير عمل مجلة PDR"
 description: >-
   Use when starting or orienting any Population and Development Review (PDR, Wiley / Population Council) manuscript and unsure which skill applies — the entry-point router that dispatches to the right PDR sub-skill by lifecycle stage and article type (Research Article, Notes & Commentary, Data & Perspectives, Archives, Book Review). It dispatches; it does not draft content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - popdevr
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use popdevr workflow for this task
   - Help me apply popdevr workflow to my current project
 name_zh: "《Population and Development Review》项目流程"
-description_ar: "استخدمها عند البدء بأي مخطوطة في Population and Development Review (PDR، Wiley / Population Council) أو التوجه فيها دون معرفة المهارة المناسبة — الموجّه نقطة الدخول الذي يوزع إلى مهارة PDR الفرعية الصحيحة بحسب مرحلة دورة الحياة ونوع المقالة (Research Article، Notes & Commentary، Data & Perspectives، Archives، Book Review). يوزع؛ ولا يكتب المحتوى."
 description_zh: "《Population and Development Review》（PDR）稿件的入口路由器：按稿件所处阶段和文章类型（Research Article、Notes & Commentary、Data & Perspectives、Archives、Book Review）把作者指向对应的 PDR 子技能，不负责起草内容。"
 examples_zh:
   - "我刚起草 PDR 稿件，不知道该从哪个技能开始，帮我指路"
   - "PDR 的 Notes & Commentary 和 Research Article 流程有什么不同？"
-examples_ar:
-  - "استخدم دليل سير عمل مجلة PDR لهذه المهمة"
-  - "ساعدني في تطبيق دليل سير عمل مجلة PDR على مشروعي الحالي"
 ---
 
 # Population and Development Review Workflow Router (popdevr-workflow)

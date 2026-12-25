@@ -1,6 +1,5 @@
 ---
 name: "icra-review-process"
-name_ar: "عملية مراجعة ICRA"
 description: >-
   Use when explaining or strategizing around ICRA's review pipeline — the RAS Conference Editorial Board of Editors and Associate Editors, reviewer recruitment through PaperPlaza, the absence of an author rebuttal in the classic ICRA flow, the January accept/reject decision, and how this differs from RA-L's revise-capable journal review.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - icra
   - review
@@ -18,14 +16,10 @@ examples:
   - Use icra review process for this task
   - Help me apply icra review process to my current project
 name_zh: "ICRA 审稿流程"
-description_ar: "استخدمه عند شرح أو وضع استراتيجية حول خط أنابيب مراجعة ICRA — مجلس تحرير مؤتمرات RAS من المحررين والمحررين المشاركين، واختيار المراجعين عبر PaperPlaza، وغياب رد المؤلف في مسار ICRA الكلاسيكي، وقرار القبول/الرفض في يناير، وكيف يختلف ذلك عن مراجعة مجلة RA-L القادرة على المراجعة."
 description_zh: "解释 ICRA 的评审机制并据此制定策略：由 RAS 会议编委会和副编辑在 PaperPlaza 上运作、审稿人招募、经典 ICRA 流程中没有作者审稿回复、一月给出录用结果，以及它与支持修改的 RA-L 期刊审稿的区别。"
 examples_zh:
   - "ICRA 的审稿是 CEB 和 AE 负责的，和 RA-L 的流程有什么不同？"
   - "ICRA 从九月截稿到一月出结果中间没有任何回复机会吗？"
-examples_ar:
-  - "استخدم عملية مراجعة ICRA لهذه المهمة"
-  - "ساعدني في تطبيق عملية مراجعة ICRA على مشروعي الحالي"
 ---
 
 # ICRA Review Process

@@ -1,6 +1,5 @@
 ---
 name: "ieeesp-submission"
-name_ar: "تقديم IEEE S&P"
 description: >-
   Use when auditing an IEEE S&P (Oakland) submission for HotCRP readiness, including the registration freeze with ORCID matching, the 13-page/18-page compsoc format, anonymization, the Ethics Considerations field, SoK checkbox, conflict declarations, and the desk-reject triggers specific to S&P cycles.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ieeesp
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use ieeesp submission for this task
   - Help me apply ieeesp submission to my current project
 name_zh: "IEEE S&P 投稿检查"
-description_ar: "استخدمه عند تدقيق تقديم IEEE S&P (Oakland) لجاهزية HotCRP، بما في ذلك تجميد التسجيل مع مطابقة ORCID، وصيغة compsoc ذات 13 صفحة/18 صفحة، وإخفاء الهوية، وحقل اعتبارات الأخلاقيات، ومربع اختيار SoK، وإعلانات التعارض، ومحفزات الرفض المكتبي الخاصة بدورات S&P."
 description_zh: "在论文进入 IEEE S&P HotCRP 前做最终核查：带 ORCID 匹配的注册冻结、13 页正文加 5 页参考文献附录的 compsoc 格式、匿名、Ethics Considerations 字段、SoK 勾选项、利益冲突声明及该会议特有的直接拒稿触发条件。"
 examples_zh:
   - "明天要提交 IEEE S&P 了，帮我检查注册信息、ORCID 和 13 页格式"
   - "帮我核对这篇 SoK 论文该勾选的选项和伦理声明"
-examples_ar:
-  - "استخدم تقديم IEEE S&P لهذه المهمة"
-  - "ساعدني في تطبيق تقديم IEEE S&P على مشروعي الحالي"
 ---
 
 # IEEE S&P Submission

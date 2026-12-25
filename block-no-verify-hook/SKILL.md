@@ -1,6 +1,5 @@
 ---
 name: block-no-verify-hook
-name_ar: "خطاف منع --no-verify"
 description: >-
   Configure a PreToolUse hook to prevent AI agents from skipping git pre-commit
   hooks with --no-verify and other bypass flags. Use when setting up Claude Code
@@ -11,7 +10,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - block
   - 'no'
@@ -21,15 +19,11 @@ examples:
   - Use block no verify hook for this task
   - Help me apply block no verify hook to my current project
 name_zh: "拦截 Git 跳过检查 Hook"
-description_ar: "تهيئة خطاف PreToolUse لمنع وكلاء AI من تخطي خطافات git pre-commit عبر --no-verify وأعلام التجاوز الأخرى. تُستخدم عند إعداد مشاريع Claude Code التي تفرض بوابات جودة الالتزام."
 description_zh: >-
   配置 PreToolUse Hook，拦截 AI 代理在 git 提交时使用 --no-verify 等绕过标志，确保 pre-commit 代码质量检查不被跳过。
 examples_zh:
   - "帮我在 Claude Code 里配一个 Hook，禁止提交时用 --no-verify 跳过检查"
   - "把这个拦截绕过标志的配置写到全局设置里，所有项目生效"
-examples_ar:
-  - "استخدم خطاف منع --no-verify لهذه المهمة"
-  - "ساعدني في تطبيق خطاف منع --no-verify على مشروعي الحالي"
 ---
 
 # Block No-Verify Hook

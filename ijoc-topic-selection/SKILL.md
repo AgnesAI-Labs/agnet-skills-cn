@@ -1,6 +1,5 @@
 ---
 name: "ijoc-topic-selection"
-name_ar: "اختيار موضوع IJOC"
 description: >-
   Use when deciding whether a project is computing-first enough for an INFORMS Journal on Computing (IJOC) submission and which of its 10 technical areas fits. Scopes the contribution to the OR↔computing interface; it does not invent results or citations.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ijoc
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use ijoc topic selection for this task
   - Help me apply ijoc topic selection to my current project
 name_zh: "《INFORMS Journal on Computing》选题定位"
-description_ar: "استخدمه عند تحديد ما إذا كان المشروع حوسبيًا أولًا بما يكفي لتقديم إلى INFORMS Journal on Computing (IJOC) وأي من مجالاته التقنية العشرة يناسب. يضبط نطاق المساهمة على واجهة OR↔الحوسبة؛ ولا يختلق نتائج أو استشهادات."
 description_zh: "判断项目是否足够以计算为核心、适合投 INFORMS Journal on Computing（IJOC），并在其 10 个技术领域中选定时定位，界定运筹与计算交叉处的贡献，不编造结果或引用。"
 examples_zh:
   - "我的排班算法论文适合投 IJOC 还是 Operations Research？"
   - "这篇论文该归到 IJOC 的哪个技术领域，计算本身算不算贡献？"
-examples_ar:
-  - "استخدم اختيار موضوع IJOC لهذه المهمة"
-  - "ساعدني في تطبيق اختيار موضوع IJOC على مشروعي الحالي"
 ---
 
 # Topic Selection (ijoc-topic-selection)

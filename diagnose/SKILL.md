@@ -1,23 +1,17 @@
 ---
 name: diagnose
-name_ar: "تشخيص سير عمل AI"
 name_zh: "AI 工作流诊断"
-description_ar: "أجرِ فحصًا تشخيصيًا منهجيًا لسير عمل AI عبر 5 أبعاد للجودة — جودة المطالبات، وكفاءة السياق، وصحة الأدوات، وملاءمة البنية، والسلامة — وأصدر تقريرًا مُقيّمًا بإجراءات معالجة مرتّبة بالأولوية."
 description: Perform a systematic diagnostic scan of an AI workflow across 5 quality dimensions — prompt quality, context efficiency, tool health, architecture fitness, and safety — producing a scored report with prioritized remediation actions.
 description_zh: "对 AI 工作流做系统化诊断扫描，覆盖五个维度：提示词质量、上下文效率、工具健康、架构适配度与安全，输出带评分和按优先级排序的修复建议。感觉工作流不给力时使用。"
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 examples:
   - "Diagnose my AI workflow end to end"
   - "Why are my agent's outputs so poor?"
 examples_zh:
   - "给我的 AI 工作流做一次全面体检"
   - "为什么我的智能体输出质量这么差？"
-examples_ar:
-  - "شخّص سير عمل AI الخاص بي من البداية إلى النهاية"
-  - "لماذا مخرجات وكيلي سيئة إلى هذا الحد؟"
 author: GitHub
 version: 1.0.0
 tags:

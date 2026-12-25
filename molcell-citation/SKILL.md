@@ -1,6 +1,5 @@
 ---
 name: "molcell-citation"
-name_ar: "استشهاد Molecular Cell"
 description: >-
   Use to convert references to the current Cell Press numbered style used by Molecular Cell — superscript numbers in order of first appearance, a reference list numbered in that order, full author lists (no et al.), abbreviated journal names. This is NOT author-date; older Cell Press author-date manuscripts must be renumbered.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - molcell
   - citation
@@ -17,14 +15,10 @@ examples:
   - Use molcell citation for this task
   - Help me apply molcell citation to my current project
 name_zh: "《Molecular Cell》引用格式"
-description_ar: "استخدمه لتحويل المراجع إلى أسلوب Cell Press المرقّم الحالي المستخدم في Molecular Cell — أرقام فُوقية بترتيب الظهور الأول، وقائمة مراجع مرقّمة بذلك الترتيب، وقوائم مؤلفين كاملة (بلا et al.)، وأسماء مجلات مختصرة. هذا ليس مؤلف-سنة؛ المخطوطات الأقدم من Cell Press بأسلوب مؤلف-سنة يجب إعادة ترقيمها."
 description_zh: "把文献改成 Molecular Cell 现行的 Cell Press 顺序编号制：正文用上标数字并按首次出现顺序编号，文末参考文献按该顺序排列，作者写全不用 et al.，期刊名缩写；不是作者—年份制，旧稿需要重新编号。"
 examples_zh:
   - "我的参考文献还是 (Smith et al., 2021) 这种作者—年份格式，帮我改成 Molecular Cell 的上标编号制"
   - "按 Cell Press 要求把参考文献表按首次出现顺序重新编号并补全作者名单"
-examples_ar:
-  - "استخدم استشهاد Molecular Cell لهذه المهمة"
-  - "ساعدني في تطبيق استشهاد Molecular Cell على مشروعي الحالي"
 ---
 
 # Reference Style (molcell-citation)

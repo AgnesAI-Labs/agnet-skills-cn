@@ -1,6 +1,5 @@
 ---
 name: "asplos-workflow"
-name_ar: "سير عمل ASPLOS"
 description: >-
   Use when planning an ASPLOS campaign across the two-deadline cycle — sequencing evidence building, the September 9, 2026 submission gate, author-response windows, the December 21 notification, Major Revision resubmission six weeks later, artifact evaluation, and the April 2027 conference in Crete, with owners per risk.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - asplos
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use asplos workflow for this task
   - Help me apply asplos workflow to my current project
 name_zh: "ASPLOS 投稿流程"
-description_ar: "يُستخدم عند تخطيط حملة ASPLOS عبر دورة الموعدين — ترتيب بناء الأدلة وبوابة تقديم 9 سبتمبر 2026 ونوافذ رد المؤلفين وإشعار 21 ديسمبر وإعادة تقديم المراجعة الكبرى بعد ستة أسابيع وتقييم المصنوعات ومؤتمر أبريل 2027 في كريت، مع مسؤول لكل مخاطرة."
 description_zh: "跨两个截止轮次规划 ASPLOS 投稿全程：证据准备、9 月 9 日投稿门槛、作者答复窗口、12 月 21 日通知、六周后的 Major Revision 重投、产物评估和 2027 年 4 月克里特会议，并按风险明确负责人。"
 examples_zh:
   - "帮我按 ASPLOS 2027 的两个截止轮次倒排投稿、rebuttal 和修订时间表"
   - "ASPLOS 九月轮错过之后什么时候还能投，camera-ready 和会议时间线怎么排？"
-examples_ar:
-  - "استخدم سير عمل ASPLOS لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل ASPLOS على مشروعي الحالي"
 ---
 
 # ASPLOS Workflow

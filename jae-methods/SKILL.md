@@ -1,6 +1,5 @@
 ---
 name: "jae-methods"
-name_ar: "JAE: المناهج"
 description: >-
   Use when designing the empirical (or analytical) approach for a Journal of Accounting and Economics (JAE) manuscript — choosing an identification strategy (natural experiments, DiD, IV, RD) for large-sample archival capital-markets/contracting/disclosure data, or structuring an economic model, so the design can credibly support the economic prediction.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jae
   - methods
@@ -17,14 +15,10 @@ examples:
   - Use jae methods for this task
   - Help me apply jae methods to my current project
 name_zh: "《Journal of Accounting and Economics》研究设计"
-description_ar: "يُستخدم عند تصميم المقاربة التجريبية (أو التحليلية) لمخطوطة في Journal of Accounting and Economics (JAE): اختيار استراتيجية تحديد (التجارب الطبيعية، DiD، IV، RD) لبيانات أرشيفية واسعة العينة لأسواق رأس المال/التعاقد/الإفصاح، أو هيكلة نموذج اقتصادي، بحيث يدعم التصميم التنبؤ الاقتصادي بشكل موثوق."
 description_zh: "为《Journal of Accounting and Economics》（JAE）稿件设计实证或分析研究路径，在自然实验、双重差分、工具变量、断点回归等识别策略中做选择，或构建经济模型，使设计能可信支撑经济学预测。"
 examples_zh:
   - "我的 JAE 论文有预测但无法排除内生性，帮我比较 DiD 和 IV 哪个更可信"
   - "这个披露准则变化的 JAE 研究，帮我设计识别策略并说明处理组为什么是外生的"
-examples_ar:
-  - "استخدم JAE: المناهج لهذه المهمة"
-  - "ساعدني في تطبيق JAE: المناهج على مشروعي الحالي"
 ---
 
 # Research Design & Identification for JAE (jae-methods)

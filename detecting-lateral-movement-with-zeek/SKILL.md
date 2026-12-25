@@ -1,6 +1,5 @@
 ---
 name: "detecting-lateral-movement-with-zeek"
-name_ar: "كشف الحركة الجانبية بـ Zeek"
 description: >-
   'Detect lateral movement in network traffic using Zeek (formerly Bro) log analysis. Parses conn.log, smb_mapping.log, smb_files.log, dce_rpc.log, kerberos.log, and ntlm.log to identify SMB file transfers, NTLM account spray activity, remote service execution, and anomalous internal connections. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - lateral
   - movement
@@ -18,14 +16,10 @@ examples:
   - Use detecting lateral movement with zeek for this task
   - Help me apply detecting lateral movement with zeek to my current project
 name_zh: "Zeek 横向移动检测"
-description_ar: "اكتشف الحركة الجانبية في حركة الشبكة باستخدام تحليل سجلات Zeek (Bro سابقًا). يحلّل conn.log وsmb_mapping.log وsmb_files.log وdce_rpc.log وkerberos.log وntlm.log لتحديد نقل ملفات SMB ونشاط رشّ حسابات NTLM وتنفيذ الخدمات البعيدة والاتصالات الداخلية الشاذة."
 description_zh: "解析 Zeek 的 conn.log、smb_mapping.log、smb_files.log、dce_rpc.log、kerberos.log 和 ntlm.log，识别 SMB 文件传输、NTLM 账号喷洒、远程服务执行和异常内网连接等横向移动迹象。"
 examples_zh:
   - "用 Zeek 的 smb_files.log 和 dce_rpc.log 排查内网横向移动"
   - "分析 dce_rpc 日志找出哪台机器在做远程服务执行"
-examples_ar:
-  - "استخدم كشف الحركة الجانبية بـ Zeek لهذه المهمة"
-  - "ساعدني في تطبيق كشف الحركة الجانبية بـ Zeek على مشروعي الحالي"
 ---
 
 # Detecting Lateral Movement with Zeek

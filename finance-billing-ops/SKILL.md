@@ -1,23 +1,17 @@
 ---
 name: finance-billing-ops
-name_ar: "عمليات الفوترة المالية"
 name_zh: "财务计费核验"
-description_ar: "سير عمل ECC للتحقق القائم على الأدلة من الإيرادات والتسعير والاسترداد وفوترة الفِرق ونماذج الفوترة. يُستخدم عندما يحتاج المستخدم إلى لقطات مبيعات أو مقارنات أسعار أو تشخيص فوترة مزدوجة للفريق أو حقائق فوترة مدعومة بالكود، بدلًا من نصائح دفع عامة."
 description: ECCの証拠優先の収益、価格設定、返金、チーム請求、請求モデルの実態確認ワークフロー。ユーザーが販売スナップショット、価格比較、重複請求の診断、または汎用的な支払いアドバイスではなくコードに裏付けられた請求の実態を必要とする場合に使用します。
 description_zh: "面向 ECC 的证据优先财务工作流：收益状态、定价、退款、团队计费与计费模式的实态核验——用代码证据确认产品真的按网站宣称的方式计费。比 customer-billing-ops（客户救济）覆盖面更广。查账实时态时使用。"
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 examples:
   - "Verify how our pricing actually charges"
   - "Diagnose this duplicate team billing"
 examples_zh:
   - "核验一下我们的定价到底怎么扣费"
   - "查一下团队计费重复的问题"
-examples_ar:
-  - "تحقّق من كيفية احتساب أسعارنا فعليًا"
-  - "شخّص هذه الفوترة المزدوجة للفريق"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

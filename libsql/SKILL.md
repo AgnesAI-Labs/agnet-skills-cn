@@ -1,6 +1,5 @@
 ---
 name: libsql
-name_ar: "قاعدة libSQL للمزامنة عن بُعد"
 description: >-
   Connects JavaScript and TypeScript apps to libSQL, the open-source SQLite fork
   behind Turso, with the @libsql/client SDK: local files, in-memory databases,
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - libsql
   - sqlite
@@ -25,15 +23,11 @@ examples:
   - Use libsql for this task
   - Help me apply libsql to my current project
 name_zh: "libSQL 数据库"
-description_ar: "يربط تطبيقات JavaScript وTypeScript بـ libSQL، تفرع SQLite المفتوح المصدر وراء Turso، عبر SDK ‎@libsql/client: ملفات محلية وقواعد بيانات في الذاكرة وقواعد Turso البعيدة عبر libsql:// أو HTTP ونسخًا مضمّنة تتزامن من السحابة. استخدم هذه المهارة عندما يطلب المستخدم SQLite مع مزامنة عن بُعد أو قاعدة بيانات SQL ملائمة للحافة أو إعداد Turso أو دفعات ومعاملات واستعلامات ذات معاملات باستخدام libSQL."
 description_zh: >-
   使用 @libsql/client 将 JavaScript 和 TypeScript 应用连接到 Turso 背后的开源 SQLite 分支 libSQL，支持本地文件、内存数据库、远程 libSQL 数据库以及从云端同步的嵌入式副本，涵盖批量操作、事务和参数化查询。
 examples_zh:
   - "给这个 Next.js 项目接入 Turso 数据库，用 @libsql/client 查询用户表"
   - "用 libSQL 嵌入式副本实现本地读取、云端同步，顺便演示一下事务写法"
-examples_ar:
-  - "استخدم قاعدة libSQL للمزامنة عن بُعد لهذه المهمة"
-  - "ساعدني في تطبيق قاعدة libSQL للمزامنة عن بُعد على مشروعي الحالي"
 ---
 
 # libSQL

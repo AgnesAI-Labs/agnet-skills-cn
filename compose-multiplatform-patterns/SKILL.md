@@ -1,23 +1,17 @@
 ---
 name: compose-multiplatform-patterns
-name_ar: "أنماط Compose Multiplatform"
 name_zh: "Compose 跨端模式"
-description_ar: "أنماط Compose Multiplatform وJetpack Compose لمشاريع KMP — إدارة الحالة، والتنقل، والسمات، والأداء، وواجهة المستخدم الخاصة بالمنصات."
 description: KMPプロジェクト向けのCompose MultiplatformおよびJetpack Composeパターン — 状態管理、ナビゲーション、テーマ設定、パフォーマンス、プラットフォーム固有のUI。
 description_zh: "KMP 项目的 Compose Multiplatform 与 Jetpack Compose 模式：状态管理、导航、主题、性能与平台特定 UI。用 Compose 构建跨 Android/iOS/桌面/Web 共享 UI 时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 examples:
   - "Structure navigation in Compose Multiplatform"
   - "Share UI between Android and iOS"
 examples_zh:
   - "设计 Compose 跨端的导航结构"
   - "在 Android 和 iOS 之间共享 UI"
-examples_ar:
-  - "هيكل التنقل في Compose Multiplatform"
-  - "شارك واجهة المستخدم بين Android وiOS"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

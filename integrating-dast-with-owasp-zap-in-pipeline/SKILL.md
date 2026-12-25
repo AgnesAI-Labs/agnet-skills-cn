@@ -1,6 +1,5 @@
 ---
 name: "integrating-dast-with-owasp-zap-in-pipeline"
-name_ar: "اختبار DAST باستخدام OWASP ZAP في خطوط الأنابيب"
 description: >-
   Integrates OWASP ZAP (Zed Attack Proxy) into GitHub Actions and GitLab CI pipelines, covering baseline, full, and API scan configuration against running applications, ZAP finding interpretation, scan policy tuning, and DAST quality gates. Use when testing running web apps or REST/GraphQL APIs for XSS, SQLi, CSRF, and auth/authz flaws, or when SAST alone is insufficient and runtime DAST is required for compliance or release gating.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - dast
   - owasp
@@ -19,14 +17,10 @@ examples:
   - Use integrating dast with owasp zap in pipeline for this task
   - Help me apply integrating dast with owasp zap in pipeline to my current project
 name_zh: "OWASP ZAP 流水线 DAST 集成"
-description_ar: "يكامل OWASP ZAP (Zed Attack Proxy) في خطوط أنابيب GitHub Actions وGitLab CI، ويغطي إعداد فحص baseline والفحص الكامل وفحص API ضد التطبيقات قيد التشغيل، وتفسير نتائج ZAP، وضبط سياسة الفحص، وبوابات جودة DAST. استخدمه عند اختبار تطبيقات ويب قيد التشغيل أو واجهات REST/GraphQL بحثًا عن XSS وSQLi وCSRF وثغرات المصادقة/التخويل، أو عندما لا يكفي SAST وحده وتلزم DAST وقت التشغيل للامتثال أو بوابة الإصدار."
 description_zh: "把 OWASP ZAP 集成到 GitHub Actions 和 GitLab CI，对运行中的 Web 应用和 REST/GraphQL API 执行 baseline、full 和 API 扫描，解读发现、调整策略并设置 DAST 质量门禁，检测 XSS、SQL 注入、CSRF 与认证授权缺陷。"
 examples_zh:
   - "在 GitHub Actions 里加一个 OWASP ZAP baseline 扫描 job，产出报告并做门禁"
   - "用 ZAP 对我们的 REST API 跑 DAST 扫描，重点查认证和注入问题"
-examples_ar:
-  - "استخدم اختبار DAST باستخدام OWASP ZAP في خطوط الأنابيب لهذه المهمة"
-  - "ساعدني في تطبيق اختبار DAST باستخدام OWASP ZAP في خطوط الأنابيب على مشروعي الحالي"
 ---
 
 # Integrating DAST with OWASP ZAP in Pipeline

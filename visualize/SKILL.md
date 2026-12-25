@@ -1,23 +1,17 @@
 ---
 name: visualize
-name_ar: "التصوّر"
 name_zh: "结果可视化"
-description_ar: "أنشئ عناصر بصرية مضمّنة للأكواد والشروحات، أو صمّم عناصر واجهة لوحة معلومات OpenClaw دائمة باستخدام show_widget."
 description: Create inline visuals for code and explanations, or author persistent OpenClaw dashboard widgets with show_widget.
 description_zh: "为代码与解释创建内联可视化，或用 show_widget 制作持久的 OpenClaw 仪表盘挂件：架构图、执行追踪、性能、对比、模拟与 UI mockup。看到结果有助于思考时使用；不适合看的就用文本。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Visualize this execution trace"
   - "Build a session dashboard widget"
 examples_zh:
   - "把这条执行追踪画出来"
   - "做一个会话仪表盘挂件"
-examples_ar:
-  - "تصوّر مسار التنفيذ هذا"
-  - "أنشئ عنصر واجهة للوحة معلومات الجلسة"
 author: OpenClaw
 version: 1.0.0
 tags:

@@ -1,6 +1,5 @@
 ---
 name: ara-research-manager
-name_ar: "مدير البحث"
 description: >-
   Records research provenance as a post-task epilogue, scanning conversation
   history at the end of a coding or research session to extract decisions,
@@ -14,7 +13,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ara
   - research recording
@@ -26,15 +24,11 @@ examples:
   - Use ara research manager for this task
   - Help me apply ara research manager to my current project
 name_zh: "ARA 研究过程记录"
-description_ar: "يسجّل أصل البحث كخاتمة بعد المهمة، ويفحص سجل المحادثة في نهاية جلسة البرمجة أو البحث لاستخراج القرارات والتجارب والمسارات المسدودة والادعاءات والقواعد الإرشادية والتحولات، ويكتبها في دليل ara/ بوسوم أصل تميز المستخدم عن الذكاء الاصطناعي. يُستخدم كخاتمة جلسة — لا أثناء التنفيذ أبدًا — للحفاظ على أثر أمين قابل للتدقيق لتطور مشروع البحث فعليًا."
 description_zh: >-
   在编码或研究任务完成后扫描对话历史，提取决策、实验、失败路径、结论和启发式，带用户与 AI 溯源标签写入 ara/ 目录，留下可审计的研究演化记录。
 examples_zh:
   - "这次实验做完了，帮我把关键决策和走过的弯路记到 ara 里"
   - "把本次研究会话的结论和探索树补录成 ARA 记录"
-examples_ar:
-  - "استخدم مدير البحث لهذه المهمة"
-  - "ساعدني في تطبيق مدير البحث على مشروعي الحالي"
 ---
 
 # Live Research Project Manager (Live PM)

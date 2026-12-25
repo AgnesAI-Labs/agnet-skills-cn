@@ -1,23 +1,17 @@
 ---
 name: openclaw-testing
-name_ar: "اختبار OpenClaw"
 name_zh: "OpenClaw 测试策略"
-description_ar: "اختر اختبارات/فحوصات OpenClaw المتناسبة، وشخّص الإخفاقات، وأحل مسائل الإثبات المرتبطة بالبيئة أو الإصدار إلى مالكها."
 description: Choose proportional OpenClaw tests/checks, diagnose failures, route environment-sensitive or release proof to its owner.
 description_zh: "为 OpenClaw 选择与变更相称的测试与检查、诊断失败、并把环境敏感或发布级验证路由给其归属者：PR CI 是默认的广泛证明，不要为跑套件而拖延开 PR。决定怎么测时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Which tests does this change need?"
   - "Diagnose this failing CI check"
 examples_zh:
   - "这次改动需要配哪些测试？"
   - "诊断一下这个失败的 CI 检查"
-examples_ar:
-  - "ما الاختبارات التي يحتاجها هذا التغيير؟"
-  - "شخّص فحص CI الفاشل هذا"
 author: OpenClaw
 version: 1.0.0
 tags:

@@ -1,6 +1,5 @@
 ---
 name: "revacc-writing-style"
-name_ar: "RAST — أسلوب الكتابة"
 description: >-
   Use when the prose is the bottleneck for a Review of Accounting Studies (RAST) manuscript — front-loading the contribution, writing an abstract and introduction that land, and adopting the accounting house voice. Polishes the manuscript; it does not sharpen the contribution claim (revacc-contribution-framing) or build exhibits (revacc-tables-figures).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - revacc
   - style
@@ -17,14 +15,10 @@ examples:
   - Use revacc writing style for this task
   - Help me apply revacc writing style to my current project
 name_zh: "《Review of Accounting Studies》写作风格"
-description_ar: "يُستخدم عندما يكون النص هو عنق الزجاجة لمخطوطة Review of Accounting Studies (RAST) — تقديم المساهمة في المقدمة، وكتابة ملخص ومقدمة مؤثرين، واعتماد الصوت المحاسبي للمجلة. يصقل المخطوطة؛ ولا يشحذ ادعاء المساهمة (revacc-contribution-framing) ولا يبني المعروضات (revacc-tables-figures)."
 description_zh: "打磨《Review of Accounting Studies》（RAST）稿件的英文表达：摘要和引言要开门见山给出贡献与会计含义，正文摆脱被动语态和术语堆砌，贴合该刊快节奏首轮评审的文体。"
 examples_zh:
   - "帮我改一下 RAST 摘要和引言，让贡献一眼能看出来"
   - "这篇分析型论文公式太多，读不出直觉，按 RAST 的文风重写"
-examples_ar:
-  - "استخدم RAST — أسلوب الكتابة لهذه المهمة"
-  - "ساعدني في تطبيق RAST — أسلوب الكتابة على مشروعي الحالي"
 ---
 
 # Writing Style (revacc-writing-style)

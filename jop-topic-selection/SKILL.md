@@ -1,6 +1,5 @@
 ---
 name: "jop-topic-selection"
-name_ar: "اختيار الموضوع في JOP"
 description: >-
   Use when deciding whether a political-science project fits The Journal of Politics (JOP) and which category to target. JOP is a general-interest journal across all subfields that prizes theoretical innovation and methodological diversity, and it counts pages (Research Article <= 35, Short Article <= 10), not words. Helps frame the question and pick the category; it does not collect data.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jop
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use jop topic selection for this task
   - Help me apply jop topic selection to my current project
 name_zh: "《The Journal of Politics》选题定位"
-description_ar: "استخدم هذه المهارة عند تقرير مدى ملاءمة مشروع في العلوم السياسية لمجلة السياسة (The Journal of Politics، JOP) وأي فئة تستهدف. JOP مجلة ذات اهتمام عام تغطي جميع الحقول الفرعية وتقدّر الابتكار النظري والتنوع المنهجي، وتعدّ الصفحات (Research Article ≤35، Short Article ≤10) لا الكلمات. تساعد في تأطير السؤال واختيار الفئة؛ ولا تجمع البيانات."
 description_zh: "判断一个政治学项目是否契合《The Journal of Politics》（JOP）以及该投哪类文章：该刊覆盖全学科各分支、重视理论创新与方法多样、按页数计（研究论文 35 页、短文 10 页），据此帮你筛选问题并选类别。"
 examples_zh:
   - "我这个比较政治学研究适合投 JOP 的 Research Article 还是 Short Article，帮我评估"
   - "帮我把这个想法压测一下 JOP 的契合度，看理论创新够不够、还是该投领域刊"
-examples_ar:
-  - "استخدم اختيار الموضوع في JOP لهذه المهمة"
-  - "ساعدني في تطبيق اختيار الموضوع في JOP على مشروعي الحالي"
 ---
 
 # Topic Selection & Fit (jop-topic-selection)

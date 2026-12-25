@@ -1,6 +1,5 @@
 ---
 name: "implementing-aes-encryption-for-data-at-rest"
-name_ar: "تشفير AES للبيانات المخزنة"
 description: >-
   Guides implementing AES-256 encryption in GCM mode (FIPS 197) for files and data stores at rest, covering key derivation, IV/nonce management, and authenticated encryption. Use when deploying or configuring encryption for data at rest, establishing controls to meet compliance requirements, or reviewing an implementation during a security assessment.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - aes
   - encryption
@@ -19,14 +17,10 @@ examples:
   - Use implementing aes encryption for data at rest for this task
   - Help me apply implementing aes encryption for data at rest to my current project
 name_zh: "静态数据 AES 加密实施"
-description_ar: "يرشد إلى تنفيذ تشفير AES-256 بوضع GCM (FIPS 197) للملفات ومخازن البيانات المخزنة، ويغطي اشتقاق المفاتيح وإدارة IV/nonce والتشفير الموثق. استخدمه عند نشر أو ضبط التشفير للبيانات المخزنة، أو إنشاء عناصر تحكم لتلبية متطلبات الامتثال، أو مراجعة تنفيذ أثناء تقييم أمني."
 description_zh: "指导按 FIPS 197 实施 AES-256-GCM 的静态数据加密，覆盖密钥派生、IV/nonce 管理和认证加密，适用于文件与数据存储加密部署、合规控制建立及安全评估中的实现审查。"
 examples_zh:
   - "用 Python 给这个存储用户资料的数据库设计一套 AES-256-GCM 加密方案，包括 IV 和密钥管理"
   - "审查这份加密代码有没有 IV 重用、密钥派生不当等问题"
-examples_ar:
-  - "استخدم تشفير AES للبيانات المخزنة لهذه المهمة"
-  - "ساعدني في تطبيق تشفير AES للبيانات المخزنة على مشروعي الحالي"
 ---
 # Implementing AES Encryption for Data at Rest
 

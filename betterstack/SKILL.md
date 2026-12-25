@@ -1,6 +1,5 @@
 ---
 name: betterstack
-name_ar: "Better Stack"
 description: >-
   Better Stack (formerly Better Uptime + Logtail) is an observability platform
   that combines uptime monitoring, log management, incident response with
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - uptime
   - logging
@@ -25,15 +23,11 @@ examples:
   - Use betterstack for this task
   - Help me apply betterstack to my current project
 name_zh: "Better Stack 可观测性"
-description_ar: "Better Stack (سابقًا Better Uptime + Logtail) منصة مراقبة تجمع مراقبة التوافر وإدارة السجلات والاستجابة للحوادث مع تصعيد on-call وصفحات الحالة. تُستخدم عندما يطلب المستخدم إعداد مراقبات التوافر أو مراقبة نبضات Heartbeat لمهام cron، أو إنشاء سياسات تصعيد، أو إرسال السجلات عبر @logtail/node أو ناقل Pino، أو إدارة Better Stack عبر API أو مزوّد Terraform، أو نشر تحديثات صفحة الحالة."
 description_zh: >-
   Better Stack 可观测性平台，整合正常运行时间监控、日志管理、带值班升级的事件响应和状态页，支持 API 与 Terraform 管理。
 examples_zh:
   - "给 API 和每晚的定时任务配置 uptime 监控与心跳检测"
   - "用 @logtail/node 把 Node.js 日志接入 Better Stack 并配置告警"
-examples_ar:
-  - "استخدم Better Stack لهذه المهمة"
-  - "ساعدني في تطبيق Better Stack على مشروعي الحالي"
 ---
 
 # Better Stack — Uptime, Logs, and Incident Management

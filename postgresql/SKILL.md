@@ -1,6 +1,5 @@
 ---
 name: postgresql
-name_ar: "PostgreSQL"
 description: >-
   Assists with designing schemas, writing performant queries, managing indexes,
   and operating PostgreSQL databases. Use when working with JSONB, full-text
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 tags:
   - postgresql
   - database
@@ -24,15 +22,11 @@ examples:
   - Use postgresql for this task
   - Help me apply postgresql to my current project
 name_zh: "PostgreSQL 数据库开发"
-description_ar: "تساعد في تصميم المخططات وكتب الاستعلامات عالية الأداء وإدارة الفهارس وتشغيل قواعد PostgreSQL. استخدمها عند العمل مع JSONB أو البحث النصي الكامل أو دوال النوافذ أو CTEs أو أمان مستوى الصف أو النسخ المتماثل أو ضبط الأداء. كلمات مفتاحية: postgresql، postgres، sql، database، jsonb، rls، window functions، cte."
 description_zh: >-
   协助设计 PostgreSQL 表结构、编写高性能查询、管理索引和运维数据库，覆盖 JSONB、全文检索、窗口函数、CTE、行级安全策略、流复制以及性能调优。
 examples_zh:
   - "帮我写一个多租户表的行级安全策略，让每个租户只能看到自己的数据"
   - "这个查询很慢，帮我用窗口函数和索引优化一下"
-examples_ar:
-  - "استخدم PostgreSQL لهذه المهمة"
-  - "ساعدني في تطبيق PostgreSQL على مشروعي الحالي"
 ---
 
 # PostgreSQL

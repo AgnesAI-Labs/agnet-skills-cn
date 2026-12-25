@@ -1,6 +1,5 @@
 ---
 name: "jeem-literature-positioning"
-name_ar: "تحديد الموقع في الأدبيات — JEEM"
 description: >-
   Use when the contribution of a Journal of Environmental Economics and Management (JEEM) manuscript relative to the environmental-economics frontier and its sibling journals is fuzzy or undersold. Stakes the claim against the field; it does not invent evidence or citations.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jeem
   - literature
@@ -18,14 +16,10 @@ examples:
   - Use jeem literature positioning for this task
   - Help me apply jeem literature positioning to my current project
 name_zh: "《Journal of Environmental Economics and Management》文献定位"
-description_ar: "استخدمها عندما تكون مساهمة مخطوطة Journal of Environmental Economics and Management (JEEM) نسبيًا إلى حدود اقتصاديات البيئة ومجلاتها الشقيقة غامضة أو مبخوسة. تثبت الادعاء مقابل المجال؛ ولا تختلق أدلة أو استشهادات."
 description_zh: "把 JEEM 稿件的贡献对准环境与资源经济学前沿及同类期刊，说明研究改变了学界对外部性、管制工具、资源边际或非市场价值的哪一点认识，而不是泛泛的应用微观方法展示。"
 examples_zh:
   - "审稿人说这和政策评估文献差不多，帮我重写 JEEM 稿件的贡献定位"
   - "帮我查明这篇环境经济学论文相对已有 hedonic 和 DiD 研究新在哪里"
-examples_ar:
-  - "استخدم تحديد الموقع في الأدبيات — JEEM لهذه المهمة"
-  - "ساعدني في تطبيق تحديد الموقع في الأدبيات — JEEM على مشروعي الحالي"
 ---
 
 # Literature Positioning (jeem-literature-positioning)

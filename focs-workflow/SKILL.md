@@ -1,6 +1,5 @@
 ---
 name: "focs-workflow"
-name_ar: "دورة عمل FOCS"
 description: >-
   Use when planning a FOCS (IEEE Symposium on Foundations of Computer Science) cycle end to end — working backward from the April 1 deadline, managing the live post-submission summer of the 2026 cycle, coordinating with the STOC beat, preparing the November conference, and scheduling a FOCS 2027 attempt.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - focs
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use focs workflow for this task
   - Help me apply focs workflow to my current project
 name_zh: "FOCS 项目流程"
-description_ar: "استخدمه عند تخطيط دورة FOCS (ندوة IEEE لأساسيات علوم الحاسوب) من البداية إلى النهاية — العمل عكسيًا من موعد 1 أبريل، وإدارة الصيف الحيوي بعد التقديم لدورة 2026، والتنسيق مع إيقاع STOC، والتحضير لمؤتمر نوفمبر، وجدولة محاولة FOCS 2027."
 description_zh: "端到端规划 FOCS 投稿周期：从 4 月 1 日截止倒推排期，管理提交后夏季的等待与评审，协同 STOC 节奏，准备 11 月会议，并安排下一届 FOCS 的再次尝试。"
 examples_zh:
   - "帮我按 FOCS 四月截止日期倒排这一年的研究和投稿计划"
   - "FOCS 今年没赶上，下一届的投稿时间线该怎么安排？"
-examples_ar:
-  - "استخدم دورة عمل FOCS لهذه المهمة"
-  - "ساعدني في تطبيق دورة عمل FOCS على مشروعي الحالي"
 ---
 
 # FOCS Workflow

@@ -1,6 +1,5 @@
 ---
 name: "ectj-topic-selection"
-name_ar: "اختيار موضوع Econometrics Journal"
 description: >-
   Use when deciding whether an econometrics paper fits The Econometrics Journal's leading-case, applied-value bar rather than Journal of Econometrics, Econometric Theory, Quantitative Economics, Review of Economics and Statistics, or a field journal.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ectj
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use ectj topic selection for this task
   - Help me apply ectj topic selection to my current project
 name_zh: "《The Econometrics Journal》选题定位"
-description_ar: "استخدمها عند تقرير ما إذا كانت ورقة اقتصاد قياسي تناسب معيار الحالة الرائدة والقيمة التطبيقية في The Econometrics Journal بدل Journal of Econometrics أو Econometric Theory أو Quantitative Economics أو Review of Economics and Statistics أو مجلة مجال."
 description_zh: "判断计量经济学论文是否契合 The Econometrics Journal 的 leading-case 与应用价值门槛，以及该投 EctJ、Journal of Econometrics、Econometric Theory、Quantitative Economics 还是领域期刊；纯理论成果也要求实证应用。"
 examples_zh:
   - "我的计量方法论文该投 EctJ 还是 Journal of Econometrics，帮我比较一下"
   - "觉得我的结果更偏纯理论，Econometrics Journal 和 Econometric Theory 哪个更合适？"
-examples_ar:
-  - "استخدم اختيار موضوع Econometrics Journal لهذه المهمة"
-  - "ساعدني في تطبيق اختيار موضوع Econometrics Journal على مشروعي الحالي"
 ---
 
 # EctJ Topic Selection

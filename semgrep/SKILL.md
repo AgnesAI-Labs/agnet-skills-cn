@@ -1,6 +1,5 @@
 ---
 name: semgrep
-name_ar: "Semgrep"
 description: >-
   Semgrep is an open-source static analysis tool that finds bugs, security
   vulnerabilities and anti-patterns by matching code patterns. Use it to scan a
@@ -12,7 +11,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - sast
   - code-analysis
@@ -23,15 +21,11 @@ examples:
   - Use semgrep for this task
   - Help me apply semgrep to my current project
 name_zh: "Semgrep 静态分析"
-description_ar: "Semgrep أداة تحليل ثابت مفتوحة المصدر تكتشف الأخطاء والثغرات الأمنية والأنماط المضادة بمطابقة أنماط الكود. يُستخدم لفحص مستودع أو كتابة قواعد YAML مخصصة أو إصلاح النتائج تلقائيًا أو إضافة فحص Semgrep بمخرجات SARIF إلى GitHub Actions أو CI آخر."
 description_zh: >-
   用 Semgrep 基于代码模式做静态分析，查找缺陷、安全漏洞和反模式，支持编写自定义 YAML 规则、自动修复以及输出 SARIF 接入 CI。
 examples_zh:
   - "用 Semgrep 对这个 Node.js API 做一次安全扫描并给出修复建议"
   - "帮我写一条自定义 Semgrep 规则，禁止在代码里继续调用已废弃的工具函数"
-examples_ar:
-  - "استخدم Semgrep لهذه المهمة"
-  - "ساعدني في تطبيق Semgrep على مشروعي الحالي"
 ---
 
 # Semgrep

@@ -1,23 +1,17 @@
 ---
 name: csharp-async
-name_ar: "C# async"
 name_zh: "C# 异步编程"
-description_ar: "احصل على أفضل ممارسات البرمجة غير المتزامنة في C#"
 description: "Get best practices for C# async programming"
 description_zh: "C# 异步编程最佳实践：Async 后缀命名、正确的 await 模式、避免死锁与线程池饥饿。写异步 C# 代码时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Review my async method for pitfalls"
   - "Why is this await blocking the UI thread?"
 examples_zh:
   - "检查一下我的异步方法有没有坑"
   - "为什么这个 await 把 UI 线程卡死了？"
-examples_ar:
-  - "راجع دالتي غير المتزامنة بحثاً عن المزالق"
-  - "لماذا يحجب هذا await خيط واجهة المستخدم؟"
 author: GitHub
 version: 1.0.0
 tags:

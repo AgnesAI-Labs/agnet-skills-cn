@@ -1,6 +1,5 @@
 ---
 name: selfhosted-grid-migration-skill
-name_ar: "ترحيل الشبكات المستضافة ذاتيًا"
 description: >-
   Migrate test automation from self-hosted Selenium Grid, docker-selenium,
   Selenoid, Aerokube Moon, Zalenium, and local
@@ -22,7 +21,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - selfhosted
   - grid
@@ -32,15 +30,11 @@ examples:
   - Use selfhosted grid migration skill for this task
   - Help me apply selfhosted grid migration skill to my current project
 name_zh: "自建测试网格迁移"
-description_ar: "يرحّل أتمتة الاختبار من Selenium Grid المستضاف ذاتيًا وdocker-selenium وSelenoid وAerokube Moon وZalenium وPlaywright/Puppeteer/Cypress/TestCafe/Appium المحلي إلى TestMu AI (سابقًا LambdaTest) بأي لغة أو إطار عمل. يغطي Selenium Grid على localhost:4444 وصور docker-selenium وSelenoid (selenoid:options) وMoon (moon:options ونقاط نهاية Playwright/Puppeteer) وZalenium والاختبارات التي تشغّل المتصفحات أو Appium محليًا. يُستخدم كلما أراد أحد نقل الاختبارات أو تبديلها أو توجيهها من الشبكات المستضافة ذاتيًا والمشغّلات المحلية إلى TestMu AI أو LambdaTest، أو سأل عن مكافئ TestMu أو LT:Options لقدرة أو تهيئة أو علامة CLI أو API من الشبكات المحلية، أو ذكر localhost:4444 أو selenium-hub أو selenium/standalone-chrome أو SE_NODE_MAX_SESSIONS أو selenoid:options أو enableVNC أو moon:options أو aerokube، أو أراد خطة ترحيل أو تقديرًا أو PR أو قائمة تحقق لمستودع على شبكات مستضافة ذاتيًا ومشغّلات محلية، حتى دون كلمة ترحيل."
 description_zh: >-
   把自建 Selenium Grid、docker-selenium、Selenoid、Aerokube Moon、Zalenium 或本地 Playwright/Puppeteer/Cypress/TestCafe/Appium 测试迁移到 TestMu AI，涵盖配置转换、迁移计划与验证。
 examples_zh:
   - "帮我把这个项目里指向 localhost:4444 的 Selenium 测试迁移到 TestMu AI"
   - "我们还在用 Selenoid 和 moon:options，帮我制定一份完整的迁移计划和检查清单"
-examples_ar:
-  - "استخدم ترحيل الشبكات المستضافة ذاتيًا لهذه المهمة"
-  - "ساعدني في تطبيق ترحيل الشبكات المستضافة ذاتيًا على مشروعي الحالي"
 ---
 
 # Self-hosted grids and local runners to TestMu AI migration

@@ -1,6 +1,5 @@
 ---
 name: "water-resources-research"
-name_ar: "مجلة Water Resources Research"
 description: >-
   Use when targeting Water Resources Research (WRR) or deciding whether a hydrology / water-science manuscript fits this venue. Encodes the journal's fit, the quantitative water-science contribution bar, data-and-code deposition expectations, AGU house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - water
   - resources
@@ -18,14 +16,10 @@ examples:
   - Use water resources research for this task
   - Help me apply water resources research to my current project
 name_zh: "《Water Resources Research》期刊匹配"
-description_ar: "يُستخدم عند استهداف مجلة Water Resources Research (WRR) أو تحديد ما إذا كانت مخطوطة في الهيدرولوجيا/علوم المياه تناسب هذه المنصة. يرمّز مدى ملاءمة المجلة، ومعيار المساهمة الكمّية في علوم المياه، وتوقعات إيداع البيانات والكود، والأسلوب البيتي لـ AGU، والتحقق الرسمي عند التقديم، واستدلالات الرفض الإداري."
 description_zh: "判断水文与水资源稿件是否适合投 AGU 刊物《Water Resources Research》。该刊要求在水文物理、化学、生物或社会水文过程及观测建模方法上做出可推广的定量推进，并看重数据与代码存储、AGU 体例和桌拒风险。"
 examples_zh:
   - "我的流域水文模型论文投 Water Resources Research 够不够定量贡献？"
   - "Water Resources Research 投稿前要准备哪些数据代码存储和 AGU 格式要求？"
-examples_ar:
-  - "استخدم مجلة Water Resources Research لهذه المهمة"
-  - "ساعدني في تطبيق مجلة Water Resources Research على مشروعي الحالي"
 ---
 
 # Water Resources Research (water-resources-research)

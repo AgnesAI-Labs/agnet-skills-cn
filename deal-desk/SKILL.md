@@ -1,6 +1,5 @@
 ---
 name: deal-desk
-name_ar: "مكتب الصفقات"
 description: >-
   Use before closing a deal that needs a discount beyond AE authority, has a
   redlined MSA or unclear per-deal economics. Scores it with deal_scorer.py,
@@ -12,7 +11,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - commercial
   - deal-desk
@@ -24,15 +22,11 @@ examples:
   - Use deal desk for this task
   - Help me apply deal desk to my current project
 name_zh: "交易台审核"
-description_ar: "استخدمها قبل إغلاق صفقة تحتاج إلى خصم يتجاوز صلاحية مدير الحساب (AE)، أو تتضمن MSA معدّلًا بالعلامات الحمراء، أو اقتصاديات صفقة غير واضحة. تقيّمها باستخدام deal_scorer.py، وتحدد المعتمدين باستخدام discount_approval_router.py، وتشير إلى البنود المحفوفة بالمخاطر باستخدام terms_redliner.py. لا توافق تلقائيًا أبدًا."
 description_zh: >-
   在成交前审核需要超出销售权限折扣、MSA 有红线修改或单笔经济性不清的交易，用脚本为利润和风险打分、按规则路由到指定审批人并标出有风险的合同条款，从不自动批准。
 examples_zh:
   - "这个单子销售申请 30% 折扣，帮我打分并找出应该由谁审批"
   - "客户把 MSA 改得面目全非，帮我标出有风险的条款并给出审核意见"
-examples_ar:
-  - "استخدم مكتب الصفقات لهذه المهمة"
-  - "ساعدني في تطبيق مكتب الصفقات على مشروعي الحالي"
 ---
 
 # deal-desk

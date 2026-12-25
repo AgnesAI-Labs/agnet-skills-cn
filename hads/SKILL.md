@@ -1,6 +1,5 @@
 ---
 name: hads
-name_ar: "توثيق HADS"
 description: >-
   Use when writing technical documentation that needs to be readable by both
   humans and AI models, converting existing docs to HADS format, validating a
@@ -11,22 +10,17 @@ license: MIT
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 tags:
   - hads
 examples:
   - Use hads for this task
   - Help me apply hads to my current project
 name_zh: "HADS 技术文档规范"
-description_ar: "استخدمه عند كتابة توثيق تقني يجب أن يكون مقروءًا للبشر ونماذج الذكاء الاصطناعي معًا، أو تحويل الوثائق الموجودة إلى تنسيق HADS، أو التحقق من مستند HADS، أو تحسين التوثيق لاستهلاك الذكاء الاصطناعي بكفاءة في الرموز."
 description_zh: >-
   HADS（Human-AI Document Standard）是面向人类与大语言模型共读的 Markdown 技术文档规范，本技能指导按规范编写、转换和校验 HADS 文档，提升 AI 读取时的 token 效率。
 examples_zh:
   - "把这份架构文档改写成符合 HADS 规范的格式"
   - "检查我的 README 是否满足 HADS 文档结构要求"
-examples_ar:
-  - "استخدم توثيق HADS لهذه المهمة"
-  - "ساعدني في تطبيق توثيق HADS على مشروعي الحالي"
 ---
 
 # HADS Claude Skill

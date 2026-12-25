@@ -1,6 +1,5 @@
 ---
 name: trigger-dev
-name_ar: "Trigger.dev للمهام الخلفية"
 description: >-
   Trigger.dev is an open-source background jobs platform for TypeScript:
   long-running tasks with no timeouts, automatic retries, cron schedules,
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - background-jobs
   - cron
@@ -25,15 +23,11 @@ examples:
   - Use trigger dev for this task
   - Help me apply trigger dev to my current project
 name_zh: "Trigger.dev 后台任务"
-description_ar: "Trigger.dev منصة مهام خلفية مفتوحة المصدر لـ TypeScript: مهام طويلة الأمد بلا مهلات، وإعادة محاولات تلقائية، وجداول cron، وانتظارات دائمة، وقوائم وحدود تزامن، تُنشر إلى Trigger.dev Cloud أو ذاتيًا. يُستخدم عندما يريد المستخدم تشغيل مهام خلفية أو مهام مجدولة أو cron في TypeScript، أو نقل العمل خارج معالج الطلبات، أو إعادة محاولة استدعاءات API المتقطعة، أو الانتظار ساعات أو أيامًا داخل مهمة، أو استبدال BullMQ وRedis."
 description_zh: >-
   Trigger.dev 是面向 TypeScript 的开源后台任务平台，支持无超时长的长任务、自动重试、cron 定时、持久化等待、队列与并发限制，可部署到 Trigger.dev Cloud 或自托管，适合把工作移出请求处理流程和替换 BullMQ。
 examples_zh:
   - "用 Trigger.dev 写一个每天定时执行的 TypeScript 任务，失败自动重试"
   - "把这段耗时的 API 调用从接口里挪到 Trigger.dev 后台任务，并等待外部回调"
-examples_ar:
-  - "استخدم Trigger.dev للمهام الخلفية لهذه المهمة"
-  - "ساعدني في تطبيق Trigger.dev للمهام الخلفية على مشروعي الحالي"
 ---
 
 # Trigger.dev

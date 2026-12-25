@@ -1,6 +1,5 @@
 ---
 name: "jacs-results-framing"
-name_ar: "JACS: تأطير النتائج"
 description: >-
   Use when the chemical advance and its significance are not yet sharp for a Journal of the American Chemical Society (JACS) manuscript. Shapes the narrative and claims — it does not generate new data or fix characterization gaps.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jacs
   - results
@@ -18,14 +16,10 @@ examples:
   - Use jacs results framing for this task
   - Help me apply jacs results framing to my current project
 name_zh: "《Journal of the American Chemical Society》成果凝练"
-description_ar: "يُستخدم عندما لا يكون التقدم الكيميائي وأهميته واضحين بعد لمخطوطة في مجلة الجمعية الأمريكية للكيمياء (JACS). يشكّل السرد والادعاءات، ولا يولّد بيانات جديدة أو يعالج فجوات التوصيف."
 description_zh: "把 JACS 稿件的化学进展和意义讲清楚：把摘要和引言写成有明确推进的叙事，构建从证据到结论的主张链，用数据展示意义而非只写重要和新颖；不生成新数据，也不修补表征缺口。"
 examples_zh:
   - "我的 JACS 稿子被说成实验清单，帮我把核心化学进展讲成一个完整故事"
   - "帮我重写摘要，把这项工作的新意和广泛影响明确表达出来"
-examples_ar:
-  - "استخدم JACS: تأطير النتائج لهذه المهمة"
-  - "ساعدني في تطبيق JACS: تأطير النتائج على مشروعي الحالي"
 ---
 
 # Framing the Chemical Advance (jacs-results-framing)

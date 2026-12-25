@@ -1,6 +1,5 @@
 ---
 name: "detecting-privilege-escalation-in-kubernetes-pods"
-name_ar: "كشف تصعيد الامتيازات في Kubernetes"
 description: >-
   Detects and prevents privilege escalation inside Kubernetes pods by combining admission control (OPA policies), runtime monitoring (Falco), and audit log analysis of security contexts, Linux capabilities, and syscall patterns. Use when investigating a pod running as root or privileged, hardening workloads against in-pod escalation, or hunting for containers exceeding their intended scope. Keywords: allowPrivilegeEscalation, runAsRoot, capabilities, securityContext, OPA, Falco, audit log. Do not use for escalation through RBAC and service-account permissions - use auditing-kubernetes-rbac-privilege-escalation.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - privilege
   - escalation
@@ -19,14 +17,10 @@ examples:
   - Use detecting privilege escalation in kubernetes pods for this task
   - Help me apply detecting privilege escalation in kubernetes pods to my current project
 name_zh: "Kubernetes Pod 提权检测"
-description_ar: "يكشف ويمنع تصعيد الامتيازات داخل حاويات Kubernetes pods عبر الجمع بين التحكم في القبول (سياسات OPA)، ومراقبة وقت التشغيل (Falco)، وتحليل سجلات التدقيق لسياقات الأمان وقدرات Linux وأنماط نداءات النظام. استخدمها عند التحقيق في pod يعمل كـ root أو متميز، أو تقوية الأحمال ضد التصعيد داخل الـ pod، أو البحث عن حاويات تتجاوز نطاقها المقصود. الكلمات المفتاحية: allowPrivilegeEscalation، runAsRoot، capabilities، securityContext، OPA، Falco، audit log. لا تستخدمها للتصعيد عبر RBAC وأذونات حسابات الخدمة — استخدم auditing-kubernetes-rbac-privilege-escalation."
 description_zh: "结合准入控制（OPA 策略）、运行时监控（Falco）和审计日志分析，检查安全上下文、Linux 能力与系统调用模式，检测并阻止 Pod 内提权，适用于排查以 root 或特权运行的 Pod。"
 examples_zh:
   - "排查集群里有哪些 Pod 设置了 allowPrivilegeEscalation 或以 root 运行"
   - "用 OPA 准入策略禁止特权容器，并用 Falco 监控 Pod 内异常 syscall"
-examples_ar:
-  - "استخدم كشف تصعيد الامتيازات في Kubernetes لهذه المهمة"
-  - "ساعدني في تطبيق كشف تصعيد الامتيازات في Kubernetes على مشروعي الحالي"
 ---
 
 # Detecting Privilege Escalation in Kubernetes Pods

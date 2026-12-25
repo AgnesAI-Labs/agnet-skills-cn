@@ -1,6 +1,5 @@
 ---
 name: "spq-review-process"
-name_ar: "عملية المراجعة في SPQ"
 description: >-
   Use to understand how Social Psychology Quarterly (SPQ) evaluates a manuscript — masked (blinded) review, the blinding check that temporarily rejects under-blinded papers, what reviewers from different sociological-social-psychology traditions weigh, and the reject / revise-and-resubmit / accept decision pattern. Sets expectations and shapes the paper to survive review; it does not contact editors.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - spq
   - review
@@ -18,14 +16,10 @@ examples:
   - Use spq review process for this task
   - Help me apply spq review process to my current project
 name_zh: "《Social Psychology Quarterly》审稿流程"
-description_ar: "استخدمه لفهم كيفية تقييم Social Psychology Quarterly (SPQ) للمخطوطات — المراجعة مجهولة الهوية (blinded)، وفحص الإخفاء الذي يرفض مؤقتًا الأوراق ناقصة الإخفاء، وما يزنه المحكّمون من تقاليد مختلفة في علم النفس الاجتماعي السوسيولوجي، ونمط قرار الرفض / المراجعة وإعادة التقديم / القبول. يضبط التوقعات ويشكّل الورقة لتصمد في المراجعة؛ ولا يتواصل مع المحررين."
 description_zh: "说明 SPQ 的评审方式：采用匿名评审，并会在送审前检查匿名是否到位、未做好遮蔽的稿件会被暂时退回；不同社会学社会心理学传统的审稿人各有权重，决定分为拒稿、修改再投与录用。"
 examples_zh:
   - "帮我了解 SPQ 的遮蔽审稿流程和被暂时退回的常见原因"
   - "SPQ 从投稿到决定大概怎么走，不同传统的审稿人看重什么"
-examples_ar:
-  - "استخدم عملية المراجعة في SPQ لهذه المهمة"
-  - "ساعدني في تطبيق عملية المراجعة في SPQ على مشروعي الحالي"
 ---
 
 # Review Process (spq-review-process)

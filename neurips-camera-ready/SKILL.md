@@ -1,6 +1,5 @@
 ---
 name: "neurips-camera-ready"
-name_ar: "النسخة النهائية لـ NeurIPS"
 description: >-
   Use when preparing accepted NeurIPS papers for camera-ready upload, de-anonymization, final checklist, code/data release, OpenReview metadata, and post-acceptance obligations.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - neurips
   - camera
@@ -18,14 +16,10 @@ examples:
   - Use neurips camera ready for this task
   - Help me apply neurips camera ready to my current project
 name_zh: "NeurIPS 最终版准备"
-description_ar: "استخدمه عند إعداد أوراق NeurIPS المقبولة لرفع النسخة النهائية، وإزالة إخفاء الهوية، وقائمة التحقق النهائية، وإصدار الكود/البيانات، وبيانات OpenReview، والتزامات ما بعد القبول."
 description_zh: "论文被 NeurIPS 录用后，处理最终版上传的全套事项：解除匿名、核对官方最终模板与清单、补足允许新增的一页、准备开放获取的代码与数据、填写 OpenReview 元数据和会议注册等录用后义务。这个阶段会把匿名评审材料变成公开学术记录，适合录用后逐项完成。"
 examples_zh:
   - "论文中了 NeurIPS，帮我检查 camera-ready 要解匿和补哪些材料"
   - "NeurIPS 最终版清单和代码公开分别有什么要求？"
-examples_ar:
-  - "استخدم النسخة النهائية لـ NeurIPS لهذه المهمة"
-  - "ساعدني في تطبيق النسخة النهائية لـ NeurIPS على مشروعي الحالي"
 ---
 
 # NeurIPS Camera-Ready

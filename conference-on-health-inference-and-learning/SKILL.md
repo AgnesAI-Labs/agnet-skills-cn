@@ -1,6 +1,5 @@
 ---
 name: "conference-on-health-inference-and-learning"
-name_ar: "مؤتمر الاستدلال والتعلم في الصحة (CHIL)"
 description: >-
   Use when targeting Conference on Health, Inference, and Learning (CHIL) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for AI for health.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - conference
   - health
@@ -19,14 +17,10 @@ examples:
   - Use conference on health inference and learning for this task
   - Help me apply conference on health inference and learning to my current project
 name_zh: "CHIL 会议匹配"
-description_ar: "استخدمه عند استهداف Conference on Health, Inference, and Learning (CHIL) أو تقرير ما إذا كانت مخطوطة علوم حاسوب تناسب هذه المنصة. يشفّر ملاءمة المؤتمر والتأطير ومعيار الأدلة وفحوصات دورة التقديم وموقف الرد ومخاطر الرفض المكتبي للذكاء الاصطناعي في الصحة."
 description_zh: "判断医疗机器学习、临床推断、健康系统、公平性与部署约束论文是否适合投 Conference on Health, Inference, and Learning（CHIL），强调临床依据、验证纪律和明确使用场景；覆盖会议契合、框架与证据要求、审稿回复与桌拒风险。"
 examples_zh:
   - "我这篇基于电子病历的临床风险预测论文适合投 CHIL 吗？"
   - "帮我按 CHIL 的临床验证要求改写论文的贡献与局限性"
-examples_ar:
-  - "استخدم مؤتمر الاستدلال والتعلم في الصحة (CHIL) لهذه المهمة"
-  - "ساعدني في تطبيق مؤتمر الاستدلال والتعلم في الصحة (CHIL) على مشروعي الحالي"
 ---
 
 # Conference on Health, Inference, and Learning (CHIL)

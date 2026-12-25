@@ -1,6 +1,5 @@
 ---
 name: blog-article-design
-name_ar: "تصميم مقالات المدونة"
 description: >-
   Design and implement high-quality blog post and article page layouts with
   professional typography, spacing, and visual hierarchy. Use when building blog
@@ -12,7 +11,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - blog-design
   - typography
@@ -23,15 +21,11 @@ examples:
   - Use blog article design for this task
   - Help me apply blog article design to my current project
 name_zh: "博客文章页面设计"
-description_ar: "تصميم وتنفيذ تخطيطات عالية الجودة لصفحات منشورات المدونة والمقالات بخطوط احترافية وتباعد وتسلسل بصري. تُستخدم عند بناء صفحات المدونات أو قوالب المقالات أو قارئات الوثائق التقنية أو صفحات حالات الاستخدام أو تخطيطات المحتوى الطويل. تغطي السمات الداكنة والفاتحة."
 description_zh: >-
   设计并实现高质量博客文章和长文页面布局，涵盖排版比例、间距、视觉层级、代码块和表格样式，并适配深浅主题。
 examples_zh:
   - "帮我给技术博客文章页设计一套排版样式，正文行宽控制在 60 到 70 个字符"
   - "用 Tailwind 实现深色主题下的文章模板，包含面包屑和元信息"
-examples_ar:
-  - "استخدم تصميم مقالات المدونة لهذه المهمة"
-  - "ساعدني في تطبيق تصميم مقالات المدونة على مشروعي الحالي"
 ---
 
 # Blog & Article Design

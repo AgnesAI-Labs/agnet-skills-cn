@@ -1,6 +1,5 @@
 ---
 name: "analyzing-outlook-pst-for-email-forensics"
-name_ar: "التحليل الجنائي لملفات Outlook PST"
 description: >-
   Parse Microsoft Outlook PST and OST files using libpff and pst-utils to extract message content, headers, attachments, deleted items, and MAPI metadata, including recovery of items from the Recoverable Items folder. Use when conducting email forensic investigations, legal e-discovery, or incident response that requires reconstructing communication patterns or tracing message routing from Outlook archives.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - outlook
   - pst
@@ -19,14 +17,10 @@ examples:
   - Use analyzing outlook pst for email forensics for this task
   - Help me apply analyzing outlook pst for email forensics to my current project
 name_zh: "Outlook PST 邮件取证"
-description_ar: "يحلل ملفات Microsoft Outlook PST وOST باستخدام libpff وpst-utils لاستخراج محتوى الرسائل والترويسات والمرفقات والعناصر المحذوفة وبيانات MAPI الوصفية، بما في ذلك استعادة العناصر من مجلد Recoverable Items. يُستخدم عند إجراء تحقيقات جنائية للبريد الإلكتروني أو الاكتشاف القانوني الإلكتروني أو الاستجابة للحوادث التي تتطلب إعادة بناء أنماط التواصل أو تتبع توجيه الرسائل من أرشيفات Outlook."
 description_zh: "用 libpff 和 pst-utils 解析 Outlook PST/OST 文件，提取邮件内容、头部、附件、删除邮件和 MAPI 元数据，并能从 Recoverable Items 目录恢复已删条目；适用于邮件取证、法律电子发现和事件响应中的通信还原。"
 examples_zh:
   - "解析这个 PST 归档，把已删除邮件和附件都提取出来"
   - "分析嫌疑人 Outlook 的 PST 文件，还原收发件人通信记录"
-examples_ar:
-  - "استخدم التحليل الجنائي لملفات Outlook PST لهذه المهمة"
-  - "ساعدني في تطبيق التحليل الجنائي لملفات Outlook PST على مشروعي الحالي"
 ---
 
 # Analyzing Outlook PST for Email Forensics

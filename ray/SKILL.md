@@ -1,6 +1,5 @@
 ---
 name: ray
-name_ar: "Ray"
 description: >-
   Framework for scaling Python applications from a laptop to a cluster. Includes
   Ray Core
@@ -15,7 +14,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - distributed-computing
   - model-serving
@@ -26,15 +24,11 @@ examples:
   - Use ray for this task
   - Help me apply ray to my current project
 name_zh: "Ray 分布式计算"
-description_ar: "إطار عمل لتوسيع تطبيقات Python من حاسوب محمول إلى عنقود. يتضمن Ray Core للحوسبة الموزعة، وRay Serve لخدمة النماذج، وRay Tune لتحسين المعاملات الفائقة، وRay Data لمعالجة البيانات الموزعة."
 description_zh: >-
   将 Python 应用从笔记本扩展到集群的分布式计算框架，包含 Ray Core 任务与 Actor、Ray Serve 模型服务、Ray Tune 超参优化和 Ray Data 数据处理。
 examples_zh:
   - "用 Ray Core 把这批并行计算任务分发到集群上跑"
   - "用 Ray Serve 部署一个多模型推理管线"
-examples_ar:
-  - "استخدم Ray لهذه المهمة"
-  - "ساعدني في تطبيق Ray على مشروعي الحالي"
 ---
 
 # Ray

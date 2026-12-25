@@ -1,6 +1,5 @@
 ---
 name: brainstorming-research-ideas
-name_ar: "العصف الذهني لأفكار البحث"
 description: >-
   Guides researchers through structured ideation frameworks to discover
   high-impact research directions. Use when exploring new problem spaces,
@@ -11,7 +10,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - research ideation
   - brainstorming
@@ -22,15 +20,11 @@ examples:
   - Use brainstorming research ideas for this task
   - Help me apply brainstorming research ideas to my current project
 name_zh: "科研选题头脑风暴"
-description_ar: "يرشد الباحثين عبر أطر توليد أفكار منظمة لاكتشاف اتجاهات بحثية عالية الأثر. تُستخدم عند استكشاف مساحات مشكلات جديدة، أو التحوّل بين المشاريع، أو البحث عن زوايا مبتكرة لعمل قائم."
 description_zh: >-
   提供十种结构化头脑风暴框架（问题优先思维、抽象阶梯、矛盾搜寻、类比迁移等），帮助研究者从模糊兴趣出发发掘高影响力研究方向，适用于开题、切换方向或寻找现有工作的新视角。
 examples_zh:
   - "我在做联邦学习，想换个方向，帮我用几种框架发散几个有潜力的研究选题"
   - "准备和导师开头脑风暴会，帮我把一个还不成熟的想法打磨成可验证的研究问题"
-examples_ar:
-  - "استخدم العصف الذهني لأفكار البحث لهذه المهمة"
-  - "ساعدني في تطبيق العصف الذهني لأفكار البحث على مشروعي الحالي"
 ---
 
 # Research Idea Brainstorming

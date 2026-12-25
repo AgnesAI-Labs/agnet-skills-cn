@@ -1,23 +1,17 @@
 ---
 name: search-first
-name_ar: "ابحث أولًا"
 name_zh: "先搜后写"
-description_ar: "سير عمل يبدأ بالبحث قبل البرمجة. ابحث عن الأدوات والمكتبات والأنماط الموجودة قبل كتابة شفرة مخصصة. ينظم منهج «ابحث عن الحلول الموجودة قبل التنفيذ». يُستخدم عند بدء ميزات جديدة أو إضافة وظائف."
 description: "Research-before-coding workflow. Search for existing tools, libraries, and patterns before writing custom code. Systematizes the \"search for existing solutions before implementing\" approach. Use when starting new features or adding functionality."
 description_zh: "研究优先的编码工作流：写自定义代码之前先搜索现成的工具、库与模式，系统化落实先找轮子再造轮子。开始新特性或加功能时使用。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 examples:
   - "Find an existing library before we build this"
   - "Search for prior art on this problem"
 examples_zh:
   - "动手之前先找找现成的库"
   - "搜一下这个问题有没有前人方案"
-examples_ar:
-  - "ابحث عن مكتبة موجودة قبل أن نبني هذا"
-  - "ابحث عن أعمال سابقة حول هذه المشكلة"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

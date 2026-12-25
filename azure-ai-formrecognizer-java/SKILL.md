@@ -1,8 +1,6 @@
 ---
 name: azure-ai-formrecognizer-java
-name_ar: "Azure AI Document Intelligence (Java)"
 name_zh: "Azure 文档智能 Java"
-description_ar: "Azure AI Document Intelligence SDK لـ Java (com.azure:azure-ai-documentintelligence). يُستخدم لاستخراج النص والجداول وأزواج القيمة-المفتاح من المستندات والإيصالات والفواتير والهويات أو بناء نماذج مستندات مخصصة. التشغيلات: «document intelligence java» و«form recognizer java» و«extract text from PDF java» و«OCR document java» و«analyze invoice receipt java» و«custom document model java» و«document classification java»."
 description: |-
   Azure AI Document Intelligence SDK for Java (com.azure:azure-ai-documentintelligence).
   Use for extracting text, tables, key-value pairs from documents, receipts, invoices, IDs, or building custom document models.
@@ -12,16 +10,12 @@ description_zh: "Azure AI Document Intelligence Java SDK（原 Form Recognizer�
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 examples:
   - "Extract key-value pairs from this receipt in Java"
   - "Train a custom document model"
 examples_zh:
   - "在 Java 里从这张收据抽键值对"
   - "训练一个自定义文档模型"
-examples_ar:
-  - "استخرج أزواج القيمة-المفتاح من هذا الإيصال في Java"
-  - "درّب نموذج مستند مخصصًا"
 author: Microsoft
 version: 1.0.0
 tags:

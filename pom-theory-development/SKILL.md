@@ -1,6 +1,5 @@
 ---
 name: "pom-theory-development"
-name_ar: "تطوير نظرية POM"
 description: >-
   Use when building the model or mechanism for a Production and Operations Management (POM) manuscript — formalizing assumptions, deriving equilibria/propositions for analytical work, or developing OM hypotheses for empirical/behavioral work. Builds the argument; it does not run the analysis (pom-data-analysis) or frame the contribution (pom-contribution-framing).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - pom
   - theory
@@ -18,14 +16,10 @@ examples:
   - Use pom theory development for this task
   - Help me apply pom theory development to my current project
 name_zh: "《Production and Operations Management》模型与理论构建"
-description_ar: "يُستخدم عند بناء النموذج أو الآلية لمخطوطة Production and Operations Management (POM) — صياغة الافتراضات، أو اشتقاق التوازنات/القضايا للعمل التحليلي، أو تطوير فرضيات OM للعمل التجريبي/السلوكي. يبني الحجة؛ ولا يجري التحليل (pom-data-analysis) ولا يؤطر المساهمة (pom-contribution-framing)."
 description_zh: "为《Production and Operations Management》（POM）稿件构建模型或机制：规范化假设、推导解析模型的均衡与命题，或为实证、行为研究发展运营管理假设。只搭论证，不跑分析也不框定贡献。"
 examples_zh:
   - "审稿人说我的 POM 模型假设在运营上没依据，帮我重新论证假设"
   - "这篇实证只有相关性，帮我补上运营管理机制和假设推导"
-examples_ar:
-  - "استخدم تطوير نظرية POM لهذه المهمة"
-  - "ساعدني في تطبيق تطوير نظرية POM على مشروعي الحالي"
 ---
 
 # Model & Theory Development (pom-theory-development)

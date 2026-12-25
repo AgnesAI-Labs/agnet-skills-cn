@@ -1,6 +1,5 @@
 ---
 name: "colt-related-work"
-name_ar: "الأعمال ذات الصلة في COLT"
 description: >-
   Use when positioning a COLT (Conference on Learning Theory) submission against prior bounds and models — building the known-versus-new comparison across COLT/ALT lineage, STOC/FOCS, NeurIPS-and-ICML theory tracks, statistics journals, and arXiv concurrency, while respecting anonymity and the parallel-submission rules.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - colt
   - related
@@ -18,14 +16,10 @@ examples:
   - Use colt related work for this task
   - Help me apply colt related work to my current project
 name_zh: "COLT 相关工作"
-description_ar: "استخدمه عند تحديد موقع تقديم COLT (Conference on Learning Theory) مقابل الحدود والنماذج السابقة — بناء مقارنة المعروف بالمُستحدث عبر سلالة COLT/ALT وSTOC/FOCS ومسارات النظرية في NeurIPS وICML والمجلات الإحصائية وتزامن arXiv، مع احترام الإخفاء وقواعد التقديم المتوازي."
 description_zh: "帮 COLT 投稿在已知与新颖结果之间建立定量对比：覆盖 COLT/ALT、STOC/FOCS、NeurIPS/ICML 理论 track、统计期刊和 arXiv 并行工作，写出各结果的模型、假设、界和增量类型，同时遵守匿名和并行投稿规则。"
 examples_zh:
   - "帮我做一张 COLT 相关工作对比表，列清每个近邻结果的模型、界和我的增量"
   - "帮我检查 COLT 相关工作的引用是否符合并行投稿和匿名规则"
-examples_ar:
-  - "استخدم الأعمال ذات الصلة في COLT لهذه المهمة"
-  - "ساعدني في تطبيق الأعمال ذات الصلة في COLT على مشروعي الحالي"
 ---
 
 # COLT Related Work

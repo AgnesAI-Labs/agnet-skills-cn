@@ -1,6 +1,5 @@
 ---
 name: notification-system
-name_ar: "نظام الإشعارات"
 description: >-
   Designs and implements multi-channel notification systems with email, push,
   and in-app delivery. Use when you need to build a notification service, set up
@@ -15,7 +14,6 @@ license: Apache-2.0
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 tags:
   - notifications
   - messaging
@@ -26,15 +24,11 @@ examples:
   - Use notification system for this task
   - Help me apply notification system to my current project
 name_zh: "多渠道通知系统"
-description_ar: "يصمم وينفّذ أنظمة إشعارات متعددة القنوات مع البريد والدفع والإشعارات داخل التطبيق. استخدمه عند الحاجة إلى بناء خدمة إشعارات، أو إعداد تفضيلات إشعار المستخدم، أو إنشاء خطوط تسليم، أو تنفيذ منطق إعادة المحاولة للإشعارات الفاشلة، أو توجيه الرسائل عبر القنوات. كلمات التشغيل: notification system، push notifications، email notifications، in-app notifications، notification preferences، delivery tracking، unsubscribe، notification routing."
 description_zh: >-
   设计和实现覆盖邮件、推送与应用内消息的多渠道通知系统，包含渠道路由、用户偏好设置、模板渲染、投递追踪、失败重试与退订合规。
 examples_zh:
   - "帮我设计一套支持邮件、短信和站内信的通知服务，带重试和退订功能。"
   - "给用户加一个通知偏好设置，能按通知类型分别开关邮件和推送。"
-examples_ar:
-  - "استخدم نظام الإشعارات لهذه المهمة"
-  - "ساعدني في تطبيق نظام الإشعارات على مشروعي الحالي"
 ---
 
 # Notification System

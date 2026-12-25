@@ -1,6 +1,5 @@
 ---
 name: "jwe-topic-international"
-name_ar: "اختيار الموضوع الدولي في مجلة الاقتصاد العالمي"
 description: >-
   Use to sharpen a 《世界经济》 (The Journal of World Economy) topic into a causal question seen through an international / open-economy lens — turning a vague "global" angle into a well-posed open-economy treatment-effect or general-equilibrium question. Use after fit is confirmed, before the literature review.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jwe
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use jwe topic international for this task
   - Help me apply jwe topic international to my current project
 name_zh: "《世界经济》国际视角选题"
-description_ar: "استخدمها لصقل موضوع لمجلة الاقتصاد العالمي (《世界经济》) إلى سؤال سببي يُنظر إليه من منظور دولي / اقتصاد مفتوح — بتحويل زاوية «عالمية» غامضة إلى سؤال محدد جيد الصياغة حول أثر المعالجة أو التوازن العام في اقتصاد مفتوح. استخدمها بعد تأكيد الملاءمة، وقبل استعراض الأدبيات."
 description_zh: "把《世界经济》的选题打磨成开放经济视角下的因果问句，借助进口渗透、出口依赖或全球价值链暴露度界定处理组，将笼统的全球化话题升级为可识别的处理效应或一般均衡命题。适合选刊定位确认后、写文献综述之前使用。"
 examples_zh:
   - "我有个省级面板数据想投《世界经济》，帮我把选题改成开放经济因果问句"
   - "这个题目国际性只是背景，帮我按进口渗透和出口依赖重新立一下问句"
-examples_ar:
-  - "استخدم اختيار الموضوع الدولي في مجلة الاقتصاد العالمي لهذه المهمة"
-  - "ساعدني في تطبيق اختيار الموضوع الدولي في مجلة الاقتصاد العالمي على مشروعي الحالي"
 ---
 
 # 国际视角选题（jwe-topic-international）

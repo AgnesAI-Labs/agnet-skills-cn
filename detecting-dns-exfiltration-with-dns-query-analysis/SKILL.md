@@ -1,6 +1,5 @@
 ---
 name: "detecting-dns-exfiltration-with-dns-query-analysis"
-name_ar: "كشف تسريب DNS بتحليل الاستعلامات"
 description: >-
   Detect data exfiltration via DNS tunneling (tools like iodine, dnscat2, dns2tcp) by analyzing query entropy, subdomain length, query volume to single domains, TXT/CNAME/NULL record abuse, and oversized response payloads using passive DNS monitoring and statistical/ML methods. Use when hunting for covert DNS-based data exfiltration or building a passive DNS anomaly detection capability.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - dns
   - exfiltration
@@ -19,14 +17,10 @@ examples:
   - Use detecting dns exfiltration with dns query analysis for this task
   - Help me apply detecting dns exfiltration with dns query analysis to my current project
 name_zh: "DNS 数据外泄查询分析检测"
-description_ar: "اكتشف تسريب البيانات عبر نفق DNS (أدوات مثل iodine وdnscat2 وdns2tcp) بتحليل إنتروبيا الاستعلام وطول النطاق الفرعي وحجم الاستعلام لنطاق واحد وإساءة سجلات TXT/CNAME/NULL والحمولات الاستجابية المفرطة باستخدام مراقبة DNS السلبية والأساليب الإحصائية/التعلم الآلي. استخدمها عند البحث عن تسريب بيانات خفي عبر DNS أو بناء قدرة كشف شذوذ DNS سلبي."
 description_zh: "通过被动 DNS 监控和统计/机器学习方法，分析查询熵、子域名长度、对单一域名的查询量、TXT/CNAME/NULL 记录滥用和超大响应载荷，识别 iodine、dnscat2、dns2tcp 等 DNS 隧道外泄。"
 examples_zh:
   - "分析被动 DNS 日志，找出子域名很长且熵值异常高的外泄隧道"
   - "检查有没有主机在短时间内对单个域名发起大量 TXT 查询"
-examples_ar:
-  - "استخدم كشف تسريب DNS بتحليل الاستعلامات لهذه المهمة"
-  - "ساعدني في تطبيق كشف تسريب DNS بتحليل الاستعلامات على مشروعي الحالي"
 ---
 
 # Detecting DNS Exfiltration with DNS Query Analysis

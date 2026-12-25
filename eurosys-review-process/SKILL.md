@@ -1,6 +1,5 @@
 ---
 name: "eurosys-review-process"
-name_ar: "عملية مراجعة EuroSys"
 description: >-
   Use when reasoning about how EuroSys decides papers — the two independent yearly rounds feeding one April conference, HotCRP double-blind reviewing, the accept/revise/reject outcome triple, the same-season resubmission ban after rejection, and community structures like the Shadow PC that shape who reviews.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - eurosys
   - review
@@ -18,14 +16,10 @@ examples:
   - Use eurosys review process for this task
   - Help me apply eurosys review process to my current project
 name_zh: "EuroSys 审稿流程"
-description_ar: "استخدمه عند التفكير في كيفية قرار EuroSys للأوراق — الجولتان السنويتان المستقلتان اللتان تغذيان مؤتمرًا واحدًا في أبريل، والمراجعة مزدوجة التعمية على HotCRP، وثلاثية النتائج قبول/مراجعة/رفض، وحظر إعادة التقديم في الموسم نفسه بعد الرفض، والهياكل المجتمعية مثل Shadow PC التي تشكل من يراجع."
 description_zh: "理解 EuroSys 的决策机制：每年春秋两轮独立投稿汇入四月会议、HotCRP 双盲评审、accept/revise/reject 三种结果、拒稿后同季不得重投，以及 Shadow PC 等社区机制对评审的影响。"
 examples_zh:
   - "EuroSys 被拒了以后同一季还能重投吗？"
   - "EuroSys 的 revise 和重投有什么区别，评审会怎么处理？"
-examples_ar:
-  - "استخدم عملية مراجعة EuroSys لهذه المهمة"
-  - "ساعدني في تطبيق عملية مراجعة EuroSys على مشروعي الحالي"
 ---
 
 # EuroSys Review Process

@@ -1,6 +1,5 @@
 ---
 name: temporal
-name_ar: "Temporal"
 description: >-
   Temporal is a durable execution platform: you write workflows as ordinary code
   and the server replays them after crashes, so long-running processes survive
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - temporal
   - workflow
@@ -24,15 +22,11 @@ examples:
   - Use temporal for this task
   - Help me apply temporal to my current project
 name_zh: "Temporal 工作流编排"
-description_ar: "Temporal منصة تنفيذ دائم: تكتب سير العمل كشيفرة عادية ويعيد الخادم تشغيلها بعد الانهيارات، فتصمد العمليات طويلة الأمد عبر إعادة التشغيل. استخدمه عندما يطلب المستخدم تنسيق الخدمات المصغرة، أو بناء sagas بتعويضات، أو تشغيل سير عمل طويل الأمد أو مجدول، أو إضافة إعادة محاولات موثوقة لمهام خلفية، أو الانتظار على إشارات ومؤقتات."
 description_zh: >-
   Temporal 是持久化执行平台，用普通代码编写工作流并在崩溃后自动重放，适合编排微服务、实现带补偿的 Saga、运行长时或定时工作流，以及为后台任务添加可靠重试、信号与定时器。
 examples_zh:
   - "帮我用 Temporal 设计一个下单 Saga，扣款失败时自动补偿退款"
   - "给这个后台任务加上 Temporal 工作流和可靠重试"
-examples_ar:
-  - "استخدم Temporal لهذه المهمة"
-  - "ساعدني في تطبيق Temporal على مشروعي الحالي"
 ---
 
 # Temporal

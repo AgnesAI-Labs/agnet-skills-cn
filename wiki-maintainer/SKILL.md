@@ -1,23 +1,17 @@
 ---
 name: wiki-maintainer
-name_ar: "مشرف الويكي"
 name_zh: "记忆 wiki 维护"
-description_ar: "يدير خزانة ويكي الذاكرة الخاصة بـ OpenClaw بصفحات قابلة للتكرار، وكتل مُدارة، وتحديثات مدعومة بالمصادر."
 description: Maintain the OpenClaw memory wiki vault with repeatable pages, managed blocks, and source-backed updates.
 description_zh: "维护 OpenClaw 记忆 wiki 库：可复现的页面、托管区块与带来源的更新；先查 wiki_status 确认库模式与 Obsidian CLI 可用性，共享记忆工具可用时优先 memory_search。在记忆库里干活时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Maintain our memory wiki vault"
   - "Update this page with sourced facts"
 examples_zh:
   - "维护一下我们的记忆 wiki"
   - "给这页补上带来源的信息"
-examples_ar:
-  - "أدر خزانة ويكي الذاكرة الخاصة بنا"
-  - "حدّث هذه الصفحة بحقائق موثقة بالمصادر"
 author: OpenClaw
 version: 1.0.0
 tags:

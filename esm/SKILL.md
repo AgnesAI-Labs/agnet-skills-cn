@@ -1,6 +1,5 @@
 ---
 name: esm
-name_ar: "ESM3 لنمذجة البروتينات"
 description: >-
   Uses the Biohub esm Python SDK for ESM3 protein generation, ESMC embeddings,
   and ESMFold2 all-atom folding. Applies to local model inference and Biohub
@@ -12,22 +11,17 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - esm
 examples:
   - Use esm for this task
   - Help me apply esm to my current project
 name_zh: "ESM3 蛋白生成与折叠"
-description_ar: "يستخدم حزمة Biohub esm Python SDK لتوليد بروتينات ESM3، وتضمينات ESMC، وطي ESMFold2 لجميع الذرات. ينطبق على الاستدلال المحلي للنماذج وعملاء Biohub المستضافين، بما في ذلك مسارات عمل Forge السابقة؛ ويميّز توزيعة fair-esm القديمة المنفصلة."
 description_zh: >-
   使用 Biohub 的 esm Python SDK 做 ESM3 蛋白质生成、ESMC 序列嵌入和 ESMFold2 全原子折叠预测，适用于本地推理与托管客户端。
 examples_zh:
   - "用 ESM3 补全这段蛋白质序列并预测它的三维结构"
   - "计算这条序列的 ESMC 嵌入，注意按正确的残基池化方式处理"
-examples_ar:
-  - "استخدم ESM3 لنمذجة البروتينات لهذه المهمة"
-  - "ساعدني في تطبيق ESM3 لنمذجة البروتينات على مشروعي الحالي"
 ---
 
 # ESM: protein generation, embeddings, and folding

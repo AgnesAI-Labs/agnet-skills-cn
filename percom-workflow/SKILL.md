@@ -1,6 +1,5 @@
 ---
 name: "percom-workflow"
-name_ar: "سير عمل PerCom"
 description: >-
   Use when planning an IEEE PerCom project timeline from venue fit through paper registration, the September submission, the early-rejection gate, the bounded rebuttal, the IEEE Xplore camera-ready, and in-person presentation, with backward-planning offsets for a human-subjects sensing paper and honest handling of the single-annual-deadline cycle.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - percom
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use percom workflow for this task
   - Help me apply percom workflow to my current project
 name_zh: "IEEE PerCom 项目流程"
-description_ar: "استخدمه عند تخطيط الجدول الزمني لمشروع IEEE PerCom من ملاءمة الجهة حتى تسجيل الورقة، وإرسال سبتمبر، وبوابة الرفض المبكر، والرد المحدود، ونسخة IEEE Xplore النهائية، والعرض الحضوري، مع إزاحات تخطيط عكسي لورقة استشعار البشر، وتعامل صادق مع دورة الموعد السنوي الواحد."
 description_zh: "规划 IEEE PerCom 投稿项目的时间线：从选题定位、论文注册、9 月截稿、早期拒稿关、限定审稿回复、IEEE Xplore 最终版到现场报告，为人类被试传感研究倒排工期并应对一年一次的截稿周期。"
 examples_zh:
   - "帮我倒排一个 PerCom 投稿时间表，把注册、截稿和 rebuttal 都排进去"
   - "我的 PerCom 传感实验还没做完，帮我判断能否赶上今年的截稿并安排计划"
-examples_ar:
-  - "استخدم سير عمل PerCom لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل PerCom على مشروعي الحالي"
 ---
 
 # PerCom Workflow

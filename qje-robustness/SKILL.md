@@ -1,6 +1,5 @@
 ---
 name: "qje-robustness"
-name_ar: "المتانة في QJE"
 description: >-
   Use when building the robustness suite and online appendix for a Quarterly Journal of Economics (QJE) manuscript — the extensive checks QJE referees expect, exploiting the journal's no-page-limit norm. Plans and prioritizes robustness; it does not change the core identification design.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - qje
   - robustness
@@ -17,14 +15,10 @@ examples:
   - Use qje robustness for this task
   - Help me apply qje robustness to my current project
 name_zh: "《Quarterly Journal of Economics》稳健性检验"
-description_ar: "استخدمها عند بناء مجموعة المتانة والملحق الإلكتروني لمخطوطة في Quarterly Journal of Economics (QJE) — الفحوصات الموسعة التي يتوقعها محكمو QJE، مستفيدةً من قاعدة المجلة الخالية من حد الصفحات. تخطط للمتانة وترتيب أولوياتها؛ ولا تغيّر تصميم التحديد الأساسي."
 description_zh: "为《Quarterly Journal of Economics》（QJE）稿件规划稳健性检验套件和在线附录：利用该刊不限正文页数的惯例，系统预判审稿人关心的替代设定、异质性、机制与安慰剂检验，并排好优先级，避免为凑数堆砌无关表格。不改变核心识别设计。"
 examples_zh:
   - "QJE 审稿人肯定要问替代设定，帮我列一份在线附录的稳健性检验清单并排优先级"
   - "我的 QJE 稳健性部分太薄，哪些检查是必须补的，哪些是凑数？"
-examples_ar:
-  - "استخدم المتانة في QJE لهذه المهمة"
-  - "ساعدني في تطبيق المتانة في QJE على مشروعي الحالي"
 ---
 
 # Robustness & Online Appendix (qje-robustness)

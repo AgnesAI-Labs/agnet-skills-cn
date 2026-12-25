@@ -1,6 +1,5 @@
 ---
 name: capacity-planner
-name_ar: "مخطط السعة"
 description: >-
   Size an ops or support team and plan headcount: Erlang C queue models,
   utilization risk, hiring order. Use whenever the user asks how many agents or
@@ -11,7 +10,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - bizops
   - capacity
@@ -23,15 +21,11 @@ examples:
   - Use capacity planner for this task
   - Help me apply capacity planner to my current project
 name_zh: "客服与运营团队产能规划"
-description_ar: "قياس حجم فريق العمليات أو الدعم وتخطيط عدد الموظفين: نماذج طوابير Erlang C ومخاطر الاستغلال وترتيب التوظيف. تُستخدم كلما سأل المستخدم كم وكيلًا أو موظفًا يحتاج، أو إن كان الفريق محمّلًا بشكل مفرط، أو من يوظف أولًا."
 description_zh: >-
   基于 Erlang C 排队模型、Little's Law 等理论为处理排队工单的运营、客服和支持团队测算所需人力，评估利用率风险，按 P50/P90/P99 需求给出招聘顺序和 SLA 违约概率。
 examples_zh:
   - "我们客服团队现在 88% 利用率，SLA 开始下滑，需要加多少人"
   - "帮我用 Erlang C 算一下支撑每天 5000 个工单需要多少坐席，按 P90 峰值"
-examples_ar:
-  - "استخدم مخطط السعة لهذه المهمة"
-  - "ساعدني في تطبيق مخطط السعة على مشروعي الحالي"
 ---
 
 # capacity-planner

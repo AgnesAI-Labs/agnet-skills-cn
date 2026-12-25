@@ -1,6 +1,5 @@
 ---
 name: "jbf-submission"
-name_ar: "التقديم — JBF"
 description: >-
   Use when running the final pre-submission preflight for the Journal of Banking & Finance (JBF) via Elsevier Editorial Manager — the USD 350 submission fee, double-anonymized manuscript plus separate title page, 150-word abstract, keywords, Highlights, SSRN posting, data statement, and the generative-AI declaration. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jbf
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use jbf submission for this task
   - Help me apply jbf submission to my current project
 name_zh: "《Journal of Banking & Finance》投稿检查"
-description_ar: "استخدمها عند إجراء الفحص النهائي قبل التقديم إلى Journal of Banking & Finance (JBF) عبر Elsevier Editorial Manager — رسم التقديم USD 350، والمخطوطة مزدوجة التعمية مع صفحة عنوان منفصلة، وملخص من 150 كلمة، والكلمات المفتاحية، وHighlights، والنشر على SSRN، وبيان البيانات، وإقرار الذكاء الاصطناعي التوليدي. فحوصات نهائية؛ ولا تصوغ المحتوى."
 description_zh: "按 Elsevier Editorial Manager 的投递要求逐项核对 Journal of Banking & Finance 稿件：350 美元不可退投稿费、双匿名正文与单独标题页、150 词摘要、关键词、Highlights、SSRN 预印本、数据声明和生成式 AI 声明，提交前查漏。"
 examples_zh:
   - "下周要投 Journal of Banking & Finance，帮我按 Editorial Manager 的要求过一遍投稿前清单"
   - "这篇 JBF 稿件的 Highlight、数据声明和生成式 AI 声明都齐了吗？"
-examples_ar:
-  - "استخدم التقديم — JBF لهذه المهمة"
-  - "ساعدني في تطبيق التقديم — JBF على مشروعي الحالي"
 ---
 
 # Submission Preflight (jbf-submission)

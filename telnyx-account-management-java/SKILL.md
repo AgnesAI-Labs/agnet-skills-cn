@@ -1,6 +1,5 @@
 ---
 name: "telnyx-account-management-java"
-name_ar: "إدارة الحسابات — Java SDK"
 description: >-
   Manage sub-accounts for reseller and enterprise scenarios. This skill provides Java SDK examples.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - account
@@ -19,14 +17,10 @@ examples:
   - Use telnyx account management java for this task
   - Help me apply telnyx account management java to my current project
 name_zh: "Telnyx 子账户管理（Java）"
-description_ar: "أدِر الحسابات الفرعية لسيناريوهات إعادة البيع والمؤسسات. توفّر هذه المهارة أمثلة Java SDK."
 description_zh: "通过 Telnyx Java SDK 为经销商和企业客户开设子账户，并维护子账户信息与资源分配。"
 examples_zh:
   - "用 Java SDK 列出 Telnyx 子账户并更新公司名称"
   - "用 Java 停用某个不再使用的子账户"
-examples_ar:
-  - "استخدم إدارة الحسابات — Java SDK لهذه المهمة"
-  - "ساعدني في تطبيق إدارة الحسابات — Java SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

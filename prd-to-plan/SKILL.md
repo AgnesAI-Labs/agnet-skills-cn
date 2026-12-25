@@ -1,6 +1,5 @@
 ---
 name: prd-to-plan
-name_ar: "تحويل PRD إلى خطة تنفيذ"
 description: >-
   Turns a product requirements document into a phased implementation plan saved
   as a Markdown file in the repository: a requirement ledger, the decisions
@@ -15,7 +14,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - prd
   - implementation-plan
@@ -26,15 +24,11 @@ examples:
   - Use prd to plan for this task
   - Help me apply prd to plan to my current project
 name_zh: "PRD 转分阶段实施计划"
-description_ar: "يحوّل وثيقة متطلبات المنتج إلى خطة تنفيذ مرحلية تُحفظ كملف Markdown في المستودع: سجل متطلبات، والقرارات التي تعتمد عليها كل مرحلة، وقائمة مرتبة بالمراحل تنتهي كل منها بشيء قابل للعرض، مع فحوصات وأوامر تحقق. يُستخدم عندما يقول المستخدم \"اصنع خطة تنفيذ من وثيقة PRD هذه\" أو \"خطّط مراحل هذه الميزة\" أو \"كيف نبني هذه المواصفات\" أو \"اكتب ملف خطة قبل بدء البرمجة\"، أو يريد خارطة طريق يمكن للوكيل تنفيذها مرحلة بمرحلة."
 description_zh: >-
   读取 PRD 和相关代码，在仓库中生成一份分阶段实施计划 Markdown 文件，包含需求台账、各阶段依赖的关键决策、可演示的阶段划分以及验证命令和检查项。
 examples_zh:
   - "根据这份 PRD 写一份分阶段实施计划，保存成仓库里的 Markdown 文件"
   - "帮我把这个功能拆成几个可演示的阶段，并列出每阶段的验证命令"
-examples_ar:
-  - "استخدم تحويل PRD إلى خطة تنفيذ لهذه المهمة"
-  - "ساعدني في تطبيق تحويل PRD إلى خطة تنفيذ على مشروعي الحالي"
 ---
 
 # PRD to Plan

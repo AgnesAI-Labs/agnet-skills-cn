@@ -1,6 +1,5 @@
 ---
 name: fast-check
-name_ar: "اختبار الخصائص بـ fast-check"
 description: >-
   Find edge-case bugs with property-based testing using fast-check — generate
   thousands of random inputs automatically. Use when someone asks to "find edge
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - testing
   - property-based
@@ -25,15 +23,11 @@ examples:
   - Use fast check for this task
   - Help me apply fast check to my current project
 name_zh: "fast-check 属性测试"
-description_ar: "اعثر على أخطاء الحالات الحدية بالاختبار القائم على الخصائص باستخدام fast-check — توليد آلاف المدخلات العشوائية تلقائياً. استخدم عندما يُطلب \"find edge cases\" أو \"fast-check\" أو \"property-based testing\" أو \"fuzz testing in TypeScript\" أو \"generate random test data\" أو \"QuickCheck for JavaScript\" أو \"test with random inputs\". يغطي تعريفات الخصائص، والمطلقات الاعتباطية (arbitraries)، والتقليص (shrinking)، والاختبار القائم على النموذج، والتكامل مع Vitest/Jest."
 description_zh: >-
   使用 fast-check 做属性测试，通过描述应始终成立的属性自动生成数千个随机输入来发现边界缺陷，并自动缩小失败用例。
 examples_zh:
   - "用 fast-check 给这个解析器写属性测试，找出边界输入导致的 bug"
   - "给定价计算逻辑写 roundtrip 属性测试，并接入 Vitest"
-examples_ar:
-  - "استخدم اختبار الخصائص بـ fast-check لهذه المهمة"
-  - "ساعدني في تطبيق اختبار الخصائص بـ fast-check على مشروعي الحالي"
 ---
 
 # fast-check

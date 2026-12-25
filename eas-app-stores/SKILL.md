@@ -1,23 +1,17 @@
 ---
 name: eas-app-stores
-name_ar: "متاجر تطبيقات EAS"
 name_zh: "EAS 应用商店发布"
-description_ar: "ابنِ تطبيقات iOS وAndroid وأرسلها عبر EAS إلى TestFlight أو App Store أو Google Play. يدعم Expo ومشاريع React Native الأخرى، وتطبيقات أصلية قائمة. استخدمها لإعداد eas.json، وخطوط الإصدار، والتوقيع، وإصدارات التطبيق وأرقام البناء، وتقديمات المتجر، وبيانات القائمة. لمواقع Expo ومسارات API، استخدم eas-hosting؛ ولإضافة شاشات React Native إلى تطبيق أصلي، استخدم expo-brownfield."
 description: Build and submit iOS and Android apps with EAS to TestFlight, the App Store, or Google Play. Supports Expo and other React Native projects, plus existing native apps. Use for eas.json setup, release pipelines, signing, app versions and build numbers, store submissions, and listing metadata. For Expo websites and API routes, use eas-hosting; for adding React Native screens to a native app, use expo-brownfield.
 description_zh: "用 EAS 构建并提交 iOS/Android 应用到 TestFlight、App Store 或 Google Play：eas.json 配置、发布流水线、签名、版本号、商店提交与商品页元数据，支持 Expo 与既有原生项目。上架应用时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Submit our app to the App Store via EAS"
   - "Set up signing and build numbers"
 examples_zh:
   - "用 EAS 把应用提交到 App Store"
   - "配置一下签名和版本号"
-examples_ar:
-  - "أرسل تطبيقنا إلى App Store عبر EAS"
-  - "أعدّ التوقيع وأرقام البناء"
 author: Expo
 version: 1.0.0
 tags:

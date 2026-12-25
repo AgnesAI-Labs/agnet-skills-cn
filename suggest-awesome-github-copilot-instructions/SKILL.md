@@ -1,23 +1,17 @@
 ---
 name: suggest-awesome-github-copilot-instructions
-name_ar: "اقتراح تعليمات GitHub Copilot"
 name_zh: "Copilot 指令推荐"
-description_ar: "اقترح ملفات تعليمات GitHub Copilot ذات الصلة من مستودع awesome-copilot بناءً على سياق المستودع الحالي وسجل المحادثة، مع تجنّب التكرار مع التعليمات القائمة في هذا المستودع، وتحديد التعليمات القديمة التي تحتاج إلى تحديث."
 description: Suggest relevant GitHub Copilot instruction files from the awesome-copilot repository based on current repository context and chat history, avoiding duplicates with existing instructions in this repository, and identifying outdated instructions that need updates.
 description_zh: "根据仓库上下文从 awesome-copilot 仓库推荐相关的 Copilot 指令文件：避开已有重复，并识别需要更新的过期指令。想完善 copilot-instructions 时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Suggest instruction files for our stack"
   - "Find outdated copilot instructions"
 examples_zh:
   - "按我们的技术栈推荐指令文件"
   - "找出过期的 Copilot 指令"
-examples_ar:
-  - "اقترح ملفات تعليمات لحزمة تقنياتنا"
-  - "اعثر على تعليمات Copilot القديمة"
 author: GitHub
 version: 1.0.0
 tags:

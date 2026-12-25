@@ -1,6 +1,5 @@
 ---
 name: "amanthro-writing-style"
-name_ar: "أسلوب الكتابة AA"
 description: >-
   Use when drafting or polishing an American Anthropologist (AA) manuscript so it reads across all four fields, follows AA house style (Chicago author-date; free-format submission accepted), fits the section word caps (Research Articles ≤ 8,000 words; abstract 200 words), and uses inclusive, care-ful language. Tightens prose and format; it does not invent content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - amanthro
   - style
@@ -17,14 +15,10 @@ examples:
   - Use amanthro writing style for this task
   - Help me apply amanthro writing style to my current project
 name_zh: "《American Anthropologist》写作规范"
-description_ar: "يُستخدم عند صياغة أو صقل مخطوطة American Anthropologist (AA) بحيث تُقرأ عبر الحقول الأربعة، وتتبع أسلوب AA الداخلي (شيكاغو مؤلف-سنة؛ يُقبل التقديم بالتنسيق الحر)، وتناسب حدود كلمات القسم (Research Articles ≤ 8,000 كلمة؛ الملخص 200 كلمة)، وتستخدم لغة شاملة ومراعية. يشدّ النثر والصيغة؛ ولا يختلق المحتوى."
 description_zh: "按 AA 体例（Chicago 作者—年份，接受自由格式投稿）和栏目字数上限（研究论文不超过 8000 词、摘要 200 词）打磨稿件，使文字能跨四领域阅读，并使用包容与关怀性语言及公平引用。"
 examples_zh:
   - "这篇 AA 稿件 9000 词了，帮我压到上限并保留厚描述和论证"
   - "帮我把论文里的语言改得更包容、引用更多边缘群体学者的研究"
-examples_ar:
-  - "استخدم أسلوب الكتابة AA لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب الكتابة AA على مشروعي الحالي"
 ---
 
 # Writing Style (amanthro-writing-style)

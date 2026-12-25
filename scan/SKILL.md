@@ -1,6 +1,5 @@
 ---
 name: scan
-name_ar: "مسح المستودع"
 description: >-
   Scans the codebase to generate project-doc.md and AGENTS.md. Use when
   bootstrapping a new agent-driven repo, refreshing project documentation after
@@ -15,22 +14,17 @@ license: MIT
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 tags:
   - scan
 examples:
   - Use scan for this task
   - Help me apply scan to my current project
 name_zh: "代码库文档扫描"
-description_ar: "يمسح قاعدة الكود لتوليد project-doc.md وAGENTS.md. يُستخدم عند تهيئة مستودع جديد مدفوع بالوكلاء، أو تحديث توثيق المشروع بعد تغييرات معمارية، أو تشغيل مسح فروق لكشف الانحراف. يشغّل مسحاً كاملاً في أول استخدام ومسح فروق ذكي في المرات اللاحقة. يستخدم understand-anything + context-mode عند توفرها، ويعود إلى الأدوات الأصلية بخلاف ذلك. لا يحدّث AGENTS.md إلا عند كشف تغييرات معمارية وبموافقة بشرية."
 description_zh: >-
   扫描代码库生成 project-doc.md 和 AGENTS.md，首次做完整扫描、之后做增量差异扫描，分析技术栈、架构、目录结构和代码规范，仅在检测到架构变更并经确认时更新 AGENTS.md。
 examples_zh:
   - "扫描这个新仓库，生成 project-doc.md 和 AGENTS.md"
   - "项目架构刚改过，帮我做一次增量扫描看看文档有没有过时"
-examples_ar:
-  - "استخدم مسح المستودع لهذه المهمة"
-  - "ساعدني في تطبيق مسح المستودع على مشروعي الحالي"
 ---
 
 # Codebase Scanner

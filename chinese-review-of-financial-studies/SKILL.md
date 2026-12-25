@@ -1,6 +1,5 @@
 ---
 name: "chinese-review-of-financial-studies"
-name_ar: "المراجعة الصينية للدراسات المالية (金融评论)"
 description: >-
   Use when targeting 《金融评论》(Chinese Review of Financial Studies — 中国社会科学院金融研究所主办、2009 年创刊、不收版面费的金融学术双月刊) or deciding whether a Chinese finance manuscript fits this venue. Encodes the journal's fit, framing, abstract/keyword/JEL house style, citation-quota rule, official ajcass.com submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - chinese
   - review
@@ -19,14 +17,10 @@ examples:
   - Use chinese review of financial studies for this task
   - Help me apply chinese review of financial studies to my current project
 name_zh: "《金融评论》期刊定位"
-description_ar: "تُستخدم عند استهداف 《金融评论》(Chinese Review of Financial Studies — مجلة أكاديمية للمالية تصدر كل شهرين عن معهد المالية التابع للأكاديمية الصينية للعلوم الاجتماعية، تأسست 2009، بدون رسوم نشر) أو تحديد ما إذا كانت مخطوطة مالية صينية تناسب هذه الجهة. ترمّز ملاءمة المجلة والتأطير وأسلوب الدار في الملخص/الكلمات المفتاحية/JEL وقاعدة حصة الاستشهادات وإعادة فحص الإرسال الرسمي على ajcass.com واستدلالات الرفض المكتبي."
 description_zh: "判断中文金融稿件是否适合《Review of Finance》：该刊由中国社科院金融研究所主办、2009 年创刊、不收版面费，覆盖金融理论与政策、资本市场、银行体系、公司金融、金融风险与开放，重视规范理论框架和交流引用规范，并提供摘要与 JEL 体例和投稿复核。"
 examples_zh:
   - "这篇公司金融实证稿适合投《金融评论》吗？"
   - "按《金融评论》的摘要、关键词和 JEL 体例检查我的稿件"
-examples_ar:
-  - "استخدم المراجعة الصينية للدراسات المالية (金融评论) لهذه المهمة"
-  - "ساعدني في تطبيق المراجعة الصينية للدراسات المالية (金融评论) على مشروعي الحالي"
 ---
 
 # 《金融评论》投稿（chinese-review-of-financial-studies）

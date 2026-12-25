@@ -1,6 +1,5 @@
 ---
 name: "jhr-contribution-framing"
-name_ar: "صياغة المساهمة — JHR"
 description: >-
   Use when sharpening the Journal of Human Resources (JHR) contribution claim around applied microeconomics, credible design-based evidence, public-policy relevance, magnitudes translated into natural human-capital units, and explicit reconciliation with prior published estimates.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jhr
   - contribution
@@ -18,14 +16,10 @@ examples:
   - Use jhr contribution framing for this task
   - Help me apply jhr contribution framing to my current project
 name_zh: "《Journal of Human Resources》贡献凝练"
-description_ar: "استخدمها عند صقل ادعاء المساهمة في Journal of Human Resources (JHR) حول الاقتصاد الجزئي التطبيقي، والأدلة الموثوقة المبنية على التصميم، وملاءمة السياسة العامة، والأحجام المترجمة إلى وحدات رأس مال بشري طبيعية، والمصالحة الصريحة مع التقديرات المنشورة السابقة."
 description_zh: "把《Journal of Human Resources》（JHR）的贡献主张凝练在应用微观经济学上：强调可信的设计型证据、公共政策相关性，把效应量换算成人力资本的自然单位，并明确与前人已发表估计的对照。"
 examples_zh:
   - "我的 JHR 稿子估计很扎实但贡献看不出来，帮我按政策相关性重写贡献段"
   - "帮我把效应量换算成教育年限或收入百分比这类人力资本单位"
-examples_ar:
-  - "استخدم صياغة المساهمة — JHR لهذه المهمة"
-  - "ساعدني في تطبيق صياغة المساهمة — JHR على مشروعي الحالي"
 ---
 
 # Contribution Framing (jhr-contribution-framing)

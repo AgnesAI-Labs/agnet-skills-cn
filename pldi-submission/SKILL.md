@@ -1,6 +1,5 @@
 ---
 name: "pldi-submission"
-name_ar: "إرسال PLDI"
 description: >-
   Use when auditing a PLDI submission for HotCRP readiness — the single annual November deadline, the 20-pages-of-text-excluding-bibliography cap in single-column acmsmall format, double-blind hygiene across tool names and repositories, dual-submission rules, and summary-rejection triggers before the cutoff.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - pldi
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use pldi submission for this task
   - Help me apply pldi submission to my current project
 name_zh: "PLDI 投稿检查"
-description_ar: "استخدمه عند تدقيق إرسال PLDI لجاهزية HotCRP — الموعد السنوي الواحد في نوفمبر، وحد 20 صفحة نص دون الببليوغرافيا بتنسيق acmsmall بعمود واحد، وصحة التعمية المزدوجة في أسماء الأدوات والمستودعات، وقواعد الإرسال المزدوج، ومحفزات الرفض الموجز قبل الموعد."
 description_zh: "在 HotCRP 上传前审计 PLDI 投稿：一年一次的 11 月截稿、单栏 acmsmall 格式下 20 页正文（不含参考文献）、工具名与代码仓库的双盲处理、重复投稿规则，以及截稿前的摘要拒稿触发项。"
 examples_zh:
   - "11 月截稿前帮我按 PLDI 要求检查页数、格式和双盲"
   - "我的 PLDI 稿件代码仓库可能会泄露身份，帮我检查所有匿名细节"
-examples_ar:
-  - "استخدم إرسال PLDI لهذه المهمة"
-  - "ساعدني في تطبيق إرسال PLDI على مشروعي الحالي"
 ---
 
 # PLDI Submission

@@ -1,6 +1,5 @@
 ---
 name: "performing-graphql-introspection-attack"
-name_ar: "هجوم استبطان GraphQL"
 description: >-
   'Performs GraphQL introspection attacks that extract the full API schema (types, queries, mutations, subscriptions, field definitions), map the attack surface, test query depth/complexity limits, and exploit GraphQL-specific weaknesses such as batching attacks, alias-based brute force, and nested query DoS. Use for GraphQL security testing, schema enumeration, or GraphQL API penetration testing. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - graphql
   - introspection
@@ -18,14 +16,10 @@ examples:
   - Use performing graphql introspection attack for this task
   - Help me apply performing graphql introspection attack to my current project
 name_zh: "GraphQL 内省攻击"
-description_ar: "ينفّذ هجمات استبطان GraphQL التي تستخرج مخطط API كاملاً (الأنواع والاستعلامات والتغييرات والاشتراكات وتعريفات الحقول)، وترسم سطح الهجوم، وتختبر حدود عمق/تعقيد الاستعلام، وتستغل نقاط ضعف GraphQL مثل هجمات التجميع والقوة الغاشمة القائمة على الأسماء المستعارة وDoS بالاستعلامات المتداخلة. استخدمه لاختبار أمان GraphQL، أو تعداد المخطط، أو اختبار اختراق GraphQL API."
 description_zh: "通过 GraphQL 内省查询提取完整 API 架构（类型、查询、变更、订阅和字段定义），绘制攻击面，并测试查询深度/复杂度限制、批量查询攻击、别名爆破和嵌套查询 DoS 等 GraphQL 特有弱点。"
 examples_zh:
   - "对这个 GraphQL 端点跑内省查询，把完整 schema 和敏感 mutation 列出来"
   - "即使关闭了内省，也试试从错误信息里还原 schema 并测试别名爆破"
-examples_ar:
-  - "استخدم هجوم استبطان GraphQL لهذه المهمة"
-  - "ساعدني في تطبيق هجوم استبطان GraphQL على مشروعي الحالي"
 ---
 # Performing GraphQL Introspection Attack
 

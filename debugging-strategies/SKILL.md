@@ -1,6 +1,5 @@
 ---
 name: debugging-strategies
-name_ar: "استراتيجيات التنقيح"
 description: >-
   Master systematic debugging techniques, profiling tools, and root cause
   analysis to efficiently track down bugs across any codebase or technology
@@ -12,7 +11,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - debugging
   - strategies
@@ -20,15 +18,11 @@ examples:
   - Use debugging strategies for this task
   - Help me apply debugging strategies to my current project
 name_zh: "系统化调试策略"
-description_ar: "أتقن تقنيات التنقيح المنهجية وأدوات التحليل والتوصيف وتحليل السبب الجذري لتتبّع الأخطاء بكفاءة عبر أي قاعدة برمجية أو تقنية. استخدمها عند التحقيق في الأخطاء أو مشكلات الأداء أو السلوك غير المتوقع."
 description_zh: >-
   掌握系统化调试技巧、性能分析工具和根因分析方法，快速定位任意代码库或技术栈中的缺陷，适用于排查 bug、性能问题和异常行为。
 examples_zh:
   - "线上接口偶尔超时，帮我用系统化方法定位根因。"
   - "这个测试时好时坏，带我用假设验证的方式排查一下。"
-examples_ar:
-  - "استخدم استراتيجيات التنقيح لهذه المهمة"
-  - "ساعدني في تطبيق استراتيجيات التنقيح على مشروعي الحالي"
 ---
 
 # Debugging Strategies

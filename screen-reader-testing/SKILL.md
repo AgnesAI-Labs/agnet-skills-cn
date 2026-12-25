@@ -1,6 +1,5 @@
 ---
 name: screen-reader-testing
-name_ar: "اختبار قارئات الشاشة"
 description: >-
   Test web applications with screen readers including VoiceOver, NVDA, and JAWS.
   Use when validating screen reader compatibility, debugging accessibility
@@ -11,7 +10,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - screen
   - reader
@@ -20,15 +18,11 @@ examples:
   - Use screen reader testing for this task
   - Help me apply screen reader testing to my current project
 name_zh: "读屏软件测试"
-description_ar: "يختبر تطبيقات الويب بقارئات الشاشة بما فيها VoiceOver وNVDA وJAWS. يُستخدم للتحقق من توافق قارئ الشاشة أو تنقيح مشكلات إمكانية الوصول أو ضمان دعم التقنيات المساعدة."
 description_zh: >-
   用 VoiceOver、NVDA、JAWS 等真实读屏软件测试网页应用，验证 ARIA 实现、表单、动态内容播报和键盘导航，排查辅助技术兼容问题。
 examples_zh:
   - "帮我用 VoiceOver 测试这个模态对话框的焦点管理和关闭行为"
   - "这个页面的 live region 在 NVDA 下不播报，帮我排查并给出修复建议"
-examples_ar:
-  - "استخدم اختبار قارئات الشاشة لهذه المهمة"
-  - "ساعدني في تطبيق اختبار قارئات الشاشة على مشروعي الحالي"
 ---
 
 # Screen Reader Testing

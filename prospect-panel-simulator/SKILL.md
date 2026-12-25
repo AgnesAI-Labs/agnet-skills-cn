@@ -1,6 +1,5 @@
 ---
 name: prospect-panel-simulator
-name_ar: "محاكي لوحة العملاء المحتملين"
 description: >-
   Simulate a panel of your real prospects and buyers to pressure-test sales and
   marketing before it goes out — cold emails, pitch decks, landing pages,
@@ -14,7 +13,6 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - prospect
   - panel
@@ -23,15 +21,11 @@ examples:
   - Use prospect panel simulator for this task
   - Help me apply prospect panel simulator to my current project
 name_zh: "潜在客户评审模拟"
-description_ar: "محاكاة لوحة من عملائك المحتملين والمشترين الحقيقيين لاختبار ضغط المبيعات والتسويق قبل الإطلاق — رسائل البريد الباردة، وعروض التقديم، وصفحات الهبوط، وصفحات التسعير، ونصوص العروض، والمقترحات. يتفاعل كل عميل محتمل محاكى وفق شخصيته، ويطرح الاعتراض الذي قد يطرحه فعلاً، ويخبرك هل سيرد أو يحجز موعداً أم يتجاهل. يُستخدم لتقليل مخاطر التواصل الخارجي والرسائل دون إهدار عملاء حقيقيين."
 description_zh: >-
   模拟真实潜客和买家组成的评审小组，在冷邮件、路演 PPT、落地页、定价页和销售脚本发出前进行压力测试，以角色身份提出真实异议并预测对方会回复、预约还是无视。
 examples_zh:
   - "把这封冷邮件发给潜客评审团，看看他们会不会回复以及会提什么异议"
   - "上线前帮我用潜在客户视角压测这个定价页，找出让人流失的地方"
-examples_ar:
-  - "استخدم محاكي لوحة العملاء المحتملين لهذه المهمة"
-  - "ساعدني في تطبيق محاكي لوحة العملاء المحتملين على مشروعي الحالي"
 ---
 
 # Prospect Panel Simulator

@@ -1,6 +1,5 @@
 ---
 name: "manufacturing-and-service-operations-management"
-name_ar: "إدارة عمليات التصنيع والخدمات"
 description: >-
   Use when targeting Manufacturing and Service Operations Management (M&SOM) or deciding whether an operations-management theory / modeling / empirical manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - manufacturing
   - service
@@ -19,14 +17,10 @@ examples:
   - Use manufacturing and service operations management for this task
   - Help me apply manufacturing and service operations management to my current project
 name_zh: "《Manufacturing & Service Operations Management》运营管理选刊定位"
-description_ar: "استخدمه عند استهداف مجلة Manufacturing and Service Operations Management (M&SOM) أو تقرير ما إذا كانت مخطوطة نظرية أو نمذجية أو تجريبية في إدارة العمليات تناسب هذا المحفل. يرمّز ملاءمة المجلة وصياغة الإطار ومعيار المنهج والأدلة والأسلوب الداخلي وإعادة الفحص الرسمي للتقديم واستدلالات الرفض المكتبي."
 description_zh: "评估运营管理理论、建模或实证稿件是否适合 INFORMS 的 Manufacturing and Service Operations Management，考察其以运营管理为本的贡献要求、供应链与库存及服务运营等方向、方法证据门槛与体例。"
 examples_zh:
   - "我的库存博弈模型适合投 M&SOM 还是 Operations Research"
   - "帮我判断这篇服务运营实证论文是否符合 M&SOM 的贡献要求"
-examples_ar:
-  - "استخدم إدارة عمليات التصنيع والخدمات لهذه المهمة"
-  - "ساعدني في تطبيق إدارة عمليات التصنيع والخدمات على مشروعي الحالي"
 ---
 
 # Manufacturing and Service Operations Management (manufacturing-and-service-operations-management)

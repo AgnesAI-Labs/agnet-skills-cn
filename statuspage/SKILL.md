@@ -1,6 +1,5 @@
 ---
 name: statuspage
-name_ar: "Statuspage"
 description: >-
   Atlassian Statuspage is a hosted status page service with a REST API for
   components, incidents and scheduled maintenance. Use this skill to list and
@@ -15,7 +14,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - statuspage
   - incident-communication
@@ -26,15 +24,11 @@ examples:
   - Use statuspage for this task
   - Help me apply statuspage to my current project
 name_zh: "Statuspage 状态页管理"
-description_ar: "Atlassian Statuspage خدمة صفحات حالة مستضافة مع REST API للمكوّنات والحوادث والصيانة المجدولة. استخدم هذه المهارة لعرض وتحديث حالة المكوّنات، وفتح الحوادث وتحديثها وحلّها، وجدولة نوافذ الصيانة، وأتمتة كل ذلك من تنبيهات المراقبة عبر curl أو Python. استخدمه عندما يقول أحد \"حدّث صفحة الحالة\" أو \"أنشئ حادثة Statuspage\" أو \"جدوِل صيانة على صفحة الحالة\" أو \"انشر تنبيهات إلى Statuspage\"."
 description_zh: >-
   通过 Atlassian Statuspage 的 REST API 管理托管状态页，包括列出和更新组件状态、创建与解决故障、安排计划维护，并可从监控告警用 curl 或 Python 自动发布事件。
 examples_zh:
   - "支付服务出故障了，帮我在 Statuspage 上发一条故障公告并更新组件状态"
   - "下周六要升级数据库，帮我提前在状态页安排维护窗口"
-examples_ar:
-  - "استخدم Statuspage لهذه المهمة"
-  - "ساعدني في تطبيق Statuspage على مشروعي الحالي"
 ---
 
 # Statuspage

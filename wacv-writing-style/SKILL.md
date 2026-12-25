@@ -1,6 +1,5 @@
 ---
 name: "wacv-writing-style"
-name_ar: "أسلوب كتابة أوراق WACV"
 description: >-
   Use when revising a WACV paper's prose and first page, covering how to write for the chosen Applications or Algorithms track, leading with the real-world constraint or the method, self-contained figure captions inside the 8-page-including-figures budget, scoped claims, and a first page that pre-empts the Revise-and-Resubmit question.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - wacv
   - style
@@ -17,14 +15,10 @@ examples:
   - Use wacv writing style for this task
   - Help me apply wacv writing style to my current project
 name_zh: "WACV 写作规范"
-description_ar: "يُستخدم عند تنقيح نثر ورقة WACV وصفحتها الأولى، ويغطي كيفية الكتابة للمسار المختار، التطبيقات أو الخوارزميات، والبدء بالقيود الواقعية أو بالطريقة، وتعليقات الأشكال المكتفية ذاتيًا ضمن ميزانية 8 صفحات شاملة الأشكال، والادعاءات المحدودة النطاق، وصفحة أولى تستبق سؤال المراجعة وإعادة التقديم."
 description_zh: "修改 WACV 论文的正文与首页：按所选 Applications 或 Algorithms 赛道来写，首页先讲清真实场景约束或方法贡献，在含图 8 页预算内写自包含的图注，主张要有边界，并让首页预先回答会触发 Revise-and-Resubmit 的疑问。"
 examples_zh:
   - "帮我按 WACV 应用赛道重写首页，突出真实场景约束"
   - "WACV 论文含图只有 8 页，图注怎么改写得自包含又不超页？"
-examples_ar:
-  - "استخدم أسلوب كتابة أوراق WACV لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب كتابة أوراق WACV على مشروعي الحالي"
 ---
 
 # WACV Writing Style

@@ -1,6 +1,5 @@
 ---
 name: "en-engtech-journal-workflow"
-name_ar: "سير عمل مجلات الهندسة والتقنية"
 description: >-
   Use when deciding which English engineering / technology journal skill to invoke next, comparing fit across the 40-journal engineering roadmap, or routing a manuscript before venue-specific re-framing. Routes by engineering sub-discipline, contribution type (theory vs. method vs. system vs. device), and validation shape (proof / simulation / bench experiment / field deployment).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - en
   - engtech
@@ -19,14 +17,10 @@ examples:
   - Use en engtech journal workflow for this task
   - Help me apply en engtech journal workflow to my current project
 name_zh: "英文工程技术期刊工作流"
-description_ar: "استخدمها عند تقرير أي مهارة مجلة إنجليزية في الهندسة/التقنية تستدعيها تاليًا، أو مقارنة الملاءمة عبر خريطة الـ 40 مجلة هندسية، أو توجيه مخطوطة قبل إعادة التأطير الخاص بالمنصة. توجّه حسب التخصص الهندسي الفرعي، ونوع الإسهام (نظرية مقابل منهج مقابل نظام مقابل جهاز)، وشكل التحقق (برهان / محاكاة / تجربة مخبرية / نشر ميداني)."
 description_zh: "英文工程与技术期刊的投稿路由：覆盖 40 本工程期刊路线图，按工程子学科、贡献类型（理论、方法、系统、器件）和验证形态（证明、仿真、台架实验、现场部署）分类，再转入对应单刊技能做契合度判断与重定位。"
 examples_zh:
   - "我的电力电子系统论文该投哪本英文工程期刊？帮我按子学科和验证形态路由"
   - "这个控制理论成果只有仿真验证，40 本工程技术期刊里哪些会接受？"
-examples_ar:
-  - "استخدم سير عمل مجلات الهندسة والتقنية لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل مجلات الهندسة والتقنية على مشروعي الحالي"
 ---
 
 # Engineering & technology journal workflow (en-engtech-journal-workflow)

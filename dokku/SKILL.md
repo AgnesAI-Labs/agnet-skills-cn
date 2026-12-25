@@ -1,6 +1,5 @@
 ---
 name: dokku
-name_ar: "Dokku"
 description: >-
   Dokku is an open-source, single-server platform-as-a-service: it builds an app
   from a git push (buildpacks or a Dockerfile), runs it in Docker containers
@@ -16,7 +15,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - dokku
   - self-hosted
@@ -27,15 +25,11 @@ examples:
   - Use dokku for this task
   - Help me apply dokku to my current project
 name_zh: "Dokku 自托管 PaaS"
-description_ar: "Dokku منصة مفتوحة المصدر كخدمة (PaaS) لخادم واحد: تبني تطبيقًا من git push (buildpacks أو Dockerfile)، وتشغّله في حاويات Docker خلف nginx، وتدير النطاقات وTLS والتهيئة ومخازن البيانات عبر CLI واحدة. استخدمها عندما يطلب المستخدم «self-host a Heroku alternative» أو «set up git push deploys on a VPS» أو «deploy my app with Dokku» أو «add Postgres or Redis to a Dokku app» أو «get Let's Encrypt on Dokku» أو «fix ports for a Dockerfile app on Dokku». تغطي التثبيت من مستودع apt، والنشر، ومتغيرات البيئة، والإضافات، وفحوص عدم التوقف، والتخزين، ومجدول k3s."
 description_zh: >-
   Dokku 是单服务器开源 PaaS，通过 git push 构建并部署应用，用 nginx 和 Docker 运行，一条 CLI 管理域名、TLS、环境变量和数据库插件。
 examples_zh:
   - "帮我在 VPS 上装 Dokku，然后部署一个 Node.js 应用并配置 Let's Encrypt 证书"
   - "给 Dokku 应用加一个 PostgreSQL 插件，顺便配好自定义域名"
-examples_ar:
-  - "استخدم Dokku لهذه المهمة"
-  - "ساعدني في تطبيق Dokku على مشروعي الحالي"
 ---
 
 # Dokku

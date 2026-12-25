@@ -1,6 +1,5 @@
 ---
 name: "jop-theory-building"
-name_ar: "بناء النظرية في JOP"
 description: >-
   Use when turning a The Journal of Politics (JOP) idea into a theoretically innovative argument — formal/game-theoretic, empirical, or normative. JOP explicitly prizes theoretical innovation across all subfields and counts pages, so the argument must be sharp, general, and economical. Builds the argument; it does not run analyses.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jop
   - theory
@@ -17,14 +15,10 @@ examples:
   - Use jop theory building for this task
   - Help me apply jop theory building to my current project
 name_zh: "《The Journal of Politics》理论构建"
-description_ar: "استخدم هذه المهارة عند تحويل فكرة لمجلة السياسة (The Journal of Politics، JOP) إلى حجة مبتكرة نظرياً — شكلية/نظرية ألعاب أو تجريبية أو معيارية. يقدّر JOP صراحة الابتكار النظري في جميع الحقول الفرعية ويحسب الصفحات، لذا يجب أن تكون الحجة حادة وعامة ومقتصدة. تبني الحجة ولا تشغّل التحليلات."
 description_zh: "把《The Journal of Politics》（JOP）的想法打磨成理论上有新意的论证：形式/博弈论、实证或规范理论均可，强调论点的锐度、一般性和篇幅经济，让一般读者一眼看出新在哪里。"
 examples_zh:
   - "帮我把这个政治学想法发展成 JOP 要求的理论上新颖的论点，兼顾形式化和一般性"
   - "我的 JOP 稿件理论贡献被说太平，帮我重搭论证让一般读者看出新在哪"
-examples_ar:
-  - "استخدم بناء النظرية في JOP لهذه المهمة"
-  - "ساعدني في تطبيق بناء النظرية في JOP على مشروعي الحالي"
 ---
 
 # Theory & Argument Building (jop-theory-building)

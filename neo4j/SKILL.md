@@ -1,6 +1,5 @@
 ---
 name: neo4j
-name_ar: "Neo4j"
 description: >-
   Neo4j is a graph database that stores nodes and relationships and is queried
   with Cypher. Use when a user asks to model connected data, write Cypher
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - neo4j
   - graph-database
@@ -25,15 +23,11 @@ examples:
   - Use neo4j for this task
   - Help me apply neo4j to my current project
 name_zh: "Neo4j 图数据库"
-description_ar: "Neo4j قاعدة بيانات رسم بياني تخزّن العقد والعلاقات وتُستعلم بـ Cypher. استخدمه عندما يطلب المستخدم نمذجة بيانات مترابطة، أو كتابة استعلامات Cypher، أو إيجاد أقصر المسارات أو التوصيات، أو إنشاء الفهارس والقيود، أو تشغيل Neo4j في Docker، أو الاتصال من Node.js أو Python بالبرامج الرسمية. يغطي الرسوم الاجتماعية وكشف الاحتيال ورسوم المعرفة والبحث المتجهي."
 description_zh: >-
   以节点和关系存储数据、用 Cypher 查询的图数据库，适合社交关系、反欺诈、知识图谱等场景，覆盖本地 Docker 启动、索引约束、Node.js 与 Python 驱动和向量检索。
 examples_zh:
   - "用 Cypher 给 Neo4j 里的用户关系查二度好友推荐"
   - "用 Node.js 官方驱动连接 Neo4j，导入用户并给 email 建唯一约束"
-examples_ar:
-  - "استخدم Neo4j لهذه المهمة"
-  - "ساعدني في تطبيق Neo4j على مشروعي الحالي"
 ---
 
 # Neo4j

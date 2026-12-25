@@ -1,6 +1,5 @@
 ---
 name: "sigcomm-camera-ready"
-name_ar: "النسخة النهائية لـ SIGCOMM"
 description: >-
   Use when preparing an accepted ACM SIGCOMM paper for the TAPS proceedings — clearing shepherd sign-off in HotCRP, uploading the final PDF plus source under acmart, de-anonymizing author and deployment identity, keeping the 12-page body under ACM two-column reflow, appendix-necessity approval, and releasing the public artifact by the badge deadline.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - sigcomm
   - camera
@@ -18,14 +16,10 @@ examples:
   - Use sigcomm camera ready for this task
   - Help me apply sigcomm camera ready to my current project
 name_zh: "ACM SIGCOMM 最终版准备"
-description_ar: "يُستخدم عند إعداد ورقة ACM SIGCOMM المقبولة لمحاضر TAPS — إتمام موافقة المشرف في HotCRP، ورفع PDF النهائي والمصدر وفق acmart، وإزالة تعمية هوية المؤلف والنشر، وإبقاء متن الـ12 صفحة ضمن إعادة التدفق بعمودين ACM، والموافقة على ضرورة الملاحق، وإطلاق المصنوعات العامة قبل موعد الشارة."
 description_zh: "准备已录用 ACM SIGCOMM 论文的 TAPS 最终版，完成 HotCRP shepherd 签核、acmart 终稿与源码上传、作者和部署信息去匿名、12页正文控制，并在徽章截止前公开产物。"
 examples_zh:
   - "SIGCOMM 论文录了，帮我检查 TAPS 最终版和 shepherd 签核"
   - "准备 SIGCOMM camera-ready 时怎么处理作者去匿名和12页正文上限"
-examples_ar:
-  - "استخدم النسخة النهائية لـ SIGCOMM لهذه المهمة"
-  - "ساعدني في تطبيق النسخة النهائية لـ SIGCOMM على مشروعي الحالي"
 ---
 
 # SIGCOMM Camera Ready

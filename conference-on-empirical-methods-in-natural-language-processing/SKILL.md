@@ -1,6 +1,5 @@
 ---
 name: "conference-on-empirical-methods-in-natural-language-processing"
-name_ar: "مؤتمر الأساليب التجريبية في معالجة اللغة الطبيعية (EMNLP)"
 description: >-
   Use when targeting Conference on Empirical Methods in Natural Language Processing (EMNLP) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for NLP flagship.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - conference
   - empirical
@@ -21,14 +19,10 @@ examples:
   - Use conference on empirical methods in natural language processing for this task
   - Help me apply conference on empirical methods in natural language processing to my current project
 name_zh: "EMNLP 会议匹配"
-description_ar: "استخدمه عند استهداف Conference on Empirical Methods in Natural Language Processing (EMNLP) أو تقرير ما إذا كانت مخطوطة علوم حاسوب تناسب هذه المنصة. يشفّر ملاءمة المؤتمر والتأطير ومعيار الأدلة وفحوصات دورة التقديم وموقف الرد ومخاطر الرفض المكتبي لرائد NLP."
 description_zh: "判断经验性 NLP、语言模型评测、生成、信息抽取或多语言系统论文是否适合投 EMNLP，要求稳健基线、错误分析和透明评测；技能涵盖会议契合、证据标准、投稿周期检查、rebuttal 定位与桌拒风险。"
 examples_zh:
   - "我的大语言模型评测论文适合投 EMNLP 吗？"
   - "帮我按 EMNLP 口味补强基线和错误分析"
-examples_ar:
-  - "استخدم مؤتمر الأساليب التجريبية في معالجة اللغة الطبيعية (EMNLP) لهذه المهمة"
-  - "ساعدني في تطبيق مؤتمر الأساليب التجريبية في معالجة اللغة الطبيعية (EMNLP) على مشروعي الحالي"
 ---
 
 # Conference on Empirical Methods in Natural Language Processing (EMNLP)

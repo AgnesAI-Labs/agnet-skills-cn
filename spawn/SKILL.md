@@ -1,6 +1,5 @@
 ---
 name: spawn
-name_ar: "أداة spawn"
 description: >-
   Launch the competing agents in isolated worktrees. Use when an AgentHub
   session is set up.
@@ -10,22 +9,17 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - spawn
 examples:
   - Use spawn for this task
   - Help me apply spawn to my current project
 name_zh: "AgentHub 并行竞争智能体"
-description_ar: "أطلق الوكلاء المتنافسين في أشجار عمل معزولة. استخدمه عندما تكون جلسة AgentHub مهيأة."
 description_zh: >-
   在隔离的 git worktree 中启动多个子智能体并行处理同一任务，各自采用不同策略，并把任务分配写入 AgentHub 看板，用于最大化并行探索的价值。
 examples_zh:
   - "在 AgentHub 会话里启动 4 个竞争子智能体，各自用不同策略解决这个问题"
   - "帮我按模板派生几个并行智能体，并写好看板任务分配"
-examples_ar:
-  - "استخدم أداة spawn لهذه المهمة"
-  - "ساعدني في تطبيق أداة spawn على مشروعي الحالي"
 ---
 
 # /agenthub:spawn — Launch Parallel Agents

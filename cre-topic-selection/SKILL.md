@@ -1,6 +1,5 @@
 ---
 name: "cre-topic-selection"
-name_ar: "اختيار الموضوع في CRE"
 description: >-
   Use when a 《中国农村经济》 manuscript is at the topic-selection stage and the 三农 scope fit, theoretical grounding, marginal-contribution sentences, or venue match are unsettled. Produces the contribution-sentence template and the 三农-fit checklist. 本技能服务于《中国农村经济》(China Rural Economy, CRE)。
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cre
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use cre topic selection for this task
   - Help me apply cre topic selection to my current project
 name_zh: "《中国农村经济》选题定位"
-description_ar: "استخدمه عندما تكون مخطوطة 《中国农村经济》 في مرحلة اختيار الموضوع وتكون ملاءمة نطاق 三农، أو الأساس النظري، أو جمل المساهمة الهامشية، أو ملاءمة المنصة غير محسومة. ينتج قالب جملة المساهمة وقائمة تحقق ملاءمة 三农. هذه المهارة تخدم 《中国农村经济》(China Rural Economy, CRE)."
 description_zh: "在选题阶段为《中国农村经济》稿件检验三农场景契合度、理论根基和可枚举的边际贡献，处理投稿方向选择，产出贡献句模板与三农契合清单。"
 examples_zh:
   - "我想冲《中国农村经济》，这个选题够不够三农？"
   - "帮我写清这篇论文的边际贡献并判断投《中国农村经济》还是《中国农村观察》"
-examples_ar:
-  - "استخدم اختيار الموضوع في CRE لهذه المهمة"
-  - "ساعدني في تطبيق اختيار الموضوع في CRE على مشروعي الحالي"
 ---
 
 # 中国农村经济选题（cre-topic-selection）

@@ -1,6 +1,5 @@
 ---
 name: "jibs-review-process"
-name_ar: "عملية المراجعة — JIBS"
 description: >-
   Use when setting expectations for, or interpreting, the Journal of International Business Studies (JIBS) editorial process — the desk-screen, double-blind review, area-editor routing by IB subfield, the methods-editorial standards reviewers apply, and how to read a JIBS decision letter. Explains the process; the response letter itself is drafted with jibs-rebuttal.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jibs
   - review
@@ -18,14 +16,10 @@ examples:
   - Use jibs review process for this task
   - Help me apply jibs review process to my current project
 name_zh: "《Journal of International Business Studies》审稿流程"
-description_ar: "استخدمها عند ضبط التوقعات أو تفسير العملية التحريرية لـ Journal of International Business Studies (JIBS) — الفحص المكتبي، والمراجعة مزدوجة التعمية، وتوجيه محرر المجال حسب التخصص الفرعي في الأعمال الدولية، والمعايير المنهجية التحريرية التي يطبقها المراجعون، وكيف تُقرأ خطابات قرار JIBS. تشرح العملية؛ وخطاب الرد نفسه يُصاغ عبر jibs-rebuttal."
 description_zh: "解释《Journal of International Business Studies》（JIBS）的编辑流程：编辑初筛、双盲评审、按 IB 子领域分配领域编辑、审稿人依据的方法社论标准，以及如何解读 JIBS 的决定信。"
 examples_zh:
   - "收到 JIBS 的决定信，帮我解读 revise and resubmit 在该刊意味着什么"
   - "投 JIBS 前想搞清楚它的初筛、双盲评审和领域编辑分工"
-examples_ar:
-  - "استخدم عملية المراجعة — JIBS لهذه المهمة"
-  - "ساعدني في تطبيق عملية المراجعة — JIBS على مشروعي الحالي"
 ---
 
 # Understanding JIBS Review (jibs-review-process)

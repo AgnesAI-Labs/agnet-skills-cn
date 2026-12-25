@@ -1,23 +1,17 @@
 ---
 name: ponder
-name_ar: "التأمل المتقارب"
 name_zh: "收敛式深思"
-description_ar: "حلقة تأمل متقاربة — جولات تنقيط متكررة على موضوع واحد حتى يتوقف الجواب عن التغير، مع فرض التغطية بحيث لا تُتخطى أي وحدة بصمت. يُستخدم عندما يقول المستخدم «ponder <anything>» («ponder the UI»، «ponder our error handling»)، أو «فكر في هذا جيداً»، أو «استمر بالتفكير حتى يتقارب»، أو «استمر بالتكرار حتى يتقارب»، أو «كرر على هذا حتى يتوقف عن التغير»، أو «راجع كل الشاشات وقيّمها»، أو «دقّق/قيّم/امنح درجة لكل X»، أو يطلب أي مسح وتقييم واسع عبر وحدات كثيرة كانت تمريرة واحدة فيه ستغفل أشياء. يُستخدم أيضاً لاستئناف أو استعادة تأمل جارٍ بالفعل — «أين كنا»، «واصل التأمل»، خيط مفقود في منتصف الحلقة، أو دليل .ponder/ في المشروع — حيث يكون الإجراء تشغيل ponder status بدلاً من البدء من جديد."
 description: "Convergent deliberation loop - repeated grading passes over one subject until the answer stops changing, with coverage enforced so no unit is silently skipped. Use when the user says \"ponder <anything>\" (\"ponder the UI\", \"ponder our error handling\"), \"think this over properly\", \"keep thinking until it converges\", \"keep looping until it converges\", \"loop on this until it stops changing\", \"go through all the screens and grade them\", \"audit/rate/grade every X\", or asks for any broad sweep-and-grade across many units where a single pass would miss things. Also use to resume or recover a ponder already in flight - \"where were we\", \"carry on pondering\", a lost thread mid-loop, or a .ponder/ directory in the project - where the move is to run ponder status rather than start over."
 description_zh: "收敛式深思循环：对同一主题反复评分迭代直至结论不再变化，并强制覆盖防止漏项；每轮补漏、澄清与改判。用户说 ponder 某物、想清楚为止、把所有屏幕都评一遍时使用，也支持恢复中断的循环。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 examples:
   - "Ponder our error handling until it converges"
   - "Grade every screen and keep looping"
 examples_zh:
   - "把我们的错误处理反复推敲到收敛"
   - "给每个页面打分，循环到不变为止"
-examples_ar:
-  - "تأمل في معالجة الأخطاء لدينا حتى تتقارب"
-  - "قيّم كل شاشة وواصل التكرار"
 author: GitHub
 version: 1.0.0
 tags:

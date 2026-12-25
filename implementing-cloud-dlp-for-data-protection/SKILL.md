@@ -1,6 +1,5 @@
 ---
 name: "implementing-cloud-dlp-for-data-protection"
-name_ar: "تنفيذ DLP السحابي لحماية البيانات"
 description: >-
   'Implement cloud DLP using Amazon Macie, Google Cloud DLP API, Microsoft Purview, Azure Information Protection, and Nightfall AI to discover, classify, label, de-identify, and protect sensitive data (PII, PHI, financial data) across cloud storage, databases, and pipelines. Use for GDPR/HIPAA/PCI DSS data-discovery, cloud data governance, or CI/CD DLP scanning; not for endpoint, email, or network-level DLP. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - cloud
   - dlp
@@ -19,14 +17,10 @@ examples:
   - Use implementing cloud dlp for data protection for this task
   - Help me apply implementing cloud dlp for data protection to my current project
 name_zh: "云数据防泄漏"
-description_ar: "ينفّذ DLP السحابي باستخدام Amazon Macie وGoogle Cloud DLP API وMicrosoft Purview وAzure Information Protection وNightfall AI لاكتشاف البيانات الحساسة (PII وPHI والبيانات المالية) وتصنيفها ووسمها وإخفاء هويتها وحمايتها عبر التخزين السحابي وقواعد البيانات والمسارات. استخدمه لاكتشاف بيانات GDPR/HIPAA/PCI DSS أو حوكمة البيانات السحابية أو فحص DLP في CI/CD؛ وليس لـ DLP على المستوى الطرفي أو البريد أو الشبكة."
 description_zh: "用 Amazon Macie、Google Cloud DLP API、Microsoft Purview 和 Nightfall AI 在云存储与数据库中分类、脱敏 PII、PHI 等敏感数据，支撑 GDPR、HIPAA、PCI DSS 数据发现与 CI/CD 扫描，不覆盖终端或邮件侧。"
 examples_zh:
   - "用 Amazon Macie 扫描 S3 桶里未保护的 PII 并自动分类打标签"
   - "在 CI/CD 里加一层 Google Cloud DLP 检查，拦住带身份证号的文件上传"
-examples_ar:
-  - "استخدم تنفيذ DLP السحابي لحماية البيانات لهذه المهمة"
-  - "ساعدني في تطبيق تنفيذ DLP السحابي لحماية البيانات على مشروعي الحالي"
 ---
 
 # Implementing Cloud DLP for Data Protection

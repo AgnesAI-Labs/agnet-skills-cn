@@ -1,6 +1,5 @@
 ---
 name: "bjps-workflow"
-name_ar: "سير عمل BJPS"
 description: >-
   Use as the entry point for any British Journal of Political Science (BJPS / BJPolS) manuscript. Routes to the right BJPS sub-skill based on lifecycle stage and which of the three formats (Research Article, Letter, Comment) fits. It dispatches; it does not draft content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - bjps
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use bjps workflow for this task
   - Help me apply bjps workflow to my current project
 name_zh: "《British Journal of Political Science》投稿流程"
-description_ar: "تُستخدم كنقطة دخول لأي مخطوطة في British Journal of Political Science (BJPS / BJPolS). توجّه إلى المهارة الفرعية المناسبة لـ BJPS وفق مرحلة دورة الحياة وأي من التنسيقات الثلاثة (Research Article، Letter، Comment) يناسب. توجّه؛ ولا تكتب المحتوى."
 description_zh: "作为 British Journal of Political Science 投稿入口，根据稿件阶段和三种格式（Research Article、Letter、Comment）路由到相应的 BJPS 子技能，不负责撰写内容。"
 examples_zh:
   - "准备投 BJPS，第一步该用哪个子技能？"
   - "我写了一篇 BJPS Comment，帮我理清从投稿到返修的流程"
-examples_ar:
-  - "استخدم سير عمل BJPS لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل BJPS على مشروعي الحالي"
 ---
 
 # BJPS Workflow Router (bjps-workflow)

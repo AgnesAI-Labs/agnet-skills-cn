@@ -1,6 +1,5 @@
 ---
 name: "american-journal-of-respiratory-and-critical-care-medicine"
-name_ar: "American Journal of Respiratory and Critical Care Medicine"
 description: >-
   Use when targeting the American Journal of Respiratory and Critical Care Medicine or deciding whether a respiratory, critical-care, or sleep study fits this venue. Encodes the journal's fit across clinical-translational-basic science, the mechanistic and evidence bar, reporting-guideline and registration requirements, ATS house style, official-submission re-check, and desk-reject heuristics. Venue-fit aid only, not clinical advice.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - american
   - journal
@@ -21,14 +19,10 @@ examples:
   - Use american journal of respiratory and critical care medicine for this task
   - Help me apply american journal of respiratory and critical care medicine to my current project
 name_zh: "《American Journal of Respiratory and Critical Care Medicine》匹配"
-description_ar: "يُستخدم عند استهداف American Journal of Respiratory and Critical Care Medicine أو تقرير مدى ملاءمة دراسة تنفسية أو رعاية حرجة أو نوم لهذا المحفل. يضبط ملاءمة المجلة عبر العلوم السريرية-الترجمية-الأساسية، وعتبة الميكانيزم والأدلة، ومتطلبات أدلة الإبلاغ والتسجيل، وأسلوب ATS الداخلي، وإعادة فحص التقديم الرسمي، ومحددات الرفض السريع. أداة ملاءمة للمحفل فقط، وليست نصيحة سريرية."
 description_zh: "衡量呼吸、重症或睡眠研究是否适合投美国胸科学会旗舰刊 AJRCCM（蓝刊）；覆盖临床转化基础研究，考察机制与证据门槛、报告指南与注册要求、ATS 体例及桌拒常见原因。"
 examples_zh:
   - "我的 ARDS 机制研究适不适合投 AJRCCM，还是呼吸专科子刊"
   - "帮我按蓝刊的标准检查这篇重症临床试验的注册与报告规范"
-examples_ar:
-  - "استخدم American Journal of Respiratory and Critical Care Medicine لهذه المهمة"
-  - "ساعدني في تطبيق American Journal of Respiratory and Critical Care Medicine على مشروعي الحالي"
 ---
 
 # American Journal of Respiratory and Critical Care Medicine (american-journal-of-respiratory-and-critical-care-medicine)

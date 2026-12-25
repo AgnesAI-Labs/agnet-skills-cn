@@ -1,6 +1,5 @@
 ---
 name: owasp-zap
-name_ar: "OWASP ZAP"
 description: >-
   OWASP ZAP (Zed Attack Proxy) is an open-source web application security
   scanner that crawls a site, passively inspects traffic and optionally attacks
@@ -16,7 +15,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - owasp-zap
   - security
@@ -27,15 +25,11 @@ examples:
   - Use owasp zap for this task
   - Help me apply owasp zap to my current project
 name_zh: "OWASP ZAP 安全扫描"
-description_ar: "OWASP ZAP (Zed Attack Proxy) ماسح أمان مفتوح المصدر لتطبيقات الويب يزحف إلى الموقع ويفحص حركة المرور سلبيًا ويهاجمها اختياريًا لاكتشاف XSS وحقن SQL وترويسات الأمان المفقودة وغيرها من مشكلات OWASP Top 10. استخدمه عند ضبط الفحوص الآلية، أو تشغيل zap-baseline أو zap-full-scan أو zap-api-scan، أو إضافة الفحص الأمني إلى CI/CD أو GitHub Actions، أو فرز نتائج الفحص. كلمات التفعيل: owasp zap، security scan، vulnerability scanner، penetration testing، zap-baseline، active scan، passive scan."
 description_zh: >-
   使用开源 Web 安全扫描器 OWASP ZAP 抓取站点、被动分析流量并按需主动攻击，发现 XSS、SQL 注入和缺失安全响应头等 OWASP Top 10 问题，可集成到 CI/CD。
 examples_zh:
   - "给每个 PR 配置 zap-baseline 扫描，只在发现高危问题时阻断构建"
   - "上线前对 staging 环境的 API 跑一次完整安全扫描"
-examples_ar:
-  - "استخدم OWASP ZAP لهذه المهمة"
-  - "ساعدني في تطبيق OWASP ZAP على مشروعي الحالي"
 ---
 
 # OWASP ZAP

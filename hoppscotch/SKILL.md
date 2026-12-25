@@ -1,6 +1,5 @@
 ---
 name: hoppscotch
-name_ar: "Hoppscotch"
 description: >-
   Hoppscotch is an open-source API client for sending and testing REST, GraphQL,
   WebSocket, SSE, Socket.IO and MQTT requests from the browser, desktop app or a
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - hoppscotch
   - api-testing
@@ -24,15 +22,11 @@ examples:
   - Use hoppscotch for this task
   - Help me apply hoppscotch to my current project
 name_zh: "Hoppscotch API 测试"
-description_ar: "Hoppscotch عميل API مفتوح المصدر لإرسال واختبار طلبات REST وGraphQL وWebSocket وSSE وSocket.IO وMQTT من المتصفح أو تطبيق سطح المكتب أو خادم مستضاف ذاتيًا. استخدمه عندما يطلب المستخدم اختبار نقاط نهاية API أو تصحيحها، أو تنظيم الطلبات في مجموعات، أو تشغيل اختبارات API في CI باستخدام hopp CLI، أو استضافة Hoppscotch ذاتيًا، أو إيجاد بديل مفتوح المصدر لـ Postman."
 description_zh: >-
   Hoppscotch 是开源 API 客户端，可在浏览器、桌面端或自托管服务器上发送和测试 REST、GraphQL、WebSocket、SSE、Socket.IO 和 MQTT 请求，并支持集合、环境与 CLI 自动化。
 examples_zh:
   - "用 hopp CLI 在每次部署前对订单接口做冒烟测试"
   - "帮我们在自己的服务器上部署 Hoppscotch 供团队使用"
-examples_ar:
-  - "استخدم Hoppscotch لهذه المهمة"
-  - "ساعدني في تطبيق Hoppscotch على مشروعي الحالي"
 ---
 
 # Hoppscotch

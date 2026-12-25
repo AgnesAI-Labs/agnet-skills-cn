@@ -1,23 +1,16 @@
 ---
 name: spec-driven-development
-name_ar: "إعداد المواصفات قبل البرمجة"
 name_zh: 需求规格先行开发
-description_ar: "ينشئ المواصفات قبل البرمجة. استخدمه عند بدء مشروع أو ميزة أو تغيير كبير ولا توجد مواصفة بعد. استخدمه عند صياغة PRD أو وثيقة متطلبات بأهدافها ونطاقها، أو عندما تكون المتطلبات غير واضحة أو غامضة أو مجرد فكرة مبهمة. استخدمه عندما يمتد متطلب واحد عبر عدة قدرات قابلة للاختبار باستقلال ويحتاج إلى تفكيك إلى خريطة قدرات من وحدات قبل تحديد المواصفة."
 description: Creates specs before coding. Use when starting a new project, feature, or significant change and no specification exists yet. Use when drafting a PRD or requirements document with objectives and scope, or when requirements are unclear, ambiguous, or only exist as a vague idea. Use when a single requirement spans several independently testable capabilities and needs decomposing into a capability map of modules before specifying.
 description_zh: >-
   动手写代码前先把需求写成规格！明确目标、范围与验收标准，把模糊的一句话需求拆成可验证的能力模块，避免写到一半才发现方向不对。适合新项目、新功能，或者需求还只是一段描述的时候。
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples_zh:
   - 帮我把这个需求整理成规格
   - 需求太模糊了，先梳理清楚
   - 这个功能要做成什么样，先出个规格
-examples_ar:
-  - "اكتب مواصفة لهذه الميزة"
-  - "المتطلبات غامضة، ساعدني في تثبيتها"
-  - "حوّل هذه الفكرة إلى مواصفة قبل أن نكتب الشيفرة"
 examples:
   - Write a spec for this feature
   - The requirements are vague, help me pin them down

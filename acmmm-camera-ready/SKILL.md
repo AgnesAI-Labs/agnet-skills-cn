@@ -1,6 +1,5 @@
 ---
 name: "acmmm-camera-ready"
-name_ar: "النسخة النهائية ACM MM"
 description: >-
   Use when preparing the ACM MM (ACM Multimedia) camera-ready version of record — de-anonymizing safely, completing the ACM rights form and CCS concepts, meeting ACM sigconf requirements, releasing code/data/media artifacts and any earned reproducibility badge, registering, and planning the oral/poster presentation in Rio.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - acmmm
   - camera
@@ -18,14 +16,10 @@ examples:
   - Use acmmm camera ready for this task
   - Help me apply acmmm camera ready to my current project
 name_zh: "ACM MM 最终版准备"
-description_ar: "يُستخدم عند إعداد نسخة السجل النهائية لـ ACM MM (ACM Multimedia) — إزالة إخفاء الهوية بأمان، وإكمال نموذج حقوق ACM ومفاهيم CCS، واستيفاء متطلبات ACM sigconf، وإصدار مخرجات الشيفرة/البيانات/الوسائط وأي شارة قابلية تكرار مستحقة، والتسجيل، وتخطيط عرض شفهي/ملصقي في ريو."
 description_zh: "录用后把 ACM MM 评审版转成 ACM Digital Library 正式版本：安全解除匿名、完成 ACM 版权表与 CCS 分类、满足 sigconf 排版规范、发布代码数据获取可复现徽章、完成注册并规划口头或海报报告。"
 examples_zh:
   - "ACM MM 录用了，帮我列一份 camera-ready 的去匿名和版权表检查清单"
   - "最终版要提交 ACM 版权表和 CCS concepts，具体怎么填？"
-examples_ar:
-  - "استخدم النسخة النهائية ACM MM لهذه المهمة"
-  - "ساعدني في تطبيق النسخة النهائية ACM MM على مشروعي الحالي"
 ---
 
 # ACM MM Camera-Ready

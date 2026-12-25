@@ -1,23 +1,17 @@
 ---
 name: wacli
-name_ar: "أداة wacli"
 name_zh: "WhatsApp 代理收发"
-description_ar: "أرسل رسائل WhatsApp عبر واجهات الطرف الثالث أو زامن/ابحث في سجل WhatsApp عبر wacli، وليس الدردشات النشطة العادية."
 description: Send third-party WhatsApp messages or sync/search WhatsApp history via wacli, not normal active chats.
 description_zh: "仅在用户明确要求代发第三方 WhatsApp 消息或要同步/搜索 WhatsApp 历史时使用 wacli；普通聊天由 OpenClaw 自动路由，不经 wacli。需要非会话类 WhatsApp 操作时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Send a WhatsApp message to this contact"
   - "Sync and search my WhatsApp history"
 examples_zh:
   - "用 WhatsApp 给这位联系人发条消息"
   - "同步并搜索一下我的 WhatsApp 历史"
-examples_ar:
-  - "أرسل رسالة WhatsApp إلى جهة الاتصال هذه"
-  - "زامن سجل WhatsApp الخاص بي وابحث فيه"
 author: OpenClaw
 version: 1.0.0
 tags:

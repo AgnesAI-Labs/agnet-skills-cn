@@ -1,6 +1,5 @@
 ---
 name: speculative-decoding
-name_ar: "فك الترميز التخميني"
 description: >-
   Accelerate LLM inference using speculative decoding, Medusa multiple heads,
   and lookahead decoding techniques. Use when optimizing inference speed
@@ -13,7 +12,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - emerging techniques
   - speculative decoding
@@ -25,15 +23,11 @@ examples:
   - Use speculative decoding for this task
   - Help me apply speculative decoding to my current project
 name_zh: "投机解码加速"
-description_ar: "سرّع استدلال LLM باستخدام فك الترميز التخميني، ورؤوس Medusa المتعددة، وتقنيات فك الترميز بالاستطلاع. استخدمه عند تحسين سرعة الاستدلال (تسريع 1.5-3.6×)، أو تقليل زمن الاستجابة للتطبيقات الفورية، أو نشر النماذج بموارد حسابية محدودة. يغطي نماذج المسودة، والانتباه القائم على الأشجار، وتكرار Jacobi، وتوليد الرموز المتوازي، واستراتيجيات النشر الإنتاجي."
 description_zh: >-
   介绍并应用投机解码、Medusa 多头和 Lookahead 解码等 LLM 推理加速技术，可在不损失质量的前提下提速 1.5 到 3.6 倍，降低实时应用延迟。
 examples_zh:
   - "怎么用草稿模型做投机解码把 LLM 推理速度提上去"
   - "帮我在有限显卡上部署带 Medusa 头的模型，降低生成延迟"
-examples_ar:
-  - "استخدم فك الترميز التخميني لهذه المهمة"
-  - "ساعدني في تطبيق فك الترميز التخميني على مشروعي الحالي"
 ---
 
 # Speculative Decoding: Accelerating LLM Inference

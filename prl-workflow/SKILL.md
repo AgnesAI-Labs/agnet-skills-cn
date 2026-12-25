@@ -1,6 +1,5 @@
 ---
 name: "prl-workflow"
-name_ar: "سير عمل PRL"
 description: >-
   Use when deciding which prl-* sub-skill to invoke next, or when sequencing manuscript work from scope-fit through revision for a Physical Review Letters (PRL) manuscript. Routes — does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - prl
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use prl workflow for this task
   - Help me apply prl workflow to my current project
 name_zh: "《Physical Review Letters》项目流程"
-description_ar: "يُستخدم عند تحديد أي مهارة فرعية prl-* يجب استدعاؤها تاليًا، أو عند تسلسل عمل المخطوطة من ملاءمة النطاق حتى المراجعة لمخطوطة Physical Review Letters (PRL). يوجّه — ولا يحل محل — المهارات المتخصصة."
 description_zh: "Physical Review Letters（PRL）投稿流程的路由器：根据当前阶段告诉你该用哪个 prl 子技能，从期刊匹配、结果凝练、图表与篇幅管理一路排到投稿预检和审稿回复。只做分发，不替代各专项技能。"
 examples_zh:
   - "刚开始准备一篇 PRL 稿件，不知道该从哪一步开始，帮我排一下流程"
   - "我的物理评论快报论文在图和长度上卡住了，下一步该先用哪个专项技能"
-examples_ar:
-  - "استخدم سير عمل PRL لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل PRL على مشروعي الحالي"
 ---
 
 # Physical Review Letters Workflow (prl-workflow)

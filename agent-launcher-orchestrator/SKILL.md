@@ -1,6 +1,5 @@
 ---
 name: agent-launcher-orchestrator
-name_ar: "مشغّل ومنسّق الوكلاء"
 description: >-
   Use when someone wants to build, launch, grade or schedule a Claude Managed
   Agent in their own Anthropic account ('build me an agent', 'run this
@@ -12,7 +11,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - claude-managed-agents
   - cma
@@ -24,15 +22,11 @@ examples:
   - Use agent launcher orchestrator for this task
   - Help me apply agent launcher orchestrator to my current project
 name_zh: "Claude 托管智能体编排"
-description_ar: "يُستخدم عندما يريد أحد بناء أو إطلاق أو تنقيط أو جدولة Claude Managed Agent في حسابه الخاص في Anthropic («ابنِ لي وكيلًا»، «شغّل هذا ليليًا»). يقرأ هدف الجلسة، ويوجّه عبر goal_router.py، ويترجم الحلقة بـ loop_compiler.py."
 description_zh: >-
   在用户自己的 Anthropic 账户中构建、启动、评分和调度 Claude Managed Agent，读取会话目标后用路由脚本确定阶段，并把目标编译成循环或工作流，支持定时任务和预检门禁。
 examples_zh:
   - "帮我在我的 Anthropic 账号里创建一个每天夜间运行的巡检托管智能体"
   - "把这个会话目标编译成一个循环流程，并检查是否满足启动前条件"
-examples_ar:
-  - "استخدم مشغّل ومنسّق الوكلاء لهذه المهمة"
-  - "ساعدني في تطبيق مشغّل ومنسّق الوكلاء على مشروعي الحالي"
 ---
 
 # agent-launcher — Domain Orchestrator

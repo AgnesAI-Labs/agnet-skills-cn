@@ -1,6 +1,5 @@
 ---
 name: "jais-literature-positioning"
-name_ar: "JAIS: موقع الأدبيات"
 description: >-
   Use when positioning a Journal of the Association for Information Systems (JAIS) manuscript against the IS conversation — engaging the right cross-disciplinary literatures, citing the IS canon and JAIS's own discourse, and staking the gap the theory will fill. Builds the front-end argument; it does not build the theory itself (jais-theory-development) or run the review's method (jais-methods, for Literature Review submissions).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jais
   - literature
@@ -18,14 +16,10 @@ examples:
   - Use jais literature positioning for this task
   - Help me apply jais literature positioning to my current project
 name_zh: "《Journal of the Association for Information Systems》文献定位"
-description_ar: "يُستخدم عند تحديد موقع مخطوطة في Journal of the Association for Information Systems (JAIS) في النقاش الخاص بنظم المعلومات: التفاعل مع الأدبيات العابرة للتخصصات الصحيحة، والاستشهاد بمرجع نظم المعلومات وبنقاش JAIS نفسه، وتحديد الفجوة التي ستسدها النظرية. يبني حجة المقدمة، ولا يبني النظرية نفسها (jais-theory-development) أو يجري منهج المراجعة (jais-methods، لتقديمات مراجعة الأدبيات)."
 description_zh: "把《Journal of the Association for Information Systems》（JAIS）稿件放进信息系统领域的学术对话，兼顾交叉学科文献、IS 经典与 JAIS 自身脉络，并明确理论将要填补的缺口；不负责构建理论本身。"
 examples_zh:
   - "我的 JAIS 引言只借用了心理学文献，帮我接上 IS 领域的讨论脉络"
   - "帮我梳理 JAIS 稿件该对话的 IS 经典文献，并指出理论要填补的空白"
-examples_ar:
-  - "استخدم JAIS: موقع الأدبيات لهذه المهمة"
-  - "ساعدني في تطبيق JAIS: موقع الأدبيات على مشروعي الحالي"
 ---
 
 # Literature Positioning (jais-literature-positioning)

@@ -1,6 +1,5 @@
 ---
 name: content-writer
-name_ar: "كاتب المحتوى"
 description: >-
   Research topics and write content like blog posts, articles, and marketing
   copy. Use when a user asks to write a blog post, create an article, draft
@@ -12,7 +11,6 @@ license: Apache-2.0
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - writing
   - blog
@@ -23,15 +21,11 @@ examples:
   - Use content writer for this task
   - Help me apply content writer to my current project
 name_zh: "内容写作"
-description_ar: "ابحث في المواضيع واكتب محتوى مثل منشورات المدونات والمقالات والنصوص التسويقية. استخدمه عندما يطلب مستخدم كتابة منشور مدونة، أو إنشاء مقال، أو صياغة نص تسويقي، أو كتابة محتوى موقع، أو إنشاء نشرة إخبارية، أو إنتاج محتوى قيادة فكرية، أو كتابة أي نص طويل أو قصير."
 description_zh: >-
   研究选题并撰写博客、文章、营销文案、落地页、新闻通讯等各类长短文案，根据受众、目的和品牌口吻调整风格。
 examples_zh:
   - "帮我写一篇介绍我们新产品的营销文案"
   - "给我们的周报写一篇关于远程办公的专栏文章"
-examples_ar:
-  - "استخدم كاتب المحتوى لهذه المهمة"
-  - "ساعدني في تطبيق كاتب المحتوى على مشروعي الحالي"
 ---
 
 # Content Writer

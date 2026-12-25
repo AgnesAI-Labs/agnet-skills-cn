@@ -1,6 +1,5 @@
 ---
 name: "jcadcg-author-response"
-name_ar: "رد المؤلف — JCAD&CG"
 description: >-
   在为《计算机辅助设计与图形学学报》(Journal of Computer-Aided Design & Computer Graphics, JCAD&CG) 撰写审稿意见答复(rebuttal)与修回说明时调用。覆盖点对点(point-by-point)逐条答复的组织、大修/小修的不同策略、如何用新增图形证据(渲染对比、几何误差、消融、用户研究)回应质疑、修改处在正文的定位标注、不采纳意见时的礼貌据理说明、以及修回说明信的结构。适用于收到外审意见后把每条意见闭环、准备好经得起复审与主编终审的修回材料的场景。
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jcadcg
   - author
@@ -18,14 +16,10 @@ examples:
   - Use jcadcg author response for this task
   - Help me apply jcadcg author response to my current project
 name_zh: "《计算机辅助设计与图形学学报》审稿回复"
-description_ar: "استخدمها عند كتابة رد على آراء المحكمين (rebuttal) وشرح المراجعة لـ Journal of Computer-Aided Design & Computer Graphics (JCAD&CG). تغطي تنظيم الرد النقطي (point-by-point) بندًا بندًا، واستراتيجيات مختلفة للمراجعة الكبرى والصغرى، وكيفية الرد على الاعتراضات بأدلة رسومية جديدة (مقارنات التصيير، والأخطاء الهندسية، والاستئصال (ablation)، ودراسات المستخدمين)، وتحديد مواضع التعديلات في المتن، والتوضيح المهذب المعلل عند عدم الأخذ برأي، وبنية خطاب شرح المراجعة. مناسبة بعد تلقي آراء المراجعين لإغلاق كل رأي وتجهيز مواد مراجعة تصمد أمام إعادة التحكيم والتحرير النهائي للمحرر العام."
 description_zh: "收到《计算机辅助设计与图形学学报》外审意见后，整理逐条点对点答复和修回说明：区分大修与小修策略，用渲染对比、几何误差、消融或用户研究等新增图形证据回应质疑，标注正文修改位置，并对不采纳的意见给出礼貌但据理的说明。"
 examples_zh:
   - "《计算机辅助设计与图形学学报》大修意见回来了，帮我做一个逐条答复的模板和修回说明"
   - "审稿人质疑我的渲染对比基线不公平，修回信里该怎么补实验并回应？"
-examples_ar:
-  - "استخدم رد المؤلف — JCAD&CG لهذه المهمة"
-  - "ساعدني في تطبيق رد المؤلف — JCAD&CG على مشروعي الحالي"
 ---
 
 # 《计算机辅助设计与图形学学报》审稿意见答复与修回说明

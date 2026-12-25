@@ -1,6 +1,5 @@
 ---
 name: "sensys-artifact-evaluation"
-name_ar: "تقييم نماذج SenSys"
 description: >-
   Use when packaging a SenSys artifact for the Artifact Evaluation Committee — choosing which of the three ACM badges (Available, Functional, Reproduced) to pursue, building a hardware-optional evaluation path for reviewers without your testbed, documenting energy and hardware provenance, and passing the smoke run that proves functionality.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - sensys
   - artifact
@@ -18,14 +16,10 @@ examples:
   - Use sensys artifact evaluation for this task
   - Help me apply sensys artifact evaluation to my current project
 name_zh: "SenSys 产物评估"
-description_ar: "يُستخدم عند تجهيز نموذج SenSys للجنة تقييم النماذج — اختيار أي من شارات ACM الثلاث (Available، Functional، Reproduced) للسعي إليها، وبناء مسار تقييم اختياري العتاد للمراجعين دون بيئة اختبارك، وتوثيق الطاقة ومنشأ العتاد، واجتياز التشغيل التجريبي الذي يثبت الوظيفة."
 description_zh: "打包 SenSys 产物送交产物评估委员会，借助 ACM Available、Functional、Reproduced 三类徽章确定目标，设计让缺少同款测试床的评审也能运行的评估路径，并记录能耗与硬件来源以通过功能冒烟测试。"
 examples_zh:
   - "帮我把 SenSys 论文的代码和固件打包，申请 ACM Functional 徽章"
   - "没有同款测试床的评审怎么跑我的 SenSys 产物？帮我设计可复现的缩尺评估路径"
-examples_ar:
-  - "استخدم تقييم نماذج SenSys لهذه المهمة"
-  - "ساعدني في تطبيق تقييم نماذج SenSys على مشروعي الحالي"
 ---
 
 # SenSys Artifact Evaluation

@@ -1,6 +1,5 @@
 ---
 name: "implementing-diamond-model-analysis"
-name_ar: "تنفيذ تحليل نموذج Diamond"
 description: >-
   The Diamond Model of Intrusion Analysis provides a structured framework for analyzing cyber intrusions by examining four core features - Adversary, Capability, Infrastructure, and Victim. This skill covers implementing the Diamond Model programmatically to classify and correlate intrusion events, build activity threads, and generate pivot-ready intelligence.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - diamond
   - model
@@ -18,14 +16,10 @@ examples:
   - Use implementing diamond model analysis for this task
   - Help me apply implementing diamond model analysis to my current project
 name_zh: "钻石模型入侵分析"
-description_ar: "يوفر نموذج Diamond لتحليل الاختراق إطاراً منظمًا لتحليل الاختراقات السيبرانية عبر فحص أربع سمات أساسية — الخصم والقدرة والبنية التحتية والضحية. تغطي هذه المهارة تنفيذ نموذج Diamond برمجياً لتصنيف أحداث الاختراق وربطها وبناء خيوط النشاط وتوليد استخبارات جاهزة للتنقل."
 description_zh: "以钻石模型（对手、能力、基础设施、受害者四个核心特征）对网络入侵事件进行程序化分类和关联，构建活动线索并生成便于继续转轴的情报画像，用于入侵分析与威胁情报生产。"
 examples_zh:
   - "按钻石模型把这几条入侵告警归类成对手、能力、基础设施、受害者四个维度并关联起来"
   - "用钻石模型给我这次内网失陷事件生成可继续转轴调查的活动线索"
-examples_ar:
-  - "استخدم تنفيذ تحليل نموذج Diamond لهذه المهمة"
-  - "ساعدني في تطبيق تنفيذ تحليل نموذج Diamond على مشروعي الحالي"
 ---
 # Implementing Diamond Model Analysis
 

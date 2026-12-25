@@ -1,6 +1,5 @@
 ---
 name: employment-contract-templates
-name_ar: "قوالب عقود العمل"
 description: >-
   Create employment contracts, offer letters, and HR policy documents following
   legal best practices. Use when drafting employment agreements, creating HR
@@ -11,7 +10,6 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - employment
   - contract
@@ -20,15 +18,11 @@ examples:
   - Use employment contract templates for this task
   - Help me apply employment contract templates to my current project
 name_zh: "雇佣合同模板"
-description_ar: "أنشئ عقود عمل وخطابات عرض ومستندات سياسات موارد بشرية وفق أفضل الممارسات القانونية. استخدمها عند صياغة اتفاقيات عمل، أو إنشاء سياسات موارد بشرية، أو توحيد وثائق التوظيف."
 description_zh: >-
   按照法律最佳实践起草雇佣合同、录用通知书和 HR 政策文档，提供可复用的模板结构，并提示需由律师审核的注意事项。
 examples_zh:
   - "帮我起草一份全职员工的雇佣合同，包含竞业限制和保密条款"
   - "生成一份标准的录用通知书模板，并附上需要注意的法律要点"
-examples_ar:
-  - "استخدم قوالب عقود العمل لهذه المهمة"
-  - "ساعدني في تطبيق قوالب عقود العمل على مشروعي الحالي"
 ---
 
 # Employment Contract Templates

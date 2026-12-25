@@ -1,6 +1,5 @@
 ---
 name: "wacv-supplementary"
-name_ar: "المواد التكميلية في WACV"
 description: >-
   Use when organizing WACV supplementary material, covering what belongs in the anonymized supplement versus the 8-page body, packaging qualitative videos and extra results without breaking double-blind, keeping the supplement consistent with the paper across the two-round revision, and honoring WACV's no-author-identifying-links rule.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - wacv
   - supplementary
@@ -17,14 +15,10 @@ examples:
   - Use wacv supplementary for this task
   - Help me apply wacv supplementary to my current project
 name_zh: "WACV 补充材料"
-description_ar: "يُستخدم عند تنظيم المواد التكميلية لـ WACV، ويغطي ما يندرج في الملحق المجهول الهوية مقابل متن الورقة ذي الـ 8 صفحات، وتجهيز فيديوهات نوعية ونتائج إضافية دون كسر التعمية المزدوجة، والحفاظ على اتساق الملحق مع الورقة عبر المراجعة ذات الدورتين، والالتزام بقاعدة WACV التي تمنع الروابط الكاشفة لهوية المؤلف."
 description_zh: "组织 WACV 补充材料：判断哪些内容留在 8 页正文、哪些放进匿名补充包，包装定性视频和额外结果时不破坏双盲，保证补充材料与论文在两轮修订间一致，并遵守 WACV 不得出现作者可识别链接的规定。"
 examples_zh:
   - "WACV 的定性视频和额外实验该放补充材料还是 8 页正文？"
   - "帮我检查 WACV 补充包里有没有泄露作者身份的链接或致谢"
-examples_ar:
-  - "استخدم المواد التكميلية في WACV لهذه المهمة"
-  - "ساعدني في تطبيق المواد التكميلية في WACV على مشروعي الحالي"
 ---
 
 # WACV Supplementary

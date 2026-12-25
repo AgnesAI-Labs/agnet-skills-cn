@@ -1,6 +1,5 @@
 ---
 name: llamaindex
-name_ar: "إطار LlamaIndex"
 description: >-
   Data framework for building LLM applications with RAG. Specializes in document
   ingestion (300+ connectors), indexing, and querying. Features vector indices,
@@ -13,7 +12,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - agents
   - llamaindex
@@ -25,15 +23,11 @@ examples:
   - Use llamaindex for this task
   - Help me apply llamaindex to my current project
 name_zh: "LlamaIndex RAG 框架"
-description_ar: "إطار بيانات لبناء تطبيقات LLM مع RAG. يتخصص في استيعاب المستندات (أكثر من 300 موصل) والفهرسة والاستعلام. يتميز بفهارس متجهية ومحركات استعلام ووكلاء ودعم متعدد الوسائط. استخدمه للأسئلة والأجوبة على المستندات والدردشة الآلية واسترجاع المعرفة أو بناء أنابيب RAG. الأفضل للتطبيقات الموجهة بالبيانات."
 description_zh: >-
   LlamaIndex 是面向 RAG 的大模型应用数据框架，提供 300 多种数据连接器、向量索引和查询引擎，以及智能体、聊天引擎和多模态支持，适合文档问答、知识库检索和企业聊天机器人。
 examples_zh:
   - "用 LlamaIndex 搭一个能回答公司内部文档问题的 RAG 问答机器人"
   - "把本地 PDF 和 Notion 数据用 LlamaIndex 建索引，再写一个带工具的查询代理"
-examples_ar:
-  - "استخدم إطار LlamaIndex لهذه المهمة"
-  - "ساعدني في تطبيق إطار LlamaIndex على مشروعي الحالي"
 ---
 
 # LlamaIndex - Data Framework for LLM Applications

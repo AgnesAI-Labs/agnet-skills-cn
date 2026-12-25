@@ -1,6 +1,5 @@
 ---
 name: "pldi-review-process"
-name_ar: "عملية مراجعة PLDI"
 description: >-
   Use when interpreting PLDI's review pipeline — double-blind HotCRP reviewing by a PL-implementor PC, the February author-response window, March notification, up-to-10% Distinguished Paper selection, and how post-acceptance artifact evaluation and PACMPL publication follow the decision.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - pldi
   - review
@@ -18,14 +16,10 @@ examples:
   - Use pldi review process for this task
   - Help me apply pldi review process to my current project
 name_zh: "PLDI 审稿流程"
-description_ar: "استخدمه عند تفسير مسار مراجعة PLDI — مراجعة HotCRP مزدوجة التعمية من لجنة برنامج من مطبّقي لغات البرمجة، ونافذة رد المؤلف في فبراير، وإشعار مارس، واختيار أعلى 10% كأوراق متميزة، وكيف يتبع تقييم المخرجات بعد القبول ونشر PACMPL القرار."
 description_zh: "解读 PLDI 的评审流程：PL 实现者组成的 PC 在 HotCRP 双盲评审、2 月作者回应窗口、3 月通知、至多 10% 的 Distinguished Paper 评选，以及录用后的产物评估与 PACMPL 出版安排。"
 examples_zh:
   - "帮我了解 PLDI 从截稿到通知和作者回应的整个评审时间线"
   - "PLDI 的 Distinguished Paper 是怎么评的，我的论文该如何理解审稿结果"
-examples_ar:
-  - "استخدم عملية مراجعة PLDI لهذه المهمة"
-  - "ساعدني في تطبيق عملية مراجعة PLDI على مشروعي الحالي"
 ---
 
 # PLDI Review Process

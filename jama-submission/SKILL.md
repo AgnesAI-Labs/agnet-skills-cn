@@ -1,6 +1,5 @@
 ---
 name: "jama-submission"
-name_ar: "فحص تقديم مخطوطة JAMA"
 description: >-
   Use when running the final pre-submission preflight for a JAMA manuscript — word/format limits, required statements, checklist and flow-diagram files, disclosures, and portal steps. Verifies completeness; it does NOT write or analyze content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jama
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use jama submission for this task
   - Help me apply jama submission to my current project
 name_zh: "《JAMA》投稿检查"
-description_ar: "يُستخدم عند إجراء الفحص النهائي قبل التقديم لمخطوطة في JAMA — حدود الكلمات والتنسيق، والبيانات المطلوبة، وملفات قائمة التحقق ومخطط التدفق، والإفصاحات، وخطوات البوابة. يتحقق من الاكتمال؛ ولا يكتب المحتوى أو يحلله."
 description_zh: "执行 JAMA 投前最终检查，核对字数与格式上限、必需声明、报告清单和流程图文件、披露信息及投稿系统步骤；只核查完整性，不撰写或分析内容。"
 examples_zh:
   - "明天要投 JAMA，帮我做提交前最后检查：字数、声明、清单和流程图文件"
   - "帮我核对这篇 JAMA 稿件的文件是否符合文章类型的篇幅和图表上限"
-examples_ar:
-  - "استخدم فحص تقديم مخطوطة JAMA لهذه المهمة"
-  - "ساعدني في تطبيق فحص تقديم مخطوطة JAMA على مشروعي الحالي"
 ---
 
 # Pre-Submission Preflight (jama-submission)

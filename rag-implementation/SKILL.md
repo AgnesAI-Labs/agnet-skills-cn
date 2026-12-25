@@ -1,6 +1,5 @@
 ---
 name: rag-implementation
-name_ar: "تنفيذ RAG"
 description: >-
   Build Retrieval-Augmented Generation (RAG) systems for LLM applications with
   vector databases and semantic search. Use when implementing knowledge-grounded
@@ -12,7 +11,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - rag
   - implementation
@@ -20,15 +18,11 @@ examples:
   - Use rag implementation for this task
   - Help me apply rag implementation to my current project
 name_zh: "RAG 系统实现"
-description_ar: "ابنِ أنظمة التوليد المعزز بالاسترجاع (RAG) لتطبيقات LLM باستخدام قواعد بيانات متجهية وبحث دلالي. استخدمها عند تنفيذ ذكاء اصطناعي مستند إلى المعرفة، أو بناء أنظمة أسئلة وأجوبة للمستندات، أو دمج LLM مع قواعد معرفة خارجية."
 description_zh: >-
   为大语言模型应用实现检索增强生成系统，涵盖向量数据库、嵌入模型、检索策略、重排序和 LangGraph 集成，适用于文档问答和知识库助手。
 examples_zh:
   - "帮我用 LangGraph 搭一个基于公司文档的问答系统，回答要带来源引用"
   - "这个 RAG 检索召回不准，帮我加上重排序和混合检索"
-examples_ar:
-  - "استخدم تنفيذ RAG لهذه المهمة"
-  - "ساعدني في تطبيق تنفيذ RAG على مشروعي الحالي"
 ---
 
 # RAG Implementation

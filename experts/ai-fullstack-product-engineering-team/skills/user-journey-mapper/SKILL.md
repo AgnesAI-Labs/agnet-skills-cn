@@ -7,10 +7,6 @@ category: "creative"
 category_name: "Design & Creative"
 category_name_zh: "设计创意"
 examples_zh: ["帮我根据用户反馈生成一份电商购物用户旅程图。"]
-name_ar: "رسم رحلة المستخدم"
-description_ar: "حوّل نتائج البحث والملاحظات والسيناريوهات إلى خريطة رحلة للمستخدم بصيغ HTML وSVG وJSON القابل للتحرير، وقارن الرحلة الحالية بالمستهدفة وحدد فرص التحسين."
-category_name_ar: "التصميم والإبداع"
-examples_ar: ["أنشئ خريطة لرحلة التسوق عبر الإنترنت بناءً على ملاحظات العملاء."]
 license: MIT
 metadata:
   author: "kiki 77 (debraday885-lab)"

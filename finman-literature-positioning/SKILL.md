@@ -1,6 +1,5 @@
 ---
 name: "finman-literature-positioning"
-name_ar: "تموضع الأدبيات (Financial Management)"
 description: >-
   Use when the contribution of a Financial Management (FM) manuscript relative to the published finance frontier is fuzzy, oversold, or indistinguishable from a specialist sibling. Stakes the marginal contribution and the sibling boundary; it does not run analysis or draft the intro prose.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - finman
   - literature
@@ -18,14 +16,10 @@ examples:
   - Use finman literature positioning for this task
   - Help me apply finman literature positioning to my current project
 name_zh: "《Financial Management》文献定位"
-description_ar: "يُستخدم عندما تكون مساهمة مخطوطة Financial Management (FM) مقارنةً بحدود التمويل المنشورة غامضة أو مبالغًا فيها أو لا يمكن تمييزها عن عمل متخصص مجاور. يحدد المساهمة الهامشية وحدود الورقة المجاورة؛ ولا ينفذ التحليل ولا يصوغ نص المقدمة."
 description_zh: "厘清 Financial Management 稿件相对已发表金融前沿的边际贡献与邻近文献边界，避免贡献含混、夸大或与专门领域论文难以区分，适合打磨引言中的贡献陈述与选刊论证。"
 examples_zh:
   - "审稿人说我的论文和 JCF 上那篇太像，帮我重新界定投 Financial Management 的贡献"
   - "帮我把引言里模糊的贡献声明写成与最接近的三篇文献的清晰对比"
-examples_ar:
-  - "استخدم تموضع الأدبيات (Financial Management) لهذه المهمة"
-  - "ساعدني في تطبيق تموضع الأدبيات (Financial Management) على مشروعي الحالي"
 ---
 
 # Literature Positioning (finman-literature-positioning)

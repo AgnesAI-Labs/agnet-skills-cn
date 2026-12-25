@@ -1,6 +1,5 @@
 ---
 name: "telnyx-email-inbound-curl"
-name_ar: "البريد الإلكتروني الوارد"
 description: >-
   Manage email inboxes, list and search inbound messages, threads, sender filters, and reply to or forward messages. Use for building email agents that read and respond to incoming email.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - email
@@ -19,14 +17,10 @@ examples:
   - Use telnyx email inbound curl for this task
   - Help me apply telnyx email inbound curl to my current project
 name_zh: "Telnyx 入站邮件与收件箱（cURL）"
-description_ar: "أدِر صناديق البريد الواردة، واعرض وابحث في الرسائل الواردة والخيوط ومرشحات المرسلين، وردّ على الرسائل أو أعد توجيهها. استخدمه لبناء وكلاء بريد إلكتروني يقرأون البريد الوارد ويردّون عليه."
 description_zh: "通过 curl 调用 Telnyx 邮件收件 API 管理收件箱，列出和搜索入站邮件、会话线程与发件人过滤器，并对邮件进行回复或转发，适合搭建读取和响应来信的邮件智能体。"
 examples_zh:
   - "用 curl 列出收件箱里最新的入站邮件并搜索某个发件人"
   - "用 curl 回复收件箱里最近一条客户来信"
-examples_ar:
-  - "استخدم البريد الإلكتروني الوارد لهذه المهمة"
-  - "ساعدني في تطبيق البريد الإلكتروني الوارد على مشروعي الحالي"
 ---
 
 # Telnyx Email Inbound - curl

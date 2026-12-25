@@ -1,6 +1,5 @@
 ---
 name: "ecj-tables-figures"
-name_ar: "جداول ورسوم EJ"
 description: >-
   Use when finalizing the main exhibits (tables and figures) of a The Economic Journal (EJ) manuscript so each one carries economic content, reads to a general audience, and is self-contained. Sets exhibit design and notes standards; it does not decide which results to report (see ecj-robustness).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ecj
   - tables
@@ -18,14 +16,10 @@ examples:
   - Use ecj tables figures for this task
   - Help me apply ecj tables figures to my current project
 name_zh: "《The Economic Journal》图表规范"
-description_ar: "استخدمها عند وضع اللمسات الأخيرة على المعروضات الرئيسية (جداول ورسوم) لمخطوطة The Economic Journal (EJ) بحيث يحمل كل منها محتوى اقتصاديًا، ويُقرأ لجمهور عام، ويكون مكتفيًا ذاتيًا. تضع معايير تصميم المعروضات وملاحظاتها؛ ولا تقرر النتائج التي تُبلّغ (انظر ecj-robustness)."
 description_zh: "定稿 The Economic Journal 稿件的表格与图：让每个 exhibit 承载经济学内容、面向通识读者可读且自成一体，规范表注中的单位、样本和设定说明，并决定哪些放正文、哪些放在线附录。"
 examples_zh:
   - "帮我精简这篇 EJ 论文的主回归表，只保留读者能一眼看懂经济学含义的列"
   - "我的 EJ 图表注释太少，按 The Economic Journal 的标准补全单位、样本和设定说明"
-examples_ar:
-  - "استخدم جداول ورسوم EJ لهذه المهمة"
-  - "ساعدني في تطبيق جداول ورسوم EJ على مشروعي الحالي"
 ---
 
 # Tables & Figures (ecj-tables-figures)

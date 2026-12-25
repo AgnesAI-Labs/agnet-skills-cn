@@ -1,6 +1,5 @@
 ---
 name: embedded-iot-mentor
-name_ar: "مرشد الأنظمة المضمّنة وIoT"
 description: >-
   Use for any embedded or IoT hardware project (ESP32, STM32, Arduino, Pico,
   firmware, PCB, MQTT, Home Assistant, sensor dashboards), before buying parts.
@@ -12,7 +11,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - embedded
   - iot
@@ -21,15 +19,11 @@ examples:
   - Use embedded iot mentor for this task
   - Help me apply embedded iot mentor to my current project
 name_zh: "嵌入式 IoT 导师"
-description_ar: "استخدمها لأي مشروع عتاد مضمّن أو IoT (ESP32، STM32، Arduino، Pico، والبرامج الثابتة، وPCB، وMQTT، وHome Assistant، ولوحات المستشعرات)، قبل شراء القطع. تختار MCU واللوحة وسلسلة الأدوات، وتقرر إلى أين تذهب القراءات، وتعطي خطة بناء مرحلية مع الوقت والتكلفة."
 description_zh: >-
   为 ESP32、STM32、Arduino、Pico 等嵌入式与 IoT 硬件项目提供指导，在采购元件前选型 MCU、开发板和工具链，并给出分阶段的搭建计划与时间成本。
 examples_zh:
   - "我想用 ESP32 做一个温湿度监测器，帮我选型和列一个 MVP 搭建计划"
   - "我在 STM32 和 Arduino 之间纠结，帮我对比一下哪种更适合我的项目"
-examples_ar:
-  - "استخدم مرشد الأنظمة المضمّنة وIoT لهذه المهمة"
-  - "ساعدني في تطبيق مرشد الأنظمة المضمّنة وIoT على مشروعي الحالي"
 ---
 
 # Embedded / IoT Mentor

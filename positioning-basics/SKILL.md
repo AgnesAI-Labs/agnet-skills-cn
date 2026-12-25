@@ -1,6 +1,5 @@
 ---
 name: positioning-basics
-name_ar: "أساسيات التموضع"
 description: >-
   Help founders and marketers nail their positioning. Use when someone mentions
   "positioning," "value proposition," "who is this for," "how do I describe my
@@ -12,7 +11,6 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - positioning
   - basics
@@ -20,15 +18,11 @@ examples:
   - Use positioning basics for this task
   - Help me apply positioning basics to my current project
 name_zh: "产品定位基础"
-description_ar: "ساعد المؤسسين والمسوّقين على إحكام تموضعهم. استخدمها حين يذكر أحد «التموضع»، «عرض القيمة»، «لمن هذا»، «كيف أصف منتجي»، «الرسائل»، «ICP»، «العميل المثالي»، أو يجد صعوبة في التعبير عمّا يميّز منتجه."
 description_zh: >-
   帮助创始人和营销人员厘清产品定位，围绕目标客户、核心问题、解决方案、差异化与价值主张，完成竞品映射、定位陈述撰写和自检，适用于 ICP 梳理和对外信息传达。
 examples_zh:
   - "我们的产品刚上线，帮我理清目标客户和一句话价值主张"
   - "帮我写一份定位陈述，并和三家真实竞品做差异化对比"
-examples_ar:
-  - "استخدم أساسيات التموضع لهذه المهمة"
-  - "ساعدني في تطبيق أساسيات التموضع على مشروعي الحالي"
 ---
 
 # Positioning Basics

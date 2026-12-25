@@ -1,6 +1,5 @@
 ---
 name: ink-cli
-name_ar: "Ink — واجهات سطر أوامر تفاعلية"
 description: >-
   Ink is a library for building interactive command-line interfaces with React
   components, Flexbox layout and hooks, rendered into the terminal. Use it when
@@ -15,7 +14,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - ink
   - react
@@ -26,15 +24,11 @@ examples:
   - Use ink cli for this task
   - Help me apply ink cli to my current project
 name_zh: "Ink 终端界面开发"
-description_ar: "Ink مكتبة لبناء واجهات سطر أوامر تفاعلية بمكونات React وتخطيط Flexbox والخطافات (hooks)، تُعرض داخل الطرفية. استخدمها عندما يُطلب «بناء CLI باستخدام React» أو «إنشاء واجهة طرفية مع شريط تقدم وإدخال لوحة مفاتيح» أو «استخدام Ink» أو «تهيئة تطبيق Ink» أو «معالجة ضغطات المفاتيح في CLI» أو «إنهاء تطبيق Ink بشكل نظيف» أو «اختبار مكوّن Ink». تغطي متطلبات Ink 8 (ESM، Node 22، React 19.3)، والعرض، وBox وText، وuseInput، وuseApp، والسلوك خارج TTY، وcreate-ink-app وink-testing-library."
 description_zh: >-
   Ink 是用 React 组件、Flexbox 布局和钩子构建交互式命令行界面的库，渲染到终端，适合制作带进度条、菜单和键盘输入的终端工具，涵盖渲染、输入处理、退出和组件测试。
 examples_zh:
   - "帮我用 Ink 写一个带进度条和实时日志的部署命令行工具"
   - "这个 Ink 应用在 CI 里不是 TTY，帮我处理非交互环境下的运行和退出"
-examples_ar:
-  - "استخدم Ink — واجهات سطر أوامر تفاعلية لهذه المهمة"
-  - "ساعدني في تطبيق Ink — واجهات سطر أوامر تفاعلية على مشروعي الحالي"
 ---
 
 # Ink — React for interactive command-line apps

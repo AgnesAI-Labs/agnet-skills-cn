@@ -1,6 +1,5 @@
 ---
 name: "new-journal-of-physics"
-name_ar: "New Journal of Physics"
 description: >-
   Use when targeting New Journal of Physics (NJP) or deciding whether a broad-physics manuscript fits this open-access IOP/DPG venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - new
   - journal
@@ -18,14 +16,10 @@ examples:
   - Use new journal of physics for this task
   - Help me apply new journal of physics to my current project
 name_zh: "《New Journal of Physics》期刊匹配"
-description_ar: "استخدمه عند استهداف New Journal of Physics (NJP) أو تقرير ما إذا كانت مخطوطة فيزياء واسعة تناسب هذه المنصة مفتوحة الوصول من IOP/DPG. يشفّر ملاءمة المجلة، والتأطير، ومعيار المنهج والأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، وقواعد الرفض المكتبي."
 description_zh: "物理学稿件投 IOP 与德国物理学会合办的开放获取期刊 New Journal of Physics 是否合适？该刊覆盖量子信息、原子分子光物理、凝聚态、光学、统计与生物物理等方向，看重扎实且有领域意义的工作；技能检查期刊匹配、框定、证据门槛与初筛风险。"
 examples_zh:
   - "这篇量子信息论文适合投 New Journal of Physics 还是更专的期刊？"
   - "按 New Journal of Physics 的范围与标准看看我的稿子匹配度如何"
-examples_ar:
-  - "استخدم New Journal of Physics لهذه المهمة"
-  - "ساعدني في تطبيق New Journal of Physics على مشروعي الحالي"
 ---
 
 # New Journal of Physics (new-journal-of-physics)

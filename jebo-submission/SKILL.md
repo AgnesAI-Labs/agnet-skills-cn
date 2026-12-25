@@ -1,6 +1,5 @@
 ---
 name: "jebo-submission"
-name_ar: "التقديم — JEBO"
 description: >-
   Use when running the final pre-submission preflight for the Journal of Economic Behavior & Organization (JEBO) via Elsevier Editorial Manager — abstract/keyword/JEL limits, author-date references, single-anonymized formatting, declarations, and the experimental-materials attachments. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jebo
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use jebo submission for this task
   - Help me apply jebo submission to my current project
 name_zh: "《Journal of Economic Behavior & Organization》投稿检查"
-description_ar: "استخدمها عند إجراء الفحص النهائي قبل التقديم إلى Journal of Economic Behavior & Organization (JEBO) عبر Elsevier Editorial Manager — حدود الملخص/الكلمات المفتاحية/JEL، ومراجع المؤلف-التاريخ، والتنسيق أحادي التعمية، والإقرارات، ومرفقات المواد التجريبية. فحوصات نهائية؛ ولا تصوغ المحتوى."
 description_zh: "经 Elsevier Editorial Manager 提交 Journal of Economic Behavior & Organization 前的最终预检：摘要、关键词和 JEL 分类限制，作者—年份参考文献，单匿名格式，各项声明，以及实验说明和程序等附件。"
 examples_zh:
   - "帮我按 Journal of Economic Behavior & Organization 的 Editorial Manager 要求检查摘要、JEL 分类和实验材料附件"
   - "明天要投 JEBO，参考文献格式和匿名要求都符合吗？"
-examples_ar:
-  - "استخدم التقديم — JEBO لهذه المهمة"
-  - "ساعدني في تطبيق التقديم — JEBO على مشروعي الحالي"
 ---
 
 # Submission Preflight (jebo-submission)

@@ -1,8 +1,6 @@
 ---
 name: azure-monitor-query-py
-name_ar: "Azure Monitor Query (Python)"
 name_zh: "Monitor 查询 Python"
-description_ar: "Azure Monitor Query SDK لـ Python. يُستخدم للاستعلام عن مساحات عمل Log Analytics ومقاييس Azure Monitor. التشغيلات: «azure-monitor-query» و«LogsQueryClient» و«MetricsQueryClient» و«Log Analytics» و«Kusto queries» و«Azure metrics»."
 description: |-
   Azure Monitor Query SDK for Python. Use for querying Log Analytics workspaces and Azure Monitor metrics.
   Triggers: "azure-monitor-query", "LogsQueryClient", "MetricsQueryClient", "Log Analytics", "Kusto queries", "Azure metrics".
@@ -10,16 +8,12 @@ description_zh: "Azure Monitor Query Python SDK：查询 Log Analytics 工作区
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 examples:
   - "Run a KQL query against our workspace"
   - "Get CPU metrics for this resource"
 examples_zh:
   - "对工作区跑一条 KQL 查询"
   - "取这个资源的 CPU 指标"
-examples_ar:
-  - "شغّل استعلام KQL على مساحة العمل لدينا"
-  - "احصل على مقاييس CPU لهذا المورد"
 author: Microsoft
 version: 1.0.0
 tags:

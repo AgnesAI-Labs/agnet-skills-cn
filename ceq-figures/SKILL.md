@@ -1,6 +1,5 @@
 ---
 name: "ceq-figures"
-name_ar: "رسوم CEQ"
 description: >-
   Use when building or auditing the exhibits of a 《经济学(季刊)》 (China Economic Quarterly, CEQ) manuscript — favoring figures over tables (event-study plots, bin-scatter, model-fit / counterfactual figures) so the main result is legible at a glance, since many readers consume the English abstract plus figures. Use after identification and mechanism are settled.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ceq
   - figures
@@ -17,14 +15,10 @@ examples:
   - Use ceq figures for this task
   - Help me apply ceq figures to my current project
 name_zh: "《经济学(季刊)》图表规范"
-description_ar: "تُستخدم عند بناء أو تدقيق معروضات مخطوطة 《经济学(季刊)》(China Economic Quarterly، CEQ) — تفضيل الرسوم على الجداول (رسوم دراسة الأحداث، bin-scatter، رسوم ملاءمة النموذج/السيناريو المضاد) بحيث تظهر النتيجة الرئيسية بنظرة، لأن كثيرًا من القراء يستهلكون الملخص الإنجليزي والرسوم. تُستخدم بعد استقرار التحديد والآلية."
 description_zh: "构造和审查《经济学(季刊)》稿件的图表：该刊重视图优于表，偏好事件研究图、分箱散点图和模型拟合/反事实图，让主结果一眼可读，因为很多读者只读英文摘要加图；适合识别与机制确定之后使用。"
 examples_zh:
   - "帮我把《经济学(季刊)》的主结果画成一张能独立讲清的事件研究图"
   - "DID 的诊断图缺事件研究图和安慰剂图，按 CEQ 的偏好补上"
-examples_ar:
-  - "استخدم رسوم CEQ لهذه المهمة"
-  - "ساعدني في تطبيق رسوم CEQ على مشروعي الحالي"
 ---
 
 # 图表（图优于表）（ceq-figures）

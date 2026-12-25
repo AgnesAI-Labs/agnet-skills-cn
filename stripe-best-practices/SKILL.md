@@ -1,23 +1,17 @@
 ---
 name: stripe-best-practices
-name_ar: "أفضل ممارسات Stripe"
 name_zh: "Stripe 集成最佳实践"
-description_ar: "يوجّه قرارات تكامل Stripe عبر تخطيط بيئة التطوير والاختبار (صناديق رمل منفصلة مقابل صندوق وضع الاختبار المشترك)، واختيار API (Checkout Sessions مقابل PaymentIntents)، وإعداد منصة Connect (Accounts v2، خصائص المتحكم)، والفوترة/الاشتراكات، والضرائب والتسجيلات (Stripe Tax، وautomatic_tax، وأكواد ضريبة المنتج)، والحسابات المالية Treasury، وخيارات التكامل (Checkout، وPayment Element)، والترحيل من واجهات Stripe المهجورة، وأفضل ممارسات الأمن (إدارة مفاتيح API، وصلاحيات مفاتيح API، وwebhooks، وOAuth). استخدمه عند التخطيط أو البناء أو التعديل أو الاختبار أو المراجعة لأي تكامل Stripe، بما في ذلك اختيار بيئة تطوير، أو قبول المدفوعات، أو بناء الأسواق، أو دمج Stripe، أو معالجة المدفوعات، أو إعداد الاشتراكات، أو تحصيل ضريبة المبيعات أو VAT أو GST، أو إنشاء حسابات متصلة، أو تنفيذ التعامل الآمن مع المفاتيح."
 description: Guides Stripe integration decisions across development and test environment planning (separate sandboxes vs the shared test mode sandbox), API selection (Checkout Sessions vs PaymentIntents), Connect platform setup (Accounts v2, controller properties), billing/subscriptions, tax and registrations (Stripe Tax, automatic_tax, product tax codes), Treasury financial accounts, integration options (Checkout, Payment Element), migrating from deprecated Stripe APIs, and security best practices (API key management, API key permissions, webhooks, OAuth). Use when planning, building, modifying, testing, or reviewing any Stripe integration, including choosing a development environment, accepting payments, building marketplaces, integrating Stripe, processing payments, setting up subscriptions, collecting sales tax, VAT, or GST, creating connected accounts, or implementing secure key handling.
 description_zh: "Stripe 集成的决策指南：独立沙箱 vs 共享测试模式、Checkout Sessions 与 PaymentIntents 选型、Connect 平台（Accounts v2）、订阅计费、Stripe Tax 与税务注册、 Treasury 账户、迁移弃用 API 与安全实践（密钥管理、webhook、OAuth）。规划或评审任何 Stripe 集成时使用。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 examples:
   - "Checkout Sessions or PaymentIntents for us?"
   - "How should we manage our Stripe API keys?"
 examples_zh:
   - "我们该用 Checkout Sessions 还是 PaymentIntents？"
   - "Stripe 的 API key 该怎么管理？"
-examples_ar:
-  - "Checkout Sessions أم PaymentIntents لنا؟"
-  - "كيف ندير مفاتيح Stripe API لدينا؟"
 author: Stripe
 version: 1.0.0
 tags:

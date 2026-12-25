@@ -1,6 +1,5 @@
 ---
 name: "socc-supplementary"
-name_ar: "الملاحق في SoCC"
 description: >-
   Use when deciding what belongs in an ACM SoCC paper body versus its released artifact and appendices, covering the acmart 12-page (full) or 6-page (short) budget with unlimited references, the rule that decision-critical evidence stays inside the reviewed pages, dual-anonymous supplementary material, and how to split a cloud-systems measurement paper between body and package.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - socc
   - supplementary
@@ -17,14 +15,10 @@ examples:
   - Use socc supplementary for this task
   - Help me apply socc supplementary to my current project
 name_zh: "ACM SoCC 补充材料"
-description_ar: "استخدمه عند تقرير ما ينتمي إلى متن ورقة ACM SoCC مقابل المخرجات المنشورة والملاحق، ويغطي ميزانية acmart من 12 صفحة (كاملة) أو 6 صفحات (قصيرة) مع مراجع غير محدودة، وقاعدة بقاء الأدلة الحاسمة للقرار داخل الصفحات المراجَعة، والمواد التكميلية مزدوجة الإخفاء، وكيفية تقسيم ورقة قياس أنظمة السحابة بين المتن والحزمة."
 description_zh: "划分 SoCC 论文正文与产物、附录的边界：坚持决策相关的关键证据必须留在送审页内，在 acmart 12 页或 6 页篇幅下安排补充内容，并确保补充材料同样匿名，说明云系统测量论文如何拆分正文与代码包。"
 examples_zh:
   - "SoCC 论文写不下，帮我判断哪些实验该留在正文、哪些放补充材料"
   - "帮我按 SoCC 规则检查附录和 artifact 是否泄露身份或藏了关键证据"
-examples_ar:
-  - "استخدم الملاحق في SoCC لهذه المهمة"
-  - "ساعدني في تطبيق الملاحق في SoCC على مشروعي الحالي"
 ---
 
 # SoCC Supplementary

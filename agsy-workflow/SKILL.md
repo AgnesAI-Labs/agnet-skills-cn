@@ -1,6 +1,5 @@
 ---
 name: "agsy-workflow"
-name_ar: "سير عمل AgSy"
 description: >-
   Use as the entry point for any Agricultural Systems (AgSy) manuscript. Routes to the right AgSy sub-skill based on where you are in the lifecycle and which article type (research paper, short communication, perspective, comment, review) fits. AgSy is a systems-science journal, so the router's first job is to confirm there is a real systems question — interactions, hierarchical levels, trade-offs — not a single-factor field trial. It dispatches; it does not draft content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - agsy
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use agsy workflow for this task
   - Help me apply agsy workflow to my current project
 name_zh: "《Agricultural Systems》项目流程"
-description_ar: "يُستخدم كنقطة الدخول لأي مخطوطة Agricultural Systems (AgSy). يوجّه إلى المهارة الفرعية الصحيحة في AgSy بناءً على موقعك في دورة الحياة وأي نوع مقال (ورقة بحثية، تواصل قصير، منظور، تعليق، مراجعة) يناسب. AgSy مجلة علوم أنظمة، لذا أول عمل للموجّه هو التأكد من وجود سؤال أنظمة حقيقي — تفاعلات، مستويات هرمية، مقايضات — لا تجربة حقلية بعامل واحد. يرسل المهام؛ ولا يصوغ المحتوى."
 description_zh: "《Agricultural Systems》投稿的入口路由：先确认稿件具有真正的系统问题与合适文章类型，再按生命周期分发到相应的 agsy-* 子技能，负责调度而不起草内容。"
 examples_zh:
   - "准备写一篇 AgSy 论文，帮我判断该用哪些技能和文章类型"
   - "审稿意见回来了，AgSy 流程里下一步该用哪个技能？"
-examples_ar:
-  - "استخدم سير عمل AgSy لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل AgSy على مشروعي الحالي"
 ---
 
 # Agricultural Systems Workflow Router (agsy-workflow)

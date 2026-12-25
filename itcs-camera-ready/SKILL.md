@@ -1,6 +1,5 @@
 ---
 name: "itcs-camera-ready"
-name_ar: "النسخة النهائية لـ ITCS"
 description: >-
   Use when preparing an accepted ITCS paper for open-access publication in LIPIcs — switching to the lipics-v2021 document class, de-anonymizing, completing LIPIcs metadata (ACM CCS, keywords, funding), folding in reviewer-noted fixes, and passing the Schloss Dagstuhl production checks.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - itcs
   - camera
@@ -18,14 +16,10 @@ examples:
   - Use itcs camera ready for this task
   - Help me apply itcs camera ready to my current project
 name_zh: "ITCS 最终版准备"
-description_ar: "يُستخدم عند إعداد ورقة ITCS مقبولة للنشر المفتوح في LIPIcs — التحويل إلى صنف المستند lipics-v2021، وإزالة التعمية، وإكمال البيانات الوصفية لـ LIPIcs (ACM CCS، الكلمات المفتاحية، التمويل)، ودمج إصلاحات المراجعين، واجتياز فحوص إنتاج Schloss Dagstuhl."
 description_zh: "把录用的 ITCS 论文整理成 LIPIcs 开放获取出版物：切换到 lipics-v2021 文档类并去匿名，补全 ACM CCS、关键词和资助信息，合入审稿人指出的修正，并通过 Schloss Dagstuhl 编辑部的出版检查。"
 examples_zh:
   - "ITCS 论文录用了，帮我从单栏投稿稿转换成 lipics-v2021 最终版"
   - "最终版要填哪些 LIPIcs 元数据？帮我检查 ACM CCS 和关键词"
-examples_ar:
-  - "استخدم النسخة النهائية لـ ITCS لهذه المهمة"
-  - "ساعدني في تطبيق النسخة النهائية لـ ITCS على مشروعي الحالي"
 ---
 
 # ITCS Camera-Ready

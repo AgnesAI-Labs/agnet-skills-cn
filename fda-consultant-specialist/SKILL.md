@@ -1,6 +1,5 @@
 ---
 name: fda-consultant-specialist
-name_ar: "مستشار FDA"
 description: >-
   Use for FDA medical device questions: 510(k) vs De Novo vs PMA, predicates and
   substantial equivalence, QMSR (21 CFR 820), HIPAA or device cybersecurity.
@@ -12,7 +11,6 @@ license: MIT
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - fda
   - consultant
@@ -21,15 +19,11 @@ examples:
   - Use fda consultant specialist for this task
   - Help me apply fda consultant specialist to my current project
 name_zh: "FDA 医疗器械顾问"
-description_ar: "استخدم لأسئلة الأجهزة الطبية لدى FDA: 510(k) مقابل De Novo مقابل PMA، والأجهزة المرجعية والتكافؤ الجوهري، وQMSR (21 CFR 820)، وHIPAA أو الأمن السيبراني للأجهزة. يشغّل fda_submission_tracker.py وqsr_compliance_checker.py وhipaa_risk_assessment.py."
 description_zh: >-
   解答 FDA 医疗器械合规问题，涵盖 510(k)、De Novo、PMA 路径选择、实质等同、QMSR 质量管理体系、HIPAA 和设备网络安全。
 examples_zh:
   - "我们这个二类医疗器械该走 510(k) 还是 De Novo，帮我分析一下"
   - "帮我检查质量管理体系文件是否符合 21 CFR 820 的 QMSR 要求"
-examples_ar:
-  - "استخدم مستشار FDA لهذه المهمة"
-  - "ساعدني في تطبيق مستشار FDA على مشروعي الحالي"
 ---
 
 # FDA Consultant Specialist

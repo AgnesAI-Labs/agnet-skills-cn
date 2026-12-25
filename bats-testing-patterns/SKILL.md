@@ -1,6 +1,5 @@
 ---
 name: bats-testing-patterns
-name_ar: "أنماط اختبار Bats"
 description: >-
   Master Bash Automated Testing System (Bats) for comprehensive shell script
   testing. Use when writing tests for shell scripts, CI/CD pipelines, or
@@ -11,7 +10,6 @@ license: MIT
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 tags:
   - bats
   - testing
@@ -20,15 +18,11 @@ examples:
   - Use bats testing patterns for this task
   - Help me apply bats testing patterns to my current project
 name_zh: "Bats 脚本测试"
-description_ar: "إتقان Bash Automated Testing System (Bats) لاختبار شامل لسكربتات shell. تُستخدم عند كتابة اختبارات لسكربتات shell أو خطوط أنابيب CI/CD أو عند الحاجة إلى تطوير قائم على الاختبار لأدوات shell."
 description_zh: >-
   介绍用 Bats（Bash Automated Testing System）为 shell 脚本编写单元测试的模式，覆盖测试夹具、边界条件、多 shell 兼容和 CI/CD 集成。
 examples_zh:
   - "给这个备份脚本写一套 Bats 测试，覆盖文件不存在和权限不足的情况"
   - "把 Bats 测试接入 GitHub Actions，每次提交自动运行"
-examples_ar:
-  - "استخدم أنماط اختبار Bats لهذه المهمة"
-  - "ساعدني في تطبيق أنماط اختبار Bats على مشروعي الحالي"
 ---
 
 # Bats Testing Patterns

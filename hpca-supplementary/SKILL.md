@@ -1,6 +1,5 @@
 ---
 name: "hpca-supplementary"
-name_ar: "المواد التكميلية لـ HPCA"
 description: >-
   Use when deciding where HPCA material belongs across the four destinations the venue offers — the 11-page body, the anonymized artifact mirror, the staging shelf for the rebuttal/revision window, and the post-acceptance public release — while keeping anonymity intact and every reference author-complete.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - hpca
   - supplementary
@@ -17,14 +15,10 @@ examples:
   - Use hpca supplementary for this task
   - Help me apply hpca supplementary to my current project
 name_zh: "HPCA 补充材料"
-description_ar: "استخدمه عند تحديد مكان مواد HPCA عبر الوجهات الأربع التي توفرها المنصة — متن 11 صفحة، ومرآة المواد المعماة، ورف التخزين المؤقت لنافذة الرد/المراجعة، والإصدار العام بعد القبول — مع الحفاظ على التعمية وسلامة أسماء جميع مؤلفي كل مرجع."
 description_zh: "决定 HPCA 材料该放到四个去处中的哪一个：11 页正文、匿名 artifact 镜像、rebuttal/修订窗口暂存区还是录用后公开仓库，同时保持匿名并让每条参考文献作者完整。"
 examples_zh:
   - "我这篇 HPCA 论文的灵敏度实验该放正文还是 appendix，怎么判断？"
   - "HPCA 没有正式补充材料，我的额外数据该放哪里才不会破坏匿名？"
-examples_ar:
-  - "استخدم المواد التكميلية لـ HPCA لهذه المهمة"
-  - "ساعدني في تطبيق المواد التكميلية لـ HPCA على مشروعي الحالي"
 ---
 
 # HPCA Supplementary

@@ -1,23 +1,17 @@
 ---
 name: copilot-usage-metrics
-name_ar: "مقاييس استخدام Copilot"
 name_zh: "Copilot 用量统计"
-description_ar: "استرجع واعرض مقاييس استخدام GitHub Copilot للمؤسسات والشركات باستخدام GitHub CLI وREST API."
 description: Retrieve and display GitHub Copilot usage metrics for organizations and enterprises using the GitHub CLI and REST API.
 description_zh: "用 GitHub CLI 和 REST API 拉取并展示组织或企业级 GitHub Copilot 使用指标。想知道 Copilot 用了多少、采纳率如何时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 examples:
   - "Show our org's Copilot usage metrics"
   - "Compare adoption across teams"
 examples_zh:
   - "看一下我们组织的 Copilot 用量"
   - "对比各团队的使用情况"
-examples_ar:
-  - "أظهر مقاييس استخدام Copilot لمؤسستنا"
-  - "قارن التبني بين الفرق"
 author: GitHub
 version: 1.0.0
 tags:

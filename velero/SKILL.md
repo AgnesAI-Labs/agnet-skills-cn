@@ -1,6 +1,5 @@
 ---
 name: velero
-name_ar: "أداة Velero للنسخ الاحتياطي لـ Kubernetes"
 description: >-
   Velero is an open-source tool that backs up and restores Kubernetes cluster
   resources and persistent volumes to object storage. Use this skill when a user
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - velero
   - kubernetes
@@ -24,15 +22,11 @@ examples:
   - Use velero for this task
   - Help me apply velero to my current project
 name_zh: "Velero K8s 备份恢复"
-description_ar: "Velero أداة مفتوحة المصدر تنسخ احتياطيًا وتستعيد موارد عناصر Kubernetes والأحجام الدائمة إلى التخزين الكائني. استخدم هذه المهارة عندما يحتاج المستخدم إلى تثبيت Velero، أو النسخ الاحتياطي لنطاقات أو عناقيد كاملة، أو جدولة نسخ احتياطية مؤتمتة، أو استعادة أحمال العمل بعد فشل، أو النسخ الاحتياطي للأحجام بلقطات أو نسخ احتياطي لنظام الملفات، أو ترحيل التطبيقات بين العناقيد."
 description_zh: >-
   Velero 是开源的 Kubernetes 备份恢复工具，可将集群资源和持久卷备份到对象存储，支持定时备份、故障后恢复、卷快照或文件系统备份以及跨集群应用迁移。
 examples_zh:
   - "给生产集群配置每晚一次、保留 30 天的 Velero 定时备份"
   - "用 Velero 把某个 namespace 恢复成一个并行副本，方便对比验证"
-examples_ar:
-  - "استخدم أداة Velero للنسخ الاحتياطي لـ Kubernetes لهذه المهمة"
-  - "ساعدني في تطبيق أداة Velero للنسخ الاحتياطي لـ Kubernetes على مشروعي الحالي"
 ---
 
 # Velero

@@ -1,6 +1,5 @@
 ---
 name: "detecting-wmi-persistence"
-name_ar: "كشف استمرار WMI"
 description: >-
   Detect WMI event subscription persistence (MITRE T1546.003) by analyzing Sysmon Event IDs 19, 20, and 21 for malicious EventFilter, EventConsumer, and FilterToConsumerBinding creation, cross-referenced against root\subscription namespace contents and Sysinternals Autoruns. Use when hunting WMI-based persistence, triaging a Sysmon alert on these event IDs, or during incident response and purple-team validation of WMI defenses.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - wmi
   - persistence
@@ -17,14 +15,10 @@ examples:
   - Use detecting wmi persistence for this task
   - Help me apply detecting wmi persistence to my current project
 name_zh: "WMI 事件订阅持久化检测"
-description_ar: "اكتشف استمرار اشتراك أحداث WMI (MITRE T1546.003) بتحليل Sysmon Event IDs 19 و20 و21 بحثًا عن إنشاء خبيث لـ EventFilter وEventConsumer وFilterToConsumerBinding، مع مقارنتها بمحتويات مساحة الاسم root\\subscription وSysinternals Autoruns. استخدمها عند صيد الاستمرار القائم على WMI، أو فرز تنبيه Sysmon على معرّفات الأحداث هذه، أو أثناء الاستجابة للحوادث والتحقق الأرجواني من دفاعات WMI."
 description_zh: "分析 Sysmon 事件 ID 19、20、21 中恶意的 EventFilter、EventConsumer 与 FilterToConsumerBinding 创建，对照 root\\subscription 和 Autoruns，检测 WMI 事件订阅持久化（T1546.003）。"
 examples_zh:
   - "分析 Sysmon 的 19/20/21 事件，找出可疑的 WMI 事件订阅持久化"
   - "用 Autoruns 和 root\\subscription 命名空间核对有没有恶意的 WMI FilterToConsumerBinding"
-examples_ar:
-  - "استخدم كشف استمرار WMI لهذه المهمة"
-  - "ساعدني في تطبيق كشف استمرار WMI على مشروعي الحالي"
 ---
 
 # Detecting WMI Persistence

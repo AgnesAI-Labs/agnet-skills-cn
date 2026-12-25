@@ -1,23 +1,17 @@
 ---
 name: discord-user-post
-name_ar: "منشور مستخدم Discord"
 name_zh: "Discord 用户发帖"
-description_ar: "انشر رسالة معتمدة باسم مستخدم Discord المسجّل الدخول عبر تطبيق Discord المكتبي. استخدمها لإعلانات الإصدارات أو منشورات Discord الأخرى التي يكتبها المستخدم مباشرة؛ وليس لإرسال قنوات OpenClaw أو الروبوتات أو webhooks أو المرحّلات أو جلسات الوكلاء أو بحث الأرشيف."
 description: Post an approved message as the logged-in Discord user through the Discord desktop app. Use for release announcements or other direct user-authored Discord posts; not for OpenClaw channel sends, bots, webhooks, relays, agent sessions, or archive search.
 description_zh: "通过 Discord 桌面应用以已登录用户身份发送已批准的消息：代表用户本人发发布公告等内容；不适用于 OpenClaw 渠道发送、机器人或 webhook。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Post the announcement as me on Discord"
   - "Send my message from the Discord app"
 examples_zh:
   - "以我的身份在 Discord 发公告"
   - "从 Discord 客户端把这条消息发出去"
-examples_ar:
-  - "انشر الإعلان باسمي على Discord"
-  - "أرسل رسالتي من تطبيق Discord"
 author: OpenClaw
 version: 1.0.0
 tags:

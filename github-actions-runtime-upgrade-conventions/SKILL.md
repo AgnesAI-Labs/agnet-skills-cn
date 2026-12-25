@@ -1,23 +1,17 @@
 ---
 name: github-actions-runtime-upgrade-conventions
-name_ar: "ترقية بيئات تشغيل GitHub Actions"
 name_zh: "Actions 运行时升级"
-description_ar: "رقّي GitHub Actions إلى بيئات تشغيل مدعومة باختيار إصدارات إجراءات آمنة والحفاظ على سلوك سير العمل والتحقق من التنفيذ بعد الترقية."
 description: Upgrade GitHub Actions to supported runtimes by selecting safe action versions, preserving workflow behavior, and validating post-upgrade execution.
 description_zh: "按约定升级 GitHub Actions 到受支持的运行时（如 Node.js 运行时迁移）：选择安全的 action 版本、保持工作流行为不变并验证升级后执行。工作流日志出现运行时弃用警告时使用。"
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 examples:
   - "Fix the Node 20 deprecation warnings"
   - "Upgrade our actions to supported runtimes"
 examples_zh:
   - "修一下 Node 20 的弃用警告"
   - "把我们用的 action 升到受支持运行时"
-examples_ar:
-  - "أصلح تحذيرات إيقاف Node 20"
-  - "رقّ إجراءاتنا إلى بيئات تشغيل مدعومة"
 author: GitHub
 version: 1.0.0
 tags:

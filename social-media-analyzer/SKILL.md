@@ -1,6 +1,5 @@
 ---
 name: social-media-analyzer
-name_ar: "محلّل وسائل التواصل الاجتماعي"
 description: >-
   Score social performance: engagement rate, reach, ROI per platform,
   benchmarks. Load whenever the user asks which platform performs best, if posts
@@ -11,7 +10,6 @@ license: MIT
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 tags:
   - social
   - media
@@ -20,15 +18,11 @@ examples:
   - Use social media analyzer for this task
   - Help me apply social media analyzer to my current project
 name_zh: "社媒数据分析"
-description_ar: "قيّم الأداء الاجتماعي: معدل التفاعل والوصول والعائد على الاستثمار لكل منصة والمعايير المرجعية. حمّله كلما سأل المستخدم أي منصة تؤدي أفضل، أو هل المنشورات فعّالة، أو شارك مقاييس اجتماعية للمقارنة."
 description_zh: >-
   分析社交媒体活动表现，计算互动率、触达和 ROI，并与各平台基准对比，找出表现最好和最差的帖子并给出优化建议。
 examples_zh:
   - "这是我们上个月三个平台的互动数据，帮我算互动率和 ROI 并对比基准"
   - "哪个平台表现最好，哪些帖子拉低了整体互动率"
-examples_ar:
-  - "استخدم محلّل وسائل التواصل الاجتماعي لهذه المهمة"
-  - "ساعدني في تطبيق محلّل وسائل التواصل الاجتماعي على مشروعي الحالي"
 ---
 
 # Social Media Analyzer

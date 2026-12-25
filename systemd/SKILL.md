@@ -1,6 +1,5 @@
 ---
 name: systemd
-name_ar: "خدمة systemd"
 description: >-
   Manage Linux services with systemd: write unit files, run an app on boot,
   restart it when it crashes, read its logs with journalctl, and schedule jobs
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - systemd
   - linux
@@ -24,15 +22,11 @@ examples:
   - Use systemd for this task
   - Help me apply systemd to my current project
 name_zh: "systemd 服务管理"
-description_ar: "أدِر خدمات Linux بـ systemd: اكتب ملفات unit، وشغّل تطبيقًا عند الإقلاع، وأعد تشغيله عند انهياره، واقرأ سجلاته بـ journalctl، وجدول المهام بمؤقتات بدلًا من cron. استخدمه عندما يطلب المستخدم إنشاء خدمة systemd، أو تشغيل عملية خلفية عند الإقلاع، أو إعداد مؤقت systemd، أو تهيئة التبعيات أو إعادة التشغيل التلقائي، أو تقوية خدمة."
 description_zh: >-
   使用 systemd 编写 unit 文件管理 Linux 服务，实现开机启动、崩溃重启、journalctl 日志查看、定时器替代 cron 以及依赖与安全加固配置。
 examples_zh:
   - "帮我给这个 Node 服务写一个 systemd unit 文件并设置开机启动"
   - "用 systemd timer 每天早上六点执行备份脚本"
-examples_ar:
-  - "استخدم خدمة systemd لهذه المهمة"
-  - "ساعدني في تطبيق خدمة systemd على مشروعي الحالي"
 ---
 
 # systemd

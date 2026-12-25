@@ -1,6 +1,5 @@
 ---
 name: senior-pm
-name_ar: "مدير المشاريع الأول"
 description: >-
   Project and portfolio management for multi-workstream programs: plans, status
   reports, risk registers, capacity, executive reporting. Use whenever the user
@@ -11,7 +10,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - senior
   - pm
@@ -19,15 +17,11 @@ examples:
   - Use senior pm for this task
   - Help me apply senior pm to my current project
 name_zh: "项目组合管理"
-description_ar: "إدارة المشاريع والمحفظة لبرامج متعددة مسارات العمل: الخطط، وتقارير الحالة، وسجلات المخاطر، والطاقة الاستيعابية، والتقارير التنفيذية. يُستخدم كلما سأل المستخدم عن تقدم المشروع أو المخاطر أو من لديه طاقة استيعابية."
 description_zh: >-
   面向多工作流项目的项目与组合管理，覆盖计划制定、状态报告、风险登记、资源产能规划和面向管理层的汇报，帮助跟踪项目进展和识别风险。
 examples_zh:
   - "帮我汇总这三个项目的当前进度，生成一份面向管理层的状态报告"
   - "下季度要启动两个新项目，帮我评估团队产能并列出主要风险"
-examples_ar:
-  - "استخدم مدير المشاريع الأول لهذه المهمة"
-  - "ساعدني في تطبيق مدير المشاريع الأول على مشروعي الحالي"
 ---
 
 # Senior Project Management Expert

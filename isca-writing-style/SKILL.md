@@ -1,6 +1,5 @@
 ---
 name: "isca-writing-style"
-name_ar: "أسلوب كتابة أوراق ISCA"
 description: >-
   Use when drafting or revising an ISCA paper's prose — organizing 11 pages around one architectural insight, writing the motivation section from measured data, describing mechanisms at reviewer-checkable precision with figures that carry the design, and keeping quantitative claims calibrated to the instrument behind them.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - isca
   - style
@@ -17,14 +15,10 @@ examples:
   - Use isca writing style for this task
   - Help me apply isca writing style to my current project
 name_zh: "ISCA 写作风格"
-description_ar: "يُستخدم عند صياغة أو مراجعة نثر ورقة ISCA — تنظيم 11 صفحة حول فكرة معمارية واحدة، وكتابة قسم الدافع من بيانات مقيسة، ووصف الآليات بدقة قابلة لتحقق المراجعين مع أشكال تحمل التصميم، والحفاظ على الادعاءات الكمية معايَرة وفق الأداة التي تقف خلفها."
 description_zh: "撰写或修改 ISCA 论文的正文：围绕一个体系结构洞察组织 11 页内容，用实测数据写动机部分，以评审可核查的精度描述机制并让图表承载设计，同时让定量结论与建模工具的能力相匹配。"
 examples_zh:
   - "帮我按 ISCA 的风格重写动机部分，用实测数据说明问题"
   - "审稿人说机制描述不够清楚，帮我把缓存替换机制的伪代码和图表改到可核查的精度"
-examples_ar:
-  - "استخدم أسلوب كتابة أوراق ISCA لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب كتابة أوراق ISCA على مشروعي الحالي"
 ---
 
 # ISCA Writing Style

@@ -1,6 +1,5 @@
 ---
 name: "eer-rebuttal"
-name_ar: "رد EER"
 description: >-
   Use when a European Economic Review (EER) decision letter arrives (R&R or reject-with-appeal grounds) and a response strategy and letter are needed. Plans the revision and drafts the point-by-point response; it does not run new estimation or rewrite the whole paper.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - eer
   - rebuttal
@@ -17,14 +15,10 @@ examples:
   - Use eer rebuttal for this task
   - Help me apply eer rebuttal to my current project
 name_zh: "《European Economic Review》审稿回复"
-description_ar: "استخدمها عندما تصل رسالة قرار European Economic Review (EER) (R&R أو رفض بأسباب استئناف) وتحتاج إلى استراتيجية رد وخطاب. تخطط المراجعة وتصوغ ردًا نقطة بنقطة؛ ولا تشغّل تقديرًا جديدًا أو تعيد كتابة الورقة كلها."
 description_zh: "收到 European Economic Review 的 R&R 或拒稿申诉依据后，规划修订并起草逐点回复信：衡量审稿意见冲突、安排补充分析，并处理 EER 每篇投稿仅一次正式申诉的规则；不跑新估计也不重写全文。"
 examples_zh:
   - "刚收到 EER 的 R&R，两位审稿人意见冲突，帮我定修订优先级并起草回复信"
   - "被 European Economic Review 拒了，想正式申诉一次，帮我评估理由并写申诉信"
-examples_ar:
-  - "استخدم رد EER لهذه المهمة"
-  - "ساعدني في تطبيق رد EER على مشروعي الحالي"
 ---
 
 # Rebuttal & Response Letter (eer-rebuttal)

@@ -1,6 +1,5 @@
 ---
 name: "finman-tables-figures"
-name_ar: "الجداول والأشكال (Financial Management)"
 description: >-
   Use when building or revising the exhibits of a Financial Management (FM) manuscript so the main finance result and its economic magnitude are legible at a glance and respect Wiley/finance house norms. Formats exhibits; it does not establish the result (finman-identification / finman-robustness) or write the surrounding prose.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - finman
   - tables
@@ -18,14 +16,10 @@ examples:
   - Use finman tables figures for this task
   - Help me apply finman tables figures to my current project
 name_zh: "《Financial Management》图表制作"
-description_ar: "يُستخدم عند بناء أو مراجعة أشكال مخطوطة Financial Management (FM) بحيث تكون النتيجة المالية الرئيسية وحجمها الاقتصادي واضحين بنظرة واحدة وتلتزم بأعراف Wiley والتمويل. ينسّق الأشكال؛ ولا يثبت النتيجة (finman-identification / finman-robustness) ولا يكتب النص المحيط."
 description_zh: "按 Wiley 金融期刊体例设计 Financial Management 稿件的主表和图形，让核心估计与经济量级一眼可见，整理事件研究、第一阶段或组合排序图，精简过度小数位与拥挤的表格。"
 examples_zh:
   - "帮我把 Financial Management 论文的主回归表精简到一眼能看到核心系数"
   - "我的事件研究图太乱，怎么按 FM 体例重画以体现经济量级？"
-examples_ar:
-  - "استخدم الجداول والأشكال (Financial Management) لهذه المهمة"
-  - "ساعدني في تطبيق الجداول والأشكال (Financial Management) على مشروعي الحالي"
 ---
 
 # Tables & Figures (finman-tables-figures)

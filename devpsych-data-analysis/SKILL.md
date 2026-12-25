@@ -1,6 +1,5 @@
 ---
 name: "devpsych-data-analysis"
-name_ar: "تحليل بيانات علم النفس التنموي"
 description: >-
   Use when analyzing and reporting results for a Developmental Psychology (APA) manuscript. The journal expects analyses that model developmental change correctly — growth-curve/multilevel/SEM, mediation/moderation, measurement invariance — with effect sizes and confidence intervals, JARS-compliant disclosure, and a clear confirmatory/exploratory split. Guides analysis norms; it does not fabricate results.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - devpsych
   - data
@@ -18,14 +16,10 @@ examples:
   - Use devpsych data analysis for this task
   - Help me apply devpsych data analysis to my current project
 name_zh: "《Developmental Psychology》数据分析"
-description_ar: "استخدمها عند تحليل النتائج والإبلاغ عنها لمخطوطة في علم النفس التنموي (APA). تتوقع المجلة تحليلات تنمذج التغير التنموي بشكل صحيح — منحنى النمو/متعدد المستويات/SEM، والوساطة/التعديل، وثبات القياس — مع أحجام التأثير وفواصل الثقة، وإفصاح متوافق مع JARS، وفصل واضح بين التأكيدي والاستكشافي. توجّه معايير التحليل ولا تختلق النتائج."
 description_zh: "分析并报告《Developmental Psychology》稿件的实证结果：正确建模发展变化（增长曲线、多层模型、SEM、中介与调节、测量不变性），报告效应量与置信区间，按 JARS 充分披露并区分验证性与探索性分析；该刊最忌未确认跨年龄测量等值就解释轨迹。"
 examples_zh:
   - "帮我检查这篇发展心理学稿件的增长曲线模型，测量不变性检验和效应量报告全不全？"
   - "审稿人要求补中介分析，按 Developmental Psychology 的 JARS 标准该怎么报告？"
-examples_ar:
-  - "استخدم تحليل بيانات علم النفس التنموي لهذه المهمة"
-  - "ساعدني في تطبيق تحليل بيانات علم النفس التنموي على مشروعي الحالي"
 ---
 
 # Data Analysis (devpsych-data-analysis)

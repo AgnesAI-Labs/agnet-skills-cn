@@ -1,8 +1,6 @@
 ---
 name: azure-ai-contentunderstanding-py
-name_ar: "Azure AI Content Understanding (Python)"
 name_zh: "Azure 内容理解 Python"
-description_ar: "Azure AI Content Understanding SDK لـ Python. يُستخدم لاستخراج المحتوى متعدد الوسائط من المستندات والصور والصوت والفيديو. التشغيلات: «azure-ai-contentunderstanding» و«ContentUnderstandingClient» و«multimodal analysis» و«document extraction» و«video analysis» و«audio transcription»."
 description: |-
   Azure AI Content Understanding SDK for Python. Use for multimodal content extraction from documents, images, audio, and video.
   Triggers: "azure-ai-contentunderstanding", "ContentUnderstandingClient", "multimodal analysis", "document extraction", "video analysis", "audio transcription".
@@ -10,16 +8,12 @@ description_zh: "Azure AI Content Understanding Python SDK：从文档、图像�
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 examples:
   - "Extract content from this PDF and video"
   - "Transcribe audio and pull key entities"
 examples_zh:
   - "从这个 PDF 和视频里抽取内容"
   - "转写这段音频并提取关键实体"
-examples_ar:
-  - "استخرج المحتوى من ملف PDF والفيديو هذا"
-  - "انسخ الصوت واستخرج الكيانات الرئيسية"
 author: Microsoft
 version: 1.0.0
 tags:

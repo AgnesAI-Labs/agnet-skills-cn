@@ -1,7 +1,5 @@
 ---
 name: baoyu-youtube-transcript
-description_ar: "تنزيل نصوص/ترجمات فيديوهات YouTube وصور الغلاف عبر URL أو معرف الفيديو. يدعم لغات متعددة والترجمة والفصول والتعرف على المتحدثين. يخزّن البيانات الخام مؤقتًا لإعادة التنسيق بسرعة. تُستخدم عندما يطلب المستخدم «get YouTube transcript» أو «download subtitles» أو «get captions» أو «YouTube字幕» أو «YouTube封面» أو «视频封面» أو «video thumbnail» أو «video cover image»، أو يقدم URL من YouTube ويريد استخراج نص النص/الترجمة أو صورة الغلاف."
-name_ar: "نصوص YouTube من baoyu"
 description: >-
   Downloads YouTube video transcripts/subtitles and cover images by URL or video
   ID. Supports multiple languages, translation, chapters, and speaker
@@ -13,15 +11,10 @@ description_zh: 按链接或视频 ID 下载 YouTube 字幕与封面
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 examples_zh:
   - 把这个 YouTube 视频的字幕下载下来
   - 提取这个视频的文字稿和封面
   - 帮我把这期视频转成文字
-examples_ar:
-  - "نزّل النص لهذا الفيديو على YouTube"
-  - "استخرج النص وصورة الغلاف"
-  - "احصل على نص هذا الفيديو"
 examples:
   - Download the transcript for this YouTube video
   - Extract the transcript and cover image

@@ -1,6 +1,5 @@
 ---
 name: "imfer-writing-style"
-name_ar: "أسلوب كتابة IMF Economic Review"
 description: >-
   Use when an IMF Economic Review (IMFER) manuscript's prose must land for its dual academic/policy audience — a tight intro, an italicized abstract with JEL codes, Chicago style, and a clear policy "so what." Sharpens the writing; it does not build the exhibits (imfer-tables-figures) or run the submission preflight (imfer-submission).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - imfer
   - style
@@ -17,14 +15,10 @@ examples:
   - Use imfer writing style for this task
   - Help me apply imfer writing style to my current project
 name_zh: "《IMF Economic Review》写作风格"
-description_ar: "استخدمه عندما يجب أن يصل نثر مخطوطة IMF Economic Review (IMFER) لجمهورها المزدوج أكاديمي/سياسي — مقدمة مكثفة، وملخص مائل مع رموز JEL، وأسلوب شيكاغو، و«وماذا بعد» سياسي واضح. يشحذ الكتابة؛ ولا يبني العروض (imfer-tables-figures) ولا يشغّل فحص التقديم (imfer-submission)."
 description_zh: "打磨 IMF Economic Review 稿件的行文，使其同时打动学术审稿人与政策读者：收紧引言、斜体摘要配 JEL 代码、沿用 Chicago 体例，并在开头就点明政策含义，避免纯技术化的 JIE 风格。"
 examples_zh:
   - "我的 IMF Economic Review 引言把结果和政策含义埋得太深，帮我改写得更直接"
   - "帮我把这篇稿子的摘要和正文调整成 IMF Economic Review 的政策读者友好风格"
-examples_ar:
-  - "استخدم أسلوب كتابة IMF Economic Review لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب كتابة IMF Economic Review على مشروعي الحالي"
 ---
 
 # Writing Style (imfer-writing-style)

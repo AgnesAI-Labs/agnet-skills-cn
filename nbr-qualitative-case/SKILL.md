@@ -1,6 +1,5 @@
 ---
 name: "nbr-qualitative-case"
-name_ar: "الحالة النوعية في 南开管理评论"
 description: >-
   Use for qualitative theory-building submitted to 《南开管理评论》 (Nankai Business Review) — multi-case comparison (replication logic, case selection), grounded-theory coding (open / axial / selective), theoretical saturation, and trustworthiness (data triangulation, member checking, audit trail). Use when the contribution is built inductively from cases or interviews rather than from survey/experiment data.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - nbr
   - qualitative
@@ -18,14 +16,10 @@ examples:
   - Use nbr qualitative case for this task
   - Help me apply nbr qualitative case to my current project
 name_zh: "《南开管理评论》质性与多案例"
-description_ar: "استخدمه لبناء النظرية النوعي المقدم إلى 《南开管理评论》(Nankai Business Review) — المقارنة متعددة الحالات (منطق التكرار، اختيار الحالة)، وترميز النظرية المجذّرة (مفتوح / محوري / انتقائي)، والتشبّع النظري، والموثوقية (تثليث البيانات، فحص الأعضاء، مسار التدقيق). استخدمه عندما تُبنى المساهمة استقرائيًا من الحالات أو المقابلات لا من بيانات المسح/التجربة."
 description_zh: "把关《南开管理评论》的质性研究：多案例比较的复制逻辑与案例选择、扎根理论的开放—主轴—选择编码、理论饱和依据，以及三角验证、成员核查和审计追踪等可信度手段。"
 examples_zh:
   - "我的双案例研究被说像讲故事，按《南开管理评论》要求怎么讲清复制逻辑？"
   - "帮我把扎根理论的开放—主轴—选择编码和饱和依据整理成证据链"
-examples_ar:
-  - "استخدم الحالة النوعية في 南开管理评论 لهذه المهمة"
-  - "ساعدني في تطبيق الحالة النوعية في 南开管理评论 على مشروعي الحالي"
 ---
 
 # 质性与多案例（nbr-qualitative-case）

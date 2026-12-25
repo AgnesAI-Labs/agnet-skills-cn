@@ -1,6 +1,5 @@
 ---
 name: startup-financial-modeling
-name_ar: "النمذجة المالية للشركات الناشئة"
 description: >-
   Build comprehensive 3-5 year financial models with revenue projections, cost
   structures, cash flow analysis, and scenario planning for early-stage
@@ -13,7 +12,6 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - startup
   - financial
@@ -22,15 +20,11 @@ examples:
   - Use startup financial modeling for this task
   - Help me apply startup financial modeling to my current project
 name_zh: "初创企业财务建模"
-description_ar: "ابنِ نماذج مالية شاملة لـ 3-5 سنوات مع توقعات الإيرادات وهياكل التكلفة وتحليل التدفق النقدي وتخطيط السيناريوهات للشركات الناشئة في مراحلها المبكرة. استخدم هذه المهارة عند إنشاء توقعات مالية، أو حساب معدل الحرق أو المدرج، أو نمذجة سيناريوهات التمويل، أو إعداد بيانات مالية جاهزة للمستثمرين لجولة بذرة أو Series A."
 description_zh: >-
   为早期初创公司搭建 3 至 5 年的财务模型，包含收入预测、成本结构、现金流分析、人员规划和三种情景推演，适用于计算烧钱率与跑道、模拟融资方案及准备种子轮或 A 轮路演材料。
 examples_zh:
   - "帮我给这个 SaaS 初创做一份 3 年财务模型，包含烧钱率和跑道测算"
   - "准备 A 轮融资，帮我建一个三种情景下的收入与现金流预测表"
-examples_ar:
-  - "استخدم النمذجة المالية للشركات الناشئة لهذه المهمة"
-  - "ساعدني في تطبيق النمذجة المالية للشركات الناشئة على مشروعي الحالي"
 ---
 
 # Startup Financial Modeling

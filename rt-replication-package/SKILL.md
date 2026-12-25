@@ -1,6 +1,5 @@
 ---
 name: "rt-replication-package"
-name_ar: "حزمة الاستنساخ"
 description: >-
   Use before final submission or on acceptance to assemble and validate the Data-Editor replication package against the target venue's data-and-code policy — master script, pinned environment, README/roadmap, restricted-data plan, and a script-to-exhibit output map, with a checklist that catches the numbers a Data Editor would fail to reproduce. Reads the venue policy live from the pack's source-map.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - rt
   - replication
@@ -18,14 +16,10 @@ examples:
   - Use rt replication package for this task
   - Help me apply rt replication package to my current project
 name_zh: "期刊复现包整理"
-description_ar: "يُستخدم قبل التقديم النهائي أو عند القبول لتجميع والتحقق من حزمة استنساخ محرر البيانات وفق سياسة البيانات والكود للمكان المستهدف — السكربت الرئيسي، والبيئة المثبتة، وREADME/خارطة الطريق، وخطة البيانات المقيدة، وخريطة مخرجات من السكربت إلى الجدول، مع قائمة تحقق تلتقط الأرقام التي يفشل محرر البيانات في إعادة إنتاجها. يقرأ سياسة المكان حياً من خريطة مصدر الحزمة."
 description_zh: "在最终投稿或录用时，按目标期刊的数据与代码政策组装并校验面向数据编辑的复现包：主脚本、固定环境、README 与路线图、受限数据方案，以及脚本到图表输出的对应表和可查出问题的清单。"
 examples_zh:
   - "帮我按目标期刊的数据编辑要求整理复现包和脚本输出对应表"
   - "帮我检查复现包，别让数据编辑发现表格里的数字复现不出来"
-examples_ar:
-  - "استخدم حزمة الاستنساخ لهذه المهمة"
-  - "ساعدني في تطبيق حزمة الاستنساخ على مشروعي الحالي"
 ---
 
 # Replication Package (rt-replication-package)

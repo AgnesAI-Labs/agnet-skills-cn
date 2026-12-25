@@ -1,6 +1,5 @@
 ---
 name: ray-data
-name_ar: "Ray Data"
 description: >-
   Scalable data processing for ML workloads. Streaming execution across CPU/GPU,
   supports Parquet/CSV/JSON/images. Integrates with Ray Train, PyTorch,
@@ -13,7 +12,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - data processing
   - ray data
@@ -25,15 +23,11 @@ examples:
   - Use ray data for this task
   - Help me apply ray data to my current project
 name_zh: "Ray Data 分布式数据处理"
-description_ar: "معالجة بيانات قابلة للتوسع لأحمال عمل التعلم الآلي. تنفيذ متدفق عبر CPU/GPU، ويدعم Parquet/CSV/JSON/الصور. يتكامل مع Ray Train وPyTorch وTensorFlow. يتوسع من جهاز واحد إلى مئات العقد. استخدمه للاستدلال الدفعي، أو المعالجة المسبقة للبيانات، أو تحميل البيانات متعددة الوسائط، أو خطوط أنابيب ETL الموزعة."
 description_zh: >-
   面向机器学习的分布式数据处理库，支持流式执行、CPU/GPU 加速、Parquet/CSV/JSON 与多模态数据加载，可与 Ray Train、PyTorch、TensorFlow 集成。
 examples_zh:
   - "用 Ray Data 在集群上对 200GB 的 Parquet 数据做预处理并接入训练"
   - "帮我写一个批量推理管线，用 GPU 处理大量图片数据"
-examples_ar:
-  - "استخدم Ray Data لهذه المهمة"
-  - "ساعدني في تطبيق Ray Data على مشروعي الحالي"
 ---
 
 # Ray Data - Scalable ML Data Processing

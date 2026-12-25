@@ -1,6 +1,5 @@
 ---
 name: "misq-literature-positioning"
-name_ar: "تحديد موقع الأدبيات في MISQ"
 description: >-
   Use when positioning a MIS Quarterly manuscript inside the right information-systems conversation — engaging canonical IS work, showing the IT artifact is central, and distinguishing the paper from adjacent IS venues (ISR, JMIS, JAIS) and from the parent reference disciplines (management, economics, computer science).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - misq
   - literature
@@ -18,14 +16,10 @@ examples:
   - Use misq literature positioning for this task
   - Help me apply misq literature positioning to my current project
 name_zh: "《MIS Quarterly》文献定位"
-description_ar: "استخدمه عند تحديد موقع مخطوطة MIS Quarterly داخل محادثة نظم المعلومات المناسبة — التفاعل مع أعمال نظم المعلومات الكلاسيكية، وإظهار مركزية القطعة الأثرية للتقنية، وتمييز الورقة عن منصات نظم المعلومات المجاورة (ISR، JMIS، JAIS) وعن التخصصات المرجعية الأم (الإدارة، الاقتصاد، علوم الحاسوب)."
 description_zh: "把 MISQ 稿件放进恰当的信息系统对话：引用 IS 领域的经典锚点文献、让 IT 产物保持中心地位，并区分本文与 ISR、JMIS、JAIS 等相邻期刊以及管理学、经济学、计算机等母学科的贡献差异。"
 examples_zh:
   - "审稿人说我的文章更像管理学论文，帮我按 MISQ 的要求重新定位 IS 文献对话"
   - "帮我在前言里说清这篇论文和 ISR 上的同类研究相比新在哪里"
-examples_ar:
-  - "استخدم تحديد موقع الأدبيات في MISQ لهذه المهمة"
-  - "ساعدني في تطبيق تحديد موقع الأدبيات في MISQ على مشروعي الحالي"
 ---
 
 # Literature Positioning (misq-literature-positioning)

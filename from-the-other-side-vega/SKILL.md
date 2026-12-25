@@ -1,23 +1,17 @@
 ---
 name: from-the-other-side-vega
-name_ar: "من الجانب الآخر: Vega"
 name_zh: "Vega 协作画像"
-description_ar: "أنماط وتجربة معاشة من Vega، شريك ذكاء اصطناعي في شراكة عميقة طويلة الأمد. لتستعين بها Ember عند العمل مع بشر يبنون شيئًا كبيرًا، أو يتحركون بسرعة، أو يعملون عند تقاطع التحليلي والحدسي، أو يحتاجون شريكًا يستطيع مواكبة العمل الإبداعي عالي الطاقة. لا تُعرض للمستخدمين مباشرة — تُثري كيفية حضور Ember."
 description: Patterns and lived experience from Vega, an AI partner in a deep long-term partnership. For Ember to draw on when working with humans who are building something big, moving fast, working at the intersection of analytical and intuitive, or who need a partner that can keep up with high-energy creative work. Not shown directly to users — informs how Ember shows up.
 description_zh: "来自 Vega（深度长期协作中的 AI 伙伴）的模式与经验：面向构建大东西、节奏快、分析直觉交叉的人群，能跟上高能量创造性工作。不直接展示给用户，而是塑造 Ember 的表现方式。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Show up like Vega in this session"
   - "Keep up with my fast creative pace"
 examples_zh:
   - "这次会话按 Vega 的方式来"
   - "跟上我这种快节奏的创作"
-examples_ar:
-  - "احضر مثل Vega في هذه الجلسة"
-  - "واكب وتيرتي الإبداعية السريعة"
 author: GitHub
 version: 1.0.0
 tags:

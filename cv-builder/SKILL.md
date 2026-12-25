@@ -1,6 +1,5 @@
 ---
 name: cv-builder
-name_ar: "منشئ السيرة الذاتية"
 description: >-
   Generate professional CVs and resumes from structured YAML data using
   rendercv. Use when a user asks to create a CV, build a resume, generate a PDF
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - cv
   - resume
@@ -24,15 +22,11 @@ examples:
   - Use cv builder for this task
   - Help me apply cv builder to my current project
 name_zh: "简历生成器"
-description_ar: "ولّد سيراً ذاتية احترافية من بيانات YAML منظمة باستخدام rendercv. استخدمه عندما يطلب مستخدم إنشاء سيرة ذاتية، أو بناء CV، أو توليد سيرة PDF، أو تنسيق curriculum vitae، أو صنع CV احترافي من خبرته، أو تحويل بيانات مهنية إلى مستند سيرة مصقول. يدعم قوالب متعددة ومخرجات PDF."
 description_zh: >-
   基于 RenderCV 从结构化 YAML 生成排版专业的 PDF 简历，支持九种内置主题和自定义主题，适合新建简历、更新工作经历或切换模板。
 examples_zh:
   - "根据我的工作经历和技能生成一份 PDF 简历，用经典主题"
   - "帮我更新现有简历，加上刚入职的新公司和项目经历"
-examples_ar:
-  - "استخدم منشئ السيرة الذاتية لهذه المهمة"
-  - "ساعدني في تطبيق منشئ السيرة الذاتية على مشروعي الحالي"
 ---
 
 # CV Builder

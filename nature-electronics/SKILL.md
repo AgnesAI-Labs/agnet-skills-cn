@@ -1,6 +1,5 @@
 ---
 name: "nature-electronics"
-name_ar: "Nature Electronics"
 description: >-
   Use when targeting Nature Electronics or deciding whether an electronic-devices / circuits / systems manuscript fits this venue. Encodes the journal's fit, the Nature-style significance and field-advancing bar, device-and-system measurement rigor, house style, the device-vs-materials-vs-systems routing, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - nature
   - electronics
@@ -17,14 +15,10 @@ examples:
   - Use nature electronics for this task
   - Help me apply nature electronics to my current project
 name_zh: "《Nature Electronics》期刊匹配"
-description_ar: "استخدمه عند استهداف Nature Electronics أو تقرير ما إذا كانت مخطوطة أجهزة إلكترونية / دوائر / أنظمة تناسب هذه المنصة. يشفّر ملاءمة المجلة، ومعيار الأهمية والتقدم الميداني بأسلوب Nature، وصرامة قياس الأجهزة والأنظمة، وأسلوب المجلة، وتوجيه الأجهزة مقابل المواد مقابل الأنظمة، وإعادة التحقق الرسمي من التقديم، وقواعد الرفض المكتبي."
 description_zh: "电子器件、电路或系统稿件是否达到 Nature Electronics 的门槛：需要概念突破、性能或功能跃升或全新系统能力，并要求器件与系统测量严谨，可给出器件、材料或系统路径的定位建议。"
 examples_zh:
   - "我的柔性电路论文只是提升了迁移率，投 Nature Electronics 合适吗？"
   - "按该刊标准评估这篇存内计算芯片论文的系统级验证和测量规范"
-examples_ar:
-  - "استخدم Nature Electronics لهذه المهمة"
-  - "ساعدني في تطبيق Nature Electronics على مشروعي الحالي"
 ---
 
 # Nature Electronics (nature-electronics)

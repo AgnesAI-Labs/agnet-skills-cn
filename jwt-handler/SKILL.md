@@ -1,6 +1,5 @@
 ---
 name: jwt-handler
-name_ar: "معالجة رموز JWT"
 description: >-
   When the user needs to generate, validate, refresh, or debug JSON Web Tokens.
   Use when the user mentions "JWT," "access token," "refresh token," "token
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - jwt
   - tokens
@@ -24,15 +22,11 @@ examples:
   - Use jwt handler for this task
   - Help me apply jwt handler to my current project
 name_zh: "JWT 令牌处理"
-description_ar: "عندما يحتاج المستخدم إلى إنشاء رموز JSON Web Tokens أو التحقق منها أو تحديثها أو تنقيح أخطائها. استخدمه عندما يذكر المستخدم «JWT» أو «access token» أو «refresh token» أو «token rotation» أو «token expiration» أو «token validation» أو «bearer token» أو «decode JWT». يتولى دورة حياة الرموز الآمنة بما يشمل التوقيع والتحقق وتدوير رموز التحديث والإلغاء. لتصميم نظام مصادقة كامل، راجع auth-system-setup."
 description_zh: >-
   处理 JSON Web Token 的生成、校验、刷新轮换、吊销和调试，覆盖短效访问令牌、一次性刷新令牌和密钥管理等安全最佳实践。
 examples_zh:
   - "帮我实现 Node.js 的 JWT 签发与刷新令牌轮换逻辑"
   - "解码这个 JWT 看看里面有什么，为什么总是过期"
-examples_ar:
-  - "استخدم معالجة رموز JWT لهذه المهمة"
-  - "ساعدني في تطبيق معالجة رموز JWT على مشروعي الحالي"
 ---
 
 # JWT Handler

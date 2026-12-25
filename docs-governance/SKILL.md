@@ -1,23 +1,17 @@
 ---
 name: docs-governance
-name_ar: "حوكمة التوثيق"
 name_zh: "文档治理路由"
-description_ar: "وجّه طلبات حوكمة التوثيق الواسعة إلى مهارات ECC القائمة وشغّل تدقيقًا اختياريًا للقراءة فقط لأدوار التوثيق المعيّنة والروابط وفهارس ADR ومراجع الأدلة. استخدمها عندما يطلب المستخدم حوكمة التوثيق، أو تنظيم معرفة المشروع، أو سلامة التوثيق، أو تدقيقًا حتميًا للمستندات دون تسمية مهارة أضيق."
 description: Route broad documentation-governance requests to existing ECC skills and run an opt-in, read-only audit of mapped documentation roles, links, ADR indexes, and evidence references. Use when a user asks for documentation governance, project-knowledge organization, documentation integrity, or a deterministic docs audit without naming a narrower skill.
 description_zh: "把宽泛的文档治理请求路由到最小的现有 ECC 能力，并可做只读的文档角色、链接、ADR 索引与证据引用审计。想治理文档但没点名具体技能时使用。"
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 examples:
   - "Audit our docs structure"
   - "Where should this doc live?"
 examples_zh:
   - "审计一下我们的文档结构"
   - "这篇文档应该放在哪里？"
-examples_ar:
-  - "دقّق بنية المستندات لدينا"
-  - "أين ينبغي أن يعيش هذا المستند؟"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

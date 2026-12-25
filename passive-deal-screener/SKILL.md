@@ -1,6 +1,5 @@
 ---
 name: passive-deal-screener
-name_ar: "فارز الصفقات السلبية"
 description: >-
   Use when a passive investor shares a private deal (syndication, preferred
   equity, bridge fund, private credit) to screen as an LP. Stress-tests it,
@@ -12,7 +11,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - passive
   - deal
@@ -21,15 +19,11 @@ examples:
   - Use passive deal screener for this task
   - Help me apply passive deal screener to my current project
 name_zh: "私募交易初筛"
-description_ar: "استخدمه عندما يشارك مستثمر سلبي صفقة خاصة (تجميع، أسهم ممتازة، صندوق جسر، ائتمان خاص) لفحصها بصفته LP. يختبرها تحت الضغط، ويحسب عبء الرسوم باستخدام fee_drag_calculator.py ويقارن الشروط باستخدام benchmark_comparator.py."
 description_zh: >-
   面向被动有限合伙人（LP）的私募交易初筛工具，对联合投资、优先股、过桥基金、私募信贷等交易进行压力测试，计算费用拖累并对比基准条款，判断是否值得进一步尽调。筛选结论不构成投资建议。
 examples_zh:
   - "帮我初筛这份房地产联合投资交易的条款和费用结构"
   - "对比一下这个优先股项目和行业基准的条款差异"
-examples_ar:
-  - "استخدم فارز الصفقات السلبية لهذه المهمة"
-  - "ساعدني في تطبيق فارز الصفقات السلبية على مشروعي الحالي"
 ---
 
 # Passive Deal Screener

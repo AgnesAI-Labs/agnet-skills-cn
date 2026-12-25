@@ -1,6 +1,5 @@
 ---
 name: cs-onboard
-name_ar: "تعريف المستشارين التنفيذيين"
 description: >-
   Use when setting up the C-suite advisors for the first time, or when company
   context is missing or stale after a raise or pivot. Interviews the founder
@@ -11,7 +10,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - cs
   - onboard
@@ -19,15 +17,11 @@ examples:
   - Use cs onboard for this task
   - Help me apply cs onboard to my current project
 name_zh: "高管顾问上下文初始化"
-description_ar: "استخدمه عند إعداد مستشاري C-suite لأول مرة، أو عندما يكون سياق الشركة مفقوداً أو قديماً بعد جمع تمويل أو تحوّل. يقابل المؤسس عبر 7 أبعاد ويكتب ~/.claude/company-context.md."
 description_zh: >-
   首次启用 C-suite 顾问时，通过覆盖七个维度的结构化访谈采集公司信息，写入 ~/.claude/company-context.md，并支持季度更新以保持上下文新鲜。
 examples_zh:
   - "第一次用高管顾问，帮我开始公司背景访谈，问题一个一个来"
   - "公司刚完成融资，帮我更新一下公司上下文文件里的阶段和团队信息"
-examples_ar:
-  - "استخدم تعريف المستشارين التنفيذيين لهذه المهمة"
-  - "ساعدني في تطبيق تعريف المستشارين التنفيذيين على مشروعي الحالي"
 ---
 
 # C-Suite Onboarding

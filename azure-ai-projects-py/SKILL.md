@@ -1,23 +1,17 @@
 ---
 name: azure-ai-projects-py
-name_ar: "Azure AI Projects (Python)"
 name_zh: "Azure Foundry 项目 Python"
-description_ar: "يبني تطبيقات AI باستخدام Azure AI Projects Python SDK (azure-ai-projects). يُستخدم عند العمل مع عملاء مشروع Foundry، أو إنشاء وكلاء ذوي إصدارات بـ PromptAgentDefinition، أو تشغيل التقييمات، أو إدارة الاتصالات/النشرات/مجموعات البيانات/الفهارس، أو استخدام عملاء متوافقين مع OpenAI. هذا هو SDK عالي المستوى لـ Foundry - لعمليات الوكلاء منخفضة المستوى، استخدم مهارة azure-ai-agents-python."
 description: Build AI applications using the Azure AI Projects Python SDK (azure-ai-projects). Use when working with Foundry project clients, creating versioned agents with PromptAgentDefinition, running evaluations, managing connections/deployments/datasets/indexes, or using OpenAI-compatible clients. This is the high-level Foundry SDK - for low-level agent operations, use azure-ai-agents-python skill.
 description_zh: "用 Azure AI Projects Python SDK 在 Foundry 上构建 AI 应用：带版本管理的智能体、评估、连接/部署/数据集/索引管理与 OpenAI 兼容客户端。做 Foundry 高层编排时使用，底层智能体操作走专用技能。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Create a versioned agent with PromptAgentDefinition"
   - "Run an evaluation on this dataset"
 examples_zh:
   - "用 PromptAgentDefinition 建一个带版本的智能体"
   - "对这份数据集跑一次评估"
-examples_ar:
-  - "أنشئ وكيلًا ذا إصدار بـ PromptAgentDefinition"
-  - "شغّل تقييمًا على مجموعة البيانات هذه"
 author: Microsoft
 version: 1.0.0
 tags:

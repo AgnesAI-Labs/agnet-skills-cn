@@ -1,6 +1,5 @@
 ---
 name: promptfoo
-name_ar: "promptfoo"
 description: >-
   Promptfoo is an open-source framework that tests and evaluates LLM prompts
   systematically. Use when someone asks to "test my prompts", "evaluate LLM
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - llm
   - testing
@@ -24,15 +22,11 @@ examples:
   - Use promptfoo for this task
   - Help me apply promptfoo to my current project
 name_zh: "Promptfoo 提示词评测"
-description_ar: "Promptfoo إطار عمل مفتوح المصدر يختبر أوامر نماذج اللغة الكبيرة ويقيّمها منهجياً. يُستخدم عندما يطلب أحدهم «اختبار أوامري» أو «تقييم مخرجات نموذج اللغة» أو «Promptfoo» أو «اختبار انحدار الأوامر» أو «مقارنة نماذج اللغة» أو «إطار تقييم نماذج اللغة» أو «قياس الأوامر مقابل حالات اختبار». يغطي حالات الاختبار والتوكيدات ومقارنة النماذج والفريق الأحمر وتكامل CI."
 description_zh: >-
   Promptfoo 是开源的 LLM 提示词测试与评估框架，可定义测试用例、对输出做断言、并排比较不同模型、做红队攻击测试，并集成到 CI 流程。
 examples_zh:
   - "用 Promptfoo 给客服聊天机器人写一组测试用例并加断言"
   - "比较 GPT 和 Claude 在我这个场景下的表现，用 Promptfoo 跑一轮评测"
-examples_ar:
-  - "استخدم promptfoo لهذه المهمة"
-  - "ساعدني في تطبيق promptfoo على مشروعي الحالي"
 ---
 
 # Promptfoo

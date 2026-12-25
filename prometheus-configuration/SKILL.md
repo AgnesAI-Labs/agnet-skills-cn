@@ -1,6 +1,5 @@
 ---
 name: prometheus-configuration
-name_ar: "إعداد Prometheus"
 description: >-
   Set up Prometheus for comprehensive metric collection, storage, and monitoring
   of infrastructure and applications. Use when implementing metrics collection,
@@ -11,7 +10,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - prometheus
   - configuration
@@ -19,15 +17,11 @@ examples:
   - Use prometheus configuration for this task
   - Help me apply prometheus configuration to my current project
 name_zh: "Prometheus 监控配置"
-description_ar: "إعداد Prometheus لجمع المقاييس الشاملة وتخزينها ومراقبة البنية التحتية والتطبيقات. يُستخدم عند تنفيذ جمع المقاييس، أو إعداد بنية المراقبة، أو تكوين أنظمة التنبيه."
 description_zh: >-
   搭建 Prometheus 实现基础设施和应用的指标采集、存储与监控，涵盖抓取配置、服务发现、recording rules 和告警规则设计等实践。
 examples_zh:
   - "帮我写一份 prometheus.yml 抓取配置，监控新上的三台服务器"
   - "给 Prometheus 设计一组 recording rules 和告警规则，并检查命名规范"
-examples_ar:
-  - "استخدم إعداد Prometheus لهذه المهمة"
-  - "ساعدني في تطبيق إعداد Prometheus على مشروعي الحالي"
 ---
 
 # Prometheus Configuration

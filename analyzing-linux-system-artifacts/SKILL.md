@@ -1,6 +1,5 @@
 ---
 name: "analyzing-linux-system-artifacts"
-name_ar: "تحليل آثار نظام Linux"
 description: >-
   Examine Linux system artifacts (auth logs, cron/systemd persistence, shell history, SSH keys, and system configuration) to uncover evidence of compromise, detect rootkits or backdoors, and reconstruct user/attacker activity. Use when investigating a compromised Linux server or workstation, hunting for persistence mechanisms, or scoping a Linux-based breach during incident response.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - linux
   - system
@@ -18,14 +16,10 @@ examples:
   - Use analyzing linux system artifacts for this task
   - Help me apply analyzing linux system artifacts to my current project
 name_zh: "Linux 系统痕迹分析"
-description_ar: "يفحص آثار نظام Linux (سجلات المصادقة، واستمرارية cron/systemd، وسجل الصدفة، ومفاتيح SSH، وإعدادات النظام) لاستخراج أدلة الاختراق، واكتشاف rootkits أو الأبواب الخلفية، وإعادة بناء نشاط المستخدم/المهاجم. يُستخدم عند التحقيق في خادم أو محطة عمل Linux مخترقة، أو البحث عن آليات الاستمرارية، أو تحديد نطاق اختراق قائم على Linux أثناء الاستجابة للحوادث."
 description_zh: "检查 Linux 系统的认证日志、cron/systemd 持久化、Shell 历史、SSH 密钥和系统配置等痕迹，寻找失陷证据、检测 rootkit 或后门并还原用户与攻击者活动；适用于排查失陷的 Linux 主机或事件响应中界定入侵范围。"
 examples_zh:
   - "排查这台失陷的 Linux 服务器，重点看 cron、systemd 有没有持久化后门"
   - "分析 log 镜像里的认证日志和 bash history，还原攻击者做过什么"
-examples_ar:
-  - "استخدم تحليل آثار نظام Linux لهذه المهمة"
-  - "ساعدني في تطبيق تحليل آثار نظام Linux على مشروعي الحالي"
 ---
 
 # Analyzing Linux System Artifacts

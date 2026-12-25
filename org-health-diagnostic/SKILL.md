@@ -1,6 +1,5 @@
 ---
 name: org-health-diagnostic
-name_ar: "تشخيص صحة المؤسسة"
 description: >-
   Use for a whole-company health check before a board review or when functions
   seem at risk. Scores 8 dimensions on a traffic light with health_scorer.py.
@@ -10,7 +9,6 @@ license: MIT
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - org
   - health
@@ -19,15 +17,11 @@ examples:
   - Use org health diagnostic for this task
   - Help me apply org health diagnostic to my current project
 name_zh: "组织健康诊断"
-description_ar: "استخدمه لفحص صحة الشركة بأكملها قبل مراجعة مجلس الإدارة أو عندما تبدو الوظائف في خطر. يقيّم 8 أبعاد بإشارة مرور باستخدام health_scorer.py."
 description_zh: >-
   在董事会评审前或业务职能出现风险时对公司做整体健康体检，从财务、营收、产品、工程、人员、运营、安全和市场 8 个维度打分，并用红绿灯标出风险。
 examples_zh:
   - "下周要开董事会，帮我做一次公司组织健康检查并输出风险仪表盘"
   - "帮我们给工程和人员两个维度打分，看看哪些指标亮红灯"
-examples_ar:
-  - "استخدم تشخيص صحة المؤسسة لهذه المهمة"
-  - "ساعدني في تطبيق تشخيص صحة المؤسسة على مشروعي الحالي"
 ---
 
 # Org Health Diagnostic

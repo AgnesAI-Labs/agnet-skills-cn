@@ -1,6 +1,5 @@
 ---
 name: youtube-seo
-name_ar: "تحسين ظهور فيديوهات YouTube (SEO)"
 description: >-
   Turns a product demo, tutorial, or audit recording into 2 YouTube title
   options, a Key Moments description with `00:00` chapters phrased as searchable
@@ -15,7 +14,6 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - youtube
   - seo
@@ -23,15 +21,11 @@ examples:
   - Use youtube seo for this task
   - Help me apply youtube seo to my current project
 name_zh: "YouTube SEO 优化"
-description_ar: "يحوّل عرضًا توضيحيًا لمنتج أو درسًا تعليميًا أو تسجيل تدقيق إلى خيارَي عنوان لـ YouTube، ووصفًا بـ Key Moments مع فصول `00:00` مصاغة كخطوات فرعية قابلة للبحث، ومنشور إطلاق مطابق على X وLinkedIn، وتضمين `VideoObject` JSON-LD في منشور المدونة المطابق، كلها مكتوبة في مستودع المستخدم. يُستخدم عندما يرفع المستخدم فيديو أو يربطه، أو يطلب عناوين أو أوصاف أو فصولًا أو طوابع زمنية لـ YouTube، أو يريد أن تتصدر الفيديوهات على Google أو تظهر في AI Overviews، أو يريد تضمين فيديو في منشور مدونة لتحسين SEO."
 description_zh: >-
   把产品演示、教程或审计录像的转录稿加工成 2 个 YouTube 标题备选、带 00:00 章节时间戳且按可搜索子步骤撰写的 Key Moments 描述、配套 X 与 LinkedIn 发布帖，并在对应博客文章中嵌入 VideoObject JSON-LD。
 examples_zh:
   - "根据这个产品演示视频的转录稿，写出两个 YouTube 标题和带章节时间戳的描述"
   - "帮我把这个视频的 SEO 元数据写进仓库，并在对应博客文章里加上 VideoObject 结构化数据"
-examples_ar:
-  - "استخدم تحسين ظهور فيديوهات YouTube (SEO) لهذه المهمة"
-  - "ساعدني في تطبيق تحسين ظهور فيديوهات YouTube (SEO) على مشروعي الحالي"
 ---
 
 # YouTube SEO

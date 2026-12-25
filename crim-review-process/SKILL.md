@@ -1,6 +1,5 @@
 ---
 name: "crim-review-process"
-name_ar: "عملية مراجعة علم الجريمة"
 description: >-
   Use to understand how Criminology (ASC / Wiley) evaluates a manuscript — blinded/anonymized peer review, editorial screening, the typical reject / major-revision / minor-revision / accept outcomes, and what expert reviewers weigh in this interdisciplinary, theory-forward field. Sets expectations and shapes the paper to survive review; it does not contact editors.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - crim
   - review
@@ -18,14 +16,10 @@ examples:
   - Use crim review process for this task
   - Help me apply crim review process to my current project
 name_zh: "《Criminology》审稿流程"
-description_ar: "استخدمه لفهم كيفية تقييم Criminology ‏(ASC / Wiley) للمخطوطة — مراجعة الأقران المعماة/المجهولة، والفرز التحريري، والنتائج النموذجية رفض / مراجعة كبرى / مراجعة صغرى / قبول، وما يزنه المراجعون الخبراء في هذا المجال متعدد التخصصات المتقدم نظرياً. يضع التوقعات ويشكل الورقة لتصمد أمام المراجعة؛ ولا يتواصل مع المحررين."
 description_zh: "说明 Criminology 如何评审稿件：双匿名评审、编辑初筛、拒稿/大修/小修/录用的决定类别，以及这一跨学科、理论优先领域的专家审稿人看重什么，帮助投稿前预判风险。"
 examples_zh:
   - "帮我按 Criminology 审稿人看重的理论贡献预检稿件"
   - "Criminology 的编辑初筛和双匿名审稿流程是怎样的？"
-examples_ar:
-  - "استخدم عملية مراجعة علم الجريمة لهذه المهمة"
-  - "ساعدني في تطبيق عملية مراجعة علم الجريمة على مشروعي الحالي"
 ---
 
 # Review Process (crim-review-process)

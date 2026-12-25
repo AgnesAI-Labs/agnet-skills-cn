@@ -1,6 +1,5 @@
 ---
 name: "telnyx-storage-java"
-name_ar: "التخزين — Java SDK"
 description: >-
   Manage cloud storage buckets and objects using the S3-compatible Telnyx Storage API. This skill provides Java SDK examples.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - storage
@@ -18,14 +16,10 @@ examples:
   - Use telnyx storage java for this task
   - Help me apply telnyx storage java to my current project
 name_zh: "Telnyx 对象存储（Java）"
-description_ar: "أدِر دلاء التخزين السحابي وكائناته باستخدام واجهة Telnyx Storage API المتوافقة مع S3. توفّر هذه المهارة أمثلة Java SDK."
 description_zh: "Telnyx Java SDK 示例，操作兼容 S3 的 Telnyx Storage API，创建和管理云存储桶（bucket）与对象（object），覆盖客户端初始化与鉴权、限流错误处理。"
 examples_zh:
   - "用 Java SDK 创建 Telnyx 对象存储桶并上传一个文件对象"
   - "用 Java SDK，列出存储桶里的对象并生成下载链接"
-examples_ar:
-  - "استخدم التخزين — Java SDK لهذه المهمة"
-  - "ساعدني في تطبيق التخزين — Java SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

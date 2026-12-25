@@ -1,6 +1,5 @@
 ---
 name: "journal-of-economic-geography"
-name_ar: "دليل التقديم إلى مجلة الجغرافيا الاقتصادية (JoEG)"
 description: >-
   Use when targeting Journal of Economic Geography (JoEG) or deciding whether a spatial-economics / economic-geography manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - economic
@@ -18,14 +16,10 @@ examples:
   - Use journal of economic geography for this task
   - Help me apply journal of economic geography to my current project
 name_zh: "《Journal of Economic Geography》期刊匹配"
-description_ar: "استخدم هذه المهارة عند استهداف مجلة الجغرافيا الاقتصادية (JoEG) أو عند تحديد ما إذا كانت مخطوطة في الاقتصاد المكاني أو الجغرافيا الاقتصادية تناسب هذه المجلة. تضمّن ملاءمة المجلة، وصياغة الإطار، ومعيار المنهج والأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، ومبادئ الرفض المكتبي."
 description_zh: "《Journal of Economic Geography》（JoEG）横跨经济学与地理学，研究集聚、集群、区位、贸易地理和区域发展等经济活动的空间组织，要求论文同时对话正式空间经济建模与制度或质性地理两种传统；该技能用来评估空间经济学或经济地理稿件是否契合。"
 examples_zh:
   - "我的产业集群研究适合投 Journal of Economic Geography 吗？帮我评估跨学科契合度"
   - "帮我把这篇区域发展论文按 JoEG 的空间经济学与地理学双传统重新组织论证"
-examples_ar:
-  - "استخدم دليل التقديم إلى مجلة الجغرافيا الاقتصادية (JoEG) لهذه المهمة"
-  - "ساعدني في تطبيق دليل التقديم إلى مجلة الجغرافيا الاقتصادية (JoEG) على مشروعي الحالي"
 ---
 
 # Journal of Economic Geography (journal-of-economic-geography)

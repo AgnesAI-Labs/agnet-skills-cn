@@ -1,6 +1,5 @@
 ---
 name: "performing-network-traffic-analysis-with-zeek"
-name_ar: "تحليل حركة الشبكة بـ Zeek"
 description: >-
   Deploy Zeek (formerly Bro) as a passive network security monitor to generate structured logs of protocol metadata (HTTP, DNS, TLS, SSH, SMTP, FTP, and more), write custom detection scripts, and integrate outputs with SIEM platforms. Use when standing up continuous, high-fidelity network traffic monitoring for threat detection, anomaly identification, or forensic investigation beyond what raw PCAP analysis provides.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - network
   - traffic
@@ -19,14 +17,10 @@ examples:
   - Use performing network traffic analysis with zeek for this task
   - Help me apply performing network traffic analysis with zeek to my current project
 name_zh: "Zeek 网络流量分析"
-description_ar: "انشر Zeek (سابقًا Bro) كمراقب أمني سلبي للشبكة لتوليد سجلات مهيكلة لبيانات البروتوكول الوصفية (HTTP وDNS وTLS وSSH وSMTP وFTP وغيرها)، وكتابة سكربتات كشف مخصصة، ودمج المخرجات مع منصات SIEM. استخدمه عند إنشاء مراقبة مستمرة عالية الدقة لحركة الشبكة لكشف التهديدات أو تحديد الشذوذ أو التحقيق الجنائي بما يفوق تحليل PCAP الخام."
 description_zh: "将 Zeek 部署为被动网络安全监控器，为 HTTP、DNS、TLS、SSH、SMTP、FTP 等协议生成结构化日志，编写自定义检测脚本并把输出接入 SIEM，实现持续的高保真流量监控。"
 examples_zh:
   - "帮我部署 Zeek 并把 DNS、TLS、HTTP 日志接入 SIEM"
   - "写一个 Zeek 脚本检测异常的大流量上传并输出告警"
-examples_ar:
-  - "استخدم تحليل حركة الشبكة بـ Zeek لهذه المهمة"
-  - "ساعدني في تطبيق تحليل حركة الشبكة بـ Zeek على مشروعي الحالي"
 ---
 
 # Performing Network Traffic Analysis with Zeek

@@ -1,6 +1,5 @@
 ---
 name: calendar-integration
-name_ar: "تكامل التقويم"
 description: >-
   Integrate with Google Calendar and Microsoft Outlook Calendar for scheduling,
   event management, and availability tracking. Use when someone asks to "create
@@ -15,7 +14,6 @@ license: Apache-2.0
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 tags:
   - calendar
   - google-calendar
@@ -26,15 +24,11 @@ examples:
   - Use calendar integration for this task
   - Help me apply calendar integration to my current project
 name_zh: "日历集成"
-description_ar: "التكامل مع Google Calendar وMicrosoft Outlook Calendar للجدولة وإدارة الأحداث وتتبع التوافر. تُستخدم عندما يطلب أحدهم «create calendar events» أو «check availability» أو «schedule meetings» أو «sync calendars» أو «Google Calendar API» أو «Outlook Calendar API» أو «booking system» أو «find free slots» أو «manage recurring events». تغطي Google Calendar API v3 وMicrosoft Graph Calendar API وعمليات CRUD للأحداث واستعلامات التوافر/free-busy والأحداث المتكررة وبناء ميزات الجدولة."
 description_zh: >-
   集成 Google Calendar API v3 和 Microsoft Outlook Calendar（Graph API），实现日程创建与修改、忙闲查询、重复事件和 webhook 通知，用于构建预约系统、会议协调等调度功能。
 examples_zh:
   - "帮我写个脚本查询团队几个人的共同空闲时间并安排周会"
   - "用 Microsoft Graph 创建每天早上的站会重复日程并同步到日历"
-examples_ar:
-  - "استخدم تكامل التقويم لهذه المهمة"
-  - "ساعدني في تطبيق تكامل التقويم على مشروعي الحالي"
 ---
 
 # Calendar Integration

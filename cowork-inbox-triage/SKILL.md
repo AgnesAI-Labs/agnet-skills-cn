@@ -1,6 +1,5 @@
 ---
 name: cowork-inbox-triage
-name_ar: "فرز صندوق البريد"
 description: >-
   Daily inbox triage using Cowork's email write tools (Microsoft 365 or Gmail)
   -- classifies unread mail, drafts replies in your voice, flags what needs a
@@ -12,7 +11,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - cowork
   - inbox
@@ -21,15 +19,11 @@ examples:
   - Use cowork inbox triage for this task
   - Help me apply cowork inbox triage to my current project
 name_zh: "收件箱智能分诊"
-description_ar: "فرز يومي لصندوق الوارد باستخدام أدوات كتابة البريد في Cowork ‏(Microsoft 365 أو Gmail) — يصنّف البريد غير المقروء، ويصوغ ردوداً بصوتك، ويرفع علامة على ما يحتاج قراراً، ويجدول المتابعات. مبني ليعمل كمهمة Cowork مجدولة متكررة."
 description_zh: >-
   使用 Cowork 的邮件读写工具（Microsoft 365 或 Gmail）做每日收件箱分诊：给未读邮件分类、按用户口吻起草回复、标出需要决策的邮件并安排跟进，可作为定时任务定期运行。
 examples_zh:
   - "帮我分类今天的未读邮件，草拟回复，并列出需要我本人决定的事项"
   - "按我平时的语气回复这些客户邮件，回复先存为草稿不要直接发送"
-examples_ar:
-  - "استخدم فرز صندوق البريد لهذه المهمة"
-  - "ساعدني في تطبيق فرز صندوق البريد على مشروعي الحالي"
 ---
 
 # Cowork Inbox Triage

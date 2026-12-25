@@ -1,6 +1,5 @@
 ---
 name: "icassp-related-work"
-name_ar: "أعمال ICASSP ذات الصلة"
 description: >-
   Use when positioning an ICASSP submission across the signal-processing literature — IEEE SPS journals (TSP, TASLP, SPL, TIP and siblings), sibling conferences (Interspeech, ICIP, EUSIPCO, WASPAA), and ML venues, citing normally under single-blind review, and sharpening the technical delta against the nearest current-cycle work in four pages.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - icassp
   - related
@@ -18,14 +16,10 @@ examples:
   - Use icassp related work for this task
   - Help me apply icassp related work to my current project
 name_zh: "ICASSP 相关工作"
-description_ar: "استخدمه عند تموضع تقديم ICASSP عبر أدبيات معالجة الإشارات — مجلات IEEE SPS (TSP وTASLP وSPL وTIP والشقيقات)، والمؤتمرات الشقيقة (Interspeech وICIP وEUSIPCO وWASPAA)، ومنصات تعلم الآلة، والاستشهاد بشكل طبيعي تحت المراجعة أحادية التعمية، وشحذ الفرق التقني مقابل أقرب عمل من الدورة الحالية في أربع صفحات."
 description_zh: "定位 ICASSP 投稿在信号处理文献中的位置：对照 IEEE SPS 期刊（TSP、TASLP、SPL、TIP 等）和 Interspeech、ICIP、EUSIPCO、WASPAA 等同级会议及机器学习会议，在单盲评审下正常引用，并在四页内对最近工作说清技术差异。"
 examples_zh:
   - "帮我重写 ICASSP 论文的 related work，在四页内说清和我们最接近的 TASLP 论文的技术差异"
   - "ICASSP 是单盲评审，我可以直接按正常格式引用自己的前作吗？帮我检查自引和定位"
-examples_ar:
-  - "استخدم أعمال ICASSP ذات الصلة لهذه المهمة"
-  - "ساعدني في تطبيق أعمال ICASSP ذات الصلة على مشروعي الحالي"
 ---
 
 # ICASSP Related Work

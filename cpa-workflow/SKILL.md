@@ -1,6 +1,5 @@
 ---
 name: "cpa-workflow"
-name_ar: "سير عمل CPA"
 description: >-
   Use when deciding which cpa-* sub-skill to invoke next, or when sequencing manuscript work from topic selection through rebuttal for 《中国行政管理》 (Chinese Public Administration). Routes — does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cpa
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use cpa workflow for this task
   - Help me apply cpa workflow to my current project
 name_zh: "《中国行政管理》投稿流程"
-description_ar: "استخدمه عند تقرير أي مهارة فرعية cpa-* تستدعيها بعد ذلك، أو عند ترتيب عمل المخطوطة من اختيار الموضوع عبر الرد لـ 《中国行政管理》(Chinese Public Administration). يوجّه — ولا يستبدل — المهارات المتخصصة."
 description_zh: "《中国行政管理》投稿的总路由，按当前症状把用户分派到对应的 cpa-* 子技能，并串起从选题、研究设计、写作、政策含义到修改回复的稿件阶段，不替代专业子技能。"
 examples_zh:
   - "我有一份《中国行政管理》初稿，帮我判断现在最大的瓶颈该用哪一步"
   - "我该先做选题收敛还是先补机制分析？按中国行政管理工作流给我排一下"
-examples_ar:
-  - "استخدم سير عمل CPA لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل CPA على مشروعي الحالي"
 ---
 
 # 中国行政管理工作流（cpa-workflow）

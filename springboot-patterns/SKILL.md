@@ -1,23 +1,17 @@
 ---
 name: springboot-patterns
-name_ar: "أنماط Spring Boot"
 name_zh: "Spring Boot 架构模式"
-description_ar: "أنماط معمارية Spring Boot، وتصميم REST API، والخدمات الطبقية، والوصول إلى البيانات، والتخزين المؤقت، والمعالجة غير المتزامنة، والتسجيل. استخدمه لأعمال خلفية Java Spring Boot."
 description: Spring Boot architecture patterns, REST API design, layered services, data access, caching, async processing, and logging. Use for Java Spring Boot backend work.
 description_zh: "Spring Boot 架构模式：REST API 设计、分层服务、数据访问、缓存、异步处理与日志，面向可扩展的生产级服务。做 Spring Boot 后端时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 examples:
   - "Structure this Spring Boot service properly"
   - "Add caching to our slow endpoints"
 examples_zh:
   - "把这个 Spring Boot 服务的分层理顺"
   - "给慢接口加上缓存"
-examples_ar:
-  - "نظّم خدمة Spring Boot هذه بشكل صحيح"
-  - "أضف التخزين المؤقت إلى نقاط النهاية البطيئة"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

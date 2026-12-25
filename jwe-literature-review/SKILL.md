@@ -1,6 +1,5 @@
 ---
 name: "jwe-literature-review"
-name_ar: "استعراض الأدبيات في مجلة الاقتصاد العالمي"
 description: >-
   Use when a 《世界经济》 (The Journal of World Economy) literature review cites only domestic empirics and fails to enter the international trade / international finance lineage. Ensures dialogue with the field's classics and frontier (gravity, heterogeneous firms, GVC, open-economy macro, capital flows), not a citation pile.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jwe
   - literature
@@ -18,14 +16,10 @@ examples:
   - Use jwe literature review for this task
   - Help me apply jwe literature review to my current project
 name_zh: "《世界经济》文献综述"
-description_ar: "استخدمها عندما يقتصر استعراض الأدبيات في مخطوطة لمجلة الاقتصاد العالمي (《世界经济》) على الدراسات التجريبية المحلية ولا يدخل في خط التجارة الدولية / التمويل الدولي. تضمن الحوار مع كلاسيكيات المجال وحدوده المتقدمة (الجاذبية، والشركات غير المتجانسة، وسلاسل القيمة العالمية، والاقتصاد الكلي للاقتصاد المفتوح، وتدفقات رأس المال)، لا مجرد كومة من الاستشهادات."
 description_zh: "把《世界经济》的文献综述从仅引国内实证改造成与国际经济学脉络对话：覆盖引力模型、异质性企业、全球价值链、开放宏观和资本流动等经典与前沿，按源流、进展和本文位置组织。"
 examples_zh:
   - "我的《世界经济》文献综述只引国内实证，帮我补上国际贸易和国际金融的经典脉络"
   - "帮我把这篇 GVC 稿件的综述按源流、前沿和本文位置重新组织"
-examples_ar:
-  - "استخدم استعراض الأدبيات في مجلة الاقتصاد العالمي لهذه المهمة"
-  - "ساعدني في تطبيق استعراض الأدبيات في مجلة الاقتصاد العالمي على مشروعي الحالي"
 ---
 
 # 国际文献对话（jwe-literature-review）

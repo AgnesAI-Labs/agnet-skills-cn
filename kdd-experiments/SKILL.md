@@ -1,6 +1,5 @@
 ---
 name: "kdd-experiments"
-name_ar: "التجارب في KDD"
 description: >-
   Use when designing or auditing the empirical section of a KDD paper, where evidence combines quality deltas with scalability and efficiency measurements, temporal-leakage-safe splits, mechanism-isolating ablations, tuning-symmetric baselines, and, for the ADS track, post-launch measurement design that survives the desk check.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - kdd
   - experiments
@@ -17,14 +15,10 @@ examples:
   - Use kdd experiments for this task
   - Help me apply kdd experiments to my current project
 name_zh: "KDD 实验设计"
-description_ar: "استخدمها عند تصميم أو تدقيق القسم التجريبي في ورقة KDD، حيث تجمع الأدلة بين فروق الجودة وقياسات القابلية للتوسع والكفاءة، والتقسيمات الآمنة ضد التسرب الزمني، والتجارب الاجتثاثية المعزولة للآلية، وخطوط الأساس المتماثلة في الضبط، وفي مسار ADS تصميم القياس بعد الإطلاق الذي يصمد أمام الفحص الأولي (desk check)."
 description_zh: "设计或审计 KDD 论文的实证部分，同时覆盖质量提升、可扩展规模、计算开销与机制归因四条证据轴，保证时序切分无泄漏、消融能隔离机制、基线调参对称，并规划 ADS 轨道的上线后测量。"
 examples_zh:
   - "帮我检查 KDD 论文的实验部分有没有时序泄漏和调参不公平"
   - "帮我给 ADS 投稿设计一套能通过评审质检的上线后效果测量方案"
-examples_ar:
-  - "استخدم التجارب في KDD لهذه المهمة"
-  - "ساعدني في تطبيق التجارب في KDD على مشروعي الحالي"
 ---
 
 # KDD Experiments

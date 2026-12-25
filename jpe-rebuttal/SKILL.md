@@ -1,6 +1,5 @@
 ---
 name: "jpe-rebuttal"
-name_ar: "الرد على المحكّمين في JPE"
 description: >-
   Use when a Journal of Political Economy (JPE) decision letter (R&R or reject-with-encouragement) has arrived and you need to draft the response-to-referees letter and revision plan. Structures the response and the diff; it does not redo the analysis (route back to jpe-identification / jpe-theory-model / jpe-robustness first).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jpe
   - rebuttal
@@ -17,14 +15,10 @@ examples:
   - Use jpe rebuttal for this task
   - Help me apply jpe rebuttal to my current project
 name_zh: "《Journal of Political Economy》审稿回复"
-description_ar: "استخدم هذه المهارة عند وصول خطاب قرار من Journal of Political Economy (JPE) (مراجعة وإعادة تقديم أو رفض مع تشجيع) وعندما تحتاج إلى صياغة خطاب الرد على المحكّمين وخطة المراجعة. تهيكل الرد والفرق؛ ولا تعيد التحليل (عد أولاً إلى jpe-identification / jpe-theory-model / jpe-robustness)."
 description_zh: "收到 JPE 的返修或鼓励重投决定后，起草给审稿人的逐条回复信与修改计划，处理编辑信约束、审稿意见取舍和修改差异说明，不重新做分析。"
 examples_zh:
   - "收到 JPE 的返修决定，帮我起草逐条回复信和修改计划"
   - "JPE 审稿人的要求有些互相冲突，帮我决定哪些做哪些礼貌反驳"
-examples_ar:
-  - "استخدم الرد على المحكّمين في JPE لهذه المهمة"
-  - "ساعدني في تطبيق الرد على المحكّمين في JPE على مشروعي الحالي"
 ---
 
 # R&R Response & Rebuttal (jpe-rebuttal)

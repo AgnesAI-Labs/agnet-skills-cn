@@ -1,6 +1,5 @@
 ---
 name: "uai-topic-selection"
-name_ar: "اختيار موضوع UAI"
 description: >-
   Use when deciding whether a project belongs at UAI, where uncertainty representation, probabilistic reasoning, graphical models, causal inference, or decision making under uncertainty must be the contribution itself, and when to route instead to AISTATS, NeurIPS, ICML, COLT, CLeaR, or a statistics journal before drafting begins.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - uai
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use uai topic selection for this task
   - Help me apply uai topic selection to my current project
 name_zh: "UAI 选题定位"
-description_ar: "يُستخدم عند تحديد ما إذا كان المشروع يناسب UAI، حيث يجب أن يكون تمثيل عدم اليقين أو الاستدلال الاحتمالي أو النماذج الرسومية أو الاستدلال السببي أو اتخاذ القرار تحت عدم اليقين هو المساهمة نفسها، ومتى يُوجَّه بدلاً من ذلك إلى AISTATS أو NeurIPS أو ICML أو COLT أو CLeaR أو مجلة إحصائية قبل بدء الصياغة."
 description_zh: "在动笔前判断项目是否属于 UAI：不确定性表示、概率推理、图模型、因果推断或不确定性决策必须本身就是论文贡献。若重心偏离，技能会建议改投 AISTATS、NeurIPS、ICML、COLT、CLeaR 或统计学期刊。"
 examples_zh:
   - "我这个用图模型做因果推断的项目该投 UAI 还是 ICML？"
   - "论文里不确定性只是辅助工具，还适合投 UAI 吗，帮我判断一下"
-examples_ar:
-  - "استخدم اختيار موضوع UAI لهذه المهمة"
-  - "ساعدني في تطبيق اختيار موضوع UAI على مشروعي الحالي"
 ---
 
 # UAI Topic Selection

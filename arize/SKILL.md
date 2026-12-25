@@ -1,6 +1,5 @@
 ---
 name: arize
-name_ar: "Arize"
 description: >-
   Arize is an AI observability platform, and Phoenix is its open-source tracing
   and evaluation tool for LLM applications. Use this skill when the user wants
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - observability
   - llm
@@ -24,15 +22,11 @@ examples:
   - Use arize for this task
   - Help me apply arize to my current project
 name_zh: "Arize 与 Phoenix 可观测性"
-description_ar: "Arize منصة مراقبة للذكاء الاصطناعي، وPhoenix أداة التتبع والتقييم مفتوحة المصدر لتطبيقات LLM. استخدم هذه المهارة عندما يريد المستخدم تتبع استدعاءات OpenAI أو LangChain أو تشغيل خادم Phoenix محلي أو تقييم إجابات RAG من حيث الأمانة أو تصحيح استجابات LLM البطيئة أو الخاطئة أو إرسال آثار OpenTelemetry إلى Arize للمراقبة الإنتاجية."
 description_zh: >-
   使用 Arize Phoenix 追踪和评估 LLM 应用，记录模型调用、检索与工具步骤，用 LLM 评判器给 RAG 回答打分，并可把 OpenTelemetry 追踪发送到 Arize 做生产监控。
 examples_zh:
   - "帮我在本地启动 Phoenix，追踪这个 RAG 应用的模型调用和检索步骤"
   - "检查这些 RAG 回答是否有幻觉，用 Phoenix 评估一下忠实度"
-examples_ar:
-  - "استخدم Arize لهذه المهمة"
-  - "ساعدني في تطبيق Arize على مشروعي الحالي"
 ---
 
 # Arize (Phoenix) — AI Observability Platform

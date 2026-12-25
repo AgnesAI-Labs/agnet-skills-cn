@@ -1,6 +1,5 @@
 ---
 name: incident-commander
-name_ar: "قائد الحوادث"
 description: >-
   Use when declaring or running a production incident or outage, or writing its
   post-incident review. Classifies severity with incident_classifier.py,
@@ -12,7 +11,6 @@ license: MIT
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 tags:
   - incident
   - commander
@@ -20,15 +18,11 @@ examples:
   - Use incident commander for this task
   - Help me apply incident commander to my current project
 name_zh: "生产事故指挥"
-description_ar: "يُستخدم عند إعلان حادثة إنتاج أو انقطاع أو إدارته، أو كتابة مراجعته اللاحقة. يصنّف الخطورة عبر incident_classifier.py، ويعيد بناء الخط الزمني عبر timeline_reconstructor.py، ويصوغ PIR عبر pir_generator.py. للحوادث الأمنية: incident-response."
 description_zh: >-
   用于声明和指挥生产环境可用性或稳定性事故，包括按影响分级（SEV1 到 SEV4）、重建事故时间线和生成事后复盘报告，安全事件请改用 incident-response。
 examples_zh:
   - "线上支付服务出现大面积超时，帮我宣布事故并分级、整理时间线"
   - "这次部署回滚故障结束了，帮我生成一份事后复盘报告"
-examples_ar:
-  - "استخدم قائد الحوادث لهذه المهمة"
-  - "ساعدني في تطبيق قائد الحوادث على مشروعي الحالي"
 ---
 
 # Incident Commander Skill

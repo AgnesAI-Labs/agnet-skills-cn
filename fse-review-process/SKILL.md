@@ -1,6 +1,5 @@
 ---
 name: "fse-review-process"
-name_ar: "عملية مراجعة ESEC/FSE"
 description: >-
   Use when reasoning about how an ESEC/FSE research submission is evaluated, covering double-anonymous "heavy" review, the PC model with early rejection, the Accept / Major Revision / Reject decision categories, the journal-style revise-and-resubmit round of PACMSE, and how FSE's process differs from ICSE's cycles and ISSTA's rounds.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - fse
   - review
@@ -18,14 +16,10 @@ examples:
   - Use fse review process for this task
   - Help me apply fse review process to my current project
 name_zh: "ACM FSE 审稿流程"
-description_ar: "استخدمه عند التفكير في كيفية تقييم تقديم بحثي إلى ESEC/FSE، ويغطي المراجعة 'الثقيلة' مزدوجة المجهولية، ونموذج PC مع الرفض المبكر، وفئات القرار Accept / Major Revision / Reject، وجولة المراجعة وإعادة التقديم بأسلوب المجلة في PACMSE، وكيف تختلف عملية FSE عن دورات ICSE وجولات ISSTA."
 description_zh: "说明 ESEC/FSE 的评审机制：重度双盲评审、带早期拒稿的程序委员会模式、Accept、Major Revision 与 Reject 三类决定、PACMSE 期刊式返修轮次，以及它与 ICSE 周期和 ISSTA 轮次的区别。"
 examples_zh:
   - "FSE 的 Major Revision 算不算软拒？流程和普通会议有什么不同？"
   - "帮我理解 ESEC/FSE 的重度双盲审稿和决定类别"
-examples_ar:
-  - "استخدم عملية مراجعة ESEC/FSE لهذه المهمة"
-  - "ساعدني في تطبيق عملية مراجعة ESEC/FSE على مشروعي الحالي"
 ---
 
 # FSE Review Process

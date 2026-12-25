@@ -1,6 +1,5 @@
 ---
 name: "sosp-submission"
-name_ar: "تقديم ورقة إلى SOSP"
 description: >-
   Use when auditing a SOSP submission for HotCRP readiness, covering the abstract-registration and full-paper deadlines, the 12-page technical-content limit with references excluded, the 7x9-inch two-column format, double-blind rules with paper-ID substitution, conflict declaration under PC-chair audit, and desk-reject triage.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - sosp
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use sosp submission for this task
   - Help me apply sosp submission to my current project
 name_zh: "ACM SOSP 投稿检查"
-description_ar: "استخدمه عند تدقيق تقديم SOSP لجهوزية HotCRP، ويغطي موعدي تسجيل الملخص والورقة الكاملة، وحدّ 12 صفحة للمحتوى التقني مع استثناء المراجع، وصيغة العمودين 7x9 بوصة، وقواعد الإخفاء المزدوج مع استبدال معرّف الورقة، وإعلان التعارض بتدقيق رئيس PC، وفرز الرفض المكتبي."
 description_zh: "审计 SOSP 的 HotCRP 投稿准备：核对摘要注册与全文截止时间、12 页技术正文上限（参考文献不计）、7×9 英寸双栏格式、双盲规则与论文编号替换、程序主席核查下的利益冲突申报，以及桌拒风险分诊。"
 examples_zh:
   - "SOSP 投稿前帮我核对 12 页限制、双栏格式和双盲替换"
   - "帮我按 SOSP 的 HotCRP 要求做一遍提交前检查"
-examples_ar:
-  - "استخدم تقديم ورقة إلى SOSP لهذه المهمة"
-  - "ساعدني في تطبيق تقديم ورقة إلى SOSP على مشروعي الحالي"
 ---
 
 # SOSP Submission

@@ -1,6 +1,5 @@
 ---
 name: "rss-camera-ready"
-name_ar: "النسخة النهائية لـ RSS"
 description: >-
   Use when converting an accepted RSS (Robotics: Science and Systems) paper into its public form — de-anonymization and platform-attribution restoration, adding the external links the CFP reserves for this stage, publication in the free roboticsproceedings.org archive with a 10.15607 DOI, and single-track presentation preparation.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - rss
   - camera
@@ -18,14 +16,10 @@ examples:
   - Use rss camera ready for this task
   - Help me apply rss camera ready to my current project
 name_zh: "RSS 最终版准备"
-description_ar: "استخدمه عند تحويل ورقة RSS (Robotics: Science and Systems) المقبولة إلى شكلها العام — إزالة إخفاء الهوية واستعادة إسناد المنصة، وإضافة الروابط الخارجية التي يحفظها CFP لهذه المرحلة، والنشر في أرشيف roboticsproceedings.org المجاني بمعرّف DOI 10.15607، والتحضير للعرض في مسار واحد."
 description_zh: "把录用的 RSS（Robotics: Science and Systems）论文转成公开版本：解除匿名、恢复平台与实验室归属、补上 CFP 允许的外部链接，完成 roboticsproceedings.org 的免费归档和单轨报告准备。"
 examples_zh:
   - "RSS 论文录用了，帮我按 camera-ready 要求恢复作者信息和硬件归属"
   - "RSS 最终版需要在 roboticsproceedings 归档，帮我检查要补哪些内容和链接"
-examples_ar:
-  - "استخدم النسخة النهائية لـ RSS لهذه المهمة"
-  - "ساعدني في تطبيق النسخة النهائية لـ RSS على مشروعي الحالي"
 ---
 
 # RSS Camera Ready

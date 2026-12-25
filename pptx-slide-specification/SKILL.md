@@ -1,6 +1,5 @@
 ---
 name: pptx-slide-specification
-name_ar: "مواصفات شرائح PPTX"
 description: >-
   Use when authoring or repairing a coordinate-explicit JSON specification for
   an editable PPTX deck.
@@ -10,7 +9,6 @@ license: MIT
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 tags:
   - pptx
   - slide
@@ -19,15 +17,11 @@ examples:
   - Use pptx slide specification for this task
   - Help me apply pptx slide specification to my current project
 name_zh: "PPTX 幻灯片坐标规范"
-description_ar: "يُستخدم عند تأليف أو إصلاح مواصفة JSON صريحة الإحداثيات لعرض PPTX قابل للتحرير."
 description_zh: >-
   编写或修复可编辑 PPTX 演示文稿的坐标显式 JSON 规范，直接在 layout_tree 中定义每页的稳定 ID、以信息为核心的标题、无障碍阅读顺序、分组对象和最终坐标。
 examples_zh:
   - "帮我写一份幻灯片 JSON 规范，明确每页的布局树和元素坐标"
   - "修复这个 PPTX 规范文件，补全缺失的阅读顺序和分组定义"
-examples_ar:
-  - "استخدم مواصفات شرائح PPTX لهذه المهمة"
-  - "ساعدني في تطبيق مواصفات شرائح PPTX على مشروعي الحالي"
 ---
 
 # PPTX Slide Specification

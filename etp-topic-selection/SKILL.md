@@ -1,6 +1,5 @@
 ---
 name: "etp-topic-selection"
-name_ar: "اختيار موضوع ETP"
 description: >-
   Use when deciding whether a question is entrepreneurship-central enough for an Entrepreneurship Theory and Practice (ETP) manuscript, and whether ETP (vs.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - etp
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use etp topic selection for this task
   - Help me apply etp topic selection to my current project
 name_zh: "《Entrepreneurship Theory and Practice》选题定位"
-description_ar: "استخدمه عند تقرير ما إذا كان السؤال مركزيًا بما يكفي في ريادة الأعمال لمخطوطة Entrepreneurship Theory and Practice (ETP)، وما إذا كانت ETP (مقابل بدائل أخرى) هي المنصة الأنسب."
 description_zh: "检验研究问题是否足够「创业核心」以适合 ETP，以及应投 ETP 还是 JBV、SEJ、AMJ 等期刊，看问题是否既关乎新经济活动的创造、又能推进创业理论对话并给出实践启示。"
 examples_zh:
   - "我这个题目到底是 ETP 论文还是普通管理学期刊的论文？"
   - "帮我把现在的数据集提炼成 ETP 关心的创业核心问题"
-examples_ar:
-  - "استخدم اختيار موضوع ETP لهذه المهمة"
-  - "ساعدني في تطبيق اختيار موضوع ETP على مشروعي الحالي"
 ---
 
 # Topic Selection (etp-topic-selection)

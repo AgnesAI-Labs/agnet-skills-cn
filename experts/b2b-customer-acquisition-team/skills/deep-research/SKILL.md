@@ -8,17 +8,10 @@ description_zh: 针对一个主题做深度调研
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-description_ar: "أجرِ بحثًا شاملًا حول أي موضوع. اجمع المعلومات من زوايا متعددة، وقدم تحليلًا منظّمًا، وأنشئ تقارير بحثية مفصّلة."
-name_ar: "البحث العميق"
-category_name_ar: "المجالات المهنية"
 examples_zh:
   - 帮我深入研究一下这个主题
   - 调研这个行业的现状并给出结论
   - 针对这个问题做一份完整调研
-examples_ar:
-  - "أجرِ بحثًا متعمقًا حول هذا الموضوع"
-  - "ابحث في هذه الصناعة واستخلص النتائج"
-  - "أعدّ تقرير بحثي كامل حول هذه المسألة"
 examples:
   - Do a deep dive on this topic
   - Research this industry and draw conclusions

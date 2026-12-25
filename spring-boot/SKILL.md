@@ -1,6 +1,5 @@
 ---
 name: spring-boot
-name_ar: "Spring Boot"
 description: >-
   Spring Boot is a Java framework for building production-ready applications:
 
@@ -18,7 +17,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - java
   - spring
@@ -29,15 +27,11 @@ examples:
   - Use spring boot for this task
   - Help me apply spring boot to my current project
 name_zh: "Spring Boot 应用开发"
-description_ar: "Spring Boot إطار Java لبناء تطبيقات جاهزة للإنتاج: التهيئة التلقائية، والخوادم المدمجة، والافتراضات المعتمدة لواجهات REST، ووصول البيانات عبر JPA، وSpring Security، ومراقبة Actuator. استخدمه عندما يطلب المستخدم إنشاء مشروع Spring Boot، أو بناء REST API مع JPA وFlyway، أو تأمينه بـ JWT، أو كتابة اختبارات MockMvc. يغطي Spring Boot 4 (Spring Framework 7)."
 description_zh: >-
   Spring Boot 是基于 Java 的生产级应用框架，可自动配置并从内嵌服务器启动。涵盖 Spring Initializr 生成项目、JPA 实体与数据库迁移、REST 控制器、安全配置、测试，以及升级到 Spring Boot 4 后的模块变更。
 examples_zh:
   - "帮我用 Spring Boot 和 PostgreSQL 创建一个文章管理的 REST API"
   - "升级到 Spring Boot 4 后旧测试编译不过了，帮我排查修复"
-examples_ar:
-  - "استخدم Spring Boot لهذه المهمة"
-  - "ساعدني في تطبيق Spring Boot على مشروعي الحالي"
 ---
 
 # Spring Boot

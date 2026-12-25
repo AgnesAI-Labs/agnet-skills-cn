@@ -1,6 +1,5 @@
 ---
 name: "aejmic-robustness"
-name_ar: "المتانة AEJ: Micro"
 description: >-
   Use when extensions, edge cases, or applied robustness checks are missing for an American Economic Journal: Microeconomics (AEJ: Micro) manuscript — covering theory extensions (relaxed assumptions, alternative concepts, perturbations) and applied/experimental robustness. Decides which extensions earn their place; it does not prove the main result (see aejmic-theory-model).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - aejmic
   - robustness
@@ -17,14 +15,10 @@ examples:
   - Use aejmic robustness for this task
   - Help me apply aejmic robustness to my current project
 name_zh: "《American Economic Journal: Microeconomics》稳健性检验"
-description_ar: "يُستخدم عند غياب الامتدادات أو الحالات الحدية أو فحوص المتانة التطبيقية لمخطوطة American Economic Journal: Microeconomics (AEJ: Micro) — ويغطي امتدادات النظرية (افتراضات مرخّاة، مفاهيم بديلة، اضطرابات) والمتانة التطبيقية/التجريبية. يقرر أي الامتدادات تستحق مكانها؛ ولا يثبت النتيجة الرئيسية (راجع aejmic-theory-model)."
 description_zh: "梳理《American Economic Journal: Microeconomics》（AEJ: Micro）稿件中值得保留的理论拓展与边界情形：哪些放松假设、替代均衡概念、扰动或实证/实验稳健性检验能扩大贡献或守住关键假设，避免堆砌无关验证。适合主结果已证明、需回应审稿人对假设边界质疑时使用。"
 examples_zh:
   - "帮我把 AEJ Micro 理论论文里值得放进正文的拓展挑出来"
   - "审稿人问结论在放松假设后还成不成立，我该补哪些稳健性检验？"
-examples_ar:
-  - "استخدم المتانة AEJ: Micro لهذه المهمة"
-  - "ساعدني في تطبيق المتانة AEJ: Micro على مشروعي الحالي"
 ---
 
 # Robustness, Extensions & Edge Cases (aejmic-robustness)

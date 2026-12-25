@@ -1,6 +1,5 @@
 ---
 name: "lancet-reporting"
-name_ar: "معايير الإبلاغ في The Lancet"
 description: >-
   Use to select and apply the correct EQUATOR reporting guideline for a Lancet manuscript — CONSORT for RCTs (with the mandatory flow diagram), STROBE for observational studies, PRISMA for systematic reviews/meta-analyses, SPIRIT for protocols — and to attach the completed checklist and study-flow diagram.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - lancet
   - reporting
@@ -17,14 +15,10 @@ examples:
   - Use lancet reporting for this task
   - Help me apply lancet reporting to my current project
 name_zh: "《The Lancet》报告规范"
-description_ar: "استخدم هذه المهارة لاختيار وتطبيق إرشادات الإبلاغ الصحيحة من EQUATOR لمخطوطة في The Lancet — CONSORT للتجارب المعشاة (مع مخطط سير إلزامي)، وSTROBE للدراسات الرصدية، وPRISMA للمراجعات المنهجية/التحليلات الوصفية، وSPIRIT للبروتوكولات — وإرفاق قائمة التحقق المكتملة ومخطط سير الدراسة."
 description_zh: "为《The Lancet》稿件选择对应的 EQUATOR 报告规范，如随机对照试验用 CONSORT 并附强制流程图、观察性研究用 STROBE、系统综述与荟萃分析用 PRISMA、研究方案用 SPIRIT，并整理带页码行号的检查清单和研究流程图。"
 examples_zh:
   - "我的柳叶刀观察性研究该用哪个报告规范，帮我配好清单和流程图"
   - "帮我按 CONSORT 核对随机试验稿件的流程图数字和检查表"
-examples_ar:
-  - "استخدم معايير الإبلاغ في The Lancet لهذه المهمة"
-  - "ساعدني في تطبيق معايير الإبلاغ في The Lancet على مشروعي الحالي"
 ---
 
 # Reporting Guidelines & Flow Diagrams (lancet-reporting)

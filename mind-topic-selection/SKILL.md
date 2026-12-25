@@ -1,6 +1,5 @@
 ---
 name: "mind-topic-selection"
-name_ar: "اختيار موضوع Mind"
 description: >-
   Use when deciding whether a philosophy project fits Mind and which content type (article, discussion, book review, critical notice) to target. Mind takes quality as the sole criterion and excludes no area, style, or school, so the test is the significance and defensibility of the thesis, not novelty of topic alone. Helps frame the question; it does not do the philosophy for you.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - mind
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use mind topic selection for this task
   - Help me apply mind topic selection to my current project
 name_zh: "《Mind》选题定位"
-description_ar: "استخدمه عند تقرير ما إذا كان مشروع فلسفي يناسب Mind وأي نوع محتوى (مقال، مناقشة، مراجعة كتاب، إشعار نقدي) تستهدفه. تتبنى Mind الجودة معيارها الوحيد ولا تستبعد أي مجال أو أسلوب أو مدرسة، لذا الاختبار هو أهمية الأطروحة وقابلية الدفاع عنها، لا جدة الموضوع وحدها. يساعد في تأطير السؤال؛ ولا يفلسف عنك."
 description_zh: "判断一个哲学题目是否适合投 Mind，并决定写成 full article、discussion、book review 还是 critical notice：Mind 覆盖所有哲学方向、以质量为唯一标准，核心门槛是论点清晰、重要且能在约 8000 词内严密辩护。"
 examples_zh:
   - "这个认识论想法够不够格投 Mind，还是只能写成一篇 discussion？"
   - "帮我把这个哲学选题按 Mind 的适配标准过一遍，看它是不是只是综述而不是论文"
-examples_ar:
-  - "استخدم اختيار موضوع Mind لهذه المهمة"
-  - "ساعدني في تطبيق اختيار موضوع Mind على مشروعي الحالي"
 ---
 
 # Topic Selection & Fit (mind-topic-selection)

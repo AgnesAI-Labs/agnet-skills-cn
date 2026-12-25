@@ -1,6 +1,5 @@
 ---
 name: "jeg-contribution-framing"
-name_ar: "صياغة المساهمة — JEG"
 description: >-
   Use when articulating the marginal contribution of a manuscript to the Journal of Economic Growth (JEG) — sharpening what the paper adds to economic-growth knowledge, calibrated to a specialist Springer Nature theory-and-empirics outlet. Turns "a paper about X" into "the first result that Y."
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jeg
   - contribution
@@ -18,14 +16,10 @@ examples:
   - Use jeg contribution framing for this task
   - Help me apply jeg contribution framing to my current project
 name_zh: "《Journal of Economic Growth》贡献凝练"
-description_ar: "استخدمها عند صياغة المساهمة الحدية لمخطوطة في Journal of Economic Growth (JEG) — بصقل ما تضيفه الورقة إلى معرفة النمو الاقتصادي، معايرةً لمنفذ متخصص في النظرية والتجريبيات من Springer Nature. تحوّل «ورقة عن X» إلى «أول نتيجة تحقق Y»."
 description_zh: "《Journal of Economic Growth》的贡献要能被一句话说清：把「关于 X 的研究」凝练成「首个证明 Y 的结果」，明确理论或实证贡献如何推进对长期增长与动态宏观的理解。"
 examples_zh:
   - "引言说了我做了什么但没说清对增长理论的贡献，帮我重写贡献陈述"
   - "帮我把这篇经济增长论文的贡献压成一句不带保留的话"
-examples_ar:
-  - "استخدم صياغة المساهمة — JEG لهذه المهمة"
-  - "ساعدني في تطبيق صياغة المساهمة — JEG على مشروعي الحالي"
 ---
 
 # Contribution Framing (jeg-contribution-framing)

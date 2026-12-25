@@ -1,6 +1,5 @@
 ---
 name: creative-thinking-for-research
-name_ar: "التفكير الإبداعي للبحث"
 description: >-
   Applies cognitive science frameworks for creative thinking to CS and AI
   research ideation. Use when seeking genuinely novel research directions by
@@ -12,7 +11,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - creative thinking
   - research ideation
@@ -23,15 +21,11 @@ examples:
   - Use creative thinking for research for this task
   - Help me apply creative thinking for research to my current project
 name_zh: "科研创新思维框架"
-description_ar: "يطبّق أطر علوم الإدراك للتفكير الإبداعي على توليد أفكار البحث في علوم الحاسوب والذكاء الاصطناعي. استخدمه عند البحث عن اتجاهات بحثية جديدة حقاً عبر الاستفادة من الإبداع التوافقي والاستدلال التناظري والتلاعب بالقيود واستراتيجيات إبداعية أخرى راسخة تجريبياً."
 description_zh: >-
   将认知科学中的八种创造性思维框架（组合式创造、问题重构、类比推理、约束操作、否定与反转、抽象阶梯等）用于计算机和 AI 研究方向构思，帮助产生真正新颖的研究课题。
 examples_zh:
   - "我卡在这个子领域很久了，用类比推理和问题重构帮我找几个新的研究方向"
   - "用这八种创造性思维框架对我的研究课题做一轮系统发散，筛出值得深入的线索"
-examples_ar:
-  - "استخدم التفكير الإبداعي للبحث لهذه المهمة"
-  - "ساعدني في تطبيق التفكير الإبداعي للبحث على مشروعي الحالي"
 ---
 
 # Creative Thinking for Research

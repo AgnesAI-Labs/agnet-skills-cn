@@ -1,6 +1,5 @@
 ---
 name: hashcat
-name_ar: "Hashcat"
 description: >-
   GPU-accelerated password hash recovery with hashcat. Use when a user asks to
   crack NTLM/bcrypt/MD5/SHA/WPA hashes, run mask or rule-based attacks, convert
@@ -12,7 +11,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - hashcat
   - password-cracking
@@ -23,15 +21,11 @@ examples:
   - Use hashcat for this task
   - Help me apply hashcat to my current project
 name_zh: "Hashcat 密码哈希恢复"
-description_ar: "استعادة تجزئات كلمات المرور مسرّعة بـ GPU باستخدام hashcat. استخدمه عندما يطلب المستخدم كسر تجزئات NTLM/bcrypt/MD5/SHA/WPA، أو تشغيل هجمات mask أو قائمة قواعد، أو تحويل PCAP إلى تجزئة قابلة للكسر، أو قياس معدل كسر التجزئات على عتاده الخاص."
 description_zh: >-
   Hashcat 是 GPU 加速的密码哈希恢复工具，支持 300 多种哈希模式以及字典、规则、掩码和混合攻击，可用于评估自有系统密码强度、吞吐基准测试或授权渗透测试。
 examples_zh:
   - "用 Hashcat 掩码攻击测试我们自己的 NTLM 哈希强度"
   - "把这台设备的 WPA2 握手包转成可破解格式并跑字典"
-examples_ar:
-  - "استخدم Hashcat لهذه المهمة"
-  - "ساعدني في تطبيق Hashcat على مشروعي الحالي"
 ---
 
 # Hashcat

@@ -1,23 +1,17 @@
 ---
 name: marketing-loops
-name_ar: "حلقات التسويق"
 name_zh: "营销自动化循环"
-description_ar: "عندما يريد المستخدم مهمة تسويقية متكررة يشغّلها وكيل AI بإيقاع أو مشغّل، أو يسأل عما يجب أن يفعله فحص آلي يومي أو أسبوعي ويتذكره ومتى يتوقف: فحوص SEO والإعلانات، ومراقبة التسرّب، وفرز التواصل الصادر. للأفكار لمرة واحدة، راجع marketing-ideas. لحلقة الاختبار، راجع ab-testing."
 description: "When the user wants a recurring marketing job an AI agent runs on a cadence or trigger, or asks what a weekly or daily automated check should do, remember, and when it should stop: SEO and ads checks, churn watches, outbound triage. For one-off ideas, see marketing-ideas. For the test loop, see ab-testing."
 description_zh: "把营销任务变成 AI 代理按节奏运行的循环：每次运行有明确的触发、有限的步骤、自检与停止条件，如 SEO 与广告巡检、流失盯守、外联分诊。要建立周期性营销检查时使用。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 examples:
   - "Set up a weekly SEO check loop"
   - "What should our daily marketing loop do?"
 examples_zh:
   - "搭一个每周 SEO 巡检循环"
   - "我们的每日营销自动化该做什么？"
-examples_ar:
-  - "أعدّ حلقة فحص SEO أسبوعية"
-  - "ماذا يجب أن تفعل حلقة التسويق اليومية لدينا؟"
 author: Corey Haines
 version: 1.9.1
 tags:

@@ -1,6 +1,5 @@
 ---
 name: "jfqa-data-analysis"
-name_ar: "تحليل البيانات — JFQA"
 description: >-
   Use when running and documenting the empirical analysis for a Journal of Financial and Quantitative Analysis (JFQA) paper — finance data construction (CRSP/Compustat/TAQ/IBES), winsorizing, fixed effects, clustered and Newey-West standard errors, robustness, and heterogeneity — so results survive double-anonymous JFQA review and reproduce from the archived code. For theory papers, lighten this and document numerical examples instead.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jfqa
   - data
@@ -18,14 +16,10 @@ examples:
   - Use jfqa data analysis for this task
   - Help me apply jfqa data analysis to my current project
 name_zh: "《Journal of Financial and Quantitative Analysis》数据分析"
-description_ar: "استخدمها عند إجراء وتوثيق التحليل التجريبي لورقة Journal of Financial and Quantitative Analysis (JFQA) — بناء بيانات التمويل (CRSP/Compustat/TAQ/IBES)، والتقليم، والتأثيرات الثابتة، والأخطاء المعيارية المجمّعة وNewey-West، والمتانة، وعدم التجانس — بحيث تصمد النتائج أمام مراجعة JFQA مزدوجة التعمية وتُعاد من الكود المؤرشف. للأوراق النظرية، خفف ذلك ووثّق أمثلة عددية بدلًا منه."
 description_zh: "执行并记录《Journal of Financial and Quantitative Analysis》（JFQA）实证金融论文的分析：CRSP、Compustat、TAQ、IBES 数据构建、缩尾、固定效应、聚类与 Newey-West 标准误、稳健性和异质性，确保结果能从存档代码复现。"
 examples_zh:
   - "帮我梳理 JFQA 实证稿的样本筛选和缩尾规则，并写清标准误聚类层次"
   - "要用 CRSP 和 Compustat 合并数据，帮我列一份可复现的数据构建文档"
-examples_ar:
-  - "استخدم تحليل البيانات — JFQA لهذه المهمة"
-  - "ساعدني في تطبيق تحليل البيانات — JFQA على مشروعي الحالي"
 ---
 
 # JFQA Data Analysis (jfqa-data-analysis)

@@ -1,6 +1,5 @@
 ---
 name: "jie-replication-and-data-policy"
-name_ar: "سياسة التكرار والبيانات — JIE"
 description: >-
   Use when preparing the replication package for a Journal of International Economics (JIE) manuscript — JIE requires that all materials needed to replicate published papers (computer programs and data sets) be deposited in the journal's secure repository (Mendeley Data). Builds the deposit; it does not run your analysis.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jie
   - replication
@@ -19,14 +17,10 @@ examples:
   - Use jie replication and data policy for this task
   - Help me apply jie replication and data policy to my current project
 name_zh: "《Journal of International Economics》复现与数据政策"
-description_ar: "استخدمها عند إعداد حزمة التكرار لمخطوطة Journal of International Economics (JIE) — تشترط JIE إيداع جميع المواد اللازمة لتكرار الأوراق المنشورة (برامج الحاسوب ومجموعات البيانات) في مستودع المجلة الآمن (Mendeley Data). تبني الإيداع؛ ولا تجري تحليلك."
 description_zh: "按 JIE 政策准备复现包：把复现已发表论文所需的程序和数据存入期刊指定安全仓库（Mendeley Data），并合规处理专有或受限的贸易和宏观数据。"
 examples_zh:
   - "我的 JIE 论文快接收了，帮我整理要上传 Mendeley Data 的代码和数据清单"
   - "我用的是受限的海关微观数据，帮我做一份符合 JIE 数据政策的存放方案"
-examples_ar:
-  - "استخدم سياسة التكرار والبيانات — JIE لهذه المهمة"
-  - "ساعدني في تطبيق سياسة التكرار والبيانات — JIE على مشروعي الحالي"
 ---
 
 # Replication & Data Policy (jie-replication-and-data-policy)

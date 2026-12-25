@@ -1,6 +1,5 @@
 ---
 name: "aos-theory-development"
-name_ar: "تطوير النظرية في AOS"
 description: >-
   Use when building the theoretical engine of an Accounting, Organizations and Society (AOS) manuscript — choosing a social/organizational theory tradition (institutional theory, governmentality, Bourdieu, actor-network theory, practice theory, psychological process theory) and making it generate the analysis rather than decorate it. Builds the lens; it does not collect data (aos-methods) or frame the contribution (aos-contribution-framing).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - aos
   - theory
@@ -18,14 +16,10 @@ examples:
   - Use aos theory development for this task
   - Help me apply aos theory development to my current project
 name_zh: "《Accounting, Organizations and Society》理论构建"
-description_ar: "يُستخدم عند بناء المحرك النظري لمخطوطة Accounting, Organizations and Society (AOS) — اختيار تقليد نظري اجتماعي/تنظيمي (النظرية المؤسسية، الحكومانية، بورديو، نظرية شبكة الفاعل، نظرية الممارسة، نظرية العمليات النفسية) وجعله يولّد التحليل بدلًا من تزيينه. يبني العدسة؛ ولا يجمع البيانات (aos-methods) أو يؤطر المساهمة (aos-contribution-framing)."
 description_zh: "帮助为《Accounting, Organizations and Society》稿件选择和运用社会与组织理论传统（制度理论、治理术、布迪厄、行动者网络理论、实践理论、心理过程理论等），让理论真正生成分析而非点缀，适合田野材料丰富但读起来只是描述、或审稿人说理论框架不足时使用。"
 examples_zh:
   - "我的 AOS 田野资料很丰富，但审稿人说理论没干活，帮我把制度理论真正用进分析"
   - "这篇 AOS 稿子的理论框架选治理术还是布迪厄更贴切，怎么防止只引不用？"
-examples_ar:
-  - "استخدم تطوير النظرية في AOS لهذه المهمة"
-  - "ساعدني في تطبيق تطوير النظرية في AOS على مشروعي الحالي"
 ---
 
 # Theoretical Lens & Theorizing (aos-theory-development)

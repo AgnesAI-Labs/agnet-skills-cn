@@ -1,8 +1,6 @@
 ---
 name: azure-data-tables-py
-name_ar: "Azure Data Tables (Python)"
 name_zh: "Azure 表存储 Python"
-description_ar: "Azure Tables SDK لـ Python (Storage وCosmos DB). يُستخدم لتخزين قيمة-مفتاح NoSQL وعمليات CRUD للكيانات والعمليات الجماعية. التشغيلات: «table storage» و«TableServiceClient» و«TableClient» و«entities» و«PartitionKey» و«RowKey»."
 description: |-
   Azure Tables SDK for Python (Storage and Cosmos DB). Use for NoSQL key-value storage, entity CRUD, and batch operations.
   Triggers: "table storage", "TableServiceClient", "TableClient", "entities", "PartitionKey", "RowKey".
@@ -10,16 +8,12 @@ description_zh: "Azure Tables Python SDK（存储表与 Cosmos DB Table API）�
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 examples:
   - "Batch insert entities into table storage"
   - "Query entities by PartitionKey and RowKey"
 examples_zh:
   - "批量插入实体到表存储"
   - "按 PartitionKey 和 RowKey 查实体"
-examples_ar:
-  - "أدخل الكيانات دفعيًا في تخزين الجداول"
-  - "استعلم الكيانات بـ PartitionKey وRowKey"
 author: Microsoft
 version: 1.0.0
 tags:

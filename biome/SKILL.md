@@ -1,6 +1,5 @@
 ---
 name: biome
-name_ar: "Biome"
 description: >-
   Biome is a single Rust-based tool that formats code and lints JavaScript,
   TypeScript, JSX, JSON and CSS, and sorts imports, as a faster replacement for
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - linter
   - formatter
@@ -24,15 +22,11 @@ examples:
   - Use biome for this task
   - Help me apply biome to my current project
 name_zh: "Biome 代码检查格式化"
-description_ar: "Biome أداة واحدة مبنية على Rust تنسّق الكود وتُجري lint لـ JavaScript وTypeScript وJSX وJSON وCSS، وترتب الاستيرادات، كبديل أسرع لـ ESLint مع Prettier. تُستخدم عندما يريد المستخدم إعداد biome.json، أو استبدال ESLint أو Prettier، أو ترحيل إعداداتها، أو تشغيل lint والتنسيق في CI أو pre-commit، أو تهيئة إضافة VS Code."
 description_zh: >-
   Biome 是用 Rust 编写的代码格式化与检查工具，统一处理 JavaScript、TypeScript、JSON 和 CSS 的格式化、lint 与导入排序，可替代 ESLint 加 Prettier。
 examples_zh:
   - "帮我把项目的 ESLint 和 Prettier 配置迁移到 biome.json"
   - "在 pre-commit 里接入 Biome，提交前自动格式化和检查代码"
-examples_ar:
-  - "استخدم Biome لهذه المهمة"
-  - "ساعدني في تطبيق Biome على مشروعي الحالي"
 ---
 
 # Biome — Fast Linter and Formatter (ESLint + Prettier Replacement)

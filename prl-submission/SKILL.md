@@ -1,6 +1,5 @@
 ---
 name: "prl-submission"
-name_ar: "تقديم PRL"
 description: >-
   Use when running the final pre-submission preflight for a Physical Review Letters manuscript — length check, format, files, Supplemental Material, classification, author info, and metadata. Verifies submission readiness; does not write content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - prl
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use prl submission for this task
   - Help me apply prl submission to my current project
 name_zh: "《Physical Review Letters》投稿检查"
-description_ar: "يُستخدم عند إجراء فحص ما قبل التقديم النهائي لمخطوطة Physical Review Letters — فحص الطول والصيغة والملفات وSupplemental Material والتصنيف ومعلومات المؤلف والبيانات الوصفية. يتحقق من جاهزية التقديم؛ ولا يكتب المحتوى."
 description_zh: "在 Physical Review Letters（PRL）提交前做最终预检：核对核心正文不超过 3750 词且 End Matter 不超过两页的篇幅规则、REVTeX 与格式、所需文件、补充材料、分类、作者信息与元数据，并确认稿件类型选的是 Letter 而不是普通论文。只验证提交就绪，不撰写内容。"
 examples_zh:
   - "今晚要提交 PRL 了，帮我做最后一遍投稿前检查，确认长度和文件都合格"
   - "帮我核对这篇物理评论快报稿件的 REVTeX 格式、补充材料和作者元数据"
-examples_ar:
-  - "استخدم تقديم PRL لهذه المهمة"
-  - "ساعدني في تطبيق تقديم PRL على مشروعي الحالي"
 ---
 
 # PRL Submission Preflight (prl-submission)

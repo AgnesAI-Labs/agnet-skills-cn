@@ -1,6 +1,5 @@
 ---
 name: protocolsio-integration
-name_ar: "تكامل protocols.io"
 description: >-
   Reads, validates, and safely exports protocols.io data with current official
   REST/MCP contracts, or creates non-executing mutation plans. The bundled
@@ -13,7 +12,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - protocolsio
   - integration
@@ -21,15 +19,11 @@ examples:
   - Use protocolsio integration for this task
   - Help me apply protocolsio integration to my current project
 name_zh: "protocols.io 实验方案集成"
-description_ar: "يقرأ بيانات protocols.io ويتحقق منها ويصدّرها بأمان وفق عقود REST/MCP الرسمية الحالية، أو ينشئ خطط تعديل غير تنفيذية. يقوم العميل المرفق بطلبات GET محدودة إلى المضيف الرسمي فقط عند استخدام --execute صراحةً. يُستخدم فقط للمهام التي تستهدف protocols.io صراحةً أو إصدار بروتوكول محدداً منه بدقة."
 description_zh: >-
   按照官方 REST 与 MCP 接口读取、校验并安全导出 protocols.io 的实验方案数据，或生成不执行的修改计划；只有在显式加 --execute 时才向官方主机发起受限的 GET 请求。
 examples_zh:
   - "帮我从 protocols.io 读取这个实验方案版本并导出成 JSON"
   - "检查这份 protocols.io 方案数据是否合规，并生成修改计划先别提交"
-examples_ar:
-  - "استخدم تكامل protocols.io لهذه المهمة"
-  - "ساعدني في تطبيق تكامل protocols.io على مشروعي الحالي"
 ---
 
 # protocols.io Integration

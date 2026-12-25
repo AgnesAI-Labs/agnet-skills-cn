@@ -1,6 +1,5 @@
 ---
 name: "implementing-github-advanced-security-for-code-scanning"
-name_ar: "تنفيذ GitHub Advanced Security لفحص الشيفرة"
 description: >-
   Configures GitHub Advanced Security (code scanning with CodeQL, secret scanning, dependency review, and Dependabot alerts) to perform automated static analysis and vulnerability detection across repositories at enterprise scale, including custom CodeQL queries and CI workflow integration. Use when setting up or tuning code scanning, rolling out CodeQL across an organization, or shifting SAST left into pull request workflows.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - github
   - advanced
@@ -19,14 +17,10 @@ examples:
   - Use implementing github advanced security for code scanning for this task
   - Help me apply implementing github advanced security for code scanning to my current project
 name_zh: "GitHub 高级安全代码扫描"
-description_ar: "يهيئ GitHub Advanced Security (فحص الشيفرة بـ CodeQL وفحص الأسرار ومراجعة التبعيات وتنبيهات Dependabot) لإجراء تحليل ثابت آلي وكشف الثغرات عبر المستودعات على نطاق المؤسسة، بما يشمل استعلامات CodeQL المخصصة وتكامل سير عمل CI. استخدمه عند إعداد فحص الشيفرة أو ضبطه أو نشر CodeQL عبر مؤسسة أو نقل SAST إلى اليسار ضمن سير عمل طلبات السحب."
 description_zh: "配置 GitHub Advanced Security 的 CodeQL 代码扫描、密钥扫描、依赖审查和 Dependabot 告警，在仓库中做自动化静态分析，支持自定义 CodeQL 查询与 CI 工作流集成，把 SAST 前移到 PR 阶段。"
 examples_zh:
   - "给组织里所有仓库开启 GHAS 代码扫描，并用自定义 CodeQL 查询检查不安全的反序列化"
   - "配置 CodeQL 在 PR 上运行，发现严重问题就阻止合并"
-examples_ar:
-  - "استخدم تنفيذ GitHub Advanced Security لفحص الشيفرة لهذه المهمة"
-  - "ساعدني في تطبيق تنفيذ GitHub Advanced Security لفحص الشيفرة على مشروعي الحالي"
 ---
 
 # Implementing GitHub Advanced Security for Code Scanning

@@ -1,6 +1,5 @@
 ---
 name: "corl-supplementary"
-name_ar: "ملاحق CoRL"
 description: >-
   Use when assembling CoRL supplementary material — the strongly encouraged overview video under the 250 MB cap and roughly three minutes, the optional appendix inside the same PDF that reviewers need not read, code and data attachments, and anonymization of everything, with the PMLR no-video rule shaping camera-ready plans.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - corl
   - supplementary
@@ -17,14 +15,10 @@ examples:
   - Use corl supplementary for this task
   - Help me apply corl supplementary to my current project
 name_zh: "CoRL 补充材料"
-description_ar: "استخدمه عند تجميع المواد التكميلية لـ CoRL — الفيديو العام الموصى به بشدة تحت سقف 250 MB ونحو ثلاث دقائق، والملحق الاختياري داخل PDF نفسه الذي لا يلزم المراجعين بقراءته، ومرفقات الكود والبيانات، وإخفاء هوية كل شيء، مع قاعدة PMLR التي تحظر الفيديوهات وهي تشكّل خطط النسخة النهائية."
 description_zh: "组装 CoRL 补充材料：强烈建议的 3 分钟左右、上限 250 MB 的概览视频，同一 PDF 内的可选附录，代码和数据附件，以及所有内容的匿名化，并说明 PMLR 不收视频对 camera-ready 的影响。"
 examples_zh:
   - "帮我写一个 CoRL 概览视频脚本并控制在 250 MB 以内"
   - "CoRL 的附录、视频和代码附件该怎么分工和匿名化？"
-examples_ar:
-  - "استخدم ملاحق CoRL لهذه المهمة"
-  - "ساعدني في تطبيق ملاحق CoRL على مشروعي الحالي"
 ---
 
 # CoRL Supplementary Material

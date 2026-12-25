@@ -1,23 +1,17 @@
 ---
 name: azure-resource-visualizer
-name_ar: "مصوّر موارد Azure"
 name_zh: "Azure 架构图生成"
-description_ar: "تحليل مجموعات موارد Azure وإنشاء مخططات معمارية تفصيلية بـ Mermaid تُظهر العلاقات بين الموارد الفردية. متى: إنشاء مخطط معماري، تصوّر موارد Azure، عرض علاقات الموارد، إنشاء مخطط Mermaid، تحليل مجموعة موارد، رسم مواردي، تصوّر المعمارية، طوبولوجيا الموارد، رسم خرائط بنية Azure التحتية."
 description: "Analyze Azure resource groups and generate detailed Mermaid architecture diagrams showing the relationships between individual resources. WHEN: create architecture diagram, visualize Azure resources, show resource relationships, generate Mermaid diagram, analyze resource group, diagram my resources, architecture visualization, resource topology, map Azure infrastructure."
 description_zh: "分析 Azure 资源组并生成详细的 Mermaid 架构图，展示各资源之间的关系。想可视化资源拓扑或梳理基础设施结构时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 examples:
   - "Diagram the resources in this resource group"
   - "Visualize how my Azure services connect"
 examples_zh:
   - "给这个资源组画一张架构图"
   - "把我的 Azure 服务连接关系可视化"
-examples_ar:
-  - "ارسم مخططًا لموارد مجموعة الموارد هذه"
-  - "تصوّر كيفية اتصال خدمات Azure لدي"
 author: Microsoft
 version: 1.2.3
 tags:

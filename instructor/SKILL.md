@@ -1,6 +1,5 @@
 ---
 name: instructor
-name_ar: "Instructor — استخراج بيانات منظمة"
 description: >-
   Extract structured data from LLM responses with Pydantic validation, retry
   failed extractions automatically, parse complex JSON with type safety, and
@@ -12,7 +11,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - prompt engineering
   - instructor
@@ -24,15 +22,11 @@ examples:
   - Use instructor for this task
   - Help me apply instructor to my current project
 name_zh: "Instructor 结构化输出"
-description_ar: "استخرج بيانات منظمة من استجابات LLM مع التحقق بواسطة Pydantic، وأعد المحاولة تلقائيًا عند فشل الاستخراج، وحلّل JSON المعقد بأمان الأنواع، وبثّ النتائج الجزئية مع Instructor — مكتبة مخرجات منظمة مجرّبة."
 description_zh: >-
   用 Instructor 从大语言模型响应中提取结构化数据，借助 Pydantic 自动校验、失败时自动重试、支持复杂 JSON 类型安全解析和流式返回部分结果，兼容 OpenAI、Anthropic、Ollama 等多家模型。
 examples_zh:
   - "用 Instructor 和 Pydantic 从这段客户反馈里提取结构化字段"
   - "帮我把这个 LLM 调用改成自动校验失败重试，并支持流式返回结果"
-examples_ar:
-  - "استخدم Instructor — استخراج بيانات منظمة لهذه المهمة"
-  - "ساعدني في تطبيق Instructor — استخراج بيانات منظمة على مشروعي الحالي"
 ---
 
 # Instructor: Structured LLM Outputs

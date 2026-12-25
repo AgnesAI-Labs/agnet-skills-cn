@@ -1,6 +1,5 @@
 ---
 name: nodejs-backend-patterns
-name_ar: "أنماط خوادم Node.js"
 description: >-
   Build production-ready Node.js backend services with Express/Fastify,
   implementing middleware patterns, error handling, authentication, database
@@ -12,7 +11,6 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - nodejs
   - backend
@@ -21,15 +19,11 @@ examples:
   - Use nodejs backend patterns for this task
   - Help me apply nodejs backend patterns to my current project
 name_zh: "Node.js 后端模式"
-description_ar: "ابنِ خدمات خادم Node.js جاهزة للإنتاج باستخدام Express/Fastify، مع تنفيذ أنماط البرمجيات الوسيطة ومعالجة الأخطاء والمصادقة وتكامل قواعد البيانات وأفضل ممارسات تصميم API. استخدمه عند إنشاء خوادم Node.js أو REST APIs أو خلفيات GraphQL أو معماريات الخدمات المصغّرة."
 description_zh: >-
   用 Express 或 Fastify 构建生产级 Node.js 后端，涵盖中间件模式、错误处理、认证授权、数据库集成、REST/GraphQL API 设计、微服务和后台任务。
 examples_zh:
   - "用 Fastify 搭一个带 JWT 认证和统一错误处理的 REST API"
   - "给 Node.js 后端设计中间件和数据库访问分层，方便后续扩展"
-examples_ar:
-  - "استخدم أنماط خوادم Node.js لهذه المهمة"
-  - "ساعدني في تطبيق أنماط خوادم Node.js على مشروعي الحالي"
 ---
 
 # Node.js Backend Patterns

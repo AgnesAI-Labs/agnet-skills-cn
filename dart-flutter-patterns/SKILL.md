@@ -1,23 +1,17 @@
 ---
 name: dart-flutter-patterns
-name_ar: "أنماط Dart وFlutter"
 name_zh: "Dart/Flutter 模式"
-description_ar: "أنماط Dart وFlutter جاهزة للإنتاج تغطي أمان null، والحالة الثابتة، وتكوين غير المتزامن، ومعمارية الودجات، وأطر إدارة الحالة الشائعة (BLoC، Riverpod، Provider)، وتنقل GoRouter، وشبكات Dio، وتوليد كود Freezed، والمعمارية النظيفة."
 description: 本番環境対応のDartおよびFlutterパターンは、null安全性、不変状態、非同期構成、ウィジェットアーキテクチャ、人気のある状態管理フレームワーク（BLoC、Riverpod、Provider）、GoRouterナビゲーション、Dioネットワーキング、Freezedコード生成、クリーンアーキテクチャをカバー。
 description_zh: "生产级 Dart 与 Flutter 模式：空安全、不可变状态、异步组织、Widget 架构、状态管理（BLoC、Riverpod、Provider）、GoRouter 导航、Dio 网络请求、Freezed 代码生成与整洁架构。开发 Flutter 功能时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Structure state management with Riverpod"
   - "Review this widget for null safety"
 examples_zh:
   - "用 Riverpod 设计状态管理"
   - "检查一下这个 Widget 的空安全"
-examples_ar:
-  - "هيكل إدارة الحالة بـ Riverpod"
-  - "راجع هذه الودجة لأمان null"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

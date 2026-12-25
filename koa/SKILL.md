@@ -1,6 +1,5 @@
 ---
 name: koa
-name_ar: "إطار العمل Koa"
 description: >-
   Koa is a minimalist Node.js web framework from the team behind Express, built
   around async/await middleware and a single context object. Use when a user
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - node
   - web-framework
@@ -24,15 +22,11 @@ examples:
   - Use koa for this task
   - Help me apply koa to my current project
 name_zh: "Koa Web 框架"
-description_ar: "Koa إطار ويب مبسّط لـ Node.js من الفريق الذي يقف خلف Express، مبني حول برامج وسيطة (middleware) بنمط async/await وكائن سياق (context) واحد. استخدمه عندما يطلب المستخدم بناء REST API أو خدمة ويب باستخدام Koa، أو إضافة التوجيه أو تحليل الجسم (body parsing) أو CORS أو معالجة الأخطاء إلى تطبيق Koa، أو كتابة برامج وسيطة مخصصة، أو الترحيل من Express أو من Koa 2 إلى Koa 3."
 description_zh: >-
   基于 async/await 中间件和单一上下文对象的极简 Node.js Web 框架，可用于构建 REST API、编写自定义中间件，以及从 Express 或 Koa 2 迁移到 Koa 3。
 examples_zh:
   - "用 Koa 写个 REST API，加上路由、请求体解析、CORS 和统一错误处理"
   - "把这段 Express 处理函数迁移成 Koa 3 中间件"
-examples_ar:
-  - "استخدم إطار العمل Koa لهذه المهمة"
-  - "ساعدني في تطبيق إطار العمل Koa على مشروعي الحالي"
 ---
 
 # Koa — Next-Generation Node.js Web Framework

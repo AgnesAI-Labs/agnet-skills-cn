@@ -1,6 +1,5 @@
 ---
 name: "sosp-supplementary"
-name_ar: "الملاحق في SOSP"
 description: >-
   Use when deciding what belongs in a SOSP supplementary document versus the 12-page paper, packaging proofs, extended analyses, and methodological detail as a separate anonymized upload, and keeping review-critical evidence out of material reviewers are not obligated to read.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - sosp
   - supplementary
@@ -17,14 +15,10 @@ examples:
   - Use sosp supplementary for this task
   - Help me apply sosp supplementary to my current project
 name_zh: "ACM SOSP 补充材料"
-description_ar: "استخدمه عند تقرير ما ينتمي إلى المستند التكميلي في SOSP مقابل الورقة ذات 12 صفحة، وتجهيز البراهين والتحليلات الموسّعة والتفاصيل المنهجية كرفع منفصل مجهول الهوية، وإبقاء الأدلة الحاسمة للمراجعة خارج المواد غير الملزم المحكّمون بقراءتها."
 description_zh: "决定 SOSP 论文哪些内容放入补充文档而非 12 页正文：把证明、扩展分析和实验方法细节打包成单独匿名上传，同时确保影响录用决策的证据不被放进审稿人无义务阅读的材料里。"
 examples_zh:
   - "SOSP 论文的完整证明该放正文还是补充文档"
   - "帮我按 SOSP 规则把补充材料改匿名并检查是否藏了关键证据"
-examples_ar:
-  - "استخدم الملاحق في SOSP لهذه المهمة"
-  - "ساعدني في تطبيق الملاحق في SOSP على مشروعي الحالي"
 ---
 
 # SOSP Supplementary Material

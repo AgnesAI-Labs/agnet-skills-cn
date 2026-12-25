@@ -1,6 +1,5 @@
 ---
 name: serverless-debugger
-name_ar: "مصحّح الدوال عديمة الخادم"
 description: >-
   Debug and optimize serverless functions (AWS Lambda, Vercel Functions,
   Cloudflare Workers). Use when someone asks to "debug Lambda", "trace
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - serverless
   - lambda
@@ -24,15 +22,11 @@ examples:
   - Use serverless debugger for this task
   - Help me apply serverless debugger to my current project
 name_zh: "Serverless 函数调试"
-description_ar: "تصحيح وتحسين الدوال عديمة الخادم (AWS Lambda وVercel Functions وCloudflare Workers). استخدمه عندما يُطلب «debug Lambda» أو «trace serverless request» أو «fix cold starts» أو «analyze CloudWatch logs» أو «optimize Lambda performance» أو «reduce init duration» أو «troubleshoot function timeout». يربط السجلات عبر الاستدعاءات ويولّد الإصلاحات."
 description_zh: >-
   调试并优化 AWS Lambda、Vercel Functions 和 Cloudflare Workers 等无服务器函数，关联跨调用的日志追踪请求、定位冷启动和超时根因，并生成优化配置。
 examples_zh:
   - "分析 CloudWatch 日志，追查这个 Lambda 请求为什么超时"
   - "这个函数冷启动太慢，帮我定位初始化瓶颈并优化配置"
-examples_ar:
-  - "استخدم مصحّح الدوال عديمة الخادم لهذه المهمة"
-  - "ساعدني في تطبيق مصحّح الدوال عديمة الخادم على مشروعي الحالي"
 ---
 
 # Serverless Debugger

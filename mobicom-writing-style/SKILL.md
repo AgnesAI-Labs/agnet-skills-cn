@@ -1,6 +1,5 @@
 ---
 name: "mobicom-writing-style"
-name_ar: "أسلوب كتابة MobiCom"
 description: >-
   Use when drafting or revising a MobiCom paper for house style — putting the wireless/mobile mechanism and its operating regime on the first page, pairing every claim with over-the-air measurement, replacing superlatives with percentiles and intervals, and fitting the argument into the double-column 12-page body.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - mobicom
   - style
@@ -17,14 +15,10 @@ examples:
   - Use mobicom writing style for this task
   - Help me apply mobicom writing style to my current project
 name_zh: "MobiCom 写作规范"
-description_ar: "استخدمه عند صياغة أو مراجعة ورقة MobiCom لأسلوب المؤتمر — وضع آلية اللاسلكي/التنقل ونظام تشغيلها في الصفحة الأولى، وربط كل ادعاء بقياس عبر الهواء، واستبدال الصفات المطلقة بنسب مئوية وفترات ثقة، ووضع الحجة في المتن ذي الـ12 صفحة بعمودين."
 description_zh: "按 MobiCom 体例撰写或修改论文：第一页就摆出无线/移动机制和适用工况，每个结论都配空口实测，用分位数和区间代替最高级形容词，并把论证压缩进双栏 12 页正文。"
 examples_zh:
   - "审稿人说我们的 MobiCom 稿件只有最高级形容词没有实测，帮我改写评估表述"
   - "帮我把这篇 MobiCom 论文的第一页改成从无线痛点到机制和实测证据的写法"
-examples_ar:
-  - "استخدم أسلوب كتابة MobiCom لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب كتابة MobiCom على مشروعي الحالي"
 ---
 
 # MobiCom Writing Style

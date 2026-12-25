@@ -1,6 +1,5 @@
 ---
 name: tensorflow
-name_ar: "TensorFlow"
 description: >-
   TensorFlow is Google's open-source machine learning framework for building,
   training and deploying neural networks with Keras 3. Use when a user asks to
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - tensorflow
   - keras
@@ -24,15 +22,11 @@ examples:
   - Use tensorflow for this task
   - Help me apply tensorflow to my current project
 name_zh: "TensorFlow 深度学习"
-description_ar: "TensorFlow إطار تعلم آلة مفتوح المصدر من Google لبناء الشبكات العصبية وتدريبها ونشرها مع Keras 3. استخدمه عندما يطلب المستخدم تدريب نموذج بـ Keras، أو كتابة حلقة تدريب مخصصة، أو تثبيت TensorFlow بدعم GPU، أو تصدير SavedModel لـ TensorFlow Serving، أو تحويل نموذج إلى TFLite لأجهزة الجوال والأطراف."
 description_zh: >-
   TensorFlow 是 Google 的开源机器学习框架，基于 Keras 3 构建、训练和部署神经网络，支持自定义训练循环、导出 SavedModel 用于 TensorFlow Serving，以及转换为 TFLite 部署到移动端和边缘设备。
 examples_zh:
   - "帮我用 Keras 写一个 MNIST 分类器并保存验证集上最好的 checkpoint"
   - "把这个模型导出为 TFLite 并部署到安卓手机上"
-examples_ar:
-  - "استخدم TensorFlow لهذه المهمة"
-  - "ساعدني في تطبيق TensorFlow على مشروعي الحالي"
 ---
 
 # TensorFlow — Deep Learning Framework

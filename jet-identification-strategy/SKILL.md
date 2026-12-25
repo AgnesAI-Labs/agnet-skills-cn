@@ -1,6 +1,5 @@
 ---
 name: "jet-identification-strategy"
-name_ar: "استراتيجية التحديد — JET"
 description: >-
   Use when hardening the assumptions, results, and proof architecture of a Journal of Economic Theory (JET) paper — the theory analogue of an identification strategy. Make every assumption explicit and load-bearing, architect the proof so two expert referees can verify it, and defend the generality/tractability trade-off; for JET, "identification" means assumption sets and proof exposition, not a causal design.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jet
   - identification
@@ -18,14 +16,10 @@ examples:
   - Use jet identification strategy for this task
   - Help me apply jet identification strategy to my current project
 name_zh: "《Journal of Economic Theory》假设与证明架构"
-description_ar: "استخدمها عند تقوية الافتراضات والنتائج وبنية البرهان في ورقة Journal of Economic Theory (JET) — النظير النظري لاستراتيجية التحديد. اجعل كل افتراض صريحًا وحاملًا للوزن، وصمم البرهان بحيث يستطيع محكمان خبيران التحقق منه، ودافع عن مقايضة العمومية/القابلية للتناول؛ في JET تعني «التحديد» مجموعات الافتراضات وعرض البرهان، لا تصميمًا سببيًا."
 description_zh: "《Journal of Economic Theory》的「识别策略」等价物：让每条假设正式、必要且明示，把证明架构组织得能被两位专家审稿人逐步核查，并处理一般性与可处理性的权衡。"
 examples_zh:
   - "审稿人质疑某条假设是否必要，帮我梳理假设体系和证明结构"
   - "帮我把这个定理的证明整理成审稿人容易验证的分步结构"
-examples_ar:
-  - "استخدم استراتيجية التحديد — JET لهذه المهمة"
-  - "ساعدني في تطبيق استراتيجية التحديد — JET على مشروعي الحالي"
 ---
 
 # Assumptions, Results & Proof Architecture (jet-identification-strategy)

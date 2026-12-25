@@ -1,6 +1,5 @@
 ---
 name: "iros-topic-selection"
-name_ar: "اختيار موضوع IROS"
 description: >-
   Use when deciding whether a project is a strong IROS fit, routing among ICRA, RSS, CoRL, RA-L, T-RO, HRI, and CASE from IROS's seat on the fall IEEE/RSJ calendar, identifying the integrated-system contribution and its embodiment constraint, and sharpening the intelligent-robots-and-systems framing before writing begins.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - iros
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use iros topic selection for this task
   - Help me apply iros topic selection to my current project
 name_zh: "IROS 选题定位"
-description_ar: "استخدم عند تقرير ما إذا كان المشروع مناسبًا بقوة لـ IROS، والتوجيه بين ICRA وRSS وCoRL وRA-L وT-RO وHRI وCASE من موقع IROS في تقويم IEEE/RSJ الخريفي، وتحديد مساهمة النظام المتكامل وقيود تجسده، وشحذ تأطير الروبوتات الذكية والأنظمة قبل البدء بالكتابة."
 description_zh: "确认一个机器人项目值不值得投 IROS，并从 IROS 在秋季 IEEE/RSJ 会议季的位置出发，在 ICRA、RSS、CoRL、RA-L、T-RO、HRI 和 CASE 之间分流；帮助识别集成系统贡献及其具身约束，在动笔前把智能机器人与系统的框架讲清楚。"
 examples_zh:
   - "我这个带机械臂感知到控制全链路的系统项目适合投 IROS 还是 CoRL？"
   - "帮我判断论文的贡献是不是 IROS 喜欢的集成系统类型，以及具身约束怎么突出"
-examples_ar:
-  - "استخدم اختيار موضوع IROS لهذه المهمة"
-  - "ساعدني في تطبيق اختيار موضوع IROS على مشروعي الحالي"
 ---
 
 # IROS Topic Selection

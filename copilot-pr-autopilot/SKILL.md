@@ -1,23 +1,17 @@
 ---
 name: copilot-pr-autopilot
-name_ar: "الطيار الآلي لمراجعات Copilot"
 name_zh: "Copilot PR 自动闭环"
-description_ar: "ترك Copilot 14 تعليق مراجعة على طلب السحب الخاص بك — نصفها تفاهات. ساعات من إصلاح ← رد ← حل ← طلب إعادة، وكل جولة تضيف تعليقات أكثر. تشغّل هذه المهارة هندسة الحلقة: تطلق تلقائياً Copilot Code Review عبر GraphQL (بلا ذكر @copilot)، وتفرز كل خيط مفتوح (Copilot، بشر، advanced-security) بمعيار إصلاح / رفض / تصعيد، وترسل وكلاء فرعيين موازيين للإصلاح يطيعون اصطلاحات البناء/الاختبار/اللينت في المستودع، وتلتزم كل تكرار، وترد وتحل الاستناد إلى SHA المدفوع، ثم تعيد الإطلاق حتى تتم مراجعة HEAD بلا خيوط تنتظر رد الوكيل (الخيوط المتبقية المفتوحة تسليمات صريحة للبشر — رفض مصعّد، مقايضات تصميم). تدمج أنت PR نظيفاً؛ والروبوت يشغّله. عبارات التشغيل: «عالج تعليقات copilot»، «شغّل حلقة مراجعة copilot»، «أصلح طلب السحب هذا»، «كرّر على تغذية copilot الراجعة». مستقل عن المستودع، gh CLI + PowerShell. يحتاج الطيار الآلي الكامل إلى Triage/Write في المستودع؛ مؤلفو PR الخارجيون يحصلون على وضع تكرار واحد مضافاً إلى إعادة إطلاق يدوية (UI 🔄 أو دفع التزام جوهري)."
 description: "Copilot left 14 review comments on your PR — half are nits. Hours of fix → reply → resolve → re-request, and each round lands MORE comments. This skill runs loop engineering: auto-triggers Copilot Code Review via GraphQL (no @copilot mention), triages every open thread (Copilot, humans, advanced-security) with a fix / decline / escalate rubric, dispatches parallel fix sub-agents that obey the repo build/test/lint conventions, commits per iteration, replies+resolves citing the pushed SHA, then re-triggers until HEAD is reviewed with zero threads awaiting the agent's reply (remaining open threads are explicit hand-offs to the human — escalated declines, design tradeoffs). You merge a clean PR; the bot runs it. Trigger phrases: \"address copilot comments\", \"run a copilot review loop\", \"fix this PR\", \"iterate on copilot feedback\". Repo-agnostic, gh CLI + PowerShell. Full autopilot needs repo Triage/Write; external PR authors get single-iteration mode plus manual re-trigger (UI 🔄 or substantive-commit push)."
 description_zh: "自动驱动 PR 上的 Copilot 代码评审循环：经 GraphQL 自动触发评审、按修复/拒绝/升级的量规分诊每条线程、并行派发修复子代理、按迭代提交并回复+关闭线程，直到代理回复清零。想让 PR 干净合入时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 examples:
   - "Drive Copilot review threads to zero"
   - "Auto-fix the review comments on my PR"
 examples_zh:
   - "把 Copilot 的评审意见处理到清零"
   - "自动修复我 PR 上的评审意见"
-examples_ar:
-  - "قلّل خيوط مراجعة Copilot إلى الصفر"
-  - "أصلح تلقائياً تعليقات المراجعة على طلب السحب الخاص بي"
 author: GitHub
 version: 1.0.0
 tags:

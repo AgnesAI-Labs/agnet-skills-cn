@@ -1,6 +1,5 @@
 ---
 name: ecc
-name_ar: "Everything Claude Code"
 description: >-
   ECC (Everything Claude Code) is an open-source toolkit that adds agents,
   skills, slash commands, rules, hooks and a shared memory vault to coding
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 tags:
   - claude-code
   - agent-harness
@@ -25,15 +23,11 @@ examples:
   - Use ecc for this task
   - Help me apply ecc to my current project
 name_zh: "Everything Claude Code 工具包"
-description_ar: "ECC (Everything Claude Code) مجموعة أدوات مفتوحة المصدر تضيف وكلاء ومهارات وأوامر مائلة وقواعد وخطافات وخزنة ذاكرة مشتركة إلى وكلاء البرمجة مثل Claude Code وCodex. استخدمها عندما يطلب المستخدم «install ECC» أو «set up ecc-universal» أو «add a planning, TDD and code-review workflow to Claude Code» أو «share memory between Claude and Codex» أو «scan my agent config with AgentShield» أو «uninstall or repair ECC»."
 description_zh: >-
   ECC 是开源编码智能体工具包，为 Claude Code 和 Codex 增加智能体、技能、斜杠命令、规则、钩子和共享记忆库，并提供配置扫描与修复。
 examples_zh:
   - "帮我给 Claude Code 安装 ECC，加上规划、TDD 和代码评审工作流"
   - "在 Claude 和 Codex 之间共享记忆，把当前任务交接给另一个智能体"
-examples_ar:
-  - "استخدم Everything Claude Code لهذه المهمة"
-  - "ساعدني في تطبيق Everything Claude Code على مشروعي الحالي"
 ---
 
 # ECC — a workflow toolkit for coding agents

@@ -1,6 +1,5 @@
 ---
 name: hyperframes-ad-director
-name_ar: "مخرج إعلانات HyperFrames"
 description: >-
   Turn a marketing brief or product offer into a finished short-form video ad
   built in HyperFrames — hook, script, shot-by-shot storyboard, scene-by-scene
@@ -13,7 +12,6 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - hyperframes
   - ad
@@ -22,15 +20,11 @@ examples:
   - Use hyperframes ad director for this task
   - Help me apply hyperframes ad director to my current project
 name_zh: "HyperFrames 广告片导演"
-description_ar: "حوّل موجزًا تسويقيًا أو عرض منتج إلى إعلان فيديو قصير جاهز مبني في HyperFrames — خطاف ونص وقصة مصوّرة لقطة بلقطة وتكوين HTML مشهدًا بمشهد وترجمات وتعليق صوتي. يُخرج لقطات للمنصات (عمودي 9:16 ومربع و16:9). استخدمه عندما تحتاج إعلان إطلاق أو ترويج منتج أو فيديو اجتماعي أو مفهومًا إبداعيًا مدفوعًا جاهزًا للتصيير."
 description_zh: >-
   把营销简报或产品卖点变成完整的 HyperFrames 短视频广告，涵盖吸睛开场、脚本、逐镜头分镜、HTML 场景编排、字幕与配音，并输出竖版 9:16、方形和 16:9 等平台版本。
 examples_zh:
   - "给这款新上线的记账 App 做一支 30 秒竖版投放广告，包含脚本、分镜和配音"
   - "按这份产品发布简报生成竖版和横版两套 HyperFrames 广告片"
-examples_ar:
-  - "استخدم مخرج إعلانات HyperFrames لهذه المهمة"
-  - "ساعدني في تطبيق مخرج إعلانات HyperFrames على مشروعي الحالي"
 ---
 
 # HyperFrames Ad Director

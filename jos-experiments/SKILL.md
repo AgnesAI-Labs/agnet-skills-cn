@@ -1,6 +1,5 @@
 ---
 name: "jos-experiments"
-name_ar: "تصميم التجارب والتقييم في JOS"
 description: >-
   当你要为投向《软件学报》(Journal of Software, JOS) 的稿件设计或打磨实验与评测时使用。覆盖研究问题 (RQ) 契约、真实系统与数据集的选取、可信基线、评价指标与统计显著性/效应量、消融与抗污染的大模型评测、挖掘类研究的出处锁定、以及威胁有效性 (threats to validity) 的分类论证，帮助你把证据与论点对齐，达到《软件学报》(Journal of Software) 软件学科同行评审对实证严谨性的要求。
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jos
   - experiments
@@ -17,14 +15,10 @@ examples:
   - Use jos experiments for this task
   - Help me apply jos experiments to my current project
 name_zh: "《软件学报》实验设计"
-description_ar: "استخدم هذه المهارة عند تصميم أو صقل التجارب والتقييم لمخطوطة مقدّمة إلى مجلة البرمجيات (Journal of Software، JOS). تغطي عقد سؤال البحث (RQ)، واختيار الأنظمة ومجموعات البيانات الحقيقية، وخطوط الأساس الموثوقة، ومقاييس التقييم والدلالة الإحصائية/حجم الأثر، والتجارب الإبطالية وتقييم النماذج اللغوية الكبيرة المقاوم للتلوث، وتثبيت المصدر في أبحاث التعدين، وتصنيف مهددات الصلاحية (threats to validity)؛ لمواءمة الأدلة مع الحجج بما يلبي صرامة المراجعة في علوم البرمجيات."
 description_zh: "设计或打磨《软件学报》稿件的实验与评测：明确研究问题契约、选真实系统与数据集、设可信基线和指标、报告统计显著性与效应量、做消融与大模型评测防污染，并论证威胁有效性，让证据与论点相称。"
 examples_zh:
   - "审稿人说我的《软件学报》实验基线不够强，帮我重选基线并补消融和显著性检验"
   - "帮我为这篇软件工程论文写研究问题、数据集和 threats to validity 一节"
-examples_ar:
-  - "استخدم تصميم التجارب والتقييم في JOS لهذه المهمة"
-  - "ساعدني في تطبيق تصميم التجارب والتقييم في JOS على مشروعي الحالي"
 ---
 
 # 《软件学报》实验设计与呈现 (Journal of Software Experiments)

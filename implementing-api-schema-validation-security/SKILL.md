@@ -1,6 +1,5 @@
 ---
 name: "implementing-api-schema-validation-security"
-name_ar: "التحقق من مخطط API"
 description: >-
   Implements API schema validation using OpenAPI Specification and JSON Schema documents, enforced both at the API gateway (runtime) and during development (shift-left), to lock down request/response contracts and reject unknown properties. Use when preventing injection attacks (SQLi, XSS, XXE), blocking mass assignment, or stopping data leakage through unvalidated API responses.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - api
   - schema
@@ -19,14 +17,10 @@ examples:
   - Use implementing api schema validation security for this task
   - Help me apply implementing api schema validation security to my current project
 name_zh: "API 模式校验安全实施"
-description_ar: "ينفذ التحقق من مخطط API باستخدام OpenAPI Specification ومستندات JSON Schema، مفروضًا في بوابة API (وقت التشغيل) وأثناء التطوير (الإزاحة لليسار)، لإحكام عقود الطلب/الاستجابة ورفض الخصائص غير المعروفة. استخدمه عند منع هجمات الحقن (SQLi وXSS وXXE)، أو حجب التعيين الجماعي، أو إيقاف تسرب البيانات عبر استجابات API غير المتحقق منها."
 description_zh: "基于 OpenAPI Specification 与 JSON Schema 在 API 网关运行时和开发阶段（左移）实施请求/响应模式校验，锁定接口契约并拒绝未知字段，防范 SQLi、XSS、XXE 注入，阻断批量赋值与响应数据泄露。"
 examples_zh:
   - "把这份 OpenAPI 定义接到 API 网关，对请求和响应做 schema 校验并拒绝多余字段"
   - "在 CI 里加一道 JSON Schema 校验，防止接口接受未定义属性导致批量赋值"
-examples_ar:
-  - "استخدم التحقق من مخطط API لهذه المهمة"
-  - "ساعدني في تطبيق التحقق من مخطط API على مشروعي الحالي"
 ---
 
 # Implementing API Schema Validation Security

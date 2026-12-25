@@ -1,6 +1,5 @@
 ---
 name: job-post-writer
-name_ar: "كاتب إعلانات الوظائف"
 description: >-
   Write job posts that make the right person apply -- real role clarity, honest
   selling points, salary range handling, and requirements pruned to what
@@ -13,7 +12,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - job
   - post
@@ -22,15 +20,11 @@ examples:
   - Use job post writer for this task
   - Help me apply job post writer to my current project
 name_zh: "招聘启事撰写"
-description_ar: "اكتب إعلانات وظائف تجعل الشخص المناسب يتقدم — وضوح حقيقي للدور، ونقاط بيع صادقة، والتعامل مع نطاق الراتب، وتقليم المتطلبات إلى ما يتنبأ فعليًا بالنجاح. تخسر الشركات الصغيرة مرشحين رائعين بسبب إعلانات سيئة قبل المقابلة بوقت طويل. تغذّي لاحقًا cowork-hiring-screener وhiring-scorecard."
 description_zh: >-
   撰写能吸引合适候选人的招聘启事，讲清岗位真实工作内容、薪酬范围，并精简真正影响胜任力的要求。
 examples_zh:
   - "帮我给这个咖啡店店长岗位写一份诚实的招聘启事，要写明薪资范围"
   - "优化我们现有的招聘帖，去掉那些会把好候选人筛掉的要求"
-examples_ar:
-  - "استخدم كاتب إعلانات الوظائف لهذه المهمة"
-  - "ساعدني في تطبيق كاتب إعلانات الوظائف على مشروعي الحالي"
 ---
 
 # Job Post Writer

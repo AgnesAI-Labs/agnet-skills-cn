@@ -1,6 +1,5 @@
 ---
 name: "issta-experiments"
-name_ar: "تجارب ISSTA"
 description: >-
   Use when designing or auditing ISSTA experiments, covering real subject programs and benchmarks like Defects4J, fair tool-baseline configuration, bug-finding and coverage metrics, non-parametric comparison with effect sizes, equal-budget protocols, repeated runs, and matching evidence to the claim being made.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - issta
   - experiments
@@ -17,14 +15,10 @@ examples:
   - Use issta experiments for this task
   - Help me apply issta experiments to my current project
 name_zh: "ISSTA 实验设计"
-description_ar: "يُستخدم عند تصميم أو تدقيق تجارب ISSTA، بما يغطي البرامج الحقيقية الخاضعة للاختبار والمعايير مثل Defects4J، وضبط الأدوات وخطوط الأساس بعدالة، ومقاييس اكتشاف العيوب والتغطية، والمقارنة غير المعلمية بأحجام الأثر، وبروتوكولات الميزانية المتساوية، والتشغيلات المتكررة، ومطابقة الأدلة للادعاء المقدّم."
 description_zh: "设计或审查 ISSTA 实验：选取 Defects4J 等真实被测程序与基准，公平配置工具和基线，明确缺陷发现与覆盖率指标，采用带效应量的非参数比较和等预算协议，重复运行并让证据严格对应论文主张。"
 examples_zh:
   - "帮我给 ISSTA 的缺陷检测实验选基准并设计等预算的基线对比"
   - "审稿人质疑我们的覆盖率提升只跑了 5 个程序，帮我补统计检验和重复实验方案"
-examples_ar:
-  - "استخدم تجارب ISSTA لهذه المهمة"
-  - "ساعدني في تطبيق تجارب ISSTA على مشروعي الحالي"
 ---
 
 # ISSTA Experiments

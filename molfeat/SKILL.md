@@ -1,6 +1,5 @@
 ---
 name: molfeat
-name_ar: "Molfeat"
 description: >-
   Featurizes small molecules with Molfeat for QSAR/QSPR, chemical similarity,
   virtual screening, and molecular ML. Covers ECFP/MACCS fingerprints, RDKit
@@ -12,22 +11,17 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - molfeat
 examples:
   - Use molfeat for this task
   - Help me apply molfeat to my current project
 name_zh: "Molfeat 分子特征化"
-description_ar: "يميّز سمات الجزيئات الصغيرة بـ Molfeat لـ QSAR/QSPR والتشابه الكيميائي والفرز الافتراضي وتعلّم الآلة الجزيئي. يغطي بصمات ECFP/MACCS وواصفات RDKit ومجسمات الدوائية والتضمينات المدرّبة مسبقًا واستمرار التهيئة ومحاذاة الجزيء إلى التسمية."
 description_zh: >-
   用 Molfeat 将 SMILES 或 RDKit 小分子转换为指纹、描述符、药效团或预训练嵌入，服务于 QSAR/QSPR、化学相似性、虚拟筛选和分子机器学习，涵盖 ECFP、MACCS、RDKit 描述符与配置持久化。
 examples_zh:
   - "用 Molfeat 把这批 SMILES 转成 ECFP 指纹和 RDKit 描述符，做 QSAR 建模"
   - "对比几种分子表示在同一组活性数据上的表现，保存配置方便复现"
-examples_ar:
-  - "استخدم Molfeat لهذه المهمة"
-  - "ساعدني في تطبيق Molfeat على مشروعي الحالي"
 ---
 
 # Molfeat — Small-molecule featurization

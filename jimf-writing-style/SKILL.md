@@ -1,6 +1,5 @@
 ---
 name: "jimf-writing-style"
-name_ar: "أسلوب الكتابة — JIMF"
 description: >-
   Use when the prose, intro, abstract, or Highlights of a Journal of International Money and Finance (JIMF) manuscript do not land for an international-finance audience. Sharpens the writing and front matter; it does not change the result or the design.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jimf
   - style
@@ -17,14 +15,10 @@ examples:
   - Use jimf writing style for this task
   - Help me apply jimf writing style to my current project
 name_zh: "《Journal of International Money and Finance》写作规范"
-description_ar: "استخدمها عندما لا يصل النص أو المقدمة أو الملخص أو Highlights في مخطوطة Journal of International Money and Finance (JIMF) إلى جمهور التمويل الدولي. تصقل الكتابة والمقدمات؛ ولا تغيّر النتيجة أو التصميم."
 description_zh: "让 JIMF 稿件的摘要、引言、Highlights 和正文面向国际金融读者：直截了当的实证与政策导向，尽早给出核心数字和机制，区别于理论期刊或公司金融文风。"
 examples_zh:
   - "帮我把 JIMF 引言重写成先抛国际问题和核心数字的结构"
   - "我的摘要超过 250 词且太虚，帮我压缩并补上 Highlights 和关键词"
-examples_ar:
-  - "استخدم أسلوب الكتابة — JIMF لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب الكتابة — JIMF على مشروعي الحالي"
 ---
 
 # Writing Style (jimf-writing-style)

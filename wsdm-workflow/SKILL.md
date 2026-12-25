@@ -1,6 +1,5 @@
 ---
 name: "wsdm-workflow"
-name_ar: "سير عمل WSDM"
 description: >-
   Use when planning the calendar for a WSDM submission - the single annual cycle from August abstract and paper deadlines through October notification to the February conference, backward milestone planning, the September short-paper fallback, alternate entrances (demos, WSDM Cup, doctoral consortium), and coordination with sibling-venue deadlines.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - wsdm
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use wsdm workflow for this task
   - Help me apply wsdm workflow to my current project
 name_zh: "WSDM 项目流程"
-description_ar: "يُستخدم عند التخطيط للتقويم الزمني لتقديم WSDM — الدورة السنوية الواحدة من مواعيد ملخص وأوراق أغسطس عبر إشعارات أكتوبر إلى مؤتمر فبراير، وتخطيط المعالم بشكل عكسي، والبديل الاحتياطي للأوراق القصيرة في سبتمبر، والمداخل البديلة (العروض، WSDM Cup، دكتوراه الكونسورتيوم)، والتنسيق مع مواعيد المؤتمرات الشقيقة."
 description_zh: "围绕 WSDM 一年一次八月截止、次年二月开会的节奏倒排投稿日历：九月短文后备、demo、WSDM Cup 和博士论坛等入口，以及与兄弟会议截止日期的协调。"
 examples_zh:
   - "帮我按 WSDM 八月截止倒排明年的投稿时间线"
   - "错过了今年 WSDM 的截止，短文或 demo 还有哪些入口可以试"
-examples_ar:
-  - "استخدم سير عمل WSDM لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل WSDM على مشروعي الحالي"
 ---
 
 # WSDM Workflow

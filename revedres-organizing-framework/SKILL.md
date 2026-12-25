@@ -1,6 +1,5 @@
 ---
 name: "revedres-organizing-framework"
-name_ar: "RER — الإطار التنظيمي"
 description: >-
   Use when turning a screened, coded corpus into an analytic spine that advances theory or policy for a Review of Educational Research (RER) manuscript. Builds the conceptual contribution beyond a tally; it does not run the search (revedres-literature-synthesis) or appraise robustness/risk-of-bias (revedres-comprehensiveness-and-balance).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - revedres
   - organizing
@@ -18,14 +16,10 @@ examples:
   - Use revedres organizing framework for this task
   - Help me apply revedres organizing framework to my current project
 name_zh: "《Review of Educational Research》组织框架"
-description_ar: "يُستخدم عند تحويل مجموعة مرمزة ومفحوصة إلى عمود فقري تحليلي يدفع النظرية أو السياسة لمخطوطة Review of Educational Research (RER). يبني المساهمة المفاهيمية بما يتجاوز الإحصاء؛ ولا يجري البحث (revedres-literature-synthesis) ولا يقيّم المتانة/خطر التحيز (revedres-comprehensiveness-and-balance)."
 description_zh: "把已筛选编码的《Review of Educational Research》（RER）语料提炼成推进理论或政策的分析主线，避免写成逐篇罗列的文献目录，并搭起全文章节架构。"
 examples_zh:
   - "我的 RER 综述写得像逐篇摘要，帮我搭一个整合性的组织框架"
   - "这些编码后的研究该怎么归拢成一个有理论推进的框架？"
-examples_ar:
-  - "استخدم RER — الإطار التنظيمي لهذه المهمة"
-  - "ساعدني في تطبيق RER — الإطار التنظيمي على مشروعي الحالي"
 ---
 
 # Organizing Framework (revedres-organizing-framework)

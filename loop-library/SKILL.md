@@ -1,6 +1,5 @@
 ---
 name: loop-library
-name_ar: "مكتبة حلقات الوكلاء"
 description: >-
   Discover, find, compare, audit, repair, adapt, and design repeatable AI-agent
   loops with explicit triggers, actions, verification, stopping conditions,
@@ -16,7 +15,6 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - loop
   - library
@@ -24,15 +22,11 @@ examples:
   - Use loop library for this task
   - Help me apply loop library to my current project
 name_zh: "智能体循环库"
-description_ar: "اكتشف حلقات وكلاء AI القابلة للتكرار وقارنها ودقّقها وأصلحها وكيّفها وصمّمها بمشغلات وإجراءات وتحقق وشروط توقف وضوابط وحواجز أمان وتسليمات واضحة. استخدمه عندما يطلب المستخدم تحليل مستودع بحثًا عن حلقات محتملة، أو التنقيب في تاريخ محادثات البرمجة عن عمل أُنجز أكثر من مرة، أو تحويل العمل الهندسي المتكرر إلى حلقة، أو العثور على حلقة منشورة أو التوصية بها، أو إنشاء سير عمل وكيل متكرر وإيقاع أتمتة، أو تحويل نتيجة إلى حلقة محدودة جاهزة للنسخ، أو مراجعة حلقة قائمة بحثًا عن فحوصات ضعيفة أو صلاحيات غير آمنة أو تكرار غير محدود أو حالة قديمة أو سلوك توقف غير واضح."
 description_zh: >-
   发现、查找、审计和设计可重复的 AI 智能体循环，明确触发条件、动作、验证、停止条件和防护措施，把重复工程工作转成有界自动化。
 examples_zh:
   - "翻一下这个仓库的代码，看看哪些重复工作可以做成智能体循环"
   - "审计我现有的自动循环，检查停止条件是否可靠"
-examples_ar:
-  - "استخدم مكتبة حلقات الوكلاء لهذه المهمة"
-  - "ساعدني في تطبيق مكتبة حلقات الوكلاء على مشروعي الحالي"
 ---
 
 # Loop Library

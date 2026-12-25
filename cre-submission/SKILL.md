@@ -1,6 +1,5 @@
 ---
 name: "cre-submission"
-name_ar: "تقديم CRE"
 description: >-
   Use when running the final pre-submission preflight for 《中国农村经济》 — format, word count, double-blind, references, anti-plagiarism, author info, and supplementary files. 本技能服务于《中国农村经济》(China Rural Economy, CRE)。
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cre
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use cre submission for this task
   - Help me apply cre submission to my current project
 name_zh: "《中国农村经济》投稿检查"
-description_ar: "استخدمه عند تشغيل الفحص النهائي قبل التقديم لـ 《中国农村经济》 — التنسيق، وعدد الكلمات، والتعمية المزدوجة، والمراجع، ومكافحة الانتحال، ومعلومات المؤلف، والملفات التكميلية. هذه المهارة تخدم 《中国农村经济》(China Rural Economy, CRE)."
 description_zh: "向《中国农村经济》投稿前做最终预检：稿件格式、字数与摘要、双盲、参考文献、查重、作者信息与补充文件，并提醒到官网核对当年字数、图表数等易变要求。"
 examples_zh:
   - "明天要投《中国农村经济》，帮我做一遍投稿前检查"
   - "帮我核对这篇三农稿件的双盲匿名、字数和图表格式"
-examples_ar:
-  - "استخدم تقديم CRE لهذه المهمة"
-  - "ساعدني في تطبيق تقديم CRE على مشروعي الحالي"
 ---
 
 # 投稿前 Preflight（cre-submission）

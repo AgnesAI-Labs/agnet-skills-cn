@@ -28,8 +28,6 @@
 | `name_zh` | 是 | 中文显示名，写进 `displayNameZh` |
 | `description` | 是 | 英文描述 |
 | `description_zh` | 是 | 中文描述 |
-| `name_ar` | 否 | 阿拉伯语显示名，写进 `plugin.json` 的 `name_ar`（最多 80 个码位） |
-| `description_ar` | 否 | 阿拉伯语描述，写进 `plugin.json` 的 `description_ar`（最多 1200 个码位） |
 | `version` | 是 | 版本号，只能包含字母、数字和 `. + -`，会进产物文件名 |
 | `category` | 是 | 分类，写进 `plugin.json` 的 `category` |
 | `tags` | 是 | 非空字符串列表，不能为空数组 |
@@ -58,7 +56,7 @@ plugin.json
 skills/<技能目录名>/SKILL.md 及其原有附属文件
 ```
 
-`plugin.json` 由构建生成，字段为 `name`、`version`、`displayName`、`displayNameZh`、`description`、`descriptionZh`、`category`、`tags`，声明了阿语字段时再加 `name_ar`、`description_ar`，声明了连接器时再加 `mcpServers`。技能走默认的 `skills/` 路径，所以不写 `skills` 字段。包内不生成 `.expert-suite-entry/`，后端安装时自己生成路由技能。
+`plugin.json` 由构建生成，字段为 `name`、`version`、`displayName`、`displayNameZh`、`description`、`descriptionZh`、`category`、`tags`，声明了连接器时再加 `mcpServers`。技能走默认的 `skills/` 路径，所以不写 `skills` 字段。包内不生成 `.expert-suite-entry/`，后端安装时自己生成路由技能。
 
 ## 打包限制
 

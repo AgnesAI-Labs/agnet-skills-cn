@@ -1,6 +1,5 @@
 ---
 name: "jfe-topic-selection"
-name_ar: "اختيار الموضوع — JFE"
 description: >-
   Use when scoping or framing a topic for a Journal of Financial Economics (JFE) manuscript and you need to test fit and contribution before investing in data work. Pressure-tests the question and contribution; it does not write the literature review or design the empirics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jfe
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use jfe topic selection for this task
   - Help me apply jfe topic selection to my current project
 name_zh: "《Journal of Financial Economics》选题定位"
-description_ar: "استخدمها عند تحديد نطاق أو تأطير موضوع لمخطوطة Journal of Financial Economics (JFE) والحاجة إلى اختبار الملاءمة والمساهمة قبل استثمار عمل البيانات. تختبر السؤال والمساهمة؛ ولا تكتب مراجعة الأدبيات ولا تصمم التجريبيات."
 description_zh: "在投入数据工作前审视《Journal of Financial Economics》（JFE）选题的契合度与贡献：判断问题是否够硬核、能否一句话说清相对已有金融学论文的新意，以及该投 JFE、JF 还是 RFS。"
 examples_zh:
   - "手上有数据但还没想清楚经济问题，怎么判断这个题目配不配 JFE？"
   - "帮我用一句话说清这篇文章相对现有金融学文献新在哪"
-examples_ar:
-  - "استخدم اختيار الموضوع — JFE لهذه المهمة"
-  - "ساعدني في تطبيق اختيار الموضوع — JFE على مشروعي الحالي"
 ---
 
 # Topic Selection & Fit (jfe-topic-selection)

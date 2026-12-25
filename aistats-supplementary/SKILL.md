@@ -1,6 +1,5 @@
 ---
 name: "aistats-supplementary"
-name_ar: "المواد التكميلية AISTATS"
 description: >-
   Use when preparing AISTATS supplementary material, appendices, proof details, code/data archives, simulation scripts, additional tables, and anonymized artifacts under deadline, size, anonymity, and reviewer-discretion constraints, including how to split a theory-plus-experiments paper between body and supplement.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - aistats
   - supplementary
@@ -17,14 +15,10 @@ examples:
   - Use aistats supplementary for this task
   - Help me apply aistats supplementary to my current project
 name_zh: "AISTATS 补充材料"
-description_ar: "يُستخدم عند إعداد المواد التكميلية لـ AISTATS والملاحق وتفاصيل البراهين وأرشيفات الشيفرة/البيانات وسكربتات المحاكاة والجداول الإضافية والمخرجات المجهولة ضمن قيود الموعد والحجم وإخفاء الهوية وتقدير المحكمين، بما في ذلك كيفية تقسيم ورقة نظرية+تجارب بين المتن والملحق."
 description_zh: "在截止时间、大小、匿名和审稿人酌情查阅的约束下准备 AISTATS 补充材料：定理证明、推导、额外消融、仿真细节、数据说明与匿名代码归档，并合理安排理论与实验论文在正文和补充之间的分配。"
 examples_zh:
   - "帮我把 AISTATS 的完整定理证明和额外实验整理成匿名补充附录"
   - "补充材料的截止时间和大小限制是什么？代码该怎么单独打包上传？"
-examples_ar:
-  - "استخدم المواد التكميلية AISTATS لهذه المهمة"
-  - "ساعدني في تطبيق المواد التكميلية AISTATS على مشروعي الحالي"
 ---
 
 # AISTATS Supplementary

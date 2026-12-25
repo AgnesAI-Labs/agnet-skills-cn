@@ -1,6 +1,5 @@
 ---
 name: "journal-of-human-resources"
-name_ar: "دليل التقديم إلى مجلة الموارد البشرية (JHR)"
 description: >-
   Use when targeting Journal of Human Resources (JHR) or deciding whether an applied-microeconomics manuscript on labor, education, health, or welfare fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - human
@@ -18,14 +16,10 @@ examples:
   - Use journal of human resources for this task
   - Help me apply journal of human resources to my current project
 name_zh: "《Journal of Human Resources》期刊匹配"
-description_ar: "استخدم هذه المهارة عند استهداف مجلة الموارد البشرية (JHR) أو عند تحديد ما إذا كانت مخطوطة في الاقتصاد الجزئي التطبيقي حول العمل أو التعليم أو الصحة أو الرفاه تناسب هذه المجلة. تضمّن ملاءمة المجلة، وصياغة الإطار، ومعيار المنهج والأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، ومبادئ الرفض المكتبي."
 description_zh: "判断劳动、教育、健康、福利等应用微观经济稿件是否适合 Journal of Human Resources，该刊偏重微观数据与可信的政策相关识别，帮助梳理问题价值、因果设计、写作风格与投稿前需要完成的核查。"
 examples_zh:
   - "这篇教育干预对就业影响的稿子能投 Journal of Human Resources 吗？"
   - "按 JHR 的微观数据识别标准审视我的研究设计"
-examples_ar:
-  - "استخدم دليل التقديم إلى مجلة الموارد البشرية (JHR) لهذه المهمة"
-  - "ساعدني في تطبيق دليل التقديم إلى مجلة الموارد البشرية (JHR) على مشروعي الحالي"
 ---
 
 # Journal of Human Resources (journal-of-human-resources)

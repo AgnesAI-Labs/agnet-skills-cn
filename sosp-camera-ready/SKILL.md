@@ -1,6 +1,5 @@
 ---
 name: "sosp-camera-ready"
-name_ar: "النسخة النهائية لـ SOSP"
 description: >-
   Use when preparing a SOSP camera-ready after acceptance, working with an assigned shepherd toward the final deadline, expanding from the 12-page submission to the 13-page final limit (14 with shepherd approval), de-anonymizing safely, adding artifact badges, and meeting ACM proceedings requirements.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - sosp
   - camera
@@ -18,14 +16,10 @@ examples:
   - Use sosp camera ready for this task
   - Help me apply sosp camera ready to my current project
 name_zh: "ACM SOSP 最终版准备"
-description_ar: "استخدمه عند تجهيز نسخة SOSP النهائية بعد القبول، والعمل مع shepherd معيّن نحو الموعد النهائي، والتوسّع من 12 صفحة عند التقديم إلى 13 صفحة نهائية (14 بموافقة shepherd)، وإزالة إخفاء الهوية بأمان، وإضافة شارات المخرجات، وتلبية متطلبات وقائع ACM."
 description_zh: "准备 SOSP 录用后的最终版：与指派 shepherd 协作到截止日，从投稿 12 页扩展到终稿 13 页（经 shepherd 同意可加 1 页），安全解除匿名、补上 artifact 徽章并满足 ACM 论文集要求。"
 examples_zh:
   - "SOSP 录用了，帮我按相机稿要求扩到 13 页并解除匿名"
   - "帮我整理 SOSP camera-ready 要补的徽章、shepherd 修改和 ACM 格式"
-examples_ar:
-  - "استخدم النسخة النهائية لـ SOSP لهذه المهمة"
-  - "ساعدني في تطبيق النسخة النهائية لـ SOSP على مشروعي الحالي"
 ---
 
 # SOSP Camera-Ready

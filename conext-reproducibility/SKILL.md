@@ -1,6 +1,5 @@
 ---
 name: "conext-reproducibility"
-name_ar: "قابلية تكرار CoNEXT"
 description: >-
   Use when building the reproducibility story for an ACM CoNEXT paper — pinned traces and configs, a runnable artifact, an honest data-availability posture, and the one-page artifact description the CoNEXT reproducibility committee needs — remembering that the ACM badge opt-in is due before the submission deadline.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - conext
   - reproducibility
@@ -17,14 +15,10 @@ examples:
   - Use conext reproducibility for this task
   - Help me apply conext reproducibility to my current project
 name_zh: "ACM CoNEXT 可复现性"
-description_ar: "استخدمه عند بناء قصة قابلية التكرار لورقة ACM CoNEXT — تتبعات وإعدادات مثبتة، ومخرج قابل للتشغيل، وموقف صادق لتوافر البيانات، ووصف المخرجات من صفحة واحدة الذي تحتاجه لجنة قابلية التكرار في CoNEXT — مع تذكر أن الموافقة الاختيارية على شارة ACM مستحقة قبل موعد التقديم."
 description_zh: "为 ACM CoNEXT 论文构建可复现性方案：固定 trace 与配置、提供可运行 artifact、如实说明数据可用性并准备可复现委员会需要的一页 artifact 说明，同时提醒 ACM 徽章 opt-in 必须在截稿前完成。"
 examples_zh:
   - "帮我为 CoNEXT 论文整理可运行的 artifact 和固定 trace"
   - "CoNEXT 投稿时我漏了徽章 opt-in，还能补救吗？"
-examples_ar:
-  - "استخدم قابلية تكرار CoNEXT لهذه المهمة"
-  - "ساعدني في تطبيق قابلية تكرار CoNEXT على مشروعي الحالي"
 ---
 
 # CoNEXT Reproducibility

@@ -1,6 +1,5 @@
 ---
 name: "smj-tables-figures"
-name_ar: "جداول وأشكال SMJ"
 description: >-
   Use when building or cleaning up the tables and figures of a Strategic Management Journal (SMJ) manuscript. Makes exhibits self-contained and persuasive; it does not run the analysis or write prose.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - smj
   - tables
@@ -18,14 +16,10 @@ examples:
   - Use smj tables figures for this task
   - Help me apply smj tables figures to my current project
 name_zh: "《Strategic Management Journal》图表制作"
-description_ar: "استخدمه عند إنشاء أو تنقيح جداول وأشكال مخطوطة في Strategic Management Journal (SMJ). يجعل المعروضات مكتفية ذاتيًا ومقنعة؛ ولا ينفّذ التحليل أو يكتب النص."
 description_zh: "整理和制作 SMJ 论文的表格与图形，让每个展品脱离正文也能读懂：标准配置包括描述统计与相关矩阵、嵌套回归主结果表，以及展示效应或机制的图，并指出哪些表该放进附录。"
 examples_zh:
   - "帮我把 SMJ 稿子的回归表整理成主文标准配置"
   - "我的 SMJ 论文有 9 张表太乱了，看看哪些保留在正文、哪些挪到附录"
-examples_ar:
-  - "استخدم جداول وأشكال SMJ لهذه المهمة"
-  - "ساعدني في تطبيق جداول وأشكال SMJ على مشروعي الحالي"
 ---
 
 # Tables & Figures (smj-tables-figures)

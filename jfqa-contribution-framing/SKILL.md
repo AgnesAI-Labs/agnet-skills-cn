@@ -1,6 +1,5 @@
 ---
 name: "jfqa-contribution-framing"
-name_ar: "صياغة المساهمة — JFQA"
 description: >-
   Use when framing the contribution of a Journal of Financial and Quantitative Analysis (JFQA) paper — write the strict one-paragraph abstract of no more than 100 words and an introduction that states what is new in finance terms, so the quantitative contribution lands within JFQA's tight abstract cap and high selectivity.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jfqa
   - contribution
@@ -18,14 +16,10 @@ examples:
   - Use jfqa contribution framing for this task
   - Help me apply jfqa contribution framing to my current project
 name_zh: "《Journal of Financial and Quantitative Analysis》贡献凝练"
-description_ar: "استخدمها عند تأطير مساهمة ورقة Journal of Financial and Quantitative Analysis (JFQA) — اكتب الملخص الصارم في فقرة واحدة بما لا يتجاوز 100 كلمة ومقدمة تذكر ما الجديد بمصطلحات التمويل، بحيث تصل المساهمة الكمية ضمن سقف الملخص الضيق وانتقائية JFQA العالية."
 description_zh: "凝练《Journal of Financial and Quantitative Analysis》（JFQA）论文的贡献：写出不超过 100 词的单段摘要和用金融语言讲清新意所在的引言，在该刊不到 9% 的录用率和严格摘要上限下把量化贡献讲清楚。"
 examples_zh:
   - "帮我按 JFQA 的硬性上限写一段 100 词以内的摘要"
   - "我的引言没讲清在金融学上的新意，帮我改成适合 JFQA 高选择性审稿的口径"
-examples_ar:
-  - "استخدم صياغة المساهمة — JFQA لهذه المهمة"
-  - "ساعدني في تطبيق صياغة المساهمة — JFQA على مشروعي الحالي"
 ---
 
 # JFQA Contribution Framing (jfqa-contribution-framing)

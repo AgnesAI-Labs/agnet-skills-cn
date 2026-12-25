@@ -1,6 +1,5 @@
 ---
 name: swarm-intelligence
-name_ar: "الذكاء الجمعي"
 description: >-
   Build swarm intelligence systems where multiple AI agents collaborate to make
   predictions and solve complex problems. Use when: implementing ensemble AI
@@ -12,7 +11,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - swarm-intelligence
   - multi-agent
@@ -23,15 +21,11 @@ examples:
   - Use swarm intelligence for this task
   - Help me apply swarm intelligence to my current project
 name_zh: "群体智能编排"
-description_ar: "ابنِ أنظمة ذكاء جمعي حيث يتعاون عدة وكلاء ذكاء اصطناعي لإجراء تنبؤات وحل مشكلات معقدة. استخدمه عند: تنفيذ تنبؤات ذكاء اصطناعي جماعية، أو بناء أنظمة قرار قائمة على التوافق، أو إنشاء أسواق تنبؤ متعددة الوكلاء."
 description_zh: >-
   构建多个 AI 智能体协作预测与决策的系统，包含投票聚合的预测群、多轮辩论收敛群和分工专家群，并提醒大语言模型集成的收益需实测验证。
 examples_zh:
   - "用多个不同角色的智能体对下季度市场趋势投票预测"
   - "搭一个辩论群让智能体多轮讨论后给出商业分析结论"
-examples_ar:
-  - "استخدم الذكاء الجمعي لهذه المهمة"
-  - "ساعدني في تطبيق الذكاء الجمعي على مشروعي الحالي"
 ---
 
 # Swarm Intelligence

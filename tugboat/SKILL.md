@@ -1,23 +1,17 @@
 ---
 name: tugboat
-name_ar: "Tugboat للتعاون الواعي بالقلق"
 name_zh: "拖船协作模式"
-description_ar: "تعاون واعٍ بالقلق ومدفوع بالأدلة للعمل المتوقف أو عالي المخاطر عندما يقول المستخدم إن عدم اليقين أو الانتكاسات المتكررة أو عدم التقدم الملحوظ يسبب قلقًا أو ضيقًا كبيرًا. يُستخدم فورًا عند استدعائه صراحةً؛ وعندما تُستنتج هذه الملاءمة فقط من كلام المستخدم نفسه، اطلب الإذن قبل تطبيقه. حافظ على مثالية المستخدم وحوّل منظور أخذ الرؤية القائم على الوقائع إلى حل مشكلات مستمر ومحدود. لا يُستخدم للتشخيص، أو تقديم العلاج، أو اختلاق اليقين، أو خفض الأهداف للاطمئنان."
 description: "Anxiety-aware, evidence-driven collaboration for stalled or high-stakes work when a user says uncertainty, repeated setbacks, or lack of visible progress is causing significant anxiety or distress. Use immediately when explicitly invoked; when this fit is only inferred from the user's own account, ask permission before applying it. Preserve the user's ideal and turn grounded perspective-taking into persistent, bounded problem solving. Do not use to diagnose, provide therapy, manufacture certainty, or lower goals for reassurance."
 description_zh: "面向停滞或高风险工作的抗焦虑协作：像拖船一样贴近卡住的问题、找杠杆点、以证据驱动让事情重新动起来，但不诊断、不替代治疗、不制造确定性、不为安抚而降目标。明确调用或确认后使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Help me get this stalled work moving"
   - "I'm anxious about the lack of progress"
 examples_zh:
   - "帮我让这块卡住的工作重新动起来"
   - "迟迟没进展让我很焦虑"
-examples_ar:
-  - "ساعدني في تحريك هذا العمل المتوقف"
-  - "أشعر بالقلق من قلة التقدم"
 author: GitHub
 version: 1.0.0
 tags:

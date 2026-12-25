@@ -1,6 +1,5 @@
 ---
 name: composio
-name_ar: "Composio"
 description: >-
   Composio connects AI agents to 1,000+ external apps (GitHub, Slack, Gmail,
   Notion, Linear and more) and handles OAuth, token storage and per-user
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - agent
   - tools
@@ -25,15 +23,11 @@ examples:
   - Use composio for this task
   - Help me apply composio to my current project
 name_zh: "Composio 智能体集成"
-description_ar: "يربط Composio وكلاء الذكاء الاصطناعي بأكثر من 1,000 تطبيق خارجي (GitHub وSlack وGmail وNotion وLinear وغيرها) ويتعامل مع OAuth وتخزين الرموز والاتصالات لكل مستخدم. استخدمه عندما يطلب أحد «امنح وكيلي وصولاً إلى Gmail أو GitHub»، «أضف Composio إلى وكيلي»، «اربط حسابات المستخدمين بوكيل ذكاء اصطناعي»، «استخدم Composio مع OpenAI Agents أو Claude Agent SDK أو LangChain»، أو «أصلح كود Composio الذي يستخدم composio-core أو ComposioToolSet»."
 description_zh: >-
   Composio 将 AI 智能体连接到 GitHub、Slack、Gmail、Notion、Linear 等 1000 多个外部应用，并代为处理 OAuth、令牌存储和按用户管理连接。
 examples_zh:
   - "用 Composio 给我的智能体接入 Gmail 和 GitHub 工具"
   - "帮我修复项目里的 Composio 代码，它还在用旧的 composio-core"
-examples_ar:
-  - "استخدم Composio لهذه المهمة"
-  - "ساعدني في تطبيق Composio على مشروعي الحالي"
 ---
 
 # Composio — Tool Platform for AI Agents

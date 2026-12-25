@@ -1,6 +1,5 @@
 ---
 name: "joe-submission"
-name_ar: "التقديم — JoE"
 description: >-
   Use when running the final pre-submission preflight for the Journal of Econometrics (JoE) — live portal routing, the USD $75 fee, ScienceDirect source-file rules, Editorial Express resubmission norms, 250-word abstract, single-anonymized review, and track selection. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - joe
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use joe submission for this task
   - Help me apply joe submission to my current project
 name_zh: "《Journal of Econometrics》投稿检查"
-description_ar: "استخدمها عند إجراء الفحص النهائي قبل التقديم إلى Journal of Econometrics (JoE) — توجيه البوابة الحية، ورسم USD $75، وقواعد ملفات المصدر في ScienceDirect، وأعراف إعادة التقديم في Editorial Express، وملخص من 250 كلمة، والمراجعة أحادية التعمية، واختيار المسار. فحوصات نهائية؛ ولا تصوغ المحتوى."
 description_zh: "通过官方入口向《Journal of Econometrics》（JoE）提交前的最后预检：核对投稿门户路由、75 美元投稿费、ScienceDirect 源文件要求、Editorial Express 重新提交规范、250 词摘要和单盲格式等硬性项。"
 examples_zh:
   - "明天就要提交 JoE 了，帮我按投稿前检查清单核对门户、费用、摘要字数和文件格式"
   - "帮我看这篇 Journal of Econometrics 稿件是否符合 ScienceDirect 源文件与单盲格式要求"
-examples_ar:
-  - "استخدم التقديم — JoE لهذه المهمة"
-  - "ساعدني في تطبيق التقديم — JoE على مشروعي الحالي"
 ---
 
 # Submission Preflight (joe-submission)

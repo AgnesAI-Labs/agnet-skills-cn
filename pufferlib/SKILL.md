@@ -1,6 +1,5 @@
 ---
 name: pufferlib
-name_ar: "PufferLib"
 description: >-
   Version-aware guidance for PufferLib reinforcement-learning environments,
   vectorization, policies, PuffeRL training, evaluation, and safe checkpoint
@@ -12,22 +11,17 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - pufferlib
 examples:
   - Use pufferlib for this task
   - Help me apply pufferlib to my current project
 name_zh: "PufferLib 强化学习"
-description_ar: "إرشادات تراعي الإصدار لبيئات التعلم المعزز في PufferLib، والبيئات المتجهة، والسياسات، وتدريب PuffeRL، والتقييم، ومراجعة نقاط التحقق الآمنة. يغطي بناء 5.0 الأصلي وواجهة API للبيئات، وتكيّف 3.0.0 المنشور مع Gymnasium/PettingZoo، وملفًا تاريخيًا مثبّتًا للإصدار 4.0."
 description_zh: >-
   面向 PufferLib 强化学习环境的版本感知指南，覆盖环境适配与向量化、策略、PuffeRL 训练、评估和安全检查点审查，区分原生 5.0、3.0.0 与 4.0 等不同 API。
 examples_zh:
   - "用 PufferLib 5.0 的原生环境 API 写一个向量化训练脚本"
   - "帮我检查一下这个 PufferLib 3.0 的策略加载代码，评估能不能用于训练"
-examples_ar:
-  - "استخدم PufferLib لهذه المهمة"
-  - "ساعدني في تطبيق PufferLib على مشروعي الحالي"
 ---
 
 # PufferLib

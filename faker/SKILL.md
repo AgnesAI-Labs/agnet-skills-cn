@@ -1,6 +1,5 @@
 ---
 name: faker
-name_ar: "توليد بيانات الاختبار بـ Faker"
 description: >-
   Generates realistic, repeatable test data with @faker-js/faker: typed
   factories, seeded output, locale-aware names and addresses, related records
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - test-data
   - faker
@@ -24,15 +22,11 @@ examples:
   - Use faker for this task
   - Help me apply faker to my current project
 name_zh: "Faker 测试数据生成"
-description_ar: "يولّد بيانات اختبار واقعية وقابلة للتكرار باستخدام @faker-js/faker: مصانع مُنمّطة، ومخرجات ببذور، وأسماء وعناوين تراعي اللغة، وسجلات مترابطة ونصوص بذر لقواعد البيانات. استخدم عندما يطلب المستخدم \"بيانات وهمية\" أو \"faker\" أو \"بيانات بذر\" أو \"بيانات محاكاة\" أو \"مصنع بيانات اختبار\" أو \"بيانات اختبار عشوائية لكن قابلة للتكرار\" أو يحتاج ملء قاعدة بيانات تطوير أو تجهيزات دون نسخ بيانات الإنتاج."
 description_zh: >-
   使用 @faker-js/faker 生成逼真且可复现的测试数据，支持带类型工厂、固定种子、多语言姓名地址、关联记录和数据库填充脚本。
 examples_zh:
   - "用 faker 写一个用户工厂，固定种子保证每次测试数据一致"
   - "帮我生成一批波兰和德国客户的模拟数据，填充开发数据库"
-examples_ar:
-  - "استخدم توليد بيانات الاختبار بـ Faker لهذه المهمة"
-  - "ساعدني في تطبيق توليد بيانات الاختبار بـ Faker على مشروعي الحالي"
 ---
 
 # Realistic Test Data with Faker

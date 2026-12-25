@@ -1,6 +1,5 @@
 ---
 name: "smj-contribution-framing"
-name_ar: "تأطير المساهمة في SMJ"
 description: >-
   Use when sharpening the contribution claim of a Strategic Management Journal (SMJ) manuscript so it lands as a contribution to *strategy theory*. Frames the "so what"; it does not develop the theory or run analysis.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - smj
   - contribution
@@ -18,14 +16,10 @@ examples:
   - Use smj contribution framing for this task
   - Help me apply smj contribution framing to my current project
 name_zh: "《Strategic Management Journal》贡献凝练"
-description_ar: "استخدمه عند شحذ ادعاء المساهمة في مخطوطة لمجلة Strategic Management Journal (SMJ) بحيث تظهر كمساهمة في *نظرية الاستراتيجية*. يؤطّر \"ما الفائدة\"؛ ولا يطوّر النظرية أو ينفّذ التحليل."
 description_zh: "打磨 Strategic Management Journal 稿件的贡献声明，把研究发现提炼为对战略理论认知的推进，并补上不超过125词、面向管理实践的管理者摘要。"
 examples_zh:
   - "审稿人问 so what，帮我重新提炼这篇 SMJ 稿件的理论贡献"
   - "把这篇战略管理论文的讨论段改成对战略理论的贡献陈述，并补一段管理者摘要"
-examples_ar:
-  - "استخدم تأطير المساهمة في SMJ لهذه المهمة"
-  - "ساعدني في تطبيق تأطير المساهمة في SMJ على مشروعي الحالي"
 ---
 
 # Contribution Framing (smj-contribution-framing)

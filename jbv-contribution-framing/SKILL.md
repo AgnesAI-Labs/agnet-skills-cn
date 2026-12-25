@@ -1,6 +1,5 @@
 ---
 name: "jbv-contribution-framing"
-name_ar: "صياغة المساهمة — JBV"
 description: >-
   Use when turning results or a theory into an explicit contribution for the Journal of Business Venturing (JBV) — stating what new theory of the entrepreneurial phenomenon the paper delivers, its boundary conditions, and its multidisciplinary reach. Frames the claim; it does not build the mechanism (jbv-theory-development) or polish the prose (jbv-writing-style).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jbv
   - contribution
@@ -18,14 +16,10 @@ examples:
   - Use jbv contribution framing for this task
   - Help me apply jbv contribution framing to my current project
 name_zh: "《Journal of Business Venturing》贡献凝练"
-description_ar: "استخدمها عند تحويل النتائج أو النظرية إلى مساهمة صريحة في Journal of Business Venturing (JBV) — ببيان النظرية الجديدة لظاهرة ريادة الأعمال التي تقدمها الورقة وشروط حدودها ومداها متعدد التخصصات. تؤطّر الادعاء؛ ولا تبني الآلية (jbv-theory-development) ولا تصقل النص (jbv-writing-style)."
 description_zh: "把既有结果或理论提炼成 Journal of Business Venturing 要求的明确创业学贡献：论文提出了关于创业现象的什么新理论、边界条件在哪、跨学科意义何在；只凝练主张，不搭建机制也不润色文字。"
 examples_zh:
   - "编辑说我的贡献只是加了一个情境，帮我按 JBV 的标准重写贡献段"
   - "我这篇创业研究论文的理论贡献怎么写才能过 Journal of Business Venturing 的编辑初审？"
-examples_ar:
-  - "استخدم صياغة المساهمة — JBV لهذه المهمة"
-  - "ساعدني في تطبيق صياغة المساهمة — JBV على مشروعي الحالي"
 ---
 
 # Contribution Framing (jbv-contribution-framing)

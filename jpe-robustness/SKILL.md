@@ -1,6 +1,5 @@
 ---
 name: "jpe-robustness"
-name_ar: "المتانة في JPE"
 description: >-
   Use when the main result of a Journal of Political Economy (JPE) manuscript rests on a single specification and you need to pre-empt the alternative-explanation and fragility objections a Chicago referee will raise. Builds the robustness battery and the falsification logic; it does not establish the primary identification (see jpe-identification).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jpe
   - robustness
@@ -17,14 +15,10 @@ examples:
   - Use jpe robustness for this task
   - Help me apply jpe robustness to my current project
 name_zh: "《Journal of Political Economy》稳健性检验"
-description_ar: "استخدم هذه المهارة عندما تستند النتيجة الرئيسية لمخطوطة في Journal of Political Economy (JPE) إلى مواصفة واحدة وتحتاج إلى استباق اعتراضات التفسير البديل والهشاشة التي سيرفعها محكّم من مدرسة شيكاغو. تبني حزمة اختبارات المتانة ومنطق التكذيب؛ ولا تثبت التحديد السببي الأساسي (راجع jpe-identification)."
 description_zh: "当 JPE 政治经济学杂志的主结果只依赖单一设定时，构建稳健性检验组合与证伪逻辑，排除竞争性经济解释并证明结论对关键假设扰动依然成立。"
 examples_zh:
   - "我的 JPE 主结果只靠一个设定，帮我设计完整的稳健性检验"
   - "JPE 审稿人说结果脆弱，帮我排除竞争性经济解释并补证伪检验"
-examples_ar:
-  - "استخدم المتانة في JPE لهذه المهمة"
-  - "ساعدني في تطبيق المتانة في JPE على مشروعي الحالي"
 ---
 
 # Robustness & Alternative Explanations (jpe-robustness)

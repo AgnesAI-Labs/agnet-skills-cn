@@ -1,6 +1,5 @@
 ---
 name: "jme-topic-selection"
-name_ar: "اختيار الموضوع — JME"
 description: >-
   Use when assessing whether a research question fits the Journal of Monetary Economics (JME) — monetary theory and policy, central banking, business cycles, growth, financial intermediation, fiscal interactions, and expectations — before investing in a model or estimation. Checks scope fit and the policy/conceptual payoff bar.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jme
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use jme topic selection for this task
   - Help me apply jme topic selection to my current project
 name_zh: "《Journal of Monetary Economics》选题定位"
-description_ar: "استخدمها عند تقييم ما إذا كان سؤال بحثي يناسب Journal of Monetary Economics (JME) — النظرية والسياسة النقدية، والبنوك المركزية، ودورات الأعمال، والنمو، والوساطة المالية، والتفاعلات المالية، والتوقعات — قبل الاستثمار في نموذج أو تقدير. تفحص ملاءمة النطاق ومعيار المكسب السياسي/المفاهيمي."
 description_zh: "评估研究问题是否落在 JME 范围内：货币理论与政策、央行、商业周期、增长、金融中介、财政互动和预期，并检查政策或概念回报是否足够。"
 examples_zh:
   - "这个宏观选题够不够货币经济学，适合投 JME 吗"
   - "帮我判断这个财政与货币政策互动的题目是否在 JME 范围内并有无政策回报"
-examples_ar:
-  - "استخدم اختيار الموضوع — JME لهذه المهمة"
-  - "ساعدني في تطبيق اختيار الموضوع — JME على مشروعي الحالي"
 ---
 
 # Topic Selection & Scope Fit (jme-topic-selection)

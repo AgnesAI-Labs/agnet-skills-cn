@@ -1,6 +1,5 @@
 ---
 name: "jeg-workflow"
-name_ar: "سير العمل — JEG"
 description: >-
   Use when orienting and sequencing a full manuscript lifecycle for the Journal of Economic Growth (JEG) — a specialist Springer Nature outlet for economic growth and dynamic macroeconomics spanning theory and empirics. Routes to the other eleven jeg skills and branches by paper type.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jeg
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use jeg workflow for this task
   - Help me apply jeg workflow to my current project
 name_zh: "《Journal of Economic Growth》项目流程"
-description_ar: "استخدمها عند توجيه وترتيب دورة حياة مخطوطة كاملة لـ Journal of Economic Growth (JEG) — منفذ متخصص من Springer Nature للنمو الاقتصادي والاقتصاد الكلي الديناميكي يمتد عبر النظرية والتجريبيات. توجّه إلى مهارات jeg الإحدى عشرة الأخرى وتتفرع حسب نوع الورقة."
 description_zh: "《Journal of Economic Growth》全稿生命周期的导向路由，覆盖理论与实证两条分支，按论文类型和所处阶段指向其余十一个 jeg 子技能，并提示专业刊的契合度门槛。"
 examples_zh:
   - "我准备把这篇增长论文投 JEG，从选题到投稿该怎么排流程"
   - "我的 JEG 稿件是理论、实证还是定量混合型，下一步该用哪个技能"
-examples_ar:
-  - "استخدم سير العمل — JEG لهذه المهمة"
-  - "ساعدني في تطبيق سير العمل — JEG على مشروعي الحالي"
 ---
 
 # JEG Manuscript Workflow (jeg-workflow)

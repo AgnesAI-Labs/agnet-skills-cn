@@ -1,6 +1,5 @@
 ---
 name: fabric
-name_ar: "أداة Fabric للموجّهات"
 description: >-
   Fabric is a command-line tool that runs a library of reusable AI prompts,
   called patterns, over any text you pipe in, such as summarize, extract_wisdom
@@ -16,7 +15,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - prompt-patterns
   - llm-cli
@@ -27,15 +25,11 @@ examples:
   - Use fabric for this task
   - Help me apply fabric to my current project
 name_zh: "Fabric 提示词模式"
-description_ar: "Fabric أداة سطر أوامر تشغّل مكتبة من مطالبات الذكاء الاصطناعي القابلة لإعادة الاستخدام تُسمى الأنماط على أي نص تمرره، مثل summarize أو extract_wisdom أو analyze_claims. استخدمها لتلخيص المقالات واستخلاص الأفكار الرئيسية من محادثات YouTube والبودكاست والتحقق من الادعاءات وكتابة أنماط مطالبات مخصصة أو ربط الأنماط في سير عمل، مع نماذج OpenAI أو Anthropic أو Gemini أو Ollama المحلية. عبارات التفعيل: «لخّص هذه المقالة باستخدام fabric» و«استخلص الأفكار من فيديو YouTube هذا» و«شغّل نمط fabric» و«أنشئ نمط fabric مخصصًا» و«مرّر هذا إلى LLM من الطرفية»."
 description_zh: >-
   使用 Fabric 命令行工具运行可复用的 AI 提示词模式，对文本做摘要、提取要点、事实核查等，支持管道输入、YouTube 转录和自定义模式链。
 examples_zh:
   - "用 fabric 总结这篇长文章，并提取最核心的五条观点"
   - "把这个 YouTube 演讲的字幕交给 fabric 分析，判断值不值得看"
-examples_ar:
-  - "استخدم أداة Fabric للموجّهات لهذه المهمة"
-  - "ساعدني في تطبيق أداة Fabric للموجّهات على مشروعي الحالي"
 ---
 
 # Fabric — Reusable AI Prompt Patterns in the Terminal

@@ -1,6 +1,5 @@
 ---
 name: "pods-camera-ready"
-name_ar: "النسخة النهائية PODS"
 description: >-
   Use when preparing an accepted ACM PODS paper for its PACMMOD-track camera-ready, covering de-anonymization, the final acmsmall format and PACMMOD journal metadata (DOI, ORCID, CCS concepts), integrating shepherd-required revision items without overclaiming, posting and DOI-linking the arXiv full version, and confirming registration and presentation.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - pods
   - camera
@@ -18,14 +16,10 @@ examples:
   - Use pods camera ready for this task
   - Help me apply pods camera ready to my current project
 name_zh: "PODS 最终版准备"
-description_ar: "يُستخدم عند إعداد ورقة ACM PODS المقبولة لنسختها النهائية في مسار PACMMOD، ويغطي إزالة السرية، وتنسيق acmsmall النهائي وبيانات مجلة PACMMOD (DOI وORCID ومفاهيم CCS)، ودمج بنود المراجعة المطلوبة من الموجّه دون مبالغة في الادعاءات، ونشر النسخة الكاملة على arXiv وربطها بـ DOI، وتأكيد التسجيل والعرض."
 description_zh: "为录用的 ACM PODS 论文准备 PACMMOD PODS track 最终版：去匿名、套用 acmsmall 与 PACMMOD 期刊元数据（DOI、ORCID、CCS）、落实 shepherd 要求的修改且不夸大，发布并关联 arXiv 完整版 DOI，确认注册与报告。"
 examples_zh:
   - "PODS 论文录用了，帮我检查 PACMMOD 最终版的去匿名和元数据"
   - "shepherd 要求加一段对比实验，PODS camera-ready 该怎么整合才不夸大？"
-examples_ar:
-  - "استخدم النسخة النهائية PODS لهذه المهمة"
-  - "ساعدني في تطبيق النسخة النهائية PODS على مشروعي الحالي"
 ---
 
 # PODS Camera Ready

@@ -1,6 +1,5 @@
 ---
 name: "ngeo-referee-strategy"
-name_ar: "استراتيجية المحكّمين في Nature Geoscience"
 description: >-
   Use when choosing suggested and excluded referees for a Nature Geoscience submission and pre-empting the objections Earth-science referees are likely to raise. Plans referee handling; does not write the manuscript or the rebuttal.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ngeo
   - referee
@@ -18,14 +16,10 @@ examples:
   - Use ngeo referee strategy for this task
   - Help me apply ngeo referee strategy to my current project
 name_zh: "《Nature Geoscience》审稿人策略"
-description_ar: "استخدمه عند اختيار المحكّمين المقترحين والمستبعدين لتقديم إلى Nature Geoscience واستباق الاعتراضات التي يُرجّح أن يثيرها محكّمو علوم الأرض. يخطّط التعامل مع المحكّمين؛ ولا يكتب المخطوطة أو الرد."
 description_zh: "为 Nature Geoscience 投稿选择建议和回避的审稿人，并预先化解地球科学审稿人常提的质疑。该刊由内稿编辑按广泛兴趣筛选，外审通常为两三位审稿人，可能以“兴趣度不足”否定技术上正确的工作；技能帮助准备推荐名单、匿名选项与针对性预案，不代写稿件或反驳信。"
 examples_zh:
   - "Editorial Manager 要我填建议和回避的审稿人，Nature Geoscience 该怎么选？"
   - "帮我预判 Nature Geoscience 审稿人会挑哪些毛病并提前准备应对"
-examples_ar:
-  - "استخدم استراتيجية المحكّمين في Nature Geoscience لهذه المهمة"
-  - "ساعدني في تطبيق استراتيجية المحكّمين في Nature Geoscience على مشروعي الحالي"
 ---
 
 # Nature Geoscience Referee Strategy (ngeo-referee-strategy)

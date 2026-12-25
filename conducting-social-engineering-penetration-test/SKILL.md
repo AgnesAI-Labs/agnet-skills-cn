@@ -1,6 +1,5 @@
 ---
 name: "conducting-social-engineering-penetration-test"
-name_ar: "اختبار اختراق الهندسة الاجتماعية"
 description: >-
   Design and execute a social engineering penetration test combining OSINT-driven target profiling with phishing, vishing, smishing, and physical pretexting campaigns using tools like GoPhish, the Social Engineer Toolkit (SET), and Evilginx to measure human security resilience. Use when scoping or running an authorized human-attack-surface test and reporting results to identify security awareness training gaps.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - social
   - engineering
@@ -19,14 +17,10 @@ examples:
   - Use conducting social engineering penetration test for this task
   - Help me apply conducting social engineering penetration test to my current project
 name_zh: "社会工程渗透测试"
-description_ar: "صمّم ونفّذ اختبار اختراق للهندسة الاجتماعية يجمع بين تحديد ملفات الأهداف المدفوع بـ OSINT وحملات التصيد الصوتي (vishing) والرسائل النصية (smishing) والاحتيال الجسدي (pretexting) باستخدام أدوات مثل GoPhish وSocial Engineer Toolkit (SET) وEvilginx لقياس مرونة الأمن البشري. استخدمه عند تحديد نطاق أو تشغيل اختبار مصرح لسطح الهجوم البشري والإبلاغ عن النتائج لتحديد فجوات تدريب الوعي الأمني."
 description_zh: "将 OSINT 目标画像与钓鱼、语音钓鱼、短信钓鱼和物理 pretext 结合，使用 GoPhish、SET、Evilginx 等工具开展授权社会工程测试，衡量员工安全意识和培训缺口。"
 examples_zh:
   - "帮我设计一次社会工程渗透测试，覆盖钓鱼邮件、电话话术和短信测试"
   - "用 GoPhish 和 Evilginx 对指定员工群体做授权测试，并统计谁的点击和提交率最高"
-examples_ar:
-  - "استخدم اختبار اختراق الهندسة الاجتماعية لهذه المهمة"
-  - "ساعدني في تطبيق اختبار اختراق الهندسة الاجتماعية على مشروعي الحالي"
 ---
 
 # Conducting Social Engineering Penetration Test

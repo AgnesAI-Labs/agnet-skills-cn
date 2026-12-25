@@ -1,6 +1,5 @@
 ---
 name: rdkit
-name_ar: "RDKit"
 description: >-
   Cheminformatics toolkit for fine-grained molecular control. SMILES/SDF
   parsing, descriptors (MW, LogP, TPSA), fingerprints, substructure search,
@@ -13,22 +12,17 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - rdkit
 examples:
   - Use rdkit for this task
   - Help me apply rdkit to my current project
 name_zh: "RDKit 化学信息学"
-description_ar: "مجموعة أدوات المعلوماتية الكيميائية للتحكم الجزيئي الدقيق. تحليل SMILES/SDF، والواصفات (MW، LogP، TPSA)، والبصمات، والبحث عن البنية الفرعية، والتوليد ثنائي/ثلاثي الأبعاد، والتشابه، والتفاعلات. لسير العمل القياسي بواجهة أبسط استخدم datamol (غلاف حول RDKit). استخدم rdkit للتحكم المتقدم، والتطهير المخصص، والخوارزميات المتخصصة."
 description_zh: >-
   RDKit 化学信息学工具包，支持 SMILES/SDF 解析、分子描述符、指纹、子结构检索、2D/3D 坐标生成、相似性计算和化学反应处理。
 examples_zh:
   - "用 RDKit 计算这批分子的分子量、LogP 和 TPSA 描述符"
   - "帮我做子结构检索，找出包含苯环和羧基的化合物"
-examples_ar:
-  - "استخدم RDKit لهذه المهمة"
-  - "ساعدني في تطبيق RDKit على مشروعي الحالي"
 ---
 
 # RDKit Cheminformatics Toolkit

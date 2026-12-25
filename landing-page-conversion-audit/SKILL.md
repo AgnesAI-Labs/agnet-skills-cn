@@ -1,23 +1,17 @@
 ---
 name: landing-page-conversion-audit
-name_ar: "تدقيق تحويل صفحة الهبوط"
 name_zh: "落地页转化审计"
-description_ar: "يدقّق صفحة هبوط أو بيع أو دفع بحثاً عن نقاط تسرّب التحويل ويعيد قائمة إصلاحات مرتبة حسب الأثر المتوقع على الإيرادات. استخدم هذه المهارة عند طلب مراجعة أو نقد أو تحسين صفحة هبوط أو بيع أو تسجيل أو منتج أو مسار دفع، أو عندما يكون معدل التحويل منخفضاً، أو عندما لا تحوّل الزيارات المدفوعة، أو عند السؤال «لماذا لا تحوّل هذه الصفحة؟» أو طلب مراجعة CRO / صفحة الهبوط."
 description: "Audit a landing page, sales page or checkout page for conversion leaks and return a fix list ordered by expected revenue impact. Use when asked to review, critique or improve a landing page, sales page, opt-in page, product page or checkout flow, when conversion rate is low, when paid traffic is not converting, or when someone asks \"why isn't this page converting\" or wants a CRO / landing page review."
 description_zh: "审计落地页、销售页或结账页的转化泄漏，按预期收入影响排序输出修复清单；每个发现必须点名元素、失败模式与具体改法，拒绝加更多社会证明式泛泛建议。付费流量不转化时使用。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 examples:
   - "Why isn't this page converting?"
   - "Audit our checkout flow for leaks"
 examples_zh:
   - "这个页面为什么没转化？"
   - "审计一下我们的结账流程哪里漏了"
-examples_ar:
-  - "لماذا لا تحوّل هذه الصفحة؟"
-  - "دقّق مسار الدفع لدينا بحثاً عن نقاط تسرّب"
 author: GitHub
 version: 1.0.0
 tags:

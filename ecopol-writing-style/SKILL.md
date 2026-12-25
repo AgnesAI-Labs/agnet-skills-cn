@@ -1,6 +1,5 @@
 ---
 name: "ecopol-writing-style"
-name_ar: "أسلوب كتابة Economic Policy"
 description: >-
   Use when an Economic Policy (EP) manuscript's prose reads like a technical report instead of accessible policy writing. Rewrites for the EP dual audience — non-technical main text, rigor in the appendix; it does not invent evidence or citations.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ecopol
   - style
@@ -17,14 +15,10 @@ examples:
   - Use ecopol writing style for this task
   - Help me apply ecopol writing style to my current project
 name_zh: "《Economic Policy》写作风格"
-description_ar: "استخدمها عندما يُقرأ نثر مخطوطة Economic Policy (EP) كتقرير تقني بدل كتابة سياسات ميسّرة. تعيد الكتابة للجمهور المزدوج في EP — متن غير تقني، وصرامة في الملحق؛ ولا تختلق أدلة أو استشهادات."
 description_zh: "把 Economic Policy 稿件的行文从技术报告改成面向政策读者的写作：正文少术语少公式、把严谨推导放进附录，引言从政策问题而非计量设定切入，摘要说清政策制定者该得出什么结论。"
 examples_zh:
   - "我的 EP 论文引言一上来就是计量模型，帮我改成从政策问题切入的可读叙事"
   - "按 Economic Policy 的风格把正文里的方程推到附录，重写摘要让政策读者明白结论"
-examples_ar:
-  - "استخدم أسلوب كتابة Economic Policy لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب كتابة Economic Policy على مشروعي الحالي"
 ---
 
 # Writing Style (ecopol-writing-style)

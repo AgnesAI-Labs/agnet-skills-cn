@@ -1,6 +1,5 @@
 ---
 name: "analyzing-mft-for-deleted-file-recovery"
-name_ar: "تحليل MFT لاستعادة الملفات المحذوفة"
 description: >-
   Analyze the NTFS Master File Table ($MFT) with MFTECmd, analyzeMFT, and X-Ways Forensics to recover metadata and content of deleted files by examining MFT record entries, $LogFile, $UsnJrnl, and MFT slack space. Use when recovering evidence of deleted files, reconstructing NTFS file-system timelines, or detecting anti-forensic timestomping during a Windows forensic examination.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - mft
   - deleted
@@ -19,14 +17,10 @@ examples:
   - Use analyzing mft for deleted file recovery for this task
   - Help me apply analyzing mft for deleted file recovery to my current project
 name_zh: "NTFS MFT 删除文件恢复分析"
-description_ar: "يحلل جدول الملفات الرئيسي NTFS ($MFT) باستخدام MFTECmd وanalyzeMFT وX-Ways Forensics لاستعادة البيانات الوصفية ومحتوى الملفات المحذوفة عبر فحص إدخالات سجلات MFT و$LogFile و$UsnJrnl ومساحة MFT slack. يُستخدم عند استعادة أدلة الملفات المحذوفة، أو إعادة بناء الخط الزمني لنظام ملفات NTFS، أو كشف timestomping المضاد للتحليل أثناء الفحص الجنائي على Windows."
 description_zh: "用 MFTECmd、analyzeMFT 和 X-Ways 分析 NTFS Master File Table，通过 MFT 记录、$LogFile、$UsnJrnl 和松弛空间恢复删除文件的元数据与内容；适用于恢复删除文件证据、重建 NTFS 文件系统时间线以及检测时间戳篡改。"
 examples_zh:
   - "从这块 NTFS 镜像的 $MFT 里恢复被删除文件的元数据和时间线"
   - "帮我查一下这个分区有没有用时间戳篡改（timestomping）的反取证行为"
-examples_ar:
-  - "استخدم تحليل MFT لاستعادة الملفات المحذوفة لهذه المهمة"
-  - "ساعدني في تطبيق تحليل MFT لاستعادة الملفات المحذوفة على مشروعي الحالي"
 ---
 
 # Analyzing MFT for Deleted File Recovery

@@ -1,6 +1,5 @@
 ---
 name: "rof-contribution-framing"
-name_ar: "تأطير المساهمة لـ RoF"
 description: >-
   Use when the marginal contribution of a Review of Finance (RoF) manuscript to the finance literature is fuzzy or undersold — turning a result into a defensible "what we now know that we did not" claim that a top-three-standard referee will accept.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - rof
   - contribution
@@ -18,14 +16,10 @@ examples:
   - Use rof contribution framing for this task
   - Help me apply rof contribution framing to my current project
 name_zh: "《Review of Finance》贡献凝练"
-description_ar: "استخدمه عندما تكون المساهمة الحدّية لمخطوطة Review of Finance (RoF) في أدبيات التمويل غامضة أو مُبخّسة — تحويل نتيجة إلى ادعاء «ما نعرفه الآن مما لم نكن نعرفه» قابل للدفاع يقبله محكم بمعايير أفضل ثلاث دوريات."
 description_zh: "把《Review of Finance》（RoF）稿件的边际贡献从含糊的「我们研究 X」改写成经得起金融前三刊标准审稿的「我们证明了什么、改变了什么认知」，方法或数据新颖不算金融洞见。"
 examples_zh:
   - "读者看完我的 RoF 引言还是不知道所以呢，帮我重写贡献陈述"
   - "我这篇论文的创新点只在数据上，怎么凝练成 RoF 认可的金融贡献？"
-examples_ar:
-  - "استخدم تأطير المساهمة لـ RoF لهذه المهمة"
-  - "ساعدني في تطبيق تأطير المساهمة لـ RoF على مشروعي الحالي"
 ---
 
 # Contribution Framing (rof-contribution-framing)

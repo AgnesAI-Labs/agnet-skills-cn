@@ -1,6 +1,5 @@
 ---
 name: "jacs-submission"
-name_ar: "JACS: التقديم"
 description: >-
   Use when running the final pre-submission preflight for a Journal of the American Chemical Society (JACS) manuscript via ACS Paragon Plus — files, TOC graphic, SI, CIFs/CCDC, disclosures, and format. Runs the submission checklist — it does not improve the science or prose.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jacs
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use jacs submission for this task
   - Help me apply jacs submission to my current project
 name_zh: "《Journal of the American Chemical Society》投稿检查"
-description_ar: "يُستخدم عند إجراء الفحص النهائي قبل التقديم لمخطوطة في مجلة الجمعية الأمريكية للكيمياء (JACS) عبر ACS Paragon Plus: الملفات، ورسم TOC، والمعلومات الداعمة، وملفات CIF/CCDC، والإفصاحات، والتنسيق. يُجري قائمة فحص التقديم، ولا يحسّن العلم أو النثر."
 description_zh: "在经 ACS Paragon Plus 向 JACS 投稿前做最后检查：稿件模板、单独的支持信息 PDF、所有晶体结构的 CIF 文件、利益冲突与相关披露、TOC 摘要图以及格式要求；不负责改进科学内容或润色。"
 examples_zh:
   - "今天就要通过 Paragon Plus 提交 JACS 论文，帮我过一遍上传文件清单"
   - "帮我检查 JACS 投稿需要的 CIF、SI 和利益披露是不是都齐了"
-examples_ar:
-  - "استخدم JACS: التقديم لهذه المهمة"
-  - "ساعدني في تطبيق JACS: التقديم على مشروعي الحالي"
 ---
 
 # Pre-Submission Preflight (jacs-submission)

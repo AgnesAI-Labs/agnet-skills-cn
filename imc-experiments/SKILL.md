@@ -1,6 +1,5 @@
 ---
 name: "imc-experiments"
-name_ar: "قياسات IMC"
 description: >-
   Use when designing or auditing ACM IMC measurements, covering representative vantage points, honest ground truth, longitudinal design for a moving Internet, safe and ethical active measurement, coverage-bias quantification, provenance pinning, and matching the measurement to the shape of each claim about the real Internet.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - imc
   - experiments
@@ -17,14 +15,10 @@ examples:
   - Use imc experiments for this task
   - Help me apply imc experiments to my current project
 name_zh: "IMC 实验设计"
-description_ar: "استخدمه عند تصميم أو تدقيق قياسات ACM IMC، ويغطي نقاط رؤية ممثلة، وحقيقة أرضية صادقة، وتصميمًا طوليًا لإنترنت متحرك، وقياسًا نشطًا آمنًا وأخلاقيًا، وتكميم تحيز التغطية، وتثبيت المنشأ، ومطابقة القياس لشكل كل ادعاء حول الإنترنت الحقيقي."
 description_zh: "设计或审查 ACM IMC 的互联网测量研究：论证观测点代表性、真值依据、面向动态网络的长时窗设计、安全合规的主动测量、覆盖偏差量化与来源固定，让证据强度匹配论文对真实互联网的每个判断。"
 examples_zh:
   - "审稿人质疑我的 IMC 测量只用了两个观测点，帮我检查测量设计能不能支撑结论"
   - "我打算做跨运营商的可达性测量，按 IMC 规范该怎么设计观测点和伦理方案？"
-examples_ar:
-  - "استخدم قياسات IMC لهذه المهمة"
-  - "ساعدني في تطبيق قياسات IMC على مشروعي الحالي"
 ---
 
 # IMC Measurements

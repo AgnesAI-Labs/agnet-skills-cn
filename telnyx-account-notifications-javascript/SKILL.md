@@ -1,6 +1,5 @@
 ---
 name: "telnyx-account-notifications-javascript"
-name_ar: "إشعارات الحساب — JavaScript SDK"
 description: >-
   Configure notification channels and settings for account alerts and events. This skill provides JavaScript SDK examples.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - account
@@ -19,14 +17,10 @@ examples:
   - Use telnyx account notifications javascript for this task
   - Help me apply telnyx account notifications javascript to my current project
 name_zh: "Telnyx 账户通知设置（JavaScript）"
-description_ar: "هيّئ قنوات الإشعارات وإعداداتها لتنبيهات الحساب وأحداثه. توفّر هذه المهارة أمثلة JavaScript SDK."
 description_zh: "用 Telnyx Node.js SDK 配置账户告警与事件的通知渠道和接收设置。"
 examples_zh:
   - "用 JS SDK 给 Telnyx 账户设置用量告警通知"
   - "查一下现在有哪些账户通知渠道"
-examples_ar:
-  - "استخدم إشعارات الحساب — JavaScript SDK لهذه المهمة"
-  - "ساعدني في تطبيق إشعارات الحساب — JavaScript SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

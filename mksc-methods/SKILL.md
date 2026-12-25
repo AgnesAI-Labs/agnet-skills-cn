@@ -1,6 +1,5 @@
 ---
 name: "mksc-methods"
-name_ar: "منهجيات Marketing Science"
 description: >-
   Use when the empirical/analytical approach is the bottleneck for a Marketing Science manuscript — choosing among structural econometrics, analytical modeling, and model-disciplined causal/ML methods, and making the model estimable and identified. Designs the approach; it does not execute the estimation and counterfactuals (mksc-data-analysis).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - mksc
   - methods
@@ -17,14 +15,10 @@ examples:
   - Use mksc methods for this task
   - Help me apply mksc methods to my current project
 name_zh: "《Marketing Science》方法设计"
-description_ar: "استخدمه عندما يكون المنهج التجريبي/التحليلي هو العقبة لمخطوطة Marketing Science — الاختيار بين الاقتصاد القياسي البنيوي والنمذجة التحليلية والأساليب السببية/ML المنضبطة بالنموذج، وجعل النموذج قابلاً للتقدير ومحدّدًا. يصمم المنهج؛ ولا ينفّذ التقدير والحالات المضادة للواقع (mksc-data-analysis)."
 description_zh: "在营销学研究路径卡壳时，帮助在结构计量、分析建模和以模型为约束的因果/机器学习方法之间做选择，并厘清模型可估计化所需的参数、矩条件和归一化，把识别问题说具体。"
 examples_zh:
   - "我想量化需求并做政策模拟，Marketing Science 应该走结构模型还是约简式因果设计？"
   - "审稿人说我的设计识别不了结构参数，帮我检查矩条件和归一化假设"
-examples_ar:
-  - "استخدم منهجيات Marketing Science لهذه المهمة"
-  - "ساعدني في تطبيق منهجيات Marketing Science على مشروعي الحالي"
 ---
 
 # Methods & Identification (mksc-methods)

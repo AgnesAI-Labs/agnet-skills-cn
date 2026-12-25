@@ -1,6 +1,5 @@
 ---
 name: "nature-microbiology"
-name_ar: "Nature Microbiology"
 description: >-
   Use when targeting Nature Microbiology (Nat Microbiol) or deciding whether a microbiology or microbial-ecology manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - nature
   - microbiology
@@ -17,14 +15,10 @@ examples:
   - Use nature microbiology for this task
   - Help me apply nature microbiology to my current project
 name_zh: "《Nature Microbiology》期刊匹配"
-description_ar: "استخدمه عند استهداف Nature Microbiology (Nat Microbiol) أو تقرير ما إذا كانت مخطوطة أحياء دقيقة أو بيئة ميكروبية تناسب هذه المنصة. يشفّر ملاءمة المجلة، والتأطير، ومعيار المنهج والأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، وقواعد الرفض المكتبي."
 description_zh: "微生物学或微生物生态学稿件是否适合投 Nature Microbiology：覆盖细菌、古菌、病毒、真菌和原虫，要求机制新发现或对宿主—病原关系、微生物群落过程有观念推进，描述性工作不在收稿范围。"
 examples_zh:
   - "我这篇菌株鉴定论文投 Nature Microbiology 会直接拒稿吗？"
   - "按该刊标准评估这篇肠道微生物组研究的机制和普适意义"
-examples_ar:
-  - "استخدم Nature Microbiology لهذه المهمة"
-  - "ساعدني في تطبيق Nature Microbiology على مشروعي الحالي"
 ---
 
 # Nature Microbiology (nature-microbiology)

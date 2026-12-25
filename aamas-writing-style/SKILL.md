@@ -1,6 +1,5 @@
 ---
 name: "aamas-writing-style"
-name_ar: "أسلوب الكتابة AAMAS"
 description: >-
   Use when revising an AAMAS paper so the interaction contribution leads the first page, the solution concept or incentive property is named, the game and agents are legible, claims are paired with proofs or multiagent experiments, the argument fits eight two-column pages plus references, and the wording stays double-blind.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - aamas
   - style
@@ -17,14 +15,10 @@ examples:
   - Use aamas writing style for this task
   - Help me apply aamas writing style to my current project
 name_zh: "AAMAS 写作规范"
-description_ar: "يُستخدم عند مراجعة ورقة AAMAS بحيث تتصدر مساهمة التفاعل الصفحة الأولى، ويُسمّى مفهوم الحل أو خاصية الحوافز، وتكون اللعبة والوكلاء واضحين، وتُقرن الادعاءات بالبراهين أو تجارب متعددة الوكلاء، وتناسب الحجة ثماني صفحات بعمودين إضافة إلى المراجع، وتبقى الصياغة مزدوجة الإخفاء."
 description_zh: "按 AAMAS 口径修改论文：第一页先讲清交互贡献、点名解概念或激励性质、让博弈与智能体易于理解、每项主张配证明或多智能体实验，并压进 8 页双栏正文加参考文献且保持双盲。"
 examples_zh:
   - "帮我改写 AAMAS 论文第一页，让多智能体交互贡献更突出"
   - "这篇 AAMAS 稿件超页了，帮我压缩同时保留博弈定义和实验"
-examples_ar:
-  - "استخدم أسلوب الكتابة AAMAS لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب الكتابة AAMAS على مشروعي الحالي"
 ---
 
 # AAMAS Writing Style

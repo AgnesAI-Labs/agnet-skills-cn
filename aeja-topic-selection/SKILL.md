@@ -1,6 +1,5 @@
 ---
 name: "aeja-topic-selection"
-name_ar: "اختيار الموضوع AEJ: Applied"
 description: >-
   Use when deciding whether an applied-micro project belongs at the American Economic Journal: Applied Economics (AEJ: Applied) rather than AER, AEJ: Economic Policy, or a field journal, and what its central question should be. Sets venue fit and question scope; it does not design the identification (see aeja-identification).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - aeja
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use aeja topic selection for this task
   - Help me apply aeja topic selection to my current project
 name_zh: "《American Economic Journal: Applied Economics》选题定位"
-description_ar: "يُستخدم عند تقرير ما إذا كان مشروع اقتصاد تطبيقي جزئي ينتمي إلى American Economic Journal: Applied Economics (AEJ: Applied) بدل AER أو AEJ: Economic Policy أو مجلة تخصصية، وما يجب أن يكون سؤاله المركزي. يضع ملاءمة المحفل ونطاق السؤال؛ ولا يصمّم التعريف (راجع aeja-identification)."
 description_zh: "判断应用微观项目是否属于 AEJ: Applied 而非 AER、AEJ: Economic Policy 或领域期刊，并确定核心研究问题：要求有可信因果设计来回答具有广泛应用微观意义的经济问题。"
 examples_zh:
   - "我这个项目该投 AEJ Applied 还是 AEJ Economic Policy？"
   - "同一份数据有几种问法，帮我选一个最契合 AEJ Applied 的核心问题"
-examples_ar:
-  - "استخدم اختيار الموضوع AEJ: Applied لهذه المهمة"
-  - "ساعدني في تطبيق اختيار الموضوع AEJ: Applied على مشروعي الحالي"
 ---
 
 # Topic Selection & Venue Fit (aeja-topic-selection)

@@ -1,6 +1,5 @@
 ---
 name: "telnyx-10dlc-javascript"
-name_ar: "تسجيل 10DLC — JavaScript SDK"
 description: >-
   10DLC brand and campaign registration for US A2P messaging compliance. Assign phone numbers to campaigns.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - 10dlc
@@ -18,14 +16,10 @@ examples:
   - Use telnyx 10dlc javascript for this task
   - Help me apply telnyx 10dlc javascript to my current project
 name_zh: "Telnyx 10DLC 品牌活动注册（JavaScript）"
-description_ar: "تسجيل العلامات والحملات في 10DLC للامتثال لرسائل A2P في الولايات المتحدة. عيّن أرقام الهاتف للحملات."
 description_zh: "在 Node.js/JavaScript 项目里用 Telnyx SDK 完成 10DLC 品牌与活动注册，包括创建品牌、提交活动审核以及为活动分配电话号码。"
 examples_zh:
   - "用 JS SDK 创建 Telnyx 10DLC 品牌并提交活动申请"
   - "帮我把刚买的美国号码加进 10DLC 活动里"
-examples_ar:
-  - "استخدم تسجيل 10DLC — JavaScript SDK لهذه المهمة"
-  - "ساعدني في تطبيق تسجيل 10DLC — JavaScript SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

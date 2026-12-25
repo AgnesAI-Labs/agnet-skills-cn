@@ -1,6 +1,5 @@
 ---
 name: "telnyx-account-reports-ruby"
-name_ar: "تقارير الحساب — Ruby SDK"
 description: >-
   Generate and retrieve usage reports for billing, analytics, and reconciliation. This skill provides Ruby SDK examples.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - account
@@ -19,14 +17,10 @@ examples:
   - Use telnyx account reports ruby for this task
   - Help me apply telnyx account reports ruby to my current project
 name_zh: "Telnyx 账户用量报表（Ruby）"
-description_ar: "ولّد واسترجع تقارير الاستخدام للفوترة والتحليلات والمواءمة. توفّر هذه المهارة أمثلة Ruby SDK."
 description_zh: "在 Ruby 中通过 Telnyx SDK 查询账户用量报表，方便财务对账与用量分析。"
 examples_zh:
   - "用 Ruby SDK 下载 Telnyx 用量报表"
   - "用 Ruby 查看用量报表是否已生成"
-examples_ar:
-  - "استخدم تقارير الحساب — Ruby SDK لهذه المهمة"
-  - "ساعدني في تطبيق تقارير الحساب — Ruby SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

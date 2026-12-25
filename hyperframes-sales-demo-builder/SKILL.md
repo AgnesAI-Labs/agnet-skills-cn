@@ -1,6 +1,5 @@
 ---
 name: hyperframes-sales-demo-builder
-name_ar: "باني عروض المبيعات"
 description: >-
   Build a personalized product-demo or sales-walkthrough video in HyperFrames
   for a specific prospect or account — narrated screen-by-screen, branded to
@@ -13,7 +12,6 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - hyperframes
   - sales
@@ -23,15 +21,11 @@ examples:
   - Use hyperframes sales demo builder for this task
   - Help me apply hyperframes sales demo builder to my current project
 name_zh: "HyperFrames 定制销售演示视频"
-description_ar: "ابنِ فيديو عرض منتج مخصصًا أو جولة مبيعات في HyperFrames لعميل محتمل أو حساب محدد — يُروى شاشة بشاشة ويُهيَّأ بعلامتهم التجارية وينتهي بخطوة تالية واضحة. يحوّل العرض العام إلى أصل «صُنع خصيصًا لي» للتواصل الصادر أو المتابعة أو تسريع الصفقة. استخدمه عندما تريد إرسال فيديو مخصص بدل حجز مكالمة مباشرة أخرى."
 description_zh: >-
   针对特定潜客或客户账户，在 HyperFrames 中制作带品牌定制的产品演示或销售讲解视频，逐屏配旁白并给出明确的下一步行动，适合外呼、跟进和推进商机。
 examples_zh:
   - "给 Acme 公司做一个定制化的产品演示视频，突出他们关心的审批流程"
   - "第一次沟通后给客户发一支带他们公司名的两分钟讲解视频"
-examples_ar:
-  - "استخدم باني عروض المبيعات لهذه المهمة"
-  - "ساعدني في تطبيق باني عروض المبيعات على مشروعي الحالي"
 ---
 
 # HyperFrames Sales Demo Builder

@@ -1,6 +1,5 @@
 ---
 name: "rje-contribution-framing"
-name_ar: "تأطير المساهمة لـ RJE"
 description: >-
   Use to frame the contribution of a manuscript for The RAND Journal of Economics (RJE) so the industrial-organization advance is legible to the screening Editor and two referees within the hard page caps. Sharpens the one-sentence "so what"; it does not run the analysis.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - rje
   - contribution
@@ -18,14 +16,10 @@ examples:
   - Use rje contribution framing for this task
   - Help me apply rje contribution framing to my current project
 name_zh: "《The RAND Journal of Economics》贡献凝练"
-description_ar: "استخدمه لتأطير مساهمة مخطوطة لمجلة The RAND Journal of Economics (RJE) بحيث تكون القفزة في مجال التنظيم الصناعي واضحة لمحرر الفرز ولمحكمين اثنين ضمن سقف الصفحات الصارم. يشحذ الرسالة الجوهرية في جملة واحدة؛ ولا يشغّل التحليل."
 description_zh: "面向《The RAND Journal of Economics》（RJE）的快速编辑初筛，把产业组织论文的贡献凝练成一句可感知的「所以呢」，让主编和两位审稿人在严格页数上限内看到市场洞察而非方法练习。"
 examples_zh:
   - "帮我给这篇 RJE 产业组织论文写出一句话贡献"
   - "我的 RJE 引言读起来像方法练习，帮我重新框定贡献"
-examples_ar:
-  - "استخدم تأطير المساهمة لـ RJE لهذه المهمة"
-  - "ساعدني في تطبيق تأطير المساهمة لـ RJE على مشروعي الحالي"
 ---
 
 # Contribution Framing (rje-contribution-framing)

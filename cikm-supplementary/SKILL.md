@@ -1,6 +1,5 @@
 ---
 name: "cikm-supplementary"
-name_ar: "ملحق CIKM"
 description: >-
   Use when deciding what supporting material accompanies a CIKM submission given budgets that count appendices inside the page limit, structuring the in-PDF appendix versus the cited artifact, keeping both double-blind on the Full/Short tracks (Applied/Resource/Demo are single-blind), and handling the uncounted GenAI-disclosure and reference sections correctly.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cikm
   - supplementary
@@ -17,14 +15,10 @@ examples:
   - Use cikm supplementary for this task
   - Help me apply cikm supplementary to my current project
 name_zh: "CIKM 补充材料"
-description_ar: "تُستخدم عند تقرير المواد الداعمة التي تصاحب إرسال CIKM في ظل ميزانيات تحتسب الملاحق داخل حد الصفحات، وهيكلة ملحق داخل PDF مقابل المخرجات المستشهد بها، وإبقاء كليهما مزدوج التعمية في مسارات Full/Short (Applied/Resource/Demo أحادية التعمية)، والتعامل الصحيح مع أقسام إفصاح GenAI والمراجع غير المحتسبة."
 description_zh: "说明 CIKM 投稿在附录计入页数限制的前提下如何安排补充材料：区分 PDF 内附录与被引用的匿名制品，在 Full/Short 双盲与 Applied/Resource/Demo 单盲之间保持匿名，并正确处理不计页限的 GenAI 披露和参考文献部分。"
 examples_zh:
   - "CIKM full paper 只有 10 页，帮我决定哪些证明和提示词放正文附录、哪些放匿名制品"
   - "帮我检查 CIKM 补充材料有没有露出作者身份"
-examples_ar:
-  - "استخدم ملحق CIKM لهذه المهمة"
-  - "ساعدني في تطبيق ملحق CIKM على مشروعي الحالي"
 ---
 
 # CIKM Supplementary

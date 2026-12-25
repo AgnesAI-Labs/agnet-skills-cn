@@ -1,6 +1,5 @@
 ---
 name: growth-hacking
-name_ar: "نمو المنتج"
 description: >-
   Design and execute growth experiments for rapid user acquisition and
   retention. Use when tasks involve viral loops, referral programs, conversion
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - growth
   - marketing
@@ -25,15 +23,11 @@ examples:
   - Use growth hacking for this task
   - Help me apply growth hacking to my current project
 name_zh: "增长黑客"
-description_ar: "صمم ونفّذ تجارب نمو لاكتساب المستخدمين والاحتفاظ بهم بسرعة. استخدمه عندما تتضمن المهام الحلقات الفيروسية أو برامج الإحالة أو تحسين قمع التحويل أو استراتيجيات اختبار A/B أو تحليل CAC/LTV أو النمو المدفوع بالمنتج أو تحسين معدل التنشيط أو تحليل الأفواج أو توسيع نمو المستخدمين عبر التجريب المدفوع بالبيانات. يغطي دورة النمو كاملة من الاكتساب إلى الاحتفاظ."
 description_zh: >-
   设计并执行用户增长实验，覆盖激活、留存、获客、变现和推荐，包括病毒循环、漏斗优化、A/B 测试、CAC/LTV 分析和 cohort 分析。
 examples_zh:
   - "给这个 SaaS 产品设计一个带双向激励的推荐计划，并算算病毒系数。"
   - "分析我们的注册转化漏斗，找出流失最严重的环节并提出 A/B 测试方案。"
-examples_ar:
-  - "استخدم نمو المنتج لهذه المهمة"
-  - "ساعدني في تطبيق نمو المنتج على مشروعي الحالي"
 ---
 
 # Growth Hacking

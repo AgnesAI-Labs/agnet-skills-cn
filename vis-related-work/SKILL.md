@@ -1,6 +1,5 @@
 ---
 name: "vis-related-work"
-name_ar: "الأعمال السابقة في IEEE VIS"
 description: >-
   Use when positioning an IEEE VIS submission against the visualization literature across TVCG, the six VIS areas, EuroVis/CGF, PacificVis, and adjacent HCI/graphics venues, writing delta-first contrast rather than a citation catalog, keeping self-citations double-blind when opted in, and handling concurrent, preprint, and prior-version overlap for a TVCG journal article.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - vis
   - related
@@ -18,14 +16,10 @@ examples:
   - Use vis related work for this task
   - Help me apply vis related work to my current project
 name_zh: "IEEE VIS 相关工作"
-description_ar: "يُستخدم عند وضع تقديم IEEE VIS في سياق أدبيات التصور عبر TVCG ومجالات VIS الستة وEuroVis/CGF وPacificVis والمحافل المجاورة في التفاعل البشري-الحاسوبي والرسوميات، وكتابة تباين يبدأ بالفرق لا فهرس استشهادات، وإبقاء الاستشهادات الذاتية مزدوجة التعمية عند اختيار ذلك، والتعامل مع التداخل المتزامن والمسودات المسبقة والإصدارات السابقة لمقالة في مجلة TVCG."
 description_zh: "为 IEEE VIS 投稿定位可视化文献：覆盖 TVCG、VIS 六大领域、EuroVis/CGF、PacificVis 及相邻 HCI/图形会议，强调以差异为先的对比而非文献目录，处理双盲自引、同期投稿、预印本与旧版本重叠等 TVCG 期刊论文规则。"
 examples_zh:
   - "帮我按差异优先的方式重写 VIS 论文相关工作，说清与最近工作的区别"
   - "我的 VIS 论文有预印本和会议旧版，和 TVCG 的双盲与重复投稿规则怎么协调？"
-examples_ar:
-  - "استخدم الأعمال السابقة في IEEE VIS لهذه المهمة"
-  - "ساعدني في تطبيق الأعمال السابقة في IEEE VIS على مشروعي الحالي"
 ---
 
 # VIS Related Work

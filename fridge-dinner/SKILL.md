@@ -1,8 +1,6 @@
 ---
 name: fridge-dinner
-name_ar: "عشاء من الثلاجة"
 name_zh: 冰箱晚餐
-description_ar: "بناءً على المكونات المتوفرة حاليًا في الثلاجة، وعدد المتناولين، ووقت الطهي، والتفضيلات الغذائية، يوصي بأطباق منزلية مناسبة للوجبة الحالية، مع تركيبات مكونات وخطوات طهي سهلة الفهم. يستفيد بالكامل من المكونات الموجودة لتقليل الهدر وجعل الطهي اليومي أكثر سهولة."
 description: >-
   Based on the ingredients currently available in the refrigerator, the number of diners,
   cooking time, and dietary preferences, recommend home-cooked dishes suitable for the
@@ -14,11 +12,8 @@ description_zh: >-
 category: lifestyle
 category_name: Life Services
 category_name_zh: 生活服务
-category_name_ar: "خدمات الحياة"
 examples_zh:
   - 冰箱里有豆腐、香菇和西红柿，两个人，30分钟内开饭。请推荐晚餐。
-examples_ar:
-  - "لديّ توفو وفطر وطماطم في الثلاجة، أطبخ لشخصين، وعشاء خلال 30 دقيقة. أوصِ بعشاء."
 examples:
   - I have tofu, mushrooms, and tomatoes in the fridge, cooking for two, dinner within 30 minutes. Recommend a dinner.
 license: MIT

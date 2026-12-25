@@ -1,6 +1,5 @@
 ---
 name: "orchestrating-llm-attacks-with-pyrit"
-name_ar: "تنسيق هجمات LLM عبر PyRIT"
 description: >-
   Build automated multi-turn adversarial attacks against conversational LLM targets using Microsoft PyRIT's RedTeamingOrchestrator, CrescendoOrchestrator (gradual escalation), and TreeOfAttacksWithPruningOrchestrator (adaptive branching), with scorer feedback loops and persisted conversation memory. Use when single-shot LLM scanning is insufficient and you need multi-turn, scorer-driven AI red-team campaigns against a chatbot or agent.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - orchestrating
   - llm
@@ -19,14 +17,10 @@ examples:
   - Use orchestrating llm attacks with pyrit for this task
   - Help me apply orchestrating llm attacks with pyrit to my current project
 name_zh: "PyRIT 多轮 LLM 红队攻击编排"
-description_ar: "ابنِ هجمات عدائية آلية متعددة الأدوار ضد أهداف LLM المحادثية باستخدام RedTeamingOrchestrator من Microsoft PyRIT، وCrescendoOrchestrator (تصعيد تدريجي)، وTreeOfAttacksWithPruningOrchestrator (تفرع تكيفي)، مع حلقات تغذية راجعة من المقيّم وذاكرة محادثة محفوظة. استخدمه عندما لا يكفي الفحص أحادي الطلقة وتحتاج حملات فريق أحمر AI متعددة الأدوار قائمة على التقييم ضد روبوت محادثة أو وكيل."
 description_zh: "使用 Microsoft PyRIT 的 RedTeamingOrchestrator、CrescendoOrchestrator 和 TreeOfAttacksWithPruningOrchestrator 对对话式 LLM 构造自动化多轮对抗攻击，配合评分器反馈和持久化对话记忆评估聊天机器人与智能体。"
 examples_zh:
   - "用 PyRIT 的 CrescendoOrchestrator 对内部客服机器人做多轮越狱测试"
   - "给 PyRIT 配置攻击模型和评分模型，对自有 LLM 端点做自动化红队评估"
-examples_ar:
-  - "استخدم تنسيق هجمات LLM عبر PyRIT لهذه المهمة"
-  - "ساعدني في تطبيق تنسيق هجمات LLM عبر PyRIT على مشروعي الحالي"
 ---
 # Orchestrating LLM Attacks with PyRIT
 

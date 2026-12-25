@@ -1,6 +1,5 @@
 ---
 name: "jacs-writing-style"
-name_ar: "JACS: أسلوب الكتابة"
 description: >-
   Use when polishing prose to ACS house style and claim discipline for a Journal of the American Chemical Society (JACS) manuscript. Edits language, structure, and nomenclature — it does not add data or design figures.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jacs
   - style
@@ -17,14 +15,10 @@ examples:
   - Use jacs writing style for this task
   - Help me apply jacs writing style to my current project
 name_zh: "《Journal of the American Chemical Society》写作风格"
-description_ar: "يُستخدم عند صقل النثر وفق أسلوب ACS وانضباط الادعاءات لمخطوطة في مجلة الجمعية الأمريكية للكيمياء (JACS). يعدّل اللغة والبنية والتسميات، ولا يضيف بيانات أو يصمم رسومًا."
 description_zh: "按美国化学会（ACS）社内风格与学术断言规范润色《Journal of the American Chemical Society》（JACS）稿件，统一语言、结构与命名，规范 SI 单位、化合物编号和 ACS 顺序引用；只改文字，不补数据或设计图。"
 examples_zh:
   - "帮我把这篇 JACS 手稿的语言按 ACS 社内风格润色，去掉 novel 这类空泛夸大"
   - "检查我的 JACS 稿件里的化合物编号、SI 单位和 ACS 引用格式是否前后一致"
-examples_ar:
-  - "استخدم JACS: أسلوب الكتابة لهذه المهمة"
-  - "ساعدني في تطبيق JACS: أسلوب الكتابة على مشروعي الحالي"
 ---
 
 # ACS House Style and Claim Discipline (jacs-writing-style)

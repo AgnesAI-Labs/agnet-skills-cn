@@ -1,6 +1,5 @@
 ---
 name: market-sizing-analysis
-name_ar: "تحليل حجم السوق"
 description: >-
   Calculate TAM/SAM/SOM for market opportunities using top-down, bottom-up, and
   value theory methodologies. Use this skill when sizing markets, estimating
@@ -12,7 +11,6 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - market
   - sizing
@@ -21,15 +19,11 @@ examples:
   - Use market sizing analysis for this task
   - Help me apply market sizing analysis to my current project
 name_zh: "市场规模测算 TAM/SAM/SOM"
-description_ar: "احسب TAM/SAM/SOM لفرص السوق باستخدام منهجيات من الأعلى إلى الأسفل ومن الأسفل إلى الأعلى ونظرية القيمة. استخدم هذه المهارة عند قياس أحجام الأسواق أو تقدير الإيرادات القابلة للاستهداف أو التحقق من فرصة سوقية لمشروع جديد أو بناء تحليل سوق جاهز للمستثمرين لعرض تقديمي للشركة الناشئة أو خطة عمل."
 description_zh: >-
   用自上而下、自下而上和价值理论三种方法计算 TAM、SAM、SOM，评估可寻址收入并为创业融资和商业计划准备投资人级市场分析。
 examples_zh:
   - "用自下而上方法估算我们产品的 TAM 和 SOM"
   - "帮我为融资路演准备一份市场规模分析"
-examples_ar:
-  - "استخدم تحليل حجم السوق لهذه المهمة"
-  - "ساعدني في تطبيق تحليل حجم السوق على مشروعي الحالي"
 ---
 
 # Market Sizing Analysis

@@ -1,6 +1,5 @@
 ---
 name: "telnyx-10dlc-go"
-name_ar: "تسجيل 10DLC — Go SDK"
 description: >-
   10DLC brand and campaign registration for US A2P messaging compliance. Assign phone numbers to campaigns.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - 10dlc
@@ -18,14 +16,10 @@ examples:
   - Use telnyx 10dlc go for this task
   - Help me apply telnyx 10dlc go to my current project
 name_zh: "Telnyx 10DLC 品牌活动注册（Go）"
-description_ar: "تسجيل العلامات والحملات في 10DLC للامتثال لرسائل A2P في الولايات المتحدة. عيّن أرقام الهاتف للحملات."
 description_zh: "在 Go 项目中用 Telnyx Go SDK 办理美国 A2P 短信 10DLC 品牌与活动注册，创建品牌实体、提交活动审核并把号码分配到活动。"
 examples_zh:
   - "用 Go SDK 注册 Telnyx 10DLC 品牌并把号码绑定到活动"
   - "用 Go 查一下 10DLC 活动为什么还没通过审核"
-examples_ar:
-  - "استخدم تسجيل 10DLC — Go SDK لهذه المهمة"
-  - "ساعدني في تطبيق تسجيل 10DLC — Go SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

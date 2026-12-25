@@ -1,6 +1,5 @@
 ---
 name: "webconf-artifact-evaluation"
-name_ar: "تقييم المنتجات المرافقة في WWW"
 description: >-
   Use when packaging datasets, models, or code for the Web Conference (WWW) Artifacts Available badge or for reviewer scrutiny, covering archival-repository choice, the light-verification bar, web-data licensing and takedown realities, anonymized artifacts during review, and what the badge does and does not certify.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - webconf
   - artifact
@@ -18,14 +16,10 @@ examples:
   - Use webconf artifact evaluation for this task
   - Help me apply webconf artifact evaluation to my current project
 name_zh: "WWW 产物评估"
-description_ar: "يُستخدم عند تجهيز مجموعات البيانات أو النماذج أو الكود للشارة Artifacts Available في The Web Conference (WWW) أو لتدقيق المراجعين، ويغطي اختيار مستودع الحفظ، ومعيار التحقق الخفيف، وترخيص بيانات الويب وواقع الإزالة، والمنتجات المرافقة المجهولة الهوية أثناء المراجعة، وما تشهده الشارة وما لا تشهده."
 description_zh: "围绕 WWW 会议 Artifacts Available 徽章说明轻量核验门槛，覆盖归档仓库选择、Web 数据许可与下架风险、审稿期匿名产物以及徽章到底认证什么，帮你在审稿与最终版阶段打包数据集、模型或代码。"
 examples_zh:
   - "我要给 WWW 论文申请 Artifacts Available 徽章，该选哪个归档仓库、README 至少要写什么"
   - "Web 数据涉及平台许可，帮我规划审稿期匿名化的产物打包和 camera-ready 时的公开方式"
-examples_ar:
-  - "استخدم تقييم المنتجات المرافقة في WWW لهذه المهمة"
-  - "ساعدني في تطبيق تقييم المنتجات المرافقة في WWW على مشروعي الحالي"
 ---
 
 # Web Conference Artifact Evaluation

@@ -1,6 +1,5 @@
 ---
 name: "the-lancet"
-name_ar: "مجلة The Lancet"
 description: >-
   Use when targeting The Lancet or deciding whether a clinical medicine or global-health manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,21 +8,16 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - lancet
 examples:
   - Use the lancet for this task
   - Help me apply the lancet to my current project
 name_zh: "《The Lancet》期刊匹配"
-description_ar: "يُستخدم عند استهداف مجلة The Lancet أو تحديد ما إذا كانت مخطوطة في الطب السريري أو الصحة العالمية تناسب هذه الوجهة. يشفّر ملاءمة المجلة وتأطير العمل ومعيار المنهج والأدلة وأسلوب المجلة وإعادة فحص التقديم الرسمي وتقارير الرفض الإداري."
 description_zh: "判断临床医学或全球健康稿件是否适合投《The Lancet》：该刊发表高影响力的临床研究、全球健康和政策分析，评估选题重要性、证据门槛与行文体例，并预判桌拒可能。"
 examples_zh:
   - "这篇全球健康政策分析适合投 The Lancet 吗，影响力和证据够不够"
   - "按《柳叶刀》的投稿标准和体例帮我评估这篇临床研究稿件"
-examples_ar:
-  - "استخدم مجلة The Lancet لهذه المهمة"
-  - "ساعدني في تطبيق مجلة The Lancet على مشروعي الحالي"
 ---
 
 # The Lancet (the-lancet)

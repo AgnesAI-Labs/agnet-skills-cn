@@ -1,23 +1,17 @@
 ---
 name: terraform-azurerm-set-diff-analyzer
-name_ar: "محلّل فروق مجموعات AzureRM في Terraform"
 name_zh: "Terraform Set Diff 分析"
-description_ar: "حلّل مخرجات خطة Terraform بصيغة JSON لمزوّد AzureRM للتمييز بين فروق إيجابية خاطئة (تغييرات ترتيبية فقط في السمات من نوع Set) وتغييرات الموارد الفعلية. استخدمه عند مراجعة مخرجات خطة terraform لموارد Azure مثل Application Gateway وLoad Balancer وFirewall وFront Door وNSG وموارد أخرى بسمات من نوع Set تسبب فروقًا زائفة بسبب تغييرات الترتيب الداخلي."
 description: Analyze Terraform plan JSON output for AzureRM Provider to distinguish between false-positive diffs (order-only changes in Set-type attributes) and actual resource changes. Use when reviewing terraform plan output for Azure resources like Application Gateway, Load Balancer, Firewall, Front Door, NSG, and other resources with Set-type attributes that cause spurious diffs due to internal ordering changes.
 description_zh: "分析 Terraform plan JSON（AzureRM Provider），区分 Set 类型属性因内部顺序变化导致的假阳性 diff 与真实资源变更，适用于 Application Gateway、Firewall、Front Door 等。plan 看起来一堆变更但实际没动时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Why does our plan show changes we didn't make?"
   - "Filter the order-only diffs in this plan"
 examples_zh:
   - "plan 里怎么冒出这些没改过的变更？"
   - "把纯顺序变化的 diff 过滤掉"
-examples_ar:
-  - "لماذا تعرض خطتنا تغييرات لم نجريها؟"
-  - "رشّح الفروق الترتيبية فقط في هذه الخطة"
 author: GitHub
 version: 1.0.0
 tags:

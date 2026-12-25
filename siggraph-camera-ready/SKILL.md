@@ -1,6 +1,5 @@
 ---
 name: "siggraph-camera-ready"
-name_ar: "النسخة النهائية لـ SIGGRAPH"
 description: >-
   Use when preparing the final version of a conditionally accepted SIGGRAPH / SIGGRAPH Asia Technical Paper for publication in ACM Transactions on Graphics, covering the second-stage committee verification, TOG journal metadata and DOI, ACM rights and CCS concepts, final results video and representative image, and permanent code/data links.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - siggraph
   - camera
@@ -18,14 +16,10 @@ examples:
   - Use siggraph camera ready for this task
   - Help me apply siggraph camera ready to my current project
 name_zh: "SIGGRAPH 最终版准备"
-description_ar: "يُستخدم عند إعداد النسخة النهائية لورقة SIGGRAPH / SIGGRAPH Asia Technical Paper مقبولة مشروطًا للنشر في ACM Transactions on Graphics، ويغطي تحقق اللجنة في المرحلة الثانية، وبيانات مجلة TOG الوصفية وDOI، وحقوق ACM ومفاهيم CCS، وفيديو النتائج النهائي والصورة التمثيلية، وروابط الشيفرة/البيانات الدائمة."
 description_zh: "准备有条件录用的 SIGGRAPH / SIGGRAPH Asia 技术论文最终版，完成二阶段委员会核验、TOG 期刊元数据与 DOI、ACM 版权和 CCS 分类、最终结果视频与代表图，以及长期代码数据链接。"
 examples_zh:
   - "SIGGRAPH 条件录用转正后，最终版要准备哪些 TOG 元数据？"
   - "帮我检查 SIGGRAPH camera-ready 的版权、代表图和结果视频"
-examples_ar:
-  - "استخدم النسخة النهائية لـ SIGGRAPH لهذه المهمة"
-  - "ساعدني في تطبيق النسخة النهائية لـ SIGGRAPH على مشروعي الحالي"
 ---
 
 # SIGGRAPH Camera-Ready

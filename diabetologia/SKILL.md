@@ -1,6 +1,5 @@
 ---
 name: "diabetologia"
-name_ar: "Diabetologia"
 description: >-
   Use when targeting Diabetologia or deciding whether a diabetes clinical, epidemiological, or basic/translational study fits this venue. Encodes the journal's diabetes-focused fit across the evidence spectrum, the mechanistic and methodological bar, reporting-guideline and registration requirements, EASD house style, official-submission re-check, and desk-reject heuristics. Venue-fit aid only, not clinical advice.
 author: "brycewang-stanford"
@@ -9,21 +8,16 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - diabetologia
 examples:
   - Use diabetologia for this task
   - Help me apply diabetologia to my current project
 name_zh: "《Diabetologia》期刊匹配"
-description_ar: "استخدمها عند استهداف Diabetologia أو تقرير ما إذا كانت دراسة سريرية أو وبائية أو أساسية/ترجمية حول السكري تناسب هذه المنصة. ترمّز ملاءمة المجلة المرتكزة على السكري عبر طيف الأدلة، والمعيار الميكانيكي والمنهجي، ومتطلبات إرشادات الإبلاغ والتسجيل، وأسلوب EASD الداخلي، وإعادة التحقق الرسمي عند التقديم، واستدلالات الرفض المكتبي. أداة لملاءمة المنصة فقط، وليست استشارة سريرية."
 description_zh: "面向 EASD 旗舰刊 Diabetologia 的选刊与定位工具，覆盖临床、流行病学及基础转化糖尿病研究的匹配度、机制和方法学门槛、报告指南与注册要求，以及 EASD 格式和拒稿风险判断。"
 examples_zh:
   - "我的胰岛 β 细胞机制研究适不适合投 Diabetologia，还是更适合临床内分泌刊物？"
   - "按 Diabetologia 的要求检查这篇糖尿病队列研究：报告指南、注册信息和 EASD 格式还缺什么？"
-examples_ar:
-  - "استخدم Diabetologia لهذه المهمة"
-  - "ساعدني في تطبيق Diabetologia على مشروعي الحالي"
 ---
 
 # Diabetologia (diabetologia)

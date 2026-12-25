@@ -1,6 +1,5 @@
 ---
 name: "nejm-statistics"
-name_ar: "إحصاءات NEJM"
 description: >-
   Use to enforce NEJM's clinical statistical reporting — confidence intervals over bare P values, the pre-specified intention-to-treat primary analysis, multiplicity control for secondary endpoints, pre-specified subgroups with interaction tests, missing-data handling, and absolute risk with NNT alongside relative measures.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - nejm
   - statistics
@@ -17,14 +15,10 @@ examples:
   - Use nejm statistics for this task
   - Help me apply nejm statistics to my current project
 name_zh: "《The New England Journal of Medicine》统计分析"
-description_ar: "استخدمه لفرض تقارير NEJM الإحصائية السريرية — فترات الثقة بدلاً من قيم P المجردة، وتحليل النية للعلاج الأساسي المحدد مسبقًا، وضبط التعددية لنقاط النهاية الثانوية، ومجموعات فرعية محددة مسبقًا باختبارات التفاعل، ومعالجة البيانات المفقودة، والخطر المطلق مع NNT إلى جانب المقاييس النسبية."
 description_zh: "落实《The New England Journal of Medicine》（NEJM）的临床统计报告要求：主要和次要结局给出效应估计与 95% 置信区间并写精确 P 值，首要分析用预先设定的意向治疗人群，控制多重比较、缺失数据和亚组交互检验，并报告绝对风险与 NNT。"
 examples_zh:
   - "NEJM 审稿要求主要分析必须是 ITT，帮我检查统计方法和报告"
   - "帮我把这篇临床稿件的结果改成置信区间加绝对风险和 NNT 的写法"
-examples_ar:
-  - "استخدم إحصاءات NEJM لهذه المهمة"
-  - "ساعدني في تطبيق إحصاءات NEJM على مشروعي الحالي"
 ---
 
 # Clinical Statistics & Reporting (nejm-statistics)

@@ -1,6 +1,5 @@
 ---
 name: duckdb
-name_ar: "DuckDB"
 description: >-
   DuckDB is an in-process analytical database that runs embedded inside your
   application with zero external dependencies. It can query CSV, Parquet, and
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - database
   - analytics
@@ -24,15 +22,11 @@ examples:
   - Use duckdb for this task
   - Help me apply duckdb to my current project
 name_zh: "DuckDB 分析数据库"
-description_ar: "DuckDB قاعدة بيانات تحليلية داخل العملية تعمل مضمّنة داخل تطبيقك دون تبعيات خارجية. تستطيع الاستعلام مباشرةً عن ملفات CSV وParquet وJSON دون تحميلها في جداول أولًا، ما يجعلها مثالية لاستكشاف البيانات المحلي، وخطوط ETL، وأحمال التحليل التي يكون فيها تشغيل خادم مبالغًا فيه."
 description_zh: >-
   DuckDB 是进程内嵌的分析型 SQL 数据库，无需服务器，可直接用 SQL 查询 CSV、Parquet 和 JSON 文件，适合本地数据探索、ETL 和分析负载。
 examples_zh:
   - "用 DuckDB 直接查询这个 Parquet 文件，按月份统计销售额"
   - "帮我把多个 CSV 文件合并导出成分区 Parquet，并查看元数据"
-examples_ar:
-  - "استخدم DuckDB لهذه المهمة"
-  - "ساعدني في تطبيق DuckDB على مشروعي الحالي"
 ---
 
 # DuckDB

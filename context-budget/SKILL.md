@@ -1,23 +1,17 @@
 ---
 name: context-budget
-name_ar: "ميزانية السياق"
 name_zh: "上下文预算审计"
-description_ar: "يدقق استهلاك نافذة سياق Claude Code عبر الوكلاء والمهارات وخوادم MCP والقواعد. يحدد المكونات المتضخمة والمكررة ويولّد توصيات لتوفير الرموز مرتبة حسب الأولوية."
 description: エージェント、スキル、MCPサーバー、ルールにわたってClaude Codeのコンテキストウィンドウ消費を監査します。肥大化、冗長なコンポーネントを特定し、優先順位付けされたトークン節約の推奨事項を生成します。
 description_zh: "审计 Claude Code 会话中智能体、技能、MCP 服务器与规则占用的上下文窗口，找出臃肿和冗余组件，给出按优先级排序的 token 节省建议。会话变慢或输出质量下降时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Audit my context window consumption"
   - "Which components are eating my tokens?"
 examples_zh:
   - "审计一下我的上下文窗口占用"
   - "哪些组件在吃我的 token？"
-examples_ar:
-  - "دقّق استهلاك نافذة السياق لدي"
-  - "أي المكونات تستهلك رموزي؟"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

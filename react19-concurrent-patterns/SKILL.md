@@ -1,23 +1,17 @@
 ---
 name: react19-concurrent-patterns
-name_ar: "الأنماط المتزامنة في React 19"
 name_zh: "React19 并发模式"
-description_ar: "احتفظ بأنماط التزامن في React 18 وتبنَّ APIs الخاصة بـ React 19 (useTransition، useDeferredValue، Suspense، use()، useOptimistic، Actions) أثناء الترحيل."
 description: Preserve React 18 concurrent patterns and adopt React 19 APIs (useTransition, useDeferredValue, Suspense, use(), useOptimistic, Actions) during migration.
 description_zh: "迁移到 React 19 时双管齐下：保留不可破坏的 React 18 并发模式，并采用 React 19 新 API（useTransition、useDeferredValue、use()、useOptimistic、Actions）。做 React 19 迁移时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Adopt useOptimistic in this form"
   - "Keep the 18 patterns while upgrading"
 examples_zh:
   - "在表单里用上 useOptimistic"
   - "升级时保住 18 的并发行为"
-examples_ar:
-  - "تبنَّ useOptimistic في هذا النموذج"
-  - "احتفظ بأنماط 18 أثناء الترقية"
 author: GitHub
 version: 1.0.0
 tags:

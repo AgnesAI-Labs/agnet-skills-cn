@@ -1,23 +1,17 @@
 ---
 name: build-evidence-map
-name_ar: "بناء خريطة الأدلة"
 name_zh: "证据地图"
-description_ar: "يبني خريطة أدلة قابلة للتدقيق لاختيار تقني متنازع عليه أو توليف بحثي أو مراجعة مقترح أو قرار ذي عواقب. تُستخدم عندما يجب على Copilot الحفاظ على الأدلة الداعمة والمناقضة والمؤهِّلة والمفقودة بمواقع مصادر دقيقة بدل طيّ الخلاف في نثر."
 description: Build an auditable evidence map for a contested technical choice, research synthesis, proposal review, or consequential decision. Use when Copilot must preserve supporting, contradicting, qualifying, and missing evidence with exact source regions instead of collapsing disagreement into prose.
 description_zh: "为有争议的技术选择、研究综述、方案评审或重大决策构建可审计的证据地图：精确到来源位置地保留支持、反对、限定与缺失的证据，而不是把分歧糊成一团文字。做有争议决策时使用。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 examples:
   - "Map the evidence for and against this choice"
   - "Build an evidence map for this decision"
 examples_zh:
   - "把支持和反对这个选择的证据列出来"
   - "为这个决策建一张证据地图"
-examples_ar:
-  - "ارسم خريطة الأدلة لصالح هذا الاختيار وضده"
-  - "ابنِ خريطة أدلة لهذا القرار"
 author: GitHub
 version: 1.0.0
 tags:

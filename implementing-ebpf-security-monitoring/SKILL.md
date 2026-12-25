@@ -1,6 +1,5 @@
 ---
 name: "implementing-ebpf-security-monitoring"
-name_ar: "تنفيذ المراقبة الأمنية باستخدام eBPF"
 description: >-
   'Implements eBPF-based security monitoring using Cilium Tetragon for real-time process execution tracking, network connection observability, file access auditing, and runtime enforcement. Covers TracingPolicy CRD authoring with kprobe/tracepoint hooks, in-kernel filtering via matchArgs/matchBinaries selectors, JSON event export, and integration with SIEM pipelines. Use when building kernel-level runtime security observability for Linux hosts or Kubernetes clusters. '
 author: "mukul975"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - ebpf
   - security
@@ -17,14 +15,10 @@ examples:
   - Use implementing ebpf security monitoring for this task
   - Help me apply implementing ebpf security monitoring to my current project
 name_zh: "eBPF 安全监控"
-description_ar: "ينفّذ المراقبة الأمنية القائمة على eBPF باستخدام Cilium Tetragon لتتبع تنفيذ العمليات في الوقت الفعلي ومراقبة الاتصالات الشبكية وتدقيق الوصول إلى الملفات والإنفاذ أثناء التشغيل. يغطي تأليف TracingPolicy CRD بخطافات kprobe/tracepoint والتصفية داخل النواة عبر محددات matchArgs/matchBinaries وتصدير أحداث JSON والتكامل مع مسارات SIEM. استخدمه عند بناء مراقبة أمنية على مستوى النواة للمضيفات Linux أو عناقيد Kubernetes."
 description_zh: "使用 Cilium Tetragon 做内核级 eBPF 运行时安全，实时跟踪进程执行、网络连接和文件访问；编写 kprobe/tracepoint 的 TracingPolicy，用 matchArgs、matchBinaries 在核内过滤后以 JSON 导出到 SIEM。"
 examples_zh:
   - "用 Tetragon 写一条 TracingPolicy，监控容器里执行 /bin/sh 的进程并告警"
   - "怎么用 matchBinaries 在内核里过滤事件，只把可疑进程的执行记录送到 SIEM？"
-examples_ar:
-  - "استخدم تنفيذ المراقبة الأمنية باستخدام eBPF لهذه المهمة"
-  - "ساعدني في تطبيق تنفيذ المراقبة الأمنية باستخدام eBPF على مشروعي الحالي"
 ---
 
 # Implementing eBPF Security Monitoring

@@ -1,6 +1,5 @@
 ---
 name: "nsdi-related-work"
-name_ar: "العمل ذو الصلة في NSDI"
 description: >-
   Use when positioning an NSDI submission against the networked-systems literature — covering the NSDI/SIGCOMM/OSDI/SOSP lanes plus both accepted-paper cohorts of the current edition, verifying venues against dblp and open-access USENIX proceedings, and handling self-citations and concurrent submissions under double-blind rules.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - nsdi
   - related
@@ -18,14 +16,10 @@ examples:
   - Use nsdi related work for this task
   - Help me apply nsdi related work to my current project
 name_zh: "NSDI 相关工作"
-description_ar: "استخدمه عند تحديد موقع تقديم NSDI مقابل أدبيات الأنظمة الشبكية — تغطية مسارات NSDI/SIGCOMM/OSDI/SOSP إضافة إلى دفعتي الأوراق المقبولة للإصدار الحالي، والتحقق من المنصات عبر dblp ووقائع USENIX المفتوحة، والتعامل مع الاستشهادات الذاتية والتقديمات المتزامنة ضمن قواعد التعمية المزدوجة."
 description_zh: "把 NSDI 投稿定位到网络系统文献中：覆盖 NSDI/SIGCOMM/OSDI/SOSP、当前届两批录用论文、IMC 测量与部署经验研究，用 dblp 和 USENIX 开放获取论文集核对出处，并处理双盲下的自引用与同期投稿。重点是说明相较已有系统，这项设计多做到了什么。"
 examples_zh:
   - "帮我重写 NSDI 论文的相关工作，补齐 SIGCOMM 和 OSDI 里的直接竞争者"
   - "双盲评审下我该怎么引用自己的 NSDI 前作并说明差异？"
-examples_ar:
-  - "استخدم العمل ذو الصلة في NSDI لهذه المهمة"
-  - "ساعدني في تطبيق العمل ذو الصلة في NSDI على مشروعي الحالي"
 ---
 
 # NSDI Related Work

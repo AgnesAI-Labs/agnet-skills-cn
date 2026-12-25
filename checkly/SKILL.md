@@ -1,6 +1,5 @@
 ---
 name: checkly
-name_ar: "Checkly"
 description: >-
   Checkly is a synthetic monitoring platform that runs API checks and Playwright
   browser checks from locations worldwide and lets you define them as code with
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 tags:
   - synthetic-monitoring
   - e2e-testing
@@ -24,15 +22,11 @@ examples:
   - Use checkly for this task
   - Help me apply checkly to my current project
 name_zh: "Checkly 合成监控"
-description_ar: "Checkly منصة مراقبة تركيبية تشغّل فحوصات API وفحوصات متصفح Playwright من مواقع حول العالم وتتيح تعريفها ككود باستخدام Checkly CLI. تُستخدم عندما يطلب مطوّر إعداد المراقبة ككود، أو كتابة فحوصات API أو متصفح، أو تهيئة تنبيهات Slack أو البريد، أو تشغيل الفحوصات في CI بعد النشر، أو تحويل اختبارات Playwright إلى مراقبات إنتاج."
 description_zh: >-
   用 Checkly 编写 API 检查和 Playwright 浏览器检查并全球定时运行，支持监控即代码、Slack 告警以及在部署后于 CI 中执行检查。
 examples_zh:
   - "帮我用 Checkly CLI 每分钟检查一次公开 API，失败时发 Slack 告警"
   - "把现有的 Playwright 测试接入 Checkly 作为生产环境监控"
-examples_ar:
-  - "استخدم Checkly لهذه المهمة"
-  - "ساعدني في تطبيق Checkly على مشروعي الحالي"
 ---
 
 # Checkly — Synthetic Monitoring and Testing

@@ -1,6 +1,5 @@
 ---
 name: "aer-insights"
-name_ar: "AER: Insights"
 description: >-
   Use when targeting AER: Insights or deciding whether a short-format economics manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - aer
   - insights
@@ -17,14 +15,10 @@ examples:
   - Use aer insights for this task
   - Help me apply aer insights to my current project
 name_zh: "《American Economic Review: Insights》期刊匹配"
-description_ar: "يُستخدم عند استهداف AER: Insights أو تقرير مدى ملاءمة مخطوطة اقتصادية قصيرة الصيغة لهذا المحفل. يضبط ملاءمة المجلة، والتأطير، وعتبة الطريقة والأدلة، والأسلوب الداخلي، وإعادة فحص التقديم الرسمي، ومحددات الرفض السريع."
 description_zh: "评估一篇短格式经济学论文是否适合投《American Economic Review: Insights》（AER: Insights），解读其单一重要洞见定位、方法与证据门槛、AEA 体例和投稿前复核要点，并给出可能被直接退稿的雷区。"
 examples_zh:
   - "我这篇只有一个核心结果的短文适合投 AER Insights 吗？"
   - "AER Insights 的定位和 AER 有什么不同，帮我看看该投哪个"
-examples_ar:
-  - "استخدم AER: Insights لهذه المهمة"
-  - "ساعدني في تطبيق AER: Insights على مشروعي الحالي"
 ---
 
 # AER: Insights (aer-insights)

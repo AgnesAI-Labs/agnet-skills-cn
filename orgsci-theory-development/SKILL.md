@@ -1,6 +1,5 @@
 ---
 name: "orgsci-theory-development"
-name_ar: "تطوير نظرية OrgSci"
 description: >-
   Use when building or sharpening the theory for an Organization Science manuscript — articulating the organizational mechanism, bridging micro-macro levels, and deciding between a priori deductive theorizing and inductive grounded theory building. Develops the theory; it does not frame the contribution statement (orgsci-contribution-framing) or run the analysis (orgsci-data-analysis).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - orgsci
   - theory
@@ -18,14 +16,10 @@ examples:
   - Use orgsci theory development for this task
   - Help me apply orgsci theory development to my current project
 name_zh: "《Organization Science》理论构建"
-description_ar: "استخدمه عند بناء نظرية لمخطوطة Organization Science أو شحذها — توضيح الآلية التنظيمية، والجمع بين المستويين الجزئي والكلي، والاختيار بين التنظير الاستنباطي القبلي وبناء النظرية المجذرة الاستقرائي. يطوّر النظرية؛ ولا يؤطر بيان المساهمة (orgsci-contribution-framing) ولا يشغّل التحليل (orgsci-data-analysis)."
 description_zh: "打磨 Organization Science 稿件的理论：阐明组织机制、打通微观与宏观层次，并明确选择先验演绎的理论化还是归纳式扎根理论建构。技能会检查假设或命题是否只停留在描述性关联、是否缺少“理论引擎”，但不负责贡献陈述或数据分析。"
 examples_zh:
   - "审稿人问我的论文理论引擎是什么，帮我按 Organization Science 的标准补足机制"
   - "我手上有丰富的归纳数据，怎么在 Organization Science 构建而不是检验理论？"
-examples_ar:
-  - "استخدم تطوير نظرية OrgSci لهذه المهمة"
-  - "ساعدني في تطبيق تطوير نظرية OrgSci على مشروعي الحالي"
 ---
 
 # Theory Development (orgsci-theory-development)

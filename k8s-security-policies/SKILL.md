@@ -1,6 +1,5 @@
 ---
 name: k8s-security-policies
-name_ar: "سياسات أمان Kubernetes"
 description: >-
   Implement Kubernetes security policies including NetworkPolicy,
   PodSecurityPolicy, and RBAC for production-grade security. Use when securing
@@ -12,7 +11,6 @@ license: MIT
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - k8s
   - security
@@ -21,15 +19,11 @@ examples:
   - Use k8s security policies for this task
   - Help me apply k8s security policies to my current project
 name_zh: "Kubernetes 安全策略"
-description_ar: "ينفّذ سياسات أمان Kubernetes بما يشمل NetworkPolicy وPodSecurityPolicy وRBAC لأمان بمستوى الإنتاج. استخدمه عند تأمين عناقيد Kubernetes، أو تنفيذ عزل الشبكة، أو فرض معايير أمان الحاويات (pods)."
 description_zh: >-
   为 Kubernetes 集群配置 NetworkPolicy、Pod 安全标准、RBAC 和准入控制，实现网络隔离与最小权限访问，满足生产级安全与合规要求。
 examples_zh:
   - "按 Restricted 标准给 prod 命名空间加上 Pod 安全策略"
   - "配置 NetworkPolicy，只允许前端访问后端和 DNS"
-examples_ar:
-  - "استخدم سياسات أمان Kubernetes لهذه المهمة"
-  - "ساعدني في تطبيق سياسات أمان Kubernetes على مشروعي الحالي"
 ---
 
 # Kubernetes Security Policies

@@ -1,6 +1,5 @@
 ---
 name: "finman-workflow"
-name_ar: "سير عمل Financial Management"
 description: >-
   Use when deciding which finman-* sub-skill to invoke next, or when sequencing manuscript work from topic selection through rebuttal for a Financial Management (FM) submission. Routes — it does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - finman
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use finman workflow for this task
   - Help me apply finman workflow to my current project
 name_zh: "《Financial Management》项目流程"
-description_ar: "يُستخدم عند تقرير أي مهارة فرعية finman-* تستدعيها تاليًا، أو عند ترتيب عمل المخطوطة من اختيار الموضوع إلى الرد على المحكمين لتقديم إلى Financial Management (FM). يوجّه المهارات المتخصصة ولا يحل محلها."
 description_zh: "Financial Management 投稿的工作流路由，按稿件所处阶段提示应调用哪个 finman 子技能，从选题、识别、稳健性到审稿回复排好顺序。"
 examples_zh:
   - "我的 Financial Management 稿件刚定好题目，接下来该依次做哪些步骤？"
   - "帮我规划从选题到 rebuttal 的 FM 投稿流程"
-examples_ar:
-  - "استخدم سير عمل Financial Management لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل Financial Management على مشروعي الحالي"
 ---
 
 # FM Workflow Router (finman-workflow)

@@ -1,6 +1,5 @@
 ---
 name: "imfer-identification"
-name_ar: "التعريف في IMF Economic Review"
 description: >-
   Use when the identification argument is the bottleneck for an IMF Economic Review (IMFER) manuscript — cross-country panel, high-frequency policy-surprise, crisis event study, narrative, or open-economy structural identification. Stress-tests the data-to-object mapping to IMFER's policy-relevant bar; it does not build the model (imfer-theory-model) or run the robustness suite (imfer-robustness).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - imfer
   - identification
@@ -17,14 +15,10 @@ examples:
   - Use imfer identification for this task
   - Help me apply imfer identification to my current project
 name_zh: "《IMF Economic Review》识别策略"
-description_ar: "استخدمه عندما تكون حجة التعريف عنق الزجاجة لمخطوطة في IMF Economic Review (IMFER) — لوحة عبر الدول، أو مفاجأة سياسة عالية التردد، أو دراسة حدث أزمة، أو سرد، أو تعريف بنيوي لاقتصاد مفتوح. يختبر بصرامة ربط البيانات بالكائن مقابل معيار الملاءمة للسياسة في IMFER؛ ولا يبني النموذج (imfer-theory-model) ولا يشغّل مجموعة المتانة (imfer-robustness)."
 description_zh: "当 IMF Economic Review 稿件的识别论证成为瓶颈时，对跨国面板、高频政策冲击、危机事件研究、叙事法和开放经济结构识别做压力测试，检验从数据到政策相关对象的映射是否站得住。"
 examples_zh:
   - "我的跨国面板政策效应用的是交错 DID，怎么按 IMF Economic Review 的标准补强识别论证？"
   - "高频货币政策冲击的排他性限制被质疑，帮我检查识别策略"
-examples_ar:
-  - "استخدم التعريف في IMF Economic Review لهذه المهمة"
-  - "ساعدني في تطبيق التعريف في IMF Economic Review على مشروعي الحالي"
 ---
 
 # Identification Strategy (imfer-identification)

@@ -1,6 +1,5 @@
 ---
 name: "attacking-entra-id-with-roadtools"
-name_ar: "مهاجمة Entra ID بـ ROADtools"
 description: >-
   Enumerate Microsoft Entra ID (Azure AD) tenants with ROADrecon and acquire, exchange, and abuse tokens (including primary refresh tokens) with roadtx. Use for authorized red-team enumeration of a tenant's directory objects or for token-based identity attacks against Entra ID you are explicitly authorized to test.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - attacking
   - entra
@@ -19,14 +17,10 @@ examples:
   - Use attacking entra id with roadtools for this task
   - Help me apply attacking entra id with roadtools to my current project
 name_zh: "ROADtools Entra ID 枚举与令牌攻击"
-description_ar: "يعدّد مستأجري Microsoft Entra ID (Azure AD) باستخدام ROADrecon ويحصل على الرموز ويبدلها ويسيء استخدامها (بما في ذلك رموز التحديث الأساسية) بـ roadtx. يُستخدم للتعداد المصرح به للفريق الأحمر لكائنات دليل المستأجر أو لهجمات الهوية القائمة على الرموز ضد Entra ID المصرح لك صراحة باختبارها."
 description_zh: "用 ROADtools 工具包对 Microsoft Entra ID 租户做安全测试：ROADrecon 将目录对象完整枚举进本地 SQLite 供离线分析，roadtx 获取、交换并滥用访问令牌与主刷新令牌（PRT），用于授权红队评估。"
 examples_zh:
   - "用 ROADrecon 把目标 Entra ID 租户的目录对象和条件访问策略导出到本地分析"
   - "用 roadtx 获取主刷新令牌并换取 Microsoft Graph 的访问令牌"
-examples_ar:
-  - "استخدم مهاجمة Entra ID بـ ROADtools لهذه المهمة"
-  - "ساعدني في تطبيق مهاجمة Entra ID بـ ROADtools على مشروعي الحالي"
 ---
 # Attacking Entra ID with ROADtools
 

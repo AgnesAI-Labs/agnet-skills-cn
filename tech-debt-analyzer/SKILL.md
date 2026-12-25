@@ -1,6 +1,5 @@
 ---
 name: tech-debt-analyzer
-name_ar: "محلّل الدين التقني"
 description: >-
   Scans codebases for technical debt signals and prioritizes them by business
   impact. Finds TODO/FIXME/HACK comments, outdated dependencies, code
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - technical-debt
   - code-quality
@@ -25,15 +23,11 @@ examples:
   - Use tech debt analyzer for this task
   - Help me apply tech debt analyzer to my current project
 name_zh: "技术债务影响分析"
-description_ar: "يفحص قواعد الشيفرة بحثًا عن مؤشرات الدين التقني ويرتّبها حسب الأثر التجاري. يجد تعليقات TODO/FIXME/HACK، والتبعيات القديمة، وتكرار الشيفرة، ويربطها بتاريخ git لتحديد نقاط سخونة الدين عالية التقلب. استخدمه عندما يسأل أحد عن الدين التقني، أو تدقيق جودة الشيفرة، أو أولويات إعادة الهيكلة، أو تقييم قابلية الصيانة. كلمات التفعيل: tech debt، code quality، refactoring، TODOs، maintainability، code health."
 description_zh: >-
   扫描代码库中的技术债信号，结合静态分析与 git 历史，找出 TODO/FIXME/HACK 注释、过时依赖和重复代码，并按业务影响排序高变更热点，适合制定重构优先级与可维护性评估。
 examples_zh:
   - "帮我扫描这个仓库的技术债，按业务影响排出最该先重构的模块"
   - "统计代码里的 TODO 和 FIXME，结合提交频率看看哪些文件风险最高"
-examples_ar:
-  - "استخدم محلّل الدين التقني لهذه المهمة"
-  - "ساعدني في تطبيق محلّل الدين التقني على مشروعي الحالي"
 ---
 
 # Technical Debt Analyzer

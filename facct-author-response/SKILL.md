@@ -1,6 +1,5 @@
 ---
 name: "facct-author-response"
-name_ar: "رد المؤلف في ACM FAccT"
 description: >-
   Use when drafting ACM FAccT author responses — above all the Revise-round rebuttal that FAccT 2027 submits together with the revised paper, addressing Area-Chair-prioritized concerns from a mixed CS+law+social-science panel, mapping each to a concrete change, and surviving the re-review while keeping mutual anonymity (plus the short factual-correction rebuttal FAccT 2026 ran before its first decision).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - facct
   - author
@@ -18,14 +16,10 @@ examples:
   - Use facct author response for this task
   - Help me apply facct author response to my current project
 name_zh: "FAccT 审稿回复"
-description_ar: "يُستخدم عند صياغة ردود المؤلف في ACM FAccT — وقبل كل شيء رد الرفع في جولة المراجعة (Revise) الذي تقدمه FAccT 2027 مع الورقة المنقحة، ومعالجة المخاوف التي يحددها رؤساء المناطق بأولويتها من لجنة مختلطة من علوم الحوسبة والقانون والعلوم الاجتماعية، وربط كل منها بتغيير ملموس، والنجاة من إعادة المراجعة مع الحفاظ على السرية المتبادلة (إضافة إلى رد التصحيح الواقعي القصير الذي أجرته FAccT 2026 قبل قرارها الأول)."
 description_zh: "起草 FAccT 的作者回复，尤其是 2027 年 Revise 阶段随修改稿一同提交的 rebuttal：回应领域主席优先列出的、来自计算机、法律与社会科学混合评审池的关切，逐条对应具体修改并保持相互匿名。"
 examples_zh:
   - "FAccT 给了 Revise，随修改稿提交的 rebuttal 该怎么写？"
   - "审稿人来自法学和社会科学，他们的意见怎么在回复里逐条对应修改？"
-examples_ar:
-  - "استخدم رد المؤلف في ACM FAccT لهذه المهمة"
-  - "ساعدني في تطبيق رد المؤلف في ACM FAccT على مشروعي الحالي"
 ---
 
 # FAccT Author Response

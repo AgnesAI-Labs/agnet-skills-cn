@@ -7,10 +7,6 @@ category: "data"
 category_name: "Data Analysis"
 category_name_zh: "数据分析"
 examples_zh: ["帮我测算一个每天服务 1000 名用户的 AI 应用每月成本。"]
-name_ar: "حساب تكلفة تطبيقات الذكاء الاصطناعي"
-description_ar: "احسب تكاليف التأسيس والتشغيل والاستخدام لتطبيقات الذكاء الاصطناعي، وقارن سيناريوهات الميزانية ونقطة التعادل بين استخدام API وتشغيل وحدات معالجة الرسوميات محلياً."
-category_name_ar: "تحليل البيانات"
-examples_ar: ["قدّر التكلفة الشهرية لتطبيق ذكاء اصطناعي يخدم ألف مستخدم يومياً."]
 license: MIT
 metadata:
   author: "kiki 77 (debraday885-lab)"

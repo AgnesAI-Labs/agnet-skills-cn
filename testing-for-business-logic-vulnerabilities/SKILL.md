@@ -1,6 +1,5 @@
 ---
 name: "testing-for-business-logic-vulnerabilities"
-name_ar: "اختبار ثغرات منطق العمل"
 description: >-
   Manually identifies flaws in application business logic - price manipulation, multi-step workflow bypass, and privilege escalation - by intercepting and modifying requests with Burp Suite, going beyond what automated vulnerability scanners detect. Use for e-commerce checkout/cart flows, voucher and rewards systems, or any assessment where scanners find little but business rules need scrutiny.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - business
   - logic
@@ -18,14 +16,10 @@ examples:
   - Use testing for business logic vulnerabilities for this task
   - Help me apply testing for business logic vulnerabilities to my current project
 name_zh: "业务逻辑漏洞测试"
-description_ar: "يحدد يدويًا العيوب في منطق عمل التطبيقات مثل التلاعب بالأسعار وتجاوز سير العمل متعدد الخطوات وتصعيد الامتيازات عبر اعتراض الطلبات وتعديلها باستخدام Burp Suite، بما يتجاوز ما تكتشفه ماسحات الثغرات الآلية. يُستخدم لتدفقات الدفع والسلة في التجارة الإلكترونية أو أنظمة القسائم والمكافآت أو أي تقييم تجد فيه الماسحات القليل بينما تحتاج قواعد العمل إلى تدقيق."
 description_zh: "手工挖掘自动化扫描器难以发现的业务逻辑缺陷：改价、跳过购物车或多步流程、滥用优惠券与积分、绕过审批或提权，适用于电商结算、优惠系统和各类强业务规则场景。"
 examples_zh:
   - "帮我测试这个电商的结算流程，看能不能把订单金额改低或跳过支付步骤"
   - "优惠券系统可能有逻辑漏洞，帮我分析多步请求里哪些参数能篡改"
-examples_ar:
-  - "استخدم اختبار ثغرات منطق العمل لهذه المهمة"
-  - "ساعدني في تطبيق اختبار ثغرات منطق العمل على مشروعي الحالي"
 ---
 
 # Testing for Business Logic Vulnerabilities

@@ -1,6 +1,5 @@
 ---
 name: "performing-vlan-hopping-attack"
-name_ar: "هجوم VLAN Hopping"
 description: >-
   Simulates VLAN hopping attacks using switch spoofing and 802.1Q double tagging techniques in authorized lab environments to test VLAN segmentation effectiveness and switch port security. Use during an authorized penetration test to validate trunk port hardening, confirm DTP is disabled on access ports, and demonstrate Layer 2 segmentation bypass risk to network teams.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - vlan
   - hopping
@@ -18,14 +16,10 @@ examples:
   - Use performing vlan hopping attack for this task
   - Help me apply performing vlan hopping attack to my current project
 name_zh: "VLAN 跳跃攻击模拟"
-description_ar: "يحاكي هجمات VLAN hopping باستخدام انتحال المحوّل وتقنيات الوسم المزدوج 802.1Q في مختبرات مصرّح بها لاختبار فعالية تقسيم VLAN وأمان منافذ المحوّل. استخدمه أثناء اختبار اختراق مصرّح به للتحقق من تقوية منافذ trunk، وتأكيد تعطيل DTP على منافذ الوصول، وإثبات خطر تجاوز تقسيم الطبقة الثانية لفرق الشبكة."
 description_zh: "在授权实验环境中利用交换机欺骗和 802.1Q 双重标签实施 VLAN 跳跃，检验 VLAN 分段是否有效、trunk 端口是否加固、DTP 是否已在接入端口禁用，验证二层隔离绕过风险。"
 examples_zh:
   - "在测试交换机上模拟一下 VLAN 跳跃，看看能不能从办公 VLAN 跳到服务器 VLAN"
   - "帮我验证接入端口是不是都关了 DTP，并测试 802.1Q 双标签攻击是否可行"
-examples_ar:
-  - "استخدم هجوم VLAN Hopping لهذه المهمة"
-  - "ساعدني في تطبيق هجوم VLAN Hopping على مشروعي الحالي"
 ---
 # Performing VLAN Hopping Attack
 

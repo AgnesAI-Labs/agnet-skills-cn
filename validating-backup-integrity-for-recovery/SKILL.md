@@ -1,6 +1,5 @@
 ---
 name: "validating-backup-integrity-for-recovery"
-name_ar: "التحقق من سلامة النسخ الاحتياطية للاستعادة"
 description: >-
   Validates backup integrity through cryptographic hash verification, automated restore testing, corruption detection, and recoverability checks to confirm backups are reliable for disaster recovery and ransomware response. Use before relying on backups for recovery, when building post-backup validation pipelines, auditing backup infrastructure for compliance, or checking immutable/air-gapped backups for silent corruption or tampering.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - backup
   - integrity
@@ -18,14 +16,10 @@ examples:
   - Use validating backup integrity for recovery for this task
   - Help me apply validating backup integrity for recovery to my current project
 name_zh: "备份完整性验证"
-description_ar: "يتحقق من سلامة النسخ الاحتياطية عبر التحقق بالتجزئة التشفيرية واختبار الاستعادة المؤتمت وكشف التلف وفحوص الاسترداد للتأكد من أن النسخ الاحتياطية موثوقة لاستعادة الكوارث والاستجابة للفدية. يُستخدم قبل الاعتماد على النسخ الاحتياطية للاستعادة، أو عند بناء خطوط تحقق لاحقة للنسخ، أو تدقيق بنية النسخ الاحتياطي للامتثال، أو فحص النسخ غير القابلة للتغيير/المعزولة شبكيًا بحثًا عن تلف صامت أو تلاعب."
 description_zh: "通过加密哈希校验、自动化恢复测试、损坏检测和可恢复性检查验证备份是否可靠，发现静默数据损坏或篡改，适用于依赖备份做灾难恢复和勒索响应的场景及合规审计。"
 examples_zh:
   - "帮我给备份目录生成 SHA-256 基线清单，并写个定时校验脚本对比是否损坏"
   - "验证一下我们不可变备份和离线备份有没有被静默篡改"
-examples_ar:
-  - "استخدم التحقق من سلامة النسخ الاحتياطية للاستعادة لهذه المهمة"
-  - "ساعدني في تطبيق التحقق من سلامة النسخ الاحتياطية للاستعادة على مشروعي الحالي"
 ---
 # Validating Backup Integrity for Recovery
 

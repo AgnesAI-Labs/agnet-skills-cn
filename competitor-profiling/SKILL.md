@@ -1,23 +1,17 @@
 ---
 name: competitor-profiling
-name_ar: "ملفات المنافسين"
 name_zh: "竞品档案调研"
-description_ar: "عندما يريد المستخدم البحث عن المنافسين في ملفات مؤرخة، أو يسأل عن سعر منافس أو ادعاءاته أو ما يفعله، أو ما إذا كان استنتاج بشأنه منصفاً: التموضع، والتسعير، والميزات، والمراجعات، وSEO، والحقائق المرصودة تُفصل عن الاستدلال. لصفحات المقارنة، انظر competitors. لبطاقات المعركة، انظر sales-enablement. للحسابات التي تبيع لها، انظر prospecting. لكيفية نمو منافس، انظر reverse-engineer-marketing."
 description: "When the user wants to research competitors into dated profiles, or asks what a rival charges, claims, or is doing, or whether a conclusion about them is fair: positioning, pricing, features, reviews, SEO, observed facts kept apart from inference. For comparison pages, see competitors. For battle cards, see sales-enablement. For accounts you sell to, see prospecting. For how a competitor grew, see reverse-engineer-marketing."
 description_zh: "把竞品调研成带日期的结构化档案：定位、定价、功能、评论、SEO，观察事实与推断严格分开。想知道对手卖多少钱、宣称什么、做得如何时使用。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 examples:
   - "Research these competitors into profiles"
   - "Is it fair to say they raised prices?"
 examples_zh:
   - "把这几家竞品调研成档案"
   - "说他家涨价了这个结论站得住吗？"
-examples_ar:
-  - "ابحث عن هؤلاء المنافسين في ملفات"
-  - "هل من الإنصاف القول إنهم رفعوا الأسعار؟"
 author: Corey Haines
 version: 2.1.9
 tags:

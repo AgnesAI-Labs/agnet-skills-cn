@@ -1,6 +1,5 @@
 ---
 name: airbyte
-name_ar: "Airbyte"
 description: >-
   Airbyte is an open-source data integration platform that copies data from SaaS
   tools, databases and APIs into warehouses and lakes using ready-made
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - etl
   - data-integration
@@ -25,15 +23,11 @@ examples:
   - Use airbyte for this task
   - Help me apply airbyte to my current project
 name_zh: "Airbyte 数据集成"
-description_ar: "Airbyte منصة مفتوحة المصدر لتكامل البيانات تنسخ البيانات من أدوات SaaS وقواعد البيانات وAPIs إلى المستودعات والبحيرات عبر موصّلات جاهزة. يُستخدم عندما يطلب المستخدم تثبيت Airbyte محليًا بـ abctl، أو إنشاء المصادر والوجهات والاتصالات عبر Airbyte API، أو ضبط مزامنات تزايدية أو منزوعة التكرار، أو التعامل مع تغييرات المخطط، أو تشغيل مهام المزامنة أو مراقبتها، أو بناء موصّل مصدر مخصص باستخدام Python CDK."
 description_zh: >-
   Airbyte 是开源数据集成平台，用现成连接器把 SaaS 工具、数据库和 API 的数据同步到数据仓库或数据湖，本技能覆盖 abctl 本地安装、API 创建源与目标、增量同步和自定义连接器开发。
 examples_zh:
   - "用 Airbyte 每两小时把 Stripe 订阅数据同步到 BigQuery，配置好增量去重"
   - "通过 Airbyte API 创建一个 Postgres 到 S3 的同步任务并监控运行状态"
-examples_ar:
-  - "استخدم Airbyte لهذه المهمة"
-  - "ساعدني في تطبيق Airbyte على مشروعي الحالي"
 ---
 
 # Airbyte — Open-Source Data Integration Platform

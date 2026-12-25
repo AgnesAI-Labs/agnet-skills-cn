@@ -1,6 +1,5 @@
 ---
 name: "itcs-author-response"
-name_ar: "ردّ المؤلفين في ITCS"
 description: >-
   Use to operate under the reality that ITCS has no rebuttal or author-response phase — pre-empting reviewer objections inside the submission, then handling the post-decision situation (camera-ready window on accept, or rerouting and reusing the reviews on reject) since there is no revise-and-resubmit.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - itcs
   - author
@@ -18,14 +16,10 @@ examples:
   - Use itcs author response for this task
   - Help me apply itcs author response to my current project
 name_zh: "ITCS 审稿应对"
-description_ar: "يُستخدم للعمل في ظل واقع أن ITCS لا يملك مرحلة ردّ أو ردّ مؤلفين — استباق اعتراضات المراجعين داخل التقديم، ثم التعامل مع ما بعد القرار (نافذة النسخة النهائية عند القبول، أو إعادة التوجيه وإعادة استخدام المراجعات عند الرفض) لعدم وجود مراجعة وإعادة تقديم."
 description_zh: "围绕 ITCS 没有反驳和作者回复阶段的现实制定策略：在投稿里预先堵住审稿人可能的质疑，录用后在最终版窗口处理修改，被拒后则改投其他会议并复用审稿意见；ITCS 也没有大修和修改再投。"
 examples_zh:
   - "ITCS 没有反驳环节，帮我在投稿前把审稿人可能质疑的点提前写进引言和证明"
   - "ITCS 被拒了，帮我整理审稿意见并规划改投 STOC 时的修改重点"
-examples_ar:
-  - "استخدم ردّ المؤلفين في ITCS لهذه المهمة"
-  - "ساعدني في تطبيق ردّ المؤلفين في ITCS على مشروعي الحالي"
 ---
 
 # ITCS Author Response

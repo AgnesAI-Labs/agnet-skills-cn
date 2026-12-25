@@ -1,6 +1,5 @@
 ---
 name: "jfm-rebuttal"
-name_ar: "الرد على المحكمين — JFM"
 description: >-
   Use when drafting the response to an R&R or referee report for a Journal of Financial Markets (JFM) manuscript — turning microstructure objections into a point-by-point response and a revised draft. Plans and drafts the rebuttal; it does not invent evidence or citations.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jfm
   - rebuttal
@@ -17,14 +15,10 @@ examples:
   - Use jfm rebuttal for this task
   - Help me apply jfm rebuttal to my current project
 name_zh: "《Journal of Financial Markets》审稿回复"
-description_ar: "استخدمها عند صياغة الرد على R&R أو تقرير محكم لمخطوطة Journal of Financial Markets (JFM) — تحويل اعتراضات البنية الدقيقة إلى رد نقطة بنقطة ومسودة مراجعة. تخطط وتصوغ الرد؛ ولا تختلق أدلة أو استشهادات."
 description_zh: "起草《Journal of Financial Markets》（JFM）的 R&R 或审稿意见逐条回复和修订稿：把微观结构质疑转化为可核查的回应，协调审稿人之间的分歧，并把修订控制在编辑真正关心的范围内。"
 examples_zh:
   - "收到 JFM 的 R&R，审稿人要加替代流动性指标和安慰剂，帮我排修订和回复"
   - "两位审稿人对同一张表的解读相反，回复信里怎么请编辑裁决？"
-examples_ar:
-  - "استخدم الرد على المحكمين — JFM لهذه المهمة"
-  - "ساعدني في تطبيق الرد على المحكمين — JFM على مشروعي الحالي"
 ---
 
 # Rebuttal Strategy (jfm-rebuttal)

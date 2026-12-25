@@ -1,6 +1,5 @@
 ---
 name: "imc-supplementary"
-name_ar: "مواد IMC التكميلية"
 description: >-
   Use when deciding what belongs in an ACM IMC paper body versus its appendix and released artifact, covering the acmart page limits, the rule that decision-critical evidence and the Ethics discussion stay in the reviewed pages, double-blind supplementary material, and how to split a measurement paper between body, appendix, and dataset.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - imc
   - supplementary
@@ -17,14 +15,10 @@ examples:
   - Use imc supplementary for this task
   - Help me apply imc supplementary to my current project
 name_zh: "IMC 补充材料"
-description_ar: "استخدمه عند تحديد ما ينتمي إلى متن ورقة ACM IMC مقابل ملحقها ومادتها المنشورة، ويغطي حدود صفحات acmart، وقاعدة أن الأدلة الحاسمة للقرار ومناقشة الأخلاقيات تبقى في الصفحات المراجَعة، والمواد التكميلية مزدوجة التعمية، وكيفية تقسيم ورقة قياس بين المتن والملحق ومجموعة البيانات."
 description_zh: "判断 ACM IMC 论文哪些内容留在正文、哪些放进附录或发布的 artifact：acmart 页数限制下决策关键证据和伦理讨论必须留在评审页内，补充材料保持双盲，并合理拆分测量论文的正文、附录与数据集。"
 examples_zh:
   - "IMC 论文的附录可以无限长，哪些结果必须留在正文页数限制内？"
   - "我的测量数据表很大，按 IMC 要求该怎么分到正文、附录和数据集？"
-examples_ar:
-  - "استخدم مواد IMC التكميلية لهذه المهمة"
-  - "ساعدني في تطبيق مواد IMC التكميلية على مشروعي الحالي"
 ---
 
 # IMC Supplementary

@@ -1,6 +1,5 @@
 ---
 name: "jpam-writing-style"
-name_ar: "أسلوب الكتابة في JPAM"
 description: >-
   Use when drafting or polishing the prose of a Journal of Policy Analysis and Management (JPAM) manuscript — a clear policy implication stated without overclaiming, legible to economists, political scientists, public-management scholars, and practitioners. Improves clarity and calibration; it does not change the analysis.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jpam
   - style
@@ -17,14 +15,10 @@ examples:
   - Use jpam writing style for this task
   - Help me apply jpam writing style to my current project
 name_zh: "《Journal of Policy Analysis and Management》写作规范"
-description_ar: "استخدم هذه المهارة عند صياغة أو تنقيح نثر مخطوطة في Journal of Policy Analysis and Management (JPAM) — أثر واضح على السياسة العامة معلن دون مبالغة، مقروء للاقتصاديين وعلماء السياسة وباحثي الإدارة العامة والممارسين. تحسّن الوضوح والمعايرة؛ ولا تغير التحليل."
 description_zh: "润色 JPAM 稿件的英文行文与结构：把政策含义表述得清晰且不过度断言，让经济学家、政治学者、公共管理学者和政策实务者都能读懂，不改变分析本身。"
 examples_zh:
   - "帮我润色 JPAM 稿件的政策含义段落，别写成过度断言"
   - "让我的 JPAM 引言对经济学和政策实务读者都更好读"
-examples_ar:
-  - "استخدم أسلوب الكتابة في JPAM لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب الكتابة في JPAM على مشروعي الحالي"
 ---
 
 # Writing Style (jpam-writing-style)

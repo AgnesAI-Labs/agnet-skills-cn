@@ -1,8 +1,6 @@
 ---
 name: azure-ai-textanalytics-py
-name_ar: "Azure AI Text Analytics (Python)"
 name_zh: "Azure 文本分析 Python"
-description_ar: "Azure AI Text Analytics SDK لتحليل المشاعر والتعرف على الكيانات والعبارات الرئيسية واكتشاف اللغة وPII وNLP للرعاية الصحية. يُستخدم لمعالجة اللغة الطبيعية على النص. التشغيلات: «text analytics» و«sentiment analysis» و«entity recognition» و«key phrase» و«PII detection» و«TextAnalyticsClient»."
 description: |-
   Azure AI Text Analytics SDK for sentiment analysis, entity recognition, key phrases, language detection, PII, and healthcare NLP. Use for natural language processing on text.
   Triggers: "text analytics", "sentiment analysis", "entity recognition", "key phrase", "PII detection", "TextAnalyticsClient".
@@ -10,16 +8,12 @@ description_zh: "Azure AI Text Analytics Python SDK：情感分析、实体识�
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 examples:
   - "Run sentiment analysis on these reviews"
   - "Detect PII in customer messages"
 examples_zh:
   - "对这些评论做情感分析"
   - "检测客户消息里的个人敏感信息"
-examples_ar:
-  - "شغّل تحليل المشاعر على هذه المراجعات"
-  - "اكتشف PII في رسائل العملاء"
 author: Microsoft
 version: 1.0.0
 tags:

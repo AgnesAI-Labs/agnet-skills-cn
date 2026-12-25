@@ -1,6 +1,5 @@
 ---
 name: "aejpol-referee-strategy"
-name_ar: "استراتيجية المحكمين AEJ: Policy"
 description: >-
   Use when anticipating how AEJ: Economic Policy referees and editors will read a manuscript, before submission or before an R&R, to pre-empt the objections that sink policy-evaluation papers. Maps likely pushback to fixes and calibrates expectations; it does not write the response letter (see aejpol-rebuttal) or fix the identification.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - aejpol
   - referee
@@ -18,14 +16,10 @@ examples:
   - Use aejpol referee strategy for this task
   - Help me apply aejpol referee strategy to my current project
 name_zh: "《American Economic Journal: Economic Policy》审稿人策略"
-description_ar: "يُستخدم عند توقع كيفية قراءة محكمي ومحرري AEJ: Economic Policy للمخطوطة، قبل التقديم أو قبل R&R، لاستباق الاعتراضات التي تُغرق أوراق تقييم السياسات. يربط الدفع المحتمل بالإصلاحات ويعاير التوقعات؛ ولا يكتب خطاب الرد (aejpol-rebuttal) أو يصلح التعريف."
 description_zh: "投稿前或 R&R 前预判《American Economic Journal: Economic Policy》（AEJ: Economic Policy）编辑与审稿人会如何阅读稿件，把政策评估论文常见的致命质疑映射到具体修改，并了解匿名评审与时间线预期。"
 examples_zh:
   - "投 AEJ Policy 前帮我模拟审稿人最可能攻击的几个点"
   - "哪些弱点应该在投稿前修掉，哪些披露一下就行？"
-examples_ar:
-  - "استخدم استراتيجية المحكمين AEJ: Policy لهذه المهمة"
-  - "ساعدني في تطبيق استراتيجية المحكمين AEJ: Policy على مشروعي الحالي"
 ---
 
 # Referee Strategy — Reading the Manuscript as an AEJ: Policy Referee (aejpol-referee-strategy)

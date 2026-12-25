@@ -1,6 +1,5 @@
 ---
 name: trafilatura
-name_ar: "Trafilatura لاستخراج نصوص الويب"
 description: >-
   Downloads web pages and extracts the main article text and metadata (title,
   author, date) without menus, ads, footers or other boilerplate, as plain text,
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 tags:
   - text-extraction
   - web-scraping
@@ -25,15 +23,11 @@ examples:
   - Use trafilatura for this task
   - Help me apply trafilatura to my current project
 name_zh: "Trafilatura 网页正文提取"
-description_ar: "ينزّل صفحات الويب ويستخرج نص المقالة الرئيسي والبيانات الوصفية (العنوان، المؤلف، التاريخ) دون القوائم والإعلانات والتذييلات وغيرها من الحشو، بصيغة نص عادي أو Markdown أو JSON أو CSV أو XML. يُستخدم عندما يطلب المستخدم استخراج نص مقالة من URL، أو الحصول على نص نظيف من HTML، أو تحويل صفحة ويب إلى Markdown لنموذج LLM، أو بناء مدونة نصية من موقع، أو سرد عناوين URL من خريطة موقع أو تغذية RSS، أو كشط منشورات المدونات مع تواريخ نشرها، أو يذكر Trafilatura."
 description_zh: >-
   Trafilatura 是 Python 包和命令行工具，可从网页 HTML 中提取正文和元数据（标题、作者、日期），去除导航、广告和页脚等样板内容，输出纯文本、Markdown、JSON、CSV 或 XML，并支持从 sitemap 和 RSS 发现 URL 及批量抓取。
 examples_zh:
   - "用 Trafilatura 把这个博客链接的正文和发布日期提取成 Markdown"
   - "从站点的 sitemap 发现全部文章 URL，批量抓取并生成 JSON 语料库"
-examples_ar:
-  - "استخدم Trafilatura لاستخراج نصوص الويب لهذه المهمة"
-  - "ساعدني في تطبيق Trafilatura لاستخراج نصوص الويب على مشروعي الحالي"
 ---
 
 # Trafilatura — Clean text and metadata from web pages

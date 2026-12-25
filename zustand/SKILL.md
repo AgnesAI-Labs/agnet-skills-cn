@@ -1,6 +1,5 @@
 ---
 name: zustand
-name_ar: "إدارة الحالة بـ Zustand"
 description: >-
   Zustand is a small state-management library for React: a store is a hook,
   components subscribe to slices of it with selectors, and no context provider
@@ -16,7 +15,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - react
   - state-management
@@ -27,15 +25,11 @@ examples:
   - Use zustand for this task
   - Help me apply zustand to my current project
 name_zh: "Zustand 状态管理"
-description_ar: "Zustand مكتبة صغيرة لإدارة الحالة في React: المتجر خطاف (hook)، والمكوّنات تشترك في شرائح منه عبر المحددات (selectors)، ولا حاجة إلى مزوّد سياق. يُستخدم عندما يطلب المستخدم «إضافة متجر Zustand»، «مشاركة الحالة بين المكوّنات دون Redux»، «حفظ الحالة في localStorage»، «إصلاح Maximum update depth exceeded بعد الترقية إلى Zustand v5»، «استخدام Zustand مع Next.js»، أو يريد وسيط persist أو devtools أو immer أو subscribeWithSelector. يغطي API في v5: المتاجر المنسوخة الأنواع، وuseShallow، وترتيب الوسائط، والوصول خارج React، والمتاجر لكل طلب."
 description_zh: >-
   Zustand 是轻量的 React 状态管理库，用 hook 形式的 store 配合选择器订阅局部状态，无需 Context Provider，并支持 persist、devtools、immer 等中间件。适用于添加全局 store、持久化状态、修复 v5 升级后的无限渲染问题以及 Next.js 按请求创建 store。
 examples_zh:
   - "用 Zustand 写一个购物车 store，并持久化到 localStorage"
   - "升级到 Zustand v5 后报 Maximum update depth exceeded，帮我修选择器"
-examples_ar:
-  - "استخدم إدارة الحالة بـ Zustand لهذه المهمة"
-  - "ساعدني في تطبيق إدارة الحالة بـ Zustand على مشروعي الحالي"
 ---
 
 # Zustand — Minimal React State Management

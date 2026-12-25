@@ -1,6 +1,5 @@
 ---
 name: xray
-name_ar: "خوادم وسائط Xray"
 description: >-
   Deploy and configure Xray proxy servers. Use when a user asks to set up VLESS,
   VMess, Trojan, or Shadowsocks proxies, configure Reality or TLS transport,
@@ -15,7 +14,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - xray
   - vless
@@ -26,15 +24,11 @@ examples:
   - Use xray for this task
   - Help me apply xray to my current project
 name_zh: "Xray 代理部署配置"
-description_ar: "نشر وإعداد خوادم وسيط Xray. يُستخدم عندما يطلب المستخدم إعداد وسائط VLESS أو VMess أو Trojan أو Shadowsocks، أو إعداد نقل Reality أو TLS، أو نشر Xray مع XTLS، أو إعداد التوجيه الاحتياطي، أو إدارة وصول متعدد المستخدمين، أو إعداد قواعد توجيه الحركة، أو إعداد أنفاق قائمة على CDN، أو بناء روابط اشتراك لتطبيقات العملاء، أو مراقبة حركة Xray، أو تجاوز قيود الشبكة. يغطي جميع بروتوكولات Xray الرئيسية وناقلاتها وأنماط نشرها."
 description_zh: >-
   部署和配置 Xray 代理服务器，支持 VLESS、VMess、Trojan、Shadowsocks 协议以及 Reality、TLS、XTLS、回落路由、多用户、CDN 隧道和订阅链接。
 examples_zh:
   - "搭一个 VLESS + Reality 的 Xray 服务端并生成客户端订阅链接"
   - "配置 Xray 分流规则，让国内流量直连其余走代理"
-examples_ar:
-  - "استخدم خوادم وسائط Xray لهذه المهمة"
-  - "ساعدني في تطبيق خوادم وسائط Xray على مشروعي الحالي"
 ---
 
 # Xray

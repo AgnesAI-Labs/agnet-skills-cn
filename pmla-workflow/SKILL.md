@@ -1,6 +1,5 @@
 ---
 name: "pmla-workflow"
-name_ar: "سير عمل PMLA"
 description: >-
   Use as the entry point for any PMLA (Publications of the Modern Language Association) manuscript. Routes to the right PMLA sub-skill based on where you are in the lifecycle and which venue fits — a regular blind-reviewed article or a special feature (Theories and Methodologies, The Changing Profession, Criticism in Translation, Little-known Documents). It dispatches; it does not draft content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - pmla
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use pmla workflow for this task
   - Help me apply pmla workflow to my current project
 name_zh: "《PMLA》项目流程"
-description_ar: "استخدمه كنقطة دخول لأي مخطوطة PMLA (Publications of the Modern Language Association). يوجّه إلى مهارة PMLA الفرعية الصحيحة بحسب موقعك في دورة الحياة وأي جهة تلائم — مقال عادي مزدوج التعمية أم قسم خاص (Theories and Methodologies، The Changing Profession، Criticism in Translation، Little-known Documents). يوزّع؛ ولا يصوغ المحتوى."
 description_zh: "PMLA 稿件总入口路由：根据写作阶段以及要投的是常规盲审论文还是 Theories and Methodologies、The Changing Profession、Criticism in Translation 等特辑，指向对应的 pmla-* 子技能。"
 examples_zh:
   - "我刚准备写 PMLA 论文，应该先做选题还是先做文献定位"
   - "帮我判断我是投 PMLA 常规论文还是 Criticism in Translation 特辑，并安排步骤"
-examples_ar:
-  - "استخدم سير عمل PMLA لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل PMLA على مشروعي الحالي"
 ---
 
 # PMLA Workflow Router (pmla-workflow)

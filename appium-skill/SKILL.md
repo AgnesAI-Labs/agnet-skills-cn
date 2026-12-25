@@ -1,6 +1,5 @@
 ---
 name: appium-skill
-name_ar: "سكربتات Appium"
 description: >-
   Generates production-grade Appium mobile automation scripts for Android and
   iOS in Java, Python, or JavaScript. Supports real device and emulator testing
@@ -15,7 +14,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - appium
   - skill
@@ -23,15 +21,11 @@ examples:
   - Use appium skill for this task
   - Help me apply appium skill to my current project
 name_zh: "Appium 移动自动化测试"
-description_ar: "يولّد سكربتات أتمتة Appium جاهزة للإنتاج لتطبيقات Android وiOS بـ Java أو Python أو JavaScript. يدعم الاختبار على أجهزة حقيقية ومحاكيات محليًا وعلى سحابة TestMu AI التي تضم أكثر من 50,000 جهاز حقيقي. يُستخدم عندما يطلب المستخدم أتمتة التطبيقات المحمولة أو الاختبار على Android/iOS أو كتابة اختبارات Appium أو يذكر «Appium» أو «mobile testing» أو «real device» أو «app automation». يُفعَّل عند: «Appium» و«mobile test» و«Android test» و«iOS test» و«real device» و«app automation» و«UiAutomator» و«XCUITest driver» و«TestMu» و«LambdaTest»."
 description_zh: >-
   为 Android 和 iOS 生成生产级 Appium 自动化脚本，支持 Java、Python、JavaScript，可在本地模拟器或 TestMu AI 云端真机设备上运行。
 examples_zh:
   - "帮我用 Python 写一个 Appium 测试，在 Android 模拟器上验证登录流程"
   - "给这个 iOS 应用生成 Appium 脚本，用 XCUITest 驱动在真机上跑"
-examples_ar:
-  - "استخدم سكربتات Appium لهذه المهمة"
-  - "ساعدني في تطبيق سكربتات Appium على مشروعي الحالي"
 ---
 
 # Appium Automation Skill

@@ -1,6 +1,5 @@
 ---
 name: "er-reviewer-lens"
-name_ar: "منظور المراجع لـ ER"
 description: >-
   Use when self-auditing a 《经济研究》 manuscript before submission against the high-frequency, structural reviewer criticisms recurrent at this journal.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - er
   - reviewer
@@ -18,14 +16,10 @@ examples:
   - Use er reviewer lens for this task
   - Help me apply er reviewer lens to my current project
 name_zh: "《经济研究》投稿前审稿自查"
-description_ar: "استخدمها عند التدقيق الذاتي لمخطوطة Economic Research Journal (ERJ) قبل التقديم مقابل الانتقادات البنيوية عالية التكرار للمراجعين في هذه المجلة."
 description_zh: "在投稿前用《经济研究》审稿中反复出现的结构性质疑做自查：按理论定位、识别策略、数据样本、机制异质性、政策含义等环节列出审稿人常见问法，并给出预防或提前在文中回应的办法。"
 examples_zh:
   - "初稿写完了，投《经济研究》前帮我按高频审稿质疑逐项自查一遍"
   - "被《经济研究》拒过一次，帮我对照审稿镜清单排查到底踩了哪些雷"
-examples_ar:
-  - "استخدم منظور المراجع لـ ER لهذه المهمة"
-  - "ساعدني في تطبيق منظور المراجع لـ ER على مشروعي الحالي"
 ---
 
 # 投稿前审稿镜（er-reviewer-lens）

@@ -1,6 +1,5 @@
 ---
 name: "pldi-artifact-evaluation"
-name_ar: "تقييم مخرجات PLDI"
 description: >-
   Use when packaging a PLDI artifact for the post-acceptance evaluation — earning the Functional, Reusable, and Available badges, archiving a DOI-stamped snapshot on Zenodo, containerizing toolchains and benchmark suites, and writing a README an evaluator can follow in a fresh VM.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - pldi
   - artifact
@@ -18,14 +16,10 @@ examples:
   - Use pldi artifact evaluation for this task
   - Help me apply pldi artifact evaluation to my current project
 name_zh: "PLDI 产物评估"
-description_ar: "استخدمه عند حزم مادة أثرية لـ PLDI لتقييم ما بعد القبول — الحصول على شارات Functional وReusable وAvailable، وأرشفة لقطة مختومة بـ DOI على Zenodo، وتغليف سلاسل الأدوات ومجموعات المعايير في حاويات، وكتابة README يمكن لمقيّم اتباعه في جهاز افتراضي جديد."
 description_zh: "为 PLDI 录用后产物评估打包材料：争取 Functional、Reusable、Available 徽章，在 Zenodo 归档带 DOI 的快照，用容器封装工具链与基准套件，并写一份评审在全新虚拟机里能照做的 README。"
 examples_zh:
   - "我的 PLDI 论文录用了，帮我打包可复现产物以争取三枚徽章"
   - "帮我写 PLDI 产物的 README 和容器配置，确保评审在新 VM 里能跑通基准"
-examples_ar:
-  - "استخدم تقييم مخرجات PLDI لهذه المهمة"
-  - "ساعدني في تطبيق تقييم مخرجات PLDI على مشروعي الحالي"
 ---
 
 # PLDI Artifact Evaluation

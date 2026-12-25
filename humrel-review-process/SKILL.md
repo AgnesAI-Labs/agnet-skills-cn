@@ -1,6 +1,5 @@
 ---
 name: "humrel-review-process"
-name_ar: "عملية مراجعة Human Relations"
 description: >-
   Use when calibrating expectations for the Human Relations (HR) review process — the editorial scoping screen, double-anonymous developmental review, decision types, timelines, and when a sibling journal is the better route. Sets expectations; it does not draft the rebuttal (see humrel-rebuttal).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - humrel
   - review
@@ -18,14 +16,10 @@ examples:
   - Use humrel review process for this task
   - Help me apply humrel review process to my current project
 name_zh: "《Human Relations》审稿流程"
-description_ar: "استخدمه عند معايرة التوقعات لعملية مراجعة Human Relations (HR) — فحص التأطير التحريري، والمراجعة التنموية مزدوجة التعمية، وأنواع القرارات، والجداول الزمنية، ومتى تكون المجلة الشقيقة المسار الأفضل. يحدد التوقعات؛ ولا يصوغ الرد (انظر humrel-rebuttal)."
 description_zh: "帮助作者理解 Human Relations 的评审流程：编辑的范围初筛、双匿名发展性评审、决策类型、时间线，以及什么时候应改投相近期刊，用于投稿前校准预期或收到决定信后正确解读。"
 examples_zh:
   - "投 Human Relations 大概多久会有初审结果，哪些情况会被编辑直接拒掉？"
   - "收到 HR 的决策信了，帮我解读这是 R&R 还是 reject，决定值不值得再投"
-examples_ar:
-  - "استخدم عملية مراجعة Human Relations لهذه المهمة"
-  - "ساعدني في تطبيق عملية مراجعة Human Relations على مشروعي الحالي"
 ---
 
 # Review Process (humrel-review-process)

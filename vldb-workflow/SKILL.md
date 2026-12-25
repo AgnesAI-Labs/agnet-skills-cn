@@ -1,6 +1,5 @@
 ---
 name: "vldb-workflow"
-name_ar: "سير عمل PVLDB"
 description: >-
   Use when planning a VLDB project on the PVLDB rolling calendar, covering month-picking strategy, the volume-to-conference mapping and acceptance cutoff, budgeting a possible 2.5-month revision, coordinating author caps across a group, and backward planning from the 25th-abstract / 1st-paper rhythm.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - vldb
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use vldb workflow for this task
   - Help me apply vldb workflow to my current project
 name_zh: "VLDB 项目流程"
-description_ar: "يُستخدم عند تخطيط مشروع VLDB وفق تقويم PVLDB المتجدد، ويغطي استراتيجية اختيار الشهر، وربط المجلد بالمؤتمر وحدود القبول، وموازنة مراجعة محتملة مدتها شهران ونصف، وتنسيق حدود المؤلفين على مستوى الفريق، والتخطيط العكسي انطلاقًا من إيقاع ملخص اليوم الخامس والعشرين وورقة اليوم الأول من الشهر."
 description_zh: "在 PVLDB 滚动日历上规划 VLDB 项目：选月份策略、卷与会议对应及录用截止、为可能的 2.5 个月修订留预算、协调团队作者数量上限，并从每月 25 日摘要和 1 日全文的节奏倒排。"
 examples_zh:
   - "帮我挑一个能赶上 VLDB 2027 的 PVLDB 投稿月份并倒排计划"
   - "团队多人要投 PVLDB，怎么协调每月的作者投稿上限和可能的修订窗口？"
-examples_ar:
-  - "استخدم سير عمل PVLDB لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل PVLDB على مشروعي الحالي"
 ---
 
 # VLDB Workflow

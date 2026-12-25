@@ -1,6 +1,5 @@
 ---
 name: cross-conversation-project-manager
-name_ar: "مدير المشاريع عبر المحادثات"
 description: >-
   Maintain project state across MULTIPLE conversations over days/weeks. Track
   tasks, decisions, blockers, resources. Auto-update when project mentioned.
@@ -11,7 +10,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - cross
   - conversation
@@ -21,15 +19,11 @@ examples:
   - Use cross conversation project manager for this task
   - Help me apply cross conversation project manager to my current project
 name_zh: "跨会话项目管理"
-description_ar: "يحافظ على حالة المشروع عبر محادثات متعددة على مدى أيام/أسابيع. يتتبع المهام والقرارات والعوائق والموارد. يحدّث تلقائياً عند ذكر المشروع. ينتج تقارير حالة وتذكيرات استباقية."
 description_zh: >-
   跨多次对话长期维护项目状态，跟踪任务、决策、阻塞项和资源，在对话提到项目时自动更新，并生成状态报告和主动提醒。
 examples_zh:
   - "帮我记录这个项目的进度、已做决策和待解决问题，下次聊到时自动更新"
   - "汇总这周几次对话里关于项目 A 的进展，生成一份状态报告"
-examples_ar:
-  - "استخدم مدير المشاريع عبر المحادثات لهذه المهمة"
-  - "ساعدني في تطبيق مدير المشاريع عبر المحادثات على مشروعي الحالي"
 ---
 
 # Cross Conversation Project Manager

@@ -1,23 +1,17 @@
 ---
 name: salesforce-component-standards
-name_ar: "معايير مكونات Salesforce"
 name_zh: "LWC 组件标准"
-description_ar: "معايير الجودة لمكونات Salesforce Lightning Web Components (LWC) ومكونات Aura وصفحات Visualforce. تغطي امتثال SLDS 2، وإمكانية الوصول (WCAG 2.1 AA)، واختيار نمط الوصول إلى البيانات، وقواعد تواصل المكونات، ومنع XSS، وفرض CSRF، وFLS/CRUD في طرق AuraEnabled، وإدارة حالة العرض، ومتطلبات اختبار Jest. استخدم هذه المهارة عند بناء أو مراجعة أي مكون واجهة Salesforce لفرض معايير الأمان والجودة الخاصة بالمنصة."
 description: Quality standards for Salesforce Lightning Web Components (LWC), Aura components, and Visualforce pages. Covers SLDS 2 compliance, accessibility (WCAG 2.1 AA), data access pattern selection, component communication rules, XSS prevention, CSRF enforcement, FLS/CRUD in AuraEnabled methods, view state management, and Jest test requirements. Use this skill when building or reviewing any Salesforce UI component to enforce platform-specific security and quality standards.
 description_zh: "Salesforce Lightning Web Components、Aura 与 Visualforce 的质量标准：SLDS 2 合规、WCAG 2.1 AA 无障碍、数据访问模式、组件通信、XSS/CSRF 防护、AuraEnabled 方法中的 FLS/CRUD 与 Jest 测试。写或评审 SF UI 组件时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 examples:
   - "Review this LWC against SLDS 2"
   - "Add Jest tests for this component"
 examples_zh:
   - "按 SLDS 2 评审这个 LWC"
   - "给这个组件补 Jest 测试"
-examples_ar:
-  - "راجع هذا LWC مقابل SLDS 2"
-  - "أضف اختبارات Jest لهذا المكون"
 author: GitHub
 version: 1.0.0
 tags:

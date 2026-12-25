@@ -1,6 +1,5 @@
 ---
 name: "ijoc-review-process"
-name_ar: "عملية مراجعة IJOC"
 description: >-
   Use when calibrating expectations for the INFORMS Journal on Computing (IJOC) review cycle — the Area-Editor desk-reject gate, the undisclosed associate editor, single-blind reviewing, decision types, and whether a sibling journal fits better. Sets expectations and strategy; it does not draft the rebuttal (see ijoc-rebuttal).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ijoc
   - review
@@ -18,14 +16,10 @@ examples:
   - Use ijoc review process for this task
   - Help me apply ijoc review process to my current project
 name_zh: "《INFORMS Journal on Computing》审稿流程"
-description_ar: "استخدمه عند معايرة التوقعات لدورة مراجعة INFORMS Journal on Computing (IJOC) — بوابة الرفض المكتبي من المحرر المسؤول، والمحرر المشارك غير المعلن، والمراجعة أحادية التعمية، وأنواع القرارات، وما إذا كانت مجلة شقيقة أنسب. يحدد التوقعات والاستراتيجية؛ ولا يصوغ الرد (انظر ijoc-rebuttal)."
 description_zh: "说明 INFORMS Journal on Computing（IJOC）的审稿周期和关卡：领域编辑直接拒稿门槛、不公开的副编辑、单盲评审、决定类型，以及在首轮不顺时是否该考虑 Operations Research、Management Science 等兄弟期刊。"
 examples_zh:
   - "投稿前想了解 IJOC 的领域编辑 desk reject 门槛和评审时间线"
   - "IJOC 首轮被拒后，该转投 Management Science 还是 MPC？"
-examples_ar:
-  - "استخدم عملية مراجعة IJOC لهذه المهمة"
-  - "ساعدني في تطبيق عملية مراجعة IJOC على مشروعي الحالي"
 ---
 
 # Review Process (ijoc-review-process)

@@ -1,6 +1,5 @@
 ---
 name: team-leadership
-name_ar: "قيادة الفريق"
 description: >-
   Six team-leadership frameworks from The Personal MBA (commander's intent,
   communication overhead, golden trifecta, earned regard, forcing functions,
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 tags:
   - leadership
   - team-management
@@ -24,14 +22,10 @@ examples:
   - Use team leadership for this task
   - Help me apply team leadership to my current project
 name_zh: "团队领导力"
-description_ar: "ستة أطر لقيادة الفرق من كتاب The Personal MBA (نية القائد، وعِبء التواصل، والثلاثية الذهبية، والاحترام المكتسب، والدوال الحاكمة، ولامبالاة المتفرّج) لمواءمة الفريق وتقليل عبء الاجتماعات وتحديد ملكية واضحة. استخدمه عند: إدارة الفرق، أو تحسين تعاون الفريق، أو وضع الأهداف والمساءلة."
 description_zh: "运用《The Personal MBA》中的六种领导力框架，包括指挥官意图、沟通开销、黄金三要素、赢得尊重、强制机制和旁观者效应，帮助对齐团队目标与责任。"
 examples_zh:
   - "用指挥官意图为这次数据库迁移项目写一段目标说明"
   - "团队越来越大会议太多，用沟通开销框架帮我精简会议"
-examples_ar:
-  - "استخدم قيادة الفريق لهذه المهمة"
-  - "ساعدني في تطبيق قيادة الفريق على مشروعي الحالي"
 ---
 
 # Team Leadership

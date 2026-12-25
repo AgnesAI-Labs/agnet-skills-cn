@@ -1,6 +1,5 @@
 ---
 name: astrbot
-name_ar: "AstrBot"
 description: >-
   AstrBot is a self-hosted AI chatbot platform that connects one LLM assistant
   to messaging apps such as Discord, Slack, Telegram, LINE and Mattermost, with
@@ -16,7 +15,6 @@ license: Apache-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 tags:
   - chatbot
   - self-hosted
@@ -27,15 +25,11 @@ examples:
   - Use astrbot for this task
   - Help me apply astrbot to my current project
 name_zh: "AstrBot 聊天机器人部署"
-description_ar: "AstrBot منصة روبوت محادثة AI ذاتية الاستضافة تربط مساعد LLM واحدًا بتطبيقات المراسلة مثل Discord وSlack وTelegram وLINE وMattermost، بلوحة ويب للمزوّدين والمنصات والإضافات. استخدم هذه المهارة لتثبيته بـ uv أو Docker، وإبقاء اللوحة على localhost، وتعيين كلمة مرور المسؤول وإعادة تعيينها، وبرمجة الإعدادات عبر `astrbot conf`، وإدارة الإضافات، أو توجيهه إلى نموذج Ollama محلي. عبارات التشغيل: «روبوت محادثة ذاتي الاستضافة لـ Discord وSlack» و«نشر AstrBot» و«كلمة مرور لوحة AstrBot» و«تشغيل روبوت LLM دون كتابة كود»."
 description_zh: >-
   自托管 AstrBot 聊天机器人平台，把一个 LLM 助手接入 Discord、Slack、Telegram、LINE、QQ 等消息平台，支持 Web 面板管理、插件系统和本地 Ollama 模型。
 examples_zh:
   - "帮我在服务器上用 Docker 部署 AstrBot，接入 Discord 和本地 Ollama 模型"
   - "AstrBot 管理面板密码忘了，帮我重置一下管理员密码"
-examples_ar:
-  - "استخدم AstrBot لهذه المهمة"
-  - "ساعدني في تطبيق AstrBot على مشروعي الحالي"
 ---
 
 # AstrBot — one self-hosted LLM assistant for many chat apps

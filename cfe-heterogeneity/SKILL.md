@@ -1,6 +1,5 @@
 ---
 name: "cfe-heterogeneity"
-name_ar: "عدم التجانس في CFE"
 description: >-
   Use when designing or writing heterogeneity analysis for a Journal-of-Finance-and-Economics manuscript. Enforces five-dimension priority and theoretical-justification discipline.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cfe
   - heterogeneity
@@ -17,14 +15,10 @@ examples:
   - Use cfe heterogeneity for this task
   - Help me apply cfe heterogeneity to my current project
 name_zh: "《财经研究》异质性分析"
-description_ar: "تُستخدم عند تصميم أو كتابة تحليل عدم التجانس لمخطوطة Journal of Finance and Economics. يفرض أولوية الأبعاد الخمسة وانضباط التبرير النظري."
 description_zh: "为《财经研究》实证稿件设计或撰写异质性分析：按该刊读者期待给出五个维度的优先顺序（制度环境与市场化、产权与公司治理等），并要求每个切分维度都有理论依据，而不是机械地切分东中西或国企非国企。"
 examples_zh:
   - "主回归只切了东中西，按《财经研究》的维度优先级帮我重做异质性"
   - "审稿人要求补异质性分析，怎么给每个切分维度找到理论依据？"
-examples_ar:
-  - "استخدم عدم التجانس في CFE لهذه المهمة"
-  - "ساعدني في تطبيق عدم التجانس في CFE على مشروعي الحالي"
 ---
 
 # 异质性分析（cfe-heterogeneity）

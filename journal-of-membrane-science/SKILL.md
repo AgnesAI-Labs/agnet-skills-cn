@@ -1,6 +1,5 @@
 ---
 name: "journal-of-membrane-science"
-name_ar: "دليل التقديم إلى مجلة علم الأغشية"
 description: >-
   Use when targeting Journal of Membrane Science or deciding whether a membranes / membrane-process manuscript fits this venue. Encodes the journal's fit, the transport-and-separation-mechanism bar, membrane characterization rigor, house style, the mechanism-vs-application routing, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - membrane
@@ -18,14 +16,10 @@ examples:
   - Use journal of membrane science for this task
   - Help me apply journal of membrane science to my current project
 name_zh: "《Journal of Membrane Science》期刊匹配"
-description_ar: "استخدم هذه المهارة عند استهداف مجلة علم الأغشية أو عند تحديد ما إذا كانت مخطوطة عن الأغشية أو عمليات الأغشية تناسب هذه المجلة. تضمّن ملاءمة المجلة، ومعيار آليات الانتقال والفصل، وصرامة توصيف الأغشية، وأسلوب المجلة، وتوجيه الآلية مقابل التطبيق، وإعادة التحقق الرسمي من التقديم، ومبادئ الرفض المكتبي."
 description_zh: "评估膜材料与膜过程研究是否契合 Journal of Membrane Science，核心是膜结构如何决定渗透与选择性，要求传输和分离机制居于中心而非把商用膜当黑箱，覆盖水、气、能源与生物应用并提示机制与应用的区分。"
 examples_zh:
   - "这篇纳滤膜表面改性稿适合投 Journal of Membrane Science 吗？"
   - "检查我的稿子是否讲清膜结构如何决定渗透与选择性"
-examples_ar:
-  - "استخدم دليل التقديم إلى مجلة علم الأغشية لهذه المهمة"
-  - "ساعدني في تطبيق دليل التقديم إلى مجلة علم الأغشية على مشروعي الحالي"
 ---
 
 # Journal of Membrane Science (journal-of-membrane-science)

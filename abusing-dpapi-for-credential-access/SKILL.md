@@ -1,6 +1,5 @@
 ---
 name: "abusing-dpapi-for-credential-access"
-name_ar: "استغلال DPAPI للوصول إلى بيانات الاعتماد"
 description: >-
   Extract and decrypt Windows DPAPI-protected secrets (Credential Manager, browser logins/cookies, Wi-Fi credentials, KeePass keys) online or offline using SharpDPAPI, SharpChrome, Mimikatz, or Impacket's dpapi.py, including domain-wide decryption via the DPAPI backup key. Use during authorized red-team credential-access engagements after gaining a foothold or when triaging DPAPI blobs pulled from a host.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - abusing
   - dpapi
@@ -19,14 +17,10 @@ examples:
   - Use abusing dpapi for credential access for this task
   - Help me apply abusing dpapi for credential access to my current project
 name_zh: "DPAPI 凭据提取与解密"
-description_ar: "يستخرج ويفك تشفير الأسرار المحمية بـ DPAPI في Windows (مدير بيانات الاعتماد، وتسجيلات دخول المتصفح/ملفات تعريف الارتباط، وبيانات اعتماد Wi-Fi، ومفاتيح KeePass) عبر الإنترنت أو دونه باستخدام SharpDPAPI أو SharpChrome أو Mimikatz أو dpapi.py من Impacket، بما في ذلك فك التشفير على مستوى النطاق عبر مفتاح النسخ الاحتياطي DPAPI. يُستخدم خلال عمليات الاختبار الأحمر المصرح بها للوصول إلى بيانات الاعتماد بعد تثبيت موطئ قدم أو عند فرز كتل DPAPI المسحوبة من مضيف."
 description_zh: "借助 SharpDPAPI、SharpChrome、Mimikatz 或 Impacket 的 dpapi.py 在线或离线提取并解密 Windows DPAPI 保护的秘密，涵盖凭据管理器、浏览器登录与 Cookie、Wi-Fi 凭据和 KeePass 密钥，并支持用 DPAPI 备份密钥做域级解密；适用于授权红队凭据访问或分析主机上取出的 DPAPI blob。"
 examples_zh:
   - "用 SharpDPAPI 解密从失陷主机导出的 DPAPI 凭据 blob"
   - "手里有域 DPAPI 备份密钥，帮我把域内用户的浏览器密码和 WiFi 凭据全解出来"
-examples_ar:
-  - "استخدم استغلال DPAPI للوصول إلى بيانات الاعتماد لهذه المهمة"
-  - "ساعدني في تطبيق استغلال DPAPI للوصول إلى بيانات الاعتماد على مشروعي الحالي"
 ---
 # Abusing DPAPI for Credential Access
 

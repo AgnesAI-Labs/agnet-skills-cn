@@ -1,6 +1,5 @@
 ---
 name: claude-mem
-name_ar: "Claude Mem"
 description: >-
   Add persistent memory to Claude Code that survives across sessions. Use when:
   maintaining continuity across Claude Code sessions, building agents with
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - claude-code
   - memory
@@ -24,15 +22,11 @@ examples:
   - Use claude mem for this task
   - Help me apply claude mem to my current project
 name_zh: "Claude 跨会话记忆"
-description_ar: "إضافة ذاكرة دائمة إلى Claude Code تبقى عبر الجلسات. تُستخدم عند: الحفاظ على الاستمرارية عبر جلسات Claude Code، أو بناء وكلاء بذاكرة مشروع دائمة، أو تجنب إعداد السياق المتكرر. تغطي claude-mem (سجلات جلسات مضغوطة بـ AI) وClaude Subconscious (وكيل خلفية قائم على Letta)."
 description_zh: >-
   为 Claude Code 增加跨会话持久记忆，介绍 claude-mem 插件和 Claude Subconscious 两种方案，自动捕获并压缩会话内容，下次打开时注入相关上下文。
 examples_zh:
   - "给 Claude Code 装上 claude-mem，让新会话记得上次的改动"
   - "帮我对比 claude-mem 和 Claude Subconscious，选一个做项目记忆"
-examples_ar:
-  - "استخدم Claude Mem لهذه المهمة"
-  - "ساعدني في تطبيق Claude Mem على مشروعي الحالي"
 ---
 
 # Claude Code Persistent Memory

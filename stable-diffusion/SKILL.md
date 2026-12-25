@@ -1,6 +1,5 @@
 ---
 name: stable-diffusion-image-generation
-name_ar: "توليد الصور بـ Stable Diffusion"
 description: >-
   State-of-the-art text-to-image generation with Stable Diffusion models via
   HuggingFace Diffusers. Use when generating images from text prompts,
@@ -12,7 +11,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - image generation
   - stable diffusion
@@ -24,15 +22,11 @@ examples:
   - Use stable diffusion image generation for this task
   - Help me apply stable diffusion image generation to my current project
 name_zh: "Stable Diffusion 图像生成"
-description_ar: "توليد صور متقدّم من النص باستخدام نماذج Stable Diffusion عبر HuggingFace Diffusers. استخدمه عند توليد صور من أوامر نصية، أو إجراء تحويل صورة إلى صورة، أو الرسم الداخلي (inpainting)، أو بناء خطوط انتفاض مخصصة."
 description_zh: >-
   通过 HuggingFace Diffusers 使用 Stable Diffusion 系列模型进行文生图、图生图、局部重绘、扩图与变体生成，支持 SD 1.5、SDXL、SD 3.0、Flux、ControlNet 与 LoRA，也可构建自定义扩散管线。
 examples_zh:
   - "帮我用 Stable Diffusion 和 Diffusers 写一个文生图脚本"
   - "用 ControlNet 根据这张线稿生成一张彩色插画"
-examples_ar:
-  - "استخدم توليد الصور بـ Stable Diffusion لهذه المهمة"
-  - "ساعدني في تطبيق توليد الصور بـ Stable Diffusion على مشروعي الحالي"
 ---
 
 # Stable Diffusion Image Generation

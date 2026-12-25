@@ -1,6 +1,5 @@
 ---
 name: "respol-data-analysis"
-name_ar: "تحليل البيانات (Research Policy)"
 description: >-
   Use when executing and stress-testing the empirical analysis for a Research Policy (RP) manuscript — building bibliometric/patent variables, running estimation or qualitative coding, and assembling robustness that an innovation-studies referee will accept. Executes the analysis; it does not choose the design (respol-methods) or present exhibits (respol-tables-figures).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - respol
   - data
@@ -18,14 +16,10 @@ examples:
   - Use respol data analysis for this task
   - Help me apply respol data analysis to my current project
 name_zh: "《Research Policy》数据分析"
-description_ar: "يُستخدم لتنفيذ واختبار ضغط التحليل التجريبي لمخطوطة في Research Policy (RP) — بناء متغيرات القياس الببليومتري/البراءات، وتشغيل التقدير أو الترميز النوعي، وتجميع المتانة التي يقبلها محكّم دراسات الابتكار. ينفّذ التحليل؛ لا يختار التصميم (respol-methods) ولا يعرض الجداول/الأشكال (respol-tables-figures)."
 description_zh: "执行并压力测试 Research Policy（RP）稿件的实证分析：构建专利与文献计量指标、完成估计或定性编码，并补齐创新研究审稿人认账的稳健性检验，例如计数模型、替代测度和编码者间信度。不负责前期设计，也不负责图表呈现。"
 examples_zh:
   - "帮我检查 Research Policy 稿件里的专利指标构造是否可复现，计数模型该不该用"
   - "定性编码没有编码者间信度，帮我补一套编码方案和稳健性检查"
-examples_ar:
-  - "استخدم تحليل البيانات (Research Policy) لهذه المهمة"
-  - "ساعدني في تطبيق تحليل البيانات (Research Policy) على مشروعي الحالي"
 ---
 
 # Data Analysis (respol-data-analysis)

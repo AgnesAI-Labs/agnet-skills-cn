@@ -1,6 +1,5 @@
 ---
 name: "telnyx-verify-ruby"
-name_ar: "التحقق — Ruby SDK"
 description: >-
   Look up phone number information (carrier, type, caller name) and verify users via SMS/voice OTP. Use for phone verification and data enrichment. This skill provides Ruby SDK examples.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - verify
@@ -18,14 +16,10 @@ examples:
   - Use telnyx verify ruby for this task
   - Help me apply telnyx verify ruby to my current project
 name_zh: "Telnyx 号码查询与验证（Ruby）"
-description_ar: "ابحث عن معلومات رقم الهاتف (المشغّل، والنوع، واسم المتصل) وتحقق من المستخدمين عبر OTP بـ SMS/الصوت. استخدمه للتحقق من الهاتف وإثراء البيانات. توفّر هذه المهارة أمثلة Ruby SDK."
 description_zh: "Ruby 服务调用 Telnyx Verify 接口进行号码画像查询与 OTP 验证，可获取运营商、线路类型和主叫姓名，用于风控或注册校验。"
 examples_zh:
   - "Ruby 里怎么查电话号码归属运营商和类型"
   - "用 Ruby 调 Telnyx Verify 发送语音验证码并验证用户"
-examples_ar:
-  - "استخدم التحقق — Ruby SDK لهذه المهمة"
-  - "ساعدني في تطبيق التحقق — Ruby SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

@@ -1,6 +1,5 @@
 ---
 name: "implementing-beyondcorp-zero-trust-access-model"
-name_ar: "تنفيذ نموذج الوصول BeyondCorp للثقة الصفرية"
 description: >-
   'Implement Google''s BeyondCorp zero trust access model using Cloud IAP, Access Context Manager, Endpoint Verification, Chrome Enterprise Premium, and BeyondCorp Enterprise Connectors to enforce identity- and device-aware access for VPN-less application access. Use for replacing VPN, enforcing device posture checks, or securing remote/hybrid access to GCP-hosted or on-prem apps; not for raw network-level protocols. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - beyondcorp
   - zero
@@ -20,14 +18,10 @@ examples:
   - Use implementing beyondcorp zero trust access model for this task
   - Help me apply implementing beyondcorp zero trust access model to my current project
 name_zh: "BeyondCorp 零信任访问模型"
-description_ar: "ينفّذ نموذج BeyondCorp من Google للوصول بالثقة الصفرية باستخدام Cloud IAP وAccess Context Manager وEndpoint Verification وChrome Enterprise Premium وBeyondCorp Enterprise Connectors لفرض وصول يراعي الهوية والجهاز للوصول إلى التطبيقات دون VPN. استخدمه لاستبدال VPN أو فرض فحوص سلامة الجهاز أو تأمين الوصول البعيد/الهجين لتطبيقات GCP أو المحلية؛ وليس للبروتوكولات الشبكية الخام."
 description_zh: "基于 Google 的 BeyondCorp 零信任访问模型，使用 Cloud IAP、Access Context Manager、Endpoint Verification、Chrome Enterprise Premium 与 BeyondCorp Enterprise Connectors，按身份和设备状态控制应用访问，替代传统 VPN。"
 examples_zh:
   - "用 Cloud IAP 和 Access Context Manager 给内部应用配置基于设备和身份的零信任访问，替代 VPN"
   - "配置 Endpoint Verification 作为访问前提，检查访问云端应用的设备是否合规"
-examples_ar:
-  - "استخدم تنفيذ نموذج الوصول BeyondCorp للثقة الصفرية لهذه المهمة"
-  - "ساعدني في تطبيق تنفيذ نموذج الوصول BeyondCorp للثقة الصفرية على مشروعي الحالي"
 ---
 
 # Implementing BeyondCorp Zero Trust Access Model

@@ -1,6 +1,5 @@
 ---
 name: unslop-seo
-name_ar: "تنقيح SEO للمحتوى"
 description: >-
   Run an in-place editorial de-slopping and structural Answer-Engine (GEO / LLM
   citation) HTML pass across MDX blog posts, landing pages, and documentation.
@@ -13,7 +12,6 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - unslop
   - seo
@@ -21,15 +19,11 @@ examples:
   - Use unslop seo for this task
   - Help me apply unslop seo to my current project
 name_zh: "内容去 AI 味与答案引擎优化"
-description_ar: "نفّذ تمريراً تحريرياً في المكان لإزالة طابع الآلة وإعادة الهيكلة لمحركات الإجابة (GEO / استشهاد LLM) على صفحات HTML في منشورات مدونات MDX والصفحات المقصودة والتوثيق. يُستخدم عند تنظيف مسودات مولّدة بالذكاء الاصطناعي أو تأسيس النصوص التسويقية الغامضة على حقائق فعلية من قاعدة الشيفرة أو تحسين العناوين والفقرات الافتتاحية لاستشهاد ChatGPT وPerplexity أو إزالة علامات الذكاء الاصطناعي مثل الشرطات الطويلة والمبالغات."
 description_zh: >-
   对 MDX 博客、落地页和文档做原地编辑：先用代码库事实校准营销文案，再优化标题和开头段落以便被 ChatGPT、Perplexity 等答案引擎引用，并清除破折号、浮夸措辞等 AI 腔。
 examples_zh:
   - "把这篇 AI 写的博客草稿去掉套话和破折号，让开头 40 字直接给出答案"
   - "帮我把这个落地页的标题和首段改成适合被 Perplexity 引用的结构"
-examples_ar:
-  - "استخدم تنقيح SEO للمحتوى لهذه المهمة"
-  - "ساعدني في تطبيق تنقيح SEO للمحتوى على مشروعي الحالي"
 ---
 
 # Unslop SEO and answer-engine pass

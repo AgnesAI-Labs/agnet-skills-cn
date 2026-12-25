@@ -1,6 +1,5 @@
 ---
 name: pptx-reference-deck-analysis
-name_ar: "تحليل عرض PPTX مرجعي"
 description: >-
   Use when analyzing a reference PPTX for read-only structure, theme,
   typography, layout rhythm, diagnostics, derived template catalogs, or safe
@@ -11,7 +10,6 @@ license: MIT
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 tags:
   - pptx
   - reference
@@ -21,15 +19,11 @@ examples:
   - Use pptx reference deck analysis for this task
   - Help me apply pptx reference deck analysis to my current project
 name_zh: "PPTX 参考文稿分析"
-description_ar: "يُستخدم عند تحليل عرض PPTX مرجعي للتعرف على البنية والسمة والطباعة وإيقاع التخطيط والتشخيصات وقوائم القوالب المشتقة، أو لفحص آمن لحزمة OOXML، بطريقة للقراءة فقط."
 description_zh: >-
   只读分析参考 PPTX 的结构、主题、字体排版、版式节奏和诊断信息，提取派生模板目录并安全检视 OOXML 文件包，绝不复制或修改源文件。
 examples_zh:
   - "分析这份参考 PPTX 的配色、字体和版式节奏，给我新文稿做参考"
   - "只读检查这个参考演示文稿的模板结构和品牌视觉元素"
-examples_ar:
-  - "استخدم تحليل عرض PPTX مرجعي لهذه المهمة"
-  - "ساعدني في تطبيق تحليل عرض PPTX مرجعي على مشروعي الحالي"
 ---
 
 # PPTX Reference Deck Analysis

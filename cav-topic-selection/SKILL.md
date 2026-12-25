@@ -1,6 +1,5 @@
 ---
 name: "cav-topic-selection"
-name_ar: "اختيار موضوع CAV"
 description: >-
   Use when deciding whether a formal-methods project belongs at CAV (Computer Aided Verification) or should be routed to TACAS, FMCAD, VMCAI, LPAR/IJCAR, POPL/PLDI/OOPSLA, or a journal (FMSD/JAR/TOCL), and when choosing the right CAV category — Regular, Tool, or Application / Industrial Experience / Case Study (the CAV 2027 set).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cav
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use cav topic selection for this task
   - Help me apply cav topic selection to my current project
 name_zh: "CAV 选题定位"
-description_ar: "تُستخدم عند تقرير ما إذا كان مشروع طرق شكلية ينتمي إلى CAV (Computer Aided Verification) أو ينبغي توجيهه إلى TACAS أو FMCAD أو VMCAI أو LPAR/IJCAR أو POPL/PLDI/OOPSLA أو مجلة (FMSD/JAR/TOCL)، وعند اختيار فئة CAV الصحيحة — Regular أو Tool أو Application / Industrial Experience / Case Study (مجموعة CAV 2027)."
 description_zh: "判断形式化方法项目应投 CAV 还是 TACAS、FMCAD、VMCAI、LPAR/IJCAR、POPL/PLDI/OOPSLA 或相关期刊，并在 CAV 2027 的 Regular、Tool 和应用/工业案例类别中做选择。"
 examples_zh:
   - "我这个模型检查工具更适合投 CAV 还是 TACAS？"
   - "帮我判断 CAV 的 Tool Paper 和 Application 类别哪个更合适"
-examples_ar:
-  - "استخدم اختيار موضوع CAV لهذه المهمة"
-  - "ساعدني في تطبيق اختيار موضوع CAV على مشروعي الحالي"
 ---
 
 # CAV Topic Selection

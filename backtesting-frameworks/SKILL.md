@@ -1,6 +1,5 @@
 ---
 name: backtesting-frameworks
-name_ar: "أطر الاختبار التاريخي للاستراتيجيات"
 description: >-
   Build robust backtesting systems for trading strategies with proper handling
   of look-ahead bias, survivorship bias, and transaction costs. Use when
@@ -12,7 +11,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - backtesting
   - frameworks
@@ -20,15 +18,11 @@ examples:
   - Use backtesting frameworks for this task
   - Help me apply backtesting frameworks to my current project
 name_zh: "量化回测框架"
-description_ar: "بناء أنظمة اختبار تاريخي قوية لاستراتيجيات التداول مع معالجة صحيحة لتحيّز النظر إلى الأمام وتباين البقاء وتكاليف المعاملات. تُستخدم عند تطوير خوارزميات التداول أو التحقق من الاستراتيجيات أو بناء بنية اختبار تاريخي."
 description_zh: >-
   构建稳健的交易策略回测系统，正确处理前视偏差、幸存者偏差和交易成本，支持样本外滚动分析与策略对比验证。
 examples_zh:
   - "帮我搭一个回测框架，避免前视偏差并计入手续费和滑点"
   - "用滚动窗口分析验证这个均线策略在样本外是否有效"
-examples_ar:
-  - "استخدم أطر الاختبار التاريخي للاستراتيجيات لهذه المهمة"
-  - "ساعدني في تطبيق أطر الاختبار التاريخي للاستراتيجيات على مشروعي الحالي"
 ---
 
 # Backtesting Frameworks

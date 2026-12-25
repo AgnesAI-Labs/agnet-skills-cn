@@ -1,6 +1,5 @@
 ---
 name: expert-panel
-name_ar: "لجنة الخبراء"
 description: >-
   Assemble 2-3 complementary experts to collaboratively analyze anything.
   Experts work together to explore topics from multiple expert angles.
@@ -10,7 +9,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - expert
   - panel
@@ -18,15 +16,11 @@ examples:
   - Use expert panel for this task
   - Help me apply expert panel to my current project
 name_zh: "多领域专家会诊"
-description_ar: "يجمع 2-3 خبراء متكاملين لتحليل أي شيء تعاونيًا. يتعاون الخبراء لاستكشاف الموضوعات من زوايا خبير متعددة."
 description_zh: >-
   组织 2 到 3 位互补领域的专家协作分析同一问题，经过独立分析、观点交叉和综合，输出整合后的建议。
 examples_zh:
   - "请组织产品、技术和法律三位专家一起评估这个新功能的可行性"
   - "从增长和数据两个角度会诊我们的留存下降问题，给出综合建议"
-examples_ar:
-  - "استخدم لجنة الخبراء لهذه المهمة"
-  - "ساعدني في تطبيق لجنة الخبراء على مشروعي الحالي"
 ---
 
 # Expert Panel

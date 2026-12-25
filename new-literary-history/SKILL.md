@@ -1,6 +1,5 @@
 ---
 name: "new-literary-history"
-name_ar: "New Literary History"
 description: >-
   Use when targeting New Literary History or deciding whether an essay on the theory, history, and method of literary study fits this venue. Encodes the journal's theory-of-literature fit, the conceptual-question bar, methodological-reflexivity expectations, house style and double-blind norms, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - new
   - literary
@@ -18,14 +16,10 @@ examples:
   - Use new literary history for this task
   - Help me apply new literary history to my current project
 name_zh: "《New Literary History》期刊匹配"
-description_ar: "استخدمه عند استهداف New Literary History أو تقرير ما إذا كان مقال عن نظرية الدراسة الأدبية وتاريخها ومنهجها يناسب هذه المنصة. يشفّر ملاءمة المجلة لنظرية الأدب، ومعيار السؤال المفاهيمي، وتوقعات التأمل المنهجي، وأسلوب المجلة وأعراف التعمية المزدوجة، وإعادة التحقق الرسمي من التقديم، وقواعد الرفض المكتبي."
 description_zh: "文学理论与方法论评论投《New Literary History》的适配判断：单纯的文本细读或批评流派综述不合适，论文须提出真正的理论或方法问题、展示方法论自反性并重新思考文学研究范畴。技能覆盖概念问题门槛、双盲规范与直接拒稿风险。"
 examples_zh:
   - "我这篇文学理论文章提的是理论问题还是普通文本分析，适合投 New Literary History 吗？"
   - "按 New Literary History 的要求，帮我检查论文的问题意识和投稿定位"
-examples_ar:
-  - "استخدم New Literary History لهذه المهمة"
-  - "ساعدني في تطبيق New Literary History على مشروعي الحالي"
 ---
 
 # New Literary History (new-literary-history)

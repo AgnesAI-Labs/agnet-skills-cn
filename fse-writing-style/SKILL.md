@@ -1,6 +1,5 @@
 ---
 name: "fse-writing-style"
-name_ar: "أسلوب كتابة أوراق ESEC/FSE"
 description: >-
   Use when revising an ESEC/FSE paper for a practitioner-grounded software-engineering contribution on the first page, research-question contracts, a threats-to-validity section that argues rather than recites, evidence proportional to the claim, double-anonymous wording, and disciplined use of the ACM-template page budget.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - fse
   - style
@@ -17,14 +15,10 @@ examples:
   - Use fse writing style for this task
   - Help me apply fse writing style to my current project
 name_zh: "ACM FSE 写作风格"
-description_ar: "استخدمه عند مراجعة ورقة ESEC/FSE لمساهمة هندسة برمجيات مرتكزة على الممارسين في الصفحة الأولى، وعقود أسئلة البحث، وقسم التهديدات للصلاحية الذي يحاجج بدل أن يسرد، وأدلة متناسبة مع الادعاء، وصياغة مزدوجة المجهولية، واستخدام منضبط لميزانية صفحات قالب ACM."
 description_zh: "按 ESEC/FSE 的软件工程实证口味修改正文：首页就给出实践者能识别的贡献，研究问题写成契约，威胁效度部分要论证而非罗列，证据与主张相称，并兼顾双盲措辞和 ACM 模板页数预算。"
 examples_zh:
   - "帮我在 FSE 论文第一页就写清软件工程贡献和证据"
   - "我的 FSE 威胁效度部分只是套话，帮我改成有论证的写法"
-examples_ar:
-  - "استخدم أسلوب كتابة أوراق ESEC/FSE لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب كتابة أوراق ESEC/FSE على مشروعي الحالي"
 ---
 
 # FSE Writing Style

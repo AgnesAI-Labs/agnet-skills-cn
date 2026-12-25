@@ -1,6 +1,5 @@
 ---
 name: "implementing-security-monitoring-with-datadog"
-name_ar: "المراقبة الأمنية باستخدام Datadog"
 description: >-
   'Implements security monitoring using Datadog Cloud SIEM, Cloud Security Management (CSM), and Workload Protection to detect threats, enforce compliance, and respond to security events across cloud and hybrid infrastructure. Covers Agent deployment, log source ingestion, detection rule creation, security dashboards, and automated notification workflows. Activates for requests involving Datadog security setup, Cloud SIEM configuration, CSM threat detection, or security monitoring dashboards. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - security
   - datadog
@@ -17,14 +15,10 @@ examples:
   - Use implementing security monitoring with datadog for this task
   - Help me apply implementing security monitoring with datadog to my current project
 name_zh: "Datadog 云安全监控配置"
-description_ar: "ينفذ المراقبة الأمنية باستخدام Datadog Cloud SIEM وإدارة أمان السحابة (CSM) وحماية أحمال العمل لكشف التهديدات وفرض الامتثال والاستجابة لأحداث الأمان عبر البنية السحابية والهجينة. ويغطي نشر Agent واستقبال مصادر السجلات وإنشاء قواعد الكشف ولوحات الأمان وسير عمل الإشعارات الآلي. يُفعَّل للطلبات المتعلقة بإعداد أمان Datadog أو ضبط Cloud SIEM أو كشف تهديدات CSM أو لوحات مراقبة الأمان."
 description_zh: "使用 Datadog Cloud SIEM、Cloud Security Management 和 Workload Protection 检测云与混合基础设施威胁，涵盖 Agent 部署、CloudTrail 与审计日志接入、自定义检测规则、安全仪表盘告警和自动化通知流程。"
 examples_zh:
   - "给我们的 AWS 环境接入 Datadog Cloud SIEM，并写一条检测异常控制台登录的规则"
   - "在 Datadog 里搭一个 SOC 安全仪表盘，展示各类威胁信号和响应指标"
-examples_ar:
-  - "استخدم المراقبة الأمنية باستخدام Datadog لهذه المهمة"
-  - "ساعدني في تطبيق المراقبة الأمنية باستخدام Datadog على مشروعي الحالي"
 ---
 
 # Implementing Security Monitoring with Datadog

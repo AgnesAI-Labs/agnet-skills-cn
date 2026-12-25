@@ -1,6 +1,5 @@
 ---
 name: "fcr-data-analysis"
-name_ar: "تحليل بيانات FCR"
 description: >-
   Use when executing and reporting the statistical analysis for a Field Crops Research (FCR) manuscript — mixed models for multi-environment, block-design, and split-plot designs, genotype-by-environment (G×E) and stability analysis, estimated marginal means with SED/LSD, and crop-model evaluation. FCR requires data analysed with appropriate statistics that match the design and address the objectives. Guides analysis norms; it does not fabricate results.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - fcr
   - data
@@ -18,14 +16,10 @@ examples:
   - Use fcr data analysis for this task
   - Help me apply fcr data analysis to my current project
 name_zh: "《Field Crops Research》数据分析"
-description_ar: "استخدم عند تنفيذ وإبلاغ التحليل الإحصائي لمخطوطة Field Crops Research (FCR) — النماذج المختلطة للتصاميم متعددة البيئات والقطاعات وتصاميم القطع المنقسمة، وتحليل التفاعل الوراثي-البيئي (G×E) والاستقرار، والمتوسطات الهامشية المقدّرة مع SED/LSD، وتقييم نماذج المحاصيل. تشترط FCR تحليل البيانات بإحصاءات مناسبة تطابق التصميم وتلبي الأهداف. يرشد معايير التحليل؛ ولا يلفّق نتائج."
 description_zh: "规范 FCR 稿件的统计分析：适配多环境、区组和裂区设计的混合模型，G×E 交互与稳定性分析，估计边际均值与 SED/LSD，以及作物模型评估，让统计方法与试验设计相匹配。"
 examples_zh:
   - "多环境田间试验的数据该用什么混合模型来分析？"
   - "帮我算各品种的 G×E 稳定性和估计边际均值"
-examples_ar:
-  - "استخدم تحليل بيانات FCR لهذه المهمة"
-  - "ساعدني في تطبيق تحليل بيانات FCR على مشروعي الحالي"
 ---
 
 # Data Analysis (fcr-data-analysis)

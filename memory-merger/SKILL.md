@@ -1,23 +1,17 @@
 ---
 name: memory-merger
-name_ar: "دمج الذاكرة"
 name_zh: "记忆合并"
-description_ar: "يدمج الدروس الناضجة من ملف ذاكرة نطاق ما في ملف تعليماته. الصيغة: `/memory-merger >domain [scope]` حيث scope هو `global` (الافتراضي) أو `user` أو `workspace` أو `ws`."
 description: "Merges mature lessons from a domain memory file into its instruction file. Syntax: `/memory-merger >domain [scope]` where scope is `global` (default), `user`, `workspace`, or `ws`."
 description_zh: "把某个领域记忆文件中沉淀成熟的教训合并进其指令文件：以最小冗余固化知识，语法为 /memory-merger >domain [scope]。需要把经验教训固化成指令时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Merge the frontend domain lessons into instructions"
   - "Consolidate mature memory at workspace scope"
 examples_zh:
   - "把前端领域的教训合并进指令文件"
   - "在工作区范围固化成熟的记忆"
-examples_ar:
-  - "ادمج دروس نطاق الواجهة الأمامية في التعليمات"
-  - "وحّد الذاكرة الناضجة على نطاق مساحة العمل"
 author: GitHub
 version: 1.0.0
 tags:

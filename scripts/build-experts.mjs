@@ -5,7 +5,6 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { parseArgs } from "node:util";
 import zlib from "node:zlib";
-import { stripSkillFrontmatterFields } from "./strip-skill-frontmatter.mjs";
 
 /**
  * 专家团打包脚本。
@@ -18,7 +17,6 @@ import { stripSkillFrontmatterFields } from "./strip-skill-frontmatter.mjs";
  *   1. plugin.json 的 `skills: ["skill-name"]`：按名字引用仓库根目录的技能目录，
  *      打包时剥离该字段（AGH 的 plugin.json.skills 是组件路径，不能写名字）。
  *   2. 源目录已内嵌 experts/<team-id>/skills/<skill-name>/，直接收进包内 skills/。
- * 两类技能打包时仅对包内 SKILL.md 副本剥离旧客户端不支持的阿语顶层 frontmatter 字段，源文件不变。
  *
  * 单专家目录由文档站现有的单专家流程打包，这里仅校验和打包团队。
  * 默认输出 dist/experts/<team-id>-<version>.zip。可用 --output-dir 指定输出目录。
@@ -122,7 +120,7 @@ function hasControlCharacter(value) {
 
 // ------------------------------ 清单校验 ------------------------------
 
-const CONTENT_LOCALES = ['en', 'zh-CN', 'ar', 'zh-Hant', 'es', 'ko', 'ja', 'id', 'th', 'ms', 'vi', 'pt', 'fr', 'tr', 'hi', 'fil'];
+const CONTENT_LOCALES = ['en', 'zh-CN', 'zh-Hant', 'es', 'ko', 'ja', 'id', 'th', 'ms', 'vi', 'pt', 'fr', 'tr', 'hi', 'fil'];
 
 function checkLocalized(teamId, field, value, limit) {
   if (!isRecord(value)) {
@@ -585,12 +583,7 @@ function collectDirectoryFiles(teamId, skillName, dir, prefix) {
         continue;
       }
       const stat = fs.statSync(abs);
-      entries.push({
-        name: `${prefix}/${rel}`,
-        absPath: abs,
-        size: stat.size,
-        isSkillDocument: rel === "SKILL.md",
-      });
+      entries.push({ name: `${prefix}/${rel}`, absPath: abs, size: stat.size });
     }
   };
 
@@ -840,11 +833,7 @@ function validateTeamContent(teamId, teamDir, plugin, rawPluginBytes) {
     files: [
       { name: "plugin.json", data: pluginBytes, size: pluginBytes.length },
       ...teamFiles.map((file) => ({ name: file.name, data: fs.readFileSync(file.absPath), size: file.size })),
-      ...skillFiles.map((file) => {
-        const source = fs.readFileSync(file.absPath);
-        const data = file.isSkillDocument ? stripSkillFrontmatterFields(source) : source;
-        return { name: file.name, data, size: data.length };
-      }),
+      ...skillFiles.map((file) => ({ name: file.name, data: fs.readFileSync(file.absPath), size: file.size })),
     ],
   };
 }

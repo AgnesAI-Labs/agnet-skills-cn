@@ -1,6 +1,5 @@
 ---
 name: "bjps-theory-building"
-name_ar: "بناء نظرية BJPS"
 description: >-
   Use when building the theoretical argument of a British Journal of Political Science (BJPS) manuscript into a contribution of general interest — whether the work is formal/game-theoretic, empirical with explicit mechanisms, interpretive, or normative. BJPS rewards a clear, portable argument over a bare finding. Structures the argument; it does not run analyses.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - bjps
   - theory
@@ -17,14 +15,10 @@ examples:
   - Use bjps theory building for this task
   - Help me apply bjps theory building to my current project
 name_zh: "《British Journal of Political Science》理论构建"
-description_ar: "تُستخدم عند بناء الحجة النظرية لمخطوطة British Journal of Political Science (BJPS) إلى مساهمة ذات اهتمام عام — سواء كان العمل شكليًا/نظريًا للألعاب، أو تجريبيًا بآليات صريحة، أو تفسيريًا، أو معياريًا. يكافئ BJPS الحجة الواضحة القابلة للنقل على مجرد النتيجة. يهيكل الحجة؛ ولا ينفذ التحليلات."
 description_zh: "把 British Journal of Political Science 稿件的经验结果提升为可跨国家、案例和子领域使用的理论论证，明确机制、范围条件和可观察推论，适用于形式模型、实证、解释或规范研究。"
 examples_zh:
   - "我的 BJPS 论文结果不错但理论一般，帮我构建更通用的论证"
   - "怎样把单国案例发现上升为 BJPS 看重的可迁移理论？"
-examples_ar:
-  - "استخدم بناء نظرية BJPS لهذه المهمة"
-  - "ساعدني في تطبيق بناء نظرية BJPS على مشروعي الحالي"
 ---
 
 # Theory & Argument Building (bjps-theory-building)

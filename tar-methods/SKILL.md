@@ -1,6 +1,5 @@
 ---
 name: "tar-methods"
-name_ar: "منهجية TAR"
 description: >-
   Use when the research design and identification strategy are the bottleneck for a The Accounting Review (TAR) manuscript — choosing the setting, shock, and design that credibly identify an accounting effect, or structuring an analytical model or experiment. Designs the study; it does not run the estimation and robustness (tar-data-analysis) or frame the contribution (tar-contribution-framing).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - tar
   - methods
@@ -17,14 +15,10 @@ examples:
   - Use tar methods for this task
   - Help me apply tar methods to my current project
 name_zh: "《The Accounting Review》研究设计"
-description_ar: "استخدمه عندما يكون تصميم البحث واستراتيجية التعريف عنق الزجاجة لمخطوطة في The Accounting Review (TAR) — اختيار الإعداد والصدمة والتصميم التي تعرّف أثرًا محاسبيًا بشكل موثوق، أو هيكلة نموذج تحليلي أو تجربة. يصمّم الدراسة؛ ولا ينفّذ التقدير والمتانة (tar-data-analysis) أو يؤطّر المساهمة (tar-contribution-framing)."
 description_zh: "为《The Accounting Review》（TAR）稿件设计识别策略：选择研究场景、政策或披露冲击与实证设计，可信地识别会计效应，或构建解析模型与实验；处理处理变量内生性、交错采纳的 DiD 设计和关联与因果的质疑。"
 examples_zh:
   - "我的披露政策研究可能内生，按 TAR 的标准帮我把识别策略重新设计一遍"
   - "企业交错采纳新准则，这篇 TAR 稿件的 DiD 设计该怎么写才站得住"
-examples_ar:
-  - "استخدم منهجية TAR لهذه المهمة"
-  - "ساعدني في تطبيق منهجية TAR على مشروعي الحالي"
 ---
 
 # Research Design & Identification (tar-methods)

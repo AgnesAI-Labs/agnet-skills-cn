@@ -1,6 +1,5 @@
 ---
 name: phpunit-skill
-name_ar: "PHPUnit"
 description: >-
   Generates PHPUnit tests in PHP. Covers assertions, data providers, mocking,
   and test doubles. Use when user mentions "PHPUnit", "TestCase",
@@ -12,7 +11,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - phpunit
   - skill
@@ -20,15 +18,11 @@ examples:
   - Use phpunit skill for this task
   - Help me apply phpunit skill to my current project
 name_zh: "PHPUnit 测试"
-description_ar: "يولّد اختبارات PHPUnit بلغة PHP. يغطي التأكيدات ومزوّدي البيانات والمحاكاة وبدائل الاختبار. استخدمه عندما يذكر المستخدم «PHPUnit» أو «TestCase» أو «assertEquals» أو «PHP test». يُفعَّل عند: «PHPUnit» أو «TestCase PHP» أو «assertEquals PHP» أو «PHP unit test»."
 description_zh: >-
   生成 PHP 的 PHPUnit 测试代码，覆盖断言、数据提供器、Mock 和测试替身，并给出 composer 安装、运行与 phpunit.xml 配置方式。适用于编写或完善 PHP 单元测试。
 examples_zh:
   - "给这个 PHP 类写一组带数据提供器的 PHPUnit 测试"
   - "用 PHPUnit mock 掉这个依赖并测试异常分支"
-examples_ar:
-  - "استخدم PHPUnit لهذه المهمة"
-  - "ساعدني في تطبيق PHPUnit على مشروعي الحالي"
 ---
 
 # PHPUnit Testing Skill

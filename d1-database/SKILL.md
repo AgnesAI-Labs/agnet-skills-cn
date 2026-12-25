@@ -1,6 +1,5 @@
 ---
 name: d1-database
-name_ar: "Cloudflare D1"
 description: >-
   Cloudflare D1 is a serverless SQLite database for Cloudflare Workers. Use when
   someone asks for "Cloudflare D1", "SQLite at the edge", "database for
@@ -12,7 +11,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - database
   - cloudflare
@@ -23,15 +21,11 @@ examples:
   - Use d1 database for this task
   - Help me apply d1 database to my current project
 name_zh: "Cloudflare D1 数据库"
-description_ar: "Cloudflare D1 قاعدة بيانات SQLite بلا خادم لـ Cloudflare Workers. استخدمه عندما يطلب أحد \"Cloudflare D1\"، \"SQLite at the edge\"، \"database for Workers\"، \"serverless SQL\" أو \"D1 migrations\". يغطي إعداد wrangler، وترحيلات SQL، والاستعلامات من Worker، وDrizzle ORM، وتكرار القراءة والحدود."
 description_zh: >-
   Cloudflare D1 是面向 Workers 的无服务器 SQLite 数据库，通过绑定访问，涵盖 wrangler 配置、SQL 迁移、Worker 查询、Drizzle ORM、只读副本和容量限制，适合博客、内容站和按租户拆分的读多写少应用。
 examples_zh:
   - "帮我用 wrangler 给 D1 写一个博客文章的建表迁移，并在 Worker 里查询"
   - "把原型里的数据库层迁移到 Drizzle ORM，连接 Cloudflare D1"
-examples_ar:
-  - "استخدم Cloudflare D1 لهذه المهمة"
-  - "ساعدني في تطبيق Cloudflare D1 على مشروعي الحالي"
 ---
 
 # Cloudflare D1

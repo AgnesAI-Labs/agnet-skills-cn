@@ -1,6 +1,5 @@
 ---
 name: "telnyx-texml-java"
-name_ar: "TeXML — Java SDK"
 description: >-
   Build voice applications using TeXML markup language (TwiML-compatible). Manage applications, calls, conferences, recordings, queues, and streams. This skill provides Java SDK examples.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - texml
@@ -18,14 +16,10 @@ examples:
   - Use telnyx texml java for this task
   - Help me apply telnyx texml java to my current project
 name_zh: "Telnyx TeXML 语音应用（Java）"
-description_ar: "ابنِ تطبيقات صوتية بلغة ترميز TeXML (المتوافقة مع TwiML). أدِر التطبيقات والمكالمات والمؤتمرات والتسجيلات والطوابير والتدفقات. توفّر هذه المهارة أمثلة Java SDK."
 description_zh: "基于 Java SDK 的 TeXML 语音应用开发技能，涉及语音应用配置、呼叫与会议控制、录音管理、队列和实时流等资源操作。"
 examples_zh:
   - "Java 项目里怎么用 TeXML 配一个语音应用并接续呼叫"
   - "用 Java SDK 管理 TeXML 的会议、队列和录音"
-examples_ar:
-  - "استخدم TeXML — Java SDK لهذه المهمة"
-  - "ساعدني في تطبيق TeXML — Java SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

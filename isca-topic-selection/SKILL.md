@@ -1,6 +1,5 @@
 ---
 name: "isca-topic-selection"
-name_ar: "اختيار موضوع ISCA"
 description: >-
   Use when deciding whether a project belongs at ISCA, the ACM/IEEE flagship architecture symposium — testing whether the machine itself is the contribution, choosing between ISCA's November gate and the MICRO, HPCA, and ASPLOS seats in the architecture year, and weighing the main track against the industry track.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - isca
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use isca topic selection for this task
   - Help me apply isca topic selection to my current project
 name_zh: "ISCA 选题定位"
-description_ar: "يُستخدم عند تقرير ما إذا كان مشروع ينتمي إلى ISCA، ندوة العمارة الرائدة لـ ACM/IEEE — اختبار ما إذا كانت الآلة نفسها هي المساهمة، والاختيار بين بوابة نوفمبر في ISCA ومقاعد MICRO وHPCA وASPLOS في السنة المعمارية، والموازنة بين المسار الرئيسي ومسار الصناعة."
 description_zh: "判断一个项目是否适合投 ACM/IEEE 体系结构旗舰会议 ISCA：检验硬件本身是不是论文的核心贡献，在 ISCA 的 11 月截稿与 MICRO、HPCA、ASPLOS 的年度日程之间做选择，并衡量主轨与工业轨的取舍。"
 examples_zh:
   - "我这个加速器设计项目投 ISCA 还是 MICRO 更合适？"
   - "论文的贡献是硬件结构还是软件优化，帮我判断够不够 ISCA 的选题标准"
-examples_ar:
-  - "استخدم اختيار موضوع ISCA لهذه المهمة"
-  - "ساعدني في تطبيق اختيار موضوع ISCA على مشروعي الحالي"
 ---
 
 # ISCA Topic Selection

@@ -1,6 +1,5 @@
 ---
 name: "ecj-submission"
-name_ar: "تقديم EJ"
 description: >-
   Use when running the final pre-submission preflight for a The Economic Journal (EJ) manuscript via Editorial Express — single PDF format, author-date references, single-blind review, JEL codes and keywords, full-length vs. short-paper choice, submission-fee awareness, funding disclosure, and the RES/EJ data-and-code policy. Final mechanical gate; it does not improve the economic argument.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ecj
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use ecj submission for this task
   - Help me apply ecj submission to my current project
 name_zh: "《The Economic Journal》投稿检查"
-description_ar: "استخدمها عند إجراء الفحص النهائي قبل تقديم The Economic Journal (EJ) عبر Editorial Express — صيغة PDF واحدة، ومراجع مؤلف-تاريخ، ومراجعة أحادية التعمية، وأكواد JEL وكلمات مفتاحية، واختيار الطويل مقابل الورقة القصيرة، والوعي برسوم التقديم، والإفصاح عن التمويل، وسياسة RES/EJ للبيانات والكود. بوابة ميكانيكية نهائية؛ ولا تحسّن الحجة الاقتصادية."
 description_zh: "通过 Editorial Express 提交 The Economic Journal 前的最后机械检查：单 PDF 格式、作者-年份参考文献、单向盲审、JEL 代码与关键词、长文与短文选择、投稿费、资助披露，以及 RES/EJ 数据代码政策。"
 examples_zh:
   - "明天要交 The Economic Journal 了，帮我做一遍 Editorial Express 投稿前的格式和材料检查"
   - "按 EJ 的投稿要求核对这篇稿件：JEL 代码、关键词、参考文献格式和数据政策声明全不全？"
-examples_ar:
-  - "استخدم تقديم EJ لهذه المهمة"
-  - "ساعدني في تطبيق تقديم EJ على مشروعي الحالي"
 ---
 
 # Submission Preflight (ecj-submission)

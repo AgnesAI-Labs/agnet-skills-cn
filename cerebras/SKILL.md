@@ -1,6 +1,5 @@
 ---
 name: cerebras
-name_ar: "Cerebras"
 description: >-
   Cerebras Inference is a hosted LLM API that runs open models on Cerebras
   wafer-scale chips at thousands of tokens per second, through an
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - llm
   - inference
@@ -25,15 +23,11 @@ examples:
   - Use cerebras for this task
   - Help me apply cerebras to my current project
 name_zh: "Cerebras Inference 推理 API"
-description_ar: "Cerebras Inference واجهة LLM API مستضافة تشغّل النماذج المفتوحة على رقائق Cerebras بمقياس الرقاقة بآلاف الرموز في الثانية، عبر نقطة نهاية متوافقة مع OpenAI. تُستخدم عندما يريد المستخدم أقل زمن استجابة للدردشة أو إكمال الكود أو حلقة الوكيل، أو يسأل كيف يستدعي Cerebras API أو SDK، أو يحتاج بثًا أو استدعاء أدوات أو إخراج JSON schema صارم أو تحكمًا في الاستدلال، أو يصطدم بخطأ «model not found» من معرف نموذج Cerebras متقاعد."
 description_zh: >-
   调用 Cerebras Inference 托管的大语言模型 API，兼容 OpenAI 接口，支持流式输出、工具调用、严格 JSON 输出和推理控制，适合低延迟对话与智能体场景。
 examples_zh:
   - "把项目里已下线的 Cerebras 模型 ID 换成当前可用的模型"
   - "用 Cerebras API 搭一个低延迟的工单分类接口，要求返回 JSON"
-examples_ar:
-  - "استخدم Cerebras لهذه المهمة"
-  - "ساعدني في تطبيق Cerebras على مشروعي الحالي"
 ---
 
 # Cerebras — Wafer-Scale LLM Inference

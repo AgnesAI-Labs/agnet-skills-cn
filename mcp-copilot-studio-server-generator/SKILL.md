@@ -1,23 +1,17 @@
 ---
 name: mcp-copilot-studio-server-generator
-name_ar: "مولّد خادم MCP لـ Copilot Studio"
 name_zh: "Copilot Studio 连接器生成"
-description_ar: "أنشئ تنفيذًا كاملاً لخادم MCP محسّنًا لدمج Copilot Studio مع قيود مخطط مناسبة ودعم HTTP قابل للبث"
 description: Generate a complete MCP server implementation optimized for Copilot Studio integration with proper schema constraints and streamable HTTP support
 description_zh: "生成面向 Copilot Studio 集成优化的完整 MCP 服务器实现（Power Platform 自定义连接器）：正确的 schema 约束与 streamable HTTP 支持，按 Power Platform 连接器标准产出全部文件。要给 Copilot Studio 接 MCP 时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Generate an MCP connector for Copilot Studio"
   - "Add streamable HTTP to our Power Platform connector"
 examples_zh:
   - "给 Copilot Studio 生成一个 MCP 连接器"
   - "给我们的 Power Platform 连接器加 streamable HTTP"
-examples_ar:
-  - "أنشئ موصل MCP لـ Copilot Studio"
-  - "أضف HTTP قابل للبث إلى موصل Power Platform لدينا"
 author: GitHub
 version: 1.0.0
 tags:

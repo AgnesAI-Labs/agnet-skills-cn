@@ -1,23 +1,17 @@
 ---
 name: pr-link-issue
-name_ar: "ربط المشكلة بطلب الدمج"
 name_zh: "PR 关联工单"
-description_ar: "يضيف رابط مشكلة GitHub وتذكرة Linear الخاصة بها إلى وصف طلب الدمج الحالي. يُستخدم عند الطلب \"اربط المشكلة بطلب الدمج\" أو \"املأ المشكلة وLinear في طلب الدمج\" أو \"أضف مراجع المشكلة إلى طلب الدمج\"، أو عند إعطاء رابط مشكلة GitHub وطلب إرفاقه بطلب الدمج الحالي. يحل تذكرة Linear تلقائيًا من تعليق linear-linkback الخاص بالمشكلة."
 description: "Append a GitHub issue link and its Linear ticket to the current PR's description. Use when asked to \"link issue to pr\", \"fill in issue and linear in pr\", \"add issue refs to pr\", or when given a GitHub issue URL and asked to attach it to the current PR. Resolves the Linear ticket automatically from the issue's linear-linkback comment."
 description_zh: "把 GitHub issue 链接与其对应的 Linear 工单追加到当前 PR 描述：自动从 issue 的 linear-linkback 评论解析 Linear 单，按 Sentry 风格的 Issues 区块写入。要给 PR 挂工单引用时使用。"
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 examples:
   - "Link this issue and its Linear ticket to the PR"
   - "Add the issue refs to our PR description"
 examples_zh:
   - "把这个 issue 和 Linear 单挂到 PR 上"
   - "给 PR 描述补上 issue 引用"
-examples_ar:
-  - "اربط هذه المشكلة وتذكرة Linear الخاصة بها بطلب الدمج"
-  - "أضف مراجع المشكلة إلى وصف طلب الدمج"
 author: Sentry
 version: 1.0.0
 tags:

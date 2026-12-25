@@ -1,8 +1,6 @@
 ---
 name: code-tour
-name_ar: "جولة الكود"
 name_zh: 代码导览
-description_ar: "استخدم هذه المهارة لإنشاء ملفات CodeTour ‎.tour — جولات إرشادية خطوة بخطوة موجهة لشخصيات محددة تربط بملفات وأرقام أسطر حقيقية. التشغيل عند: «إنشاء جولة»، «اصنع جولة كود»، «توليد جولة»، «جولة تعريفية»، «جولة لهذا الـ PR»، «جولة لهذا الخطأ»، «جولة RCA»، «جولة معمارية»، «اشرح كيف يعمل X»، «فحص سريع»، «جولة مراجعة PR»، «دليل المساهمين»، «مساعدة شخص ما على البدء»، أو أي طلب لجولة منظمة عبر الكود. يدعم 20 شخصية مطور (منضم جديد، مصلح أخطاء، معماري، مراجع PR، vibecoder، مراجع أمني، وغيرها)، وجميع أنواع خطوات CodeTour (ملف/سطر، تحديد، نمط، uri، أوامر، عرض)، وحقول الجولة (ref، isPrimary، nextTour). يعمل مع أي مستودع بأي لغة."
 description: >-
   Use this skill to create CodeTour .tour files — persona-targeted,
   step-by-step walkthroughs that link to real files and line numbers. Trigger
@@ -21,15 +19,10 @@ description_zh: >-
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples_zh:
   - 给这个 PR 做个导览
   - 带我走一遍这个仓库
   - 这条链路是怎么跑通的，做成导览
-examples_ar:
-  - "أنشئ جولة كود لهذا الـ PR"
-  - "اصنع جولة تعريفية لهذا المستودع"
-  - "اشرح لي كيف يعمل هذا"
 examples:
   - Create a code tour for this PR
   - Make an onboarding tour of this repo

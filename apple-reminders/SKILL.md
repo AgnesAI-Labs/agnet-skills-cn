@@ -1,23 +1,17 @@
 ---
 name: apple-reminders
-name_ar: "Apple Reminders"
 name_zh: "Apple 提醒事项"
-description_ar: "عرض تذكيرات Apple Reminders وقوائم التذكيرات وإضافة عناصر إليها وتحريرها وإكمالها وحذفها عبر remindctl."
 description: List, add, edit, complete, or delete Apple Reminders and reminder lists via remindctl.
 description_zh: "通过 remindctl 在终端列出、新增、编辑、完成或删除 Apple 提醒事项和提醒列表。需要用命令行管理 macOS 提醒事项时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Add a reminder to submit the report tomorrow 9am"
   - "Show my incomplete reminders"
 examples_zh:
   - "加一条明早 9 点交报告的提醒"
   - "看看我还没完成的提醒事项"
-examples_ar:
-  - "أضف تذكيرًا لإرسال التقرير غدًا الساعة 9 صباحًا"
-  - "اعرض تذكيراتي غير المكتملة"
 author: OpenClaw
 version: 1.0.0
 tags:

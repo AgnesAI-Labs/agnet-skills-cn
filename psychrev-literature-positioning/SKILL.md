@@ -1,6 +1,5 @@
 ---
 name: "psychrev-literature-positioning"
-name_ar: "تحديد موقع الأدبيات في Psychological Review"
 description: >-
   Use when locating a Psychological Review manuscript within its theoretical conversation — naming the theories it extends and, above all, the rival models it must beat or subsume. Positions the theory; it does NOT build the model (psychrev-theory-construction) or run the head-to-head prediction contrast (psychrev-argument-development).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - psychrev
   - literature
@@ -18,14 +16,10 @@ examples:
   - Use psychrev literature positioning for this task
   - Help me apply psychrev literature positioning to my current project
 name_zh: "《Psychological Review》文献定位"
-description_ar: "استخدمه عند تحديد موقع مخطوطة في Psychological Review ضمن حوارها النظري — بتسمية النظريات التي تمتد إليها، وقبل كل شيء النماذج المنافسة التي يجب أن تتجاوزها أو تستوعبها. يحدد موقع النظرية؛ ولا يبني النموذج (psychrev-theory-construction) ولا يُجري مقارنة التنبؤات المباشرة (psychrev-argument-development)."
 description_zh: "把《Psychological Review》论文放进理论对话中：点明它延伸了哪些理论，更重要的是它要击败或吸纳哪些竞争模型。技能负责理论与文献定位，不构建模型，也不做正面对比预测的推导。"
 examples_zh:
   - "帮我在引言里写清楚这篇心理学评论理论到底改进了谁的模型、和哪些竞争模型正面竞争"
   - "审稿人问我的理论和现有模型有何不同，帮我梳理必须点名的对手理论"
-examples_ar:
-  - "استخدم تحديد موقع الأدبيات في Psychological Review لهذه المهمة"
-  - "ساعدني في تطبيق تحديد موقع الأدبيات في Psychological Review على مشروعي الحالي"
 ---
 
 # Literature Positioning (psychrev-literature-positioning)

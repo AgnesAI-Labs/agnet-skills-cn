@@ -1,6 +1,5 @@
 ---
 name: "restat-identification"
-name_ar: "التعريف السببي (REStat)"
 description: >-
   Use when the causal-identification or measurement strategy is the bottleneck for a The Review of Economics and Statistics (REStat) manuscript — a DID / RD / IV / shift-share design, or a measurement / measurement-error problem. Stress-tests the design to REStat's applied-econometrics-and-measurement bar before exhibits are finalized.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - restat
   - identification
@@ -17,14 +15,10 @@ examples:
   - Use restat identification for this task
   - Help me apply restat identification to my current project
 name_zh: "《The Review of Economics and Statistics》识别策略"
-description_ar: "يُستخدم عندما تكون استراتيجية التعريف السببي أو القياس عنق الزجاجة لمخطوطة في The Review of Economics and Statistics (REStat) — تصميم DID / RD / IV / shift-share، أو مشكلة قياس/خطأ قياس. يختبر التصميم وفق معيار REStat في الاقتصاد القياسي التطبيقي والقياس قبل اعتماد العروض النهائية."
 description_zh: "当《The Review of Economics and Statistics》（REStat）稿件的识别或测量成为瓶颈时，按该刊应用计量与测量并重的标准检验 DID、RD、IV、份额移动设计，以及测量误差和新指标构造问题，并在图表定稿前把设计打磨可信。"
 examples_zh:
   - "帮我压力测试这篇 REStat 稿件的份额移动设计，审稿人可能怎么质疑外生性？"
   - "我的核心变量测量误差很严重，按 REStat 标准该怎么处理才能过关？"
-examples_ar:
-  - "استخدم التعريف السببي (REStat) لهذه المهمة"
-  - "ساعدني في تطبيق التعريف السببي (REStat) على مشروعي الحالي"
 ---
 
 # Identification & Measurement Strategy (restat-identification)

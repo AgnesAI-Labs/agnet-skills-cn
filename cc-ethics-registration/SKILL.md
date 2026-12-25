@@ -1,6 +1,5 @@
 ---
 name: "cc-ethics-registration"
-name_ar: "الأخلاقيات والتسجيل لـ Cancer Cell"
 description: >-
   Use when assembling ethics approvals and availability statements for a Cancer Cell (Cell Press) manuscript — IACUC animal approval, human-sample IRB/consent, biosafety, and data/code deposition statements. It governs compliance declarations; it does not design experiments or write methods detail.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cc
   - ethics
@@ -18,14 +16,10 @@ examples:
   - Use cc ethics registration for this task
   - Help me apply cc ethics registration to my current project
 name_zh: "《Cancer Cell》伦理与注册"
-description_ar: "تُستخدم عند تجميع الموافقات الأخلاقية وبيانات التوافر لمخطوطة Cancer Cell (Cell Press) — موافقة IACUC للحيوانات، وIRB/موافقة العينات البشرية، والسلامة الحيوية، وبيانات إيداع البيانات/الكود. يحكم إقرارات الامتثال؛ ولا يصمم التجارب أو يكتب تفاصيل الطرق."
 description_zh: "为 Cancer Cell 稿件准备伦理审批与数据可用性声明，涵盖 IACUC 动物批准、人体样本 IRB 与知情同意、生物安全以及数据和代码存档声明，不负责实验设计或方法细节。"
 examples_zh:
   - "我的 Cancer Cell 研究用了动物和人体样本，伦理声明该怎么写？"
   - "帮我整理 Cancer Cell 要求的数据与代码可用性声明和登录号"
-examples_ar:
-  - "استخدم الأخلاقيات والتسجيل لـ Cancer Cell لهذه المهمة"
-  - "ساعدني في تطبيق الأخلاقيات والتسجيل لـ Cancer Cell على مشروعي الحالي"
 ---
 
 # Ethics, Approvals & Data Availability (cc-ethics-registration)

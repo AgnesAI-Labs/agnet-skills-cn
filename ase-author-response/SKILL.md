@@ -1,6 +1,5 @@
 ---
 name: "ase-author-response"
-name_ar: "رد المؤلفين في ASE"
 description: >-
   Use when drafting ASE (IEEE/ACM Automated Software Engineering) author responses, covering the double-anonymous rebuttal that must first survive the early-rejection gate and — distinctively — the criteria-bound revision-round summary-of-changes that maps every stated revision criterion to a concrete change and is re-checked against those criteria.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ase
   - author
@@ -18,14 +16,10 @@ examples:
   - Use ase author response for this task
   - Help me apply ase author response to my current project
 name_zh: "ASE 作者答复"
-description_ar: "يُستخدم عند صياغة ردود المؤلفين في ASE (IEEE/ACM Automated Software Engineering)، بما يغطي الرد مزدوج إخفاء الهوية الذي يجب أن يجتاز أولًا بوابة الرفض المبكر — وتميّزًا — ملخص التغييرات المقيّد بالمعايير في جولة المراجعة الذي يربط كل معيار مراجعة معلن بتغيير ملموس ويُعاد فحصه مقابل تلك المعايير."
 description_zh: "起草 ASE 的作者答复，区分两轮回应：先是在早期拒稿门槛之后的双匿名短 rebuttal，随后若收到修订（Revision）需提交把每条明示修订标准对应到具体改动的 summary-of-changes 并接受逐条复核；两者都必须保持双匿名。"
 examples_zh:
   - "ASE 的审稿意见出来了，帮我分事实错误和问题两类写一份双匿名 rebuttal"
   - "我拿到 ASE 的 Revision，帮我按审稿人列出的修订标准逐条对应改动写 summary-of-changes"
-examples_ar:
-  - "استخدم رد المؤلفين في ASE لهذه المهمة"
-  - "ساعدني في تطبيق رد المؤلفين في ASE على مشروعي الحالي"
 ---
 
 # ASE Author Response

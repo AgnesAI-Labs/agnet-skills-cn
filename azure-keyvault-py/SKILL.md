@@ -1,8 +1,6 @@
 ---
 name: azure-keyvault-py
-name_ar: "Azure Key Vault (Python)"
 name_zh: "Key Vault Python"
-description_ar: "Azure Key Vault SDK لـ Python. يُستخدم لإدارة الأسرار والمفاتيح والشهادات بتخزين آمن. التشغيلات: «key vault» و«SecretClient» و«KeyClient» و«CertificateClient» و«secrets» و«encryption keys»."
 description: |-
   Azure Key Vault SDK for Python. Use for secrets, keys, and certificates management with secure storage.
   Triggers: "key vault", "SecretClient", "KeyClient", "CertificateClient", "secrets", "encryption keys".
@@ -10,16 +8,12 @@ description_zh: "Azure Key Vault Python SDK：安全存储和管理密钥、加�
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Store an API key in Key Vault"
   - "List expiring certificates in Python"
 examples_zh:
   - "把 API 密钥存到 Key Vault"
   - "用 Python 列出快过期的证书"
-examples_ar:
-  - "خزّن مفتاح API في Key Vault"
-  - "اعرض الشهادات القاربة على الانتهاء في Python"
 author: Microsoft
 version: 1.0.0
 tags:

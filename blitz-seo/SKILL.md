@@ -1,6 +1,5 @@
 ---
 name: blitz-seo
-name_ar: "تحسين محركات البحث (Blitz SEO)"
 description: >-
   Runs a focused 30-day SEO sprint that concentrates search-intent alignment,
   internal link equity, first-hand proof, and targeted backlinks onto a single
@@ -13,7 +12,6 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - blitz
   - seo
@@ -21,15 +19,11 @@ examples:
   - Use blitz seo for this task
   - Help me apply blitz seo to my current project
 name_zh: "30 天 SEO 冲刺"
-description_ar: "يشغّل سبرنت SEO مركزًا لمدة 30 يومًا يركّز على مواءمة نية البحث وقيمة الروابط الداخلية والإثبات المباشر والروابط الخلفية المستهدفة في صفحة ربح واحدة لدفعها إلى أفضل 3 نتائج. تُستخدم عندما تكون صفحة عالية القيمة عالقة في الصفحة الثانية، أو يذكر المستخدم «blitz seo» أو سبرنت SEO لمدة 30 يومًا، أو يكون جهد SEO موزعًا بشكل مفرط على عشرات الروابط."
 description_zh: >-
   用 30 天 SEO 冲刺把单个高价值页面的一个核心关键词推上搜索前三，集中搜索意图对齐、内链权重、一手证据和定向外链。
 examples_zh:
   - "我的核心产品页卡在搜索结果第二页，帮我规划 30 天冲刺方案"
   - "选一个最有商业价值的关键词，列出每天要做的页面优化动作"
-examples_ar:
-  - "استخدم تحسين محركات البحث (Blitz SEO) لهذه المهمة"
-  - "ساعدني في تطبيق تحسين محركات البحث (Blitz SEO) على مشروعي الحالي"
 ---
 
 # Blitz SEO: a 30-day sprint to rank one page

@@ -1,6 +1,5 @@
 ---
 name: actix-web
-name_ar: "Actix Web"
 description: >-
   Actix Web is a high-performance async web framework for Rust. It provides
   type-safe extractors, routing, middleware and a built-in test harness for
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - rust
   - web
@@ -24,15 +22,11 @@ examples:
   - Use actix web for this task
   - Help me apply actix web to my current project
 name_zh: "Actix Web 框架"
-description_ar: "Actix Web إطار ويب غير متزامن عالي الأداء لـ Rust. يوفّر مستخرِجات (extractors) آمنة النوع، وتوجيهًا، ووسيطًا، وأداة اختبار مدمجة لبناء واجهات HTTP سريعة وآمنة الذاكرة. يُستخدم عندما يطلب المستخدم بناء REST API بـ Rust، أو إضافة معالج Actix أو وسيط، أو معالجة الأخطاء بـ ResponseError، أو مشاركة مجمّع قاعدة بيانات، أو اختبار خدمة Actix."
 description_zh: >-
   Actix Web 是 Rust 的高性能异步 Web 框架，提供类型安全提取器、路由、中间件和内置测试工具，适合构建快速且内存安全的 HTTP API。涵盖处理器、错误处理、数据库连接池和测试写法。
 examples_zh:
   - "用 Actix Web 写一个 Rust 的文章 REST API，接入 PostgreSQL"
   - "给这个 Actix 服务加一个鉴权中间件，并写集成测试验证返回 401"
-examples_ar:
-  - "استخدم Actix Web لهذه المهمة"
-  - "ساعدني في تطبيق Actix Web على مشروعي الحالي"
 ---
 
 # Actix Web

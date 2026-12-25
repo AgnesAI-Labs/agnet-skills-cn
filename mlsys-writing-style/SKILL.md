@@ -1,6 +1,5 @@
 ---
 name: "mlsys-writing-style"
-name_ar: "أسلوب كتابة MLSys"
 description: >-
   Use when revising an MLSys paper's prose and structure, building the measured-bottleneck opening, naming the mechanism instead of listing optimizations, writing evaluation sections as answers to research questions, quantifying every performance claim with workload context, and fitting the argument into the venue's 10-page two-column body.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - mlsys
   - style
@@ -17,14 +15,10 @@ examples:
   - Use mlsys writing style for this task
   - Help me apply mlsys writing style to my current project
 name_zh: "MLSys 写作规范"
-description_ar: "استخدمه عند مراجعة نثر ورقة MLSys وبنيتها، وبناء افتتاحية العنق المقاس، وتسمية الآلية بدلاً من سرد التحسينات، وكتابة أقسام التقييم كإجابات على أسئلة بحثية، وتحديد كمي لكل ادعاء أداء بسياق حمل العمل، ووضع الحجة في متن المؤتمر ذي العشر صفحات بعمودين."
 description_zh: "按 MLSys 的写法修改论文结构与文字：开篇用实测瓶颈切入，点名机制而不是罗列优化点，把评估写成研究问题的回答，每个性能断言都带工作负载上下文，并塞进 10 页双栏正文。"
 examples_zh:
   - "审稿人说我的 MLSys 引言像技术报告，帮我改成从 profiling 瓶颈切入的开篇"
   - "帮我压缩这篇 MLSys 稿件到 10 页双栏，并把评估部分改写成研究问题加回答的结构"
-examples_ar:
-  - "استخدم أسلوب كتابة MLSys لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب كتابة MLSys على مشروعي الحالي"
 ---
 
 # MLSys Writing Style

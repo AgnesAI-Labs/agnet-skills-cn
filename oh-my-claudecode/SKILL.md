@@ -1,6 +1,5 @@
 ---
 name: oh-my-claudecode
-name_ar: "تنسيق فرق Claude Code"
 description: >-
   Orchestrate multi-agent Claude Code teams — assign roles, coordinate parallel
   tasks, share context between agents, and manage team workflows. Use when:
@@ -12,7 +11,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - claude-code
   - multi-agent
@@ -23,15 +21,11 @@ examples:
   - Use oh my claudecode for this task
   - Help me apply oh my claudecode to my current project
 name_zh: "oh-my-claudecode 多代理编排"
-description_ar: "نسّق فرق Claude Code متعددة الوكلاء — عيّن الأدوار، ونسّق المهام المتوازية، وشارك السياق بين الوكلاء، وأدر تدفقات عمل الفرق. استخدمها عند: تشغيل عدة وكلاء Claude Code في وقت واحد، وبناء تدفقات تطوير AI قائمة على الفرق، وتنسيق مشاريع برمجة معقدة متعددة الوكلاء."
 description_zh: >-
   在 Claude Code 中编排多智能体团队，为并行代理分配角色、共享上下文并协调计划、执行、验证、修复的流水线，可混用 Claude、Codex、Gemini 等模型。
 examples_zh:
   - "用 oh-my-claudecode 开一个团队模式，并行完成这个重构任务。"
   - "配置多个 Claude Code 代理分工做前端和后端，并自动合并冲突。"
-examples_ar:
-  - "استخدم تنسيق فرق Claude Code لهذه المهمة"
-  - "ساعدني في تطبيق تنسيق فرق Claude Code على مشروعي الحالي"
 ---
 
 # oh-my-claudecode

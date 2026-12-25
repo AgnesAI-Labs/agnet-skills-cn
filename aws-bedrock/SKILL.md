@@ -1,6 +1,5 @@
 ---
 name: aws-bedrock
-name_ar: "AWS Bedrock"
 description: >-
   AWS Bedrock — fully managed foundation models on AWS infrastructure. Use when
   deploying AI in AWS-native environments, needing enterprise compliance (SOC2,
@@ -12,7 +11,6 @@ license: Apache-2.0
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - aws-bedrock
   - aws
@@ -23,15 +21,11 @@ examples:
   - Use aws bedrock for this task
   - Help me apply aws bedrock to my current project
 name_zh: "Amazon Bedrock 模型服务"
-description_ar: "AWS Bedrock — نماذج أساسية مُدارة بالكامل على بنية AWS. يُستخدم عند نشر الذكاء الاصطناعي في بيئات AWS الأصلية، أو الحاجة إلى امتثال مؤسسي (SOC2 وHIPAA)، أو تشغيل Claude أو Llama على AWS، أو الاستفادة من Knowledge Bases لـ RAG، أو تطبيق Guardrails لسلامة المحتوى."
 description_zh: >-
   AWS 全托管的基础模型服务，通过统一 API 调用 Claude、Llama 等模型，支持 Converse API、流式输出、工具调用、Knowledge Bases 检索增强与 Guardrails 内容安全。
 examples_zh:
   - "用 Python 调用 Bedrock 上的 Claude 模型并开启流式输出"
   - "在 Bedrock 上建一个 Knowledge Base 做文档问答"
-examples_ar:
-  - "استخدم AWS Bedrock لهذه المهمة"
-  - "ساعدني في تطبيق AWS Bedrock على مشروعي الحالي"
 ---
 
 # AWS Bedrock

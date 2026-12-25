@@ -1,6 +1,5 @@
 ---
 name: "finman-topic-selection"
-name_ar: "اختيار الموضوع (Financial Management)"
 description: >-
   Use when deciding whether a topic fits Financial Management (FM) and is worth aiming there — testing the question for general-interest finance relevance, topicality, and managerial/market payoff before the literature and design work begins. Sets the target; it does not run analysis or write the paper.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - finman
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use finman topic selection for this task
   - Help me apply finman topic selection to my current project
 name_zh: "《Financial Management》选题定位"
-description_ar: "يُستخدم عند تقرير ما إذا كان الموضوع يناسب Financial Management (FM) ويستحق الاستهداف — باختبار صلته بتمويل الاهتمام العام وحداثته وعائده الإداري/السوقي قبل بدء عمل الأدبيات والتصميم. يحدد الهدف؛ ولا ينفذ التحليل ولا يكتب الورقة."
 description_zh: "在文献与设计工作之前判断选题是否适合 Financial Management，评估其一般性金融意义、时效性以及对企业管理者和市场的实际价值，避免过于专门或已过时的话题。"
 examples_zh:
   - "这个选题对 Financial Management 来说够不够一般性，还是只能投专门期刊？"
   - "帮我判断这个公司金融题目在 FMA 旗舰刊有没有卖点"
-examples_ar:
-  - "استخدم اختيار الموضوع (Financial Management) لهذه المهمة"
-  - "ساعدني في تطبيق اختيار الموضوع (Financial Management) على مشروعي الحالي"
 ---
 
 # Topic Selection (finman-topic-selection)

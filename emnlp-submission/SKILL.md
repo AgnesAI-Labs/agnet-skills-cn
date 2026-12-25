@@ -1,6 +1,5 @@
 ---
 name: "emnlp-submission"
-name_ar: "تقديم EMNLP"
 description: >-
   Use when auditing an EMNLP submission before the ACL Rolling Review deadline, covering ACL-template compliance, the 8-page long / 4-page short caps, the mandatory Limitations section, the Responsible NLP checklist and its desk-reject enforcement, anonymization without an anonymity period, venue preference, and reciprocal-reviewing duties.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - emnlp
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use emnlp submission for this task
   - Help me apply emnlp submission to my current project
 name_zh: "EMNLP 投稿检查"
-description_ar: "استخدمها عند تدقيق تقديم EMNLP قبل موعد ACL Rolling Review، بما يغطي الامتثال لقالب ACL، وحدود 8 صفحات طويلة / 4 قصيرة، وقسم Limitations الإلزامي، وقائمة Responsible NLP وفرض الرفض المكتبي لها، وإخفاء الهوية دون فترة عدم الكشف، وتفضيل المنصة، وواجبات المراجعة المتبادلة."
 description_zh: "在 ACL Rolling Review 截稿前审查 EMNLP 投稿：ACL 模板、8 页长文/4 页短文上限、必填 Limitations、Responsible NLP checklist 及桌拒执行、无需匿名期的匿名化、会议偏好与互审义务。"
 examples_zh:
   - "明天 ARR 截稿，帮我检查这篇 EMNLP 长文有没有超 8 页、Limitations 有没有填"
   - "EMNLP 投稿要填 Responsible NLP checklist 和匿名，帮我按 ARR 规则逐项核对"
-examples_ar:
-  - "استخدم تقديم EMNLP لهذه المهمة"
-  - "ساعدني في تطبيق تقديم EMNLP على مشروعي الحالي"
 ---
 
 # EMNLP Submission

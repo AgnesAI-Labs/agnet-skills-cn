@@ -1,6 +1,5 @@
 ---
 name: gitlab-ci-patterns
-name_ar: "أنماط GitLab CI/CD"
 description: >-
   Build GitLab CI/CD pipelines with multi-stage workflows, caching, and
   distributed runners for scalable automation. Use when implementing GitLab
@@ -12,7 +11,6 @@ license: MIT
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 tags:
   - gitlab
   - ci
@@ -21,15 +19,11 @@ examples:
   - Use gitlab ci patterns for this task
   - Help me apply gitlab ci patterns to my current project
 name_zh: "GitLab CI 流水线模式"
-description_ar: "ابنِ خطوط أنابيب GitLab CI/CD بسير عمل متعدد المراحل وتخزين مؤقت ومشغّلات موزّعة لأتمتة قابلة للتوسع. يُستخدم عند تنفيذ GitLab CI/CD، أو تحسين أداء خط الأنابيب، أو إعداد الاختبار الآلي والنشر."
 description_zh: >-
   构建多阶段 GitLab CI/CD 流水线，包含依赖缓存、制品、分布式 Runner、Docker 构建推送、Terraform 与 Kubernetes 部署、动态子流水线和安全扫描。
 examples_zh:
   - "给这个项目写一个多阶段 GitLab CI 流水线，测试通过后部署到 Kubernetes。"
   - "优化现有 .gitlab-ci.yml 的缓存和制品配置，让流水线跑得更快。"
-examples_ar:
-  - "استخدم أنماط GitLab CI/CD لهذه المهمة"
-  - "ساعدني في تطبيق أنماط GitLab CI/CD على مشروعي الحالي"
 ---
 
 # GitLab CI Patterns

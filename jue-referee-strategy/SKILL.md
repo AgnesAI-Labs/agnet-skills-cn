@@ -1,6 +1,5 @@
 ---
 name: "jue-referee-strategy"
-name_ar: "استراتيجية التعامل مع المحكّمين في JUE"
 description: >-
   Use when anticipating the objections a Journal of Urban Economics (JUE) referee will raise before submission, so the manuscript pre-empts them. Maps the recurring JUE spatial pushbacks to where each is answered in the paper; it does not run the analysis or draft the response letter (jue-rebuttal).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jue
   - referee
@@ -18,14 +16,10 @@ examples:
   - Use jue referee strategy for this task
   - Help me apply jue referee strategy to my current project
 name_zh: "《Journal of Urban Economics》审稿人策略"
-description_ar: "استخدم هذه المهارة عند توقع الاعتراضات التي سيثيرها محكّم مجلة الاقتصاد الحضري (JUE) قبل التقديم، حتى تسبقها المخطوطة. تربط الدفعات المكانية المتكررة في JUE بموضع الإجابة عن كل منها في الورقة؛ ولا تجري التحليل ولا تكتب خطاب الاستجابة (jue-rebuttal)."
 description_zh: "投稿前预判《Journal of Urban Economics》（JUE）审稿人会提出的空间类质疑：排序与选择、对照区域溢出、空间尺度和边界定义、空间标准误，并规划在正文还是附录先行回应。只做策略，不跑分析或写回复信。"
 examples_zh:
   - "投 JUE 前帮我模拟审稿人会提的排序、溢出和空间尺度问题"
   - "哪些质疑该在正文提前回应，哪些可以放到附录"
-examples_ar:
-  - "استخدم استراتيجية التعامل مع المحكّمين في JUE لهذه المهمة"
-  - "ساعدني في تطبيق استراتيجية التعامل مع المحكّمين في JUE على مشروعي الحالي"
 ---
 
 # Referee Strategy (jue-referee-strategy)

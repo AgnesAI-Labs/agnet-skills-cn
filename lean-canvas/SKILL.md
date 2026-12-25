@@ -1,6 +1,5 @@
 ---
 name: lean-canvas
-name_ar: "مخطط Lean Canvas"
 description: >-
   Maps a startup business model on one page with the Lean Canvas, the framework
   Ash Maurya adapted from Osterwalder's Business Model Canvas. Use when a
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - lean-canvas
   - business-model
@@ -25,15 +23,11 @@ examples:
   - Use lean canvas for this task
   - Help me apply lean canvas to my current project
 name_zh: "精益画布分析"
-description_ar: "يرسم نموذج عمل شركة ناشئة على صفحة واحدة باستخدام Lean Canvas، الإطار الذي كيفه Ash Maurya من Business Model Canvas لـ Osterwalder. استخدمه عندما يطلب مؤسس أو فريق منتج مخطط Lean Canvas أو نموذج عمل من صفحة واحدة أو الافتراضات الأكثر خطرًا في العمل أو Business Model Canvas أو تحليل SWOT. يغطي الصناديق التسعة في Lean Canvas والكتل التسع في Business Model Canvas وSWOT."
 description_zh: >-
   用 Ash Maurya 提出的精益画布一页梳理创业商业模式，识别最关键的风险假设，也覆盖商业模式画布和 SWOT 分析，适合创始人和产品团队快速验证想法。
 examples_zh:
   - "帮我用精益画布把我们的宠物用品订阅项目整理成一页商业模式"
   - "针对这个新业务做一份 SWOT 分析，并列出最需要优先验证的假设"
-examples_ar:
-  - "استخدم مخطط Lean Canvas لهذه المهمة"
-  - "ساعدني في تطبيق مخطط Lean Canvas على مشروعي الحالي"
 ---
 
 # Lean Canvas — One-Page Business Model

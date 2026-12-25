@@ -1,23 +1,17 @@
 ---
 name: gtm-technical-product-pricing
-name_ar: "تسعير المنتجات التقنية"
 name_zh: "技术产品定价"
-description_ar: "استراتيجية التسعير للمنتجات التقنية. استخدمه عند الاختيار بين التسعير حسب الاستخدام أو حسب المقعد، أو تصميم حدود freemium، أو هيكلة محادثات تسعير المؤسسات، أو تحديد متى ترفع الأسعار، أو استخدام السعر كإشارة تموضع."
 description: Pricing strategy for technical products. Use when choosing usage-based vs seat-based, designing freemium thresholds, structuring enterprise pricing conversations, deciding when to raise prices, or using price as a positioning signal.
 description_zh: "技术产品的定价策略：按用量还是按席位、免费额度的门槛设计、企业定价谈判的结构、何时涨价，以及把价格当作定位信号。给技术产品定价格时使用。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 examples:
   - "Usage-based or seat-based pricing?"
   - "When should we raise our prices?"
 examples_zh:
   - "该按用量还是按席位收费？"
   - "我们什么时候该涨价？"
-examples_ar:
-  - "التسعير حسب الاستخدام أم حسب المقعد؟"
-  - "متى ينبغي رفع أسعارنا؟"
 author: "Smit Patel (https://linkedin.com/in/smitkpatel)"
 version: 1.0.0
 tags:

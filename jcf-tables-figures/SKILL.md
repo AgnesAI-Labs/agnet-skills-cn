@@ -1,6 +1,5 @@
 ---
 name: "jcf-tables-figures"
-name_ar: "الجداول والأشكال — JCF"
 description: >-
   Use when building the tables and figures for a Journal of Corporate Finance (JCF) empirical paper — summary statistics, main regression tables with fixed effects and clustering disclosed, event-study/CAR plots, and self-contained notes. It shapes the exhibits; pair with jcf-data-analysis for the underlying estimates.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jcf
   - tables
@@ -18,14 +16,10 @@ examples:
   - Use jcf tables figures for this task
   - Help me apply jcf tables figures to my current project
 name_zh: "《Journal of Corporate Finance》图表制作"
-description_ar: "استخدمها عند بناء جداول وأشكال ورقة تجريبية في Journal of Corporate Finance (JCF) — الإحصاءات الموجزة، وجداول الانحدار الرئيسية مع الإفصاح عن التأثيرات الثابتة والتجميع، ورسوم دراسة الأحداث/CAR، وملاحظات مستقلة. تشكّل العروض؛ اقترنها بـ jcf-data-analysis للتقديرات الأساسية."
 description_zh: "构建 Journal of Corporate Finance 实证论文的图表：披露固定效应与聚类方式的描述统计和主回归表、事件研究或 CAR 图，以及不看正文也能读懂的自足表注，需与 jcf-data-analysis 给出的估计结果配合使用。"
 examples_zh:
   - "帮我把这篇 JCF 论文的主回归表改成标明固定效应和聚类层级的规范格式"
   - "CAR 图的置信区间怎么画才符合 Journal of Corporate Finance 的图表惯例？"
-examples_ar:
-  - "استخدم الجداول والأشكال — JCF لهذه المهمة"
-  - "ساعدني في تطبيق الجداول والأشكال — JCF على مشروعي الحالي"
 ---
 
 # Tables & Figures (jcf-tables-figures)

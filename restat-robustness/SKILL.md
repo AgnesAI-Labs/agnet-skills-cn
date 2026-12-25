@@ -1,6 +1,5 @@
 ---
 name: "restat-robustness"
-name_ar: "المتانة (REStat)"
 description: >-
   Use when the headline estimate of a The Review of Economics and Statistics (REStat) manuscript needs to survive specification, sample, measurement, and inference choices before submission. Builds the robustness suite that REStat referees expect; it does not establish the primary identification.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - restat
   - robustness
@@ -17,14 +15,10 @@ examples:
   - Use restat robustness for this task
   - Help me apply restat robustness to my current project
 name_zh: "《The Review of Economics and Statistics》稳健性检验"
-description_ar: "يُستخدم عندما يحتاج التقدير الرئيسي لمخطوطة في The Review of Economics and Statistics (REStat) إلى الصمود أمام اختيارات المواصفات والعينة والقياس والاستدلال قبل التقديم. يبني مجموعة المتانة التي يتوقعها محكّمو REStat؛ لا يؤسس التعريف السببي الأساسي."
 description_zh: "构建《The Review of Economics and Statistics》（REStat）审稿人期待的稳健性检验：检验核心估计在替代设定、样本、测量方式和推断选择下是否稳定，特别覆盖替代度量、误差修正和构念定义等测量层面的稳健性，并如实报告脆弱之处。"
 examples_zh:
   - "帮我把 REStat 稿子的稳健性套件补全，尤其是替代测量和聚类的部分"
   - "审稿人问结果是不是特定样本的假象，我该补哪些规格检验？"
-examples_ar:
-  - "استخدم المتانة (REStat) لهذه المهمة"
-  - "ساعدني في تطبيق المتانة (REStat) على مشروعي الحالي"
 ---
 
 # Robustness Suite (restat-robustness)

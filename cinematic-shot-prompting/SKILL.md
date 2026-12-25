@@ -1,6 +1,5 @@
 ---
 name: cinematic-shot-prompting
-name_ar: "موجزات اللقطات السينمائية"
 description: >-
   Use when creating camera movement, cinematic angles, or motion prompts for AI
   video generators like Runway Gen-3, Kling, and Luma. Compiles narrative prose
@@ -11,7 +10,6 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - cinematic
   - shot
@@ -20,15 +18,11 @@ examples:
   - Use cinematic shot prompting for this task
   - Help me apply cinematic shot prompting to my current project
 name_zh: "电影运镜提示词"
-description_ar: "تُستخدم عند إنشاء حركة كاميرا أو زوايا سينمائية أو حركة لموجّزات مولّدات فيديو AI مثل Runway Gen-3 وKling وLuma. تجمّع النثر السردي في عقد حركة كاميرا صارم من 7 خانات."
 description_zh: >-
   把自然语言叙事描述编译成严格的七槽位镜头运动合约，为 Runway Gen-3、Kling、Luma 等 AI 视频生成器提供明确的机位、速度路径和视差参数。
 examples_zh:
   - "帮我为这段镜头描述写一份 Runway Gen-3 可用的电影运镜提示词，减少画面扭曲"
   - "AI 视频生成时背景总是抖动，帮我用七槽位运动合约改写这段运镜提示"
-examples_ar:
-  - "استخدم موجزات اللقطات السينمائية لهذه المهمة"
-  - "ساعدني في تطبيق موجزات اللقطات السينمائية على مشروعي الحالي"
 ---
 
 # Cinematic Shot Prompting

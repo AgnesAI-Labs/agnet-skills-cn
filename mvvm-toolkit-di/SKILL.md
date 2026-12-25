@@ -1,23 +1,17 @@
 ---
 name: mvvm-toolkit-di
-name_ar: "MVVM Toolkit DI"
 name_zh: "MVVM Toolkit DI"
-description_ar: "اربط ViewModels في CommunityToolkit.Mvvm بـ Microsoft.Extensions.DependencyInjection. يغطي جذر تركيب .NET Generic Host، وحقن المُنشئ، وأزمنة حياة الخدمة (Singleton / Transient / Scoped)، وتسجيل IMessenger، وحل ViewModels في العروض، والخدمات المفتاحية، ودروع الاختبار، ومخرج الهروب القديم Ioc.Default. استخدمه عبر WPF وWinUI 3 و.NET MAUI وUno وAvalonia."
 description: Wire CommunityToolkit.Mvvm ViewModels into Microsoft.Extensions.DependencyInjection. Covers the .NET Generic Host composition root, constructor injection, service lifetimes (Singleton / Transient / Scoped), IMessenger registration, resolving ViewModels in Views, keyed services, testing seams, and the legacy Ioc.Default escape hatch. Use across WPF, WinUI 3, .NET MAUI, Uno, and Avalonia.
 description_zh: "把 CommunityToolkit.Mvvm 的 ViewModel 接入 Microsoft.Extensions.DependencyInjection：Generic Host 组合根、构造注入、服务生命周期、IMessenger 注册与测试接缝，Toolkit 本身不带 DI 容器。做 MVVM 依赖注入时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Register our ViewModels with the generic host"
   - "Inject services into this ViewModel"
 examples_zh:
   - "把 ViewModel 注册进 Generic Host"
   - "给这个 ViewModel 注入服务"
-examples_ar:
-  - "سجّل ViewModels لدينا لدى generic host"
-  - "احقن الخدمات في ViewModel هذا"
 author: GitHub
 version: 1.0.0
 tags:

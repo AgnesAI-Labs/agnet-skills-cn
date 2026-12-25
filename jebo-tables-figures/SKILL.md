@@ -1,6 +1,5 @@
 ---
 name: "jebo-tables-figures"
-name_ar: "الجداول والأشكال — JEBO"
 description: >-
   Use when a Journal of Economic Behavior & Organization (JEBO) manuscript's exhibits must make a behavioral comparison legible — treatment bar charts, by-round dynamics, distribution plots, regression tables. Builds exhibits that show the mechanism; it does not run the analysis or write the prose.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jebo
   - tables
@@ -18,14 +16,10 @@ examples:
   - Use jebo tables figures for this task
   - Help me apply jebo tables figures to my current project
 name_zh: "《Journal of Economic Behavior & Organization》图表制作"
-description_ar: "استخدمها عندما يجب أن تجعل عروض مخطوطة Journal of Economic Behavior & Organization (JEBO) المقارنة السلوكية واضحة — مخططات أعمدة المعالجات، وديناميكيات الجولات، ورسوم التوزيع، وجداول الانحدار. تبني عروضًا تُظهر الآلية؛ ولا تجري التحليل ولا تكتب النص."
 description_zh: "为 Journal of Economic Behavior & Organization 稿件制作能让行为比较一目了然的图表：处理组柱状图、按轮次变化的动态图、分布图和回归表，让机制本身在图中可见。"
 examples_zh:
   - "帮我把这篇 JEBO 实验论文的处理组对比和逐轮贡献做成清晰的图，而不是一堆系数"
   - "审稿人说看不出分布差异，帮我按 Journal of Economic Behavior & Organization 的标准补分布图"
-examples_ar:
-  - "استخدم الجداول والأشكال — JEBO لهذه المهمة"
-  - "ساعدني في تطبيق الجداول والأشكال — JEBO على مشروعي الحالي"
 ---
 
 # Tables & Figures (jebo-tables-figures)

@@ -1,6 +1,5 @@
 ---
 name: "ectj-tables-figures"
-name_ar: "جداول ورسوم Econometrics Journal"
 description: >-
   Use when compressing The Econometrics Journal (EctJ) tables, figures, Monte Carlo displays, empirical-application exhibits, theorem summaries, and appendix references under a roughly 20-page printed-paper constraint.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ectj
   - tables
@@ -18,14 +16,10 @@ examples:
   - Use ectj tables figures for this task
   - Help me apply ectj tables figures to my current project
 name_zh: "《The Econometrics Journal》图表制作"
-description_ar: "استخدمها عند ضغط جداول ورسوم ومحاكيات مونتي كارلو ومعروضات التطبيق التجريبي وملخصات النظريات ومراجع الملحق في The Econometrics Journal (EctJ) ضمن قيد الورقة المطبوعة من نحو 20 صفحة."
 description_zh: "在约 20 页印刷篇幅的约束下精简 The Econometrics Journal 论文的表格、图形、Monte Carlo 展示和实证应用图表，让每个图表都承担明确任务，把细节和扩展网格移到线上补充材料。"
 examples_zh:
   - "主文图表太多了，帮我按 EctJ 的 20 页限制筛掉次要表格并挪到线上附录"
   - "把这组模拟结果压缩成紧凑的 EctJ 风格分面图，并补上自足注释"
-examples_ar:
-  - "استخدم جداول ورسوم Econometrics Journal لهذه المهمة"
-  - "ساعدني في تطبيق جداول ورسوم Econometrics Journal على مشروعي الحالي"
 ---
 
 # EctJ Tables And Figures

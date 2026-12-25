@@ -1,6 +1,5 @@
 ---
 name: skill-navigator
-name_ar: "مرشد المهارات"
 description: >-
   The 100th skill! Your intelligent guide to all 99 other skills. Recommends the
   perfect skill for any task, creates skill combinations, and helps you discover
@@ -11,7 +10,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - skill
   - navigator
@@ -19,15 +17,11 @@ examples:
   - Use skill navigator for this task
   - Help me apply skill navigator to my current project
 name_zh: "技能库导航助手"
-description_ar: "المهارة المئة! دليلك الذكي إلى المهارات التسع والتسعين الأخرى. يوصي بالمهارة المثالية لأي مهمة، وينشئ تركيبات مهارات، ويساعدك على اكتشاف قدرات لم تكن تعلم أنك تملكها."
 description_zh: >-
   根据用户描述的目标，从技能库中推荐最合适的技能、说明触发方式、给出组合方案和示例提示词，帮助发现尚未用到的能力。
 examples_zh:
   - "我想分析一批客户反馈并生成图表，应该用哪些技能"
   - "这个任务需要多个技能配合，推荐一套技能组合和示例提示词"
-examples_ar:
-  - "استخدم مرشد المهارات لهذه المهمة"
-  - "ساعدني في تطبيق مرشد المهارات على مشروعي الحالي"
 ---
 
 # Skill Navigator

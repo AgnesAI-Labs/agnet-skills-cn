@@ -1,6 +1,5 @@
 ---
 name: saas-scaffolder
-name_ar: "هيكل تطبيق SaaS"
 description: >-
   Use when starting a new SaaS app with auth, database, Stripe billing and a
   dashboard (Next.js App Router, TypeScript, Tailwind, shadcn/ui, Drizzle).
@@ -11,7 +10,6 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - saas
   - scaffolder
@@ -19,15 +17,11 @@ examples:
   - Use saas scaffolder for this task
   - Help me apply saas scaffolder to my current project
 name_zh: "SaaS 应用脚手架"
-description_ar: "يُستخدم عند بدء تطبيق SaaS جديد بمصادقة وقاعدة بيانات وفواتير Stripe ولوحة تحكم (Next.js App Router، TypeScript، Tailwind، shadcn/ui، Drizzle). يهيّئه باستخدام project_bootstrapper.py."
 description_zh: >-
   用 Next.js App Router、TypeScript、Tailwind、shadcn/ui 和 Drizzle 搭建新 SaaS 应用骨架，集成认证、数据库和 Stripe 计费与仪表盘，按阶段完成项目初始化。
 examples_zh:
   - "帮我用 Next.js 加 Stripe 搭一个新 SaaS 项目的完整脚手架"
   - "生成一个带 NextAuth 登录和 Drizzle 数据库配置的 SaaS 初始项目"
-examples_ar:
-  - "استخدم هيكل تطبيق SaaS لهذه المهمة"
-  - "ساعدني في تطبيق هيكل تطبيق SaaS على مشروعي الحالي"
 ---
 
 # SaaS Scaffolder

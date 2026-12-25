@@ -1,6 +1,5 @@
 ---
 name: "telnyx-x402-payment"
-name_ar: "الدفع عبر x402"
 description: >-
   Make cryptocurrency payments to fund a Telnyx account using the x402 protocol (USDC on Base). Covers quoting, EIP-712 signing, and settlement.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - x402
@@ -18,14 +16,10 @@ examples:
   - Use telnyx x402 payment for this task
   - Help me apply telnyx x402 payment to my current project
 name_zh: "Telnyx x402 加密货币充值"
-description_ar: "أجرِ مدفوعات عملات مشفرة لتمويل حساب Telnyx باستخدام بروتوكول x402 (USDC على Base). يغطي التسعير، وتوقيع EIP-712، والتسوية."
 description_zh: "通过 x402 协议用 Base 链上的 USDC 为 Telnyx 账户充值，流程包括获取报价、客户端 EIP-712 签名和提交结算，需账户已开通 x402 且报价 5 分钟内有效。"
 examples_zh:
   - "用 x402 协议给 Telnyx 账户充值 USDC，先帮我取个报价"
   - "怎么用 Base 上的 USDC 完成 Telnyx x402 支付签名和结算"
-examples_ar:
-  - "استخدم الدفع عبر x402 لهذه المهمة"
-  - "ساعدني في تطبيق الدفع عبر x402 على مشروعي الحالي"
 ---
 
 # Telnyx x402 Cryptocurrency Payment

@@ -1,6 +1,5 @@
 ---
 name: "jet-contribution-framing"
-name_ar: "صياغة المساهمة — JET"
 description: >-
   Use when framing the contribution of a Journal of Economic Theory (JET) paper so its theoretical advance is unmistakable — lead with the theorem, state why the result matters for the relevant theory, and right-size the claim to exactly what the proof delivers. For JET's theory-first bar; it does not overclaim.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jet
   - contribution
@@ -18,14 +16,10 @@ examples:
   - Use jet contribution framing for this task
   - Help me apply jet contribution framing to my current project
 name_zh: "《Journal of Economic Theory》贡献凝练"
-description_ar: "استخدمها عند تأطير مساهمة ورقة في Journal of Economic Theory (JET) بحيث لا لبس في تقدمها النظري — ابدأ بالمبرهنة، واذكر لماذا تهم النتيجة النظرية ذات الصلة، واضبط الادعاء بحجم ما يقدمه البرهان بالضبط. لمعيار JET النظرية أولًا؛ ولا تبالغ في الادعاء."
 description_zh: "《Journal of Economic Theory》论文要让人一眼看出理论推进：以定理开头，说清结果对相关理论的意义，并把论断严格限定在证明所及的范围，不夸大。"
 examples_zh:
   - "帮我把 JET 论文的摘要和引言改成定理先行、贡献明确"
   - "审稿人说我的贡献表述超出了证明，帮我重新校准主张"
-examples_ar:
-  - "استخدم صياغة المساهمة — JET لهذه المهمة"
-  - "ساعدني في تطبيق صياغة المساهمة — JET على مشروعي الحالي"
 ---
 
 # Contribution Framing (jet-contribution-framing)

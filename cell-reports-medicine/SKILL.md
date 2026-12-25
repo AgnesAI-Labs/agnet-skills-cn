@@ -1,6 +1,5 @@
 ---
 name: "cell-reports-medicine"
-name_ar: "مجلة Cell Reports Medicine"
 description: >-
   Use when targeting Cell Reports Medicine (Cell Rep Med) or deciding whether a translational or clinical manuscript with mechanistic depth fits this open-access Cell Press venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cell
   - reports
@@ -18,14 +16,10 @@ examples:
   - Use cell reports medicine for this task
   - Help me apply cell reports medicine to my current project
 name_zh: "《Cell Reports Medicine》期刊定位"
-description_ar: "تُستخدم عند استهداف Cell Reports Medicine (Cell Rep Med) أو تحديد ما إذا كانت مخطوطة ترجمية أو سريرية بعمق ميكانيكي تناسب جهة Cell Press المفتوحة الوصول هذه. ترمّز ملاءمة المجلة والتأطير ومعيار المنهج والأدلة وأسلوب الدار وإعادة الفحص الرسمي قبل الإرسال واستدلالات الرفض المكتبي."
 description_zh: "判断有机制深度的转化或临床医学稿件是否适合开放获取的 Cell Reports Medicine：解读该刊的定位与疾病谱覆盖、框架、证据强度要求、行文体例、官方投稿复核与桌拒判据。"
 examples_zh:
   - "我有临床队列加机制验证的稿子，适合 Cell Reports Medicine 吗？"
   - "按 Cell Reports Medicine 的开放获取定位改写摘要和框架"
-examples_ar:
-  - "استخدم مجلة Cell Reports Medicine لهذه المهمة"
-  - "ساعدني في تطبيق مجلة Cell Reports Medicine على مشروعي الحالي"
 ---
 
 # Cell Reports Medicine (cell-reports-medicine)

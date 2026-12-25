@@ -1,6 +1,5 @@
 ---
 name: "pldi-experiments"
-name_ar: "تجارب PLDI"
 description: >-
   Use when designing or auditing a PLDI evaluation — choosing defensible benchmark suites and baseline compiler configurations, measuring runtime, compile time, and memory with warmup and variance discipline, running ablations that isolate the claimed mechanism, and scoping claims to the platforms measured.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - pldi
   - experiments
@@ -17,14 +15,10 @@ examples:
   - Use pldi experiments for this task
   - Help me apply pldi experiments to my current project
 name_zh: "PLDI 实验设计"
-description_ar: "استخدمه عند تصميم أو تدقيق تقييم PLDI — اختيار مجموعات معايير قابلة للدفاع وإعدادات المترجمات المرجعية، وقياس زمن التشغيل وزمن الترجمة والذاكرة بانضباط الإحماء والتباين، وتشغيل استئصالات تعزل الآلية المزعومة، وتضييق المزاعم على المنصات المقيسة."
 description_zh: "设计或审查 PLDI 评估：选择站得住脚的基准套件与基线编译器配置，遵守预热与方差规范测量运行时间、编译时间和内存，用消融实验隔离所声称的机制，并把结论限定在实际测过的平台上。"
 examples_zh:
   - "帮我审查 PLDI 实验的基准选择、基线配置和测量方法是否可信"
   - "审稿人说我夸大了适用范围，帮我把 PLDI 实验结论限定到实际测过的平台"
-examples_ar:
-  - "استخدم تجارب PLDI لهذه المهمة"
-  - "ساعدني في تطبيق تجارب PLDI على مشروعي الحالي"
 ---
 
 # PLDI Experiments

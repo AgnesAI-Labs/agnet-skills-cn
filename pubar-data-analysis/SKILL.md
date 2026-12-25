@@ -1,6 +1,5 @@
 ---
 name: "pubar-data-analysis"
-name_ar: "تحليل البيانات في PAR"
 description: >-
   Use when executing and reporting the analysis for a Public Administration Review (PAR) manuscript so it survives expert, double-blind review and supports honest Evidence for Practice — uncertainty, robustness, and triangulation appropriate to quantitative, experimental, or mixed work. Guides analysis norms; it does not fabricate results.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - pubar
   - data
@@ -18,14 +16,10 @@ examples:
   - Use pubar data analysis for this task
   - Help me apply pubar data analysis to my current project
 name_zh: "《Public Administration Review》数据分析"
-description_ar: "استخدمه عند تنفيذ التحليل والإبلاغ عنه لمخطوطة في Public Administration Review (PAR) بحيث تصمد أمام المراجعة المزدوجة التعمية المتخصصة وتدعم أدلة الممارسة الصادقة — عدم اليقين والمتانة والتثليث بما يناسب الأعمال الكمية أو التجريبية أو المختلطة. يوجّه معايير التحليل؛ ولا يختلق النتائج."
 description_zh: "为《Public Administration Review》（PAR）稿件执行和报告分析，使其经得起专家双盲评审并支撑诚实的实践启示：无论定量、实验还是混合方法，都要恰当处理不确定性、稳健性检验与三角互证，并遵循 TOP 透明规范记录。技能只指导分析规范，不编造结果。"
 examples_zh:
   - "帮我把这篇投 PAR 的实验数据做稳健性检验并报告置信区间"
   - "审稿人质疑我的因果推断，帮我检查分析过程并补充透明文档"
-examples_ar:
-  - "استخدم تحليل البيانات في PAR لهذه المهمة"
-  - "ساعدني في تطبيق تحليل البيانات في PAR على مشروعي الحالي"
 ---
 
 # Data Analysis (pubar-data-analysis)

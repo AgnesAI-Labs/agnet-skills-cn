@@ -1,23 +1,17 @@
 ---
 name: xurl
-name_ar: "أداة xurl لـ X API"
 name_zh: "xurl X 命令行"
-description_ar: "أداة xurl CLI للمنشورات والردود والقراءة/البحث على X مع المصادقة، والرسائل المباشرة، ورفع الوسائط، والمتابعين، وحالة المصادقة، أو استدعاءات v2 API الخام."
 description: xurl CLI for authenticated X posts, replies, reads/search, DMs, media upload, followers, auth status, or raw v2 API calls.
 description_zh: "xurl CLI 操作 X：认证发推、回复、读取搜索、私信、媒体上传、粉丝管理与原始 v2 API 调用；快捷命令返回 JSON，令牌存于 ~/.xurl（用 auth status 查状态而非读文件）。要用命令行操作 X 时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Post a tweet via xurl"
   - "Check the auth status first"
 examples_zh:
   - "用 xurl 发一条推文"
   - "先查一下登录状态"
-examples_ar:
-  - "انشر تغريدة عبر xurl"
-  - "تحقق من حالة المصادقة أولًا"
 author: OpenClaw
 version: 1.0.0
 tags:

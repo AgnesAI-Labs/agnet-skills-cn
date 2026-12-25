@@ -1,6 +1,5 @@
 ---
 name: "acl-related-work"
-name_ar: "الأعمال ذات الصلة ACL"
 description: >-
   Use when positioning an ACL submission against the NLP literature, covering ACL Anthology citation practice, arXiv-versus-published version citation, concurrent LLM-era preprints, prior-cycle ARR resubmission overlap, anonymity-preserving self-citation, and the fast-moving baseline problem in computational linguistics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - acl
   - related
@@ -18,14 +16,10 @@ examples:
   - Use acl related work for this task
   - Help me apply acl related work to my current project
 name_zh: "ACL 相关工作"
-description_ar: "يُستخدم عند تحديد موقع تقديم ACL مقابل أدبيات NLP، ويغطي ممارسات الاستشهاد في ACL Anthology، والاستشهاد بنسخة arXiv مقابل النسخة المنشورة، والمسودات المتزامنة في عصر LLM، وتداخل إعادة التقديم من دورات ARR السابقة، والاستشهاد الذاتي الحافظ لإخفاء الهوية، ومشكلة خطوط الأساس سريعة التغير في اللسانيات الحاسوبية."
 description_zh: "为 ACL 投稿梳理 NLP 文献定位：遵循 ACL Anthology 引用规范，区分 arXiv 与正式发表版本、留意 LLM 时代同期预印本、说明上一 ARR 周期重投的重叠、做保持匿名的自引，并解决计算语言学基线迭代过快的问题。"
 examples_zh:
   - "帮我检查这篇 ACL 论文的相关工作有没有漏掉最新的 LLM 预印本"
   - "ARR 重投时相关工作怎么更新，匿名的自引该怎么写？"
-examples_ar:
-  - "استخدم الأعمال ذات الصلة ACL لهذه المهمة"
-  - "ساعدني في تطبيق الأعمال ذات الصلة ACL على مشروعي الحالي"
 ---
 
 # ACL Related Work

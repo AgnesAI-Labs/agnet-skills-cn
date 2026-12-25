@@ -1,6 +1,5 @@
 ---
 name: s3-storage
-name_ar: "تخزين S3"
 description: >-
   Manages S3-compatible object storage (AWS S3, MinIO, Cloudflare R2,
   DigitalOcean Spaces, Backblaze B2, Wasabi, Supabase Storage). Use when the
@@ -17,7 +16,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - s3
   - object-storage
@@ -28,15 +26,11 @@ examples:
   - Use s3 storage for this task
   - Help me apply s3 storage to my current project
 name_zh: "S3 兼容对象存储"
-description_ar: "يدير تخزين الكائنات المتوافق مع S3 (AWS S3، MinIO، Cloudflare R2، DigitalOcean Spaces، Backblaze B2، Wasabi، Supabase Storage). يُستخدم عندما يريد المستخدم إنشاء حاويات، أو رفع/تنزيل ملفات، أو إعداد سياسات دورة الحياة، أو ضبط CORS، أو إدارة روابط موقعة مسبقاً، أو تنفيذ رفع متعدد الأجزاء، أو إعداد النسخ المتماثل، أو التعامل مع الإصدارات، أو ضبط سياسات الوصول، أو بناء ميزات إدارة ملفات فوق واجهات API المتوافقة مع S3. كلمات مفاتيح: s3، minio، r2، object storage، bucket، presigned url، multipart upload، lifecycle policy، s3 cors، storage backend، file storage، blob storage، spaces، backblaze، wasabi."
 description_zh: >-
   管理 AWS S3、MinIO、Cloudflare R2 等 S3 兼容对象存储，涵盖存储桶、文件上传下载、预签名 URL、分片上传、生命周期策略、版本控制、CORS 和访问控制。
 examples_zh:
   - "用 AWS SDK v3 实现一个用户头像上传并生成预签名 URL 的接口"
   - "给本地开发环境配置一个 MinIO 存储桶和生命周期规则"
-examples_ar:
-  - "استخدم تخزين S3 لهذه المهمة"
-  - "ساعدني في تطبيق تخزين S3 على مشروعي الحالي"
 ---
 
 # S3 Storage

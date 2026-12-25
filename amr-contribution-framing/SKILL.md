@@ -1,6 +1,5 @@
 ---
 name: "amr-contribution-framing"
-name_ar: "تأطير الإسهام AMR"
 description: >-
   Use when articulating and differentiating the theoretical contribution of an Academy of Management Review (AMR) manuscript — showing precisely what is NEW versus prior theory and why it matters. Frames the contribution; it does NOT build the theory (amr-theory-development) or check its internal logic (amr-data-analysis).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - amr
   - contribution
@@ -18,14 +16,10 @@ examples:
   - Use amr contribution framing for this task
   - Help me apply amr contribution framing to my current project
 name_zh: "《Academy of Management Review》贡献凝练"
-description_ar: "يُستخدم عند صياغة وتمييز الإسهام النظري لمخطوطة Academy of Management Review (AMR) — إظهار ما هو جديد بالضبط مقابل النظرية السابقة ولماذا يهم. يؤطّر الإسهام؛ ولا يبني النظرية (amr-theory-development) أو يفحص منطقها الداخلي (amr-data-analysis)."
 description_zh: "阐明并区分 AMR 理论稿件的贡献，精确说明相对于既有理论什么是新的以及为何重要，避免贡献段只是复述命题，并帮助用一句话说清学者们现在能解释什么。"
 examples_zh:
   - "审稿人说看不出我的 AMR 论文新在哪里，帮我写清与既有理论的差异和意义"
   - "我的贡献段只是在复述命题，帮我改成真正区分新知识贡献的写法"
-examples_ar:
-  - "استخدم تأطير الإسهام AMR لهذه المهمة"
-  - "ساعدني في تطبيق تأطير الإسهام AMR على مشروعي الحالي"
 ---
 
 # Contribution Framing: What Is New, and So What (amr-contribution-framing)

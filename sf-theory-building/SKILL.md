@@ -1,6 +1,5 @@
 ---
 name: "sf-theory-building"
-name_ar: "بناء النظرية لمجلة Social Forces"
 description: >-
   Use when building the theoretical argument of a Social Forces (SF) manuscript into a portable, general-audience contribution — whether the work is quantitative, demographic, comparative-historical, ethnographic, network, or computational. SF prizes a theoretically grounded result over a bare finding. Structures the argument; it does not run analyses.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - sf
   - theory
@@ -17,14 +15,10 @@ examples:
   - Use sf theory building for this task
   - Help me apply sf theory building to my current project
 name_zh: "《Social Forces》理论构建"
-description_ar: "يُستخدم عند بناء الحجة النظرية لمخطوطة Social Forces (SF) لتصبح مساهمة محمولة لجمهور عام — سواء كان العمل كميًا أو ديموغرافيًا أو مقارنًا تاريخيًا أو إثنوغرافيًا أو شبكيًا أو حاسوبيًا. تفضّل SF النتيجة المؤسسة نظريًا على مجرد الاكتشاف. يبني الحجة ولا ينفذ التحليلات."
 description_zh: "帮助把《Social Forces》稿件的理论论证构建成可迁移、面向广泛读者的贡献，适用于量化、人口、比较历史、民族志、网络与计算等多种研究路径。"
 examples_zh:
   - "审稿人说我的 Social Forces 稿件只有发现没有理论，帮我搭建理论论证"
   - "把这篇计算社会学论文的理论部分改写成可迁移的贡献"
-examples_ar:
-  - "استخدم بناء النظرية لمجلة Social Forces لهذه المهمة"
-  - "ساعدني في تطبيق بناء النظرية لمجلة Social Forces على مشروعي الحالي"
 ---
 
 # Theory & Argument Building (sf-theory-building)

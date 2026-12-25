@@ -1,6 +1,5 @@
 ---
 name: "tacas-reproducibility"
-name_ar: "قابلية إعادة الإنتاج في TACAS"
 description: >-
   Use when strengthening TACAS (ETAPS) reproducibility, covering the clean evaluation-VM packaging that the artifact process assumes, pinned dependencies and offline execution, a claim-to-script mapping so every benchmark number regenerates, honest degrees of reproducibility, consistency between the paper and the artifact, and the category difference between a mandatory tool-paper artifact and a voluntary research-paper artifact.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - tacas
   - reproducibility
@@ -17,14 +15,10 @@ examples:
   - Use tacas reproducibility for this task
   - Help me apply tacas reproducibility to my current project
 name_zh: "TACAS 可复现性"
-description_ar: "استخدمه عند تقوية قابلية إعادة الإنتاج في TACAS (ETAPS)، ويغطي تجهيز آلة التقييم النظيفة الذي تفترضه عملية المخرجات، والتبعيات المثبتة والتنفيذ دون اتصال، وربط الادعاءات بالسكربتات بحيث يُعاد توليد كل رقم معياري، ودرجات قابلية إعادة الإنتاج الصادقة، والاتساق بين الورقة والمخرجات، والفرق بين فئتي مخرجات أوراق الأدوات الإلزامية ومخرجات أوراق البحث الطوعية."
 description_zh: "提升 TACAS（ETAPS）论文的可复现性：按制品流程准备干净评估虚拟机、锁定依赖并离线运行，建立主张到脚本的映射让每个基准数字可重生，诚实说明可复现程度，并区分类别论文的强制与自愿制品要求。"
 examples_zh:
   - "帮我把 TACAS 的制品做成可离线运行、每个基准数字都能用脚本重新生成的复现包"
   - "TACAS 审稿人质疑复现性，帮我检查论文数字和制品输出是否一致"
-examples_ar:
-  - "استخدم قابلية إعادة الإنتاج في TACAS لهذه المهمة"
-  - "ساعدني في تطبيق قابلية إعادة الإنتاج في TACAS على مشروعي الحالي"
 ---
 
 # TACAS Reproducibility

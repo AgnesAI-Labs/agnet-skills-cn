@@ -1,6 +1,5 @@
 ---
 name: "jama-figures-tables"
-name_ar: "JAMA: الرسوم والجداول"
 description: >-
   Use when designing or auditing the figures and tables of a JAMA manuscript, including the required flow diagram, baseline table, and main-result exhibits. Shapes exhibits for JAMA conventions; it does NOT run the statistics or write the abstract.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jama
   - figures
@@ -18,14 +16,10 @@ examples:
   - Use jama figures tables for this task
   - Help me apply jama figures tables to my current project
 name_zh: "《JAMA》图表制作"
-description_ar: "يُستخدم عند تصميم أو تدقيق رسوم وجداول مخطوطة JAMA، بما في ذلك مخطط التدفق المطلوب وجدول خط الأساس ومعروضات النتائج الرئيسية. يشكّل المعروضات وفق أعراف JAMA؛ ولا يجري الإحصاءات أو يكتب الملخص."
 description_zh: "按 JAMA 规范设计或审查图表，包括必需的流程图、基线特征表和主要结果图表，控制图表数量与格式并突出效应量和置信区间；不跑统计也不写摘要。"
 examples_zh:
   - "我的 JAMA 随机试验缺流程图，帮我补一张并检查基线表是否符合规范"
   - "帮我审查 JAMA 稿件里的图表，看看有没有超标、只报 p 值不报效应量的问题"
-examples_ar:
-  - "استخدم JAMA: الرسوم والجداول لهذه المهمة"
-  - "ساعدني في تطبيق JAMA: الرسوم والجداول على مشروعي الحالي"
 ---
 
 # Figures & Tables (jama-figures-tables)

@@ -1,6 +1,5 @@
 ---
 name: "jcp-submission"
-name_ar: "التقديم — JCP"
 description: >-
   Use when running the final pre-submission preflight for a Journal of Consumer Psychology (JCP) manuscript — manuscript type and length, APA formatting, double-blind anonymization, the open-science / data-materials package, and the Wiley ScholarOne portal. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jcp
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use jcp submission for this task
   - Help me apply jcp submission to my current project
 name_zh: "《Journal of Consumer Psychology》投稿检查"
-description_ar: "استخدمها عند إجراء الفحص النهائي قبل التقديم لمخطوطة Journal of Consumer Psychology (JCP) — نوع المخطوطة وطولها، وتنسيق APA، والإخفاء مزدوج التعمية، وحزمة العلم المفتوح/البيانات والمواد، وبوابة Wiley ScholarOne. فحوصات نهائية؛ ولا تصوغ المحتوى."
 description_zh: "在 Wiley ScholarOne 提交 Journal of Consumer Psychology 稿件前做最终核对：稿件类型与篇幅、APA 格式、双盲匿名、开放科学的数据与材料包，以及必需声明。"
 examples_zh:
   - "下周要投 JCP，帮我检查 ScholarOne 要上传的双盲稿、数据材料包和 Disclosure 是否齐备"
   - "这篇论文算 Journal of Consumer Psychology 的 Research Report 还是 full article？篇幅超了吗？"
-examples_ar:
-  - "استخدم التقديم — JCP لهذه المهمة"
-  - "ساعدني في تطبيق التقديم — JCP على مشروعي الحالي"
 ---
 
 # Submission Preflight (jcp-submission)

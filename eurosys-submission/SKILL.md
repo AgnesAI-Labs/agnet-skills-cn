@@ -1,6 +1,5 @@
 ---
 name: "eurosys-submission"
-name_ar: "تقديم مخطوطة EuroSys"
 description: >-
   Use when auditing a EuroSys submission before a HotCRP upload — abstract registration versus full-paper gates, the 12-page technical-content budget with free references, the SIGPLAN (acmart sigplan review/anonymous) template and text block, the three-papers-per-author-per-round cap, double-blind hygiene, the arXiv title/system-name rule, and the AI-use disclosure that ACM's authorship policy requires.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - eurosys
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use eurosys submission for this task
   - Help me apply eurosys submission to my current project
 name_zh: "EuroSys 投稿检查"
-description_ar: "استخدمه عند تدقيق تقديم EuroSys قبل الرفع إلى HotCRP — بوابات تسجيل الملخص مقابل الورقة الكاملة، وميزانية 12 صفحة للمحتوى التقني مع مراجع مجانية، وقالب SIGPLAN (acmart sigplan review/anonymous) وكتلة النص، وسقف ثلاث أوراق لكل مؤلف في الجولة، ونظافة التعمية المزدوجة، وقاعدة عنوان arXiv/اسم النظام، وإفصاح استخدام الذكاء الاصطناعي الذي تتطلبه سياسة تأليف ACM."
 description_zh: "在 HotCRP 上传 EuroSys 投稿前的审核：摘要注册与全文两个节点、12 页技术内容加免费参考文献、acmart sigplan 匿名模板、每轮每作者三篇上限、双盲细节、arXiv 标题与系统命名规则以及 ACM 要求的 AI 使用披露。"
 examples_zh:
   - "明天 EuroSys 截稿，帮我检查匿名化和 12 页限制"
   - "EuroSys 要求摘要注册和全文分开，有什么要注意的？"
-examples_ar:
-  - "استخدم تقديم مخطوطة EuroSys لهذه المهمة"
-  - "ساعدني في تطبيق تقديم مخطوطة EuroSys على مشروعي الحالي"
 ---
 
 # EuroSys Submission

@@ -1,6 +1,5 @@
 ---
 name: code-migration
-name_ar: "ترحيل الكود"
 description: >-
   Migrate codebases between frameworks, languages, and API versions. Use when a
   user asks to convert JavaScript to TypeScript, migrate React class components
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - migration
   - typescript
@@ -24,15 +22,11 @@ examples:
   - Use code migration for this task
   - Help me apply code migration to my current project
 name_zh: "代码迁移升级"
-description_ar: "ترحيل قواعد الكود بين الأطر واللغات وإصدارات API. تُستخدم عندما يطلب المستخدم تحويل JavaScript إلى TypeScript، أو ترحيل مكوّنات React الصنفية إلى hooks، أو ترقية Vue 2 إلى Vue 3، أو ترحيل Python 2 إلى 3، أو تحديث APIs متقاعدة، أو تبديل ORMs، أو تحويل Express إلى Fastify، أو تحديث كود قديم. يتعامل مع الترحيل التدريجي بالتوافق مع الإصدارات السابقة."
 description_zh: >-
   在框架、语言和 API 版本之间迁移代码库，如 JavaScript 转 TypeScript、React 类组件转 hooks、Vue 2 升 Vue 3、Express 换 Fastify 等，支持分阶段增量迁移并保持向后兼容。
 examples_zh:
   - "把这个 Express 项目从 JavaScript 迁移到 TypeScript，分阶段来"
   - "帮我制定 React Router v5 升级到 v6 的迁移计划并逐文件改造"
-examples_ar:
-  - "استخدم ترحيل الكود لهذه المهمة"
-  - "ساعدني في تطبيق ترحيل الكود على مشروعي الحالي"
 ---
 
 # Code Migration

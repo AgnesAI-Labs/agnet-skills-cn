@@ -1,6 +1,5 @@
 ---
 name: "october"
-name_ar: "October"
 description: >-
   Use when targeting October or deciding whether a modern/contemporary art, criticism, or theory manuscript fits this venue. Encodes the journal's fit as the MIT Press venue for contemporary art, high theory, and the legacy of the avant-garde, the argument and critical bar, primary-source command, citation/house style, image-rights expectations, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,21 +8,16 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - october
 examples:
   - Use october for this task
   - Help me apply october to my current project
 name_zh: "《October》期刊匹配"
-description_ar: "استخدمه عند استهداف October أو تقرير ما إذا كانت مخطوطة فن حديث/معاصر أو نقد أو نظرية تناسب هذه المنصة. يشفّر ملاءمة المجلة كمنصة MIT Press للفن المعاصر والنظرية العالية وإرث الطليعة، ومعيار الحجة والنقد، والتمكن من المصادر الأولية، وأسلوب الاستشهاد/المجلة، وتوقعات حقوق الصور، وإعادة التحقق الرسمي من التقديم، وقواعد الرفض المكتبي."
 description_zh: "现当代艺术、电影、摄影与媒介的批评理论稿件投 MIT Press 的 October 是否对路？该刊要求对精神分析、马克思主义、结构主义与后结构主义等理论做原创而严谨的介入，并能重塑对作品或批评概念的理解，无理论锋芒的通史或综述不合适。"
 examples_zh:
   - "我这篇当代艺术论文有没有 October 要求的理论介入深度？"
   - "按 October 的标准，帮我评估这篇影像批评的选题和论证是否匹配"
-examples_ar:
-  - "استخدم October لهذه المهمة"
-  - "ساعدني في تطبيق October على مشروعي الحالي"
 ---
 
 # October (october)

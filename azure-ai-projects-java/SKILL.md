@@ -1,8 +1,6 @@
 ---
 name: azure-ai-projects-java
-name_ar: "Azure AI Projects (Java)"
 name_zh: "Azure Foundry 项目 Java"
-description_ar: "Azure AI Projects SDK لـ Java. SDK عالي المستوى لإدارة مشاريع Azure AI Foundry بما في ذلك الاتصالات ومجموعات البيانات والفهارس والتقييمات. التشغيلات: «AIProjectClient java» و«azure ai projects java» و«Foundry project java» و«ConnectionsClient» و«DatasetsClient» و«IndexesClient»."
 description: |-
   Azure AI Projects SDK for Java. High-level SDK for Azure AI Foundry project management including connections, datasets, indexes, and evaluations.
   Triggers: "AIProjectClient java", "azure ai projects java", "Foundry project java", "ConnectionsClient", "DatasetsClient", "IndexesClient".
@@ -10,16 +8,12 @@ description_zh: "Azure AI Projects Java SDK：面向 Azure AI Foundry 项目管�
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Manage Foundry connections from Java"
   - "Create an index for our dataset"
 examples_zh:
   - "在 Java 里管理 Foundry 连接"
   - "为我们的数据集创建索引"
-examples_ar:
-  - "أدر اتصالات Foundry من Java"
-  - "أنشئ فهرسًا لمجموعة البيانات لدينا"
 author: Microsoft
 version: 1.0.0
 tags:

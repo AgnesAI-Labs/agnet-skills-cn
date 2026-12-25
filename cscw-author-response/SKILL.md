@@ -1,6 +1,5 @@
 ---
 name: "cscw-author-response"
-name_ar: "رد مؤلفي CSCW"
 description: >-
   Use when a CSCW paper draws Revise and Resubmit or Revise for External Review — triaging reviewer requests, running the weeks-long revision as a project, and writing the point-by-point response letter that the same reviewers will read before they reread anything else.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cscw
   - author
@@ -18,14 +16,10 @@ examples:
   - Use cscw author response for this task
   - Help me apply cscw author response to my current project
 name_zh: "ACM CSCW 作者答复"
-description_ar: "استخدمه عندما تحصل ورقة CSCW على مراجعة وإعادة تقديم أو مراجعة لمراجعة خارجية — فرز طلبات المراجعين، وتشغيل المراجعة الممتدة أسابيع كمشروع، وكتابة خطاب الرد نقطة بنقطة الذي سيقرأه المراجعون أنفسهم قبل أن يعيدوا قراءة أي شيء آخر."
 description_zh: "收到 CSCW 的 Revise and Resubmit 或 Revise for External Review 后，先把审稿人的每条要求整理成分类台账（采纳、换种做法、拒绝），把可能需要数月的修订当作项目推进，再写给同一批审稿人看的逐条答复信。"
 examples_zh:
   - "收到 CSCW 的 R&R 了，帮我逐条梳理三位审稿人的要求并排修订优先级"
   - "CSCW 返修要写答复信，哪些审稿意见可以直接说明不采纳的理由？"
-examples_ar:
-  - "استخدم رد مؤلفي CSCW لهذه المهمة"
-  - "ساعدني في تطبيق رد مؤلفي CSCW على مشروعي الحالي"
 ---
 
 # CSCW Author Response

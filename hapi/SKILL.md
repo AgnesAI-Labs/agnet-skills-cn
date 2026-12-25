@@ -1,6 +1,5 @@
 ---
 name: hapi
-name_ar: "hapi"
 description: >-
   hapi is a Node.js web framework for building HTTP APIs from configuration:
   routes declare their validation, authentication, caching and CORS rules, and
@@ -15,7 +14,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - node
   - web-framework
@@ -26,15 +24,11 @@ examples:
   - Use hapi for this task
   - Help me apply hapi to my current project
 name_zh: "hapi Node 框架"
-description_ar: "hapi إطار عمل ويب لـ Node.js لبناء HTTP APIs من الإعداد: تُعلن المسارات قواعد التحقق والمصادقة والتخزين المؤقت وCORS الخاصة بها، ويفرضها الإطار قبل تشغيل المعالج. استخدمه عندما يطلب المستخدم بناء خادم hapi أو إصلاحه، أو التحقق من حمولات الطلبات أو الاستجابات بـ Joi، أو حماية المسارات بـ JWT عبر @hapi/jwt، أو تقسيم API إلى مكوّنات hapi، أو تخزين النتائج مؤقتًا بطرق الخادم، أو التدخل في دورة حياة الطلب، أو إرجاع الأخطاء بـ @hapi/boom، أو اختبار المسارات بـ server.inject()."
 description_zh: >-
   hapi 是配置驱动的 Node.js Web 框架，路由中声明校验、认证、缓存与 CORS 规则并由框架在执行前强制；支持 Joi 校验、JWT 鉴权、插件拆分、生命周期钩子和 server.inject() 测试。
 examples_zh:
   - "帮我用 hapi 写一个带 JWT 鉴权的用户 API"
   - "给这个 hapi 路由加上 Joi 参数校验并用 server.inject 测试"
-examples_ar:
-  - "استخدم hapi لهذه المهمة"
-  - "ساعدني في تطبيق hapi على مشروعي الحالي"
 ---
 
 # Hapi — Enterprise Node.js Framework

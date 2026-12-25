@@ -1,6 +1,5 @@
 ---
 name: "conbio-data-analysis"
-name_ar: "تحليل بيانات Conservation Biology"
 description: >-
   Use when executing and reporting the analysis for a Conservation Biology manuscript so it survives expert, double-blind review — appropriate ecological/statistical models, honest uncertainty, robustness, and reproducibility. Covers detection, hierarchical models, spatial structure, and effect sizes that matter for conservation. Guides analysis norms; it does not fabricate results.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - conbio
   - data
@@ -18,14 +16,10 @@ examples:
   - Use conbio data analysis for this task
   - Help me apply conbio data analysis to my current project
 name_zh: "《Conservation Biology》数据分析"
-description_ar: "استخدمه عند تنفيذ والإبلاغ عن التحليل لمخطوطة Conservation Biology بحيث تصمد أمام المراجعة الخبيرة ومزدوجة التعمية — نماذج بيئية/إحصائية مناسبة، وعدم يقين صادق، ومتانة، وقابلية تكرار. يغطي الاكتشاف والنماذج الهرمية والبنية المكانية وأحجام التأثير المهمة للحفظ. يرشد أعراف التحليل؛ ولا يختلق النتائج."
 description_zh: "为《Conservation Biology》稿件执行并报告分析，覆盖检测概率、分层模型、空间结构和保护相关的效应量，要求诚实报告不确定性、稳健性检查与可复现，适合构建结果部分和回应审稿人对替代模型与不确定性的质疑。"
 examples_zh:
   - "帮我按 Conservation Biology 的要求重做物种检测率的分层模型并报告不确定性"
   - "审稿人要我补稳健性检验，怎么做才能过保护生物学评审？"
-examples_ar:
-  - "استخدم تحليل بيانات Conservation Biology لهذه المهمة"
-  - "ساعدني في تطبيق تحليل بيانات Conservation Biology على مشروعي الحالي"
 ---
 
 # Data Analysis (conbio-data-analysis)

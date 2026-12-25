@@ -1,6 +1,5 @@
 ---
 name: rsbuild
-name_ar: "Rsbuild"
 description: >-
   Rsbuild is a Rspack-based build tool for web applications with a built-in dev
   server, TypeScript, CSS and asset support, and 5 to 10 times faster builds
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - bundler
   - rspack
@@ -25,15 +23,11 @@ examples:
   - Use rsbuild for this task
   - Help me apply rsbuild to my current project
 name_zh: "Rsbuild 构建工具"
-description_ar: "Rsbuild أداة بناء للتطبيقات الويب مبنية على Rspack مع خادم تطوير مدمج، ودعم TypeScript وCSS والأصول، وبناء أسرع من webpack بخمس إلى عشر مرات. استخدمه عندما يطلب مطور إعداد Rsbuild لمشاريع React أو Vue أو Svelte أو JavaScript عادي، أو الترحيل من webpack أو Create React App أو Vite، أو ضبط وكيل خادم التطوير، أو تقسيم الشيفرة، أو Module Federation، أو ترقية Rsbuild من v1 إلى v2."
 description_zh: >-
   Rsbuild 是基于 Rspack 的 Web 应用构建工具，内置开发服务器、TypeScript、CSS 与静态资源支持，构建速度比 webpack 快 5 到 10 倍，适合从 webpack、CRA 或 Vite 迁移。
 examples_zh:
   - "把我们的 Create React App 项目迁移到 Rsbuild"
   - "配置 Rsbuild 开发服务器代理并开启模块联邦"
-examples_ar:
-  - "استخدم Rsbuild لهذه المهمة"
-  - "ساعدني في تطبيق Rsbuild على مشروعي الحالي"
 ---
 
 # Rsbuild — Rspack-Powered Build Tool

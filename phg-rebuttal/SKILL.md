@@ -1,6 +1,5 @@
 ---
 name: "phg-rebuttal"
-name_ar: "رد المراجعة في PiHG"
 description: >-
   Use when responding to a Progress in Human Geography (PiHG) decision letter (major/minor revision) — building a point-by-point response to the editor and referees that strengthens the review's argument and coverage. Structures the response and revisions; it does not fabricate literature or claims.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - phg
   - rebuttal
@@ -17,14 +15,10 @@ examples:
   - Use phg rebuttal for this task
   - Help me apply phg rebuttal to my current project
 name_zh: "《Progress in Human Geography》审稿回复"
-description_ar: "استخدمه عند الرد على خطاب قرار Progress in Human Geography (PiHG) (مراجعة جوهرية/طفيفة) — بناء رد نقطة بنقطة للمحرر والمحكّمين يقوّي حجة المراجعة وتغطيتها. يبني هيكل الرد والمراجعات؛ ولا يختلق أدبيات أو مزاعم."
 description_zh: "回应《Progress in Human Geography》（PiHG）的大修或小修决定信：面向编辑和资深审稿人撰写逐条回复，修订重点放在强化论证和文献覆盖，而不是只改措辞。"
 examples_zh:
   - "收到 Progress in Human Geography 的大修信，帮我起草给编辑和审稿人的逐条回复"
   - "帮我把 PiHG 修订说明写清楚，说明每条意见如何加强了论证和文献覆盖"
-examples_ar:
-  - "استخدم رد المراجعة في PiHG لهذه المهمة"
-  - "ساعدني في تطبيق رد المراجعة في PiHG على مشروعي الحالي"
 ---
 
 # Revision & Rebuttal (phg-rebuttal)

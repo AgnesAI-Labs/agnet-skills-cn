@@ -1,6 +1,5 @@
 ---
 name: "ieee-transactions-on-pattern-analysis-and-machine-intelligence"
-name_ar: "مجلة TPAMI"
 description: >-
   Use when targeting IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI) or deciding whether a computer vision or machine learning manuscript fits this archival IEEE venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ieee
   - transactions
@@ -21,14 +19,10 @@ examples:
   - Use ieee transactions on pattern analysis and machine intelligence for this task
   - Help me apply ieee transactions on pattern analysis and machine intelligence to my current project
 name_zh: "《IEEE Transactions on Pattern Analysis and Machine Intelligence》期刊匹配"
-description_ar: "استخدمه عند الاستهداف لمجلة IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI) أو عند تحديد ما إذا كانت مخطوطة رؤية حاسوبية أو تعلم آلة تناسب هذه المنصة الأرشيفية في IEEE. يرمّز ملاءمة المجلة وتأطيرها ومعيار المنهج والأدلة وأسلوبها وإعادة فحص التقديم الرسمي وتقديرات الرفض المكتبي."
 description_zh: "评估计算机视觉、模式识别或机器学习论文是否适合投 IEEE 模式分析与机器智能汇刊（TPAMI），强调期刊应有的完整性和档案级深度，而非会议论文式的快节奏初步结果。"
 examples_zh:
   - "我的视觉 Transformer 论文投 TPAMI 合适还是 ICML？"
   - "按 TPAMI 的要求检查这篇模式识别论文的深度和新意"
-examples_ar:
-  - "استخدم مجلة TPAMI لهذه المهمة"
-  - "ساعدني في تطبيق مجلة TPAMI على مشروعي الحالي"
 ---
 
 # IEEE Transactions on Pattern Analysis and Machine Intelligence (ieee-transactions-on-pattern-analysis-and-machine-intelligence)

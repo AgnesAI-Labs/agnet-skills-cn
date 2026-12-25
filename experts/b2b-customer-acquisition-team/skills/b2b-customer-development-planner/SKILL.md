@@ -1,20 +1,15 @@
 ---
 name: b2b-customer-development-planner
 name_zh: "B2B客户开发策划"
-name_ar: "تخطيط تطوير عملاء الشركات"
 description: "Turn B2B growth goals into a target-account plan with an ideal customer profile, exclusions, account tiers, outreach cadence, sales milestones, funnel capacity and review criteria. Works with a new pipeline or existing CRM data."
 description_zh: "将 B2B 业务与增长目标转化为可执行的目标账户开发、ICP 与排除条件、Account/Contact 分层、开发路径、销售阶段 SOP、多触点触达节奏、漏斗容量拆解及复盘计划。适用于外贸制造、B2B SaaS、企业服务、专业服务、批发分销、渠道合作等长短周期企业销售场景；支持从零搭建（无名单、无 CRM、无历史数据）或基于已有企业名单与历史数据制定跟进计划与团队 SOP。"
-description_ar: "حوّل أهداف النمو بين الشركات إلى خطة للحسابات المستهدفة تشمل ملف العميل المثالي، ومعايير الاستبعاد، وتصنيف الحسابات، وجدول التواصل، ومراحل البيع والمراجعة."
 category: "business"
 category_name: "Business Operations"
 category_name_zh: "商业运营"
-category_name_ar: "عمليات الأعمال"
 examples:
   - "Build a quarterly overseas prospecting plan for our industrial equipment."
 examples_zh:
   - "帮我为工业设备产品制定一个季度的海外客户开发计划。"
-examples_ar:
-  - "ضع خطة ربع سنوية لاستقطاب عملاء في الخارج لمعداتنا الصناعية."
 license: MIT
 metadata:
   display_name_zh: "B2B客户开发策划"

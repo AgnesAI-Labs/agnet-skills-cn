@@ -1,6 +1,5 @@
 ---
 name: gcp-waf-reliability
-name_ar: "موثوقية Google Cloud وفق الإطار"
 description: >-
   Apply the Google Cloud Well-Architected Framework's Reliability pillar —
   define
@@ -18,7 +17,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - gcp
   - reliability
@@ -29,15 +27,11 @@ examples:
   - Use gcp waf reliability for this task
   - Help me apply gcp waf reliability to my current project
 name_zh: "Google Cloud 可靠性架构"
-description_ar: "تطبيق ركيزة الموثوقية من إطار Google Cloud Well-Architected Framework — تعريف SLOs متمحورة حول المستخدم، وإزالة نقاط الفشل الفردية بتكرار متعدد المناطق/الأقاليم، وضبط التوسع الأفقي التلقائي، والمراقبة عبر Cloud Monitoring، وأنماط التدهور اللطيف، واختبار التعافي من الكوارث (DR)، وتشريح ما بعد الحادث بلا لوم. يُستخدم لمراجعات الجاهزية للإنتاج وممارسات SRE."
 description_zh: >-
   应用 Google Cloud Well-Architected Framework 的可靠性支柱，定义 SLI 与 SLO、设计多可用区多区域冗余和自动扩缩，并做备份恢复与故障演练。
 examples_zh:
   - "新服务上线前帮我做一次生产就绪可靠性评审，补全 SLO 和健康检查"
   - "监控面板全是绿的但用户说下单失败，帮我从可靠性角度排查问题"
-examples_ar:
-  - "استخدم موثوقية Google Cloud وفق الإطار لهذه المهمة"
-  - "ساعدني في تطبيق موثوقية Google Cloud وفق الإطار على مشروعي الحالي"
 ---
 
 # GCP Well-Architected Framework — Reliability

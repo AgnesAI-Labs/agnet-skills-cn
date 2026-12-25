@@ -1,23 +1,17 @@
 ---
 name: model-usage
-name_ar: "استخدام النماذج"
 name_zh: "模型用量统计"
-description_ar: "لخّص سجلات تكلفة CodexBar المحلية حسب النموذج لـ Codex أو Claude، بما يشمل التفاصيل الحالية أو الكاملة."
 description: Summarize CodexBar local cost logs by model for Codex or Claude, including current or full breakdowns.
 description_zh: "从 CodexBar 本地成本日志按模型汇总 Codex 或 Claude 的用量花费，支持当前模型或全量明细。想查模型花了多少钱时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 examples:
   - "How much did Claude cost this week?"
   - "Break down usage by model"
 examples_zh:
   - "这周 Claude 花了多少钱？"
   - "按模型拆分一下用量"
-examples_ar:
-  - "كم كلّف Claude هذا الأسبوع؟"
-  - "فصّل الاستخدام حسب النموذج"
 author: OpenClaw
 version: 1.0.0
 tags:

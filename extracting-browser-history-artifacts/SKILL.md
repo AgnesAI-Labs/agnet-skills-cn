@@ -1,6 +1,5 @@
 ---
 name: "extracting-browser-history-artifacts"
-name_ar: "استخراج آثار سجل المتصفح"
 description: >-
   Extracts and analyzes browser history, cookies, cache, downloads, and bookmarks from Chrome, Firefox, and Edge using sqlite3, DB Browser for SQLite, Hindsight, and NirSoft tools (BrowsingHistoryView, ChromeCacheView, MZCacheView). Use when performing digital forensics or incident response on a disk image or live system and you need timeline evidence of a user's web activity.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - browser
   - history
@@ -18,14 +16,10 @@ examples:
   - Use extracting browser history artifacts for this task
   - Help me apply extracting browser history artifacts to my current project
 name_zh: "浏览器历史记录取证提取"
-description_ar: "يستخرج ويحلل سجل المتصفح وملفات تعريف الارتباط والتخزين المؤقت والتنزيلات والإشارات المرجعية من Chrome وFirefox وEdge باستخدام sqlite3 وDB Browser for SQLite وHindsight وأدوات NirSoft ‏(BrowsingHistoryView وChromeCacheView وMZCacheView). يُستخدم عند إجراء الأدلة الرقمية أو الاستجابة للحوادث على صورة قرص أو نظام حي وتحتاج إلى أدلة زمنية لنشاط الويب للمستخدم."
 description_zh: "从 Chrome、Firefox、Edge 的历史记录、Cookie、缓存、下载和书签中提取并分析网页活动证据，可使用 sqlite3、DB Browser for SQLite、Hindsight 以及 NirSoft 的 BrowsingHistoryView、ChromeCacheView、MZCacheView 等工具，适合数字取证与事件响应中重建用户上网时间线。"
 examples_zh:
   - "从这台主机的镜像里提取 Chrome 访问历史，整理出最近一周的下载记录"
   - "用 Hindsight 解析 Chrome 配置目录，看看用户点过哪些钓鱼邮件里的链接"
-examples_ar:
-  - "استخدم استخراج آثار سجل المتصفح لهذه المهمة"
-  - "ساعدني في تطبيق استخراج آثار سجل المتصفح على مشروعي الحالي"
 ---
 
 # Extracting Browser History Artifacts

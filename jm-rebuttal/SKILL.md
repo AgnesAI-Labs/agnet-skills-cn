@@ -1,6 +1,5 @@
 ---
 name: "jm-rebuttal"
-name_ar: "الرد على المحكمين — JM"
 description: >-
   Use when planning a revision and drafting the point-by-point response letter for a Journal of Marketing (JM) R&R — prioritizing the Coeditor's decisive concerns, strengthening substantive novelty and managerial relevance, and keeping the double-anonymized rules. Plans and drafts the response; it does not interpret the original decision (jm-review-process).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jm
   - rebuttal
@@ -17,14 +15,10 @@ examples:
   - Use jm rebuttal for this task
   - Help me apply jm rebuttal to my current project
 name_zh: "《Journal of Marketing》审稿回复"
-description_ar: "استخدمها عند تخطيط مراجعة وصياغة خطاب الرد نقطة بنقطة لـ R&R من Journal of Marketing (JM) — بإعطاء أولوية لمخاوف المحرر المشارك الحاسمة، وتقوية الجِدّة الجوهرية والملاءمة الإدارية، والحفاظ على قواعد الإخفاء المزدوج. تخطط وتصوغ الرد؛ ولا تفسر القرار الأصلي (jm-review-process)."
 description_zh: "制定 JM 返修计划并撰写逐条回复信：优先回应联席编辑的关键关切，强化实质新颖性与管理相关性，同时遵守双盲规则，先修改再回复。"
 examples_zh:
   - "收到 JM 大修，编辑最关心管理相关性，帮我定返修计划和逐条回复信"
   - "审稿人质疑识别，帮我修改后写 JM 回复信并说明每处改动"
-examples_ar:
-  - "استخدم الرد على المحكمين — JM لهذه المهمة"
-  - "ساعدني في تطبيق الرد على المحكمين — JM على مشروعي الحالي"
 ---
 
 # R&R Revision & Response (jm-rebuttal)

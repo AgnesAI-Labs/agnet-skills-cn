@@ -1,23 +1,17 @@
 ---
 name: camsnap
-name_ar: "التقاط الكاميرا (camsnap)"
 name_zh: "摄像头抓拍"
-description_ar: "التقاط إطارات أو مقاطع من كاميرات RTSP/ONVIF وكاميرات الويب المحلية، بما في ذلك التحكم عن بُعد بالدوران/الإمالة/التكبير عبر USB."
 description: Capture frames or clips from RTSP/ONVIF cameras and local webcams, including USB pan/tilt/zoom control.
 description_zh: "从 RTSP/ONVIF 摄像头和本地网络摄像头抓取帧或片段，包括 USB 云台（变焦/平移/俯仰）控制。需要命令行抓取摄像头画面时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Grab a snapshot from the front door camera"
   - "Record a 10-second clip from the webcam"
 examples_zh:
   - "从门口摄像头抓一张快照"
   - "用网络摄像头录一段 10 秒的片段"
-examples_ar:
-  - "التقط لقطة من كاميرا الباب الأمامي"
-  - "سجّل مقطعًا مدته 10 ثوانٍ من كاميرا الويب"
 author: OpenClaw
 version: 1.0.0
 tags:

@@ -1,6 +1,5 @@
 ---
 name: lottie
-name_ar: "Lottie"
 description: >-
   Lottie plays vector animations exported from After Effects and other motion
   tools as JSON, rendered in the browser by the lottie-web player. Use when
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - lottie
   - animation
@@ -25,15 +23,11 @@ examples:
   - Use lottie for this task
   - Help me apply lottie to my current project
 name_zh: "Lottie 动画播放"
-description_ar: "يشغّل Lottie الرسوم المتحركة المتجهة المصدَّرة من After Effects وأدوات الحركة الأخرى بصيغة JSON، وتعرضها في المتصفح أداة lottie-web. استخدمه عندما تتضمن المهام إضافة رسوم متحركة أو أيقونات متحركة أو مؤشرات تحميل أو تفاعلات دقيقة إلى تطبيق ويب: تحميل ملفات JSON أو .lottie، أو التحكم في التشغيل، أو الاستماع إلى الأحداث، أو تغيير الألوان أثناء التشغيل، أو دمج الرسوم المتحركة في React أو Vue أو JavaScript العادية."
 description_zh: >-
   在网页中通过 lottie-web 播放 After Effects 导出的 JSON 或 dotLottie 矢量动画，支持播放控制、事件监听、运行时改色以及 React、Vue 集成。
 examples_zh:
   - "表单提交时用 Lottie 放一个加载动画"
   - "把这段 Lottie 动画在 React 里改成品牌色，成功后播放一次"
-examples_ar:
-  - "استخدم Lottie لهذه المهمة"
-  - "ساعدني في تطبيق Lottie على مشروعي الحالي"
 ---
 
 # Lottie

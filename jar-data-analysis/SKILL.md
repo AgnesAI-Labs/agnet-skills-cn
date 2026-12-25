@@ -1,6 +1,5 @@
 ---
 name: "jar-data-analysis"
-name_ar: "تحليل البيانات لـ JAR"
 description: >-
   Use when running and reporting the empirical-archival analysis for a Journal of Accounting Research (JAR) manuscript — standard-error clustering, endogeneity execution, construct measurement, and the robustness battery referees expect, plus the reproducible data-and-code package JAR requires. Executes and reports; it does not choose the identification strategy (jar-methods) or frame the contribution (jar-contribution-framing).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jar
   - data
@@ -18,14 +16,10 @@ examples:
   - Use jar data analysis for this task
   - Help me apply jar data analysis to my current project
 name_zh: "《Journal of Accounting Research》数据分析"
-description_ar: "يُستخدم عند إجراء وتقرير التحليل التجريبي الأرشيفي لمخطوطة Journal of Accounting Research (JAR) — تجميع الأخطاء المعيارية، وتنفيذ الداخلية (endogeneity)، وقياس البناء، وحزمة المتانة التي يتوقعها المحكمون، إضافة إلى حزمة البيانات والشيفرة القابلة للتكرار التي يتطلبها JAR. ينفذ ويقرير؛ ولا يختار استراتيجية التحديد (jar-methods) ولا يؤطر المساهمة (jar-contribution-framing)."
 description_zh: "执行并报告《Journal of Accounting Research》（JAR）稿件的实证档案分析：标准误聚类、内生性处理、构念测量和审稿人期待的稳健性检验，并整理 JAR 要求的可复现代码与数据包。"
 examples_zh:
   - "帮我按 JAR 规范处理面板数据的标准误聚类，并补上审稿人要的稳健性检验"
   - "这篇 JAR 稿件需要提交数据与代码包，帮我整理成可复现的版本"
-examples_ar:
-  - "استخدم تحليل البيانات لـ JAR لهذه المهمة"
-  - "ساعدني في تطبيق تحليل البيانات لـ JAR على مشروعي الحالي"
 ---
 
 # Data Analysis & Robustness (jar-data-analysis)

@@ -1,6 +1,5 @@
 ---
 name: "trends-in-cognitive-sciences"
-name_ar: "مجلة Trends in Cognitive Sciences (TiCS)"
 description: >-
   Use when targeting Trends in Cognitive Sciences (TiCS) or deciding whether a cognitive science synthesis, opinion, or review fits this venue. Encodes the journal's invited-review culture, fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - trends
   - cognitive
@@ -18,14 +16,10 @@ examples:
   - Use trends in cognitive sciences for this task
   - Help me apply trends in cognitive sciences to my current project
 name_zh: "《Trends in Cognitive Sciences》期刊匹配"
-description_ar: "يُستخدم عند الاستهداف في مجلة Trends in Cognitive Sciences (TiCS) أو تحديد ما إذا كانت مراجعة تركيبية أو رأي أو مراجعة أدبية في العلوم المعرفية تتناسب مع هذا المنبر. يضمّن ثقافة المراجعات المدعوة في المجلة، والملاءمة، والتأطير، وعتبة المنهج والدليل، ونمط المجلة، وإعادة التحقق الرسمية من التقديم، واستدلالات الرفض الإداري."
 description_zh: "面向 Cell Press 综述与观点刊《Trends in Cognitive Sciences》（TiCS）的适配评估。该刊多为邀稿，强调认知心理学、认知神经科学、语言学、计算建模与心灵哲学交叉的前沿综合，技能会检查综论文体、证据门槛、体例与投稿可行性。"
 examples_zh:
   - "我写的认知神经科学综述适合投 Trends in Cognitive Sciences 吗？"
   - "TiCS 大多是约稿，帮我评估这篇观点文章有没有投稿机会以及该怎么框定"
-examples_ar:
-  - "استخدم مجلة Trends in Cognitive Sciences (TiCS) لهذه المهمة"
-  - "ساعدني في تطبيق مجلة Trends in Cognitive Sciences (TiCS) على مشروعي الحالي"
 ---
 
 # Trends in Cognitive Sciences (trends-in-cognitive-sciences)

@@ -1,6 +1,5 @@
 ---
 name: "conext-review-process"
-name_ar: "عملية مراجعة CoNEXT"
 description: >-
   Use when reasoning about how an ACM CoNEXT submission is evaluated, covering double-anonymous review, the two-round TPC process with online discussion and a TPC meeting, the Accept / Reject / one-shot "major" revision decision categories, the journal-style revise-and-resubmit re-read by the original reviewers, shepherding, and how CoNEXT's two-cycle process differs from SIGCOMM and NSDI.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - conext
   - review
@@ -18,14 +16,10 @@ examples:
   - Use conext review process for this task
   - Help me apply conext review process to my current project
 name_zh: "ACM CoNEXT 审稿流程"
-description_ar: "استخدمه عند التفكير في كيفية تقييم تقديم ACM CoNEXT، ويغطي المراجعة المزدوجة التعمية، وعملية TPC من جولتين مع النقاش الإلكتروني واجتماع TPC، وفئات القرار Accept / Reject / مراجعة «كبرى» لمرة واحدة، وإعادة القراءة بأسلوب المجلات للمراجعة وإعادة التقديم من قبل المراجعين الأصليين، والرعاية (shepherding)، وكيف تختلف عملية CoNEXT ذات الدورتين عن SIGCOMM وNSDI."
 description_zh: "解释 ACM CoNEXT 的评审机制：双匿名评审、带在线讨论与 TPC 会议的两轮评审、Accept/Reject/one-shot major revision 决定类别、原审稿人复读的期刊式修改重投与 shepherd，以及 CoNEXT 双周期与 SIGCOMM/NSDI 的差异。"
 examples_zh:
   - "CoNEXT 的 major revision 和会议里常见的拒稿有什么区别？"
   - "帮我分析 CoNEXT 决定信里 Accept 和 one-shot major revision 各自意味着什么"
-examples_ar:
-  - "استخدم عملية مراجعة CoNEXT لهذه المهمة"
-  - "ساعدني في تطبيق عملية مراجعة CoNEXT على مشروعي الحالي"
 ---
 
 # CoNEXT Review Process

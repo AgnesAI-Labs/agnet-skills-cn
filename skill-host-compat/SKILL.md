@@ -1,23 +1,17 @@
 ---
 name: skill-host-compat
-name_ar: "توافق مضيف المهارات"
 name_zh: "技能宿主兼容"
-description_ar: "فحص مهارات ECC للتحقق من frontmatter الآمن لـ Codex/Cursor والاستبدالات الخاصة بـ Claude فقط قبل PR للمهارة."
 description: Lint ECC skills for Codex/Cursor-safe frontmatter and Claude-only substitutions before a skill PR.
 description_zh: "在开技能 PR 前用 CI 同款宿主兼容门禁检查 ECC 技能：面向 Codex/Cursor 安全的 frontmatter 与 Claude 专属写法替换，检查的是跨宿主拷贝可用性而非 Claude 运行时质量。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Lint this skill for Codex compatibility"
   - "Check the frontmatter against the host gate"
 examples_zh:
   - "检查一下这个技能对 Codex 的兼容性"
   - "按宿主门禁核对一下 frontmatter"
-examples_ar:
-  - "افحص هذه المهارة للتوافق مع Codex"
-  - "تحقق من frontmatter مقابل بوابة المضيف"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

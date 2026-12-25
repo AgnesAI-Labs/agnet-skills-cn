@@ -1,23 +1,17 @@
 ---
 name: csharp-docs
-name_ar: "توثيق C#"
 name_zh: "C# 文档注释"
-description_ar: "تأكد من توثيق أنواع C# بتعليقات XML واتباع أفضل الممارسات للتوثيق."
 description: "Ensure that C# types are documented with XML comments and follow best practices for documentation."
 description_zh: "确保 C# 类型用 XML 注释文档化并遵循文档最佳实践：公开成员必须注释，复杂的内部成员也建议注释。给 C# API 补文档时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Document these public members"
   - "Improve the XML comments in this class"
 examples_zh:
   - "给这些公开成员补 XML 注释"
   - "优化一下这个类的文档注释"
-examples_ar:
-  - "وثّق هؤلاء الأعضاء العامين"
-  - "حسّن تعليقات XML في هذا الصنف"
 author: GitHub
 version: 1.0.0
 tags:

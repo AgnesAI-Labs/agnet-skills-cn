@@ -1,23 +1,17 @@
 ---
 name: make-blog-post
-name_ar: "تحويل الكود إلى مقالة مدونة"
 name_zh: "会话代码转博客"
-description_ar: "حوّل الكود من الجلسة الحالية إلى مقالة مدونة بأسلوب مؤلفه. يغطي دالة أو سكربتًا أو صنفًا أو أداة واحدة في شرح موجّه مع نموذج معمّم ومثال استخدام، ويتعلم النبرة والبنية من المقالات أو عينات الكتابة الحالية للمؤلف نفسه، ويأخذ وجهة النشر مما يسميه المستخدم أو من مستودع المدونة المستخدم بدلًا من مجلدات مفترضة، ولا يحفظ أي ملف حتى تتم الموافقة على المسودة. استخدمه عند طلب كتابة مقالة مدونة أو مسودة أو تحويل كود إلى مقالة أو درس أو gist، أو عند استدعائه بصيغة /make-blog-post في نهاية دور."
 description: Turn code from the current session into a blog post written in the voice of its author. Covers one function, script, class, or tool as a focused walkthrough with a generalized sample and a usage example, learns tone and structure from existing posts or writing samples by the same author, takes the destination from what the user names or the blog repository in use instead of assumed folders, and saves no file until the draft is approved. Use when asked to write, draft, or turn code into a blog post, article, tutorial, or gist, or when invoked as /make-blog-post at the end of a turn.
 description_zh: "把本次会话的代码写成以作者口吻展开的博客：聚焦一次单函数/脚本/类/工具的走读，附通用示例与用法示例；从作者已有文章学习语气与结构，草稿未经批准不落盘。要把代码变成博客或教程时使用。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 examples:
   - "Turn this function into a blog post"
   - "Write a tutorial draft from today's session"
 examples_zh:
   - "把这个函数写成一篇文章"
   - "把今天的会话整理成教程草稿"
-examples_ar:
-  - "حوّل هذه الدالة إلى مقالة مدونة"
-  - "اكتب مسودة درس من جلسة اليوم"
 author: GitHub
 version: 1.0.0
 tags:

@@ -1,6 +1,5 @@
 ---
 name: "journal-of-marketing"
-name_ar: "دليل التقديم إلى مجلة التسويق (JM)"
 description: >-
   Use when targeting Journal of Marketing (JM) or deciding whether a marketing manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - marketing
@@ -17,14 +15,10 @@ examples:
   - Use journal of marketing for this task
   - Help me apply journal of marketing to my current project
 name_zh: "《Journal of Marketing》期刊匹配"
-description_ar: "استخدم هذه المهارة عند استهداف مجلة التسويق (JM) أو عند تحديد ما إذا كانت مخطوطة في التسويق تناسب هذه المجلة. تضمّن ملاءمة المجلة، وصياغة الإطار، ومعيار المنهج والأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، ومبادئ الرفض المكتبي."
 description_zh: "判断营销稿件是否够得上 Journal of Marketing 旗舰刊的广度与影响：该刊看重理论推进和对营销思想与实践的明确管理意义，强调研究不能只停留在方法细分领域，并梳理定位、框定思路及投稿前检查。"
 examples_zh:
   - "这篇营销战略稿适合投 Journal of Marketing 吗？"
   - "按 JM 的标准检查论文对营销实践的管理意义够不够"
-examples_ar:
-  - "استخدم دليل التقديم إلى مجلة التسويق (JM) لهذه المهمة"
-  - "ساعدني في تطبيق دليل التقديم إلى مجلة التسويق (JM) على مشروعي الحالي"
 ---
 
 # Journal of Marketing (journal-of-marketing)

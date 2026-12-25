@@ -1,6 +1,5 @@
 ---
 name: "siggraph-reproducibility"
-name_ar: "قابلية الاستنساخ في SIGGRAPH"
 description: >-
   Use when building the reproducibility story for a SIGGRAPH / TOG paper, covering deterministic result regeneration, scene/mesh/weight provenance, hardware and timing disclosure, floating-point and GPU non-determinism, and a code/data release that a reader or a Graphics Replicability Stamp volunteer can actually run.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - siggraph
   - reproducibility
@@ -17,14 +15,10 @@ examples:
   - Use siggraph reproducibility for this task
   - Help me apply siggraph reproducibility to my current project
 name_zh: "SIGGRAPH 可复现性"
-description_ar: "يُستخدم عند بناء قصة قابلية الاستنساخ لورقة SIGGRAPH / TOG، ويغطي إعادة توليد النتائج الحتمية، ومصدر المشاهد/الشبكات/الأوزان، والإفصاح عن العتاد والتوقيت، وعدم حتمية الفاصلة العائمة وGPU، وإصدار الشيفرة/البيانات الذي يستطيع قارئ أو متطوع Graphics Replicability Stamp تشغيله فعلًا."
 description_zh: "为 SIGGRAPH / TOG 论文构建可复现性链路，涵盖确定性结果重建、场景网格与权重来源、硬件和计时披露、浮点及 GPU 非确定性，以及读者或 GRSI 志愿者可直接运行的代码数据发布。"
 examples_zh:
   - "SIGGRAPH 论文的 GPU 结果有非确定性，怎么做可复现声明？"
   - "帮我整理场景、网格和权重的来源，写出能复现的结果流程"
-examples_ar:
-  - "استخدم قابلية الاستنساخ في SIGGRAPH لهذه المهمة"
-  - "ساعدني في تطبيق قابلية الاستنساخ في SIGGRAPH على مشروعي الحالي"
 ---
 
 # SIGGRAPH Reproducibility

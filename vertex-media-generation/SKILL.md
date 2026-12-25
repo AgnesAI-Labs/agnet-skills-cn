@@ -1,6 +1,5 @@
 ---
 name: vertex-media-generation
-name_ar: "توليد الوسائط في Vertex"
 description: >-
   Generates images with Gemini image models and videos with Veo through the
   Vercel AI SDK Google Vertex provider. Use when the user wants to generate or
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - vertex-ai
   - gemini-image
@@ -24,15 +22,11 @@ examples:
   - Use vertex media generation for this task
   - Help me apply vertex media generation to my current project
 name_zh: "Vertex 图像视频生成"
-description_ar: "يولّد الصور بنماذج Gemini للصور والفيديو بـ Veo عبر مزوّد Google Vertex في Vercel AI SDK. يُستخدم عندما يريد المستخدم توليد الصور أو تحريرها، أو توليد الفيديو، أو الترحيل من نماذج Imagen المتوقفة، أو بناء خطوط وسائط بـ @ai-sdk/google-vertex. يغطي نماذج Gemini للصور وVeo 3.1."
 description_zh: >-
   通过 Vercel AI SDK 的 Google Vertex 提供方调用 Gemini 图像模型和 Veo 3.1，实现文生图、无蒙版图像编辑、带音频的视频生成，并帮助从已停用的 Imagen 模型迁移。
 examples_zh:
   - "用 @ai-sdk/google-vertex 写个生成商品主图的接口，支持 3:4 比例"
   - "用 Veo 3.1 生成一段带旁白音频的 15 秒产品广告视频"
-examples_ar:
-  - "استخدم توليد الوسائط في Vertex لهذه المهمة"
-  - "ساعدني في تطبيق توليد الوسائط في Vertex على مشروعي الحالي"
 ---
 
 # Vertex Media Generation

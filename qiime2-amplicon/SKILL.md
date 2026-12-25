@@ -1,6 +1,5 @@
 ---
 name: qiime2-amplicon
-name_ar: "QIIME 2 للقراءات الأمبليكونية"
 description: >-
   Processes paired-end 16S amplicon reads into QIIME 2 ASVs and taxonomy with
   retained artifact provenance. Checks paired FASTQ manifests, primer
@@ -13,7 +12,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - qiime2
   - amplicon
@@ -21,15 +19,11 @@ examples:
   - Use qiime2 amplicon for this task
   - Help me apply qiime2 amplicon to my current project
 name_zh: "QIIME 2 扩增子分析"
-description_ar: "يعالج قراءات أمبليكون 16S المزدوجة الطرفين إلى ASVs وتصنيف في QIIME 2 مع الحفاظ على مصدر المخرجات. يفحص قوائم FASTQ المزدوجة وتشخيصات اتجاه البادئات والتداخل المتوقع بعد التقليم ومعرفات العينات وإصدارات التشغيل والحفاظ على القراءات، ويرشد لاختيار المصنّفات التصنيفية المتوافقة."
 description_zh: >-
   将双端 16S 扩增子测序数据导入 QIIME 2，用 DADA2 去噪生成 ASV 表和物种分类结果并保留产物溯源，同时检查引物方向、修剪后重叠预测、样本 ID 和运行版本，指导选择兼容的分类器。
 examples_zh:
   - "帮我把这批双端 16S FASTQ 导入 QIIME 2，用 DADA2 去噪并生成 ASV 表"
   - "这批样本的引物已经切掉了，还能直接用这个流程跑吗"
-examples_ar:
-  - "استخدم QIIME 2 للقراءات الأمبليكونية لهذه المهمة"
-  - "ساعدني في تطبيق QIIME 2 للقراءات الأمبليكونية على مشروعي الحالي"
 ---
 
 # QIIME 2 paired-end 16S amplicons

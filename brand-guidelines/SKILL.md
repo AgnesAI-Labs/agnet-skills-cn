@@ -1,23 +1,17 @@
 ---
 name: brand-guidelines
-name_ar: "إرشادات علامة Sentry"
 name_zh: "Sentry 文案规范"
-description_ar: "اكتب نصوصًا وفق إرشادات علامة Sentry التجارية. تُستخدم عند كتابة نصوص واجهة المستخدم أو رسائل الأخطاء أو الحالات الفارغة أو تدفقات الإعداد الأولى أو صفحات 404 أو الوثائق أو النصوص التسويقية أو أي محتوى موجّه للمستخدم. تغطي كلاً من Plain Speech (الافتراضي) ونبرات Sentry Voice."
 description: Write copy following Sentry brand guidelines. Use when writing UI text, error messages, empty states, onboarding flows, 404 pages, documentation, marketing copy, or any user-facing content. Covers both Plain Speech (default) and Sentry Voice tones.
 description_zh: "按 Sentry 品牌规范撰写文案：UI 文本、错误信息、空状态、新手引导、404 页、文档与营销内容，区分 Plain Speech（默认）与 Sentry Voice 两种语气。给 Sentry 相关产品写面向用户的内容时使用。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 examples:
   - "Write an empty state following Sentry guidelines"
   - "Rewrite this error message in Plain Speech"
 examples_zh:
   - "按 Sentry 规范写一个空状态文案"
   - "用 Plain Speech 语气重写这条错误信息"
-examples_ar:
-  - "اكتب حالة فارغة وفق إرشادات Sentry"
-  - "أعد كتابة رسالة الخطأ هذه بـ Plain Speech"
 author: Sentry
 version: 1.0.0
 tags:

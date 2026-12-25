@@ -1,6 +1,5 @@
 ---
 name: "jae-rebuttal"
-name_ar: "JAE: الرد على المحكمين"
 description: >-
   Use when planning revisions and drafting the point-by-point response for a Journal of Accounting and Economics (JAE) revise-and-resubmit — prioritizing the editor's identification and contribution concerns, satisfying economics-trained reviewers with new tests, and noting that resubmissions carry no submission fee.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jae
   - rebuttal
@@ -17,14 +15,10 @@ examples:
   - Use jae rebuttal for this task
   - Help me apply jae rebuttal to my current project
 name_zh: "《Journal of Accounting and Economics》审稿回复"
-description_ar: "يُستخدم عند تخطيط التنقيحات وصياغة الرد نقطة بنقطة لمراجعة وإعادة تقديم (revise-and-resubmit) في Journal of Accounting and Economics (JAE): إعطاء الأولوية لمخاوف المحرر حول التحديد والمساهمة، وإرضاء المحكمين المدربين اقتصاديًا باختبارات جديدة، وملاحظة أن إعادة التقديم لا تحمل رسوم تقديم."
 description_zh: "在《Journal of Accounting and Economics》（JAE）修改再投阶段规划修订并撰写逐条回复，优先处理编辑最关心的识别与贡献问题，用新增检验回应经济学背景审稿人，同时提醒再审不需再交投稿费。"
 examples_zh:
   - "收到 JAE 的 revise and resubmit，帮我按编辑和审稿人的意见排修订优先级"
   - "帮我起草 JAE 逐条审稿回复，重点补识别和机制检验，并说明再审免投稿费"
-examples_ar:
-  - "استخدم JAE: الرد على المحكمين لهذه المهمة"
-  - "ساعدني في تطبيق JAE: الرد على المحكمين على مشروعي الحالي"
 ---
 
 # R&R Revision & Response for JAE (jae-rebuttal)

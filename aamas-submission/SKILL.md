@@ -1,6 +1,5 @@
 ---
 name: "aamas-submission"
-name_ar: "تقديم AAMAS"
 description: >-
   Use when auditing an AAMAS main-track submission for OpenReview readiness, the 8-page-plus-references limit, the full-paper versus 2-page extended-abstract choice, double-blind anonymity, the supplementary zip cap, track fit across the AAAI/JAAMAS/Blue Sky tracks, dual-submission rules, and desk-reject triggers before upload.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - aamas
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use aamas submission for this task
   - Help me apply aamas submission to my current project
 name_zh: "AAMAS 投稿检查"
-description_ar: "يُستخدم عند تدقيق تقديم إلى المسار الرئيسي في AAMAS من حيث جاهزية OpenReview، وحد 8 صفحات بالإضافة إلى المراجع، والاختيار بين الورقة الكاملة والملخص الموسع من صفحتين، والإخفاء المزدوج للهوية، وحد ملف ZIP التكميلي، وملاءمة المسار عبر مسارات AAAI/JAAMAS/Blue Sky، وقواعد التقديم المزدوج، ومحفزات الرفض السريع قبل الرفع."
 description_zh: "在 AAMAS 提交前审计主赛道论文：OpenReview 就绪、8 页正文加参考文献的篇幅、全文与 2 页扩展摘要的选择、双盲匿名、补充 zip 大小上限、AAAI/JAAMAS/Blue Sky 等 track 归属、双投规则与桌拒触发条件。"
 examples_zh:
   - "帮我检查这篇 AAMAS 主赛道论文的匿名和 8 页限制有没有超"
   - "我应该投 AAMAS 全文还是 2 页扩展摘要，补充材料 zip 有什么限制？"
-examples_ar:
-  - "استخدم تقديم AAMAS لهذه المهمة"
-  - "ساعدني في تطبيق تقديم AAMAS على مشروعي الحالي"
 ---
 
 # AAMAS Submission

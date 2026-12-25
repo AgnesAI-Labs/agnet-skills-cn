@@ -1,6 +1,5 @@
 ---
 name: "hrm-submission"
-name_ar: "تقديم HRM"
 description: >-
   Use when running the final pre-submission preflight for a Human Resource Management (Wiley "HRM") manuscript via Wiley Research Exchange — double-blind anonymization, the title-page split, APA style, the data-availability statement, ORCID, and the dual-contribution check the EIC screens on. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - hrm
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use hrm submission for this task
   - Help me apply hrm submission to my current project
 name_zh: "《Human Resource Management》投稿检查"
-description_ar: "استخدمه عند إجراء الفحص النهائي قبل التقديم لمخطوطة في Human Resource Management (Wiley «HRM») عبر Wiley Research Exchange — التعمية المزدوجة، وفصل صفحة العنوان، وأسلوب APA، وبيان توفر البيانات، وORCID، وفحص المساهمة المزدوجة الذي يفحصه المحرر الرئيسي. فحوصات نهائية؛ ولا يصوغ المحتوى."
 description_zh: "通过 Wiley Research Exchange 提交 Human Resource Management 前的最终检查：双盲匿名与独立标题页、APA 格式、数据可用性声明、ORCID 以及主编初筛会看的双重贡献检查；只做核对，不代写内容。"
 examples_zh:
   - "明天要在 Wiley Research Exchange 交 HRM 稿件，帮我检查匿名、标题页和 APA 格式"
   - "帮我做 Human Resource Management 投稿前 final check，确认双重贡献在摘要里写清楚了"
-examples_ar:
-  - "استخدم تقديم HRM لهذه المهمة"
-  - "ساعدني في تطبيق تقديم HRM على مشروعي الحالي"
 ---
 
 # Submission Preflight (hrm-submission)

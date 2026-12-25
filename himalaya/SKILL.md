@@ -1,23 +1,17 @@
 ---
 name: himalaya
-name_ar: "Himalaya"
 name_zh: "Himalaya 邮件 CLI"
-description_ar: "Himalaya CLI لبريد IMAP/SMTP: عرض وقراءة وبحث وإنشاء ورد وإعادة توجيه ونسخ ونقل وحذف."
 description: "Himalaya CLI for IMAP/SMTP mail: list, read, search, compose, reply, forward, copy, move, delete."
 description_zh: "用 Himalaya CLI 在终端操作 IMAP/SMTP 邮件：列表、阅读、搜索、撰写、回复、转发、复制、移动与删除。需要命令行收发邮件时使用。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 examples:
   - "List today's unread emails"
   - "Reply to the latest message from Ops"
 examples_zh:
   - "列出今天未读的邮件"
   - "回复运维发来的最新一封"
-examples_ar:
-  - "اعرض رسائل البريد غير المقروءة اليوم"
-  - "رد على أحدث رسالة من Ops"
 author: OpenClaw
 version: 1.0.0
 tags:

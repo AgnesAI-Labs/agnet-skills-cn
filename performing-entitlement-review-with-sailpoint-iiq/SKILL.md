@@ -1,6 +1,5 @@
 ---
 name: "performing-entitlement-review-with-sailpoint-iiq"
-name_ar: "مراجعة الاستحقاقات في SailPoint IIQ"
 description: >-
   'Runs entitlement review and access certification campaigns in SailPoint IdentityIQ, covering manager certifications, targeted entitlement reviews, role-based access validation, segregation-of-duties violation remediation, and automated revocation workflows. Use when performing periodic user access recertification, auditing SailPoint IIQ access governance, or investigating SOD violations.'
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - entitlement
   - review
@@ -19,14 +17,10 @@ examples:
   - Use performing entitlement review with sailpoint iiq for this task
   - Help me apply performing entitlement review with sailpoint iiq to my current project
 name_zh: "SailPoint IdentityIQ 权限复核"
-description_ar: "يشغّل مراجعة الاستحقاقات وحملات اعتماد الوصول في SailPoint IdentityIQ، بما يغطي اعتمادات المديرين، ومراجعات الاستحقاقات المستهدفة، والتحقق من الوصول القائم على الأدوار، ومعالجة مخالفات فصل الواجبات، وتدفقات الإلغاء الآلي. استخدمه عند إجراء إعادة اعتماد دورية لوصول المستخدمين، أو تدقيق حوكمة الوصول في SailPoint IIQ، أو التحقيق في مخالفات SOD."
 description_zh: "在 SailPoint IdentityIQ 中组织访问认证活动，覆盖经理认证、针对性权限复核、基于角色的访问校验、职责分离违规整改与自动回收流程，用于周期性访问再认证与 SOX、HIPAA 合规审计。"
 examples_zh:
   - "在 IdentityIQ 里发起本季度的用户访问再认证，按经理归属给直属下属做复核"
   - "查出 IdentityIQ 里所有职责分离违规并生成整改与回收清单"
-examples_ar:
-  - "استخدم مراجعة الاستحقاقات في SailPoint IIQ لهذه المهمة"
-  - "ساعدني في تطبيق مراجعة الاستحقاقات في SailPoint IIQ على مشروعي الحالي"
 ---
 
 # Performing Entitlement Review with SailPoint IdentityIQ

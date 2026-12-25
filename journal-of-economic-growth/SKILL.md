@@ -1,6 +1,5 @@
 ---
 name: "journal-of-economic-growth"
-name_ar: "دليل التقديم إلى مجلة النمو الاقتصادي"
 description: >-
   Use when targeting Journal of Economic Growth or deciding whether a growth / long-run development manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - economic
@@ -18,14 +16,10 @@ examples:
   - Use journal of economic growth for this task
   - Help me apply journal of economic growth to my current project
 name_zh: "《Journal of Economic Growth》期刊匹配"
-description_ar: "استخدم هذه المهارة عند استهداف مجلة النمو الاقتصادي أو عند تحديد ما إذا كانت مخطوطة في النمو أو التنمية طويلة الأمد تناسب هذه المجلة. تضمّن ملاءمة المجلة، وصياغة الإطار، ومعيار المنهج والأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، ومبادئ الرفض المكتبي."
 description_zh: "《Journal of Economic Growth》关注增长理论、跨国和历史实证、制度以及长期增长的根本决定因素，偏好用模型、长期实证策略或统一解释回答一阶增长问题，时间跨度常达数十年乃至数百年；该技能评估增长与长期发展稿件是否对口。"
 examples_zh:
   - "我的长期增长与制度论文适合投 Journal of Economic Growth 吗？帮我评估"
   - "帮我把这篇增长理论论文按《经济增长杂志》的一阶问题和长期机制要求重写框架"
-examples_ar:
-  - "استخدم دليل التقديم إلى مجلة النمو الاقتصادي لهذه المهمة"
-  - "ساعدني في تطبيق دليل التقديم إلى مجلة النمو الاقتصادي على مشروعي الحالي"
 ---
 
 # Journal of Economic Growth (journal-of-economic-growth)

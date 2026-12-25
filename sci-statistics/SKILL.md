@@ -1,6 +1,5 @@
 ---
 name: "sci-statistics"
-name_ar: "إحصاءات Science"
 description: >-
   Use to enforce Science's statistics and reproducibility reporting — n and replication, test choice and assumptions, effect sizes with uncertainty, multiple-comparison control, randomization/blinding, and pre-registration where relevant.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - sci
   - statistics
@@ -17,14 +15,10 @@ examples:
   - Use sci statistics for this task
   - Help me apply sci statistics to my current project
 name_zh: "《Science》统计与可复现性"
-description_ar: "يُستخدم لفرض تقارير Science الخاصة بالإحصاءات وقابلية التكرار: حجم العينة n والتكرار، واختيار الاختبار وافتراضاته، وأحجام الأثر مع عدم اليقين، وضبط المقارنات المتعددة، والعشوائية والتعمية، والتسجيل المسبق حيث يلزم."
 description_zh: "落实 Science（AAAS）的统计与可复现性报告要求：说明样本量 n 与重复单位、检验选择及前提、效应量与不确定性、多重比较校正、随机化与盲法，以及适用时的预注册。"
 examples_zh:
   - "帮我按 Science 要求检查统计报告，现在只有 P 值没有效应量和 n"
   - "审稿人问是否预注册，帮我补全统计与可复现性部分"
-examples_ar:
-  - "استخدم إحصاءات Science لهذه المهمة"
-  - "ساعدني في تطبيق إحصاءات Science على مشروعي الحالي"
 ---
 
 # Statistics & Reproducibility (sci-statistics)

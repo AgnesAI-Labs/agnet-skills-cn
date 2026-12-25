@@ -1,23 +1,17 @@
 ---
 name: python-pypi-package-builder
-name_ar: "منشئ حزم PyPI لـ Python"
 name_zh: "PyPI 包构建"
-description_ar: "مهارة شاملة لبناء واختبار وتدقيق إصدار ونشر مكتبة Python جاهزة للإنتاج إلى PyPI. تغطي جميع الواجهات الخلفية الأربع للبناء (setuptools+setuptools_scm وhatchling وflit وpoetry) وإصدار PEP 440 والإصدار الدلالي وإصدار وسوم git الديناميكي وتصميم OOP/SOLID وتلميحات الأنواع (PEP 484/526/544/561) والنشر الموثوق (OIDC) وتدفق حزم PyPA الكامل. استخدمها لـ: إنشاء حزم Python وأدوات SDK القابلة للتثبيت عبر pip وأدوات CLI ومكونات الأطر الإضافية وإعداد pyproject.toml وpy.typed وsetuptools_scm وsemver وmypy وpre-commit وGitHub Actions CI/CD أو النشر إلى PyPI."
 description: "End-to-end skill for building, testing, linting, versioning, and publishing a production-grade Python library to PyPI. Covers all four build backends (setuptools+setuptools_scm, hatchling, flit, poetry), PEP 440 versioning, semantic versioning, dynamic git-tag versioning, OOP/SOLID design, type hints (PEP 484/526/544/561), Trusted Publishing (OIDC), and the full PyPA packaging flow. Use for: creating Python packages, pip-installable SDKs, CLI tools, framework plugins, pyproject.toml setup, py.typed, setuptools_scm, semver, mypy, pre-commit, GitHub Actions CI/CD, or PyPI publishing."
 description_zh: "从首次提交到社区就绪发布，把 Python 库建成生产级并发布到 PyPI 的完整指南：四种构建后端、PEP 440/语义化/git 标签版本管理、类型注解、py.typed、Trusted Publishing 与 PyPA 打包全流程。要发布 Python 包时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 examples:
   - "Package this library for PyPI"
   - "Set up Trusted Publishing in CI"
 examples_zh:
   - "把这个库打包发布到 PyPI"
   - "在 CI 里配好可信发布"
-examples_ar:
-  - "احزم هذه المكتبة لـ PyPI"
-  - "أعد إعداد النشر الموثوق في CI"
 author: GitHub
 version: 1.0.0
 tags:

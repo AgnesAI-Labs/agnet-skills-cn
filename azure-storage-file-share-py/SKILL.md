@@ -1,8 +1,6 @@
 ---
 name: azure-storage-file-share-py
-name_ar: "Azure File Share لـ Python"
 name_zh: "文件共享 Python"
-description_ar: "SDK الخاص بـ Azure Storage File Share لـ Python. تُستخدم لمشاركات ملفات SMB والأدلة وعمليات الملفات في السحابة. المحفزات: «azure-storage-file-share»، «ShareServiceClient»، «ShareClient»، «file share»، «SMB»."
 description: |-
   Azure Storage File Share SDK for Python. Use for SMB file shares, directories, and file operations in the cloud.
   Triggers: "azure-storage-file-share", "ShareServiceClient", "ShareClient", "file share", "SMB".
@@ -10,16 +8,12 @@ description_zh: "Azure Storage File Share Python SDK：云端 SMB 文件共享�
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Upload a file to our SMB share in Python"
   - "List directories in this file share"
 examples_zh:
   - "在 Python 里往 SMB 共享上传文件"
   - "列出这个文件共享下的目录"
-examples_ar:
-  - "ارفع ملفًا إلى مشاركة SMB لدينا في Python"
-  - "اسرد الأدلة في مشاركة الملفات هذه"
 author: Microsoft
 version: 1.0.0
 tags:

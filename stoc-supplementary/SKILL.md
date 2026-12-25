@@ -1,6 +1,5 @@
 ---
 name: "stoc-supplementary"
-name_ar: "الملاحق في STOC"
 description: >-
   Use when architecting everything beyond the first twelve pages of a STOC (ACM Symposium on Theory of Computing) submission — the discretionary-read appendix, the reviewed table of contents, theorem-to-proof pointer discipline, and the division of labor between the submission appendix and the arXiv/ECCC full version.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - stoc
   - supplementary
@@ -17,14 +15,10 @@ examples:
   - Use stoc supplementary for this task
   - Help me apply stoc supplementary to my current project
 name_zh: "STOC 补充材料"
-description_ar: "استخدمه عند تصميم كل ما يتجاوز أول اثنتي عشرة صفحة من تقديم STOC (ACM Symposium on Theory of Computing) — ملحق القراءة التقديرية، وجدول المحتويات المراجَع، وانضباط مؤشرات المبرهنة إلى البرهان، وتقسيم العمل بين ملحق التقديم والنسخة الكاملة على arXiv/ECCC."
 description_zh: "规划 STOC（ACM 计算理论研讨会）投稿前 12 页之外的内容：委员会可自由裁量是否阅读的附录、经审阅的目录、定理到证明的指向规则，以及投稿附录与 arXiv/ECCC 完整版之间的分工。"
 examples_zh:
   - "STOC 没有补充材料上传通道，我的长证明和附录该怎么安排进 PDF"
   - "帮我设计 STOC 投稿的目录和 12 页之后的附录，让审稿人能顺藤摸瓜找到证明"
-examples_ar:
-  - "استخدم الملاحق في STOC لهذه المهمة"
-  - "ساعدني في تطبيق الملاحق في STOC على مشروعي الحالي"
 ---
 
 # STOC Supplementary

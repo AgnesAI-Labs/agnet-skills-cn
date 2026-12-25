@@ -1,6 +1,5 @@
 ---
 name: histolab
-name_ar: "Histolab"
 description: >-
   Extracts and preprocesses whole-slide histology image tiles with Histolab. Use
   for WSI inspection, tissue masks, random/grid/score-based tile extraction, H&E
@@ -12,22 +11,17 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - histolab
 examples:
   - Use histolab for this task
   - Help me apply histolab to my current project
 name_zh: "Histolab 病理切片处理"
-description_ar: "يستخرج ويعالج مسبقًا شرائح صور الأنسجة الكاملة للشرائح باستخدام Histolab. استخدمه لفحص WSI وخرائط الأنسجة واستخراج الشرائح العشوائي/الشبكي/المبني على النقاط وتطبيع صبغة H&E وتجهيز مجموعة بيانات الشرائح. للتصوير متعدد الإرسال أو خطوط استدلال التعلم العميق، استخدم pathml."
 description_zh: >-
   用 Histolab 检查和预处理全切片病理图像，支持组织掩膜、随机/网格/评分式瓦片提取和 H&E 染色归一化，用于准备切片数据集。
 examples_zh:
   - "用 Histolab 从这张 WSI 里提取组织区域的瓦片"
   - "把一批 H&E 切片做染色归一化并生成瓦片数据集"
-examples_ar:
-  - "استخدم Histolab لهذه المهمة"
-  - "ساعدني في تطبيق Histolab على مشروعي الحالي"
 ---
 
 # Histolab

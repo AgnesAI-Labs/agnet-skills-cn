@@ -1,6 +1,5 @@
 ---
 name: "analyzing-security-logs-with-splunk"
-name_ar: "تحليل السجلات الأمنية بـ Splunk"
 description: >-
   'Leverages Splunk Enterprise Security and SPL (Search Processing Language) to investigate security incidents through log correlation, timeline reconstruction, and anomaly detection. Covers Windows event logs, firewall logs, proxy logs, and authentication data analysis. Activates for requests involving Splunk investigation, SPL queries, SIEM log analysis, security event correlation, or log-based incident investigation. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - security
   - logs
@@ -18,14 +16,10 @@ examples:
   - Use analyzing security logs with splunk for this task
   - Help me apply analyzing security logs with splunk to my current project
 name_zh: "Splunk 安全日志调查分析"
-description_ar: "يستفيد من Splunk Enterprise Security ولغة SPL (Search Processing Language) للتحقيق في الحوادث الأمنية عبر ربط السجلات وإعادة بناء الخط الزمني وكشف الشذوذ. يغطي سجلات أحداث Windows وسجلات جدران الحماية وسجلات البروكسي وتحليل بيانات المصادقة. يُفعَّل مع الطلبات المتعلقة بالتحقيق عبر Splunk أو استعلامات SPL أو تحليل سجلات SIEM أو ربط الأحداث الأمنية أو التحقيق في الحوادث استنادًا إلى السجلات."
 description_zh: "利用 Splunk Enterprise Security 与 SPL 查询语言做日志关联、时间线重建和异常检测，覆盖 Windows 事件日志、防火墙、代理和认证数据，用于跨多源日志的安全事件调查与对手活动狩猎。"
 examples_zh:
   - "用 SPL 关联认证、防火墙和代理日志，还原这个事件的时间线"
   - "在 Splunk ES 里查有没有异常登录后横向移动和大量数据外传"
-examples_ar:
-  - "استخدم تحليل السجلات الأمنية بـ Splunk لهذه المهمة"
-  - "ساعدني في تطبيق تحليل السجلات الأمنية بـ Splunk على مشروعي الحالي"
 ---
 
 # Analyzing Security Logs with Splunk

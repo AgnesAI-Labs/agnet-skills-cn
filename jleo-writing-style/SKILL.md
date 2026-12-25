@@ -1,6 +1,5 @@
 ---
 name: "jleo-writing-style"
-name_ar: "أسلوب الكتابة — JLEO"
 description: >-
   Use when the prose, introduction, or abstract of a Journal of Law, Economics, and Organization (JLEO) manuscript needs to land its institutional/organizational contribution for an OUP economics-of-institutions audience. Sharpens framing and exposition; it does not change the analysis or the model.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jleo
   - style
@@ -17,14 +15,10 @@ examples:
   - Use jleo writing style for this task
   - Help me apply jleo writing style to my current project
 name_zh: "《Journal of Law, Economics, and Organization》写作规范"
-description_ar: "استخدمها عندما يحتاج نص أو مقدمة أو ملخص مخطوطة Journal of Law, Economics, and Organization (JLEO) إلى إيصال المساهمة المؤسسية/التنظيمية لجمهور اقتصاد المؤسسات في OUP. تصقل التأطير والعرض؛ ولا تغيّر التحليل أو النموذج."
 description_zh: "面向 OUP 制度经济学读者打磨 JLEO 的引言、摘要与行文：在前言明确制度或组织问题及其意义，把机制从符号或数据描述中提炼出来，说清加入哪场学术对话。"
 examples_zh:
   - "帮我重写 JLEO 引言，第一页就讲清制度问题和它对组织理论的意义"
   - "我的摘要写成了方法总结，帮我改成关于制度如何运作的明确论断"
-examples_ar:
-  - "استخدم أسلوب الكتابة — JLEO لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب الكتابة — JLEO على مشروعي الحالي"
 ---
 
 # Writing Style (jleo-writing-style)

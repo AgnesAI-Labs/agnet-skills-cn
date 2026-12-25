@@ -1,6 +1,5 @@
 ---
 name: "detecting-oauth-token-theft"
-name_ar: "كشف سرقة رموز OAuth"
 description: >-
   Detect and respond to OAuth token theft and replay in Microsoft Entra ID (Azure AD), covering access token theft, refresh token replay, Primary Refresh Token (PRT) abuse, pass-the-cookie attacks, and Token Protection conditional access policies. Use for impossible-travel or anomalous token-usage alerts, suspected session hijacking, sign-in log analysis, or configuring token-binding defenses in Azure/M365.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - oauth
   - token
@@ -18,14 +16,10 @@ examples:
   - Use detecting oauth token theft for this task
   - Help me apply detecting oauth token theft to my current project
 name_zh: "OAuth 令牌窃取检测"
-description_ar: "اكتشف سرقة رموز OAuth وإعادة تشغيلها في Microsoft Entra ID (Azure AD) واستجب لها، بما يغطي سرقة رموز الوصول، وإعادة تشغيل رموز التحديث، وإساءة استخدام رمز التحديث الأساسي (PRT)، وهجمات تمرير الكوكي، وسياسات الوصول الشرطي لـ Token Protection. استخدمها لتنبيهات السفر المستحيل أو استخدام الرموز الشاذ، أو اختطاف جلسة مشتبه به، أو تحليل سجلات تسجيل الدخول، أو تهيئة دفاعات ربط الرموز في Azure/M365."
 description_zh: "面向 Microsoft Entra ID（Azure AD）检测和响应 OAuth 令牌窃取与重放，覆盖访问令牌窃取、刷新令牌重放、主刷新令牌（PRT）滥用、pass-the-cookie 攻击以及令牌保护条件访问策略配置。"
 examples_zh:
   - "分析登录日志里异常令牌使用和不可能旅行，判断刷新令牌是否被盗"
   - "在 Entra ID 里配置 Token Protection 条件访问策略来防令牌重放"
-examples_ar:
-  - "استخدم كشف سرقة رموز OAuth لهذه المهمة"
-  - "ساعدني في تطبيق كشف سرقة رموز OAuth على مشروعي الحالي"
 ---
 
 # Detecting OAuth Token Theft

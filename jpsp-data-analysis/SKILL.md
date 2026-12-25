@@ -1,6 +1,5 @@
 ---
 name: "jpsp-data-analysis"
-name_ar: "تحليل البيانات في JPSP"
 description: >-
   Use when analyzing and reporting the multi-study package for a Journal of Personality and Social Psychology (JPSP) manuscript to JARS standard — effect sizes with uncertainty, honest robustness, and an internal meta-analysis that pools effects across studies. Guides analysis and reporting norms; it does not fabricate results.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jpsp
   - data
@@ -18,14 +16,10 @@ examples:
   - Use jpsp data analysis for this task
   - Help me apply jpsp data analysis to my current project
 name_zh: "《Journal of Personality and Social Psychology》数据分析"
-description_ar: "استخدم هذه المهارة عند تحليل وتقرير حزمة الدراسات المتعددة لمخطوطة في Journal of Personality and Social Psychology (JPSP) وفق معيار JARS — أحجام الأثر مع عدم اليقين، والمتانة الصادقة، وتحليل بعدي داخلي يجمع الآثار عبر الدراسات. توجّه معايير التحليل والإبلاغ؛ ولا تختلق النتائج."
 description_zh: "按 JARS 规范分析和报告 JPSP 的多研究组合：效应量及其不确定性、诚实的稳健性检验，以及把各项研究效应合并的内部元分析。指导分析执行与报告口径，不编造结果。"
 examples_zh:
   - "帮我把 JPSP 这篇论文的几个研究做内部元分析并画森林图"
   - "审稿人要求补效应量置信区间和稳健性，帮我按 JARS 规范整理结果部分"
-examples_ar:
-  - "استخدم تحليل البيانات في JPSP لهذه المهمة"
-  - "ساعدني في تطبيق تحليل البيانات في JPSP على مشروعي الحالي"
 ---
 
 # Data Analysis & Internal Meta-Analysis (jpsp-data-analysis)

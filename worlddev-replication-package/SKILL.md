@@ -1,6 +1,5 @@
 ---
 name: "worlddev-replication-package"
-name_ar: "حزمة التكرار في World Development"
 description: >-
   Use when preparing the data/code or qualitative-transparency materials for a World Development (WD) manuscript under Elsevier's research-data policy and double-anonymized review. Assembles the package; it does not invent evidence or citations.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - worlddev
   - replication
@@ -18,14 +16,10 @@ examples:
   - Use worlddev replication package for this task
   - Help me apply worlddev replication package to my current project
 name_zh: "《World Development》复现包"
-description_ar: "يُستخدم عند إعداد مواد البيانات/الشيفرة أو شفافية الدراسة النوعية لمخطوطة في World Development (WD) وفق سياسة بيانات البحث لدى Elsevier والمراجعة المزدوجة مجهولة الهوية. يجمّع الحزمة؛ ولا يختلق الأدلة أو الاستشهادات."
 description_zh: "按 Elsevier 研究数据政策为《World Development》稿件准备数据与代码或质性透明材料，处理敏感发展数据、双盲审稿下的去匿名风险，以及数据可用性声明与代码整理。"
 examples_zh:
   - "我的世界发展论文用的是住户调查数据，涉敏不能公开，复现包和数据可用性声明怎么写"
   - "帮我按 Elsevier 研究数据政策整理世界发展论文的代码、README 和匿名化材料"
-examples_ar:
-  - "استخدم حزمة التكرار في World Development لهذه المهمة"
-  - "ساعدني في تطبيق حزمة التكرار في World Development على مشروعي الحالي"
 ---
 
 # Replication & Transparency Package (worlddev-replication-package)

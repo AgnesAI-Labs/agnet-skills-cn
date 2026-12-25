@@ -1,6 +1,5 @@
 ---
 name: "rfs-empirical-design"
-name_ar: "التصميم التجريبي لـ RFS"
 description: >-
   Use when sample construction, estimator choice, factor/portfolio design, or measurement is the bottleneck for a The Review of Financial Studies (RFS) manuscript. Settles design choices that make the identification credible; does NOT pick the identification strategy or run robustness.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - rfs
   - empirical
@@ -18,14 +16,10 @@ examples:
   - Use rfs empirical design for this task
   - Help me apply rfs empirical design to my current project
 name_zh: "《The Review of Financial Studies》实证设计"
-description_ar: "استخدمه عندما يكون تكوين العينة، أو اختيار المقدّر، أو تصميم العوامل/المحافظ، أو القياس عنق الزجاجة في مخطوطة لمجلة The Review of Financial Studies (RFS). يحسم خيارات التصميم التي تجعل التحديد موثوقًا؛ ولا يختار استراتيجية التحديد ولا يُجري فحوص المتانة."
 description_zh: "当样本构建、估计量选择、因子与组合设计或变量测量成为《The Review of Financial Studies》（RFS）稿件瓶颈时，敲定让识别更可信的实证设计决策，如面板固定效应、Fama–MacBeth 与 GMM 的取舍。"
 examples_zh:
   - "帮我敲定 RFS 稿件的样本期和估计方法，Fama–MacBeth 还是面板固定效应？"
   - "审稿人质疑我的关键变量代理效度，帮我重做实证设计"
-examples_ar:
-  - "استخدم التصميم التجريبي لـ RFS لهذه المهمة"
-  - "ساعدني في تطبيق التصميم التجريبي لـ RFS على مشروعي الحالي"
 ---
 
 # Empirical & Structural Design (rfs-empirical-design)

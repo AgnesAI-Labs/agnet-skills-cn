@@ -1,6 +1,5 @@
 ---
 name: "journal-of-development-economics"
-name_ar: "دليل التقديم إلى مجلة اقتصاديات التنمية (JDE)"
 description: >-
   Use when targeting Journal of Development Economics (JDE) or deciding whether a development-economics manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - development
@@ -18,14 +16,10 @@ examples:
   - Use journal of development economics for this task
   - Help me apply journal of development economics to my current project
 name_zh: "《Journal of Development Economics》期刊匹配"
-description_ar: "استخدم هذه المهارة عند استهداف مجلة اقتصاديات التنمية (JDE) أو عند تحديد ما إذا كانت مخطوطة في اقتصاديات التنمية تناسب هذه المجلة. تضمّن ملاءمة المجلة، وصياغة الإطار، ومعيار المنهج والأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، ومبادئ الرفض المكتبي."
 description_zh: "《Journal of Development Economics》（JDE）关注中低收入经济体的微观发展以及增长与制度问题，偏好用 RCT、自然实验或结构模型给出可信识别、并提炼出超越单一情境的一流发展经济学问题；该技能帮助判断发展经济学稿件是否对口并重新框定问题层次。"
 examples_zh:
   - "我的低收入国家教育干预研究适合投 JDE 吗？帮我评估问题层次和识别策略"
   - "帮我把这篇发展经济学实地实验按《发展经济学杂志》的可迁移启示重新框架"
-examples_ar:
-  - "استخدم دليل التقديم إلى مجلة اقتصاديات التنمية (JDE) لهذه المهمة"
-  - "ساعدني في تطبيق دليل التقديم إلى مجلة اقتصاديات التنمية (JDE) على مشروعي الحالي"
 ---
 
 # Journal of Development Economics (journal-of-development-economics)

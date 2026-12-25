@@ -1,6 +1,5 @@
 ---
 name: "etp-writing-style"
-name_ar: "أسلوب كتابة ETP"
 description: >-
   Use when the prose, abstract, or introduction of an Entrepreneurship Theory and Practice (ETP) manuscript does not land the journal's theory-and-practice voice.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - etp
   - style
@@ -17,14 +15,10 @@ examples:
   - Use etp writing style for this task
   - Help me apply etp writing style to my current project
 name_zh: "《Entrepreneurship Theory and Practice》写作规范"
-description_ar: "استخدمه عندما لا يصل نثر مخطوطة أو ملخصها أو مقدمتها في Entrepreneurship Theory and Practice (ETP) إلى صوت المجلة الجامع بين النظرية والممارسة."
 description_zh: "调整 ETP 稿件的文风、摘要和引言，使其体现理论与创业实践并重的期刊声音：让创业现象鲜明、贡献尽早呈现，并让实践启示与论文论证紧密衔接。"
 examples_zh:
   - "我的 ETP 摘要读起来像方法总结，帮我改成贡献陈述"
   - "审稿人说读起来不像创业论文，怎么把引言改得更有 ETP 味道？"
-examples_ar:
-  - "استخدم أسلوب كتابة ETP لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب كتابة ETP على مشروعي الحالي"
 ---
 
 # Writing Style (etp-writing-style)

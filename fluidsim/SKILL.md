@@ -1,6 +1,5 @@
 ---
 name: fluidsim
-name_ar: "محاكاة السوائل بـ FluidSim"
 description: >-
   Plans, configures, inspects, restarts, and analyzes bounded FluidSim
   computational-fluid-dynamics simulations with explicit numerical-validity and
@@ -12,22 +11,17 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - fluidsim
 examples:
   - Use fluidsim for this task
   - Help me apply fluidsim to my current project
 name_zh: "FluidSim 计算流体仿真"
-description_ar: "يخطط ويُعدّ ويفحص ويعيد تشغيل ويحلل محاكيات FluidSim لديناميكيات الموائع الحاسوبية المحدودة، مع فحوص صريحة للصلاحية العددية وسلامة HPC. يُستخدم لاختيار حلّال FluidSim، ومراجعة المعلمات، وإعداد FFT/MPI، وتشخيص المخرجات، أو توافق إعادة التشغيل."
 description_zh: >-
   规划、配置、检查和重启 FluidSim 计算流体力学仿真，覆盖求解器选择、参数审查、FFT/MPI 设置、输出诊断和重启兼容性，并显式检查数值有效性和 HPC 安全性。
 examples_zh:
   - "帮我检查这个 FluidSim 伪谱求解器的参数设置是否合理"
   - "上次仿真跑到一半中断了，看看能不能从输出文件重启"
-examples_ar:
-  - "استخدم محاكاة السوائل بـ FluidSim لهذه المهمة"
-  - "ساعدني في تطبيق محاكاة السوائل بـ FluidSim على مشروعي الحالي"
 ---
 
 # FluidSim

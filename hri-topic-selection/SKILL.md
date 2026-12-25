@@ -1,6 +1,5 @@
 ---
 name: "hri-topic-selection"
-name_ar: "اختيار موضوع HRI"
 description: >-
   Use when deciding whether a human-robot-interaction project belongs at the ACM/IEEE HRI conference versus CHI, ICRA/IROS, RO-MAN, CoRL, HAI, or the THRI/JHRI journals, and then which of HRI's five full-paper tracks (User Studies, Technical, Design, Theory and Methods, Systems) it should enter, using the robot-embodiment and human-in-the-loop tests and the HRI calendar.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - hri
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use hri topic selection for this task
   - Help me apply hri topic selection to my current project
 name_zh: "ACM/IEEE HRI 选题定位"
-description_ar: "استخدمه عند تحديد ما إذا كان مشروع تفاعل الإنسان والروبوت ينتمي إلى مؤتمر ACM/IEEE HRI مقابل CHI أو ICRA/IROS أو RO-MAN أو CoRL أو HAI أو مجلتي THRI/JHRI، ثم إلى أي من مسارات الورقة الكاملة الخمسة في HRI (دراسات المستخدمين، تقني، تصميم، نظرية ومناهج، أنظمة) ينبغي أن يدخل، باستخدام اختباري تجسيد الروبوت والإنسان في الحلقة وتقويم HRI."
 description_zh: "判断人机机器人交互项目该投 ACM/IEEE HRI、CHI、ICRA/IROS 还是 RO-MAN 等，并依据机器人具身性与人在回路测试确定该进 HRI 五个 track（如 User Studies、Technical、Design）中的哪一个，同时结合会期日历看时机。"
 examples_zh:
   - "我这个机器人社交导航的用户研究应该投 HRI 还是 CHI，选哪个 track 更稳？"
   - "帮我判断这个 HRI 项目符不符合 User Studies track 的贡献类型"
-examples_ar:
-  - "استخدم اختيار موضوع HRI لهذه المهمة"
-  - "ساعدني في تطبيق اختيار موضوع HRI على مشروعي الحالي"
 ---
 
 # HRI Topic Selection

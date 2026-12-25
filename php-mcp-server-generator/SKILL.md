@@ -1,23 +1,17 @@
 ---
 name: php-mcp-server-generator
-name_ar: "مولّد خادم PHP MCP"
 name_zh: "PHP MCP 服务器生成"
-description_ar: "ولّد مشروع خادم PHP Model Context Protocol كاملاً بأدوات وموارد ومطالبات واختبارات باستخدام SDK الرسمي لـ PHP."
 description: Generate a complete PHP Model Context Protocol server project with tools, resources, prompts, and tests using the official PHP SDK
 description_zh: "用官方 PHP SDK 生成完整的 PHP MCP 服务器项目：工具、资源、提示词与测试。要新建 PHP 版 MCP 服务器时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 examples:
   - "Generate a PHP MCP server project"
   - "Add tools and tests to the scaffold"
 examples_zh:
   - "生成一个 PHP 版 MCP 服务器项目"
   - "给脚手架补上工具和测试"
-examples_ar:
-  - "ولّد مشروع خادم PHP MCP"
-  - "أضف أدوات واختبارات إلى الهيكل"
 author: GitHub
 version: 1.0.0
 tags:

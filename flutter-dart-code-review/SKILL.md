@@ -1,23 +1,17 @@
 ---
 name: flutter-dart-code-review
-name_ar: "مراجعة كود Flutter وDart"
 name_zh: "Flutter 代码评审"
-description_ar: "قائمة مراجعة كود Flutter/Dart مستقلة عن المكتبات، تغطي أفضل ممارسات الأدوات والحاجيات وأنماط إدارة الحالة (BLoC، Riverpod، Provider، GetX، MobX، Signals) وتعبيرات Dart والأداء وإمكانية الوصول والأمان والهندسة النظيفة."
 description: ウィジェットのベストプラクティス、状態管理パターン（BLoC、Riverpod、Provider、GetX、MobX、Signals）、Dartのイディオム、パフォーマンス、アクセシビリティ、セキュリティ、クリーンアーキテクチャをカバーするライブラリに依存しないFlutter/Dartのコードレビューチェックリスト。
 description_zh: "库无关的 Flutter/Dart 代码评审清单：Widget 最佳实践、状态管理（BLoC、Riverpod、GetX 等）、Dart 惯用法、性能、无障碍、安全与整洁架构。评审 Flutter 应用时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Review this Flutter screen before merge"
   - "Check state management in our app"
 examples_zh:
   - "合并前评审一下这个 Flutter 页面"
   - "检查一下我们的状态管理写法"
-examples_ar:
-  - "راجع شاشة Flutter هذه قبل الدمج"
-  - "افحص إدارة الحالة في تطبيقنا"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

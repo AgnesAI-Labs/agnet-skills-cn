@@ -1,6 +1,5 @@
 ---
 name: "performing-threat-landscape-assessment-for-sector"
-name_ar: "تقييم مشهد التهديدات للقطاع"
 description: >-
   Conducts a sector-specific threat landscape assessment (financial, healthcare, energy, government, etc.) by profiling targeting threat actors, mapping attack vectors and MITRE ATT&CK TTPs with the attackcti/pandas Python stack, and analyzing exploited CVEs and incident trends from ISAC and vendor reports. Use when producing CTI for risk management or board-level reporting on an industry's threat exposure.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - threat
   - landscape
@@ -19,14 +17,10 @@ examples:
   - Use performing threat landscape assessment for sector for this task
   - Help me apply performing threat landscape assessment for sector to my current project
 name_zh: "行业威胁态势评估"
-description_ar: "يجري تقييمًا لمشهد التهديدات الخاص بقطاع (مالي، صحي، طاقة، حكومي، إلخ) بتوصيف فاعلي التهديد المستهدفين، ورسم متجهات الهجوم وTTPs الخاصة بـ MITRE ATT&CK باستخدام حزمة attackcti/pandas في Python، وتحليل CVEs المستغَلة واتجاهات الحوادث من تقارير ISAC والموردين. استخدمه عند إنتاج CTI لإدارة المخاطر أو التقارير على مستوى مجلس الإدارة حول تعرّض قطاع للتهديدات."
 description_zh: "面向金融、医疗、能源、政府等特定行业，梳理针对该行业的威胁组织、攻击向量与 ATT&CK TTP，用 attackcti 和 pandas 分析被利用的 CVE 与事件趋势，产出供风险管理和董事会汇报使用的 CTI 报告。"
 examples_zh:
   - "给医疗行业出一份威胁态势评估，说明主要威胁组织和常用攻击手法"
   - "结合 ISAC 报告和 ATT&CK 数据，分析我们金融行业近两年被利用最多的 CVE"
-examples_ar:
-  - "استخدم تقييم مشهد التهديدات للقطاع لهذه المهمة"
-  - "ساعدني في تطبيق تقييم مشهد التهديدات للقطاع على مشروعي الحالي"
 ---
 # Performing Threat Landscape Assessment for Sector
 

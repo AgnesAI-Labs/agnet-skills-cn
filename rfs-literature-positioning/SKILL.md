@@ -1,6 +1,5 @@
 ---
 name: "rfs-literature-positioning"
-name_ar: "تحديد موقع الأدبيات لـ RFS"
 description: >-
   Use when the related-work framing is the bottleneck for a The Review of Financial Studies (RFS) manuscript — defining the precise delta against JF/JFE/RFS and prior literature. Builds positioning, not the empirical design or the topic itself.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - rfs
   - literature
@@ -18,14 +16,10 @@ examples:
   - Use rfs literature positioning for this task
   - Help me apply rfs literature positioning to my current project
 name_zh: "《The Review of Financial Studies》文献定位"
-description_ar: "استخدمه عندما يكون تأطير الأعمال ذات الصلة عنق الزجاجة في مخطوطة لمجلة The Review of Financial Studies (RFS) — تحديد الفارق الدقيق مقابل JF/JFE/RFS والأدبيات السابقة. يبني الموقع، ولا التصميم التجريبي ولا الموضوع نفسه."
 description_zh: "锤炼《The Review of Financial Studies》（RFS）稿件的文献定位：精确界定相对 JF、JFE、RFS 既有研究的增量，把相关工作从罗列变成能凸显贡献的对比陈述。"
 examples_zh:
   - "帮我重写 RFS 稿件的相关工作，说清楚和最近 JF/JFE 论文的区别"
   - "审稿人说我和某篇 RFS 论文太像，帮我重新做文献定位"
-examples_ar:
-  - "استخدم تحديد موقع الأدبيات لـ RFS لهذه المهمة"
-  - "ساعدني في تطبيق تحديد موقع الأدبيات لـ RFS على مشروعي الحالي"
 ---
 
 # Literature Positioning (rfs-literature-positioning)

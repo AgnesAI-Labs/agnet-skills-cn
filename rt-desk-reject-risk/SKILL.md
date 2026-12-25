@@ -1,6 +1,5 @@
 ---
 name: "rt-desk-reject-risk"
-name_ar: "تحليل مخاطر الرفض المكتبي"
 description: >-
   Use before submitting to score a manuscript against a specific venue's own desk-reject triggers and return a ranked, fixable risk report. Venue-conditional — it reads the target's documented triggers rather than applying generic advice. Run it after rt-submission-readiness clears the mechanical bar and before the paper is uploaded.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - rt
   - desk
@@ -19,14 +17,10 @@ examples:
   - Use rt desk reject risk for this task
   - Help me apply rt desk reject risk to my current project
 name_zh: "投稿桌拒风险评估"
-description_ar: "يُستخدم قبل التقديم لتقييم المخطوطة مقابل محفزات الرفض المكتبي الخاصة بمكان نشر معين وإرجاع تقرير مخاطر مرتب وقابل للإصلاح. مشروط بالمكان — يقرأ المحفزات الموثقة للهدف بدلاً من تطبيق نصائح عامة. شغّله بعد أن يجتاز rt-submission-readiness الحد الميكانيكي وقبل رفع الورقة."
 description_zh: "投稿前对照目标期刊自己的桌拒触发条件给稿件打分，输出按风险排序且可修复的报告，而不是套用通用建议；应在投稿准备度检查通过机械门槛后、正式上传前运行。"
 examples_zh:
   - "帮我按目标期刊的桌拒规则给这篇稿子打分，看哪些风险最该先改"
   - "投出去之前帮我评估这篇论文被编辑直接拒稿的概率和原因"
-examples_ar:
-  - "استخدم تحليل مخاطر الرفض المكتبي لهذه المهمة"
-  - "ساعدني في تطبيق تحليل مخاطر الرفض المكتبي على مشروعي الحالي"
 ---
 
 # Desk-Reject Risk (rt-desk-reject-risk)

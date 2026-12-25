@@ -1,6 +1,5 @@
 ---
 name: "jwe-heterogeneity"
-name_ar: "تحليل عدم التجانس في مجلة الاقتصاد العالمي"
 description: >-
   Use when a 《世界经济》 (The Journal of World Economy) manuscript's heterogeneity is thin (e.g. only east/central/west) — slicing instead by internationally-meaningful margins: exposure intensity, firm trade type, destination / partner country, and trade margins. Use after the main effect and channel are established.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jwe
   - heterogeneity
@@ -17,14 +15,10 @@ examples:
   - Use jwe heterogeneity for this task
   - Help me apply jwe heterogeneity to my current project
 name_zh: "《世界经济》异质性分析"
-description_ar: "استخدمها عندما يكون تحليل عدم التجانس في مخطوطة لمجلة الاقتصاد العالمي (《世界经济》) ضعيفًا (مثل التقسيم إلى الشرق/الوسط/الغرب فقط) — فبدلًا من ذلك قسّم وفق أبعاد ذات معنى دولي: كثافة التعرض، ونوع تداول الشركة، والوجهة / البلد الشريك، وهوامش التجارة. استخدمها بعد إثبات الأثر الرئيسي والقناة."
 description_zh: "改善《世界经济》稿件的异质性分析，不再只切东中西部或国企民企，而是按暴露强度、贸易类型、目的国或伙伴国、贸易边际等国际经济学有意义的维度切分。主效应和渠道确立后使用。"
 examples_zh:
   - "我的异质性只切了东中西，帮我改按进口渗透和贸易类型切分"
   - "审稿人问效应在不同贸易边际是否一致，帮我设计扩展与集约边际检验"
-examples_ar:
-  - "استخدم تحليل عدم التجانس في مجلة الاقتصاد العالمي لهذه المهمة"
-  - "ساعدني في تطبيق تحليل عدم التجانس في مجلة الاقتصاد العالمي على مشروعي الحالي"
 ---
 
 # 异质性分析（jwe-heterogeneity）

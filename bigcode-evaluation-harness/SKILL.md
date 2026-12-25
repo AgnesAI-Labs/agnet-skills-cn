@@ -1,6 +1,5 @@
 ---
 name: evaluating-code-models
-name_ar: "تقييم نماذج الكود"
 description: >-
   Evaluates code generation models across HumanEval, MBPP, MultiPL-E, and 15+
   benchmarks with pass@k metrics. Use when benchmarking code models, comparing
@@ -13,7 +12,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - evaluation
   - code generation
@@ -25,15 +23,11 @@ examples:
   - Use evaluating code models for this task
   - Help me apply evaluating code models to my current project
 name_zh: "代码模型基准评测"
-description_ar: "تقييم نماذج توليد الكود عبر HumanEval وMBPP وMultiPL-E وأكثر من 15 معيارًا باستخدام مقاييس pass@k. تُستخدم لقياس نماذج الكود، ومقارنة قدرات البرمجة، واختبار دعم اللغات المتعددة، أو قياس جودة توليد الكود. المعيار الصناعي من BigCode Project المستخدم في لوحات صدارة HuggingFace."
 description_zh: >-
   基于 BigCode Evaluation Harness 在 HumanEval、MBPP、MultiPL-E 等 15 个以上基准上评测代码生成模型，计算 pass@k 指标，支持多语言对比。
 examples_zh:
   - "用 HumanEval 和 MBPP 评测我微调的代码模型，输出 pass@1 和 pass@10"
   - "对比两个模型在 MultiPL-E 多语言基准上的表现"
-examples_ar:
-  - "استخدم تقييم نماذج الكود لهذه المهمة"
-  - "ساعدني في تطبيق تقييم نماذج الكود على مشروعي الحالي"
 ---
 
 # BigCode Evaluation Harness - Code Model Benchmarking

@@ -1,6 +1,5 @@
 ---
 name: zeabur
-name_ar: "النشر السحابي على Zeabur"
 description: >-
   Zeabur is a cloud deployment platform that detects the framework of a project,
   builds it with its own zbpack builder and runs it as a managed service, with
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - paas
   - deployment
@@ -25,15 +23,11 @@ examples:
   - Use zeabur for this task
   - Help me apply zeabur to my current project
 name_zh: "Zeabur 云部署"
-description_ar: "Zeabur منصة نشر سحابية تكتشف إطار عمل المشروع، وتبنيه بمنشئها الخاص zbpack وتشغّله كخدمة مُدارة، مع قواعد بيانات بنقرة واحدة وتطبيقات من سوق القوالب. يُستخدم عند نشر تطبيق Next.js أو Node.js أو Python أو Go أو Docker على Zeabur، أو برمجة عمليات النشر عبر `zeabur` CLI، أو تعيين متغيرات الخدمة أو النطاقات المخصصة، أو استدعاء Zeabur GraphQL API."
 description_zh: >-
   Zeabur 是云部署平台，可自动识别项目框架，通过 zbpack 构建镜像并以托管服务运行，提供一键数据库和模板市场应用。支持用 zeabur CLI 或 GraphQL API 部署 Next.js、Node.js、Python、Go、Docker 应用并管理变量与域名。
 examples_zh:
   - "用 zeabur CLI 把我本地的 Next.js 应用部署上线，并配置自定义域名"
   - "帮我在 Zeabur 的 pnpm monorepo 里只部署其中一个服务并设置环境变量"
-examples_ar:
-  - "استخدم النشر السحابي على Zeabur لهذه المهمة"
-  - "ساعدني في تطبيق النشر السحابي على Zeabur على مشروعي الحالي"
 ---
 
 # Zeabur

@@ -1,6 +1,5 @@
 ---
 name: graphrag
-name_ar: "GraphRAG"
 description: >-
   GraphRAG is Microsoft's pipeline that turns a folder of text into a knowledge
   graph with community summaries, then answers questions over it. Use it for
@@ -15,7 +14,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - graphrag
   - knowledge-graph
@@ -26,15 +24,11 @@ examples:
   - Use graphrag for this task
   - Help me apply graphrag to my current project
 name_zh: "GraphRAG 知识图谱问答"
-description_ar: "GraphRAG خط أنابيب من Microsoft يحوّل مجلدًا من النصوص إلى رسم معرفي بملخصات مجتمعية، ثم يجيب عن الأسئلة فوقه. استخدمه للأسئلة الشاملة للمجموعة التي يفوتها RAG المتجهي العادي، مثل «ما الموضوعات الرئيسية في هذه المستندات الـ 500». عبارات التشغيل - «graphrag index» و«graphrag query» و«global search vs local search» و«build a knowledge graph from documents with an LLM» و«Microsoft GraphRAG» و«prompt tuning for GraphRAG»."
 description_zh: >-
   Microsoft GraphRAG 的流水线，用大语言模型从文本中抽取实体关系、构建分层社区摘要并回答全语料库层面的问题，弥补普通向量 RAG 的不足。
 examples_zh:
   - "用 graphrag 索引这 500 篇文档，总结一下全库的主要主题。"
   - "对比 GraphRAG 的全局搜索和向量检索基线在回答质量上的差别。"
-examples_ar:
-  - "استخدم GraphRAG لهذه المهمة"
-  - "ساعدني في تطبيق GraphRAG على مشروعي الحالي"
 ---
 
 # GraphRAG — knowledge-graph RAG for whole-corpus questions

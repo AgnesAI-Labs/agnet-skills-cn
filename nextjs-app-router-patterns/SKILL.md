@@ -1,6 +1,5 @@
 ---
 name: nextjs-app-router-patterns
-name_ar: "أنماط Next.js App Router"
 description: >-
   Master Next.js 14+ App Router with Server Components, streaming, parallel
   routes, and advanced data fetching. Use when building Next.js applications,
@@ -11,7 +10,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - nextjs
   - app
@@ -21,15 +19,11 @@ examples:
   - Use nextjs app router patterns for this task
   - Help me apply nextjs app router patterns to my current project
 name_zh: "Next.js App Router 模式"
-description_ar: "أتقن Next.js 14+ App Router مع Server Components والبث والمسارات المتوازية وجلب البيانات المتقدم. استخدمه عند بناء تطبيقات Next.js، أو تنفيذ SSR/SSG، أو تحسين React Server Components."
 description_zh: >-
   讲解 Next.js 14+ App Router 的核心模式，包括服务端组件、流式渲染、并行与拦截路由、数据获取与缓存，以及从 Pages Router 迁移和 Server Actions 实践。
 examples_zh:
   - "用 App Router 的并行路由和流式加载做一个仪表板页面"
   - "把现有的 Pages Router 项目迁移到 App Router，服务端组件该怎么拆分？"
-examples_ar:
-  - "استخدم أنماط Next.js App Router لهذه المهمة"
-  - "ساعدني في تطبيق أنماط Next.js App Router على مشروعي الحالي"
 ---
 
 # Next.js App Router Patterns

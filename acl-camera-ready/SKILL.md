@@ -1,6 +1,5 @@
 ---
 name: "acl-camera-ready"
-name_ar: "النسخة النهائية ACL"
 description: >-
   Use when preparing an accepted ACL main-conference or Findings paper for camera-ready, covering the extra content page, de-anonymization and acknowledgements, AI-assistance disclosure, keeping the Limitations section, ACL Anthology metadata and CC BY 4.0 publication, meta-review-driven edits, and presentation-mode logistics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - acl
   - camera
@@ -18,14 +16,10 @@ examples:
   - Use acl camera ready for this task
   - Help me apply acl camera ready to my current project
 name_zh: "ACL 最终版准备"
-description_ar: "يُستخدم عند إعداد ورقة ACL المقبولة في المؤتمر الرئيسي أو Findings للنسخة النهائية، ويغطي صفحة المحتوى الإضافية، وإزالة إخفاء الهوية والشكر والتقدير، والإفصاح عن مساعدة الذكاء الاصطناعي، والإبقاء على قسم القيود (Limitations)، وبيانات ACL Anthology والنشر بموجب CC BY 4.0، والتعديلات المدفوعة بالمراجعة الشاملة، ولوجستيات نمط العرض."
 description_zh: "为录用的 ACL 主会或 Findings 论文准备最终版：善用额外内容页、去除匿名并补致谢、按政策披露 AI 辅助写作、保留 Limitations、补齐 ACL Anthology 元数据并接受 CC BY 4.0 开放出版，并落实 meta-review 修改与报告安排。"
 examples_zh:
   - "ACL 论文录用了，帮我检查 camera-ready 的匿名、AI 使用披露和 Limitations"
   - "ACL Anthology 元数据怎么填，最终的额外内容页能放哪些内容？"
-examples_ar:
-  - "استخدم النسخة النهائية ACL لهذه المهمة"
-  - "ساعدني في تطبيق النسخة النهائية ACL على مشروعي الحالي"
 ---
 
 # ACL Camera Ready

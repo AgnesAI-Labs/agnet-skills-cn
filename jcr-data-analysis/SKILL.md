@@ -1,6 +1,5 @@
 ---
 name: "jcr-data-analysis"
-name_ar: "تحليل البيانات — JCR"
 description: >-
   Use when running and reporting the evidence for a Journal of Consumer Research (JCR) manuscript — process evidence (mediation/moderation) for behavioral experiments, or trustworthy interpretation for Consumer Culture Theory (CCT) work — plus robustness and the transparency reporting JCR requires. Executes and reports; it does not design the studies (jcr-methods).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jcr
   - data
@@ -18,14 +16,10 @@ examples:
   - Use jcr data analysis for this task
   - Help me apply jcr data analysis to my current project
 name_zh: "《Journal of Consumer Research》数据分析"
-description_ar: "استخدمها عند إجراء وتقرير الأدلة لمخطوطة Journal of Consumer Research (JCR) — أدلة العملية (الوساطة/التعديل) في التجارب السلوكية، أو التفسير الموثوق لأعمال نظرية ثقافة المستهلك (CCT) — إضافة إلى المتانة وتقرير الشفافية الذي يتطلبه JCR. تنفّذ وتقرّر؛ ولا تصمم الدراسات (jcr-methods)."
 description_zh: "运行并报告 Journal of Consumer Research 稿件的证据：行为实验的中介与调节等过程证据、消费文化理论（CCT）研究的可信度解释，以及该刊要求的稳健性和透明度报告。"
 examples_zh:
   - "帮我把这三组 JCR 实验的中介、调节和有调节的中介按 Journal of Consumer Research 的透明度要求报告出来"
   - "我这篇 CCT 田野研究被问证据可信度，按 JCR 标准该怎么组织解释和材料？"
-examples_ar:
-  - "استخدم تحليل البيانات — JCR لهذه المهمة"
-  - "ساعدني في تطبيق تحليل البيانات — JCR على مشروعي الحالي"
 ---
 
 # Data Analysis & Evidence (jcr-data-analysis)

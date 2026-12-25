@@ -1,6 +1,5 @@
 ---
 name: nitropack
-name_ar: "Nitro (nitropack)"
 description: >-
   Builds portable server applications with Nitro (nitropack), the server engine
   behind Nuxt, Analog and SolidStart: file-based routes, middleware, a storage
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - nitro
   - server
@@ -25,15 +23,11 @@ examples:
   - Use nitropack for this task
   - Help me apply nitropack to my current project
 name_zh: "Nitropack 应用构建"
-description_ar: "يبني تطبيقات خادم محمولة بـ Nitro (nitropack)، محرك الخادم خلف Nuxt وAnalog وSolidStart: مسارات قائمة على الملفات، وبرمجيات وسيطة، وطبقة تخزين، وتخزين استجابات مؤقت، ومهام مجدولة، وبناء واحد يستهدف Node.js وBun وDeno وCloudflare وVercel وNetlify وAWS. استخدمه عندما يطلب المستخدم إنشاء خادم Nitro، أو إضافة مسارات API أو مهام، أو تهيئة التخزين، أو اختيار إعداد نشر مسبق، أو الانتقال من Nitro 2 إلى Nitro 3."
 description_zh: >-
   用 Nitro（npm 包 nitropack）构建可移植的服务端应用，提供文件路由、中间件、存储层、响应缓存、定时任务，一次构建可部署到 Node.js、Bun、Deno、Cloudflare、Vercel、Netlify 和 AWS，并覆盖 Nitro 2 到 3 的迁移。
 examples_zh:
   - "用 nitropack 创建一个带键值存储 API 的服务并部署到 Node.js"
   - "给 Nitro 项目加一个每天夜里预计算慢报表的定时任务"
-examples_ar:
-  - "استخدم Nitro (nitropack) لهذه المهمة"
-  - "ساعدني في تطبيق Nitro (nitropack) على مشروعي الحالي"
 ---
 
 # Nitro — Universal Server Engine

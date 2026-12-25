@@ -1,23 +1,17 @@
 ---
 name: telegram-e2e-userbot
-name_ar: "اختبار Telegram للعملاء"
 name_zh: "Telegram 用户级验证"
-description_ar: "أثبت سلوك OpenClaw الظاهر للمستخدم على Telegram على خادم اختبار Telegram باستخدام بيانات اعتماد فريق مستأجرة بـ Convex؛ قُد أدوار مستخدم حقيقي وسجّل الرسائل والتعديلات والحذف والتفاعلات والكتابة والمحتوى الغني."
 description: "Prove user-visible OpenClaw Telegram behavior on Telegram's Test Server with Convex-leased team credentials; drive real-user turns and record messages, edits, deletions, reactions, typing, or rich content."
 description_zh: "用 Convex 租借的团队凭据在 Telegram 测试服务器上以专属用户身份证明 OpenClaw 的可见行为：驱动真实用户轮次并记录消息、编辑、删除、表情与输入状态；TDLib 能观察到第二机器人看不到的变更。验证 Telegram 真实行为时使用。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 examples:
   - "Prove the edit and delete behavior on Telegram"
   - "Record the typing indicator during our flow"
 examples_zh:
   - "验证 Telegram 上的编辑和撤回行为"
   - "记录流程中的输入状态提示"
-examples_ar:
-  - "أثبت سلوك التعديل والحذف على Telegram"
-  - "سجّل مؤشر الكتابة أثناء تدفقنا"
 author: OpenClaw
 version: 1.0.0
 tags:

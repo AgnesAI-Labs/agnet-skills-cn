@@ -1,23 +1,17 @@
 ---
 name: gtm-enterprise-onboarding
-name_ar: "تهيئة عملاء المؤسسات"
 name_zh: "企业客户上线"
-description_ar: "إطار من أربع مراحل لتهيئة عملاء المؤسسات من العقد إلى تحقيق القيمة. استخدمه عند تنفيذ عملاء مؤسسات جدد، أو منع التسرب أثناء التهيئة، أو حل جرف التبني الذي يقتل الصفقات بعد التشغيل. يتضمن نمط التجاهل في الأسبوع الرابع."
 description: Four-phase framework for onboarding enterprise customers from contract to value realization. Use when implementing new enterprise customers, preventing churn during onboarding, or solving the adoption cliff that kills deals post-go-live. Includes the Week 4 ghosting pattern.
 description_zh: "企业客户从签约到价值实现的四阶段上线框架：防止上线期间流失、解决上线后第 12 周的采用断崖（含 Week 4 失联模式）。实施新企业客户时使用。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 examples:
   - "Onboard this enterprise customer properly"
   - "Adoption is cliffing at week 12, help"
 examples_zh:
   - "把这家企业客户规范地上线"
   - "第 12 周采用率断崖了，怎么办"
-examples_ar:
-  - "هيّئ عميل المؤسسة هذا بشكل صحيح"
-  - "التبني ينهار في الأسبوع 12، ساعدني"
 author: "Smit Patel (https://linkedin.com/in/smitkpatel)"
 version: 1.0.0
 tags:

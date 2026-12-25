@@ -1,20 +1,15 @@
 ---
 name: b2b-acquisition-data-analysis
 name_zh: "B2B获客数据分析"
-name_ar: "تحليل بيانات استقطاب عملاء الشركات"
 description: "Analyze B2B acquisition across channels using real outreach, lead, meeting, opportunity, sales and cost data. Deduplicate at the right level, compare channel funnels and costs, and identify bottlenecks and follow-up experiments."
 description_zh: "基于真实获客与销售记录分析 B2B 全渠道获客漏斗、去重转化与获客成本，覆盖网站/广告/内容入站、主动邮件/电话/社媒外联、展会活动、转介绍、渠道合作及混合路径。支持触达/联系人/账户/批次/商机五层粒度去重、外联与入站分渠道口径、CPL/CP-SQL/CAC 严格区分、小样本与未成熟周期护栏、流失瓶颈定位及下一轮可验证实验设计。"
-description_ar: "حلّل استقطاب عملاء الشركات عبر القنوات باستخدام بيانات فعلية عن التواصل والعملاء المحتملين والاجتماعات والفرص والمبيعات والتكاليف. أزل التكرار، وقارن مراحل التحويل، وحدد مواطن التسرّب وتجارب التحسين."
 category: "data"
 category_name: "Data Analysis"
 category_name_zh: "数据分析"
-category_name_ar: "تحليل البيانات"
 examples:
   - "Analyze our customer acquisition data and identify where prospects drop out."
 examples_zh:
   - "帮我分析这份客户开发数据，找出转化漏斗的流失环节。"
-examples_ar:
-  - "حلّل بيانات استقطاب العملاء وحدد المراحل التي يتسرب منها العملاء المحتملون."
 license: MIT
 metadata:
   display_name_zh: "B2B获客数据分析"

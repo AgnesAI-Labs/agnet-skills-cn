@@ -1,23 +1,17 @@
 ---
 name: d365-solution-blueprint
-name_ar: "مخطط حلول Dynamics 365"
 name_zh: "D365 方案蓝图"
-description_ar: "يؤلف Solution Blueprint لـ Dynamics 365 Finance and Supply Chain Management من الصفر عبر مقابلة معمارية منظمة قسماً بقسم، تحدد النطاق ونموذج التشغيل المستهدف ومعمارية التطبيق والبيانات ومشهد التكامل واستراتيجية الترحيل ونموذج الأمان وALM والاختبار والنشر ونهج الدعم، مع سجل قرارات يلتقط المبررات والبدائل المرفوضة. استخدمه عندما يريد المستخدم إنشاء وثائق معمارية تنفيذ D365، أو بدء تنفيذ D365، أو تصميم المعمارية، أو تجهيز Solution Blueprint، أو تحديد القرارات المعمارية التي يجب أن يتخذها البرنامج. لا تستخدمه للنقد التصميمي للتصميم القائم؛ فتلك مهمة مراجعة لا تأليف مخطط."
 description: Authors a Dynamics 365 Finance and Supply Chain Management Solution Blueprint from scratch through a structured, section-by-section architect interview, establishing scope, target operating model, application and data architecture, integration landscape, migration strategy, security model, ALM, testing, deployment, and support approach, with a decision log capturing rationale and rejected alternatives. Use when the user wants to create D365 implementation architecture documentation, start a D365 implementation, design the architecture, prepare a Solution Blueprint, or identify the architectural decisions the programme must make. Do not use for critique of an existing design; that is a review task rather than blueprint authoring.
 description_zh: "通过结构化的分节架构访谈，从零撰写 Dynamics 365 F&SCM 方案蓝图：范围、目标运营模式、应用与数据架构、集成、迁移、安全、ALM、测试与部署，并记录决策日志。启动 D365 实施或准备方案蓝图时使用；评审既有设计不适用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 examples:
   - "Run the D365 blueprint workshop"
   - "Start our Solution Blueprint from scratch"
 examples_zh:
   - "主持 D365 方案蓝图工作坊"
   - "从零开始做我们的方案蓝图"
-examples_ar:
-  - "شغّل ورشة مخطط D365"
-  - "ابدأ Solution Blueprint من الصفر"
 author: GitHub
 version: 1.0.0
 tags:

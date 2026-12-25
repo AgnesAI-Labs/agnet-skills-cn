@@ -1,6 +1,5 @@
 ---
 name: "eacl-supplementary"
-name_ar: "ملحق EACL"
 description: >-
   Use when organizing an EACL paper's body, mandatory Limitations section, appendices, and anonymized supplementary archive so that no decision-critical content hides where ACL Rolling Review reviewers are not obliged to read, and so the content-page budget carries the whole argument on its own.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - eacl
   - supplementary
@@ -17,14 +15,10 @@ examples:
   - Use eacl supplementary for this task
   - Help me apply eacl supplementary to my current project
 name_zh: "EACL 补充材料"
-description_ar: "استخدمها عند تنظيم متن ورقة EACL وقسم Limitations الإلزامي والملاحق والأرشيف التكميلي مجهول الهوية بحيث لا يختبئ أي محتوى حاسم للقرار حيث لا يُلزم مراجعو ACL Rolling Review بقراءته، وبحيث تحمل ميزانية صفحات المحتوى الحجة كاملة بنفسها."
 description_zh: "规划 EACL 论文正文、必填 Limitations、附录和匿名补充压缩包的放置：确保决定录用的关键内容都在评审有义务阅读的正文页内，并用 8 页或 4 页正文预算撑起完整论证。"
 examples_zh:
   - "帮我把这篇 EACL 论文的内容分配到正文、Limitations 和附录，别把关键证据藏在审稿人不一定看的附录里"
   - "我的实验细节太多，按 EACL 的补充材料规则哪些该留正文、哪些能放进匿名附录？"
-examples_ar:
-  - "استخدم ملحق EACL لهذه المهمة"
-  - "ساعدني في تطبيق ملحق EACL على مشروعي الحالي"
 ---
 
 # EACL Supplementary Material

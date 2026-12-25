@@ -1,6 +1,5 @@
 ---
 name: "hardening-docker-containers-for-production"
-name_ar: "تقوية حاويات Docker"
 description: >-
   Hardens Dockerfiles, images, and per-container runtime settings against the CIS Docker Benchmark v1.8.0: non-root users, dropped capabilities, read-only root filesystem, seccomp and AppArmor profiles, and minimal multi-stage builds, validated with docker-bench-security, Hadolint, and Dockle. Use when preparing a container or Dockerfile for production, or auditing images and runtime flags against CIS Docker controls. Keywords: Dockerfile, USER, --cap-drop, read-only rootfs, seccomp, AppArmor, multi-stage, Hadolint, Dockle. Do not use for the Docker daemon's own configuration - use hardening-docker-daemon-configuration.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - docker
   - containers
@@ -18,14 +16,10 @@ examples:
   - Use hardening docker containers for production for this task
   - Help me apply hardening docker containers for production to my current project
 name_zh: "Docker 容器生产环境加固"
-description_ar: "يقوّي ملفات Dockerfiles والصور وإعدادات التشغيل لكل حاوية وفق CIS Docker Benchmark v1.8.0: مستخدمون غير جذريين، وإسقاط القدرات، ونظام ملفات جذر للقراءة فقط، وملفات تعريف seccomp وAppArmor، وبناءات متعددة المراحل بأقل حجم، مع التحقق عبر docker-bench-security وHadolint وDockle. استخدمه عند تجهيز حاوية أو Dockerfile للإنتاج، أو تدقيق الصور وأعلام التشغيل وفق عناصر تحكم CIS Docker. كلمات مفتاحية: Dockerfile، USER، --cap-drop، read-only rootfs، seccomp، AppArmor، multi-stage، Hadolint، Dockle. لا تستخدمه لإعداد خادم Docker نفسه - استخدم hardening-docker-daemon-configuration."
 description_zh: "依据 CIS Docker Benchmark v1.8.0 加固 Dockerfile、镜像和容器运行时配置，包括非 root 用户、能力裁剪、只读根文件系统、seccomp 与 AppArmor、多阶段最小镜像，并用 docker-bench-security、Hadolint、Dockle 验证。"
 examples_zh:
   - "按 CIS 规范审查这个 Dockerfile，补上 USER、--cap-drop 和只读根文件系统"
   - "用 Hadolint 和 Dockle 对生产镜像做检查，并跑 docker-bench-security 评估宿主机"
-examples_ar:
-  - "استخدم تقوية حاويات Docker لهذه المهمة"
-  - "ساعدني في تطبيق تقوية حاويات Docker على مشروعي الحالي"
 ---
 # Hardening Docker Containers for Production
 

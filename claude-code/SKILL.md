@@ -1,6 +1,5 @@
 ---
 name: claude-code
-name_ar: "Claude Code"
 description: >-
   Claude Code is Anthropic's AI coding agent for the terminal, IDEs, desktop and
   web: it reads a codebase, edits files, runs commands and tests, and iterates.
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - ai-coding
   - cli
@@ -24,15 +22,11 @@ examples:
   - Use claude code for this task
   - Help me apply claude code to my current project
 name_zh: "Claude Code 配置与使用"
-description_ar: "Claude Code وكيل البرمجة بالذكاء الاصطناعي من Anthropic للطرفية وبيئات التطوير وسطح المكتب والويب: يقرأ قاعدة كود ويعدّل الملفات ويشغّل الأوامر والاختبارات ويتكرر. تُستخدم عندما يطلب المستخدم تثبيت Claude Code أو إعداده، أو كتابة CLAUDE.md أو قواعد، أو تعيين صلاحيات، أو إضافة خوادم MCP، أو إنشاء خطافات، أو تشغيل claude -p في السكربتات وCI."
 description_zh: >-
   Anthropic 的终端与 IDE AI 编程代理，能读代码库、改文件、跑命令和测试；本技能讲解安装、CLAUDE.md 规则、权限控制、MCP 服务器、hooks 以及脚本和 CI 中的非交互用法。
 examples_zh:
   - "帮我安装 Claude Code 并生成项目的 CLAUDE.md"
   - "在 CI 里用 claude -p 跑自动化代码检查，顺便配好权限"
-examples_ar:
-  - "استخدم Claude Code لهذه المهمة"
-  - "ساعدني في تطبيق Claude Code على مشروعي الحالي"
 ---
 
 # Claude Code — Terminal AI Coding Agent

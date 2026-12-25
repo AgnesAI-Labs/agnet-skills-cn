@@ -1,6 +1,5 @@
 ---
 name: test-framework-migration-skill
-name_ar: "ترحيل أطر اختبار الأتمتة"
 description: >-
   Migrates and converts test automation scripts between Selenium, Playwright,
   Puppeteer, and Cypress. Use when the user asks to migrate, convert, or port
@@ -16,7 +15,6 @@ license: MIT
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 tags:
   - test
   - framework
@@ -26,15 +24,11 @@ examples:
   - Use test framework migration skill for this task
   - Help me apply test framework migration skill to my current project
 name_zh: "测试框架迁移"
-description_ar: "ينقل ويحوّل سكربتات أتمتة الاختبار بين Selenium وPlaywright وPuppeteer وCypress. يُستخدم عندما يطلب المستخدم ترحيل الاختبارات أو تحويلها أو نقلها من إطار عمل إلى آخر، أو إعادة كتابة الاختبارات في إطار مختلف، أو الانتقال من Selenium إلى Playwright أو من Playwright إلى Selenium أو من Puppeteer إلى Playwright أو من Cypress إلى Playwright أو العكس. يُفعَّل عند: «ترحيل»، «تحويل»، «نقل»، «selenium to playwright»، «playwright to selenium»، «puppeteer to playwright»، «cypress to playwright»، «rewrite tests in»، «switch from [framework] to [framework]»."
 description_zh: >-
   在 Selenium、Playwright、Puppeteer 和 Cypress 之间迁移和转换自动化测试脚本，应用 API 映射、生命周期变化和模式转换，并给出验证流程。
 examples_zh:
   - "把我们用 Selenium 写的登录测试全部迁移到 Playwright"
   - "把这些 Puppeteer 脚本改写成 Cypress 测试，保持原有断言"
-examples_ar:
-  - "استخدم ترحيل أطر اختبار الأتمتة لهذه المهمة"
-  - "ساعدني في تطبيق ترحيل أطر اختبار الأتمتة على مشروعي الحالي"
 ---
 
 # Test Framework Migration Skill

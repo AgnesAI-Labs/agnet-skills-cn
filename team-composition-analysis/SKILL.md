@@ -1,6 +1,5 @@
 ---
 name: team-composition-analysis
-name_ar: "تحليل تكوين الفريق"
 description: >-
   Design optimal team structures, hiring plans, compensation strategies, and
   equity allocation for early-stage startups from pre-seed through Series A. Use
@@ -13,7 +12,6 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - team
   - composition
@@ -22,15 +20,11 @@ examples:
   - Use team composition analysis for this task
   - Help me apply team composition analysis to my current project
 name_zh: "初创团队架构规划"
-description_ar: "صمّم هياكل فرق مثالية، وخطط توظيف، واستراتيجيات تعويض، وتخصيص أسهم للشركات الناشئة المبكرة من ما قبل البذرة حتى Series A. استخدم هذه المهارة عند تخطيط عدد الموظفين، أو تحديد الأدوار التي تُوظّف تاليًا، أو وضع نطاقات تعويض أو أسهم، أو تصميم الهيكل التنظيمي، أو بناء ميزانية توظيف متوافقة مع معالم التمويل."
 description_zh: >-
   为 pre-seed 到 A 轮初创公司设计团队结构、招聘计划、薪酬策略和股权分配，依据收入里程碑与市场基准规划岗位。
 examples_zh:
   - "我们刚完成种子轮融资，帮我规划下一阶段的招聘岗位和预算"
   - "设计一份从 pre-seed 到 A 轮的股权池和薪酬区间方案"
-examples_ar:
-  - "استخدم تحليل تكوين الفريق لهذه المهمة"
-  - "ساعدني في تطبيق تحليل تكوين الفريق على مشروعي الحالي"
 ---
 
 # Team Composition Analysis

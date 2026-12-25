@@ -1,23 +1,17 @@
 ---
 name: dotnet-patterns
-name_ar: "أنماط .NET"
 name_zh: ".NET 开发模式"
-description_ar: "أنماط واصطلاحات خاصة بـ C# و.NET، وحقن التبعيات، وasync/await، وأفضل الممارسات لبناء تطبيقات .NET قوية وقابلة للصيانة."
 description: "C#と.NET言語固有のパターン、規約、依存性注入、async/await、およびロバストで保守可能な.NETアプリケーション構築のためのベストプラクティス。"
 description_zh: "C# 与 .NET 的惯用模式：语言特性、依赖注入、async/await，以及构建健壮可维护应用的约定。写新 C# 代码时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Register services with DI properly"
   - "Apply idiomatic async patterns here"
 examples_zh:
   - "按规范注册依赖注入服务"
   - "这里用惯用的异步模式写"
-examples_ar:
-  - "سجّل الخدمات بـ DI بشكل صحيح"
-  - "طبّق أنماط async الأصلية هنا"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

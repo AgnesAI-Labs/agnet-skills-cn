@@ -1,6 +1,5 @@
 ---
 name: memory-status
-name_ar: "حالة الذاكرة"
 description: >-
   Health check of agent auto-memory: line counts, topic files, capacity, stale
   entries and what to prune. Use whenever the user asks how full or healthy
@@ -11,7 +10,6 @@ license: MIT
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - memory
   - status
@@ -19,15 +17,11 @@ examples:
   - Use memory status for this task
   - Help me apply memory status to my current project
 name_zh: "记忆状态检查"
-description_ar: "فحص صحي للذاكرة التلقائية للوكيل: أعداد الأسطر، وملفات المواضيع، والسعة، والمدخلات القديمة وما يجب حذفه. استخدمه كلما سأل المستخدم عن مدى امتلاء الذاكرة أو صحتها، أو شغّل /si:memory-status."
 description_zh: >-
   检查智能体自动记忆的健康状态，报告行数占用、主题文件、容量预警和过期条目，提示需要清理的内容。
 examples_zh:
   - "看看我的自动记忆现在用了多少行，是不是快满了"
   - "检查记忆目录里有没有引用已删除文件的过期条目"
-examples_ar:
-  - "استخدم حالة الذاكرة لهذه المهمة"
-  - "ساعدني في تطبيق حالة الذاكرة على مشروعي الحالي"
 ---
 
 # /si:memory-status — Memory Health Dashboard

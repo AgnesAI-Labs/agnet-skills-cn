@@ -1,6 +1,5 @@
 ---
 name: churn-autopsy
-name_ar: "تشريح التسرّب"
 description: >-
   Post-mortem analysis when a client churns. Takes client history, engagement
   data, support tickets, usage logs, and exit feedback to produce a
@@ -12,7 +11,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - churn
   - autopsy
@@ -20,15 +18,11 @@ examples:
   - Use churn autopsy for this task
   - Help me apply churn autopsy to my current project
 name_zh: "客户流失复盘"
-description_ar: "تحليل ما بعد الحادث عندما يتسرّب عميل. يأخذ تاريخ العميل وبيانات التفاعل وتذاكر الدعم وسجلات الاستخدام وملاحظات الخروج لإنتاج تشريح شامل للتسرّب بتصنيف السبب الجذري والخط الزمني للتدهور وتدابير وقائية."
 description_zh: >-
   客户流失后结合历史记录、互动数据、工单、使用日志和退出反馈做全面复盘，归类流失根因、还原衰退时间线并给出预防措施。
 examples_zh:
   - "大客户 Acme 刚解约，帮我根据这些数据做一份流失复盘报告"
   - "分析这个客户过去半年的使用下滑轨迹，找出真正原因"
-examples_ar:
-  - "استخدم تشريح التسرّب لهذه المهمة"
-  - "ساعدني في تطبيق تشريح التسرّب على مشروعي الحالي"
 ---
 
 # Churn Autopsy

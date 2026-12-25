@@ -1,6 +1,5 @@
 ---
 name: "fast-submission"
-name_ar: "تقديم FAST"
 description: >-
   Use when auditing a USENIX FAST submission for HotCRP readiness, covering the choice between the Spring and Fall deadlines, abstract registration, the USENIX two-column template and 12-page (long) / 6-page (short) limit excluding references, double-blind anonymization, the artifact-availability story, and desk-reject triage before the AoE cutoff.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - fast
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use fast submission for this task
   - Help me apply fast submission to my current project
 name_zh: "FAST 投稿检查"
-description_ar: "استخدم عند تدقيق تقديم USENIX FAST للتحقق من جاهزيته على HotCRP، ويغطي الاختيار بين موعدي الربيع والخريف، وتسجيل الملخص، وقالب USENIX ذا العمودين وحد 12 صفحة (طويلة)/6 صفحات (قصيرة) باستثناء المراجع، وإخفاء الهوية المزدوج، وقصة توفر الدليل، وفرز الرفض المكتبي قبل موعد AoE."
 description_zh: "在 HotCRP 提交 FAST 前的核查：春秋两轮截止日期选择、摘要注册、USENIX 双栏模板与 12 页长文或 6 页短文限制（不含参考文献）、双盲匿名、产物可用性说明和 AoE 截止前的初筛风险排查。"
 examples_zh:
   - "明天交 FAST，帮我检查 12 页限制和双盲是否达标"
   - "FAST 春季和秋季两轮截稿，我该选哪个？"
-examples_ar:
-  - "استخدم تقديم FAST لهذه المهمة"
-  - "ساعدني في تطبيق تقديم FAST على مشروعي الحالي"
 ---
 
 # FAST Submission

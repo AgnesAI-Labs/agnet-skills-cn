@@ -1,6 +1,5 @@
 ---
 name: "restat-writing-style"
-name_ar: "أسلوب الكتابة (REStat)"
 description: >-
   Use when revising the prose of a The Review of Economics and Statistics (REStat) manuscript — especially the abstract and introduction — so the applied question and the estimate land immediately in REStat house style. Polishes framing and prose; it does not change results or identification.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - restat
   - style
@@ -17,14 +15,10 @@ examples:
   - Use restat writing style for this task
   - Help me apply restat writing style to my current project
 name_zh: "《The Review of Economics and Statistics》写作规范"
-description_ar: "يُستخدم عند مراجعة نص مخطوطة في The Review of Economics and Statistics (REStat) — خصوصًا الملخص والمقدمة — بحيث يصل السؤال التطبيقي والتقدير فورًا بأسلوب REStat. يصقل التأطير والنص؛ لا يغيّر النتائج أو التعريف."
 description_zh: "润色《The Review of Economics and Statistics》（REStat）稿件的文字，尤其是摘要和引言：让应用问题、研究设计和带单位与标准误的核心估计在第一页就清楚呈现，摘要控制在 100 词以内，行文保持平实的定量经济学风格。只改表达，不动结果或识别。"
 examples_zh:
   - "帮我重写 REStat 摘要到 100 词以内，并在第一段亮出问题和核心估计"
   - "我的 REStat 引言铺垫太长，帮我改成一眼看到设计、估计和标准误"
-examples_ar:
-  - "استخدم أسلوب الكتابة (REStat) لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب الكتابة (REStat) على مشروعي الحالي"
 ---
 
 # Writing Style (restat-writing-style)

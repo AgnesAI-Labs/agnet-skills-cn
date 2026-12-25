@@ -1,6 +1,5 @@
 ---
 name: "iros-author-response"
-name_ar: "رد المؤلف لمؤتمر IROS"
 description: >-
   Use when responding to IROS reviews given the traditional no-rebuttal model — pre-answering objections in the paper and video before submission, addressing the meta-review through camera-ready edits, writing RA-L response letters for the journal pathway, and drafting reject-to-ICRA/CoRL/RA-L resubmission memos under double-anonymous rules.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - iros
   - author
@@ -18,14 +16,10 @@ examples:
   - Use iros author response for this task
   - Help me apply iros author response to my current project
 name_zh: "IROS 审稿回复"
-description_ar: "استخدم عند الرد على مراجعات IROS بالنظر إلى نموذج عدم الرد التقليدي — الإجابة المسبقة على الاعتراضات في الورقة والفيديو قبل التقديم، ومعالجة المراجعة الوصفية عبر تعديلات النسخة النهائية، وكتابة خطابات الرد لمسار RA-L، وصياغة مذكرات إعادة التقديم المرفوضة إلى ICRA/CoRL/RA-L وفق قواعد التعمية المزدوجة."
 description_zh: "应对 IROS 传统上不给反驳期的评审方式：投稿前就在论文和视频里预先回应可能的质疑，录用后通过最终版修改回应元评审，走期刊路线时撰写 RA-L 回复信，被拒后按双盲规则起草改投 ICRA、CoRL 或 RA-L 的重投说明。"
 examples_zh:
   - "IROS 没有反驳机会，帮我找出论文里哪些质疑点需要在投稿前先写进正文"
   - "IROS 被拒了，帮我写一份改投 ICRA 的重投说明，列出新增实验和修改"
-examples_ar:
-  - "استخدم رد المؤلف لمؤتمر IROS لهذه المهمة"
-  - "ساعدني في تطبيق رد المؤلف لمؤتمر IROS على مشروعي الحالي"
 ---
 
 # IROS Author Response

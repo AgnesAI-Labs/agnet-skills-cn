@@ -1,6 +1,5 @@
 ---
 name: sales-methodology-implementer
-name_ar: "منفذ منهجيات البيع"
 description: >-
   Implement proven sales methodologies (MEDDIC, BANT, Sandler, Challenger, SPIN)
   across your team. Generate framework-specific questions, score deals, train
@@ -12,7 +11,6 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - sales
   - methodology
@@ -21,15 +19,11 @@ examples:
   - Use sales methodology implementer for this task
   - Help me apply sales methodology implementer to my current project
 name_zh: "销售方法论落地"
-description_ar: "ينفذ منهجيات بيع مثبتة (MEDDIC، BANT، Sandler، Challenger، SPIN) عبر فريقك. يولّد أسئلة خاصة بالإطار، ويسجّل الصفقات، ويدرّب المندوبين، ويفرض تأهيلاً متسقاً. يُستخدم عند تنفيذ أو تحسين عمليات البيع."
 description_zh: >-
   在团队中落地 MEDDIC、BANT、Sandler、Challenger、SPIN 等销售方法论，生成框架专属问题、商机评分卡、销售培训和 30/60/90 推进计划。
 examples_zh:
   - "帮我们用 MEDDIC 给这个商机打分并列出下一步动作"
   - "给团队设计一套落地 BANT 资格评估的培训计划"
-examples_ar:
-  - "استخدم منفذ منهجيات البيع لهذه المهمة"
-  - "ساعدني في تطبيق منفذ منهجيات البيع على مشروعي الحالي"
 ---
 
 # Sales Methodology Implementer

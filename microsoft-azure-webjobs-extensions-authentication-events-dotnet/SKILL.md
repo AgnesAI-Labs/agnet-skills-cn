@@ -1,23 +1,17 @@
 ---
 name: microsoft-azure-webjobs-extensions-authentication-events-dotnet
-name_ar: "أحداث مصادقة Azure WebJobs لـ .NET"
 name_zh: "Entra 认证事件 SDK"
-description_ar: "SDK أحداث مصادقة Microsoft Entra لـ .NET. محفزات Azure Functions لإضافات المصادقة المخصصة. استخدمه لإثراء الرموز والمطالبات المخصصة وجمع السمات وتخصيص OTP في Entra ID. المحفزات: «Authentication Events»، «WebJobsAuthenticationEventsTrigger»، «OnTokenIssuanceStart»، «OnAttributeCollectionStart»، «custom claims»، «token enrichment»، «Entra custom extension»، «authentication extension»."
 description: "Microsoft Entra Authentication Events SDK for .NET. Azure Functions triggers for custom authentication extensions. Use for token enrichment, custom claims, attribute collection, and OTP customization in Entra ID. Triggers: \"Authentication Events\", \"WebJobsAuthenticationEventsTrigger\", \"OnTokenIssuanceStart\", \"OnAttributeCollectionStart\", \"custom claims\", \"token enrichment\", \"Entra custom extension\", \"authentication extension\"."
 description_zh: "Microsoft Entra Authentication Events .NET SDK：Azure Functions 触发器处理自定义认证扩展——token 富化、自定义声明、属性收集与 OTP 定制。接 Entra 自定义认证扩展时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Handle OnTokenIssuanceStart in our function"
   - "Add custom claims at token issuance"
 examples_zh:
   - "在 Function 里处理 OnTokenIssuanceStart"
   - "签发令牌时加上自定义声明"
-examples_ar:
-  - "تعامل مع OnTokenIssuanceStart في الدالة لدينا"
-  - "أضف مطالبات مخصصة عند إصدار الرمز"
 author: Microsoft
 version: 1.0.0
 tags:

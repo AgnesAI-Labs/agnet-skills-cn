@@ -1,6 +1,5 @@
 ---
 name: "imc-topic-selection"
-name_ar: "اختيار موضوع IMC"
 description: >-
   Use when deciding whether an empirical networking project belongs at ACM IMC or should be routed to SIGCOMM, NSDI, CoNEXT, PAM, USENIX Security, WWW, or a journal, using the measurement-first test, the dataset/vantage-point lens, the ethics-gate check, and the two-deadline calendar.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - imc
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use imc topic selection for this task
   - Help me apply imc topic selection to my current project
 name_zh: "IMC 选题定位"
-description_ar: "استخدمه عند تحديد ما إذا كان مشروع شبكات تجريبي ينتمي إلى ACM IMC أو ينبغي توجيهه إلى SIGCOMM أو NSDI أو CoNEXT أو PAM أو USENIX Security أو WWW أو مجلة، باستخدام اختبار القياس أولًا، ومنظور مجموعة البيانات/نقطة الرؤية، وفحص بوابة الأخلاقيات، وتقويم الموعدين."
 description_zh: "判断一项实证网络测量工作该投 ACM IMC，还是转投 SIGCOMM、NSDI、CoNEXT、PAM、USENIX Security、WWW 或期刊：用 measurement-first 检验、数据集与观测点视角、伦理门槛检查和两个截稿周期来定位。"
 examples_zh:
   - "我的网络部署测量研究是投 IMC 还是 SIGCOMM 更合适？"
   - "帮我用 IMC 的 measurement-first 标准判断这个项目算不算测量贡献"
-examples_ar:
-  - "استخدم اختيار موضوع IMC لهذه المهمة"
-  - "ساعدني في تطبيق اختيار موضوع IMC على مشروعي الحالي"
 ---
 
 # IMC Topic Selection

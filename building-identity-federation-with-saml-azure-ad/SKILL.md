@@ -1,6 +1,5 @@
 ---
 name: "building-identity-federation-with-saml-azure-ad"
-name_ar: "اتحاد الهوية عبر SAML وEntra ID"
 description: >-
   Configure SAML 2.0 identity federation between on-premises Active Directory (via AD FS or a third-party IdP) and Microsoft Entra ID, covering federation models (AD FS, password hash sync, pass-through auth, third-party IdP) and the SAML authentication flow. Use when extending on-premises authentication authority to cloud resources or designing hybrid identity SSO architecture for Entra ID.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - identity
   - federation
@@ -20,14 +18,10 @@ examples:
   - Use building identity federation with saml azure ad for this task
   - Help me apply building identity federation with saml azure ad to my current project
 name_zh: "Entra ID SAML 联合身份"
-description_ar: "تهيئة اتحاد هوية SAML 2.0 بين Active Directory المحلي (عبر AD FS أو IdP خارجي) وMicrosoft Entra ID، بما يغطي نماذج الاتحاد (AD FS، مزامنة تجزئة كلمة المرور، مصادقة المرور، IdP خارجي) وتدفق مصادقة SAML. تُستخدم عند توسيع سلطة المصادقة المحلية إلى موارد السحابة أو تصميم معمارية SSO للهوية الهجينة لـ Entra ID."
 description_zh: "在本地 Active Directory（通过 AD FS 或第三方 IdP）与 Microsoft Entra ID 之间配置 SAML 2.0 身份联合，涵盖 AD FS、密码哈希同步、直通认证等联合模型及 SAML 认证流程。"
 examples_zh:
   - "把本地 AD FS 和 Entra ID 配成 SAML 2.0 联合身份，让员工用域账号单点登录云资源"
   - "帮我比较联合身份认证的几种模型，选一种适合混合云 SSO 的架构"
-examples_ar:
-  - "استخدم اتحاد الهوية عبر SAML وEntra ID لهذه المهمة"
-  - "ساعدني في تطبيق اتحاد الهوية عبر SAML وEntra ID على مشروعي الحالي"
 ---
 
 # Building Identity Federation with SAML Azure AD

@@ -1,6 +1,5 @@
 ---
 name: "worlddev-topic-selection"
-name_ar: "اختيار الموضوع في World Development"
 description: >-
   Use when deciding whether a development question fits World Development (WD) and which sibling journal it really belongs to. Tests scope, relevance, and outlet fit; it does not invent evidence or citations.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - worlddev
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use worlddev topic selection for this task
   - Help me apply worlddev topic selection to my current project
 name_zh: "《World Development》选题定位"
-description_ar: "يُستخدم عند تحديد ما إذا كان سؤال تنمية يناسب World Development (WD) وأي مجلة شقيقة ينتمي إليها فعلًا. يختبر النطاق والملاءمة والمواءمة مع المنفذ؛ ولا يختلق الأدلة أو الاستشهادات."
 description_zh: "判断一个发展问题是否适合《World Development》，还是更适合 JDE、WBER、JDS、EDCC 等兄弟刊，检验选题范围、现实发展意义以及跨学科读者是否会关心。"
 examples_zh:
   - "这个题目有点小众，帮我判断投 World Development 还是 JDE、WBER 更合适"
   - "我的单国研究怎么论证它对低收入国家的发展有普遍意义"
-examples_ar:
-  - "استخدم اختيار الموضوع في World Development لهذه المهمة"
-  - "ساعدني في تطبيق اختيار الموضوع في World Development على مشروعي الحالي"
 ---
 
 # Topic Selection (worlddev-topic-selection)

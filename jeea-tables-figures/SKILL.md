@@ -1,6 +1,5 @@
 ---
 name: "jeea-tables-figures"
-name_ar: "الجداول والأشكال — JEEA"
 description: >-
   Use when building or revising tables and figures for a Journal of the European Economic Association (JEEA) manuscript so exhibits read clean for a general-interest audience and respect JEEA house norms. Shapes exhibits; it does not change the underlying estimates.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jeea
   - tables
@@ -18,14 +16,10 @@ examples:
   - Use jeea tables figures for this task
   - Help me apply jeea tables figures to my current project
 name_zh: "《Journal of the European Economic Association》图表规范"
-description_ar: "استخدمها عند بناء أو مراجعة جداول وأشكال لمخطوطة Journal of the European Economic Association (JEEA) بحيث تُقرأ العروض بوضوح لجمهور الاهتمام العام وتحترم أعراف JEEA. تشكّل العروض؛ ولا تغيّر التقديرات الأساسية."
 description_zh: "按 JEEA 的通用读者与内部版式规范制作或修改表格和图：一行表格或一张图配合注释就能读出主结果，使用三线表、报告标准误或置信集而非显著性星号，并补齐样本、单位与推断说明。"
 examples_zh:
   - "我的 JEEA 表格还带着显著性星号，帮我改成标准误和置信区间并精简"
   - "这个主结果用表还是用图更合适？帮我按通用读者视角重新设计"
-examples_ar:
-  - "استخدم الجداول والأشكال — JEEA لهذه المهمة"
-  - "ساعدني في تطبيق الجداول والأشكال — JEEA على مشروعي الحالي"
 ---
 
 # Tables & Figures (jeea-tables-figures)

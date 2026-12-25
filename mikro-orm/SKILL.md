@@ -1,6 +1,5 @@
 ---
 name: mikro-orm
-name_ar: "MikroORM"
 description: >-
   MikroORM is a TypeScript ORM for Node.js built on the Data Mapper, Unit of
   Work, and Identity Map patterns, supporting PostgreSQL, MySQL, MariaDB,
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - orm
   - typescript
@@ -25,15 +23,11 @@ examples:
   - Use mikro orm for this task
   - Help me apply mikro orm to my current project
 name_zh: "MikroORM 数据库工具"
-description_ar: "MikroORM هو ORM لـ TypeScript لـ Node.js مبني على أنماط Data Mapper وUnit of Work وIdentity Map، ويدعم PostgreSQL وMySQL وMariaDB وSQLite وMongoDB. استخدمه عندما يطلب المستخدم تعريف كيانات قائمة على decorator، أو إعداد تتبع التغييرات التلقائي والدفعات المجمّعة، أو كتابة استعلامات query-builder، أو توليد الترحيلات أو تشغيلها، أو تعبئة قاعدة بيانات ببيانات أولية، أو بناء طبقة بيانات صديقة لـ DDD في TypeScript."
 description_zh: >-
   MikroORM 是面向 Node.js 的 TypeScript ORM，基于 Data Mapper 和 Unit of Work 模式，支持 PostgreSQL、MySQL、SQLite 和 MongoDB。
 examples_zh:
   - "用 MikroORM 定义用户和订单实体并配置自动变更跟踪"
   - "给 Express API 添加请求级 EntityManager 和软删除过滤器"
-examples_ar:
-  - "استخدم MikroORM لهذه المهمة"
-  - "ساعدني في تطبيق MikroORM على مشروعي الحالي"
 ---
 
 # MikroORM — TypeScript ORM with Unit of Work

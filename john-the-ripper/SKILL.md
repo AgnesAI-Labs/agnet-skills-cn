@@ -1,6 +1,5 @@
 ---
 name: john-the-ripper
-name_ar: "John the Ripper"
 description: >-
   Crack password hashes offline with John the Ripper. Use when a user asks to
   identify an unknown hash format, recover a forgotten password from a local
@@ -12,7 +11,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - john-the-ripper
   - password-cracking
@@ -23,15 +21,11 @@ examples:
   - Use john the ripper for this task
   - Help me apply john the ripper to my current project
 name_zh: "John the Ripper 密码破解"
-description_ar: "اكسر تجزئات كلمات المرور دون اتصال باستخدام John the Ripper. استخدمها عندما يطلب المستخدم تحديد صيغة تجزئة غير معروفة، أو استعادة كلمة مرور منسية من قاعدة بيانات محلية أو ملف ZIP، أو حل تحدٍّ تجزئة في CTF، أو تدقيق قوة التجزئات من نظام يملكه."
 description_zh: >-
   使用 John the Ripper 离线破解密码哈希，识别哈希格式、转换 ZIP、PDF、SSH 密钥等文件格式并运行字典、规则和暴力攻击，适用于自有系统的密码审计和 CTF。
 examples_zh:
   - "帮我识别这个哈希是什么格式，并尝试用字典破解"
   - "这是 CTF 里的一个 ZIP 压缩包，帮我用 John 恢复密码"
-examples_ar:
-  - "استخدم John the Ripper لهذه المهمة"
-  - "ساعدني في تطبيق John the Ripper على مشروعي الحالي"
 ---
 
 # John the Ripper

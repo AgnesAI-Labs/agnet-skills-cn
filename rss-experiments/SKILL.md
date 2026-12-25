@@ -1,6 +1,5 @@
 ---
 name: "rss-experiments"
-name_ar: "تجارب RSS"
 description: >-
   Use when designing or auditing the experimental campaign for an RSS (Robotics: Science and Systems) paper — hypothesis-shaped robot experiments, trial protocols and per-condition counts, mechanism-isolating ablations, simulation-versus-hardware evidence splits, and failure attribution that supports a scientific claim rather than a demo reel.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - rss
   - experiments
@@ -17,14 +15,10 @@ examples:
   - Use rss experiments for this task
   - Help me apply rss experiments to my current project
 name_zh: "RSS 实验设计"
-description_ar: "استخدمه عند تصميم أو تدقيق الحملة التجريبية لورقة RSS (Robotics: Science and Systems) — تجارب روبوت على شكل فرضيات، وبروتوكولات التجارب والعدادات لكل شرط، والاستئصالات (ablations) المعزولة للآلية، وفصل أدلة المحاكاة عن العتاد، وإسناد الفشل الذي يدعم ادعاءً علميًا بدلًا من شريط عرض."
 description_zh: "为 RSS（Robotics: Science and Systems）论文设计或审计实验：从论文主张推导假设驱动的机器人实验、各条件试验数与消融方案、仿真与实机证据划分，以及支撑科学结论的失败归因。"
 examples_zh:
   - "帮我按 RSS 的科学主张要求设计机器人消融实验"
   - "审稿人说我的 RSS 实验像演示视频不像验证主张，帮我重审实验设计"
-examples_ar:
-  - "استخدم تجارب RSS لهذه المهمة"
-  - "ساعدني في تطبيق تجارب RSS على مشروعي الحالي"
 ---
 
 # RSS Experiments

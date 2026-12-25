@@ -1,23 +1,17 @@
 ---
 name: sred-work-summary
-name_ar: "ملخص عمل SRED"
 name_zh: "年度工作归集"
-description_ar: "ارجع عبر سنة العمل السابقة وأنشئ مستند Notion يجمع الروابط ذات الصلة في مشاريع يمكن بعد ذلك توثيقها كمشاريع SRED."
 description: Go back through the previous year of work and create a Notion doc that groups relevant links into projects that can then be documented as SRED projects.
 description_zh: "回溯过去一年的 GitHub PR、Notion 文档与 Linear 工单，把相关链接按项目分组汇入一份私有 Notion 文档并返回链接，供后续整理为 SRED 项目。年度归集时使用。"
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 examples:
   - "Collect my year of work into Notion"
   - "Group my PRs into SRED-ready projects"
 examples_zh:
   - "把我一年的工作归集到 Notion"
   - "把 PR 按项目分好组准备申报"
-examples_ar:
-  - "اجمع سنة عملي في Notion"
-  - "جمّع طلبات الدمج الخاصة بي في مشاريع جاهزة لـ SRED"
 author: Sentry
 version: 1.0.0
 tags:

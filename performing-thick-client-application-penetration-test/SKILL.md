@@ -1,6 +1,5 @@
 ---
 name: "performing-thick-client-application-penetration-test"
-name_ar: "اختبار اختراق تطبيقات thick client"
 description: >-
   Conduct a thick client application penetration test to identify insecure local storage, hardcoded credentials, DLL hijacking, memory manipulation, and insecure API communication in desktop applications using dnSpy, Procmon, and Burp Suite.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - thick
   - client
@@ -20,14 +18,10 @@ examples:
   - Use performing thick client application penetration test for this task
   - Help me apply performing thick client application penetration test to my current project
 name_zh: "厚客户端应用渗透测试"
-description_ar: "أجرِ اختبار اختراق لتطبيق thick client لتحديد التخزين المحلي غير الآمن وبيانات الاعتماد المضمّنة وخطف DLL والتلاعب بالذاكرة والاتصال غير الآمن بـ API في تطبيقات سطح المكتب باستخدام dnSpy وProcmon وBurp Suite."
 description_zh: "针对桌面厚客户端应用开展渗透测试，检查本地存储中的明文数据与硬编码凭据、DLL 劫持、内存篡改和客户端与服务端之间的不安全通信，常用 dnSpy、Procmon、Wireshark 和 Burp Suite 等工具。"
 examples_zh:
   - "我们要测一款银行客户端的桌面程序，帮我规划本地存储和 DLL 劫持的测试步骤"
   - "用 Procmon 和 Burp 看看这个 ERP 客户端和服务器之间的通信有没有明文凭据"
-examples_ar:
-  - "استخدم اختبار اختراق تطبيقات thick client لهذه المهمة"
-  - "ساعدني في تطبيق اختبار اختراق تطبيقات thick client على مشروعي الحالي"
 ---
 
 # Performing Thick Client Application Penetration Test

@@ -1,6 +1,5 @@
 ---
 name: llamaguard
-name_ar: "الاعتدال عبر Llama Guard"
 description: >-
   Meta's 7-8B specialized moderation model for LLM input/output filtering. 6
   safety categories - violence/hate, sexual content, weapons, substances,
@@ -12,7 +11,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - safety alignment
   - llamaguard
@@ -24,15 +22,11 @@ examples:
   - Use llamaguard for this task
   - Help me apply llamaguard to my current project
 name_zh: "LlamaGuard 内容审核"
-description_ar: "نموذج اعتدال متخصص من Meta بحجم 7-8B لتصفية مدخلات ومخرجات LLM. ست فئات سلامة — العنف/الكراهية والمحتوى الجنسي والأسلحة والمواد وسوء إيذاء النفس والتخطيط الإجرامي. دقة 94-95%. يُنشر بـ vLLM وHuggingFace وSagemaker. يتكامل مع NeMo Guardrails."
 description_zh: >-
   Meta 的 7 到 8B 内容安全审核模型，用于过滤大语言模型的输入提示和输出回复，覆盖暴力仇恨、色情、武器、违禁物质、自残和犯罪计划六类安全分类，可通过 vLLM、HuggingFace 或 SageMaker 部署。
 examples_zh:
   - "用 LlamaGuard 在调用大模型前过滤用户输入，拦截暴力和自残类请求"
   - "把 LlamaGuard 部署成 FastAPI 审核接口，并接入 NeMo Guardrails"
-examples_ar:
-  - "استخدم الاعتدال عبر Llama Guard لهذه المهمة"
-  - "ساعدني في تطبيق الاعتدال عبر Llama Guard على مشروعي الحالي"
 ---
 
 # LlamaGuard - AI Content Moderation

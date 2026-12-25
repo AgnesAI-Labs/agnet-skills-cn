@@ -1,6 +1,5 @@
 ---
 name: "jegeo-writing-style"
-name_ar: "أسلوب الكتابة — JEG"
 description: >-
   Use when the prose, intro, or abstract of a Journal of Economic Geography (JEG) manuscript must reach economists and geographers at once. Tunes voice, structure, and the 100-word abstract; it does not invent results.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jegeo
   - style
@@ -17,14 +15,10 @@ examples:
   - Use jegeo writing style for this task
   - Help me apply jegeo writing style to my current project
 name_zh: "《Journal of Economic Geography》写作风格"
-description_ar: "استخدمها عندما يجب أن يصل نص أو مقدمة أو ملخص مخطوطة Journal of Economic Geography (JEG) إلى الاقتصاديين والجغرافيين في آن واحد. تضبط الصوت والبنية والملخص المكوّن من 100 كلمة؛ ولا تختلق نتائج."
 description_zh: "《Journal of Economic Geography》每段文字都可能同时被经济学家和地理学家读到：用平实语言抛出空间经济问题与利害，翻译而非丢弃技术术语，并把摘要控制在约 100 词。"
 examples_zh:
   - "我的 JEG 引言太偏 NEG 形式化，地理学家读不进去，帮我改写"
   - "帮我把这篇稿件的摘要压到 JEG 的 100 词限制并突出空间贡献"
-examples_ar:
-  - "استخدم أسلوب الكتابة — JEG لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب الكتابة — JEG على مشروعي الحالي"
 ---
 
 # Writing Style (jegeo-writing-style)

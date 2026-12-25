@@ -1,6 +1,5 @@
 ---
 name: "ajps-review-process"
-name_ar: "عملية مراجعة AJPS"
 description: >-
   Use to understand how the American Journal of Political Science (AJPS) evaluates a manuscript — double-blind peer review, desk screening, decision categories, the methodology-only Research Note and Correspondence routes, and the third-party verification that follows acceptance. Sets expectations and shapes the paper to survive review; it does not contact editors.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ajps
   - review
@@ -18,14 +16,10 @@ examples:
   - Use ajps review process for this task
   - Help me apply ajps review process to my current project
 name_zh: "《American Journal of Political Science》审稿流程"
-description_ar: "يُستخدم لفهم كيفية تقييم American Journal of Political Science (AJPS) للمخطوطة — مراجعة أقران مزدوجة الإخفاء، وفحص مكتبي، وفئات القرار، ومسارات ملاحظة البحث (Research Note) والمراسلات (Correspondence) المنهجية فقط، والتحقق من طرف ثالث بعد القبول. يضع التوقعات ويشكّل الورقة لتصمد في المراجعة؛ ولا يتواصل مع المحررين."
 description_zh: "解析《American Journal of Political Science》(AJPS) 的双盲评审、编辑初筛、决定类型，以及纯方法类 Research Note、Correspondence 和录用后的第三方复现核验，帮助预判拒稿原因并据此塑造论文。"
 examples_zh:
   - "帮我按 AJPS 的审稿标准压测这篇论文最可能被拒的点"
   - "我的元分析论文该投 AJPS 的 Article 还是 Research Note，审稿流程有什么不同"
-examples_ar:
-  - "استخدم عملية مراجعة AJPS لهذه المهمة"
-  - "ساعدني في تطبيق عملية مراجعة AJPS على مشروعي الحالي"
 ---
 
 # Review Process (ajps-review-process)

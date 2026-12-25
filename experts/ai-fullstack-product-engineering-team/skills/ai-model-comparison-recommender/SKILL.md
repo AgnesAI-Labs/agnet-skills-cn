@@ -7,10 +7,6 @@ category: "development"
 category_name: "Developer Tools"
 category_name_zh: "开发工具"
 examples_zh: ["帮我对比适合企业知识库问答的 AI 模型并给出选型建议。"]
-name_ar: "مقارنة نماذج الذكاء الاصطناعي والتوصية بها"
-description_ar: "قارن نماذج الذكاء الاصطناعي وفق المهام والقيود الفعلية ومصادر رسمية حديثة، وقدّم توصيات مدعومة بالأدلة وخطة تقييم عند الحاجة."
-category_name_ar: "أدوات المطوّرين"
-examples_ar: ["قارن النماذج المناسبة للإجابة عن الأسئلة من قاعدة معرفة مؤسسية واقترح الأنسب."]
 license: MIT
 metadata:
   author: "kiki 77 (debraday885-lab)"

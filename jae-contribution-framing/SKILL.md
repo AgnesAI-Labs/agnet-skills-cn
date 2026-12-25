@@ -1,6 +1,5 @@
 ---
 name: "jae-contribution-framing"
-name_ar: "JAE: تأطير المساهمة"
 description: >-
   Use when articulating the contribution of a Journal of Accounting and Economics (JAE) manuscript — stating explicitly what the paper teaches about accounting's economic role (information content, contracting, disclosure, standards) and why an economics-based result advances the positive-accounting literature beyond an incremental correlation.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jae
   - contribution
@@ -18,14 +16,10 @@ examples:
   - Use jae contribution framing for this task
   - Help me apply jae contribution framing to my current project
 name_zh: "《Journal of Accounting and Economics》贡献凝练"
-description_ar: "يُستخدم عند بلورة مساهمة مخطوطة في Journal of Accounting and Economics (JAE): بيان صراحة ما يعلّمه البحث عن الدور الاقتصادي للمحاسبة (المحتوى المعلوماتي، التعاقد، الإفصاح، المعايير) ولماذا تدفع نتيجة قائمة على الاقتصاد أدبيات المحاسبة الإيجابية إلى ما يتجاوز ارتباطًا تزايديًا."
 description_zh: "为《Journal of Accounting and Economics》（JAE）稿件提炼贡献，明确论文揭示了会计在经济中的作用（信息含量、契约、披露、准则）中的什么新认识，并说明基于经济学的实证结果如何超越单纯的增量相关。"
 examples_zh:
   - "我的 JAE 论文结果有了，但说不清对会计和经济学到底贡献在哪，帮我重写贡献段"
   - "审稿人说我的贡献只是在新样本里重复已知结果，帮我把 JAE 贡献表述改得站得住脚"
-examples_ar:
-  - "استخدم JAE: تأطير المساهمة لهذه المهمة"
-  - "ساعدني في تطبيق JAE: تأطير المساهمة على مشروعي الحالي"
 ---
 
 # Contribution Framing for JAE (jae-contribution-framing)

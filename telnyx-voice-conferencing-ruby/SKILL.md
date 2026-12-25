@@ -1,6 +1,5 @@
 ---
 name: "telnyx-voice-conferencing-ruby"
-name_ar: "المكالمات الجماعية — Ruby SDK"
 description: >-
   Create and manage conference calls, queues, and multi-party sessions. Use when building call centers or conferencing applications. This skill provides Ruby SDK examples.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - voice
@@ -19,14 +17,10 @@ examples:
   - Use telnyx voice conferencing ruby for this task
   - Help me apply telnyx voice conferencing ruby to my current project
 name_zh: "Telnyx 电话会议（Ruby）"
-description_ar: "أنشئ وأدِر مكالمات المؤتمرات والطوابير والجلسات متعددة الأطراف. استخدمه عند بناء مراكز اتصال أو تطبيقات مؤتمرات. توفّر هذه المهارة أمثلة Ruby SDK."
 description_zh: "Ruby 集成 Telnyx 会议与队列 API，创建多方通话、管理参与者和队列流转，支撑会议服务与客服呼叫中心。"
 examples_zh:
   - "Ruby 里怎么建一个多方电话会议"
   - "用 Ruby SDK 把呼叫加入队列并管理会议"
-examples_ar:
-  - "استخدم المكالمات الجماعية — Ruby SDK لهذه المهمة"
-  - "ساعدني في تطبيق المكالمات الجماعية — Ruby SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

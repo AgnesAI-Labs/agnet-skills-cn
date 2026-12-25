@@ -1,6 +1,5 @@
 ---
 name: "er-abstract"
-name_ar: "ملخص ER"
 description: >-
   Use when drafting or revising the 中文内容提要 (~300 字, official) or English 梗概/Summary for an 《经济研究》 manuscript. Enforces the five-sentence Chinese pattern, the five-element English Summary, and forbids empty-significance phrases. 本技能服务于《经济研究》(Economic Research Journal, ERJ)。
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - er
   - abstract
@@ -17,14 +15,10 @@ examples:
   - Use er abstract for this task
   - Help me apply er abstract to my current project
 name_zh: "《经济研究》摘要写作"
-description_ar: "استخدمها عند صياغة أو مراجعة التلخيص الصيني (~300 حرف، رسمي) أو الملخص الإنجليزي لمخطوطة في Economic Research Journal (ERJ). تفرض النمط الصيني المكوّن من خمس جمل، والملخص الإنجليزي المكوّن من خمسة عناصر، وتمنع عبارات الأهمية الفارغة. هذه المهارة لـ Economic Research Journal (ERJ)."
 description_zh: "撰写或修改《经济研究》的中文内容提要（约 300 字，五句法）和英文梗概 Summary（约 4400 字符、另附中文对照），校正官方口径、对齐中英文核心结论，并避免“提供了新视角”一类空洞意义表述。"
 examples_zh:
   - "帮我把这段摘要改成《经济研究》要求的中文内容提要五句法，约 300 字"
   - "我的英文 Summary 写得太短，按《经济研究》的 4400 字符要求扩写并配中文对照"
-examples_ar:
-  - "استخدم ملخص ER لهذه المهمة"
-  - "ساعدني في تطبيق ملخص ER على مشروعي الحالي"
 ---
 
 # 摘要写作（er-abstract）

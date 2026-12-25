@@ -1,6 +1,5 @@
 ---
 name: board-meeting
-name_ar: "اجتماع مجلس الإدارة"
 description: >-
   Use for /c-level-agents:boardroom or a strategic question that needs a
   structured multi-executive deliberation. Runs six phases: context, isolated
@@ -11,7 +10,6 @@ license: MIT
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 tags:
   - board
   - meeting
@@ -19,15 +17,11 @@ examples:
   - Use board meeting for this task
   - Help me apply board meeting to my current project
 name_zh: "多高管战略审议"
-description_ar: "تُستخدم لـ /c-level-agents:boardroom أو لسؤال استراتيجي يحتاج إلى مداولة منظمة متعددة المديرين التنفيذيين. تشغّل ست مراحل: السياق، وآراء C-suite المستقلة، والناقد، والتوليف، ومراجعة المؤسس، والقرار."
 description_zh: >-
   针对需要结构化多高管讨论的战略问题，运行六阶段流程，依次完成背景收集、独立高管观点、批评分析、综合、创始人审阅和决策提取，避免群体思维。
 examples_zh:
   - "我们第三季度要不要进军西班牙市场，组织一场高管审议帮我决策"
   - "关于涨价还是缩减成本，让各位高管分别给出独立观点再综合分析"
-examples_ar:
-  - "استخدم اجتماع مجلس الإدارة لهذه المهمة"
-  - "ساعدني في تطبيق اجتماع مجلس الإدارة على مشروعي الحالي"
 ---
 
 # Board Meeting Protocol

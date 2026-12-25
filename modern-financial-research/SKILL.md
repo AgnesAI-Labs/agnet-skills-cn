@@ -1,6 +1,5 @@
 ---
 name: "modern-financial-research"
-name_ar: "البحث المالي الحديث"
 description: >-
   Use when targeting 《现代金融研究》(Modern Financial Research — 中国工商银行与中国现代金融学会主办、2024 年由《金融论坛》改为现名、不收任何费用、仅邮箱投稿) or deciding whether a Chinese finance manuscript fits this venue. Encodes the journal's bank/policy fit, framing, double-blind review, email-only submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - modern
   - financial
@@ -18,14 +16,10 @@ examples:
   - Use modern financial research for this task
   - Help me apply modern financial research to my current project
 name_zh: "《现代金融研究》期刊匹配"
-description_ar: "استخدمه عند استهداف مجلة 《现代金融研究》(Modern Financial Research — تصدرها Industrial and Commercial Bank of China وجمعية المالية الحديثة الصينية، وتحوّلت من 《金融论坛》 إلى اسمها الحالي في 2024، بلا رسوم، والتقديم بالبريد الإلكتروني فقط) أو تقرير ما إذا كانت مخطوطة مالية صينية تناسب هذه المنصة. يشفّر ملاءمة البنك/السياسة للمجلة، والتأطير، والمراجعة المزدوجة التعمية، وإعادة التحقق من التقديم بالبريد فقط، وقواعد الرفض المكتبي."
 description_zh: "判断中文金融稿件是否适合投中国工商银行与中国现代金融学会主办的《现代金融研究》：该刊 2024 年由《金融论坛》更名，偏好银行与金融机构、金融科技、普惠绿色金融和金融服务实体经济等议题，采用双匿名评审、不收任何费用且仅接受邮箱投稿，技能覆盖匹配定位、框架改写与拒稿风险。"
 examples_zh:
   - "这篇写银行数字化转型的稿子适合投《现代金融研究》吗？"
   - "帮我把这篇金融监管研究按《现代金融研究》的定位重新组织并核对邮箱投稿要求"
-examples_ar:
-  - "استخدم البحث المالي الحديث لهذه المهمة"
-  - "ساعدني في تطبيق البحث المالي الحديث على مشروعي الحالي"
 ---
 
 # 《现代金融研究》投稿（modern-financial-research）

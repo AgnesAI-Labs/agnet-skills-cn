@@ -1,6 +1,5 @@
 ---
 name: "infocom-writing-style"
-name_ar: "أسلوب كتابة IEEE INFOCOM"
 description: >-
   Use when revising an IEEE INFOCOM paper for a networking problem and system model stated up front, theorems or protocol design that pay off, evaluation proportional to the claim, defensive writing that pre-empts objections (because there is no rebuttal), double-blind wording, and disciplined use of the tight IEEEtran two-column page budget.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - infocom
   - style
@@ -17,14 +15,10 @@ examples:
   - Use infocom writing style for this task
   - Help me apply infocom writing style to my current project
 name_zh: "INFOCOM 写作风格"
-description_ar: "يُستخدم عند مراجعة بحث IEEE INFOCOM لمشكلة شبكات ونموذج نظام معلن في المقدمة، ونظريات أو تصميم بروتوكول يثمر، وتقييم متناسب مع الادعاء، وكتابة دفاعية تستبق الاعتراضات (لعدم وجود رد)، وصياغة مزدوجة التعمية، واستخدام منضبط لميزانية IEEEtran الضيقة بعمودين."
 description_zh: "修改 IEEE INFOCOM 论文的行文：开头先交代网络问题与系统模型，让定理或协议设计有实际回报，评估与声明相称，用防御式写作提前回应质疑（因为没有 rebuttal），保持双盲措辞并精打细算地使用九页双栏篇幅。"
 examples_zh:
   - "帮我改 INFOCOM 论文的引言，把网络问题和系统模型提前讲清楚"
   - "没有 rebuttal，INFOCOM 论文里该怎么用写作提前堵住审稿人的质疑？"
-examples_ar:
-  - "استخدم أسلوب كتابة IEEE INFOCOM لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب كتابة IEEE INFOCOM على مشروعي الحالي"
 ---
 
 # INFOCOM Writing Style

@@ -1,6 +1,5 @@
 ---
 name: quota-setting-calculator
-name_ar: "حاسبة تحديد الحصص"
 description: >-
   Top-down vs bottom-up quota models. Historical attainment, market growth
   assumptions, ramp periods, territory complexity.
@@ -10,7 +9,6 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - quota
   - setting
@@ -19,15 +17,11 @@ examples:
   - Use quota setting calculator for this task
   - Help me apply quota setting calculator to my current project
 name_zh: "销售配额测算"
-description_ar: "نماذج الحصص من الأعلى إلى الأسفل مقابل من الأسفل إلى الأعلى. الإنجاز التاريخي، وافتراضات نمو السوق، وفترات التأهيل، وتعقيد المناطق."
 description_zh: >-
   对比自上而下与自下而上的销售配额模型，结合历史达成率、市场增长假设、新人爬坡期和区域复杂度，设计公平可执行的配额分配方案。
 examples_zh:
   - "基于去年的达成率帮我做一份明年销售团队的配额分配方案"
   - "新招的销售有三个月爬坡期，配额该怎么调整才合理"
-examples_ar:
-  - "استخدم حاسبة تحديد الحصص لهذه المهمة"
-  - "ساعدني في تطبيق حاسبة تحديد الحصص على مشروعي الحالي"
 ---
 
 # Quota Setting Calculator

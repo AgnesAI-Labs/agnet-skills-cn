@@ -1,6 +1,5 @@
 ---
 name: "govern-data-analysis"
-name_ar: "تحليل البيانات لمجلة Governance"
 description: >-
   Use when executing and reporting the analysis for a Governance: An International Journal of Policy, Administration, and Institutions manuscript — cross-national inference, clustering and uncertainty, robustness, multi-method triangulation, measurement validity for governance indices, small-N comparative samples, and sensitivity to unobserved confounders. Guides analysis norms; it does not fabricate results.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - govern
   - data
@@ -18,14 +16,10 @@ examples:
   - Use govern data analysis for this task
   - Help me apply govern data analysis to my current project
 name_zh: "《Governance: An International Journal of Policy, Administration, and Institutions》数据分析"
-description_ar: "استخدمه عند تنفيذ وتحليل تقرير مخطوطة لمجلة Governance: An International Journal of Policy, Administration, and Institutions — الاستنتاج عبر الدول والتجميع وعدم اليقين والمتانة والتثليث متعدد الأساليب وصلاحية القياس لمؤشرات الحوكمة والعينات المقارنة صغيرة الحجم والحساسية للمتغيرات المربكة غير المرصودة. يرشد إلى معايير التحليل؛ ولا يختلق النتائج."
 description_zh: "为《Governance》政治学与公共行政稿件执行并规范分析报告，覆及跨国推断、聚类与不确定性、稳健性检验、多方法三角验证、治理指数的测量效度、小样本比较和未观测混杂敏感性；只指导分析规范，不编造结果。"
 examples_zh:
   - "我的 Governance 稿子用的是 18 国面板数据，聚类标准误和稳健性检验怎么报告才过关？"
   - "审稿人质疑我的治理指数测量效度，帮我按 Governance 的标准梳理分析部分"
-examples_ar:
-  - "استخدم تحليل البيانات لمجلة Governance لهذه المهمة"
-  - "ساعدني في تطبيق تحليل البيانات لمجلة Governance على مشروعي الحالي"
 ---
 
 # Data Analysis (govern-data-analysis)

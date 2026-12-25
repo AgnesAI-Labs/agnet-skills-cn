@@ -1,6 +1,5 @@
 ---
 name: "rural-economy"
-name_ar: "مجلة الاقتصاد الريفي"
 description: >-
   Use when targeting 《农村经济》(Rural Economy — 四川省社会科学院主办的农村经济综合月刊, 1983 年创刊, CN51-1029/F, ncjj.alljournal.cn 在线投稿, 摘要≤150字+顺序编码参考文献) or deciding whether a Chinese 三农/农村经济 manuscript fits this venue. Encodes the journal's fit, framing, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - rural
   - economy
@@ -17,14 +15,10 @@ examples:
   - Use rural economy for this task
   - Help me apply rural economy to my current project
 name_zh: "《农村经济》期刊定位"
-description_ar: "يُستخدم عند الاستهداف 《农村经济》(Rural Economy — مجلة شهرية شاملة للاقتصاد الريفي تصدرها أكاديمية سيتشوان لعلوم الاجتماع، تأسست 1983، CN51-1029/F، تقديم إلكتروني على ncjj.alljournal.cn، ملخص ≤150 حرفاً + مراجع مرقمة بالتسلسل) أو عند تقرير ما إذا كانت مخطوطة صينية حول 三农/الاقتصاد الريفي تناسب هذا المكان. يرمّز ملاءمة المجلة وتأطيرها وأسلوب الدار وإعادة فحص التقديم الرسمي واستدلالات الرفض المكتبي."
 description_zh: "判断三农与农村经济中文稿件是否适合四川省社科院主办的《农村经济》（1983 年创刊月刊，CN51-1029/F）：覆盖乡村振兴、农村电商、县域经济与土地制度，须经 ncjj.alljournal.cn 在线投稿。"
 examples_zh:
   - "这篇乡村振兴调研论文适不适合投《农村经济》？"
   - "帮我按《农村经济》的 150 字摘要和体例要求改写这篇稿件"
-examples_ar:
-  - "استخدم مجلة الاقتصاد الريفي لهذه المهمة"
-  - "ساعدني في تطبيق مجلة الاقتصاد الريفي على مشروعي الحالي"
 ---
 
 # 《农村经济》投稿（rural-economy）

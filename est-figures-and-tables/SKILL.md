@@ -1,6 +1,5 @@
 ---
 name: "est-figures-and-tables"
-name_ar: "أشكال وجداول ES&T"
 description: >-
   Use when building figures, tables, and the mandatory Table of Contents (TOC)/abstract graphic for an Environmental Science & Technology (ES&T) manuscript. ES&T requires a TOC graphic for Research Articles, Reviews, Features, Perspectives, and Policy Analysis, and figure/table captions count toward the word limit, so every exhibit must earn its space. It designs exhibits; it does not run the analysis.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - est
   - figures
@@ -18,14 +16,10 @@ examples:
   - Use est figures and tables for this task
   - Help me apply est figures and tables to my current project
 name_zh: "《Environmental Science & Technology》图表与目录图"
-description_ar: "استخدمه عند إنشاء الأشكال والجداول والرسم البياني الإلزامي لمحتويات الجدول (TOC)/الملخص المرئي لمخطوطة في Environmental Science & Technology (ES&T). تشترط ES&T رسمًا لـ TOC للمقالات البحثية والمراجعات والخصائص والمنظورات وتحليل السياسات، وتُحتسب عناوين الأشكال والجداول ضمن حد الكلمات، لذا يجب أن يستحق كل معروض مساحته. يصمم المعروضات؛ ولا يجري التحليل."
 description_zh: "为《Environmental Science & Technology》（ES&T）稿件设计图表和必备的目录/摘要图：该刊要求多数文章类型提供 TOC 图，且图表标题与脚注计入字数，因此每个图表都要自包含、突出不确定性并值得占用篇幅。"
 examples_zh:
   - "帮我的 ES&T 稿件画一张符合要求的 TOC 目录图"
   - "审稿人说图 3 标注不全，怎么把坐标轴、单位和误差棒补全？"
-examples_ar:
-  - "استخدم أشكال وجداول ES&T لهذه المهمة"
-  - "ساعدني في تطبيق أشكال وجداول ES&T على مشروعي الحالي"
 ---
 
 # Figures, Tables & TOC Graphic (est-figures-and-tables)

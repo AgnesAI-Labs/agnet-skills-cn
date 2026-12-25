@@ -1,6 +1,5 @@
 ---
 name: "jppm-tables-figures"
-name_ar: "الجداول والأشكال في JPP&M"
 description: >-
   Use when building exhibits for a Journal of Public Policy & Marketing (JPP&M) manuscript — event-study and DiD displays, condition-contrast tables, subgroup forest plots, and stimuli exhibits that a policy reader can act on. Builds the exhibits; it does not produce the estimates (jppm-data-analysis).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jppm
   - tables
@@ -18,14 +16,10 @@ examples:
   - Use jppm tables figures for this task
   - Help me apply jppm tables figures to my current project
 name_zh: "《Journal of Public Policy & Marketing》图表制作"
-description_ar: "استخدم هذه المهارة عند إعداد المعروضات لمخطوطة في Journal of Public Policy & Marketing (JPP&M) — عروض دراسة الحدث وDiD، وجداول تباين الشروط، ومخططات غابة المجموعات الفرعية، ومعروضات المثيرات التي يمكن لقارئ السياسات العامة أن يتصرف بناءً عليها. تبني المعروضات؛ ولا تنتج التقديرات (jppm-data-analysis)."
 description_zh: "构建兼顾政策读者和计量审稿人的 JPP&M 图表：事件研究与 DiD 图、条件对比表、亚组森林图，以及实验刺激材料展示，让每张图表直接支撑政策判断。负责呈现，不负责产出估计。"
 examples_zh:
   - "帮我把 JPP&M 论文的 DiD 结果画成含预趋势的事件研究图"
   - "亚组结果散在正文里，帮我整理成森林图并精简 50 页内的图表"
-examples_ar:
-  - "استخدم الجداول والأشكال في JPP&M لهذه المهمة"
-  - "ساعدني في تطبيق الجداول والأشكال في JPP&M على مشروعي الحالي"
 ---
 
 # Tables & Figures (jppm-tables-figures)

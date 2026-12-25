@@ -1,23 +1,17 @@
 ---
 name: mcp-deploy-manage-agents
-name_ar: "نشر وإدارة وكلاء MCP"
 name_zh: "M365 智能体部署"
-description_ar: "مهارة محوّلة من mcp-deploy-manage-agents.prompt.md"
 description: Skill converted from mcp-deploy-manage-agents.prompt.md
 description_zh: "在 Microsoft 365 管理中心部署和管理基于 MCP 的声明式智能体：治理、分配与组织级分发。要把智能体推广到全组织时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Deploy our agent to the M365 admin center"
   - "Assign the agent to the sales org"
 examples_zh:
   - "把我们的智能体部署到 M365 管理中心"
   - "把智能体分配给销售部门"
-examples_ar:
-  - "انشر وكيلنا إلى مركز إدارة M365"
-  - "عيّن الوكيل لمؤسسة المبيعات"
 author: GitHub
 version: 1.0.0
 tags:

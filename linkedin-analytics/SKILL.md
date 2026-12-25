@@ -1,6 +1,5 @@
 ---
 name: linkedin-analytics
-name_ar: "تحليلات LinkedIn"
 description: >-
   Use when someone asks why their LinkedIn reach dropped, which posts worked,
   whether a pattern is real or how to test one. Analyzes posts with
@@ -12,7 +11,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - linkedin
   - analytics
@@ -20,15 +18,11 @@ examples:
   - Use linkedin analytics for this task
   - Help me apply linkedin analytics to my current project
 name_zh: "领英数据分析"
-description_ar: "استخدمها عندما يسأل أحدهم لماذا انخفض وصوله على LinkedIn أو أي المنشورات نجحت أو ما إذا كان نمط ما حقيقيًا أو كيف يختبره. تحلل المنشورات بـ post_performance_analyzer.py وتنقّب الأنماط بـ pattern_miner.py وتخطط الاختبارات بـ experiment_planner.py."
 description_zh: >-
   分析用户自己导出的 LinkedIn 数据，判断触达下降原因、哪些帖子表现好、某个规律是否真实以及如何设计验证实验，通过脚本计算中位数、离散度和异常值，并规划可执行的测试。
 examples_zh:
   - "为什么我最近领英帖子的触达掉了一半？这是导出的数据，帮我分析下"
   - "我觉得轮播图比普通帖效果好，帮我用数据验证并设计一个测试方案"
-examples_ar:
-  - "استخدم تحليلات LinkedIn لهذه المهمة"
-  - "ساعدني في تطبيق تحليلات LinkedIn على مشروعي الحالي"
 ---
 
 # LinkedIn Analytics — describe honestly, then refuse to over-conclude

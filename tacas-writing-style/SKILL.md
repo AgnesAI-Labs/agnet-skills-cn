@@ -1,6 +1,5 @@
 ---
 name: "tacas-writing-style"
-name_ar: "أسلوب كتابة TACAS"
 description: >-
   Use when revising a TACAS (ETAPS) paper for a clear construction-or-analysis contribution on the first page, a stated soundness/completeness claim, honest benchmark evidence, category-appropriate structure (research vs tool vs case-study vs tool-demo), disciplined use of the 16-page (or 6-page) LNCS budget, and correct handling of double-blind wording for research papers.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - tacas
   - style
@@ -17,14 +15,10 @@ examples:
   - Use tacas writing style for this task
   - Help me apply tacas writing style to my current project
 name_zh: "TACAS 写作规范"
-description_ar: "استخدمه عند تنقيح ورقة TACAS (ETAPS) لمساهمة بناء أو تحليل واضحة في الصفحة الأولى، وادعاء سلامة/اكتمال معلن، وأدلة معيارية صادقة، وبنية ملائمة للفئة (بحث مقابل أداة مقابل دراسة حالة مقابل عرض أداة)، واستخدام منضبط لميزانية LNCS من 16 صفحة (أو 6 صفحات)، والتعامل الصحيح مع صياغة الإخفاء المزدوج لأوراق البحث."
 description_zh: "修改 TACAS（ETAPS）论文使其首页就讲清构建或分析贡献、明确说出可靠性与完备性主张、给出诚实的基准证据，并按研究、工具、案例、工具演示类别的结构在 16 页或 6 页 LNCS 篇幅内精打细算，研究论文还要正确处理双盲措辞。"
 examples_zh:
   - "帮我改这篇 TACAS 论文的第一页，把算法贡献和可靠性主张讲清楚"
   - "按 TACAS 的 LNCS 篇幅和双盲要求帮我收紧写作，并检查工具论文的结构"
-examples_ar:
-  - "استخدم أسلوب كتابة TACAS لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب كتابة TACAS على مشروعي الحالي"
 ---
 
 # TACAS Writing Style

@@ -1,6 +1,5 @@
 ---
 name: "chi-writing-style"
-name_ar: "أسلوب الكتابة في CHI"
 description: >-
   Use when drafting or revising the prose of an ACM CHI paper — contribution statements, structure for mixed reviewer audiences, participant voice, calibrated claims, accessible and bias-free writing, and length discipline in a venue that reviews words against contribution instead of pages.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - chi
   - style
@@ -17,14 +15,10 @@ examples:
   - Use chi writing style for this task
   - Help me apply chi writing style to my current project
 name_zh: "ACM CHI 写作风格"
-description_ar: "تُستخدم عند صياغة أو مراجعة نثر ورقة ACM CHI — بيانات المساهمة، والبنية لجماهير مراجعين مختلطة، وصوت المشارك، وادعاءات معايَرة، وكتابة متاحة وخالية من التحيّز، وانضباط الطول في جهة تراجع الكلمات مقابل المساهمة بدل الصفحات."
 description_zh: "起草或修改 ACM CHI 论文的文字：写清贡献陈述、兼顾定量/设计/民族志等混合审稿人读者、保留参与者声音、校准结论、使用无障碍和无偏见表达，并在按词数对照贡献评审的体例下控制篇幅。"
 examples_zh:
   - "帮我重写 CHI 论文的贡献陈述，让不同方法背景的审稿人都看得懂"
   - "CHI 论文有什么无偏见写作要求，帮我检查用词和篇幅"
-examples_ar:
-  - "استخدم أسلوب الكتابة في CHI لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب الكتابة في CHI على مشروعي الحالي"
 ---
 
 # CHI Writing Style

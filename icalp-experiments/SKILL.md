@@ -1,6 +1,5 @@
 ---
 name: "icalp-experiments"
-name_ar: "حجج ICALP الحسابية"
 description: >-
   Use when matching the argument of an ICALP (EATCS) theory paper to its claim — choosing the proof strategy for an upper or lower bound, deciding when supporting computation (SAT/SMT-verified base cases, computer-assisted case analysis, exhaustive small-case checks) legitimately backs a theorem, and keeping any such computation reproducible without turning a proof paper into an experimental one.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - icalp
   - experiments
@@ -17,14 +15,10 @@ examples:
   - Use icalp experiments for this task
   - Help me apply icalp experiments to my current project
 name_zh: "ICALP 实验设计"
-description_ar: "استخدمه عند مطابقة حجة ورقة نظرية في ICALP (EATCS) مع ادعائها — اختيار استراتيجية الإثبات لحد أدنى أو أعلى، وتحديد متى يدعم الحساب (حالات أساس متحقق منها بـ SAT/SMT، أو تحليل حالات بمساعدة الحاسوب، أو فحوص استنفاد للحالات الصغيرة) نظرية بشكل مشروع، وإبقاء أي حساب كهذا قابلًا للتكرار دون تحويل ورقة إثبات إلى ورقة تجريبية."
 description_zh: "处理 ICALP 理论论文中论证与论断的匹配：为上界或下界选择证明策略，判断哪些辅助计算（SAT/SMT 验证的基例、计算机辅助分类、小规模穷举）能合法支撑定理，并保持其可复现而不把证明论文写成实验论文。"
 examples_zh:
   - "我这篇 ICALP 论文的下界证明卡住了，该用归约还是对手论证，帮我梳理证明策略"
   - "我想用程序穷举验证小规模基例来支撑定理，ICALP 审稿人会接受这种计算吗？"
-examples_ar:
-  - "استخدم حجج ICALP الحسابية لهذه المهمة"
-  - "ساعدني في تطبيق حجج ICALP الحسابية على مشروعي الحالي"
 ---
 
 # ICALP Experiments (proof strategy, and computation in service of proofs)

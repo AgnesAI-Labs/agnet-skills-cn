@@ -1,23 +1,17 @@
 ---
 name: github-copilot-starter
-name_ar: "إعداد GitHub Copilot"
 name_zh: "Copilot 项目配置"
-description_ar: "اضبط تهيئة GitHub Copilot الكاملة لمشروع جديد بناءً على حزمة التقنية"
 description: Set up complete GitHub Copilot configuration for a new project based on technology stack
 description_zh: "按技术栈为新项目搭一套完整、生产就绪的 GitHub Copilot 配置。新项目初始化 Copilot 时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Set up Copilot config for this React project"
   - "Initialize our new repo with Copilot settings"
 examples_zh:
   - "给这个 React 项目配好 Copilot 配置"
   - "新仓库初始化时把 Copilot 配置一起做了"
-examples_ar:
-  - "اضبط تهيئة Copilot لمشروع React هذا"
-  - "هيّئ مستودعنا الجديد بإعدادات Copilot"
 author: GitHub
 version: 1.0.0
 tags:

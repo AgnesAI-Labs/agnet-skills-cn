@@ -1,6 +1,5 @@
 ---
 name: "pubar-research-design"
-name_ar: "التصميم البحثي في PAR"
 description: >-
   Use when defending the research design of a Public Administration Review (PAR) manuscript — public-management causal designs (DiD around reforms, survey & field experiments on bureaucrats/citizens, RD, IV), case comparison and process tracing, and mixed methods. PAR judges each tradition on its own terms. Strengthens the design; it does not write code.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - pubar
   - research
@@ -18,14 +16,10 @@ examples:
   - Use pubar research design for this task
   - Help me apply pubar research design to my current project
 name_zh: "《Public Administration Review》研究设计"
-description_ar: "استخدمه عند الدفاع عن التصميم البحثي لمخطوطة في Public Administration Review (PAR) — تصاميم سببية في الإدارة العامة (DiD حول الإصلاحات، وتجارب مسحية وميدانية على البيروقراطيين/المواطنين، وRD، وIV)، ومقارنة الحالات وتتبع العملية، والمناهج المختلطة. تحكم PAR على كل تقليد وفق معاييره الخاصة. يقوّي التصميم؛ ولا يكتب الكود."
 description_zh: "为《Public Administration Review》（PAR）稿件辩护研究设计：涵盖公共管理的因果识别设计（围绕改革的双重差分、针对官员或公众的调查与实地实验、断点回归、工具变量）、案例比较与过程追踪以及混合方法；PAR 按各方法传统自身标准评判。技能强化设计，不编写代码。"
 examples_zh:
   - "帮我论证这篇投 PAR 的改革双重差分设计，提前回应可能的内生性质疑"
   - "审稿人质疑我的案例比较选样，帮我按《公共行政评论》的标准完善研究设计"
-examples_ar:
-  - "استخدم التصميم البحثي في PAR لهذه المهمة"
-  - "ساعدني في تطبيق التصميم البحثي في PAR على مشروعي الحالي"
 ---
 
 # Research Design (pubar-research-design)

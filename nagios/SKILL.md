@@ -1,6 +1,5 @@
 ---
 name: nagios
-name_ar: "Nagios"
 description: >-
   Nagios Core is a self-hosted monitoring system that runs check plugins against
   hosts and services and sends alerts when their state changes. Use it when the
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - nagios
   - infrastructure-monitoring
@@ -24,15 +22,11 @@ examples:
   - Use nagios for this task
   - Help me apply nagios to my current project
 name_zh: "Nagios 监控"
-description_ar: "Nagios Core نظام مراقبة مستضاف ذاتيًا يشغّل إضافات الفحص على المضيفات والخدمات ويرسل تنبيهات عند تغيّر حالتها. استخدمه عندما يطلب المستخدم تثبيت Nagios Core، أو تعريف المضيفات والخدمات، أو كتابة أوامر فحص أو إضافات مخصصة، أو مراقبة خوادم بعيدة بـ NRPE، أو إعداد جهات اتصال الإشعارات."
 description_zh: >-
   自托管的 Nagios Core 监控系统，通过检查插件监控主机和服务并在状态变化时告警，涵盖主机与服务定义、检查命令、NRPE 远程监控、通知联系人和自定义插件编写。
 examples_zh:
   - "帮我安装 Nagios Core 并监控两台 Web 服务器的 HTTP 状态和证书到期时间"
   - "订单接口响应变慢时要告警，帮我写一个自定义检查插件和联系人配置"
-examples_ar:
-  - "استخدم Nagios لهذه المهمة"
-  - "ساعدني في تطبيق Nagios على مشروعي الحالي"
 ---
 
 # Nagios

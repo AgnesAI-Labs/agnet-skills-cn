@@ -1,6 +1,5 @@
 ---
 name: agent-swarm-deployer
-name_ar: "نشر أسراب الوكلاء"
 description: >-
   Deploys swarms of sub-agents for massive parallel data processing tasks.
   Unlike agent-army (which is for code changes), this is for DATA tasks --
@@ -13,7 +12,6 @@ license: MIT
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 tags:
   - agent
   - swarm
@@ -22,15 +20,11 @@ examples:
   - Use agent swarm deployer for this task
   - Help me apply agent swarm deployer to my current project
 name_zh: "并行智能体集群部署"
-description_ar: "ينشر أسرابًا من الوكلاء الفرعيين لمهام معالجة بيانات متوازية ضخمة. بخلاف agent-army (المخصص لتغييرات الشيفرة)، هذا مخصص لمهام البيانات — معالجة 1000 مستند، وتحليل مجموعات بيانات، وتوليد محتوى بالجملة. حجم السرب قابل للضبط، وتوزيع المهام، وتجميع النتائج، وتتبّع التقدم، والتعافي من الأخطاء."
 description_zh: >-
   部署大量并行子智能体处理数据密集型任务，如批量处理上千份文档、分析数据集和批量生成内容，支持配置集群规模、任务分发、结果汇总、进度跟踪和失败恢复。适合数据任务而非代码改动。
 examples_zh:
   - "派一组智能体并行处理这 1000 份用户访谈文档，最后汇总成一份主题报告"
   - "用集群模式对这份 CSV 做批量情感分析，出错时自动重试并输出 JSON"
-examples_ar:
-  - "استخدم نشر أسراب الوكلاء لهذه المهمة"
-  - "ساعدني في تطبيق نشر أسراب الوكلاء على مشروعي الحالي"
 ---
 
 # Agent Swarm Deployer

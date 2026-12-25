@@ -1,6 +1,5 @@
 ---
 name: "analyzing-usb-device-connection-history"
-name_ar: "تحليل سجل اتصال أجهزة USB"
 description: >-
   Correlate Windows registry keys (USBSTOR, MountedDevices), Event Logs, and setupapi.dev.log to reconstruct USB device connection history, first/last-plugged timestamps, and drive letter mappings. Use when investigating removable media usage, tracking device provenance, or building a timeline for suspected data exfiltration.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - usb
   - device
@@ -19,14 +17,10 @@ examples:
   - Use analyzing usb device connection history for this task
   - Help me apply analyzing usb device connection history to my current project
 name_zh: "USB 设备连接历史分析"
-description_ar: "يربط مفاتيح سجل Windows (USBSTOR وMountedDevices) وسجلات الأحداث وsetupapi.dev.log لإعادة بناء سجل اتصال أجهزة USB وطوابع أول/آخر توصيل وتعيينات أحرف محركات الأقراص. يُستخدم عند التحقيق في استخدام الوسائط القابلة للإزالة أو تتبع مصدر الجهاز أو بناء خط زمني لاشتباه تسريب البيانات."
 description_zh: "关联 Windows 注册表（USBSTOR、MountedDevices）、事件日志和 setupapi.dev.log，重建 USB 设备的连接历史、首次与最后插入时间以及盘符映射；适用于调查移动介质使用、设备来源追溯和外泄时间线构建。"
 examples_zh:
   - "还原这台电脑连接过哪些 U 盘以及对应的盘符和首次插入时间"
   - "从注册表和事件日志找出最近插入过这台主机的外部存储设备"
-examples_ar:
-  - "استخدم تحليل سجل اتصال أجهزة USB لهذه المهمة"
-  - "ساعدني في تطبيق تحليل سجل اتصال أجهزة USB على مشروعي الحالي"
 ---
 
 # Analyzing USB Device Connection History

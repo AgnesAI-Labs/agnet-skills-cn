@@ -1,6 +1,5 @@
 ---
 name: "aerj-rebuttal"
-name_ar: "ردّ AERJ"
 description: >-
   Use when writing the response to an American Educational Research Journal (AERJ) revise-and-resubmit. AERJ R&Rs come back through the handling editor and multiple masked reviewers, so the response must convert each reviewer while keeping the editor confident the revision is convergent. Structures the response letter; it does not fabricate new results.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - aerj
   - rebuttal
@@ -17,14 +15,10 @@ examples:
   - Use aerj rebuttal for this task
   - Help me apply aerj rebuttal to my current project
 name_zh: "《American Educational Research Journal》审稿回复"
-description_ar: "يُستخدم عند كتابة الرد على مراجعة وإعادة تقديم في American Educational Research Journal (AERJ). تعود R&R في AERJ عبر المحرر المسؤول ومحكمين متعددين مجهولي الهوية، لذا يجب أن يحوّل الرد كل محكم مع إبقاء المحرر واثقًا أن المراجعة متقاربة. يهيكل خطاب الرد؛ ولا يختلق نتائج جديدة."
 description_zh: "为《American Educational Research Journal》（AERJ）的 R&R 撰写答复信：通过责任编辑和多位匿名审稿人，逐条回应每条意见，化解审稿人之间的冲突并维持修改稿论点连贯，不编造新结果。"
 examples_zh:
   - "AERJ 给了 R&R，两位审稿人的要求互相冲突，回复信该怎么协调？"
   - "帮我按意见逐条起草给 AERJ 编辑和审稿人的答复信"
-examples_ar:
-  - "استخدم ردّ AERJ لهذه المهمة"
-  - "ساعدني في تطبيق ردّ AERJ على مشروعي الحالي"
 ---
 
 # R&R Rebuttal (aerj-rebuttal)

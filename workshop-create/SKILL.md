@@ -1,23 +1,17 @@
 ---
 name: workshop-create
-name_ar: "إنشاء ورشة عمل"
 name_zh: "工作坊创建"
-description_ar: "ينشئ ورشة عمل جديدة أو يستخدم مجلدًا قائمًا كورشة عمل. يتعامل مع مسارين: (A) استخدام مجلد محلي قائم يشير إليه المشغّل، أو (B) إنشاء مستودع GitHub خاص جديد في الحساب المسجّل دخوله. لا ينشئ أبدًا مستودعًا داخل مستودع آخر."
 description: "Create a new workshop or use an existing directory as one. Handles two paths: (A) use an existing local directory the operator points at, or (B) create a new private GitHub repo in the signed-in account. Never creates a repo inside another repo."
 description_zh: "创建新的工作坊或把现有目录指定为工作坊（工作台台位的根目录）：既可指向已有本地目录，也可在登录账号下新建私有 GitHub 仓库；绝不在另一个仓库里建仓库。要开新工作坊时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Create a new workshop for this project"
   - "Use this folder as the workshop root"
 examples_zh:
   - "为这个项目建一个新工作坊"
   - "把这个目录当作工作坊根目录"
-examples_ar:
-  - "أنشئ ورشة عمل جديدة لهذا المشروع"
-  - "استخدم هذا المجلد كجذر لورشة العمل"
 author: GitHub
 version: 1.0.0
 tags:

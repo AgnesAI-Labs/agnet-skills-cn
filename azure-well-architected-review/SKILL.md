@@ -1,23 +1,17 @@
 ---
 name: azure-well-architected-review
-name_ar: "مراجعة Azure Well-Architected"
 name_zh: "Azure 架构评审"
-description_ar: "إجراء مراجعة Azure Well-Architected Framework لـ IaC وبِنية حمل العمل الحالية، مع إنشاء نتائج ومشكلات GitHub للتحسينات."
 description: Perform an Azure Well-Architected Framework review of the current workload IaC and architecture, generating findings and GitHub issues for improvements.
 description_zh: "按 Azure Well-Architected 框架对当前工作负载的 IaC 与架构做结构化评审，识别五大支柱风险并为改进项创建 GitHub issue。做云架构健康检查时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Run a Well-Architected review on our workload"
   - "Find risks across the five WAF pillars"
 examples_zh:
   - "对我们的工作负载做一次 WAF 评审"
   - "从五大支柱找出架构风险"
-examples_ar:
-  - "أجرِ مراجعة Well-Architected لحمل العمل لدينا"
-  - "ابحث عن المخاطر عبر أركان WAF الخمسة"
 author: GitHub
 version: 1.0.0
 tags:

@@ -1,23 +1,17 @@
 ---
 name: optimize-simplicite-logs
-name_ar: "تحسين سجلات Simplicité"
 name_zh: "Simplicité 日志解析"
-description_ar: "إمكانية تحليل سجلات Simplicité من ملف `.txt` خام، وتصفية الحقول لتقليل الضجيج، وإخراج النتيجة بصيغة JSON منظمة."
 description: "capability to parse Simplicité logs from a raw `.txt` file, filter fields to reduce noise, and output the result as structured JSON."
 description_zh: "解析 Simplicité 的原始 .txt 日志、过滤字段降噪并输出结构化 JSON，可节省约 56% 的 AI 上下文 token。要处理 Simplicité 日志时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Parse this Simplicite log into JSON"
   - "Filter the noisy fields first"
 examples_zh:
   - "把这份 Simplicité 日志解析成 JSON"
   - "先把噪声字段过滤掉"
-examples_ar:
-  - "حلّل سجل Simplicite هذا إلى JSON"
-  - "صفِّ الحقول المزعجة أولاً"
 author: GitHub
 version: 1.0.0
 tags:

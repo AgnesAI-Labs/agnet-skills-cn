@@ -1,6 +1,5 @@
 ---
 name: typeorm
-name_ar: "TypeORM لربط قواعد البيانات"
 description: >-
   TypeORM is an ORM for TypeScript and JavaScript that maps decorated classes to
   tables in PostgreSQL, MySQL, MariaDB, SQLite, SQL Server, Oracle and other
@@ -15,7 +14,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - orm
   - typescript
@@ -26,15 +24,11 @@ examples:
   - Use typeorm for this task
   - Help me apply typeorm to my current project
 name_zh: "TypeORM 数据持久化"
-description_ar: "TypeORM مكتبة ORM لـ TypeScript وJavaScript تربط الأصناف المزيّنة بجداول في PostgreSQL وMySQL وMariaDB وSQLite وSQL Server وOracle وقواعد بيانات أخرى. يُستخدم عندما يطلب المستخدم تعريف الكيانات والعلاقات أو الاستعلام عبر المستودعات أو QueryBuilder أو إعداد DataSource أو إنشاء الترحيلات وتشغيلها أو ترقية مشروع من TypeORM 0.3 إلى 1.x، مثل «إضافة عمود مع ترحيل» أو «migration:generate لا يستطيع فتح data-source.ts» أو «findOneBy يرمي خطأ عند قيمة undefined بعد الترقية»."
 description_zh: >-
   TypeORM 是面向 TypeScript 和 JavaScript 的 ORM，支持通过装饰器定义实体与关联、用 Repository 或 QueryBuilder 查询、生成执行迁移，并覆盖从 0.3 到 1.x 的升级。
 examples_zh:
   - "帮我给 User 实体加一个 avatar 字段，并生成对应的 TypeORM 迁移文件"
   - "这个项目从 TypeORM 0.3 升到 1.x 后 findOneBy 报错，帮我排查并改完"
-examples_ar:
-  - "استخدم TypeORM لربط قواعد البيانات لهذه المهمة"
-  - "ساعدني في تطبيق TypeORM لربط قواعد البيانات على مشروعي الحالي"
 ---
 
 # TypeORM — TypeScript ORM for SQL Databases

@@ -1,6 +1,5 @@
 ---
 name: ceo-advisor
-name_ar: "مستشار الرئيس التنفيذي"
 description: >-
   Advice for a CEO or founder on running the company: board and investor
   trouble, raise or cut, strategy bets, org and culture. Load whenever the user
@@ -11,7 +10,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - ceo
   - advisor
@@ -19,15 +17,11 @@ examples:
   - Use ceo advisor for this task
   - Help me apply ceo advisor to my current project
 name_zh: "CEO 战略顾问"
-description_ar: "نصائح لرئيس تنفيذي أو مؤسس حول إدارة الشركة: مشكلات المجلس والمستثمرين، والرفع أم الخفض، ورهانات الاستراتيجية، والتنظيم والثقافة. حمّلها كلما تحدث المستخدم كرئيس تنفيذي أو مؤسس عن قرار على مستوى الشركة."
 description_zh: >-
   面向 CEO 和创始人的公司经营决策建议，涵盖董事会与投资人关系、融资或收缩、战略押注、组织与文化等议题。
 examples_zh:
   - "董事会对我这季度的增长放缓有质疑，帮我梳理汇报思路"
   - "公司现金只够撑八个月，该融资还是裁员，帮我分析一下"
-examples_ar:
-  - "استخدم مستشار الرئيس التنفيذي لهذه المهمة"
-  - "ساعدني في تطبيق مستشار الرئيس التنفيذي على مشروعي الحالي"
 ---
 
 # CEO Advisor

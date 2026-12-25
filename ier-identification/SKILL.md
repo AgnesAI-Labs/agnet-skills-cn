@@ -1,6 +1,5 @@
 ---
 name: "ier-identification"
-name_ar: "التعريف في IER"
 description: >-
   Use when the identification argument is the bottleneck for an International Economic Review (IER) manuscript — structural parameter identification, empirical causal identification, or for a theory result, what makes it tightly pinned. Stress-tests the data-to-object mapping to IER's rigor bar; it does not run the estimation.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ier
   - identification
@@ -17,14 +15,10 @@ examples:
   - Use ier identification for this task
   - Help me apply ier identification to my current project
 name_zh: "《International Economic Review》识别策略"
-description_ar: "استخدمه عندما تكون حجة التعريف عنق الزجاجة لمخطوطة في International Economic Review (IER) — تعريف المعلمات البنيوية، أو التعريف السببي التجريبي، أو لنتيجة نظرية ما يجعلها مثبتة بدقة. يختبر بصرامة ربط البيانات بالكائن مقابل معيار الصرامة في IER؛ ولا يشغّل التقدير."
 description_zh: "当识别论证成为 International Economic Review 稿件瓶颈时，检验结构参数识别、实证因果识别或理论结果的紧致性，按 IER 的严谨标准审查数据到研究对象的映射，不代跑估计。"
 examples_zh:
   - "审稿人说我的结果只是标定，帮我把 IER 这篇结构模型的识别论证补强"
   - "我这篇因果推断只用了 OLS 加控制变量，按 IER 的标准该怎么加强识别？"
-examples_ar:
-  - "استخدم التعريف في IER لهذه المهمة"
-  - "ساعدني في تطبيق التعريف في IER على مشروعي الحالي"
 ---
 
 # Identification Strategy (ier-identification)

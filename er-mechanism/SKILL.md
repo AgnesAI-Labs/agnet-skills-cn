@@ -1,6 +1,5 @@
 ---
 name: "er-mechanism"
-name_ar: "آلية ER"
 description: >-
   Use when designing or writing the mechanism analysis for an Economic-Research empirical manuscript. Enforces the post-江艇(2022) paradigm — estimate D→M with the main identification strategy and argue M→Y from theory, instead of running mediation step-wise / Sobel tests.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - er
   - mechanism
@@ -17,14 +15,10 @@ examples:
   - Use er mechanism for this task
   - Help me apply er mechanism to my current project
 name_zh: "《经济研究》机制分析"
-description_ar: "استخدمها عند تصميم أو كتابة تحليل الآلية لمخطوطة تجريبية في Economic Research. تفرض نموذج ما بعد Jiang Ting (2022) — تقدير D→M باستراتيجية التحديد الرئيسية، والدفاع عن M→Y نظريًا، بدل تشغيل الوساطة خطوة بخطوة / اختبارات Sobel."
 description_zh: "按江艇（2022）后的范式设计并撰写《经济研究》的机制分析：不跑中介效应逐步法或 Sobel 检验，而是用主回归相同的识别策略估计 D→M，再靠经济学理论论证 M→Y，并组织为三段式写作。"
 examples_zh:
   - "审稿人问我论文的机制，我们原来打算跑 Baron-Kenny 三步法，这样在《经济研究》会被枪毙吗？"
   - "帮我按《经济研究》的机制分析范式写 D→M 的实证段和 M→Y 的理论论证"
-examples_ar:
-  - "استخدم آلية ER لهذه المهمة"
-  - "ساعدني في تطبيق آلية ER على مشروعي الحالي"
 ---
 
 # 机制分析（er-mechanism）

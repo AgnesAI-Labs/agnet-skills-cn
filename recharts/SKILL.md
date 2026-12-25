@@ -1,6 +1,5 @@
 ---
 name: recharts
-name_ar: "مخططات Recharts"
 description: >-
   Recharts is a composable charting library for React that renders responsive
   SVG charts. Use when a user asks to create line charts, bar charts, area
@@ -12,7 +11,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - charts
   - react
@@ -23,15 +21,11 @@ examples:
   - Use recharts for this task
   - Help me apply recharts to my current project
 name_zh: "Recharts 图表组件"
-description_ar: "Recharts مكتبة مخططات قابلة للتركيب لـ React ترسم مخططات SVG متجاوبة. استخدمه عندما يطلب المستخدم إنشاء مخططات خطية أو شريطية أو مساحية أو دائرية أو تصورات لوحات معلومات مركبة باستخدام مكتبة مكونات Recharts."
 description_zh: >-
   基于 React 的可组合图表库，用组件树方式渲染响应式 SVG 图表，支持折线图、柱状图、面积图、饼图、散点图和混合图表。
 examples_zh:
   - "用 Recharts 画一个实际营收对比目标的柱状图，并加一条目标线"
   - "这个 Recharts 图表的 tooltip 太丑，帮我自定义样式"
-examples_ar:
-  - "استخدم مخططات Recharts لهذه المهمة"
-  - "ساعدني في تطبيق مخططات Recharts على مشروعي الحالي"
 ---
 
 # Recharts — React Charting Library

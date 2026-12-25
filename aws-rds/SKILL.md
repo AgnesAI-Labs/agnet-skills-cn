@@ -1,6 +1,5 @@
 ---
 name: aws-rds
-name_ar: "Amazon RDS"
 description: >-
   Amazon RDS is AWS's managed relational database service: it provisions MySQL,
   PostgreSQL, MariaDB, Oracle, SQL Server and Aurora databases and handles
@@ -15,7 +14,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - aws
   - rds
@@ -26,15 +24,11 @@ examples:
   - Use aws rds for this task
   - Help me apply aws rds to my current project
 name_zh: "Amazon RDS 数据库"
-description_ar: "Amazon RDS خدمة قواعد بيانات علائقية مُدارة من AWS: تجهّز قواعد بيانات MySQL وPostgreSQL وMariaDB وOracle وSQL Server وAurora وتتولى النسخ الاحتياطي والترقيع وتجاوز الفشل. استخدم هذه المهارة مع AWS CLI لإنشاء مثيل Multi-AZ أو عنقود Aurora Serverless v2 أو نسخ قراءة أو لقطات واستعادة إلى نقطة زمنية أو مجموعات معلمات وكلمات مرور مُدارة بـ Secrets Manager، أو عندما يسأل المستخدم كيف يعد أو ينسخ احتياطيًا أو يوسّع أو يراقب قاعدة بيانات على RDS."
 description_zh: >-
   通过 AWS CLI 管理 RDS 关系型数据库，创建多可用区实例、Aurora Serverless v2 集群、只读副本与快照，配置参数组、时间点恢复和 Secrets Manager 密码。
 examples_zh:
   - "帮我用 AWS CLI 创建一个多可用区的生产 PostgreSQL 实例"
   - "给现有的 RDS 实例加一个只读副本并配置自动备份"
-examples_ar:
-  - "استخدم Amazon RDS لهذه المهمة"
-  - "ساعدني في تطبيق Amazon RDS على مشروعي الحالي"
 ---
 
 # AWS RDS

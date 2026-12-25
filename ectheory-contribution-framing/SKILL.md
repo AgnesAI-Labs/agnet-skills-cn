@@ -1,6 +1,5 @@
 ---
 name: "ectheory-contribution-framing"
-name_ar: "تأطير إسهام Econometric Theory"
 description: >-
   Use to frame the central result of an Econometric Theory (ET) paper so its generality and importance are legible — stating the theorem and its scope up front, choosing Article vs Miscellanea framing, and matching the new editorial program's themed directions.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ectheory
   - contribution
@@ -18,14 +16,10 @@ examples:
   - Use ectheory contribution framing for this task
   - Help me apply ectheory contribution framing to my current project
 name_zh: "《Econometric Theory》贡献凝练"
-description_ar: "استخدمها لتأطير النتيجة المركزية لورقة Econometric Theory (ET) بحيث تُقرأ عموميتها وأهميتها — صياغة النظرية ونطاقها في المقدمة، واختيار تأطير Article مقابل Miscellanea، ومطابقة الاتجاهات المواضيعية للبرنامج التحريري الجديد."
 description_zh: "凝练 Econometric Theory 论文的核心结果，让一般性和重要性一眼可读：开头就陈述定理及其适用范围，在 Article 与 Miscellanea 两种体裁间选择，并对齐期刊 2026 年新设的主题方向。"
 examples_zh:
   - "帮我给这篇 Econometric Theory 论文写一段两句话的主定理和适用范围概括"
   - "我的理论结果比较多，该按 Article 还是 Miscellanea 来组织投稿？"
-examples_ar:
-  - "استخدم تأطير إسهام Econometric Theory لهذه المهمة"
-  - "ساعدني في تطبيق تأطير إسهام Econometric Theory على مشروعي الحالي"
 ---
 
 # Contribution Framing (ectheory-contribution-framing)

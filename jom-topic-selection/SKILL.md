@@ -1,6 +1,5 @@
 ---
 name: "jom-topic-selection"
-name_ar: "اختيار الموضوع في JOM"
 description: >-
   Use when shaping or screening a research question for the Journal of Operations Management (JOM) — testing whether operations is genuinely at the heart of the question, whether the work can be empirical, and which of JOM's 12 Departments should route it (vs. analytical OM venues like M&SOM / Management Science / Operations Research).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jom
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use jom topic selection for this task
   - Help me apply jom topic selection to my current project
 name_zh: "《Journal of Operations Management》选题定位"
-description_ar: "استخدم هذه المهارة عند صياغة سؤال بحثي أو فحصه لمجلة أبحاث العمليات (Journal of Operations Management، JOM) — اختبار ما إذا كانت العمليات في صميم السؤال فعلاً، وما إذا كان العمل يمكن أن يكون تجريبياً، وأي من أقسام JOM الاثني عشر ينبغي أن يوجّهه (مقابل منصات OM التحليلية مثل M&SOM / Management Science / Operations Research)."
 description_zh: "打磨并筛选《Journal of Operations Management》（JOM）的研究问题：检验运营是否真正处于问题核心、研究能否做成实证，以及应路由到 JOM 十二个 Department 中的哪一个（而非 M&SOM、Management Science、Operations Research 等解析运营刊）。"
 examples_zh:
   - "我这个供应链选题运营只是背景，帮我判断适不适合投 JOM 还是解析运营期刊"
   - "帮我把这个运营管理想法筛选成 JOM 对口的研究问题，并建议投哪个 Department"
-examples_ar:
-  - "استخدم اختيار الموضوع في JOM لهذه المهمة"
-  - "ساعدني في تطبيق اختيار الموضوع في JOM على مشروعي الحالي"
 ---
 
 # Topic Selection & JOM Fit (jom-topic-selection)

@@ -1,6 +1,5 @@
 ---
 name: paperless-ngx
-name_ar: "Paperless-ngx"
 description: >-
   Paperless-ngx is a self-hosted document archive that OCRs scanned paper and
   PDFs, indexes the text, and lets you search and organise everything with tags,
@@ -16,7 +15,6 @@ license: Apache-2.0
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - paperless-ngx
   - document-management
@@ -27,15 +25,11 @@ examples:
   - Use paperless ngx for this task
   - Help me apply paperless ngx to my current project
 name_zh: "Paperless-ngx 文档归档"
-description_ar: "Paperless-ngx أرشيف مستندات ذاتي الاستضافة يجري OCR على الورق الممسوح وملفات PDF، ويفهرس النص، ويتيح البحث عن كل شيء وتنظيمه بوسوم ومراسلين وحقول مخصصة. استخدمه عندما يطلب المستخدم «إعداد مكتب بلا ورق» أو «رقمنة مستنداتي الممسوحة وأرشفتها» أو «استضافة نظام إدارة مستندات ذاتيًا» أو «رفع ملفات PDF عبر API» أو «البحث في أرشيفي حسب المراسل أو الوسم» أو «أتمتة Paperless-ngx». يغطي نشر Docker Compose ومجلد الاستهلاك واستدعاءات REST API المصدّقة بالرمز والتعديلات المجمّعة والتصدير."
 description_zh: >-
   Paperless-ngx 是自托管的文档归档系统，对扫描件和 PDF 做 OCR 并建立全文索引，支持按标签、通信方和自定义字段整理，可通过 Docker Compose 部署和 REST API 自动化管理。
 examples_zh:
   - "用 Docker Compose 部署 Paperless-ngx，并把这张电费扫描件上传归档"
   - "通过 API 搜索归档里某供应商的发票，导出这个月的文件列表"
-examples_ar:
-  - "استخدم Paperless-ngx لهذه المهمة"
-  - "ساعدني في تطبيق Paperless-ngx على مشروعي الحالي"
 ---
 
 # Paperless-ngx — self-hosted, OCR-searchable document archive

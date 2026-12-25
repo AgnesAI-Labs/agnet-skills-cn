@@ -1,6 +1,5 @@
 ---
 name: pagerduty
-name_ar: "PagerDuty"
 description: >-
   Configure PagerDuty for incident management, on-call scheduling, alert
   routing, and escalation policies. Use when a user needs to set up PagerDuty
@@ -12,7 +11,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - pagerduty
   - incident-management
@@ -23,15 +21,11 @@ examples:
   - Use pagerduty for this task
   - Help me apply pagerduty to my current project
 name_zh: "PagerDuty 事件响应"
-description_ar: "اضبط PagerDuty لإدارة الحوادث وجدولة المناوبات وتوجيه التنبيهات وسياسات التصعيد. استخدمه عندما يحتاج المستخدم إلى إعداد خدمات PagerDuty، أو إنشاء سياسات تصعيد، أو ضبط التكامل مع أدوات المراقبة، أو إدارة دورات المناوبة، أو أتمتة تدفقات إدارة الحوادث."
 description_zh: >-
   配置 PagerDuty 的事件管理、值班排班、告警路由和升级策略，可通过 Events API 发送告警、通过 REST API 自动化事件流程并对接监控工具。
 examples_zh:
   - "支付服务挂了，帮我触发 PagerDuty 告警通知值班工程师"
   - "查一下现在 PagerDuty 上是谁值班，并创建一个新的升级策略"
-examples_ar:
-  - "استخدم PagerDuty لهذه المهمة"
-  - "ساعدني في تطبيق PagerDuty على مشروعي الحالي"
 ---
 
 # PagerDuty

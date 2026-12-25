@@ -1,6 +1,5 @@
 ---
 name: hypogenic
-name_ar: "HypoGeniC"
 description: >-
   Plans and audits use of ChicagoHAI HypoGeniC/HypoRefine for LLM-assisted
   hypothesis generation from labeled text datasets. Use for the `hypogenic`
@@ -12,22 +11,17 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - hypogenic
 examples:
   - Use hypogenic for this task
   - Help me apply hypogenic to my current project
 name_zh: "HypoGeniC 假设生成"
-description_ar: "يخطط ويدقق استخدام ChicagoHAI HypoGeniC/HypoRefine لتوليد الفرضيات بمساعدة LLM من مجموعات بيانات نصية موسومة. استخدمه لحزمة `hypogenic` وإعدادات مهامها وبنوك الفرضيات أو مجموعات بيانات HypoBench — وليس لصياغة الفرضيات يدويًا أو التحقق العلمي."
 description_zh: >-
   规划并审查 ChicagoHAI HypoGeniC 和 HypoRefine 在带标签文本数据集上的大语言模型辅助假设生成，涵盖 hypogenic 包、任务配置、假设库和 HypoBench 数据集，不涉及人工假设构建或科学验证。
 examples_zh:
   - "帮我用 hypogenic 在一份带标签的评论数据集上跑 HypoGeniC 并检查生成的假设库"
   - "审查这次 HypoRefine 实验的配置和输出，确认成本和隐私边界是否合规"
-examples_ar:
-  - "استخدم HypoGeniC لهذه المهمة"
-  - "ساعدني في تطبيق HypoGeniC على مشروعي الحالي"
 ---
 
 # HypoGeniC

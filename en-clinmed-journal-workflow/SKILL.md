@@ -1,6 +1,5 @@
 ---
 name: "en-clinmed-journal-workflow"
-name_ar: "سير عمل مجلات الطب السريري"
 description: >-
   Use when deciding which English specialty clinical-medicine journal skill to invoke next, comparing fit across the 30-journal clinical-medicine roadmap, or routing a manuscript before venue-specific re-framing. Routes by specialty, study design (RCT / observational / diagnostic-accuracy / review), and evidence strength, and flags trial registration and the reporting checklist as prerequisites.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - en
   - clinmed
@@ -19,14 +17,10 @@ examples:
   - Use en clinmed journal workflow for this task
   - Help me apply en clinmed journal workflow to my current project
 name_zh: "英文临床医学期刊工作流"
-description_ar: "استخدمها عند تقرير أي مهارة مجلة إنجليزية في الطب السريري التخصصي تستدعيها تاليًا، أو مقارنة الملاءمة عبر خريطة الـ 30 مجلة للطب السريري، أو توجيه مخطوطة قبل إعادة التأطير الخاص بالمنصة. توجّه حسب التخصص، وتصميم الدراسة (RCT / رصدي / دقة تشخيصية / مراجعة)، وقوة الدليل، وتشير إلى تسجيل التجارب وقائمة الإبلاغ كمتطلبات مسبقة."
 description_zh: "英文专科临床医学期刊的投稿路由：覆盖 30 本临床医学期刊路线图，按专科、研究设计（RCT、观察性研究、诊断准确性、综述）和证据强度分类，并把试验注册与报告清单作为前提条件，再转入对应单刊技能。"
 examples_zh:
   - "我这项心内科 RCT 想投英文专科期刊，帮我按指南和专科筛一下候选刊"
   - "这篇肿瘤观察性研究还没做试验注册，临床医学期刊工作流会提醒哪些前置要求"
-examples_ar:
-  - "استخدم سير عمل مجلات الطب السريري لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل مجلات الطب السريري على مشروعي الحالي"
 ---
 
 # Clinical-medicine journal workflow (en-clinmed-journal-workflow)

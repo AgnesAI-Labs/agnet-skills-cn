@@ -1,6 +1,5 @@
 ---
 name: "conbio-review-process"
-name_ar: "عملية مراجعة Conservation Biology"
 description: >-
   Use to understand how Conservation Biology evaluates a manuscript — double-blind peer review (adopted 2014), editorial screening for scope/novelty/conservation relevance, the editorial-board structure, decision categories, and the Registered Reports route. Sets expectations and shapes the paper to survive review; it does not contact editors.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - conbio
   - review
@@ -18,14 +16,10 @@ examples:
   - Use conbio review process for this task
   - Help me apply conbio review process to my current project
 name_zh: "《Conservation Biology》审稿流程"
-description_ar: "استخدمه لفهم كيفية تقييم Conservation Biology للمخطوطة — مراجعة الأقران مزدوجة التعمية (اعتُمدت 2014)، والفرز التحريري للنطاق/الحداثة/ملاءمة الحفظ، وهيكل هيئة التحرير، وفئات القرار، ومسار Registered Reports. يضع التوقعات ويشكل الورقة لتصمد أمام المراجعة؛ ولا يتواصل مع المحررين."
 description_zh: "解释《Conservation Biology》如何评估稿件：2014 年起的双盲评审、编辑部对范围/新颖性/保护相关性的初筛、编委会结构、决定类别以及 Registered Reports 途径，适合投稿前预判直接拒稿理由或理解决定信。"
 examples_zh:
   - "我的稿子投 Conservation Biology 前会被编辑直接拒吗？"
   - "帮我解释 Conservation Biology 的双盲审稿流程和 Registered Reports 该怎么走"
-examples_ar:
-  - "استخدم عملية مراجعة Conservation Biology لهذه المهمة"
-  - "ساعدني في تطبيق عملية مراجعة Conservation Biology على مشروعي الحالي"
 ---
 
 # Review Process (conbio-review-process)

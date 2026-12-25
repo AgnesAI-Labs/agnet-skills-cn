@@ -1,6 +1,5 @@
 ---
 name: "icse-writing-style"
-name_ar: "أسلوب كتابة ICSE"
 description: >-
   Use when writing or revising an ICSE research-track paper, covering empirical-SE paper anatomy, research questions as the load-bearing structure, the threats-to-validity section the community expects, practitioner-grounded motivation, calibrated claims, and fitting a complete study into ten ACM `sigconf` pages.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - icse
   - style
@@ -17,14 +15,10 @@ examples:
   - Use icse writing style for this task
   - Help me apply icse writing style to my current project
 name_zh: "ICSE 写作风格"
-description_ar: "استخدمه عند كتابة أو مراجعة ورقة مسار أبحاث ICSE، ويغطي تشريح ورقة هندسة البرمجيات التجريبية، وأسئلة البحث كهيكل حامل، وقسم تهديدات الصحة الذي يتوقعه المجتمع، والدافع المؤسس على الممارس، والادعاءات المعايَرة، ووضع دراسة كاملة في عشر صفحات ACM `sigconf`."
 description_zh: "针对 ICSE 研究主轨论文润色和改写，覆盖实证软件工程论文结构、以研究问题为主线、审稿人期待的效度威胁讨论、有从业者依据的动机、克制的论断，以及把完整研究压进 ACM sigconf 十页正文。"
 examples_zh:
   - "按 ICSE 的写作习惯重写我的引言和研究问题部分"
   - "帮我把效度威胁和动机写得更符合 ICSE 编辑的口味，同时压到十页以内"
-examples_ar:
-  - "استخدم أسلوب كتابة ICSE لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب كتابة ICSE على مشروعي الحالي"
 ---
 
 # ICSE Writing Style

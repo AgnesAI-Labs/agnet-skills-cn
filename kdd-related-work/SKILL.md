@@ -1,6 +1,5 @@
 ---
 name: "kdd-related-work"
-name_ar: "الأعمال ذات الصلة في KDD"
 description: >-
   Use when positioning a KDD submission against the data-mining lineage (prior KDD volumes, ICDM, SDM, WSDM, CIKM, WWW) and the ML flagships, handling venue misattribution traps, cross-cycle resubmission overlap, concurrent arXiv work, and the mechanism-contrast style of novelty argument that ACM SIGKDD reviewers expect.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - kdd
   - related
@@ -18,14 +16,10 @@ examples:
   - Use kdd related work for this task
   - Help me apply kdd related work to my current project
 name_zh: "KDD 相关工作"
-description_ar: "استخدمها عند تموضع تقديم KDD مقابل خط تعدين البيانات (أعداد KDD السابقة، وICDM، وSDM، وWSDM، وCIKM، وWWW) والمنتديات الرائدة في التعلم الآلي، مع التعامل مع مزالق الإحالة الخاطئة للأعمال، وتداخل إعادة التقديم عبر الدورات، والأعمال المتزامنة على arXiv، وأسلوب حجة الجدة القائم على تباين الآليات الذي يتوقعه محكّمو ACM SIGKDD."
 description_zh: "围绕 KDD 及其数据挖掘谱系（ICDM、SDM、WSDM、CIKM、WWW）梳理相关工作，避免会议归属错误，处理跨周期重投重叠和同期 arXiv 工作，用机制对比而非数字对比讲清创新点。"
 examples_zh:
   - "帮我核对 KDD 相关工作里每篇经典论文的会议归属和年份"
   - "我的方法在 KDD 有没有直接前作，帮我按机制差异重写相关工作"
-examples_ar:
-  - "استخدم الأعمال ذات الصلة في KDD لهذه المهمة"
-  - "ساعدني في تطبيق الأعمال ذات الصلة في KDD على مشروعي الحالي"
 ---
 
 # KDD Related Work

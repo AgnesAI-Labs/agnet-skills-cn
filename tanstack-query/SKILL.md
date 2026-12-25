@@ -1,6 +1,5 @@
 ---
 name: tanstack-query
-name_ar: "TanStack Query"
 description: >-
   TanStack Query (formerly React Query) fetches, caches and updates server data
   in React apps, replacing hand-written useEffect + useState fetching. Use it
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - react
   - data-fetching
@@ -24,15 +22,11 @@ examples:
   - Use tanstack query for this task
   - Help me apply tanstack query to my current project
 name_zh: "TanStack Query 数据缓存"
-description_ar: "TanStack Query (المعروفة سابقًا React Query) تجلب بيانات الخادم وتخزّنها مؤقتًا وتحدّثها في تطبيقات React، بدلًا من جلب useEffect + useState المكتوب يدويًا. استخدمه عندما يريد المستخدم التخزين المؤقت، أو إعادة الجلب في الخلفية، أو التحويرات بتحديثات متفائلة، أو التمرير اللانهائي، أو Suspense، أو الجلب المسبق من خادم Next.js بخطافات v5 مثل useQuery وuseMutation وuseInfiniteQuery."
 description_zh: >-
   使用 TanStack Query v5 在 React 中获取、缓存和更新服务端数据，涵盖查询缓存、后台重新获取、乐观更新、无限滚动和 Next.js 预取。
 examples_zh:
   - "用 useQuery 和 useMutation 重写这个页面的数据请求逻辑"
   - "用 useInfiniteQuery 实现一个滚动加载的订单列表"
-examples_ar:
-  - "استخدم TanStack Query لهذه المهمة"
-  - "ساعدني في تطبيق TanStack Query على مشروعي الحالي"
 ---
 
 # TanStack Query

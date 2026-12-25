@@ -1,6 +1,5 @@
 ---
 name: "gcb-revision-and-rebuttal"
-name_ar: "التنقيح والرد لمجلة GCB"
 description: >-
   Use when writing the response to a Global Change Biology (GCB) revise decision. A revision must address every reviewer point with evidence, defend the global-change mechanism and uncertainty treatment, and keep the archived data/code in sync. Structures the response letter; it does not fabricate new results.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - gcb
   - revision
@@ -18,14 +16,10 @@ examples:
   - Use gcb revision and rebuttal for this task
   - Help me apply gcb revision and rebuttal to my current project
 name_zh: "《Global Change Biology》审稿回复"
-description_ar: "يُستخدم عند كتابة الرد على قرار التنقيح في Global Change Biology (GCB). يجب أن يعالج التنقيح كل نقطة للمراجع بالدليل، ويدافع عن آلية التغير العالمي ومعالجة عدم اليقين، ويحافظ على تزامن البيانات/الكود المؤرشفة. يبني بنية خطاب الرد؛ ولا يختلق نتائج جديدة."
 description_zh: "针对 Global Change Biology 的大修或小修决定撰写回复信并修改稿件，逐条用证据回应机制、尺度、不确定性和可复现性问题，同时保持正文与已归档数据代码一致。"
 examples_zh:
   - "GCB 大修意见回来了，帮我组织逐条回复并突出机制和不确定性"
   - "修改 Global Change Biology 稿件时怎么同步更新归档的数据和代码版本？"
-examples_ar:
-  - "استخدم التنقيح والرد لمجلة GCB لهذه المهمة"
-  - "ساعدني في تطبيق التنقيح والرد لمجلة GCB على مشروعي الحالي"
 ---
 
 # Revision & Rebuttal (gcb-revision-and-rebuttal)

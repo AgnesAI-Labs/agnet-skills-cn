@@ -1,6 +1,5 @@
 ---
 name: "analyzing-ransomware-network-indicators"
-name_ar: "مؤشرات شبكة برامج الفدية"
 description: >-
   Identify ransomware-related network indicators, including C2 beaconing patterns, TOR exit node connections, data exfiltration flows, and encryption key exchange, by analyzing Zeek conn.log and NetFlow data. Use when threat hunting for active ransomware network activity or investigating suspected pre-encryption exfiltration during incident response.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - ransomware
   - network
@@ -18,14 +16,10 @@ examples:
   - Use analyzing ransomware network indicators for this task
   - Help me apply analyzing ransomware network indicators to my current project
 name_zh: "勒索软件网络指标分析"
-description_ar: "يحدد مؤشرات الشبكة المرتبطة ببرامج الفدية، بما في ذلك أنماط نبضات C2 واتصالات عقد خروج TOR وتدفقات تسريب البيانات وتبادل مفاتيح التشفير، عبر تحليل Zeek conn.log وبيانات NetFlow. يُستخدم عند البحث عن نشاط شبكي نشط لبرامج الفدية أو التحقيق في اشتباه تسريب قبل التشفير أثناء الاستجابة للحوادث."
 description_zh: "分析 Zeek conn.log 与 NetFlow 数据，识别勒索软件相关的网络指标，包括 C2 回连 beacon、TOR 出口节点连接、大规模外泄流量和加密密钥交换；适用于威胁狩猎或事件响应中排查加密前的数据外传。"
 examples_zh:
   - "用 Zeek conn.log 找加密开始前有没有大流量外传到可疑地址"
   - "分析这批 NetFlow 里有没有连接 TOR 出口节点和周期性 C2 回连"
-examples_ar:
-  - "استخدم مؤشرات شبكة برامج الفدية لهذه المهمة"
-  - "ساعدني في تطبيق مؤشرات شبكة برامج الفدية على مشروعي الحالي"
 ---
 
 # Analyzing Ransomware Network Indicators

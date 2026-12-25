@@ -1,6 +1,5 @@
 ---
 name: "telnyx-whatsapp-python"
-name_ar: "WhatsApp — Python SDK"
 description: >-
   Send WhatsApp messages, manage templates, WABAs, and phone numbers via the Telnyx WhatsApp Business API.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - whatsapp
@@ -18,14 +16,10 @@ examples:
   - Use telnyx whatsapp python for this task
   - Help me apply telnyx whatsapp python to my current project
 name_zh: "Telnyx WhatsApp 消息（Python）"
-description_ar: "أرسل رسائل WhatsApp، وأدِر القوالب وWABAs وأرقام الهاتف عبر Telnyx WhatsApp Business API."
 description_zh: "用 Python SDK 调用 Telnyx WhatsApp Business API 发送消息，管理消息模板、WABA 账户和 WhatsApp 号码。"
 examples_zh:
   - "用 Python SDK 发送一条 WhatsApp 模板消息"
   - "Python 里怎么查 Telnyx WhatsApp 号码和 WABA"
-examples_ar:
-  - "استخدم WhatsApp — Python SDK لهذه المهمة"
-  - "ساعدني في تطبيق WhatsApp — Python SDK على مشروعي الحالي"
 ---
 
 # Telnyx WhatsApp Business API - Python

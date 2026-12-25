@@ -1,6 +1,5 @@
 ---
 name: "analyzing-ransomware-encryption-mechanisms"
-name_ar: "تحليل آليات تشفير برامج الفدية"
 description: >-
   'Analyzes encryption algorithms, key management, and file encryption routines used by ransomware families to assess decryption feasibility, identify implementation weaknesses, and support recovery efforts. Covers AES, RSA, ChaCha20, and hybrid encryption schemes. Activates for requests involving ransomware cryptanalysis, encryption analysis, key recovery assessment, or ransomware decryption feasibility. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - ransomware
   - encryption
@@ -18,14 +16,10 @@ examples:
   - Use analyzing ransomware encryption mechanisms for this task
   - Help me apply analyzing ransomware encryption mechanisms to my current project
 name_zh: "勒索软件加密机制分析"
-description_ar: "يحلل خوارزميات التشفير وإدارة المفاتيح وروتينات تشفير الملفات التي تستخدمها عائلات برامج الفدية لتقييم جدوى فك التشفير وتحديد نقاط ضعف التنفيذ ودعم جهود الاستعادة. يغطي AES وRSA وChaCha20 ومخططات التشفير الهجين. يُفعَّل مع الطلبات المتعلقة بتحليل الشيفرة لبرامج الفدية أو تحليل التشفير أو تقييم استعادة المفاتيح أو جدوى فك تشفير برامج الفدية."
 description_zh: "分析勒索软件家族的加密算法、密钥管理和文件加密流程，涵盖 AES、RSA、ChaCha20 及混合加密方案，评估是否可能在不支付赎金的情况下解密，找出实现缺陷并支撑数据恢复和编写解密工具。"
 examples_zh:
   - "分析这个勒索样本的加密机制，看看密钥管理有没有缺陷可以写出解密工具"
   - "评估这个家族能不能不交赎金解密，重点看 ChaCha20 和 RSA 的实现"
-examples_ar:
-  - "استخدم تحليل آليات تشفير برامج الفدية لهذه المهمة"
-  - "ساعدني في تطبيق تحليل آليات تشفير برامج الفدية على مشروعي الحالي"
 ---
 
 # Analyzing Ransomware Encryption Mechanisms

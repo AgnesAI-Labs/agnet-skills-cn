@@ -1,6 +1,5 @@
 ---
 name: "geb-replication-and-data-policy"
-name_ar: "سياسة التكرار والبيانات في GEB"
 description: >-
   Use when planning data and code sharing for a Games and Economic Behavior (GEB) manuscript. GEB encourages but does NOT mandate a replication archive — unlike AER/Econometrica/JAE — so this skill helps you share well voluntarily and avoid assuming requirements that do not exist here.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - geb
   - replication
@@ -19,14 +17,10 @@ examples:
   - Use geb replication and data policy for this task
   - Help me apply geb replication and data policy to my current project
 name_zh: "《Games and Economic Behavior》复现与数据政策"
-description_ar: "يُستخدم عند التخطيط لمشاركة البيانات والكود لمخطوطة Games and Economic Behavior (GEB). تشجع GEB على أرشيف تكرار لكنها لا تُلزم به — خلافًا لـ AER/Econometrica/JAE — لذا تساعدك هذه المهارة على المشاركة الجيدة طوعًا وتجنب افتراض متطلبات غير موجودة هنا."
 description_zh: "规划 Games and Economic Behavior 的数据与代码共享：该刊鼓励但不强制要求复现归档，不同于 AER 等期刊，技能帮助自愿规范地分享实验数据、模拟代码和求解器输入。"
 examples_zh:
   - "Games and Economic Behavior 强制要求数据归档吗？我该主动共享哪些材料？"
   - "帮我整理 GEB 论文的实验数据和模拟代码并以合适方式公开"
-examples_ar:
-  - "استخدم سياسة التكرار والبيانات في GEB لهذه المهمة"
-  - "ساعدني في تطبيق سياسة التكرار والبيانات في GEB على مشروعي الحالي"
 ---
 
 # Replication & Data Policy (geb-replication-and-data-policy)

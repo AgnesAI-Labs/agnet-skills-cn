@@ -1,6 +1,5 @@
 ---
 name: laravel-dusk-skill
-name_ar: "Laravel Dusk"
 description: >-
   Generates Laravel Dusk browser tests in PHP. Chrome-based E2E testing for
   Laravel apps. Use when user mentions "Dusk", "Laravel Dusk",
@@ -12,7 +11,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - laravel
   - dusk
@@ -21,15 +19,11 @@ examples:
   - Use laravel dusk skill for this task
   - Help me apply laravel dusk skill to my current project
 name_zh: "Laravel Dusk 浏览器测试"
-description_ar: "يولّد اختبارات متصفح Laravel Dusk بلغة PHP. اختبارات E2E قائمة على Chrome لتطبيقات Laravel. استخدم هذه المهارة عند ذكر المستخدم «Dusk» أو «Laravel Dusk» أو «$browser->visit» أو «DuskTestCase». تُفعَّل عند: «Laravel Dusk»، «اختبار Dusk»، «$browser->visit»، «DuskTestCase»."
 description_zh: >-
   为 Laravel 应用生成基于 Chrome 的 Dusk 端到端浏览器测试，用 PHP 编写页面访问、表单交互和断言，也支持 TestMu AI 云端执行。
 examples_zh:
   - "给登录页写一个 Laravel Dusk 测试，验证输入正确密码后跳转到首页"
   - "用 $browser->visit 写个注册流程的 Dusk 测试并配置页面对象"
-examples_ar:
-  - "استخدم Laravel Dusk لهذه المهمة"
-  - "ساعدني في تطبيق Laravel Dusk على مشروعي الحالي"
 ---
 
 # Laravel Dusk Skill

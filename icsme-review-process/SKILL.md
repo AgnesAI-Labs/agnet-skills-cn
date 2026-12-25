@@ -1,6 +1,5 @@
 ---
 name: "icsme-review-process"
-name_ar: "عملية مراجعة ICSME"
 description: >-
   Use when reasoning about how an IEEE ICSME research submission is evaluated, covering double-anonymous review, the early-decision cut that issues Accept/Reject before the rebuttal, the "Response Recommended" author-response period, the single-round accept/reject model with no Major Revision, and how ICSME's process differs from FSE's journal-style round and ICSE's cycles.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - icsme
   - review
@@ -18,14 +16,10 @@ examples:
   - Use icsme review process for this task
   - Help me apply icsme review process to my current project
 name_zh: "ICSME 审稿流程"
-description_ar: "استخدمه عند التفكير في كيفية تقييم تقديم أبحاث IEEE ICSME، ويغطي المراجعة المزدوجة المجهولة، والقطع بالقرار المبكر الذي يصدر Accept/Reject قبل الرد، وفترة رد المؤلف «Response Recommended»، ونموذج القبول/الرفض بجولة واحدة بلا مراجعة كبرى، وكيف تختلف عملية ICSME عن جولة FSE بأسلوب المجلة ودورات ICSE."
 description_zh: "解释 ICSME 研究论文如何被评审：双匿名、在审稿回复前就给出 Accept/Reject 的早期决定筛选、仅对 Response Recommended 论文开放的作者答复，以及没有大修的单轮录用制，并对比 FSE 的期刊式流程与 ICSE 的双轮次。"
 examples_zh:
   - "ICSME 的早期决定筛选是怎么运作的，我的论文有机会进作者回复吗？"
   - "ICSME 的双匿名单轮审稿和 ICSE 的流程有什么区别？"
-examples_ar:
-  - "استخدم عملية مراجعة ICSME لهذه المهمة"
-  - "ساعدني في تطبيق عملية مراجعة ICSME على مشروعي الحالي"
 ---
 
 # ICSME Review Process

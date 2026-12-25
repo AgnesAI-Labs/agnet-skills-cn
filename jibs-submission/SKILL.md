@@ -1,6 +1,5 @@
 ---
 name: "jibs-submission"
-name_ar: "التقديم — JIBS"
 description: >-
   Use when running the final pre-submission preflight for a Journal of International Business Studies (JIBS) manuscript — the Springer Nature portal, double-blind anonymization, JIBS Style Guide formatting and the inclusive word limit, the DART Data Accessibility Statement and Code of Ethics, and required files. Checks readiness to submit; it does not handle the post-decision response (jibs-rebuttal).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jibs
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use jibs submission for this task
   - Help me apply jibs submission to my current project
 name_zh: "《Journal of International Business Studies》投稿检查"
-description_ar: "استخدمها عند إجراء الفحص النهائي قبل التقديم لمخطوطة Journal of International Business Studies (JIBS) — بوابة Springer Nature، والإخفاء مزدوج التعمية، وتنسيق دليل أسلوب JIBS وحد الكلمات الشامل، وبيان إمكانية الوصول إلى البيانات DART ومدونة الأخلاقيات، والملفات المطلوبة. تفحص جاهزية التقديم؛ ولا تدير الرد بعد القرار (jibs-rebuttal)."
 description_zh: "通过 Springer Nature 平台向《Journal of International Business Studies》（JIBS）投稿前的预检：双盲匿名、JIBS 体例指南和弹性的字数上限、DART 数据可访问性声明与伦理守则，以及所需文件清单。"
 examples_zh:
   - "这周要投 JIBS，帮我核对双盲匿名、标题页和 DART 数据声明是否齐全"
   - "帮我按 JIBS Style Guide 检查格式和字数是否在弹性上限内"
-examples_ar:
-  - "استخدم التقديم — JIBS لهذه المهمة"
-  - "ساعدني في تطبيق التقديم — JIBS على مشروعي الحالي"
 ---
 
 # Pre-Submission Preflight (jibs-submission)

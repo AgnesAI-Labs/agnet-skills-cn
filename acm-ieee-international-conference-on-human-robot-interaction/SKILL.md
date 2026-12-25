@@ -1,6 +1,5 @@
 ---
 name: "acm-ieee-international-conference-on-human-robot-interaction"
-name_ar: "مؤتمر HRI للتفاعل مع الروبوتات"
 description: >-
   Use when targeting ACM/IEEE International Conference on Human-Robot Interaction (HRI) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for human-robot interaction.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - acm
   - ieee
@@ -22,14 +20,10 @@ examples:
   - Use acm ieee international conference on human robot interaction for this task
   - Help me apply acm ieee international conference on human robot interaction to my current project
 name_zh: "ACM/IEEE HRI 会议匹配"
-description_ar: "يُستخدم عند استهداف ACM/IEEE International Conference on Human-Robot Interaction (HRI) أو تقرير مدى ملاءمة مخطوطة علوم حاسوب لهذا المحفل. يضبط ملاءمة المؤتمر، والتأطير، وعتبة الأدلة، وفحوص دورة التقديم، وموقف الرد، ومخاطر الرفض السريع (desk-reject) للتفاعل بين الإنسان والروبوت."
 description_zh: "判断人机机器人交互、社交机器人、协作机器人与长期交互研究是否适合 ACM/IEEE HRI，涵盖贡献定位、用户研究与机器人系统两类证据标准、投稿周期核查、审稿回复策略及桌拒风险。"
 examples_zh:
   - "我这篇关于社交机器人陪伴儿童的用户研究适合投 HRI 吗？"
   - "帮我按 HRI 的评审标准补强这篇协作机器人论文的研究设计和评估指标"
-examples_ar:
-  - "استخدم مؤتمر HRI للتفاعل مع الروبوتات لهذه المهمة"
-  - "ساعدني في تطبيق مؤتمر HRI للتفاعل مع الروبوتات على مشروعي الحالي"
 ---
 
 # ACM/IEEE International Conference on Human-Robot Interaction (HRI)

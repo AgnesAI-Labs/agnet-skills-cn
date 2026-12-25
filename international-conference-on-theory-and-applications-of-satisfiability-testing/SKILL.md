@@ -1,6 +1,5 @@
 ---
 name: "international-conference-on-theory-and-applications-of-satisfiability-testing"
-name_ar: "المؤتمر الدولي لنظرية وتطبيقات اختبار قابلية الإرضاء"
 description: >-
   Use when targeting International Conference on Theory and Applications of Satisfiability Testing (SAT) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for satisfiability.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - international
   - conference
@@ -20,14 +18,10 @@ examples:
   - Use international conference on theory and applications of satisfiability testing for this task
   - Help me apply international conference on theory and applications of satisfiability testing to my current project
 name_zh: "SAT 会议匹配"
-description_ar: "استخدمه عند الاستهداف في المؤتمر الدولي لنظرية وتطبيقات اختبار قابلية الإرضاء (SAT) أو عند تقرير مدى ملاءمة مخطوطة علوم حاسوب لهذه المنصة. يرمّز ملاءمة المؤتمر وتأطيره ومستوى الأدلة وفحوص دورة التقديم ونهج الرد على المراجعات ومخاطر الرفض الأولي لقابلية الإرضاء."
 description_zh: "判断 SAT 求解、MaxSAT、SMT 接口、证明复杂性、编码设计和求解器工程论文是否适合投 SAT 会议：要求求解器行为、证明或编码设计是核心，并提供会议定位、周期核查和桌拒风险提示。"
 examples_zh:
   - "我的 MaxSAT 求解器工程论文适合投 SAT 会议吗？"
   - "按 SAT 的评审口味帮我评估这篇编码复杂度的理论和实验贡献"
-examples_ar:
-  - "استخدم المؤتمر الدولي لنظرية وتطبيقات اختبار قابلية الإرضاء لهذه المهمة"
-  - "ساعدني في تطبيق المؤتمر الدولي لنظرية وتطبيقات اختبار قابلية الإرضاء على مشروعي الحالي"
 ---
 
 # International Conference on Theory and Applications of Satisfiability Testing (SAT)

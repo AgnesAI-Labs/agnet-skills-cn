@@ -1,6 +1,5 @@
 ---
 name: "jop-workflow"
-name_ar: "سير العمل في JOP"
 description: >-
   Use as the entry point for any The Journal of Politics (JOP) manuscript. Routes to the right JOP sub-skill based on where you are in the lifecycle and whether a Research Article (<= 35 pages) or a Short Article (<= 10 pages) fits. JOP counts pages, not words, and makes acceptance contingent on replicability. It dispatches; it does not draft content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jop
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use jop workflow for this task
   - Help me apply jop workflow to my current project
 name_zh: "《The Journal of Politics》项目流程"
-description_ar: "استخدم هذه المهارة كنقطة دخول لأي مخطوطة في مجلة السياسة (The Journal of Politics، JOP). توجّه إلى المهارة الفرعية المناسبة وفق موقعك في دورة الحياة وما إذا كانت Research Article (≤35 صفحة) أو Short Article (≤10 صفحات) تلائم العمل. يحسب JOP الصفحات لا الكلمات ويجعل القبول مشروطاً بقابلية التكرار. توزّع المهام ولا تصوغ المحتوى."
 description_zh: "《The Journal of Politics》（JOP）投稿总入口：根据稿件所处生命周期及研究论文（35 页以内）或短文（10 页以内）的类别，把你路由到合适的 JOP 子技能；它只负责分派，不写正文。"
 examples_zh:
   - "刚开始准备投 JOP，帮我按所处阶段和文章类别找出该用的子技能"
   - "JOP 稿件不知道下一步该改理论还是先管页数，帮我按流程路由并排优先级"
-examples_ar:
-  - "استخدم سير العمل في JOP لهذه المهمة"
-  - "ساعدني في تطبيق سير العمل في JOP على مشروعي الحالي"
 ---
 
 # JOP Workflow Router (jop-workflow)

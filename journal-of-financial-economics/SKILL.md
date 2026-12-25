@@ -1,6 +1,5 @@
 ---
 name: "journal-of-financial-economics"
-name_ar: "دليل التقديم إلى مجلة الاقتصاد المالي (JFE)"
 description: >-
   Use when targeting Journal of Financial Economics (JFE) or deciding whether a finance manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - financial
@@ -18,14 +16,10 @@ examples:
   - Use journal of financial economics for this task
   - Help me apply journal of financial economics to my current project
 name_zh: "《Journal of Financial Economics》期刊匹配"
-description_ar: "استخدم هذه المهارة عند استهداف مجلة الاقتصاد المالي (JFE) أو عند تحديد ما إذا كانت مخطوطة في التمويل تناسب هذه المجلة. تضمّن ملاءمة المجلة، وصياغة الإطار، ومعيار المنهج والأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، ومبادئ الرفض المكتبي."
 description_zh: "检查金融经济学稿件是否达到 Journal of Financial Economics（JFE）的高门槛，覆盖资产定价、公司金融、银行与家庭金融等方向，强调稳健性与识别的严格要求，帮助判断贡献重要性并规避常见的直接拒稿情形。"
 examples_zh:
   - "这篇关于银行杠杆的稿子能过 JFE 的稳健性门槛吗？"
   - "按 JFE 的标准预判可能出现哪些直接拒稿问题"
-examples_ar:
-  - "استخدم دليل التقديم إلى مجلة الاقتصاد المالي (JFE) لهذه المهمة"
-  - "ساعدني في تطبيق دليل التقديم إلى مجلة الاقتصاد المالي (JFE) على مشروعي الحالي"
 ---
 
 # Journal of Financial Economics (journal-of-financial-economics)

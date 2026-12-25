@@ -1,6 +1,5 @@
 ---
 name: "mind-literature-positioning"
-name_ar: "تحديد موقع الأدبيات في Mind"
 description: >-
   Use when positioning a Mind article against the existing philosophical literature so the thesis reads as a genuine move in a live debate. Mind readers are expert across analytic philosophy, so the paper must engage the canonical and current statements of the view it targets, not a strawman. Stakes the contribution; it does not write the literature section for you.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - mind
   - literature
@@ -18,14 +16,10 @@ examples:
   - Use mind literature positioning for this task
   - Help me apply mind literature positioning to my current project
 name_zh: "《Mind》文献定位"
-description_ar: "استخدمه عند تحديد موقع مقال في Mind مقابل الأدبيات الفلسفية القائمة بحيث تُقرأ الأطروحة كخطوة حقيقية في جدل حي. قرّاء Mind خبراء في الفلسفة التحليلية، لذا يجب أن يتفاعل المقال مع البيانات الكلاسيكية والحالية للرأي الذي يستهدفه، لا رجل قش. يثبّت المساهمة؛ ولا يكتب قسم الأدبيات عنك."
 description_zh: "把 Mind 论文放进当代分析哲学的活跃争论中，准确回应目标观点最强、最新的权威表述而非稻草人，让审稿人看到论文的实质推进；帮助确认贡献位置，不代写文献综述。"
 examples_zh:
   - "我的 Mind 论文审稿人说我在打稻草人，帮我重写文献定位"
   - "帮我梳理这个意识理论争论里我的论点真正反驳的是谁"
-examples_ar:
-  - "استخدم تحديد موقع الأدبيات في Mind لهذه المهمة"
-  - "ساعدني في تطبيق تحديد موقع الأدبيات في Mind على مشروعي الحالي"
 ---
 
 # Literature Positioning (mind-literature-positioning)

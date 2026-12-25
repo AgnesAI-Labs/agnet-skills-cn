@@ -1,6 +1,5 @@
 ---
 name: react-native
-name_ar: "React Native"
 description: >-
   Assists with building iOS and Android applications from a single TypeScript
   codebase using React Native. Use when implementing mobile UI components,
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - react-native
   - mobile
@@ -24,15 +22,11 @@ examples:
   - Use react native for this task
   - Help me apply react native to my current project
 name_zh: "React Native 移动开发"
-description_ar: "تساعد في بناء تطبيقات iOS وAndroid من قاعدة شيفرة TypeScript واحدة باستخدام React Native. استخدمها عند تنفيذ مكونات واجهة الجوال، أو التنقل، أو APIs الأجهزة الأصلية، أو تحسين الأداء، أو إعداد الاختبارات وخطوط CI لتطبيقات الجوال. كلمات التفعيل: react native، mobile app، ios، android، flatlist، reanimated."
 description_zh: >-
   使用 React Native 从单一 TypeScript 代码库构建 iOS 和 Android 应用，涵盖移动 UI 组件、导航、原生设备 API、性能优化以及测试和 CI 配置。
 examples_zh:
   - "帮我用 React Native 写一个带无限滚动信息流的页面"
   - "这个 RN 应用要接入指纹登录，用 Expo 的原生模块怎么做"
-examples_ar:
-  - "استخدم React Native لهذه المهمة"
-  - "ساعدني في تطبيق React Native على مشروعي الحالي"
 ---
 
 # React Native

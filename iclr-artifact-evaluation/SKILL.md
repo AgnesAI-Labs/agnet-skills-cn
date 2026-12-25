@@ -1,6 +1,5 @@
 ---
 name: "iclr-artifact-evaluation"
-name_ar: "تقييم مواد ICLR"
 description: >-
   Use when packaging ICLR code, data, checkpoints, demos, logs, and reproduction instructions for reviewers or post-acceptance release, including anonymized links and private OpenReview discussion-period sharing. Use when a reviewer asks for a missing repro path, when a public comment questions whether claims can be verified, or when converting an anonymous supplement into a durable post-acceptance release for the permanent ICLR record.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - iclr
   - artifact
@@ -18,14 +16,10 @@ examples:
   - Use iclr artifact evaluation for this task
   - Help me apply iclr artifact evaluation to my current project
 name_zh: "ICLR 产物评估"
-description_ar: "استخدمه عند تعبئة كود ICLR والبيانات ونقاط الفحص والعروض والسجلات وتعليمات إعادة الإنتاج للمراجعين أو للإصدار بعد القبول، بما في ذلك الروابط المجهولة والمشاركة الخاصة في فترة النقاش على OpenReview. استخدمه عندما يطلب مراجع مسار إعادة إنتاج مفقودًا، أو عندما يشك تعليق عام في إمكان التحقق من الادعاءات، أو عند تحويل ملحق مجهول إلى إصدار دائم بعد القبول للسجل الدائم لـ ICLR."
 description_zh: "打包 ICLR 论文的代码、数据、检查点、演示和日志：给出匿名链接和 OpenReview 讨论期私下分享方式，为每张核心图表提供最小复现路径，并在录用后把匿名补充材料转为长期可用的公开发布。"
 examples_zh:
   - "审稿人问我某个表格的复现路径，帮我把命令、配置、种子和预期输出整理出来"
   - "ICLR 录用后怎么把匿名的代码和数据转成公开可引用的发布版本？"
-examples_ar:
-  - "استخدم تقييم مواد ICLR لهذه المهمة"
-  - "ساعدني في تطبيق تقييم مواد ICLR على مشروعي الحالي"
 ---
 
 # ICLR Artifact Evaluation

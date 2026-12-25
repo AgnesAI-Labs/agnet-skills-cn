@@ -1,6 +1,5 @@
 ---
 name: "tracking-threat-actor-infrastructure"
-name_ar: "تتبع بنية جهات التهديد"
 description: >-
   Discovers and maps adversary-controlled infrastructure (C2 servers, phishing domains, exploit-kit hosts, bulletproof hosting) by pivoting across passive DNS, certificate transparency logs, Shodan/Censys scans, WHOIS records, and network fingerprints (JARM/JA3S). Use when tracking threat actor infrastructure, expanding a known IOC into related assets, or producing STIX-based threat intelligence during a CTI investigation.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - threat
   - actor
@@ -18,14 +16,10 @@ examples:
   - Use tracking threat actor infrastructure for this task
   - Help me apply tracking threat actor infrastructure to my current project
 name_zh: "威胁组织基础设施追踪"
-description_ar: "يكتشف بنية تحت سيطرة الخصوم ويرسم خرائطها (خوادم C2 والنطاقات التصيدية ومضيفات مجموعات الاستغلال والاستضافة المضادة للحظر) بالتحوّل عبر DNS السلبي وسجلات شفافية الشهادات ومسوحات Shodan/Censys وسجلات WHOIS والبصمات الشبكية (JARM/JA3S). يُستخدم عند تتبع بنية جهات التهديد، أو توسيع IOC معروف إلى أصول ذات صلة، أو إنتاج استخبارات تهديدات قائمة على STIX أثناء تحقيق CTI."
 description_zh: "通过被动 DNS、证书透明度日志、Shodan/Censys 扫描、WHOIS 和 JARM/JA3S 网络指纹，发现并关联攻击者控制的 C2 服务器、钓鱼域名和托管基础设施，从已知 IOC 拓展出相关资产并输出 STIX 情报。"
 examples_zh:
   - "从一个 C2 的 IP 出发，用被动 DNS 和证书透明度扩展出这个组织的其他基础设施"
   - "用 JARM 指纹和 Shodan 追踪这个钓鱼域名背后的服务器集群"
-examples_ar:
-  - "استخدم تتبع بنية جهات التهديد لهذه المهمة"
-  - "ساعدني في تطبيق تتبع بنية جهات التهديد على مشروعي الحالي"
 ---
 # Tracking Threat Actor Infrastructure
 

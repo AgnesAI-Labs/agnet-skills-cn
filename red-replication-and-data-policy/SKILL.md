@@ -1,6 +1,5 @@
 ---
 name: "red-replication-and-data-policy"
-name_ar: "سياسة البيانات والتكرار في RED"
 description: >-
   Use when building the Review of Economic Dynamics (RED) data-and-code archive to the journal's actual "Availability of Data and Computer Code for Published Papers" policy and Elsevier Option C data instructions — covering computational and empirical papers, the specific readme.txt requirements, .zip/.gz/.gzip submission to the RED code editor, posting on the RED site, RePEc Computer Codes indexing, repository/data-statement metadata, and the proprietary-data exemption.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - red
   - replication
@@ -19,14 +17,10 @@ examples:
   - Use red replication and data policy for this task
   - Help me apply red replication and data policy to my current project
 name_zh: "《Review of Economic Dynamics》复现与数据政策"
-description_ar: "استخدمه عند بناء أرشيف البيانات والكود لـ Review of Economic Dynamics (RED) وفق سياسة المجلة الفعلية «Availability of Data and Computer Code for Published Papers» وتعليمات بيانات Elsevier Option C — ويغطي الأوراق الحسابية والتجريبية، ومتطلبات readme.txt المحددة، والتقديم بصيغة .zip/.gz/.gzip إلى محرر كود RED، والنشر على موقع RED، وفهرسة RePEc Computer Codes، والبيانات الوصفية للمستودع/بيان البيانات، وإعفاء البيانات الاحتكارية."
 description_zh: "按《Review of Economic Dynamics》（RED）的“已发表论文数据与代码可用性”政策及 Elsevier Option C 说明整理数据代码存档：包括 readme.txt 要求、打包为 .zip 提交给 RED 代码编辑、在 RED 网站发布、RePEc Computer Codes 索引、仓库元数据以及专有数据豁免流程，计算类论文同样适用。"
 examples_zh:
   - "帮我按 RED 数据政策准备代码存档，包括 readme.txt 和 RePEc 索引信息"
   - "我的模型论文没有数据只有代码，也一定要提交 RED 代码存档吗？帮我确认流程"
-examples_ar:
-  - "استخدم سياسة البيانات والتكرار في RED لهذه المهمة"
-  - "ساعدني في تطبيق سياسة البيانات والتكرار في RED على مشروعي الحالي"
 ---
 
 # Replication & Data/Code Policy for RED (red-replication-and-data-policy)

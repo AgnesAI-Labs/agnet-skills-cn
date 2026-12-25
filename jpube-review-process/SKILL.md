@@ -1,6 +1,5 @@
 ---
 name: "jpube-review-process"
-name_ar: "عملية المراجعة في JPubE"
 description: >-
   Use when you need to understand or plan around the Journal of Public Economics (JPubE / JPubEc) editorial process — single anonymized review with a minimum of two reviewers, the Editorial Manager workflow, the Hendren–Kopczuk editorial leadership, SSRN preprint option, and the one-appeal policy. Explains the process; for the final file check use jpube-submission.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jpube
   - review
@@ -18,14 +16,10 @@ examples:
   - Use jpube review process for this task
   - Help me apply jpube review process to my current project
 name_zh: "《Journal of Public Economics》审稿流程"
-description_ar: "استخدم هذه المهارة عند الحاجة إلى فهم عملية التحرير في مجلة الاقتصاد العام (JPubE / JPubEc) أو التخطيط في ضوئها — مراجعة أحادية التعمية بمحكّمين اثنين على الأقل، وسير عمل Editorial Manager، وقيادة Hendren–Kopczuk التحريرية، وخيار المسودة الأولية على SSRN، وسياسة الاستئناف الواحد. تشرح العملية؛ وللفحص النهائي للملفات استخدم jpube-submission."
 description_zh: "解释 JPubE 的编辑与评审流程：至少两位审稿人的单盲评审、Editorial Manager 工作流、Hendren 与 Kopczuk 主编团队、SSRN 预印本选项及仅一次申诉的规定，帮助规划时间线。只说明流程，最终文件检查另看 jpube-submission。"
 examples_zh:
   - "投 JPubE 之后大概什么流程？能不能同时挂 SSRN 预印本"
   - "JPubE 被拒了，什么情况下可以申诉、流程怎么走"
-examples_ar:
-  - "استخدم عملية المراجعة في JPubE لهذه المهمة"
-  - "ساعدني في تطبيق عملية المراجعة في JPubE على مشروعي الحالي"
 ---
 
 # Review Process (jpube-review-process)

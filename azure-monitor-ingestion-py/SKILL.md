@@ -1,8 +1,6 @@
 ---
 name: azure-monitor-ingestion-py
-name_ar: "Azure Monitor Ingestion (Python)"
 name_zh: "Monitor 日志摄入 Python"
-description_ar: "Azure Monitor Ingestion SDK لـ Python. يُستخدم لإرسال السجلات المخصصة إلى مساحة عمل Log Analytics عبر Logs Ingestion API. التشغيلات: «azure-monitor-ingestion» و«LogsIngestionClient» و«custom logs» و«DCR» و«data collection rule» و«Log Analytics»."
 description: |-
   Azure Monitor Ingestion SDK for Python. Use for sending custom logs to Log Analytics workspace via Logs Ingestion API.
   Triggers: "azure-monitor-ingestion", "LogsIngestionClient", "custom logs", "DCR", "data collection rule", "Log Analytics".
@@ -10,16 +8,12 @@ description_zh: "Azure Monitor Ingestion Python SDK：通过 Logs Ingestion API 
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 examples:
   - "Ingest custom logs into our workspace"
   - "Stream app events to Azure Monitor"
 examples_zh:
   - "把自定义日志灌进我们的工作区"
   - "把应用事件流上报到 Azure Monitor"
-examples_ar:
-  - "استوعب سجلات مخصصة في مساحة العمل لدينا"
-  - "ابث أحداث التطبيق إلى Azure Monitor"
 author: Microsoft
 version: 1.0.0
 tags:

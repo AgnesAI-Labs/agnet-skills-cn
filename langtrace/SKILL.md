@@ -1,6 +1,5 @@
 ---
 name: langtrace
-name_ar: "Langtrace"
 description: >-
   Langtrace is an open-source, OpenTelemetry-based observability platform for
   LLM applications that records traces, token usage, cost and latency for LLM,
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - observability
   - tracing
@@ -24,15 +22,11 @@ examples:
   - Use langtrace for this task
   - Help me apply langtrace to my current project
 name_zh: "Langtrace LLM 追踪"
-description_ar: "Langtrace منصة قابلية ملاحظة مفتوحة المصدر قائمة على OpenTelemetry لتطبيقات LLM تسجّل التتبعات واستهلاك الرموز والتكلفة والزمن الكموني لاستدعاءات LLM وقواعد البيانات المتجهية والأطر. استخدمها عندما يريد المستخدم تتبّع استدعاءات OpenAI أو Anthropic، أو تصحيح خط أنابيب RAG أو وكيل، أو تجميع الاستدعاءات في تتبع واحد، أو جمع ملاحظات المستخدمين على الاستجابات، أو استضافة لوحة تتبع LLM ذاتياً."
 description_zh: >-
   基于 OpenTelemetry 的开源 LLM 可观测平台，记录大语言模型、向量数据库和框架调用的链路、token 用量、成本与延迟，支持自托管。
 examples_zh:
   - "用 Langtrace 追踪这个 Anthropic 调用链，按用户等级分组查看耗时"
   - "本地自托管 Langtrace，调试一个响应很慢的 RAG 管线"
-examples_ar:
-  - "استخدم Langtrace لهذه المهمة"
-  - "ساعدني في تطبيق Langtrace على مشروعي الحالي"
 ---
 
 # Langtrace — Open-Source LLM Observability

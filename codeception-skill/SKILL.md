@@ -1,6 +1,5 @@
 ---
 name: codeception-skill
-name_ar: "اختبارات Codeception"
 description: >-
   Generates Codeception tests in PHP covering acceptance, functional, and unit
   testing. BDD-style with Actor pattern. Use when user mentions "Codeception",
@@ -12,7 +11,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - codeception
   - skill
@@ -20,15 +18,11 @@ examples:
   - Use codeception skill for this task
   - Help me apply codeception skill to my current project
 name_zh: "Codeception 测试"
-description_ar: "يولّد اختبارات Codeception بلغة PHP تغطي الاختبارات القبولية والوظيفية والوحدوية. بأسلوب BDD مع نمط Actor. استخدمه عندما يذكر المستخدم \"Codeception\" أو \"$I->amOnPage\" أو \"$I->see\" أو \"Cest\". التشغيل عند: \"Codeception\"، \"$I->amOnPage\"، \"AcceptanceTester\"، \"Codeception PHP\"، \"Cest\"."
 description_zh: >-
   生成 PHP 的 Codeception 测试，覆盖验收、功能和单元测试，采用 BDD 风格和 Actor 模式，支持 Cest、Page Objects 及 TestMu AI 云测试配置。
 examples_zh:
   - "用 Codeception 给登录流程写一个 Cest 验收测试"
   - "给这个 Codeception 项目配置 acceptance.suite.yml 并接上云端 WebDriver"
-examples_ar:
-  - "استخدم اختبارات Codeception لهذه المهمة"
-  - "ساعدني في تطبيق اختبارات Codeception على مشروعي الحالي"
 ---
 
 # Codeception Testing Skill

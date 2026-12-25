@@ -1,6 +1,5 @@
 ---
 name: "red-rebuttal"
-name_ar: "الرد على المحكمين في RED"
 description: >-
   Use when planning the response-to-referees after a Review of Economic Dynamics (RED) revise-and-resubmit — structuring a point-by-point reply for a single-anonymized, two-referee process, prioritizing model/quantitative concerns, and remembering that second-and-later resubmissions are exempt from the submission fee. Strategy; it does not write the paper.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - red
   - rebuttal
@@ -17,14 +15,10 @@ examples:
   - Use red rebuttal for this task
   - Help me apply red rebuttal to my current project
 name_zh: "《Review of Economic Dynamics》审稿回复"
-description_ar: "استخدمه عند التخطيط للرد على المحكمين بعد قرار المراجعة وإعادة التقديم في Review of Economic Dynamics (RED) — هيكلة رد نقطة بنقطة لعملية بإخفاء هوية أحادي ومحكمين اثنين، وتحديد أولويات المخاوف النموذجية/الكمية، وتذكر أن إعادة التقديم الثانية واللاحقة معفاة من رسوم التقديم. استراتيجية؛ لا تكتب الورقة."
 description_zh: "收到《Review of Economic Dynamics》（RED）的 R&R 后规划审稿回复：针对单匿名、至少两位审稿人的流程组织逐条答复和致协调编辑的说明信，优先处理机制、假设、校准与数值精度问题，并留意二次及以后重投免收投稿费的规则。"
 examples_zh:
   - "RED 给了 R&R，帮我按最低两位审稿人的意见组织逐条回复和修改计划"
   - "审稿人质疑模型校准和数值精度，RED 回复信该先回应哪些内容？"
-examples_ar:
-  - "استخدم الرد على المحكمين في RED لهذه المهمة"
-  - "ساعدني في تطبيق الرد على المحكمين في RED على مشروعي الحالي"
 ---
 
 # Rebuttal Strategy for RED (red-rebuttal)

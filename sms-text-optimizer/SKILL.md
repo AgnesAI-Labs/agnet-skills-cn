@@ -1,6 +1,5 @@
 ---
 name: sms-text-optimizer
-name_ar: "محسّن نصوص SMS"
 description: >-
   Condense messages to 160 characters without losing meaning. Remove unnecessary
   words while keeping tone.
@@ -10,7 +9,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - sms
   - text
@@ -19,15 +17,11 @@ examples:
   - Use sms text optimizer for this task
   - Help me apply sms text optimizer to my current project
 name_zh: "短信文案精简"
-description_ar: "قلّص الرسائل إلى 160 حرفًا دون فقدان المعنى. أزل الكلمات غير الضرورية مع الحفاظ على النبرة."
 description_zh: >-
   在保留原意和语气的前提下精简短信文案，将信息压缩到 160 个字符以内，去掉冗余表达，适合营销短信、通知和验证消息。
 examples_zh:
   - "把这段 220 字的促销文案压缩到 160 个字符以内，语气别变"
   - "帮我精简这条物流通知短信，保留取件码和截止时间"
-examples_ar:
-  - "استخدم محسّن نصوص SMS لهذه المهمة"
-  - "ساعدني في تطبيق محسّن نصوص SMS على مشروعي الحالي"
 ---
 
 # Sms Text Optimizer

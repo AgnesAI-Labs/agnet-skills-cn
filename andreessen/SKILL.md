@@ -1,6 +1,5 @@
 ---
 name: andreessen
-name_ar: "تقييم Andreessen للسوق"
 description: >-
   Blunt market-first verdict on an idea, venture or career bet, leading with the
   strongest counterargument, or a 3x5-card daily plan. Use whenever the user
@@ -11,22 +10,17 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - andreessen
 examples:
   - Use andreessen for this task
   - Help me apply andreessen to my current project
 name_zh: "Andreessen 市场与 PMF 评估"
-description_ar: "حكم صريح يركز على السوق لفكرة أو مشروع أو مسار مهني، مع البدء بأقوى حجة مضادة، أو خطة يومية من 3x5 بطاقات. يُستخدم كلما سأل المستخدم هل توجد سوق، أو هل حققنا PMF، أو هل ينبغي لي فعل هذا، أو قال pmarca mode."
 description_zh: >-
   以 Marc Andreessen 的市场优先视角对想法、创业项目或职业选择给出直率判断，先讲最强反方论据，再结合市场大于团队、产品市场匹配和 3x5 卡片日计划等方法给出结论。
 examples_zh:
   - "帮我用 pmarca 视角评估这个创业点子，先给我最强的反驳理由"
   - "我们现在算不算达到 PMF 了，请按 Andreessen 的框架给个直率结论"
-examples_ar:
-  - "استخدم تقييم Andreessen للسوق لهذه المهمة"
-  - "ساعدني في تطبيق تقييم Andreessen للسوق على مشروعي الحالي"
 ---
 
 # Andreessen — Market-First Decision & Productivity Mode

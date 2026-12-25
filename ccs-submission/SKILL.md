@@ -1,6 +1,5 @@
 ---
 name: "ccs-submission"
-name_ar: "إرسال CCS"
 description: >-
   Use when auditing an ACM CCS submission for HotCRP readiness, dual-cycle abstract registration and full-paper deadlines, the 12-page ACM sigconf body, anonymization, the ethics considerations appendix, artifact-availability posture, dual-submission policy, per-cycle submission caps, desk-reject triggers, and final-week sequencing.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ccs
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use ccs submission for this task
   - Help me apply ccs submission to my current project
 name_zh: "ACM CCS 投稿检查"
-description_ar: "تُستخدم عند تدقيق إرسال ACM CCS لجاهزية HotCRP، وتسجيل الملخصات والمواعيد النهائية للورقة الكاملة في الدورة المزدوجة، ومتن 12 صفحة بصيغة ACM sigconf، وإخفاء الهوية، وملحق اعتبارات الأخلاقيات، ووضع توافر المخرجات، وسياسة الإرسال المزدوج، وسقوف الإرسال لكل دورة، ومحفزات الرفض المكتبي، وتسلسل الأسبوع الأخير."
 description_zh: "提交 ACM CCS 前按 HotCRP 要求逐项审计：两轮摘要注册与全文截止、12 页 ACM sigconf 正文、匿名化、伦理考量附录、产物可用性声明、禁止双投与每轮投稿上限、桌拒触发条件以及最后一周的时间安排。"
 examples_zh:
   - "投 ACM CCS 前帮我按 12 页 sigconf 和匿名要求做一遍投稿检查"
   - "这篇 CCS 稿子会不会触发 desk reject，帮我核对摘要注册和投稿限制"
-examples_ar:
-  - "استخدم إرسال CCS لهذه المهمة"
-  - "ساعدني في تطبيق إرسال CCS على مشروعي الحالي"
 ---
 
 # CCS Submission

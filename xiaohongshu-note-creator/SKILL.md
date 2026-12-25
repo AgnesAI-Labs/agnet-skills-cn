@@ -1,8 +1,6 @@
 ---
 name: xiaohongshu-note-creator
-name_ar: "إنشاء منشورات Xiaohongshu"
 name_zh: 小红书笔记创作
-description_ar: "عندما تريد النشر على Xiaohongshu ولا تملك سوى فكرة أو تجربة أو مجموعة من مواد المنتج، يمكنك استخدامه لكتابة منشور جاهز للنسخ مباشرة. يكتب العنوان والمتن والوسوم بناءً على الحقائق التي تقدمها، ويمكنه أيضًا تنقيح المسودات، ومقاربة الموضوع من زوايا متعددة، وتخطيط ما يُكتب على كل صورة. وعند غياب تجربة استخدام، يكتبه كمقدمة منتج."
 description: >-
   When you want to post on Xiaohongshu but only have an idea, an experience, or a set of product
   materials, you can use it to write a note that's ready to copy directly. It will write the
@@ -14,11 +12,8 @@ description_zh: >-
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 examples_zh:
   - 根据这份产品资料写一篇小红书笔记。
-examples_ar:
-  - "اكتب منشور Xiaohongshu بناءً على معلومات المنتج هذه."
 examples:
   - Write a Xiaohongshu note based on this product information.
 license: MIT

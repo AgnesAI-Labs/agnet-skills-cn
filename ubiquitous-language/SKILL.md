@@ -1,6 +1,5 @@
 ---
 name: ubiquitous-language
-name_ar: "اللغة الموحّدة (Ubiquitous Language)"
 description: >-
   Builds and maintains a ubiquitous language, the shared domain glossary from
   domain-driven design, out of what the team says and what the code names
@@ -17,7 +16,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - domain-driven-design
   - ubiquitous-language
@@ -28,15 +26,11 @@ examples:
   - Use ubiquitous language for this task
   - Help me apply ubiquitous language to my current project
 name_zh: "统一领域语言词典"
-description_ar: "يبني لغة موحّدة (ubiquitous language) ويصونها، وهي المسرد المشترك للنطاق من التصميم المدفوع بالنطاق (DDD)، انطلاقاً مما يقوله الفريق وكيف تسمّي الشيفرة الأشياء. يُستخدم عندما يقول أحدهم «حدّد مصطلحات نطاقنا» أو «ابنِ مسرداً» أو «نستخدم ثلاث كلمات للشيء نفسه» أو «ما الذي نعنيه فعلاً بـ booking» أو «أنشئ لغة موحّدة»، أو عند بدء جهد DDD أو نمذجة النطاق. يجمع المصطلحات المرشحة من المحادثات والوثائق والشيفرة، ويحسم المترادفات والكلمات متعددة المعاني، ويكتب تعريفات قصيرة بأمثلة، ويختبرها في سيناريوهات محكية، ويحفظ ملف مسرد بالأسئلة المفتوحة وقائمة إعادة تسمية في الشيفرة."
 description_zh: >-
   基于领域驱动设计构建并维护团队统一语言词典，从对话、文档和代码中收集候选术语、消除同义词和歧义、撰写带示例的定义并生成术语表文件。
 examples_zh:
   - "我们团队对预约这件事用了 booking、appointment 好几个词，帮我统一并整理成领域术语表"
   - "帮我梳理这个系统的核心领域概念，写一份包含定义和待确认问题的统一语言文档"
-examples_ar:
-  - "استخدم اللغة الموحّدة (Ubiquitous Language) لهذه المهمة"
-  - "ساعدني في تطبيق اللغة الموحّدة (Ubiquitous Language) على مشروعي الحالي"
 ---
 
 # Ubiquitous Language

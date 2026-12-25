@@ -1,6 +1,5 @@
 ---
 name: "neural-information-processing-systems"
-name_ar: "NeurIPS"
 description: >-
   Use when targeting Conference on Neural Information Processing Systems (NeurIPS) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for AI/ML flagship.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - neural
   - information
@@ -19,14 +17,10 @@ examples:
   - Use neural information processing systems for this task
   - Help me apply neural information processing systems to my current project
 name_zh: "NeurIPS 会议匹配"
-description_ar: "استخدمه عند استهداف Conference on Neural Information Processing Systems (NeurIPS) أو تقرير ما إذا كانت مخطوطة علوم حاسوب تناسب هذه المنصة. يشفّر ملاءمة المؤتمر، والتأطير، ومعيار الأدلة، وفحوص دورة التقديم، وموقف الرد، ومخاطر الرفض المكتبي لمنصة AI/ML الرائدة."
 description_zh: "机器学习论文投 NeurIPS 前的匹配评估：该会覆盖广泛的机器学习、生成式 AI、优化、统计与交叉 AI 研究，偏好新颖性高且证据能超越单一基准的工作。技能检查会议契合度、贡献框定、证据门槛、投稿周期核查与审稿回复姿态，并提示桌拒风险。"
 examples_zh:
   - "帮我判断这篇生成式模型论文够不够 NeurIPS 的门槛"
   - "我的论文更适合 NeurIPS 主会还是其他机器学习会议？"
-examples_ar:
-  - "استخدم NeurIPS لهذه المهمة"
-  - "ساعدني في تطبيق NeurIPS على مشروعي الحالي"
 ---
 
 # Conference on Neural Information Processing Systems (NeurIPS)

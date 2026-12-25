@@ -1,6 +1,5 @@
 ---
 name: "jbf-writing-style"
-name_ar: "أسلوب الكتابة — JBF"
 description: >-
   Use when polishing Journal of Banking & Finance prose, structure, abstracts, introductions, variable definitions, result paragraphs, and Elsevier numbered-reference readiness for a concise finance-journal manuscript.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jbf
   - style
@@ -17,14 +15,10 @@ examples:
   - Use jbf writing style for this task
   - Help me apply jbf writing style to my current project
 name_zh: "《Journal of Banking & Finance》写作规范"
-description_ar: "استخدمها عند صقل نص Journal of Banking & Finance وبنيتها وملخصاتها ومقدماتها وتعريفات متغيراتها وفقرات النتائج وجاهزيتها للمراجع المرقمة بنمط Elsevier لمخطوطة موجزة في مجلة مالية."
 description_zh: "润色 Journal of Banking & Finance 稿件的英文行文与结构，涵盖摘要、引言、变量定义、结果段落的系数解读以及 Elsevier 顺序编码参考文献，让金融论文读起来紧凑直接。"
 examples_zh:
   - "把我这篇 JBF 稿件的引言和摘要改得更像金融期刊的紧凑风格"
   - "这段回归结果只报了系数没讲经济含义，按 Journal of Banking & Finance 的写法帮我改写"
-examples_ar:
-  - "استخدم أسلوب الكتابة — JBF لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب الكتابة — JBF على مشروعي الحالي"
 ---
 
 # Writing Style (jbf-writing-style)

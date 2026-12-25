@@ -1,6 +1,5 @@
 ---
 name: hydra
-name_ar: "Hydra"
 description: >-
   Run online login brute-force and password spraying with THC Hydra. Use when a
   user asks to test the login strength of SSH/FTP/HTTP/SMB/RDP services they
@@ -12,7 +11,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - hydra
   - brute-force
@@ -23,15 +21,11 @@ examples:
   - Use hydra for this task
   - Help me apply hydra to my current project
 name_zh: "Hydra 登录爆破测试"
-description_ar: "شغّل الحشو القسري لتسجيل الدخول عبر الإنترنت ورشّ كلمات المرور باستخدام THC Hydra. استخدمه عندما يطلب المستخدم اختبار قوة تسجيل الدخول لخدمات SSH/FTP/HTTP/SMB/RDP التي يملكها، أو التحقق من قائمة بيانات اعتماد ضد هدف في مهمة مصرّح بها، أو تشغيل تحدي كسر تسجيل الدخول في CTF."
 description_zh: >-
   使用 THC Hydra 对自有或已获授权的 SSH、FTP、HTTP 表单、SMB、RDP 等服务进行在线登录爆破与密码喷洒测试，验证口令强度，也适用于 CTF 登录题。
 examples_zh:
   - "这是我有授权的测试环境，用 Hydra 对这台 SSH 堡垒机做一次弱口令审计"
   - "帮我写一个 Hydra 命令对 CTF 的 HTTP 登录表单做密码喷洒"
-examples_ar:
-  - "استخدم Hydra لهذه المهمة"
-  - "ساعدني في تطبيق Hydra على مشروعي الحالي"
 ---
 
 # THC Hydra

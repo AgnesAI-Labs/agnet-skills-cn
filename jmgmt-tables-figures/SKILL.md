@@ -1,6 +1,5 @@
 ---
 name: "jmgmt-tables-figures"
-name_ar: "الجداول والأشكال — JOM"
 description: >-
   Use when exhibits are the bottleneck for a Journal of Management (JOM) manuscript — the means/SD/correlation table, CFA/SEM and HLM result tables, the theoretical-model figure, interaction plots, and meta-analytic forest/funnel plots, all in JOM Style Guide format with exact p values (no stars) and under the 50-page guillotine. Builds exhibits; it does not run the analysis (jmgmt-data-analysis).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jmgmt
   - tables
@@ -18,14 +16,10 @@ examples:
   - Use jmgmt tables figures for this task
   - Help me apply jmgmt tables figures to my current project
 name_zh: "《Journal of Management》图表制作"
-description_ar: "استخدمها عندما تكون العروض هي العقبة لمخطوطة Journal of Management (JOM) — جدول المتوسطات/الانحراف المعياري/الارتباط، وجداول نتائج CFA/SEM وHLM، وشكل النموذج النظري، ورسوم التفاعل، ومخططات الغابة/القمع التلوية، كلها بصيغة دليل أسلوب JOM بقيم p الدقيقة (بلا نجمات) وتحت مقصلة 50 صفحة. تبني العروض؛ ولا تجري التحليل (jmgmt-data-analysis)."
 description_zh: "定稿《Journal of Management》（Journal of Management，JOM）稿件中符合 JOM 格式指南的表格与图：均值/标准差/相关矩阵表、CFA/SEM 与 HLM 结果表、理论模型图、交互作用图以及元分析森林图与漏斗图，所有 p 值都写精确数值而不用星号。"
 examples_zh:
   - "我的 SEM 结果表太密，审稿人找不到核心效应，按 JOM 体例重做一张"
   - "JOM 要求不用星号报告 p 值，帮我把这张相关矩阵表和交互图改合规"
-examples_ar:
-  - "استخدم الجداول والأشكال — JOM لهذه المهمة"
-  - "ساعدني في تطبيق الجداول والأشكال — JOM على مشروعي الحالي"
 ---
 
 # Tables & Figures (jmgmt-tables-figures)

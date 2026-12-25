@@ -1,6 +1,5 @@
 ---
 name: "rss-author-response"
-name_ar: "رد المؤلفين لـ RSS"
 description: >-
   Use when drafting the RSS (Robotics: Science and Systems) invited rebuttal — in RSS 2027 the response to the Stage 1 Metareview that the Area Chair turns into the Extension Charter — including triage, length budgeting, anonymity, and what to do when no rebuttal invitation arrives.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - rss
   - author
@@ -18,14 +16,10 @@ examples:
   - Use rss author response for this task
   - Help me apply rss author response to my current project
 name_zh: "RSS 审稿回复"
-description_ar: "استخدمه عند صياغة الرد المدعوّ في RSS (Robotics: Science and Systems) — في RSS 2027 يكون الرد على Stage 1 Metareview الذي يحوّله رئيس الجلسة (Area Chair) إلى ميثاق التمديد (Extension Charter) — بما في ذلك الفرز، وتوزيع الطول، وإخفاء الهوية، وما تفعله عندما لا تصل دعوة للرد."
 description_zh: "起草 RSS（Robotics: Science and Systems）的受邀反驳信：RSS 2027 中回应第一阶段 Metareview、供领域主席形成扩展章程，涵盖意见优先级、篇幅分配、匿名与未获邀请时的处理。"
 examples_zh:
   - "RSS 2027 入围第一阶段 MetaReview 了，帮我起草 rebuttal"
   - "RSS 的 rebuttal 篇幅有限，帮我决定优先回应哪几条意见"
-examples_ar:
-  - "استخدم رد المؤلفين لـ RSS لهذه المهمة"
-  - "ساعدني في تطبيق رد المؤلفين لـ RSS على مشروعي الحالي"
 ---
 
 # RSS Author Response

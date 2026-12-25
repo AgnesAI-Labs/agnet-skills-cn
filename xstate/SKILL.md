@@ -1,6 +1,5 @@
 ---
 name: xstate
-name_ar: "آلات حالة XState"
 description: >-
   Model complex UI logic with XState state machines. Use when a user asks to
   manage complex multi-step flows, model stateful UI (wizards, forms, auth),
@@ -11,7 +10,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - xstate
   - state-machine
@@ -22,15 +20,11 @@ examples:
   - Use xstate for this task
   - Help me apply xstate to my current project
 name_zh: "XState 状态机建模"
-description_ar: "نمذجة منطق واجهة المستخدم المعقد بآلات حالة XState. يُستخدم عندما يطلب المستخدم إدارة تدفقات معقدة متعددة الخطوات، أو نمذجة واجهة ذات حالة (معالجات، نماذج، مصادقة)، أو منع الحالات المستحيلة، أو تنفيذ آلات الحالة المحدودة في JavaScript."
 description_zh: >-
   使用 XState 状态机建模复杂 UI 逻辑，管理多步骤流程和向导、表单、认证等有状态界面，避免不可能状态，可在 JavaScript 中实现有限状态机。
 examples_zh:
   - "用 XState 给多步骤结账向导建模，避免出现不可能的状态"
   - "把这个登录认证流程改成 XState 状态机并在 React 里使用"
-examples_ar:
-  - "استخدم آلات حالة XState لهذه المهمة"
-  - "ساعدني في تطبيق آلات حالة XState على مشروعي الحالي"
 ---
 
 # XState

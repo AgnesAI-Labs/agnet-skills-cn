@@ -1,6 +1,5 @@
 ---
 name: worktrunk
-name_ar: "أداة Worktrunk"
 description: >-
   Sets up and drives Worktrunk (the `wt` CLI) so several branches, each in its
   own git worktree, can be worked on at once by people or AI coding agents. Use
@@ -17,7 +16,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - git
   - worktree
@@ -28,15 +26,11 @@ examples:
   - Use worktrunk for this task
   - Help me apply worktrunk to my current project
 name_zh: "Worktrunk 多工作树并行"
-description_ar: "يهيّئ ويشغّل Worktrunk (أداة سطر الأوامر `wt`) بحيث يمكن العمل على عدة فروع، كل منها في شجرة عمل Git خاصة به، في الوقت نفسه من قبل أشخاص أو وكلاء برمجة ذكيين. يُستخدم عندما يقول المستخدم \"شغّل ثلاثة وكلاء بالتوازي على هذا المستودع\" أو \"أعطِ كل مهمة شجرة عمل خاصة بها\" أو \"أعدّ worktrunk\" أو \"wt switch لا يغيّر المجلد\" أو \"أضف خطافًا يثبّت الاعتماديات في أشجار العمل الجديدة\" أو \"ادمج شجرة العمل هذه مرة أخرى ونظّفها\" أو يسأل لماذا يطلب خطاف الموافقة. يغطي التثبيت، وحلقة switch / list / merge / remove، وملفي الإعداد ومفاتيحهما الفعلية، والخطافات وخطوة الموافقة عليها، وتشغيل الوكلاء بـ -x، ومخرجات JSON للسكربتات، والتنظيف الآمن."
 description_zh: >-
   配置并使用 Worktrunk（wt CLI），让多个分支各自在独立 git worktree 中并行开发，支持切换、合并、清理和 hook，并可启动 AI 编码智能体。
 examples_zh:
   - "用 Worktrunk 给三个并行任务各建一个 git worktree 并启动智能体"
   - "wt switch 切换分支后目录没变，帮我排查 Worktrunk 配置"
-examples_ar:
-  - "استخدم أداة Worktrunk لهذه المهمة"
-  - "ساعدني في تطبيق أداة Worktrunk على مشروعي الحالي"
 ---
 
 # Worktrunk

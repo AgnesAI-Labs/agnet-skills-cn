@@ -1,6 +1,5 @@
 ---
 name: lightrag
-name_ar: "LightRAG للرسوم المعرفية"
 description: >-
   Graph-based RAG library and server that extracts entities and relationships
   from documents into a knowledge graph and answers questions with local,
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - graph-rag
   - knowledge-graph
@@ -24,15 +22,11 @@ examples:
   - Use lightrag for this task
   - Help me apply lightrag to my current project
 name_zh: "LightRAG 图谱检索"
-description_ar: "مكتبة وخادم RAG قائمان على الرسوم البيانية يستخرجان الكيانات والعلاقات من المستندات إلى رسم معرفة ويجيبان عن الأسئلة عبر استرجاع محلي أو عالمي أو هجين أو مختلط. استخدمه عندما يُطلب «بناء Graph RAG فوق مستنداتي» أو «تشغيل lightrag-server» أو «إدراج نص والاستعلام بـ LightRAG» أو «اختيار نمط QueryParam» أو «كشف واجهة RAG API مع واجهة ويب»."
 description_zh: >-
   LightRAG 是基于图的 RAG 库与服务：从文档中抽取实体和关系构建知识图谱，同时建立向量索引，支持 local、global、hybrid 和 mix 四种检索模式，可启动带 Web 界面和 API 的 lightrag-server。
 examples_zh:
   - "帮我把这批会议纪要导入 LightRAG，用 hybrid 模式查询几个项目的关联"
   - "部署一个带 API key 的 lightrag-server，上传文档后用 curl 查询"
-examples_ar:
-  - "استخدم LightRAG للرسوم المعرفية لهذه المهمة"
-  - "ساعدني في تطبيق LightRAG للرسوم المعرفية على مشروعي الحالي"
 ---
 
 # LightRAG — graph-based retrieval over your documents

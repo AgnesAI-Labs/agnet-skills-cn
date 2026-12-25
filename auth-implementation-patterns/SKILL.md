@@ -1,6 +1,5 @@
 ---
 name: auth-implementation-patterns
-name_ar: "أنماط تنفيذ المصادقة"
 description: >-
   Master authentication and authorization patterns including JWT, OAuth2,
   session management, and RBAC to build secure, scalable access control systems.
@@ -12,7 +11,6 @@ license: MIT
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - auth
   - implementation
@@ -21,15 +19,11 @@ examples:
   - Use auth implementation patterns for this task
   - Help me apply auth implementation patterns to my current project
 name_zh: "认证授权设计模式"
-description_ar: "أتقن أنماط المصادقة والتفويض بما في ذلك JWT وOAuth2 وإدارة الجلسات وRBAC لبناء أنظمة تحكم بالوصول آمنة وقابلة للتوسع. يُستخدم عند تنفيذ أنظمة مصادقة أو تأمين APIs أو تصحيح مشكلات أمنية."
 description_zh: >-
   讲解并实现 JWT、OAuth2、会话管理与 RBAC 等认证授权模式，用于构建安全可扩展的访问控制系统、保护 API 或排查鉴权问题。
 examples_zh:
   - "帮我给这个 REST API 设计一套基于 JWT 和 RBAC 的权限方案"
   - "我们的 OAuth2 登录流程存在什么问题，帮我检查一下"
-examples_ar:
-  - "استخدم أنماط تنفيذ المصادقة لهذه المهمة"
-  - "ساعدني في تطبيق أنماط تنفيذ المصادقة على مشروعي الحالي"
 ---
 
 # Authentication & Authorization Implementation Patterns

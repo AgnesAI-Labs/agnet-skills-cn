@@ -1,6 +1,5 @@
 ---
 name: "epsl-revision-and-rebuttal"
-name_ar: "مراجعة ورد EPSL"
 description: >-
   Use when responding to an Earth and Planetary Science Letters (EPSL) revision decision. EPSL decisions are made by a subject editor on the advice of referees who often span two sub-fields, so the response must satisfy each specialist with evidence while keeping the Letter concise. It structures the revision and response letter; it does not fabricate new results.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - epsl
   - revision
@@ -18,14 +16,10 @@ examples:
   - Use epsl revision and rebuttal for this task
   - Help me apply epsl revision and rebuttal to my current project
 name_zh: "《Earth and Planetary Science Letters》审稿回复"
-description_ar: "استخدمها عند الرد على قرار مراجعة Earth and Planetary Science Letters (EPSL). تصدر قرارات EPSL عن محرر موضوع بناءً على مشورة محكّمين غالبًا ما يمتدون عبر مجالين فرعيين، لذا يجب أن يرضي الرد كل مختص بالأدلة مع إبقاء الرسالة مقتضبة. تهيكل المراجعة وخطاب الرد؛ ولا تختلق نتائج جديدة."
 description_zh: "回应 Earth and Planetary Science Letters 的修改决定：面对常来自两个不同子领域的审稿人，用新证据和补充材料满足每位专家的要求，同时把正文控制在 Letters 篇幅内，并起草给学科编辑的修改说明；不编造新结果。"
 examples_zh:
   - "EPSL 给了大修，两个审稿人来自不同子领域，帮我规划怎么在正文和补充材料里分别回应"
   - "审稿人要求加数据但 Earth and Planetary Science Letters 篇幅不能涨，帮我写回复信和修改说明"
-examples_ar:
-  - "استخدم مراجعة ورد EPSL لهذه المهمة"
-  - "ساعدني في تطبيق مراجعة ورد EPSL على مشروعي الحالي"
 ---
 
 # Revision & Rebuttal (epsl-revision-and-rebuttal)

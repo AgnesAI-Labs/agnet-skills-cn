@@ -1,6 +1,5 @@
 ---
 name: ai-slides
-name_ar: "عروض تقديمية بالذكاء الاصطناعي"
 description: >-
   Generate complete presentations with AI — from outline to polished slides. Use
   when a user asks to create a presentation, build slides, make a pitch deck,
@@ -12,7 +11,6 @@ license: Apache-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 tags:
   - presentations
   - slides
@@ -23,15 +21,11 @@ examples:
   - Use ai slides for this task
   - Help me apply ai slides to my current project
 name_zh: "AI 演示文稿生成"
-description_ar: "يولّد عروضًا تقديمية كاملة بالذكاء الاصطناعي — من المخطط إلى الشرائح المصقولة. يُستخدم عندما يطلب المستخدم إنشاء عرض تقديمي، أو بناء شرائح، أو إعداد عرض ترويجي، أو توليد مجموعة شرائح، أو إنشاء كلمة رئيسية، أو تحضير محاضرة، أو بناء عرض تجريبي، أو إنتاج أي محتوى قائم على الشرائح."
 description_zh: >-
   根据主题、提纲或原始素材生成完整演示文稿，包含叙事结构、每页标题与要点、演讲者备注和版式建议，适用于融资路演、团队汇报、会议演讲和产品演示。
 examples_zh:
   - "帮我把这个创业项目做成一份 10 页的融资路演 PPT，包含标题页和问题页"
   - "根据这份季度数据生成团队汇报幻灯片，每页控制在 6 行以内并附演讲备注"
-examples_ar:
-  - "استخدم عروض تقديمية بالذكاء الاصطناعي لهذه المهمة"
-  - "ساعدني في تطبيق عروض تقديمية بالذكاء الاصطناعي على مشروعي الحالي"
 ---
 
 # AI Slides

@@ -1,6 +1,5 @@
 ---
 name: fig
-name_ar: "Fig — إكمال أوامر CLI"
 description: >-
   Fig was a macOS terminal app that showed IDE-style autocomplete for CLI
   commands. It shut down on 1 September 2024; its autocomplete moved into Amazon
@@ -16,7 +15,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - terminal
   - autocomplete
@@ -27,15 +25,11 @@ examples:
   - Use fig for this task
   - Help me apply fig to my current project
 name_zh: "Fig 终端补全规范"
-description_ar: "كان Fig تطبيق طرفية لنظام macOS يعرض إكمالاً تلقائياً بأسلوب IDE لأوامر CLI. توقف في 1 سبتمبر 2024؛ وانتقل إكماله التلقائي إلى Amazon Q Developer CLI، الذي أصبح Kiro CLI مغلق المصدر في نوفمبر 2025. لا يزال تنسيق مواصفات الإكمال المفتوح (Fig.Spec، مستودع withfig/autocomplete) يشغّل Kiro CLI وMicrosoft inshellisense واقتراحات الطرفية في VS Code. استخدم عندما يسأل المستخدم \"what happened to Fig\" أو \"what replaces Fig autocomplete\" أو \"write a Fig completion spec for my CLI\" أو \"add terminal autocomplete for our internal tool\" أو \"move from Amazon Q CLI to Kiro CLI\"."
 description_zh: >-
   介绍已停服的 Fig 终端补全应用的现状与替代方案（Kiro CLI、inshellisense 等），并指导编写 Fig.Spec 补全规范，为自研 CLI 添加终端自动补全，或从 Amazon Q CLI 迁移到 Kiro CLI。
 examples_zh:
   - "Fig 已经停服了，现在终端命令补全该用什么替代"
   - "帮我给公司内部 CLI 工具写一份 Fig 补全规范并加载到 inshellisense"
-examples_ar:
-  - "استخدم Fig — إكمال أوامر CLI لهذه المهمة"
-  - "ساعدني في تطبيق Fig — إكمال أوامر CLI على مشروعي الحالي"
 ---
 
 # Amazon Q (formerly Fig) — Terminal Autocomplete & CLI Tools

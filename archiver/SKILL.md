@@ -1,6 +1,5 @@
 ---
 name: archiver
-name_ar: "Archiver"
 description: >-
   Archiver is a Node.js library that builds ZIP and TAR (optionally gzipped)
   archives as streams from files, directories, globs, strings and buffers. Use
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - zip
   - tar
@@ -24,15 +22,11 @@ examples:
   - Use archiver for this task
   - Help me apply archiver to my current project
 name_zh: "Archiver 压缩归档"
-description_ar: "Archiver مكتبة Node.js تبني أرشيفات ZIP وTAR (مضغوطة gzip اختياريًا) كتدفقات من ملفات ومجلدات وأنماط glob ونصوص ومخازن مؤقتة. يُستخدم عندما تتضمن المهمة ضغط الملفات في Node أو توليد حزم قابلة للتنزيل أو نسخ مجلد احتياطيًا إلى .tar.gz أو بناء حزمة نشر أو بث ZIP في استجابة HTTP دون ملف مؤقت."
 description_zh: >-
   使用 Node.js 的 Archiver 库以流式方式生成 ZIP 和 TAR（可 gzip）归档，支持从文件、目录、glob、字符串和缓冲区打包，可直接流式写入 HTTP 响应。
 examples_zh:
   - "用 Archiver 把 build 目录打包成 ZIP 供用户下载"
   - "帮我把 uploads 文件夹流式备份成 tar.gz，并显示打包进度"
-examples_ar:
-  - "استخدم Archiver لهذه المهمة"
-  - "ساعدني في تطبيق Archiver على مشروعي الحالي"
 ---
 
 # Archiver

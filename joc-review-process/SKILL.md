@@ -1,6 +1,5 @@
 ---
 name: "joc-review-process"
-name_ar: "عملية المراجعة — JoC"
 description: >-
   Use to understand how the Journal of Communication (JoC) evaluates a manuscript — double-anonymous review, editorial screening for fit, external review by two or three referees, decision categories, and editor discretion. Sets expectations and shapes the paper to survive review; it does not contact editors.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - joc
   - review
@@ -18,14 +16,10 @@ examples:
   - Use joc review process for this task
   - Help me apply joc review process to my current project
 name_zh: "《Journal of Communication》审稿流程"
-description_ar: "استخدمها لفهم كيفية تقييم Journal of Communication (JoC) للمخطوطة — مراجعة مزدوجة التعمية، وفحص تحريري للملاءمة، ومراجعة خارجية من محكمين اثنين أو ثلاثة، وفئات القرار، وسلطة المحرر التقديرية. تضبط التوقعات وتشكّل الورقة لتصمد في المراجعة؛ ولا تتواصل مع المحررين."
 description_zh: "了解《Journal of Communication》（JoC）如何评估稿件：双匿名评审、编辑对契合度的初筛、两到三位外审专家评审、决定类型以及编辑的自由裁量空间。"
 examples_zh:
   - "JoC 投稿后会经过哪些环节，编辑初筛主要看什么？"
   - "收到 JoC 决定信，帮我理解它的决定类型和编辑的裁量含义"
-examples_ar:
-  - "استخدم عملية المراجعة — JoC لهذه المهمة"
-  - "ساعدني في تطبيق عملية المراجعة — JoC على مشروعي الحالي"
 ---
 
 # Review Process (joc-review-process)

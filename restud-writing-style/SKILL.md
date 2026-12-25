@@ -1,6 +1,5 @@
 ---
 name: "restud-writing-style"
-name_ar: "REStud — أسلوب الكتابة"
 description: >-
   Use when polishing the prose of a The Review of Economic Studies (REStud) manuscript — introduction, abstract, and overall economy of exposition — so the original contribution reads clearly and elegantly. Polishes writing; does not change results, design, or model.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - restud
   - style
@@ -17,14 +15,10 @@ examples:
   - Use restud writing style for this task
   - Help me apply restud writing style to my current project
 name_zh: "《The Review of Economic Studies》写作规范"
-description_ar: "يُستخدم عند صقل نص مخطوطة The Review of Economic Studies (REStud) — المقدمة والملخص والاقتصاد العام في العرض — بحيث تُقرأ المساهمة الأصلية بوضوح وأناقة. يصقل الكتابة؛ ولا يغيّر النتائج أو التصميم أو النموذج."
 description_zh: "润色《The Review of Economic Studies》（REStud）稿件的引言、摘要和整体叙述，让原创贡献以清晰、简洁的方式呈现：遵循该刊清晰胜于修饰、表达讲究经济的原则，使理论家与应用经济学家都能轻松读懂。只改文字，不动结果、设计或模型。"
 examples_zh:
   - "帮我重写 REStud 引言和摘要，让贡献更简洁清晰、读起来不啰嗦"
   - "审稿人说读不出我的核心贡献，帮我按 REStud 体例润色成文"
-examples_ar:
-  - "استخدم REStud — أسلوب الكتابة لهذه المهمة"
-  - "ساعدني في تطبيق REStud — أسلوب الكتابة على مشروعي الحالي"
 ---
 
 # REStud Writing Style (restud-writing-style)

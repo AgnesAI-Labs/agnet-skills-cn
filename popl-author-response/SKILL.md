@@ -1,6 +1,5 @@
 ---
 name: "popl-author-response"
-name_ar: "رد المؤلف في POPL"
 description: >-
   Use when drafting a POPL author response during the optional multi-day window — triaging soundness objections against misread definitions, answering "what does Theorem 3 actually assume" questions with pointers rather than new material, staying concise per the CFP, and protecting the path to conditional acceptance.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - popl
   - author
@@ -18,14 +16,10 @@ examples:
   - Use popl author response for this task
   - Help me apply popl author response to my current project
 name_zh: "POPL 作者答复"
-description_ar: "استخدمها عند كتابة رد المؤلف لـ POPL خلال النافذة الاختيارية متعددة الأيام — فرز اعتراضات السلامة مقابل تعريفات مُساءة القراءة، والإجابة عن أسئلة «ماذا تفترض المبرهنة 3 فعلًا» بالإشارات بدل مواد جديدة، والبقاء موجزًا وفق CFP، وحماية المسار إلى القبول المشروط."
 description_zh: "在 POPL 可选的多日答复窗口内撰写作者回应：区分对可靠性的真实质疑和对定义、定理的误读，用指向原文的方式回答“定理 3 到底假设了什么”，按征稿要求保持简洁，并守住通往有条件录用的路。"
 examples_zh:
   - "POPL 审稿人问定理 3 的假设到底是什么，帮我写一段简洁的作者答复"
   - "审稿人把定义读错了，POPL 回应期该怎么纠正又不显得防御？"
-examples_ar:
-  - "استخدم رد المؤلف في POPL لهذه المهمة"
-  - "ساعدني في تطبيق رد المؤلف في POPL على مشروعي الحالي"
 ---
 
 # POPL Author Response

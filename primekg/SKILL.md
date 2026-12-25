@@ -1,6 +1,5 @@
 ---
 name: primekg
-name_ar: "PrimeKG"
 description: >-
   Queries a pinned Precision Medicine Knowledge Graph (PrimeKG) CSV for typed
   gene, drug, disease, and phenotype nodes, direct associations, disease
@@ -13,22 +12,17 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - primekg
 examples:
   - Use primekg for this task
   - Help me apply primekg to my current project
 name_zh: "PrimeKG 知识图谱查询"
-description_ar: "يستعلم عن ملف CSV مثبّت لرسم المعرفة للطب الدقيق (PrimeKG) للحصول على عقد جينات وأدوية وأمراض وأنماط ظاهرية مصنفة، وارتباطات مباشرة، وسياق المرض، ومسارات بخطوة أو خطوتين. يُستخدم لقابلية إعادة إنتاج PrimeKG والبحث عن الارتباطات البيولوجية وتوليد الفرضيات مع الحفاظ على العلاقة ومصدر البيانات."
 description_zh: >-
   查询固定版本的精准医学知识图谱 PrimeKG CSV，检索基因、药物、疾病、表型等类型化节点及其直接关联、疾病上下文和一至两跳路径，保留关系与数据来源，适合复现分析与生物关联检索。
 examples_zh:
   - "在 PrimeKG 里查一下 BRCA1 和哪些药物、疾病存在直接关联"
   - "帮我从固定版本的 PrimeKG 中找一条从某个基因到某个疾病的二跳路径并标注来源"
-examples_ar:
-  - "استخدم PrimeKG لهذه المهمة"
-  - "ساعدني في تطبيق PrimeKG على مشروعي الحالي"
 ---
 
 # PrimeKG Knowledge Graph

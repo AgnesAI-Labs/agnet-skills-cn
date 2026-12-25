@@ -1,6 +1,5 @@
 ---
 name: "deploying-active-directory-honeytokens"
-name_ar: "رموز AD العسلية الخادعة"
 description: >-
   'Deploys deception-based honeytokens in Active Directory including fake privileged accounts with AdminCount=1, fake SPNs for Kerberoasting detection (honeyroasting), decoy GPOs with cpassword traps, and fake BloodHound paths. Monitors Windows Security Event IDs 4769, 4625, 4662, 5136 for honeytoken interaction. Use when implementing AD deception defenses for detecting lateral movement, credential theft, and reconnaissance. '
 author: "mukul975"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - active
   - directory
@@ -18,14 +16,10 @@ examples:
   - Use deploying active directory honeytokens for this task
   - Help me apply deploying active directory honeytokens to my current project
 name_zh: "Active Directory 蜜标部署"
-description_ar: "ينشر رموزًا عسلية خداعية في Active Directory، منها حسابات متميزة مزيفة بقيمة AdminCount=1، وSPNs مزيفة لكشف Kerberoasting (honeyroasting)، وGPOs خادعة بفخاخ cpassword، ومسارات BloodHound مزيفة. يراقب معرّفات أحداث أمان Windows 4769 و4625 و4662 و5136 للتفاعل مع الرموز العسلية. استخدمها عند تنفيذ دفاعات الخداع في AD لكشف الحركة الجانبية وسرقة بيانات الاعتماد والاستطلاع."
 description_zh: "在 Active Directory 中部署蜜标，包括 AdminCount=1 的假特权账号、检测 Kerberoasting 的假 SPN、带 cpassword 陷阱的诱饵 GPO 和假 BloodHound 路径，并监控 4769、4625、4662、5136 等事件。"
 examples_zh:
   - "帮我在 AD 里创建假 SPN 和诱饵特权账号，并配置 4769、4662 告警来发现 Kerberoasting"
   - "部署一个带 cpassword 的诱饵 GPO，用来抓扫描 Group Policy Preferences 的攻击者"
-examples_ar:
-  - "استخدم رموز AD العسلية الخادعة لهذه المهمة"
-  - "ساعدني في تطبيق رموز AD العسلية الخادعة على مشروعي الحالي"
 ---
 
 # Deploying Active Directory Honeytokens

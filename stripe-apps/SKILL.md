@@ -1,23 +1,17 @@
 ---
 name: stripe-apps
-name_ar: "تطبيقات Stripe"
 name_zh: "Stripe Apps 扩展"
-description_ar: "ابنِ أو عدّل أو راجع تطبيقات وامتدادات Stripe باستخدام الوثائق والأدلة المرجعية ذات الصلة. استخدمه لواجهات لوحة Stripe المخصصة، وstripe-app.yaml، و@stripe/ui-extension-sdk، و@stripe/extensibility-sdk، وامتدادات السكربتات، وواجهات الامتدادات، وإجراءات سير العمل المخصصة، والتطبيقات التي تصادق على Stripe أو تتفاعل مع الأحداث. استخدمه أيضًا عند تقرير ما إذا كان امتداد Stripe يمكنه دعم متطلبات الفوترة أو سير العمل لدى المستخدم."
 description: "Build, modify, or review Stripe Apps and extensions using the relevant documentation and reference guides. Use for custom Stripe Dashboard UI, stripe-app.yaml, @stripe/ui-extension-sdk, @stripe/extensibility-sdk, script extensions, extension interfaces, custom workflow actions, and apps that authenticate to Stripe or react to events. Also use when deciding whether a Stripe extension can support the user's billing or workflow requirements."
 description_zh: "构建、修改或评审 Stripe Apps 与扩展：Dashboard 自定义 UI、stripe-app.yaml、ui-extension-sdk、脚本扩展、自定义工作流动作与事件响应，并判断某个扩展能否满足计费或工作流需求。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 examples:
   - "Build a Dashboard UI extension for Stripe"
   - "Can Stripe extensions cover our workflow?"
 examples_zh:
   - "给 Stripe 做一个 Dashboard 扩展"
   - "Stripe 扩展能满足我们的流程需求吗？"
-examples_ar:
-  - "ابنِ امتداد واجهة لوحة لـ Stripe"
-  - "هل يمكن لامتدادات Stripe تغطية سير عملنا؟"
 author: Stripe
 version: 1.0.0
 tags:

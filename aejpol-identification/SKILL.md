@@ -1,6 +1,5 @@
 ---
 name: "aejpol-identification"
-name_ar: "التعريف السببي AEJ: Policy"
 description: >-
   Use when the credibility of the causal evaluation of a policy is the bottleneck for an AEJ: Economic Policy manuscript — DID/event study, IV, RDD/bunching, or RCT of a program. Stress-tests the quasi-experimental policy-evaluation design to the AEJ: Policy bar before exhibits are finalized; it does not build the welfare mapping or write exhibits.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - aejpol
   - identification
@@ -17,14 +15,10 @@ examples:
   - Use aejpol identification for this task
   - Help me apply aejpol identification to my current project
 name_zh: "《American Economic Journal: Economic Policy》识别策略"
-description_ar: "يُستخدم عندما تكون مصداقية التقييم السببي لسياسة ما هي عنق الزجاجة لمخطوطة AEJ: Economic Policy — DID/دراسة حدث، أو IV، أو RDD/bunching، أو RCT لبرنامج. يجهد تصميم تقييم السياسة شبه التجريبي مقابل عتبة AEJ: Policy قبل إنهاء المعروضات؛ ولا يبني خريطة الرفاهية أو يكتب المعروضات."
 description_zh: "为《American Economic Journal: Economic Policy》（AEJ: Economic Policy）评估因果识别设计：针对 DID/事件研究、IV、RDD/断点堆积或政策 RCT，检验政策变异来源、关键假设与估计量是否经得起审稿。适合政策效应可信度成为瓶颈时使用。"
 examples_zh:
   - "我的政策评估用的是交错 DID，按 AEJ Policy 的标准识别站得住吗？"
   - "审稿人质疑我的 RDD 断点设计，帮我逐条检查识别假设"
-examples_ar:
-  - "استخدم التعريف السببي AEJ: Policy لهذه المهمة"
-  - "ساعدني في تطبيق التعريف السببي AEJ: Policy على مشروعي الحالي"
 ---
 
 # Identification — Credible Policy Evaluation (aejpol-identification)

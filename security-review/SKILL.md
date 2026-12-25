@@ -1,8 +1,6 @@
 ---
 name: security-review
-name_ar: "مراجعة الأمان"
 name_zh: 安全代码审查
-description_ar: "مراجعة أمنية للكود بحثًا عن الثغرات. يُستخدم عند طلب «مراجعة أمان» أو «العثور على ثغرات» أو «فحص مشكلات الأمان» أو «تدقيق الأمان» أو «مراجعة OWASP» أو مراجعة الكود بحثًا عن مشكلات الحقن وXSS والمصادقة والتفويض والتشفير. يوفر مراجعة منهجية مع تقارير مبنية على مستوى الثقة."
 description: >-
   Security code review for vulnerabilities. Use when asked to "security
   review", "find vulnerabilities", "check for security issues", "audit
@@ -14,15 +12,10 @@ description_zh: >-
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples_zh:
   - 帮我做一次安全审查
   - 这段代码有没有漏洞
   - 按 OWASP 过一遍
-examples_ar:
-  - "راجع أمان هذا الكود"
-  - "ابحث عن ثغرات هنا"
-  - "افحص مشكلات OWASP"
 examples:
   - Security review this code
   - Find vulnerabilities here

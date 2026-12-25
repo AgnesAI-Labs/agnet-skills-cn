@@ -1,6 +1,5 @@
 ---
 name: "ndss-artifact-evaluation"
-name_ar: "تقييم قطع NDSS"
 description: >-
   Use when preparing an NDSS artifact for evaluation after conditional acceptance — targeting the Available, Functional, and Reproduced badges, packaging attacks and measurements responsibly, writing the 2-page artifact appendix, and handling dangerous or embargoed material.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ndss
   - artifact
@@ -18,14 +16,10 @@ examples:
   - Use ndss artifact evaluation for this task
   - Help me apply ndss artifact evaluation to my current project
 name_zh: "NDSS 产物评估"
-description_ar: "استخدمه عند إعداد قطعة أثرية لـ NDSS للتقييم بعد القبول المشروط — استهداف شارات Available وFunctional وReproduced، وتغليف الهجمات والقياسات بشكل مسؤول، وكتابة ملحق القطعة الأثرية من صفحتين، والتعامل مع المواد الخطرة أو المحظورة."
 description_zh: "在 NDSS 条件录用后准备可选的 artifacts 评审，冲刺 Available、Functional 和 Reproduced 三个徽章：把攻击与测量代码负责地打包、写两页产物附录，并处理危险材料或禁运数据。"
 examples_zh:
   - "论文被 NDSS 条件录用了，想冲三个 artifact 徽章，需要打包和提交什么？"
   - "我的攻击代码涉及可滥用工具，NDSS 产物评估的两页附录该怎么写？"
-examples_ar:
-  - "استخدم تقييم قطع NDSS لهذه المهمة"
-  - "ساعدني في تطبيق تقييم قطع NDSS على مشروعي الحالي"
 ---
 
 # NDSS Artifact Evaluation

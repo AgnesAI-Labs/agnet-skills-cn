@@ -1,6 +1,5 @@
 ---
 name: seo-autopilot
-name_ar: "الطيار التلقائي لـ SEO"
 description: >-
   Runs end-to-end daily SEO for a product inside its repository with persistent
   state in seo/, covering site health checks, commit fact-checks, Page 2 to Page
@@ -14,7 +13,6 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - seo
   - autopilot
@@ -22,15 +20,11 @@ examples:
   - Use seo autopilot for this task
   - Help me apply seo autopilot to my current project
 name_zh: "SEO 自动化运营"
-description_ar: "يشغّل SEO يوميًا من طرف إلى طرف لمنتج داخل مستودعه مع حالة دائمة في seo/، ويغطي فحوصات صحة الموقع، والتحقق من الوقائع في الالتزامات، ودفع الصفحات من الصفحة الثانية إلى الأولى، وتتبع إجابات الذكاء الاصطناعي، وفروق خرائط مواقع المنافسين، وخرائط الكلمات المفتاحية الشهرية، والمقالات، وصفحات المقارنة، والأدوات المجانية، ومسودات الروابط. يُستخدم عندما يذكر المستخدم «seo autopilot» أو يريد PRs يومية تلقائية لـ SEO أو يطلب من وكيل أن يتولى نمو البحث المستمر لموقع."
 description_zh: >-
   在仓库内为产品持续执行端到端 SEO 工作，状态保存在 seo/ 目录，覆盖站点健康检查、提交记录事实核查、关键词排名推进、AI 答案追踪、竞品 sitemap 对比以及内容与内链草稿。
 examples_zh:
   - "给营销站点配置每天自动运行的 SEO 巡检，并生成改动 PR"
   - "查看当前 seo/ 目录状态，按周计划补一批对比页和关键词地图"
-examples_ar:
-  - "استخدم الطيار التلقائي لـ SEO لهذه المهمة"
-  - "ساعدني في تطبيق الطيار التلقائي لـ SEO على مشروعي الحالي"
 ---
 
 # SEO autopilot

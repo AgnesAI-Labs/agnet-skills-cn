@@ -1,6 +1,5 @@
 ---
 name: radix-ui
-name_ar: "Radix UI"
 description: >-
   Build accessible UI primitives with Radix UI. Use when creating accessible
   dropdowns, dialogs, popovers, tabs, tooltips, or building a design system with
@@ -11,7 +10,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - radix-ui
   - accessibility
@@ -22,15 +20,11 @@ examples:
   - Use radix ui for this task
   - Help me apply radix ui to my current project
 name_zh: "Radix UI 无障碍组件"
-description_ar: "ابنِ أساسيات واجهة مستخدم يمكن الوصول إليها باستخدام Radix UI. استخدمها عند إنشاء قوائم منسدلة أو حوارات أو نوافذ منبثقة أو تبويبات أو تلميحات يمكن الوصول إليها، أو عند بناء نظام تصميم بمكونات غير منسقة وقابلة للتركيب."
 description_zh: >-
   用 Radix UI 构建无样式、可组合的无障碍 React 基础组件，如下拉菜单、对话框、弹出层、标签页和提示框，自带键盘导航、焦点管理和 ARIA 支持。
 examples_zh:
   - "用 Radix UI 做一个支持键盘导航的无障碍下拉菜单"
   - "基于 Radix 原语搭一套自定义样式的设计系统组件"
-examples_ar:
-  - "استخدم Radix UI لهذه المهمة"
-  - "ساعدني في تطبيق Radix UI على مشروعي الحالي"
 ---
 
 # Radix UI

@@ -1,6 +1,5 @@
 ---
 name: "telnyx-voice-go"
-name_ar: "الصوت — Go SDK"
 description: >-
   Programmatic call control: make/receive calls, transfer, bridge, gather DTMF, stream audio. Real-time call events via webhooks.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - voice
@@ -18,14 +16,10 @@ examples:
   - Use telnyx voice go for this task
   - Help me apply telnyx voice go to my current project
 name_zh: "Telnyx 语音呼叫控制（Go）"
-description_ar: "تحكم برمجي في المكالمات: إجراء/استقبال المكالمات، والتحويل، والربط، وجمع DTMF، وبث الصوت. أحداث مكالمات فورية عبر webhooks."
 description_zh: "Go SDK 下的 Telnyx 语音呼叫控制：拨打电话、接听来电、呼叫转接与桥接、DTMF 采集和音频流播放，配合 Webhook 处理实时呼叫事件。"
 examples_zh:
   - "用 Go SDK 发起 Telnyx 呼叫并接听来电"
   - "Go 里怎么把通话桥接并采集 DTMF"
-examples_ar:
-  - "استخدم الصوت — Go SDK لهذه المهمة"
-  - "ساعدني في تطبيق الصوت — Go SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

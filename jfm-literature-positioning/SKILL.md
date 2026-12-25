@@ -1,6 +1,5 @@
 ---
 name: "jfm-literature-positioning"
-name_ar: "تحديد الموقع في الأدبيات — JFM"
 description: >-
   Use when positioning a Journal of Financial Markets (JFM) manuscript against the microstructure frontier and its broad-finance siblings — staking a contribution the markets-literature insiders will recognize. Positions; it does not invent evidence or citations.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jfm
   - literature
@@ -18,14 +16,10 @@ examples:
   - Use jfm literature positioning for this task
   - Help me apply jfm literature positioning to my current project
 name_zh: "《Journal of Financial Markets》文献定位"
-description_ar: "استخدمها عند تحديد موقع مخطوطة Journal of Financial Markets (JFM) مقابل حدود البنية الدقيقة وأخواتها في التمويل الواسع — بتثبيت مساهمة يعرفها المطلعون على أدبيات الأسواق. تحدد الموقع؛ ولا تختلق أدلة أو استشهادات."
 description_zh: "把《Journal of Financial Markets》（JFM）稿件定位到市场微观结构前沿及其与 JF、JFE、RFS、JFQA 的关系，锚定 Kyle、Glosten-Milgrom 等理论谱系，让微观结构内行一眼看出新意。"
 examples_zh:
   - "我的贡献句写得太泛，帮我改写成市场微观结构专家一眼能认出的定位"
   - "审稿人问为什么没引 Kyle (1985)，帮我梳一遍必须锚定的微观结构理论脉络"
-examples_ar:
-  - "استخدم تحديد الموقع في الأدبيات — JFM لهذه المهمة"
-  - "ساعدني في تطبيق تحديد الموقع في الأدبيات — JFM على مشروعي الحالي"
 ---
 
 # Literature Positioning (jfm-literature-positioning)

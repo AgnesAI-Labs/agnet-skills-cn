@@ -1,6 +1,5 @@
 ---
 name: medchem
-name_ar: "الكيمياء الطبية"
 description: >-
   Applies medicinal chemistry filters for compound triage, using drug-likeness
   rules (Lipinski, Veber, CNS), structural alert catalogs (PAINS, NIBR, ChEMBL),
@@ -11,22 +10,17 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - medchem
 examples:
   - Use medchem for this task
   - Help me apply medchem to my current project
 name_zh: "药物化学筛选"
-description_ar: "يطبّق مرشحات الكيمياء الطبية لفرز المركبات، باستخدام قواعد شبه الأدوية (Lipinski، Veber، CNS)، وكتالوجات التنبيهات البنيوية (PAINS، NIBR، ChEMBL)، ومقاييس التعقيد، ولغة استعلام medchem لترشيح المكتبات."
 description_zh: >-
   使用药物化学过滤器对化合物库进行优先级筛选，涵盖类药性规则、PAINS 等结构警示目录、分子复杂度指标和 medchem 查询语言。
 examples_zh:
   - "用 Lipinski 和 PAINS 规则过滤这批化合物库，筛出候选分子"
   - "按类药性和结构警示对 CSV 里的 SMILES 列表做初步筛选"
-examples_ar:
-  - "استخدم الكيمياء الطبية لهذه المهمة"
-  - "ساعدني في تطبيق الكيمياء الطبية على مشروعي الحالي"
 ---
 
 # Medchem

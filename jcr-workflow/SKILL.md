@@ -1,6 +1,5 @@
 ---
 name: "jcr-workflow"
-name_ar: "سير العمل — JCR"
 description: >-
   Use when deciding which jcr-* sub-skill to invoke next, or when sequencing manuscript work from topic selection through rebuttal for a Journal of Consumer Research (JCR) manuscript. Routes — it does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jcr
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use jcr workflow for this task
   - Help me apply jcr workflow to my current project
 name_zh: "《Journal of Consumer Research》项目流程"
-description_ar: "استخدمها عند تقرير مهارة jcr-* الفرعية التي تستدعيها تاليًا، أو عند ترتيب عمل المخطوطة من اختيار الموضوع حتى الرد على المحكمين لمخطوطة Journal of Consumer Research (JCR). توجّه — ولا تحل محل — المهارات المتخصصة."
 description_zh: "决定 Journal of Consumer Research 稿件下一步该调用哪个 jcr 技能，或把从选题到返修答复的工作按顺序编排；只负责路由而不取代各专项技能。"
 examples_zh:
   - "我这篇 JCR 论文已经定好贡献陈述了，下一步按流程是先设计研究还是先写理论？"
   - "帮我按 Journal of Consumer Research 的投稿步骤排一下这学期要做的事"
-examples_ar:
-  - "استخدم سير العمل — JCR لهذه المهمة"
-  - "ساعدني في تطبيق سير العمل — JCR على مشروعي الحالي"
 ---
 
 # Journal of Consumer Research Workflow (jcr-workflow)

@@ -1,6 +1,5 @@
 ---
 name: "aaai-experiments"
-name_ar: "تجارب AAAI"
 description: >-
   Use when designing or auditing AAAI experiments for the broad-AI program committee, including baselines, ablations, statistical significance, robustness, human evaluation, AI-for-Social-Impact and alignment/safety evidence, compute and cost reporting, and reproducibility-checklist alignment for Phase-1 survival.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - aaai
   - experiments
@@ -17,14 +15,10 @@ examples:
   - Use aaai experiments for this task
   - Help me apply aaai experiments to my current project
 name_zh: "AAAI 实验设计"
-description_ar: "يُستخدم عند تصميم أو تدقيق تجارب AAAI للجنة البرامج واسعة نطاق الذكاء الاصطناعي، بما في ذلك خطوط الأساس، والاستئصال (ablations)، والأهمية الإحصائية، والمتانة، والتقييم البشري، وأدلة الذكاء الاصطناعي للأثر الاجتماعي والمواءمة/السلامة، والإبلاغ عن الحوسبة والتكلفة، ومواءمة قائمة فحص قابلية التكرار لضمان البقاء في المرحلة الأولى."
 description_zh: "设计或审查 AAAI 论文的实验方案：基线、消融、统计显著性、鲁棒性、人工评估、AI 社会影响与对齐安全证据、算力与成本报告，以及与可复现性清单对齐的论点—证据对照表，帮助论文通过第一阶段评审。"
 examples_zh:
   - "帮我按 AAAI 审稿人口味审查实验部分，看是否缺消融和统计显著性"
   - "我的 AAAI 稿件有安全声明但缺少证据，该怎么补实验和成本报告？"
-examples_ar:
-  - "استخدم تجارب AAAI لهذه المهمة"
-  - "ساعدني في تطبيق تجارب AAAI على مشروعي الحالي"
 ---
 
 # AAAI Experiments

@@ -1,6 +1,5 @@
 ---
 name: "telnyx-messaging-profiles-go"
-name_ar: "ملفات تعريف المراسلة — Go SDK"
 description: >-
   Create and manage messaging profiles with number pools, sticky sender, and geomatch features. Configure short codes for high-volume messaging. This skill provides Go SDK examples.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - messaging
@@ -19,14 +17,10 @@ examples:
   - Use telnyx messaging profiles go for this task
   - Help me apply telnyx messaging profiles go to my current project
 name_zh: "Telnyx 消息配置文件（Go）"
-description_ar: "أنشئ وأدِر ملفات تعريف المراسلة بمجموعات أرقام، ومرسل ثابت (sticky sender)، وميزات geomatch. هيّئ الرموز القصيرة للمراسلة عالية الحجم. توفّر هذه المهارة أمثلة Go SDK."
 description_zh: "基于 Telnyx Go SDK，创建和管理消息配置文件，配置号码池、粘性发送（sticky sender）、地理位置匹配（geomatch）和短代码，附带请求构造与限流、校验、鉴权错误处理写法。"
 examples_zh:
   - "用 Go SDK 新建一个消息配置文件，配置号码池、粘性发送和地理位置匹配"
   - "用 Go SDK，给高量短信活动配置带短代码的 messaging profile 并绑定号码"
-examples_ar:
-  - "استخدم ملفات تعريف المراسلة — Go SDK لهذه المهمة"
-  - "ساعدني في تطبيق ملفات تعريف المراسلة — Go SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

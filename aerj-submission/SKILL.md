@@ -1,6 +1,5 @@
 ---
 name: "aerj-submission"
-name_ar: "تقديم AERJ"
 description: >-
   Use when running the final pre-submission preflight for the American Educational Research Journal (AERJ) via ScholarOne Manuscripts — masked preparation, length and abstract limits, APA 7th-edition formatting, ORCID, and a separate title page. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - aerj
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use aerj submission for this task
   - Help me apply aerj submission to my current project
 name_zh: "《American Educational Research Journal》投稿检查"
-description_ar: "يُستخدم عند إجراء الفحص النهائي قبل تقديم American Educational Research Journal (AERJ) عبر ScholarOne Manuscripts — إعداد مجهول الهوية، وحدود الطول والملخص، وتنسيق APA الإصدار السابع، وORCID، وصفحة عنوان منفصلة. فحوص نهائية؛ ولا يصوغ المحتوى."
 description_zh: "通过 ScholarOne 提交《American Educational Research Journal》（AERJ）前的检查：匿名准备、50 页篇幅与摘要限制、APA 第 7 版格式、ORCID 及独立标题页，避免因身份暴露或格式问题被退。"
 examples_zh:
   - "明天上传 AERJ，帮我检查稿子有没有暴露作者身份的地方"
   - "按 AERJ 要求核对 APA 第七版格式、摘要字数和独立标题页"
-examples_ar:
-  - "استخدم تقديم AERJ لهذه المهمة"
-  - "ساعدني في تطبيق تقديم AERJ على مشروعي الحالي"
 ---
 
 # Submission Preflight (aerj-submission)

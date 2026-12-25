@@ -9,17 +9,10 @@ description_zh: 分析文章结构，在合适的位置生成配图
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-description_ar: "يحلّل بنية المقال ويحدّد المواضع التي تحتاج إلى مساعدات بصرية، ويولّد الرسوم التوضيحية بأسلوب ثلاثي الأبعاد: النوع × الأسلوب × اللوحة اللونية. يُستخدم عندما يطلب المستخدم «رسم توضيحي للمقال» أو «إضافة صور» أو «توليد صور للمقال»."
-name_ar: "رسّام مقالات BaoYu"
-category_name_ar: "التصميم والإبداع"
 examples_zh:
   - 给这篇文章配插图，标出该放图的位置
   - 分析这篇长文，在合适的地方生成配图
   - 帮我的公众号文章配几张示意图
-examples_ar:
-  - "أضف رسومًا توضيحية لهذا المقال وحدّد مواضع الصور"
-  - "حلّل هذا المقال الطويل وأنشئ صورًا في المواضع المناسبة"
-  - "أضف رسومًا توضيحية إلى منشور مدونتي"
 examples:
   - Illustrate this article and mark where images go
   - Analyze this long article and generate images at the right spots

@@ -1,6 +1,5 @@
 ---
 name: last30days-skill
-name_ar: "أبحاث آخر 30 يوماً"
 description: >-
   Installs, configures and runs last30days, an open-source research engine that
   searches Reddit, X, YouTube, Hacker News, Polymarket, GitHub and the web
@@ -15,7 +14,6 @@ license: Apache-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 tags:
   - research
   - social-listening
@@ -26,15 +24,11 @@ examples:
   - Use last30days skill for this task
   - Help me apply last30days skill to my current project
 name_zh: "近30天社区舆情调研"
-description_ar: "يثبّت last30days ويضبطه ويشغّله، وهو محرّك بحث مفتوح المصدر يبحث في Reddit وX وYouTube وHacker News وPolymarket وGitHub والويب خلال نافذة زمنية حديثة ويرتّب النتائج حسب تفاعل الجمهور. استخدم هذه المهارة عندما يسأل أحد «ماذا يقول الناس عن X» أو «ابحث في آخر 30 يوماً» أو «ماذا يظن المجتمع بشأن A مقابل B» أو «ماذا فعلت هذه الشركة هذا الشهر» أو «أعدّ إعداد last30days»، أو يحتاج موجزاً موثّقاً بالمراجع عن الرأي الراهن الذي لا تغطيه بيانات التدريب."
 description_zh: >-
   安装并运行开源调研引擎 last30days，在近期时间窗内搜索 Reddit、X、YouTube、Hacker News、Polymarket、GitHub 和网页，按受众反应排序并输出带引用的简报。
 examples_zh:
   - "看看最近 30 天社区对这两个 AI 编程工具的评价和讨论"
   - "调研这家公司这个月有什么动静，给我一份带来源引用的简报"
-examples_ar:
-  - "استخدم أبحاث آخر 30 يوماً لهذه المهمة"
-  - "ساعدني في تطبيق أبحاث آخر 30 يوماً على مشروعي الحالي"
 ---
 
 # Last 30 Days Research with last30days

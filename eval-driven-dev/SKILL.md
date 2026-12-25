@@ -1,23 +1,17 @@
 ---
 name: eval-driven-dev
-name_ar: "التطوير المدفوع بالتقييم"
 name_zh: "评估驱动开发"
-description_ar: "يحسّن تطبيقات الذكاء الاصطناعي عبر التطوير المدفوع بالتقييم. حدّد معايير التقييم، وزد التطبيق بأدوات القياس، وابنِ مجموعات بيانات ذهبية، ولاحظ تشغيلات التطبيق وقيّمها، وحلل النتائج، وأنتج خطة عمل ملموسة للتحسين. استخدم هذه المهارة دائمًا عندما يطلب المستخدم إعداد ضمان الجودة أو إضافة اختبارات أو تقييمات أو إجراء تقييم أو مقارنة مرجعية أو إصلاح سلوكيات خاطئة أو تحسين الجودة أو ضمان الجودة لأي مشروع Python يستدعي نموذج LLM."
 description: Improve AI application with evaluation-driven development. Define eval criteria, instrument the application, build golden datasets, observe and evaluate application runs, analyze results, and produce a concrete action plan for improvements. ALWAYS USE THIS SKILL when the user asks to set up QA, add tests, add evals, evaluate, benchmark, fix wrong behaviors, improve quality, or do quality assurance for any Python project that calls an LLM model.
 description_zh: "用评估驱动开发改进 Python LLM 应用：定义评估标准、插桩应用、构建金标数据集、观测与评估运行、分析结果并产出改进计划。给调用 LLM 的 Python 项目做 QA、加测试或修质量问题时必用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 examples:
   - "Set up evals for this LLM pipeline"
   - "Fix the wrong behavior we saw in staging"
 examples_zh:
   - "给这条 LLM 流水线配评估"
   - "把预发环境发现的错误行为修掉"
-examples_ar:
-  - "أعدّ تقييمات لخط أنابيب LLM هذا"
-  - "أصلح السلوك الخاطئ الذي رأيناه في بيئة الاختبار"
 author: GitHub
 version: 0.8.4
 tags:

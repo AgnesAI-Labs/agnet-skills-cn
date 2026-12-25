@@ -1,6 +1,5 @@
 ---
 name: "journal-of-law-and-economics"
-name_ar: "دليل التقديم إلى مجلة القانون والاقتصاد (JLE)"
 description: >-
   Use when targeting Journal of Law and Economics (JLE) or deciding whether an empirical or applied law-and-economics manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - law
@@ -18,14 +16,10 @@ examples:
   - Use journal of law and economics for this task
   - Help me apply journal of law and economics to my current project
 name_zh: "《Journal of Law and Economics》期刊匹配"
-description_ar: "استخدم هذه المهارة عند استهداف مجلة القانون والاقتصاد (JLE) أو عند تحديد ما إذا كانت مخطوطة تجريبية أو تطبيقية في القانون والاقتصاد تناسب هذه المجلة. تضمّن ملاءمة المجلة، وصياغة الإطار، ومعيار المنهج والأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، ومبادئ الرفض المكتبي."
 description_zh: "评估以实证或应用经济分析研究法律、监管、犯罪、反托拉斯与制度的稿件是否适合芝加哥传统下的 Journal of Law and Economics，强调价格理论与可信数据，协助匹配法律监管问题与实证设计并做投稿前自查。"
 examples_zh:
   - "这篇反托拉斯执法的实证研究适合投 Journal of Law and Economics 吗？"
   - "检查我的稿件是否有足够强的法律监管问题和芝加哥式经济分析"
-examples_ar:
-  - "استخدم دليل التقديم إلى مجلة القانون والاقتصاد (JLE) لهذه المهمة"
-  - "ساعدني في تطبيق دليل التقديم إلى مجلة القانون والاقتصاد (JLE) على مشروعي الحالي"
 ---
 
 # Journal of Law and Economics (journal-of-law-and-economics)

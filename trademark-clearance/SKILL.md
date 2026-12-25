@@ -1,6 +1,5 @@
 ---
 name: trademark-clearance
-name_ar: "فحص العلامات التجارية"
 description: >-
   Screens a proposed brand, product or company name for trademark conflicts
   before launch or filing: builds exact, phonetic and spelling-variant searches
@@ -18,7 +17,6 @@ license: Apache-2.0
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - trademark
   - uspto
@@ -29,15 +27,11 @@ examples:
   - Use trademark clearance for this task
   - Help me apply trademark clearance to my current project
 name_zh: "商标检索筛查"
-description_ar: "يفحص اسم علامة تجارية أو منتج أو شركة مقترحًا بحثًا عن تعارضات قبل الإطلاق أو التسجيل: يبني عمليات بحث مطابقة وصوتية وبدائل إملائية في نظام USPTO Trademark Search، ويتحقق من كل نتيجة في TSDR، ويغطي السجلات الأجنبية عبر TMview وقاعدة WIPO Global Brand Database، ويبحث عن الاستخدام غير المسجّل (العرفي) والنطاقات، ويقيّم كل تعارض وفق عوامل du Pont لاحتمال الالتباس، ويكتب تقرير فحص مع تكاليف التسجيل والخطوات التالية. يُستخدم عندما يسأل المستخدم «هل هذا الاسم علامة تجارية مسجلة» أو «هل يمكنني استخدام هذا الاسم التجاري» أو «نفّذ بحث علامة تجارية» أو «تحقق من الاسم قبل الإطلاق» أو «بحث استبعاد العلامات التجارية» أو «هل سترفض USPTO علامتي». ينتج تقرير فحص وليس رأيًا قانونيًا."
 description_zh: >-
   在上线或申请注册前筛查品牌、产品或公司名称的商标冲突，构建精确、发音和拼写变体检索 USPTO 商标库并核对 TSDR 记录，同时覆盖 TMview 与 WIPO 全球品牌库、未注册商标使用和域名，按 du Pont 混淆可能性因素评估风险并出具报告。
 examples_zh:
   - "我们想给新产品起名叫 Lightbeam，上线前帮我查一下有没有商标冲突"
   - "帮我做一次商标 knockout 检索，评估这个名称被 USPTO 驳回的风险"
-examples_ar:
-  - "استخدم فحص العلامات التجارية لهذه المهمة"
-  - "ساعدني في تطبيق فحص العلامات التجارية على مشروعي الحالي"
 ---
 
 # Trademark Clearance

@@ -1,23 +1,17 @@
 ---
 name: containerize-aspnetcore
-name_ar: "حاوية ASP.NET Core"
 name_zh: "ASP.NET Core 容器化"
-description_ar: "ضع مشروع ASP.NET Core في حاوية عبر إنشاء ملفات Dockerfile و.dockerfile مخصصة للمشروع."
 description: Containerize an ASP.NET Core project by creating Dockerfile and .dockerfile files customized for the project.
 description_zh: "为 ASP.NET Core 项目创建定制化的 Dockerfile 与 .dockerfile，聚焦让应用在 Linux Docker 容器中运行所需的改动。容器化 ASP.NET Core 应用时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Containerize this ASP.NET Core app"
   - "Optimize the Dockerfile for our .NET service"
 examples_zh:
   - "把这个 ASP.NET Core 应用容器化"
   - "为我们的 .NET 服务优化 Dockerfile"
-examples_ar:
-  - "ضع تطبيق ASP.NET Core هذا في حاوية"
-  - "حسّن Dockerfile لخدمة .NET لدينا"
 author: GitHub
 version: 1.0.0
 tags:

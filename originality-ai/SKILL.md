@@ -1,6 +1,5 @@
 ---
 name: originality-ai
-name_ar: "Originality.ai"
 description: >-
   Calls the Originality.ai API to score text for AI authorship and to check it
   for plagiarism. Use when auditing SEO content, verifying freelancer
@@ -12,7 +11,6 @@ license: Apache-2.0
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - ai-detection
   - plagiarism
@@ -23,15 +21,11 @@ examples:
   - Use originality ai for this task
   - Help me apply originality ai to my current project
 name_zh: "Originality.ai 原创度检测"
-description_ar: "يستدعي Originality.ai API لتقييم النصوص من حيث كتابتها بالذكاء الاصطناعي وفحص الانتحال. استخدمه عند تدقيق محتوى SEO، أو التحقق من تقديمات المستقلين، أو بناء طابور مراجعة تحريرية، أو عندما يطلب المستخدم «التحقق مما إذا كانت هذه المقالة مكتوبة بالذكاء الاصطناعي» أو «إجراء فحص أصالة»."
 description_zh: >-
   调用 Originality.ai API 为文本打分，检测 AI 生成内容和抄袭情况，适合审核 SEO 内容、核验外包投稿和搭建编辑审核队列。
 examples_zh:
   - "用 Originality.ai 查一下这篇博客是不是 AI 写的"
   - "帮我批量扫描已发布的文章，标出抄袭风险高的内容"
-examples_ar:
-  - "استخدم Originality.ai لهذه المهمة"
-  - "ساعدني في تطبيق Originality.ai على مشروعي الحالي"
 ---
 
 # Originality.ai API Integration

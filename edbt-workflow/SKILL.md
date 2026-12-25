@@ -1,6 +1,5 @@
 ---
 name: "edbt-workflow"
-name_ar: "سير عمل EDBT"
 description: >-
   Use when planning an EDBT project timeline across the multiple-cycle rolling model — choosing a submission cycle, backward-planning through the author-feedback phase and the in-cycle revise-and-resubmit window, and handling the cycle-to-conference roll — for a database-systems paper published open access on OpenProceedings.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - edbt
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use edbt workflow for this task
   - Help me apply edbt workflow to my current project
 name_zh: "EDBT 投稿流程"
-description_ar: "استخدمها عند تخطيط الجدول الزمني لمشروع EDBT عبر النموذج المتدحرج متعدد الدورات — اختيار دورة تقديم، والتخطيط العكسي عبر مرحلة ملاحظات المؤلف ونافذة المراجعة وإعادة التقديم داخل الدورة، والتعامل مع ترحيل الدورة إلى المؤتمر — لورقة أنظمة قواعد بيانات تُنشر مفتوحة الوصول على OpenProceedings."
 description_zh: "按 EDBT 一年三轮的滚动模型规划投稿时间线：选择证据就绪的投稿轮次，倒推 author-feedback 阶段和同周期 revise-and-resubmit 窗口，并处理录用后顺延到次年会议及 OpenProceedings 开放获取发表。"
 examples_zh:
   - "帮我按 EDBT 一年三轮的滚动周期倒排实验和投稿计划"
   - "EDBT 这一轮赶不上，下一轮投的话会顺延到哪一年的会议？"
-examples_ar:
-  - "استخدم سير عمل EDBT لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل EDBT على مشروعي الحالي"
 ---
 
 # EDBT Workflow

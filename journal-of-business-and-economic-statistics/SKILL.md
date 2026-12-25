@@ -1,6 +1,5 @@
 ---
 name: "journal-of-business-and-economic-statistics"
-name_ar: "مجلة إحصاءات الأعمال والاقتصاد (JBES)"
 description: >-
   Use when targeting Journal of Business and Economic Statistics (JBES) or deciding whether a manuscript at the statistics/econometrics interface fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - business
@@ -19,14 +17,10 @@ examples:
   - Use journal of business and economic statistics for this task
   - Help me apply journal of business and economic statistics to my current project
 name_zh: "《Journal of Business & Economic Statistics》期刊匹配"
-description_ar: "استخدم هذه المهارة عند الاستهداف إلى Journal of Business and Economic Statistics (JBES) أو تقرير مدى ملاءمة مخطوطة عند تقاطع الإحصاء/القياس الاقتصادي لهذه المنصة. ترمّز ملاءمة المجلة والتأطير ومعيار المنهج والأدلة والأسلوب الداخلي وإعادة الفحص الرسمي للتقديم واستدلالات الرفض المكتبي."
 description_zh: "处统计与计量交叉地带的稿件可以用这个技能评估与《Journal of Business & Economic Statistics》（JBES，美国统计学会主办）的匹配度：该刊涵盖时间序列与预测、微观计量及面向经济商业数据的统计方法，要求方法严谨与经济相关性兼得，方法论文和严肃应用均收。"
 examples_zh:
   - "我的时间序列预测方法论文该投 JBES 还是计量专业刊？帮我评估期刊匹配"
   - "帮我把这篇面向面板数据的统计方法论文按 Journal of Business and Economic Statistics 的双重标准打磨"
-examples_ar:
-  - "استخدم مجلة إحصاءات الأعمال والاقتصاد (JBES) لهذه المهمة"
-  - "ساعدني في تطبيق مجلة إحصاءات الأعمال والاقتصاد (JBES) على مشروعي الحالي"
 ---
 
 # Journal of Business and Economic Statistics (journal-of-business-and-economic-statistics)

@@ -1,6 +1,5 @@
 ---
 name: "siggraph-writing-style"
-name_ar: "أسلوب الكتابة لـ SIGGRAPH"
 description: >-
   Use when structuring or revising a SIGGRAPH / TOG technical paper, covering the teaser figure, a results-first first page, the graphics contribution framing (technique + quality/performance), comparison-driven evaluation, honest limitations, and the acmart 7-page discipline for the conference track.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - siggraph
   - style
@@ -17,14 +15,10 @@ examples:
   - Use siggraph writing style for this task
   - Help me apply siggraph writing style to my current project
 name_zh: "SIGGRAPH 写作风格"
-description_ar: "يُستخدم عند هيكلة ورقة تقنية في SIGGRAPH / TOG أو تنقيحها، ويغطي الشكل التشويقي، وصفحة أولى تبدأ بالنتائج، وتأطير مساهمة الرسوميات (تقنية + جودة/أداء)، والتقييم القائم على المقارنات، والقيود الصادقة، وانتظام 7 صفحات بتنسيق acmart لمسار المؤتمر."
 description_zh: "组织或修订 SIGGRAPH / TOG 技术论文，涵盖 teaser 图、结果优先的首页、兼具技术与质量性能的贡献框架、对比驱动的评估、诚实局限及会议轨道7页篇幅纪律。"
 examples_zh:
   - "按 SIGGRAPH 风格重写论文首页，做成结果优先的结构"
   - "帮我检查中心图和评估段，改成对比驱动的写法"
-examples_ar:
-  - "استخدم أسلوب الكتابة لـ SIGGRAPH لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب الكتابة لـ SIGGRAPH على مشروعي الحالي"
 ---
 
 # SIGGRAPH Writing Style

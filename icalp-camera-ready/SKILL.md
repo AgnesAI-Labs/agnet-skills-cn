@@ -1,6 +1,5 @@
 ---
 name: "icalp-camera-ready"
-name_ar: "نسخة ICALP النهائية"
 description: >-
   Use when preparing an accepted ICALP (EATCS) paper for the LIPIcs open-access camera-ready — converting to the lipics-v2021 document class, de-anonymizing (restoring authors, affiliations, ORCIDs, acknowledgements, and funding), completing LIPIcs metadata (ACM CCS, keywords, DOI cross-references), reconciling the body with the public full version, and passing Dagstuhl production checks.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - icalp
   - camera
@@ -18,14 +16,10 @@ examples:
   - Use icalp camera ready for this task
   - Help me apply icalp camera ready to my current project
 name_zh: "ICALP 最终版准备"
-description_ar: "استخدمه عند إعداد ورقة مقبولة في ICALP (EATCS) للنسخة النهائية المفتوحة الوصول في LIPIcs — التحويل إلى صنف المستندات lipics-v2021، وإزالة التعمية (استعادة المؤلفين والانتماءات وORCIDs والشكر والتمويل)، وإكمال بيانات LIPIcs الوصفية (ACM CCS والكلمات المفتاحية والمراجع المتقاطعة DOI)، ومطابقة المتن مع النسخة الكاملة العامة، واجتياز فحوص إنتاج Dagstuhl."
 description_zh: "为录用的 ICALP 论文准备 LIPIcs 开放获取最终版：转换为 lipics-v2021 文档类、恢复作者与致谢信息、补全 ACM CCS 分类/关键词/ORCID/基金等 LIPIcs 元数据，并让正文与公开全版本一致通过 Dagstuhl 出版检查。"
 examples_zh:
   - "ICALP 论文录用了，帮我转换成 lipics-v2021 并列出 LIPIcs 元数据要补的项"
   - "最终版要和 arXiv 全版本对齐，帮我把 ICALP camera-ready 的正文、致谢和 ORCID 检查一遍"
-examples_ar:
-  - "استخدم نسخة ICALP النهائية لهذه المهمة"
-  - "ساعدني في تطبيق نسخة ICALP النهائية على مشروعي الحالي"
 ---
 
 # ICALP Camera-Ready

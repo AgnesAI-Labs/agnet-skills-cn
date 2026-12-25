@@ -1,23 +1,17 @@
 ---
 name: gan-style-harness
-name_ar: "إطار تقييم بأسلوب GAN"
 name_zh: "GAN 式评估框架"
-description_ar: "إطار تقييم بأسلوب الشبكات التوليدية الخصومية (GAN)، وأنماط توليد الصور، ومقاييس الجودة."
 description: GAN（生成的敵対ネットワーク）スタイルの評価ハーネス、画像生成パターン、および品質メトリクス。
 description_zh: "GAN（生成对抗网络）风格的评估框架：把生成与评审分离的多智能体 harness，含图像生成模式与质量指标。需要生成器与批判者互相制衡时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Set up a generator-critic harness"
   - "Score outputs with GAN-style metrics"
 examples_zh:
   - "搭一个生成器-批判者框架"
   - "用 GAN 式指标给输出打分"
-examples_ar:
-  - "إعداد إطار للمولّد والناقد"
-  - "تقييم المخرجات بمقاييس على طراز GAN"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

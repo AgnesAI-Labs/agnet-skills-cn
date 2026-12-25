@@ -1,6 +1,5 @@
 ---
 name: "telnyx-voice-javascript"
-name_ar: "الصوت — JavaScript SDK"
 description: >-
   Programmatic call control: make/receive calls, transfer, bridge, gather DTMF, stream audio. Real-time call events via webhooks.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - voice
@@ -18,14 +16,10 @@ examples:
   - Use telnyx voice javascript for this task
   - Help me apply telnyx voice javascript to my current project
 name_zh: "Telnyx 语音呼叫控制（JavaScript）"
-description_ar: "تحكم برمجي في المكالمات: إجراء/استقبال المكالمات، والتحويل، والربط، وجمع DTMF، وبث الصوت. أحداث مكالمات فورية عبر webhooks."
 description_zh: "JavaScript 集成 Telnyx 语音 API，实现外呼、来电处理、转接、桥接、DTMF 采集与音频流控制，并订阅 Webhook 呼叫事件。"
 examples_zh:
   - "用 JavaScript 发起外呼并监听呼叫事件 Webhook"
   - "Node.js 里怎么把通话转接到另一个号码"
-examples_ar:
-  - "استخدم الصوت — JavaScript SDK لهذه المهمة"
-  - "ساعدني في تطبيق الصوت — JavaScript SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

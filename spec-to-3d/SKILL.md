@@ -1,6 +1,5 @@
 ---
 name: spec-to-3d
-name_ar: "من المواصفات إلى 3D"
 description: >-
   Generate 3D building massing models from architectural specifications, parsed
   drawings, or building code data. Produces a plain Building3D JSON and a
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - 3d-modeling
   - architecture
@@ -24,15 +22,11 @@ examples:
   - Use spec to 3d for this task
   - Help me apply spec to 3d to my current project
 name_zh: "建筑规格转 3D 体量模型"
-description_ar: "ولّد نماذج كتلة معمارية ثلاثية الأبعاد من مواصفات معمارية أو رسومات محلّلة أو بيانات أكواد البناء. ينتج JSON بنمط Building3D ومجموعة Three.js، ويسلّم النتيجة إلى Pascal Editor للتنقيح. استخدمه عند: تحويل مخططات الطوابق إلى 3D، أو بناء نماذج 3D مدفوعة بالمواصفات، أو توليد تصوّرات معمارية من بيانات منظّمة."
 description_zh: >-
   根据建筑规格、解析后的图纸或建筑规范数据生成 3D 建筑体量模型，输出 Building3D JSON 和 Three.js Group，可交给 Pascal Editor 继续细化。
 examples_zh:
   - "把这份三层公寓楼的建筑规格转成 3D 体量模型"
   - "从解析好的平面图数据生成 Three.js 可查看的建筑模型"
-examples_ar:
-  - "استخدم من المواصفات إلى 3D لهذه المهمة"
-  - "ساعدني في تطبيق من المواصفات إلى 3D على مشروعي الحالي"
 ---
 
 # Spec to 3D -- Building Model Generator

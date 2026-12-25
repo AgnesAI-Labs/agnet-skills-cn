@@ -1,6 +1,5 @@
 ---
 name: "implementing-soar-playbook-for-phishing"
-name_ar: "تنفيذ كتيب SOAR للتصيّد"
 description: >-
   Automates phishing incident response by calling the Splunk SOAR (Phantom) REST API to create containers, attach artifacts (emails, URLs, attachments), and trigger response playbooks. Use when building or wiring up a Splunk SOAR phishing playbook, ingesting a suspected phishing report into SOAR, or automating containment and triage for phishing incidents.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - soar
   - playbook
@@ -18,14 +16,10 @@ examples:
   - Use implementing soar playbook for phishing for this task
   - Help me apply implementing soar playbook for phishing to my current project
 name_zh: "钓鱼邮件 SOAR 响应剧本"
-description_ar: "يؤتمت الاستجابة لحوادث التصيّد باستدعاء REST API الخاص بـ Splunk SOAR (Phantom) لإنشاء حاويات وإرفاق عناصر (رسائل بريد وروابط ومرفقات) وتشغيل كتيبات الاستجابة. يُستخدم عند بناء أو ربط كتيب Splunk SOAR للتصيّد، أو إدخال بلاغ تصيّد مشتبه به إلى SOAR، أو أتمتة الاحتواء والفرز لحوادث التصيّد."
 description_zh: "通过 Splunk SOAR（Phantom）REST API 自动化钓鱼事件响应：解析可疑邮件的信头与正文，创建 SOAR 容器并挂载发件人、URL、IP、文件哈希等失陷指标，触发调查剧本并轮询处置结果。"
 examples_zh:
   - "用 Splunk SOAR REST API 把用户上报的钓鱼邮件创建成容器并挂上 IOC 触发剧本"
   - "自动解析钓鱼邮件的发件人、URL 和附件哈希然后交给 SOAR 调查"
-examples_ar:
-  - "استخدم تنفيذ كتيب SOAR للتصيّد لهذه المهمة"
-  - "ساعدني في تطبيق تنفيذ كتيب SOAR للتصيّد على مشروعي الحالي"
 ---
 
 

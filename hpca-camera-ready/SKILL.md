@@ -1,6 +1,5 @@
 ---
 name: "hpca-camera-ready"
-name_ar: "نسخة HPCA النهائية"
 description: >-
   Use when preparing an HPCA camera-ready: inverting every blinding action, applying the IEEE template and rights forms, restoring acknowledgments and the AI-use disclosure, integrating reproducibility badges and DOIs, and preparing the February/March talk in the winter slot.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - hpca
   - camera
@@ -18,14 +16,10 @@ examples:
   - Use hpca camera ready for this task
   - Help me apply hpca camera ready to my current project
 name_zh: "HPCA 最终版准备"
-description_ar: "استخدمه عند إعداد نسخة HPCA النهائية للطباعة: عكس كل إجراء تعمية، وتطبيق قالب IEEE ونماذج الحقوق، واستعادة الشكر وبيان استخدام الذكاء الاصطناعي، ودمج شارات قابلية الاستنساخ وDOIs، وتجهيز عرض فبراير/مارس في الفترة الشتوية."
 description_zh: "准备 HPCA 录用后的 IEEE 最终版：逐项撤销双盲匿名、套用 IEEE 模板和版权表单、恢复致谢与 AI 使用声明、整合可复现徽章与 DOI，并筹备二月或三月冬季会期的报告。"
 examples_zh:
   - "HPCA 论文刚录用，帮我列一份 camera-ready 待办：去匿名、IEEE 模板和致谢恢复都别漏"
   - "HPCA 最终版要提交了，帮我检查双盲时删掉的资助信息和 artifact 链接都补回来了吗"
-examples_ar:
-  - "استخدم نسخة HPCA النهائية لهذه المهمة"
-  - "ساعدني في تطبيق نسخة HPCA النهائية على مشروعي الحالي"
 ---
 
 # HPCA Camera-Ready

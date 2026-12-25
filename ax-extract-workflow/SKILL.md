@@ -1,6 +1,5 @@
 ---
 name: ax-extract-workflow
-name_ar: "استخراج سير العمل بـ ax"
 description: >-
   Rebuilds how a past feature, fix or release came about by reading the local ax
   history graph (sessions, commits, subagents) through the ax CLI. Use when
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 tags:
   - ax
   - session-history
@@ -25,15 +23,11 @@ examples:
   - Use ax extract workflow for this task
   - Help me apply ax extract workflow to my current project
 name_zh: "ax 历史工作流回溯"
-description_ar: "يعيد بناء كيفية حدوث ميزة أو إصلاح أو إصدار سابق بقراءة رسم بياني محلي لسجل ax (الجلسات والالتزامات والوكلاء الفرعيين) عبر ax CLI. يُستخدم عند السؤال «كيف بنينا X» أو «ما الذي جعل Y يعمل» أو «اصحبني عبر العمل حول الالتزام <sha>» أو «وصفة لهذه الميزة». يجد التزام أو تاريخ المرساة، ويفحص الجلسات حوله ويجيب بسرد مرتّب مدعوم بالأدلة. للقراءة فقط."
 description_zh: >-
   通过 ax CLI 读取本地 ax 历史图谱（会话、提交与子代理记录），还原某个功能、修复或发布是如何完成的，并按时间顺序给出有证据支撑的过程叙述。
 examples_zh:
   - "我们当初是怎么做出这个登录功能的，帮我回顾一下过程"
   - "围绕提交 a1b2c3 的工作过程整理成一份有证据的时间线"
-examples_ar:
-  - "استخدم استخراج سير العمل بـ ax لهذه المهمة"
-  - "ساعدني في تطبيق استخراج سير العمل بـ ax على مشروعي الحالي"
 ---
 
 # Reconstruct a Past Workflow with ax

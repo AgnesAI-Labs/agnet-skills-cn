@@ -1,6 +1,5 @@
 ---
 name: "vis-submission"
-name_ar: "تقديم IEEE VIS"
 description: >-
   Use when auditing an IEEE VIS full-paper submission for PCS readiness, covering the abstract-then-paper two-deadline structure under the VGTC society, the IEEE VGTC/TVCG 9+2 page budget, author-optional double-blind anonymization, the supplemental-material one-week window, and desk-reject triage before the AoE cutoff for a paper that will publish in IEEE TVCG.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - vis
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use vis submission for this task
   - Help me apply vis submission to my current project
 name_zh: "IEEE VIS 投稿检查"
-description_ar: "يُستخدم عند تدقيق تقديم ورقة كاملة لـ IEEE VIS لجاهزية PCS، ويغطي بنية الموعدين: الملخص ثم الورقة تحت جمعية VGTC، وميزانية 9+2 صفحة لـ IEEE VGTC/TVCG، والإخفاء المزدوج الاختياري للمؤلفين، ونافذة أسبوع واحد للمواد التكميلية، وفرز الرفض المكتبي قبل موعد قطع AoE لورقة ستُنشر في IEEE TVCG."
 description_zh: "在 PCS 上传前审计 IEEE VIS 全文投稿：VGTC 学会下摘要与论文两段截止结构、IEEE VGTC/TVCG 9+2 页预算、作者可选的双盲匿名、补充材料的一周窗口，以及要在 AoE 截稿前排查的桌拒风险，因为论文最终发表在 IEEE TVCG。"
 examples_zh:
   - "IEEE VIS 截稿前帮我检查 PCS 的摘要截止、9+2 页预算和匿名选项"
   - "VIS 的补充材料截止比正文晚一周，我该怎么安排上传？"
-examples_ar:
-  - "استخدم تقديم IEEE VIS لهذه المهمة"
-  - "ساعدني في تطبيق تقديم IEEE VIS على مشروعي الحالي"
 ---
 
 # VIS Submission

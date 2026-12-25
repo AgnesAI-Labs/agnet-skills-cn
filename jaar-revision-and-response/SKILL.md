@@ -1,6 +1,5 @@
 ---
 name: "jaar-revision-and-response"
-name_ar: "المراجعة والردّ في JAAR"
 description: >-
   Use when revising a Journal of the American Academy of Religion (JAAR) article after a revise-and-resubmit and writing the response to readers' reports. Reviewers come from different traditions and methods, so the response must satisfy each on its own terms while protecting the article's argument and its broad significance. Plans the revision and response; it does not fabricate sources.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jaar
   - revision
@@ -18,14 +16,10 @@ examples:
   - Use jaar revision and response for this task
   - Help me apply jaar revision and response to my current project
 name_zh: "《Journal of the American Academy of Religion》修改与审稿回复"
-description_ar: "يُستخدم عند مراجعة مقالة في Journal of the American Academy of Religion (JAAR) بعد دعوة المراجعة وإعادة التقديم وكتابة الردّ على تقارير القراء. يأتي المراجعون من تقاليد ومناهج مختلفة، لذا يجب أن يرضي الردّ كلاً منهم بشروطه مع حماية حجة المقالة وأهميتها الواسعة. يخطط للمراجعة والردّ؛ ولا يختلق المصادر."
 description_zh: "收到 JAAR 的修改再投后规划修改并撰写读者报告回复：审稿人可能来自文本、理论、民族志等不同传统，回复要分别按各自的方法论和关切作答，同时守住文章论点与广泛意义，并保持修改稿双盲。"
 examples_zh:
   - "JAAR 给了 R&R，两位审稿人一个要文本细读一个要民族志，帮我起草回复信"
   - "回复里既要回应审稿人又要保住核心论点，帮我规划修改和回复结构"
-examples_ar:
-  - "استخدم المراجعة والردّ في JAAR لهذه المهمة"
-  - "ساعدني في تطبيق المراجعة والردّ في JAAR على مشروعي الحالي"
 ---
 
 # Revision & Response (jaar-revision-and-response)

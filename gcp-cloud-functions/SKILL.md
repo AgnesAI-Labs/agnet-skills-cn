@@ -1,6 +1,5 @@
 ---
 name: gcp-cloud-functions
-name_ar: "Cloud Functions على Google Cloud"
 description: >-
   Build serverless functions on Google Cloud Functions. Deploy HTTP and
   event-driven
@@ -15,7 +14,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - gcp
   - cloud-functions
@@ -26,15 +24,11 @@ examples:
   - Use gcp cloud functions for this task
   - Help me apply gcp cloud functions to my current project
 name_zh: "Cloud Run functions 无服务器函数"
-description_ar: "بناء دوال بدون خادم على Google Cloud Functions. نشر دوال HTTP والمبنية على الأحداث التي تُطلقها Pub/Sub وCloud Storage وFirestore. ضبط إعدادات وقت التشغيل، وإدارة التبعيات، والاتصال بخدمات GCP الأخرى."
 description_zh: >-
   在 Google Cloud Functions（现名 Cloud Run functions）上构建无服务器函数，支持 HTTP 触发以及 Pub/Sub、Cloud Storage、Firestore 等事件触发，含本地开发。
 examples_zh:
   - "写一个 Cloud Run 函数，监听 Pub/Sub 消息并写入数据库"
   - "部署一个 HTTP 函数处理上传回调，并说明本地用 Functions Framework 调试"
-examples_ar:
-  - "استخدم Cloud Functions على Google Cloud لهذه المهمة"
-  - "ساعدني في تطبيق Cloud Functions على Google Cloud على مشروعي الحالي"
 ---
 
 # GCP Cloud Functions

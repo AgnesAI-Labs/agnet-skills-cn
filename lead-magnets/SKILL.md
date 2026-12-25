@@ -1,23 +1,17 @@
 ---
 name: lead-magnets
-name_ar: "مغناطيسات العملاء المحتملين"
 name_zh: "诱饵素材设计"
-description_ar: "استخدم هذه المهارة عندما يريد المستخدم تخطيط مغناطيس عملاء محتملين أو تحسينه، أو يسأل عما يُقدَّم مقابل البريد الإلكتروني أو مقدار ما يُطلب في المقابل (التقييد وحقول النموذج): قوائم التحقق والقوالب والكتب الإلكترونية والأدلة المقيّدة وترقيات المحتوى. للأدوات التفاعلية راجع free-tools، ولسلسلة المتابعة راجع emails، وللنوافذ المنبثقة التي تلتقط البريد راجع popups."
 description: "When the user wants to plan or improve a lead magnet, or asks what to give away for emails or how much to ask in return (gating, form fields): checklists, templates, ebooks, gated guides, content upgrades. For interactive tools, see free-tools. For the follow-up sequence, see emails. For popups that capture emails, see popups."
 description_zh: "规划或优化获客诱饵（lead magnet）：清单、模板、电子书、受限指南与内容升级，回答该送什么换邮箱、门槛和表单字段设多少。做获客素材时使用；互动工具走 free-tools。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 examples:
   - "What should our lead magnet be?"
   - "How many fields should the form ask for?"
 examples_zh:
   - "我们的获客诱饵该做什么？"
   - "表单该让用户填几个字段？"
-examples_ar:
-  - "ماذا ينبغي أن يكون مغناطيس العملاء المحتملين لدينا؟"
-  - "كم حقلًا ينبغي أن يطلب النموذج؟"
 author: Corey Haines
 version: 2.1.5
 tags:

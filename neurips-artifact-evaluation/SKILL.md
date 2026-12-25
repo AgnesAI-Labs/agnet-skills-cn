@@ -1,6 +1,5 @@
 ---
 name: "neurips-artifact-evaluation"
-name_ar: "تقييم قطع NeurIPS"
 description: >-
   Use when packaging NeurIPS code, data, models, demos, benchmarks, or other research artifacts for anonymous review, reproducibility, public release, or MLRC-style artifact scrutiny.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - neurips
   - artifact
@@ -18,14 +16,10 @@ examples:
   - Use neurips artifact evaluation for this task
   - Help me apply neurips artifact evaluation to my current project
 name_zh: "NeurIPS 产物评估"
-description_ar: "استخدمه عند تغليف كود NeurIPS أو بياناته أو نماذجه أو عروضه أو معاييره أو غيرها من القطع البحثية للمراجعة المجهولة أو قابلية التكرار أو الإصدار العام أو التدقيق بأسلوب MLRC."
 description_zh: "为 NeurIPS 论文打包代码、数据、模型、演示或基准等研究产物，服务于匿名评审、可复现性评估和后续公开发布。覆盖不同贡献类型的产物取舍（方法代码、数据集元数据与许可、模型权重与提示词、理论证明脚本）、匿名打包规范和 MLRC 式的产物审查要求。"
 examples_zh:
   - "帮我按 NeurIPS 的匿名要求整理代码和数据 ZIP"
   - "贡献是数据集，NeurIPS 的产物包该放哪些元数据和许可说明？"
-examples_ar:
-  - "استخدم تقييم قطع NeurIPS لهذه المهمة"
-  - "ساعدني في تطبيق تقييم قطع NeurIPS على مشروعي الحالي"
 ---
 
 # NeurIPS Artifact Evaluation

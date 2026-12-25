@@ -1,6 +1,5 @@
 ---
 name: "icdt-author-response"
-name_ar: "رد المؤلف على ICDT"
 description: >-
   Use when responding to ICDT (International Conference on Database Theory) referees — principally the first-cycle Revise-and-resubmit round, where you return a corrected paper that closes each identified proof gap, plus any short author-comment phase, keeping the response anonymous and mapping every referee point to a concrete change in the revised PDF.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - icdt
   - author
@@ -18,14 +16,10 @@ examples:
   - Use icdt author response for this task
   - Help me apply icdt author response to my current project
 name_zh: "ICDT 审稿回复"
-description_ar: "استخدمه عند الرد على محكمي ICDT (International Conference on Database Theory) — خصوصًا جولة المراجعة وإعادة التقديم في الدورة الأولى، حيث تعيد ورقة مصححة تسد كل فجوة إثبات محددة، إضافة إلى أي مرحلة تعليق قصيرة للمؤلف، مع إبقاء الرد مجهولًا وربط كل نقطة للمحكم بتغيير ملموس في PDF المعدّل."
 description_zh: "回应 ICDT 审稿人，核心是首轮 revise-and-resubmit：返回一篇补上每个证明漏洞的修订稿并写清改动位置，同时保持匿名、把审稿人每条意见对应到修订 PDF 里的具体修改，并确认当轮是否还有简短的作者评论环节。"
 examples_zh:
   - "ICDT 首轮给了 revise and resubmit，帮我逐条对应审稿人指出的证明漏洞写修订说明"
   - "ICDT 审稿人说我引理 3 的界有问题，答复里该怎么写才不越改越乱"
-examples_ar:
-  - "استخدم رد المؤلف على ICDT لهذه المهمة"
-  - "ساعدني في تطبيق رد المؤلف على ICDT على مشروعي الحالي"
 ---
 
 # ICDT Author Response

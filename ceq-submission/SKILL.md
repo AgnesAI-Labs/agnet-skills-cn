@@ -1,6 +1,5 @@
 ---
 name: "ceq-submission"
-name_ar: "إرسال CEQ"
 description: >-
   Use for the pre-submission preflight to 《经济学(季刊)》 (China Economic Quarterly, CEQ) — checking the online system (oaj.pku.edu.cn / ccj.pku.edu.cn), in-text author-date citation style (页内夹注, not footnotes), abstract limits (≤200字 中文 / ≤100词 英文), three keywords, three JEL codes, the 15,000-word length cap, reproducibility, and double-blind anonymity. Use right before submitting; verify every rule against the journal's current 投稿须知.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ceq
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use ceq submission for this task
   - Help me apply ceq submission to my current project
 name_zh: "《经济学(季刊)》投稿检查"
-description_ar: "تُستخدم للفحص قبل الإرسال إلى 《经济学(季刊)》(China Economic Quarterly، CEQ) — فحص النظام الإلكتروني (oaj.pku.edu.cn / ccj.pku.edu.cn)، وأسلوب استشهاد المؤلف-التاريخ داخل النص (页内夹注، لا الحواشي السفلية)، وحدود الملخص (≤200 حرفًا صينيًا / ≤100 كلمة إنجليزية)، وثلاث كلمات مفتاحية، وثلاثة رموز JEL، وسقف الطول 15,000 كلمة، وقابلية إعادة الإنتاج، والتعمية المزدوجة. تُستخدم قبل الإرسال مباشرة؛ تحقق من كل قاعدة مقابل 投稿须知 الحالية للمجلة."
 description_zh: "投稿《经济学(季刊)》前的预检：核对在线系统（oaj.pku.edu.cn / ccj.pku.edu.cn）、页内夹注的作者-年份引用、中文摘要不超过 200 字与英文不超过 100 词、三个关键词和三个 JEL 代码、一万五千词上限、可复现性和双盲匿名。"
 examples_zh:
   - "明天要投《经济学(季刊)》，帮我按投稿须知逐项核对字数、摘要和 JEL 代码"
   - "我的稿子用了脚注引用，按 CEQ 要求该怎么改成页内夹注？"
-examples_ar:
-  - "استخدم إرسال CEQ لهذه المهمة"
-  - "ساعدني في تطبيق إرسال CEQ على مشروعي الحالي"
 ---
 
 # 投稿前 preflight（ceq-submission）

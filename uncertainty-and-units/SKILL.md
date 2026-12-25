@@ -1,6 +1,5 @@
 ---
 name: uncertainty-and-units
-name_ar: "عدم اليقين والوحدات"
 description: >-
   Tracks physical units and propagates measurement uncertainty in scientific
   calculations using pint and uncertainties. Use for unit conversion and
@@ -20,7 +19,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - uncertainty
   - and
@@ -29,15 +27,11 @@ examples:
   - Use uncertainty and units for this task
   - Help me apply uncertainty and units to my current project
 name_zh: "物理单位与不确定度"
-description_ar: "يتتبّع الوحدات الفيزيائية وينشر عدم اليقين في القياسات في الحسابات العلمية باستخدام pint وuncertainties. يُستخدم لتحويل الوحدات وفحص الأبعاد، وميزانيات عدم اليقين GUM، وتقييم النوع A والنوع B، ومعاملات التغطية وعدم اليقين الموسّع، والنشر بطريقة مونت كارلو، والإبلاغ بالأرقام المعنوية والصيغة ±، ونشر الخطأ عبر مواءمات المنحنيات، وثوابت CODATA، وتدقيق شيفرة Python بحثاً عن وحدات محذوفة أو نشر خطأ معطّل، وفحوص المعقولية بمراتب الحجم باستخدام المجموعات اللابُعدية (Reynolds، Peclet، Damkohler، Knudsen، Biot، Womersley)، والمقاييس المميزة مثل زمن الانتشار أو طول Debye، ونطاقات المقدار المرصودة. يُفعَّل عند «هل هذا الرقم معقول فيزيائياً» أو «فحص هذه الوحدات سريعاً» أو «في أي نظام يقع هذا التدفق» أو نتيجة تبدو مغلقة بمراتب حجم."
 description_zh: >-
   在科学计算中跟踪物理单位并传播测量不确定度，使用 pint 和 uncertainties 完成单位换算、量纲检查、GUM 不确定度预算、覆盖因子与蒙特卡洛传播、有效数字报告以及数量级合理性校验。
 examples_zh:
   - "帮我检查这个公式里的单位换算有没有问题，并计算结果的合成不确定度"
   - "根据这份校准证书生成 GUM 不确定度预算，给出 k=2 的扩展不确定度"
-examples_ar:
-  - "استخدم عدم اليقين والوحدات لهذه المهمة"
-  - "ساعدني في تطبيق عدم اليقين والوحدات على مشروعي الحالي"
 ---
 
 # Uncertainty and units

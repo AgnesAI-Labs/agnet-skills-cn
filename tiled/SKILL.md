@@ -1,6 +1,5 @@
 ---
 name: tiled
-name_ar: "محرر المستويات Tiled"
 description: >-
   Tiled is a free, open-source 2D level editor for building tilemaps, placing
   game objects, and designing levels, exporting to JSON (.tmj) or TMX (.tmx) for
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - tiled
   - level-editor
@@ -25,15 +23,11 @@ examples:
   - Use tiled for this task
   - Help me apply tiled to my current project
 name_zh: "Tiled 关卡编辑器"
-description_ar: "Tiled محرر مستويات ثنائي الأبعاد مجاني ومفتوح المصدر لبناء خرائط البلاط، ووضع كائنات اللعبة، وتصميم المستويات، والتصدير إلى JSON (.tmj) أو TMX (.tmx) لمحركات مثل Phaser وGodot وUnity. يُستخدم عندما يريد المستخدم تصميم مستوى لعبة قائم على البلاط، أو إعداد طبقات البلاط والكائنات، أو بناء فرش تضاريس ذاتية التبليط، أو تحريك البلاط، أو إرفاق خصائص مخصصة بالبلاط أو الكائنات، أو تحميل خريطة Tiled في محرك لعبة."
 description_zh: >-
   Tiled 是免费开源的 2D 关卡编辑器，用于制作瓦片地图、放置游戏对象并设计关卡，可导出 TMX 或 JSON 供 Phaser、Godot、Unity 等引擎读取；技能涵盖图层结构、地形自动拼接、瓦片动画和自定义属性。
 examples_zh:
   - "帮我在 Tiled 里设计一个带碰撞层和宝箱的地牢关卡，并导出成 tmj"
   - "如何用地形集配置自动拼接的草地边缘，并在 Phaser 里加载这张地图"
-examples_ar:
-  - "استخدم محرر المستويات Tiled لهذه المهمة"
-  - "ساعدني في تطبيق محرر المستويات Tiled على مشروعي الحالي"
 ---
 
 # Tiled — 2D Level Editor for Game Maps

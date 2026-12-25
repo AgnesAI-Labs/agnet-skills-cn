@@ -1,6 +1,5 @@
 ---
 name: "mobicom-reproducibility"
-name_ar: "قابلية تكرار MobiCom"
 description: >-
   Use when making a MobiCom result reproducible on a different testbed — recording radio, hardware, channel, and mobility provenance as the runs happen, characterizing the variance that over-the-air measurement introduces, and deciding early which traces, firmware, and deployment data can legally and safely ship for artifact evaluation.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - mobicom
   - reproducibility
@@ -17,14 +15,10 @@ examples:
   - Use mobicom reproducibility for this task
   - Help me apply mobicom reproducibility to my current project
 name_zh: "MobiCom 可复现性"
-description_ar: "استخدمه لجعل نتيجة MobiCom قابلة للتكرار على منصة اختبار مختلفة — تسجيل مصدر الراديو والعتاد والقناة والحركة أثناء التشغيل، وتوصيف التباين الذي يقدمه القياس عبر الهواء، وتقرير مبكرًا أي الآثار والبرامج الثابتة وبيانات النشر يمكن شحنها قانونيًا وبأمان لتقييم القطع الأثرية."
 description_zh: "让 MobiCom 结果能在另一套测试床上复现：在实验进行时记录 radio、硬件、信道和移动性溯源信息，刻画空口测量带来的方差，并尽早决定哪些 trace、固件和部署数据可以合法安全地随产物评估交付。"
 examples_zh:
   - "帮我们设计一份 MobiCom 实验的 provenance 记录模板，包含射频前端和信道信息"
   - "论文要交 artifact 了，哪些信道 trace 和固件可以公开、哪些涉及隐私要处理？"
-examples_ar:
-  - "استخدم قابلية تكرار MobiCom لهذه المهمة"
-  - "ساعدني في تطبيق قابلية تكرار MobiCom على مشروعي الحالي"
 ---
 
 # MobiCom Reproducibility

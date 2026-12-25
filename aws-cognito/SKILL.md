@@ -1,6 +1,5 @@
 ---
 name: aws-cognito
-name_ar: "Amazon Cognito"
 description: >-
   Amazon Cognito is AWS's managed user directory and sign-in service. Use it to
   create user pools for sign-up
@@ -16,7 +15,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - aws
   - cognito
@@ -27,15 +25,11 @@ examples:
   - Use aws cognito for this task
   - Help me apply aws cognito to my current project
 name_zh: "Amazon Cognito 用户认证"
-description_ar: "Amazon Cognito هو دليل المستخدمين وخدمة تسجيل الدخول المُدارة من AWS. يُستخدم لإنشاء مجموعات مستخدمين للتسجيل والدخول، وتهيئة مجموعات هويات للوصول إلى AWS، والتعامل مع رموز JWT، وإعداد الاتحاد الاجتماعي مع Google وFacebook، وتأمين APIs بمصادقات Cognito."
 description_zh: >-
   Amazon Cognito 是 AWS 托管的用户目录与登录服务，用于搭建用户池注册登录、验证 JWT、接入 Google 社交登录、身份池及 Lambda 触发器。
 examples_zh:
   - "帮我用 Cognito 用户池给应用加上邮箱注册和 JWT 校验"
   - "在 Cognito 里配置 Google 联邦登录并拿到临时 AWS 凭证"
-examples_ar:
-  - "استخدم Amazon Cognito لهذه المهمة"
-  - "ساعدني في تطبيق Amazon Cognito على مشروعي الحالي"
 ---
 
 # AWS Cognito

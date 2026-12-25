@@ -1,6 +1,5 @@
 ---
 name: astro
-name_ar: "Astro"
 description: >-
   Assists with building content-driven websites using Astro's island
   architecture. Use when creating static sites, blogs, documentation, or
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - astro
   - static-site
@@ -24,15 +22,11 @@ examples:
   - Use astro for this task
   - Help me apply astro to my current project
 name_zh: "Astro 内容站点构建"
-description_ar: "يساعد في بناء مواقع قائمة على المحتوى باستخدام بنية الجزر (island architecture) في Astro. يُستخدم عند إنشاء مواقع ساكنة أو مدونات أو توثيق أو صفحات تسويق تشحن صفر JavaScript افتراضيًا. كلمات التشغيل: astro وstatic site وisland architecture وcontent collections وSSG وhybrid rendering وastro components."
 description_zh: >-
   使用 Astro 的岛屿架构构建内容型网站，默认零 JavaScript，适合博客、文档站和营销页，支持内容集合、静态生成与按需混合渲染。
 examples_zh:
   - "用 Astro 的 Content Collections 帮我搭一个带分类的博客站点"
   - "在这个 Astro 静态站点里给评论区加一个可交互的 React 组件"
-examples_ar:
-  - "استخدم Astro لهذه المهمة"
-  - "ساعدني في تطبيق Astro على مشروعي الحالي"
 ---
 
 # Astro

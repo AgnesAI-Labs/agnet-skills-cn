@@ -1,6 +1,5 @@
 ---
 name: month-end-close
-name_ar: "إقفال نهاية الشهر"
 description: >-
   Use when running, planning or speeding up a month-end (or quarter-end) close —
   building or reviewing the close checklist and calendar, reconciling a bank
@@ -15,7 +14,6 @@ license: MIT
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 tags:
   - month
   - end
@@ -24,15 +22,11 @@ examples:
   - Use month end close for this task
   - Help me apply month end close to my current project
 name_zh: "月末结账管理"
-description_ar: "استخدمه عند تشغيل أو تخطيط أو تسريع إقفال نهاية الشهر (أو الربع) — بناء أو مراجعة قائمة تحقق الإقفال وتقويمه، ومطابقة كشف بنكي أو دفتر مساعد إلى دفتر الأستاذ العام، وكتابة أو مراجعة تفسيرات التباين، أو اكتشاف سبب استغراق الإقفال أيامًا كثيرة. يرتّب مهام الإقفال حسب التبعية ويجد المسار الحرج، ويثبت كل مطابقة ويقيّم عمر ما بقي، ويرفض اعتماد تقلبات جوهرية مفسّرة بعبارات جاهزة."
 description_zh: >-
   规划并加速月末或季末结账，包括编排结账清单与日程、按依赖排序找出关键路径、核对银行对账单和明细账与总账、撰写差异原因说明，并追踪未清项目。
 examples_zh:
   - "帮我整理一份月末结账清单和日历，按依赖排出关键路径"
   - "核对这份银行对账单和总账的差异，帮我写变动原因说明"
-examples_ar:
-  - "استخدم إقفال نهاية الشهر لهذه المهمة"
-  - "ساعدني في تطبيق إقفال نهاية الشهر على مشروعي الحالي"
 ---
 
 # Month-End Close

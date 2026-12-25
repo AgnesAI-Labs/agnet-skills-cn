@@ -1,6 +1,5 @@
 ---
 name: "cre-identification"
-name_ar: "تحديد التصميم التجريبي في CRE"
 description: >-
   Use when the empirical identification strategy is the bottleneck for a 《中国农村经济》 manuscript — micro-household / village-level quasi-experimental designs (DID, IV, RDD, PSM). Stress-tests the design and the rural-specific endogeneity before drafting tables.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cre
   - identification
@@ -17,14 +15,10 @@ examples:
   - Use cre identification for this task
   - Help me apply cre identification to my current project
 name_zh: "《中国农村经济》因果识别"
-description_ar: "استخدمه عندما تكون استراتيجية التحديد التجريبي هي عنق الزجاجة لمخطوطة في 《中国农村经济》 — تصاميم شبه تجريبية على مستوى الأسرة/القرية (DID، IV، RDD، PSM). يختبر التصميم والداخلية الخاصة بالريف ضغطياً قبل صياغة الجداول."
 description_zh: "当实证识别成为《中国农村经济》稿件瓶颈时压测农户与村级准实验设计（DID、IV、RDD、PSM），重点处理农户自选择和农村特有内生性，回应 staggered DID 的异质性处理批评并检查弱工具变量。"
 examples_zh:
   - "我的农户合作社入社效应只有 OLS，按《中国农村经济》要求该怎么补因果识别？"
   - "审稿人质疑我的 DID 没处理异质性处理效应，帮我检查并改用 Callaway-Sant'Anna"
-examples_ar:
-  - "استخدم تحديد التصميم التجريبي في CRE لهذه المهمة"
-  - "ساعدني في تطبيق تحديد التصميم التجريبي في CRE على مشروعي الحالي"
 ---
 
 # 因果识别策略（cre-identification）

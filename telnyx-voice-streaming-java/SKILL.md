@@ -1,6 +1,5 @@
 ---
 name: "telnyx-voice-streaming-java"
-name_ar: "بث الصوت — Java SDK"
 description: >-
   Stream call audio in real-time, fork media to external destinations, and transcribe speech live. Use for real-time analytics and AI integrations. This skill provides Java SDK examples.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - voice
@@ -19,14 +17,10 @@ examples:
   - Use telnyx voice streaming java for this task
   - Help me apply telnyx voice streaming java to my current project
 name_zh: "Telnyx 语音流媒体（Java）"
-description_ar: "ابثّ صوت المكالمة في الوقت الفعلي، وفرّع الوسائط إلى وجهات خارجية، وفرّغ الكلام مباشرة. استخدمه للتحليلات الفورية وتكاملات الذكاء الاصطناعي. توفّر هذه المهارة أمثلة Java SDK."
 description_zh: "Java 服务通过 Telnyx 语音流 API 实时传输呼叫音频、分叉媒体给外部接收端并执行实时转写，适合实时分析和智能语音集成。"
 examples_zh:
   - "Java 里怎么开启实时语音流并做在线转写"
   - "用 Java SDK 把通话媒体分叉到第三方分析服务"
-examples_ar:
-  - "استخدم بث الصوت — Java SDK لهذه المهمة"
-  - "ساعدني في تطبيق بث الصوت — Java SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

@@ -1,6 +1,5 @@
 ---
 name: "jel-submission"
-name_ar: "التقديم — JEL"
 description: >-
   Use when running the final pre-submission preflight for a Journal of Economic Literature (JEL) proposal or full survey via the AEA ScholarOne portal — proposal vs. full-paper route, disclosure statements, JEL codes, AEA data/code policy, and style-guide compliance. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jel
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use jel submission for this task
   - Help me apply jel submission to my current project
 name_zh: "《Journal of Economic Literature》投稿检查"
-description_ar: "استخدمها عند إجراء الفحص النهائي قبل التقديم لمقترح أو مسح كامل في Journal of Economic Literature (JEL) عبر بوابة AEA ScholarOne — مسار المقترح مقابل الورقة الكاملة، وبيانات الإفصاح، وأكواد JEL، وسياسة البيانات/الكود في AEA، والالتزام بدليل الأسلوب. فحوصات نهائية؛ ولا تصوغ المحتوى."
 description_zh: "通过 AEA 的 ScholarOne 提交 JEL 计划书或完整综述前的终检：提案与全文两种路径的选择、披露声明、JEL 代码、数据与代码政策义务及体例规范。"
 examples_zh:
   - "明天要往 AEA 系统交 JEL 综述提案，帮我检查文件和声明"
   - "帮我核对 JEL 投稿的代码、披露声明和体例是否符合 AEA 要求"
-examples_ar:
-  - "استخدم التقديم — JEL لهذه المهمة"
-  - "ساعدني في تطبيق التقديم — JEL على مشروعي الحالي"
 ---
 
 # Submission Preflight (jel-submission)

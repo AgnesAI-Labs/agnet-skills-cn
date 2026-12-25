@@ -1,6 +1,5 @@
 ---
 name: "executing-active-directory-attack-simulation"
-name_ar: "محاكاة هجمات Active Directory"
 description: >-
   'Executes authorized attack simulations against Active Directory environments to identify misconfigurations, weak credentials, dangerous privilege paths, and exploitable trust relationships that could lead to domain compromise. The tester uses BloodHound for attack path analysis, Mimikatz for credential extraction, and Impacket for protocol-level attacks including Kerberoasting, AS-REP Roasting, and delegation abuse. Activates for requests involving Active Directory pentest, AD attack simulation, domain compromise testing, or Kerberos attack assessment. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - executing
   - active
@@ -20,14 +18,10 @@ examples:
   - Use executing active directory attack simulation for this task
   - Help me apply executing active directory attack simulation to my current project
 name_zh: "Active Directory 攻击模拟"
-description_ar: "ينفذ محاكاة هجمات مصرحًا بها على بيئات Active Directory لتحديد سوء الإعدادات وبيانات الاعتماد الضعيفة ومسارات الامتيازات الخطرة وعلاقات الثقة القابلة للاستغلال التي قد تؤدي إلى اختراق النطاق. يستخدم المختبِر BloodHound لتحليل مسارات الهجوم، وMimikatz لاستخراج بيانات الاعتماد، وImpacket لهجمات مستوى البروتوكول بما فيها Kerberoasting وAS-REP Roasting وإساءة استخدام التفويض. يُفعّل للطلبات المتعلقة باختبار اختراق Active Directory، أو محاكاة هجمات AD، أو اختبار اختراق النطاق، أو تقييم هجمات Kerberos."
 description_zh: "在授权范围内对 Active Directory 执行攻击模拟，用 BloodHound 分析攻击路径、Mimikatz 提取凭据、Impacket 实施 Kerberoasting、AS-REP Roasting 和委派滥用，找出配置错误、弱口令、危险权限路径和可信关系。"
 examples_zh:
   - "对测试域做一次授权 AD 攻击模拟，用 BloodHound 找通往域管的攻击路径"
   - "用 Impacket 测试 Kerberoasting 和 AS-REP Roasting，找出弱服务账号口令"
-examples_ar:
-  - "استخدم محاكاة هجمات Active Directory لهذه المهمة"
-  - "ساعدني في تطبيق محاكاة هجمات Active Directory على مشروعي الحالي"
 ---
 # Executing Active Directory Attack Simulation
 

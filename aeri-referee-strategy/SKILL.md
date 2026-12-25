@@ -1,6 +1,5 @@
 ---
 name: "aeri-referee-strategy"
-name_ar: "استراتيجية المحكمين AER: Insights"
 description: >-
   Use when calibrating expectations for the fast, decisive American Economic Review: Insights (AER: Insights) review process — conditional-accept-or-reject decisions, the single-round model, and pre-empting the objections a short paper cannot afford. Explains the process and stress-tests the paper; it does not write the response letter (see aeri-rebuttal).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - aeri
   - referee
@@ -18,14 +16,10 @@ examples:
   - Use aeri referee strategy for this task
   - Help me apply aeri referee strategy to my current project
 name_zh: "《American Economic Review: Insights》审稿人策略"
-description_ar: "يُستخدم عند معايرة التوقعات لعملية المراجعة السريعة والحاسمة في American Economic Review: Insights (AER: Insights) — قرارات قبول مشروط أو رفض، والنموذج أحادي الجولة، واستباق الاعتراضات التي لا تستطيع ورقة قصيرة تحمّلها. يشرح العملية ويجهد الورقة؛ ولا يكتب خطاب الرد (aeri-rebuttal)."
 description_zh: "解释《American Economic Review: Insights》（AER: Insights）快速、决断的评审模式：首轮即给有条件录用或拒稿、没有传统 R&R，帮助作者在投稿前预判一两句话就能击倒短稿的反对意见，并校准是否值得一投。"
 examples_zh:
   - "AER Insights 没有 R&R，帮我评估这篇短文能不能扛住一轮定生死"
   - "帮我预演审稿人最可能用来否掉 AER Insights 短稿的两个理由"
-examples_ar:
-  - "استخدم استراتيجية المحكمين AER: Insights لهذه المهمة"
-  - "ساعدني في تطبيق استراتيجية المحكمين AER: Insights على مشروعي الحالي"
 ---
 
 # Referee Strategy & the Fast Review Model (aeri-referee-strategy)

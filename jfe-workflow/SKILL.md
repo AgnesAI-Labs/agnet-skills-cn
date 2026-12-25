@@ -1,6 +1,5 @@
 ---
 name: "jfe-workflow"
-name_ar: "سير العمل — JFE"
 description: >-
   Use when deciding which jfe-* sub-skill to invoke next, or when sequencing manuscript work from topic selection through rebuttal for a Journal of Financial Economics (JFE) manuscript. Routes — it does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jfe
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use jfe workflow for this task
   - Help me apply jfe workflow to my current project
 name_zh: "《Journal of Financial Economics》项目流程"
-description_ar: "استخدمها عند تقرير مهارة jfe-* الفرعية التي تستدعيها تاليًا، أو عند ترتيب عمل المخطوطة من اختيار الموضوع حتى الرد على المحكمين لمخطوطة Journal of Financial Economics (JFE). توجّه — ولا تحل محل — المهارات المتخصصة."
 description_zh: "针对《Journal of Financial Economics》（JFE）稿件的工作流路由器：从选题、识别、稳健性、写作到 R&R 回复，根据当前瓶颈推荐下一步要用的 jfe-* 子技能。"
 examples_zh:
   - "我在写 JFE 的稿子，识别部分刚改完，接下来该补稳健性还是先写引言？"
   - "帮我把 JFE 投稿从头到尾要走的步骤排个顺序"
-examples_ar:
-  - "استخدم سير العمل — JFE لهذه المهمة"
-  - "ساعدني في تطبيق سير العمل — JFE على مشروعي الحالي"
 ---
 
 # JFE Workflow Router (jfe-workflow)

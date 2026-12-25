@@ -1,6 +1,5 @@
 ---
 name: formik
-name_ar: "نماذج React بـ Formik"
 description: >-
   Build forms in React with Formik. Use when creating complex forms with
   validation, multi-step forms, dynamic form fields, or handling form submission
@@ -11,7 +10,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - formik
   - forms
@@ -22,15 +20,11 @@ examples:
   - Use formik for this task
   - Help me apply formik to my current project
 name_zh: "Formik React 表单"
-description_ar: "ابنِ النماذج في React باستخدام Formik. استخدمه عند إنشاء نماذج معقدة مع التحقق، أو نماذج متعددة الخطوات، أو حقول نماذج ديناميكية، أو التعامل مع إرسال النماذج مع حالات الخطأ."
 description_zh: >-
   使用 Formik 在 React 中管理表单状态、校验、触达状态和提交，支持多步骤表单、动态字段数组、Yup 与 Zod 校验集成以及服务端错误展示。
 examples_zh:
   - "用 Formik 写一个注册表单，服务端返回邮箱重复时要显示错误"
   - "帮我用 Formik 做一个可以动态增删团队成员的多步骤表单"
-examples_ar:
-  - "استخدم نماذج React بـ Formik لهذه المهمة"
-  - "ساعدني في تطبيق نماذج React بـ Formik على مشروعي الحالي"
 ---
 
 # Formik

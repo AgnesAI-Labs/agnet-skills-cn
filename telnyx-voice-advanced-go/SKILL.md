@@ -1,6 +1,5 @@
 ---
 name: "telnyx-voice-advanced-go"
-name_ar: "التحكم المتقدم في المكالمات — Go SDK"
 description: >-
   Advanced call control features including DTMF sending, SIPREC recording, noise suppression, client state, and supervisor controls. This skill provides Go SDK examples.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - voice
@@ -19,14 +17,10 @@ examples:
   - Use telnyx voice advanced go for this task
   - Help me apply telnyx voice advanced go to my current project
 name_zh: "Telnyx 高级语音控制（Go）"
-description_ar: "ميزات تحكم متقدمة في المكالمات تشمل إرسال DTMF، وتسجيل SIPREC، وقمع الضوضاء، وحالة العميل، وضوابط المشرف. توفّر هذه المهارة أمثلة Go SDK."
 description_zh: "Go SDK 实现 Telnyx 高级语音控制：发送 DTMF、启用 SIPREC 录制、配置噪声抑制、更新客户端状态，以及执行主管监控类操作。"
 examples_zh:
   - "用 Go SDK 给 Telnyx 通话发 DTMF 并开启 SIPREC 录制"
   - "Go 里怎么更新客户端状态并调用主管控制接口"
-examples_ar:
-  - "استخدم التحكم المتقدم في المكالمات — Go SDK لهذه المهمة"
-  - "ساعدني في تطبيق التحكم المتقدم في المكالمات — Go SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

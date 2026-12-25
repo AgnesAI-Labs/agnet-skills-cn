@@ -1,6 +1,5 @@
 ---
 name: "securing-agentic-ai-tool-invocation"
-name_ar: "تأمين استدعاء أدوات وكلاء الذكاء الاصطناعي"
 description: >-
   Implements defense-in-depth controls at an AI agent's tool-invocation boundary using tool allowlisting, least-privilege identity binding, NeMo Guardrails policy enforcement, human-in-the-loop approval, and audit logging. Use when hardening an agent that calls tools with real side effects (email, payments, file writes, code execution), mapping OWASP Agentic AI Top 10 controls, or bounding prompt-injection blast radius.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - agentic
   - ai
@@ -19,14 +17,10 @@ examples:
   - Use securing agentic ai tool invocation for this task
   - Help me apply securing agentic ai tool invocation to my current project
 name_zh: "AI 智能体工具调用安全加固"
-description_ar: "ينفذ ضوابط دفاع متعدد الطبقات عند حدود استدعاء الأدوات لدى وكيل ذكاء اصطناعي، عبر قوائم الأدوات المسموحة وربط الهوية بأقل امتياز وتنفيذ سياسات NeMo Guardrails وموافقة الإنسان في الحلقة وتسجيل التدقيق. يُستخدم عند تحصين وكيل يستدعي أدوات ذات آثار حقيقية (البريد والمدفوعات وكتابة الملفات وتنفيذ الشفرة) أو رسم ضوابط OWASP Agentic AI Top 10 أو تقييد أثر حقن الأوامر."
 description_zh: "在 AI 智能体的工具调用边界实施纵深防御：工具白名单、最小权限身份绑定、NeMo Guardrails 策略、人工审批和审计日志，控制提示注入影响范围并对接 OWASP Agentic AI Top 10 控制项。"
 examples_zh:
   - "我们的智能体会调用发邮件和写文件工具，帮我设计工具白名单和人工审批机制"
   - "怎么限制 AI 智能体调用工具时的权限，避免提示注入导致越权操作"
-examples_ar:
-  - "استخدم تأمين استدعاء أدوات وكلاء الذكاء الاصطناعي لهذه المهمة"
-  - "ساعدني في تطبيق تأمين استدعاء أدوات وكلاء الذكاء الاصطناعي على مشروعي الحالي"
 ---
 # Securing Agentic AI Tool Invocation
 

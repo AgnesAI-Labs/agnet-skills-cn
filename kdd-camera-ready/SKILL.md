@@ -1,6 +1,5 @@
 ---
 name: "kdd-camera-ready"
-name_ar: "النسخة النهائية للطباعة في KDD"
 description: >-
   Use when preparing an accepted KDD paper for ACM proceedings, covering the 12-page proceedings budget with 9 content pages, the extra content page over the submission, the 3-page cap on references plus appendix, ACM e-rights and TAPS source processing, ACM Open APC status, de-anonymization, and Digital Library metadata for SIGKDD.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - kdd
   - camera
@@ -18,14 +16,10 @@ examples:
   - Use kdd camera ready for this task
   - Help me apply kdd camera ready to my current project
 name_zh: "KDD 最终版准备"
-description_ar: "استخدمها عند إعداد ورقة KDD مقبولة لنشرات ACM، وتغطي ميزانية النشرات البالغة 12 صفحة مع 9 صفحات محتوى، والصفحة الإضافية للمحتوى فوق نسخة التقديم، وحد 3 صفحات للمراجع زائد الملحق، ونموذج ACM e-rights ومعالجة المصادر عبر TAPS، ووضع APC في ACM Open، وإزالة إخفاء الهوية، وبيانات المكتبة الرقمية لـ SIGKDD."
 description_zh: "KDD 录用后的 ACM 会议论文集准备，核算 12 页中 9 页正文、3 页参考文献加附录的页数预算，处理 ACM e-rights、TAPS 源文件编译、ACM Open 开放获取费用、去除匿名和数字图书馆元数据。"
 examples_zh:
   - "KDD 录用了，帮我把最终版的页数安排和 TAPS 编译问题理一遍"
   - "我的 LaTeX 本地能编译但 TAPS 报错，帮我检查 acmart 格式和 e-rights 流程"
-examples_ar:
-  - "استخدم النسخة النهائية للطباعة في KDD لهذه المهمة"
-  - "ساعدني في تطبيق النسخة النهائية للطباعة في KDD على مشروعي الحالي"
 ---
 
 # KDD Camera Ready

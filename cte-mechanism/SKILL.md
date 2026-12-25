@@ -1,6 +1,5 @@
 ---
 name: "cte-mechanism"
-name_ar: "تحليل الآلية في CTE"
 description: >-
   Use when designing or writing mechanism analyses for a 《财贸经济》 empirical manuscript. Mechanism tests that open the "policy black box" and land on identifiable channels are near-mandatory for empirical submissions. 本技能服务于《财贸经济》(Finance & Trade Economics, CTE)。
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cte
   - mechanism
@@ -17,14 +15,10 @@ examples:
   - Use cte mechanism for this task
   - Help me apply cte mechanism to my current project
 name_zh: "《财贸经济》机制分析"
-description_ar: "استخدمه عند تصميم أو كتابة تحليلات الآلية لمخطوطة تجريبية في 《财贸经济》. اختبارات الآلية التي تفتح «الصندوق الأسود للسياسة» وتستقر على قنوات قابلة للتحديد شبه إلزامية للتقديمات التجريبية. هذه المهارة تخدم 《财贸经济》(Finance & Trade Economics, CTE)."
 description_zh: "补足《财贸经济》实证稿件的可识别渠道机制分析，打破“政策黑箱”：把机制落到企业、银行、地方政府、居民或市场的可观测行为，用中介/调节、替换机制变量或跨子样本对比三条路径，并配以理论与已有财经文献论证，避免停留在“促进高质量发展”式口号。"
 examples_zh:
   - "审稿人说我的《财贸经济》论文缺机制分析，帮我设计融资约束和现金流两条渠道的检验"
   - "机制部分怎么从口号改写成能识别的企业行为渠道，并用子样本差异佐证？"
-examples_ar:
-  - "استخدم تحليل الآلية في CTE لهذه المهمة"
-  - "ساعدني في تطبيق تحليل الآلية في CTE على مشروعي الحالي"
 ---
 
 # 机制分析（cte-mechanism）

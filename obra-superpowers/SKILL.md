@@ -1,6 +1,5 @@
 ---
 name: obra-superpowers
-name_ar: "Superpowers"
 description: >-
   Adds a complete software development method to a coding agent as a plugin of
   composable skills: brainstorming, written plans, test-first implementation,
@@ -15,7 +14,6 @@ license: Apache-2.0
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 tags:
   - claude-code
   - agent-workflow
@@ -26,15 +24,11 @@ examples:
   - Use obra superpowers for this task
   - Help me apply obra superpowers to my current project
 name_zh: "Superpowers 开发工作流"
-description_ar: "يضيف منهج تطوير برمجيات كاملاً لوكيل برمجة كإضافة مهارات قابلة للتركيب: العصف الذهني، والخطط المكتوبة، والتنفيذ أولاً بالاختبار، وتنفيذ الوكلاء الفرعيين، ومراجعة الكود. استخدمه عندما يطلب المستخدم تثبيت Superpowers، أو جعل Claude Code يخطط قبل البرمجة، أو فرض TDD وبوابات المراجعة، أو تمرير العمل عبر وكلاء فرعيين، أو تصحيح سبب تشغيل أو عدم تشغيل مهارة Superpowers. يغطي تثبيت الإضافة لـ Claude Code ووكلاء آخرين، ومراحل سير العمل والاستثناءات."
 description_zh: >-
   Superpowers 是编码智能体插件，以可组合技能强制需求澄清、书面计划、测试先行、子代理执行和代码审查的完整软件开发流程。
 examples_zh:
   - "帮我在 Claude Code 里安装 Superpowers 插件并验证它已生效。"
   - "用 Superpowers 的流程把这个新功能从头脑风暴做到提交 PR。"
-examples_ar:
-  - "استخدم Superpowers لهذه المهمة"
-  - "ساعدني في تطبيق Superpowers على مشروعي الحالي"
 ---
 
 # Superpowers — a development method that the agent follows by itself

@@ -1,6 +1,5 @@
 ---
 name: "jacs-methods"
-name_ar: "JACS: المنهجية"
 description: >-
   Use when checking synthesis and characterization rigor for a Journal of the American Chemical Society (JACS) manuscript — purity, NMR/HRMS/IR/UV-vis, elemental analysis or HPLC, single-crystal X-ray/CCDC, and catalysis controls/mechanism/kinetics. Audits experimental rigor — it does not write narrative or polish prose.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jacs
   - methods
@@ -17,14 +15,10 @@ examples:
   - Use jacs methods for this task
   - Help me apply jacs methods to my current project
 name_zh: "《Journal of the American Chemical Society》方法严谨性"
-description_ar: "يُستخدم عند فحص صرامة التركيب والتوصيف لمخطوطة في مجلة الجمعية الأمريكية للكيمياء (JACS): النقاء، NMR/HRMS/IR/UV-vis، التحليل العنصري أو HPLC، الأشعة السينية أحادية البلورة/CCDC، وضوابط/ميكانيزم/حركيات الحفز. يدقق الصرامة التجريبية، ولا يكتب السرد أو يصقل النثر."
 description_zh: "核查 JACS 稿件的合成与表征严谨性：纯度、NMR、HRMS、IR 和 UV-vis 数据，元素分析或 HPLC，单晶 X 射线与 CCDC 编号，以及催化反应的对照实验、机理证据与动力学；只审查实验严谨性，不负责写叙述。"
 examples_zh:
   - "审稿人问新化合物的纯度证据，帮我按 JACS 的标准检查表征数据是否完整"
   - "我的催化论文只有对照实验没有机理研究，帮我列出 JACS 审稿人可能会追问的点"
-examples_ar:
-  - "استخدم JACS: المنهجية لهذه المهمة"
-  - "ساعدني في تطبيق JACS: المنهجية على مشروعي الحالي"
 ---
 
 # Synthesis and Characterization Rigor (jacs-methods)

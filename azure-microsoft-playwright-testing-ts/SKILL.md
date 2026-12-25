@@ -1,23 +1,17 @@
 ---
 name: azure-microsoft-playwright-testing-ts
-name_ar: "Azure Playwright Testing (TS)"
 name_zh: "Azure Playwright 扩展"
-description_ar: "يشغّل اختبارات Playwright على نطاق واسع باستخدام Azure Playwright Workspaces (سابقًا Microsoft Playwright Testing). يُستخدم عند توسيع اختبارات المتصفح عبر متصفحات مستضافة سحابيًا أو التكامل مع خطوط CI/CD أو نشر نتائج الاختبار إلى بوابة Azure."
 description: Run Playwright tests at scale using Azure Playwright Workspaces (formerly Microsoft Playwright Testing). Use when scaling browser tests across cloud-hosted browsers, integrating with CI/CD pipelines, or publishing test results to the Azure portal.
 description_zh: "用 Azure Playwright Workspaces 大规模运行 Playwright 测试：云端托管浏览器并发执行、集成 CI/CD 流水线、把测试结果发布到 Azure 门户。需要横向扩展浏览器测试时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Scale our Playwright suite across cloud browsers"
   - "Publish test results to the Azure portal"
 examples_zh:
   - "把我们的 Playwright 测试扩到云端并发跑"
   - "把测试结果发布到 Azure 门户"
-examples_ar:
-  - "وسّع مجموعة Playwright لدينا عبر متصفحات السحابة"
-  - "انشر نتائج الاختبار إلى بوابة Azure"
 author: Microsoft
 version: 1.0.0
 tags:

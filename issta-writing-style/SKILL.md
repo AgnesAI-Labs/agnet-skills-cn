@@ -1,6 +1,5 @@
 ---
 name: "issta-writing-style"
-name_ar: "أسلوب كتابة أوراق ISSTA"
 description: >-
   Use when revising an ISSTA paper for a clear testing/analysis contribution, covering the threat-model-then-technique structure, the evaluation contract, a threats-to-validity section that is not boilerplate, claims scoped to the subjects tested, double-anonymous phrasing, and 18-page single-column ACM acmsmall discipline that survives specialist reviewers.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - issta
   - style
@@ -17,14 +15,10 @@ examples:
   - Use issta writing style for this task
   - Help me apply issta writing style to my current project
 name_zh: "ISSTA 写作风格"
-description_ar: "يُستخدم عند مراجعة ورقة ISSTA لمساهمة واضحة في الاختبار/التحليل، بما يغطي هيكل نموذج التهديد ثم التقنية، وعقد التقييم، وقسم تهديدات الصلاحية غير المستهلك، والادعاءات المحدودة بمواضيع الاختبار، وصياغة التعمية المزدوجة، وانضباط 18 صفحة بعمود واحد ACM acmsmall الذي يصمد أمام المراجعين المتخصصين."
 description_zh: "按 ISSTA 的习惯修改论文：先讲清威胁模型再展开技术，明确评估契约，写出不落俗套的效度威胁讨论，把结论限定在已测试对象之内，用双盲措辞并适应 18 页单栏 acmsmall 的篇幅，让熟悉该方向的专业审稿人信服。"
 examples_zh:
   - "帮我按 ISSTA 的结构重写方法和评估部分，先交代威胁模型"
   - "审稿人说我们的效度威胁是套话，帮我重写这一节并结合实际实验分析"
-examples_ar:
-  - "استخدم أسلوب كتابة أوراق ISSTA لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب كتابة أوراق ISSTA على مشروعي الحالي"
 ---
 
 # ISSTA Writing Style

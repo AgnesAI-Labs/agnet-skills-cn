@@ -1,6 +1,5 @@
 ---
 name: "agsy-systems-framing-and-modeling"
-name_ar: "تأطير النظام والنمذجة AgSy"
 description: >-
   Use when framing the system and describing the model for an Agricultural Systems (AgSy) manuscript — defining system boundaries, components, hierarchical levels, and feedbacks, then choosing, describing, and calibrating the model (process/simulation, whole-farm, bio-economic, agent-based, or integrated assessment). This is the distinctive core of an AgSy paper. Structures the model and system; it does not run code for you.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - agsy
   - systems
@@ -19,14 +17,10 @@ examples:
   - Use agsy systems framing and modeling for this task
   - Help me apply agsy systems framing and modeling to my current project
 name_zh: "《Agricultural Systems》框架与建模"
-description_ar: "يُستخدم عند تأطير النظام ووصف النموذج لمخطوطة Agricultural Systems (AgSy) — تحديد حدود النظام ومكوّناته ومستوياته الهرمية وتغذياته الراجعة، ثم اختيار النموذج ووصفه ومعايرته (عملياتي/محاكاة، مزرعة كاملة، حيوي-اقتصادي، قائم على الوكلاء، أو تقييم متكامل). هذا هو الجوهر المميز لورقة AgSy. يهيكل النموذج والنظام؛ ولا يشغّل الشيفرة لك."
 description_zh: "《Agricultural Systems》论文的核心：界定系统边界、组成、层级与反馈，选择并论证过程模拟、全场、生物经济、多主体或集成评估模型，并把模型描述到可复现、可重新实现的程度。"
 examples_zh:
   - "审稿人问我的系统边界和为什么选这个模型，帮我重写方法部分"
   - "帮我把农场层级、反馈和权衡画清并在文中论证建模方法的合理性"
-examples_ar:
-  - "استخدم تأطير النظام والنمذجة AgSy لهذه المهمة"
-  - "ساعدني في تطبيق تأطير النظام والنمذجة AgSy على مشروعي الحالي"
 ---
 
 # Systems Framing & Modelling (agsy-systems-framing-and-modeling)

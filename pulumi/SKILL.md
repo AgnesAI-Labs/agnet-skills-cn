@@ -1,6 +1,5 @@
 ---
 name: pulumi
-name_ar: "Pulumi"
 description: >-
   Assists with defining and managing cloud infrastructure using Pulumi with
   TypeScript, Python, Go, or C#. Use when provisioning AWS, GCP, Azure, or
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - pulumi
   - infrastructure-as-code
@@ -24,15 +22,11 @@ examples:
   - Use pulumi for this task
   - Help me apply pulumi to my current project
 name_zh: "Pulumi 基础设施即代码"
-description_ar: "يساعد في تعريف وإدارة البنية التحتية السحابية باستخدام Pulumi مع TypeScript أو Python أو Go أو C#. استخدمه عند تزويد موارد AWS أو GCP أو Azure أو Kubernetes بلغات برمجة حقيقية بدل HCL. كلمات التشغيل: pulumi، infrastructure as code، iac، pulumi up، pulumi stack، cloud infrastructure، component resource."
 description_zh: >-
   使用 Pulumi 以 TypeScript、Python、Go 或 C# 等通用编程语言定义和管理 AWS、GCP、Azure、Kubernetes 等云基础设施，构建可复用、可测试的组件资源。
 examples_zh:
   - "用 Pulumi 的 TypeScript 写一个可复用的 AWS VPC 组件资源"
   - "帮我给现有的 Pulumi stack 加上加密配置并做一次单元测试"
-examples_ar:
-  - "استخدم Pulumi لهذه المهمة"
-  - "ساعدني في تطبيق Pulumi على مشروعي الحالي"
 ---
 
 # Pulumi

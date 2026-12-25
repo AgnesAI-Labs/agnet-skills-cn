@@ -1,6 +1,5 @@
 ---
 name: "amanthro-data-analysis"
-name_ar: "تحليل البيانات AA"
 description: >-
   Use when executing and reporting the analysis/interpretation for an American Anthropologist (AA) manuscript so it survives expert anonymous review — disciplined ethnographic/qualitative inference, honest interpretation, and (for biological/archaeological work) sound quantitative analysis. Guides analysis and interpretation norms; it does not fabricate evidence or quotations.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - amanthro
   - data
@@ -18,14 +16,10 @@ examples:
   - Use amanthro data analysis for this task
   - Help me apply amanthro data analysis to my current project
 name_zh: "《American Anthropologist》数据分析"
-description_ar: "يُستخدم عند تنفيذ والإبلاغ عن التحليل/التفسير لمخطوطة American Anthropologist (AA) بحيث تصمد أمام المراجعة المجهولة للخبراء — استدلال إثنوغرافي/نوعي منضبط، وتفسير صادق، و(للعمل البيولوجي/الأثري) تحليل كمي سليم. يوجّه أعراف التحليل والتفسير؛ ولا يختلق أدلة أو اقتباسات."
 description_zh: "为《American Anthropologist》(AA) 稿件执行并报告分析与阐释，涵盖严谨的民族志和质性推断、诚实的解释，以及生物人类学与考古学的定量分析，经受横跨四领域的专家匿名评审。"
 examples_zh:
   - "帮我审查这篇民族志论文的阐释是否做到阐释即分析、有无过度推断"
   - "我的考古量化分析要投 AA，帮我按该刊标准整理结果和不确定性"
-examples_ar:
-  - "استخدم تحليل البيانات AA لهذه المهمة"
-  - "ساعدني في تطبيق تحليل البيانات AA على مشروعي الحالي"
 ---
 
 # Analysis & Interpretation (amanthro-data-analysis)

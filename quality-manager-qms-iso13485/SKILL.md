@@ -1,6 +1,5 @@
 ---
 name: quality-manager-qms-iso13485
-name_ar: "مدير جودة QMS ISO 13485"
 description: >-
   Build or maintain an ISO 13485 medical device QMS: design, documentation,
   CAPA, audit prep. Use whenever the user faces a 13485 certification audit or
@@ -11,7 +10,6 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - quality
   - manager
@@ -21,15 +19,11 @@ examples:
   - Use quality manager qms iso13485 for this task
   - Help me apply quality manager qms iso13485 to my current project
 name_zh: "医疗器械 ISO 13485 QMS"
-description_ar: "ابنِ أو صِنْ نظام QMS للأجهزة الطبية ISO 13485 أو حافظ عليه: التصميم والتوثيق وCAPA والتحضير للتدقيق. استخدمها كلما واجه المستخدم تدقيق شهادة 13485 أو احتاج إلى إجراءات جودة."
 description_zh: >-
   为医疗器械企业建立或维护 ISO 13485:2016 质量管理体系，覆盖差距分析、体系设计、文件控制、CAPA、过程验证、供应商管理和认证审核准备。
 examples_zh:
   - "我们是一家初创医疗器械公司，帮我从差距分析开始搭建 ISO 13485 体系"
   - "下个月要做 13485 认证审核，帮我梳理需要准备的质量程序和记录"
-examples_ar:
-  - "استخدم مدير جودة QMS ISO 13485 لهذه المهمة"
-  - "ساعدني في تطبيق مدير جودة QMS ISO 13485 على مشروعي الحالي"
 ---
 
 # Quality Manager - QMS ISO 13485 Specialist

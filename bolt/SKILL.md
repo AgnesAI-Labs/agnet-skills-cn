@@ -1,6 +1,5 @@
 ---
 name: bolt
-name_ar: "Bolt"
 description: >-
   Bolt (bolt.new, by StackBlitz) is an AI app builder that turns a text prompt
   into a working web or mobile app, with built-in database, hosting and domains.
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - ai-coding
   - full-stack
@@ -25,15 +23,11 @@ examples:
   - Use bolt for this task
   - Help me apply bolt to my current project
 name_zh: "Bolt AI 应用构建"
-description_ar: "Bolt (bolt.new من StackBlitz) باني تطبيقات AI يحوّل موجزًا نصيًا إلى تطبيق ويب أو جوال عامل، مع قاعدة بيانات واستضافة ونطاقات مدمجة. تُستخدم عند طلب إنشاء نموذج أولي لتطبيق من موجز في Bolt، أو كتابة موجزات Bolt أفضل، أو التخطيط باستخدام Plan Mode، أو تقليل استهلاك الرموز، أو الربط مع GitHub أو Supabase أو Stripe أو Netlify، أو نشر مشروع Bolt، أو تشغيل bolt.diy مفتوح المصدر بدلًا منه."
 description_zh: >-
   Bolt（bolt.new）是 StackBlitz 推出的 AI 应用构建器，通过文字提示生成可运行的 Web 或移动应用，内置数据库、托管和域名，也支持开源版 bolt.diy。
 examples_zh:
   - "帮我在 Bolt 里做一个跟踪设备借用的内部工具，先出个可用版本"
   - "我的落地页消耗了 40% 的月度 token，怎么优化提示词更省 token"
-examples_ar:
-  - "استخدم Bolt لهذه المهمة"
-  - "ساعدني في تطبيق Bolt على مشروعي الحالي"
 ---
 
 # Bolt — AI App Builder

@@ -1,6 +1,5 @@
 ---
 name: "global-biogeochemical-cycles"
-name_ar: "مجلة Global Biogeochemical Cycles"
 description: >-
   Use when targeting Global Biogeochemical Cycles (GBC) or deciding whether a biogeochemical-cycling manuscript fits this venue. Encodes the journal's system-scale fluxes/budgets/feedbacks fit, the quantitative biogeochemistry evidence bar, AGU FAIR data-deposition expectations, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - global
   - biogeochemical
@@ -18,14 +16,10 @@ examples:
   - Use global biogeochemical cycles for this task
   - Help me apply global biogeochemical cycles to my current project
 name_zh: "《Global Biogeochemical Cycles》期刊匹配"
-description_ar: "يُستخدم عند الاستهداف في Global Biogeochemical Cycles (GBC) أو عند تقرير ما إذا كانت مخطوطة دورة بيوجيوكيميائية تناسب هذه الجهة. يضمّن ملاءمة المجلة للتدفقات/الميزانيات/التغذيات الراجعة على نطاق النظام، ومعيار أدلة البيوجيوكيمياء الكمية، وتوقعات AGU لإيداع البيانات وفق FAIR، وأسلوبها الداخلي، وإعادة فحص التقديم الرسمي، واستدلالات الرفض المكتبي."
 description_zh: "以碳、营养元素循环的系统尺度定量进展为标尺，判断稿件是否适合 AGU 的 Global Biogeochemical Cycles，考察通量、收支与反馈的证据强度，以及 FAIR 数据存档、写作体例和投稿核查要求。"
 examples_zh:
   - "我的海洋碳通量收支研究适合投 Global Biogeochemical Cycles 吗？"
   - "对照 GBC 的 FAIR 数据要求检查这篇生物地球化学论文的数据存档"
-examples_ar:
-  - "استخدم مجلة Global Biogeochemical Cycles لهذه المهمة"
-  - "ساعدني في تطبيق مجلة Global Biogeochemical Cycles على مشروعي الحالي"
 ---
 
 # Global Biogeochemical Cycles (global-biogeochemical-cycles)

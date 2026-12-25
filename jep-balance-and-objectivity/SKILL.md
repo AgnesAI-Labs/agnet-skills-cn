@@ -1,6 +1,5 @@
 ---
 name: "jep-balance-and-objectivity"
-name_ar: "التوازن والموضوعية — JEP"
 description: >-
   Use when a Journal of Economic Perspectives (JEP) article must treat competing views and policy debates fairly — synthesis, not advocacy — and acknowledge uncertainty honestly. Audits balance and tone; defer evidence presentation to jep-evidence-without-equations and structure to jep-narrative-arc.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jep
   - balance
@@ -18,14 +16,10 @@ examples:
   - Use jep balance and objectivity for this task
   - Help me apply jep balance and objectivity to my current project
 name_zh: "《Journal of Economic Perspectives》平衡与客观"
-description_ar: "استخدمها عندما يجب أن تعالج مقالة Journal of Economic Perspectives (JEP) الآراء المتنافسة والنقاشات السياسية بإنصاف — تركيبًا لا مناصرة — وتعترف بعدم اليقين بصدق. تدقق التوازن والنبرة؛ وأرجئ عرض الأدلة إلى jep-evidence-without-equations والبنية إلى jep-narrative-arc."
 description_zh: "确保《Journal of Economic Perspectives》文章公平呈现学术争议和政策争论的各方观点，以证据而非作者偏好权衡，坦诚说明不确定与未知之处，避免写成倡导文或评论。"
 examples_zh:
   - "我的 JEP 文章倾向性太强，帮我补充反方最强论证并平衡语气"
   - "帮我把这段写得像政策倡导，改成客观综述并交代不确定性"
-examples_ar:
-  - "استخدم التوازن والموضوعية — JEP لهذه المهمة"
-  - "ساعدني في تطبيق التوازن والموضوعية — JEP على مشروعي الحالي"
 ---
 
 # Balance & Objectivity (jep-balance-and-objectivity)

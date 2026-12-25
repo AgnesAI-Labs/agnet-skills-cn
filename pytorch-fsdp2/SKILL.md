@@ -1,6 +1,5 @@
 ---
 name: pytorch-fsdp2
-name_ar: "PyTorch FSDP2"
 description: >-
   Adds PyTorch FSDP2 (fully_shard) to training scripts with correct init,
   sharding, mixed precision/offload config, and distributed checkpointing. Use
@@ -12,7 +11,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - pytorch
   - fsdp2
@@ -24,15 +22,11 @@ examples:
   - Use pytorch fsdp2 for this task
   - Help me apply pytorch fsdp2 to my current project
 name_zh: "PyTorch FSDP2 分片训练"
-description_ar: "يضيف PyTorch FSDP2 (fully_shard) إلى نصوص التدريب مع تهيئة وتقسيم وإعداد الدقة المختلطة/التفريغ ونقاط التحقق الموزعة الصحيحة. استخدمها عندما تتجاوز النماذج ذاكرة وحدة معالجة رسومية واحدة أو عندما تحتاج إلى تقسيم قائم على DTensor مع DeviceMesh."
 description_zh: >-
   为 PyTorch 训练脚本接入 FSDP2（fully_shard），涵盖正确初始化、参数分片、混合精度与 offload 配置、DTensor 与 DeviceMesh 使用及分布式检查点保存。
 examples_zh:
   - "帮我把这个训练脚本改造成 FSDP2，用 fully_shard 做参数分片"
   - "模型单卡放不下，帮我配置 FSDP2 的混合精度和 offload，并改用分布式检查点"
-examples_ar:
-  - "استخدم PyTorch FSDP2 لهذه المهمة"
-  - "ساعدني في تطبيق PyTorch FSDP2 على مشروعي الحالي"
 ---
 
 # Skill: Use PyTorch FSDP2 (`fully_shard`) correctly in a training script

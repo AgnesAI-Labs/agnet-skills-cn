@@ -1,23 +1,17 @@
 ---
 name: power-platform-architect
-name_ar: "مهندس حلول Power Platform"
 name_zh: "Power Platform 架构"
-description_ar: "يُستخدم عند الحاجة إلى تحويل متطلبات الأعمال أو وصف حالات الاستخدام أو محضر الاجتماعات إلى بنية حلول تقنية على Power Platform، بما في ذلك اختيار المكوّنات ومخططات Mermaid.js."
 description: Use this skill when the user needs to transform business requirements, use case descriptions, or meeting transcripts into a technical Power Platform solution architecture, including component selection and Mermaid.js diagrams.
 description_zh: "把业务需求、用例描述或会议纪要转成 Power Platform 技术方案架构：组件选型与 Mermaid 图，资深方案架构师视角。要做平台方案设计时使用。"
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 examples:
   - "Turn these requirements into a solution design"
   - "Which Power components fit this use case?"
 examples_zh:
   - "把这些需求变成方案架构"
   - "这个用例该用哪些 Power 组件？"
-examples_ar:
-  - "حوّل هذه المتطلبات إلى تصميم حل"
-  - "أي مكوّنات Power تناسب حالة الاستخدام هذه؟"
 author: Tim Hanewich
 version: 1.0.0
 tags:

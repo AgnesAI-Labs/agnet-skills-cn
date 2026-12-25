@@ -1,23 +1,17 @@
 ---
 name: openclaw-repair-sweep
-name_ar: "حملة إصلاح OpenClaw"
 name_zh: "OpenClaw 修复战役"
-description_ar: "نفّذ حملات إصلاح محددة النطاق لمشكلات OpenClaw وطلبات السحب: نسّق العاملين، وأثبت الأسباب الجذرية، وادمج أو أغلق الأعمال المتحقق منها وفق الصلاحية المطلوبة."
 description: "Run scoped OpenClaw issue/PR repair campaigns: coordinate workers, prove root causes, and land or close verified work under the requested authority."
 description_zh: "运行有范围的 OpenClaw issue/PR 修复战役：协调 worker、证明根因、在授权范围内合入或关闭已验证的工作；安全政策归根 AGENTS.md，条目评审与落地归 pr-maintainer。批量修复时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Sweep these issues and land verified fixes"
   - "Coordinate the repair campaign workers"
 examples_zh:
   - "把这批 issue 修一遍并合入验证过的改动"
   - "协调一下修复战役的各个 worker"
-examples_ar:
-  - "امسح هذه المشكلات وادمج الإصلاحات المتحقق منها"
-  - "نسّق عمال حملة الإصلاح"
 author: OpenClaw
 version: 1.0.0
 tags:

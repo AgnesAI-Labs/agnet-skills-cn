@@ -1,6 +1,5 @@
 ---
 name: "nsdi-submission"
-name_ar: "تقديم NSDI"
 description: >-
   Use when running the final pre-upload audit of an NSDI submission — the abstract-then-paper week on the per-deadline HotCRP site, 11:59 pm US Eastern cutoffs, the 12-page cap with references and appendices outside it, track-dependent anonymization, the eight-paper author cap, and the resubmission-ban check.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - nsdi
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use nsdi submission for this task
   - Help me apply nsdi submission to my current project
 name_zh: "NSDI 投稿检查"
-description_ar: "استخدمه عند تنفيذ التدقيق النهائي قبل الرفع لتقديم NSDI — أسبوع الملخص ثم الورقة على موقع HotCRP لكل موعد، ومواعيد 11:59 مساءً بتوقيت شرق الولايات المتحدة، وحد 12 صفحة مع المراجع والملاحق خارجه، والتعمية حسب المسار، وحد ثماني أوراق للمؤلف، وفحص منع إعادة التقديم."
 description_zh: "NSDI 上传前的最终审计：对准正确的 HotCRP 站点、美国东部时间 23:59 的摘要与全文截止、正文 12 页上限（参考文献和附录另计）、按轨道执行的匿名要求、每位作者最多 8 篇的限制，以及跨周期重投禁令核查。按不可逆程度排序检查，避免日历和格式失误。"
 examples_zh:
   - "NSDI 截稿前帮我核对 HotCRP 站点、时区和 12 页格式限制"
   - "我在 NSDI 八篇作者限额内吗？顺便检查一下双盲和重投规则"
-examples_ar:
-  - "استخدم تقديم NSDI لهذه المهمة"
-  - "ساعدني في تطبيق تقديم NSDI على مشروعي الحالي"
 ---
 
 # NSDI Submission

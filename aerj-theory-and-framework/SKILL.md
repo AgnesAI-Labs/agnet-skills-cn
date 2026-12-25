@@ -1,6 +1,5 @@
 ---
 name: "aerj-theory-and-framework"
-name_ar: "النظرية والإطار AERJ"
 description: >-
   Use when building the conceptual or theoretical framework for an American Educational Research Journal (AERJ) manuscript. AERJ expects a clear framework that frames the question, guides the design and analysis, and elevates a result into a contribution to understanding. Strengthens the framework; it does not invent theory.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - aerj
   - theory
@@ -18,14 +16,10 @@ examples:
   - Use aerj theory and framework for this task
   - Help me apply aerj theory and framework to my current project
 name_zh: "《American Educational Research Journal》理论框架"
-description_ar: "يُستخدم عند بناء الإطار المفاهيمي أو النظري لمخطوطة American Educational Research Journal (AERJ). تتوقع AERJ إطارًا واضحًا يؤطّر السؤال ويوجّه التصميم والتحليل ويرتقي بالنتيجة إلى إسهام في الفهم. يقوّي الإطار؛ ولا يختلق نظرية."
 description_zh: "为《American Educational Research Journal》（AERJ）构建概念或理论框架：说明理论来源，用框架框定研究问题、指导设计与分析，并把结果提升为对教育研究的理解，避免稿件被批缺乏理论。"
 examples_zh:
   - "审稿人说我的 AERJ 稿件没有理论，帮我搭一个学习理论框架并写清楚它怎么指导设计"
   - "怎么把研究构念和测量或编码对应到一个明确的概念框架上？"
-examples_ar:
-  - "استخدم النظرية والإطار AERJ لهذه المهمة"
-  - "ساعدني في تطبيق النظرية والإطار AERJ على مشروعي الحالي"
 ---
 
 # Theory & Conceptual Framework (aerj-theory-and-framework)

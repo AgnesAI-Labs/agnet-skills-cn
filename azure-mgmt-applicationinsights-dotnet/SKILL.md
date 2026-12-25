@@ -1,23 +1,17 @@
 ---
 name: azure-mgmt-applicationinsights-dotnet
-name_ar: "Azure Application Insights (.NET)"
 name_zh: "App Insights 管理 .NET"
-description_ar: "Azure Application Insights SDK لـ .NET. مراقبة أداء التطبيقات وإدارة موارد المراقبة. يُستخدم لإنشاء مكونات Application Insights واختبارات الويب والمصنفات وعناصر التحليلات ومفاتيح API. التشغيلات: «Application Insights» و«ApplicationInsights» و«App Insights» و«APM» و«application monitoring» و«web tests» و«availability tests» و«workbooks»."
 description: "Azure Application Insights SDK for .NET. Application performance monitoring and observability resource management. Use for creating Application Insights components, web tests, workbooks, analytics items, and API keys. Triggers: \"Application Insights\", \"ApplicationInsights\", \"App Insights\", \"APM\", \"application monitoring\", \"web tests\", \"availability tests\", \"workbooks\"."
 description_zh: "Azure Application Insights .NET 资源管理 SDK：创建 Application Insights 组件、Web 可用性测试、工作簿、分析项与 API 密钥。管理 APM 监控资源时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 examples:
   - "Create an Application Insights component"
   - "Add an availability web test"
 examples_zh:
   - "创建一个 Application Insights 组件"
   - "加一个可用性拨测"
-examples_ar:
-  - "أنشئ مكون Application Insights"
-  - "أضف اختبار ويب للتوافر"
 author: Microsoft
 version: 1.0.0
 tags:

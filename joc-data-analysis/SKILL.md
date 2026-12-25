@@ -1,6 +1,5 @@
 ---
 name: "joc-data-analysis"
-name_ar: "تحليل البيانات — JoC"
 description: >-
   Use when executing and reporting the analysis for a Journal of Communication (JoC) manuscript so it survives expert, double-anonymous review — honest uncertainty, robustness, reliability, and triangulation appropriate to quantitative, computational, or content-analytic work. Guides analysis norms; it does not fabricate results.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - joc
   - data
@@ -18,14 +16,10 @@ examples:
   - Use joc data analysis for this task
   - Help me apply joc data analysis to my current project
 name_zh: "《Journal of Communication》数据分析"
-description_ar: "استخدمها عند تنفيذ وتقرير التحليل لمخطوطة Journal of Communication (JoC) بحيث تصمد أمام المراجعة الخبيرة مزدوجة التعمية — عدم يقين صادق، ومتانة، وموثوقية، وتثليث مناسب للعمل الكمي أو الحسابي أو تحليل المحتوى. توجّه معايير التحليل؛ ولا تختلق النتائج."
 description_zh: "执行并报告《Journal of Communication》（JoC）稿件的分析，应对定量、计算或内容分析工作的诚实不确定性、稳健性、信度与三角互证，也呼应该刊对每篇文章数据可用性声明的要求。"
 examples_zh:
   - "审稿人要求报告内容分析的编码者间信度，JoC 稿子里该怎么补？"
   - "我的计算传播研究想补三角互证和稳健性检验，按《传播学杂志》的标准怎么做？"
-examples_ar:
-  - "استخدم تحليل البيانات — JoC لهذه المهمة"
-  - "ساعدني في تطبيق تحليل البيانات — JoC على مشروعي الحالي"
 ---
 
 # Data Analysis (joc-data-analysis)

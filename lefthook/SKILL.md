@@ -1,6 +1,5 @@
 ---
 name: lefthook
-name_ar: "lefthook — مدير خطافات Git"
 description: >-
   Fast Git hooks manager written in Go. Use when a user asks to set up Git hooks
   without Node.js dependency, run parallel pre-commit checks, or find a faster
@@ -11,7 +10,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - lefthook
   - git-hooks
@@ -22,15 +20,11 @@ examples:
   - Use lefthook for this task
   - Help me apply lefthook to my current project
 name_zh: "Lefthook Git 钩子"
-description_ar: "مدير خطافات Git سريع مكتوب بـ Go. استخدم هذه المهارة عندما يطلب المستخدم إعداد خطافات Git دون الاعتماد على Node.js أو تشغيل فحوص ما قبل الالتزام بالتوازي أو إيجاد بديل أسرع لـ Husky."
 description_zh: >-
   Lefthook 是用 Go 编写的快速多语言 Git 钩子管理器，单个二进制即可运行、无需 Node.js，支持并行执行钩子任务和按 glob 过滤文件，可作为 Husky 的轻量替代。
 examples_zh:
   - "把项目里的 Husky 换成 Lefthook，提交前并行跑 lint 和格式检查"
   - "帮我写一份 lefthook.yml，在 pre-commit 时只对改动的 Python 文件跑检查"
-examples_ar:
-  - "استخدم lefthook — مدير خطافات Git لهذه المهمة"
-  - "ساعدني في تطبيق lefthook — مدير خطافات Git على مشروعي الحالي"
 ---
 
 # Lefthook

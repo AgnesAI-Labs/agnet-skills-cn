@@ -1,6 +1,5 @@
 ---
 name: "jpart-literature-positioning"
-name_ar: "تحديد موقع الأدبيات في JPART"
 description: >-
   Use when positioning a Journal of Public Administration Research and Theory (JPART) manuscript against the public-administration literature so it reads as a theory contribution, not a fresh data point. JPART expects engagement with the specific PA conversation (PSM, red tape, representation, performance, governance) the paper advances. Stakes the contribution; it does not write the lit review.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jpart
   - literature
@@ -18,14 +16,10 @@ examples:
   - Use jpart literature positioning for this task
   - Help me apply jpart literature positioning to my current project
 name_zh: "《Journal of Public Administration Research and Theory》文献定位"
-description_ar: "استخدم هذه المهارة عند تحديد موقع مخطوطة في Journal of Public Administration Research and Theory (JPART) في مواجهة أدبيات الإدارة العامة بحيث تُقرأ كمساهمة نظرية لا كنقطة بيانات جديدة. تتوقع JPART التفاعل مع الحوار الخاص بالإدارة العامة (PSM، الروتين الأحمر، التمثيل، الأداء، الحوكمة) الذي تدفعه الورقة. تحدد المساهمة؛ ولا تكتب مراجعة الأدبيات."
 description_zh: "让 JPART 稿件与具体的公共管理理论对话（公共服务动机、繁文缛节、代表性、绩效、治理等）挂钩，说明论文推进了哪场争论，从而读起来是理论贡献而非孤立数据点。"
 examples_zh:
   - "审稿人说我的 JPART 论文没接上公共服务动机理论，帮我重新定位"
   - "帮我把 JPART 引言改写成推进具体公共管理理论对话"
-examples_ar:
-  - "استخدم تحديد موقع الأدبيات في JPART لهذه المهمة"
-  - "ساعدني في تطبيق تحديد موقع الأدبيات في JPART على مشروعي الحالي"
 ---
 
 # Literature Positioning (jpart-literature-positioning)

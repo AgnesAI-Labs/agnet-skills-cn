@@ -1,6 +1,5 @@
 ---
 name: "pmla-scholarly-positioning"
-name_ar: "الموقع العلمي في PMLA"
 description: >-
   Use when positioning a PMLA (Publications of the Modern Language Association) essay within the critical conversation so it reads as a significant contribution to literary and language studies. PMLA readers span periods, languages, and schools, so the essay must engage the criticism they expect and stake a clear intervention. Stakes the contribution; it does not write the literature survey.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - pmla
   - scholarly
@@ -18,14 +16,10 @@ examples:
   - Use pmla scholarly positioning for this task
   - Help me apply pmla scholarly positioning to my current project
 name_zh: "《PMLA》学术定位"
-description_ar: "استخدمه عند وضع مقال في PMLA (Publications of the Modern Language Association) داخل الحوار النقدي ليُقرأ كمساهمة مهمة في الدراسات الأدبية واللغوية. يقرأ جمهور PMLA فترات ولغات ومدارس مختلفة، لذا يجب أن يتفاعل المقال مع النقد الذي يتوقعونه وأن يحدد تدخلاً واضحًا. يحدد رهان المساهمة؛ ولا يكتب مسح الأدبيات."
 description_zh: "把 PMLA 论文放进批评对话中定位：由于读者横跨各时期、语言和学派，需要回应他们预期的批评并清楚标出自己的介入，使文章显得是文学与语言研究的重要贡献。"
 examples_zh:
   - "帮我写 PMLA 论文的“介入”段落，清楚说明它在批评史中的位置"
   - "读者说我忽略了显然的批评意见，帮我重新做文献定位和论证介入"
-examples_ar:
-  - "استخدم الموقع العلمي في PMLA لهذه المهمة"
-  - "ساعدني في تطبيق الموقع العلمي في PMLA على مشروعي الحالي"
 ---
 
 # Scholarly Positioning (pmla-scholarly-positioning)

@@ -1,6 +1,5 @@
 ---
 name: fastlane
-name_ar: "أتمتة النشر بـ Fastlane"
 description: >-
   Automate mobile app builds, signing, and deployment with Fastlane — CI/CD for
   iOS and Android. Use when someone asks to "automate App Store deployment",
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 tags:
   - mobile
   - cicd
@@ -24,15 +22,11 @@ examples:
   - Use fastlane for this task
   - Help me apply fastlane to my current project
 name_zh: "Fastlane 移动端发布"
-description_ar: "أتمِت بناء تطبيقات الهاتف المحمول وتوقيعها ونشرها باستخدام Fastlane — CI/CD لـ iOS وAndroid. استخدم عندما يُطلب \"automate App Store deployment\" أو \"Fastlane\" أو \"automate iOS build\" أو \"CI/CD for mobile\" أو \"automate Play Store upload\" أو \"code signing automation\" أو \"mobile release pipeline\". يغطي أتمتة البناء، وتوقيع الشيفرة، وTestFlight، وPlay Store، ولقطات الشاشة، وCI."
 description_zh: >-
   使用 Fastlane 自动化 iOS 和 Android 应用的构建、签名与发布，涵盖 Match 证书管理、TestFlight、Play Store 上传、截图和 CI 集成。
 examples_zh:
   - "帮我配置 fastlane 一条命令完成 iOS 构建、签名并上传 TestFlight"
   - "用 fastlane 自动生成各尺寸的 App Store 截图并接入 CI"
-examples_ar:
-  - "استخدم أتمتة النشر بـ Fastlane لهذه المهمة"
-  - "ساعدني في تطبيق أتمتة النشر بـ Fastlane على مشروعي الحالي"
 ---
 
 # Fastlane

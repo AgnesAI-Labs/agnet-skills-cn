@@ -1,6 +1,5 @@
 ---
 name: skill-retro
-name_ar: "استعراض المهارات"
 description: >-
   Use when the user wants their skills graded from real session history, asks
   which installed skills actually work, or wants evidence-backed skill edits.
@@ -12,7 +11,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - skill
   - retro
@@ -20,15 +18,11 @@ examples:
   - Use skill retro for this task
   - Help me apply skill retro to my current project
 name_zh: "技能复盘评分"
-description_ar: "يُستخدم عندما يريد المستخدم تقييم مهاراته من سجل الجلسات الحقيقي، أو يسأل أي المهارات المثبتة تعمل فعلاً، أو يريد تعديلات على المهارات مدعومة بالأدلة. يجمع الجلسات المحلية بـ collect_sessions.py، ويقيّمها مقابل معيارين، ويبوّب التعديلات بـ score_aggregator.py."
 description_zh: >-
   基于本地真实会话历史给技能打分，收集 Claude Code 和 Codex 会话记录，按两套评分标准评估技能使用效果，并用聚合脚本把关技能修改建议，全程本地运行并脱敏。
 examples_zh:
   - "根据最近的会话记录给已安装的技能打个分，看看哪些真正有用"
   - "我想修改几个技能，先看历史会话里的使用证据再给建议"
-examples_ar:
-  - "استخدم استعراض المهارات لهذه المهمة"
-  - "ساعدني في تطبيق استعراض المهارات على مشروعي الحالي"
 ---
 
 # skill-retro — grade the agent setup from real sessions

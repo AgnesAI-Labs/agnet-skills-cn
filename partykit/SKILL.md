@@ -1,6 +1,5 @@
 ---
 name: partykit
-name_ar: "PartyKit"
 description: >-
   PartyKit and its successor PartyServer are libraries for building real-time
   multiplayer and collaborative apps on Cloudflare Durable Objects: each room is
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - partykit
   - realtime
@@ -25,15 +23,11 @@ examples:
   - Use partykit for this task
   - Help me apply partykit to my current project
 name_zh: "PartyKit 实时协作"
-description_ar: "PartyKit وخليفته PartyServer مكتبتان لبناء تطبيقات متعددة اللاعبين ووقت حقيقي وتعاونية على Cloudflare Durable Objects: كل غرفة نسخة خادم تتعامل مع اتصالات WebSocket والبث والتخزين. استخدم هذه المهارة عندما يطلب المستخدم مؤشرات مباشرة أو غرف محادثة أو تحريرًا تعاونيًا أو استطلاعات فورية أو أي مزامنة WebSocket، أو يحتاج إلى الترحيل من منصة PartyKit المستضافة التي تُغلق في 23 أكتوبر 2026."
 description_zh: >-
   PartyKit 及其继任者 PartyServer 是基于 Cloudflare Durable Objects 的实时多人协作库，每个房间作为独立服务器实例处理 WebSocket 连接、广播和存储。适用于实时光标、聊天室、协同编辑、实时投票及从托管 PartyKit 平台迁移。
 examples_zh:
   - "用 PartyKit 给共享画布加上实时多人光标"
   - "我们的 PartyKit 项目要迁到 PartyServer，该怎么改？"
-examples_ar:
-  - "استخدم PartyKit لهذه المهمة"
-  - "ساعدني في تطبيق PartyKit على مشروعي الحالي"
 ---
 
 # PartyKit and PartyServer

@@ -1,23 +1,17 @@
 ---
 name: java-helidon
-name_ar: "تطوير Helidon"
 name_zh: "Helidon 开发"
-description_ar: "احصل على أفضل الممارسات لتطوير التطبيقات بـ Helidon 4 (SE وMP). يُستخدم عند العمل مع Helidon SE أو Helidon MP، وتوجيه HttpService، وعميل Helidon DB، وMicroProfile Config، وHelidon Security، أو اختبار Helidon في مشاريع Java 21+."
 description: Get best practices for developing applications with Helidon 4 (SE and MP). Use when working with Helidon SE or Helidon MP, HttpService routing, Helidon DB Client, MicroProfile Config, Helidon Security, or Helidon testing in Java 21+ projects.
 description_zh: "Helidon 4（SE 与 MP）开发最佳实践：HttpService 路由、DB Client、MicroProfile Config、安全与测试，含 Helidon 3→4 的 API 变更，面向 Java 21+ 项目。用 Helidon 写应用时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Set up Helidon SE routing properly"
   - "Migrate our Helidon 3 code to 4"
 examples_zh:
   - "按规范搭 Helidon SE 的路由"
   - "把 Helidon 3 的代码迁到 4"
-examples_ar:
-  - "عدّل توجيه Helidon SE بشكل صحيح"
-  - "رحّل شيفرة Helidon 3 لدينا إلى 4"
 author: GitHub
 version: 1.0.0
 tags:

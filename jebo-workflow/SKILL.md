@@ -1,6 +1,5 @@
 ---
 name: "jebo-workflow"
-name_ar: "سير العمل — JEBO"
 description: >-
   Use when deciding which jebo-* sub-skill to invoke next, or when sequencing manuscript work from topic through rebuttal for a Journal of Economic Behavior & Organization (JEBO) submission. Routes by paper archetype — experiment, observational/behavioral empirics, behavioral theory, or agent-based simulation — but does not replace the specialized skills.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jebo
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use jebo workflow for this task
   - Help me apply jebo workflow to my current project
 name_zh: "《Journal of Economic Behavior & Organization》项目流程"
-description_ar: "استخدمها عند تقرير مهارة jebo-* الفرعية التي تستدعيها تاليًا، أو عند ترتيب عمل المخطوطة من الموضوع حتى الرد على المحكمين لتقديم إلى Journal of Economic Behavior & Organization (JEBO). توجّه حسب النمط الأصلي للورقة — تجربة، أو تجريبيات رصدية/سلوكية، أو نظرية سلوكية، أو محاكاة قائمة على الوكلاء — لكنها لا تحل محل المهارات المتخصصة."
 description_zh: "按论文类型为 Journal of Economic Behavior & Organization 投稿路由到合适的 jebo 技能：实验、观察性行为实证、行为理论或主体仿真各有不同顺序，从选题一直排到返修答复。"
 examples_zh:
   - "我这篇 JEBO 文章是观察性行为实证，帮我按这个类型排一下各阶段该用什么技能"
   - "投 Journal of Economic Behavior & Organization 的实验类论文，从选题到返修怎么安排步骤？"
-examples_ar:
-  - "استخدم سير العمل — JEBO لهذه المهمة"
-  - "ساعدني في تطبيق سير العمل — JEBO على مشروعي الحالي"
 ---
 
 # JEBO Workflow Router (jebo-workflow)

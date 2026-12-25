@@ -1,23 +1,17 @@
 ---
 name: onboarding
-name_ar: "الإعداد الأولي للمستخدمين"
 name_zh: "新手引导优化"
-description_ar: "يُستخدم عندما يريد المستخدم تحسين الإعداد الأولي والتفعيل، أو يسأل لماذا لا يبقى المستخدمون الجدد أو ما الذي يجب أن تقدمه الجلسة الأولى: تجربة أول استخدام، ولحظات الإدراك المفاجئ، وقوائم التحقق، والحالات الفارغة، والوقت حتى تحقيق القيمة. لتدفق التسجيل نفسه، راجع signup. لرسائل البريد الإلكتروني للإعداد، راجع emails."
 description: "When the user wants better onboarding and activation, or asks why new users don't stick or what the first session should do: first-run experience, aha moments, checklists, empty states, time to value. For the signup flow itself, see signup. For onboarding emails, see emails."
 description_zh: "优化用户上手与激活：首启体验、aha 时刻、任务清单、空状态与价值达成时间，回答为什么新用户留不下来、第一次会话该干什么。做 onboarding CRO 时使用；注册流程走 signup。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 examples:
   - "Why don't new users stick around?"
   - "Improve the first-run experience"
 examples_zh:
   - "新用户为什么留不住？"
   - "优化一下首次使用的体验"
-examples_ar:
-  - "لماذا لا يستمر المستخدمون الجدد معنا؟"
-  - "حسّن تجربة الاستخدام الأول"
 author: Corey Haines
 version: 2.0.5
 tags:

@@ -1,6 +1,5 @@
 ---
 name: appsmith
-name_ar: "Appsmith"
 description: >-
   Appsmith is an open-source low-code platform for building internal tools,
   admin panels, and dashboards. Use when a user asks to create CRUD interfaces,
@@ -12,7 +11,6 @@ license: Apache-2.0
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - internal-tools
   - low-code
@@ -23,15 +21,11 @@ examples:
   - Use appsmith for this task
   - Help me apply appsmith to my current project
 name_zh: "Appsmith 内部工具开发"
-description_ar: "Appsmith منصة مفتوحة المصدر منخفضة الكود لبناء الأدوات الداخلية ولوحات الإدارة ولوحات المعلومات. يُستخدم عندما يطلب المستخدم إنشاء واجهات CRUD أو الاتصال بقواعد البيانات أو APIs بعناصر واجهة سحب وإفلات أو كتابة JSObjects لمنطق العمل أو استضافة Appsmith ذاتيًا بـ Docker أو Kubernetes."
 description_zh: >-
   使用开源低代码平台 Appsmith 构建内部工具、管理后台和仪表板，涵盖数据库与 API 查询、JSObjects 业务逻辑、Docker 或 Kubernetes 自托管及 Git 同步。
 examples_zh:
   - "帮我用 Appsmith 搭一个订单管理后台，包含退款操作和权限校验"
   - "我想在团队服务器上用 Docker 自托管 Appsmith，该怎么做"
-examples_ar:
-  - "استخدم Appsmith لهذه المهمة"
-  - "ساعدني في تطبيق Appsmith على مشروعي الحالي"
 ---
 
 # Appsmith — Open-Source Internal Tool Builder

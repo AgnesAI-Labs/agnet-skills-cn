@@ -1,6 +1,5 @@
 ---
 name: "asplos-submission"
-name_ar: "تقديم ASPLOS"
 description: >-
   Use when running the final pre-upload audit of an ASPLOS submission — the 11-page limit covering figures/tables/footnotes with references excluded, the mandatory template, the no-"et al." full-name citation rule, hyperlinked DOIs, double-blind hygiene, GenAI disclosure, appendix self-containment, and HotCRP completion before the AoE deadline.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - asplos
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use asplos submission for this task
   - Help me apply asplos submission to my current project
 name_zh: "ASPLOS 投稿检查"
-description_ar: "يُستخدم عند إجراء تدقيق ما قبل الرفع النهائي لتقديم ASPLOS — حد 11 صفحة شاملة الأشكال/الجداول/الحواشي مع استثناء المراجع، والقالب الإلزامي، وقاعدة الاستشهاد بالاسم الكامل دون «et al.»، وروابط DOI، ونظافة التعمية المزدوجة، وإفصاح GenAI، واستقلال الملحق، وإكمال HotCRP قبل موعد AoE."
 description_zh: "对 ASPLOS 待上传稿件做最后核对：11 页上限（含图表和脚注，参考文献不计）、强制模板、不得使用 et al. 的全名引注规则、超链接 DOI、双匿名卫生、生成式 AI 披露、附录自洽性和 HotCRP 完成情况。"
 examples_zh:
   - "帮我检查 ASPLOS 投稿 PDF 的 11 页限制、全名引注和 DOI 链接是否合规"
   - "ASPLOS 投稿前要披露 GenAI 使用，还有哪些格式硬门槛容易违规？"
-examples_ar:
-  - "استخدم تقديم ASPLOS لهذه المهمة"
-  - "ساعدني في تطبيق تقديم ASPLOS على مشروعي الحالي"
 ---
 
 # ASPLOS Submission

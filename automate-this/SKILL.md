@@ -1,23 +1,17 @@
 ---
 name: automate-this
-name_ar: "أتمتة هذا"
 name_zh: "录屏转自动化"
-description_ar: "يحلل تسجيل شاشة لعملية يدوية وينتج سكربتات أتمتة موجهة وفعّالة. يستخرج الإطارات والسرد الصوتي من ملفات الفيديو، ويعيد بناء سير العمل خطوة بخطوة، ويقترح الأتمتة على مستويات تعقيد متعددة باستخدام الأدوات المثبتة أصلًا على جهاز المستخدم."
 description: Analyze a screen recording of a manual process and produce targeted, working automation scripts. Extracts frames and audio narration from video files, reconstructs the step-by-step workflow, and proposes automation at multiple complexity levels using tools already installed on the user machine.
 description_zh: "分析手工流程的屏幕录像，抽取帧与旁白音频，重建逐步工作流，并基于用户机器上已有的工具提出多档复杂度的自动化脚本方案。想把手头重复操作自动化时使用。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 examples:
   - "Automate what I'm doing in this recording"
   - "Turn my weekly manual process into a script"
 examples_zh:
   - "把这段录像里的操作自动化"
   - "把我每周的手工流程写成脚本"
-examples_ar:
-  - "أتمت ما أفعله في هذا التسجيل"
-  - "حوّل عمليتي اليدوية الأسبوعية إلى سكربت"
 author: GitHub
 version: 1.0.0
 tags:

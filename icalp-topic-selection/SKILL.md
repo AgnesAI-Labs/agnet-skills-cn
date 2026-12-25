@@ -1,6 +1,5 @@
 ---
 name: "icalp-topic-selection"
-name_ar: "اختيار موضوع ICALP"
 description: >-
   Use when deciding whether a theoretical computer science result belongs at ICALP (EATCS) and, if so, whether it is a Track A (algorithms, complexity, games) or Track B (automata, logic, semantics, theory of programming) paper, and when distinguishing ICALP from the US theory venues STOC, FOCS, and SODA or from a TCS journal by contribution shape, community, and the LIPIcs open-access model.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - icalp
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use icalp topic selection for this task
   - Help me apply icalp topic selection to my current project
 name_zh: "ICALP 选题定位"
-description_ar: "استخدمه عند تحديد ما إذا كانت نتيجة علوم حاسوب نظرية تنتمي إلى ICALP (EATCS) وإن كان الأمر كذلك فهل هي ورقة Track A (خوارزميات، تعقيد، ألعاب) أم Track B (آلات، منطق، دلالات، نظرية البرمجة)، وعند التمييز بين ICALP ومنصات النظرية الأمريكية STOC وFOCS وSODA أو مجلة TCS من حيث شكل المساهمة والمجتمع ونموذج LIPIcs المفتوح الوصول."
 description_zh: "判断理论计算机科学成果是否适合投 ICALP，并区分 Track A（算法、复杂性、博弈）与 Track B（自动机、逻辑、语义、程序理论）；根据贡献形态、学术社群和 LIPIcs 开放获取模式与 STOC、FOCS、SODA 及 TCS 期刊区分。"
 examples_zh:
   - "我这个关于自动机逻辑的定理应该投 ICALP Track A 还是 Track B？"
   - "这篇算法复杂性论文投 ICALP 还是 STOC/FOCS 更合适，理由是什么？"
-examples_ar:
-  - "استخدم اختيار موضوع ICALP لهذه المهمة"
-  - "ساعدني في تطبيق اختيار موضوع ICALP على مشروعي الحالي"
 ---
 
 # ICALP Topic Selection

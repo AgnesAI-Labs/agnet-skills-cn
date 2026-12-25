@@ -1,6 +1,5 @@
 ---
 name: "usenix-symposium-on-operating-systems-design-and-implementation"
-name_ar: "ندوة USENIX حول تصميم وتنفيذ أنظمة التشغيل (OSDI)"
 description: >-
   Use when targeting USENIX Symposium on Operating Systems Design and Implementation (OSDI) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for systems flagship.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - usenix
   - symposium
@@ -21,14 +19,10 @@ examples:
   - Use usenix symposium on operating systems design and implementation for this task
   - Help me apply usenix symposium on operating systems design and implementation to my current project
 name_zh: "USENIX OSDI 会议匹配"
-description_ar: "يُستخدم عند استهداف ندوة USENIX حول تصميم وتنفيذ أنظمة التشغيل (OSDI) أو عند تحديد ما إذا كانت مخطوطة في علوم الحاسوب تناسب هذا المحفل. يرمّز مدى ملاءمة المؤتمر، وصياغة الإطار، ومعيار الأدلة المطلوب، وفحوص دورة التقديم، وموقف الرد على المراجعين، ومخاطر الرفض المكتبي في هذا المؤتمر الرائد لأنظمة التشغيل."
 description_zh: "判断操作系统与系统方向稿件是否适合投 USENIX OSDI：覆盖操作系统、分布式系统、存储、云基础设施与实用系统设计，要求设计被真正构建和测量并展示出性能或可靠性改变；技能会审查匹配度、证据门槛、投稿周期与桌拒风险。"
 examples_zh:
   - "帮我判断这篇分布式文件系统论文够不够 OSDI 的门槛"
   - "OSDI 投稿前该检查哪些格式、匿名和评估证据要求？"
-examples_ar:
-  - "استخدم ندوة USENIX حول تصميم وتنفيذ أنظمة التشغيل (OSDI) لهذه المهمة"
-  - "ساعدني في تطبيق ندوة USENIX حول تصميم وتنفيذ أنظمة التشغيل (OSDI) على مشروعي الحالي"
 ---
 
 # USENIX Symposium on Operating Systems Design and Implementation (OSDI)

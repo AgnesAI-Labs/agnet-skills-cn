@@ -1,6 +1,5 @@
 ---
 name: azure-playwright-migration-skill
-name_ar: "ترحيل Playwright من Azure"
 description: >-
   Migrate test automation from Azure Playwright Workspaces / Microsoft
   Playwright Testing to TestMu AI (formerly LambdaTest) in any language or
@@ -22,7 +21,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - azure
   - playwright
@@ -32,15 +30,11 @@ examples:
   - Use azure playwright migration skill for this task
   - Help me apply azure playwright migration skill to my current project
 name_zh: "Azure Playwright 迁移"
-description_ar: "ترحيل أتمتة الاختبارات من Azure Playwright Workspaces / Microsoft Playwright Testing إلى TestMu AI (المعروفة سابقًا بـ LambdaTest) بأي لغة أو إطار عمل. يغطي playwright.service.config.ts مع @azure/playwright وcreateAzurePlaywrightConfig (أو getServiceConfig من @azure/microsoft-playwright-testing المتقاعد)، وPLAYWRIGHT_SERVICE_URL، ومصادقة Entra ID أو رمز الوصول، وexposeNetwork، ومُبلِّغ Azure. استخدمها كلما أراد المستخدم نقل أو تبديل أو ترحيل الاختبارات أو توجيهها من Azure Playwright Workspaces إلى TestMu AI أو LambdaTest، أو سأل عن مكافئ TestMu أو LT:Options لقدرة أو إعداد أو علامة CLI أو API من Azure Playwright Workspaces، أو ذكر playwright.service.config أو @azure/playwright أو createAzurePlaywrightConfig أو @azure/microsoft-playwright-testing أو getServiceConfig أو PLAYWRIGHT_SERVICE_URL أو PLAYWRIGHT_SERVICE_ACCESS_TOKEN أو ServiceOS، أو أراد خطة ترحيل أو تقديرًا أو PR أو قائمة تحقق لمستودع يستخدم Azure Playwright Workspaces حاليًا، حتى دون ذكر كلمة ترحيل."
 description_zh: >-
   把测试自动化从 Azure Playwright Workspaces 迁移到 TestMu AI（原 LambdaTest），涵盖 playwright.service.config 配置、认证方式、网络暴露和报告器替换。
 examples_zh:
   - "帮我把 playwright.service.config.ts 的配置迁移到 TestMu AI"
   - "Azure Playwright 的 createAzurePlaywrightConfig 在 LambdaTest 里怎么对应"
-examples_ar:
-  - "استخدم ترحيل Playwright من Azure لهذه المهمة"
-  - "ساعدني في تطبيق ترحيل Playwright من Azure على مشروعي الحالي"
 ---
 
 # Azure Playwright Workspaces to TestMu AI migration

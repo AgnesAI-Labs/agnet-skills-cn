@@ -1,6 +1,5 @@
 ---
 name: "jais-rebuttal"
-name_ar: "JAIS: الرد على المراجعين"
 description: >-
   Use when a Journal of the Association for Information Systems (JAIS) revision decision has arrived and you must plan the revision and draft the point-by-point response — prioritizing the Senior Editor's letter, answering theory- and method-specific concerns in their proper currency, updating the required data materials, and keeping the manuscript within its category budget and double-blind anonymity. Drafts the response after the manuscript is actually revised; interpret the decision first with jais-review-process.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jais
   - rebuttal
@@ -17,14 +15,10 @@ examples:
   - Use jais rebuttal for this task
   - Help me apply jais rebuttal to my current project
 name_zh: "《Journal of the Association for Information Systems》审稿回复"
-description_ar: "يُستخدم عند وصول قرار تنقيح من Journal of the Association for Information Systems (JAIS) وحين يجب تخطيط التنقيح وصياغة الرد نقطة بنقطة: إعطاء الأولوية لخطاب المحرر الأول، والإجابة عن المخاوف النظرية والمنهجية بعملتها الصحيحة، وتحديث مواد البيانات المطلوبة، وإبقاء المخطوطة ضمن ميزانية الفئة والسرية المزدوجة (double-blind). يصوغ الرد بعد تنقيح المخطوطة فعليًا؛ فسّر القرار أولًا باستخدام jais-review-process."
 description_zh: "收到《Journal of the Association for Information Systems》（JAIS）修改决定后规划修订并起草逐条回复，优先回应高级编辑（SE）的信，按理论与方法各自的话语体系作答，更新必需的数据材料，并遵守栏目篇幅与双盲匿名要求。"
 examples_zh:
   - "收到 JAIS 的大修决定，帮我先按高级编辑意见排修订计划再写逐条回复"
   - "两位 JAIS 审稿人意见冲突，帮我判断听谁的并起草回复信"
-examples_ar:
-  - "استخدم JAIS: الرد على المراجعين لهذه المهمة"
-  - "ساعدني في تطبيق JAIS: الرد على المراجعين على مشروعي الحالي"
 ---
 
 # Rebuttal & Response Letter (jais-rebuttal)

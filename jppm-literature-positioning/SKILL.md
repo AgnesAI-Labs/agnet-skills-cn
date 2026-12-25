@@ -1,6 +1,5 @@
 ---
 name: "jppm-literature-positioning"
-name_ar: "تحديد موقع الأدبيات في JPP&M"
 description: >-
   Use when situating a Journal of Public Policy & Marketing (JPP&M) manuscript against both the marketing-and-policy literature and the regulatory record, and defending the JPP&M lane against siblings. Positions the contribution; it does not build the framework (jppm-theory-development) or design studies (jppm-methods).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jppm
   - literature
@@ -18,14 +16,10 @@ examples:
   - Use jppm literature positioning for this task
   - Help me apply jppm literature positioning to my current project
 name_zh: "《Journal of Public Policy & Marketing》文献定位"
-description_ar: "استخدم هذه المهارة عند وضع مخطوطة في Journal of Public Policy & Marketing (JPP&M) في مواجهة أدبيات التسويق والسياسة العامة معاً والسجل التنظيمي، والدفاع عن مسار JPP&M أمام الجهات الشقيقة. تضع المساهمة؛ ولا تبني الإطار (jppm-theory-development) ولا تصمم الدراسات (jppm-methods)."
 description_zh: "把 JPP&M 稿件同时放进营销与公共政策经典文献和监管实践记录两条脉络，并说清为什么适合 JPP&M 而不是 JCP、JM 或政策类期刊。负责文献定位与差距陈述，不负责构建理论框架或设计研究。"
 examples_zh:
   - "我的 JPP&M 稿子只引了消费者行为文献，帮我补上营销与公共政策这条线的定位"
   - "审稿人问这篇文章和 JCP、JM 上的已有工作有什么区别，帮我写清楚"
-examples_ar:
-  - "استخدم تحديد موقع الأدبيات في JPP&M لهذه المهمة"
-  - "ساعدني في تطبيق تحديد موقع الأدبيات في JPP&M على مشروعي الحالي"
 ---
 
 # Literature Positioning (jppm-literature-positioning)

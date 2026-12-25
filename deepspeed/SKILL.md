@@ -1,6 +1,5 @@
 ---
 name: deepspeed
-name_ar: "DeepSpeed للتدريب الموزع"
 description: >-
   Expert guidance for distributed training with DeepSpeed - ZeRO optimization
   stages, pipeline parallelism, FP16/BF16/FP8, 1-bit Adam, sparse attention
@@ -10,7 +9,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - deepspeed
   - distributed training
@@ -22,15 +20,11 @@ examples:
   - Use deepspeed for this task
   - Help me apply deepspeed to my current project
 name_zh: "DeepSpeed 分布式训练"
-description_ar: "إرشاد خبير للتدريب الموزع باستخدام DeepSpeed — مراحل تحسين ZeRO، والتوازي عبر الأنابيب، وFP16/BF16/FP8، و1-bit Adam، والانتباه المتفرّق."
 description_zh: >-
   提供 DeepSpeed 分布式训练的实践指导，涵盖 ZeRO 优化阶段、流水线并行、FP16/BF16/FP8 混合精度、1-bit Adam 和稀疏注意力等配置与调优。
 examples_zh:
   - "帮我给这个 70B 模型配置 DeepSpeed ZeRO-3 训练脚本。"
   - "训练时显存不够，帮我看看用 DeepSpeed 的哪些优化手段能省显存。"
-examples_ar:
-  - "استخدم DeepSpeed للتدريب الموزع لهذه المهمة"
-  - "ساعدني في تطبيق DeepSpeed للتدريب الموزع على مشروعي الحالي"
 ---
 
 # Deepspeed Skill

@@ -1,6 +1,5 @@
 ---
 name: google-search-console
-name_ar: "Google Search Console"
 description: >-
   Query Google Search Console via the 4 free read-only Search Console tools on
   LinkDR's hosted MCP (https://linkdr.com/mcp, no GCP project or service account
@@ -13,7 +12,6 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - google
   - search
@@ -22,15 +20,11 @@ examples:
   - Use google search console for this task
   - Help me apply google search console to my current project
 name_zh: "Google Search Console 查询"
-description_ar: "يستعلم Google Search Console عبر أدوات Search Console المجانية الأربع للقراءة فقط على خادم LinkDR MCP المستضاف (https://linkdr.com/mcp، دون مشروع GCP أو ملف JSON لحساب خدمة) لتحليل البحث وفحص عناوين URL وخرائط المواقع. استخدمه للتحقق من النقرات والظهور ونسبة النقر إلى الظهور والترتيب والفهرسة والروابط الأساسية وخرائط المواقع والصفحات القريبة من الصدارة واستعلامات القفز وتبادل الاستعلامات (cannibalization)."
 description_zh: >-
   通过 LinkDR 托管的只读 MCP 工具查询 Google Search Console 数据，覆盖搜索分析、网址检查和站点地图，用于分析点击、展示、CTR、排名、索引和关键词蚕食问题。
 examples_zh:
   - "查一下这些页面的点击和展示数据，找出排名在第 5 到 20 名的提升机会。"
   - "检查网站有没有索引问题，并对比 sitemap 里哪些页面还没被收录。"
-examples_ar:
-  - "استخدم Google Search Console لهذه المهمة"
-  - "ساعدني في تطبيق Google Search Console على مشروعي الحالي"
 ---
 
 # Google Search Console

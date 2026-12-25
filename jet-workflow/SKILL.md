@@ -1,6 +1,5 @@
 ---
 name: "jet-workflow"
-name_ar: "سير العمل — JET"
 description: >-
   Use when routing a Journal of Economic Theory (JET) manuscript — decides which jet- sub-skill to invoke next across the theorem-proof lifecycle, from theory-first scope check through Editorial Manager submission and single-anonymized R&R. Use first when unsure where to start.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jet
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use jet workflow for this task
   - Help me apply jet workflow to my current project
 name_zh: "《Journal of Economic Theory》项目流程"
-description_ar: "استخدمها عند توجيه مخطوطة Journal of Economic Theory (JET) — تقرر مهارة jet- الفرعية التي تستدعيها تاليًا عبر دورة حياة البرهان، من فحص النطاق النظرية أولًا حتى التقديم عبر Editorial Manager وR&R أحادي التعمية. استخدمها أولًا عند عدم اليقين من أين تبدأ."
 description_zh: "《Journal of Economic Theory》定理—证明生命周期的路由，从理论优先的范围检查、假设论证、写作到 Editorial Manager 投稿与单盲修改重投，判断下一步用哪个 jet 子技能。"
 examples_zh:
   - "我想把理论论文投 JET，帮我梳理整个投稿流程该用哪些技能"
   - "JET 稿件做到提出定理这步，接下来该检查范围还是打磨证明"
-examples_ar:
-  - "استخدم سير العمل — JET لهذه المهمة"
-  - "ساعدني في تطبيق سير العمل — JET على مشروعي الحالي"
 ---
 
 # JET Workflow Router (jet-workflow)

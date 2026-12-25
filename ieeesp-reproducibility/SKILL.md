@@ -1,6 +1,5 @@
 ---
 name: "ieeesp-reproducibility"
-name_ar: "قابلية استنساخ IEEE S&P"
 description: >-
   Use when hardening the reproducibility of an IEEE S&P (Oakland) paper's evidence before submission, including environment pinning for exploits and side channels, seed and trial reporting for probabilistic attacks, measurement snapshotting of live systems, and honest availability statements under ethical release limits.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ieeesp
   - reproducibility
@@ -17,14 +15,10 @@ examples:
   - Use ieeesp reproducibility for this task
   - Help me apply ieeesp reproducibility to my current project
 name_zh: "IEEE S&P 可复现性"
-description_ar: "استخدمه عند تقوية قابلية استنساخ أدلة ورقة IEEE S&P (Oakland) قبل التقديم، بما في ذلك تثبيت البيئة للاستغلالات والقنوات الجانبية، والإبلاغ عن البذور والتجارب للهجمات الاحتمالية، ولقطات القياس للأنظمة الحية، وبيانات توفر صادقة ضمن حدود الإصدار الأخلاقية."
 description_zh: "在投稿前加固 IEEE S&P 论文证据的可复现性：固定利用程序与侧信道的环境和目标版本、报告概率性攻击的种子与试验次数、快照在线系统测量对象，并在伦理发布限制下写出如实的可用性声明。"
 examples_zh:
   - "按 IEEE S&P 的要求检查我的漏洞利用复现环境有没有固定版本和补丁级别"
   - "我的侧信道攻击是概率性的，实验部分该怎么报告种子和试验次数？"
-examples_ar:
-  - "استخدم قابلية استنساخ IEEE S&P لهذه المهمة"
-  - "ساعدني في تطبيق قابلية استنساخ IEEE S&P على مشروعي الحالي"
 ---
 
 # IEEE S&P Reproducibility

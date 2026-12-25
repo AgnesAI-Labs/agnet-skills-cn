@@ -1,6 +1,5 @@
 ---
 name: puppeteer
-name_ar: "Puppeteer"
 description: >-
   Automate browsers and scrape dynamic websites with Puppeteer. Use when a user
   asks to scrape JavaScript-rendered pages, automate browser interactions, take
@@ -15,7 +14,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - puppeteer
   - browser
@@ -26,15 +24,11 @@ examples:
   - Use puppeteer for this task
   - Help me apply puppeteer to my current project
 name_zh: "Puppeteer 浏览器自动化"
-description_ar: "أتمِت المتصفحات واستخرج البيانات من المواقع الديناميكية باستخدام Puppeteer. استخدمه عندما يطلب المستخدم استخراج بيانات من صفحات يعرضها JavaScript، أو أتمتة تفاعلات المتصفح، أو التقاط لقطات شاشة لصفحات الويب، أو توليد PDF من الروابط، أو اختبار واجهات الويب، أو تعبئة النماذج برمجيًا، أو الزحف إلى تطبيقات SPA، أو استخراج البيانات من المواقع الديناميكية، أو أتمتة تدفقات تسجيل الدخول، أو بناء أدوات كشط ويب تحتاج متصفحًا حقيقيًا. يغطي Chrome بلا واجهة، والتنقل بين الصفحات، والتفاعل مع DOM، واعتراض الشبكة، ولقطات الشاشة، وتوليد PDF."
 description_zh: >-
   使用 Puppeteer 控制无头 Chrome 完成浏览器自动化，抓取由 JavaScript 渲染的动态页面，自动填表登录、截图、生成 PDF，并支持分页爬取和网络请求拦截。
 examples_zh:
   - "用 Puppeteer 抓取这个 React 商品页的价格，页面数据是 JS 异步加载的"
   - "帮我写个 Puppeteer 脚本自动登录并填写这张表单，再截图保存结果"
-examples_ar:
-  - "استخدم Puppeteer لهذه المهمة"
-  - "ساعدني في تطبيق Puppeteer على مشروعي الحالي"
 ---
 
 # Puppeteer

@@ -1,23 +1,17 @@
 ---
 name: wiki-researcher
-name_ar: "باحث الويكي"
 name_zh: "代码库深度调研"
-description_ar: "يجري بحثًا معمقًا تكراريًا متعدد الأدوار حول مواضيع محددة داخل قاعدة شيفرة، دون تهاون مع التحليل السطحي. يُستخدم عندما يريد المستخدم تحقيقًا معمقًا، أو يحتاج فهم كيفية عمل شيء عبر ملفات متعددة، أو يطلب تحليلًا شاملًا لنظام أو نمط محدد."
 description: Conducts multi-turn iterative deep research on specific topics within a codebase with zero tolerance for shallow analysis. Use when the user wants an in-depth investigation, needs to understand how something works across multiple files, or asks for comprehensive analysis of a specific system or pattern.
 description_zh: "对代码库内特定主题做多轮迭代深度调研，拒绝浅层分析：追踪真实代码路径、每个论断都有证据。想搞清某个机制跨多个文件的运作时使用。"
 category: education
 category_name: "Education & Research"
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 examples:
   - "Deep-dive how auth flows through the code"
   - "Trace this pattern across the codebase"
 examples_zh:
   - "深挖一下认证在代码里是怎么流转的"
   - "跨模块追踪一下这个模式的实现"
-examples_ar:
-  - "تعمّق في كيفية تدفق المصادقة عبر الشيفرة"
-  - "تتبّع هذا النمط عبر قاعدة الشيفرة"
 author: Microsoft
 version: 1.0.0
 tags:

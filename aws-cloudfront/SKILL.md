@@ -1,6 +1,5 @@
 ---
 name: aws-cloudfront
-name_ar: "Amazon CloudFront"
 description: |-
   Configure Amazon CloudFront for global content delivery. Set up distributions
   with S3 and ALB origins, define cache behaviors and TTLs, invalidate cached
@@ -11,7 +10,6 @@ license: Apache-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 tags:
   - aws
   - cloudfront
@@ -22,15 +20,11 @@ examples:
   - Use aws cloudfront for this task
   - Help me apply aws cloudfront to my current project
 name_zh: "Amazon CloudFront 内容分发"
-description_ar: "يهيّئ Amazon CloudFront لتوصيل المحتوى عالميًا. ينشئ التوزيعات مع أصول S3 وALB، ويحدد سلوكيات التخزين المؤقت وTTLs، ويبطل المحتوى المخزّن مؤقتًا، ويستخدم Lambda@Edge لمعالجة الطلبات/الاستجابات على الحافة."
 description_zh: >-
   配置 Amazon CloudFront 全球 CDN，设置 S3 与 ALB 源站、缓存行为与 TTL、缓存失效，并用 Lambda@Edge 在边缘处理请求和响应。
 examples_zh:
   - "把私有 S3 网站放到 CloudFront 后面，并配置 Origin Access Control"
   - "前端发版后帮我写脚本清理 CloudFront 的缓存"
-examples_ar:
-  - "استخدم Amazon CloudFront لهذه المهمة"
-  - "ساعدني في تطبيق Amazon CloudFront على مشروعي الحالي"
 ---
 
 # AWS CloudFront

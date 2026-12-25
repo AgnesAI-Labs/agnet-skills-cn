@@ -1,6 +1,5 @@
 ---
 name: "ase-artifact-evaluation"
-name_ar: "تقييم مصنوعات ASE"
 description: >-
   Use when preparing an accepted ASE (IEEE/ACM Automated Software Engineering) paper's tool and data for the Artifact Evaluation track, targeting the ACM Artifacts Available and Artifacts Reusable badges on the track's own deadline, with the badge shown on the paper's front page in both IEEE Xplore and the ACM Digital Library.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ase
   - artifact
@@ -18,14 +16,10 @@ examples:
   - Use ase artifact evaluation for this task
   - Help me apply ase artifact evaluation to my current project
 name_zh: "ASE 产物评估"
-description_ar: "يُستخدم عند تجهيز أداة وبيانات ورقة مقبولة في ASE (IEEE/ACM Automated Software Engineering) لمسار Artifact Evaluation، بهدف شارات ACM Artifacts Available وArtifacts Reusable في الموعد النهائي الخاص بالمسار، مع ظهور الشارة على الصفحة الأولى للورقة في IEEE Xplore وACM Digital Library معًا."
 description_zh: "为已录用的 ASE 论文准备产物评估：把工具和数据打包成 ACM 的 Artifacts Available 与 Artifacts Reusable 徽章，按评估轨独立截止时间提交，并让徽章显示在 IEEE Xplore 与 ACM 数字图书馆的论文首页；需存入带 DOI 的公共归档库。"
 examples_zh:
   - "我的 ASE 论文录用了，帮我准备产物评估要用的 Zenodo DOI 和可复用说明文档"
   - "ASE 的 Artifacts Available 和 Artifacts Reusable 徽章各有什么要求，怎么安排提交？"
-examples_ar:
-  - "استخدم تقييم مصنوعات ASE لهذه المهمة"
-  - "ساعدني في تطبيق تقييم مصنوعات ASE على مشروعي الحالي"
 ---
 
 # ASE Artifact Evaluation

@@ -1,6 +1,5 @@
 ---
 name: "jacs-revision"
-name_ar: "JACS: التنقيح"
 description: >-
   Use when a decision letter/referee reports arrive for a Journal of the American Chemical Society (JACS) manuscript, to plan experiments and draft the point-by-point response. Structures the revision and rebuttal — it does not fabricate data or guarantee acceptance.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jacs
   - revision
@@ -17,14 +15,10 @@ examples:
   - Use jacs revision for this task
   - Help me apply jacs revision to my current project
 name_zh: "《Journal of the American Chemical Society》审稿回复"
-description_ar: "يُستخدم عند وصول خطاب القرار/تقارير المحكمين لمخطوطة في مجلة الجمعية الأمريكية للكيمياء (JACS)، لتخطيط التجارب وصياغة الرد نقطة بنقطة. ينظم التنقيح والرد، ولا يختلق البيانات أو يضمن القبول."
 description_zh: "收到 JACS 决定信或审稿报告后，规划补充实验并起草逐条回复：把编了号的审稿意见分成需要补实验、只需文字修改和可在信中辩驳三类，判断是否申诉或改投，并组织修改稿与回复信的结构。"
 examples_zh:
   - "JACS 给了大修，帮我把审稿意见分类，看看哪些要补实验、哪些可以直接回复"
   - "收到拒稿但鼓励重投的信，帮我起草逐条回复并规划重新投稿的实验"
-examples_ar:
-  - "استخدم JACS: التنقيح لهذه المهمة"
-  - "ساعدني في تطبيق JACS: التنقيح على مشروعي الحالي"
 ---
 
 # Revision and Response to Reviewers (jacs-revision)

@@ -1,6 +1,5 @@
 ---
 name: report
-name_ar: "تقرير Playwright"
 description: >-
   Summarize Playwright results. Use whenever the user asks how tests went, for a
   test report or status.
@@ -10,22 +9,17 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - report
 examples:
   - Use report for this task
   - Help me apply report to my current project
 name_zh: "Playwright 测试报告"
-description_ar: "يلخّص نتائج Playwright. يُستخدم كلما سأل المستخدم عن سير الاختبارات أو عن تقرير اختبار أو حالته."
 description_zh: >-
   汇总 Playwright 测试结果，解析 JSON 报告统计通过、失败、跳过和 flaky 用例及耗时，并生成 Markdown 报告、按需推送到 TestRail 或做历史趋势分析。
 examples_zh:
   - "跑一下测试然后给我一份 Playwright 测试报告"
   - "对比最近几次测试报告，看看哪些用例最近开始变得不稳定"
-examples_ar:
-  - "استخدم تقرير Playwright لهذه المهمة"
-  - "ساعدني في تطبيق تقرير Playwright على مشروعي الحالي"
 ---
 
 # Smart Test Reporting

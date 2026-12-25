@@ -1,23 +1,17 @@
 ---
 name: gtm-ai-gtm
-name_ar: "تسويق منتجات الذكاء الاصطناعي"
 name_zh: "AI 产品 GTM"
-description_ar: "استراتيجية الوصول إلى السوق لمنتجات الذكاء الاصطناعي. استخدمه عند تموضع منتجات الذكاء الاصطناعي، أو التعامل مع اعتراضات «من المسؤول عند تعطلها»، أو تسعير الذكاء الاصطناعي ذي التكلفة المتغيرة، أو الاختيار بين تأطير copilot/agent/teammate، أو بيع الأدوات المستقلة للمؤسسات."
 description: "Go-to-market strategy for AI products. Use when positioning AI products, handling \"who is responsible when it breaks\" objections, pricing variable-cost AI, choosing between copilot/agent/teammate framing, or selling autonomous tools into enterprises."
 description_zh: "AI 产品的上市策略：定位、应对出问题谁负责的质疑、给变动成本的 AI 定价、copilot/agent/teammate 的框架选择，以及把自主工具卖进企业。卖 AI 产品给企业客户时使用。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 examples:
   - "How should we price our AI agent?"
   - "Position the product as agent or teammate?"
 examples_zh:
   - "我们的 AI 智能体该怎么定价？"
   - "产品该定位成 agent 还是队友？"
-examples_ar:
-  - "كيف ينبغي تسعير وكيل الذكاء الاصطناعي لدينا؟"
-  - "هل نضع المنتج كـ agent أم teammate؟"
 author: "Smit Patel (https://linkedin.com/in/smitkpatel)"
 version: 1.0.0
 tags:

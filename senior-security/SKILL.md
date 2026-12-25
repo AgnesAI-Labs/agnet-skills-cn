@@ -1,6 +1,5 @@
 ---
 name: senior-security
-name_ar: "خبير الأمان الأول"
 description: >-
   Check if a design or code is secure: STRIDE threat model, DREAD risk scores,
   leaked secret scan. Use whenever the user asks what could be attacked, how
@@ -11,7 +10,6 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - senior
   - security
@@ -19,15 +17,11 @@ examples:
   - Use senior security for this task
   - Help me apply senior security to my current project
 name_zh: "STRIDE 威胁建模"
-description_ar: "التحقق مما إذا كان تصميم أو كود آمنًا: نموذج تهديد STRIDE، ودرجات مخاطر DREAD، وفحص الأسرار المسربة. يُستخدم كلما سأل المستخدم عما يمكن مهاجمته أو مدى خطورة ميزة أو العثور على مفاتيح مكشوفة."
 description_zh: >-
   用 STRIDE 威胁模型和 DREAD 风险评分评估设计或代码的安全风险，并快速扫描泄露的密钥，适用于新功能上线前的攻击面分析和风险优先级排序。
 examples_zh:
   - "帮我给这个新的支付架构做一次 STRIDE 威胁建模并给出缓解措施"
   - "扫描一下仓库里有没有泄露的 API 密钥和凭据"
-examples_ar:
-  - "استخدم خبير الأمان الأول لهذه المهمة"
-  - "ساعدني في تطبيق خبير الأمان الأول على مشروعي الحالي"
 ---
 
 # Senior Security Engineer — Threat Modeling + Security Router

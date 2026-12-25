@@ -1,6 +1,5 @@
 ---
 name: "psychbull-workflow"
-name_ar: "سير عمل Psychological Bulletin"
 description: >-
   Use as the entry point for any Psychological Bulletin manuscript. Routes to the right psychbull sub-skill based on where you are in the research-synthesis lifecycle and which synthesis type (meta-analysis, systematic review, meta-review/meta-synthesis, qualitative review) fits. Psychological Bulletin publishes syntheses, not original studies — it dispatches; it does not draft content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - psychbull
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use psychbull workflow for this task
   - Help me apply psychbull workflow to my current project
 name_zh: "《Psychological Bulletin》项目流程"
-description_ar: "يُستخدم كنقطة دخول لأي مخطوطة Psychological Bulletin. يوجّه إلى مهارة psychbull الفرعية المناسبة حسب موقعك في دورة حياة توليف الأبحاث ونوع التوليف المناسب (تحليل بعدي، مراجعة منهجية، مراجعة بعدية/توليف بعدي، مراجعة نوعية). تنشر Psychological Bulletin التوليفات لا الدراسات الأصلية — يوزّع المهام؛ ولا يصوغ المحتوى."
 description_zh: "《Psychological Bulletin》稿件的入口路由器：根据你处于研究综合生命周期的哪个阶段，以及适合的综合类型（元分析、系统综述、元综述或质性综述），分配到相应的 psychbull 子技能。该刊只发综合类文章，路由本身不起草内容。"
 examples_zh:
   - "刚开始做一篇 Psychological Bulletin 的元分析，不知道该从哪一步开始"
   - "我的《心理学公报》综述写到一半卡住了，帮我判断下一步该用哪个技能"
-examples_ar:
-  - "استخدم سير عمل Psychological Bulletin لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل Psychological Bulletin على مشروعي الحالي"
 ---
 
 # Psychological Bulletin Workflow Router (psychbull-workflow)

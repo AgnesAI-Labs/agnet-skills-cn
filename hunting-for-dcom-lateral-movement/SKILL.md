@@ -1,6 +1,5 @@
 ---
 name: "hunting-for-dcom-lateral-movement"
-name_ar: "صيد الحركة الجانبية عبر DCOM"
 description: >-
   'Hunt for DCOM-based lateral movement (MITRE ATT&CK T1021.003) by detecting abuse of MMC20.Application, ShellBrowserWindow, and ShellWindows COM objects via Sysmon Event ID 1/3 correlation, WMI event analysis, and RPC endpoint mapper traffic on port 135. Use when investigating suspicious mmc.exe/dllhost.exe child processes, building T1021.003 detections, or auditing DCOM exposure during purple-team exercises. '
 author: "mukul975"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - dcom
   - lateral
@@ -18,14 +16,10 @@ examples:
   - Use hunting for dcom lateral movement for this task
   - Help me apply hunting for dcom lateral movement to my current project
 name_zh: "DCOM 横向移动狩猎"
-description_ar: "اصطد الحركة الجانبية القائمة على DCOM (MITRE ATT&CK T1021.003) باكتشاف إساءة استخدام كائنات COM مثل MMC20.Application وShellBrowserWindow وShellWindows عبر ربط أحداث Sysmon 1/3 وتحليل أحداث WMI وحركة مخطط نقاط نهاية RPC على المنفذ 135. استخدمه عند التحقيق في عمليات mmc.exe/dllhost.exe الفرعية المشبوهة، أو بناء كشوفات T1021.003، أو تدقيق تعرض DCOM أثناء تمارين الفريق البنفسجي."
 description_zh: "通过 Sysmon 事件 ID 1/3 关联、WMI 事件分析和 135 端口 RPC 端点映射流量，检测利用 MMC20.Application、ShellBrowserWindow、ShellWindows COM 对象实施 DCOM 横向移动（MITRE T1021.003），适用于排查可疑的 mmc.exe、dllhost.exe 子进程。"
 examples_zh:
   - "检查 Sysmon 日志里 mmc.exe 和 dllhost.exe 有没有拉起可疑子进程，判断是否被用于 DCOM 横向移动"
   - "审计域内主机的 DCOM 暴露面，重点看 MMC20.Application 和 ShellWindows 的调用痕迹"
-examples_ar:
-  - "استخدم صيد الحركة الجانبية عبر DCOM لهذه المهمة"
-  - "ساعدني في تطبيق صيد الحركة الجانبية عبر DCOM على مشروعي الحالي"
 ---
 
 # Hunting for DCOM Lateral Movement

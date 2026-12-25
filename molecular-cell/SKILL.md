@@ -1,6 +1,5 @@
 ---
 name: "molecular-cell"
-name_ar: "Molecular Cell"
 description: >-
   Use when targeting Molecular Cell (Mol Cell) or deciding whether a molecular-biology manuscript fits this Cell Press venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - molecular
   - cell
@@ -17,14 +15,10 @@ examples:
   - Use molecular cell for this task
   - Help me apply molecular cell to my current project
 name_zh: "《Molecular Cell》期刊匹配"
-description_ar: "استخدمه عند استهداف Molecular Cell (Mol Cell) أو تقرير ما إذا كانت مخطوطة أحياء جزيئية تناسب هذه المنصة من Cell Press. يشفّر ملاءمة المجلة، والتأطير، ومعيار المنهج والأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، وقواعد الرفض المكتبي."
 description_zh: "判断分子生物学稿件是否适合 Cell Press 的 Molecular Cell：该刊要求在分子层面把蛋白质、RNA 或复合物的作用机制和结构/生化基础讲透，阅读对象是分子生物学与生物化学共同体；技能覆盖期刊定位、框架、证据门槛、体例和桌拒风险。"
 examples_zh:
   - "我这篇讲蛋白复合物结构机制的稿子是投 Molecular Cell 还是 Cell 更合适？"
   - "帮我看这篇生化论文的机制深度和研究对象是否符合 Molecular Cell 的用稿偏好"
-examples_ar:
-  - "استخدم Molecular Cell لهذه المهمة"
-  - "ساعدني في تطبيق Molecular Cell على مشروعي الحالي"
 ---
 
 # Molecular Cell (molecular-cell)

@@ -1,6 +1,5 @@
 ---
 name: execute
-name_ar: "التنفيذ"
 description: >-
   Use for /c-level-agents:execute, or to turn an approved decision into a 90-day
   plan with weekly milestones and owners.
@@ -10,22 +9,17 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - execute
 examples:
   - Use execute for this task
   - Help me apply execute to my current project
 name_zh: "90 天执行规划"
-description_ar: "يُستخدم لأمر /c-level-agents:execute، أو لتحويل قرار معتمد إلى خطة 90 يومًا بمعالم أسبوعية ومسؤولين."
 description_zh: >-
   将已批准的决策拆解为 90 天执行计划，包含 3 到 6 条工作流、每周里程碑、负责人和检查节奏，并附风险清单。
 examples_zh:
   - "把这个已批准的决策拆成 90 天计划，列出每周里程碑和负责人"
   - "根据决定记录帮我生成执行计划，并标明 30/60/90 天的检查点"
-examples_ar:
-  - "استخدم التنفيذ لهذه المهمة"
-  - "ساعدني في تطبيق التنفيذ على مشروعي الحالي"
 ---
 
 # /c-level-agents:execute — 90-Day Execution Plan

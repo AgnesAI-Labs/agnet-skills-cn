@@ -1,6 +1,5 @@
 ---
 name: "mobicom-topic-selection"
-name_ar: "اختيار موضوع MobiCom"
 description: >-
   Use when deciding whether a project belongs at MobiCom or a sibling venue — testing whether the core contribution is a mobile/wireless-networking mechanism the SIGMOBILE flagship rewards, and routing platform, sensing, broad-networking, security, or ubicomp misfits to MobiSys, SenSys, SIGCOMM/NSDI, WiSec, or IMWUT before a cycle is committed.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - mobicom
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use mobicom topic selection for this task
   - Help me apply mobicom topic selection to my current project
 name_zh: "MobiCom 选题定位"
-description_ar: "استخدمه عند تقرير ما إذا كان مشروع ينتمي إلى MobiCom أو منصة شقيقة — اختبار ما إذا كانت المساهمة الأساسية آلية شبكات متنقلة/لاسلكية يكافئها مؤتمر SIGMOBILE الرائد، وتوجيه المنصات والاستشعار والشبكات الواسعة والأمان والحوسبة الشاملة غير المتناسبة إلى MobiSys أو SenSys أو SIGCOMM/NSDI أو WiSec أو IMWUT قبل الالتزام بدورة."
 description_zh: "判断项目是否适合投 MobiCom：核心贡献必须是 SIGMOBILE 旗舰看重的移动计算或无线网络机制（协议、PHY-MAC、路由调度、RF 感知或移动网络测量），并把平台、传感、网络、安全或普适计算方向的不合适稿件分流到 MobiSys、SenSys、SIGCOMM/NSDI、WiSec 或 IMWUT。"
 examples_zh:
   - "我这篇无线感知的论文该投 MobiCom 还是 SenSys？帮我看核心贡献属于哪个方向"
   - "帮我判断这个项目是不是真正的 wireless networking 机制，适不适合 MobiCom"
-examples_ar:
-  - "استخدم اختيار موضوع MobiCom لهذه المهمة"
-  - "ساعدني في تطبيق اختيار موضوع MobiCom على مشروعي الحالي"
 ---
 
 # MobiCom Topic Selection

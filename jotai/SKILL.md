@@ -1,6 +1,5 @@
 ---
 name: jotai
-name_ar: "إدارة الحالة باستخدام Jotai"
 description: >-
   Jotai is a small state management library for React built on atoms: pieces of
   state that components subscribe to individually, so only the components
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - react
   - state-management
@@ -23,15 +21,11 @@ examples:
   - Use jotai for this task
   - Help me apply jotai to my current project
 name_zh: "Jotai 状态管理"
-description_ar: "Jotai مكتبة صغيرة لإدارة الحالة في React مبنية على الذرّات (atoms): قطع حالة يشترك كل مكوّن فيها على حدة، فلا يُعاد رسم إلا المكوّنات التي تقرأ ذرة تغيّرت. استخدمها عند طلب إضافة Jotai، أو استبدال تمرير الخصائص عبر useState أو Context، أو بناء حالة مشتقة أو غير متزامنة بالذرّات، أو حفظ تفضيل عبر atomWithStorage، أو الترحيل من Jotai v2 إلى v3."
 description_zh: >-
   Jotai 是 React 的原子化状态管理库，组件可只订阅自己用到的 atom 以减少重渲染，支持派生状态、异步状态、持久化存储和 v2 到 v3 升级。
 examples_zh:
   - "帮我用 Jotai 替换主题切换里的 prop drilling 并持久化选择"
   - "用 atom 实现购物车状态，让加购按钮不会因每次购物车变化而重渲染"
-examples_ar:
-  - "استخدم إدارة الحالة باستخدام Jotai لهذه المهمة"
-  - "ساعدني في تطبيق إدارة الحالة باستخدام Jotai على مشروعي الحالي"
 ---
 
 # Jotai — Atomic State Management for React

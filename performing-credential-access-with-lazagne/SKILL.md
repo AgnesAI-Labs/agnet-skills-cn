@@ -1,6 +1,5 @@
 ---
 name: "performing-credential-access-with-lazagne"
-name_ar: "الوصول لبيانات الاعتماد بـ LaZagne"
 description: >-
   Extract stored credentials from compromised endpoints using the LaZagne post-exploitation tool to recover passwords from browsers, databases, system vaults, and applications during authorized red team operations.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - credential
   - access
@@ -18,14 +16,10 @@ examples:
   - Use performing credential access with lazagne for this task
   - Help me apply performing credential access with lazagne to my current project
 name_zh: "LaZagne 凭据提取"
-description_ar: "استخرج بيانات الاعتماد المخزنة من الأجهزة الطرفية المخترقة باستخدام أداة الاستغلال اللاحق LaZagne لاستعادة كلمات المرور من المتصفحات وقواعد البيانات وخزائن النظام والتطبيقات خلال عمليات فريق أحمر مصرّح بها."
 description_zh: "在已控制的 Windows、Linux 或 macOS 主机上使用 LaZagne 后渗透工具提取浏览器、邮件客户端、数据库、系统凭据库、Wi-Fi 配置和 Git 中保存的密码，用于授权红队行动中的凭据收集。"
 examples_zh:
   - "用 LaZagne 把这台 Windows 上浏览器和 Credential Manager 里保存的密码捞出来"
   - "红队行动中，用 LaZagne 提取目标主机的数据库和邮件客户端凭据"
-examples_ar:
-  - "استخدم الوصول لبيانات الاعتماد بـ LaZagne لهذه المهمة"
-  - "ساعدني في تطبيق الوصول لبيانات الاعتماد بـ LaZagne على مشروعي الحالي"
 ---
 # Performing Credential Access with LaZagne
 

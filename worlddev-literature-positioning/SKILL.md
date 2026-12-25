@@ -1,6 +1,5 @@
 ---
 name: "worlddev-literature-positioning"
-name_ar: "تحديد موقع الأدبيات في World Development"
 description: >-
   Use when staking a World Development (WD) manuscript's contribution across the multidisciplinary development literature. Sharpens the gap and the claim; it does not invent evidence or citations.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - worlddev
   - literature
@@ -18,14 +16,10 @@ examples:
   - Use worlddev literature positioning for this task
   - Help me apply worlddev literature positioning to my current project
 name_zh: "《World Development》文献定位"
-description_ar: "يُستخدم عند تثبيت مساهمة مخطوطة في World Development (WD) عبر أدبيات التنمية متعددة التخصصات. يشحذ الفجوة والادعاء؛ ولا يختلق الأدلة أو الاستشهادات."
 description_zh: "帮《World Development》稿件在多学科发展研究文献中厘清空白与贡献，避免只引单一学科文献或以某国首个研究自居，让引言对经济学、政治学、社会学等背景的读者都成立；不编造证据或引文。"
 examples_zh:
   - "世界发展的审稿人问我们到底新增了什么，帮我重写引言的贡献和文献空白"
   - "我的论文夹在经济学和政治学之间，帮我把它在多学科发展文献中定位好"
-examples_ar:
-  - "استخدم تحديد موقع الأدبيات في World Development لهذه المهمة"
-  - "ساعدني في تطبيق تحديد موقع الأدبيات في World Development على مشروعي الحالي"
 ---
 
 # Literature Positioning (worlddev-literature-positioning)

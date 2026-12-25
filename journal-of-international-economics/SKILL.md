@@ -1,6 +1,5 @@
 ---
 name: "journal-of-international-economics"
-name_ar: "دليل التقديم إلى مجلة الاقتصاد الدولي (JIE)"
 description: >-
   Use when targeting Journal of International Economics (JIE) or deciding whether an international trade or international macro/finance manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - international
@@ -18,14 +16,10 @@ examples:
   - Use journal of international economics for this task
   - Help me apply journal of international economics to my current project
 name_zh: "《Journal of International Economics》期刊匹配"
-description_ar: "استخدم هذه المهارة عند استهداف مجلة الاقتصاد الدولي (JIE) أو عند تحديد ما إذا كانت مخطوطة في التجارة الدولية أو الاقتصاد الكلي/المالي الدولي تناسب هذه المجلة. تضمّن ملاءمة المجلة، وصياغة الإطار، ومعيار المنهج والأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، ومبادئ الرفض المكتبي."
 description_zh: "判断国际贸易或国际宏观金融稿件能否达到 Journal of International Economics（JIE）的要求：该刊同时重视贸易与开放经济宏观，看重定量贸易模型、开放宏观模型或可信实证对贸易流、汇率、资本流动等问题的推进。"
 examples_zh:
   - "这篇贸易自由化与汇率的稿子能投 Journal of International Economics 吗？"
   - "投 JIE 前判断这份开放宏观稿子更接近贸易还是国际金融分支"
-examples_ar:
-  - "استخدم دليل التقديم إلى مجلة الاقتصاد الدولي (JIE) لهذه المهمة"
-  - "ساعدني في تطبيق دليل التقديم إلى مجلة الاقتصاد الدولي (JIE) على مشروعي الحالي"
 ---
 
 # Journal of International Economics (journal-of-international-economics)

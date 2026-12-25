@@ -1,6 +1,5 @@
 ---
 name: "detecting-insider-threat-behaviors"
-name_ar: "كشف سلوكيات التهديد الداخلي"
 description: >-
   Detect insider threat behavioral indicators including unusual data access, off-hours activity, mass file downloads, privilege abuse, and resignation-correlated data theft. Use when proactively threat-hunting for malicious or negligent insider activity, or when investigating a departing or disgruntled employee for potential data theft.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - insider
   - threat
@@ -18,14 +16,10 @@ examples:
   - Use detecting insider threat behaviors for this task
   - Help me apply detecting insider threat behaviors to my current project
 name_zh: "内部威胁行为检测"
-description_ar: "اكتشف مؤشرات سلوك التهديد الداخلي، بما فيها الوصول غير المعتاد إلى البيانات، والنشاط خارج ساعات العمل، والتنزيلات الجماعية للملفات، وإساءة استخدام الامتيازات، وسرقة البيانات المرتبطة بالاستقالة. استخدمها عند صيد التهديدات استباقيًا لنشاط داخلي خبيث أو متهاون، أو عند التحقيق في موظف مغادر أو ساخط لاحتمال سرقة بيانات."
 description_zh: "为主动狩猎或调查离职、不满员工的数据窃取行为，检测异常数据访问、非工作时间活动、批量下载文件、权限滥用以及与辞职相关的数据带走等内部威胁行为指标。"
 examples_zh:
   - "调查一名即将离职的工程师是否在最近批量下载了客户资料"
   - "排查有没有账号在非工作时间访问大量无关文件"
-examples_ar:
-  - "استخدم كشف سلوكيات التهديد الداخلي لهذه المهمة"
-  - "ساعدني في تطبيق كشف سلوكيات التهديد الداخلي على مشروعي الحالي"
 ---
 
 # Detecting Insider Threat Behaviors

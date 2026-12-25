@@ -1,23 +1,17 @@
 ---
 name: azure-storage
-name_ar: "خدمات تخزين Azure"
 name_zh: "Azure 存储总览"
-description_ar: "خدمات تخزين Azure بما فيها Blob Storage وFile Shares وQueue Storage وTable Storage وData Lake. تجيب عن الأسئلة حول مستويات الوصول إلى التخزين (hot وcool وcold وarchive)، ومتى يُستخدم كل مستوى، ومقارنة المستويات. توفر تخزين الكائنات ومشاركات ملفات SMB والمراسلة غير المتزامنة وذاكرة key-value من نوع NoSQL وتحليلات البيانات الضخمة. تشمل إدارة دورة الحياة. تُستخدم لـ: تخزين blob، ومشاركات الملفات، وتخزين قوائم الانتظار، وتخزين الجداول، وdata lake، ورفع الملفات، وتنزيل blobs، وحسابات التخزين، ومستويات الوصول، ومستويات التخزين، وhot/cool/cold/archive، ومقارنة مستويات التخزين، ومتى تُستخدم مستويات التخزين، وإدارة دورة الحياة، ومفاهيم Azure Storage. لا تُستخدم لـ: قواعد بيانات SQL، وCosmos DB (استخدم azure-prepare)، والمراسلة عبر Event Hubs أو Service Bus (استخدم azure-messaging)."
 description: "Azure Storage Services including Blob Storage, File Shares, Queue Storage, Table Storage, and Data Lake. Answers questions about storage access tiers (hot, cool, cold, archive), when to use each tier, and tier comparison. Provides object storage, SMB file shares, async messaging, NoSQL key-value, and big data analytics. Includes lifecycle management. USE FOR: blob storage, file shares, queue storage, table storage, data lake, upload files, download blobs, storage accounts, access tiers, storage tiers, hot cool cold archive, storage tier comparison, when to use storage tiers, lifecycle management, Azure Storage concepts. DO NOT USE FOR: SQL databases, Cosmos DB (use azure-prepare), messaging with Event Hubs or Service Bus (use azure-messaging)."
 description_zh: "Azure 存储服务总览：Blob、文件共享、队列、表存储与 Data Lake，讲解热/冷/寒/归档访问层的选择与对比，并提供生命周期管理方案。做存储选型或概念咨询时使用；SQL 数据库和 Cosmos DB 不在此列。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 examples:
   - "Which storage tier fits our archive data?"
   - "Compare hot, cool, cold, and archive tiers"
 examples_zh:
   - "我们的归档数据该用哪个存储层？"
   - "对比一下热、冷、寒、归档四个层"
-examples_ar:
-  - "أي مستوى تخزين يناسب بيانات الأرشيف لدينا؟"
-  - "قارن بين مستويات hot وcool وcold وarchive"
 author: Microsoft
 version: 1.2.2
 tags:

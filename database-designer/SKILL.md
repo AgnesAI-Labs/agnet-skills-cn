@@ -1,6 +1,5 @@
 ---
 name: database-designer
-name_ar: "مصمم قواعد البيانات"
 description: >-
   Design a database schema: tables, relationships, indexes, normalization, SQL
   vs NoSQL, migration plans. Use whenever the user asks how to structure their
@@ -11,7 +10,6 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - database
   - designer
@@ -19,15 +17,11 @@ examples:
   - Use database designer for this task
   - Help me apply database designer to my current project
 name_zh: "数据库架构设计"
-description_ar: "صمّم مخطط قاعدة بيانات: الجداول والعلاقات والفهارس والتطبيع وSQL مقابل NoSQL وخطط الترحيل. استخدمه كلما سأل المستخدم كيف يهيكل بياناته، أو أي قاعدة بيانات يختار، أو قبل كتابة DDL."
 description_zh: >-
   设计数据库 schema，包括表、关系、索引、范式与反范式、SQL 与 NoSQL 选型以及迁移计划，使用工具分析现有 schema、按真实查询优化索引并生成迁移，适合在写 DDL 之前做架构决策。
 examples_zh:
   - "帮我设计一个多租户 SaaS 的数据库表结构和索引"
   - "分析现有的 schema，根据这些查询语句优化索引并生成迁移"
-examples_ar:
-  - "استخدم مصمم قواعد البيانات لهذه المهمة"
-  - "ساعدني في تطبيق مصمم قواعد البيانات على مشروعي الحالي"
 ---
 
 # Database Designer - POWERFUL Tier Skill

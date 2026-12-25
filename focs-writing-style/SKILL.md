@@ -1,6 +1,5 @@
 ---
 name: "focs-writing-style"
-name_ar: "أسلوب كتابة أوراق FOCS"
 description: >-
   Use when drafting or revising a FOCS (IEEE Symposium on Foundations of Computer Science) paper — making the first ten pages carry the whole case to a broad theory committee, pairing informal and formal theorem statements, keeping single-column 11-point prose readable, and writing double-blind-safe self-references.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - focs
   - style
@@ -17,14 +15,10 @@ examples:
   - Use focs writing style for this task
   - Help me apply focs writing style to my current project
 name_zh: "FOCS 写作风格"
-description_ar: "استخدمه عند صياغة أو مراجعة ورقة FOCS (ندوة IEEE لأساسيات علوم الحاسوب) — جعل الصفحات العشر الأولى تحمل القضية كاملة إلى لجنة نظرية عريضة، والجمع بين بيانات المبرهنات غير الرسمية والرسمية، والحفاظ على قابلية قراءة النص بعمود واحد و11 نقطة، وكتابة إشارات ذاتية آمنة تحت التعمية المزدوجة."
 description_zh: "打磨 FOCS 论文的正文表达，让摘要、参考文献和前十页就能向跨领域的理论委员会讲清全部论证，配合非正式与正式定理陈述、单栏 11 磅排版的可读性和双盲安全的自我引用。"
 examples_zh:
   - "帮我把 FOCS 论文的前十页重写成能让非本方向委员看懂贡献的结构"
   - "检查 FOCS 投稿的定理陈述和自引写法是否适合双盲且易读"
-examples_ar:
-  - "استخدم أسلوب كتابة أوراق FOCS لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب كتابة أوراق FOCS على مشروعي الحالي"
 ---
 
 # FOCS Writing Style

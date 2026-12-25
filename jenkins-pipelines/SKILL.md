@@ -1,6 +1,5 @@
 ---
 name: jenkins-pipelines
-name_ar: "خطوط أنابيب Jenkins"
 description: >-
   Jenkins is an open-source automation server that runs CI/CD pipelines defined
   as code in a Jenkinsfile. Use when the user wants to write or fix a
@@ -17,7 +16,6 @@ license: Apache-2.0
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 tags:
   - jenkins
   - ci-cd
@@ -27,15 +25,11 @@ examples:
   - Use jenkins pipelines for this task
   - Help me apply jenkins pipelines to my current project
 name_zh: "Jenkins 流水线"
-description_ar: "Jenkins خادم أتمتة مفتوح المصدر يشغّل خطوط أنابيب CI/CD المعرّفة ككود في ملف Jenkinsfile. استخدمها عندما يريد المستخدم كتابة أو إصلاح Jenkinsfile (تعريفي أو نصي)، أو إعداد خطوط أنابيب متعددة الفروع، أو تشغيل المراحل على وكلاء Docker أو Kubernetes، أو إنشاء مكتبات مشتركة، أو ربط الضمانات والأسرار، أو تشغيل المراحل بالتوازي، أو إخضاع النشر لموافقة، أو التحقق من Jenkinsfile عبر المدقق، أو استكشاف أخطاء البناء. الكلمات المفتاحية: jenkins، jenkinsfile، jenkins pipeline، jenkins agent، jenkins shared library، jenkins docker، jenkins kubernetes، multibranch pipeline، jenkins credentials، jenkins groovy."
 description_zh: >-
   编写和管理 Jenkins 声明式与脚本式流水线，涵盖 Jenkinsfile、多分支流水线、共享库、Docker 和 Kubernetes 代理、凭据管理及并行执行。
 examples_zh:
   - "帮我写一个多分支 Jenkinsfile，只构建 monorepo 里改动的服务"
   - "用 Jenkins 共享库封装部署步骤并加入人工审批"
-examples_ar:
-  - "استخدم خطوط أنابيب Jenkins لهذه المهمة"
-  - "ساعدني في تطبيق خطوط أنابيب Jenkins على مشروعي الحالي"
 ---
 
 # Jenkins Pipelines

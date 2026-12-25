@@ -1,6 +1,5 @@
 ---
 name: code-documenter
-name_ar: "موثّق الكود"
 description: >-
   Generate comprehensive documentation for undocumented or poorly documented
   codebases. Use when a user asks to document code, add JSDoc/docstrings, create
@@ -12,7 +11,6 @@ license: Apache-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 tags:
   - documentation
   - jsdoc
@@ -23,15 +21,11 @@ examples:
   - Use code documenter for this task
   - Help me apply code documenter to my current project
 name_zh: "代码文档生成"
-description_ar: "توليد وثائق شاملة لقواعد الكود غير الموثقة أو قليلة التوثيق. تُستخدم عندما يطلب المستخدم توثيق الكود، أو إضافة JSDoc/docstrings، أو إنشاء ملفات README، أو توليد وثائق المعمارية، أو شرح ما تفعله قاعدة الكود، أو إنتاج أدلة تأهيل، أو توثيق واجهات API الداخلية. يعمل مع أي لغة."
 description_zh: >-
   为缺少文档的代码库生成准确、结合上下文的文档，包括行内注释、JSDoc 或 docstring、模块说明、README、架构文档、内部 API 文档和新人上手指南，支持任意语言。
 examples_zh:
   - "给这个 Python 模块补全函数 docstring 和用法示例"
   - "根据这个仓库的代码生成一份架构总览和新人上手指南"
-examples_ar:
-  - "استخدم موثّق الكود لهذه المهمة"
-  - "ساعدني في تطبيق موثّق الكود على مشروعي الحالي"
 ---
 
 # Code Documenter

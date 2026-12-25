@@ -1,6 +1,5 @@
 ---
 name: solidity
-name_ar: "Solidity"
 description: >-
   Solidity is the programming language for smart contracts on Ethereum and other
   EVM chains. This skill covers contracts, ERC-20 tokens, Hardhat and Foundry.
@@ -12,7 +11,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - solidity
   - smart-contracts
@@ -23,15 +21,11 @@ examples:
   - Use solidity for this task
   - Help me apply solidity to my current project
 name_zh: "Solidity 智能合约"
-description_ar: "Solidity لغة برمجة العقود الذكية على Ethereum وسلاسل EVM الأخرى. تغطي هذه المهارة العقود ورموز ERC-20 وHardhat وFoundry. استخدمها عندما يطلب المستخدم إنشاء عقد ذكي، أو بناء رمز ERC-20، أو النشر إلى Ethereum، أو كتابة عقود NFT، أو تطوير بروتوكولات DeFi."
 description_zh: >-
   Solidity 是以太坊和 EVM 兼容链的智能合约语言，涵盖合约结构、ERC-20 和 ERC-721 代币、安全模式，以及用 Hardhat 3 或 Foundry 构建、测试和部署。
 examples_zh:
   - "写一个 ERC-20 代币合约并用 Hardhat 3 部署到 Sepolia"
   - "用 Foundry 给这个 NFT 合约写测试并编译"
-examples_ar:
-  - "استخدم Solidity لهذه المهمة"
-  - "ساعدني في تطبيق Solidity على مشروعي الحالي"
 ---
 
 # Solidity

@@ -1,6 +1,5 @@
 ---
 name: mesh-generation
-name_ar: "توليد الشبكات"
 description: >-
   Plan and evaluate mesh generation for numerical simulations — estimate grid
   resolution from physics scales (interface width, boundary layers,
@@ -17,7 +16,6 @@ license: Apache-2.0
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - mesh
   - generation
@@ -25,15 +23,11 @@ examples:
   - Use mesh generation for this task
   - Help me apply mesh generation to my current project
 name_zh: "网格生成规划"
-description_ar: "خطّط وقيّم توليد الشبكات للمحاكاة العددية — قدّر دقة الشبكة من مقاييس الفيزياء (عرض الواجهة، طبقات الحدود، الأطوال الموجية)، وافحص نسب الأبعاد والانحراف مقابل حدود الجودة، واختر بين الاستراتيجيات المهيكلة وغير المهيكلة والمتوسطة التكيفية، واحسب أبعاد الشبكة لمجالات 1D/2D/3D. استخدمه عند إعداد شبكة جديدة، أو تشخيص ضعف تقارب الحل بسبب جودة الشبكة، أو تحديد عدد النقاط عبر واجهة مجال الطور أو طبقة الحدود، أو تحضير دراسة تقارب الشبكة، حتى لو سأل المستخدم فقط «ما الدقة التي أحتاجها» أو «لماذا يفشل الحل لدي»."
 description_zh: >-
   为数值模拟规划和评估网格生成，根据物理尺度估算分辨率、检查长宽比和偏斜度、选择结构化或非结构化网格及自适应加密策略。
 examples_zh:
   - "相场模拟的界面宽度是 0.01，帮我估算需要多细的网格"
   - "求解器收敛很差，帮我检查是不是网格质量或分辨率的问题"
-examples_ar:
-  - "استخدم توليد الشبكات لهذه المهمة"
-  - "ساعدني في تطبيق توليد الشبكات على مشروعي الحالي"
 ---
 
 # Mesh Generation

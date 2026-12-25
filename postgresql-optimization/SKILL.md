@@ -1,23 +1,17 @@
 ---
 name: postgresql-optimization
-name_ar: "تحسين PostgreSQL"
 name_zh: "PostgreSQL 进阶开发"
-description_ar: "مساعد تطوير خاص بـ PostgreSQL يركز على الميزات الفريدة في PostgreSQL وأنواع البيانات المتقدمة وقدراته الحصرية. يغطي عمليات JSONB وأنواع المصفوفات والأنواع المخصصة وأنواع النطاق/الهندسة والبحث النصي الكامل ودوال النوافذ ونظام إضافات PostgreSQL."
 description: PostgreSQL-specific development assistant focusing on unique PostgreSQL features, advanced data types, and PostgreSQL-exclusive capabilities. Covers JSONB operations, array types, custom types, range/geometric types, full-text search, window functions, and PostgreSQL extensions ecosystem.
 description_zh: "PostgreSQL 专属开发助手：JSONB、数组、自定义类型、范围/几何类型、全文检索、窗口函数与扩展生态等进阶能力与优化模式。想用好 PG 独有特性时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 examples:
   - "Optimize this JSONB-heavy query"
   - "Use window functions instead of subqueries"
 examples_zh:
   - "优化这条重度使用 JSONB 的查询"
   - "把子查询改成窗口函数"
-examples_ar:
-  - "حسّن هذا الاستعلام المثقَل بـ JSONB"
-  - "استخدم دوال النوافذ بدل الاستعلامات الفرعية"
 author: GitHub
 version: 1.0.0
 tags:

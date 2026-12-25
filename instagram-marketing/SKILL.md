@@ -1,6 +1,5 @@
 ---
 name: instagram-marketing
-name_ar: "تسويق إنستغرام"
 description: >-
   Create, optimize, and automate Instagram content including Reels, Stories,
   carousels, and feed posts. Use when someone asks to "grow on Instagram",
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - instagram
   - social-media
@@ -25,15 +23,11 @@ examples:
   - Use instagram marketing for this task
   - Help me apply instagram marketing to my current project
 name_zh: "Instagram 营销"
-description_ar: "أنشئ محتوى Instagram وحسّنه وأتمته، بما في ذلك Reels وStories والمنشورات المتعددة (carousels) ومنشورات التغذية. استخدمه عندما يطلب شخص «النمو على Instagram» أو «إنشاء Reels لإنستغرام» أو «استراتيجية محتوى إنستغرام» أو «تكامل Instagram API» أو «أتمتة النشر على إنستغرام» أو «تحليلات إنستغرام» أو «تسويق إنستغرام». يغطي استراتيجية Reels أولًا وحدود صيغ المحتوى وInstagram Graph API (النشر والرؤى) وتكتيكات النمو."
 description_zh: >-
   规划、优化并自动化 Instagram 内容，包括 Reels、快拍、轮播图和图文帖子，覆盖内容策略、格式限制、Instagram Graph API 发布与数据洞察以及增长方法。
 examples_zh:
   - "给一个健身教练账号制定一份以 Reels 为主的 Instagram 内容计划"
   - "帮我把这组轮播图通过 Instagram Graph API 发布出去并查询互动数据"
-examples_ar:
-  - "استخدم تسويق إنستغرام لهذه المهمة"
-  - "ساعدني في تطبيق تسويق إنستغرام على مشروعي الحالي"
 ---
 
 # Instagram Marketing

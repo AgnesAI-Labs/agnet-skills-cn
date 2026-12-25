@@ -1,6 +1,5 @@
 ---
 name: epic-design
-name_ar: "تصميم Epic"
 description: >-
   Use for any landing page, hero section or scroll-driven web design that should
   feel cinematic (parallax, scrollytelling, overlapping sections, text reveals,
@@ -12,7 +11,6 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - epic
   - design
@@ -20,15 +18,11 @@ examples:
   - Use epic design for this task
   - Help me apply epic design to my current project
 name_zh: "电影级网页动效设计"
-description_ar: "استخدمها لأي صفحة هبوط أو قسم رئيسي أو تصميم ويب مدفوع بالتمرير يجب أن يبدو سينمائيًا (parallax، وscrollytelling، وأقسام متراكبة، وكشف النصوص، ورسوم متحركة بأسلوب Apple)، قبل البرمجة. تفحص الأصول بـ inspect-assets.py، ثم تبني بأكثر من 45 تقنية 2.5D دون WebGL."
 description_zh: >-
   为落地页、首屏和滚动驱动网页设计电影感视觉，使用视差、滚动叙事、层叠分区和文字显现等 2.5D 技巧，纯 CSS 与 JS 实现，无需 WebGL。
 examples_zh:
   - "帮我给这个产品落地页做电影级的滚动动效，包含视差和文字渐显"
   - "用现有图片素材做一个类似 Apple 产品页的沉浸式首屏"
-examples_ar:
-  - "استخدم تصميم Epic لهذه المهمة"
-  - "ساعدني في تطبيق تصميم Epic على مشروعي الحالي"
 ---
 
 # Epic Design Skill

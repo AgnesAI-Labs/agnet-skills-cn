@@ -1,23 +1,17 @@
 ---
 name: mcp-create-adaptive-cards
-name_ar: "إنشاء بطاقات تكيفية لـ MCP"
 name_zh: "MCP 自适应卡片"
-description_ar: "مهارة محوّلة من mcp-create-adaptive-cards.prompt.md"
 description: Skill converted from mcp-create-adaptive-cards.prompt.md
 description_zh: "给基于 MCP 的 API 插件添加 Adaptive Card 响应模板，让 M365 Copilot 中的数据以可视化卡片呈现。要给 MCP 工具输出配卡片时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Add an Adaptive Card to this MCP tool"
   - "Visualize the API response as a card"
 examples_zh:
   - "给这个 MCP 工具加一张自适应卡片"
   - "把 API 返回做成卡片展示"
-examples_ar:
-  - "أضف بطاقة تكيفية إلى أداة MCP هذه"
-  - "اعرض استجابة API كبطاقة"
 author: GitHub
 version: 1.0.0
 tags:

@@ -1,6 +1,5 @@
 ---
 name: syllabus
-name_ar: "المنهج الدراسي"
 description: >-
   Use when the user shares a course syllabus or outline and wants supplementary
   readings. Groups topics with topic_grouper.py, finds recent peer-reviewed
@@ -11,22 +10,17 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - syllabus
 examples:
   - Use syllabus for this task
   - Help me apply syllabus to my current project
 name_zh: "课程大纲文献拓展"
-description_ar: "استخدمه عندما يشارك المستخدم منهج دورة أو مخططًا ويريد قراءات تكميلية. يجمع المواضيع عبر topic_grouper.py، ويجد أوراقًا حديثة محكّمة، ويكتب ملف .docx بملخصات وأسئلة نقاش."
 description_zh: >-
   根据用户提供的课程大纲，用脚本对主题分组，检索近期同行评审论文，并生成包含摘要与讨论问题的 .docx 补充阅读清单。
 examples_zh:
   - "这是我这学期机器学习课程的大纲，帮我补充近期的推荐阅读论文"
   - "按课程章节生成一份带摘要和讨论题的补充文献 docx"
-examples_ar:
-  - "استخدم المنهج الدراسي لهذه المهمة"
-  - "ساعدني في تطبيق المنهج الدراسي على مشروعي الحالي"
 ---
 
 # Syllabus — Course Supplementary Reading List

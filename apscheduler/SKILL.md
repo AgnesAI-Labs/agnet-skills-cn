@@ -1,6 +1,5 @@
 ---
 name: apscheduler
-name_ar: "APScheduler"
 description: >-
   APScheduler is a Python library that runs functions on a schedule inside your
   own process, using cron expressions, fixed intervals or one-off dates, and can
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - apscheduler
   - python
@@ -25,15 +23,11 @@ examples:
   - Use apscheduler for this task
   - Help me apply apscheduler to my current project
 name_zh: "APScheduler 定时任务"
-description_ar: "APScheduler مكتبة Python تشغّل الدوال وفق جدول داخل عمليتك الخاصة، باستخدام تعبيرات cron أو فواصل زمنية ثابتة أو تواريخ لمرة واحدة، ويمكنها الاحتفاظ بمهامها في قاعدة بيانات لتبقى بعد إعادة التشغيل. يُستخدم عندما يريد المستخدم «تشغيل دالة Python كل ليلة» أو «استبدال سكربتات crontab» أو «جدولة مهام خلفية في Flask أو FastAPI» أو «حفظ المهام المجدولة في SQLite» أو «منع تراكم التشغيلات الفائتة». يغطي واجهة 3.x API التي يثبّتها pip حاليًا."
 description_zh: >-
   在 Python 进程内用 APScheduler 调度任务，支持 cron 表达式、固定间隔和一次性执行，可将任务持久化到数据库并在重启后恢复，适用于 Flask、FastAPI 后台任务。
 examples_zh:
   - "帮我把 crontab 里每天凌晨备份的三条任务改成 APScheduler 定时任务"
   - "在 FastAPI 里用 APScheduler 实现用户自定义提醒，并持久化到 SQLite"
-examples_ar:
-  - "استخدم APScheduler لهذه المهمة"
-  - "ساعدني في تطبيق APScheduler على مشروعي الحالي"
 ---
 
 # APScheduler — schedule Python functions in-process

@@ -1,23 +1,17 @@
 ---
 name: dotnet-upgrade
-name_ar: "ترقية .NET"
 name_zh: ".NET 升级评估"
-description_ar: "مطالبات جاهزة للاستخدام لتحليل ترقية إطار .NET الشامل وتنفيذها."
 description: Ready-to-use prompts for comprehensive .NET framework upgrade analysis and execution
 description_zh: "现成的 .NET 框架升级分析与执行提示集：项目分类（Framework/Core/Standard）、目标框架评估与升级路径。准备升级 .NET 版本时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Assess upgrading our .NET Framework projects"
   - "Classify the projects in this solution"
 examples_zh:
   - "评估一下我们的 .NET Framework 项目怎么升级"
   - "把解决方案里的项目做个分类"
-examples_ar:
-  - "قيّم ترقية مشاريع .NET Framework لدينا"
-  - "صنّف المشاريع في هذا الحل"
 author: GitHub
 version: 1.0.0
 tags:

@@ -1,6 +1,5 @@
 ---
 name: statsmodels
-name_ar: "مكتبة statsmodels"
 description: >-
   Fits and diagnoses Python statistical models including OLS, GLM, discrete and
   mixed models, ARIMA and SARIMAX. Supports coefficient inference, marginal
@@ -13,22 +12,17 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - statsmodels
 examples:
   - Use statsmodels for this task
   - Help me apply statsmodels to my current project
 name_zh: "Statsmodels 统计建模"
-description_ar: "يلائم ويشخّص النماذج الإحصائية في Python بما في ذلك OLS وGLM ونماذج التعداد والنماذج المختلطة وARIMA وSARIMAX. يدعم استدلال المعاملات والآثار الحدية ومقارنة النماذج والتنبؤ بالسلاسل الزمنية مع فحوصات تصميم وعدم يقين صريحة. يُستخدم للاقتصاد القياسي والنمذجة الإحصائية؛ لاختيار الاختبار الموجّه مع إبلاغ APA انظر statistical-analysis."
 description_zh: >-
   使用 Python 的 statsmodels 拟合和诊断统计模型，包括 OLS、GLM、离散与混合模型、ARIMA 和 SARIMAX，支持系数推断、边际效应、模型比较和时间序列预测，适用于计量经济学与统计建模。
 examples_zh:
   - "用 statsmodels 对这份销售数据做 OLS 回归并输出系数和诊断结果"
   - "帮我用 SARIMAX 拟合月度销量数据并预测未来 6 个月"
-examples_ar:
-  - "استخدم مكتبة statsmodels لهذه المهمة"
-  - "ساعدني في تطبيق مكتبة statsmodels على مشروعي الحالي"
 ---
 
 # Statsmodels: Statistical Modeling and Econometrics

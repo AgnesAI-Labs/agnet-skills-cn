@@ -1,6 +1,5 @@
 ---
 name: "ahr-writing-style"
-name_ar: "أسلوب الكتابة AHR"
 description: >-
   Use when drafting or polishing the prose of an American Historical Review (AHR) manuscript so it reads with clarity and authority for historians across all fields. The AHR rewards lucid, narrative-aware scholarly prose, not jargon. Tightens voice and readability; it does not invent content or argument.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ahr
   - style
@@ -17,14 +15,10 @@ examples:
   - Use ahr writing style for this task
   - Help me apply ahr writing style to my current project
 name_zh: "《The American Historical Review》写作规范"
-description_ar: "يُستخدم عند صياغة أو صقل نثر مخطوطة American Historical Review (AHR) بحيث تُقرأ بوضوح وسلطة للمؤرخين في جميع المجالات. تكافئ AHR النثر العلمي الواضح والواعي بالسرد، لا المصطلحات الغريبة. يشدّ الصوت وقابلية القراءة؛ ولا يختلق المحتوى أو الحجة."
 description_zh: "打磨《The American Historical Review》（AHR）稿件的散文风格：用清晰、有权威感且带叙事意识的学术文字面向各领域历史学者，少用行话，让引文与证据自然融入论证，不编造内容或论点。"
 examples_zh:
   - "帮我把这段满是术语的 AHR 稿子改写得清晰好读"
   - "怎么把档案引文自然地嵌进叙述而不打断论证节奏？"
-examples_ar:
-  - "استخدم أسلوب الكتابة AHR لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب الكتابة AHR على مشروعي الحالي"
 ---
 
 # Writing Style (ahr-writing-style)

@@ -1,6 +1,5 @@
 ---
 name: "mgsci-writing-style"
-name_ar: "أسلوب الكتابة في Management Science"
 description: >-
   Use when polishing the prose of a Management Science (INFORMS) manuscript — front-loading the result, keeping notation lean, writing for a cross-department reader, and conforming to author-year citation house style and the journal's preference for short, focused papers. It polishes prose and style; it does not frame the contribution (mgsci-contribution-framing) or build exhibits (mgsci-tables-figures).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - mgsci
   - style
@@ -17,14 +15,10 @@ examples:
   - Use mgsci writing style for this task
   - Help me apply mgsci writing style to my current project
 name_zh: "《Management Science》写作风格"
-description_ar: "استخدمه عند تلميع نثر مخطوطة Management Science (INFORMS) — تقديم النتيجة في المقدمة، وإبقاء الترميز مختصرًا، والكتابة لقارئ عابر للأقسام، والتوافق مع أسلوب الاستشهاد مؤلف-سنة وأفضلية المجلة للأوراق القصيرة والمركّزة. يلمّع النثر والأسلوب؛ ولا يؤطّر المساهمة (mgsci-contribution-framing) ولا يبني المعروضات (mgsci-tables-figures)."
 description_zh: "打磨 Management Science 稿件行文，要求结论前置、符号精简、面向跨学系读者，遵循作者-年份引用体例并呼应期刊偏好短小聚焦论文的风格；只润色语言，不框定贡献或做图。"
 examples_zh:
   - "我的 Management Science 论文符号太密、结论埋在第三页，帮我改"
   - "帮我按 Management Science 的短小聚焦偏好压缩这篇论文"
-examples_ar:
-  - "استخدم أسلوب الكتابة في Management Science لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب الكتابة في Management Science على مشروعي الحالي"
 ---
 
 # Writing Style (mgsci-writing-style)

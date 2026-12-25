@@ -1,6 +1,5 @@
 ---
 name: "telnyx-voice-media-ruby"
-name_ar: "وسائط الصوت — Ruby SDK"
 description: >-
   Play audio files, use text-to-speech, and record calls. Use when building IVR systems, playing announcements, or recording conversations. This skill provides Ruby SDK examples.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - voice
@@ -19,14 +17,10 @@ examples:
   - Use telnyx voice media ruby for this task
   - Help me apply telnyx voice media ruby to my current project
 name_zh: "Telnyx 语音媒体播放（Ruby）"
-description_ar: "شغّل ملفات صوتية، واستخدم تحويل النص إلى كلام، وسجّل المكالمات. استخدمه عند بناء أنظمة IVR أو تشغيل إعلانات أو تسجيل المحادثات. توفّر هذه المهارة أمثلة Ruby SDK."
 description_zh: "Ruby 调用 Telnyx 语音媒体 API 播放音频文件、生成语音播报并录制通话，可用于交互式语音应答与通话录音系统。"
 examples_zh:
   - "Ruby 里怎么给通话播放音频文件"
   - "用 Ruby SDK 录制通话并做语音播报"
-examples_ar:
-  - "استخدم وسائط الصوت — Ruby SDK لهذه المهمة"
-  - "ساعدني في تطبيق وسائط الصوت — Ruby SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

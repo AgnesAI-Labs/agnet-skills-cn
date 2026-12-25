@@ -1,6 +1,5 @@
 ---
 name: "icra-reproducibility"
-name_ar: "قابلية استنساخ ICRA"
 description: >-
   Use when hardening an ICRA paper's reproducibility — specifying robot platform, firmware, ROS and driver versions, control rates, and sensor calibration; logging rosbags and seeds; separating what others can rerun (code, sim) from what they can only audit (your hardware trials); and writing honest availability statements.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - icra
   - reproducibility
@@ -17,14 +15,10 @@ examples:
   - Use icra reproducibility for this task
   - Help me apply icra reproducibility to my current project
 name_zh: "ICRA 可复现性"
-description_ar: "استخدمه عند تقوية قابلية استنساخ ورقة ICRA — تحديد منصة الروبوت والبرنامج الثابت وإصدارات ROS والمشغلات ومعدلات التحكم ومعايرة المستشعرات؛ وتسجيل rosbags والبذور؛ وفصل ما يمكن للآخرين إعادة تشغيله (الكود والمحاكاة) عما يمكنهم تدقيقه فقط (تجارب عتادك)؛ وكتابة بيانات توفر صادقة."
 description_zh: "强化 ICRA 论文的可复现性：写明机器人平台、固件、ROS 与驱动版本、控制频率和传感器标定，记录 rosbag 与随机种子，区分他人可复跑的部分（代码、仿真）和只能审计的部分（你的硬件实验），并写出诚实的可用性声明。"
 examples_zh:
   - "帮我把 ICRA 论文的机器人平台、ROS 版本、控制频率和传感器标定写全"
   - "我的硬件实验别人没法复跑，ICRA 的可用性声明该怎么如实写"
-examples_ar:
-  - "استخدم قابلية استنساخ ICRA لهذه المهمة"
-  - "ساعدني في تطبيق قابلية استنساخ ICRA على مشروعي الحالي"
 ---
 
 # ICRA Reproducibility

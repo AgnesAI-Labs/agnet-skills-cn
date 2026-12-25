@@ -1,6 +1,5 @@
 ---
 name: "telnyx-account-access-curl"
-name_ar: "الوصول إلى الحساب — REST API (curl)"
 description: >-
   Configure account addresses, authentication providers, IP access controls, billing groups, and integration secrets. This skill provides REST API (curl) examples.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - account
@@ -19,14 +17,10 @@ examples:
   - Use telnyx account access curl for this task
   - Help me apply telnyx account access curl to my current project
 name_zh: "Telnyx 账户访问配置（cURL）"
-description_ar: "هيّئ عناوين الحساب، ومزوّدي المصادقة، وضوابط وصول IP، ومجموعات الفوترة، وأسرار التكامل. توفّر هذه المهارة أمثلة REST API (curl)."
 description_zh: "用 curl 调用 Telnyx REST API 配置账户访问项：地址、认证提供商、IP 访问控制白名单、账单分组和集成密钥（integration secrets）。"
 examples_zh:
   - "用 curl 给 Telnyx 账户添加一条新的 IP 访问白名单规则"
   - "用 curl 查一下我账户里配置了哪些认证提供商和账单分组"
-examples_ar:
-  - "استخدم الوصول إلى الحساب — REST API (curl) لهذه المهمة"
-  - "ساعدني في تطبيق الوصول إلى الحساب — REST API (curl) على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

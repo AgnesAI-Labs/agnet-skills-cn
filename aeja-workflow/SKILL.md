@@ -1,6 +1,5 @@
 ---
 name: "aeja-workflow"
-name_ar: "سير عمل AEJ: Applied"
 description: >-
   Use when deciding which aeja-* sub-skill to invoke next, or when sequencing manuscript work from topic selection through rebuttal for an American Economic Journal: Applied Economics (AEJ: Applied) submission. Routes — it does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - aeja
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use aeja workflow for this task
   - Help me apply aeja workflow to my current project
 name_zh: "《American Economic Journal: Applied Economics》投稿流程"
-description_ar: "يُستخدم عند تقرير أي مهارة فرعية aeja-* تستدعيها تاليًا، أو عند تسلسل عمل المخطوطة من اختيار الموضوع حتى الرد لتقديم إلى American Economic Journal: Applied Economics (AEJ: Applied). يوجّه — ولا يستبدل — المهارات المتخصصة."
 description_zh: "AEJ: Applied 投稿流程的路由器：从选题到审稿回复的各个阶段，告诉你当前该调用哪个 aeja-* 专用子技能，本身不替代这些技能。"
 examples_zh:
   - "我的 AEJ Applied 稿子刚确定选题，接下来该用哪个技能？"
   - "帮我把 AEJ Applied 从选题到 rebuttal 的流程顺一遍"
-examples_ar:
-  - "استخدم سير عمل AEJ: Applied لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل AEJ: Applied على مشروعي الحالي"
 ---
 
 # AEJ: Applied Workflow Router (aeja-workflow)

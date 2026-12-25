@@ -1,6 +1,5 @@
 ---
 name: "telnyx-numbers-config-ruby"
-name_ar: "تهيئة الأرقام — Ruby SDK"
 description: >-
   Configure phone number settings including caller ID, call forwarding, messaging enablement, and connection assignments. This skill provides Ruby SDK examples.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - numbers
@@ -19,14 +17,10 @@ examples:
   - Use telnyx numbers config ruby for this task
   - Help me apply telnyx numbers config ruby to my current project
 name_zh: "Telnyx 号码配置（Ruby）"
-description_ar: "هيّئ إعدادات أرقام الهاتف بما في ذلك معرّف المتصل، وتحويل المكالمات، وتفعيل المراسلة، وتعيينات الاتصال. توفّر هذه المهارة أمثلة Ruby SDK."
 description_zh: "Telnyx Ruby SDK 示例，修改电话号码设置：主叫号码显示（caller ID）、呼叫转移、消息功能开关以及连接（connection）的绑定与更换，说明 API Key 读取与错误处理方式。"
 examples_zh:
   - "用 Ruby SDK 把这个号码的主叫显示改成公司总机并设置呼叫转移"
   - "用 Ruby SDK，给号码开启消息功能并重新绑定到新的连接"
-examples_ar:
-  - "استخدم تهيئة الأرقام — Ruby SDK لهذه المهمة"
-  - "ساعدني في تطبيق تهيئة الأرقام — Ruby SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

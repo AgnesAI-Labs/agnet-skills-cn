@@ -1,6 +1,5 @@
 ---
 name: "telnyx-texml-go"
-name_ar: "TeXML — Go SDK"
 description: >-
   Build voice applications using TeXML markup language (TwiML-compatible). Manage applications, calls, conferences, recordings, queues, and streams. This skill provides Go SDK examples.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - texml
@@ -18,14 +16,10 @@ examples:
   - Use telnyx texml go for this task
   - Help me apply telnyx texml go to my current project
 name_zh: "Telnyx TeXML 语音应用（Go）"
-description_ar: "ابنِ تطبيقات صوتية بلغة ترميز TeXML (المتوافقة مع TwiML). أدِر التطبيقات والمكالمات والمؤتمرات والتسجيلات والطوابير والتدفقات. توفّر هذه المهارة أمثلة Go SDK."
 description_zh: "用 Go SDK 开发 TeXML 语音应用，可创建和管理语音应用、发起通话、管理会议与录音、队列及媒体流，覆盖 TeXML 文档生成与回调处理。"
 examples_zh:
   - "用 Go SDK 注册 TeXML 应用并处理来电"
   - "Go 里怎么用 TeXML 创建会议并查询录音"
-examples_ar:
-  - "استخدم TeXML — Go SDK لهذه المهمة"
-  - "ساعدني في تطبيق TeXML — Go SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

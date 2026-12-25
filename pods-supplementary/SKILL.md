@@ -1,6 +1,5 @@
 ---
 name: "pods-supplementary"
-name_ar: "ملاحق PODS"
 description: >-
   Use when deciding what belongs in an ACM PODS paper body versus its at-submission appendix, covering the acmsmall 15-page budget, the rule that PODS forbids online/external appendices so all proofs ship with the submission, the body/appendix split for a theory paper, and double-anonymous supplementary hygiene.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - pods
   - supplementary
@@ -17,14 +15,10 @@ examples:
   - Use pods supplementary for this task
   - Help me apply pods supplementary to my current project
 name_zh: "PODS 补充材料"
-description_ar: "يُستخدم عند تقرير ما ينتمي إلى متن ورقة ACM PODS مقابل ملحقها عند التقديم، ويغطي ميزانية acmsmall من 15 صفحة، وقاعدة منع PODS للملاحق الإلكترونية/الخارجية بحيث ترسل كل البراهين مع التقديم، وتقسيم المتن/الملحق لورقة نظرية، ونظافة المواد التكميلية المجهولة مزدوجاً."
 description_zh: "决定 ACM PODS 论文哪些内容放正文、哪些放进随投稿的附录：在 acmsmall 15 页正文预算下分隔正文与附录，遵守 PODS 不允许在线外部附录、所有证明随稿提交的规则，并保持双盲补充材料干净。"
 examples_zh:
   - "PODS 正文只有 15 页，帮我决定哪些证明放正文哪些放附录"
   - "PODS 禁止外部附录，我的补充材料该怎么打包进同一个 PDF？"
-examples_ar:
-  - "استخدم ملاحق PODS لهذه المهمة"
-  - "ساعدني في تطبيق ملاحق PODS على مشروعي الحالي"
 ---
 
 # PODS Supplementary

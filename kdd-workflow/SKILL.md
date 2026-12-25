@@ -1,6 +1,5 @@
 ---
 name: "kdd-workflow"
-name_ar: "سير العمل في KDD"
 description: >-
   Use when planning a KDD project calendar across the venue's two submission cycles per year, including cycle choice, abstract-then-paper deadline pairs a week apart, rebuttal capacity planning, the Resubmit-to-next-cycle loop, ADS evidence lead times, and ACM e-rights/TAPS camera-ready scheduling for SIGKDD.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - kdd
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use kdd workflow for this task
   - Help me apply kdd workflow to my current project
 name_zh: "KDD 项目流程"
-description_ar: "استخدمها عند تخطيط تقويم مشروع KDD عبر دورتي التقديم سنويًا، بما يشمل اختيار الدورة، وبحث الملخص ثم الورقة بموعدين يفصل بينهما أسبوع، وتخطيط طاقة الردود، وحلقة Resubmit إلى الدورة التالية، ومهل إعداد أدلة ADS، وجدولة النسخة النهائية للطباعة لـ ACM e-rights/TAPS في SIGKDD."
 description_zh: "规划 KDD 全年双周期投稿日历，协调周期选择、相隔一周的摘要与全文截止、反驳精力安排、Resubmit 转下一周期的衔接、ADS 证据准备提前量以及 ACM e-rights 和 TAPS 的最终版排期。"
 examples_zh:
   - "帮我排一份从现在到下一个 KDD 周期的投稿时间表"
   - "今年 KDD 第一周期来不及了，帮我规划第二周期和反驳时间"
-examples_ar:
-  - "استخدم سير العمل في KDD لهذه المهمة"
-  - "ساعدني في تطبيق سير العمل في KDD على مشروعي الحالي"
 ---
 
 # KDD Workflow

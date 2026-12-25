@@ -1,6 +1,5 @@
 ---
 name: "ppsych-proposal-and-commissioning"
-name_ar: "المقترحات والتكليف في PoPS"
 description: >-
   Use when shaping a proposal for a Perspectives on Psychological Science (PoPS) contribution — the proposal route (required for cooperative and miscellaneous pieces, optional for stand-alone), what a proposal contains, and how invited/special-issue work differs. Frames the pitch; it does not gather the literature (ppsych-literature-synthesis) or run the submission preflight (ppsych-submission).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ppsych
   - proposal
@@ -18,14 +16,10 @@ examples:
   - Use ppsych proposal and commissioning for this task
   - Help me apply ppsych proposal and commissioning to my current project
 name_zh: "《Perspectives on Psychological Science》提案与约稿"
-description_ar: "يُستخدم عند صياغة مقترح لمساهمة في Perspectives on Psychological Science (PoPS): مسار المقترح (مطلوب للأعمال التعاونية والمتنوعة، واختياري للأعمال المستقلة)، وما يتضمنه المقترح، وكيف تختلف الأعمال المُدعوة/الخاصة بأعداد خاصة. يؤطّر العرض؛ ولا يجمع الأدبيات (ppsych-literature-synthesis) ولا يدير الفحص المسبق للتقديم (ppsych-submission)."
 description_zh: "打磨投给《Perspectives on Psychological Science》（PoPS）的选题提案：说明提案通道的适用规则（合作类与杂项稿件必须提交，独立文章可选）、提案应包含哪些内容，以及邀稿、专刊与常规投稿的差别。只管提案的定位与说服力，不搜集文献，也不做投稿预检。"
 examples_zh:
   - "我打算给 Perspectives on Psychological Science 投一个合作型多点重复研究提案，帮我看看提案该怎么写"
   - "PoPS 专刊邀稿和普通投稿流程有什么不同，帮我规划这次提案"
-examples_ar:
-  - "استخدم المقترحات والتكليف في PoPS لهذه المهمة"
-  - "ساعدني في تطبيق المقترحات والتكليف في PoPS على مشروعي الحالي"
 ---
 
 # Proposal & Commissioning (ppsych-proposal-and-commissioning)

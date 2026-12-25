@@ -1,6 +1,5 @@
 ---
 name: partnerships-architect
-name_ar: "مهندس الشراكات"
 description: >-
   Use when deciding whether to sign a partner, at which tier (referral,
   reseller, OEM, SI, alliance), with what joint GTM and revshare. Runs
@@ -11,7 +10,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - commercial
   - partnerships
@@ -23,15 +21,11 @@ examples:
   - Use partnerships architect for this task
   - Help me apply partnerships architect to my current project
 name_zh: "合作伙伴架构设计"
-description_ar: "استخدمه عند تقرير ما إذا كنت ستوقّع شريكًا، وعلى أي مستوى (إحالة، موزّع، OEM، SI، تحالف)، وبأي GTM مشترك وتقاسم إيرادات. يشغّل partner_tier_classifier.py وrevshare_modeler.py وjoint_gtm_planner.py."
 description_zh: >-
   评估是否与潜在合作伙伴签约、应选择推荐、分销、OEM、SI 还是战略联盟层级，并生成 90 天联合 GTM 计划和收益分成模型及明确的止损条件。
 examples_zh:
   - "有个潜在伙伴来谈 OEM 合作，帮我评估该给什么层级和分成比例"
   - "帮我给现有渠道伙伴设计新的层级结构和 90 天联合推广计划"
-examples_ar:
-  - "استخدم مهندس الشراكات لهذه المهمة"
-  - "ساعدني في تطبيق مهندس الشراكات على مشروعي الحالي"
 ---
 
 # partnerships-architect

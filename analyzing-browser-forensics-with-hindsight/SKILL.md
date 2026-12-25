@@ -1,6 +1,5 @@
 ---
 name: "analyzing-browser-forensics-with-hindsight"
-name_ar: "التحليل الجنائي للمتصفح بـ Hindsight"
 description: >-
   Parse Chromium-based browser databases with Hindsight to extract and correlate browsing history, downloads, cookies, cached content, autofill data, saved passwords, and extensions from Chrome, Edge, Brave, Opera, and Vivaldi into a unified timeline (XLSX, JSON, or SQLite output). Use during incident response, insider-threat investigations, or criminal cases when you need to reconstruct a user's web activity from a browser profile.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - browser
   - forensics
@@ -18,14 +16,10 @@ examples:
   - Use analyzing browser forensics with hindsight for this task
   - Help me apply analyzing browser forensics with hindsight to my current project
 name_zh: "Hindsight 浏览器取证分析"
-description_ar: "يحلل قواعد بيانات المتصفحات المبنية على Chromium بـ Hindsight لاستخراج وربط سجل التصفح والتنزيلات وملفات تعريف الارتباط والمحتوى المخزّن مؤقتًا وبيانات الملء التلقائي وكلمات المرور المحفوظة والإضافات من Chrome وEdge وBrave وOpera وVivaldi في جدول زمني موحّد (إخراج XLSX أو JSON أو SQLite). يُستخدم أثناء الاستجابة للحوادث، أو تحقيقات التهديد الداخلي، أو القضايا الجنائية عند الحاجة إلى إعادة بناء نشاط المستخدم على الويب من ملف تعريف المتصفح."
 description_zh: "用 Hindsight 解析 Chrome、Edge、Brave、Opera、Vivaldi 等 Chromium 浏览器的数据库文件，提取并关联浏览历史、下载记录、Cookie、缓存、自动填充、保存的密码和扩展，输出 XLSX、JSON 或 SQLite 统一时间线，用于事件响应、内鬼调查或刑事案件。"
 examples_zh:
   - "分析这个 Chrome 用户目录，把浏览历史、下载和保存的密码按时间线导出来"
   - "用 Hindsight 解析嫌疑人电脑的浏览器痕迹，生成时间线报告"
-examples_ar:
-  - "استخدم التحليل الجنائي للمتصفح بـ Hindsight لهذه المهمة"
-  - "ساعدني في تطبيق التحليل الجنائي للمتصفح بـ Hindsight على مشروعي الحالي"
 ---
 
 # Analyzing Browser Forensics with Hindsight

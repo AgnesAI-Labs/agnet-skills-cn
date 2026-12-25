@@ -1,6 +1,5 @@
 ---
 name: salesforce
-name_ar: "Salesforce"
 description: >-
   Build integrations and automations with Salesforce. Use when a user asks to
   work with Salesforce CRM, manage leads, contacts, opportunities, and accounts,
@@ -15,7 +14,6 @@ license: Apache-2.0
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - salesforce
   - crm
@@ -26,15 +24,11 @@ examples:
   - Use salesforce for this task
   - Help me apply salesforce to my current project
 name_zh: "Salesforce 集成与自动化"
-description_ar: "يبني التكاملات والأتمتة مع Salesforce. يُستخدم عندما يطلب مستخدم العمل مع Salesforce CRM، أو إدارة العملاء المحتملين وجهات الاتصال والفرص والحسابات، أو بناء استعلامات SOQL/SOSL، أو إنشاء محفزات وفئات Apex، أو ضبط Flows، أو التكامل عبر REST/SOAP/Bulk APIs، أو بناء Lightning Web Components، أو إعداد مشاريع Salesforce DX، أو إدارة النشر، أو العمل مع Platform Events، أو بناء Connected Apps، أو أتمتة سير عمل Salesforce. يغطي Sales Cloud وService Cloud وواجهات API وApex وLWC وDevOps."
 description_zh: >-
   构建 Salesforce CRM 的集成与自动化，涵盖线索、联系人和商机管理，SOQL/SOSL 查询、Apex 触发器、Flow、REST/Bulk API、LWC、SFDX 部署和平台事件。
 examples_zh:
   - "写一条 SOQL 查询找出本季度所有未关闭的商机"
   - "帮我写一个 Apex 触发器，在商机阶段变化时自动创建跟进任务"
-examples_ar:
-  - "استخدم Salesforce لهذه المهمة"
-  - "ساعدني في تطبيق Salesforce على مشروعي الحالي"
 ---
 
 # Salesforce

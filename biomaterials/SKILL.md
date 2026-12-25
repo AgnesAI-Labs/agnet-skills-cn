@@ -1,6 +1,5 @@
 ---
 name: "biomaterials"
-name_ar: "مجلة Biomaterials"
 description: >-
   Use when targeting Biomaterials or deciding whether a biomaterials manuscript fits this venue. Encodes the journal's fit, the dual materials-characterization-plus-biological-evaluation bar, mechanism rigor, house style, the Biomaterials-vs-NBME-vs-functional-materials routing, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,21 +8,16 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - biomaterials
 examples:
   - Use biomaterials for this task
   - Help me apply biomaterials to my current project
 name_zh: "《Biomaterials》期刊匹配"
-description_ar: "تُستخدم عند استهداف Biomaterials أو تحديد ما إذا كانت مخطوطة مواد حيوية تناسب هذه الجهة. ترمّز ملاءمة المجلة ومعيار الجمع بين توصيف المواد والتقييم البيولوجي وصَرامة الآلية وأسلوب الدار وتوجيه Biomaterials مقابل NBME مقابل المواد الوظيفية وإعادة الفحص الرسمي قبل الإرسال واستدلالات الرفض المكتبي."
 description_zh: "评估生物医用材料稿件是否契合 Elsevier 的 Biomaterials，要求材料设计表征与体外/体内生物学评价双重严谨并用机制贯通，同时比较与 NBME 等功能材料期刊的分流。"
 examples_zh:
   - "我这个组织工程支架研究适合投 Biomaterials 吗？"
   - "帮我检查稿件是否同时满足 Biomaterials 的材料表征和生物评价要求"
-examples_ar:
-  - "استخدم مجلة Biomaterials لهذه المهمة"
-  - "ساعدني في تطبيق مجلة Biomaterials على مشروعي الحالي"
 ---
 
 # Biomaterials (biomaterials)

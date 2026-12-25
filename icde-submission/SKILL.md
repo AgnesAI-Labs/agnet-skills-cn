@@ -1,6 +1,5 @@
 ---
 name: "icde-submission"
-name_ar: "تقديم ICDE"
 description: >-
   Use when auditing an IEEE ICDE research-track submission for round choice, Microsoft CMT setup, conflict declarations, the IEEE 12-page format, single-blind requirements, supplemental-material availability, the June/November two-round calendar, desk-reject triggers, and final-week sequencing for a data-engineering systems paper.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - icde
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use icde submission for this task
   - Help me apply icde submission to my current project
 name_zh: "ICDE 投稿检查"
-description_ar: "استخدمه عند تدقيق تقديم مسار الأبحاث في IEEE ICDE لاختيار الجولة، وإعداد Microsoft CMT، وإعلانات التعارض، وصيغة IEEE ذات 12 صفحة، ومتطلبات التعمية الأحادية، وتوفر المواد التكميلية، وتقويم الجولتين يونيو/نوفمبر، ومحفزات الرفض المكتبي، وتسلسل الأسبوع الأخير لورقة أنظمة هندسة بيانات."
 description_zh: "审查 IEEE ICDE 研究赛道的投稿准备：选择投稿轮次、Microsoft CMT 设置与利益冲突声明、IEEE 12 页格式与单盲要求、补充材料可用性、六月与十一月两轮日程、直接拒稿触发项，以及数据工程系统论文最后一周的提交顺序。"
 examples_zh:
   - "帮我核对 ICDE 投稿的 12 页 IEEE 格式和 CMT 上的冲突声明"
   - "ICDE 有六月和十一月两轮，我的实验还没做完该选哪一轮？"
-examples_ar:
-  - "استخدم تقديم ICDE لهذه المهمة"
-  - "ساعدني في تطبيق تقديم ICDE على مشروعي الحالي"
 ---
 
 # ICDE Submission

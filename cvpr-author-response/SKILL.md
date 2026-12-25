@@ -1,6 +1,5 @@
 ---
 name: "cvpr-author-response"
-name_ar: "رد مؤلفي CVPR"
 description: >-
   Use when planning or drafting the CVPR one-page rebuttal after reviews are released, covering the official rebuttal template, the ban on new contributions and external links, triaging multiple reviews at 16k-submission scale, choosing which numbers fit in one page, and writing for the AC who reads the discussion.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cvpr
   - author
@@ -18,14 +16,10 @@ examples:
   - Use cvpr author response for this task
   - Help me apply cvpr author response to my current project
 name_zh: "CVPR 作者答复"
-description_ar: "استخدمه عند تخطيط أو صياغة رد CVPR من صفحة واحدة بعد إصدار المراجعات، ويغطي قالب الرد الرسمي، وحظر المساهمات الجديدة والروابط الخارجية، وفرز مراجعات متعددة على مقياس 16 ألف تقديم، واختيار الأرقام التي تناسب صفحة واحدة، والكتابة لقائد الجلسة AC الذي يقرأ النقاش."
 description_zh: "评审出来后规划并撰写 CVPR 的一页审稿回复：在官方 rebuttal.tex 模板内回应多份审稿意见，禁止新增贡献和外部链接，在一周窗口内分诊并挑选能放进一页的关键数字，面向最终阅读讨论的领域主席和审稿人写作。"
 examples_zh:
   - "CVPR 审稿意见有三份，一页 rebuttal 只能放最关键的几组数字，帮我取舍和排版"
   - "帮我按 CVPR 的 rebuttal 模板写回复，注意不能加外链和新贡献"
-examples_ar:
-  - "استخدم رد مؤلفي CVPR لهذه المهمة"
-  - "ساعدني في تطبيق رد مؤلفي CVPR على مشروعي الحالي"
 ---
 
 # CVPR Author Response

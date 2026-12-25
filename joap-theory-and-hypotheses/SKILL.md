@@ -1,6 +1,5 @@
 ---
 name: "joap-theory-and-hypotheses"
-name_ar: "النظرية والفرضيات — JAP"
 description: >-
   Use when building the theoretical model and hypotheses for a Journal of Applied Psychology (JAP) manuscript. JAP demands a genuine I-O theoretical contribution with an explicit mechanism, directional hypotheses, and a clear confirmatory/exploratory split — theory stated before the data, not after. Structures the argument; it does not run analyses.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - joap
   - theory
@@ -18,14 +16,10 @@ examples:
   - Use joap theory and hypotheses for this task
   - Help me apply joap theory and hypotheses to my current project
 name_zh: "《Journal of Applied Psychology》理论与假设"
-description_ar: "استخدمها عند بناء النموذج النظري والفرضيات لمخطوطة Journal of Applied Psychology (JAP). تتطلب JAP مساهمة نظرية حقيقية في علم النفس الصناعي والتنظيمي بآلية صريحة، وفرضيات اتجاهية، وفصل واضح بين التأكيدي والاستكشافي — النظرية تُذكر قبل البيانات لا بعدها. تنظم الحجة؛ ولا تجري التحليلات."
 description_zh: "搭建《Journal of Applied Psychology》（JAP）稿件的理论模型和假设：要求对 I-O 科学的实质理论贡献，明确机制、方向性假设，并坚持理论先于数据、数据之后再提出的内容标为探索性。"
 examples_zh:
   - "帮我给这篇 JAP 论文补上明确的作用机制和方向性假设，不要只写相关性"
   - "审稿人说我的假设是看了数据才编的，怎么在文中清楚区分验证性与探索性假设？"
-examples_ar:
-  - "استخدم النظرية والفرضيات — JAP لهذه المهمة"
-  - "ساعدني في تطبيق النظرية والفرضيات — JAP على مشروعي الحالي"
 ---
 
 # Theory & Hypotheses (joap-theory-and-hypotheses)

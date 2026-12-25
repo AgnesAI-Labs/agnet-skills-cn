@@ -1,6 +1,5 @@
 ---
 name: rust-async-patterns
-name_ar: "أنماط Rust غير المتزامنة"
 description: >-
   Master Rust async programming with Tokio, async traits, error handling, and
   concurrent patterns. Use when building async Rust applications, implementing
@@ -11,7 +10,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - rust
   - async
@@ -20,15 +18,11 @@ examples:
   - Use rust async patterns for this task
   - Help me apply rust async patterns to my current project
 name_zh: "Rust 异步编程"
-description_ar: "أتقن برمجة Rust غير المتزامنة مع Tokio والسمات غير المتزامنة ومعالجة الأخطاء والأنماط المتزامنة. يُستخدم عند بناء تطبيقات Rust غير متزامنة، أو تنفيذ أنظمة متزامنة، أو تصحيح كود غير متزامن."
 description_zh: >-
   讲解基于 Tokio 的 Rust 异步编程模式，涵盖任务、通道、流、async trait、错误处理和并发控制，适合构建异步网络服务或调试异步代码。
 examples_zh:
   - "帮我用 Tokio 写一个并发抓取多个 URL 的异步程序"
   - "这段 async 代码用 tokio::select! 改写并处理取消"
-examples_ar:
-  - "استخدم أنماط Rust غير المتزامنة لهذه المهمة"
-  - "ساعدني في تطبيق أنماط Rust غير المتزامنة على مشروعي الحالي"
 ---
 
 # Rust Async Patterns

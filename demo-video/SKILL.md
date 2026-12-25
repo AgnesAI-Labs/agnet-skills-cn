@@ -1,6 +1,5 @@
 ---
 name: demo-video
-name_ar: "فيديو عرض توضيحي"
 description: >-
   Use when asked for a demo video, product walkthrough, feature showcase or GIF
   from screenshots or scene descriptions. Orchestrates playwright, ffmpeg and
@@ -11,7 +10,6 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - demo
   - video
@@ -19,15 +17,11 @@ examples:
   - Use demo video for this task
   - Help me apply demo video to my current project
 name_zh: "演示视频生成"
-description_ar: "استخدمها عند طلب فيديو عرض توضيحي أو جولة في المنتج أو استعراض ميزات أو GIF من لقطات الشاشة أو وصف المشاهد. تنسّق playwright وffmpeg وedge-tts لإنتاجه."
 description_zh: >-
   结合 Playwright 浏览器渲染、edge-tts 配音和 ffmpeg 合成，把截图或场景描述制作成带旁白的演示视频或 GIF，适合产品走查、功能展示和宣传短片。
 examples_zh:
   - "把这几个页面截图做成一段 30 秒的产品演示视频，配上中文旁白。"
   - "帮我给新功能做一个带动画和字幕的发布预告 GIF。"
-examples_ar:
-  - "استخدم فيديو عرض توضيحي لهذه المهمة"
-  - "ساعدني في تطبيق فيديو عرض توضيحي على مشروعي الحالي"
 ---
 
 # Demo Video

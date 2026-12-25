@@ -1,6 +1,5 @@
 ---
 name: "nsdi-supplementary"
-name_ar: "المواد التكميلية في NSDI"
 description: >-
   Use when splitting NSDI material across the 12-page body, the appendix pages the CFP allows beyond references, HotCRP auxiliary-material uploads for critical online content, and the one-shot-revision packet — deciding what reviewers must see in-body versus what merely supports it.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - nsdi
   - supplementary
@@ -17,14 +15,10 @@ examples:
   - Use nsdi supplementary for this task
   - Help me apply nsdi supplementary to my current project
 name_zh: "NSDI 补充材料"
-description_ar: "استخدمه عند تقسيم مواد NSDI بين متن 12 صفحة وصفحات الملحق التي تسمح بها دعوة الأوراق بعد المراجع، ورفعات المواد الإضافية في HotCRP للمحتوى الحرج عبر الإنترنت، وحزمة المراجعة لمرة واحدة — تقرير ما يجب أن يراه المراجعون في المتن مقابل ما يدعمه فقط."
 description_zh: "在 NSDI 的四种容器之间分配材料：12 页正文（含脚注图表）、参考文献后允许的附录页、HotCRP 辅助材料上传以及一次性修改包。技能判断哪些内容必须让审稿人在正文看到、哪些只是支撑，避免把关键基线塞进附录或让修改证据缺席。"
 examples_zh:
   - "我的补充实验放 NSDI 附录还是 HotCRP auxiliary material？"
   - "帮我按 NSDI 的规则整理附录和修改包，别让关键证据落在正文外"
-examples_ar:
-  - "استخدم المواد التكميلية في NSDI لهذه المهمة"
-  - "ساعدني في تطبيق المواد التكميلية في NSDI على مشروعي الحالي"
 ---
 
 # NSDI Supplementary Material

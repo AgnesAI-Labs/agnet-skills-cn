@@ -1,6 +1,5 @@
 ---
 name: extract
-name_ar: "استخراج مهارة"
 description: >-
   Turn a fix or pattern that keeps coming up into a reusable skill with
   SKILL.md, reference docs and examples. Use whenever the user runs /si:extract
@@ -11,22 +10,17 @@ license: MIT
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 tags:
   - extract
 examples:
   - Use extract for this task
   - Help me apply extract to my current project
 name_zh: "技能沉淀提取"
-description_ar: "يحوّل إصلاحًا أو نمطًا متكررًا إلى مهارة قابلة لإعادة الاستخدام مع SKILL.md ووثائق مرجعية وأمثلة. يُستخدم كلما شغّل المستخدم /si:extract أو أراد تغليف حل أو درس متكرر كمهارة."
 description_zh: >-
   把反复出现的修复或解决方案沉淀为可复用的技能，生成 SKILL.md、参考文档和示例，并整理适用场景与替代方案。
 examples_zh:
   - "把刚才这个排查内存泄漏的流程沉淀成一个可复用的技能"
   - "这个部署问题我们遇到好几次了，帮我整理成带示例的 SKILL.md"
-examples_ar:
-  - "استخدم استخراج مهارة لهذه المهمة"
-  - "ساعدني في تطبيق استخراج مهارة على مشروعي الحالي"
 ---
 
 # /si:extract — Create Skills from Patterns

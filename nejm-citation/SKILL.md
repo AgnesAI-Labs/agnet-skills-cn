@@ -1,6 +1,5 @@
 ---
 name: "nejm-citation"
-name_ar: "استشهاد NEJM"
 description: >-
   Use to convert references to NEJM's Vancouver / ICMJE numbered style — numbered in order of appearance, limited author lists then et al., NLM journal abbreviations, and a capped reference count. Late-stage style pass.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - nejm
   - citation
@@ -17,14 +15,10 @@ examples:
   - Use nejm citation for this task
   - Help me apply nejm citation to my current project
 name_zh: "《The New England Journal of Medicine》参考文献"
-description_ar: "استخدمه لتحويل المراجع إلى أسلوب NEJM المرقّم Vancouver / ICMJE — مرقّمة بترتيب الظهور، وقوائم مؤلفين محدودة ثم et al.، واختصارات مجلات NLM، وحد أقصى لعدد المراجع. مرحلة تنسيق متأخرة."
 description_zh: "把《The New England Journal of Medicine》（NEJM）稿件的参考文献改成 Vancouver 与 ICMJE 编号体例：按正文出现顺序编号、超过六位作者用 et al.、刊名用 NLM 缩写，并控制文章类型对应的文献数量上限。"
 examples_zh:
   - "我的参考文献还是 APA 格式，帮我转成 NEJM 的 Vancouver 编号体例"
   - "按 NEJM 要求检查文献顺序、作者列表和 NLM 期刊缩写"
-examples_ar:
-  - "استخدم استشهاد NEJM لهذه المهمة"
-  - "ساعدني في تطبيق استشهاد NEJM على مشروعي الحالي"
 ---
 
 # Reference Style (nejm-citation)

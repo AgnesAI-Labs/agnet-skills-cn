@@ -1,6 +1,5 @@
 ---
 name: "sci-rebuttal"
-name_ar: "الرد على مراجعات Science"
 description: >-
   Use after Science reviews arrive to triage the decision, prioritize experiments, and draft a point-by-point response that is respectful, evidence-led, and honest about limits. Do not run before the main text is actually revised.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - sci
   - rebuttal
@@ -17,14 +15,10 @@ examples:
   - Use sci rebuttal for this task
   - Help me apply sci rebuttal to my current project
 name_zh: "《Science》审稿回复"
-description_ar: "يُستخدم بعد وصول مراجعات Science لفرز القرار وتحديد أولويات التجارب وصياغة رد نقطة بنقطة محترم وقائم على الأدلة وصريح بشأن القيود. لا يُستخدم قبل تعديل النص الرئيسي فعليًا."
 description_zh: "收到 Science（AAAS）审稿意见后分诊决定意见、排定补充实验优先级，并起草尊重、以证据为据且如实说明局限的逐条回复信，需在正文真正修改后再运行。"
 examples_zh:
   - "Science 审稿意见回来了，帮我判断要做哪些补充实验并写回复"
   - "帮我起草给 Science 编辑和审稿人的逐条回复信"
-examples_ar:
-  - "استخدم الرد على مراجعات Science لهذه المهمة"
-  - "ساعدني في تطبيق الرد على مراجعات Science على مشروعي الحالي"
 ---
 
 # Reviewer Rebuttal (sci-rebuttal)

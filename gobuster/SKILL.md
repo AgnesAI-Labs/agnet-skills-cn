@@ -1,6 +1,5 @@
 ---
 name: gobuster
-name_ar: "Gobuster"
 description: >-
   Gobuster is a fast command-line brute-forcer that finds hidden directories and
   files on web servers, DNS subdomains, virtual hosts and open cloud storage
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 tags:
   - gobuster
   - directory-bruteforce
@@ -25,15 +23,11 @@ examples:
   - Use gobuster for this task
   - Help me apply gobuster to my current project
 name_zh: "Gobuster 目录爆破"
-description_ar: "Gobuster أداة سطر أوامر سريعة للحشو القسري (brute-force) تكتشف الأدلة والملفات المخفية على خوادم الويب، والنطاقات الفرعية لـ DNS، والمضيفات الافتراضية، ودلاء التخزين السحابي المفتوحة من قائمة كلمات. استخدمه عندما يطلب المستخدم اكتشاف نقاط نهاية مخفية، أو تعداد النطاقات الفرعية، أو العثور على ملفات النسخ الاحتياطي، أو تنفيذ اكتشاف المحتوى أثناء اختبار اختراق مصرّح به، أو إصلاح أمر gobuster الذي يفشل مع أعلام مثل -d أو --status-codes."
 description_zh: >-
   Gobuster 是 Go 编写的高并发命令行爆破工具，可按字典发现 Web 隐藏目录文件、DNS 子域、虚拟主机和云存储桶，仅应用于获得授权的安全测试。
 examples_zh:
   - "在授权的测试环境里用 gobuster 扫描这个站点的隐藏目录和备份文件。"
   - "枚举这个域名的 DNS 子域，并解释 gobuster 的 -s 和 -b 参数。"
-examples_ar:
-  - "استخدم Gobuster لهذه المهمة"
-  - "ساعدني في تطبيق Gobuster على مشروعي الحالي"
 ---
 
 # Gobuster

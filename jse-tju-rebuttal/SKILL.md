@@ -1,6 +1,5 @@
 ---
 name: "jse-tju-rebuttal"
-name_ar: "الرد على المحكّمين في JSE-TJU"
 description: >-
   Use when revising a manuscript and preparing a point-by-point response for 《系统工程学报》 (Journal of Systems Engineering, Tianjin University), especially for reviewer concerns about system boundaries, assumptions, propositions and proofs, algorithms, numerical experiments, simulation, empirical evidence, reproducibility, and requests that cannot be accepted without narrowing claims.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jse
   - tju
@@ -18,14 +16,10 @@ examples:
   - Use jse tju rebuttal for this task
   - Help me apply jse tju rebuttal to my current project
 name_zh: "《系统工程学报》返修与回复"
-description_ar: "استخدم هذه المهارة عند مراجعة مخطوطة وإعداد رد نقطة بنقطة لمجلة 《系统工程学报》 (Journal of Systems Engineering, Tianjin University)، لا سيما لاهتمامات المحكّمين حول حدود النظام، والافتراضات، والمقترحات والبراهين، والخوارزميات، والتجارب العددية، والمحاكاة، والأدلة التجريبية، وقابلية التكرار، والطلبات التي لا يمكن قبولها دون تضييق الادعاءات."
 description_zh: "修订《系统工程学报》稿件并准备逐条回复：针对系统边界、假设、命题与证明、算法、数值实验、仿真、实证证据和可复现性等审稿意见落实修改，并给出动作、位置和结果。先改正文再写回复，不把回复信写成论辩记录。"
 examples_zh:
   - "收到《系统工程学报》返修意见，帮我按意见类型列出修订动作并起草逐条回复"
   - "审稿人质疑定理条件和证明，帮我修改正文并写清回复中的改动位置"
-examples_ar:
-  - "استخدم الرد على المحكّمين في JSE-TJU لهذه المهمة"
-  - "ساعدني في تطبيق الرد على المحكّمين في JSE-TJU على مشروعي الحالي"
 ---
 
 # 《系统工程学报》返修与回复（jse-tju-rebuttal）

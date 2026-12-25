@@ -1,6 +1,5 @@
 ---
 name: "journal-of-ecology"
-name_ar: "دليل التقديم إلى مجلة علم البيئة (J Ecol)"
 description: >-
   Use when targeting Journal of Ecology (J Ecol) or deciding whether a full-length plant-focused or broader ecology manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - ecology
@@ -17,14 +15,10 @@ examples:
   - Use journal of ecology for this task
   - Help me apply journal of ecology to my current project
 name_zh: "《Journal of Ecology》期刊匹配"
-description_ar: "استخدم هذه المهارة عند استهداف مجلة علم البيئة (J Ecol) أو عند تحديد ما إذا كانت مخطوطة مطوّلة تركّز على النباتات أو مخطوطة أوسع نطاقًا في علم البيئة تناسب هذه المجلة. تضمّن ملاءمة المجلة، وصياغة الإطار، ومعيار المنهج والأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، ومبادئ الرفض المكتبي."
 description_zh: "《Journal of Ecology》（Journal of Ecology，英国生态学会与 Wiley 合办）以植物生态为主但也收跨种群、群落和生态系统的广义生态研究，特点是给足篇幅深入展开问题，要求充分重复、严谨设计和对单一地点之外有意义的概念性结论；该技能评估生态学稿件是否契合本刊的深度优先口味。"
 examples_zh:
   - "我的植物群落生态论文适合投 Journal of Ecology 还是应用生态刊？帮我评估"
   - "帮我把这篇生态系统研究按《生态学杂志》的充分重复和概念贡献要求重新设计"
-examples_ar:
-  - "استخدم دليل التقديم إلى مجلة علم البيئة (J Ecol) لهذه المهمة"
-  - "ساعدني في تطبيق دليل التقديم إلى مجلة علم البيئة (J Ecol) على مشروعي الحالي"
 ---
 
 # Journal of Ecology (journal-of-ecology)

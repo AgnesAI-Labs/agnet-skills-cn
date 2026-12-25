@@ -1,6 +1,5 @@
 ---
 name: "ieee-pacific-visualization-symposium"
-name_ar: "ندوة PacificVis"
 description: >-
   Use when targeting IEEE Pacific Visualization Symposium (PacificVis) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for visualization.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ieee
   - pacific
@@ -19,14 +17,10 @@ examples:
   - Use ieee pacific visualization symposium for this task
   - Help me apply ieee pacific visualization symposium to my current project
 name_zh: "PacificVis 投稿适配"
-description_ar: "استخدمه عند الاستهداف لندوة IEEE Pacific Visualization Symposium (PacificVis) أو عند تحديد ما إذا كانت مخطوطة علوم حاسوب تناسب هذه المنصة. يرمّز ملاءمة المؤتمر وتأطيره ومعيار الأدلة وفحوص دورة التقديم وموقف الرد ومخاطر الرفض المكتبي للتصور."
 description_zh: "评估可视化论文与 IEEE 太平洋可视化研讨会（PacificVis）的契合度，面向亚太社区的可视化与可视分析研究，强调视觉设计质量和有针对性的评估。"
 examples_zh:
   - "我的可视分析系统论文适合投 PacificVis 吗？"
   - "按 PacificVis 的偏好检查这篇可视化的设计和评估"
-examples_ar:
-  - "استخدم ندوة PacificVis لهذه المهمة"
-  - "ساعدني في تطبيق ندوة PacificVis على مشروعي الحالي"
 ---
 
 # IEEE Pacific Visualization Symposium (PacificVis)

@@ -1,6 +1,5 @@
 ---
 name: "testing-ransomware-recovery-procedures"
-name_ar: "اختبار إجراءات التعافي من برامج الفدية"
 description: >-
   Tests and validates ransomware recovery procedures - backup restore operations (e.g. with Restic), RTO/RPO target verification, recovery sequencing, and clean-restore validation - to confirm organizational resilience against destructive ransomware attacks. Use when validating that recovery plans work under realistic conditions, measuring RTO/RPO against business requirements, or testing restore integrity after simulated encryption.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - ransomware
   - recovery
@@ -18,14 +16,10 @@ examples:
   - Use testing ransomware recovery procedures for this task
   - Help me apply testing ransomware recovery procedures to my current project
 name_zh: "勒索软件恢复流程验证"
-description_ar: "يختبر ويتحقق من إجراءات التعافي من برامج الفدية — عمليات استعادة النسخ الاحتياطي (مثلًا عبر Restic) والتحقق من أهداف RTO/RPO وتسلسل التعافي والتحقق من الاستعادة النظيفة — لتأكيد مرونة المؤسسة أمام هجمات برامج الفدية المدمرة. يُستخدم عند التحقق من أن خطط التعافي تعمل في ظروف واقعية أو قياس RTO/RPO مقابل متطلبات العمل أو اختبار سلامة الاستعادة بعد تشفير محاكى."
 description_zh: "测试并验证勒索软件恢复流程是否可靠：用 Restic 等工具做备份恢复演练，核对 RTO/RPO 目标、恢复顺序和干净恢复结果，在模拟加密后确认备份数据的完整性和可用性。"
 examples_zh:
   - "用 Restic 做一次模拟勒索后的恢复演练，测量实际 RTO 和 RPO"
   - "验证我们的备份恢复顺序是否合理，恢复出来的数据是否完整干净"
-examples_ar:
-  - "استخدم اختبار إجراءات التعافي من برامج الفدية لهذه المهمة"
-  - "ساعدني في تطبيق اختبار إجراءات التعافي من برامج الفدية على مشروعي الحالي"
 ---
 # Testing Ransomware Recovery Procedures
 

@@ -1,6 +1,5 @@
 ---
 name: "rfs-referee-strategy"
-name_ar: "استراتيجية المحكمين لـ RFS"
 description: >-
   Use when choosing suggested/opposed referees or running an objection pre-mortem before submitting a The Review of Financial Studies (RFS) manuscript. Anticipates reviewer concerns; does NOT write the rebuttal (that is rfs-rebuttal).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - rfs
   - referee
@@ -18,14 +16,10 @@ examples:
   - Use rfs referee strategy for this task
   - Help me apply rfs referee strategy to my current project
 name_zh: "《The Review of Financial Studies》审稿人策略"
-description_ar: "استخدمه عند اختيار المحكمين المقترحين أو المعترض عليهم أو إجراء تمرين افتراضي للاعتراضات قبل تقديم مخطوطة لمجلة The Review of Financial Studies (RFS). يستبق مخاوف المراجعين؛ ولا يكتب الرد (ذلك هو rfs-rebuttal)."
 description_zh: "挑选《The Review of Financial Studies》（RFS）的建议和回避审稿人，并做审稿异议预演，提前想好审稿人最可能攻击的点，用于投稿信和稿件前置防御。"
 examples_zh:
   - "RFS 投稿系统让我填推荐和回避审稿人，帮我列一份名单"
   - "帮我在投 RFS 前预演审稿人会挑哪些毛病"
-examples_ar:
-  - "استخدم استراتيجية المحكمين لـ RFS لهذه المهمة"
-  - "ساعدني في تطبيق استراتيجية المحكمين لـ RFS على مشروعي الحالي"
 ---
 
 # Referee Strategy & Objection Pre-Mortem (rfs-referee-strategy)

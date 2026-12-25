@@ -1,6 +1,5 @@
 ---
 name: weights-and-biases
-name_ar: "منصة Weights & Biases"
 description: >-
   Track ML experiments with automatic logging, visualize training in real-time,
   optimize hyperparameters with sweeps, and manage model registry with W&B -
@@ -11,7 +10,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - mlops
   - weights and biases
@@ -23,15 +21,11 @@ examples:
   - Use weights and biases for this task
   - Help me apply weights and biases to my current project
 name_zh: "Weights & Biases 实验管理"
-description_ar: "تتبّع تجارب تعلّم الآلة مع التسجيل التلقائي، وتصوّر التدريب في الزمن الحقيقي، وتحسين المعاملات الفائقة عبر عمليات المسح، وإدارة سجل النماذج باستخدام W&B — منصة MLOps تعاونية."
 description_zh: >-
   使用 Weights & Biases（W&B）记录和对比机器学习实验、实时可视化训练过程、用 sweep 调优超参数，并管理模型注册表与数据血缘。
 examples_zh:
   - "用 W&B 记录 PyTorch 训练的损失和指标，并对比几组超参数"
   - "帮我定义一个 W&B sweep 自动搜索学习率和 batch size"
-examples_ar:
-  - "استخدم منصة Weights & Biases لهذه المهمة"
-  - "ساعدني في تطبيق منصة Weights & Biases على مشروعي الحالي"
 ---
 
 # Weights & Biases: ML Experiment Tracking & MLOps

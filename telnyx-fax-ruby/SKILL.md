@@ -1,6 +1,5 @@
 ---
 name: "telnyx-fax-ruby"
-name_ar: "الفاكس — Ruby SDK"
 description: >-
   Send and receive faxes programmatically. Manage fax applications and media. This skill provides Ruby SDK examples.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - fax
@@ -18,14 +16,10 @@ examples:
   - Use telnyx fax ruby for this task
   - Help me apply telnyx fax ruby to my current project
 name_zh: "Telnyx 传真收发（Ruby）"
-description_ar: "أرسل واستقبل الفاكسات برمجيًا. أدِر تطبيقات الفاكس ووسائطه. توفّر هذه المهارة أمثلة Ruby SDK."
 description_zh: "在 Ruby 里通过 Telnyx SDK 调用传真接口收发传真，管理传真应用与媒体文件。"
 examples_zh:
   - "用 Ruby SDK 发送 Telnyx 传真"
   - "用 Ruby 查看最近的传真发送记录"
-examples_ar:
-  - "استخدم الفاكس — Ruby SDK لهذه المهمة"
-  - "ساعدني في تطبيق الفاكس — Ruby SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

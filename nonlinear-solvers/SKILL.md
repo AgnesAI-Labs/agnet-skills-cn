@@ -1,6 +1,5 @@
 ---
 name: nonlinear-solvers
-name_ar: "الحلّالات اللاخطية"
 description: >-
   Select and configure nonlinear solvers for root-finding f(x)=0, optimization
   min F(x), and least-squares problems — choose among Newton, Newton-Krylov,
@@ -18,7 +17,6 @@ license: Apache-2.0
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - nonlinear
   - solvers
@@ -26,15 +24,11 @@ examples:
   - Use nonlinear solvers for this task
   - Help me apply nonlinear solvers to my current project
 name_zh: "非线性求解器"
-description_ar: "اختر وهيئ الحلّالات اللاخطية لإيجاد الجذور f(x)=0، والتحسين min F(x)، ومسائل المربعات الصغرى — اختر بين Newton وNewton-Krylov وشبه-Newton (BFGS، L-BFGS) وBroyden وتسريع Anderson وطرق Levenberg-Marquardt، وهيئ البحث الخطي أو المنطقة الموثوقة للعولمة، وشخّص معدل التقارب (تربيعي، خطي، راكد)، وقيّم جودة الياكوبي وتكييفه. استخدمه عندما يتقارب حل Newton ببطء أو يتباعد، أو عند الاختيار بين البحث الخطي والمنطقة الموثوقة، أو تصحيح إخفاقات التكرار اللاخطي في أكواد FEM أو مجال الطور، أو اختيار حلّال لتحسين غير مقيّد واسع النطاق، حتى لو قال المستخدم فقط «تكرارات Newton لا تتقارب»."
 description_zh: >-
   为求根 f(x)=0、优化和最小二乘问题选择并配置非线性求解器，涵盖牛顿法、拟牛顿法、Broyden、Anderson 加速和 Levenberg-Marquardt，诊断收敛速度与雅可比条件数。
 examples_zh:
   - "我的牛顿迭代收敛很慢还偶尔发散，应该用线搜索还是信赖域？"
   - "给大规模无约束优化问题在 L-BFGS 和 Newton-Krylov 之间选一个求解器"
-examples_ar:
-  - "استخدم الحلّالات اللاخطية لهذه المهمة"
-  - "ساعدني في تطبيق الحلّالات اللاخطية على مشروعي الحالي"
 ---
 
 # Nonlinear Solvers

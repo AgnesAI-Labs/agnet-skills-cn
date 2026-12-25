@@ -1,6 +1,5 @@
 ---
 name: "jfi-review-process"
-name_ar: "عملية المراجعة — JFI"
 description: >-
   Use when navigating the Journal of Financial Intermediation (JFI) editorial process — the active desk-rejection policy, single-anonymized (single-blind) review with at least one expert referee when sent out, the tightly limited appeal path, and the option to choose the Managing Editor. It sets expectations; it does not draft content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jfi
   - review
@@ -18,14 +16,10 @@ examples:
   - Use jfi review process for this task
   - Help me apply jfi review process to my current project
 name_zh: "《Journal of Financial Intermediation》审稿流程"
-description_ar: "استخدمها عند التنقل في العملية التحريرية لـ Journal of Financial Intermediation (JFI) — سياسة الرفض المكتبي النشطة، والمراجعة أحادية التعمية (أحادية السرية) مع محكم خبير واحد على الأقل عند الإرسال، ومسار الاستئناف المحدود جدًا، وخيار اختيار المحرر الإداري. تضبط التوقعات؛ ولا تصوغ المحتوى."
 description_zh: "梳理《Journal of Financial Intermediation》（JFI）的编辑流程：主动直接拒稿政策、至少一位专家参与的单盲评审、极有限的申诉路径，以及可以自行选择处理编辑的安排，帮助投稿前校准预期。"
 examples_zh:
   - "投 JFI 前想弄清楚它的 desk reject 比例和单盲评审意味着什么"
   - "我该不该在投稿时指定一位处理编辑？看完审稿流程给我建议"
-examples_ar:
-  - "استخدم عملية المراجعة — JFI لهذه المهمة"
-  - "ساعدني في تطبيق عملية المراجعة — JFI على مشروعي الحالي"
 ---
 
 # Review Process (jfi-review-process)

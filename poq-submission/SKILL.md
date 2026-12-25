@@ -1,6 +1,5 @@
 ---
 name: "poq-submission"
-name_ar: "تقديم المخطوطة لمجلة POQ"
 description: >-
   Use when running the final pre-submission preflight for Public Opinion Quarterly (POQ) via ScholarOne Manuscripts — submission-type selection, double-blind preparation, word caps, AAPOR-standard Appendix A disclosure, the Data Availability Statement, and the replication package. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - poq
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use poq submission for this task
   - Help me apply poq submission to my current project
 name_zh: "《Public Opinion Quarterly》投稿检查"
-description_ar: "استخدمها عند إجراء الفحص النهائي قبل التقديم إلى Public Opinion Quarterly (POQ) عبر ScholarOne Manuscripts — اختيار نوع التقديم، والإعداد مزدوج التعمية، وحدود الكلمات، وإفصاح Appendix A بمعيار AAPOR، وبيان توفر البيانات، وحزمة التكرار. فحوصات نهائية؛ ولا تكتب المحتوى."
 description_zh: "在 ScholarOne Manuscripts 提交《Public Opinion Quarterly》（POQ）前做最终预检：投稿类型选择、双盲准备、字数上限、AAPOR 标准的 Appendix A 披露、数据可用性声明和复现包。"
 examples_zh:
   - "明天投 POQ，帮我检查双盲匿名和 Appendix A 披露元素"
   - "POQ 的 Research Note 有字数上限吗？投稿前帮我核对清单"
-examples_ar:
-  - "استخدم تقديم المخطوطة لمجلة POQ لهذه المهمة"
-  - "ساعدني في تطبيق تقديم المخطوطة لمجلة POQ على مشروعي الحالي"
 ---
 
 # Submission Preflight (poq-submission)

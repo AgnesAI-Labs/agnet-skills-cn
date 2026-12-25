@@ -1,6 +1,5 @@
 ---
 name: scvi-tools
-name_ar: "scvi-tools"
 description: >-
   Fits probabilistic models for single-cell omics, including scVI batch
   integration, scANVI annotation, totalVI CITE-seq, MultiVI RNA/ATAC
@@ -13,7 +12,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - scvi
   - tools
@@ -21,15 +19,11 @@ examples:
   - Use scvi tools for this task
   - Help me apply scvi tools to my current project
 name_zh: "scvi-tools 单细胞建模"
-description_ar: "يلائم نماذج احتمالية لأوميات الخلية الواحدة، بما فيها تكامل الدفعات scVI وتعليق scANVI وtotalVI CITE-seq وتكامل MultiVI بين RNA/ATAC والتعبير التفاضلي الخلفي. يُستخدم للنمذجة التوليدية ورسم الخرائط المرجعية والتحليل متعدد الوسائط أو عدم اليقين القائم على النموذج؛ استخدم scanpy للمعالجة المسبقة القياسية والتحليل الاستكشافي."
 description_zh: >-
   为单细胞组学数据拟合概率生成模型，覆盖 scVI 批次整合、scANVI 注释、totalVI CITE-seq、MultiVI RNA/ATAC 整合以及后验差异表达分析。
 examples_zh:
   - "用 scVI 整合这几个批次的单细胞 RNA 数据并去除批次效应"
   - "用 scANVI 把我的参考数据集标签迁移到新样本上，并输出细胞类型注释"
-examples_ar:
-  - "استخدم scvi-tools لهذه المهمة"
-  - "ساعدني في تطبيق scvi-tools على مشروعي الحالي"
 ---
 
 # scvi-tools

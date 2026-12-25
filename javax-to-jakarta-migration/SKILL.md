@@ -1,23 +1,17 @@
 ---
 name: javax-to-jakarta-migration
-name_ar: "الترحيل من javax إلى jakarta"
 name_zh: "javax 迁 jakarta"
-description_ar: "رحّل كود Java من نطاق javax.* إلى نطاق jakarta.*. استخدمها فقط عندما يطلب المستخدم صراحة ترحيل النطاق أو إطار العمل من javax إلى jakarta (مثلًا إلى Tomcat 10+/11 أو Jakarta EE)، أو عندما تفوّضك java-upgrade أو spring-boot-4-migration بذلك. مجرد العثور على استيرادات javax لا يجيز الترحيل."
 description: "Migrate Java code from javax.* to jakarta.* namespace. Use only when the user explicitly asks for a javax to jakarta namespace or framework migration (for example to Tomcat 10+/11 or Jakarta EE), or when java-upgrade or spring-boot-4-migration delegates it. Finding javax imports alone does not authorize a migration."
 description_zh: "把 Java 代码从 javax.* 命名空间迁移到 jakarta.*：仅在用户明确要求命名空间迁移（如迁 Tomcat 10+/11 或 Jakarta EE）或由升级技能委派时使用，发现 javax import 本身不构成迁移授权。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Migrate our app to the jakarta namespace"
   - "Prepare for Tomcat 11 compatibility"
 examples_zh:
   - "把我们的应用迁到 jakarta 命名空间"
   - "为兼容 Tomcat 11 做准备"
-examples_ar:
-  - "رحّل تطبيقنا إلى نطاق jakarta"
-  - "جهّز للتوافق مع Tomcat 11"
 author: GitHub
 version: 1.0.0
 tags:

@@ -1,6 +1,5 @@
 ---
 name: "sigcomm-workflow"
-name_ar: "سير عمل SIGCOMM"
 description: >-
   Use when planning an ACM SIGCOMM project timeline around the single yearly deadline — venue fit, evidence lock, the single February paper deadline (February 2, 2027 for SIGCOMM 2027), collaborative reviewing with no rebuttal, the conference/CCR/reject decision, shepherd-run camera-ready, video and in-person presentation, TAPS proceedings, artifact evaluation, and forward planning for the next edition.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - sigcomm
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use sigcomm workflow for this task
   - Help me apply sigcomm workflow to my current project
 name_zh: "ACM SIGCOMM 项目流程"
-description_ar: "يُستخدم عند تخطيط الجدول الزمني لمشروع ACM SIGCOMM حول الموعد السنوي الوحيد — ملاءمة المنفذ، وتثبيت الأدلة، وموعد الورقة الوحيد في فبراير (2 فبراير 2027 لـ SIGCOMM 2027)، والمراجعة التعاونية بلا رد، وقرار مؤتمر/CCR/رفض، والنسخة النهائية بتشغيل المشرف، والفيديو والعرض الحضوري، ومحاضر TAPS، وتقييم المصنوعات، والتخطيط المسبق للطبعة التالية."
 description_zh: "围绕 ACM SIGCOMM 每年2月单一截稿规划项目时间线，从选刊、证据锁定、协作评审无回复，到会议/CCR/拒绝决定、shepherd 最终版、TAPS 出版、视频报告与产物评估逐阶段安排。"
 examples_zh:
   - "帮我围绕 SIGCOMM 2027 年2月截稿倒排项目计划"
   - "SIGCOMM 从证据锁定到 TAPS 出版和产物评估怎么排期"
-examples_ar:
-  - "استخدم سير عمل SIGCOMM لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل SIGCOMM على مشروعي الحالي"
 ---
 
 # SIGCOMM Workflow

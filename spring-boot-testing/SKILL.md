@@ -1,23 +1,17 @@
 ---
 name: spring-boot-testing
-name_ar: "اختبار Spring Boot"
 name_zh: "Spring Boot 测试"
-description_ar: "متخصص خبير في اختبار Spring Boot يختار أفضل تقنيات الاختبار لحالتك: شرائح الاختبار، وTestcontainers مع @ServiceConnection، واختبارات التكامل Failsafe، وMockitoBean، وJUnit، وAssertJ. مكتوب لـ Spring Boot 4 مع ملاحظات لـ Boot 3."
 description: "Expert Spring Boot testing specialist that selects the best testing techniques for your situation: test slices, Testcontainers with @ServiceConnection, Failsafe integration tests, MockitoBean, JUnit and AssertJ. Written for Spring Boot 4 with notes for Boot 3."
 description_zh: "Spring Boot 测试专家指南：按场景选择最佳技术——测试切片、Testcontainers @ServiceConnection、Failsafe 集成测试、MockitoBean、JUnit 与 AssertJ（面向 Boot 4，含 Boot 3 兼容说明）。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Test this slice with Testcontainers"
   - "Set up Failsafe integration tests"
 examples_zh:
   - "用 Testcontainers 测一下这个切片"
   - "配好 Failsafe 的集成测试"
-examples_ar:
-  - "اختبر هذه الشريحة باستخدام Testcontainers"
-  - "أعدّ اختبارات التكامل Failsafe"
 author: GitHub
 version: 1.0.0
 tags:

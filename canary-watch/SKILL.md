@@ -1,23 +1,17 @@
 ---
 name: canary-watch
-name_ar: "مراقب الكناري"
 name_zh: "金丝雀监控"
-description_ar: "استخدم هذه المهارة لمراقبة تراجعات عنوان URL المنشور بعد النشر أو الدمج أو ترقية التبعيات."
 description: このスキルを使用して、デプロイメント、マージ、または依存関係アップグレード後にデプロイされたURLの回帰を監視します。
 description_zh: "在部署、合并或依赖升级之后，监控已上线 URL 的回退情况，确认修复真的修好了。发版或合并高危 PR 后使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Watch the deployed URL for regressions"
   - "Confirm the fix works in staging after merge"
 examples_zh:
   - "盯一下上线后的页面有没有回退"
   - "合并后确认修复在预发环境生效"
-examples_ar:
-  - "راقب عنوان URL المنشور بحثًا عن تراجعات"
-  - "أكّد أن الإصلاح يعمل في staging بعد الدمج"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

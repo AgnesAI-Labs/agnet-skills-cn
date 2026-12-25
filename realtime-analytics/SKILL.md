@@ -1,6 +1,5 @@
 ---
 name: realtime-analytics
-name_ar: "التحليلات في الوقت الحقيقي"
 description: >-
   Build real-time analytics pipelines from scratch. Use when someone asks to
   "set up analytics", "build a dashboard", "track events in real time",
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - analytics
   - real-time
@@ -24,15 +22,11 @@ examples:
   - Use realtime analytics for this task
   - Help me apply realtime analytics to my current project
 name_zh: "实时分析管线"
-description_ar: "ابنِ خطوط أنابيب تحليلات في الوقت الحقيقي من الصفر. استخدمه عندما يطلب أحدهم «إعداد التحليلات» أو «بناء لوحة معلومات» أو «تتبع الأحداث في الوقت الحقيقي» أو «تحليلات ClickHouse» أو «خط استقبال الأحداث» أو «مقاييس مباشرة». يغطي تصميم مخطط الأحداث وخدمات الاستقبال مع التجميع الدفعي وتحسين جداول ClickHouse واستعلامات التجميع وربط لوحات المعلومات."
 description_zh: >-
   从零搭建自托管实时分析管线，涵盖事件 schema 设计、批量摄入服务、ClickHouse 表优化、聚合查询和仪表板接口。
 examples_zh:
   - "帮我设计一套事件埋点 schema，用 ClickHouse 搭建实时分析管线"
   - "做一个实时看板，统计今天各页面的 PV 和转化率"
-examples_ar:
-  - "استخدم التحليلات في الوقت الحقيقي لهذه المهمة"
-  - "ساعدني في تطبيق التحليلات في الوقت الحقيقي على مشروعي الحالي"
 ---
 
 # Real-Time Analytics

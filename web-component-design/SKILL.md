@@ -1,6 +1,5 @@
 ---
 name: web-component-design
-name_ar: "تصميم مكوّنات الويب"
 description: >-
   Master React, Vue, and Svelte component patterns including CSS-in-JS,
   composition strategies, and reusable component architecture. Use when building
@@ -12,7 +11,6 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - web
   - component
@@ -21,15 +19,11 @@ examples:
   - Use web component design for this task
   - Help me apply web component design to my current project
 name_zh: "Web 组件架构设计"
-description_ar: "أتقن أنماط مكوّنات React وVue وSvelte بما في ذلك CSS-in-JS واستراتيجيات التركيب ومعمارية المكوّنات القابلة لإعادة الاستخدام. يُستخدم عند بناء مكتبات مكوّنات واجهة المستخدم، أو تصميم واجهات المكوّنات البرمجية، أو تنفيذ أنظمة التصميم للواجهة الأمامية."
 description_zh: >-
   掌握 React、Vue 和 Svelte 的组件设计模式，包括组件组合策略、CSS-in-JS 方案和可复用组件 API 设计，适合构建组件库和前端设计系统。
 examples_zh:
   - "帮我设计一个 React 复合组件形式的 Tabs 组件，API 要清晰易用"
   - "在 Vue 3 和 Svelte 5 之间统一组件的命名和状态管理模式，方便跨项目复用"
-examples_ar:
-  - "استخدم تصميم مكوّنات الويب لهذه المهمة"
-  - "ساعدني في تطبيق تصميم مكوّنات الويب على مشروعي الحالي"
 ---
 
 # Web Component Design

@@ -1,8 +1,6 @@
 ---
 name: azure-monitor-ingestion-java
-name_ar: "Azure Monitor Ingestion (Java)"
 name_zh: "Monitor 日志摄入 Java"
-description_ar: "Azure Monitor Ingestion SDK لـ Java. أرسل سجلات مخصصة إلى Azure Monitor عبر قواعد جمع البيانات (DCR) ونقاط نهاية جمع البيانات (DCE). التشغيلات: «LogsIngestionClient java» و«azure monitor ingestion java» و«custom logs java» و«DCR java» و«data collection rule java»."
 description: |-
   Azure Monitor Ingestion SDK for Java. Send custom logs to Azure Monitor via Data Collection Rules (DCR) and Data Collection Endpoints (DCE).
   Triggers: "LogsIngestionClient java", "azure monitor ingestion java", "custom logs java", "DCR java", "data collection rule java".
@@ -10,16 +8,12 @@ description_zh: "Azure Monitor Ingestion Java SDK：通过数据收集规则（D
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 examples:
   - "Send custom logs to Log Analytics from Java"
   - "Configure a data collection rule for ingestion"
 examples_zh:
   - "在 Java 里把自定义日志发到 Log Analytics"
   - "配一条数据收集规则用于日志摄入"
-examples_ar:
-  - "أرسل سجلات مخصصة إلى Log Analytics من Java"
-  - "هيّئ قاعدة جمع بيانات للاستيعاب"
 author: Microsoft
 version: 1.0.0
 tags:

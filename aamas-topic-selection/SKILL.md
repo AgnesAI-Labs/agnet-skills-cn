@@ -1,6 +1,5 @@
 ---
 name: "aamas-topic-selection"
-name_ar: "اختيار الموضوع AAMAS"
 description: >-
   Use when deciding whether a project is a strong AAMAS fit, comparing AAMAS with AAAI, IJCAI, NeurIPS, ICML, EC, and the JAAMAS journal, identifying whether the agents are truly the research object, naming the interaction primitive (solution concept, mechanism, coordination, negotiation), and sharpening the multiagent framing before writing begins.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - aamas
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use aamas topic selection for this task
   - Help me apply aamas topic selection to my current project
 name_zh: "AAMAS 选题定位"
-description_ar: "يُستخدم عند تقرير ما إذا كان المشروع مناسبًا بقوة لـ AAMAS، ومقارنة AAMAS مع AAAI وIJCAI وNeurIPS وICML وEC ومجلة JAAMAS، وتحديد ما إذا كان الوكلاء هم موضوع البحث حقًا، وتسمية بدائية التفاعل (مفهوم الحل، الآلية، التنسيق، التفاوض)، وشحذ التأطير متعدد الوكلاء قبل بدء الكتابة."
 description_zh: "判断项目是否真正适合 AAMAS：确认智能体本身是研究对象、说清交互原语（解概念、机制、协调、谈判），并与 AAAI、IJCAI、NeurIPS、ICML、EC 及 JAAMAS 期刊比较后再动笔。"
 examples_zh:
   - "我的研究算不算真正的多智能体工作，适不适合投 AAMAS？"
   - "把单智能体方法套上多智能体术语能投 AAMAS 吗，还是应该改投 NeurIPS？"
-examples_ar:
-  - "استخدم اختيار الموضوع AAMAS لهذه المهمة"
-  - "ساعدني في تطبيق اختيار الموضوع AAMAS على مشروعي الحالي"
 ---
 
 # AAMAS Topic Selection

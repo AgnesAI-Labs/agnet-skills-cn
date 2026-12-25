@@ -1,6 +1,5 @@
 ---
 name: "ajs-topic-selection"
-name_ar: "اختيار الموضوع AJS"
 description: >-
   Use when deciding whether a sociology project fits the American Journal of Sociology (AJS) and how to frame it. AJS is the discipline's oldest generalist journal, with a premium on theoretical ambition and dialogue with current sociology; the test is general significance plus a portable theoretical payoff, not subfield novelty alone. Helps frame the question; it does not collect data.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ajs
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use ajs topic selection for this task
   - Help me apply ajs topic selection to my current project
 name_zh: "《American Journal of Sociology》选题定位"
-description_ar: "يُستخدم عند تقرير ما إذا كان مشروع علم اجتماع يناسب American Journal of Sociology (AJS) وكيفية تأطيره. AJS أقدم مجلة عامة في التخصص، وتعلي قيمة عالية للطموح النظري والحوار مع علم الاجتماع الراهن؛ والاختبار هو الأهمية العامة مع العائد النظري المحمول، لا الجدة في مجال فرعي وحده. يساعد على تأطير السؤال؛ ولا يجمع البيانات."
 description_zh: "检验社会学项目是否符合 AJS 的定位并打磨问题框架；AJS 是学科历史最久的综合性期刊，看重理论雄心与当下社会学对话，而非子领域内的新颖性。"
 examples_zh:
   - "我这个社会学选题够不够 AJS 的综合性分量，还是更适合专业子刊"
   - "帮我按 AJS 的偏好重写研究问题的提法，突出普遍意义和理论回报"
-examples_ar:
-  - "استخدم اختيار الموضوع AJS لهذه المهمة"
-  - "ساعدني في تطبيق اختيار الموضوع AJS على مشروعي الحالي"
 ---
 
 # Topic Selection & Fit (ajs-topic-selection)

@@ -1,6 +1,5 @@
 ---
 name: competitor-intel-brief
-name_ar: "موجز استخبارات المنافسين"
 description: >-
   Use when the user wants a structured teardown of a real competitor to find
   positioning gaps, pricing signals, channel patterns, vulnerabilities, and a
@@ -12,7 +11,6 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - competitor
   - intel
@@ -21,15 +19,11 @@ examples:
   - Use competitor intel brief for this task
   - Help me apply competitor intel brief to my current project
 name_zh: "竞品情报简报"
-description_ar: "استخدمه عندما يريد المستخدم تفكيكاً منظماً لمنافس حقيقي لإيجاد فجوات التموضع وإشارات التسعير وأنماط القنوات ونقاط الضعف وزاوية هجوم واضحة. ليس لنظرات السوق الواسعة دون منافسين مسمين، أو مقارنة معيارية للتباهي، أو تكهن غير مدعوم."
 description_zh: >-
   针对指定竞品输出结构化拆解简报，分析其定位、定价信号、渠道模式、护城河与漏洞，并给出一个可执行的差异化攻击角度。
 examples_zh:
   - "帮我给竞品 B 做一份情报简报，融资路演时要用"
   - "分析这个竞品的定价和内容渠道，找出我们可以切入的漏洞"
-examples_ar:
-  - "استخدم موجز استخبارات المنافسين لهذه المهمة"
-  - "ساعدني في تطبيق موجز استخبارات المنافسين على مشروعي الحالي"
 ---
 
 # Competitor Intel Brief

@@ -1,6 +1,5 @@
 ---
 name: "smr-empirical-illustration"
-name_ar: "التوضيح التجريبي في SMR"
 description: >-
   Use when building the real-data empirical illustration for a Sociological Methods & Research (SMR) paper — a demonstration that the method changes a substantive conclusion, not a decorative example. Designs the illustration; does not derive properties or design the Monte Carlo.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - smr
   - empirical
@@ -18,14 +16,10 @@ examples:
   - Use smr empirical illustration for this task
   - Help me apply smr empirical illustration to my current project
 name_zh: "《Sociological Methods & Research》实证示例"
-description_ar: "استخدمه عند بناء التوضيح التجريبي بالبيانات الحقيقية لورقة في Sociological Methods & Research (SMR) — برهان يوضح أن الطريقة تغيّر استنتاجًا جوهريًا، لا مثالًا زخرفيًا. يصمّم التوضيح؛ ولا يشتق الخصائص أو يصمّم المحاكاة المونت كارلو."
 description_zh: "设计 SMR 方法论文的真实数据实证示例，主题是让读者看到新方法与既有方法得出不同且更有依据的实质结论，而不是走形式地“顺手跑一组数据”；不涉及性质推导或模拟研究。"
 examples_zh:
   - "帮我给 SMR 方法论文设计一个能显示新方法改变结论的实证示例"
   - "SMR 论文的真实数据部分像走过场，怎么改成有说服力的实证说明"
-examples_ar:
-  - "استخدم التوضيح التجريبي في SMR لهذه المهمة"
-  - "ساعدني في تطبيق التوضيح التجريبي في SMR على مشروعي الحالي"
 ---
 
 # SMR Empirical Illustration

@@ -1,6 +1,5 @@
 ---
 name: markdown-writer
-name_ar: "كاتب Markdown"
 description: >-
   Generates well-structured technical documentation in Markdown. Use when a user
   asks to write docs, create a README, document an API, write a how-to guide,
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 tags:
   - markdown
   - documentation
@@ -24,15 +22,11 @@ examples:
   - Use markdown writer for this task
   - Help me apply markdown writer to my current project
 name_zh: "Markdown 技术文档写作"
-description_ar: "يولّد توثيقًا تقنيًا جيد البنية بصيغة Markdown. استخدمه عندما يطلب المستخدم كتابة وثائق أو إنشاء README أو توثيق API أو كتابة دليل إرشادي أو توليد توثيق تقني أو إنشاء سجل تغييرات أو كتابة ويكي مشروع أو إنتاج أي محتوى Markdown منظم. يتبع أفضل ممارسات التوثيق للوضوح والاكتمال."
 description_zh: >-
   按文档最佳实践生成结构清晰的 Markdown 技术文档，包括 README、API 文档、操作指南、变更日志和项目 wiki。
 examples_zh:
   - "给这个项目写一份 README，包含安装、用法和示例"
   - "根据代码生成 API 文档和一份更新日志"
-examples_ar:
-  - "استخدم كاتب Markdown لهذه المهمة"
-  - "ساعدني في تطبيق كاتب Markdown على مشروعي الحالي"
 ---
 
 # Markdown Writer

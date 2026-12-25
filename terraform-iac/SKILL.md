@@ -1,6 +1,5 @@
 ---
 name: terraform-iac
-name_ar: "Terraform للبنية كشيفرة"
 description: >-
   Manages cloud infrastructure using Terraform (and OpenTofu). Use when the user
   wants to write Terraform configurations, provision cloud resources, manage
@@ -16,7 +15,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - terraform
   - infrastructure-as-code
@@ -27,15 +25,11 @@ examples:
   - Use terraform iac for this task
   - Help me apply terraform iac to my current project
 name_zh: "Terraform 基础设施即代码"
-description_ar: "يدير البنية التحتية السحابية باستخدام Terraform (وOpenTofu). استخدمه عندما يريد المستخدم كتابة تهيئات Terraform، أو توفير موارد سحابية، أو إدارة الحالة، أو إنشاء وحدات، أو إعداد نشر متعدد البيئات، أو استيراد بنية قائمة، أو تصحيح أخطاء plan/apply، أو الترحيل بين المزوّدين، أو تنفيذ أفضل ممارسات IaC. كلمات التفعيل: terraform، opentofu، infrastructure as code، IaC، tf، hcl، terraform module، terraform state، terraform plan، terraform apply، terraform import، cloud provisioning، AWS terraform، GCP terraform، Azure terraform."
 description_zh: >-
   使用 Terraform 或 OpenTofu 管理云基础设施，涵盖配置编写、资源开通、状态管理、模块设计、多环境部署、存量资源导入、plan/apply 报错排查和 IaC 最佳实践。
 examples_zh:
   - "帮我写一套 Terraform 配置，在 AWS 上创建 VPC 和 ECS 集群"
   - "我的 terraform apply 报错了，帮我看看状态文件是不是有问题"
-examples_ar:
-  - "استخدم Terraform للبنية كشيفرة لهذه المهمة"
-  - "ساعدني في تطبيق Terraform للبنية كشيفرة على مشروعي الحالي"
 ---
 
 # Terraform IaC

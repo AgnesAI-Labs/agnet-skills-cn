@@ -1,6 +1,5 @@
 ---
 name: "acr-measurement"
-name_ar: "القياس المحاسبي ACR"
 description: >-
   Use when constructing or auditing accounting measures for 《会计研究》 (Accounting Research) — discretionary accruals (modified Jones), real earnings management (Roychowdhury), conservatism (Basu / C-Score), comparability, disclosure indices, audit-quality and tax-avoidance proxies — so each measure is built transparently and reproducibly. Use before identification.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - acr
   - measurement
@@ -17,14 +15,10 @@ examples:
   - Use acr measurement for this task
   - Help me apply acr measurement to my current project
 name_zh: "《会计研究》度量构造"
-description_ar: "يُستخدم عند بناء أو تدقيق المقاييس المحاسبية لمجلة Accounting Research — الاستحقاقات التقديرية (modified Jones)، وإدارة الأرباح الحقيقية (Roychowdhury)، والتحفظ (Basu / C-Score)، والقابلية للمقارنة، ومؤشرات الإفصاح، ووكلاء جودة التدقيق والتهرب الضريبي — بحيث يُبنى كل مقياس بشفافية وقابلية للتكرار. يُستخدم قبل التعريف السببي."
 description_zh: "在识别之前构造或审查《会计研究》的会计度量：包括修正 Jones 可操纵性应计、Roychowdhury 真实盈余管理、Basu/C-Score 稳健性、可比性、披露指数以及审计质量和避税代理，要求估计模型、粒度与缩尾处理透明可复现。"
 examples_zh:
   - "帮我检查这段修正 Jones 模型可操纵性应计的分年分行业估计是否交代清楚"
   - "审稿人说我的披露指数不可复现，该补充编码手册和一致性检验吗？"
-examples_ar:
-  - "استخدم القياس المحاسبي ACR لهذه المهمة"
-  - "ساعدني في تطبيق القياس المحاسبي ACR على مشروعي الحالي"
 ---
 
 # 会计度量构造（acr-measurement）

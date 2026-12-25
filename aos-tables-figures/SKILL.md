@@ -1,6 +1,5 @@
 ---
 name: "aos-tables-figures"
-name_ar: "جداول وأشكال AOS"
 description: >-
   Use when building the exhibits of an Accounting, Organizations and Society (AOS) manuscript — data-inventory and evidence tables for qualitative work, cell-means and process-test tables for experiments, and figures that carry theoretical weight — in Elsevier-compatible format. Builds exhibits; it does not run the analysis (aos-data-analysis).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - aos
   - tables
@@ -18,14 +16,10 @@ examples:
   - Use aos tables figures for this task
   - Help me apply aos tables figures to my current project
 name_zh: "《Accounting, Organizations and Society》图表制作"
-description_ar: "يُستخدم عند بناء المعروضات لمخطوطة Accounting, Organizations and Society (AOS) — جداول جرد البيانات والأدلة للعمل النوعي، وجداول متوسطات الخلايا واختبارات العمليات للتجارب، والأشكال ذات الثقل النظري — بصيغة متوافقة مع Elsevier. يبني المعروضات؛ ولا يجري التحليل (aos-data-analysis)."
 description_zh: "为《Accounting, Organizations and Society》稿件制作承载论证的图表：定性田野研究的数据清单表与证据表、实验的单元均值与过程检验表，以及具有理论分量的图示，并按 Elsevier 格式要求排好。"
 examples_zh:
   - "我的 AOS 田野论文有很多访谈引文，帮我设计一张能回应数据量够不够质疑的数据清单表"
   - "AOS 行为实验的结果表怎么排单元均值和对比检验才清楚？"
-examples_ar:
-  - "استخدم جداول وأشكال AOS لهذه المهمة"
-  - "ساعدني في تطبيق جداول وأشكال AOS على مشروعي الحالي"
 ---
 
 # Tables & Figures (aos-tables-figures)

@@ -1,6 +1,5 @@
 ---
 name: "aejpol-workflow"
-name_ar: "سير عمل AEJ: Policy"
 description: >-
   Use when deciding which aejpol-* sub-skill to invoke next, or when sequencing manuscript work from topic selection through rebuttal for an AEJ: Economic Policy manuscript. Routes — it does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - aejpol
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use aejpol workflow for this task
   - Help me apply aejpol workflow to my current project
 name_zh: "《American Economic Journal: Economic Policy》项目流程"
-description_ar: "يُستخدم عند تقرير أي مهارة فرعية aejpol-* تستدعيها تاليًا، أو عند تسلسل عمل المخطوطة من اختيار الموضوع حتى الرد لمخطوطة AEJ: Economic Policy. يوجّه — ولا يستبدل — المهارات المتخصصة."
 description_zh: "《American Economic Journal: Economic Policy》（AEJ: Economic Policy）投稿的流程路由：根据当前阶段指向相应的 aejpol-* 子技能，串起从选题、识别、福利模型、稳健性到投稿和修回的路径，不替代专项技能。"
 examples_zh:
   - "刚开始做一篇 AEJ Policy 的实证论文，流程上先做哪一步？"
   - "稿件进入 R&R 了，AEJ Policy 流程里接下来该用哪些技能？"
-examples_ar:
-  - "استخدم سير عمل AEJ: Policy لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل AEJ: Policy على مشروعي الحالي"
 ---
 
 # AEJ: Policy Workflow Router (aejpol-workflow)

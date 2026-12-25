@@ -1,6 +1,5 @@
 ---
 name: ccpa-compliance
-name_ar: "الامتثال لـ CCPA"
 description: >-
   Builds California Consumer Privacy Act (CCPA, as amended by CPRA) compliance
   features: consumer request handling, opt-out of sale/sharing, Global Privacy
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - ccpa
   - cpra
@@ -24,15 +22,11 @@ examples:
   - Use ccpa compliance for this task
   - Help me apply ccpa compliance to my current project
 name_zh: "CCPA 合规"
-description_ar: "يبني ميزات الامتثال لقانون خصوصية المستهلك في كاليفورنيا (CCPA، بحسب تعديل CPRA): معالجة طلبات المستهلكين، وإلغاء الاشتراك في البيع/المشاركة، واكتشاف Global Privacy Control ومحتوى إشعار الخصوصية. تُستخدم عند خدمة مستخدمي كاليفورنيا، أو بناء ميزات خصوصية، أو تنفيذ حقوق بيانات المستهلك، أو الرد على طلبات أصحاب البيانات."
 description_zh: >-
   为面向加州用户的产品构建 CCPA/CPRA 合规功能，包括消费者数据权利请求处理、出售与共享退出、GPC 信号识别和隐私声明内容。
 examples_zh:
   - "给网站加一个 Do Not Sell or Share 链接并支持 GPC 信号识别"
   - "帮我搭一个处理加州用户数据访问和删除请求的 API"
-examples_ar:
-  - "استخدم الامتثال لـ CCPA لهذه المهمة"
-  - "ساعدني في تطبيق الامتثال لـ CCPA على مشروعي الحالي"
 ---
 
 # CCPA / CPRA Compliance

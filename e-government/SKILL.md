@@ -1,6 +1,5 @@
 ---
 name: "e-government"
-name_ar: "الحكومة الإلكترونية"
 description: >-
   Use when targeting 《电子政务》(E-Government — 中国科学院主管、中国科学院文献情报中心主办, 2004 年创刊) or deciding whether a Chinese digital-government/e-governance manuscript fits this journal. Encodes the journal's fit, framing, abstract/citation house style, multi-stage review, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,21 +8,16 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - government
 examples:
   - Use e government for this task
   - Help me apply e government to my current project
 name_zh: "《电子政务》投稿定位"
-description_ar: "استخدمها عند استهداف مجلة «الحكومة الإلكترونية» (E-Government — بإشراف الأكاديمية الصينية للعلوم، وتديرها مكتبة العلوم الوطنية التابعة للأكاديمية، تأسست 2004) أو تقرير ما إذا كانت مخطوطة صينية في الحكومة الرقمية/الإدارة الإلكترونية تناسب هذه المجلة. ترمّز ملاءمة المجلة، وتأطيرها، وأسلوب الملخص/الاستشهاد الداخلي، والمراجعة متعددة المراحل، وإعادة التحقق الرسمي عند التقديم، واستدلالات الرفض المكتبي."
 description_zh: "《电子政务》中文稿件的选刊定位与改写工具：判断选题是否契合政务数据治理、数字政府与平台监管等方向，核对摘要与引注体例、多阶段审稿流程，并列出常见拒稿风险和改投建议。"
 examples_zh:
   - "我这篇写基层数字治理的论文适不适合投《电子政务》？"
   - "按《电子政务》的摘要格式和引注规范检查稿件，并说说哪些地方容易被拒"
-examples_ar:
-  - "استخدم الحكومة الإلكترونية لهذه المهمة"
-  - "ساعدني في تطبيق الحكومة الإلكترونية على مشروعي الحالي"
 ---
 
 # 《电子政务》投稿（e-government）

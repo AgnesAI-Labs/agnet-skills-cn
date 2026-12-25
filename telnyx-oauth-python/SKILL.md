@@ -1,6 +1,5 @@
 ---
 name: "telnyx-oauth-python"
-name_ar: "OAuth — Python SDK"
 description: >-
   Implement OAuth 2.0 authentication flows for Telnyx API access. This skill provides Python SDK examples.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - oauth
@@ -18,14 +16,10 @@ examples:
   - Use telnyx oauth python for this task
   - Help me apply telnyx oauth python to my current project
 name_zh: "Telnyx OAuth 2.0 认证（Python）"
-description_ar: "نفّذ تدفقات مصادقة OAuth 2.0 للوصول إلى Telnyx API. توفّر هذه المهارة أمثلة Python SDK."
 description_zh: "通过 Telnyx Python SDK 实现 Telnyx API 的 OAuth 2.0 认证流程，获取和刷新访问令牌并用于 API 调用，附带客户端初始化与 429/422/401 错误捕获。"
 examples_zh:
   - "用 Python SDK 实现 Telnyx API 的 OAuth 2.0 取令牌和刷新流程"
   - "用 Python SDK，帮我排查 OAuth 访问令牌过期后调用 Telnyx API 返回 401 的问题"
-examples_ar:
-  - "استخدم OAuth — Python SDK لهذه المهمة"
-  - "ساعدني في تطبيق OAuth — Python SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

@@ -1,6 +1,5 @@
 ---
 name: unkey
-name_ar: "إدارة مفاتيح API عبر Unkey"
 description: >-
   Unkey is an open-source API key management service: it issues, verifies and
   revokes API keys with built-in rate limits, usage credits, expiry, roles and
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - api-keys
   - authentication
@@ -24,15 +22,11 @@ examples:
   - Use unkey for this task
   - Help me apply unkey to my current project
 name_zh: "Unkey API 密钥管理"
-description_ar: "Unkey خدمة مفتوحة المصدر لإدارة مفاتيح API: تُصدر مفاتيح API وتتحقق منها وتبطلها مع حدود معدل مدمجة وأرصدة استخدام وانتهاء صلاحية وأدوار وصلاحيات. يُستخدم عندما يريد المستخدم إضافة مصادقة مفاتيح API إلى واجهة API أو إصدار مفاتيح للعملاء أو تحديد المعدل لكل مفتاح أو قياس الاستخدام أو تدوير المفاتيح أو استضافة بنية المفاتيح ذاتياً بدلاً من بنائها."
 description_zh: >-
   Unkey 是开源 API 密钥管理服务，可签发、校验和吊销密钥，内置按密钥限流、用量额度、过期时间以及角色权限，适用于给 API 增加密钥认证或给客户发放密钥。
 examples_zh:
   - "给客户 42 签发一个生产环境 API 密钥，限制每分钟 100 次、总量 1 万次"
   - "帮我给 API 路由接入 Unkey 校验，正确返回 401、403 和 429"
-examples_ar:
-  - "استخدم إدارة مفاتيح API عبر Unkey لهذه المهمة"
-  - "ساعدني في تطبيق إدارة مفاتيح API عبر Unkey على مشروعي الحالي"
 ---
 
 # Unkey — API Key Management

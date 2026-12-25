@@ -1,6 +1,5 @@
 ---
 name: "international-conference-on-discovery-science"
-name_ar: "المؤتمر الدولي لعلوم الاكتشاف"
 description: >-
   Use when targeting International Conference on Discovery Science (Discovery Science) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for discovery science.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - international
   - conference
@@ -19,14 +17,10 @@ examples:
   - Use international conference on discovery science for this task
   - Help me apply international conference on discovery science to my current project
 name_zh: "Discovery Science 会议匹配"
-description_ar: "استخدمه عند الاستهداف في المؤتمر الدولي لعلوم الاكتشاف (Discovery Science) أو عند تقرير مدى ملاءمة مخطوطة علوم حاسوب لهذه المنصة. يرمّز ملاءمة المؤتمر وتأطيره ومستوى الأدلة وفحوص دورة التقديم ونهج الرد على المراجعات ومخاطر الرفض الأولي لعلوم الاكتشاف."
 description_zh: "判断自动化发现、数据驱动科学推断、可解释模式与知识发现流程论文是否适合投 Discovery Science：要求论文讲的是科学发现过程而非又一个预测模型，并涵盖投稿周期、审稿回复和桌拒风险。"
 examples_zh:
   - "我的可解释科学发现流程论文适合投 Discovery Science 吗？"
   - "帮我按 Discovery Science 的偏好评估这篇数据驱动推断研究的定位"
-examples_ar:
-  - "استخدم المؤتمر الدولي لعلوم الاكتشاف لهذه المهمة"
-  - "ساعدني في تطبيق المؤتمر الدولي لعلوم الاكتشاف على مشروعي الحالي"
 ---
 
 # International Conference on Discovery Science (Discovery Science)

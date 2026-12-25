@@ -1,6 +1,5 @@
 ---
 name: "plos-biology"
-name_ar: "PLOS Biology"
 description: >-
   Use when targeting PLOS Biology (PLOS Biol) or deciding whether a general biology manuscript fits this open-access venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, transparency culture, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - plos
   - biology
@@ -17,14 +15,10 @@ examples:
   - Use plos biology for this task
   - Help me apply plos biology to my current project
 name_zh: "《PLOS Biology》期刊匹配"
-description_ar: "استخدمه عند استهداف PLOS Biology (PLOS Biol) أو تقرير ما إذا كانت مخطوطة في الأحياء العامة تناسب هذه الجهة المفتوحة الوصول. يتضمن ملاءمة الدورية والتأطير ومعيار المنهجية والأدلة وأسلوب الدورية وثقافة الشفافية وإعادة الفحص الرسمي عند الإرسال وتقنيات الرفض المكتبي."
 description_zh: "评估普通生物学稿件是否适合开放获取旗舰刊 PLOS Biology：覆盖从细胞分子到生态、演化、神经和系统生物学，看重科学严谨性、完整性及数据共享与报告透明的编辑文化，并给出定位与直接拒稿风险。"
 examples_zh:
   - "我的细胞生物学论文适合投 PLOS Biology 吗"
   - "帮我按 PLOS Biology 的数据透明和报告规范检查这篇稿件"
-examples_ar:
-  - "استخدم PLOS Biology لهذه المهمة"
-  - "ساعدني في تطبيق PLOS Biology على مشروعي الحالي"
 ---
 
 # PLOS Biology (plos-biology)

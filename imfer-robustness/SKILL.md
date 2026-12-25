@@ -1,6 +1,5 @@
 ---
 name: "imfer-robustness"
-name_ar: "متانة IMF Economic Review"
 description: >-
   Use when an IMF Economic Review (IMFER) manuscript's headline cross-country estimate must be shown to survive specification, sample, country-composition, and inference choices before submission or in an R&R. Builds the robustness suite a dual academic/policy referee expects; it does not establish identification (imfer-identification) or format exhibits (imfer-tables-figures).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - imfer
   - robustness
@@ -17,14 +15,10 @@ examples:
   - Use imfer robustness for this task
   - Help me apply imfer robustness to my current project
 name_zh: "《IMF Economic Review》稳健性检验"
-description_ar: "استخدمه عندما يجب إظهار أن التقدير الرئيسي عبر الدول لمخطوطة IMF Economic Review (IMFER) يصمد لاختيارات المواصفات والعينة وتكوين الدول والاستدلال قبل التقديم أو في R&R. يبني مجموعة المتانة التي يتوقعها محكم مزدوج أكاديمي/سياسي؛ ولا يثبت التعريف (imfer-identification) ولا ينسق العروض (imfer-tables-figures)."
 description_zh: "为 IMF Economic Review 的核心跨国估计设计稳健性检验组合：覆盖设定、样本、国家构成、汇率与平减约定及推断方式，排除少数国家或单一危机事件的驱动，并说明结论在合理替代方案下仍能指导政策。"
 examples_zh:
   - "审稿人怀疑我的 IMF Economic Review 结果由几个国家驱动，帮我设计国家构成和样本窗口的稳健性检验"
   - "帮我给核心估计补齐 IMF Economic Review 审稿人期待的稳健性组合"
-examples_ar:
-  - "استخدم متانة IMF Economic Review لهذه المهمة"
-  - "ساعدني في تطبيق متانة IMF Economic Review على مشروعي الحالي"
 ---
 
 # Robustness Suite (imfer-robustness)

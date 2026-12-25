@@ -1,6 +1,5 @@
 ---
 name: "kdd-author-response"
-name_ar: "رد المؤلفين في KDD"
 description: >-
   Use when drafting KDD rebuttals on OpenReview, where authors answer each review under a no-hyperlink rule, cannot upload revisions, and write for the area chair who recommends Accept, Reject, or Resubmit. Covers evidence-anchoring without links, per-reviewer triage, and turning a likely Resubmit into next-cycle material at ACM SIGKDD.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - kdd
   - author
@@ -18,14 +16,10 @@ examples:
   - Use kdd author response for this task
   - Help me apply kdd author response to my current project
 name_zh: "KDD 作者答复"
-description_ar: "استخدمها عند صياغة ردود KDD على OpenReview، حيث يجيب المؤلفون على كل مراجعة تحت قاعدة منع الروابط التشعبية، ولا يمكنهم رفع نسخ منقحة، ويكتبون لرئيس المجال الذي يوصي بالقبول أو الرفض أو إعادة التقديم. تغطي تثبيت الأدلة دون روابط، والفرز بحسب كل محكّم، وتحويل نتيجة Resubmit المحتملة إلى مادة للدورة التالية في ACM SIGKDD."
 description_zh: "针对 KDD 在 OpenReview 上的逐篇审稿意见起草答复，在禁止超链接、不能上传修订稿的规则下用行号和证据锚定回应，面向决定 Accept、Reject 或 Resubmit 的领域主席做取舍，并规划 Resubmit 后的下一轮投稿。"
 examples_zh:
   - "收到 KDD 的三份审稿意见了，帮我按无链接规则起草逐条答复"
   - "这次 KDD 大概率是 Resubmit，帮我把审稿意见转成下一轮的修改清单"
-examples_ar:
-  - "استخدم رد المؤلفين في KDD لهذه المهمة"
-  - "ساعدني في تطبيق رد المؤلفين في KDD على مشروعي الحالي"
 ---
 
 # KDD Author Response

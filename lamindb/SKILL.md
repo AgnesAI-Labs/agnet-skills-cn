@@ -1,6 +1,5 @@
 ---
 name: lamindb
-name_ar: "LaminDB"
 description: >-
   Manages biological datasets and models with LaminDB, including artifact
   registration, lineage tracking, schema validation, Bionty ontology annotation,
@@ -12,22 +11,17 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - lamindb
 examples:
   - Use lamindb for this task
   - Help me apply lamindb to my current project
 name_zh: "LaminDB 生物数据管理"
-description_ar: "يدير مجموعات البيانات والنماذج البيولوجية باستخدام LaminDB، بما يشمل تسجيل المصنوعات وتتبع النسب والتحقق من المخططات ووسم أونتولوجيا Bionty والاستعلام والبحث والمجموعات والفروع والتخزين وتكاملات سير العمل. استخدمه لتنسيق بيانات بيولوجية قابلة للتكرار أو لبحيرة بيانات LaminDB."
 description_zh: >-
   使用 LaminDB 管理生物数据集和模型，涵盖数据注册、血缘追踪、schema 校验、Bionty 本体注释、查询检索、集合分支与存储集成。
 examples_zh:
   - "用 LaminDB 注册这批单细胞 AnnData 数据，并加上 Bionty 本体注释"
   - "查询 LaminDB 里所有带标记的产物，追踪某个分析脚本的输入输出血缘"
-examples_ar:
-  - "استخدم LaminDB لهذه المهمة"
-  - "ساعدني في تطبيق LaminDB على مشروعي الحالي"
 ---
 
 # LaminDB

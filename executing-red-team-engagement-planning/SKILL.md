@@ -1,6 +1,5 @@
 ---
 name: "executing-red-team-engagement-planning"
-name_ar: "تخطيط مهمة الفريق الأحمر"
 description: >-
   Build the foundational red team engagement plan - scope definition, Rules of Engagement (restrictions, communication plan, emergency stop procedures, legal authorization), MITRE ATT&CK-aligned threat profile selection, and operational timelines - producing an engagement brief for stakeholder approval. Use before any offensive testing begins, when scoping a full-scope, assumed-breach, objective-based, or purple-team engagement.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - executing
   - red
@@ -20,14 +18,10 @@ examples:
   - Use executing red team engagement planning for this task
   - Help me apply executing red team engagement planning to my current project
 name_zh: "红队项目规划"
-description_ar: "يبني خطة مشاركة الفريق الأحمر الأساسية — تحديد النطاق، وقواعد الاشتباك (القيود، وخطة الاتصال، وإجراءات الإيقاف الطارئ، والتصريح القانوني)، واختيار ملف التهديد المتوافق مع MITRE ATT&CK، والجداول الزمنية التشغيلية — وينتج موجز مشاركة لموافقة أصحاب المصلحة. يُستخدم قبل بدء أي اختبار هجومي، أو عند تحديد نطاق مشاركة كاملة أو بفرض الاختراق أو قائمة على الأهداف أو لفريق أرجواني."
 description_zh: "在攻击测试开始前制定红队参与计划，包括范围定义、交战规则（限制、沟通计划、紧急停止流程、法律授权）、MITRE ATT&CK 对齐的威胁画像选择和行动时间线，产出供利益相关方审批的项目简报。"
 examples_zh:
   - "帮我起草一份全范围红队项目的交战规则和授权范围文档"
   - "规划一次假设失陷的紫队演练，确定威胁画像和时间线"
-examples_ar:
-  - "استخدم تخطيط مهمة الفريق الأحمر لهذه المهمة"
-  - "ساعدني في تطبيق تخطيط مهمة الفريق الأحمر على مشروعي الحالي"
 ---
 # Executing Red Team Engagement Planning
 

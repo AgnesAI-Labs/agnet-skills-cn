@@ -1,6 +1,5 @@
 ---
 name: kotlin-multiplatform
-name_ar: "Kotlin متعدد المنصات (KMP)"
 description: >-
   Kotlin Multiplatform (KMP) is JetBrains' technology for sharing Kotlin code
   between Android, iOS, web, and desktop applications while keeping the UI
@@ -15,7 +14,6 @@ license: Apache-2.0
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - kotlin
   - kmp
@@ -26,15 +24,11 @@ examples:
   - Use kotlin multiplatform for this task
   - Help me apply kotlin multiplatform to my current project
 name_zh: "Kotlin Multiplatform 跨平台开发"
-description_ar: "Kotlin Multiplatform (KMP) تقنية من JetBrains لمشاركة شيفرة Kotlin بين تطبيقات Android وiOS والويب وسطح المكتب مع إبقاء واجهة المستخدم أصلية على كل منصة. استخدم هذه المهارة عند طلب إعداد وحدة KMP مشتركة، أو مشاركة منطق الأعمال أو الشبكة أو طبقة البيانات بين Android وiOS، أو كتابة تعريفات expect/actual، أو استخدام Ktor أو SQLDelight في commonMain، أو كتابة ViewModel مشترك، أو اختبار الشيفرة المشتركة، أو ترحيل مشروع KMP إلى Android Gradle Plugin 9."
 description_zh: >-
   用 JetBrains 的 Kotlin Multiplatform 在 Android、iOS、Web 和桌面间共享业务逻辑与数据层，涵盖 expect/actual、Ktor、SQLDelight、共享 ViewModel 及 AGP 9 升级。
 examples_zh:
   - "建一个 KMP 共享模块，用 Ktor 和 SQLDelight 写网络层和本地数据库"
   - "帮我写共享仓库的单元测试，不用启动模拟器"
-examples_ar:
-  - "استخدم Kotlin متعدد المنصات (KMP) لهذه المهمة"
-  - "ساعدني في تطبيق Kotlin متعدد المنصات (KMP) على مشروعي الحالي"
 ---
 
 # Kotlin Multiplatform — Shared Business Logic for Mobile

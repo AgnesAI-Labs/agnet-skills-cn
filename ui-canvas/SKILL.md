@@ -1,23 +1,17 @@
 ---
 name: ui-canvas
-name_ar: "لوحة واجهة المستخدم"
 name_zh: "UI 画布预览"
-description_ar: "اعرض نموذج مكوّن واجهة المستخدم في لوحة قماشية بالمتصفح المحلي حيث يحرّره الإنسان مباشرة (نقل، تغيير حجم، تحرير النص، حذف، إعادة تنسيق)، ويبدّل بين أحجام العرض للجوال وسطح المكتب والمخصّصة، ويختبره، ويتحدث معك، ثم ينقر «حفظ وإنهاء». بعد ذلك تحوّل الترميز المصدَّر المعدَّل إلى مكوّن جاهز للإنتاج. يُستخدم قبل الالتزام أو إعادة بناء ميزة لمجرد التحقق من تغيير بصري."
 description: Preview a UI component mockup in a local browser canvas where the human directly edits it (move, resize, edit text, delete, restyle), switches mobile/desktop/custom viewports, tests it, chats with you, and clicks Save and Finish. You then turn the exported edited markup into the production component. Use before committing or rebuilding a feature just to check a visual change.
 description_zh: "先批准后构建的 UI 工作循环：先写一个自包含的 HTML mockup，用户在浏览器画布里像建站工具一样直接编辑（移动、缩放、改文字、重样式），保存后你把导出的标记转成正式组件。只想确认视觉效果时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 examples:
   - "Mock this component up on the canvas first"
   - "Let them tweak the layout before building"
 examples_zh:
   - "先在画布上出个组件草图"
   - "让用户先调好布局再动工"
-examples_ar:
-  - "اعرض هذا المكوّن على اللوحة القماشية أولاً"
-  - "دعهم يعدّلون التخطيط قبل البناء"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

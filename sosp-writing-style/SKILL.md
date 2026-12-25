@@ -1,6 +1,5 @@
 ---
 name: "sosp-writing-style"
-name_ar: "أسلوب كتابة SOSP"
 description: >-
   Use when drafting or revising SOSP prose — leading with a design principle rather than a feature list, building the intro's problem-to-insight arc, budgeting 12 dense two-column pages across design and evaluation, writing figures that argue, and keeping claims inside what the measurements support.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - sosp
   - style
@@ -17,14 +15,10 @@ examples:
   - Use sosp writing style for this task
   - Help me apply sosp writing style to my current project
 name_zh: "ACM SOSP 写作风格"
-description_ar: "استخدمه عند صياغة أو تنقيح نثر SOSP — البدء بمبدأ تصميم لا بقائمة ميزات، وبناء قوس من المشكلة إلى الرؤية في المقدمة، وتوزيع 12 صفحة كثيفة بعمودين على التصميم والتقييم، وكتابة أشكال تجادل، وإبقاء الادعاءات ضمن ما تدعمه القياسات."
 description_zh: "起草或修改 SOSP 论文的写法：以设计原理而非功能列表开头，构建从问题到洞见的引言弧线，在 12 页双栏篇幅中平衡系统设计与评测，画能说话且论证有力的图，并让每句主张不超出测量支持。"
 examples_zh:
   - "帮我改写 SOSP 论文引言，突出设计原理而非功能清单"
   - "帮我按 SOSP 写作风格调整实验图和论证边界"
-examples_ar:
-  - "استخدم أسلوب كتابة SOSP لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب كتابة SOSP على مشروعي الحالي"
 ---
 
 # SOSP Writing Style

@@ -1,6 +1,5 @@
 ---
 name: "spq-research-design"
-name_ar: "تصميم البحث في SPQ"
 description: >-
   Use when defending the research design of a Social Psychology Quarterly (SPQ) manuscript — laboratory and survey experiments (group processes, status), survey and secondary-data analysis (social structure and personality), or observation/ethnography and interviews (symbolic interaction). SPQ judges each tradition on its own terms but always asks how the design captures the link between structure and the individual. Strengthens the design; it does not write code.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - spq
   - research
@@ -18,14 +16,10 @@ examples:
   - Use spq research design for this task
   - Help me apply spq research design to my current project
 name_zh: "《Social Psychology Quarterly》研究设计"
-description_ar: "استخدمه عند الدفاع عن تصميم البحث لمخطوطة في Social Psychology Quarterly (SPQ) — التجارب المخبرية والمسحية (عمليات الجماعة، المكانة)، أو تحليل المسوح والبيانات الثانوية (البنية الاجتماعية والشخصية)، أو الملاحظة/الإثنوغرافيا والمقابلات (التفاعل الرمزي). تحكم SPQ على كل تقليد بشروطه لكنها تسأل دائمًا كيف يلتقط التصميم الرابط بين البنية والفرد. يقوّي التصميم؛ ولا يكتب شيفرة."
 description_zh: "论证 SPQ 稿件的研究设计：实验室或调查实验、调查与二手数据分析、观察与访谈民族志分别按各传统标准评判，但都要说明设计如何抓住社会结构到个体之间的联结。"
 examples_zh:
   - "帮我检查这篇 SPQ 投稿的实验设计能否说明结构与个体的联系"
   - "我的 SPQ 稿件用访谈材料，怎么论证研究设计的可信度"
-examples_ar:
-  - "استخدم تصميم البحث في SPQ لهذه المهمة"
-  - "ساعدني في تطبيق تصميم البحث في SPQ على مشروعي الحالي"
 ---
 
 # Research Design (spq-research-design)

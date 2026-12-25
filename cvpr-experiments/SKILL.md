@@ -1,6 +1,5 @@
 ---
 name: "cvpr-experiments"
-name_ar: "تجارب CVPR"
 description: >-
   Use when designing or auditing the experimental program of a CVPR paper, covering benchmark and baseline selection under matched-compute fairness, the ablation study reviewers treat as mandatory, qualitative and failure-case evidence, efficiency metrics tied to the Compute Reporting Form, and generalization tests beyond a single dataset.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cvpr
   - experiments
@@ -17,14 +15,10 @@ examples:
   - Use cvpr experiments for this task
   - Help me apply cvpr experiments to my current project
 name_zh: "CVPR 实验设计"
-description_ar: "استخدمه عند تصميم أو تدقيق البرنامج التجريبي لورقة CVPR، ويغطي اختيار المعايير وخطوط الأساس في ظل إنصاف الحوسبة المتطابقة، ودراسة الاستئصال التي يعاملها المراجعون كإلزامية، والأدلة النوعية وحالات الفشل، ومقاييس الكفاءة المرتبطة بـ Compute Reporting Form، واختبارات التعميم خارج مجموعة بيانات واحدة."
 description_zh: "设计或审查 CVPR 论文的实验方案：在算力匹配公平原则下选基准和基线，补齐审稿人视为必需的消融实验、定性结果与失败案例证据，给出与 Compute Reporting Form 挂钩的效率指标，并在多个数据集上验证泛化性，回答有效、为何有效、何时失败、成本多少。"
 examples_zh:
   - "帮我按 CVPR 的标准审查实验部分，看看基线算力是否对齐、消融够不够"
   - "CVPR 审稿人一定会看消融和失败案例，帮我设计这两组实验和效率报告"
-examples_ar:
-  - "استخدم تجارب CVPR لهذه المهمة"
-  - "ساعدني في تطبيق تجارب CVPR على مشروعي الحالي"
 ---
 
 # CVPR Experiments

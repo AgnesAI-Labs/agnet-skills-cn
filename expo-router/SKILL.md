@@ -1,23 +1,17 @@
 ---
 name: expo-router
-name_ar: "موجّه Expo Router"
 name_zh: "Expo Router 导航"
-description_ar: "التنقل والتوجيه في Expo Router. يغطي المسارات القائمة على الملفات والمجموعات والمسارات الديناميكية وتنظيم المجلدات وLink مع المعاينات وقوائم السياق وStack الأصلية وعناوين الصفحات والنوافذ المنبثقة وأوراق النماذج وNativeTabs والترويسات وأشرطة الأدوات وأشرطة البحث في الترويسات."
 description: Navigation and routing for Expo Router. Covers file-based routes, groups and dynamic routes, folder organization, Link with previews and context menus, native Stack, page titles, modals and form sheets, NativeTabs, headers and toolbars, and header search bars.
 description_zh: "Expo Router 的导航与路由：文件式路由、分组与动态路由、Link 预览与上下文菜单、原生 Stack、模态与表单页、NativeTabs、页头工具栏与搜索栏。页面样式走 expo-native-ui。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Set up nested stacks and tabs"
   - "Open this route as a form sheet"
 examples_zh:
   - "配一下嵌套的 Stack 和 Tab"
   - "把这个路由用表单页方式打开"
-examples_ar:
-  - "أعدّ مكدسات وتبويبات متداخلة"
-  - "افتح هذا المسار كورقة نموذج"
 author: Expo
 version: 1.0.0
 tags:

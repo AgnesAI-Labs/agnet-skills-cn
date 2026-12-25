@@ -1,6 +1,5 @@
 ---
 name: flask
-name_ar: "إطار Flask"
 description: >-
   Flask is a lightweight Python web framework built on Werkzeug and Jinja2; it
   gives you routing, requests, templates and a test client and leaves the rest
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - python
   - web
@@ -25,15 +23,11 @@ examples:
   - Use flask for this task
   - Help me apply flask to my current project
 name_zh: "Flask Web 开发"
-description_ar: "Flask إطار ويب خفيف لـ Python مبني على Werkzeug وJinja2؛ يوفّر التوجيه والطلبات والقوالب وعميل اختبار ويترك الباقي للإضافات. استخدم هذه المهارة عندما يريد المستخدم بناء تطبيق Flask أو API بصيغة JSON، أو إعداد مصنع تطبيق (application factory) مع blueprints، أو إضافة Flask-SQLAlchemy أو Flask-Migrate أو Flask-Login، أو كتابة اختبارات pytest لتطبيق Flask، أو تشغيله بـ CLI ‏flask وgunicorn."
 description_zh: >-
   使用轻量级 Python Web 框架 Flask 构建应用和 JSON API，涵盖应用工厂与蓝图组织、Flask-SQLAlchemy、Flask-Migrate、Flask-Login 集成、pytest 测试以及用 flask CLI 和 gunicorn 运行。
 examples_zh:
   - "帮我搭一个用应用工厂和蓝图组织的 Flask 项目结构"
   - "给这个 Flask 应用加上 SQLAlchemy 模型和登录功能，并补上 pytest 测试"
-examples_ar:
-  - "استخدم إطار Flask لهذه المهمة"
-  - "ساعدني في تطبيق إطار Flask على مشروعي الحالي"
 ---
 
 # Flask

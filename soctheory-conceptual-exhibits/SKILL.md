@@ -1,6 +1,5 @@
 ---
 name: "soctheory-conceptual-exhibits"
-name_ar: "المعروضات المفهومية في Sociological Theory"
 description: >-
   Use when building the figures and typologies of a Sociological Theory (ST) manuscript — mechanism diagrams, process models, 2x2 typologies, and concept maps that carry theoretical work (never regression tables or data plots). Designs conceptual exhibits; it does NOT build the underlying theory (soctheory-theory-construction) or write the prose (soctheory-writing-style).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - soctheory
   - conceptual
@@ -18,14 +16,10 @@ examples:
   - Use soctheory conceptual exhibits for this task
   - Help me apply soctheory conceptual exhibits to my current project
 name_zh: "《Sociological Theory》概念图表"
-description_ar: "استخدمه عند بناء الأشكال والأنماط التصنيفية لمخطوطة Sociological Theory (ST) — مخططات الآليات ونماذج العمليات وتصنيفات 2x2 وخرائط المفاهيم التي تحمل عملًا نظريًا (وليست أبدًا جداول انحدار أو مخططات بيانات). يصمّم المعروضات المفهومية؛ ولا يبني النظرية الأساسية (soctheory-theory-construction) أو يكتب النص (soctheory-writing-style)."
 description_zh: "设计承载《Sociological Theory》论文理论工作的图示：机制图、过程模型、2×2 类型学与概念地图，要求每个格子都是界定清晰的概念，而不是回归表或数据图。"
 examples_zh:
   - "帮我把这篇社会学理论论文的机制画成清晰的示意图"
   - "我的类型图每个格子分不清，帮我按 ST 的概念展品要求重做"
-examples_ar:
-  - "استخدم المعروضات المفهومية في Sociological Theory لهذه المهمة"
-  - "ساعدني في تطبيق المعروضات المفهومية في Sociological Theory على مشروعي الحالي"
 ---
 
 # Conceptual Exhibits: Typologies, Mechanism Diagrams, Process Models (soctheory-conceptual-exhibits)

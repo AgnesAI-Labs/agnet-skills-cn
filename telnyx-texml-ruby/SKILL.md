@@ -1,6 +1,5 @@
 ---
 name: "telnyx-texml-ruby"
-name_ar: "TeXML — Ruby SDK"
 description: >-
   Build voice applications using TeXML markup language (TwiML-compatible). Manage applications, calls, conferences, recordings, queues, and streams. This skill provides Ruby SDK examples.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - texml
@@ -18,14 +16,10 @@ examples:
   - Use telnyx texml ruby for this task
   - Help me apply telnyx texml ruby to my current project
 name_zh: "Telnyx TeXML 语音应用（Ruby）"
-description_ar: "ابنِ تطبيقات صوتية بلغة ترميز TeXML (المتوافقة مع TwiML). أدِر التطبيقات والمكالمات والمؤتمرات والتسجيلات والطوابير والتدفقات. توفّر هذه المهارة أمثلة Ruby SDK."
 description_zh: "Ruby 项目接入 TeXML 语音应用时可参考该技能，覆盖应用配置、呼叫控制、会议、录音、队列与流的创建和查询。"
 examples_zh:
   - "Ruby 里怎么注册 TeXML 应用并查询通话记录"
   - "用 Ruby SDK 管理 TeXML 的会议和录音"
-examples_ar:
-  - "استخدم TeXML — Ruby SDK لهذه المهمة"
-  - "ساعدني في تطبيق TeXML — Ruby SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

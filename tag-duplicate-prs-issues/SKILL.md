@@ -1,23 +1,17 @@
 ---
 name: tag-duplicate-prs-issues
-name_ar: "وسم طلبات الدمج والقضايا المكررة"
 name_zh: "重复 PR/issue 归并"
-description_ar: "استخدم gitcrawl للبحث عن طلبات الدمج/القضايا المكررة في OpenClaw، وتجميع العمل المرتبط في prtags، ومزامنة حالة التكرار إلى GitHub."
 description: Use gitcrawl to search duplicate OpenClaw PRs/issues, group related work in prtags, and sync duplicate state to GitHub.
 description_zh: "维护者的重复判定与归组：用 gitcrawl 搜重复的 OpenClaw PR/issue、在 prtags 中分组相关工作并把重复状态同步回 GitHub；只做分诊归组，不评审实现质量。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Is this PR a duplicate of existing work?"
   - "Group these related issues together"
 examples_zh:
   - "这个 PR 是不是和已有的重复？"
   - "把这几个相关 issue 归成一组"
-examples_ar:
-  - "هل طلب الدمج هذا مكرر لعمل قائم؟"
-  - "جمّع هذه القضايا المرتبطة معًا"
 author: OpenClaw
 version: 1.0.0
 tags:

@@ -1,6 +1,5 @@
 ---
 name: "jpart-transparency-and-data"
-name_ar: "الشفافية والبيانات في JPART"
 description: >-
   Use when preparing the data and replication materials for a Journal of Public Administration Research and Theory (JPART) manuscript. JPART requires authors, where ethically possible, to publicly release all data and software code as a condition of publication, with a mandatory Data Availability Statement. Prepares the package; it does not waive requirements.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jpart
   - transparency
@@ -18,14 +16,10 @@ examples:
   - Use jpart transparency and data for this task
   - Help me apply jpart transparency and data to my current project
 name_zh: "《Journal of Public Administration Research and Theory》数据与复现"
-description_ar: "استخدم هذه المهارة عند إعداد البيانات ومواد التكرار لمخطوطة في Journal of Public Administration Research and Theory (JPART). تشترط JPART على المؤلفين، حيثما كان ذلك ممكناً أخلاقياً، إتاحة جميع البيانات وبرمجيات الكود للعموم كشرط للنشر، مع بيان توفر بيانات إلزامي. تجهز الحزمة؛ ولا تتنازل عن المتطلبات."
 description_zh: "为 JPART 稿件准备数据与复现材料：该刊在伦理允许范围内要求公开全部数据和软件代码作为发表条件，每篇论文必须附数据可用性声明，技能也覆盖无法共享时的豁免说明办理。"
 examples_zh:
   - "帮我整理 JPART 要求的全部数据和代码包"
   - "JPART 稿件因伦理限制不能公开数据，帮我写豁免说明"
-examples_ar:
-  - "استخدم الشفافية والبيانات في JPART لهذه المهمة"
-  - "ساعدني في تطبيق الشفافية والبيانات في JPART على مشروعي الحالي"
 ---
 
 # Transparency & Data Policy (jpart-transparency-and-data)

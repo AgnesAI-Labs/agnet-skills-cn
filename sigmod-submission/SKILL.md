@@ -1,6 +1,5 @@
 ---
 name: "sigmod-submission"
-name_ar: "تقديم SIGMOD"
 description: >-
   Use when readying a SIGMOD research-track submission for a PACMMOD round, covering the abstract-plus-COI pre-deadline, Microsoft CMT mechanics, the 12-page ACM-template limit, double-anonymous rules, the 10-paper / 3-per-round author caps, the 1-year rejection embargo, and desk-reject hazards.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - sigmod
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use sigmod submission for this task
   - Help me apply sigmod submission to my current project
 name_zh: "ACM SIGMOD 投稿检查"
-description_ar: "يُستخدم عند تجهيز تقديم لمسار أبحاث SIGMOD لجولة PACMMOD، ويغطي موعد الملخص-COI المسبق، وآليات Microsoft CMT، وحد 12 صفحة بقالب ACM، وقواعد التعمية المزدوجة، وحدود المؤلفين 10 أوراق / 3 لكل جولة، وحظر الرفض لمدة سنة، ومخاطر الرفض المكتبي."
 description_zh: "为 SIGMOD 研究轨道投稿准备 PACMMOD 轮次，核对摘要与利益冲突预注册、Microsoft CMT 操作、12页 ACM 模板上限、双匿名规则、作者10篇与每轮3篇上限、1年禁投及直接拒稿风险。"
 examples_zh:
   - "提交前帮我检查 SIGMOD 投稿的12页上限和双重匿名"
   - "核对 PACMMOD 轮次截止、CMT 操作和作者数量上限"
-examples_ar:
-  - "استخدم تقديم SIGMOD لهذه المهمة"
-  - "ساعدني في تطبيق تقديم SIGMOD على مشروعي الحالي"
 ---
 
 # SIGMOD Submission

@@ -1,6 +1,5 @@
 ---
 name: "commres-workflow"
-name_ar: "سير عمل أبحاث الاتصال"
 description: >-
   Use as the entry point for any Communication Research (CR) manuscript. Routes to the right CR sub-skill based on lifecycle stage and study type (experiment, survey/panel, or content analysis). It dispatches; it does not draft content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - commres
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use commres workflow for this task
   - Help me apply commres workflow to my current project
 name_zh: "《Communication Research》项目流程"
-description_ar: "استخدمه كنقطة دخول لأي مخطوطة Communication Research (CR). يوجّه إلى المهارة الفرعية الصحيحة لـ CR حسب مرحلة دورة الحياة ونوع الدراسة (تجربة، مسح/لوحة، أو تحليل محتوى). يوزّع المهام؛ ولا يصوغ المحتوى."
 description_zh: "Communication Research 稿件入口路由：确认论文是否理论驱动且量化识别，再按实验、调查面板或内容分析等研究类型和生命周期阶段，导向对应的 commres-* 子技能。"
 examples_zh:
   - "刚开始准备投 Communication Research，帮我判断研究类型和下一步该用哪个技能"
   - "我的稿件收到修回意见，帮我按 Communication Research 流程规划后续"
-examples_ar:
-  - "استخدم سير عمل أبحاث الاتصال لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل أبحاث الاتصال على مشروعي الحالي"
 ---
 
 # CR Workflow Router (commres-workflow)

@@ -1,6 +1,5 @@
 ---
 name: update-swiftui-apis
-name_ar: "تحديث واجهات SwiftUI"
 description: >-
   Scan Apple's SwiftUI documentation for deprecated APIs and update the SwiftUI
   Expert Skill with modern replacements. Use when asked to "update latest APIs",
@@ -13,7 +12,6 @@ license: MIT
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 tags:
   - update
   - swiftui
@@ -22,15 +20,11 @@ examples:
   - Use update swiftui apis for this task
   - Help me apply update swiftui apis to my current project
 name_zh: "SwiftUI API 弃用更新"
-description_ar: "افحص توثيق SwiftUI من Apple بحثاً عن واجهات API مهملة وحدّث مهارة SwiftUI Expert بالبدائل الحديثة. يُستخدم عند الطلب «حدّث أحدث الواجهات» أو «جدّد واجهات SwiftUI المهملة» أو «تحقق من إهمالات SwiftUI الجديدة» أو «افحص تغييرات API» أو بعد إصدار جديد من iOS/Xcode. يتطلب توافر Sosumi MCP."
 description_zh: >-
   通过 Sosumi MCP 扫描 Apple 官方 SwiftUI 文档，找出已弃用 API 及现代替代写法，并更新 SwiftUI Expert 技能中的 latest-apis.md 参考文件。
 examples_zh:
   - "扫描一下 Apple 文档，看看 iOS 新版本有哪些 SwiftUI API 被弃用了"
   - "帮我检查 SwiftUI 技能里的 latest-apis.md 有没有过时，并更新到最新"
-examples_ar:
-  - "استخدم تحديث واجهات SwiftUI لهذه المهمة"
-  - "ساعدني في تطبيق تحديث واجهات SwiftUI على مشروعي الحالي"
 ---
 
 # Update SwiftUI APIs

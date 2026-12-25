@@ -1,6 +1,5 @@
 ---
 name: "pom-writing-style"
-name_ar: "أسلوب كتابة POM"
 description: >-
   Use when revising the prose of a Production and Operations Management (POM) manuscript — front-loading the operations problem, balancing theory with practice relevance, applying author-year citations, and enforcing the 32-page cap with an e-companion split. Polishes prose; it does not build the model (pom-theory-development) or design exhibits (pom-tables-figures).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - pom
   - style
@@ -17,14 +15,10 @@ examples:
   - Use pom writing style for this task
   - Help me apply pom writing style to my current project
 name_zh: "《Production and Operations Management》写作风格"
-description_ar: "يُستخدم عند مراجعة نثر مخطوطة Production and Operations Management (POM) — تقديم مشكلة العمليات في المقدمة، وموازنة النظرية مع الصلة العملية، وتطبيق استشهادات المؤلف-السنة، وفرض سقف 32 صفحة مع تقسيم الملحق الإلكتروني. يصقل النثر؛ ولا يبني النموذج (pom-theory-development) ولا يصمم المعروضات (pom-tables-figures)."
 description_zh: "修改《Production and Operations Management》（POM）稿件行文：把运营问题前置、平衡理论与实践相关性、采用作者—年份引用，并在 32 页上限下规划 e-companion 拆分。只润色文字，不构建模型也不设计图表。"
 examples_zh:
   - "我的 POM 论文把运营问题埋太深了，帮我改写成问题前置"
   - "POM 引用要用 author-year，帮我统一体例并检查 32 页上限"
-examples_ar:
-  - "استخدم أسلوب كتابة POM لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب كتابة POM على مشروعي الحالي"
 ---
 
 # Writing Style (pom-writing-style)

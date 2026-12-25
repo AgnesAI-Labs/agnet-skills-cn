@@ -1,6 +1,5 @@
 ---
 name: "ngeo-length-management"
-name_ar: "إدارة طول Nature Geoscience"
 description: >-
   Use when a Nature Geoscience manuscript exceeds the ~3,000-word Article limit, the 4-6 display-item ceiling, or the reference cap, where content must be relocated to online Methods or Supplementary Information. Triages what to cut, compress, or move; does not rewrite content from scratch.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ngeo
   - length
@@ -18,14 +16,10 @@ examples:
   - Use ngeo length management for this task
   - Help me apply ngeo length management to my current project
 name_zh: "《Nature Geoscience》篇幅管理"
-description_ar: "استخدمه عندما تتجاوز مخطوطة Nature Geoscience حد ~3,000 كلمة لمقال Article، أو سقف 4-6 عناصر عرض، أو حد المراجع، حيث يجب نقل المحتوى إلى Methods عبر الإنترنت أو Supplementary Information. يفرز ما يجب قطعه أو ضغطه أو نقله؛ ولا يعيد كتابة المحتوى من الصفر."
 description_zh: "当 Nature Geoscience 稿件超出约 3,000 词的 Article 正文上限、4–6 个展示项上限或 50 条参考文献上限时，判断哪些内容该删减、压缩或移入在线方法与补充信息。技能按该刊各栏目的实际字数与图表配额做分流，不从头重写内容。"
 examples_zh:
   - "我的 Nature Geoscience 正文超了 3000 词，哪些内容该挪到在线方法？"
   - "图表和参考文献都超上限了，帮我按 Nature Geoscience 的配额做删减计划"
-examples_ar:
-  - "استخدم إدارة طول Nature Geoscience لهذه المهمة"
-  - "ساعدني في تطبيق إدارة طول Nature Geoscience على مشروعي الحالي"
 ---
 
 # Nature Geoscience Length Management (ngeo-length-management)

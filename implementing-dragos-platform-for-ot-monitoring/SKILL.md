@@ -1,6 +1,5 @@
 ---
 name: "implementing-dragos-platform-for-ot-monitoring"
-name_ar: "تنفيذ منصة Dragos لمراقبة OT"
 description: >-
   Deploys and configures Dragos Platform sensors and detection analytics for OT/ICS network monitoring, using industrial protocol parsers and threat-intel packs to detect groups like VOLTZITE, CHERNOVITE, and KAMACITE. Use when standing up OT-specific network detection and response or an OT SOC, or integrating OT monitoring into an enterprise SIEM; not for IT-only or Claroty/Nozomi environments.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - dragos
   - platform
@@ -18,14 +16,10 @@ examples:
   - Use implementing dragos platform for ot monitoring for this task
   - Help me apply implementing dragos platform for ot monitoring to my current project
 name_zh: "Dragos 平台 OT 监控"
-description_ar: "ينشر ويهيئ مستشعرات Dragos Platform وتحليلات الكشف لمراقبة شبكات OT/ICS، باستخدام محللات البروتوكولات الصناعية وحزم استخبارات التهديدات لكشف المجموعات مثل VOLTZITE وCHERNOVITE وKAMACITE. استخدمه عند إنشاء كشف واستجابة شبكية مخصصة لـ OT أو مركز عمليات أمنية (SOC) لـ OT أو دمج مراقبة OT في SIEM المؤسسي؛ وليس لبيئات IT فقط أو Claroty/Nozomi."
 description_zh: "部署和配置 Dragos Platform 传感器与检测分析，利用工业协议解析和威胁情报包检测 VOLTZITE、CHERNOVITE、KAMACITE 等 ICS 威胁组织，用于搭建 OT SOC 或把 OT 监控接入企业 SIEM。"
 examples_zh:
   - "部署 Dragos 传感器监控工厂 ICS 网络，并启用针对 VOLTZITE 的检测策略"
   - "怎么把 Dragos Platform 的告警转发到我们现有的企业 SIEM 里做统一运营？"
-examples_ar:
-  - "استخدم تنفيذ منصة Dragos لمراقبة OT لهذه المهمة"
-  - "ساعدني في تطبيق تنفيذ منصة Dragos لمراقبة OT على مشروعي الحالي"
 ---
 
 # Implementing Dragos Platform for OT Monitoring

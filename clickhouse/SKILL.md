@@ -1,6 +1,5 @@
 ---
 name: clickhouse
-name_ar: "ClickHouse"
 description: >-
   ClickHouse is a columnar OLAP database for real-time analytical queries over
   billions of rows. It speaks SQL, stores data in MergeTree tables, and rolls up
@@ -15,7 +14,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - database
   - analytics
@@ -26,15 +24,11 @@ examples:
   - Use clickhouse for this task
   - Help me apply clickhouse to my current project
 name_zh: "ClickHouse 列式分析数据库"
-description_ar: "ClickHouse قاعدة بيانات OLAP عمودية للاستعلامات التحليلية الفورية على مليارات الصفوف. تتحدث SQL، وتخزن البيانات في جداول MergeTree، وتجمّع البيانات عند الإدراج بـ materialized views. تُستخدم عندما يريد المستخدم تشغيل ClickHouse في Docker، أو تصميم جداول MergeTree، أو تحميل الأحداث أو السجلات، أو كتابة استعلامات التجميع أو الاحتفاظ، أو بناء rollups، أو الاتصال من Node.js. كلمات التفعيل: clickhouse، olap، mergetree، columnar database، analytics database."
 description_zh: >-
   ClickHouse 是列式 OLAP 数据库，擅长对数十亿行数据做实时分析查询，支持 SQL、MergeTree 表和在写入时通过物化视图预聚合。
 examples_zh:
   - "用 Docker 起一个 ClickHouse，设计事件表并查询每日活跃用户"
   - "帮我写一条 ClickHouse 查询，按小时汇总去重用户和 7 日留存"
-examples_ar:
-  - "استخدم ClickHouse لهذه المهمة"
-  - "ساعدني في تطبيق ClickHouse على مشروعي الحالي"
 ---
 
 # ClickHouse

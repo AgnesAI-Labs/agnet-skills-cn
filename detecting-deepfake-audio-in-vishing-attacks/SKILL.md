@@ -1,6 +1,5 @@
 ---
 name: "detecting-deepfake-audio-in-vishing-attacks"
-name_ar: "كشف الصوت المزيّف في التصيّد الصوتي"
 description: >-
   Detect AI-generated deepfake audio used in voice phishing (vishing) by extracting spectral features (MFCC, spectral centroid, spectral contrast, zero-crossing rate) and classifying samples with machine learning models, supporting batch audio analysis, confidence scoring, and forensic reporting. Use for deepfake voice detection, vishing investigations, AI-generated speech analysis, voice cloning detection, or audio authenticity verification.
 author: "mukul975"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - deepfake
   - audio
@@ -19,14 +17,10 @@ examples:
   - Use detecting deepfake audio in vishing attacks for this task
   - Help me apply detecting deepfake audio in vishing attacks to my current project
 name_zh: "语音钓鱼深度伪造音频检测"
-description_ar: "اكتشف الصوت المزيّف العميق المولّد بالذكاء الاصطناعي والمستخدم في التصيّد الصوتي (vishing) عبر استخراج سمات طيفية (MFCC، والمركز الطيفي، والتباين الطيفي، ومعدل عبور الصفر) وتصنيف العينات بنماذج التعلم الآلي، مع دعم تحليل الصوت دفعات والتقييم بالثقة والتقارير الجنائية. استخدمها لكشف الصوت المزيّف العميق، أو تحقيقات vishing، أو تحليل الكلام المولّد بالذكاء الاصطناعي، أو كشف استنساخ الصوت، أو التحقق من أصالة الصوت."
 description_zh: "提取 MFCC、频谱质心、频谱对比度和过零率等声学特征并用机器学习模型分类，识别语音钓鱼中使用的 AI 合成音频，支持批量分析、置信度评分和取证报告。"
 examples_zh:
   - "分析这段录音是不是 AI 合成的，怀疑是冒充领导的语音钓鱼"
   - "批量检测这批语音留言的深度伪造置信度并生成取证报告"
-examples_ar:
-  - "استخدم كشف الصوت المزيّف في التصيّد الصوتي لهذه المهمة"
-  - "ساعدني في تطبيق كشف الصوت المزيّف في التصيّد الصوتي على مشروعي الحالي"
 ---
 
 # Detecting Deepfake Audio in Vishing Attacks

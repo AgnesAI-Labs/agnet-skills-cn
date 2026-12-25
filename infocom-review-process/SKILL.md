@@ -1,6 +1,5 @@
 ---
 name: "infocom-review-process"
-name_ar: "عملية مراجعة IEEE INFOCOM"
 description: >-
   Use when reasoning about how an IEEE INFOCOM submission is evaluated, covering the large-scale double-blind pipeline, automated paper-reviewer assignment, the two-tier TPC and early-reject phase, the (traditional) absence of an author rebuttal, TPC discussion, and how INFOCOM's process differs from SIGCOMM/NSDI rebuttal-driven reviewing.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - infocom
   - review
@@ -18,14 +16,10 @@ examples:
   - Use infocom review process for this task
   - Help me apply infocom review process to my current project
 name_zh: "INFOCOM 审稿流程"
-description_ar: "يُستخدم عند التفكير في كيفية تقييم تقديم IEEE INFOCOM، ويغطي خط الأنابيب واسع النطاق مزدوج التعمية، والتوزيع الآلي للأبحاث على المراجعين، ومرحلة TPC ذات المستويين ومرحلة الرفض المبكر، وغياب (الرد التقليدي) من المؤلف، ونقاش TPC، وكيف تختلف عملية INFOCOM عن المراجعة القائمة على الرد في SIGCOMM/NSDI."
 description_zh: "解析 IEEE INFOCOM 的大规模评审机制：EDAS 双盲提交、自动化论文与审稿人匹配、两级 TPC 与 early-reject 阶段、传统上缺少作者审稿回复、TPC 讨论定案，以及与 SIGCOMM/NSDI 的差别。"
 examples_zh:
   - "INFOCOM 的审稿流程是怎样的，没有 rebuttal 的话我的分数怎么形成？"
   - "投 INFOCOM 时怎么设置 topic tags 和摘要，才能被自动分配给合适的 TPC 成员？"
-examples_ar:
-  - "استخدم عملية مراجعة IEEE INFOCOM لهذه المهمة"
-  - "ساعدني في تطبيق عملية مراجعة IEEE INFOCOM على مشروعي الحالي"
 ---
 
 # INFOCOM Review Process

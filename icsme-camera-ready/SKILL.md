@@ -1,6 +1,5 @@
 ---
 name: "icsme-camera-ready"
-name_ar: "نسخة ICSME النهائية"
 description: >-
   Use when preparing an accepted IEEE ICSME paper for its IEEE Xplore camera-ready, covering de-anonymization, the IEEEtran two-column format and page budget, the IEEE eCopyright form, integrating the reviewer-required and author-response changes without scope creep, permanentizing data-availability links, and the ROSE-Festival artifact handoff.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - icsme
   - camera
@@ -18,14 +16,10 @@ examples:
   - Use icsme camera ready for this task
   - Help me apply icsme camera ready to my current project
 name_zh: "ICSME 最终版准备"
-description_ar: "استخدمه عند إعداد ورقة IEEE ICSME مقبولة لنسختها النهائية في IEEE Xplore، ويغطي إزالة التعمية، وتنسيق IEEEtran ذا العمودين وميزانية الصفحات، ونموذج eCopyright في IEEE، ودمج تغييرات المراجعين ورد المؤلف دون توسع النطاق، وتثبيت روابط توفر البيانات، وتسليم مواد مهرجان ROSE."
 description_zh: "把录用的 ICSME 论文整理成 IEEE Xplore 最终版，包括彻底去匿名、按 IEEEtran 双栏格式控制页数、填写 IEEE eCopyright、合入审稿和答复中承诺的修改、把数据可用性链接永久化，并交接 ROSE Festival 产物。"
 examples_zh:
   - "ICSME 录用了，帮我对最终版做一遍去匿名和 IEEEtran 格式检查"
   - "审稿人要求的修改和作者回复里的承诺，帮我核对最终版是不是都落实了"
-examples_ar:
-  - "استخدم نسخة ICSME النهائية لهذه المهمة"
-  - "ساعدني في تطبيق نسخة ICSME النهائية على مشروعي الحالي"
 ---
 
 # ICSME Camera Ready

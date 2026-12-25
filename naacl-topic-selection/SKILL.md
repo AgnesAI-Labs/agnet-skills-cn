@@ -1,6 +1,5 @@
 ---
 name: "naacl-topic-selection"
-name_ar: "اختيار موضوع NAACL"
 description: >-
   Use when deciding whether a project should target NAACL rather than ACL, EMNLP, EACL, AACL, LREC-COLING, TACL, or an ML venue — weighing the chapter's Nations-of-the-Americas identity, theme tracks, timing across skipped years, and whether the paper's audience actually convenes at this conference.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - naacl
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use naacl topic selection for this task
   - Help me apply naacl topic selection to my current project
 name_zh: "NAACL 选题定位"
-description_ar: "استخدمه عند تقرير ما إذا كان مشروع يجب أن يستهدف NAACL بدلاً من ACL أو EMNLP أو EACL أو AACL أو LREC-COLING أو TACL أو منصة ML — موازنة هوية الفصل في الأمريكتين، ومسارات الموضوع، والتوقيت عبر سنوات التخطي، وما إذا كان جمهور الورقة يجتمع فعلاً في هذا المؤتمر."
 description_zh: "项目该投 NAACL 还是 ACL、EMNLP、EACL、AACL、LREC-COLING 或 TACL：从 NAACL 的 Nations of the Americas 定位、主题轨道、跳过年份的时间安排以及论文读者是否聚集在该会来权衡。"
 examples_zh:
   - "我这个多语言 NLP 项目投 NAACL 还是 EMNLP 更合适？"
   - "NAACL 的主题轨道偏爱哪些方向，我的论文属于它的读者群吗？"
-examples_ar:
-  - "استخدم اختيار موضوع NAACL لهذه المهمة"
-  - "ساعدني في تطبيق اختيار موضوع NAACL على مشروعي الحالي"
 ---
 
 # NAACL Topic Selection

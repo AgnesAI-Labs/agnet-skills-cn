@@ -1,6 +1,5 @@
 ---
 name: "jmcb-identification"
-name_ar: "التحديد — JMCB"
 description: >-
   Use when the identification argument is the bottleneck for a Journal of Money, Credit and Banking (JMCB) manuscript — macro shock identification (SVAR, narrative, sign/high-frequency monetary surprises), parameter identification in a monetary/banking model, or a micro-banking causal design. Stress-tests the data-to-object mapping to the JMCB bar before exhibits are finalized.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jmcb
   - identification
@@ -17,14 +15,10 @@ examples:
   - Use jmcb identification for this task
   - Help me apply jmcb identification to my current project
 name_zh: "《Journal of Money, Credit and Banking》识别策略"
-description_ar: "استخدمها عندما تكون حجة التحديد هي العقبة لمخطوطة Journal of Money, Credit and Banking (JMCB) — تحديد صدمات الاقتصاد الكلي (SVAR، والسرد، ومفاجآت نقدية بالإشارة/عالية التردد)، أو تحديد المعلمات في نموذج نقدي/مصرفي، أو تصميم سببي مصرفي جزئي. تختبر ربط البيانات بالهدف إلى معيار JMCB قبل إنهاء العروض."
 description_zh: "按 JMCB 标准检验识别：SVAR、叙述性冲击、符号或高频货币政策意外等宏观冲击识别，货币银行模型参数识别，以及银行层面的微观因果设计。"
 examples_zh:
   - "我的货币政策冲击只是回归残差，帮我处理信息效应并满足 JMCB 识别要求"
   - "这个银行监管跨期实施的 TWFE 设计，帮我改成 JMCB 接受的识别策略"
-examples_ar:
-  - "استخدم التحديد — JMCB لهذه المهمة"
-  - "ساعدني في تطبيق التحديد — JMCB على مشروعي الحالي"
 ---
 
 # Identification Strategy (jmcb-identification)

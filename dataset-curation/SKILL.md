@@ -1,6 +1,5 @@
 ---
 name: dataset-curation
-name_ar: "تنسيق مجموعات البيانات"
 description: >-
   Prepare, format, and validate datasets for supervised fine-tuning and
   preference training. Use when converting raw data into training format,
@@ -12,7 +11,6 @@ license: MIT
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 tags:
   - dataset
   - curation
@@ -20,15 +18,11 @@ examples:
   - Use dataset curation for this task
   - Help me apply dataset curation to my current project
 name_zh: "微调数据集构建"
-description_ar: "جهّز وصيغ وتحقق من مجموعات البيانات للضبط الدقيق الخاضع للإشراف وتدريب التفضيلات. استخدمه عند تحويل البيانات الخام إلى صيغة تدريب، أو تطبيق قوالب الدردشة، أو تكوين حزم التسلسل، أو توليد بيانات تدريب اصطناعية، أو كتابة بطاقة مجموعة بيانات قبل التشغيل."
 description_zh: >-
   为监督微调和偏好训练准备、格式化并校验数据集，覆盖训练格式选择、聊天模板与损失掩码、序列打包、合成数据配比规则以及训练前撰写 dataset card。
 examples_zh:
   - "把这份原始问答数据转成 SFT 训练格式，套用聊天模板并做序列打包"
   - "给这批偏好数据配比一部分合成数据，并写一份 dataset card"
-examples_ar:
-  - "استخدم تنسيق مجموعات البيانات لهذه المهمة"
-  - "ساعدني في تطبيق تنسيق مجموعات البيانات على مشروعي الحالي"
 ---
 
 # Dataset Curation

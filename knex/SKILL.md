@@ -1,6 +1,5 @@
 ---
 name: knex
-name_ar: "Knex.js لبناء استعلامات SQL"
 description: >-
   Knex.js is a SQL query builder for Node.js with a chainable API, schema
   migrations, seeds and transactions for PostgreSQL, MySQL, MariaDB, SQLite and
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 tags:
   - query-builder
   - sql
@@ -24,15 +22,11 @@ examples:
   - Use knex for this task
   - Help me apply knex to my current project
 name_zh: "Knex.js 查询构建器"
-description_ar: "Knex.js مُنشئ استعلامات SQL لـ Node.js بواجهة تسلسلية، وترحيلات للمخطط، وبيانات أولية (seeds)، ومعاملات (transactions) لـ PostgreSQL وMySQL وMariaDB وSQLite وMSSQL. استخدمه عند كتابة الاستعلامات دون ORM كامل، أو إعداد knexfile.js والترحيلات، أو تشغيل knex migrate:latest، أو بناء joins والاستعلامات الفرعية والمعاملات، أو تحديد أنواع النتائج بـ TypeScript."
 description_zh: >-
   Knex.js 是 Node.js 的 SQL 查询构建器，提供链式 API、模式迁移、种子数据和事务，支持 PostgreSQL、MySQL、SQLite 与 MSSQL，可不引入完整 ORM 编写查询。
 examples_zh:
   - "用 Knex 写个迁移给 users 表加 email 字段，并执行 knex migrate:latest"
   - "用 Knex 事务实现两个账户之间的原子转账"
-examples_ar:
-  - "استخدم Knex.js لبناء استعلامات SQL لهذه المهمة"
-  - "ساعدني في تطبيق Knex.js لبناء استعلامات SQL على مشروعي الحالي"
 ---
 
 # Knex.js — SQL Query Builder for Node.js

@@ -1,6 +1,5 @@
 ---
 name: email-template-generator
-name_ar: "مولّد قوالب البريد"
 description: >-
   Generate professional email templates for various business scenarios including
   sales outreach, customer support, internal communications, follow-ups, and
@@ -13,7 +12,6 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - email
   - template
@@ -22,15 +20,11 @@ examples:
   - Use email template generator for this task
   - Help me apply email template generator to my current project
 name_zh: "商务邮件模板生成"
-description_ar: "ولّد قوالب بريد إلكتروني احترافية لمختلف سيناريوهات الأعمال بما فيها التواصل المبيعاتي، ودعم العملاء، والاتصالات الداخلية، والمتابعات، والاعتذارات. ينشئ قوالب مخصصة بنبرة مناسبة مع أسطر موضوع وتنسيق. استخدمها عندما يحتاج المستخدمون إلى كتابة رسائل بريد أعمال أو تواصل بارد أو اتصالات مهنية."
 description_zh: >-
   针对销售外联、客户支持、跟进、致歉和内部沟通等场景生成专业邮件模板，包含主题行、正文和可替换变量，并根据对象调整语气。
 examples_zh:
   - "帮我写一封向客户道歉并说明补偿方案的服务补救邮件"
   - "生成一套销售冷启动外联邮件模板，语气专业但不过于正式"
-examples_ar:
-  - "استخدم مولّد قوالب البريد لهذه المهمة"
-  - "ساعدني في تطبيق مولّد قوالب البريد على مشروعي الحالي"
 ---
 
 # Email Template Generator

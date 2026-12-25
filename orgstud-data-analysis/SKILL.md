@@ -1,6 +1,5 @@
 ---
 name: "orgstud-data-analysis"
-name_ar: "تحليل بيانات OrgStud"
 description: >-
   Use when executing and reporting the analysis for an Organization Studies (OS) manuscript — qualitative coding and the data-to-theory ladder, process analysis, or quantitative estimation and robustness. Makes the evidence-to-theory link transparent; it does not design the study (see orgstud-methods).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - orgstud
   - data
@@ -18,14 +16,10 @@ examples:
   - Use orgstud data analysis for this task
   - Help me apply orgstud data analysis to my current project
 name_zh: "《Organization Studies》数据分析"
-description_ar: "استخدمه عند تنفيذ التحليل والإبلاغ عنه لمخطوطة Organization Studies (OS) — الترميز النوعي وسلّم البيانات إلى النظرية، وتحليل العمليات، أو التقدير الكمي والمتانة. يجعل الرابط بين الأدلة والنظرية شفافًا؛ ولا يصمم الدراسة (راجع orgstud-methods)."
 description_zh: "执行并报告 Organization Studies 稿件的证据分析：质性编码与数据到理论阶梯、过程分析与事件结构化、或定量估计和稳健性检验，核心是让从原始材料到理论论断的推断过程透明可审计。该刊的欧洲诠释传统把分析透明度视为首要标准，适合回应“如何从数据得到这些构念”的质疑。"
 examples_zh:
   - "审稿人问我的引文和编码怎么支撑理论，按 Organization Studies 的透明标准该怎么呈现？"
   - "我的过程数据只有事件时间线，帮我搭出 Organization Studies 能看到的数据到理论阶梯"
-examples_ar:
-  - "استخدم تحليل بيانات OrgStud لهذه المهمة"
-  - "ساعدني في تطبيق تحليل بيانات OrgStud على مشروعي الحالي"
 ---
 
 # Data Analysis & Evidence (orgstud-data-analysis)

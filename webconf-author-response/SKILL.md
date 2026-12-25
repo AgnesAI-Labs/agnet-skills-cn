@@ -1,6 +1,5 @@
 ---
 name: "webconf-author-response"
-name_ar: "رد المؤلفين على مراجعي WWW"
 description: >-
   Use when drafting the Web Conference (WWW) rebuttal inside its one-week window, triaging reviews from the venue's mixed systems/mining/social-science reviewer pool, answering misread-track objections, protecting anonymity, and deciding what can honestly be promised for the camera-ready versus what needs new evidence.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - webconf
   - author
@@ -18,14 +16,10 @@ examples:
   - Use webconf author response for this task
   - Help me apply webconf author response to my current project
 name_zh: "WWW 审稿回复"
-description_ar: "يُستخدم عند صياغة رد The Web Conference (WWW) في نافذته المحددة بأسبوع واحد، مع فرز المراجعات من مجمّع المراجعين المختلط للمؤتمر بين الأنظمة والتعدين والعلوم الاجتماعية، والرد على اعتراضات القراءة الخاطئة لمسار الورقة، وحماية إخفاء الهوية، وتحديد ما يمكن الوعد به بصدق للنسخة النهائية مقابل ما يحتاج إلى أدلة جديدة."
 description_zh: "在 WWW 会议为期一周的审稿回复窗口内起草回复，按 track 分类处理来自系统、挖掘、社科混合审稿池的意见，回应错配 track 的质疑并守住匿名，同时区分哪些能承诺进最终版、哪些需要新证据。"
 examples_zh:
   - "WWW 审稿意见回来了，七个审稿人来自不同 track，帮我在一周窗口内分配回复篇幅"
   - "有个审稿人明显按系统 track 的标准读了我的推荐论文，回复里该怎么澄清又不失礼貌"
-examples_ar:
-  - "استخدم رد المؤلفين على مراجعي WWW لهذه المهمة"
-  - "ساعدني في تطبيق رد المؤلفين على مراجعي WWW على مشروعي الحالي"
 ---
 
 # Web Conference Author Response

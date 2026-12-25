@@ -1,6 +1,5 @@
 ---
 name: "international-symposium-on-distributed-autonomous-robotic-systems"
-name_ar: "الندوة الدولية للأنظمة الروبوتية المستقلة الموزعة"
 description: >-
   Use when targeting International Symposium on Distributed Autonomous Robotic Systems (DARS) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for multi-robot systems.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - international
   - symposium
@@ -21,14 +19,10 @@ examples:
   - Use international symposium on distributed autonomous robotic systems for this task
   - Help me apply international symposium on distributed autonomous robotic systems to my current project
 name_zh: "DARS 会议匹配"
-description_ar: "استخدمه عند الاستهداف في الندوة الدولية للأنظمة الروبوتية المستقلة الموزعة (DARS) أو عند تقرير مدى ملاءمة مخطوطة علوم حاسوب لهذه المنصة. يرمّز ملاءمة المؤتمر وتأطيره ومستوى الأدلة وفحوص دورة التقديم ونهج الرد على المراجعات ومخاطر الرفض الأولي للأنظمة متعددة الروبوتات."
 description_zh: "判断分布式机器人、多机器人协调、群体机器人、去中心化控制与自主性论文是否适合投 DARS：看重可扩展的协调证据和清晰的自主性假设，并提示投稿周期、rebuttal 空间和直接拒稿风险。"
 examples_zh:
   - "我的群体机器人协调论文适合投 DARS 吗？"
   - "帮我按 DARS 的标准评估这篇多机器人去中心化控制工作的可扩展性证据"
-examples_ar:
-  - "استخدم الندوة الدولية للأنظمة الروبوتية المستقلة الموزعة لهذه المهمة"
-  - "ساعدني في تطبيق الندوة الدولية للأنظمة الروبوتية المستقلة الموزعة على مشروعي الحالي"
 ---
 
 # International Symposium on Distributed Autonomous Robotic Systems (DARS)

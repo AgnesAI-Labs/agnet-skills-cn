@@ -1,6 +1,5 @@
 ---
 name: "oopsla-experiments"
-name_ar: "تجارب OOPSLA"
 description: >-
   Use when designing or auditing the evaluation of an OOPSLA paper — matching evidence type to claim type across the venue's spread (benchmarks, corpus studies, case studies, user studies, mechanized proofs), building baselines and workloads that survive the SIGPLAN checklist, and sizing experiments to the round calendar.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - oopsla
   - experiments
@@ -17,14 +15,10 @@ examples:
   - Use oopsla experiments for this task
   - Help me apply oopsla experiments to my current project
 name_zh: "OOPSLA 实验设计"
-description_ar: "استخدمه عند تصميم أو تدقيق تقييم ورقة OOPSLA — مواءمة نوع الدليل مع نوع المزاعم عبر نطاق المؤتمر (المعايير، ودراسات المدونات، ودراسات الحالة، ودراسات المستخدمين، والبراهين الميكانيكية)، وبناء خطوط أساس وأحمال عمل تصمد أمام قائمة SIGPLAN، وضبط حجم التجارب وفق تقويم الجولات."
 description_zh: "OOPSLA 论文的评估设计或审查：让证据类型匹配论断类型，覆盖基准测试、语料研究、案例研究、用户研究与机器化证明等范式，构建经得起 SIGPLAN 清单检验的基线与负载，并按两轮评审日历控制实验规模。"
 examples_zh:
   - "我的 OOPSLA 论文说提升表达力，该用什么类型的证据才站得住？"
   - "审稿人质疑我的基准对比不公平，按 OOPSLA 和 SIGPLAN 指南该怎么改？"
-examples_ar:
-  - "استخدم تجارب OOPSLA لهذه المهمة"
-  - "ساعدني في تطبيق تجارب OOPSLA على مشروعي الحالي"
 ---
 
 # OOPSLA Experiments

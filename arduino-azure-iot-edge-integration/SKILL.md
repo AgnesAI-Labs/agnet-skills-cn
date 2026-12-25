@@ -1,23 +1,17 @@
 ---
 name: arduino-azure-iot-edge-integration
-name_ar: "تكامل Arduino مع Azure IoT"
 name_zh: "Arduino IoT Edge 集成"
-description_ar: "يصمم وينفذ تكامل Arduino مع Azure IoT Hub وIoT Edge، بما في ذلك التجهيز الآمن والقياس عن بُعد المرن ومعالجة الأوامر وضوابط الإنتاج."
 description: Design and implement Arduino integration with Azure IoT Hub and IoT Edge, including secure provisioning, resilient telemetry, command handling, and production guardrails.
 description_zh: "设计与实现 Arduino 设备接入 Azure IoT Hub 和 IoT Edge：安全配网、弹性遥测、命令处理与生产防护，尤其适合网关、断网缓冲等边缘场景。给 Arduino 类设备接 Azure IoT 时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 examples:
   - "Connect this Arduino device to Azure IoT Hub"
   - "Add offline buffering for intermittent networks"
 examples_zh:
   - "把这个 Arduino 设备接入 Azure IoT Hub"
   - "给弱网环境加上离线缓冲"
-examples_ar:
-  - "اربط جهاز Arduino هذا بـ Azure IoT Hub"
-  - "أضف تخزينًا مؤقتًا عند عدم الاتصال للشبكات المتقطعة"
 author: GitHub
 version: 1.0.0
 tags:

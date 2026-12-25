@@ -1,6 +1,5 @@
 ---
 name: dev-slides
-name_ar: "عروض المطورين بـ Slidev"
 description: >-
   Create developer-friendly presentations using Slidev. Build Vue-powered slides
   with live code execution, syntax highlighting, and diagrams. Use when a user
@@ -12,7 +11,6 @@ license: Apache-2.0
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 tags:
   - slides
   - presentations
@@ -23,15 +21,11 @@ examples:
   - Use dev slides for this task
   - Help me apply dev slides to my current project
 name_zh: "Slidev 技术演示"
-description_ar: "أنشئ عروضًا تقديمية صديقة للمطورين باستخدام Slidev. ابنِ شرائح مدعومة بـ Vue مع تنفيذ كود مباشر، وإبراز الصياغة، ومخططات. استخدمها عندما يطلب المستخدم إنشاء عرض تقديمي، أو بناء شرائح، أو عمل حديث تقني، أو إنشاء عرض شرائح، أو إعداد عرض للمطورين."
 description_zh: >-
   使用基于 Markdown 和 Vue 的 Slidev 制作开发者演示文稿，支持代码高亮、实时运行、Mermaid 图表、LaTeX 公式和演讲者备注，适合技术分享和会议演讲。
 examples_zh:
   - "帮我用 Slidev 做一份介绍新 API 的技术分享幻灯片，带代码示例和架构图。"
   - "把这份技术方案整理成 Slidev 演示文稿并导出为 PDF。"
-examples_ar:
-  - "استخدم عروض المطورين بـ Slidev لهذه المهمة"
-  - "ساعدني في تطبيق عروض المطورين بـ Slidev على مشروعي الحالي"
 ---
 
 # Dev Slides

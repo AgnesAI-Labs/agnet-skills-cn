@@ -1,6 +1,5 @@
 ---
 name: meetings
-name_ar: "الاجتماعات"
 description: >-
   Use when someone wants to decide whether a meeting is worth calling, price a
   meeting in dollars, build a timeboxed agenda with desired outcomes, or turn
@@ -14,22 +13,17 @@ license: MIT
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 tags:
   - meetings
 examples:
   - Use meetings for this task
   - Help me apply meetings to my current project
 name_zh: "会议价值决策"
-description_ar: "استخدمه عندما يريد شخص ما تحديد ما إذا كان الاجتماع يستحق الدعوة، أو تسعير اجتماع بالدولار، أو بناء جدول أعمال محدد الوقت بمخرجات مرغوبة، أو تحويل ملاحظات اجتماع فوضوية إلى بنود عمل بمسؤولين — أو يقول «should this be a meeting» أو «/cs-meeting-prep» أو «/cs-meeting-actions». يشغّل بوابة تكلفة (ASYNC / NOT-READY / MEET)، ويبني جدول أعمال يبدأ بالقرار، ويستخرج قائمة تحقق بالمسؤول + تاريخ الاستحقاق تعلّم أي بند يتيم."
 description_zh: >-
   评估一场会议是否值得召开并估算其成本，生成以决策为先的限时议程，或把杂乱会议记录整理成带负责人和截止日期的行动清单。
 examples_zh:
   - "这个需求讨论到底该开会还是直接发邮件？帮我评估一下"
   - "把这份会议记录整理成有负责人和截止日期的行动清单"
-examples_ar:
-  - "استخدم الاجتماعات لهذه المهمة"
-  - "ساعدني في تطبيق الاجتماعات على مشروعي الحالي"
 ---
 
 # Meetings — Cost Gate → Timeboxed Agenda → Owned Actions

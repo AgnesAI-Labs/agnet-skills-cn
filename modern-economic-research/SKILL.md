@@ -1,6 +1,5 @@
 ---
 name: "modern-economic-research"
-name_ar: "البحث الاقتصادي الحديث"
 description: >-
   Use when targeting 《现代经济探讨》(Modern Economic Research — 江苏省社会科学院主管主办的综合性经济理论月刊, 1982 年创刊, 匿名审稿、不收版面费) or deciding whether a Chinese econ/management manuscript fits this venue. Encodes the journal's fit, framing, fee-free/anonymous-review policy, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - modern
   - economic
@@ -18,14 +16,10 @@ examples:
   - Use modern economic research for this task
   - Help me apply modern economic research to my current project
 name_zh: "《现代经济探讨》期刊匹配"
-description_ar: "استخدمه عند استهداف مجلة 《现代经济探讨》(Modern Economic Research — مجلة شهرية نظرية اقتصادية شاملة تشرف عليها وتصدرها أكاديمية جيانغسو للعلوم الاجتماعية، تأسست 1982، مراجعة مجهولة، بلا رسوم نشر) أو تقرير ما إذا كانت مخطوطة اقتصادية/إدارية صينية تناسب هذه المنصة. يشفّر ملاءمة المجلة، والتأطير، وسياسة المجانية/المراجعة المجهولة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، وقواعد الرفض المكتبي."
 description_zh: "判断中文经济或管理稿件是否适合投江苏省社科院主办的《现代经济探讨》：该刊为综合性经济理论月刊，偏重改革、产业、区域、数字经济与绿色转型的现实经济研究，实行双向匿名审稿且不收版面费；技能核对选题偏好、体例（标题不超 20 字、顺序编码制参考文献）、邮箱投稿方式和拒稿风险。"
 examples_zh:
   - "这篇写数字经济和制造业转型的稿子投《现代经济探讨》合适吗？"
   - "帮我把这篇通用经管稿按《现代经济探讨》的选题偏好和体例改写"
-examples_ar:
-  - "استخدم البحث الاقتصادي الحديث لهذه المهمة"
-  - "ساعدني في تطبيق البحث الاقتصادي الحديث على مشروعي الحالي"
 ---
 
 # 《现代经济探讨》投稿（modern-economic-research）

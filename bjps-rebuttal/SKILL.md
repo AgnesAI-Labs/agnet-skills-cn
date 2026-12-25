@@ -1,6 +1,5 @@
 ---
 name: "bjps-rebuttal"
-name_ar: "رد BJPS"
 description: >-
   Use when writing the response to a British Journal of Political Science (BJPS) revise-and-resubmit. The response must convert each of the (usually two-plus) double-blind referees while keeping the editor confident the revision is convergent. Structures the response letter; it does not fabricate new results.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - bjps
   - rebuttal
@@ -17,14 +15,10 @@ examples:
   - Use bjps rebuttal for this task
   - Help me apply bjps rebuttal to my current project
 name_zh: "《British Journal of Political Science》审稿回复"
-description_ar: "تُستخدم عند كتابة الرد على طلب مراجعة وإعادة إرسال من British Journal of Political Science (BJPS). يجب أن يحوّل الرد كلاً من المحكّمين (عادة اثنين فأكثر) مزدوجي التعمية مع إبقاء المحرر واثقًا من تقارب المراجعة. يهيكل خطاب الرد؛ ولا يختلق نتائج جديدة."
 description_zh: "撰写 British Journal of Political Science 返修的回复信，逐条说服通常两位以上双盲审稿人并让编辑确信修订方向收敛，协调审稿人分歧而不自相矛盾。"
 examples_zh:
   - "BJPS 给了 R&R，两位审稿人意见相反，帮我写逐条回复"
   - "编辑提醒修订要更聚焦，BJPS 的 response letter 怎么组织？"
-examples_ar:
-  - "استخدم رد BJPS لهذه المهمة"
-  - "ساعدني في تطبيق رد BJPS على مشروعي الحالي"
 ---
 
 # R&R Rebuttal (bjps-rebuttal)

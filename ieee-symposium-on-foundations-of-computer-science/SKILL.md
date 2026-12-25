@@ -1,6 +1,5 @@
 ---
 name: "ieee-symposium-on-foundations-of-computer-science"
-name_ar: "ندوة FOCS"
 description: >-
   Use when targeting IEEE Symposium on Foundations of Computer Science (FOCS) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for theory flagship.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ieee
   - symposium
@@ -20,14 +18,10 @@ examples:
   - Use ieee symposium on foundations of computer science for this task
   - Help me apply ieee symposium on foundations of computer science to my current project
 name_zh: "FOCS 投稿适配"
-description_ar: "استخدمه عند الاستهداف لندوة IEEE Symposium on Foundations of Computer Science (FOCS) أو عند تحديد ما إذا كانت مخطوطة علوم حاسوب تناسب هذه المنصة. يرمّز ملاءمة المؤتمر وتأطيره ومعيار الأدلة وفحوص دورة التقديم وموقف الرد ومخاطر الرفض المكتبي للرائدة في النظرية."
 description_zh: "评估理论计算机科学论文是否适合投 IEEE 计算机科学基础研讨会（FOCS），覆盖算法、复杂性、密码学、学习理论和计算基础，要求结果锋利、证明有新意且具基础性意义。"
 examples_zh:
   - "我的复杂性下界论文适合投 FOCS 吗？"
   - "按 FOCS 的标准看看这篇算法论文的证明新意和重要性够不够"
-examples_ar:
-  - "استخدم ندوة FOCS لهذه المهمة"
-  - "ساعدني في تطبيق ندوة FOCS على مشروعي الحالي"
 ---
 
 # IEEE Symposium on Foundations of Computer Science (FOCS)

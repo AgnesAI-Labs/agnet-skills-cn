@@ -1,6 +1,5 @@
 ---
 name: "conducting-cloud-incident-response"
-name_ar: "الاستجابة لحوادث السحابة"
 description: >-
   Respond to security incidents in AWS, Azure, and GCP via identity-based containment, cloud-native log analysis (CloudTrail, Azure Activity Logs, GCP Audit Logs), resource isolation, and forensic evidence acquisition adapted for ephemeral cloud infrastructure. Use when CSPM alerts or audit logs show compromised cloud credentials, unauthorized IAM changes, or a breach spanning cloud services.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - cloud
   - incident
@@ -18,14 +16,10 @@ examples:
   - Use conducting cloud incident response for this task
   - Help me apply conducting cloud incident response to my current project
 name_zh: "云环境事件响应"
-description_ar: "استجب لحوادث الأمان في AWS وAzure وGCP عبر الاحتواء القائم على الهوية، وتحليل السجلات الأصلية للسحابة (CloudTrail، Azure Activity Logs، GCP Audit Logs)، وعزل الموارد، والحصول على أدلة جنائية مكيفة للبنية التحتية السحابية المؤقتة. استخدمه عندما تظهر تنبيهات CSPM أو سجلات التدقيق بيانات اعتماد سحابية مخترقة، أو تغييرات IAM غير مصرح بها، أو خرقاً يمتد عبر خدمات السحابة."
 description_zh: "针对 AWS、Azure、GCP 中的安全事件，使用身份隔离、CloudTrail/Azure Activity Logs/GCP Audit Logs 日志分析、资源隔离和适配临时云资源的取证手段完成响应。"
 examples_zh:
   - "CloudTrail 里出现可疑的 IAM 权限变更，帮我排查是不是云凭证泄露并做隔离"
   - "云上主机疑似失陷，按云原生方式保全证据、吊销密钥并控制影响范围"
-examples_ar:
-  - "استخدم الاستجابة لحوادث السحابة لهذه المهمة"
-  - "ساعدني في تطبيق الاستجابة لحوادث السحابة على مشروعي الحالي"
 ---
 
 # Conducting Cloud Incident Response

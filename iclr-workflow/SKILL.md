@@ -1,6 +1,5 @@
 ---
 name: "iclr-workflow"
-name_ar: "سير عمل ICLR"
 description: >-
   Use when planning an ICLR project timeline from topic selection through OpenReview submission, discussion, revision, decision, camera-ready, poster, video, and public artifact release. Use when sequencing milestones against the current cycle's OpenReview deadlines, budgeting time for the long public discussion phase, or assigning owners for anonymity audits and reviewer-verifiable evidence paths.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - iclr
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use iclr workflow for this task
   - Help me apply iclr workflow to my current project
 name_zh: "ICLR 项目流程"
-description_ar: "استخدمه عند تخطيط الجدول الزمني لمشروع ICLR من اختيار الموضوع عبر تقديم OpenReview والنقاش والمراجعة والقرار والنسخة النهائية والملصق والفيديو وإصدار المواد العام. استخدمه عند ترتيب المحطات مقابل مواعيد OpenReview للدورة الحالية، أو وضع ميزانية زمنية لمرحلة النقاش العامة الطويلة، أو تعيين مسؤولين لتدقيقات التعمية ومسارات الأدلة القابلة للتحقق من المراجع."
 description_zh: "规划 ICLR 从选题到 OpenReview 投稿、公开讨论、修订、决定、最终版、海报、视频和公开产物发布的全周期时间线：按当届截止日期倒排节点，为较长的公开讨论期留时间，并为匿名审查和可验证证据路径分配负责人。"
 examples_zh:
   - "帮我用 ICLR 这届的 OpenReview 截止日期倒排一个带负责人的时间表"
   - "ICLR 投稿后讨论期很长，这段时间该提前准备哪些材料？"
-examples_ar:
-  - "استخدم سير عمل ICLR لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل ICLR على مشروعي الحالي"
 ---
 
 # ICLR Workflow

@@ -1,6 +1,5 @@
 ---
 name: what-if-oracle
-name_ar: "عرّاف السيناريوهات"
 description: >-
   Supports structured what-if scenario analysis for research planning,
   experimental contingencies, and scientific project decisions. Explores
@@ -14,7 +13,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - what
   - if
@@ -23,15 +21,11 @@ examples:
   - Use what if oracle for this task
   - Help me apply what if oracle to my current project
 name_zh: "情景假设推演"
-description_ar: "يدعم تحليل سيناريوهات \"ماذا لو\" المنظم لتخطيط البحث والطوارئ التجريبية وقرارات المشاريع العلمية. يستكشف سيناريوهات مواتية ومرجعية ومعاكسة وعشوائية ومعاكسة للرأي ومن الدرجة الثانية مع افتراضات وأدلة ومحفزات قرار صريحة. يُستخدم لاختبار خطة بحث تحت عدم اليقين؛ ولا تقدّر روايات السيناريو تأثيرات سببية ولا احتمالات تنبؤ معايرة."
 description_zh: >-
   为科研规划、实验备选方案和科学决策提供结构化的假设情景分析，探索有利、基准、不利、意外、逆向和二阶情景，并明确假设、证据与决策触发条件。
 examples_zh:
   - "如果实验样本流失率比预期高，帮我推演几种应对情景"
   - "对这个研究方案做一次压力测试，列出不利和意外情景的触发信号"
-examples_ar:
-  - "استخدم عرّاف السيناريوهات لهذه المهمة"
-  - "ساعدني في تطبيق عرّاف السيناريوهات على مشروعي الحالي"
 ---
 
 # What-If Oracle — Research Scenario Planning

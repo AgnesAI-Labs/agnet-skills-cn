@@ -1,6 +1,5 @@
 ---
 name: "ylj-revision-and-editing"
-name_ar: "التنقيح والتحرير في YLJ"
 description: >-
   Use when working through The Yale Law Journal (YLJ) post-acceptance editing cycle and answering author queries, or when preparing a shorter YLJ Forum piece. It covers the intensive student edit + the online companion path; it does not run the final cite verification (ylj-footnotes-and-cite-check).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ylj
   - revision
@@ -18,14 +16,10 @@ examples:
   - Use ylj revision and editing for this task
   - Help me apply ylj revision and editing to my current project
 name_zh: "《The Yale Law Journal》修订与编辑"
-description_ar: "يُستخدم عند العمل عبر دورة التحرير بعد القبول في The Yale Law Journal (YLJ) والإجابة على استفسارات المؤلف، أو عند إعداد مقال أقصر لـ YLJ Forum. يغطي التحرير الطلابي المكثف + مسار المرافق الإلكتروني؛ ولا يشغّل التحقق النهائي من الاستشهادات (ylj-footnotes-and-cite-check)."
 description_zh: "应对《The Yale Law Journal》录用后多轮密集的学生编辑流程与作者质询，包括如何建设性回应可能影响论点的实质修改，以及准备更短更快的 YLJ Forum 在线文章。"
 examples_zh:
   - "耶鲁法律杂志录用了，学生编辑要改我的论证结构，帮我规划怎么回应作者质询"
   - "我想把这篇文章改成更短的 YLJ Forum 投稿，帮我判断怎么改"
-examples_ar:
-  - "استخدم التنقيح والتحرير في YLJ لهذه المهمة"
-  - "ساعدني في تطبيق التنقيح والتحرير في YLJ على مشروعي الحالي"
 ---
 
 # Revision & Editing (ylj-revision-and-editing)

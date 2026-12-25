@@ -1,6 +1,5 @@
 ---
 name: prompt-engineering-patterns
-name_ar: "أنماط هندسة الأوامر"
 description: >-
   This skill should be used when the user asks to "optimize a prompt", "improve
   prompt performance", "design a prompt template", "write better prompts",
@@ -13,7 +12,6 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - prompt
   - engineering
@@ -22,15 +20,11 @@ examples:
   - Use prompt engineering patterns for this task
   - Help me apply prompt engineering patterns to my current project
 name_zh: "提示词工程模式"
-description_ar: "تُستخدم هذه المهارة عندما يطلب المستخدم «تحسين أمر» أو «رفع أداء الأوامر» أو «تصميم قالب أمر» أو «كتابة أوامر أفضل» أو «تصحيح مشكلات الأوامر» أو «استخدام سلسلة التفكير» أو «الأوامر المنظمة» أو «الأوامر بأمثلة قليلة»، أو يرغب في تطبيق أنماط متقدمة لهندسة الأوامر في تطبيقات نماذج اللغة للإنتاج."
 description_zh: >-
   覆盖面向生产级大语言模型应用的高级提示词工程模式，包括少样本学习、思维链、结构化输出、模板系统、系统提示词设计和提示词优化调试。
 examples_zh:
   - "帮我用少样本加思维链模式优化这个分类提示词"
   - "设计一套带变量插值的可复用提示词模板，并改成 JSON 结构化输出"
-examples_ar:
-  - "استخدم أنماط هندسة الأوامر لهذه المهمة"
-  - "ساعدني في تطبيق أنماط هندسة الأوامر على مشروعي الحالي"
 ---
 
 # Prompt Engineering Patterns

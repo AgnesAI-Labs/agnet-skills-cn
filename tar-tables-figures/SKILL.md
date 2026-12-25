@@ -1,6 +1,5 @@
 ---
 name: "tar-tables-figures"
-name_ar: "جداول وأشكال TAR"
 description: >-
   Use when building or cleaning the exhibits for a The Accounting Review (TAR) manuscript — descriptive, correlation, and regression tables, event-study and discontinuity figures, experimental cell means, and analytical-model exhibits in Chicago house style and within the page budget. Finalizes exhibits; it does not run the analysis (tar-data-analysis) or polish prose (tar-writing-style).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - tar
   - tables
@@ -18,14 +16,10 @@ examples:
   - Use tar tables figures for this task
   - Help me apply tar tables figures to my current project
 name_zh: "《The Accounting Review》图表制作"
-description_ar: "استخدمه عند بناء أو تنظيف المعروضات لمخطوطة The Accounting Review (TAR) — الجداول الوصفية والارتباطية وجداول الانحدار، وأشكال دراسة الأحداث والانقطاع، ومتوسطات الخلايا التجريبية، ومعروضات النماذج التحليلية بأسلوب Chicago وضمن ميزانية الصفحات. ينهي المعروضات؛ ولا ينفّذ التحليل (tar-data-analysis) أو يصقل النثر (tar-writing-style)."
 description_zh: "为《The Accounting Review》（TAR）稿件制作和清理展示材料：描述统计表、相关系数表、回归表、事件研究与断点回归图、实验各单元均值以及解析模型展示，遵循芝加哥体例并控制页面预算，让图表不靠正文也能读懂。"
 examples_zh:
   - "帮我按 TAR 的芝加哥体例整理描述统计、相关性和主回归三张表"
   - "审稿人说图表看不懂，帮我把这篇 TAR 稿件的 DiD 图和回归表做得自明"
-examples_ar:
-  - "استخدم جداول وأشكال TAR لهذه المهمة"
-  - "ساعدني في تطبيق جداول وأشكال TAR على مشروعي الحالي"
 ---
 
 # Tables & Figures (tar-tables-figures)

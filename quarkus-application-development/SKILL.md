@@ -1,23 +1,17 @@
 ---
 name: quarkus-application-development
-name_ar: "تطوير تطبيقات Quarkus"
 name_zh: "Quarkus 应用开发"
-description_ar: "اكتب شيفرة تطبيقات Quarkus: REST عبر Quarkus REST، والتحقق من الصحة، ومخططات الاستثناءات، وOpenAPI، والإعدادات، وCDI (ArC)، وHibernate ORM مع Panache، وMutiny والخيوط الافتراضية، والمراسلة التفاعلية مع Kafka، وأمان OIDC، والفحوص، والمقاييس، وOpenTelemetry، وتحمل الأعطال، وREST Client، والمجدول، والتخزين المؤقت. استخدمها عند تنفيذ ميزات أو تعديلها في مشروع Quarkus قائم."
 description: "Write Quarkus application code: REST with Quarkus REST, validation, exception mappers, OpenAPI, configuration, CDI (ArC), Hibernate ORM with Panache, Mutiny and virtual threads, Reactive Messaging with Kafka, OIDC security, health, metrics, OpenTelemetry, fault tolerance, REST Client, scheduler and cache. Use when implementing or changing features in an existing Quarkus project."
 description_zh: "在既有 Quarkus 项目中写应用代码：REST、校验、异常映射、OpenAPI、CDI、Panache ORM、Mutiny 与虚拟线程、Kafka 消息、OIDC 安全、健康指标、OTel、容错与调度缓存。实现或修改特性时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 examples:
   - "Add a REST endpoint with validation"
   - "Wire Kafka messaging into this service"
 examples_zh:
   - "加一个带校验的 REST 接口"
   - "给这个服务接上 Kafka 消息"
-examples_ar:
-  - "أضف نقطة نهاية REST مع تحقق"
-  - "أدمج مراسلة Kafka في هذه الخدمة"
 author: GitHub
 version: 1.0.0
 tags:

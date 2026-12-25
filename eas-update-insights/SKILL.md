@@ -1,23 +1,17 @@
 ---
 name: eas-update-insights
-name_ar: "رؤى تحديث EAS"
 name_zh: "EAS 更新洞察"
-description_ar: "تحقق من صحة EAS Update المنشور: معدلات الأعطال، وعدادات التثبيت/الإقلاع، والمستخدمين الفريدين، وحجم الحمولة، والفصل بين مستخدمي البناء المضمّن وOTA لكل قناة. استخدمها عندما يسأل المستخدم كيف يؤدي التحديث، أو ما إذا كان الإطلاق صحيًا، أو كم مستخدمًا على البناء المضمّن مقابل OTA، أو يريد تقييد CI على صحة التحديث."
 description: "Check the health of published EAS Update: crash rates, install/launch counts, unique users, payload size, and the split between embedded and OTA users per channel. Use when the user asks how an update is performing, whether a rollout is healthy, how many users are on the embedded build vs OTA, or wants to gate CI on update health."
 description_zh: "检查已发布 EAS Update 的健康状况：崩溃率、安装/启动次数、独立用户、包体大小，以及各渠道内嵌与 OTA 用户的占比。想知道这次更新表现如何或想把 CI 门禁接在更新健康上时使用。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 examples:
   - "How is this update rollout going?"
   - "What share of users are on OTA?"
 examples_zh:
   - "这次更新滚动得健康吗？"
   - "多少用户已经在 OTA 新版上了？"
-examples_ar:
-  - "كيف يسير إطلاق هذا التحديث؟"
-  - "ما نسبة المستخدمين على OTA؟"
 author: Expo
 version: 1.0.0
 tags:

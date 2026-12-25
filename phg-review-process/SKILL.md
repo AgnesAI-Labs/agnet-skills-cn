@@ -1,6 +1,5 @@
 ---
 name: "phg-review-process"
-name_ar: "عملية مراجعة PiHG"
 description: >-
   Use when anticipating how a Progress in Human Geography (PiHG) review essay will be judged — the double-anonymous review model, decision categories, and the desk-reject triggers specific to a review journal. Explains what to expect; it does not draft the manuscript or the response letter.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - phg
   - review
@@ -18,14 +16,10 @@ examples:
   - Use phg review process for this task
   - Help me apply phg review process to my current project
 name_zh: "《Progress in Human Geography》审稿流程"
-description_ar: "استخدمه عند توقع كيفية الحكم على مقال مراجعة في Progress in Human Geography (PiHG) — نموذج المراجعة مزدوج التعمية، وفئات القرارات، وأسباب الرفض المكتبي الخاصة بدورية مراجعة. يشرح ما تتوقعه؛ ولا يصوغ المخطوطة أو خطاب الرد."
 description_zh: "帮助预判《Progress in Human Geography》（PiHG）综述文章会如何被评审：双匿名模式、决定类别和综述期刊特有的直接拒稿触发条件，并说明资深领域审稿人真正会问的问题。"
 examples_zh:
   - "帮我了解 Progress in Human Geography 的评审标准和决定类型"
   - "我的 PiHG 综述应该在投稿前重点避免哪些直接拒稿问题"
-examples_ar:
-  - "استخدم عملية مراجعة PiHG لهذه المهمة"
-  - "ساعدني في تطبيق عملية مراجعة PiHG على مشروعي الحالي"
 ---
 
 # Review Process (phg-review-process)

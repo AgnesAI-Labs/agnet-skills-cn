@@ -1,6 +1,5 @@
 ---
 name: "jmis-submission"
-name_ar: "التقديم — JMIS"
 description: >-
   Use when running the final pre-submission preflight for a Journal of Management Information Systems (JMIS) manuscript — the email-to-EIC intake, full anonymization for double-blind review, the ≤50-page and 150-word-abstract limits, the numbered bracketed reference style, and the cover-letter/attachment package. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jmis
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use jmis submission for this task
   - Help me apply jmis submission to my current project
 name_zh: "《Journal of Management Information Systems》投稿检查"
-description_ar: "استخدمها عند إجراء الفحص النهائي قبل التقديم لمخطوطة Journal of Management Information Systems (JMIS) — الاستقبال بالبريد إلى المحرر العام، والإخفاء الكامل للمراجعة مزدوجة التعمية، وحدود ≤50 صفحة وملخص من 150 كلمة، وأسلوب المراجع المرقمة بين أقواس، وحزمة خطاب التغطية/المرفقات. فحوصات نهائية؛ ولا تصوغ المحتوى."
 description_zh: "预检《Journal of Management Information Systems》（JMIS）投稿前的各项要求：直接邮件提交给主编的流程、面向双盲的彻底匿名化、全文不超过 50 页、摘要不超过 150 词、方括号数字参考文献体例，以及投稿信与附件清单。"
 examples_zh:
   - "准备给 JMIS 主编发投稿邮件，帮我检查匿名化、摘要 150 词和 50 页限制"
   - "JMIS 用方括号数字引用，帮我把参考文献和投稿信附件清单整理好"
-examples_ar:
-  - "استخدم التقديم — JMIS لهذه المهمة"
-  - "ساعدني في تطبيق التقديم — JMIS على مشروعي الحالي"
 ---
 
 # Submission Preflight (jmis-submission)

@@ -1,6 +1,5 @@
 ---
 name: presenting-conference-talks
-name_ar: "تقديم محاضرات المؤتمرات"
 description: >-
   Generates conference presentation slides (Beamer LaTeX PDF and editable PPTX)
   from a compiled paper with speaker notes and talk script. Use when preparing
@@ -12,7 +11,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - presenting conference talks
   - beamer
@@ -24,15 +22,11 @@ examples:
   - Use presenting conference talks for this task
   - Help me apply presenting conference talks to my current project
 name_zh: "会议演讲幻灯片生成"
-description_ar: "ينشئ شرائح عروض مؤتمرات (Beamer LaTeX PDF وPPTX قابل للتحرير) من ورقة مطبوعة مع ملاحظات المتحدث ونص المحاضرة. يُستخدم عند إعداد محاضرات شفهية أو عروض مميزة أو محاضرات مدعوة لمؤتمرات التعلم الآلي والأنظمة."
 description_zh: >-
   基于编译好的论文生成 ML 与系统类会议的演讲幻灯片，同时输出 Beamer LaTeX PDF 和可编辑 PPTX，附带讲者备注与讲稿，覆盖 poster、spotlight、oral 和特邀报告等时长。
 examples_zh:
   - "根据这篇 OSDI 论文生成一套 15 分钟的 oral 演讲幻灯片和讲稿"
   - "帮我把论文做成 spotlight 报告用的 Beamer 和可编辑 PPTX，并写好每页讲者备注"
-examples_ar:
-  - "استخدم تقديم محاضرات المؤتمرات لهذه المهمة"
-  - "ساعدني في تطبيق تقديم محاضرات المؤتمرات على مشروعي الحالي"
 ---
 
 # Presenting Conference Talks: From Paper to Slides

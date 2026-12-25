@@ -1,6 +1,5 @@
 ---
 name: threejs-lighting
-name_ar: "إضاءة Three.js"
 description: >-
   Light types and physical units, shadow maps, HDR environment lighting, light
   probes, and lighting performance, on WebGL or with WebGPU and TSL. Use when
@@ -12,7 +11,6 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - threejs
   - lighting
@@ -20,15 +18,11 @@ examples:
   - Use threejs lighting for this task
   - Help me apply threejs lighting to my current project
 name_zh: "Three.js 光照"
-description_ar: "أنواع الأضواء والوحدات الفيزيائية، وخرائط الظلال، والإضاءة البيئية HDR، ومجسّات الضوء، وأداء الإضاءة، على WebGL أو بـ WebGPU وTSL. يُستخدم عند إضافة الأضواء أو ضبطها، أو إصلاح تشوهات الظلال، أو إعداد الإضاءة القائمة على الصور، أو تخفيت خريطة البيئة."
 description_zh: >-
   配置和调优 three.js 光照，涵盖光源类型与物理单位、阴影贴图、HDR 环境光、光照探针和性能优化，支持 WebGL 与 WebGPU/TSL。
 examples_zh:
   - "帮我给 three.js 场景加一个带阴影的平行光，修一下阴影条纹问题"
   - "用 HDR 环境贴图给这个模型做基于图像的光照"
-examples_ar:
-  - "استخدم إضاءة Three.js لهذه المهمة"
-  - "ساعدني في تطبيق إضاءة Three.js على مشروعي الحالي"
 ---
 
 # Three.js Lighting

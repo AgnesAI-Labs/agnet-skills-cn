@@ -1,6 +1,5 @@
 ---
 name: nikto
-name_ar: "Nikto"
 description: >-
   Scan web servers for vulnerabilities with Nikto, an open-source Perl scanner
   that checks for dangerous files, outdated server software, risky HTTP
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 tags:
   - nikto
   - web-server
@@ -25,15 +23,11 @@ examples:
   - Use nikto for this task
   - Help me apply nikto to my current project
 name_zh: "Nikto Web 漏洞扫描"
-description_ar: "افحص خوادم الويب بحثًا عن ثغرات بـ Nikto، ماسح Perl مفتوح المصدر يفحص الملفات الخطرة وبرمجيات الخادم القديمة وإعدادات HTTP المحفوفة بالمخاطر وترويسات الأمان المفقودة والمحتوى الافتراضي. استخدمه عندما يطلب المستخدم تدقيق تهيئة خادم ويب، أو إيجاد برمجيات قديمة، أو كشف ملفات مكشوفة، أو الكشف عن سوء التهيئة، أو تشغيل فحص أمان لخادم ويب على مضيف مصرّح باختباره."
 description_zh: >-
   开源 Perl 编写的 Web 服务器扫描器，检查危险或默认文件、过时的服务器组件、不安全的 HTTP 设置、缺失安全响应头和目录索引等配置问题，需在获授权的目标上运行。
 examples_zh:
   - "用 Nikto 对测试环境的站点做一次快速安全扫描并导出报告"
   - "扫描这个获授权网段内的 Web 服务器，检查过时软件和暴露文件"
-examples_ar:
-  - "استخدم Nikto لهذه المهمة"
-  - "ساعدني في تطبيق Nikto على مشروعي الحالي"
 ---
 
 # Nikto

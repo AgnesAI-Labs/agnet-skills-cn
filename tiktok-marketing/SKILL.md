@@ -1,6 +1,5 @@
 ---
 name: tiktok-marketing
-name_ar: "تسويق TikTok"
 description: >-
   Create, optimize, and automate TikTok content for brand awareness, audience
   growth, and conversions. Use when someone asks to "grow on TikTok", "create
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - tiktok
   - social-media
@@ -25,15 +23,11 @@ examples:
   - Use tiktok marketing for this task
   - Help me apply tiktok marketing to my current project
 name_zh: "TikTok 营销"
-description_ar: "إنشاء محتوى TikTok وتحسينه وأتمتته لبناء الوعي بالعلامة التجارية ونمو الجمهور والتحويلات. يُستخدم عندما يطلب أحدهم «التوسّع على TikTok» أو «إنشاء محتوى TikTok» أو «استراتيجية تسويق TikTok» أو «تكامل TikTok API» أو «أتمتة النشر على TikTok» أو «تحليلات TikTok» أو «TikTok للأعمال». يغطي استراتيجية الفيديو القصير، والأصوات الرائجة، وTikTok Content Posting API، والتحليلات، وتكتيكات النمو."
 description_zh: >-
   帮助创建、优化并自动化 TikTok 内容，覆盖短视频策略、热门音频、推荐算法机制、文案与话题标签、Content Posting API 以及账号增长方法，适用于品牌曝光、涨粉和转化等营销场景。
 examples_zh:
   - "帮我给一家咖啡烘焙店做一份 TikTok 内容发布计划"
   - "写一段调用 TikTok Content Posting API 自动发布视频的代码"
-examples_ar:
-  - "استخدم تسويق TikTok لهذه المهمة"
-  - "ساعدني في تطبيق تسويق TikTok على مشروعي الحالي"
 ---
 
 # TikTok Marketing

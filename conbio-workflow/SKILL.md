@@ -1,6 +1,5 @@
 ---
 name: "conbio-workflow"
-name_ar: "سير عمل Conservation Biology"
 description: >-
   Use as the entry point for any Conservation Biology manuscript. Routes to the right conbio sub-skill based on where you are in the science lifecycle and which article type (Contributed Paper, Research Note, Review, Essay, Conservation Practice and Policy, Comment) fits. It dispatches; it does not draft content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - conbio
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use conbio workflow for this task
   - Help me apply conbio workflow to my current project
 name_zh: "《Conservation Biology》投稿流程"
-description_ar: "استخدمه كنقطة دخول لأي مخطوطة Conservation Biology. يوجّه إلى المهارة الفرعية الصحيحة لـ conbio حسب موقعك في دورة حياة العلم وأي نوع مقال يناسب (Contributed Paper، Research Note، Review، Essay، Conservation Practice and Policy، Comment). يوزّع المهام؛ ولا يصوغ المحتوى."
 description_zh: "《Conservation Biology》投稿的总入口，按科研生命周期和文章类型（Contributed Paper、Research Note、Review、Essay、Conservation Practice and Policy、Comment）把用户路由到合适的 conbio 子技能。"
 examples_zh:
   - "我刚有了一个保护生物学研究想法，该从哪一步开始？"
   - "我的 Conservation Biology 稿件做到一半了，下一步该用哪个流程？"
-examples_ar:
-  - "استخدم سير عمل Conservation Biology لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل Conservation Biology على مشروعي الحالي"
 ---
 
 # Conservation Biology Workflow Router (conbio-workflow)

@@ -1,6 +1,5 @@
 ---
 name: "telnyx-webrtc-java"
-name_ar: "WebRTC — Java SDK"
 description: >-
   Manage WebRTC credentials and mobile push notification settings. Use when building browser-based or mobile softphone applications. This skill provides Java SDK examples.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - webrtc
@@ -18,14 +16,10 @@ examples:
   - Use telnyx webrtc java for this task
   - Help me apply telnyx webrtc java to my current project
 name_zh: "Telnyx WebRTC 凭据管理（Java）"
-description_ar: "أدِر بيانات اعتماد WebRTC وإعدادات إشعارات الدفع للجوال. استخدمه عند بناء تطبيقات هاتف ناعم للمتصفح أو الجوال. توفّر هذه المهارة أمثلة Java SDK."
 description_zh: "Java 后端通过 Telnyx SDK 维护 WebRTC 凭据并配置移动推送通知，支撑浏览器或移动软电话应用的接入鉴权。"
 examples_zh:
   - "Java 里怎么创建和查询 WebRTC 凭据"
   - "用 Java SDK 配置 Telnyx 移动推送通知"
-examples_ar:
-  - "استخدم WebRTC — Java SDK لهذه المهمة"
-  - "ساعدني في تطبيق WebRTC — Java SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

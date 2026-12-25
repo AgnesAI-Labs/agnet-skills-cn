@@ -1,6 +1,5 @@
 ---
 name: solidity-security
-name_ar: "أمن Solidity"
 description: >-
   Master smart contract security best practices to prevent common
   vulnerabilities and implement secure Solidity patterns. Use when writing smart
@@ -12,7 +11,6 @@ license: MIT
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 tags:
   - solidity
   - security
@@ -20,15 +18,11 @@ examples:
   - Use solidity security for this task
   - Help me apply solidity security to my current project
 name_zh: "Solidity 安全"
-description_ar: "أتقن أفضل ممارسات أمن العقود الذكية لمنع الثغرات الشائعة وتنفيذ أنماط Solidity آمنة. استخدمه عند كتابة العقود الذكية، أو تدقيق عقود قائمة، أو تنفيذ إجراءات أمنية لتطبيقات البلوكشين."
 description_zh: >-
   智能合约安全最佳实践，涵盖重入、整数溢出、访问控制等常见漏洞的防范、安全的 DeFi 模式、Gas 优化以及合约审计准备。
 examples_zh:
   - "帮我审计这份 Solidity 合约，重点看重入和访问控制漏洞"
   - "写一个安全的 DeFi 质押合约，避免重入和整数溢出"
-examples_ar:
-  - "استخدم أمن Solidity لهذه المهمة"
-  - "ساعدني في تطبيق أمن Solidity على مشروعي الحالي"
 ---
 
 # Solidity Security

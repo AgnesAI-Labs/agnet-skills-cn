@@ -1,6 +1,5 @@
 ---
 name: "ajps-literature-positioning"
-name_ar: "تحديد موقع الأدبيات AJPS"
 description: >-
   Use when positioning an American Journal of Political Science (AJPS) manuscript against the literature. AJPS is double-blind, so positioning must engage the relevant debates while keeping the manuscript fully anonymized (third-person self-citation, no first-person "we showed"). Stakes the contribution; it does not write the lit review.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ajps
   - literature
@@ -18,14 +16,10 @@ examples:
   - Use ajps literature positioning for this task
   - Help me apply ajps literature positioning to my current project
 name_zh: "《American Journal of Political Science》文献定位"
-description_ar: "يُستخدم عند تحديد موقع مخطوطة American Journal of Political Science (AJPS) مقابل الأدبيات. AJPS مزدوجة الإخفاء، لذا يجب أن يتفاعل التموقع مع النقاشات ذات الصلة مع إبقاء المخطوطة مجهولة الهوية بالكامل (اقتباس ذاتي بضمير الغائب، بلا «we showed» بضمير المتكلم). يثبت الإسهام؛ ولا يكتب مراجعة الأدبيات."
 description_zh: "帮《American Journal of Political Science》（AJPS）稿件在政治学实证或理论争论中定位，同时在双盲评审下保持完全匿名：用第三人称引用自己的研究、不用“我们曾表明”之类措辞，避免引言中泄露作者身份。"
 examples_zh:
   - "审稿人说我没进入政治学的大辩论，帮我重写 AJPS 引言贡献段"
   - "帮我检查 AJPS 稿件的自我引用有没有破坏双盲匿名"
-examples_ar:
-  - "استخدم تحديد موقع الأدبيات AJPS لهذه المهمة"
-  - "ساعدني في تطبيق تحديد موقع الأدبيات AJPS على مشروعي الحالي"
 ---
 
 # Literature Positioning (ajps-literature-positioning)

@@ -1,23 +1,17 @@
 ---
 name: expo-web-to-native
-name_ar: "ترحيل الويب إلى الأصلي في Expo"
 name_zh: "Web 迁移原生"
-description_ar: "ترحيل تطبيق React ويب موجود إلى تطبيق iOS/Android أصلي باستخدام Expo. يُستخدم عندما يريد المستخدم تحويل موقع ويب إلى تطبيق جوال أو نقل قاعدة كود React من Next.js/Vite/CRA إلى React Native أو إعادة استخدام كود الويب على الأصلي تدريجيًا أو يسأل كيف تُقابل أنماط الويب (DOM وCSS وReact Router وlocalStorage وwindow) على الأصلي. هذا دليل الترحيل الشامل؛ استخدم مهارة `expo-dom` لآلية مكوّن DOM نفسها."
 description: "Migrate an existing web React app to a native iOS/Android app with Expo. Use when the user wants to turn a website into a mobile app, port a Next.js/Vite/CRA React codebase to React Native, reuse web code on native incrementally, or asks how web idioms (the DOM, CSS, React Router, localStorage, window) map to native. This is the end-to-end migration guide; use the `expo-dom` skill for the DOM-component mechanism itself."
 description_zh: "把既有 web React 应用迁移成 Expo 原生 iOS/Android 应用：像绞杀者模式一样逐屏迁移——先立原生外壳、第一天就在其中跑整个 web UI，并解释 DOM、CSS、React Router、localStorage 等 web 惯用法如何映射到原生。整站迁移的端到端指南。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 examples:
   - "Turn our website into a mobile app"
   - "Port this Next.js app to React Native"
 examples_zh:
   - "把我们的网站变成手机应用"
   - "把这个 Next.js 应用移植成 RN"
-examples_ar:
-  - "حوّل موقعنا إلى تطبيق جوال"
-  - "انقل تطبيق Next.js هذا إلى React Native"
 author: Expo
 version: 1.0.0
 tags:

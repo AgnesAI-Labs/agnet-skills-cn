@@ -1,6 +1,5 @@
 ---
 name: drei
-name_ar: "Drei للرسومات ثلاثية الأبعاد"
 description: >-
   Drei (@react-three/drei) is the helper library for React Three Fiber with
   ready-made 3D components: orbit controls, environment lighting, text, HTML
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - 3d
   - react
@@ -25,15 +23,11 @@ examples:
   - Use drei for this task
   - Help me apply drei to my current project
 name_zh: "drei 3D 组件库"
-description_ar: "Drei (@react-three/drei) مكتبة مساعدة لـ React Three Fiber بمكونات ثلاثية الأبعاد جاهزة: عناصر تحكم المدار، وإضاءة البيئة، والنصوص، وتراكبات HTML، ومحمّلات النماذج والأنسجة، والتنسخ (instancing)، وأدوات الأداء. استخدمها عندما يطلب شخص «add OrbitControls» أو «load a GLTF model in React Three Fiber» أو «add an HDR environment» أو «put HTML labels in a 3D scene» أو «render 3D text» أو «speed up a three.js scene in React»."
 description_zh: >-
   drei 是 React Three Fiber 的辅助库，提供轨道控制、环境光照、3D 文字、HTML 叠加、模型加载和性能工具等现成组件与 Hook。
 examples_zh:
   - "在 React Three Fiber 里用 drei 加载 sneaker.glb 模型，加 OrbitControls 和柔和光照"
   - "给 3D 场景里的物体加上 HTML 标签，并优化大量实例的渲染性能"
-examples_ar:
-  - "استخدم Drei للرسومات ثلاثية الأبعاد لهذه المهمة"
-  - "ساعدني في تطبيق Drei للرسومات ثلاثية الأبعاد على مشروعي الحالي"
 ---
 
 # Drei — Essential Helpers for React Three Fiber

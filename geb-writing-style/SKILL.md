@@ -1,6 +1,5 @@
 ---
 name: "geb-writing-style"
-name_ar: "أسلوب الكتابة في GEB"
 description: >-
   Use when polishing prose, abstract, and introduction for a Games and Economic Behavior (GEB) manuscript so the model and result land for a general game-theory reader. Enforces the 250-word abstract cap and elsarticle conventions. Polishes exposition; it does not change results.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - geb
   - style
@@ -17,14 +15,10 @@ examples:
   - Use geb writing style for this task
   - Help me apply geb writing style to my current project
 name_zh: "《Games and Economic Behavior》写作风格"
-description_ar: "يُستخدم عند صقل النثر والملخص والمقدمة لمخطوطة Games and Economic Behavior (GEB) بحيث يصل النموذج والنتيجة إلى قارئ عام لنظرية الألعاب. يفرض حد الملخص البالغ 250 كلمة وأعراف elsarticle. يصقل العرض؛ ولا يغير النتائج."
 description_zh: "打磨 Games and Economic Behavior 的摘要、引言与正文，让模型和结果对广泛的博弈论读者清晰可读：先讲想法和结果、证明思路不被代数淹没，并遵守 250 词摘要上限和 elsarticle 体例。"
 examples_zh:
   - "帮我把 GEB 的摘要控制在 250 词内并先写清模型和结果"
   - "我的 Games and Economic Behavior 引言铺垫太长才到定理，帮我重排"
-examples_ar:
-  - "استخدم أسلوب الكتابة في GEB لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب الكتابة في GEB على مشروعي الحالي"
 ---
 
 # Writing Style (geb-writing-style)

@@ -1,6 +1,5 @@
 ---
 name: blender-addon-dev
-name_ar: "تطوير إضافات Blender"
 description: >-
   Build custom Blender add-ons with Python. Use when the user wants to create a
   Blender add-on, register operators, build UI panels, add custom properties,
@@ -12,7 +11,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - blender
   - addon
@@ -23,15 +21,11 @@ examples:
   - Use blender addon dev for this task
   - Help me apply blender addon dev to my current project
 name_zh: "Blender 插件开发"
-description_ar: "بناء إضافات Blender مخصصة بـ Python. تُستخدم عندما يريد المستخدم إنشاء إضافة Blender أو تسجيل عوامل تشغيل أو بناء لوحات واجهة أو إضافة خصائص مخصصة أو إنشاء قوائم أو تغليف إضافة للتوزيع أو توسيع Blender بأدوات وسير عمل مخصصة."
 description_zh: >-
   用 Python 开发 Blender 插件，涵盖自定义操作器、UI 面板、属性、菜单与快捷键，以及 Blender 4.2 以上扩展的打包发布。
 examples_zh:
   - "帮我写一个 Blender 插件，加一个批量导出 FBX 的菜单按钮"
   - "用 Python 创建一个带参数的 UI 面板来自定义物体重命名"
-examples_ar:
-  - "استخدم تطوير إضافات Blender لهذه المهمة"
-  - "ساعدني في تطبيق تطوير إضافات Blender على مشروعي الحالي"
 ---
 
 # Blender Add-on Development

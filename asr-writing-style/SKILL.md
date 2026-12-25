@@ -1,6 +1,5 @@
 ---
 name: "asr-writing-style"
-name_ar: "أسلوب كتابة ASR"
 description: >-
   Use when drafting or polishing an American Sociological Review (ASR) manuscript so it reads for the whole discipline, follows the ASA Style Guide, and fits the limits (Articles <= 15,000 words including text, references, and footnotes; abstract <= 200 words). Tightens prose and format; it does not invent content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - asr
   - style
@@ -17,14 +15,10 @@ examples:
   - Use asr writing style for this task
   - Help me apply asr writing style to my current project
 name_zh: "《American Sociological Review》写作规范"
-description_ar: "يُستخدم عند صياغة أو صقل مخطوطة American Sociological Review (ASR) بحيث تُقرأ للتخصص بأكمله وتتبع ASA Style Guide وتتوافق مع الحدود (المقالات <= 15,000 كلمة شاملة النص والمراجع والحواشي؛ الملخص <= 200 كلمة). يشدّد النثر والتنسيق؛ ولا يختلق المحتوى."
 description_zh: "润色 American Sociological Review 稿件，使全文面向整个社会学可读、遵循 ASA 格式指南，并控制在正文加参考文献与脚注 1.5 万字、摘要 200 词以内的限制。"
 examples_zh:
   - "我的 ASR 论文超字数了，帮我在不丢论证的前提下压缩到 15000 词"
   - "按 ASA 格式指南检查 ASR 稿件的标题层级、引用和摘要"
-examples_ar:
-  - "استخدم أسلوب كتابة ASR لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب كتابة ASR على مشروعي الحالي"
 ---
 
 # Writing Style (asr-writing-style)

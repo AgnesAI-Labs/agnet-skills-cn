@@ -1,6 +1,5 @@
 ---
 name: dns-record-analyzer
-name_ar: "محلل سجلات DNS"
 description: >-
   Audits and troubleshoots DNS records for domains including A, AAAA, CNAME, MX,
   TXT, SPF, DKIM, DMARC, CAA, and NS records. Use when someone needs to verify
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 tags:
   - dns
   - domain
@@ -25,15 +23,11 @@ examples:
   - Use dns record analyzer for this task
   - Help me apply dns record analyzer to my current project
 name_zh: "DNS 记录审计分析"
-description_ar: "يدقق سجلات DNS للنطاقات ويستكشف مشكلاتها بما فيها سجلات A وAAAA وCNAME وMX وTXT وSPF وDKIM وDMARC وCAA وNS. استخدمها عندما يحتاج شخص إلى التحقق من تهيئة DNS، أو تنقيح مشكلات انتشار DNS، أو فحص سجلات مصادقة البريد، أو تدقيق أمان النطاق. كلمات التفعيل: DNS records، dig، nslookup، SPF، DKIM، DMARC، MX records، DNS propagation، nameservers، CAA، domain configuration."
 description_zh: >-
   审计并排查域名 DNS 记录，覆盖 A、AAAA、CNAME、MX、TXT、SPF、DKIM、DMARC、CAA 和 NS，校验邮件认证配置与安全最佳实践，诊断解析传播问题并生成审计报告。
 examples_zh:
   - "帮我检查 example.com 的 SPF、DKIM 和 DMARC 记录是否配置正确"
   - "我的邮件总进垃圾箱，查一下域名的 DNS 解析和 MX 记录有没有问题"
-examples_ar:
-  - "استخدم محلل سجلات DNS لهذه المهمة"
-  - "ساعدني في تطبيق محلل سجلات DNS على مشروعي الحالي"
 ---
 
 # DNS Record Analyzer

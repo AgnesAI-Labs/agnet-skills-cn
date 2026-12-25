@@ -1,6 +1,5 @@
 ---
 name: "aejmac-literature-positioning"
-name_ar: "تحديد موقع الأدبيات AEJ: Macro"
 description: >-
   Use when the contribution of an American Economic Journal: Macroeconomics (AEJ: Macro) manuscript relative to the macro frontier is fuzzy, contested, or undersold. Frames the marginal contribution against quantitative-theory and identified-empirical literatures; it does not fix the identification or the model itself.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - aejmac
   - literature
@@ -18,14 +16,10 @@ examples:
   - Use aejmac literature positioning for this task
   - Help me apply aejmac literature positioning to my current project
 name_zh: "《American Economic Journal: Macroeconomics》文献定位"
-description_ar: "يُستخدم عندما يكون إسهام مخطوطة American Economic Journal: Macroeconomics (AEJ: Macro) مقارنةً بحدود الاقتصاد الكلي غامضًا أو محل خلاف أو مُبخسًا. يؤطّر الإسهام الحدي مقابل أدبيات النظرية الكمية والتجريب المعرَّف؛ ولا يصلح التعريف أو النموذج نفسه."
 description_zh: "当 AEJ: Macro 稿件的贡献相对宏观前沿模糊或被低估时，帮助面向一般宏观读者定位边际贡献，同时对照定量理论前沿与识别实证两条文献，避免把贡献说成对某文的增量扩展。"
 examples_zh:
   - "审稿人问我和那篇经典论文的区别，帮我写清 AEJ Macro 的贡献定位"
   - "我的稿子横跨理论和实证两条文献，引言该怎么定位自己？"
-examples_ar:
-  - "استخدم تحديد موقع الأدبيات AEJ: Macro لهذه المهمة"
-  - "ساعدني في تطبيق تحديد موقع الأدبيات AEJ: Macro على مشروعي الحالي"
 ---
 
 # Literature Positioning (aejmac-literature-positioning)

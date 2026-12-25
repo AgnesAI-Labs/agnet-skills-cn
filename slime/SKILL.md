@@ -1,6 +1,5 @@
 ---
 name: slime-rl-training
-name_ar: "تدريب LLM بالتعلم المعزز عبر slime"
 description: >-
   Provides guidance for LLM post-training with RL using slime, a Megatron+SGLang
   framework. Use when training GLM models, implementing custom data generation
@@ -11,7 +10,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - reinforcement learning
   - megatron-lm
@@ -23,15 +21,11 @@ examples:
   - Use slime rl training for this task
   - Help me apply slime rl training to my current project
 name_zh: "slime 强化学习训练"
-description_ar: "يقدّم إرشادات للتدريب اللاحق لنماذج LLM بالتعلم المعزز (RL) باستخدام slime، وهو إطار Megatron+SGLang. استخدمه عند تدريب نماذج GLM، أو تنفيذ سير عمل مخصص لتوليد البيانات، أو عند الحاجة إلى تكامل وثيق مع Megatron-LM لتوسيع نطاق RL."
 description_zh: >-
   介绍基于 slime 框架的 LLM 强化学习后训练，slime 结合 Megatron-LM 训练与 SGLang 高吞吐推理，适用于 GLM、Qwen3、DeepSeek V3、Llama 3 等模型的 GRPO 训练和自定义数据生成流程。
 examples_zh:
   - "用 slime 配置一个 GLM 模型的 GRPO 强化学习训练任务"
   - "想自定义数据生成流程，用 slime 做异步训练应该怎么改配置"
-examples_ar:
-  - "استخدم تدريب LLM بالتعلم المعزز عبر slime لهذه المهمة"
-  - "ساعدني في تطبيق تدريب LLM بالتعلم المعزز عبر slime على مشروعي الحالي"
 ---
 
 # slime: LLM Post-Training Framework for RL Scaling

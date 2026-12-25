@@ -1,8 +1,6 @@
 ---
 name: content-performance-review
-name_ar: "مراجعة أداء المحتوى"
 name_zh: 内容效果复盘
-description_ar: "عندما تُرسل دفعة من الملاحظات أو الفيديوهات أو بيانات الحملة، انظر أي قطعة تحقق تفاعلاً أفضل، وماذا تطلب التعليقات، وأي عنصر يجب تغييره أولاً. يجب مقارنة المحتوى من المنصة نفسها والفترات الزمنية المتقاربة معاً، مع مطابقة الإجماليات مع كل إدخال فردي. عند عدم توفير معيار مرجعي، قارن فقط داخل دفعة المحتوى هذه؛ وعند مراجعة النص، استخدم فقط الحقائق التي كتبتها بالفعل."
 description: >-
   When a batch of notes, videos, or campaign data is sent over, look at which piece gets better
   engagement, what the comments are asking for, and which item to change first. Content from the
@@ -14,11 +12,8 @@ description_zh: >-
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 examples_zh:
   - 这 8 条是过去两周的笔记和视频数据，请按平台分开看哪几条互动更好，评论在要什么，下一步先改什么。
-examples_ar:
-  - "فيما يلي مقاييس الملاحظات والفيديوهات من الأسبوعين الماضيين؛ قسّمها حسب المنصة، وأظهر أي المنشورات حققت تفاعلاً أفضل، وماذا تطلب التعليقات، وما يجب تغييره أولاً."
 examples:
   - Here are the note and video metrics from the past two weeks; split them by platform, show which posts had better engagement, what the comments are asking for, and what to change first.
 license: LicenseRef-Agnes-Distribution

@@ -1,6 +1,5 @@
 ---
 name: eval
-name_ar: "تقييم الوكلاء"
 description: >-
   Rank finished AgentHub agents by metric or judge. Use when asked which agent
   won.
@@ -10,22 +9,17 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - eval
 examples:
   - Use eval for this task
   - Help me apply eval to my current project
 name_zh: "Agent 结果排名评测"
-description_ar: "يرتّب وكلاء AgentHub المكتملين حسب المقياس أو المحكم. يُستخدم عند السؤال عن الوكيل الفائز."
 description_zh: >-
   按指标命令或 LLM 评审对所有 Agent 结果排名，支持指标、评审与混合模式，对比各分支差异并给出胜出者。
 examples_zh:
   - "把这轮所有 agent 的产出按正确性和简洁度排个名"
   - "用 LLM 评审对比这几个 agent 的 diff，选出最好的实现"
-examples_ar:
-  - "استخدم تقييم الوكلاء لهذه المهمة"
-  - "ساعدني في تطبيق تقييم الوكلاء على مشروعي الحالي"
 ---
 
 # /agenthub:eval — Evaluate Agent Results

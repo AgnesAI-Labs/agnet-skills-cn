@@ -1,6 +1,5 @@
 ---
 name: "jbf-identification-strategy"
-name_ar: "استراتيجية التحديد — JBF"
 description: >-
   Use when stress-testing the empirical identification strategy for a Journal of Banking & Finance manuscript, including bank panels, policy shocks, event studies, IV, staggered DID, dynamic panels, and endogeneity threats.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jbf
   - identification
@@ -18,14 +16,10 @@ examples:
   - Use jbf identification strategy for this task
   - Help me apply jbf identification strategy to my current project
 name_zh: "《Journal of Banking & Finance》识别策略"
-description_ar: "استخدمها عند اختبار استراتيجية التحديد التجريبية لمخطوطة في Journal of Banking & Finance، بما في ذلك لوحات البنوك، وصدمات السياسة، ودراسات الأحداث، والمتغيرات الأداتية (IV)، وDID المتدرج، واللوحات الديناميكية، وتهديدات الداخلية (endogeneity)."
 description_zh: "压力测试《Journal of Banking & Finance》（JBF）论文的实证识别策略，覆盖银行面板、政策冲击、事件研究、工具变量、交错 DID 与动态面板，并判断审稿人会追问哪些稳健性和证伪检验。"
 examples_zh:
   - "我的 JBF 银行面板结果可能被质疑内生性，帮我设计识别策略和检验"
   - "帮我为这篇 JBF 政策冲击研究补上交错 DID 的稳健性和证伪检验"
-examples_ar:
-  - "استخدم استراتيجية التحديد — JBF لهذه المهمة"
-  - "ساعدني في تطبيق استراتيجية التحديد — JBF على مشروعي الحالي"
 ---
 
 # Identification Strategy (jbf-identification-strategy)

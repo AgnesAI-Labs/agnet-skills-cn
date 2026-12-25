@@ -1,23 +1,17 @@
 ---
 name: foundation-models-on-device
-name_ar: "النماذج الأساسية على الجهاز"
 name_zh: "端侧基础模型"
-description_ar: "أنماط تنفيذ النماذج الأساسية على الجهاز، والتكميم، والتحسين، والاستدلال مع مراعاة الخصوصية."
 description: デバイス上基盤モデルの実装パターン、量子化、最適化、およびプライバシーを考慮した推論。
 description_zh: "设备端基础模型（iOS 26 FoundationModels）实现模式：文本生成、@Generable 结构化输出、自定义工具调用、快照流式，以及量化、优化与隐私优先的推理。在 Apple 设备上接入端侧 LLM 时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Add on-device text generation to this app"
   - "Return structured output with @Generable"
 examples_zh:
   - "给应用加上端侧文本生成"
   - "用 @Generable 返回结构化结果"
-examples_ar:
-  - "أضف توليد نص على الجهاز إلى هذا التطبيق"
-  - "أرجع مخرجات منظمة باستخدام @Generable"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

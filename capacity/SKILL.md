@@ -1,6 +1,5 @@
 ---
 name: capacity
-name_ar: "السعة (Capacity)"
 description: >-
   Discovers available Azure OpenAI model capacity across regions and projects.
   Analyzes quota limits, compares availability, and recommends optimal
@@ -16,22 +15,17 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - capacity
 examples:
   - Use capacity for this task
   - Help me apply capacity to my current project
 name_zh: "Azure OpenAI 容量发现"
-description_ar: "يكتشف سعة نماذج Azure OpenAI المتاحة عبر المناطق والمشاريع. يحلل حدود الحصص ويقارن التوافر ويوصي بأفضل مواقع النشر وفق متطلبات السعة. تُستخدم لـ: العثور على السعة، وفحص الحصة، وأين يمكنني النشر، واكتشاف السعة، وأفضل منطقة للسعة، والبحث متعدد المشاريع للسعة، وتحليل الحصص، وتوافر النماذج، ومقارنة المناطق، وفحص توافر TPM. لا تُستخدم لـ: النشر الفعلي (سلّم إلى preset أو customize بعد الاكتشاف)، وطلبات زيادة الحصة (وجّه المستخدم إلى Azure Portal)، وسرد النشرات الموجودة."
 description_zh: >-
   发现可访问的 Azure OpenAI 模型在各区域和项目中的可用容量，分析配额限制、对比可用性，并根据容量需求推荐最佳部署区域，不负责实际部署或配额申请。
 examples_zh:
   - "帮我查一下哪些区域有 10K TPM 的 gpt-4o 容量可以部署"
   - "gpt-4o 部署时报配额不足，帮我找还有容量的区域和项目"
-examples_ar:
-  - "استخدم السعة (Capacity) لهذه المهمة"
-  - "ساعدني في تطبيق السعة (Capacity) على مشروعي الحالي"
 ---
 
 # Capacity Discovery

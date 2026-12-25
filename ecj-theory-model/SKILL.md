@@ -1,6 +1,5 @@
 ---
 name: "ecj-theory-model"
-name_ar: "نموذج EJ النظري"
 description: >-
   Use when a The Economic Journal (EJ) manuscript needs an explicit economic model or mechanism — either a theory paper's model, or the framework that gives a reduced-form empirical result its economic meaning. Builds and disciplines the economic argument; it does not run estimation (see ecj-identification).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ecj
   - theory
@@ -18,14 +16,10 @@ examples:
   - Use ecj theory model for this task
   - Help me apply ecj theory model to my current project
 name_zh: "《The Economic Journal》理论构建"
-description_ar: "استخدمها عندما تحتاج مخطوطة The Economic Journal (EJ) إلى نموذج اقتصادي أو آلية صريحة — سواء نموذج ورقة نظرية، أو الإطار الذي يمنح نتيجة تجريبية مختزلة معناها الاقتصادي. تبني الحجة الاقتصادية وتضبطها؛ ولا تشغّل التقدير (انظر ecj-identification)."
 description_zh: "为 The Economic Journal 稿件建立或收紧经济模型与机制：既用于纯理论论文的模型，也用于给简约式实证结果提供经济学含义的框架，检查假设、比较静态与实证设定的衔接。"
 examples_zh:
   - "我的 EJ 实证结果没有模型解释，帮我搭一个能说明背后经济机制的简单理论框架"
   - "审稿人问我的理论模型假设是否合理，帮我把 The Economic Journal 这篇稿件的模型和比较静态再检查一遍"
-examples_ar:
-  - "استخدم نموذج EJ النظري لهذه المهمة"
-  - "ساعدني في تطبيق نموذج EJ النظري على مشروعي الحالي"
 ---
 
 # Theory & Mechanism Model (ecj-theory-model)

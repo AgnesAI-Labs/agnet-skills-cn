@@ -1,6 +1,5 @@
 ---
 name: "pom-submission"
-name_ar: "تقديم POM"
 description: >-
   Use when running the pre-submission preflight for a Production and Operations Management (POM) manuscript on ScholarOne — Department Editor routing, 32-page limit, double-blind files, e-companion designation, 350-word abstract, same-data disclosure, and the no-resubmission-after-rejection rule. Preflights the submission; it does not interpret decisions (pom-review-process).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - pom
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use pom submission for this task
   - Help me apply pom submission to my current project
 name_zh: "《Production and Operations Management》投稿检查"
-description_ar: "يُستخدم عند إجراء فحص ما قبل التقديم لمخطوطة Production and Operations Management (POM) على ScholarOne — توجيه محرر القسم، حد 32 صفحة، ملفات مزدوجة التعمية، تعيين الملحق الإلكتروني، ملخص 350 كلمة، إفصاح البيانات نفسها، وقاعدة عدم إعادة التقديم بعد الرفض. يفحص التقديم؛ ولا يفسر القرارات (pom-review-process)."
 description_zh: "在 ScholarOne 提交《Production and Operations Management》（POM）前做最终预检：Department 选择、32 页字数与排版限制、双盲文件、e-companion 标注、350 词摘要、同数据披露以及拒稿后不得重投规则；不解读审稿决定。"
 examples_zh:
   - "明天要投 POM，帮我检查 ScholarOne 上的 Department 选择、双盲和 32 页限制"
   - "POM 的 e-companion 该怎么标注？摘要 350 词够不够？帮我做投稿前检查"
-examples_ar:
-  - "استخدم تقديم POM لهذه المهمة"
-  - "ساعدني في تطبيق تقديم POM على مشروعي الحالي"
 ---
 
 # Submission Preflight (pom-submission)

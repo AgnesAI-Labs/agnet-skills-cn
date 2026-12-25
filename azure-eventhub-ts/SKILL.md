@@ -1,23 +1,17 @@
 ---
 name: azure-eventhub-ts
-name_ar: "Azure Event Hubs (TS)"
 name_zh: "Event Hubs TypeScript"
-description_ar: "يبني تطبيقات بث الأحداث باستخدام Azure Event Hubs SDK لـ JavaScript (@azure/event-hubs). يُستخدم عند تنفيذ استيعاب أحداث عالي الإنتاجية أو التحليلات الفورية أو قياس IoT عن بُعد أو البنى الحدثية بمستهلكين مقسّمين."
 description: "Build event streaming applications using Azure Event Hubs SDK for JavaScript (@azure/event-hubs). Use when implementing high-throughput event ingestion, real-time analytics, IoT telemetry, or event-driven architectures with partitioned consumers."
 description_zh: "用 Azure Event Hubs JavaScript/TypeScript SDK 构建事件流应用：高吞吐摄入、实时分析、IoT 遥测与分区消费者。在 Node/TS 中做事件流处理时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 examples:
   - "Ingest IoT telemetry into Event Hubs"
   - "Process events with partitioned consumers in TS"
 examples_zh:
   - "把 IoT 遥测数据灌进 Event Hubs"
   - "在 TS 里用分区消费者处理事件"
-examples_ar:
-  - "استوعب قياس IoT عن بُعد في Event Hubs"
-  - "عالج الأحداث بمستهلكين مقسّمين في TS"
 author: Microsoft
 version: 1.0.0
 tags:

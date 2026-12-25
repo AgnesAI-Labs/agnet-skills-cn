@@ -1,6 +1,5 @@
 ---
 name: "performing-directory-traversal-testing"
-name_ar: "اختبار اجتياز المسارات"
 description: >-
   Test web applications for path traversal and Local/Remote File Inclusion vulnerabilities by manipulating file path parameters, applying encoding and filter-bypass techniques, automating discovery with ffuf and dotdotpwn, and reading high-value files or achieving code execution. Use during authorized penetration tests of file download, view, or include functionality, or when assessing APIs that accept file names or file paths as parameters.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - directory
   - traversal
@@ -17,14 +15,10 @@ examples:
   - Use performing directory traversal testing for this task
   - Help me apply performing directory traversal testing to my current project
 name_zh: "目录遍历测试"
-description_ar: "اختبر تطبيقات الويب لثغرات اجتياز المسارات وتضمين الملفات المحلي/البعيد بالتلاعب بمعاملات مسار الملف، وتطبيق تقنيات الترميز وتجاوز المرشحات، وأتمتة الاكتشاف باستخدام ffuf وdotdotpwn، وقراءة ملفات عالية القيمة أو تحقيق تنفيذ شيفرة. استخدمه أثناء اختبارات اختراق مصرّح بها لوظائف تنزيل الملفات أو عرضها أو تضمينها، أو عند تقييم APIs تقبل أسماء ملفات أو مساراتها كمعاملات."
 description_zh: "测试 Web 应用的文件下载、查看与包含功能是否存在路径遍历及本地/远程文件包含漏洞，结合编码变形和过滤器绕过技巧，使用 ffuf、dotdotpwn 自动发现并读取高价值文件或实现代码执行。"
 examples_zh:
   - "这个下载接口的 filename 参数怀疑有路径遍历，帮我测一下能不能读到 /etc/passwd"
   - "用 ffuf 和 dotdotpwn 对文件包含点做自动化遍历测试"
-examples_ar:
-  - "استخدم اختبار اجتياز المسارات لهذه المهمة"
-  - "ساعدني في تطبيق اختبار اجتياز المسارات على مشروعي الحالي"
 ---
 
 # Performing Directory Traversal Testing

@@ -1,8 +1,6 @@
 ---
 name: azure-cosmos-py
-name_ar: "Azure Cosmos DB (Python)"
 name_zh: "Cosmos DB Python"
-description_ar: "Azure Cosmos DB SDK لـ Python (NoSQL API). يُستخدم لعمليات CRUD للمستندات والاستعلامات والحاويات والبيانات الموزعة عالميًا. التشغيلات: «cosmos db» و«CosmosClient» و«container» و«document» و«NoSQL» و«partition key»."
 description: |-
   Azure Cosmos DB SDK for Python (NoSQL API). Use for document CRUD, queries, containers, and globally distributed data.
   Triggers: "cosmos db", "CosmosClient", "container", "document", "NoSQL", "partition key".
@@ -10,16 +8,12 @@ description_zh: "Azure Cosmos DB Python SDK（NoSQL API）：文档增删改查�
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 examples:
   - "Insert and query documents in Cosmos DB"
   - "Choose a partition key for this container"
 examples_zh:
   - "在 Cosmos DB 里插入并查询文档"
   - "给这个容器选一个分区键"
-examples_ar:
-  - "أدخل واستعلم المستندات في Cosmos DB"
-  - "اختر مفتاح تقسيم لهذه الحاوية"
 author: Microsoft
 version: 1.0.0
 tags:

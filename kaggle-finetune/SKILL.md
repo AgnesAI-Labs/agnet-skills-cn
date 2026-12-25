@@ -1,6 +1,5 @@
 ---
 name: kaggle-finetune
-name_ar: "الضبط الدقيق للنماذج مع Kaggle"
 description: >-
   End-to-end workflow for fine-tuning LLMs using Kaggle datasets. Use when
   downloading datasets from Kaggle for model training, preparing
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - fine-tuning
   - kaggle
@@ -24,15 +22,11 @@ examples:
   - Use kaggle finetune for this task
   - Help me apply kaggle finetune to my current project
 name_zh: "Kaggle 数据集微调"
-description_ar: "سير عمل متكامل لضبط النماذج اللغوية الكبيرة (LLMs) باستخدام مجموعات بيانات Kaggle. استخدمه عند تنزيل مجموعات بيانات من Kaggle لتدريب النماذج، أو تجهيز بيانات المحادثات/خدمة العملاء لضبط روبوتات المحادثة، أو بناء مساعدي ذكاء اصطناعي لمجالات محددة. يغطي اكتشاف مجموعات البيانات وتنزيلها والمعالجة المسبقة إلى صيغة المحادثة والتكامل مع تدريب PEFT/LoRA."
 description_zh: >-
   端到端流程，从 Kaggle 搜索下载数据集，预处理成对话格式，再用 PEFT 或 LoRA 微调大语言模型，适合构建客服、医疗问答等垂直领域助手。
 examples_zh:
   - "从 Kaggle 下载客服对话数据集，清洗成 chat 格式后用 LoRA 微调客服机器人"
   - "用 Kaggle 上的心理健康问答数据训练一个医疗 FAQ 助手"
-examples_ar:
-  - "استخدم الضبط الدقيق للنماذج مع Kaggle لهذه المهمة"
-  - "ساعدني في تطبيق الضبط الدقيق للنماذج مع Kaggle على مشروعي الحالي"
 ---
 
 # Kaggle Fine-Tuning Workflow

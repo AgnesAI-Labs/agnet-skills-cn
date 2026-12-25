@@ -1,6 +1,5 @@
 ---
 name: "red-teaming-llms-with-garak"
-name_ar: "اختبار اختراق النماذج اللغوية باستخدام garak"
 description: >-
   Runs NVIDIA garak probe suites (jailbreak, prompt injection, data leakage, toxicity, and more) against an LLM endpoint - Hugging Face models, OpenAI-compatible APIs, or Bedrock - then interprets the resulting hit-rate report for triage. Use when baselining LLM security before/after deployment, validating that a guardrail or fine-tune reduces jailbreak/injection success rates, or producing evidence for an AI risk assessment.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - red
   - teaming
@@ -19,14 +17,10 @@ examples:
   - Use red teaming llms with garak for this task
   - Help me apply red teaming llms with garak to my current project
 name_zh: "garak LLM 红队测试"
-description_ar: "يشغّل مجموعات فحص NVIDIA garak (كسر القيود، حقن المطالبات، تسريب البيانات، السمية، والمزيد) على نقطة نهاية لنموذج لغوي — نماذج Hugging Face أو واجهات API المتوافقة مع OpenAI أو Bedrock — ثم يفسر تقرير معدل الإصابة الناتج للفرز. استخدمه عند إنشاء خط أساس لأمان النماذج اللغوية قبل/بعد النشر، أو التحقق من أن حاجزًا أو ضبطًا دقيقًا يقلل معدلات نجاح كسر القيود/الحقن، أو إنتاج أدلة لتقييم مخاطر الذكاء الاصطناعي."
 description_zh: "用 NVIDIA 的 garak 探针集对 LLM 端点（Hugging Face、OpenAI 兼容 API、Bedrock）发起越狱、提示注入、数据泄露和毒性测试，并解读命中率报告，用于上线前后基线和护栏效果验证。"
 examples_zh:
   - "用 garak 对我们要上线的模型跑一轮越狱和提示注入测试并生成报告"
   - "微调之后帮我又跑一次 garak，看看越狱成功率有没有下降"
-examples_ar:
-  - "استخدم اختبار اختراق النماذج اللغوية باستخدام garak لهذه المهمة"
-  - "ساعدني في تطبيق اختبار اختراق النماذج اللغوية باستخدام garak على مشروعي الحالي"
 ---
 # Red-Teaming LLMs with garak
 

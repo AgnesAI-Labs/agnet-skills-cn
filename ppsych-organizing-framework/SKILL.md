@@ -1,6 +1,5 @@
 ---
 name: "ppsych-organizing-framework"
-name_ar: "الإطار التنظيمي لـ PoPS"
 description: >-
   Use when imposing an analytical or conceptual structure on a body of psychology research for a Perspectives on Psychological Science (PoPS) integrative review or theoretical statement — the unifying argument or "spine" that turns a reading list into a claim about the field. Designs the framework; it does not gather the literature (ppsych-literature-synthesis) or audit balance (ppsych-comprehensiveness-and-balance).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ppsych
   - organizing
@@ -18,14 +16,10 @@ examples:
   - Use ppsych organizing framework for this task
   - Help me apply ppsych organizing framework to my current project
 name_zh: "《Perspectives on Psychological Science》组织框架"
-description_ar: "يُستخدم عند فرض بنية تحليلية أو مفاهيمية على مجموعة أبحاث في علم النفس من أجل مراجعة تكاملية أو بيان نظري في Perspectives on Psychological Science (PoPS): الحجة المُوحِّدة أو \"العمود الفقري\" الذي يحوّل قائمة قراءات إلى ادعاء عن المجال. يصمّم الإطار؛ ولا يجمع الأدبيات (ppsych-literature-synthesis) ولا يدقق التوازن (ppsych-comprehensiveness-and-balance)."
 description_zh: "给《Perspectives on Psychological Science》（PoPS）的整合性综述或理论陈述设计分析结构，也就是一条能把文献清单变成领域主张的统一主线，例如分类框架、整合理论或论证序列。只负责搭建框架，文献搜集由文献综合技能处理，平衡性审计另走对应技能。"
 examples_zh:
   - "我的 PoPS 草稿现在读起来像一篇篇论文的摘要拼接，帮我设计一个贯穿全文的组织框架"
   - "帮我把这篇整合综述的主线凝练成一句话，并重新安排各节顺序"
-examples_ar:
-  - "استخدم الإطار التنظيمي لـ PoPS لهذه المهمة"
-  - "ساعدني في تطبيق الإطار التنظيمي لـ PoPS على مشروعي الحالي"
 ---
 
 # Organizing Framework — the Argument's Spine (ppsych-organizing-framework)

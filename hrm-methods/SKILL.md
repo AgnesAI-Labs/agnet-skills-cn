@@ -1,6 +1,5 @@
 ---
 name: "hrm-methods"
-name_ar: "مناهج HRM"
 description: >-
   Use when the research design is the bottleneck for a Human Resource Management (Wiley "HRM") manuscript — matching multilevel structure, multi-source/multi-wave timing, construct validity, and common-method-bias defenses to the theoretical claim. Designs the study; it does not run the estimation (hrm-data-analysis).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - hrm
   - methods
@@ -17,14 +15,10 @@ examples:
   - Use hrm methods for this task
   - Help me apply hrm methods to my current project
 name_zh: "《Human Resource Management》研究设计"
-description_ar: "استخدمه عندما يكون تصميم البحث عنق الزجاجة لمخطوطة في Human Resource Management (Wiley «HRM») — مطابقة البنية متعددة المستويات وتوقيت المصادر/الموجات المتعددة وصلاحية البناء ودفاعات تحيز الطريقة الشائعة مع الادعاء النظري. يصمم الدراسة؛ ولا يشغّل التقدير (hrm-data-analysis)."
 description_zh: "为 Human Resource Management 稿件设计研究方案：把多层结构、多来源多时点时序、构念效度和共同方法偏差防御匹配到理论主张上，适用于审稿人质疑设计无法检验假设或内生的情形；不做估计分析。"
 examples_zh:
   - "我的 HRM 研究预测变量和结果都是同一时点自评，帮我设计多时点数据收集方案"
   - "审稿人说 HPWS 采用是内生的，这篇 Human Resource Management 稿子的识别设计该怎么改？"
-examples_ar:
-  - "استخدم مناهج HRM لهذه المهمة"
-  - "ساعدني في تطبيق مناهج HRM على مشروعي الحالي"
 ---
 
 # Research Design & Methods (hrm-methods)

@@ -1,23 +1,17 @@
 ---
 name: azure-security-keyvault-keys-dotnet
-name_ar: "مفاتيح Azure Key Vault لـ .NET"
 name_zh: "Key Vault 密钥 .NET"
-description_ar: "SDK الخاص بمفاتيح Azure Key Vault لـ .NET. مكتبة عميل لإدارة المفاتيح التشفيرية في Azure Key Vault وManaged HSM. تُستخدم لإنشاء المفاتيح وتدويرها والتشفير وفك التشفير والتوقيع والتحقق. المحفزات: «Key Vault keys»، «KeyClient»، «CryptographyClient»، «RSA key»، «EC key»، «encrypt decrypt .NET»، «key rotation»، «HSM»."
 description: "Azure Key Vault Keys SDK for .NET. Client library for managing cryptographic keys in Azure Key Vault and Managed HSM. Use for key creation, rotation, encryption, decryption, signing, and verification. Triggers: \"Key Vault keys\", \"KeyClient\", \"CryptographyClient\", \"RSA key\", \"EC key\", \"encrypt decrypt .NET\", \"key rotation\", \"HSM\"."
 description_zh: "Azure Key Vault Keys .NET SDK：管理 Key Vault 与托管 HSM 中的加密密钥，支持创建、轮换、加解密、签名与验签。在 .NET 中做密钥管理时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Rotate our encryption key in .NET"
   - "Sign data with an HSM-backed key"
 examples_zh:
   - "在 .NET 里轮换我们的加密密钥"
   - "用 HSM 密钥对数据签名"
-examples_ar:
-  - "دوّر مفتاح التشفير لدينا في .NET"
-  - "وقّع البيانات بمفتاح مدعوم بـ HSM"
 author: Microsoft
 version: 1.0.0
 tags:

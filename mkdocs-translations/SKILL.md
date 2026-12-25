@@ -1,23 +1,17 @@
 ---
 name: mkdocs-translations
-name_ar: "ترجمات MkDocs"
 name_zh: "MkDocs 翻译"
-description_ar: "أنشئ ترجمة لغوية لرزمة توثيق mkdocs."
 description: Generate a language translation for a mkdocs documentation stack.
 description_zh: "为 mkdocs 文档站生成指定语言的翻译版本：先确认目标语言与 locale 代码，再按技术写作与翻译规范产出。要给 MkDocs 站做多语言时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Generate a Japanese translation for our docs"
   - "Translate the mkdocs site to Chinese"
 examples_zh:
   - "给我们的文档生成日语版本"
   - "把 MkDocs 站点翻译成中文"
-examples_ar:
-  - "أنشئ ترجمة يابانية لتوثيقنا"
-  - "ترجم موقع mkdocs إلى الصينية"
 author: GitHub
 version: 1.0.0
 tags:

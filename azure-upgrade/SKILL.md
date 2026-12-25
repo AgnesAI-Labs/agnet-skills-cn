@@ -1,23 +1,17 @@
 ---
 name: azure-upgrade
-name_ar: "ترقية Azure"
 name_zh: "Azure 工作负载升级"
-description_ar: "تقييم وترقية أحمال عمل Azure بين الخطط أو المستويات أو SKUs، أو تحديث تبعيات Azure SDK في الكود المصدري. متى: ترقية Consumption إلى Flex Consumption، ترقية خطة Azure Functions، تغيير خطة الاستضافة، SKU لتطبيق الدوال، ترحيل App Service إلى Container Apps، تحديث Azure Java SDKs القديمة (com.microsoft.azure إلى com.azure)، ترحيل Azure Cache for Redis (ACR/ACRE) إلى Azure Managed Redis (AMR)."
 description: "Assess and upgrade Azure workloads between plans, tiers, or SKUs, or modernize Azure SDK dependencies in source code. WHEN: upgrade Consumption to Flex Consumption, upgrade Azure Functions plan, change hosting plan, function app SKU, migrate App Service to Container Apps, modernize legacy Azure Java SDKs (com.microsoft.azure to com.azure), migrate Azure Cache for Redis (ACR/ACRE) to Azure Managed Redis (AMR)."
 description_zh: "评估并升级 Azure 工作负载的计划/层级/SKU，或在源码中现代化 Azure SDK 依赖：Consumption 升 Flex Consumption、App Service 迁 Container Apps、旧版 Java SDK 迁 com.azure、Redis 迁 Azure Managed Redis。做 Azure 内部升级迁移时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Upgrade our Functions plan to Flex Consumption"
   - "Migrate legacy Azure Java SDKs to com.azure"
 examples_zh:
   - "把 Functions 升到 Flex Consumption 计划"
   - "把旧版 Azure Java SDK 迁移到 com.azure"
-examples_ar:
-  - "رقِّ خطة Functions لدينا إلى Flex Consumption"
-  - "رحّل Azure Java SDKs القديمة إلى com.azure"
 author: Microsoft
 version: 1.2.3
 tags:

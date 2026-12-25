@@ -1,23 +1,17 @@
 ---
 name: azure-resource-lookup
-name_ar: "البحث عن موارد Azure"
 name_zh: "Azure 资源检索"
-description_ar: "عرض موارد Azure والعثور عليها عبر الاشتراكات أو مجموعات الموارد. يتعامل مع طلبات مثل «list the websites in my subscription» و«list my web apps» و«show my app services» و«list virtual machines» و«list my VMs» و«show storage accounts» و«find container apps» و«what resources do I have». تُستخدم لـ: عرض المواقع وتطبيقات الويب وخدمات التطبيقات، وجرد الموارد، والعثور على الموارد حسب العلامة، وتحليل العلامات، واكتشاف الموارد اليتيمة (ليس لتحليل التكاليف)، والأقراص غير المرتبطة، وعدّ الموارد حسب النوع، والبحث عبر الاشتراكات، واستعلامات Azure Resource Graph. لا تُستخدم لـ: نشر الموارد أو تغييرها (استخدم azure-deploy)، أو تحسين التكاليف (استخدم cost-optimization من إضافة azure-cost الاختيارية)، أو السحابات غير التابعة لـ Azure."
 description: "List, find, and show Azure resources across subscriptions or resource groups. Handles prompts like \"list the websites in my subscription\", \"list my web apps\", \"show my app services\", \"list virtual machines\", \"list my VMs\", \"show storage accounts\", \"find container apps\", and \"what resources do I have\". USE FOR: list websites, list web apps, list app services, show websites in subscription, resource inventory, find resources by tag, tag analysis, orphaned resource discovery (not for cost analysis), unattached disks, count resources by type, cross-subscription lookup, and Azure Resource Graph queries. DO NOT USE FOR: deploying/changing resources (use azure-deploy), cost optimization (use cost-optimization from the optional azure-cost plugin), or non-Azure clouds."
 description_zh: "跨订阅或资源组列出、查找和展示 Azure 资源：按类型盘点、按标签检索、孤儿资源与未挂载磁盘发现、跨订阅查询，专用 MCP 工具不覆盖时走 Resource Graph。仅查询，不做部署或成本优化。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "List the web apps in my subscription"
   - "Find resources tagged with env:prod"
 examples_zh:
   - "列出我订阅里所有的 Web 应用"
   - "找出打了 env:prod 标签的资源"
-examples_ar:
-  - "اعرض تطبيقات الويب في اشتراكي"
-  - "ابحث عن الموارد المعلّمة بـ env:prod"
 author: Microsoft
 version: 1.2.3
 tags:

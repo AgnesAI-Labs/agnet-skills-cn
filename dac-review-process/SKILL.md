@@ -1,6 +1,5 @@
 ---
 name: "dac-review-process"
-name_ar: "عملية مراجعة DAC"
 description: >-
   Use when reasoning about how an ACM/IEEE Design Automation Conference (DAC) Research Manuscript is evaluated, covering double-blind TPC review, the novelty-plus-QoR decision criteria, program-committee discussion, the accept/reject (no major-revision) outcome, the ~20-25% selectivity, and how DAC's industry-facing, single-shot process differs from the architecture venues' rebuttal-and-revision cycles.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - dac
   - review
@@ -18,14 +16,10 @@ examples:
   - Use dac review process for this task
   - Help me apply dac review process to my current project
 name_zh: "DAC 审稿流程"
-description_ar: "استخدمه عند التفكير في كيفية تقييم مخطوطة بحثية في ACM/IEEE Design Automation Conference (DAC)، ويغطي مراجعة TPC المزدوجة التعمية، ومعايير قرار الحداثة زائد QoR، ونقاش لجنة البرنامج، ونتيجة القبول/الرفض (بلا مراجعة كبرى)، والانتقائية ~20-25%، وكيف تختلف عملية DAC أحادية الفرصة والموجهة للصناعة عن دورات الرد والمراجعة في منصات المعمارية."
 description_zh: "解释 DAC Research Manuscript 的评审机制：双盲 TPC 评审、以新颖性加可测设计质量影响为决定标准、程序委员会讨论、只有录用/拒稿而无大修轮次、约 20–25% 的选择率，以及这种面向工业、一次定生死的流程与体系结构会议加审稿回复和修订轮的区别。"
 examples_zh:
   - "DAC 评审没有大修轮次，被拒后还能通过什么渠道修改再投？"
   - "帮我理解 DAC 的双盲 TPC 审稿流程和录用标准"
-examples_ar:
-  - "استخدم عملية مراجعة DAC لهذه المهمة"
-  - "ساعدني في تطبيق عملية مراجعة DAC على مشروعي الحالي"
 ---
 
 # DAC Review Process

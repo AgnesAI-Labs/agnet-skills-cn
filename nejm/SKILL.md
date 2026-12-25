@@ -1,6 +1,5 @@
 ---
 name: "nejm"
-name_ar: "NEJM"
 description: >-
   Use when targeting The New England Journal of Medicine (NEJM) or deciding whether a clinical medicine manuscript fits this venue. Encodes the journal's fit, framing, practice-changing evidence bar, CONSORT/registration requirements, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,21 +8,16 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - nejm
 examples:
   - Use nejm for this task
   - Help me apply nejm to my current project
 name_zh: "《The New England Journal of Medicine》期刊匹配"
-description_ar: "استخدمه عند استهداف The New England Journal of Medicine (NEJM) أو تقرير ما إذا كانت مخطوطة طب سريري تناسب هذه المنصة. يشفّر ملاءمة المجلة، والتأطير، ومعيار الأدلة المغيّرة للممارسة، ومتطلبات CONSORT/التسجيل، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، وقواعد الرفض المكتبي."
 description_zh: "临床医学稿件能否投《The New England Journal of Medicine》（NEJM），要看其改变临床实践的证据门槛、选题框定、CONSORT 与试验注册要求、写作风格和官方投稿规则；这项评估帮助判断期刊匹配度，并预判编辑部不送外审就退回的可能性。"
 examples_zh:
   - "我这篇临床研究够不够 NEJM 的分量，还是更适合投专科期刊？"
   - "按 NEJM 的标准帮我评估这篇稿件的匹配度和直接拒稿风险"
-examples_ar:
-  - "استخدم NEJM لهذه المهمة"
-  - "ساعدني في تطبيق NEJM على مشروعي الحالي"
 ---
 
 # The New England Journal of Medicine (nejm)

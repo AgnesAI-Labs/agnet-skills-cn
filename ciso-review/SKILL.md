@@ -1,6 +1,5 @@
 ---
 name: ciso-review
-name_ar: "مراجعة CISO"
 description: >-
   Challenge a plan touching customer data, compliance or prod access. Use when
   asked or /c-level-agents:ciso-review.
@@ -10,7 +9,6 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - ciso
   - review
@@ -18,15 +16,11 @@ examples:
   - Use ciso review for this task
   - Help me apply ciso review to my current project
 name_zh: "CISO 安全评审"
-description_ar: "تحدَّ خطة تمس بيانات العملاء أو الامتثال أو وصول الإنتاج. تُستخدم كلما طُلب ذلك أو عند /c-level-agents:ciso-review."
 description_zh: >-
   从 CISO 视角审视涉及客户数据、合规或生产权限的变更方案，围绕威胁模型、影响范围、检测、响应、监管窗口和供应链六个问题做风险评估。
 examples_zh:
   - "上线前帮我用 CISO 视角审一下这个涉及客户 PII 的新系统方案"
   - "我们要引入一家能访问生产数据的供应商，先做一次安全风险评审"
-examples_ar:
-  - "استخدم مراجعة CISO لهذه المهمة"
-  - "ساعدني في تطبيق مراجعة CISO على مشروعي الحالي"
 ---
 
 # /c-level-agents:ciso-review — CISO Forcing Questions

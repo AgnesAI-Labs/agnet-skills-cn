@@ -1,6 +1,5 @@
 ---
 name: case-study-builder
-name_ar: "باني دراسات الحالة"
 description: >-
   Turn client wins into formatted case studies for proposals, social proof, and
   sales conversations. Use when someone needs to document results, build
@@ -11,7 +10,6 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - case
   - study
@@ -20,15 +18,11 @@ examples:
   - Use case study builder for this task
   - Help me apply case study builder to my current project
 name_zh: "客户案例生成"
-description_ar: "يحوّل انتصارات العملاء إلى دراسات حالة منسقة للمقترحات والإثبات الاجتماعي ومحادثات البيع. تُستخدم عندما يحتاج شخص إلى توثيق النتائج أو بناء المصداقية أو إنشاء أصول إثبات قابلة لإعادة الاستخدام."
 description_zh: >-
   把客户成功项目转化为提案、社交媒体背书和销售对话可用的案例文案，支持两句话短版、故事版和完整案例三种格式。
 examples_zh:
   - "帮我把这个客户项目整理成一份提案用的两句话案例"
   - "把上季度的客户成果写成一篇可以放到官网的完整案例"
-examples_ar:
-  - "استخدم باني دراسات الحالة لهذه المهمة"
-  - "ساعدني في تطبيق باني دراسات الحالة على مشروعي الحالي"
 ---
 
 # Case Study Builder

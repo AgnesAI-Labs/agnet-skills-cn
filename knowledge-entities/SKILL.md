@@ -1,23 +1,17 @@
 ---
 name: knowledge-entities
-name_ar: "كيانات المعرفة"
 name_zh: "知识实体解析"
-description_ar: "اربط وحدّد وأثرِ عناصر المعرفة من الأشخاص والشركات والمشاريع والمفاهيم أثناء استيعاب مصرّح به أو تحديث كيان، مع حالة (State) مسندة إلى مصدر وملاحظات مصدر وروابط. أسئلة الهوية للقراءة فقط لا تصرّح بالكتابة."
 description: Resolve and enrich Knowledge people, companies, projects, and concepts during an authorized ingestion or entity update, with sourced State, source notes, and links. Read-only identity questions do not authorize writes.
 description_zh: "在授权的摄取或实体更新中解析并丰富 Knowledge 里的人物、公司、项目与概念：查清身份、决定是否建页、写带来源的档案、来源注记与链接。只读的身份查询不构成写权限。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Resolve this company entity in our knowledge"
   - "Enrich the profile of this person"
 examples_zh:
   - "解析一下我们知识库里这家公司"
   - "把这个人的档案丰富一下"
-examples_ar:
-  - "اربط كيان هذه الشركة في معرفتنا"
-  - "أثرِ ملف هذا الشخص"
 author: OpenClaw
 version: 1.0.0
 tags:

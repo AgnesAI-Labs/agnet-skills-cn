@@ -1,6 +1,5 @@
 ---
 name: ad-campaign-optimization
-name_ar: "تحسين الحملات الإعلانية"
 description: >-
   Optimize paid advertising campaigns across Google Ads, Meta, TikTok, LinkedIn,
   and other platforms. Use when tasks involve bid optimization, audience
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - advertising
   - ppc
@@ -25,15 +23,11 @@ examples:
   - Use ad campaign optimization for this task
   - Help me apply ad campaign optimization to my current project
 name_zh: "付费广告投放优化"
-description_ar: "يحسّن حملات الإعلانات المدفوعة عبر Google Ads وMeta وTikTok وLinkedIn ومنصات أخرى. يُستخدم في مهام تحسين المزايدة، واستهداف الجمهور، واختبار المحتوى الإبداعي، وتحسين ROAS، ونمذجة الإسناد، وتخصيص الميزانية، وهيكل الحملة، واستراتيجيات إعادة الاستهداف، والجماهير المشابهة، أو تقليل تكلفة اكتساب العميل. يغطي إدارة الحملات متعددة المنصات وتحليل أداء المحتوى الإبداعي."
 description_zh: >-
   优化 Google Ads、Meta、TikTok、LinkedIn 等平台的付费广告投放，涵盖出价策略、受众定向、创意测试、预算分配、归因建模、再营销与类似受众，目标提升 ROAS 并降低获客成本。
 examples_zh:
   - "帮我看下 Meta 广告最近 ROAS 下滑的原因，给出调整预算和受众的方案"
   - "给电商新品上线设计一套跨 Google Ads 和 TikTok 的投放结构"
-examples_ar:
-  - "استخدم تحسين الحملات الإعلانية لهذه المهمة"
-  - "ساعدني في تطبيق تحسين الحملات الإعلانية على مشروعي الحالي"
 ---
 
 # Ad Campaign Optimization

@@ -1,6 +1,5 @@
 ---
 name: "ecai-camera-ready"
-name_ar: "النسخة النهائية لـ ECAI"
 description: >-
   Use when preparing the ECAI camera-ready — de-anonymizing, fitting the final version into the page budget, and meeting the publisher's production requirements, which differ by regime: IOS Press FAIA (ecai.cls, open-access book volume, copyright/consent-to-publish forms) for a standalone ECAI, versus IJCAI's own open-access proceedings (ijcai.sty) for the joint IJCAI-ECAI 2026.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ecai
   - camera
@@ -18,14 +16,10 @@ examples:
   - Use ecai camera ready for this task
   - Help me apply ecai camera ready to my current project
 name_zh: "ECAI 最终版准备"
-description_ar: "استخدمها عند إعداد نسخة ECAI النهائية — إزالة إخفاء الهوية، وتلاءم النسخة النهائية مع ميزانية الصفحات، وتلبية متطلبات إنتاج الناشر التي تختلف حسب النظام: IOS Press FAIA (ecai.cls، ومجلد كتاب مفتوح الوصول، ونماذج حقوق النشر/الموافقة على النشر) لـ ECAI المستقلة، مقابل وقائع IJCAI المفتوحة (ijcai.sty) لـ IJCAI-ECAI 2026 المشتركة."
 description_zh: "准备 ECAI 录用论文的 camera-ready：去匿名、在篇幅预算内定稿并满足出版方要求，按独立 ECAI（IOS Press FAIA、ecai.cls、版权表）或 IJCAI-ECAI 2026 联合会议（ijcai.sty、IJCAI 论文集）两种出版体制分别处理。"
 examples_zh:
   - "我的 ECAI 2026 联合会议论文录用了，camera-ready 该用哪个模板、要交哪些版权材料？"
   - "帮我检查 ECAI camera-ready 的去匿名和页数是否符合出版要求"
-examples_ar:
-  - "استخدم النسخة النهائية لـ ECAI لهذه المهمة"
-  - "ساعدني في تطبيق النسخة النهائية لـ ECAI على مشروعي الحالي"
 ---
 
 # ECAI Camera-Ready

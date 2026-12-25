@@ -1,6 +1,5 @@
 ---
 name: "tacas-topic-selection"
-name_ar: "اختيار موضوع TACAS"
 description: >-
   Use when deciding whether a formal-methods / verification project belongs at TACAS (ETAPS) or a sibling like CAV, VMCAI, FMCAD, SPIN, or a journal, AND — distinctively — which of TACAS's four categories (research, case-study, regular tool, tool-demonstration) it fits, plus whether the work is a SV-COMP competition contribution rather than a paper.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - tacas
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use tacas topic selection for this task
   - Help me apply tacas topic selection to my current project
 name_zh: "TACAS 选题定位"
-description_ar: "استخدمه عند تقرير ما إذا كان مشروع طرق صورية/تحقق ينتمي إلى TACAS (ETAPS) أم إلى نظير مثل CAV أو VMCAI أو FMCAD أو SPIN أو مجلة، وبشكل مميز: أي فئات TACAS الأربع (بحث، ودراسة حالة، وأداة عادية، وعرض أداة) يناسبها، وما إذا كان العمل مساهمة في مسابقة SV-COMP لا ورقة."
 description_zh: "判断形式方法与验证项目是否适合投 TACAS（ETAPS），还是该去 CAV、VMCAI、FMCAD、SPIN 或期刊；并区分 TACAS 四类论文（研究、案例、常规工具、工具演示）以及成果属于 SV-COMP 竞赛贡献而非论文。"
 examples_zh:
   - "这个模型检测工具项目该投 TACAS 还是 CAV，属于哪类论文"
   - "我的工作更像 SV-COMP 竞赛工具，还要不要写成 TACAS 论文"
-examples_ar:
-  - "استخدم اختيار موضوع TACAS لهذه المهمة"
-  - "ساعدني في تطبيق اختيار موضوع TACAS على مشروعي الحالي"
 ---
 
 # TACAS Topic Selection

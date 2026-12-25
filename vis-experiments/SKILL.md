@@ -1,6 +1,5 @@
 ---
 name: "vis-experiments"
-name_ar: "تجارب IEEE VIS"
 description: >-
   Use when designing or auditing IEEE VIS evaluations, covering how to match evidence to the contribution type (perceptual study, controlled user study, algorithm benchmark, design-study validation, qualitative work), controlled experiment design with power and effect sizes, CVD-safe and perceptually grounded encoding choices, task taxonomies, and provenance so a TVCG reviewer trusts the result.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - vis
   - experiments
@@ -17,14 +15,10 @@ examples:
   - Use vis experiments for this task
   - Help me apply vis experiments to my current project
 name_zh: "IEEE VIS 实验设计"
-description_ar: "يُستخدم عند تصميم أو تدقيق تقييمات IEEE VIS، ويغطي كيفية مطابقة الأدلة لنوع المساهمة (دراسة إدراكية، دراسة مستخدمين مضبوطة، معيار خوارزمي، تحقق من دراسة تصميم، عمل نوعي)، وتصميم التجارب المضبوطة بالقوة وأحجام التأثير، وخيارات الترميز الآمنة لعمى الألوان (CVD) والمرتكزة إدراكيًا، وتصنيفات المهام، والأصل ليأتمن مراجع TVCG النتيجة."
 description_zh: "设计与审计 IEEE VIS 评估：让证据匹配贡献类型（知觉研究、受控用户研究、算法基准、设计研究验证或质性工作），掌握带功效和效应量的受控实验设计、对色觉缺陷友好且有知觉依据的编码选择、任务分类与数据来源追溯，让 TVCG 审稿人信任结果。"
 examples_zh:
   - "我的可视化论文该做知觉实验还是用户研究，帮我匹配贡献类型设计评估"
   - "帮我检查 VIS 图表编码对色觉缺陷用户是否安全，实验功效够不够"
-examples_ar:
-  - "استخدم تجارب IEEE VIS لهذه المهمة"
-  - "ساعدني في تطبيق تجارب IEEE VIS على مشروعي الحالي"
 ---
 
 # VIS Experiments

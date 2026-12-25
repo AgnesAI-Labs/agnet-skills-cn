@@ -1,6 +1,5 @@
 ---
 name: "conducting-domain-persistence-with-dcsync"
-name_ar: "استمرارية النطاق عبر DCSync"
 description: >-
   Perform DCSync attacks by abusing MS-DRSR replication rights (DS-Replication-Get-Changes/-All) to impersonate a Domain Controller and extract KRBTGT, Domain Admin, and service account hashes for Golden Ticket forging, typically with Mimikatz. Use in authorized engagements after finding principals with replication rights, to establish long-term domain persistence, or to validate detections for replication abuse.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - domain
   - persistence
@@ -18,14 +16,10 @@ examples:
   - Use conducting domain persistence with dcsync for this task
   - Help me apply conducting domain persistence with dcsync to my current project
 name_zh: "DCSync 域持久化"
-description_ar: "نفّذ هجمات DCSync عبر إساءة استخدام حقوق تكرار MS-DRSR ‏(DS-Replication-Get-Changes/-All) لانتحال هوية Domain Controller واستخراج تجزئات KRBTGT وDomain Admin وحسابات الخدمة لتزوير Golden Ticket، عادةً باستخدام Mimikatz. استخدمه في الالتزامات المصرح بها بعد إيجاد هويات تملك حقوق التكرار، أو لترسيخ استمرارية طويلة الأمد في النطاق، أو للتحقق من اكتشافات إساءة استخدام التكرار."
 description_zh: "滥用 MS-DRSR 复制权限（DS-Replication-Get-Changes/-All）模拟域控执行 DCSync，常用 Mimikatz 导出 KRBTGT、域管理员和服务账号哈希以伪造黄金票据，用于授权评估与检测验证。"
 examples_zh:
   - "在授权测试里找到了有复制权限的账号，帮我用 Mimikatz 做 DCSync 并验证影响"
   - "排查域里哪些主体拥有 DS-Replication-Get-Changes 权限，并测试 DCSync 检测规则"
-examples_ar:
-  - "استخدم استمرارية النطاق عبر DCSync لهذه المهمة"
-  - "ساعدني في تطبيق استمرارية النطاق عبر DCSync على مشروعي الحالي"
 ---
 # Conducting Domain Persistence with DCSync
 

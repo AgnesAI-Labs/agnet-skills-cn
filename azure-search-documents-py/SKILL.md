@@ -1,8 +1,6 @@
 ---
 name: azure-search-documents-py
-name_ar: "Azure AI Search لـ Python"
 name_zh: "AI Search Python"
-description_ar: "SDK الخاص بـ Azure AI Search لـ Python. تُستخدم للبحث المتجهي والبحث الهجين والترتيب الدلالي والفهرسة ومجموعات المهارات. المحفزات: «azure-search-documents»، «SearchClient»، «SearchIndexClient»، «vector search»، «hybrid search»، «semantic search»."
 description: |-
   Azure AI Search SDK for Python. Use for vector search, hybrid search, semantic ranking, indexing, and skillsets.
   Triggers: "azure-search-documents", "SearchClient", "SearchIndexClient", "vector search", "hybrid search", "semantic search".
@@ -10,16 +8,12 @@ description_zh: "Azure AI Search Python SDK：向量检索、混合检索、语�
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 examples:
   - "Run a hybrid search query in Python"
   - "Create a semantic ranking profile"
 examples_zh:
   - "在 Python 里跑一次混合检索"
   - "配一个语义排序配置"
-examples_ar:
-  - "نفّذ استعلام بحث هجين في Python"
-  - "أنشئ ملف تعريف للترتيب الدلالي"
 author: Microsoft
 version: 1.0.0
 tags:

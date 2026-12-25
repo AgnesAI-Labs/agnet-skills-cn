@@ -1,6 +1,5 @@
 ---
 name: arboreto
-name_ar: "Arboreto"
 description: >-
   Infers candidate gene regulatory networks from bulk or single-cell expression
   data using AertsLab Arboreto GRNBoost2 and GENIE3. Use for transcription
@@ -12,22 +11,17 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - arboreto
 examples:
   - Use arboreto for this task
   - Help me apply arboreto to my current project
 name_zh: "Arboreto 基因调控网络"
-description_ar: "يستنتج شبكات تنظيمية جينية مرشحة من بيانات تعبير إجمالية أو أحادية الخلية باستخدام AertsLab Arboreto GRNBoost2 وGENIE3. يُستخدم لترتيب ارتباطات عامل النسخ-الهدف، والتنفيذ المتوافق مع Dask، ومدخلات التعبير المتفرقة، وفحوصات استقرار الشبكة."
 description_zh: >-
   使用 Arboreto 的 GRNBoost2 和 GENIE3 从批量或单细胞表达数据推断候选基因调控网络，支持转录因子-靶基因关联排序、Dask 并行和网络稳定性检查。
 examples_zh:
   - "用 Arboreto 的 GRNBoost2 对这份单细胞表达数据做调控网络推断"
   - "帮我比较 GRNBoost2 和 GENIE3 在这个数据集上的网络稳定性"
-examples_ar:
-  - "استخدم Arboreto لهذه المهمة"
-  - "ساعدني في تطبيق Arboreto على مشروعي الحالي"
 ---
 
 # Arboreto

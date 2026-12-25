@@ -1,23 +1,17 @@
 ---
 name: signal-write
-name_ar: "كتابة الإشارات"
 name_zh: "代理信号上报"
-description_ar: "إصدار إشارات منظمة للوكيل — hands-up وblocked وdone وcheckpoint وpartnership. تُكتب الإشارات بصيغة JSON إلى .signals/ لاستهلاك لوحة التحكم وتُدوَّن في السجل للاستمرارية."
 description: Emit structured agent signals — hands-up, blocked, done, checkpoint, partnership. Signals are written as JSON to .signals/ for dashboard consumption and noted in the journal for persistence.
 description_zh: "发出结构化代理信号：举手求助、受阻、完成、检查点、协作；信号以 JSON 写入 .signals/ 供仪表盘消费并记入日志持久化。工作台需要让操作者知道状态时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Signal that I'm blocked on the API"
   - "Emit a done checkpoint signal"
 examples_zh:
   - "上报一下我在 API 这里被卡住了"
   - "发一个完成的检查点信号"
-examples_ar:
-  - "أرسل إشارة بأنني متوقف بسبب API"
-  - "أصدر إشارة نقطة تحقق done"
 author: GitHub
 version: 1.0.0
 tags:

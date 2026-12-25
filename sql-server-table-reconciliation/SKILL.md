@@ -1,23 +1,17 @@
 ---
 name: sql-server-table-reconciliation
-name_ar: "مواءمة جداول SQL Server"
 name_zh: "SQL Server 对账"
-description_ar: "استخدمه عند: مقارنة جداول SQL Server عبر النسخ، أو التحقق من ترحيل البيانات، أو التحقق من ETL، أو اكتشاف عدم تطابق الصفوف، أو انحراف المخطط، أو تقرير الموءامة، أو مقارنة الإنتاج بالتجهيز. يستخدم مشغّل mssql-python مع Apache Arrow لنقل ومقارنة البيانات العمودية السريعة."
 description: "Use when: comparing SQL Server tables across instances, data migration validation, ETL verification, row mismatch detection, schema drift, reconciliation report, production vs staging comparison. Uses mssql-python driver with Apache Arrow for fast columnar data transfer and comparison."
 description_zh: "用 mssql-python 驱动与 Apache Arrow 对比两个 SQL Server 实例间的同名表：发现缺行、列值不一致、schema 漂移并生成对账报告，适用于迁移与 ETL 验证、生产与预发对比。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 examples:
   - "Compare this table across prod and staging"
   - "Validate the data migration row counts"
 examples_zh:
   - "对比一下生产与预发的这张表"
   - "核对一下迁移后的行数是否一致"
-examples_ar:
-  - "قارن هذا الجدول بين الإنتاج والتجهيز"
-  - "تحقّق من أعداد صفوف ترحيل البيانات"
 author: GitHub
 version: 1.0.0
 tags:

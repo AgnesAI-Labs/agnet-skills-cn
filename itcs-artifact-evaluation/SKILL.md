@@ -1,6 +1,5 @@
 ---
 name: "itcs-artifact-evaluation"
-name_ar: "تقييم منتجات ITCS"
 description: >-
   Use to adapt the idea of an "artifact" to a pure-theory venue — at ITCS there is no artifact-evaluation track, no code, and no badges; the analogue is making every claim independently verifiable through complete proofs in the submitted PDF and a matching public full version, plus checkable finite objects for any computational content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - itcs
   - artifact
@@ -18,14 +16,10 @@ examples:
   - Use itcs artifact evaluation for this task
   - Help me apply itcs artifact evaluation to my current project
 name_zh: "ITCS 证明可验证性"
-description_ar: "يُستخدم لتكييف فكرة \"المنتج\" مع منصة نظرية بحتة — في ITCS لا يوجد مسار تقييم منتجات ولا كود ولا شارات؛ البديل هو جعل كل ادعاء قابلاً للتحقق بشكل مستقل عبر براهين كاملة في PDF المقدّم ونسخة كاملة عامة مطابقة، إضافة إلى كائنات محدودة قابلة للفحص لأي محتوى حسابي."
 description_zh: "解释纯理论的 ITCS 没有产物评审赛道、代码提交和徽章，真正的「产物」是数学本身：确保每个核心结论在投稿 PDF 里有完整证明，在 arXiv、ECCC 或 ePrint 有对应的公开完整版，并为涉及计算的内容附上可核查的有限对象。"
 examples_zh:
   - "ITCS 没有产物评审，那投稿时证明要完整到什么程度？"
   - "我的 ITCS 论文含一个小规模枚举验证，该怎么整理成评审可核查的材料？"
-examples_ar:
-  - "استخدم تقييم منتجات ITCS لهذه المهمة"
-  - "ساعدني في تطبيق تقييم منتجات ITCS على مشروعي الحالي"
 ---
 
 # ITCS Artifact Evaluation

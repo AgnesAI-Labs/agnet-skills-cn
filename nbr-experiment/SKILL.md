@@ -1,6 +1,5 @@
 ---
 name: "nbr-experiment"
-name_ar: "التجارب في 南开管理评论"
 description: >-
   Use for experimental studies submitted to 《南开管理评论》 (Nankai Business Review) — design (between/within, scenario/vignette, lab/field), manipulation checks, randomization and confound control, effect sizes and power, and mediation/moderation via experimental-causal-chain or measurement-of-mediation designs. Use when a hypothesis is tested by manipulating an independent variable rather than measuring it.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - nbr
   - experiment
@@ -17,14 +15,10 @@ examples:
   - Use nbr experiment for this task
   - Help me apply nbr experiment to my current project
 name_zh: "《南开管理评论》实验法"
-description_ar: "استخدمه للدراسات التجريبية المقدمة إلى 《南开管理评论》(Nankai Business Review) — التصميم (بين/داخل المجموعات، سيناريو/مقالة قصيرة، مختبَر/ميداني)، وفحوص التلاعب، والعشوائية وضبط المتغيرات المتداخلة، وأحجام الأثر والقوة، والوساطة/التعديل عبر سلسلة سببية تجريبية أو تصاميم قياس الوساطة. استخدمه عندما تُختبر فرضية بالتلاعب بمتغير مستقل لا بقياسه."
 description_zh: "把关《南开管理评论》的实验研究：被试间、被试内或混合设计，情境、实验室或现场实验的选型，预测试与操纵检验、随机分配和混淆控制、效应量与统计功效，以及实验因果链或测量中介路径。"
 examples_zh:
   - "我的 2×2 情境实验缺预测试和操纵检验，《南开管理评论》审稿会不会挑？"
   - "想用情境实验补强问卷研究，按该刊要求帮我设计随机分配和效应量报告"
-examples_ar:
-  - "استخدم التجارب في 南开管理评论 لهذه المهمة"
-  - "ساعدني في تطبيق التجارب في 南开管理评论 على مشروعي الحالي"
 ---
 
 # 实验法（nbr-experiment）

@@ -1,6 +1,5 @@
 ---
 name: "rss-topic-selection"
-name_ar: "اختيار موضوع RSS"
 description: >-
   Use when judging whether a robotics project fits RSS (Robotics: Science and Systems), the single-track selective venue whose bar is a scientific claim about robotics, and when routing instead toward ICRA, IROS, CoRL, HRI, WAFR, T-RO, or IJRR based on claim type, evidence shape, and audience.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - rss
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use rss topic selection for this task
   - Help me apply rss topic selection to my current project
 name_zh: "RSS 选题定位"
-description_ar: "يُستخدم عند الحكم على ملاءمة مشروع روبوتات لـ RSS (Robotics: Science and Systems)، وهو مكان انتقائي أحادي المسار معياره ادعاء علمي حول الروبوتات، وعند التوجيه بدلاً من ذلك نحو ICRA أو IROS أو CoRL أو HRI أو WAFR أو T-RO أو IJRR وفق نوع الادعاء وشكل الأدلة والجمهور."
 description_zh: "判断机器人项目是否契合 RSS（Robotics: Science and Systems）这一单轨精品会议的科学主张门槛，并根据主张类型、证据形态和受众建议改投 ICRA、IROS、CoRL、HRI、WAFR、T-RO 或 IJRR。"
 examples_zh:
   - "我这个机器人项目更适合投 RSS 还是 ICRA？"
   - "帮我判断这篇稿子的主张是不是 RSS 要求的科学问题"
-examples_ar:
-  - "استخدم اختيار موضوع RSS لهذه المهمة"
-  - "ساعدني في تطبيق اختيار موضوع RSS على مشروعي الحالي"
 ---
 
 # RSS Topic Selection

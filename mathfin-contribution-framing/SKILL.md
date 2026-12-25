@@ -1,6 +1,5 @@
 ---
 name: "mathfin-contribution-framing"
-name_ar: "تأطير مساهمة التمويل الرياضي"
 description: >-
   Use when articulating the contribution of a Mathematical Finance (Wiley) manuscript — frame the methodological novelty and its payoff for financial modelling (pricing, hedging, risk, portfolio, microstructure) so editor and referees see why the theorem matters, not just that it is true.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - mathfin
   - contribution
@@ -18,14 +16,10 @@ examples:
   - Use mathfin contribution framing for this task
   - Help me apply mathfin contribution framing to my current project
 name_zh: "《Mathematical Finance》贡献凝练"
-description_ar: "استخدمه عند صياغة مساهمة مخطوطة Mathematical Finance (Wiley) — أطّر الجدة المنهجية وعائدها على النمذجة المالية (التسعير، التحوّط، المخاطر، المحفظة، بنية السوق) ليرى المحرر والمحكّمون لماذا تهمّ النظرية، لا مجرد أنها صحيحة."
 description_zh: "为数理金融稿件提炼贡献，把定理的方法论新颖性与其对定价、对冲、风险、组合或市场微观结构等金融建模的意义讲清，让编辑和审稿人看到为什么这个定理重要而不只是正确。"
 examples_zh:
   - "我的定理没错，但引言没说明它对金融建模有什么用，帮我重写贡献段"
   - "帮我检查论文声称的贡献和定理实际给出的结果是否一致"
-examples_ar:
-  - "استخدم تأطير مساهمة التمويل الرياضي لهذه المهمة"
-  - "ساعدني في تطبيق تأطير مساهمة التمويل الرياضي على مشروعي الحالي"
 ---
 
 # Contribution Framing (mathfin-contribution-framing)

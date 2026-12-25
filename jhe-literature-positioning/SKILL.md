@@ -1,6 +1,5 @@
 ---
 name: "jhe-literature-positioning"
-name_ar: "تحديد الموقع في الأدبيات — JHE"
 description: >-
   Use when the contribution of a Journal of Health Economics (JHE) manuscript relative to the health-economics frontier is fuzzy or undersold. Stakes the marginal contribution against the right health-econ literatures; it does not run the analysis or invent citations.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jhe
   - literature
@@ -18,14 +16,10 @@ examples:
   - Use jhe literature positioning for this task
   - Help me apply jhe literature positioning to my current project
 name_zh: "《Journal of Health Economics》文献定位"
-description_ar: "استخدمها عندما تكون مساهمة مخطوطة Journal of Health Economics (JHE) نسبيًا إلى حدود اقتصاديات الصحة غامضة أو مبخوسة. تثبت المساهمة الحدية مقابل أدبيات اقتصاديات الصحة الصحيحة؛ ولا تجري التحليل ولا تختلق استشهادات."
 description_zh: "把《Journal of Health Economics》（JHE）稿件相对健康经济学前沿的边际贡献说清楚：对准正确的健康经济文献脉络，与经典发现对话，并用一句话讲清本文相对已有结果新增了什么。"
 examples_zh:
   - "审稿人说看不出这篇相对已有健康经济学结果有什么新增，帮我重写文献定位"
   - "帮我检查稿子是否漏掉了必须对话的健康经济学经典文献"
-examples_ar:
-  - "استخدم تحديد الموقع في الأدبيات — JHE لهذه المهمة"
-  - "ساعدني في تطبيق تحديد الموقع في الأدبيات — JHE على مشروعي الحالي"
 ---
 
 # Literature Positioning (jhe-literature-positioning)

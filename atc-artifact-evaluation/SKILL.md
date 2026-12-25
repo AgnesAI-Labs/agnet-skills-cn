@@ -1,6 +1,5 @@
 ---
 name: "atc-artifact-evaluation"
-name_ar: "تقييم مصنوعات ATC"
 description: >-
   Use when packaging an ATC (ACM SIGOPS Annual Technical Conference, formerly USENIX ATC) artifact for the USENIX-lineage evaluation scheme — earning the Artifacts Available, Artifacts Functional, and Results Reproduced badges from the Artifact Evaluation Committee on its separate post-acceptance deadline, with evaluator-proof documentation and a turnkey path to the paper's numbers.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - atc
   - artifact
@@ -18,14 +16,10 @@ examples:
   - Use atc artifact evaluation for this task
   - Help me apply atc artifact evaluation to my current project
 name_zh: "ATC 产物评估"
-description_ar: "يُستخدم عند حزم مصنوع ATC (ACM SIGOPS Annual Technical Conference، سابقًا USENIX ATC) لمخطط التقييم المتفرع من USENIX — لنيل شارات Artifacts Available وArtifacts Functional وResults Reproduced من لجنة تقييم المصنوعات في موعدها النهائي المنفصل بعد القبول، مع توثيق يثبت للمقيّم ومسار جاهز لأرقام الورقة."
 description_zh: "为已被 ATC 录用的论文打包供 Artifact Evaluation Committee 评审的产物，争取 Artifacts Available、Functional 和 Results Reproduced 三枚徽章，并准备可复现论文数字的评测文档与一键路径。"
 examples_zh:
   - "ATC 论文录用了，帮我按 AEC 流程准备可复现产物和三枚徽章材料"
   - "我的 ATC artifact 评测脚本跑不出论文里的数字，帮我排查打包文档"
-examples_ar:
-  - "استخدم تقييم مصنوعات ATC لهذه المهمة"
-  - "ساعدني في تطبيق تقييم مصنوعات ATC على مشروعي الحالي"
 ---
 
 # ATC Artifact Evaluation

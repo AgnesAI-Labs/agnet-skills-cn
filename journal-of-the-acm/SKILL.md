@@ -1,6 +1,5 @@
 ---
 name: "journal-of-the-acm"
-name_ar: "دليل التقديم إلى مجلة ACM (JACM)"
 description: >-
   Use when targeting the Journal of the ACM (JACM) or deciding whether a theoretical computer science manuscript fits this most-prestigious broad CS-theory venue. Encodes the journal's fit, framing, proof-and-rigor bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - acm
@@ -17,14 +15,10 @@ examples:
   - Use journal of the acm for this task
   - Help me apply journal of the acm to my current project
 name_zh: "《Journal of the ACM》期刊匹配"
-description_ar: "استخدم هذه المهارة عند استهداف مجلة ACM (JACM) أو عند تحديد ما إذا كانت مخطوطة في علوم الحوسبة النظرية تناسب هذه المنصة الأرفع مكانةً والعريضة في نظرية الحوسبة. تضمّن ملاءمة المجلة، وصياغة الإطار، ومعيار البرهان والصرامة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، ومبادئ الرفض المكتبي."
 description_zh: "判断理论计算机科学稿件是否达到 Journal of the ACM（JACM）的顶级广度与决定性标准，覆盖算法、复杂性、逻辑、数据结构、分布式计算、密码学与程序语言理论，强调结果需具中心地位而非仅仅新颖正确，并提示投稿核对。"
 examples_zh:
   - "这篇关于分布式共识下界的论文够投 JACM 吗？"
   - "按 Journal of the ACM 的标准检查证明严谨性和结果中心性"
-examples_ar:
-  - "استخدم دليل التقديم إلى مجلة ACM (JACM) لهذه المهمة"
-  - "ساعدني في تطبيق دليل التقديم إلى مجلة ACM (JACM) على مشروعي الحالي"
 ---
 
 # Journal of the ACM (journal-of-the-acm)

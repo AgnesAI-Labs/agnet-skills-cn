@@ -1,6 +1,5 @@
 ---
 name: "ci-writing-style"
-name_ar: "أسلوب الكتابة في CI"
 description: >-
   Use when drafting or polishing the prose of a Critical Inquiry (CI) essay so it meets the journal's bar for ambitious, lucid critical writing and fits the word limit (articles ≤ 9,500 words including discursive notes and all bibliographical information; Critical Responses ≤ 3,000; Reviews ≤ 500). Tightens style and discipline; it does not invent argument or evidence.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ci
   - style
@@ -17,14 +15,10 @@ examples:
   - Use ci writing style for this task
   - Help me apply ci writing style to my current project
 name_zh: "《Critical Inquiry》写作风格"
-description_ar: "تُستخدم عند صياغة أو صقل نثر مقال Critical Inquiry (CI) بحيث يحقق معيار المجلة في الكتابة النقدية الطموحة الواضحة ويناسب حد الكلمات (المقالات ≤ 9,500 كلمة بما فيها الحواشي الاستطرادية وكل المعلومات الببليوغرافية؛ Critical Responses ≤ 3,000؛ Reviews ≤ 500). يشدّ الأسلوب والانضباط؛ ولا يختلق حجة أو دليلًا."
 description_zh: "起草或打磨 Critical Inquiry 随笔的文风，使其达到激进、清晰、有生命力的批评写作标准并符合字数限制（Article 含注释和书目不超过 9,500 词，Critical Response 不超过 3,000 词，Review 不超过 500 词）。"
 examples_zh:
   - "帮我把 Critical Inquiry 随笔的文风打磨得更清晰有力并压进字数限制"
   - "我的 Critical Response 超过 3,000 词了，怎么删改又不削弱论证？"
-examples_ar:
-  - "استخدم أسلوب الكتابة في CI لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب الكتابة في CI على مشروعي الحالي"
 ---
 
 # Writing Style (ci-writing-style)

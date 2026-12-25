@@ -1,6 +1,5 @@
 ---
 name: "acquiring-disk-image-with-dd-and-dcfldd"
-name_ar: "أخذ صورة قرص بـ dd وdcfldd"
 description: >-
   Create forensically sound bit-for-bit disk images with dd or dcfldd on a Linux forensic workstation, preserving evidence integrity through hash verification (MD5/SHA) during acquisition. Use when imaging a suspect drive, USB device, or memory card for investigation, preserving volatile disk evidence during incident response, or producing a verified copy for legal or law-enforcement proceedings before any destructive analysis.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - acquiring
   - disk
@@ -20,14 +18,10 @@ examples:
   - Use acquiring disk image with dd and dcfldd for this task
   - Help me apply acquiring disk image with dd and dcfldd to my current project
 name_zh: "dd 与 dcfldd 磁盘取证镜像"
-description_ar: "ينشئ صور أقراص سليمة جنائيًا بتًّا ببت عبر dd أو dcfldd على محطة عمل جنائية بنظام Linux، مع الحفاظ على سلامة الأدلة عبر التحقق بالتجزئة (MD5/SHA) أثناء الاستحواذ. يُستخدم عند أخذ صورة لقرص مشتبه به أو جهاز USB أو بطاقة ذاكرة للتحقيق، أو حفظ أدلة القرص المتطايرة أثناء الاستجابة للحوادث، أو إنتاج نسخة مُتحقَّق منها لإجراءات قانونية أو أمنية قبل أي تحليل مدمّر."
 description_zh: "在 Linux 取证工作站上用 dd 或 dcfldd 制作逐位、证据完整性可靠的磁盘镜像，并在采集过程中同步计算 MD5/SHA 哈希完成校验；适用于对可疑硬盘、U 盘或存储卡取证，事件响应中保全易失证据，以及为司法程序制备经验证副本。"
 examples_zh:
   - "给这块嫌疑硬盘做一份取证级 dd 镜像，采集时同步算好 SHA-256"
   - "用 dcfldd 对 U 盘做镜像并保留哈希校验日志"
-examples_ar:
-  - "استخدم أخذ صورة قرص بـ dd وdcfldd لهذه المهمة"
-  - "ساعدني في تطبيق أخذ صورة قرص بـ dd وdcfldd على مشروعي الحالي"
 ---
 
 # Acquiring Disk Image with dd and dcfldd

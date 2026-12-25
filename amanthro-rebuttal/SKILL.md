@@ -1,6 +1,5 @@
 ---
 name: "amanthro-rebuttal"
-name_ar: "ردّ AA"
 description: >-
   Use when writing the response to an American Anthropologist (AA) revise-and-resubmit. AA uses anonymous peer review under an ethics of care, often with cross-subfield reviewers, so the response must convert each reviewer while keeping the editor confident and the ethnographic contribution intact. Structures the response letter; it does not fabricate new evidence.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - amanthro
   - rebuttal
@@ -17,14 +15,10 @@ examples:
   - Use amanthro rebuttal for this task
   - Help me apply amanthro rebuttal to my current project
 name_zh: "《American Anthropologist》审稿回复"
-description_ar: "يُستخدم عند كتابة الرد على مراجعة وإعادة تقديم في American Anthropologist (AA). تستخدم AA مراجعة أقران مجهولة في إطار أخلاقيات الرعاية، غالبًا بمحكمين من مجالات فرعية متقاطعة، لذا يجب أن يحوّل الرد كل محكم مع إبقاء المحرر واثقًا والإسهام الإثنوغرافي سليمًا. يهيكل خطاب الرد؛ ولا يختلق أدلة جديدة."
 description_zh: "撰写 AA 修改重投（R&R）的回复信，应对可能来自跨子领域的匿名审稿人，在保持编辑信心与民族志贡献完整的同时逐条说服每位审稿人。"
 examples_zh:
   - "收到 AA 的 R&R，审稿人来自考古和语言人类学，帮我写回复信"
   - "审稿人质疑民族志材料的代表性，帮我在回复中回应又保住原有贡献"
-examples_ar:
-  - "استخدم ردّ AA لهذه المهمة"
-  - "ساعدني في تطبيق ردّ AA على مشروعي الحالي"
 ---
 
 # R&R Rebuttal (amanthro-rebuttal)

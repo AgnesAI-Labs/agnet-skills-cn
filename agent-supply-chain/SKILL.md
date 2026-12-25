@@ -1,8 +1,6 @@
 ---
 name: agent-supply-chain
-name_ar: "سلسلة توريد الوكلاء"
 name_zh: "智能体供应链"
-description_ar: "يتحقق من سلامة سلسلة التوريد لإضافات وأدوات واعتماديات وكلاء الذكاء الاصطناعي. استخدم هذه المهارة عند: توليد بيانات سلامة SHA-256 لإضافات الوكلاء أو حزم الأدوات؛ التحقق من تطابق الإضافات المثبتة مع بياناتها المنشورة؛ كشف الملفات المُلاعبة أو المعدّلة أو غير المتتبَّعة في مجلدات أدوات الوكيل؛ تدقيق تثبيت الاعتماديات وسياسات الإصدارات لمكوّنات الوكيل؛ بناء سلاسل منشأ لترقية إضافات الوكيل (dev → staging → production)؛ أو أي طلب مثل «verify plugin integrity» أو «generate manifest» أو «check supply chain» أو «sign this plugin»."
 description: |-
   Verify supply chain integrity for AI agent plugins, tools, and dependencies. Use this skill when:
   - Generating SHA-256 integrity manifests for agent plugins or tool packages
@@ -15,16 +13,12 @@ description_zh: "为 AI 智能体插件、工具和依赖做供应链完整性�
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Generate integrity manifests for my plugins"
   - "Check if an installed plugin was tampered with"
 examples_zh:
   - "给我的插件生成完整性清单"
   - "检查已安装插件有没有被篡改"
-examples_ar:
-  - "ولّد بيانات سلامة لإضافاتي"
-  - "تحقق مما إذا تم التلاعب بإضافة مثبتة"
 author: GitHub
 version: 1.0.0
 tags:

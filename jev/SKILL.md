@@ -1,6 +1,5 @@
 ---
 name: jev
-name_ar: "Jev"
 description: >-
   Calls Jev, TypeSafe AI's "System One" model, which returns typed decisions (a
   choice, a score, or a yes/no probability) with calibrated probabilities
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - jev
   - typesafe-ai
@@ -25,15 +23,11 @@ examples:
   - Use jev for this task
   - Help me apply jev to my current project
 name_zh: "Jev 类型化决策"
-description_ar: "تستدعي Jev، نموذج «System One» من TypeSafe AI، الذي يعيد قرارات مُنمَّطة (اختيار، أو درجة، أو احتمال نعم/لا) باحتمالات معايرة بدل نص مولّد. استخدمها عندما يطلب المستخدم تصنيف أو توجيه التذاكر أو الرسائل أو المستندات، أو تقييم العملاء المحتملين أو الإلحاح، أو تعليق إجراء وكيل على فحص نعم/لا، أو إضافة عتبة ثقة قبل التصرف، أو الحصول على قرارات مُهيكلة سريعة عبر TypeSafe API أو LiteLLM أو Vercel AI Gateway."
 description_zh: >-
   调用 TypeSafe AI 的 System One 模型 Jev，返回带校准概率的类型化决策（选项、分数或是否概率），适合工单分类、线索评分和智能体动作门控。
 examples_zh:
   - "用 Jev 给这条客服工单分类，不确定时升级给人工"
   - "给销售线索打个意向分，并返回置信度"
-examples_ar:
-  - "استخدم Jev لهذه المهمة"
-  - "ساعدني في تطبيق Jev على مشروعي الحالي"
 ---
 
 # Jev

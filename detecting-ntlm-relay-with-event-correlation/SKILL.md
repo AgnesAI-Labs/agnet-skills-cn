@@ -1,6 +1,5 @@
 ---
 name: "detecting-ntlm-relay-with-event-correlation"
-name_ar: "كشف ترحيل NTLM بربط الأحداث"
 description: >-
   Detect NTLM relay attacks (T1557.001) by correlating Windows Event 4624 LogonType 3 for IP-to-hostname mismatches, identifying Responder/LLMNR poisoning artifacts, auditing SMB/LDAP signing, and flagging NTLMv2-to-NTLMv1 downgrades. Use for hunting credential relay in NTLM-enabled AD, investigating auth-source anomalies, building SIEM correlation rules, or responding to PetitPotam/DFSCoerce/PrinterBug alerts.
 author: "mukul975"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - ntlm
   - relay
@@ -19,14 +17,10 @@ examples:
   - Use detecting ntlm relay with event correlation for this task
   - Help me apply detecting ntlm relay with event correlation to my current project
 name_zh: "NTLM 中继事件关联检测"
-description_ar: "اكتشف هجمات ترحيل NTLM (T1557.001) بربط Windows Event 4624 LogonType 3 لعدم تطابق IP مع اسم المضيف، وتحديد آثار تسميم Responder/LLMNR، وتدقيق توقيع SMB/LDAP، والإشارة إلى تخفيض NTLMv2 إلى NTLMv1. استخدمها لصيد ترحيل بيانات الاعتماد في AD الممكّن لـ NTLM، أو التحقيق في شذوذ مصدر المصادقة، أو بناء قواعد ربط SIEM، أو الاستجابة لتنبيهات PetitPotam/DFSCoerce/PrinterBug."
 description_zh: "关联 Windows 事件 4624 中 LogonType 3 的 IP 与主机名不匹配、Responder/LLMNR 投毒痕迹、SMB 与 LDAP 签名配置以及 NTLMv2 降级到 NTLMv1 的情况，检测 NTLM 中继攻击（T1557.001）。"
 examples_zh:
   - "关联 4624 登录事件，找出 IP 和主机名不匹配的 NTLM 中继迹象"
   - "检查域控和文件服务器的 SMB、LDAP 签名配置，排查 PetitPotam 类攻击风险"
-examples_ar:
-  - "استخدم كشف ترحيل NTLM بربط الأحداث لهذه المهمة"
-  - "ساعدني في تطبيق كشف ترحيل NTLM بربط الأحداث على مشروعي الحالي"
 ---
 
 # Detecting NTLM Relay with Event Correlation

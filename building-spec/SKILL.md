@@ -1,6 +1,5 @@
 ---
 name: building-spec
-name_ar: "مواصفة البناء"
 description: >-
   Read and apply a project-specific BUILDING_SPEC.md or DIMENSIONS.md file
   before generating any architectural elements. Use when: generating floor
@@ -12,7 +11,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - architecture
   - building-spec
@@ -23,15 +21,11 @@ examples:
   - Use building spec for this task
   - Help me apply building spec to my current project
 name_zh: "建筑规格文件应用"
-description_ar: "قراءة وتطبيق ملف BUILDING_SPEC.md أو DIMENSIONS.md الخاص بالمشروع قبل توليد أي عناصر معمارية. تُستخدم عند: توليد مخططات طوابق، أو مباني ثلاثية الأبعاد، أو أي تصميم مكاني يكون للمشروع فيه أبعاد مخصصة محددة أو متطلبات غرف أو معايير تصميم."
 description_zh: >-
   在生成平面图、3D 建筑或任何空间设计前，查找并解析项目根目录的 BUILDING_SPEC.md 或 DIMENSIONS.md，将自定义的层高、墙厚、门窗尺寸和房间要求等约束应用到生成结果中并逐项校验。
 examples_zh:
   - "生成这栋住宅的平面图前，先读取项目里的 BUILDING_SPEC.md 并按规格来"
   - "帮我检查刚生成的 3D 建筑模型，层高和墙厚是否符合 DIMENSIONS.md"
-examples_ar:
-  - "استخدم مواصفة البناء لهذه المهمة"
-  - "ساعدني في تطبيق مواصفة البناء على مشروعي الحالي"
 ---
 
 # Building Spec

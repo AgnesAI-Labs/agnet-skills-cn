@@ -1,6 +1,5 @@
 ---
 name: ffuf
-name_ar: "مُشوّه الويب ffuf"
 description: >-
   Discover hidden content, directories, subdomains, and API endpoints with ffuf
   — the fastest web fuzzer. Use when someone asks to "find hidden directories",
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 tags:
   - security
   - fuzzing
@@ -25,15 +23,11 @@ examples:
   - Use ffuf for this task
   - Help me apply ffuf to my current project
 name_zh: "ffuf Web 内容发现"
-description_ar: "اكتشف المحتوى المخفي والمجلدات والنطاقات الفرعية ونقاط نهاية API باستخدام ffuf — أسرع مُشوّه ويب. استخدم عندما يُطلب \"find hidden directories\" أو \"fuzz URLs\" أو \"discover API endpoints\" أو \"subdomain enumeration\" أو \"content discovery\" أو \"ffuf\" أو \"brute force paths\" أو \"find hidden files on a website\". يغطي تشويه المجلدات، وتشويه المعاملات، واكتشاف النطاقات الفرعية، وتعداد المضيفين الافتراضيين، والمسح التكراري."
 description_zh: >-
   用 Go 编写的高速 Web 模糊测试工具 ffuf 发现隐藏文件、目录、子域名和 API 端点，支持 URL、请求头、POST 体和 Cookie 多位置注入、响应过滤、自动校准和递归扫描，适合授权渗透测试与漏洞赏金侦察。
 examples_zh:
   - "帮我用 ffuf 对测试环境的站点做一次目录和隐藏文件枚举"
   - "用 ffuf 配合字典找出这个 API 里未公开的端点和参数"
-examples_ar:
-  - "استخدم مُشوّه الويب ffuf لهذه المهمة"
-  - "ساعدني في تطبيق مُشوّه الويب ffuf على مشروعي الحالي"
 ---
 
 # ffuf (Fuzz Faster U Fool)

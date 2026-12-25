@@ -1,6 +1,5 @@
 ---
 name: "international-conference-on-computational-linguistics"
-name_ar: "المؤتمر الدولي للسانيات الحاسوبية"
 description: >-
   Use when targeting International Conference on Computational Linguistics (COLING) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for computational linguistics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - international
   - conference
@@ -19,14 +17,10 @@ examples:
   - Use international conference on computational linguistics for this task
   - Help me apply international conference on computational linguistics to my current project
 name_zh: "COLING 会议匹配"
-description_ar: "استخدمه عند الاستهداف في المؤتمر الدولي للسانيات الحاسوبية (COLING) أو عند تقرير مدى ملاءمة مخطوطة علوم حاسوب لهذه المنصة. يرمّز ملاءمة المؤتمر وتأطيره ومستوى الأدلة وفحوص دورة التقديم ونهج الرد على المراجعات ومخاطر الرفض الأولي للسانيات الحاسوبية."
 description_zh: "判断计算语言学、多语言 NLP、语义、句法、语言资源和语言技术论文是否适合投 COLING：要求语言学的根基与广泛的 NLP 相关性都清楚可见，并覆盖投稿周期检查、审稿回复策略和桌拒风险。"
 examples_zh:
   - "我的多语言句法分析论文适合投 COLING 吗？"
   - "按 COLING 的评审偏好帮我检查这篇语言资源工作的定位"
-examples_ar:
-  - "استخدم المؤتمر الدولي للسانيات الحاسوبية لهذه المهمة"
-  - "ساعدني في تطبيق المؤتمر الدولي للسانيات الحاسوبية على مشروعي الحالي"
 ---
 
 # International Conference on Computational Linguistics (COLING)

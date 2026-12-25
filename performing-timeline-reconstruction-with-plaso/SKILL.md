@@ -1,6 +1,5 @@
 ---
 name: "performing-timeline-reconstruction-with-plaso"
-name_ar: "إعادة بناء الخط الزمني بـ Plaso"
 description: >-
   Builds comprehensive forensic super-timelines using Plaso (log2timeline and psort) to correlate events across file system metadata, event logs, browser history, and registry artifacts into a unified chronological view. Use during complex forensic investigations that need cross-source event correlation, or when standard log analysis is insufficient to establish the sequence of activities for reporting findings.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - timeline
   - reconstruction
@@ -18,14 +16,10 @@ examples:
   - Use performing timeline reconstruction with plaso for this task
   - Help me apply performing timeline reconstruction with plaso to my current project
 name_zh: "Plaso 取证超级时间线构建"
-description_ar: "يبني خطوطًا زمنية جنائية فائقة شاملة باستخدام Plaso (log2timeline وpsort) لربط الأحداث عبر بيانات أنظمة الملفات الوصفية وسجلات الأحداث وسجل المتصفح وآثار السجل في عرض زمني موحّد. استخدمه في التحقيقات الجنائية المعقدة التي تحتاج ربط أحداث عبر المصادر، أو عندما لا يكفي تحليل السجلات القياسي لإثبات تسلسل الأنشطة لتقرير النتائج."
 description_zh: "用 Plaso 的 log2timeline 和 psort 把文件系统元数据、事件日志、浏览器历史和注册表痕迹串成统一时间线，在复杂取证调查中跨来源关联事件先后顺序。"
 examples_zh:
   - "把这台主机的磁盘镜像用 Plaso 跑出超级时间线，我需要看文件访问和登录的先后顺序"
   - "用 psort 过滤出时间线里和横向移动相关的登录和文件复制事件"
-examples_ar:
-  - "استخدم إعادة بناء الخط الزمني بـ Plaso لهذه المهمة"
-  - "ساعدني في تطبيق إعادة بناء الخط الزمني بـ Plaso على مشروعي الحالي"
 ---
 
 # Performing Timeline Reconstruction with Plaso

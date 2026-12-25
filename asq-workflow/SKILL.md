@@ -1,6 +1,5 @@
 ---
 name: "asq-workflow"
-name_ar: "سير عمل ASQ"
 description: >-
   Use when deciding which asq-* sub-skill to invoke next, or when sequencing manuscript work from topic selection through rebuttal for an Administrative Science Quarterly (ASQ) manuscript. Routes — it does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - asq
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use asq workflow for this task
   - Help me apply asq workflow to my current project
 name_zh: "《Administrative Science Quarterly》投稿流程"
-description_ar: "يُستخدم عند تحديد أي مهارة فرعية asq-* تستدعيها تاليًا، أو عند ترتيب عمل المخطوطة من اختيار الموضوع حتى الرد على المحكمين لمخطوطة Administrative Science Quarterly (ASQ). يوجّه — ولا يحل محل — المهارات المتخصصة."
 description_zh: "Administrative Science Quarterly 稿件的流程导航，根据当前阶段（选题、理论、方法、写作、投稿、返修）指示应调用哪个 asq-* 子技能，不替代具体技能。"
 examples_zh:
   - "我刚开始准备 ASQ 投稿，应该先用哪个子技能？"
   - "ASQ 稿件改到一半，帮我判断下一步该走哪个环节"
-examples_ar:
-  - "استخدم سير عمل ASQ لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل ASQ على مشروعي الحالي"
 ---
 
 # Administrative Science Quarterly Workflow (asq-workflow)

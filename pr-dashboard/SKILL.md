@@ -1,23 +1,17 @@
 ---
 name: pr-dashboard
-name_ar: "لوحة طلبات الدمج"
 name_zh: "PR 仪表盘"
-description_ar: "يفتح لوحة طلبات الدمج في GitHub في المتصفح. يُستخدم عندما يطلب المستخدم عرض طلبات الدمج الخاصة به أو فتح لوحة الطلبات أو عرض طلبات الدمج لفترة زمنية أو التحقق من حالتها. تشمل عبارات التفعيل \"اعرض طلبات الدمج\" و\"افتح لوحة الطلبات\" و\"لوحة طلبات الدمج\"."
 description: "Open a GitHub PR dashboard in the browser. Use when the user asks to see their pull requests, open the PR dashboard, show PRs for a date range, or check PR status. Trigger phrases include \"show my PRs\", \"open PR dashboard\", \"pull request dashboard\"."
 description_zh: "在浏览器里生成并打开 GitHub PR 仪表盘：按日期范围与角色筛选查看自己的 PR 与状态。要总览我的 PR 时使用；需要已认证的 gh CLI。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Show my PRs from this week"
   - "Open the PR dashboard"
 examples_zh:
   - "看看我这周开的 PR"
   - "打开 PR 仪表盘"
-examples_ar:
-  - "اعرض طلبات الدمج الخاصة بي من هذا الأسبوع"
-  - "افتح لوحة طلبات الدمج"
 author: GitHub
 version: 1.0.0
 tags:

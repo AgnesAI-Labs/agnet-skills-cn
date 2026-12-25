@@ -1,6 +1,5 @@
 ---
 name: "analyzing-lnk-file-and-jump-list-artifacts"
-name_ar: "تحليل ملفات LNK وJump List"
 description: >-
   Analyze Windows LNK shortcut files and Jump List artifacts with LECmd, JLECmd, and manual Shell Link Binary Format parsing to establish evidence of file access, program execution, and user activity that persists even after the target file is deleted. Use when investigating Windows user activity, reconstructing file-access or program-execution timelines, or examining recent/frequently-used file evidence in a forensic exam.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - lnk
   - file
@@ -20,14 +18,10 @@ examples:
   - Use analyzing lnk file and jump list artifacts for this task
   - Help me apply analyzing lnk file and jump list artifacts to my current project
 name_zh: "LNK 与 Jump List 痕迹分析"
-description_ar: "يحلل ملفات اختصارات Windows LNK وآثار Jump List باستخدام LECmd وJLECmd وتحليل تنسيق Shell Link Binary Format يدويًا لإثبات الوصول إلى الملفات وتشغيل البرامج ونشاط المستخدم الذي يبقى حتى بعد حذف الملف الهدف. يُستخدم عند التحقيق في نشاط مستخدم Windows، أو إعادة بناء الخط الزمني للوصول إلى الملفات أو تشغيل البرامج، أو فحص أدلة الملفات الحديثة/الأكثر استخدامًا في الفحص الجنائي."
 description_zh: "用 LECmd、JLECmd 以及手动解析 Shell Link 二进制格式分析 Windows LNK 快捷方式和 Jump List，还原文件访问与程序执行证据，即使目标文件已被删除；适用于 Windows 用户活动调查和取证时间线重建。"
 examples_zh:
   - "用 LECmd 和 JLECmd 解析这个目录里的 LNK 和 Jump List，还原用户打开过哪些文件"
   - "目标文件已经删了，帮我从 LNK 快捷方式里提取原始路径和时间戳"
-examples_ar:
-  - "استخدم تحليل ملفات LNK وJump List لهذه المهمة"
-  - "ساعدني في تطبيق تحليل ملفات LNK وJump List على مشروعي الحالي"
 ---
 
 # Analyzing LNK File and Jump List Artifacts

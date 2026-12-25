@@ -1,6 +1,5 @@
 ---
 name: "finman-rebuttal"
-name_ar: "الرد على المحكمين (Financial Management)"
 description: >-
   Use when a Financial Management (FM) decision letter arrives (R&R or conditional accept) and a response-to-referees letter plus a revision plan must be drafted. Plans and structures the response; it does not run the new analysis (finman-identification / finman-robustness) or the resubmission preflight (finman-submission).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - finman
   - rebuttal
@@ -17,14 +15,10 @@ examples:
   - Use finman rebuttal for this task
   - Help me apply finman rebuttal to my current project
 name_zh: "《Financial Management》审稿回复"
-description_ar: "يُستخدم عند وصول قرار Financial Management (FM) (مراجعة وإعادة تقديم أو قبول مشروط) والحاجة إلى صياغة خطاب رد على المحكمين وخطة مراجعة. يخطط الرد وينظمه؛ ولا ينفذ التحليل الجديد (finman-identification / finman-robustness) ولا فحص إعادة التقديم المسبق (finman-submission)."
 description_zh: "收到 Financial Management 的 R&R 或条件接收决定后，把审稿意见分为必做、可争辩与可延后三类，并据此起草逐点回复信和修改计划，优先处理编辑信号中涉及可信度与贡献重要性的问题。"
 examples_zh:
   - "FMA 给回来了 revise and resubmit，帮我根据编辑信排出回复优先级"
   - "把我的 Financial Management 审稿意见整理成 rebuttal 回复信结构"
-examples_ar:
-  - "استخدم الرد على المحكمين (Financial Management) لهذه المهمة"
-  - "ساعدني في تطبيق الرد على المحكمين (Financial Management) على مشروعي الحالي"
 ---
 
 # Rebuttal & Response Letter (finman-rebuttal)

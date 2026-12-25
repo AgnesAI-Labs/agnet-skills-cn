@@ -1,6 +1,5 @@
 ---
 name: nemo-guardrails
-name_ar: "NeMo Guardrails"
 description: >-
   NVIDIA's runtime safety framework for LLM applications. Features jailbreak
   detection, input/output validation, fact-checking, hallucination detection,
@@ -12,7 +11,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - safety alignment
   - nemo guardrails
@@ -24,15 +22,11 @@ examples:
   - Use nemo guardrails for this task
   - Help me apply nemo guardrails to my current project
 name_zh: "NeMo Guardrails 安全护栏"
-description_ar: "إطار أمان وقت التشغيل من NVIDIA لتطبيقات LLM. ميزات: كشف كسر الحماية، والتحقق من الإدخال/الإخراج، والتحقق من الحقائق، وكشف الهلوسة، وتصفية PII، وكشف السموم. يستخدم لغة Colang 2.0 DSL لقضبان قابلة للبرمجة. جاهز للإنتاج، يعمل على GPU من طراز T4."
 description_zh: >-
   NVIDIA 的运行时安全框架，用 Colang 2.0 DSL 为大语言模型应用配置可编程护栏，提供越狱检测、输入输出校验、事实核查、幻觉检测、PII 过滤和毒性检测。
 examples_zh:
   - "给我们的客服机器人加上 NeMo Guardrails 的越狱检测和 PII 过滤"
   - "用 NeMo Guardrails 写一套输入输出自检规则，拦住提示注入攻击"
-examples_ar:
-  - "استخدم NeMo Guardrails لهذه المهمة"
-  - "ساعدني في تطبيق NeMo Guardrails على مشروعي الحالي"
 ---
 
 # NeMo Guardrails - Programmable Safety for LLMs

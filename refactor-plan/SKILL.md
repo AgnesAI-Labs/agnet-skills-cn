@@ -1,23 +1,17 @@
 ---
 name: refactor-plan
-name_ar: "خطة إعادة الهيكلة"
 name_zh: "重构计划"
-description_ar: "أنشئ خطة ملموسة قبل بدء إعادة هيكلة متعددة الملفات. استخدمه عندما يطلب المستخدم التخطيط لإعادة هيكلة عبر عدة ملفات أو ترتيبها أو تحديد نطاقها أو تنفيذها بأمان؛ افحص أولًا دائمًا، وأخرج الخطة، وانتظر التأكيد قبل إجراء تغييرات في الكود."
 description: Create a concrete plan before starting a multi-file refactor. Use when the user asks to plan, sequence, scope, or safely execute a refactor across multiple files; always investigate first, output the plan, and wait for confirmation before making code changes.
 description_zh: "跨多文件重构动工前的具体计划：先调查、输出计划、等待确认后才改代码。要安全地规划大重构时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Plan this multi-file refactor first"
   - "Sequence the refactor safely"
 examples_zh:
   - "先给这个跨文件重构出个计划"
   - "把重构的顺序安全排好"
-examples_ar:
-  - "خطط لإعادة هيكلة هذه الملفات المتعددة أولًا"
-  - "رتّب إعادة الهيكلة بأمان"
 author: GitHub
 version: 1.0.0
 tags:

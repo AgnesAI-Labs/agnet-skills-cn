@@ -1,6 +1,5 @@
 ---
 name: mageck
-name_ar: "MAGeCK"
 description: >-
   Analyzes pooled CRISPR screen FASTQ reads and guide-count matrices with
   MAGeCK, validates guide libraries and contrasts, measures replicate and
@@ -14,22 +13,17 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - mageck
 examples:
   - Use mageck for this task
   - Help me apply mageck to my current project
 name_zh: "MAGeCK CRISPR 筛选分析"
-description_ar: "يحلل قراءات FASTQ لفحص CRISPR المجمّع ومصفوفات أعداد الأدلة باستخدام MAGeCK، ويتحقق من مكتبات الأدلة والمقارنات، ويقيس مراقبة الجودة للمكررات والمكتبة، وينتج ترتيب الجينات المرشحة مع أحجام التأثير ومعدل الاكتشاف الكاذب (FDR). استخدمه لتحليل فحوص الاستهداف الجيني الجديدة أو CRISPRi أو CRISPRa، ومقارنات الإثراء أو الاستنفاد، وسير عمل count/test في MAGeCK؛ يعود البحث الحالي عن درجات الاعتماد العامة إلى DepMap."
 description_zh: >-
   用 MAGeCK 分析混合 CRISPR 筛选的 FASTQ 读段和 guide 计数矩阵，校验文库与对照、评估重复样本 QC，并输出基因命中排名、效应量和 FDR。
 examples_zh:
   - "用 MAGeCK 跑一遍这份 CRISPR knockout 筛选数据，给出基因排名"
   - "帮我检查这次筛选的 guide library 和重复样本 QC 是否合格"
-examples_ar:
-  - "استخدم MAGeCK لهذه المهمة"
-  - "ساعدني في تطبيق MAGeCK على مشروعي الحالي"
 ---
 
 # MAGeCK pooled-screen analysis

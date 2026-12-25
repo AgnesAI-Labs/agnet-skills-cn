@@ -1,23 +1,17 @@
 ---
 name: java-testcontainers
-name_ar: "اختبارات Testcontainers في Java"
 name_zh: "Testcontainers 集成测试"
-description_ar: "اكتب اختبارات تكامل موثوقة في Java العادية باستخدام Testcontainers 2.x: دورة حياة JUnit Jupiter، والحاويات الأحادية، وإعادة الاستخدام، والحاويات العامة، واستراتيجيات الانتظار، والشبكات، وسكربتات التهيئة، وDocker Compose، وCI، وإعداد Docker/Podman. استخدمها عند إضافة اختبارات Testcontainers أو إصلاحها، أو عند الترحيل من 1.x. مستقلة عن إطار العمل."
 description: "Write reliable integration tests in plain Java with Testcontainers 2.x: JUnit Jupiter lifecycle, singleton containers, reuse, generic containers, wait strategies, networks, init scripts, Docker Compose, CI and Docker/Podman setup. Use when adding or fixing Testcontainers tests, or migrating from 1.x. Framework-neutral."
 description_zh: "用 Testcontainers 2.x 在纯 Java 中写可靠的集成测试：JUnit 生命周期、单例容器与复用、等待策略、网络、初始化脚本、Docker Compose 与 CI 配置。写集成测试或从 1.x 迁移时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Add Testcontainers tests for our repository"
   - "Migrate our containers from 1.x"
 examples_zh:
   - "给仓储层加 Testcontainers 测试"
   - "把容器配置从 1.x 迁过来"
-examples_ar:
-  - "أضف اختبارات Testcontainers لمستودعنا"
-  - "رحّل حاوياتنا من 1.x"
 author: GitHub
 version: 1.0.0
 tags:

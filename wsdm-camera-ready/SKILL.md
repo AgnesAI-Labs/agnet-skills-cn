@@ -1,6 +1,5 @@
 ---
 name: "wsdm-camera-ready"
-name_ar: "النسخة النهائية لـ WSDM"
 description: >-
   Use when preparing a WSDM camera-ready after acceptance - de-anonymization order, ACM rights and TAPS production into the Digital Library proceedings, CCS concepts and keywords, page-allowance verification, artifact link restoration, and registration/presentation duties at a single-track winter conference.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - wsdm
   - camera
@@ -18,14 +16,10 @@ examples:
   - Use wsdm camera ready for this task
   - Help me apply wsdm camera ready to my current project
 name_zh: "WSDM 最终版准备"
-description_ar: "يُستخدم عند إعداد النسخة النهائية (camera-ready) لورقة WSDM بعد القبول — ترتيب رفع إخفاء الهوية، وحقوق ACM وإنتاج TAPS في وقائع Digital Library، ومفاهيم CCS والكلمات المفتاحية، والتحقق من ميزانية الصفحات، واستعادة روابط الأدلة، وواجبات التسجيل والعرض في مؤتمر شتوي بمسار واحد."
 description_zh: "处理 WSDM 录用后的 camera-ready：去匿名顺序、ACM 版权与 TAPS 流程编入 Digital Library 论文集、CCS 概念与关键词、页数核对、产物链接恢复以及冬季单 track 会议的注册与报告义务。"
 examples_zh:
   - "WSDM 录用了，帮我把 ACM 版权表、去匿名和 TAPS 流程按顺序列一遍"
   - "帮我检查 WSDM 最终版页数、CCS 概念和产物链接有没有遗漏"
-examples_ar:
-  - "استخدم النسخة النهائية لـ WSDM لهذه المهمة"
-  - "ساعدني في تطبيق النسخة النهائية لـ WSDM على مشروعي الحالي"
 ---
 
 # WSDM Camera-Ready

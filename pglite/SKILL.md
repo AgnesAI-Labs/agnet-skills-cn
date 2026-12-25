@@ -1,6 +1,5 @@
 ---
 name: pglite
-name_ar: "PGlite"
 description: >-
   PGlite is Postgres compiled to WebAssembly: a real Postgres 18 database that
   runs inside the browser, Node.js, Bun or Deno with no server, in-memory or
@@ -15,7 +14,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - postgres
   - wasm
@@ -26,15 +24,11 @@ examples:
   - Use pglite for this task
   - Help me apply pglite to my current project
 name_zh: "PGlite 嵌入式 Postgres"
-description_ar: "PGlite هو Postgres مُجمّع إلى WebAssembly: قاعدة بيانات Postgres 18 حقيقية تعمل داخل المتصفح أو Node.js أو Bun أو Deno دون خادم، في الذاكرة أو محفوظة في IndexedDB أو مجلد. استخدمه عندما يطلب المستخدم «تشغيل Postgres في المتصفح» أو «تضمين Postgres في تطبيق» أو «استخدام PGlite» أو «قاعدة بيانات محلية أولاً» أو «Postgres للاختبارات دون Docker» أو «بحث متجهي في المتصفح». يغطي التثبيت والاستمرارية وpgvector والاستعلامات الحية والعمال والترقيات بين الإصدارات."
 description_zh: >-
   基于公司新闻、LinkedIn 动态和共同人脉，为数百名潜在客户批量生成个性化开场白，用于规模化冷邮件外联。适用于需要大批量个性化触达的销售场景。
 examples_zh:
   - "在浏览器里用 PGlite 跑一个离线笔记应用并支持全文搜索"
   - "单元测试里用 PGlite 替代 Docker 启动 Postgres"
-examples_ar:
-  - "استخدم PGlite لهذه المهمة"
-  - "ساعدني في تطبيق PGlite على مشروعي الحالي"
 ---
 
 # PGlite — Postgres in the Browser

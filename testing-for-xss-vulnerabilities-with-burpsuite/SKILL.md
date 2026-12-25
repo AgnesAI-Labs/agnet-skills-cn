@@ -1,6 +1,5 @@
 ---
 name: "testing-for-xss-vulnerabilities-with-burpsuite"
-name_ar: "اختبار ثغرات XSS باستخدام Burp Suite"
 description: >-
   Identifying and validating cross-site scripting vulnerabilities using Burp Suite's scanner, intruder, and repeater tools during authorized security assessments.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - xss
   - vulnerabilities
@@ -18,14 +16,10 @@ examples:
   - Use testing for xss vulnerabilities with burpsuite for this task
   - Help me apply testing for xss vulnerabilities with burpsuite to my current project
 name_zh: "Burp Suite XSS 漏洞测试"
-description_ar: "تحديد ثغرات البرمجة النصية عبر المواقع والتحقق منها باستخدام الماسح وintruder وrepeater في Burp Suite أثناء التقييمات الأمنية المصرح بها."
 description_zh: "使用 Burp Suite 的扫描器、Intruder 和 Repeater 识别并验证反射型、存储型和 DOM 型 XSS，评估 CSP 与 XSS 过滤器实际效果，适用于授权渗透测试和漏洞赏金项目。"
 examples_zh:
   - "用 Burp 的主动扫描和 Repeater 验证这个搜索框的反射型 XSS"
   - "帮我检查这批告警里的 XSS 是真是假，并看 CSP 能不能被绕过"
-examples_ar:
-  - "استخدم اختبار ثغرات XSS باستخدام Burp Suite لهذه المهمة"
-  - "ساعدني في تطبيق اختبار ثغرات XSS باستخدام Burp Suite على مشروعي الحالي"
 ---
 
 # Testing for XSS Vulnerabilities with Burp Suite

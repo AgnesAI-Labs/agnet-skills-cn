@@ -1,6 +1,5 @@
 ---
 name: "ceq-mechanism"
-name_ar: "الآلية في CEQ"
 description: >-
   Use when a 《经济学(季刊)》 (China Economic Quarterly, CEQ) manuscript has a credible main effect but the channel/mechanism is asserted rather than evidenced — to design tests that distinguish competing channels and provide falsifiable mechanism evidence. Use after identification is settled.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ceq
   - mechanism
@@ -17,14 +15,10 @@ examples:
   - Use ceq mechanism for this task
   - Help me apply ceq mechanism to my current project
 name_zh: "《经济学(季刊)》机制分析"
-description_ar: "تُستخدم عندما يكون لمخطوطة 《经济学(季刊)》(China Economic Quarterly، CEQ) أثر رئيسي موثوق لكن القناة/الآلية مُدّعاة لا مدعومة بأدلة — لتصميم اختبارات تميّز القنوات المتنافسة وتقدم دليل آلية قابلًا للتكذيب. تُستخدم بعد استقرار التحديد."
 description_zh: "针对《经济学(季刊)》稿件主效应可信但机制只是断言的情况，设计能够区分竞争渠道并给出可证伪证据的检验，而不是把中介回归显著当机制证明；适合识别策略确定之后。"
 examples_zh:
   - "主效应很干净但机制只是口头解释，帮我设计能区分竞争渠道的检验"
   - "审稿人问怎么证明是 M 而不是 M'，按 CEQ 要求补机制证据"
-examples_ar:
-  - "استخدم الآلية في CEQ لهذه المهمة"
-  - "ساعدني في تطبيق الآلية في CEQ على مشروعي الحالي"
 ---
 
 # 机制证据（ceq-mechanism）

@@ -1,6 +1,5 @@
 ---
 name: "detecting-anomalous-authentication-patterns"
-name_ar: "كشف أنماط المصادقة الشاذة"
 description: >-
   'Detects anomalous authentication patterns using UEBA analytics, statistical baselines, and machine learning models to identify impossible travel, credential stuffing, brute force, password spraying, and compromised account behaviors across authentication logs. Activates for requests involving authentication anomaly detection, login behavior analysis, UEBA implementation, or suspicious sign-in investigation. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - anomalous
   - authentication
@@ -18,14 +16,10 @@ examples:
   - Use detecting anomalous authentication patterns for this task
   - Help me apply detecting anomalous authentication patterns to my current project
 name_zh: "异常认证行为检测"
-description_ar: "يكشف أنماط المصادقة الشاذة باستخدام تحليلات UEBA وخطوط الأساس الإحصائية ونماذج التعلم الآلي لتحديد السفر المستحيل وحشو بيانات الاعتماد والقوة الغاشمة ورشّ كلمات المرور وسلوكيات الحسابات المخترقة عبر سجلات المصادقة. يتفعّل للطلبات المتعلقة بكشف شذوذ المصادقة أو تحليل سلوك تسجيل الدخول أو تنفيذ UEBA أو التحقيق في تسجيل دخول مشبوه."
 description_zh: "用 UEBA 分析、统计基线和机器学习模型检测异常认证模式，识别不可能旅行、撞库、暴力破解、密码喷洒和账号失陷行为，适用于登录日志分析和可疑登录调查。"
 examples_zh:
   - "分析 Entra ID 和 AD 登录日志，找出不可能旅行和密码喷洒的可疑账号"
   - "给用户建立登录行为基线，检测偏离日常时段和地点的异常认证"
-examples_ar:
-  - "استخدم كشف أنماط المصادقة الشاذة لهذه المهمة"
-  - "ساعدني في تطبيق كشف أنماط المصادقة الشاذة على مشروعي الحالي"
 ---
 
 # Detecting Anomalous Authentication Patterns

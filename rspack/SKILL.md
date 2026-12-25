@@ -1,6 +1,5 @@
 ---
 name: rspack
-name_ar: "Rspack"
 description: >-
   Rspack is a Rust-based JavaScript bundler with a webpack-compatible config,
   loader and plugin API, built for much faster builds. Use when someone asks to
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - bundling
   - rspack
@@ -25,15 +23,11 @@ examples:
   - Use rspack for this task
   - Help me apply rspack to my current project
 name_zh: "Rspack 打包工具"
-description_ar: "Rspack مجمّع JavaScript مكتوب بـ Rust بإعداد ومحمّل وواجهة إضافات متوافقة مع webpack، مبني لبناء أسرع بكثير. استخدمه عندما يطلب أحدهم \"تسريع webpack\" أو \"الترحيل من webpack إلى Rspack\" أو \"إعداد Rspack\" أو \"مجمّع سريع لـ React وTypeScript\" أو \"استبدال babel-loader وcss-loader\". يغطي تثبيت Rspack 2، وتحويل إعداد webpack، ودعم SWC وCSS المدمج، وإعدادات خادم التطوير، ومزالق الترحيل الشائعة."
 description_zh: >-
   Rspack 是用 Rust 编写、兼容 webpack 配置与 loader 和插件 API 的 JavaScript 打包器，内置 SWC 转译和 CSS 支持，适合加速 webpack 构建或迁移现有项目。
 examples_zh:
   - "帮我把这个要 60 秒的 webpack 构建迁移到 Rspack"
   - "从零搭建一个用 Rspack 打包的 React 和 TypeScript 项目"
-examples_ar:
-  - "استخدم Rspack لهذه المهمة"
-  - "ساعدني في تطبيق Rspack على مشروعي الحالي"
 ---
 
 # Rspack

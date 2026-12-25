@@ -1,6 +1,5 @@
 ---
 name: "io-data-analysis"
-name_ar: "تحليل البيانات لمجلة IO"
 description: >-
   Use when executing and reporting the empirical analysis (or the formal-model results) for an International Organization (IO) manuscript so it survives expert double-blind IR review and IO's pre-publication verification. The IO editorial staff re-run quantitative analyses and check formal proofs before final acceptance, and IR data raise distinctive estimation problems (dyadic dependence, selection into treaties/alliances/conflict, gravity structure). Guides analysis and reporting; it does not fabricate results.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - io
   - data
@@ -18,14 +16,10 @@ examples:
   - Use io data analysis for this task
   - Help me apply io data analysis to my current project
 name_zh: "《International Organization》数据分析"
-description_ar: "استخدم عند تنفيذ التحليل التجريبي (أو نتائج النموذج الرسمي) لمخطوطة International Organization (IO) والإبلاغ عنه، ليجتاز مراجعة IR المزدوجة التعمية الخبيرة والتحقق قبل النشر في IO. يعيد طاقم تحرير IO تشغيل التحليلات الكمية ويفحص البراهين الرسمية قبل القبول النهائي، وتطرح بيانات IR مشكلات تقدير مميزة (الاعتماد الثنائي، والاختيار في المعاهدات/التحالفات/النزاعات، والبنية الجاذبية). يوجه التحليل والإبلاغ؛ ولا يلفق النتائج."
 description_zh: "为 International Organization 稿件执行并报告实证分析或形式模型结果：处理二元依赖、条约与联盟的自我选择、引力结构等国际关系数据特有的估计问题，并确保结果能通过编辑部在最终录用前的重跑核验。"
 examples_zh:
   - "我的 IO 稿件用了国家二元面板，怎么处理二元观测不独立和条约选择问题？"
   - "International Organization 录用前会重跑分析，帮我检查结果部分和代码是否一致"
-examples_ar:
-  - "استخدم تحليل البيانات لمجلة IO لهذه المهمة"
-  - "ساعدني في تطبيق تحليل البيانات لمجلة IO على مشروعي الحالي"
 ---
 
 # Data Analysis (io-data-analysis)

@@ -1,6 +1,5 @@
 ---
 name: "ipsn-submission"
-name_ar: "تقديم إلى IPSN"
 description: >-
   Use when auditing an IPSN-lineage submission for HotCRP readiness, covering the IP-vs-SPOTS track choice, the ACM Primary Article Template and ≤12-page inclusive budget, the double-blind sweep for hardware/deployment papers, dataset/artifact links, and desk-reject triage — routed to the current successor (SenSys) call because IPSN no longer runs standalone.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ipsn
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use ipsn submission for this task
   - Help me apply ipsn submission to my current project
 name_zh: "IPSN 投稿检查"
-description_ar: "استخدم عند تدقيق تقديم من سلالة IPSN لجاهزية HotCRP، بما يغطي اختيار مسار IP مقابل SPOTS، وقالب ACM Primary Article Template وميزانية ≤12 صفحة شاملة، ومسح التعمية المزدوجة لأوراق العتاد/النشر، وروابط مجموعات البيانات/المخرجات، وفرز الرفض المكتبي — يُوجَّه إلى الدعوة الحالية للخليفة (SenSys) لأن IPSN لم تعد تعمل منفردة."
 description_zh: "核查 IPSN 投稿的 HotCRP 提交准备：决定投 IP 还是 SPOTS 赛道，按 ACM Primary Article Template 把全文压在含所有内容不超过 12 页，检查面向硬件与部署论文的双盲清理、数据集和产物链接，并排查直接拒稿风险；因 IPSN 已并入 SenSys，需对照最新征稿。"
 examples_zh:
   - "论文定稿了，帮我按 IPSN 投稿要求做上传前检查，顺便判断该投 IP 还是 SPOTS"
   - "帮我扫一遍 IPSN 匿名稿，看看有没有暴露测试床型号或作者信息的地方"
-examples_ar:
-  - "استخدم تقديم إلى IPSN لهذه المهمة"
-  - "ساعدني في تطبيق تقديم إلى IPSN على مشروعي الحالي"
 ---
 
 # IPSN Submission

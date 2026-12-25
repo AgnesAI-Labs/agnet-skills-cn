@@ -1,6 +1,5 @@
 ---
 name: "cc-scope-fit"
-name_ar: "ملاءمة نطاق Cancer Cell"
 description: >-
   Use when deciding whether a molecular / translational oncology study belongs in Cancer Cell (Cell Press) before investing in full submission. Diagnoses mechanism + translational-relevance fit; it does not design experiments or edit prose.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cc
   - scope
@@ -18,14 +16,10 @@ examples:
   - Use cc scope fit for this task
   - Help me apply cc scope fit to my current project
 name_zh: "《Cancer Cell》范围匹配"
-description_ar: "تُستخدم عند تقرير ما إذا كانت دراسة أورام جزيئية/ترجمية تنتمي إلى Cancer Cell (Cell Press) قبل الاستثمار في إرسال كامل. يشخّص ملاءمة الآلية + الصلة الترجمية؛ ولا يصمم التجارب أو يحرر النثر."
 description_zh: "在投入完整投稿前判断分子或转化肿瘤学研究是否适合 Cancer Cell，诊断机制深度与转化相关性的契合度，不负责设计实验或润色文稿。"
 examples_zh:
   - "我这个肿瘤机制研究投 Cancer Cell 够不够格，还是应该投更宽的期刊？"
   - "帮我评估这项研究的机制与转化价值是否符合 Cancer Cell 定位"
-examples_ar:
-  - "استخدم ملاءمة نطاق Cancer Cell لهذه المهمة"
-  - "ساعدني في تطبيق ملاءمة نطاق Cancer Cell على مشروعي الحالي"
 ---
 
 # Scope Fit (cc-scope-fit)

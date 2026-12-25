@@ -1,6 +1,5 @@
 ---
 name: "prl-supplementary"
-name_ar: "المواد التكميلية لـ PRL"
 description: >-
   Use when partitioning content between the Physical Review Letters body and its Supplemental Material, ensuring the Letter stands alone while derivations and extended data live in the SM. Organizes the SM; does not write the Letter body.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - prl
   - supplementary
@@ -17,14 +15,10 @@ examples:
   - Use prl supplementary for this task
   - Help me apply prl supplementary to my current project
 name_zh: "《Physical Review Letters》补充材料"
-description_ar: "يُستخدم عند تقسيم المحتوى بين متن Physical Review Letters والمواد التكميلية (SM) الخاصة به، مع ضمان استقلالية الرسالة وبقاء الاشتقاقات والبيانات الموسّعة في SM. ينظّم SM؛ ولا يكتب متن الرسالة."
 description_zh: "在 Physical Review Letters（PRL）正文与补充材料之间划分内容：Letter 必须能独立读懂，SM 只能支撑而不能承载核心主张，推导细节、扩展数据和方法说明可放进 SM。技能帮助组织补充材料并检查「不看 SM 也能理解结果」这一硬性要求，不撰写正文。"
 examples_zh:
   - "我的 PRL 稿子篇幅超了，帮我把推导和扩展数据整理成规范的补充材料"
   - "检查一下我这份物理评论快报稿件，正文有没有哪个关键结论必须看 SM 才能懂"
-examples_ar:
-  - "استخدم المواد التكميلية لـ PRL لهذه المهمة"
-  - "ساعدني في تطبيق المواد التكميلية لـ PRL على مشروعي الحالي"
 ---
 
 # PRL Supplemental Material (prl-supplementary)

@@ -1,6 +1,5 @@
 ---
 name: "hrm-theory-development"
-name_ar: "تطوير نظرية HRM"
 description: >-
   Use when the theoretical argument and hypotheses are the bottleneck for a Human Resource Management (Wiley "HRM") manuscript — building an HRM/OB mechanism (AMO, HR-system strength, signaling, social exchange) and deriving testable predictions a priori. Builds the theory; it does not run the analysis (hrm-data-analysis).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - hrm
   - theory
@@ -18,14 +16,10 @@ examples:
   - Use hrm theory development for this task
   - Help me apply hrm theory development to my current project
 name_zh: "《Human Resource Management》理论构建"
-description_ar: "استخدمه عندما تكون الحجة النظرية والفرضيات عنق الزجاجة لمخطوطة في Human Resource Management (Wiley «HRM») — بناء آلية HRM/OB (AMO وقوة نظام HR والإشارات والتبادل الاجتماعي) واشتقاق تنبؤات قابلة للاختبار مسبقًا. يبني النظرية؛ ولا يشغّل التحليل (hrm-data-analysis)."
 description_zh: "为 Human Resource Management 稿件构建 HRM/组织行为学理论机制——如 AMO、HR 系统强度、信号理论、社会交换——并据此推导可检验的先验假设，避免只给预测不给机制或按结果倒推假设；不做实证分析。"
 examples_zh:
   - "我的 HRM 稿子假设只写了 HPWS 与绩效正相关，帮我补上机制论证和理论推导"
   - "这篇 Human Resource Management 论文的调节假设没有理论依据，帮我用 HR 系统强度重构理论模型"
-examples_ar:
-  - "استخدم تطوير نظرية HRM لهذه المهمة"
-  - "ساعدني في تطبيق تطوير نظرية HRM على مشروعي الحالي"
 ---
 
 # Theory Development (hrm-theory-development)

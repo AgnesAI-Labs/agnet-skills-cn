@@ -1,6 +1,5 @@
 ---
 name: "car-writing-style"
-name_ar: "أسلوب الكتابة في CAR"
 description: >-
   Use when polishing the prose of a Contemporary Accounting Research (CAR) manuscript — a front-loaded research question, disciplined accounting terminology, the ≤300-word abstract that states question/predictions/method/findings/implications, and CAR Style Guide conventions (footnotes not endnotes, author-date references on a new page). Polishes prose; it does not run the submission preflight (car-submission).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - car
   - style
@@ -17,14 +15,10 @@ examples:
   - Use car writing style for this task
   - Help me apply car writing style to my current project
 name_zh: "《Contemporary Accounting Research》写作规范"
-description_ar: "تُستخدم عند صقل نثر مخطوطة Contemporary Accounting Research (CAR) — سؤال بحثي مقدم في البداية، ومصطلحات محاسبية منضبطة، وملخص ≤300 كلمة يذكر السؤال/التوقعات/المنهج/النتائج/الآثار، واتفاقيات CAR Style Guide (حواشٍ سفلية لا نهايات، مراجع author-date في صفحة جديدة). يصقل النثر؛ ولا ينفذ فحص الإرسال (car-submission)."
 description_zh: "润色 Contemporary Accounting Research 稿件的行文，要求研究问题前置、会计术语规范、300 词以内摘要依次写明问题/预测/方法/发现/启示，并遵循 CAR 风格指南的脚注与作者-年份引用规范。"
 examples_zh:
   - "我的 CAR 摘要超过 300 词又缺要素，帮我重写"
   - "帮我润色 CAR 引言，把研究问题和发现提到最前面"
-examples_ar:
-  - "استخدم أسلوب الكتابة في CAR لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب الكتابة في CAR على مشروعي الحالي"
 ---
 
 # Writing Style (car-writing-style)

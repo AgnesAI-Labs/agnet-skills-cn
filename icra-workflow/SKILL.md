@@ -1,6 +1,5 @@
 ---
 name: "icra-workflow"
-name_ar: "سير عمل ICRA"
 description: >-
   Use when planning an ICRA submission calendar end to end — the September paper deadline, the two video-attachment windows, winter review silence, late-January notification, March camera-ready, and the May/June conference — or when interleaving a fallback RA-L or IROS plan around the single annual ICRA shot.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - icra
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use icra workflow for this task
   - Help me apply icra workflow to my current project
 name_zh: "ICRA 项目流程"
-description_ar: "استخدمه عند تخطيط تقويم تقديم ICRA من البداية إلى النهاية — موعد الورقة في سبتمبر، ونافذتا مرفق الفيديو، وصمت المراجعة الشتوي، وإشعار أواخر يناير، والنسخة النهائية في مارس، ومؤتمر مايو/يونيو — أو عند تشبيك خطة احتياطية لـ RA-L أو IROS حول الفرصة السنوية الواحدة لـ ICRA."
 description_zh: "端到端规划 ICRA 投稿日历：九月论文截止、两个视频附件窗口、冬季评审无消息、一月底通知、三月最终版和五六月会议，并在一年的唯一机会周围穿插 RA-L 或 IROS 备选计划。"
 examples_zh:
   - "帮我按 ICRA 九月截稿、一月底通知、五六月会议的节点排一份项目计划"
   - "如果 ICRA 赶不上，RA-L 或 IROS 的备选时间线该怎么安排"
-examples_ar:
-  - "استخدم سير عمل ICRA لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل ICRA على مشروعي الحالي"
 ---
 
 # ICRA Workflow

@@ -1,6 +1,5 @@
 ---
 name: "sf-research-design"
-name_ar: "تصميم البحث لمجلة Social Forces"
 description: >-
   Use when defending the research design of a Social Forces (SF) manuscript — causal identification for quantitative work, formal demographic design, case selection and process tracing for comparative-historical and ethnographic work, network and computational designs. SF's reputation rests on methodological rigor. Strengthens the design; it does not write code.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - sf
   - research
@@ -18,14 +16,10 @@ examples:
   - Use sf research design for this task
   - Help me apply sf research design to my current project
 name_zh: "《Social Forces》研究设计"
-description_ar: "يُستخدم عند الدفاع عن تصميم البحث في مخطوطة Social Forces (SF) — التعرّف السببي للعمل الكمي، والتصميم الديموغرافي الرسمي، واختيار الحالات وتتبّع العمليات للعمل المقارن التاريخي والإثنوغرافي، وتصاميم الشبكات والحوسبة. تعتمد سمعة SF على الصرامة المنهجية. يقوّي التصميم ولا يكتب الأكواد."
 description_zh: "为《Social Forces》稿件的研究设计提供论证支持，涵盖量化因果识别、形式人口学设计、比较历史与民族志的案例选择和过程追踪，以及网络与计算设计。"
 examples_zh:
   - "审稿人质疑我的因果识别，按 Social Forces 的标准该怎么强化研究设计？"
   - "帮我检查这篇比较历史分析的案例选择和过程追踪设计是否够抗审"
-examples_ar:
-  - "استخدم تصميم البحث لمجلة Social Forces لهذه المهمة"
-  - "ساعدني في تطبيق تصميم البحث لمجلة Social Forces على مشروعي الحالي"
 ---
 
 # Research Design (sf-research-design)

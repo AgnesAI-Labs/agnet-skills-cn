@@ -1,6 +1,5 @@
 ---
 name: "mobicom-artifact-evaluation"
-name_ar: "تقييم قطع MobiCom"
 description: >-
   Use when packaging a MobiCom artifact for the evaluation committee — choosing among the three ACM badges as a calibration of what you can prove, building a hardware-optional reproduction path for evaluators without radios, writing the smoke run that establishes functionality, and making code, data, and traces available.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - mobicom
   - artifact
@@ -18,14 +16,10 @@ examples:
   - Use mobicom artifact evaluation for this task
   - Help me apply mobicom artifact evaluation to my current project
 name_zh: "MobiCom 产物评估"
-description_ar: "استخدمه عند تجميع قطعة أثرية لـ MobiCom للجنة التقييم — الاختيار بين شارات ACM الثلاث كمعايرة لما يمكنك إثباته، وبناء مسار تكرار اختياري العتاد للمقيّمين بلا أجهزة راديو، وكتابة تشغيل دخاني يثبت الوظائف، وإتاحة الكود والبيانات والآثار."
 description_zh: "打包 MobiCom 制品交给产物评估委员会：在三枚 ACM 徽章之间按能证明的程度做取舍，为没有 radios 的评审设计硬件可选的复现路径，写出证明功能可用的 smoke run，并公开代码、数据与 trace。"
 examples_zh:
   - "MobiCom 录用了，帮我根据没有无线测试床的评审条件准备 artifact 和 smoke run"
   - "三枚 ACM 徽章里我们能冲 Results Reproduced 吗？帮我评估需要准备什么"
-examples_ar:
-  - "استخدم تقييم قطع MobiCom لهذه المهمة"
-  - "ساعدني في تطبيق تقييم قطع MobiCom على مشروعي الحالي"
 ---
 
 # MobiCom Artifact Evaluation

@@ -1,23 +1,17 @@
 ---
 name: react-testing
-name_ar: "اختبار مكونات React"
 name_zh: "React 测试实践"
-description_ar: "اختبار مكونات React باستخدام React Testing Library وVitest/Jest، وMSW لمحاكاة الشبكة، وتأكيدات إمكانية الوصول باستخدام axe، والحد الفاصل بين اختبارات المكونات وتشغيلات Playwright/Cypress من الطرف إلى الطرف. استخدمها عند كتابة أو إصلاح اختبارات مكونات React أو hooks أو الصفحات."
 description: React component testing with React Testing Library, Vitest/Jest, MSW for network mocking, accessibility assertions with axe, and the decision boundary between component tests and Playwright/Cypress end-to-end runs. Use when writing or fixing tests for React components, hooks, or pages.
 description_zh: "React 组件测试：React Testing Library、Vitest/Jest、MSW 网络模拟、axe 无障碍断言，以及组件测试与 Playwright/Cypress 端到端的边界划分。写或修 React 测试时使用。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 examples:
   - "Test this hook with RTL and MSW"
   - "Add axe assertions to the component test"
 examples_zh:
   - "用 RTL 加 MSW 测一下这个 hook"
   - "给组件测试补无障碍断言"
-examples_ar:
-  - "اختبر هذا الـ hook باستخدام RTL وMSW"
-  - "أضف تأكيدات axe إلى اختبار المكون"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

@@ -1,6 +1,5 @@
 ---
 name: "ecta-workflow"
-name_ar: "سير عمل Econometrica"
 description: >-
   Use when deciding which ecta-* sub-skill to invoke next, or when sequencing manuscript work from topic selection through rebuttal for an Econometrica manuscript. Routes — does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ecta
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use ecta workflow for this task
   - Help me apply ecta workflow to my current project
 name_zh: "《Econometrica》项目流程"
-description_ar: "استخدمها عند تقرير أي مهارة فرعية ecta-* تستدعيها تاليًا، أو عند تسلسل عمل المخطوطة من اختيار الموضوع إلى الرد لمخطوطة Econometrica. توجّه — ولا تحلّ محل — المهارات المتخصصة."
 description_zh: "Econometrica 投稿各阶段的总路由：根据当前所处阶段指引调用哪个 ecta-* 子技能，从选题、识别、理论到复现包与回复的完整稿件流程。"
 examples_zh:
   - "我刚有想法准备投 Econometrica，按流程现在该用哪个子技能？"
   - "我的 Econometrica 稿件定理和模拟都完成了，下一步该检查投稿还是准备复现包？"
-examples_ar:
-  - "استخدم سير عمل Econometrica لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل Econometrica على مشروعي الحالي"
 ---
 
 # Econometrica Workflow (ecta-workflow)

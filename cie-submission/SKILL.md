@@ -1,6 +1,5 @@
 ---
 name: "cie-submission"
-name_ar: "إرسال CIE"
 description: >-
   Use for the pre-submission preflight to 《中国工业经济》 (China Industrial Economics) — checking length (~2.5万字/18+ pages), 450–500-char abstract + 3–5 keywords, the five abstract components, three-level headings, footnote (页下注) + 实引 reference conventions, the data/code-on-acceptance requirement, double-blind anonymity, and the online system. Verify every rule against the journal's current 投稿（修改）指南.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cie
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use cie submission for this task
   - Help me apply cie submission to my current project
 name_zh: "《中国工业经济》投稿检查"
-description_ar: "تُستخدم للفحص قبل الإرسال إلى 《中国工业经济》(China Industrial Economics) — فحص الطول (~2.5万字/18+ صفحة)، وملخص 450–500 حرفًا + 3–5 كلمات مفتاحية، ومكوّنات الملخص الخمسة، وعناوين ثلاثية المستويات، وأعراف الحواشي (页下注) + الاستشهادات 实引، ومتطلب البيانات/الكود عند القبول، والتعمية المزدوجة، والنظام الإلكتروني. تحقق من كل قاعدة مقابل 投稿（修改）指南 الحالية للمجلة."
 description_zh: "《中国工业经济》投稿前核对清单，检查约 2.5 万字 18 页以上的篇幅、450–500 字摘要与 3–5 个关键词、三级标题、页下注和实引参考文献、双向匿名及初审后提交原始数据与代码等要求。"
 examples_zh:
   - "准备投中国工业经济，帮我按官网投稿指南逐项核对篇幅、摘要和参考文献格式"
   - "帮我做投稿前 preflight：检查摘要字数、页下注、实引和匿名是否合规"
-examples_ar:
-  - "استخدم إرسال CIE لهذه المهمة"
-  - "ساعدني في تطبيق إرسال CIE على مشروعي الحالي"
 ---
 
 # 投稿前 preflight（cie-submission）

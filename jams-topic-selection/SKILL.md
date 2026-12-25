@@ -1,6 +1,5 @@
 ---
 name: "jams-topic-selection"
-name_ar: "اختيار الموضوع لـ JAMS"
 description: >-
   Use when choosing or sharpening the research question for a Journal of the Academy of Marketing Science (JAMS) manuscript — confirming it is a broad, managerially consequential marketing-science question and routing it away from sibling marketing journals. Frames the question; it does not build the theory (jams-theory-development) or run the analysis.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jams
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use jams topic selection for this task
   - Help me apply jams topic selection to my current project
 name_zh: "《Journal of the Academy of Marketing Science》选题定位"
-description_ar: "يُستخدم عند اختيار أو صقل سؤال البحث لمخطوطة Journal of the Academy of Marketing Science (JAMS) — التأكد من أنه سؤال واسع في علم التسويق وذو أهمية إدارية، وتوجيهه بعيدًا عن مجلات التسويق الشقيقة. يؤطر السؤال؛ ولا يبني النظرية (jams-theory-development) ولا يجري التحليل."
 description_zh: "打磨《Journal of the Academy of Marketing Science》（JAMS）研究问题，确认它是宽泛且有管理意义的营销科学问题，并判断它为何属于 JAMS 而不是 JM、JMR、Marketing Science 或 JCR。"
 examples_zh:
   - "我这个营销题目是投 JAMS 还是 JMR，帮我按期刊定位判断"
   - "帮我从一个营销数据集中提炼出够 JAMS 分量、能改变管理决策的研究问题"
-examples_ar:
-  - "استخدم اختيار الموضوع لـ JAMS لهذه المهمة"
-  - "ساعدني في تطبيق اختيار الموضوع لـ JAMS على مشروعي الحالي"
 ---
 
 # Topic Selection (jams-topic-selection)

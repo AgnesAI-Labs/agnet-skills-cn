@@ -1,6 +1,5 @@
 ---
 name: "mathfin-replication-and-data-policy"
-name_ar: "سياسة البيانات والتكرار للتمويل الرياضي"
 description: >-
   Use when preparing Wiley data availability statements and reproducibility notes for a Mathematical Finance manuscript — covers the no-data case typical of this theory venue, archives for illustrative numerical code, per-exhibit provenance, and what a proofs journal does and does not require of authors.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - mathfin
   - replication
@@ -19,14 +17,10 @@ examples:
   - Use mathfin replication and data policy for this task
   - Help me apply mathfin replication and data policy to my current project
 name_zh: "《Mathematical Finance》复现与数据政策"
-description_ar: "استخدمه عند إعداد بيانات توفر البيانات وملاحظات قابلية التكرار في Wiley لمخطوطة Mathematical Finance — يغطي حالة عدم وجود بيانات المعتادة في هذه المنصة النظرية، وأرشيفات الكود العددي التوضيحي، ومصدر كل جدول/شكل، وما تتطلبه مجلة البراهين من المؤلفين وما لا تتطلبه."
 description_zh: "为 Mathematical Finance 稿件准备 Wiley 数据可用性声明与可复现说明，涵盖该理论刊常见的无数据情形、示例数值代码的存档、逐图表来源，以及证明型期刊对作者的义务边界。"
 examples_zh:
   - "我的数理金融论文没有实证数据，数据可用性声明该怎么写"
   - "帮我为附带的数值模拟代码整理存档和来源说明"
-examples_ar:
-  - "استخدم سياسة البيانات والتكرار للتمويل الرياضي لهذه المهمة"
-  - "ساعدني في تطبيق سياسة البيانات والتكرار للتمويل الرياضي على مشروعي الحالي"
 ---
 
 # Replication & Data Policy (mathfin-replication-and-data-policy)

@@ -1,6 +1,5 @@
 ---
 name: azure-cosmos-db
-name_ar: "Azure Cosmos DB"
 description: >-
   Azure Cosmos DB is Microsoft's globally distributed NoSQL database service.
   Use when someone asks to "set up Cosmos DB", "create a container with a
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - azure
   - cosmos-db
@@ -25,15 +23,11 @@ examples:
   - Use azure cosmos db for this task
   - Help me apply azure cosmos db to my current project
 name_zh: "Azure Cosmos DB 数据库"
-description_ar: "Azure Cosmos DB خدمة قواعد بيانات NoSQL موزعة عالميًا من Microsoft. يُستخدم عندما يطلب شخص «إعداد Cosmos DB» أو «إنشاء حاوية بمفتاح تقسيم» أو «الاستعلام عن Cosmos DB بـ Python SDK» أو «اختيار مستوى الاتساق» أو «إضافة منطقة» أو «معالجة خلاصة التغيير» أو «تقليل تكلفة RU». يغطي API لـ NoSQL: إعداد az CLI ووصول Entra ID وعمليات CRUD واستعلامات SQL وخلاصة التغيير والإنتاجية."
 description_zh: >-
   使用 Azure Cosmos DB 分布式 NoSQL 数据库，涵盖 NoSQL API 的账户与容器创建、分区键设计、SQL 查询、一致性级别、更改源和吞吐量管理。
 examples_zh:
   - "帮我用 Python SDK 给商店创建一个按分区键查询的订单容器"
   - "Cosmos DB 的 RU 消耗太高，帮我看看怎么优化查询和吞吐量"
-examples_ar:
-  - "استخدم Azure Cosmos DB لهذه المهمة"
-  - "ساعدني في تطبيق Azure Cosmos DB على مشروعي الحالي"
 ---
 
 # Azure Cosmos DB

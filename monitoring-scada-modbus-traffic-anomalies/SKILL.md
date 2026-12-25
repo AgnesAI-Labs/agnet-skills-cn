@@ -1,6 +1,5 @@
 ---
 name: "monitoring-scada-modbus-traffic-anomalies"
-name_ar: "مراقبة شذوذ حركة SCADA Modbus"
 description: >-
   'Monitors Modbus TCP traffic on SCADA and ICS networks to detect anomalous function code usage, unauthorized register writes, and suspicious communication patterns. The analyst uses deep packet inspection with pymodbus, Scapy, and Zeek to baseline normal PLC/RTU communication behavior, then applies statistical and rule-based anomaly detection to identify reconnaissance, parameter manipulation, and denial-of-service attacks targeting Modbus devices on port 502. Activates for requests involving Modbus traffic analysis, SCADA network monitoring, ICS anomaly detection, PLC security monitoring, or OT network threat detection. '
 author: "mukul975"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - scada
   - modbus
@@ -19,14 +17,10 @@ examples:
   - Use monitoring scada modbus traffic anomalies for this task
   - Help me apply monitoring scada modbus traffic anomalies to my current project
 name_zh: "SCADA Modbus 流量异常监测"
-description_ar: "يراقب حركة Modbus TCP في شبكات SCADA وICS لكشف الاستخدام الشاذ لأكواد الدوال وكتابات السجلات غير المصرّح بها وأنماط التواصل المشبوهة. يستخدم المحلل فحص الحزم العميق عبر pymodbus وScapy وZeek لبناء خط أساس لسلوك التواصل الطبيعي لـ PLC/RTU، ثم يطبّق كشف شذوذ إحصائيًا وقائمًا على القواعد لتحديد الاستطلاع والتلاعب بالمعاملات وهجمات حجب الخدمة المستهدفة لأجهزة Modbus على المنفذ 502. يُفعَّل للطلبات المتعلقة بتحليل حركة Modbus أو مراقبة شبكات SCADA أو كشف شذوذ ICS أو مراقبة أمان PLC أو كشف تهديدات شبكات OT."
 description_zh: "用 pymodbus、Scapy 和 Zeek 对 SCADA/ICS 网络中的 Modbus TCP（502 端口）流量做深度包检测，建立 PLC/RTU 正常通信基线，检测异常功能码、未授权寄存器写入和侦察行为，识别针对工控设备的攻击。"
 examples_zh:
   - "分析这段 Modbus TCP 抓包，找出异常的寄存器写入和功能码 43 的设备枚举"
   - "用 Zeek 和 pymodbus 给 SCADA 网络建立正常通信基线并配置异常告警"
-examples_ar:
-  - "استخدم مراقبة شذوذ حركة SCADA Modbus لهذه المهمة"
-  - "ساعدني في تطبيق مراقبة شذوذ حركة SCADA Modbus على مشروعي الحالي"
 ---
 # Monitoring SCADA Modbus Traffic Anomalies
 

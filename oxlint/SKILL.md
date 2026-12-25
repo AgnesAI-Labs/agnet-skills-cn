@@ -1,6 +1,5 @@
 ---
 name: oxlint
-name_ar: "oxlint"
 description: >-
   Lint JavaScript/TypeScript at blazing speed with oxlint — a Rust-based linter
   50-100x faster than ESLint. Use when someone asks to "speed up linting",
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - linting
   - oxlint
@@ -24,15 +22,11 @@ examples:
   - Use oxlint for this task
   - Help me apply oxlint to my current project
 name_zh: "oxlint 代码检查"
-description_ar: "افحص JavaScript/TypeScript بسرعة فائقة باستخدام oxlint — مدقّق مبني على Rust أسرع 50-100 مرة من ESLint. استخدمه عندما يطلب المستخدم «تسريع الفحص» أو «oxlint» أو «مدقّق JavaScript سريع» أو «استبدال ESLint» أو «مدقّق Rust لـ JS» أو «فحص في CI أسرع». يغطي ضبط القواعد والترحيل من ESLint وإضافات الأطر وتكامل CI."
 description_zh: >-
   oxlint 是用 Rust 编写的 JavaScript/TypeScript 代码检查工具，比 ESLint 快 50 到 100 倍，无需 Node.js 运行，支持规则配置、ESLint 迁移和 CI 集成。
 examples_zh:
   - "我们 CI 里 ESLint 要跑 45 秒，帮我换成 oxlint 加速"
   - "给新项目配置 oxlint，并迁移现有的 ESLint 规则"
-examples_ar:
-  - "استخدم oxlint لهذه المهمة"
-  - "ساعدني في تطبيق oxlint على مشروعي الحالي"
 ---
 
 # oxlint

@@ -1,6 +1,5 @@
 ---
 name: "focs-author-response"
-name_ar: "ردود المؤلفين في FOCS"
 description: >-
   Use when managing author-side communication around a FOCS (IEEE Symposium on Foundations of Computer Science) submission, where no rebuttal round exists — discharging objections inside the paper before submission, handling rare chair-mediated queries, and converting a rejection into a disciplined autumn resubmission.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - focs
   - author
@@ -18,14 +16,10 @@ examples:
   - Use focs author response for this task
   - Help me apply focs author response to my current project
 name_zh: "FOCS 作者答复"
-description_ar: "استخدمه عند إدارة التواصل من جانب المؤلفين حول تقديم إلى FOCS (ندوة IEEE لأساسيات علوم الحاسوب)، حيث لا توجد جولة ردود — دحض الاعتراضات داخل الورقة قبل التقديم، والتعامل مع الاستفسارات النادرة التي يتوسط فيها الرئيس، وتحويل الرفض إلى إعادة تقديم منهجية في الخريف."
 description_zh: "应对 FOCS 没有审稿回复环节的投稿沟通：提交前在正文中预先消解质疑，处理少见的程序主席转达询问，并把被拒稿件有计划地改投秋季的下一轮理论会议。"
 examples_zh:
   - "FOCS 没有 rebuttal，我该怎么在提交前预先把审稿人质疑写进论文？"
   - "FOCS 被拒了，帮我规划改成秋季投稿的修改清单"
-examples_ar:
-  - "استخدم ردود المؤلفين في FOCS لهذه المهمة"
-  - "ساعدني في تطبيق ردود المؤلفين في FOCS على مشروعي الحالي"
 ---
 
 # FOCS Author Response

@@ -1,6 +1,5 @@
 ---
 name: hard-call
-name_ar: "القرارات الصعبة"
 description: >-
   Use for a decision where every option hurts (layoff vs down round, killing a
   loved product). Runs 10/10/10 and regret minimization.
@@ -10,7 +9,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - hard
   - call
@@ -18,15 +16,11 @@ examples:
   - Use hard call for this task
   - Help me apply hard call to my current project
 name_zh: "艰难决策框架"
-description_ar: "استخدمه لقرار يؤذي فيه كل خيار (تسريح مقابل جولة تمويل منخفضة، أو إيقاف منتج محبوب). يشغّل 10/10/10 وتقليل الندم."
 description_zh: >-
   面向每个选项都有代价的重大决策，如裁员、关停产品、转型或关闭业务，提供可逆性检验、10/10/10、后悔最小化、利益相关者影响映射和沟通计划等分析框架。
 examples_zh:
   - "团队要裁掉 20% 的人，帮我用艰难决策框架理清思路"
   - "是否关停一个用户喜欢但不赚钱的产品，帮我做决策分析"
-examples_ar:
-  - "استخدم القرارات الصعبة لهذه المهمة"
-  - "ساعدني في تطبيق القرارات الصعبة على مشروعي الحالي"
 ---
 
 # /executive-mentor:hard-call — Framework for Decisions With No Good Options

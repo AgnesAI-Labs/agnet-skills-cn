@@ -1,6 +1,5 @@
 ---
 name: ai-based-api
-name_ar: "API قائم على الذكاء الاصطناعي"
 description: >-
   Designs AI-powered API features, LLM tool/function definitions, MCP server
   tool schemas, natural language to API conversion, and agentic API workflows.
@@ -16,7 +15,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - ai
   - based
@@ -25,15 +23,11 @@ examples:
   - Use ai based api for this task
   - Help me apply ai based api to my current project
 name_zh: "AI 工具调用与 API 设计"
-description_ar: "يصمّم ميزات API مدعومة بالذكاء الاصطناعي، وتعريفات أدوات/دوال LLM، ومخططات أدوات خادم MCP، والتحويل من اللغة الطبيعية إلى API، وسير عمل API وكيلي. يُستخدم كلما سأل المستخدم عن «AI calling my API» أو «function calling schema» أو «tool definition for LLM» أو «MCP tools» أو «natural language API» أو «AI agent» أو «let Claude use my API» أو «OpenAI function calling» أو «Anthropic tool use» أو «API agent workflow» أو «convert user intent to API calls». يُفعّل عند: «tool schema» أو «function spec» أو «agentic API» أو «LLM plugin» أو «AI integration» أو «RAG with my API» أو «chatbot that calls my API»."
 description_zh: >-
   设计面向大语言模型的 API 能力，包括工具与函数定义、MCP 服务器工具 Schema、自然语言到 API 调用的映射以及智能体工作流，适用于让 Claude、OpenAI 等模型安全调用自有 API。
 examples_zh:
   - "为我们的订单查询接口写一份 Anthropic 工具调用 Schema，包含参数说明和枚举值"
   - "把客服意图转成 API 调用的映射表，再封装成一个可被 Claude 调用的 MCP 工具"
-examples_ar:
-  - "استخدم API قائم على الذكاء الاصطناعي لهذه المهمة"
-  - "ساعدني في تطبيق API قائم على الذكاء الاصطناعي على مشروعي الحالي"
 ---
 
 # AI-Augmented API Skill

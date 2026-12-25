@@ -1,6 +1,5 @@
 ---
 name: "pmla-submission"
-name_ar: "الإرسال إلى PMLA"
 description: >-
   Use when running the final pre-submission preflight for PMLA (Publications of the Modern Language Association) via the ScholarOne site — venue selection, MLA-membership eligibility, anonymous preparation, word range, MLA style, cover sheet, and AI-content disclosure. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - pmla
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use pmla submission for this task
   - Help me apply pmla submission to my current project
 name_zh: "《PMLA》投稿检查"
-description_ar: "استخدمه عند إجراء الفحص المسبق النهائي قبل الإرسال إلى PMLA (Publications of the Modern Language Association) عبر موقع ScholarOne — اختيار الجهة، وأهلية عضوية MLA، وإعداد المجهولية، ونطاق الكلمات، وأسلوب MLA، وورقة الغلاف، والإفصاح عن محتوى AI. فحوص نهائية؛ ولا يصوغ المحتوى."
 description_zh: "在 PMLA 的 ScholarOne 站点投稿前做最终预检：栏目选择、MLA 会员资格、匿名准备、字数区间、MLA 格式、封面页与 AI 内容披露，避免自曝身份和资格不符。"
 examples_zh:
   - "明天要在 ScholarOne 提交 PMLA，帮我做投稿前的最后检查"
   - "帮我核对 PMLA 稿件是否完全匿名、字数合规并准备好封面页和 AI 使用声明"
-examples_ar:
-  - "استخدم الإرسال إلى PMLA لهذه المهمة"
-  - "ساعدني في تطبيق الإرسال إلى PMLA على مشروعي الحالي"
 ---
 
 # Submission Preflight (pmla-submission)

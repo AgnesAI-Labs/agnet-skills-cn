@@ -1,6 +1,5 @@
 ---
 name: "soda-submission"
-name_ar: "تقديم ورقة إلى SODA"
 description: >-
   Use when preparing or auditing a SODA (ACM-SIAM Symposium on Discrete Algorithms) submission — the no-page-limit full-version norm, the title-page abstract, 11-point single-column letter format, lightweight double-blind rules, HotCRP entry, and the July AoE deadline with its summary-rejection triggers.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - soda
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use soda submission for this task
   - Help me apply soda submission to my current project
 name_zh: "SODA 投稿检查"
-description_ar: "استخدمه عند تجهيز أو تدقيق تقديم إلى SODA (ACM-SIAM Symposium on Discrete Algorithms) — معيار النسخة الكاملة بلا حدّ للصفحات، وملخص صفحة العنوان، وصيغة 11 نقطة بعمود واحد وحجم letter، وقواعد الإخفاء المزدوج الخفيفة، وإدخال HotCRP، وموعد يوليو بتوقيت AoE مع محفّزات الرفض الملخّص."
 description_zh: "准备或审计 SODA 投稿：核对无页数限制的完整版惯例、标题页摘要、11 号字单栏 letter 格式、轻量双盲规则、HotCRP 录入以及七月 AoE 截止和其摘要拒稿触发条件。"
 examples_zh:
   - "SODA 投稿前帮我检查 letter 格式、双盲和 HotCRP 信息"
   - "帮我按 SODA 的摘要和完整版要求做一次投稿预检"
-examples_ar:
-  - "استخدم تقديم ورقة إلى SODA لهذه المهمة"
-  - "ساعدني في تطبيق تقديم ورقة إلى SODA على مشروعي الحالي"
 ---
 
 # SODA Submission

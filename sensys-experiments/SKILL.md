@@ -1,6 +1,5 @@
 ---
 name: "sensys-experiments"
-name_ar: "تجارب SenSys"
 description: >-
   Use when designing or auditing a SenSys evaluation — energy and low-power measurement with a named instrument, real-testbed and deployment realism, honest sensor ground truth, on-device latency and memory, and same-hardware baselines, so the evidence meets SenSys's built-and-measured bar rather than a simulation or offline-benchmark one.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - sensys
   - experiments
@@ -17,14 +15,10 @@ examples:
   - Use sensys experiments for this task
   - Help me apply sensys experiments to my current project
 name_zh: "SenSys 实验设计"
-description_ar: "يُستخدم عند تصميم أو تدقيق تقييم SenSys — قياس الطاقة والطاقة المنخفضة بأداة مسماة، وواقعية بيئة الاختبار الحقيقية والنشر، وصحة الحقيقة الأرضية للمستشعرات، وزمن الاستجابة والذاكرة على الجهاز، وخطوط الأساس على نفس العتاد، بحيث تفي الأدلة بعيار «البناء والقياس» لدى SenSys وليس عيار المحاكاة أو المعيار غير المتصل."
 description_zh: "设计或审查 SenSys 论文的实验评估，覆盖有具名仪器支撑的能耗与低功耗测量、真实测试床与部署、诚实的传感真值、端侧延迟内存及同硬件基线，让证据达到实际构建与实测标准。"
 examples_zh:
   - "审稿人说我的 SenSys 能耗实验没写仪器，帮我审查整体评估设计"
   - "按 SenSys 的要求补真实测试床部署和同硬件基线"
-examples_ar:
-  - "استخدم تجارب SenSys لهذه المهمة"
-  - "ساعدني في تطبيق تجارب SenSys على مشروعي الحالي"
 ---
 
 # SenSys Experiments

@@ -1,6 +1,5 @@
 ---
 name: tensorrt-llm
-name_ar: "TensorRT-LLM"
 description: >-
   Optimizes LLM inference with NVIDIA TensorRT for maximum throughput and lowest
   latency. Use for production deployment on NVIDIA GPUs (A100/H100), when you
@@ -12,7 +11,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - inference serving
   - tensorrt-llm
@@ -24,15 +22,11 @@ examples:
   - Use tensorrt llm for this task
   - Help me apply tensorrt llm to my current project
 name_zh: "TensorRT-LLM 推理优化"
-description_ar: "يحسّن استدلال LLM باستخدام NVIDIA TensorRT لأقصى إنتاجية وأدنى زمن استجابة. استخدمه للنشر الإنتاجي على GPU من NVIDIA (A100/H100)، أو عندما تحتاج إلى استدلال أسرع 10-100× من PyTorch، أو لخدمة النماذج بالتكميم (FP8/INT4)، والتجميع أثناء التنفيذ، والتوسع عبر عدة GPU."
 description_zh: >-
   使用 NVIDIA TensorRT 优化大语言模型推理，在 A100、H100 等 GPU 上获得最高吞吐和最低延迟，支持 FP8、INT4、FP4 量化、连续批处理和跨多 GPU 扩展部署。
 examples_zh:
   - "帮我把这个 Llama 模型用 TensorRT-LLM 做 FP8 量化，在 H100 上部署服务"
   - "我需要高吞吐的 LLM 推理服务，用 TensorRT-LLM 配置多卡并行"
-examples_ar:
-  - "استخدم TensorRT-LLM لهذه المهمة"
-  - "ساعدني في تطبيق TensorRT-LLM على مشروعي الحالي"
 ---
 
 # TensorRT-LLM

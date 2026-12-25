@@ -1,6 +1,5 @@
 ---
 name: agent-eval-harness
-name_ar: "أداة تقييم الوكلاء"
 description: >-
   Use to test whether an AI agent, prompt, or skill actually works before or
   after it ships — build a small eval set, score runs, and catch regressions
@@ -13,7 +12,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - agent
   - eval
@@ -22,15 +20,11 @@ examples:
   - Use agent eval harness for this task
   - Help me apply agent eval harness to my current project
 name_zh: "智能体评测框架"
-description_ar: "يُستخدم لاختبار ما إذا كان وكيل ذكاء اصطناعي أو مطالبة أو مهارة تعمل فعلًا قبل إصدارها أو بعده — بناء مجموعة تقييم صغيرة، وتنقيط التشغيلات، والتقاط الانحدارات عند تغيّر المطالبة أو النموذج. يُفعّل عندما يسأل المستخدم إن كانت المطالبة جيدة، أو يريد مقارنة نماذج أو إصدارات، أو يرى مخرجات وكيل غير متسقة، أو على وشك تقديم وكيل للعملاء."
 description_zh: >-
   在智能体、提示词或技能上线前后验证其是否真的有效，构建小型评测集、给每次运行打分并在提示词或模型变化时发现回归。适用于比较模型版本、排查输出不稳定或上线前验收。
 examples_zh:
   - "帮我给这个客服提示词建一个 20 条用例的评测集，换模型时能发现效果退化"
   - "这两版提示词的输出不稳定，帮我设计评测规则并对比得分"
-examples_ar:
-  - "استخدم أداة تقييم الوكلاء لهذه المهمة"
-  - "ساعدني في تطبيق أداة تقييم الوكلاء على مشروعي الحالي"
 ---
 
 # Agent Eval Harness

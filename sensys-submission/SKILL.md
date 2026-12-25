@@ -1,6 +1,5 @@
 ---
 name: "sensys-submission"
-name_ar: "تقديم SenSys"
 description: >-
   Use when running the final pre-upload audit of a SenSys submission — confirming the right per-edition HotCRP site and which of the two deadlines is open, the AoE cutoff in local time, the 12/6-page double-column cap, the double-blind sweep including hardware and deployment leaks, and the resubmission-with-revision contract at the second deadline.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - sensys
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use sensys submission for this task
   - Help me apply sensys submission to my current project
 name_zh: "SenSys 投稿检查"
-description_ar: "يُستخدم عند إجراء التدقيق النهائي قبل الرفع لتقديم SenSys — تأكيد موقع HotCRP الصحيح للطبعة المحددة وأي الموعدين مفتوح، وموعد AoE بالتوقيت المحلي، وحد الصفحات 12/6 مزدوج الأعمدة، ومسح المراجعة العمياء المزدوجة بما فيه تسريبات العتاد والنشر، وعقد إعادة التقديم مع مراجعة في الموعد الثاني."
 description_zh: "对 SenSys 投稿做上传前最终审核，确认当届 HotCRP 站点与开放截稿轮次、AoE 截止时间、12/6页双栏上限，并完成包含硬件与部署信息在内的双盲排查及第二截稿重投约定核对。"
 examples_zh:
   - "上传前帮我检查 SenSys 投稿的页数、双盲和 HotCRP 站点"
   - "核对 SenSys 的 AoE 截止时间和12/6页双栏限制"
-examples_ar:
-  - "استخدم تقديم SenSys لهذه المهمة"
-  - "ساعدني في تطبيق تقديم SenSys على مشروعي الحالي"
 ---
 
 # SenSys Submission

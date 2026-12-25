@@ -1,6 +1,5 @@
 ---
 name: code-to-prd
-name_ar: "من الكود إلى PRD"
 description: >-
   Use when asked to write a PRD or product spec from an existing codebase
   (reverse-engineer requirements, document pages, fields, routes and endpoints).
@@ -12,7 +11,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - code
   - to
@@ -21,15 +19,11 @@ examples:
   - Use code to prd for this task
   - Help me apply code to prd to my current project
 name_zh: "代码反向生成 PRD"
-description_ar: "استخدمه عند طلب كتابة PRD أو مواصفات منتج من قاعدة كود قائمة (هندسة عكسية للمتطلبات، وتوثيق الصفحات والحقول والمسارات ونقاط النهاية). يرسم خريطة الكود باستخدام codebase_analyzer.py ويبني هيكل PRD باستخدام prd_scaffolder.py."
 description_zh: >-
   从现有代码库逆向分析路由、页面、字段、模型和接口，生成业务可读、工程可还原的完整产品需求文档，支持 React、Vue、Django、Next.js 等前后端技术栈。
 examples_zh:
   - "根据这个 React 项目的代码逆向写一份完整 PRD，覆盖所有页面和接口"
   - "把这个 Django 后端分析成产品规格文档，列出模型和 API 端点"
-examples_ar:
-  - "استخدم من الكود إلى PRD لهذه المهمة"
-  - "ساعدني في تطبيق من الكود إلى PRD على مشروعي الحالي"
 ---
 
 ## Name

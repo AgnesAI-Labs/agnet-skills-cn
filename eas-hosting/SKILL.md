@@ -1,23 +1,17 @@
 ---
 name: eas-hosting
-name_ar: "استضافة EAS"
 name_zh: "EAS Hosting 部署"
-description_ar: "انشر مواقع Expo ومسارات API في Expo Router على EAS Hosting — صدّر حزمة الويب، وانشر إلى الإنتاج أو عناوين URL لمعاينات PR، وأدر أسرار البيئة والنطاقات المخصصة، واعمل ضمن بيئة تشغيل Cloudflare Workers. يغطي أيضًا تأليف مسارات API (معالجات +api.ts، وطرق HTTP، ومعالجة الطلبات، وCORS). استخدمها عند نشر تطبيق Expo ويب أو مسارات API، أو إعداد EAS Hosting، أو تهيئة بيئات الاستضافة والنطاقات. ليست لعمليات البناء الأصلية أو إصدارات المتاجر — استخدم مهارة eas-app-stores لذلك."
 description: Deploy Expo websites and Expo Router API routes to EAS Hosting - export the web bundle, deploy to production or PR preview URLs, manage environment secrets and custom domains, and work within the Cloudflare Workers runtime. Also covers authoring API routes (+api.ts handlers, HTTP methods, request handling, CORS). Use when deploying an Expo web app or API routes, setting up EAS Hosting, or configuring hosting environments and domains. Not for native builds or store releases - use the eas-app-stores skill for those.
 description_zh: "把 Expo 网站与 Expo Router API 路由部署到 EAS Hosting：导出 web 包、部署到生产或 PR 预览 URL、管理环境密钥与自定义域名（Cloudflare Workers 运行时），并覆盖 API 路由的编写。部署 Expo web 应用时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Deploy this Expo site to EAS Hosting"
   - "Add a custom domain to the deployment"
 examples_zh:
   - "把这个 Expo 站点部署到 EAS Hosting"
   - "给部署绑一个自定义域名"
-examples_ar:
-  - "انشر موقع Expo هذا على EAS Hosting"
-  - "أضف نطاقًا مخصصًا إلى النشر"
 author: Expo
 version: 1.0.0
 tags:

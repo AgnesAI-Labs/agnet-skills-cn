@@ -1,6 +1,5 @@
 ---
 name: "er-workflow"
-name_ar: "سير عمل المجلة الاقتصادية"
 description: >-
   Use when deciding which er-* sub-skill to invoke next, or when sequencing manuscript work from topic selection through rebuttal for 《经济研究》 (Economic Research Journal). Routes — does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - er
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use er workflow for this task
   - Help me apply er workflow to my current project
 name_zh: "《经济研究》投稿流程"
-description_ar: "استخدمه عند تقرير أي مهارة فرعية er-* ينبغي استدعاؤها تاليًا، أو عند ترتيب عمل المخطوطة من اختيار الموضوع حتى الرد على المراجعين لمجلة Economic Research Journal. يوجّه المهارات المتخصصة — ولا يحل محلها."
 description_zh: "《经济研究》投稿的路由器：根据当前症状和阶段提示下一个该用哪个 er-* 子技能，串联选题、引言、文献综述、理论假设、数据样本、识别、机制、异质性、稳健性、图表、摘要、语言、回复与投稿；不替代专用技能。"
 examples_zh:
   - "《经济研究》的稿子改到一半，帮我判断下一步该做机制还是稳健性"
   - "我刚收到《经济研究》外审意见，工作流里该切到哪个技能？"
-examples_ar:
-  - "استخدم سير عمل المجلة الاقتصادية لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل المجلة الاقتصادية على مشروعي الحالي"
 ---
 
 # 经济研究工作流（er-workflow）

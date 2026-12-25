@@ -1,6 +1,5 @@
 ---
 name: training-llms-megatron
-name_ar: "Megatron-Core"
 description: >-
   Trains large language models (2B-462B parameters) using NVIDIA Megatron-Core
   with advanced parallelism strategies. Use when training models >1B parameters,
@@ -13,7 +12,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - megatron-core
   - large-scale training
@@ -25,15 +23,11 @@ examples:
   - Use training llms megatron for this task
   - Help me apply training llms megatron to my current project
 name_zh: "Megatron-Core 大模型训练"
-description_ar: "يدرّب نماذج لغوية كبيرة (2B-462B معلمة) باستخدام NVIDIA Megatron-Core باستراتيجيات توازٍ متقدمة. استخدمه عند تدريب نماذج بأكثر من 1B معلمة، أو الحاجة إلى أقصى كفاءة GPU (47% MFU على H100)، أو الحاجة إلى توازٍ للموتر/خط الأنابيب/التسلسل/السياق/الخبراء. إطار عمل جاهز للإنتاج يُستخدم لـ Nemotron وLLaMA وDeepSeek."
 description_zh: >-
   使用 NVIDIA Megatron-Core 训练 2B 到 462B 参数的大语言模型，配置张量并行、流水线并行、序列并行和专家并行等策略。
 examples_zh:
   - "用 Megatron-Core 配置 3D 并行来训练一个 70B 的 LLaMA 风格模型"
   - "给 Mixtral 这类 MoE 模型设置专家并行并优化 H100 吞吐"
-examples_ar:
-  - "استخدم Megatron-Core لهذه المهمة"
-  - "ساعدني في تطبيق Megatron-Core على مشروعي الحالي"
 ---
 
 # Megatron-Core - Large-Scale LLM Training

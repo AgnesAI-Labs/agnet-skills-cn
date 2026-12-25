@@ -1,6 +1,5 @@
 ---
 name: "rof-data-analysis"
-name_ar: "تحليل البيانات لـ RoF"
 description: >-
   Use when auditing Review of Finance empirical or theoretical analysis: sample construction, identification, asset-pricing tests, corporate-finance variables, robustness, code reproducibility, and evidence that can satisfy top-three-finance-journal standards.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - rof
   - data
@@ -18,14 +16,10 @@ examples:
   - Use rof data analysis for this task
   - Help me apply rof data analysis to my current project
 name_zh: "《Review of Finance》数据分析"
-description_ar: "استخدمه عند تدقيق التحليل التجريبي أو النظري في Review of Finance: تكوين العينة، والتحديد، واختبارات تسعير الأصول، ومتغيرات تمويل الشركات، والمتانة، وقابلية تكرار الشيفرة، والأدلة التي يمكن أن تفي بمعايير أفضل ثلاث دوريات تمويل."
 description_zh: "审计《Review of Finance》（RoF）的实证或理论分析：样本构建、变量定义、缩尾处理、识别检验、资产定价测试、公司金融变量、稳健性与代码复现，证明结果达到金融前三刊标准。"
 examples_zh:
   - "帮我审计这篇 RoF 实证论文的样本构建和稳健性"
   - "我的 RoF 理论模型推导结果怎么和均衡、比较静态对应起来？"
-examples_ar:
-  - "استخدم تحليل البيانات لـ RoF لهذه المهمة"
-  - "ساعدني في تطبيق تحليل البيانات لـ RoF على مشروعي الحالي"
 ---
 
 # Review of Finance Data Analysis

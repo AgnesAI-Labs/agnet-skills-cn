@@ -1,6 +1,5 @@
 ---
 name: "psychrev-review-process"
-name_ar: "عملية المراجعة في Psychological Review"
 description: >-
   Use when anticipating how a Psychological Review manuscript will be evaluated — open-by-default peer review (masked review on request), the kinds of decisions, article types (full article vs. Theoretical Note), and what reviewers at a theory journal actually probe. Explains the process; it does NOT write the response document (that is psychrev-rebuttal) or run the submission preflight (psychrev-submission).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - psychrev
   - review
@@ -18,14 +16,10 @@ examples:
   - Use psychrev review process for this task
   - Help me apply psychrev review process to my current project
 name_zh: "《Psychological Review》审稿流程"
-description_ar: "استخدمه عند توقع كيفية تقييم مخطوطة في Psychological Review — المراجعة النظرية المفتوحة افتراضيًا (ومراجعة مقنّعة عند الطلب)، وأنواع القرارات، وأنواع المقالات (المقالة الكاملة مقابل مذكرة نظرية)، وما يفحصه المراجعون فعليًا في مجلة نظرية. يشرح العملية؛ ولا يكتب وثيقة الرد (تلك مهمة psychrev-rebuttal) ولا يُجري فحص التقديم المسبق (psychrev-submission)."
 description_zh: "预期《Psychological Review》如何评审稿件：默认公开署名评审（作者可申请匿名），不同决定类型，全文与理论短文的区分，以及理论刊审稿人真正会追问什么。帮助理解流程与决策含义，不代写回复文档，也不做投稿预检。"
 examples_zh:
   - "投稿前帮我了解 Psychological Review 的评审方式，以及理论文章审稿人一般会挑什么毛病"
   - "我收到《心理学评论》的决定信，帮我解读这属于哪种决定、下一步怎么办"
-examples_ar:
-  - "استخدم عملية المراجعة في Psychological Review لهذه المهمة"
-  - "ساعدني في تطبيق عملية المراجعة في Psychological Review على مشروعي الحالي"
 ---
 
 # Understanding the Review Process (psychrev-review-process)

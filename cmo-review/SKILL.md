@@ -1,6 +1,5 @@
 ---
 name: cmo-review
-name_ar: "مراجعة CMO"
 description: >-
   Use for /c-level-agents:cmo-review, or to challenge positioning, ICP,
   messaging or channel mix before a launch.
@@ -10,7 +9,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - cmo
   - review
@@ -18,15 +16,11 @@ examples:
   - Use cmo review for this task
   - Help me apply cmo review to my current project
 name_zh: "CMO 营销方案评审"
-description_ar: "تُستخدم لـ /c-level-agents:cmo-review، أو لتحدي التموضع أو ICP أو الرسائل أو مزيج القنوات قبل الإطلاق."
 description_zh: >-
   以 CMO 视角在发布前挑战营销方案，围绕 ICP、JTBD、定位陈述、分发渠道、CAC 回收期和品牌壁垒六个问题压测定位与渠道组合。
 examples_zh:
   - "新品发布前帮我用 CMO 视角审一下定位和渠道组合"
   - "我们的 CAC 回收期越来越长，帮我复盘一下渠道预算分配"
-examples_ar:
-  - "استخدم مراجعة CMO لهذه المهمة"
-  - "ساعدني في تطبيق مراجعة CMO على مشروعي الحالي"
 ---
 
 # /c-level-agents:cmo-review — CMO Forcing Questions

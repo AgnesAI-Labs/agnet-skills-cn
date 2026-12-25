@@ -1,6 +1,5 @@
 ---
 name: "jwe-workflow"
-name_ar: "سير العمل في مجلة الاقتصاد العالمي"
 description: >-
   Use when deciding which jwe-* sub-skill to invoke next, or when sequencing manuscript work from open-economy positioning through rebuttal for 《世界经济》 (The Journal of World Economy). Routes — does not replace — the specialized skills, and cross-refers to economic-research / china-economic-quarterly / journal-of-financial-research / china-industrial-economics when the paper is really domestic.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jwe
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use jwe workflow for this task
   - Help me apply jwe workflow to my current project
 name_zh: "《世界经济》项目流程"
-description_ar: "استخدمها عند تحديد المهارة الفرعية jwe-* التي ينبغي استدعاؤها تاليًا، أو عند ترتيب عمل المخطوطة من تموضع الاقتصاد المفتوح حتى الرد على المحكّمين لمجلة الاقتصاد العالمي (《世界经济》). تقوم بالتوجيه ولا تحل محل المهارات المتخصصة، وتحيل إلى economic-research / china-economic-quarterly / journal-of-financial-research / china-industrial-economics عندما تكون الورقة محلية فعلًا."
 description_zh: "《世界经济》投稿全流程的路由器，根据当前阶段把稿件导向选刊定位、国际视角选题、文献综述、数据来源、传导渠道分析或审稿回复等专用技能，并提示何时改投国内导向期刊。"
 examples_zh:
   - "我的稿子准备投《世界经济》，不确定下一步该先补文献还是先做渠道检验"
   - "帮我判断这篇开放宏观论文该走《世界经济》哪一步流程，还是改投《金融研究》"
-examples_ar:
-  - "استخدم سير العمل في مجلة الاقتصاد العالمي لهذه المهمة"
-  - "ساعدني في تطبيق سير العمل في مجلة الاقتصاد العالمي على مشروعي الحالي"
 ---
 
 # 《世界经济》工作流（jwe-workflow）

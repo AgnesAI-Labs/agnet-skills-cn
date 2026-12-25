@@ -1,6 +1,5 @@
 ---
 name: dark-mode-converter
-name_ar: "محول الوضع الداكن"
 description: >-
   Convert a light-only site or app to a real dark mode -- semantic token
   mapping, elevation-based surfaces, recalibrated shadows and imagery -- not a
@@ -12,7 +11,6 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - dark
   - mode
@@ -21,15 +19,11 @@ examples:
   - Use dark mode converter for this task
   - Help me apply dark mode converter to my current project
 name_zh: "深色模式改造"
-description_ar: "حوّل موقعاً أو تطبيقاً فاتحاً فقط إلى وضع داكن حقيقي — تعيين رموز دلالية، وأسطح قائمة على الارتفاع، وظلال وصور معاد معايرتها — لا انعكاساً ساذجاً. يتعامل مع Tailwind ومتغيرات CSS وstyled-components، بالإضافة إلى المبدل والحفظ والتمهيد بلا وميض."
 description_zh: >-
   把只支持浅色的网站或应用改造成真正的深色模式，按语义令牌映射、基于层级的表面、重新校准阴影和图像，并处理切换开关、偏好持久化和首屏无闪烁，支持 Tailwind、CSS 变量和 styled-components。
 examples_zh:
   - "把我们这个只做了浅色的官网改成深色模式，用语义 token 管理颜色"
   - "给 Tailwind 项目加上深色模式切换按钮，刷新后保持选择且首屏不闪白"
-examples_ar:
-  - "استخدم محول الوضع الداكن لهذه المهمة"
-  - "ساعدني في تطبيق محول الوضع الداكن على مشروعي الحالي"
 ---
 
 # Dark Mode Converter

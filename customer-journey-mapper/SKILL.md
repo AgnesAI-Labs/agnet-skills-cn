@@ -1,6 +1,5 @@
 ---
 name: customer-journey-mapper
-name_ar: "مخطط رحلة العميل"
 description: >-
   Maps the full customer journey from first touch to advocacy. Generates a
   comprehensive customer-journey.md with all stages, touchpoints, emotions, pain
@@ -13,7 +12,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - customer
   - journey
@@ -22,15 +20,11 @@ examples:
   - Use customer journey mapper for this task
   - Help me apply customer journey mapper to my current project
 name_zh: "客户旅程地图绘制"
-description_ar: "يرسم رحلة العميل الكاملة من أول لمسة إلى المناصرة. يولّد customer-journey.md شاملاً بكل المراحل ونقاط التلامس والمشاعر ونقاط الألم والفرص ومخططات Mermaid والمقاييس. استخدمه عند رسم خريطة تجربة العميل، أو تصميم تدفقات التعريف، أو تحديد مخاطر التسرّب، أو تحسين قمع التحويل."
 description_zh: >-
   梳理从首次接触到成为忠实拥护者的完整客户旅程，生成包含各阶段、触点、情绪、痛点、机会、Mermaid 图和指标的 customer-journey.md，用于体验优化、入职流程设计和流失风险识别。
 examples_zh:
   - "帮我给这款 SaaS 产品画一份从认知到续费的完整客户旅程地图"
   - "梳理新用户注册引导流程的触点，找出可能流失的环节"
-examples_ar:
-  - "استخدم مخطط رحلة العميل لهذه المهمة"
-  - "ساعدني في تطبيق مخطط رحلة العميل على مشروعي الحالي"
 ---
 
 # Customer Journey Mapper

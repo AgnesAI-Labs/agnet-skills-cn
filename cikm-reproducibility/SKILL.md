@@ -1,6 +1,5 @@
 ---
 name: "cikm-reproducibility"
-name_ar: "قابلية إعادة إنتاج CIKM"
 description: >-
   Use when hardening the reproducibility of a CIKM paper — pinning the pipeline stages where IR, mining, and knowledge-management results silently diverge, documenting KGs and enterprise data that cannot be released, keeping the GenAI disclosure consistent with how code and data were produced, and preparing the post-acceptance release.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cikm
   - reproducibility
@@ -17,14 +15,10 @@ examples:
   - Use cikm reproducibility for this task
   - Help me apply cikm reproducibility to my current project
 name_zh: "CIKM 可复现性"
-description_ar: "تُستخدم عند تقوية قابلية إعادة إنتاج ورقة CIKM — تثبيت مراحل خط الأنابيب حيث تتباعد نتائج IR والتنقيب وإدارة المعرفة بصمت، وتوثيق الرسوم المعرفية وبيانات المؤسسة التي لا يمكن نشرها، وإبقاء إفصاح GenAI متسقًا مع كيفية إنتاج الكود والبيانات، وتجهيز إصدار ما بعد القبول."
 description_zh: "针对 CIKM 论文加固可复现性，定位检索、挖掘和知识管理系统串联时容易悄悄偏移的环节，记录无法公开的知识图谱和企业数据，保持 GenAI 披露与实际代码、数据生产一致，并准备录用后发布。"
 examples_zh:
   - "帮我梳理 CIKM 论文从预处理、检索到训练各环节的版本和配置，防止结果漂移"
   - "企业数据不能公开，帮我写 CIKM 论文的复现说明和 GenAI 披露"
-examples_ar:
-  - "استخدم قابلية إعادة إنتاج CIKM لهذه المهمة"
-  - "ساعدني في تطبيق قابلية إعادة إنتاج CIKM على مشروعي الحالي"
 ---
 
 # CIKM Reproducibility

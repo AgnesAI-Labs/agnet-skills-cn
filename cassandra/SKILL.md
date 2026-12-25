@@ -1,6 +1,5 @@
 ---
 name: cassandra
-name_ar: "Apache Cassandra"
 description: >-
   Apache Cassandra is a distributed NoSQL database designed for high
   availability and linear scalability.
@@ -15,7 +14,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - cassandra
   - nosql
@@ -26,15 +24,11 @@ examples:
   - Use cassandra for this task
   - Help me apply cassandra to my current project
 name_zh: "Apache Cassandra 分布式数据库"
-description_ar: "Apache Cassandra قاعدة بيانات NoSQL موزعة مصممة لتوافر عالٍ وقابلية توسع خطية. تعلّم CQL (لغة استعلام Cassandra) ونمذجة البيانات بمفاتيح التقسيم واستراتيجيات التكرار والتكامل مع Node.js باستخدام مشغّل DataStax."
 description_zh: >-
   Apache Cassandra 分布式 NoSQL 数据库的建模、CQL 操作与运维指南，覆盖本地节点启动、副本与一致性配置以及 Node.js 和 Python 驱动用法。
 examples_zh:
   - "帮我在本地用 Docker 起一个 Cassandra 节点并建好 users 和 posts 表"
   - "用 Node.js 驱动写一段查询用户最新帖子的代码"
-examples_ar:
-  - "استخدم Apache Cassandra لهذه المهمة"
-  - "ساعدني في تطبيق Apache Cassandra على مشروعي الحالي"
 ---
 
 # Cassandra

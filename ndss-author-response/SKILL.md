@@ -1,6 +1,5 @@
 ---
 name: "ndss-author-response"
-name_ar: "رد المؤلف في NDSS"
 description: >-
   Use when writing an NDSS rebuttal and working the interactive discussion phase — triaging Round-2 reviews under a short window, answering adaptive-attack and ethics objections with pointable evidence, and negotiating toward Accept or a well-scoped Minor/Major Revision.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ndss
   - author
@@ -18,14 +16,10 @@ examples:
   - Use ndss author response for this task
   - Help me apply ndss author response to my current project
 name_zh: "NDSS 审稿回复"
-description_ar: "استخدمه عند كتابة رد NDSS والعمل في مرحلة النقاش التفاعلي — فرز مراجعات الجولة الثانية في نافذة قصيرة، والرد على اعتراضات الهجوم التكيفي والأخلاقيات بأدلة قابلة للإشارة إليها، والتفاوض نحو القبول أو مراجعة صغيرة/كبيرة محددة النطاق جيدًا."
 description_zh: "为 NDSS 第二轮审稿撰写审稿回复并应对交互讨论环节：按误读、小缺口、大缺口和伦理质疑给意见分类，用可指认的证据回应自适应攻击质疑，争取录用或范围清晰的修改决定。"
 examples_zh:
   - "NDSS 进入第二轮 rebuttal 了，审稿人质疑攻击不适用于自适应对手，怎么回？"
   - "NDSS rebuttal 只有几天，帮我给所有审稿意见分桶并安排回复策略"
-examples_ar:
-  - "استخدم رد المؤلف في NDSS لهذه المهمة"
-  - "ساعدني في تطبيق رد المؤلف في NDSS على مشروعي الحالي"
 ---
 
 # NDSS Author Response

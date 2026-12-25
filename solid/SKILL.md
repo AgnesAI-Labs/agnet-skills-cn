@@ -1,23 +1,17 @@
 ---
 name: solid
-name_ar: "Solid 2"
 name_zh: "Solid 前端开发"
-description_ar: "اكتب أو أعد هيكلة أو راجع أو اختبر واجهة Solid 2 في OpenClaw (واجهة التحكم، وعروض الإضافات، ومضيفات Canvas)، بما في ذلك ملكية الحالة، والعناصر المخصصة الأصلية، والطبقات المتراكبة، والاختبار، والأداء، والدروس المستفادة."
 description: Write, refactor, review, or test Solid 2 UI in OpenClaw (Control UI, plugin views, Canvas hosts), including state ownership, native custom elements, overlays, testing, performance, and lessons learned.
 description_zh: "在 OpenClaw（Control UI、插件视图、Canvas 宿主）中写、重构、评审或测试 Solid 2 UI：状态所有权、原生自定义元素、覆盖层、测试与性能，仅用于 surfaces 上的新代码。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 examples:
   - "Build a plugin view with Solid 2"
   - "Refactor this panel to Solid signals"
 examples_zh:
   - "用 Solid 2 做一个插件视图"
   - "把这个面板重构成 Solid signals"
-examples_ar:
-  - "ابنِ عرض إضافة باستخدام Solid 2"
-  - "أعد هيكلة هذه اللوحة إلى إشارات Solid"
 author: OpenClaw
 version: 1.0.0
 tags:

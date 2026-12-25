@@ -1,6 +1,5 @@
 ---
 name: kaboom
-name_ar: "تطوير الألعاب ثنائية الأبعاد بـ Kaboom"
 description: >-
   Build 2D browser games in JavaScript with Kaboom.js, whose maintained
   successor is KAPLAY. Offers an entity-component system, built-in physics,
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - game-engine
   - browser-game
@@ -24,15 +22,11 @@ examples:
   - Use kaboom for this task
   - Help me apply kaboom to my current project
 name_zh: "Kaboom 2D 游戏开发"
-description_ar: "يبني ألعاب متصفح ثنائية الأبعاد بـ JavaScript باستخدام Kaboom.js، وخليفتها المدعومة هي KAPLAY. توفر نظام كيانات-مكونات، وفيزياء مدمجة، وتحريك الرسوم المتحركة (sprites)، ومشاهد ومستويات بخرائط ASCII. استخدمه عندما يطلب المستخدم لعبة متصفح سريعة، أو نموذجًا أوليًا لمسابقة ألعاب (game jam)، أو لعبة منصات (platformer)، أو مشروع Kaboom/Kaplay، أو يريد ترحيل لعبة Kaboom إلى KAPLAY."
 description_zh: >-
   用 Kaboom.js 及其维护中的后继 KAPLAY 在浏览器里构建 2D 游戏，涵盖实体组件、内置物理、精灵动画、场景和 ASCII 地图关卡，也支持从 Kaboom 迁移到 KAPLAY。
 examples_zh:
   - "用 KAPLAY 写个平台跳跃小游戏原型，带金币收集和碰撞检测"
   - "帮我把这个 Kaboom 项目迁移到 KAPLAY 并更新导入语句"
-examples_ar:
-  - "استخدم تطوير الألعاب ثنائية الأبعاد بـ Kaboom لهذه المهمة"
-  - "ساعدني في تطبيق تطوير الألعاب ثنائية الأبعاد بـ Kaboom على مشروعي الحالي"
 ---
 
 # Kaboom (Kaplay)

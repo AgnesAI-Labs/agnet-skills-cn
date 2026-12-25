@@ -1,6 +1,5 @@
 ---
 name: "telnyx-acp-payment"
-name_ar: "الدفع عبر ACP"
 description: >-
   Add credit to a Telnyx account through an Agentic Commerce Protocol (ACP) checkout, paying with a Stripe Link agent wallet or Tempo USDC, then verify the order and balance.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - acp
@@ -18,14 +16,10 @@ examples:
   - Use telnyx acp payment for this task
   - Help me apply telnyx acp payment to my current project
 name_zh: "Telnyx ACP 账户充值"
-description_ar: "أضف رصيدًا إلى حساب Telnyx عبر دفع Agentic Commerce Protocol (ACP)، بالدفع بمحفظة وكيل Stripe Link أو Tempo USDC، ثم تحقّق من الطلب والرصيد."
 description_zh: "通过 Agentic Commerce Protocol（ACP）给 Telnyx 账户充值美元额度：创建 checkout 会话，用 Stripe Link 代理钱包或 Tempo 上的 USDC 付款并完成结算，再核对订单与账户余额。"
 examples_zh:
   - "用 ACP 协议给 Telnyx 账户充值 50 美元额度"
   - "查一下我刚创建的 ACP checkout 订单状态和账户余额"
-examples_ar:
-  - "استخدم الدفع عبر ACP لهذه المهمة"
-  - "ساعدني في تطبيق الدفع عبر ACP على مشروعي الحالي"
 ---
 
 # Pay into your Telnyx account with ACP

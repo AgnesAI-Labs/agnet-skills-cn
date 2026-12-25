@@ -1,6 +1,5 @@
 ---
 name: "red-literature-positioning"
-name_ar: "تحديد موقع الأدبيات في RED"
 description: >-
   Use when positioning a Review of Economic Dynamics (RED) manuscript within the dynamic-economics and SED literature — mapping the quantitative-macro lineage a paper builds on, citing in author-year style, and making the marginal advance legible to the Society for Economic Dynamics readership rather than a generalist audience.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - red
   - literature
@@ -18,14 +16,10 @@ examples:
   - Use red literature positioning for this task
   - Help me apply red literature positioning to my current project
 name_zh: "《Review of Economic Dynamics》文献定位"
-description_ar: "استخدمه عند تحديد موقع مخطوطة Review of Economic Dynamics (RED) ضمن أدبيات الاقتصاد الديناميكي وSED — رسم سلسلة الاقتصاد الكلي الكمي التي تبني عليها الورقة، والاستشهاد بأسلوب المؤلف-السنة، وجعل التقدم الحدّي مفهومًا لقرّاء جمعية الاقتصاد الديناميكي (SED) بدلًا من جمهور عام."
 description_zh: "把《Review of Economic Dynamics》（RED）稿件放进动态经济学与 SED 学界的文献脉络：追溯其所属的定量宏观传统（如 RBC/DSGE、异质主体、搜索匹配、HANK 等），用作者—年份体例引用，并让边际推进对 SED 读者清晰可见。"
 examples_zh:
   - "帮我把这篇 RED 稿子放进异质主体宏观文献里定位，而不是只对一般读者讲"
   - "审稿人说我引错了文献传统，帮我重写 RED 论文的文献定位段落"
-examples_ar:
-  - "استخدم تحديد موقع الأدبيات في RED لهذه المهمة"
-  - "ساعدني في تطبيق تحديد موقع الأدبيات في RED على مشروعي الحالي"
 ---
 
 # Literature Positioning for RED (red-literature-positioning)

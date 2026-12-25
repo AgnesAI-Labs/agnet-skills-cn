@@ -1,23 +1,17 @@
 ---
 name: plantuml-ascii
-name_ar: "PlantUML ASCII"
 name_zh: "PlantUML ASCII 图"
-description_ar: "ولّد مخططات فنية ASCII باستخدام وضع النص في PlantUML. استخدمه عندما يطلب المستخدم إنشاء مخططات ASCII، أو مخططات نصية، أو مخططات ملائمة للطرفية، أو يذكر plantuml ascii أو text diagram أو ascii art diagram. يدعم: تحويل مخططات PlantUML إلى فن ASCII، وإنشاء مخططات تسلسل ومخططات فئات ومخططات انسياب بتنسيق ASCII، وتوليد فن ASCII معزّز بـ Unicode عبر علم -utxt."
 description: "Generate ASCII art diagrams using PlantUML text mode. Use when user asks to create ASCII diagrams, text-based diagrams, terminal-friendly diagrams, or mentions plantuml ascii, text diagram, ascii art diagram. Supports: Converting PlantUML diagrams to ASCII art, Creating sequence diagrams, class diagrams, flowcharts in ASCII format, Generating Unicode-enhanced ASCII art with -utxt flag"
 description_zh: "用 PlantUML 文本模式生成 ASCII 图：时序图、类图、流程图的字符画版本，支持 -utxt 的 Unicode 增强，适合 README、终端与邮件场景。要出文本图表时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 examples:
   - "Draw a sequence diagram as ASCII art"
   - "Make a terminal-friendly architecture diagram"
 examples_zh:
   - "把时序图画成 ASCII 字符图"
   - "来一张终端里能看的架构图"
-examples_ar:
-  - "ارسم مخطط تسلسل كفن ASCII"
-  - "اصنع مخطط بنية ملائمًا للطرفية"
 author: GitHub
 version: 1.0.0
 tags:

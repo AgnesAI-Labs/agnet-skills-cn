@@ -1,6 +1,5 @@
 ---
 name: "icse-workflow"
-name_ar: "سير عمل ICSE"
 description: >-
   Use when planning an ICSE research-track campaign end to end, covering the single-cycle calendar from the June abstract deadline through September response, October decisions, the November revision sprint, artifact evaluation, camera-ready, and the spring conference, plus rerouting timelines after rejection.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - icse
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use icse workflow for this task
   - Help me apply icse workflow to my current project
 name_zh: "ICSE 项目流程"
-description_ar: "استخدمه عند تخطيط حملة مسار أبحاث ICSE من البداية إلى النهاية، ويغطي تقويم الدورة الواحدة من موعد ملخص يونيو عبر رد سبتمبر وقرارات أكتوبر وسبرنت مراجعة نوفمبر وتقييم المواد والنسخة النهائية ومؤتمر الربيع، إضافة إلى جداول إعادة التوجيه بعد الرفض."
 description_zh: "端到端规划 ICSE 研究主轨的投稿节奏：从 6 月摘要截止、9 月作者回复、10 月录用决定、11 月修改冲刺到产物评估、最终版和次年春季会议，并给出被拒后的改投时间线。"
 examples_zh:
   - "以 ICSE 2028 为目标倒排这个项目的完整时间表"
   - "ICSE 被拒了，帮我重新规划改投的时间和准备工作"
-examples_ar:
-  - "استخدم سير عمل ICSE لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل ICSE على مشروعي الحالي"
 ---
 
 # ICSE Workflow

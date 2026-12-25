@@ -1,6 +1,5 @@
 ---
 name: "the-economic-journal"
-name_ar: "مجلة The Economic Journal (EJ)"
 description: >-
   Use when targeting The Economic Journal (EJ) or deciding whether a general-interest economics manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - economic
   - journal
@@ -17,14 +15,10 @@ examples:
   - Use the economic journal for this task
   - Help me apply the economic journal to my current project
 name_zh: "《The Economic Journal》期刊匹配"
-description_ar: "يُستخدم عند استهداف مجلة The Economic Journal (EJ) أو تحديد ما إذا كانت مخطوطة اقتصاد ذات اهتمام عام تناسب هذه الوجهة. يشفّر ملاءمة المجلة وتأطير العمل ومعيار المنهج والأدلة وأسلوب المجلة وإعادة فحص التقديم الرسمي وتقارير الرفض الإداري."
 description_zh: "判断广义经济学稿件是否适合投英国皇家经济学会的《The Economic Journal》：该刊位于顶级五刊之下，看重清晰问题、可靠方法和广泛读者关心的结果，评估选题的普遍意义、证据门槛以及评审偏好。"
 examples_zh:
   - "这篇应用微观经济学论文适合投 The Economic Journal 吗，结果对广泛读者有没有意义"
   - "帮我按 EJ 的选刊标准评估这篇劳动经济学稿件，看看要不要改投"
-examples_ar:
-  - "استخدم مجلة The Economic Journal (EJ) لهذه المهمة"
-  - "ساعدني في تطبيق مجلة The Economic Journal (EJ) على مشروعي الحالي"
 ---
 
 # The Economic Journal (the-economic-journal)

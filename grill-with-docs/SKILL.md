@@ -1,6 +1,5 @@
 ---
 name: grill-with-docs
-name_ar: "استجواب مع الوثائق"
 description: >-
   Use when a plan should be stress-tested against the project's own docs
   (CONTEXT.md glossary, docs/adr decisions), or the user says 'grill with docs'.
@@ -12,7 +11,6 @@ license: MIT
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 tags:
   - grill
   - with
@@ -21,15 +19,11 @@ examples:
   - Use grill with docs for this task
   - Help me apply grill with docs to my current project
 name_zh: "文档对齐方案拷问"
-description_ar: "استخدمه عندما يجب اختبار خطة بصرامة مقابل وثائق المشروع نفسها (مسرد CONTEXT.md وقرارات docs/adr)، أو عندما يقول المستخدم «grill with docs». يمسح ADRs بـ adr_scanner.py ويحدث الوثائق في مكانها مع استقرار المصطلحات والقرارات."
 description_zh: >-
   用项目自己的 CONTEXT.md 术语表和 ADR 决策记录来拷问方案，扫描并核对文档与代码是否一致，在讨论过程中同步更新术语和决策记录。
 examples_zh:
   - "结合项目的 CONTEXT.md 和 ADR，拷问一下这个新方案是否和既有决策冲突。"
   - "检查这份方案里的术语和术语表是否一致，把定下来的决策补进文档。"
-examples_ar:
-  - "استخدم استجواب مع الوثائق لهذه المهمة"
-  - "ساعدني في تطبيق استجواب مع الوثائق على مشروعي الحالي"
 ---
 
 # Grill with Docs

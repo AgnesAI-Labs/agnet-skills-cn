@@ -1,6 +1,5 @@
 ---
 name: "bjps-data-analysis"
-name_ar: "تحليل بيانات BJPS"
 description: >-
   Use when executing and reporting the analysis for a British Journal of Political Science (BJPS) manuscript so it survives expert, double-blind review — honest uncertainty, robustness, and triangulation appropriate to quantitative, experimental, or computational work. Guides analysis norms; it does not fabricate results.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - bjps
   - data
@@ -18,14 +16,10 @@ examples:
   - Use bjps data analysis for this task
   - Help me apply bjps data analysis to my current project
 name_zh: "《British Journal of Political Science》数据分析"
-description_ar: "تُستخدم عند تنفيذ وتحليل التقرير لمخطوطة British Journal of Political Science (BJPS) بحيث تصمد أمام المراجعة المزدوجة التعمية الخبيرة — عدم يقين صادق ومتانة وتثليث مناسب للعمل الكمي أو التجريبي أو الحسابي. توجّه معايير التحليل؛ ولا تختلق نتائج."
 description_zh: "针对 British Journal of Political Science 稿件分析结果的执行与报告，强调如实不确定性、稳健性和三角验证，按 DA-RT 要求在录用时归档数据与代码，面向定量的实验与计算研究。"
 examples_zh:
   - "帮我按 BJPS 要求检查回归分析的稳健性和复现代码"
   - "BJPS 投稿的 replication data 和代码要怎么整理归档？"
-examples_ar:
-  - "استخدم تحليل بيانات BJPS لهذه المهمة"
-  - "ساعدني في تطبيق تحليل بيانات BJPS على مشروعي الحالي"
 ---
 
 # Data Analysis (bjps-data-analysis)

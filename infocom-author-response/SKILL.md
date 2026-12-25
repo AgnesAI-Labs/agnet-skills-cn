@@ -1,6 +1,5 @@
 ---
 name: "infocom-author-response"
-name_ar: "رد المؤلف على IEEE INFOCOM"
 description: >-
   Use when handling the IEEE INFOCOM post-submission reality — that the venue has traditionally offered no author rebuttal — covering how to write a self-defending submission, how to read and act on an early-reject, what to do after a final reject, and how to use any response window a given cycle does introduce (verify per cycle).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - infocom
   - author
@@ -18,14 +16,10 @@ examples:
   - Use infocom author response for this task
   - Help me apply infocom author response to my current project
 name_zh: "INFOCOM 审稿回复"
-description_ar: "يُستخدم عند التعامل مع واقع IEEE INFOCOM بعد التقديم — إذ لم تكن هذه القاعة تقدم تقليديًا ردًا من المؤلف — ويغطي كيفية كتابة تقديم يدافع عن نفسه، وكيفية قراءة الرفض المبكر والتصرف بناءً عليه، وما يجب فعله بعد الرفض النهائي، وكيفية استغلال أي نافذة رد تتيحها دورة معينة (يُتحقق في كل دورة)."
 description_zh: "应对 IEEE INFOCOM 传统上没有作者审稿回复的机制：把防御性论证写进投稿 PDF，解读 early-reject 信号，在最终拒稿后规划改投，并核实当届是否新设了回复窗口。"
 examples_zh:
   - "INFOCOM 没有 rebuttal，投稿前该怎样在正文里提前回应审稿人可能的质疑？"
   - "被 INFOCOM early reject 了，接下来是改投还是等最终结果？"
-examples_ar:
-  - "استخدم رد المؤلف على IEEE INFOCOM لهذه المهمة"
-  - "ساعدني في تطبيق رد المؤلف على IEEE INFOCOM على مشروعي الحالي"
 ---
 
 # INFOCOM Author Response

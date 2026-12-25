@@ -1,6 +1,5 @@
 ---
 name: experiment-tracking-swanlab
-name_ar: "تتبع التجارب بـ SwanLab"
 description: >-
   Provides guidance for experiment tracking with SwanLab. Use when you need
   open-source run tracking, local or self-hosted dashboards, and lightweight
@@ -11,7 +10,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - mlops
   - swanlab
@@ -23,15 +21,11 @@ examples:
   - Use experiment tracking swanlab for this task
   - Help me apply experiment tracking swanlab to my current project
 name_zh: "SwanLab 实验追踪"
-description_ar: "يقدّم إرشادات لتتبع التجارب باستخدام SwanLab. استخدمه عندما تحتاج إلى تتبع تشغيل مفتوح المصدر، ولوحات معلومات محلية أو مستضافة ذاتيًا، وتسجيل وسائط خفيف لسير عمل تعلم الآلة."
 description_zh: >-
   使用开源实验追踪工具 SwanLab 记录机器学习实验的指标、配置和媒体，支持本地或自托管仪表板，并与 PyTorch、Transformers、PyTorch Lightning 集成。
 examples_zh:
   - "用 SwanLab 记录这次 PyTorch 训练的 loss 和图像输出"
   - "在本地启动 SwanLab 仪表板并比较几组超参数实验"
-examples_ar:
-  - "استخدم تتبع التجارب بـ SwanLab لهذه المهمة"
-  - "ساعدني في تطبيق تتبع التجارب بـ SwanLab على مشروعي الحالي"
 ---
 
 # SwanLab: Open-Source Experiment Tracking

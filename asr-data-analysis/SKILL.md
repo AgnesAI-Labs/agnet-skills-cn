@@ -1,6 +1,5 @@
 ---
 name: "asr-data-analysis"
-name_ar: "تحليل بيانات ASR"
 description: >-
   Use when executing and reporting the analysis for an American Sociological Review (ASR) manuscript so it survives expert masked review — honest uncertainty, robustness, and evidence handling appropriate to quantitative, demographic, comparative-historical, or computational sociology. Guides analysis norms; it does not fabricate results.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - asr
   - data
@@ -18,14 +16,10 @@ examples:
   - Use asr data analysis for this task
   - Help me apply asr data analysis to my current project
 name_zh: "《American Sociological Review》数据分析"
-description_ar: "يُستخدم عند تنفيذ وتقديم التحليل لمخطوطة American Sociological Review (ASR) بما ينجح في المراجعة الخبيرة المقنّعة — عدم يقين صادق ومتانة ومعالجة أدلة مناسبة للسوسيولوجيا الكمية أو الديموغرافية أو المقارنة-التاريخية أو الحسابية. يوجّه معايير التحليل؛ ولا يختلق النتائج."
 description_zh: "规范 American Sociological Review 稿件的数据分析报告，在定量、人口、比较历史或计算社会学中如实呈现不确定性、稳健性与证据处理，帮助通过匿名专家评审。"
 examples_zh:
   - "帮我按 ASR 标准检查回归结果里的不确定性报告和稳健性检验"
   - "ASR 定性或比较历史分析的结果部分该怎么写才有说服力？"
-examples_ar:
-  - "استخدم تحليل بيانات ASR لهذه المهمة"
-  - "ساعدني في تطبيق تحليل بيانات ASR على مشروعي الحالي"
 ---
 
 # Data Analysis (asr-data-analysis)

@@ -1,6 +1,5 @@
 ---
 name: "hri-author-response"
-name_ar: "رد المؤلف على HRI"
 description: >-
   Use when writing the single ACM/IEEE HRI full-paper rebuttal that responds to three external reviewers and two area chairs — triaging study-design and statistics critiques, correcting misreadings, promising only what a camera-ready can deliver, staying anonymous and within the length limit, and giving the online reviewer discussion reasons to raise scores.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - hri
   - author
@@ -18,14 +16,10 @@ examples:
   - Use hri author response for this task
   - Help me apply hri author response to my current project
 name_zh: "ACM/IEEE HRI 审稿回复"
-description_ar: "استخدمه عند كتابة رد الورقة الكاملة الواحد في ACM/IEEE HRI الذي يجيب ثلاثة مراجعين خارجيين ورئيسي لجنة منطقة — فرز انتقادات تصميم الدراسة والإحصاءات، وتصحيح القراءات الخاطئة، ووعد فقط بما يمكن تنفيذه في النسخة النهائية، والبقاء مجهولًا ضمن حد الطول، وإعطاء النقاش الإلكتروني للمراجعين أسبابًا لرفع الدرجات."
 description_zh: "撰写 ACM/IEEE HRI 全文轮唯一的 rebuttal，回应三位审稿人与两位领域主席：梳理研究设计与统计质疑、纠正误读、只承诺最终版能做到的修改，保持匿名与字数限制，并为线上讨论加分创造条件。"
 examples_zh:
   - "HRI 的 rebuttal 窗口只有一周，三位审稿人都在质疑我的实验样本量，帮我起草回复"
   - "审稿人误读了我的机器人实验设置，HRI rebuttal 里怎么澄清又不超长度限制？"
-examples_ar:
-  - "استخدم رد المؤلف على HRI لهذه المهمة"
-  - "ساعدني في تطبيق رد المؤلف على HRI على مشروعي الحالي"
 ---
 
 # HRI Author Response (Rebuttal)

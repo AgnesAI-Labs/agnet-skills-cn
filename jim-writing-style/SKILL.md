@@ -1,6 +1,5 @@
 ---
 name: "jim-writing-style"
-name_ar: "أسلوب الكتابة — JIM"
 description: >-
   Use when drafting or revising the prose of a Journal of International Marketing (JIM) manuscript — the 200-word abstract, introduction architecture, precise culture language, and AMA-journal conventions. It polishes expression; substance fixes belong to the upstream skills.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jim
   - style
@@ -17,14 +15,10 @@ examples:
   - Use jim writing style for this task
   - Help me apply jim writing style to my current project
 name_zh: "《Journal of International Marketing》写作规范"
-description_ar: "استخدمها عند صياغة أو مراجعة نص مخطوطة Journal of International Marketing (JIM) — ملخص من 200 كلمة، وبنية المقدمة، ولغة ثقافية دقيقة، واصطلاحات مجلات AMA. تصقل التعبير؛ وإصلاحات الجوهر تنتمي إلى المهارات السابقة."
 description_zh: "依 JIM 风格打磨稿件行文：200 词第三人称摘要、引言结构、严谨的文化表述和 AMA 期刊惯例，面向学术与全球营销实务读者。"
 examples_zh:
   - "帮我把这篇 JIM 摘要改成 200 词以内、结论先行的第三人称写法"
   - "我的引言三页后才提出问题，帮我按 JIM 风格重写开头并删掉文化刻板印象"
-examples_ar:
-  - "استخدم أسلوب الكتابة — JIM لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب الكتابة — JIM على مشروعي الحالي"
 ---
 
 # Writing in the JIM Voice (jim-writing-style)

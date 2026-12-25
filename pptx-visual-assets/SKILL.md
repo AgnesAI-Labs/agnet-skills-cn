@@ -1,6 +1,5 @@
 ---
 name: pptx-visual-assets
-name_ar: "الأصول البصرية لـ PPTX"
 description: >-
   Use when selecting and placing approved supporting icons, images, SVGs,
   diagrams, or infographics in an editable PPTX deck.
@@ -10,7 +9,6 @@ license: MIT
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 tags:
   - pptx
   - visual
@@ -19,15 +17,11 @@ examples:
   - Use pptx visual assets for this task
   - Help me apply pptx visual assets to my current project
 name_zh: "PPTX 视觉素材编排"
-description_ar: "يُستخدم عند اختيار ووضع أيقونات وصور وملفات SVG ومخططات وإنفوجرافيك داعمة ومعتمدة في عرض PPTX قابل للتحرير."
 description_zh: >-
   在可编辑 PPTX 演示文稿中挑选并放置已获授权的图标、图片、SVG、示意图和信息图，确认素材来源、使用权限和替代文本，确保视觉素材辅助信息传达而非替代可编辑内容。
 examples_zh:
   - "帮我把这些已授权的产品截图和图标放进 PPTX 的对应页面"
   - "给这页幻灯片挑选合适的示意图，并补上简洁的替代文本"
-examples_ar:
-  - "استخدم الأصول البصرية لـ PPTX لهذه المهمة"
-  - "ساعدني في تطبيق الأصول البصرية لـ PPTX على مشروعي الحالي"
 ---
 
 # PPTX Visual Assets

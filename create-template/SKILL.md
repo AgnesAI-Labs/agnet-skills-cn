@@ -1,23 +1,17 @@
 ---
 name: create-template
-name_ar: "إنشاء قالب"
 name_zh: "智能体模板草拟"
-description_ar: "صِغ قالباً قابلاً للمشاركة ليراجعه شخص، إما من هذا الوكيل أو من وصفه لقالب جديد (دور، إضافات، أتمتة). أخبر الشخص أنك تصوغ القالب أثناء تحميل هذه المهارة."
 description: Draft a shareable Template for a person to review, either from this agent or from their description of a new one (a role, plugins, automations). Tell the person you are drafting the Template as you load this skill.
 description_zh: "从当前智能体或用户描述（角色、插件、自动化）草拟可分享的 OpenClaw 模板，先做私有草稿供本人审阅，不直接发布。想把某智能体沉淀成模板时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Draft a template from this agent"
   - "Prepare a template for review"
 examples_zh:
   - "把这个智能体草拟成模板"
   - "先做一份模板草稿给我过目"
-examples_ar:
-  - "صِغ قالباً من هذا الوكيل"
-  - "جهّز قالباً للمراجعة"
 author: OpenClaw
 version: 1.0.0
 tags:

@@ -1,6 +1,5 @@
 ---
 name: browser-test-loop
-name_ar: "حلقة اختبار المتصفح"
 description: >-
   Use to actually verify a web change in a real browser instead of assuming it
   works — click through a flow, catch console errors, check a form submits,
@@ -13,7 +12,6 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - browser
   - test
@@ -22,15 +20,11 @@ examples:
   - Use browser test loop for this task
   - Help me apply browser test loop to my current project
 name_zh: "浏览器实测验证"
-description_ar: "تُستخدم للتحقق فعليًا من تغيير ويب في متصفح حقيقي بدل افتراض أنه يعمل — انقر عبر تدفق، والتقط أخطاء الطرفية، وتحقق من إرسال نموذج، وأكّد إصلاحًا في الصفحة. تُفعّل عندما يحتاج تغيير UI إلى إثبات، أو خطأ يتكاثر فقط في المتصفح، أو يطلب المستخدم اختبار التطبيق العامل أو فحصه أو التقاط صورة منه."
 description_zh: >-
   用 Playwright 在真实浏览器中跑通网页改动：点击流程、捕获控制台报错、验证表单提交和修复效果，以实际渲染结果为准，适用于 UI 改动需要证据或仅浏览器可复现的 bug。
 examples_zh:
   - "在真实浏览器里测一下注册流程，确认提交表单后没有控制台报错"
   - "这个 bug 只有浏览器里能复现，帮我写个 Playwright 脚本跑一遍并截图确认修复"
-examples_ar:
-  - "استخدم حلقة اختبار المتصفح لهذه المهمة"
-  - "ساعدني في تطبيق حلقة اختبار المتصفح على مشروعي الحالي"
 ---
 
 # Browser Test Loop

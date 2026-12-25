@@ -1,6 +1,5 @@
 ---
 name: consul
-name_ar: "Consul"
 description: >-
   HashiCorp Consul for service discovery, health checking, and service mesh. Use
   when the user needs to register services, perform health checks, store
@@ -12,7 +11,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - consul
   - service-discovery
@@ -23,15 +21,11 @@ examples:
   - Use consul for this task
   - Help me apply consul to my current project
 name_zh: "Consul 服务发现"
-description_ar: "استخدم HashiCorp Consul لاكتشاف الخدمات وفحص الصحة وشبكة الخدمات. استخدمه عندما يحتاج المستخدم إلى تسجيل الخدمات أو إجراء فحوصات صحة أو تخزين الإعداد في مخزن KV أو إعداد Connect للتواصل الآمن بين الخدمات."
 description_zh: >-
   使用 HashiCorp Consul 实现服务发现、健康检查、KV 配置存储和 Connect 服务网格，支持服务注册、ACL 配置和安全的服务间通信。
 examples_zh:
   - "帮我把端口 8080 的 storefront API 注册到 Consul，并加上健康检查"
   - "怎么用 Consul Connect 限制服务之间的访问？"
-examples_ar:
-  - "استخدم Consul لهذه المهمة"
-  - "ساعدني في تطبيق Consul على مشروعي الحالي"
 ---
 
 # Consul

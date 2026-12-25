@@ -1,6 +1,5 @@
 ---
 name: "science-signaling"
-name_ar: "Science Signaling"
 description: >-
   Use when targeting Science Signaling (Sci. Signal.) or deciding whether a cell-signaling, systems-biology, or signaling-pharmacology manuscript fits this AAAS venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - science
   - signaling
@@ -17,14 +15,10 @@ examples:
   - Use science signaling for this task
   - Help me apply science signaling to my current project
 name_zh: "《Science Signaling》选题定位"
-description_ar: "يُستخدم عند استهداف مجلة Science Signaling (Sci. Signal.) أو تقرير ما إذا كانت مخطوطة في إشارات الخلية أو أحياء الأنظمة أو صيدلة الإشارات تناسب هذه المنصة التابعة لـ AAAS. يرمّز ملاءمة الدورية والتأطير ومعيار المنهج والأدلة والأسلوب الداخلي وإعادة فحص التقديم الرسمي واستدلالات الرفض المكتبي السريع."
 description_zh: "针对 AAAS 出版的 Science Signaling，评估细胞信号转导、系统生物学与信号药理学稿件是否达到机制深度要求，并整理框架定位、体例核查与直接拒稿要点。"
 examples_zh:
   - "我的激酶网络动力学研究适不适合投 Science Signaling？"
   - "按 Science Signaling 的机制深度要求检查这篇信号转导论文还缺什么证据"
-examples_ar:
-  - "استخدم Science Signaling لهذه المهمة"
-  - "ساعدني في تطبيق Science Signaling على مشروعي الحالي"
 ---
 
 # Science Signaling (science-signaling)

@@ -1,6 +1,5 @@
 ---
 name: mockoon
-name_ar: "Mockoon"
 description: >-
   Mockoon runs mock REST APIs on your machine from a JSON environment file: a
   desktop app designs them and a CLI serves them without a GUI. Use when the
@@ -15,7 +14,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - api-mocking
   - mock-server
@@ -26,15 +24,11 @@ examples:
   - Use mockoon for this task
   - Help me apply mockoon to my current project
 name_zh: "Mockoon API 模拟"
-description_ar: "يشغّل Mockoon واجهات REST API وهمية على جهازك من ملف بيئة JSON: تطبيق سطح مكتب يصممها وCLI يقدمها دون واجهة رسومية. استخدمه عندما يريد المستخدم تزييف خلفية لعمل الواجهة الأمامية، أو تزييف مواصفة OpenAPI، أو إرجاع استجابات ديناميكية بقوالب وقواعد، أو تشغيل خادم وهمي في CI أو Docker. استخدمه أيضًا عندما يذكر المستخدم «mockoon» أو «API mocking» أو «mock server» أو «mock API» أو «OpenAPI mock» أو «local API simulation». للتزييف البرمجي لـ HTTP، راجع wiremock."
 description_zh: >-
   通过 JSON 环境文件在本机运行模拟 REST API，桌面应用负责设计，CLI 可无界面启动，支持导入 OpenAPI、模板与响应规则、内存数据桶，适合前端联调、CI 和 Docker。
 examples_zh:
   - "帮我用 Mockoon 搭一个商品目录的模拟后端，方便前端先联调"
   - "导入这份 OpenAPI 文档，用规则让接口在特定参数下返回 500 错误"
-examples_ar:
-  - "استخدم Mockoon لهذه المهمة"
-  - "ساعدني في تطبيق Mockoon على مشروعي الحالي"
 ---
 
 # Mockoon

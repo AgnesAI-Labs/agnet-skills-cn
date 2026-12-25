@@ -1,6 +1,5 @@
 ---
 name: mintlify
-name_ar: "Mintlify"
 description: >-
   Mintlify is a hosted documentation platform that turns MDX files and a
   docs.json config in a Git repository into a developer docs site with built-in
@@ -15,7 +14,6 @@ license: Apache-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 tags:
   - documentation
   - mintlify
@@ -26,15 +24,11 @@ examples:
   - Use mintlify for this task
   - Help me apply mintlify to my current project
 name_zh: "Mintlify 文档站点"
-description_ar: "Mintlify منصة توثيق مستضافة تحوّل ملفات MDX وتهيئة docs.json في مستودع Git إلى موقع توثيق للمطورين ببحث مدمج وملعب API مولّد من OpenAPI ومساعد ذكاء اصطناعي. استخدم هذه المهارة لإنشاء موقع توثيق، وإعداد mint CLI، وكتابة صفحات MDX بمكوّنات، وتوليد صفحات مرجع API من مواصفة OpenAPI، والمعاينة محليًا، والتحقق والنشر؛ وكذلك لترحيل مشروع mint.json قديم."
 description_zh: >-
   Mintlify 托管文档平台使用指南，基于 Git 仓库中的 MDX 文件和 docs.json 构建文档站，支持搜索、OpenAPI API 参考、本地预览和部署。
 examples_zh:
   - "用 Mintlify 从 OpenAPI 规范生成 API 参考文档站"
   - "把旧的 mint.json 项目迁移到 docs.json 并配置本地预览"
-examples_ar:
-  - "استخدم Mintlify لهذه المهمة"
-  - "ساعدني في تطبيق Mintlify على مشروعي الحالي"
 ---
 
 # Mintlify

@@ -1,6 +1,5 @@
 ---
 name: video-director
-name_ar: "مخرج الفيديو"
 description: >-
   Use whenever the user asks you to make, plan or produce a whole video - a
   launch teaser, promo, explainer, trailer, social clip or short film - from an
@@ -13,7 +12,6 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - video
   - director
@@ -21,15 +19,11 @@ examples:
   - Use video director for this task
   - Help me apply video director to my current project
 name_zh: "视频导演制作流程"
-description_ar: "يُستخدم كلما طلب المستخدم إنشاء فيديو كامل أو تخطيطه أو إنتاجه — إعلان تشويقي لإطلاق أو إعلان ترويجي أو فيديو تفسيري أو مقطع دعائي أو مقطع اجتماعي أو فيلم قصير — من فكرة أو ملخص أو سجل تغييرات أو بيانات. ابدأ هنا قبل تحريك أي شيء؛ يثبّت brief_gate.py الطول ونسبة الأبعاد وميزانية التعليق الصوتي، ثم يشغّل لوحة الإيقاع وanimatic بالكود ولقطات ذكاء اصطناعي اختيارية والمطابقة وصولًا إلى MP4 نهائي."
 description_zh: >-
   从创意、需求简报、更新日志或数据出发统筹整条视频制作流程，先锁定时长、画幅和旁白预算，再依次完成节拍分镜、代码预演、可选 AI 镜头和成片封装。
 examples_zh:
   - "以这个产品更新日志为素材，帮我策划并制作一条 30 秒发布预告视频"
   - "从零开始做一条介绍公司新功能的 60 秒解说视频，先出预演版本"
-examples_ar:
-  - "استخدم مخرج الفيديو لهذه المهمة"
-  - "ساعدني في تطبيق مخرج الفيديو على مشروعي الحالي"
 ---
 
 # Video Director

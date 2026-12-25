@@ -1,6 +1,5 @@
 ---
 name: "usenixsec-experiments"
-name_ar: "تجارب USENIX Security"
 description: >-
   Use when designing or auditing the evaluation of a USENIX Security Symposium paper — building threat-model-faithful experiments, adaptive-attacker analysis for defenses, false-positive and vantage-point rigor for detection and measurement, ethical experimentation on live systems, and honest baselines.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - usenixsec
   - experiments
@@ -17,14 +15,10 @@ examples:
   - Use usenixsec experiments for this task
   - Help me apply usenixsec experiments to my current project
 name_zh: "USENIX Security 实验设计"
-description_ar: "يُستخدم عند تصميم أو تدقيق تقييم ورقة لندوة USENIX Security — بناء تجارب وفية لنموذج التهديد، وتحليل المهاجم التكيفي للدفاعات، والصرامة في الإيجابيات الخاطئة ونقاط الرصد لأعمال الكشف والقياس، والتجريب الأخلاقي على أنظمة حية، وخطوط أساس أمينة."
 description_zh: "设计与审计 USENIX Security 论文的评估：实验要忠于威胁模型，涉及防御时要有自适应攻击者分析，检测与测量研究要严谨处理误报率和观测点差异，在真实系统上的伦理实验需合规，并使用诚实的基线。"
 examples_zh:
   - "审稿人说我的 USENIX Security 防御评估没考虑自适应攻击者，该怎么补实验？"
   - "帮我检查测量类安全论文的误报率和 vantage point 处理是否够严谨"
-examples_ar:
-  - "استخدم تجارب USENIX Security لهذه المهمة"
-  - "ساعدني في تطبيق تجارب USENIX Security على مشروعي الحالي"
 ---
 
 # USENIX Security Experiments

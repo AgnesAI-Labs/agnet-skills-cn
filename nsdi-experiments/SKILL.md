@@ -1,6 +1,5 @@
 ---
 name: "nsdi-experiments"
-name_ar: "تجارب NSDI"
 description: >-
   Use when designing or auditing the evaluation of an NSDI submission — choosing traces, testbeds, and deployment evidence, sizing scale and failure-injection experiments, picking baselines that fight back, and reporting tail behavior so networked-systems reviewers can see where the design wins, loses, and breaks.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - nsdi
   - experiments
@@ -17,14 +15,10 @@ examples:
   - Use nsdi experiments for this task
   - Help me apply nsdi experiments to my current project
 name_zh: "NSDI 实验设计"
-description_ar: "استخدمه عند تصميم أو تدقيق تقييم تقديم NSDI — اختيار الآثار ومنصات الاختبار وأدلة النشر، وضبط تجارب النطاق وحقن الفشل، واختيار خطوط أساس تقاوم، والإبلاغ عن سلوك الذيل ليرى مراجعو الأنظمة الشبكية أين يفوز التصميم وأين يخسر وأين ينكسر."
 description_zh: "NSDI 投稿的评估设计或审查：选择 trace、测试床与部署证据，规划规模和故障注入实验，挑选会“还手”的基线，并报告尾部分布，让网络系统审稿人看清设计在哪赢、在哪输、在哪崩。可按微基准、trace 驱动测试床、真实部署的证据阶梯自查强度。"
 examples_zh:
   - "审稿人嫌我的 NSDI 评估只有微基准，帮我补 trace 和故障注入实验"
   - "按 NSDI 的口味，我的基线和尾部延迟报告该怎么设计？"
-examples_ar:
-  - "استخدم تجارب NSDI لهذه المهمة"
-  - "ساعدني في تطبيق تجارب NSDI على مشروعي الحالي"
 ---
 
 # NSDI Experiments

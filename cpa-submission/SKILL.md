@@ -1,6 +1,5 @@
 ---
 name: "cpa-submission"
-name_ar: "تقديم CPA"
 description: >-
   Use when running the final pre-submission preflight for 《中国行政管理》 — format, anonymity, references, anti-plagiarism, author info, ethics for human-subject / qualitative data, and supplementary files. Points to the online submission system; defers exact numeric limits to the journal's current author guidelines. 本技能服务于《中国行政管理》(Chinese Public Administration, CPA)。
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cpa
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use cpa submission for this task
   - Help me apply cpa submission to my current project
 name_zh: "《中国行政管理》投稿检查"
-description_ar: "استخدمه عند تشغيل الفحص النهائي قبل التقديم لـ 《中国行政管理》 — التنسيق، والإخفاء، والمراجع، ومكافحة الانتحال، ومعلومات المؤلف، وأخلاقيات بيانات الموضوعات البشرية/النوعية، والملفات التكميلية. يشير إلى نظام التقديم الإلكتروني؛ ويحيل الحدود الرقمية الدقيقة إلى إرشادات المؤلفين الحالية للمجلة. هذه المهارة تخدم 《中国行政管理》(Chinese Public Administration, CPA)."
 description_zh: "向《中国行政管理》投稿前做最终预检：格式、匿名、参考文献、查重、作者信息、人类被试与质性数据伦理和补充文件，并提示到官网核对当年字数与摘要等易变数字。"
 examples_zh:
   - "明天要投《中国行政管理》，帮我做最后一次投稿前检查"
   - "帮我核对《中国行政管理》的匿名、参考文献格式和伦理声明"
-examples_ar:
-  - "استخدم تقديم CPA لهذه المهمة"
-  - "ساعدني في تطبيق تقديم CPA على مشروعي الحالي"
 ---
 
 # 投稿前 Preflight（cpa-submission）

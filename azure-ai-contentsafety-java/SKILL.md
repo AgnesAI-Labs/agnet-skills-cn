@@ -1,23 +1,17 @@
 ---
 name: azure-ai-contentsafety-java
-name_ar: "Azure AI Content Safety (Java)"
 name_zh: "Azure 内容安全 Java"
-description_ar: "يبني تطبيقات الإشراف على المحتوى باستخدام Azure AI Content Safety SDK لـ Java. يُستخدم عند تنفيذ تحليل النص/الصورة أو إدارة قوائم الحجب أو كشف الأذى للكراهية والعنف والمحتوى الجنسي وإيذاء الذات."
 description: Build content moderation applications with Azure AI Content Safety SDK for Java. Use when implementing text/image analysis, blocklist management, or harm detection for hate, violence, sexual content, and self-harm.
 description_zh: "用 Azure AI Content Safety Java SDK 构建内容审核应用：文本/图像分析、屏蔽词管理和仇恨、暴力、色情、自残等危害检测。接入内容审核能力时使用。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 examples:
   - "Moderate user uploads with Content Safety in Java"
   - "Manage a custom blocklist"
 examples_zh:
   - "在 Java 里用内容安全审核用户上传"
   - "管理一个自定义屏蔽词列表"
-examples_ar:
-  - "أشرف على رفعات المستخدمين بـ Content Safety في Java"
-  - "أدر قائمة حجب مخصصة"
 author: Microsoft
 version: 1.0.0
 tags:

@@ -1,6 +1,5 @@
 ---
 name: "orgsci-submission"
-name_ar: "الإرسال إلى OrgSci"
 description: >-
   Use when preparing the final Organization Science submission package — the ScholarOne preflight covering the cover-letter contribution case, double-blind manuscript preparation, the all-inclusive ~50-page length norm, the separate standalone anonymized appendix, abstract/keyword and ORCID requirements, INFORMS formatting, transparency checklist, and the optional post-acceptance open-access option.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - orgsci
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use orgsci submission for this task
   - Help me apply orgsci submission to my current project
 name_zh: "《Organization Science》投稿检查"
-description_ar: "استخدمه عند تجهيز حزمة الإرسال النهائية إلى Organization Science — الفحص المسبق في ScholarOne الذي يغطي بيان مساهمة خطاب التغطية، وإعداد المخطوطة مزدوجة التعمية، وقاعدة الطول الشاملة ~50 صفحة، والملحق المنفصل المجهول، ومتطلبات الملخص والكلمات المفتاحية وORCID، وتنسيق INFORMS، وقائمة الشفافية، وخيار الوصول المفتوح الاختياري بعد القبول."
 description_zh: "在 ScholarOne 提交 Organization Science 前的完整预检：投稿信贡献陈述、双盲稿件、约 50 页的全含篇幅规范、独立匿名附录、摘要关键词与 ORCID、INFORMS 格式、透明度清单，以及录用后可选的开放获取费用。帮助确认上传文件和匿名状态无误。"
 examples_zh:
   - "明天要在 ScholarOne 投 Organization Science，帮我做提交前的完整清单检查"
   - "Organization Science 的 50 页篇幅和独立匿名附录要求，我有没有遗漏？"
-examples_ar:
-  - "استخدم الإرسال إلى OrgSci لهذه المهمة"
-  - "ساعدني في تطبيق الإرسال إلى OrgSci على مشروعي الحالي"
 ---
 
 # Submission Preflight (orgsci-submission)

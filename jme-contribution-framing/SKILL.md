@@ -1,6 +1,5 @@
 ---
 name: "jme-contribution-framing"
-name_ar: "صياغة المساهمة — JME"
 description: >-
   Use when sharpening the "what is new and why it matters for macro/policy" claim of a Journal of Monetary Economics (JME) manuscript — turning a result into a first-order monetary-economics contribution that clears a single-blind, two-referee, "up or out" process.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jme
   - contribution
@@ -18,14 +16,10 @@ examples:
   - Use jme contribution framing for this task
   - Help me apply jme contribution framing to my current project
 name_zh: "《Journal of Monetary Economics》贡献凝练"
-description_ar: "استخدمها عند صقل ادعاء «ما الجديد ولماذا يهم للاقتصاد الكلي/السياسة» لمخطوطة Journal of Monetary Economics (JME) — بتحويل نتيجة إلى مساهمة من الدرجة الأولى في اقتصاديات النقد تجتاز عملية أحادية السرية بمحكمين و«صعود أو خروج»."
 description_zh: "提炼 JME 稿件对货币经济学的核心贡献与政策意义，让一个结果成为能通过单盲、两位审稿人和 up-or-out 流程的醒目论断。"
 examples_zh:
   - "帮我按 JME 口径重写摘要和引言，把结果提炼成一个明确的货币经济学贡献"
   - "这个结果对政策意味着什么写得太弱，帮我强化 JME 贡献陈述以争取 R&R"
-examples_ar:
-  - "استخدم صياغة المساهمة — JME لهذه المهمة"
-  - "ساعدني في تطبيق صياغة المساهمة — JME على مشروعي الحالي"
 ---
 
 # Contribution Framing (jme-contribution-framing)

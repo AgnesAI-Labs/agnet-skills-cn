@@ -1,6 +1,5 @@
 ---
 name: "configuring-zscaler-private-access-for-ztna"
-name_ar: "تهيئة Zscaler Private Access لـ ZTNA"
 description: >-
   'Configures Zscaler Private Access (ZPA) to replace traditional VPN with zero trust network access by deploying App Connectors, defining application segments, configuring identity- and device-posture-based access policies, and integrating with IdPs. Use when replacing VPN concentrators with ZTNA or providing remote users secure access to internal applications without network-level connectivity. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - zscaler
   - private
@@ -19,14 +17,10 @@ examples:
   - Use configuring zscaler private access for ztna for this task
   - Help me apply configuring zscaler private access for ztna to my current project
 name_zh: "Zscaler Private Access 零信任"
-description_ar: "يكوّن Zscaler Private Access (ZPA) لاستبدال VPN التقليدي بوصول شبكي ثقة صفر عبر نشر App Connectors، وتحديد قطاعات التطبيقات، وتكوين سياسات وصول قائمة على الهوية وحالة الجهاز، والدمج مع IdPs. استخدمه عند استبدال مجمعات VPN بـ ZTNA أو توفير وصول آمن للمستخدمين البعيدين إلى التطبيقات الداخلية دون اتصال على مستوى الشبكة."
 description_zh: "配置 Zscaler Private Access（ZPA）替代传统 VPN，部署 App Connector、定义应用网段、配置基于身份和设备态势的访问策略，并与 Okta、Entra ID 等 IdP 集成。"
 examples_zh:
   - "帮我把内网应用迁到 Zscaler ZPA，部署 App Connector 并配置基于用户组的访问策略"
   - "用 ZPA 替换现有 VPN，让远程员工只能看到自己有权访问的内部应用"
-examples_ar:
-  - "استخدم تهيئة Zscaler Private Access لـ ZTNA لهذه المهمة"
-  - "ساعدني في تطبيق تهيئة Zscaler Private Access لـ ZTNA على مشروعي الحالي"
 ---
 
 # Configuring Zscaler Private Access for ZTNA

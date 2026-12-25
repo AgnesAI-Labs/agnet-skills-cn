@@ -1,23 +1,17 @@
 ---
 name: openclaw-parallels-smoke
-name_ar: "فحص Parallels في OpenClaw"
 name_zh: "Parallels 冒烟验证"
-description_ar: "جهّز وخذ لقطة وشغّل وأعد التشغيل وصحّح وفسّر فحوص تثبيت ضيف OpenClaw في Parallels والإعداد الأولي وبوابة الدخان وفحوص الترقية عبر macOS وWindows وLinux."
 description: Prepare, snapshot, run, rerun, debug, or interpret OpenClaw Parallels guest install, onboarding, gateway smoke, and upgrade checks across macOS, Windows, and Linux.
 description_zh: "准备、快照、运行、复跑、调试或解读 OpenClaw 的 Parallels 虚机安装、引导、gateway 冒烟与升级检查，覆盖 macOS、Windows、Linux 客户机；Parallels 默认是发布后信心覆盖而非前置条件。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 examples:
   - "Run the gateway smoke on a Windows VM"
   - "Interpret this Parallels smoke result"
 examples_zh:
   - "在 Windows 虚机里跑一下 gateway 冒烟"
   - "解读一下这次 Parallels 冒烟结果"
-examples_ar:
-  - "شغّل فحص البوابة على جهاز Windows وهمي"
-  - "فسّر نتيجة فحص Parallels هذه"
 author: OpenClaw
 version: 1.0.0
 tags:

@@ -1,6 +1,5 @@
 ---
 name: "sigir-camera-ready"
-name_ar: "النسخة النهائية لـ SIGIR"
 description: >-
   Use when an accepted SIGIR paper must become the ACM Digital Library version of record — de-anonymizing the sigconf source, CCS concepts and keywords, the e-rights form, TAPS source upload and proof checking, restoring real system and dataset names, and the April camera-ready window before the July conference.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - sigir
   - camera
@@ -18,14 +16,10 @@ examples:
   - Use sigir camera ready for this task
   - Help me apply sigir camera ready to my current project
 name_zh: "ACM SIGIR 最终版准备"
-description_ar: "يُستخدم عندما يجب تحويل ورقة SIGIR المقبولة إلى نسخة ACM Digital Library المسجلة — رفع إخفاء الهوية عن مصدر sigconf، ومفاهيم CCS والكلمات المفتاحية، ونموذج e-rights، ورفع مصدر TAPS وفحص البراهين، واستعادة أسماء الأنظمة ومجموعات البيانات الحقيقية، ونافذة النسخة النهائية في أبريل قبل مؤتمر يوليو."
 description_zh: "把录用 SIGIR 论文制成 ACM Digital Library 正式版本，完成 sigconf 源码去匿名、CCS 概念与关键词、电子版权表、TAPS 源码上传与校样，并还原真实系统与数据集名称。"
 examples_zh:
   - "SIGIR 论文录用了，帮我准备 ACM DL 最终版和 TAPS 上传"
   - "检查 SIGIR camera-ready 的 CCS 分类、去匿名和真实数据集名称恢复"
-examples_ar:
-  - "استخدم النسخة النهائية لـ SIGIR لهذه المهمة"
-  - "ساعدني في تطبيق النسخة النهائية لـ SIGIR على مشروعي الحالي"
 ---
 
 # SIGIR Camera Ready

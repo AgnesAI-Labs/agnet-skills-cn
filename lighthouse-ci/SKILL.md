@@ -1,6 +1,5 @@
 ---
 name: lighthouse-ci
-name_ar: "أتمتة تدقيق Lighthouse CI"
 description: >-
   Lighthouse CI (lhci) runs Google Lighthouse audits on every pull request,
   checks the scores and metrics against assertions or performance budgets, and
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - lighthouse
   - performance
@@ -24,15 +22,11 @@ examples:
   - Use lighthouse ci for this task
   - Help me apply lighthouse ci to my current project
 name_zh: "Lighthouse CI 性能审计"
-description_ar: "يشغّل Lighthouse CI (lhci) تدقيقات Google Lighthouse على كل طلب سحب، ويتحقق من الدرجات والمقاييس مقابل تأكيدات أو ميزانيات الأداء، ويرفع التقارير. استخدم هذه المهارة عندما يطلب المستخدم تتبع Core Web Vitals في CI أو إيقاف تراجع الأداء أو تدقيق إمكانية الوصول في كل PR أو وضع ميزانية أداء لتطبيق ويب."
 description_zh: >-
   Lighthouse CI（lhci）在每次拉取请求上运行 Google Lighthouse 审计，对照断言或性能预算检查分数与核心指标，并上传报告，用于在 CI 中追踪 Core Web Vitals、防止性能回退和做无障碍审计。
 examples_zh:
   - "给定价页配置 Lighthouse CI 性能预算，让它变慢时直接拦截 PR"
   - "在 GitHub Actions 里加上每页 lhci 审计，并检查脚本资源体积预算"
-examples_ar:
-  - "استخدم أتمتة تدقيق Lighthouse CI لهذه المهمة"
-  - "ساعدني في تطبيق أتمتة تدقيق Lighthouse CI على مشروعي الحالي"
 ---
 
 # Lighthouse CI

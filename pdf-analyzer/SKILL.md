@@ -1,6 +1,5 @@
 ---
 name: pdf-analyzer
-name_ar: "محلّل PDF"
 description: >-
   Extract text, tables, metadata, and structured data from PDF files. Use when a
   user asks to read a PDF, parse a PDF, extract data from a PDF, summarize a PDF
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 tags:
   - pdf
   - document
@@ -24,15 +22,11 @@ examples:
   - Use pdf analyzer for this task
   - Help me apply pdf analyzer to my current project
 name_zh: "PDF 内容解析"
-description_ar: "استخرج النصوص والجداول والبيانات الوصفية والبيانات المهيكلة من ملفات PDF. استخدمه عندما يطلب المستخدم قراءة PDF أو تحليله أو استخراج بيانات منه أو تلخيص مستند PDF أو سحب الجداول منه أو تحويل محتوى PDF إلى صيغ مهيكلة مثل JSON أو CSV. يتعامل مع المستندات أحادية ومتعددة الصفحات، ويميّز ملفات PDF الممسوحة ضوئيًا لـ OCR، ويقرأ ملفات PDF بلا حدود ومحمية بكلمة مرور."
 description_zh: >-
   从 PDF 文件中提取文本、表格、元数据和结构化数据，可转换为 JSON 或 CSV 等格式。支持单页与多页文档、无边框表格和加密 PDF，遇到扫描版 PDF 会提示需要 OCR。
 examples_zh:
   - "把这份发票 PDF 里的所有表格提取成 CSV"
   - "帮我解析这篇论文 PDF，提取摘要和关键数据"
-examples_ar:
-  - "استخدم محلّل PDF لهذه المهمة"
-  - "ساعدني في تطبيق محلّل PDF على مشروعي الحالي"
 ---
 
 # PDF Analyzer

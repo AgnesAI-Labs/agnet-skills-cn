@@ -1,6 +1,5 @@
 ---
 name: "ieeesp-artifact-evaluation"
-name_ar: "تقييم مواد IEEE S&P"
 description: >-
   Use when preparing an IEEE S&P (Oakland) artifact-evaluation submission after acceptance, including choosing among the Available, Functional, and Results Reproduced badges, DOI-backed deposits, packaging exploits and malware-adjacent code responsibly, and scoping what evaluators can actually re-run.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ieeesp
   - artifact
@@ -18,14 +16,10 @@ examples:
   - Use ieeesp artifact evaluation for this task
   - Help me apply ieeesp artifact evaluation to my current project
 name_zh: "IEEE S&P 产物评估"
-description_ar: "استخدمه عند إعداد تقديم تقييم مواد IEEE S&P (Oakland) بعد القبول، بما في ذلك الاختيار بين شارات Available وFunctional وResults Reproduced، والإيداعات المدعومة بـ DOI، وتعبئة الاستغلالات والكود القريب من البرمجيات الخبيثة بمسؤولية، وتحديد نطاق ما يمكن للمقيّمين إعادة تشغيله فعلًا."
 description_zh: "为录用后的 IEEE S&P（Oakland）论文准备产物评估，帮助在 Available、Functional、Results Reproduced 三档徽章间选择，处理 DOI 存档、利用代码与恶意软件相关代码的合规打包，并界定评审能复跑的范围。"
 examples_zh:
   - "IEEE S&P 论文录用了，帮我把利用代码整理成合规的产物评估包"
   - "我该申请 Available、Functional 还是 Results Reproduced 徽章？"
-examples_ar:
-  - "استخدم تقييم مواد IEEE S&P لهذه المهمة"
-  - "ساعدني في تطبيق تقييم مواد IEEE S&P على مشروعي الحالي"
 ---
 
 # IEEE S&P Artifact Evaluation

@@ -1,6 +1,5 @@
 ---
 name: scikit-learn
-name_ar: "scikit-learn"
 description: >-
   Supports machine learning in Python with scikit-learn. Applies when working
   with supervised learning (classification, regression), unsupervised learning
@@ -14,7 +13,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - scikit
   - learn
@@ -22,15 +20,11 @@ examples:
   - Use scikit learn for this task
   - Help me apply scikit learn to my current project
 name_zh: "scikit-learn 机器学习"
-description_ar: "يدعم تعلم الآلة في Python باستخدام scikit-learn. ينطبق عند العمل على التعلم الخاضع للإشراف (التصنيف والانحدار) والتعلم غير الخاضع للإشراف (التجميع وتقليل الأبعاد) وتقييم النماذج وضبط المعاملات الفائقة والمعالجة المسبقة أو بناء خطوط أنابيب ML. يوفر توثيقًا مرجعيًا شاملًا للخوارزميات وتقنيات المعالجة المسبقة وخطوط الأنابيب وأفضل الممارسات."
 description_zh: >-
   在 Python 中使用 scikit-learn 完成监督学习分类与回归、无监督聚类与降维、数据预处理、模型评估和超参数调优，并搭建可复用的机器学习流水线。
 examples_zh:
   - "用 scikit-learn 对这份房价数据做回归建模，对比随机森林和梯度提升的效果"
   - "帮我搭一条包含缺失值填充、标准化和网格搜索的分类流水线"
-examples_ar:
-  - "استخدم scikit-learn لهذه المهمة"
-  - "ساعدني في تطبيق scikit-learn على مشروعي الحالي"
 ---
 
 # Scikit-learn

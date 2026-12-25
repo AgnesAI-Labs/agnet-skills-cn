@@ -1,6 +1,5 @@
 ---
 name: "asq-topic-selection"
-name_ar: "اختيار موضوع ASQ"
 description: >-
   Use when judging whether a research idea fits Administrative Science Quarterly (ASQ) and has the *surprising* theoretical insight ASQ demands. Sharpens the puzzle and the contribution claim; it does not design the study or write theory sections.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - asq
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use asq topic selection for this task
   - Help me apply asq topic selection to my current project
 name_zh: "《Administrative Science Quarterly》选题定位"
-description_ar: "يُستخدم عند الحكم على ما إذا كانت فكرة بحثية تناسب Administrative Science Quarterly (ASQ) وتملك الرؤية النظرية *المفاجئة* التي تطلبها ASQ. يشحذ اللغز وادعاء المساهمة؛ ولا يصمم الدراسة أو يكتب أقسام النظرية."
 description_zh: "判断一个研究想法是否契合 Administrative Science Quarterly 对“令人意外的组织理论洞见”的要求，打磨研究谜题、贡献主张与期刊匹配度，不负责设计研究或写理论章节。"
 examples_zh:
   - "我这个组织研究选题够不够 ASQ 的 puzzle 标准？"
   - "帮我把一个描述性发现改写成 ASQ 会感兴趣的意外理论问题"
-examples_ar:
-  - "استخدم اختيار موضوع ASQ لهذه المهمة"
-  - "ساعدني في تطبيق اختيار موضوع ASQ على مشروعي الحالي"
 ---
 
 # Topic Selection & Fit (asq-topic-selection)

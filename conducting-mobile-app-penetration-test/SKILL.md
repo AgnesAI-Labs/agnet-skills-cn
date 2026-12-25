@@ -1,6 +1,5 @@
 ---
 name: "conducting-mobile-app-penetration-test"
-name_ar: "اختبار اختراق تطبيقات الجوال"
 description: >-
   'Conducts penetration testing of iOS and Android mobile applications following the OWASP Mobile Application Security Testing Guide (MASTG) to identify vulnerabilities in data storage, network communication, authentication, cryptography, and platform-specific security controls. The tester performs static analysis of application binaries, dynamic analysis at runtime, and API security testing to evaluate the complete mobile attack surface. Activates for requests involving mobile app pentest, iOS security assessment, Android security testing, or OWASP MASTG assessment. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - mobile
   - app
@@ -19,14 +17,10 @@ examples:
   - Use conducting mobile app penetration test for this task
   - Help me apply conducting mobile app penetration test to my current project
 name_zh: "移动应用渗透测试"
-description_ar: "يجري اختبار اختراق لتطبيقات iOS وAndroid المحمولة وفق دليل OWASP Mobile Application Security Testing Guide (MASTG) لتحديد الثغرات في تخزين البيانات والاتصال الشبكي والمصادقة والتشفير وضوابط الأمان الخاصة بالمنصة. يجري المختبر تحليلاً ساكناً لثنائيات التطبيقات، وتحليلاً ديناميكياً أثناء التشغيل، واختبار أمان API لتقييم سطح هجوم الجوال الكامل. يُفعّل للطلبات المتعلقة باختبار اختراق تطبيقات الجوال، أو تقييم أمان iOS، أو اختبار أمان Android، أو تقييم OWASP MASTG."
 description_zh: "按 OWASP MASTG 对 iOS 和 Android 应用开展渗透测试，通过静态反编译、运行时动态分析、API 测试和逆向对抗评估数据存储、网络通信、认证加密及平台安全控制。"
 examples_zh:
   - "按 OWASP MASTG 给我们这个 Android 和 iOS 应用做一次渗透测试"
   - "用 Frida、Objection 和 MobSF 分析这个 App 的本地存储、流量加密和反调试防护"
-examples_ar:
-  - "استخدم اختبار اختراق تطبيقات الجوال لهذه المهمة"
-  - "ساعدني في تطبيق اختبار اختراق تطبيقات الجوال على مشروعي الحالي"
 ---
 # Conducting Mobile App Penetration Test
 

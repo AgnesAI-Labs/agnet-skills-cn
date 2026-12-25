@@ -1,6 +1,5 @@
 ---
 name: snipcart
-name_ar: "Snipcart"
 description: >-
   Snipcart is a hosted shopping cart and checkout that you add to any website
   with a script and HTML data attributes, no backend needed. Use when a user
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - snipcart
   - ecommerce
@@ -25,15 +23,11 @@ examples:
   - Use snipcart for this task
   - Help me apply snipcart to my current project
 name_zh: "Snipcart 购物车"
-description_ar: "Snipcart سلة تسوّق ودفع مستضافة تُضيفها إلى أي موقع عبر سكربت وسمات بيانات HTML، دون حاجة إلى خلفية. استخدمه عندما يطلب المستخدم إضافة سلة تسوّق إلى موقع ثابت، أو بيع منتجات من موقع JAMstack أو Astro/Next.js، أو إضافة أزرار \"أضف إلى السلة\"، أو التحقق من الأسعار عبر زاحف JSON، أو الاستماع إلى أحداث السلة، أو إدارة متجر Snipcart من مساعد ذكاء اصطناعي عبر خادم Snipcart MCP."
 description_zh: >-
   Snipcart 是托管式购物车和结账服务，只需引入脚本并在 HTML 中添加 data 属性，就能为静态站点或 JAMstack 网站提供购物车、结账、税费、运费和库存管理，无需后端。
 examples_zh:
   - "我想给静态博客加上 Snipcart 购物车，购买按钮该怎么写"
   - "用 Snipcart 的 JavaScript SDK 监听购物车添加事件并上报埋点"
-examples_ar:
-  - "استخدم Snipcart لهذه المهمة"
-  - "ساعدني في تطبيق Snipcart على مشروعي الحالي"
 ---
 
 # Snipcart

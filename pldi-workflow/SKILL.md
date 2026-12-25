@@ -1,6 +1,5 @@
 ---
 name: "pldi-workflow"
-name_ar: "سير عمل PLDI"
 description: >-
   Use when planning a PLDI campaign across its annual clock — backward-planning from the November deadline through winter reviewing, the February response window, March notification, post-acceptance artifact evaluation, PACMPL production, and the June conference, with owners for each deliverable.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - pldi
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use pldi workflow for this task
   - Help me apply pldi workflow to my current project
 name_zh: "PLDI 项目流程"
-description_ar: "استخدمه عند تخطيط حملة PLDI عبر ساعتها السنوية — التخطيط العكسي من موعد نوفمبر عبر مراجعة الشتاء ونافذة رد فبراير وإشعار مارس وتقييم المخرجات بعد القبول وإنتاج PACMPL ومؤتمر يونيو، مع مسؤول لكل مخرج."
 description_zh: "按 PLDI 的年度节奏规划投稿项目：从 11 月截稿倒排冬季评审、2 月回应窗口、3 月通知、录用后产物评估、PACMPL 出版到 6 月会议，并明确每个交付物的负责人。"
 examples_zh:
   - "帮我做一份 PLDI 投稿到会议的完整时间表和分工"
   - "PLDI 论文录用了，帮我安排产物评估、PACMPL 最终版和 6 月报告的时间"
-examples_ar:
-  - "استخدم سير عمل PLDI لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل PLDI على مشروعي الحالي"
 ---
 
 # PLDI Workflow

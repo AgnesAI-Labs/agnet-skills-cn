@@ -1,6 +1,5 @@
 ---
 name: apache-arrow
-name_ar: "Apache Arrow"
 description: >-
   Expert guidance for Apache Arrow, the cross-language columnar memory format
   for analytics workloads. Helps developers use Arrow for high-performance data
@@ -12,7 +11,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - data-format
   - columnar
@@ -23,15 +21,11 @@ examples:
   - Use apache arrow for this task
   - Help me apply apache arrow to my current project
 name_zh: "Apache Arrow 列式数据"
-description_ar: "إرشاد خبير لـ Apache Arrow، تنسيق الذاكرة العمودي متعدد اللغات لأحمال العمل التحليلية. يساعد المطورين على استخدام Arrow لتبادل البيانات عالي الأداء بين الأنظمة، والقراءات بلا نسخ، والمعالجة العمودية الفعالة في Python (PyArrow) وJavaScript (Arrow JS)."
 description_zh: >-
   Apache Arrow 是面向分析负载的跨语言列式内存格式，本技能帮助开发者在 Python 的 PyArrow 和 JavaScript 的 Arrow JS 中使用零拷贝读取、Arrow IPC 传输和高效列式处理。
 examples_zh:
   - "用 PyArrow 只读取这个大型 Parquet 文件的几列并做过滤聚合，避免全部载入内存"
   - "帮我把 Python 服务里的表用 Arrow IPC 发给浏览器端，并用 Arrow JS 解析"
-examples_ar:
-  - "استخدم Apache Arrow لهذه المهمة"
-  - "ساعدني في تطبيق Apache Arrow على مشروعي الحالي"
 ---
 
 # Apache Arrow — Columnar Data Format

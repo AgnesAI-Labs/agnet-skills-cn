@@ -1,6 +1,5 @@
 ---
 name: convergence-study
-name_ar: "دراسة التقارب"
 description: >-
   Perform spatial and temporal convergence analysis for solution verification —
   compute observed convergence orders from grid or timestep refinement studies,
@@ -16,7 +15,6 @@ license: Apache-2.0
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - convergence
   - study
@@ -24,15 +22,11 @@ examples:
   - Use convergence study for this task
   - Help me apply convergence study to my current project
 name_zh: "数值解收敛性验证"
-description_ar: "أجرِ تحليل تقارب مكاني وزماني للتحقق من الحل — احسب رتب التقارب المرصودة من دراسات تنقيح الشبكة أو الخطوة الزمنية، وطبّق استقراء Richardson لتقدير خطأ التقطيع، واحسب مؤشر تقارب الشبكة (GCI) وفق معايير ASME V&V 20. استخدمه عند التحقق من تقارب حل عددي بالمعدل المتوقع، أو تقدير الخطأ على الشبكة الأنعم، أو التحقق من أن الشبكات في النطاق التقاربي، أو إعداد تقارير تحقق رسمية، حتى لو سأل المستخدم فقط «هل شبكتي ناعمة بما يكفي» أو «ما مدى دقة حلي»."
 description_zh: >-
   面向数值求解的网格与时间步长收敛分析，计算观测收敛阶、用 Richardson 外推估算离散误差，并按 ASME V&V 20 计算网格收敛指数 GCI，判断网格是否处于渐近区且足够细。
 examples_zh:
   - "我这套网格加密三次后观测收敛阶是 1.8，帮我算一下 GCI 和离散误差"
   - "帮我检查网格是否处于渐近区，并整理一份正式的验证报告"
-examples_ar:
-  - "استخدم دراسة التقارب لهذه المهمة"
-  - "ساعدني في تطبيق دراسة التقارب على مشروعي الحالي"
 ---
 
 # Convergence Study

@@ -1,6 +1,5 @@
 ---
 name: "ecopol-theory-model"
-name_ar: "نموذج Economic Policy"
 description: >-
   Use when building or tightening the conceptual frame or quantitative model that disciplines an Economic Policy (EP) manuscript's policy logic. Keeps the model minimal-but-honest and legible to a policy audience; it does not invent evidence or citations.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ecopol
   - theory
@@ -18,14 +16,10 @@ examples:
   - Use ecopol theory model for this task
   - Help me apply ecopol theory model to my current project
 name_zh: "《Economic Policy》理论构建"
-description_ar: "استخدمها عند بناء أو تشديد الإطار المفاهيمي أو النموذج الكمي الذي يضبط منطق السياسة في مخطوطة Economic Policy (EP). تُبقي النموذج بسيطًا لكن صادقًا ومقروءًا لجمهور السياسات؛ ولا تختلق أدلة أو استشهادات."
 description_zh: "为 Economic Policy 稿件构建或收紧支撑政策逻辑的概念框架或定量模型：保持模型简洁诚实且对政策读者可读，说清哪个假设驱动了核心数字，避免机械过度复杂。"
 examples_zh:
   - "我的 EP 实证结果需要模型映射到福利或政策成本，帮我搭一个简洁的框架"
   - "我的定量政策模型对非专家太晦涩，讨论人会问为什么要这么多机制，帮我精简并讲清关键假设"
-examples_ar:
-  - "استخدم نموذج Economic Policy لهذه المهمة"
-  - "ساعدني في تطبيق نموذج Economic Policy على مشروعي الحالي"
 ---
 
 # Theory and Model Craft (ecopol-theory-model)

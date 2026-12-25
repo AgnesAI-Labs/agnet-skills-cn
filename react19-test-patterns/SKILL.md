@@ -1,23 +1,17 @@
 ---
 name: react19-test-patterns
-name_ar: "أنماط اختبار React 19"
 name_zh: "React19 测试迁移"
-description_ar: "يوفر أنماطًا قبلية وبعدية لترحيل ملفات الاختبار إلى التوافق مع React 19، بما في ذلك استيرادات act() وإزالة Simulate وتغييرات عدد استدعاءات StrictMode."
 description: Provides before/after patterns for migrating test files to React 19 compatibility, including act() imports, Simulate removal, and StrictMode call count changes.
 description_zh: "迁移测试文件到 React 19 兼容的前后对照：act() 导入路径、Simulate 移除与 StrictMode 调用次数变化；按依赖层次排定的优先顺序修。升级后修测试时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Fix the act() import errors"
   - "Why do StrictMode tests fail now?"
 examples_zh:
   - "修一下 act() 的导入报错"
   - "为什么 StrictMode 下测试挂了？"
-examples_ar:
-  - "أصلح أخطاء استيراد act()"
-  - "لماذا تفشل اختبارات StrictMode الآن؟"
 author: GitHub
 version: 1.0.0
 tags:

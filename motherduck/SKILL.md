@@ -1,6 +1,5 @@
 ---
 name: motherduck
-name_ar: "MotherDuck"
 description: >-
   Expert guidance for MotherDuck, the serverless analytics platform built on
   DuckDB that combines local and cloud query execution. Helps developers run SQL
@@ -12,7 +11,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - duckdb
   - cloud
@@ -23,15 +21,11 @@ examples:
   - Use motherduck for this task
   - Help me apply motherduck to my current project
 name_zh: "MotherDuck 分析平台"
-description_ar: "إرشاد خبير لـ MotherDuck، منصة التحليلات بلا خادم المبنية على DuckDB التي تدمج تنفيذ الاستعلامات محليًا وسحابيًا. يساعد المطورين على تشغيل تحليلات SQL على بيانات مستضافة سحابيًا، ومشاركة مجموعات البيانات، وبناء خطوط بيانات هجينة محلية-سحابية بواجهة DuckDB المألوفة."
 description_zh: >-
   基于 DuckDB 的无服务器分析平台使用指南，结合本地与云端查询执行，帮助开发者对云端数据运行 SQL 分析、共享数据集并构建本地与云端混合的数据管道。
 examples_zh:
   - "用 MotherDuck 查询本地 Parquet 文件和云端数据做混合分析"
   - "把这份财务报表数据库共享给财务团队，让他们直接查 SQL"
-examples_ar:
-  - "استخدم MotherDuck لهذه المهمة"
-  - "ساعدني في تطبيق MotherDuck على مشروعي الحالي"
 ---
 
 # MotherDuck — Serverless DuckDB in the Cloud

@@ -1,23 +1,17 @@
 ---
 name: golang-testing
-name_ar: "اختبار Go"
 name_zh: "Go 测试实践"
-description_ar: "ممارسات أفضل لاختبار Go، تشمل الاختبارات القائمة على الجداول ومساعدات الاختبار وقياس الأداء وكشف حالات التعارض وتحليل التغطية وأنماط اختبار التكامل. استخدمه عند كتابة اختبارات Go أو تحسينها."
 description: Go testing best practices including table-driven tests, test helpers, benchmarking, race detection, coverage analysis, and integration testing patterns. Use when writing or improving Go tests.
 description_zh: "Go 测试最佳实践：表驱动测试、测试辅助函数、基准测试、竞态检测、覆盖率分析与集成测试模式。写或改进 Go 测试时使用。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 examples:
   - "Refactor these tests into table-driven form"
   - "Add benchmarks and race detection"
 examples_zh:
   - "把这些测试重构成表驱动风格"
   - "加上基准测试和竞态检测"
-examples_ar:
-  - "أعد هيكلة هذه الاختبارات إلى أسلوب الجداول"
-  - "أضف قياسات أداء وكشف حالات التعارض"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

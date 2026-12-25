@@ -1,6 +1,5 @@
 ---
 name: "implementing-network-segmentation-for-ot"
-name_ar: "تقسيم شبكة OT"
 description: >-
   'Implements OT network segmentation using VLANs, OT-aware firewalls, data diodes, and IEC 62443 zone/conduit architecture, with a traffic-baseline-driven design tool for migrating flat Purdue-model networks without disrupting operations. Use when segmenting a flat OT network into Purdue levels, deploying an IT/OT DMZ, or isolating safety instrumented systems from basic process control systems. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - network
   - segmentation
@@ -18,14 +16,10 @@ examples:
   - Use implementing network segmentation for ot for this task
   - Help me apply implementing network segmentation for ot to my current project
 name_zh: "OT 网络分段"
-description_ar: "ينفذ تقسيم شبكة OT باستخدام VLANs والجدران النارية المدركة لـ OT وثنائيات البيانات وبنية المناطق/القنوات IEC 62443، مع أداة تصميم قائمة على خط أساس حركة المرور لترحيل شبكات نموذج Purdue المسطحة دون تعطيل العمليات. يُستخدم عند تقسيم شبكة OT مسطحة إلى مستويات Purdue، أو نشر DMZ لـ IT/OT، أو عزل أنظمة السلامة الآلية عن أنظمة التحكم الأساسية بالعمليات."
 description_zh: "用 VLAN、OT 感知防火墙、数据二极管和 IEC 62443 区域与通道架构对 OT 网络分段，提供基于流量基线的设计工具，把扁平的 Purdue 模型网络迁移成分层结构而不中断生产。"
 examples_zh:
   - "把现在是扁平网络的工厂 OT 按 Purdue 层级分段，并设计 IT/OT DMZ"
   - "怎么把安全仪表系统 SIS 和基本过程控制系统从网络上隔离开？"
-examples_ar:
-  - "استخدم تقسيم شبكة OT لهذه المهمة"
-  - "ساعدني في تطبيق تقسيم شبكة OT على مشروعي الحالي"
 ---
 
 # Implementing Network Segmentation for OT

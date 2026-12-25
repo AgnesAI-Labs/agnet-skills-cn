@@ -1,23 +1,17 @@
 ---
 name: boost-prompt
-name_ar: "تحسين الموجزات"
 name_zh: "提示词精炼"
-description_ar: "سير عمل تفاعلي لتنقيح الموجزات: يستقصي النطاق والمخرجات والقيود؛ وينسخ markdown النهائي إلى الحافظة؛ ولا يكتب كودًا أبدًا. يتطلب إضافة Joyride."
 description: "Interactive prompt refinement workflow: interrogates scope, deliverables, constraints; copies final markdown to clipboard; never writes code. Requires the Joyride extension."
 description_zh: "交互式提示词精炼流程：追问任务范围、交付物与约束条件，最终把定稿 markdown 复制到剪贴板，全程不写代码。需要 Joyride 扩展。想把自己的模糊想法变成高质量任务提示词时使用。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 examples:
   - "Help me refine this task prompt"
   - "Interview me to sharpen my prompt"
 examples_zh:
   - "帮我把这条任务提示词打磨清楚"
   - "追问几个问题帮我把提示词写具体"
-examples_ar:
-  - "ساعدني في تنقيح موجز هذه المهمة"
-  - "قابلني لشحذ موجزي"
 author: GitHub
 version: 1.0.0
 tags:

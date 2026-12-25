@@ -1,6 +1,5 @@
 ---
 name: "jcrd-artifact-evaluation"
-name_ar: "تقييم المنتج — JCRD"
 description: >-
   在为《计算机研究与发展》(Journal of Computer Research and Development, JCRD) 稿件准备代码与数据可用性材料时调用。本刊未设独立的会议式 artifact evaluation 徽章体系，本技能讲清这一现状，并给出可迁移的最佳实践：双盲评审下的匿名代码/数据托管、诚实的可用性说明、目录结构与 README、许可与合规、录用后实名永久化，以及专题稿件可能的补充材料约定。适用于把一份 JCRD 稿件的代码、数据集与实验脚本整理到审稿人可核验、见刊后可复现的可用性水平的场景。
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jcrd
   - artifact
@@ -18,14 +16,10 @@ examples:
   - Use jcrd artifact evaluation for this task
   - Help me apply jcrd artifact evaluation to my current project
 name_zh: "《计算机研究与发展》代码与数据可用性"
-description_ar: "استخدمها عند إعداد مواد توفر الكود والبيانات لمخطوطة في Journal of Computer Research and Development (JCRD). لا تتبع المجلة نظام شارات تقييم المنتجات (artifact evaluation) المستقل بأسلوب المؤتمرات؛ توضح هذه المهارة ذلك الوضع وتقدّم أفضل الممارسات القابلة للنقل: استضافة الكود/البيانات مجهولة الهوية في المراجعة مزدوجة التعمية، وبيان توفر صادق، وهيكل الدليل وREADME، والترخيص والامتثال، وإزالة السرية الدائمة بعد القبول، والاتفاقيات المحتملة للمواد التكميلية لأعداد المواضيع الخاصة. مناسبة لتنظيم كود مخطوطة JCRD ومجموعات بياناتها وسكربتات تجاربها إلى مستوى توفر يمكن للمحكمين التحقق منه وإعادة إنتاجه بعد النشر."
 description_zh: "整理《计算机研究与发展》稿件需要的代码与数据可用性材料：该刊没有会议式制品评审徽章，按可迁移的最佳实践准备双盲匿名托管的代码数据、目录结构与 README、许可合规，以及录用后的实名永久化。"
 examples_zh:
   - "投《计算机研究与发展》要不要交 artifact evaluation 材料？帮我按该刊的实际情况准备代码数据可用性说明"
   - "双盲阶段代码仓库怎么匿名托管，录用后再换成永久链接？"
-examples_ar:
-  - "استخدم تقييم المنتج — JCRD لهذه المهمة"
-  - "ساعدني في تطبيق تقييم المنتج — JCRD على مشروعي الحالي"
 ---
 
 # 《计算机研究与发展》代码与数据可用性 (JCRD Artifact & Data Availability)

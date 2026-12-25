@@ -1,6 +1,5 @@
 ---
 name: "issta-topic-selection"
-name_ar: "اختيار موضوع ISSTA"
 description: >-
   Use when deciding whether a project is a strong ISSTA fit versus ICSE, FSE, ASE, ICST, PLDI/CAV, or an SE journal, identifying whether the contribution is a testing/analysis technique, characterizing its evaluation shape, and sharpening the framing before writing begins.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - issta
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use issta topic selection for this task
   - Help me apply issta topic selection to my current project
 name_zh: "ISSTA 选题定位"
-description_ar: "يُستخدم عند تقرير ما إذا كان المشروع مناسباً بقوة لـ ISSTA مقابل ICSE أو FSE أو ASE أو ICST أو PLDI/CAV أو مجلة هندسة البرمجيات، وتحديد ما إذا كانت المساهمة تقنية اختبار/تحليل، ووصف شكل تقييمها، وشحذ التأطير قبل بدء الكتابة."
 description_zh: "评估一个项目是否适合投 ISSTA，还是改投 ICSE、FSE、ASE、ICST、PLDI/CAV 或软件工程期刊：识别贡献是不是测试或分析技术、梳理评估形态，并在动笔前收紧论文定位。"
 examples_zh:
   - "我的静态分析工具论文投 ISSTA 还是 ASE 更合适？"
   - "帮我判断这个软件测试方向的贡献够不够 ISSTA 的选题标准"
-examples_ar:
-  - "استخدم اختيار موضوع ISSTA لهذه المهمة"
-  - "ساعدني في تطبيق اختيار موضوع ISSTA على مشروعي الحالي"
 ---
 
 # ISSTA Topic Selection

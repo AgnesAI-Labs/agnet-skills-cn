@@ -1,6 +1,5 @@
 ---
 name: "detecting-modbus-command-injection-attacks"
-name_ar: "كشف حقن أوامر Modbus"
 description: >-
   Detect command injection against Modbus TCP/RTU in ICS/SCADA environments by monitoring unauthorized writes, anomalous function codes, malformed frames, and deviations from communication baselines using ICS-aware IDS and deep packet inspection. Use when deploying IDS for Modbus OT networks, investigating unauthorized PLC register/coil changes, or responding to FrostyGoop-style Modbus attacks.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - modbus
   - command
@@ -19,14 +17,10 @@ examples:
   - Use detecting modbus command injection attacks for this task
   - Help me apply detecting modbus command injection attacks to my current project
 name_zh: "Modbus 命令注入攻击检测"
-description_ar: "اكتشف حقن الأوامر على Modbus TCP/RTU في بيئات ICS/SCADA بمراقبة الكتابات غير المصرح بها، وأكواد الوظائف الشاذة، والإطارات التالفة، والانحرافات عن خطوط أساس الاتصال باستخدام IDS واعي بـ ICS وفحص الحزم العميق. استخدمها عند نشر IDS لشبكات Modbus OT، أو التحقيق في تغييرات غير مصرح بها في سجلات/ملفات PLC، أو الاستجابة لهجمات Modbus بأسلوب FrostyGoop."
 description_zh: "在 ICS/SCADA 环境中监控 Modbus TCP/RTU 的未授权写入、异常功能码、畸形帧和通信基线偏离，结合工控感知 IDS 与深度包检测，识别并响应 FrostyGoop 类 Modbus 攻击。"
 examples_zh:
   - "分析这段 Modbus 流量里有没有未授权写 PLC 寄存器的操作"
   - "为变电站 Modbus 网络部署 IDS，检测异常功能码和畸形帧"
-examples_ar:
-  - "استخدم كشف حقن أوامر Modbus لهذه المهمة"
-  - "ساعدني في تطبيق كشف حقن أوامر Modbus على مشروعي الحالي"
 ---
 
 # Detecting Modbus Command Injection Attacks

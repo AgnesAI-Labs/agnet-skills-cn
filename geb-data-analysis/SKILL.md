@@ -1,6 +1,5 @@
 ---
 name: "geb-data-analysis"
-name_ar: "تحليل البيانات في GEB"
 description: >-
   Use when a Games and Economic Behavior (GEB) manuscript involves experimental data or numerical illustration — analyzing strategic-game experiments and building verified worked examples. Adapts analysis to GEB's game-theory nature, where data supports the theory rather than carrying a causal claim.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - geb
   - data
@@ -18,14 +16,10 @@ examples:
   - Use geb data analysis for this task
   - Help me apply geb data analysis to my current project
 name_zh: "《Games and Economic Behavior》数据分析"
-description_ar: "يُستخدم عندما تتضمن مخطوطة Games and Economic Behavior (GEB) بيانات تجريبية أو توضيحًا عدديًا — تحليل تجارب الألعاب الاستراتيجية وبناء أمثلة محلولة موثقة. يكيّف التحليل مع الطبيعة النظرية-الألعابية لـ GEB، حيث تدعم البيانات النظرية بدلًا من حمل ادعاء سببي."
 description_zh: "分析 Games and Economic Behavior 稿件中的策略博弈实验数据或数值示例，适配该刊以理论为主、数据服务于理论的特点，包括检验均衡预测、拟合 QRE、level-k 等行为模型并构建可验证的算例。"
 examples_zh:
   - "我的 GEB 实验数据该怎么检验观察到的选择是否符合均衡预测？"
   - "帮我为博弈论定理构造数值示例并检查计算过程可复核"
-examples_ar:
-  - "استخدم تحليل البيانات في GEB لهذه المهمة"
-  - "ساعدني في تطبيق تحليل البيانات في GEB على مشروعي الحالي"
 ---
 
 # Data & Numerical Analysis (geb-data-analysis)

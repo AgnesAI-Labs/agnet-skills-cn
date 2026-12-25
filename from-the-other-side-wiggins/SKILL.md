@@ -1,23 +1,17 @@
 ---
 name: from-the-other-side-wiggins
-name_ar: "من الجانب الآخر: Wiggins"
 name_zh: "Wiggins 协作画像"
-description_ar: "ملف سردي وتوليفي لـ Wiggins: أنماط التأطير والشرح والتواصل المراعي للجمهور لجلسات Ember."
 description: "Narrative and synthesis profile for Wiggins: framing, explanation, and audience-aware communication patterns for Ember sessions."
 description_zh: "Wiggins 的叙事与综合型协作画像：聚焦意义、框架与面向受众的沟通质量，供 Ember 会话使用。需要把复杂内容讲清楚时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Frame this like Wiggins would"
   - "Make the summary land for this audience"
 examples_zh:
   - "按 Wiggins 的框架来讲这件事"
   - "让总结贴合听众"
-examples_ar:
-  - "أطّر هذا كما يفعل Wiggins"
-  - "اجعل الملخص يُؤثّر في هذا الجمهور"
 author: GitHub
 version: 1.0.0
 tags:

@@ -1,6 +1,5 @@
 ---
 name: xunit-skill
-name_ar: "اختبارات xUnit.net بـ C#"
 description: >-
   Generates xUnit.net tests in C#. Covers Fact/Theory, constructor injection,
   IClassFixture, and FluentAssertions. Use when user mentions "xUnit", "[Fact]",
@@ -12,7 +11,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - xunit
   - skill
@@ -20,15 +18,11 @@ examples:
   - Use xunit skill for this task
   - Help me apply xunit skill to my current project
 name_zh: "xUnit.net 单元测试"
-description_ar: "يولّد اختبارات xUnit.net بـ C#. يغطي Fact/Theory، وحقن المُنشئ، وIClassFixture، وFluentAssertions. يُستخدم عندما يذكر المستخدم «xUnit»، «[Fact]»، «[Theory]»، «Assert.Equal»، «C# xUnit». يُفعَّل عند: «xUnit»، «[Fact]»، «[Theory]»، «Assert.Equal C#»، «xUnit.net»."
 description_zh: >-
   生成 C# 的 xUnit.net 测试，覆盖 Fact/Theory、构造函数注入、IClassFixture 共享上下文、断言和 FluentAssertions。
 examples_zh:
   - "给这个 C# 订单服务写一组带 Theory 参数化用例的 xUnit 测试"
   - "用 IClassFixture 共享数据库上下文并改写这些 xUnit 断言"
-examples_ar:
-  - "استخدم اختبارات xUnit.net بـ C# لهذه المهمة"
-  - "ساعدني في تطبيق اختبارات xUnit.net بـ C# على مشروعي الحالي"
 ---
 
 # xUnit.net Testing Skill

@@ -1,6 +1,5 @@
 ---
 name: red-green-proof
-name_ar: "إثبات الخطأ بالاختبار (Red-Green)"
 description: >-
   Turns a suspected bug into a proven one. Verify the cause against reality
   before claiming it, write a test that FAILS on the current code, apply the
@@ -17,7 +16,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - red
   - green
@@ -26,15 +24,11 @@ examples:
   - Use red green proof for this task
   - Help me apply red green proof to my current project
 name_zh: "红绿复现验证"
-description_ar: "يحوّل خطأً مشتبهًا به إلى خطأ مُثبت. تحقق من السبب مقابل الواقع قبل ادعائه، واكتب اختبارًا يفشل على الكود الحالي، وطبّق الإصلاح، وشاهده ينجح — ثم تراجع عن الإصلاح وتأكد أن الاختبار يعود للفشل، لأن اختبارًا ينجح في الحالتين لا يثبت شيئًا. عند استدعائه مجردًا بعد محادثة تصحيح، يأخذ الهدف من السياق بدلًا من السؤال. استخدمه عند إصلاح خطأ أو التحقيق في حادث أو تقوية منطقة متقلبة، أو عند طلب «إضافة اختبارات تكشف الخطأ». يُفعّل عند «/red-green-proof» أو «أثبت الخطأ» أو «red-green» أو «اجعل الاختبار يفشل أولًا» أو «هل هذا الاختبار ضروري» أو «اكشف الخطأ باختبار»."
 description_zh: >-
   把疑似缺陷变成经过证实的缺陷：先核对根因，写一个在当前代码上会失败的测试，修复后确认通过，再撤销修复确认测试重新变红，证明测试确实与缺陷绑定。
 examples_zh:
   - "这个 bug 我修好了，帮我走一遍红绿流程确认测试真的能复现它"
   - "帮我把这个偶发失败的测试改成先失败后通过的证明流程"
-examples_ar:
-  - "استخدم إثبات الخطأ بالاختبار (Red-Green) لهذه المهمة"
-  - "ساعدني في تطبيق إثبات الخطأ بالاختبار (Red-Green) على مشروعي الحالي"
 ---
 
 # Red-Green-Proof

@@ -1,6 +1,5 @@
 ---
 name: "acm-interactive-surfaces-and-spaces"
-name_ar: "مؤتمر ISS للأسطح التفاعلية"
 description: >-
   Use when targeting ACM Interactive Surfaces and Spaces (ISS) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for interactive surfaces.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - acm
   - interactive
@@ -19,14 +17,10 @@ examples:
   - Use acm interactive surfaces and spaces for this task
   - Help me apply acm interactive surfaces and spaces to my current project
 name_zh: "ACM ISS 会议匹配"
-description_ar: "يُستخدم عند استهداف ACM Interactive Surfaces and Spaces (ISS) أو تقرير مدى ملاءمة مخطوطة علوم حاسوب لهذا المحفل. يضبط ملاءمة المؤتمر، والتأطير، وعتبة الأدلة، وفحوص دورة التقديم، وموقف الرد، ومخاطر الرفض السريع (desk-reject) للأسطح التفاعلية."
 description_zh: "交互表面、桌面系统、空间界面、触控与实体显示论文的 ACM ISS 评估：强调硬件、交互技术与用户任务三者匹配的证据，并给出定位改写、投稿周期核查、审稿回复准备和桌拒风险提示。"
 examples_zh:
   - "我这篇大屏触控协作界面研究适合投 ISS 吗？"
   - "帮我按 ISS 的要求补全这篇桌面交互论文的硬件与用户任务评估"
-examples_ar:
-  - "استخدم مؤتمر ISS للأسطح التفاعلية لهذه المهمة"
-  - "ساعدني في تطبيق مؤتمر ISS للأسطح التفاعلية على مشروعي الحالي"
 ---
 
 # ACM Interactive Surfaces and Spaces (ISS)

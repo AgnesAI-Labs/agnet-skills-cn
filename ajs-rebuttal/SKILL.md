@@ -1,6 +1,5 @@
 ---
 name: "ajs-rebuttal"
-name_ar: "ردّ AJS"
 description: >-
   Use when responding to an American Journal of Sociology (AJS) decision — an R&R response letter to multiple double-blind reviewers and the editor, or an author Reply to a published Comment in AJS's Comment-and-Reply tradition. Structures a persuasive, evidence-based response; it does not fabricate results or contact editors.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ajs
   - rebuttal
@@ -17,14 +15,10 @@ examples:
   - Use ajs rebuttal for this task
   - Help me apply ajs rebuttal to my current project
 name_zh: "《American Journal of Sociology》审稿回复"
-description_ar: "يُستخدم عند الرد على قرار American Journal of Sociology (AJS) — خطاب رد R&R لعدة محكمين مزدوجي الإخفاء والمحرر، أو ردّ مؤلف (Reply) على تعليق منشور في تقليد Comment-and-Reply في AJS. يهيكل ردًا مقنعًا قائمًا على الأدلة؛ ولا يختلق نتائج أو يتواصل مع المحررين."
 description_zh: "应对 AJS 的修改重投（R&R）决策信，撰写面向多位匿名审稿人与编辑的逐条回复信，也适用于 AJS 传统的 Comment 与作者 Reply 往来，强调冷静、具体、以证据回应。"
 examples_zh:
   - "收到 AJS 的 R&R，帮我写逐条回应审稿人和编辑的回复信"
   - "我要对 AJS 上一篇 Comment 写作者 Reply，帮我组织论点和语气"
-examples_ar:
-  - "استخدم ردّ AJS لهذه المهمة"
-  - "ساعدني في تطبيق ردّ AJS على مشروعي الحالي"
 ---
 
 # Rebuttal & Reply (ajs-rebuttal)

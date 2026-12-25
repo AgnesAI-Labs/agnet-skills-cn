@@ -1,6 +1,5 @@
 ---
 name: "cre-tables-figures"
-name_ar: "جداول وأشكال CRE"
 description: >-
   Use when finalizing regression tables and figures for a 《中国农村经济》 manuscript. Enforces three-line table style, footnote conventions, column-count discipline, and figure aesthetics. 本技能服务于《中国农村经济》(China Rural Economy, CRE)。
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cre
   - tables
@@ -18,14 +16,10 @@ examples:
   - Use cre tables figures for this task
   - Help me apply cre tables figures to my current project
 name_zh: "《中国农村经济》图表规范"
-description_ar: "استخدمه عند إنهاء جداول الانحدار والأشكال لمخطوطة في 《中国农村经济》. يفرض نمط الجدول ثلاثي الخطوط، واصطلاحات الحواشي السفلية، وانضباط عدد الأعمدة، وجماليات الأشكال. هذه المهارة تخدم 《中国农村经济》(China Rural Economy, CRE)."
 description_zh: "为《中国农村经济》稿件定稿回归表和图形，执行三线表、脚注惯例和列数控制，避免边框阴影、Stata 截图和分辨率不足等常见问题。"
 examples_zh:
   - "我的回归表列数太多，按《中国农村经济》三线表规范精简一下"
   - "帮我把 Stata 截图换成出版级图形并在表注写清显著性水平"
-examples_ar:
-  - "استخدم جداول وأشكال CRE لهذه المهمة"
-  - "ساعدني في تطبيق جداول وأشكال CRE على مشروعي الحالي"
 ---
 
 # 表格与图形（cre-tables-figures）

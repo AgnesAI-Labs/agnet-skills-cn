@@ -1,6 +1,5 @@
 ---
 name: "bjps-review-process"
-name_ar: "عملية مراجعة BJPS"
 description: >-
   Use to understand how the British Journal of Political Science (BJPS) evaluates a manuscript — double-blind review with at least two referees, the desk screen, decision categories, and what reviewers are asked to weigh. Sets expectations and shapes the paper to survive review; it does not contact editors.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - bjps
   - review
@@ -18,14 +16,10 @@ examples:
   - Use bjps review process for this task
   - Help me apply bjps review process to my current project
 name_zh: "《British Journal of Political Science》审稿流程"
-description_ar: "تُستخدم لفهم كيفية تقييم British Journal of Political Science (BJPS) للمخطوطة — مراجعة مزدوجة التعمية بمحكّمين اثنين على الأقل، والفحص المكتبي، وفئات القرار، وما يُطلب من المراجعين موازنته. يضبط التوقعات ويشكّل البحث ليصمد أمام المراجعة؛ ولا يتواصل مع المحررين."
 description_zh: "解释 British Journal of Political Science 的双盲评审流程，通常至少两位审稿人加编辑团队初筛，梳理决策类别和审稿人关注点，帮助稿件避开编辑桌拒。"
 examples_zh:
   - "BJPS 的 desk screen 和双盲评审流程是怎样的？"
   - "收到 BJPS 的 decision letter 了，帮我解读编辑和审稿人信号"
-examples_ar:
-  - "استخدم عملية مراجعة BJPS لهذه المهمة"
-  - "ساعدني في تطبيق عملية مراجعة BJPS على مشروعي الحالي"
 ---
 
 # Review Process (bjps-review-process)

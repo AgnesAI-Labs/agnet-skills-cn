@@ -1,6 +1,5 @@
 ---
 name: prompt-guard
-name_ar: "حارس الأوامر"
 description: >-
   Meta's 86M prompt injection and jailbreak detector. Filters malicious prompts
   and third-party data for LLM apps. 99%+ TPR, <1% FPR. Fast (<2ms GPU).
@@ -12,7 +11,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - safety alignment
   - prompt injection
@@ -24,15 +22,11 @@ examples:
   - Use prompt guard for this task
   - Help me apply prompt guard to my current project
 name_zh: "Prompt Guard 注入检测"
-description_ar: "كاشف حقن الأوامر والهروب من القيود من Meta بسعة 86M. يرشّح الأوامر الخبيثة وبيانات الطرف الثالث لتطبيقات نماذج اللغة. معدل كشف إيجابي 99%+، ومعدل إنذار خاطئ أقل من 1%. سريع (أقل من 2ms على GPU). متعدد اللغات (8 لغات). يُنشر عبر HuggingFace أو المعالجة الدفعية لأمن RAG."
 description_zh: >-
   Meta 的 86M 参数提示词注入与越狱检测模型，可过滤用户输入、第三方数据和 RAG 检索文档，支持多语言，延迟低于 2 毫秒，可用 HuggingFace 或批量处理方式部署。
 examples_zh:
   - "帮我用 Prompt Guard 过滤用户输入里的越狱尝试"
   - "给 RAG 流程加一层批量检测，拦截检索文档中夹带的指令注入"
-examples_ar:
-  - "استخدم حارس الأوامر لهذه المهمة"
-  - "ساعدني في تطبيق حارس الأوامر على مشروعي الحالي"
 ---
 
 # Prompt Guard - Prompt Injection & Jailbreak Detection

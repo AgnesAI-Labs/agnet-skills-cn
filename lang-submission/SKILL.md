@@ -1,6 +1,5 @@
 ---
 name: "lang-submission"
-name_ar: "التقديم إلى مجلة Language"
 description: >-
   Use when running the final pre-submission preflight for Language (LSA) via the Cambridge University Press ScholarOne portal — double-anonymous anonymization, the section and word-limit rules (General Research Article ≤18,000 words; Review Article ≤5,000), the abstract, Leipzig glossing, IPA, the Language Style Sheet, figure alt text, and open-access status. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - lang
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use lang submission for this task
   - Help me apply lang submission to my current project
 name_zh: "《Language》投稿检查"
-description_ar: "استخدم هذه المهارة عند إجراء الفحص النهائي قبل التقديم إلى مجلة Language عبر بوابة Cambridge University Press ScholarOne — إخفاء التعمية المزدوجة، وقواعد القسم وحدود الكلمات (مقال بحثي عام ≤18,000 كلمة؛ مقال مراجعة ≤5,000)، والملخص، وشرح Leipzig، وIPA، ودليل أسلوب Language، والنص البديل للأشكال، وحالة الوصول المفتوح. فحوص نهائية؛ ولا تصوغ المحتوى."
 description_zh: "在剑桥大学出版社 ScholarOne 提交《Language》稿件前的最终预检，检查双盲匿名化与自引暴露、栏目与字数限制（普通研究论文不超过 18000 词、综述不超过 5000 词）、摘要、莱比锡标注、IPA、期刊体例、图片替代文本和开放获取状态。"
 examples_zh:
   - "帮我检查 Language 投稿 PDF 的匿名化和字数是否达标"
   - "我准备在 ScholarOne 交 Language，帮我核对莱比锡标注和期刊体例"
-examples_ar:
-  - "استخدم التقديم إلى مجلة Language لهذه المهمة"
-  - "ساعدني في تطبيق التقديم إلى مجلة Language على مشروعي الحالي"
 ---
 
 # Submission Preflight (lang-submission)

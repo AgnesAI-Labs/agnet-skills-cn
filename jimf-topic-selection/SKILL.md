@@ -1,6 +1,5 @@
 ---
 name: "jimf-topic-selection"
-name_ar: "اختيار الموضوع — JIMF"
 description: >-
   Use when deciding whether a question belongs at the Journal of International Money and Finance (JIMF) and how to frame it as international monetary/financial economics. Tests scope and the international margin; it does not invent evidence, exemplars, or citations.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jimf
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use jimf topic selection for this task
   - Help me apply jimf topic selection to my current project
 name_zh: "《Journal of International Money and Finance》选题定位"
-description_ar: "استخدمها عند تقرير ما إذا كان سؤال ينتمي إلى Journal of International Money and Finance (JIMF) وكيف تؤطره كاقتصاد نقدي/مالي دولي. تختبر النطاق والهامش الدولي؛ ولا تختلق أدلة أو أمثلة أو استشهادات."
 description_zh: "判断一个问题是否属于 JIMF 而非 JIE、JME、JMCB 或 JFE，检验国际或跨境维度是否承重，并把国内结果恰当地转成国际货币金融问题。"
 examples_zh:
   - "这个跨境银行流动的题目投 JIMF 还是 JMCB，帮我看国际维度是否够硬"
   - "我的结果去掉汇率后几乎不剩东西了，帮我判断它还算不算国际货币金融选题"
-examples_ar:
-  - "استخدم اختيار الموضوع — JIMF لهذه المهمة"
-  - "ساعدني في تطبيق اختيار الموضوع — JIMF على مشروعي الحالي"
 ---
 
 # Topic Selection (jimf-topic-selection)

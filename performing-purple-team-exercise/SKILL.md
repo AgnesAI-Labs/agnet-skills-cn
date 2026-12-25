@@ -1,6 +1,5 @@
 ---
 name: "performing-purple-team-exercise"
-name_ar: "تمرين الفريق البنفسجي"
 description: >-
   'Performs purple team exercises by coordinating red team adversary emulation with blue team detection validation using MITRE ATT&CK-mapped attack scenarios, real-time detection testing, and collaborative gap remediation. Use when SOC teams need to validate detection capabilities, improve analyst skills, and close detection gaps through structured offensive-defensive collaboration. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - purple
   - team
@@ -18,14 +16,10 @@ examples:
   - Use performing purple team exercise for this task
   - Help me apply performing purple team exercise to my current project
 name_zh: "紫队对抗演练"
-description_ar: "ينفّذ تمارين الفريق البنفسجي بتنسيق محاكاة الخصم من الفريق الأحمر مع التحقق من الكشف من الفريق الأزرق باستخدام سيناريوهات هجوم مرتبطة بـ MITRE ATT&CK، واختبار الكشف الفوري، ومعالجة الفجوات تعاونيًا. استخدمه عندما تحتاج فرق SOC إلى التحقق من قدرات الكشف، وتحسين مهارات المحللين، وسد فجوات الكشف عبر تعاون هجومي-دفاعي منظم."
 description_zh: "协调红队攻击模拟与蓝队检测验证，使用映射到 MITRE ATT&CK 的攻击场景开展实时检测测试和协同复盘，帮助 SOC 验证检测能力、提升分析员技能并补齐检测盲区。"
 examples_zh:
   - "组织一次紫队演练，用 ATT&CK 场景验证我们的检测规则是否真能触发"
   - "新 SIEM 刚迁移完，帮我设计一轮红蓝协同的检测覆盖验证演练"
-examples_ar:
-  - "استخدم تمرين الفريق البنفسجي لهذه المهمة"
-  - "ساعدني في تطبيق تمرين الفريق البنفسجي على مشروعي الحالي"
 ---
 # Performing Purple Team Exercise
 

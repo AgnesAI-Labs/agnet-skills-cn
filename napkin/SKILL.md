@@ -1,23 +1,17 @@
 ---
 name: napkin
-name_ar: "Napkin"
 name_zh: "可视化白板"
-description_ar: "تعاون لوح أبيض بصري لـ Copilot CLI. ينشئ لوحًا أبيض تفاعليًا يُفتح في متصفحك — ارسم وسجّل وأضف ملاحظات لاصقة، ثم شارك كل شيء مع Copilot. يرى Copilot رسوماتك ونصك، ويرد بالتحليل والاقتراحات والأفكار."
 description: Visual whiteboard collaboration for Copilot CLI. Creates an interactive whiteboard that opens in your browser — draw, sketch, add sticky notes, then share everything back with Copilot. Copilot sees your drawings and text, and responds with analysis, suggestions, and ideas.
 description_zh: "Copilot CLI 的可视化白板协作：在浏览器打开交互白板，用户可画图、做草稿、贴便利贴，代理读取白板内容并回应分析、建议与想法。想和代理画图讨论时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 examples:
   - "Open the whiteboard so we can sketch together"
   - "Read my sketches and suggest an approach"
 examples_zh:
   - "开个白板我们一起画"
   - "看一下我画的草图给点建议"
-examples_ar:
-  - "افتح اللوح الأبيض لنرسم معًا"
-  - "اقرأ رسوماتي واقترح منهجًا"
 author: GitHub
 version: 1.0.0
 tags:

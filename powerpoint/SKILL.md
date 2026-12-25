@@ -1,6 +1,5 @@
 ---
 name: powerpoint
-name_ar: "إنشاء ملفات PowerPoint وتحريرها"
 description: >-
   Creates, edits, and reads PowerPoint (.pptx) files programmatically with the
   python-pptx library. Use when a user asks to generate a PPTX, modify slides,
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 tags:
   - powerpoint
   - pptx
@@ -24,15 +22,11 @@ examples:
   - Use powerpoint for this task
   - Help me apply powerpoint to my current project
 name_zh: "PowerPoint 文件处理"
-description_ar: "ينشئ ملفات PowerPoint (.pptx) ويحرّرها ويقرأها برمجيًا باستخدام مكتبة python-pptx. يُستخدم عندما يطلب المستخدم إنشاء ملف PPTX أو تعديل الشرائح أو استخراج النص من عرض تقديمي أو إضافة مخططات أو جداول إلى PowerPoint أو بناء الشرائح من البيانات أو تحويل المحتوى إلى PPTX أو أتمتة إنشاء ملفات PowerPoint."
 description_zh: >-
   使用 python-pptx 以编程方式创建、读取和编辑 PowerPoint 文件，支持幻灯片、文本格式、图片、表格、图表、形状、版式和演讲者备注，无需安装 PowerPoint 即可直接操作 Open XML。
 examples_zh:
   - "用 python-pptx 根据这份 JSON 销售数据生成一份 PPTX 报告"
   - "批量更新这批 PPTX 模板里的公司 Logo 和字体样式"
-examples_ar:
-  - "استخدم إنشاء ملفات PowerPoint وتحريرها لهذه المهمة"
-  - "ساعدني في تطبيق إنشاء ملفات PowerPoint وتحريرها على مشروعي الحالي"
 ---
 
 # PowerPoint

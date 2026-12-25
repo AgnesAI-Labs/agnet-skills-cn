@@ -1,23 +1,17 @@
 ---
 name: cloud-design-patterns
-name_ar: "أنماط تصميم السحابة"
 name_zh: "云设计模式"
-description_ar: "أنماط تصميم السحابة لمعمارية الأنظمة الموزعة تغطي 42 نمطًا معياريًا عبر فئات الموثوقية والأداء والمراسلة والأمان والنشر. تُستخدم عند تصميم أو مراجعة أو تنفيذ معماريات الأنظمة الموزعة."
 description: Cloud design patterns for distributed systems architecture covering 42 industry-standard patterns across reliability, performance, messaging, security, and deployment categories. Use when designing, reviewing, or implementing distributed system architectures.
 description_zh: "42 个行业标准云设计模式，覆盖可靠性、性能、消息、安全与部署五大类别，用于分布式系统架构设计。设计或评审分布式架构时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 examples:
   - "Which pattern fits our retry scenario?"
   - "Review this architecture against cloud patterns"
 examples_zh:
   - "我们的重试场景该用哪个模式？"
   - "用云设计模式评审一下这个架构"
-examples_ar:
-  - "أي نمط يناسب سيناريو إعادة المحاولة لدينا؟"
-  - "راجع هذه المعمارية مقابل أنماط السحابة"
 author: GitHub
 version: 1.0.0
 tags:

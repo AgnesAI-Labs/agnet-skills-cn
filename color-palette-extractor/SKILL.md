@@ -1,6 +1,5 @@
 ---
 name: color-palette-extractor
-name_ar: "مستخرج لوحات الألوان"
 description: >-
   Extract color palettes from images, websites, or designs. Identifies dominant
   colors, generates complementary schemes, and exports in multiple formats (HEX,
@@ -12,7 +11,6 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - color
   - palette
@@ -21,15 +19,11 @@ examples:
   - Use color palette extractor for this task
   - Help me apply color palette extractor to my current project
 name_zh: "配色方案提取"
-description_ar: "استخرج لوحات الألوان من الصور أو المواقع أو التصاميم. يحدد الألوان السائدة، ويولّد مخططات متكاملة، ويصدّر بتنسيقات متعددة (HEX، RGB، HSL، Tailwind، متغيرات CSS). استخدمه عندما يحتاج المستخدمون إلى مخططات ألوان من الصور أو ألوان علامة تجارية أو لوحات أنظمة تصميم."
 description_zh: >-
   从图片、网站或设计稿中提取主色并生成配色方案，识别主色、推导互补配色，支持导出 HEX、RGB、HSL、Tailwind 和 CSS 变量等格式。
 examples_zh:
   - "从这张产品截图里提取配色，生成一套可以直接用的 Tailwind 色板"
   - "分析这个网站的 CSS，告诉我它的品牌主色和辅助色是什么"
-examples_ar:
-  - "استخدم مستخرج لوحات الألوان لهذه المهمة"
-  - "ساعدني في تطبيق مستخرج لوحات الألوان على مشروعي الحالي"
 ---
 
 # Color Palette Extractor

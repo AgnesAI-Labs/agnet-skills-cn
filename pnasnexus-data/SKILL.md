@@ -1,6 +1,5 @@
 ---
 name: "pnasnexus-data"
-name_ar: "بيانات PNAS Nexus"
 description: >-
   Use to build PNAS Nexus's Data and Code Availability — mandatory public-repository deposition of all materials, data, code, and protocols upon publication, retention of raw unprocessed images, accession numbers/DOIs, the [dataset] citation tag, and a compliant availability statement. "Available on request" alone is not sufficient, and failure can be grounds for rejection or retraction.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - pnasnexus
   - data
@@ -17,14 +15,10 @@ examples:
   - Use pnasnexus data for this task
   - Help me apply pnasnexus data to my current project
 name_zh: "《PNAS Nexus》数据与代码可用性"
-description_ar: "يُستخدم لبناء قسم توافر البيانات والتعليمات البرمجية في PNAS Nexus — الإيداع العام الإلزامي لجميع المواد والبيانات والبرمجيات والبروتوكولات عند النشر، والاحتفاظ بالصور الخام غير المعالجة، وأرقام الانضمام/DOIs، ووسم الاستشهاد [dataset]، وبيان توافر مطابق. لا يكفي «متاح عند الطلب» وحده، وقد يكون الفشل سبباً للرفض أو السحب."
 description_zh: "撰写 PNAS Nexus 强制要求的数据与代码可用性声明：说明材料、数据、代码和分析脚本如何存入公共仓库、原始未处理图像如何保留、登录号和 DOI 如何给出，并处理“仅应要求提供”不被接受的情况。"
 examples_zh:
   - "PNAS Nexus 要求把所有代码和数据公开，帮我写 Data and Code Availability 声明"
   - "我的数据声明只写了 available on request，怎么改才符合 PNAS Nexus 要求？"
-examples_ar:
-  - "استخدم بيانات PNAS Nexus لهذه المهمة"
-  - "ساعدني في تطبيق بيانات PNAS Nexus على مشروعي الحالي"
 ---
 
 # Data & Code Availability (pnasnexus-data)

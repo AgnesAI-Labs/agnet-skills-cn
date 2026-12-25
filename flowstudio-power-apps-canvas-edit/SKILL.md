@@ -1,23 +1,17 @@
 ---
 name: flowstudio-power-apps-canvas-edit
-name_ar: "تعديل تطبيقات Power Apps"
 name_zh: "Power Apps 画布编辑"
-description_ar: "بناء تطبيقات Power Apps اللوحية وتعديلها عبر FlowStudio MCP: إنشاء التطبيقات، وإضافة الشاشات وعناصر التحكم وتغيير أنماطها، وكتابة Power Fx، وبناء المعارض، وربط Dataverse وSharePoint والموصلات والتدفقات، وكلها كتعديلات مسماة يتحقق منها الخادم. حمّل هذه المهارة عند الطلب لـ: إنشاء تطبيق، إضافة شاشة أو عنصر تحكم أو تعديله، كتابة أو إصلاح صيغة Power Fx، إضافة معرض أو جدول، ربط مصدر بيانات أو تدفق، إصلاح تخطيط، أو تحسين درجة جودة التطبيق. يتطلب اشتراك FlowStudio MCP؛ انظر https://mcp.flowstudio.app"
 description: "Build and change Power Apps canvas apps through FlowStudio MCP: create apps, add and restyle screens and controls, write Power Fx, build galleries, and connect Dataverse, SharePoint, connectors and flows, all as named edits the server checks. Load this skill when asked to: create an app, add or change a screen or control, write or fix a Power Fx formula, add a gallery or table, connect a data source or flow, fix a layout, or improve an app's quality score. Requires a FlowStudio MCP subscription; see https://mcp.flowstudio.app"
 description_zh: "通过 FlowStudio MCP 构建和修改 Power Apps 画布应用：创建应用、增改屏幕与控件、写 Power Fx、做库和表格、连接 Dataverse/SharePoint/连接器与流，全部以具名编辑提交并由服务端校验。需要 FlowStudio MCP 订阅。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 examples:
   - "Create a canvas app for expense approvals"
   - "Add a gallery bound to SharePoint"
 examples_zh:
   - "建一个报销审批的画布应用"
   - "加一个绑定 SharePoint 的库"
-examples_ar:
-  - "أنشئ تطبيق لوحة لاعتمادات المصروفات"
-  - "أضف معرضًا مرتبطًا بـ SharePoint"
 author: GitHub
 version: 1.0.0
 tags:

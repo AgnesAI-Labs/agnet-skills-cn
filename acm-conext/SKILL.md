@@ -1,6 +1,5 @@
 ---
 name: "acm-conext"
-name_ar: "ACM CoNEXT"
 description: >-
   Use when targeting ACM CoNEXT (CoNEXT) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for networking.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - acm
   - conext
@@ -17,14 +15,10 @@ examples:
   - Use acm conext for this task
   - Help me apply acm conext to my current project
 name_zh: "ACM CoNEXT 会议匹配"
-description_ar: "يُستخدم عند استهداف ACM CoNEXT (CoNEXT) أو تقرير مدى ملاءمة مخطوطة علوم حاسوب لهذا المحفل. يضبط ملاءمة المؤتمر، والتأطير، وعتبة الأدلة، وفحوص دورة التقديم، وموقف الرد، ومخاطر الرفض السريع (desk-reject) للشبكات."
 description_zh: "判断新兴网络技术、互联网测量、网络系统与协议论文是否适合投 ACM CoNEXT——它看重聚焦的网络创新和测量/实现证据；同时给出定位改写、投稿周期检查、rebuttal 应对与桌拒风险。"
 examples_zh:
   - "我这篇网络测量和协议设计论文投 CoNEXT 还是 SIGCOMM 更合适？"
   - "帮我按 CoNEXT 的要求补强这篇互联网测量论文的评估部分"
-examples_ar:
-  - "استخدم ACM CoNEXT لهذه المهمة"
-  - "ساعدني في تطبيق ACM CoNEXT على مشروعي الحالي"
 ---
 
 # ACM CoNEXT (CoNEXT)

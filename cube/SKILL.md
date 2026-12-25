@@ -1,6 +1,5 @@
 ---
 name: cube
-name_ar: "Cube"
 description: >-
   Cube is an open-source semantic layer that sits between a data warehouse and
   analytics applications and serves governed metrics over REST, GraphQL and SQL
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - semantic-layer
   - analytics
@@ -24,15 +22,11 @@ examples:
   - Use cube for this task
   - Help me apply cube to my current project
 name_zh: "Cube 语义层"
-description_ar: "Cube طبقة دلالية مفتوحة المصدر تقع بين مستودع البيانات وتطبيقات التحليلات وتقدم مقاييس محكومة عبر REST وGraphQL وSQL APIs. استخدمه عندما يطلب مستخدم تعريف مكعبات ومقاييس وأبعاد، أو إضافة تجميعات مسبقة، أو بناء API للمقاييس أو تحليلات مدمجة، أو إعداد أمان صفوف متعدد المستأجرين، أو الاستعلام من Cube عبر React أو REST API."
 description_zh: >-
   Cube 是位于数据仓库与分析应用之间的开源语义层，用代码定义 cube、度量和维度，通过 REST、GraphQL 和兼容 SQL 的 API 提供受管控的指标查询，支持预聚合、缓存与多租户行级安全。
 examples_zh:
   - "在 Cube 里给 orders 表定义 cube，加上月度营收度量和按区域的预聚合"
   - "让 Cube 的指标 API 支持多租户，每个客户只能看到自己的数据"
-examples_ar:
-  - "استخدم Cube لهذه المهمة"
-  - "ساعدني في تطبيق Cube على مشروعي الحالي"
 ---
 
 # Cube — Semantic Layer for Analytics

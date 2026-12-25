@@ -1,6 +1,5 @@
 ---
 name: "jbes-data-analysis"
-name_ar: "تحليل البيانات — JBES"
 description: >-
   Use when building the Monte Carlo evidence and the substantive empirical application for a Journal of Business & Economic Statistics (JBES) methods paper. Designs and audits the simulation study and the real-data analysis; it does not derive the asymptotic theory (see jbes-identification-strategy).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jbes
   - data
@@ -18,14 +16,10 @@ examples:
   - Use jbes data analysis for this task
   - Help me apply jbes data analysis to my current project
 name_zh: "《Journal of Business & Economic Statistics》数据分析"
-description_ar: "استخدمها عند بناء أدلة Monte Carlo والتطبيق التجريبي الجوهري لورقة منهجية في Journal of Business & Economic Statistics (JBES). تصمم وتدقق دراسة المحاكاة وتحليل البيانات الحقيقية؛ ولا تستنبط النظرية المقاربة (انظر jbes-identification-strategy)."
 description_zh: "为《Journal of Business & Economic Statistics》（JBES）方法论文设计并审查蒙特卡洛模拟和实质性实证应用，选择 DGP、基线和应用场景以展示方法在有限样本和真实数据上的表现；不负责推导渐近理论。"
 examples_zh:
   - "我的 JBES 方法论文模拟实验太单薄，帮我设计能展示方法优劣的蒙特卡洛研究和应用"
   - "审稿人质疑方法在真实数据上是否有效，帮我改进实证应用部分"
-examples_ar:
-  - "استخدم تحليل البيانات — JBES لهذه المهمة"
-  - "ساعدني في تطبيق تحليل البيانات — JBES على مشروعي الحالي"
 ---
 
 # Monte Carlo & Empirical Application (jbes-data-analysis)

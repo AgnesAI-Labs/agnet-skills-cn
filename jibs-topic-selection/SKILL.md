@@ -1,6 +1,5 @@
 ---
 name: "jibs-topic-selection"
-name_ar: "اختيار الموضوع — JIBS"
 description: >-
   Use when choosing or sharpening a research question for a Journal of International Business Studies (JIBS) manuscript — testing whether it is a genuine international-business phenomenon with country/culture as a level of analysis, and whether JIBS (vs. AMJ/SMJ/JWB) is the right venue. Locks the question; it does not build the mechanism (jibs-theory-development).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jibs
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use jibs topic selection for this task
   - Help me apply jibs topic selection to my current project
 name_zh: "《Journal of International Business Studies》选题定位"
-description_ar: "استخدمها عند اختيار أو صقل سؤال بحثي لمخطوطة Journal of International Business Studies (JIBS) — باختبار ما إذا كانت ظاهرة أعمال دولية حقيقية بمستوى تحليل قائم على البلد/الثقافة، وما إذا كانت JIBS (مقابل AMJ/SMJ/JWB) هي المنفذ الصحيح. تثبّت السؤال؛ ولا تبني الآلية (jibs-theory-development)."
 description_zh: "判断一个研究问题是否构成真正的国际商务现象、是否把国家或文化作为分析层次，并比较 JIBS 与 AMJ、SMJ、JWB 等相邻期刊的契合度，从而锁定选题。"
 examples_zh:
   - "帮我判断这个跨国公司子公司选题够不够投 JIBS，还是 JWB 更合适"
   - "我只做了一个国家的样本，这样算不算国际商务研究，该怎么改成 JIBS 选题"
-examples_ar:
-  - "استخدم اختيار الموضوع — JIBS لهذه المهمة"
-  - "ساعدني في تطبيق اختيار الموضوع — JIBS على مشروعي الحالي"
 ---
 
 # Phenomenon-Driven Topic Selection (jibs-topic-selection)

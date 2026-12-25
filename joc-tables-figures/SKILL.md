@@ -1,6 +1,5 @@
 ---
 name: "joc-tables-figures"
-name_ar: "الجداول والأشكال — JoC"
 description: >-
   Use when building tables and figures for a Journal of Communication (JoC) manuscript so exhibits are self-contained, accessible, APA-formatted, and counted toward the page budget correctly. JoC's 35-page limit includes tables and figures, so exhibits must earn their space. Designs exhibits; it does not run the analysis.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - joc
   - tables
@@ -18,14 +16,10 @@ examples:
   - Use joc tables figures for this task
   - Help me apply joc tables figures to my current project
 name_zh: "《Journal of Communication》图表制作"
-description_ar: "استخدمها عند بناء جداول وأشكال لمخطوطة Journal of Communication (JoC) بحيث تكون العروض مستقلة ومتاحة وبصيغة APA وتحسب بشكل صحيح ضمن ميزانية الصفحات. حد 35 صفحة في JoC يشمل الجداول والأشكال، لذا يجب أن تستحق العروض مساحتها. تصمم العروض؛ ولا تجري التحليل."
 description_zh: "设计《Journal of Communication》（JoC）稿件中自包含、无障碍且符合 APA 格式的表格与图，并正确计入 35 页正文页数预算——该上限包括摘要、正文、参考文献、表格、图和尾注，图表必须值得占版面。"
 examples_zh:
   - "我的 JoC 论文超了 35 页，帮我把图表整理到正文还是补充材料的合理分配"
   - "帮我把这张传播效果图改成 APA 格式且对读者无障碍"
-examples_ar:
-  - "استخدم الجداول والأشكال — JoC لهذه المهمة"
-  - "ساعدني في تطبيق الجداول والأشكال — JoC على مشروعي الحالي"
 ---
 
 # Tables & Figures (joc-tables-figures)

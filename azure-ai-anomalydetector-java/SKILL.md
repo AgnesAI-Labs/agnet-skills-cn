@@ -1,23 +1,17 @@
 ---
 name: azure-ai-anomalydetector-java
-name_ar: "Azure AI Anomaly Detector (Java)"
 name_zh: "Azure 异常检测 Java"
-description_ar: "يبني تطبيقات كشف الشذوذ باستخدام Azure AI Anomaly Detector SDK لـ Java. يُستخدم عند تنفيذ كشف الشذوذ الأحادي/متعدد المتغيرات أو تحليل السلاسل الزمنية أو المراقبة المدعومة بالذكاء الاصطناعي."
 description: Build anomaly detection applications with Azure AI Anomaly Detector SDK for Java. Use when implementing univariate/multivariate anomaly detection, time-series analysis, or AI-powered monitoring.
 description_zh: "用 Azure AI Anomaly Detector Java SDK 构建异常检测应用：单变量/多变量异常检测、时间序列分析与 AI 监控。做时序异常检测时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Detect anomalies in this metric time series"
   - "Set up multivariate anomaly detection in Java"
 examples_zh:
   - "检测这条指标时序里的异常点"
   - "在 Java 里接一个多变量异常检测"
-examples_ar:
-  - "اكتشف الشذوذات في سلسلة زمنية لهذا المقياس"
-  - "أعد كشف الشذوذ متعدد المتغيرات في Java"
 author: Microsoft
 version: 1.0.0
 tags:

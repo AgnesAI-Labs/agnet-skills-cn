@@ -1,6 +1,5 @@
 ---
 name: "car-workflow"
-name_ar: "سير عمل CAR"
 description: >-
   Use when deciding which car-* sub-skill to invoke next, or when sequencing manuscript work from topic selection through rebuttal for a Contemporary Accounting Research (CAR) manuscript. Routes — it does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - car
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use car workflow for this task
   - Help me apply car workflow to my current project
 name_zh: "《Contemporary Accounting Research》投稿流程"
-description_ar: "تُستخدم عند تقرير أي مهارة فرعية car-* تستدعيها تاليًا، أو عند تسلسل عمل المخطوطة من اختيار الموضوع حتى الرد لمخطوطة Contemporary Accounting Research (CAR). توجّه — ولا تحل محل — المهارات المتخصصة."
 description_zh: "Contemporary Accounting Research 稿件的流程路由，根据当前阶段告诉作者该调用哪个 car-* 子技能，覆盖从选题、方法、写作、投稿到返修的全程编排。"
 examples_zh:
   - "刚开始准备 CAR 投稿，该从哪个 car-* 技能开始？"
   - "CAR 稿子改到一半，帮我判断下一步用什么技能"
-examples_ar:
-  - "استخدم سير عمل CAR لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل CAR على مشروعي الحالي"
 ---
 
 # Contemporary Accounting Research Workflow (car-workflow)

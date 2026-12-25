@@ -1,6 +1,5 @@
 ---
 name: postman-openapi-converter
-name_ar: "محوّل OpenAPI إلى Postman"
 description: >-
   Convert OpenAPI 3.x or Swagger 2.0 specs (YAML or JSON) into complete,
   import-ready Postman Collection v2.1 JSON files. Use this skill whenever the
@@ -17,7 +16,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - postman
   - openapi
@@ -26,15 +24,11 @@ examples:
   - Use postman openapi converter for this task
   - Help me apply postman openapi converter to my current project
 name_zh: "OpenAPI 转 Postman 集合"
-description_ar: "حوّل مواصفات OpenAPI 3.x أو Swagger 2.0 (YAML أو JSON) إلى ملفات JSON كاملة جاهزة للاستيراد بصيغة Postman Collection v2.1. استخدمها متى قدّم المستخدم مواصفة OpenAPI أو أشار إليها، أو ملف Swagger، أو openapi.yaml، أو swagger.json، أو استخدم عبارات مثل «حوّل مواصفة OpenAPI»، «استورد Swagger إلى Postman»، «حوّل هذه المواصفة إلى مجموعة»، أو «ولّد طلبات Postman من مواصفة API». تنشط أيضًا عند لصق YAML أو JSON يبدأ بـ `openapi:` أو `swagger:` أو يحتوي `paths:` بمفاتيح طرق HTTP. فضّلها دائمًا على مولّد المجموعات العام حين يكون المدخل ملف مواصفة منظّمًا."
 description_zh: >-
   把 OpenAPI 3.x 或 Swagger 2.0 规范（YAML 或 JSON）转换为可直接导入的 Postman Collection v2.1 JSON，自动生成请求示例、鉴权配置和环境文件，适合已有规范文件的场景。
 examples_zh:
   - "把这个 openapi.yaml 转成 Postman 集合并生成环境变量文件"
   - "帮我把 Swagger 2.0 的 swagger.json 导入成 Postman 集合"
-examples_ar:
-  - "استخدم محوّل OpenAPI إلى Postman لهذه المهمة"
-  - "ساعدني في تطبيق محوّل OpenAPI إلى Postman على مشروعي الحالي"
 ---
 
 # OpenAPI → Postman Collection Converter

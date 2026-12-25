@@ -1,6 +1,5 @@
 ---
 name: "jop-replication-and-data-policy"
-name_ar: "سياسة التكرار والبيانات في JOP"
 description: >-
   Use when preparing the replication / data-access materials for a The Journal of Politics (JOP) manuscript. JOP makes acceptance contingent on replicability — a JOP replication analyst assigned at conditional acceptance assesses the package you deposit in the JOP Dataverse (Harvard Dataverse), and non-replicable manuscripts are rejected. Prepares the package; it does not waive the requirement.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jop
   - replication
@@ -19,14 +17,10 @@ examples:
   - Use jop replication and data policy for this task
   - Help me apply jop replication and data policy to my current project
 name_zh: "《The Journal of Politics》复现与数据政策"
-description_ar: "استخدم هذه المهارة عند إعداد مواد التكرار/الوصول إلى البيانات لمخطوطة في مجلة السياسة (The Journal of Politics، JOP). جعل JOP القبول مشروطاً بقابلية التكرار — يقيّم محلل تكرار معيّن عند القبول المشروط الحزمة التي تودعها في JOP Dataverse (Harvard Dataverse)، وتُرفض المخطوطات غير القابلة للتكرار. تعدّ الحزمة ولا تُعفي من الشرط."
 description_zh: "准备《The Journal of Politics》（JOP）的复现与数据获取材料：把数据、代码和说明包存入 JOP Dataverse（Harvard Dataverse），供有条件录用时指派的复现分析员核查；不可复现的稿件会被拒。"
 examples_zh:
   - "JOP 有条件录用要求交复现包，帮我把数据和代码按 Harvard Dataverse 要求整理好"
   - "我的 JOP 数据有敏感字段，帮我按复现政策做脱敏和受限数据申请说明"
-examples_ar:
-  - "استخدم سياسة التكرار والبيانات في JOP لهذه المهمة"
-  - "ساعدني في تطبيق سياسة التكرار والبيانات في JOP على مشروعي الحالي"
 ---
 
 # Replication & Data Policy (jop-replication-and-data-policy)

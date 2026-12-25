@@ -1,6 +1,5 @@
 ---
 name: "telnyx-video-javascript"
-name_ar: "الفيديو — JavaScript SDK"
 description: >-
   Create and manage video rooms for real-time video communication and conferencing. This skill provides JavaScript SDK examples.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - video
@@ -18,14 +16,10 @@ examples:
   - Use telnyx video javascript for this task
   - Help me apply telnyx video javascript to my current project
 name_zh: "Telnyx 视频会议室（JavaScript）"
-description_ar: "أنشئ وأدِر غرف الفيديو للتواصل المرئي الفوري والمؤتمرات. توفّر هذه المهارة أمثلة JavaScript SDK."
 description_zh: "在 JavaScript/Node.js 中通过 Telnyx Video SDK 管理视频房间的创建、查询、更新与移除，支撑浏览器或应用内的实时视频会议。"
 examples_zh:
   - "用 JavaScript 创建 Telnyx 视频房间并返回加入信息"
   - "Node.js 里怎么列出和删除 Telnyx 视频会议室"
-examples_ar:
-  - "استخدم الفيديو — JavaScript SDK لهذه المهمة"
-  - "ساعدني في تطبيق الفيديو — JavaScript SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

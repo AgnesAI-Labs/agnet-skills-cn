@@ -1,23 +1,17 @@
 ---
 name: dmux-workflows
-name_ar: "سير عمل dmux"
 name_zh: "dmux 多代理编排"
-description_ar: "تنسيق متعدد الوكلاء باستخدام dmux (مدير ألواح tmux لوكلاء AI). أنماط لسير عمل الوكلاء المتوازي عبر Claude Code وCodex وOpenCode وغيرها من الأدوات. استخدمها عند تشغيل جلسات وكلاء متعددة بالتوازي أو تنسيق سير عمل تطوير متعدد الوكلاء."
 description: Multi-agent orchestration using dmux (tmux pane manager for AI agents). Patterns for parallel agent workflows across Claude Code, Codex, OpenCode, and other harnesses. Use when running multiple agent sessions in parallel or coordinating multi-agent development workflows.
 description_zh: "用 dmux（面向 AI 代理的 tmux 窗格管理器）编排多代理工作流：跨 Claude Code、Codex、OpenCode 等 harness 并行运行多个代理会话并协调开发流程。需要并行跑多个代理时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Run three agent sessions in parallel with dmux"
   - "Coordinate Codex and Claude in panes"
 examples_zh:
   - "用 dmux 并行跑三个代理会话"
   - "在窗格里协调 Codex 和 Claude"
-examples_ar:
-  - "شغّل ثلاث جلسات وكلاء بالتوازي مع dmux"
-  - "نسّق Codex وClaude في ألواح"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

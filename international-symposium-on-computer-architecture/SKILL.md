@@ -1,6 +1,5 @@
 ---
 name: "international-symposium-on-computer-architecture"
-name_ar: "الندوة الدولية لهندسة الحاسوب"
 description: >-
   Use when targeting International Symposium on Computer Architecture (ISCA) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for computer architecture flagship.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - international
   - symposium
@@ -19,14 +17,10 @@ examples:
   - Use international symposium on computer architecture for this task
   - Help me apply international symposium on computer architecture to my current project
 name_zh: "ISCA 会议匹配"
-description_ar: "استخدمه عند الاستهداف في الندوة الدولية لهندسة الحاسوب (ISCA) أو عند تقرير مدى ملاءمة مخطوطة علوم حاسوب لهذه المنصة. يرمّز ملاءمة المؤتمر وتأطيره ومستوى الأدلة وفحوص دورة التقديم ونهج الرد على المراجعات ومخاطر الرفض الأولي للحدث الرائد في معمارية الحاسوب."
 description_zh: "判断处理器架构、存储系统、加速器、数据中心与架构评估论文是否适合投 ISCA：要求严谨的仿真或硬件证据和清晰的架构洞见，并提供会议定位、投稿周期与桌拒风险判断。"
 examples_zh:
   - "我的加速器架构论文适合投 ISCA 吗？"
   - "按 ISCA 的口味帮我评估这篇存储系统工作的仿真证据够不够"
-examples_ar:
-  - "استخدم الندوة الدولية لهندسة الحاسوب لهذه المهمة"
-  - "ساعدني في تطبيق الندوة الدولية لهندسة الحاسوب على مشروعي الحالي"
 ---
 
 # International Symposium on Computer Architecture (ISCA)

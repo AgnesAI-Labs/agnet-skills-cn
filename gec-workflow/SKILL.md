@@ -1,6 +1,5 @@
 ---
 name: "gec-workflow"
-name_ar: "سير عمل GEC"
 description: >-
   Use as the entry point for any Global Environmental Change (GEC) manuscript. Routes to the right GEC sub-skill based on where you are in the lifecycle and whether the paper fits a Research Article or a shorter format. GEC is interdisciplinary and social-science-leading; the router's first job is to make sure the human and policy dimensions are front and centre. It dispatches; it does not draft content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - gec
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use gec workflow for this task
   - Help me apply gec workflow to my current project
 name_zh: "《Global Environmental Change》项目流程"
-description_ar: "يُستخدم كنقطة دخول لأي مخطوطة في Global Environmental Change (GEC). يوجّه إلى مهارة GEC الفرعية المناسبة بحسب موقعك في دورة الحياة وما إذا كانت الورقة تناسب Research Article أو صيغة أقصر. GEC متعدد التخصصات وذو صدارة للعلوم الاجتماعية؛ ومهمة الموجّه الأولى ضمان أن تكون الأبعاد البشرية والسياساتية في الصدارة. يوزّع المهام؛ ولا يصوغ المحتوى."
 description_zh: "Global Environmental Change 投稿的总入口，先确认论文具有显著社会科学成分和现实政策回报，再按阶段和 Research Article 或 Perspective 等篇幅类型分流到对应 GEC 子技能。"
 examples_zh:
   - "准备投 Global Environmental Change，帮我判断该走研究论文还是 Perspective"
   - "这篇 GEC 稿件现在到哪一步了，接下来该做什么？"
-examples_ar:
-  - "استخدم سير عمل GEC لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل GEC على مشروعي الحالي"
 ---
 
 # GEC Workflow Router (gec-workflow)

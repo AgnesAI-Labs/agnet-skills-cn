@@ -1,6 +1,5 @@
 ---
 name: cowork-qbr-builder
-name_ar: "منشئ مراجعة الأعمال الربع سنوية"
 description: >-
   Build a quarterly business review from a client folder -- reports, usage
   exports, support tickets, meeting notes, emails. Extracts delivered value with
@@ -12,7 +11,6 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - cowork
   - qbr
@@ -21,15 +19,11 @@ examples:
   - Use cowork qbr builder for this task
   - Help me apply cowork qbr builder to my current project
 name_zh: "客户季度业务复盘"
-description_ar: "ابنِ مراجعة أعمال ربع سنوية من مجلد عميل — تقارير، وتصديرات استخدام، وتذاكر دعم، وملاحظات اجتماعات، ورسائل بريد. يستخرج القيمة المُسلَّمة بالإيصالات، ويكشف المخاطر قبل العميل، ويصوغ سرد QBR وطلبات التوسع. للوكالات والمستشارين وفرق CS."
 description_zh: >-
   根据客户文件夹中的报告、用量导出、工单、会议纪要和邮件，构建季度业务复盘 QBR：用具体交付物证明已创造的价值，提前暴露风险，并起草 QBR 叙述和增购提案。
 examples_zh:
   - "根据这个季度的客户报告和工单，帮我写一份 QBR 的叙述内容和增购建议"
   - "整理这个客户本季度的交付成果和用量数据，找出需要提前沟通的风险"
-examples_ar:
-  - "استخدم منشئ مراجعة الأعمال الربع سنوية لهذه المهمة"
-  - "ساعدني في تطبيق منشئ مراجعة الأعمال الربع سنوية على مشروعي الحالي"
 ---
 
 # Cowork QBR Builder

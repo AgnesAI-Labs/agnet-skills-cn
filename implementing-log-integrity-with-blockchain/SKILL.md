@@ -1,6 +1,5 @@
 ---
 name: "implementing-log-integrity-with-blockchain"
-name_ar: "سلامة السجلات عبر سلسلة الكتل"
 description: >-
   Builds an append-only log integrity chain using SHA-256 hash chaining, where each entry incorporates the previous entry's hash so tampering invalidates all subsequent hashes; covers log ingestion (syslog/JSON/plain text), chain verification, pinpoint tamper detection, and checkpoint anchoring to external timestamping services. Use for tamper-evident log storage for compliance or forensics, or to verify whether log entries were altered.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - log
   - integrity
@@ -18,14 +16,10 @@ examples:
   - Use implementing log integrity with blockchain for this task
   - Help me apply implementing log integrity with blockchain to my current project
 name_zh: "哈希链日志完整性"
-description_ar: "يبني سلسلة سلامة سجلات للإلحاق فقط باستخدام ربط تجزئات SHA-256، حيث يدمج كل سجل تجزئة السجل السابق بحيث يبطل أي تلاعب جميع التجزئات اللاحقة؛ ويغطي إدخال السجلات (syslog/JSON/نص عادي)، والتحقق من السلسلة، وكشف التلاعب بدقة، وتثبيت نقاط التحقق في خدمات الطوابع الزمنية الخارجية. يُستخدم لتخزين سجلات مقاوم للتلاعب لأغراض الامتثال أو التحقيق الجنائي، أو للتحقق مما إذا كانت مدخلات السجل قد عُدلت."
 description_zh: "用 SHA-256 哈希链构建只追加的日志完整性链，每条记录包含前一条的哈希，篡改任意条目都会让后续哈希失效；支持 syslog、JSON 和纯文本日志导入、链校验、精确定位被改条目，并可将检查点锚定到外部时间戳服务。"
 examples_zh:
   - "给我们的审计日志加哈希链，能精确定位是哪一条被篡改过"
   - "帮我实现日志链校验，并把每日检查点锚定到外部时间戳服务"
-examples_ar:
-  - "استخدم سلامة السجلات عبر سلسلة الكتل لهذه المهمة"
-  - "ساعدني في تطبيق سلامة السجلات عبر سلسلة الكتل على مشروعي الحالي"
 ---
 
 

@@ -1,6 +1,5 @@
 ---
 name: "mapping-attack-paths-with-bloodhound-ce"
-name_ar: "رسم مسارات الهجوم باستخدام BloodHound CE"
 description: >-
   Collect Active Directory data with SharpHound and Entra ID data with AzureHound, ingest into BloodHound Community Edition, and analyze on-prem, cloud, and hybrid attack paths using built-in queries and custom Cypher. Use during authorized red-team or penetration-test engagements to map privilege-escalation chains toward domain/tenant compromise.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - attack
   - paths
@@ -19,14 +17,10 @@ examples:
   - Use mapping attack paths with bloodhound ce for this task
   - Help me apply mapping attack paths with bloodhound ce to my current project
 name_zh: "BloodHound CE 攻击路径分析"
-description_ar: "اجمع بيانات Active Directory باستخدام SharpHound وبيانات Entra ID باستخدام AzureHound، وأدخلها إلى BloodHound Community Edition، وحلّل مسارات الهجوم المحلية والسحابية والهجينة باستخدام الاستعلامات المدمجة وCypher المخصص. استخدمه خلال مهام الفريق الأحمر أو اختبار الاختراق المصرح بها لرسم سلاسل رفع الصلاحيات باتجاه اختراق النطاق أو المستأجر."
 description_zh: "用 SharpHound 采集 Active Directory 数据、AzureHound 采集 Entra ID 数据并导入 BloodHound Community Edition，通过内置查询和自定义 Cypher 分析本地、云端及混合环境的权限提升链。"
 examples_zh:
   - "用 SharpHound 采集域数据导入 BloodHound CE，找出低权限用户到 Domain Admins 的攻击路径"
   - "在 BloodHound CE 里写一条自定义 Cypher 查询分析混合环境的权限提升链"
-examples_ar:
-  - "استخدم رسم مسارات الهجوم باستخدام BloodHound CE لهذه المهمة"
-  - "ساعدني في تطبيق رسم مسارات الهجوم باستخدام BloodHound CE على مشروعي الحالي"
 ---
 # Mapping Attack Paths with BloodHound CE
 

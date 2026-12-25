@@ -7,10 +7,6 @@ category: "development"
 category_name: "Developer Tools"
 category_name_zh: "开发工具"
 examples_zh: ["帮我设计一个 AI 客服系统的技术架构。"]
-name_ar: "هندسة تطبيقات الذكاء الاصطناعي"
-description_ar: "صمّم أو راجع بنية تطبيقات الذكاء الاصطناعي وحدود المكونات وتدفق البيانات وخيارات التقنية والتقييم والأمان والنشر، بما يشمل المحادثة والاسترجاع والوكلاء."
-category_name_ar: "أدوات المطوّرين"
-examples_ar: ["صمّم البنية التقنية لنظام خدمة عملاء يعمل بالذكاء الاصطناعي."]
 license: MIT
 metadata:
   author: "kiki 77 (debraday885-lab)"

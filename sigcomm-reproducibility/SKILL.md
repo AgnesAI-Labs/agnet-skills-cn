@@ -1,6 +1,5 @@
 ---
 name: "sigcomm-reproducibility"
-name_ar: "قابلية الاستنساخ في SIGCOMM"
 description: >-
   Use when strengthening the reproducibility evidence of an ACM SIGCOMM paper — topology and testbed ledgers, traffic workload and trace provenance, configuration and version pinning, tail-percentile run counts and variance, legal data-release decisions, and consistency between the paper's claims and the artifact that backs them.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - sigcomm
   - reproducibility
@@ -17,14 +15,10 @@ examples:
   - Use sigcomm reproducibility for this task
   - Help me apply sigcomm reproducibility to my current project
 name_zh: "ACM SIGCOMM 可复现性"
-description_ar: "يُستخدم عند تعزيز أدلة قابلية الاستنساخ لورقة ACM SIGCOMM — سجلات الطوبولوجيا ومنصات الاختبار، ومصدر أحمال حركة المرور والآثار، وتثبيت التهيئة والإصدارات، وأعداد تشغيل النسب المئوية للذيل وتباينها، وقرارات الإفراج القانوني عن البيانات، واتساق ادعاءات الورقة مع المصنوعات التي تدعمها."
 description_zh: "强化 ACM SIGCOMM 论文的可复现证据，整理拓扑与测试床台账、流量负载与轨迹来源、配置版本锁定、尾部百分位的重复次数和方差，并保证论文声明与支撑产物一致。"
 examples_zh:
   - "帮我整理 SIGCOMM 论文的拓扑台账和轨迹来源"
   - "审稿人问重复试验次数和方差，按 SIGCOMM 标准该怎么报告"
-examples_ar:
-  - "استخدم قابلية الاستنساخ في SIGCOMM لهذه المهمة"
-  - "ساعدني في تطبيق قابلية الاستنساخ في SIGCOMM على مشروعي الحالي"
 ---
 
 # SIGCOMM Reproducibility

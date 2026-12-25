@@ -1,6 +1,5 @@
 ---
 name: "cogpsych-tables-figures"
-name_ar: "الجداول والأشكال"
 description: >-
   Use when building tables and figures for a Cognitive Psychology (Elsevier) manuscript. Exhibits here carry the experiment-to-model-fit argument — they should overlay model predictions on data, show distributions and uncertainty, and report parameter estimates, not just bars of means. Designs exhibits; it does not run the analysis or fit the model.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cogpsych
   - tables
@@ -18,14 +16,10 @@ examples:
   - Use cogpsych tables figures for this task
   - Help me apply cogpsych tables figures to my current project
 name_zh: "《Cognitive Psychology》图表规范"
-description_ar: "استخدمه عند بناء الجداول والأشكال لمخطوطة Cognitive Psychology (Elsevier). تحمل المعروضات هنا حجة التجربة إلى ملاءمة النموذج — يجب أن تتراكب تنبؤات النموذج على البيانات، وتُظهر التوزيعات وعدم اليقين، وتُبلّغ تقديرات المعاملات، وليس مجرد أعمدة للمتوسطات. يصمم المعروضات؛ ولا يشغّل التحليل أو يلائم النموذج."
 description_zh: "为 Cognitive Psychology 设计表格与图件：主图应叠加模型预测与观测数据、展示分布和不确定性、报告带区间的参数估计，让读者一眼判断模型比较结果，而不是只画均值柱状图。"
 examples_zh:
   - "帮我把均值柱状图改成叠加模型预测曲线的拟合图，并展示置信区间"
   - "帮我设计一张能让读者一眼看懂多个模型比较结果的表格"
-examples_ar:
-  - "استخدم الجداول والأشكال لهذه المهمة"
-  - "ساعدني في تطبيق الجداول والأشكال على مشروعي الحالي"
 ---
 
 # Tables & Figures (cogpsych-tables-figures)

@@ -1,6 +1,5 @@
 ---
 name: "soctheory-submission"
-name_ar: "تقديم إلى Sociological Theory"
 description: >-
   Use when running the final pre-submission preflight for a Sociological Theory (ST) manuscript — Manuscript Central portal, ASA format and length cap, abstract, masking for double-anonymous review, ASA-style references, fee, ethics/originality, and required files. Theory-only journal; there is no data-availability or replication step.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - soctheory
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use soctheory submission for this task
   - Help me apply soctheory submission to my current project
 name_zh: "《Sociological Theory》投稿检查"
-description_ar: "استخدمه عند إجراء الفحص النهائي قبل التقديم لمخطوطة Sociological Theory (ST) — بوابة Manuscript Central، وصيغة ASA وحدّ الطول، والملخص، والإخفاء للمراجعة مزدوجة الإخفاء، ومراجع بأسلوب ASA، والرسوم، والأخلاقيات/الأصالة، والملفات المطلوبة. المجلة نظرية فقط؛ ولا توجد خطوة توافر بيانات أو تكرار."
 description_zh: "在 Manuscript Central 提交《Sociological Theory》稿件前做最终预检：检查 ASA 格式与篇幅上限、摘要、双匿名遮蔽、ASA 参考文献、费用、伦理与原创性声明和所需文件；该刊为纯理论刊，不要求数据或复现包。"
 examples_zh:
   - "投 ST 前帮我检查匿名遮蔽、ASA 格式和篇幅是否超标"
   - "帮我列一份《社会学理论》投稿系统要交的文件和声明清单"
-examples_ar:
-  - "استخدم تقديم إلى Sociological Theory لهذه المهمة"
-  - "ساعدني في تطبيق تقديم إلى Sociological Theory على مشروعي الحالي"
 ---
 
 # Pre-Submission Preflight (soctheory-submission)

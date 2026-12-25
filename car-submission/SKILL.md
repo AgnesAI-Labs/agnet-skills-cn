@@ -1,6 +1,5 @@
 ---
 name: "car-submission"
-name_ar: "إرسال CAR"
 description: >-
   Use when running the final pre-submission preflight for a Contemporary Accounting Research (CAR) manuscript — Editorial Manager files (blind manuscript, separate title page, author declaration, ethics-approval verification, proof of payment), the $250/$600 submission fee, length/abstract limits, and the Data Integrity items collected at submission. Checks readiness to submit; it does not handle the post-decision response (car-rebuttal).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - car
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use car submission for this task
   - Help me apply car submission to my current project
 name_zh: "《Contemporary Accounting Research》投稿检查"
-description_ar: "تُستخدم عند تنفيذ فحص الجاهزية النهائي قبل الإرسال لمخطوطة Contemporary Accounting Research (CAR) — ملفات Editorial Manager (المخطوطة العمياء، صفحة عنوان منفصلة، إقرار المؤلف، تحقق الموافقة الأخلاقية، إثبات الدفع)، ورسوم الإرسال $250/$600، وحدود الطول/الملخص، وعناصر سلامة البيانات المُجمّعة عند الإرسال. يفحص الجاهزية للإرسال؛ ولا يتعامل مع الرد بعد القرار (car-rebuttal)."
 description_zh: "Contemporary Accounting Research 投稿前通过 Editorial Manager 的最终核对，含盲审稿件与独立标题页、作者声明、伦理审批核验、付款凭证、250/600 美元投稿费、篇幅摘要限制及数据完整性材料。"
 examples_zh:
   - "本周要投 CAR，帮我检查 Editorial Manager 需要的文件和付费证明"
   - "CAR 投稿要求盲审稿和单独标题页，顺便帮我核对字数和摘要上限"
-examples_ar:
-  - "استخدم إرسال CAR لهذه المهمة"
-  - "ساعدني في تطبيق إرسال CAR على مشروعي الحالي"
 ---
 
 # Pre-Submission Preflight (car-submission)

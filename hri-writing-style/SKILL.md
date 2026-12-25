@@ -1,6 +1,5 @@
 ---
 name: "hri-writing-style"
-name_ar: "أسلوب كتابة HRI"
 description: >-
   Use when drafting or revising an ACM/IEEE HRI full paper's structure and prose for an interdisciplinary audience — leading with the human-robot contribution and research questions, making hypotheses and measures explicit, describing the robot embodiment, keeping claims proportional to the study within the 8-page acmart budget, and writing so the chosen track's contribution type is unmistakable.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - hri
   - style
@@ -17,14 +15,10 @@ examples:
   - Use hri writing style for this task
   - Help me apply hri writing style to my current project
 name_zh: "ACM/IEEE HRI 写作风格"
-description_ar: "استخدمه عند صياغة أو مراجعة بنية ونثر ورقة كاملة في ACM/IEEE HRI لجمهور متعدد التخصصات — البدء بمساهمة الإنسان والروبوت وأسئلة البحث، وإيضاح الفرضيات والمقاييس، ووصف تجسيد الروبوت، وإبقاء الادعاءات متناسبة مع الدراسة ضمن ميزانية acmart ذات 8 صفحات، والكتابة بحيث يكون نوع مساهمة المسار المختار جليًا."
 description_zh: "面向跨学科读者打磨 ACM/IEEE HRI 论文的结构与行文：开篇突出人机机器人交互贡献与研究问题，明确假设和测量，描述机器人具身形态，在 8 页 acmart 预算内让论断与研究相称，并使所选 track 的贡献类型一目了然。"
 examples_zh:
   - "帮我改写 HRI 论文的引言，让心理学和机器人背景的审稿人都能一眼看懂研究问题"
   - "这篇 HRI 稿子被说贡献类型不清晰，帮我按 Technical track 的语言重写结构和摘要"
-examples_ar:
-  - "استخدم أسلوب كتابة HRI لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب كتابة HRI على مشروعي الحالي"
 ---
 
 # HRI Writing Style

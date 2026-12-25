@@ -1,6 +1,5 @@
 ---
 name: imgui
-name_ar: "Dear ImGui"
 description: >-
   Dear ImGui is a C++ immediate-mode GUI library for building debug panels,
   tools and editors inside games, simulations and other real-time apps. Use when
@@ -15,7 +14,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - cpp
   - imgui
@@ -26,15 +24,11 @@ examples:
   - Use imgui for this task
   - Help me apply imgui to my current project
 name_zh: "Dear ImGui 即时模式界面"
-description_ar: "Dear ImGui مكتبة واجهة مستخدم فورية بلغة C++ لبناء لوحات تصحيح وأدوات ومحررات داخل الألعاب والمحاكاة والتطبيقات الفورية الأخرى. استخدمه عند طلب «إضافة واجهة تصحيح لتطبيقي C++» أو «دمج Dear ImGui مع GLFW وOpenGL» أو «إضافة منزلقات ورسم بياني حي إلى مصيّري» أو «إصلاح تعارضات IDs أدوات ImGui» أو «استخدام خطوط ImGui في الإصدار 1.92 أو أحدث». يغطي الإعداد مع الواجهات الخلفية المضمّنة، وحلقة كل إطار، والأدوات الشائعة ومزالق الوضع الفوري."
 description_zh: >-
   Dear ImGui 是 C++ 即时模式 GUI 库，用于在游戏、模拟器等实时程序中快速搭建调试面板、工具和编辑器，涵盖 GLFW 与 OpenGL 后端接入、每帧循环、常用控件和字体配置。
 examples_zh:
   - "给我的 C++ 渲染器加一个 Dear ImGui 调试面板，实时调节粒子参数"
   - "ImGui 列表里的按钮全都一起响应点击，帮我排查控件 ID 冲突"
-examples_ar:
-  - "استخدم Dear ImGui لهذه المهمة"
-  - "ساعدني في تطبيق Dear ImGui على مشروعي الحالي"
 ---
 
 # Dear ImGui — immediate-mode GUI for C++ tools and debug panels

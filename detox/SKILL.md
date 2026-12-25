@@ -1,6 +1,5 @@
 ---
 name: detox
-name_ar: "Detox لاختبار React Native"
 description: >-
   Detox is a gray-box end-to-end testing framework for React Native apps: it
   runs Jest tests against the app on an iOS simulator or Android emulator and
@@ -16,7 +15,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - react-native
   - e2e-testing
@@ -27,15 +25,11 @@ examples:
   - Use detox for this task
   - Help me apply detox to my current project
 name_zh: "Detox 测试框架"
-description_ar: "Detox إطار اختبار شامل من النوع الرمادي (gray-box) لتطبيقات React Native: يشغّل اختبارات Jest على التطبيق في محاكي iOS أو Android وينتظر خمول التطبيق قبل كل خطوة. استخدمها عندما يريد المستخدم إعداد Detox، أو كتابة/إصلاح اختبارات E2E لـ React Native، أو تنقيح اختبار يتوقف أو لا يجد عنصرًا، أو تشغيل Detox في CI. استخدمها أيضًا عندما يذكر المستخدم «detox» أو «React Native E2E» أو «gray-box testing» أو «detox build» أو «Wix Detox». للاختبار الأسود لأي تطبيق جوال، انظر appium؛ ولتدفقات واجهة YAML البسيطة، انظر maestro."
 description_zh: >-
   Detox 是 Wix 开源的 React Native 灰盒端到端测试框架，用 Jest 驱动真实应用在 iOS 模拟器或 Android 模拟器上运行，每步等待应用空闲以减少时序不稳定，适合搭建、调试和 CI 集成。
 examples_zh:
   - "帮我给现有 React Native 项目配置 Detox，并在 iOS 模拟器上跑通登录测试。"
   - "这个 Detox 测试卡在带加载圈的页面不动了，帮我排查原因。"
-examples_ar:
-  - "استخدم Detox لاختبار React Native لهذه المهمة"
-  - "ساعدني في تطبيق Detox لاختبار React Native على مشروعي الحالي"
 ---
 
 # Detox

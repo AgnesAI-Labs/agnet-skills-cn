@@ -1,6 +1,5 @@
 ---
 name: "jbf-review-process"
-name_ar: "عملية المراجعة — JBF"
 description: >-
   Use when you need to understand the Journal of Banking & Finance (JBF) editorial pipeline — the desk screen, double-anonymized refereeing, the role of the USD 350 fee in reviewer rewards, and what to expect between submission and decision. Sets expectations; pair with jbf-rebuttal once you receive an R&R.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jbf
   - review
@@ -18,14 +16,10 @@ examples:
   - Use jbf review process for this task
   - Help me apply jbf review process to my current project
 name_zh: "《Journal of Banking & Finance》审稿流程"
-description_ar: "استخدمها عندما تحتاج إلى فهم خط التحرير في Journal of Banking & Finance (JBF) — الفحص المكتبي، والتحكيم مزدوج التعمية، ودور رسم USD 350 في مكافآت المحكمين، وما تتوقعه بين التقديم والقرار. تضبط التوقعات؛ اقترنها بـ jbf-rebuttal عند تلقي مراجعة وإعادة تقديم (R&R)."
 description_zh: "解读《Journal of Banking & Finance》（JBF）的编辑流程：初筛、双盲审稿、350 美元投稿费在审稿回报中的作用，以及投稿到决定之间会经历什么；收到修改决定后可配合审稿回复技能使用。"
 examples_zh:
   - "投 JBF 之前，帮我说明初筛、双盲审稿和投稿费机制是怎么运作的"
   - "我刚在 Editorial Manager 提交 JBF，帮我解释状态变化和 350 美元费用的用途"
-examples_ar:
-  - "استخدم عملية المراجعة — JBF لهذه المهمة"
-  - "ساعدني في تطبيق عملية المراجعة — JBF على مشروعي الحالي"
 ---
 
 # Review Process (jbf-review-process)

@@ -1,6 +1,5 @@
 ---
 name: "emnlp-artifact-evaluation"
-name_ar: "تقييم آثار EMNLP"
 description: >-
   Use when packaging the artifacts of an EMNLP paper — datasets, annotation guidelines, prompts, evaluation code, and model outputs — as anonymous review-time evidence or public post-acceptance releases, with licensing, data statements, and the inspection order NLP reviewers actually follow.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - emnlp
   - artifact
@@ -18,14 +16,10 @@ examples:
   - Use emnlp artifact evaluation for this task
   - Help me apply emnlp artifact evaluation to my current project
 name_zh: "EMNLP 产物评估"
-description_ar: "استخدمها عند تجهيز آثار ورقة EMNLP — مجموعات البيانات، وإرشادات التعليق، والمطالبات، وكود التقييم، ومخرجات النماذج — كأدلة مجهولة الهوية وقت المراجعة أو إصدارات عامة بعد القبول، مع الترخيص، وبيانات البيانات، وترتيب الفحص الذي يتبعه مراجعو NLP فعلًا."
 description_zh: "为 EMNLP 论文打包数据集、标注指南、提示词、评估代码和模型输出等 artifact：可作为评审期匿名材料或录用后公开，涵盖许可和数据声明，并对应 NLP 审稿人实际的检查顺序（数据样本、prompt、评分脚本等）。"
 examples_zh:
   - "帮我按 EMNLP 审稿人会打开的先后顺序检查数据集、prompt 和评估脚本"
   - "EMNLP 论文要公开 artifact，帮我写数据声明并确认许可证齐全"
-examples_ar:
-  - "استخدم تقييم آثار EMNLP لهذه المهمة"
-  - "ساعدني في تطبيق تقييم آثار EMNLP على مشروعي الحالي"
 ---
 
 # EMNLP Artifact Evaluation

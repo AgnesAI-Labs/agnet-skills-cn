@@ -1,6 +1,5 @@
 ---
 name: write-a-skill
-name_ar: "كتابة مهارة جديدة"
 description: >-
   Create new agent skills with proper structure, progressive disclosure, and
   bundled resources. Use when user wants to create, write, build, or author a
@@ -11,7 +10,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - write
   - skill
@@ -19,15 +17,11 @@ examples:
   - Use write a skill for this task
   - Help me apply write a skill to my current project
 name_zh: "编写智能体技能"
-description_ar: "إنشاء مهارات وكيل جديدة بهيكل مناسب، وكشف تدريجي، وموارد مرفقة. يُستخدم عندما يريد المستخدم إنشاء مهارة جديدة أو كتابتها أو بنائها أو تأليفها."
 description_zh: >-
   按规范结构创建新的智能体技能，包含渐进式信息披露、SKILL.md 模板、脚本与捆绑资源，并说明何时添加脚本和写好触发描述。
 examples_zh:
   - "帮我新建一个技能，用来把会议记录整理成行动项"
   - "检查这个技能的 SKILL.md 结构是否符合渐进式披露规范"
-examples_ar:
-  - "استخدم كتابة مهارة جديدة لهذه المهمة"
-  - "ساعدني في تطبيق كتابة مهارة جديدة على مشروعي الحالي"
 ---
 
 # Writing Skills

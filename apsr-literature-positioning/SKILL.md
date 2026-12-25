@@ -1,6 +1,5 @@
 ---
 name: "apsr-literature-positioning"
-name_ar: "تموضع أدبيات APSR"
 description: >-
   Use when positioning an American Political Science Review (APSR) manuscript against the literature so it reads as a discipline-wide contribution. APSR readers span subfields, so the paper must engage the literatures they expect and avoid the desk-rejection trigger of "failure to engage the relevant literatures." Stakes the contribution; it does not write the lit review.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - apsr
   - literature
@@ -18,14 +16,10 @@ examples:
   - Use apsr literature positioning for this task
   - Help me apply apsr literature positioning to my current project
 name_zh: "《American Political Science Review》文献定位"
-description_ar: "يُستخدم عند وضع مخطوطة American Political Science Review (APSR) مقابل الأدبيات بحيث تُقرأ كمساهمة على مستوى التخصص. قراء APSR يمتدون عبر التخصصات الفرعية، لذا يجب أن تتفاعل الورقة مع الأدبيات التي يتوقعونها وتتجنب محفز الرفض المكتبي «الفشل في التفاعل مع الأدبيات ذات الصلة». يحدد الرهان؛ ولا يكتب مراجعة الأدبيات."
 description_zh: "把《American Political Science Review》稿件放进整个政治学而非单一子领域的文献对话中；未与人相关文献对话是该刊明确的桌面拒稿理由，本技能帮助讲清已有争论、研究缺口和贡献，并同时照顾专业读者与跨领域读者。"
 examples_zh:
   - "APSR 审稿人说我没卷入相关文献的讨论，帮我重写引言里的文献定位和贡献段"
   - "我的比较政治稿子子领域文献很熟，怎么让 APSR 的普通读者也看出它重要？"
-examples_ar:
-  - "استخدم تموضع أدبيات APSR لهذه المهمة"
-  - "ساعدني في تطبيق تموضع أدبيات APSR على مشروعي الحالي"
 ---
 
 # Literature Positioning (apsr-literature-positioning)

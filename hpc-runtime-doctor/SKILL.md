@@ -1,6 +1,5 @@
 ---
 name: hpc-runtime-doctor
-name_ar: "تشخيص بيئة HPC"
 description: >-
   Diagnose HPC runtime and scheduler problems for materials simulations,
   including MPI/OpenMP/GPU layout, modules, CUDA/Kokkos hints, scratch paths,
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - hpc
   - runtime
@@ -23,15 +21,11 @@ examples:
   - Use hpc runtime doctor for this task
   - Help me apply hpc runtime doctor to my current project
 name_zh: "HPC 运行时诊断"
-description_ar: "شخّص مشكلات بيئة تشغيل HPC والمجدول لمحاكاة المواد، بما في ذلك توزيع MPI/OpenMP/GPU والوحدات وتلميحات CUDA/Kokkos ومسارات scratch ووقت الحائط ومصفوفات المهام واستراتيجية إعادة التشغيل وقابلية نقل المجدول وعدم تطابق الموارد. استخدمه عندما تفشل مهمة مُقدَّمة بالفعل أو تعمل ببطء أو تُقتل أو تتصرف بشكل مختلف على عنقود عن محطة عمل. لكتابة أو تدقيق نص تقديم جديد قبل التشغيل، استخدم slurm-job-script-generator بدلًا من ذلك."
 description_zh: >-
   诊断材料模拟等 HPC 作业的运行时与调度问题，包括 MPI/OpenMP/GPU 资源布局、模块环境、CUDA/Kokkos、临时目录、walltime、作业数组、重启策略和集群资源不匹配。
 examples_zh:
   - "这个已提交的 SLURM 作业在集群上突然变慢，帮我诊断原因"
   - "作业被杀掉了，帮我检查 GPU 资源布局和重启文件是否齐全"
-examples_ar:
-  - "استخدم تشخيص بيئة HPC لهذه المهمة"
-  - "ساعدني في تطبيق تشخيص بيئة HPC على مشروعي الحالي"
 ---
 
 # HPC Runtime Doctor

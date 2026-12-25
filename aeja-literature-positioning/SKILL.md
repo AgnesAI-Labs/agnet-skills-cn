@@ -1,6 +1,5 @@
 ---
 name: "aeja-literature-positioning"
-name_ar: "تحديد موقع الأدبيات AEJ: Applied"
 description: >-
   Use when the marginal contribution of an American Economic Journal: Applied Economics (AEJ: Applied) manuscript is fuzzy or undersold and must be staked precisely against prior applied-micro work. Positions the contribution; it does not fix the identification (aeja-identification) or the prose (aeja-writing-style).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - aeja
   - literature
@@ -18,14 +16,10 @@ examples:
   - Use aeja literature positioning for this task
   - Help me apply aeja literature positioning to my current project
 name_zh: "《American Economic Journal: Applied Economics》文献定位"
-description_ar: "يُستخدم عندما يكون الإسهام الحدي لمخطوطة American Economic Journal: Applied Economics (AEJ: Applied) غامضًا أو مُبخسًا ويجب إثباته بدقة مقابل عمل الاقتصاد التطبيقي الجزئي السابق. يحدد موقع الإسهام؛ ولا يصلح التعريف (aeja-identification) أو النثر (aeja-writing-style)."
 description_zh: "厘清 AEJ: Applied 稿件的边际贡献并精准定位到最接近的先行应用微观研究，区分贡献属于答案、设计、情境还是测量，避免只堆砌参考文献或让论文读起来像复制与边际扩展。"
 examples_zh:
   - "审稿人问我和那篇最接近的论文相比新在哪，帮我一句话说清边际贡献"
   - "我的引言引了一大堆文献但没说清新增什么，帮我重写定位"
-examples_ar:
-  - "استخدم تحديد موقع الأدبيات AEJ: Applied لهذه المهمة"
-  - "ساعدني في تطبيق تحديد موقع الأدبيات AEJ: Applied على مشروعي الحالي"
 ---
 
 # Literature Positioning (aeja-literature-positioning)

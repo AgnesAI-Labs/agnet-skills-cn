@@ -1,6 +1,5 @@
 ---
 name: job-profitability-analyzer
-name_ar: "تحليل ربحية الأعمال"
 description: >-
   Find out which clients and jobs actually make money -- allocate real costs
   (labor hours, materials, subs, overhead) against what each job billed, and
@@ -12,7 +11,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - job
   - profitability
@@ -21,15 +19,11 @@ examples:
   - Use job profitability analyzer for this task
   - Help me apply job profitability analyzer to my current project
 name_zh: "项目盈利分析"
-description_ar: "اكتشف أي العملاء والأعمال تدرّ أموالًا فعلًا — وزّع التكاليف الحقيقية (ساعات العمل، والمواد، والمقاولون من الباطن، والنفقات العامة) مقابل ما فوترته كل مهمة، ورتّب كل عميل حسب الهامش الحقيقي. تكتشف معظم شركات الخدمات أن أكبر عميل لديها هو الأقل ربحية."
 description_zh: >-
   把人工工时、材料、分包和管理费用分摊到每笔订单，计算每个项目和客户的真实利润率并排名，找出看似重要实则亏损的客户。
 examples_zh:
   - "根据工时记录和发票算出每个客户的真实利润率"
   - "分析我们代理公司哪些项目在亏钱，按利润排序"
-examples_ar:
-  - "استخدم تحليل ربحية الأعمال لهذه المهمة"
-  - "ساعدني في تطبيق تحليل ربحية الأعمال على مشروعي الحالي"
 ---
 
 # Job Profitability Analyzer

@@ -1,6 +1,5 @@
 ---
 name: "telnyx-numbers-services-curl"
-name_ar: "خدمات الأرقام — REST API (curl)"
 description: >-
   Configure voicemail, voice channels, and emergency (E911) services for your phone numbers. This skill provides REST API (curl) examples.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - numbers
@@ -19,14 +17,10 @@ examples:
   - Use telnyx numbers services curl for this task
   - Help me apply telnyx numbers services curl to my current project
 name_zh: "Telnyx 号码增值服务（cURL）"
-description_ar: "هيّئ البريد الصوتي وقنوات الصوت وخدمات الطوارئ (E911) لأرقام هاتفك. توفّر هذه المهارة أمثلة REST API (curl)."
 description_zh: "用 cURL 调用 Telnyx REST API 为电话号码配置语音信箱（voicemail）、语音通道（voice channels）和紧急呼叫 E911 服务，以 Bearer API Key 鉴权并处理 429/422/401 响应。"
 examples_zh:
   - "用 cURL 调用 REST API 给这个号码开通语音信箱和 E911 紧急服务"
   - "用 cURL 调 REST API，调整号码的语音通道数量并检查 E911 地址配置"
-examples_ar:
-  - "استخدم خدمات الأرقام — REST API (curl) لهذه المهمة"
-  - "ساعدني في تطبيق خدمات الأرقام — REST API (curl) على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

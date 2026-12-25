@@ -1,6 +1,5 @@
 ---
 name: cicd-pipeline
-name_ar: "خط أنابيب CI/CD"
 description: >-
   Generate and optimize CI/CD pipelines for GitLab CI and CircleCI. Use when a
   user asks to set up GitLab CI, create a CircleCI pipeline, build a CI pipeline
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 tags:
   - cicd
   - gitlab-ci
@@ -24,15 +22,11 @@ examples:
   - Use cicd pipeline for this task
   - Help me apply cicd pipeline to my current project
 name_zh: "GitLab CI 与 CircleCI 流水线"
-description_ar: "توليد وتحسين خطوط أنابيب CI/CD لـ GitLab CI وCircleCI. تُستخدم عندما يطلب المستخدم إعداد GitLab CI، أو إنشاء خط أنابيب CircleCI، أو بناء خط CI لـ GitLab، أو أتمتة النشر بـ CircleCI، أو إضافة أتمتة الاختبار إلى GitLab، أو تهيئة التكامل المستمر على منصات غير GitHub. لخطوط GitHub Actions استخدم مهارة github-actions بدلًا من ذلك."
 description_zh: >-
   为 GitLab CI 和 CircleCI 生成并优化用于测试、构建和部署的流水线配置，包含缓存、矩阵测试和环境分离；GitHub Actions 请用对应技能。
 examples_zh:
   - "给这个 Django API 写一份带 Docker 部署的 GitLab CI 配置"
   - "为我们的 Node.js monorepo 设计一条 CircleCI 流水线，包含矩阵测试"
-examples_ar:
-  - "استخدم خط أنابيب CI/CD لهذه المهمة"
-  - "ساعدني في تطبيق خط أنابيب CI/CD على مشروعي الحالي"
 ---
 
 # CI/CD Pipeline (GitLab CI & CircleCI)

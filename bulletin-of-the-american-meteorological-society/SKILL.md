@@ -1,6 +1,5 @@
 ---
 name: "bulletin-of-the-american-meteorological-society"
-name_ar: "نشرة الجمعية الأمريكية للأرصاد الجوية (BAMS)"
 description: >-
   Use when targeting the Bulletin of the American Meteorological Society (BAMS) or deciding whether a broad-interest atmospheric/oceanic/hydrologic-sciences contribution fits this venue. Encodes the journal's review-and-community positioning, the broad-audience-significance bar, synthesis and field-campaign expectations, AMS house style, official-submission re-check, and misfit heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - bulletin
   - american
@@ -19,14 +17,10 @@ examples:
   - Use bulletin of the american meteorological society for this task
   - Help me apply bulletin of the american meteorological society to my current project
 name_zh: "《Bulletin of the American Meteorological Society》期刊匹配"
-description_ar: "تُستخدم عند استهداف Bulletin of the American Meteorological Society (BAMS) أو تحديد ما إذا كانت مساهمة واسعة الاهتمام في علوم الغلاف الجوي/المحيطات/الهيدرولوجيا تناسب هذه الجهة. ترمّز التموضع المراجعي والمجتمعي للمجلة، ومعيار الأهمية للجمهور الواسع، وتوقعات التوليف والحملات الميدانية، وأسلوب AMS، وإعادة الفحص الرسمي قبل الإرسال، واستدلالات عدم الملاءمة."
 description_zh: "判断大气、海洋或水文科学的广泛兴趣稿件是否适合美国气象学会旗舰刊 BAMS，关注综述与合成文章、野外观测计划概述和社区内容的定位、读者意义、AMS 风格及拒稿风险。"
 examples_zh:
   - "我写的这场野外观测计划综述适合投 BAMS 吗？"
   - "帮我按 BAMS 的社区广泛兴趣标准和 AMS 格式审查稿件"
-examples_ar:
-  - "استخدم نشرة الجمعية الأمريكية للأرصاد الجوية (BAMS) لهذه المهمة"
-  - "ساعدني في تطبيق نشرة الجمعية الأمريكية للأرصاد الجوية (BAMS) على مشروعي الحالي"
 ---
 
 # Bulletin of the American Meteorological Society (bulletin-of-the-american-meteorological-society)

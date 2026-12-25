@@ -1,6 +1,5 @@
 ---
 name: plane
-name_ar: "Plane"
 description: >-
   Plane is an open-source project management tool (work items, cycles, modules,
   pages) that can run on your own server or in Plane Cloud, as an alternative to
@@ -16,7 +15,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - plane
   - project-management
@@ -27,15 +25,11 @@ examples:
   - Use plane for this task
   - Help me apply plane to my current project
 name_zh: "Plane 项目管理"
-description_ar: "Plane أداة إدارة مشاريع مفتوحة المصدر (عناصر عمل، دورات، وحدات، صفحات) يمكن تشغيلها على خادمك أو في Plane Cloud، كبديل لـ Jira أو Linear. استخدم هذه المهارة لاستضافة إصدار Community ذاتيًا بـ Docker، أو استدعاء REST API برمز وصول شخصي، أو إنشاء عناصر عمل وتحديثها من سكربتات، أو ربط وكيل عبر خادم Plane MCP الرسمي. المحفزات: «self-host Plane» و«makeplane» و«Plane API key» و«create Plane work items from a script» و«Plane MCP server» و«replace Jira with something self-hosted»."
 description_zh: >-
   Plane 是开源项目管理工具，支持工作项、周期、模块和页面，可自托管或使用 Plane Cloud，作为 Jira 或 Linear 的替代。适用于用 Docker 自托管社区版、通过 REST API 或 MCP 服务器批量管理工作项。
 examples_zh:
   - "用 Docker Compose 在 VPS 上自托管 Plane 社区版"
   - "用 Plane REST API 把这份 CSV 里的 Bug 批量导入成工作项"
-examples_ar:
-  - "استخدم Plane لهذه المهمة"
-  - "ساعدني في تطبيق Plane على مشروعي الحالي"
 ---
 
 # Plane — open-source project management you can host yourself

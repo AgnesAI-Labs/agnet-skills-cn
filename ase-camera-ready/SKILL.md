@@ -1,6 +1,5 @@
 ---
 name: "ase-camera-ready"
-name_ar: "نسخة ASE النهائية"
 description: >-
   Use when preparing the ASE (IEEE/ACM Automated Software Engineering) camera-ready after acceptance or a successful revision, covering systematic de-anonymization, the extra content page, the mandatory Data Availability finalization, the correct IEEE/ACM template and metadata, permanentized artifact links, and dual IEEE-Xplore/ACM-DL production checks.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ase
   - camera
@@ -18,14 +16,10 @@ examples:
   - Use ase camera ready for this task
   - Help me apply ase camera ready to my current project
 name_zh: "ASE 最终版准备"
-description_ar: "يُستخدم عند تجهيز نسخة ASE (IEEE/ACM Automated Software Engineering) النهائية بعد القبول أو مراجعة ناجحة، بما يغطي إزالة إخفاء الهوية المنهجية وصفحة المحتوى الإضافية والإكمال الإلزامي لـ Data Availability وقالب IEEE/ACM الصحيح والبيانات الوصفية وروابط المصنوعات الدائمة وفحوصات الإنتاج المزدوجة IEEE Xplore/ACM DL."
 description_zh: "在 ASE 录用或修订通过后准备最终版：系统性地解除匿名、用好额外的一页内容、完成强制的数据可用性声明终稿，按 IEEE/ACM 模板与元数据要求，并把产物链接永久化以通过 IEEE Xplore 和 ACM DL 双平台制作检查。"
 examples_zh:
   - "ASE 论文录用了，帮我检查 camera-ready 的匿名解除、模板和 IEEE/ACM 元数据"
   - "ASE 的最终版有额外一页，数据可用性和工具链接该怎么定稿才能过双平台检查？"
-examples_ar:
-  - "استخدم نسخة ASE النهائية لهذه المهمة"
-  - "ساعدني في تطبيق نسخة ASE النهائية على مشروعي الحالي"
 ---
 
 # ASE Camera-Ready

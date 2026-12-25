@@ -1,23 +1,17 @@
 ---
 name: feishu-drive
-name_ar: "مساحة Feishu"
 name_zh: "飞书云盘"
-description_ar: "عمليات التخزين السحابي والتعليقات في Feishu. فعّلها عندما يذكر المستخدم المساحة السحابية أو المجلدات أو ملفات Drive أو تعليقات المستندات."
 description: Feishu cloud-storage and comment workflows. Activate when the user mentions cloud space, folders, Drive files, or document comments.
 description_zh: "飞书云空间与评论工作流：提到云空间、文件夹、Drive 文件或文档评论时激活，从链接取 folder_token 后走 feishu_drive 工具管理文件与评论。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Upload this file to our Feishu folder"
   - "List the files in the project space"
 examples_zh:
   - "把这份文件传到我们的飞书文件夹"
   - "列出项目空间里的文件"
-examples_ar:
-  - "ارفع هذا الملف إلى مجلد Feishu الخاص بنا"
-  - "اعرض الملفات في مساحة المشروع"
 author: OpenClaw
 version: 1.0.0
 tags:

@@ -1,6 +1,5 @@
 ---
 name: "implementing-ot-network-traffic-analysis-with-nozomi"
-name_ar: "تحليل حركة OT باستخدام Nozomi"
 description: >-
   'Deploy Nozomi Networks Guardian sensors for passive OT network traffic analysis, providing asset visibility, behavioral anomaly detection, protocol-aware monitoring, and vulnerability assessment across industrial control systems without disrupting operations. Use when deploying OT/ICS network monitoring, configuring Guardian sensors, or building real-time threat detection for SCADA and industrial environments. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - ot
   - network
@@ -20,14 +18,10 @@ examples:
   - Use implementing ot network traffic analysis with nozomi for this task
   - Help me apply implementing ot network traffic analysis with nozomi to my current project
 name_zh: "Nozomi OT 流量分析"
-description_ar: "ينشر مستشعرات Nozomi Networks Guardian لتحليل حركة شبكة OT السلبي، مع توفير رؤية الأصول، وكشف الشذوذ السلوكي، والمراقبة المدركة للبروتوكولات، وتقييم الثغرات عبر أنظمة التحكم الصناعي دون تعطيل العمليات. يُستخدم عند نشر مراقبة شبكات OT/ICS، أو إعداد مستشعرات Guardian، أو بناء كشف تهديدات فوري لبيئات SCADA والبيئات الصناعية."
 description_zh: "部署 Nozomi Networks Guardian 传感器对 OT 网络做被动流量分析，无需主动扫描即可获得资产可见性、行为异常检测、协议级监控和漏洞评估，不干扰工业生产。"
 examples_zh:
   - "在工厂部署 Nozomi Guardian 传感器，先建立 ICS 资产清单"
   - "用 Nozomi 的被动流量监控分析工艺网络中的异常行为并给出漏洞评估"
-examples_ar:
-  - "استخدم تحليل حركة OT باستخدام Nozomi لهذه المهمة"
-  - "ساعدني في تطبيق تحليل حركة OT باستخدام Nozomi على مشروعي الحالي"
 ---
 
 # Implementing OT Network Traffic Analysis with Nozomi

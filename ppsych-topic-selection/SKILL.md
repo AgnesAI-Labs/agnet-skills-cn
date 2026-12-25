@@ -1,6 +1,5 @@
 ---
 name: "ppsych-topic-selection"
-name_ar: "اختيار موضوع PoPS"
 description: >-
   Use when judging whether a question is a Perspectives on Psychological Science (PoPS)-scale contribution — broad, integrative, theoretical, or meta-scientific rather than a single study — and framing its animating question. Decides fit and venue; it does not gather the literature (ppsych-literature-synthesis) or shape the proposal (ppsych-proposal-and-commissioning).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ppsych
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use ppsych topic selection for this task
   - Help me apply ppsych topic selection to my current project
 name_zh: "《Perspectives on Psychological Science》选题定位"
-description_ar: "يُستخدم عند الحكم على ما إذا كان السؤال مساهمة بمستوى Perspectives on Psychological Science (PoPS) — واسعة أو تكاملية أو نظرية أو علم-علمية بدلًا من دراسة واحدة — وتأطير سؤاله المحرّك. يقرّر الملاءمة والمنصة؛ ولا يجمع الأدبيات (ppsych-literature-synthesis) ولا يصوغ المقترح (ppsych-proposal-and-commissioning)."
 description_zh: "判断一个研究问题是否达到《Perspectives on Psychological Science》（PoPS）的体量：应当是广泛、整合、理论性或元科学的，而不是单项实证研究；同时帮助凝练文章的核心问题，并区分它与《Psychological Science》《Psychological Bulletin》等姊妹刊的分工。只决定选题契合度，不搜集文献。"
 examples_zh:
   - "我这个选题是整合三个子领域的理论综述，帮我判断够不够 PoPS 的体量"
   - "手头有个重复性危机的元科学想法，该投 Perspectives on Psychological Science 还是其他心理学期刊"
-examples_ar:
-  - "استخدم اختيار موضوع PoPS لهذه المهمة"
-  - "ساعدني في تطبيق اختيار موضوع PoPS على مشروعي الحالي"
 ---
 
 # Topic Selection for a PoPS Contribution (ppsych-topic-selection)

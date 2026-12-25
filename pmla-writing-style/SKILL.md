@@ -1,6 +1,5 @@
 ---
 name: "pmla-writing-style"
-name_ar: "أسلوب كتابة PMLA"
 description: >-
   Use when drafting or polishing the prose of a PMLA (Publications of the Modern Language Association) essay so it reads clearly for a broad membership of language and literature scholars. PMLA prizes a concise, readable presentation; the prose must carry sophisticated argument without jargon for its own sake. Tightens the writing; it does not invent content or handle citation mechanics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - pmla
   - style
@@ -17,14 +15,10 @@ examples:
   - Use pmla writing style for this task
   - Help me apply pmla writing style to my current project
 name_zh: "《PMLA》写作风格"
-description_ar: "استخدمه عند صياغة نثر مقال في PMLA (Publications of the Modern Language Association) أو صقله ليُقرأ بوضوح لجمهور واسع من علماء اللغة والأدب. تقدّر PMLA عرضًا موجزًا ومقروءًا؛ ويجب أن يحمل النثر حجة متقدمة دون مصطلحات لمجرد المصطلحات. يحكم الكتابة؛ ولا يختلق محتوى أو يتعامل مع آليات الاستشهاد."
 description_zh: "为 PMLA 论文打磨行文：服务期刊要求的简洁易读风格，让复杂论证能被本专业之外的文学学者读懂，避免堆砌行话，同时不替代结构安排和引用格式处理。"
 examples_zh:
   - "帮我按 PMLA 的要求润色文章，让非本专业的文学学者也能读懂"
   - "审稿人说我的 PMLA 论文行话太多，帮我把语言改得更清晰简洁"
-examples_ar:
-  - "استخدم أسلوب كتابة PMLA لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب كتابة PMLA على مشروعي الحالي"
 ---
 
 # Writing Style (pmla-writing-style)

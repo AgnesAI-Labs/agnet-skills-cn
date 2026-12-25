@@ -1,6 +1,5 @@
 ---
 name: "jeg-data-analysis"
-name_ar: "تحليل البيانات — JEG"
 description: >-
   Use when building or auditing Journal of Economic Growth (JEG) empirical estimates, calibrated growth models, transition paths, cross-country and subnational panels, historical datasets, spatial (Conley) inference, robustness, and reproducibility for growth and comparative-development manuscripts.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jeg
   - data
@@ -18,14 +16,10 @@ examples:
   - Use jeg data analysis for this task
   - Help me apply jeg data analysis to my current project
 name_zh: "《Journal of Economic Growth》数据分析"
-description_ar: "استخدمها عند بناء أو تدقيق التقديرات التجريبية ونماذج النمو المعايرة ومسارات الانتقال ولوحات البلدان والنطاقات الفرعية ومجموعات البيانات التاريخية والاستدلال المكاني (Conley) والمتانة وقابلية التكرار لمخطوطات النمو والتنمية المقارنة في Journal of Economic Growth (JEG)."
 description_zh: "构建或审查《Journal of Economic Growth》稿件的经验估计与校准：跨国及次国家面板、历史数据、收敛回归、校准模型与转移路径，以及 Conley 空间推断、稳健性和可复现性检查。"
 examples_zh:
   - "帮我检查这篇跨国增长面板的样本构建、合并规则和 Conley 标准误"
   - "理论稿里的校准和转移路径怎么做敏感性和稳健性检查才达 JEG 标准"
-examples_ar:
-  - "استخدم تحليل البيانات — JEG لهذه المهمة"
-  - "ساعدني في تطبيق تحليل البيانات — JEG على مشروعي الحالي"
 ---
 
 # Data Analysis (jeg-data-analysis)

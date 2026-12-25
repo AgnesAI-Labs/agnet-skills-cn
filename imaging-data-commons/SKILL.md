@@ -1,6 +1,5 @@
 ---
 name: imaging-data-commons
-name_ar: "Imaging Data Commons"
 description: >-
   Queries and downloads public cancer imaging data from NCI Imaging Data
   Commons. Supports IDC collection discovery, DICOM access, radiology (CT, MR,
@@ -13,7 +12,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - imaging
   - data
@@ -22,15 +20,11 @@ examples:
   - Use imaging data commons for this task
   - Help me apply imaging data commons to my current project
 name_zh: "NCI 癌症影像数据查询"
-description_ar: "يستعلم وينزّل بيانات تصوير السرطان العامة من NCI Imaging Data Commons. يدعم اكتشاف مجموعات IDC، والوصول إلى DICOM، ومجموعات بيانات الذكاء الاصطناعي للأشعة (CT وMR وPET) وعلم الأمراض، وSQL للبيانات الوصفية، والتصور، والترخيص، والاستشهادات. يستخدم مسارات البيانات الوصفية والتنزيل العامة دون مصادقة؛ ومسارات BigQuery وGoogle Healthcare الاختيارية تتطلب بيانات اعتماد Google."
 description_zh: >-
   查询和下载美国国家癌症研究所 Imaging Data Commons 的公开癌症影像数据，支持集合发现、DICOM 下载、放射与病理 AI 数据集、元数据 SQL 查询和可视化，公开路由无需认证。
 examples_zh:
   - "在 IDC 里找一批肺癌 CT 影像数据集，并下载其中的 DICOM 文件"
   - "用 SQL 查询 IDC 元数据，列出所有包含病理切片的集合"
-examples_ar:
-  - "استخدم Imaging Data Commons لهذه المهمة"
-  - "ساعدني في تطبيق Imaging Data Commons على مشروعي الحالي"
 ---
 
 # Imaging Data Commons

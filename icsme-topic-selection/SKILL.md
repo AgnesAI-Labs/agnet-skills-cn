@@ -1,6 +1,5 @@
 ---
 name: "icsme-topic-selection"
-name_ar: "اختيار موضوع ICSME"
 description: >-
   Use when deciding whether a software-engineering project belongs at IEEE ICSME (maintenance, evolution, reverse engineering, program comprehension, technical debt, refactoring, mining software repositories) or should be routed to ICSE, FSE, ASE, ISSTA, MSR, SANER, SCAM, or an SE journal (TSE/EMSE), and when to use ICSME's Journal-First, Registered Reports, Benchmark & Dataset, or (through 2026) RENE tracks instead of the research track.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - icsme
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use icsme topic selection for this task
   - Help me apply icsme topic selection to my current project
 name_zh: "ICSME 选题定位"
-description_ar: "استخدمه عند تحديد ما إذا كان مشروع هندسة برمجيات ينتمي إلى IEEE ICSME (الصيانة والتطور والهندسة العكسية وفهم البرامج والدين التقني وإعادة الهيكلة وتعدين مستودعات البرمجيات) أو ينبغي توجيهه إلى ICSE أو FSE أو ASE أو ISSTA أو MSR أو SANER أو SCAM أو مجلة هندسة البرمجيات (TSE/EMSE)، ومتى تستخدم مسارات ICSME Journal-First أو Registered Reports أو Benchmark & Dataset أو (حتى 2026) RENE بدل مسار الأبحاث."
 description_zh: "判断软件工程论文是否适合投 IEEE ICSME（软件维护、演化、程序理解、技术债、重构、仓库挖掘），还是改投 ICSE、FSE、ASE、MSR、SANER 或 SE 期刊，以及何时考虑 Journal-First、Registered Reports 等轨道。"
 examples_zh:
   - "我的重构研究更适合 ICSME 还是 MSR 或 SANER？"
   - "ICSME 的 Journal-First 和 RENE 轨道分别适合什么样的论文？"
-examples_ar:
-  - "استخدم اختيار موضوع ICSME لهذه المهمة"
-  - "ساعدني في تطبيق اختيار موضوع ICSME على مشروعي الحالي"
 ---
 
 # ICSME Topic Selection

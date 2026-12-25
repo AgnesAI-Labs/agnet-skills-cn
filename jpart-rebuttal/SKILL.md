@@ -1,6 +1,5 @@
 ---
 name: "jpart-rebuttal"
-name_ar: "الرد على المحكّمين في JPART"
 description: >-
   Use when writing the response to a Journal of Public Administration Research and Theory (JPART) revise-and-resubmit. JPART reviews are detailed and developmental, so the response must convert each reviewer while keeping the theoretical contribution intact. Structures the response letter; it does not fabricate new results.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jpart
   - rebuttal
@@ -17,14 +15,10 @@ examples:
   - Use jpart rebuttal for this task
   - Help me apply jpart rebuttal to my current project
 name_zh: "《Journal of Public Administration Research and Theory》审稿回复"
-description_ar: "استخدم هذه المهارة عند كتابة الرد على قرار المراجعة وإعادة التقديم في Journal of Public Administration Research and Theory (JPART). مراجعات JPART مفصلة وتطويرية، لذا يجب أن يحوّل الرد كل محكّم مع الحفاظ على المساهمة النظرية سليمة. تهيكل خطاب الرد؛ ولا تختلق نتائج جديدة."
 description_zh: "针对 JPART 详细且具建设性的返修意见起草逐条回复信与修改计划，在回应每位审稿人的同时守住公共管理理论贡献，让编辑确信修改收敛。"
 examples_zh:
   - "收到 JPART 的返修决定，帮我写逐条回复信并保住理论贡献"
   - "JPART 审稿意见很长，帮我整理解读并按优先级修改"
-examples_ar:
-  - "استخدم الرد على المحكّمين في JPART لهذه المهمة"
-  - "ساعدني في تطبيق الرد على المحكّمين في JPART على مشروعي الحالي"
 ---
 
 # R&R Rebuttal (jpart-rebuttal)

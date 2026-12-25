@@ -1,6 +1,5 @@
 ---
 name: "asplos-reproducibility"
-name_ar: "قابلية إعادة الإنتاج في ASPLOS"
 description: >-
   Use when hardening an ASPLOS paper's results for independent repetition — pinning simulator versions and configs, recording kernel/firmware/BIOS state, packaging FPGA bitstreams and RTL, documenting hardware dependencies an evaluator may lack, and writing availability statements that match what the ACM badges will later require.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - asplos
   - reproducibility
@@ -17,14 +15,10 @@ examples:
   - Use asplos reproducibility for this task
   - Help me apply asplos reproducibility to my current project
 name_zh: "ASPLOS 可复现性"
-description_ar: "يُستخدم عند تقوية نتائج ورقة ASPLOS للتكرار المستقل — تثبيت إصدارات المحاكي وإعداداته، وتسجيل حالة النواة/البرنامج الثابت/BIOS، وحزم بيتستريم FPGA وRTL، وتوثيق تبعيات الأجهزة التي قد يفتقدها المقيّم، وكتابة بيانات الإتاحة التي تطابق ما ستطلبه شارات ACM لاحقًا."
 description_zh: "为 ASPLOS 论文锁定可被独立复现的实验状态：固定模拟器版本与配置、记录内核、固件和 BIOS 设置、打包 FPGA 比特流与 RTL、说明评估者可能缺少的硬件依赖，并写出与 ACM 徽章要求一致的可用性声明。"
 examples_zh:
   - "帮我为 ASPLOS 论文整理一份实验状态台账，记录 CPU stepping、BIOS 设置和模拟器配置"
   - "审稿人担心无法复现我的 FPGA 实验，需要打包哪些比特流、RTL 和依赖说明？"
-examples_ar:
-  - "استخدم قابلية إعادة الإنتاج في ASPLOS لهذه المهمة"
-  - "ساعدني في تطبيق قابلية إعادة الإنتاج في ASPLOS على مشروعي الحالي"
 ---
 
 # ASPLOS Reproducibility

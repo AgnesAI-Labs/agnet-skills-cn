@@ -1,6 +1,5 @@
 ---
 name: "cps-literature-positioning"
-name_ar: "تحديد موقع أدبيات CPS"
 description: >-
   Use when positioning a Comparative Political Studies (CPS) manuscript against the comparative-politics literature and the rival explanations it must beat. Sharpens the gap and the engaged debate; it does not build the theory or design the study.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cps
   - literature
@@ -18,14 +16,10 @@ examples:
   - Use cps literature positioning for this task
   - Help me apply cps literature positioning to my current project
 name_zh: "《Comparative Political Studies》文献定位"
-description_ar: "استخدمه عند تحديد موقع مخطوطة Comparative Political Studies (CPS) مقابل أدبيات السياسة المقارنة والتفسيرات المنافسة التي يجب أن تتغلب عليها. يشحذ الفجوة والنقاش المنخرط؛ ولا يبني النظرية أو يصمم الدراسة."
 description_zh: "把 CPS 稿件放进比较政治学争论中定位，讲清研究空白、必须击败的竞争解释和本文增量，深度对接比较政体、制度、行为、族群冲突或政治经济学等对口的文献脉络。"
 examples_zh:
   - "帮我重写 CPS 论文的文献定位，突出与竞争解释的对话"
   - "我的文献综述什么都引了一点，按比较政治学争论帮我选对主脉络并收紧"
-examples_ar:
-  - "استخدم تحديد موقع أدبيات CPS لهذه المهمة"
-  - "ساعدني في تطبيق تحديد موقع أدبيات CPS على مشروعي الحالي"
 ---
 
 # Literature Positioning (cps-literature-positioning)

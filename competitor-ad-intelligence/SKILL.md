@@ -1,23 +1,17 @@
 ---
 name: competitor-ad-intelligence
-name_ar: "استخبارات إعلانات المنافسين"
 name_zh: "竞品广告拆解"
-description_ar: "استخدم هذه المهارة عندما يطلب المستخدم تحليل أو تفكيك أو هندسة عكسية لإعلانات منافس مدفوعة. فعّلها لعبارات مثل «ما الإعلانات التي يشغلها [المنافس]»، «فكّك استراتيجية إعلاناتهم»، «تحليل إعلانات المنافس»، «اعثر على زوايا إعلانية لم نجربها»، أو «افحص قمعهم المدفوع هندسياً عكسياً». لا تفعّلها للبحث العضوي/SEO عن المنافسين أو تحليل تموضع الموقع."
 description: "Use this skill when the user asks to analyze, tear down, or reverse-engineer a competitor's paid ads. Trigger for prompts like \"what ads is [competitor] running\", \"tear down their ad strategy\", \"competitor ad analysis\", \"find ad angles we haven't tried\", or \"reverse-engineer their paid funnel\". Do not trigger for organic/SEO competitor research or website positioning analysis."
 description_zh: "抓取竞品在 Meta 和 Google 的付费广告，分析素材规律、逆向其落地页漏斗并产出完整战略拆解：钩子、格式、定位押注、弱点与反制打法。拆解竞品广告时使用；自然流量与 SEO 研究不适用。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 examples:
   - "What ads is our competitor running?"
   - "Reverse-engineer their paid funnel"
 examples_zh:
   - "竞品现在在投什么广告？"
   - "把他们的付费漏斗逆向拆解一下"
-examples_ar:
-  - "ما الإعلانات التي يشغلها منافسنا؟"
-  - "افحص قمعهم المدفوع هندسياً عكسياً"
 author: GooseWorks
 version: 1.0
 tags:

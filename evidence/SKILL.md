@@ -1,6 +1,5 @@
 ---
 name: evidence
-name_ar: "تقارير Evidence"
 description: >-
   Evidence is a BI framework that builds interactive data reports and dashboards
   from SQL and Markdown, developed as code in Git. Use when creating or editing
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 tags:
   - bi
   - dashboards
@@ -24,15 +22,11 @@ examples:
   - Use evidence for this task
   - Help me apply evidence to my current project
 name_zh: "Evidence 数据报表"
-description_ar: "Evidence إطار عمل للذكاء الأعمال يبني تقارير بيانات ولوحات معلومات تفاعلية من SQL وMarkdown، ويُطوّر كشيفرة في Git. يُستخدم عند إنشاء تقارير Evidence أو تعديلها، أو كتابة كتل SQL والمخططات في Markdown، أو ربط مستودع بيانات، أو تشغيل Evidence CLI، أو الاستضافة الذاتية لمشروع، أو ترحيل مشروع Evidence قديم (npm، مكونات بنمط Svelte) إلى الإصدار الحالي."
 description_zh: >-
   使用 Evidence 基于 SQL 和 Markdown 以代码方式构建交互式数据报表和仪表板，连接数据仓库、运行 CLI 并支持自托管与旧版项目迁移。
 examples_zh:
   - "在 Evidence 项目里新增一个每周订单报表页面，用 SQL 代码块和折线图展示"
   - "把旧的 Evidence 模板项目迁移到新版 CLI 和 Markdoc 语法"
-examples_ar:
-  - "استخدم تقارير Evidence لهذه المهمة"
-  - "ساعدني في تطبيق تقارير Evidence على مشروعي الحالي"
 ---
 
 # Evidence — Code-Driven BI Reports

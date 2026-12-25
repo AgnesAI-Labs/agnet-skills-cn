@@ -1,6 +1,5 @@
 ---
 name: "apsr-transparency-and-data-policy"
-name_ar: "شفافية البيانات في APSR"
 description: >-
   Use when preparing the reproducibility / replication materials for an American Political Science Review (APSR) manuscript. APSR requires conditionally accepted authors to deposit a reproducibility package in the APSR Dataverse (Harvard Dataverse), which the editorial office verifies before publication. Covers quantitative and qualitative transparency and exemptions. Prepares the package; it does not waive requirements.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - apsr
   - transparency
@@ -19,14 +17,10 @@ examples:
   - Use apsr transparency and data policy for this task
   - Help me apply apsr transparency and data policy to my current project
 name_zh: "《American Political Science Review》透明度与数据政策"
-description_ar: "يُستخدم عند تجهيز مواد إعادة الإنتاج/التكرار لمخطوطة American Political Science Review (APSR). تشترط APSR على المؤلفين المقبولين قبولًا مشروطًا إيداع حزمة إعادة إنتاج في APSR Dataverse (Harvard Dataverse)، ويتحقق المكتب التحريري منها قبل النشر. يغطي الشفافية الكمية والنوعية والإعفاءات. يجهّز الحزمة؛ ولا يعفي من المتطلبات."
 description_zh: "准备《American Political Science Review》的复现材料：条件录用后需向 APSR Dataverse（Harvard Dataverse）存放能复现论文表格图的复现包，编辑部会在出版前核验；覆盖定量与定性材料的透明要求以及无法共享数据时的豁免路径。"
 examples_zh:
   - "APSR 条件录用后让我提交复现包，帮我整理要放进 Dataverse 的代码和数据"
   - "我的数据受隐私限制不能公开，APSR 的数据共享豁免该怎么申请和说明？"
-examples_ar:
-  - "استخدم شفافية البيانات في APSR لهذه المهمة"
-  - "ساعدني في تطبيق شفافية البيانات في APSR على مشروعي الحالي"
 ---
 
 # Transparency & Data Policy (apsr-transparency-and-data-policy)

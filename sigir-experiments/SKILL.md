@@ -1,6 +1,5 @@
 ---
 name: "sigir-experiments"
-name_ar: "تجارب SIGIR"
 description: >-
   Use when designing or auditing the empirical program of a SIGIR paper — choosing test collections that match the claim, metric-cutoff discipline, paired significance testing with multiple-comparison correction, baseline tuning symmetry, ablations that isolate mechanisms, efficiency reporting, and LLM-era evaluation pitfalls.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - sigir
   - experiments
@@ -17,14 +15,10 @@ examples:
   - Use sigir experiments for this task
   - Help me apply sigir experiments to my current project
 name_zh: "ACM SIGIR 实验设计"
-description_ar: "يُستخدم عند تصميم أو تدقيق البرنامج التجريبي لورقة SIGIR — اختيار مجموعات الاختبار المطابقة للادعاء، وضبط حدود المقاييس، واختبارات الدلالة المزدوجة مع تصحيح المقارنات المتعددة، وتماثل ضبط الخطوط الأساسية، والاستئصال المعزول للآليات، والإبلاغ عن الكفاءة، ومزالق التقييم في عصر النماذج اللغوية الكبيرة."
 description_zh: "设计或审查 SIGIR 论文的实证方案，匹配主张选择测试集、规范指标截断、采用配对显著性检验与多重比较校正、保证基线调参对称、用消融隔离机制并报告效率。"
 examples_zh:
   - "帮我审查这篇 SIGIR 论文的测试集选择和显著性检验"
   - "按 SIGIR 标准设计基线调参对称和消融实验"
-examples_ar:
-  - "استخدم تجارب SIGIR لهذه المهمة"
-  - "ساعدني في تطبيق تجارب SIGIR على مشروعي الحالي"
 ---
 
 # SIGIR Experiments

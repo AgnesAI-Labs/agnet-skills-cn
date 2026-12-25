@@ -1,6 +1,5 @@
 ---
 name: "conducting-internal-reconnaissance-with-bloodhound-ce"
-name_ar: "الاستطلاع الداخلي عبر BloodHound CE"
 description: >-
   Conduct internal Active Directory reconnaissance using BloodHound Community Edition's graph database with the SharpHound (AD) and AzureHound (Entra ID) collectors, mapping ACLs, sessions, and group memberships into attack paths from a low-privileged foothold to Domain Admin. Use after an initial AD foothold to identify privilege escalation chains, or to validate that AD hardening closed known attack paths.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - internal
   - reconnaissance
@@ -19,14 +17,10 @@ examples:
   - Use conducting internal reconnaissance with bloodhound ce for this task
   - Help me apply conducting internal reconnaissance with bloodhound ce to my current project
 name_zh: "BloodHound CE 内网侦察"
-description_ar: "أجرِ استطلاعاً داخلياً لـ Active Directory باستخدام قاعدة بيانات الرسم في BloodHound Community Edition مع جامعي SharpHound (AD) وAzureHound (Entra ID)، لرسم خرائط ACLs والجلسات وعضويات المجموعات في مسارات هجوم من موطئ قدم منخفض الصلاحيات إلى Domain Admin. استخدمه بعد موطئ قدم أولي في AD لتحديد سلاسل رفع الصلاحيات، أو للتحقق من أن تحصين AD أغلق مسارات الهجوم المعروفة."
 description_zh: "使用 BloodHound 社区版的图数据库配合 SharpHound（AD）与 AzureHound（Entra ID）采集器，梳理 ACL、会话和组成员关系，定位从低权限立足点到域管理员的攻击路径并验证加固效果。"
 examples_zh:
   - "用 SharpHound 采集域数据导入 BloodHound CE，找出从普通用户到 Domain Admin 的路径"
   - "跑一次 AzureHound 收集 Entra ID 数据，看看 BloodHound 里有哪些高危攻击链"
-examples_ar:
-  - "استخدم الاستطلاع الداخلي عبر BloodHound CE لهذه المهمة"
-  - "ساعدني في تطبيق الاستطلاع الداخلي عبر BloodHound CE على مشروعي الحالي"
 ---
 # Conducting Internal Reconnaissance with BloodHound CE
 

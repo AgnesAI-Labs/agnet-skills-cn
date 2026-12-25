@@ -1,23 +1,17 @@
 ---
 name: agent-introspection-debugging
-name_ar: "تصحيح الاستبطان للوكلاء"
 name_zh: "智能体自省调试"
-description_ar: "سير عمل منظم للتصحيح الذاتي لفشل وكلاء الذكاء الاصطناعي باستخدام الالتقاط والتشخيص والتعافي المحدود وتقارير الاستبطان. يُستخدم عند فشل تشغيل وكيل وتحتاج إلى تشخيص قابل للتكرار بدل إعادة المحاولة."
 description: Structured self-debugging workflow for AI agent failures using capture, diagnosis, contained recovery, and introspection reports. Use when an agent run fails and you need a reproducible diagnosis instead of a retry.
 description_zh: "针对 AI 智能体运行失败的结构化自调试流程：捕获、诊断、受控恢复与自省报告。当智能体反复失败、空耗 token、循环调用同一工具或偏离任务时使用。"
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 examples:
   - "My agent keeps looping; diagnose it"
   - "Capture a reproducible trace of the failed agent run"
 examples_zh:
   - "我的智能体一直在循环，帮我诊断"
   - "给这次失败的智能体运行留一份可复现的诊断报告"
-examples_ar:
-  - "وكيلي يستمر في التكرار؛ شخّص ذلك"
-  - "التقط أثرًا قابلًا للتكرار لتشغيل الوكيل الفاشل"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

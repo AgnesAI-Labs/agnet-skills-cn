@@ -1,23 +1,17 @@
 ---
 name: verification-loop
-name_ar: "حلقة التحقق"
 name_zh: "验证循环"
-description_ar: "نظام تحقق شامل لجلسات Claude Code. يُستخدم عند التحقق من عمل جلسة Claude Code قبل ادعاء اكتماله."
 description: "A comprehensive verification system for Claude Code sessions. Use when verifying a Claude Code session's work before claiming it is complete."
 description_zh: "面向 Claude Code 会话的完整验证体系：在宣称会话工作完成之前，按循环逐项验证。要给会话产出做完成前校验时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Run the verification loop on this session"
   - "Prove the work is complete before closing"
 examples_zh:
   - "对这次会话跑一遍验证循环"
   - "收尾之前先证明工作完成了"
-examples_ar:
-  - "شغّل حلقة التحقق على هذه الجلسة"
-  - "أثبت اكتمال العمل قبل الإغلاق"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

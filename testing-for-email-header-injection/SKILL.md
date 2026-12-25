@@ -1,6 +1,5 @@
 ---
 name: "testing-for-email-header-injection"
-name_ar: "اختبار حقن ترويسات البريد"
 description: >-
   Tests web application email functionality (contact forms, password reset, newsletter subscriptions) for CRLF/SMTP header injection using Burp Suite and OWASP ZAP, checking whether attackers can inject headers, modify recipients, or abuse forms for spam relay. Use when testing any user-input-driven email-sending feature during a penetration test.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - email
   - header
@@ -18,14 +16,10 @@ examples:
   - Use testing for email header injection for this task
   - Help me apply testing for email header injection to my current project
 name_zh: "邮件头注入漏洞测试"
-description_ar: "يختبر وظائف البريد الإلكتروني في تطبيقات الويب (نماذج الاتصال وإعادة تعيين كلمة المرور والاشتراك في النشرات الإخبارية) بحثًا عن حقن ترويسات CRLF/SMTP باستخدام Burp Suite وOWASP ZAP، ويتحقق مما إذا كان المهاجمون يستطيعون حقن ترويسات أو تعديل المستلمين أو إساءة استخدام النماذج كناقل للبريد المزعج. يُستخدم عند اختبار أي ميزة إرسال بريد مدفوعة بإدخال المستخدم أثناء اختبار اختراق."
 description_zh: "测试联系表单、找回密码和订阅通知等邮件发送功能的 CRLF/SMTP 头注入漏洞，检查攻击者能否注入额外邮件头、篡改收件人或把表单滥用成垃圾邮件中继。"
 examples_zh:
   - "这个联系表单会发邮件，帮我测试有没有 CRLF 邮件头注入"
   - "在找回密码功能里试试注入 Bcc 头，看能不能收到额外的邮件"
-examples_ar:
-  - "استخدم اختبار حقن ترويسات البريد لهذه المهمة"
-  - "ساعدني في تطبيق اختبار حقن ترويسات البريد على مشروعي الحالي"
 ---
 
 # Testing for Email Header Injection

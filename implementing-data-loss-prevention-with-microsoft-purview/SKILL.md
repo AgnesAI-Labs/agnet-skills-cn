@@ -1,6 +1,5 @@
 ---
 name: "implementing-data-loss-prevention-with-microsoft-purview"
-name_ar: "تنفيذ منع تسرب البيانات باستخدام Microsoft Purview"
 description: >-
   'Implements DLP policies using Microsoft Purview PowerShell cmdlets and the Graph API to protect data across Exchange Online, SharePoint, OneDrive, Teams, endpoints, and Power BI, including sensitivity labels, custom sensitive information types with regex, endpoint DLP rules, and Activity Explorer monitoring. Use when stopping PII/PHI/PCI exfiltration, configuring sensitivity labels, or investigating DLP incidents for policy tuning. '
 author: "mukul975"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - data
   - loss
@@ -20,14 +18,10 @@ examples:
   - Use implementing data loss prevention with microsoft purview for this task
   - Help me apply implementing data loss prevention with microsoft purview to my current project
 name_zh: "Microsoft Purview 数据防泄漏"
-description_ar: "ينفّذ سياسات DLP باستخدام Microsoft Purview PowerShell cmdlets وGraph API لحماية البيانات عبر Exchange Online وSharePoint وOneDrive وTeams والأجهزة الطرفية وPower BI، بما يشمل تسميات الحساسية وأنواع المعلومات الحساسة المخصصة بتعبيرات regex وقواعد DLP الطرفية ومراقبة Activity Explorer. استخدمه لإيقاف تسريب PII/PHI/PCI أو تكوين تسميات الحساسية أو التحقيق في حوادث DLP لضبط السياسات."
 description_zh: "通过 Purview PowerShell 命令和 Graph API 配置 DLP 策略，覆盖 Exchange Online、SharePoint、Teams 和终端，含敏感度标签、正则自定义敏感信息类型、终端 DLP 规则与 Activity Explorer 监控。"
 examples_zh:
   - "在 Purview 里建一条策略，阻止含身份证号和银行卡号的邮件发到公司外"
   - "用 PowerShell 创建自定义敏感信息类型并给财务文档自动打上机密标签"
-examples_ar:
-  - "استخدم تنفيذ منع تسرب البيانات باستخدام Microsoft Purview لهذه المهمة"
-  - "ساعدني في تطبيق تنفيذ منع تسرب البيانات باستخدام Microsoft Purview على مشروعي الحالي"
 ---
 # Implementing Data Loss Prevention with Microsoft Purview
 

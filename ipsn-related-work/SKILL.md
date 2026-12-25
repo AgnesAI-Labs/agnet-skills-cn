@@ -1,6 +1,5 @@
 ---
 name: "ipsn-related-work"
-name_ar: "الأعمال ذات الصلة في IPSN"
 description: >-
   Use when positioning an IPSN-lineage submission against the sensor-networks and information-processing literature (IPSN, SenSys, MobiCom, MobiSys, INFOCOM, and signal-processing venues), writing delta-first contrast rather than a citation catalog, keeping self-citations double-blind, and handling concurrent, preprint, and prior-version overlap.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ipsn
   - related
@@ -18,14 +16,10 @@ examples:
   - Use ipsn related work for this task
   - Help me apply ipsn related work to my current project
 name_zh: "IPSN 相关工作"
-description_ar: "استخدم عند تحديد موقع تقديم من سلالة IPSN تجاه أدبيات شبكات الاستشعار ومعالجة المعلومات (IPSN وSenSys وMobiCom وMobiSys وINFOCOM والمنابر المعنية بمعالجة الإشارات)، وكتابة تباين يبدأ بالفرق بدل كتالوج اقتباسات، وإبقاء الاقتباسات الذاتية مزدوجة التعمية، والتعامل مع التداخل المتزامن والمسودات الأولية والنسخ السابقة."
 description_zh: "把 IPSN 投稿放进传感器网络与信息处理文献脉络（IPSN、SenSys、MobiCom、MobiSys、INFOCOM 和信号处理会议），用区别于引文目录的 delta 式对比说明新在哪，处理双盲自引、并发工作和预印本重叠。"
 examples_zh:
   - "帮我写 IPSN 论文的相关工作，突出和最接近的传感网络工作的区别"
   - "这篇和 arXiv 上的并发预印本有重叠，IPSN 的双盲规则下该怎么处理？"
-examples_ar:
-  - "استخدم الأعمال ذات الصلة في IPSN لهذه المهمة"
-  - "ساعدني في تطبيق الأعمال ذات الصلة في IPSN على مشروعي الحالي"
 ---
 
 # IPSN Related Work

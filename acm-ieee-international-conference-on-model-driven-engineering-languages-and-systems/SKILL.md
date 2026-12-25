@@ -1,6 +1,5 @@
 ---
 name: "acm-ieee-international-conference-on-model-driven-engineering-languages-and-systems"
-name_ar: "مؤتمر MODELS لهندسة النماذج"
 description: >-
   Use when targeting ACM/IEEE International Conference on Model Driven Engineering Languages and Systems (MODELS) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for model-driven engineering.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - acm
   - ieee
@@ -23,14 +21,10 @@ examples:
   - Use acm ieee international conference on model driven engineering languages and systems for this task
   - Help me apply acm ieee international conference on model driven engineering languages and systems to my current project
 name_zh: "ACM/IEEE MODELS 会议匹配"
-description_ar: "يُستخدم عند استهداف ACM/IEEE International Conference on Model Driven Engineering Languages and Systems (MODELS) أو تقرير مدى ملاءمة مخطوطة علوم حاسوب لهذا المحفل. يضبط ملاءمة المؤتمر، والتأطير، وعتبة الأدلة، وفحوص دورة التقديم، وموقف الرد، ومخاطر الرفض السريع (desk-reject) لهندسة النماذج."
 description_zh: "模型驱动工程、建模语言、模型转换与基于模型的系统论文是否适合 ACM/IEEE MODELS？技能说明该会对形式化或工具化贡献的偏好与证据要求，并覆盖投稿周期检查、审稿回复策略和桌拒风险。"
 examples_zh:
   - "我这篇领域特定建模语言的论文投 MODELS 合适吗？"
   - "帮我按 MODELS 的要求改写这篇模型转换论文的贡献陈述和工具评估"
-examples_ar:
-  - "استخدم مؤتمر MODELS لهندسة النماذج لهذه المهمة"
-  - "ساعدني في تطبيق مؤتمر MODELS لهندسة النماذج على مشروعي الحالي"
 ---
 
 # ACM/IEEE International Conference on Model Driven Engineering Languages and Systems (MODELS)

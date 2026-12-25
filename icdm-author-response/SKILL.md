@@ -1,6 +1,5 @@
 ---
 name: "icdm-author-response"
-name_ar: "رد المؤلف على ICDM"
 description: >-
   Use when preparing for the review phase of an ICDM (IEEE International Conference on Data Mining) submission - planning for a venue whose tradition is NO author rebuttal, pre-answering reviewer questions inside the submitted PDF and cited artifact, and, only if the current edition opens a response window, drafting a tight anonymity-safe reply.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - icdm
   - author
@@ -18,14 +16,10 @@ examples:
   - Use icdm author response for this task
   - Help me apply icdm author response to my current project
 name_zh: "ICDM 审稿回复"
-description_ar: "استخدمه عند التحضير لمرحلة المراجعة لتقديم ICDM (IEEE International Conference on Data Mining) - التخطيط لمنصة تقليدها عدم وجود رد من المؤلف، والإجابة مسبقًا عن أسئلة المراجعين داخل PDF المقدم والمادة المستشهد بها، وفقط إذا فتحت الطبعة الحالية نافذة استجابة، صياغة رد مكثف آمن للتعمية."
 description_zh: "针对 ICDM 传统上不设 author审稿回复的评审机制做准备：把审稿人可能追问的问题预先回答在提交的 PDF 和引用仓库里，只有在当届开放答复窗口时才起草简短且不破坏匿名的回复。"
 examples_zh:
   - "ICDM 没有 rebuttal，我该怎么在投稿前把审稿人可能问的基线问题写进论文？"
   - "万一 ICDM 这届开放了作者答复窗口，我该怎么写一份符合匿名要求的简短回复？"
-examples_ar:
-  - "استخدم رد المؤلف على ICDM لهذه المهمة"
-  - "ساعدني في تطبيق رد المؤلف على ICDM على مشروعي الحالي"
 ---
 
 # ICDM Author Response

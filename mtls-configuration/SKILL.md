@@ -1,6 +1,5 @@
 ---
 name: mtls-configuration
-name_ar: "تهيئة mTLS"
 description: >-
   Configure mutual TLS (mTLS) for zero-trust service-to-service communication.
   Use when implementing zero-trust networking, certificate management, or
@@ -11,7 +10,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - mtls
   - configuration
@@ -19,15 +17,11 @@ examples:
   - Use mtls configuration for this task
   - Help me apply mtls configuration to my current project
 name_zh: "mTLS 双向认证配置"
-description_ar: "هيّئ TLS المتبادل (mTLS) لتواصل خدمات لخدمة بثقة معدومة. استخدمه عند تنفيذ شبكة ثقة معدومة، أو إدارة الشهادات، أو تأمين تواصل الخدمات الداخلية."
 description_zh: >-
   配置双向 TLS（mTLS）实现零信任的服务间通信，涵盖证书层级、证书轮换与管理、TLS 握手问题排查以及满足合规要求的实践。
 examples_zh:
   - "帮我为内部微服务配置 mTLS 双向认证，并设计证书层级和轮换流程"
   - "服务间 TLS 握手一直失败，帮我排查 mTLS 证书链和配置问题"
-examples_ar:
-  - "استخدم تهيئة mTLS لهذه المهمة"
-  - "ساعدني في تطبيق تهيئة mTLS على مشروعي الحالي"
 ---
 
 # mTLS Configuration

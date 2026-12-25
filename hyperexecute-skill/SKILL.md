@@ -1,6 +1,5 @@
 ---
 name: hyperexecute-skill
-name_ar: "HyperExecute"
 description: >-
   Operates HyperExecute end-to-end for TestMu AI/LambdaTest cloud test
   execution: analyze projects, create YAML, validate locally, run CLI jobs,
@@ -14,7 +13,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - hyperexecute
   - skill
@@ -22,15 +20,11 @@ examples:
   - Use hyperexecute skill for this task
   - Help me apply hyperexecute skill to my current project
 name_zh: "HyperExecute 云测试编排"
-description_ar: "يشغّل HyperExecute من البداية إلى النهاية لتنفيذ الاختبارات السحابية في TestMu AI/LambdaTest: تحليل المشاريع، وإنشاء YAML، والتحقق محليًا، وتشغيل وظائف CLI، وتصحيح الإخفاقات، وربط CI. استخدمه عندما يذكر المستخدم HyperExecute أو hyperexecute.yaml أو HyperExecute CLI أو autosplit أو تنفيذ matrix أو شبكة LambdaTest أو تشغيلات اختبار السحابة أو تنسيق اختبار CI أو ترحيل اختبارات Playwright/Cypress/Selenium/Pytest/WebdriverIO إلى HyperExecute."
 description_zh: >-
   端到端操作 TestMu AI（LambdaTest）的 HyperExecute 云测试执行：分析项目、生成并本地校验 hyperexecute.yaml、运行 CLI 作业、排查失败并接入 CI，支持自动拆分和矩阵执行。
 examples_zh:
   - "帮我把现有的 Playwright 测试迁移到 HyperExecute，并生成可用的 hyperexecute.yaml"
   - "我的 HyperExecute 云端作业失败了，帮我拉取日志和报告定位原因"
-examples_ar:
-  - "استخدم HyperExecute لهذه المهمة"
-  - "ساعدني في تطبيق HyperExecute على مشروعي الحالي"
 ---
 
 # HyperExecute Operator

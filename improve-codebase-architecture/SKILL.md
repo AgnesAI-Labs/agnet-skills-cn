@@ -1,6 +1,5 @@
 ---
 name: improve-codebase-architecture
-name_ar: "تحسين معمارية قاعدة الشيفرة"
 description: >-
   Surveys a real repository for structural problems and turns the findings into
   a staged plan: measures churn, size, import cycles, coupling and co-change,
@@ -16,7 +15,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - architecture
   - refactoring
@@ -27,15 +25,11 @@ examples:
   - Use improve codebase architecture for this task
   - Help me apply improve codebase architecture to my current project
 name_zh: "代码库架构改进"
-description_ar: "يستعرض مستودعًا حقيقيًا لرصد المشكلات البنيوية ويحوّل النتائج إلى خطة مرحلية: قياس التغيير والحجم ودورات الاستيراد والاقتران والتغير المتزامن، وإيجاد الوحدات السطحية (أغلفة لا تخفي شيئًا) والعناقيد المتشابكة، وترتيب بضعة مرشحين بناءً على الأدلة، وتصميم الحدود الجديدة واقتراح التغيير كخطوات صغيرة قابلة للعكس تحرسها قاعدة CI. يُستخدم عندما يطلب أحدهم «تحسين المعمارية» أو «أين يجب إعادة الهيكلة» أو «قاعدة الشيفرة هذه فوضى» أو «اعثر على أسوأ الوحدات» أو «فكّك هذه التبعيات» أو «ملفات صغيرة كثيرة جدًا» أو «اجعل هذا أسهل في الاختبار»، أو يطلب خارطة طريق لإعادة الهيكلة."
 description_zh: >-
   扫描真实仓库的架构问题，统计变更频率、文件规模、循环依赖、耦合和共同变更，找出浅模块与纠缠模块，给出带证据的候选清单和分阶段、可回滚的重构方案。
 examples_zh:
   - "帮我在这个代码库里找出最该重构的模块，并给出分阶段的改造计划"
   - "这个 TypeScript 后端的依赖太乱了，梳理一下纠缠的模块并设计新边界"
-examples_ar:
-  - "استخدم تحسين معمارية قاعدة الشيفرة لهذه المهمة"
-  - "ساعدني في تطبيق تحسين معمارية قاعدة الشيفرة على مشروعي الحالي"
 ---
 
 # Improve Codebase Architecture

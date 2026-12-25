@@ -1,6 +1,5 @@
 ---
 name: "energy-and-environmental-science"
-name_ar: "Energy & Environmental Science"
 description: >-
   Use when targeting Energy & Environmental Science (EES, RSC) or deciding whether an energy/environment manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - energy
   - environmental
@@ -18,14 +16,10 @@ examples:
   - Use energy and environmental science for this task
   - Help me apply energy and environmental science to my current project
 name_zh: "《Energy & Environmental Science》期刊匹配"
-description_ar: "استخدمها عند استهداف Energy & Environmental Science (EES, RSC) أو تقرير ما إذا كانت مخطوطة طاقة/بيئة تناسب هذه المنصة. ترمّز ملاءمة المجلة، وتأطيرها، ومعيار الطريقة والأدلة، وأسلوبها الداخلي، وإعادة التحقق الرسمي عند التقديم، واستدلالات الرفض المكتبي."
 description_zh: "评估能源与环境交叉研究是否适合 RSC 旗舰刊 Energy & Environmental Science（EES）：从太阳能电池、电池到 CO₂ 捕集和水处理，要求同时具备清晰的环境相关性与真实器件指标、环境影响的定量评估和技术经济意识。"
 examples_zh:
   - "我的钙钛矿电池论文够不够投 Energy & Environmental Science，帮我看看契合度"
   - "EES 要求能源研究有明确环境意义，帮我重新组织论文的环境相关性论证"
-examples_ar:
-  - "استخدم Energy & Environmental Science لهذه المهمة"
-  - "ساعدني في تطبيق Energy & Environmental Science على مشروعي الحالي"
 ---
 
 # Energy & Environmental Science (energy-and-environmental-science)

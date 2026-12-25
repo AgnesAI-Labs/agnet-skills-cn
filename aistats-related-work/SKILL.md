@@ -1,6 +1,5 @@
 ---
 name: "aistats-related-work"
-name_ar: "الأعمال ذات الصلة AISTATS"
 description: >-
   Use when positioning an AISTATS submission against AI, machine-learning, statistics, and uncertainty literature, including arXiv preprints, workshop versions, concurrent submissions, prior conference versions, PMLR archival status, and the two-community citation coverage that AISTATS reviewers expect.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - aistats
   - related
@@ -18,14 +16,10 @@ examples:
   - Use aistats related work for this task
   - Help me apply aistats related work to my current project
 name_zh: "AISTATS 相关工作"
-description_ar: "يُستخدم عند تحديد موقع تقديم AISTATS مقابل أدبيات الذكاء الاصطناعي والتعلم الآلي والإحصاء وعدم اليقين، بما في ذلك مسودات arXiv وإصدارات ورش العمل والتقديمات المتزامنة وإصدارات المؤتمرات السابقة ووضع أرشفة PMLR وتغطية الاستشهادات للمجتمعين التي يتوقعها محكّمو AISTATS."
 description_zh: "帮 AISTATS 投稿在人工智能、机器学习、统计学与不确定性文献中定位，覆盖 arXiv 预印本、研讨会版本、并行投稿和会议前版，满足审稿人对 ML 与统计两个社区引用覆盖的期待。"
 examples_zh:
   - "审稿人说我没覆盖统计学会的相关工作，帮我检查 AISTATS 的相关工作章节"
   - "这篇和已有的 arXiv 预印本很接近，怎么在 AISTATS 稿里说明区别和可发表性？"
-examples_ar:
-  - "استخدم الأعمال ذات الصلة AISTATS لهذه المهمة"
-  - "ساعدني في تطبيق الأعمال ذات الصلة AISTATS على مشروعي الحالي"
 ---
 
 # AISTATS Related Work

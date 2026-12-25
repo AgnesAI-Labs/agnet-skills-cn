@@ -1,6 +1,5 @@
 ---
 name: iptables
-name_ar: "جدار حماية iptables"
 description: >-
   iptables and nftables are the Linux kernel packet-filtering tools used to
   build host firewalls, open or block ports and set up NAT. Use when a user asks
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - iptables
   - firewall
@@ -24,15 +22,11 @@ examples:
   - Use iptables for this task
   - Help me apply iptables to my current project
 name_zh: "iptables 防火墙配置"
-description_ar: "iptables وnftables هما أداتا ترشيح حزم نواة Linux المستخدمتان لبناء جدران حماية المضيف وفتح المنافذ أو حجبها وإعداد NAT. استخدمه عندما يطلب المستخدم إعداد جدار حماية على خادم Linux، أو حجب/السماح بمنفذ أو عنوان IP، أو تقييد SSH، أو تكوين masquerade أو إعادة توجيه المنافذ، أو حفظ القواعد عبر إعادة التشغيل، أو الترحيل من iptables إلى nftables، أو إصلاح تعارضات Docker وufw."
 description_zh: >-
   使用 iptables 和 nftables 配置 Linux 主机防火墙，包括开放或封禁端口、限制 SSH、设置 NAT、持久化规则以及从 iptables 迁移到 nftables。
 examples_zh:
   - "帮我给新服务器配防火墙，只允许办公室 IP 访问 SSH"
   - "用 nftables 配置端口转发，把内网 VPN 子网接入服务器"
-examples_ar:
-  - "استخدم جدار حماية iptables لهذه المهمة"
-  - "ساعدني في تطبيق جدار حماية iptables على مشروعي الحالي"
 ---
 
 # iptables / nftables

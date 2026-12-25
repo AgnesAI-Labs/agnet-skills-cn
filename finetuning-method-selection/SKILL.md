@@ -1,6 +1,5 @@
 ---
 name: finetuning-method-selection
-name_ar: "اختيار أسلوب الضبط الدقيق"
 description: >-
   Decide whether to fine-tune at all, and route to the right method (SFT,
   DPO/ORPO/KTO, GRPO/RLVR, continued pretraining) and base model. Use when
@@ -13,7 +12,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - finetuning
   - method
@@ -22,15 +20,11 @@ examples:
   - Use finetuning method selection for this task
   - Help me apply finetuning method selection to my current project
 name_zh: "微调方法选型"
-description_ar: "تحديد ما إذا كان الضبط الدقيق ضروريًا أصلًا، وتوجيهك إلى الأسلوب المناسب (SFT، DPO/ORPO/KTO، GRPO/RLVR، الاستمرار في التدريب المسبق) والنموذج الأساسي. يُستخدم عند بدء أي جهد للضبط الدقيق، أو عند الشك في كفاية RAG أو هندسة الموجهات، أو عند الاختيار بين أساليب تحسين التفضيل والتعزيز."
 description_zh: >-
   判断是否真的需要微调，并路由到合适的方法（SFT、DPO/ORPO/KTO、GRPO/RLVR、继续预训练）和基座模型规模；当不确定 RAG 或提示词是否够用，或在偏好优化与强化学习方法间犹豫时使用。
 examples_zh:
   - "我的场景到底该做微调还是用 RAG 加提示词就够了"
   - "要在 DPO 和 GRPO 之间选一个，帮我分析这个任务更适合哪种"
-examples_ar:
-  - "استخدم اختيار أسلوب الضبط الدقيق لهذه المهمة"
-  - "ساعدني في تطبيق اختيار أسلوب الضبط الدقيق على مشروعي الحالي"
 ---
 
 # Fine-Tuning Method Selection

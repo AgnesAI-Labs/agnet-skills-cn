@@ -1,6 +1,5 @@
 ---
 name: kestra
-name_ar: "تنسيق سير العمل باستخدام Kestra"
 description: >-
   Kestra is an open-source workflow orchestrator where pipelines are declarative
   YAML flows with tasks, schedules, webhooks, retries and a web UI. Use when
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - kestra
   - orchestration
@@ -24,15 +22,11 @@ examples:
   - Use kestra for this task
   - Help me apply kestra to my current project
 name_zh: "Kestra 工作流编排"
-description_ar: "Kestra منسّق سير عمل مفتوح المصدر تكون فيه خطوط الأنابيب تدفقات YAML تصريحية بمهام وجداول زمنية وwebhooks وإعادات محاولة وواجهة ويب. استخدمه عندما يُطلب «تنسيق خط أنابيب بيانات باستخدام Kestra»، أو «كتابة تدفق Kestra»، أو «جدولة مهمة بـ cron في Kestra»، أو «تشغيل نص Python وفق جدول»، أو «إطلاق تدفق من webhook»، أو «نشر التدفقات باستخدام kestractl»."
 description_zh: >-
   用声明式 YAML 编排数据管道与定时任务，支持任务、调度、Webhook、重试和 Web 界面，并可通过 kestractl 管理流程，含本地运行与部署示例。
 examples_zh:
   - "写一个 Kestra flow，每小时跑一次健康检查并在异常时发告警"
   - "用 kestractl 验证并部署这个从部署钩子触发的流水线"
-examples_ar:
-  - "استخدم تنسيق سير العمل باستخدام Kestra لهذه المهمة"
-  - "ساعدني في تطبيق تنسيق سير العمل باستخدام Kestra على مشروعي الحالي"
 ---
 
 # Kestra — Declarative workflow orchestration in YAML

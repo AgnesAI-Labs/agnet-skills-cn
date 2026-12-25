@@ -1,6 +1,5 @@
 ---
 name: "jse-tju-system-modeling"
-name_ar: "نمذجة النظم في JSE-TJU"
 description: >-
   Use when constructing or auditing the formal model for 《系统工程学报》 (Journal of Systems Engineering, Tianjin University), especially when system boundaries, levels, state and decision variables, parameters, constraints, objectives, information structure, heterogeneous actors, assumptions, notation, identifiability, or solvability must be made mutually consistent.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jse
   - tju
@@ -19,14 +17,10 @@ examples:
   - Use jse tju system modeling for this task
   - Help me apply jse tju system modeling to my current project
 name_zh: "《系统工程学报》系统建模"
-description_ar: "استخدم هذه المهارة عند بناء أو تدقيق النموذج الرسمي لمجلة 《系统工程学报》 (Journal of Systems Engineering, Tianjin University)، لا سيما عندما يجب جعل حدود النظام والمستويات ومتغيرات الحالة والقرار والمعاملات والقيود والأهداف وبنية المعلومات والفاعلين غير المتجانسين والافتراضات والترميز وقابلية التعرف وقابلية الحل متسقة فيما بينها."
 description_zh: "构造或审查《系统工程学报》稿件的正式模型，使系统边界、层级、状态与决策变量、参数、约束、目标、信息结构、异质主体、假设、记号、可识别性与可求解性相互一致。"
 examples_zh:
   - "我的模型里系统和背景分不清，帮我重做边界、状态变量和信息时序"
   - "审稿人说假设和变量对不上，帮我检查每个符号的意义、单位和可观测性"
-examples_ar:
-  - "استخدم نمذجة النظم في JSE-TJU لهذه المهمة"
-  - "ساعدني في تطبيق نمذجة النظم في JSE-TJU على مشروعي الحالي"
 ---
 
 # 《系统工程学报》系统建模（jse-tju-system-modeling）

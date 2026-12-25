@@ -1,6 +1,5 @@
 ---
 name: passport-js
-name_ar: "Passport.js"
 description: >-
   Passport.js is authentication middleware for Express and other Node.js
   frameworks, with strategies for local passwords, Google, GitHub and many other
@@ -12,7 +11,6 @@ license: Apache-2.0
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 tags:
   - passport
   - authentication
@@ -23,15 +21,11 @@ examples:
   - Use passport js for this task
   - Help me apply passport js to my current project
 name_zh: "Passport.js 认证中间件"
-description_ar: "Passport.js برمجية وسيطة للمصادقة في Express وأطر Node.js الأخرى، مع استراتيجيات لكلمات المرور المحلية وGoogle وGitHub ومزودين آخرين. استخدمه عند تنفيذ تسجيل الدخول بـ Google/GitHub/البريد الإلكتروني، أو OAuth، أو مصادقة الجلسة، أو تسجيل الدخول الاجتماعي."
 description_zh: >-
   Passport.js 是 Express 等 Node.js 框架的认证中间件，提供本地密码、Google、GitHub 等 480 多种认证策略。适用于实现邮箱密码登录、OAuth、会话认证和第三方社交登录。
 examples_zh:
   - "给我的 Express 应用加上邮箱密码登录"
   - "用 Passport.js 接入 Google OAuth 登录"
-examples_ar:
-  - "استخدم Passport.js لهذه المهمة"
-  - "ساعدني في تطبيق Passport.js على مشروعي الحالي"
 ---
 
 # Passport.js

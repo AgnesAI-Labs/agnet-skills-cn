@@ -1,8 +1,6 @@
 ---
 name: azure-ai-voicelive-java
-name_ar: "Azure AI VoiceLive (Java)"
 name_zh: "Azure 实时语音 Java"
-description_ar: "Azure AI VoiceLive SDK لـ Java. محادثات صوتية فورية ثنائية الاتجاه مع مساعدات AI باستخدام WebSocket. التشغيلات: «VoiceLiveClient java» و«voice assistant java» و«real-time voice java» و«audio streaming java» و«voice activity detection java»."
 description: |-
   Azure AI VoiceLive SDK for Java. Real-time bidirectional voice conversations with AI assistants using WebSocket.
   Triggers: "VoiceLiveClient java", "voice assistant java", "real-time voice java", "audio streaming java", "voice activity detection java".
@@ -10,16 +8,12 @@ description_zh: "Azure AI VoiceLive Java SDK：通过 WebSocket 与 AI 助手进
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Stream audio to a voice assistant in Java"
   - "Add voice activity detection to the session"
 examples_zh:
   - "在 Java 里给语音助手传音频流"
   - "给会话加上语音活动检测"
-examples_ar:
-  - "ابث الصوت إلى مساعد صوتي في Java"
-  - "أضف اكتشاف نشاط الصوت إلى الجلسة"
 author: Microsoft
 version: 1.0.0
 tags:

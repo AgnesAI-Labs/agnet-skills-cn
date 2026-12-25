@@ -1,6 +1,5 @@
 ---
 name: "hunting-for-startup-folder-persistence"
-name_ar: "صيد ثبات مجلد بدء التشغيل"
 description: >-
   Detects T1547.001 startup folder persistence by monitoring Windows startup directories for suspicious file creation, cross-referencing Autoruns entries, and running a Python watchdog script for real-time filesystem monitoring. Use when hunting for malware or implants that survive reboot via startup-folder placement, or when validating autoruns/EDR findings against known-good startup baselines.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - startup
   - folder
@@ -18,14 +16,10 @@ examples:
   - Use hunting for startup folder persistence for this task
   - Help me apply hunting for startup folder persistence to my current project
 name_zh: "启动文件夹持久化检测"
-description_ar: "يكتشف ثبات مجلد بدء التشغيل T1547.001 بمراقبة أدلة بدء التشغيل في Windows بحثًا عن إنشاء ملفات مشبوهة، والربط المرجعي مع إدخالات Autoruns، وتشغيل نص مراقب watchdog بـ Python لمراقبة نظام الملفات في الوقت الفعلي. استخدمه عند صيد البرامج الخبيثة أو الغراس التي تصمد بعد إعادة التشغيل عبر وضعها في مجلد بدء التشغيل، أو عند التحقق من نتائج autoruns/EDR مقابل خطوط أساس معروفة الجودة لبدء التشغيل."
 description_zh: "针对 T1547.001 启动文件夹持久化，监控 Windows 启动目录中的可疑文件创建，交叉比对 Autoruns 条目，并用 Python watchdog 脚本做实时的文件系统监控。"
 examples_zh:
   - "扫描 %APPDATA% 和 ProgramData 下的 Startup 文件夹，找出新出现的 exe、lnk 和脚本"
   - "用 Python watchdog 监控启动文件夹的实时变化，并与 Autoruns 基线比对"
-examples_ar:
-  - "استخدم صيد ثبات مجلد بدء التشغيل لهذه المهمة"
-  - "ساعدني في تطبيق صيد ثبات مجلد بدء التشغيل على مشروعي الحالي"
 ---
 
 # Hunting for Startup Folder Persistence

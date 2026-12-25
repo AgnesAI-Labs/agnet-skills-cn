@@ -1,6 +1,5 @@
 ---
 name: "wacv-topic-selection"
-name_ar: "اختيار موضوع WACV"
 description: >-
   Use when deciding whether a project belongs at WACV or should route elsewhere, covering WACV's applications-first identity within the CVF's CVPR/ICCV/ECCV/WACV calendar, the Applications-vs-Algorithms track choice, whether the two-round winter timing fits your schedule, and routing to CVPR, ICCV, ECCV, 3DV, or a journal.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - wacv
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use wacv topic selection for this task
   - Help me apply wacv topic selection to my current project
 name_zh: "WACV 选题定位"
-description_ar: "يُستخدم عند تحديد ما إذا كان المشروع ينتمي إلى WACV أو يجب توجيهه مكانًا آخر، ويغطي هوية WACV التي تضع التطبيقات أولًا ضمن تقويم CVF لـ CVPR/ICCV/ECCV/WACV، واختيار مسار التطبيقات مقابل الخوارزميات، وما إذا كان توقيت الشتاء ذو الدورتين يناسب جدولك، والتوجيه إلى CVPR أو ICCV أو ECCV أو 3DV أو إحدى المجلات."
 description_zh: "判断项目是否适合投 WACV 或该分流：考察 WACV 在 CVF 的 CVPR/ICCV/ECCV/WACV 日历中应用优先的定位、Applications 与 Algorithms 赛道选择、两轮制冬季时间是否匹配日程，并给出改投 CVPR、ICCV、ECCV、3DV 或期刊的建议。"
 examples_zh:
   - "我的机器人视觉应用论文适合投 WACV 的应用赛道还是 CVPR？"
   - "WACV 的两轮冬季时间线赶不上我的毕业时间，该改投哪里？"
-examples_ar:
-  - "استخدم اختيار موضوع WACV لهذه المهمة"
-  - "ساعدني في تطبيق اختيار موضوع WACV على مشروعي الحالي"
 ---
 
 # WACV Topic Selection

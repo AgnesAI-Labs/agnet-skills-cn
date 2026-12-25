@@ -1,6 +1,5 @@
 ---
 name: "analysis"
-name_ar: "Analysis"
 description: >-
   Use when targeting Analysis or deciding whether a short, focused philosophy manuscript fits this venue. Encodes the journal's identity as a home for crisp, single-point articles, counterexamples, and replies; the argument-rigor bar; the brevity-and-focus house style and double-blind norms; official-submission re-check; and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,21 +8,16 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - analysis
 examples:
   - Use analysis for this task
   - Help me apply analysis to my current project
 name_zh: "《Analysis》期刊匹配"
-description_ar: "يُستخدم عند استهداف Analysis أو تقرير مدى ملاءمة مخطوطة فلسفية قصيرة ومركّزة لهذا المحفل. يضبط هوية المجلة كموطن للمقالات الحادة ذات النقطة الواحدة، والأمثلة المضادة، والردود؛ وعتبة صرامة الحجة؛ وأسلوب الإيجاز والتركيز وأعراف الإخفاء المزدوج؛ وإعادة فحص التقديم الرسمي؛ ومحددات الرفض السريع."
 description_zh: "瞄准牛津大学出版社的 Analysis 时，看短小聚焦的哲学论文是否合适；该刊只发数页长的单点论证、反例与回复，技能涵盖论证严谨门槛、简明体例、双盲规范与桌拒判断。"
 examples_zh:
   - "我写了一个针对某篇论文的反例，这个篇幅和形式适合投 Analysis 吗"
   - "帮我按 Analysis 的短小单点风格检查这篇哲学小文的论证是否够尖锐"
-examples_ar:
-  - "استخدم Analysis لهذه المهمة"
-  - "ساعدني في تطبيق Analysis على مشروعي الحالي"
 ---
 
 # Analysis (analysis)

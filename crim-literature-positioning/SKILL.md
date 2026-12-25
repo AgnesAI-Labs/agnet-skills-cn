@@ -1,6 +1,5 @@
 ---
 name: "crim-literature-positioning"
-name_ar: "تحديد موقع أدبيات علم الجريمة"
 description: >-
   Use when positioning a Criminology (ASC / Wiley) manuscript against the literature so it reads as a contribution to the field's live debates, not a citation pile. Criminology readers expect engagement with the relevant theoretical tradition and the closest prior empirical work across the field's many disciplines. Stakes the contribution; it does not write the lit review.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - crim
   - literature
@@ -18,14 +16,10 @@ examples:
   - Use crim literature positioning for this task
   - Help me apply crim literature positioning to my current project
 name_zh: "《Criminology》文献定位"
-description_ar: "استخدمه عند تحديد موقع مخطوطة Criminology ‏(ASC / Wiley) مقابل الأدبيات بحيث تُقرأ كمساهمة في نقاشات المجال الحية، لا كومة استشهادات. يتوقع قراء Criminology تفاعلاً مع التقليد النظري ذي الصلة وأقرب عمل تجريبي سابق عبر تخصصات المجال العديدة. يضع المساهمة؛ ولا يكتب مراجعة الأدبيات."
 description_zh: "把 Criminology 稿件放进犯罪学的活跃理论争论中定位，对接相关理论传统和跨学科最接近的实证工作，避免读成又一个数据集的堆引用，适合写引言和贡献段。"
 examples_zh:
   - "审稿人说我的稿子没对接理论，帮我重写引言和贡献定位"
   - "帮我梳理犯罪学理论传统并把这篇实证研究放进某场争论"
-examples_ar:
-  - "استخدم تحديد موقع أدبيات علم الجريمة لهذه المهمة"
-  - "ساعدني في تطبيق تحديد موقع أدبيات علم الجريمة على مشروعي الحالي"
 ---
 
 # Literature Positioning (crim-literature-positioning)

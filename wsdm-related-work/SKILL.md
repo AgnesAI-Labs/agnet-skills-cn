@@ -1,6 +1,5 @@
 ---
 name: "wsdm-related-work"
-name_ar: "الأعمال ذات الصلة في WSDM"
 description: >-
   Use when positioning a paper against prior literature for WSDM - locating the work inside WSDM's own research lineages (click models, unbiased LTR, sequential recommendation, community detection), contrasting against SIGIR/KDD/WWW/CIKM/RecSys neighbors, venue-misattribution traps, and compressing the section for the tight page budget.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - wsdm
   - related
@@ -18,14 +16,10 @@ examples:
   - Use wsdm related work for this task
   - Help me apply wsdm related work to my current project
 name_zh: "WSDM 相关工作"
-description_ar: "يُستخدم عند تموضع ورقة مقابل الأدبيات السابقة لـ WSDM — تحديد موقع العمل داخل خطوط WSDM البحثية نفسها (نماذج النقر، LTR غير المتحيز، التوصية التسلسلية، اكتشاف المجتمعات)، والمقارنة مع الجيران SIGIR/KDD/WWW/CIKM/RecSys، ومصائد سوء الإسناد للمؤتمر، وضغط القسم لميزانية الصفحات الضيقة."
 description_zh: "帮 WSDM 投稿定位到该会自身的研究谱系（点击模型、无偏排序学习、序列推荐、社区发现），与 SIGIR、KDD、WWW、CIKM、RecSys 区分，避免引用误归因，并把该节压缩进紧张的页数预算。"
 examples_zh:
   - "帮我把 WSDM 投稿的相关工作归到点击模型和无偏排序学习的谱系里"
   - "我的引文把一篇 WSDM 论文标成了 SIGIR，帮我把相关工作里容易误归因的地方理一遍"
-examples_ar:
-  - "استخدم الأعمال ذات الصلة في WSDM لهذه المهمة"
-  - "ساعدني في تطبيق الأعمال ذات الصلة في WSDM على مشروعي الحالي"
 ---
 
 # WSDM Related Work

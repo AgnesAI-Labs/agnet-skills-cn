@@ -1,6 +1,5 @@
 ---
 name: "wsdm-author-response"
-name_ar: "ردود المؤلفين في WSDM"
 description: >-
   Use when planning author-side communication for WSDM, a venue that historically runs no rebuttal - covers preemptive objection engineering inside the submitted PDF, the narrow legitimate channels to chairs after submission, reading reviews you cannot answer, and converting a rejection into a stronger next-cycle or sibling-venue submission.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - wsdm
   - author
@@ -18,14 +16,10 @@ examples:
   - Use wsdm author response for this task
   - Help me apply wsdm author response to my current project
 name_zh: "WSDM 作者答复"
-description_ar: "يُستخدم عند التخطيط لتواصل المؤلفين مع WSDM، وهو مؤتمر لا يشغّل تقليديًا جولة رد — يغطي هندسة الاعتراضات الاستباقية داخل PDF المقدّم، والقنوات المشروعة الضيقة للتواصل مع الرؤساء بعد التقديم، وقراءة المراجعات التي لا يمكنك الرد عليها، وتحويل الرفض إلى تقديم أقوى في الدورة التالية أو مؤتمر شقيق."
 description_zh: "针对历来不设审稿回复环节的 WSDM，讲清如何在投稿 PDF 里预先回应审稿质疑、投稿后向主席沟通的有限渠道、如何阅读无法回复的评审意见，以及把拒稿转化为下一届或兄弟会议投稿。"
 examples_zh:
   - "WSDM 没有 rebuttal，投稿前帮我做一轮对抗性预答辩，把可能的质疑写进 PDF"
   - "WSDM 被拒了，而这次审稿意见没法回复，帮我规划改投 SIGIR 或下一届 WSDM"
-examples_ar:
-  - "استخدم ردود المؤلفين في WSDM لهذه المهمة"
-  - "ساعدني في تطبيق ردود المؤلفين في WSDM على مشروعي الحالي"
 ---
 
 # WSDM Author Response

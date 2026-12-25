@@ -1,6 +1,5 @@
 ---
 name: "european-urology"
-name_ar: "مجلة European Urology"
 description: >-
   Use when targeting European Urology or deciding whether a urology clinical/surgical study fits this venue. Encodes the journal's fit, the high-impact clinical-and-surgical-outcomes evidence bar, reporting-guideline and registration requirements, EAU/Elsevier house style, official-submission re-check, and desk-reject heuristics. Venue-fit aid only, not clinical advice.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - european
   - urology
@@ -17,14 +15,10 @@ examples:
   - Use european urology for this task
   - Help me apply european urology to my current project
 name_zh: "《European Urology》期刊匹配"
-description_ar: "استخدمه عند استهداف مجلة European Urology أو تقرير ما إذا كانت دراسة سريرية/جراحية في المسالك البولية تناسب هذه المنصة. يرمّز ملاءمة المجلة، ومعيار الأدلة عالي الأثر للنتائج السريرية والجراحية، ومتطلبات إرشادات الإبلاغ والتسجيل، وأسلوب EAU/Elsevier الداخلي، وإعادة الفحص الرسمي عند التقديم، واستدلالات الرفض المكتبي. مساعدة لملاءمة المنصة فقط، وليست نصيحة سريرية."
 description_zh: "判断泌尿外科临床或手术研究是否适合投 EAU 旗舰期刊 European Urology，重点核对高影响力临床与手术结局证据、报告规范与注册要求、EAU/Elsevier 体例及初筛拒稿风险。"
 examples_zh:
   - "这篇前列腺癌手术回顾性研究能投 European Urology 吗？"
   - "European Urology 对手术并发症报告和注册有什么硬性要求？"
-examples_ar:
-  - "استخدم مجلة European Urology لهذه المهمة"
-  - "ساعدني في تطبيق مجلة European Urology على مشروعي الحالي"
 ---
 
 # European Urology (european-urology)

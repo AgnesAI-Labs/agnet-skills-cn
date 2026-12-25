@@ -1,6 +1,5 @@
 ---
 name: before-you-build
-name_ar: "مراجعة مخاطر ما قبل البناء"
 description: >-
   Pre-build product and feature risk review for founders, product managers, and
   AI-assisted builders. Use this skill when the user is about to build a landing
@@ -13,7 +12,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - before
   - you
@@ -22,15 +20,11 @@ examples:
   - Use before you build for this task
   - Help me apply before you build to my current project
 name_zh: "构建前风险评估"
-description_ar: "مراجعة مخاطر المنتج والميزة قبل البناء للمؤسسين ومديري المنتجات والبنّائين بمساعدة AI. استخدم هذه المهارة عندما يكون المستخدم على وشك بناء صفحة هبوط أو MVP أو منتج SaaS أو أداة داخلية أو سير عمل وكيل أو ميزة رئيسية ويحتاج إلى فحص الطلب والتموضع وتحقيق الدخل والاحتفاظ والثقة والتوزيع ومخاطر التبنّي قبل بدء التنفيذ."
 description_zh: >-
   面向创始人、产品经理和 AI 辅助开发者，在动手前快速做一次产品风险预审，检查需求、定位、变现、留存、信任和分发等关键假设。
 examples_zh:
   - "我准备做一个面向独立设计师的 SaaS 工具，上线前帮我评估最大的风险假设"
   - "这个 MVP 该先验证什么，帮我列一份最小验证步骤清单"
-examples_ar:
-  - "استخدم مراجعة مخاطر ما قبل البناء لهذه المهمة"
-  - "ساعدني في تطبيق مراجعة مخاطر ما قبل البناء على مشروعي الحالي"
 ---
 
 # Before You Build

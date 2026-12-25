@@ -1,6 +1,5 @@
 ---
 name: "telnyx-webrtc-javascript"
-name_ar: "WebRTC — JavaScript SDK"
 description: >-
   Manage WebRTC credentials and mobile push notification settings. Use when building browser-based or mobile softphone applications. This skill provides JavaScript SDK examples.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - webrtc
@@ -18,14 +16,10 @@ examples:
   - Use telnyx webrtc javascript for this task
   - Help me apply telnyx webrtc javascript to my current project
 name_zh: "Telnyx WebRTC 凭据管理（JavaScript）"
-description_ar: "أدِر بيانات اعتماد WebRTC وإعدادات إشعارات الدفع للجوال. استخدمه عند بناء تطبيقات هاتف ناعم للمتصفح أو الجوال. توفّر هذه المهارة أمثلة JavaScript SDK."
 description_zh: "JavaScript 服务端用 Telnyx SDK 操作 WebRTC 凭据和推送通知设置，为网页或移动软电话生成登录凭据与推送配置。"
 examples_zh:
   - "用 JavaScript 创建 Telnyx WebRTC 凭据"
   - "Node.js 里怎么更新移动推送通知设置"
-examples_ar:
-  - "استخدم WebRTC — JavaScript SDK لهذه المهمة"
-  - "ساعدني في تطبيق WebRTC — JavaScript SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

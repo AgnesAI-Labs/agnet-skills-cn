@@ -1,6 +1,5 @@
 ---
 name: cfo-advisor
-name_ar: "مستشار المدير المالي"
 description: >-
   Startup finance: runway and burn, unit economics (LTV, CAC, payback),
   fundraising and dilution. Load whenever the user asks how long the cash lasts,
@@ -11,7 +10,6 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - cfo
   - advisor
@@ -19,15 +17,11 @@ examples:
   - Use cfo advisor for this task
   - Help me apply cfo advisor to my current project
 name_zh: "CFO 财务顾问"
-description_ar: "تمويل الشركات الناشئة: مدرج الطيران والحرق، واقتصاديات الوحدة (LTV، CAC، فترة الاسترداد)، وجمع التمويل والتخفيف. حمّلها كلما سأل المستخدم كم يستمر النقد، أو إن كان الحرق مرتفعًا جدًا، أو شارك أرقام النقد أو ARR أو CAC."
 description_zh: >-
   面向创业公司 CFO 的财务决策框架，围绕现金跑道、单位经济模型（LTV、CAC、回本周期）、融资与股权稀释等问题给出建议。
 examples_zh:
   - "帮我算算按现在的烧钱速度还能撑多久，需要什么时候启动融资"
   - "看看我们的 LTV、CAC 和回本周期是否健康"
-examples_ar:
-  - "استخدم مستشار المدير المالي لهذه المهمة"
-  - "ساعدني في تطبيق مستشار المدير المالي على مشروعي الحالي"
 ---
 
 # CFO Advisor

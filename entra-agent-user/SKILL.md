@@ -1,23 +1,17 @@
 ---
 name: entra-agent-user
-name_ar: "مستخدم وكيل Entra"
 name_zh: "Entra Agent User"
-description_ar: "أنشئ مستخدمي وكلاء في Microsoft Entra ID من هويات الوكلاء، ما يمكّن وكلاء AI من العمل كعمّال رقميين بقدرات هوية المستخدم في بيئات Microsoft 365 وAzure."
 description: Create Agent Users in Microsoft Entra ID from Agent Identities, enabling AI agents to act as digital workers with user identity capabilities in Microsoft 365 and Azure environments.
 description_zh: "从 Agent Identity 创建 Microsoft Entra Agent User，让 AI 智能体以数字员工身份在 Microsoft 365 与 Azure 环境中访问严格要求用户身份的 API 与服务。需要智能体持有用户级身份时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Create an agent user for our bot"
   - "Give the agent a M365 user identity"
 examples_zh:
   - "给我们的机器人建一个 agent user"
   - "让智能体拿到 M365 用户身份"
-examples_ar:
-  - "أنشئ مستخدم وكيل لروبوتنا"
-  - "امنح الوكيل هوية مستخدم M365"
 author: GitHub
 version: 1.0.0
 tags:

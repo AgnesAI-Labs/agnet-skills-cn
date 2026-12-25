@@ -1,6 +1,5 @@
 ---
 name: founder-intelligence
-name_ar: "استشارات المؤسسين"
 description: >-
   Use when the user wants high-judgment business advice on a strategic decision,
   tradeoff, or constraint and needs it routed through specific founder/operator
@@ -12,7 +11,6 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - founder
   - intelligence
@@ -20,15 +18,11 @@ examples:
   - Use founder intelligence for this task
   - Help me apply founder intelligence to my current project
 name_zh: "创始人决策顾问"
-description_ar: "استخدمه عندما يريد المستخدم مشورة أعمال ذات حكم رفيع حول قرار استراتيجي أو مقايضة أو قيد ويحتاج إلى توجيهها عبر عدسات مؤسس/مشغّل محددة مع توصية ملموسة. ليس للخطب التحفيزية، أو اقتباسات الشركات الناشئة العامة، أو التعليم العام للأعمال دون قرار حي."
 description_zh: >-
   针对真实的战略决策、取舍或约束，用特定创始人和操盘手的视角给出有明确立场的建议，输出核心取舍、最大假设和第一步行动，而不是泛泛的创业鸡汤。
 examples_zh:
   - "我们在纠结要不要涨价 30%，帮我从创始人视角分析利弊"
   - "现在该先做产品深度还是先拓渠道，给我一个明确建议"
-examples_ar:
-  - "استخدم استشارات المؤسسين لهذه المهمة"
-  - "ساعدني في تطبيق استشارات المؤسسين على مشروعي الحالي"
 ---
 
 # Founder Intelligence

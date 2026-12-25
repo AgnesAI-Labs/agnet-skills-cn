@@ -1,6 +1,5 @@
 ---
 name: "jru-writing-style"
-name_ar: "أسلوب الكتابة في JRU"
 description: >-
   Use when the prose of a Journal of Risk and Uncertainty (JRU) manuscript must convey a decision model and its measurement with precision. Sharpens abstract, intro, and exposition for a risk/uncertainty audience; it does not invent evidence or citations.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jru
   - style
@@ -17,14 +15,10 @@ examples:
   - Use jru writing style for this task
   - Help me apply jru writing style to my current project
 name_zh: "《Journal of Risk and Uncertainty》写作规范"
-description_ar: "استخدم هذه المهارة عندما يجب أن ينقل نثر مخطوطة مجلة المخاطر وعدم اليقين (JRU) نموذج القرار وقياسه بدقة. تصقل الملخص والمقدمة والعرض لجمهور المخاطر وعدم اليقين؛ ولا تبتكر أدلة أو استشهادات."
 description_zh: "打磨《Journal of Risk and Uncertainty》（JRU）稿件行文，让决策模型及其测量传递得精确：摘要直接点明所动的原语、方法和核心数值，引言讲清决策理论主张，符号全文一致。只做表达润色，不编造证据或引用。"
 examples_zh:
   - "我的 JRU 摘要只说研究风险偏好，帮我改成点明原语、方法和核心数值"
   - "文中 w(p) 前后定义不一致，帮我统一 JRU 稿件的符号和表述"
-examples_ar:
-  - "استخدم أسلوب الكتابة في JRU لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب الكتابة في JRU على مشروعي الحالي"
 ---
 
 # Writing Style (jru-writing-style)

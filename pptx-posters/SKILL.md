@@ -1,6 +1,5 @@
 ---
 name: pptx-posters
-name_ar: "ملصقات PPTX العلمية"
 description: >-
   Creates and audits editable scientific posters in macro-free PowerPoint
   (.pptx) from author-approved local content and assets. Used when the requested
@@ -12,7 +11,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - pptx
   - posters
@@ -20,15 +18,11 @@ examples:
   - Use pptx posters for this task
   - Help me apply pptx posters to my current project
 name_zh: "PPTX 学术海报生成与审查"
-description_ar: "ينشئ ويدقّق ملصقات علمية قابلة للتحرير في PowerPoint (.pptx) خالٍ من الماكرو اعتمادًا على محتوى ومواد محلية معتمدة من المؤلف. يُستخدم عندما يكون المخرج المطلوب ملصق بحث/مؤتمر بصيغة PowerPoint وتلزم فحوصات دقيقة للفيزياء والطباعة وإمكانية الوصول والمصدر وأمان الحزمة."
 description_zh: >-
   基于作者确认的本地内容和素材，生成并审查可编辑、无宏的 PowerPoint 科研或会议海报，并执行尺寸、打印、无障碍、来源追溯和文件包安全等严格检查。
 examples_zh:
   - "帮我把这份研究摘要做成 A0 尺寸的学术会议海报 PPTX"
   - "检查这张学术海报的字体可读性、印刷尺寸和素材授权是否符合要求"
-examples_ar:
-  - "استخدم ملصقات PPTX العلمية لهذه المهمة"
-  - "ساعدني في تطبيق ملصقات PPTX العلمية على مشروعي الحالي"
 ---
 
 # PPTX posters

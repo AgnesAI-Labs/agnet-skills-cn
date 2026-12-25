@@ -1,6 +1,5 @@
 ---
 name: "robocup"
-name_ar: "RoboCup"
 description: >-
   Use when targeting RoboCup Symposium (RoboCup) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for robotics competitions.
 author: "brycewang-stanford"
@@ -9,21 +8,16 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - robocup
 examples:
   - Use robocup for this task
   - Help me apply robocup to my current project
 name_zh: "RoboCup 会议匹配"
-description_ar: "استخدمه عند الاستهداف في RoboCup Symposium (RoboCup) أو عند تقرير ما إذا كانت مخطوطة علوم حاسوب تناسب هذا المحفل. يحدد ملاءمة المؤتمر، والتأطير، ومعيار الأدلة، وفحوص دورة التقديم، ونهج الرد، ومخاطر الرفض المكتبي لمسابقات الروبوتات."
 description_zh: "判断计算机与机器人学稿件是否适合 RoboCup Symposium：聚焦机器人足球、救援、服务机器人、具身智能基准与多智能体研究，评估会议契合、证据门槛、投稿周期与桌拒风险。"
 examples_zh:
   - "这篇机器人足球多智能体论文适不适合投 RoboCup Symposium？"
   - "帮我对照 RoboCup 的录用偏好评估稿件并给出改投建议"
-examples_ar:
-  - "استخدم RoboCup لهذه المهمة"
-  - "ساعدني في تطبيق RoboCup على مشروعي الحالي"
 ---
 
 # RoboCup Symposium (RoboCup)

@@ -1,6 +1,5 @@
 ---
 name: "facct-camera-ready"
-name_ar: "نسخة ACM FAccT النهائية"
 description: >-
   Use when preparing an accepted ACM FAccT paper for camera-ready — de-anonymizing and adding the withheld Positionality/Acknowledgements statements, reformatting in the ACM (acmart sigconf) proceedings format, ACM metadata (DOI, ORCID, CCS concepts, rights), the camera-ready calendar for Accept vs Revise papers, ACM Open Access, finalizing datasheets/model cards, and integrating required changes without scope creep.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - facct
   - camera
@@ -18,14 +16,10 @@ examples:
   - Use facct camera ready for this task
   - Help me apply facct camera ready to my current project
 name_zh: "FAccT 最终版准备"
-description_ar: "يُستخدم عند إعداد ورقة ACM FAccT المقبولة للنسخة النهائية — إزالة إخفاء الهوية وإضافة بيانات الموقع/الشكر المحجوبة وإعادة التنسيق بصيغة وقائع ACM ‏(acmart sigconf) وبيانات ACM الوصفية (DOI وORCID ومفاهيم CCS والحقوق) وتقويم النسخة النهائية لأوراق Accept مقابل Revise وACM Open Access وإنهاء صحائف البيانات/بطاقات النماذج ودمج التغييرات المطلوبة دون توسيع النطاق."
 description_zh: "处理 FAccT 录用后的最终版：解除匿名并补上 Positionality 与致谢声明、改用 acmart sigconf 会议格式、补齐 ACM 元数据（DOI、ORCID、CCS 分类）、按录用或修改类别赶截止日期，并定稿数据表和模型卡。"
 examples_zh:
   - "FAccT 录用了，camera-ready 要补哪些声明和 ACM 元数据？"
   - "FAccT 最终版要恢复 Positionality 声明，该怎么写才合适？"
-examples_ar:
-  - "استخدم نسخة ACM FAccT النهائية لهذه المهمة"
-  - "ساعدني في تطبيق نسخة ACM FAccT النهائية على مشروعي الحالي"
 ---
 
 # FAccT Camera Ready

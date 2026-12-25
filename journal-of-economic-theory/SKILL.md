@@ -1,6 +1,5 @@
 ---
 name: "journal-of-economic-theory"
-name_ar: "دليل التقديم إلى مجلة النظرية الاقتصادية (JET)"
 description: >-
   Use when targeting Journal of Economic Theory (JET) or deciding whether a pure economic theory manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - economic
@@ -18,14 +16,10 @@ examples:
   - Use journal of economic theory for this task
   - Help me apply journal of economic theory to my current project
 name_zh: "《Journal of Economic Theory》期刊匹配"
-description_ar: "استخدم هذه المهارة عند استهداف مجلة النظرية الاقتصادية (JET) أو عند تحديد ما إذا كانت مخطوطة في النظرية الاقتصادية الخالصة تناسب هذه المجلة. تضمّن ملاءمة المجلة، وصياغة الإطار، ومعيار المنهج والأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، ومبادئ الرفض المكتبي."
 description_zh: "《Journal of Economic Theory》（JET）发表决策理论、一般均衡、博弈论、机制设计和经济学基础理论等领域的纯理论文章，胜出的论文必须证明一个正确、一般且有分量的定理；该技能评估纯经济理论稿件是否适合本刊，评判标准是结果的普遍性、新颖性和深度，而非实证相关性。"
 examples_zh:
   - "我的机制设计定理够不够投 Journal of Economic Theory？帮我评估理论贡献"
   - "帮我把这篇博弈论论文按 JET 对定理通用性和深度的要求打磨引言"
-examples_ar:
-  - "استخدم دليل التقديم إلى مجلة النظرية الاقتصادية (JET) لهذه المهمة"
-  - "ساعدني في تطبيق دليل التقديم إلى مجلة النظرية الاقتصادية (JET) على مشروعي الحالي"
 ---
 
 # Journal of Economic Theory (journal-of-economic-theory)

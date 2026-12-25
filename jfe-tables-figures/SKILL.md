@@ -1,6 +1,5 @@
 ---
 name: "jfe-tables-figures"
-name_ar: "الجداول والأشكال — JFE"
 description: >-
   Use when the exhibits of a Journal of Financial Economics (JFE) manuscript need to meet house standards — readable tables, self-contained notes, and figures that carry the argument. Handles exhibit craft; it does not decide which robustness tests to run (jfe-robustness).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jfe
   - tables
@@ -18,14 +16,10 @@ examples:
   - Use jfe tables figures for this task
   - Help me apply jfe tables figures to my current project
 name_zh: "《Journal of Financial Economics》图表规范"
-description_ar: "استخدمها عندما تحتاج عروض مخطوطة Journal of Financial Economics (JFE) إلى بلوغ معايير المجلة — جداول مقروءة، وملاحظات مستقلة، وأشكال تحمل الحجة. تتولى حرفة العروض؛ ولا تقرر أي اختبارات متانة تُشغَّل (jfe-robustness)."
 description_zh: "按《Journal of Financial Economics》（JFE）的馆内标准打磨图表：表格易读、表注自包含、标准误和 t 值报告一致，让图真正承载论证，并取舍哪些留在正文、哪些进附录。"
 examples_zh:
   - "我的主表列数太多没人看得懂，帮我按 JFE 风格精简并重写表注"
   - "这张图只是装饰，怎么改才能让它承载部分论证？"
-examples_ar:
-  - "استخدم الجداول والأشكال — JFE لهذه المهمة"
-  - "ساعدني في تطبيق الجداول والأشكال — JFE على مشروعي الحالي"
 ---
 
 # Tables & Figures (jfe-tables-figures)

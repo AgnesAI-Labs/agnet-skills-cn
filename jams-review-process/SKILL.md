@@ -1,6 +1,5 @@
 ---
 name: "jams-review-process"
-name_ar: "عملية المراجعة لـ JAMS"
 description: >-
   Use when understanding how Journal of the Academy of Marketing Science (JAMS) review and decisions work — the Springer Editorial Manager flow, the double-anonymized developmental review, the area-editor structure, the dual theory-and-managerial evaluation bar, and how to read a decision letter. Explains the process and reads the letter; it does not draft the response (jams-rebuttal).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jams
   - review
@@ -18,14 +16,10 @@ examples:
   - Use jams review process for this task
   - Help me apply jams review process to my current project
 name_zh: "《Journal of the Academy of Marketing Science》审稿流程"
-description_ar: "يُستخدم عند فهم كيفية عمل مراجعة وقرارات Journal of the Academy of Marketing Science (JAMS) — مسار Springer Editorial Manager، والمراجعة التطويرية المزدوجة إخفاء الهوية، وهيكل المحرر المساعد، ومعيار التقييم المزدوج النظري والإداري، وكيفية قراءة خطاب القرار. يشرح العملية ويقرأ الخطاب؛ ولا يصوغ الرد (jams-rebuttal)."
 description_zh: "解释《Journal of the Academy of Marketing Science》（JAMS）的评审与决策机制：Springer Editorial Manager 流程、双盲发展性评审、领域编辑结构、理论与管理双重标准，以及如何解读决定信；不负责起草回复。"
 examples_zh:
   - "投 JAMS 之前，帮我说明它的领域编辑机制和双盲评审是怎样的"
   - "刚收到 JAMS 的决定信，帮我解读这是修改还是拒稿，以及后续该做什么"
-examples_ar:
-  - "استخدم عملية المراجعة لـ JAMS لهذه المهمة"
-  - "ساعدني في تطبيق عملية المراجعة لـ JAMS على مشروعي الحالي"
 ---
 
 # Review Process (jams-review-process)

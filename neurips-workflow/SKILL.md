@@ -1,6 +1,5 @@
 ---
 name: "neurips-workflow"
-name_ar: "سير عمل NeurIPS"
 description: >-
   Use when planning and sequencing a full NeurIPS manuscript workflow from topic and track selection through writing, the mandatory Paper Checklist, OpenReview submission, double-blind review, author response, decision, camera-ready, artifact release, and rerouting to the Datasets & Benchmarks track, a workshop, or MLRC/TMLR.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - neurips
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use neurips workflow for this task
   - Help me apply neurips workflow to my current project
 name_zh: "NeurIPS 项目流程"
-description_ar: "استخدمه عند تخطيط وترتيب سير عمل مخطوطة NeurIPS كاملة من اختيار الموضوع والمسار عبر الكتابة وPaper Checklist الإلزامية وتقديم OpenReview والمراجعة المزدوجة التعمية ورد المؤلف والقرار والنسخة النهائية وإصدار القطع الأثرية وإعادة التوجيه إلى ورشة أو MLRC/TMLR أو مسار Datasets & Benchmarks."
 description_zh: "NeurIPS 全周期规划与排序：从选题与轨道选择、写作、必填 Paper Checklist、OpenReview 提交、双盲评审、作者回应、决定，到最终版与产物发布，必要时转投 Datasets & Benchmarks、workshop 或 MLRC/TMLR；适合不清楚下一步做什么或怕临近截稿才发现政策缺口时。"
 examples_zh:
   - "帮我按 NeurIPS 的时间线排一下从选题到 camera-ready 的完整计划"
   - "NeurIPS 投稿被拒了，后面转投 workshop 还是 TMLR 更合适？"
-examples_ar:
-  - "استخدم سير عمل NeurIPS لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل NeurIPS على مشروعي الحالي"
 ---
 
 # NeurIPS Workflow

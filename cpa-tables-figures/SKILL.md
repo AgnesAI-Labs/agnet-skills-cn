@@ -1,6 +1,5 @@
 ---
 name: "cpa-tables-figures"
-name_ar: "الجداول والأشكال في CPA"
 description: >-
   Use when finalizing exhibits for a 《中国行政管理》 manuscript — regression tables, survey measurement tables, qualitative coding tables, and process / mechanism diagrams. Enforces three-line table style, coding-table conventions, and figure discipline. 本技能服务于《中国行政管理》(Chinese Public Administration, CPA)。
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cpa
   - tables
@@ -18,14 +16,10 @@ examples:
   - Use cpa tables figures for this task
   - Help me apply cpa tables figures to my current project
 name_zh: "《中国行政管理》图表规范"
-description_ar: "استخدمه عند إنهاء المعروضات لمخطوطة في 《中国行政管理》 — جداول الانحدار، وجداول قياس المسوحات، وجداول الترميز النوعي، ومخططات العملية/الآلية. يفرض نمط الجدول ثلاثي الخطوط، واصطلاحات جداول الترميز، وانضباط الأشكال. هذه المهارة تخدم 《中国行政管理》(Chinese Public Administration, CPA)."
 description_zh: "为《中国行政管理》稿件定稿回归表、问卷测量表、质性编码表和机制/过程图，执行三线表、编码表惯例和图形规范，避免过度密集的列、边框阴影和缺少资料来源表。"
 examples_zh:
   - "我的回归表有十列，按《中国行政管理》三线表规范帮我精简"
   - "帮我为案例研究补一张资料来源与编码表和一个政策过程图"
-examples_ar:
-  - "استخدم الجداول والأشكال في CPA لهذه المهمة"
-  - "ساعدني في تطبيق الجداول والأشكال في CPA على مشروعي الحالي"
 ---
 
 # 表格与图形（cpa-tables-figures）

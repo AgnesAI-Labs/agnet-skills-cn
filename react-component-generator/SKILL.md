@@ -1,6 +1,5 @@
 ---
 name: react-component-generator
-name_ar: "منشئ مكونات React"
 description: >-
   Generate React components with TypeScript, proper props, hooks, and
   accessibility. Use when creating new React components, UI elements, or
@@ -11,7 +10,6 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - react
   - component
@@ -20,15 +18,11 @@ examples:
   - Use react component generator for this task
   - Help me apply react component generator to my current project
 name_zh: "React 组件生成"
-description_ar: "أنشئ مكونات React باستخدام TypeScript، وprops مناسبة، وhooks، وإمكانية وصول. استخدمها عند إنشاء مكونات React جديدة، أو عناصر واجهة، أو إعادة هيكلة مكونات قائمة."
 description_zh: >-
   生成带 TypeScript 类型、合理 props、hooks 和无障碍属性的 React 组件，支持客户端组件、服务端组件和表单组件等模板。
 examples_zh:
   - "帮我生成一个带加载和错误状态的搜索输入组件，用 TypeScript 写"
   - "把这段老的类组件改写成函数组件，并补上 aria 属性"
-examples_ar:
-  - "استخدم منشئ مكونات React لهذه المهمة"
-  - "ساعدني في تطبيق منشئ مكونات React على مشروعي الحالي"
 ---
 
 # React Component Generator

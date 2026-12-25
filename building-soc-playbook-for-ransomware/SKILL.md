@@ -1,6 +1,5 @@
 ---
 name: "building-soc-playbook-for-ransomware"
-name_ar: "دليل SOC لبرامج الفدية"
 description: >-
   'Builds a structured SOC incident response playbook for ransomware attacks covering detection, containment, eradication, and recovery phases with specific SIEM queries, isolation procedures, and decision trees. Use when SOC teams need formalized response procedures for ransomware incidents aligned to NIST SP 800-61 and MITRE ATT&CK ransomware techniques. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - soc
   - playbook
@@ -18,14 +16,10 @@ examples:
   - Use building soc playbook for ransomware for this task
   - Help me apply building soc playbook for ransomware to my current project
 name_zh: "SOC 勒索软件响应剧本"
-description_ar: "يبني دليل استجابة منظمًا لحوادث SOC لبرامج الفدية يغطي مراحل الكشف والاحتواء والاستئصال والاستعادة باستعلامات SIEM محددة وإجراءات عزل وأشجار قرار. تُستخدم عندما تحتاج فرق SOC إلى إجراءات استجابة رسمية لحوادث الفدية متوافقة مع NIST SP 800-61 وتقنيات MITRE ATT&CK الخاصة بالفدية."
 description_zh: "为 SOC 编写结构化的勒索软件事件响应剧本，覆盖检测、遏制、根除和恢复阶段，给出具体 SIEM 查询、主机隔离步骤和决策树，对齐 NIST SP 800-61 与 MITRE ATT&CK 勒索手法。"
 examples_zh:
   - "给一线到三线分析师写一份勒索软件 SOC 处置手册，配好 Splunk 检测查询"
   - "帮我梳理勒索软件加密爆发时的隔离、取证和恢复决策流程"
-examples_ar:
-  - "استخدم دليل SOC لبرامج الفدية لهذه المهمة"
-  - "ساعدني في تطبيق دليل SOC لبرامج الفدية على مشروعي الحالي"
 ---
 # Building SOC Playbook for Ransomware
 

@@ -1,6 +1,5 @@
 ---
 name: jira-expert
-name_ar: "خبير Jira"
 description: >-
   Jira setup and queries: JQL, workflows, custom fields, automation, dashboards.
   Use whenever the user needs a Jira search, filter, dashboard or rule set up,
@@ -11,7 +10,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - jira
   - expert
@@ -19,15 +17,11 @@ examples:
   - Use jira expert for this task
   - Help me apply jira expert to my current project
 name_zh: "Jira 配置与查询"
-description_ar: "إعداد واستعلامات Jira: JQL، وسير العمل، والحقول المخصصة، والأتمتة، ولوحات المعلومات. استخدمها كلما احتاج المستخدم إلى بحث أو فلتر أو لوحة معلومات أو مجموعة قواعد في Jira، أو إصلاح سير عمل."
 description_zh: >-
   精通 Jira 配置与查询，包括 JQL 搜索、工作流设计、自定义字段、自动化规则、仪表板和权限设置。
 examples_zh:
   - "帮我写一条 JQL 查询出两周内未更新的高优先级缺陷"
   - "给这个项目设计一套从待办到上线的 Jira 工作流"
-examples_ar:
-  - "استخدم خبير Jira لهذه المهمة"
-  - "ساعدني في تطبيق خبير Jira على مشروعي الحالي"
 ---
 
 # Atlassian Jira Expert

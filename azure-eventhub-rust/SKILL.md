@@ -1,8 +1,6 @@
 ---
 name: azure-eventhub-rust
-name_ar: "Azure Event Hubs (Rust)"
 name_zh: "Event Hubs Rust"
-description_ar: "مكتبة Azure Event Hubs لـ Rust. أرسل واستقبل الأحداث لاستيعاب البيانات المتدفقة والمعالجة الدفعية. التشغيلات: «event hubs rust» و«ProducerClient rust» و«ConsumerClient rust» و«send event rust» و«streaming rust» و«eventhub rust»."
 description: |-
   Azure Event Hubs library for Rust. Send and receive events for streaming data ingestion and batch processing.
   Triggers: "event hubs rust", "ProducerClient rust", "ConsumerClient rust", "send event rust", "streaming rust", "eventhub rust".
@@ -10,16 +8,12 @@ description_zh: "Azure Event Hubs Rust 库：发送和接收事件，用于流�
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 examples:
   - "Send events to Event Hubs from Rust"
   - "Receive streaming events in a Rust service"
 examples_zh:
   - "在 Rust 里往 Event Hubs 发事件"
   - "在 Rust 服务里接收流式事件"
-examples_ar:
-  - "أرسل الأحداث إلى Event Hubs من Rust"
-  - "استقبل أحداث البث في خدمة Rust"
 author: Microsoft
 version: 1.0.0
 tags:

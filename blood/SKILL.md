@@ -1,6 +1,5 @@
 ---
 name: "blood"
-name_ar: "مجلة Blood"
 description: >-
   Use when targeting Blood (ASH) or deciding whether a hematology manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,21 +8,16 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - blood
 examples:
   - Use blood for this task
   - Help me apply blood to my current project
 name_zh: "《Blood》期刊匹配"
-description_ar: "تُستخدم عند استهداف Blood (ASH) أو تحديد ما إذا كانت مخطوطة أمراض دم تناسب هذه الجهة. ترمّز ملاءمة المجلة والتأطير ومعيار المنهج والأدلة وأسلوب الدار وإعادة الفحص الرسمي قبل الإرسال واستدلالات الرفض المكتبي."
 description_zh: "判断血液学研究是否适合美国血液学会旗舰刊 Blood，覆盖克隆造血、骨髓生物学、凝血机制到白血病淋巴瘤等临床试验的版面范围，并评估证据门槛、写作风格与桌拒风险。"
 examples_zh:
   - "我这篇血液病机制研究适合投 Blood 吗？"
   - "按 Blood 的投稿和格式要求检查这篇白血病临床稿件"
-examples_ar:
-  - "استخدم مجلة Blood لهذه المهمة"
-  - "ساعدني في تطبيق مجلة Blood على مشروعي الحالي"
 ---
 
 # Blood (blood)

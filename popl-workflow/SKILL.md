@@ -1,6 +1,5 @@
 ---
 name: "popl-workflow"
-name_ar: "سير عمل POPL"
 description: >-
   Use when planning a POPL campaign calendar — backward-scheduling theory and mechanization from the July deadline, riding the October notification into the conditional-acceptance revision and artifact evaluation, landing the January conference, and retargeting across the SIGPLAN/PACMPL deadline wheel if July slips.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - popl
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use popl workflow for this task
   - Help me apply popl workflow to my current project
 name_zh: "POPL 项目流程"
-description_ar: "استخدمها عند تخطيط تقويم حملة POPL — الجدولة العكسية للنظرية والحوسبة من موعد يوليو، والاستفادة من إشعار أكتوبر في مراجعة القبول المشروط وتقييم الأدلة، والوصول إلى مؤتمر يناير، وإعادة الاستهداف عبر عجلة مواعيد SIGPLAN/PACMPL إذا تأخر يوليو."
 description_zh: "规划 POPL 投稿日历：从 7 月截稿倒排理论与机械化证明工作，10 月通知后进入有条件录用修改和产物评估，1 月参会；若错过 7 月，则给出在 SIGPLAN/PACMPL 截稿轮盘上改投的路径。"
 examples_zh:
   - "帮我按 7 月截稿倒排一份 POPL 投稿和形式化证明的时间计划"
   - "POPL 今年赶不上了，按 SIGPLAN 各会议截稿时间帮我规划改投"
-examples_ar:
-  - "استخدم سير عمل POPL لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل POPL على مشروعي الحالي"
 ---
 
 # POPL Workflow

@@ -1,23 +1,17 @@
 ---
 name: azure-ai-agents-persistent-dotnet
-name_ar: "Azure AI Agents Persistent (.NET)"
 name_zh: "Azure 持久智能体 .NET"
-description_ar: "Azure AI Agents Persistent SDK لـ .NET. SDK منخفض المستوى لإنشاء وإدارة وكلاء AI بالخيوط والرسائل والتشغيلات والأدوات. يُستخدم لعمليات CRUD للوكلاء وخيوط المحادثة والبث واستدعاء الدوال وبحث الملفات ومفسّر الكود. التشغيلات: «PersistentAgentsClient» و«persistent agents» و«agent threads» و«agent runs» و«streaming agents» و«function calling agents .NET»."
 description: "Azure AI Agents Persistent SDK for .NET. Low-level SDK for creating and managing AI agents with threads, messages, runs, and tools. Use for agent CRUD, conversation threads, streaming responses, function calling, file search, and code interpreter. Triggers: \"PersistentAgentsClient\", \"persistent agents\", \"agent threads\", \"agent runs\", \"streaming agents\", \"function calling agents .NET\"."
 description_zh: "Azure AI Agents Persistent SDK for .NET：创建和管理带线程、消息、运行与工具的持久 AI 智能体的底层 SDK，覆盖流式响应、函数调用、文件搜索和代码解释器。在 .NET 中做智能体开发时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Create a persistent agent with threads in .NET"
   - "Add function calling to my Azure agent"
 examples_zh:
   - "在 .NET 里建一个带会话线程的持久智能体"
   - "给我的 Azure 智能体加函数调用"
-examples_ar:
-  - "أنشئ وكيلًا دائمًا بالخيوط في .NET"
-  - "أضف استدعاء الدوال إلى وكيل Azure لدي"
 author: Microsoft
 version: 1.0.0
 tags:

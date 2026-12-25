@@ -1,6 +1,5 @@
 ---
 name: "pnas-statistics"
-name_ar: "إحصاءات PNAS"
 description: >-
   Use to enforce PNAS's statistics and reproducibility reporting — n and replication, test choice and assumptions, effect sizes with uncertainty, multiple-comparison control, randomization/blinding, sample-size justification, pre-registration where relevant, and reproducible code.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - pnas
   - statistics
@@ -17,14 +15,10 @@ examples:
   - Use pnas statistics for this task
   - Help me apply pnas statistics to my current project
 name_zh: "《Proceedings of the National Academy of Sciences》统计与可复现性"
-description_ar: "استخدمه لفرض تقارير الإحصاءات وقابلية التكرار في PNAS — n والتكرار، واختيار الاختبار وافتراضاته، وأحجام الأثر مع عدم اليقين، والتحكم في المقارنات المتعددة، والعشوائية/التعمية، وتبرير حجم العينة، والتسجيل المسبق عند الاقتضاء، والشيفرة القابلة للتكرار."
 description_zh: "落实 PNAS 的统计与可复现报告要求：报告 n 与重复、检验选择及其假设、带不确定性的效应量、多重比较控制、随机化与盲法、样本量论证、必要的预注册和可复现代码。"
 examples_zh:
   - "帮我按 PNAS 的统计要求检查论文里的 n、效应量和多重比较校正"
   - "审稿人会问分析是否预先设定，帮我把 PNAS 论文的统计与可复现报告补齐"
-examples_ar:
-  - "استخدم إحصاءات PNAS لهذه المهمة"
-  - "ساعدني في تطبيق إحصاءات PNAS على مشروعي الحالي"
 ---
 
 # Statistics & Reproducibility (pnas-statistics)

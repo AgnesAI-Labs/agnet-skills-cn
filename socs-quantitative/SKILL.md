@@ -1,6 +1,5 @@
 ---
 name: "socs-quantitative"
-name_ar: "المسار الكمي في 《社会学研究》"
 description: >-
   Use for the quantitative path in 《社会学研究》 (Sociological Studies) — analyzing survey data (CGSS/CFPS/CLDS) with regression / Logit / multilevel / event-history (survival) / sequence analysis, and interpreting results as a sociological mechanism rather than entering an econometric identification arms race. Use when the draft only reports coefficients.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - socs
   - quantitative
@@ -17,14 +15,10 @@ examples:
   - Use socs quantitative for this task
   - Help me apply socs quantitative to my current project
 name_zh: "《社会学研究》定量路径"
-description_ar: "استخدمه للمسار الكمي في 《社会学研究》(Sociological Studies) — تحليل بيانات المسح (CGSS/CFPS/CLDS) بالانحدار/Logit/متعدد المستويات/تاريخ الأحداث (البقاء)/تحليل المتواليات، وتفسير النتائج كآلية سوسيولوجية بدلًا من الدخول في سباق تسليح للتعريف الاقتصادي القياسي. استخدمه عندما تكتفي المسودة بالإبلاغ عن المعاملات."
 description_zh: "处理《社会学研究》的定量路径：用回归、Logit、多层模型、事件史或序列分析处理 CGSS/CFPS/CLDS 等调查数据，把结果解释成社会学机制与异质性，而不是陷入计量因果识别竞赛。"
 examples_zh:
   - "帮我用 CGSS 数据做多层模型并把结果解释成社会学机制"
   - "审稿人嫌我只报系数，帮我按《社会学研究》定量传统重写解释部分"
-examples_ar:
-  - "استخدم المسار الكمي في 《社会学研究》 لهذه المهمة"
-  - "ساعدني في تطبيق المسار الكمي في 《社会学研究》 على مشروعي الحالي"
 ---
 
 # 定量路径（socs-quantitative）

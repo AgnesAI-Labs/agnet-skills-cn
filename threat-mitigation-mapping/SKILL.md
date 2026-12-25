@@ -1,6 +1,5 @@
 ---
 name: threat-mitigation-mapping
-name_ar: "ربط التهديدات بإجراءات التخفيف"
 description: >-
   Map identified threats to appropriate security controls and mitigations. Use
   when prioritizing security investments, creating remediation plans, or
@@ -11,7 +10,6 @@ license: MIT
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - threat
   - mitigation
@@ -20,15 +18,11 @@ examples:
   - Use threat mitigation mapping for this task
   - Help me apply threat mitigation mapping to my current project
 name_zh: "威胁缓解映射"
-description_ar: "ربط التهديدات المحددة بضوابط الأمان وإجراءات التخفيف المناسبة. يُستخدم عند ترتيب أولويات الاستثمارات الأمنية، أو إنشاء خطط المعالجة، أو التحقق من فعالية الضوابط."
 description_zh: >-
   将已识别的威胁映射到合适的安全控制和缓解措施，用于安全投资优先级排序、制定修复计划、验证控制覆盖度和设计纵深防御。
 examples_zh:
   - "把这些已识别的风险映射到具体的安全控制，并给出修复路线图"
   - "帮我检查现有的安全措施能不能覆盖这些威胁，还缺哪些控制"
-examples_ar:
-  - "استخدم ربط التهديدات بإجراءات التخفيف لهذه المهمة"
-  - "ساعدني في تطبيق ربط التهديدات بإجراءات التخفيف على مشروعي الحالي"
 ---
 
 # Threat Mitigation Mapping

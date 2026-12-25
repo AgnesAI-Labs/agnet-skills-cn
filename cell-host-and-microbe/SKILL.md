@@ -1,6 +1,5 @@
 ---
 name: "cell-host-and-microbe"
-name_ar: "مجلة Cell Host & Microbe"
 description: >-
   Use when targeting Cell Host & Microbe (Cell Host Microbe) or deciding whether a host-microbe interaction or microbiome manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cell
   - host
@@ -18,14 +16,10 @@ examples:
   - Use cell host and microbe for this task
   - Help me apply cell host and microbe to my current project
 name_zh: "《Cell Host & Microbe》期刊定位"
-description_ar: "تُستخدم عند استهداف Cell Host & Microbe (Cell Host Microbe) أو تحديد ما إذا كانت مخطوطة تفاعل مضيف-ميكروب أو ميكروبيوم تناسب هذه الجهة. ترمّز ملاءمة المجلة والتأطير ومعيار المنهج والأدلة وأسلوب الدار وإعادة الفحص الرسمي قبل الإرسال واستدلالات الرفض المكتبي."
 description_zh: "判断宿主-微生物互作或微生物组稿件是否适合 Cell Host & Microbe：解读该刊的定位、框架、方法与证据门槛、行文体例、官方投稿复核步骤和桌拒的常见情形。"
 examples_zh:
   - "我的微生物组研究该投 Cell Host & Microbe 还是 Cell？"
   - "帮我按 Cell Host & Microbe 的偏好改写这篇宿主-病原互作稿件的框架"
-examples_ar:
-  - "استخدم مجلة Cell Host & Microbe لهذه المهمة"
-  - "ساعدني في تطبيق مجلة Cell Host & Microbe على مشروعي الحالي"
 ---
 
 # Cell Host & Microbe (cell-host-and-microbe)

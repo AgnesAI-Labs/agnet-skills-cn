@@ -1,6 +1,5 @@
 ---
 name: "implementing-honeytokens-for-breach-detection"
-name_ar: "تنفيذ honeytokens لكشف الاختراق"
 description: >-
   'Deploys canary tokens and honeytokens (fake AWS credentials, DNS canaries, document beacons, database records) that trigger alerts when accessed by attackers. Uses the Canarytokens API and custom webhook integrations for breach detection. Use when building deception-based early warning systems for intrusion detection. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - honeytokens
   - breach
@@ -18,14 +16,10 @@ examples:
   - Use implementing honeytokens for breach detection for this task
   - Help me apply implementing honeytokens for breach detection to my current project
 name_zh: "蜜标入侵检测"
-description_ar: "ينشر رموز canary وhoneytokens (بيانات اعتماد AWS مزيفة وcanaries DNS ومنارات المستندات وسجلات قواعد البيانات) التي تطلق تنبيهات عند وصول المهاجمين إليها. يستخدم Canarytokens API وتكاملات webhook مخصصة لكشف الاختراق. استخدمه عند بناء أنظمة إنذار مبكر قائمة على الخداع لكشف الاختراق."
 description_zh: "部署虚假的 AWS 凭证、DNS 金丝雀、文档信标、数据库记录等蜜标，借助 Canarytokens API 和自定义 Webhook，一旦被攻击者触碰即触发告警，用于入侵行为的早期发现。"
 examples_zh:
   - "用 Canarytokens API 生成假 AWS 凭证和文档信标，放到核心代码仓库和共享盘"
   - "怎么搭建蜜标告警的 Webhook，让触发事件自动进入我们的工单系统？"
-examples_ar:
-  - "استخدم تنفيذ honeytokens لكشف الاختراق لهذه المهمة"
-  - "ساعدني في تطبيق تنفيذ honeytokens لكشف الاختراق على مشروعي الحالي"
 ---
 
 # Implementing Honeytokens for Breach Detection

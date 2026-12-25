@@ -1,6 +1,5 @@
 ---
 name: "jebo-topic-selection"
-name_ar: "اختيار الموضوع — JEBO"
 description: >-
   Use when deciding whether a behavioral, experimental, or organizational question fits the Journal of Economic Behavior & Organization (JEBO) rather than a sibling outlet, and how to frame it. Sharpens scope and the behavioral hook; it does not invent evidence, editors, or citations.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jebo
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use jebo topic selection for this task
   - Help me apply jebo topic selection to my current project
 name_zh: "《Journal of Economic Behavior & Organization》选题定位"
-description_ar: "استخدمها عند تقرير ما إذا كان سؤال سلوكي أو تجريبي أو تنظيمي ينتمي إلى Journal of Economic Behavior & Organization (JEBO) بدلًا من منفذ شقيق، وكيف تؤطره. تصقل النطاق والخطاف السلوكي؛ ولا تختلق أدلة أو محررين أو استشهادات."
 description_zh: "判断一个行为、实验或组织经济学问题适合投 Journal of Economic Behavior & Organization 还是兄弟刊物，并打磨行为切入点，例如与实验经济学、GEB、经济心理学杂志的边界区分。"
 examples_zh:
   - "这个博弈实验选题投 Journal of Economic Behavior & Organization 还是 Experimental Economics 更合适？"
   - "我的因果研究很扎实，但行为角度比较弱，帮我按 JEBO 的定位重新包装一下"
-examples_ar:
-  - "استخدم اختيار الموضوع — JEBO لهذه المهمة"
-  - "ساعدني في تطبيق اختيار الموضوع — JEBO على مشروعي الحالي"
 ---
 
 # Topic Selection (jebo-topic-selection)

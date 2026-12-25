@@ -1,6 +1,5 @@
 ---
 name: "research-policy"
-name_ar: "Research Policy"
 description: >-
   Use when targeting Research Policy or deciding whether an innovation-studies / science-technology-policy manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - research
   - policy
@@ -17,14 +15,10 @@ examples:
   - Use research policy for this task
   - Help me apply research policy to my current project
 name_zh: "《Research Policy》期刊匹配"
-description_ar: "يُستخدم عند الاستهداف بمجلة Research Policy أو عند تقرير ما إذا كانت مخطوطة في دراسات الابتكار / سياسات العلوم والتكنولوجيا تناسب هذه الدورية. يرمّز ملاءمة الدورية، والتأطير، ومعيار المنهج والأدلة، وأسلوب الدورية، والفحص الرسمي لإعادة التقديم، واستدلالات الرفض المكتبي."
 description_zh: "判断创新研究或科技政策稿件是否适合 Elsevier 的 Research Policy：该刊是创新研究领域的旗舰刊，要求贡献明确落在创新理论或证据上并通常带有政策或管理含义，适合用来核查选题匹配、贡献框定和直接拒稿风险。"
 examples_zh:
   - "这篇关于科技政策评估的稿子适合投 Research Policy 吗？"
   - "Research Policy 审稿人会质疑我的创新贡献不够，帮我重新框定"
-examples_ar:
-  - "استخدم Research Policy لهذه المهمة"
-  - "ساعدني في تطبيق Research Policy على مشروعي الحالي"
 ---
 
 # Research Policy (research-policy)

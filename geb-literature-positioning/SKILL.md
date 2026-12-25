@@ -1,6 +1,5 @@
 ---
 name: "geb-literature-positioning"
-name_ar: "التموضع الأدبي في GEB"
 description: >-
   Use when positioning a game-theory manuscript against the existing literature for Games and Economic Behavior (GEB) — staking what is new relative to known solution concepts, theorems, mechanisms, and prior experiments. Sharpens the contribution; it is not a standalone survey.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - geb
   - literature
@@ -18,14 +16,10 @@ examples:
   - Use geb literature positioning for this task
   - Help me apply geb literature positioning to my current project
 name_zh: "《Games and Economic Behavior》文献定位"
-description_ar: "يُستخدم عند تموضع مخطوطة نظرية ألعاب مقابل الأدبيات القائمة لمجلة Games and Economic Behavior (GEB) — تحديد الجديد مقارنة بمفاهيم الحل والمبرهنات والآليات والتجارب السابقة المعروفة. يشحذ المساهمة؛ وليس مسحًا مستقلًا."
 description_zh: "把博弈论稿件相对既有解概念、定理、机制和实验的定位说清楚，准确指出相对最接近的两三篇文献的新意与差异，避免读起来像综述附带一个结果。"
 examples_zh:
   - "帮我说清这篇 GEB 论文相对现有博弈论成果到底新在哪里"
   - "审稿人可能说这只是已有定理的特例，怎么在文献定位中回应？"
-examples_ar:
-  - "استخدم التموضع الأدبي في GEB لهذه المهمة"
-  - "ساعدني في تطبيق التموضع الأدبي في GEB على مشروعي الحالي"
 ---
 
 # Literature Positioning (geb-literature-positioning)

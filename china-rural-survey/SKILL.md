@@ -1,6 +1,5 @@
 ---
 name: "china-rural-survey"
-name_ar: "المسح الريفي الصيني (中国农村观察)"
 description: >-
   Use when targeting 《中国农村观察》(China Rural Survey — 中国社会科学院农村发展研究所主办的三农双月刊, CN11-3586/F, 双向匿名、零审稿/版面费, 需中英文摘要) or deciding whether a Chinese 三农 manuscript fits this venue. Encodes the journal's fit, framing, fee-free anonymous-review policy, abstract/keyword/citation house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - china
   - rural
@@ -18,14 +16,10 @@ examples:
   - Use china rural survey for this task
   - Help me apply china rural survey to my current project
 name_zh: "《中国农村观察》期刊定位"
-description_ar: "تُستخدم عند استهداف 《中国农村观察》(China Rural Survey — مجلة تصدر كل شهرين لشؤون三农 عن معهد تنمية الريف التابع للأكاديمية الصينية للعلوم الاجتماعية، CN11-3586/F، مجهولة الطرفين وبدون رسوم مراجعة/نشر، وتتطلب ملخصين صيني وإنجليزي) أو تحديد ما إذا كانت مخطوطة صينية في三农 تناسب هذه الجهة. ترمّز ملاءمة المجلة والتأطير وسياسة المراجعة المجهولة بدون رسوم وأسلوب الدار في الملخص/الكلمات المفتاحية/الاستشهاد وإعادة الفحص الرسمي قبل الإرسال واستدلالات الرفض المكتبي."
 description_zh: "判断三农论文是否适合《中国农村观察》：该刊是中国社科院农村发展研究所主办的双月刊，双向匿名、零审稿与版面费，覆盖农村经济政治社会法律文化教育等多领域，强调原创性与前瞻性，并提供中英文摘要和投稿复核建议。"
 examples_zh:
   - "我的农村社会治理研究适合投《中国农村观察》还是《中国农村经济》？"
   - "按《中国农村观察》的要求准备中英文摘要和匿名稿件"
-examples_ar:
-  - "استخدم المسح الريفي الصيني (中国农村观察) لهذه المهمة"
-  - "ساعدني في تطبيق المسح الريفي الصيني (中国农村观察) على مشروعي الحالي"
 ---
 
 # 《中国农村观察》投稿（china-rural-survey）

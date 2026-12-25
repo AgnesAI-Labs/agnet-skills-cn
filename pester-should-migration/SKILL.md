@@ -1,23 +1,17 @@
 ---
 name: pester-should-migration
-name_ar: "ترحيل Should في Pester"
 name_zh: "Pester 断言迁移"
-description_ar: "مهارة Pester تجريبية (معاينة) لترحيل صيغة التأكيد الكلاسيكية Should -Be (v5) إلى تأكيدات Should-* الجديدة (v6) (لاحظ الشرطة دون مسافة)، مثل `Should -Be` -> `Should-Be` و`Should -Not -Be` -> `Should-NotBe`. تتتبع Pester 6 الذي لا يزال مرشح إصدار، لذا قد يتغير هذا الإرشاد؛ تم التحقق منه مقابل Pester 6.0.0-rc2. استخدمه عند تحويل تأكيدات Pester v5 إلى عوامل Should-* في Pester v6، أو تحديث مجموعة اختبارات Pester، أو عندما يطلب المستخدم ترحيل أو تحويل أو إعادة كتابة استدعاءات `Should -...` في ملفات .Tests.ps1 / PowerShell."
 description: "Experimental (preview) Pester skill for migrating classic Should -Be (v5) assertion syntax to the new Should-* (v6) assertions (note the hyphen, no space), e.g. `Should -Be` -> `Should-Be`, `Should -Not -Be` -> `Should-NotBe`. Tracks Pester 6, which is still a release candidate, so this guidance may change; verified against Pester 6.0.0-rc2. Use when converting Pester v5 assertions to Pester v6 Should-* operators, modernizing a Pester test suite, or when a user asks to migrate, convert, or rewrite `Should -...` calls in .Tests.ps1 / PowerShell files."
 description_zh: "实验性（预览）技能：把 Pester v5 的 Should -Be 断言迁到 v6 的 Should-* 断言（连字符写法，如 Should-Be）；Pester 6 仍为 RC，已对 6.0.0-rc2 验证。转换 v5 断言时使用。"
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 examples:
   - "Convert these Should -Be assertions"
   - "Modernize our .Tests.ps1 files"
 examples_zh:
   - "把这些 Should -Be 断言迁到 v6"
   - "把我们的测试文件现代化"
-examples_ar:
-  - "حوّل تأكيدات Should -Be هذه"
-  - "حدّث ملفات .Tests.ps1 الخاصة بنا"
 author: GitHub
 version: 1.0.0
 tags:

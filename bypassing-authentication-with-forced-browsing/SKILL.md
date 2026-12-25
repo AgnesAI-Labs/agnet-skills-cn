@@ -1,6 +1,5 @@
 ---
 name: "bypassing-authentication-with-forced-browsing"
-name_ar: "تجاوز المصادقة بالتصفح القسري"
 description: >-
   Discovering and accessing unprotected pages, APIs, and administrative interfaces by enumerating URLs and bypassing authentication controls during authorized security assessments.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - bypassing
   - authentication
@@ -19,14 +17,10 @@ examples:
   - Use bypassing authentication with forced browsing for this task
   - Help me apply bypassing authentication with forced browsing to my current project
 name_zh: "强制浏览绕过认证"
-description_ar: "اكتشاف الصفحات وواجهات API والواجهات الإدارية غير المحمية والوصول إليها عبر تعداد عناوين URL وتجاوز ضوابط المصادقة أثناء تقييمات الأمان المصرّح بها."
 description_zh: "在授权安全评估中通过枚举 URL 和未链接路径，发现未受保护的管理页面、API 和备份配置文件，测试应用各端点是否一致执行身份认证。"
 examples_zh:
   - "用 ffuf 和 SecLists 对目标站点做目录枚举，找出没做认证的后台页面"
   - "检查这个应用有没有可直接访问的管理接口、备份文件或调试页面"
-examples_ar:
-  - "استخدم تجاوز المصادقة بالتصفح القسري لهذه المهمة"
-  - "ساعدني في تطبيق تجاوز المصادقة بالتصفح القسري على مشروعي الحالي"
 ---
 
 # Bypassing Authentication with Forced Browsing

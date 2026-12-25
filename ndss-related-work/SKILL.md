@@ -1,6 +1,5 @@
 ---
 name: "ndss-related-work"
-name_ar: "العمل ذو الصلة في NDSS"
 description: >-
   Use when positioning an NDSS submission against prior literature — sweeping the security big four plus the specialist venues, writing precise deltas, verifying every citation against NDSS's open proceedings and dblp, and keeping self-reference double-blind.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ndss
   - related
@@ -18,14 +16,10 @@ examples:
   - Use ndss related work for this task
   - Help me apply ndss related work to my current project
 name_zh: "NDSS 相关工作"
-description_ar: "استخدمه عند تحديد موقع تقديم NDSS مقابل الأدبيات السابقة — مسح الأربعة الكبار في الأمان والمنصات المتخصصة، وكتابة فروق دقيقة، والتحقق من كل استشهاد مقابل وقائع NDSS المفتوحة وdblp، وإبقاء الإشارة الذاتية مزدوجة التعمية."
 description_zh: "为 NDSS 投稿梳理安全文献定位：覆盖安全四大与 PETS、IMC、ACSAC 等专业会议，按机制而非形容词写出与最近邻工作的差异，用 NDSS 开放论文集和 dblp 核实每条引用并在双盲下处理自引。"
 examples_zh:
   - "帮我扫一遍四大安全会议近四年的相关攻击，写清我这篇的差异"
   - "NDSS 相关工作里自引怎么写才不破坏双盲？顺便核对 dblp 引用"
-examples_ar:
-  - "استخدم العمل ذو الصلة في NDSS لهذه المهمة"
-  - "ساعدني في تطبيق العمل ذو الصلة في NDSS على مشروعي الحالي"
 ---
 
 # NDSS Related Work

@@ -1,6 +1,5 @@
 ---
 name: "journal-of-sports-research"
-name_ar: "دليل التقديم إلى مجلة أبحاث الرياضة (体育学研究)"
 description: >-
   Use when targeting 《体育学研究》(Journal of Sports Research, Nanjing Sport Institute) — a CSSCI journal focused on sport social science / sport humanities, valuing disciplined problem framing and substantive theoretical dialogue (sport sociology, governance, policy, history, philosophy). Best for theory-engaged sport social science with rigorous method; route exercise science and applied competitive work to the natural-science / 中国体育科技 venues, and reflective/methodological essays to 《体育与科学》.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - sports
@@ -18,14 +16,10 @@ examples:
   - Use journal of sports research for this task
   - Help me apply journal of sports research to my current project
 name_zh: "《体育学研究》期刊匹配"
-description_ar: "استخدم هذه المهارة عند استهداف 《体育学研究》 (Journal of Sports Research، Nanjing Sport Institute) — مجلة CSSCI تركز على علوم الرياضة الاجتماعية/الإنسانية، وتقدّر صياغة المشكلة المنضبطة والحوار النظري الجوهري (اجتماعيات الرياضة، والحوكمة، والسياسة، والتاريخ، والفلسفة). الأنسب لعلوم الرياضة الاجتماعية المرتبطة بالنظرية ذات المنهج الصارم؛ وجّه علوم التمارين والأعمال التنافسية التطبيقية إلى منصات العلوم الطبيعية/《中国体育科技》，والمقالات التأملية/المنهجية إلى 《体育与科学》."
 description_zh: "判断体育社会学、体育治理与政策、体育史哲等稿件是否适合南京体育学院主办的《体育学研究》，该刊偏体育社会科学与人文社会学，看重规范问题意识、实质理论对话和方法严谨，并提示思辨类和应用类稿件的分流。"
 examples_zh:
   - "这篇体育治理现代化的稿子适合投《体育学研究》吗？"
   - "按《体育学研究》的社会科学理论要求检查稿件框架"
-examples_ar:
-  - "استخدم دليل التقديم إلى مجلة أبحاث الرياضة (体育学研究) لهذه المهمة"
-  - "ساعدني في تطبيق دليل التقديم إلى مجلة أبحاث الرياضة (体育学研究) على مشروعي الحالي"
 ---
 
 # 《体育学研究》投稿（journal-of-sports-research）

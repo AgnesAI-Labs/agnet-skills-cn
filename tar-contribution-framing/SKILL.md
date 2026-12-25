@@ -1,6 +1,5 @@
 ---
 name: "tar-contribution-framing"
-name_ar: "تأطير المساهمة في TAR"
 description: >-
   Use when results exist but the accounting contribution is thin or implicit for a The Accounting Review (TAR) manuscript — turning findings into an explicit statement of what the field now knows, with credible bounds and implications. Frames the contribution; it does not build the mechanism (tar-theory-development) or position against the literature (tar-literature-positioning).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - tar
   - contribution
@@ -18,14 +16,10 @@ examples:
   - Use tar contribution framing for this task
   - Help me apply tar contribution framing to my current project
 name_zh: "《The Accounting Review》贡献凝练"
-description_ar: "استخدمه عندما توجد النتائج لكن المساهمة المحاسبية رقيقة أو ضمنية لمخطوطة في The Accounting Review (TAR) — تحويل النتائج إلى بيان صريح لما يعرفه المجال الآن، بحدود وتداعيات موثوقة. يؤطّر المساهمة؛ ولا يبني الآلية (tar-theory-development) أو يحدّد الموقع مقابل الأدبيات (tar-literature-positioning)."
 description_zh: "针对《The Accounting Review》（TAR）稿件结果已有但会计学贡献偏薄或没讲明的情况，把发现提炼成“本领域由此知道了什么”的明确陈述，配可信的边界与外推含义，并避免设计撑不起的因果或外部效度过度宣称。"
 examples_zh:
   - "审稿人说我的 TAR 稿件贡献增量太小，帮我把贡献段落改得更有会计学分量"
   - "我有一堆结果，不知道哪个才是会计学贡献，帮我按 TAR 的标准凝练出来"
-examples_ar:
-  - "استخدم تأطير المساهمة في TAR لهذه المهمة"
-  - "ساعدني في تطبيق تأطير المساهمة في TAR على مشروعي الحالي"
 ---
 
 # Contribution Framing (tar-contribution-framing)

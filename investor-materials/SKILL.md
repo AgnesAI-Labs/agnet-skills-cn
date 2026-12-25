@@ -1,23 +1,17 @@
 ---
 name: investor-materials
-name_ar: "مواد المستثمرين"
 name_zh: "融资材料制作"
-description_ar: "أنشئ وحدّث عروض التقديم والوثائق المختصرة والمذكرات للمستثمرين وطلبات مسرّعات الأعمال والنماذج المالية ومواد جمع التمويل. استخدمه عندما يحتاج المستخدم إلى مستندات موجهة للمستثمرين، أو توقعات، أو جداول استخدام الأموال، أو خطط مراحل، أو مواد يجب أن تظل متسقة داخليًا عبر عدة أصول لجمع التمويل."
 description: Create and update pitch decks, one-pagers, investor memos, accelerator applications, financial models, and fundraising materials. Use when the user needs investor-facing documents, projections, use-of-funds tables, milestone plans, or materials that must stay internally consistent across multiple fundraising assets.
 description_zh: "创建和更新面向投资人的材料：pitch deck、一页纸、投资人备忘、加速器申请、财务模型与资金用途表，保证多份材料之间数字内部一致、可辩护。准备融资材料时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Build our seed pitch deck"
   - "Update the financial model for the round"
 examples_zh:
   - "做一份种子轮的 pitch deck"
   - "为这轮融资更新财务模型"
-examples_ar:
-  - "ابنِ عرض التمويل الأولي لدينا"
-  - "حدّث النموذج المالي للجولة"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

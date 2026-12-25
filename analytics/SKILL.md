@@ -1,23 +1,17 @@
 ---
 name: analytics
-name_ar: "التحليلات"
 name_zh: "数据埋点分析"
-description_ar: "يُستخدم عندما يريد المستخدم إعداد التحليلات أو تدقيقها، أو يسأل إن كانت قيمة أو رقمًا محسوبًا بشكل صحيح، أو ما الذي يجب تتبّعه، أو كيفية تسمية الأحداث: خطط التتبع، وGA4، وGTM، وMixpanel، وPostHog، وUTMs. تقسم معدلات القياس نوافذ مغلقة متطابقة، ولا تقسم أبدًا إنفاق الفترة الكاملة على نتائج فترة جزئية. لتحويلات منصات الإعلان راجع conversion-tracking. للإسناد أو المنصات التي تبالغ في الادعاء راجع attribution. للاختبارات راجع ab-testing."
 description: "When the user wants to set up or audit analytics, or asks whether a metric or number is calculated right, what to track, or how to name events: tracking plans, GA4, GTM, Mixpanel, PostHog, UTMs. Rate metrics divide matching closed windows, never full-period spend by partial-period results. For conversions in ad platforms, see conversion-tracking. For attribution or platforms that over-claim, see attribution. For tests, see ab-testing."
 description_zh: "搭建或审计数据分析体系，覆盖埋点计划、GA4、GTM、Mixpanel、PostHog 和 UTM，校验指标计算口径是否正确。在规划追踪方案或质疑某个指标数字时使用。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 examples:
   - "Is our conversion rate calculated correctly?"
   - "Set up a tracking plan for the new funnel"
 examples_zh:
   - "我们的转化率算得对不对？"
   - "给新漏斗搭一套埋点方案"
-examples_ar:
-  - "هل معدل التحويل لدينا محسوب بشكل صحيح؟"
-  - "أعدّ خطة تتبع للقمع الجديد"
 author: Corey Haines
 version: 2.2.7
 tags:

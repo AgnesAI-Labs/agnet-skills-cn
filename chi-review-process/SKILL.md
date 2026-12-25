@@ -1,6 +1,5 @@
 ---
 name: "chi-review-process"
-name_ar: "عملية مراجعة CHI"
 description: >-
   Use when interpreting the ACM CHI Papers review pipeline — the AC, Subcommunity Chair and external-reviewer roles, descriptor-based reviewer matching, the A/ARR/RR/RRX/X recommendation scale, desk-reject and rubric-based assisted desk-reject screening, the minor/major-revision split, round-2 accept/reject decisions — and what each stage means for authors.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - chi
   - review
@@ -18,14 +16,10 @@ examples:
   - Use chi review process for this task
   - Help me apply chi review process to my current project
 name_zh: "ACM CHI 审稿流程"
-description_ar: "تُستخدم عند تفسير خط مراجعة أوراق ACM CHI — أدوار AC وSubcommunity Chair والمراجع الخارجي، ومطابقة المراجعين بالأوصاف، ومقياس التوصية A/ARR/RR/RRX/X، والرفض المكتبي والفحص المكتبي المدعوم بالمعايير، وتقسيم التعديل الطفيف/الكبير، وقرارات القبول/الرفض في الجولة الثانية — وما يعنيه كل مرحلة للمؤلفين."
 description_zh: "解读 ACM CHI Papers 的审稿流水线：领域主席、子社区主席与外审的分工，基于 descriptor 的审稿人匹配，A/ARR/RR/RRX/X 推荐量表，桌拒与 rubric 辅助筛选，小修/大修之分和第二轮录用决定，以及各阶段对作者意味着什么。"
 examples_zh:
   - "CHI 的 ARR 和 RRX 推荐分别代表什么，帮我解读这轮审稿意见"
   - "CHI 两轮审稿和四周大修窗口具体怎么走？"
-examples_ar:
-  - "استخدم عملية مراجعة CHI لهذه المهمة"
-  - "ساعدني في تطبيق عملية مراجعة CHI على مشروعي الحالي"
 ---
 
 # CHI Review Process

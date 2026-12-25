@@ -1,6 +1,5 @@
 ---
 name: "ajps-workflow"
-name_ar: "سير عمل AJPS"
 description: >-
   Use as the entry point for any American Journal of Political Science (AJPS) manuscript. Routes to the right AJPS sub-skill based on lifecycle stage and which submission type (Article, Research Note, Correspondence) fits, and reminds you that AJPS re-runs your code via a third-party verifier before publishing. It dispatches; it does not draft content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ajps
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use ajps workflow for this task
   - Help me apply ajps workflow to my current project
 name_zh: "《American Journal of Political Science》投稿流程"
-description_ar: "يُستخدم كنقطة الدخول لأي مخطوطة American Journal of Political Science (AJPS). يوجّه إلى المهارة الفرعية الصحيحة في AJPS بناءً على مرحلة دورة الحياة وأي نوع تقديم (Article، Research Note، Correspondence) يناسب، ويذكّرك أن AJPS يعيد تشغيل شيفرتك عبر مدقّق من طرف ثالث قبل النشر. يرسل المهام؛ ولا يصوغ المحتوى."
 description_zh: "AJPS 投稿的总入口与导航，按论文所处阶段和投稿类型（Article、Research Note、Correspondence）路由到对应的选题、理论、设计、写作或投稿检查子技能，并提醒尽早按第三方复现核验的要求准备代码与材料。"
 examples_zh:
   - "我刚决定把这篇论文投 AJPS，现在该从哪一步开始准备"
   - "我的 AJPS 稿件已经到修改阶段，帮我看接下来该用哪份指南"
-examples_ar:
-  - "استخدم سير عمل AJPS لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل AJPS على مشروعي الحالي"
 ---
 
 # AJPS Workflow Router (ajps-workflow)

@@ -1,6 +1,5 @@
 ---
 name: "journal-of-marketing-research"
-name_ar: "دليل التقديم إلى مجلة أبحاث التسويق (JMR)"
 description: >-
   Use when targeting Journal of Marketing Research (JMR) or deciding whether a marketing manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - marketing
@@ -18,14 +16,10 @@ examples:
   - Use journal of marketing research for this task
   - Help me apply journal of marketing research to my current project
 name_zh: "《Journal of Marketing Research》期刊匹配"
-description_ar: "استخدم هذه المهارة عند استهداف مجلة أبحاث التسويق (JMR) أو عند تحديد ما إذا كانت مخطوطة في التسويق تناسب هذه المجلة. تضمّن ملاءمة المجلة، وصياغة الإطار، ومعيار المنهج والأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، ومبادئ الرفض المكتبي."
 description_zh: "评估营销学稿件是否适合 AMA 旗下 Journal of Marketing Research，该刊兼收定量建模、测量与行为实验，对研究方法要求极高，帮助判断研究设计是否过关、实质洞见是否成立，并提示写作规范与投稿前复核。"
 examples_zh:
   - "这篇营销实验设计稿能过 Journal of Marketing Research 的方法门槛吗？"
   - "投 JMR 前检查研究设计和测量是否达到该刊要求"
-examples_ar:
-  - "استخدم دليل التقديم إلى مجلة أبحاث التسويق (JMR) لهذه المهمة"
-  - "ساعدني في تطبيق دليل التقديم إلى مجلة أبحاث التسويق (JMR) على مشروعي الحالي"
 ---
 
 # Journal of Marketing Research (journal-of-marketing-research)

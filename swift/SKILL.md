@@ -1,6 +1,5 @@
 ---
 name: swift
-name_ar: "Swift"
 description: >-
   Swift is Apple's compiled, memory-safe programming language, and its toolchain
   (swift build, swift test, swift run, Swift Package Manager) builds
@@ -16,7 +15,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - swift
   - swiftpm
@@ -27,15 +25,11 @@ examples:
   - Use swift for this task
   - Help me apply swift to my current project
 name_zh: "Swift 工具链"
-description_ar: "Swift لغة برمجة مُصرّفة وآمنة ذاكريًا من Apple، وسلسلة أدواتها (swift build وswift test وswift run وSwift Package Manager) تبني أدوات سطر أوامر وخوادم على Linux وmacOS بالإضافة إلى التطبيقات. استخدمه عندما يطلب أحد \"تثبيت Swift على Linux\" أو \"إنشاء حزمة Swift\" أو \"إضافة تبعية إلى Package.swift\" أو \"تشغيل اختبارات Swift\" أو \"بناء أداة CLI بـ Swift\" أو \"بناء ملف Linux ثنائي ساكن من Swift\" أو \"تثبيت إصدار Swift عبر swiftly\". يغطي swiftly وPackage.swift وSwift Testing وXCTest وStatic Linux SDK."
 description_zh: >-
   在 Linux 和 macOS 终端使用 Swift 工具链和 Swift Package Manager 创建包、管理依赖、构建测试，并用 swiftly 安装版本、Static Linux SDK 打包静态二进制。
 examples_zh:
   - "在 Ubuntu 上用 swiftly 安装 Swift 并创建第一个可执行包"
   - "写一个带依赖和单元测试的 Swift 命令行工具并打包成静态 Linux 二进制"
-examples_ar:
-  - "استخدم Swift لهذه المهمة"
-  - "ساعدني في تطبيق Swift على مشروعي الحالي"
 ---
 
 # Swift — toolchain and Swift Package Manager for command-line and server code

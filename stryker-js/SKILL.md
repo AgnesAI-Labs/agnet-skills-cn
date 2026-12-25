@@ -1,6 +1,5 @@
 ---
 name: stryker-js
-name_ar: "StrykerJS"
 description: >-
   StrykerJS is a mutation testing tool for JavaScript and TypeScript: it makes
   small deliberate changes to your source code and checks whether your tests
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - mutation-testing
   - testing
@@ -25,15 +23,11 @@ examples:
   - Use stryker js for this task
   - Help me apply stryker js to my current project
 name_zh: "StrykerJS 变异测试"
-description_ar: "StrykerJS أداة اختبار طفرات لـ JavaScript وTypeScript: تُجري تغييرات صغيرة متعمّدة في شيفرة مصدرك وتتحقق مما إذا كانت اختباراتك تفشل، ما يُظهر مدى حماية الاختبارات للشيفرة فعلًا. استخدمه عندما يُطلب \"تشغيل اختبار الطفرات\" أو \"فحص جودة الاختبارات\" أو \"إيجاد اختبارات ضعيفة\" أو \"تحسين درجة الطفرات\" أو \"إعداد Stryker\"، أو لبوابة بناء CI على درجة الطفرات."
 description_zh: >-
   StrykerJS 是面向 JavaScript 和 TypeScript 的变异测试工具，通过对源码做小的刻意改动并检查测试是否失败来评估测试质量，找出薄弱断言，还支持增量模式和在 CI 中用变异分数把关。
 examples_zh:
   - "帮我给这个定价函数跑 StrykerJS 变异测试，看看测试够不够扎实"
   - "在 CI 里配置变异分数阈值，测试质量下降就让 PR 失败"
-examples_ar:
-  - "استخدم StrykerJS لهذه المهمة"
-  - "ساعدني في تطبيق StrykerJS على مشروعي الحالي"
 ---
 
 # StrykerJS — mutation testing for JavaScript and TypeScript

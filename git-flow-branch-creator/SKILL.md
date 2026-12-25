@@ -1,23 +1,17 @@
 ---
 name: git-flow-branch-creator
-name_ar: "منشئ فروع Git Flow"
 name_zh: "Git Flow 建分支"
-description_ar: "منشئ فروع Git Flow ذكي يحلّل حالة/فروق git وينشئ الفروع المناسبة وفق نموذج التفرّع nvie Git Flow."
 description: Intelligent Git Flow branch creator that analyzes git status/diff and creates appropriate branches following the nvie Git Flow branching model.
 description_zh: "智能 Git Flow 分支创建器：分析 git status 与 diff，按 nvie Git Flow 分支模型智能判定合适的分支类型并创建。新建工作分支时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 examples:
   - "Create the right branch for these changes"
   - "Start a feature branch per git flow"
 examples_zh:
   - "根据这些改动建合适的分支"
   - "按 git flow 开一个 feature 分支"
-examples_ar:
-  - "أنشئ الفرع المناسب لهذه التغييرات"
-  - "ابدأ فرع ميزة وفق git flow"
 author: GitHub
 version: 1.0.0
 tags:

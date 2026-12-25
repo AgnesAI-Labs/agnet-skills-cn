@@ -1,23 +1,17 @@
 ---
 name: coding-standards
-name_ar: "معايير البرمجة"
 name_zh: "通用编码规范"
-description_ar: "اصطلاحات برمجية أساسية عابرة للمشاريع للتسمية والقراءة والثبات ومراجعة جودة الكود. استخدم مهارات الواجهة الأمامية أو الخلفية التفصيلية للأنماط الخاصة بالأُطر. استخدمه عند مراجعة جودة الكود أو التسمية دون وجود مهارة خاصة بإطار تنطبق."
 description: Baseline cross-project coding conventions for naming, readability, immutability, and code-quality review. Use detailed frontend or backend skills for framework-specific patterns. Use when reviewing code quality or naming with no framework-specific skill that applies.
 description_zh: "跨项目的基线编码规范：命名、可读性、不可变性与代码质量评审。框架相关的具体模式请用 frontend-patterns 或 backend-patterns，本技能是共享底线。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 examples:
   - "Review this code against coding standards"
   - "Is this naming acceptable?"
 examples_zh:
   - "按编码规范评审一下这段代码"
   - "这个命名可以接受吗？"
-examples_ar:
-  - "راجع هذا الكود وفق معايير البرمجة"
-  - "هل هذه التسمية مقبولة؟"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

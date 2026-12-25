@@ -1,6 +1,5 @@
 ---
 name: llm-cost-optimizer
-name_ar: "تحسين تكلفة LLM"
 description: >-
   Use whenever an LLM feature is being built or its costs come up (model choice,
   prompt caching, token limits, per-feature spend). Sets routing, caching,
@@ -11,7 +10,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - llm
   - cost
@@ -20,15 +18,11 @@ examples:
   - Use llm cost optimizer for this task
   - Help me apply llm cost optimizer to my current project
 name_zh: "LLM 成本优化"
-description_ar: "استخدمه كلما جرى بناء ميزة LLM أو ظهرت تكاليفها (اختيار النموذج، تخزين المطالبات مؤقتًا، حدود الرموز، الإنفاق لكل ميزة). يضبط التوجيه والتخزين المؤقت وmax_tokens وتسجيل التكاليف قبل الإطلاق لا بعد ورود الفاتورة."
 description_zh: >-
   在构建或优化大模型功能时控制 API 成本，通过模型路由、提示缓存、输出长度限制、提示压缩、语义缓存和请求批处理等手段，在保证体验的前提下把费用降低 40% 到 80%，并建立成本日志与监控。
 examples_zh:
   - "我们这个月大模型账单太高了，帮我做一次成本审计并给出优化方案"
   - "给这个客服问答功能设计一套模型路由和提示缓存策略来降本"
-examples_ar:
-  - "استخدم تحسين تكلفة LLM لهذه المهمة"
-  - "ساعدني في تطبيق تحسين تكلفة LLM على مشروعي الحالي"
 ---
 
 # LLM Cost Optimizer

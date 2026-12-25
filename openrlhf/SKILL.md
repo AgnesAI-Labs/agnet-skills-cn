@@ -1,6 +1,5 @@
 ---
 name: openrlhf-training
-name_ar: "OpenRLHF"
 description: >-
   High-performance RLHF framework with Ray+vLLM acceleration. Use for PPO, GRPO,
   RLOO, DPO training of large models (7B-70B+). Built on Ray, vLLM, ZeRO-3. 2×
@@ -12,7 +11,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - post-training
   - openrlhf
@@ -24,15 +22,11 @@ examples:
   - Use openrlhf training for this task
   - Help me apply openrlhf training to my current project
 name_zh: "OpenRLHF 强化学习训练"
-description_ar: "إطار RLHF عالي الأداء مع تسريع Ray+vLLM. استخدمه لتدريب النماذج الكبيرة (7B-70B+) بـ PPO وGRPO وRLOO وDPO. مبني على Ray وvLLM وZeRO-3. أسرع 2× من DeepSpeedChat بفضل البنية الموزعة ومشاركة موارد GPU."
 description_zh: >-
   基于 Ray 与 vLLM 加速的高性能 RLHF 训练框架，支持 PPO、GRPO、RLOO、DPO 等算法，适合 7B 到 70B 以上大模型的后训练与分布式 GPU 资源调度。
 examples_zh:
   - "用 OpenRLHF 跑一个 7B 模型的 GRPO 训练任务"
   - "帮我搭建从 SFT 到奖励模型再到 PPO 的完整 RLHF 流程"
-examples_ar:
-  - "استخدم OpenRLHF لهذه المهمة"
-  - "ساعدني في تطبيق OpenRLHF على مشروعي الحالي"
 ---
 
 # OpenRLHF - High-Performance RLHF Training

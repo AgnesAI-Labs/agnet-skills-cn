@@ -1,6 +1,5 @@
 ---
 name: terraform-search-import
-name_ar: "البحث والاستيراد في Terraform"
 description: >-
   Discover existing cloud resources using Terraform Search queries and bulk
   import them into Terraform management. Use when bringing unmanaged
@@ -12,7 +11,6 @@ license: MPL-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - terraform
   - search
@@ -21,15 +19,11 @@ examples:
   - Use terraform search import for this task
   - Help me apply terraform search import to my current project
 name_zh: "Terraform 搜索导入"
-description_ar: "اكتشف الموارد السحابية القائمة باستخدام استعلامات Terraform Search واستوردها بالجملة إلى إدارة Terraform. استخدمه عند إدخال بنية غير مُدارة تحت تحكم Terraform، أو تدقيق الموارد السحابية، أو الترحيل إلى IaC."
 description_zh: >-
   使用 Terraform Search 的声明式 list 查询发现已有云资源，并批量导入 Terraform 状态管理，适合把未纳管的资源纳入管控、审计云上资产或迁移到 IaC。
 examples_zh:
   - "帮我把账号里还没纳管的 S3 桶搜索出来并批量导入 Terraform"
   - "用 Terraform Search 查一下多个区域的 EC2 实例，生成导入配置"
-examples_ar:
-  - "استخدم البحث والاستيراد في Terraform لهذه المهمة"
-  - "ساعدني في تطبيق البحث والاستيراد في Terraform على مشروعي الحالي"
 ---
 
 # Terraform Search and Bulk Import

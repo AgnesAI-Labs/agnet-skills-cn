@@ -1,6 +1,5 @@
 ---
 name: "aistats-topic-selection"
-name_ar: "اختيار الموضوع AISTATS"
 description: >-
   Use when deciding whether a project is a strong AISTATS fit, comparing AISTATS with NeurIPS, ICML, ICLR, UAI, COLT, JMLR, statistics journals, or application venues, identifying the statistical primitive of the contribution, and sharpening the AI-statistics framing before writing begins.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - aistats
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use aistats topic selection for this task
   - Help me apply aistats topic selection to my current project
 name_zh: "AISTATS 选题定位"
-description_ar: "يُستخدم عند تقرير ما إذا كان المشروع مناسبًا بقوة لـ AISTATS، ومقارنة AISTATS مع NeurIPS وICML وICLR وUAI وCOLT وJMLR والمجلات الإحصائية أو محافل التطبيقات، وتحديد البدائية الإحصائية للإسهام، وشحذ التأطير الإحصائي للذكاء الاصطناعي قبل بدء الكتابة."
 description_zh: "评估项目是否适合投 AISTATS，并与 NeurIPS、ICML、ICLR、UAI、COLT、JMLR、统计期刊或应用会议比较：识别贡献中的统计核心，强化 AI 与统计交叉定位，看统计推理是否超出单纯评估细节。"
 examples_zh:
   - "我的工作有统计理论也有深度学习实验，该投 AISTATS 还是 ICML？"
   - "这个选题的统计贡献够不够 AISTATS 的定位，帮我分析"
-examples_ar:
-  - "استخدم اختيار الموضوع AISTATS لهذه المهمة"
-  - "ساعدني في تطبيق اختيار الموضوع AISTATS على مشروعي الحالي"
 ---
 
 # AISTATS Topic Selection

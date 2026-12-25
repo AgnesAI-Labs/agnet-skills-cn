@@ -1,6 +1,5 @@
 ---
 name: "aeri-robustness"
-name_ar: "المتانة AER: Insights"
 description: >-
   Use when deciding which robustness checks belong in the few in-text words of an American Economic Review: Insights (AER: Insights) short-format manuscript versus the online Supplemental Appendix. Triages checks against the length cap; it does not design the identification (see aeri-identification).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - aeri
   - robustness
@@ -17,14 +15,10 @@ examples:
   - Use aeri robustness for this task
   - Help me apply aeri robustness to my current project
 name_zh: "《American Economic Review: Insights》稳健性检验"
-description_ar: "يُستخدم عند تقرير فحوص المتانة التي تنتمي إلى الكلمات القليلة داخل المتن في مخطوطة American Economic Review: Insights (AER: Insights) قصيرة الصيغة مقابل الملحق الإلكتروني التكميلي. يفرز الفحوص مقابل حد الطول؛ ولا يصمّم التعريف (aeri-identification)."
 description_zh: "在《American Economic Review: Insights》（AER: Insights）严格字数上限下做稳健性取舍：正文只保留一两项一旦失败会推翻主结果的检验，其余移至补充附录，并教作者用一句话向审稿人指明这些检验。"
 examples_zh:
   - "AER Insights 正文最多 7000 词，这十个稳健性检验哪些必须留在正文？"
   - "帮我把稳健性部分压缩，只留最关键的两项并把其余的指向附录"
-examples_ar:
-  - "استخدم المتانة AER: Insights لهذه المهمة"
-  - "ساعدني في تطبيق المتانة AER: Insights على مشروعي الحالي"
 ---
 
 # Robustness — Triage Against the Cap (aeri-robustness)

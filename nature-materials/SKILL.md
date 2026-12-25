@@ -1,6 +1,5 @@
 ---
 name: "nature-materials"
-name_ar: "Nature Materials"
 description: >-
   Use when targeting Nature Materials or deciding whether a materials science manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - nature
   - materials
@@ -17,14 +15,10 @@ examples:
   - Use nature materials for this task
   - Help me apply nature materials to my current project
 name_zh: "《Nature Materials》期刊匹配"
-description_ar: "استخدمه عند استهداف Nature Materials أو تقرير ما إذا كانت مخطوطة علوم مواد تناسب هذه المنصة. يشفّر ملاءمة المجلة، والتأطير، ومعيار المنهج والأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، وقواعد الرفض المكتبي."
 description_zh: "材料科学稿件能否投 Nature Materials：要求对结构—性能—功能关系有新认识、发现新一类材料或提出新设计原理，单纯表征已知材料或刷新性能记录不算概念突破。"
 examples_zh:
   - "我的二维材料性能刷新记录但机理没讲清，够投 Nature Materials 吗？"
   - "按 Nature Materials 的标准检查这篇材料设计论文的概念推进"
-examples_ar:
-  - "استخدم Nature Materials لهذه المهمة"
-  - "ساعدني في تطبيق Nature Materials على مشروعي الحالي"
 ---
 
 # Nature Materials (nature-materials)

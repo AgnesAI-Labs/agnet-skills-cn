@@ -1,6 +1,5 @@
 ---
 name: openspec
-name_ar: "OpenSpec"
 description: >-
   OpenSpec is a command-line tool plus a set of slash commands that make an AI
   coding agent write a reviewable plan — proposal, requirements with scenarios,
@@ -15,7 +14,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - spec-driven-development
   - ai-coding-agents
@@ -26,15 +24,11 @@ examples:
   - Use openspec for this task
   - Help me apply openspec to my current project
 name_zh: "OpenSpec 规范驱动开发"
-description_ar: "OpenSpec أداة سطر أوامر مع مجموعة أوامر شرطة مائلة تجعل وكيل البرمجة بالذكاء الاصطناعي يكتب خطة قابلة للمراجعة — مقترحًا ومتطلبات مع سيناريوهات وتصميمًا وقائمة مهام — قبل تغيير أي شيفرة. استخدمه عندما يطلب المستخدم إعداد التطوير المدفوع بالمواصفات، أو تشغيل openspec init، أو اقتراح تغيير بـ /opsx:propose، أو كتابة مواصفة قبل البرمجة، أو التحقق من تغيير OpenSpec أو أرشفته، أو الإبقاء على المتطلبات في المستودع لـ Claude Code أو Codex أو Gemini CLI أو Cursor."
 description_zh: >-
   OpenSpec 提供命令行工具和斜杠命令，让 AI 编码代理在修改代码前先写出可评审的提案、带场景的需求、设计文档和任务清单，并把规范与变更保存在仓库中供 Claude Code、Codex 等工具共享。
 examples_zh:
   - "初始化 OpenSpec，并给登录限流功能提一个变更提案"
   - "帮我校验并归档这个 OpenSpec 变更，把增量规范合并进主规范"
-examples_ar:
-  - "استخدم OpenSpec لهذه المهمة"
-  - "ساعدني في تطبيق OpenSpec على مشروعي الحالي"
 ---
 
 # OpenSpec — Agree on the spec before the agent writes code

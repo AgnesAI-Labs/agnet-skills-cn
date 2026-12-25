@@ -1,6 +1,5 @@
 ---
 name: passive-recon
-name_ar: "الاستطلاع السلبي"
 description: >-
   Passive reconnaissance gathers information about a domain from public sources
   only: WHOIS, DNS records, certificate transparency logs, the Wayback Machine,
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - passive-recon
   - whois
@@ -24,15 +22,11 @@ examples:
   - Use passive recon for this task
   - Help me apply passive recon to my current project
 name_zh: "被动信息收集"
-description_ar: "يجمع الاستطلاع السلبي المعلومات عن نطاق من المصادر العامة فقط: WHOIS وسجلات DNS وسجلات شفافية الشهادات وWayback Machine وعكس IP واستعلامات محركات البحث المتقدمة. استخدمه عند طلب تعريف ملف هدف دون فحصه، أو إيجاد النطاقات الفرعية من بيانات عامة، أو البحث عن عناوين IP وروابط URL قديمة لنطاق، أو تجهيز مرحلة تحديد النطاق لاختبار اختراق مصرح به أو مكافأة أخطاء."
 description_zh: >-
   仅通过公开来源收集目标域名情报的被动侦察方法，涵盖 WHOIS、DNS 记录、证书透明度日志、Wayback Machine、反向 IP 和搜索引擎 dork。适用于在不扫描目标的前提下做资产画像、从公开数据找子域名、查历史 IP 和 URL，或为授权渗透测试做范围界定。
 examples_zh:
   - "渗透测试前先帮我列出公司域名的所有公开子域名"
   - "查一下这个域名历史上有没有暴露过 API 或备份文件"
-examples_ar:
-  - "استخدم الاستطلاع السلبي لهذه المهمة"
-  - "ساعدني في تطبيق الاستطلاع السلبي على مشروعي الحالي"
 ---
 
 # Passive Reconnaissance

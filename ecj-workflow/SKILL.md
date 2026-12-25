@@ -1,6 +1,5 @@
 ---
 name: "ecj-workflow"
-name_ar: "سير عمل EJ"
 description: >-
   Use when deciding which ecj-* sub-skill to invoke next, or when sequencing manuscript work from topic selection through rebuttal for a The Economic Journal (EJ) submission. Routes — it does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ecj
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use ecj workflow for this task
   - Help me apply ecj workflow to my current project
 name_zh: "《The Economic Journal》项目流程"
-description_ar: "استخدمها عند تقرير أي مهارة فرعية ecj-* تستدعيها تاليًا، أو عند تسلسل عمل المخطوطة من اختيار الموضوع حتى الرد لتقديم The Economic Journal (EJ). توجّه — ولا تحلّ محل — المهارات المتخصصة."
 description_zh: "The Economic Journal 投稿各阶段的总路由：根据当前进度告诉你该调用哪个 ecj-* 子技能，覆盖从选题、识别、稳健性到投稿回复的完整稿件流程。"
 examples_zh:
   - "我刚开始构思一篇要投 The Economic Journal 的论文，现在该用哪个子技能？"
   - "我的 EJ 稿件识别和理论都做完了，下一步按流程该做稳健性还是审稿人预演？"
-examples_ar:
-  - "استخدم سير عمل EJ لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل EJ على مشروعي الحالي"
 ---
 
 # EJ Workflow Router (ecj-workflow)

@@ -1,6 +1,5 @@
 ---
 name: "ipsn-artifact-evaluation"
-name_ar: "تقييم المخرجات البحثية IPSN"
 description: >-
   Use when packaging an IPSN-lineage artifact for the ACM badges and the IPSN Best Research Artifact Award, covering hardware-plus-software artifacts (firmware, board files, datasets), what sensor-systems evaluators check first, DOI-issuing archives, evaluator-proof documentation for a physical system, and the separate post-acceptance timing.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ipsn
   - artifact
@@ -18,14 +16,10 @@ examples:
   - Use ipsn artifact evaluation for this task
   - Help me apply ipsn artifact evaluation to my current project
 name_zh: "IPSN 产物评估"
-description_ar: "استخدم عند تجهيز مخرج بحثي من سلالة IPSN لشارات ACM وجائزة IPSN Best Research Artifact، بما يغطي المخرجات العتادية والبرمجية (البرامج الثابتة وملفات اللوحات ومجموعات البيانات)، وما يفحصه مقيمو أنظمة الاستشعار أولًا، والأرشيفات المانحة لـ DOI، والوثائق المقنعة للمقيمين لنظام مادي، وتوقيت ما بعد القبول المنفصل."
 description_zh: "打包信息处理传感器网络会议（IPSN）的产物以争取 ACM 徽章和 Best Research Artifact Award：面向含固件、电路板文件、数据集的软硬件混合产物，按传感系统评审最常检查的点组织可验证文档，并区分匿名评审版与带 DOI 归档的公开版。"
 examples_zh:
   - "我的 IPSN 论文要把固件、板级文件和数据集整理成产物评估提交包"
   - "IPSN 最佳研究产物奖要求什么？帮我检查匿名评审版还缺哪些材料"
-examples_ar:
-  - "استخدم تقييم المخرجات البحثية IPSN لهذه المهمة"
-  - "ساعدني في تطبيق تقييم المخرجات البحثية IPSN على مشروعي الحالي"
 ---
 
 # IPSN Artifact Evaluation

@@ -1,6 +1,5 @@
 ---
 name: bevy
-name_ar: "Bevy"
 description: >-
   Bevy is a data-driven game engine for Rust built on an Entity Component System
   (ECS), for 2D and 3D games on desktop and other platforms. Use when asked to
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - rust
   - game-engine
@@ -25,15 +23,11 @@ examples:
   - Use bevy for this task
   - Help me apply bevy to my current project
 name_zh: "Bevy 游戏引擎"
-description_ar: "Bevy محرك ألعاب معتمد على البيانات لـ Rust مبني على Entity Component System (ECS)، لألعاب ثنائية وثلاثية الأبعاد على سطح المكتب ومنصات أخرى. تُستخدم عند طلب «make a game in Rust» أو «set up a Bevy project» أو «write a Bevy system» أو «fix a Bevy compile error after upgrading» أو «add keyboard input or states to a Bevy game» أو «speed up Bevy compile times». مكتوبة لـ Bevy 0.20، حيث تحل Message والمكوّنات المطلوبة محل واجهات Event وBundle الأقدم."
 description_zh: >-
   Bevy 是基于实体组件系统（ECS）的 Rust 游戏引擎，面向 2D 和 3D 游戏开发，涵盖项目搭建、系统编写、状态与输入处理及编译提速。
 examples_zh:
   - "用 Bevy 0.20 搭一个躲避小游戏的骨架，包含玩家移动和碰撞"
   - "升级 Bevy 后编译报错，帮我按迁移指南修复 Event 和 Bundle 的用法"
-examples_ar:
-  - "استخدم Bevy لهذه المهمة"
-  - "ساعدني في تطبيق Bevy على مشروعي الحالي"
 ---
 
 # Bevy — a data-driven game engine for Rust

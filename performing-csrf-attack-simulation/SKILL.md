@@ -1,6 +1,5 @@
 ---
 name: "performing-csrf-attack-simulation"
-name_ar: "محاكاة هجوم CSRF"
 description: >-
   Testing web applications for Cross-Site Request Forgery vulnerabilities by crafting forged requests that exploit authenticated user sessions during authorized security assessments.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - csrf
   - attack
@@ -18,14 +16,10 @@ examples:
   - Use performing csrf attack simulation for this task
   - Help me apply performing csrf attack simulation to my current project
 name_zh: "CSRF 攻击模拟测试"
-description_ar: "اختبار تطبيقات الويب لثغرات تزوير الطلب عبر المواقع بصياغة طلبات مزيفة تستغل جلسات المستخدمين الموثّقة أثناء تقييمات أمنية مصرّح بها."
 description_zh: "在授权渗透测试中构造伪造请求，验证应用的状态变更操作是否存在跨站请求伪造漏洞，检查反 CSRF token 实现与 SameSite Cookie 属性是否在不同浏览器下有效。"
 examples_zh:
   - "帮我测试这个后台的改密和转账接口有没有 CSRF 漏洞"
   - "用 Burp 生成 CSRF PoC，验证我们的 SameSite 配置是否真的生效"
-examples_ar:
-  - "استخدم محاكاة هجوم CSRF لهذه المهمة"
-  - "ساعدني في تطبيق محاكاة هجوم CSRF على مشروعي الحالي"
 ---
 
 # Performing CSRF Attack Simulation

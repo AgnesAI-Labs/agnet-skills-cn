@@ -1,6 +1,5 @@
 ---
 name: "acr-literature-review"
-name_ar: "مراجعة الأدبيات ACR"
 description: >-
   Use when building or repairing the literature review for 《会计研究》 (Accounting Research) — entering the accounting research lineage (earnings quality, conservatism, audit quality, disclosure, value relevance) rather than piling recent Chinese empirical citations, and positioning the gap as an accounting contribution.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - acr
   - literature
@@ -18,14 +16,10 @@ examples:
   - Use acr literature review for this task
   - Help me apply acr literature review to my current project
 name_zh: "《会计研究》文献综述"
-description_ar: "يُستخدم عند بناء أو إصلاح مراجعة الأدبيات لمجلة Accounting Research — الدخول في سلالة البحث المحاسبي (جودة الأرباح، التحفظ، جودة التدقيق، الإفصاح، ملاءمة القيمة) بدل تكديس استشهادات تجريبية صينية حديثة، وتحديد الفجوة كإسهام محاسبي."
 description_zh: "构建或修复《会计研究》的文献综述：按盈余质量、稳健性、审计质量、披露和价值相关性等会计研究脉络组织源流、进展、缺口与本文位置，而不是堆砌近年中文实证引用。"
 examples_zh:
   - "我的文献综述只是按年份堆文章，帮我按会计研究脉络重写"
   - "这篇讲会计稳健性的稿子该接上哪些经典文献和计量基准？"
-examples_ar:
-  - "استخدم مراجعة الأدبيات ACR لهذه المهمة"
-  - "ساعدني في تطبيق مراجعة الأدبيات ACR على مشروعي الحالي"
 ---
 
 # 会计文献脉络（acr-literature-review）

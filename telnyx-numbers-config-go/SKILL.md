@@ -1,6 +1,5 @@
 ---
 name: "telnyx-numbers-config-go"
-name_ar: "تهيئة الأرقام — Go SDK"
 description: >-
   Configure phone number settings including caller ID, call forwarding, messaging enablement, and connection assignments. This skill provides Go SDK examples.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - numbers
@@ -19,14 +17,10 @@ examples:
   - Use telnyx numbers config go for this task
   - Help me apply telnyx numbers config go to my current project
 name_zh: "Telnyx 号码配置（Go）"
-description_ar: "هيّئ إعدادات أرقام الهاتف بما في ذلك معرّف المتصل، وتحويل المكالمات، وتفعيل المراسلة، وتعيينات الاتصال. توفّر هذه المهارة أمثلة Go SDK."
 description_zh: "基于 Telnyx Go SDK，修改电话号码设置：主叫号码显示（caller ID）、呼叫转移、消息功能开关以及连接（connection）的绑定与更换，附带请求构造与限流、校验、鉴权错误处理写法。"
 examples_zh:
   - "用 Go SDK 把这个号码的主叫显示改成公司总机并设置呼叫转移"
   - "用 Go SDK，给号码开启消息功能并重新绑定到新的连接"
-examples_ar:
-  - "استخدم تهيئة الأرقام — Go SDK لهذه المهمة"
-  - "ساعدني في تطبيق تهيئة الأرقام — Go SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

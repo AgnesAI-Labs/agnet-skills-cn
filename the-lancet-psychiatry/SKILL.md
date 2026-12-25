@@ -1,6 +1,5 @@
 ---
 name: "the-lancet-psychiatry"
-name_ar: "مجلة The Lancet Psychiatry"
 description: >-
   Use when targeting The Lancet Psychiatry or deciding whether a psychiatry or mental-health study fits this venue. Encodes the journal's fit, the clinical-trial, population, and policy evidence bar, reporting-guideline and registration requirements, Lancet specialty house style, official-submission re-check, and desk-reject heuristics. Venue-fit aid only, not clinical advice.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - lancet
   - psychiatry
@@ -17,14 +15,10 @@ examples:
   - Use the lancet psychiatry for this task
   - Help me apply the lancet psychiatry to my current project
 name_zh: "《The Lancet Psychiatry》期刊匹配"
-description_ar: "يُستخدم عند استهداف مجلة The Lancet Psychiatry أو تحديد ما إذا كانت دراسة في الطب النفسي أو الصحة النفسية تناسب هذه الوجهة. يشفّر ملاءمة المجلة ومعيار الأدلة للتجارب السريرية والسكان والسياسات ومتطلبات أدلة الإبلاغ والتسجيل وأسلوب Lancet للتخصصات وإعادة فحص التقديم الرسمي وتقارير الرفض الإداري. أداة لتقييم ملاءمة الوجهة فقط، وليست نصيحة سريرية."
 description_zh: "衡量精神病学或心理健康稿件是否适合投《The Lancet Psychiatry》：覆盖心境、焦虑、精神病性与神经发育障碍、成瘾及儿童青少年与老年精神医学，偏好改变实践或政策的随机试验与人群研究，核查报告规范与注册。"
 examples_zh:
   - "这篇青少年抑郁症干预试验适合投 The Lancet Psychiatry 吗"
   - "按《柳叶刀精神病学》的报告规范和注册要求帮我检查这篇心理健康人群研究"
-examples_ar:
-  - "استخدم مجلة The Lancet Psychiatry لهذه المهمة"
-  - "ساعدني في تطبيق مجلة The Lancet Psychiatry على مشروعي الحالي"
 ---
 
 # The Lancet Psychiatry (the-lancet-psychiatry)

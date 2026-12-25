@@ -1,23 +1,17 @@
 ---
 name: eyeball
-name_ar: "Eyeball — تحليل المستندات"
 name_zh: "带图核验文档"
-description_ar: "تحليل المستندات مع لقطات شاشة مضمّنة من المصدر. عندما تطلب من Copilot تحليل مستند، ينشئ Eyeball مستند Word حيث يتضمن كل ادعاء واقعي لقطة شاشة مميزة من المادة المصدرية لتتمكن من التحقق منه بعينيك."
 description: Document analysis with inline source screenshots. When you ask Copilot to analyze a document, Eyeball generates a Word doc where every factual claim includes a highlighted screenshot from the source material so you can verify it with your own eyes.
 description_zh: "带内嵌源截图的文档分析：产出一份 Word 文档，其中每条事实论断都附带来源材料的高亮截图，可亲眼核验。需要可核查的文档分析时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Analyze this contract with screenshot proof"
   - "Verify every claim in the report visually"
 examples_zh:
   - "带截图证据分析一下这份合同"
   - "把报告里的每条结论都配上来源截图"
-examples_ar:
-  - "حلّل هذا العقد مع إثبات بلقطات الشاشة"
-  - "تحقق بصريًا من كل ادعاء في التقرير"
 author: GitHub
 version: 1.0.0
 tags:

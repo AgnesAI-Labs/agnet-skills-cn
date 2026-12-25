@@ -1,23 +1,17 @@
 ---
 name: threat-model-analyst
-name_ar: "محلل نموذج التهديدات"
 name_zh: "STRIDE 威胁建模"
-description_ar: "مهارة تحليل نموذج التهديدات الكامل STRIDE-A والتحديث التزايدي للمستودعات والأنظمة. تدعم وضعين: (1) التحليل الفردي — نموذج تهديدات STRIDE-A كامل لمستودع، مع نظرات عامة على البنية، ومخططات DFD، وتحليل STRIDE-A، ونتائج مرتبة بالأولوية، وتقييمات تنفيذية. (2) التحليل التزايدي — يأخذ تقرير نموذج تهديدات سابق كخط أساس، ويقارن قاعدة الشيفرة عند أحدث commit (أو commit محدد)، وينتج تقريرًا محدثًا يتضمن تتبع التغييرات (تهديدات جديدة، محلولة، لا تزال قائمة)، وخريطة حرارة STRIDE، وفروق النتائج، ومقارنة HTML مدمجة. لا تُفعّل إلا عندما يطلب المستخدم صراحةً تحليل نموذج تهديدات أو تحديثًا تزايديًا أو يستدعي /threat-model-analyst مباشرة."
 description: "Full STRIDE-A threat model analysis and incremental update skill for repositories and systems. Supports two modes: (1) Single analysis — full STRIDE-A threat model of a repository, producing architecture overviews, DFD diagrams, STRIDE-A analysis, prioritized findings, and executive assessments. (2) Incremental analysis — takes a previous threat model report as baseline, compares the codebase at the latest (or a given commit), and produces an updated report with change tracking (new, resolved, still-present threats), STRIDE heatmap, findings diff, and an embedded HTML comparison. Only activate when the user explicitly requests a threat model analysis, incremental update, or invokes /threat-model-analyst directly."
 description_zh: "对仓库或系统做完整 STRIDE-A 威胁建模与增量更新：单一分析产出架构概览、DFD 图、STRIDE-A 分析与分级发现；增量分析以旧报告为基线对比新提交，输出新增/已解决/仍存在的威胁与热力图。明确要求威胁建模时才激活。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 examples:
   - "Run a threat model on this repo"
   - "Update the threat model for the latest commit"
 examples_zh:
   - "给这个仓库做一次威胁建模"
   - "基于上次报告增量更新威胁模型"
-examples_ar:
-  - "نفّذ نموذج تهديدات على هذا المستودع"
-  - "حدّث نموذج التهديدات لأحدث commit"
 author: GitHub
 version: 1.0.0
 tags:

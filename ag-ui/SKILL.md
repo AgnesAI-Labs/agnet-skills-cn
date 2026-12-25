@@ -1,6 +1,5 @@
 ---
 name: ag-ui
-name_ar: "AG-UI"
 description: >-
   AG-UI (Agent-User Interaction Protocol) is an open, event-based protocol that
   streams an AI agent's text, tool calls, state and lifecycle events to a
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - agent
   - protocol
@@ -25,15 +23,11 @@ examples:
   - Use ag ui for this task
   - Help me apply ag ui to my current project
 name_zh: "AG-UI 智能体界面协议"
-description_ar: "AG-UI (بروتوكول التفاعل بين الوكيل والمستخدم) بروتوكول مفتوح قائم على الأحداث يبثّ نص الوكيل الذكي واستدعاءات الأدوات والحالة وأحداث دورة الحياة إلى واجهة أمامية عبر HTTP وأحداث الخادم المرسلة (Server-Sent Events). يُستخدم عندما يريد المستخدم بناء خادم AG-UI، أو ربط وكيل أو إطار (LangGraph، Mastra، CrewAI، Pydantic AI) بواجهة React أو واجهة مخصصة، أو بث تقدم الوكيل وحالته، أو استخدام CopilotKit مع AG-UI."
 description_zh: >-
   AG-UI 是基于事件的开放协议，通过 HTTP 和 Server-Sent Events 把智能体的文本、工具调用、状态和生命周期事件流式推送到前端，适合连接 LangGraph、Mastra、CrewAI 等框架与 React 界面或配合 CopilotKit。
 examples_zh:
   - "把我的 LangGraph 智能体通过 AG-UI 接到 React 聊天界面上，实时显示进度"
   - "实现一个 AG-UI 服务端，把智能体的工具调用和状态变化流式发给前端"
-examples_ar:
-  - "استخدم AG-UI لهذه المهمة"
-  - "ساعدني في تطبيق AG-UI على مشروعي الحالي"
 ---
 
 # AG-UI — Agent-User Interaction Protocol

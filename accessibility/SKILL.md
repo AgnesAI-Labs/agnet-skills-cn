@@ -1,23 +1,17 @@
 ---
 name: accessibility
-name_ar: "إمكانية الوصول"
 name_zh: "无障碍设计"
-description_ar: "يصمّم وينفّذ ويدقّق منتجات رقمية شاملة باستخدام معيار WCAG 2.2 المستوى AA. يُستخدم لتوليد ARIA الدلالي للويب وخصائص إمكانية الوصول لمنصات الويب والأصيلة (iOS/Android)."
 description: WCAG 2.2 レベル AA 標準を用いてインクルーシブなデジタルプロダクトを設計・実装・監査します。Web 用のセマンティック ARIA および Web・ネイティブプラットフォーム（iOS/Android）のアクセシビリティトレイトを生成するために使用します。
 description_zh: "按 WCAG 2.2 AA 标准设计、实现和审查无障碍数字产品，生成 Web 语义化 ARIA 以及 iOS/Android 原生平台的无障碍属性。在需要满足屏幕阅读器、键盘导航等无障碍要求时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Audit this page against WCAG 2.2 AA"
   - "Add ARIA labels to this component"
 examples_zh:
   - "按 WCAG 2.2 AA 标准审查这个页面"
   - "给这个组件补上 ARIA 无障碍标签"
-examples_ar:
-  - "دقّق هذه الصفحة مقابل WCAG 2.2 AA"
-  - "أضف تسميات ARIA إلى هذا المكوّن"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

@@ -1,6 +1,5 @@
 ---
 name: "commres-theory-building"
-name_ar: "بناء نظرية أبحاث الاتصال"
 description: >-
   Use when building the theoretical argument and hypotheses of a Communication Research (CR) manuscript into a testable, mechanism-level contribution. CR rewards explicit constructs, a stated communication process, and numbered hypotheses with mediation/moderation, not a bare effect. Structures the argument; it does not run analyses.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - commres
   - theory
@@ -17,14 +15,10 @@ examples:
   - Use commres theory building for this task
   - Help me apply commres theory building to my current project
 name_zh: "《Communication Research》理论构建"
-description_ar: "استخدمه عند بناء الحجة النظرية والفرضيات لمخطوطة Communication Research (CR) كمساهمة قابلة للاختبار على مستوى الآلية. تكافئ CR البنى الصريحة، وعملية الاتصال المعلنة، والفرضيات المرقمة مع الوساطة/التعديل، لا التأثير المجرد. ينظم الحجة؛ ولا يشغّل التحليلات."
 description_zh: "帮 Communication Research 稿件构建理论论证和假设：明确构念、陈述传播过程和机制、写出编号假设并带中介或调节，把结果挂到可检验的传播机制上，而不是只报告主效应。"
 examples_zh:
   - "我的数据结果不错但审稿人说没有理论，帮我构建传播学机制和编号假设"
   - "帮我按 Communication Research 的要求把构念、机制和中介假设写清楚"
-examples_ar:
-  - "استخدم بناء نظرية أبحاث الاتصال لهذه المهمة"
-  - "ساعدني في تطبيق بناء نظرية أبحاث الاتصال على مشروعي الحالي"
 ---
 
 # Theory & Hypotheses (commres-theory-building)

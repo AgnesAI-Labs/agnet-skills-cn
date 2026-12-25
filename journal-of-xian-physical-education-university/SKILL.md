@@ -1,6 +1,5 @@
 ---
 name: "journal-of-xian-physical-education-university"
-name_ar: "مجلة جامعة شيآن للتربية البدنية"
 description: >-
   Use when targeting 《西安体育学院学报》(Journal of Xi'an Physical Education University) — a CSSCI comprehensive sport-science journal hosted by Xi'an Physical Education University, covering the full breadth of sport science (training & competitive sport, exercise science, sport humanities & social science, school PE) with a solid northwest-China all-round profile. Best for well-framed, well-evidenced studies needing a comprehensive CSSCI sport venue; route to specialist venues when a sharper home exists.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - xian
@@ -20,14 +18,10 @@ examples:
   - Use journal of xian physical education university for this task
   - Help me apply journal of xian physical education university to my current project
 name_zh: "《西安体育学院学报》期刊匹配"
-description_ar: "استخدم هذه المهارة عند استهداف 《西安体育学院学报》(مجلة جامعة شيآن للتربية البدنية) — مجلة رياضية شاملة ضمن CSSCI تصدرها جامعة شيآن للتربية البدنية، وتغطي كامل اتساع العلوم الرياضية (التدريب والرياضة التنافسية، وعلوم التمرين، والعلوم الإنسانية والاجتماعية الرياضية، والتربية البدنية المدرسية) بملف شامل راسخ في شمال غرب الصين. الأفضل للدراسات جيدة الصياغة والمدعومة بأدلة التي تحتاج إلى جهة رياضية شاملة ضمن CSSCI؛ وجّه إلى الجهات المتخصصة عندما يتوفر موطن أدق."
 description_zh: "判断体育学全谱稿件是否适合《西安体育学院学报》，涵盖训练竞技、运动人体科学、体育人文社会学和学校体育，要求学科本体真问题、规范设计与扎实证据，并说明综合学报的定位与体例要求。"
 examples_zh:
   - "这篇西北地区全民健身服务的稿子适合投《西安体育学院学报》吗？"
   - "按《西安体育学院学报》的规范检查稿件方法和体例"
-examples_ar:
-  - "استخدم مجلة جامعة شيآن للتربية البدنية لهذه المهمة"
-  - "ساعدني في تطبيق مجلة جامعة شيآن للتربية البدنية على مشروعي الحالي"
 ---
 
 # 《西安体育学院学报》投稿（journal-of-xian-physical-education-university）

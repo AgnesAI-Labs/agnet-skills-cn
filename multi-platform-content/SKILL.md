@@ -1,8 +1,6 @@
 ---
 name: multi-platform-content
-name_ar: "محتوى متعدد المنصات"
 name_zh: 多平台内容制作
-description_ar: "بالمواد نفسها، لم تعد بحاجة إلى تفكيكها بنفسك إلى ثلاث نبرات مختلفة لـ Xiaohongshu وDouyin وحسابات WeChat الرسمية. فقط اذكر موضوعًا أو الصق وصف منتج أو مسودة قديمة، وستحصل على عناوين ومتن ووسوم جاهزة للنسخ، وكذلك نصوص تعليق صوتي أو لوحات قصة أو تخطيط صور."
 description: >-
   With the same material, you no longer need to break it down yourself into three different tones
   for Xiaohongshu, Douyin, and WeChat Official Accounts. Simply state a topic or paste a product
@@ -13,11 +11,8 @@ description_zh: >-
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 examples_zh:
   - 帮我把这段产品介绍做成小红书笔记、抖音口播和公众号短文。
-examples_ar:
-  - "حوّل وصف المنتج هذا إلى منشور Xiaohongshu، ونص Douyin talking-head، ومقال قصير لحساب WeChat الرسمي."
 examples:
   - Turn this product description into a Xiaohongshu note, a Douyin talking-head script, and a WeChat Official Account short article.
 license: MIT

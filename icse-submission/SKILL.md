@@ -1,6 +1,5 @@
 ---
 name: "icse-submission"
-name_ar: "تقديم ICSE"
 description: >-
   Use when auditing an ICSE research-track submission for HotCRP readiness, covering the mandatory abstract deadline, the 10-page-plus-2-reference-page ACM format, reciprocal-reviewer nomination, double-anonymous rules, the open-science Data Availability section, supplementary uploads, and desk-reject triage before the AoE cutoff.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - icse
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use icse submission for this task
   - Help me apply icse submission to my current project
 name_zh: "ICSE 投稿检查"
-description_ar: "استخدمه عند تدقيق تقديم مسار أبحاث ICSE لجاهزية HotCRP، ويغطي موعد الملخص الإلزامي، وصيغة ACM ذات 10 صفحات + 2 صفحة مراجع، وترشيح المراجع التبادلي، وقواعد التعمية المزدوجة، وقسم توفر البيانات للعلوم المفتوحة، والرفعات التكميلية، وفرز الرفض المكتبي قبل موعد AoE."
 description_zh: "ICSE 研究赛道投稿的 HotCRP 就绪审查：强制的摘要截止、10 页正文加 2 页参考文献的 ACM 格式、互惠审稿人提名、双匿名规则、开放科学数据可用性章节、补充材料上传，以及 AoE 截止前的直接拒稿分诊。"
 examples_zh:
   - "帮我检查 ICSE 投稿的 10+2 页 ACM 格式、摘要截止和 HotCRP 上的互惠审稿提名"
   - "ICSE 2028 摘要截止是强制的，我报名后还需要在 HotCRP 填哪些信息"
-examples_ar:
-  - "استخدم تقديم ICSE لهذه المهمة"
-  - "ساعدني في تطبيق تقديم ICSE على مشروعي الحالي"
 ---
 
 # ICSE Submission

@@ -1,6 +1,5 @@
 ---
 name: "aerj-topic-selection"
-name_ar: "اختيار الموضوع AERJ"
 description: >-
   Use when deciding whether a topic fits the American Educational Research Journal (AERJ), now an integrated field-wide journal, and whether the manuscript's dominant education-research lens is clear. AERJ rewards broad significance to education research, not subfield-only description. Tests fit; it does not generate research questions.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - aerj
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use aerj topic selection for this task
   - Help me apply aerj topic selection to my current project
 name_zh: "《American Educational Research Journal》选题定位"
-description_ar: "يُستخدم عند تقرير ما إذا كان الموضوع يناسب American Educational Research Journal (AERJ)، وهي الآن مجلة متكاملة على مستوى المجال، وما إذا كانت عدسة أبحاث التعليم المهيمنة في المخطوطة واضحة. تكافئ AERJ الأهمية الواسعة لأبحاث التعليم، لا الوصف المقتصر على مجال فرعي. يختبر الملاءمة؛ ولا يولّد أسئلة بحثية."
 description_zh: "评估选题是否契合整合后的《American Educational Research Journal》（AERJ）全领域定位：是否对教育研究有广泛意义而非仅限子领域，以及主导的研究视角（政策、制度、教学、学习、人的发展等）是否清晰。"
 examples_zh:
   - "我的选题是不是太窄，够不上 AERJ 全领域期刊的层次？"
   - "帮我把这个教育技术选题改造成 AERJ 喜欢的广泛意义问题"
-examples_ar:
-  - "استخدم اختيار الموضوع AERJ لهذه المهمة"
-  - "ساعدني في تطبيق اختيار الموضوع AERJ على مشروعي الحالي"
 ---
 
 # Topic Selection & AERJ Fit (aerj-topic-selection)

@@ -1,6 +1,5 @@
 ---
 name: "cc-submission"
-name_ar: "إرسال Cancer Cell"
 description: >-
   Use when running the final pre-submission preflight for Cancer Cell (Cell Press) — file completeness, STAR Methods / Key Resources Table, deposition accessions, statistics reporting, ethics statements, figure integrity, and portal logistics. It is the last gate before submitting.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cc
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use cc submission for this task
   - Help me apply cc submission to my current project
 name_zh: "《Cancer Cell》投稿检查"
-description_ar: "تُستخدم عند تنفيذ فحص الجاهزية النهائي قبل الإرسال إلى Cancer Cell (Cell Press) — اكتمال الملفات، STAR Methods / Key Resources Table، وأرقام انضمام الإيداع، وإبلاغ الإحصاءات، وبيانات الأخلاقيات، وسلامة الصور، ولوجستيات البوابة. إنه البوابة الأخيرة قبل الإرسال."
 description_zh: "Cancer Cell（Cell Press）投稿前的最后把关，核查文件完整性、STAR Methods 与 Key Resources Table、数据存档登录号、统计报告、伦理声明、图像完整性和投稿系统流程。"
 examples_zh:
   - "点击提交 Cancer Cell 前，帮我按清单检查所有文件、KRT 和声明"
   - "Cell Press 投稿门户需要哪些材料，帮我做最后一致性核对"
-examples_ar:
-  - "استخدم إرسال Cancer Cell لهذه المهمة"
-  - "ساعدني في تطبيق إرسال Cancer Cell على مشروعي الحالي"
 ---
 
 # Pre-Submission Preflight (cc-submission)

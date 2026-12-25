@@ -1,6 +1,5 @@
 ---
 name: flux-model
-name_ar: "نماذج توليد الصور FLUX"
 description: >-
   FLUX is Black Forest Labs' family of image generation models (FLUX.2, FLUX 3
   Image, and the older FLUX.1 Dev, Schnell and Pro), available through the BFL
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - flux
   - image-generation
@@ -25,15 +23,11 @@ examples:
   - Use flux model for this task
   - Help me apply flux model to my current project
 name_zh: "FLUX 图像生成"
-description_ar: "FLUX هي عائلة نماذج توليد الصور من Black Forest Labs (FLUX.2 وFLUX 3 Image والإصدارات الأقدم FLUX.1 Dev وSchnell وPro)، متاحة عبر BFL API وfal.ai وReplicate. يُستخدم لتوليد صور واقعية أو صور منتجات، ورسومات كثيفة النصوص، وألوان علامة تجارية دقيقة، وتحرير الصور بمراجع، والتوليد السريع بالدفعات، أو أنماط LoRA مع FLUX.1 Dev أو FLUX.2 klein. يغطي اختيار النموذج وكود الطلب لكل مزوّد والترخيص."
 description_zh: >-
   使用 Black Forest Labs 的 FLUX 图像生成模型（FLUX.2、FLUX 3 Image 及 FLUX.1 Dev/Schnell/Pro），通过 BFL API、fal.ai 或 Replicate 生成写实或商品图、精确品牌色图形、参考图编辑和 LoRA 风格。
 examples_zh:
   - "用 FLUX 生成一组商品图，背景色必须精确匹配品牌色号"
   - "我想用 FLUX.1 Dev 训练一个特定画风的 LoRA，怎么调接口"
-examples_ar:
-  - "استخدم نماذج توليد الصور FLUX لهذه المهمة"
-  - "ساعدني في تطبيق نماذج توليد الصور FLUX على مشروعي الحالي"
 ---
 
 # FLUX Image Generation Models

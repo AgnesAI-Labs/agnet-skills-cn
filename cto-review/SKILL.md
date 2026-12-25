@@ -1,6 +1,5 @@
 ---
 name: cto-review
-name_ar: "مراجعة CTO"
 description: >-
   Challenge an architecture bet, 10x scaling plan or rebuild vs buy. Use
   whenever asked or /c-level-agents:cto-review.
@@ -10,7 +9,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - cto
   - review
@@ -18,15 +16,11 @@ examples:
   - Use cto review for this task
   - Help me apply cto review to my current project
 name_zh: "CTO 架构评审"
-description_ar: "تحدَّ رهاناً معمارياً، أو خطة توسع 10x، أو إعادة بناء مقابل شراء. استخدمه كلما طُلب ذلك أو لـ /c-level-agents:cto-review."
 description_zh: >-
   从 CTO 视角对架构押注、十倍扩容计划和自建与采购决策进行压力测试，用六个关键问题提前暴露扩容瓶颈、技术债、团队扩展、可靠性 SLO 与安全合规风险。
 examples_zh:
   - "评审一下我们准备把单体拆成微服务的方案，十倍流量下瓶颈在哪"
   - "我们考虑花 20 万美元自建搜索平台，帮我从 CTO 视角对比自建和采购的总成本"
-examples_ar:
-  - "استخدم مراجعة CTO لهذه المهمة"
-  - "ساعدني في تطبيق مراجعة CTO على مشروعي الحالي"
 ---
 
 # /c-level-agents:cto-review — CTO Forcing Questions

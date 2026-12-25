@@ -1,6 +1,5 @@
 ---
 name: "ccs-related-work"
-name_ar: "الأعمال ذات الصلة في CCS"
 description: >-
   Use when positioning an ACM CCS submission against the security big-four and specialist literature, including arXiv preprints, prior CCS/S&P/USENIX/NDSS papers, concurrent disclosures, CVE and advisory records, and the attack-and-defense lineage that a SIGSAC program committee expects to see credited.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ccs
   - related
@@ -18,14 +16,10 @@ examples:
   - Use ccs related work for this task
   - Help me apply ccs related work to my current project
 name_zh: "ACM CCS 相关工作"
-description_ar: "تُستخدم عند تموضع إرسال ACM CCS مقابل الأدبيات الأمنية الرائدة (big-four) والمتخصصة، بما فيها مسودات arXiv، وأوراق CCS/S&P/USENIX/NDSS السابقة، والإفصاحات المتزامنة، وسجلات CVE والتحذيرات، وسلالة الهجوم والدفاع التي تتوقع لجنة برامج SIGSAC أن تُنسب إليها."
 description_zh: "把 ACM CCS 投稿放进安全四大会议与专门文献的脉络中：梳理 arXiv 预印本、CCS/S&P/USENIX/NDSS 前作、同期披露、CVE 与安全公告，并厘清攻防谱系与新颖性边界，避免与该会议期刊的重复投稿规则冲突。"
 examples_zh:
   - "帮我把这篇 CCS 稿子的相关工作补上 S&P 和 USENIX Security 的攻防线"
   - "审稿人说我漏了同期披露和 CVE，相关工作该怎么改？"
-examples_ar:
-  - "استخدم الأعمال ذات الصلة في CCS لهذه المهمة"
-  - "ساعدني في تطبيق الأعمال ذات الصلة في CCS على مشروعي الحالي"
 ---
 
 # CCS Related Work

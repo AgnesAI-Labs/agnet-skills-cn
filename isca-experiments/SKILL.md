@@ -1,6 +1,5 @@
 ---
 name: "isca-experiments"
-name_ar: "تجارب ISCA ومراجعتها"
 description: >-
   Use when designing or auditing the evaluation of an ISCA paper — pinning simulator fidelity to the claims it must carry, documenting gem5-class configurations and sampling choices, selecting workload suites that represent the claim's domain, tuning baselines in good faith, and separating architectural effect from modeling artifact.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - isca
   - experiments
@@ -17,14 +15,10 @@ examples:
   - Use isca experiments for this task
   - Help me apply isca experiments to my current project
 name_zh: "ISCA 实验设计"
-description_ar: "يُستخدم عند تصميم أو تدقيق تقييم ورقة ISCA — تثبيت دقة المحاكي بما يتناسب مع الادعاءات التي يحملها، وتوثيق إعدادات فئة gem5 وخيارات أخذ العينات، واختيار مجموعات أعباء تمثل مجال الادعاء، وضبط خطوط الأساس بأمانة، وفصل الأثر المعماري عن تشوّه النمذجة."
 description_zh: "审查或搭建 ISCA 的体系结构评估：让仿真器保真度匹配论文结论，规范 gem5 类配置与采样方案，挑选能代表主张的工作负载套件，公平调优基线，并把架构效应与建模假象区分开来。"
 examples_zh:
   - "帮我审查 ISCA 论文的 gem5 配置和采样方法，看看能不能支撑结论"
   - "审稿人质疑基线调参不公平，帮我按 ISCA 实验要求重新设计基线对比"
-examples_ar:
-  - "استخدم تجارب ISCA ومراجعتها لهذه المهمة"
-  - "ساعدني في تطبيق تجارب ISCA ومراجعتها على مشروعي الحالي"
 ---
 
 # ISCA Experiments

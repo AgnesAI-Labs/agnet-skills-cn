@@ -1,6 +1,5 @@
 ---
 name: "molcell-data"
-name_ar: "بيانات Molecular Cell"
 description: >-
   Use to build Molecular Cell's data and code deposition plan and the Data and Code Availability statement inside STAR Methods Resource Availability — approved repositories (GEO, PDB/EMDB, PRIDE), accessions/DOIs at submission, and Cell Press's standardized availability format with Mendeley Data as Elsevier's default.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - molcell
   - data
@@ -17,14 +15,10 @@ examples:
   - Use molcell data for this task
   - Help me apply molcell data to my current project
 name_zh: "《Molecular Cell》数据与代码声明"
-description_ar: "استخدمه لبناء خطة إيداع البيانات والكود الخاصة بـ Molecular Cell وبيان توفر البيانات والكود داخل Resource Availability في STAR Methods — المستودعات المعتمدة (GEO، PDB/EMDB، PRIDE)، وaccessions/DOIs عند التقديم، وصيغة التوفر الموحّدة من Cell Press مع Mendeley Data كافتراضي لـ Elsevier."
 description_zh: "为 Molecular Cell 规划数据与代码存档并撰写 STAR Methods 的 Data and Code Availability：把测序、结构、蛋白质组等数据存入 GEO、PDB/EMDB、PRIDE 等批准库并在投稿时提供 accession/DOI，把分析代码放入公开存档，并按 Cell Press 标准格式（默认 Mendeley Data）写出可用性声明。"
 examples_zh:
   - "帮我写 Molecular Cell 要求的 Data and Code Availability 声明，并列出每个数据集该存的库和 accession"
   - "审稿人要求数据和代码公开，按 Cell Press 的格式帮我把 GEO 编号和 GitHub 存档写进 STAR Methods"
-examples_ar:
-  - "استخدم بيانات Molecular Cell لهذه المهمة"
-  - "ساعدني في تطبيق بيانات Molecular Cell على مشروعي الحالي"
 ---
 
 # Data & Code Availability (molcell-data)

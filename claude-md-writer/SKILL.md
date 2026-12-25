@@ -1,6 +1,5 @@
 ---
 name: claude-md-writer
-name_ar: "كاتب CLAUDE.md"
 description: >-
   Use to create or clean up the CLAUDE.md (or AGENTS.md) file that tells a
   coding agent how to work in a repo — commands, conventions, architecture, and
@@ -13,7 +12,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - claude
   - md
@@ -22,15 +20,11 @@ examples:
   - Use claude md writer for this task
   - Help me apply claude md writer to my current project
 name_zh: "CLAUDE.md 编写"
-description_ar: "تُستخدم لإنشاء أو تنظيف ملف CLAUDE.md (أو AGENTS.md) الذي يخبر وكيل البرمجة كيف يعمل في مستودع — الأوامر والاتفاقيات والمعمارية والمزالق. تُفعّل عند إعداد وكيل لقاعدة كود، أو عندما يكرر الوكيل خطأً خاصًا بالمستودع، أو عندما يطلب المستخدم تعليمات المشروع أو قواعد الوكيل أو ملف سياق."
 description_zh: >-
   创建或整理 CLAUDE.md / AGENTS.md 项目指令文件，向编码代理说明命令、约定、架构和常见坑，控制在百行以内以免浪费上下文。
 examples_zh:
   - "帮我给这个仓库写一份 CLAUDE.md，写清常用命令和架构"
   - "代理总是重复犯同一个错，帮我更新 AGENTS.md 把这条约定写进去"
-examples_ar:
-  - "استخدم كاتب CLAUDE.md لهذه المهمة"
-  - "ساعدني في تطبيق كاتب CLAUDE.md على مشروعي الحالي"
 ---
 
 # CLAUDE.md Writer

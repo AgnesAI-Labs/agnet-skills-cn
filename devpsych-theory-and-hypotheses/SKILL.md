@@ -1,6 +1,5 @@
 ---
 name: "devpsych-theory-and-hypotheses"
-name_ar: "نظرية وفرضيات علم النفس التنموي"
 description: >-
   Use when stating the developmental theory and age-graded hypotheses for a Developmental Psychology (APA) manuscript. The journal rewards hypotheses that are explicitly about change (age effects, within-person trajectories, mechanisms) and a clean confirmatory/exploratory split under JARS. Structures the argument; it does not run analyses.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - devpsych
   - theory
@@ -18,14 +16,10 @@ examples:
   - Use devpsych theory and hypotheses for this task
   - Help me apply devpsych theory and hypotheses to my current project
 name_zh: "《Developmental Psychology》理论与假设"
-description_ar: "استخدمها عند صياغة النظرية التنموية والفرضيات المتدرجة بالعمر لمخطوطة Developmental Psychology (APA). تكافئ المجلة الفرضيات الصريحة عن التغير (تأثيرات العمر، والمسارات داخل الشخص، والآليات) والفصل النظيف بين التأكيدي والاستكشافي وفق JARS. تهيكل الحجة ولا تنفّذ التحليلات."
 description_zh: "陈述《Developmental Psychology》稿件的发展理论与年龄分级假设：明确变化机制和预期变化形态，提出关于年龄效应、个体内轨迹或机制的定向假设，并在 JARS 框架下清晰区分验证性与探索性分析，适合撰写理论框架、假设和预分析计划。"
 examples_zh:
   - "帮我为发展心理学稿件写出关于变化机制和年龄分级的定向假设"
   - "审稿人说这篇稿子没理论，帮我补发展理论和验证性/探索性分析的区分"
-examples_ar:
-  - "استخدم نظرية وفرضيات علم النفس التنموي لهذه المهمة"
-  - "ساعدني في تطبيق نظرية وفرضيات علم النفس التنموي على مشروعي الحالي"
 ---
 
 # Developmental Theory & Hypotheses (devpsych-theory-and-hypotheses)

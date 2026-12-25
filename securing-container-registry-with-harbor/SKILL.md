@@ -1,6 +1,5 @@
 ---
 name: "securing-container-registry-with-harbor"
-name_ar: "تأمين سجل الحاويات باستخدام Harbor"
 description: >-
   Configures the security features of the Harbor open-source container registry - integrated Trivy scanning, Cosign and Notary content trust policies, project-level RBAC, immutable tag and retention rules, and OIDC authentication - to enforce provenance and block deployment of vulnerable images. Use when deploying or hardening Harbor, or when compliance requires that only signed and scanned images can be pulled. Keywords: Harbor, project policy, content trust, immutable tag, retention, robot account, OIDC, replication. Do not use for signing images with Cosign outside a registry - use implementing-image-provenance-verification-with-cosign.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - container
   - registry
@@ -18,14 +16,10 @@ examples:
   - Use securing container registry with harbor for this task
   - Help me apply securing container registry with harbor to my current project
 name_zh: "Harbor 容器仓库安全加固"
-description_ar: "يهيّئ ميزات الأمان في سجل الحاويات مفتوح المصدر Harbor - فحص Trivy المدمج، وسياسات الثقة في المحتوى Cosign وNotary، والتحكم بالوصول المستند إلى الأدوار RBAC على مستوى المشروع، وقواعد العلامات غير القابلة للتغيير والاحتفاظ، ومصادقة OIDC - لفرض المنشأ ومنع نشر الصور ذات الثغرات. يُستخدم عند نشر Harbor أو تقويته، أو عندما يتطلب الامتثال أن تُسحب فقط الصور الموقعة والمفحوصة. الكلمات المفتاحية: Harbor، سياسة المشروع، ثقة المحتوى، العلامة غير القابلة للتغيير، الاحتفاظ، حساب الروبوت، OIDC، التكرار. لا يُستخدم لتوقيع الصور باستخدام Cosign خارج السجل - استخدم implementing-image-provenance-verification-with-cosign."
 description_zh: "配置 Harbor 开源容器仓库的安全能力：集成 Trivy 扫描、Cosign/Notary 内容信任、项目级 RBAC、不可变标签与保留规则以及 OIDC 认证，确保只有已签名和已扫描的镜像才能被拉取。"
 examples_zh:
   - "帮我把 Harbor 配成只有通过 Trivy 扫描且签名有效的镜像才能拉取"
   - "给 Harbor 项目设置不可变标签规则和 OIDC 登录，限制机器人账号权限"
-examples_ar:
-  - "استخدم تأمين سجل الحاويات باستخدام Harbor لهذه المهمة"
-  - "ساعدني في تطبيق تأمين سجل الحاويات باستخدام Harbor على مشروعي الحالي"
 ---
 # Securing Container Registry with Harbor
 

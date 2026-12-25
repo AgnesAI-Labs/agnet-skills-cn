@@ -1,6 +1,5 @@
 ---
 name: "jpube-topic-selection"
-name_ar: "اختيار الموضوع في JPubE"
 description: >-
   Use when assessing whether a research question fits the Journal of Public Economics (JPubE) — the economic role of government (taxation, public expenditure, social insurance, redistribution, externalities, public goods, fiscal policy) — and whether the policy stakes clear the bar for an international readership. Scopes the question; it does not run the analysis.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jpube
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use jpube topic selection for this task
   - Help me apply jpube topic selection to my current project
 name_zh: "《Journal of Public Economics》选题定位"
-description_ar: "استخدم هذه المهارة عند تقييم مدى ملاءمة سؤال بحثي لمجلة الاقتصاد العام (JPubE) — الدور الاقتصادي للحكومة (الضرائب، النفقات العامة، التأمين الاجتماعي، إعادة التوزيع، الآثار الخارجية، المنافع العامة، السياسة المالية) — وما إذا كانت المخاطر المتعلقة بالسياسة العامة ترقى إلى مستوى جمهور القراء الدولي. تحدد نطاق السؤال؛ ولا تجري التحليل."
 description_zh: "评估研究问题是否落在 JPubE 关心的政府经济角色范围内：税收、公共支出、社会保险、再分配、外部性、公共品和财政政策，并判断政策意义是否足以吸引国际读者。负责选题范围判断，不负责分析。"
 examples_zh:
   - "我的题目是税务机关数据，能算公共经济学论文投 JPubE 吗"
   - "这个政府补贴政策的选题对国际读者有吸引力吗？适不适合 JPubE"
-examples_ar:
-  - "استخدم اختيار الموضوع في JPubE لهذه المهمة"
-  - "ساعدني في تطبيق اختيار الموضوع في JPubE على مشروعي الحالي"
 ---
 
 # Topic Selection (jpube-topic-selection)

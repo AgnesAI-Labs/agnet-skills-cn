@@ -1,23 +1,17 @@
 ---
 name: dotnet-best-practices
-name_ar: "أفضل ممارسات .NET"
 name_zh: ".NET 最佳实践"
-description_ar: "تأكد من أن كود .NET/C# يلبي أفضل ممارسات الحل/المشروع."
 description: "Ensure .NET/C# code meets best practices for the solution/project."
 description_zh: "确保 .NET/C# 代码符合解决方案与项目的最佳实践：XML 文档注释、代码结构、命名与实现规范。评审或编写 .NET 代码时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Check this service against .NET best practices"
   - "Improve the XML docs on these classes"
 examples_zh:
   - "按 .NET 最佳实践检查这个服务"
   - "优化这些类的 XML 注释"
-examples_ar:
-  - "تحقق من هذه الخدمة مقابل أفضل ممارسات .NET"
-  - "حسّن توثيق XML لهذه الفئات"
 author: GitHub
 version: 1.0.0
 tags:

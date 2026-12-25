@@ -1,23 +1,17 @@
 ---
 name: eas-observe
-name_ar: "مراقبة EAS"
 name_zh: "EAS Observe 监控"
-description_ar: "استخدمها لأي شيء يتعلق بـ EAS Observe — إضافة expo-observe إلى مشروع Expo (ObserveRoot/AppMetricsRoot وmarkInteractive وuseObserve وObserveInteractiveMarker وتكاملات Expo Router / React Navigation لمقاييس كل مسار وتكاملات expo-image وReanimated وأحداث Observe.logEvent والإبلاغ عن الأخطاء عبر ObserveErrorBoundary وObserve.reportError والأعطال الأصلية ورفع source map وiOS dSYM للترميز والتتبع الشبكي والتهيئة مثل sampleRate وerrorSampleRate وnetworkTraces)، أو الاستعلام عبر EAS CLI (eas observe:metrics-summary، observe:metrics، observe:routes، observe:events، observe:session، observe:versions، observe:errors، observe:traces، observe:trace، observe:event) أو أدوات Expo MCP observe_*، أو تفسير النتائج (الإقلاع البارد/الدافئ، وTTR، وTTI، وTTR التنقل، وتنزيل التحديث، ومعاملات frameRate/device/network لـ TTI في الإقلاعات البطيئة)، أو شحن تكامل Observe داخل حزمة طرف ثالث."
 description: "Use for anything related to EAS Observe - adding `expo-observe` to an Expo project (ObserveRoot/AppMetricsRoot, markInteractive, useObserve, ObserveInteractiveMarker, the Expo Router / React Navigation integrations for per-route metrics, the expo-image and Reanimated integrations, `Observe.logEvent` events, error reporting via ObserveErrorBoundary and `Observe.reportError`, native crashes, source map and iOS dSYM upload for symbolication, network traces, and config such as sampleRate, errorSampleRate and networkTraces), querying via the EAS CLI (`eas observe:metrics-summary`, `observe:metrics`, `observe:routes`, `observe:events`, `observe:session`, `observe:versions`, `observe:errors`, `observe:traces`, `observe:trace`, `observe:event`) or the Expo MCP `observe_*` tools, interpreting the results (cold/warm launch, TTR, TTI, navigation TTR, update download, and the TTI frameRate/device/network params for slow startups), or shipping an Observe integration inside a third-party package."
 description_zh: "接入和使用 EAS Observe：给 Expo 项目添加 expo-observe、路由级指标、事件上报、错误报告与符号化，并用 EAS CLI 查询指标摘要、路由、事件与会话。需要 App 性能与崩溃监控时使用。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 examples:
   - "Add expo-observe to this project"
   - "Query route-level metrics via EAS CLI"
 examples_zh:
   - "给这个项目接入 expo-observe"
   - "用 EAS CLI 查一下路由级指标"
-examples_ar:
-  - "أضف expo-observe إلى هذا المشروع"
-  - "استعلم عن مقاييس المسارات عبر EAS CLI"
 author: Expo
 version: 1.0.0
 tags:

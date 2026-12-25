@@ -1,6 +1,5 @@
 ---
 name: soda
-name_ar: "Soda Core"
 description: >-
   Soda Core is an open-source data quality engine that verifies data contracts,
   YAML files of checks (row count, freshness, missing, duplicate, invalid,
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - data-quality
   - data-contracts
@@ -25,15 +23,11 @@ examples:
   - Use soda for this task
   - Help me apply soda to my current project
 name_zh: "Soda Core 数据质量校验"
-description_ar: "Soda Core محرك جودة بيانات مفتوح المصدر يتحقق من عقود البيانات — ملفات YAML من الفحوصات (عدد الصفوف، والحداثة، والقيم المفقودة، والمكررة، وغير الصالحة، والمخطط، والصفوف الفاشلة) — مقابل جدول في المستودع. استخدمه عندما يطلب المستخدم اختبار جودة البيانات، أو كتابة فحوصات أو عقود Soda، أو التحقق من جدول قبل لوحات المعلومات أو استخدام ML، أو تشغيل \"soda contract verify\" في CI، أو فحص الحداثة أو التكرارات، أو الترحيل من SodaCL (soda scan) إلى Soda v4."
 description_zh: >-
   Soda Core 是开源数据质量引擎，通过 YAML 数据契约校验数仓表的行数、新鲜度、缺失、重复、格式和 schema 等问题，可在 CI 中执行 soda contract verify。
 examples_zh:
   - "帮我给刚加载完的 orders 表写一份 Soda 数据契约，检查行数和重复"
   - "在 CI 里跑 soda contract verify 校验表的新鲜度，失败就中断构建"
-examples_ar:
-  - "استخدم Soda Core لهذه المهمة"
-  - "ساعدني في تطبيق Soda Core على مشروعي الحالي"
 ---
 
 # Soda

@@ -1,6 +1,5 @@
 ---
 name: cirq
-name_ar: "Cirq"
 description: >-
   Google quantum computing framework. Use when targeting Google Quantum AI
   hardware, designing noise-aware circuits, or running quantum characterization
@@ -13,22 +12,17 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cirq
 examples:
   - Use cirq for this task
   - Help me apply cirq to my current project
 name_zh: "Cirq 量子计算"
-description_ar: "إطار الحوسبة الكمومية من Google. تُستخدم عند استهداف عتاد Google Quantum AI، أو تصميم دوائر واعية بالتشويش، أو تشغيل تجارب توصيف كمومي. الأفضل لعتاد Google ونمذجة التشويش وتصميم الدوائر منخفض المستوى. لعتاد IBM استخدم qiskit؛ ولتعلم الآلة الكمومي بالتفاضل التلقائي استخدم pennylane؛ ولمحاكاة الفيزياء استخدم qutip."
 description_zh: >-
   Google Quantum AI 的开源量子计算框架，用于构建、模拟和运行量子线路，支持噪声建模、参数化线路和 Google 量子处理器任务提交。
 examples_zh:
   - "用 Cirq 写一个带参数扫描的量子线路并模拟结果"
   - "帮我给这段电路加上噪声模型，评估在 Google 量子处理器上的表现"
-examples_ar:
-  - "استخدم Cirq لهذه المهمة"
-  - "ساعدني في تطبيق Cirq على مشروعي الحالي"
 ---
 
 # Cirq - Quantum Computing with Python

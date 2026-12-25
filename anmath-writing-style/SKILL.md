@@ -1,6 +1,5 @@
 ---
 name: "anmath-writing-style"
-name_ar: "أسلوب كتابة Annals of Mathematics"
 description: >-
   Use when polishing the prose and rigor of a pure-mathematics manuscript for Annals of Mathematics — eliminating gaps, removing "clearly"/"it is easy to see", precise quantifiers, and consistent mathematical English. Late-stage polish; run only after the proof and architecture are fixed.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - anmath
   - style
@@ -17,14 +15,10 @@ examples:
   - Use anmath writing style for this task
   - Help me apply anmath writing style to my current project
 name_zh: "《Annals of Mathematics》写作严谨性"
-description_ar: "يُستخدم عند صقل النثر والصرامة في مخطوطة رياضيات بحتة لمجلة Annals of Mathematics — إزالة الثغرات وحذف «clearly»/«it is easy to see» والمكممات الدقيقة والانجليزية الرياضية المتسقة. صقل متأخر؛ يُشغَّل فقط بعد تثبيت البرهان والهيكل."
 description_zh: "打磨 Annals of Mathematics 纯数学稿件的文字与严谨性：消除缺口、去掉「clearly」「it is easy to see」这类含糊说法、精确使用量词并统一数学英语风格，适合证明与架构定稿后的后期。"
 examples_zh:
   - "我的证明里写了不少『显然成立』，帮我逐条检查是否真的成立并改写"
   - "帮我检查这篇数学年刊稿件的量词和假设表述是否严谨、英语是否一致"
-examples_ar:
-  - "استخدم أسلوب كتابة Annals of Mathematics لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب كتابة Annals of Mathematics على مشروعي الحالي"
 ---
 
 # Writing Style and Rigor (anmath-writing-style)

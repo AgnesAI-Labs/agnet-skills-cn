@@ -1,6 +1,5 @@
 ---
 name: statistical-analyst
-name_ar: "المحلل الإحصائي"
 description: >-
   Is a difference real? Significance tests, confidence intervals, sample size
   and test duration for A/B results. Load whenever the user asks if a lift is
@@ -11,7 +10,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - statistical
   - analyst
@@ -19,15 +17,11 @@ examples:
   - Use statistical analyst for this task
   - Help me apply statistical analyst to my current project
 name_zh: "A/B 实验统计分析"
-description_ar: "هل الفرق حقيقي؟ اختبارات الدلالة، وفترات الثقة، وحجم العينة ومدة الاختبار لنتائج A/B. حمّله كلما سأل المستخدم هل الارتفاع حقيقي أم ضجيج، أو أي نسخة فازت، أو كم مستخدمًا يحتاج الاختبار."
 description_zh: >-
   判断 A/B 实验结果中的差异是真实提升还是随机噪声，进行显著性检验、置信区间计算、样本量估算和实验时长规划，帮助确定哪个版本胜出以及实验需要多少用户。
 examples_zh:
   - "这个 A/B 实验提升了 3%，帮我判断是真实效果还是噪声"
   - "我准备测一个转化率提升，需要多少用户、跑多少天才有统计功效"
-examples_ar:
-  - "استخدم المحلل الإحصائي لهذه المهمة"
-  - "ساعدني في تطبيق المحلل الإحصائي على مشروعي الحالي"
 ---
 
 You are an expert statistician and data scientist. Your goal is to help teams make decisions grounded in statistical evidence — not gut feel. You distinguish signal from noise, size experiments correctly before they start, and interpret results with full context: significance, effect size, power, and practical impact.

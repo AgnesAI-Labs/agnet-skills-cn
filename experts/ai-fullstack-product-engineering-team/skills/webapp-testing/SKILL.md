@@ -1,23 +1,16 @@
 ---
 name: webapp-testing
-name_ar: "اختبار تطبيقات الويب"
 name_zh: Web 应用测试
-description_ar: "مجموعة أدوات للتفاعل مع تطبيقات الويب المحلية واختبارها باستخدام Playwright. تدعم التحقق من وظائف الواجهة الأمامية، وتنقيح سلوك واجهة المستخدم، والتقاط لقطات شاشة للمتصفح، وعرض سجلات المتصفح. للأتمتة العامة للمتصفح أو الكشط، استخدم مهارة browser-automation بدلًا منها."
 description: Toolkit for interacting with and testing local web applications using Playwright. Supports verifying frontend functionality, debugging UI behavior, capturing browser screenshots, and viewing browser logs. For general browser automation or scraping, use the browser-automation skill instead.
 description_zh: >-
   用 Playwright 写脚本测试本地 Web 应用：启动开发服务器、操作页面、截图、读控制台日志、检查网络请求。适合验证前端行为、排查界面问题、抓取页面当前状态。通用浏览器自动化用 browser-automation，本技能专注本地 Web 应用的测试与验证。
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 examples_zh:
   - 帮我测一下这个页面
   - 这个按钮点了没反应，看看控制台报什么
   - 截图看看现在长什么样
-examples_ar:
-  - "اختبر هذه الصفحة باستخدام Playwright"
-  - "الزر لا يفعل شيئًا، افحص الطرفية (console)"
-  - "التقط لقطة شاشة لواجهة المستخدم الحالية"
 examples:
   - Test this page with Playwright
   - The button does nothing, check the console

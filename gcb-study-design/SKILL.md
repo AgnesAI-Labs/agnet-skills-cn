@@ -1,6 +1,5 @@
 ---
 name: "gcb-study-design"
-name_ar: "تصميم الدراسة لمجلة GCB"
 description: >-
   Use when designing the study behind a Global Change Biology (GCB) manuscript — manipulative experiments, observational/gradient studies, or process modelling of biological responses to global change. GCB reviewers probe scale, replication, realism, and causal inference. Guides design choices; it does not collect or simulate data.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - gcb
   - study
@@ -18,14 +16,10 @@ examples:
   - Use gcb study design for this task
   - Help me apply gcb study design to my current project
 name_zh: "《Global Change Biology》研究设计"
-description_ar: "يُستخدم عند تصميم الدراسة وراء مخطوطة Global Change Biology (GCB) — التجارب التلاعبية أو الدراسات الرصدية/التدرجية أو النمذجة العملية للاستجابات البيولوجية للتغير العالمي. يفحص محررو GCB المقياس والتكرار والواقعية والاستدلال السببي. يرشد إلى خيارات التصميم؛ ولا يجمع أو يحاكي البيانات."
 description_zh: "为 Global Change Biology 设计增温、高二氧化碳、干旱或氮添加实验、梯度观测研究或过程模型实验，应对审稿人对尺度、重复、真实性和因果推断的追问，并权衡驱动到响应主张的设计取舍。"
 examples_zh:
   - "我准备做增温实验投 GCB，重复和尺度怎么设计才够？"
   - "帮我检查这个 Global Change Biology 观测研究的因果推断和实验真实性"
-examples_ar:
-  - "استخدم تصميم الدراسة لمجلة GCB لهذه المهمة"
-  - "ساعدني في تطبيق تصميم الدراسة لمجلة GCB على مشروعي الحالي"
 ---
 
 # Study Design (gcb-study-design)

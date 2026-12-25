@@ -1,6 +1,5 @@
 ---
 name: "asq-literature-positioning"
-name_ar: "تموضع أدبيات ASQ"
 description: >-
   Use when situating an Administrative Science Quarterly (ASQ) manuscript within organization-theory conversations and sharpening the gap/tension it addresses. Positions the argument; it does not develop the core theory or write the methods.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - asq
   - literature
@@ -18,14 +16,10 @@ examples:
   - Use asq literature positioning for this task
   - Help me apply asq literature positioning to my current project
 name_zh: "《Administrative Science Quarterly》文献定位"
-description_ar: "يُستخدم عند وضع مخطوطة Administrative Science Quarterly (ASQ) ضمن حوارات نظرية التنظيم وشحذ الفجوة/التوتر الذي تعالجه. يضع الحجة؛ ولا يطوّر النظرية الأساسية أو يكتب المناهج."
 description_zh: "把 Administrative Science Quarterly 稿件放进组织理论的具体学术对话中，识别 2–4 条相关争论并说明其既有假设与本稿推进的缺口，避免文献部分沦为注释清单。"
 examples_zh:
   - "帮我重写 ASQ 引言，让文献部分真正进入组织理论的争论"
   - "审稿人说我没有参与相关对话，文献定位该怎么调整？"
-examples_ar:
-  - "استخدم تموضع أدبيات ASQ لهذه المهمة"
-  - "ساعدني في تطبيق تموضع أدبيات ASQ على مشروعي الحالي"
 ---
 
 # Literature Positioning (asq-literature-positioning)

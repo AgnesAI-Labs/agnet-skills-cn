@@ -1,6 +1,5 @@
 ---
 name: awesome-tools
-name_ar: "Awesome Tools"
 description: >-
   Submit a software tool to Awesome Tools using the JSON API or browser WebMCP
   tools, and complete the free backlink path or review the paid listing options.
@@ -10,7 +9,6 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - awesome
   - tools
@@ -18,15 +16,11 @@ examples:
   - Use awesome tools for this task
   - Help me apply awesome tools to my current project
 name_zh: "Awesome Tools 提交"
-description_ar: "يرسل أداة برمجية إلى Awesome Tools باستخدام JSON API أو أدوات WebMCP في المتصفح، ويكمل مسار الرابط الخلفي المجاني أو يراجع خيارات القوائم المدفوعة."
 description_zh: >-
   通过 JSON API 或浏览器 WebMCP 工具把软件提交到 Awesome Tools 目录，完成免费外链收录流程，或查看付费收录选项。
 examples_zh:
   - "帮我把我们的开源工具提交到 Awesome Tools 目录"
   - "帮我准备 Awesome Tools 的提交材料，并确认免费收录要挂的链接"
-examples_ar:
-  - "استخدم Awesome Tools لهذه المهمة"
-  - "ساعدني في تطبيق Awesome Tools على مشروعي الحالي"
 ---
 
 # Submit a tool to Awesome Tools

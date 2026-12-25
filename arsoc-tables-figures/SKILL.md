@@ -1,6 +1,5 @@
 ---
 name: "arsoc-tables-figures"
-name_ar: "جداول وأشكال ARSoc"
 description: >-
   Use when building exhibits for an Annual Review of Sociology (ARSoc) review — summary "who-found-what" tables, the conceptual/framework figure, and meta-evidence exhibits that synthesize across studies. Designs review exhibits; it does not produce original-estimate regression tables (an ARSoc review reports no new estimates of its own) or write prose (arsoc-writing-style).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - arsoc
   - tables
@@ -18,14 +16,10 @@ examples:
   - Use arsoc tables figures for this task
   - Help me apply arsoc tables figures to my current project
 name_zh: "《Annual Review of Sociology》图表制作"
-description_ar: "يُستخدم عند بناء معروضات مراجعة Annual Review of Sociology (ARSoc) — جداول ملخصة «من وجد ماذا»، والشكل المفاهيمي/الإطاري، ومعروضات الأدلة التلوية التي تولّف عبر الدراسات. يصمم معروضات المراجعة؛ ولا ينتج جداول انحدار بتقديرات أصلية (مراجعة ARSoc لا تقدم تقديرات جديدة خاصة بها) أو يكتب النثر (arsoc-writing-style)."
 description_zh: "为《Annual Review of Sociology》综述设计汇总表、概念与框架图和跨研究元证据图表：如按框架而非年代排序的 who-found-what 表，以及呈现主干的概念图；不制作作者自己的回归表。"
 examples_zh:
   - "帮我为社会学年度评论综述设计 who-found-what 汇总表，列该怎么定？"
   - "这个社会学综述的分析框架想画成一张概念图，怎么画最清楚？"
-examples_ar:
-  - "استخدم جداول وأشكال ARSoc لهذه المهمة"
-  - "ساعدني في تطبيق جداول وأشكال ARSoc على مشروعي الحالي"
 ---
 
 # Tables & Figures for a Review (arsoc-tables-figures)

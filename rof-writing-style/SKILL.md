@@ -1,6 +1,5 @@
 ---
 name: "rof-writing-style"
-name_ar: "أسلوب الكتابة لـ RoF"
 description: >-
   Use when revising a Review of Finance manuscript for a 150-word abstract, double-blind wording, Chicago-style references, first-order finance framing, two-round review discipline, and 60-page total manuscript constraint.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - rof
   - style
@@ -17,14 +15,10 @@ examples:
   - Use rof writing style for this task
   - Help me apply rof writing style to my current project
 name_zh: "《Review of Finance》写作风格"
-description_ar: "استخدمه عند مراجعة مخطوطة Review of Finance من أجل ملخص من 150 كلمة، وصياغة مزدوجة التعمية، ومراجع بأسلوب Chicago، وتأطير تمويلي من الدرجة الأولى، وانضباط مراجعة الجولتين، وقيود المخطوطة الكاملة البالغة 60 صفحة."
 description_zh: "按《Review of Finance》（RoF）的要求打磨稿件：150 词摘要、双盲措辞、Chicago 参考文献体例、一阶金融问题导向的表述，并在 60 页总上限和两轮审稿节奏内组织行文。"
 examples_zh:
   - "帮我按 RoF 要求把摘要压到 150 词并突出发现"
   - "RoF 稿子的引言和参考文献要按 Chicago 体例改，帮我回调"
-examples_ar:
-  - "استخدم أسلوب الكتابة لـ RoF لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب الكتابة لـ RoF على مشروعي الحالي"
 ---
 
 # Review of Finance Writing Style

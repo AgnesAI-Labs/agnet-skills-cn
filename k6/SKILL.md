@@ -1,6 +1,5 @@
 ---
 name: k6
-name_ar: "k6 لاختبار الأحمال"
 description: >-
   k6 is Grafana's open-source load testing tool: tests are scripts in JavaScript
   or TypeScript that simulate virtual users hitting APIs and websites and pass
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - load-testing
   - performance
@@ -25,15 +23,11 @@ examples:
   - Use k6 for this task
   - Help me apply k6 to my current project
 name_zh: "k6 负载测试"
-description_ar: "k6 أداة اختبار أحمال مفتوحة المصدر من Grafana: الاختبارات نصوص برمجية بـ JavaScript أو TypeScript تحاكي مستخدمين افتراضيين يهاجمون واجهات API والمواقع وتنجح أو تفشل وفق حدود (thresholds). استخدمه عندما يطلب المستخدم اختبار حمل أو اختبار إجهاد أو اختبار ارتفاع مفاجئ أو اختبار نقع أو اختبار أداء أو حدودًا أو مستخدمين افتراضيين (VUs) أو سيناريوهات معدل الوصول باستخدام k6، أو يريد k6 في CI. للاختبارات الوظيفية المدفوعة بالمتصفح، راجع selenium."
 description_zh: >-
   k6 是 Grafana 开源的负载测试工具，用 JavaScript 或 TypeScript 脚本模拟虚拟用户压测 API 和网站，并按阈值判定通过或失败。适合负载、压力、尖峰、浸泡测试以及接入 CI。
 examples_zh:
   - "用 k6 给我的订单 API 写压测脚本，验证能扛住每秒 200 请求持续 5 分钟"
   - "把 k6 冒烟测试接进 CI，阈值失败时让流水线直接报错"
-examples_ar:
-  - "استخدم k6 لاختبار الأحمال لهذه المهمة"
-  - "ساعدني في تطبيق k6 لاختبار الأحمال على مشروعي الحالي"
 ---
 
 # k6

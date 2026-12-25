@@ -1,6 +1,5 @@
 ---
 name: "ndss-writing-style"
-name_ar: "أسلوب كتابة NDSS"
 description: >-
   Use when drafting or revising an NDSS paper's prose — building the first page around a capability-bounded networked adversary, sizing claims to evidence, weaving the ethics signal into the narrative, and fitting the argument into NDSS's 13-page body ahead of a two-round read.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ndss
   - style
@@ -17,14 +15,10 @@ examples:
   - Use ndss writing style for this task
   - Help me apply ndss writing style to my current project
 name_zh: "NDSS 写作规范"
-description_ar: "استخدمه عند صياغة أو مراجعة نثر ورقة NDSS — بناء الصفحة الأولى حول خصم شبكي محدود القدرات، وقياس الادعاءات بالأدلة، ونسج إشارة الأخلاقيات في السرد، ووضع الحجة في متن NDSS ذي الـ13 صفحة قبل قراءة من جولتين."
 description_zh: "起草或修订 NDSS 论文的行文：把第一页围绕有明确能力边界的网络化对手展开、让声明与证据相称、把伦理信号织入叙事，并把论证收进 13 页正文以应对两轮评审。"
 examples_zh:
   - "NDSS 论文第一页要交代清楚谁在攻击、破了什么，帮我改写引言"
   - "按 NDSS 的写作规范控制声明强度，并把伦理考量自然写进正文"
-examples_ar:
-  - "استخدم أسلوب كتابة NDSS لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب كتابة NDSS على مشروعي الحالي"
 ---
 
 # NDSS Writing Style

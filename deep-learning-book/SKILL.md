@@ -1,6 +1,5 @@
 ---
 name: deep-learning-book
-name_ar: "كتاب التعلم العميق"
 description: >-
   Use when studying or applying Goodfellow, Bengio and Courville's Deep
   Learning, or asking if its advice still holds. Indexes all 20 chapters with a
@@ -12,7 +11,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - deep
   - learning
@@ -21,14 +19,10 @@ examples:
   - Use deep learning book for this task
   - Help me apply deep learning book to my current project
 name_zh: "《Deep Learning》教材研读指南"
-description_ar: "استخدمها عند دراسة كتاب Deep Learning لـ Goodfellow وBengio وCourville أو تطبيقه، أو عند السؤال عمّا إذا كانت توصياته لا تزال صالحة. تُفهرس الفصول العشرين كلها مع فروق الفترة 2016 إلى 2026، وتخطط مسارات القراءة باستخدام reading_path_planner.py، وتشخّص إخفاقات التدريب باستخدام training_diagnostics.py."
 description_zh: "围绕 Goodfellow 等人合著的《Deep Learning》教材，索引全部 20 章并标注 2016 至 2026 年的知识变化，支持阅读路径规划与训练失败诊断。"
 examples_zh:
   - "我想系统读《深度学习》第 5 章，帮我规划一条阅读路径。"
   - "模型训练损失不下降，帮我用教材里的思路诊断问题出在哪。"
-examples_ar:
-  - "استخدم كتاب التعلم العميق لهذه المهمة"
-  - "ساعدني في تطبيق كتاب التعلم العميق على مشروعي الحالي"
 ---
 
 # Deep Learning — Study Companion

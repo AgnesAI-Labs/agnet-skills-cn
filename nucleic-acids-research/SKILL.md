@@ -1,6 +1,5 @@
 ---
 name: "nucleic-acids-research"
-name_ar: "Nucleic Acids Research"
 description: >-
   Use when targeting Nucleic Acids Research (NAR) or deciding whether a nucleic-acid biology, database, or web-server manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - nucleic
   - acids
@@ -18,14 +16,10 @@ examples:
   - Use nucleic acids research for this task
   - Help me apply nucleic acids research to my current project
 name_zh: "《Nucleic Acids Research》期刊匹配"
-description_ar: "استخدمه عند استهداف Nucleic Acids Research (NAR) أو تقرير ما إذا كانت مخطوطة أحياء أحماض نووية أو قاعدة بيانات أو خادم ويب تناسب هذه المنصة. يشفّر ملاءمة المجلة، والتأطير، ومعيار المنهج والأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، وقواعد الرفض المكتبي."
 description_zh: "核酸生物学、生物信息学数据库或在线工具稿件投牛津大学出版社 Nucleic Acids Research 是否合适？该刊覆盖 DNA、RNA 及其与蛋白、小分子的互作，每年另出 1 月 Database Issue 与 7 月 Web Server Issue；技能帮助选轨、框定和评估初筛风险。"
 examples_zh:
   - "我的在线序列分析工具该投 Nucleic Acids Research 的 Web Server Issue 吗？"
   - "按 Nucleic Acids Research 的数据库专刊标准看看我的稿件匹不匹配"
-examples_ar:
-  - "استخدم Nucleic Acids Research لهذه المهمة"
-  - "ساعدني في تطبيق Nucleic Acids Research على مشروعي الحالي"
 ---
 
 # Nucleic Acids Research (nucleic-acids-research)

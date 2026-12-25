@@ -1,6 +1,5 @@
 ---
 name: "respol-methods"
-name_ar: "المناهج (Research Policy)"
 description: >-
   Use when research design, identification, or measurement is the bottleneck for a Research Policy (RP) manuscript — choosing and defending a method (patent/bibliometric, causal policy evaluation, survey, case study, or mixed) appropriate to an innovation-studies claim. Sets the design; it does not execute the estimation/coding (respol-data-analysis).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - respol
   - methods
@@ -17,14 +15,10 @@ examples:
   - Use respol methods for this task
   - Help me apply respol methods to my current project
 name_zh: "《Research Policy》研究设计"
-description_ar: "يُستخدم عندما يكون تصميم البحث أو التعريف أو القياس عنق الزجاجة لمخطوطة في Research Policy (RP) — اختيار منهج (براءات/ببليومتري، تقييم سياسات سببي، استبيان، دراسة حالة، أو مختلط) والدفاع عنه بما يناسب ادعاء دراسات الابتكار. يضع التصميم؛ لا ينفّذ التقدير/الترميز (respol-data-analysis)."
 description_zh: "当 Research Policy（RP）稿件的设计、识别或测量成为瓶颈时，帮助选择并辩护合适的方法：专利与文献计量、因果政策评估、问卷调查、案例研究或混合方法，并要求概念构念可被检验。只确定研究设计，不执行估计或编码。"
 examples_zh:
   - "这篇 Research Policy 政策评估只有前后对比，帮我设计一个可信的识别方法"
   - "专利数据到底能不能代表创新？帮我辩护测量构念并选合适的方法"
-examples_ar:
-  - "استخدم المناهج (Research Policy) لهذه المهمة"
-  - "ساعدني في تطبيق المناهج (Research Policy) على مشروعي الحالي"
 ---
 
 # Methods (respol-methods)

@@ -1,6 +1,5 @@
 ---
 name: "telnyx-ai-assistants-python"
-name_ar: "مساعدو الذكاء الاصطناعي الصوتيون — Python SDK"
 description: >-
   AI voice assistants with custom instructions, knowledge bases, and tool integrations.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - ai
@@ -19,14 +17,10 @@ examples:
   - Use telnyx ai assistants python for this task
   - Help me apply telnyx ai assistants python to my current project
 name_zh: "Telnyx AI 语音助手配置（Python）"
-description_ar: "مساعدو صوت بالذكاء الاصطناعي بتعليمات مخصصة وقواعد معرفة وتكاملات أدوات."
 description_zh: "使用 Telnyx Python SDK 创建和更新 AI 语音助手，可配置自定义指令、知识库与工具集成。"
 examples_zh:
   - "用 Python SDK 创建 Telnyx AI 语音助手并配置自定义指令"
   - "用 Python 列出账户下的所有 AI 助手"
-examples_ar:
-  - "استخدم مساعدو الذكاء الاصطناعي الصوتيون — Python SDK لهذه المهمة"
-  - "ساعدني في تطبيق مساعدو الذكاء الاصطناعي الصوتيون — Python SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

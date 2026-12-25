@@ -1,23 +1,17 @@
 ---
 name: gen-specs-as-issues
-name_ar: "توليد المواصفات كقضايا"
 name_zh: "缺口规格建单"
-description_ar: "يوجّهك سير العمل هذا خلال نهج منهجي لتحديد الميزات المفقودة وترتيب أولوياتها وإنشاء مواصفات مفصّلة للتنفيذ."
 description: This workflow guides you through a systematic approach to identify missing features, prioritize them, and create detailed specifications for implementation.
 description_zh: "系统化地识别缺失特性、排定优先级并撰写可实施的详细规格，再把规格转成 issue。需要盘点产品缺口并建立实施清单时使用。"
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 examples:
   - "Find missing features and spec them"
   - "Turn these gaps into prioritized issues"
 examples_zh:
   - "找一下缺的功能并写好规格"
   - "把这些缺口变成排好序的 issue"
-examples_ar:
-  - "اعثر على الميزات المفقودة واكتب مواصفاتها"
-  - "حوّل هذه الفجوات إلى قضايا مرتبة حسب الأولوية"
 author: GitHub
 version: 1.0.0
 tags:

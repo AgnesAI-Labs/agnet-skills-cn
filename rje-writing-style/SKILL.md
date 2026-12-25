@@ -1,6 +1,5 @@
 ---
 name: "rje-writing-style"
-name_ar: "أسلوب الكتابة لـ RJE"
 description: >-
   Use to make a manuscript conform to The RAND Journal of Economics (RJE) Style Guide — author-date citations with no page numbers, references with no issue numbers, numbered sections with unnumbered subsections, flush-right equation numbering, and the journal's distinctive house usage rules. Style and usage polish, not content drafting.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - rje
   - style
@@ -17,14 +15,10 @@ examples:
   - Use rje writing style for this task
   - Help me apply rje writing style to my current project
 name_zh: "《The RAND Journal of Economics》写作风格"
-description_ar: "استخدمه لجعل المخطوطة تلتزم بدليل أسلوب The RAND Journal of Economics (RJE) — استشهادات المؤلف-التاريخ بلا أرقام صفحات، ومراجع بلا أرقام أعداد، وأقسام مرقمة بأقسام فرعية غير مرقمة، وترقيم معادلات محاذى لليمين، وقواعد الاستخدام المميزة للدورية. تحسين الأسلوب والاستخدام، وليس صياغة المحتوى."
 description_zh: "让《The RAND Journal of Economics》（RJE）稿件符合该刊体例：作者-年份引用不写页码、参考文献不写期号、编号章节配不编号小节、公式编号右对齐，以及其特有的用词规范。"
 examples_zh:
   - "帮我按 RJE Style Guide 把稿件的引用和章节编号改好"
   - "RJE 有哪些特有的用词和公式格式规定，帮我逐项检查"
-examples_ar:
-  - "استخدم أسلوب الكتابة لـ RJE لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب الكتابة لـ RJE على مشروعي الحالي"
 ---
 
 # RJE House Style (rje-writing-style)

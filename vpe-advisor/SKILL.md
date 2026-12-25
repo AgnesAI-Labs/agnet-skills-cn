@@ -1,6 +1,5 @@
 ---
 name: vpe-advisor
-name_ar: "مستشار VP Engineering"
 description: >-
   Use when delivery is slowing, eng hiring is broken, team structure is unclear
   or you need to decide when to add an eng manager. Runs
@@ -12,7 +11,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - vpe
   - advisor
@@ -20,15 +18,11 @@ examples:
   - Use vpe advisor for this task
   - Help me apply vpe advisor to my current project
 name_zh: "研发 VP 运营顾问"
-description_ar: "يُستخدم عندما يتباطأ التسليم، أو تتعطل عمليات التوظيف الهندسي، أو يكون هيكل الفريق غير واضح، أو تحتاج إلى تحديد موعد إضافة مدير هندسي. يشغّل delivery_throughput_analyzer.py (DORA) وeng_hiring_funnel_calculator.py وeng_team_structure_designer.py."
 description_zh: >-
   面向创业公司研发副总裁和创始人的工程运营决策助手，用脚本分析 DORA 交付吞吐指标、工程招聘漏斗、团队结构以及生产纪律成熟度，给出诊断和行动建议。
 examples_zh:
   - "我们交付速度最近变慢了，帮我用 DORA 指标分析瓶颈出在哪里"
   - "团队 40 人还没有技术经理，用团队结构设计脚本评估现在该不该加管理层"
-examples_ar:
-  - "استخدم مستشار VP Engineering لهذه المهمة"
-  - "ساعدني في تطبيق مستشار VP Engineering على مشروعي الحالي"
 ---
 
 # VP of Engineering Advisor

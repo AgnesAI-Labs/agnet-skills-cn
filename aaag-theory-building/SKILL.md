@@ -1,6 +1,5 @@
 ---
 name: "aaag-theory-building"
-name_ar: "بناء النظرية AAAG"
 description: >-
   Use when building the conceptual contribution of an Annals of the American Association of Geographers manuscript — turning a finding into a geographic argument grounded in geographic theory (place, scale, space-time, environment-society, spatial process). Sharpens the argument; it does not run analyses.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - aaag
   - theory
@@ -17,14 +15,10 @@ examples:
   - Use aaag theory building for this task
   - Help me apply aaag theory building to my current project
 name_zh: "《Annals of the American Association of Geographers》理论构建"
-description_ar: "يُستخدم عند بناء المساهمة المفاهيمية لمخطوطة Annals of the American Association of Geographers — تحويل نتيجة إلى حجة جغرافية مؤسسة على نظرية جغرافية (المكان، المقياس، الزمكان، البيئة-المجتمع، العملية المكانية). يشحذ الحجة؛ ولا ينفّذ التحليلات."
 description_zh: "把《Annals of the American Association of Geographers》稿件的发现提炼为有地理学理论支撑的概念贡献，围绕尺度、地方/区域、时空过程、环境—社会关系或空间数据表征构建论点。适合应对“只是描述性”“缺乏理论”的审稿评价。"
 examples_zh:
   - "审稿人说我的论文只是描述性案例，帮我把发现提升成地理学理论贡献"
   - "我的研究该围绕尺度还是地方概念来构建理论论证？"
-examples_ar:
-  - "استخدم بناء النظرية AAAG لهذه المهمة"
-  - "ساعدني في تطبيق بناء النظرية AAAG على مشروعي الحالي"
 ---
 
 # Theory Building (aaag-theory-building)

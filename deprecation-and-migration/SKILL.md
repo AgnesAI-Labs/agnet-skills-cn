@@ -1,8 +1,6 @@
 ---
 name: deprecation-and-migration
-name_ar: "الإهمال والترحيل"
 name_zh: 弃用与迁移
-description_ar: "يدير الإهمال والترحيل. استخدمها عند إزالة الأنظمة أو واجهات API أو الميزات القديمة. استخدمها عند ترحيل المستخدمين من تنفيذ إلى آخر. استخدمها عند ترحيل مخطط قاعدة بيانات في الإنتاج، مثل إعادة تسمية عمود أو حذفه دون توقف (expand/contract). استخدمها عند تقرير ما إذا كان ينبغي الإبقاء على الكود الحالي أو إنهاء خدمته."
 description: >-
   Manages deprecation and migration. Use when removing old systems, APIs, or
   features. Use when migrating users from one implementation to another. Use
@@ -14,15 +12,10 @@ description_zh: >-
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples_zh:
   - 这个旧接口怎么下线
   - 帮我规划从旧实现迁移到新的
   - 生产库要改字段名，怎么不停机
-examples_ar:
-  - "أنهِ خدمة نقطة النهاية القديمة هذه"
-  - "رحّل المستخدمين من هذا التنفيذ"
-  - "أعد تسمية عمود دون توقف"
 examples:
   - Sunset this old endpoint
   - Migrate users off this implementation

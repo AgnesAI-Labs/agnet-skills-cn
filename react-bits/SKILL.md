@@ -1,6 +1,5 @@
 ---
 name: react-bits
-name_ar: "React Bits"
 description: >-
   Adds animated, interactive React components from the React Bits library
   (split-text effects, shader and aurora backgrounds, cursor effects, animated
@@ -15,7 +14,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - react-bits
   - react
@@ -26,15 +24,11 @@ examples:
   - Use react bits for this task
   - Help me apply react bits to my current project
 name_zh: "React Bits 动效组件"
-description_ar: "يضيف مكونات React تفاعلية ومتحركة من مكتبة React Bits (تأثيرات تقسيم النص، وخلفيات shader وaurora، وتأثيرات المؤشر، وبطاقات متحركة وتفاعلات دقيقة) إلى المشروع بنسخ شيفرتها المصدرية عبر shadcn CLI أو jsrepo. استخدمها عندما يريد المستخدم «إضافة خلفية متحركة»، أو «تحريك نص الواجهة الرئيسية»، أو «استخدام React Bits»، أو «إضافة تأثير مؤشر إلى موقع React الخاص بي»، أو اختيار نمط مكون (JS أو TS، CSS أو Tailwind) وتثبيت تبعياته."
 description_zh: >-
   通过 shadcn CLI 或 jsrepo 将 React Bits 的动画交互组件源码复制到项目中，包括文字动画、着色器背景、光标特效和动画卡片等 215 个以上免费组件。
 examples_zh:
   - "给首页 hero 区域加一个 React Bits 的 SplitText 文字动画"
   - "我想要一个极光着色器背景和光标跟随效果，帮我选组件并装上"
-examples_ar:
-  - "استخدم React Bits لهذه المهمة"
-  - "ساعدني في تطبيق React Bits على مشروعي الحالي"
 ---
 
 # React Bits — copy-in animated React components

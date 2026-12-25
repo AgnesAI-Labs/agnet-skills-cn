@@ -1,6 +1,5 @@
 ---
 name: rsync
-name_ar: "rsync"
 description: >-
   rsync copies and synchronizes files locally or over SSH, sending only the
   parts that changed. Use when someone asks to "copy files to a server", "sync
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - rsync
   - sync
@@ -24,15 +22,11 @@ examples:
   - Use rsync for this task
   - Help me apply rsync to my current project
 name_zh: "rsync 文件同步"
-description_ar: "ينسخ rsync الملفات ويزامنها محلياً أو عبر SSH، ويرسل الأجزاء التي تغيّرت فقط. يُستخدم عندما يطلب أحدهم «نسخ الملفات إلى خادم» أو «مزامنة مجلدين» أو «مرآة مجلد» أو «إنشاء نسخ احتياطية تزايدية بروابط صلبة» أو «نشر بناء إلى مضيف بعيد» أو «استئناف نقل كبير» أو «استبعاد node_modules عند النسخ»."
 description_zh: >-
   rsync 可在本地或通过 SSH 复制和同步文件，只传输变化的部分，支持镜像目录、排除规则、断点续传和硬链接增量备份，常用于部署与定时备份。
 examples_zh:
   - "把 dist 构建目录同步到服务器，但不要动 uploads 文件夹"
   - "写一个保留 14 天快照的每日 rsync 备份脚本"
-examples_ar:
-  - "استخدم rsync لهذه المهمة"
-  - "ساعدني في تطبيق rsync على مشروعي الحالي"
 ---
 
 # rsync

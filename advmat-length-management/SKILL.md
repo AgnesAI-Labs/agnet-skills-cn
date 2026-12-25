@@ -1,6 +1,5 @@
 ---
 name: "advmat-length-management"
-name_ar: "إدارة الطول Advanced Materials"
 description: >-
   Use when an Advanced Materials manuscript must be fit to its article-type format — Communication versus Research Article — where word count and display items are budgeted together against a typeset page limit. Manages the length budget; does not restructure the science or polish prose line by line.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - advmat
   - length
@@ -18,14 +16,10 @@ examples:
   - Use advmat length management for this task
   - Help me apply advmat length management to my current project
 name_zh: "《Advanced Materials》篇幅管理"
-description_ar: "يُستخدم عندما يجب ملاءمة مخطوطة Advanced Materials لصيغة نوع المقال — Communication مقابل Research Article — حيث تُحسب الكلمات والعناصر المعروضة معًا مقابل حد الصفحات المنسّقة. يدير ميزانية الطول؛ ولا يعيد هيكلة العلم أو ينقّح النثر سطرًا بسطر."
 description_zh: "按 Advanced Materials 的文章类型（Communication 与 Research Article）管理篇幅预算：字数与展示项（图、方案、表）共同计入排版页数上限，帮你在正文与图表之间做取舍。"
 examples_zh:
   - "我的稿子超了 Advanced Materials 的页数，该删文字还是删图？"
   - "这项工作是投 Communication 还是 Research Article，篇幅怎么安排？"
-examples_ar:
-  - "استخدم إدارة الطول Advanced Materials لهذه المهمة"
-  - "ساعدني في تطبيق إدارة الطول Advanced Materials على مشروعي الحالي"
 ---
 
 # Advanced Materials Length Management (advmat-length-management)

@@ -1,8 +1,6 @@
 ---
 name: interview-me
-name_ar: "مقابلة لفهم الحاجة"
 name_zh: 需求追问
-description_ar: "يستخرج ما يريده المستخدم فعلًا بدلًا مما يظنه أنه ينبغي أن يريده. يحقق ذلك عبر مقابلة بسؤال واحد في كل مرة حتى بلوغ ثقة تقارب 95% بشأن النية الكامنة. استخدمه عندما يكون الطلب غير محدد بما فيه الكفاية («ابنِ لي X» دون «لمن» أو «لماذا الآن»)، أو عندما يستدعيه المستخدم صراحة («قابلني»، «استجوبني»، «هل نحن متأكدون؟»، «اختبر تفكيري»)، أو حين تلاحظ أنك تملأ متطلبات غامضة بصمت قبل وجود أي خطة أو مواصفات أو كود."
 description: >-
   Extracts what the user actually wants instead of what they think they should
   want. Achieves this through one-question-at-a-time interview until ~95%
@@ -16,15 +14,10 @@ description_zh: >-
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 examples_zh:
   - 先问问我到底想要什么
   - 这个需求我还没想清楚，你问我
   - 帮我确认一下需求边界
-examples_ar:
-  - "قابلني حول هذه الميزة"
-  - "اسألني عما أحتاجه فعلًا"
-  - "المتطلب غامض، ساعدني في تحديده بدقة"
 examples:
   - Interview me about this feature
   - Ask me what I actually need

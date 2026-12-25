@@ -1,6 +1,5 @@
 ---
 name: "conducting-spearphishing-simulation-campaign"
-name_ar: "حملة محاكاة التصيد الموجّه"
 description: >-
   Run a targeted spearphishing simulation for initial access by developing OSINT-derived pretexts, building payloads (HTML smuggling, macro docs, ISO/LNK, OneNote, QR codes), standing up look-alike-domain email infrastructure with SPF/DKIM/DMARC via GoPhish, and tracking results. Use in authorized engagements to gain initial access via personalized phishing against specific individuals, distinct from broad campaigns.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - spearphishing
   - simulation
@@ -18,14 +16,10 @@ examples:
   - Use conducting spearphishing simulation campaign for this task
   - Help me apply conducting spearphishing simulation campaign to my current project
 name_zh: "鱼叉钓鱼模拟演练"
-description_ar: "شغّل محاكاة تصيد موجّه للوصول الأولي عبر تطوير pretexts مستمدة من OSINT، وبناء حمولات (HTML smuggling، مستندات ماكرو، ISO/LNK، OneNote، رموز QR)، وإقامة بنية بريد إلكتروني بنطاقات مشابهة مع SPF/DKIM/DMARC عبر GoPhish، وتتبع النتائج. استخدمه في الالتزامات المصرح بها للوصول الأولي عبر تصيد مخصص ضد أفراد محددين، بخلاف الحملات الواسعة."
 description_zh: "在授权红队行动中开展定向鱼叉钓鱼模拟：基于 OSINT 构思个性化话术，制作 HTML 走私、宏文档、ISO/LNK、OneNote、二维码等载荷，通过 GoPhish 搭建配好 SPF/DKIM/DMARC 的仿冒域名邮件设施并跟踪结果。"
 examples_zh:
   - "给这次红队演练设计一轮定向鱼叉钓鱼，用 GoPhish 搭仿冒域名并跟踪点击和提交"
   - "帮我用 OSINT 给目标员工定制钓鱼话术，并测试 HTML 走私和 LNK 载荷的送达率"
-examples_ar:
-  - "استخدم حملة محاكاة التصيد الموجّه لهذه المهمة"
-  - "ساعدني في تطبيق حملة محاكاة التصيد الموجّه على مشروعي الحالي"
 ---
 # Conducting Spearphishing Simulation Campaign
 

@@ -1,6 +1,5 @@
 ---
 name: "managing-intelligence-lifecycle"
-name_ar: "إدارة دورة حياة استخبارات التهديدات"
 description: >-
   'Manages the end-to-end cyber threat intelligence lifecycle from planning and direction through collection, processing, analysis, dissemination, and feedback to ensure intelligence products meet stakeholder requirements and continuously improve. Use when establishing or maturing a CTI program, defining intelligence requirements with business stakeholders, or building feedback loops between intelligence consumers and producers. Activates for requests involving CTI program maturity, intelligence requirements, PIRs, or intelligence lifecycle management. '
 author: "team-cybersecurity"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - intelligence
   - lifecycle
@@ -17,14 +15,10 @@ examples:
   - Use managing intelligence lifecycle for this task
   - Help me apply managing intelligence lifecycle to my current project
 name_zh: "威胁情报生命周期运营"
-description_ar: "يدير دورة حياة استخبارات التهديدات السيبرانية من طرف إلى طرف، من التخطيط والتوجيه مرورًا بالجمع والمعالجة والتحليل والنشر إلى التغذية الراجعة، لضمان تلبية منتجات الاستخبارات لمتطلبات أصحاب المصلحة والتحسن المستمر. استخدمه عند إنشاء برنامج CTI أو تطويره، أو تحديد متطلبات الاستخبارات مع أصحاب المصلحة في الأعمال، أو بناء حلقات تغذية راجعة بين مستهلكي الاستخبارات ومنتجيها. يُفعَّل للطلبات المتعلقة بنضج برنامج CTI أو متطلبات الاستخبارات أو PIRs أو إدارة دورة حياة الاستخبارات."
 description_zh: "端到端管理网络威胁情报生命周期，从规划与方向、收集、处理、分析、分发到反馈，用 FIRST CTI-SIG 成熟度模型评估项目，与业务相关方定义优先情报需求（PIR）并建立反馈闭环。"
 examples_zh:
   - "按 FIRST CTI-SIG 模型评估我们当前 CTI 项目的成熟度并规划改进"
   - "和 SOC、应急响应团队一起定义本季度的优先情报需求 PIR"
-examples_ar:
-  - "استخدم إدارة دورة حياة استخبارات التهديدات لهذه المهمة"
-  - "ساعدني في تطبيق إدارة دورة حياة استخبارات التهديدات على مشروعي الحالي"
 ---
 # Managing Intelligence Lifecycle
 

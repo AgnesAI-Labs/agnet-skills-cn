@@ -1,23 +1,17 @@
 ---
 name: dataverse-python-production-code
-name_ar: "كود إنتاجي لـ Dataverse بـ Python"
 name_zh: "Dataverse 生产代码"
-description_ar: "أنشئ كود Python جاهزًا للإنتاج باستخدام Dataverse SDK مع معالجة الأخطاء والتحسين وأفضل الممارسات."
 description: Generate production-ready Python code using Dataverse SDK with error handling, optimization, and best practices
 description_zh: "用 PowerPlatform-Dataverse-Client SDK 生成生产级 Python 代码：DataverseError 错误处理体系、单例客户端模式与最佳实践。写 Dataverse 生产集成时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Generate production code for this Dataverse query"
   - "Apply the singleton client pattern"
 examples_zh:
   - "给这个 Dataverse 查询生成生产级代码"
   - "按单例客户端模式来写"
-examples_ar:
-  - "أنشئ كودًا إنتاجيًا لهذا الاستعلام في Dataverse"
-  - "طبّق نمط عميل singleton"
 author: GitHub
 version: 1.0.0
 tags:

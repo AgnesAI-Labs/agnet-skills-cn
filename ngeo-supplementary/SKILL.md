@@ -1,6 +1,5 @@
 ---
 name: "ngeo-supplementary"
-name_ar: "المواد التكميلية في Nature Geoscience"
 description: >-
   Use when partitioning content between the Nature Geoscience main text and its Supplementary Information, ensuring the Article stands alone while extended data, model output, and derivations live in the SI. Organizes the SI; does not write the main text.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ngeo
   - supplementary
@@ -17,14 +15,10 @@ examples:
   - Use ngeo supplementary for this task
   - Help me apply ngeo supplementary to my current project
 name_zh: "《Nature Geoscience》补充材料"
-description_ar: "استخدمه عند تقسيم المحتوى بين متن Nature Geoscience وملحقه التكميلي، مع ضمان أن يقف المقال بذاته بينما تعيش البيانات الموسعة ومخرجات النموذج والاشتقاقات في SI. ينظّم SI؛ ولا يكتب المتن."
 description_zh: "在 Nature Geoscience 正文与补充信息之间划分内容：主文必须独立可读，核心推进、决定性证据和主要不确定性留在正文，扩展地图、完整模型集合、推导与附加代用指标归入补充信息。技能会检查补充材料是否被当成承重墙，以及哪些材料应放在线方法而非补充材料。"
 examples_zh:
   - "这些扩展模型输出和推导放 Nature Geoscience 补充信息还是在线方法？"
   - "审稿人说正文离开附录就读不懂，帮我按 Nature Geoscience 的独立可读规则重组"
-examples_ar:
-  - "استخدم المواد التكميلية في Nature Geoscience لهذه المهمة"
-  - "ساعدني في تطبيق المواد التكميلية في Nature Geoscience على مشروعي الحالي"
 ---
 
 # Nature Geoscience Supplementary Information (ngeo-supplementary)

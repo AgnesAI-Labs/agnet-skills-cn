@@ -1,6 +1,5 @@
 ---
 name: appium
-name_ar: "Appium"
 description: >-
   Appium is an open-source framework that automates native, hybrid and
   mobile-web apps on iOS and Android through the WebDriver protocol. Use when
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - mobile-testing
   - ios
@@ -25,15 +23,11 @@ examples:
   - Use appium for this task
   - Help me apply appium to my current project
 name_zh: "Appium 移动测试框架"
-description_ar: "Appium إطار مفتوح المصدر يؤتمت التطبيقات الأصلية والهجينة والويب المحمول على iOS وAndroid عبر بروتوكول WebDriver. يُستخدم عندما يريد المستخدم إعداد Appium 3 أو كتابة اختبارات واجهة محمولة بـ JavaScript (WebdriverIO) أو Python أو اختيار capabilities أو تنفيذ إيماءات أو إصلاح مشكلات «appium» و«XCUITest» و«UiAutomator2» و«mobile automation». لاختبار React Native فقط، انظر detox."
 description_zh: >-
   Appium 开源移动自动化框架的使用指南，介绍 Appium 3 的安装、能力配置、WebdriverIO 与 Python 测试编写、手势操作及 UiAutomator2 和 XCUITest 驱动问题排查。
 examples_zh:
   - "帮我配置 Appium 3 和 WebdriverIO，写一个 Android 登录界面的 UI 测试"
   - "Python 写的 Appium 测试在 iOS 上滑动列表失败，帮我排查一下"
-examples_ar:
-  - "استخدم Appium لهذه المهمة"
-  - "ساعدني في تطبيق Appium على مشروعي الحالي"
 ---
 
 # Appium

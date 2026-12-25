@@ -1,7 +1,5 @@
 ---
 name: baoyu-diagram
-description_ar: "إنشاء مخططات SVG احترافية بطابع داكن من أي نوع — مخططات معمارية، مخططات تدفق، مخططات تسلسل، مخططات هيكلية، خرائط ذهنية، خطوط زمنية، مخططات توضيحية/مفاهيمية، وغيرها. استخدم هذه المهارة كلما طلب المستخدم أي نوع من المخططات التقنية أو المفاهيمية أو تصوّر نظام أو تدفق عملية أو تدفق بيانات أو علاقة مكوّنات أو طوبولوجيا شبكة أو شجرة قرار أو مخطط تنظيمي أو آلة حالة أو أي تمثيل بصري للهيكل/المنطق/العملية. تُفعّل أيضًا عندما يقول المستخدم «画个图» أو «画一个架构图» أو «diagram» أو «flowchart» أو «sequence diagram» أو «draw me a ...» أو يرفع محتوى ويطلب تصويره. المخرجات دائمًا ملف .svg مستقل."
-name_ar: "مخططات baoyu"
 description: >-
   Create professional, dark-themed SVG diagrams of any type — architecture
   diagrams, flowcharts, sequence diagrams, structural diagrams, mind maps,
@@ -17,15 +15,10 @@ description_zh: 生成深色主题的 SVG 图表，覆盖架构图、流程图�
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 examples_zh:
   - 把这个系统画成架构图
   - 用 SVG 画一张深色主题的流程图
   - 把这段调用逻辑整理成时序图
-examples_ar:
-  - "ارسم هذا النظام كمخطط معماري"
-  - "أنشئ مخطط تدفق SVG بطابع داكن"
-  - "حوّل تدفق الاستدعاء هذا إلى مخطط تسلسل"
 examples:
   - Draw this system as an architecture diagram
   - Create a dark-theme SVG flowchart

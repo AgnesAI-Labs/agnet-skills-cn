@@ -1,6 +1,5 @@
 ---
 name: "mathfin-tables-figures"
-name_ar: "الجداول والأشكال في التمويل الرياضي"
 description: >-
   Use when preparing figures, numerical tables, theorem maps, appendix exhibits, and algorithm displays for a Mathematical Finance manuscript, ensuring every exhibit supports a rigorous result rather than acting as stand-alone empirical evidence.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - mathfin
   - tables
@@ -18,14 +16,10 @@ examples:
   - Use mathfin tables figures for this task
   - Help me apply mathfin tables figures to my current project
 name_zh: "《Mathematical Finance》图表制作"
-description_ar: "استخدمه عند إعداد الأشكال والجداول العددية وخرائط النظريات وملاحق العرض وخوارزميات مخطوطة Mathematical Finance، مع ضمان أن كل عنصر يدعم نتيجة صارمة بدلاً من أن يكون دليلاً تجريبيًا قائمًا بذاته."
 description_zh: "为数学金融稿件准备图、数值表、定理关系图、附录展示项和算法伪代码，确保每个展示都服务于严谨结果，读起来是定理支撑而不是独立的实证金融证据。"
 examples_zh:
   - "帮我给这篇数理金融论文画定理关系图和数值收敛表"
   - "审稿人说我的图看起来像实证金融，帮我改成对应定理的展示"
-examples_ar:
-  - "استخدم الجداول والأشكال في التمويل الرياضي لهذه المهمة"
-  - "ساعدني في تطبيق الجداول والأشكال في التمويل الرياضي على مشروعي الحالي"
 ---
 
 # Tables & Figures (mathfin-tables-figures)

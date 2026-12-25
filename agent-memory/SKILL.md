@@ -1,6 +1,5 @@
 ---
 name: agent-memory
-name_ar: "ذاكرة الوكلاء"
 description: >-
   Use when an agent keeps relearning the same correction, CLAUDE.md has grown
   unreadable, or you need to trace where a remembered rule came from. Promotes
@@ -12,7 +11,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - agent
   - memory
@@ -20,15 +18,11 @@ examples:
   - Use agent memory for this task
   - Help me apply agent memory to my current project
 name_zh: "智能体记忆治理"
-description_ar: "يُستخدم عندما يعيد وكيل تعلّم نفس التصحيح مرارًا، أو أصبح CLAUDE.md غير مقروء، أو تحتاج إلى تتبّع مصدر قاعدة محفوظة. يرقّي الحقائق عبر أربع طبقات فقط عند تكرارها عبر الجلسات والأيام، باستخدام memory_promote.py وخطوة تبنٍّ بشرية."
 description_zh: >-
   解决智能体反复忘记同一纠错、CLAUDE.md 越长越难读的问题，按跨会话和跨天重复出现的频率把事实逐级提升到四个层级，最后一步由人工确认，并可追溯每条记忆规则的来源。
 examples_zh:
   - "帮我梳理这个项目的 CLAUDE.md，把重复出现的规则按层级归档并精简"
   - "查一下这条记忆规则是什么时候、从哪次会话里来的"
-examples_ar:
-  - "استخدم ذاكرة الوكلاء لهذه المهمة"
-  - "ساعدني في تطبيق ذاكرة الوكلاء على مشروعي الحالي"
 ---
 
 # Agent Memory — promotion is earned, not asserted

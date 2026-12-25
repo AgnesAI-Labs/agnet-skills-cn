@@ -1,23 +1,17 @@
 ---
 name: add-model-provider
-name_ar: "إضافة مزوّد نموذج"
 name_zh: "添加模型供应商"
-description_ar: "يضيف مزوّد نموذج ويُثبت عمله مباشرةً بأوامر إعداد غير تفاعلية بسطر واحد، دون كشف بيانات الاعتماد."
 description: Add and live-prove a model provider with non-interactive config one-liners, without exposing credentials.
 description_zh: "用非交互式配置一行命令接入并现场验证新的模型供应商，凭据只通过 SecretRef 引用、不暴露明文。在给 OpenClaw 等配置添加新模型渠道时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 examples:
   - "Add a new model provider to the config"
   - "Wire up OpenAI as a provider"
 examples_zh:
   - "给配置添加一个新的模型供应商"
   - "把 OpenAI 接入为模型供应商"
-examples_ar:
-  - "أضف مزوّد نموذج جديد إلى الإعداد"
-  - "اربط OpenAI كمزوّد"
 author: OpenClaw
 version: 1.0.0
 tags:

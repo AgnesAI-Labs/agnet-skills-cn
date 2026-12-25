@@ -1,6 +1,5 @@
 ---
 name: "fcr-revision-and-rebuttal"
-name_ar: "تعديل ورد FCR"
 description: >-
   Use when writing the response to a Field Crops Research (FCR) revision decision (major or minor) and revising the manuscript. FCR reviewers commonly press on scope/generality, statistics and G×E, reproducibility detail, and a discussion that interprets rather than repeats. The response must address every point while protecting the contribution. Structures the response letter; it does not fabricate new results.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - fcr
   - revision
@@ -18,14 +16,10 @@ examples:
   - Use fcr revision and rebuttal for this task
   - Help me apply fcr revision and rebuttal to my current project
 name_zh: "《Field Crops Research》审稿回复"
-description_ar: "استخدم عند كتابة الرد على قرار تعديل Field Crops Research (FCR) (كبير أو طفيف) ومراجعة المخطوطة. عادةً يركز مراجعو FCR على النطاق/العمومية، والإحصاءات وG×E، وتفاصيل قابلية الاستنساخ، ومناقشة تفسر لا تكرر. يجب أن يعالج الرد كل نقطة مع حماية المساهمة. يهيكل خطاب الرد؛ ولا يلفّق نتائج جديدة."
 description_zh: "针对 Field Crops Research 的大修或小修决定，梳理逐点回复信的写法与修改策略，重点应对审稿人常问的范围与普适性、统计与 G×E、可复现细节及讨论深度问题，在回应每条意见的同时守住贡献。"
 examples_zh:
   - "FCR 给了大修，审稿人质疑我的结果只适用于单一环境，帮我写回复信框架"
   - "帮我把 Field Crops Research 的审稿意见逐条整理成 rebuttal 并规划修改"
-examples_ar:
-  - "استخدم تعديل ورد FCR لهذه المهمة"
-  - "ساعدني في تطبيق تعديل ورد FCR على مشروعي الحالي"
 ---
 
 # Revision & Rebuttal (fcr-revision-and-rebuttal)

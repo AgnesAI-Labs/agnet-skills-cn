@@ -1,6 +1,5 @@
 ---
 name: "acta-mathematica"
-name_ar: "Acta Mathematica"
 description: >-
   Use when targeting Acta Mathematica (Acta Math.) or deciding whether a pure-mathematics manuscript meets the bar of one of the most selective journals in the field. Encodes the journal's fit, framing, proof-and-rigor bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - acta
   - mathematica
@@ -17,14 +15,10 @@ examples:
   - Use acta mathematica for this task
   - Help me apply acta mathematica to my current project
 name_zh: "《Acta Mathematica》期刊匹配"
-description_ar: "يُستخدم عند استهداف Acta Mathematica (Acta Math.) أو تقرير ما إذا كانت مخطوطة رياضيات بحتة تلبّي عتبة إحدى أكثر المجلات انتقائية في المجال. يضبط ملاءمة المجلة، والتأطير، وعتبة البرهان والصرامة، والأسلوب الداخلي، وإعادة فحص التقديم الرسمي، ومحددات الرفض السريع."
 description_zh: "判断纯数学稿件能否达到 Acta Mathematica 的极高选择性门槛：该刊每年录用很少，要求解决重大问题、引入有持久影响的方法或开辟新方向，覆盖所有数学分支但统一要求定理的深度、正确性与重要性。"
 examples_zh:
   - "这篇偏微分方程论文够不够 Acta Mathematica 的级别？"
   - "Acta Mathematica 对「重要性」和原创方法的门槛怎么衡量？"
-examples_ar:
-  - "استخدم Acta Mathematica لهذه المهمة"
-  - "ساعدني في تطبيق Acta Mathematica على مشروعي الحالي"
 ---
 
 # Acta Mathematica (acta-mathematica)

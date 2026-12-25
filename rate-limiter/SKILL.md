@@ -1,6 +1,5 @@
 ---
 name: rate-limiter
-name_ar: "محدد معدل الطلبات"
 description: >-
   Designs and implements API rate limiting middleware and abuse protection. Use
   when you need to add request throttling, per-user quotas, IP-based blocking,
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - rate-limiting
   - api-security
@@ -25,15 +23,11 @@ examples:
   - Use rate limiter for this task
   - Help me apply rate limiter to my current project
 name_zh: "API 限流与防滥用"
-description_ar: "يصمم وينفذ وسيطًا لتحديد معدل الطلبات في API وحماية من سوء الاستخدام. استخدمه عند الحاجة إلى تحديد سرعة الطلبات، أو حصص لكل مستخدم، أو حظر حسب IP، أو خوارزميات النافذة المنزلقة أو دلو الرموز، أو عدادات موزعة مدعومة بـ Redis، أو معالجة استجابة 429. كلمات التفعيل: rate limit، throttle، API abuse، too many requests، request quota، DDoS protection، brute force prevention، credential stuffing defense."
 description_zh: >-
   设计和实现 API 限流中间件与防滥用保护，涵盖请求节流、按用户配额、IP 封禁、滑动窗口与令牌桶算法、Redis 分布式计数和 429 响应处理。
 examples_zh:
   - "给我们的登录接口加上基于 IP 的限流和暴力破解防护"
   - "用 Redis 实现令牌桶限流中间件，并返回标准的限流响应头"
-examples_ar:
-  - "استخدم محدد معدل الطلبات لهذه المهمة"
-  - "ساعدني في تطبيق محدد معدل الطلبات على مشروعي الحالي"
 ---
 
 # Rate Limiter

@@ -1,6 +1,5 @@
 ---
 name: push-to-registry
-name_ar: "الدفع إلى سجل HCP Packer"
 description: >-
   Push Packer build metadata to HCP Packer registry for tracking and managing
   image lifecycle. Use when integrating Packer builds with HCP Packer for
@@ -11,7 +10,6 @@ license: MPL-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - push
   - to
@@ -20,15 +18,11 @@ examples:
   - Use push to registry for this task
   - Help me apply push to registry to my current project
 name_zh: "HCP Packer 镜像元数据推送"
-description_ar: "ادفع البيانات الوصفية لبناء Packer إلى سجل HCP Packer لتتبع دورة حياة الصور وإدارتها. استخدمه عند دمج عمليات بناء Packer مع HCP Packer للتحكم في الإصدارات والحوكمة."
 description_zh: >-
   配置 Packer 模板将构建元数据推送到 HCP Packer registry，用于镜像版本跟踪和生命周期治理，包含服务主体认证、bucket 配置和 GitHub Actions 集成。
 examples_zh:
   - "在 Packer 模板里把构建元数据推到 HCP Packer registry，用 GitHub Actions 跑"
   - "帮我排查 Packer 构建推送 HCP Packer 时的认证失败问题"
-examples_ar:
-  - "استخدم الدفع إلى سجل HCP Packer لهذه المهمة"
-  - "ساعدني في تطبيق الدفع إلى سجل HCP Packer على مشروعي الحالي"
 ---
 
 # Push to HCP Packer Registry

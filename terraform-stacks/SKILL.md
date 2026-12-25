@@ -1,6 +1,5 @@
 ---
 name: terraform-stacks
-name_ar: "Terraform Stacks"
 description: >-
   Comprehensive guide for working with HashiCorp Terraform Stacks. Use when
   creating, modifying, or validating Terraform Stack configurations
@@ -14,7 +13,6 @@ license: MPL-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - terraform
   - stacks
@@ -22,15 +20,11 @@ examples:
   - Use terraform stacks for this task
   - Help me apply terraform stacks to my current project
 name_zh: "Terraform Stacks 配置"
-description_ar: "دليل شامل للعمل مع HashiCorp Terraform Stacks. استخدمه عند إنشاء تهيئات Terraform Stack (ملفات .tfcomponent.hcl و.tfdeploy.hcl) أو تعديلها أو التحقق منها، أو العمل مع مكوّنات ونشرات الحزمة من وحدات محلية أو سجل عام أو سجل خاص، أو إدارة بنية متعددة المناطق أو البيئات، أو استكشاف أخطاء صيغة وبنية Terraform Stacks."
 description_zh: >-
   HashiCorp Terraform Stacks 使用指南，涵盖 .tfcomponent.hcl 与 .tfdeploy.hcl 配置、组件和部署定义、多区域多环境编排以及语法排错。
 examples_zh:
   - "帮我用 Terraform Stacks 配置一套跨 dev、staging、prod 的部署"
   - "这个 tfcomponent.hcl 一直校验报错，帮我看看组件和变量写法"
-examples_ar:
-  - "استخدم Terraform Stacks لهذه المهمة"
-  - "ساعدني في تطبيق Terraform Stacks على مشروعي الحالي"
 ---
 
 # Terraform Stacks

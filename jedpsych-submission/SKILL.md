@@ -1,6 +1,5 @@
 ---
 name: "jedpsych-submission"
-name_ar: "التقديم — JEP"
 description: >-
   Use when running the final pre-submission preflight for the Journal of Educational Psychology via Editorial Manager — masked-review anonymization, the 12,000-word format and 250-word abstract, APA 7th-edition style, JARS reporting, and the Transparency and Openness subsection with data/materials/code identifiers. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jedpsych
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use jedpsych submission for this task
   - Help me apply jedpsych submission to my current project
 name_zh: "《Journal of Educational Psychology》投稿检查"
-description_ar: "استخدمها عند إجراء الفحص النهائي قبل التقديم إلى Journal of Educational Psychology عبر Editorial Manager — إخفاء الهوية للمراجعة المخفية، وتنسيق 12,000 كلمة وملخص من 250 كلمة، وأسلوب APA الإصدار السابع، وتقرير JARS، وقسم الشفافية والانفتاح مع معرّفات البيانات/المواد/الكود. فحوصات نهائية؛ ولا تصوغ المحتوى."
 description_zh: "通过 Editorial Manager 提交《Journal of Educational Psychology》前的最后一轮核查：匿名化是否彻底、约 1.2 万字和 250 词摘要的格式限制、APA 第 7 版样式、JARS 报告以及带数据标识符的透明与开放小节。"
 examples_zh:
   - "明天就要投教育心理学杂志，帮我做投稿前的匿名化和格式终检"
   - "帮我核对这篇稿件的字数、摘要和 JARS 报告是否符合教育心理学杂志要求"
-examples_ar:
-  - "استخدم التقديم — JEP لهذه المهمة"
-  - "ساعدني في تطبيق التقديم — JEP على مشروعي الحالي"
 ---
 
 # Submission Preflight (jedpsych-submission)

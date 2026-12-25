@@ -1,23 +1,17 @@
 ---
 name: create-llms
-name_ar: "إنشاء llms.txt"
 name_zh: "生成 llms.txt"
-description_ar: "أنشئ ملف llms.txt من الصفر بناءً على بنية المستودع وفق مواصفة llms.txt على https://llmstxt.org/"
 description: "Create an llms.txt file from scratch based on repository structure following the llms.txt specification at https://llmstxt.org/"
 description_zh: "按 llms.txt 规范根据仓库结构从零生成 llms.txt，为大语言模型提供仓库内容的高层指引。想让站点或仓库对 LLM 友好时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Create an llms.txt for this repository"
   - "Follow the llms.txt spec from scratch"
 examples_zh:
   - "给这个仓库生成一份 llms.txt"
   - "严格按规范从零写 llms.txt"
-examples_ar:
-  - "أنشئ llms.txt لهذا المستودع"
-  - "اتبع مواصفة llms.txt من الصفر"
 author: GitHub
 version: 1.0.0
 tags:

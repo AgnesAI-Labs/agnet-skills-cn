@@ -1,6 +1,5 @@
 ---
 name: "jfi-data-analysis"
-name_ar: "تحليل البيانات — JFI"
 description: >-
   Use when planning or stress-testing the analysis behind a Journal of Financial Intermediation (JFI) paper — bank/loan-level panel work, demand-absorbing specifications, and the robustness battery for empirics, or numerical examples and calibrated illustrations for theory. It guides the analysis plan; it does not replace running the code.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jfi
   - data
@@ -18,14 +16,10 @@ examples:
   - Use jfi data analysis for this task
   - Help me apply jfi data analysis to my current project
 name_zh: "《Journal of Financial Intermediation》数据分析"
-description_ar: "استخدمها عند تخطيط أو اختبار التحليل وراء ورقة Journal of Financial Intermediation (JFI) — عمل لوحات البنوك/القروض، والمواصفات المستوعبة للطلب، وحزمة المتانة للتجريبيات، أو الأمثلة العددية والتوضيحات المعايرة للنظرية. توجّه خطة التحليل؛ ولا تستبدل تشغيل الكود."
 description_zh: "规划或压力测试《Journal of Financial Intermediation》（JFI）论文的分析：银行、贷款层面面板数据的样本构建、吸收需求的设定和稳健性检验，或者用于说明理论机制的数值算例与校准。"
 examples_zh:
   - "用 Call Reports 和 DealScan 做银行面板，帮我检查样本构建和稳健性够不够 JFI 的标准"
   - "我的理论模型需要数值算例，怎么设计校准来展示机制？"
-examples_ar:
-  - "استخدم تحليل البيانات — JFI لهذه المهمة"
-  - "ساعدني في تطبيق تحليل البيانات — JFI على مشروعي الحالي"
 ---
 
 # Data Analysis (jfi-data-analysis)

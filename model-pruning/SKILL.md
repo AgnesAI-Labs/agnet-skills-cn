@@ -1,6 +1,5 @@
 ---
 name: model-pruning
-name_ar: "تقليم النماذج"
 description: >-
   Reduce LLM size and accelerate inference using pruning techniques like Wanda
   and SparseGPT. Use when compressing models without retraining, achieving 50%
@@ -13,7 +12,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - emerging techniques
   - model pruning
@@ -25,15 +23,11 @@ examples:
   - Use model pruning for this task
   - Help me apply model pruning to my current project
 name_zh: "大模型剪枝压缩"
-description_ar: "قلّل حجم LLM وسرّع الاستدلال بتقنيات التقليم مثل Wanda وSparseGPT. استخدمه عند ضغط النماذج دون إعادة تدريب، أو تحقيق تباعد 50% بأقل خسارة دقة، أو تمكين استدلال أسرع على مسرّعات العتاد. يغطي التقليم غير المهيكل والمهيكل وتباعد N:M وتقليم المقدار والطرق لمرة واحدة."
 description_zh: >-
   使用 Wanda、SparseGPT 等剪枝技术压缩大语言模型并加速推理，无需重新训练即可实现高稀疏度，涵盖非结构化与结构化剪枝、N:M 稀疏、幅度剪枝和一次性剪枝方法。
 examples_zh:
   - "用 Wanda 对这个 7B 模型做 50% 稀疏剪枝，不重新训练"
   - "帮我评估 N:M 结构化剪枝能不能让这个模型在推理加速卡上更快"
-examples_ar:
-  - "استخدم تقليم النماذج لهذه المهمة"
-  - "ساعدني في تطبيق تقليم النماذج على مشروعي الحالي"
 ---
 
 # Model Pruning: Compressing LLMs

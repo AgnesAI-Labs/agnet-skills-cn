@@ -1,23 +1,17 @@
 ---
 name: batch-script-progress
-name_ar: "تقدم سكربتات الدفعات"
 name_zh: "批处理进度输出"
-description_ar: "تصميم مخرجات التشغيل والتحقق منها عند إنشاء أو تعديل سكربتات Python أو PowerShell أو Node.js التي تعالج ملفات أو سجلات أو طلبات API متعددة. تُستخدم لسكربتات الدفعات والعمليات الجماعية وحلقات التشغيل الطويل الصامتة وإبلاغ التقدم وإخفاقات العناصر الفردية والعدادات النهائية وفصل stdout واتساق حالة الخروج. ليست لأشرطة تقدم الواجهة أو مراقبة البنية التحتية أو تحديثات التقدم في محادثة AI."
 description: Design and verify runtime output when creating or modifying Python, PowerShell, or Node.js scripts that process multiple files, records, or API requests. Use for batch scripts, bulk operations, silent long-running loops, progress reporting, per-item failures, final counts, stdout separation, or exit-status consistency. Not for UI progress bars, monitoring infrastructure, or progress updates in the AI conversation.
 description_zh: "为处理多文件/记录/请求的 Python、PowerShell、Node.js 批处理脚本设计并验证运行时输出：启动、周期进度、单项失败、结束汇总，与结果流和退出状态保持一致。写批量脚本时使用；UI 进度条不适用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 examples:
   - "Add progress reporting to this batch script"
   - "Make per-item failures visible in the log"
 examples_zh:
   - "给这个批处理脚本加进度输出"
   - "让单条失败在日志里可见"
-examples_ar:
-  - "أضف إبلاغًا عن التقدم إلى سكربت الدفعات هذا"
-  - "اجعل إخفاقات العناصر الفردية ظاهرة في السجل"
 author: GitHub
 version: 1.0.0
 tags:

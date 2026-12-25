@@ -1,6 +1,5 @@
 ---
 name: "pods-artifact-evaluation"
-name_ar: "تقييم مصنوعات PODS"
 description: >-
   Use for the PODS analogue of artifact evaluation — there is no systems artifact track at this theory symposium, so this skill covers formal-claims verification instead: a complete at-submission proof appendix, a claim-to-proof mapping reviewers can check, the full-version-on-arXiv norm, and, only when a paper claims practicality, an honest optional code artifact.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - pods
   - artifact
@@ -18,14 +16,10 @@ examples:
   - Use pods artifact evaluation for this task
   - Help me apply pods artifact evaluation to my current project
 name_zh: "PODS 产物评估"
-description_ar: "يُستخدم للنظير الخاص بـ PODS لتقييم المصنوعات — لا يوجد مسار لمصنوعات الأنظمة في هذا الملتقى النظري، لذا تغطي هذه المهارة التحقق من الادعاءات الشكلية بدلاً من ذلك: ملحق برهان كامل عند التقديم، وربط الادعاءات بالبراهين يمكن للمراجعين فحصه، وقاعدة النسخة الكاملة على arXiv، ومصنوع برمجي اختياري وصادق فقط عندما تدعي ورقة ما التطبيق العملي."
 description_zh: "处理 ACM PODS 的理论版产物要求：该研讨会没有系统式产物赛道，替代物是随投稿提交的完整证明附录、可核查的结论到证明对照表和 arXiv 完整版；只有当论文声称实用性时才需要诚实可选的代码产物。"
 examples_zh:
   - "PODS 没有 artifact track，我该交什么来替代产物？"
   - "帮我把 PODS 论文里每个定理对应到附录证明，并准备 arXiv 完整版"
-examples_ar:
-  - "استخدم تقييم مصنوعات PODS لهذه المهمة"
-  - "ساعدني في تطبيق تقييم مصنوعات PODS على مشروعي الحالي"
 ---
 
 # PODS Artifact Evaluation

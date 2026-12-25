@@ -1,6 +1,5 @@
 ---
 name: "joule"
-name_ar: "دليل التقديم إلى Joule"
 description: >-
   Use when targeting Joule (Cell Press) or deciding whether a sustainable-energy manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,21 +8,16 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - joule
 examples:
   - Use joule for this task
   - Help me apply joule to my current project
 name_zh: "《Joule》期刊匹配"
-description_ar: "استخدم هذه المهارة عند استهداف Joule (Cell Press) أو تقرير مدى ملاءمة مخطوطة في الطاقة المستدامة لهذه المنصة. ترمّز ملاءمة المجلة والتأطير ومعيار المنهج والأدلة والأسلوب الداخلي وإعادة الفحص الرسمي للتقديم واستدلالات الرفض المكتبي."
 description_zh: "瞄准 Joule（Cell Press）投稿时，评估可持续能源稿件与期刊的契合度、框架和证据门槛：要求结果对照真实世界指标、完整器件配置以及技术经济和生命周期分析，对缺乏机理洞见的增量器件记录或缺少稳定性、可扩展性与成本核算的「实用」声明会直接拒稿。"
 examples_zh:
   - "我的钙钛矿电池效率破纪录但没做稳定性测试，帮我评估适不适合投 Joule"
   - "帮我把这篇可持续能源论文按 Joule 要求补齐技术经济分析和真实世界指标再定位"
-examples_ar:
-  - "استخدم دليل التقديم إلى Joule لهذه المهمة"
-  - "ساعدني في تطبيق دليل التقديم إلى Joule على مشروعي الحالي"
 ---
 
 # Joule (joule)

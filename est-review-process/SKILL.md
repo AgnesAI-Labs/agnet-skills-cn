@@ -1,6 +1,5 @@
 ---
 name: "est-review-process"
-name_ar: "عملية مراجعة ES&T"
 description: >-
   Use to understand how Environmental Science & Technology (ES&T) evaluates a manuscript — editor desk-screening that declines a significant fraction without external review, expert review by typically three reviewers, and editor-led decisions. It sets expectations and shapes the paper to survive review; it does not contact editors.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - est
   - review
@@ -18,14 +16,10 @@ examples:
   - Use est review process for this task
   - Help me apply est review process to my current project
 name_zh: "《Environmental Science & Technology》审稿流程"
-description_ar: "استخدمه لفهم كيفية تقييم Environmental Science & Technology (ES&T) للمخطوطة — الفحص المكتبي للمحرر الذي يرفض نسبة كبيرة دون مراجعة خارجية، والمراجعة الخبيرة عادةً من ثلاثة مراجعين، والقرارات بقيادة المحرر. يضبط التوقعات ويشكّل الورقة لتصمد أمام المراجعة؛ ولا يتواصل مع المحررين."
 description_zh: "解释 ES&T 的编辑初筛与同行评审机制：相当比例的稿件会在送外审前被编辑拒稿，外审通常由三位专家参与并由编辑主导决定，帮助作者预判风险并调整稿件定位。"
 examples_zh:
   - "ES&T 编辑直接拒稿一般是什么原因？我该怎么自查？"
   - "收到 ES&T 的审稿意见，三位审稿人各说各的，编辑会怎么裁决？"
-examples_ar:
-  - "استخدم عملية مراجعة ES&T لهذه المهمة"
-  - "ساعدني في تطبيق عملية مراجعة ES&T على مشروعي الحالي"
 ---
 
 # Review Process (est-review-process)

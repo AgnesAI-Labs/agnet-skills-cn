@@ -1,23 +1,17 @@
 ---
 name: ios-e2e
-name_ar: "اختبار iOS الشامل"
 name_zh: "iOS 端到端验证"
-description_ar: "تطبيق iOS على المحاكي — البناء والتشغيل والاقتران ببوابة معزولة وقيادة الواجهة ولقطات الشاشة والسجلات والأعطال والاختبارات المركزة والإثبات من البداية إلى النهاية."
 description: iOS app on the simulator - build, run, pair with an isolated Gateway, drive the UI, screenshots, logs and crashes, focused tests, and end-to-end proof.
 description_zh: "在模拟器上对 iOS 应用做端到端验证：构建运行、接入隔离的 Gateway、驱动 UI、截图、日志与崩溃、聚焦测试与完整证据链。要给 iOS 应用做完整验证时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 examples:
   - "Run the app and prove the flow end to end"
   - "Capture logs and crash on the simulator"
 examples_zh:
   - "跑起来应用并做端到端验证"
   - "在模拟器上抓日志和崩溃记录"
-examples_ar:
-  - "شغّل التطبيق وأثبت المسار من البداية إلى النهاية"
-  - "التقط السجلات والأعطال على المحاكي"
 author: OpenClaw
 version: 1.0.0
 tags:

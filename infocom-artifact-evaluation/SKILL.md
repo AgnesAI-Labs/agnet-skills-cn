@@ -1,6 +1,5 @@
 ---
 name: "infocom-artifact-evaluation"
-name_ar: "تقييم منتجات IEEE INFOCOM"
 description: >-
   Use when packaging IEEE INFOCOM code, simulators, and datasets for credibility and optional IEEE reproducibility badges, given that INFOCOM runs no standing artifact-evaluation track, covering DOI-issuing archives, evaluator-proof documentation, what the absence of a formal track changes, and how a released package strengthens a no-rebuttal submission.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - infocom
   - artifact
@@ -18,14 +16,10 @@ examples:
   - Use infocom artifact evaluation for this task
   - Help me apply infocom artifact evaluation to my current project
 name_zh: "INFOCOM 产物评估"
-description_ar: "يُستخدم عند تجميع شيفرة IEEE INFOCOM والمحاكيات ومجموعات البيانات لزيادة المصداقية وشارات IEEE الاختيارية القابلة للتكرار، بالنظر إلى أن INFOCOM لا يدير مسارًا دائمًا لتقييم المنتجات، ويغطي الأرشيفات المصدِرة لـ DOI، ووثائق مقاومة للمقيّم، وما يغيّره غياب مسار رسمي، وكيف تعزز الحزمة المنشورة تقديمًا بلا رد."
 description_zh: "为 IEEE INFOCOM 的代码、模拟器和数据集打包：由于会议没有常设 artifact evaluation 轨道，重点用 DOI 归档、可复核文档和可重建配置赢得无审稿回复的审稿人信任，并说明可选 IEEE 复现徽章。"
 examples_zh:
   - "INFOCOM 没有 artifact track，我的模拟器代码和数据集该怎么打包才更有说服力？"
   - "想给 INFOCOM 投稿附上可复现产物，DOI 归档和文档要做到什么程度？"
-examples_ar:
-  - "استخدم تقييم منتجات IEEE INFOCOM لهذه المهمة"
-  - "ساعدني في تطبيق تقييم منتجات IEEE INFOCOM على مشروعي الحالي"
 ---
 
 # INFOCOM Artifact Evaluation

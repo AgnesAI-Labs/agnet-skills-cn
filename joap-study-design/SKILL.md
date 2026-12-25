@@ -1,6 +1,5 @@
 ---
 name: "joap-study-design"
-name_ar: "تصميم الدراسة — JAP"
 description: >-
   Use when designing studies and measurement for a Journal of Applied Psychology (JAP) manuscript so they meet the journal's high bar on construct validity, causal inference, common-method variance, nested/multilevel data, and sample-size justification. Strengthens the design and measurement plan; it does not write code.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - joap
   - study
@@ -18,14 +16,10 @@ examples:
   - Use joap study design for this task
   - Help me apply joap study design to my current project
 name_zh: "《Journal of Applied Psychology》研究设计"
-description_ar: "استخدمها عند تصميم الدراسات والقياس لمخطوطة Journal of Applied Psychology (JAP) بحيث تلبي عتبة المجلة العالية في صدق البناء، والاستدلال السببي، وتباين الطريقة الشائعة، والبيانات المتداخلة/متعددة المستويات، وتبرير حجم العينة. تقوّي التصميم وخطة القياس؛ ولا تكتب الكود."
 description_zh: "规划《Journal of Applied Psychology》（JAP）稿件的研究与测量方案，达到该刊对构念效度、因果推断、共同方法变异、嵌套/多层数据和样本量论证的高标准，在数据收集之前把设计做扎实。"
 examples_zh:
   - "审稿人质疑我的单一来源横断面数据有共同方法偏差，帮我设计多时点多来源方案"
   - "准备做一项 JAP 的多研究论文，帮我论证样本量和测量工具的构念效度"
-examples_ar:
-  - "استخدم تصميم الدراسة — JAP لهذه المهمة"
-  - "ساعدني في تطبيق تصميم الدراسة — JAP على مشروعي الحالي"
 ---
 
 # Study Design & Measurement (joap-study-design)

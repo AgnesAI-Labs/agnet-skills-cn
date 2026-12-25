@@ -1,6 +1,5 @@
 ---
 name: "asplos-writing-style"
-name_ar: "أسلوب كتابة ASPLOS"
 description: >-
   Use when drafting or revising ASPLOS prose — engineering the first two pages that rapid review actually reads, stating the cross-layer insight as one quotable sentence, structuring per-layer mechanism sections, writing bounded claims, and fitting everything into 11 self-contained pages that include figures and footnotes.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - asplos
   - style
@@ -17,14 +15,10 @@ examples:
   - Use asplos writing style for this task
   - Help me apply asplos writing style to my current project
 name_zh: "ASPLOS 写作规范"
-description_ar: "يُستخدم عند صياغة أو مراجعة نثر ASPLOS — هندسة الصفحتين الأولىين التي تقرأهما المراجعة السريعة فعلًا، وبيان الرؤية عبر الطبقات في جملة واحدة قابلة للاقتباس، وبنية أقسام الآلية لكل طبقة، وكتابة ادعاءات محدودة، وتضمين كل شيء في 11 صفحة مكتفية بذاتها تشمل الأشكال والحواشي."
 description_zh: "面向 ASPLOS 投稿的论文写作指导，针对快速评审只读前两页、11 页篇幅含图表脚注的规则，打磨跨层核心洞见、分层机制章节与克制论断，帮助稿件在篇幅预算内自洽呈现。"
 examples_zh:
   - "帮我改写 ASPLOS 投稿的前两页，让快速评审一眼看到跨层洞见"
   - "我的 ASPLOS 初稿超页了，怎么取舍图表和脚注把内容压进 11 页？"
-examples_ar:
-  - "استخدم أسلوب كتابة ASPLOS لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب كتابة ASPLOS على مشروعي الحالي"
 ---
 
 # ASPLOS Writing Style

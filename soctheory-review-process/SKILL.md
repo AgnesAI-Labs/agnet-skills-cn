@@ -1,6 +1,5 @@
 ---
 name: "soctheory-review-process"
-name_ar: "عملية المراجعة في Sociological Theory"
 description: >-
   Use when you need to understand Sociological Theory (ST)'s double-anonymous peer review and interpret a decision letter focused on conceptual novelty and logical soundness. Explains the process and decision types; it does NOT draft the response document (that is soctheory-rebuttal).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - soctheory
   - review
@@ -18,14 +16,10 @@ examples:
   - Use soctheory review process for this task
   - Help me apply soctheory review process to my current project
 name_zh: "《Sociological Theory》审稿流程"
-description_ar: "استخدمه عندما تحتاج إلى فهم المراجعة المزدوجة الإخفاء في Sociological Theory (ST) وتفسير خطاب قرار يركز على الجِدّة المفهومية والسلامة المنطقية. يشرح العملية وأنواع القرارات؛ ولا يصوغ وثيقة الرد (تلك مهمة soctheory-rebuttal)."
 description_zh: "解读《Sociological Theory》的双匿名审稿流程和决定信：说明该刊如何以概念新颖性和逻辑严密性评判，各类决定意味着什么、如何判断是否值得做修改再投，并据此对审稿意见分诊。"
 examples_zh:
   - "怎么看懂 ST 的决定信，编辑给的是大修还是拒稿"
   - "帮我按 ST 审稿流程判断这篇稿子的意见哪些必须回应"
-examples_ar:
-  - "استخدم عملية المراجعة في Sociological Theory لهذه المهمة"
-  - "ساعدني في تطبيق عملية المراجعة في Sociological Theory على مشروعي الحالي"
 ---
 
 # Understanding ST's Peer Review (soctheory-review-process)

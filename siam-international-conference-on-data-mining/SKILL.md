@@ -1,6 +1,5 @@
 ---
 name: "siam-international-conference-on-data-mining"
-name_ar: "مؤتمر SIAM لتعدين البيانات (SDM)"
 description: >-
   Use when targeting SIAM International Conference on Data Mining (SDM) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for data mining.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - siam
   - international
@@ -20,14 +18,10 @@ examples:
   - Use siam international conference on data mining for this task
   - Help me apply siam international conference on data mining to my current project
 name_zh: "SIAM SDM 选题定位"
-description_ar: "يُستخدم عند استهداف مؤتمر SIAM الدولي لتعدين البيانات (SDM) أو عند تقرير ما إذا كانت مخطوطة علوم حاسوب تناسب هذا المنفذ. يشفّر ملاءمة المؤتمر والتأطير ومعيار الأدلة وفحوص دورة الإرسال وموقف الرد ومخاطر الرفض المكتبي في تعدين البيانات."
 description_zh: "面向 SIAM International Conference on Data Mining（SDM）的会议选刊与定位，评估数据挖掘投稿是否具备数学、统计、优化与图计算深度而非产品式分析框架，并提示证据门槛、投稿周期与直接拒稿风险。"
 examples_zh:
   - "这个图神经网络异常检测工作投 SIAM SDM 合适还是 NeurIPS？"
   - "按 SIAM SDM 的审稿偏好检查论文的理论和方法深度，并列出截稿前要核实的材料"
-examples_ar:
-  - "استخدم مؤتمر SIAM لتعدين البيانات (SDM) لهذه المهمة"
-  - "ساعدني في تطبيق مؤتمر SIAM لتعدين البيانات (SDM) على مشروعي الحالي"
 ---
 
 # SIAM International Conference on Data Mining (SDM)

@@ -1,6 +1,5 @@
 ---
 name: "jams-writing-style"
-name_ar: "أسلوب الكتابة لـ JAMS"
 description: >-
   Use when shaping the prose, abstract, and introduction of a Journal of the Academy of Marketing Science (JAMS) manuscript so the dual theory-and-managerial contribution lands in the journal's voice. Polishes exposition; it does not state the contribution (jams-contribution-framing) or run the submission preflight (jams-submission).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jams
   - style
@@ -17,14 +15,10 @@ examples:
   - Use jams writing style for this task
   - Help me apply jams writing style to my current project
 name_zh: "《Journal of the Academy of Marketing Science》写作风格"
-description_ar: "يُستخدم عند تشكيل النثر والملخص والمقدمة في مخطوطة Journal of the Academy of Marketing Science (JAMS) بحيث تظهر المساهمة المزدوجة النظرية والإدارية بصوت المجلة. يصقل العرض؛ ولا يبيّن المساهمة (jams-contribution-framing) ولا يجري فحص التقديم (jams-submission)."
 description_zh: "调整《Journal of the Academy of Marketing Science》（JAMS）稿件的行文、摘要与引言，使理论与管理双重贡献以该刊风格清晰呈现，开场先讲现象而非堆砌文献。"
 examples_zh:
   - "我的 JAMS 引言一上来就是文献综述，帮我改成先讲营销现象、突出贡献"
   - "帮我把 JAMS 摘要重写成能体现理论贡献和管理启示的版本"
-examples_ar:
-  - "استخدم أسلوب الكتابة لـ JAMS لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب الكتابة لـ JAMS على مشروعي الحالي"
 ---
 
 # Writing Style (jams-writing-style)

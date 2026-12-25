@@ -1,23 +1,17 @@
 ---
 name: content-hash-cache-pattern
-name_ar: "نمط ذاكرة التخزين بتجزئة المحتوى"
 name_zh: "内容哈希缓存"
-description_ar: "خزّن نتائج معالجة الملفات المكلفة باستخدام تجزئات محتوى SHA-256 — مستقلة عن المسار، تبطل تلقائياً، مع فصل طبقة الخدمة."
 description: Cache expensive file processing results using SHA-256 content hashes — path-independent, auto-invalidating, with service layer separation.
 description_zh: "用 SHA-256 内容哈希做缓存键来缓存昂贵的文件处理结果（PDF 解析、文本抽取、图像分析）：与路径无关、自动失效、带服务层分离。给文件处理加缓存时使用。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 examples:
   - "Cache PDF parsing results by content hash"
   - "Make my cache survive file renames"
 examples_zh:
   - "按内容哈希缓存 PDF 解析结果"
   - "让缓存不受文件改名影响"
-examples_ar:
-  - "خزّن نتائج تحليل PDF حسب تجزئة المحتوى"
-  - "اجعل ذاكرتي تنجو من إعادة تسمية الملفات"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

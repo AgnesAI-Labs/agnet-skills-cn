@@ -1,6 +1,5 @@
 ---
 name: "nejm-abstract"
-name_ar: "ملخص NEJM"
 description: >-
   Use to write the NEJM structured abstract — four headed sections (Background, Methods, Results, Conclusions), ≤250 words, with the trial registration number and funding source, leading the Results with the primary outcome reported as an effect size with a 95% CI. Late-stage polish skill.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - nejm
   - abstract
@@ -17,14 +15,10 @@ examples:
   - Use nejm abstract for this task
   - Help me apply nejm abstract to my current project
 name_zh: "《The New England Journal of Medicine》结构化摘要"
-description_ar: "استخدمه لكتابة الملخص المنظم لـ NEJM — أربعة أقسام معنونة (Background، Methods، Results، Conclusions)، ≤250 كلمة، مع رقم تسجيل التجربة ومصدر التمويل، وتصدير Results بالنتيجة الأولية كحجم أثر مع فاصل ثقة 95%. مهارة تلميع متأخرة."
 description_zh: "《The New England Journal of Medicine》（NEJM）的四段式结构化摘要：背景、方法、结果、结论，不超过 250 词，附试验注册号和资助来源，结果段以主要结局的效应量和 95% 置信区间开篇。"
 examples_zh:
   - "帮我把这篇 NEJM 投稿摘要改成不超过 250 词的四段式结构"
   - "NEJM 摘要的结果部分只报了 P 值，帮我改成主要结局效应量加 95% 置信区间"
-examples_ar:
-  - "استخدم ملخص NEJM لهذه المهمة"
-  - "ساعدني في تطبيق ملخص NEJM على مشروعي الحالي"
 ---
 
 # Structured Abstract (nejm-abstract)

@@ -1,6 +1,5 @@
 ---
 name: "facct-experiments"
-name_ar: "تجارب ACM FAccT"
 description: >-
   Use when designing or auditing ACM FAccT empirical work — quantitative fairness audits with disaggregated metrics and fair baselines, qualitative and participatory studies with coding and reflexivity, mixed-methods designs, sound handling of protected attributes and proxies, consent and IRB for human-subjects and community-facing work, and matching evidence to the shape of a fairness/accountability/transparency claim.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - facct
   - experiments
@@ -17,14 +15,10 @@ examples:
   - Use facct experiments for this task
   - Help me apply facct experiments to my current project
 name_zh: "FAccT 实验设计"
-description_ar: "يُستخدم عند تصميم أو تدقيق العمل التجريبي في ACM FAccT — تدقيقات العدالة الكمية بمقاييس مفصلة وخطوط أساس عادلة، والدراسات النوعية والتشاركية مع الترميز والانعكاسية، وتصاميم الأساليب المختلطة، والتعامل السليم مع السمات المحمية والوكلاء، والموافقة ولجنة IRB للأبحاث البشرية والعمل المجتمعي، ومواءمة الأدلة مع شكل ادعاء العدالة/المساءلة/الشفافية."
 description_zh: "设计或审核 FAccT 的实证研究：带分组指标的公平性审计与合理基线、带编码与反身性的定性和参与式研究、混合方法、受保护属性与代理变量的处理，以及人类被试的知情同意与 IRB，让证据与公平、问责、透明主张相匹配。"
 examples_zh:
   - "我的公平性审计要按什么分组指标报告才符合 FAccT 期待？"
   - "FAccT 的参与式研究怎么准备 IRB 和知情同意？"
-examples_ar:
-  - "استخدم تجارب ACM FAccT لهذه المهمة"
-  - "ساعدني في تطبيق تجارب ACM FAccT على مشروعي الحالي"
 ---
 
 # FAccT Experiments

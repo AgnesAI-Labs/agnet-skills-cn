@@ -1,6 +1,5 @@
 ---
 name: "telnyx-messaging-hosted-java"
-name_ar: "المراسلة المستضافة — Java SDK"
 description: >-
   Set up hosted SMS numbers, toll-free verification, and RCS messaging. Use when migrating numbers or enabling rich messaging features. This skill provides Java SDK examples.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - messaging
@@ -19,14 +17,10 @@ examples:
   - Use telnyx messaging hosted java for this task
   - Help me apply telnyx messaging hosted java to my current project
 name_zh: "Telnyx 托管号码与 RCS 消息（Java）"
-description_ar: "أعدّ أرقام SMS المستضافة، والتحقق من الأرقام المجانية، ومراسلة RCS. استخدمه عند ترحيل الأرقام أو تفعيل ميزات المراسلة الغنية. توفّر هذه المهارة أمثلة Java SDK."
 description_zh: "通过 Telnyx Java SDK 开通托管 SMS 号码、提交 toll-free 号码验证，并开启 RCS 富媒体消息。"
 examples_zh:
   - "用 Java SDK 配置 Telnyx 托管短信号码"
   - "用 Java 给免费号码提交 toll-free 号码验证"
-examples_ar:
-  - "استخدم المراسلة المستضافة — Java SDK لهذه المهمة"
-  - "ساعدني في تطبيق المراسلة المستضافة — Java SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

@@ -1,6 +1,5 @@
 ---
 name: "curranthro-data-analysis"
-name_ar: "تحليل بيانات Current Anthropology"
 description: >-
   Use when executing and reporting the analysis/interpretation for a Current Anthropology (CA) manuscript so it survives expert review and the published CA✩ Comments — disciplined ethnographic/qualitative inference, honest interpretation, and (for biological/archaeological work) sound quantitative analysis. Guides analysis and interpretation norms; it does not fabricate evidence or quotations.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - curranthro
   - data
@@ -18,14 +16,10 @@ examples:
   - Use curranthro data analysis for this task
   - Help me apply curranthro data analysis to my current project
 name_zh: "《Current Anthropology》数据分析"
-description_ar: "استخدمه عند تنفيذ والإبلاغ عن التحليل/التفسير لمخطوطة Current Anthropology (CA) بحيث تصمد أمام مراجعة الخبراء وCA✩ Comments المنشورة — استدلال إثنوغرافي/نوعي منضبط، وتفسير صادق، و(للأعمال البيولوجية/الأثرية) تحليل كمي سليم. يرشد أعراف التحليل والتفسير؛ ولا يختلق أدلة أو اقتباسات."
 description_zh: "执行并报告《Current Anthropology》 稿件的分析与解释：无论民族志、考古、生物还是语言人类学，都要把定性推断当作正式分析来论证，并在定量材料上做到稳健；同时预判 CA✩ Treatment 下公开署名的评论者可能提出的替代解读，不虚构证据或引语。"
 examples_zh:
   - "帮我检查这篇民族志稿子的结果部分，定性推断有没有被论证清楚"
   - "CA 的 Major Article 会被公开评论，我这项生物人类学统计分析的解读够不够稳健？"
-examples_ar:
-  - "استخدم تحليل بيانات Current Anthropology لهذه المهمة"
-  - "ساعدني في تطبيق تحليل بيانات Current Anthropology على مشروعي الحالي"
 ---
 
 # Analysis & Interpretation (curranthro-data-analysis)

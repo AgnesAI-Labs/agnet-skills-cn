@@ -1,6 +1,5 @@
 ---
 name: "implementing-iec-62443-security-zones"
-name_ar: "تنفيذ مناطق الأمان IEC 62443"
 description: >-
   'Designs security zones and conduits for industrial control systems (IACS) per IEC 62443-3-2 — risk-based zone partitioning, Security Level target (SL-T) assignment, conduit controls, and firewall microsegmentation validated against the Purdue Reference Model. Use when designing OT network zones for a new facility, retrofitting zones into a flat OT network, or upgrading VLAN-only segmentation for IEC 62443-3-2 compliance. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - iec
   - 62443
@@ -19,14 +17,10 @@ examples:
   - Use implementing iec 62443 security zones for this task
   - Help me apply implementing iec 62443 security zones to my current project
 name_zh: "IEC 62443 安全区域划分"
-description_ar: "تصميم مناطق الأمان والقنوات لأنظمة التحكم الصناعي (IACS) وفق IEC 62443-3-2 — تقسيم المناطق القائم على المخاطر، وتعيين هدف مستوى الأمان (SL-T)، وضوابط القنوات، والتقسيم الدقيق للجدران النارية المتحقق منه مقابل نموذج مرجعي Purdue. يُستخدم عند تصميم مناطق شبكة OT لمنشأة جديدة، أو إضافة المناطق إلى شبكة OT مسطحة، أو ترقية التقسيم المعتمد على VLAN فقط للامتثال لـ IEC 62443-3-2."
 description_zh: "按 IEC 62443-3-2 为工业控制系统设计安全区域与通道，包括基于风险的区域划分、目标安全等级（SL-T）分配、通道控制和防火墙微隔离，并用 Purdue 参考模型校验设计。"
 examples_zh:
   - "按 IEC 62443-3-2 给新建工厂的 OT 网络划分安全区域并分配 SL-T"
   - "现有 OT 网络是扁平的一张大二层，怎么改造成合规的安全区域和通道？"
-examples_ar:
-  - "استخدم تنفيذ مناطق الأمان IEC 62443 لهذه المهمة"
-  - "ساعدني في تطبيق تنفيذ مناطق الأمان IEC 62443 على مشروعي الحالي"
 ---
 
 # Implementing IEC 62443 Security Zones

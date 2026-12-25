@@ -1,23 +1,17 @@
 ---
 name: documentation-lookup
-name_ar: "البحث في التوثيق"
 name_zh: "实时文档查询"
-description_ar: "استخدم توثيق المكتبات والأطر المحدّث عبر Context7 MCP بدل بيانات التدريب. يتفعّل لأسئلة الإعداد، أو مراجع API، أو أمثلة الكود، أو عندما يسمّي المستخدم إطارًا (مثل React أو Next.js أو Prisma)."
 description: Use up-to-date library and framework docs via Context7 MCP instead of training data. Activates for setup questions, API references, code examples, or when the user names a framework (e.g. React, Next.js, Prisma).
 description_zh: "用 Context7 MCP 查询最新的库和框架文档而非依赖训练数据：配置问题、API 参考、代码示例，或用户点名 React、Next.js、Prisma 等框架时激活。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 examples:
   - "Check the current Next.js docs for this API"
   - "How does this Prisma method work now?"
 examples_zh:
   - "查一下 Next.js 最新的文档怎么写"
   - "这个 Prisma 方法现在的用法是什么？"
-examples_ar:
-  - "تحقق من مستندات Next.js الحالية لهذا API"
-  - "كيف تعمل طريقة Prisma هذه الآن؟"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

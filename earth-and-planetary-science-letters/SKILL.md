@@ -1,6 +1,5 @@
 ---
 name: "earth-and-planetary-science-letters"
-name_ar: "Earth and Planetary Science Letters"
 description: >-
   Use when targeting Earth and Planetary Science Letters (EPSL) or deciding whether a quantitative solid-earth or planetary-science manuscript fits this venue. Encodes the journal's broad-interest process-science fit, the quantitative geochemistry/geophysics evidence bar, Elsevier house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - earth
   - planetary
@@ -19,14 +17,10 @@ examples:
   - Use earth and planetary science letters for this task
   - Help me apply earth and planetary science letters to my current project
 name_zh: "《Earth and Planetary Science Letters》期刊匹配"
-description_ar: "استخدمها عند استهداف Earth and Planetary Science Letters (EPSL) أو تقرير ما إذا كانت مخطوطة كمية في علوم الأرض الصلبة أو الكواكب تناسب هذه المنصة. ترمّز ملاءمة المجلة لعلم العمليات واسع الاهتمام، ومعيار الأدلة الكمي في الجيوكيمياء/الجيوفيزياء، وأسلوب Elsevier الداخلي، وإعادة التحقق الرسمي عند التقديم، واستدلالات الرفض المكتبي."
 description_zh: "核验地球化学、地球物理、行星过程或古气候等定量固体地球与行星科学稿件是否适合投 Earth and Planetary Science Letters，覆盖过程导向的广泛兴趣门槛、Elsevier 格式规范、投稿前复核与直接拒稿风险。"
 examples_zh:
   - "我这篇地幔地球化学定量研究适合投 EPSL 吗？"
   - "按 Earth and Planetary Science Letters 的要求检查稿件的格式、数据证据和广泛兴趣定位"
-examples_ar:
-  - "استخدم Earth and Planetary Science Letters لهذه المهمة"
-  - "ساعدني في تطبيق Earth and Planetary Science Letters على مشروعي الحالي"
 ---
 
 # Earth and Planetary Science Letters (earth-and-planetary-science-letters)

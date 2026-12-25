@@ -1,6 +1,5 @@
 ---
 name: "advmat-writing-style"
-name_ar: "أسلوب الكتابة Advanced Materials"
 description: >-
   Use when polishing the prose of an Advanced Materials manuscript for Wiley house style, concision, precise materials nomenclature and units, and readability across materials subfields. Polishes language; does not restructure the advance or manage the length budget.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - advmat
   - style
@@ -17,14 +15,10 @@ examples:
   - Use advmat writing style for this task
   - Help me apply advmat writing style to my current project
 name_zh: "《Advanced Materials》写作规范"
-description_ar: "يُستخدم عند صقل نثر مخطوطة Advanced Materials لتوافق أسلوب Wiley الداخلي والإيجاز والمصطلحات والوحدات الدقيقة للمواد وقابلية القراءة عبر المجالات الفرعية للمواد. يصقل اللغة؛ ولا يعيد هيكلة التقدم أو يدير ميزانية الطول."
 description_zh: "按 Wiley 与 Advanced Materials 的文风打磨稿件语言：追求简洁高信息量的叙事、准确的材料命名与单位，让论证（结构→性能→功能）而非实验流水账引导读者，兼顾跨材料子领域的可读性。"
 examples_zh:
   - "帮我把这段 Advanced Materials 实验描述从流水账改成有论证的叙述"
   - "检查稿子里的材料命名、化学式和单位是否统一规范"
-examples_ar:
-  - "استخدم أسلوب الكتابة Advanced Materials لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب الكتابة Advanced Materials على مشروعي الحالي"
 ---
 
 # Advanced Materials Writing Style (advmat-writing-style)

@@ -1,6 +1,5 @@
 ---
 name: "wacv-submission"
-name_ar: "تقديم الأوراق إلى WACV"
 description: >-
   Use when auditing a WACV submission before an OpenReview round deadline, covering the Round 1 vs Round 2 choice, the Applications vs Algorithms track field, the 8-page-including-figures limit, double-blind anonymity and OpenReview-profile requirements, the anonymized supplement, dual submission, and desk-reject triage.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - wacv
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use wacv submission for this task
   - Help me apply wacv submission to my current project
 name_zh: "WACV 投稿检查"
-description_ar: "يُستخدم عند تدقيق تقديم إلى WACV قبل موعد جولة في OpenReview، ويغطي الاختيار بين الجولة الأولى والثانية، وحقل مسار التطبيقات مقابل الخوارزميات، وحدّ 8 صفحات شاملًا الأشكال، وإخفاء الهوية بالتعمية المزدوجة ومتطلبات ملف OpenReview، والملحق المجهول الهوية، والتقديم المزدوج، وفرز الرفض الإداري."
 description_zh: "在 OpenReview 轮次截稿前审计 WACV 投稿：选择第一轮还是第二轮、Applications 或 Algorithms 赛道字段、含图共 8 页的限制、双盲匿名与 OpenReview 资料要求、匿名补充材料、重复投稿检查和桌拒风险排查。"
 examples_zh:
   - "WACV 截稿前帮我核对 OpenReview 轮次、赛道选择和 8 页含图限制"
   - "WACV 的双盲投稿对 OpenReview profile 和匿名补充材料有什么要求？"
-examples_ar:
-  - "استخدم تقديم الأوراق إلى WACV لهذه المهمة"
-  - "ساعدني في تطبيق تقديم الأوراق إلى WACV على مشروعي الحالي"
 ---
 
 # WACV Submission

@@ -1,6 +1,5 @@
 ---
 name: "jcp-rebuttal"
-name_ar: "الرد على المحكمين — JCP"
 description: >-
   Use when drafting the response letter and revision for a Journal of Consumer Psychology (JCP) R&R — turning reviewer process concerns into new studies, writing the point-by-point response, and showing the mechanism is now nailed. Drafts the rebuttal; for reading the letter and feasibility see jcp-review-process.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jcp
   - rebuttal
@@ -17,14 +15,10 @@ examples:
   - Use jcp rebuttal for this task
   - Help me apply jcp rebuttal to my current project
 name_zh: "《Journal of Consumer Psychology》审稿回复"
-description_ar: "استخدمها عند صياغة خطاب الرد والمراجعة لـ R&R من Journal of Consumer Psychology (JCP) — تحويل مخاوف المحكمين حول العملية إلى دراسات جديدة، وكتابة الرد نقطة بنقطة، وإظهار أن الآلية صارت محكمة. تصوغ الرد؛ ولقراءة الخطاب والجدوى انظر jcp-review-process."
 description_zh: "起草 Journal of Consumer Psychology 返修阶段的回复信与修改方案：把审稿人对过程的质疑转化成新研究，逐条答复并证明机制已被钉实；解读决定信和评估可行性请先用 jcp-review-process。"
 examples_zh:
   - "JCP 大修要求补一个机制实验，帮我把它落成具体设计并写进回复信"
   - "两位 JCP 审稿人的意见有冲突，帮我起草一份既不伤和气又能守住立场的答复"
-examples_ar:
-  - "استخدم الرد على المحكمين — JCP لهذه المهمة"
-  - "ساعدني في تطبيق الرد على المحكمين — JCP على مشروعي الحالي"
 ---
 
 # Rebuttal Strategy (jcp-rebuttal)

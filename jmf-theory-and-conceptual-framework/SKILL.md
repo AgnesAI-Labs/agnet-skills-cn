@@ -1,6 +1,5 @@
 ---
 name: "jmf-theory-and-conceptual-framework"
-name_ar: "النظرية والإطار المفاهيمي — JMF"
 description: >-
   Use when building the theoretical and conceptual framework of a Journal of Marriage and Family (JMF) manuscript. JMF values explicit family-science frameworks (life course, family systems, stress process, exchange/bargaining, ecological) with clear concepts, mechanisms, and hypotheses. Structures the argument; it does not run analyses.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jmf
   - theory
@@ -19,14 +17,10 @@ examples:
   - Use jmf theory and conceptual framework for this task
   - Help me apply jmf theory and conceptual framework to my current project
 name_zh: "《Journal of Marriage and Family》理论框架"
-description_ar: "استخدمها عند بناء الإطار النظري والمفاهيمي لمخطوطة Journal of Marriage and Family (JMF). تقدّر JMF أطر علم الأسرة الصريحة (مسار الحياة، وأنظمة الأسرة، وعملية الإجهاد، والتبادل/المساومة، والبيئية) بمفاهيم وآليات وفرضيات واضحة. تنظم الحجة؛ ولا تجري التحليلات."
 description_zh: "搭建《Journal of Marriage and Family》（JMF）稿件的概念框架：结合生命历程、家庭系统、压力过程、交换/议价或生态系统等家庭科学框架，界定概念、作用机制、范围条件与可检验假设，回应审稿人对“缺理论”的质疑。"
 examples_zh:
   - "审稿人说我的论文缺家庭科学理论框架，帮我用家庭系统理论把机制补出来"
   - "想投 JMF，帮我把这个亲子研究整理成有概念、机制和假设的框架"
-examples_ar:
-  - "استخدم النظرية والإطار المفاهيمي — JMF لهذه المهمة"
-  - "ساعدني في تطبيق النظرية والإطار المفاهيمي — JMF على مشروعي الحالي"
 ---
 
 # Theory & Conceptual Framework (jmf-theory-and-conceptual-framework)

@@ -1,6 +1,5 @@
 ---
 name: "cie-mechanism"
-name_ar: "الآلية في CIE"
 description: >-
   Use when a 《中国工业经济》 (China Industrial Economics) manuscript needs mechanism evidence. Prefers split-channel and moderation (heterogeneity-by-mechanism) regressions and treats the three-step mediation method as suspect — per Jiang (2022, CIE 2022:5), the journal's own methodological-norm guide. Use after the main effect is identified.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cie
   - mechanism
@@ -17,14 +15,10 @@ examples:
   - Use cie mechanism for this task
   - Help me apply cie mechanism to my current project
 name_zh: "《中国工业经济》机制检验"
-description_ar: "تُستخدم عندما تحتاج مخطوطة 《中国工业经济》(China Industrial Economics) إلى دليل آلية. يفضّل انحدارات القنوات المنفصلة والاعتدال (عدم التجانس حسب الآلية) ويعتبر طريقة الوساطة ثلاثية الخطوات مشبوهة — وفق Jiang (2022, CIE 2022:5)، دليل أعراف المنهجية الخاص بالمجلة. تُستخدم بعد تحديد الأثر الرئيسي."
 description_zh: "为《中国工业经济》稿件设计机制检验，优先用分渠道回归、调节效应和异质性反推机制，并依据江艇（2022）的方法规范提醒慎用三步中介法，说明渠道变量如何来自理论框架。"
 examples_zh:
   - "我的机制检验只做了三步中介，帮我改成中国工业经济认可的分渠道回归和调节效应"
   - "主效应已经识别，帮我选机制渠道变量并写清调节效应如何强化因果论证"
-examples_ar:
-  - "استخدم الآلية في CIE لهذه المهمة"
-  - "ساعدني في تطبيق الآلية في CIE على مشروعي الحالي"
 ---
 
 # 机制检验（cie-mechanism）

@@ -1,6 +1,5 @@
 ---
 name: "iccv-related-work"
-name_ar: "أعمال ICCV ذات الصلة"
 description: >-
   Use when positioning an ICCV paper against the literature, covering the intervening-cycle problem of citing a CVPR and an ECCV that happened since the last ICCV, concurrent-preprint etiquette around the March deadline, double-blind self-reference and the do-not-cite-your-repo rule, and venue-attribution hygiene across the vision big three.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - iccv
   - related
@@ -18,14 +16,10 @@ examples:
   - Use iccv related work for this task
   - Help me apply iccv related work to my current project
 name_zh: "ICCV 相关工作"
-description_ar: "استخدمه عند تموضع ورقة ICCV مقابل الأدبيات، ويغطي مشكلة الدورة الفاصلة المتمثلة في الاستشهاد بـ CVPR وECCV المنعقدين منذ آخر ICCV، وآداب المسودات المتزامنة حول موعد مارس، والإشارة الذاتية مزدوجة التعمية وقاعدة عدم الاستشهاد بمستودعك، ونظافة نسبة المنصة عبر الثلاثي الكبير للرؤية."
 description_zh: "把 ICCV 论文放进文献坐标：处理两届 ICCV 之间积累的 CVPR 与 ECCV 论文，在三月截稿前后妥善处理同期预印本，遵守双盲自引和不得引用自己仓库的规定，并在 CVPR、ICCV、ECCV 三大视觉会议之间避免引文归属错误。"
 examples_zh:
   - "帮我检查 ICCV 的相关工作有没有漏掉上一届之后的 CVPR 和 ECCV 论文"
   - "ICCV 双盲下我要引用自己之前的 CVPR 论文，措辞该怎么写"
-examples_ar:
-  - "استخدم أعمال ICCV ذات الصلة لهذه المهمة"
-  - "ساعدني في تطبيق أعمال ICCV ذات الصلة على مشروعي الحالي"
 ---
 
 # ICCV Related Work

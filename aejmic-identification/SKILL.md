@@ -1,6 +1,5 @@
 ---
 name: "aejmic-identification"
-name_ar: "التعريف AEJ: Micro"
 description: >-
   Use when the question is what makes the result tight or what the data identify for an American Economic Journal: Microeconomics (AEJ: Micro) manuscript — covering both (a) structural/empirical-IO and experimental identification and (b) for pure theory, which assumptions drive the result and how robust the mechanism is. Stress-tests credibility; it does not build the model (see aejmic-theory-model).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - aejmic
   - identification
@@ -17,14 +15,10 @@ examples:
   - Use aejmic identification for this task
   - Help me apply aejmic identification to my current project
 name_zh: "《American Economic Journal: Microeconomics》因果识别"
-description_ar: "يُستخدم عندما يكون السؤال عمّا يجعل النتيجة محكمة أو ما تُعرّفه البيانات لمخطوطة American Economic Journal: Microeconomics (AEJ: Micro) — ويغطي (أ) التعريف البنيوي/الاقتصاد الصناعي التجريبي والتجريبي، و(ب) للنظرية البحتة، أي الافتراضات تقود النتيجة ومدى متانة الآلية. يجهد المصداقية؛ ولا يبني النموذج (راجع aejmic-theory-model)."
 description_zh: "检验 AEJ: Micro 稿件中让结果成立的关键是什么：纯理论分支关注哪些假设在起作用及机制的稳健性，结构实证与实验分支则检验参数识别、处理效应估计量等数据到对象的映射。"
 examples_zh:
   - "审稿人问我的定理是不是某个假设下的刀锋结果，该怎么检验？"
   - "我的实验估计量没交代清楚，AEJ Micro 会怎么要求？"
-examples_ar:
-  - "استخدم التعريف AEJ: Micro لهذه المهمة"
-  - "ساعدني في تطبيق التعريف AEJ: Micro على مشروعي الحالي"
 ---
 
 # Identification & What Makes the Result Tight (aejmic-identification)

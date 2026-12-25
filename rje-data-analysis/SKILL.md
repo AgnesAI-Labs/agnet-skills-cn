@@ -1,6 +1,5 @@
 ---
 name: "rje-data-analysis"
-name_ar: "تحليل البيانات لـ RJE"
 description: >-
   Use when executing and stress-testing the empirical analysis for a RAND Journal of Economics (RJE) industrial-organization manuscript — estimating structural demand/supply, entry, auction, or reduced-form models, then running the robustness, counterfactual, and inference checks IO referees expect. Analysis discipline, not study design.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - rje
   - data
@@ -18,14 +16,10 @@ examples:
   - Use rje data analysis for this task
   - Help me apply rje data analysis to my current project
 name_zh: "《The RAND Journal of Economics》数据分析"
-description_ar: "استخدمه عند تنفيذ التحليل التجريبي لمخطوطة تنظيم صناعي في RAND Journal of Economics (RJE) واختباره بإجهاد — تقدير نماذج الطلب/العرض الهيكلية، أو الدخول، أو المزادات، أو النماذج المختزلة، ثم إجراء فحوص المتانة والسيناريوهات البديلة والاستدلال التي يتوقعها محكمو IO. انضباط التحليل، لا تصميم الدراسة."
 description_zh: "执行并压力测试《The RAND Journal of Economics》（RJE）的产业组织实证分析：估计结构需求与供给、进入、拍卖或简化式模型，并补齐审稿人预期的稳健性、反事实与聚类推断检查。"
 examples_zh:
   - "帮我给 RJE 的结构模型估计补一套稳健性和反事实检验"
   - "我的产业组织实证用市场层面聚类数据，帮我检查推断报告得对不对"
-examples_ar:
-  - "استخدم تحليل البيانات لـ RJE لهذه المهمة"
-  - "ساعدني في تطبيق تحليل البيانات لـ RJE على مشروعي الحالي"
 ---
 
 # Data Analysis & Robustness (rje-data-analysis)

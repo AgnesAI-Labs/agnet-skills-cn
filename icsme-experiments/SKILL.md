@@ -1,6 +1,5 @@
 ---
 name: "icsme-experiments"
-name_ar: "تجارب ICSME"
 description: >-
   Use when designing or auditing IEEE ICSME empirical evaluations, covering real evolving subject systems, mining-software-repositories provenance, fair baselines, SE-standard statistics and effect sizes, change-history and survivorship confounds, qualitative rigor, contamination-aware LLM ablations, and matching evidence to the shape of each maintenance/evolution claim.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - icsme
   - experiments
@@ -17,14 +15,10 @@ examples:
   - Use icsme experiments for this task
   - Help me apply icsme experiments to my current project
 name_zh: "ICSME 实验设计"
-description_ar: "استخدمه عند تصميم أو تدقيق التقييمات التجريبية لـ IEEE ICSME، ويغطي أنظمة موضوعات حقيقية متطورة، ومنشأ تعدين مستودعات البرمجيات، وخطوط أساس عادلة، وإحصاءات وأحجام تأثير قياسية في هندسة البرمجيات، والمتغيرات المربكة لتاريخ التغيير والبقاء، والصرامة النوعية، واستئصالات LLM الواعية بالتلوث، ومطابقة الأدلة لشكل كل ادعاء صيانة/تطور."
 description_zh: "设计或审查 ICSME 的实证评估：使用真实演化的代码系统和软件仓库挖掘数据，保证基线公平、统计量与效应量规范、处理变更历史和幸存者偏差、定性研究严谨性，以及避免数据污染的 LLM 消融实验。"
 examples_zh:
   - "审稿人质疑我的基线不公平，帮我按 ICSME 标准重看实验设计"
   - "我的 LLM 消融实验可能污染了训练数据，该怎么设计符合条件的 ICSME 实验？"
-examples_ar:
-  - "استخدم تجارب ICSME لهذه المهمة"
-  - "ساعدني في تطبيق تجارب ICSME على مشروعي الحالي"
 ---
 
 # ICSME Experiments

@@ -1,6 +1,5 @@
 ---
 name: validate-idea
-name_ar: "التحقق من الفكرة"
 description: >-
   Tests a business or product idea against evidence before anything is built:
   turns the idea into falsifiable assumptions, grades the evidence already
@@ -16,7 +15,6 @@ license: Apache-2.0
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - startup
   - idea-validation
@@ -27,15 +25,11 @@ examples:
   - Use validate idea for this task
   - Help me apply validate idea to my current project
 name_zh: "商业创意验证"
-description_ar: "يختبر فكرة تجارية أو منتجية مقابل الأدلة قبل بناء أي شيء: يحول الفكرة إلى افتراضات قابلة للتكذيب، ويقيّم الأدلة المجمعة بالفعل، ويصمم تجارب رخيصة (مقابلات، واختبارات دخان، وبيع مسبق، وتجارب رائدة تُسلَّم يدويًا) بحدود نجاح محددة مسبقًا، ويعيد حكمًا مع الأرقام التي تسنده. يُستخدم عندما يسأل أحدهم «هل هذه الفكرة جيدة» أو «هل أبني هذا» أو «كيف أتحقق من فكرة شركتي الناشئة» أو «هل يوجد سوق لهذا» أو يريد أسئلة مقابلة أو اختبار صفحة هبوط أو مساعدة في قراءة نتائج التسجيلات المبكرة أو الطلبات المسبقة."
 description_zh: >-
   在投入开发前用证据检验商业或产品创意，把想法拆成可证伪假设、评估已有证据、设计低成本实验并预先设定通过标准，最终给出带数据依据的结论。
 examples_zh:
   - "帮我验证一下这个面向小餐馆的预约工具值不值得做"
   - "设计一个落地页测试来验证用户是否愿意为这个功能预付定金"
-examples_ar:
-  - "استخدم التحقق من الفكرة لهذه المهمة"
-  - "ساعدني في تطبيق التحقق من الفكرة على مشروعي الحالي"
 ---
 
 # Idea Validation

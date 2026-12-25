@@ -1,6 +1,5 @@
 ---
 name: breach-data
-name_ar: "بيانات الاختراقات"
 description: >-
   Checks whether email addresses, domains and passwords appear in known data
   breaches using the Have I Been Pwned (HIBP) API v3 and the Pwned Passwords
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - breach
   - hibp
@@ -24,15 +22,11 @@ examples:
   - Use breach data for this task
   - Help me apply breach data to my current project
 name_zh: "凭据泄露核查"
-description_ar: "يتحقق مما إذا كانت عناوين البريد الإلكتروني والنطاقات وكلمات المرور تظهر في اختراقات بيانات معروفة باستخدام Have I Been Pwned (HIBP) API v3 وواجهة Pwned Passwords range API. تُستخدم عند تدقيق تعرّض بيانات الاعتماد لمؤسستك، أو فحص كلمة مرور مقابل مجموعات الاختراقات، أو مراجعة الحسابات المخترقة على نطاق موثّق، أو تحديد نطاق محاكاة تصيّد مصرّحة."
 description_zh: >-
   通过 Have I Been Pwned（HIBP）API v3 和 Pwned Passwords 范围查询，检查邮箱、域名和密码是否出现在已知数据泄露中，适用于自查组织凭据暴露、审核已验证域名下的泄露账户和评估钓鱼演练范围。
 examples_zh:
   - "用 HIBP 查一下我们已验证域名 meridianfreight.io 下有哪些账号泄露"
   - "帮我检查这个密码是否出现在已知泄露库中，全程用 k-匿名方式"
-examples_ar:
-  - "استخدم بيانات الاختراقات لهذه المهمة"
-  - "ساعدني في تطبيق بيانات الاختراقات على مشروعي الحالي"
 ---
 
 # Breach Data

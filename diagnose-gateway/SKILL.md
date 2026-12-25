@@ -1,23 +1,17 @@
 ---
 name: diagnose-gateway
-name_ar: "تشخيص Gateway"
 name_zh: "Gateway 只读诊断"
-description_ar: "شخّص فشل Gateway والإعداد والأسرار والقنوات والمنافذ بأوامر قراءة فقط من سطر واحد."
 description: Diagnose Gateway, config, secrets, channels, and port failures with read-only one-liners.
 description_zh: "用只读一行命令诊断 Gateway、配置、密钥、渠道与端口故障：不写配置、不重启服务、不打印密钥明文，每次运行以可观察的验证结果收尾。Gateway 不工作时排查用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Why is the gateway unreachable?"
   - "Check the channel config without restarting"
 examples_zh:
   - "Gateway 连不上了，查一下"
   - "不重启的前提下核对渠道配置"
-examples_ar:
-  - "لماذا لا يمكن الوصول إلى Gateway؟"
-  - "تحقق من إعداد القناة دون إعادة التشغيل"
 author: OpenClaw
 version: 1.0.0
 tags:

@@ -1,6 +1,5 @@
 ---
 name: "cell-summary"
-name_ar: "Summary في Cell"
 description: >-
   Use to write Cell's Summary — a single unstructured paragraph of ≤ ~150 words that conveys the complete story, the mechanism, and the broad significance, quantified and readable by a general life-scientist. Late-stage polish.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cell
   - summary
@@ -17,14 +15,10 @@ examples:
   - Use cell summary for this task
   - Help me apply cell summary to my current project
 name_zh: "《Cell》摘要写作"
-description_ar: "تُستخدم لكتابة Summary في Cell — فقرة واحدة غير منظمة ≤~150 كلمة تنقل القصة الكاملة والآلية والأهمية الواسعة، مكمّمة ومقروءة لعالم أحياء عام. صقل في مرحلة متأخرة."
 description_zh: "撰写 Cell 的 Summary：一段不分小标题、不超过约 150 词的文字，讲清完整故事、机制和广泛意义，带上量化结果并让普通生命科学读者也能读懂，属于后期打磨。"
 examples_zh:
   - "帮我把 Cell 的 Summary 压到 150 词内并写清机制和意义"
   - "我的摘要全是方法罗列，帮我改写成能让普通生物学家读懂的 Cell Summary"
-examples_ar:
-  - "استخدم Summary في Cell لهذه المهمة"
-  - "ساعدني في تطبيق Summary في Cell على مشروعي الحالي"
 ---
 
 # Summary / Abstract (cell-summary)

@@ -1,23 +1,17 @@
 ---
 name: azure-compliance
-name_ar: "امتثال Azure"
 name_zh: "Azure 合规审计"
-description_ar: "يجري تدقيق الامتثال والأمان في Azure باستخدام azqr مع فحوصات انتهاء صلاحية Key Vault. يغطي تقييم أفضل الممارسات ومراجعة الموارد والتحقق من السياسات/الامتثال وفحوصات الوضع الأمني. متى: فحص الامتثال، والتدقيق الأمني، وقبل تشغيل azqr (أداة CLI للامتثال)، وأفضل ممارسات Azure، وفحص انتهاء صلاحية Key Vault، والشهادات المنتهية، والأسرار القاربة على الانتهاء، والموارد اليتيمة، وتقييم الامتثال."
 description: "Run Azure compliance and security audits with azqr plus Key Vault expiration checks. Covers best-practice assessment, resource review, policy/compliance validation, and security posture checks. WHEN: compliance scan, security audit, BEFORE running azqr (compliance cli tool), Azure best practices, Key Vault expiration check, expired certificates, expiring secrets, orphaned resources, compliance assessment."
 description_zh: "用 azqr 做 Azure 合规与安全审计，外加 Key Vault 过期检查：最佳实践评估、资源审查、策略合规校验与安全态势检查，还能发现孤儿资源。做合规扫描或安全审计时使用。"
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 examples:
   - "Run a compliance scan on this subscription"
   - "Check for expired certificates in Key Vault"
 examples_zh:
   - "给这个订阅跑一次合规扫描"
   - "查一下 Key Vault 里有没有过期证书"
-examples_ar:
-  - "شغّل فحص امتثال على هذا الاشتراك"
-  - "تحقق من الشهادات المنتهية في Key Vault"
 author: Microsoft
 version: 1.2.3
 tags:

@@ -1,6 +1,5 @@
 ---
 name: claude-coach
-name_ar: "مدرّب Claude"
 description: >-
   Use when the user wants to get better at using Claude ('coach me', 'teach me
   Claude tricks', 'make me a power user'). Rates their prompts with
@@ -12,7 +11,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - claude
   - coach
@@ -20,15 +18,11 @@ examples:
   - Use claude coach for this task
   - Help me apply claude coach to my current project
 name_zh: "Claude 使用教练"
-description_ar: "تُستخدم عندما يريد المستخدم أن يتحسن في استخدام Claude («coach me»، «teach me Claude tricks»، «make me a power user»). يقيّم موجزاته بـ prompt_rater.py ويعرض نصيحة واحدة ذات صلة لمستخدم متقدم في كل دور بعد التفعيل."
 description_zh: >-
   在对话中伴随式指导用户更高效地使用 Claude，激活后用 prompt_rater.py 给提示词打分，并在每轮最多给出一条相关的进阶技巧。
 examples_zh:
   - "教我怎么把 Claude 用得更高效，带我入门进阶技巧"
   - "帮我给刚才这条提示词打个分，看看哪里还能改进"
-examples_ar:
-  - "استخدم مدرّب Claude لهذه المهمة"
-  - "ساعدني في تطبيق مدرّب Claude على مشروعي الحالي"
 ---
 
 # Claude Coach — Your Power-User Companion

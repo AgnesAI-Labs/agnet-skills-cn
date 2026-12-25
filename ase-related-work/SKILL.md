@@ -1,6 +1,5 @@
 ---
 name: "ase-related-work"
-name_ar: "الأعمال ذات الصلة في ASE"
 description: >-
   Use when writing the related-work and positioning of an ASE (IEEE/ACM Automated Software Engineering) paper, covering the automated-SE literature lanes, delta-first positioning against prior tools/techniques, fair head-to-head framing, and double-anonymous self-citation.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ase
   - related
@@ -18,14 +16,10 @@ examples:
   - Use ase related work for this task
   - Help me apply ase related work to my current project
 name_zh: "ASE 相关工作"
-description_ar: "يُستخدم عند كتابة العمل ذي الصلة وتموضع ورقة ASE (IEEE/ACM Automated Software Engineering)، بما يغطي مسارات أدبيات الهندسة البرمجية الآلية والتموضع القائم على الدلتا مقابل الأدوات/التقنيات السابقة والتأطير العادل للمقارنة المباشرة والاستشهاد الذاتي مزدوج إخفاء الهوية."
 description_zh: "撰写 ASE 论文的相关工作与定位：覆盖程序分析、测试生成、故障定位与修复、合成推荐等自动化软件工程文献线，以相较已有工具多做了什么的增量论证为导向，并处理双匿名自引与公平对比框架。"
 examples_zh:
   - "帮我按 ASE 的几条自动化文献线重写相关工作，突出我的工具相比已有工具的增量"
   - "ASE 相关工作要求对比可运行的前人工具，这部分该怎么组织才公平？"
-examples_ar:
-  - "استخدم الأعمال ذات الصلة في ASE لهذه المهمة"
-  - "ساعدني في تطبيق الأعمال ذات الصلة في ASE على مشروعي الحالي"
 ---
 
 # ASE Related Work

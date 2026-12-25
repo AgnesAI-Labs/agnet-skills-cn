@@ -1,6 +1,5 @@
 ---
 name: "configuring-network-segmentation-with-vlans"
-name_ar: "تقسيم الشبكة عبر VLAN"
 description: >-
   'Designs and implements VLAN-based (802.1Q) network segmentation on managed switches to isolate zones such as corporate, servers, DMZ, guest, and IoT, and to limit lateral movement paths. Use when segmenting an enterprise network into isolated security zones, meeting compliance mandates (PCI-DSS, HIPAA, SOC 2) for network isolation, or reducing blast radius from a security incident. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - network
   - segmentation
@@ -18,14 +16,10 @@ examples:
   - Use configuring network segmentation with vlans for this task
   - Help me apply configuring network segmentation with vlans to my current project
 name_zh: "VLAN 网络分段配置"
-description_ar: "يصمم وينفذ تقسيم شبكة قائماً على VLAN (802.1Q) على محولات مُدارة لعزل مناطق مثل الشركة والخوادم وDMZ والضيوف وإنترنت الأشياء، وتقليل مسارات الحركة الجانبية. استخدمه عند تقسيم شبكة مؤسسية إلى مناطق أمنية معزولة، أو تلبية متطلبات الامتثال (PCI-DSS، HIPAA، SOC 2) للعزل الشبكي، أو تقليل نطاق الأثر من حادث أمني."
 description_zh: "在受管交换机上设计并实施基于 802.1Q 的 VLAN 分段，隔离办公、服务器、DMZ、访客和 IoT 等安全区域，限制横向移动路径，满足 PCI-DSS、HIPAA、SOC 2 等隔离要求。"
 examples_zh:
   - "帮我在 Cisco 交换机上规划 VLAN，把办公、服务器、DMZ、访客和 IoT 分段隔离"
   - "我们的 PCI 环境要求网络隔离，帮我设计 VLAN 划分和三层 ACL 访问控制"
-examples_ar:
-  - "استخدم تقسيم الشبكة عبر VLAN لهذه المهمة"
-  - "ساعدني في تطبيق تقسيم الشبكة عبر VLAN على مشروعي الحالي"
 ---
 # Configuring Network Segmentation with VLANs
 

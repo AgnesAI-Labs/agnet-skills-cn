@@ -1,6 +1,5 @@
 ---
 name: "mobicom-related-work"
-name_ar: "العمل ذو الصلة في MobiCom"
 description: >-
   Use when building or auditing the related-work of a MobiCom paper — sweeping the SIGMOBILE and networking literature lanes, proving each citation's venue on dblp/ACM DL against the INFOCOM/SIGCOMM/NSDI misattribution traps, positioning against the current rolling-cohort cohort, and self-citing without breaking double-blind.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - mobicom
   - related
@@ -18,14 +16,10 @@ examples:
   - Use mobicom related work for this task
   - Help me apply mobicom related work to my current project
 name_zh: "MobiCom 相关工作"
-description_ar: "استخدمه عند بناء أو تدقيق العمل ذي الصلة لورقة MobiCom — مسح مسارات أدبيات SIGMOBILE والشبكات، وإثبات منصة كل استشهاد عبر dblp/ACM DL مقابل فخاخ النسبة الخاطئة إلى INFOCOM/SIGCOMM/NSDI، وتحديد الموقع مقابل الدفعة المتدحرجة الحالية، والاستشهاد الذاتي دون كسر التعمية المزدوجة."
 description_zh: "构建或审查 MobiCom 论文的相关工作：扫掠 SIGMOBILE 与网络会议各文献脉络，在 dblp/ACM DL 上核实每篇引用的真实发表 venue 以避免把论文错归到 INFOCOM/SIGCOMM/NSDI，对标当届滚动 cohort，并在双盲约束下自引。"
 examples_zh:
   - "帮我按 MobiCom 的 lanes 检查 related work 有没有漏掉最近的 SIGMOBILE 工作"
   - "这篇引用里把几篇 MobiCom 和 MobiSys 论文搞混了，帮我核对真实发表会议"
-examples_ar:
-  - "استخدم العمل ذو الصلة في MobiCom لهذه المهمة"
-  - "ساعدني في تطبيق العمل ذو الصلة في MobiCom على مشروعي الحالي"
 ---
 
 # MobiCom Related Work

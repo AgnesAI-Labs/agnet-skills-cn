@@ -1,6 +1,5 @@
 ---
 name: "geb-submission"
-name_ar: "التقديم لمجلة GEB"
 description: >-
   Use when running the final pre-submission preflight for Games and Economic Behavior (GEB) via Elsevier Editorial Manager — Word/LaTeX (elsarticle) source, 250-word abstract, the mandatory conference-version disclosure in the cover letter, and the generative-AI declaration. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - geb
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use geb submission for this task
   - Help me apply geb submission to my current project
 name_zh: "《Games and Economic Behavior》投稿检查"
-description_ar: "يُستخدم عند إجراء فحص ما قبل التقديم النهائي لـ Games and Economic Behavior (GEB) عبر Elsevier Editorial Manager — مصدر Word/LaTeX (elsarticle)، وملخص من 250 كلمة، والإفصاح الإلزامي عن نسخة المؤتمر في خطاب التغطية، وإقرار الذكاء الاصطناعي التوليدي. فحوصات نهائية؛ ولا يصيغ المحتوى."
 description_zh: "Games and Economic Behavior 经 Elsevier Editorial Manager 提交前的最终核对：Word 或 LaTeX elsarticle 源文件、250 词摘要、投稿信中必填的会议版本披露以及生成式 AI 声明。"
 examples_zh:
   - "明天投 GEB，帮我检查摘要词数、elsarticle 格式和 AI 声明"
   - "我的论文之前发过会议版，Games and Economic Behavior 投稿信里该怎么披露？"
-examples_ar:
-  - "استخدم التقديم لمجلة GEB لهذه المهمة"
-  - "ساعدني في تطبيق التقديم لمجلة GEB على مشروعي الحالي"
 ---
 
 # Submission Preflight (geb-submission)

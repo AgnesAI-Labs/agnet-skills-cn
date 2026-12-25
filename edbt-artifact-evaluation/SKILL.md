@@ -1,6 +1,5 @@
 ---
 name: "edbt-artifact-evaluation"
-name_ar: "تقييم آثار EDBT"
 description: >-
   Use when preparing an EDBT database-systems artifact and reproducibility package, covering what evaluators check first for systems papers, a turnkey run path, pinned workloads and environments, DOI-issuing archival for the open-access OpenProceedings record, and the higher stakes for Experiments & Analysis papers.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - edbt
   - artifact
@@ -18,14 +16,10 @@ examples:
   - Use edbt artifact evaluation for this task
   - Help me apply edbt artifact evaluation to my current project
 name_zh: "EDBT 产物评估"
-description_ar: "استخدمها عند إعداد أثر أنظمة قواعد بيانات وحزمة قابلية تكرار لـ EDBT، بما يغطي ما يفحصه المقيّمون أولًا لأوراق الأنظمة، ومسار تشغيل جاهز، وأحمالًا وبيئات مثبّتة، وأرشفة مانحة لـ DOI لسجل OpenProceedings مفتوح الوصول، والمخاطر الأعلى لأوراق Experiments & Analysis."
 description_zh: "准备 EDBT 数据库系统论文的 artifact 与可复现包：系统论文审稿人最先检查的项、一键运行路径、固定负载与环境、OpenProceedings 开放获取记录的 DOI 归档，以及 Experiments & Analysis 稿件更高的要求。"
 examples_zh:
   - "帮我把 EDBT 论文的实验产物打包成审稿人一跑就能复现，并准备 DOI 归档"
   - "EDBT 的 Experiments & Analysis 稿件对 artifact 要求更高，帮我检查还缺什么"
-examples_ar:
-  - "استخدم تقييم آثار EDBT لهذه المهمة"
-  - "ساعدني في تطبيق تقييم آثار EDBT على مشروعي الحالي"
 ---
 
 # EDBT Artifact Evaluation

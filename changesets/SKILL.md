@@ -1,6 +1,5 @@
 ---
 name: changesets
-name_ar: "Changesets"
 description: >-
   Changesets manages versions and changelogs for JavaScript/TypeScript packages
   and monorepos with small markdown files committed alongside code changes. Use
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - changesets
   - versioning
@@ -24,15 +22,11 @@ examples:
   - Use changesets for this task
   - Help me apply changesets to my current project
 name_zh: "Changesets 版本管理"
-description_ar: "يدير Changesets الإصدارات وسجلات التغييرات لحزم JavaScript/TypeScript ومستودعات monorepo بملفات markdown صغيرة تُلتزم مع تغييرات الكود. تُستخدم عند أتمتة الترقيم الدلالي، أو توليد سجلات التغييرات من PRs، أو تنسيق إصدارات متعددة الحزم، أو النشر إلى npm. كلمات التفعيل: changesets، versioning، changelog، npm publish، monorepo release، semver."
 description_zh: >-
   用随代码提交的小型 Markdown 文件管理 JavaScript/TypeScript 包和 monorepo 的版本与变更日志，支持语义化版本、多包协调发布和 npm 发布。
 examples_zh:
   - "帮我的 pnpm monorepo 配置 Changesets 自动发布流程"
   - "这次改了一个包的接口，帮我在所有相关包里添加 changeset 并协调版本号"
-examples_ar:
-  - "استخدم Changesets لهذه المهمة"
-  - "ساعدني في تطبيق Changesets على مشروعي الحالي"
 ---
 
 # Changesets

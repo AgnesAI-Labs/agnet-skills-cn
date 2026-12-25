@@ -1,6 +1,5 @@
 ---
 name: pinia
-name_ar: "Pinia"
 description: >-
   Pinia is the official state management library for Vue.js: type-safe stores
   with getters, actions, plugins, SSR support and Vue DevTools integration. Use
@@ -12,7 +11,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - vue
   - state-management
@@ -23,15 +21,11 @@ examples:
   - Use pinia for this task
   - Help me apply pinia to my current project
 name_zh: "Pinia 状态管理"
-description_ar: "Pinia مكتبة إدارة الحالة الرسمية لـ Vue.js: مخازن آمنة الأنواع مع getters وactions والإضافات ودعم SSR وتكامل Vue DevTools. استخدمه عندما يحتاج تطبيق Vue أو Nuxt إلى حالة مشتركة، أو عند الترحيل من Vuex، أو عند طلب تعريف مخازن Pinia أو اختبارها أو تخزينها الدائم أو استعادتها."
 description_zh: >-
   Pinia 是 Vue.js 官方状态管理库，提供类型安全的 store、getter、action、插件、SSR 支持和 Vue DevTools 集成。适用于 Vue 或 Nuxt 应用共享状态、从 Vuex 迁移，以及定义、测试、持久化或水合 Pinia store。
 examples_zh:
   - "用 Pinia 让购物车数据在页面刷新后保留"
   - "用 Vitest 给这个 Pinia store 写单元测试"
-examples_ar:
-  - "استخدم Pinia لهذه المهمة"
-  - "ساعدني في تطبيق Pinia على مشروعي الحالي"
 ---
 
 # Pinia — Official Vue.js State Management

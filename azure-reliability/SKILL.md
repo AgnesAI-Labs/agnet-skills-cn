@@ -1,23 +1,17 @@
 ---
 name: azure-reliability
-name_ar: "موثوقية Azure"
 name_zh: "Azure 可靠性加固"
-description_ar: "تقييم وضع الموثوقية وتحسينه لتطبيقات PaaS (Azure Functions وAzure App Service). يفحص الموارد المنشورة بحثًا عن التكرار عبر المناطق وتخزين ZRS وفحوصات السلامة والتبديل الاحتياطي متعدد المناطق. يعرض قائمة تحقق مرتبة حسب الميزة، ثم يقود معالجة مرحلية (عبر CLI أو تصحيحات IaC) من البداية إلى النهاية بموافقة المستخدم. متى: «assess reliability»، «check reliability»، «zone redundant»، «multi-region failover»، «high availability»، «disaster recovery»، «single points of failure»، «reliability posture»، «resiliency»."
 description: "Assess and improve the reliability posture of PaaS Applications (Azure Functions and Azure App Service). Scans deployed resources for zone redundancy, ZRS storage, health probes, and multi-region failover. Presents a feature-pivoted checklist, then drives staged remediation (CLI or IaC patches) end-to-end with user confirmation. WHEN: \"assess reliability\", \"check reliability\", \"zone redundant\", \"multi-region failover\", \"high availability\", \"disaster recovery\", \"single points of failure\", \"reliability posture\", \"resiliency\"."
 description_zh: "评估并改进 PaaS 应用（Azure Functions 和 App Service）的可靠性态势：扫描可用区冗余、ZRS 存储、健康探测与多区域故障转移，给出清单并经确认后分阶段修复。做高可用与容灾检查时使用。"
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 examples:
   - "Assess the reliability of our Functions app"
   - "Set up multi-region failover"
 examples_zh:
   - "评估一下我们 Functions 应用的可靠性"
   - "配置多区域故障转移"
-examples_ar:
-  - "قيّم موثوقية تطبيق Functions لدينا"
-  - "أعدّ التبديل الاحتياطي متعدد المناطق"
 author: Microsoft
 version: 1.1.2
 tags:

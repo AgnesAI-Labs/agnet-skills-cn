@@ -1,23 +1,17 @@
 ---
 name: spring-boot-4-migration
-name_ar: "الترحيل إلى Spring Boot 4"
 name_zh: "Spring Boot 4 迁移"
-description_ar: "رحّل تطبيق Spring Boot 3.x إلى Spring Boot 4.0 (Spring Framework 7، Jackson 3، المبدئات المعيارية، JSpecify). استخدمه فقط لترحيل صريح من Boot 3.x إلى 4، أو لإصلاح إخفاقات البناء أو الاختبار التي يسببها، أو لمراجعته. ليس لترقيات التصحيح في 3.x أو الترقيات من 4.0 إلى 4.1؛ اتبع ملاحظات إصدار Boot المستهدف ودليل الترقية لتلك الحالات. يغطي Maven وGradle (Kotlin DSL، كتالوجات الإصدارات)."
 description: Migrate a Spring Boot 3.x application to Spring Boot 4.0 (Spring Framework 7, Jackson 3, modular starters, JSpecify). Use only for an explicit Boot 3.x to 4 migration, or to fix build or test failures caused by it, or to review one. Not for 3.x patch bumps or 4.0 to 4.1 upgrades; follow the target Boot version release notes and upgrade guide for those. Covers Maven and Gradle (Kotlin DSL, version catalogs).
 description_zh: "把 Spring Boot 3.x 应用迁移到 4.0：Spring Framework 7、Jackson 3、模块化 starter 与 JSpecify；仅用于 3.x→4 的显式迁移、修复其引起的构建/测试失败或评审迁移，不用于 3.x 补丁升级或 4.0→4.1。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Migrate our app to Spring Boot 4"
   - "Fix the build failures after Boot 4 migration"
 examples_zh:
   - "把我们的应用迁到 Spring Boot 4"
   - "修一下迁 Boot 4 后的构建报错"
-examples_ar:
-  - "رحّل تطبيقنا إلى Spring Boot 4"
-  - "أصلح إخفاقات البناء بعد الترحيل إلى Boot 4"
 author: GitHub
 version: 1.0.0
 tags:

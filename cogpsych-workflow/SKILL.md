@@ -1,6 +1,5 @@
 ---
 name: "cogpsych-workflow"
-name_ar: "سير عمل علم النفس المعرفي"
 description: >-
   Use when starting or navigating any Cognitive Psychology (Elsevier) manuscript and you are unsure which sub-skill applies. Use when choosing among manuscript types or returning with a decision letter. Routes by lifecycle stage and contribution type (multi-experiment empirical, experiment-plus-model, modeling-led, theoretical/review), and flags the journal's long-form, model-driven house style and code-transparency expectations. It dispatches; it does not draft content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cogpsych
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use cogpsych workflow for this task
   - Help me apply cogpsych workflow to my current project
 name_zh: "《Cognitive Psychology》项目流程"
-description_ar: "استخدمه عند البدء بمخطوطة Cognitive Psychology (Elsevier) أو التنقل فيها وعند عدم التأكد من المهارة الفرعية المناسبة. استخدمه عند الاختيار بين أنواع المخطوطات أو العودة بخطاب قرار. يوجّه حسب مرحلة دورة الحياة ونوع المساهمة (تجريبية متعددة التجارب، تجربة مع نموذج، قيادة نمذجة، نظرية أو مراجعة)، ويشير إلى الأسلوب المنزلي الطويل القائم على النماذج وتوقعات شفافية الكود. يوزّع المهام؛ ولا يصوغ المحتوى."
 description_zh: "Cognitive Psychology 投稿流程路由：按多实验实证、实验加模型、以建模为主、理论综述等贡献类型和所处阶段，把作者导向对应的 cogpsych-* 子技能，并提醒该刊长篇模型驱动风格与代码透明要求。"
 examples_zh:
   - "刚开始写一篇投 Cognitive Psychology 的稿子，帮我判断贡献类型和下一步技能"
   - "收到 Cognitive Psychology 的决定信了，帮我按流程规划修回路径"
-examples_ar:
-  - "استخدم سير عمل علم النفس المعرفي لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل علم النفس المعرفي على مشروعي الحالي"
 ---
 
 # Cognitive Psychology Workflow Router (cogpsych-workflow)

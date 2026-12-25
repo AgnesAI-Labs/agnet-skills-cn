@@ -1,23 +1,17 @@
 ---
 name: typespec-api-operations
-name_ar: "عمليات API في TypeSpec"
 name_zh: "TypeSpec API 操作"
-description_ar: "أضف عمليات GET وPOST وPATCH وDELETE إلى إضافة TypeSpec API مع التوجيه المناسب والمعاملات وبطاقات Adaptive."
 description: Add GET, POST, PATCH, and DELETE operations to a TypeSpec API plugin with proper routing, parameters, and adaptive cards
 description_zh: "给 TypeSpec API 插件添加 GET/POST/PATCH/DELETE 操作：正确的路由、参数与 Adaptive Cards。要扩展 TypeSpec 插件的接口时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Add a POST operation to this plugin"
   - "Wire a delete endpoint with proper routing"
 examples_zh:
   - "给这个插件加一个 POST 操作"
   - "补一个带正确路由的删除接口"
-examples_ar:
-  - "أضف عملية POST إلى هذه الإضافة"
-  - "اربط نقطة نهاية DELETE بتوجيه مناسب"
 author: GitHub
 version: 1.0.0
 tags:

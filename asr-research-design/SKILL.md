@@ -1,6 +1,5 @@
 ---
 name: "asr-research-design"
-name_ar: "تصميم البحث في ASR"
 description: >-
   Use when defending the research design of an American Sociological Review (ASR) manuscript — causal/observational inference for quantitative and demographic work, case selection and comparison for comparative-historical work, site and informant logic for ethnography, and network/computational designs. ASR judges each tradition on its own terms. Strengthens the design; it does not write code.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - asr
   - research
@@ -18,14 +16,10 @@ examples:
   - Use asr research design for this task
   - Help me apply asr research design to my current project
 name_zh: "《American Sociological Review》研究设计"
-description_ar: "يُستخدم عند الدفاع عن تصميم البحث لمخطوطة American Sociological Review (ASR) — الاستدلال السببي/الرصدي للعمل الكمي والديموغرافي، واختيار الحالات والمقارنة للعمل المقارن-التاريخي، ومنطق الموقع والمخبر للإثنوغرافيا، وتصاميم الشبكات/الحسابية. تحكم ASR على كل تقليد وفق منطقه الخاص. يقوّي التصميم؛ ولا يكتب كودًا."
 description_zh: "为 American Sociological Review 稿件论证研究设计，覆盖定量与人口研究的因果识别、比较历史的案例选择、民族志的田野与报道人逻辑以及网络和计算设计，按各自传统标准加强可信度。"
 examples_zh:
   - "ASR 审稿人质疑我的因果识别，定量设计部分怎么补强？"
   - "帮我为 ASR 的比较历史论文论证案例选择和比较逻辑"
-examples_ar:
-  - "استخدم تصميم البحث في ASR لهذه المهمة"
-  - "ساعدني في تطبيق تصميم البحث في ASR على مشروعي الحالي"
 ---
 
 # Research Design (asr-research-design)

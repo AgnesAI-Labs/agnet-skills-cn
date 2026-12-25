@@ -1,6 +1,5 @@
 ---
 name: "ijoc-contribution-framing"
-name_ar: "تأطير مساهمة IJOC"
 description: >-
   Use when the one-sentence computational/methodological claim of an INFORMS Journal on Computing (IJOC) manuscript is not sharp, or the contribution reads as application rather than computing. Sharpens the "what is new and by how much"; it does not run the experiments that back it.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ijoc
   - contribution
@@ -18,14 +16,10 @@ examples:
   - Use ijoc contribution framing for this task
   - Help me apply ijoc contribution framing to my current project
 name_zh: "《INFORMS Journal on Computing》贡献凝练"
-description_ar: "استخدمه عندما لا يكون الادعاء الحسابي/المنهجي المكوّن من جملة واحدة لمخطوطة في INFORMS Journal on Computing (IJOC) حادًا، أو تُقرأ المساهمة كتطبيق لا كحوسبة. يشحذ «ما الجديد وبكم»؛ ولا يشغّل التجارب التي تدعمه."
 description_zh: "当 INFORMS Journal on Computing（IJOC）稿件的计算或方法论贡献不够锋利、读起来像应用论文时，把它凝练成可证伪的一句话贡献，写清方法新在哪、提升多少、证据来自何种实验，不代跑实验。"
 examples_zh:
   - "我的 IJOC 论文引言读起来像应用成果，帮我提炼出计算方法层面的贡献"
   - "用一句话说清这篇论文比现有方法新在哪、提升多少，按 IJOC 的口吻改写贡献陈述"
-examples_ar:
-  - "استخدم تأطير مساهمة IJOC لهذه المهمة"
-  - "ساعدني في تطبيق تأطير مساهمة IJOC على مشروعي الحالي"
 ---
 
 # Contribution Framing (ijoc-contribution-framing)

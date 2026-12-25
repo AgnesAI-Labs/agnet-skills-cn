@@ -1,6 +1,5 @@
 ---
 name: headspin-migration-skill
-name_ar: "الترحيل من HeadSpin"
 description: >-
   Migrate test automation from HeadSpin to TestMu AI (formerly LambdaTest) in
   any language or framework. Covers HeadSpin per-device Appium and Selenium
@@ -19,7 +18,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - headspin
   - migration
@@ -28,15 +26,11 @@ examples:
   - Use headspin migration skill for this task
   - Help me apply headspin migration skill to my current project
 name_zh: "HeadSpin 迁移至 TestMu AI"
-description_ar: "رحّل أتمتة الاختبار من HeadSpin إلى TestMu AI (سابقًا LambdaTest) بأي لغة أو إطار. يغطي نقاط نهاية Appium وSelenium لكل جهاز في HeadSpin (الرمز في URL) وقدرات headspin: وUser Flows وواجهة automation-config API وhs connect browser لـ Playwright وPuppeteer. استخدمه كلما أراد أحد نقل الاختبارات أو تبديلها أو ترحيلها أو توجيهها من HeadSpin إلى TestMu AI أو LambdaTest، أو سأل عن مكافئ TestMu أو LT:Options لقدرة أو إعداد أو علم CLI أو API من HeadSpin، أو ذكر headspin.io أو /v0/TOKEN/wd/hub أو headspin:capture أو headspin:testName أو headspin:selector أو headspin:quitSession أو automation-config أو hs connect browser، أو أراد خطة ترحيل أو تقديرًا أو PR أو قائمة تحقق لمستودع على HeadSpin، حتى دون كلمة ترحيل."
 description_zh: >-
   将任意语言或框架的自动化测试从 HeadSpin 迁移到 TestMu AI（原 LambdaTest），涵盖设备端点、headspin 能力项、User Flows、automation-config API 和 hs connect browser 的替换方案。
 examples_zh:
   - "把这个仓库里 HeadSpin 的 Appium 端点配置迁移到 TestMu AI"
   - "列出 HeadSpin capabilities 对应的 TestMu AI 写法并生成迁移清单"
-examples_ar:
-  - "استخدم الترحيل من HeadSpin لهذه المهمة"
-  - "ساعدني في تطبيق الترحيل من HeadSpin على مشروعي الحالي"
 ---
 
 # HeadSpin to TestMu AI migration

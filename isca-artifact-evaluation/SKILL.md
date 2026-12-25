@@ -1,6 +1,5 @@
 ---
 name: "isca-artifact-evaluation"
-name_ar: "تقييم المخرجات البحثية ISCA"
 description: >-
   Use when preparing an accepted ISCA paper's artifact for evaluation under the ACM Review and Badging policy — scoping which results are reproducible within evaluator budgets, packaging simulator-heavy workflows others can run, writing the evaluator-facing appendix, and earning badges that print on the paper.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - isca
   - artifact
@@ -18,14 +16,10 @@ examples:
   - Use isca artifact evaluation for this task
   - Help me apply isca artifact evaluation to my current project
 name_zh: "ISCA 产物评估"
-description_ar: "استخدم عند إعداد مخرج ورقة ISCA مقبولة للتقييم وفق سياسة ACM Review and Badging — تحديد النطاق الذي يمكن استنساخه ضمن ميزانيات المقيمين، وتغليف مسارات العمل الكثيفة المحاكاة التي يمكن للآخرين تشغيلها، وكتابة الملحق الموجه للمقيمين، وكسب الشارات التي تُطبع على الورقة."
 description_zh: "为录用的 ISCA 论文准备 ACM 产物评审与徽章申请：根据评审者时间预算界定哪些结果可复现，打包仿真器为主的工作流方便他人运行，撰写面向评审的附录，并争取会印在论文上的 Artifacts Available、Functional、Reusable 等徽章。"
 examples_zh:
   - "ISCA 论文录用了，帮我按 ACM 徽章要求整理 gem5 仿真产物和评审附录"
   - "我们的产物依赖自定义仿真器补丁，怎么打包才能让评审者跑起来？"
-examples_ar:
-  - "استخدم تقييم المخرجات البحثية ISCA لهذه المهمة"
-  - "ساعدني في تطبيق تقييم المخرجات البحثية ISCA على مشروعي الحالي"
 ---
 
 # ISCA Artifact Evaluation

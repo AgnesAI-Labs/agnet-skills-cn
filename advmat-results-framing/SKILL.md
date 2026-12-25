@@ -1,6 +1,5 @@
 ---
 name: "advmat-results-framing"
-name_ar: "تأطير النتائج Advanced Materials"
 description: >-
   Use when an Advanced Materials result is sound but its central advance and significance are not yet sharp, or when a Communication's opening paragraph must double as its abstract. Structures the one-advance narrative; does not run characterization or design figures.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - advmat
   - results
@@ -18,14 +16,10 @@ examples:
   - Use advmat results framing for this task
   - Help me apply advmat results framing to my current project
 name_zh: "《Advanced Materials》结果呈现"
-description_ar: "يُستخدم عندما تكون نتيجة Advanced Materials سليمة لكن تقدمها المركزي وأهميتها غير واضحين بعد، أو عندما يجب أن تعمل فقرة الافتتاح في Communication كملخص أيضًا. يهيكل سرد «التقدم الواحد»؛ ولا ينفّذ التوصيف أو يصمّم الرسوم."
 description_zh: "当 Advanced Materials 的结果扎实但核心进展与意义不够突出时，围绕「一个中心进展」重构叙事，把其余结果组织为支撑证据；也适用于 Communication 需要让开篇段落兼作摘要的情形。"
 examples_zh:
   - "我的数据都有了，但说不出核心进展是什么，帮我理出一条主线"
   - "Communication 的开篇段落要兼作摘要，该怎么写？"
-examples_ar:
-  - "استخدم تأطير النتائج Advanced Materials لهذه المهمة"
-  - "ساعدني في تطبيق تأطير النتائج Advanced Materials على مشروعي الحالي"
 ---
 
 # Advanced Materials Results Framing (advmat-results-framing)

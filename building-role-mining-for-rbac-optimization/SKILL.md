@@ -1,6 +1,5 @@
 ---
 name: "building-role-mining-for-rbac-optimization"
-name_ar: "تنقيب الأدوار لتحسين RBAC"
 description: >-
   Apply bottom-up and top-down role mining techniques, including clustering algorithms and formal concept analysis, to discover optimal RBAC roles from existing user-permission assignments, consolidating overlapping roles and enforcing least privilege. Use when an identity program needs to reduce role explosion or redesign its RBAC role set from access data.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - role
   - mining
@@ -19,14 +17,10 @@ examples:
   - Use building role mining for rbac optimization for this task
   - Help me apply building role mining for rbac optimization to my current project
 name_zh: "RBAC 角色挖掘与优化"
-description_ar: "تطبيق تقنيات تنقيب الأدوار من الأسفل إلى الأعلى ومن الأعلى إلى الأسفل، بما فيها خوارزميات التجميع والتحليل المفهومي الشكلي، لاكتشاف أدوار RBAC المثلى من تعيينات المستخدم-الصلاحية الحالية، وتوحيد الأدوار المتداخلة وفرض أقل الصلاحيات. تُستخدم عندما يحتاج برنامج هوية إلى تقليل تضخم الأدوار أو إعادة تصميم مجموعة أدوار RBAC من بيانات الوصول."
 description_zh: "用自底向上和自顶向下的角色挖掘方法（聚类算法、形式概念分析等），从现有用户权限分配中发现最优 RBAC 角色，合并重叠角色并落实最小权限，解决角色爆炸问题。"
 examples_zh:
   - "拿现有用户权限导出表做角色挖掘，把几千个重叠角色收敛成一套精简 RBAC 角色"
   - "用形式概念分析重新设计我们的 RBAC 角色集，并给出最小权限建议"
-examples_ar:
-  - "استخدم تنقيب الأدوار لتحسين RBAC لهذه المهمة"
-  - "ساعدني في تطبيق تنقيب الأدوار لتحسين RBAC على مشروعي الحالي"
 ---
 
 # Building Role Mining for RBAC Optimization

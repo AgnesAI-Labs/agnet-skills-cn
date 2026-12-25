@@ -1,6 +1,5 @@
 ---
 name: "ase-submission"
-name_ar: "تقديم ASE"
 description: >-
   Use when auditing an ASE (IEEE/ACM Automated Software Engineering) research-track submission for HotCRP readiness, covering the IEEE IEEEtran conference template (ASE 2027) and the 10+2 page budget, double-anonymous review, the Data Availability section, the early-rejection stage before rebuttal, and desk-reject triage before the deadline.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ase
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use ase submission for this task
   - Help me apply ase submission to my current project
 name_zh: "ASE 投稿检查"
-description_ar: "يُستخدم عند تدقيق تقديم مسار البحث في ASE (IEEE/ACM Automated Software Engineering) لجهوزية HotCRP، بما يغطي قالب مؤتمر IEEEtran (ASE 2027) وميزانية 10+2 صفحة والمراجعة مزدوجة إخفاء الهوية وقسم Data Availability ومرحلة الرفض المبكر قبل الرد وفرز الرفض المكتبي قبل الموعد النهائي."
 description_zh: "在把 ASE 研究轨道稿件上传到 HotCRP 前逐项核对：IEEEtran 会议模板、10+2 页预算、双匿名、数据可用性章节、审稿回复前的早期拒稿阶段，以及截止前的桌面拒稿分诊。"
 examples_zh:
   - "帮我按 ASE 2027 的要求核对 10+2 页预算、IEEEtran 模板和双匿名设置"
   - "ASE 投稿前有哪些常见的桌面拒稿原因需要先排查？"
-examples_ar:
-  - "استخدم تقديم ASE لهذه المهمة"
-  - "ساعدني في تطبيق تقديم ASE على مشروعي الحالي"
 ---
 
 # ASE Submission

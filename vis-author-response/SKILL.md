@@ -1,6 +1,5 @@
 ---
 name: "vis-author-response"
-name_ar: "رد المؤلفين في IEEE VIS"
 description: >-
   Use when drafting IEEE VIS author responses across the two-phase review, covering the first-round reviewer discussion, and — distinctively — the conditional-accept second-round revision with its summary-of-changes that maps every required change to a concrete edit and is re-read by the same primary, secondary, and external reviewers under the IEEE TVCG process.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - vis
   - author
@@ -18,14 +16,10 @@ examples:
   - Use vis author response for this task
   - Help me apply vis author response to my current project
 name_zh: "IEEE VIS 审稿回复"
-description_ar: "يُستخدم عند صياغة ردود مؤلفي IEEE VIS خلال المراجعة ذات المرحلتين، ويغطي نقاش المراجعين في الجولة الأولى، وما يميزه — مراجعة الجولة الثانية للقبول المشروط مع ملخص التغييرات الذي يربط كل تغيير مطلوب بتعديل ملموس ويعيد قراءته المراجع الأساسي والثانوي والخارجي نفسه في إطار عملية IEEE TVCG."
 description_zh: "起草 IEEE VIS 作者答复：覆盖两阶段评审中的第一轮审稿人讨论，以及更有特色的有条件录用后第二轮修订——需要提交变更摘要，把每项必改要求对应到具体修改，由原主审、副审和外部审稿人按 IEEE TVCG 流程重读。"
 examples_zh:
   - "IEEE VIS 第一轮审稿意见出来了，帮我写回应审稿人讨论的作者答复"
   - "IEEE VIS 给了 conditional accept，第二轮修订的 summary of changes 怎么写？"
-examples_ar:
-  - "استخدم رد المؤلفين في IEEE VIS لهذه المهمة"
-  - "ساعدني في تطبيق رد المؤلفين في IEEE VIS على مشروعي الحالي"
 ---
 
 # VIS Author Response

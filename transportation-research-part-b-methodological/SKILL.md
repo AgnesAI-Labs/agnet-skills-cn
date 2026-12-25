@@ -1,6 +1,5 @@
 ---
 name: "transportation-research-part-b-methodological"
-name_ar: "مجلة Transportation Research Part B (Methodological)"
 description: >-
   Use when targeting Transportation Research Part B (Methodological) or deciding whether a transportation manuscript fits this venue. Encodes the journal's methodological-flagship fit, the theoretical-contribution bar, the Part B vs. Part A/C/E routing, modeling-and-proof rigor, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - transportation
   - research
@@ -19,14 +17,10 @@ examples:
   - Use transportation research part b methodological for this task
   - Help me apply transportation research part b methodological to my current project
 name_zh: "《Transportation Research Part B: Methodological》期刊匹配"
-description_ar: "يُستخدم عند الاستهداف في مجلة Transportation Research Part B (Methodological) أو تحديد ما إذا كانت مخطوطة نقل تتناسب مع هذا المنبر. يضمّن مدى ملاءمة المجلة الرائدة في المنهجية، وعتبة المساهمة النظرية، وتوجيه Part B مقابل Part A/C/E، وصرامة النمذجة والبرهان، ونمط المجلة، وإعادة التحقق الرسمية من التقديم، واستدلالات الرفض من المكتب."
 description_zh: "判断交通研究稿件是否适合投《Transportation Research Part B: Methodological》。作为 Elsevier 交通研究系列的方法论旗舰，它只认方法论或理论层面的推进（如交通流理论、网络均衡），技能会区分 B 辑与 A/C/E 辑的定位、检查建模与证明严谨度及桌拒风险。"
 examples_zh:
   - "我的交通流理论论文适合投 Transportation Research Part B 还是 Part C？"
   - "按 TRB Methodological 的要求检查我的网络均衡模型的建模和证明"
-examples_ar:
-  - "استخدم مجلة Transportation Research Part B (Methodological) لهذه المهمة"
-  - "ساعدني في تطبيق مجلة Transportation Research Part B (Methodological) على مشروعي الحالي"
 ---
 
 # Transportation Research Part B: Methodological (transportation-research-part-b-methodological)

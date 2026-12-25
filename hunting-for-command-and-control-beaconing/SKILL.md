@@ -1,6 +1,5 @@
 ---
 name: "hunting-for-command-and-control-beaconing"
-name_ar: "صيد إشارات القيادة والتحكم"
 description: >-
   Detect C2 beaconing patterns in network traffic using frequency analysis, jitter detection, and domain reputation to identify compromised endpoints communicating with adversary infrastructure.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - command
   - control
@@ -18,14 +16,10 @@ examples:
   - Use hunting for command and control beaconing for this task
   - Help me apply hunting for command and control beaconing to my current project
 name_zh: "C2 回连心跳狩猎"
-description_ar: "اكشف أنماط إشارات C2 في حركة الشبكة باستخدام تحليل التردد وكشف الاهتزاز وسمعة النطاقات لتحديد نقاط النهاية المخترقة التي تتواصل مع بنية الخصم."
 description_zh: "结合频率分析、抖动检测和域名信誉识别网络流量中的 C2 心跳模式，定位与攻击者基础设施通信的失陷主机，数据源包括代理/防火墙日志、DNS 查询日志、Zeek conn.log 和 NetFlow。"
 examples_zh:
   - "检查 DNS 查询日志里异常周期性的域名请求，确认有没有主机在向 C2 回连"
   - "结合威胁情报和 Zeek 连接日志，排查这台失陷主机的外联 C2 通道"
-examples_ar:
-  - "استخدم صيد إشارات القيادة والتحكم لهذه المهمة"
-  - "ساعدني في تطبيق صيد إشارات القيادة والتحكم على مشروعي الحالي"
 ---
 
 # Hunting for Command and Control Beaconing

@@ -1,6 +1,5 @@
 ---
 name: svgo
-name_ar: "SVGO"
 description: >-
   SVGO is a Node.js tool that optimizes SVG files by removing editor metadata,
   comments and redundant attributes and by shortening paths. Use when asked to
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - svg
   - optimization
@@ -24,15 +22,11 @@ examples:
   - Use svgo for this task
   - Help me apply svgo to my current project
 name_zh: "SVGO 图标压缩"
-description_ar: "SVGO أداة Node.js تحسّن ملفات SVG بإزالة بيانات المحرر والتعليقات والسمات الزائدة وباختصار المسارات. استخدمه عند الطلب لتقليل حجم ملف SVG، أو تنظيف ملفات SVG المصدّرة من Figma أو Illustrator أو Sketch، أو تهيئة إضافات SVGO، أو تحسين الأيقونات في البناء، أو إصلاح ملف SVG تعطّل بعد التحسين (فقدان viewBox أو title أو المعرّفات)."
 description_zh: >-
   用 Node.js 工具 SVGO 优化 SVG 文件，移除编辑器元数据、注释和冗余属性并压缩路径，支持配置插件、批处理和构建集成，也用于排查优化后 viewBox 丢失等问题。
 examples_zh:
   - "用 svgo 批量清理从 Figma 导出的图标并压缩体积"
   - "优化后的 SVG 在页面里颜色错乱，帮我排查是哪个插件导致的"
-examples_ar:
-  - "استخدم SVGO لهذه المهمة"
-  - "ساعدني في تطبيق SVGO على مشروعي الحالي"
 ---
 
 # SVGO

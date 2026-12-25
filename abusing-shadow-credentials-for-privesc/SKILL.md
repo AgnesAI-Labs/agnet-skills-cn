@@ -1,6 +1,5 @@
 ---
 name: "abusing-shadow-credentials-for-privesc"
-name_ar: "استغلال Shadow Credentials للرفع من الصلاحيات"
 description: >-
   Take over Active Directory accounts by writing attacker-controlled public keys to msDS-KeyCredentialLink (Shadow Credentials) with pyWhisker, Whisker, or Certipy, then authenticate via PKINIT to recover the target's NT hash without a password reset. Use when BloodHound shows GenericWrite/GenericAll/AddKeyCredentialLink over a target, as a stealthier alternative to ForceChangePassword, during authorized red-team engagements.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - abusing
   - shadow
@@ -19,14 +17,10 @@ examples:
   - Use abusing shadow credentials for privesc for this task
   - Help me apply abusing shadow credentials for privesc to my current project
 name_zh: "AD 影子凭据提权"
-description_ar: "يسيطر على حسابات Active Directory بكتابة مفاتيح عامة يتحكم بها المهاجم في msDS-KeyCredentialLink (Shadow Credentials) باستخدام pyWhisker أو Whisker أو Certipy، ثم المصادقة عبر PKINIT لاستعادة تجزئة NT للهدف دون إعادة تعيين كلمة المرور. يُستخدم عندما يُظهر BloodHound صلاحيات GenericWrite/GenericAll/AddKeyCredentialLink على هدف، كبديل أكثر خفاءً عن ForceChangePassword، خلال عمليات الاختبار الأحمر المصرح بها."
 description_zh: "利用 pyWhisker、Whisker 或 Certipy 向 Active Directory 对象的 msDS-KeyCredentialLink 写入攻击者公钥（Shadow Credentials），再通过 PKINIT 认证恢复目标 NT 哈希而无需重置密码。当 BloodHound 显示对目标有 GenericWrite、GenericAll 或 AddKeyCredentialLink 权限时，可替代 ForceChangePassword 实现更隐蔽的账号接管。"
 examples_zh:
   - "BloodHound 显示我对 Domain Admins 组有 GenericWrite，用 pyWhisker 写影子凭据拿 NT 哈希"
   - "用 Certipy 往目标账号的 msDS-KeyCredentialLink 添加证书并尝试 PKINIT 认证"
-examples_ar:
-  - "استخدم استغلال Shadow Credentials للرفع من الصلاحيات لهذه المهمة"
-  - "ساعدني في تطبيق استغلال Shadow Credentials للرفع من الصلاحيات على مشروعي الحالي"
 ---
 # Abusing Shadow Credentials for Privilege Escalation
 

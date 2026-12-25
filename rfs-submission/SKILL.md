@@ -1,6 +1,5 @@
 ---
 name: "rfs-submission"
-name_ar: "تقديم RFS"
 description: >-
   Use when running the final pre-submission preflight for a The Review of Financial Studies (RFS) manuscript — the SFS Editorial Express portal, cover letter, formatting, Internet Appendix, submission fee, and SFS norms. Checks readiness; does NOT write the paper or the rebuttal.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - rfs
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use rfs submission for this task
   - Help me apply rfs submission to my current project
 name_zh: "《The Review of Financial Studies》投稿检查"
-description_ar: "استخدمه عند إجراء الفحص النهائي قبل التقديم لمخطوطة The Review of Financial Studies (RFS) — بوابة SFS Editorial Express، وخطاب التغطية، والتنسيق، والملحق الإلكتروني، ورسوم التقديم، وأعراف SFS. يتحقق من الجاهزية؛ ولا يكتب الورقة ولا الرد."
 description_zh: "在 SFS Editorial Express 门户提交《The Review of Financial Studies》（RFS）稿件前的最终核查：投稿信、格式、Internet Appendix、投稿费与 SFS 规范。"
 examples_zh:
   - "这周要提交 RFS 了，帮我按 Editorial Express 的要求做最后检查"
   - "帮我核对 RFS 投稿需要哪些文件、投稿费是多少"
-examples_ar:
-  - "استخدم تقديم RFS لهذه المهمة"
-  - "ساعدني في تطبيق تقديم RFS على مشروعي الحالي"
 ---
 
 # Submission Preflight (rfs-submission)

@@ -1,6 +1,5 @@
 ---
 name: firecrawl
-name_ar: "كشط المواقع بـ Firecrawl"
 description: >-
   Convert any website into clean, structured data with Firecrawl — API-first web
   scraping service. Use when someone asks to "turn a website into markdown",
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 tags:
   - scraping
   - firecrawl
@@ -25,15 +23,11 @@ examples:
   - Use firecrawl for this task
   - Help me apply firecrawl to my current project
 name_zh: "Firecrawl 网页抓取"
-description_ar: "تحويل أي موقع ويب إلى بيانات نظيفة ومنظّمة باستخدام Firecrawl — خدمة كشط ويب تعتمد أولًا على API. يُستخدم عندما يُطلب «تحويل موقع إلى Markdown» أو «كشط موقع لنموذج لغوي كبير» أو «Firecrawl» أو «استخراج محتوى الموقع كنص نظيف» أو «الزحف والتحويل إلى بيانات منظمة» أو «كشط موقع لـ RAG». يغطي كشط صفحة واحدة وزحف الموقع بالكامل والاستخراج المنظم والناتج الجاهز للنماذج اللغوية."
 description_zh: >-
   使用 Firecrawl 把任意网站转换为适合大语言模型的干净数据，支持单页抓取、整站爬取、结构化提取、搜索和批量抓取，可渲染 JavaScript、处理代理与反爬，并解析在线 PDF 和 DOCX。
 examples_zh:
   - "用 Firecrawl 把这个产品文档站点整站爬成 Markdown 做知识库"
   - "帮我写段脚本定时抓取竞争对手定价页的结构化数据"
-examples_ar:
-  - "استخدم كشط المواقع بـ Firecrawl لهذه المهمة"
-  - "ساعدني في تطبيق كشط المواقع بـ Firecrawl على مشروعي الحالي"
 ---
 
 # Firecrawl

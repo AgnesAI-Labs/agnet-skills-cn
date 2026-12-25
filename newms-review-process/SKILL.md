@@ -1,6 +1,5 @@
 ---
 name: "newms-review-process"
-name_ar: "عملية مراجعة NM&S"
 description: >-
   Use when anticipating how a New Media & Society (NM&S) manuscript will be judged — anonymous (double-anonymized) peer review, what interdisciplinary referees weigh, and the decision categories. Sets expectations; it does not write the paper or the response letter.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - newms
   - review
@@ -18,14 +16,10 @@ examples:
   - Use newms review process for this task
   - Help me apply newms review process to my current project
 name_zh: "《New Media & Society》审稿流程"
-description_ar: "استخدمه عند توقّع كيفية الحكم على مخطوطة New Media & Society (NM&S) — مراجعة الأقران المجهولة (مزدوجة التعمية)، وما يزنه المحكّمون متعددو التخصصات، وفئات القرار. يضع التوقعات؛ ولا يكتب الورقة أو خطاب الرد."
 description_zh: "说明《New Media & Society》的严格双向匿名评审如何运作、跨学科审稿人看重什么，以及同类期刊的决定类别；既可投稿前预判质疑，也能在收到决定信后判断是否值得修改。适合评估该刊的筛选难度与投入产出时参考，不代写论文或回复信。"
 examples_zh:
   - "NM&S 的审稿有多严？投稿前帮我按审稿人可能的质疑压测一遍"
   - "收到 New Media & Society 的决定信，该怎么理解各条意见的分量？"
-examples_ar:
-  - "استخدم عملية مراجعة NM&S لهذه المهمة"
-  - "ساعدني في تطبيق عملية مراجعة NM&S على مشروعي الحالي"
 ---
 
 # Review Process (newms-review-process)

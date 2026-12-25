@@ -1,6 +1,5 @@
 ---
 name: "sosp-artifact-evaluation"
-name_ar: "تقييم المخرجات في SOSP"
 description: >-
   Use when preparing a SOSP artifact for the post-acceptance evaluation run by the sysartifacts community, registering within days of notification, packaging for the cooperative review process, and targeting the ACM badges — Artifacts Available, Artifacts Evaluated Functional, and Artifacts Evaluated Reusable.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - sosp
   - artifact
@@ -18,14 +16,10 @@ examples:
   - Use sosp artifact evaluation for this task
   - Help me apply sosp artifact evaluation to my current project
 name_zh: "ACM SOSP 产物评估"
-description_ar: "استخدمه عند تجهيز مخرجات SOSP لتقييم ما بعد القبول الذي تديره مجموعة sysartifacts، والتسجيل خلال أيام من الإشعار، والتجهيز لعملية المراجعة التعاونية، واستهداف شارات ACM — Artifacts Available وArtifacts Evaluated Functional وArtifacts Evaluated Reusable."
 description_zh: "准备 SOSP 录用后的产物评审：在收到通知后数日内注册 sysartifacts 社区评审，按协作评审方式打包代码和数据，争取 Artifacts Available、Functional 与 Reusable 三项 ACM 徽章。"
 examples_zh:
   - "SOSP 论文录用了，帮我按 sysartifacts 要求打包 artifact 并注册"
   - "SOSP 的 artifact 评审要冲哪几个 ACM 徽章，帮我列准备清单"
-examples_ar:
-  - "استخدم تقييم المخرجات في SOSP لهذه المهمة"
-  - "ساعدني في تطبيق تقييم المخرجات في SOSP على مشروعي الحالي"
 ---
 
 # SOSP Artifact Evaluation

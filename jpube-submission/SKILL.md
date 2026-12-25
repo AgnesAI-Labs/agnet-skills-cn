@@ -1,6 +1,5 @@
 ---
 name: "jpube-submission"
-name_ar: "التقديم إلى JPubE"
 description: >-
   Use when running the final pre-submission preflight for the Journal of Public Economics (JPubE) via Editorial Manager — the US$165 submission fee (US$82.50 student / waived on transfer), single-anonymized review, 250-word abstract, author-date references, editable source files, SSRN option, and AI disclosure. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jpube
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use jpube submission for this task
   - Help me apply jpube submission to my current project
 name_zh: "《Journal of Public Economics》投稿检查"
-description_ar: "استخدم هذه المهارة عند إجراء فحص ما قبل التقديم النهائي إلى مجلة الاقتصاد العام (JPubE) عبر Editorial Manager — رسوم التقديم 165 دولاراً أمريكياً (82.50 دولاراً للطلاب / الإعفاء عند التحويل)، والمراجعة أحادية التعمية، وملخص من 250 كلمة، والمراجع بنظام المؤلف-التاريخ، وملفات المصدر القابلة للتحرير، وخيار SSRN، وإفصاح الذكاء الاصطناعي. فحوصات نهائية؛ ولا تكتب المحتوى."
 description_zh: "JPubE 经 Editorial Manager 投稿前的最终核对：165 美元投稿费（学生 82.5 美元，转投可免）、单匿名评审、250 词摘要、作者-年份参考文献、可编辑源文件、SSRN 选项和 AI 使用披露。只查格式与手续，不负责内容。"
 examples_zh:
   - "明天投 JPubE，帮我把摘要字数、参考文献格式和投稿费减免核对一遍"
   - "我是学生，投稿费能减半吗？投稿系统还需要哪些文件"
-examples_ar:
-  - "استخدم التقديم إلى JPubE لهذه المهمة"
-  - "ساعدني في تطبيق التقديم إلى JPubE على مشروعي الحالي"
 ---
 
 # Submission Preflight (jpube-submission)

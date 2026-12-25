@@ -1,6 +1,5 @@
 ---
 name: seo-keyword-cluster-builder
-name_ar: "باني مجموعات الكلمات المفتاحية"
 description: >-
   Group related keywords into topic clusters. Create content hub architecture
   recommendations and internal linking strategies.
@@ -10,7 +9,6 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - seo
   - keyword
@@ -20,15 +18,11 @@ examples:
   - Use seo keyword cluster builder for this task
   - Help me apply seo keyword cluster builder to my current project
 name_zh: "SEO 关键词聚类"
-description_ar: "يجمع الكلمات المفتاحية ذات الصلة في مجموعات موضوعية. ينشئ توصيات لهيكلية مركز المحتوى واستراتيجيات الربط الداخلي."
 description_zh: >-
   将相关关键词归组为主题聚类，规划支柱内容与内容枢纽架构，并设计站内链接策略以提升搜索可见度。
 examples_zh:
   - "把这批关于 CRM 的关键词整理成主题聚类，并规划支柱页面"
   - "根据关键词聚类设计一套站内链接和内链策略"
-examples_ar:
-  - "استخدم باني مجموعات الكلمات المفتاحية لهذه المهمة"
-  - "ساعدني في تطبيق باني مجموعات الكلمات المفتاحية على مشروعي الحالي"
 ---
 
 # Seo Keyword Cluster Builder

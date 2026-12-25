@@ -1,8 +1,6 @@
 ---
 name: literature-research-notes
-name_ar: "ملاحظات قراءة الأدبيات البحثية"
 name_zh: 论文精读笔记
-description_ar: "أجرِ قراءة سريعة أو قراءة متأنية معمقة لورقة بحثية واحدة، مع تقطير أسئلة البحث وأساليب البحث ونتائج البيانات والاستنتاجات الأساسية وحدود البحث، وتوثيق مواضع المصدر للمحتوى الرئيسي. يساعد الطلاب والباحثين على استيعاب نقاط الورقة الرئيسية سريعًا وإعداد ملاحظات قراءة موثقة وقابلة للتحقق."
 description: >-
   Conduct quick skimming or in-depth close reading of a single paper, distilling the
   research questions, research methods, data results, core conclusions, and research
@@ -14,11 +12,8 @@ description_zh: >-
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 examples_zh:
   - 精读我刚贴的这一段，判断能不能写进作业。
-examples_ar:
-  - "اقرأ المقطع الذي لصقته للتو قراءة متأنية واحكم هل يمكن إدراجه في ورقي."
 examples:
   - Close-read the passage I just pasted and judge whether it can go into my paper.
 license: MIT

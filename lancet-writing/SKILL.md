@@ -1,6 +1,5 @@
 ---
 name: "lancet-writing"
-name_ar: "كتابة مقالات The Lancet"
 description: >-
   Use to structure and hold the length of a Lancet Article main text — Introduction, Methods, Results, Discussion (up to 3500 words; 4500 for RCTs), the Research in context panel, a limited reference list (30), and a cautious, globally minded Discussion that does not overstate.
 author: "brycewang-stanford"
@@ -9,21 +8,16 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - lancet
 examples:
   - Use lancet writing for this task
   - Help me apply lancet writing to my current project
 name_zh: "《The Lancet》写作结构"
-description_ar: "استخدم هذه المهارة لهيكلة النص الرئيسي لمقال في The Lancet وضبط طوله — Introduction وMethods وResults وDiscussion (حتى 3500 كلمة؛ 4500 للتجارب المعشاة)، ولوحة Research in context، وقائمة مراجع محدودة (30)، ومناقشة حذرة ذات منظور عالمي لا تبالغ."
 description_zh: "组织结构并控制《The Lancet》原创研究正文篇幅，采用 Introduction、Methods、Results、Discussion 结构，正文不超过 3500 词（随机对照试验 4500 词），附 Research in context 栏目，参考文献限 30 条，讨论保持谨慎且具全球视野。"
 examples_zh:
   - "帮我把这篇柳叶刀正文压到 3500 词以内并保留结构"
   - "我的讨论部分夸大了结论，帮我改成更谨慎的柳叶刀写法"
-examples_ar:
-  - "استخدم كتابة مقالات The Lancet لهذه المهمة"
-  - "ساعدني في تطبيق كتابة مقالات The Lancet على مشروعي الحالي"
 ---
 
 # Main-Text Writing & Structure (lancet-writing)

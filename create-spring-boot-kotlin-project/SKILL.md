@@ -1,23 +1,17 @@
 ---
 name: create-spring-boot-kotlin-project
-name_ar: "إنشاء مشروع Spring Boot Kotlin"
 name_zh: "Spring Boot Kotlin 脚手架"
-description_ar: "أنشئ هيكل مشروع Spring Boot Kotlin"
 description: Create Spring Boot Kotlin Project Skeleton
 description_zh: "创建 Spring Boot Kotlin 项目骨架，前置要求 Java 21、Docker 与 Docker Compose。要新建 Spring Boot + Kotlin 应用时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Create a Spring Boot Kotlin skeleton"
   - "Set up a new Kotlin Spring project"
 examples_zh:
   - "搭一个 Spring Boot Kotlin 骨架"
   - "新建一个 Kotlin 的 Spring 项目"
-examples_ar:
-  - "أنشئ هيكل Spring Boot Kotlin"
-  - "أعدّ مشروع Kotlin Spring جديداً"
 author: GitHub
 version: 1.0.0
 tags:

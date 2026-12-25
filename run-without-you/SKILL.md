@@ -1,6 +1,5 @@
 ---
 name: run-without-you
-name_ar: "تشغيل الوكيل المُدار بدون حضورك"
 description: >-
   Use when a graded managed agent should run on a schedule, on an event trigger
   or on demand ('run it every morning'). Validates cron with cron_validator.py
@@ -11,7 +10,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - cma
   - deployment
@@ -23,15 +21,11 @@ examples:
   - Use run without you for this task
   - Help me apply run without you to my current project
 name_zh: "智能体无人值守调度"
-description_ar: "يُستخدم عندما يجب أن يعمل وكيل مُدار مُقدَّر وفق جدول أو محفز حدث أو عند الطلب («شغّله كل صباح»). يتحقق من cron باستخدام cron_validator.py ويبني النشر باستخدام deployment_builder.py."
 description_zh: >-
   将可评分的托管智能体部署为定时、事件触发或按需运行，校验 cron 表达式并生成带评分 rubric 的部署配置，让智能体在无人值守时反复执行并自我评分。
 examples_zh:
   - "帮我设置一个每天早上 8 点运行的智能体任务"
   - "把这个评审智能体配成定时触发，每次运行自动打分"
-examples_ar:
-  - "استخدم تشغيل الوكيل المُدار بدون حضورك لهذه المهمة"
-  - "ساعدني في تطبيق تشغيل الوكيل المُدار بدون حضورك على مشروعي الحالي"
 ---
 
 # Phase 4 — Run Without You (the recurring loop)

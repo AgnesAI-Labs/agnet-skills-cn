@@ -1,6 +1,5 @@
 ---
 name: ra-qm-skills
-name_ar: "توجيه مهارات الجودة والامتثال التنظيمي"
 description: >-
   Router for regulatory and quality skills: ISO 13485, MDR, FDA, ISO 14971,
   CAPA, ISO 27001, ISO 42001, EU AI Act, GDPR, SOC 2. Use whenever a compliance
@@ -11,7 +10,6 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - regulatory
   - quality-management
@@ -23,15 +21,11 @@ examples:
   - Use ra qm skills for this task
   - Help me apply ra qm skills to my current project
 name_zh: "法规质量技能路由"
-description_ar: "موجّه لمهارات الامتثال والجودة: ISO 13485، وMDR، وFDA، وISO 14971، وCAPA، وISO 27001، وISO 42001، وقانون الذكاء الاصطناعي الأوروبي، وGDPR، وSOC 2. استخدمه كلما لم يناسب طلب امتثال أي مهارة واحدة."
 description_zh: >-
   医疗科技与健康科技组织的合规技能路由，根据请求分发到 ISO 13485、MDR、FDA、ISO 14971、CAPA、ISO 27001、EU AI Act、GDPR、SOC 2 等 15 个合规技能之一。
 examples_zh:
   - "我们要把 AI 医疗器械卖到欧盟，应该先看哪些合规要求"
   - "这个请求同时涉及 GDPR 和 ISO 27001，帮我判断该用哪个合规技能"
-examples_ar:
-  - "استخدم توجيه مهارات الجودة والامتثال التنظيمي لهذه المهمة"
-  - "ساعدني في تطبيق توجيه مهارات الجودة والامتثال التنظيمي على مشروعي الحالي"
 ---
 
 # Regulatory Affairs & Quality Management Skills — Router

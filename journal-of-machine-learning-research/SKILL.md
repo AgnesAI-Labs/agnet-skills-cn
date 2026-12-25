@@ -1,6 +1,5 @@
 ---
 name: "journal-of-machine-learning-research"
-name_ar: "دليل التقديم إلى مجلة أبحاث التعلم الآلي (JMLR)"
 description: >-
   Use when targeting Journal of Machine Learning Research (JMLR) or deciding whether a machine learning methods or theory manuscript fits this open-access venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - machine
@@ -19,14 +17,10 @@ examples:
   - Use journal of machine learning research for this task
   - Help me apply journal of machine learning research to my current project
 name_zh: "《Journal of Machine Learning Research》期刊匹配"
-description_ar: "استخدم هذه المهارة عند استهداف مجلة أبحاث التعلم الآلي (JMLR) أو عند تحديد ما إذا كانت مخطوطة في أساليب التعلم الآلي أو نظريته تناسب هذه المجلة المفتوحة الوصول تناسب هذه المجلة. تضمّن ملاءمة المجلة، وصياغة الإطار، ومعيار المنهج والأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، ومبادئ الرفض المكتبي."
 description_zh: "判断机器学习方法与理论稿件是否契合 JMLR 的开放获取、学会主办与档案式定位，强调严格方法、理论、开放代码和长期科学贡献而非快速刷榜，帮助定位贡献并完成体例、格式与投稿前核查。"
 examples_zh:
   - "这篇新的优化算法理论稿适合投 JMLR 吗？"
   - "投 JMLR 前检查代码开放和档案式贡献定位"
-examples_ar:
-  - "استخدم دليل التقديم إلى مجلة أبحاث التعلم الآلي (JMLR) لهذه المهمة"
-  - "ساعدني في تطبيق دليل التقديم إلى مجلة أبحاث التعلم الآلي (JMLR) على مشروعي الحالي"
 ---
 
 # Journal of Machine Learning Research (journal-of-machine-learning-research)

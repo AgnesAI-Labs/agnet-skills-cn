@@ -1,6 +1,5 @@
 ---
 name: "jmf-submission"
-name_ar: "التقديم — JMF"
 description: >-
   Use when running the final pre-submission preflight for the Journal of Marriage and Family (JMF) — format selection (article vs. brief report), double-blind anonymization, page limit, structured abstract, modified APA, bias-free language, data availability statement, and the Wiley Research Exchange portal (migrated from ScholarOne). Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jmf
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use jmf submission for this task
   - Help me apply jmf submission to my current project
 name_zh: "《Journal of Marriage and Family》投稿检查"
-description_ar: "استخدمها عند إجراء الفحص النهائي قبل التقديم إلى Journal of Marriage and Family (JMF) — اختيار التنسيق (مقال مقابل تقرير موجز)، والإخفاء مزدوج التعمية، وحد الصفحات، والملخص المهيكل، وAPA المعدّل، واللغة الخالية من التحيز، وبيان توفر البيانات، وبوابة Wiley Research Exchange (المنتقلة من ScholarOne). فحوصات نهائية؛ ولا تصوغ المحتوى."
 description_zh: "逐项核对《Journal of Marriage and Family》（JMF）投稿前的最后事项：选正文还是简报（brief report）、双盲匿名是否彻底、页数上限、结构化摘要、修改版 APA 格式、无偏见用语、数据可用性声明，以及自 2025 年起使用的 Wiley Research Exchange 投稿系统。"
 examples_zh:
   - "明天要投 JMF，帮我做一次双盲匿名和结构化摘要的最后检查"
   - "Wiley Research Exchange 投稿要准备哪些文件，匿名标题页和致谢怎么处理？"
-examples_ar:
-  - "استخدم التقديم — JMF لهذه المهمة"
-  - "ساعدني في تطبيق التقديم — JMF على مشروعي الحالي"
 ---
 
 # Submission Preflight (jmf-submission)

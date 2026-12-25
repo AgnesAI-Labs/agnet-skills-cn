@@ -1,6 +1,5 @@
 ---
 name: video-content-strategist
-name_ar: "استراتيجي محتوى الفيديو"
 description: >-
   Use for video strategy, scripts, YouTube SEO, short-form pipelines (Reels,
   TikTok, Shorts) or turning long content into video, before scripting. Sets
@@ -11,7 +10,6 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - video
   - content
@@ -20,15 +18,11 @@ examples:
   - Use video content strategist for this task
   - Help me apply video content strategist to my current project
 name_zh: "视频内容策略"
-description_ar: "يُستخدم لاستراتيجية الفيديو والنصوص وتحسين محركات البحث على YouTube وخطوط المحتوى القصير (Reels وTikTok وShorts) أو تحويل المحتوى الطويل إلى فيديو، قبل كتابة النص. يحدد الخطافات والهيكل وإعادة التوظيف لكل منصة."
 description_zh: >-
   制定视频内容策略与频道规划，涵盖细分定位、内容支柱、YouTube SEO 关键词、开场钩子与脚本结构，以及把长内容拆解为 Reels、TikTok、Shorts 等平台短视频的复用流程。
 examples_zh:
   - "帮我给一个编程教学频道做 90 天启动计划，包括内容支柱和 YouTube 关键词"
   - "把这期 20 分钟的播客拆成 5 条短视频，分别设计开场钩子"
-examples_ar:
-  - "استخدم استراتيجي محتوى الفيديو لهذه المهمة"
-  - "ساعدني في تطبيق استراتيجي محتوى الفيديو على مشروعي الحالي"
 ---
 
 # Video Content Strategist

@@ -1,6 +1,5 @@
 ---
 name: polars
-name_ar: "Polars"
 description: >-
   High-performance DataFrame library for Python ETL, analytics, and pandas
   migration. It supports expression-based data manipulation with lazy query
@@ -12,22 +11,17 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - polars
 examples:
   - Use polars for this task
   - Help me apply polars to my current project
 name_zh: "Polars 高性能数据框"
-description_ar: "مكتبة DataFrame عالية الأداء لـ Python في ETL والتحليلات والترحيل من pandas. تدعم معالجة البيانات القائمة على التعبيرات مع تحسين الاستعلامات المؤجلة والتنفيذ المتوازي والمعالجة المتدفقة خارج الذاكرة والتوافق مع Arrow والتنفيذ الاختياري على GPU."
 description_zh: >-
   高性能列式 DataFrame 库，面向 Python ETL、数据分析与 pandas 迁移，支持表达式 API、惰性查询优化、并行执行、流式外存处理、Arrow 互操作以及可选的 GPU 加速。
 examples_zh:
   - "帮我把这段 pandas 代码迁移成 Polars，并用 lazy 模式优化查询"
   - "用 Polars 流式处理这个 50GB 的 CSV，做分组聚合和窗口计算"
-examples_ar:
-  - "استخدم Polars لهذه المهمة"
-  - "ساعدني في تطبيق Polars على مشروعي الحالي"
 ---
 
 # Polars

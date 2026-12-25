@@ -1,6 +1,5 @@
 ---
 name: google-workspace-cli
-name_ar: "Google Workspace CLI"
 description: >-
   Use for Google Workspace admin or automation from the gws CLI (Gmail, Drive,
   Sheets, Calendar, Docs, Chat, Tasks). Sets up auth with auth_setup_guide.py,
@@ -12,7 +11,6 @@ license: MIT
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 tags:
   - google
   - workspace
@@ -21,15 +19,11 @@ examples:
   - Use google workspace cli for this task
   - Help me apply google workspace cli to my current project
 name_zh: "Google Workspace CLI 管理"
-description_ar: "استخدمه لإدارة Google Workspace أو أتمتته من أداة gws CLI (Gmail وDrive وSheets وCalendar وDocs وChat وTasks). يضبط المصادقة باستخدام auth_setup_guide.py، ويشخّص بـ gws_doctor.py، وينفّذ الوصفات بـ gws_recipe_runner.py، ويدقّق الأمان بـ workspace_audit.py."
 description_zh: >-
   使用开源 gws CLI 管理 Google Workspace，涵盖 Gmail、Drive、Sheets、Calendar、Docs、Chat 和 Tasks，附带认证配置、诊断、配方执行和安全审计脚本。
 examples_zh:
   - "用 gws CLI 给团队发一封邮件，并列出 Drive 里最近修改的文件。"
   - "配置 gws 的 OAuth 认证，然后做一次 Workspace 安全审计。"
-examples_ar:
-  - "استخدم Google Workspace CLI لهذه المهمة"
-  - "ساعدني في تطبيق Google Workspace CLI على مشروعي الحالي"
 ---
 
 # Google Workspace CLI

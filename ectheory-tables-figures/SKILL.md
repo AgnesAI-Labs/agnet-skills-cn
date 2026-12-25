@@ -1,6 +1,5 @@
 ---
 name: "ectheory-tables-figures"
-name_ar: "جداول ورسوم Econometric Theory"
 description: >-
   Use for the exhibits in an Econometric Theory (ET) paper — Monte Carlo size/power/coverage tables, finite-sample and limit-behavior plots, with self-contained notes, ET figure-format specs (TIFF/EPS/PDF), and legibility at 50% reduction.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ectheory
   - tables
@@ -18,14 +16,10 @@ examples:
   - Use ectheory tables figures for this task
   - Help me apply ectheory tables figures to my current project
 name_zh: "《Econometric Theory》图表制作"
-description_ar: "استخدمها لمعروضات ورقة Econometric Theory (ET) — جداول حجم/قوة/تغطية مونتي كارلو، ورسوم العينات المنتهية والسلوك الحدّي، بملاحظات مكتفية ذاتيًا، ومواصفات تنسيق رسوم ET (TIFF/EPS/PDF)، والوضوح عند التخفيض 50%."
 description_zh: "为 Econometric Theory 论文制作展示材料：Monte Carlo 检验水平、功效与覆盖率表格，有限样本分布和收敛到极限的图，并附自足注释、符合 ET 的 TIFF/EPS/PDF 图像规格、缩小 50% 后仍清晰可读。"
 examples_zh:
   - "把这批 Monte Carlo 模拟结果整理成 Econometric Theory 风格的水平、功效和覆盖率表格"
   - "帮我检查这几张收敛性图的 TIFF 分辨率和注释在缩印后是否还看得清"
-examples_ar:
-  - "استخدم جداول ورسوم Econometric Theory لهذه المهمة"
-  - "ساعدني في تطبيق جداول ورسوم Econometric Theory على مشروعي الحالي"
 ---
 
 # Tables & Figures (ectheory-tables-figures)

@@ -1,6 +1,5 @@
 ---
 name: "socs-abstract-keywords"
-name_ar: "ملخص وكلمات مفتاحية في 《社会学研究》"
 description: >-
   Use to write the abstract and keywords for 《社会学研究》 (Sociological Studies) per the journal's norms — Chinese abstract ≤ 200 characters, 3–5 Chinese keywords, English abstract ≤ 150 words, leading with the sociological problematic and the mechanism/concept rather than background. Facts from resources/journal-profile.md.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - socs
   - abstract
@@ -18,14 +16,10 @@ examples:
   - Use socs abstract keywords for this task
   - Help me apply socs abstract keywords to my current project
 name_zh: "《社会学研究》摘要与关键词"
-description_ar: "استخدمه لكتابة الملخص والكلمات المفتاحية لمجلة 《社会学研究》(Sociological Studies) وفق معاييرها — ملخص صيني ≤ 200 حرف، و3–5 كلمات مفتاحية صينية، وملخص إنجليزي ≤ 150 كلمة، يبدأ بالإشكالية السوسيولوجية والآلية/المفهوم لا بالخلفية. الحقائق من resources/journal-profile.md."
 description_zh: "撰写《社会学研究》要求的中英文摘要与关键词：中文摘要不超过 200 字、关键词 3–5 个、英文摘要不超过 150 词，开篇直给社会学问题意识与核心机制或概念，不先铺背景套话。"
 examples_zh:
   - "帮我按《社会学研究》的字数要求重写这篇稿子的摘要和关键词"
   - "我的中文摘要写成背景介绍了，帮我改成问题意识前置的写法"
-examples_ar:
-  - "استخدم ملخص وكلمات مفتاحية في 《社会学研究》 لهذه المهمة"
-  - "ساعدني في تطبيق ملخص وكلمات مفتاحية في 《社会学研究》 على مشروعي الحالي"
 ---
 
 # 摘要与关键词（socs-abstract-keywords）

@@ -1,6 +1,5 @@
 ---
 name: infographics
-name_ar: "إنفوجرافيك"
 description: >-
   Creates and reviews infographics with Nano Banana 2 via OpenRouter. Use for
   statistical summaries, timelines, comparisons, processes, and visual
@@ -13,22 +12,17 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - infographics
 examples:
   - Use infographics for this task
   - Help me apply infographics to my current project
 name_zh: "信息图生成与评审"
-description_ar: "ينشئ ويراجع الإنفوجرافيك باستخدام Nano Banana 2 عبر OpenRouter. يُستخدم للملخصات الإحصائية والخطوط الزمنية والمقارنات والعمليات والتفسيرات البصرية ببيانات مقدَّمة أو بحث Sonar اختياري. يدعم عشرة تخطيطات وثمانية إعدادات أنماط مسبقة وصورًا مرجعية ونقاط بداية ألوان يمكن الوصول إليها."
 description_zh: >-
   通过 OpenRouter 调用 Nano Banana 2 生成并评审信息图，适合统计摘要、时间线、对比和流程说明，支持十种布局、八种风格预设、参考图、无障碍配色以及可选的 Sonar 联网调研。
 examples_zh:
   - "根据这份季度销售数据生成一张对比不同渠道增长的信息图"
   - "把公司发展历程做成一条带关键里程碑的时间线信息图，配色要色盲友好"
-examples_ar:
-  - "استخدم إنفوجرافيك لهذه المهمة"
-  - "ساعدني في تطبيق إنفوجرافيك على مشروعي الحالي"
 ---
 
 # Infographics

@@ -1,6 +1,5 @@
 ---
 name: "cscw-topic-selection"
-name_ar: "اختيار موضوع CSCW"
 description: >-
   Use when deciding whether a project belongs at CSCW — is the group, community, or organization the real unit of analysis? — and running the routing decision against CHI, ICWSM, DIS, GROUP, TOCHI, and social-science journals before any drafting or platform account setup begins.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cscw
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use cscw topic selection for this task
   - Help me apply cscw topic selection to my current project
 name_zh: "ACM CSCW 选题定位"
-description_ar: "استخدمه عند تقرير ما إذا كان مشروع ينتمي إلى CSCW — هل المجموعة أو المجتمع أو المنظمة هي وحدة التحليل الحقيقية؟ — وتشغيل قرار التوجيه مقابل CHI وICWSM وDIS وGROUP وTOCHI والمجلات الاجتماعية قبل أي صياغة أو إعداد حساب منصة."
 description_zh: "判断一个项目是否属于 CSCW：核心检验不是“涉及人和计算机”，而是分析是否发生在群体、社区、组织或网络层面。动笔或建账号前先跑单位分析测试，并在 CSCW 与 CHI、ICWSM、DIS、GROUP、TOCHI 及社会科学期刊之间做去向判断。"
 examples_zh:
   - "我这个研究是个人用户行为分析，适合投 CSCW 还是 CHI？"
   - "帮我用群体层面的单位分析标准判断这个协作平台项目该不该投 CSCW"
-examples_ar:
-  - "استخدم اختيار موضوع CSCW لهذه المهمة"
-  - "ساعدني في تطبيق اختيار موضوع CSCW على مشروعي الحالي"
 ---
 
 # CSCW Topic Selection

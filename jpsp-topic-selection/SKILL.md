@@ -1,6 +1,5 @@
 ---
 name: "jpsp-topic-selection"
-name_ar: "اختيار الموضوع في JPSP"
 description: >-
   Use when judging whether a personality/social-psychology project fits the Journal of Personality and Social Psychology (JPSP) and — critically — which of the three independently edited sections (ASC, IRGP, PPID) it belongs to. Tests theoretical-contribution fit and section choice; it does not generate research ideas.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jpsp
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use jpsp topic selection for this task
   - Help me apply jpsp topic selection to my current project
 name_zh: "《Journal of Personality and Social Psychology》选题定位"
-description_ar: "استخدم هذه المهارة عند الحكم على مدى ملاءمة مشروع في الشخصية أو علم النفس الاجتماعي لمجلة الشخصية وعلم النفس الاجتماعي (JPSP) — والأهم — تحديد أي من الأقسام الثلاثة المستقلة التحرير (ASC وIRGP وPPID) ينتمي إليه. تختبر ملاءمة المساهمة النظرية واختيار القسم؛ ولا تولّد أفكاراً بحثية."
 description_zh: "判断人格与社会心理学项目是否达到 JPSP 的长篇多研究标准，并选出正确栏目 ASC、IRGP 或 PPID；三个栏目独立编辑，选错栏目容易导致直接改投或拒稿。只做契合度与栏目判断，不负责产出研究点子。"
 examples_zh:
   - "我的社会心理学项目该投 JPSP 的 ASC、IRGP 还是 PPID"
   - "这个单研究结果够不够 JPSP 的多研究表明标准，还是更适合短报告期刊"
-examples_ar:
-  - "استخدم اختيار الموضوع في JPSP لهذه المهمة"
-  - "ساعدني في تطبيق اختيار الموضوع في JPSP على مشروعي الحالي"
 ---
 
 # Topic Selection & Section Fit (jpsp-topic-selection)

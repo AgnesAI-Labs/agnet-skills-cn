@@ -1,6 +1,5 @@
 ---
 name: "icra-topic-selection"
-name_ar: "اختيار موضوع ICRA"
 description: >-
   Use when deciding whether a robotics project belongs at ICRA, choosing between a direct ICRA submission and the RA-L journal route with conference presentation, or re-routing to IROS, RSS, CoRL, T-RO, HRI, or CASE based on contribution type, evidence shape, and the embodiment test.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - icra
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use icra topic selection for this task
   - Help me apply icra topic selection to my current project
 name_zh: "ICRA 选题定位"
-description_ar: "استخدمه عند تحديد ما إذا كان مشروع روبوتات ينتمي إلى ICRA، أو الاختيار بين تقديم مباشر إلى ICRA ومسار مجلة RA-L مع عرض في المؤتمر، أو إعادة التوجيه إلى IROS أو RSS أو CoRL أو T-RO أو HRI أو CASE بحسب نوع المساهمة وشكل الدليل واختبار التجسيد."
 description_zh: "在动手排版前为机器人项目选路：判断工作是否符合 ICRA 定位，在 ICRA 直接投稿与带会议报告的 RA-L 期刊路径之间选择，或根据贡献类型、证据形态和实体化检验分流到 IROS、RSS、CoRL、T-RO、HRI、CASE。"
 examples_zh:
   - "我的机器人抓取论文该直接投 ICRA，还是走 RA-L 加会议报告？"
   - "我的工作偏人机交互，ICRA、HRI 和 IROS 哪个更合适？"
-examples_ar:
-  - "استخدم اختيار موضوع ICRA لهذه المهمة"
-  - "ساعدني في تطبيق اختيار موضوع ICRA على مشروعي الحالي"
 ---
 
 # ICRA Topic Selection

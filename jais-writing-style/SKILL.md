@@ -1,6 +1,5 @@
 ---
 name: "jais-writing-style"
-name_ar: "JAIS: أسلوب الكتابة"
 description: >-
   Use when polishing the prose of a Journal of the Association for Information Systems (JAIS) manuscript — the abstract, introduction, theory narrative, and APA-7 mechanics — so a pluralistic, theory-forward reviewer pool can follow the argument. A late-stage polish; it does not build the contribution (jais-contribution-framing) or check submission mechanics (jais-submission).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jais
   - style
@@ -17,14 +15,10 @@ examples:
   - Use jais writing style for this task
   - Help me apply jais writing style to my current project
 name_zh: "《Journal of the Association for Information Systems》写作风格"
-description_ar: "يُستخدم عند صقل نثر مخطوطة في Journal of the Association for Information Systems (JAIS): الملخص والمقدمة وسرد النظرية وميكانيكيات APA-7، بحيث يمكن لمجموعة محكمين تعددية وتقدمية نظريًا متابعة الحجة. صقل متأخر؛ لا يبني المساهمة (jais-contribution-framing) أو يفحص ميكانيكيات التقديم (jais-submission)."
 description_zh: "在《Journal of the Association for Information Systems》（JAIS）稿件后期润色摘要、引言、理论叙述与 APA 第 7 版格式，让多元且重理论的审稿群体能顺畅跟随论证，避免文献堆砌和圈内缩写造成的晦涩。"
 examples_zh:
   - "我的 JAIS 引言像文献堆砌，贡献到第三页才出现，帮我重写开头和论证"
   - "帮我把 JAIS 稿件里的缩写和行话改得更易懂，并统一 APA 第 7 版引用"
-examples_ar:
-  - "استخدم JAIS: أسلوب الكتابة لهذه المهمة"
-  - "ساعدني في تطبيق JAIS: أسلوب الكتابة على مشروعي الحالي"
 ---
 
 # Writing Style (jais-writing-style)

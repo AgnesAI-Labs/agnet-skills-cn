@@ -1,6 +1,5 @@
 ---
 name: "icdt-review-process"
-name_ar: "عملية مراجعة ICDT"
 description: >-
   Use when reasoning about how an ICDT (International Conference on Database Theory) submission is evaluated, covering the two-submission-cycle model, the first-cycle revision (Accept / Revise / Reject) decision, anonymous review since 2024, the cross-cycle resubmission restriction, proof-correctness scrutiny by a database-theory PC, and how ICDT's process differs from PODS and from the co-located EDBT systems track.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - icdt
   - review
@@ -18,14 +16,10 @@ examples:
   - Use icdt review process for this task
   - Help me apply icdt review process to my current project
 name_zh: "ICDT 审稿流程"
-description_ar: "استخدمه عند التفكير في كيفية تقييم تقديم ICDT (International Conference on Database Theory)، ويغطي نموذج دورتي التقديم، وقرار المراجعة في الدورة الأولى (Accept / Revise / Reject)، والمراجعة المجهولة منذ 2024، وقيد إعادة التقديم عبر الدورات، وفحص صحة الإثبات من لجنة برنامج نظرية قواعد البيانات، وكيف تختلف عملية ICDT عن PODS وعن مسار الأنظمة EDBT المُقام معه."
 description_zh: "解读 ICDT 的评审流程：每年两个投稿周期、首轮 Accept/Revise/Reject 的修改选项、2024 年起匿名评审、跨周期重投限制、数据库理论程序委员会对证明正确性的严格审查，以及它与 PODS 和同期 EDBT 系统赛道的差异。"
 examples_zh:
   - "ICDT 一年有两次投稿周期，我的工作该投哪一轮？"
   - "ICDT 和 PODS 在审稿和出版上有什么区别？"
-examples_ar:
-  - "استخدم عملية مراجعة ICDT لهذه المهمة"
-  - "ساعدني في تطبيق عملية مراجعة ICDT على مشروعي الحالي"
 ---
 
 # ICDT Review Process

@@ -1,6 +1,5 @@
 ---
 name: "artbull-visual-analysis"
-name_ar: "التحليل البصري في Art Bulletin"
 description: >-
   Use when performing the close visual and formal analysis that anchors an Art Bulletin article — describing and interpreting composition, form, medium, facture, scale, and viewing conditions of specific works, tied to numbered figures. Close looking is the discipline's core method. Guides the analysis; it does not invent what is not in the object.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - artbull
   - visual
@@ -18,14 +16,10 @@ examples:
   - Use artbull visual analysis for this task
   - Help me apply artbull visual analysis to my current project
 name_zh: "《The Art Bulletin》视觉分析"
-description_ar: "يُستخدم عند إجراء التحليل البصري والشكلي الدقيق الذي يدعم مقال Art Bulletin — وصف وتفسير التكوين والشكل والوسط والصنعة والمقياس وظروف المشاهدة لأعمال محددة، مرتبطة بأشكال مرقمة. النظر الدقيق هو المنهج الأساسي للتخصص. يوجّه التحليل؛ ولا يختلق ما ليس في العمل."
 description_zh: "进行《The Art Bulletin》文章赖以立足的视觉与形式细读：分析构图、形式、媒介、笔触质地、尺度和观看条件，并联系编号图版让读者看见作品，再把所见与意义连接；不虚构对象中不存在的细节。"
 examples_zh:
   - "帮我细读这幅祭坛画的构图、笔触和观看条件，并把形式观察连接到论点"
   - "审稿人说我的视觉分析太单薄，怎么把描述写细并对应到编号图版？"
-examples_ar:
-  - "استخدم التحليل البصري في Art Bulletin لهذه المهمة"
-  - "ساعدني في تطبيق التحليل البصري في Art Bulletin على مشروعي الحالي"
 ---
 
 # Visual & Formal Analysis (artbull-visual-analysis)

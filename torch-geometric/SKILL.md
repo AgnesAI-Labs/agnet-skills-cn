@@ -1,6 +1,5 @@
 ---
 name: torch-geometric
-name_ar: "PyTorch Geometric للشبكات البيانية"
 description: >-
   Supports PyTorch Geometric (PyG) graph neural networks — node/link/graph
   classification, message passing (GCN, GAT, GraphSAGE, GIN), heterogeneous
@@ -13,7 +12,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - torch
   - geometric
@@ -21,15 +19,11 @@ examples:
   - Use torch geometric for this task
   - Help me apply torch geometric to my current project
 name_zh: "PyTorch Geometric 图神经网络"
-description_ar: "يدعم الشبكات العصبية البيانية PyTorch Geometric (PyG) — تصنيف العُقد والروابط والرسوم البيانية، وتمرير الرسائل (GCN وGAT وGraphSAGE وGIN)، والرسوم البيانية غير المتجانسة، وأخذ عينات الجوار، ومجموعات البيانات المخصصة. يُستخدم عند العمل مع torch_geometric، وليس لتحليلات NetworkX العامة أو نماذج PyTorch غير البيانية."
 description_zh: >-
   支持基于 PyTorch 的图神经网络库 PyTorch Geometric（PyG），涵盖节点、链接和图分类，消息传递层（GCN、GAT、GraphSAGE、GIN）、异构图、邻居采样和自定义数据集，适用于使用 torch_geometric 的图学习任务。
 examples_zh:
   - "用 PyG 搭一个 GCN 做 Cora 数据集的节点分类"
   - "在 PyTorch Geometric 里处理异构图书图，并开启邻居采样训练"
-examples_ar:
-  - "استخدم PyTorch Geometric للشبكات البيانية لهذه المهمة"
-  - "ساعدني في تطبيق PyTorch Geometric للشبكات البيانية على مشروعي الحالي"
 ---
 
 # PyTorch Geometric (PyG)

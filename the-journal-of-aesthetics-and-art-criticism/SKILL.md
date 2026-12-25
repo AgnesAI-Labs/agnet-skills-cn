@@ -1,6 +1,5 @@
 ---
 name: "the-journal-of-aesthetics-and-art-criticism"
-name_ar: "مجلة The Journal of Aesthetics and Art Criticism"
 description: >-
   Use when targeting The Journal of Aesthetics and Art Criticism or deciding whether an aesthetics manuscript fits this venue. Encodes the journal's fit, its philosophical-argument bar, objection-handling and arts-criticism expectations, house style and review norms, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - aesthetics
@@ -19,14 +17,10 @@ examples:
   - Use the journal of aesthetics and art criticism for this task
   - Help me apply the journal of aesthetics and art criticism to my current project
 name_zh: "《The Journal of Aesthetics and Art Criticism》期刊匹配"
-description_ar: "يُستخدم عند استهداف مجلة The Journal of Aesthetics and Art Criticism أو تحديد ما إذا كانت مخطوطة في علم الجمال تناسب هذه الوجهة. يشفّر ملاءمة المجلة ومعيار الحجة الفلسفية وتوقعات معالجة الاعتراضات ونقد الفن وأسلوب المجلة ومعايير المراجعة وإعادة فحص التقديم الرسمي وتقارير الرفض الإداري."
 description_zh: "判断美学稿件是否适合投《The Journal of Aesthetics and Art Criticism》（JAAC）：该刊是美国美学学会会刊，考察哲学论证力度、对反驳意见的处理、艺术批评与具体艺术哲学议题、行文体例与匿名评审要求，并提示常见拒稿理由。"
 examples_zh:
   - "这篇讨论审美经验和艺术价值的哲学论文适合投 JAAC 吗"
   - "帮我按《美学与艺术批评杂志》的哲学论证标准检查这篇文章是否处理了反驳意见"
-examples_ar:
-  - "استخدم مجلة The Journal of Aesthetics and Art Criticism لهذه المهمة"
-  - "ساعدني في تطبيق مجلة The Journal of Aesthetics and Art Criticism على مشروعي الحالي"
 ---
 
 # The Journal of Aesthetics and Art Criticism (the-journal-of-aesthetics-and-art-criticism)

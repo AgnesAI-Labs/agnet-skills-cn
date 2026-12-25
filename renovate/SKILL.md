@@ -1,6 +1,5 @@
 ---
 name: renovate
-name_ar: "Renovate"
 description: >-
   Renovate is a bot that scans a repository for dependency files and opens pull
   requests that update them: npm, pip, Docker, Go, Cargo, Terraform, GitHub
@@ -15,7 +14,6 @@ license: Apache-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 tags:
   - renovate
   - dependencies
@@ -26,15 +24,11 @@ examples:
   - Use renovate for this task
   - Help me apply renovate to my current project
 name_zh: "Renovate 依赖更新"
-description_ar: "Renovate روبوت يفحص المستودع بحثًا عن ملفات التبعيات ويفتح طلبات سحب لتحديثها: npm وpip وDocker وGo وCargo وTerraform وGitHub Actions وأكثر من 100 مدير حزم آخر. يُستخدم عند كتابة أو إصلاح renovate.json: الإعدادات المسبقة، وقواعد الحزم، والجداول، والدمج التلقائي، والتجميع، والحد الأدنى لعمر الإصدار، وتنبيهات الثغرات، أو عند الاستضافة الذاتية لـ Renovate والتحقق من الإعدادات باستخدام renovate-config-validator. كلمات الإطلاق: renovate، تحديثات التبعية، الدمج التلقائي، قواعد الحزم، إدارة التبعيات."
 description_zh: >-
   Renovate 自动扫描仓库中的依赖文件并为 npm、pip、Docker、Go、Terraform、GitHub Actions 等上百种包管理器创建更新 PR，可配置预设、分组、定时、自动合并和安全策略。
 examples_zh:
   - "帮我写一份 renovate.json，实现每周批量更新并安全自动合并补丁版本"
   - "检查一下我们的 Renovate 配置为什么没有给 Docker 基础镜像开 PR"
-examples_ar:
-  - "استخدم Renovate لهذه المهمة"
-  - "ساعدني في تطبيق Renovate على مشروعي الحالي"
 ---
 
 # Renovate

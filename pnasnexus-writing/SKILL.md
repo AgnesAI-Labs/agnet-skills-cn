@@ -1,6 +1,5 @@
 ---
 name: "pnasnexus-writing"
-name_ar: "كتابة PNAS Nexus"
 description: >-
   Use to choose the PNAS Nexus article type, structure the main text, and hold the page-based length budget — Research Report / Brief Report / Perspective / Review / Registered Report — keep Materials and Methods in the main text, and select the required research-area classification at submission.
 author: "brycewang-stanford"
@@ -9,21 +8,16 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - pnasnexus
 examples:
   - Use pnasnexus writing for this task
   - Help me apply pnasnexus writing to my current project
 name_zh: "《PNAS Nexus》写作规范"
-description_ar: "يُستخدم لاختيار نوع مقال PNAS Nexus، وبناء النص الرئيسي، والالتزام بميزانية الطول القائمة على الصفحات — Research Report / Brief Report / Perspective / Review / Registered Report — وإبقاء Materials and Methods في النص الرئيسي، واختيار تصنيف مجال البحث المطلوب عند التقديم."
 description_zh: "选定 Research Report、Brief Report、Perspective 等 PNAS Nexus 文章类型，组织正文结构与按页计算的篇幅预算，保持 Materials and Methods 在正文中，并在投稿时选好研究领域分类。"
 examples_zh:
   - "我的内容该投 PNAS Nexus 的 Research Report 还是 Brief Report？"
   - "PNAS Nexus 按页算篇幅，帮我看看正文结构和页数怎么控制"
-examples_ar:
-  - "استخدم كتابة PNAS Nexus لهذه المهمة"
-  - "ساعدني في تطبيق كتابة PNAS Nexus على مشروعي الحالي"
 ---
 
 # Article Type, Structure & Length (pnasnexus-writing)

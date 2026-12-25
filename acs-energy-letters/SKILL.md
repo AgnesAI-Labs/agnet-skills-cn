@@ -1,6 +1,5 @@
 ---
 name: "acs-energy-letters"
-name_ar: "ACS Energy Letters"
 description: >-
   Use when targeting ACS Energy Letters (ACS Energy Lett.) or deciding whether a short-format energy manuscript fits this high-impact ACS venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - acs
   - energy
@@ -18,14 +16,10 @@ examples:
   - Use acs energy letters for this task
   - Help me apply acs energy letters to my current project
 name_zh: "《ACS Energy Letters》期刊匹配"
-description_ar: "يُستخدم عند استهداف ACS Energy Letters (ACS Energy Lett.) أو تقرير مدى ملاءمة مخطوطة طاقة قصيرة الصيغة لهذا المحفل عالي التأثير التابع لـ ACS. يضبط ملاءمة المجلة، والتأطير، وعتبة الطريقة والأدلة، والأسلوب الداخلي، وإعادة فحص التقديم الرسمي، ومحددات الرفض السريع."
 description_zh: "判断短篇高影响力能源研究是否适合投 ACS Energy Letters：聚焦光伏、电池与电化学储能、燃料电池、电催化与能量转换，强调时效性、单一重要结果和简洁 Letters 体例，提供定位、证据门槛及桌拒风险分析。"
 examples_zh:
   - "我有篇钙钛矿电池的短通讯，投 ACS Energy Letters 合适吗？"
   - "ACS Energy Letters 的篇幅和证据门槛该注意哪些？"
-examples_ar:
-  - "استخدم ACS Energy Letters لهذه المهمة"
-  - "ساعدني في تطبيق ACS Energy Letters على مشروعي الحالي"
 ---
 
 # ACS Energy Letters (acs-energy-letters)

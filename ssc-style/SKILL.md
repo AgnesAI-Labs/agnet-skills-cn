@@ -1,6 +1,5 @@
 ---
 name: "ssc-style"
-name_ar: "أسلوب 《中国社会科学》"
 description: >-
   Use when polishing the language and rhetoric of a 《中国社会科学》 (Social Sciences in China) manuscript — replacing policy-report tone and empty-significance phrases with scholarly argument, keeping a grand-but-restrained register, and ensuring paragraph-leading topic sentences. Use after the proposition and argument are settled.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ssc
   - style
@@ -17,14 +15,10 @@ examples:
   - Use ssc style for this task
   - Help me apply ssc style to my current project
 name_zh: "《中国社会科学》学理文风"
-description_ar: "استخدمه عند صقل لغة وبلاغة مخطوطة 《中国社会科学》(Social Sciences in China) — استبدال نبرة التقرير السياسي وعبارات الأهمية الفارغة بحجة أكاديمية، والإبقاء على سجل فخم مضبوط، وضمان جمل موضوعية في صدر الفقرات. استخدمه بعد استقرار القضية والحجة."
 description_zh: "打磨《中国社会科学》稿件的语言与修辞：把政策汇报腔和“具有重要意义”式的空泛套话换成学理判断，保持宏大而克制的语域，确保段首主题句清晰；适合在命题与论证定型后使用。"
 examples_zh:
   - "帮我改掉这篇稿子的政策文件和汇报腔，让它像《中国社会科学》的学理论文"
   - "检查这篇稿子的段落主题句和空洞价值表述，按学理文风重写"
-examples_ar:
-  - "استخدم أسلوب 《中国社会科学》 لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب 《中国社会科学》 على مشروعي الحالي"
 ---
 
 # 学理文风（ssc-style）

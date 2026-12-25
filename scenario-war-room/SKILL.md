@@ -1,6 +1,5 @@
 ---
 name: scenario-war-room
-name_ar: "غرفة عمليات السيناريوهات"
 description: >-
   Use for compound what-if questions ('what if X and Y both happen?') with major
   downside across functions. Models cascading scenarios with
@@ -11,7 +10,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - scenario
   - war
@@ -20,15 +18,11 @@ examples:
   - Use scenario war room for this task
   - Help me apply scenario war room to my current project
 name_zh: "复合风险推演室"
-description_ar: "يُستخدم لأسئلة «ماذا لو» المركّبة («ماذا لو حدث X وY معًا؟») ذات الأثر السلبي الكبير عبر الوظائف. ينمذج السيناريوهات المتتالية باستخدام scenario_modeler.py."
 description_zh: >-
   针对 X 和 Y 同时发生这类复合假设问题，建模跨业务职能的级联影响、严重程度矩阵、预警触发点和对冲策略，适合危机规划和压力测试。
 examples_zh:
   - "如果失去最大客户又错过 Q3 融资，会对公司造成什么连锁影响"
   - "推演一下三名核心工程师离职叠加交付节点临近的风险"
-examples_ar:
-  - "استخدم غرفة عمليات السيناريوهات لهذه المهمة"
-  - "ساعدني في تطبيق غرفة عمليات السيناريوهات على مشروعي الحالي"
 ---
 
 # Scenario War Room

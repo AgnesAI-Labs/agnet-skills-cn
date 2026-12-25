@@ -1,6 +1,5 @@
 ---
 name: "kdd-reproducibility"
-name_ar: "قابلية التكرار في KDD"
 description: >-
   Use when hardening the reproducibility story of a KDD paper, where reproducibility is an explicit decision factor for area chairs. Covers claim-to-evidence tiers for mining pipelines, seeds and splits on large graphs and streams, baseline-tuning disclosure, compute reporting, and honest limits for ADS deployment results.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - kdd
   - reproducibility
@@ -17,14 +15,10 @@ examples:
   - Use kdd reproducibility for this task
   - Help me apply kdd reproducibility to my current project
 name_zh: "KDD 可复现性"
-description_ar: "استخدمها عند تقوية سرد قابلية التكرار في ورقة KDD، حيث تمثل قابلية التكرار عامل قرار صريحًا لرؤساء المجالات. تغطي مستويات ربط الادعاء بالأدلة لخطوط تعدين البيانات، والبذور والتقسيمات على الرسوم البيانية والتدفقات الكبيرة، والإفصاح عن ضبط خطوط الأساس، والإبلاغ عن الموارد الحاسوبية، وحدود الصدق لنتائج نشر ADS."
 description_zh: "提升 KDD 论文的可复现性论述，按可重跑、可重建、可信任三档标注每个结果，交代大图与流数据上的随机种子和划分、基线调参披露、算力报告以及 ADS 部署结果的真实局限。"
 examples_zh:
   - "帮我把 KDD 论文里所有结果按可重跑和可重建分清并补齐披露"
   - "审稿人质疑我的大规模图实验不可复现，帮我补种子、划分和算力报告"
-examples_ar:
-  - "استخدم قابلية التكرار في KDD لهذه المهمة"
-  - "ساعدني في تطبيق قابلية التكرار في KDD على مشروعي الحالي"
 ---
 
 # KDD Reproducibility

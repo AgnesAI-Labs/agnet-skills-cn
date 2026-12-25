@@ -1,23 +1,17 @@
 ---
 name: test-collaboration
-name_ar: "تعاون الاختبارات"
 name_zh: "测试资产治理"
-description_ar: "جرد أصول الاختبار في المشروع والتحكم فيها. اربط المتطلبات وقواعد العمل والمخاطر والعيوب والعقود العابرة للحدود بمعرّفات TEST مستقرة وأدلة قابلة للتنفيذ في سجل الاختبارات الحالي للمستودع أو ملف TESTS.md. يُستخدم لجرد الاختبارات وتحليل فجوات الاختبار وتصنيف اختبارات الوحدة والتكامل والعقود وE2E والدخان وحماية الانحدار من العيوب واختبار عقود المستهلك/المزوّد ومراجعة ضرورة الاختبار ومراجعة الأدلة قبل التسليم."
 description: "Inventory and govern a project's test assets. Connect requirements, business rules, risks, bugs, and cross-boundary contracts to stable TEST-IDs and executable evidence in the repository's existing test registry or TESTS.md. Use for test inventory, test gap analysis, unit/integration/contract/E2E/smoke classification, bug-to-test regression protection, consumer/provider contract testing, test-necessity review, and pre-delivery evidence review."
 description_zh: "盘点并治理项目的测试资产：把需求、业务规则、风险、bug 与跨端契约关联到稳定的 TEST-ID 和可执行证据，覆盖测试清单、缺口分析、层级分类、回归保护与契约测试。建立测试证据体系时使用。"
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 examples:
   - "Link this requirement to a stable test id"
   - "Classify our tests by level and purpose"
 examples_zh:
   - "把这条需求关联到固定的测试编号"
   - "按层级给我们的测试分类"
-examples_ar:
-  - "اربط هذا المتطلب بمعرّف اختبار مستقر"
-  - "صنّف اختباراتنا حسب المستوى والغرض"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

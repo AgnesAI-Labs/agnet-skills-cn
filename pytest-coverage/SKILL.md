@@ -1,23 +1,17 @@
 ---
 name: pytest-coverage
-name_ar: "تغطية اختبارات pytest"
 name_zh: "pytest 覆盖率"
-description_ar: "شغّل اختبارات pytest مع قياس التغطية، واكتشف الأسطر التي تفتقر إلى التغطية، وارفع التغطية إلى 100%."
 description: "Run pytest tests with coverage, discover lines missing coverage, and increase coverage to 100%."
 description_zh: "跑 pytest 带覆盖率报告、找出未覆盖的行并把覆盖率提到 100%。要补测试覆盖时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Find the uncovered lines in this module"
   - "Push our coverage to 100%"
 examples_zh:
   - "看看这个模块哪些行没覆盖到"
   - "把覆盖率拉到 100%"
-examples_ar:
-  - "ابحث عن الأسطر غير المغطاة في هذه الوحدة"
-  - "ارفع تغطيتنا إلى 100%"
 author: GitHub
 version: 1.0.0
 tags:

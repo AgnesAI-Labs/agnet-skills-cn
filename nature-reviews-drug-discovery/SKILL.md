@@ -1,6 +1,5 @@
 ---
 name: "nature-reviews-drug-discovery"
-name_ar: "Nature Reviews Drug Discovery"
 description: >-
   Use when targeting Nature Reviews Drug Discovery (Nat. Rev. Drug Discov.) or deciding whether a drug-discovery review or analysis fits this commissioned, authoritative review venue. Encodes the journal's fit, framing, evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - nature
   - reviews
@@ -19,14 +17,10 @@ examples:
   - Use nature reviews drug discovery for this task
   - Help me apply nature reviews drug discovery to my current project
 name_zh: "《Nature Reviews Drug Discovery》期刊匹配"
-description_ar: "استخدمه عند استهداف Nature Reviews Drug Discovery (Nat. Rev. Drug Discov.) أو تقرير ما إذا كانت مراجعة أو تحليل في اكتشاف الأدوية يناسب منصة المراجعات المدعوّة الموثوقة. يشفّر ملاءمة المجلة، والتأطير، ومعيار الأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، وقواعد الرفض المكتبي."
 description_zh: "药物发现综述与分析稿件能否投 Nature Reviews Drug Discovery：该刊以编辑约稿为主、不发原创研究，看重对治疗领域、靶点类别或研发范式的权威综合，整合机制、临床证据、管线与监管背景。"
 examples_zh:
   - "我的小分子靶点综述适合投 Nature Reviews Drug Discovery 吗？"
   - "按该刊约稿综述的标准检查这篇新药研发管线分析的框架"
-examples_ar:
-  - "استخدم Nature Reviews Drug Discovery لهذه المهمة"
-  - "ساعدني في تطبيق Nature Reviews Drug Discovery على مشروعي الحالي"
 ---
 
 # Nature Reviews Drug Discovery (nature-reviews-drug-discovery)

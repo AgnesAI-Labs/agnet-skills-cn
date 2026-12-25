@@ -1,6 +1,5 @@
 ---
 name: "analyzing-cyber-kill-chain"
-name_ar: "تحليل سلسلة القتل السيبراني"
 description: >-
   'Analyzes intrusion activity against the Lockheed Martin Cyber Kill Chain framework to identify which phases an adversary has completed, where defenses succeeded or failed, and what controls would have interrupted the attack at earlier phases. Use when conducting post-incident analysis, building prevention-focused security controls, or mapping detection gaps to kill chain phases. Activates for requests involving kill chain analysis, intrusion kill chain, attack phase mapping, or Lockheed Martin kill chain framework. '
 author: "team-cybersecurity"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - cyber
   - kill
@@ -18,14 +16,10 @@ examples:
   - Use analyzing cyber kill chain for this task
   - Help me apply analyzing cyber kill chain to my current project
 name_zh: "网络杀伤链入侵分析"
-description_ar: "يحلل نشاط الاختراق مقابل إطار Lockheed Martin Cyber Kill Chain لتحديد المراحل التي أكملها الخصم، وأين نجحت الدفاعات أو فشلت، وما الضوابط التي كانت ستقطع الهجوم في مراحل أبكر. يُستخدم عند إجراء تحليل ما بعد الحادث، أو بناء ضوابط أمنية تركز على الوقاية، أو ربط فجوات الكشف بمراحل سلسلة القتل. يُفعّل للطلبات المتعلقة بتحليل سلسلة القتل، أو سلسلة قتل الاختراق، أو رسم مراحل الهجوم، أو إطار سلسلة قتل Lockheed Martin."
 description_zh: "对照 Lockheed Martin 网络杀伤链框架分析入侵活动，判定攻击者已完成哪些阶段、防御在何处成功或失败，以及哪些控制措施能在更早阶段中断攻击；适合事后复盘、以阻断为导向构建分层防御和定位检测盲区。"
 examples_zh:
   - "复盘这次入侵，按网络杀伤链标出攻击者走到了哪一步、哪一环没拦住"
   - "用 Kill Chain 框架梳理事件时间线，看看哪些防御控制本可以提前阻断"
-examples_ar:
-  - "استخدم تحليل سلسلة القتل السيبراني لهذه المهمة"
-  - "ساعدني في تطبيق تحليل سلسلة القتل السيبراني على مشروعي الحالي"
 ---
 # Analyzing Cyber Kill Chain
 

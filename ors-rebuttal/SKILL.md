@@ -1,6 +1,5 @@
 ---
 name: "ors-rebuttal"
-name_ar: "رد المراجعة في ORS"
 description: >-
   Use when responding to an Operations Research (OR) decision letter — writing the point-by-point response, closing proof gaps, adding baselines/instances, and passing the ORJournal code/data reproducibility review across a revision cycle. Drafts the revision and response; it does not parse the decision in the first place (ors-review-process) or run the final preflight (ors-submission).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ors
   - rebuttal
@@ -17,14 +15,10 @@ examples:
   - Use ors rebuttal for this task
   - Help me apply ors rebuttal to my current project
 name_zh: "《Operations Research》审稿回复"
-description_ar: "استخدمه عند الرد على خطاب قرار Operations Research (OR) — كتابة الرد نقطة بنقطة، وسد ثغرات البرهان، وإضافة خطوط أساس/حالات، واجتياز مراجعة إعادة إنتاج الشيفرة/البيانات في ORJournal خلال دورة مراجعة. يصوغ المراجعة والرد؛ ولا يحلل القرار أصلاً (ors-review-process) ولا يشغّل الفحص المسبق النهائي (ors-submission)."
 description_zh: "回应《Operations Research》处理领域编辑的决定信：撰写逐条回复，补上证明缺口、新增基线或实例，并完成 ORJournal 代码数据可复现审核的修订周期。"
 examples_zh:
   - "收到 Operations Research 的大修决定，审稿人指出证明有缺口，帮我起草逐条回复并规划补充实验"
   - "帮我写 OR 的审稿回复信，标清楚每条修改在正文、定理和附录里的位置"
-examples_ar:
-  - "استخدم رد المراجعة في ORS لهذه المهمة"
-  - "ساعدني في تطبيق رد المراجعة في ORS على مشروعي الحالي"
 ---
 
 # Revision & Response (ors-rebuttal)

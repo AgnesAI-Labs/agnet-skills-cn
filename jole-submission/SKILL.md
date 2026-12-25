@@ -1,6 +1,5 @@
 ---
 name: "jole-submission"
-name_ar: "التقديم — JOLE"
 description: >-
   Use when running the final pre-submission preflight for the Journal of Labor Economics (JOLE) via Editorial Manager — single-blind NON-anonymized format, title page with all co-authors, 100-word abstract, the 20,000-word soft cap, Chicago author-date references, and the non-refundable submission fee. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jole
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use jole submission for this task
   - Help me apply jole submission to my current project
 name_zh: "《Journal of Labor Economics》投稿检查"
-description_ar: "استخدمها عند إجراء الفحص النهائي قبل التقديم إلى Journal of Labor Economics (JOLE) عبر Editorial Manager — تنسيق أحادي التعمية غير مجهول الهوية، وصفحة عنوان بجميع المؤلفين المشاركين، وملخص من 100 كلمة، والسقف اللين 20,000 كلمة، ومراجع Chicago بالمؤلف-التاريخ، ورسم التقديم غير القابل للاسترداد. فحوصات نهائية؛ ولا تصوغ المحتوى."
 description_zh: "通过 Editorial Manager 向《Journal of Labor Economics》（JOLE）提交前的最终预检：核对非匿名标题页、全部作者信息、100 词摘要、20,000 词软上限、Chicago 作者—年份参考文献和不可退投稿费等要求。"
 examples_zh:
   - "明天要交 JOLE 了，帮我按投稿检查清单核对标题页、摘要字数和 Chicago 引用格式"
   - "帮我看这篇准备投 Journal of Labor Economics 的稿件是否为单盲非匿名格式、文件是否齐全"
-examples_ar:
-  - "استخدم التقديم — JOLE لهذه المهمة"
-  - "ساعدني في تطبيق التقديم — JOLE على مشروعي الحالي"
 ---
 
 # Submission Preflight (jole-submission)

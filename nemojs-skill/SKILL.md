@@ -1,6 +1,5 @@
 ---
 name: nemojs-skill
-name_ar: "اختبارات Nemo.js"
 description: >-
   Generates Nemo.js automation tests in JavaScript. PayPal's Selenium-based test
   framework for Node.js. Use when user mentions "Nemo.js", "nemo automation".
@@ -12,7 +11,6 @@ license: MIT
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 tags:
   - nemojs
   - skill
@@ -20,15 +18,11 @@ examples:
   - Use nemojs skill for this task
   - Help me apply nemojs skill to my current project
 name_zh: "Nemo.js 自动化测试"
-description_ar: "يولّد اختبارات أتمتة Nemo.js بـ JavaScript. إطار اختبار Selenium من PayPal لـ Node.js. استخدمه عندما يذكر المستخدم «Nemo.js» أو «nemo automation». المحفزات: «Nemo.js»، «nemo automation»، «nemo test»، «PayPal test framework»."
 description_zh: >-
   生成 JavaScript 编写的 Nemo.js 自动化测试，Nemo.js 是 PayPal 基于 Selenium 的 Node.js 测试框架，支持 Mocha 用例、页面定位器和 nemo.config.json 配置，也可对接 TestMu AI 云端执行。
 examples_zh:
   - "帮我用 Nemo.js 写一个登录页面的 Mocha 自动化测试"
   - "配置 nemo.config.json，把 Nemo.js 测试放到 TestMu AI 云端运行"
-examples_ar:
-  - "استخدم اختبارات Nemo.js لهذه المهمة"
-  - "ساعدني في تطبيق اختبارات Nemo.js على مشروعي الحالي"
 ---
 
 # Nemo.js Automation Skill

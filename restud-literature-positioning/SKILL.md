@@ -1,6 +1,5 @@
 ---
 name: "restud-literature-positioning"
-name_ar: "REStud — التموضع في الأدبيات"
 description: >-
   Use when positioning a The Review of Economic Studies (REStud) manuscript against the closest related work — confronting the nearest papers and stating the marginal contribution precisely. Sharpens positioning; does not write the full introduction or run empirics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - restud
   - literature
@@ -18,14 +16,10 @@ examples:
   - Use restud literature positioning for this task
   - Help me apply restud literature positioning to my current project
 name_zh: "《The Review of Economic Studies》文献定位"
-description_ar: "يُستخدم عند تموضع مخطوطة في The Review of Economic Studies (REStud) مقابل أقرب الأعمال ذات الصلة — مواجهة الأوراق الأقرب وتحديد المساهمة الحدية بدقة. يشحذ التموضع؛ ولا يكتب المقدمة كاملة ولا يجري التحليلات التجريبية."
 description_zh: "把《The Review of Economic Studies》（REStud）稿件与最接近的相关工作正面对比：点出三到五篇最近论文已解决和未能解决的问题，精确说明边际贡献，并让理论或实证任一方向的非专业读者都能理解其位置。不代写完整引言，也不跑实证。"
 examples_zh:
   - "帮我找出与我这篇 REStud 稿件最接近的三篇论文，并写清各自解决了什么、我还多了什么"
   - "研讨会有人说看不出和那篇经典结果的区别，帮我重写文献定位"
-examples_ar:
-  - "استخدم REStud — التموضع في الأدبيات لهذه المهمة"
-  - "ساعدني في تطبيق REStud — التموضع في الأدبيات على مشروعي الحالي"
 ---
 
 # REStud Literature Positioning (restud-literature-positioning)

@@ -1,6 +1,5 @@
 ---
 name: "physical-review-e"
-name_ar: "Physical Review E"
 description: >-
   Use when targeting Physical Review E (PRE) or deciding whether a statistical, nonlinear, soft-matter, or complex-systems physics manuscript fits this APS archival venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - physical
   - review
@@ -17,14 +15,10 @@ examples:
   - Use physical review e for this task
   - Help me apply physical review e to my current project
 name_zh: "《Physical Review E》期刊匹配"
-description_ar: "استخدمه عند استهداف Physical Review E (PRE) أو تقرير ما إذا كانت مخطوطة في الفيزياء الإحصائية أو غير الخطية أو المادة الرخوة أو الأنظمة المعقدة تناسب هذه الجهة الأرشيفية من APS. يتضمن ملاءمة الدورية والتأطير ومعيار المنهجية والأدلة وأسلوب الدورية وإعادة الفحص الرسمي عند الإرسال وتقنيات الرفض المكتبي."
 description_zh: "判断统计、非线性、软物质或复杂系统稿件是否契合 APS 的 Physical Review E：该刊重视方法严谨和完整记录而非轰动性发现，帮助核对研究定位、定量理解标准、体例要求及直接拒稿风险。"
 examples_zh:
   - "这篇软物质颗粒流的稿子适不适合投 Physical Review E"
   - "帮我按 PRE 偏好检查论文的方法细节和定量论证是否完整"
-examples_ar:
-  - "استخدم Physical Review E لهذه المهمة"
-  - "ساعدني في تطبيق Physical Review E على مشروعي الحالي"
 ---
 
 # Physical Review E (physical-review-e)

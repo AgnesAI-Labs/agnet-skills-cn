@@ -1,6 +1,5 @@
 ---
 name: "arecon-tables-figures"
-name_ar: "جداول وأشكال ARE"
 description: >-
   Use when building exhibits for an Annual Review of Economics (ARE) review — summary "who-found-what" tables, the conceptual/framework figure, and meta-evidence exhibits that synthesize across studies. Designs review exhibits; it does not produce original-estimate regression tables (an ARE review reports no new estimates of its own).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - arecon
   - tables
@@ -18,14 +16,10 @@ examples:
   - Use arecon tables figures for this task
   - Help me apply arecon tables figures to my current project
 name_zh: "《Annual Review of Economics》图表制作"
-description_ar: "يُستخدم عند بناء معروضات مراجعة Annual Review of Economics (ARE) — جداول ملخصة «من وجد ماذا»، والشكل المفاهيمي/الإطاري، ومعروضات الأدلة التلوية التي تولّف عبر الدراسات. يصمم معروضات المراجعة؛ ولا ينتج جداول انحدار بتقديرات أصلية (مراجعة ARE لا تقدم تقديرات جديدة خاصة بها)."
 description_zh: "为《Annual Review of Economics》综述设计图表：汇总各研究谁发现了什么的汇总表、呈现分析框架的概念图，以及跨研究综合的元证据图表，不制作作者自己的回归结果表。"
 examples_zh:
   - "帮我为经济学年度评论综述设计一张 who-found-what 汇总表，按框架而不是年代排序"
   - "我的经济学年度评论框架想画成一张概念图，该怎么画才能承载全文主干？"
-examples_ar:
-  - "استخدم جداول وأشكال ARE لهذه المهمة"
-  - "ساعدني في تطبيق جداول وأشكال ARE على مشروعي الحالي"
 ---
 
 # Tables & Figures for a Review (arecon-tables-figures)

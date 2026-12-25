@@ -1,6 +1,5 @@
 ---
 name: "msom-data-analysis"
-name_ar: "تحليل البيانات في M&SOM"
 description: >-
   Use when executing and reporting the analysis for a Manufacturing & Service Operations Management (M&SOM) manuscript — proving structural results and running numerical studies for analytical work, or estimating and stress-testing identified effects for empirical work, plus meeting M&SOM's data-and-code replicability policy. Executes the analysis designed in msom-methods.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - msom
   - data
@@ -18,14 +16,10 @@ examples:
   - Use msom data analysis for this task
   - Help me apply msom data analysis to my current project
 name_zh: "《Manufacturing & Service Operations Management》数据分析"
-description_ar: "استخدمه عند تنفيذ وتقرير التحليل لمخطوطة Manufacturing & Service Operations Management (M&SOM) — إثبات النتائج البنيوية وتشغيل الدراسات العددية للعمل التحليلي، أو تقدير الآثار المحدّدة واختبارها ضاغطًا للعمل التجريبي، إضافة إلى استيفاء سياسة قابلية تكرار البيانات والكود في M&SOM. ينفّذ التحليل المصمم في msom-methods."
 description_zh: "执行并报告 MSOM 稿件的分析：分析类工作证明结构性结论并做有信息量的数值研究，实证类工作完成估计并检验识别与稳健性，同时满足 M&SOM 的数据与代码可复现政策。"
 examples_zh:
   - "帮我把这篇 MSOM 分析论文的数值研究设计得更有说服力，并检查证明放补充材料的页数"
   - "实证审稿人怀疑结果是设定造成的，帮我补稳健性检验并准备 MSOM 要求的数据代码披露"
-examples_ar:
-  - "استخدم تحليل البيانات في M&SOM لهذه المهمة"
-  - "ساعدني في تطبيق تحليل البيانات في M&SOM على مشروعي الحالي"
 ---
 
 # Analysis & Replicability (msom-data-analysis)

@@ -1,6 +1,5 @@
 ---
 name: "anmath-workflow"
-name_ar: "سير عمل Annals of Mathematics"
 description: >-
   Use when deciding which anmath-* sub-skill to invoke next, or when sequencing work on a pure-mathematics manuscript from scope check through major revision for an Annals of Mathematics submission. Routes — does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - anmath
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use anmath workflow for this task
   - Help me apply anmath workflow to my current project
 name_zh: "《Annals of Mathematics》投稿流程"
-description_ar: "يُستخدم عند تحديد أي مهارة فرعية anmath-* تستدعيها تاليًا، أو عند ترتيب العمل على مخطوطة رياضيات بحتة من فحص النطاق حتى المراجعة الكبرى لتقديمها إلى Annals of Mathematics. يوجّه — ولا يحل محل — المهارات المتخصصة."
 description_zh: "Annals of Mathematics 纯数学稿件写作的总路由，从范围匹配、主定理表述、证明架构到写作、投稿、审稿策略和修改，告诉你当前该调用哪个 anmath-* 子技能。"
 examples_zh:
   - "我有一篇定理加证明的论文准备投 Annals of Mathematics，从现在到投稿该怎么安排"
   - "数学年刊稿件已经到审稿阶段，下一步该用哪份指南"
-examples_ar:
-  - "استخدم سير عمل Annals of Mathematics لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل Annals of Mathematics على مشروعي الحالي"
 ---
 
 # Annals of Mathematics Workflow (anmath-workflow)

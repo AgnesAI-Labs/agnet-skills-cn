@@ -1,6 +1,5 @@
 ---
 name: "siggraph-artifact-evaluation"
-name_ar: "تقييم مصنوعات SIGGRAPH"
 description: >-
   Use when pursuing the Graphics Replicability Stamp (GRSI) or Code Replicability in Computer Graphics (CRCG) recognition for an accepted SIGGRAPH / TOG paper, covering how graphics replicability differs from ACM artifact badging, what volunteers actually run, deterministic result reproduction, Software Heritage archiving, and the separate post-acceptance timing.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - siggraph
   - artifact
@@ -18,14 +16,10 @@ examples:
   - Use siggraph artifact evaluation for this task
   - Help me apply siggraph artifact evaluation to my current project
 name_zh: "SIGGRAPH 产物评估"
-description_ar: "يُستخدم عند السعي للحصول على ختم Graphics Replicability Stamp (GRSI) أو تقدير Code Replicability in Computer Graphics (CRCG) لورقة مقبولة في SIGGRAPH / TOG، ويغطي كيف تختلف قابلية استنساخ الرسوميات عن شارات ACM للمصنوعات، وما يشغّله المتطوعون فعلًا، واستنساخ النتائج الحتمي، وأرشفة Software Heritage، والتوقيت المنفصل بعد القبول."
 description_zh: "为已录用的 SIGGRAPH 或 TOG 论文申请 Graphics Replicability Stamp（GRSI）与 CRCG 认可，说明其与 ACM 产物徽章的区别、志愿者实际运行内容、确定性复现与 Software Heritage 归档及独立的录用后时间安排。"
 examples_zh:
   - "SIGGRAPH 论文录用了，怎么申请 Graphics Replicability Stamp？"
   - "帮我把图形学论文的代码和场景数据整理成 GRSI 志愿者能跑的形式"
-examples_ar:
-  - "استخدم تقييم مصنوعات SIGGRAPH لهذه المهمة"
-  - "ساعدني في تطبيق تقييم مصنوعات SIGGRAPH على مشروعي الحالي"
 ---
 
 # SIGGRAPH Artifact Evaluation (Replicability Stamp)

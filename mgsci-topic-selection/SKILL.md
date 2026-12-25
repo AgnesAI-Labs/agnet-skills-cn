@@ -1,6 +1,5 @@
 ---
 name: "mgsci-topic-selection"
-name_ar: "اختيار موضوع Management Science"
 description: >-
   Use when shaping or stress-testing a research question for Management Science (INFORMS) — confirming the decision-relevance bar, choosing the right Department lane (analytical vs empirical), and testing fit against sister INFORMS journals (Operations Research, M&SOM, Marketing Science) so the paper is not desk-rejected as "better suited elsewhere".
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - mgsci
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use mgsci topic selection for this task
   - Help me apply mgsci topic selection to my current project
 name_zh: "《Management Science》选题定位"
-description_ar: "استخدمه عند تشكيل سؤال بحثي لـ Management Science (INFORMS) أو اختباره ضاغطًا — تأكيد معيار الصلة بالقرار، واختيار مسار القسم المناسب (تحليلي مقابل تجريبي)، واختبار الملاءمة مقابل مجلات INFORMS الشقيقة (Operations Research، M&SOM، Marketing Science) حتى لا تُرفض الورقة مكتبيًا بحجة أنها «أنسب لمكان آخر»."
 description_zh: "打磨并压力测试 Management Science 的研究问题，确认决策相关性门槛、选择解析或实证学系路径，并与 Operations Research、M&SOM、Marketing Science 等兄弟期刊比较，避免因更适合别处被桌拒。"
 examples_zh:
   - "我这个选题适合投 Management Science 还是 Marketing Science"
   - "帮我判断该进 Management Science 的哪个学系，以及决策相关性够不够"
-examples_ar:
-  - "استخدم اختيار موضوع Management Science لهذه المهمة"
-  - "ساعدني في تطبيق اختيار موضوع Management Science على مشروعي الحالي"
 ---
 
 # Topic Selection & Fit (mgsci-topic-selection)

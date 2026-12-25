@@ -1,8 +1,6 @@
 ---
 name: mcp-implementation-security-review
-name_ar: "مراجعة أمان تنفيذ MCP"
 name_zh: "MCP 实现安全评审"
-description_ar: "راجع كود المصدر لخوادم وعملاء ومعالجات أدوات MCP (بروتوكول سياق النموذج) مقابل خط أساس أمني — المصادقة، والجلسات، وتحديد المعدل، والتحقق من مخطط الإدخال، واستخدام SDK الرسمي، ونواقل RCE، وOWASP MCP Top 10 — وأنتج تقريرًا بأدلة الملف/السطر. استخدم هذه المهارة عند: مراجعة تنفيذ خادم MCP أمنيًا قبل الإصدار - فحص خادم مقابل عناصر التحكم الأساسية (MCP-01 إلى MCP-05) وOWASP MCP Top 10 - تدقيق الأدوات بحثًا عن نواقل RCE (حقن الأوامر/الكود، إلغاء تسلسل غير آمن، اجتياز المسار، SSTI، اختطاف التبعيات، SSRF) - التحقق من ضوابط المصادقة والجلسات وتحديد المعدل والتحقق من الإدخال على خادم مكشوف للشبكة - مراجعة كود عميل MCP الذي يتعامل مع استجابات خادم غير موثوقة ومعرّفات جلسة - الطلبات مثل «راجع خادم MCP هذا أمنيًا» أو «هل تنفيذ خادم MCP لدي آمن؟»"
 description: |-
   Review the implementation source code of MCP (Model Context Protocol) servers, clients, and tool handlers against a security baseline — authentication, sessions, rate limiting, input-schema validation, official-SDK usage, RCE vectors, and the OWASP MCP Top 10 — producing a report with file/line evidence. Use this skill when:
   - Reviewing an MCP server implementation for security before release
@@ -15,16 +13,12 @@ description_zh: "按安全基线评审 MCP 服务器/客户端/工具处理器�
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 examples:
   - "Review this MCP server for RCE vectors"
   - "Check our tool handlers against MCP-01 to MCP-05"
 examples_zh:
   - "评审一下这个 MCP 服务器的代码执行风险"
   - "对照基线检查我们的工具处理器"
-examples_ar:
-  - "راجع خادم MCP هذا بحثًا عن نواقل RCE"
-  - "افحص معالجات الأدوات لدينا مقابل MCP-01 إلى MCP-05"
 author: GitHub
 version: 1.0.0
 tags:

@@ -1,23 +1,17 @@
 ---
 name: technical-job-search
-name_ar: "البحث التقني عن عمل"
 name_zh: "求职辅助"
-description_ar: "استخدم هذه المهارة عندما يطلب مهندس برمجيات مساعدة في مهام البحث عن عمل: تحليل وصف وظيفي أو تفكيكه، أو تخصيص سيرة ذاتية، أو كتابة خطاب تغطية، أو تقييم عرض عمل، أو صياغة بريد متابعة بعد المقابلة. لا تُفعّل لنصيحة مهنية عامة غير مرتبطة بإجراء بحث عن عمل نشط."
 description: "Use this skill when a software engineer asks for help with job search tasks: parsing or analyzing a job description, tailoring a CV/resume, writing a cover letter, evaluating a job offer, or drafting a post-interview follow-up email. Do not activate for general career advice unrelated to an active job search action."
 description_zh: "帮软件工程师处理求职的具体任务：解析分析 JD、定制简历、写求职信、评估 offer 与面试后跟进邮件。仅在主动求职动作中使用，不做泛泛的职业建议。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 examples:
   - "Tailor my resume to this job description"
   - "Evaluate this offer against my current one"
 examples_zh:
   - "按这份 JD 优化一下我的简历"
   - "帮我评估一下这个 offer"
-examples_ar:
-  - "خصّص سيرتي الذاتية لهذا الوصف الوظيفي"
-  - "قيّم هذا العرض مقابل عرضي الحالي"
 author: GitHub
 version: 1.0.0
 tags:

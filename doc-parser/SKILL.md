@@ -1,6 +1,5 @@
 ---
 name: doc-parser
-name_ar: "محلل المستندات"
 description: >-
   Parse complex documents with IBM's open-source Docling library, which turns
   PDFs and Office files into structured Markdown or JSON. Use when a user asks
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 tags:
   - parsing
   - docling
@@ -25,15 +23,11 @@ examples:
   - Use doc parser for this task
   - Help me apply doc parser to my current project
 name_zh: "Docling 文档解析"
-description_ar: "حلّل المستندات المعقدة بمكتبة IBM Docling مفتوحة المصدر، التي تحوّل ملفات PDF وOffice إلى Markdown أو JSON منظم. استخدمها عندما يطلب المستخدم تحليل مستند بجداول، أو استخراج أشكال من مستند، أو التعامل مع تخطيطات متعددة الأعمدة، أو تحويل PDF معقد إلى بيانات منظمة، أو استخراج محتوى من أوراق أكاديمية، أو معالجة مستندات بتخطيطات مختلطة. تتعامل مع الجداول والأشكال والرؤوس والتذييلات والنص متعدد الأعمدة."
 description_zh: >-
   使用 IBM 开源的 Docling 库解析 PDF 与 Office 文档，识别表格、图片、多栏布局和页眉页脚，按阅读顺序转换为结构化 Markdown 或 JSON。
 examples_zh:
   - "用 Docling 把这篇双栏排版的学术论文解析成 Markdown，保留表格"
   - "把这个带表格和图表的财务报告 PDF 转成结构化 JSON"
-examples_ar:
-  - "استخدم محلل المستندات لهذه المهمة"
-  - "ساعدني في تطبيق محلل المستندات على مشروعي الحالي"
 ---
 
 # Document Parser

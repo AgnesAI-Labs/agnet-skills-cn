@@ -11,18 +11,11 @@ description_zh: >-
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-description_ar: "أنشئ واجهات أمامية مميزة بمستوى الإنتاج وجودة تصميم عالية. استخدم هذه المهارة عندما يطلب المستخدم بناء مكونات أو صفحات أو تطبيقات ويب. تولّد شيفرة إبداعية مصقولة تتجنب الجمالية العامة للذكاء الاصطناعي."
-name_ar: "تصميم واجهات الواجهة الأمامية"
-category_name_ar: "التصميم والإبداع"
 sort: 1
 examples_zh:
   - 帮我设计一个登录页
   - 这个页面的视觉不太行，重新设计一下
   - 按我们的风格做一套界面
-examples_ar:
-  - "صمّم صفحة تسجيل دخول"
-  - "أعد تصميم视觉效果 لهذه الصفحة"
-  - "أنشئ واجهة تطابق أسلوبنا"
 examples:
   - Design a login page
   - Redesign this page's visuals

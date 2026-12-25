@@ -1,6 +1,5 @@
 ---
 name: "jmf-topic-selection"
-name_ar: "اختيار الموضوع — JMF"
 description: >-
   Use when deciding whether a project fits the Journal of Marriage and Family (JMF) and whether it should be a full article or a brief report. JMF is the interdisciplinary flagship of family science, so the test is a genuine contribution to understanding families and close relationships, not a generic social-science finding. Helps frame the question; it does not collect data.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jmf
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use jmf topic selection for this task
   - Help me apply jmf topic selection to my current project
 name_zh: "《Journal of Marriage and Family》选题定位"
-description_ar: "استخدمها عند تقرير ما إذا كان مشروع يناسب Journal of Marriage and Family (JMF) وما إذا كان يجب أن يكون مقالًا كاملًا أو تقريرًا موجزًا. JMF هي العلم الرائد متعدد التخصصات لعلم الأسرة، لذا الاختبار هو مساهمة حقيقية في فهم الأسر والعلاقات القريبة، لا نتيجة علوم اجتماعية عامة. تساعد على تأطير السؤال؛ ولا تجمع البيانات."
 description_zh: "判断研究项目是否适合投《Journal of Marriage and Family》（JMF），以及在全文与简报之间如何选择。JMF 作为跨学科家庭科学旗舰刊，考察的是对理解家庭、伴侣、亲子与亲属关系是否有真正贡献，而不只是一般社会科学发现。"
 examples_zh:
   - "我这个研究只是普通的幸福感调查，够不够格投 JMF？"
   - "帮我判断这篇家庭研究该按 JMF 的全文还是简报来写"
-examples_ar:
-  - "استخدم اختيار الموضوع — JMF لهذه المهمة"
-  - "ساعدني في تطبيق اختيار الموضوع — JMF على مشروعي الحالي"
 ---
 
 # Topic Selection & Fit (jmf-topic-selection)

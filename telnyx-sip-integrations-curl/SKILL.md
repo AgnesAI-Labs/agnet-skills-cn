@@ -1,6 +1,5 @@
 ---
 name: "telnyx-sip-integrations-curl"
-name_ar: "تكاملات SIP — REST API (curl)"
 description: >-
   Manage call recordings, media storage, Dialogflow integration, and external connections for SIP trunking. This skill provides REST API (curl) examples.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - sip
@@ -19,14 +17,10 @@ examples:
   - Use telnyx sip integrations curl for this task
   - Help me apply telnyx sip integrations curl to my current project
 name_zh: "Telnyx SIP 集成（cURL）"
-description_ar: "أدِر تسجيلات المكالمات وتخزين الوسائط وتكامل Dialogflow والاتصالات الخارجية لـ SIP trunking. توفّر هذه المهارة أمثلة REST API (curl)."
 description_zh: "用 cURL 调用 Telnyx REST API 管理 SIP 中继相关的通话录音、媒体存储、Dialogflow 集成和外部连接（external connections），以 Bearer API Key 鉴权并处理 429/422/401 响应。"
 examples_zh:
   - "用 cURL 调用 REST API 配置通话录音和媒体存储"
   - "用 cURL 调 REST API，把 Dialogflow 集成和外部连接接到 SIP 中继承上"
-examples_ar:
-  - "استخدم تكاملات SIP — REST API (curl) لهذه المهمة"
-  - "ساعدني في تطبيق تكاملات SIP — REST API (curl) على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

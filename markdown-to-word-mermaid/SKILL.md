@@ -1,23 +1,17 @@
 ---
 name: markdown-to-word-mermaid
-name_ar: "تحويل Markdown مع Mermaid إلى Word"
 name_zh: "Markdown 转 Word"
-description_ar: "صدّر ملف Markdown الذي يحتوي على كتل كود Mermaid إلى Word (.docx) مع مخططات SVG مدمجة وبدائل PNG. استخدمه عندما تهم دقة المخططات أو التسميات المتوافقة مع Office أو الموضع الواعي بالصفحات. ليس لتحويل Word إلى Markdown، أو أشكال Office القابلة للتحرير، أو إنشاء العروض التقديمية العامة."
 description: Export Markdown containing Mermaid code fences to Word (.docx) with embedded SVG diagrams and PNG fallbacks. Use when diagram sharpness, Office-compatible labels, or page-aware placement matters. Not for Word-to-Markdown conversion, editable Office shapes, or general slide creation.
 description_zh: "把含 Mermaid 代码块的 Markdown 导出为 Word（.docx）：本地渲染每张图为 SVG 并通过 OOXML 关系嵌入，保留 3 倍 PNG 兜底，保证图清晰、标签 Office 兼容。要把技术文档带图导出 Word 时使用。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 examples:
   - "Export this doc with Mermaid diagrams to Word"
   - "Keep the diagrams sharp in the docx"
 examples_zh:
   - "把这份带 Mermaid 图的文档导出 Word"
   - "让 docx 里的图保持清晰"
-examples_ar:
-  - "صدّر هذا المستند الذي يحتوي على مخططات Mermaid إلى Word"
-  - "حافِظ على وضوح المخططات في docx"
 author: GitHub
 version: 1.0.0
 tags:

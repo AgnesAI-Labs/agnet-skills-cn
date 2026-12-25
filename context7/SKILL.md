@@ -1,6 +1,5 @@
 ---
 name: context7
-name_ar: "Context7"
 description: >-
   Context7 fetches current, version-specific documentation and code examples for
   software libraries and hands them to an AI coding agent, so generated code
@@ -16,7 +15,6 @@ license: Apache-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 tags:
   - context7
   - library-docs
@@ -27,15 +25,11 @@ examples:
   - Use context7 for this task
   - Help me apply context7 to my current project
 name_zh: "Context7 文档查询"
-description_ar: "يجلب Context7 التوثيق الحالي الخاص بإصدار معين وأمثلة الكود لمكتبات البرمجيات ويسلمها إلى وكيل برمجة ذكي، بحيث يطابق الكود المولّد إصدار المكتبة المستخدم بدلاً من بيانات تدريب قديمة. استخدمه عندما يقول أحد «استخدم context7»، «احصل على أحدث التوثيق لهذه المكتبة»، «ابحث عن API الحالية»، «الوكيل يستمر في استخدام دالة مهجورة»، «أعدّ Context7 في Claude Code أو Cursor»، أو يسأل عن كيفية استدعاء إطار تغيّر API الخاص به مؤخراً. يغطي CLI ‏ctx7، وخادم MCP وأداته، ومعرفات المكتبات وتثبيت الإصدارات، ومفاتيح API وحدود المعدل، وREST API."
 description_zh: >-
   Context7 为软件库提供最新且版本特定的文档和代码示例，通过 ctx7 CLI、MCP 服务器或 REST API 交给 AI 编码智能体，让生成的代码匹配当前使用的库版本。
 examples_zh:
   - "帮我查一下 Next.js 最新版本的中间件 API 怎么写"
   - "在 Claude Code 里配置 Context7 MCP 服务器"
-examples_ar:
-  - "استخدم Context7 لهذه المهمة"
-  - "ساعدني في تطبيق Context7 على مشروعي الحالي"
 ---
 
 # Context7 — Current library documentation for AI coding agents

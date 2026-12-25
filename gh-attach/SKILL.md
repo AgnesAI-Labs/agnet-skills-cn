@@ -1,23 +1,17 @@
 ---
 name: gh-attach
-name_ar: "إرفاق ملفات GitHub"
 name_zh: "GitHub 附件上传"
-description_ar: "يرفع ملفًا محليًا (لقطة شاشة أو صورة أو PDF أو zip أو فيديو) إلى GitHub user-attachments، وينزّل GitHub user-attachments، ويدمج الملفات المحلية في طلب سحب أو قضية أو تعليق. يُستخدم عند الطلب «إرفاق لقطة شاشة بطلب السحب»، «إضافة صورة إلى القضية»، «تضمين لقطات قبل/بعد»، «إرفاق هذا الملف»، أو «تنزيل مرفق GitHub هذا». مدعوم بـ `gh-attach`."
 description: "Uploads a local file (screenshot, image, PDF, zip, video) to GitHub user-attachments, downloads GitHub user-attachments, and embeds local files in a PR, issue, or comment. Use when asked to \"attach a screenshot to the PR\", \"add an image to the issue\", \"embed before/after screenshots\", \"attach this file\", or \"download this GitHub attachment\". Powered by `gh-attach`."
 description_zh: "把本地文件（截图、图片、PDF、zip、视频）上传到 GitHub user-attachments 并嵌入 PR、issue 或评论，也可下载 GitHub 附件；无公开 API，走内部端点，私有仓库上传的 URL 继承仓库可见性。要往 PR 里贴截图时使用。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 examples:
   - "Attach this screenshot to the PR"
   - "Embed before/after images in the issue"
 examples_zh:
   - "把这张截图挂到 PR 上"
   - "在 issue 里贴上前后对比图"
-examples_ar:
-  - "أرفق لقطة الشاشة هذه بطلب السحب"
-  - "ضمّن صور قبل/بعد في القضية"
 author: GitHub
 version: 1.0.0
 tags:

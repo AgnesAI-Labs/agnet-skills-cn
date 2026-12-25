@@ -7,10 +7,6 @@ category: "development"
 category_name: "Developer Tools"
 category_name_zh: "开发工具"
 examples_zh: ["帮我规划企业内部知识库的搭建方案，考虑文档权限和引用。"]
-name_ar: "تخطيط قواعد المعرفة بالذكاء الاصطناعي"
-description_ar: "خطط لقاعدة معرفة مستقلة عن المنصة أو شخّص مشكلات الاسترجاع، وحدد أبسط حل قابل للتطبيق وآلية استيراد الوثائق والصلاحيات والاستشهادات والتقييم والتحديث."
-category_name_ar: "أدوات المطوّرين"
-examples_ar: ["خطط لقاعدة معرفة داخلية تراعي صلاحيات الوصول إلى الوثائق وتوثيق المصادر."]
 license: MIT
 metadata:
   author: "kiki 77 (debraday885-lab)"

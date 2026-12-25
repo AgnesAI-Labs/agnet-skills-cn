@@ -1,6 +1,5 @@
 ---
 name: go-concurrency-patterns
-name_ar: "أنماط التزامن في Go"
 description: >-
   Master Go concurrency with goroutines, channels, sync primitives, and context.
   Use when building concurrent Go applications, implementing worker pools, or
@@ -11,7 +10,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - go
   - concurrency
@@ -20,15 +18,11 @@ examples:
   - Use go concurrency patterns for this task
   - Help me apply go concurrency patterns to my current project
 name_zh: "Go 并发模式"
-description_ar: "أتقن التزامن في Go باستخدام goroutines والقنوات وأساسيات المزامنة وcontext. استخدمه عند بناء تطبيقات Go متزامنة، أو تنفيذ مجمعات العاملين، أو تصحيح حالات التعارض (race conditions)."
 description_zh: >-
   讲解 Go 并发编程中的 goroutine、channel、同步原语和 context，覆盖 worker 池、流水线、生命周期管理、竞态调试和优雅关闭。
 examples_zh:
   - "用 goroutine 和 channel 实现一个带 context 取消的 worker 池。"
   - "我的 Go 程序用 go test -race 检测到数据竞争，看看怎么修。"
-examples_ar:
-  - "استخدم أنماط التزامن في Go لهذه المهمة"
-  - "ساعدني في تطبيق أنماط التزامن في Go على مشروعي الحالي"
 ---
 
 # Go Concurrency Patterns

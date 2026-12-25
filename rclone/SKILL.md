@@ -1,6 +1,5 @@
 ---
 name: rclone
-name_ar: "Rclone"
 description: >-
   Rclone is a command-line tool that copies, syncs, checks, encrypts, mounts and
   serves files across more than 70 storage backends, including S3-compatible
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - rclone
   - cloud-storage
@@ -25,15 +23,11 @@ examples:
   - Use rclone for this task
   - Help me apply rclone to my current project
 name_zh: "Rclone 云存储同步"
-description_ar: "Rclone أداة سطر أوامر تنسخ الملفات وتزامنها وتتحقق منها وتشفّرها وتثبّتها وتشاركها عبر أكثر من 70 خدمة تخزين خلفية، بما في ذلك التخزين الكائني المتوافق مع S3 وGoogle Drive وDropbox وSFTP وWebDAV والقرص المحلي. استخدمه عندما يُطلب «مزامنة مجلد إلى دلو»، أو «ترحيل الملفات من سحابة إلى أخرى»، أو «النسخ الاحتياطي إلى Backblaze أو Cloudflare R2»، أو «تشفير الملفات قبل الرفع»، أو «التحقق من تطابق مخزنين»، أو «خدمة دلو عبر HTTP»."
 description_zh: >-
   使用 rclone 在 70 多种存储后端之间复制、同步、校验、加密、挂载和提供文件服务，包括 S3 兼容对象存储、Google Drive、Dropbox、SFTP 和本地磁盘。
 examples_zh:
   - "用 rclone 把本地文件夹同步到 Cloudflare R2，并校验两边一致"
   - "把 Google Drive 里的一个目录迁移到 S3 桶，中途不要落本地盘"
-examples_ar:
-  - "استخدم Rclone لهذه المهمة"
-  - "ساعدني في تطبيق Rclone على مشروعي الحالي"
 ---
 
 # rclone — rsync for cloud storage

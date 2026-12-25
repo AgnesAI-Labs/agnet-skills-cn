@@ -1,6 +1,5 @@
 ---
 name: intercom
-name_ar: "Intercom — مراسلة العملاء والدعم"
 description: >-
   Adds customer messaging and support to a product with Intercom: the Messenger
   chat widget, user identification, product tours, help center, and the REST API
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - intercom
   - chat
@@ -25,15 +23,11 @@ examples:
   - Use intercom for this task
   - Help me apply intercom to my current project
 name_zh: "Intercom 客户消息集成"
-description_ar: "يضيف مراسلة العملاء والدعم إلى منتج عبر Intercom: أداة الدردشة Messenger، وتحديد هوية المستخدمين، وجولات المنتج، ومركز المساعدة، وواجهة REST API لجهات الاتصال والرسائل. استخدمه عندما يطلب المستخدم إضافة دردشة داخل التطبيق، أو تثبيت Intercom في تطبيق React أو Next.js، أو تأمين Messenger بـ JWT، أو تتبع الأحداث للاستهداف، أو مزامنة المستخدمين مع Intercom من الواجهة الخلفية، أو إرسال رسائل داخل التطبيق."
 description_zh: >-
   在 React、Next.js 等应用中集成 Intercom 客户消息平台，覆盖 Messenger 聊天组件、JWT 身份校验、事件追踪、产品导览和 REST API 同步。
 examples_zh:
   - "在 Next.js 应用里接入 Intercom Messenger 聊天窗口"
   - "用 JWT 校验登录用户身份并把用户数据同步到 Intercom"
-examples_ar:
-  - "استخدم Intercom — مراسلة العملاء والدعم لهذه المهمة"
-  - "ساعدني في تطبيق Intercom — مراسلة العملاء والدعم على مشروعي الحالي"
 ---
 
 # Intercom

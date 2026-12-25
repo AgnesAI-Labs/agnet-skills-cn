@@ -1,6 +1,5 @@
 ---
 name: "jimf-literature-positioning"
-name_ar: "تحديد الموقع في الأدبيات — JIMF"
 description: >-
   Use when staking a Journal of International Money and Finance (JIMF) manuscript's contribution against the international-finance frontier and its sibling journals. Sharpens positioning; it does not invent evidence, exemplars, or citations.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jimf
   - literature
@@ -18,14 +16,10 @@ examples:
   - Use jimf literature positioning for this task
   - Help me apply jimf literature positioning to my current project
 name_zh: "《Journal of International Money and Finance》文献定位"
-description_ar: "استخدمها عند تثبيت مساهمة مخطوطة Journal of International Money and Finance (JIMF) مقابل حدود التمويل الدولي ومجلاته الشقيقة. تصقل تحديد الموقع؛ ولا تختلق أدلة أو أمثلة أو استشهادات."
 description_zh: "把 JIMF 稿件定位到国际货币金融前沿及 JIE、JME、JFE 等邻近期刊之间，明确相对全球金融周期、主导货币等文献的贡献边界。"
 examples_zh:
   - "帮我说明这篇 JIMF 论文相比 Rey 的全球金融周期文献新在哪"
   - "我的国际金融论文和 JIE 的论文很像，帮我划清 JIMF 的贡献定位"
-examples_ar:
-  - "استخدم تحديد الموقع في الأدبيات — JIMF لهذه المهمة"
-  - "ساعدني في تطبيق تحديد الموقع في الأدبيات — JIMF على مشروعي الحالي"
 ---
 
 # Literature Positioning (jimf-literature-positioning)

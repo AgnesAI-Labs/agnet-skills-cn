@@ -1,6 +1,5 @@
 ---
 name: "mobicom-camera-ready"
-name_ar: "النسخة النهائية لـ MobiCom"
 description: >-
   Use when preparing an accepted MobiCom paper for publication — de-anonymizing into the double-column final version, discharging every rebuttal and revision promise, completing ACM rights and metadata, coordinating the artifact-badge timeline, and planning the in-person presentation for the Austin program.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - mobicom
   - camera
@@ -18,14 +16,10 @@ examples:
   - Use mobicom camera ready for this task
   - Help me apply mobicom camera ready to my current project
 name_zh: "MobiCom 最终版准备"
-description_ar: "استخدمه عند إعداد ورقة MobiCom مقبولة للنشر — إزالة إخفاء الهوية إلى النسخة النهائية بعمودين، والوفاء بكل وعد رد ومراجعة، واستكمال حقوق ACM والبيانات الوصفية، وتنسيق جدول شارات القطع الأثرية، وتخطيط العرض الحضوري في برنامج أوستن."
 description_zh: "准备录用的 MobiCom 论文：把匿名 12 页稿改成署名双栏最终版，逐项兑现审稿回复和修订中的承诺，完成 ACM 版权表格与元数据，配合产物徽章时间线，并规划在 Austin 的现场报告。"
 examples_zh:
   - "MobiCom 中了，帮我把 camera-ready 的去匿名化、版权表和元数据一步步过一遍"
   - "帮我核对 rebuttal 里答应审稿人的修改是否都进了 MobiCom 最终版"
-examples_ar:
-  - "استخدم النسخة النهائية لـ MobiCom لهذه المهمة"
-  - "ساعدني في تطبيق النسخة النهائية لـ MobiCom على مشروعي الحالي"
 ---
 
 # MobiCom Camera-Ready

@@ -1,6 +1,5 @@
 ---
 name: "research-on-financial-and-economic-issues"
-name_ar: "Research on Financial and Economic Issues"
 description: >-
   Use when targeting 《财经问题研究》(Research on Financial and Economic Issues — 辽宁省教育厅主管、东北财经大学主办的经济管理类月刊, 1979 创刊, CN 21-1096/F, 双向匿名审稿, 不收任何费用, 在线投稿 cjwt.cbpt.cnki.net) or deciding whether a Chinese econ/management manuscript fits this venue. Encodes the journal's fit, framing, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - research
   - financial
@@ -19,14 +17,10 @@ examples:
   - Use research on financial and economic issues for this task
   - Help me apply research on financial and economic issues to my current project
 name_zh: "《财经问题研究》期刊定位"
-description_ar: "يُستخدم عند الاستهداف بمجلة Research on Financial and Economic Issues (مجلة شهرية للاقتصاد والإدارة تشرف عليها وزارة التعليم بمقاطعة لياونينغ وتنشرها جامعة دونغبي للاقتصاد والمالية، تأسست عام 1979، CN 21-1096/F، تحكيم مزدوج مجهول الهوية، بلا أي رسوم، التقديم الإلكتروني cjwt.cbpt.cnki.net) أو عند تقرير ما إذا كانت مخطوطة صينية في الاقتصاد/الإدارة تناسب هذه الدورية. يرمّز ملاءمة الدورية، والتأطير، وأسلوب الدورية، والفحص الرسمي لإعادة التقديم، واستدلالات الرفض المكتبي."
 description_zh: "判断财经类中文稿件是否适合投《财经问题研究》（东北财经大学主办、辽宁省教育厅主管的月刊）：该刊关注现实财经问题与区域经济，实行双向匿名审稿且不收任何费用，投稿走 cjwt.cbpt.cnki.net；可用来核对选题定位、作者信息单独成页等体例要求。"
 examples_zh:
   - "这篇区域金融风险研究适不适合投《财经问题研究》？"
   - "按《财经问题研究》双向匿名审稿要求，帮我把作者信息整理成独立页"
-examples_ar:
-  - "استخدم Research on Financial and Economic Issues لهذه المهمة"
-  - "ساعدني في تطبيق Research on Financial and Economic Issues على مشروعي الحالي"
 ---
 
 # 《财经问题研究》投稿（research-on-financial-and-economic-issues）

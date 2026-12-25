@@ -1,6 +1,5 @@
 ---
 name: "performing-memory-forensics-with-volatility3"
-name_ar: "الأدلة الجنائية للذاكرة بـ Volatility3"
 description: >-
   Analyze volatile memory (RAM) dumps using the Volatility 3 framework to extract running processes, network connections, loaded modules, credentials, and encryption keys, and to detect process hollowing, DLL injection, or hidden processes/rootkits. Use during incident response on a compromised or suspect system when disk-based forensics alone is insufficient and volatile evidence of malware or intrusion must be recovered from memory.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - memory
   - forensics
@@ -18,14 +16,10 @@ examples:
   - Use performing memory forensics with volatility3 for this task
   - Help me apply performing memory forensics with volatility3 to my current project
 name_zh: "Volatility 3 内存取证"
-description_ar: "حلّل تفريغات الذاكرة المتطايرة (RAM) بإطار Volatility 3 لاستخراج العمليات العاملة واتصالات الشبكة والوحدات المحمّلة وبيانات الاعتماد ومفاتيح التشفير، واكتشاف تجويف العمليات وحقن DLL أو العمليات/rootkits المخفية. استخدمه أثناء الاستجابة للحوادث على نظام مخترق أو مشتبه به عندما لا تكفي الأدلة الجنائية للقرص وحدها ويجب استعادة أدلة الذاكرة المتطايرة للبرمجيات الخبيثة أو الاختراق."
 description_zh: "使用 Volatility 3 分析 RAM 转储，提取运行进程、网络连接、加载模块、凭据和加密密钥，并检测进程镂空、DLL 注入与隐藏 rootkit，适用于磁盘取证不足时的事件响应。"
 examples_zh:
   - "这个可疑主机的内存 dump 用 Volatility 3 分析进程和网络连接"
   - "从 RAM 镜像里提取凭据和加密密钥，并检查有没有进程镂空"
-examples_ar:
-  - "استخدم الأدلة الجنائية للذاكرة بـ Volatility3 لهذه المهمة"
-  - "ساعدني في تطبيق الأدلة الجنائية للذاكرة بـ Volatility3 على مشروعي الحالي"
 ---
 
 # Performing Memory Forensics with Volatility 3

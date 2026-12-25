@@ -1,6 +1,5 @@
 ---
 name: "gec-conceptual-framework"
-name_ar: "الإطار المفاهيمي لمجلة GEC"
 description: >-
   Use when building the conceptual or analytical framework for a Global Environmental Change (GEC) manuscript. GEC values theoretically rigorous, interdisciplinary work, so the framework must connect concepts (vulnerability, governance, transitions, socio-ecological systems) to the empirical analysis. Builds the framework; it does not run the analysis.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - gec
   - conceptual
@@ -18,14 +16,10 @@ examples:
   - Use gec conceptual framework for this task
   - Help me apply gec conceptual framework to my current project
 name_zh: "《Global Environmental Change》概念框架"
-description_ar: "يُستخدم عند بناء الإطار المفاهيمي أو التحليلي لمخطوطة Global Environmental Change (GEC). تقدّر GEC العمل متعدد التخصصات الصارم نظريًا، لذا يجب أن يربط الإطار المفاهيم (الهشاشة، والحوكمة، والتحولات، والأنظمة الاجتماعية-البيئية) بالتحليل التجريبي. يبني الإطار؛ ولا يجري التحليل."
 description_zh: "为 Global Environmental Change 稿件构建或完善概念与分析框架，把脆弱性、治理、转型、社会生态系统等概念连到实证分析，回应“无理论”“描述性”类审稿意见。"
 examples_zh:
   - "审稿人说我的 GEC 论文缺少理论框架，帮我搭一个把治理概念落到分析的概念框架"
   - "帮我把 Global Environmental Change 稿件的概念关系理清并说明需要什么证据"
-examples_ar:
-  - "استخدم الإطار المفاهيمي لمجلة GEC لهذه المهمة"
-  - "ساعدني في تطبيق الإطار المفاهيمي لمجلة GEC على مشروعي الحالي"
 ---
 
 # Conceptual Framework (gec-conceptual-framework)

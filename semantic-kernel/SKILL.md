@@ -1,23 +1,17 @@
 ---
 name: semantic-kernel
-name_ar: "Semantic Kernel"
 name_zh: "Semantic Kernel 开发"
-description_ar: "ينشئ حلول Semantic Kernel أو يحدّثها أو يعيد هيكلتها أو يشرحها أو يراجعها باستخدام إرشادات مشتركة ومراجع خاصة باللغة لـ .NET وPython."
 description: Create, update, refactor, explain, or review Semantic Kernel solutions using shared guidance plus language-specific references for .NET and Python.
 description_zh: "创建、更新、重构、解释或评审 Semantic Kernel 方案：应用、插件、函数调用流与 AI 集成，建议以最新官方文档为准而非记忆。用 SK 开发时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Refactor our plugins to the latest SK APIs"
   - "Explain how function calling works in SK"
 examples_zh:
   - "把我们的插件升到最新 SK API"
   - "讲一下 SK 里函数调用怎么运作"
-examples_ar:
-  - "أعد هيكلة إضافاتنا إلى أحدث واجهات SK"
-  - "اشرح كيف يعمل استدعاء الدوال في SK"
 author: GitHub
 version: 1.0.0
 tags:

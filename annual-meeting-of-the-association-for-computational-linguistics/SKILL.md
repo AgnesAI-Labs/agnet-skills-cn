@@ -1,6 +1,5 @@
 ---
 name: "annual-meeting-of-the-association-for-computational-linguistics"
-name_ar: "مؤتمر ACL"
 description: >-
   Use when targeting Annual Meeting of the Association for Computational Linguistics (ACL) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for NLP flagship.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - annual
   - meeting
@@ -20,14 +18,10 @@ examples:
   - Use annual meeting of the association for computational linguistics for this task
   - Help me apply annual meeting of the association for computational linguistics to my current project
 name_zh: "ACL 会议匹配"
-description_ar: "يُستخدم عند استهداف Annual Meeting of the Association for Computational Linguistics (ACL) أو تحديد ما إذا كانت مخطوطة علوم حاسوب تناسب هذا المنبر. يضم ملاءمة المؤتمر والتأطير ومعيار الأدلة وفحوصات دورة التقديم ونهج الرد ومخاطر الرفض المكتبي للمنصة الرائدة في NLP."
 description_zh: "衡量 NLP 或计算语言学论文是否适合投 ACL 年会，该会议看重清晰的语言学或建模贡献与 ARR/ACL 格式；技能涵盖会议匹配、框架、证据门槛、投稿周期、审稿回复策略与桌拒风险。"
 examples_zh:
   - "我的多语言生成论文适不适合投 ACL，ARR 投稿周期怎么安排"
   - "帮我按 ACL 评审的口味判断这篇语义分析的贡献和证据够不够"
-examples_ar:
-  - "استخدم مؤتمر ACL لهذه المهمة"
-  - "ساعدني في تطبيق مؤتمر ACL على مشروعي الحالي"
 ---
 
 # Annual Meeting of the Association for Computational Linguistics (ACL)

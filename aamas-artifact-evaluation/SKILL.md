@@ -1,6 +1,5 @@
 ---
 name: "aamas-artifact-evaluation"
-name_ar: "تقييم مخرجات AAMAS"
 description: >-
   Use when packaging AAMAS multiagent code, environments, opponent and population sets, random seeds, game definitions, and logs as anonymous supplementary evidence or a public post-acceptance release, even without a separate artifact badge, so that game-theory and MARL reviewers can inspect and re-run the interaction claims.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - aamas
   - artifact
@@ -18,14 +16,10 @@ examples:
   - Use aamas artifact evaluation for this task
   - Help me apply aamas artifact evaluation to my current project
 name_zh: "AAMAS 产物评估"
-description_ar: "يُستخدم عند تغليف شيفرة AAMAS متعددة الوكلاء وبيئاتها ومجموعات الخصوم والسكان والبذور العشوائية وتعريفات الألعاب والسجلات كأدلة تكميلية مجهولة الهوية أو إصدار عام بعد القبول، حتى دون شارة مخرجات منفصلة، ليتمكن محكّمو نظرية الألعاب وMARL من فحص ادعاءات التفاعل وإعادة تشغيلها."
 description_zh: "为 AAMAS 多智能体论文打包匿名补充证据或公开产物：博弈/环境定义、对手与种群设置、随机种子、收益日志和复现说明，让博弈论与多智能体强化学习审稿人能检查并重跑交互实验。"
 examples_zh:
   - "帮我整理 AAMAS 补充材料，把博弈定义、对手种群和种子都包含进去"
   - "AAMAS 审稿人要复现多智能体交互实验，匿名产物包该怎么组织？"
-examples_ar:
-  - "استخدم تقييم مخرجات AAMAS لهذه المهمة"
-  - "ساعدني في تطبيق تقييم مخرجات AAMAS على مشروعي الحالي"
 ---
 
 # AAMAS Artifact Evaluation

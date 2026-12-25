@@ -1,6 +1,5 @@
 ---
 name: "the-plant-journal"
-name_ar: "مجلة The Plant Journal"
 description: >-
   Use when targeting The Plant Journal or deciding whether a plant-science manuscript fits this venue. Encodes the journal's fit, the mechanistic gene-to-function and molecular-rigor bar, evidence and data-deposition expectations, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - plant
   - journal
@@ -17,14 +15,10 @@ examples:
   - Use the plant journal for this task
   - Help me apply the plant journal to my current project
 name_zh: "《The Plant Journal》期刊匹配"
-description_ar: "يُستخدم عند استهداف مجلة The Plant Journal أو تحديد ما إذا كانت مخطوطة في علوم النبات تناسب هذه الوجهة. يشفّر ملاءمة المجلة ومعيار العلاقة الميكانيكية من الجين إلى الوظيفة والصرامة الجزيئية وتوقعات الأدلة وإيداع البيانات وأسلوب المجلة وإعادة فحص التقديم الرسمي وتقارير الرفض الإداري."
 description_zh: "针对《The Plant Journal》的选刊与投稿适配：该刊关注植物分子、细胞、生化与遗传机制及从基因到功能的严谨证据，技能覆盖数据存储要求、体例规范、投稿前复核与桌拒判断。"
 examples_zh:
   - "这篇植物蛋白功能研究的稿子投 The Plant Journal 合不合适？"
   - "按 The Plant Journal 的标准检查我的数据存储和分子机制证据"
-examples_ar:
-  - "استخدم مجلة The Plant Journal لهذه المهمة"
-  - "ساعدني في تطبيق مجلة The Plant Journal على مشروعي الحالي"
 ---
 
 # The Plant Journal (the-plant-journal)

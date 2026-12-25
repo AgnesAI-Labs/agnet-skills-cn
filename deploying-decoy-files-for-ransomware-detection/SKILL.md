@@ -1,6 +1,5 @@
 ---
 name: "deploying-decoy-files-for-ransomware-detection"
-name_ar: "ملفات الكناري لبرامج الفدية"
 description: >-
   'Deploys canary files (honeytokens) across file systems to detect ransomware encryption activity in real time. Uses strategically placed decoy documents monitored via file integrity monitoring or OS-level watchdogs to trigger alerts when ransomware modifies or encrypts them. Activates for requests involving ransomware canary deployment, honeyfile setup, deception-based ransomware detection, or file integrity monitoring for encryption. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - decoy
   - files
@@ -19,14 +17,10 @@ examples:
   - Use deploying decoy files for ransomware detection for this task
   - Help me apply deploying decoy files for ransomware detection to my current project
 name_zh: "勒索软件诱饵文件部署"
-description_ar: "ينشر ملفات الكناري (الرموز العسلية) عبر أنظمة الملفات لكشف نشاط تشفير برامج الفدية في الوقت الفعلي. يستخدم مستندات خادعة موضوعة استراتيجيًا تُراقب عبر مراقبة سلامة الملفات أو مراقبات على مستوى نظام التشغيل لإطلاق التنبيهات عند تعديل برامج الفدية لها أو تشفيرها. يتفعّل للطلبات المتعلقة بنشر كناري برامج الفدية، وإعداد الملفات العسلية، والكشف عن برامج الفدية بالأسلوب الخداعي، أو مراقبة سلامة الملفات للتشفير."
 description_zh: "在文件系统中策略性放置 canary 诱饵文件，通过文件完整性监控或系统级监听实时发现勒索软件的加密篡改并告警，用于文件服务器和高价值共享目录的早期预警。"
 examples_zh:
   - "帮我在财务和 HR 共享目录里布置诱饵文件并配置修改告警，提前发现勒索加密"
   - "用 watchdog 写个监控脚本，一旦诱饵文件被改名或加密就立刻触发告警"
-examples_ar:
-  - "استخدم ملفات الكناري لبرامج الفدية لهذه المهمة"
-  - "ساعدني في تطبيق ملفات الكناري لبرامج الفدية على مشروعي الحالي"
 ---
 
 # Deploying Decoy Files for Ransomware Detection

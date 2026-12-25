@@ -1,6 +1,5 @@
 ---
 name: "commres-topic-selection"
-name_ar: "اختيار موضوع أبحاث الاتصال"
 description: >-
   Use when deciding whether a communication project fits Communication Research (CR) and is shaped as quantitative, theory-testing social science. CR rewards a clear communication-science question with a testable mechanism, not platform novelty or description. Helps frame the question; it does not collect data.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - commres
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use commres topic selection for this task
   - Help me apply commres topic selection to my current project
 name_zh: "《Communication Research》选题定位"
-description_ar: "استخدمه عند تقرير ما إذا كان مشروع اتصال يناسب Communication Research (CR) ومصمم كعلم اجتماع كمي يختبر النظرية. تكافئ CR سؤالاً واضحاً في علم الاتصال بآلية قابلة للاختبار، لا حداثة منصة أو وصفاً. يساعد في تأطير السؤال؛ ولا يجمع بيانات."
 description_zh: "判断传播学项目是否适合 Communication Research：该刊要求量化、理论检验的社会科学问题，有可检验的传播机制，而不是平台新颖性或描述性发现；帮助框定问题和比较与 JoC、HCR、New Media & Society 等刊的差异。"
 examples_zh:
   - "我的社交媒体研究偏描述性，帮我判断适不适合投 Communication Research"
   - "帮我判断这个传播学项目是否符合 Communication Research 的量化理论检验标准"
-examples_ar:
-  - "استخدم اختيار موضوع أبحاث الاتصال لهذه المهمة"
-  - "ساعدني في تطبيق اختيار موضوع أبحاث الاتصال على مشروعي الحالي"
 ---
 
 # Topic Selection & Fit (commres-topic-selection)

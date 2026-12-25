@@ -1,6 +1,5 @@
 ---
 name: "prioritizing-vulnerabilities-with-cvss-scoring"
-name_ar: "ترتيب أولوية الثغرات بتقييم CVSS"
 description: >-
   The Common Vulnerability Scoring System (CVSS) is the industry standard framework maintained by FIRST (Forum of Incident Response and Security Teams) for assessing vulnerability severity. CVSS v4.0 (r
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - prioritizing
   - vulnerabilities
@@ -19,14 +17,10 @@ examples:
   - Use prioritizing vulnerabilities with cvss scoring for this task
   - Help me apply prioritizing vulnerabilities with cvss scoring to my current project
 name_zh: "CVSS 漏洞严重性评分与排序"
-description_ar: "نظام تقييم الثغرات الشائعة (CVSS) هو الإطار المعياري في الصناعة الذي تصونه FIRST (منتدى فرق الاستجابة للحوادث والأمن) لتقييم خطورة الثغرات. CVSS v4.0 (r"
 description_zh: "讲解并应用 FIRST 维护的 CVSS v4.0 框架计算漏洞评分、解读向量字符串，再结合 EPSS 和 CISA KEV 等上下文因素对漏洞做优先级排序，帮助安全团队聚焦真正需要先修的漏洞。"
 examples_zh:
   - "帮我给这个漏洞写 CVSS v4.0 向量并算出基础评分"
   - "把这批漏洞的 CVSS 和 EPSS、KEV 信息结合起来排个修复顺序"
-examples_ar:
-  - "استخدم ترتيب أولوية الثغرات بتقييم CVSS لهذه المهمة"
-  - "ساعدني في تطبيق ترتيب أولوية الثغرات بتقييم CVSS على مشروعي الحالي"
 ---
 # Prioritizing Vulnerabilities with CVSS Scoring
 

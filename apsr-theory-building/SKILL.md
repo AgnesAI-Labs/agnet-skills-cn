@@ -1,6 +1,5 @@
 ---
 name: "apsr-theory-building"
-name_ar: "بناء النظرية في APSR"
 description: >-
   Use when building the theoretical argument of an American Political Science Review (APSR) manuscript into a discipline-level contribution — whether the work is formal/game-theoretic, empirical with explicit mechanisms, interpretive, or normative. APSR rewards a clear, portable argument over a bare finding. Structures the argument; it does not run analyses.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - apsr
   - theory
@@ -17,14 +15,10 @@ examples:
   - Use apsr theory building for this task
   - Help me apply apsr theory building to my current project
 name_zh: "《American Political Science Review》理论构建"
-description_ar: "يُستخدم عند بناء الحجة النظرية لمخطوطة American Political Science Review (APSR) كمساهمة على مستوى التخصص — سواء كان العمل شكليًا/نظرية ألعاب أو تجريبيًا بآليات صريحة أو تفسيريًا أو معياريًا. تكافئ APSR الحجة الواضحة والقابلة للنقل على مجرد النتيجة. يهيكل الحجة؛ ولا يجري التحليلات."
 description_zh: "把《American Political Science Review》稿件的论证提升为对整个学科有用的理论贡献：明确提出机制、范围条件和可观测推测，覆盖形式博弈论、带机制的实证、解释性和规范性研究，避免稿子被批只是报告了一个发现。"
 examples_zh:
   - "审稿人说我的 APSR 稿子只是报告了一个发现，帮我把机制、范围条件和可观测含义写出来"
   - "我的形式模型稿子要投 APSR，该怎么论证模型假设和它带来的理论价值？"
-examples_ar:
-  - "استخدم بناء النظرية في APSR لهذه المهمة"
-  - "ساعدني في تطبيق بناء النظرية في APSR على مشروعي الحالي"
 ---
 
 # Theory & Argument Building (apsr-theory-building)

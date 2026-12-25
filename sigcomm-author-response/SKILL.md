@@ -1,6 +1,5 @@
 ---
 name: "sigcomm-author-response"
-name_ar: "رد المؤلف في SIGCOMM"
 description: >-
   Use when deciding how an ACM SIGCOMM author can respond to reviewers — in SIGCOMM 2027 there is no rebuttal and no one-shot revision, so the replies are the submission itself, the CCR-acceptance choice, and the shepherd's camera-ready revision; also use the retained SIGCOMM 2026-style rebuttal and one-shot-revision playbook if a later edition restores them.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - sigcomm
   - author
@@ -18,14 +16,10 @@ examples:
   - Use sigcomm author response for this task
   - Help me apply sigcomm author response to my current project
 name_zh: "ACM SIGCOMM 审稿回复"
-description_ar: "يُستخدم عند تقرير كيف يمكن لمؤلف ACM SIGCOMM الرد على المراجعين — في SIGCOMM 2027 لا يوجد رد ولا تعديل لمرة واحدة، لذا تكون الردود هي الإرسال نفسه، وخيار القبول في CCR، وتعديل المشرف للنسخة النهائية؛ ويُستخدم أيضًا دليل الرد وتعديل المرة الواحدة من طراز SIGCOMM 2026 إن أعادته طبعة لاحقة."
 description_zh: "说明 ACM SIGCOMM 2027 没有审稿回复和一次性修改，回复渠道转为投稿本身、CCR 录用选择和 shepherd 阶段的最终版修订，同时保留2026式回复与一次修改流程供后续恢复时参考。"
 examples_zh:
   - "SIGCOMM 2027 没有 rebuttal，审稿意见回来我们还能做什么？"
   - "帮我按 SIGCOMM 的 shepherd 流程规划最终版修改"
-examples_ar:
-  - "استخدم رد المؤلف في SIGCOMM لهذه المهمة"
-  - "ساعدني في تطبيق رد المؤلف في SIGCOMM على مشروعي الحالي"
 ---
 
 # SIGCOMM Author Response

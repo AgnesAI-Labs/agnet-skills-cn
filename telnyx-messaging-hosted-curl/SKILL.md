@@ -1,6 +1,5 @@
 ---
 name: "telnyx-messaging-hosted-curl"
-name_ar: "المراسلة المستضافة — REST API (curl)"
 description: >-
   Set up hosted SMS numbers, toll-free verification, and RCS messaging. Use when migrating numbers or enabling rich messaging features. This skill provides REST API (curl) examples.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - messaging
@@ -19,14 +17,10 @@ examples:
   - Use telnyx messaging hosted curl for this task
   - Help me apply telnyx messaging hosted curl to my current project
 name_zh: "Telnyx 托管号码与 RCS 消息（cURL）"
-description_ar: "أعدّ أرقام SMS المستضافة، والتحقق من الأرقام المجانية، ومراسلة RCS. استخدمه عند ترحيل الأرقام أو تفعيل ميزات المراسلة الغنية. توفّر هذه المهارة أمثلة REST API (curl)."
 description_zh: "通过 curl 调用 Telnyx REST API 配置托管 SMS 号码、提交 toll-free 号码验证并启用 RCS 富媒体消息，适合号码迁移或开启富消息功能。"
 examples_zh:
   - "用 curl 给新号码提交 toll-free 号码验证"
   - "用 curl 启用 RCS 消息并检查迁移过来的托管号码"
-examples_ar:
-  - "استخدم المراسلة المستضافة — REST API (curl) لهذه المهمة"
-  - "ساعدني في تطبيق المراسلة المستضافة — REST API (curl) على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

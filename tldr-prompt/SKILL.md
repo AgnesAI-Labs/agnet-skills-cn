@@ -1,23 +1,17 @@
 ---
 name: tldr-prompt
-name_ar: "ملخصات tldr للمطالبات"
 name_zh: "Copilot 文件速览"
-description_ar: "إنشاء ملخصات موجزة (tldr) لملفات GitHub Copilot (المطالبات، والوكلاء، والتعليمات، والمجموعات)، وخوادم MCP، أو الوثائق من عناوين URL والاستعلامات."
 description: Create tldr summaries for GitHub Copilot files (prompts, agents, instructions, collections), MCP servers, or documentation from URLs and queries.
 description_zh: "按 tldr-pages 标准为 GitHub Copilot 文件（prompts、agents、instructions、collections）、MCP 服务器或文档生成简明速览摘要，从 URL 与查询出发。要快速概览长配置文档时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Give me a tldr of this copilot prompt"
   - "Summarize this MCP server's capabilities"
 examples_zh:
   - "给这份 Copilot 提示文件做个速览"
   - "摘要一下这个 MCP 服务器的能力"
-examples_ar:
-  - "أعطني ملخصًا موجزًا لهذه المطالبة في Copilot"
-  - "لخّص قدرات خادم MCP هذا"
 author: GitHub
 version: 1.0.0
 tags:

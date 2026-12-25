@@ -1,6 +1,5 @@
 ---
 name: "cie-policy-implication"
-name_ar: "الآثار السياسية في CIE"
 description: >-
   Use when the policy-implication / 启示 section of a 《中国工业经济》 (China Industrial Economics) manuscript is vague. Forces ACTIONABLE recommendations — who, at which node, does what — derived from the findings and heterogeneity. This concreteness is the key difference from 《经济研究》, where implications stay at the significance level.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cie
   - policy
@@ -18,14 +16,10 @@ examples:
   - Use cie policy implication for this task
   - Help me apply cie policy implication to my current project
 name_zh: "《中国工业经济》政策含义"
-description_ar: "تُستخدم عندما يكون قسم الآثار السياسية / 启示 في مخطوطة 《中国工业经济》(China Industrial Economics) غامضًا. يفرض توصيات قابلة للتنفيذ — من، وفي أي عقدة، يفعل ماذا — مستخلصة من النتائج وعدم التجانس. هذه الملموسية هي الفارق الرئيسي عن 《经济研究》، حيث تبقى الآثار على مستوى الأهمية."
 description_zh: "把《中国工业经济》文末的政策建议从「加强、完善、推进、深化」空话改成可操作建议：每条明确主体、作用节点、具体动作和对应本文哪条发现或异质性维度，并体现差异化施策。"
 examples_zh:
   - "文末政策建议全是加强完善推进，帮我根据实证结果和异质性改成可操作建议"
   - "帮我写一段从融资约束异质性推导出的差异化政策建议，要具体到主体和环节"
-examples_ar:
-  - "استخدم الآثار السياسية في CIE لهذه المهمة"
-  - "ساعدني في تطبيق الآثار السياسية في CIE على مشروعي الحالي"
 ---
 
 # 政策含义（cie-policy-implication）

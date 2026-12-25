@@ -1,6 +1,5 @@
 ---
 name: launch-strategy
-name_ar: "استراتيجية الإطلاق"
 description: >-
   Plan a product or feature launch: readiness score and a phased plan by
   channel. Use whenever the user is launching soon, planning a Product Hunt day,
@@ -11,7 +10,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - launch
   - strategy
@@ -19,15 +17,11 @@ examples:
   - Use launch strategy for this task
   - Help me apply launch strategy to my current project
 name_zh: "产品发布策略"
-description_ar: "خطّط لإطلاق منتج أو ميزة: درجة الجاهزية وخطة مرحلية حسب القناة. استخدم هذه المهارة كلما كان المستخدم على وشك الإطلاق، أو يخطّط ليوم Product Hunt، أو نسخة تجريبية أو قائمة انتظار، أو يسأل كيف يُطلق المنتج."
 description_zh: >-
   为产品或功能发布制定分阶段计划，按渠道给出就绪度评分和行动清单，适合上线前夕、Product Hunt 发布日、Beta 测试或候补名单等场景。
 examples_zh:
   - "下周要在 Product Hunt 上线，帮我做一个发布计划和预热节奏"
   - "这个新功能快上线了，给我评估一下发布准备度并列出各渠道动作"
-examples_ar:
-  - "استخدم استراتيجية الإطلاق لهذه المهمة"
-  - "ساعدني في تطبيق استراتيجية الإطلاق على مشروعي الحالي"
 ---
 
 # Launch Strategy

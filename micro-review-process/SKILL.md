@@ -1,6 +1,5 @@
 ---
 name: "micro-review-process"
-name_ar: "عملية مراجعة MICRO"
 description: >-
   Use when reasoning about how a MICRO submission is judged — the double-blind HotCRP pipeline from the April deadline through the June rebuttal/revision window to the early-July notification, what reviewers score in a microarchitecture paper, the professional-conduct rules, and how the new Industry Track review differs.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - micro
   - review
@@ -18,14 +16,10 @@ examples:
   - Use micro review process for this task
   - Help me apply micro review process to my current project
 name_zh: "MICRO 审稿流程"
-description_ar: "استخدمه عند التفكير في كيفية الحكم على تقديم MICRO — مسار HotCRP المزدوج التعمية من موعد أبريل عبر نافذة الرد/المراجعة في يونيو إلى إشعار مطلع يوليو، وما يقيّمه المراجعون في ورقة معمارية دقيقة، وقواعد السلوك المهني، وكيف يختلف مسار الصناعة الجديد."
 description_zh: "解释 MICRO 投稿如何被评审：双盲 HotCRP 流水线从 4 月截止到 6 月反驳修订窗口再到 7 月初通知，评审看重的微体系结构要点、行为规范以及新设 Industry Track 的评审差异。"
 examples_zh:
   - "帮我梳理 MICRO 从投稿到通知的时间线和评审重点"
   - "MICRO 的 Industry Track 和主会在评审上有什么不同"
-examples_ar:
-  - "استخدم عملية مراجعة MICRO لهذه المهمة"
-  - "ساعدني في تطبيق عملية مراجعة MICRO على مشروعي الحالي"
 ---
 
 # MICRO Review Process

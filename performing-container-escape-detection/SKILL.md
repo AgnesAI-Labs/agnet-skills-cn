@@ -1,6 +1,5 @@
 ---
 name: "performing-container-escape-detection"
-name_ar: "كشف الهروب من الحاويات"
 description: >-
   Audits container and pod configuration for escape-enabling misconfiguration using the Kubernetes Python client - privileged flags, dangerous capability grants, host path mounts, shared namespaces, and CVE-2022-0492 style cgroup abuse. Use when sweeping a cluster for workloads that could break out, producing a posture report, or checking configuration before enforcement is switched on. Keywords: privileged, hostPath, hostPID, capabilities, CVE-2022-0492, cgroup, kubernetes python client, posture audit. Do not use for runtime syscall-based detection - use detecting-container-escape-attempts. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - container
   - escape
@@ -18,14 +16,10 @@ examples:
   - Use performing container escape detection for this task
   - Help me apply performing container escape detection to my current project
 name_zh: "容器逃逸配置审计"
-description_ar: "يدقّق إعداد الحاويات والـ pods لاكتشاف الإعدادات الخاطئة الممكّنة للهروب باستخدام عميل Kubernetes في Python — أعلام privileged، ومنح القدرات الخطرة، وتركيب مسارات المضيف، ومساحات الأسماء المشتركة، وإساءة استخدام cgroup بأسلوب CVE-2022-0492. استخدمه عند مسح عنقود بحثًا عن أحمال عمل قد تهرب، أو إنتاج تقرير وضع، أو فحص الإعداد قبل تشغيل الفرض. كلمات مفتاحية: privileged، hostPath، hostPID، capabilities، CVE-2022-0492، cgroup، kubernetes python client، posture audit. لا تستخدمه للكشف وقت التشغيل القائم على استدعاءات النظام — استخدم detecting-container-escape-attempts."
 description_zh: "用 Kubernetes Python 客户端审计 Pod 与容器配置中的逃逸风险，包括 privileged、危险 capability、hostPath 挂载、共享主机命名空间和 CVE-2022-0492 式 cgroup 滥用，输出安全态势报告。"
 examples_zh:
   - "用 Kubernetes Python 客户端扫一遍集群里哪些 Pod 开了 privileged 或 hostPath"
   - "审计所有命名空间的容器配置，找出可能被用来逃逸的 CAP_SYS_ADMIN 和共享命名空间"
-examples_ar:
-  - "استخدم كشف الهروب من الحاويات لهذه المهمة"
-  - "ساعدني في تطبيق كشف الهروب من الحاويات على مشروعي الحالي"
 ---
 
 # Performing Container Escape Detection

@@ -1,8 +1,6 @@
 ---
 name: agentic-eval
-name_ar: "التقييم الوكيلي"
 name_zh: "智能体输出评估"
-description_ar: "أنماط وتقنيات لتقييم وتحسين مخرجات وكلاء الذكاء الاصطناعي. استخدم هذه المهارة عند: تنفيذ حلقات النقد الذاتي والانعكاس؛ بناء خطوط أنابيب مُقيّم-مُحسّن للتوليد الحرج للجودة؛ إنشاء سير عمل تحسين الشيفرة القائم على الاختبار؛ تصميم أنظمة تقييم قائمة على معايير التقييم أو LLM-as-judge؛ إضافة تحسين تكراري لمخرجات الوكيل (شيفرة، تقارير، تحليل)؛ قياس وتحسين جودة استجابة الوكيل."
 description: |-
   Patterns and techniques for evaluating and improving AI agent outputs. Use this skill when:
   - Implementing self-critique and reflection loops
@@ -15,16 +13,12 @@ description_zh: "评估和改进 AI 智能体输出的模式与技术：自我�
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 examples:
   - "Add self-critique loops to my agent"
   - "Build an LLM-as-judge evaluator"
 examples_zh:
   - "给我的智能体加自我批评循环"
   - "搭一个 LLM 评审式的评估器"
-examples_ar:
-  - "أضف حلقات نقد ذاتي إلى وكيلي"
-  - "ابنِ مُقيّمًا من نوع LLM-as-judge"
 author: GitHub
 version: 1.0.0
 tags:

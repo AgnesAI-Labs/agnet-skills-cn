@@ -1,6 +1,5 @@
 ---
 name: "telnyx-account-reports-java"
-name_ar: "تقارير الحساب — Java SDK"
 description: >-
   Generate and retrieve usage reports for billing, analytics, and reconciliation. This skill provides Java SDK examples.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - account
@@ -19,14 +17,10 @@ examples:
   - Use telnyx account reports java for this task
   - Help me apply telnyx account reports java to my current project
 name_zh: "Telnyx 账户用量报表（Java）"
-description_ar: "ولّد واسترجع تقارير الاستخدام للفوترة والتحليلات والمواءمة. توفّر هذه المهارة أمثلة Java SDK."
 description_zh: "借助 Telnyx Java SDK 创建用量报表并获取报表结果，用于对账和计费分析。"
 examples_zh:
   - "用 Java SDK 获取 Telnyx 月度用量报表并解析"
   - "用 Java 检查报表任务是否生成完成"
-examples_ar:
-  - "استخدم تقارير الحساب — Java SDK لهذه المهمة"
-  - "ساعدني في تطبيق تقارير الحساب — Java SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

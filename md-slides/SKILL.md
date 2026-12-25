@@ -1,6 +1,5 @@
 ---
 name: md-slides
-name_ar: "شرائح Markdown"
 description: >-
   Turn a markdown file into a single-file HTML slide deck with keyboard
   navigation, presenter notes and print-to-PDF. Use whenever the user wants
@@ -11,7 +10,6 @@ license: MIT
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 tags:
   - markdown
   - html
@@ -23,15 +21,11 @@ examples:
   - Use md slides for this task
   - Help me apply md slides to my current project
 name_zh: "Markdown 转幻灯片"
-description_ar: "حوّل ملف Markdown إلى عرض شرائح HTML بملف واحد مع تنقل بلوحة المفاتيح وملاحظات مقدم وطباعة إلى PDF. استخدمه كلما أراد المستخدم شرائح أو عرضًا تقديميًا من Markdown أو ملاحظات."
 description_zh: >-
   把 Markdown 文件转换成单文件 HTML 幻灯片，支持键盘导航、演讲者备注、进度条、URL 定位和打印导出 PDF。
 examples_zh:
   - "把这份产品介绍 Markdown 做成可键盘翻页的 HTML 幻灯片"
   - "用我的演讲笔记生成带演讲者模式和备注的演示文稿"
-examples_ar:
-  - "استخدم شرائح Markdown لهذه المهمة"
-  - "ساعدني في تطبيق شرائح Markdown على مشروعي الحالي"
 ---
 
 # md-slides — Markdown deck → single-file HTML presentation

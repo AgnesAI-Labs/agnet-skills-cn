@@ -1,23 +1,17 @@
 ---
 name: directory-submissions
-name_ar: "تقديمات الأدلة"
 name_zh: "目录站提交"
-description_ar: "استخدمها عندما يريد المستخدم إدراج منتج في أدلة الشركات الناشئة وSaaS وAI وMCP والمراجعات، أو يسأل عن الأدلة الجديرة بالاهتمام أو ما إذا كانت الإدراجات تنجح: Product Hunt، وG2، وCapterra، وAlternativeTo، وسجلات MCP، وقوائم awesome، ومتتبّع تقديم. للإطلاق الأوسع، انظر launch. لبناء الروابط الآخر، انظر link-building."
 description: "When the user wants to list a product in startup, SaaS, AI, MCP, and review directories, or asks which directories are worth it or whether listings are working: Product Hunt, G2, Capterra, AlternativeTo, MCP registries, awesome lists, and a submission tracker. For the broader launch, see launch. For other link building, see link-building."
 description_zh: "把产品提交到创业、SaaS、AI、MCP 和评测类目录站：Product Hunt、G2、Capterra、AlternativeTo、MCP 注册表与 awesome 清单，并给出提交顺序与追踪表。做目录站分发时使用。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 examples:
   - "Which directories are worth submitting to?"
   - "Track our directory submissions"
 examples_zh:
   - "哪些目录站值得提交？"
   - "把我们的目录站提交记录追踪起来"
-examples_ar:
-  - "ما الأدلة الجديرة بالتقديم إليها؟"
-  - "تتبّع تقديماتنا إلى الأدلة"
 author: Corey Haines
 version: 2.2.1
 tags:

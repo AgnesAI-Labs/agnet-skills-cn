@@ -1,6 +1,5 @@
 ---
 name: "cps-data-analysis"
-name_ar: "تحليل بيانات CPS"
 description: >-
   Use when running and reporting the analyses for a Comparative Political Studies (CPS) manuscript — estimation, uncertainty, robustness, and multi-method triangulation on comparative data. Sets analysis norms; it does not choose the identification strategy (see cps-research-design).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cps
   - data
@@ -18,14 +16,10 @@ examples:
   - Use cps data analysis for this task
   - Help me apply cps data analysis to my current project
 name_zh: "《Comparative Political Studies》数据分析"
-description_ar: "استخدمه عند تشغيل والإبلاغ عن التحليلات لمخطوطة Comparative Political Studies (CPS) — التقدير، وعدم اليقين، والمتانة، والتثليث متعدد الأساليب على البيانات المقارنة. يضع أعراف التحليل؛ ولا يختار استراتيجية التحديد (انظر cps-research-design)."
 description_zh: "为 Comparative Political Studies（CPS）稿件执行并报告分析：估计、不确定性、稳健性以及跨国比较数据的多方法三角验证，处理小簇、跨国测量误差和按政体差异的缺失数据，不负责选择识别策略。"
 examples_zh:
   - "帮我按 CPS 的标准重做跨国面板的聚类和稳健性分析"
   - "CPS 审稿人担心我的 20 个国家聚类太少，该怎么报告不确定性？"
-examples_ar:
-  - "استخدم تحليل بيانات CPS لهذه المهمة"
-  - "ساعدني في تطبيق تحليل بيانات CPS على مشروعي الحالي"
 ---
 
 # Data Analysis (cps-data-analysis)

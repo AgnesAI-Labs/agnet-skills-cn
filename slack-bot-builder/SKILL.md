@@ -1,6 +1,5 @@
 ---
 name: slack-bot-builder
-name_ar: "بناء روبوتات Slack"
 description: >-
   Builds Slack bots and integrations using the Slack API (Bolt framework). Use
   when the user wants to create a Slack bot, build slash commands, handle Slack
@@ -15,7 +14,6 @@ license: Apache-2.0
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 tags:
   - slack
   - bot
@@ -26,15 +24,11 @@ examples:
   - Use slack bot builder for this task
   - Help me apply slack bot builder to my current project
 name_zh: "Slack 机器人开发"
-description_ar: "يبني روبوتات Slack وتكاملات باستخدام Slack API (إطار Bolt). يُستخدم عندما يريد المستخدم إنشاء روبوت Slack، أو بناء أوامر الشرطة المائلة، أو التعامل مع أحداث Slack، أو إرسال رسائل إلى القنوات، أو بناء نوافذ/كتل تفاعلية، أو إنشاء سير عمل Slack، أو دمج خدمات مع Slack. كلمات التفعيل: slack bot، slack integration، slash command، slack app، slack webhook، slack blocks، slack modal، bolt framework، slack events، slack notification، slack automation."
 description_zh: >-
   基于 Bolt 框架和 Slack API 构建生产级 Slack 机器人及集成，涵盖应用配置、事件订阅、斜杠命令、Block Kit 交互组件、模态框、Socket Mode 或 HTTP 部署。
 examples_zh:
   - "用 Bolt 写一个每天早上提醒站会的 Slack 机器人"
   - "给这个 Slack 机器人加一个带模态框的斜杠命令来提交工单"
-examples_ar:
-  - "استخدم بناء روبوتات Slack لهذه المهمة"
-  - "ساعدني في تطبيق بناء روبوتات Slack على مشروعي الحالي"
 ---
 
 # Slack Bot Builder

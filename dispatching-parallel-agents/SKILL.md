@@ -1,23 +1,17 @@
 ---
 name: dispatching-parallel-agents
-name_ar: "إرسال الوكلاء بالتوازي"
 name_zh: "并行智能体派遣"
-description_ar: "استخدمها عند مواجهة مهمتين مستقلتين أو أكثر يمكن تنفيذهما دون حالة مشتركة أو تبعيات تسلسلية."
 description: Use when facing 2+ independent tasks that can be worked on without shared state or sequential dependencies
 description_zh: "面对 2 个以上相互独立、无共享状态或顺序依赖的任务时使用：把任务委派给带隔离上下文的专职智能体，通过精确编写指令让它们保持专注，不继承主会话的上下文。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Dispatch agents for these independent tasks"
   - "Run these three refactors in parallel"
 examples_zh:
   - "把这几个独立任务并行派给子代理"
   - "这三个重构并行跑起来"
-examples_ar:
-  - "أرسل وكلاء لهذه المهام المستقلة"
-  - "نفّذ هذه الإعادة الهيكلية الثلاث بالتوازي"
 author: Jesse Vincent
 version: 1.0.0
 tags:

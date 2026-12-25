@@ -1,6 +1,5 @@
 ---
 name: peft-fine-tuning
-name_ar: "الضبط الدقيق بـ PEFT"
 description: >-
   Parameter-efficient fine-tuning for LLMs using LoRA, QLoRA, and 25+ methods.
   Use when a user asks to fine-tune a language model, train a custom LLM, adapt
@@ -12,7 +11,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - fine-tuning
   - lora
@@ -23,15 +21,11 @@ examples:
   - Use peft fine tuning for this task
   - Help me apply peft fine tuning to my current project
 name_zh: "LoRA 模型微调"
-description_ar: "ضبط دقيق فعّال للمعاملات لنماذج LLM باستخدام LoRA وQLoRA وأكثر من 25 طريقة. استخدمه عندما يطلب المستخدم ضبط نموذج لغوي بدقة، أو تدريب LLM مخصص، أو تكييف نموذج مع بياناته، أو استخدام LoRA أو QLoRA، أو الضبط الدقيق لـ Llama أو Mistral، أو تدريب نموذج على وحدات GPU استهلاكية. يغطي طرق PEFT لنماذج بـ 7B-70B معامل."
 description_zh: >-
   使用 LoRA、QLoRA 等 25 种以上 PEFT 方法对 7B 到 70B 参数的大语言模型做参数高效微调，覆盖环境搭建、自定义数据集准备、适配器训练与合并导出。适合在消费级显卡上微调 Llama、Mistral 等模型。
 examples_zh:
   - "用 QLoRA 在单张 24G 显卡上微调 Llama 3.1 8B 做客服问答"
   - "帮我把微调好的 LoRA 适配器合并导出成完整模型"
-examples_ar:
-  - "استخدم الضبط الدقيق بـ PEFT لهذه المهمة"
-  - "ساعدني في تطبيق الضبط الدقيق بـ PEFT على مشروعي الحالي"
 ---
 
 # PEFT Fine-Tuning

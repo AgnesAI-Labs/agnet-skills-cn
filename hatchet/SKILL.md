@@ -1,6 +1,5 @@
 ---
 name: hatchet
-name_ar: "Hatchet"
 description: >-
   Orchestrate background jobs and workflows with Hatchet — open-source
   distributed task queue with DAG workflows. Use when someone asks to "run
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 tags:
   - workflows
   - background-jobs
@@ -25,15 +23,11 @@ examples:
   - Use hatchet for this task
   - Help me apply hatchet to my current project
 name_zh: "Hatchet 工作流编排"
-description_ar: "نسّق مهام سير العمل الخلفية باستخدام Hatchet — قائمة مهام موزعة مفتوحة المصدر بمسارات عمل DAG. استخدمه عندما يطلب أحد «تشغيل المهام الخلفية» أو «Hatchet» أو «تنسيق سير العمل» أو «قائمة مهام موزعة» أو «تنفيذ متين» أو «استبدال Celery/Bull» أو «محرك سير عمل DAG». يغطي تعريف سير العمل ودوال الخطوات وإعادة المحاولات والتحكم في التزامن والمحفزات المدفوعة بالأحداث."
 description_zh: >-
   Hatchet 是基于 Postgres 的开源分布式任务队列与工作流引擎，支持 DAG 工作流、重试退避、超时、基于 CEL 的并发与限流控制，以及事件和定时触发。
 examples_zh:
   - "用 Hatchet 搭一条订单处理流水线，失败步骤自动重试"
   - "给 AI 推理流水线配置按租户的速率限制"
-examples_ar:
-  - "استخدم Hatchet لهذه المهمة"
-  - "ساعدني في تطبيق Hatchet على مشروعي الحالي"
 ---
 
 # Hatchet

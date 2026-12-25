@@ -1,6 +1,5 @@
 ---
 name: "artbull-structure-and-exposition"
-name_ar: "البنية والعرض في Art Bulletin"
 description: >-
   Use when organizing an Art Bulletin article so the argument unfolds clearly and the figures are integrated at the right moments within the ~16,000-word limit including endnotes. Art-historical exposition must move the reader through the objects, not around them. Shapes structure; it does not write the prose or do the analysis.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - artbull
   - structure
@@ -18,14 +16,10 @@ examples:
   - Use artbull structure and exposition for this task
   - Help me apply artbull structure and exposition to my current project
 name_zh: "《The Art Bulletin》结构与行文"
-description_ar: "يُستخدم عند تنظيم مقال Art Bulletin بحيث تتكشف الحجة بوضوح وتُدمج الأشكال في اللحظات الصحيحة ضمن حد نحو 16,000 كلمة شاملة الحواشي الختامية. يجب أن ينقل العرض التاريخي للفن القارئ عبر الأعمال، لا حولها. يشكّل البنية؛ ولا يكتب النثر أو يجري التحليل."
 description_zh: "组织《The Art Bulletin》文章的结构与展开顺序，在约 16000 词（含尾注）的篇幅内把论点、作品细读和证据按合理节奏呈现，并把每张图放在真正需要的讨论位置。"
 examples_zh:
   - "我的艺术通报稿子结构很散，帮我按论点和作品细读重新排章节和插图位置"
   - "艺术通报限 16000 词含尾注，帮我决定删减哪些内容和图版讨论"
-examples_ar:
-  - "استخدم البنية والعرض في Art Bulletin لهذه المهمة"
-  - "ساعدني في تطبيق البنية والعرض في Art Bulletin على مشروعي الحالي"
 ---
 
 # Structure & Exposition (artbull-structure-and-exposition)

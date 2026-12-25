@@ -1,6 +1,5 @@
 ---
 name: aircrack-ng
-name_ar: "aircrack-ng"
 description: >-
   Audit Wi-Fi networks with the aircrack-ng suite. Use when a user asks to test
   their own wireless network, capture WPA2 handshakes, crack captured handshakes
@@ -12,7 +11,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - aircrack-ng
   - wireless-security
@@ -23,15 +21,11 @@ examples:
   - Use aircrack ng for this task
   - Help me apply aircrack ng to my current project
 name_zh: "aircrack-ng 无线安全审计"
-description_ar: "يدقّق شبكات Wi-Fi باستخدام مجموعة aircrack-ng. يُستخدم عندما يطلب المستخدم اختبار شبكته اللاسلكية الخاصة، أو التقاط مصافحات WPA2، أو كسر المصافحات الملتقطة دون اتصال، أو نقل محوّل إلى وضع المراقبة، أو إجراء اختبار اختراق لاسلكي ضمن مهمة مصرح بها."
 description_zh: >-
   使用 aircrack-ng 套件审计 Wi-Fi 网络，包括将网卡切换到监听模式、扫描周边网络、捕获 WPA/WPA2 四次握手并在离线状态用字典破解，仅限自有或已获书面授权的网络。
 examples_zh:
   - "帮我把网卡切到监听模式，扫描我家 Wi-Fi 并抓取一个 WPA2 握手包"
   - "对已授权的测试网络抓包后用 Hashcat 做 GPU 加速离线破解"
-examples_ar:
-  - "استخدم aircrack-ng لهذه المهمة"
-  - "ساعدني في تطبيق aircrack-ng على مشروعي الحالي"
 ---
 
 # Aircrack-ng

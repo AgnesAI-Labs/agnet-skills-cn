@@ -1,23 +1,17 @@
 ---
 name: content-strategy
-name_ar: "استراتيجية المحتوى"
 name_zh: "内容策略规划"
-description_ar: "عندما يريد المستخدم تخطيط المحتوى، أو يسأل عن الموضوع أو القطعة التي يجب إعطاؤها الأولوية، أو عن ماذا يكتب، أو لماذا لا تجلب المنشورات عملاء: مجموعات المواضيع، والتقاويم التحريرية، وخرائط الطريق المرتبطة بالعملاء والبحث. لكتابة القطع، انظر copywriting. لتدقيقات SEO، انظر seo-audit. للمحتوى الاجتماعي، انظر social."
 description: "When the user wants to plan content, or asks which topic or piece to prioritize, what to write about, or why posts bring no customers: topic clusters, editorial calendars, roadmaps tied to customers and search. For writing pieces, see copywriting. For SEO audits, see seo-audit. For social content, see social."
 description_zh: "规划能带来流量、建立权威并产生线索的内容：主题集群、编辑日历、绑定客户与搜索需求的路线图，并回答该先写什么、为什么内容不带来客户等问题。做内容规划时使用。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 examples:
   - "Which topic should we write next?"
   - "Plan a quarter of content around our customers"
 examples_zh:
   - "我们下一篇该写什么主题？"
   - "围绕客户规划一个季度的内容"
-examples_ar:
-  - "أي موضوع يجب أن نكتبه بعد ذلك؟"
-  - "خطّط محتوى ربع سنة حول عملائنا"
 author: Corey Haines
 version: 2.1.8
 tags:

@@ -1,6 +1,5 @@
 ---
 name: "telnyx-voice-curl"
-name_ar: "الصوت — REST API (curl)"
 description: >-
   Programmatic call control: make/receive calls, transfer, bridge, gather DTMF, stream audio. Real-time call events via webhooks.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - voice
@@ -18,14 +16,10 @@ examples:
   - Use telnyx voice curl for this task
   - Help me apply telnyx voice curl to my current project
 name_zh: "Telnyx 语音呼叫控制（cURL）"
-description_ar: "تحكم برمجي في المكالمات: إجراء/استقبال المكالمات، والتحويل، والربط، وجمع DTMF، وبث الصوت. أحداث مكالمات فورية عبر webhooks."
 description_zh: "用 curl 调用 Telnyx Voice REST 接口实现可编程呼叫控制，包括发起和接听电话、转接、桥接、收集 DTMF、播放音频流，并通过 Webhook 接收实时呼叫事件。"
 examples_zh:
   - "用 curl 发起一通 Telnyx 外呼并设置 Webhook 回调"
   - "怎么用 curl 把通话转接或桥接到另一个号码"
-examples_ar:
-  - "استخدم الصوت — REST API (curl) لهذه المهمة"
-  - "ساعدني في تطبيق الصوت — REST API (curl) على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

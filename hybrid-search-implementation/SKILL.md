@@ -1,6 +1,5 @@
 ---
 name: hybrid-search-implementation
-name_ar: "البحث الهجين"
 description: >-
   Combine vector and keyword search for improved retrieval. Use when
   implementing RAG systems, building search engines, or when neither approach
@@ -11,7 +10,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - hybrid
   - search
@@ -20,15 +18,11 @@ examples:
   - Use hybrid search implementation for this task
   - Help me apply hybrid search implementation to my current project
 name_zh: "混合检索实现"
-description_ar: "اجمع البحث المتجهي والبحث بالكلمات المفتاحية لتحسين الاسترجاع. استخدمه عند تنفيذ أنظمة RAG، أو بناء محركات بحث، أو عندما لا يوفر أي من الأسلوبين وحده استدعاءً كافيًا."
 description_zh: >-
   结合向量相似度与关键词检索提升召回，适合构建 RAG 系统和搜索引擎；涵盖混合检索架构、RRF 等融合方法、权重调优、重排序和效果评估等实现要点。
 examples_zh:
   - "在 RAG 系统里实现向量加关键词的混合检索，并用 RRF 融合两路结果"
   - "纯向量检索总是漏掉产品型号这类精确词，怎么改成混合检索并加一层重排"
-examples_ar:
-  - "استخدم البحث الهجين لهذه المهمة"
-  - "ساعدني في تطبيق البحث الهجين على مشروعي الحالي"
 ---
 
 # Hybrid Search Implementation

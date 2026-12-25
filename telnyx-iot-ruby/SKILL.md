@@ -1,6 +1,5 @@
 ---
 name: "telnyx-iot-ruby"
-name_ar: "إنترنت الأشياء (IoT) — Ruby SDK"
 description: >-
   Manage IoT SIM cards, eSIMs, data plans, and wireless connectivity. Use when building IoT/M2M solutions. This skill provides Ruby SDK examples.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - iot
@@ -18,14 +16,10 @@ examples:
   - Use telnyx iot ruby for this task
   - Help me apply telnyx iot ruby to my current project
 name_zh: "Telnyx IoT SIM 卡管理（Ruby）"
-description_ar: "أدِر بطاقات SIM وeSIM وخطط البيانات والاتصال اللاسلكي لإنترنت الأشياء. استخدمه عند بناء حلول IoT/M2M. توفّر هذه المهارة أمثلة Ruby SDK."
 description_zh: "在 Ruby 中通过 Telnyx SDK 管理 IoT SIM 卡、eSIM、流量套餐与连接状态。"
 examples_zh:
   - "用 Ruby SDK 管理 Telnyx IoT SIM 卡"
   - "用 Ruby 查询 SIM 卡的无线连接状态"
-examples_ar:
-  - "استخدم إنترنت الأشياء (IoT) — Ruby SDK لهذه المهمة"
-  - "ساعدني في تطبيق إنترنت الأشياء (IoT) — Ruby SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

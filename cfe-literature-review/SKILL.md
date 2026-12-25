@@ -1,6 +1,5 @@
 ---
 name: "cfe-literature-review"
-name_ar: "مراجعة أدبيات CFE"
 description: >-
   Use when drafting or revising the literature-review section for a Journal-of-Finance-and-Economics (《财经研究》) manuscript. 使用时机：综述缺经典理论文献、中英文献配比失衡、写成罗列式而非对话式、"本文位置"段落空泛、或未与本刊近 3 年同主题文章对话时。Covers the three-layer structure（理论—实证—本文位置）、中英配比经验值、对话式改写对照、检索本刊近文的固定动作，以及综述向边际贡献段的衔接模板。
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cfe
   - literature
@@ -18,14 +16,10 @@ examples:
   - Use cfe literature review for this task
   - Help me apply cfe literature review to my current project
 name_zh: "《财经研究》文献综述"
-description_ar: "تُستخدم عند صياغة أو مراجعة قسم مراجعة الأدبيات لمخطوطة Journal of Finance and Economics (《财经研究》). أوقات الاستخدام: عندما تفتقر المراجعة للأدبيات النظرية الكلاسيكية، أو يختل توازن الأدبيات الصينية/الإنجليزية، أو تُكتب كسرد لا كحوار، أو تكون فقرة «موضع هذا البحث» غامضة، أو لا تتحاور مع مقالات نفس الموضوع في المجلة خلال السنوات الثلاث الأخيرة. يغطي البنية ثلاثية الطبقات (النظرية—التجريبية—موضع هذا البحث)، والقيم التجريبية لنسبة الصيني/الإنجليزي، ومقارنات إعادة الكتابة الحوارية، والإجراء الثابت للبحث عن مقالات المجلة الأخيرة، وقالب الوصل من المراجعة إلى فقرة المساهمة الحدية."
 description_zh: "起草或修改《财经研究》文献综述：采用理论—实证—本文位置的三层结构，平衡中英文文献配比，把罗列式改成对话式，补上经典理论文献，并与本刊近三年同主题文章对话，最后衔接到边际贡献段。"
 examples_zh:
   - "帮我按理论—实证—本文位置三层结构重写《财经研究》的文献综述"
   - "综述全是英文文献且没和本刊近三年文章对话，该怎么补？"
-examples_ar:
-  - "استخدم مراجعة أدبيات CFE لهذه المهمة"
-  - "ساعدني في تطبيق مراجعة أدبيات CFE على مشروعي الحالي"
 ---
 
 # 财经研究文献综述（cfe-literature-review）

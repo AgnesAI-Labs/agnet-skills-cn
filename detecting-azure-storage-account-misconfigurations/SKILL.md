@@ -1,6 +1,5 @@
 ---
 name: "detecting-azure-storage-account-misconfigurations"
-name_ar: "كشف سوء تهيئة تخزين Azure"
 description: >-
   Audit Azure Blob and ADLS storage accounts for public access exposure, weak or long-lived SAS tokens, missing encryption at rest, disabled HTTPS-only traffic, and outdated TLS versions, using the azure-mgmt-storage Python SDK to generate a risk-scored report. Use when assessing an Azure subscription's storage accounts for misconfiguration, building cloud security posture checks, or investigating a suspected data exposure via public blob access.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - azure
   - storage
@@ -19,14 +17,10 @@ examples:
   - Use detecting azure storage account misconfigurations for this task
   - Help me apply detecting azure storage account misconfigurations to my current project
 name_zh: "Azure 存储账户配置错误检测"
-description_ar: "دقّق حسابات تخزين Azure Blob وADLS بحثًا عن تعرض للوصول العام، ورموز SAS ضعيفة أو طويلة العمر، وغياب التشفير عند السكون، وتعطيل حركة HTTPS فقط، وإصدارات TLS القديمة، باستخدام Azure SDK (azure-mgmt-storage) في Python لتوليد تقرير مُقيّم بالمخاطر. استخدمها عند تقييم حسابات تخزين اشتراك Azure بحثًا عن سوء تهيئة، أو بناء فحوص وضع الأمان السحابي، أو التحقيق في تعرض مشتبه به للبيانات عبر وصول blob العام."
 description_zh: "使用 azure-mgmt-storage Python SDK 审计 Azure Blob 和 ADLS 存储账户，检查公开访问暴露、弱或长期有效的 SAS 令牌、静态加密缺失、未强制 HTTPS 流量和过期 TLS 版本，并生成带风险评分的报告。"
 examples_zh:
   - "审计我订阅下所有 Azure 存储账户的公开访问和 TLS 配置"
   - "生成一份带风险评分的 Azure Blob 存储配置检查报告"
-examples_ar:
-  - "استخدم كشف سوء تهيئة تخزين Azure لهذه المهمة"
-  - "ساعدني في تطبيق كشف سوء تهيئة تخزين Azure على مشروعي الحالي"
 ---
 
 # Detecting Azure Storage Account Misconfigurations

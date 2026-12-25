@@ -1,6 +1,5 @@
 ---
 name: tinybird
-name_ar: "Tinybird للتحليلات الفورية"
 description: >-
   Build real-time analytics APIs with Tinybird — ingest millions of events and
   query with SQL over HTTP. Use when someone asks to "build analytics API",
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - analytics
   - tinybird
@@ -24,15 +22,11 @@ examples:
   - Use tinybird for this task
   - Help me apply tinybird to my current project
 name_zh: "Tinybird 实时分析 API"
-description_ar: "بناء واجهات برمجة تطبيقات تحليلات فورية مع Tinybird — استيعاب ملايين الأحداث والاستعلام بـ SQL عبر HTTP. يُستخدم عندما يطلب أحدهم «بناء واجهة تحليلات API» أو «Tinybird» أو «تحليلات فورية» أو «تحليلات الأحداث» أو «ClickHouse كخدمة» أو «قياس الاستخدام» أو «واجهة خلفية لتحليلات المنتج». يغطي استيعاب البيانات، وأنابيب SQL، ونقاط نهاية API، ولوحات المعلومات الفورية."
 description_zh: >-
   使用 Tinybird 构建实时分析 API，通过 HTTP 摄取海量事件并用 SQL 在 Pipes 中查询，将管道发布为带鉴权的 HTTP 端点，适用于产品分析、用量计费、实时仪表盘和大规模事件聚合。
 examples_zh:
   - "用 Tinybird 为 SaaS 产品搭一个事件分析接口，按天统计活跃用户"
   - "在 Tinybird 里写一个 Pipe 把 API 调用量按客户聚合，用作计费数据源"
-examples_ar:
-  - "استخدم Tinybird للتحليلات الفورية لهذه المهمة"
-  - "ساعدني في تطبيق Tinybird للتحليلات الفورية على مشروعي الحالي"
 ---
 
 # Tinybird

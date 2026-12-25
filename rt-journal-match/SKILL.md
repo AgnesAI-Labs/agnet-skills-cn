@@ -1,6 +1,5 @@
 ---
 name: "rt-journal-match"
-name_ar: "مطابقة المجلة"
 description: >-
   Use when an author asks "which journal should I send this to?" or needs the best resubmission target after a reject. Profiles the paper, shortlists candidates from an index of 744 venues with tools/match_venues.py, and ranks them into reach / match / safe with a resubmission ladder. Reads live venue facts from each pack's source-map; defers fit judgment to the venue's own topic-selection skill.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - rt
   - journal
@@ -18,14 +16,10 @@ examples:
   - Use rt journal match for this task
   - Help me apply rt journal match to my current project
 name_zh: "期刊匹配推荐"
-description_ar: "يُستخدم عندما يسأل مؤلف «إلى أي مجلة أرسل هذا؟» أو يحتاج أفضل هدف لإعادة التقديم بعد الرفض. يصف الورقة، ويختار مرشحين من فهرس يضم 744 مكان نشر باستخدام tools/match_venues.py، ويرتبهم إلى طموح / مناسب / آمن مع سلم إعادة تقديم. يقرأ حقائق الأماكن الحية من خريطة المصدر لكل حزمة؛ ويترك حكم الملاءمة لمهارة اختيار الموضوع الخاصة بالمكان."
 description_zh: "回答「这篇稿子该投哪里」：从 744 个期刊会议索引中用 match_venues.py 筛选候选，按冲刺、匹配、保底分档排序并给出拒稿后的改投阶梯。"
 examples_zh:
   - "我这篇稿子该投哪个期刊？帮我按冲刺、匹配、保底给候选"
   - "刚被拒了，帮我从 744 个期刊里找合适的改投目标"
-examples_ar:
-  - "استخدم مطابقة المجلة لهذه المهمة"
-  - "ساعدني في تطبيق مطابقة المجلة على مشروعي الحالي"
 ---
 
 # Journal-Match (rt-journal-match)

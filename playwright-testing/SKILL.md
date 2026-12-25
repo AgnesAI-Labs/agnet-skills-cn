@@ -1,6 +1,5 @@
 ---
 name: playwright-testing
-name_ar: "اختبار Playwright"
 description: >-
   Write and maintain end-to-end tests with Playwright. Use when someone asks to
   "add e2e tests", "test my web app", "set up Playwright", "write browser
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - playwright
   - testing
@@ -24,15 +22,11 @@ examples:
   - Use playwright testing for this task
   - Help me apply playwright testing to my current project
 name_zh: "Playwright 端到端测试"
-description_ar: "اكتب اختبارات شاملة وصنها باستخدام Playwright. استخدمه عندما يطلب المستخدم «إضافة اختبارات e2e» أو «اختبار تطبيق الويب الخاص بي» أو «إعداد Playwright» أو «كتابة اختبارات المتصفح» أو «اختبار تدفق تسجيل الدخول» أو «اختبار الانحدار البصري» أو «الاختبار عبر المتصفحات» أو «أتمتة اختبار واجهة المستخدم». يغطي إعداد الاختبار وكائنات الصفحة والمصادقة ومحاكاة API والمقارنات البصرية وتكامل CI."
 description_zh: >-
   系统讲解并协助编写 Playwright 端到端测试，涵盖项目初始化、自动等待定位器、页面对象模式、登录认证、API mock、视觉回归、无障碍检查与 CI 集成。
 examples_zh:
   - "给我们的登录页加上 Playwright 端到端测试，覆盖成功、密码错误和表单校验"
   - "帮我 mock 接口返回错误和空列表，测试页面的异常状态"
-examples_ar:
-  - "استخدم اختبار Playwright لهذه المهمة"
-  - "ساعدني في تطبيق اختبار Playwright على مشروعي الحالي"
 ---
 
 # Playwright Testing

@@ -1,6 +1,5 @@
 ---
 name: nunit-skill
-name_ar: "اختبارات NUnit"
 description: >-
   Generates NUnit 3 tests in C#. Covers Assert.That constraint model,
   parameterized tests, setup/teardown, and Moq mocking. Use when user mentions
@@ -12,7 +11,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - nunit
   - skill
@@ -20,15 +18,11 @@ examples:
   - Use nunit skill for this task
   - Help me apply nunit skill to my current project
 name_zh: "NUnit 3 单元测试"
-description_ar: "يولّد اختبارات NUnit 3 بـ C#. يغطي نموذج القيود Assert.That، والاختبارات ذات المعاملات، والإعداد/التفكيك، وتزييف Moq. استخدمه عندما يذكر المستخدم «NUnit» أو «[TestFixture]» أو «[Test]» أو «Assert.That» أو «C# unit test». المحفزات: «NUnit»، «[Test]»، «Assert.That»، «C# test»، «NUnit3»."
 description_zh: >-
   生成 C# 的 NUnit 3 单元测试，涵盖 Assert.That 约束模型、参数化测试、setup/teardown 生命周期以及 Moq 模拟。
 examples_zh:
   - "给这个 C# 服务类写一套 NUnit 3 单元测试，用 Assert.That 约束断言。"
   - "用 Moq 模拟依赖仓库，为订单处理逻辑写参数化测试。"
-examples_ar:
-  - "استخدم اختبارات NUnit لهذه المهمة"
-  - "ساعدني في تطبيق اختبارات NUnit على مشروعي الحالي"
 ---
 
 # NUnit 3 Testing Skill

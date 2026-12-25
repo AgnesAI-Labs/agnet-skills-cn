@@ -1,6 +1,5 @@
 ---
 name: "jbv-methods"
-name_ar: "المنهجية — JBV"
 description: >-
   Use when designing or defending the research design for a Journal of Business Venturing (JBV) manuscript — matching a methodologically pluralistic but theory-first approach (venture panels, experiments, qualitative process work, mixed methods) to an entrepreneurial question, and handling selection, survival, and novel-dataset issues. Designs the study; it does not estimate it (jbv-data-analysis) or frame the contribution (jbv-contribution-framing).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jbv
   - methods
@@ -17,14 +15,10 @@ examples:
   - Use jbv methods for this task
   - Help me apply jbv methods to my current project
 name_zh: "《Journal of Business Venturing》研究设计"
-description_ar: "استخدمها عند تصميم أو الدفاع عن تصميم البحث لمخطوطة في Journal of Business Venturing (JBV) — مطابقة نهج تعددية منهجية لكن النظرية أولًا (لوحات المشاريع، والتجارب، والعمل النوعي الإجرائي، والطرق المختلطة) لسؤال ريادي، والتعامل مع قضايا الاختيار والبقاء ومجموعات البيانات الجديدة. تصمم الدراسة؛ ولا تقدّرها (jbv-data-analysis) ولا تؤطّر المساهمة (jbv-contribution-framing)."
 description_zh: "设计或辩护 Journal of Business Venturing 稿件的创业研究方案：在创业面板、实验、定性过程研究和混合方法之间匹配理论优先的多元方法，并提前处理选择、生存和新型数据集问题。"
 examples_zh:
   - "我想研究创业团队如何调整商业模式，按 JBV 的偏好看该用定性过程研究还是实验设计？"
   - "审稿人说我用横截面问卷证明不了创业过程，帮我和 Journal of Business Venturing 的研究设计要求对齐"
-examples_ar:
-  - "استخدم المنهجية — JBV لهذه المهمة"
-  - "ساعدني في تطبيق المنهجية — JBV على مشروعي الحالي"
 ---
 
 # Methods & Research Design (jbv-methods)

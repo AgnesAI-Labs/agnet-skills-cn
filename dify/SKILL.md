@@ -1,6 +1,5 @@
 ---
 name: dify
-name_ar: "Dify"
 description: >-
   Dify is an open-source platform for building LLM apps such as chatbots,
   agents, workflows and RAG knowledge bases, and it exposes every published app
@@ -15,7 +14,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - dify
   - llm-apps
@@ -26,15 +24,11 @@ examples:
   - Use dify for this task
   - Help me apply dify to my current project
 name_zh: "Dify 应用平台"
-description_ar: "Dify منصة مفتوحة المصدر لبناء تطبيقات LLM مثل روبوتات المحادثة والوكلاء وسير العمل وقواعد معرفة RAG، وتكشف كل تطبيق منشور كـ REST API. استخدمها عندما يطلب المستخدم استضافة Dify ذاتيًا بـ Docker Compose، أو تهيئة متغيرات بيئة Dify، أو استدعاء API تطبيق أو سير عمل Dify، أو رفع مستندات إلى قاعدة معرفة Dify، أو تصدير/استيراد ملف Dify DSL، أو تشغيل تطبيق Dify من الطرفية بـ difyctl، أو ترقية نسخة Dify ونسخها احتياطيًا."
 description_zh: >-
   Dify 是开源 LLM 应用平台，可构建聊天机器人、智能体、工作流和 RAG 知识库，并把每个已发布应用暴露为 REST API；技能涵盖 Docker Compose 自托管、环境变量配置、知识库管理、DSL 导入导出和升级备份。
 examples_zh:
   - "帮我用 Docker Compose 自托管一套 Dify，并配置好模型密钥。"
   - "用 difyctl 把这份 DSL 文件导入到另一个实例并运行这个工作流。"
-examples_ar:
-  - "استخدم Dify لهذه المهمة"
-  - "ساعدني في تطبيق Dify على مشروعي الحالي"
 ---
 
 # Dify — Self-hosted LLM app platform with a REST API

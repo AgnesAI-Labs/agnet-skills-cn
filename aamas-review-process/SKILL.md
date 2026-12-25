@@ -1,6 +1,5 @@
 ---
 name: "aamas-review-process"
-name_ar: "عملية مراجعة AAMAS"
 description: >-
   Use when explaining or planning around AAMAS peer review, covering OpenReview review release, the double-blind rebuttal on preliminary reviews, area-chair discussion, the mixed game-theory, MARL, and systems reviewer pool, the public posting of reviews and decisions, and how acceptance criteria weigh the interaction contribution.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - aamas
   - review
@@ -18,14 +16,10 @@ examples:
   - Use aamas review process for this task
   - Help me apply aamas review process to my current project
 name_zh: "AAMAS 审稿流程"
-description_ar: "يُستخدم عند شرح أو التخطيط حول مراجعة الأقران في AAMAS، بما يغطي إصدار مراجعات OpenReview، والرد مزدوج الإخفاء على المراجعات الأولية، ونقاش رئيس المجال، ومجموعة المحكمين المختلطة من نظرية الألعاب وMARL والأنظمة، والنشر العام للمراجعات والقرارات، وكيفية وزن معايير القبول لمساهمة التفاعل."
 description_zh: "说明 AAMAS 的评审机制：OpenReview 放审、针对初评的双盲审稿回复、区域主席讨论、博弈论/MARL/系统混合审稿人池、评审与决定的公开，以及录用标准如何权衡交互贡献。"
 examples_zh:
   - "AAMAS 的双盲 rebuttal 阶段能改论文吗？我想先了解评审流程"
   - "AAMAS 评审和决定之后会公开吗，投稿前要注意什么？"
-examples_ar:
-  - "استخدم عملية مراجعة AAMAS لهذه المهمة"
-  - "ساعدني في تطبيق عملية مراجعة AAMAS على مشروعي الحالي"
 ---
 
 # AAMAS Review Process

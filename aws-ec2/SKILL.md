@@ -1,6 +1,5 @@
 ---
 name: aws-ec2
-name_ar: "Amazon EC2"
 description: >-
   Amazon EC2 provides resizable virtual servers on AWS. Use this skill to launch
   and manage EC2 instances with the AWS CLI: pick a current AMI, set up security
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - aws
   - ec2
@@ -24,15 +22,11 @@ examples:
   - Use aws ec2 for this task
   - Help me apply aws ec2 to my current project
 name_zh: "Amazon EC2 实例管理"
-description_ar: "توفر Amazon EC2 خوادم افتراضية قابلة لتغيير الحجم على AWS. استخدم هذه المهارة لتشغيل وإدارة مثيلات EC2 بـ AWS CLI: اختيار AMI حالي، وإعداد مجموعات الأمان، وفرض IMDSv2، وإرفاق أحجام EBS، وبناء قوالب التشغيل ومجموعات Auto Scaling، وتشغيل مثيلات Spot. يُستخدم عندما يقول شخص «شغّل مثيل EC2» أو «غيّر حجم مثيلي» أو «أنشئ AMI» أو «أعد مجموعة auto scaling» أو «استخدم مثيلات spot»."
 description_zh: >-
   用 AWS CLI 启动和管理 EC2 虚拟服务器，涵盖选择 AMI、配置安全组、启用 IMDSv2、挂载 EBS、创建启动模板与 Auto Scaling 组以及使用 Spot 实例。
 examples_zh:
   - "帮我启动一台只能通过 SSM 访问的小型 Web 服务器"
   - "写个启动模板让应用在 CPU 高时自动在 2 到 10 台之间扩容"
-examples_ar:
-  - "استخدم Amazon EC2 لهذه المهمة"
-  - "ساعدني في تطبيق Amazon EC2 على مشروعي الحالي"
 ---
 
 # AWS EC2

@@ -1,6 +1,5 @@
 ---
 name: "jais-review-process"
-name_ar: "JAIS: عملية المراجعة"
 description: >-
   Use when calibrating expectations for the Journal of the Association for Information Systems (JAIS) editorial process — the developmental, Senior-Editor-led, double-blind review; how the seven-category routing works; what a JAIS decision letter means; and when to engage the journal's developmental culture. Sets expectations and reads decisions; it does not draft the response (jais-rebuttal) or run the submission preflight (jais-submission).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jais
   - review
@@ -18,14 +16,10 @@ examples:
   - Use jais review process for this task
   - Help me apply jais review process to my current project
 name_zh: "《Journal of the Association for Information Systems》审稿流程"
-description_ar: "يُستخدم عند معايرة التوقعات لعملية تحرير Journal of the Association for Information Systems (JAIS): المراجعة التطويرية بقيادة المحرر الأول ومزدوجة السرية؛ وكيف يعمل التوجيه إلى سبع فئات؛ وماذا يعني خطاب قرار JAIS؛ ومتى تتفاعل مع الثقافة التطويرية للمجلة. يضبط التوقعات ويقرأ القرارات، ولا يصوغ الرد (jais-rebuttal) أو يجري فحص التقديم (jais-submission)."
 description_zh: "帮助作者了解《Journal of the Association for Information Systems》（JAIS）的编辑流程：高级编辑主导的发展性双盲评审、七类栏目分流机制、决定信的含义，以及何时借力期刊的发展性评审文化；不负责起草回复或做投稿检查。"
 examples_zh:
   - "投 JAIS 之前，帮我解释它的高级编辑主导评审和七类栏目是怎么分流的"
   - "刚收到 JAIS 的决定信，帮我看懂这是大修邀请还是拒稿"
-examples_ar:
-  - "استخدم JAIS: عملية المراجعة لهذه المهمة"
-  - "ساعدني في تطبيق JAIS: عملية المراجعة على مشروعي الحالي"
 ---
 
 # Review Process (jais-review-process)

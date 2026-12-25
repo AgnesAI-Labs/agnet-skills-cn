@@ -1,6 +1,5 @@
 ---
 name: "icsme-supplementary"
-name_ar: "مواد ICSME التكميلية"
 description: >-
   Use when deciding what belongs in an IEEE ICSME paper body versus its anonymized artifact and appendices, covering the IEEEtran two-column 10-page budget where figures and appendices count, the rule that decision-critical evidence stays inside the reviewed pages, double-anonymous supplementary material, and how to split a mining/evolution paper between body and package.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - icsme
   - supplementary
@@ -17,14 +15,10 @@ examples:
   - Use icsme supplementary for this task
   - Help me apply icsme supplementary to my current project
 name_zh: "ICSME 补充材料"
-description_ar: "استخدمه عند تحديد ما ينتمي إلى متن ورقة IEEE ICSME مقابل مادتها المجهولة وملاحقها، ويغطي ميزانية IEEEtran ذات العمودين و10 صفحات حيث تُحسب الأشكال والملاحق، وقاعدة أن الأدلة الحاسمة للقرار تبقى داخل الصفحات المراجَعة، والمواد التكميلية المزدوجة المجهولة، وكيفية تقسيم ورقة تعدين/تطور بين المتن والحزمة."
 description_zh: "规划 ICSME 论文哪些内容留在正文、哪些放进匿名产物和附录，说明 IEEEtran 双栏十页内图表与附录都计页、决定结论的关键证据必须留在评审页内，以及如何拆分挖掘或演化论文的正文与复现包。"
 examples_zh:
   - "帮我把 ICSME 这篇演化挖掘论文的正文和复现包内容拆分一下"
   - "哪些实验结果必须留在 ICSME 正文里，哪些可以放到附录？"
-examples_ar:
-  - "استخدم مواد ICSME التكميلية لهذه المهمة"
-  - "ساعدني في تطبيق مواد ICSME التكميلية على مشروعي الحالي"
 ---
 
 # ICSME Supplementary

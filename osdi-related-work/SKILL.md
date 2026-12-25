@@ -1,6 +1,5 @@
 ---
 name: "osdi-related-work"
-name_ar: "الأعمال ذات الصلة في OSDI"
 description: >-
   Use when positioning an OSDI submission against prior systems literature — covering the OSDI/SOSP/NSDI/FAST/EuroSys/ATC lanes, verifying venues through USENIX's free open-access proceedings and dblp, and citing your own precursors without breaking the renamed-system anonymity rule.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - osdi
   - related
@@ -18,14 +16,10 @@ examples:
   - Use osdi related work for this task
   - Help me apply osdi related work to my current project
 name_zh: "OSDI 相关工作"
-description_ar: "استخدمه عند وضع إرسال OSDI مقابل أدبيات الأنظمة السابقة — تغطية مسارات OSDI/SOSP/NSDI/FAST/EuroSys/ATC، والتحقق من الجهات عبر وقائع USENIX المفتوحة مجانًا وdblp، والاستشهاد بأعمالك السابقة دون خرق قاعدة إخفاء هوية النظام المعاد تسميته."
 description_zh: "为 OSDI 稿件做相关工作定位：区分 OSDI/SOSP/NSDI/FAST/EuroSys/ATC 等系统会议的文献脉络，用 USENIX 开放论文和 dblp 核实出处，并在遵守改名系统匿名规则下引用自己的前期工作。"
 examples_zh:
   - "帮我把 OSDI 的相关工作改写成与每个相近系统对照的差异清单"
   - "检查我 OSDI 论文里的会议出处是否准确，以及自引会不会破坏匿名"
-examples_ar:
-  - "استخدم الأعمال ذات الصلة في OSDI لهذه المهمة"
-  - "ساعدني في تطبيق الأعمال ذات الصلة في OSDI على مشروعي الحالي"
 ---
 
 # OSDI Related Work

@@ -1,6 +1,5 @@
 ---
 name: "jms-data-analysis"
-name_ar: "تحليل البيانات — JMS"
 description: >-
   Use when the execution and credibility of the analysis is the bottleneck for a Journal of Management Studies (JMS) manuscript — regression/SEM and robustness for quantitative work, OR coding, abduction, and trustworthiness for qualitative work. Runs and defends the analysis; it does not design the study (jms-methods) or build exhibits (jms-tables-figures).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jms
   - data
@@ -18,14 +16,10 @@ examples:
   - Use jms data analysis for this task
   - Help me apply jms data analysis to my current project
 name_zh: "《Journal of Management Studies》数据分析"
-description_ar: "استخدمها عندما يكون تنفيذ التحليل ومصداقيته هو العقبة لمخطوطة Journal of Management Studies (JMS) — الانحدار/SEM والمتانة للعمل الكمي، أو الترميز والاستدلال والموثوقية للعمل النوعي. تشغّل وتدافع عن التحليل؛ ولا تصمم الدراسة (jms-methods) ولا تبني العروض (jms-tables-figures)."
 description_zh: "提升《Journal of Management Studies》（JMS）稿件分析的可信度：定量工作做回归、SEM 与稳健性检验，定性工作做编码、溯因推理与可信度评估（trustworthiness），让从数据到构念的路径经得起审稿。"
 examples_zh:
   - "我的 JMS 定性论文审稿人说看不出编码过程怎么到结论的，帮我补可信度说明"
   - "定量部分的稳健性只有一种设定，按 JMS 的标准该补哪些检验？"
-examples_ar:
-  - "استخدم تحليل البيانات — JMS لهذه المهمة"
-  - "ساعدني في تطبيق تحليل البيانات — JMS على مشروعي الحالي"
 ---
 
 # Data Analysis (jms-data-analysis)

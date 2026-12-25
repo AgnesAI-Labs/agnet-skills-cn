@@ -1,6 +1,5 @@
 ---
 name: "imc-review-process"
-name_ar: "عملية مراجعة IMC"
 description: >-
   Use when reasoning about how an ACM IMC submission is evaluated, covering double-blind multi-round review, the Accept / One-Shot-Revision / Reject decision categories, the reviewer-champion rule and bounded action points, early rejection of consensus-reject papers, shepherding for artifact availability, and how IMC's two-deadline model differs from SIGCOMM/NSDI cycles.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - imc
   - review
@@ -18,14 +16,10 @@ examples:
   - Use imc review process for this task
   - Help me apply imc review process to my current project
 name_zh: "IMC 审稿流程"
-description_ar: "استخدمه عند التفكير في كيفية تقييم تقديم ACM IMC، ويغطي المراجعة مزدوجة التعمية متعددة الجولات، وفئات القرار Accept / One-Shot-Revision / Reject، وقاعدة المراجع المتبني ونقاط العمل المحدودة، والرفض المبكر للأوراق ذات الإجماع على الرفض، ورعاية توفر المواد، وكيف يختلف نموذج الموعدين في IMC عن دورات SIGCOMM/NSDI."
 description_zh: "解释 ACM IMC 的评审机制：双盲多轮审稿、Accept / One-Shot-Revision / Reject 三类决定、限定 action points、共识拒稿提前通知、录用后可用性 shepherd，以及双截稿周期与 SIGCOMM/NSDI 的差别。"
 examples_zh:
   - "IMC 的 One-Shot-Revision 到底什么意思，和普通的 major revision 有什么区别？"
   - "投稿前想了解 IMC 的提前拒稿和双截稿流程，帮我梳理审稿时间线"
-examples_ar:
-  - "استخدم عملية مراجعة IMC لهذه المهمة"
-  - "ساعدني في تطبيق عملية مراجعة IMC على مشروعي الحالي"
 ---
 
 # IMC Review Process

@@ -1,6 +1,5 @@
 ---
 name: "telnyx-video-python"
-name_ar: "الفيديو — Python SDK"
 description: >-
   Create and manage video rooms for real-time video communication and conferencing. This skill provides Python SDK examples.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - video
@@ -18,14 +16,10 @@ examples:
   - Use telnyx video python for this task
   - Help me apply telnyx video python to my current project
 name_zh: "Telnyx 视频会议室（Python）"
-description_ar: "أنشئ وأدِر غرف الفيديو للتواصل المرئي الفوري والمؤتمرات. توفّر هذه المهارة أمثلة Python SDK."
 description_zh: "用 Python SDK 创建和管理 Telnyx 视频房间，完成房间资源的新增、列表查询、状态查看与删除，用于实时视频通信应用。"
 examples_zh:
   - "用 Python SDK 创建一个 Telnyx 视频房间"
   - "帮我看下用 Python 管理视频房间列表和删除的写法"
-examples_ar:
-  - "استخدم الفيديو — Python SDK لهذه المهمة"
-  - "ساعدني في تطبيق الفيديو — Python SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

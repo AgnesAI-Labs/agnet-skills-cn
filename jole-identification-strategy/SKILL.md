@@ -1,6 +1,5 @@
 ---
 name: "jole-identification-strategy"
-name_ar: "استراتيجية التحديد — JOLE"
 description: >-
   Use when the causal identification strategy is the bottleneck for a Journal of Labor Economics (JOLE) manuscript — DID/event study, IV including shift-share, RDD, RCT, and AKM firm–worker designs common in labor economics. Stress-tests the design to JOLE's bar before tables are drafted.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jole
   - identification
@@ -18,14 +16,10 @@ examples:
   - Use jole identification strategy for this task
   - Help me apply jole identification strategy to my current project
 name_zh: "《Journal of Labor Economics》识别策略"
-description_ar: "استخدمها عندما تكون استراتيجية التحديد السببي هي العقبة لمخطوطة Journal of Labor Economics (JOLE) — DID/دراسة حدث، وIV بما فيه shift-share، وRDD، وRCT، وتصاميم AKM للشركة-العامل الشائعة في اقتصاديات العمل. تختبر التصميم مقابل معيار JOLE قبل صياغة الجداول."
 description_zh: "当因果识别成为《Journal of Labor Economics》（JOLE）稿件瓶颈时，压测 DID/事件研究、含 shift-share 的工具变量、断点回归、RCT 和 AKM 企业—工人设计，按该刊对可信因果主张的要求提前排除替代解释。"
 examples_zh:
   - "我的交错 DID 只用了双向固定效应，帮我按 JOLE 要求换成现代估计量并补事件研究检验"
   - "帮我把这个 shift-share 工具变量的排他性和份额外生性论证补到能过劳动经济学审稿人的程度"
-examples_ar:
-  - "استخدم استراتيجية التحديد — JOLE لهذه المهمة"
-  - "ساعدني في تطبيق استراتيجية التحديد — JOLE على مشروعي الحالي"
 ---
 
 # Identification Strategy (jole-identification-strategy)

@@ -1,6 +1,5 @@
 ---
 name: deepgram
-name_ar: "Deepgram للصوت"
 description: >-
   Transcribes and analyzes speech with the Deepgram API: pre-recorded audio,
   real-time streaming, text-to-speech and voice agents. Use when a user asks to
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - speech-to-text
   - transcription
@@ -24,15 +22,11 @@ examples:
   - Use deepgram for this task
   - Help me apply deepgram to my current project
 name_zh: "Deepgram 语音识别"
-description_ar: "ينسخ الكلام ويحلله باستخدام Deepgram API: الصوت المسجّل مسبقًا، والبثّ الفوري، والتحويل من نص إلى كلام، ووكلاء الصوت. استخدمها عندما يطلب المستخدم تحويل الكلام إلى نص، أو تنفيذ نسخ فوري، أو إضافة تسميات المتحدثين أو الملخصات إلى تسجيل، أو كشف اللغات، أو بناء وكيل صوتي مع كشف الأدوار، أو دمج Deepgram SDKs (JavaScript أو Python)."
 description_zh: >-
   通过 Deepgram API 完成预录音频转写、实时流式识别、语音合成和语音智能体开发，支持说话人分离、摘要、语种检测和对话轮次检测，可集成 JavaScript 或 Python SDK。
 examples_zh:
   - "帮我把这段客服通话转成文字并加上说话人标签。"
   - "用 Deepgram 做一个实时麦克风字幕，要求用 Nova-3 模型。"
-examples_ar:
-  - "استخدم Deepgram للصوت لهذه المهمة"
-  - "ساعدني في تطبيق Deepgram للصوت على مشروعي الحالي"
 ---
 
 # Deepgram — Speech-to-Text and Voice API

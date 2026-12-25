@@ -1,6 +1,5 @@
 ---
 name: memory-engineering
-name_ar: "هندسة الذاكرة"
 description: >-
   Use before adding memory to an agent or when a memory store keeps growing
   (long context vs RAG vs graph vs agentic memory, what to expire). Prices the
@@ -12,7 +11,6 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - memory
   - engineering
@@ -20,15 +18,11 @@ examples:
   - Use memory engineering for this task
   - Help me apply memory engineering to my current project
 name_zh: "智能体记忆工程"
-description_ar: "استخدمه قبل إضافة ذاكرة إلى وكيل أو عندما يستمر مخزن الذاكرة في النمو (سياق طويل مقابل RAG مقابل رسم بياني مقابل ذاكرة وكيلية، وما يجب أن تنتهي صلاحيته). يسعّر التصميم عبر memory_cost_profiler.py ويرفض تصميمًا بلا سياسة نسيان عبر forgetting_policy_linter.py."
 description_zh: >-
   在设计智能体记忆系统前评估长期上下文、RAG、图谱和智能体记忆等方案，量化存储成本并要求定义遗忘策略。
 examples_zh:
   - "我的智能体记忆库越来越臃肿，帮我设计一套遗忘和过期策略"
   - "对比长上下文、RAG 和图记忆三种方案的成本，选一个合适的"
-examples_ar:
-  - "استخدم هندسة الذاكرة لهذه المهمة"
-  - "ساعدني في تطبيق هندسة الذاكرة على مشروعي الحالي"
 ---
 
 # Memory Engineering — engineer the forgetting, not just the remembering

@@ -1,23 +1,17 @@
 ---
 name: mvvm-toolkit-messenger
-name_ar: "MVVM Toolkit Messenger"
 name_zh: "MVVM Toolkit 消息"
-description_ar: "نشر/اشتراك CommunityToolkit.Mvvm Messenger لتواصل مفصول بين ViewModels (أو أي كائنات). يغطي WeakReferenceMessenger مقابل StrongReferenceMessenger، وIRecipient<TMessage>، وRequestMessage<T> / AsyncRequestMessage<T> / CollectionRequestMessage<T>، وValueChangedMessage<T>، والقنوات (الرموز)، ودورة حياة تنشيط ObservableRecipient. استخدمه عبر WPF وWinUI 3 و.NET MAUI وUno وAvalonia."
 description: "CommunityToolkit.Mvvm Messenger pub/sub for decoupled communication between ViewModels (or any objects). Covers WeakReferenceMessenger vs StrongReferenceMessenger, IRecipient<TMessage>, RequestMessage<T> / AsyncRequestMessage<T> / CollectionRequestMessage<T>, ValueChangedMessage<T>, channels (tokens), and the ObservableRecipient activation lifecycle. Use across WPF, WinUI 3, .NET MAUI, Uno, and Avalonia."
 description_zh: "CommunityToolkit.Mvvm 的 Messenger 发布订阅：Weak/StrongReferenceMessenger、IRecipient、请求消息、通道与 ObservableRecipient 生命周期，实现 ViewModel 间解耦通信。需要跨 ViewModel 消息时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Send messages between ViewModels"
   - "Replace this event with IMessenger"
 examples_zh:
   - "在 ViewModel 之间发消息"
   - "把这个事件改成 IMessenger"
-examples_ar:
-  - "أرسل رسائل بين ViewModels"
-  - "استبدل هذا الحدث بـ IMessenger"
 author: GitHub
 version: 1.0.0
 tags:

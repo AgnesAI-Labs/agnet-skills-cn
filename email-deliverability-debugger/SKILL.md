@@ -1,6 +1,5 @@
 ---
 name: email-deliverability-debugger
-name_ar: "منقّح تسليم البريد"
 description: >-
   Diagnoses email deliverability problems for transactional and marketing
   emails. Checks SPF/DKIM/DMARC alignment, sending IP reputation, email content
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - email
   - deliverability
@@ -25,15 +23,11 @@ examples:
   - Use email deliverability debugger for this task
   - Help me apply email deliverability debugger to my current project
 name_zh: "邮件送达率排查"
-description_ar: "يشخّص مشكلات قابلية تسليم البريد للمراسلات المعاملاتية والتسويقية. يفحص توافق SPF/DKIM/DMARC، وسمعة IP المرسل، ومحفزات الرسائل المزعجة في المحتوى، وأنماط الارتداد. استخدمها عندما تصل الرسائل إلى البريد المزعج، أو تختفي، أو ترتد بشكل غير متوقع. كلمات التفعيل: email spam، deliverability، emails not arriving، bounce rate، spam folder، email reputation، SPF fail، DKIM fail، DMARC، transactional email، SendGrid، Postmark، SES."
 description_zh: >-
   诊断事务邮件和营销邮件的送达问题，检查 SPF、DKIM、DMARC 对齐、发信 IP 信誉、内容垃圾邮件特征和退信模式，并给出按影响排序的修复建议。
 examples_zh:
   - "我们的注册验证邮件总进垃圾箱，帮我查一下 SPF 和 DMARC 配置"
   - "最近退信率突然升高，帮我诊断发送 IP 信誉和邮件头"
-examples_ar:
-  - "استخدم منقّح تسليم البريد لهذه المهمة"
-  - "ساعدني في تطبيق منقّح تسليم البريد على مشروعي الحالي"
 ---
 
 # Email Deliverability Debugger

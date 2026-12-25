@@ -1,6 +1,5 @@
 ---
 name: "nbr-survey-sem"
-name_ar: "المسح وSEM في 南开管理评论"
 description: >-
   Use for survey-based structural equation modeling in 《南开管理评论》 (Nankai Business Review) — CFA/SEM fit indices, mediation and moderation, moderated mediation with bootstrap indirect effects and the index of moderated mediation, and multilevel models (HLM) for nested data. Use when testing construct-relationship hypotheses (mediation / moderation / moderated mediation) on questionnaire data.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - nbr
   - survey
@@ -18,14 +16,10 @@ examples:
   - Use nbr survey sem for this task
   - Help me apply nbr survey sem to my current project
 name_zh: "《南开管理评论》问卷与结构方程模型"
-description_ar: "استخدمه لنمذجة المعادلات البنيوية القائمة على المسح في 《南开管理评论》(Nankai Business Review) — مؤشرات ملاءمة CFA/SEM، والوساطة والتعديل، والوساطة المعدّلة بآثار غير مباشرة bootstrap ومؤشر الوساطة المعدّلة، والنماذج متعددة المستويات (HLM) للبيانات المتداخلة. استخدمه عند اختبار فرضيات علاقات البنى (الوساطة / التعديل / الوساطة المعدّلة) على بيانات الاستبيانات."
 description_zh: "分析《南开管理评论》稿件的问卷数据：CFA 拟合指数门槛、Bootstrap 中介检验、调节与简单斜率、被调节的中介指数，以及嵌套数据的 ICC 判断和多层 HLM 建模。"
 examples_zh:
   - "问卷数据要跑被调节的中介，按《南开管理评论》要求怎么报 Bootstrap 和指数？"
   - "跨层数据没做多层模型，帮我检查 ICC 并按该刊规范改 HLM"
-examples_ar:
-  - "استخدم المسح وSEM في 南开管理评论 لهذه المهمة"
-  - "ساعدني في تطبيق المسح وSEM في 南开管理评论 على مشروعي الحالي"
 ---
 
 # 问卷-SEM 分析（nbr-survey-sem）

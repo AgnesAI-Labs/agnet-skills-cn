@@ -1,6 +1,5 @@
 ---
 name: "psci-data-analysis"
-name_ar: "تحليل بيانات Psychological Science"
 description: >-
   Use when analyzing and reporting results for a Psychological Science manuscript. The journal requires effect sizes with confidence intervals, full disclosure of exclusions/conditions/measures, and a clear confirmatory/exploratory split, with analysis scripts and data shared. Guides analysis norms; it does not fabricate results.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - psci
   - data
@@ -18,14 +16,10 @@ examples:
   - Use psci data analysis for this task
   - Help me apply psci data analysis to my current project
 name_zh: "《Psychological Science》数据分析"
-description_ar: "يُستخدم عند تحليل النتائج والإبلاغ عنها لمخطوطة Psychological Science. تشترط المجلة أحجام التأثير مع فترات الثقة، والإفصاح الكامل عن الاستبعادات/الشروط/المقاييس، وفصلاً واضحاً بين التحليلي التوكيدي والاستكشافي، مع مشاركة نصوص التحليل والبيانات. يوجّه معايير التحليل؛ ولا يختلق نتائج."
 description_zh: "按《Psychological Science》的可信度规范执行和报告分析：主要结果须给出效应量与置信区间，完整披露剔除、条件和测量处理，清晰区分验证性与探索性分析，并共享分析脚本与数据。技能指导分析报告的写法与自查，不编造结果。"
 examples_zh:
   - "帮我把这篇 Psychological Science 论文的结果部分按效应量加置信区间规范重写"
   - "审稿人要我补齐剔除标准和验证性与探索性分析的区分，帮我把数据披露补全"
-examples_ar:
-  - "استخدم تحليل بيانات Psychological Science لهذه المهمة"
-  - "ساعدني في تطبيق تحليل بيانات Psychological Science على مشروعي الحالي"
 ---
 
 # Data Analysis (psci-data-analysis)

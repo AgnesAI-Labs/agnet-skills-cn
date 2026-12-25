@@ -1,23 +1,17 @@
 ---
 name: ai-first-engineering
-name_ar: "هندسة الذكاء الاصطناعي أولًا"
 name_zh: "AI 优先工程"
-description_ar: "نموذج تشغيل هندسي للفرق التي يولّد فيها وكلاء الذكاء الاصطناعي كميات كبيرة من مخرجات التنفيذ."
 description: AI エージェントが大量の実装出力を生成するチームのためのエンジニアリング運用モデル。
 description_zh: "面向由 AI 代理产出大量实现代码的团队，提供工程运营模型：流程、评审与架构设计的调整方法。搭建 AI 辅助研发流程时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Set up an AI-first engineering process for our team"
   - "Adjust our review process for AI-generated code"
 examples_zh:
   - "给我们团队搭一套 AI 优先的工程流程"
   - "调整一下针对 AI 生成代码的评审流程"
-examples_ar:
-  - "أعدّ عملية هندسية قائمة على الذكاء الاصطناعي أولًا لفريقنا"
-  - "اضبط عملية مراجعتنا لشيفرة يولّدها الذكاء الاصطناعي"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

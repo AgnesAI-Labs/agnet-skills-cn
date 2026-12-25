@@ -1,6 +1,5 @@
 ---
 name: "jmsc-algorithm"
-name_ar: "الخوارزمية — 管理科学学报"
 description: >-
   Use when designing and analyzing a solution algorithm for a 《管理科学学报》 (Journal of Management Sciences in China) manuscript — giving exact / heuristic / decomposition methods with complexity analysis and, for iterative methods, convergence proofs. "It runs fast" is not analysis. Use after the model and properties are established.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jmsc
   - algorithm
@@ -17,14 +15,10 @@ examples:
   - Use jmsc algorithm for this task
   - Help me apply jmsc algorithm to my current project
 name_zh: "《管理科学学报》算法设计"
-description_ar: "استخدمها عند تصميم وتحليل خوارزمية حل لمخطوطة 《管理科学学报》 (Journal of Management Sciences in China) — بتقديم طرق دقيقة/استدلالية/تفكيكية مع تحليل التعقيد، وللطرق التكرارية براهين التقارب. «تعمل بسرعة» ليست تحليلًا. استخدمها بعد تثبيت النموذج وخصائصه."
 description_zh: "为《管理科学学报》稿件设计与分析求解算法：精确算法、启发式或分解方法都要给出复杂度分析，迭代算法要证明收敛性；光说“跑得快”不算分析，适合模型与性质确定之后使用。"
 examples_zh:
   - "模型和命题都写好了，帮我给这个求解算法补复杂度分析和收敛性证明"
   - "我的启发式算法审稿人质疑解的质量没有保证，帮我补近似比或最坏情形界"
-examples_ar:
-  - "استخدم الخوارزمية — 管理科学学报 لهذه المهمة"
-  - "ساعدني في تطبيق الخوارزمية — 管理科学学报 على مشروعي الحالي"
 ---
 
 # 算法设计与分析（jmsc-algorithm）

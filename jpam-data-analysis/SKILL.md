@@ -1,6 +1,5 @@
 ---
 name: "jpam-data-analysis"
-name_ar: "تحليل البيانات في JPAM"
 description: >-
   Use when running and reporting the estimation for a Journal of Policy Analysis and Management (JPAM) manuscript — program-evaluation estimates plus the cost-benefit and distributional analysis JPAM expects, with robustness, heterogeneity, and honest uncertainty. Guides analysis norms; it does not replace the identification design.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jpam
   - data
@@ -18,14 +16,10 @@ examples:
   - Use jpam data analysis for this task
   - Help me apply jpam data analysis to my current project
 name_zh: "《Journal of Policy Analysis and Management》数据分析"
-description_ar: "استخدم هذه المهارة عند إجراء وتقرير التقدير لمخطوطة في Journal of Policy Analysis and Management (JPAM) — تقديرات تقييم البرامج إلى جانب تحليل التكلفة والعائد والتوزيع الذي تتوقعه JPAM، مع المتانة وعدم التجانس وعدم اليقين الصادق. توجّه معايير التحليل؛ ولا تحل محل تصميم التحديد السببي."
 description_zh: "用于运行和报告 JPAM 稿件的估计结果：除因果估计外，还要完成该刊看重的成本收益与分配影响分析，涵盖稳健性、异质性和不确定性表达，指导分析规范而不替代识别设计。"
 examples_zh:
   - "帮我把 JPAM 稿件的成本收益和分配分析补进估计结果"
   - "按 JPAM 要求整理主估计的稳健性、异质性和不确定性报告"
-examples_ar:
-  - "استخدم تحليل البيانات في JPAM لهذه المهمة"
-  - "ساعدني في تطبيق تحليل البيانات في JPAM على مشروعي الحالي"
 ---
 
 # Data Analysis: Estimation, Cost-Benefit & Distribution (jpam-data-analysis)

@@ -1,6 +1,5 @@
 ---
 name: flink
-name_ar: "معالجة التدفقات بـ Apache Flink"
 description: >-
   Process real-time data streams with Apache Flink. Use when a user asks to
   build real-time analytics, process event streams with low latency, implement
@@ -11,7 +10,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - flink
   - streaming
@@ -22,15 +20,11 @@ examples:
   - Use flink for this task
   - Help me apply flink to my current project
 name_zh: "Apache Flink 流处理"
-description_ar: "معالجة تدفقات البيانات في الزمن الحقيقي باستخدام Apache Flink. يُستخدم عندما يطلب المستخدم بناء تحليلات في الزمن الحقيقي، أو معالجة تدفقات أحداث بزمن استجابة منخفض، أو تنفيذ معالجة أحداث معقدة، أو تشغيل معالجة تدفق ذات حالة على نطاق واسع."
 description_zh: >-
   使用 Apache Flink 处理实时数据流，构建低延迟实时分析、复杂事件处理和有状态流计算，覆盖 PyFlink 开发、Flink SQL、事件时间窗口和集群提交。
 examples_zh:
   - "用 Flink SQL 统计每个 URL 每五分钟的页面浏览量"
   - "帮我写一个 PyFlink 作业做有状态的实时事件流处理"
-examples_ar:
-  - "استخدم معالجة التدفقات بـ Apache Flink لهذه المهمة"
-  - "ساعدني في تطبيق معالجة التدفقات بـ Apache Flink على مشروعي الحالي"
 ---
 
 # Apache Flink

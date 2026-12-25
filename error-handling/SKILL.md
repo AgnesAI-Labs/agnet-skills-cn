@@ -1,23 +1,17 @@
 ---
 name: error-handling
-name_ar: "معالجة الأخطاء"
 name_zh: "错误处理模式"
-description_ar: "أنماط قوية لمعالجة الأخطاء في TypeScript وPython وGo. تشمل الأخطاء المحددة الأنواع، وحدود الأخطاء، وإعادة المحاولة، وقواطع الدائرة، ورسائل الأخطاء الموجهة للمستخدم."
 description: TypeScript、Python、Goにわたる堅牢なエラー処理のパターン。型付きエラー、エラー境界、リトライ、サーキットブレーカー、ユーザー向けエラーメッセージをカバーします。
 description_zh: "TypeScript、Python、Go 的健壮错误处理模式：类型化错误、错误边界、重试、熔断与面向用户的错误消息。设计模块的错误体系时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Design the error types for this service"
   - "Add retry with backoff to these calls"
 examples_zh:
   - "给这个服务设计一套错误类型"
   - "给这些调用加上退避重试"
-examples_ar:
-  - "صمّم أنواع الأخطاء لهذه الخدمة"
-  - "أضف إعادة المحاولة مع التراجع التصاعدي إلى هذه الاستدعاءات"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

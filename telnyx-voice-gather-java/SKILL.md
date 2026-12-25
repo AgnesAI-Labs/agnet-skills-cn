@@ -1,6 +1,5 @@
 ---
 name: "telnyx-voice-gather-java"
-name_ar: "جمع المدخلات الصوتية — Java SDK"
 description: >-
   Collect DTMF input and speech from callers using standard gather or AI-powered gather. Build interactive voice menus and AI voice assistants. This skill provides Java SDK examples.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - voice
@@ -19,14 +17,10 @@ examples:
   - Use telnyx voice gather java for this task
   - Help me apply telnyx voice gather java to my current project
 name_zh: "Telnyx 语音采集（Java）"
-description_ar: "اجمع مدخلات DTMF والكلام من المتصلين باستخدام gather القياسي أو المدعوم بالذكاء الاصطناعي. ابنِ قوائم صوتية تفاعلية ومساعدين صوتيين بالذكاء الاصطناعي. توفّر هذه المهارة أمثلة Java SDK."
 description_zh: "Java 服务使用 Telnyx gather 接口收集用户按键或语音回复，可选择标准模式或 AI 增强模式，适合交互式语音应答和智能语音助手。"
 examples_zh:
   - "Java 里怎么用 Telnyx gather 收集按键输入"
   - "用 Java SDK 搭一个 AI 语音助手的 gather 流程"
-examples_ar:
-  - "استخدم جمع المدخلات الصوتية — Java SDK لهذه المهمة"
-  - "ساعدني في تطبيق جمع المدخلات الصوتية — Java SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

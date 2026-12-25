@@ -1,6 +1,5 @@
 ---
 name: "building-c2-infrastructure-with-sliver-framework"
-name_ar: "بنية C2 باستخدام Sliver"
 description: >-
   Deploy and harden a Sliver C2 team server (BishopFox's Go-based adversary emulation framework) with multi-protocol listeners (mTLS, HTTP/S, DNS, WireGuard), redirectors, domain fronting, and multi-operator support for authorized red-team operations. Use when standing up resilient C2 for a red-team engagement or generating beacon/session implants that must survive blue-team detection.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - c2
   - infrastructure
@@ -19,14 +17,10 @@ examples:
   - Use building c2 infrastructure with sliver framework for this task
   - Help me apply building c2 infrastructure with sliver framework to my current project
 name_zh: "Sliver C2 基础设施部署"
-description_ar: "نشر خادم فريق Sliver C2 (إطار محاكاة خصم من BishopFox مبني على Go) وتقويته بمستمعات متعددة البروتوكولات (mTLS، HTTP/S، DNS، WireGuard)، وredirectors، وdomain fronting، ودعم متعدد المشغلين لعمليات الفريق الأحمر المصرّح بها. تُستخدم عند إقامة C2 مرن لارتباط فريق أحمر أو توليد implants من نوع beacon/session يجب أن تصمد أمام كشف الفريق الأزرق."
 description_zh: "部署并加固 Sliver C2 团队服务器（BishopFox 的 Go 语言对抗模拟框架），配置 mTLS、HTTP/S、DNS、WireGuard 等多协议监听器、重定向器、域前置和多操作员支持，用于授权的红队行动。"
 examples_zh:
   - "用 Sliver 搭一套带 mTLS 和 HTTPS 监听器的团队服务器，并配好多操作员账号"
   - "生成 Sliver beacon 植入并配置重定向器和域前置"
-examples_ar:
-  - "استخدم بنية C2 باستخدام Sliver لهذه المهمة"
-  - "ساعدني في تطبيق بنية C2 باستخدام Sliver على مشروعي الحالي"
 ---
 # Building C2 Infrastructure with Sliver Framework
 

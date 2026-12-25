@@ -1,6 +1,5 @@
 ---
 name: "journal-of-financial-research"
-name_ar: "دليل التقديم إلى مجلة البحوث المالية (金融研究)"
 description: >-
   Use when targeting 《金融研究》(Journal of Financial Research) — the PBC-affiliated top finance journal in China. Apply to monetary policy, banking, capital markets, corporate finance, financial risk and regulation, and fintech papers, balancing rigorous identification with concrete financial-system policy relevance. Distinguishes macro-finance from micro corporate-finance framings.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - financial
@@ -18,14 +16,10 @@ examples:
   - Use journal of financial research for this task
   - Help me apply journal of financial research to my current project
 name_zh: "《金融研究》投稿匹配"
-description_ar: "استخدم هذه المهارة عند استهداف 《金融研究》 (Journal of Financial Research) — المجلة التمويلية الرائدة في الصين التابعة لمصرف الشعب الصيني. طبّقها على أوراق السياسة النقدية، والمصارف، وأسواق رأس المال، وتمويل الشركات، والمخاطر والتنظيم المالي، والتقنية المالية، مع الموازنة بين التحديد السببي الصارم والأهمية الملموسة للسياسات المتعلقة بالنظام المالي. تميّز بين الإطار الكلي-المالي وإطار تمويل الشركات الجزئي."
 description_zh: "判断货币政策、银行、资本市场、公司金融与金融科技稿件是否适合《金融研究》，帮助区分宏观金融与微观公司金融两种叙事框架，并兼顾严谨识别与对中国金融体系的政策现实意义，附投稿前核对与拒稿风险提示。"
 examples_zh:
   - "这篇货币政策传导的稿子适合投《金融研究》吗？"
   - "帮我把公司金融题目改写成更贴合《金融研究》的宏观金融叙事"
-examples_ar:
-  - "استخدم دليل التقديم إلى مجلة البحوث المالية (金融研究) لهذه المهمة"
-  - "ساعدني في تطبيق دليل التقديم إلى مجلة البحوث المالية (金融研究) على مشروعي الحالي"
 ---
 
 # 《金融研究》投稿（journal-of-financial-research）

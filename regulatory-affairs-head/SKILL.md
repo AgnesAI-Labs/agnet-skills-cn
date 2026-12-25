@@ -1,6 +1,5 @@
 ---
 name: regulatory-affairs-head
-name_ar: "مسؤول الشؤون التنظيمية"
 description: >-
   Use for medical device market access strategy: FDA 510(k), De Novo or PMA
   packages, CE marking under MDR, pre-sub meetings, agency deficiency responses
@@ -12,7 +11,6 @@ license: MIT
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - regulatory
   - affairs
@@ -21,15 +19,11 @@ examples:
   - Use regulatory affairs head for this task
   - Help me apply regulatory affairs head to my current project
 name_zh: "医疗器械法规事务"
-description_ar: "يُستخدم لاستراتيجية وصول الأجهزة الطبية إلى الأسواق: حزم FDA 510(k) وDe Novo وPMA، ووسم CE وفق MDR، واجتماعات ما قبل التقديم، والردود على ملاحظات الوكالات، وخطط الأسواق المتعددة. يحلل المسارات باستخدام regulatory_pathway_analyzer.py ويتتبع الطلبات باستخدام regulatory_tracker.py."
 description_zh: >-
   制定医疗器械市场准入与注册策略，涵盖 FDA 510(k)、De Novo、PMA、欧盟 MDR CE 认证、预提交会议、发补回复和多市场申报跟踪。
 examples_zh:
   - "帮我们评估这款二类医疗器械走 FDA 510(k) 还是 De Novo 更合适"
   - "整理一份欧盟 MDR 技术文档和公告机构选择方案"
-examples_ar:
-  - "استخدم مسؤول الشؤون التنظيمية لهذه المهمة"
-  - "ساعدني في تطبيق مسؤول الشؤون التنظيمية على مشروعي الحالي"
 ---
 
 # Head of Regulatory Affairs

@@ -1,6 +1,5 @@
 ---
 name: "jeem-writing-style"
-name_ar: "أسلوب الكتابة — JEEM"
 description: >-
   Use when the introduction, abstract, or prose of a Journal of Environmental Economics and Management (JEEM) manuscript misses the field voice — when the environmental mechanism → welfare → policy chain is buried or the contribution does not land in the first page. Polishes the framing late; it does not establish identification or results.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jeem
   - style
@@ -17,14 +15,10 @@ examples:
   - Use jeem writing style for this task
   - Help me apply jeem writing style to my current project
 name_zh: "《Journal of Environmental Economics and Management》写作风格"
-description_ar: "استخدمها عندما تفتقد المقدمة أو الملخص أو نص مخطوطة Journal of Environmental Economics and Management (JEEM) صوت المجال — عندما تُطمر سلسلة الآلية البيئية ← الرفاهية ← السياسة أو لا تصل المساهمة في الصفحة الأولى. تصقل التأطير متأخرًا؛ ولا تؤسس التحديد أو النتائج."
 description_zh: "打磨 JEEM 稿件的摘要、引言与行文，把环境机制、福利和政策的链条在首页讲清，用经济学语言陈述市场失灵与福利损失，避免「危机」「刻不容缓」等倡导式措辞。"
 examples_zh:
   - "我的 JEEM 摘要只写了结果没写福利和政策含义，帮我改写"
   - "引言里的环境机制一直没点明，帮我按 JEEM 的领域口吻重写开头"
-examples_ar:
-  - "استخدم أسلوب الكتابة — JEEM لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب الكتابة — JEEM على مشروعي الحالي"
 ---
 
 # Writing Style (jeem-writing-style)

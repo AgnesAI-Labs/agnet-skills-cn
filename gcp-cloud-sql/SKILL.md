@@ -1,6 +1,5 @@
 ---
 name: gcp-cloud-sql
-name_ar: "Cloud SQL على Google Cloud"
 description: |-
   Provision and manage Cloud SQL instances on Google Cloud for MySQL,
   PostgreSQL, and SQL Server. Configure high availability, read replicas,
@@ -12,7 +11,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - gcp
   - cloud-sql
@@ -23,15 +21,11 @@ examples:
   - Use gcp cloud sql for this task
   - Help me apply gcp cloud sql to my current project
 name_zh: "Cloud SQL 托管数据库"
-description_ar: "توفير وإدارة مثيلات Cloud SQL على Google Cloud لـ MySQL وPostgreSQL وSQL Server. ضبط التوافر العالي، ونسخ القراءة، والنسخ الاحتياطي التلقائي، ومصادقة IAM لقواعد البيانات، وCloud SQL Auth Proxy، ونشر Terraform. يُستخدم لقواعد البيانات العلائقية المُدارة على GCP."
 description_zh: >-
   在 Google Cloud 上创建和管理 MySQL、PostgreSQL、SQL Server 的 Cloud SQL 实例，配置高可用、只读副本、自动备份、IAM 认证和 Auth Proxy 连接。
 examples_zh:
   - "帮我把自建 Postgres 迁移到 Cloud SQL 并开启高可用"
   - "给欧洲用户加一个跨区域只读副本，并配置 Cloud SQL Auth Proxy 连接"
-examples_ar:
-  - "استخدم Cloud SQL على Google Cloud لهذه المهمة"
-  - "ساعدني في تطبيق Cloud SQL على Google Cloud على مشروعي الحالي"
 ---
 
 # GCP Cloud SQL

@@ -1,6 +1,5 @@
 ---
 name: "telnyx-voice-java"
-name_ar: "الصوت — Java SDK"
 description: >-
   Programmatic call control: make/receive calls, transfer, bridge, gather DTMF, stream audio. Real-time call events via webhooks.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - voice
@@ -18,14 +16,10 @@ examples:
   - Use telnyx voice java for this task
   - Help me apply telnyx voice java to my current project
 name_zh: "Telnyx 语音呼叫控制（Java）"
-description_ar: "تحكم برمجي في المكالمات: إجراء/استقبال المكالمات، والتحويل، والربط، وجمع DTMF، وبث الصوت. أحداث مكالمات فورية عبر webhooks."
 description_zh: "Java 项目通过 Telnyx Voice SDK 编程控制通话，支持呼出呼入、转接与桥接、DTMF 收集及音频流，实时事件由 Webhook 推送。"
 examples_zh:
   - "Java 里用 Telnyx SDK 拨打外呼并配置 Webhook"
   - "怎么用 Java 做呼叫转接和桥接"
-examples_ar:
-  - "استخدم الصوت — Java SDK لهذه المهمة"
-  - "ساعدني في تطبيق الصوت — Java SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

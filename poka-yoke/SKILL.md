@@ -1,23 +1,17 @@
 ---
 name: poka-yoke
-name_ar: "التصميم المانع للأخطاء Poka-Yoke"
 name_zh: "防错设计"
-description_ar: "جعل الكود مانعاً للأخطاء بحيث لا يمكن التعبير عن سوء الاستخدام، بدلاً من التحذير منه. يُستخدم عند تصميم واجهة أو مخطط أو آلة حالة ويريد المستخدم جعله صعب الخطأ («اجعل الحالات غير الصالحة غير قابلة للتمثيل»، «حتى لا يفسده المستدعون»، «API آمن الأنواع»، «حفرة النجاح»)؛ وعند تدقيق كود قائم لمواضع الخطر («ما الذي قد يضرّنا هنا»، «ما يسهل إساءة استخدامه»، «طبّق poka-yoke على هذا المستودع»، «راجع هذا الفرق لطرق الخطأ»)؛ أو عند تكرار خطأ ويجب أن يغلق الإصلاح الفئة لا الحالة («تأكد ألا يحدث هذا مجدداً»، «هذه المرة الثالثة»). خاصة للأموال والمصادقة والأذونات والحذف والترحيلات وخطوط الأنابيب التي يكون الفشل فيها صامتاً. يصنّف كل اكتشاف بحسب ما يحدث عند وقوع الخطأ وكيف يلاحظه الجهاز، وهذا ما يمنعه من الانهيار إلى مراجعة كود عامة."
 description: "Mistake-proof code so misuse cannot be expressed, rather than warning against it. Use when designing an interface, schema, or state machine and the user wants it hard to get wrong (\"make invalid states unrepresentable\", \"so callers cannot screw it up\", \"type-safe API\", \"pit of success\"); when auditing existing code for footguns (\"what could bite us here\", \"what is easy to misuse\", \"poka-yoke this repo\", \"review this diff for ways to get it wrong\"); or when a bug has recurred and the fix must close the class rather than the case (\"make sure this never happens again\", \"this is the third time\"). Especially for money, auth, permissions, deletion, migrations, and pipelines where failure is silent. Classifies every finding by what happens when the mistake occurs and how the device notices, which is what keeps it from collapsing into generic code review."
 description_zh: "让误用无法被表达而非警告误用：设计接口、schema 或状态机时把非法状态变得不可表示；审计既有代码的坑；或同类 bug 第三次复发时修复类而非个案。钱、鉴权、权限、删除、迁移与流水线尤其适用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Make invalid states unrepresentable here"
   - "Review this diff for misuse opportunities"
 examples_zh:
   - "让非法状态在这里根本写不出来"
   - "评审一下这个 diff 里容易用错的地方"
-examples_ar:
-  - "اجعل الحالات غير الصالحة غير قابلة للتمثيل هنا"
-  - "راجع هذا الفرق لطرق إساءة الاستخدام"
 author: GitHub
 version: 1.0
 tags:

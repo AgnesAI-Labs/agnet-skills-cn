@@ -1,6 +1,5 @@
 ---
 name: jan
-name_ar: "Jan — تشغيل النماذج محليًا"
 description: >-
   Jan is an open-source desktop app that runs LLMs on your own computer and
   serves them through an OpenAI- and Anthropic-compatible local API. Use this
@@ -15,7 +14,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - local-llm
   - desktop-app
@@ -26,15 +24,11 @@ examples:
   - Use jan for this task
   - Help me apply jan to my current project
 name_zh: "Jan 本地大模型运行"
-description_ar: "Jan تطبيق مكتبي مفتوح المصدر يشغّل نماذج LLM على حاسوبك ويخدمها عبر واجهة API محلية متوافقة مع OpenAI وAnthropic. استخدم هذه المهارة لتثبيت Jan، وبدء خادم API المحلي وتأمينه (127.0.0.1:1337)، واستدعائه من curl أو OpenAI SDK، وفحص ملفات النماذج والمحادثات في مجلد البيانات. يحدد أيضًا الخطوات الخاصة بواجهة الرسومية فقط. عبارات التشغيل: «تشغيل نموذج محلي مع Jan»، «خادم API المحلي لـ Jan»، «بديل ChatGPT يعمل دون اتصال»، «توجيه تطبيقي إلى Jan»."
 description_zh: >-
   Jan 是开源的桌面应用，可在本地运行大语言模型，并通过兼容 OpenAI 与 Anthropic 的本地 API 对外提供服务。
 examples_zh:
   - "帮我把 Jan 装好并启动本地 API 服务，给脚本调用"
   - "查一下 Jan 数据目录里已下载了哪些模型、占用多大空间"
-examples_ar:
-  - "استخدم Jan — تشغيل النماذج محليًا لهذه المهمة"
-  - "ساعدني في تطبيق Jan — تشغيل النماذج محليًا على مشروعي الحالي"
 ---
 
 # Jan — a local ChatGPT-style app with a built-in API server

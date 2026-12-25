@@ -1,6 +1,5 @@
 ---
 name: "telnyx-voice-media-javascript"
-name_ar: "وسائط الصوت — JavaScript SDK"
 description: >-
   Play audio files, use text-to-speech, and record calls. Use when building IVR systems, playing announcements, or recording conversations. This skill provides JavaScript SDK examples.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - voice
@@ -19,14 +17,10 @@ examples:
   - Use telnyx voice media javascript for this task
   - Help me apply telnyx voice media javascript to my current project
 name_zh: "Telnyx 语音媒体播放（JavaScript）"
-description_ar: "شغّل ملفات صوتية، واستخدم تحويل النص إلى كلام، وسجّل المكالمات. استخدمه عند بناء أنظمة IVR أو تشغيل إعلانات أو تسجيل المحادثات. توفّر هذه المهارة أمثلة JavaScript SDK."
 description_zh: "JavaScript 通过 Telnyx SDK 控制语音媒体：播放预录音频、使用文本转语音、录制通话，适合构建 IVR 或自动播报应用。"
 examples_zh:
   - "用 JavaScript 在 IVR 中播放音频和录音"
   - "Node.js 里怎么调用 Telnyx 文本转语音播报"
-examples_ar:
-  - "استخدم وسائط الصوت — JavaScript SDK لهذه المهمة"
-  - "ساعدني في تطبيق وسائط الصوت — JavaScript SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

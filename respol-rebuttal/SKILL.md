@@ -1,6 +1,5 @@
 ---
 name: "respol-rebuttal"
-name_ar: "الرد على المحكّمين (Research Policy)"
 description: >-
   Use when drafting the response to a Research Policy (RP) decision letter — converting double-blind referee and handling-editor comments into a point-by-point response and a revision plan that protects the innovation-studies contribution. Builds the response strategy; it is the terminal skill in the pack.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - respol
   - rebuttal
@@ -17,14 +15,10 @@ examples:
   - Use respol rebuttal for this task
   - Help me apply respol rebuttal to my current project
 name_zh: "《Research Policy》审稿回复"
-description_ar: "يُستخدم عند صياغة الرد على رسالة قرار في Research Policy (RP) — تحويل تعليقات المحكّمين المجهولين ومحرر المعالجة إلى رد نقطة بنقطة وخطة مراجعة تحمي إسهام دراسات الابتكار. يبني استراتيجية الرد؛ وهو المهارة النهائية في الحزمة."
 description_zh: "收到 Research Policy（RP）决定信后起草审稿回复：将双盲审稿人和处理编辑的意见转化为逐条答复与修改计划，重点守住创新研究贡献和核心构念，在冲突意见间保持统一立场。它是整套 respol 技能中的收尾环节。"
 examples_zh:
   - "Research Policy 给了大修，帮我按处理编辑的总结信排出回复优先级并起草回复信"
   - "两个审稿人对我的专利构念意见相反，回复信该怎么统一立场？"
-examples_ar:
-  - "استخدم الرد على المحكّمين (Research Policy) لهذه المهمة"
-  - "ساعدني في تطبيق الرد على المحكّمين (Research Policy) على مشروعي الحالي"
 ---
 
 # Rebuttal Strategy (respol-rebuttal)

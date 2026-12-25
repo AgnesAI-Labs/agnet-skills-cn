@@ -1,6 +1,5 @@
 ---
 name: inbox-setup
-name_ar: "إعداد صندوق الوارد"
 description: >-
   Use when setting up email triage for the first time, before inbox-triage, or
   when priorities change. Interviews the user one question at a time and writes
@@ -11,7 +10,6 @@ license: MIT
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 tags:
   - inbox
   - setup
@@ -19,15 +17,11 @@ examples:
   - Use inbox setup for this task
   - Help me apply inbox setup to my current project
 name_zh: "邮箱分拣配置"
-description_ar: "يُستخدم عند إعداد فرز البريد لأول مرة، قبل inbox-triage، أو عند تغيّر الأولويات. يقابل المستخدم سؤالًا تلو الآخر ويكتب قاعدة المعرفة التي يقرأها inbox-triage، ويتحقق منها عبر kb_validator.py."
 description_zh: >-
   首次设置邮件分拣或业务优先级变化时使用，通过逐题访谈了解用户的邮件模式、业务背景、回复风格和优先级，生成 inbox-triage 读取的 7 个知识库文件并校验。
 examples_zh:
   - "帮我配置邮件分拣系统，先访谈一下我的业务和回复习惯"
   - "我要重新调整收件箱的优先级规则，帮我更新邮件知识库"
-examples_ar:
-  - "استخدم إعداد صندوق الوارد لهذه المهمة"
-  - "ساعدني في تطبيق إعداد صندوق الوارد على مشروعي الحالي"
 ---
 
 # Inbox-Setup — Email Triage Onboarding

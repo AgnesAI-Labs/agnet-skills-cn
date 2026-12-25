@@ -1,6 +1,5 @@
 ---
 name: "nsdi-camera-ready"
-name_ar: "النسخة النهائية لـ NSDI"
 description: >-
   Use when converting an NSDI acceptance into a published, presented paper — de-anonymizing within the same 12-page cap, meeting the final-papers deadline that also gates Community Award eligibility, designating the presenter, and landing in USENIX's open-access proceedings for the May symposium.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - nsdi
   - camera
@@ -18,14 +16,10 @@ examples:
   - Use nsdi camera ready for this task
   - Help me apply nsdi camera ready to my current project
 name_zh: "NSDI 最终版准备"
-description_ar: "استخدمه عند تحويل قبول NSDI إلى ورقة منشورة ومُقدَّمة — إزالة إخفاء الهوية ضمن حد 12 صفحة نفسه، والوفاء بموعد الأوراق النهائية الذي يقيّد أيضًا أهلية جائزة المجتمع، وتسمية المقدّم، والظهور في وقائع USENIX المفتوحة لندوة مايو."
 description_zh: "NSDI 录用后的工作不止排版：在同一 12 页上限内解除匿名、赶上最终论文截止日期（同时关系 Community Award 资格）、指定报告人、完成版权授权，并在 USENIX 开放获取论文集发布，衔接五月研讨会安排。"
 examples_zh:
   - "NSDI 论文中了，camera-ready 要解匿、指定 presenter，还有什么截止日期？"
   - "帮我核对 NSDI 最终论文的页数、字体和版权表格要求"
-examples_ar:
-  - "استخدم النسخة النهائية لـ NSDI لهذه المهمة"
-  - "ساعدني في تطبيق النسخة النهائية لـ NSDI على مشروعي الحالي"
 ---
 
 # NSDI Camera-Ready

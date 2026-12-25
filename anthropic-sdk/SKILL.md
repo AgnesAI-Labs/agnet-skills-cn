@@ -1,6 +1,5 @@
 ---
 name: anthropic-sdk
-name_ar: "Anthropic SDK"
 description: >-
   The Anthropic SDK (Python `anthropic`, TypeScript `@anthropic-ai/sdk`) calls
   Claude models through the Messages API. Use when a user asks to add Claude to
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - anthropic
   - claude
@@ -25,15 +23,11 @@ examples:
   - Use anthropic sdk for this task
   - Help me apply anthropic sdk to my current project
 name_zh: "Anthropic SDK 调用 Claude"
-description_ar: "يستدعي Anthropic SDK (Python `anthropic`، TypeScript `@anthropic-ai/sdk`) نماذج Claude عبر Messages API. يُستخدم عندما يطلب المستخدم إضافة Claude إلى تطبيق أو بناء روبوت محادثة أو بث استجابات Claude أو منح Claude أدوات (function calling) أو إرسال صور أو ملفات PDF أو تفعيل التفكير التكيفي أو عد الرموز أو اختيار معرّف نموذج Claude حالي. يغطي إعداد العميل والبث واستخدام الأدوات والرؤية والتفكير والجهد ومعرّفات النماذج الحالية والتغييرات غير المتوافقة."
 description_zh: >-
   Anthropic 官方 SDK（Python 的 anthropic 和 TypeScript 的 @anthropic-ai/sdk）通过 Messages API 调用 Claude 模型，覆盖流式输出、工具调用、图片与 PDF 输入、思考模式和当前模型 ID。
 examples_zh:
   - "用 Anthropic Python SDK 写一个流式输出的 Claude 聊天示例，并支持工具调用"
   - "帮我确认现在该用哪个 Claude 模型 ID，并给客户端加上图片和 PDF 输入"
-examples_ar:
-  - "استخدم Anthropic SDK لهذه المهمة"
-  - "ساعدني في تطبيق Anthropic SDK على مشروعي الحالي"
 ---
 
 # Anthropic SDK

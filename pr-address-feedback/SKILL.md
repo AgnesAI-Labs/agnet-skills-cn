@@ -1,23 +1,17 @@
 ---
 name: pr-address-feedback
-name_ar: "معالجة ملاحظات مراجعة PR"
 name_zh: "PR 意见处置"
-description_ar: "يتناول تعليقات مراجعة طلب الدمج واحدة تلو الأخرى، ويقرّر لكل منها ما إذا كان سيتصرف وفق الملاحظات أم يرد بتبرير، ويبني خطة حل قابلة للاعتماد قبل تغيير أي شيء. يُستخدم عندما يريد المستخدم معالجة ملاحظات مراجعة طلب الدمج أو الرد عليها أو فرزها."
 description: Walk through PR review comments one-by-one, deciding for each whether to act on the feedback or reply with reasoning, and build an approvable resolution plan before changing anything. Use when the user wants to address, respond to, or triage PR review feedback.
 description_zh: "逐条走查 PR 评审意见：每条决定是照做修改还是带理由回复，动代码之前先形成可获批准的处置方案。要处理 PR 评审反馈时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Walk through the review comments with me"
   - "Decide what to fix vs reply on this PR"
 examples_zh:
   - "陪我逐条过一遍评审意见"
   - "定一下哪些要改、哪些回复解释"
-examples_ar:
-  - "راجع تعليقات المراجعة معي واحدًا تلو الآخر"
-  - "قرّر ما يُصلَح وما يُرد عليه في طلب الدمج هذا"
 author: GitHub
 version: 1.0.0
 tags:

@@ -1,6 +1,5 @@
 ---
 name: "analyzing-web-server-logs-for-intrusion"
-name_ar: "تحليل سجلات خادم الويب للاختراق"
 description: >-
   Parse Apache and Nginx access logs to detect SQL injection attempts, local file inclusion, directory traversal, web scanner fingerprints, and brute-force patterns. Uses regex-based pattern matching against OWASP attack signatures, GeoIP enrichment for source attribution, and statistical anomaly detection for request frequency and response size outliers.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - web
   - server
@@ -19,14 +17,10 @@ examples:
   - Use analyzing web server logs for intrusion for this task
   - Help me apply analyzing web server logs for intrusion to my current project
 name_zh: "Web 服务器入侵日志分析"
-description_ar: "يحلل سجلات وصول Apache وNginx لاكتشاف محاولات حقن SQL وتضمين الملفات المحلي واجتياز المجلدات وبصمات ماسحات الويب وأنماط القوة الغاشمة. يستخدم مطابقة الأنماط بالتعبيرات النمطية مقابل تواقيع هجمات OWASP، وإثراء GeoIP لإسناد المصدر، وكشف الشذوذ الإحصائي للقيم المتطرفة في تواتر الطلبات وحجم الاستجابة."
 description_zh: "解析 Apache 与 Nginx 访问日志，用基于 OWASP 签名的正则匹配识别 SQL 注入、本地文件包含、目录遍历、Web 扫描器指纹和暴力破解，并结合 GeoIP 归属与请求频率、响应大小等统计异常分析。"
 examples_zh:
   - "分析这批 Nginx 访问日志，找出 SQL 注入和目录遍历的尝试来源 IP"
   - "从 Apache 日志里识别扫描器特征和异常高的请求频率"
-examples_ar:
-  - "استخدم تحليل سجلات خادم الويب للاختراق لهذه المهمة"
-  - "ساعدني في تطبيق تحليل سجلات خادم الويب للاختراق على مشروعي الحالي"
 ---
 
 

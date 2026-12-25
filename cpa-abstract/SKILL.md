@@ -1,6 +1,5 @@
 ---
 name: "cpa-abstract"
-name_ar: "ملخص CPA"
 description: >-
   Use when drafting or revising the 中文摘要 or 英文 abstract for a 《中国行政管理》(Chinese Public Administration, CPA) manuscript — the journal run by the Chinese Public Administration Society. 当摘要写成"具有重要意义"套话、看不出研究问题方法发现、或中英文不对齐时使用。Enforces the question→method→finding→significance four-part pattern, forbids empty-significance phrases, and keeps the abstract anchored in a public-administration theory frame.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cpa
   - abstract
@@ -17,14 +15,10 @@ examples:
   - Use cpa abstract for this task
   - Help me apply cpa abstract to my current project
 name_zh: "《中国行政管理》摘要写作"
-description_ar: "استخدمه عند صياغة أو مراجعة الملخص الصيني 中文摘要 أو الملخص الإنجليزي abstract لمخطوطة في 《中国行政管理》(Chinese Public Administration, CPA) — المجلة التي تديرها الجمعية الصينية للإدارة العامة Chinese Public Administration Society. استخدمه عندما يُكتب الملخص بعبارات «ذو أهمية كبيرة» الإنشائية، أو لا يظهر سؤال البحث والمنهج والنتيجة، أو يكون الملخصان الصيني والإنجليزي غير متوافقين. يفرض نمط الأجزاء الأربعة: السؤال←المنهج←النتيجة←الأهمية، ويمنع عبارات الأهمية الفارغة، ويُبقي الملخص مرسوماً في إطار نظرية الإدارة العامة."
 description_zh: "按《中国行政管理》要求起草或改写中文摘要和英文 abstract，用研究问题、理论框架与方法、核心发现、贡献启示四段式，禁止“具有重要意义”式空话，并确保中英文语义对齐。"
 examples_zh:
   - "我的中文摘要写成了“具有重要意义”套话，按《中国行政管理》四段法帮我重写"
   - "帮我核对这篇《中国行政管理》稿子的中英文摘要是否语义对齐"
-examples_ar:
-  - "استخدم ملخص CPA لهذه المهمة"
-  - "ساعدني في تطبيق ملخص CPA على مشروعي الحالي"
 ---
 
 # 摘要写作（cpa-abstract）

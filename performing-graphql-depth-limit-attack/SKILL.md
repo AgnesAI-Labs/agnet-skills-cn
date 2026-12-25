@@ -1,6 +1,5 @@
 ---
 name: "performing-graphql-depth-limit-attack"
-name_ar: "هجوم حد عمق GraphQL"
 description: >-
   Execute and test GraphQL depth limit attacks using deeply nested recursive queries to identify denial-of-service vulnerabilities in GraphQL APIs.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - graphql
   - depth
@@ -19,14 +17,10 @@ examples:
   - Use performing graphql depth limit attack for this task
   - Help me apply performing graphql depth limit attack to my current project
 name_zh: "GraphQL 深度限制攻击"
-description_ar: "نفّذ واختبر هجمات حد عمق GraphQL باستخدام استعلامات متداخلة عميقًا ومتكررة لتحديد ثغرات رفض الخدمة في GraphQL APIs."
 description_zh: "构造深度嵌套的递归 GraphQL 查询来测试 API 是否缺少查询深度限制，通过利用循环引用关系耗尽服务器 CPU、内存和数据库连接，识别拒绝服务风险。"
 examples_zh:
   - "帮我构造一个深度嵌套的 GraphQL 查询，测试这个 API 有没有深度限制"
   - "评估这个 GraphQL 接口面对循环引用查询时的 DoS 风险"
-examples_ar:
-  - "استخدم هجوم حد عمق GraphQL لهذه المهمة"
-  - "ساعدني في تطبيق هجوم حد عمق GraphQL على مشروعي الحالي"
 ---
 
 # Performing GraphQL Depth Limit Attack

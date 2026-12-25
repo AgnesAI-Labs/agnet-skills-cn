@@ -1,6 +1,5 @@
 ---
 name: "poq-rebuttal"
-name_ar: "رد المراجعة لمجلة POQ"
 description: >-
   Use when writing the response to a Public Opinion Quarterly (POQ) revise-and-resubmit. POQ referees are survey methodologists who often push on Total Survey Error and AAPOR disclosure, so the response must satisfy each referee on substance and method while keeping the associate editor confident the revision converges. Structures the response letter; it does not fabricate new results.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - poq
   - rebuttal
@@ -17,14 +15,10 @@ examples:
   - Use poq rebuttal for this task
   - Help me apply poq rebuttal to my current project
 name_zh: "《Public Opinion Quarterly》审稿回复"
-description_ar: "استخدمها عند كتابة الرد على قرار مراجعة وإعادة تقديم لمجلة Public Opinion Quarterly (POQ). مراجعو POQ منهجيون في المسوح كثيرًا ما يضغطون على إجمالي خطأ المسح (Total Survey Error) وإفصاح AAPOR، لذا يجب أن يرضي الرد كل مراجع في الجوهر والمنهج مع إبقاء المحرر المساعد واثقًا أن المراجعة تتقارب. تهيكل خطاب الرد؛ ولا تختلق نتائج جديدة."
 description_zh: "为《Public Opinion Quarterly》（POQ）修改重投撰写回复信：审稿人常是调查方法学家，会追问总调查误差和 AAPOR 披露要求，需要逐条在实质与方法上令其满意，同时让副编辑相信修改是收敛的。"
 examples_zh:
   - "POQ 给了 R&R，审稿人揪着总调查误差不放，帮我写逐条回复"
   - "副编辑和审稿人对 AAPOR 披露的要求不同，POQ 回复信怎么协调？"
-examples_ar:
-  - "استخدم رد المراجعة لمجلة POQ لهذه المهمة"
-  - "ساعدني في تطبيق رد المراجعة لمجلة POQ على مشروعي الحالي"
 ---
 
 # R&R Rebuttal (poq-rebuttal)

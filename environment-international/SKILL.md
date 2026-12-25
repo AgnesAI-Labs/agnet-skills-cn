@@ -1,6 +1,5 @@
 ---
 name: "environment-international"
-name_ar: "Environment International"
 description: >-
   Use when targeting Environment International or deciding whether an environmental-exposure/health manuscript fits this venue. Encodes the journal's fit, the population-relevant exposure-health evidence bar, exposome/contaminant expectations, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - environment
   - international
@@ -17,14 +15,10 @@ examples:
   - Use environment international for this task
   - Help me apply environment international to my current project
 name_zh: "《Environment International》期刊匹配"
-description_ar: "استخدمها عند استهداف Environment International أو تقرير ما إذا كانت مخطوطة تعرّض بيئي/صحي تناسب هذه المنصة. ترمّز ملاءمة المجلة، ومعيار أدلة التعرّض-الصحة ذي الصلة بالسكان، وتوقعات الإكسبوسوم/الملوثات، وأسلوبها الداخلي، وإعادة التحقق الرسمي عند التقديم، واستدلالات الرفض المكتبي."
 description_zh: "判断环境暴露与健康稿件是否适合 Elsevier 的 Environment International：该刊聚焦环境暴露物与污染物、暴露组、环境流行病学和人群健康风险评估，要求人群相关的暴露—健康定量证据，覆盖空气、水、土壤、食品和建成环境。"
 examples_zh:
   - "我这项暴露组与健康风险的队列研究适合投 Environment International 吗？"
   - "帮我按 Environment International 的暴露—健康证据标准调整这篇稿件的定位"
-examples_ar:
-  - "استخدم Environment International لهذه المهمة"
-  - "ساعدني في تطبيق Environment International على مشروعي الحالي"
 ---
 
 # Environment International (environment-international)

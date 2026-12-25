@@ -1,6 +1,5 @@
 ---
 name: "advmat-workflow"
-name_ar: "سير عمل Advanced Materials"
 description: >-
   Use when deciding which advmat-* sub-skill to invoke next, or when sequencing manuscript work from scope-fit through revision for an Advanced Materials (Adv. Mater.) manuscript. Routes — does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - advmat
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use advmat workflow for this task
   - Help me apply advmat workflow to my current project
 name_zh: "《Advanced Materials》投稿流程"
-description_ar: "يُستخدم عند تقرير أي مهارة فرعية advmat-* تستدعيها تاليًا، أو عند تسلسل عمل المخطوطة من ملاءمة النطاق حتى المراجعة لمخطوطة Advanced Materials (Adv. Mater.). يوجّه — ولا يستبدل — المهارات المتخصصة."
 description_zh: "Advanced Materials 稿件工作的路由器：根据当前所处阶段（范围适配、写风格、图表、方法、篇幅、补充材料、投稿检查到审稿回复）指出应使用的 advmat-* 子技能，本身不替代专用技能。"
 examples_zh:
   - "我的 Advanced Materials 稿子刚写完，接下来该用哪个 advmat 技能？"
   - "帮我把 Advanced Materials 从选刊到修回的整体流程排一下"
-examples_ar:
-  - "استخدم سير عمل Advanced Materials لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل Advanced Materials على مشروعي الحالي"
 ---
 
 # Advanced Materials Workflow (advmat-workflow)

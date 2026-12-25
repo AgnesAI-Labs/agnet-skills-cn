@@ -1,6 +1,5 @@
 ---
 name: "amanthro-tables-figures"
-name_ar: "جداول ورسوم AA"
 description: >-
   Use when building exhibits for an American Anthropologist (AA) manuscript — photographs, maps, site plans, artifact images, kinship diagrams, transcripts, evidence tables, and multimodal media — so they are self-contained, accessible (alt text), ethically cleared (consent, permissions), and count toward the word budget. Designs exhibits; it does not run analysis or clear permissions for you.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - amanthro
   - tables
@@ -18,14 +16,10 @@ examples:
   - Use amanthro tables figures for this task
   - Help me apply amanthro tables figures to my current project
 name_zh: "《American Anthropologist》图表制作"
-description_ar: "يُستخدم عند بناء المعروضات لمخطوطة American Anthropologist (AA) — الصور، والخرائط، ومخططات المواقع، وصور القطع الأثرية، ومخططات القرابة، والنصوص المنقولة، وجداول الأدلة، والوسائط المتعددة — بحيث تكون مستقلة بذاتها، وميسّرة الوصول (نص بديل)، ومخلّصة أخلاقيًا (موافقة، أذونات)، وتُحسب ضمن ميزانية الكلمات. يصمّم المعروضات؛ ولا ينفّذ التحليل أو يخلّص الأذونات لك."
 description_zh: "为 AA 稿件制作照片、地图、遗址平面图、器物图、亲属关系图、转写和证据表等多模态展示物，确保其自解释、带替代文本、完成知情同意与授权并计入字数预算。"
 examples_zh:
   - "这几张田野照片和亲属关系图要投 AA，帮我检查授权、替代文本和字数占用"
   - "我的考古遗址平面图怎么排版才能算清它在 AA 正文中的字数"
-examples_ar:
-  - "استخدم جداول ورسوم AA لهذه المهمة"
-  - "ساعدني في تطبيق جداول ورسوم AA على مشروعي الحالي"
 ---
 
 # Tables, Figures & Multimodal Exhibits (amanthro-tables-figures)

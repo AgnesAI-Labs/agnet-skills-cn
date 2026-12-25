@@ -1,6 +1,5 @@
 ---
 name: canvas-api
-name_ar: "Canvas API"
 description: >-
   Draw 2D graphics with the HTML5 Canvas API — shapes, text, images, gradients,
   transformations, pixel manipulation, and offscreen rendering. Use when tasks
@@ -12,7 +11,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - canvas
   - 2d-graphics
@@ -23,15 +21,11 @@ examples:
   - Use canvas api for this task
   - Help me apply canvas api to my current project
 name_zh: "Canvas 2D 绘图 API"
-description_ar: "رسم رسوميات ثنائية الأبعاد بـ HTML5 Canvas API — أشكال ونصوص وصور وتدرجات وتحويلات وتلاعب بالبكسلات وتصيير خارج الشاشة. تُستخدم في المهام التي تتضمن توليد صور على الخادم (بـ node-canvas)، أو إنشاء مخططات، أو تركيب الصور، أو وضع علامات مائية، أو تطبيقات رسم قائمة على المتصفح."
 description_zh: >-
   使用 HTML5 Canvas API 绘制二维图形，涵盖形状、文字、图片、渐变、变换和像素操作，并支持在 Node.js 中用 node-canvas 服务端生成图片、图表、水印和合成图像。
 examples_zh:
   - "用 Canvas API 在 Node.js 里给一批图片批量加文字水印"
   - "帮我在浏览器里用 Canvas 画一个带渐变和坐标轴的柱状图"
-examples_ar:
-  - "استخدم Canvas API لهذه المهمة"
-  - "ساعدني في تطبيق Canvas API على مشروعي الحالي"
 ---
 
 # Canvas API

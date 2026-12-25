@@ -1,6 +1,5 @@
 ---
 name: wireshark
-name_ar: "محلل Wireshark"
 description: >-
   Captures and analyzes network traffic with Wireshark and tshark. Use when a
   user asks to sniff packets, debug a protocol, extract files from PCAPs,
@@ -12,7 +11,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - wireshark
   - tshark
@@ -23,15 +21,11 @@ examples:
   - Use wireshark for this task
   - Help me apply wireshark to my current project
 name_zh: "Wireshark 抓包分析"
-description_ar: "يلتقط ويحلل حركة الشبكة باستخدام Wireshark وtshark. يُستخدم عندما يطلب المستخدم التقاط الحزم، أو تصحيح بروتوكول، أو استخراج ملفات من ملفات PCAP، أو فحص مصافحات TLS، أو استكشاف أخطاء زمن تأخر الشبكة، أو فرز تحدٍّ PCAP من نوع CTF."
 description_zh: >-
   使用 Wireshark 和命令行工具 tshark 捕获并分析网络流量，支持协议解码、显示过滤器、从 PCAP 提取文件、检查 TLS 握手和排查网络延迟。
 examples_zh:
   - "用 tshark 分析这个 PCAP，找出慢 API 请求的 TCP 重传"
   - "帮我从 CTF 的 PCAP 文件里提取传输的文件"
-examples_ar:
-  - "استخدم محلل Wireshark لهذه المهمة"
-  - "ساعدني في تطبيق محلل Wireshark على مشروعي الحالي"
 ---
 
 # Wireshark

@@ -1,6 +1,5 @@
 ---
 name: "fse-author-response"
-name_ar: "ردود المؤلفين في ESEC/FSE"
 description: >-
   Use when drafting ESEC/FSE author responses, covering the initial-review rebuttal and — distinctively — the journal-style Major Revision response letter that must stay double-anonymous, map every reviewer request to a concrete tracked change, and survive re-review by the original reviewers under PACMSE.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - fse
   - author
@@ -18,14 +16,10 @@ examples:
   - Use fse author response for this task
   - Help me apply fse author response to my current project
 name_zh: "ACM FSE 作者答复"
-description_ar: "استخدمه عند صياغة ردود مؤلفي ESEC/FSE، ويغطي الرد على المراجعة الأولية و— بشكل مميز — خطاب المراجعة الرئيسية بأسلوب المجلة الذي يجب أن يبقى مزدوج المجهولية، ويربط كل طلب مراجع بتغيير متتبّع ملموس، ويصمد أمام إعادة مراجعة المراجعين الأصليين تحت PACMSE."
 description_zh: "撰写 ESEC/FSE 的两类作者回应：初评阶段的简短审稿回复，以及 PACMSE 期刊式大修后必须保持双盲、逐条对应跟踪修改并由原审稿人复审的完整回复信。"
 examples_zh:
   - "FSE 初审意见出来了，帮我起草简短 rebuttal 并排出必答问题"
   - "FSE 给大修了，帮我写一份双盲的期刊式 response letter 和修改对照"
-examples_ar:
-  - "استخدم ردود المؤلفين في ESEC/FSE لهذه المهمة"
-  - "ساعدني في تطبيق ردود المؤلفين في ESEC/FSE على مشروعي الحالي"
 ---
 
 # FSE Author Response

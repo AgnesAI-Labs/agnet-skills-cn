@@ -1,6 +1,5 @@
 ---
 name: "devpsych-open-science-and-transparency"
-name_ar: "العلم المفتوح والشفافية في علم النفس التنموي"
 description: >-
   Use when meeting Developmental Psychology's (APA) open-science and transparency expectations under the Transparency and Openness Promotion (TOP) guidelines — data and materials sharing with persistent identifiers, preregistration, sample-size justification, and JARS-consistent disclosure — with the ethical handling of data from minors and vulnerable populations. Prepares compliance; it does not waive requirements.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - devpsych
   - open
@@ -19,14 +17,10 @@ examples:
   - Use devpsych open science and transparency for this task
   - Help me apply devpsych open science and transparency to my current project
 name_zh: "《Developmental Psychology》开放科学与透明"
-description_ar: "استخدمها عند تلبية توقعات العلم المفتوح والشفافية في Developmental Psychology (APA) وفق إرشادات Transparency and Openness Promotion (TOP) — مشاركة البيانات والمواد بمعرّفات دائمة، والتسجيل المسبق، وتبرير حجم العينة، والإفصاح المتوافق مع JARS — مع التعامل الأخلاقي مع بيانات القاصرين والفئات الضعيفة. تُعدّ الامتثال ولا تعفي من المتطلبات."
 description_zh: "满足《Developmental Psychology》的 TOP 开放科学要求：为数据和材料共享提供持久标识符、完成预注册和样本量论证、按 JARS 披露，并处理未成年人及脆弱群体的同意范围、保密与去标识风险，把不能共享的部分写成有依据的说明而非沉默。"
 examples_zh:
   - "我的被试都是未成年人，按 Developmental Psychology 的 TOP 要求该怎么写数据共享声明？"
   - "帮我准备 Developmental Psychology 投稿的数据和材料共享、预注册和 JARS 披露材料"
-examples_ar:
-  - "استخدم العلم المفتوح والشفافية في علم النفس التنموي لهذه المهمة"
-  - "ساعدني في تطبيق العلم المفتوح والشفافية في علم النفس التنموي على مشروعي الحالي"
 ---
 
 # Open Science & Transparency (devpsych-open-science-and-transparency)

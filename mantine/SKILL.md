@@ -1,6 +1,5 @@
 ---
 name: mantine
-name_ar: "Mantine"
 description: >-
   Build React applications with the Mantine UI component library. Use when a
   user asks to use Mantine components, configure themes, implement forms with
@@ -11,7 +10,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - react
   - ui-library
@@ -22,15 +20,11 @@ examples:
   - Use mantine for this task
   - Help me apply mantine to my current project
 name_zh: "Mantine UI 组件库"
-description_ar: "ابنِ تطبيقات React باستخدام مكتبة مكونات Mantine UI. استخدمه عندما يطلب المستخدم استخدام مكونات Mantine، أو إعداد السمات، أو تنفيذ نماذج مع تحقق، أو إضافة إشعارات، أو بناء تخطيطات متجاوبة بخطافات Mantine."
 description_zh: >-
   使用 TypeScript 编写的 Mantine React 组件库构建应用，涵盖 120 多个组件、70 多个 hooks、主题定制、表单校验、通知和响应式布局，面向 Mantine 9。
 examples_zh:
   - "在 Vite 项目里接入 Mantine 并加一个深色模式切换"
   - "用 Mantine 的 useForm 写一个带校验的注册表单"
-examples_ar:
-  - "استخدم Mantine لهذه المهمة"
-  - "ساعدني في تطبيق Mantine على مشروعي الحالي"
 ---
 
 # Mantine — Full-Featured React Component Library

@@ -1,23 +1,17 @@
 ---
 name: copilot-spaces
-name_ar: "مساحات Copilot"
 name_zh: "Copilot Spaces 上下文"
-description_ar: "استخدم Copilot Spaces لتوفير سياق خاص بالمشروع للمحادثات. استخدم هذه المهارة عندما يذكر المستخدمون «مساحة Copilot»، أو يريدون تحميل سياق من قاعدة معرفة مشتركة، أو اكتشاف المساحات المتاحة، أو طرح أسئلة مؤصلة في وثائق مشروع منسقة وكود وتعليمات."
 description: "Use Copilot Spaces to provide project-specific context to conversations. Use this skill when users mention a \"Copilot space\", want to load context from a shared knowledge base, discover available spaces, or ask questions grounded in curated project documentation, code, and instructions."
 description_zh: "用 Copilot Spaces 给对话注入项目特定上下文：加载共享知识库、发现可用空间，以及基于精选的项目文档、代码和指令提问。想基于团队真实资料获得更准的回答时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Which Copilot spaces are available?"
   - "Ground your answer in our project space"
 examples_zh:
   - "有哪些可用的 Copilot 空间？"
   - "基于我们项目空间里的资料来回答"
-examples_ar:
-  - "ما مساحات Copilot المتاحة؟"
-  - "أجّس إجابتك في مساحة مشروعنا"
 author: GitHub
 version: 1.0.0
 tags:

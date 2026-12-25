@@ -1,6 +1,5 @@
 ---
 name: python-code-style
-name_ar: "أسلوب كود Python"
 description: >-
   Python code style, linting, formatting, naming conventions, and documentation
   standards. Use when writing new code, reviewing style, configuring linters,
@@ -11,7 +10,6 @@ license: MIT
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 tags:
   - python
   - code
@@ -20,15 +18,11 @@ examples:
   - Use python code style for this task
   - Help me apply python code style to my current project
 name_zh: "Python 代码风格规范"
-description_ar: "أسلوب كود Python، والفحص الساكن، والتنسيق، واصطلاحات التسمية، ومعايير التوثيق. استخدمه عند كتابة كود جديد، أو مراجعة الأسلوب، أو إعداد أدوات الفحص، أو كتابة سلاسل التوثيق (docstrings)، أو وضع معايير المشروع."
 description_zh: >-
   介绍 Python 代码风格与规范，涵盖 ruff 格式化和 lint、PEP 8 命名约定、类型注解、Google 风格 docstring 以及项目级静态检查配置。
 examples_zh:
   - "帮我配置这个项目的 ruff 和 mypy，并统一代码风格"
   - "给这些函数补充符合 Google 风格的 docstring 和类型注解"
-examples_ar:
-  - "استخدم أسلوب كود Python لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب كود Python على مشروعي الحالي"
 ---
 
 # Python Code Style & Documentation

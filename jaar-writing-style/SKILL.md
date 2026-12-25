@@ -1,6 +1,5 @@
 ---
 name: "jaar-writing-style"
-name_ar: "JAAR: أسلوب الكتابة"
 description: >-
   Use when drafting or polishing the prose of a Journal of the American Academy of Religion (JAAR) article so it is clear, analytic, gender-neutral, and readable across the study of religion. Improves scholarly prose; it does not invent content. For reference formatting use jaar-citation-and-style.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jaar
   - style
@@ -17,14 +15,10 @@ examples:
   - Use jaar writing style for this task
   - Help me apply jaar writing style to my current project
 name_zh: "《Journal of the American Academy of Religion》写作风格"
-description_ar: "يُستخدم عند صياغة أو تنقيح نثر مقال في مجلة الجمعية الأمريكية لأكاديمية الدين (JAAR) ليكون واضحًا وتحليليًا ومحايدًا جنسانيًا ومقروءًا عبر دراسة الدين. يحسّن النثر العلمي، ولا يبتكر المحتوى. لتنسيق المراجع استخدم jaar-citation-and-style."
 description_zh: "润色 JAAR 论文的行文，使其清晰、有分析性、性别中立，并让本领域之外的宗教学者也能顺畅阅读：让文字承载论证而非只做介绍，界定术语，遵守中性语言、连续逗号和外来词斜体等刊物惯例；参考文献格式另用引文技能。"
 examples_zh:
   - "帮我按 JAAR 的行文习惯润色这篇宗教学论文，让别的传统的学者也能读懂"
   - "帮我把 JAAR 稿件的引言和结论改得更清晰，顺便检查性别中立用语"
-examples_ar:
-  - "استخدم JAAR: أسلوب الكتابة لهذه المهمة"
-  - "ساعدني في تطبيق JAAR: أسلوب الكتابة على مشروعي الحالي"
 ---
 
 # Writing Style (jaar-writing-style)

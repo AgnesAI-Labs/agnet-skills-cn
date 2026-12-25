@@ -1,6 +1,5 @@
 ---
 name: supabase-postgres-best-practices
-name_ar: "أفضل ممارسات Supabase Postgres"
 description: >-
   Postgres best practices maintained by Supabase, for Postgres running anywhere.
   Load this skill BEFORE writing or changing anything that lives in a Postgres
@@ -19,7 +18,6 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - supabase
   - postgres
@@ -29,15 +27,11 @@ examples:
   - Use supabase postgres best practices for this task
   - Help me apply supabase postgres best practices to my current project
 name_zh: "Supabase Postgres 最佳实践"
-description_ar: "أفضل ممارسات Postgres التي تصونها Supabase، لأي Postgres يعمل في أي مكان. حمّل هذه المهارة قبل كتابة أو تغيير أي شيء يعيش في قاعدة بيانات Postgres: إنشاء الجداول والأعمدة أو تعديلها (بما في ذلك اختيار أنواع الأعمدة)، وتصميم المخطط، والترحيلات وملفات المخطط التصريحية، وسياسات RLS والاختبارات التي تتحقق منها، والفهارس، والمشغّلات، ودوال قاعدة البيانات، والطوابير والمهام المجدولة (pg_cron وpgmq)، والبحث المتجهي/الدلالي (pgvector)، واستعادة النسخ الاحتياطية (pg_restore) أو استيراد البيانات. حمّلها أيضًا عند تشخيص الاستعلامات البطيئة أو استهلاك CPU العالي أو المهلات أو خطط EXPLAIN أو استنفاد الاتصالات أو القفل أو الانتفاخ (bloat) أو الصفوف الظاهرة للمستخدم أو المستأجر الخطأ. هذا ليس دليل أداء فقط — مهام المخطط والترحيل والأمان وتأليف SQL تحتاج هذه القواعد أيضًا، حتى لتغيير عمود واحد أو استعلام واحد."
 description_zh: >-
   Supabase 维护的 Postgres 通用最佳实践，覆盖表结构与列类型设计、迁移、RLS 策略、索引、队列与定时任务、pgvector 语义搜索及慢查询诊断。
 examples_zh:
   - "帮我按 Supabase 最佳实践设计 users 表的 RLS 策略"
   - "这条 Postgres 查询很慢，用 EXPLAIN 分析并给出索引优化建议"
-examples_ar:
-  - "استخدم أفضل ممارسات Supabase Postgres لهذه المهمة"
-  - "ساعدني في تطبيق أفضل ممارسات Supabase Postgres على مشروعي الحالي"
 ---
 
 # Supabase Postgres Best Practices

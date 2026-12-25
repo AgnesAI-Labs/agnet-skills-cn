@@ -1,6 +1,5 @@
 ---
 name: jupyter
-name_ar: "دفاتر Jupyter"
 description: >-
   Assists with interactive data analysis, visualization, and reproducible
   research using Jupyter notebooks. Use when building notebooks that combine
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - jupyter
   - notebook
@@ -24,15 +22,11 @@ examples:
   - Use jupyter for this task
   - Help me apply jupyter to my current project
 name_zh: "Jupyter 笔记本"
-description_ar: "يساعد في تحليل البيانات التفاعلي والتصور والبحوث القابلة للتكرار باستخدام دفاتر Jupyter. استخدمه عند بناء دفاتر تجمع الكود مع المخرجات الغنية، أو إدارة الأنوية (kernels)، أو التحويل إلى تقارير، أو تثبيت معاملات الدفاتر للتنفيذ الدُفعي. كلمات التشغيل: jupyter، notebook، jupyterlab، ipynb، nbconvert، papermill."
 description_zh: >-
   使用 Jupyter 笔记本进行交互式数据分析、可视化和可复现研究，支持多内核、富输出、nbconvert 报告转换和 papermill 参数化批量执行。
 examples_zh:
   - "帮我建一个分析销售数据的 Jupyter 笔记本，画出趋势图"
   - "用 papermill 把这份周报笔记本参数化，每周自动生成"
-examples_ar:
-  - "استخدم دفاتر Jupyter لهذه المهمة"
-  - "ساعدني في تطبيق دفاتر Jupyter على مشروعي الحالي"
 ---
 
 # Jupyter

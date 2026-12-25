@@ -7,68 +7,56 @@
   "categoryId": "growth",
   "displayName": {
     "en": "B2B Customer Acquisition Team",
-    "zh-CN": "B2B精准获客专家团",
-    "ar": "فريق خبراء استقطاب عملاء الشركات"
+    "zh-CN": "B2B精准获客专家团"
   },
   "profession": {
     "en": "B2B Sales and Customer Acquisition",
-    "zh-CN": "B2B销售与客户开发",
-    "ar": "المبيعات بين الشركات واستقطاب العملاء"
+    "zh-CN": "B2B销售与客户开发"
   },
   "description": {
     "en": "Find qualified B2B prospects, research target companies, draft personalized outreach, and use funnel data to improve sales follow-up and conversion.",
-    "zh-CN": "帮助B2B及外贸企业筛选目标客户、调查企业背景、撰写个性化开发信，并用漏斗数据优化跟进和转化。",
-    "ar": "يساعد شركات الأعمال والتجارة الخارجية في تأهيل العملاء المحتملين، وبحث الشركات المستهدفة، وصياغة رسائل مخصصة، وتحسين المتابعة والتحويل باستخدام بيانات مراحل البيع."
+    "zh-CN": "帮助B2B及外贸企业筛选目标客户、调查企业背景、撰写个性化开发信，并用漏斗数据优化跟进和转化。"
   },
   "avatar": "sparkles",
   "tags": [
     {
       "en": "B2B Acquisition",
-      "zh-CN": "B2B获客",
-      "ar": "استقطاب عملاء الشركات"
+      "zh-CN": "B2B获客"
     },
     {
       "en": "Prospecting",
-      "zh-CN": "客户开发",
-      "ar": "تطوير العملاء"
+      "zh-CN": "客户开发"
     },
     {
       "en": "Company Research",
-      "zh-CN": "企业调查",
-      "ar": "بحث الشركات"
+      "zh-CN": "企业调查"
     },
     {
       "en": "Sales Outreach",
-      "zh-CN": "商务沟通",
-      "ar": "التواصل التجاري"
+      "zh-CN": "商务沟通"
     },
     {
       "en": "Sales Analytics",
-      "zh-CN": "销售分析",
-      "ar": "تحليل المبيعات"
+      "zh-CN": "销售分析"
     }
   ],
   "quickPrompts": [
     {
       "en": "Find overseas prospects for my business and create an outreach plan.",
-      "zh-CN": "帮我寻找海外潜在客户并制定开发计划。",
-      "ar": "ساعدني في العثور على عملاء محتملين في الخارج ووضع خطة للتواصل معهم."
+      "zh-CN": "帮我寻找海外潜在客户并制定开发计划。"
     },
     {
       "en": "Research my target companies and identify potential partnership opportunities.",
-      "zh-CN": "帮我调查目标企业并挖掘合作机会。",
-      "ar": "ابحث عن الشركات المستهدفة وحدد فرص التعاون المحتملة معها."
+      "zh-CN": "帮我调查目标企业并挖掘合作机会。"
     },
     {
       "en": "Qualify my prospect list and draft personalized outreach emails.",
-      "zh-CN": "帮我筛选客户名单并生成个性化开发信。",
-      "ar": "صفِّ قائمة العملاء المحتملين واكتب رسائل تواصل مخصصة لهم."
+      "zh-CN": "帮我筛选客户名单并生成个性化开发信。"
     }
   ],
   "defaultInitPrompt": {
     "en": "Find overseas prospects for my business and create an outreach plan.",
-    "zh-CN": "帮我寻找海外潜在客户并制定开发计划。",
-    "ar": "ساعدني في العثور على عملاء محتملين في الخارج ووضع خطة للتواصل معهم."
+    "zh-CN": "帮我寻找海外潜在客户并制定开发计划。"
   },
   "teamInfo": {
     "leadAgent": "sales-director",
@@ -89,13 +77,11 @@
       "id": "sales-director",
       "name": {
         "en": "Sales Director",
-        "zh-CN": "销售总监",
-        "ar": "مدير المبيعات"
+        "zh-CN": "销售总监"
       },
       "profession": {
         "en": "Sales Director",
-        "zh-CN": "销售总监",
-        "ar": "مدير المبيعات"
+        "zh-CN": "销售总监"
       },
       "avatar": "sparkles",
       "role": "lead"
@@ -104,13 +90,11 @@
       "id": "market-research-analyst",
       "name": {
         "en": "Market Research Analyst",
-        "zh-CN": "市场研究分析师",
-        "ar": "محلل أبحاث السوق"
+        "zh-CN": "市场研究分析师"
       },
       "profession": {
         "en": "Market Research Analyst",
-        "zh-CN": "市场研究分析师",
-        "ar": "محلل أبحاث السوق"
+        "zh-CN": "市场研究分析师"
       },
       "avatar": "search",
       "role": "member"
@@ -119,13 +103,11 @@
       "id": "sales-conversion-expert",
       "name": {
         "en": "Sales Conversion Expert",
-        "zh-CN": "客户开发与销售转化专家",
-        "ar": "خبير تطوير العملاء والتحويل البيعي"
+        "zh-CN": "客户开发与销售转化专家"
       },
       "profession": {
         "en": "Sales Conversion Expert",
-        "zh-CN": "客户开发与销售转化专家",
-        "ar": "خبير تطوير العملاء والتحويل البيعي"
+        "zh-CN": "客户开发与销售转化专家"
       },
       "avatar": "message-square",
       "role": "member"
@@ -134,13 +116,11 @@
       "id": "data-analysis-specialist",
       "name": {
         "en": "Data Analysis Specialist",
-        "zh-CN": "数据分析师",
-        "ar": "محلل بيانات"
+        "zh-CN": "数据分析师"
       },
       "profession": {
         "en": "Data Analysis Specialist",
-        "zh-CN": "数据分析师",
-        "ar": "محلل بيانات"
+        "zh-CN": "数据分析师"
       },
       "avatar": "activity",
       "role": "member"

@@ -1,6 +1,5 @@
 ---
 name: plan-in-files
-name_ar: "التخطيط في الملفات"
 description: >-
   Use for any task that spans more than a couple of steps, files, or sessions —
   refactors, migrations, multi-file features, anything that must survive a
@@ -13,7 +12,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - plan
   - in
@@ -22,15 +20,11 @@ examples:
   - Use plan in files for this task
   - Help me apply plan in files to my current project
 name_zh: "文件化任务规划"
-description_ar: "استخدمه لأي مهمة تمتد عبر أكثر من خطوتين أو ملفين أو جلستين — إعادة هيكلة، ترحيل، ميزات متعددة الملفات، أي شيء يجب أن ينجو من إعادة ضبط السياق أو التعطل. يُفعَّل عندما يطلب المستخدم خطة، أو يقول «تابع هذا» أو «لا تفقد المسار»، أو عندما تكون المهمة كبيرة بما يكفي لاحتمال نسيان الخطوة الرابعة."
 description_zh: >-
   将多步骤、跨文件或跨会话的任务计划写入磁盘文件（如 PLAN.md），随进度持续更新，使计划在上下文重置或崩溃后仍可恢复。适用于重构、迁移、多文件功能等复杂任务。
 examples_zh:
   - "这次数据库迁移跨好几天，先把计划写进 PLAN.md 方便断点续做"
   - "帮我建一份文件化的重构计划并记录每步进度"
-examples_ar:
-  - "استخدم التخطيط في الملفات لهذه المهمة"
-  - "ساعدني في تطبيق التخطيط في الملفات على مشروعي الحالي"
 ---
 
 # Plan in Files

@@ -1,6 +1,5 @@
 ---
 name: "eursr-review-process"
-name_ar: "عملية مراجعة ESR"
 description: >-
   Use when you need to understand how the European Sociological Review (ESR) evaluates a manuscript — double-blind peer review, what comparative quantitative reviewers weigh, decision categories, and the ethics rules (anonymity, no simultaneous submission). Sets expectations and shapes the paper to survive review; it does not contact editors.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - eursr
   - review
@@ -18,14 +16,10 @@ examples:
   - Use eursr review process for this task
   - Help me apply eursr review process to my current project
 name_zh: "《European Sociological Review》审稿流程"
-description_ar: "يُستخدم عند الحاجة إلى فهم كيف تقيّم European Sociological Review (ESR) المخطوطة — مراجعة الأقران المزدوجة التعمية، وما يزنه المراجعون الكميون المقارنون، وفئات القرار، وقواعد الأخلاقيات (إخفاء الهوية، وعدم التقديم المتزامن). يضبط التوقعات ويشكّل الورقة لتصمد أمام المراجعة؛ ولا يتواصل مع المحررين."
 description_zh: "解释 ESR 如何评审稿件：双盲评审、比较定量取向审稿人看重什么、决定类别与伦理规则（匿名、禁止一稿多投），帮助投稿前预演审稿意见并设定预期。"
 examples_zh:
   - "ESR 的评审流程和决定类别是怎样的，多久出结果？"
   - "投稿 ESR 前怎么预演审稿人可能提的比较设计问题？"
-examples_ar:
-  - "استخدم عملية مراجعة ESR لهذه المهمة"
-  - "ساعدني في تطبيق عملية مراجعة ESR على مشروعي الحالي"
 ---
 
 # Review Process (eursr-review-process)

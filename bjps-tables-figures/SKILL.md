@@ -1,6 +1,5 @@
 ---
 name: "bjps-tables-figures"
-name_ar: "جداول ورسوم BJPS"
 description: >-
   Use when building tables and figures for a British Journal of Political Science (BJPS) manuscript so exhibits are self-contained, accessible, fit Cambridge's size limits, and earn their place under the word budget. Designs exhibits; it does not run the analysis.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - bjps
   - tables
@@ -18,14 +16,10 @@ examples:
   - Use bjps tables figures for this task
   - Help me apply bjps tables figures to my current project
 name_zh: "《British Journal of Political Science》图表制作"
-description_ar: "تُستخدم عند إعداد الجداول والرسوم لمخطوطة British Journal of Political Science (BJPS) بحيث تكون المعروضات مكتفية ذاتيًا ومتاحة وتناسب حدود حجم Cambridge وتستحق مكانها ضمن ميزانية الكلمات. تصميم المعروضات؛ ولا ينفذ التحليل."
 description_zh: "为 British Journal of Political Science 稿件设计自洽易读的图表，兼顾 Cambridge 的尺寸限制（表格约 190×120 mm、图约 200×133 mm 且 ≥300 dpi）和字数预算。"
 examples_zh:
   - "帮我按 Cambridge 尺寸要求调整 BJPS 论文的结果表格和图"
   - "BJPS 图表占用字数预算，我该保留哪些核心图表？"
-examples_ar:
-  - "استخدم جداول ورسوم BJPS لهذه المهمة"
-  - "ساعدني في تطبيق جداول ورسوم BJPS على مشروعي الحالي"
 ---
 
 # Tables & Figures (bjps-tables-figures)

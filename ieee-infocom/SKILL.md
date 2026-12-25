@@ -1,6 +1,5 @@
 ---
 name: "ieee-infocom"
-name_ar: "مؤتمر IEEE INFOCOM"
 description: >-
   Use when targeting IEEE INFOCOM (INFOCOM) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for networking.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ieee
   - infocom
@@ -17,14 +15,10 @@ examples:
   - Use ieee infocom for this task
   - Help me apply ieee infocom to my current project
 name_zh: "IEEE INFOCOM 投稿适配"
-description_ar: "استخدمه عند الاستهداف لمؤتمر IEEE INFOCOM (INFOCOM) أو عند تحديد ما إذا كانت مخطوطة علوم حاسوب تناسب هذه المنصة. يرمّز ملاءمة المؤتمر وتأطيره ومعيار الأدلة وفحوص دورة التقديم وموقف الرد ومخاطر الرفض المكتبي للشبكات."
 description_zh: "判断计算机网络论文能否投 IEEE INFOCOM，关注通信、网络协议、性能、无线与分布式网络算法，要求扎实的解析或实证性能证据，并涵盖选题框架、周期核查、审稿回复策略和直接拒稿风险。"
 examples_zh:
   - "这篇无线网络调度算法论文适合投 INFOCOM 吗？"
   - "按 INFOCOM 的审稿口味检查我的性能评估够不够"
-examples_ar:
-  - "استخدم مؤتمر IEEE INFOCOM لهذه المهمة"
-  - "ساعدني في تطبيق مؤتمر IEEE INFOCOM على مشروعي الحالي"
 ---
 
 # IEEE INFOCOM (INFOCOM)

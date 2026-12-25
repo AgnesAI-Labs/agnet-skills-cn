@@ -1,23 +1,17 @@
 ---
 name: ads
-name_ar: "الإعلانات المدفوعة"
 name_zh: "付费投放策略"
-description_ar: "يُستخدم عندما يريد المستخدم تخطيط إعلانات مدفوعة على Google وMeta وLinkedIn أو تشغيلها أو إصلاحها، أو يطلب حكمًا عليها: هل الإعلانات تستحق؟ أي قناة أو تقسيم ميزانية؟ لماذا ارتفع CPA؟ أوقف الحملة أم أبقها؟ ينتهي بوقائع وفرضيات وبيانات ناقصة؛ ويُسمّي المدخلات غير المتاحة MISSING بدل التقدير. لكتابة الإعلان راجع ad-creative. للبكسلات وCAPI راجع conversion-tracking. لصفحات الهبوط راجع cro."
 description: "When the user wants to plan, run, or fix paid ads on Google, Meta, and LinkedIn, or asks a judgement call on them: are ads worth it, which channel or budget split, why CPA rose, kill or keep a campaign. End with facts, hypotheses, and missing data; label unavailable inputs MISSING instead of estimating. For ad copy, see ad-creative. For pixels and CAPI, see conversion-tracking. For landing pages, see cro."
 description_zh: "规划、执行和修复 Google、Meta、LinkedIn 的付费投放，并回答渠道选择、预算分配、CPA 上涨归因等判断类问题。缺少的数据会标注 MISSING 而不是估算。在讨论付费获客策略时使用。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 examples:
   - "Are Google ads worth it for us?"
   - "Why did our CPA rise this month?"
 examples_zh:
   - "我们做 Google 广告值不值？"
   - "这个月 CPA 为什么涨了？"
-examples_ar:
-  - "هل إعلانات Google تستحق كلفتها لنا؟"
-  - "لماذا ارتفعت تكلفة اكتساب العملاء (CPA) لدينا هذا الشهر؟"
 author: Corey Haines
 version: 2.7.9
 tags:

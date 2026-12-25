@@ -1,6 +1,5 @@
 ---
 name: "rje-review-process"
-name_ar: "عملية المراجعة لـ RJE"
 description: >-
   Use to understand and plan around The RAND Journal of Economics (RJE) review pipeline — the upfront editor screen (possible desk reject), peer review by two anonymous referees, and a final read by the handling Editor. Sets expectations and shapes a submission that clears the first screen.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - rje
   - review
@@ -18,14 +16,10 @@ examples:
   - Use rje review process for this task
   - Help me apply rje review process to my current project
 name_zh: "《The RAND Journal of Economics》审稿流程"
-description_ar: "استخدمه لفهم مسار المراجعة في The RAND Journal of Economics (RJE) والتخطيط وفقه — فرز المحرر المسبق (رفض مكتبي محتمل)، ومراجعة الأقران من محكمين مجهولين اثنين، وقراءة نهائية من المحرر المسؤول. يضع التوقعات ويشكّل تقديمًا يجتاز الفرز الأول."
 description_zh: "解释《The RAND Journal of Economics》（RJE）的审稿流水线：先由编辑初筛（可能直接拒稿），再由两位匿名审稿人评审，最后处理编辑终审，帮助判断桌拒风险并前置亮点。"
 examples_zh:
   - "RJE 投稿之后会经历什么流程？"
   - "帮我评估这篇 RJE 稿件在编辑初筛阶段被直接拒稿的风险"
-examples_ar:
-  - "استخدم عملية المراجعة لـ RJE لهذه المهمة"
-  - "ساعدني في تطبيق عملية المراجعة لـ RJE على مشروعي الحالي"
 ---
 
 # Review Process (rje-review-process)

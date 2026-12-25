@@ -1,6 +1,5 @@
 ---
 name: "performing-graphql-security-assessment"
-name_ar: "تقييم أمان GraphQL"
 description: >-
   Assessing GraphQL API endpoints for introspection leaks, injection attacks, authorization flaws, and denial-of-service vulnerabilities during authorized security tests.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - graphql
   - security
@@ -18,14 +16,10 @@ examples:
   - Use performing graphql security assessment for this task
   - Help me apply performing graphql security assessment to my current project
 name_zh: "GraphQL 安全评估"
-description_ar: "تقييم نقاط نهاية GraphQL API لتسريبات الاستبطان وهجمات الحقن وعيوب التفويض وثغرات رفض الخدمة أثناء اختبارات أمنية مصرّح بها."
 description_zh: "在授权安全测试中评估 GraphQL API 的内省信息泄露、注入攻击、授权缺陷与拒绝服务漏洞，覆盖 SPA 与移动端后端、GraphQL 网关及联邦架构等场景。"
 examples_zh:
   - "对这套 React 前端调用的 GraphQL API 做一轮安全评估"
   - "用 InQL 扫描 GraphQL 端点，检查字段级授权和注入问题"
-examples_ar:
-  - "استخدم تقييم أمان GraphQL لهذه المهمة"
-  - "ساعدني في تطبيق تقييم أمان GraphQL على مشروعي الحالي"
 ---
 
 # Performing GraphQL Security Assessment

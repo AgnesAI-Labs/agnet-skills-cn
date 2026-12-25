@@ -1,21 +1,14 @@
 ---
 name: table-extractor
-description_ar: "استخرج الجداول من المستندات وملفات PDF وحوّلها إلى Excel أو CSV."
-name_ar: "مستخرج الجداول"
 description: '>'
 description_zh: 从文档里提取表格
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 examples_zh:
   - 从这份文档里把表格提取出来
   - 把 PDF 里的表格转成 Excel
   - 提取这份报告中的所有表格
-examples_ar:
-  - "استخرج الجداول من هذا المستند"
-  - "حوّل جداول PDF إلى Excel"
-  - "اسحب كل الجداول من هذا التقرير"
 examples:
   - Extract the tables from this document
   - Convert the PDF tables to Excel

@@ -1,6 +1,5 @@
 ---
 name: "testing-for-xml-injection-vulnerabilities"
-name_ar: "اختبار ثغرات حقن XML"
 description: >-
   Test web applications for XML injection vulnerabilities including XXE, XPath injection, and XML entity attacks to identify data exposure and server-side request forgery risks.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - xml
   - injection
@@ -18,14 +16,10 @@ examples:
   - Use testing for xml injection vulnerabilities for this task
   - Help me apply testing for xml injection vulnerabilities to my current project
 name_zh: "XML 注入漏洞测试"
-description_ar: "يختبر تطبيقات الويب بحثًا عن ثغرات حقن XML بما في ذلك XXE وحقن XPath وهجمات كيانات XML لتحديد مخاطر كشف البيانات وتزوير الطلبات من جانب الخادم (SSRF)."
 description_zh: "测试处理 XML 输入的应用（SOAP API、XML-RPC、文件上传等）中的 XXE、XPath 注入和 XML 实体攻击，识别数据泄露与服务端请求伪造风险，涵盖 SAML 和 XML 导入功能。"
 examples_zh:
   - "这个接口接收 application/xml，帮我测试 XXE 能不能读取服务器文件"
   - "测试 SOAP 服务有没有 XPath 注入和 XML 实体扩展攻击"
-examples_ar:
-  - "استخدم اختبار ثغرات حقن XML لهذه المهمة"
-  - "ساعدني في تطبيق اختبار ثغرات حقن XML على مشروعي الحالي"
 ---
 
 # Testing for XML Injection Vulnerabilities

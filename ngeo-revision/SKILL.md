@@ -1,6 +1,5 @@
 ---
 name: "ngeo-revision"
-name_ar: "مراجعة Nature Geoscience"
 description: >-
   Use when responding to Nature Geoscience referee reports or editor decisions — point-by-point reply, resubmission, and the Nature Portfolio appeal route. Structures the response and revision; does not redraft the science from scratch.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ngeo
   - revision
@@ -17,14 +15,10 @@ examples:
   - Use ngeo revision for this task
   - Help me apply ngeo revision to my current project
 name_zh: "《Nature Geoscience》审稿回复"
-description_ar: "استخدمه عند الرد على تقارير محكّمي Nature Geoscience أو قرارات المحرر — رد نقطة بنقطة، وإعادة تقديم، ومسار الاستئناف في Nature Portfolio. يبني هيكل الرد والمراجعة؛ ولا يعيد صياغة العلم من الصفر."
 description_zh: "收到 Nature Geoscience 审稿意见或编辑决定后，撰写逐点回复、规划返修与重新投稿，并理清 Nature Portfolio 的申诉路径。技能按修改、拒稿但可重投、编辑直接拒稿等不同决定给出策略，特别处理该刊常见的技术质疑与“广泛兴趣不足”意见。"
 examples_zh:
   - "收到 Nature Geoscience 的审稿报告，帮我逐条起草回复和修改计划"
   - "编辑说工作有趣但不够广泛，该申诉、重投还是改投 Communications Earth & Environment？"
-examples_ar:
-  - "استخدم مراجعة Nature Geoscience لهذه المهمة"
-  - "ساعدني في تطبيق مراجعة Nature Geoscience على مشروعي الحالي"
 ---
 
 # Nature Geoscience Revision (ngeo-revision)

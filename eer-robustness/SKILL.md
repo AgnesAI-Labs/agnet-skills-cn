@@ -1,6 +1,5 @@
 ---
 name: "eer-robustness"
-name_ar: "متانة EER"
 description: >-
   Use when a European Economic Review (EER) result must be shown to survive specification, sample, measurement, and inference changes — the robustness battery referees demand. Builds the stress tests and organizes them; it does not establish the core identification or write the prose.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - eer
   - robustness
@@ -17,14 +15,10 @@ examples:
   - Use eer robustness for this task
   - Help me apply eer robustness to my current project
 name_zh: "《European Economic Review》稳健性检验"
-description_ar: "استخدمها عندما يجب إثبات أن نتيجة European Economic Review (EER) تصمد أمام تغييرات المواصفة والعينة والقياس والاستدلال — بطارية المتانة التي يطلبها المحكّمون. تبني اختبارات الضغط وتنظمها؛ ولا تثبت التحديد الأساسي أو تكتب النثر."
 description_zh: "为 European Economic Review 论文构建经得起审稿人检验的稳健性检验组合：围绕可能推翻结论的设定、样本、测量和推断变化做有针对性的压力测试并透明报告，而不是撒网式堆附录；不建立核心识别。"
 examples_zh:
   - "帮我给这篇 EER 论文设计一套有针对性的稳健性检验，回应审稿人对样本选择的质疑"
   - "我的 European Economic Review 结果担心聚类和多重检验问题，该补哪些检验？"
-examples_ar:
-  - "استخدم متانة EER لهذه المهمة"
-  - "ساعدني في تطبيق متانة EER على مشروعي الحالي"
 ---
 
 # Robustness & Sensitivity (eer-robustness)

@@ -1,6 +1,5 @@
 ---
 name: treatment-plans
-name_ar: "خطط العلاج"
 description: >-
   Formats and structurally validates local treatment-plan documentation after
   clinical decisions have already been supplied and verified by authorized
@@ -13,7 +12,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - treatment
   - plans
@@ -21,15 +19,11 @@ examples:
   - Use treatment plans for this task
   - Help me apply treatment plans to my current project
 name_zh: "治疗计划文档格式化"
-description_ar: "ينسّق ويتحقق هيكليًا من توثيق خطط العلاج المحلية بعد أن تكون القرارات السريرية قد قُدِّمت وتحقق منها مختصون مرخصون مخولون. يُستخدم لتتبع المصدر، وسجلات التدخل التي كتبها الأطباء، والأهداف ونقاط التفتيش، وسجلات القرار المشترك، وتسليمات المطابقة، وبوابات الإصدار — وليس لاتخاذ قرارات سريرية."
 description_zh: >-
   仅对已由持证专业人员作出并核验的临床决策进行本地治疗计划文档的格式化与结构校验，涵盖来源追溯、干预记录、目标与检查点、共同决策记录和发布门槛，不用于任何临床决策或诊断建议。
 examples_zh:
   - "把医生已确认的这份治疗方案按规范整理成带来源追溯的文档"
   - "检查我整理的治疗计划文档结构是否完整，是否符合发布前校验要求"
-examples_ar:
-  - "استخدم خطط العلاج لهذه المهمة"
-  - "ساعدني في تطبيق خطط العلاج على مشروعي الحالي"
 ---
 
 # Treatment-Plan Documentation

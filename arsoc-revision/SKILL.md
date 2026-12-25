@@ -1,6 +1,5 @@
 ---
 name: "arsoc-revision"
-name_ar: "مراجعة ARSoc"
 description: >-
   Use when responding to Editorial Committee and referee feedback on an Annual Review of Sociology (ARSoc) review — coverage gaps, balance/accuracy complaints, framework/structure asks, and accessibility. Drafts the response and revision plan; it does not run the delivery preflight (arsoc-submission) or redesign the spine from scratch (arsoc-organizing-framework).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - arsoc
   - revision
@@ -17,14 +15,10 @@ examples:
   - Use arsoc revision for this task
   - Help me apply arsoc revision to my current project
 name_zh: "《Annual Review of Sociology》修订与回复"
-description_ar: "يُستخدم عند الرد على ملاحظات اللجنة التحريرية والمحكمين بشأن مراجعة Annual Review of Sociology (ARSoc) — فجوات التغطية وشكاوى التوازن/الدقة وطلبات الإطار/البنية وإمكانية الوصول. يصوغ الرد وخطة المراجعة؛ ولا يجري الفحص النهائي للتسليم (arsoc-submission) أو يعيد تصميم العمود الفقري من الصفر (arsoc-organizing-framework)."
 description_zh: "回应《Annual Review of Sociology》编辑委员会和审稿人对综述的反馈：把覆盖缺口、平衡性、准确性、方法单一化和像列清单等意见分类处理，写出综述文章专用的逐条回复和修订计划。"
 examples_zh:
   - "社会学年度评论的审稿人说我漏了定性研究，帮我分类回应并写出修订回复"
   - "编辑要求我重新平衡定量和定性文献，回复信该怎么写？"
-examples_ar:
-  - "استخدم مراجعة ARSoc لهذه المهمة"
-  - "ساعدني في تطبيق مراجعة ARSoc على مشروعي الحالي"
 ---
 
 # Revision & Response for a Review (arsoc-revision)

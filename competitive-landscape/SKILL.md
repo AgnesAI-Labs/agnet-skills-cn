@@ -1,6 +1,5 @@
 ---
 name: competitive-landscape
-name_ar: "المشهد التنافسي"
 description: >-
   Analyze competition, identify differentiation opportunities, and develop
   winning market positioning strategies using Porter's Five Forces, Blue Ocean
@@ -13,7 +12,6 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - competitive
   - landscape
@@ -21,15 +19,11 @@ examples:
   - Use competitive landscape for this task
   - Help me apply competitive landscape to my current project
 name_zh: "竞品格局分析"
-description_ar: "حلّل المنافسة، وحدد فرص التمايز، وطوّر استراتيجيات تموضع سوقية رابحة باستخدام قوى بورتر الخمس واستراتيجية المحيط الأزرق وخرائط التموضع. استخدم هذه المهارة عند تقييم المنافسين، أو تقييم التموضع السوقي، أو تحديد المزايا التنافسية المستدامة، أو إعداد تحليل استراتيجية تنافسية لشركة ناشئة أو عرض مستثمر."
 description_zh: >-
   使用波特五力、蓝海战略和定位图等框架分析竞争格局，识别差异化机会并制定市场定位策略，适合创业公司或融资路演前的竞争分析。
 examples_zh:
   - "帮我画一个竞品定位图，找出还没人占领的细分市场"
   - "用波特五力分析一下我们所在的赛道，看看有没有可持续的竞争优势"
-examples_ar:
-  - "استخدم المشهد التنافسي لهذه المهمة"
-  - "ساعدني في تطبيق المشهد التنافسي على مشروعي الحالي"
 ---
 
 # Competitive Landscape Analysis

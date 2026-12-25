@@ -1,23 +1,17 @@
 ---
 name: sales-enablement
-name_ar: "تمكين البيع"
 name_zh: "销售赋能物料"
-description_ar: "عندما يريد المستخدم مواد بيعية، أو يسأل عما يُعطى لبطل أو مندوب، أو كيف يجيب على اعتراض أو يبني الحجة: عروض تقديمية، وملخصات صفحة واحدة، ومعالجة الاعتراضات، وسكربتات العروض، ومسارات الحديث، وبطاقات المعارك، والمقترحات، وتحليل الفوز/الخسارة. لصفحات المقارنة العامة راجع competitors. لبحوث المشترين راجع customer-research. لنصوص الموقع راجع copywriting. للرسائل الباردة راجع cold-email. للعرض راجع offers."
 description: "When the user wants sales collateral, or asks what to give a champion or rep, or how to answer an objection or make the case: decks, one-pagers, objection handling, demo scripts, talk tracks, battle cards, proposals, win-loss. For public comparison pages, see competitors. For buyer research, see customer-research. For website copy, see copywriting. For cold emails, see cold-email. For the offer, see offers."
 description_zh: "制作销售赋能物料：deck、一页纸、异议应对、演示脚本、话术、作战卡、方案书与输赢复盘，回答该给 champion 什么、怎么回异议。做销售物料时使用；公开对比页走 competitors。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 examples:
   - "Build a battle card for this competitor"
   - "Write the demo script for our AE team"
 examples_zh:
   - "给这个竞品做一张作战卡"
   - "给销售写一份演示脚本"
-examples_ar:
-  - "أنشئ بطاقة معركة لهذا المنافس"
-  - "اكتب سكربت العرض لفريق AE لدينا"
 author: Corey Haines
 version: 2.4.4
 tags:

@@ -1,6 +1,5 @@
 ---
 name: yazi
-name_ar: "مدير ملفات الطرفية Yazi"
 description: >-
   Yazi is a fast terminal file manager written in Rust with asynchronous I/O,
   file previews, tabs, bulk selection and Lua plugins. Use it when the user asks
@@ -15,7 +14,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - yazi
   - file-manager
@@ -26,15 +24,11 @@ examples:
   - Use yazi for this task
   - Help me apply yazi to my current project
 name_zh: "Yazi 终端文件管理器"
-description_ar: "Yazi مدير ملفات سريع للطرفية مكتوب بلغة Rust مع إدخال/إخراج غير متزامن، ومعاينات للملفات، وتبويبات، وتحديد جماعي، وإضافات Lua. يُستخدم عندما يطلب المستخدم «تثبيت yazi»، «إعداد مدير ملفات طرفية»، «جعل yazi يغيّر مجلد الصدفة عند الخروج»، «تكوين اختصارات yazi»، «إضافة إضافة yazi»، «عرض حالة git في yazi»، أو «معاينة الصور وملفات PDF في الطرفية». يغطي تثبيت ثنائيات yazi وya، والأدوات المساعدة الاختيارية، وملف الغلاف `y`، وyazi.toml، وkeymap.toml، وinit.lua، و`ya pkg`."
 description_zh: >-
   Yazi 是 Rust 编写的高速终端文件管理器，支持异步 I/O、文件预览、标签页、批量选择和 Lua 插件。适合安装配置 Yazi 与 ya、编写 yazi.toml 和 keymap.toml、通过 ya pkg 管理插件，以及让退出后 shell 自动跟随目录。
 examples_zh:
   - "帮我在新装的 Ubuntu 上装好 Yazi，并配置退出后 shell 自动切换目录"
   - "在 yazi.toml 里开启自然排序和隐藏文件显示，再加一个 Downloads 快捷入口"
-examples_ar:
-  - "استخدم مدير ملفات الطرفية Yazi لهذه المهمة"
-  - "ساعدني في تطبيق مدير ملفات الطرفية Yazi على مشروعي الحالي"
 ---
 
 # Yazi — terminal file manager with previews and plugins

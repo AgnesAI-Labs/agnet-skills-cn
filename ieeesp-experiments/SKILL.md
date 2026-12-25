@@ -1,6 +1,5 @@
 ---
 name: "ieeesp-experiments"
-name_ar: "تجارب IEEE S&P"
 description: >-
   Use when designing or auditing the evaluation of an IEEE S&P (Oakland) paper, including end-to-end attack demonstration, adaptive-adversary evaluation of defenses, measurement sampling and validity, baselines and ablations, statistical reporting of attack success, and the ethics constraints that shape what experiments are permissible.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ieeesp
   - experiments
@@ -17,14 +15,10 @@ examples:
   - Use ieeesp experiments for this task
   - Help me apply ieeesp experiments to my current project
 name_zh: "IEEE S&P 实验设计"
-description_ar: "استخدمه عند تصميم أو تدقيق تقييم ورقة IEEE S&P (Oakland)، بما في ذلك عرض الهجوم الشامل، وتقييم الدفاعات ضد خصم تكيفي، وأخذ عينات القياس وصلاحيتها، وخطوط الأساس والاستئصال، والإبلاغ الإحصائي عن نجاح الهجوم، وقيود الأخلاقيات التي تشكّل ما التجارب المسموحة."
 description_zh: "设计或审查 IEEE S&P 论文的评估：攻击需给出针对真实目标的端到端演示，防御需对抗知道设计的自适应攻击者并报告开销，同时涵盖测量抽样、基线消融、攻击成功率统计和实验的伦理边界。"
 examples_zh:
   - "按 IEEE S&P 的标准检查我的防御评估有没有考虑自适应攻击者"
   - "我的漏洞测量研究抽样方式会被审稿人挑毛病吗？帮我看一下"
-examples_ar:
-  - "استخدم تجارب IEEE S&P لهذه المهمة"
-  - "ساعدني في تطبيق تجارب IEEE S&P على مشروعي الحالي"
 ---
 
 # IEEE S&P Experiments

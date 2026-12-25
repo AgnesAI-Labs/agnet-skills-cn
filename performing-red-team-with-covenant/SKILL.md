@@ -1,6 +1,5 @@
 ---
 name: "performing-red-team-with-covenant"
-name_ar: "الفريق الأحمر بـ Covenant"
 description: >-
   Conducts red team operations using the Covenant C2 framework for authorized adversary simulation, covering listener setup, grunt deployment, task execution, and lateral movement tracking. Use when standing up or operating a Covenant command-and-control server for an authorized red team engagement.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - red
   - team
@@ -18,14 +16,10 @@ examples:
   - Use performing red team with covenant for this task
   - Help me apply performing red team with covenant to my current project
 name_zh: "Covenant C2 红队操作"
-description_ar: "يجري عمليات فريق أحمر باستخدام إطار Covenant C2 لمحاكاة الخصم المصرّح بها، بما يغطي إعداد المستمعين ونشر grunts وتنفيذ المهام وتتبع الحركة الجانبية. استخدمه عند إنشاء أو تشغيل خادم قيادة وتحكم Covenant لـ مهمة فريق أحمر مصرّح به."
 description_zh: "使用 Covenant C2 框架开展授权对手模拟，通过其 REST API 配置 HTTP/HTTPS 监听器、生成 launcher、部署 grunt、在受控主机执行任务并跟踪横向移动。"
 examples_zh:
   - "用 Covenant 的 REST API 创建一个 HTTPS 监听器并生成 PowerShell launcher"
   - "在 Covenant 里部署 grunt 到目标主机并跟踪执行的任务和横向移动"
-examples_ar:
-  - "استخدم الفريق الأحمر بـ Covenant لهذه المهمة"
-  - "ساعدني في تطبيق الفريق الأحمر بـ Covenant على مشروعي الحالي"
 ---
 # Performing Red Team Operations with Covenant C2
 

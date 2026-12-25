@@ -1,6 +1,5 @@
 ---
 name: ai-sdk
-name_ar: "AI SDK"
 description: >-
   The Vercel AI SDK is a TypeScript toolkit for calling LLMs from Node.js,
   Next.js, Nuxt, SvelteKit and edge runtimes through one API. It covers text
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - vercel
   - llm
@@ -25,15 +23,11 @@ examples:
   - Use ai sdk for this task
   - Help me apply ai sdk to my current project
 name_zh: "Vercel AI SDK 开发"
-description_ar: "Vercel AI SDK مجموعة أدوات TypeScript لاستدعاء نماذج LLM من Node.js وNext.js وNuxt وSvelteKit وبيئات الحوسبة الطرفية عبر API واحد. يغطي توليد النص، والبث، والمخرجات المنظمة بـ Zod، واستدعاء الأدوات، والوكلاء (ToolLoopAgent)، وواجهات الدردشة بـ useChat. يُستخدم عند طلب «add AI to my Next.js app» أو «stream a chat response» أو «get typed JSON from an LLM» أو «switch between OpenAI, Anthropic and Gemini» أو «build a tool-calling agent»."
 description_zh: >-
   Vercel AI SDK 是用于在 Node.js、Next.js、Nuxt、SvelteKit 和边缘运行时中调用大语言模型的 TypeScript 工具包，覆盖流式输出、Zod 结构化结果、工具调用、代理和聊天界面。
 examples_zh:
   - "用 Vercel AI SDK 给 Next.js 应用加流式聊天和工具调用"
   - "帮我把客服工单分类改成调用大语言模型并返回带类型的 Zod JSON 结构"
-examples_ar:
-  - "استخدم AI SDK لهذه المهمة"
-  - "ساعدني في تطبيق AI SDK على مشروعي الحالي"
 ---
 
 # Vercel AI SDK — Build AI-Powered Apps in TypeScript

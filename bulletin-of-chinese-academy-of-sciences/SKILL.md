@@ -1,6 +1,5 @@
 ---
 name: "bulletin-of-chinese-academy-of-sciences"
-name_ar: "نشرة الأكاديمية الصينية للعلوم"
 description: >-
   Use when targeting 《中国科学院院刊》(Bulletin of Chinese Academy of Sciences — 中国科学院主管主办的战略与决策研究智库月刊, 1986 年创刊, 国家科学思想库核心媒体) or deciding whether a Chinese S&T-strategy/policy manuscript fits this venue. Encodes the journal's fit, framing, think-tank house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - bulletin
   - chinese
@@ -19,14 +17,10 @@ examples:
   - Use bulletin of chinese academy of sciences for this task
   - Help me apply bulletin of chinese academy of sciences to my current project
 name_zh: "《中国科学院院刊》选刊定位"
-description_ar: "تُستخدم عند استهداف 《中国科学院院刊》(Bulletin of Chinese Academy of Sciences — مجلة شهرية لمركز الفكر للبحث الاستراتيجي والقرارات، تديرها وتنشرها الأكاديمية الصينية للعلوم، تأسست 1986، وهي المنصة الإعلامية الأساسية لبنك الفكر العلمي الوطني) أو تحديد ما إذا كانت مخطوطة استراتيجية/سياسة صينية للعلوم والتكنولوجيا تناسب هذه الجهة. ترمّز ملاءمة المجلة والتأطير وأسلوب مركز الفكر وإعادة الفحص الرسمي قبل الإرسال واستدلالات الرفض المكتبي."
 description_zh: "面向《中国科学院院刊》的投稿定位与改写，评估科技战略、前沿科技、创新体系与科技治理稿件是否符合其科技智库月刊的战略高度、国家意义和决策可用性要求，并预判约稿偏好与桌拒风险。"
 examples_zh:
   - "我这项科技政策研究适合投《中国科学院院刊》吗？"
   - "帮我把一篇学术论文改写成《中国科学院院刊》要的智库决策风格"
-examples_ar:
-  - "استخدم نشرة الأكاديمية الصينية للعلوم لهذه المهمة"
-  - "ساعدني في تطبيق نشرة الأكاديمية الصينية للعلوم على مشروعي الحالي"
 ---
 
 # 《中国科学院院刊》投稿（bulletin-of-chinese-academy-of-sciences）

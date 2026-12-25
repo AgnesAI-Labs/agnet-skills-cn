@@ -1,6 +1,5 @@
 ---
 name: linkedin-marketing
-name_ar: "التسويق عبر LinkedIn"
 description: >-
   Create, optimize, and automate LinkedIn content for personal branding, lead
   generation, and B2B marketing. Use when someone asks to "write a LinkedIn
@@ -15,7 +14,6 @@ license: Apache-2.0
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - linkedin
   - social-media
@@ -26,15 +24,11 @@ examples:
   - Use linkedin marketing for this task
   - Help me apply linkedin marketing to my current project
 name_zh: "领英营销与内容发布"
-description_ar: "أنشئ محتوى LinkedIn وحسّنه وأتمته للعلامة الشخصية وتوليد العملاء المحتملين والتسويق B2B. استخدمها عندما يطلب أحدهم «كتابة منشور LinkedIn» أو «النمو على LinkedIn» أو «استراتيجية محتوى LinkedIn» أو «تكامل LinkedIn API» أو «أتمتة النشر على LinkedIn» أو «عارض شرائح LinkedIn» أو «تحليلات LinkedIn» أو «التواصل على LinkedIn». تغطي تنسيق المنشورات وPosts API مع رفع الصور والمستندات والنشر من صفحات الشركات والوصول إلى التحليلات واستراتيجية النمو."
 description_zh: >-
   撰写、优化并自动化发布 LinkedIn 内容，用于个人品牌、获客和 B2B 营销，涵盖帖子格式规范、LinkedIn Posts API 的图片与文档上传、公司主页发帖、OAuth 配置、数据分析和增长策略。
 examples_zh:
   - "写一条介绍新产品上线的 LinkedIn 帖子，并说明配图规格"
   - "帮我用 LinkedIn Posts API 写脚本，每周自动给公司主页发一条动态"
-examples_ar:
-  - "استخدم التسويق عبر LinkedIn لهذه المهمة"
-  - "ساعدني في تطبيق التسويق عبر LinkedIn على مشروعي الحالي"
 ---
 
 # LinkedIn Marketing

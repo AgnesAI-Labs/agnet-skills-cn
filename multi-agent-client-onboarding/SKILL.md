@@ -1,6 +1,5 @@
 ---
 name: multi-agent-client-onboarding
-name_ar: "إعداد العملاء بوكلاء متعددين"
 description: >-
   Uses Agent SDK to deploy 3 parallel agents for client onboarding -- workflow
   auditor, tech stack mapper, and strategy drafter. Real consulting workflow
@@ -11,7 +10,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - multi
   - agent
@@ -21,15 +19,11 @@ examples:
   - Use multi agent client onboarding for this task
   - Help me apply multi agent client onboarding to my current project
 name_zh: "多智能体客户入职评估"
-description_ar: "يستخدم Agent SDK لنشر 3 وكلاء متوازيين لإعداد العميل — مدقّق سير العمل، وراسر شجرة التقنية، وصائغ الاستراتيجية. سير عمل استشاري حقيقي ينتج تقييمًا كاملاً للعميل."
 description_zh: >-
   用 Agent SDK 并行调度三个智能体，分别审计客户工作流、梳理技术栈并起草策略，最终汇总成咨询级别的完整客户入职评估报告。
 examples_zh:
   - "用 Agent SDK 并行跑三个智能体，给这家新客户出一份完整入职评估报告"
   - "帮我审计客户现有工作流、梳理技术栈并起草合作策略，最后汇总成一份文档"
-examples_ar:
-  - "استخدم إعداد العملاء بوكلاء متعددين لهذه المهمة"
-  - "ساعدني في تطبيق إعداد العملاء بوكلاء متعددين على مشروعي الحالي"
 ---
 
 # Multi-Agent Client Onboarding System

@@ -1,6 +1,5 @@
 ---
 name: "ecopol-rebuttal"
-name_ar: "رد Economic Policy"
 description: >-
   Use when responding to Economic Policy (EP) discussant comments and the panel debate — revising the paper for the camera-ready version that publishes alongside those comments. Plans the post-panel response; it does not invent evidence or citations.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ecopol
   - rebuttal
@@ -17,14 +15,10 @@ examples:
   - Use ecopol rebuttal for this task
   - Help me apply ecopol rebuttal to my current project
 name_zh: "《Economic Policy》审稿回复"
-description_ar: "استخدمها عند الرد على تعليقات مناقشي Economic Policy (EP) ونقاش اللجنة — مراجعة الورقة للنسخة النهائية التي تُنشر مع تلك التعليقات. تخطط لما بعد اللجنة؛ ولا تختلق أدلة أو استشهادات."
 description_zh: "回应 Economic Policy 讨论人意见和会议小组辩论，规划与评论一同发表的最终版修改：逐条决定哪些修改、哪些辩护，并理解 EP 回复会与讨论人评论并排公开的特殊流程。"
 examples_zh:
   - "我在 Economic Policy 会议上收到了两位讨论人的书面评论，帮我逐条规划最终版怎么改"
   - "讨论人质疑我的政策结论，EP 的回复会跟评论一起发表，我该怎么写辩护和让步？"
-examples_ar:
-  - "استخدم رد Economic Policy لهذه المهمة"
-  - "ساعدني في تطبيق رد Economic Policy على مشروعي الحالي"
 ---
 
 # Post-Panel Rebuttal (ecopol-rebuttal)

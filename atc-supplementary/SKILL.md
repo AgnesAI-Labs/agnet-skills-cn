@@ -1,6 +1,5 @@
 ---
 name: "atc-supplementary"
-name_ar: "الملحق التكميلي في ATC"
 description: >-
   Use when deciding what belongs in an ATC (ACM SIGOPS Annual Technical Conference, formerly USENIX ATC) paper's first two pages, the rest of the 12-page budget, the optional in-limit appendix, and the artifact — splitting content by review round and decision-criticality so nothing that decides acceptance lives where a reviewer is not required to read, now that ATC 2027 counts appendices toward the page limit.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - atc
   - supplementary
@@ -17,14 +15,10 @@ examples:
   - Use atc supplementary for this task
   - Help me apply atc supplementary to my current project
 name_zh: "ATC 补充材料"
-description_ar: "يُستخدم عند تحديد ما ينتمي إلى الصفحتين الأولىين لورقة ATC (ACM SIGOPS Annual Technical Conference، سابقًا USENIX ATC)، وبقية ميزانية 12 صفحة، والملحق الاختياري ضمن الحد، والمصنوع — مع تقسيم المحتوى بحسب جولة المراجعة وأهميته للقرار بحيث لا يبقى شيء يقرر القبول حيث لا يُطلب من المحكم القراءة، الآن بعد أن يحتسب ATC 2027 الملاحق ضمن حد الصفحات."
 description_zh: "规划 ATC 论文的内容分配，把材料放到前两页、正文其余部分、计入 12 页上限的可选附录和 artifact 四个位置，按评审轮次与对录用决定的重要性切分，避免关键内容藏在审稿人不读的地方。"
 examples_zh:
   - "ATC 2027 附录计入页数了，帮我决定哪些内容留正文、哪些挪附录"
   - "我的证明和额外实验该放 ATC 论文附录还是 artifact？"
-examples_ar:
-  - "استخدم الملحق التكميلي في ATC لهذه المهمة"
-  - "ساعدني في تطبيق الملحق التكميلي في ATC على مشروعي الحالي"
 ---
 
 # ATC Supplementary

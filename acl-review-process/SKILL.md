@@ -1,6 +1,5 @@
 ---
 name: "acl-review-process"
-name_ar: "عملية مراجعة ACL"
 description: >-
   Use when reasoning about how an ACL paper travels through ACL Rolling Review and conference commitment, covering reviewer and area-chair roles, meta-reviews, the commitment decision by senior area chairs and program chairs, Findings versus main-conference outcomes, ethics review escalation, and resubmission strategy across cycles.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - acl
   - review
@@ -18,14 +16,10 @@ examples:
   - Use acl review process for this task
   - Help me apply acl review process to my current project
 name_zh: "ACL 审稿流程"
-description_ar: "يُستخدم عند التفكير في كيفية انتقال ورقة ACL عبر ACL Rolling Review والتعهد بالمؤتمر، ويغطي أدوار المحكمين ورؤساء المجالات، والمراجعات الشاملة، وقرار التعهد من قبل كبار رؤساء المجالات ورؤساء البرنامج، ونتائج Findings مقابل المؤتمر الرئيسي، وتصعيد مراجعة الأخلاقيات، واستراتيجية إعادة التقديم عبر الدورات."
 description_zh: "说明 ACL 论文如何经过 ACL Rolling Review 再承诺到会议：审稿人与领域主席的角色、meta-review、资深领域主席和程序主席的承诺决定、主会与 Findings 的结果差异、伦理审查升级，以及跨周期重投策略。"
 examples_zh:
   - "ACL 论文从 ARR 评审到承诺到主会或 Findings 是什么流程？"
   - "我的论文拿到 ARR 评审后，承诺去 ACL 还是等下一个周期重投更合适？"
-examples_ar:
-  - "استخدم عملية مراجعة ACL لهذه المهمة"
-  - "ساعدني في تطبيق عملية مراجعة ACL على مشروعي الحالي"
 ---
 
 # ACL Review Process

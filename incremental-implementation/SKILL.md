@@ -7,17 +7,10 @@ description_zh: >-
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-description_ar: "يسلّم التغييرات بشكل تدريجي في شرائح رقيقة قابلة للتحقق. يُستخدم عند تنفيذ أي ميزة أو تغيير يمس أكثر من ملف واحد، أو عند متابعة المهمة التالية من خطة. يُستخدم عند إطلاق تغيير خلف مفتاح ميزة، أو عندما توشك على كتابة كمية كبيرة من الشيفرة دفعة واحدة، أو عندما تبدو المهمة أكبر من أن تُنجز في خطوة واحدة."
-name_ar: "التنفيذ التدريجي"
-category_name_ar: "أدوات المطوّرين"
 examples_zh:
   - 按计划一步一步改
   - 这个改动涉及好几个文件，稳一点做
   - 先做最小的一块，跑通了再继续
-examples_ar:
-  - "نفّذ هذا بخطوات صغيرة"
-  - "هذا التغيير يمس عدة ملفات، نفّذه تدريجيًا"
-  - "أنجز أصغر شريحة أولًا وتحقق منها"
 examples:
   - Implement this in small steps
   - This change touches several files, do it incrementally

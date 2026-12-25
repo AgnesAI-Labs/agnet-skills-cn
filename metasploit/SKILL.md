@@ -1,6 +1,5 @@
 ---
 name: metasploit
-name_ar: "Metasploit"
 description: >-
   Exploit vulnerabilities with Metasploit Framework. Use when a user asks to
   exploit known CVEs, generate payloads, perform post-exploitation, pivot
@@ -11,7 +10,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - metasploit
   - exploitation
@@ -22,15 +20,11 @@ examples:
   - Use metasploit for this task
   - Help me apply metasploit to my current project
 name_zh: "Metasploit 渗透测试"
-description_ar: "استغل الثغرات باستخدام Metasploit Framework. استخدمه عندما يطلب المستخدم استغلال CVEs معروفة، أو توليد حمولات، أو تنفيذ استغلال لاحق، أو التمحور عبر الشبكات، أو بناء سلاسل استغلال في اختبارات الاختراق."
 description_zh: >-
   使用 Metasploit Framework 验证漏洞利用、生成 payload、执行后渗透、网络横向移动和构建利用链，适用于授权渗透测试。
 examples_zh:
   - "验证扫描器报告的 Apache CVE 在 192.168.1.100 上是否可利用"
   - "生成一个 Linux 反向 shell payload 并监听回连"
-examples_ar:
-  - "استخدم Metasploit لهذه المهمة"
-  - "ساعدني في تطبيق Metasploit على مشروعي الحالي"
 ---
 
 # Metasploit Framework

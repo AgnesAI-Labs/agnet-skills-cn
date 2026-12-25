@@ -1,6 +1,5 @@
 ---
 name: "jie-submission"
-name_ar: "التقديم — JIE"
 description: >-
   Use when running the final pre-submission preflight for the Journal of International Economics (JIE) via Elsevier's Editorial Manager — the non-refundable submission fee, the regular/short/PRP Article Type choice, the 150-word abstract, 1-7 keywords, suggesting a fitting (Co-)Editor, and reference completeness. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jie
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use jie submission for this task
   - Help me apply jie submission to my current project
 name_zh: "《Journal of International Economics》投稿检查"
-description_ar: "استخدمها عند إجراء الفحص النهائي قبل التقديم إلى Journal of International Economics (JIE) عبر Elsevier Editorial Manager — رسم التقديم غير القابل للاسترداد، واختيار نوع المقال العادي/القصير/PRP، وملخص من 150 كلمة، و1-7 كلمات مفتاحية، واقتراح (محرر مشارك) مناسب، واكتمال المراجع. فحوصات نهائية؛ ولا تصوغ المحتوى."
 description_zh: "在 Elsevier Editorial Manager 上做 JIE 投稿前检查：不可退的投稿费、常规/短文/PRP 类型选择、150 词摘要、1–7 个关键词、建议编辑和参考文献完整性。"
 examples_zh:
   - "明天要提交 JIE 了，帮我最后核对 Editorial Manager 上的摘要、关键词和投稿费"
   - "帮我检查这篇 JIE 稿件的参考文献是否齐全，并决定投常规还是短文类型"
-examples_ar:
-  - "استخدم التقديم — JIE لهذه المهمة"
-  - "ساعدني في تطبيق التقديم — JIE على مشروعي الحالي"
 ---
 
 # Submission Preflight (jie-submission)

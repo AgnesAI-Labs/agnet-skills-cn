@@ -18,7 +18,5 @@
     "office-to-md",
     "notion-knowledge-capture"
   ],
-  "connectors": [],
-  "name_ar": "ملاحظات الاجتماعات والأرشفة",
-  "description_ar": "حوّل تسجيلًا أو مجموعة ملفات Office إلى سجل دائم: انسخ الاجتماع نصيًا، ودوّن ملاحظات منظّمة، وحوّل المستندات المصدر إلى Markdown، وأرشف النتيجة في Notion."
+  "connectors": []
 }

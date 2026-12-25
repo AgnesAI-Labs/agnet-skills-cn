@@ -1,23 +1,17 @@
 ---
 name: openclaw-test-performance
-name_ar: "أداء اختبارات OpenClaw"
 name_zh: "测试性能优化"
-description_ar: "قِس وشخّص وحسّن زمن تشغيل اختبارات OpenClaw ومجموعات الإضافات، ونقاط الاستيراد الساخنة، وCPU/RSS، ونمو الكومة، ومسارات التغطية البطيئة."
 description: Benchmark, diagnose, and optimize OpenClaw test and plugin-suite runtime, import hotspots, CPU/RSS, heap growth, and slow coverage paths.
 description_zh: "用证据优先的方式对 OpenClaw 测试与插件套件做基准、诊断与优化：运行时间、import 热点、CPU/RSS、堆增长与慢的覆盖率路径，目标是真实提速且覆盖率不降。测试太慢时使用。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 examples:
   - "Speed up our pnpm test suite"
   - "Find the import hotspots in the plugin suite"
 examples_zh:
   - "把我们的 pnpm test 提速"
   - "找一下插件套件里的 import 热点"
-examples_ar:
-  - "سرّع مجموعة اختبارات pnpm لدينا"
-  - "وجد نقاط الاستيراد الساخنة في مجموعة الإضافة"
 author: OpenClaw
 version: 1.0.0
 tags:

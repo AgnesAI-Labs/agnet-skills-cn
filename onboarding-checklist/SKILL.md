@@ -1,6 +1,5 @@
 ---
 name: onboarding-checklist
-name_ar: "قائمة تحقق الإعداد"
 description: >-
   Generates customized client onboarding checklists with phased tasks, ownership
   assignments, dependencies, acceptance criteria, and email templates. Adapts to
@@ -11,7 +10,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - onboarding
   - checklist
@@ -19,15 +17,11 @@ examples:
   - Use onboarding checklist for this task
   - Help me apply onboarding checklist to my current project
 name_zh: "客户入驻清单"
-description_ar: "يولّد قوائم تحقق مخصصة لإعداد العملاء مقسمة إلى مراحل، مع تعيين المسؤوليات والتبعيات ومعايير القبول وقوالب البريد الإلكتروني. يتكيف مع نماذج تعاقد الاستشارات أو SaaS أو الوكالات."
 description_zh: >-
   按咨询、SaaS 或代理服务模式生成定制化的客户入驻清单，包含分阶段任务、负责人、依赖关系、验收标准以及配套邮件模板。
 examples_zh:
   - "给这个新签的 SaaS 客户生成一份分阶段的入驻清单，带负责人和验收标准。"
   - "我们是咨询公司，帮我做一份客户启动清单，再配上开场邮件模板。"
-examples_ar:
-  - "استخدم قائمة تحقق الإعداد لهذه المهمة"
-  - "ساعدني في تطبيق قائمة تحقق الإعداد على مشروعي الحالي"
 ---
 
 # Onboarding Checklist Generator

@@ -1,6 +1,5 @@
 ---
 name: "implementing-zero-trust-for-saas-applications"
-name_ar: "الثقة الصفرية لتطبيقات SaaS"
 description: >-
   Secures SaaS apps (Microsoft 365, Google Workspace, Salesforce, Slack) via CASB/SSPM deployment, conditional access policies, OAuth app governance, and session-level DLP controls enforcing identity verification and device compliance. Use when adding MFA/device-compliance conditional access, discovering shadow IT, governing OAuth consent grants, or applying session controls to sensitive SaaS data.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - zero
   - trust
@@ -19,14 +17,10 @@ examples:
   - Use implementing zero trust for saas applications for this task
   - Help me apply implementing zero trust for saas applications to my current project
 name_zh: "SaaS 应用零信任访问"
-description_ar: "يؤمّن تطبيقات SaaS (Microsoft 365 وGoogle Workspace وSalesforce وSlack) عبر نشر CASB/SSPM وسياسات الوصول الشرطي وحوكمة تطبيقات OAuth وضوابط DLP على مستوى الجلسة لفرض التحقق من الهوية وامتثال الأجهزة. يُستخدم عند إضافة وصول شرطي بـ MFA/امتثال الأجهزة، أو اكتشاف الظل التقني (shadow IT)، أو حوكمة منح موافقة OAuth، أو تطبيق ضوابط الجلسة على بيانات SaaS الحساسة."
 description_zh: "通过 CASB/SSPM 部署、条件访问策略、OAuth 应用治理和会话级 DLP 保护 Microsoft 365、Google Workspace、Salesforce、Slack 等 SaaS 应用，要求 MFA 与设备合规，并发现影子 IT、限制敏感数据外泄。"
 examples_zh:
   - "给 Microsoft 365 和 Salesforce 配置要求 MFA 与合规设备才能访问的条件访问策略"
   - "用 CASB 盘点员工在用的影子 SaaS 应用，并限制高风险 OAuth 授权"
-examples_ar:
-  - "استخدم الثقة الصفرية لتطبيقات SaaS لهذه المهمة"
-  - "ساعدني في تطبيق الثقة الصفرية لتطبيقات SaaS على مشروعي الحالي"
 ---
 
 # Implementing Zero Trust for SaaS Applications

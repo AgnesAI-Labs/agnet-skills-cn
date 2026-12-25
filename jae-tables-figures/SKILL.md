@@ -1,6 +1,5 @@
 ---
 name: "jae-tables-figures"
-name_ar: "JAE: الجداول والرسوم"
 description: >-
   Use when building the exhibits for a Journal of Accounting and Economics (JAE) manuscript — variable-definition appendix, sample-construction table, descriptive statistics and correlations, regression tables with clustered standard errors, and event-study/DiD figures — in Elsevier house style so each exhibit is self-contained and reproducible.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jae
   - tables
@@ -18,14 +16,10 @@ examples:
   - Use jae tables figures for this task
   - Help me apply jae tables figures to my current project
 name_zh: "《Journal of Accounting and Economics》图表制作"
-description_ar: "يُستخدم عند بناء المعروضات لمخطوطة في Journal of Accounting and Economics (JAE): ملحق تعريف المتغيرات، وجدول بناء العينة، والإحصاءات الوصفية والارتباطات، وجداول الانحدار بأخطاء معيارية عنقودية، ورسوم دراسة الحدث/DiD، بأسلوب Elsevier بحيث تكون كل معروضة مستقلة وقابلة للتكرار."
 description_zh: "按 Elsevier 版式制作《Journal of Accounting and Economics》（JAE）的变量定义附录、样本构建表、描述统计与相关系数表、带聚类标准误的回归表，以及事件研究和 DiD 图，让每张图表都能独立读懂并可按流程复现。"
 examples_zh:
   - "我的 JAE 回归结果直接贴的原始输出，帮我做成带聚类标准误和变量定义的规范表格"
   - "帮我补一张 JAE 要求的样本筛选瀑布表，再画事件研究图"
-examples_ar:
-  - "استخدم JAE: الجداول والرسوم لهذه المهمة"
-  - "ساعدني في تطبيق JAE: الجداول والرسوم على مشروعي الحالي"
 ---
 
 # Tables & Figures for JAE (jae-tables-figures)

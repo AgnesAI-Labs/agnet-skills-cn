@@ -1,6 +1,5 @@
 ---
 name: "cogpsych-literature-positioning"
-name_ar: "تحديد موقع المخطوطة في الأدبيات"
 description: >-
   Use when positioning a Cognitive Psychology (Elsevier) manuscript against the field, especially against rival models and prior empirical programs. In a long-form, model-driven venue, positioning means showing what theoretical question your model adjudicates and why prior accounts fall short. Stakes the contribution against the right contrast class; it does not write the full literature review.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cogpsych
   - literature
@@ -18,14 +16,10 @@ examples:
   - Use cogpsych literature positioning for this task
   - Help me apply cogpsych literature positioning to my current project
 name_zh: "《Cognitive Psychology》文献定位"
-description_ar: "استخدمه عند تحديد موقع مخطوطة Cognitive Psychology (Elsevier) في المجال، خاصة مقابل النماذج المنافسة والبرامج التجريبية السابقة. في منفذ طويل قائم على النماذج، يعني تحديد الموقع إظهار السؤال النظري الذي يحسمه نموذجك ولماذا تقصر التفسيرات السابقة. يضع المساهمة مقابل فئة المقارنة الصحيحة؛ ولا يكتب مراجعة الأدبيات الكاملة."
 description_zh: "帮 Cognitive Psychology 稿件在文献中定位理论对手：围绕模型驱动的理论问题说明本模型裁决哪些竞争解释、既有证据为何无法定论，并以竞争模型和先前实证项目为对照类，而不是写编年史式综述。"
 examples_zh:
   - "帮我按认知心理学的竞争模型对照写法重写引言，说明我的模型裁决哪个理论争论"
   - "审稿人说贡献是增量的，帮我重新写文献定位，区分我的模型与最接近的竞争解释"
-examples_ar:
-  - "استخدم تحديد موقع المخطوطة في الأدبيات لهذه المهمة"
-  - "ساعدني في تطبيق تحديد موقع المخطوطة في الأدبيات على مشروعي الحالي"
 ---
 
 # Literature Positioning (cogpsych-literature-positioning)

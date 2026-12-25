@@ -1,6 +1,5 @@
 ---
 name: "jle-robustness"
-name_ar: "المتانة — JLE"
 description: >-
   Use when a The Journal of Law and Economics (JLE) manuscript's headline estimate must be shown to survive specification, sample, jurisdiction, and inference choices before submission or in an R&R. Builds the robustness suite a law-and-economics referee expects; it does not establish the primary identification (jle-identification) or format the exhibits (jle-tables-figures).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jle
   - robustness
@@ -17,14 +15,10 @@ examples:
   - Use jle robustness for this task
   - Help me apply jle robustness to my current project
 name_zh: "《The Journal of Law and Economics》稳健性检验"
-description_ar: "استخدمها عندما يجب إظهار أن التقدير الرئيسي لمخطوطة The Journal of Law and Economics (JLE) يصمد أمام خيارات المواصفات والعينة والاختصاص القضائي والاستدلال قبل التقديم أو في R&R. تبني حزمة المتانة التي يتوقعها محكم القانون والاقتصاد؛ ولا تؤسس التحديد الأولي (jle-identification) ولا تنسق العروض (jle-tables-figures)."
 description_zh: "构建法经济学审稿人预期的 JLE 稳健性检验：替代控制变量、样本、辖区、法规生效日期、带宽和聚类选择，并预先回应设定搜索质疑。"
 examples_zh:
   - "帮我给这个法律效应估计补上替代辖区、样本和生效日期测度的稳健性检验"
   - "审稿人担心结果来自带宽和聚类选择，帮我按 JLE 要求设计检验"
-examples_ar:
-  - "استخدم المتانة — JLE لهذه المهمة"
-  - "ساعدني في تطبيق المتانة — JLE على مشروعي الحالي"
 ---
 
 # Robustness Suite (jle-robustness)

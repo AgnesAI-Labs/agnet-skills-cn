@@ -1,6 +1,5 @@
 ---
 name: "etp-data-analysis"
-name_ar: "تحليل بيانات ETP"
 description: >-
   Use when executing or defending the analysis for an Entrepreneurship Theory and Practice (ETP) manuscript — estimation, event-history, SEM, endogeneity, and qualitative coding rigor, with the new-venture inference problems front of mind.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - etp
   - data
@@ -18,14 +16,10 @@ examples:
   - Use etp data analysis for this task
   - Help me apply etp data analysis to my current project
 name_zh: "《Entrepreneurship Theory and Practice》数据分析"
-description_ar: "استخدمه عند تنفيذ أو الدفاع عن التحليل لمخطوطة في Entrepreneurship Theory and Practice (ETP) — التقدير، وتاريخ الأحداث، ونمذجة المعادلات البنيوية SEM، والداخلية، وصرامة الترميز النوعي، مع إبقاء مشكلات استنتاج المشاريع الجديدة في المقدمة."
 description_zh: "把关 ETP 稿件的实证分析：估计方法选择、事件史与生存分析、结构方程、内生性与选择偏差、生存者偏差以及定性编码规范，特别关注新创企业数据特有的推断陷阱，并按 APA 风格报告效应量与置信区间。"
 examples_zh:
   - "我用固定效应跑创业存活数据，审稿人质疑内生性，该怎么补？"
   - "ETP 定性论文的编码流程要怎么向审稿人说明才可信？"
-examples_ar:
-  - "استخدم تحليل بيانات ETP لهذه المهمة"
-  - "ساعدني في تطبيق تحليل بيانات ETP على مشروعي الحالي"
 ---
 
 # Data Analysis (etp-data-analysis)

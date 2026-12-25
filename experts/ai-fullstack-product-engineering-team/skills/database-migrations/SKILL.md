@@ -1,23 +1,17 @@
 ---
 name: database-migrations
-name_ar: "أفضل ممارسات ترحيل قواعد البيانات"
 name_zh: "数据库迁移实践"
-description_ar: "أفضل ممارسات ترحيل قواعد البيانات لتغييرات المخطط وترحيل البيانات والتراجعات والنشر بانقطاع صفري عبر PostgreSQL وMySQL وORMs الشائعة (Prisma، Drizzle، Django، TypeORM، golang-migrate). استخدمه عند تخطيط أو تنفيذ تغييرات مخطط قاعدة البيانات."
 description: Database migration best practices for schema changes, data migrations, rollbacks, and zero-downtime deployments across PostgreSQL, MySQL, and common ORMs (Prisma, Drizzle, Django, TypeORM, golang-migrate). Use when planning or implementing database schema changes.
 description_zh: "数据库迁移最佳实践：schema 变更、数据迁移、回滚与零停机部署，覆盖 PostgreSQL、MySQL 与常见 ORM（Prisma、Drizzle、Django、TypeORM、golang-migrate）。规划或执行 schema 变更时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 examples:
   - "Plan a zero-downtime schema change"
   - "Roll back this migration safely"
 examples_zh:
   - "规划一次零停机的表结构变更"
   - "安全地回滚这次迁移"
-examples_ar:
-  - "خطّط لتغيير مخطط بانقطاع صفري"
-  - "تراجع عن هذا الترحيل بأمان"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

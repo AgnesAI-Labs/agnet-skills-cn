@@ -1,6 +1,5 @@
 ---
 name: ipfs
-name_ar: "تخزين IPFS"
 description: >-
   Store and retrieve files on IPFS (InterPlanetary File System). Use when a user
   asks to store files in a decentralized way, pin content on IPFS, upload NFT
@@ -11,7 +10,6 @@ license: Apache-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 tags:
   - ipfs
   - decentralized
@@ -22,15 +20,11 @@ examples:
   - Use ipfs for this task
   - Help me apply ipfs to my current project
 name_zh: "IPFS 去中心化存储"
-description_ar: "خزّن الملفات على IPFS (نظام الملفات بين الكواكب) واسترجعها. استخدمه عندما يطلب المستخدم تخزين الملفات بطريقة لامركزية، أو تثبيت المحتوى على IPFS، أو رفع بيانات NFT الوصفية، أو استخدام تخزين معنون بالمحتوى."
 description_zh: >-
   在 IPFS 去中心化文件系统上存储和检索文件，支持通过 Pinata 上传固定、发布 NFT 元数据、按内容寻址读取及使用 Kubo 运行节点。
 examples_zh:
   - "把这张 NFT 集合图片上传到 IPFS 并生成 metadata"
   - "帮我在本地 Kubo 节点发布一个静态网站文件夹"
-examples_ar:
-  - "استخدم تخزين IPFS لهذه المهمة"
-  - "ساعدني في تطبيق تخزين IPFS على مشروعي الحالي"
 ---
 
 # IPFS

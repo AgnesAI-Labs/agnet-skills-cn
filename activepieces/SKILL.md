@@ -1,6 +1,5 @@
 ---
 name: activepieces
-name_ar: "Activepieces"
 description: >-
   Activepieces is an open-source workflow automation platform with a visual
   builder, 400+ integrations ("pieces"), code steps, branching, loops, and
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - activepieces
   - automation
@@ -24,15 +22,11 @@ examples:
   - Use activepieces for this task
   - Help me apply activepieces to my current project
 name_zh: "Activepieces 工作流自动化"
-description_ar: "Activepieces منصة مفتوحة المصدر لأتمتة سير العمل مع منشئ مرئي، وأكثر من 400 تكامل («pieces»)، وخطوات شيفرة، وتفريعات، وحلقات، وخطافات ويب (webhooks). يُستخدم عندما يطلب المستخدم استضافة بديل ذاتي لـ Zapier أو n8n، أو أتمتة سير العمل بمنشئ بلا شيفرة، أو بناء قطعة تكامل مخصصة، أو إعداد أتمتة أعمال مفتوحة المصدر."
 description_zh: >-
   Activepieces 是开源工作流自动化平台，提供可视化流程构建器、400 多个集成组件、代码步骤、分支循环和 webhook，支持 Docker Compose 自托管。适用于替代 Zapier 或 n8n，以及开发自定义集成组件。
 examples_zh:
   - "用 Docker Compose 把 Activepieces 部署到我们团队服务器上"
   - "在 Activepieces 里做一个流程，大额订单进来时自动通知 Slack"
-examples_ar:
-  - "استخدم Activepieces لهذه المهمة"
-  - "ساعدني في تطبيق Activepieces على مشروعي الحالي"
 ---
 
 # Activepieces

@@ -1,6 +1,5 @@
 ---
 name: "imfer-topic-selection"
-name_ar: "اختيار موضوع IMF Economic Review"
 description: >-
   Use when deciding whether a question is right for an IMF Economic Review (IMFER) manuscript — international macro-finance with genuine policy relevance and an IMF-program or global-institution audience. Tests fit and scope; it does not run the identification (imfer-identification) or stake the contribution (imfer-literature-positioning).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - imfer
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use imfer topic selection for this task
   - Help me apply imfer topic selection to my current project
 name_zh: "《IMF Economic Review》选题定位"
-description_ar: "استخدمه عند تحديد ما إذا كان سؤال مناسبًا لمخطوطة IMF Economic Review (IMFER) — اقتصاد كلي-مالي دولي بملاءمة سياسية حقيقية وجمهور برامج IMF أو المؤسسات العالمية. يختبر الملاءمة والنطاق؛ ولا يشغّل التعريف (imfer-identification) ولا يثبت المساهمة (imfer-literature-positioning)."
 description_zh: "判断一个问题是否适合投 IMF Economic Review：要求国际宏观金融问题兼具真实政策相关性和 IMF 项目或全球机构受众，能在汇率资本流动、全球失衡、主权债务、危机传染等主题上说出政策意义。"
 examples_zh:
   - "我的研究是干净的国别实证，但不确定够不够投 IMF Economic Review，帮我评估选题"
   - "帮我判断这个关于主权债务和资本流动的题目适不适合 IMF Economic Review 的选题口味"
-examples_ar:
-  - "استخدم اختيار موضوع IMF Economic Review لهذه المهمة"
-  - "ساعدني في تطبيق اختيار موضوع IMF Economic Review على مشروعي الحالي"
 ---
 
 # Topic Selection (imfer-topic-selection)

@@ -1,23 +1,17 @@
 ---
 name: azure-resource-manager-mysql-dotnet
-name_ar: "خادم Azure MySQL المرن لـ .NET"
 name_zh: "MySQL 管理 .NET"
-description_ar: "SDK الخاص بخادم Azure MySQL Flexible Server لـ .NET. لإدارة قواعد البيانات في نشرات MySQL Flexible Server. تُستخدم لإنشاء الخوادم وقواعد البيانات وقواعد جدار الحماية والإعدادات والنسخ الاحتياطية والتوافر العالي. المحفزات: «MySQL»، «MySqlFlexibleServer»، «MySQL Flexible Server»، «Azure Database for MySQL»، «MySQL database management»، «MySQL firewall»، «MySQL backup»."
 description: "Azure MySQL Flexible Server SDK for .NET. Database management for MySQL Flexible Server deployments. Use for creating servers, databases, firewall rules, configurations, backups, and high availability. Triggers: \"MySQL\", \"MySqlFlexibleServer\", \"MySQL Flexible Server\", \"Azure Database for MySQL\", \"MySQL database management\", \"MySQL firewall\", \"MySQL backup\"."
 description_zh: "Azure MySQL Flexible Server .NET 资源管理 SDK：创建服务器、数据库、防火墙规则、配置、备份与高可用。在 .NET 中管理 MySQL 部署时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Create a MySQL Flexible Server with HA"
   - "Add a firewall rule for our datacenter IP"
 examples_zh:
   - "创建一个带高可用的 MySQL Flexible Server"
   - "给机房 IP 加一条防火墙规则"
-examples_ar:
-  - "أنشئ خادم MySQL Flexible Server مع توافر عالٍ"
-  - "أضف قاعدة جدار حماية لعنوان IP الخاص بمركز البيانات لدينا"
 author: Microsoft
 version: 1.0.0
 tags:

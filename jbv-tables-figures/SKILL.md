@@ -1,6 +1,5 @@
 ---
 name: "jbv-tables-figures"
-name_ar: "الجداول والأشكال — JBV"
 description: >-
   Use when building or cleaning the exhibits for a Journal of Business Venturing (JBV) manuscript — venture descriptive/correlation tables, survival curves, interaction plots, process models, and qualitative data structures in Elsevier house style. Late-stage polish; do not invoke while the entrepreneurial mechanism or identification is still unsettled (use jbv-theory-development / jbv-data-analysis first).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jbv
   - tables
@@ -18,14 +16,10 @@ examples:
   - Use jbv tables figures for this task
   - Help me apply jbv tables figures to my current project
 name_zh: "《Journal of Business Venturing》图表制作"
-description_ar: "استخدمها عند بناء أو تنظيف العروض لمخطوطة في Journal of Business Venturing (JBV) — جداول المشاريع الوصفية/الارتباطية، ومنحنيات البقاء، ورسوم التفاعل، ونماذج العمليات، وبنى البيانات النوعية بأسلوب Elsevier. صقل متأخر؛ لا تستدعيها ما دامت الآلية الريادية أو التحديد غير مستقرين (استخدم jbv-theory-development / jbv-data-analysis أولًا)."
 description_zh: "按 Elsevier 体例制作或清理 Journal of Business Venturing 稿件的描述统计表、相关矩阵、生存曲线、交互效应图、过程模型和定性数据结构；属于后期打磨，创业机制或识别尚未定稿时不建议先用。"
 examples_zh:
   - "帮我把这篇 JBV 创业论文的生存曲线和交互图统一成 Elsevier 的图表样式"
   - "定性访谈材料怎么做成 Journal of Business Venturing 里那种过程模型图？"
-examples_ar:
-  - "استخدم الجداول والأشكال — JBV لهذه المهمة"
-  - "ساعدني في تطبيق الجداول والأشكال — JBV على مشروعي الحالي"
 ---
 
 # Tables & Figures (jbv-tables-figures)

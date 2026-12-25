@@ -1,6 +1,5 @@
 ---
 name: "american-journal-of-obstetrics-and-gynecology"
-name_ar: "American Journal of Obstetrics and Gynecology"
 description: >-
   Use when targeting the American Journal of Obstetrics and Gynecology or deciding whether an obstetrics or gynecology clinical study fits this venue. Encodes the journal's fit across maternal-fetal, reproductive, and gynecologic research, the clinical-evidence and pregnancy-ethics bar, reporting-guideline and registration requirements, AJOG house style, official-submission re-check, and desk-reject heuristics. Venue-fit aid only, not clinical advice.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - american
   - journal
@@ -19,14 +17,10 @@ examples:
   - Use american journal of obstetrics and gynecology for this task
   - Help me apply american journal of obstetrics and gynecology to my current project
 name_zh: "《American Journal of Obstetrics and Gynecology》匹配"
-description_ar: "يُستخدم عند استهداف American Journal of Obstetrics and Gynecology أو تقرير مدى ملاءمة دراسة سريرية في التوليد أو أمراض النساء لهذا المحفل. يضبط ملاءمة المجلة عبر أبحاث الأم–الجنين والإنجاب والنساء، وعتبة الأدلة السريرية وأخلاقيات الحمل، ومتطلبات أدلة الإبلاغ والتسجيل، وأسلوب AJOG الداخلي، وإعادة فحص التقديم الرسمي، ومحددات الرفض السريع. أداة ملاءمة للمحفل فقط، وليست نصيحة سريرية."
 description_zh: "面向 American Journal of Obstetrics and Gynecology（AJOG，灰刊），衡量妇产科临床研究是否合适；覆盖母胎医学、生殖与妇科研究，考察临床证据与妊娠伦理门槛、报告指南、注册要求及 AJOG 体例。"
 examples_zh:
   - "我的子痫前期队列研究够不够 AJOG 的级别，帮我做投稿匹配评估"
   - "这篇辅助生殖随机试验投 AJOG 需要哪些报告指南和注册登记"
-examples_ar:
-  - "استخدم American Journal of Obstetrics and Gynecology لهذه المهمة"
-  - "ساعدني في تطبيق American Journal of Obstetrics and Gynecology على مشروعي الحالي"
 ---
 
 # American Journal of Obstetrics and Gynecology (american-journal-of-obstetrics-and-gynecology)

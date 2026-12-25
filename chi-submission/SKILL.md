@@ -1,6 +1,5 @@
 ---
 name: "chi-submission"
-name_ar: "إرسال CHI"
 description: >-
   Use when auditing an ACM CHI Papers submission for PCS readiness, covering the September full-paper deadline, the anonymized single-column template, word-count norms instead of page limits, the 150-word abstract cap, reviewer-matching descriptors and Review Responsibility slots, supplementary and video upload, anonymization of external links, and CHI's desk-reject triage before upload.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - chi
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use chi submission for this task
   - Help me apply chi submission to my current project
 name_zh: "ACM CHI 投稿检查"
-description_ar: "تُستخدم عند تدقيق إرسال أوراق ACM CHI لجاهزية PCS، بما يغطي موعد الورقة الكاملة في سبتمبر، والقالب المجهول بعمود واحد، وأعراف عدد الكلمات بدل حدود الصفحات، وسقف الملخص 150 كلمة، ووصفات مطابقة المراجعين وخانات Review Responsibility، ورفع الملاحق والفيديو، وإخفاء هوية الروابط الخارجية، وفرز الرفض المكتبي في CHI قبل الرفع."
 description_zh: "按 PCS 要求审计 ACM CHI Papers 投稿：九月的全文截止、匿名单栏模板、按词数而非页数限制、150 词摘要上限、审稿人匹配 descriptor 与 Review Responsibility、补充材料和视频上传、外链匿名化以及上传前的桌拒分诊。"
 examples_zh:
   - "CHI 九月截稿前帮我按 PCS 要求检查匿名模板、摘要字数和 descriptor"
   - "我的投稿里有 GitHub 链接，CHI 的匿名化要求怎么处理？"
-examples_ar:
-  - "استخدم إرسال CHI لهذه المهمة"
-  - "ساعدني في تطبيق إرسال CHI على مشروعي الحالي"
 ---
 
 # CHI Submission

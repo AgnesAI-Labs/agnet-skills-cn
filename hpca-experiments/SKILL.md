@@ -1,6 +1,5 @@
 ---
 name: "hpca-experiments"
-name_ar: "تجارب HPCA"
 description: >-
   Use when auditing an HPCA evaluation: declaring the fidelity contract (simulator, configuration, workloads, sampled regions, validation), matching each claim to its instrument, capturing real-silicon machine state, tuning baselines honestly, and reporting per-workload distributions rather than a single mean.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - hpca
   - experiments
@@ -17,14 +15,10 @@ examples:
   - Use hpca experiments for this task
   - Help me apply hpca experiments to my current project
 name_zh: "HPCA 实验设计"
-description_ar: "استخدمه عند تدقيق تقييم HPCA: الإعلان عن عقد الدقة (المحاكي والإعداد وأحمال العمل والمناطق المأخوذة كعينات والتحقق)، ومطابقة كل ادعاء بأداته، والتقاط حالة الجهاز على العتاد الحقيقي، وضبط خطوط الأساس بأمانة، والإبلاغ عن توزيعات لكل حمل عمل بدل متوسط واحد."
 description_zh: "审计 HPCA 论文评估部分：声明模拟器、配置、负载、采样区和验证组成的保真契约，让每项主张配得上所用测量工具，记录真实芯片状态，公平调优基线，并报告逐负载分布而非单一均值。"
 examples_zh:
   - "审稿人质疑我的 HPCA 评估保真度，帮我把模拟器配置、负载和采样区的细节补齐"
   - "我这篇 HPCA 论文只报了平均加速比，帮我改成逐负载分布并检查基线是否公平"
-examples_ar:
-  - "استخدم تجارب HPCA لهذه المهمة"
-  - "ساعدني في تطبيق تجارب HPCA على مشروعي الحالي"
 ---
 
 # HPCA Experiments

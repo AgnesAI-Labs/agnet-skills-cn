@@ -1,6 +1,5 @@
 ---
 name: "nsdi-writing-style"
-name_ar: "أسلوب كتابة NSDI"
 description: >-
   Use when drafting or revising NSDI prose — building the operational-pain-to-design-principle arc, fitting argument and figures into 12 pages with references and appendices outside the cap, calibrating claims to trace and testbed evidence, and writing for reviewers who read tail percentiles before adjectives.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - nsdi
   - style
@@ -17,14 +15,10 @@ examples:
   - Use nsdi writing style for this task
   - Help me apply nsdi writing style to my current project
 name_zh: "NSDI 写作规范"
-description_ar: "استخدمه عند صياغة أو مراجعة نثر NSDI — بناء قوس ألم العمليات ← مبدأ التصميم، ووضع الحجة والأشكال في 12 صفحة مع المراجع والملاحق خارج الحد، ومعايرة الادعاءات بأدلة الآثار ومنصات الاختبار، والكتابة لمراجعين يقرؤون نسب الذيل قبل الصفات."
 description_zh: "按 NSDI 的风格起草或修改论文：从有证据的运维痛点到命名清楚的设计原则，组织叙事的开篇弧线；在 12 页正文内安排论证与图表，把论断校准到 trace 和测试床证据，并面向先看尾部百分位数的系统审稿人写作。"
 examples_zh:
   - "帮我按 NSDI 的开篇弧线重写引言，从真实运维痛点引出设计原则"
   - "审稿人说我的结论说得太满，按 NSDI 习惯把论断校准到实验证据"
-examples_ar:
-  - "استخدم أسلوب كتابة NSDI لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب كتابة NSDI على مشروعي الحالي"
 ---
 
 # NSDI Writing Style

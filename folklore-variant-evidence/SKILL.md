@@ -1,6 +1,5 @@
 ---
 name: folklore-variant-evidence
-name_ar: "أدلة متغيرات Folklore"
 description: >-
   Retrieves ClinGen gene-disease validity assertions for a public gene or
   disease, and reviews source-linked public evidence and literature for one
@@ -16,7 +15,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - folklore
   - variant
@@ -25,15 +23,11 @@ examples:
   - Use folklore variant evidence for this task
   - Help me apply folklore variant evidence to my current project
 name_zh: "Folklore 变异证据检索"
-description_ar: "يسترجع ادعاءات صلاحية الجين-المرض من ClinGen لجين أو مرض عام، ويراجع الأدلة العامة المرتبطة بالمصادر والأدبيات لـ SNV جنسي نووي واحد مدعوم على GRCh38 أو indel بسيط عبر MCP لتفسير المتغيرات السريرية من Folklore. يُستخدم عندما يحتاج وكيل علمي إلى التفرع حتميًا حسب نتائج المتغير المحلولة أو المبهمة أو غير الموجودة أو غير الصالحة أو غير المدعومة أو غير المتاحة؛ أو ربط متغير عام محلول بأدبيات أو تفاصيل نشر ذات صلة؛ أو الحفاظ على مصدر الأدلة دون قبول بيانات المريض أو النمط الظاهري أو الأسرة أو الفصل أو الحالات الخاصة."
 description_zh: >-
   通过 Folklore Clinical Variant Interpretation MCP 检索 ClinGen 基因-疾病有效性断言，并针对单个 GRCh38 生殖系核 SNV 或简单 indel 汇总带来源的公开证据与文献，严格限定公开标识符并保留证据溯源。
 examples_zh:
   - "查一下 BRCA1 和乳腺癌的 ClinGen 基因-疾病有效性断言"
   - "帮我检索这个 GRCh38 位点变异的公开证据和相关文献，并标明来源"
-examples_ar:
-  - "استخدم أدلة متغيرات Folklore لهذه المهمة"
-  - "ساعدني في تطبيق أدلة متغيرات Folklore على مشروعي الحالي"
 ---
 
 # Folklore Variant Evidence

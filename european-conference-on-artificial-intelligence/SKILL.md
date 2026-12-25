@@ -1,6 +1,5 @@
 ---
 name: "european-conference-on-artificial-intelligence"
-name_ar: "مؤتمر ECAI للذكاء الاصطناعي"
 description: >-
   Use when targeting European Conference on Artificial Intelligence (ECAI) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for AI/ML regional flagship.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - european
   - conference
@@ -19,14 +17,10 @@ examples:
   - Use european conference on artificial intelligence for this task
   - Help me apply european conference on artificial intelligence to my current project
 name_zh: "ECAI 会议匹配"
-description_ar: "استخدمه عند استهداف المؤتمر الأوروبي للذكاء الاصطناعي (ECAI) أو تقرير ما إذا كانت مخطوطة في علوم الحاسوب تناسب هذه المنصة. يرمّز ملاءمة المؤتمر، والتأطير، ومعيار الأدلة، وفحوص دورة التقديم، ووضعية الرد، ومخاطر الرفض المكتبي في الذكاء الاصطناعي/التعلم الآلي الإقليمي الرائد."
 description_zh: "面向欧洲人工智能会议 ECAI 的投稿适配评估，覆盖推理、学习、智能体、规划等广义 AI 方向，检查论文是否面向跨领域欧洲 AI 读者、证据是否达标以及投稿周期与初筛拒稿风险。"
 examples_zh:
   - "这篇强化学习论文投 ECAI 合适吗？"
   - "帮我看 ECAI 的审稿人会对这篇智能体论文挑什么毛病"
-examples_ar:
-  - "استخدم مؤتمر ECAI للذكاء الاصطناعي لهذه المهمة"
-  - "ساعدني في تطبيق مؤتمر ECAI للذكاء الاصطناعي على مشروعي الحالي"
 ---
 
 # European Conference on Artificial Intelligence (ECAI)

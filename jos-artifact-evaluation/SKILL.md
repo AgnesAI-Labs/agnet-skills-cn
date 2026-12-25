@@ -1,6 +1,5 @@
 ---
 name: "jos-artifact-evaluation"
-name_ar: "تقييم حزم الأكواد والبيانات في JOS"
 description: >-
   当你要判断《软件学报》(Journal of Software, JOS) 对代码与数据可用性（artifact）的现状与要求、并据此准备可评估材料时使用。覆盖本刊尚无强制 artifact 评审轨道的现实、如何把可复现材料做成加分项、专刊（special issue）与 CCF ChinaSoft 联动可能带来的材料要求、归档与许可选择、以及与国际会议 artifact badging 的差异，帮助你在《软件学报》(Journal of Software) 语境下做出恰当而不过度的 artifact 准备。
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jos
   - artifact
@@ -18,14 +16,10 @@ examples:
   - Use jos artifact evaluation for this task
   - Help me apply jos artifact evaluation to my current project
 name_zh: "《软件学报》代码与数据可用性"
-description_ar: "استخدم هذه المهارة عند تقييم واقع ومتطلبات مجلة البرمجيات (Journal of Software، JOS) بشأن توافر الأكواد والبيانات (artifact)، وإعداد مواد قابلة للتقييم على هذا الأساس. تغطي عدم وجود مسار مراجعة إلزامي للـartifact في المجلة حالياً، وكيفية جعل المواد القابلة للتكرار ميزة إضافية، ومتطلبات المواد المحتملة من الأعداد الخاصة والربط مع CCF ChinaSoft، واختيار الأرشفة والترخيص، والفرق عن شارات المصنوعات في المؤتمرات الدولية؛ لتوظيف استعداد متوازن غير مفرط في سياق JOS."
 description_zh: "判断《软件学报》对代码与数据可用性的现状与要求：该刊目前没有强制的 artifact 评审轨道或徽章体系，技能指导如何把复现材料做成加分项、选择归档与许可、处理专刊与 CCF ChinaSoft 联动的材料要求，并对比国际会议 artifact badging。"
 examples_zh:
   - "《软件学报》要求 artifact 吗？帮我把代码和复现材料准备到合适的程度"
   - "我想把复现包做成《软件学报》投稿加分项，帮我选归档方式和许可证"
-examples_ar:
-  - "استخدم تقييم حزم الأكواد والبيانات في JOS لهذه المهمة"
-  - "ساعدني في تطبيق تقييم حزم الأكواد والبيانات في JOS على مشروعي الحالي"
 ---
 
 # 《软件学报》代码与数据可用性 (Journal of Software Artifact Evaluation)

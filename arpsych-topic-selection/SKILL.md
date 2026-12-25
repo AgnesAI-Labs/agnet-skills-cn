@@ -1,6 +1,5 @@
 ---
 name: "arpsych-topic-selection"
-name_ar: "اختيار موضوع ARPsych"
 description: >-
   Use when judging whether a psychology topic is mature, important, and synthesis-ready enough to warrant an Annual Review of Psychology (ARPsych) review. Tests topic fit; it does not pitch the topic to the Committee (arpsych-proposal-and-commissioning) or gather the literature (arpsych-literature-synthesis).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - arpsych
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use arpsych topic selection for this task
   - Help me apply arpsych topic selection to my current project
 name_zh: "《Annual Review of Psychology》选题定位"
-description_ar: "يُستخدم عند الحكم على ما إذا كان موضوع نفسي ناضجًا ومهمًا وجاهزًا للتوليف بما يكفي لتبرير مراجعة في Annual Review of Psychology (ARPsych). يختبر ملاءمة الموضوع؛ ولا يعرض الموضوع على اللجنة (arpsych-proposal-and-commissioning) أو يجمع الأدبيات (arpsych-literature-synthesis)."
 description_zh: "判断一个心理学选题是否成熟、重要且适合做《Annual Review of Psychology》的综述，用成熟度、重要性和可综合性等标准筛选，并区分它与《Psychological Bulletin》元分析的不同定位。"
 examples_zh:
   - "这个才出了几篇论文的心理学热点适合写成《心理学年度评论》吗？"
   - "我想写的综述该投心理学年度评论还是 Psychological Bulletin？"
-examples_ar:
-  - "استخدم اختيار موضوع ARPsych لهذه المهمة"
-  - "ساعدني في تطبيق اختيار موضوع ARPsych على مشروعي الحالي"
 ---
 
 # Topic Selection — Is This an ARPsych Topic? (arpsych-topic-selection)

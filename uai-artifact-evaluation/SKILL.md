@@ -1,6 +1,5 @@
 ---
 name: "uai-artifact-evaluation"
-name_ar: "تقييم مواد UAI"
 description: >-
   Use when packaging code, data, samplers, solvers, and logs for a UAI submission's 50 MB supplementary ZIP or a public post-acceptance release, making probabilistic-inference claims independently runnable while keeping every file double-blind, given that UAI reviewers may open the archive but are not obliged to read it.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - uai
   - artifact
@@ -18,14 +16,10 @@ examples:
   - Use uai artifact evaluation for this task
   - Help me apply uai artifact evaluation to my current project
 name_zh: "UAI 产物评估"
-description_ar: "يُستخدم عند تجهيز الشيفرة والبيانات وأدوات العينات والحلّال والسجلات لتقديم UAI ضمن ملف ZIP تكميلي بحجم 50 ميغابايت أو لإصدار عام بعد القبول، مع جعل ادعاءات الاستدلال الاحتمالي قابلة للتشغيل بشكل مستقل والحفاظ على سرية كل ملف (المراجعة المزدوجة)، نظراً لأن مراجعي UAI قد يفتحون الأرشيف لكن ليس عليهم قراءته."
 description_zh: "为 UAI 投稿打包代码、数据、采样器、求解器与日志，既能生成随稿提交的 50 MB 匿名补充 ZIP，也能规划录用后的公开发布，让概率推断结论可被独立运行验证，并确保整个压缩包保持双盲。"
 examples_zh:
   - "帮我把 UAI 论文的代码和采样器打成一个 50 MB 以内的匿名补充 ZIP"
   - "怎么整理 UAI 录用后的开源发布包，让概率推断实验能独立复现？"
-examples_ar:
-  - "استخدم تقييم مواد UAI لهذه المهمة"
-  - "ساعدني في تطبيق تقييم مواد UAI على مشروعي الحالي"
 ---
 
 # UAI Artifact Evaluation

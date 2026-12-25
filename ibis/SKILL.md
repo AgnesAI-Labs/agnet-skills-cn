@@ -1,6 +1,5 @@
 ---
 name: ibis
-name_ar: "Ibis"
 description: >-
   Ibis is a Python dataframe library whose pandas-like expressions compile to
   SQL and run on the engine that holds the data: DuckDB, PostgreSQL, BigQuery,
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - python
   - sql
@@ -25,15 +23,11 @@ examples:
   - Use ibis for this task
   - Help me apply ibis to my current project
 name_zh: "Ibis 数据框查询"
-description_ar: "Ibis مكتبة dataframe لـ Python تُترجم تعبيراتها الشبيهة بـ pandas إلى SQL وتشغّلها على المحرك الذي يحفظ البيانات: DuckDB وPostgreSQL وBigQuery وSnowflake وSpark وPolars ونحو عشرين أخرى. استخدم هذه المهارة عند طلب كتابة التحليلات مرة وتشغيلها على عدة قواعد بيانات، أو دفع كود بأسلوب pandas إلى مستودع بيانات بدل تحميله في الذاكرة، أو التطوير محليًا على DuckDB والنشر على BigQuery أو Snowflake."
 description_zh: >-
   Ibis 是 Python 数据框库，用类似 pandas 的表达式编写分析并编译成 SQL，在 DuckDB、PostgreSQL、BigQuery、Snowflake、Spark 等二十多种后端上执行，实现一次编写多库运行。
 examples_zh:
   - "把这段 pandas 用户留存分析改写成 Ibis，下推到 BigQuery 执行"
   - "帮我用 Ibis 写一个在本地 DuckDB 开发、上线切到 Snowflake 的通用查询模块"
-examples_ar:
-  - "استخدم Ibis لهذه المهمة"
-  - "ساعدني في تطبيق Ibis على مشروعي الحالي"
 ---
 
 # Ibis — Portable Python Analytics

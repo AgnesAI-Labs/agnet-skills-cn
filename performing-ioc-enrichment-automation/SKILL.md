@@ -1,6 +1,5 @@
 ---
 name: "performing-ioc-enrichment-automation"
-name_ar: "أتمتة إثراء IOCs"
 description: >-
   'Automates Indicator of Compromise (IOC) enrichment by orchestrating lookups across VirusTotal, AbuseIPDB, Shodan, MISP, and other intelligence sources to provide contextual scoring and disposition recommendations. Use when SOC analysts need rapid multi-source enrichment of IPs, domains, URLs, and file hashes during alert triage or incident investigation. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - ioc
   - enrichment
@@ -18,14 +16,10 @@ examples:
   - Use performing ioc enrichment automation for this task
   - Help me apply performing ioc enrichment automation to my current project
 name_zh: "IOC 富化自动化"
-description_ar: "يؤتمت إثراء مؤشرات الاختراق (IOC) بتنسيق عمليات البحث عبر VirusTotal وAbuseIPDB وShodan وMISP ومصادر استخبارات أخرى لتقديم تقييم سياقي وتوصيات تصرف. استخدمه عندما يحتاج محللو SOC إلى إثراء سريع متعدد المصادر لعناوين IP والنطاقات وعناوين URL وتجزئات الملفات أثناء فرز التنبيهات أو التحقيق في الحوادث."
 description_zh: "编排 VirusTotal、AbuseIPDB、Shodan、MISP 等多源情报查询，对 IP、域名、URL 和文件哈希进行自动化富化，输出上下文化评分与处置建议，用于告警分诊和事件调查。"
 examples_zh:
   - "把这批告警里的 IP、域名和哈希自动跑一遍 VirusTotal、AbuseIPDB 和 Shodan 富化"
   - "给我们的 SOAR 流程加一个 IOC 多源富化动作，输出处置建议"
-examples_ar:
-  - "استخدم أتمتة إثراء IOCs لهذه المهمة"
-  - "ساعدني في تطبيق أتمتة إثراء IOCs على مشروعي الحالي"
 ---
 # Performing IOC Enrichment Automation
 

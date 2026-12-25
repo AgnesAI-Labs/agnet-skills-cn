@@ -1,6 +1,5 @@
 ---
 name: "acr-robustness"
-name_ar: "فحوص المتانة ACR"
 description: >-
   Use when building the robustness section for a 《会计研究》 (Accounting Research) manuscript — replacing accounting measures with alternatives, adding governance / institutional controls, placebo tests, and endogeneity follow-ups — so the main result survives an accounting referee's scrutiny. Use after mechanism is settled.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - acr
   - robustness
@@ -17,14 +15,10 @@ examples:
   - Use acr robustness for this task
   - Help me apply acr robustness to my current project
 name_zh: "《会计研究》稳健性检验"
-description_ar: "يُستخدم عند بناء قسم المتانة لمخطوطة Accounting Research — استبدال المقاييس المحاسبية ببدائل، وإضافة ضوابط حوكمة/مؤسسية، واختبارات placebo، ومتابعات للتسبب الداخلي (endogeneity) — بحيث تنجو النتيجة الرئيسية من تدقيق محكّم محاسبي. يُستخدم بعد استقرار الآلية."
 description_zh: "为《会计研究》稿件搭建稳健性与敏感性检验：替换会计度量、加入治理与制度控制变量、做安慰剂与伪检验、补充内生性后续设定，并针对应计口径、行业分类、缩尾和样本剔除等会计特有细节展开验证。"
 examples_zh:
   - "主结果只用了可操纵性应计一种度量，帮我设计一套替换度量的稳健性检验"
   - "审稿人问结果对行业分类和缩尾水平是否敏感，该怎么补表？"
-examples_ar:
-  - "استخدم فحوص المتانة ACR لهذه المهمة"
-  - "ساعدني في تطبيق فحوص المتانة ACR على مشروعي الحالي"
 ---
 
 # 稳健性与敏感性（acr-robustness）

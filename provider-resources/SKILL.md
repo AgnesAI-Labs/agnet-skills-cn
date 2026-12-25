@@ -1,6 +1,5 @@
 ---
 name: provider-resources
-name_ar: "موارد مزوّد Terraform"
 description: >-
   Implement Terraform Provider resources and data sources using the Plugin
   Framework: CRUD operations, schema design, plan modifiers and validators,
@@ -16,7 +15,6 @@ license: MPL-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - provider
   - resources
@@ -24,15 +22,11 @@ examples:
   - Use provider resources for this task
   - Help me apply provider resources to my current project
 name_zh: "Terraform Provider 资源开发"
-description_ar: "تنفيذ موارد مزوّد Terraform ومصادر بياناته باستخدام Plugin Framework: عمليات CRUD، وتصميم المخطط، ومعدّلات الخطة والمدققات، ومعالجة NotFound، والمنتظرون لواجهات API ذات الاتساق النهائي، ودعم الاستيراد، ومبادئ تصميم الموارد، وتغطية اختبارات القبول المطلوبة. يُستخدم عند إضافة أو تغيير مورد أو مصدر بيانات، أو تقرير ما إذا كان مفهوم API يجب أن يكون مورداً، أو ربط مورد بعميل المزوّد المكوّن، أو التعامل مع الانحراف أو مورد غير موجود، أو مراجعة تنفيذ مورد قبل الإرسال."
 description_zh: >-
   使用 Terraform Plugin Framework 开发 provider 的资源与数据源，涵盖 CRUD、schema 设计、计划修饰器与校验器、最终一致性等待、导入支持及验收测试覆盖要求。
 examples_zh:
   - "用 Plugin Framework 给这个 provider 加个资源，带导入和最终一致性等待"
   - "审一下我刚写的这个资源实现，看看 schema、计划修饰器和错误处理有没有问题"
-examples_ar:
-  - "استخدم موارد مزوّد Terraform لهذه المهمة"
-  - "ساعدني في تطبيق موارد مزوّد Terraform على مشروعي الحالي"
 ---
 
 # Terraform Provider Resources Implementation Guide

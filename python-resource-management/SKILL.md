@@ -1,6 +1,5 @@
 ---
 name: python-resource-management
-name_ar: "إدارة الموارد في Python"
 description: >-
   Python resource management with context managers, cleanup patterns, and
   streaming. Use when managing connections, file handles, implementing cleanup
@@ -11,7 +10,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - python
   - resource
@@ -20,15 +18,11 @@ examples:
   - Use python resource management for this task
   - Help me apply python resource management to my current project
 name_zh: "Python 资源管理"
-description_ar: "إدارة الموارد في Python باستخدام مديري السياق وأنماط التنظيف والبث. استخدمها عند إدارة الاتصالات ومقابض الملفات وتنفيذ منطق التنظيف أو بناء استجابات بثّ مع حالة متراكمة."
 description_zh: >-
   使用上下文管理器确定性地释放数据库连接、文件句柄和网络套接字，涵盖同步与异步上下文管理器、@contextmanager 装饰器以及异常时的无条件清理。
 examples_zh:
   - "帮我把这个数据库连接改成上下文管理器，确保异常时也会释放"
   - "写一个异步上下文管理器来管理网络套接字，并处理嵌套清理"
-examples_ar:
-  - "استخدم إدارة الموارد في Python لهذه المهمة"
-  - "ساعدني في تطبيق إدارة الموارد في Python على مشروعي الحالي"
 ---
 
 # Python Resource Management

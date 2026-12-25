@@ -1,6 +1,5 @@
 ---
 name: "research-on-economics-and-management"
-name_ar: "Research on Economics and Management"
 description: >-
   Use when targeting 《经济与管理研究》(Research on Economics and Management — 首都经济贸易大学主办的经管交叉月刊, 1980 创刊, 北大核心/CSSCI, 不收费) or deciding whether a Chinese econ/management manuscript fits this venue. Encodes the journal's fit, framing, review timeline, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - research
   - economics
@@ -18,14 +16,10 @@ examples:
   - Use research on economics and management for this task
   - Help me apply research on economics and management to my current project
 name_zh: "《经济与管理研究》期刊定位"
-description_ar: "يُستخدم عند الاستهداف بمجلة Research on Economics and Management (مجلة شهرية متعددة التخصصات في الاقتصاد والإدارة تنشرها جامعة العاصمة للاقتصاد والأعمال، تأسست عام 1980، ضمن نواة بكين/CSSCI، بلا رسوم) أو عند تقرير ما إذا كانت مخطوطة صينية في الاقتصاد/الإدارة تناسب هذه الدورية. يرمّز ملاءمة الدورية، والتأطير، والجدول الزمني للمراجعة، وأسلوب الدورية، والفحص الرسمي لإعادة التقديم، واستدلالات الرفض المكتبي."
 description_zh: "评估中文经管稿是否适合投《经济与管理研究》（首都经济贸易大学主办、1980 年创刊的北大核心/CSSCI 月刊）：该刊强调中国社会经济现实问题及有理论或现实意义的结论，不收任何费用，处理期约六个月，可据此检查选题框架、写作体例与投稿风险。"
 examples_zh:
   - "帮我评估这篇城市公共政策实证稿适不适合投《经济与管理研究》"
   - "《经济与管理研究》不收费用、审稿约六个月，我的稿子选题上有什么风险？"
-examples_ar:
-  - "استخدم Research on Economics and Management لهذه المهمة"
-  - "ساعدني في تطبيق Research on Economics and Management على مشروعي الحالي"
 ---
 
 # 《经济与管理研究》投稿（research-on-economics-and-management）

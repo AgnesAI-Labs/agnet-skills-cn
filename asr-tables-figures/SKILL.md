@@ -1,6 +1,5 @@
 ---
 name: "asr-tables-figures"
-name_ar: "جداول وأشكال ASR"
 description: >-
   Use when building tables and figures for an American Sociological Review (ASR) manuscript. ASR excludes tables and figures from the 15,000-word count but still expects them to be clear, self-contained, and ASA-formatted. Designs exhibits; it does not run the analysis.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - asr
   - tables
@@ -18,14 +16,10 @@ examples:
   - Use asr tables figures for this task
   - Help me apply asr tables figures to my current project
 name_zh: "《American Sociological Review》图表制作"
-description_ar: "يُستخدم عند بناء الجداول والأشكال لمخطوطة American Sociological Review (ASR). تستثني ASR الجداول والأشكال من عدّ 15,000 كلمة لكنها تتوقع مع ذلك أن تكون واضحة ومكتفية بذاتها ومنسقة وفق ASA. يصمم المعروضات؛ ولا يجري التحليل."
 description_zh: "为 American Sociological Review 稿件制作清晰、自洽且符合 ASA 格式的表格和图形，展示效应量与不确定性；ASR 不计入 1.5 万字限制，但每张图表都需物有所值。"
 examples_zh:
   - "帮我检查 ASR 的结果表格是否自洽、标签和注释完整"
   - "ASR 论文里用系数图还是表格呈现结果更好，怎么画？"
-examples_ar:
-  - "استخدم جداول وأشكال ASR لهذه المهمة"
-  - "ساعدني في تطبيق جداول وأشكال ASR على مشروعي الحالي"
 ---
 
 # Tables & Figures (asr-tables-figures)

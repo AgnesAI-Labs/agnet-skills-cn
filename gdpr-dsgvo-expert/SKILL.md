@@ -1,6 +1,5 @@
 ---
 name: gdpr-dsgvo-expert
-name_ar: "خبير الامتثال GDPR/DSGVO"
 description: >-
   Use for GDPR or DSGVO work: scanning a codebase for privacy risks, writing a
   DPIA or tracking data subject requests against the Art. 12(3) deadline. Runs
@@ -12,7 +11,6 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - gdpr
   - dsgvo
@@ -21,15 +19,11 @@ examples:
   - Use gdpr dsgvo expert for this task
   - Help me apply gdpr dsgvo expert to my current project
 name_zh: "GDPR 与 DSGVO 合规专家"
-description_ar: "يُستخدم لأعمال GDPR أو DSGVO: فحص قاعدة الشيفرة بحثًا عن مخاطر الخصوصية، أو كتابة تقييم أثر حماية البيانات (DPIA)، أو تتبع طلبات أصحاب البيانات مقابل موعد المادة 12(3). تشغيل gdpr_compliance_checker.py وdpia_generator.py وdata_subject_rights_tracker.py؛ والقرارات النهائية تُحال إلى مسؤول حماية البيانات (DPO)."
 description_zh: >-
   面向 GDPR 与德国 BDSG 合规，扫描代码库中的隐私风险，生成 DPIA 影响评估，并按第 12(3) 条期限跟踪数据主体请求。
 examples_zh:
   - "扫描这个代码库，看看有没有在日志里打印邮箱和手机号等隐私风险"
   - "为这个高风险处理活动生成一份 DPIA 文档并跟踪待处理的数据主体请求"
-examples_ar:
-  - "استخدم خبير الامتثال GDPR/DSGVO لهذه المهمة"
-  - "ساعدني في تطبيق خبير الامتثال GDPR/DSGVO على مشروعي الحالي"
 ---
 
 # GDPR/DSGVO Expert

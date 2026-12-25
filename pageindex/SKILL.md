@@ -1,6 +1,5 @@
 ---
 name: pageindex
-name_ar: "PageIndex"
 description: >-
   PageIndex answers questions about long PDFs without a vector database: it
   builds a table-of-contents tree for each document and lets an LLM walk the
@@ -15,7 +14,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - rag
   - vectorless-rag
@@ -26,15 +24,11 @@ examples:
   - Use pageindex for this task
   - Help me apply pageindex to my current project
 name_zh: "PageIndex 无向量 RAG"
-description_ar: "يجيب PageIndex عن الأسئلة حول ملفات PDF الطويلة دون قاعدة بيانات متجهية: يبني شجرة جدول محتويات لكل مستند ويتيح لـ LLM التنقل في الشجرة إلى الصفحات المهمة، مع استشهادات على مستوى الصفحة. استخدمه عند طلب RAG بلا متجهات أو قائم على الاستدلال، أو «افهرس تقرير 10-K هذا وأجب عن الأسئلة»، أو «RAG دون تضمينات أو تقطيع»، أو للحصول على بنية شجرة المستند بصيغة JSON. يغطي Python SDK مفتوح المصدر في الوضع المحلي وسكربت run_pageindex.py."
 description_zh: >-
   PageIndex 不依赖向量数据库，为长 PDF 构建目录树索引，让大语言模型沿树定位相关章节并作答，附带页码级引用，适合年报、合同和手册等结构化长文档。
 examples_zh:
   - "用 PageIndex 给这份 10-K 年报建树索引，并回答关于营收的问题"
   - "把这份合同的章节树导出成 JSON，方便审查"
-examples_ar:
-  - "استخدم PageIndex لهذه المهمة"
-  - "ساعدني في تطبيق PageIndex على مشروعي الحالي"
 ---
 
 # PageIndex — Vectorless, reasoning-based RAG over long documents

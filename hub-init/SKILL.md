@@ -1,6 +1,5 @@
 ---
 name: hub-init
-name_ar: "بدء مسابقة AgentHub"
 description: >-
   Use for /hub-init, or to start an AgentHub competition: task, agent count and
   evaluation criteria.
@@ -10,7 +9,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - hub
   - init
@@ -18,15 +16,11 @@ examples:
   - Use hub init for this task
   - Help me apply hub init to my current project
 name_zh: "AgentHub 会话初始化"
-description_ar: "استخدمه لـ /hub-init، أو لبدء مسابقة AgentHub: المهمة وعدد الوكلاء ومعايير التقييم."
 description_zh: >-
   初始化 AgentHub 多智能体协作会话，创建 .agenthub 目录结构、生成会话 ID，并配置任务、智能体数量、评估命令、指标和基线分支等参数。
 examples_zh:
   - "用 /hub-init 启动一个 3 个智能体并行的 AgentHub 竞优会话"
   - "初始化 AgentHub 会话，任务是比较几种排序算法的性能"
-examples_ar:
-  - "استخدم بدء مسابقة AgentHub لهذه المهمة"
-  - "ساعدني في تطبيق بدء مسابقة AgentHub على مشروعي الحالي"
 ---
 
 # /hub-init — Create New Session

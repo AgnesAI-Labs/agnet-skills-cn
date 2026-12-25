@@ -1,6 +1,5 @@
 ---
 name: markdown-mermaid-writing
-name_ar: "كتابة Markdown وMermaid"
 description: >-
   Writes scientific Markdown documentation and Mermaid diagrams for workflows,
   relationships, timelines, and schemas. Provides syntax references, document
@@ -13,7 +12,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - markdown
   - mermaid
@@ -22,15 +20,11 @@ examples:
   - Use markdown mermaid writing for this task
   - Help me apply markdown mermaid writing to my current project
 name_zh: "Markdown 与 Mermaid 文档"
-description_ar: "يكتب توثيقًا علميًا بصيغة Markdown ومخططات Mermaid لسير العمل والعلاقات والخطوط الزمنية والمخططات. يوفر مراجع الصياغة وقوالب المستندات وإرشادات إمكانية الوصول وفحوص العرض الواعية بالإصدار. استخدمه عندما يطلب المستخدم Markdown أو Mermaid أو مخططًا هيكليًا نصيًا؛ تتطلب الأشكال العلمية الكمية أدوات رسم مناسبة."
 description_zh: >-
   编写科学 Markdown 文档和 Mermaid 结构图，覆盖流程图、关系图、时间线和模式图，提供语法参考、模板、无障碍指引和渲染版本检查。
 examples_zh:
   - "用 Mermaid 画一个数据处理流程的时序图，写进 Markdown 文档"
   - "把这段工作流整理成带 Mermaid 关系图的技术说明"
-examples_ar:
-  - "استخدم كتابة Markdown وMermaid لهذه المهمة"
-  - "ساعدني في تطبيق كتابة Markdown وMermaid على مشروعي الحالي"
 ---
 
 # Markdown and Mermaid Writing

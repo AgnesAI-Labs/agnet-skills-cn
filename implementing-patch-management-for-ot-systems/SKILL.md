@@ -1,6 +1,5 @@
 ---
 name: "implementing-patch-management-for-ot-systems"
-name_ar: "إدارة تحديثات أنظمة OT"
 description: >-
   'Implements a structured patch management program for OT/ICS environments where IT-style patching can cause process disruption or safety hazards, covering vendor compatibility testing, risk-based prioritization, staged test deployment, maintenance window coordination, rollback procedures, and compensating controls. Use when planning or auditing patching for SCADA, PLCs, or other industrial control systems. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - patch
   - management
@@ -19,14 +17,10 @@ examples:
   - Use implementing patch management for ot systems for this task
   - Help me apply implementing patch management for ot systems to my current project
 name_zh: "OT 系统补丁管理"
-description_ar: "ينفذ برنامج إدارة تحديثات منظمًا لبيئات OT/ICS حيث يمكن أن يسبب التحديث بأسلوب IT تعطيل العملية أو مخاطر سلامة، ويغطي اختبار التوافق مع المورّد، وترتيب الأولويات القائم على المخاطر، والنشر المرحلي في الاختبار، وتنسيق نوافذ الصيانة، وإجراءات التراجع، والضوابط التعويضية. يُستخدم عند تخطيط أو تدقيق تحديثات SCADA أو PLCs أو أنظمة التحكم الصناعي الأخرى."
 description_zh: "为 OT/ICS 环境建立结构化补丁管理程序，充分考虑生产中断和安全风险：厂商兼容性测试、基于风险的优先级排序、分阶段测试部署、维护窗口协调、回滚预案和补偿控制。"
 examples_zh:
   - "给 SCADA 和 PLC 制定一套补丁管理流程，避免打补丁影响生产"
   - "收到 ICS-CERT 高危漏洞通告，按风险分级帮我安排测试和部署计划"
-examples_ar:
-  - "استخدم إدارة تحديثات أنظمة OT لهذه المهمة"
-  - "ساعدني في تطبيق إدارة تحديثات أنظمة OT على مشروعي الحالي"
 ---
 
 # Implementing Patch Management for OT Systems

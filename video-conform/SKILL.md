@@ -1,6 +1,5 @@
 ---
 name: video-conform
-name_ar: "مطابقة الفيديو للتسليم"
 description: >-
   Use when finishing a video for delivery - mix voice-over and music, normalize
   loudness, add or burn in captions, and export a checked MP4 that plays
@@ -12,7 +11,6 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - video
   - conform
@@ -20,15 +18,11 @@ examples:
   - Use video conform for this task
   - Help me apply video conform to my current project
 name_zh: "视频成片封装"
-description_ar: "يُستخدم عند إنهاء فيديو للتسليم — مزج التعليق الصوتي والموسيقى، وتطبيع الجهارة، وإضافة التسميات التوضيحية أو حرقها، وتصدير MP4 مُتحقق منه يعمل في كل مكان. يبني conform.py أمر ffmpeg، ثم يُفشل التصدير إذا فاتت المدة أو الجهارة هدفهما."
 description_zh: >-
   完成视频交付前的成片处理，混合旁白与背景音乐、统一响度、生成或烧录字幕，并导出经过时长和响度校验的 MP4，确保在各类设备上正常播放。
 examples_zh:
   - "把旁白和背景音乐混在一起并做响度归一化，导出带字幕的成片 MP4"
   - "导出前检查一下成片时长和响度是否达标，不达标就告诉我差多少"
-examples_ar:
-  - "استخدم مطابقة الفيديو للتسليم لهذه المهمة"
-  - "ساعدني في تطبيق مطابقة الفيديو للتسليم على مشروعي الحالي"
 ---
 
 # Video Conform

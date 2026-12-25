@@ -1,6 +1,5 @@
 ---
 name: "icalp-writing-style"
-name_ar: "أسلوب كتابة ICALP"
 description: >-
   Use when shaping the exposition of an ICALP (EATCS) theory paper — stating the model before the theorem, putting a legible theorem statement and its improvement over prior bounds on the first page, making the first ten pages after the title page carry the argument while full proofs follow in the full-version submission (no page limit since ICALP 2026), and meeting the correctness-and-clarity bar of Track A and Track B referees.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - icalp
   - style
@@ -17,14 +15,10 @@ examples:
   - Use icalp writing style for this task
   - Help me apply icalp writing style to my current project
 name_zh: "ICALP 写作风格"
-description_ar: "استخدمه عند تشكيل عرض ورقة نظرية في ICALP (EATCS) — ذكر النموذج قبل النظرية، ووضع بيان نظرية مقروء وتحسّنه على الحدود السابقة في الصفحة الأولى، وجعل العشر صفحات الأولى بعد صفحة العنوان تحمل الحجة بينما تتبع الأدلة الكاملة في تقديم النسخة الكاملة (بلا حد صفحات منذ ICALP 2026)، وتلبية معيار الصحة والوضوح لمراجعي Track A وTrack B."
 description_zh: "塑造 ICALP 理论论文的表述：先固定模型再陈述定理，首页给出清晰可读的定理陈述及相对已有界的改进，让标题页后前十页撑起论证、完整证明随后放入无页数限制的全版本，达到 Track A/B 审稿人的正确性与清晰度标准。"
 examples_zh:
   - "帮我重写 ICALP 论文第一页，把模型、定理和对已有界的改进说清楚"
   - "ICALP 审稿人嫌我的定理陈述太难读，帮我改写前几页的 exposition"
-examples_ar:
-  - "استخدم أسلوب كتابة ICALP لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب كتابة ICALP على مشروعي الحالي"
 ---
 
 # ICALP Writing Style

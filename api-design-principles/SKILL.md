@@ -1,6 +1,5 @@
 ---
 name: api-design-principles
-name_ar: "مبادئ تصميم API"
 description: >-
   Master REST and GraphQL API design principles to build intuitive, scalable,
   and maintainable APIs that delight developers. Use when designing new APIs,
@@ -11,7 +10,6 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - api
   - design
@@ -20,15 +18,11 @@ examples:
   - Use api design principles for this task
   - Help me apply api design principles to my current project
 name_zh: "API 设计原则"
-description_ar: "أتقن مبادئ تصميم REST وGraphQL API لبناء APIs بديهية وقابلة للتوسع والصيانة تُسعد المطورين. يُستخدم عند تصميم APIs جديدة أو مراجعة مواصفات API أو إنشاء معايير تصميم API."
 description_zh: >-
   讲解 REST 与 GraphQL API 的设计原则，涵盖资源建模、HTTP 方法语义、版本策略与常见陷阱，适用于新 API 设计、规范评审和团队标准制定。
 examples_zh:
   - "帮我评审一下这个订单服务的 REST API 设计，看看资源命名和状态码有没有问题"
   - "我要给团队定一套 GraphQL API 设计规范，先列出核心原则和示例"
-examples_ar:
-  - "استخدم مبادئ تصميم API لهذه المهمة"
-  - "ساعدني في تطبيق مبادئ تصميم API على مشروعي الحالي"
 ---
 
 # API Design Principles

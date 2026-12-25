@@ -1,6 +1,5 @@
 ---
 name: "jar-submission"
-name_ar: "تقديم مخطوطة إلى JAR"
 description: >-
   Use when running the final pre-submission preflight for a Journal of Accounting Research (JAR) manuscript — the Wiley Research Exchange portal, double-anonymization, the tiered submission fee and one-week payment window, the article-type choice, and the data-and-code package JAR requires. Checks readiness to submit; it does not handle the post-decision response (jar-rebuttal).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jar
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use jar submission for this task
   - Help me apply jar submission to my current project
 name_zh: "《Journal of Accounting Research》投稿检查"
-description_ar: "يُستخدم عند إجراء الفحص النهائي قبل التقديم لمخطوطة Journal of Accounting Research (JAR) — بوابة Wiley Research Exchange، والإخفاء المزدوج للهوية، ورسوم التقديم المتدرجة ونافذة الدفع البالغة أسبوعًا، واختيار نوع المقالة، وحزمة البيانات والشيفرة التي يتطلبها JAR. يتحقق من جاهزية التقديم؛ ولا يعالج الرد بعد القرار (jar-rebuttal)."
 description_zh: "执行《Journal of Accounting Research》（JAR）投前检查：Wiley Research Exchange 门户、双盲匿名、分档投稿费与一周缴费期限、文章类型选择以及 JAR 要求的数据与代码包。"
 examples_zh:
   - "这周要投 JAR，帮我核对 Wiley Research Exchange 要求的双盲文件和投稿费期限"
   - "帮我检查 JAR 投稿包是否齐备，特别是数据代码包和文章类型"
-examples_ar:
-  - "استخدم تقديم مخطوطة إلى JAR لهذه المهمة"
-  - "ساعدني في تطبيق تقديم مخطوطة إلى JAR على مشروعي الحالي"
 ---
 
 # Pre-Submission Preflight (jar-submission)

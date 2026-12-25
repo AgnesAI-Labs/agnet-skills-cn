@@ -1,6 +1,5 @@
 ---
 name: "progress-in-materials-science"
-name_ar: "Progress in Materials Science"
 description: >-
   Use when targeting Progress in Materials Science or deciding whether a materials-science review fits this venue. Encodes the journal's review-only fit, the comprehensiveness-and-critical-synthesis bar, the scope-and-balance expectations, the often-invited/proposal route, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - progress
   - materials
@@ -18,14 +16,10 @@ examples:
   - Use progress in materials science for this task
   - Help me apply progress in materials science to my current project
 name_zh: "《Progress in Materials Science》选刊定位"
-description_ar: "يُستخدم عند استهداف Progress in Materials Science أو تقرير ما إذا كانت مراجعة في علم المواد تناسب هذا المحفل. يحدّد ملاءمة المجلة للمراجعات فقط، ومعيار الشمول والتوليف النقدي، وتوقعات النطاق والتوازن، ومسار المدعو/المقترح غالبًا، والأسلوب الداخلي، وإعادة فحص التقديم الرسمي، واستدلالات الرفض المكتبي."
 description_zh: "判断材料科学稿件是否适合 Progress in Materials Science（Elsevier）：该刊只收覆盖活跃重要领域的权威、全面、批判性综述，看重覆盖广度、批判深度和学派平衡，狭小的 mini-review 或无综合的文献汇总不合适；很多文章走邀稿或预先提案流程。技能提供定位、综述门槛、提案路线、体例与直接拒稿判断。"
 examples_zh:
   - "我这篇材料计算综述想投 Progress in Materials Science，帮我看看是否够全面批判"
   - "材料科学进展很多是邀稿，我该怎么写预先提案争取投稿机会"
-examples_ar:
-  - "استخدم Progress in Materials Science لهذه المهمة"
-  - "ساعدني في تطبيق Progress in Materials Science على مشروعي الحالي"
 ---
 
 # Progress in Materials Science (progress-in-materials-science)

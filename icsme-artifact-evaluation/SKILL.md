@@ -1,6 +1,5 @@
 ---
 name: "icsme-artifact-evaluation"
-name_ar: "تقييم مواد ICSME"
 description: >-
   Use when packaging an IEEE ICSME artifact for the Joint Artifact Evaluation Track and ROSE Festival, covering the IEEE "Open Research Object" and "Research Object Reviewed" badges, what evaluators check first, DOI-issuing archives, evaluator-proof documentation, the shared track with SCAM and VISSOFT, and the separate post-acceptance deadline.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - icsme
   - artifact
@@ -18,14 +16,10 @@ examples:
   - Use icsme artifact evaluation for this task
   - Help me apply icsme artifact evaluation to my current project
 name_zh: "ICSME 产物评估"
-description_ar: "استخدمه عند تعبئة مادة IEEE ICSME لمسار تقييم المواد المشترك ومهرجان ROSE، ويغطي شارات IEEE «Open Research Object» و«Research Object Reviewed»، وما يفحصه المقيّمون أولًا، والأرشيفات التي تصدر DOI، والتوثيق المثبت للمقيّم، والمسار المشترك مع SCAM وVISSOFT، والموعد المنفصل بعد القبول."
 description_zh: "面向 ICSME 与 SCAM、VISSOFT 合办的产物评估与 ROSE Festival 打包研究产物，覆盖 IEEE 的 Open Research Object 与 Research Object Reviewed 徽章、DOI 归档，以及去匿名评审版与永久归档版的区别。"
 examples_zh:
   - "帮我把 ICSME 论文的工具和数据集整理成 ROSE Festival 产物评估提交包"
   - "ICSME 产物评估的 IEEE 徽章分别要满足什么条件，我的复现包还差哪些？"
-examples_ar:
-  - "استخدم تقييم مواد ICSME لهذه المهمة"
-  - "ساعدني في تطبيق تقييم مواد ICSME على مشروعي الحالي"
 ---
 
 # ICSME Artifact Evaluation

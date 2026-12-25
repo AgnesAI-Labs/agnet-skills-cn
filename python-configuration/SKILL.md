@@ -1,6 +1,5 @@
 ---
 name: python-configuration
-name_ar: "إعدادات Python"
 description: >-
   Python configuration management via environment variables and typed settings.
   Use when externalizing config, setting up pydantic-settings, managing secrets,
@@ -11,7 +10,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - python
   - configuration
@@ -19,15 +17,11 @@ examples:
   - Use python configuration for this task
   - Help me apply python configuration to my current project
 name_zh: "Python 配置管理"
-description_ar: "إدارة إعدادات Python عبر متغيرات البيئة والإعدادات المكتوبة بالأنواع. استخدمه عند فصل الإعدادات عن الكود، أو إعداد pydantic-settings، أو إدارة الأسرار، أو تنفيذ سلوك خاص بكل بيئة."
 description_zh: >-
   通过环境变量和类型化设置管理 Python 配置，涵盖 pydantic-settings 用法、密钥与敏感值处理、启动时快速失败校验以及按环境区分的配置。
 examples_zh:
   - "把这个服务里硬编码的配置项迁移到环境变量，用 pydantic-settings 管理"
   - "帮我实现启动时校验必需配置项，缺失时快速失败并给出清晰提示"
-examples_ar:
-  - "استخدم إعدادات Python لهذه المهمة"
-  - "ساعدني في تطبيق إعدادات Python على مشروعي الحالي"
 ---
 
 # Python Configuration Management

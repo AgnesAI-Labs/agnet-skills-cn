@@ -1,6 +1,5 @@
 ---
 name: "io-submission"
-name_ar: "تقديم مخطوطة إلى IO"
 description: >-
   Use when running the final pre-submission preflight for International Organization (IO) via Editorial Manager — article-type selection, double-blind preparation (third-person self-citation), word caps, separate abstract/word-count/acknowledgments, short author-date footnotes, supplementary material (~20 pages), ORCID, and the Data Availability Statement. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - io
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use io submission for this task
   - Help me apply io submission to my current project
 name_zh: "《International Organization》投稿检查"
-description_ar: "استخدم عند إجراء الفحص النهائي قبل التقديم إلى International Organization (IO) عبر Editorial Manager — اختيار نوع المقال، وتجهيز التعمية المزدوجة (الاقتباس الذاتي بضمير الغائب)، وحدود الكلمات، والفصل بين الملخص وعدد الكلمات والإقرارات، والحواشي القصيرة بنمط المؤلف-التاريخ، والمواد التكميلية (~20 صفحة)، وORCID، وبيان توفر البيانات. فحوصات نهائية؛ ولا يصوغ المحتوى."
 description_zh: "通过 Editorial Manager 提交 International Organization 前的最终预检：文章类型选择、第三人称自引的双盲准备、字数上限、摘要/字数/致谢分开提交、短作者-年份脚注、约 20 页补充材料、ORCID 和数据可用性声明。"
 examples_zh:
   - "明天要交 International Organization，帮我检查双盲自引、字数和补充材料"
   - "IO 投稿的第三人称自引和数据可用性声明该怎么写？"
-examples_ar:
-  - "استخدم تقديم مخطوطة إلى IO لهذه المهمة"
-  - "ساعدني في تطبيق تقديم مخطوطة إلى IO على مشروعي الحالي"
 ---
 
 # Submission Preflight (io-submission)

@@ -1,6 +1,5 @@
 ---
 name: "msom-review-process"
-name_ar: "عملية مراجعة M&SOM"
 description: >-
   Use to understand how Manufacturing & Service Operations Management (M&SOM) review and decisions work — the author-routed six-department structure, the Department Editor / Associate Editor / referee chain, double-anonymous review, special tracks (OM Forum, Practice Platform, OM Grand Challenges), and how to read a decision letter — before or after submitting.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - msom
   - review
@@ -18,14 +16,10 @@ examples:
   - Use msom review process for this task
   - Help me apply msom review process to my current project
 name_zh: "《Manufacturing & Service Operations Management》审稿流程"
-description_ar: "استخدمه لفهم كيفية عمل المراجعة والقرارات في Manufacturing & Service Operations Management (M&SOM) — هيكل الأقسام الستة الموجّه بالمؤلف، وسلسلة محرر القسم/المحرر المساعد/المحكّم، والمراجعة مزدوجة التعمية، والمسارات الخاصة (OM Forum، Practice Platform، OM Grand Challenges)، وكيفية قراءة خطاب القرار — قبل التقديم أو بعده."
 description_zh: "介绍 M&SOM 的评审与决策机制：作者选择的六部门路由、Department Editor/Associate Editor/审稿人链条、双匿名评审、OM Forum、Practice Platform、OM Grand Challenges 等特别 track，以及如何读懂决定信。"
 examples_zh:
   - "投 M&SOM 时要选 Department 和两位偏好 Department Editor，帮我理解这个流程"
   - "M&SOM 的 OM Forum 和 Practice Platform 有什么区别？哪类稿件适合投"
-examples_ar:
-  - "استخدم عملية مراجعة M&SOM لهذه المهمة"
-  - "ساعدني في تطبيق عملية مراجعة M&SOM على مشروعي الحالي"
 ---
 
 # Review Process (msom-review-process)

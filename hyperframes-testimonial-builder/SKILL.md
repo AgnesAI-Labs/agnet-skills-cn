@@ -1,6 +1,5 @@
 ---
 name: hyperframes-testimonial-builder
-name_ar: "باني فيديوهات الشهادات"
 description: >-
   Turn real customer reviews, quotes, and case-study results into polished
   social-proof videos built in HyperFrames -- single-testimonial spotlights,
@@ -13,7 +12,6 @@ license: MIT
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 tags:
   - hyperframes
   - testimonial
@@ -22,15 +20,11 @@ examples:
   - Use hyperframes testimonial builder for this task
   - Help me apply hyperframes testimonial builder to my current project
 name_zh: "HyperFrames 客户证言视频"
-description_ar: "حوّل مراجعات العملاء الحقيقية والاقتباسات ونتائج دراسات الحالة إلى فيديوهات دليل اجتماعي مصقولة مبنية في HyperFrames -- لقطات شهادة واحدة وجدار مراجعات وريلز أدلة مدفوعة بالإحصاءات مع ترجمات وتعليق صوتي، مقصوصة للعمودي والمربع والعريض. المحتوى الأعلى تحويلًا الذي لا تصنعه معظم الشركات."
 description_zh: >-
   把真实客户评价、引言和案例数据制作成精美的 HyperFrames 社交证明视频，包括单条证言短片、评价墙合集和数据驱动的成果短片，支持竖版、方形和横版并配字幕与配音。
 examples_zh:
   - "把这几条 Google 好评做成一支评价墙风格的竖版视频"
   - "用这个案例里的续约率数据做一支 20 秒的客户成果短片"
-examples_ar:
-  - "استخدم باني فيديوهات الشهادات لهذه المهمة"
-  - "ساعدني في تطبيق باني فيديوهات الشهادات على مشروعي الحالي"
 ---
 
 # HyperFrames Testimonial Builder

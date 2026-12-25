@@ -1,6 +1,5 @@
 ---
 name: tamarind
-name_ar: "Tamarind Bio"
 description: >-
   Provides access to a collection of open-source molecular design and structural
   biology tools on the Tamarind Bio platform, via its REST API or MCP server —
@@ -19,22 +18,17 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - tamarind
 examples:
   - Use tamarind for this task
   - Help me apply tamarind to my current project
 name_zh: "Tamarind 分子设计"
-description_ar: "يوفّر الوصول إلى مجموعة من أدوات تصميم الجزيئات والبيولوجيا البنيوية مفتوحة المصدر على منصة Tamarind Bio، عبر REST API أو خادم MCP — دون الحاجة إلى GPU محلي. تجمع Tamarind نماذج مفتوحة المصدر شهيرة للتنبؤ بالبنية (AlphaFold وBoltz وChai وESMFold)، والتصميم البروتيني والتصميم المرتبط والتصميم من الصفر (RFdiffusion وProteinMPNN وBoltzGen)، وتصميم الأجسام المضادة والأجسام النانوية وقابليتها للتطوير، والالتحام البروتين-الليجاند (DiffDock وAutodock Vina)، والتنبؤ بألفة الارتباط، وتوليد MSA، والديناميكا الجزيئية. استخدمه عندما يذكر المستخدم Tamarind أو tamarind.bio، أو يريد تشغيل أي من هذه الأدوات مفتوحة المصدر سحابيًا، أو يشير إلى app.tamarind.bio/api أو ترويسة x-api-key، أو يحتاج إلى تقديم دفعات من التسلسلات للتوصيف البنيوي أو الفيزيائي الحيوي."
 description_zh: >-
   通过 Tamarind Bio 的 REST API 或 MCP 云端运行 AlphaFold、RFdiffusion、ProteinMPNN、DiffDock 等开源分子设计与结构生物学工具，无需本地 GPU。
 examples_zh:
   - "用 Tamarind 的 API 提交一批蛋白序列做结构预测"
   - "在 Tamarind 上用 DiffDock 做蛋白配体对接并查看结果"
-examples_ar:
-  - "استخدم Tamarind Bio لهذه المهمة"
-  - "ساعدني في تطبيق Tamarind Bio على مشروعي الحالي"
 ---
 
 # Tamarind Bio

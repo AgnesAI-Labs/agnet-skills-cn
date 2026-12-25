@@ -1,6 +1,5 @@
 ---
 name: "auditing-kubernetes-cluster-rbac"
-name_ar: "تدقيق RBAC في عنقود Kubernetes"
 description: >-
   'Auditing Kubernetes cluster RBAC configurations to identify overly permissive roles, wildcard permissions, dangerous ClusterRoleBindings, service account abuse, and privilege escalation paths using kubectl, rbac-tool, KubiScan, and Kubeaudit. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - kubernetes
   - cluster
@@ -18,14 +16,10 @@ examples:
   - Use auditing kubernetes cluster rbac for this task
   - Help me apply auditing kubernetes cluster rbac to my current project
 name_zh: "Kubernetes 集群 RBAC 审计"
-description_ar: "يدقق إعدادات RBAC لعنقود Kubernetes لتحديد الأدوار المفرطة في السماح والأذونات العامة وارتباطات ClusterRoleBindings الخطرة وإساءة استخدام حسابات الخدمة ومسارات رفع الصلاحيات باستخدام kubectl وrbac-tool وKubiScan وKubeaudit."
 description_zh: "用 kubectl、rbac-tool、KubiScan 和 Kubeaudit 审计 Kubernetes 集群（EKS、GKE、AKS 等）的 RBAC 配置，找出权限过大的角色、通配符权限、危险 ClusterRoleBinding、ServiceAccount 滥用和提权路径。"
 examples_zh:
   - "用 rbac-tool 和 KubiScan 扫一下集群里权限过大的 ClusterRole 和绑定"
   - "审计 EKS 集群的 ServiceAccount，找出能创建特权 Pod 的账号"
-examples_ar:
-  - "استخدم تدقيق RBAC في عنقود Kubernetes لهذه المهمة"
-  - "ساعدني في تطبيق تدقيق RBAC في عنقود Kubernetes على مشروعي الحالي"
 ---
 
 # Auditing Kubernetes Cluster RBAC

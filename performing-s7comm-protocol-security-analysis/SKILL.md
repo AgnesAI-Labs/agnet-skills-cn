@@ -1,6 +1,5 @@
 ---
 name: "performing-s7comm-protocol-security-analysis"
-name_ar: "تحليل أمان بروتوكول S7comm"
 description: >-
   'Perform security analysis of Siemens S7comm and S7CommPlus protocols used by SIMATIC S7 PLCs to identify vulnerabilities including replay attacks, integrity bypass, unauthorized CPU stop commands, and program download manipulation exploiting weaknesses in S7-300, S7-400, S7-1200, and S7-1500 controllers. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - s7comm
   - protocol
@@ -19,14 +17,10 @@ examples:
   - Use performing s7comm protocol security analysis for this task
   - Help me apply performing s7comm protocol security analysis to my current project
 name_zh: "S7comm 协议安全分析"
-description_ar: "نفّذ تحليلًا أمنيًا لبروتوكولي Siemens S7comm وS7CommPlus المستخدمين في PLCs من نوع SIMATIC S7 لتحديد الثغرات بما فيها هجمات إعادة التشغيل وتجاوز السلامة وأوامر إيقاف CPU غير المصرّح بها والتلاعب بتنزيل البرامج باستغلال ضعف وحدات التحكم S7-300 وS7-400 وS7-1200 وS7-1500."
 description_zh: "分析西门子 SIMATIC S7 系列 PLC 使用的 S7comm 和 S7CommPlus 协议，识别重放攻击、完整性绕过、未授权 CPU 停机命令和程序下载篡改等漏洞，并构建检测规则。"
 examples_zh:
   - "分析 SIMATIC S7-1500 的 S7CommPlus 完整性机制，评估能不能被绕过"
   - "为 S7comm 重放和未授权停机攻击写检测规则"
-examples_ar:
-  - "استخدم تحليل أمان بروتوكول S7comm لهذه المهمة"
-  - "ساعدني في تطبيق تحليل أمان بروتوكول S7comm على مشروعي الحالي"
 ---
 
 # Performing S7comm Protocol Security Analysis

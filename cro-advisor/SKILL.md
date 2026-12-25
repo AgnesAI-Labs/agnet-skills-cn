@@ -1,6 +1,5 @@
 ---
 name: cro-advisor
-name_ar: "مستشار CRO"
 description: >-
   Use for B2B revenue leadership: forecasting, quotas, sales model, NRR and
   churn, pricing or sales capacity. Forecasts with revenue_forecast_model.py and
@@ -11,7 +10,6 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - cro
   - advisor
@@ -19,15 +17,11 @@ examples:
   - Use cro advisor for this task
   - Help me apply cro advisor to my current project
 name_zh: "CRO 营收顾问"
-description_ar: "استخدمه لقيادة إيرادات B2B: التوقعات، والحصص، ونموذج المبيعات، وNRR والتسرّب، والتسعير أو السعة البيعية. يتنبأ باستخدام revenue_forecast_model.py ويحلل التسرّب باستخدام churn_analyzer.py."
 description_zh: >-
   面向 B2B 营收负责人的决策支持，覆盖收入预测、配额设计、销售模式、净收入留存与流失、定价和销售人力规划，并附带收入预测模型与流失分析脚本。
 examples_zh:
   - "根据我们的商机管道和历史赢单率，帮我做一份下季度的收入预测"
   - "分析我们的 NRR 和流失数据，看看哪个客户群流失最严重，给出挽回建议"
-examples_ar:
-  - "استخدم مستشار CRO لهذه المهمة"
-  - "ساعدني في تطبيق مستشار CRO على مشروعي الحالي"
 ---
 
 # CRO Advisor

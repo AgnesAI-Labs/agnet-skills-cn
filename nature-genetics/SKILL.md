@@ -1,6 +1,5 @@
 ---
 name: "nature-genetics"
-name_ar: "Nature Genetics"
 description: >-
   Use when targeting Nature Genetics or deciding whether a genetics/genomics manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - nature
   - genetics
@@ -17,14 +15,10 @@ examples:
   - Use nature genetics for this task
   - Help me apply nature genetics to my current project
 name_zh: "《Nature Genetics》期刊匹配"
-description_ar: "استخدمه عند استهداف Nature Genetics أو تقرير ما إذا كانت مخطوطة وراثة/جينوميات تناسب هذه المنصة. يشفّر ملاءمة المجلة، والتأطير، ومعيار المنهج والأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، وقواعد الرفض المكتبي."
 description_zh: "遗传学或基因组学稿件与 Nature Genetics 的匹配度：GWAS、全基因组测序和多祖源分析要求规模大且解读严谨，功能基因组研究需把统计关联推进到机制认识，并检查体例与初筛风险。"
 examples_zh:
   - "我这篇 GWAS 样本量一般但功能验证很扎实，够投 Nature Genetics 吗？"
   - "按该刊要求评估这篇多祖源基因组学论文的规模和解读深度"
-examples_ar:
-  - "استخدم Nature Genetics لهذه المهمة"
-  - "ساعدني في تطبيق Nature Genetics على مشروعي الحالي"
 ---
 
 # Nature Genetics (nature-genetics)

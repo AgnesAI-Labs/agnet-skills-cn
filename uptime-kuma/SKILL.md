@@ -1,6 +1,5 @@
 ---
 name: uptime-kuma
-name_ar: "مراقبة Uptime Kuma"
 description: >-
   Monitor service uptime with Uptime Kuma — HTTP, TCP, DNS, Docker, and keyword
   checks, multi-channel alerts (Slack, email, webhook, Telegram, Discord),
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - uptime-kuma
   - monitoring
@@ -24,15 +22,11 @@ examples:
   - Use uptime kuma for this task
   - Help me apply uptime kuma to my current project
 name_zh: "Uptime Kuma 服务监控"
-description_ar: "راقب توافر الخدمة باستخدام Uptime Kuma — فحوص HTTP وTCP وDNS وDocker والكلمات المفتاحية، وتنبيهات متعددة القنوات (Slack، البريد الإلكتروني، webhook، Telegram، Discord)، وصفحات الحالة، ونوافذ الصيانة، وأتمتة API. يُستخدم عندما تتضمن المهام مراقبة توافر موقع أو خدمة أو إعداد التنبيهات أو إنشاء صفحات حالة عامة أو تتبّع مقاييس SLA."
 description_zh: >-
   使用自托管的 Uptime Kuma 监控服务可用性，支持 HTTP、TCP、DNS、Docker 和关键字检查，以及 Slack、邮件、Webhook 等多渠道告警、状态页和 API 自动化。
 examples_zh:
   - "用 Docker 部署 Uptime Kuma，监控官网和 Redis 并配置 Slack 告警"
   - "给这个 API 配置关键字监控，响应里没有 expected 内容就告警"
-examples_ar:
-  - "استخدم مراقبة Uptime Kuma لهذه المهمة"
-  - "ساعدني في تطبيق مراقبة Uptime Kuma على مشروعي الحالي"
 ---
 
 # Uptime Kuma

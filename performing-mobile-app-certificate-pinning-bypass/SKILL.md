@@ -1,6 +1,5 @@
 ---
 name: "performing-mobile-app-certificate-pinning-bypass"
-name_ar: "تجاوز تثبيت شهادات التطبيقات"
 description: >-
   'Bypasses SSL/TLS certificate pinning implementations in Android and iOS applications to enable traffic interception during authorized security assessments. Covers OkHttp, TrustManager, NSURLSession, and third-party pinning library bypass techniques using Frida, Objection, and custom scripts. Activates for requests involving certificate pinning bypass, SSL pinning defeat, mobile TLS interception, or proxy-resistant app testing. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - mobile
   - app
@@ -20,14 +18,10 @@ examples:
   - Use performing mobile app certificate pinning bypass for this task
   - Help me apply performing mobile app certificate pinning bypass to my current project
 name_zh: "移动应用证书绑定绕过"
-description_ar: "يتجاوز تطبيقات تثبيت شهادات SSL/TLS في تطبيقات Android وiOS لتمكين اعتراض حركة المرور أثناء تقييمات أمنية مصرّح بها. يغطي OkHttp وTrustManager وNSURLSession وتقنيات تجاوز مكتبات التثبيت من أطراف ثالثة باستخدام Frida وObjection وسكربتات مخصصة. يُفعَّل للطلبات المتعلقة بتجاوز تثبيت الشهادات، أو التغلب على تثبيت SSL، أو اعتراض TLS للجوال، أو اختبار التطبيقات المقاومة للوكيل."
 description_zh: "绕过 Android 和 iOS 应用的 SSL/TLS 证书绑定实现，覆盖 OkHttp、TrustManager、NSURLSession 及第三方绑定库，使用 Frida、Objection 和自定义脚本实现授权评估中的 HTTPS 流量拦截。"
 examples_zh:
   - "这个 Android App 开了证书绑定，用 Frida 绕过它好让 Burp 抓到包"
   - "iOS 应用不走代理解码，帮我用 Objection 检查并绕过它的 pinning"
-examples_ar:
-  - "استخدم تجاوز تثبيت شهادات التطبيقات لهذه المهمة"
-  - "ساعدني في تطبيق تجاوز تثبيت شهادات التطبيقات على مشروعي الحالي"
 ---
 # Performing Mobile App Certificate Pinning Bypass
 

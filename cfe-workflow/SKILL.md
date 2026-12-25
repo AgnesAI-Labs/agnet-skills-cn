@@ -1,6 +1,5 @@
 ---
 name: "cfe-workflow"
-name_ar: "سير عمل CFE"
 description: >-
   Use when deciding which cfe-* sub-skill to invoke next, or when sequencing manuscript work from topic selection through rebuttal for 《财经研究》 (Journal of Finance and Economics). Routes — does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cfe
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use cfe workflow for this task
   - Help me apply cfe workflow to my current project
 name_zh: "《财经研究》工作流程"
-description_ar: "تُستخدم عند تقرير أي مهارة فرعية cfe-* تستدعيها تاليًا، أو عند تسلسل عمل المخطوطة من اختيار الموضوع حتى الرد لـ 《财经研究》(Journal of Finance and Economics). توجّه — ولا تحل محل — المهارات المتخصصة."
 description_zh: "《财经研究》稿件写作的路由器：按当前阶段（选题、文献、识别、机制、异质性、政策含义、图表、摘要、风格、投稿、回复）推荐对应的 cfe-* 子技能，不替代各专门技能。"
 examples_zh:
   - "《财经研究》的稿子卡在机制和政策含义之间，下一步该用哪个技能？"
   - "帮我把《财经研究》从选题到审稿回复的流程理一遍"
-examples_ar:
-  - "استخدم سير عمل CFE لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل CFE على مشروعي الحالي"
 ---
 
 # 财经研究工作流（cfe-workflow）

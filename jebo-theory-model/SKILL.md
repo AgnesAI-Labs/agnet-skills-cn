@@ -1,6 +1,5 @@
 ---
 name: "jebo-theory-model"
-name_ar: "النظرية والنموذج — JEBO"
 description: >-
   Use when a Journal of Economic Behavior & Organization (JEBO) manuscript needs a behavioral or bounded-rationality model to organize, predict, or interpret its evidence. Right-sizes theory in a pluralist journal — from a sharp testable prediction to a standalone behavioral model or agent-based simulation; it does not design the identification or build the package.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jebo
   - theory
@@ -18,14 +16,10 @@ examples:
   - Use jebo theory model for this task
   - Help me apply jebo theory model to my current project
 name_zh: "《Journal of Economic Behavior & Organization》理论模型"
-description_ar: "استخدمها عندما تحتاج مخطوطة Journal of Economic Behavior & Organization (JEBO) إلى نموذج سلوكي أو نموذج عقلانية محدودة لتنظيم أدلتها أو التنبؤ بها أو تفسيرها. تضبط حجم النظرية في مجلة تعددية — من تنبؤ حاد قابل للاختبار إلى نموذج سلوكي مستقل أو محاكاة قائمة على الوكلاء؛ ولا تصمم التحديد ولا تبني الحزمة."
 description_zh: "为 Journal of Economic Behavior & Organization 稿件构建行为或有界理性模型，用来组织、预测或解释证据：从可检验的锐利预测到独立的行为模型或基于主体的仿真，按多元主义期刊的尺度拿捏理论分量。"
 examples_zh:
   - "审稿人问什么模型能解释我的实验行为，帮我按 JEBO 的要求搭一个简单的有界理性模型"
   - "我做的被试间合作实验该配多重的理论，是否需要 Agent-based 仿真？"
-examples_ar:
-  - "استخدم النظرية والنموذج — JEBO لهذه المهمة"
-  - "ساعدني في تطبيق النظرية والنموذج — JEBO على مشروعي الحالي"
 ---
 
 # Behavioral Theory & Model (jebo-theory-model)

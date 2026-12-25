@@ -1,23 +1,17 @@
 ---
 name: azure-identity-ts
-name_ar: "Azure Identity (TS)"
 name_zh: "Azure 认证 TypeScript"
-description_ar: "صادِق خدمات Azure باستخدام مكتبة Azure Identity لـ JavaScript (@azure/identity). يُستخدم عند تهيئة المصادقة بـ DefaultAzureCredential أو الهوية المُدارة أو مديري الخدمة أو تسجيل الدخول التفاعلي عبر المتصفح."
 description: "Authenticate to Azure services using Azure Identity library for JavaScript (@azure/identity). Use when configuring authentication with DefaultAzureCredential, managed identity, service principals, or interactive browser login."
 description_zh: "用 Azure Identity JavaScript/TypeScript 库认证 Azure 服务：DefaultAzureCredential、托管标识、服务主体与交互式浏览器登录。在 Node/TS 中配置 Azure 认证时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Add DefaultAzureCredential to this Node app"
   - "Sign in interactively from the browser"
 examples_zh:
   - "给这个 Node 应用加 DefaultAzureCredential"
   - "用浏览器交互式登录 Azure"
-examples_ar:
-  - "أضف DefaultAzureCredential إلى تطبيق Node هذا"
-  - "سجّل الدخول تفاعليًا من المتصفح"
 author: Microsoft
 version: 1.0.0
 tags:

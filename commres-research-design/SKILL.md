@@ -1,6 +1,5 @@
 ---
 name: "commres-research-design"
-name_ar: "تصميم بحث الاتصال"
 description: >-
   Use when defending the research design of a Communication Research (CR) manuscript — experiments (lab/online), panel surveys, and content analysis with intercoder reliability. CR is quantitative and demanding about identification, measurement, and confound control. Strengthens the design; it does not write code.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - commres
   - research
@@ -18,14 +16,10 @@ examples:
   - Use commres research design for this task
   - Help me apply commres research design to my current project
 name_zh: "《Communication Research》研究设计"
-description_ar: "استخدمه عند الدفاع عن تصميم البحث لمخطوطة Communication Research (CR) — التجارب (المختبرية/الإلكترونية)، ومسوحات اللوحات، وتحليل المحتوى بموثوقية بين المدونين. CR كمية وصارمة بشأن التحديد والقياس والتحكم في العوامل الملبسة. يقوي التصميم؛ ولا يكتب كود."
 description_zh: "为 Communication Research 稿件辩护研究设计：实验、面板调查和内容分析各自的设计规范，包括预注册、先验功效、刺激抽样、内容编码信度、因果识别和混淆变量控制，量化传播学标准。"
 examples_zh:
   - "帮我按 Communication Research 标准完善在线实验的预注册、功效分析和刺激抽样"
   - "我的内容分析被质疑编码信度，帮我设计编码方案和信度检验"
-examples_ar:
-  - "استخدم تصميم بحث الاتصال لهذه المهمة"
-  - "ساعدني في تطبيق تصميم بحث الاتصال على مشروعي الحالي"
 ---
 
 # Research Design (commres-research-design)

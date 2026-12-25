@@ -1,6 +1,5 @@
 ---
 name: "jpsp-open-science-and-transparency"
-name_ar: "العلم المفتوح والشفافية في JPSP"
 description: >-
   Use when meeting the Journal of Personality and Social Psychology (JPSP) transparency requirements — TOP Guidelines at Level 2, JARS reporting, data/code/materials disclosure to a trusted repository, preregistration status, and Registered Reports. Guides compliance; it does not create data or post your files for you.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jpsp
   - open
@@ -19,14 +17,10 @@ examples:
   - Use jpsp open science and transparency for this task
   - Help me apply jpsp open science and transparency to my current project
 name_zh: "《Journal of Personality and Social Psychology》开放科学"
-description_ar: "استخدم هذه المهارة عند استيفاء متطلبات الشفافية في Journal of Personality and Social Psychology (JPSP) — إرشادات TOP في المستوى 2، وإبلاغ JARS، والإفصاح عن البيانات/الكود/المواد إلى مستودع موثوق، وحالة التسجيل المسبق، والتقارير المسجلة. توجّه الامتثال؛ ولا تنشئ البيانات ولا تنشر ملفاتك بالنيابة عنك."
 description_zh: "对照 JPSP 的透明性要求准备合规材料：TOP Guidelines 二级要求、JARS 报告、数据/代码/材料向可信仓库的公开声明、预注册状态以及注册报告。只做合规指导，不代替你上传文件或生成数据。"
 examples_zh:
   - "帮我起草 JPSP 投稿需要的透明性声明和开放科学披露部分"
   - "这篇研究没做预注册，JPSP 的 TOP Level 2 要求我该怎么如实说明"
-examples_ar:
-  - "استخدم العلم المفتوح والشفافية في JPSP لهذه المهمة"
-  - "ساعدني في تطبيق العلم المفتوح والشفافية في JPSP على مشروعي الحالي"
 ---
 
 # Open Science & Transparency (jpsp-open-science-and-transparency)

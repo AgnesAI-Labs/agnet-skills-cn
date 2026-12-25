@@ -1,6 +1,5 @@
 ---
 name: "arecon-writing-style"
-name_ar: "أسلوب كتابة ARE"
 description: >-
   Use when revising an Annual Review of Economics (ARE) review for the ARE voice — authoritative, accessible to economists outside the subfield, signposted, with a strong opening, a forward-looking close, and a survey-style abstract. Polishes prose and structure; it does not design the framework (arecon-organizing-framework) or appraise evidence (arecon-evidence-standards).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - arecon
   - style
@@ -17,14 +15,10 @@ examples:
   - Use arecon writing style for this task
   - Help me apply arecon writing style to my current project
 name_zh: "《Annual Review of Economics》写作规范"
-description_ar: "يُستخدم عند مراجعة مراجعة Annual Review of Economics (ARE) لصوت ARE — موثوق وسهل الوصول لاقتصاديين خارج التخصص الفرعي ومُوجَّه بإشارات، بافتتاحية قوية وخاتمة استشرافية وملخص بأسلوب المسح. يصقل النثر والبنية؛ ولا يصمم الإطار (arecon-organizing-framework) أو يقيّم الأدلة (arecon-evidence-standards)."
 description_zh: "按《Annual Review of Economics》的综述语体润色稿件：权威但让子领域外的经济学家读得懂，结构有前瞻路标，开篇有力、结尾指向未来议程，摘要采用综述式写法而非论文摘要。"
 examples_zh:
   - "帮我把经济学年度评论的综述改成让外领域经济学家也能读下去的语体"
   - "我的经济学年度评论摘要写得像论文摘要，怎么改成综述式摘要并补一个具体的研究议程结尾？"
-examples_ar:
-  - "استخدم أسلوب كتابة ARE لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب كتابة ARE على مشروعي الحالي"
 ---
 
 # ARE Writing Style — the Review Voice (arecon-writing-style)

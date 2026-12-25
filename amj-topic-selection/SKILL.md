@@ -1,6 +1,5 @@
 ---
 name: "amj-topic-selection"
-name_ar: "اختيار الموضوع AMJ"
 description: >-
   Use when scoping or sanity-checking a research question for an Academy of Management Journal (AMJ) manuscript — fit, theory-drivenness, and feasibility. Decides whether the idea can earn a theoretical contribution; it does not build the theory itself (use amj-theory-development) or position the literature (amj-literature-positioning).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - amj
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use amj topic selection for this task
   - Help me apply amj topic selection to my current project
 name_zh: "《Academy of Management Journal》选题定位"
-description_ar: "يُستخدم عند تحديد نطاق سؤال بحثي أو فحصه المعقول لمخطوطة Academy of Management Journal (AMJ) — الملاءمة، والقيادة النظري، والجدوى. يقرر ما إذا كانت الفكرة يمكن أن تكسب إسهامًا نظريًا؛ ولا يبني النظرية نفسها (استخدم amj-theory-development) أو يحدد موقع الأدبيات (amj-literature-positioning)."
 description_zh: "为 AMJ 论文界定和检验研究问题，评估是否契合该刊的理论驱动实证定位以及可行性，并与 AMR、ASQ、SMJ 或领域期刊比较投稿去向。"
 examples_zh:
   - "我有一个数据和一个现象但问题不聚焦，帮我判断能不能投 AMJ"
   - "这个研究问题的贡献是理论驱动还是纯现象描述，该投 AMJ 还是 AMR"
-examples_ar:
-  - "استخدم اختيار الموضوع AMJ لهذه المهمة"
-  - "ساعدني في تطبيق اختيار الموضوع AMJ على مشروعي الحالي"
 ---
 
 # Topic Selection & AMJ Fit (amj-topic-selection)

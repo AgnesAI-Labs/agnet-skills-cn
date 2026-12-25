@@ -1,6 +1,5 @@
 ---
 name: "asr-literature-positioning"
-name_ar: "تموضع أدبيات ASR"
 description: >-
   Use when positioning an American Sociological Review (ASR) manuscript against the literature so it reads as a broad sociological contribution rather than a subfield note. Stakes the contribution in a debate that travels across sociology; it does not write the literature review.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - asr
   - literature
@@ -18,14 +16,10 @@ examples:
   - Use asr literature positioning for this task
   - Help me apply asr literature positioning to my current project
 name_zh: "《American Sociological Review》文献定位"
-description_ar: "يُستخدم عند وضع مخطوطة American Sociological Review (ASR) مقابل الأدبيات بحيث تُقرأ كمساهمة سوسيولوجية واسعة لا كملاحظة تخصص فرعي. يحدد الرهان في نقاش يمتد عبر السوسيولوجيا؛ ولا يكتب مراجعة الأدبيات."
 description_zh: "将 American Sociological Review 稿件定位于整个社会学都关心的不平等、文化、制度等大辩论中，说明研究改变什么，避免沦为狭窄子领域的短讯。"
 examples_zh:
   - "审稿人说我的 ASR 稿子只像个子领域研究，帮我重做文献定位"
   - "怎样在 ASR 引言里把研究接入学界公认的宏观社会学争论？"
-examples_ar:
-  - "استخدم تموضع أدبيات ASR لهذه المهمة"
-  - "ساعدني في تطبيق تموضع أدبيات ASR على مشروعي الحالي"
 ---
 
 # Literature Positioning (asr-literature-positioning)

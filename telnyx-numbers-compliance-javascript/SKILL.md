@@ -1,6 +1,5 @@
 ---
 name: "telnyx-numbers-compliance-javascript"
-name_ar: "امتثال الأرقام — JavaScript SDK"
 description: >-
   Manage regulatory requirements, number bundles, supporting documents, and verified numbers for compliance. This skill provides JavaScript SDK examples.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - numbers
@@ -19,14 +17,10 @@ examples:
   - Use telnyx numbers compliance javascript for this task
   - Help me apply telnyx numbers compliance javascript to my current project
 name_zh: "Telnyx 号码合规管理（JavaScript）"
-description_ar: "أدِر المتطلبات التنظيمية وحزم الأرقام والمستندات الداعمة والأرقام المتحقق منها للامتثال. توفّر هذه المهارة أمثلة JavaScript SDK."
 description_zh: "使用 Telnyx JavaScript SDK 管理号码的监管要求（regulatory requirements）、号码包（number bundles）、证明文件和已验证号码，用于合规审核，含客户端初始化、API Key 配置与错误处理。"
 examples_zh:
   - "用 JavaScript SDK 查看这个号码需要的监管要求并上传证明文件"
   - "用 JavaScript SDK，提交号码包并查询已验证号码的合规审核状态"
-examples_ar:
-  - "استخدم امتثال الأرقام — JavaScript SDK لهذه المهمة"
-  - "ساعدني في تطبيق امتثال الأرقام — JavaScript SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

@@ -1,23 +1,17 @@
 ---
 name: codeql
-name_ar: "CodeQL"
 name_zh: "CodeQL 代码扫描"
-description_ar: "دليل شامل لإعداد وتكوين فحص كود CodeQL عبر سير عمل GitHub Actions وواجهة CodeQL CLI. استخدم هذه المهارة عندما يحتاج المستخدمون مساعدة في تكوين فحص الكود أو ملفات سير عمل CodeQL أو أوامر CodeQL CLI أو مخرجات SARIF أو إعداد التحليل الأمني أو استكشاف أخطاء تحليل CodeQL."
 description: Comprehensive guide for setting up and configuring CodeQL code scanning via GitHub Actions workflows and the CodeQL CLI. This skill should be used when users need help with code scanning configuration, CodeQL workflow files, CodeQL CLI commands, SARIF output, security analysis setup, or troubleshooting CodeQL analysis.
 description_zh: "通过 GitHub Actions 工作流和 CodeQL CLI 配置代码扫描的完整指南：工作流文件、CLI 命令、SARIF 输出、安全分析与排障。配置 CodeQL 时使用。"
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 examples:
   - "Set up CodeQL scanning for this repo"
   - "Troubleshoot the CodeQL workflow failure"
 examples_zh:
   - "给这个仓库配置 CodeQL 扫描"
   - "排查一下 CodeQL 工作流失败"
-examples_ar:
-  - "أعدّ فحص CodeQL لهذا المستودع"
-  - "استكشف سبب فشل سير عمل CodeQL"
 author: GitHub
 version: 1.0.0
 tags:

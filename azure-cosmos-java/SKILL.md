@@ -1,8 +1,6 @@
 ---
 name: azure-cosmos-java
-name_ar: "Azure Cosmos DB (Java)"
 name_zh: "Cosmos DB Java"
-description_ar: "Azure Cosmos DB SDK لـ Java. عمليات قاعدة بيانات NoSQL بتوزيع عالمي ودعم متعدد النماذج وأنماط تفاعلية. التشغيلات: «CosmosClient java» و«CosmosAsyncClient» و«cosmos database java» و«cosmosdb java» و«document database java»."
 description: |-
   Azure Cosmos DB SDK for Java. NoSQL database operations with global distribution, multi-model support, and reactive patterns.
   Triggers: "CosmosClient java", "CosmosAsyncClient", "cosmos database java", "cosmosdb java", "document database java".
@@ -10,16 +8,12 @@ description_zh: "Azure Cosmos DB Java SDK：NoSQL 数据库操作，支持全球
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 examples:
   - "Create a Cosmos container in Java"
   - "Run a cross-partition query with CosmosAsyncClient"
 examples_zh:
   - "在 Java 里建一个 Cosmos 容器"
   - "用 CosmosAsyncClient 跑跨分区查询"
-examples_ar:
-  - "أنشئ حاوية Cosmos في Java"
-  - "شغّل استعلامًا عبر الأقسام بـ CosmosAsyncClient"
 author: Microsoft
 version: 1.0.0
 tags:

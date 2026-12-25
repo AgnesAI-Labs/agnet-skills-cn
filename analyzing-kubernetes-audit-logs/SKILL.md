@@ -1,6 +1,5 @@
 ---
 name: "analyzing-kubernetes-audit-logs"
-name_ar: "تحليل سجلات تدقيق Kubernetes"
 description: >-
   Parses Kubernetes API server audit logs (JSON lines) to detect exec-into-pod, secret access, RBAC modifications, privileged pod creation, and anonymous API access, and builds SIEM detection rules from the event patterns. Use when investigating a suspected cluster compromise, reconstructing what an attacker did through the API server, or writing Kubernetes-specific detection content. Keywords: audit policy, audit log, kube-apiserver, exec into pod, RBAC change, anonymous access, detection rules. Do not use for syscall-level detection inside a running container - use detecting-container-runtime-threats-with-falco. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - kubernetes
   - audit
@@ -18,14 +16,10 @@ examples:
   - Use analyzing kubernetes audit logs for this task
   - Help me apply analyzing kubernetes audit logs to my current project
 name_zh: "Kubernetes 审计日志分析"
-description_ar: "يحلل سجلات تدقيق خادم API في Kubernetes (صيغة JSON lines) لاكتشاف تنفيذ الأوامر داخل الحاويات (exec-into-pod)، والوصول إلى الأسرار، وتعديلات RBAC، وإنشاء الحاويات ذات الصلاحيات المرتفعة، والوصول المجهول إلى API، ويبني قواعد كشف SIEM من أنماط الأحداث. يُستخدم عند التحقيق في اشتباه اختراق عنقود، أو إعادة بناء ما فعله مهاجم عبر خادم API، أو كتابة محتوى كشف خاص بـ Kubernetes. الكلمات المفتاحية: audit policy، audit log، kube-apiserver، exec into pod، RBAC change، anonymous access، detection rules. لا يُستخدم للكشف على مستوى استدعاءات النظام داخل حاوية قيد التشغيل - استخدم detecting-container-runtime-threats-with-falco."
 description_zh: "解析 kube-apiserver 审计日志（JSON lines），检测 exec 进入 Pod、读取 Secret、修改 RBAC、创建特权 Pod 和匿名 API 访问等事件，并基于事件模式编写面向 Kubernetes 的 SIEM 检测规则。"
 examples_zh:
   - "分析这份 kube-apiserver 审计日志，看有没有 exec 进 Pod 或读取 Secret 的行为"
   - "写检测规则识别集群里的匿名访问和 RBAC 变更"
-examples_ar:
-  - "استخدم تحليل سجلات تدقيق Kubernetes لهذه المهمة"
-  - "ساعدني في تطبيق تحليل سجلات تدقيق Kubernetes على مشروعي الحالي"
 ---
 
 # Analyzing Kubernetes Audit Logs

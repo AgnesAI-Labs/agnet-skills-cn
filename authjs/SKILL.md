@@ -1,6 +1,5 @@
 ---
 name: authjs
-name_ar: "Auth.js"
 description: >-
   Auth.js (formerly NextAuth.js) is an open-source authentication library that
   adds OAuth sign-in, magic links, credentials and WebAuthn to Next.js,
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 tags:
   - authentication
   - oauth
@@ -25,15 +23,11 @@ examples:
   - Use authjs for this task
   - Help me apply authjs to my current project
 name_zh: "Auth.js 认证集成"
-description_ar: "Auth.js (سابقًا NextAuth.js) مكتبة مصادقة مفتوحة المصدر تضيف تسجيل الدخول بـ OAuth والروابط السحرية وبيانات الاعتماد وWebAuthn إلى Next.js وSvelteKit وExpress وأطر أخرى. يُستخدم عندما يطلب المستخدم إضافة تسجيل دخول بـ Google أو GitHub أو إعداد NextAuth v5 أو حماية المسارات بـ middleware أو proxy أو إضافة أدوار إلى الجلسة أو ربط محوّل قاعدة بيانات مثل Drizzle أو Prisma. ملاحظة: المشروع في وضع الصيانة تحت Better Auth."
 description_zh: >-
   Auth.js（原 NextAuth.js）是开源认证库，为 Next.js、SvelteKit、Express 等框架提供 OAuth 登录、魔法链接、凭据与 WebAuthn，并支持 Drizzle、Prisma 等数据库适配器。
 examples_zh:
   - "帮我给 Next.js 15 项目加上 GitHub 登录并保护后台路由"
   - "在 SvelteKit 里用 Auth.js 配置邮箱魔法链接登录"
-examples_ar:
-  - "استخدم Auth.js لهذه المهمة"
-  - "ساعدني في تطبيق Auth.js على مشروعي الحالي"
 ---
 
 # Auth.js (NextAuth) — Authentication for the Web

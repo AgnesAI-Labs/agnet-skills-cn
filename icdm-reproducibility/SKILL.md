@@ -1,6 +1,5 @@
 ---
 name: "icdm-reproducibility"
-name_ar: "قابلية استنساخ ICDM"
 description: >-
   Use when strengthening reproducibility for an ICDM (IEEE International Conference on Data Mining) paper - seeds, configs, compute and data reporting, and an anonymized reproduction package that survives the Research Track's triple-blind regime while every detail fights for room inside the single 10-page IEEE all-inclusive cap.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - icdm
   - reproducibility
@@ -17,14 +15,10 @@ examples:
   - Use icdm reproducibility for this task
   - Help me apply icdm reproducibility to my current project
 name_zh: "ICDM 可复现性"
-description_ar: "استخدمه عند تقوية قابلية الاستنساخ لورقة ICDM (IEEE International Conference on Data Mining) - البذور والإعدادات وتقرير الحوسبة والبيانات، وحزمة استنساخ مجهولة تصمد لنظام التعمية الثلاثية في مسار الأبحاث بينما تكافح كل تفصيلة على مساحة داخل حد 10 صفحات الشامل في IEEE."
 description_zh: "提升 ICDM 论文的可复现程度：披露随机种子、配置、算力与数据，并提供在三盲研究赛道下不暴露身份的复现包，同时把关键信息压缩进单一 10 页含参考文献与附录的硬上限；投稿时填写的可复现性清单只是底线。"
 examples_zh:
   - "ICDM 投稿时填了可复现性清单，正文里还需要补哪些种子和配置信息？"
   - "帮我把 ICDM 的复现代码包做成匿名的，还要塞进 10 页的限制里"
-examples_ar:
-  - "استخدم قابلية استنساخ ICDM لهذه المهمة"
-  - "ساعدني في تطبيق قابلية استنساخ ICDM على مشروعي الحالي"
 ---
 
 # ICDM Reproducibility

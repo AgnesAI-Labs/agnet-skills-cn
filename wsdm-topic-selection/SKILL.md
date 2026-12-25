@@ -1,6 +1,5 @@
 ---
 name: "wsdm-topic-selection"
-name_ar: "اختيار موضوع WSDM"
 description: >-
   Use when deciding whether a project belongs at WSDM or a neighbor - tests for the web/social-data core and the practical-yet-principled bar, scope coverage from web search and recommendation to social networks and responsible web AI, routing against SIGIR, KDD, WWW, CIKM, RecSys, and ICWSM, and long-versus-short-track fit.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - wsdm
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use wsdm topic selection for this task
   - Help me apply wsdm topic selection to my current project
 name_zh: "WSDM 选题定位"
-description_ar: "يُستخدم عند تحديد ما إذا كان المشروع ينتمي إلى WSDM أم إلى مؤتمر مجاور — اختبارات جوهر بيانات الويب/الاجتماعية ومعيار العملي-مع-المبدئي، وتغطية النطاق من البحث على الويب والتوصية إلى الشبكات الاجتماعية والذكاء الاصطناعي الويب المسؤول، والتوجيه مقابل SIGIR وKDD وWWW وCIKM وRecSys وICWSM، وملاءمة المسار الطويل مقابل القصير."
 description_zh: "判断项目是否属于 WSDM 关注的 Web 与社交网络数据检索挖掘范围，检验务实而有原则的标准，在 SIGIR、KDD、WWW、CIKM、RecSys、ICWSM 之间选刊并判断长文还是短文更合适。"
 examples_zh:
   - "帮我判断这个社交图挖掘项目是投 WSDM 还是 ICWSM 更合适"
   - "我的方法只在一个 web 数据集上做实验，够不够得上 WSDM 的数据门槛"
-examples_ar:
-  - "استخدم اختيار موضوع WSDM لهذه المهمة"
-  - "ساعدني في تطبيق اختيار موضوع WSDM على مشروعي الحالي"
 ---
 
 # WSDM Topic Selection

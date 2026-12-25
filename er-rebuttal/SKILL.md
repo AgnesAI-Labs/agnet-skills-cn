@@ -1,6 +1,5 @@
 ---
 name: "er-rebuttal"
-name_ar: "رد ER"
 description: >-
   Use when responding to reviewer and editorial-board reports for an 《经济研究》 (Economic Research Journal) R&R — sequencing manuscript revision before letter writing, drafting point-by-point replies in the accept / partial-accept / decline modes, prioritizing 编委 theory-positioning comments, and deciding whether new results go in the body or an appendix. 使用时机：收到《经济研究》外审或编委意见、准备修订正文并撰写逐条回复信、或多轮修改中回复与正文出现不一致时。
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - er
   - rebuttal
@@ -17,14 +15,10 @@ examples:
   - Use er rebuttal for this task
   - Help me apply er rebuttal to my current project
 name_zh: "《经济研究》审稿回复"
-description_ar: "استخدمها عند الرد على تقارير المراجعين وهيئة التحرير لطلب مراجعة وإعادة تقديم في Economic Research Journal (ERJ) — ترتيب مراجعة المخطوطة قبل كتابة الخطاب، وصياغة ردود نقطة بنقطة في أوضاع القبول / القبول الجزئي / الرفض، وإعطاء الأولوية لتعليقات أعضاء هيئة التحرير المتعلقة بتحديد موقع النظرية، وتقرير ما إذا كانت النتائج الجديدة في المتن أو الملحق. وقت الاستخدام: عند استلام مراجعة خارجية أو ملاحظات هيئة التحرير، أو إعداد مراجعة المتن وكتابة خطاب رد تفصيلي، أو عندما يختلف الرد والمتن في جولات متعددة."
 description_zh: "回应《经济研究》外审与编委意见：先修订正文再写逐条回复信，按完全接受、部分接受、不接受三种模式起草，重点回应编委关于理论定位的意见，并决定新增结果放正文还是附录；保证多轮修改中回复与正文一致。"
 examples_zh:
   - "收到《经济研究》的 R&R 和两条编委意见，帮我安排修订顺序并起草逐条回复信"
   - "编委质疑这篇稿子的理论定位，帮我写重点回应段并标明正文改动位置"
-examples_ar:
-  - "استخدم رد ER لهذه المهمة"
-  - "ساعدني في تطبيق رد ER على مشروعي الحالي"
 ---
 
 # 修改回复（er-rebuttal）

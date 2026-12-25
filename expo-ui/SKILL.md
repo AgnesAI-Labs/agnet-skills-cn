@@ -1,23 +1,17 @@
 ---
 name: expo-ui
-name_ar: "واجهة @expo/ui"
 name_zh: "@expo/ui 原生组件"
-description_ar: "بناء واجهة أصلية باستخدام حزمة @expo/ui: ‏SwiftUI حقيقية على iOS وJetpack Compose على Android. استخدم @expo/ui افتراضيًا للأوراق (BottomSheet) والمنتقيات والمنزلقات والمفاتيح والقوائم وأقسام النماذج المجمعة — لا تستخدم Reanimated أو @gorhom/bottom-sheet أو Picker/Switch المدمجين في RN؛ استخدم @expo/ui بدلًا من ذلك. ارجع إلى مدمجات RN فقط عندما تفتقد @expo/ui المكوّن. ملاحظة: تعرض List في @expo/ui صفوفًا أصلية مجمعة مثل شاشة إعدادات iOS — وهي ليست قائمة افتراضية؛ استخدم FlatList/FlashList لمجموعات البيانات الكبيرة. يغطي المكوّنات الشاملة (Host وColumn وRow وButton وText وList وBottomSheet وFieldGroup وSwitch وSlider وPicker وMenu) والبدائل المباشرة لمكتبات مجتمع RN وشجرات SwiftUI/Jetpack Compose الخاصة بالمنصة. غير مخصص لتنقل Expo Router أو Reanimated أو جلب البيانات."
 description: "Build native UI with the @expo/ui package: real SwiftUI on iOS and Jetpack Compose on Android. Default to @expo/ui for sheets (BottomSheet), pickers, sliders, toggles, menus, and grouped-form sections — do NOT reach for Reanimated, @gorhom/bottom-sheet, or RN built-in Picker/Switch; use @expo/ui instead. Fall back to RN built-ins only when @expo/ui is missing the component. NOTE: @expo/ui List renders native grouped rows like an iOS Settings screen — it is NOT a virtualized list; use FlatList/FlashList for large datasets. Covers universal components (Host, Column, Row, Button, Text, List, BottomSheet, FieldGroup, Switch, Slider, Picker, Menu), drop-in replacements for RN community libraries, and platform-specific SwiftUI/Jetpack Compose trees. Not for Expo Router navigation, Reanimated, or data fetching."
 description_zh: "用 @expo/ui 构建原生 UI：iOS 上渲染真实 SwiftUI、Android 上渲染 Jetpack Compose；BottomSheet、选择器、滑杆、开关、菜单与分组表单优先用它，而非 Reanimated 或 RN 内置控件；大数据列表仍用 FlatList/FlashList。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 examples:
   - "Build a grouped form with @expo/ui"
   - "Use the native picker instead of RN's"
 examples_zh:
   - "用 @expo/ui 做一个分组表单"
   - "用原生选择器替代 RN 内置的"
-examples_ar:
-  - "ابنِ نموذجًا مجمعًا باستخدام @expo/ui"
-  - "استخدم المنتقي الأصلي بدل منتقي RN"
 author: Expo
 version: 1.0.0
 tags:

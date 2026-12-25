@@ -1,6 +1,5 @@
 ---
 name: saucelabs-migration-skill
-name_ar: "الترحيل من Sauce Labs"
 description: >-
   Migrate test automation from Sauce Labs to TestMu AI (formerly LambdaTest) in
   any language or framework. Covers Selenium and Appium on
@@ -20,7 +19,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - saucelabs
   - migration
@@ -29,15 +27,11 @@ examples:
   - Use saucelabs migration skill for this task
   - Help me apply saucelabs migration skill to my current project
 name_zh: "Sauce Labs 迁移 TestMu AI"
-description_ar: "يرحّل أتمتة الاختبار من Sauce Labs إلى TestMu AI (سابقاً LambdaTest) بأي لغة أو إطار. يغطي Selenium وAppium على ondemand.REGION.saucelabs.com، وsaucectl (Playwright، Cypress، TestCafe، Espresso، XCUITest، Replay)، وSauce Connect 4 و5، وSauce Storage، و@wdio/sauce-service، و@saucelabs/playwright-reporter، وSauce Visual. يُستخدم كلما أراد أحدهم نقل أو تبديل أو منفذ أو ترحيل الاختبارات من Sauce Labs إلى TestMu AI أو LambdaTest، أو سأل عن مكافئ TestMu أو LT:Options لميزة أو إعداد CLI أو API من Sauce Labs، أو ذكر sauce:options أو saucectl أو .sauce/config.yml أو Sauce Connect أو sc run أو SAUCE_USERNAME أو sauce:job-result أو storage:filename=، أو أراد خطة ترحيل أو تقديراً أو PR أو قائمة تحقق لمستودع على Sauce Labs، حتى دون كلمة migrate."
 description_zh: >-
   将 Selenium、Appium、saucectl、Sauce Connect、Sauce Storage 等测试自动化从 Sauce Labs 迁移到 TestMu AI（原 LambdaTest），提供配置映射、迁移计划、预估和验证步骤。
 examples_zh:
   - "帮我把这个用 saucectl 跑 Playwright 的仓库迁移到 TestMu AI"
   - "Sauce Connect 4 在 TestMu AI 里对应的替代方案是什么"
-examples_ar:
-  - "استخدم الترحيل من Sauce Labs لهذه المهمة"
-  - "ساعدني في تطبيق الترحيل من Sauce Labs على مشروعي الحالي"
 ---
 
 # Sauce Labs to TestMu AI migration

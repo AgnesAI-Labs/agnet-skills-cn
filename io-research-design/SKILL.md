@@ -1,6 +1,5 @@
 ---
 name: "io-research-design"
-name_ar: "تصميم البحث لمجلة IO"
 description: >-
   Use when defending the research design of an International Organization (IO) manuscript on international-level questions — causal identification with dyadic/TSCS/network data, case selection and process tracing for international cases, survey/conjoint experiments on foreign-policy attitudes, or formal-empirical linkage. IO judges each IR tradition on its own terms and verifies results and proofs before final acceptance. Strengthens the design; it does not write code.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - io
   - research
@@ -18,14 +16,10 @@ examples:
   - Use io research design for this task
   - Help me apply io research design to my current project
 name_zh: "《International Organization》研究设计"
-description_ar: "استخدم عند الدفاع عن تصميم بحث مخطوطة International Organization (IO) في أسئلة المستوى الدولي — التحديد السببي ببيانات ثنائية/TSCS/شبكية، واختيار الحالات وتتبع العمليات للحالات الدولية، والتجارب المسحية/المشتركة على اتجاهات السياسة الخارجية، أو الربط الشكلي بالتجريبي. تحكم IO على كل تقليد IR بشروطه وتبحث النتائج والبراهين قبل القبول النهائي. يقوي التصميم؛ ولا يكتب الكود."
 description_zh: "为 International Organization 的国际层面问题辩护研究设计：针对二元、面板或网络数据做因果识别，国际案例选择与过程追踪，外交政策态度的调查或联合实验，形式与实证的衔接，并按各自 IR 传统标准接受核验。"
 examples_zh:
   - "审稿人质疑我的国际关系因果识别和案例选择，帮我补强研究设计"
   - "我准备做一个外交政策态度的联合实验，按 IO 的要求预分析计划该怎么写？"
-examples_ar:
-  - "استخدم تصميم البحث لمجلة IO لهذه المهمة"
-  - "ساعدني في تطبيق تصميم البحث لمجلة IO على مشروعي الحالي"
 ---
 
 # Research Design (io-research-design)

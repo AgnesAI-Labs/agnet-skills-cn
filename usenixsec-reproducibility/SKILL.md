@@ -1,6 +1,5 @@
 ---
 name: "usenixsec-reproducibility"
-name_ar: "قابلية التكرار في USENIX Security"
 description: >-
   Use when strengthening reproducibility for a USENIX Security Symposium paper — writing the mandatory Open Science appendix, deciding what can and cannot be shared (exploit code, vulnerable-device data, human-subjects material), and making measurement, attack, and defense results independently regenerable.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - usenixsec
   - reproducibility
@@ -17,14 +15,10 @@ examples:
   - Use usenixsec reproducibility for this task
   - Help me apply usenixsec reproducibility to my current project
 name_zh: "USENIX Security 可复现性"
-description_ar: "يُستخدم عند تعزيز قابلية التكرار في ورقة ندوة USENIX Security — كتابة ملحق العلوم المفتوحة الإلزامي، وتحديد ما يمكن مشاركته وما لا يمكن (كود الاستغلال، وبيانات الأجهزة المعرضة للثغرات، ومواد التجارب على البشر)، وجعل نتائج القياس والهجوم والدفاع قابلة لإعادة التوليد بشكل مستقل."
 description_zh: "提升 USENIX Security 论文的可复现性：撰写强制的 Open Science 附录，判断哪些内容可以共享、哪些受限制（如漏洞利用代码、易受攻击设备数据、人体受试者材料），并让测量、攻击与防御结果可被独立重新生成。"
 examples_zh:
   - "帮我写 USENIX Security 要求的 Open Science 附录"
   - "我的漏洞利用代码和受测设备数据不能公开，Open Science 附录该怎么写才合规？"
-examples_ar:
-  - "استخدم قابلية التكرار في USENIX Security لهذه المهمة"
-  - "ساعدني في تطبيق قابلية التكرار في USENIX Security على مشروعي الحالي"
 ---
 
 # USENIX Security Reproducibility

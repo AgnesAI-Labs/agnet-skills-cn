@@ -1,6 +1,5 @@
 ---
 name: "acm-international-conference-on-multimedia-retrieval"
-name_ar: "مؤتمر ICMR لاسترجاع الوسائط المتعددة"
 description: >-
   Use when targeting ACM International Conference on Multimedia Retrieval (ICMR) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for multimedia retrieval.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - acm
   - international
@@ -20,14 +18,10 @@ examples:
   - Use acm international conference on multimedia retrieval for this task
   - Help me apply acm international conference on multimedia retrieval to my current project
 name_zh: "ACM ICMR 会议匹配"
-description_ar: "يُستخدم عند استهداف ACM International Conference on Multimedia Retrieval (ICMR) أو تقرير مدى ملاءمة مخطوطة علوم حاسوب لهذا المحفل. يضبط ملاءمة المؤتمر، والتأطير، وعتبة الأدلة، وفحوص دورة التقديم، وموقف الرد، ومخاطر الرفض السريع (desk-reject) لاسترجاع الوسائط المتعددة."
 description_zh: "以检索为中心的多媒体论文（图像/视频/音频检索、跨模态搜索、表示学习、多媒体索引）是否适合 ACM ICMR？技能强调排序指标与真实媒体检索基线，并覆盖投稿周期检查、审稿回复和桌拒风险。"
 examples_zh:
   - "我这篇跨模态视频检索论文投 ICMR 还是 ACM MM 更合适？"
   - "帮我按 ICMR 的排序指标和基线要求重新评估这篇多媒体检索论文"
-examples_ar:
-  - "استخدم مؤتمر ICMR لاسترجاع الوسائط المتعددة لهذه المهمة"
-  - "ساعدني في تطبيق مؤتمر ICMR لاسترجاع الوسائط المتعددة على مشروعي الحالي"
 ---
 
 # ACM International Conference on Multimedia Retrieval (ICMR)

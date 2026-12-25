@@ -1,6 +1,5 @@
 ---
 name: angular-migration
-name_ar: "ترحيل AngularJS إلى Angular"
 description: >-
   Migrate from AngularJS to Angular using hybrid mode, incremental component
   rewriting, and dependency injection updates. Use when upgrading AngularJS
@@ -12,7 +11,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - angular
   - migration
@@ -20,15 +18,11 @@ examples:
   - Use angular migration for this task
   - Help me apply angular migration to my current project
 name_zh: "AngularJS 迁移至 Angular"
-description_ar: "يطبّق الترحيل من AngularJS إلى Angular باستخدام الوضع الهجين وإعادة كتابة المكونات التدريجية وتحديثات حقن التبعيات. يُستخدم عند ترقية تطبيقات AngularJS أو التخطيط لترحيل الأطر أو تحديث كود Angular القديم."
 description_zh: >-
   指导将 AngularJS 1.x 应用迁移到 Angular 2+，覆盖混合应用模式、渐进式组件重写、依赖注入改造和路由迁移，适用于大型遗留前端框架升级规划。
 examples_zh:
   - "我们有一个 AngularJS 1.x 大项目，帮我制定一个渐进式迁移到 Angular 的方案"
   - "把这个 AngularJS 控制器和指令改写成 Angular 独立组件，并处理依赖注入"
-examples_ar:
-  - "استخدم ترحيل AngularJS إلى Angular لهذه المهمة"
-  - "ساعدني في تطبيق ترحيل AngularJS إلى Angular على مشروعي الحالي"
 ---
 
 # Angular Migration

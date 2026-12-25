@@ -1,6 +1,5 @@
 ---
 name: "jleo-submission"
-name_ar: "التقديم — JLEO"
 description: >-
   Use when running the final pre-submission preflight for a Journal of Law, Economics, and Organization (JLEO) manuscript via the Editorial Express portal — files, anonymization, format, disclosures, and data-policy readiness for the Oxford University Press journal. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jleo
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use jleo submission for this task
   - Help me apply jleo submission to my current project
 name_zh: "《Journal of Law, Economics, and Organization》投稿检查"
-description_ar: "استخدمها عند إجراء الفحص النهائي قبل التقديم لمخطوطة Journal of Law, Economics, and Organization (JLEO) عبر بوابة Editorial Express — الملفات، وإخفاء الهوية، والتنسيق، والإفصاحات، وجاهزية سياسة البيانات لمجلة Oxford University Press. فحوصات نهائية؛ ولا تصوغ المحتوى."
 description_zh: "走 Editorial Express 完成 JLEO 投稿前检查：牛津大学出版社稿件的文件、匿名化、格式、披露声明及数据政策与 COPE 准备情况。"
 examples_zh:
   - "明天要交 JLEO，帮我核对 Editorial Express 要上传的文件和匿名化要求"
   - "帮我检查 JLEO 稿件的格式、披露声明和数据政策是否满足 OUP 最新要求"
-examples_ar:
-  - "استخدم التقديم — JLEO لهذه المهمة"
-  - "ساعدني في تطبيق التقديم — JLEO على مشروعي الحالي"
 ---
 
 # Submission Preflight (jleo-submission)

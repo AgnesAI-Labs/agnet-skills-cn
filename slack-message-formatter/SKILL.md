@@ -1,6 +1,5 @@
 ---
 name: slack-message-formatter
-name_ar: "منسّق رسائل Slack"
 description: >-
   Convert long text into Slack-optimized format with emojis, bullets, code
   blocks, and threading suggestions
@@ -10,7 +9,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - slack
   - message
@@ -19,15 +17,11 @@ examples:
   - Use slack message formatter for this task
   - Help me apply slack message formatter to my current project
 name_zh: "Slack 消息排版"
-description_ar: "تحويل النص الطويل إلى تنسيق محسّن لـ Slack مع رموز تعبيرية ونقاط وقوائم وكتل كود واقتراحات لمؤشرات الترابط."
 description_zh: >-
   将长文本转换成适合 Slack 发送的格式，使用表情、项目符号、代码块和分线程建议，让消息更清晰易读、互动性更强。
 examples_zh:
   - "把这段长周报整理成适合发在 Slack 频道里的格式"
   - "把发布说明转成 Slack 消息，加上代码块和分线程建议"
-examples_ar:
-  - "استخدم منسّق رسائل Slack لهذه المهمة"
-  - "ساعدني في تطبيق منسّق رسائل Slack على مشروعي الحالي"
 ---
 
 # Slack Message Formatter

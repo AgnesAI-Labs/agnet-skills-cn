@@ -1,6 +1,5 @@
 ---
 name: "joe-identification-strategy"
-name_ar: "استراتيجية التحديد — JoE"
 description: >-
   Use when the assumptions, regularity conditions, identification result, and asymptotic theory of a Journal of Econometrics (JoE) methodological paper are the bottleneck. Stress-tests the formal core — what is assumed, what is proved, and how general it is — before tables are drafted.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - joe
   - identification
@@ -18,14 +16,10 @@ examples:
   - Use joe identification strategy for this task
   - Help me apply joe identification strategy to my current project
 name_zh: "《Journal of Econometrics》识别策略"
-description_ar: "استخدمها عندما تكون الافتراضات وشروط الانتظام ونتيجة التحديد والنظرية المقاربة لورقة منهجية في Journal of Econometrics (JoE) هي العقبة. تختبر النواة الصورية — ما يُفترض، وما يُبرهن، ومدى عموميته — قبل صياغة الجداول."
 description_zh: "压测《Journal of Econometrics》（JoE）方法论文的形式核心：假设与正则条件是否写清、识别结果是否被证明、渐近理论（极限分布与收敛速度）是否推得出来，以及结论的普适性和条件可验证性。"
 examples_zh:
   - "审稿人说我的识别结论只是断言没有证明，帮我补全识别和渐近理论论证"
   - "我的正则条件被质疑偷塞了结论，帮我按 JoE 标准逐条检查假设"
-examples_ar:
-  - "استخدم استراتيجية التحديد — JoE لهذه المهمة"
-  - "ساعدني في تطبيق استراتيجية التحديد — JoE على مشروعي الحالي"
 ---
 
 # Identification & Asymptotic Strategy (joe-identification-strategy)

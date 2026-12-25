@@ -1,21 +1,14 @@
 ---
 name: md-to-office
-description_ar: "حوّل مستندات Markdown إلى ملفات Word وPowerPoint وجداول بيانات Office."
-name_ar: "Markdown إلى Office"
 description: '>'
 description_zh: Markdown 转回 Office 文件
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 examples_zh:
   - 把这份 Markdown 转成 Word 文档
   - 生成一份 PPT 版的汇报材料
   - 把这个文档转成 Excel 表格
-examples_ar:
-  - "حوّل هذا Markdown إلى مستند Word"
-  - "أنشئ نسخة PowerPoint من هذا التقرير"
-  - "حوّل هذا المستند إلى جدول بيانات"
 examples:
   - Convert this Markdown to a Word document
   - Generate a PPT version of this report

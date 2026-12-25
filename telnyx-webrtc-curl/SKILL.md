@@ -1,6 +1,5 @@
 ---
 name: "telnyx-webrtc-curl"
-name_ar: "WebRTC — REST API (curl)"
 description: >-
   Manage WebRTC credentials and mobile push notification settings. Use when building browser-based or mobile softphone applications. This skill provides REST API (curl) examples.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - webrtc
@@ -18,14 +16,10 @@ examples:
   - Use telnyx webrtc curl for this task
   - Help me apply telnyx webrtc curl to my current project
 name_zh: "Telnyx WebRTC 凭据管理（cURL）"
-description_ar: "أدِر بيانات اعتماد WebRTC وإعدادات إشعارات الدفع للجوال. استخدمه عند بناء تطبيقات هاتف ناعم للمتصفح أو الجوال. توفّر هذه المهارة أمثلة REST API (curl)."
 description_zh: "用 curl 调用 Telnyx WebRTC REST 接口管理 WebRTC 凭据和移动推送通知配置，适合浏览器或手机软电话应用的鉴权与推送设置。"
 examples_zh:
   - "用 curl 创建一个 Telnyx WebRTC 凭据"
   - "怎么用 curl 配置移动端推送通知设置"
-examples_ar:
-  - "استخدم WebRTC — REST API (curl) لهذه المهمة"
-  - "ساعدني في تطبيق WebRTC — REST API (curl) على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

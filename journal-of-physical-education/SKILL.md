@@ -1,6 +1,5 @@
 ---
 name: "journal-of-physical-education"
-name_ar: "دليل التقديم إلى مجلة التربية البدنية (体育学刊)"
 description: >-
   Use when targeting 《体育学刊》(Journal of Physical Education) — a CSSCI sport-science journal (South China Normal University) with a strong profile in school physical education and sport humanities & social science (mass sport, sport policy, sport sociology), alongside general sport science. Best for school-PE reform, youth fitness/health promotion, and theory-engaged sport social science; route lab exercise science and applied competitive work to the exercise-science / 中国体育科技 venues.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - physical
@@ -18,14 +16,10 @@ examples:
   - Use journal of physical education for this task
   - Help me apply journal of physical education to my current project
 name_zh: "《体育学刊》期刊匹配"
-description_ar: "استخدم هذه المهارة عند استهداف 《体育学刊》 (Journal of Physical Education) — مجلة CSSCI في علوم الرياضة (جامعة الصين الجنوبية العادية) ذات حضور قوي في التربية البدنية المدرسية وعلوم الرياضة الإنسانية والاجتماعية (الرياضة الجماهيرية، وسياسة الرياضة، واجتماعيات الرياضة)، إلى جانب علوم الرياضة العامة. الأنسب لإصلاح التربية البدنية المدرسية، وتعزيز لياقة الصحة لدى الشباب، وعلوم الرياضة الاجتماعية المرتبطة بالنظرية؛ وجّه علوم التمارين المختبرية والأعمال التنافسية التطبيقية إلى منصات علوم التمارين/《中国体育科技》."
 description_zh: "判断学校体育、群众体育、体育政策与体育人文社会学稿件是否适合《体育学刊》，该刊以学校体育和体育人文社会学见长，要求超越教学经验总结并与理论对话，同时提示实验室运动科学或竞技应用稿件应改投何处。"
 examples_zh:
   - "这篇体教融合课程改革的稿子适合投《体育学刊》吗？"
   - "按《体育学刊》要求把教学经验总结改写成有理论对话的研究"
-examples_ar:
-  - "استخدم دليل التقديم إلى مجلة التربية البدنية (体育学刊) لهذه المهمة"
-  - "ساعدني في تطبيق دليل التقديم إلى مجلة التربية البدنية (体育学刊) على مشروعي الحالي"
 ---
 
 # 《体育学刊》投稿（journal-of-physical-education）

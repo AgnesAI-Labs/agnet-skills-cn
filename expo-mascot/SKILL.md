@@ -1,23 +1,17 @@
 ---
 name: expo-mascot
-name_ar: "تميمة Expo"
 name_zh: "Expo 吉祥物制作"
-description_ar: "إنشاء تميمة ثنائية الأبعاد قابلة للتخصيص لتطبيق Expo. يُستخدم لورقة مفاهيم تميمة مرقمة أو صورة أساس شفافة أو تجهيز Rive أو حلقة خمول أو صور أزياء مناسبة أو فتحات أزياء Rive قابلة للتبديل أو وضع تميمة متحركة على شاشة Expo."
 description: Create a customizable 2D mascot for an Expo app. Use for a numbered mascot concept sheet, a transparent base image, a Rive rig or idle loop, fitted outfit images, swappable Rive outfit slots, or placing an animated mascot on an Expo screen.
 description_zh: "为 Expo 应用创建可定制的 2D 吉祥物：概念设计表、透明底图、Rive 骨架或待机动画、换装图与可切换的服装槽位，并可把动画吉祥物放上 Expo 屏幕。给应用做吉祥物时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 examples:
   - "Design a mascot concept sheet"
   - "Add the animated mascot to our home screen"
 examples_zh:
   - "出一版吉祥物概念设计"
   - "把动画吉祥物放到首页上"
-examples_ar:
-  - "صمّم ورقة مفاهيم للتميمة"
-  - "أضف التميمة المتحركة إلى شاشتنا الرئيسية"
 author: Expo
 version: 1.0.0
 tags:

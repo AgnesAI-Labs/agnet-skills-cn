@@ -1,6 +1,5 @@
 ---
 name: "american-journal-of-gastroenterology"
-name_ar: "The American Journal of Gastroenterology"
 description: >-
   Use when targeting The American Journal of Gastroenterology or deciding whether a clinical GI/hepatology study fits this venue. Encodes the journal's fit, the practice-relevant clinical-evidence bar, reporting-guideline and registration requirements, ACG house style, official-submission re-check, and desk-reject heuristics. Venue-fit aid only, not clinical advice.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - american
   - journal
@@ -18,14 +16,10 @@ examples:
   - Use american journal of gastroenterology for this task
   - Help me apply american journal of gastroenterology to my current project
 name_zh: "《The American Journal of Gastroenterology》匹配"
-description_ar: "يُستخدم عند استهداف The American Journal of Gastroenterology أو تقرير مدى ملاءمة دراسة سريرية في الجهاز الهضمي/الكبد لهذا المحفل. يضبط ملاءمة المجلة، وعتبة الأدلة السريرية ذات الصلة بالممارسة، ومتطلبات أدلة الإبلاغ والتسجيل، وأسلوب ACG الداخلي، وإعادة فحص التقديم الرسمي، ومحددات الرفض السريع. أداة ملاءمة للمحفل فقط، وليست نصيحة سريرية."
 description_zh: "临床胃肠病或肝病研究该不该投美国胃肠病学会旗舰刊 The American Journal of Gastroenterology（红刊）？技能考察与临床实践相关的证据门槛、报告指南与注册要求、ACG 体例及桌拒风险。"
 examples_zh:
   - "我的肝硬化回顾性队列研究适不适合投 AJG，还是胃肠领域其它期刊"
   - "帮我按 AJG 的要求检查这篇内镜研究的报告指南和注册信息"
-examples_ar:
-  - "استخدم The American Journal of Gastroenterology لهذه المهمة"
-  - "ساعدني في تطبيق The American Journal of Gastroenterology على مشروعي الحالي"
 ---
 
 # The American Journal of Gastroenterology (american-journal-of-gastroenterology)

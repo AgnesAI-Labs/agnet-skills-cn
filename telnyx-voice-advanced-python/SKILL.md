@@ -1,6 +1,5 @@
 ---
 name: "telnyx-voice-advanced-python"
-name_ar: "التحكم المتقدم في المكالمات — Python SDK"
 description: >-
   Advanced call control features including DTMF sending, SIPREC recording, noise suppression, client state, and supervisor controls. This skill provides Python SDK examples.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - voice
@@ -19,14 +17,10 @@ examples:
   - Use telnyx voice advanced python for this task
   - Help me apply telnyx voice advanced python to my current project
 name_zh: "Telnyx 高级语音控制（Python）"
-description_ar: "ميزات تحكم متقدمة في المكالمات تشمل إرسال DTMF، وتسجيل SIPREC، وقمع الضوضاء، وحالة العميل، وضوابط المشرف. توفّر هذه المهارة أمثلة Python SDK."
 description_zh: "用 Python SDK 操作 Telnyx 高级呼叫控制，支持发送 DTMF 音、SIPREC 录制、噪声抑制设置、客户端状态查询与主管控制。"
 examples_zh:
   - "用 Python SDK 给进行中的通话发 DTMF"
   - "Python 里怎么开启 SIPREC 录音和噪声抑制"
-examples_ar:
-  - "استخدم التحكم المتقدم في المكالمات — Python SDK لهذه المهمة"
-  - "ساعدني في تطبيق التحكم المتقدم في المكالمات — Python SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

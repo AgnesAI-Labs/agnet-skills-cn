@@ -1,6 +1,5 @@
 ---
 name: etetoolkit
-name_ar: "ETE Toolkit لشجرات التطور"
 description: >-
   Analyzes, manipulates, compares, annotates, and visualizes phylogenetic or
   other hierarchical trees with ETE 4. Supports Newick/Nexus tree I/O, topology
@@ -15,22 +14,17 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - etetoolkit
 examples:
   - Use etetoolkit for this task
   - Help me apply etetoolkit to my current project
 name_zh: "ETE 进化树分析"
-description_ar: "يحلل ويتلاعب ويقارن ويعلّق على ويصوّر الشجرات التطورية أو الهرمية الأخرى باستخدام ETE 4. يدعم إدخال/إخراج شجرات Newick/Nexus، وتعديلات الطوبولوجيا ومطابقة الأنماط، ومقارنات Robinson-Foulds، وأحداث التطور الشجري والمواءمة، وتصنيف NCBI/GTDB، واستكشاف SmartView، والعرض للنشر. ينطبق على الشجرات الموجودة بعد المواءمة والاستدلال التطوري، لا على استدلال الشجرات من التسلسلات الخام."
 description_zh: >-
   用 ETE 4 读取、编辑、比较、注释和可视化系统发育树，支持 Newick/Nexus、拓扑比对、基因树事件、NCBI/GTDB 分类查询和出版级渲染。
 examples_zh:
   - "用 ETE 4 读取这棵 Newick 树，剪掉低支持度分支并输出 PDF"
   - "比较两棵树的拓扑差异，计算 Robinson-Foulds 距离"
-examples_ar:
-  - "استخدم ETE Toolkit لشجرات التطور لهذه المهمة"
-  - "ساعدني في تطبيق ETE Toolkit لشجرات التطور على مشروعي الحالي"
 ---
 
 # ETE Toolkit 4

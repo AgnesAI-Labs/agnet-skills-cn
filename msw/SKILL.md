@@ -1,6 +1,5 @@
 ---
 name: msw
-name_ar: "MSW"
 description: >-
   Intercepts network requests to mock REST, GraphQL, SSE and WebSocket APIs with
   Mock Service Worker (MSW). Use when mocking APIs for unit tests, integration
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - msw
   - testing
@@ -24,15 +22,11 @@ examples:
   - Use msw for this task
   - Help me apply msw to my current project
 name_zh: "MSW 接口模拟"
-description_ar: "يعترض طلبات الشبكة لتزييف واجهات REST وGraphQL وSSE وWebSocket API باستخدام Mock Service Worker (MSW). استخدمه عند تزييف APIs لاختبارات الوحدة أو التكامل أو Storybook أو التطوير المحلي دون تغيير كود التطبيق أو تشغيل خادم وهمي. كلمات التشغيل: msw، mock service worker، api mocking، request handlers، setupServer، setupWorker."
 description_zh: >-
   使用 Mock Service Worker 在网络层拦截请求，模拟 REST、GraphQL、SSE 和 WebSocket 接口，同一套处理器可用于单元测试、集成测试、Storybook 和本地开发，无需修改应用代码或启动模拟服务器。
 examples_zh:
   - "用 MSW 给 Vitest 组件测试模拟一个 REST API，别改业务代码"
   - "本地开发时用 MSW 拦截 GraphQL 请求，返回模拟数据"
-examples_ar:
-  - "استخدم MSW لهذه المهمة"
-  - "ساعدني في تطبيق MSW على مشروعي الحالي"
 ---
 
 # MSW (Mock Service Worker)

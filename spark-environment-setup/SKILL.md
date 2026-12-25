@@ -1,6 +1,5 @@
 ---
 name: spark-environment-setup
-name_ar: "إعداد بيئة NVIDIA DGX Spark"
 description: >-
   Set up a working ML training/inference environment on NVIDIA DGX Spark (GB10,
   aarch64, CUDA 13). Use when installing PyTorch/Unsloth/TRL/vLLM on DGX Spark,
@@ -12,7 +11,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - spark
   - environment
@@ -21,15 +19,11 @@ examples:
   - Use spark environment setup for this task
   - Help me apply spark environment setup to my current project
 name_zh: "DGX Spark 环境配置"
-description_ar: "هيّئ بيئة عملية للتدريب/الاستدلال في تعلم الآلة على NVIDIA DGX Spark (GB10 وaarch64 وCUDA 13). استخدمه عند تثبيت PyTorch/Unsloth/TRL/vLLM على DGX Spark، أو مواجهة أخطاء libcudart أو wheel-ABI على aarch64، أو الاختيار بين حاويات NGC وتثبيتات pip المباشرة."
 description_zh: >-
   在 NVIDIA DGX Spark（GB10、aarch64、CUDA 13）上搭建可用的机器学习训练与推理环境，安装 PyTorch、Unsloth、TRL、vLLM，并处理 ABI 和 wheel 兼容问题。
 examples_zh:
   - "在 DGX Spark 上用 NGC 容器还是 pip 装 PyTorch 更稳"
   - "装 vLLM 时报 libcudart 相关错误，帮我排查 aarch64 的 wheel 兼容问题"
-examples_ar:
-  - "استخدم إعداد بيئة NVIDIA DGX Spark لهذه المهمة"
-  - "ساعدني في تطبيق إعداد بيئة NVIDIA DGX Spark على مشروعي الحالي"
 ---
 
 # Spark Environment Setup

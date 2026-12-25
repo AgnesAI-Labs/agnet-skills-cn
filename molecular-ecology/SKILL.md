@@ -1,6 +1,5 @@
 ---
 name: "molecular-ecology"
-name_ar: "علم البيئة الجزيئي"
 description: >-
   Use when targeting Molecular Ecology (Mol Ecol) or deciding whether a manuscript applying molecular approaches to ecological, evolutionary, or conservation questions fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - molecular
   - ecology
@@ -17,14 +15,10 @@ examples:
   - Use molecular ecology for this task
   - Help me apply molecular ecology to my current project
 name_zh: "《Molecular Ecology》期刊匹配"
-description_ar: "استخدمه عند استهداف Molecular Ecology (Mol Ecol) أو تقرير ما إذا كانت مخطوطة تطبق مناهج جزيئية على أسئلة بيئية أو تطورية أو حفظ تناسب هذه المنصة. يشفّر ملاءمة المجلة، والتأطير، ومعيار المنهج والأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، وقواعد الرفض المكتبي."
 description_zh: "判断用分子手段回答生态、进化或保护问题的稿件是否适合投 Wiley 的 Molecular Ecology：该刊要求分子方法是手段而非目的，偏好群体基因组、谱系地理、景观遗传、适应、eDNA 与宏条形码、宿主—微生物等假设驱动研究，不适合标记开发或纯方法笔记。"
 examples_zh:
   - "我这项用 eDNA 做群落监测的研究投 Molecular Ecology 合不合适？"
   - "帮我检查这篇景观遗传学论文的生物学解释是不是和遗传分析一样扎实"
-examples_ar:
-  - "استخدم علم البيئة الجزيئي لهذه المهمة"
-  - "ساعدني في تطبيق علم البيئة الجزيئي على مشروعي الحالي"
 ---
 
 # Molecular Ecology (molecular-ecology)

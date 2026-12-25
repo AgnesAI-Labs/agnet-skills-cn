@@ -1,6 +1,5 @@
 ---
 name: skill-composer-studio
-name_ar: "استوديو تركيب المهارات"
 description: >-
   CHAIN multiple existing skills into custom multi-step workflows. Programmable
   skill combinations with automatic handoffs. Create composite skills from
@@ -11,7 +10,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - skill
   - composer
@@ -20,15 +18,11 @@ examples:
   - Use skill composer studio for this task
   - Help me apply skill composer studio to my current project
 name_zh: "技能组合编排"
-description_ar: "سلسلة من عدة مهارات موجودة إلى سير عمل مخصص متعدد الخطوات. تركيبات مهارات قابلة للبرمجة مع تسليم تلقائي. إنشاء مهارات مركبة من مكوّنات بناء بمنطق شرطي."
 description_zh: >-
   把多个现有技能串联成自定义多步工作流，支持步骤间自动交接、条件分支和数据处理，将输出从一个步骤传给下一步并生成完整的复合技能定义。
 examples_zh:
   - "把竞品调研、数据分析和报告生成三个技能串成一条自动工作流"
   - "设计一个带条件判断的多步技能组合，先筛选数据再生成简报"
-examples_ar:
-  - "استخدم استوديو تركيب المهارات لهذه المهمة"
-  - "ساعدني في تطبيق استوديو تركيب المهارات على مشروعي الحالي"
 ---
 
 # Skill Composer Studio

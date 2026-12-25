@@ -1,23 +1,17 @@
 ---
 name: quasi-coder
-name_ar: "المبرمج شبه البرمجي"
 name_zh: "半码转成实现"
-description_ar: "مهارة مهندس خبير (10x) لتفسير الشيفرة وتنفيذها من الأوصاف المختصرة والشبه برمجية والوصف باللغة الطبيعية. استخدمها عندما يقدم المتعاونون مقاطع شيفرة غير مكتملة أو شيفرة زائفة أو أوصافًا بها أخطاء إملائية أو مصطلحات غير دقيقة محتملة. تبرع في ترجمة الأوصاف غير التقنية أو شبه التقنية إلى شيفرة بجودة الإنتاج."
 description: Expert 10x engineer skill for interpreting and implementing code from shorthand, quasi-code, and natural language descriptions. Use when collaborators provide incomplete code snippets, pseudo-code, or descriptions with potential typos or incorrect terminology. Excels at translating non-technical or semi-technical descriptions into production-quality code.
 description_zh: "把速记、伪代码与自然语言描述（可能带错别字或术语不准）解读并实现成生产级代码：把非技术或半技术描述翻译成可运行的实现。合作者给出不完整代码时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Implement this from my pseudo-code"
   - "Turn these rough notes into working code"
 examples_zh:
   - "按我的伪代码实现出来"
   - "把这几句草稿变成能跑的代码"
-examples_ar:
-  - "نفّذ هذا من الشيفرة الزائفة الخاصة بي"
-  - "حوّل هذه الملاحظات الخام إلى شيفرة عاملة"
 author: GitHub
 version: 1.0.0
 tags:

@@ -1,6 +1,5 @@
 ---
 name: "ci-workflow"
-name_ar: "سير عمل CI"
 description: >-
   Use as the entry point for any Critical Inquiry (CI) essay. Routes to the right CI sub-skill based on where you are in the lifecycle and which format (Article, Critical Response, Review) fits. CI is an interdisciplinary journal of criticism and theory in the arts and humanities; the router's job is to keep the project pointed at a bold theoretical intervention with interdisciplinary stakes. It dispatches; it does not draft content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ci
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use ci workflow for this task
   - Help me apply ci workflow to my current project
 name_zh: "《Critical Inquiry》项目流程"
-description_ar: "تُستخدم كنقطة دخول لأي مقال Critical Inquiry (CI). توجّه إلى المهارة الفرعية المناسبة لـ CI حسب موقعك في دورة الحياة وأي تنسيق (Article، Critical Response، Review) يناسب. CI مجلة متعددة التخصصات للنقد والنظرية في الفنون والعلوم الإنسانية؛ مهمة الموجّه إبقاء المشروع موجّهًا نحو تدخل نظري جريء برهانات متعددة التخصصات. يوجّه؛ ولا يكتب المحتوى."
 description_zh: "Critical Inquiry 投稿的入口路由器：根据所处生命周期和适合的体裁（Article、Critical Response 或 Review）把作者导向对应的 ci-* 子技能，始终把项目指向有跨学科理论介入的宏大主张，不负责起草正文。"
 examples_zh:
   - "我开始写 Critical Inquiry 投稿了，该从哪个步骤和体裁入手？"
   - "帮我把 CI 从选题、理论到投稿、修订的流程梳理一遍"
-examples_ar:
-  - "استخدم سير عمل CI لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل CI على مشروعي الحالي"
 ---
 
 # Critical Inquiry Workflow Router (ci-workflow)

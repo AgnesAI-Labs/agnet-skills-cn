@@ -1,6 +1,5 @@
 ---
 name: linkedin-skills
-name_ar: "مهارات النمو على LinkedIn"
 description: >-
   Use for any organic LinkedIn growth request (strategy, profile, posts,
   cadence, outreach, analytics). Checks it against LinkedIn's rules with
@@ -12,7 +11,6 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - linkedin
   - skills
@@ -20,15 +18,11 @@ examples:
   - Use linkedin skills for this task
   - Help me apply linkedin skills to my current project
 name_zh: "领英增长工具集"
-description_ar: "استخدمها لأي طلب نمو عضوي على LinkedIn (استراتيجية، ملف شخصي، منشورات، وتيرة، تواصل، تحليلات). تتحقق منه مقابل قواعد LinkedIn بـ linkedin_policy_gate.py وتوجّه بـ linkedin_goal_router.py. لا أتمتة ولا استخلاص."
 description_zh: >-
   处理各类自然增长的 LinkedIn 运营请求，覆盖策略、主页、内容、发布节奏、互动和数据复盘；先按 LinkedIn 规则做合规检查再路由到对应方向，不进行自动化操作或爬取。
 examples_zh:
   - "我想在 LinkedIn 上稳定涨粉，帮我判断该从主页、内容还是策略入手"
   - "帮我检查这个领英增长计划有没有违反平台规则"
-examples_ar:
-  - "استخدم مهارات النمو على LinkedIn لهذه المهمة"
-  - "ساعدني في تطبيق مهارات النمو على LinkedIn على مشروعي الحالي"
 ---
 
 # LinkedIn — Organic Presence Orchestrator

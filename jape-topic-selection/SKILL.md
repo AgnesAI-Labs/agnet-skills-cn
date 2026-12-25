@@ -1,6 +1,5 @@
 ---
 name: "jape-topic-selection"
-name_ar: "اختيار الموضوع لـ JAE"
 description: >-
   Use when deciding whether a project fits the Journal of Applied Econometrics (JAE) — an applied (not pure-theory) journal publishing empirical, replicable work that applies or develops econometric techniques on real data. Tests scope fit, the replicability requirement, and the Research vs. Replication Article tracks before you commit.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jape
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use jape topic selection for this task
   - Help me apply jape topic selection to my current project
 name_zh: "《Journal of Applied Econometrics》选题定位"
-description_ar: "يُستخدم عند تقرير ما إذا كان المشروع يلائم Journal of Applied Econometrics (JAE) — مجلة تطبيقية (وليست نظرية بحتة) تنشر أعمالًا تجريبية قابلة للتكرار تطبق أو تطور تقنيات الاقتصاد القياسي على بيانات حقيقية. يختبر ملاءمة النطاق ومتطلب قابلية التكرار ومساري مقالة البحث مقابل مقالة التكرار قبل الالتزام."
 description_zh: "判断研究项目是否适合《Journal of Applied Econometrics》：该刊只收应用而非纯理论、基于真实数据且可复现的计量研究，并区分常规研究论文与复现论文两类通道。"
 examples_zh:
   - "我这个计量方法应用题目够不够应用，适合投 Journal of Applied Econometrics 吗"
   - "帮我判断这篇论文该走 Journal of Applied Econometrics 的常规研究论文还是复现论文"
-examples_ar:
-  - "استخدم اختيار الموضوع لـ JAE لهذه المهمة"
-  - "ساعدني في تطبيق اختيار الموضوع لـ JAE على مشروعي الحالي"
 ---
 
 # Topic Selection for JAE (jape-topic-selection)

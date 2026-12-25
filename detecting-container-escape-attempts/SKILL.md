@@ -1,6 +1,5 @@
 ---
 name: "detecting-container-escape-attempts"
-name_ar: "كشف محاولات الهروب من الحاويات"
 description: >-
   Detects container escape at runtime across tooling - namespace manipulation, capability abuse, kernel exploits, sensitive host mounts, and anomalous syscalls - and explains which signals matter regardless of whether Falco, Sysdig, auditd, or an EDR is doing the collection. Use when deciding what breakout behaviour to monitor, investigating a suspected Docker or Kubernetes breakout, or comparing escape coverage across runtime sensors. Keywords: container escape, breakout, namespaces, CAP_SYS_ADMIN, privileged, hostPath, kernel exploit, syscall. Do not use for Falco rule syntax itself - use detecting-container-escape-with-falco-rules; for a static configuration sweep use performing-container-escape-detection.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - container
   - escape
@@ -18,14 +16,10 @@ examples:
   - Use detecting container escape attempts for this task
   - Help me apply detecting container escape attempts to my current project
 name_zh: "容器逃逸尝试检测"
-description_ar: "يكشف الهروب من الحاويات في وقت التشغيل عبر مختلف الأدوات — التلاعب بالمساحات الاسمية (namespaces)، وإساءة استخدام القدرات، واستغلالات kernel، ووصلات المضيف الحساسة، ونداءات النظام الشاذة — ويشرح الإشارات المهمة سواء كان Falco أو Sysdig أو auditd أو EDR يجري الجمع. استخدمها عند تقرير سلوك الهروب الذي يجب مراقبته، أو التحقيق في هروب مشتبه به من Docker أو Kubernetes، أو مقارنة تغطية الهروب عبر مستشعرات وقت التشغيل. الكلمات المفتاحية: container escape، breakout، namespaces، CAP_SYS_ADMIN، privileged، hostPath، kernel exploit، syscall. لا تستخدمها لصيغة قواعد Falco نفسها — استخدم detecting-container-escape-with-falco-rules؛ ولمسح التهيئة الثابت استخدم performing-container-escape-detection."
 description_zh: "不绑定特定工具，梳理容器逃逸的关键信号，包括命名空间操纵、能力滥用、内核漏洞利用、敏感宿主机挂载和异常系统调用，适用于决定要监控哪些逃逸行为、调查 Docker/Kubernetes 逃逸嫌疑或比较不同运行时传感器的覆盖。"
 examples_zh:
   - "排查这条容器内出现 CAP_SYS_ADMIN 操作的告警是否是逃逸尝试"
   - "列出容器逃逸应该重点监控的行为信号，对比我们用 Falco 和 auditd 的覆盖"
-examples_ar:
-  - "استخدم كشف محاولات الهروب من الحاويات لهذه المهمة"
-  - "ساعدني في تطبيق كشف محاولات الهروب من الحاويات على مشروعي الحالي"
 ---
 # Detecting Container Escape Attempts
 

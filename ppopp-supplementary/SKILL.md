@@ -1,6 +1,5 @@
 ---
 name: "ppopp-supplementary"
-name_ar: "المواد التكميلية لورقة PPoPP"
 description: >-
   Use when deciding what belongs in a PPoPP paper's 10 reviewed pages versus the artifact or appendix, splitting content by decision-criticality so proofs, full core sweeps, and correctness arguments that determine acceptance stay legible in the body, while bulk data and extended runs move out.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ppopp
   - supplementary
@@ -17,14 +15,10 @@ examples:
   - Use ppopp supplementary for this task
   - Help me apply ppopp supplementary to my current project
 name_zh: "PPoPP 补充材料"
-description_ar: "يُستخدم عند تحديد ما يخص الصفحات العشر المُحكّمة في ورقة PPoPP مقابل المصنوع أو الملحق، مع تقسيم المحتوى حسب حسم القرار بحيث تبقى البراهين والمسوح الكاملة للنوى وحجج الصحة التي تحدّد القبول واضحة في المتن، بينما تُنقل البيانات الضخمة والتشغيلات الممتدة إلى خارجه."
 description_zh: "决定 PPoPP 论文哪些内容放进 10 页评审正文、哪些移到产物或附录：按决定重要性拆分，让决定录用的正确性论证、核心扫描和证明留在正文，大批量数据和扩展运行移出。"
 examples_zh:
   - "PPoPP 正文只有 10 页，帮我决定哪些数据放正文哪些移到附录或产物"
   - "我的并发正确性证明很长，PPoPP 里该放正文还是补充附录？"
-examples_ar:
-  - "استخدم المواد التكميلية لورقة PPoPP لهذه المهمة"
-  - "ساعدني في تطبيق المواد التكميلية لورقة PPoPP على مشروعي الحالي"
 ---
 
 # PPoPP Supplementary

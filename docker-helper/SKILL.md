@@ -1,6 +1,5 @@
 ---
 name: docker-helper
-name_ar: "مساعد Docker"
 description: >-
   Build, debug, and optimize Docker configurations. Use when a user asks to
   create a Dockerfile, fix Docker build errors, optimize image size, write
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - docker
   - containers
@@ -24,15 +22,11 @@ examples:
   - Use docker helper for this task
   - Help me apply docker helper to my current project
 name_zh: "Docker 配置助手"
-description_ar: "ابنِ تهيئات Docker ونقّحها وحسّنها. استخدمها عندما يطلب المستخدم إنشاء Dockerfile، أو إصلاح أخطاء بناء Docker، أو تحسين حجم الصورة، أو كتابة ملفات docker-compose، أو تنقيح مشكلات الحاويات، أو إعداد عمليات بناء متعددة المراحل، أو استكشاف مشكلات الشبكة بين الحاويات. تغطي أفضل ممارسات Dockerfile وتنسيق compose."
 description_zh: >-
   编写和调试 Dockerfile、compose 文件，创建多阶段构建、排查容器重启和网络问题，并优化镜像体积与构建速度。
 examples_zh:
   - "帮我给这个 Python FastAPI 项目写一个多阶段构建的 Dockerfile"
   - "容器一直反复重启，帮我查一下是什么原因"
-examples_ar:
-  - "استخدم مساعد Docker لهذه المهمة"
-  - "ساعدني في تطبيق مساعد Docker على مشروعي الحالي"
 ---
 
 # Docker Helper

@@ -1,6 +1,5 @@
 ---
 name: "field-crops-research"
-name_ar: "مجلة Field Crops Research"
 description: >-
   Use when targeting Field Crops Research or deciding whether an agronomy / crop-physiology manuscript fits this venue. Encodes the journal's fit, the field-scale multi-environment and replication bar, data-reporting expectations, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - field
   - crops
@@ -18,14 +16,10 @@ examples:
   - Use field crops research for this task
   - Help me apply field crops research to my current project
 name_zh: "《Field Crops Research》期刊匹配"
-description_ar: "استخدم عند الاستهداف بـ Field Crops Research أو تقرير ما إذا كانت مخطوطة زراعة/فسيولوجيا محاصيل تناسب هذا المكان. يرمّز ملاءمة المجلة، ومعيار الحقل متعدد البيئات والتكرار، وتوقعات إبلاغ البيانات، وأسلوب المجلة، وفحص التقديم الرسمي، واستدلالات الرفض المكتبي."
 description_zh: "瞄准 Elsevier 的 Field Crops Research 时，先确认农学或作物生理学稿件是否契合该刊：涵盖田间尺度多点多年重复、数据报告、写作体例和投稿核查，并列出常见编辑拒稿情形。"
 examples_zh:
   - "判断我的田间作物试验适不适合投 Field Crops Research"
   - "对照 Field Crops Research 的偏好检查论文的创新点和证据强度"
-examples_ar:
-  - "استخدم مجلة Field Crops Research لهذه المهمة"
-  - "ساعدني في تطبيق مجلة Field Crops Research على مشروعي الحالي"
 ---
 
 # Field Crops Research (field-crops-research)

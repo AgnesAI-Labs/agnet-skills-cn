@@ -1,6 +1,5 @@
 ---
 name: "vldb-author-response"
-name_ar: "رد المؤلفين على مراجعي PVLDB"
 description: >-
   Use when a PVLDB paper receives a revision verdict and the response package must be built, covering the one-shot revision rule, the 2.5-month window, reading the reviewers' required-changes list, planning new experiments against the clock, and writing the change document that VLDB reviewers re-evaluate against.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - vldb
   - author
@@ -18,14 +16,10 @@ examples:
   - Use vldb author response for this task
   - Help me apply vldb author response to my current project
 name_zh: "VLDB 审稿回复"
-description_ar: "يُستخدم عندما تتلقى ورقة PVLDB حكمًا بالمراجعة ويتعيّن إعداد حزمة الرد، ويغطي قاعدة المراجعة لمرة واحدة، ونافذة الشهرين ونصف، وقراءة قائمة التغييرات المطلوبة من المراجعين، وتخطيط تجارب جديدة في ضوء الوقت المتاح، وكتابة وثيقة التغييرات التي يعيد مراجعو VLDB تقييم الورقة على أساسها."
 description_zh: "PVLDB 给出 revise 结论后构建修订回复包：PVLDB 决策前没有常规反驳环节，只有一次修订机会和最多 2.5 个月窗口；技能帮你看懂审稿人的必改清单、在时限内规划新实验，并撰写审稿人将据以复核的修改说明文档。"
 examples_zh:
   - "PVLDB 给的是 revise，只有一次机会，帮我按审稿人的必改清单规划两个月的工作"
   - "VLDB 的修改说明文档该怎么写，怎么把每项修改和审稿意见对应起来？"
-examples_ar:
-  - "استخدم رد المؤلفين على مراجعي PVLDB لهذه المهمة"
-  - "ساعدني في تطبيق رد المؤلفين على مراجعي PVLDB على مشروعي الحالي"
 ---
 
 # VLDB Author Response

@@ -1,6 +1,5 @@
 ---
 name: ag2
-name_ar: "AG2"
 description: >-
   AG2 (formerly AutoGen) is an open-source Python framework for building AI
   agents and multi-agent systems that use tools, human approval and structured
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - multi-agent
   - autogen
@@ -24,15 +22,11 @@ examples:
   - Use ag2 for this task
   - Help me apply ag2 to my current project
 name_zh: "AG2 多智能体框架"
-description_ar: "AG2 (سابقًا AutoGen) إطار Python مفتوح المصدر لبناء وكلاء ذكاء اصطناعي وأنظمة متعددة الوكلاء تستخدم الأدوات والموافقة البشرية والمحادثات المنظمة. يُستخدم عندما تحتاج وكلاء يستدعون الدوال، أو يتعاونون في دردشة جماعية، أو ينفّذون الشيفرة، أو عند ترحيل شيفرة AutoGen أو pyautogen إلى AG2 v1 أو ag2-classic."
 description_zh: >-
   AG2 是 AutoGen 的社区延续版，一个开源 Python 框架，用于构建能调用工具、请求人工审批并进行结构化对话的 AI 智能体与多智能体系统，支持从旧版 AutoGen 或 pyautogen 迁移到 v1 与 ag2-classic。
 examples_zh:
   - "用 AG2 写一个能调用函数工具的智能体，并加人工审批步骤"
   - "把这段旧的 AutoGen 群聊代码迁移到 AG2 v1 的异步写法"
-examples_ar:
-  - "استخدم AG2 لهذه المهمة"
-  - "ساعدني في تطبيق AG2 على مشروعي الحالي"
 ---
 
 # AG2 (AutoGen) — Multi-Agent Conversation Framework

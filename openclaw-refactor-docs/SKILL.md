@@ -1,23 +1,17 @@
 ---
 name: openclaw-refactor-docs
-name_ar: "إعادة هيكلة وثائق OpenClaw"
 name_zh: "OpenClaw 文档重构"
-description_ar: "أعد هيكلة صفحة وثائق OpenClaw قائمة مع الحفاظ المدقّق بالمصدر وإعادة التنظيم والتحقق."
 description: Refactor an existing OpenClaw docs page with source-audited preservation, restructuring, and verification.
 description_zh: "以源码审计为前提重构 OpenClaw 文档页：重写、重组、拆分、缩短或改进，并做校验。要改一页 OpenClaw 文档时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Refactor this docs page and shorten it"
   - "Split this page into focused docs"
 examples_zh:
   - "重构并精简这页文档"
   - "把这页拆成几个聚焦的文档"
-examples_ar:
-  - "أعد هيكلة صفحة الوثائق هذه واختصرها"
-  - "قسّم هذه الصفحة إلى وثائق مركّزة"
 author: OpenClaw
 version: 1.0.0
 tags:

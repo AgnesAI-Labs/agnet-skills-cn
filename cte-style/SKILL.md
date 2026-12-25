@@ -1,6 +1,5 @@
 ---
 name: "cte-style"
-name_ar: "أسلوب الكتابة في CTE"
 description: >-
   Use when polishing the language and rhetoric of a 《财贸经济》 manuscript — eliminating empty-significance phrases, fixing the "加强完善推进" policy formula, replacing method-flexing with identifiable mechanism, and aligning tense / person / hedging with CSSCI house style. 本技能服务于《财贸经济》(Finance & Trade Economics, CTE)。
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cte
   - style
@@ -17,14 +15,10 @@ examples:
   - Use cte style for this task
   - Help me apply cte style to my current project
 name_zh: "《财贸经济》语言风格"
-description_ar: "استخدمه عند تلميع لغة وبلاغة مخطوطة في 《财贸经济》 — إزالة عبارات الأهمية الفارغة، وإصلاح صيغة السياسة «تعزيز وتحسين ودفع»، واستبدال استعراض المنهج بآلية قابلة للتحديد، ومواءمة الزمن/الضمير/التحفظ مع أسلوب CSSCI. هذه المهارة تخدم 《财贸经济》(Finance & Trade Economics, CTE)."
 description_zh: "润色《财贸经济》稿件的语言和修辞：清除“具有重要意义”“为高质量发展提供新思路”等空洞意义表达和“加强完善推进”四件套，把方法炫耀改成可识别机制说明，规范时态、人称和学术措辞，并把只报数字的表格改写成落到主体经济含义的解读。"
 examples_zh:
   - "帮我通读《财贸经济》初稿，删掉空泛的价值表述并改写政策套话"
   - "我的结果段读起来像工作汇报，帮我按《财贸经济》的语言风格改成学术表达"
-examples_ar:
-  - "استخدم أسلوب الكتابة في CTE لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب الكتابة في CTE على مشروعي الحالي"
 ---
 
 # 语言风格（cte-style）

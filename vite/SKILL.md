@@ -1,6 +1,5 @@
 ---
 name: vite
-name_ar: "أداة بناء Vite"
 description: >-
   Assists with configuring and using Vite as a frontend build tool for modern
   web applications. Use when setting up dev servers, optimizing production
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - vite
   - build-tool
@@ -24,15 +22,11 @@ examples:
   - Use vite for this task
   - Help me apply vite to my current project
 name_zh: "Vite 构建工具"
-description_ar: "يساعد في تهيئة Vite واستخدامه كأداة بناء للواجهة الأمامية لتطبيقات الويب الحديثة. يُستخدم عند إعداد خوادم التطوير، أو تحسين عمليات بناء الإنتاج، أو تهيئة الإضافات، أو الترحيل من Webpack أو CRA، أو بناء مكتبات المكوّنات. الكلمات المفتاحية: vite، build tool، HMR، hot module replacement، vite config، rollup، bundling."
 description_zh: >-
   配置和使用 Vite 作为现代 Web 应用的前端构建工具，涵盖开发服务器、生产构建优化、插件配置、HMR 以及从 Webpack 或 Create React App 迁移。
 examples_zh:
   - "把这个 Create React App 项目迁移到 Vite，保留原有的代理和路径别名配置"
   - "帮我优化 Vite 的生产构建，拆分 vendor chunk 并开启 gzip 压缩"
-examples_ar:
-  - "استخدم أداة بناء Vite لهذه المهمة"
-  - "ساعدني في تطبيق أداة بناء Vite على مشروعي الحالي"
 ---
 
 # Vite

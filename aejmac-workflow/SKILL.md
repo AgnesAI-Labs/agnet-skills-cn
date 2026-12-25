@@ -1,6 +1,5 @@
 ---
 name: "aejmac-workflow"
-name_ar: "سير عمل AEJ: Macro"
 description: >-
   Use when deciding which aejmac-* sub-skill to invoke next, or when sequencing manuscript work from topic selection through rebuttal for an American Economic Journal: Macroeconomics (AEJ: Macro) submission. Routes — it does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - aejmac
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use aejmac workflow for this task
   - Help me apply aejmac workflow to my current project
 name_zh: "《American Economic Journal: Macroeconomics》投稿流程"
-description_ar: "يُستخدم عند تقرير أي مهارة فرعية aejmac-* تستدعيها تاليًا، أو عند تسلسل عمل المخطوطة من اختيار الموضوع حتى الرد لتقديم إلى American Economic Journal: Macroeconomics (AEJ: Macro). يوجّه — ولا يستبدل — المهارات المتخصصة."
 description_zh: "AEJ: Macro 全流程的路由器：按当前阶段（选题、识别、模型、稳健性、图表、写作、投稿、审稿回复、复现包）指出该调用哪个 aejmac-* 子技能，本身不替代专用技能。"
 examples_zh:
   - "我的 AEJ Macro 稿子该从哪个技能开始用起？"
   - "帮我梳理 AEJ Macro 从选题到审稿回复的完整阶段和对应技能"
-examples_ar:
-  - "استخدم سير عمل AEJ: Macro لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل AEJ: Macro على مشروعي الحالي"
 ---
 
 # AEJ: Macro Workflow Router (aejmac-workflow)

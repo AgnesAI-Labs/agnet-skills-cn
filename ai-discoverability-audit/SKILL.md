@@ -1,6 +1,5 @@
 ---
 name: ai-discoverability-audit
-name_ar: "تدقيق قابلية الاكتشاف في الذكاء الاصطناعي"
 description: >-
   Use when a founder, marketer, or consultant wants to audit how visible their
   brand is to AI search (ChatGPT, Perplexity, Claude, Gemini). Also use when
@@ -13,7 +12,6 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - ai
   - discoverability
@@ -22,15 +20,11 @@ examples:
   - Use ai discoverability audit for this task
   - Help me apply ai discoverability audit to my current project
 name_zh: "AI 搜索可见性审计"
-description_ar: "يُستخدم عندما يريد مؤسس أو مسوّق أو مستشار تدقيق مدى وضوح علامتهم التجارية في بحث الذكاء الاصطناعي (ChatGPT، Perplexity، Claude، Gemini). يُستخدم أيضًا عند ذكر: «AI SEO» أو «GEO» أو «ChatGPT can't find me» أو «AI search visibility» أو «how do I show up in AI answers». ليس لـ: SEO التقليدي في Google، أو استراتيجية الإعلانات، أو كتابة المحتوى."
 description_zh: >-
   评估品牌在 ChatGPT、Perplexity、Claude、Gemini 等 AI 搜索与回答中的可见度，从实体清晰度、内容信号、结构化数据和引用来源等维度给出评分与改进建议，不涉及传统 Google SEO。
 examples_zh:
   - "帮我审计一下我们的品牌在 ChatGPT 和 Perplexity 里能不能被搜到，并给个改进清单"
   - "做一次 AI 搜索可见性深度分析，对比我们和主要竞品被引用的差距"
-examples_ar:
-  - "استخدم تدقيق قابلية الاكتشاف في الذكاء الاصطناعي لهذه المهمة"
-  - "ساعدني في تطبيق تدقيق قابلية الاكتشاف في الذكاء الاصطناعي على مشروعي الحالي"
 ---
 
 # AI Discoverability Audit — The Signal Audit

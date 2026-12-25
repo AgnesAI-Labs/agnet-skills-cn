@@ -1,6 +1,5 @@
 ---
 name: "jmcb-referee-strategy"
-name_ar: "استراتيجية المحكمين — JMCB"
 description: >-
   Use when anticipating referee objections for a Journal of Money, Credit and Banking (JMCB) manuscript before submission (or before resubmitting), so the paper pre-empts the predictable monetary/banking pushbacks. Hardens the paper against its own reviewers; it does not draft the response letter (see jmcb-rebuttal).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jmcb
   - referee
@@ -18,14 +16,10 @@ examples:
   - Use jmcb referee strategy for this task
   - Help me apply jmcb referee strategy to my current project
 name_zh: "《Journal of Money, Credit and Banking》审稿人策略"
-description_ar: "استخدمها عند توقع اعتراضات المحكمين لمخطوطة Journal of Money, Credit and Banking (JMCB) قبل التقديم (أو قبل إعادة التقديم)، بحيث تستبق الورقة الاعتراضات النقدية/المصرفية المتوقعة. تقوّي الورقة ضد مراجعيها؛ ولا تصوغ خطاب الرد (انظر jmcb-rebuttal)."
 description_zh: "提前模拟 JMCB 货币银行审稿人，找出常见攻击点：冲击不干净、需求污染、推断方法、识别薄弱和贡献不够 JMCB，并提前加固论文。"
 examples_zh:
   - "投 JMCB 前帮我模拟审稿人，找出冲击干净度和需求污染上可能被拒的点"
   - "上次被拒的意见反复提到识别问题，帮我按 JMCB 审稿人视角逐一化解"
-examples_ar:
-  - "استخدم استراتيجية المحكمين — JMCB لهذه المهمة"
-  - "ساعدني في تطبيق استراتيجية المحكمين — JMCB على مشروعي الحالي"
 ---
 
 # Referee Strategy (jmcb-referee-strategy)

@@ -1,6 +1,5 @@
 ---
 name: "nejm-submission"
-name_ar: "تقديم NEJM"
 description: >-
   Use as the final preflight before submitting to NEJM — a complete clinical checklist across significance, registration, reporting guidelines, abstract, statistics, display items, ethics, references, and required files. Bundles a checklist and a clinical cover-letter template.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - nejm
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use nejm submission for this task
   - Help me apply nejm submission to my current project
 name_zh: "《The New England Journal of Medicine》投稿检查"
-description_ar: "استخدمه كفحص نهائي قبل التقديم إلى NEJM — قائمة تحقق سريرية كاملة عبر الأهمية والتسجيل وإرشادات التقارير والملخص والإحصاءات وعناصر العرض والأخلاقيات والمراجع والملفات المطلوبة. يجمع قائمة تحقق وقالب خطاب غلاف سريريًا."
 description_zh: "投稿 NEJM 前的完整临床预检：从临床意义、试验注册、CONSORT/STROBE/PRISMA 报告规范、结构化摘要、统计、图表、伦理与参考文献，到投稿系统要求的全部文件；附带检查清单和临床投稿信模板，适合上传前最后把关或返修重投时确认没有回退。"
 examples_zh:
   - "稿件今晚要投 NEJM，帮我按预检清单逐项核对摘要、注册号和报告规范"
   - "返修补投 NEJM 前，帮我确认上次提交的材料一项都没漏"
-examples_ar:
-  - "استخدم تقديم NEJM لهذه المهمة"
-  - "ساعدني في تطبيق تقديم NEJM على مشروعي الحالي"
 ---
 
 # Submission Preflight (nejm-submission)

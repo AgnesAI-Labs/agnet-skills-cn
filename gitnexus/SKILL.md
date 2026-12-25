@@ -1,6 +1,5 @@
 ---
 name: gitnexus
-name_ar: "GitNexus للرسم المعرفي"
 description: >-
   GitNexus indexes a codebase into a local knowledge graph of symbols, calls,
   imports, clusters and execution flows, and serves it to AI coding agents
@@ -16,7 +15,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - knowledge-graph
   - code-analysis
@@ -27,15 +25,11 @@ examples:
   - Use gitnexus for this task
   - Help me apply gitnexus to my current project
 name_zh: "GitNexus 代码知识图谱"
-description_ar: "يفهرس GitNexus قاعدة الشيفرة في رسم معرفي محلي للرموز والاستدعاءات والواردات والعناقيد وتدفقات التنفيذ، ويقدّمه لوكلاء ترميز الذكاء الاصطناعي عبر خادم MCP وCLI. يُستخدم عندما يطلب المستخدم فهرسة مستودع بـ GitNexus، أو إعداد خادم GitNexus MCP لـ Claude Code أو Cursor أو Codex، أو فحص ما ينكسر قبل تغيير دالة (التأثير، نطاق الانكسار)، أو معرفة كيفية مرور ميزة عبر الشيفرة، أو مراجعة تأثير التغييرات غير الملتزم بها، أو تشغيل استعلامات Cypher على رسم الشيفرة، أو استكشاف مستودع في واجهة GitNexus على الويب."
 description_zh: >-
   用 Tree-sitter 把代码库索引成本地知识图谱，记录符号、调用、导入、聚类和执行流，并通过 MCP 服务器与 CLI 供智能体查询影响范围、功能路径和未提交改动的风险。
 examples_zh:
   - "用 GitNexus 索引这个仓库，然后告诉我改这个函数会影响哪些地方。"
   - "查一下这个请求从入口到数据库的执行路径，以及未提交改动的风险。"
-examples_ar:
-  - "استخدم GitNexus للرسم المعرفي لهذه المهمة"
-  - "ساعدني في تطبيق GitNexus للرسم المعرفي على مشروعي الحالي"
 ---
 
 # GitNexus

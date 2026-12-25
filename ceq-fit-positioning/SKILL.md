@@ -1,6 +1,5 @@
 ---
 name: "ceq-fit-positioning"
-name_ar: "ملاءمة وتموضع CEQ"
 description: >-
   Use to judge whether a manuscript is on-target for 《经济学(季刊)》 (China Economic Quarterly, CEQ) before investing in revision — CEQ is the strictest Chinese econ journal on identification and the most internationally legible. If the fit is weak, re-route to economic-research / china-industrial-economics / journal-of-financial-research / journal-of-world-economy.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ceq
   - fit
@@ -18,14 +16,10 @@ examples:
   - Use ceq fit positioning for this task
   - Help me apply ceq fit positioning to my current project
 name_zh: "《经济学(季刊)》匹配度判断"
-description_ar: "تُستخدم للحكم على ما إذا كانت المخطوطة في صميم هدف 《经济学(季刊)》(China Economic Quarterly، CEQ) قبل الاستثمار في المراجعة — CEQ أشد مجلة اقتصادية صينية صرامة في التحديد وأكثرها وضوحًا دوليًا. إذا كانت الملاءمة ضعيفة، أعد التوجيه إلى economic-research / china-industrial-economics / journal-of-financial-research / journal-of-world-economy."
 description_zh: "在投入大幅修改前判断稿件是否对得上《经济学(季刊)》：该刊对识别策略要求国内最严、最贴近国际范式；若匹配度弱，指出改投《经济研究》《中国工业经济》《金融研究》或《世界经济》等方向。"
 examples_zh:
   - "这篇稿子投《经济学(季刊)》够不够格，还是该改投《经济研究》？"
   - "只有相关性结果，帮我判断在 CEQ 是否撑得起识别要求"
-examples_ar:
-  - "استخدم ملاءمة وتموضع CEQ لهذه المهمة"
-  - "ساعدني في تطبيق ملاءمة وتموضع CEQ على مشروعي الحالي"
 ---
 
 # 匹配度判断（ceq-fit-positioning）

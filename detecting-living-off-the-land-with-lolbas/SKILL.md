@@ -1,6 +1,5 @@
 ---
 name: "detecting-living-off-the-land-with-lolbas"
-name_ar: "كشف LOLBins باستخدام LOLBAS"
 description: >-
   Detect Living Off the Land Binaries (LOLBins/LOLBAS) abuse including certutil, regsvr32, mshta, and rundll32 via process telemetry, Sigma rules, and parent-child process analysis with Sysmon endpoint data. Use when hunting for adversaries abusing built-in Windows binaries to download, execute, or proxy malicious code while evading traditional executable-based detection.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - living
   - off
@@ -19,14 +17,10 @@ examples:
   - Use detecting living off the land with lolbas for this task
   - Help me apply detecting living off the land with lolbas to my current project
 name_zh: "LOLBAS 合法二进制滥用检测"
-description_ar: "اكتشف إساءة استخدام ملفات Living Off the Land Binaries (LOLBins/LOLBAS) مثل certutil وregsvr32 وmshta وrundll32 عبر بيانات العمليات القياسية وقواعد Sigma وتحليل العمليات الأب-الابن ببيانات Sysmon لنقاط النهاية. استخدمها عند البحث عن خصوم يسوءون استخدام ملفات Windows المدمجة لتنزيل كود خبيث أو تنفيذه أو تمريره وسيطًا مع التهرب من الكشف التقليدي القائم على الملفات التنفيذية."
 description_zh: "基于 Sysmon 终端数据、Sigma 规则和父子进程分析，检测攻击者对 certutil、regsvr32、mshta、rundll32 等内置 Windows 二进制（LOLBins/LOLBAS）的滥用，发现下载、执行或代理恶意代码的行为。"
 examples_zh:
   - "写几条 Sigma 规则检测 regsvr32 和 mshta 的远程脚本执行"
   - "用 Sysmon 进程日志排查 rundll32 是否被用于加载恶意 DLL"
-examples_ar:
-  - "استخدم كشف LOLBins باستخدام LOLBAS لهذه المهمة"
-  - "ساعدني في تطبيق كشف LOLBins باستخدام LOLBAS على مشروعي الحالي"
 ---
 
 # Detecting Living Off the Land with LOLBAS

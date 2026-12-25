@@ -1,6 +1,5 @@
 ---
 name: "hlr-submission"
-name_ar: "تقديم HLR"
 description: >-
   Use when running the final pre-submission preflight for the Harvard Law Review (HLR) via HLR's own electronic submission system — manuscript readiness, anonymization, length limits, Bluebook 22nd-edition footnotes, expedite setup, and season timing. Final upload checks; it does not plan the placement strategy (hlr-placement-strategy) or draft content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - hlr
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use hlr submission for this task
   - Help me apply hlr submission to my current project
 name_zh: "《Harvard Law Review》投稿检查"
-description_ar: "استخدمه عند إجراء الفحص النهائي قبل التقديم لـ Harvard Law Review (HLR) عبر نظام التقديم الإلكتروني الخاص بـ HLR — جاهزية المخطوطة وإخفاء الهوية وحدود الطول وحواشي Bluebook الإصدار 22 وإعداد التسريع وتوقيت الموسم. فحوصات الرفع النهائية؛ ولا تخطط استراتيجية النشر (hlr-placement-strategy) ولا تصوغ المحتوى."
 description_zh: "通过哈佛法律评论自有电子投稿系统上传前的最终核查：近终稿完整度、匿名化、篇幅限制、Bluebook 第 22 版脚注、expedite 设置和投稿季时间；只做上传前检查，不规划投稿策略或起草内容。"
 examples_zh:
   - "明天要在哈佛法律评论官网系统提交，帮我检查匿名化和 Bluebook 脚注是否齐全"
   - "HLR 投稿前最后一遍 preflight：篇幅、脚注、expedite 设置还差什么？"
-examples_ar:
-  - "استخدم تقديم HLR لهذه المهمة"
-  - "ساعدني في تطبيق تقديم HLR على مشروعي الحالي"
 ---
 
 # Submission Preflight (hlr-submission)

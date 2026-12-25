@@ -1,6 +1,5 @@
 ---
 name: "journal-of-guangdong-university-of-finance-and-economics"
-name_ar: "دليل التقديم إلى مجلة جامعة قوانغدونغ للتمويل والاقتصاد"
 description: >-
   Use when targeting 《广东财经大学学报》(Journal of Guangdong University of Finance and Economics — 广东财经大学主办、研究经管法为主的财经综合双月刊, 原名《广东商学院学报》, 设“法和经济学/粤商与广东经济”等八栏目, 在线投稿、不收版面费) or deciding whether a Chinese econ/management manuscript fits this venue. Encodes the journal's fit, framing, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - guangdong
@@ -20,14 +18,10 @@ examples:
   - Use journal of guangdong university of finance and economics for this task
   - Help me apply journal of guangdong university of finance and economics to my current project
 name_zh: "《广东财经大学学报》期刊匹配"
-description_ar: "استخدم هذه المهارة عند استهداف 《广东财经大学学报》 (Journal of Guangdong University of Finance and Economics — مجلة تصدر كل شهرين، شاملة للتمويل والاقتصاد تهيمن عليها أبحاث الاقتصاد والإدارة والقانون، تصدرها جامعة قوانغدونغ للتمويل والاقتصاد، كان اسمها سابقًا 《广东商学院学报》，وتضم ثمانية أقسام منها «القانون والاقتصاد» و«تجار قوانغدونغ واقتصاد قوانغدونغ»، والتقديم عبر الإنترنت دون رسوم نشر) أو عند تحديد ما إذا كانت مخطوطة اقتصادية/إدارية صينية تناسب هذه المجلة. تضمّن ملاءمة المجلة، وصياغة الإطار، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، ومبادئ الرفض المكتبي."
 description_zh: "判断经管法中文稿件是否适合《广东财经大学学报》，梳理其经济理论与探索、金融与资本市场、公司财务与会计等八个栏目，突出法经济学与粤港澳大湾区、粤商特色，并说明免费政策、写作体例和拒稿风险。"
 examples_zh:
   - "这篇粤港澳大湾区产业协同的稿子适合投《广东财经大学学报》吗？"
   - "按《广东财经大学学报》八个栏目判断该归哪个栏目、格式是否合规"
-examples_ar:
-  - "استخدم دليل التقديم إلى مجلة جامعة قوانغدونغ للتمويل والاقتصاد لهذه المهمة"
-  - "ساعدني في تطبيق دليل التقديم إلى مجلة جامعة قوانغدونغ للتمويل والاقتصاد على مشروعي الحالي"
 ---
 
 # 《广东财经大学学报》投稿（journal-of-guangdong-university-of-finance-and-economics）

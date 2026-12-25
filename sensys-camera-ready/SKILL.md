@@ -1,6 +1,5 @@
 ---
 name: "sensys-camera-ready"
-name_ar: "النسخة النهائية لـ SenSys"
 description: >-
   Use when preparing an accepted SenSys camera-ready — de-anonymizing the double-column ACM final, completing ACM rights and metadata, restoring acknowledgments, landing the awarded ACM artifact badges onto the paper, releasing traces and firmware within their constraints, and planning the in-person talk and demo for the merged audience.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - sensys
   - camera
@@ -18,14 +16,10 @@ examples:
   - Use sensys camera ready for this task
   - Help me apply sensys camera ready to my current project
 name_zh: "SenSys 最终版准备"
-description_ar: "يُستخدم عند إعداد النسخة النهائية المقبولة (camera-ready) لـ SenSys — إزالة إخفاء الهوية من النسخة النهائية المزدوجة الأعمدة لـ ACM، وإكمال حقوق ACM وبياناتها الوصفية، واستعادة الشكر والتقدير، ووضع شارات نماذج ACM الممنوحة على الورقة، وإصدار الآثار والبرمجيات الثابتة ضمن قيودها، وتخطيط العرض والعرض التوضيحي الحضوريين للجمهور الموحّد."
 description_zh: "准备已录用 SenSys 论文的最终版，完成 ACM 双栏格式去匿名、版权与元数据、恢复致谢、落位所获 ACM 产物徽章，并在约束内释放轨迹与固件及规划现场报告。"
 examples_zh:
   - "SenSys 论文录用了，帮我准备双栏最终版并检查去匿名"
   - "整理 SenSys camera-ready 的 ACM 版权、徽章和轨迹固件释放"
-examples_ar:
-  - "استخدم النسخة النهائية لـ SenSys لهذه المهمة"
-  - "ساعدني في تطبيق النسخة النهائية لـ SenSys على مشروعي الحالي"
 ---
 
 # SenSys Camera-Ready

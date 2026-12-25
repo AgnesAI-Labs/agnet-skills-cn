@@ -1,6 +1,5 @@
 ---
 name: "ors-writing-style"
-name_ar: "أسلوب كتابة ORS"
 description: >-
   Use when polishing the prose and notation of an Operations Research (OR) manuscript — enforcing the equation-free introduction, the text-only abstract under 200 words, clean theorem-proof exposition, and INFORMS author-year house style. Polishes language and house style; it does not formulate the model (ors-theory-development) or run the submission preflight (ors-submission).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ors
   - style
@@ -17,14 +15,10 @@ examples:
   - Use ors writing style for this task
   - Help me apply ors writing style to my current project
 name_zh: "《Operations Research》写作风格"
-description_ar: "استخدمه عند صقل نثر وترميز مخطوطة Operations Research (OR) — فرض المقدمة الخالية من المعادلات، والملخص النصي فقط بأقل من 200 كلمة، وعرض المبرهنة-البرهان النظيف، وأسلوب المؤلف-السنة في INFORMS. يصقل اللغة وأسلوب الدورية؛ ولا يصوغ النموذج (ors-theory-development) ولا يشغّل الفحص المسبق للإرسال (ors-submission)."
 description_zh: "润色《Operations Research》稿件的行文与记号：执行引言不出现公式、摘要 200 词以内且纯文字、定理—证明叙述清晰、INFORMS 作者—年份体例等特有规范。"
 examples_zh:
   - "我的 Operations Research 引言里全是公式，帮我改写成不含数学符号的叙述"
   - "把摘要压到 200 词以内并检查全文记号与作者—年份引用是否统一"
-examples_ar:
-  - "استخدم أسلوب كتابة ORS لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب كتابة ORS على مشروعي الحالي"
 ---
 
 # Writing Style & House Style (ors-writing-style)

@@ -1,6 +1,5 @@
 ---
 name: "pnas-abstract"
-name_ar: "ملخص PNAS"
 description: >-
   Use to write the PNAS abstract — a single self-contained paragraph of ~250 words, quantified and accessible to a broad scientific audience. Distinguishes the abstract (what/how/found, for scientists) from the Significance Statement (why-it-matters, for everyone). Late-stage polish.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - pnas
   - abstract
@@ -17,14 +15,10 @@ examples:
   - Use pnas abstract for this task
   - Help me apply pnas abstract to my current project
 name_zh: "《Proceedings of the National Academy of Sciences》摘要"
-description_ar: "استخدمه لكتابة ملخص PNAS — فقرة واحدة مكتفية ذاتيًا من ~250 كلمة، مكمّمة ومفهومة لجمهور علمي واسع. يميّز الملخص (ماذا/كيف/ما وُجد، للعلماء) عن بيان الأهمية (لماذا يهم، للجميع). صقل متأخر المرحلة."
 description_zh: "撰写 PNAS 摘要：约 250 词、单段落、自包含且量化，能让广泛科学读者读懂，并明确区分于为公众写的 Significance Statement，属于后期定稿环节。"
 examples_zh:
   - "帮我写一篇符合 PNAS 要求的 250 词单段摘要"
   - "我的 PNAS 摘要读起来像方法复述，帮我把结果和意义写出来并控制字数"
-examples_ar:
-  - "استخدم ملخص PNAS لهذه المهمة"
-  - "ساعدني في تطبيق ملخص PNAS على مشروعي الحالي"
 ---
 
 # Abstract (pnas-abstract)

@@ -1,6 +1,5 @@
 ---
 name: "atc-experiments"
-name_ar: "تجارب ATC"
 description: >-
   Use when designing or auditing the evaluation of an ATC (ACM SIGOPS Annual Technical Conference, formerly USENIX ATC) systems paper — matching evidence to the claim with real testbeds, fair baselines, end-to-end plus microbenchmark results, tail-latency and variance reporting, workload realism, and honest cost accounting.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - atc
   - experiments
@@ -17,14 +15,10 @@ examples:
   - Use atc experiments for this task
   - Help me apply atc experiments to my current project
 name_zh: "ATC 实验设计"
-description_ar: "يُستخدم عند تصميم أو تدقيق تقييم ورقة أنظمة في ATC (ACM SIGOPS Annual Technical Conference، سابقًا USENIX ATC) — مطابقة الأدلة مع الادعاء بمنصات اختبار حقيقية وخطوط أساس عادلة ونتائج شاملة + ميكروبنجمارك والإبلاغ عن كمون الذيل والتباين وواقعية حمل العمل ومحاسبة التكاليف بصدق."
 description_zh: "设计或审查 ATC 系统论文的实验评估，要求真实测试床、公平基线、端到端与微基准结果、尾部延迟和方差报告、工作负载真实性以及诚实的成本核算，使证据匹配论断。"
 examples_zh:
   - "帮我审查 ATC 论文的实验部分，基线和测试床是否公平充分？"
   - "ATC 系统论文该怎么报告尾部延迟、方差和成本开销？"
-examples_ar:
-  - "استخدم تجارب ATC لهذه المهمة"
-  - "ساعدني في تطبيق تجارب ATC على مشروعي الحالي"
 ---
 
 # ATC Experiments

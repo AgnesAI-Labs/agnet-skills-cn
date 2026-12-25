@@ -1,6 +1,5 @@
 ---
 name: "jm-tables-figures"
-name_ar: "الجداول والأشكال — JM"
 description: >-
   Use when building the tables and figures for a Journal of Marketing (JM) manuscript — exact-statistic result tables, interaction/mechanism plots, and managerial-takeaway exhibits in AMA house style, all counting against the 50-page limit. Finalizes exhibits; it does not run the analysis (jm-data-analysis) or polish the prose (jm-writing-style).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jm
   - tables
@@ -18,14 +16,10 @@ examples:
   - Use jm tables figures for this task
   - Help me apply jm tables figures to my current project
 name_zh: "《Journal of Marketing》图表制作"
-description_ar: "استخدمها عند بناء جداول وأشكال مخطوطة Journal of Marketing (JM) — جداول النتائج الإحصائية الدقيقة، ورسوم التفاعل/الآلية، وعروض الخلاصة الإدارية بأسلوب AMA، وكلها تحسب ضمن حد 50 صفحة. تنهي العروض؛ ولا تجري التحليل (jm-data-analysis) ولا تصقل النص (jm-writing-style)."
 description_zh: "按 AMA 体例制作 JM 表格和图：精确统计量结果表、交互与机制图、管理启示图，并计入 50 页篇幅上限，在表格中延续精确 p 值等统计透明度要求。"
 examples_zh:
   - "帮我重做 JM 结果表，把星号换成精确 p 值、标准误和效应量"
   - "帮我把这篇 JM 的管理启示做成一张图，并精简图表以满足 50 页限制"
-examples_ar:
-  - "استخدم الجداول والأشكال — JM لهذه المهمة"
-  - "ساعدني في تطبيق الجداول والأشكال — JM على مشروعي الحالي"
 ---
 
 # Tables & Figures, AMA Style (jm-tables-figures)

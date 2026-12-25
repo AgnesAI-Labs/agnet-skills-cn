@@ -1,23 +1,17 @@
 ---
 name: healthcheck
-name_ar: "فحص صحة الأمان"
 name_zh: "主机安全体检"
-description_ar: "دقّق وقوِ مضيفات OpenClaw: SSH وجدار الحماية والتحديثات والتعرض والنسخ الاحتياطي وتشفير القرص وأمان البوابة."
 description: "Audit/harden OpenClaw hosts: SSH, firewall, updates, exposure, backups, disk encryption, gateway security."
 description_zh: "审计并加固 OpenClaw 主机：SSH、防火墙、系统更新、暴露面、备份、磁盘加密与 Gateway 安全；先做只读检查，再提出不破坏访问的分阶段加固方案。给主机做安全体检时使用。"
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 examples:
   - "Run a security healthcheck on this host"
   - "Harden SSH without locking me out"
 examples_zh:
   - "给这台主机做一次安全体检"
   - "加固 SSH 但别把我锁在外面"
-examples_ar:
-  - "شغّل فحصًا لصحة الأمان على هذا المضيف"
-  - "قوِ SSH دون إقصائي"
 author: OpenClaw
 version: 1.0.0
 tags:

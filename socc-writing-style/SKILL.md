@@ -1,6 +1,5 @@
 ---
 name: "socc-writing-style"
-name_ar: "أسلوب كتابة SoCC"
 description: >-
   Use when revising an ACM SoCC paper for a cloud-scale problem an operator recognizes on the first page, a contribution at the systems-and-data intersection, evidence measured on a real or realistic deployment with tail latency and cost as first-class, dual-anonymous wording, and disciplined use of the acmart 12-page budget.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - socc
   - style
@@ -17,14 +15,10 @@ examples:
   - Use socc writing style for this task
   - Help me apply socc writing style to my current project
 name_zh: "ACM SoCC 写作风格"
-description_ar: "استخدمه عند تنقيح ورقة ACM SoCC لمشكلة على نطاق السحابة يتعرّف عليها المشغّل في الصفحة الأولى، ومساهمة عند تقاطع الأنظمة والبيانات، وأدلة مقيسة على نشر حقيقي أو واقعي مع زمن التأخير الذيل والتكلفة كمقياسين أساسيين، وصياغة مزدوجة الإخفاء، واستخدام منضبط لميزانية 12 صفحة في acmart."
 description_zh: "修改 SoCC 论文让首页就用运维者能认出的云规模问题开场，突出系统与数据交叉处的贡献，以真实部署上测得的尾延迟和成本为证据，保持双匿名措辞并精打细算 acmart 的 12 页篇幅。"
 examples_zh:
   - "帮我改写 SoCC 论文引言，让第一页呈现云规模的真实问题"
   - "SoCC 稿子太像纯系统论文了，帮我按云与数据交叉的定位调整写法"
-examples_ar:
-  - "استخدم أسلوب كتابة SoCC لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب كتابة SoCC على مشروعي الحالي"
 ---
 
 # SoCC Writing Style

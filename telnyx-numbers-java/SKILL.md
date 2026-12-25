@@ -1,6 +1,5 @@
 ---
 name: "telnyx-numbers-java"
-name_ar: "أرقام الهاتف — Java SDK"
 description: >-
   Search, order, and manage phone numbers by location, features, and coverage.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - numbers
@@ -18,14 +16,10 @@ examples:
   - Use telnyx numbers java for this task
   - Help me apply telnyx numbers java to my current project
 name_zh: "Telnyx 号码搜索与订购（Java）"
-description_ar: "ابحث عن أرقام هاتف واطلبها وأدِرها حسب الموقع والميزات والتغطية."
 description_zh: "Telnyx Java SDK 示例，按地区、功能和覆盖范围搜索可用电话号码，下单订购并管理已购号码，覆盖客户端初始化与鉴权、限流错误处理。"
 examples_zh:
   - "用 Java SDK 按地区搜索可用的美国本地号码并下单购买"
   - "用 Java SDK，查一下带短信和语音功能的号码库存，再管理我刚买的号码"
-examples_ar:
-  - "استخدم أرقام الهاتف — Java SDK لهذه المهمة"
-  - "ساعدني في تطبيق أرقام الهاتف — Java SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

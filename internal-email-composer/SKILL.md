@@ -1,6 +1,5 @@
 ---
 name: internal-email-composer
-name_ar: "محرر البريد الداخلي"
 description: >-
   Casual but professional tone for team communication. Uses company-specific
   terminology with scannable format.
@@ -10,7 +9,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - internal
   - email
@@ -19,15 +17,11 @@ examples:
   - Use internal email composer for this task
   - Help me apply internal email composer to my current project
 name_zh: "内部邮件撰写"
-description_ar: "أسلوب غير رسمي لكنه مهني لتواصل الفريق. يستخدم مصطلحات خاصة بالشركة بتنسيق سهل المسح البصري."
 description_zh: >-
   以轻松而专业的语气撰写团队内部沟通邮件，使用公司术语，结构清晰便于快速浏览，适合通知、协作与进度同步。
 examples_zh:
   - "帮我写一封通知团队下周上线延期的内部邮件"
   - "给全组写一封周末值班安排的内部邮件"
-examples_ar:
-  - "استخدم محرر البريد الداخلي لهذه المهمة"
-  - "ساعدني في تطبيق محرر البريد الداخلي على مشروعي الحالي"
 ---
 
 # Internal Email Composer

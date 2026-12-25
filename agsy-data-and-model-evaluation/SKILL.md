@@ -1,6 +1,5 @@
 ---
 name: "agsy-data-and-model-evaluation"
-name_ar: "تقييم البيانات والنموذج AgSy"
 description: >-
   Use when evaluating the model and analyzing results for an Agricultural Systems (AgSy) manuscript so it survives expert systems review — independent model evaluation (observed vs. simulated, fit statistics), sensitivity and uncertainty analysis, and trade-off / scenario analysis across the system. Guides evaluation norms; it does not fabricate results or run the model.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - agsy
   - data
@@ -19,14 +17,10 @@ examples:
   - Use agsy data and model evaluation for this task
   - Help me apply agsy data and model evaluation to my current project
 name_zh: "《Agricultural Systems》数据与模型评估"
-description_ar: "يُستخدم عند تقييم النموذج وتحليل النتائج لمخطوطة Agricultural Systems (AgSy) بحيث تصمد أمام مراجعة أنظمة الخبراء — التقييم المستقل للنموذج (المرصود مقابل المحاكى، إحصاءات الملاءمة)، وتحليل الحساسية وعدم اليقين، وتحليل المقايضات/السيناريوهات عبر النظام. يوجّه أعراف التقييم؛ ولا يختلق النتائج أو يشغّل النموذج."
 description_zh: "评估《Agricultural Systems》论文的模型并分析结果：用独立观测数据检验模型、报告拟合统计量、开展敏感性与不确定性分析以及系统层面的权衡和情景比较，经得起系统建模专家审稿。"
 examples_zh:
   - "帮我把农业系统模型的模拟值和观测值对比做成符合 AgSy 的评估分析"
   - "审稿人要敏感性和不确定性分析，我该报告哪些指标和情景？"
-examples_ar:
-  - "استخدم تقييم البيانات والنموذج AgSy لهذه المهمة"
-  - "ساعدني في تطبيق تقييم البيانات والنموذج AgSy على مشروعي الحالي"
 ---
 
 # Data & Model Evaluation (agsy-data-and-model-evaluation)

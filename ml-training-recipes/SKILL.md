@@ -1,6 +1,5 @@
 ---
 name: ml-training-recipes
-name_ar: "وصفات تدريب ML"
 description: >-
   Battle-tested PyTorch training recipes for all domains — LLMs, vision,
   diffusion, medical imaging, protein/drug discovery, spatial omics, genomics.
@@ -14,7 +13,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - pytorch
   - training
@@ -26,15 +24,11 @@ examples:
   - Use ml training recipes for this task
   - Help me apply ml training recipes to my current project
 name_zh: "PyTorch 训练配方"
-description_ar: "وصفات تدريب PyTorch مجرّبة في كل المجالات — LLMs، الرؤية، الانتشار، التصوير الطبي، اكتشاف البروتين/الدواء، الأوميكس المكاني، الجينوميات. يغطي حلقات التدريب، واختيار المحسّن (AdamW، Muon)، وجدولة LR، والدقة المختلطة، والتصحيح، والتجارب المنهجية. استخدمه عند تدريب أو ضبط الشبكات العصبية، أو تصحيح قفزات الخسارة أو OOM، أو اختيار المعماريات، أو تحسين إنتاجية GPU."
 description_zh: >-
   面向大语言模型、视觉、扩散模型、医学影像和生物医药等领域的 PyTorch 训练实战经验，涵盖训练循环、优化器选择、学习率调度、混合精度、显存优化和 loss 异常排查。
 examples_zh:
   - "训练 Transformer 时 loss 突然飙升，帮我排查原因和调参方案"
   - "我的训练显存一直 OOM，帮我优化混合精度和 GPU 吞吐"
-examples_ar:
-  - "استخدم وصفات تدريب ML لهذه المهمة"
-  - "ساعدني في تطبيق وصفات تدريب ML على مشروعي الحالي"
 ---
 
 

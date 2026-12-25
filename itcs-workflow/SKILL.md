@@ -1,6 +1,5 @@
 ---
 name: "itcs-workflow"
-name_ar: "سير عمل ITCS"
 description: >-
   Use to plan an ITCS campaign end to end on its single annual cycle — backward from the early-September deadline through the no-rebuttal review, the November notification, the LIPIcs camera-ready, and the January conference with its Graduating Bits session.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - itcs
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use itcs workflow for this task
   - Help me apply itcs workflow to my current project
 name_zh: "ITCS 项目流程"
-description_ar: "يُستخدم لتخطيط حملة ITCS من البداية إلى النهاية في دورتها السنوية الواحدة — بالعمل رجوعاً من موعد أوائل سبتمبر عبر مراجعة بلا ردّ، وإشعار نوفمبر، والنسخة النهائية في LIPIcs، ومؤتمر يناير مع جلسة Graduating Bits."
 description_zh: "按 ITCS 一年一届的节奏规划全程：从 9 月上旬截稿倒推，经过没有反驳的审稿和 11 月通知、LIPIcs 最终版，到次年 1 月会议及 Graduating Bits 环节；没有第二轮和大修，所以准备重心在截稿之前。"
 examples_zh:
   - "以 ITCS 为目标帮我倒排从 9 月投稿到 1 月参会的完整时间线"
   - "ITCS 没有反驳和第二轮，帮我规划截稿前要完成的证明和写作检查"
-examples_ar:
-  - "استخدم سير عمل ITCS لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل ITCS على مشروعي الحالي"
 ---
 
 # ITCS Workflow

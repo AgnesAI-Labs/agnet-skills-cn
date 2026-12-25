@@ -1,6 +1,5 @@
 ---
 name: azure-blob-storage
-name_ar: "Azure Blob Storage"
 description: >-
   Store and manage unstructured data with Azure Blob Storage. Create containers,
 
@@ -17,7 +16,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - azure
   - blob-storage
@@ -28,15 +26,11 @@ examples:
   - Use azure blob storage for this task
   - Help me apply azure blob storage to my current project
 name_zh: "Azure Blob 存储"
-description_ar: "يخزّن ويدير البيانات غير المنظمة بـ Azure Blob Storage. ينشئ الحاويات ويرفع الـ blobs وينظمها ويهيّئ طبقات الوصول (Hot وCool وArchive) لتحسين التكلفة ويولّد رموز SAS للوصول المؤقت الآمن ويضع سياسات إدارة دورة الحياة."
 description_zh: >-
   使用 Azure Blob Storage 存储和管理非结构化数据，涵盖存储账户、容器与 Blob 操作、SAS 令牌、生命周期管理和 AzCopy 批量传输。
 examples_zh:
   - "帮我生成一个一小时后失效的 SAS 链接来分享季度报告"
   - "写段 Python SDK 代码把本地图片批量上传到 Blob 容器"
-examples_ar:
-  - "استخدم Azure Blob Storage لهذه المهمة"
-  - "ساعدني في تطبيق Azure Blob Storage على مشروعي الحالي"
 ---
 
 # Azure Blob Storage

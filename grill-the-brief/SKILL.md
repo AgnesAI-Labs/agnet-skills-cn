@@ -1,6 +1,5 @@
 ---
 name: grill-the-brief
-name_ar: "استجواب المتطلبات"
 description: >-
   Use before building anything from a vague request — a feature, an app, an
   agent, an automation, a page. Trigger when the user says "build me X" without
@@ -12,7 +11,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - grill
   - the
@@ -21,15 +19,11 @@ examples:
   - Use grill the brief for this task
   - Help me apply grill the brief to my current project
 name_zh: "需求拷问澄清"
-description_ar: "استخدمه قبل البناء من طلب غامض — ميزة أو تطبيق أو وكيل أو أتمتة أو صفحة. يُفعّل عندما يقول المستخدم «ابنِ لي X» بلا تفاصيل، أو عندما يمكن قراءة الموجز بطريقتين، أو عندما يطلب المستخدم أن يُتحدّى أو يُستجوب أو يُضغط عليه في المتطلبات قبل كتابة الكود."
 description_zh: >-
   在动手开发前拷问模糊的需求，一次性提出 3 到 6 个真正影响实现的关键问题并给出默认假设，避免因理解偏差造成返工。
 examples_zh:
   - "我想做一个团队协作工具，先帮我拷问一下需求，别急着写代码。"
   - "这个需求描述有点模糊，把会影响实现的问题一次性列出来。"
-examples_ar:
-  - "استخدم استجواب المتطلبات لهذه المهمة"
-  - "ساعدني في تطبيق استجواب المتطلبات على مشروعي الحالي"
 ---
 
 # Grill the Brief

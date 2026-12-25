@@ -1,6 +1,5 @@
 ---
 name: "ieee-international-conference-on-robot-and-human-interactive-communication"
-name_ar: "مؤتمر RO-MAN"
 description: >-
   Use when targeting IEEE International Conference on Robot and Human Interactive Communication (RO-MAN) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for human-robot communication.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ieee
   - international
@@ -22,14 +20,10 @@ examples:
   - Use ieee international conference on robot and human interactive communication for this task
   - Help me apply ieee international conference on robot and human interactive communication to my current project
 name_zh: "RO-MAN 投稿适配"
-description_ar: "استخدمه عند الاستهداف لمؤتمر IEEE International Conference on Robot and Human Interactive Communication (RO-MAN) أو عند تحديد ما إذا كانت مخطوطة علوم حاسوب تناسب هذه المنصة. يرمّز ملاءمة المؤتمر وتأطيره ومعيار الأدلة وفحوص دورة التقديم وموقف الرد ومخاطر الرفض المكتبي للتواصل بين الإنسان والروبوت."
 description_zh: "评估机器人交互研究是否适合 IEEE 机器人与人类交互通信国际会议（RO-MAN），涵盖社交行为、辅助机器人、交互设计与评估，强调沟通行为与人类被试证据为核心。"
 examples_zh:
   - "我的社交机器人陪伴研究投 RO-MAN 合适吗？"
   - "按 RO-MAN 的标准检查这篇人机交互论文的人类被试评估"
-examples_ar:
-  - "استخدم مؤتمر RO-MAN لهذه المهمة"
-  - "ساعدني في تطبيق مؤتمر RO-MAN على مشروعي الحالي"
 ---
 
 # IEEE International Conference on Robot and Human Interactive Communication (RO-MAN)

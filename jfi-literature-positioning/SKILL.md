@@ -1,6 +1,5 @@
 ---
 name: "jfi-literature-positioning"
-name_ar: "تحديد الموقع في الأدبيات — JFI"
 description: >-
   Use when working on a Journal of Financial Intermediation manuscript to stake the contribution against the banking and financial-intermediation frontier — name the closest intermediation papers and the precise mechanism gap you fill. It positions; it does not write a standalone survey.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jfi
   - literature
@@ -18,14 +16,10 @@ examples:
   - Use jfi literature positioning for this task
   - Help me apply jfi literature positioning to my current project
 name_zh: "《Journal of Financial Intermediation》文献定位"
-description_ar: "استخدمها عند العمل على مخطوطة Journal of Financial Intermediation لتثبيت المساهمة مقابل حدود العمل المصرفي والوساطة المالية — سمِّ أقرب أوراق الوساطة وفجوة الآلية الدقيقة التي تسدّها. تحدد الموقع؛ ولا تكتب مسحًا مستقلًا."
 description_zh: "把《Journal of Financial Intermediation》（JFI）稿件定位到银行与金融中介前沿——关系型借贷、流动性转换、银行资本监管、信贷供给渠道等——点出两到四篇最接近的中介论文以及本文填补的具体机制缺口。"
 examples_zh:
   - "审稿人说我的定位没有对准金融中介文献，帮我改写相关部分"
   - "帮我在引言里明确点出最相关的三篇中介论文和本文的机制差异"
-examples_ar:
-  - "استخدم تحديد الموقع في الأدبيات — JFI لهذه المهمة"
-  - "ساعدني في تطبيق تحديد الموقع في الأدبيات — JFI على مشروعي الحالي"
 ---
 
 # Literature Positioning (jfi-literature-positioning)

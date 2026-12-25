@@ -1,6 +1,5 @@
 ---
 name: "ngeo-cover-letter"
-name_ar: "خطاب غلاف Nature Geoscience"
 description: >-
   Use when writing the cover letter for a Nature Geoscience submission, which must convince an in-house editor that the work is a broad-interest Earth-system advance appropriate for a diverse readership. Drafts the editorial case; does not edit the manuscript itself.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ngeo
   - cover
@@ -18,14 +16,10 @@ examples:
   - Use ngeo cover letter for this task
   - Help me apply ngeo cover letter to my current project
 name_zh: "《Nature Geoscience》投稿信"
-description_ar: "استخدمه عند كتابة خطاب الغلاف لتقديم إلى Nature Geoscience، الذي يجب أن يقنع محررًا داخليًا بأن العمل تقدم واسع الاهتمام في نظام الأرض ومناسب لجمهور متنوع. يصوغ الحجة التحريرية؛ ولا يحرّر المخطوطة نفسها."
 description_zh: "撰写 Nature Geoscience 投稿信，向把关初筛的内稿编辑说明这项工作为何是广泛的、跨学科的地球系统推进，值得送外审。该刊没有预提交咨询渠道，投稿信要独立承担“为何值得看”的论证，并可协调建议或回避的审稿人；不修改稿件本身。"
 examples_zh:
   - "帮我写一封 Nature Geoscience 投稿信，说服编辑这项工作值得送审"
   - "上一次没送审就被拒了，这次投稿信该怎么重新论证广泛兴趣？"
-examples_ar:
-  - "استخدم خطاب غلاف Nature Geoscience لهذه المهمة"
-  - "ساعدني في تطبيق خطاب غلاف Nature Geoscience على مشروعي الحالي"
 ---
 
 # Nature Geoscience Cover Letter (ngeo-cover-letter)

@@ -1,6 +1,5 @@
 ---
 name: vikunja
-name_ar: "تطبيق Vikunja لإدارة المهام"
 description: >-
   Vikunja is a self-hosted to-do and project management app with lists, kanban
   and gantt views, labels, assignees and a full REST API, shipped as one Go
@@ -15,7 +14,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - vikunja
   - todo
@@ -26,15 +24,11 @@ examples:
   - Use vikunja for this task
   - Help me apply vikunja to my current project
 name_zh: "Vikunja 待办管理"
-description_ar: "Vikunja تطبيق مهام وقائمة مشاريع مستضاف ذاتيًا مع قوائم وعروض كانبان وغانت وتسميات ومسؤولين وواجهة REST API كاملة، يُوزَّع كملف Go ثنائي واحد أو صورة Docker. استخدم هذه المهارة لنشر Vikunja وتسجيل مستخدم وإنشاء رمز API محدد النطاق وإدارة المشاريع والمهام من السكربتات أو الوكلاء. عبارات التفعيل: «استضافة تطبيق مهام ذاتيًا»، «vikunja api»، «إنشاء مهام في vikunja»، «استبدال متتبع مهام مستضاف»، «نسخ vikunja احتياطيًا»، «استيراد المهام»."
 description_zh: >-
   Vikunja 是自托管的待办与项目管理应用，提供列表、看板、甘特图视图和完整 REST API，可通过 Go 单二进制或 Docker 部署，适合用脚本或智能体管理项目和任务。
 examples_zh:
   - "用 Docker 部署一个自托管的 Vikunja，注册账号并创建用于自动化的 API token"
   - "把这个客户验收清单批量导入 Vikunja 的对应项目，带上截止日期和标签"
-examples_ar:
-  - "استخدم تطبيق Vikunja لإدارة المهام لهذه المهمة"
-  - "ساعدني في تطبيق تطبيق Vikunja لإدارة المهام على مشروعي الحالي"
 ---
 
 # Vikunja — self-hosted tasks and projects with an API

@@ -1,6 +1,5 @@
 ---
 name: "hrm-contribution-framing"
-name_ar: "تأطير مساهمة HRM"
 description: >-
   Use when the one-sentence claim is not sharp for a Human Resource Management (Wiley "HRM") manuscript — articulating the dual contribution the journal demands: a scholarly advance AND a clear implication for workforce policy or HRM practice. Frames the claim; it does not build the theory (hrm-theory-development).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - hrm
   - contribution
@@ -18,14 +16,10 @@ examples:
   - Use hrm contribution framing for this task
   - Help me apply hrm contribution framing to my current project
 name_zh: "《Human Resource Management》贡献凝练"
-description_ar: "استخدمه عندما لا يكون الادعاء المكوّن من جملة واحدة حادًا لمخطوطة في Human Resource Management (Wiley «HRM») — التعبير عن المساهمة المزدوجة التي تشترطها المجلة: تقدم علمي بالإضافة إلى تبعة واضحة لسياسة القوى العاملة أو ممارسة HRM. يؤطر الادعاء؛ ولا يبني النظرية (hrm-theory-development)."
 description_zh: "为 Wiley 期刊 Human Resource Management 稿件打磨一句话核心主张，同时呈现该刊要求的双重贡献：学术推进与对劳动力政策或 HRM 实践的明确启示，适用于理论贡献清晰但实践意义缺位或反之的情形；不负责搭建理论。"
 examples_zh:
   - "我的 HRM 稿子审稿人说学术贡献有了但实践意义太虚，帮我重写贡献陈述"
   - "帮我用一句话说清这篇 Human Resource Management 论文给 HR 实践带来的改变"
-examples_ar:
-  - "استخدم تأطير مساهمة HRM لهذه المهمة"
-  - "ساعدني في تطبيق تأطير مساهمة HRM على مشروعي الحالي"
 ---
 
 # Contribution Framing (hrm-contribution-framing)

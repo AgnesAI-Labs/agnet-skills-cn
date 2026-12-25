@@ -1,6 +1,5 @@
 ---
 name: process-mapper
-name_ar: "رسم خريطة العمليات"
 description: >-
   Use when documenting an end-to-end business process (procurement, onboarding,
   handoffs) and finding where work waits. Maps it with process_documenter.py,
@@ -12,7 +11,6 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - bizops
   - process
@@ -24,15 +22,11 @@ examples:
   - Use process mapper for this task
   - Help me apply process mapper to my current project
 name_zh: "业务流程梳理与瓶颈分析"
-description_ar: "يُستخدم عند توثيق عملية أعمال شاملة من البداية إلى النهاية (المشتريات، الإدماج، التسليمات) وتحديد مواضع انتظار العمل. يرسمها بـ process_documenter.py، ويقيس المراحل بـ cycle_time_analyzer.py ويجد الاختناقات بـ bottleneck_detector.py."
 description_zh: >-
   梳理端到端业务流程（采购、入职、交接等），用 BPMN 风格记录流程、测算各阶段周期时间并定位等待与瓶颈所在，帮助内部运营团队找到真正的约束环节。
 examples_zh:
   - "帮我把公司采购到付款的完整流程整理成 BPMN 文档并找出卡点"
   - "分析员工入职流程各阶段耗时，看看时间主要浪费在哪里"
-examples_ar:
-  - "استخدم رسم خريطة العمليات لهذه المهمة"
-  - "ساعدني في تطبيق رسم خريطة العمليات على مشروعي الحالي"
 ---
 
 # process-mapper

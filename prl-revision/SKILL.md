@@ -1,6 +1,5 @@
 ---
 name: "prl-revision"
-name_ar: "مراجعة PRL"
 description: >-
   Use when responding to Physical Review Letters referee reports or editor decisions — point-by-point reply, resubmission, and the APS appeal route. Structures the response and revision; does not redraft the science from scratch.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - prl
   - revision
@@ -17,14 +15,10 @@ examples:
   - Use prl revision for this task
   - Help me apply prl revision to my current project
 name_zh: "《Physical Review Letters》审稿回复"
-description_ar: "يُستخدم عند الرد على تقارير محكّمي Physical Review Letters أو قرارات المحرر — رد نقطة بنقطة، وإعادة الإرسال، ومسار الاستئناف لدى APS. يبني الرد والمراجعة؛ ولا يعيد صياغة العلم من الصفر."
 description_zh: "收到 Physical Review Letters（PRL）审稿报告或 APS 编辑决定后使用：区分修改重投、拒绝但可申诉、因重要性被拒等决定类型，撰写逐条回复信和修订计划，并权衡重新投稿、申诉与改投 Physical Review A–E 或 PR Research。只管答复与修回结构，不从头重做科学内容。"
 examples_zh:
   - "PRL 两位审稿人的意见回来了，帮我写逐条 response 并规划修改稿"
   - "APS 编辑因重要性不足拒稿并给了申诉选项，帮我判断该申诉还是改投 Physical Review B"
-examples_ar:
-  - "استخدم مراجعة PRL لهذه المهمة"
-  - "ساعدني في تطبيق مراجعة PRL على مشروعي الحالي"
 ---
 
 # PRL Revision (prl-revision)

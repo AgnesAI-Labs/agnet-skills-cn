@@ -1,6 +1,5 @@
 ---
 name: continue-dev
-name_ar: "Continue"
 description: >-
   Continue is an open-source AI code assistant for VS Code, JetBrains and the
   terminal (the cn CLI) that works with any LLM: Claude, GPT, Gemini, Ollama and
@@ -16,7 +15,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - ai-coding
   - ide
@@ -27,15 +25,11 @@ examples:
   - Use continue dev for this task
   - Help me apply continue dev to my current project
 name_zh: "Continue 编码助手"
-description_ar: "Continue مساعد كود مفتوح المصدر بالذكاء الاصطناعي لـ VS Code وJetBrains والطرفية (واجهة cn CLI) يعمل مع أي LLM: Claude وGPT وGemini وOllama والنماذج المحلية الأخرى. استخدمه عندما يطلب مستخدم تكوين Continue بملف config.yaml، أو إضافة نماذج دردشة أو إكمال تلقائي بالتبويب، أو كتابة قواعد أو مطالبات مخصصة، أو توصيل خوادم MCP، أو تشغيل cn بلا واجهة في السكربتات، أو الترحيل من config.json. استحوذت Cursor على Continue في يونيو 2026: الإصدار من ذلك الشهر نهائي وHub غير متصل، لذا تغطي المهارة الاستخدام المحلي المُكوّن ذاتياً."
 description_zh: >-
   Continue 是开源的 AI 代码助手，支持 VS Code、JetBrains 和终端 cn CLI，可接入 Claude、GPT、Gemini、Ollama 等任意模型，用本地 config.yaml 配置规则、提示词和 MCP。
 examples_zh:
   - "帮我给团队仓库配置 Continue 的 config.yaml，接入本地 Ollama 模型"
   - "用 cn CLI 在脚本里生成一条 git 提交信息"
-examples_ar:
-  - "استخدم Continue لهذه المهمة"
-  - "ساعدني في تطبيق Continue على مشروعي الحالي"
 ---
 
 # Continue — Open-Source AI Code Assistant for IDEs

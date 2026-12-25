@@ -1,6 +1,5 @@
 ---
 name: kanecli-skill
-name_ar: "أتمتة المتصفح وتأليف الاختبارات عبر kane-cli"
 description: >-
   Browser automation + AI test authoring via kane-cli - run browser objectives,
   generate & refine test scenarios/cases from a description, design
@@ -23,7 +22,6 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - kanecli
   - skill
@@ -31,15 +29,11 @@ examples:
   - Use kanecli skill for this task
   - Help me apply kanecli skill to my current project
 name_zh: "KaneCLI 浏览器自动化测试"
-description_ar: "أتمتة المتصفح + تأليف الاختبارات بالذكاء الاصطناعي عبر kane-cli — تنفيذ أهداف المتصفح، وتوليد سيناريوهات/حالات الاختبار وتحسينها من وصف، وتصميم مجموعات اختبار مرتبطة بالمتطلبات من PRD/مواصفة (assurance)، وتحليل مخرجات NDJSON، وفحص السجلات، وحفظ ملف _test.md قابل للتشغيل. استخدمه لأي مهمة تتطلب متصفحًا حقيقيًا (التنقل، النقر، ملء النماذج، اختبار واجهة ويب، التقاط لقطات شاشة)، أو لتأليف حالات اختبار وحالات سريعة من وصف عبر kane-cli generate؛ أو مجموعة مصممة محسوبة التغطية من وثائق المتطلبات عبر أوامر assurance. لا تكتب حالات الاختبار يدويًا أبدًا. يشغّل أيضًا اختبارات تطبيقات الجوال — تطبيق Android أصلي على محاكٍ افتراضي أو تطبيق iOS على محاكٍ عبر --target emulator|simulator (يبقى متصفح سطح المكتب الهدف الافتراضي): محليًا على macOS Apple Silicon، أو على شبكة LambdaTest السحابية من أي جهاز عبر kane-cli testrun run --remote. كما يشارك مخزن assurance (.context/) مع فريق عبر موقع (مستودع GitHub، أو حزمة S3 متوافقة، أو مجلد) عبر kane-cli context sync، ويحسم القرارات التي يطلبها rebase للمزامنة."
 description_zh: >-
   通过 kane-cli 驱动真实浏览器完成导航、点击、填表和截图，并能从描述或需求文档生成测试场景与覆盖可追踪的测试套件，也支持模拟器上的移动端测试。
 examples_zh:
   - "用 kane-cli 跑一遍结账流程，验证下单后能看到订单确认页"
   - "根据这份 PRD 生成带需求关联的测试套件，并保存为可运行的测试文件"
-examples_ar:
-  - "استخدم أتمتة المتصفح وتأليف الاختبارات عبر kane-cli لهذه المهمة"
-  - "ساعدني في تطبيق أتمتة المتصفح وتأليف الاختبارات عبر kane-cli على مشروعي الحالي"
 ---
 
 # Kane CLI — Browser Automation Skill

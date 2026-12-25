@@ -1,6 +1,5 @@
 ---
 name: "jpube-workflow"
-name_ar: "سير العمل في JPubE"
 description: >-
   Use when deciding which jpube-* sub-skill to invoke next, or when sequencing manuscript work from topic selection through rebuttal for a Journal of Public Economics (JPubE) submission. Routes — it does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jpube
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use jpube workflow for this task
   - Help me apply jpube workflow to my current project
 name_zh: "《Journal of Public Economics》项目流程"
-description_ar: "استخدم هذه المهارة عند تحديد أي مهارة فرعية jpube-* تستدعيها تالياً، أو عند ترتيب عمل المخطوطة من اختيار الموضوع حتى الرد على المحكّمين لتقديم إلى مجلة الاقتصاد العام (JPubE). توجه المهام — ولا تحل محل — المهارات المتخصصة."
 description_zh: "判断 JPubE 稿件当前阶段该用哪个 jpube-* 子技能，并给出从选题到审稿回复的工作顺序建议。只做路由，不替代各项专门技能。"
 examples_zh:
   - "JPubE 稿子到了修改阶段，该用哪个技能"
   - "帮我列一条投 JPubE 的完整流程，从选题定位到回复信"
-examples_ar:
-  - "استخدم سير العمل في JPubE لهذه المهمة"
-  - "ساعدني في تطبيق سير العمل في JPubE على مشروعي الحالي"
 ---
 
 # JPubE Workflow Router (jpube-workflow)

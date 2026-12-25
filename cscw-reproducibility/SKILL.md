@@ -1,6 +1,5 @@
 ---
 name: "cscw-reproducibility"
-name_ar: "قابلية تكرار CSCW"
 description: >-
   Use when strengthening the transparency of a CSCW paper — auditable qualitative analysis trails, documented trace pipelines, codebooks and instruments, and honest data-availability statements when community and participant data cannot ethically be shared.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cscw
   - reproducibility
@@ -17,14 +15,10 @@ examples:
   - Use cscw reproducibility for this task
   - Help me apply cscw reproducibility to my current project
 name_zh: "ACM CSCW 可复现性"
-description_ar: "استخدمه عند تقوية شفافية ورقة CSCW — آثار تحليل نوعي قابلة للتدقيق، وخطوط تتبع موثقة، ودفاتر ترميز وأدوات، وبيانات توافر صادقة عندما لا يمكن مشاركة بيانات المجتمع والمشاركين أخلاقياً."
 description_zh: "提升 CSCW 论文的可审计性与透明度：为定性分析留下可追踪的编码与备忘录记录，记录痕迹分析流水线、查询定义和编码本，并在社区与参与者数据不能共享时写出诚实的数据可用性声明。即使无法重跑实验，读者也应能看清从数据到结论的路径。"
 examples_zh:
   - "我的 CSCW 访谈数据不能公开，数据分析的可审计性该怎么写进论文？"
   - "帮我补全 CSCW 日志分析研究的流水线文档和数据可用性声明"
-examples_ar:
-  - "استخدم قابلية تكرار CSCW لهذه المهمة"
-  - "ساعدني في تطبيق قابلية تكرار CSCW على مشروعي الحالي"
 ---
 
 # CSCW Reproducibility and Transparency

@@ -1,6 +1,5 @@
 ---
 name: atlassian-templates
-name_ar: "قوالب Atlassian"
 description: >-
   Use when creating or changing Jira or Confluence templates, blueprints or page
   layouts for reuse across the org. Scaffolds them with template_scaffolder.py.
@@ -10,7 +9,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - atlassian
   - templates
@@ -18,15 +16,11 @@ examples:
   - Use atlassian templates for this task
   - Help me apply atlassian templates to my current project
 name_zh: "Atlassian 模板管理"
-description_ar: "يُستخدم عند إنشاء أو تغيير قوالب Jira أو Confluence أو مخططات أو تخطيطات صفحات لإعادة الاستخدام عبر المؤسسة. يهيكلها بـ template_scaffolder.py."
 description_zh: >-
   为 Jira 和 Confluence 创建、修改可复用的模板、蓝图与页面布局，包含宏与占位符设计，帮助团队统一内容结构。
 examples_zh:
   - "帮我做一个 Confluence 会议纪要模板，带参会人和行动项表格"
   - "给 Jira 建一个缺陷单模板，预置复现步骤和严重级别字段"
-examples_ar:
-  - "استخدم قوالب Atlassian لهذه المهمة"
-  - "ساعدني في تطبيق قوالب Atlassian على مشروعي الحالي"
 ---
 
 # Atlassian Template & Files Creator Expert

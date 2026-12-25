@@ -1,6 +1,5 @@
 ---
 name: "isr-review-process"
-name_ar: "عملية مراجعة ISR"
 description: >-
   Use to understand how Information Systems Research (ISR) handles a submission — the EIC fit gate, the Senior-Editor-led process with an Associate Editor and reviewers, double-anonymized review, and how to read an ISR decision letter. Sets expectations and interprets letters; it does not draft the response (isr-rebuttal).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - isr
   - review
@@ -18,14 +16,10 @@ examples:
   - Use isr review process for this task
   - Help me apply isr review process to my current project
 name_zh: "《Information Systems Research》审稿流程"
-description_ar: "يُستخدم لفهم كيفية تعامل Information Systems Research (ISR) مع التقديمات — بوابة الملاءمة لدى المحرر العام، والعملية بقيادة المحرر الأول مع محرر مشارك ومراجعين، والمراجعة مزدوجة التعمية، وكيفية قراءة خطاب قرار ISR. يضبط التوقعات ويفسّر الخطابات؛ ولا يصوغ الردّ (isr-rebuttal)."
 description_zh: "说明 ISR 如何处理投稿：主编先做适配筛选，再由领域编辑主导、副编辑和审稿人参与的双匿名评审流程，帮助作者看懂决定信中的等级与修改方向，建立合理的轮次与时间预期；不负责起草回复。"
 examples_zh:
   - "ISR 的决定信里写的是大修还是小修？帮我解读一下主编和领域编辑的意思"
   - "投 ISR 之后大概会经过哪些环节、几轮审稿、要等多久？"
-examples_ar:
-  - "استخدم عملية مراجعة ISR لهذه المهمة"
-  - "ساعدني في تطبيق عملية مراجعة ISR على مشروعي الحالي"
 ---
 
 # Review Process (isr-review-process)

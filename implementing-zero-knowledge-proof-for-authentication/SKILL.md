@@ -1,6 +1,5 @@
 ---
 name: "implementing-zero-knowledge-proof-for-authentication"
-name_ar: "إثبات المعرفة الصفرية للمصادقة"
 description: >-
   Implements the Schnorr identification protocol and a simplified Zero-Knowledge Password Proof (ZKPP) over the discrete logarithm problem, letting a prover authenticate by demonstrating knowledge of a secret without ever revealing it to the server. Use when designing or building password-less or password-secret-free authentication, or when a server must verify a user's credential without learning or storing the underlying secret.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - zero
   - knowledge
@@ -19,14 +17,10 @@ examples:
   - Use implementing zero knowledge proof for authentication for this task
   - Help me apply implementing zero knowledge proof for authentication to my current project
 name_zh: "零知识证明身份认证"
-description_ar: "ينفّذ بروتوكول تعريف Schnorr وإثبات كلمة المرور بمعرفة صفرية مبسطًا (ZKPP) على مسألة اللوغاريتم المتقطع، ما يسمح للمُثبِت بالمصادقة عبر إثبات معرفته بسر دون كشفه للخادم أبدًا. يُستخدم عند تصميم أو بناء مصادقة بلا كلمة مرور أو دون كشف السر، أو عندما يحتاج الخادم إلى التحقق من بيانات اعتماد مستخدم دون تعلم السر المخفي أو تخزينه."
 description_zh: "基于离散对数问题实现 Schnorr 识别协议和简化版零知识密码证明（ZKPP），让客户端在不向服务端暴露密码的情况下完成认证，包含 Fiat-Shamir 非交互化以及完备性、可靠性和零知识性质的验证。"
 examples_zh:
   - "用 Python 实现一个 Schnorr 零知识身份认证的服务端和客户端示例"
   - "设计一个服务端从不保存明文密码的零知识密码登录协议"
-examples_ar:
-  - "استخدم إثبات المعرفة الصفرية للمصادقة لهذه المهمة"
-  - "ساعدني في تطبيق إثبات المعرفة الصفرية للمصادقة على مشروعي الحالي"
 ---
 # Implementing Zero-Knowledge Proof for Authentication
 

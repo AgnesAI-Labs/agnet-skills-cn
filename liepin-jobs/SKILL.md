@@ -1,6 +1,5 @@
 ---
 name: liepin-jobs
-name_ar: "وظائف Liepin"
 description: >-
   Connects an AI coding agent to Liepin's (猎聘) official MCP server so it can
   search jobs, read and edit the user's resume, and submit applications after
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - liepin
   - jobs
@@ -25,15 +23,11 @@ examples:
   - Use liepin jobs for this task
   - Help me apply liepin jobs to my current project
 name_zh: "猎聘求职 MCP"
-description_ar: "يربط وكيل البرمجة بالذكاء الاصطناعي بخادم MCP الرسمي لـ Liepin (猎聘) ليتمكن من البحث عن الوظائف وقراءة سيرة المستخدم وتحريرها وتقديم الطلبات بعد موافقة صريحة. يغطي إضافة الخادم إلى Claude Code وCodex وGemini CLI وCursor مع إبقاء الرموز في متغيرات البيئة. استخدمه عندما يقول المستخدم «find jobs on Liepin» أو «搜职位» أو «猎聘» أو «改简历» أو «投简历» أو «求职»، أو يريد مراجعة سيرة ذاتية مقابل إعلانات وظائف صينية حية."
 description_zh: >-
   将 AI 编码助手连接到猎聘官方 MCP 服务器，用于搜索职位、查看和修改简历，并在用户明确同意后投递岗位；涵盖在 Claude Code、Codex、Gemini CLI 和 Cursor 中添加服务器及令牌的环境变量配置。
 examples_zh:
   - "在 Claude Code 里配置猎聘 MCP，然后帮我搜一下上海的中高级后端岗位"
   - "根据这份前端 JD 检查我的猎聘简历还有哪些地方可以改，先别投递"
-examples_ar:
-  - "استخدم وظائف Liepin لهذه المهمة"
-  - "ساعدني في تطبيق وظائف Liepin على مشروعي الحالي"
 ---
 
 # Liepin Jobs (猎聘求职): search, resume and applications through the official MCP server

@@ -1,6 +1,5 @@
 ---
 name: "popl-artifact-evaluation"
-name_ar: "تقييم أدلة POPL"
 description: >-
   Use when packaging a POPL artifact — above all a mechanized proof development in Rocq/Coq, Lean, Agda, or Isabelle — for the post-conditional-acceptance evaluation, satisfying the no-admit/no-sorry completeness rule, mapping paper theorems to proof files, pinning toolchains, and earning the Functional, Reusable, and Available badges.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - popl
   - artifact
@@ -18,14 +16,10 @@ examples:
   - Use popl artifact evaluation for this task
   - Help me apply popl artifact evaluation to my current project
 name_zh: "POPL 产物评估"
-description_ar: "استخدمها عند تجهيز دليل POPL — قبل كل شيء تطوير برهان مُحَوْسَب في Rocq/Coq أو Lean أو Agda أو Isabelle — لتقييم ما بعد القبول المشروط، مع تلبية قاعدة الاكتمال بلا admit/بلا sorry، وربط مبرهنات الورقة بملفات البرهان، وتثبيت سلاسل الأدوات، ونيل شارات Functional وReusable وAvailable."
 description_zh: "为有条件录用的 POPL 论文打包产物评估材料，尤其是 Coq、Lean、Agda 或 Isabelle 的机械化证明：满足无 admit 无 sorry 的完整性要求、建立定理到证明的映射、固定工具链版本，争取 Functional、Reusable、Available 徽章。"
 examples_zh:
   - "帮我把 Lean 形式化证明打包成 POPL 产物评估材料，确保没有 sorry"
   - "POPL AE 要求论文定理对应到证明文件，帮我做一份映射表并锁定工具链"
-examples_ar:
-  - "استخدم تقييم أدلة POPL لهذه المهمة"
-  - "ساعدني في تطبيق تقييم أدلة POPL على مشروعي الحالي"
 ---
 
 # POPL Artifact Evaluation

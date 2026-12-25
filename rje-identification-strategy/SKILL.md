@@ -1,6 +1,5 @@
 ---
 name: "rje-identification-strategy"
-name_ar: "استراتيجية التحديد لـ RJE"
 description: >-
   Use when the identification or estimation strategy is the bottleneck for a RAND Journal of Economics (RJE) industrial-organization manuscript — structural demand/supply, entry and dynamic games, auctions, or reduced-form designs off mergers and regulation. Stress-tests the design to the IO-flagship bar before tables are drafted.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - rje
   - identification
@@ -18,14 +16,10 @@ examples:
   - Use rje identification strategy for this task
   - Help me apply rje identification strategy to my current project
 name_zh: "《The RAND Journal of Economics》识别策略"
-description_ar: "استخدمه عندما تكون استراتيجية التحديد أو التقدير عنق الزجاجة في مخطوطة تنظيم صناعي لمجلة RAND Journal of Economics (RJE) — الطلب/العرض الهيكلي، أو الدخول والألعاب الديناميكية، أو المزادات، أو التصاميم المختزلة انطلاقًا من الاندماجات والتنظيم. يختبر التصميم بمستوى مجلة IO الرائدة قبل إعداد الجداول."
 description_zh: "在画表前按产业组织旗舰标准压力测试《The RAND Journal of Economics》（RJE）稿件的识别或估计策略，覆盖结构需求与供给、进入与动态博弈、拍卖及并购监管评估的简化式设计。"
 examples_zh:
   - "我的 RJE 稿件结构模型识别没讲清工具变量和矩条件，帮我补论证"
   - "这篇并购监管评估用的交错 DID，能不能达到 RJE 的识别标准？"
-examples_ar:
-  - "استخدم استراتيجية التحديد لـ RJE لهذه المهمة"
-  - "ساعدني في تطبيق استراتيجية التحديد لـ RJE على مشروعي الحالي"
 ---
 
 # Identification Strategy (rje-identification-strategy)

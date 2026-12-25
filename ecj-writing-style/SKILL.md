@@ -1,6 +1,5 @@
 ---
 name: "ecj-writing-style"
-name_ar: "أسلوب كتابة EJ"
 description: >-
   Use when polishing the prose of a The Economic Journal (EJ) manuscript into its clear, generalist-legible, economics-first register. Tightens voice, structure, and citation/format house style; it does not fix the economic argument itself (see ecj-theory-model / ecj-identification).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ecj
   - style
@@ -17,14 +15,10 @@ examples:
   - Use ecj writing style for this task
   - Help me apply ecj writing style to my current project
 name_zh: "《The Economic Journal》写作风格"
-description_ar: "استخدمها عند صقل نثر مخطوطة The Economic Journal (EJ) إلى سجلها الواضح، المقروء للعامة، والاقتصادي أولًا. تشدّد الصوت والبنية وأسلوب الاستشهاد/التنسيق الداخلي؛ ولا تصلح الحجة الاقتصادية نفسها (انظر ecj-theory-model / ecj-identification)."
 description_zh: "把 The Economic Journal 稿件润色成清晰、通识可读、经济学优先的行文：收紧语气与结构、统一引用与格式惯例，让非本领域的读者也能迅速抓住论证。"
 examples_zh:
   - "帮我把这篇 EJ 稿件的引言改得更简洁直接，先讲清经济学问题再说方法"
   - "我的 The Economic Journal 草稿太啰嗦、限定词太多，帮我按期刊风格做一轮行文润色"
-examples_ar:
-  - "استخدم أسلوب كتابة EJ لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب كتابة EJ على مشروعي الحالي"
 ---
 
 # Writing Style & House Conventions (ecj-writing-style)

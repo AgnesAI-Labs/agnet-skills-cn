@@ -1,6 +1,5 @@
 ---
 name: spline
-name_ar: "Spline"
 description: >-
   Spline is a browser-based 3D design tool for building interactive scenes and
   publishing them to the web as an embed, a web component, or React, Next.js and
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - 3d
   - design-tool
@@ -25,15 +23,11 @@ examples:
   - Use spline for this task
   - Help me apply spline to my current project
 name_zh: "Spline 3D 交互设计"
-description_ar: "Spline أداة تصميم ثلاثي الأبعاد تعمل في المتصفح لبناء مشاهد تفاعلية ونشرها على الويب كمكوّن مضمّن أو عنصر ويب أو شيفرة React أو Next.js أو JavaScript خالصة. استخدمه عندما يطلب المستخدم إضافة مشهد Spline إلى موقع، أو تضمين بطل 3D أو عرض منتج، أو التحكم في مشهد Spline من الشيفرة عبر @splinetool/react-spline أو @splinetool/runtime، أو استخدام مكوّن spline-viewer، أو التفاعل مع النقر على الأجسام 3D، أو تسريع تحميل تضمين Spline."
 description_zh: >-
   Spline 是基于浏览器的 3D 设计工具，可将交互式 3D 场景导出为网页嵌入、Web Component 或 React、Next.js 和原生 JavaScript 代码，并通过运行时 API 控制场景。
 examples_zh:
   - "把导出的 Spline 场景以懒加载方式嵌进 React 页面并支持点击交互"
   - "在静态网页里嵌入 spline-viewer，加载完成后隐藏骨架屏"
-examples_ar:
-  - "استخدم Spline لهذه المهمة"
-  - "ساعدني في تطبيق Spline على مشروعي الحالي"
 ---
 
 # Spline — 3D Design Tool for the Web

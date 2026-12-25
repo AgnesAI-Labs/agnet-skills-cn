@@ -1,6 +1,5 @@
 ---
 name: "telnyx-account-management-curl"
-name_ar: "إدارة الحسابات — REST API (curl)"
 description: >-
   Manage sub-accounts for reseller and enterprise scenarios. This skill provides REST API (curl) examples.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - account
@@ -19,14 +17,10 @@ examples:
   - Use telnyx account management curl for this task
   - Help me apply telnyx account management curl to my current project
 name_zh: "Telnyx 子账户管理（cURL）"
-description_ar: "أدِر الحسابات الفرعية لسيناريوهات إعادة البيع والمؤسسات. توفّر هذه المهارة أمثلة REST API (curl)."
 description_zh: "用 curl 调用 Telnyx REST API 管理经销商和企业场景下的子账户：创建、查询、更新和停用子账户，并分配号码或资源。"
 examples_zh:
   - "用 curl 给一个企业客户创建 Telnyx 子账户"
   - "用 curl 列出我名下所有经销商子账户"
-examples_ar:
-  - "استخدم إدارة الحسابات — REST API (curl) لهذه المهمة"
-  - "ساعدني في تطبيق إدارة الحسابات — REST API (curl) على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

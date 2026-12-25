@@ -1,6 +1,5 @@
 ---
 name: zoho
-name_ar: "تكامل منتجات Zoho"
 description: >-
   Integrate and automate Zoho products. Use when a user asks to work with Zoho
   CRM, Zoho Books, Zoho Desk, Zoho Projects, Zoho Mail, or Zoho Creator, build
@@ -15,7 +14,6 @@ license: Apache-2.0
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - zoho
   - crm
@@ -26,15 +24,11 @@ examples:
   - Use zoho for this task
   - Help me apply zoho to my current project
 name_zh: "Zoho 生态集成"
-description_ar: "تكامل منتجات Zoho وأتمتتها. يُستخدم عندما يطلب المستخدم العمل مع Zoho CRM أو Zoho Books أو Zoho Desk أو Zoho Projects أو Zoho Mail أو Zoho Creator، أو بناء تكاملات مخصصة عبر Zoho APIs، أو أتمتة سير العمل عبر البرمجة بلغة Deluge، أو مزامنة البيانات بين تطبيقات Zoho والأنظمة الخارجية، أو إدارة العملاء المحتملين والصفقات، أو أتمتة الفوترة، أو بناء تطبيقات Zoho Creator مخصصة، أو إعداد webhooks، أو إدارة إعدادات مؤسسة Zoho. يغطي Zoho CRM وBooks وDesk وProjects وCreator والتكاملات العابرة للمنتجات."
 description_zh: >-
   集成并自动化 Zoho CRM、Books、Desk、Projects、Creator 等产品，涵盖 OAuth2 认证、CRM 线索与商机管理、Books 发票记账、Desk 工单、Deluge 脚本、Webhook 及跨产品数据同步。
 examples_zh:
   - "帮我把 Zoho CRM 里的成交线索自动同步到 Zoho Books 生成发票"
   - "用 Zoho Desk 的 API 统计各渠道工单数量，并给超时工单自动升级"
-examples_ar:
-  - "استخدم تكامل منتجات Zoho لهذه المهمة"
-  - "ساعدني في تطبيق تكامل منتجات Zoho على مشروعي الحالي"
 ---
 
 # Zoho

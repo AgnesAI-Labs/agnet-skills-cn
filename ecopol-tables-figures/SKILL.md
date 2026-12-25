@@ -1,6 +1,5 @@
 ---
 name: "ecopol-tables-figures"
-name_ar: "جداول ورسوم Economic Policy"
 description: >-
   Use when an Economic Policy (EP) manuscript's exhibits are too technical for a policy reader or do not carry the policy message. Redesigns tables and figures for the EP dual audience; it does not invent evidence or citations.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ecopol
   - tables
@@ -18,14 +16,10 @@ examples:
   - Use ecopol tables figures for this task
   - Help me apply ecopol tables figures to my current project
 name_zh: "《Economic Policy》图表规范"
-description_ar: "استخدمها عندما تكون معروضات مخطوطة Economic Policy (EP) تقنية جدًا للقارئ السياسي أو لا تحمل الرسالة السياسية. تعيد تصميم الجداول والرسوم للجمهور المزدوج في EP؛ ولا تختلق أدلة أو استشهادات."
 description_zh: "为 Economic Policy 的双重读者重设计表格和图：让非经济学背景的政策制定者也能一眼读出政策信息，把回归系数堆砌改成醒目的效应量，补足单位、基准和政策阈值，并区分正文与附录的图表。"
 examples_zh:
   - "我的 EP 主表全是回归系数和星号，部长读者根本看不懂，帮我改成突出政策效应的呈现"
   - "按 Economic Policy 的要求给图补上单位、基线和政策阈值，并判断哪些该移到技术附录"
-examples_ar:
-  - "استخدم جداول ورسوم Economic Policy لهذه المهمة"
-  - "ساعدني في تطبيق جداول ورسوم Economic Policy على مشروعي الحالي"
 ---
 
 # Tables and Figures (ecopol-tables-figures)

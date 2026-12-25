@@ -1,6 +1,5 @@
 ---
 name: api-design-reviewer
-name_ar: "مراجع تصميم API"
 description: >-
   Use for any PR or spec that adds or changes REST endpoints, before approving
   it. Lints conventions with api_linter.py, detects breaking changes with
@@ -11,7 +10,6 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - api
   - design
@@ -20,15 +18,11 @@ examples:
   - Use api design reviewer for this task
   - Help me apply api design reviewer to my current project
 name_zh: "API 设计评审"
-description_ar: "يُستخدم لأي PR أو مواصفة تضيف أو تغيّر نقاط نهاية REST، قبل الموافقة عليها. يفحص الاصطلاحات بـ api_linter.py، ويكتشف التغييرات غير المتوافقة بـ breaking_change_detector.py، ويقيّم التصميم بـ api_scorecard.py."
 description_zh: >-
   审查新增或修改 REST 接口的 PR 与规范，通过 api_linter.py、breaking_change_detector.py 和 api_scorecard.py 检查约定、识别破坏性变更并给出设计评分。
 examples_zh:
   - "这个 PR 新增了三个 REST 接口，帮我做一下 API 设计评审，重点看有没有破坏性变更"
   - "帮我用 api_scorecard.py 给这份接口规范打分，并列出需要修改的 lint 问题"
-examples_ar:
-  - "استخدم مراجع تصميم API لهذه المهمة"
-  - "ساعدني في تطبيق مراجع تصميم API على مشروعي الحالي"
 ---
 
 # API Design Reviewer

@@ -1,6 +1,5 @@
 ---
 name: "asq-writing-style"
-name_ar: "أسلوب كتابة ASQ"
 description: >-
   Use for full-manuscript prose and narrative craft on an Administrative Science Quarterly (ASQ) manuscript — voice, structure, and the storytelling ASQ is known for. Polishes the writing; it does not change the theory or analysis.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - asq
   - style
@@ -17,14 +15,10 @@ examples:
   - Use asq writing style for this task
   - Help me apply asq writing style to my current project
 name_zh: "《Administrative Science Quarterly》写作规范"
-description_ar: "يُستخدم لنثر المخطوطة الكامل وصناعة السرد في مخطوطة Administrative Science Quarterly (ASQ) — الصوت والبنية والسرد الذي تشتهر به ASQ. يصقل الكتابة؛ ولا يغيّر النظرية أو التحليل."
 description_zh: "打磨 Administrative Science Quarterly 全文行文与叙事风格，塑造声音、结构和 ASQ 著称的故事性，让过程研究摆脱呆板方差语言，同时不改动理论与分析。"
 examples_zh:
   - "我的 ASQ 论文写得像实验报告，帮我改出叙事张力"
   - "审稿人说 ASQ 稿子写得太密太术语，帮我润色全文表达"
-examples_ar:
-  - "استخدم أسلوب كتابة ASQ لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب كتابة ASQ على مشروعي الحالي"
 ---
 
 # Writing Style & Craft (asq-writing-style)

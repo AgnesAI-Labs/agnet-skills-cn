@@ -1,6 +1,5 @@
 ---
 name: algo-trading
-name_ar: "التداول الخوارزمي"
 description: >-
   Build algorithmic trading systems — backtesting, strategy development, live
   execution, and risk management. Use when tasks involve backtesting trading
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - trading
   - algorithmic
@@ -25,15 +23,11 @@ examples:
   - Use algo trading for this task
   - Help me apply algo trading to my current project
 name_zh: "算法交易系统开发"
-description_ar: "يبني أنظمة تداول خوارزمية — اختبار رجعي، وتطوير استراتيجية، وتنفيذ مباشر، وإدارة مخاطر. يُستخدم في المهام التي تتضمن اختبار استراتيجيات التداول رجعيًا، أو الاتصال بـ APIs المنصات (Binance، Alpaca، Interactive Brokers)، أو تنفيذ المؤشرات الفنية، أو تحسين المحفظة، أو تنفيذ الأوامر، أو قواعد إدارة المخاطر، أو معالجة بيانات السوق، أو بناء روبوتات تداول. يغطي الأسواق المشفّرة والتقليدية."
 description_zh: >-
   构建算法交易系统，覆盖行情数据接入、策略开发、含手续费与滑点的回测、仓位与风控规则以及通过交易所 API 实盘执行，支持加密货币和传统市场。
 examples_zh:
   - "帮我用 CCXT 写一个加密货币动量策略，并完成包含手续费和滑点的回测"
   - "搭一个带止损和仓位限制的实盘交易机器人，先跑模拟盘验证"
-examples_ar:
-  - "استخدم التداول الخوارزمي لهذه المهمة"
-  - "ساعدني في تطبيق التداول الخوارزمي على مشروعي الحالي"
 ---
 
 # Algorithmic Trading

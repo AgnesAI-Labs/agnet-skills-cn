@@ -1,6 +1,5 @@
 ---
 name: "icsme-submission"
-name_ar: "تقديم ICSME"
 description: >-
   Use when auditing an IEEE ICSME research-track submission for EasyChair readiness, covering the abstract-then-paper two-step deadline, the IEEEtran two-column 10+2 page budget, double-anonymous review, the open-science data-availability expectation, and desk-reject triage before the AoE cutoff.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - icsme
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use icsme submission for this task
   - Help me apply icsme submission to my current project
 name_zh: "ICSME 投稿检查"
-description_ar: "استخدمه عند تدقيق تقديم مسار أبحاث IEEE ICSME لجاهزية EasyChair، ويغطي موعد الملخص ثم الورقة ذا الخطوتين، وميزانية IEEEtran ذات العمودين 10+2 صفحة، والمراجعة المزدوجة المجهولة، وتوقع توفر البيانات للعلوم المفتوحة، وفرز الرفض المكتبي قبل موعد AoE."
 description_zh: "上传 ICSME EasyChair 之前做投稿预检：摘要与全文两步截止时间、IEEEtran 双栏 10+2 页预算、双匿名要求、开放科学数据可用性预期，以及在 AoE 截止前筛查可能触发直接拒稿的问题。"
 examples_zh:
   - "明天要交 ICSME 了，帮我按 EasyChair 要求过一遍投稿检查清单"
   - "核对我的 ICSME 论文有没有超过 10+2 页并检查匿名信息"
-examples_ar:
-  - "استخدم تقديم ICSME لهذه المهمة"
-  - "ساعدني في تطبيق تقديم ICSME على مشروعي الحالي"
 ---
 
 # ICSME Submission

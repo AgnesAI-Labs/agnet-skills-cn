@@ -1,6 +1,5 @@
 ---
 name: "chi-reproducibility"
-name_ar: "قابلية إعادة الإنتاج في CHI"
 description: >-
   Use when strengthening research transparency for an ACM CHI paper — protocols, instruments, codebooks, analysis scripts, preregistration, and data availability under human-subjects constraints — so methods survive the ADR-Method screening and others can actually build on the work.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - chi
   - reproducibility
@@ -17,14 +15,10 @@ examples:
   - Use chi reproducibility for this task
   - Help me apply chi reproducibility to my current project
 name_zh: "ACM CHI 可复现性"
-description_ar: "تُستخدم عند تقوية شفافية البحث لورقة ACM CHI — البروتوكولات والأدوات وكتب الأكواد وسكربتات التحليل والتسجيل المسبق وتوافر البيانات ضمن قيود subjects البشرية — بحيث تصمد المناهج في فحص ADR-Method ويستطيع الآخرون البناء فعلًا على العمل."
 description_zh: "提升 ACM CHI 论文的研究透明度：整理实验协议、研究工具、编码手册、分析脚本、预注册和受人类被试隐私限制的数据可用性，让方法经得起 ADR-Method 筛选并便于他人复用。"
 examples_zh:
   - "CHI 论文的定性编码没有存档，怎么整理编码手册和分析脚本提高透明度？"
   - "受人类被试隐私限制，CHI 的数据可用性该怎么写？"
-examples_ar:
-  - "استخدم قابلية إعادة الإنتاج في CHI لهذه المهمة"
-  - "ساعدني في تطبيق قابلية إعادة الإنتاج في CHI على مشروعي الحالي"
 ---
 
 # CHI Reproducibility

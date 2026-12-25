@@ -1,6 +1,5 @@
 ---
 name: python-project-structure
-name_ar: "هيكل مشروع Python"
 description: >-
   Python project organization, module architecture, and public API design. Use
   when setting up new projects, organizing modules, defining public interfaces
@@ -11,7 +10,6 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - python
   - project
@@ -20,15 +18,11 @@ examples:
   - Use python project structure for this task
   - Help me apply python project structure to my current project
 name_zh: "Python 项目结构"
-description_ar: "تنظيم مشروع Python وهيكل الوحدات وتصميم واجهة API العامة. استخدمها عند إعداد مشاريع جديدة أو تنظيم الوحدات أو تعريف الواجهات العامة باستخدام __all__ أو تخطيط تخطيطات المجلدات."
 description_zh: >-
   规划 Python 项目组织方式、模块架构和公共 API 设计，涵盖模块内聚、__all__ 显式接口、扁平目录结构以及测试文件组织约定。
 examples_zh:
   - "帮我重新规划这个 Python 项目的目录结构，按功能拆分模块并定义 __all__"
   - "新项目刚开始，给我一个清晰的模块划分和测试目录组织方案"
-examples_ar:
-  - "استخدم هيكل مشروع Python لهذه المهمة"
-  - "ساعدني في تطبيق هيكل مشروع Python على مشروعي الحالي"
 ---
 
 # Python Project Structure & Module Architecture

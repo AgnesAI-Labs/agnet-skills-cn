@@ -1,6 +1,5 @@
 ---
 name: "percom-experiments"
-name_ar: "تجارب PerCom"
 description: >-
   Use when designing or auditing IEEE PerCom empirical evaluations, covering real human subjects, leave-one-subject-out / cross-subject evaluation, F1 and event-level metrics on imbalanced activity classes, deployment realism (free-living vs. lab), fair baselines, contamination-aware model ablations, and matching evidence to the shape of each pervasive-computing claim.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - percom
   - experiments
@@ -17,14 +15,10 @@ examples:
   - Use percom experiments for this task
   - Help me apply percom experiments to my current project
 name_zh: "IEEE PerCom 实验设计"
-description_ar: "استخدمه عند تصميم أو تدقيق التقييمات التجريبية لـ IEEE PerCom، مع تغطية البشر الحقيقيين، وتقييم leave-one-subject-out / cross-subject، ومقاييس F1 والأحداث على فئات نشاط غير متوازنة، وواقعية النشر (الحياة الحرة مقابل المختبر)، وخطوط أساس عادلة، واستئصال النماذج الواعي بالتلوث، ومواءمة الأدلة مع شكل كل مزاعم في الحوسبة الشاملة."
 description_zh: "设计或审查 IEEE PerCom 的实证评估：使用真实人类被试，采用留一被试/跨被试评估，在不平衡活动类别上报告 F1 和事件级指标，兼顾自由生活与实验室部署的真实性、公平基线以及受污染感知的消融实验。"
 examples_zh:
   - "帮我审查 PerCom 实验的跨被试评估和活动识别指标是否够严格"
   - "审稿人质疑我的基线不公平，帮我重新设计 PerCom 论文的实验对照"
-examples_ar:
-  - "استخدم تجارب PerCom لهذه المهمة"
-  - "ساعدني في تطبيق تجارب PerCom على مشروعي الحالي"
 ---
 
 # PerCom Experiments

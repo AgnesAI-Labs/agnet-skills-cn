@@ -1,6 +1,5 @@
 ---
 name: "hrm-topic-selection"
-name_ar: "اختيار موضوع HRM"
 description: >-
   Use when scoping or stress-testing the research question for a Human Resource Management (Wiley "HRM") manuscript — confirming an HR-system/practice phenomenon with both a scholarly advance and a workforce-policy or HRM-practice payoff. Locks the question; it does not build the theory (hrm-theory-development).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - hrm
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use hrm topic selection for this task
   - Help me apply hrm topic selection to my current project
 name_zh: "《Human Resource Management》选题定位"
-description_ar: "استخدمه عند تحديد نطاق سؤال البحث لمخطوطة في Human Resource Management (Wiley «HRM») أو اختباره بصرامة — تأكيد ظاهرة نظام/ممارسة HR مع تقدم علمي وتبعة لسياسة القوى العاملة أو ممارسة HRM. يقفل السؤال؛ ولا يبني النظرية (hrm-theory-development)."
 description_zh: "判断研究问题是否适合 Wiley 期刊 Human Resource Management，确认是否围绕 HR 系统或实践现象展开，并同时具备学术推进与劳动力政策或 HRM 实践价值；锁定问题，不负责理论构建。"
 examples_zh:
   - "我这个员工幸福感选题投 Human Resource Management 合适，还是更适合 JAP？"
   - "帮我检验这篇 HRM 选题有没有同时满足学术贡献和 HR 实践价值"
-examples_ar:
-  - "استخدم اختيار موضوع HRM لهذه المهمة"
-  - "ساعدني في تطبيق اختيار موضوع HRM على مشروعي الحالي"
 ---
 
 # Topic Selection (hrm-topic-selection)

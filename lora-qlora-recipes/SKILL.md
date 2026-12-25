@@ -1,6 +1,5 @@
 ---
 name: lora-qlora-recipes
-name_ar: "وصفات LoRA وQLoRA"
 description: >-
   Configure LoRA and QLoRA supervised fine-tuning with current best-practice
   hyperparameters. Use when writing or reviewing a LoRA/QLoRA training
@@ -12,7 +11,6 @@ license: MIT
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 tags:
   - lora
   - qlora
@@ -21,15 +19,11 @@ examples:
   - Use lora qlora recipes for this task
   - Help me apply lora qlora recipes to my current project
 name_zh: "LoRA 与 QLoRA 微调配置"
-description_ar: "اضبط الضبط الدقيق الخاضع للإشراف لـ LoRA وQLoRA بمعاملات فائقة وفق أفضل الممارسات الحالية. استخدمه عند كتابة أو مراجعة إعداد تدريب LoRA/QLoRA، أو اختيار الوحدات المستهدفة rank/alpha، أو المفاضلة بين LoRA وQLoRA والضبط الدقيق الكامل."
 description_zh: >-
   为 LoRA 和 QLoRA 监督微调配置当前最佳实践超参数，包括目标模块、rank 与 alpha、学习率选择，以及 LoRA、QLoRA 与全量微调的取舍。
 examples_zh:
   - "帮我审一下这份 LoRA 训练配置，rank 和 alpha 设得合不合理"
   - "7B 模型做 SFT，该选 LoRA 还是 QLoRA"
-examples_ar:
-  - "استخدم وصفات LoRA وQLoRA لهذه المهمة"
-  - "ساعدني في تطبيق وصفات LoRA وQLoRA على مشروعي الحالي"
 ---
 
 # LoRA & QLoRA Recipes

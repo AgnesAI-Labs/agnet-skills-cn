@@ -1,6 +1,5 @@
 ---
 name: ai-guardrails
-name_ar: "حواجز أمان الذكاء الاصطناعي"
 description: >-
   Adds safety guardrails to LLM applications in Python: prompt injection checks,
   a canary token for system-prompt leaks, OpenAI moderation, PII redaction,
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 tags:
   - ai-safety
   - guardrails
@@ -25,15 +23,11 @@ examples:
   - Use ai guardrails for this task
   - Help me apply ai guardrails to my current project
 name_zh: "LLM 应用安全护栏"
-description_ar: "يضيف حواجز أمان إلى تطبيقات LLM في Python: فحوص حقن المطالبات، ورمز كناري لتسريب مطالبة النظام، ومراقبة OpenAI، وتنقيح PII، والتحقق من المخرجات بـ Pydantic، وحدود المعدل والرموز، وفحوص التأسيس لإجابات RAG. يُستخدم عند إضافة طبقات أمان لروبوت دردشة، أو كشف حقن المطالبات، أو ترشيح المحتوى الضار، أو التحقق من مخرجات LLM مقابل مخطط، أو بناء خط أنابيب مراقبة."
 description_zh: >-
   为 Python 大语言模型应用添加安全层，包括提示注入检测、系统提示泄露金丝雀令牌、OpenAI 内容审核、PII 脱敏、Pydantic 输出校验、速率与 token 限制以及 RAG 回答的依据核验。
 examples_zh:
   - "给这个客服聊天机器人加上提示注入检测、敏感信息脱敏和输出 Schema 校验"
   - "检查我们的 RAG 回答有没有脱离检索资料胡编，并配一个金丝雀令牌防系统提示泄露"
-examples_ar:
-  - "استخدم حواجز أمان الذكاء الاصطناعي لهذه المهمة"
-  - "ساعدني في تطبيق حواجز أمان الذكاء الاصطناعي على مشروعي الحالي"
 ---
 
 # AI Guardrails

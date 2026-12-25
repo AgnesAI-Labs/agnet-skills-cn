@@ -1,23 +1,17 @@
 ---
 name: nextjs-turbopack
-name_ar: "Next.js Turbopack"
 name_zh: "Next.js Turbopack"
-description_ar: "Next.js 16+ وTurbopack — التجميع التزايدي، وتخزين FS المؤقت، وسرعة التطوير، ومتى تستخدم Turbopack مقابل webpack."
 description: Next.js 16+ and Turbopack — incremental bundling, FS caching, dev speed, and when to use Turbopack vs webpack.
 description_zh: "Next.js 16+ 与 Turbopack：Rust 编写的增量打包器，默认用于本地开发，显著加快启动与热更新；了解何时用 Turbopack 何时用 webpack。做 Next.js 开发配置时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Should we enable Turbopack for production?"
   - "Why is dev startup faster with Turbopack?"
 examples_zh:
   - "生产构建该不该上 Turbopack？"
   - "为什么 Turbopack 让开发启动变快了？"
-examples_ar:
-  - "هل نفعّل Turbopack للإنتاج؟"
-  - "لماذا بدء التطوير أسرع مع Turbopack؟"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

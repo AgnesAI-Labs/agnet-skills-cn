@@ -1,6 +1,5 @@
 ---
 name: "vis-artifact-evaluation"
-name_ar: "تقييم القطع الأثرية في IEEE VIS"
 description: >-
   Use when packaging an IEEE VIS artifact for the Graphics Replicability Stamp Initiative (GRSI) / TVCG Replicability Stamp and the IEEE VIS Open Practices program, covering what an independent GRSI volunteer reproduces first, DOI-issuing archives, evaluator-proof documentation for visualization code and data, and how VIS reproducibility differs from ACM-style artifact badges.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - vis
   - artifact
@@ -18,14 +16,10 @@ examples:
   - Use vis artifact evaluation for this task
   - Help me apply vis artifact evaluation to my current project
 name_zh: "IEEE VIS 产物评估"
-description_ar: "يُستخدم عند تجهيز قطعة أثرية لـ IEEE VIS من أجل مبادرة ختم قابلية تكرار الرسوميات (GRSI) / ختم قابلية التكرار في TVCG وبرنامج الممارسات المفتوحة في IEEE VIS، ويغطي ما يعيد متطوع GRSI مستقل إنتاجه أولًا، والأرشيفات المُصدِرة لـ DOI، وتوثيقًا مقاومًا للمقيّمين لكود التصور وبياناته، وكيف تختلف قابلية التكرار في VIS عن شارات القطع الأثرية بأسلوب ACM."
 description_zh: "为 IEEE VIS 论文打包可视化产物：TVCG 论文可申请图形可复现印章（GRSI/TVCG Replicability Stamp），并参与 IEEE VIS Open Practices 计划。技能覆盖独立志愿者首先复现什么、带 DOI 归档、让评估者能用的代码与数据文档，以及它与 ACM 式徽章的区别。"
 examples_zh:
   - "我想给 TVCG 论文申请 Graphics Replicability Stamp，产物包该怎么准备？"
   - "IEEE VIS 的 Open Practices 和 GRSI 复现印章有什么区别，各自要求什么？"
-examples_ar:
-  - "استخدم تقييم القطع الأثرية في IEEE VIS لهذه المهمة"
-  - "ساعدني في تطبيق تقييم القطع الأثرية في IEEE VIS على مشروعي الحالي"
 ---
 
 # VIS Artifact Evaluation

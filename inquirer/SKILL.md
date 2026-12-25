@@ -1,6 +1,5 @@
 ---
 name: inquirer
-name_ar: "Inquirer — مطالبات CLI تفاعلية"
 description: >-
   Build interactive CLI prompts with Inquirer.js. Use when creating interactive
   terminal UIs, multi-step wizards, form-like CLI inputs, or configuration
@@ -11,7 +10,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - inquirer
   - cli
@@ -22,15 +20,11 @@ examples:
   - Use inquirer for this task
   - Help me apply inquirer to my current project
 name_zh: "Inquirer.js 命令行交互"
-description_ar: "ابنِ مطالبات CLI تفاعلية باستخدام Inquirer.js. استخدمه عند إنشاء واجهات طرفية تفاعلية أو معالجات متعددة الخطوات أو مدخلات CLI شبيهة بالنماذج أو مولدات إعدادات تعتمد على إدخال المستخدم."
 description_zh: >-
   用 Inquirer.js 构建交互式命令行提示，支持文本输入、确认、列表、多选、密码和编辑器，适合多步骤向导、表单式终端输入和配置生成器，也可处理中断和超时。
 examples_zh:
   - "帮我用 Inquirer 写一个创建项目时的交互式向导，让用户选择框架和包管理器"
   - "这个 CLI 向导要在 CI 里也能跑，帮我处理 Ctrl+C 和非交互模式"
-examples_ar:
-  - "استخدم Inquirer — مطالبات CLI تفاعلية لهذه المهمة"
-  - "ساعدني في تطبيق Inquirer — مطالبات CLI تفاعلية على مشروعي الحالي"
 ---
 
 # Inquirer.js

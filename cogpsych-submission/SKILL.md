@@ -1,6 +1,5 @@
 ---
 name: "cogpsych-submission"
-name_ar: "التقديم النهائي"
 description: >-
   Use when running the final pre-submission preflight for Cognitive Psychology (Elsevier) via Editorial Manager — scope/length fit, abstract and keywords, APA-style reporting, model-comparison completeness, reproducible model/analysis code, and the Elsevier research-data and competing-interest declarations. Final checks; it does not draft content. Verify volatile specifics on the official guide for authors.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cogpsych
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use cogpsych submission for this task
   - Help me apply cogpsych submission to my current project
 name_zh: "《Cognitive Psychology》投稿检查"
-description_ar: "استخدمه عند تشغيل الفحص النهائي قبل التقديم لـ Cognitive Psychology (Elsevier) عبر Editorial Manager — ملاءمة النطاق والطول، والملخص والكلمات المفتاحية، والإبلاغ بأسلوب APA، واكتمال مقارنة النماذج، وكود النماذج والتحليل القابل للتكرار، وإقرارات بيانات البحث وتضارب المصالح الخاصة بـ Elsevier. فحوصات أخيرة؛ ولا يصوغ المحتوى. تحقق من التفاصيل المتغيرة في دليل المؤلفين الرسمي."
 description_zh: "Cognitive Psychology 投稿前最终检查：通过 Elsevier Editorial Manager 核对范围与篇幅、摘要和关键词、APA 报告、模型比较完整性、可复现的模型代码，以及研究数据和利益冲突声明。"
 examples_zh:
   - "明天就要投 Cognitive Psychology 了，帮我做提交前最后一遍检查"
   - "帮我确认稿件的模型比较、代码存留和 Elsevier 声明是否齐全"
-examples_ar:
-  - "استخدم التقديم النهائي لهذه المهمة"
-  - "ساعدني في تطبيق التقديم النهائي على مشروعي الحالي"
 ---
 
 # Submission Preflight (cogpsych-submission)

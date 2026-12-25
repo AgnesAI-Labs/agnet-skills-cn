@@ -1,6 +1,5 @@
 ---
 name: "jms-tables-figures"
-name_ar: "الجداول والأشكال — JMS"
 description: >-
   Use when exhibits are the bottleneck for a Journal of Management Studies (JMS) manuscript — regression/SEM tables and interaction plots for quantitative work, and data-structure, representative-quotes, and process-model figures for qualitative work. Builds and audits exhibits; it does not run the analysis (jms-data-analysis) or polish prose (jms-writing-style).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jms
   - tables
@@ -18,14 +16,10 @@ examples:
   - Use jms tables figures for this task
   - Help me apply jms tables figures to my current project
 name_zh: "《Journal of Management Studies》图表制作"
-description_ar: "استخدمها عندما تكون العروض هي العقبة لمخطوطة Journal of Management Studies (JMS) — جداول الانحدار/SEM ورسوم التفاعل للعمل الكمي، وأشكال بنية البيانات والاقتباسات التمثيلية ونماذج العمليات للعمل النوعي. تبني وتدقق العروض؛ ولا تجري التحليل (jms-data-analysis) ولا تصقل النص (jms-writing-style)."
 description_zh: "制作并审查《Journal of Management Studies》（JMS）稿件的图表：定量研究的回归/SEM 表与交互图，定性研究的数据结构图、代表性引语展示和过程模型图，并对照 10,000–13,000 词预算进行精简。"
 examples_zh:
   - "我的 JMS 定性论文引语很多但没有数据结构图，帮我设计一张把引语连到构念的图"
   - "这篇 JMS 稿件的回归表太占字数，帮我精简并突出核心效应"
-examples_ar:
-  - "استخدم الجداول والأشكال — JMS لهذه المهمة"
-  - "ساعدني في تطبيق الجداول والأشكال — JMS على مشروعي الحالي"
 ---
 
 # Tables and Figures (jms-tables-figures)

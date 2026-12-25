@@ -1,6 +1,5 @@
 ---
 name: "jfqa-workflow"
-name_ar: "سير العمل — JFQA"
 description: >-
   Use when routing a Journal of Financial and Quantitative Analysis (JFQA) manuscript — decides which jfqa-* skill to use next across topic selection, literature positioning, identification, data analysis, contribution framing, tables/figures, writing style, the code-sharing archive, review process, submission preflight, and R&R rebuttal. Start here when unsure what to do next.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jfqa
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use jfqa workflow for this task
   - Help me apply jfqa workflow to my current project
 name_zh: "《Journal of Financial and Quantitative Analysis》项目流程"
-description_ar: "استخدمها عند توجيه مخطوطة Journal of Financial and Quantitative Analysis (JFQA) — تقرر مهارة jfqa-* التي تستخدمها تاليًا عبر اختيار الموضوع، وتحديد الموقع في الأدبيات، والتحديد، وتحليل البيانات، وتأطير المساهمة، والجداول/الأشكال، وأسلوب الكتابة، وأرشيف مشاركة الكود، وعملية المراجعة، وفحص التقديم، والرد على المحكمين بعد R&R. ابدأ هنا عند عدم اليقين بما تفعل تاليًا."
 description_zh: "选择《Journal of Financial and Quantitative Analysis》（JFQA）稿件的下一步 jfqa-* 技能，覆盖选题、文献定位、识别、数据分析、贡献凝练、图表、写作、代码存档、审稿流程、投稿检查和审稿回复。"
 examples_zh:
   - "刚决定投 JFQA，不确定现在该做文献定位还是识别策略，帮我指个路"
   - "帮我把 JFQA 从选题到 R&R 的完整流程排出来"
-examples_ar:
-  - "استخدم سير العمل — JFQA لهذه المهمة"
-  - "ساعدني في تطبيق سير العمل — JFQA على مشروعي الحالي"
 ---
 
 # JFQA Workflow Router (jfqa-workflow)

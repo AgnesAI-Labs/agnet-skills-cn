@@ -1,6 +1,5 @@
 ---
 name: "deploying-osquery-for-endpoint-monitoring"
-name_ar: "osquery لمراقبة نقاط النهاية"
 description: >-
   'Deploys and configures osquery for real-time endpoint monitoring using SQL-based queries to inspect running processes, open ports, installed software, and system configuration. Use when building visibility into endpoint state, threat hunting across fleet, or implementing compliance monitoring. Activates for requests involving osquery deployment, endpoint visibility, fleet management, or SQL-based endpoint querying. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - osquery
   - endpoint
@@ -17,14 +15,10 @@ examples:
   - Use deploying osquery for endpoint monitoring for this task
   - Help me apply deploying osquery for endpoint monitoring to my current project
 name_zh: "osquery 终端监控部署"
-description_ar: "ينشر osquery ويُهيّئه لمراقبة نقاط النهاية في الوقت الفعلي باستخدام استعلامات SQL لفحص العمليات الجارية والمنافذ المفتوحة والبرامج المثبتة وتهيئة النظام. استخدمها عند بناء رؤية لحالة نقاط النهاية، أو البحث عن التهديدات عبر الأسطول، أو تنفيذ مراقبة الامتثال. يتفعّل للطلبات المتعلقة بنشر osquery، أو رؤية نقاط النهاية، أو إدارة الأسطول، أو استعلام نقاط النهاية بـ SQL."
 description_zh: "部署并配置 osquery 采集端，用 SQL 查询实时检查运行进程、监听端口、已装软件和系统配置，并通过 FleetDM 等实现终端可见性、跨端点威胁狩猎和合规监控。"
 examples_zh:
   - "帮我在 Linux、macOS 和 Windows 终端批量部署 osquery 并接入 FleetDM"
   - "写几条 osquery SQL 查询，排查全公司端口暴露情况和未授权软件"
-examples_ar:
-  - "استخدم osquery لمراقبة نقاط النهاية لهذه المهمة"
-  - "ساعدني في تطبيق osquery لمراقبة نقاط النهاية على مشروعي الحالي"
 ---
 # Deploying Osquery for Endpoint Monitoring
 

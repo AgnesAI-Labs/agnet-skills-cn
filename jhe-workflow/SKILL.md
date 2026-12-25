@@ -1,6 +1,5 @@
 ---
 name: "jhe-workflow"
-name_ar: "سير العمل — JHE"
 description: >-
   Use when deciding which jhe-* sub-skill to invoke next, or when sequencing manuscript work from topic through rebuttal for a Journal of Health Economics (JHE) submission. Routes — it does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jhe
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use jhe workflow for this task
   - Help me apply jhe workflow to my current project
 name_zh: "《Journal of Health Economics》项目流程"
-description_ar: "استخدمها عند تقرير مهارة jhe-* الفرعية التي تستدعيها تاليًا، أو عند ترتيب عمل المخطوطة من الموضوع حتى الرد على المحكمين لتقديم إلى Journal of Health Economics (JHE). توجّه — ولا تحل محل — المهارات المتخصصة."
 description_zh: "帮助在《Journal of Health Economics》（JHE）投稿各阶段选择下一个 jhe-* 子技能：从选题、识别、模型、稳健性、图表、写作、复现包、投稿到审稿回复的路由。"
 examples_zh:
   - "目标 JHE，我刚定完选题，接下来该走哪个技能？"
   - "帮我排一下 JHE 投稿从选题到审稿回复的步骤"
-examples_ar:
-  - "استخدم سير العمل — JHE لهذه المهمة"
-  - "ساعدني في تطبيق سير العمل — JHE على مشروعي الحالي"
 ---
 
 # JHE Workflow Router (jhe-workflow)

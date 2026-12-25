@@ -1,6 +1,5 @@
 ---
 name: "jleo-topic-selection"
-name_ar: "اختيار الموضوع — JLEO"
 description: >-
   Use when scoping or pitching a topic for a Journal of Law, Economics, and Organization (JLEO) manuscript — testing whether the question is a genuine law-economics-organization / positive-political-economy contribution rather than a sibling-journal fit. Sharpens the question and its audience; it does not design identification or build the model.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jleo
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use jleo topic selection for this task
   - Help me apply jleo topic selection to my current project
 name_zh: "《Journal of Law, Economics, and Organization》选题定位"
-description_ar: "استخدمها عند تحديد نطاق أو تقديم موضوع لمخطوطة Journal of Law, Economics, and Organization (JLEO) — باختبار ما إذا كان السؤال مساهمة حقيقية في القانون-الاقتصاد-التنظيم/الاقتصاد السياسي الإيجابي لا مجرد ملاءمة لمجلة شقيقة. تصقل السؤال وجمهوره؛ ولا تصمم التحديد ولا تبني النموذج."
 description_zh: "判断选题是否构成真正的法-经济学-组织或实证政治经济学贡献，而非 JLE、JLS、ALER 或 Organization Science 的邻近题目，并明确问题与受众。"
 examples_zh:
   - "帮我判断这个立法机构改革的选题是 JLEO 还是 JLE 更合适"
   - "这个关于企业纵向一体化的结果怎样才算 JLEO 的制度组织贡献，帮我定题"
-examples_ar:
-  - "استخدم اختيار الموضوع — JLEO لهذه المهمة"
-  - "ساعدني في تطبيق اختيار الموضوع — JLEO على مشروعي الحالي"
 ---
 
 # Topic Selection (jleo-topic-selection)

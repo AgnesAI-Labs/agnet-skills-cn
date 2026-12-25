@@ -1,6 +1,5 @@
 ---
 name: "jep-narrative-arc"
-name_ar: "القوس السردي — JEP"
 description: >-
   Use when structuring a Journal of Economic Perspectives (JEP) article as a story/argument for a general economist reader rather than a literature survey. Builds the essay's spine (hook → tension → synthesis → takeaways); it does not handle sentence-level voice or evidence presentation.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jep
   - narrative
@@ -18,14 +16,10 @@ examples:
   - Use jep narrative arc for this task
   - Help me apply jep narrative arc to my current project
 name_zh: "《Journal of Economic Perspectives》叙事结构"
-description_ar: "استخدمها عند هيكلة مقالة Journal of Economic Perspectives (JEP) كقصة/حجة لقارئ اقتصادي عام لا كمسح أدبي. تبني عمود المقال (جذب ← توتر ← تركيب ← خلاصات)؛ ولا تتولى صوت الجملة ولا عرض الأدلة."
 description_zh: "把《Journal of Economic Perspectives》文章结构成面向普通经济学读者的故事论证，而不是文献综述：从钩子、张力到综合与要点，建立贯穿全文的论证主线。"
 examples_zh:
   - "我的 JEP 草稿按章节罗列文献，帮我改成有钩子和主线的叙事"
   - "读者读完说不清这篇文章的论点，帮我重新设计 JEP 文章的结构"
-examples_ar:
-  - "استخدم القوس السردي — JEP لهذه المهمة"
-  - "ساعدني في تطبيق القوس السردي — JEP على مشروعي الحالي"
 ---
 
 # Narrative Arc for JEP (jep-narrative-arc)

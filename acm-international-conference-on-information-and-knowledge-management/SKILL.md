@@ -1,6 +1,5 @@
 ---
 name: "acm-international-conference-on-information-and-knowledge-management"
-name_ar: "مؤتمر CIKM لإدارة المعلومات والمعرفة"
 description: >-
   Use when targeting ACM International Conference on Information and Knowledge Management (CIKM) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for information and knowledge management.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - acm
   - international
@@ -21,14 +19,10 @@ examples:
   - Use acm international conference on information and knowledge management for this task
   - Help me apply acm international conference on information and knowledge management to my current project
 name_zh: "ACM CIKM 会议匹配"
-description_ar: "يُستخدم عند استهداف ACM International Conference on Information and Knowledge Management (CIKM) أو تقرير مدى ملاءمة مخطوطة علوم حاسوب لهذا المحفل. يضبط ملاءمة المؤتمر، والتأطير، وعتبة الأدلة، وفحوص دورة التقديم، وموقف الرد، ومخاطر الرفض السريع (desk-reject) لإدارة المعلومات والمعرفة."
 description_zh: "位于信息检索、数据与知识边界的论文（知识管理、数据库、数据挖掘、知识图谱）投 ACM CIKM 是否合适？技能给出贡献定位、实用评估的证据标准、投稿周期检查、审稿回复与桌拒风险分析。"
 examples_zh:
   - "我这篇结合知识图谱的检索增强论文适合投 CIKM 吗？"
   - "帮我按 CIKM 的评估要求完善这篇知识管理论文的基准和消融实验"
-examples_ar:
-  - "استخدم مؤتمر CIKM لإدارة المعلومات والمعرفة لهذه المهمة"
-  - "ساعدني في تطبيق مؤتمر CIKM لإدارة المعلومات والمعرفة على مشروعي الحالي"
 ---
 
 # ACM International Conference on Information and Knowledge Management (CIKM)

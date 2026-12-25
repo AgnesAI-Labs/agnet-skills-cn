@@ -1,6 +1,5 @@
 ---
 name: "journal-of-financial-intermediation"
-name_ar: "دليل التقديم إلى مجلة الوساطة المالية (JFI)"
 description: >-
   Use when targeting Journal of Financial Intermediation (JFI) or deciding whether a banking / intermediation manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - financial
@@ -18,14 +16,10 @@ examples:
   - Use journal of financial intermediation for this task
   - Help me apply journal of financial intermediation to my current project
 name_zh: "《Journal of Financial Intermediation》期刊匹配"
-description_ar: "استخدم هذه المهارة عند استهداف مجلة الوساطة المالية (JFI) أو عند تحديد ما إذا كانت مخطوطة في المصارف أو الوساطة المالية تناسب هذه المجلة. تضمّن ملاءمة المجلة، وصياغة الإطار، ومعيار المنهج والأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، ومبادئ الرفض المكتبي."
 description_zh: "判断银行与金融中介方向的稿件是否适合 Journal of Financial Intermediation（JFI）：该刊聚焦流动性创造、信贷筛选与监督、监管响应，稿件必须作出中介经济学贡献而非只是使用银行数据，同时给出框定和投稿检查建议。"
 examples_zh:
   - "这篇用银行数据做信贷配置的论文适合投 JFI 吗？"
   - "检查我的稿子是否真正做出了金融中介贡献"
-examples_ar:
-  - "استخدم دليل التقديم إلى مجلة الوساطة المالية (JFI) لهذه المهمة"
-  - "ساعدني في تطبيق دليل التقديم إلى مجلة الوساطة المالية (JFI) على مشروعي الحالي"
 ---
 
 # Journal of Financial Intermediation (journal-of-financial-intermediation)

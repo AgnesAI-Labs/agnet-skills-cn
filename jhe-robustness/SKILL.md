@@ -1,6 +1,5 @@
 ---
 name: "jhe-robustness"
-name_ar: "المتانة — JHE"
 description: >-
   Use when a Journal of Health Economics (JHE) result must be shown stable to specification, sample, inference, and mechanism threats before submission or in response to referees. Organizes robustness by identifying threat; it does not establish the design (jhe-identification) or build exhibits.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jhe
   - robustness
@@ -17,14 +15,10 @@ examples:
   - Use jhe robustness for this task
   - Help me apply jhe robustness to my current project
 name_zh: "《Journal of Health Economics》稳健性检验"
-description_ar: "استخدمها عندما يجب إظهار استقرار نتيجة Journal of Health Economics (JHE) أمام المواصفات والعينة والاستدلال وتهديدات الآلية قبل التقديم أو ردًا على المحكمين. تنظم المتانة بتحديد التهديد؛ ولا تؤسس التصميم (jhe-identification) ولا تبني العروض."
 description_zh: "在投稿前或回应审稿人时，证明《Journal of Health Economics》（JHE）的结果对设定、样本、推断和机制威胁都稳健：按威胁逐项组织检验，尤其要处理少聚类、序列相关和多结果分组问题。"
 examples_zh:
   - "我的 JHE 结果只聚到州一级，只有几十个聚类，该怎么处理推断问题？"
   - "审稿人说结果可能只是参保覆盖率造成的假象，帮我设计对应的稳健性检验"
-examples_ar:
-  - "استخدم المتانة — JHE لهذه المهمة"
-  - "ساعدني في تطبيق المتانة — JHE على مشروعي الحالي"
 ---
 
 # Robustness Strategy (jhe-robustness)

@@ -1,6 +1,5 @@
 ---
 name: "analyzing-ios-app-security-with-objection"
-name_ar: "تحليل أمان تطبيقات iOS بـ Objection"
 description: >-
   Runtime iOS app security testing with Objection (Frida): inspect keychain and filesystem data, explore app internals at runtime, and validate/bypass client-side protections during authorized mobile assessments.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - ios
   - app
@@ -19,14 +17,10 @@ examples:
   - Use analyzing ios app security with objection for this task
   - Help me apply analyzing ios app security with objection to my current project
 name_zh: "Objection iOS 应用安全测试"
-description_ar: "اختبار أمان تطبيقات iOS أثناء التشغيل باستخدام Objection (Frida): فحص بيانات keychain ونظام الملفات، واستكشاف داخل التطبيق أثناء التشغيل، والتحقق من حمايات جهة العميل أو تجاوزها خلال تقييمات الأجهزة المتنقلة المصرح بها."
 description_zh: "用 Objection（基于 Frida）对 iOS 应用做运行时安全测试：查看 Keychain、文件系统和内存数据，探查应用内部实现，并在授权评估中验证或绕过 SSL Pinning、越狱检测等客户端防护。"
 examples_zh:
   - "用 Objection 检查这个 iOS 应用的 Keychain 里有没有明文敏感数据"
   - "在测试设备上绕过这个 App 的 SSL pinning 和越狱检测，方便抓包"
-examples_ar:
-  - "استخدم تحليل أمان تطبيقات iOS بـ Objection لهذه المهمة"
-  - "ساعدني في تطبيق تحليل أمان تطبيقات iOS بـ Objection على مشروعي الحالي"
 ---
 # Analyzing iOS App Security with Objection
 

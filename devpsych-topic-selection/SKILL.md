@@ -1,6 +1,5 @@
 ---
 name: "devpsych-topic-selection"
-name_ar: "اختيار موضوع علم النفس التنموي"
 description: >-
   Use when deciding whether a project fits Developmental Psychology (APA) and which length tier to target. The journal publishes seminal empirical work that advances knowledge and theory about development across the life span; the core test is whether the contribution is about developmental change, not just a phenomenon measured in one age group. Frames the question; it does not collect data.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - devpsych
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use devpsych topic selection for this task
   - Help me apply devpsych topic selection to my current project
 name_zh: "《Developmental Psychology》选题定位"
-description_ar: "استخدمها عند تقرير ما إذا كان المشروع يناسب Developmental Psychology (APA) وأي فئة طول يستهدفها. تنشر المجلة أعمالًا تجريبية رائدة تقدّم المعرفة والنظرية حول النمو عبر مدى الحياة؛ والاختبار الأساسي هو ما إذا كان الإسهام يتعلق بالتغير التنموي لا مجرد ظاهرة قيست في فئة عمرية واحدة. تؤطّر السؤال ولا تجمع البيانات."
 description_zh: "判断项目是否适合《Developmental Psychology》以及该选哪个长度等级：该刊发表能推进全生命周期发展知识与理论的实证研究，决定性标准是贡献是否关于发展变化（年龄效应、个体内变化、轨迹或驱动机制），而不仅是在某一年龄组测到某个现象。"
 examples_zh:
   - "我的研究只测了一个年龄组的儿童，帮我看够不够投 Developmental Psychology"
   - "帮我判断这个发展心理学选题该投简报还是完整论文，贡献是否关于发展变化"
-examples_ar:
-  - "استخدم اختيار موضوع علم النفس التنموي لهذه المهمة"
-  - "ساعدني في تطبيق اختيار موضوع علم النفس التنموي على مشروعي الحالي"
 ---
 
 # Topic Selection & Fit (devpsych-topic-selection)

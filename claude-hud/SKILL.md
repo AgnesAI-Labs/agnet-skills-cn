@@ -1,6 +1,5 @@
 ---
 name: claude-hud
-name_ar: "Claude HUD"
 description: >-
   Build heads-up display (HUD) dashboards for AI coding agents — show context
   usage, active tools, running sub-agents, and task progress in real-time. Use
@@ -12,7 +11,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - claude-code
   - hud
@@ -23,15 +21,11 @@ examples:
   - Use claude hud for this task
   - Help me apply claude hud to my current project
 name_zh: "Claude HUD 监控面板"
-description_ar: "بناء لوحات عرض أمامي (HUD) لوكلاء البرمجة بالذكاء الاصطناعي — إظهار استخدام السياق والأدوات النشطة والوكلاء الفرعيين العاملين وتقدم المهام في الوقت الفعلي. تُستخدم عند: مراقبة نشاط وكلاء AI، أو بناء أدوات مطورين للبرمجة بمساعدة AI، أو إنشاء لوحات حالة لسير عمل الوكلاء."
 description_zh: >-
   为 AI 编程代理构建实时 HUD 仪表板，展示上下文窗口用量、工具调用、子代理状态、任务进度和成本，可渲染在终端或网页界面。
 examples_zh:
   - "给 Claude Code 做一个终端 HUD，实时显示上下文用量和正在运行的工具"
   - "帮我搭一个多代理工作流监控面板，用 WebSocket 推送状态"
-examples_ar:
-  - "استخدم Claude HUD لهذه المهمة"
-  - "ساعدني في تطبيق Claude HUD على مشروعي الحالي"
 ---
 
 # Claude HUD — AI Agent Dashboard

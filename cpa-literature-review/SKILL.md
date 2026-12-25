@@ -1,6 +1,5 @@
 ---
 name: "cpa-literature-review"
-name_ar: "مراجعة الأدبيات في CPA"
 description: >-
   Use when drafting or revising the literature-review section for a 《中国行政管理》 manuscript, when the public-administration theory anchor is missing, or when the Chinese-governance / international-PA reference balance is off.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cpa
   - literature
@@ -18,14 +16,10 @@ examples:
   - Use cpa literature review for this task
   - Help me apply cpa literature review to my current project
 name_zh: "《中国行政管理》文献综述"
-description_ar: "استخدمه عند صياغة أو مراجعة قسم مراجعة الأدبيات لمخطوطة في 《中国行政管理》، أو عندما يكون المرتكز النظري للإدارة العامة مفقوداً، أو عندما يكون توازن المراجع بين الحوكمة الصينية والإدارة العامة الدولية غير متوازن."
 description_zh: "为《中国行政管理》稿件起草或修改文献综述，按公共管理理论文献、中国治理与国际比较经验文献、本文位置三层结构搭建，补足治理、政策过程、街头官僚等公共管理理论坐标并平衡中外文献。"
 examples_zh:
   - "我的综述只引了中国案例，帮我补上公共管理理论三层结构"
   - "审稿人说不引街头官僚和政策过程文献，帮我重写《中国行政管理》的文献综述"
-examples_ar:
-  - "استخدم مراجعة الأدبيات في CPA لهذه المهمة"
-  - "ساعدني في تطبيق مراجعة الأدبيات في CPA على مشروعي الحالي"
 ---
 
 # 中国行政管理文献综述（cpa-literature-review）

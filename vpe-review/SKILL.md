@@ -1,6 +1,5 @@
 ---
 name: vpe-review
-name_ar: "مراجعة VP Engineering"
 description: >-
   Challenge a plan on delivery speed, eng hiring, team structure or on-call. Use
   when asked or /c-level-agents:vpe-review.
@@ -10,7 +9,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - vpe
   - review
@@ -18,15 +16,11 @@ examples:
   - Use vpe review for this task
   - Help me apply vpe review to my current project
 name_zh: "工程副总裁方案评审"
-description_ar: "تحدَّ خطة من حيث سرعة التسليم، أو التوظيف الهندسي، أو هيكل الفريق، أو العمل بالطلب (on-call). يُستخدم عند الطلب أو عبر /c-level-agents:vpe-review."
 description_zh: >-
   从交付速度、工程招聘、团队结构和线上值班等角度对计划进行严格质询，用六个关键问题在承诺交付、扩招或重组前挑出风险。
 examples_zh:
   - "下季度交付承诺之前，用 VPE 视角挑战一下这份研发计划"
   - "我们准备扩大招聘，帮我审视这个工程招聘计划有没有漏洞"
-examples_ar:
-  - "استخدم مراجعة VP Engineering لهذه المهمة"
-  - "ساعدني في تطبيق مراجعة VP Engineering على مشروعي الحالي"
 ---
 
 # /c-level-agents:vpe-review — VPE Forcing Questions

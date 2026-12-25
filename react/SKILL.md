@@ -1,6 +1,5 @@
 ---
 name: react
-name_ar: "React"
 description: >-
   Builds and debugs React user interfaces: components, state, effects, forms and
   data loading, written the way React 19 expects. Use when someone asks to
@@ -16,7 +15,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - react
   - react-19
@@ -27,15 +25,11 @@ examples:
   - Use react for this task
   - Help me apply react to my current project
 name_zh: "React 前端开发"
-description_ar: "يبني ويصحح واجهات مستخدم React: المكونات، والحالة، والتأثيرات، والنماذج، وتحميل البيانات، بأسلوب React 19 المتوقع. استخدمها عندما يُطلب «إنشاء تطبيق React»، أو «بناء مكون React»، أو «إصلاح خطأ useEffect»، أو «إيقاف إعادة العرض غير الضرورية»، أو «الترقية إلى React 19»، أو «تشغيل React Compiler»، أو «استخدام Server Components»، أو «معالجة نموذج بـ Actions»، أو «اختبار مكون React». تغطي Actions وuse وuseActionState وuseOptimistic وref كخاصية، وServer وClient Components، وSuspense، وحدود الأخطاء، وkeys، وإعداد المشروع مع Vite بعد إهمال Create React App."
 description_zh: >-
   按照 React 19 编写和调试用户界面，覆盖组件、状态、effect、表单与数据加载，包括 Actions、Server Components、React Compiler、Suspense 和 Vite 项目搭建。
 examples_zh:
   - "帮我用 React 19 的 Actions 写一个带提交状态和乐观更新的表单"
   - "这个组件总是重复渲染，帮我用 React Compiler 和正确的 effect 写法优化"
-examples_ar:
-  - "استخدم React لهذه المهمة"
-  - "ساعدني في تطبيق React على مشروعي الحالي"
 ---
 
 # React — Components, State and Effects for React 19

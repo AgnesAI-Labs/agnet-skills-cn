@@ -1,6 +1,5 @@
 ---
 name: minimalist-review
-name_ar: "مراجعة البساطة"
 description: >-
   Reviews a business or product plan against simplicity and profitability
   criteria and returns a written verdict: the plan restated in one sentence, an
@@ -17,7 +16,6 @@ license: Apache-2.0
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - plan-review
   - simplicity
@@ -28,15 +26,11 @@ examples:
   - Use minimalist review for this task
   - Help me apply minimalist review to my current project
 name_zh: "极简商业评审"
-description_ar: "يراجع خطة عمل أو منتج وفق معايير البساطة والربحية ويعيد حكمًا مكتوبًا: الخطة معادة صياغتها في جملة واحدة، وجرد أجزائها موسومًا بـ keep أو replace أو defer أو drop، وبطاقة تقييم من عشرة فحوص، وأرقام نقطة التعادل والاسترداد وأسوأ حالة، وأصغر نسخة تستحق التجربة، وشروط التوقف. استخدمه عندما يسأل شخص «راجع خطة عملي» أو «هل هذه الخطة معقدة جدًا» أو «ما الذي يمكن حذفه من خارطة الطريق» أو «هل نبني هذا أم نبدأ أصغر» أو «تحقق من هذا قبل أن أنفق المال» أو «أعطني نسخة رشيقة من هذه الخطة». يعمل على خطط التوسع وخارطات طريق المنتجات والتعيينات والمشتريات وخطوط الأعمال الجديدة."
 description_zh: >-
   按简洁性和盈利能力评审商业或产品计划，给出单句复述、保留替换删除清单、十项评分、盈亏平衡与回本测算以及最小可行版本建议。
 examples_zh:
   - "帮我评审这份商业计划，哪些功能可以砍掉"
   - "这个路线图是不是太复杂了，给我一个更精简的版本和结论"
-examples_ar:
-  - "استخدم مراجعة البساطة لهذه المهمة"
-  - "ساعدني في تطبيق مراجعة البساطة على مشروعي الحالي"
 ---
 
 # Minimalist Review

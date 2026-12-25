@@ -1,6 +1,5 @@
 ---
 name: "revedres-literature-synthesis"
-name_ar: "RER — توليف الأدبيات"
 description: >-
   Use when executing the systematic search, screening to a PRISMA flow, and extracting data for a Review of Educational Research (RER) review or meta-analysis. Builds the documented evidence corpus; it does not impose the conceptual spine (revedres-organizing-framework) or run robustness/risk-of-bias appraisal (revedres-comprehensiveness-and-balance).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - revedres
   - literature
@@ -18,14 +16,10 @@ examples:
   - Use revedres literature synthesis for this task
   - Help me apply revedres literature synthesis to my current project
 name_zh: "《Review of Educational Research》文献综合"
-description_ar: "يُستخدم عند تنفيذ البحث المنهجي والفرز وفق مخطط PRISMA واستخراج البيانات لمراجعة أو تحليل ميتا في Review of Educational Research (RER). يبني مجموعة الأدلة الموثقة؛ ولا يفرض العمود الفقري المفاهيمي (revedres-organizing-framework) ولا يجري تقييم المتانة/خطر التحيز (revedres-comprehensiveness-and-balance)."
 description_zh: "按 PRISMA 流程完成《Review of Educational Research》（RER）综述的系统检索、筛选与数据提取，覆盖 ERIC、PsycINFO、Scopus 等数据库与灰色文献，建立可追溯的证据语料。"
 examples_zh:
   - "帮我按 PRISMA 流程整理 RER 综述的检索和筛选记录"
   - "我手上有几百条文献记录，帮我建立可复现的纳入排除流程"
-examples_ar:
-  - "استخدم RER — توليف الأدبيات لهذه المهمة"
-  - "ساعدني في تطبيق RER — توليف الأدبيات على مشروعي الحالي"
 ---
 
 # Systematic Search & Synthesis (revedres-literature-synthesis)

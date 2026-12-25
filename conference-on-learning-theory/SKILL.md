@@ -1,6 +1,5 @@
 ---
 name: "conference-on-learning-theory"
-name_ar: "مؤتمر نظرية التعلم (COLT)"
 description: >-
   Use when targeting Conference on Learning Theory (COLT) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for learning theory.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - conference
   - learning
@@ -18,14 +16,10 @@ examples:
   - Use conference on learning theory for this task
   - Help me apply conference on learning theory to my current project
 name_zh: "COLT 会议匹配"
-description_ar: "استخدمه عند استهداف Conference on Learning Theory (COLT) أو تقرير ما إذا كانت مخطوطة علوم حاسوب تناسب هذه المنصة. يشفّر ملاءمة المؤتمر والتأطير ومعيار الأدلة وفحوصات دورة التقديم وموقف الرد ومخاطر الرفض المكتبي لنظرية التعلم."
 description_zh: "判断形式化学习理论、统计学习、在线学习、bandit、优化理论与下界论文是否适合投 Conference on Learning Theory（COLT），偏好定理优先、结果锋利或提出新证明技术的工作；涵盖会议契合、证据要求、投稿周期与桌拒风险。"
 examples_zh:
   - "我关于在线 bandit 新下界的论文适合投 COLT 吗？"
   - "按 COLT 的定理优先风格帮我重写摘要和贡献陈述"
-examples_ar:
-  - "استخدم مؤتمر نظرية التعلم (COLT) لهذه المهمة"
-  - "ساعدني في تطبيق مؤتمر نظرية التعلم (COLT) على مشروعي الحالي"
 ---
 
 # Conference on Learning Theory (COLT)

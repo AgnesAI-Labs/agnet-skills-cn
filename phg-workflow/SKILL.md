@@ -1,6 +1,5 @@
 ---
 name: "phg-workflow"
-name_ar: "سير عمل PiHG"
 description: >-
   Use when starting or navigating any Progress in Human Geography (PiHG) manuscript and you need the entry point. Routes to the right sub-skill based on lifecycle stage and whether the piece is a free-standing review article or a commissioned Progress Report. It dispatches; it does not draft content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - phg
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use phg workflow for this task
   - Help me apply phg workflow to my current project
 name_zh: "《Progress in Human Geography》项目流程"
-description_ar: "استخدمه عند بدء أي مخطوطة لـ Progress in Human Geography (PiHG) أو التنقل فيها والحاجة إلى نقطة الدخول. يوجّه إلى المهارة الفرعية الصحيحة بحسب مرحلة دورة الحياة وما إذا كان العمل مقال مراجعة مستقلًا أم تقرير تقدم (Progress Report) بتكليف. يوزّع؛ ولا يصوغ المحتوى."
 description_zh: "《Progress in Human Geography》（PiHG）稿件的入口路由：按写作阶段以及稿件是自由投稿综述还是受约的 Progress Report 类型，指向对应的 phg-* 子技能，确保文章是综合性、设定议程的综述而非实证研究。"
 examples_zh:
   - "我刚要开始写 Progress in Human Geography 的稿子，该从哪个技能入手"
   - "帮我判断我这是在写 PiHG 的自由综述还是 Progress Report，并安排下一步"
-examples_ar:
-  - "استخدم سير عمل PiHG لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل PiHG على مشروعي الحالي"
 ---
 
 # PiHG Workflow Router (phg-workflow)

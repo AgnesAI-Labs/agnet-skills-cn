@@ -1,6 +1,5 @@
 ---
 name: "aamas-camera-ready"
-name_ar: "النسخة النهائية AAMAS"
 description: >-
   Use when preparing an accepted AAMAS paper for the IFAAMAS open-access camera-ready, covering author de-anonymization, proceedings metadata, two-column reflow of game figures and learning curves, resolving rebuttal-stage promises, registration, in-person presentation, and the public code and environment release for a multiagent paper.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - aamas
   - camera
@@ -18,14 +16,10 @@ examples:
   - Use aamas camera ready for this task
   - Help me apply aamas camera ready to my current project
 name_zh: "AAMAS 最终版准备"
-description_ar: "يُستخدم عند إعداد ورقة AAMAS المقبولة للنسخة النهائية مفتوحة الوصول لدى IFAAMAS، بما يغطي إزالة إخفاء هوية المؤلفين، وبيانات وقائع المؤتمر، وإعادة تدفق أشكال الألعاب ومنحنيات التعلم بعمودين، والوفاء بتعهدات مرحلة الرد، والتسجيل، والعرض الحضوري، والإصدار العام للشيفرة والبيئة لورقة متعددة الوكلاء."
 description_zh: "为录用的 AAMAS 论文准备 IFAAMAS 开放获取最终版：去除匿名、补充作者与基金信息、按双栏模板重排博弈图和学习曲线、落实审稿回复承诺、注册与现场报告，以及公开发布代码和多智能体环境。"
 examples_zh:
   - "我的 AAMAS 论文录用了，帮我检查 camera-ready 要不要把匿名占位链接换成公开仓库"
   - "AAMAS 最终版页数和 rebuttal 里承诺的修改该怎么落实到源文件？"
-examples_ar:
-  - "استخدم النسخة النهائية AAMAS لهذه المهمة"
-  - "ساعدني في تطبيق النسخة النهائية AAMAS على مشروعي الحالي"
 ---
 
 # AAMAS Camera Ready

@@ -1,6 +1,5 @@
 ---
 name: "socs-workflow"
-name_ar: "سير عمل 《社会学研究》"
 description: >-
   Use when deciding which socs-* sub-skill to invoke next, or when sequencing manuscript work from problematic framing through rebuttal for 《社会学研究》 (Sociological Studies). Routes — does not replace — the specialized skills, and re-routes off-discipline drafts to other journal packs.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - socs
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use socs workflow for this task
   - Help me apply socs workflow to my current project
 name_zh: "《社会学研究》项目流程"
-description_ar: "استخدمه عند تحديد أي مهارة فرعية socs-* يجب استدعاؤها تاليًا، أو عند ترتيب عمل المخطوطة من تأطير الإشكالية حتى الرد لمجلة 《社会学研究》(Sociological Studies). يوجّه المهارات المتخصصة ولا يحلّ محلها، ويعيد توجيه المسودات الخارجة عن التخصص إلى حزم مجلات أخرى."
 description_zh: "作为《社会学研究》投稿的路由器，按从问题意识、理论对话、机制、定性或定量路径到文风、摘要和审稿回复的阶段，指出下一步该调用哪个 socs-* 子技能，并把不对口的稿件导向其他期刊。"
 examples_zh:
   - "我要投《社会学研究》，现在卡在理论对话，帮我理一下下一阶段"
   - "列一下《社会学研究》从选题到外审回复该走哪些流程"
-examples_ar:
-  - "استخدم سير عمل 《社会学研究》 لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل 《社会学研究》 على مشروعي الحالي"
 ---
 
 # 《社会学研究》工作流（socs-workflow）

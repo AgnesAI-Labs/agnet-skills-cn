@@ -1,6 +1,5 @@
 ---
 name: "ijcai-camera-ready"
-name_ar: "نسخة IJCAI النهائية"
 description: >-
   Use when preparing an accepted IJCAI or IJCAI-ECAI paper for camera-ready submission, author de-anonymization, author-order checks, copyright and proceedings metadata, final formatting, source/package readiness, in-person presentation obligations, and artifact release timing.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ijcai
   - camera
@@ -18,14 +16,10 @@ examples:
   - Use ijcai camera ready for this task
   - Help me apply ijcai camera ready to my current project
 name_zh: "IJCAI 最终版准备"
-description_ar: "استخدمه عند إعداد ورقة مقبولة في IJCAI أو IJCAI-ECAI للتقديم النهائي، وإزالة تعمية المؤلفين، وفحوص ترتيب المؤلفين، وبيانات حقوق النشر والوقائع الوصفية، والتنسيق النهائي، وجاهزية المصدر/الحزمة، والتزامات العرض الحضوري، وتوقيت إصدار المواد."
 description_zh: "把录用的 IJCAI 或 IJCAI-ECAI 论文准备成最终版：作者去匿名、核对作者顺序、处理版权和论文集元数据、按官方样式做最终排版与源码打包，并确认现场报告义务和产物发布时间。"
 examples_zh:
   - "IJCAI 录用了，帮我检查最终版的作者信息、版权表单和排版源码"
   - "IJCAI 最终版可以改作者顺序吗，现场报告有什么要求？"
-examples_ar:
-  - "استخدم نسخة IJCAI النهائية لهذه المهمة"
-  - "ساعدني في تطبيق نسخة IJCAI النهائية على مشروعي الحالي"
 ---
 
 # IJCAI Camera Ready

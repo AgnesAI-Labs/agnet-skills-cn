@@ -1,6 +1,5 @@
 ---
 name: nmrglue
-name_ar: "nmrglue"
 description: >-
   Processes calibrated one-dimensional complex NMR free-induction decays with
   nmrglue into phased spectra, peak candidates, and signed integration regions.
@@ -13,22 +12,17 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - nmrglue
 examples:
   - Use nmrglue for this task
   - Help me apply nmrglue to my current project
 name_zh: "nmrglue 核磁共振处理"
-description_ar: "يعالج اضمحلال الحث الحر المعقد أحادي البعد المعاير في NMR بـ nmrglue إلى أطياف مُزاحة طورًا ومرشّحات قمم ومناطق تكامل موقّعة. استخدمه لمعالجة NMR أحادي البعد الخام، والتحقق من محور ppm، والتطويض، وتحويل فورييه، والإزاحة الطورية اليدوية، وتصحيح خط الأساس، والتكامل الطيفي القابل للتكرار."
 description_zh: >-
   用 nmrglue 处理已校准的一维复数核磁共振 FID 数据，完成加窗、傅里叶变换、手动相位校正和基线校正，输出 ppm 谱图、峰候选和带符号积分区域，不负责化合物鉴定。
 examples_zh:
   - "用 nmrglue 读入一份 1D NMR 的 FID 数据，做傅里叶变换和相位校正后积分"
   - "检查这份 NMRPipe 数据转换后的 ppm 轴是否正确，并输出峰候选列表"
-examples_ar:
-  - "استخدم nmrglue لهذه المهمة"
-  - "ساعدني في تطبيق nmrglue على مشروعي الحالي"
 ---
 
 # nmrglue: calibrated 1D FID processing

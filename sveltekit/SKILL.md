@@ -1,6 +1,5 @@
 ---
 name: sveltekit
-name_ar: "SvelteKit"
 description: >-
   Assists with building full-stack web applications using SvelteKit, the Svelte
   framework with file-based routing, server-side rendering, form actions and API
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 tags:
   - sveltekit
   - svelte
@@ -25,15 +23,11 @@ examples:
   - Use sveltekit for this task
   - Help me apply sveltekit to my current project
 name_zh: "SvelteKit 全栈开发"
-description_ar: "يساعد في بناء تطبيقات ويب متكاملة باستخدام SvelteKit، إطار Svelte ذي التوجيه القائم على الملفات والتقديم من الخادم وإجراءات النماذج ونقاط نهاية API. استخدمه عند إنشاء تطبيق SvelteKit أو ترقيته، أو كتابة دوال load، أو إجراءات النماذج، أو hooks، أو نقاط نهاية +server.ts، أو اختيار مهايئ. كلمات التفعيل: sveltekit، svelte، svelte routing، form actions، svelte hooks، svelte adapter، svelte load function، sveltekit 3."
 description_zh: >-
   使用 SvelteKit 3 构建全栈 Web 应用，涵盖文件路由、load 函数、表单 action、hooks、+server.ts 接口、SSR 与部署适配器选择。
 examples_zh:
   - "用 SvelteKit 3 的表单 action 实现一个带校验的增删改查页面"
   - "帮我为 SvelteKit 应用配置适配器并部署到 Node 服务器"
-examples_ar:
-  - "استخدم SvelteKit لهذه المهمة"
-  - "ساعدني في تطبيق SvelteKit على مشروعي الحالي"
 ---
 
 # SvelteKit

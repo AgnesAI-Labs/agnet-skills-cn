@@ -1,6 +1,5 @@
 ---
 name: webhook-security
-name_ar: "أمان خطافات الويب"
 description: >-
   Verifies webhook signatures, blocks replayed requests and deduplicates retries
   on a webhook receiver. Use when a user asks to verify webhook signatures,
@@ -12,7 +11,6 @@ license: Apache-2.0
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 tags:
   - webhooks
   - security
@@ -23,15 +21,11 @@ examples:
   - Use webhook security for this task
   - Help me apply webhook security to my current project
 name_zh: "Webhook 签名安全"
-description_ar: "يتحقق من توقيعات خطافات الويب، ويمنع الطلبات المعاد تشغيلها، ويزيل تكرار إعادة المحاولات على مستقبل خطافات الويب. يُستخدم عندما يطلب المستخدم التحقق من توقيعات خطافات الويب، أو منع هجمات إعادة التشغيل، أو التعامل مع إعادة محاولات خطافات الويب، أو بناء نقطة نهاية آمنة لخطافات الويب لـ Stripe أو GitHub أو Slack أو أي مزود يوقّع بـ HMAC."
 description_zh: >-
   校验 Webhook 请求签名、阻止重放攻击并对重试请求去重，覆盖 Stripe、GitHub、Slack 等使用 HMAC 签名的服务商，帮助构建安全的回调端点。
 examples_zh:
   - "Stripe Webhook 总是返回 400，帮我检查签名校验和原始请求体处理"
   - "给 GitHub Webhook 加上防重放和幂等去重逻辑"
-examples_ar:
-  - "استخدم أمان خطافات الويب لهذه المهمة"
-  - "ساعدني في تطبيق أمان خطافات الويب على مشروعي الحالي"
 ---
 
 # Webhook Security

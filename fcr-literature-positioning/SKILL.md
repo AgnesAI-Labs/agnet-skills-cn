@@ -1,6 +1,5 @@
 ---
 name: "fcr-literature-positioning"
-name_ar: "موقع الأدبيات في FCR"
 description: >-
   Use when positioning a Field Crops Research (FCR) manuscript against the agronomy and crop-science literature so it reads as a general contribution to field-crop science, not a local report. FCR requires new scientific insight of general relevance and rejects corroborative or merely descriptive work, so the literature must establish the gap and the agronomic stakes. Stakes the contribution; it does not write the lit review.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - fcr
   - literature
@@ -18,14 +16,10 @@ examples:
   - Use fcr literature positioning for this task
   - Help me apply fcr literature positioning to my current project
 name_zh: "《Field Crops Research》文献定位"
-description_ar: "استخدم عند وضع مخطوطة Field Crops Research (FCR) في سياق أدبيات الزراعة وعلم المحاصيل بحيث تُقرأ كمساهمة عامة في علم المحاصيل الحقلية لا كتقرير محلي. تشترط FCR رؤية علمية جديدة ذات صلة عامة وترفض الأعمال التوكيدية أو الوصفية المجردة، لذا يجب أن تثبت الأدبيات الفجوة والمقاصد الزراعية. يحدد المساهمة؛ ولا يكتب مراجعة الأدبيات."
 description_zh: "把 Field Crops Research 稿件放进农学与作物科学文献脉络中，论证研究缺口与农艺意义，说明成果具有普适价值而非仅限本地的报告；适合撰写引言、贡献段或回应“已有研究”“重复验证”类审稿意见。"
 examples_zh:
   - "帮我把这篇小麦田间试验的引言改成面向 FCR 的文献定位，说清研究缺口"
   - "审稿人说我的研究只是本地重复验证，怎么在文献综述里重新突出贡献？"
-examples_ar:
-  - "استخدم موقع الأدبيات في FCR لهذه المهمة"
-  - "ساعدني في تطبيق موقع الأدبيات في FCR على مشروعي الحالي"
 ---
 
 # Literature Positioning (fcr-literature-positioning)

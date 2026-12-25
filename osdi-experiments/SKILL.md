@@ -1,6 +1,5 @@
 ---
 name: "osdi-experiments"
-name_ar: "تجارب OSDI"
 description: >-
   Use when designing or auditing the evaluation of an OSDI submission — choosing mature baselines and realistic workloads, structuring the section around research questions, measuring scalability and tail behavior, quantifying the design's costs, and fitting the evidence into the 12-page reviewed body.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - osdi
   - experiments
@@ -17,14 +15,10 @@ examples:
   - Use osdi experiments for this task
   - Help me apply osdi experiments to my current project
 name_zh: "OSDI 实验设计"
-description_ar: "استخدمه عند تصميم أو تدقيق تقييم إرسال OSDI — اختيار خطوط أساس ناضجة وأحمال عمل واقعية، وتنظيم القسم حول أسئلة البحث، وقياس قابلية التوسع وسلوك الذيل، وتكميم تكاليف التصميم، وملاءمة الأدلة في متن المراجَع من 12 صفحة."
 description_zh: "设计或审查 OSDI 投稿的实验评估：围绕研究问题组织章节，选择成熟基线和真实负载，测量可扩展性与尾部行为，量化设计成本，并把证据塞进 12 页正文。"
 examples_zh:
   - "帮我按 OSDI 审稿人的期待检查实验部分的研究问题、基线和负载"
   - "我的 OSDI 实验页数不够了，帮我重新安排实验并砍掉冗余图表"
-examples_ar:
-  - "استخدم تجارب OSDI لهذه المهمة"
-  - "ساعدني في تطبيق تجارب OSDI على مشروعي الحالي"
 ---
 
 # OSDI Experiments

@@ -1,6 +1,5 @@
 ---
 name: "implementing-disk-encryption-with-bitlocker"
-name_ar: "تنفيذ تشفير القرص باستخدام BitLocker"
 description: >-
   'Implements full disk encryption using Microsoft BitLocker on Windows endpoints to protect data at rest from unauthorized access in case of device loss or theft. Use when deploying encryption for compliance requirements, securing mobile workstations, or implementing data protection controls across the enterprise. Activates for requests involving BitLocker encryption, disk encryption, TPM configuration, or data-at-rest protection. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - disk
   - encryption
@@ -18,14 +16,10 @@ examples:
   - Use implementing disk encryption with bitlocker for this task
   - Help me apply implementing disk encryption with bitlocker to my current project
 name_zh: "BitLocker 磁盘加密"
-description_ar: "ينفّذ تشفير القرص الكامل باستخدام Microsoft BitLocker على أجهزة Windows الطرفية لحماية البيانات في حالة السكون من الوصول غير المصرح به عند فقدان الجهاز أو سرقته. استخدمه عند نشر التشفير لمتطلبات الامتثال أو تأمين محطات العمل المتنقلة أو تنفيذ ضوابط حماية البيانات في المؤسسة. يتنشط للطلبات المتعلقة بتشفير BitLocker أو تشفير القرص أو تكوين TPM أو حماية البيانات في حالة السكون."
 description_zh: "在 Windows 终端上启用 Microsoft BitLocker 全盘加密保护静态数据，涵盖 TPM 配置、PIN 或 USB 启动密钥、通过 Intune、SCCM 或组策略批量部署，用于设备丢失或被盗时的数据保护和合规加密要求。"
 examples_zh:
   - "用 Intune 给公司所有 Windows 笔记本批量启用带 TPM 的 BitLocker 加密"
   - "帮我在组策略里配置 BitLocker，要求开机需要 PIN 并把恢复密钥存到 AD"
-examples_ar:
-  - "استخدم تنفيذ تشفير القرص باستخدام BitLocker لهذه المهمة"
-  - "ساعدني في تطبيق تنفيذ تشفير القرص باستخدام BitLocker على مشروعي الحالي"
 ---
 # Implementing Disk Encryption with BitLocker
 

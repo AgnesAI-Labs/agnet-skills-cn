@@ -1,6 +1,5 @@
 ---
 name: "aos-data-analysis"
-name_ar: "تحليل بيانات AOS"
 description: >-
   Use when analyzing the material of an Accounting, Organizations and Society (AOS) manuscript — coding and interpreting qualitative field data, estimating experimental and survey models, or running theory-laden archival analyses, with an audit trail appropriate to each tradition. Analyzes and reports; it does not design the study (aos-methods).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - aos
   - data
@@ -18,14 +16,10 @@ examples:
   - Use aos data analysis for this task
   - Help me apply aos data analysis to my current project
 name_zh: "《Accounting, Organizations and Society》数据分析"
-description_ar: "يُستخدم عند تحليل مادة مخطوطة Accounting, Organizations and Society (AOS) — ترميز وتفسير بيانات ميدانية نوعية، أو تقدير نماذج تجريبية واستقصائية، أو إجراء تحليلات أرشيفية محمّلة نظريًا، مع مسار تدقيق مناسب لكل تقليد. يحلل ويقدّم النتائج؛ ولا يصمم الدراسة (aos-methods)."
 description_zh: "分析 AOS 稿件的研究材料：编码与阐释定性田野资料、估计实验和问卷模型，或做承载理论的档案分析，并为每种传统留下可追溯的审计轨迹。"
 examples_zh:
   - "我把访谈和档案材料编好码了，帮我按 AOS 的定性标准整理成有审计轨迹的发现"
   - "这篇 AOS 混合方法论文的定性线和定量线对不上，帮我协调报告"
-examples_ar:
-  - "استخدم تحليل بيانات AOS لهذه المهمة"
-  - "ساعدني في تطبيق تحليل بيانات AOS على مشروعي الحالي"
 ---
 
 # Analysis & Evidence Craft (aos-data-analysis)

@@ -1,6 +1,5 @@
 ---
 name: n8n
-name_ar: "n8n"
 description: >-
   n8n is a fair-code workflow automation platform with a visual editor, webhook
   and schedule triggers, JavaScript and Python code nodes and 1500+
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - n8n
   - workflow
@@ -25,15 +23,11 @@ examples:
   - Use n8n for this task
   - Help me apply n8n to my current project
 name_zh: "n8n 工作流自动化"
-description_ar: "n8n منصة أتمتة سير العمل ذات شيفرة عادلة بمحرر مرئي ومحفزات webhook وجدولة وعقد كود JavaScript وPython وأكثر من 1500 تكامل، مستضافة ذاتيًا أو في n8n Cloud. استخدمه عندما يطلب المستخدم أتمتة سير عمل الأعمال، أو ربط APIs بصريًا، أو بناء تكاملات بين التطبيقات، أو استضافة بديل Zapier ذاتيًا، أو استقبال webhooks، أو إنشاء خطوط بيانات بمحرر مرئي."
 description_zh: >-
   n8n 是可视化的公平代码工作流自动化平台，支持 Webhook 和定时触发、JavaScript 与 Python 代码节点及 1500 多个集成，可自托管或使用 n8n Cloud，用于连接 API、自动化业务流程和搭建数据管道。
 examples_zh:
   - "用 n8n 搭一个工作流，把大额订单同时推到 Slack 和表格"
   - "建一个每晚定时运行的数据清理工作流，用 Code 节点处理数据"
-examples_ar:
-  - "استخدم n8n لهذه المهمة"
-  - "ساعدني في تطبيق n8n على مشروعي الحالي"
 ---
 
 # n8n

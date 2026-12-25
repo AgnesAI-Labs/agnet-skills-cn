@@ -1,6 +1,5 @@
 ---
 name: "gcb-workflow"
-name_ar: "سير عمل مجلة GCB"
 description: >-
   Use as the entry point for any Global Change Biology (GCB) manuscript. Routes to the right GCB sub-skill based on where you are in the lifecycle and which article type (Primary Research Article, Technical Advance, Review / Research Review, Opinion / Perspective) fits. It dispatches; it does not draft content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - gcb
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use gcb workflow for this task
   - Help me apply gcb workflow to my current project
 name_zh: "《Global Change Biology》项目流程"
-description_ar: "يُستخدم كنقطة الدخول لأي مخطوطة Global Change Biology (GCB). يوجه إلى المهارة الفرعية المناسبة لـ GCB وفق موقعك في دورة الحياة ونوع المقال المناسب (بحث أصلي، تقدم تقني، مراجعة/مراجعة بحثية، رأي/منظور). يوزع المهام؛ ولا يصيغ المحتوى."
 description_zh: "Global Change Biology 投稿的总入口，先确认论文以驱动因子到生物响应的广泛机理为核心，再按阶段和文章类型（原创研究、技术进展、综述、观点）分流到对应 GCB 子技能。"
 examples_zh:
   - "刚开始准备一篇 Global Change Biology 论文，该从哪里入手？"
   - "帮我判断这篇 GCB 稿件处于哪个阶段、下一步用哪个技能"
-examples_ar:
-  - "استخدم سير عمل مجلة GCB لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل مجلة GCB على مشروعي الحالي"
 ---
 
 # GCB Workflow Router (gcb-workflow)

@@ -1,6 +1,5 @@
 ---
 name: "fast-writing-style"
-name_ar: "أسلوب كتابة FAST"
 description: >-
   Use when revising a USENIX FAST paper for a storage contribution on the first page, a design/mechanism narrative a storage reviewer can follow, an evaluation framed as the storage cost it changes (write amplification, tail latency, endurance, crash consistency), double-blind wording, and disciplined use of the USENIX two-column page budget.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - fast
   - style
@@ -17,14 +15,10 @@ examples:
   - Use fast writing style for this task
   - Help me apply fast writing style to my current project
 name_zh: "FAST 写作规范"
-description_ar: "استخدم عند مراجعة ورقة USENIX FAST بحيث تبرز مساهمة التخزين في الصفحة الأولى، وسرد التصميم/الآلية يمكن لمُراجع تخزين متابعته، وتقييم مؤطَّر بتكلفة التخزين التي يغيرها (تضخيم الكتابة، زمن الذيل، التحمل، اتساق الأعطال)، وصياغة مزدوجة الإخفاء، واستخدام منضبط لميزانية صفحات USENIX ذا العمودين."
 description_zh: "按存储审稿人的阅读习惯修改 FAST 论文：首页点明存储贡献，用清晰的机制叙述，把评估写成改变了哪项存储成本（写放大、尾延迟、耐久、崩溃一致性），遵守 USENIX 双栏页数预算并保持双盲措辞。"
 examples_zh:
   - "帮我把 FAST 论文的评估改成以存储成本为主线的写法"
   - "FAST 首页怎么把存储贡献讲清楚而不是像通用系统演示？"
-examples_ar:
-  - "استخدم أسلوب كتابة FAST لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب كتابة FAST على مشروعي الحالي"
 ---
 
 # FAST Writing Style

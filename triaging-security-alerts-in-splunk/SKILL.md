@@ -1,6 +1,5 @@
 ---
 name: "triaging-security-alerts-in-splunk"
-name_ar: "تصنيف تنبيهات الأمان في Splunk"
 description: >-
   'Triages security alerts in Splunk Enterprise Security by classifying severity, investigating notable events, correlating related telemetry, and making escalation or closure decisions using SPL queries and the Incident Review dashboard. Use when SOC analysts face queued alerts from correlation searches, need to prioritize investigation order, or must document triage decisions for handoff to Tier 2/3 analysts. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - triaging
   - security
@@ -19,14 +17,10 @@ examples:
   - Use triaging security alerts in splunk for this task
   - Help me apply triaging security alerts in splunk to my current project
 name_zh: "Splunk 安全告警分诊"
-description_ar: "يصنّف تنبيهات الأمان في Splunk Enterprise Security بتحديد الخطورة، والتحقيق في الأحداث البارزة، وربط القياس عن بُعد ذي الصلة، واتخاذ قرارات التصعيد أو الإغلاق باستخدام استعلامات SPL ولوحة Incident Review. يُستخدم عندما يواجه محللو SOC تنبيهات مصطفّة من عمليات بحث الارتباط، أو يحتاجون إلى ترتيب أولويات التحقيق، أو يجب عليهم توثيق قرارات التصنيف لتسليمها إلى محللي المستوى 2/3."
 description_zh: "在 Splunk Enterprise Security 中分诊安全告警：按紧急度分类 notable events、用 SPL 关联相关遥测、决定升级或关闭，并通过 Incident Review 面板记录处置结论供 Tier 2/3 接手。"
 examples_zh:
   - "Incident Review 队列里堆了 300 条告警，帮我按紧急度挑出要先查的"
   - "写一段 SPL 把这条 notable event 相关的登录和网络日志关联起来看看"
-examples_ar:
-  - "استخدم تصنيف تنبيهات الأمان في Splunk لهذه المهمة"
-  - "ساعدني في تطبيق تصنيف تنبيهات الأمان في Splunk على مشروعي الحالي"
 ---
 # Triaging Security Alerts in Splunk
 

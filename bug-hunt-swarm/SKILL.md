@@ -1,6 +1,5 @@
 ---
 name: bug-hunt-swarm
-name_ar: "سرب صيد الأخطاء"
 description: >-
   Finds the cause of a hard bug by running several read-only subagents in
   parallel, each attacking it from a different angle (change history, code path,
@@ -16,7 +15,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - debugging
   - multi-agent
@@ -27,15 +25,11 @@ examples:
   - Use bug hunt swarm for this task
   - Help me apply bug hunt swarm to my current project
 name_zh: "多智能体并行排查 Bug"
-description_ar: "يعثر على سبب خطأ صعب عبر تشغيل عدة وكلاء فرعيين للقراءة فقط بالتوازي، كل منهم يهاجمه من زاوية مختلفة (تاريخ التغيير، مسار الكود، البيانات والحالة، البيئة، إعادة الإنتاج)، ثم يفحص أدلتهم ويرتب الفرضيات ويحدد التجربة الواحدة التي تؤكد الفرضية الرائدة. يشخّص ولا يصلح. تُستخدم عندما يقول أحدهم «hunt this bug with multiple agents» أو «swarm on this regression» أو «investigate in parallel» أو «find the root cause»، أو عندما يكون الفشل متقطعًا أو يعبر المكوّنات أو قاوم النظرة الأولى."
 description_zh: >-
   同时派出多个只读子智能体从变更历史、代码路径、数据状态、环境和复现等角度并行调查疑难 bug，再交叉核验证据、排序假设并指出最关键的验证实验，只做诊断不改代码。
 examples_zh:
   - "这个回归问题查了半天没头绪，派几个智能体并行找根因"
   - "这个测试只在 CI 里偶发失败，帮我并行排查可能的原因并给出验证实验"
-examples_ar:
-  - "استخدم سرب صيد الأخطاء لهذه المهمة"
-  - "ساعدني في تطبيق سرب صيد الأخطاء على مشروعي الحالي"
 ---
 
 # Bug Hunt Swarm

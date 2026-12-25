@@ -1,6 +1,5 @@
 ---
 name: "acm-sigplan-conference-on-object-oriented-programming-systems-languages-and-applications"
-name_ar: "مؤتمر OOPSLA"
 description: >-
   Use when targeting ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications (OOPSLA) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for programming languages.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - acm
   - sigplan
@@ -23,14 +21,10 @@ examples:
   - Use acm sigplan conference on object oriented programming systems languages and applications for this task
   - Help me apply acm sigplan conference on object oriented programming systems languages and applications to my current project
 name_zh: "ACM SIGPLAN OOPSLA 会议匹配"
-description_ar: "يُستخدم عند استهداف ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications (OOPSLA) أو تقرير مدى ملاءمة مخطوطة علوم حاسوب لهذا المحفل. يضبط ملاءمة المؤتمر، والتأطير، وعتبة الأدلة، وفحوص دورة التقديم، وموقف الرد، ومخاطر الرفض السريع (desk-reject) للغات البرمجة."
 description_zh: "面向 ACM SIGPLAN OOPSLA，评估编程语言、语言设计、类型、验证与实证 PL 等方向的稿件是否匹配，看重语言或工具贡献及有说服力的语义或实证支撑，并提供投稿周期、审稿回复等策略。"
 examples_zh:
   - "这篇类型系统论文更适合 OOPSLA 还是 POPL？"
   - "帮我对照 OOPSLA 的定位检查稿件的贡献和证据"
-examples_ar:
-  - "استخدم مؤتمر OOPSLA لهذه المهمة"
-  - "ساعدني في تطبيق مؤتمر OOPSLA على مشروعي الحالي"
 ---
 
 # ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications (OOPSLA)

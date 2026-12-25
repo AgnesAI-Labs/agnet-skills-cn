@@ -1,6 +1,5 @@
 ---
 name: "icml-review-process"
-name_ar: "عملية مراجعة ICML"
 description: >-
   Use when explaining or diagnosing the ICML review process, including OpenReview, reciprocal reviewing, reviewer/AC behavior, review dimensions, author response, one-round discussion, LLM-review policy, ethics flags, and public review records.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - icml
   - review
@@ -18,14 +16,10 @@ examples:
   - Use icml review process for this task
   - Help me apply icml review process to my current project
 name_zh: "ICML 审稿流程"
-description_ar: "استخدمه عند شرح أو تشخيص عملية مراجعة ICML، بما في ذلك OpenReview، والمراجعة التبادلية، وسلوك المراجع/AC، وأبعاد المراجعة، ورد المؤلف، ونقاش الجولة الواحدة، وسياسة مراجعة LLM، وأعلام الأخلاقيات، وسجلات المراجعة العامة."
 description_zh: "解释和诊断 ICML 审稿流程：OpenReview 双盲、互惠审稿、审稿人与领域主席的行为、评审维度、作者回复、讨论轮次、大模型评审政策、伦理标记与公开评审记录；ICML 2027 还新增两阶段流程，由领域主席决定是否进入完整评审，初审拒稿由高级领域主席确认。"
 examples_zh:
   - "ICML 2027 新增了 AC 初审阶段，我的摘要和第一页该怎么写才能避免一审被拒？"
   - "ICML 的评审记录会公开，审稿人提到伦理问题会怎么处理？"
-examples_ar:
-  - "استخدم عملية مراجعة ICML لهذه المهمة"
-  - "ساعدني في تطبيق عملية مراجعة ICML على مشروعي الحالي"
 ---
 
 # ICML Review Process

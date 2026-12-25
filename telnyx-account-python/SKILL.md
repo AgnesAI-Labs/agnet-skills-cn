@@ -1,6 +1,5 @@
 ---
 name: "telnyx-account-python"
-name_ar: "الحساب — Python SDK"
 description: >-
   Manage account balance, payments, invoices, webhooks, and view audit logs and detail records. This skill provides Python SDK examples.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - account
@@ -18,14 +16,10 @@ examples:
   - Use telnyx account python for this task
   - Help me apply telnyx account python to my current project
 name_zh: "Telnyx 账户账单与审计（Python）"
-description_ar: "أدِر رصيد الحساب والمدفوعات والفواتير وwebhooks، واعرض سجلات التدقيق وسجلات التفاصيل. توفّر هذه المهارة أمثلة Python SDK."
 description_zh: "使用 Telnyx Python SDK 操作账户余额、付款、发票、webhook 设置，并读取审计日志与明细记录。"
 examples_zh:
   - "用 Python SDK 拉取 Telnyx 账户余额和月度明细记录"
   - "用 Python 给 Telnyx 账户添加新的 webhook 端点"
-examples_ar:
-  - "استخدم الحساب — Python SDK لهذه المهمة"
-  - "ساعدني في تطبيق الحساب — Python SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

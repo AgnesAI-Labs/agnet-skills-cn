@@ -1,6 +1,5 @@
 ---
 name: "jleo-identification"
-name_ar: "التحديد — JLEO"
 description: >-
   Use when the identification argument is the bottleneck for an empirical Journal of Law, Economics, and Organization (JLEO) manuscript — institutional/organizational causal designs (reforms, institutional variation, court/committee/case assignment, governance-form choice). Stress-tests the design to JLEO's institutional bar; it does not build the theory model (jleo-theory-model).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jleo
   - identification
@@ -17,14 +15,10 @@ examples:
   - Use jleo identification for this task
   - Help me apply jleo identification to my current project
 name_zh: "《Journal of Law, Economics, and Organization》识别策略"
-description_ar: "استخدمها عندما تكون حجة التحديد هي العقبة لمخطوطة تجريبية في Journal of Law, Economics, and Organization (JLEO) — التصاميم السببية المؤسسية/التنظيمية (الإصلاحات، والتباين المؤسسي، وإسناد المحكمة/اللجنة/القضية، واختيار شكل الحوكمة). تختبر التصميم مقابل معيار JLEO المؤسسي؛ ولا تبني النموذج النظري (jleo-theory-model)."
 description_zh: "根据 JLEO 的制度分析标准检验实证识别：制度改革、制度差异、法院或委员会的案件分配、治理形式选择等设计，尤其处理自选择治理与 TWFE 异质性处理。"
 examples_zh:
   - "企业自己选择治理形式，帮我处理这个 JLEO 识别里的自选择问题"
   - "这个法院案件分配设计只是声称近乎随机，帮我补上 JLEO 要求的论证"
-examples_ar:
-  - "استخدم التحديد — JLEO لهذه المهمة"
-  - "ساعدني في تطبيق التحديد — JLEO على مشروعي الحالي"
 ---
 
 # Identification Strategy (jleo-identification)

@@ -1,6 +1,5 @@
 ---
 name: "ase-supplementary"
-name_ar: "الملحق التكميلي في ASE"
 description: >-
   Use when deciding what belongs in the 10-page ASE (IEEE/ACM Automated Software Engineering) paper body versus the artifact and supplementary material, splitting content by decision-criticality so nothing that decides acceptance lives outside the reviewed pages under the 10+2 budget.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ase
   - supplementary
@@ -17,14 +15,10 @@ examples:
   - Use ase supplementary for this task
   - Help me apply ase supplementary to my current project
 name_zh: "ASE 补充材料"
-description_ar: "يُستخدم عند تحديد ما ينتمي إلى متن ورقة ASE (IEEE/ACM Automated Software Engineering) المكوّن من 10 صفحات مقابل المصنوع والمادة التكميلية، مع تقسيم المحتوى بحسب الحسم في القرار بحيث لا يبقى شيء يقرر القبول خارج الصفحات المراجَعة ضمن ميزانية 10+2."
 description_zh: "在 ASE 的 10 页正文与产物、补充材料之间做取舍，按是否影响录用决定划分内容：决定性的任务、技术、真实对象结果、基线和消融必须留在正文，而配置、完整结果表、原始日志和模型输出放入产物或补充。"
 examples_zh:
   - "ASE 正文只有 10 页，帮我判断哪些结果必须留在正文、哪些可以放进产物"
   - "我的 ASE 论文想把部分基线对比放进补充材料，这样会不会影响评审？"
-examples_ar:
-  - "استخدم الملحق التكميلي في ASE لهذه المهمة"
-  - "ساعدني في تطبيق الملحق التكميلي في ASE على مشروعي الحالي"
 ---
 
 # ASE Supplementary

@@ -1,6 +1,5 @@
 ---
 name: "studies-of-financial-economics"
-name_ar: "دراسات الاقتصاد المالي"
 description: >-
   Use when targeting 《金融经济学研究》(Studies of Financial Economics — 广东金融学院主办、双向匿名评审、不收版面费的金融学术双月刊) or deciding whether a Chinese finance/econ manuscript fits this journal. Encodes the journal's fit, framing, fee-free policy, word-count/abstract house style, official採编-system submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - studies
   - financial
@@ -18,14 +16,10 @@ examples:
   - Use studies of financial economics for this task
   - Help me apply studies of financial economics to my current project
 name_zh: "《金融经济学研究》期刊匹配"
-description_ar: "استخدمه عند استهداف 《金融经济学研究》(Studies of Financial Economics — مجلة أكاديمية مالية كل شهرين تصدرها كلية قوانغدونغ للتمويل، بمراجعة مزدوجة مجهولة الهوية ودون رسوم نشر) أو تقرير ما إذا كانت مخطوطة صينية في التمويل/الاقتصاد تناسب هذه المجلة. يرمّز ملاءمة المجلة وتأطيرها وسياسة عدم الرسوم وأسلوب عدد الكلمات/الملخص وإعادة الفحص الرسمي للتقديم في نظام التحرير والرفض المكتبي."
 description_zh: "评估金融或经济稿件是否适合投《金融经济学研究》：覆盖资产定价、公司金融、金融风险与金融制度等方向，说明该刊不收版面费、双向匿名评审及体例要求，并评估问题明确性、识别策略和直接拒稿风险。"
 examples_zh:
   - "这篇关于金融风险传染的中文论文适合投《金融经济学研究》吗"
   - "帮我按《金融经济学研究》的选题偏好和匿名评审要求核对投稿准备"
-examples_ar:
-  - "استخدم دراسات الاقتصاد المالي لهذه المهمة"
-  - "ساعدني في تطبيق دراسات الاقتصاد المالي على مشروعي الحالي"
 ---
 
 # 《金融经济学研究》投稿（studies-of-financial-economics）

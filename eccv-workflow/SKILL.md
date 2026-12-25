@@ -1,6 +1,5 @@
 ---
 name: "eccv-workflow"
-name_ar: "سير عمل ECCV"
 description: >-
   Use when running an ECCV campaign end to end — the even-year calendar from February registration to the September conference, the retargeting triangle to CVPR and ICCV seen from the ECCV seat, where the 2026 cycle stands today, and backward planning a 2028 submission from the March deadline.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - eccv
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use eccv workflow for this task
   - Help me apply eccv workflow to my current project
 name_zh: "ECCV 项目流程"
-description_ar: "استخدمها عند تشغيل حملة ECCV من البداية إلى النهاية — تقويم السنوات الزوجية من تسجيل فبراير إلى مؤتمر سبتمبر، ومثلث إعادة الاستهداف إلى CVPR وICCV من منظور ECCV، وموقع دورة 2026 اليوم، والتخطيط العكسي لتقديم 2028 من موعد مارس."
 description_zh: "从项目角度管理 ECCV 投稿：偶数年 2 月注册到 9 月会议的日程、从 ECCV 视角看 CVPR 与 ICCV 的改投三角、2026 周期当前进度，以及从 3 月截稿倒排 2028 年投稿计划。"
 examples_zh:
   - "帮我从 ECCV 3 月截稿倒排一份 2028 年的投稿时间表"
   - "如果这次 ECCV 来不及，按 ECCV 的日程改投 CVPR 或 ICCV 分别要等多久？"
-examples_ar:
-  - "استخدم سير عمل ECCV لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل ECCV على مشروعي الحالي"
 ---
 
 # ECCV Workflow

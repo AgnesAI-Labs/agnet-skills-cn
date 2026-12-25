@@ -1,6 +1,5 @@
 ---
 name: "acm-sigcomm"
-name_ar: "ACM SIGCOMM"
 description: >-
   Use when targeting ACM SIGCOMM (SIGCOMM) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for networking flagship.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - acm
   - sigcomm
@@ -17,14 +15,10 @@ examples:
   - Use acm sigcomm for this task
   - Help me apply acm sigcomm to my current project
 name_zh: "ACM SIGCOMM 会议匹配"
-description_ar: "يُستخدم عند استهداف ACM SIGCOMM (SIGCOMM) أو تقرير مدى ملاءمة مخطوطة علوم حاسوب لهذا المحفل. يضبط ملاءمة المؤتمر، والتأطير، وعتبة الأدلة، وفحوص دورة التقديم، وموقف الرد، ومخاطر الرفض السريع (desk-reject) للشبكات (الحدث الرائد)."
 description_zh: "计算机网络、互联网测量、协议、数据中心、拥塞控制与网络系统论文投 ACM SIGCOMM 的匹配评估：要求清晰的问题定义与可信规模下的测量或实现证据，并提供定位框架、证据标准、投稿周期核查、审稿回复策略与桌拒风险。"
 examples_zh:
   - "我这篇数据中心拥塞控制论文投 SIGCOMM 合适吗？"
   - "帮我按 SIGCOMM 的标准重构这篇网络系统论文的问题陈述和规模评估"
-examples_ar:
-  - "استخدم ACM SIGCOMM لهذه المهمة"
-  - "ساعدني في تطبيق ACM SIGCOMM على مشروعي الحالي"
 ---
 
 # ACM SIGCOMM (SIGCOMM)

@@ -1,6 +1,5 @@
 ---
 name: "applied-energy"
-name_ar: "Applied Energy"
 description: >-
   Use when targeting Applied Energy or deciding whether a systems-level energy manuscript fits this venue. Encodes the journal's fit, the systems-scope-and-quantified-impact bar, modeling and assessment rigor, house style, the systems-vs-single-device routing, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - applied
   - energy
@@ -17,14 +15,10 @@ examples:
   - Use applied energy for this task
   - Help me apply applied energy to my current project
 name_zh: "《Applied Energy》期刊匹配"
-description_ar: "يُستخدم عند استهداف Applied Energy أو تحديد ما إذا كانت مخطوطة طاقة على مستوى الأنظمة تناسب هذا المنبر. يضم معايير الملاءمة للمجلة ومعيار نطاق الأنظمة والأثر الكمي وصارمة النمذجة والتقييم والأسلوب الداخلي وتوجيه الأنظمة مقابل الجهاز الواحد وإعادة التحقق الرسمية قبل التقديم واستدلالات الرفض المكتبي."
 description_zh: "判断能源研究是否适合投《Applied Energy》：该刊强调系统层面而非单一器件的贡献，要求可量化的能源、经济与环境影响；覆盖建模与评估严谨性、写作风格、系统研究与单器件研究的分流、投稿前官方核对和初审拒稿风险。"
 examples_zh:
   - "我这篇电极材料论文投 Applied Energy 会不会因为太偏器件被拒，该怎么改写成系统层面？"
   - "帮我看这篇能源系统优化稿子够不够 Applied Energy 的量化影响和系统贡献标准"
-examples_ar:
-  - "استخدم Applied Energy لهذه المهمة"
-  - "ساعدني في تطبيق Applied Energy على مشروعي الحالي"
 ---
 
 # Applied Energy (applied-energy)

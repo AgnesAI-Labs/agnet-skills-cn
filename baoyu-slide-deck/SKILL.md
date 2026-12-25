@@ -9,17 +9,10 @@ description_zh: 从内容生成整套幻灯片图片
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-description_ar: "يولّد صور عروض تقديمية احترافية من المحتوى. ينشئ مخططات مع تعليمات الأسلوب ثم يولّد صور الشرائح الفردية. يُستخدم عندما يطلب المستخدم «إنشاء شرائح» أو «إعداد عرض تقديمي» أو «توليد عرض» أو «PPT»."
-name_ar: "إنشاء الشرائح BaoYu"
-category_name_ar: "التصميم والإبداع"
 examples_zh:
   - 把这份材料做成一套幻灯片
   - 生成 10 页分享用的演示图
   - 把这篇文章转成演示稿
-examples_ar:
-  - "حوّل هذه المواد إلى عرض شرائح"
-  - "ولّد عرضًا من 10 صفحات لمحادثة"
-  - "حوّل هذا المقال إلى شرائح عرض"
 examples:
   - Turn this material into a slide deck
   - Generate a 10-page deck for a talk

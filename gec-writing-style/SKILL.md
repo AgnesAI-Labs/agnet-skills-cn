@@ -1,6 +1,5 @@
 ---
 name: "gec-writing-style"
-name_ar: "أسلوب كتابة GEC"
 description: >-
   Use when drafting or polishing the prose of a Global Environmental Change (GEC) manuscript so it reads for an interdisciplinary, policy-relevant audience within the word and abstract caps. GEC values clarity and rigor that travel across disciplines. Polishes the writing; it does not draft the analysis.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - gec
   - style
@@ -17,14 +15,10 @@ examples:
   - Use gec writing style for this task
   - Help me apply gec writing style to my current project
 name_zh: "《Global Environmental Change》写作风格"
-description_ar: "يُستخدم عند صياغة نثر مخطوطة Global Environmental Change (GEC) أو تحسينه بحيث يُقرأ لجمهور متعدد التخصصات وذو صلة بالسياسات ضمن حدود الكلمات والملخص. تقدّر GEC الوضوح والصرامة القابلين للانتقال بين التخصصات. يحسّن الكتابة؛ ولا يصوغ التحليل."
 description_zh: "打磨 Global Environmental Change 稿件文字，使其在字数与摘要上限内被环境社会科学、治理、经济、地理和自然科学读者读懂，避免术语堆砌并让跨学科读者跟上论证。"
 examples_zh:
   - "帮我把 GEC 稿件的引言改得不堆术语、让治理和自然科学的审稿人都能读懂"
   - "这篇 Global Environmental Change 研究论文超了 8000 词，帮我压缩到上限内"
-examples_ar:
-  - "استخدم أسلوب كتابة GEC لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب كتابة GEC على مشروعي الحالي"
 ---
 
 # Writing Style (gec-writing-style)

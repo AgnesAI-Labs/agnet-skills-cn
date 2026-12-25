@@ -1,6 +1,5 @@
 ---
 name: "cogpsych-topic-selection"
-name_ar: "اختيار الموضوع"
 description: >-
   Use when deciding whether a cognition project fits Cognitive Psychology (Elsevier) and what contribution shape to target. The journal favors longer, integrative, model-driven work that produces a substantial theoretical advance — not a single isolated effect. Frames the question and the model-or-theory payoff; it does not collect data.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cogpsych
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use cogpsych topic selection for this task
   - Help me apply cogpsych topic selection to my current project
 name_zh: "《Cognitive Psychology》选题定位"
-description_ar: "استخدمه عند تقرير ما إذا كان مشروع إدراكي يناسب Cognitive Psychology (Elsevier) وشكل المساهمة المستهدف. تفضل المجلة الأعمال الطويلة التكاملية القائمة على النماذج التي تحقق تقدماً نظرياً جوهرياً — لا تأثيراً منفرداً معزولاً. يؤطر السؤال وعائد النموذج أو النظرية؛ ولا يجمع بيانات."
 description_zh: "判断认知心理学项目是否适合投 Cognitive Psychology：该刊偏好较长的整合性、模型驱动研究，需要多实验项目配合形式模型带来实质理论推进，而不是单个孤立效应；帮助确定贡献形态。"
 examples_zh:
   - "我这个只有单个效应的小实验适合投 Cognitive Psychology 吗？帮我评估"
   - "帮我判断这个认知项目要不要补形式模型才能达到 Cognitive Psychology 的理论推进门槛"
-examples_ar:
-  - "استخدم اختيار الموضوع لهذه المهمة"
-  - "ساعدني في تطبيق اختيار الموضوع على مشروعي الحالي"
 ---
 
 # Topic Selection & Fit (cogpsych-topic-selection)

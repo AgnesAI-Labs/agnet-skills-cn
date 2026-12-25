@@ -1,6 +1,5 @@
 ---
 name: mkdocs
-name_ar: "MkDocs"
 description: >-
   MkDocs is a Python static site generator that builds a documentation site from
   Markdown files and one mkdocs.yml, most often with the Material for MkDocs
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 tags:
   - documentation
   - python
@@ -25,15 +23,11 @@ examples:
   - Use mkdocs for this task
   - Help me apply mkdocs to my current project
 name_zh: "MkDocs 文档站"
-description_ar: "MkDocs مولّد مواقع ثابتة بـ Python يبني موقع توثيق من ملفات Markdown وملف mkdocs.yml واحد، غالبًا بسمة Material for MkDocs. استخدمه عندما يطلب المستخدم إنشاء توثيق مشروع، أو تهيئة سمات MkDocs، أو إضافة بحث وتنقل، أو تخصيص امتدادات Markdown، أو نشر التوثيق إلى GitHub Pages، أو توثيق الإصدارات عبر mike، أو الاختيار بين MkDocs 1.x وMaterial for MkDocs وخلفه Zensical."
 description_zh: >-
   用 Python 的 MkDocs 从 Markdown 文件和一份 mkdocs.yml 构建静态文档站点，常搭配 Material for MkDocs 主题，涵盖主题与搜索导航配置、Markdown 扩展、GitHub Pages 部署和 mike 多版本管理。
 examples_zh:
   - "帮我把 docs 目录用 MkDocs 和 Material 主题生成一个带搜索导航的文档站"
   - "用 mike 给 MkDocs 文档配置多版本并部署到 GitHub Pages"
-examples_ar:
-  - "استخدم MkDocs لهذه المهمة"
-  - "ساعدني في تطبيق MkDocs على مشروعي الحالي"
 ---
 
 # MkDocs — Python Documentation Generator

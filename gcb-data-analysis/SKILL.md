@@ -1,6 +1,5 @@
 ---
 name: "gcb-data-analysis"
-name_ar: "تحليل البيانات لمجلة GCB"
 description: >-
   Use when executing and reporting the analysis for a Global Change Biology (GCB) manuscript — mixed/hierarchical models, time-series and spatial analysis, meta-analysis, and model evaluation with honest uncertainty. GCB reviewers and data archiving demand reproducible, well-quantified inference. Guides analysis norms; it does not fabricate results.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - gcb
   - data
@@ -18,14 +16,10 @@ examples:
   - Use gcb data analysis for this task
   - Help me apply gcb data analysis to my current project
 name_zh: "《Global Change Biology》数据分析"
-description_ar: "يُستخدم عند تنفيذ وتقرير التحليل لمخطوطة في Global Change Biology (GCB) — النماذج المختلطة/الهرمية، والتحليل الزمني والمكاني، والتحليل التلوي، وتقييم النماذج مع عدم يقين صادق. يطلب محررو GCB وأرشفة البيانات استدلالًا قابلًا للتكرار ومحددًا كميًا جيدًا. يرشد إلى معايير التحليل؛ ولا يختلق النتائج."
 description_zh: "指导 Global Change Biology 稿件的分析执行与报告：混合与分层模型、时间序列和空间分析、整合分析与模型评估，强调诚实的不确定性量化和因数据代码公开归档而必需的可复现性。"
 examples_zh:
   - "我的 GCB 稿件用了嵌套样地数据，该选什么混合模型并报告哪些不确定性？"
   - "帮我按 GCB 审稿人期待检查整合分析的效应量和可复现流程"
-examples_ar:
-  - "استخدم تحليل البيانات لمجلة GCB لهذه المهمة"
-  - "ساعدني في تطبيق تحليل البيانات لمجلة GCB على مشروعي الحالي"
 ---
 
 # Data Analysis (gcb-data-analysis)

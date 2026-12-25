@@ -1,6 +1,5 @@
 ---
 name: "telnyx-oauth-go"
-name_ar: "OAuth — Go SDK"
 description: >-
   Implement OAuth 2.0 authentication flows for Telnyx API access. This skill provides Go SDK examples.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - oauth
@@ -18,14 +16,10 @@ examples:
   - Use telnyx oauth go for this task
   - Help me apply telnyx oauth go to my current project
 name_zh: "Telnyx OAuth 2.0 认证（Go）"
-description_ar: "نفّذ تدفقات مصادقة OAuth 2.0 للوصول إلى Telnyx API. توفّر هذه المهارة أمثلة Go SDK."
 description_zh: "基于 Telnyx Go SDK，实现 Telnyx API 的 OAuth 2.0 认证流程，获取和刷新访问令牌并用于 API 调用，附带请求构造与限流、校验、鉴权错误处理写法。"
 examples_zh:
   - "用 Go SDK 实现 Telnyx API 的 OAuth 2.0 取令牌和刷新流程"
   - "用 Go SDK，帮我排查 OAuth 访问令牌过期后调用 Telnyx API 返回 401 的问题"
-examples_ar:
-  - "استخدم OAuth — Go SDK لهذه المهمة"
-  - "ساعدني في تطبيق OAuth — Go SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

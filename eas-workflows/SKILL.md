@@ -1,23 +1,17 @@
 ---
 name: eas-workflows
-name_ar: "سير عمل EAS"
 name_zh: "EAS 工作流编写"
-description_ar: "يساعد في فهم ملفات YAML لسير عمل EAS وكتابتها لمشاريع Expo. استخدم هذه المهارة عندما يسأل المستخدم عن CI/CD أو سير العمل في سياق Expo أو EAS، أو يذكر .eas/workflows/، أو يريد مساعدة في خطوط بناء EAS أو أتمتة النشر."
 description: Helps understand and write EAS workflow YAML files for Expo projects. Use this skill when the user asks about CI/CD or workflows in an Expo or EAS context, mentions .eas/workflows/, or wants help with EAS build pipelines or deployment automation.
 description_zh: "理解并编写 Expo 项目的 EAS workflow YAML：.eas/workflows/ 目录、构建流水线与部署自动化。在 Expo/EAS 上下文里问 CI/CD 或工作流时使用。"
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 examples:
   - "Write an EAS workflow for release builds"
   - "What jobs can this workflow run?"
 examples_zh:
   - "给发布构建写一条 EAS 工作流"
   - "这条工作流能跑哪些任务？"
-examples_ar:
-  - "اكتب سير عمل EAS لبناءات الإصدار"
-  - "ما المهام التي يمكن لهذا السير تشغيلها؟"
 author: Expo
 version: 1.0.0
 tags:

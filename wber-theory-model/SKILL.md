@@ -1,6 +1,5 @@
 ---
 name: "wber-theory-model"
-name_ar: "النموذج النظري في WBER"
 description: >-
   Use when a development model is needed to interpret an empirical result or to run a policy counterfactual for a The World Bank Economic Review (WBER) manuscript, or when deciding whether a formal model is needed at all. Disciplines the model-to-data link and the counterfactual; it does not run estimation or write prose.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - wber
   - theory
@@ -18,14 +16,10 @@ examples:
   - Use wber theory model for this task
   - Help me apply wber theory model to my current project
 name_zh: "《The World Bank Economic Review》理论模型"
-description_ar: "يُستخدم عندما يلزم نموذج تنموي لتفسير نتيجة تجريبية أو تشغيل سيناريو مضاد للسياسة لمخطوطة في The World Bank Economic Review (WBER)، أو عند تحديد ما إذا كان النموذج الصوري مطلوبًا أصلًا. ينظّم الصلة بين النموذج والبيانات والسيناريو المضاد؛ ولا يجري التقدير ولا يكتب النثر."
 description_zh: "当 WBER 稿件需要发展模型来解释实证结果或做政策反事实，或需要判断是否真的要有正式模型时，技能会厘清从模型到数据的对应关系和反事实设计，并检查模型是否只是装饰；不代跑估计或撰写正文。"
 examples_zh:
   - "我的实证结果需要配一个理论模型来解释机制吗，WBER 审稿人会期待什么？"
   - "帮我检查 WBER 论文里的模型是不是装饰性的，政策反事实该怎么设定？"
-examples_ar:
-  - "استخدم النموذج النظري في WBER لهذه المهمة"
-  - "ساعدني في تطبيق النموذج النظري في WBER على مشروعي الحالي"
 ---
 
 # Theory and Model Craft (wber-theory-model)

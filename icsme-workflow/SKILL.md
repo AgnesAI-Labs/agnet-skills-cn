@@ -1,6 +1,5 @@
 ---
 name: "icsme-workflow"
-name_ar: "سير عمل ICSME"
 description: >-
   Use when planning an IEEE ICSME project timeline from venue and track choice through abstract registration, paper submission, the early-decision cut and author-response rebuttal, notification, IEEE Xplore camera-ready, the ROSE-Festival artifact evaluation, and presentation, with backward-planning offsets for a maintenance/evolution paper and honest handling of the single-annual-round calendar.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - icsme
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use icsme workflow for this task
   - Help me apply icsme workflow to my current project
 name_zh: "ICSME 项目流程"
-description_ar: "استخدمه عند تخطيط الجدول الزمني لمشروع IEEE ICSME من اختيار المنصة والمسار عبر تسجيل الملخص وتقديم الورقة والقطع بالقرار المبكر ورد المؤلف، والإشعار، ونسخة IEEE Xplore النهائية، وتقييم مواد مهرجان ROSE، والعرض، مع إزاحات تخطيط عكسي لورقة صيانة/تطور والتعامل الصادق مع تقويم الجولة السنوية الواحدة."
 description_zh: "为 ICSME 投稿做项目时间管理：从选轨道、摘要注册、全文提交、早期筛选和作者答复、录用通知、IEEE Xplore 最终版到 ROSE Festival 产物评估和现场报告，并按每年一轮、没有大修的特点倒排维护演化论文的工作。"
 examples_zh:
   - "帮我按 ICSME 的年度单轮日历给这篇维护演化论文倒排计划"
   - "ICSME 投稿被拒后没有大修机会，重新提交前该重点补哪些东西？"
-examples_ar:
-  - "استخدم سير عمل ICSME لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل ICSME على مشروعي الحالي"
 ---
 
 # ICSME Workflow

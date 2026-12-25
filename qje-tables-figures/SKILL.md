@@ -1,6 +1,5 @@
 ---
 name: "qje-tables-figures"
-name_ar: "جداول وأشكال QJE"
 description: >-
   Use when finalizing the main exhibits of a Quarterly Journal of Economics (QJE) manuscript — making the paper figure-forward, with clean tables and self-contained notes that read well in QJE's single-PDF, author-date format. Designs exhibits; it does not run new analysis.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - qje
   - tables
@@ -18,14 +16,10 @@ examples:
   - Use qje tables figures for this task
   - Help me apply qje tables figures to my current project
 name_zh: "《Quarterly Journal of Economics》图表制作"
-description_ar: "استخدمها عند إنهاء العروض الرئيسية لمخطوطة في Quarterly Journal of Economics (QJE) — جعل الورقة قائمة على الأشكال مع جداول نظيفة وملاحظات مكتفية ذاتياً تُقرأ جيداً بتنسيق PDF الواحد وأسلوب المؤلف-التاريخ لدى QJE. تصمم العروض؛ ولا تُجري تحليلاً جديداً."
 description_zh: "按《Quarterly Journal of Economics》（QJE）偏重图示的呈现风格打磨正文主表主图：把核心结果做成一眼可读的图，清理表格并补全自含式注释，使图表适配该刊单 PDF、作者—年份格式的排版。只设计图表，不进行新的分析。"
 examples_zh:
   - "帮我把 QJE 论文的主表改成趋势图，并补全图注和置信区间"
   - "QJE 喜欢图表放正文，我的表格注释该怎么改写才自含？"
-examples_ar:
-  - "استخدم جداول وأشكال QJE لهذه المهمة"
-  - "ساعدني في تطبيق جداول وأشكال QJE على مشروعي الحالي"
 ---
 
 # Tables & Figures (qje-tables-figures)

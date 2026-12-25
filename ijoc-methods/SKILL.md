@@ -1,6 +1,5 @@
 ---
 name: "ijoc-methods"
-name_ar: "مناهج IJOC"
 description: >-
   Use when the method choice, baselines, and computational-experiment design need alignment for an INFORMS Journal on Computing (IJOC) manuscript — before the experiments are run at scale. Designs a fair, reproducible experimental protocol; it does not write the algorithm proofs (see ijoc-theory-development).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ijoc
   - methods
@@ -17,14 +15,10 @@ examples:
   - Use ijoc methods for this task
   - Help me apply ijoc methods to my current project
 name_zh: "《INFORMS Journal on Computing》方法设计"
-description_ar: "استخدمه عندما يحتاج اختيار المنهج وخطوط الأساس وتصميم التجربة الحسابية إلى مواءمة لمخطوطة في INFORMS Journal on Computing (IJOC) — قبل تشغيل التجارب على نطاق واسع. يصمم بروتوكولًا تجريبيًا عادلًا وقابلًا للتكرار؛ ولا يكتب إثباتات الخوارزمية (انظر ijoc-theory-development)."
 description_zh: "在跑大规模实验前为 INFORMS Journal on Computing（IJOC）稿件协调方法选择、基线和计算实验设计，覆盖测试实例、调参、硬件、指标与公平性，设计可复现的实验协议，不写算法证明。"
 examples_zh:
   - "按 IJOC 的公平性标准检查我的实验协议，基线和时间限制是否对等"
   - "帮我设计一份 IJOC 稿件能用的实验协议，包括实例、指标和调参规则"
-examples_ar:
-  - "استخدم مناهج IJOC لهذه المهمة"
-  - "ساعدني في تطبيق مناهج IJOC على مشروعي الحالي"
 ---
 
 # Method & Experimental Design (ijoc-methods)

@@ -1,6 +1,5 @@
 ---
 name: "jms-literature-positioning"
-name_ar: "تحديد الموقع في الأدبيات — JMS"
 description: >-
   Use when positioning the contribution against the literature for a Journal of Management Studies (JMS) manuscript — locating the paper in a named theoretical conversation and showing what it adds. Stakes the contribution; it does not build the mechanism (jms-theory-development) or write the closing contribution paragraph (jms-contribution-framing).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jms
   - literature
@@ -18,14 +16,10 @@ examples:
   - Use jms literature positioning for this task
   - Help me apply jms literature positioning to my current project
 name_zh: "《Journal of Management Studies》文献定位"
-description_ar: "استخدمها عند تحديد موقع المساهمة مقابل الأدبيات لمخطوطة Journal of Management Studies (JMS) — بوضع الورقة في حوار نظري مسمى وإظهار ما تضيفه. تثبت المساهمة؛ ولا تبني الآلية (jms-theory-development) ولا تكتب فقرة المساهمة الختامية (jms-contribution-framing)."
 description_zh: "定位《Journal of Management Studies》（JMS）稿件在有名字的理论对话中的位置，说明它到底在推进哪场争论。针对按时间罗列文献的“驼队式”综述和“我们首次提出”式的过度包装给出改写方向，让不同子领域的审稿人都认同归属。"
 examples_zh:
   - "审稿人说我的文献综述像按时间排的流水账，帮我改成有针对性的对话定位"
   - "两个子领域的审稿人对这篇文章该归入哪个文献争议不下，怎么在定位里兼顾"
-examples_ar:
-  - "استخدم تحديد الموقع في الأدبيات — JMS لهذه المهمة"
-  - "ساعدني في تطبيق تحديد الموقع في الأدبيات — JMS على مشروعي الحالي"
 ---
 
 # Literature Positioning (jms-literature-positioning)

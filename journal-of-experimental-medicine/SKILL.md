@@ -1,6 +1,5 @@
 ---
 name: "journal-of-experimental-medicine"
-name_ar: "دليل التقديم إلى مجلة الطب التجريبي (JEM)"
 description: >-
   Use when targeting Journal of Experimental Medicine (JEM) or deciding whether an immunology or experimental medicine manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - experimental
@@ -18,14 +16,10 @@ examples:
   - Use journal of experimental medicine for this task
   - Help me apply journal of experimental medicine to my current project
 name_zh: "《Journal of Experimental Medicine》期刊匹配"
-description_ar: "استخدم هذه المهارة عند استهداف مجلة الطب التجريبي (JEM) أو عند تحديد ما إذا كانت مخطوطة في علم المناعة أو الطب التجريبي تناسب هذه المجلة. تضمّن ملاءمة المجلة، وصياغة الإطار، ومعيار المنهج والأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، ومبادئ الرفض المكتبي."
 description_zh: "面向免疫学与实验医学研究，判断稿件是否适合投 Journal of Experimental Medicine（JEM），重点看免疫机制、宿主病原互作、造血与疾病免疫生物学的机制深度，并提示体例要求、投稿复核和直接拒稿风险。"
 examples_zh:
   - "帮我判断这篇巨噬细胞机制研究适不适合 Journal of Experimental Medicine"
   - "投 JEM 前看看免疫机制的深度够不够、体例符合不符合"
-examples_ar:
-  - "استخدم دليل التقديم إلى مجلة الطب التجريبي (JEM) لهذه المهمة"
-  - "ساعدني في تطبيق دليل التقديم إلى مجلة الطب التجريبي (JEM) على مشروعي الحالي"
 ---
 
 # Journal of Experimental Medicine (journal-of-experimental-medicine)

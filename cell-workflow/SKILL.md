@@ -1,6 +1,5 @@
 ---
 name: "cell-workflow"
-name_ar: "سير عمل Cell"
 description: >-
   Use when deciding which cell-* sub-skill to invoke next, or when sequencing a manuscript from significance test through reviewer rebuttal for Cell (Cell Press). Routes — it does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cell
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use cell workflow for this task
   - Help me apply cell workflow to my current project
 name_zh: "《Cell》项目流程"
-description_ar: "تُستخدم عند تقرير أي مهارة فرعية cell-* تستدعيها تاليًا، أو عند تسلسل مخطوطة من اختبار الأهمية حتى رد المراجعين لـ Cell (Cell Press). توجّه — ولا تحل محل — المهارات المتخصصة."
 description_zh: "Cell（Cell Press）稿件生命周期的路由器：根据重要性判断、框架、图表、STAR Methods、写作或审稿回复等阶段指向对应的 cell-* 子技能，不替代专门技能，适合投稿全程拿不准下一步时使用。"
 examples_zh:
   - "我的 Cell 稿子现在卡在框架和图表之间，下一步该用哪个技能？"
   - "从重要性自测到审稿回复，帮我理一遍 Cell 的投稿流程"
-examples_ar:
-  - "استخدم سير عمل Cell لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل Cell على مشروعي الحالي"
 ---
 
 # Cell Workflow Router (cell-workflow)

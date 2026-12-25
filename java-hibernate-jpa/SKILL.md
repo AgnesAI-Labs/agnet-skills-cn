@@ -1,23 +1,17 @@
 ---
 name: java-hibernate-jpa
-name_ar: "Hibernate و JPA"
 name_zh: "Hibernate/JPA 排障"
-description_ar: "تشخيص وإصلاح مشكلات Hibernate ORM / Jakarta Persistence في Java العادي: استعلامات N+1، وأخطاء التحميل المتأخر، وتوليد المعرفات، وequals/hashCode للكيان، والتتابعات، والترقيم الصفحي، والتجميع بالدفعات، والأقفال، والتخزين المؤقت، وLombok على الكيانات، وفروق Hibernate 6/7. يُستخدم عند مراجعة أو كتابة كيانات JPA وخرائطها واستعلاماتها. محايد تجاه الإطار."
 description: "Diagnose and fix Hibernate ORM / Jakarta Persistence problems in plain Java: N+1 queries, lazy loading errors, identifier generation, entity equals/hashCode, cascades, pagination, batching, locking, caching, Lombok on entities, and Hibernate 6/7 differences. Use when reviewing or writing JPA entities, mappings, and queries. Framework-neutral."
 description_zh: "诊断修复纯 Java 中的 Hibernate ORM/Jakarta Persistence 问题：N+1 查询、懒加载报错、主键生成、实体 equals/hashCode、级联、分页、批量、锁与缓存，框架无关。写或评审 JPA 实体与查询时使用。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 examples:
   - "Fix the N+1 queries in our repository"
   - "Diagnose this LazyInitializationException"
 examples_zh:
   - "修一下仓储层的 N+1 查询"
   - "诊断这个懒加载异常"
-examples_ar:
-  - "أصلح استعلامات N+1 في المستودع لدينا"
-  - "شخّص استثناء LazyInitializationException هذا"
 author: GitHub
 version: 1.0.0
 tags:

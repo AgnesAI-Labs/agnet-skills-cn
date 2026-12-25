@@ -1,6 +1,5 @@
 ---
 name: "ecopol-referee-strategy"
-name_ar: "استراتيجية محكّمي Economic Policy"
 description: >-
   Use when preparing an Economic Policy (EP) manuscript for its panel review — the two named discussants and the conference debate that replace standard anonymous refereeing. War-games the discussants; it does not invent evidence or citations.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ecopol
   - referee
@@ -18,14 +16,10 @@ examples:
   - Use ecopol referee strategy for this task
   - Help me apply ecopol referee strategy to my current project
 name_zh: "《Economic Policy》审稿人策略"
-description_ar: "استخدمها عند إعداد مخطوطة Economic Policy (EP) لمراجعتها اللجنية — المناقشان المسمّيان والنقاش في المؤتمر اللذان يحلّان محل التحكيم المجهول المعتاد. تجري حربًا افتراضية مع المناقشين؛ ولا تختلق أدلة أو استشهادات."
 description_zh: "为 Economic Policy 的 panel review 做准备：该刊没有匿名审稿，而是两位具名讨论人加现场辩论，技能帮你预演讨论人质疑、区分会前必改与会后承诺修改的内容，并纠正按匿名审稿准备的做法。"
 examples_zh:
   - "我的论文要在 Economic Policy 会议上报告，帮我预测两位讨论人会怎么质疑"
   - "EP 的评审是两位具名讨论人而不是匿名审稿，我该怎么在会前准备？"
-examples_ar:
-  - "استخدم استراتيجية محكّمي Economic Policy لهذه المهمة"
-  - "ساعدني في تطبيق استراتيجية محكّمي Economic Policy على مشروعي الحالي"
 ---
 
 # Panel & Discussant Strategy (ecopol-referee-strategy)

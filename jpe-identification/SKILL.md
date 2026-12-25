@@ -1,6 +1,5 @@
 ---
 name: "jpe-identification"
-name_ar: "التحديد السببي في JPE"
 description: >-
   Use when the empirical identification strategy is the bottleneck for a Journal of Political Economy (JPE) manuscript — quasi-experimental designs (DID, IV, RDD, event study) or structural estimation. Stress-tests the design and its economic interpretation before drafting tables; it does not write the model from scratch (see jpe-theory-model).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jpe
   - identification
@@ -17,14 +15,10 @@ examples:
   - Use jpe identification for this task
   - Help me apply jpe identification to my current project
 name_zh: "《Journal of Political Economy》因果识别"
-description_ar: "استخدم هذه المهارة عندما تكون استراتيجية التحديد التجريبي عنق الزجاجة لمخطوطة في Journal of Political Economy (JPE) — التصاميم شبه التجريبية (DID، IV، RDD، دراسة الحدث) أو التقدير البنيوي. تختبر التصميم وتفسيره الاقتصادي بإجهاد قبل صياغة الجداول؛ ولا تكتب النموذج من الصفر (راجع jpe-theory-model)."
 description_zh: "当实证识别成为 JPE 政治经济学杂志稿件的瓶颈时，压力测试准实验设计（双重差分、工具变量、断点回归、事件研究）或结构估计，并检查结果的经济学解释是否站得住。"
 examples_zh:
   - "审稿人质疑我的 JPE 稿子的交错双重差分有异质性偏误，帮我重新论证识别"
   - "帮我在投 JPE 前检查工具变量的排他性论证和经济含义"
-examples_ar:
-  - "استخدم التحديد السببي في JPE لهذه المهمة"
-  - "ساعدني في تطبيق التحديد السببي في JPE على مشروعي الحالي"
 ---
 
 # Identification & Economic Interpretation (jpe-identification)

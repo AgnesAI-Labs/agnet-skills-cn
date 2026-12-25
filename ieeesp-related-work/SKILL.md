@@ -1,6 +1,5 @@
 ---
 name: "ieeesp-related-work"
-name_ar: "أعمال IEEE S&P ذات الصلة"
 description: >-
   Use when positioning an IEEE S&P (Oakland) paper against prior literature, including coverage across the four security flagships, concurrent-work and arXiv norms, the resubmission and overlap-disclosure rules, verifying venue attribution via dblp and IEEE Xplore, and anonymity-safe self-citation.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ieeesp
   - related
@@ -18,14 +16,10 @@ examples:
   - Use ieeesp related work for this task
   - Help me apply ieeesp related work to my current project
 name_zh: "IEEE S&P 相关工作"
-description_ar: "استخدمه عند تموضع ورقة IEEE S&P (Oakland) مقابل الأدبيات السابقة، بما في ذلك التغطية عبر الرائدات الأربع للأمان، وأعراف الأعمال المتزامنة وarXiv، وقواعد إعادة التقديم والإفصاح عن التداخل، والتحقق من نسبة المنصة عبر dblp وIEEE Xplore، والاستشهاد الذاتي الآمن للتعمية."
 description_zh: "把 IEEE S&P（Oakland）稿件对准安全领域文献：覆盖四大安全顶会近三年的同类工作、并发工作和 arXiv 规范，处理重新投稿与重叠披露规则、通过 dblp 与 IEEE Xplore 核对出处，并保证自我引用匿名。"
 examples_zh:
   - "帮我重写 IEEE S&P 相关工作，补齐 USENIX Security、CCS、NDSS 近年的同类攻击研究"
   - "我的上一版被拒后重投，相关工作里该怎么披露重叠内容又不破坏匿名？"
-examples_ar:
-  - "استخدم أعمال IEEE S&P ذات الصلة لهذه المهمة"
-  - "ساعدني في تطبيق أعمال IEEE S&P ذات الصلة على مشروعي الحالي"
 ---
 
 # IEEE S&P Related Work

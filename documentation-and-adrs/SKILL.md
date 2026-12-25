@@ -1,23 +1,16 @@
 ---
 name: documentation-and-adrs
-name_ar: "التوثيق وقرارات ADR"
 name_zh: 决策记录与文档
-description_ar: "يسجّل القرارات والتوثيق. استخدمها عندما تحتاج إلى توثيق قرار معماري (ADR) أو السبب وراء خيار تصميم، أو عند تغيير APIs العامة، أو إطلاق ميزات، أو عند الحاجة إلى تسجيل سياق سيحتاجه المهندسون والوكلاء مستقبلًا لفهم قاعدة البرمجيات."
 description: Records decisions and documentation. Use when you need to document an architecture decision (ADR) or the reasoning behind a design choice, when changing public APIs, shipping features, or when you need to record context that future engineers and agents will need to understand the codebase.
 description_zh: >-
   把「为什么这么做」记下来：技术选型、方案取舍、接口变更的来龙去脉，按 ADR 格式留档。适合做了架构决策、改了公共接口，或者上线后需要给后来人留上下文的时候。
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples_zh:
   - 帮我写一份 ADR
   - 把这个技术选型的理由记下来
   - 这次接口变更补个文档
-examples_ar:
-  - "اكتب ADR لهذا القرار"
-  - "سجّل لماذا اخترنا هذا النهج"
-  - "وثّق تغيير API هذا"
 examples:
   - Write an ADR for this decision
   - Record why we picked this approach

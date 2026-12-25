@@ -1,6 +1,5 @@
 ---
 name: "detecting-email-account-compromise"
-name_ar: "كشف اختراق حساب البريد الإلكتروني"
 description: >-
   Detect compromised O365 and Google Workspace email accounts by analyzing Unified Audit Logs and Azure AD sign-in logs for impossible travel, inbox rule creation/deletion (Set-InboxRule, New-InboxRule), external mail forwarding rules, and unusual Microsoft Graph API access or OAuth token use. Use when investigating suspected business email compromise (BEC), account takeover, or mailbox persistence via malicious inbox rules.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - email
   - account
@@ -18,14 +16,10 @@ examples:
   - Use detecting email account compromise for this task
   - Help me apply detecting email account compromise to my current project
 name_zh: "邮箱账户失陷检测"
-description_ar: "اكتشف اختراق حسابات البريد الإلكتروني في O365 وGoogle Workspace بتحليل سجلات التدقيق الموحّدة وسجلات تسجيل الدخول في Azure AD بحثًا عن السفر المستحيل، وإنشاء/حذف قواعد صندوق الوارد (Set-InboxRule، New-InboxRule)، وقواعد تحويل البريد الخارجية، والوصول غير المعتاد إلى Microsoft Graph API أو استخدام رمز OAuth. استخدمها عند التحقيق في اختراق بريد إلكتروني للأعمال (BEC) مشتبه به، أو الاستيلاء على حساب، أو استمرار صندوق البريد عبر قواعد وارد خبيثة."
 description_zh: "分析 O365 统一审计日志和 Azure AD 登录日志，通过不可能旅行、收件箱规则创建与删除、外部转发规则、异常 Microsoft Graph API 访问或 OAuth 令牌使用，发现被入侵的 O365 和 Google Workspace 邮箱账户。"
 examples_zh:
   - "检查 O365 审计日志里有没有账号创建了隐藏的收件箱转发规则"
   - "排查 Azure AD 登录日志里的不可能旅行和异常 OAuth 令牌使用"
-examples_ar:
-  - "استخدم كشف اختراق حساب البريد الإلكتروني لهذه المهمة"
-  - "ساعدني في تطبيق كشف اختراق حساب البريد الإلكتروني على مشروعي الحالي"
 ---
 # Detecting Email Account Compromise
 

@@ -1,6 +1,5 @@
 ---
 name: "revedres-editor-strategy"
-name_ar: "RER — استراتيجية المحرر"
 description: >-
   Use when anticipating editor and reviewer expectations, framing the contribution, and positioning scope for a Review of Educational Research (RER) submission. Aligns the review with how RER is refereed; it does not run the submission preflight (revedres-submission) or draft the response to reviewers (revedres-revision).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - revedres
   - editor
@@ -18,14 +16,10 @@ examples:
   - Use revedres editor strategy for this task
   - Help me apply revedres editor strategy to my current project
 name_zh: "《Review of Educational Research》编辑策略"
-description_ar: "يُستخدم عند توقع توقعات المحرر والمراجعين، وتأطير المساهمة، وتموضع النطاق لإرسال إلى Review of Educational Research (RER). يوائم المراجعة مع طريقة تحكيم RER؛ ولا يجري الفحص النهائي للإرسال (revedres-submission) ولا يصوغ الرد على المراجعين (revedres-revision)."
 description_zh: "预判《Review of Educational Research》（RER）编辑和审稿人的期待，锤炼综述的整合性贡献与范围定位，并梳理可预期的审稿异议和与同类期刊的匹配取舍。"
 examples_zh:
   - "帮我把这篇 RER 综述的贡献讲清楚，别让编辑觉得只是合格总结"
   - "投 RER 之前，帮我预演编辑会提哪些质疑，以及要不要改投其他教育期刊"
-examples_ar:
-  - "استخدم RER — استراتيجية المحرر لهذه المهمة"
-  - "ساعدني في تطبيق RER — استراتيجية المحرر على مشروعي الحالي"
 ---
 
 # Editor & Reviewer Strategy (revedres-editor-strategy)

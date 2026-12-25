@@ -1,6 +1,5 @@
 ---
 name: "usenixsec-submission"
-name_ar: "التقديم إلى USENIX Security"
 description: >-
   Use when finalizing a USENIX Security Symposium submission — the per-cycle HotCRP site, the registration deadline a week before the paper deadline, the 13-page body plus the mandatory Open Science appendix and the strongly encouraged Ethics appendix, double-blind sweeps, and the early-reject exposure of a weak upload.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - usenixsec
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use usenixsec submission for this task
   - Help me apply usenixsec submission to my current project
 name_zh: "USENIX Security 投稿检查"
-description_ar: "يُستخدم عند إنهاء تقديم إلى ندوة USENIX Security — موقع HotCRP الخاص بكل دورة، وموعد التسجيل قبل موعد الورقة بأسبوع، والجسم المكوّن من 13 صفحة مع ملحق العلوم المفتوحة الإلزامي وملحق الأخلاقيات المشجَّع بشدة، وفحوص مزدوجة التعمية، ومخاطر الرفض المبكر عند الرفع الضعيف."
 description_zh: "USENIX Security 投稿前的最终核对：每轮独立的 HotCRP 站点、比论文截稿早一周的注册截止、13 页正文加强制 Open Science 附录与强烈建议的伦理附录、双盲清理，以及上传质量差会带来的提前拒稿风险。"
 examples_zh:
   - "USENIX Security 截稿前帮我核对注册截止时间、13 页正文和 Open Science 附录"
   - "投稿前要做哪些双盲清理，哪些地方容易泄露身份？"
-examples_ar:
-  - "استخدم التقديم إلى USENIX Security لهذه المهمة"
-  - "ساعدني في تطبيق التقديم إلى USENIX Security على مشروعي الحالي"
 ---
 
 # USENIX Security Submission

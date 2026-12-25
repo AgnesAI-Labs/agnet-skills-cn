@@ -1,23 +1,17 @@
 ---
 name: pricing
-name_ar: "التسعير"
 name_zh: "定价策略"
-description_ar: "عندما يريد المستخدم تحديد التسعير والتغليف، أو يسأل عن كم يتقاضى، أو هل يرفع الأسعار، أو كيف ينقل العملاء الحاليين: الطبقات، ومقاييس القيمة، وللكل مقعد مقابل الاستخدام، والمجاني مع الميزات والتجارب، والاستعداد للدفع، وصفحات التسعير. لشاشات الترقية داخل التطبيق راجع paywalls. للعروض على الخدمات والدورات وB2B عالي القيمة راجع offers."
 description: "When the user wants to set pricing and packaging, or asks what to charge, whether to raise prices, or how to move existing customers: tiers, value metrics, per-seat vs usage, freemium and trials, willingness to pay, pricing pages. For in-app upgrade screens, see paywalls. For offers on services, courses, and high-ticket B2B, see offers."
 description_zh: "设计 SaaS 定价与打包：分层、价值指标、按席位还是按用量、免费/试用、支付意愿与定价页，并回答该收多少、要不要涨价、怎么迁移存量客户。做定价决策时使用；应用内升级屏走 paywalls。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 examples:
   - "Should we charge per seat or usage?"
   - "How do we move existing customers to new tiers?"
 examples_zh:
   - "我们该按席位还是按用量收费？"
   - "怎么把存量客户迁到新的套餐？"
-examples_ar:
-  - "هل نتقاضى لكل مقعد أم حسب الاستخدام؟"
-  - "كيف ننقل العملاء الحاليين إلى طبقات جديدة؟"
 author: Corey Haines
 version: 2.1.7
 tags:

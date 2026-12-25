@@ -1,23 +1,17 @@
 ---
 name: cpp-coding-standards
-name_ar: "معايير برمجة C++"
 name_zh: "C++ 编码规范"
-description_ar: "معايير برمجة C++ مبنية على C++ Core Guidelines ‏(isocpp.github.io). استخدمه عند كتابة أو مراجعة أو إعادة هيكلة كود C++ لفرض ممارسات حديثة وآمنة وأصيلة."
 description: C++ coding standards based on the C++ Core Guidelines (isocpp.github.io). Use when writing, reviewing, or refactoring C++ code to enforce modern, safe, and idiomatic practices.
 description_zh: "基于 C++ Core Guidelines 的编码标准，面向现代 C++（17/20/23），强制类型安全、资源安全与惯用写法。写、审或重构 C++ 代码时使用。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 examples:
   - "Review this class against Core Guidelines"
   - "Refactor for modern C++ idioms"
 examples_zh:
   - "按 Core Guidelines 评审这个类"
   - "按现代 C++ 惯用法重构"
-examples_ar:
-  - "راجع هذا الصنف وفق Core Guidelines"
-  - "أعد الهيكلة إلى أنماط C++ حديثة"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

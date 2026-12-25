@@ -1,6 +1,5 @@
 ---
 name: "cjms-writing-style"
-name_ar: "أسلوب الكتابة في CJMS"
 description: >-
   Use when polishing structure and house style for a 《中国管理科学》 (Chinese Journal of Management Science) manuscript — the prescribed section order, the 100–200-character self-contained abstract, keywords, CLC number, 结语, sequential-coded references, and the English abstract block. Enforces house style; content quality belongs to earlier skills.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cjms
   - style
@@ -17,14 +15,10 @@ examples:
   - Use cjms writing style for this task
   - Help me apply cjms writing style to my current project
 name_zh: "《中国管理科学》写作规范"
-description_ar: "تُستخدم عند صقل البنية وأسلوب الدار لمخطوطة 《中国管理科学》(Chinese Journal of Management Science) — ترتيب الأقسام المقرر، وملخص مكتفٍ ذاتيًا من 100–200 حرف، والكلمات المفتاحية، ورقم CLC، و结语، والمراجع مرقمة تسلسليًا، وكتلة الملخص الإنجليزي. يفرض أسلوب الدار؛ وجودة المحتوى تنتمي إلى المهارات السابقة."
 description_zh: "校对《中国管理科学》稿件的体例与行文：官方规定的章节顺序、100–200 字自明摘要、3 个以上关键词、中图分类号、三段式结语、顺序编码制参考文献和中英文摘要块，并统一术语和动词化表达。"
 examples_zh:
   - "帮我按中国管理科学规定的结构检查这篇稿件的章节顺序和英文摘要块"
   - "我的摘要空转又超字数，帮我压到 100–200 字并重写结语三段式"
-examples_ar:
-  - "استخدم أسلوب الكتابة في CJMS لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب الكتابة في CJMS على مشروعي الحالي"
 ---
 
 # 体例与写作风格（cjms-writing-style）

@@ -1,6 +1,5 @@
 ---
 name: "ci-evidence-and-objects"
-name_ar: "الأدلة والموضوعات في CI"
 description: >-
   Use to choose and read the objects a Critical Inquiry (CI) essay analyzes — texts, images, artworks, films, performances, events, or cases. In CI the "evidence" is not data but objects read closely through theory; this skill helps select objects that test and earn the intervention and handle images to journal standard. It guides selection and reading; it does not run statistics or build datasets.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ci
   - evidence
@@ -18,14 +16,10 @@ examples:
   - Use ci evidence and objects for this task
   - Help me apply ci evidence and objects to my current project
 name_zh: "《Critical Inquiry》证据与对象"
-description_ar: "تُستخدم لاختيار وقراءة الموضوعات التي يحللها مقال Critical Inquiry (CI) — نصوص وصور وأعمال فنية وأفلام وعروض وأحداث وحالات. في CI «الدليل» ليس بيانات بل موضوعات تُقرأ قراءة قريبة عبر النظرية؛ تساعد هذه المهارة على اختيار موضوعات تختبر التدخل وتستحقه والتعامل مع الصور وفق معيار المجلة. توجّه الاختيار والقراءة؛ ولا تنفذ إحصاءات أو تبني مجموعات بيانات."
 description_zh: "为 Critical Inquiry 随笔选择和细读分析对象——文本、图像、艺术品、电影、表演、事件或案例：该刊的证据不是数据，而是经理论细读的对象，需选能检验并支撑论点的对象，并按期刊标准处理图片。"
 examples_zh:
   - "我这篇 Critical Inquiry 随笔该选哪些文本和图像作为分析对象？"
   - "帮我判断选的作品能不能检验并撑起我的理论介入"
-examples_ar:
-  - "استخدم الأدلة والموضوعات في CI لهذه المهمة"
-  - "ساعدني في تطبيق الأدلة والموضوعات في CI على مشروعي الحالي"
 ---
 
 # Evidence & Objects (ci-evidence-and-objects)

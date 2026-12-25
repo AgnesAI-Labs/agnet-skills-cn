@@ -1,6 +1,5 @@
 ---
 name: "implementing-network-access-control-with-cisco-ise"
-name_ar: "التحكم في الوصول إلى الشبكة مع Cisco ISE"
 description: >-
   Deploys Cisco Identity Services Engine (ISE) as a RADIUS policy server for 802.1X wired and wireless authentication, MAC Authentication Bypass, posture assessment, dynamic VLAN assignment, downloadable ACLs, and TrustSec Security Group Tags. Use when deploying enterprise NAC with ISE and Active Directory integration, enforcing endpoint posture compliance, or segmenting access with TrustSec instead of a generic 802.1X/PacketFence setup.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - network
   - access
@@ -20,14 +18,10 @@ examples:
   - Use implementing network access control with cisco ise for this task
   - Help me apply implementing network access control with cisco ise to my current project
 name_zh: "Cisco ISE 网络准入控制"
-description_ar: "ينشر Cisco Identity Services Engine (ISE) كخادم سياسات RADIUS لمصادقة 802.1X السلكية واللاسلكية، وتجاوز مصادقة MAC، وتقييم الوضع، وتعيين VLAN الديناميكي، وقوائم ACL القابلة للتنزيل، ووسوم TrustSec Security Group Tags. يُستخدم عند نشر NAC مؤسسي مع ISE وتكامل Active Directory، أو فرض امتثال وضع نقاط النهاية، أو تقسيم الوصول باستخدام TrustSec بدل إعداد 802.1X/PacketFence العام."
 description_zh: "部署 Cisco Identity Services Engine 作为 RADIUS 策略服务器，实现有线无线 802.1X 认证、MAC 认证旁路、终端态势评估、动态 VLAN、可下载 ACL 和 TrustSec 安全组标签，并集成 Active Directory。"
 examples_zh:
   - "用 Cisco ISE 配 802.1X 加 MAB，让不能装认证客户端的打印机走旁路"
   - "基于 TrustSec 安全组标签做访问控制替代传统 VLAN，在 ISE 里怎么配？"
-examples_ar:
-  - "استخدم التحكم في الوصول إلى الشبكة مع Cisco ISE لهذه المهمة"
-  - "ساعدني في تطبيق التحكم في الوصول إلى الشبكة مع Cisco ISE على مشروعي الحالي"
 ---
 
 # Implementing Network Access Control with Cisco ISE

@@ -1,6 +1,5 @@
 ---
 name: "restud-submission"
-name_ar: "REStud — ما قبل الإرسال"
 description: >-
   Use when running the final pre-submission preflight for a The Review of Economic Studies (REStud) manuscript — title page and author information, the ~45-page limit and 150-word abstract, Harvard author-date references, online appendix, the USD submission fee, and the Editorial Express portal. Last gate before submitting; does not assess the science. Verify current limits and fee on the journal's official page.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - restud
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use restud submission for this task
   - Help me apply restud submission to my current project
 name_zh: "《The Review of Economic Studies》投稿检查"
-description_ar: "يُستخدم عند إجراء الفحص النهائي قبل الإرسال لمخطوطة في The Review of Economic Studies (REStud) — صفحة العنوان ومعلومات المؤلفين، وحد الصفحات نحو 45 صفحة والملخص المؤلف من 150 كلمة، ومراجع Harvard للمؤلف-التاريخ، والملحق الإلكتروني، ورسوم الإرسال بالدولار الأمريكي، وبوابة Editorial Express. آخر بوابة قبل الإرسال؛ ولا يقيّم العلم. تحقق من الحدود والرسوم الحالية على الصفحة الرسمية للمجلة."
 description_zh: "投《The Review of Economic Studies》（REStud）前的最终检查：确认标题页与作者信息、约 45 页篇幅和 150 词摘要限制、Harvard 作者—年份引用、在线附录、美元投稿费以及 Editorial Express 门户要求。只做投稿把关，不评价研究本身，具体费用和限制以官网为准。"
 examples_zh:
   - "马上要在 Editorial Express 投 REStud，帮我核对标题页、45 页限制和 150 词摘要"
   - "REStud 的 Harvard 引用格式和在线附录要求是什么？帮我最后检查一遍"
-examples_ar:
-  - "استخدم REStud — ما قبل الإرسال لهذه المهمة"
-  - "ساعدني في تطبيق REStud — ما قبل الإرسال على مشروعي الحالي"
 ---
 
 # REStud Submission Preflight (restud-submission)

@@ -1,8 +1,6 @@
 ---
 name: groundwork-project-planner
-name_ar: "مخطط مشروع Groundwork"
 name_zh: 项目规划访谈
-description_ar: "يقابل المستخدم ويعد وثائق تخطيط موجزة (AGENTS.md وPRD وARCHITECTURE وDESIGN وTASKS وPROGRESS وROADMAP وMARKETING) قبل مشروع جديد أو لمشروع قائم، ثم يبقيها محدثة. يكتب الملفات فقط عندما يوفر المضيف وصولًا مصرّحًا لملفات المشروع؛ وإلا يعيد وثائق كاملة جاهزة للحفظ ويوضح أنها لم تُحفظ. استخدمه عند بدء مشروع أو تخطيطه أو تحديد نطاقه أو انطلاقته؛ أو تبنّي مشروع قائم من مواد متاحة؛ أو الاستئناف من وثائق تخطيط متوفرة؛ أو تحديث تلك الوثائق بعد العمل."
 description: >-
   Interview the user and prepare lean planning docs (AGENTS.md, PRD, ARCHITECTURE, DESIGN,
   TASKS, PROGRESS, ROADMAP, MARKETING) before a new project or for one already under way,
@@ -16,11 +14,8 @@ description_zh: >-
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 examples_zh:
   - 我想开始一个个人小项目，请先访谈我，帮我确定目标、核心流程、首版范围和不做什么
-examples_ar:
-  - "أريد بدء مشروع شخصي صغير. قابلني أولًا لتثبيت الهدف والتدفق الأساسي وما سيكون في النسخة الأولى وما هو خارج النطاق."
 examples:
   - I want to start a small personal project. Interview me first to pin down the goal, the core flow, what is in the first version, and what is out of scope.
 license: MIT

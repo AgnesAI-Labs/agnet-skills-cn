@@ -1,23 +1,17 @@
 ---
 name: content-engine
-name_ar: "محرك المحتوى"
 name_zh: "内容生产引擎"
-description_ar: "أنشئ أنظمة محتوى أصلية للمنصات لـ X وLinkedIn وTikTok وYouTube والنشرات الإخبارية وحملات معاد توظيفها عبر منصات متعددة. استخدمه عندما يريد المستخدم منشورات اجتماعية أو سلاسل أو نصوصاً أو تقاويم محتوى أو أصلاً واحداً مكيّفاً بنظافة عبر المنصات."
 description: Create platform-native content systems for X, LinkedIn, TikTok, YouTube, newsletters, and repurposed multi-platform campaigns. Use when the user wants social posts, threads, scripts, content calendars, or one source asset adapted cleanly across platforms.
 description_zh: "为 X、LinkedIn、TikTok、YouTube、newsletter 构建平台原生的内容体系，并把一份源素材干净地改写成多平台战役。需要社媒内容、脚本、内容日历时使用。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 examples:
   - "Plan a content calendar for our launch"
   - "Adapt this blog post across X and LinkedIn"
 examples_zh:
   - "为我们的发布排一个内容日历"
   - "把这篇博客改写成 X 和 LinkedIn 版本"
-examples_ar:
-  - "خطّط تقويم محتوى لإطلاقنا"
-  - "كيّف منشور المدونة هذا عبر X وLinkedIn"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

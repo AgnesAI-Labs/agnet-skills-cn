@@ -1,6 +1,5 @@
 ---
 name: sec-filing-puller
-name_ar: "مستخرج إيداعات SEC"
 description: >-
   Pulls financial statement numbers for US public companies straight from SEC
   EDGAR's free official XBRL APIs (companyfacts, companyconcept, frames,
@@ -20,7 +19,6 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - sec
   - filing
@@ -29,15 +27,11 @@ examples:
   - Use sec filing puller for this task
   - Help me apply sec filing puller to my current project
 name_zh: "SEC EDGAR 财报拉取"
-description_ar: "يسحب أرقام القوائم المالية للشركات الأمريكية المدرجة مباشرة من واجهات XBRL الرسمية المجانية في SEC EDGAR (companyfacts وcompanyconcept وframes وsubmissions) إلى جدول موثّق. كل قيمة تحمل رقم الانضمام والنموذج والفترة المالية وتاريخ الإيداع ووسم XBRL ورابطًا إلى الإيداع، وتتعامل الأداة مع نهايات السنة المالية والربع سنوي مقابل YTD مقابل TTM والربع الرابع المشتق وإعادة البيانات والوحدات. استخدمها كلما أراد المستخدم أرقام 10-K أو 10-Q أو قال «اسحب البيانات المالية لـ» أو طلب إيرادات شركة مدرجة أو الدخل الصافي أو EPS أو النقد أو الدين أو النفقات الرأسمالية أو أراد مقارنات أو مقارنة منافس جنبًا إلى جنب أو فحصًا ائتمانيًا أو بحثًا عن عملاء محتملين أو مدخلات نموذج أو ذكر إيداعات SEC أو EDGAR، حتى إن لم يذكر XBRL. مجانية ومصدر أساسي، ولا تحتاج إلى طرفية بيانات مدفوعة. لا تستخدمها للشركات الخاصة أو أسعار الأسهم أو مضاعفات التقييم."
 description_zh: >-
   通过 SEC EDGAR 官方免费 XBRL API 拉取美国上市公司财报数据，每个数值都附带申报编号、表格类型、财年和来源链接，支持季度、年初至今、TTM 及重述处理。
 examples_zh:
   - "拉取苹果和微软最近三年的营业收入、净利润和资本开支做对比表"
   - "帮我从 10-K 里提取这家公司过去五年的自由现金流，并附上来源链接"
-examples_ar:
-  - "استخدم مستخرج إيداعات SEC لهذه المهمة"
-  - "ساعدني في تطبيق مستخرج إيداعات SEC على مشروعي الحالي"
 ---
 
 # SEC Filing Puller

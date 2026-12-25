@@ -1,6 +1,5 @@
 ---
 name: "iclr-review-process"
-name_ar: "عملية مراجعة ICLR"
 description: >-
   Use when explaining or planning around the ICLR review process, including OpenReview public review, AC/SAC roles, reviewer questions, discussion, revisions, final recommendations, and ethics escalation. Use when deciding whether to reply publicly or privately, how a permanently visible review thread shapes strategy, when to upload an allowed revision, or when to escalate a defective review to the AC for the current cycle.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - iclr
   - review
@@ -18,14 +16,10 @@ examples:
   - Use iclr review process for this task
   - Help me apply iclr review process to my current project
 name_zh: "ICLR 审稿流程"
-description_ar: "استخدمه عند شرح عملية مراجعة ICLR أو التخطيط حولها، بما في ذلك المراجعة العامة على OpenReview، وأدوار AC/SAC، وأسئلة المراجعين، والنقاش، والمراجعات، والتوصيات النهائية، والتصعيد الأخلاقي. استخدمه عند تحديد ما إذا كنت سترد علنًا أم خصوصًا، وكيف يشكّل موضوع المراجعة الظاهر دائمًا الاستراتيجية، ومتى ترفع مراجعة مسموحة، أو متى تصعّد مراجعة معيبة إلى AC للدورة الحالية."
 description_zh: "解释和规划 ICLR 的 OpenReview 公开评审流程：双盲评审、领域主席与高级领域主席角色、审稿人问答、讨论与允许的修订、最终建议和伦理升级处理，帮助决定公开还是私下回复，以及如何处理永久可见的评审讨论串。"
 examples_zh:
   - "ICLR 的评审在 OpenReview 上永久公开，审稿人给分很低时我该怎么应对"
   - "ICLR 讨论期什么时候可以上传修订版？规则在哪里查"
-examples_ar:
-  - "استخدم عملية مراجعة ICLR لهذه المهمة"
-  - "ساعدني في تطبيق عملية مراجعة ICLR على مشروعي الحالي"
 ---
 
 # ICLR Review Process

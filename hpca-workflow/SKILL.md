@@ -1,6 +1,5 @@
 ---
 name: "hpca-workflow"
-name_ar: "سير عمل HPCA"
 description: >-
   Use when planning an HPCA project timeline from venue fit through the two-step July registration and paper gate, the autumn review wait, the single rebuttal/revision window, notification, IEEE camera-ready, artifact evaluation, and the February/March talk, with backward-planning offsets for a hardware-evaluated paper.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - hpca
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use hpca workflow for this task
   - Help me apply hpca workflow to my current project
 name_zh: "HPCA 项目流程"
-description_ar: "استخدمه عند تخطيط الجدول الزمني لمشروع HPCA من ملاءمة المنصة عبر تسجيل يوليو وبوابة الورقة ذات الخطوتين، وانتظار مراجعة الخريف، ونافذة الرد/المراجعة الواحدة، والإشعار، ونسخة IEEE النهائية، وتقييم المواد، وعرض فبراير/مارس، مع إزاحات تخطيط عكسي لورقة مُقيَّمة عتاديًا."
 description_zh: "为 HPCA 投稿做从选题到二月/三月报告的倒排时间线：覆盖七月两阶段注册与截稿、秋季审稿、唯一的 rebuttal/修订窗口、录用通知、IEEE 最终版、产物评估和会期报告，并给硬件评估论文留出缓冲。"
 examples_zh:
   - "我打算明年投 HPCA，帮我从七月截稿倒排整条时间线，算上做硬件评估的时间"
   - "HPCA 从投稿到二月会议中间有哪些节点，什么时候该准备 artifact evaluation？"
-examples_ar:
-  - "استخدم سير عمل HPCA لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل HPCA على مشروعي الحالي"
 ---
 
 # HPCA Workflow

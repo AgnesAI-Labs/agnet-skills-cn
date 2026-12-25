@@ -1,6 +1,5 @@
 ---
 name: "ieee-ras-international-conference-on-humanoid-robots"
-name_ar: "مؤتمر Humanoids"
 description: >-
   Use when targeting IEEE-RAS International Conference on Humanoid Robots (Humanoids) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for humanoid robotics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ieee
   - ras
@@ -21,14 +19,10 @@ examples:
   - Use ieee ras international conference on humanoid robots for this task
   - Help me apply ieee ras international conference on humanoid robots to my current project
 name_zh: "Humanoids 投稿适配"
-description_ar: "استخدمه عند الاستهداف لمؤتمر IEEE-RAS International Conference on Humanoid Robots (Humanoids) أو عند تحديد ما إذا كانت مخطوطة علوم حاسوب تناسب هذه المنصة. يرمّز ملاءمة المؤتمر وتأطيره ومعيار الأدلة وفحوص دورة التقديم وموقف الرد ومخاطر الرفض المكتبي للروبوتات البشرية."
 description_zh: "判断人形机器人论文是否适合投 IEEE-RAS 人形机器人国际会议（Humanoids），涵盖全身控制、运动、操作、感知和拟人交互，要求强硬件证据与控制感知的集成。"
 examples_zh:
   - "我的双足人形机器人全身控制论文投 Humanoids 合适吗？"
   - "按 Humanoids 的要求检查这篇人形机器人论文的硬件实验"
-examples_ar:
-  - "استخدم مؤتمر Humanoids لهذه المهمة"
-  - "ساعدني في تطبيق مؤتمر Humanoids على مشروعي الحالي"
 ---
 
 # IEEE-RAS International Conference on Humanoid Robots (Humanoids)

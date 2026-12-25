@@ -1,6 +1,5 @@
 ---
 name: "performing-cloud-storage-forensic-acquisition"
-name_ar: "الاستحواذ الجنائي على التخزين السحابي"
 description: >-
   Perform forensic acquisition of cloud storage services including Google Drive, OneDrive, Dropbox, and Box by pulling API-based remote data such as revision history and audit logs, and collecting local sync-client artifacts including KAPE targets and OneDrive databases from endpoints. Use during incident response or e-discovery when evidence resides in cloud-synced storage and both cloud-side and endpoint-side artifacts must be preserved.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - cloud
   - storage
@@ -19,14 +17,10 @@ examples:
   - Use performing cloud storage forensic acquisition for this task
   - Help me apply performing cloud storage forensic acquisition to my current project
 name_zh: "云存储取证采集"
-description_ar: "نفّذ استحواذًا جنائيًا على خدمات التخزين السحابي بما فيها Google Drive وOneDrive وDropbox وBox بسحب البيانات البعيدة القائمة على API مثل سجل الإصدارات وسجلات التدقيق، وجمع آثار عميل المزامنة المحلي بما فيها أهداف KAPE وقواعد OneDrive من الأجهزة الطرفية. استخدمه أثناء الاستجابة للحوادث أو الاكتشاف الإلكتروني عندما توجد الأدلة في تخزين متزامن سحابي ويجب الحفاظ على الآثار من جانب السحابة والطرفية."
 description_zh: "对 Google Drive、OneDrive、Dropbox 和 Box 执行取证采集，既通过 API 获取修订历史和审计日志等云端数据，也采集终端上的同步客户端产物（如 KAPE 目标、OneDrive 数据库），覆盖本地缓存、仅云端和已删除文件。"
 examples_zh:
   - "对员工 OneDrive 做取证采集，既拉取云端审计日志也提取本机同步数据库"
   - "从 Google Drive 和 Dropbox 收集删除了的文件和修订历史作为证据"
-examples_ar:
-  - "استخدم الاستحواذ الجنائي على التخزين السحابي لهذه المهمة"
-  - "ساعدني في تطبيق الاستحواذ الجنائي على التخزين السحابي على مشروعي الحالي"
 ---
 
 # Performing Cloud Storage Forensic Acquisition

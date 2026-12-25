@@ -1,6 +1,5 @@
 ---
 name: "cps-research-design"
-name_ar: "تصميم البحث في CPS"
 description: >-
   Use when defending the research design of a Comparative Political Studies (CPS) manuscript — cross-national/panel identification, case-based comparison and process tracing, experiments, or multi-method designs. CPS prizes comparative leverage. Strengthens the design; it does not write code.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cps
   - research
@@ -18,14 +16,10 @@ examples:
   - Use cps research design for this task
   - Help me apply cps research design to my current project
 name_zh: "《Comparative Political Studies》研究设计"
-description_ar: "استخدمه عند الدفاع عن تصميم البحث لمخطوطة Comparative Political Studies (CPS) — التحديد عبر القوميات/اللوحات، والمقارنة القائمة على الحالات وتتبع العملية، والتجارب، أو التصاميم متعددة الأساليب. تكافئ CPS الرافعة المقارنة. يقوي التصميم؛ ولا يكتب كود."
 description_zh: "为 CPS 稿件辩护研究设计：跨国与面板识别、案例比较与过程追踪、实验或多方法设计，核心是论证跨案例或跨时间变异带来的比较杠杆，适合回应审稿人对识别与案例选择的质疑。"
 examples_zh:
   - "审稿人说我的研究没有比较杠杆，帮我重写研究设计"
   - "帮我论证这个两案例比较设计在 CPS 足够支撑因果主张"
-examples_ar:
-  - "استخدم تصميم البحث في CPS لهذه المهمة"
-  - "ساعدني في تطبيق تصميم البحث في CPS على مشروعي الحالي"
 ---
 
 # Research Design (cps-research-design)

@@ -1,6 +1,5 @@
 ---
 name: "arsoc-proposal-and-commissioning"
-name_ar: "المقترح والتكليف في ARSoc"
 description: >-
   Use when getting a review topic in front of the Annual Review of Sociology (ARSoc) Editorial Committee or shaping an accepted invitation — the invited/commissioning intake route, how to suggest a topic, and what a Committee-ready pitch contains. Frames the commission; it does not gather the literature (arsoc-literature-synthesis) or run the delivery preflight (arsoc-submission).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - arsoc
   - proposal
@@ -18,14 +16,10 @@ examples:
   - Use arsoc proposal and commissioning for this task
   - Help me apply arsoc proposal and commissioning to my current project
 name_zh: "《Annual Review of Sociology》选题邀约"
-description_ar: "يُستخدم عند عرض موضوع مراجعة على اللجنة التحريرية في Annual Review of Sociology (ARSoc) أو تشكيل دعوة مقبولة — مسار الاستقبال المدعو/المكلّف، وكيفية اقتراح موضوع، وما يحتويه العرض الجاهز للجنة. يؤطر التكليف؛ ولا يجمع الأدبيات (arsoc-literature-synthesis) أو يجري الفحص النهائي للتسليم (arsoc-submission)."
 description_zh: "把综述选题推荐给《Annual Review of Sociology》编辑委员会或落实已收到的约稿邀请：说明该刊的约稿制（不收自由投稿）、怎样建议选题以及委员会认可的提案包含什么，并帮助确定合作阵容。"
 examples_zh:
   - "我想向社会学年度评论的编辑委员会自荐一个综述选题，提案该怎么写？"
   - "收到社会学年度评论的约稿邀请，怎么在开始读文献前确定角度和范围？"
-examples_ar:
-  - "استخدم المقترح والتكليف في ARSoc لهذه المهمة"
-  - "ساعدني في تطبيق المقترح والتكليف في ARSoc على مشروعي الحالي"
 ---
 
 # Invitation & Commissioning (arsoc-proposal-and-commissioning)

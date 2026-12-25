@@ -1,6 +1,5 @@
 ---
 name: "advmat-referee-strategy"
-name_ar: "استراتيجية المحكمين Advanced Materials"
 description: >-
   Use when choosing suggested and opposed referees for an Advanced Materials submission and pre-empting the objections materials reviewers most often raise. Plans referee selection and objection defense; does not write the manuscript or the rebuttal.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - advmat
   - referee
@@ -18,14 +16,10 @@ examples:
   - Use advmat referee strategy for this task
   - Help me apply advmat referee strategy to my current project
 name_zh: "《Advanced Materials》审稿人策略"
-description_ar: "يُستخدم عند اختيار المحكمين المقترحين والمعارضين لتقديم إلى Advanced Materials واستباق الاعتراضات التي يثيرها محكّمو المواد غالبًا. يخطط لاختيار المحكمين والدفاع ضد الاعتراضات؛ ولا يكتب المخطوطة أو الرد."
 description_zh: "规划 Advanced Materials 投稿的推荐与回避审稿人，并预先化解材料审稿人最常提出的质疑：所选审稿人需同时覆盖合成表征与器件性能两类专长，并提前在稿件中回应可预见的反对意见。"
 examples_zh:
   - "Advanced Materials 投稿系统让我填推荐和回避审稿人，该怎么选？"
   - "帮我预判材料审稿人会挑哪些毛病，并在正文里提前回应"
-examples_ar:
-  - "استخدم استراتيجية المحكمين Advanced Materials لهذه المهمة"
-  - "ساعدني في تطبيق استراتيجية المحكمين Advanced Materials على مشروعي الحالي"
 ---
 
 # Advanced Materials Referee Strategy (advmat-referee-strategy)

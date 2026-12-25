@@ -1,6 +1,5 @@
 ---
 name: request-refactor-plan
-name_ar: "خطة إعادة الهيكلة"
 description: >-
   Produces a refactor plan and files it as a GitHub issue for review: interviews
   the user about the pain and the constraints, checks every claim against the
@@ -15,7 +14,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - refactoring
   - technical-design
@@ -26,15 +24,11 @@ examples:
   - Use request refactor plan for this task
   - Help me apply request refactor plan to my current project
 name_zh: "重构计划与提案"
-description_ar: "ينتج خطة إعادة هيكلة ويسجلها كمشكلة على GitHub للمراجعة: يقابل المستخدم حول المشكلة والقيود، ويتحقق من كل ادعاء مقابل الكود، ويوازن البدائل، ويحدد السلوك الذي يجب ألا يتغير، ويقسم العمل إلى سلسلة التزامات صغيرة تحافظ كل منها على نجاح البناء والاختبارات. يُستخدم عندما يقول المستخدم \"خطّط لإعادة الهيكلة هذه\"، أو \"اكتب RFC لإعادة الهيكلة\"، أو \"أريد إعادة هيكلة هذه الوحدة بأمان\"، أو \"قسّم إعادة الهيكلة إلى خطوات صغيرة\"، أو \"افتح مشكلة تقترح إعادة هيكلة\"."
 description_zh: >-
   通过访谈用户、核对代码事实、权衡方案和明确不可变行为，把重构需求整理成一份 GitHub Issue 形式的计划，并拆分为每个提交都能保持构建和测试通过的小步骤。
 examples_zh:
   - "帮我把订单服务里定价逻辑的重构写成一份 GitHub Issue 提案"
   - "这个模块太乱了，帮我规划一个分小步提交的安全重构方案"
-examples_ar:
-  - "استخدم خطة إعادة الهيكلة لهذه المهمة"
-  - "ساعدني في تطبيق خطة إعادة الهيكلة على مشروعي الحالي"
 ---
 
 # Request Refactor Plan

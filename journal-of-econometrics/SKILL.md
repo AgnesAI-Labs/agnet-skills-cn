@@ -1,6 +1,5 @@
 ---
 name: "journal-of-econometrics"
-name_ar: "دليل التقديم إلى مجلة الاقتصاد القياسي"
 description: >-
   Use when targeting Journal of Econometrics or deciding whether a theoretical or applied econometrics manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - econometrics
@@ -17,14 +15,10 @@ examples:
   - Use journal of econometrics for this task
   - Help me apply journal of econometrics to my current project
 name_zh: "《Journal of Econometrics》期刊匹配"
-description_ar: "استخدم هذه المهارة عند استهداف مجلة الاقتصاد القياسي أو عند تحديد ما إذا كانت مخطوطة نظرية أو تطبيقية في الاقتصاد القياسي تناسب هذه المجلة. تضمّن ملاءمة المجلة، وصياغة الإطار، ومعيار المنهج والأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، ومبادئ الرفض المكتبي."
 description_zh: "《Journal of Econometrics》（JoE）发表新估计量、渐近与有限样本理论、推断程序以及推动方法的应用计量研究；该技能评估理论或应用计量稿件是否适合本刊，胜出的论文必须给出性质被证明、行为被演示、别人真的会用的工具，而非一次性应用现有工具箱。"
 examples_zh:
   - "我的新检验统计量论文适合投 Journal of Econometrics 吗？帮我评估方法学贡献"
   - "帮我把这篇应用计量论文按 JoE 的工具型贡献标准重新定位和改写贡献陈述"
-examples_ar:
-  - "استخدم دليل التقديم إلى مجلة الاقتصاد القياسي لهذه المهمة"
-  - "ساعدني في تطبيق دليل التقديم إلى مجلة الاقتصاد القياسي على مشروعي الحالي"
 ---
 
 # Journal of Econometrics (journal-of-econometrics)

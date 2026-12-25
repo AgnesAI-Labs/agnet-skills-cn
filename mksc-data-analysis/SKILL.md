@@ -1,6 +1,5 @@
 ---
 name: "mksc-data-analysis"
-name_ar: "تحليل البيانات في Marketing Science"
 description: >-
   Use when estimating and validating the model for a Marketing Science manuscript — running structural estimation (GMM/MLE/SMM/Bayes), checking identification empirically, assessing model fit, computing counterfactuals, and preparing the replication package. Executes the analysis; it does not design the model (mksc-theory-development) or choose the genre (mksc-methods).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - mksc
   - data
@@ -18,14 +16,10 @@ examples:
   - Use mksc data analysis for this task
   - Help me apply mksc data analysis to my current project
 name_zh: "《Marketing Science》估计与反事实"
-description_ar: "استخدمه عند تقدير النموذج والتحقق منه لمخطوطة Marketing Science — تشغيل التقدير البنيوي (GMM/MLE/SMM/Bayes)، وفحص التحديد تجريبيًا، وتقييم ملاءمة النموذج، وحساب الحالات المضادة للواقع، وإعداد حزمة التكرار. ينفّذ التحليل؛ ولا يصمم النموذج (mksc-theory-development) ولا يختار النوع الأدبي (mksc-methods)."
 description_zh: "完成 Marketing Science 论文的估计与验证：按模型选用 GMM、MLE、SMM 或贝叶斯估计，实证检验识别、评估模型拟合，计算反事实和政策模拟，并整理可复现包（数据与估计代码）。"
 examples_zh:
   - "BLP 模型参数估出来了，但审稿人不信反事实结果，帮我做识别检验和拟合评估"
   - "帮我把 Marketing Science 投稿要的估计代码和数据整理成 replication package"
-examples_ar:
-  - "استخدم تحليل البيانات في Marketing Science لهذه المهمة"
-  - "ساعدني في تطبيق تحليل البيانات في Marketing Science على مشروعي الحالي"
 ---
 
 # Estimation, Fit & Counterfactuals (mksc-data-analysis)

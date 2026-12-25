@@ -1,6 +1,5 @@
 ---
 name: angular
-name_ar: "Angular"
 description: >-
   Angular is Google's TypeScript framework for building single-page web
   applications with components, signals, dependency injection, routing, forms,
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - typescript
   - frontend
@@ -25,15 +23,11 @@ examples:
   - Use angular for this task
   - Help me apply angular to my current project
 name_zh: "Angular 应用开发"
-description_ar: "Angular هو إطار TypeScript من Google لبناء تطبيقات ويب أحادية الصفحة باستخدام المكونات والإشارات (signals) وحقن التبعيات والتوجيه والنماذج وعميل HTTP وأداة ng CLI. يُستخدم عندما يريد المستخدم إنشاء تطبيق Angular أو كتابة مكونات مستقلة أو استخدام signals أو إعداد مسارات كسولة أو guards أو interceptors أو نماذج تفاعلية أو ترقية مشروع Angular قديم. كلمات التشغيل: angular، ng new، ng serve، standalone component، signals، rxjs."
 description_zh: >-
   Angular 是 Google 的 TypeScript 单页应用框架，本技能覆盖独立组件、signals、依赖注入、路由、表单、HTTP 客户端和 ng CLI，面向 Angular 22 项目创建、功能开发和旧项目升级。
 examples_zh:
   - "用 Angular 22 的 signals 写一个带搜索过滤的文章列表组件"
   - "帮我给 Angular 项目配置懒加载路由、路由守卫和带 token 的 HTTP 拦截器"
-examples_ar:
-  - "استخدم Angular لهذه المهمة"
-  - "ساعدني في تطبيق Angular على مشروعي الحالي"
 ---
 
 # Angular

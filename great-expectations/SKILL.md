@@ -1,6 +1,5 @@
 ---
 name: great-expectations
-name_ar: "Great Expectations"
 description: >-
   Great Expectations (GX Core) is a Python framework for testing and documenting
   data quality. Use when a user wants to define expectations about a dataset
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 tags:
   - great-expectations
   - data-quality
@@ -24,15 +22,11 @@ examples:
   - Use great expectations for this task
   - Help me apply great expectations to my current project
 name_zh: "Great Expectations 数据质量"
-description_ar: "Great Expectations (GX Core) إطار عمل Python لاختبار جودة البيانات وتوثيقها. استخدمه عندما يريد المستخدم تحديد توقعات حول مجموعة بيانات (القيم الفارغة والنطاقات والتفرد والقيم المسموحة)، أو التحقق من pandas DataFrame أو جدول SQL وفقها، أو ربط checkpoint بخط أنابيب، أو توليد Data Docs تُظهر ما نجح وما فشل."
 description_zh: >-
   Great Expectations 是 Python 数据质量框架，可定义空值、范围、唯一性等期望规则，校验 pandas DataFrame 或 SQL 表，并接入流水线检查点与生成 Data Docs 报告。
 examples_zh:
   - "在把这份 CSV 导入数仓前，用 Great Expectations 校验空值和唯一性。"
   - "给 Postgres 表建一个期望套件和检查点，用作 Airflow 任务的通过门禁。"
-examples_ar:
-  - "استخدم Great Expectations لهذه المهمة"
-  - "ساعدني في تطبيق Great Expectations على مشروعي الحالي"
 ---
 
 # Great Expectations

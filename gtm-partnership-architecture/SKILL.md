@@ -1,23 +1,17 @@
 ---
 name: gtm-partnership-architecture
-name_ar: "هندسة الشراكات"
 name_zh: "合作伙伴生态"
-description_ar: "ابنِ الأنظمة البيئية للشركاء التي تحرك الإيرادات وتبني المنصة ووسّعها. استخدمه عند بناء برامج الشركاء من الصفر، أو تصنيف الشراكات بطبقات، أو إدارة التسويق المشترك، أو اتخاذ قرارات البناء مقابل الشراكة، أو هيكلة نشر الشركاء بأسلوب crawl-walk-run."
 description: Build and scale partner ecosystems that drive revenue and platform adoption. Use when building partner programs from scratch, tiering partnerships, managing co-marketing, making build-vs-partner decisions, or structuring crawl-walk-run partner deployment.
 description_zh: "构建并规模化驱动营收与平台采用的合作伙伴生态：从零建伙伴计划、伙伴分层、联合营销管理、自建还是合作的决策与三步走部署（源自带来 8 位数 ARR 的实战模式）。做伙伴体系时使用。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 examples:
   - "Build our partner program from scratch"
   - "Should we build this ourselves or partner?"
 examples_zh:
   - "从零搭一套合作伙伴计划"
   - "这个能力是自建还是找伙伴？"
-examples_ar:
-  - "ابنِ برنامج الشركاء لدينا من الصفر"
-  - "هل نبني هذا بأنفسنا أم نتشارك؟"
 author: "Smit Patel (https://linkedin.com/in/smitkpatel)"
 version: 1.0.0
 tags:

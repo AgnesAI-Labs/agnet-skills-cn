@@ -1,6 +1,5 @@
 ---
 name: "joc-writing-style"
-name_ar: "أسلوب الكتابة — JoC"
 description: >-
   Use when drafting or polishing a Journal of Communication (JoC) manuscript so it reads for the whole field, follows APA 7th edition, and fits the limits (main document <= 35 pages including references/tables/figures/endnotes; abstract <= 150 words). Tightens prose and format; it does not invent content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - joc
   - style
@@ -17,14 +15,10 @@ examples:
   - Use joc writing style for this task
   - Help me apply joc writing style to my current project
 name_zh: "《Journal of Communication》写作规范"
-description_ar: "استخدمها عند صياغة أو صقل مخطوطة Journal of Communication (JoC) بحيث تُقرأ للمجال كله، وتتبع APA الإصدار السابع، وتتسع ضمن الحدود (الوثيقة الرئيسية <= 35 صفحة بما فيها المراجع/الجداول/الأشكال/الحواشي النهائية؛ الملخص <= 150 كلمة). تشدّ النص والتنسيق؛ ولا تختلق المحتوى."
 description_zh: "打磨《Journal of Communication》（JoC）稿件的行文与格式：让本子领域之外的传播学研究者也能读懂，遵循 APA 第 7 版，满足正文不超过 35 页（含参考文献、表格、图和尾注）和摘要不超过 150 词的硬性限制。"
 examples_zh:
   - "帮我把 JoC 论文改写成其他子领域读者也能读懂的写法"
   - "我的 JoC 正文超了 35 页还带着尾注，帮我在保留论证的前提下删减"
-examples_ar:
-  - "استخدم أسلوب الكتابة — JoC لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب الكتابة — JoC على مشروعي الحالي"
 ---
 
 # Writing Style (joc-writing-style)

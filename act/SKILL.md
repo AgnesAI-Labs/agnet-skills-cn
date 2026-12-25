@@ -1,6 +1,5 @@
 ---
 name: act
-name_ar: "act"
 description: >-
   Runs GitHub Actions workflows on your own machine in Docker containers with
   act, so CI can be tested without pushing. Use when a user asks to test GitHub
@@ -12,7 +11,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - act
   - github-actions
@@ -23,15 +21,11 @@ examples:
   - Use act for this task
   - Help me apply act to my current project
 name_zh: "act 本地运行 GitHub Actions"
-description_ar: "يشغّل سير عمل GitHub Actions على جهازك في حاويات Docker عبر act، حتى تُختبر CI دون دفع. يُستخدم عندما يطلب المستخدم اختبار سير عمل GitHub Actions محليًا، أو تصحيح خط أنابيب CI فاشل، أو تمرير أسرار أو مدخلات إلى تشغيل محلي، أو تشغيل سير العمل دون اتصال."
 description_zh: >-
   使用 act 在本机 Docker 容器中运行 GitHub Actions 工作流，无需推送即可测试 CI，支持传入密钥和输入参数、离线运行以及调试失败任务。适合在推送前验证工作流修改或把 workflow 当作本地任务运行器。
 examples_zh:
   - "用 act 在本地跑一下这个失败的 CI 工作流，看哪一步报错"
   - "用 act 执行 deploy 工作流并传入版本号参数，但不要触发真实部署"
-examples_ar:
-  - "استخدم act لهذه المهمة"
-  - "ساعدني في تطبيق act على مشروعي الحالي"
 ---
 
 # Act

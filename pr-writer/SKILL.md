@@ -1,23 +1,17 @@
 ---
 name: pr-writer
-name_ar: "كتابة وصف طلب الدمج"
 name_zh: "PR 描述撰写"
-description_ar: "ينشئ أو يحدّث عناوين وأوصاف طلبات الدمج الموجّهة للمراجعين. يُستخدم عند فتح طلب دمج أو تحديث عنوانه أو نصه أو تجهيز تغييرات الفرع للمراجعة."
 description: Create or refresh reviewer-facing PR titles and descriptions. Use when opening a PR, updating its title or body, or preparing branch changes for review.
 description_zh: "创建或刷新面向评审人的 PR 标题与描述：写成给评审人的便条而非变更日志、模板或逐文件摘要。开 PR 或更新 PR 描述时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Write the PR description for this change"
   - "Refresh the title before requesting review"
 examples_zh:
   - "给这次改动写 PR 描述"
   - "请求评审前把标题润一下"
-examples_ar:
-  - "اكتب وصف طلب الدمج لهذا التغيير"
-  - "حدّث العنوان قبل طلب المراجعة"
 author: Sentry
 version: 1.0.0
 tags:

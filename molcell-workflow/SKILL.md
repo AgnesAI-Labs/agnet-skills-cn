@@ -1,6 +1,5 @@
 ---
 name: "molcell-workflow"
-name_ar: "سير عمل Molecular Cell"
 description: >-
   Use when deciding which molcell-* sub-skill to invoke next, or when sequencing a manuscript from mechanism-fit test through reviewer rebuttal for Molecular Cell (Mol. Cell, Cell Press). Routes to the specialized skills — it does not replace them.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - molcell
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use molcell workflow for this task
   - Help me apply molcell workflow to my current project
 name_zh: "《Molecular Cell》项目流程"
-description_ar: "استخدمه عند تقرير أي مهارة molcell-* فرعية تستدعيها تاليًا، أو عند ترتيب مخطوطة من اختبار ملاءمة الآلية إلى رد المراجعين لـ Molecular Cell (Mol. Cell، Cell Press). يوجّه إلى المهارات المتخصصة — ولا يستبدلها."
 description_zh: "Molecular Cell 投稿的路由器：从机制与范围评估开始，按稿件进程把作者导向对应 molcell-* 子技能（框架、写作、图表、STAR Methods、数据代码、引用、摘要与亮点、投稿和审稿回复），本身不替代专业子技能。"
 examples_zh:
   - "我准备投 Molecular Cell，但不知道现在该先做机制评估还是开始写框架"
   - "Molecular Cell 稿件写到一半，帮我看下一步该用哪个 molcell 技能"
-examples_ar:
-  - "استخدم سير عمل Molecular Cell لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل Molecular Cell على مشروعي الحالي"
 ---
 
 # Molecular Cell Workflow Router (molcell-workflow)

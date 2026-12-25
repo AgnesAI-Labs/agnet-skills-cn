@@ -1,6 +1,5 @@
 ---
 name: distributed-llm-pretraining-torchtitan
-name_ar: "TorchTitan للتدريب المسبق الموزع"
 description: >-
   Provides PyTorch-native distributed LLM pretraining using torchtitan with 4D
   parallelism (FSDP2, TP, PP, CP). Use when pretraining Llama 3.1, DeepSeek V3,
@@ -12,7 +11,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - model architecture
   - distributed training
@@ -24,15 +22,11 @@ examples:
   - Use distributed llm pretraining torchtitan for this task
   - Help me apply distributed llm pretraining torchtitan to my current project
 name_zh: "TorchTitan 分布式预训练"
-description_ar: "يوفّر تدريبًا مسبقًا موزعًا أصيلًا في PyTorch لنماذج اللغة الكبيرة باستخدام torchtitan مع التوازي الرباعي (FSDP2 وTP وPP وCP). يُستخدم عند التدريب المسبق لـ Llama 3.1 أو DeepSeek V3 أو نماذج مخصصة على نطاق يتراوح من 8 إلى 512+ GPU باستخدام Float8 وtorch.compile ونقاط الحفظ الموزعة."
 description_zh: >-
   使用 PyTorch 官方的 torchtitan 进行原生分布式大语言模型预训练，支持 FSDP2、张量并行、流水线并行和上下文并行组成的 4D 并行，可从 8 卡扩展到 512 卡以上，涵盖 Float8、torch.compile 和分布式检查点。
 examples_zh:
   - "用 torchtitan 在 8 张 H100 上预训练 Llama 3.1 8B，并开启 Float8"
   - "怎么在 SLURM 多节点上用 torchtitan 跑 405B 模型的 4D 并行训练？"
-examples_ar:
-  - "استخدم TorchTitan للتدريب المسبق الموزع لهذه المهمة"
-  - "ساعدني في تطبيق TorchTitan للتدريب المسبق الموزع على مشروعي الحالي"
 ---
 
 # TorchTitan - PyTorch Native Distributed LLM Pretraining

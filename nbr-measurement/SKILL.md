@@ -1,6 +1,5 @@
 ---
 name: "nbr-measurement"
-name_ar: "القياس في 南开管理评论"
 description: >-
   Use for measurement rigor in 《南开管理评论》 (Nankai Business Review) survey studies — reliability (Cronbach's α, composite reliability), validity (convergent via AVE, discriminant via Fornell-Larcker / HTMT), and common-method-bias diagnosis (Harman single-factor, marker variable, common latent factor). Use whenever a paper uses self-report scales, especially if measures were borrowed or single-source.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - nbr
   - measurement
@@ -17,14 +15,10 @@ examples:
   - Use nbr measurement for this task
   - Help me apply nbr measurement to my current project
 name_zh: "《南开管理评论》测量规范"
-description_ar: "استخدمه لصرامة القياس في دراسات المسح لـ《南开管理评论》(Nankai Business Review) — الموثوقية (α كرونباخ، الموثوقية المركّبة)، والصلاحية (التقاربية عبر AVE، والتمييزية عبر Fornell-Larcker / HTMT)، وتشخيص تحيّز الطريقة المشتركة (عامل Harman الواحد، متغير العلامة، العامل الكامن المشترك). استخدمه كلما استخدمت الورقة مقاييس تقرير ذاتي، خاصة إذا استُعيرت المقاييس أو كانت من مصدر واحد."
 description_zh: "检查《南开管理评论》问卷研究的测量质量：Cronbach's α 与组合信度、AVE 收敛效度、Fornell-Larcker 或 HTMT 区分效度、Harman 单因子与标记变量等共同方法偏差诊断，以及量表翻译回译和预测试流程。"
 examples_zh:
   - "我的量表照搬国外没做回译和预测试，按《南开管理评论》要求该补什么？"
   - "同行质疑我的区分效度只报了 AVE，帮我补 Fornell-Larcker 和 HTMT"
-examples_ar:
-  - "استخدم القياس في 南开管理评论 لهذه المهمة"
-  - "ساعدني في تطبيق القياس في 南开管理评论 على مشروعي الحالي"
 ---
 
 # 测量规范（nbr-measurement）

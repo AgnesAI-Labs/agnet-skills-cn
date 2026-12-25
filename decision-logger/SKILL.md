@@ -1,6 +1,5 @@
 ---
 name: decision-logger
-name_ar: "مسجّل القرارات"
 description: >-
   Use when logging a decision after a board meeting, reviewing past decisions or
   checking overdue actions. Keeps raw transcripts and approved decisions
@@ -11,7 +10,6 @@ license: MIT
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 tags:
   - decision
   - logger
@@ -19,15 +17,11 @@ examples:
   - Use decision logger for this task
   - Help me apply decision logger to my current project
 name_zh: "决策日志管理"
-description_ar: "استخدمها عند تسجيل قرار بعد اجتماع مجلس الإدارة، أو مراجعة قرارات سابقة، أو التحقق من الإجراءات المتأخرة. تحفظ النصوص الخام والقرارات المعتمدة منفصلين باستخدام decision_tracker.py."
 description_zh: >-
   董事会会议后记录决策、回顾历史决议或检查逾期行动项，借助 decision_tracker.py 将原始会议记录与已批准决策分开管理。
 examples_zh:
   - "把今天董事会通过的决议记进决策日志，并列出待办行动项。"
   - "帮我查一下有哪些逾期的决策行动项还没完成。"
-examples_ar:
-  - "استخدم مسجّل القرارات لهذه المهمة"
-  - "ساعدني في تطبيق مسجّل القرارات على مشروعي الحالي"
 ---
 
 # Decision Logger

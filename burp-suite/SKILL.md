@@ -1,6 +1,5 @@
 ---
 name: burp-suite
-name_ar: "Burp Suite"
 description: >-
   Test web application security with Burp Suite. Use when a user asks to
   intercept HTTP traffic, test for web vulnerabilities, fuzz API endpoints,
@@ -11,7 +10,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - burp-suite
   - web-security
@@ -22,15 +20,11 @@ examples:
   - Use burp suite for this task
   - Help me apply burp suite to my current project
 name_zh: "Burp Suite Web 安全测试"
-description_ar: "اختبار أمان تطبيقات الويب باستخدام Burp Suite. تُستخدم عندما يطلب المستخدم اعتراض مرور HTTP، أو اختبار ثغرات الويب، أو تشويش نقاط نهاية API، أو تحليل تدفقات المصادقة، أو إجراء اختبار اختراق يدوي لتطبيق ويب."
 description_zh: >-
   使用 PortSwigger 的 Burp Suite 进行 Web 应用安全测试，涵盖代理拦截 HTTP/HTTPS 流量、Repeater 手动改包、Intruder 参数模糊测试、Scanner 自动扫描和扩展自动化，适用于漏洞验证和渗透测试。
 examples_zh:
   - "帮我用 Burp Suite 测一下这个订单接口有没有 IDOR 越权漏洞"
   - "在登录接口上用 Intruder 找隐藏参数并做一轮参数模糊测试"
-examples_ar:
-  - "استخدم Burp Suite لهذه المهمة"
-  - "ساعدني في تطبيق Burp Suite على مشروعي الحالي"
 ---
 
 # Burp Suite

@@ -1,8 +1,6 @@
 ---
 name: azure-monitor-opentelemetry-py
-name_ar: "Azure Monitor OpenTelemetry (Python)"
 name_zh: "Monitor OTel 集成 Python"
-description_ar: "Azure Monitor OpenTelemetry Distro لـ Python. يُستخدم لإعداد Application Insights بسطر واحد مع التجهيز التلقائي. التشغيلات: «azure-monitor-opentelemetry» و«configure_azure_monitor» و«Application Insights» و«OpenTelemetry distro» و«auto-instrumentation»."
 description: |-
   Azure Monitor OpenTelemetry Distro for Python. Use for one-line Application Insights setup with auto-instrumentation.
   Triggers: "azure-monitor-opentelemetry", "configure_azure_monitor", "Application Insights", "OpenTelemetry distro", "auto-instrumentation".
@@ -10,16 +8,12 @@ description_zh: "Azure Monitor OpenTelemetry 发行版 Python 版：一行代码
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Enable Application Insights with one line"
   - "Auto-instrument this FastAPI service"
 examples_zh:
   - "一行代码开启 Application Insights"
   - "给这个 FastAPI 服务自动埋点"
-examples_ar:
-  - "فعّل Application Insights بسطر واحد"
-  - "جهّز خدمة FastAPI هذه تلقائيًا"
 author: Microsoft
 version: 1.0.0
 tags:

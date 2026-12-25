@@ -1,6 +1,5 @@
 ---
 name: "econometric-theory"
-name_ar: "Econometric Theory"
 description: >-
   Use when targeting Econometric Theory (ET) or deciding whether an econometric-theory manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - econometric
   - theory
@@ -17,14 +15,10 @@ examples:
   - Use econometric theory for this task
   - Help me apply econometric theory to my current project
 name_zh: "《Econometric Theory》期刊匹配"
-description_ar: "استخدمها عند استهداف Econometric Theory (ET) أو تقرير ما إذا كانت مخطوطة في النظرية الاقتصادية القياسية تناسب هذه المنصة. ترمّز ملاءمة المجلة، وتأطيرها، ومعيار الطريقة والأدلة، وأسلوبها الداخلي، وإعادة التحقق الرسمي عند التقديم، واستدلالات الرفض المكتبي."
 description_zh: "评估计量理论稿件是否适合投 Econometric Theory：覆盖渐近与有限样本分布理论、估计与推断的数学基础等主题，考察理论结果的严谨性与深度、期刊格式规范和被拒风险。"
 examples_zh:
   - "我这篇关于估计量渐近分布的纯理论论文适合投 Econometric Theory 吗？"
   - "按 Econometric Theory 的要求检查稿件的证明严谨性、格式和主题契合度"
-examples_ar:
-  - "استخدم Econometric Theory لهذه المهمة"
-  - "ساعدني في تطبيق Econometric Theory على مشروعي الحالي"
 ---
 
 # Econometric Theory (econometric-theory)

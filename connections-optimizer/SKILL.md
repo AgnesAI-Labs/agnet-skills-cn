@@ -1,23 +1,17 @@
 ---
 name: connections-optimizer
-name_ar: "محسّن الشبكة المهنية"
 name_zh: "社交关系优化"
-description_ar: "يعيد تنظيم شبكتك على X وLinkedIn عبر فرز أولوي للمراجعات، وتوصيات للمتابعة/الإضافة، ومسودات تواصل دافئ لكل قناة مكتوبة بصوت المستخدم الحقيقي. استخدمه عندما يريد المستخدم ترتيب قائمة المتابعة، أو النمو نحو أولوياته الحالية، أو إعادة موازنة رسمه الاجتماعي حول علاقات عالية الجودة."
 description: レビュー優先の整理、フォロー/追加の推薦、ユーザーの実際の声で書かれたチャネル別ウォームアウトリーチのドラフトを通じて、ユーザーのXとLinkedInネットワークを再編成します。フォローリストを整理したい、現在の優先事項に向けて成長したい、または高品質な関係を中心にソーシャルグラフのバランスを取り直したい場合に使用します。
 description_zh: "重组用户的 X 和 LinkedIn 人脉网络：评审优先的清理、关注与加好友推荐，以及用用户真实语气起草分渠道的温和外联。想整理关注列表或围绕当前目标重塑社交图谱时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Clean up my X follow list"
   - "Draft a warm outreach for this connection"
 examples_zh:
   - "整理一下我的 X 关注列表"
   - "给这个人起草一条温和的外联"
-examples_ar:
-  - "نظّف قائمة متابعتي على X"
-  - "صِغ تواصلاً دافئاً لهذا الاتصال"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

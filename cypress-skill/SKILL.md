@@ -1,6 +1,5 @@
 ---
 name: cypress-skill
-name_ar: "اختبارات Cypress"
 description: >-
   Generates production-grade Cypress E2E and component tests in JavaScript or
   TypeScript. Supports local execution and TestMu AI cloud. Use when the user
@@ -13,7 +12,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - cypress
   - skill
@@ -21,15 +19,11 @@ examples:
   - Use cypress skill for this task
   - Help me apply cypress skill to my current project
 name_zh: "Cypress 测试生成"
-description_ar: "يولّد اختبارات Cypress E2E واختبارات مكونات بمستوى الإنتاج بلغة JavaScript أو TypeScript. يدعم التنفيذ المحلي وسحابة TestMu AI. استخدمه عندما يطلب المستخدم كتابة اختبارات Cypress، أو إعداد Cypress، أو الاختبار بأوامر cy، أو يذكر \"Cypress\" أو \"cy.visit\" أو \"cy.get\" أو \"cy.intercept\". التشغيل عند: \"Cypress\"، \"cy.\"، \"component test\"، \"E2E test\"، \"TestMu\"، \"LambdaTest\"."
 description_zh: >-
   生成生产级 Cypress 端到端测试和组件测试（JavaScript/TypeScript），遵循命令链、data-cy 选择器和网络拦截等最佳实践，支持本地运行与 TestMu AI 云端执行。
 examples_zh:
   - "用 Cypress 给登录页写一组端到端测试，用 cy.intercept 模拟接口返回"
   - "给这个 React 组件写 Cypress 组件测试，并在 TestMu AI 云端跑"
-examples_ar:
-  - "استخدم اختبارات Cypress لهذه المهمة"
-  - "ساعدني في تطبيق اختبارات Cypress على مشروعي الحالي"
 ---
 
 # Cypress Automation Skill

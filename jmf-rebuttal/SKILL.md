@@ -1,6 +1,5 @@
 ---
 name: "jmf-rebuttal"
-name_ar: "الرد على المحكمين — JMF"
 description: >-
   Use when writing the response to a Journal of Marriage and Family (JMF) revise-and-resubmit. JMF reviews are double-blind and most published papers go through at least one R&R, so the response must convert each anonymous reviewer while keeping the editor confident the revision converges. Structures the response letter; it does not fabricate new results.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jmf
   - rebuttal
@@ -17,14 +15,10 @@ examples:
   - Use jmf rebuttal for this task
   - Help me apply jmf rebuttal to my current project
 name_zh: "《Journal of Marriage and Family》审稿回复"
-description_ar: "استخدمها عند كتابة الرد على مراجعة وإعادة تقديم من Journal of Marriage and Family (JMF). مراجعات JMF مزدوجة التعمية ومعظم الأوراق المنشورة تمر بـ R&R واحد على الأقل، لذا يجب أن يحوّل الرد كل محكم مجهول مع إبقاء المحرر واثقًا من تقارب المراجعة. تنظم خطاب الرد؛ ولا تختلق نتائج جديدة."
 description_zh: "针对《Journal of Marriage and Family》（JMF）的返修（R&R）决定信，起草给匿名审稿人和编辑的逐条回复与修改说明。JMF 采双盲评审，回复既要争取每一位审稿人，也要让编辑相信修订方向收敛、家庭科学贡献没有被稀释。"
 examples_zh:
   - "收到 JMF 的返修决定，三位匿名审稿人意见有冲突，帮我先理一份回复策略和逐条信件"
   - "审稿人说我的家庭理论贡献不清楚，回复信里怎么结合修改稿讲清楚？"
-examples_ar:
-  - "استخدم الرد على المحكمين — JMF لهذه المهمة"
-  - "ساعدني في تطبيق الرد على المحكمين — JMF على مشروعي الحالي"
 ---
 
 # R&R Rebuttal (jmf-rebuttal)

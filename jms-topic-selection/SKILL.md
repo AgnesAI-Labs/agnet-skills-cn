@@ -1,6 +1,5 @@
 ---
 name: "jms-topic-selection"
-name_ar: "اختيار الموضوع — JMS"
 description: >-
   Use when scoping or stress-testing whether a research question fits the Journal of Management Studies (JMS) — a phenomenon-grounded management-theory question, quantitative or qualitative. Decides fit and framing direction; it does not build the theory (jms-theory-development) or position the literature (jms-literature-positioning).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jms
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use jms topic selection for this task
   - Help me apply jms topic selection to my current project
 name_zh: "《Journal of Management Studies》选题定位"
-description_ar: "استخدمها عند تحديد نطاق أو اختبار ما إذا كان سؤال بحثي يناسب Journal of Management Studies (JMS) — سؤال نظرية إدارة مؤصل بظاهرة، كميًا أو نوعيًا. تقرر الملاءمة واتجاه التأطير؛ ولا تبني النظرية (jms-theory-development) ولا تحدد موقع الأدبيات (jms-literature-positioning)."
 description_zh: "判断一个研究问题是否适合《Journal of Management Studies》（JMS）：它应是扎根于管理现象的普遍管理理论问题，定量或定性均可，并把它与 AMJ、Organization Studies、JoM、SMJ 等候选期刊的比较纳入考量。"
 examples_zh:
   - "我这个偏实践的现象，怎么把它提炼成 JMS 认可的管理理论问题？"
   - "手里有一个有趣发现，帮我判断投 JMS 合适还是去 AMJ 或 SMJ"
-examples_ar:
-  - "استخدم اختيار الموضوع — JMS لهذه المهمة"
-  - "ساعدني في تطبيق اختيار الموضوع — JMS على مشروعي الحالي"
 ---
 
 # Topic Selection (jms-topic-selection)

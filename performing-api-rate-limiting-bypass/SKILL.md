@@ -1,6 +1,5 @@
 ---
 name: "performing-api-rate-limiting-bypass"
-name_ar: "تجاوز تحديد معدل API"
 description: >-
   'Tests API rate limiting for bypass vulnerabilities using Python (requests/aiohttp) and Burp Suite Turbo Intruder to manipulate headers (e.g. X-Forwarded-For spoofing), IPs, HTTP methods, API versions, and encodings, mapping findings to OWASP API4:2023 Unrestricted Resource Consumption. Use when assessing, under written authorization, whether rate limits can be bypassed to enable brute force or resource-exhaustion attacks. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - api
   - rate
@@ -19,14 +17,10 @@ examples:
   - Use performing api rate limiting bypass for this task
   - Help me apply performing api rate limiting bypass to my current project
 name_zh: "API 速率限制绕过测试"
-description_ar: "يختبر تحديد معدل API لثغرات التجاوز باستخدام Python (requests/aiohttp) وBurp Suite Turbo Intruder للتلاعب بالترويسات (مثل انتحال X-Forwarded-For) وعناوين IP وطرق HTTP وإصدارات API والترميزات، مع ربط النتائج بـ OWASP API4:2023 استهلاك الموارد غير المقيّد. استخدمه عند تقييم إمكانية تجاوز حدود المعدل — بموجب تفويض كتابي — لتمكين هجمات القوة الغاشمة أو استنزاف الموارد."
 description_zh: "用 Python requests/aiohttp 和 Burp Suite Turbo Intruder 测试 API 限流能否被绕过：伪造 X-Forwarded-For 等请求头、更换 IP 或 HTTP 方法和版本，对应 OWASP API4:2023 资源消耗限制缺失。"
 examples_zh:
   - "测试我们登录接口的 API 限流能不能通过伪造 X-Forwarded-For 绕过"
   - "评估不同 API 版本和 HTTP 方法上的速率限制是否一致生效"
-examples_ar:
-  - "استخدم تجاوز تحديد معدل API لهذه المهمة"
-  - "ساعدني في تطبيق تجاوز تحديد معدل API على مشروعي الحالي"
 ---
 # Performing API Rate Limiting Bypass
 

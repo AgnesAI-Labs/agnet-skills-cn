@@ -1,6 +1,5 @@
 ---
 name: baserow
-name_ar: "Baserow"
 description: >-
   Build database-powered applications with Baserow, the open-source no-code
   database. Use when a user asks to create spreadsheet databases, build
@@ -12,7 +11,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - database
   - spreadsheet
@@ -23,15 +21,11 @@ examples:
   - Use baserow for this task
   - Help me apply baserow to my current project
 name_zh: "Baserow 无代码数据库"
-description_ar: "بناء تطبيقات مدعومة بقواعد البيانات باستخدام Baserow، وهي قاعدة بيانات مفتوحة المصدر بدون كود. تُستخدم عندما يطلب المستخدم إنشاء قواعد بيانات جدولية، أو بناء سير عمل متصل بـ API، أو إدارة بيانات علائقية، أو استضافة Baserow ذاتيًا كبديل لـ Airtable."
 description_zh: >-
   Baserow 是开源无代码数据库平台，可作为 Airtable 的替代方案，提供表格界面、REST API、表单和工作流自动化，适合搭建关系型数据应用、连接 API 流程或自托管部署。
 examples_zh:
   - "帮我在服务器上自托管 Baserow，并写个脚本把新线索自动推送进表格"
   - "用 Baserow 建一个客户管理数据库，给关联表加一个汇总字段"
-examples_ar:
-  - "استخدم Baserow لهذه المهمة"
-  - "ساعدني في تطبيق Baserow على مشروعي الحالي"
 ---
 
 # Baserow — Open-Source No-Code Database

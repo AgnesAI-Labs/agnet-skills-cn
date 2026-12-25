@@ -1,6 +1,5 @@
 ---
 name: "nature-immunology"
-name_ar: "Nature Immunology"
 description: >-
   Use when targeting Nature Immunology (Nat Immunol) or deciding whether an immunology manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - nature
   - immunology
@@ -17,14 +15,10 @@ examples:
   - Use nature immunology for this task
   - Help me apply nature immunology to my current project
 name_zh: "《Nature Immunology》期刊匹配"
-description_ar: "استخدمه عند استهداف Nature Immunology (Nat Immunol) أو تقرير ما إذا كانت مخطوطة مناعة تناسب هذه المنصة. يشفّر ملاءمة المجلة، والتأطير، ومعيار المنهج والأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، وقواعد الرفض المكتبي."
 description_zh: "免疫学稿件与 Nature Immunology 的契合度：要求研究推动免疫学概念框架，涉及免疫细胞发育、活化、调控或与感染、肿瘤、自身免疫和稳态的交叉，只有亚专科兴趣的工作难过初筛。"
 examples_zh:
   - "我发现的共刺激分子只在细分领域有意义，能投 Nature Immunology 吗？"
   - "按该刊的高门槛评估这篇肿瘤免疫论文的概念新意和叙事"
-examples_ar:
-  - "استخدم Nature Immunology لهذه المهمة"
-  - "ساعدني في تطبيق Nature Immunology على مشروعي الحالي"
 ---
 
 # Nature Immunology (nature-immunology)

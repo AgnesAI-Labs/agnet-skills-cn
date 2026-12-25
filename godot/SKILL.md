@@ -1,6 +1,5 @@
 ---
 name: godot
-name_ar: "Godot"
 description: >-
   Godot is a free, open-source engine for 2D and 3D games, built around scenes
   and nodes and scripted in GDScript or C#. Use when a user asks to build a game
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - game-engine
   - gdscript
@@ -24,15 +22,11 @@ examples:
   - Use godot for this task
   - Help me apply godot to my current project
 name_zh: "Godot 游戏引擎"
-description_ar: "Godot محرك مجاني ومفتوح المصدر لألعاب ثنائية وثلاثية الأبعاد، مبني على المشاهد والعقد ويُبرمج بلغة GDScript أو C#. استخدمه عندما يطلب المستخدم بناء لعبة في Godot 4، أو كتابة GDScript لحركة اللاعب أو الإشارات أو الآلات الحالية، أو كتابة shader في Godot، أو فحص مشروع أو اختباره بدون واجهة عبر سطر الأوامر، أو تصدير إصدارات لسطح المكتب والجوال والويب في CI."
 description_zh: >-
   Godot 是免费开源的 2D 和 3D 游戏引擎，基于场景和节点，使用 GDScript 或 C# 编写脚本，支持着色器、无头命令行测试以及在 CI 中导出桌面、移动端和 Web 构建。
 examples_zh:
   - "用 Godot 4 写一段玩家移动和跳跃的 GDScript 脚本。"
   - "在 GitHub Actions 里用 Godot 无头模式跑脚本检查并导出 Linux 和 Web 版本。"
-examples_ar:
-  - "استخدم Godot لهذه المهمة"
-  - "ساعدني في تطبيق Godot على مشروعي الحالي"
 ---
 
 # Godot Engine — Open-Source Game Engine

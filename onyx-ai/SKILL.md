@@ -1,6 +1,5 @@
 ---
 name: onyx-ai
-name_ar: "Onyx AI"
 description: >-
   Deploy and configure Onyx, a self-hosted AI chat platform with RAG and 25+
   data connectors. Use when: setting up private ChatGPT alternative, connecting
@@ -12,7 +11,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - self-hosted
   - rag
@@ -23,15 +21,11 @@ examples:
   - Use onyx ai for this task
   - Help me apply onyx ai to my current project
 name_zh: "Onyx 企业 AI 平台"
-description_ar: "انشر Onyx واضبطه، وهو منصة محادثة AI مستضافة ذاتيًا مع RAG وأكثر من 25 موصل بيانات. استخدمه عند: إعداد بديل خاص لـ ChatGPT، وربط AI بمستندات الشركة، وبناء مساعد AI للمؤسسات مع وصول إلى Confluence وSlack وDrive."
 description_zh: >-
   部署和配置 Onyx 自托管 AI 聊天平台，接入 Confluence、Slack、Google Drive 等 25 种以上数据源，基于 RAG 构建企业私有问答助手。
 examples_zh:
   - "用 Docker Compose 部署 Onyx，把公司的 Confluence 和 Slack 接进去。"
   - "给团队搭一个私有 ChatGPT 替代品，能检索公司内部文档。"
-examples_ar:
-  - "استخدم Onyx AI لهذه المهمة"
-  - "ساعدني في تطبيق Onyx AI على مشروعي الحالي"
 ---
 
 # Onyx AI

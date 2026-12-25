@@ -1,6 +1,5 @@
 ---
 name: "telnyx-ai-inference-ruby"
-name_ar: "استدلال الذكاء الاصطناعي — Ruby SDK"
 description: >-
   Access Telnyx LLM inference APIs, embeddings, and AI analytics for call insights and summaries. This skill provides Ruby SDK examples.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - ai
@@ -19,14 +17,10 @@ examples:
   - Use telnyx ai inference ruby for this task
   - Help me apply telnyx ai inference ruby to my current project
 name_zh: "Telnyx AI 推理与通话洞察（Ruby）"
-description_ar: "الوصول إلى واجهات استدلال LLM من Telnyx والتضمينات وتحليلات الذكاء الاصطناعي لرؤى المكالمات وملخصاتها. توفّر هذه المهارة أمثلة Ruby SDK."
 description_zh: "在 Ruby 中通过 Telnyx SDK 调用 LLM 推理、嵌入及通话摘要等 AI 分析能力。"
 examples_zh:
   - "用 Ruby SDK 调 Telnyx 推理接口"
   - "用 Ruby 查看通话的 AI 摘要"
-examples_ar:
-  - "استخدم استدلال الذكاء الاصطناعي — Ruby SDK لهذه المهمة"
-  - "ساعدني في تطبيق استدلال الذكاء الاصطناعي — Ruby SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

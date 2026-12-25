@@ -1,6 +1,5 @@
 ---
 name: "implementing-browser-isolation-for-zero-trust"
-name_ar: "تنفيذ عزل المتصفح للثقة الصفرية"
 description: >-
   'Deploys remote browser isolation (RBI) as a core component of a Zero Trust architecture. Implements isolation policies with URL categorization and risk-based routing, content disarming and reconstruction (CDR) for file sanitization, data loss prevention controls within isolated sessions, and integration with Secure Web Gateway and ZTNA platforms. Based on Cloudflare Browser Isolation, Menlo Security, and Zscaler RBI approaches. Use when hardening web access against zero-day exploits, phishing, credential theft, and browser-based data exfiltration. '
 author: "mukul975"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - browser
   - isolation
@@ -19,14 +17,10 @@ examples:
   - Use implementing browser isolation for zero trust for this task
   - Help me apply implementing browser isolation for zero trust to my current project
 name_zh: "零信任远程浏览器隔离部署"
-description_ar: "ينشر عزل المتصفح البعيد (RBI) كمكوّن أساسي في بنية الثقة الصفرية. ينفّذ سياسات العزل مع تصنيف عناوين URL والتوجيه القائم على المخاطر، ونزع وإعادة بناء المحتوى (CDR) لتعقيم الملفات، وضوابط منع تسرب البيانات داخل الجلسات المعزولة، والتكامل مع Secure Web Gateway ومنصات ZTNA. يستند إلى مقاربات Cloudflare Browser Isolation وMenlo Security وZscaler RBI. استخدمه لتقوية الوصول إلى الويب ضد استغلال الثغرات اليومية والتصيد وسرقة بيانات الاعتماد وتسريب البيانات عبر المتصفح."
 description_zh: "将远程浏览器隔离（RBI）作为零信任架构的核心组件部署，实现带 URL 分类和风险路由的隔离策略、内容消解与重建（CDR）文件净化、隔离会话内的数据防泄露控制，并与 SWG 和 ZTNA 平台集成。"
 examples_zh:
   - "按 Cloudflare Browser Isolation 的方案给高风险网站配置远程浏览器隔离和下载文件 CDR"
   - "在隔离会话里启用 DLP 策略，阻止用户把网页内容复制、上传或下载到本地"
-examples_ar:
-  - "استخدم تنفيذ عزل المتصفح للثقة الصفرية لهذه المهمة"
-  - "ساعدني في تطبيق تنفيذ عزل المتصفح للثقة الصفرية على مشروعي الحالي"
 ---
 
 # Implementing Browser Isolation for Zero Trust

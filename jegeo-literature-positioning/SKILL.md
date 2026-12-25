@@ -1,6 +1,5 @@
 ---
 name: "jegeo-literature-positioning"
-name_ar: "تحديد الموقع في الأدبيات — JEG"
 description: >-
   Use when staking a Journal of Economic Geography (JEG) manuscript's contribution against both the geographical-economics and human-geography frontiers, and against sibling journals. Sharpens positioning; it does not invent citations.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jegeo
   - literature
@@ -18,14 +16,10 @@ examples:
   - Use jegeo literature positioning for this task
   - Help me apply jegeo literature positioning to my current project
 name_zh: "《Journal of Economic Geography》文献定位"
-description_ar: "استخدمها عند تثبيت مساهمة مخطوطة Journal of Economic Geography (JEG) مقابل حدود الاقتصاد الجغرافي والجغرافيا البشرية معًا، ومقابل المجلات الشقيقة. تصقل تحديد الموقع؛ ولا تختلق استشهادات."
 description_zh: "同时对照地理经济学与人文地理学两条前沿来定位《Journal of Economic Geography》稿件的贡献，避免只引用 NEG 或只引用演化、制度文献而被认为「已有研究」，并说明与 JUE、RSUE 等相近刊的边界。"
 examples_zh:
   - "审稿人说这个结论早有人做过，帮我同时对照两派文献重新定位贡献"
   - "帮我把这篇 JEG 论文的贡献写清相对于集聚经济学和演化地理学的新意"
-examples_ar:
-  - "استخدم تحديد الموقع في الأدبيات — JEG لهذه المهمة"
-  - "ساعدني في تطبيق تحديد الموقع في الأدبيات — JEG على مشروعي الحالي"
 ---
 
 # Literature Positioning (jegeo-literature-positioning)

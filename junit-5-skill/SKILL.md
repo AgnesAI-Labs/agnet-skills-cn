@@ -1,6 +1,5 @@
 ---
 name: junit-5-skill
-name_ar: "اختبارات JUnit 5 في Java"
 description: >-
   Generates production-grade JUnit 5 unit and integration tests in Java. Covers
   assertions, parameterized tests, lifecycle hooks, mocking with Mockito, and
@@ -13,7 +12,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - junit
   - skill
@@ -21,15 +19,11 @@ examples:
   - Use junit 5 skill for this task
   - Help me apply junit 5 skill to my current project
 name_zh: "JUnit 5 测试"
-description_ar: "ينشئ اختبارات وحدة وتكامل بمستوى الإنتاج باستخدام JUnit 5 في Java. يغطي التأكيدات والاختبارات المُعاملة (parameterized) وخطافات دورة الحياة والمحاكاة باستخدام Mockito والاختبارات المتداخلة. استخدمه عندما يذكر المستخدم «JUnit» أو «JUnit 5» أو «@Test» أو «assertEquals» أو «Assertions» أو «Java unit test». يُفعّل عند: «JUnit» و«@Test» و«assertEquals» و«Java test» و«unit test Java»."
 description_zh: >-
   为 Java 项目生成 JUnit 5 单元测试和集成测试，覆盖断言、参数化测试、生命周期钩子、Mockito Mock 和嵌套测试。
 examples_zh:
   - "帮我给这个 Java 服务类写 JUnit 5 单元测试并用 Mockito 模拟依赖"
   - "用参数化测试覆盖这个金额计算方法的多种输入"
-examples_ar:
-  - "استخدم اختبارات JUnit 5 في Java لهذه المهمة"
-  - "ساعدني في تطبيق اختبارات JUnit 5 في Java على مشروعي الحالي"
 ---
 
 # JUnit 5 Testing Skill

@@ -1,6 +1,5 @@
 ---
 name: agentscope
-name_ar: "AgentScope"
 description: >-
   Build and trace AI agents in Python with AgentScope, an open-source agent
   framework with a ReAct loop, tools, middleware, team pipelines and
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - agents
   - observability
@@ -24,15 +22,11 @@ examples:
   - Use agentscope for this task
   - Help me apply agentscope to my current project
 name_zh: "AgentScope 智能体框架"
-description_ar: "يبني ويتتبع وكلاء الذكاء الاصطناعي في Python باستخدام AgentScope، إطار وكلاء مفتوح المصدر بحلقة ReAct وأدوات ووسيط وخطوط فرق وتتبّع OpenTelemetry. يُستخدم عند بناء وكلاء إنتاجيين يحتاجون إلى قابلية الملاحظة، أو تصحيح استدعاءات النموذج والأدوات للوكيل، أو تحديد سقف إنفاق الرموز لكل رد، أو تنسيق قائد مع وكلاء متخصصين."
 description_zh: >-
   用 Python 框架 AgentScope 构建和追踪 AI 智能体，基于 ReAct 循环并支持工具、中间件、团队流水线和 OpenTelemetry 追踪，适合需要可观测性、调试模型与工具调用或限制单次回复 token 开销的场景。
 examples_zh:
   - "用 AgentScope 写一个客服智能体，并把模型和工具调用链路追踪到本地 Jaeger"
   - "给这个研究员加写手的团队设置每次回复的 token 花费上限"
-examples_ar:
-  - "استخدم AgentScope لهذه المهمة"
-  - "ساعدني في تطبيق AgentScope على مشروعي الحالي"
 ---
 
 # AgentScope

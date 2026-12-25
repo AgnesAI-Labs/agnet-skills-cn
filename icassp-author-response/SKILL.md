@@ -1,6 +1,5 @@
 ---
 name: "icassp-author-response"
-name_ar: "رد المؤلف على ICASSP"
 description: >-
   Use when drafting an ICASSP rebuttal or author response to reviews, covering the recently added and short author-response window, the single-blind setting where reviewers already know you, answering signal-processing reviewers from the four-page record without a revised PDF, and writing for the technical-committee decision rather than for tone.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - icassp
   - author
@@ -18,14 +16,10 @@ examples:
   - Use icassp author response for this task
   - Help me apply icassp author response to my current project
 name_zh: "ICASSP 审稿回复"
-description_ar: "استخدمه عند صياغة رد ICASSP أو رد المؤلف على المراجعات، ويغطي نافذة رد المؤلف المضافة حديثًا والقصيرة، وإعداد التعمية الأحادية حيث يعرف المراجعون هويتك بالفعل، والإجابة عن مراجعي معالجة الإشارات من السجل ذي الصفحات الأربع دون PDF معدّل، والكتابة لقرار اللجنة التقنية بدل النبرة."
 description_zh: "起草 ICASSP 的审稿回复或作者回复：面对较短的作者回复窗口和审稿人已知作者身份的单盲评审，在没有修改版 PDF 的情况下基于四页投稿内容回应信号处理审稿人，面向技术委员会的决定而非追求语气。"
 examples_zh:
   - "ICASSP 审稿人质疑我的基线太旧，但没有修改版 PDF，rebuttal 里该怎么回应？"
   - "ICASSP 作者回复窗口很短，帮我起草一份能说服技术委员会的四页投稿回应"
-examples_ar:
-  - "استخدم رد المؤلف على ICASSP لهذه المهمة"
-  - "ساعدني في تطبيق رد المؤلف على ICASSP على مشروعي الحالي"
 ---
 
 # ICASSP Author Response

@@ -1,8 +1,6 @@
 ---
 name: critical-code-reviewer
-name_ar: "مراجع الكود النقدي"
 name_zh: 严格代码评审
-description_ar: "راجع الكود أو طلبات السحب بصرامة من أجل الصحة والأمان وإمكانية الوصول وقابلية الصيانة والاختبارات والحالات الحدية. استخدمه عندما يطلب المستخدمون مراجعة كود نقدية، أو يريدون جولة موجهة في النتائج، أو يحتاجون تغذية راجعة موجهة للمنفذ، أو يريدون تجهيز أو إنشاء أو تقديم مراجعة طلب سحب في GitHub."
 description: >-
   Rigorously review code or pull requests for correctness, security,
   accessibility, maintainability, tests, and edge cases. Use when users
@@ -14,15 +12,10 @@ description_zh: >-
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples_zh:
   - 严格审一下这段代码
   - 帮我审这个 PR，别客气
   - 把问题逐条讲清楚
-examples_ar:
-  - "أعطِ هذا مراجعة نقدية"
-  - "راجع طلب السحب الخاص بي بصرامة"
-  - "خذني في جولة في النتائج"
 examples:
   - Give this a critical review
   - Review my PR rigorously

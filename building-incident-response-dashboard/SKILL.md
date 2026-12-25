@@ -1,6 +1,5 @@
 ---
 name: "building-incident-response-dashboard"
-name_ar: "لوحة الاستجابة للحوادث"
 description: >-
   'Builds real-time incident response dashboards in Splunk, Elastic, or Grafana to provide SOC analysts and leadership with situational awareness during active incidents, tracking affected systems, containment status, IOC spread, and response timeline. Use when IR teams need unified visibility during incident coordination and post-incident reporting. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - incident
   - response
@@ -18,14 +16,10 @@ examples:
   - Use building incident response dashboard for this task
   - Help me apply building incident response dashboard to my current project
 name_zh: "事件响应态势仪表盘"
-description_ar: "يبني لوحات استجابة للحوادث في الوقت الفعلي في Splunk أو Elastic أو Grafana لتزويد محللي SOC والقيادة بوعي موقفي أثناء الحوادث النشطة، مع تتبع الأنظمة المتأثرة وحالة الاحتواء وانتشار IOC والخط الزمني للاستجابة. تُستخدم عندما تحتاج فرق IR إلى رؤية موحدة أثناء تنسيق الحوادث والتقارير بعد الحادث."
 description_zh: "在 Splunk、Elastic 或 Grafana 中搭建实时事件响应仪表盘，让 SOC 分析师和管理层在处置期间掌握受影响系统、遏制状态、IOC 扩散范围和响应时间线。"
 examples_zh:
   - "给正在处置的 IR-2024-0450 事件做一个 Splunk 实时看板，展示受影响主机和遏制进度"
   - "把事件时间线和 IOC 扩散情况做成 Grafana 看板，用于事后复盘汇报"
-examples_ar:
-  - "استخدم لوحة الاستجابة للحوادث لهذه المهمة"
-  - "ساعدني في تطبيق لوحة الاستجابة للحوادث على مشروعي الحالي"
 ---
 # Building Incident Response Dashboard
 

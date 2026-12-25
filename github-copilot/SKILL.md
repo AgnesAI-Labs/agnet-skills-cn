@@ -1,6 +1,5 @@
 ---
 name: github-copilot
-name_ar: "المساعد GitHub Copilot"
 description: >-
   GitHub Copilot is an AI coding assistant for VS Code and the terminal that
   suggests code inline, answers questions in chat, and runs agent tasks across a
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - ai
   - copilot
@@ -25,15 +23,11 @@ examples:
   - Use github copilot for this task
   - Help me apply github copilot to my current project
 name_zh: "GitHub Copilot 使用"
-description_ar: "GitHub Copilot مساعد ترميز بالذكاء الاصطناعي لـ VS Code والطرفية يقترح الشيفرة ضمنيًا ويجيب عن الأسئلة في المحادثة ويشغّل مهام الوكلاء عبر المشروع. يُستخدم عندما يطلب المستخدم إعداد Copilot، أو كتابة مطالبات أفضل لـ Copilot Chat، أو استخدام الأوامر المائلة أو سياق #codebase، أو توليد اختبارات بـ /tests، أو الانتقال من امتداد gh copilot المتقاعد إلى GitHub Copilot CLI."
 description_zh: >-
   指导在 VS Code 和终端中高效使用 GitHub Copilot，包括内联代码补全、Chat 提问、斜杠命令、#codebase 上下文和智能体任务，以及从旧版 gh copilot 扩展迁移到 Copilot CLI。
 examples_zh:
   - "在 VS Code 里怎么配置 GitHub Copilot，让内联建议更准确？"
   - "把旧的 gh copilot 命令换成新的 GitHub Copilot CLI 用法。"
-examples_ar:
-  - "استخدم المساعد GitHub Copilot لهذه المهمة"
-  - "ساعدني في تطبيق المساعد GitHub Copilot على مشروعي الحالي"
 ---
 
 # GitHub Copilot — AI Pair Programming

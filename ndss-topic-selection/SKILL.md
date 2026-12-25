@@ -1,6 +1,5 @@
 ---
 name: "ndss-topic-selection"
-name_ar: "اختيار موضوع NDSS"
 description: >-
   Use when deciding whether a security project belongs at NDSS — the Network and Distributed System Security Symposium — or should route to IEEE S&P, USENIX Security, CCS, PETS, IMC, or ACSAC, applying NDSS's networked-adversary and deployment-realism tests before any writing begins.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ndss
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use ndss topic selection for this task
   - Help me apply ndss topic selection to my current project
 name_zh: "NDSS 选题定位"
-description_ar: "استخدمه عند تقرير ما إذا كان مشروع أمني ينتمي إلى NDSS — ندوة أمن الأنظمة والشبكات الموزعة — أو يجب توجيهه إلى IEEE S&P أو USENIX Security أو CCS أو PETS أو IMC أو ACSAC، مع تطبيق اختباري الخصم الشبكي وواقعية النشر في NDSS قبل بدء أي كتابة."
 description_zh: "安全项目应投 NDSS 还是 IEEE S&P、USENIX Security、CCS、PETS、IMC 或 ACSAC：用网络化对手测试和部署真实性测试检验选题是否契合 NDSS 对网络与分布式系统安全的侧重。"
 examples_zh:
   - "我的加密协议实现研究投 NDSS 还是密码学会议更对口？"
   - "动手写之前帮我用网络化测试判断这个安全项目该不该投 NDSS"
-examples_ar:
-  - "استخدم اختيار موضوع NDSS لهذه المهمة"
-  - "ساعدني في تطبيق اختيار موضوع NDSS على مشروعي الحالي"
 ---
 
 # NDSS Topic Selection

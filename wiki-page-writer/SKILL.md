@@ -1,23 +1,17 @@
 ---
 name: wiki-page-writer
-name_ar: "كاتب صفحات الويكي"
 name_zh: "技术深度文档页"
-description_ar: "يولّد صفحات توثيق تقنية غنية بمخططات Mermaid للوضع الداكن، واستشهادات بشيفرة المصدر، وعمق من المبادئ الأولى. يُستخدم عند كتابة التوثيق، أو توليد صفحات ويكي، أو إنشاء تحليلات تقنية معمقة، أو توثيق مكونات أو أنظمة محددة."
 description: Generates rich technical documentation pages with dark-mode Mermaid diagrams, source code citations, and first-principles depth. Use when writing documentation, generating wiki pages, creating technical deep-dives, or documenting specific components or systems.
 description_zh: "生成有证据深度的技术文档页：暗色模式 Mermaid 图、源码引用与第一性原理式讲解。要给组件或系统写深度文档时使用。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 examples:
   - "Document this component in depth"
   - "Add source citations and diagrams"
 examples_zh:
   - "深入文档化这个组件"
   - "配上源码引用和图表"
-examples_ar:
-  - "وثّق هذا المكوّن بعمق"
-  - "أضف استشهادات بالمصدر ومخططات"
 author: Microsoft
 version: 1.0.0
 tags:

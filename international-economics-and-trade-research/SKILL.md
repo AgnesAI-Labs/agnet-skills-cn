@@ -1,6 +1,5 @@
 ---
 name: "international-economics-and-trade-research"
-name_ar: "مجلة «استكشاف الاقتصاد والتجارة الدوليين»"
 description: >-
   Use when targeting 《国际经贸探索》(International Economics and Trade Research — 广东外语外贸大学主办的月刊, CN 44-1302/F) or deciding whether a Chinese trade/open-economy/business manuscript fits this venue. Encodes the journal's fit, 顺序编码制 house style, 粤港澳/开放经济 落点, official re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - international
   - economics
@@ -19,14 +17,10 @@ examples:
   - Use international economics and trade research for this task
   - Help me apply international economics and trade research to my current project
 name_zh: "《国际经贸探索》投稿定位"
-description_ar: "استخدمه عند الاستهداف في مجلة «استكشاف الاقتصاد والتجارة الدوليين» (International Economics and Trade Research — مجلة شهرية تصدرها جامعة الدراسات الأجنبية في قوانغدونغ، CN 44-1302/F) أو عند تقرير مدى ملاءمة مخطوطة صينية في التجارة/الاقتصاد المفتوح/الأعمال لهذه المنصة. يرمّز ملاءمة المجلة وأسلوبها الداخلي للترقيم التسلسلي وزاوية منطقة قوانغ-هونغ كونغ-ماكاو/الاقتصاد المفتوح وإعادة التحقق الرسمي واستدلالات الرفض الأولي."
 description_zh: "为广东外语外贸大学主办的《国际经贸探索》做选刊与改稿判断：偏好国际贸易、跨境电商、企业国际化和粤港澳开放等实务落点，提示万字篇幅、顺序编码制体例、匿名审稿要求和拒稿风险。"
 examples_zh:
   - "我的粤港澳跨境电商研究适合投《国际经贸探索》吗？"
   - "帮我按《国际经贸探索》的体例和选题偏好调整这篇贸易政策稿"
-examples_ar:
-  - "استخدم مجلة «استكشاف الاقتصاد والتجارة الدوليين» لهذه المهمة"
-  - "ساعدني في تطبيق مجلة «استكشاف الاقتصاد والتجارة الدوليين» على مشروعي الحالي"
 ---
 
 # 《国际经贸探索》投稿（international-economics-and-trade-research）

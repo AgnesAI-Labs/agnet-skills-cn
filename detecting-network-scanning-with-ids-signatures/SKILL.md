@@ -1,6 +1,5 @@
 ---
 name: "detecting-network-scanning-with-ids-signatures"
-name_ar: "كشف مسح الشبكة بتوقيعات IDS"
 description: >-
   Detect network reconnaissance and port scanning using Suricata and Snort IDS signatures, threshold-based detection rules, and traffic anomaly analysis to identify Nmap, Masscan, and custom scanning activity.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - network
   - ids
@@ -18,14 +16,10 @@ examples:
   - Use detecting network scanning with ids signatures for this task
   - Help me apply detecting network scanning with ids signatures to my current project
 name_zh: "IDS 签名网络扫描检测"
-description_ar: "اكتشف الاستطلاع الشبكي ومسح المنافذ باستخدام توقيعات Suricata وSnort IDS، وقواعد الكشف القائمة على العتبات، وتحليل شذوذ الحركة لتحديد Nmap وMasscan ونشاط المسح المخصص."
 description_zh: "利用 Suricata 和 Snort 的 IDS 签名、基于阈值的检测规则和流量异常分析，识别 Nmap、Masscan 以及自定义端口扫描和网络侦察活动。"
 examples_zh:
   - "写 Suricata 规则来检测 Nmap 和 Masscan 的端口扫描特征"
   - "配置 Suricata 阈值规则，对短时间内的端口探测告警"
-examples_ar:
-  - "استخدم كشف مسح الشبكة بتوقيعات IDS لهذه المهمة"
-  - "ساعدني في تطبيق كشف مسح الشبكة بتوقيعات IDS على مشروعي الحالي"
 ---
 
 # Detecting Network Scanning with IDS Signatures

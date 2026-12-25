@@ -1,6 +1,5 @@
 ---
 name: "jmcb-rebuttal"
-name_ar: "الرد على المحكمين — JMCB"
 description: >-
   Use when a Journal of Money, Credit and Banking (JMCB) decision letter or referee report has arrived and you need a response-letter strategy and revision plan. Turns the reports into a prioritized, point-by-point rebuttal; it does not re-run the core analysis or re-write the paper.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jmcb
   - rebuttal
@@ -17,14 +15,10 @@ examples:
   - Use jmcb rebuttal for this task
   - Help me apply jmcb rebuttal to my current project
 name_zh: "《Journal of Money, Credit and Banking》审稿回复"
-description_ar: "استخدمها عند وصول خطاب قرار أو تقرير محكم من Journal of Money, Credit and Banking (JMCB) والحاجة إلى استراتيجية خطاب رد وخطة مراجعة. تحوّل التقارير إلى رد مُرتّب أولويات ونقطة بنقطة؛ ولا تعيد تشغيل التحليل الأساسي ولا إعادة كتابة الورقة."
 description_zh: "JMCB 决定信或审稿报告到达后制定回复策略：解读编辑优先级，协调要求结构模型与要求简约实证的审稿人分歧，区分必做和可辩的修改。"
 examples_zh:
   - "JMCB 返回 R&R，一个审稿人要结构模型一个要简约式，帮我写回复方案"
   - "审稿人要求重做识别和测量，帮我规划 JMCB 返修顺序并起草逐条回复"
-examples_ar:
-  - "استخدم الرد على المحكمين — JMCB لهذه المهمة"
-  - "ساعدني في تطبيق الرد على المحكمين — JMCB على مشروعي الحالي"
 ---
 
 # Rebuttal Strategy (jmcb-rebuttal)

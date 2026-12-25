@@ -1,6 +1,5 @@
 ---
 name: warp
-name_ar: "طرفية Warp"
 description: >-
   Warp is a terminal with command blocks and a built-in coding agent. Use this
   skill to write Warp Workflows (parameterized commands), share them through
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 tags:
   - terminal
   - cli
@@ -24,15 +22,11 @@ examples:
   - Use warp for this task
   - Help me apply warp to my current project
 name_zh: "Warp 终端配置"
-description_ar: "Warp هو طرفية (terminal) ذات كتل أوامر ووكيل برمجة مدمج. استخدم هذه المهارة لكتابة Warp Workflows (أوامر ذات معاملات)، ومشاركتها عبر Warp Drive، وإعداد السمات أو تهيئات التبويبات أو تهيئات التشغيل، واستخدام الكتل والدفاتر ووضع الوكيل. الكلمات المحفّزة: warp terminal، warp workflow، warp drive، warp theme، launch configuration."
 description_zh: >-
   Warp 是带命令块和内置编码智能体的终端，讲解如何编写参数化 Warp Workflows、通过 Warp Drive 共享、配置主题、标签页和启动配置，以及使用 Blocks 和 Notebooks。
 examples_zh:
   - "帮我写一个 Warp Workflow，把部署命令做成可复用、可填参数的模板"
   - "给 Warp 终端配一套自定义主题和标签页布局，并同步到 Warp Drive"
-examples_ar:
-  - "استخدم طرفية Warp لهذه المهمة"
-  - "ساعدني في تطبيق طرفية Warp على مشروعي الحالي"
 ---
 
 # Warp — Modern Terminal & Workflow Automation

@@ -1,6 +1,5 @@
 ---
 name: "the-william-and-mary-quarterly"
-name_ar: "مجلة The William and Mary Quarterly"
 description: >-
   Use when targeting The William and Mary Quarterly or deciding whether an early-American or Atlantic-world history manuscript fits this venue. Encodes the journal's fit, its primary-source and historiographical bar for "vast early America," Chicago house style and double-blind norms, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - william
   - mary
@@ -18,14 +16,10 @@ examples:
   - Use the william and mary quarterly for this task
   - Help me apply the william and mary quarterly to my current project
 name_zh: "《The William and Mary Quarterly》期刊匹配"
-description_ar: "يُستخدم عند استهداف مجلة The William and Mary Quarterly أو تحديد ما إذا كانت مخطوطة في تاريخ أمريكا المبكرة أو العالم الأطلسي تناسب هذه الوجهة. يشفّر ملاءمة المجلة ومعيار المصادر الأولية والكتابة التاريخية لـ «vast early America» وأسلوب Chicago ومعايير التحكيم المزدوج وإعادة فحص التقديم الرسمي وتقارير الرفض الإداري."
 description_zh: "评估早期美国史与大西洋世界史稿件能否投《The William and Mary Quarterly》：该刊看重原始史料与史学对话，尤其关注跨帝国、原住民、非洲与欧洲联系的广阔早期美国研究，技能会检查史料门槛、Chicago 体例、双盲规范与桌拒风险。"
 examples_zh:
   - "我这篇关于独立战争前大西洋贸易网络的论文适不适合投 William and Mary Quarterly？"
   - "按 The William and Mary Quarterly 的要求检查原始史料运用和 Chicago 格式"
-examples_ar:
-  - "استخدم مجلة The William and Mary Quarterly لهذه المهمة"
-  - "ساعدني في تطبيق مجلة The William and Mary Quarterly على مشروعي الحالي"
 ---
 
 # The William and Mary Quarterly (the-william-and-mary-quarterly)

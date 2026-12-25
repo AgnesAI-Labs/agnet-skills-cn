@@ -1,6 +1,5 @@
 ---
 name: shodan
-name_ar: "Shodan"
 description: >-
   Shodan is a search engine for internet-connected devices: it indexes open
   ports, service banners, certificates and known vulnerabilities for every
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - shodan
   - recon
@@ -25,15 +23,11 @@ examples:
   - Use shodan for this task
   - Help me apply shodan to my current project
 name_zh: "Shodan 网络资产搜索"
-description_ar: "Shodan محرك بحث للأجهزة المتصلة بالإنترنت: يفهرس المنافذ المفتوحة ولافتات الخدمات والشهادات والثغرات المعروفة لكل عنوان IP عام. استخدمه في: رسم سطح الهجوم لمؤسسة مصرّح لك بتقييمها، والعثور على الخدمات المكشوفة حسب المنفذ أو المنتج أو CVE، وفحص ما يكشفه IP مشبوه، ومراقبة نطاقات شبكتك بحثًا عن تعرّض جديد عبر Shodan CLI أو مكتبة Python أو API."
 description_zh: >-
   Shodan 是联网设备搜索引擎，索引公开 IP 的开放端口、服务横幅、证书和已知漏洞，可用于授权范围内的攻击面测绘、暴露服务发现、可疑 IP 排查和自有网段监控。
 examples_zh:
   - "用 Shodan 查一下我们公司网段有没有暴露的远程访问服务"
   - "防火墙日志里这个可疑 IP 都开放了哪些端口和服务"
-examples_ar:
-  - "استخدم Shodan لهذه المهمة"
-  - "ساعدني في تطبيق Shodan على مشروعي الحالي"
 ---
 
 # Shodan

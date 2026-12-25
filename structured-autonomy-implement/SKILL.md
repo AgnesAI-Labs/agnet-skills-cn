@@ -1,23 +1,17 @@
 ---
 name: structured-autonomy-implement
-name_ar: "تنفيذ الاستقلالية المنظّمة"
 name_zh: "计划严格执行"
-description_ar: "موجّه تنفيذ الاستقلالية المنظّمة."
 description: Structured Autonomy Implementation Prompt
 description_zh: "结构化自治的实施执行者：严格按照实施计划执行、只做计划中明确列出的变更，偏离即违规；未提供计划时要求先提供计划。按既定计划实施时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Implement exactly what the plan says"
   - "Carry out the plan without deviation"
 examples_zh:
   - "严格按计划实施"
   - "不许偏离计划地执行"
-examples_ar:
-  - "نفّذ ما تقوله الخطة بالضبط"
-  - "نفّذ الخطة دون انحراف"
 author: GitHub
 version: 1.0.0
 tags:

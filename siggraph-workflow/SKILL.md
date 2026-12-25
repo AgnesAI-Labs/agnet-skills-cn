@@ -1,6 +1,5 @@
 ---
 name: "siggraph-workflow"
-name_ar: "سير عمل SIGGRAPH"
 description: >-
   Use to plan a SIGGRAPH or SIGGRAPH Asia Technical Papers campaign backward from the deadline, covering the two annual cycles, the form-then-upload two-step submission, the rebuttal window, the Technical Papers Committee decision, conditional-accept second-stage revision, TOG camera-ready, and the in-person presentation.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - siggraph
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use siggraph workflow for this task
   - Help me apply siggraph workflow to my current project
 name_zh: "SIGGRAPH 项目流程"
-description_ar: "يُستخدم لتخطيط حملة أوراق SIGGRAPH أو SIGGRAPH Asia Technical Papers بالرجوع من الموعد النهائي، ويغطي الدورتين السنويتين، والإرسال على خطوتين نموذج ثم رفع، ونافذة الرد، وقرار لجنة الأوراق التقنية، وتنقيح المرحلة الثانية للقبول المشروط، والنسخة النهائية لـ TOG، والعرض الحضوري."
 description_zh: "从截稿日倒排 SIGGRAPH 或 SIGGRAPH Asia 技术论文计划，覆盖每年两轮周期、先表单后上传的两步投稿、回复窗口、委员会决定、有条件录用二阶段修改、TOG 最终版与现场报告。"
 examples_zh:
   - "帮我从截稿日倒排 SIGGRAPH 技术论文的投稿计划"
   - "SIGGRAPH 从表单提交到 TOG 最终版和现场报告怎么安排"
-examples_ar:
-  - "استخدم سير عمل SIGGRAPH لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل SIGGRAPH على مشروعي الحالي"
 ---
 
 # SIGGRAPH Workflow

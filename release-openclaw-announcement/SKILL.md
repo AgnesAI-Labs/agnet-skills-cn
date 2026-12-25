@@ -1,23 +1,17 @@
 ---
 name: release-openclaw-announcement
-name_ar: "إعلان إصدار OpenClaw"
 name_zh: "OpenClaw 发布公告"
-description_ar: "صياغة أو نشر إعلانات Discord لإصدارات OpenClaw التجريبية أو المستقرة أو المستقرة الممتدة من سجل التغييرات والوسوم والسجل وأدلة التحقق. يُستخدم عند الإعلان عن إصدار أو مرشح إصدار، أو عند السؤال عما ينبغي للمستخدمين اختباره بعد إصدار OpenClaw."
 description: Draft or post OpenClaw beta, stable, or extended-stable Discord release announcements from changelog, tag, registry, and validation evidence. Use when announcing a release, release candidate, or asking what users should test after an OpenClaw release.
 description_zh: "依据 changelog、tag、registry 与验证证据起草或发布 OpenClaw beta/stable/extended-stable 的 Discord 发布公告。要发布版本公告或询问用户该测什么时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Draft the Discord announcement for this release"
   - "What should users test after this release?"
 examples_zh:
   - "为这次发布起草 Discord 公告"
   - "这个版本发布后用户该重点测什么？"
-examples_ar:
-  - "اكتب إعلان Discord لهذا الإصدار"
-  - "ما الذي ينبغي للمستخدمين اختباره بعد هذا الإصدار؟"
 author: OpenClaw
 version: 1.0.0
 tags:

@@ -1,6 +1,5 @@
 ---
 name: using-agent-skills
-name_ar: "استخدام مهارات الوكلاء"
 description: >-
   Explains how to find, choose, install and invoke agent skills (SKILL.md
   folders that follow the Agent Skills specification) in Claude Code, Codex,
@@ -15,7 +14,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - agent-skills
   - claude-code
@@ -26,15 +24,11 @@ examples:
   - Use using agent skills for this task
   - Help me apply using agent skills to my current project
 name_zh: "Agent 技能使用与安装"
-description_ar: "يشرح كيفية العثور على مهارات الوكلاء (مجلدات SKILL.md التي تتبع مواصفة Agent Skills) واختيارها وتثبيتها واستدعائها في Claude Code وCodex وGemini CLI وCursor، كلٌ وفق آليته الموثقة. يُستخدم عندما يسأل المستخدم «أي مهارة يجب أن أستخدم لهذا»، أو «ما المهارات التي أملكها»، أو «ثبّت هذه المهارة»، أو «اجعل مهارة واحدة تعمل في جميع وكلائي»، أو «لماذا لا تُفعَّل مهارتي»، أو «كيف أشغّل مهارة بالاسم» أو «هل تثبيت هذه المهارة آمن»."
 description_zh: >-
   说明如何在 Claude Code、Codex、Gemini CLI 和 Cursor 中查找、选择、安装与调用符合 Agent Skills 规范的技能，并排查技能不触发和跨工具共享等问题。
 examples_zh:
   - "我这个任务该用哪个技能，帮我看看已安装的技能里哪个合适"
   - "为什么我装的技能在 Claude Code 里一直不触发，帮我排查一下"
-examples_ar:
-  - "استخدم استخدام مهارات الوكلاء لهذه المهمة"
-  - "ساعدني في تطبيق استخدام مهارات الوكلاء على مشروعي الحالي"
 ---
 
 # Using Agent Skills

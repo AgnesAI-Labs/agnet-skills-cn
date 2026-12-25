@@ -1,6 +1,5 @@
 ---
 name: "analyzing-windows-event-logs-in-splunk"
-name_ar: "تحليل سجلات أحداث Windows في Splunk"
 description: >-
   'Analyzes Windows Security, System, and Sysmon event logs in Splunk to detect authentication attacks, privilege escalation, persistence mechanisms, and lateral movement using SPL queries mapped to MITRE ATT&CK techniques. Use when SOC analysts need to investigate Windows-based threats, build detection queries, or perform forensic timeline analysis of Windows endpoints and domain controllers. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - windows
   - event
@@ -19,14 +17,10 @@ examples:
   - Use analyzing windows event logs in splunk for this task
   - Help me apply analyzing windows event logs in splunk to my current project
 name_zh: "Splunk Windows 事件日志分析"
-description_ar: "يحلل سجلات أحداث Windows Security وSystem وSysmon في Splunk لاكتشاف هجمات المصادقة ورفع الصلاحيات وآليات الاستمرارية والحركة الجانبية باستخدام استعلامات SPL مرتبطة بتقنيات MITRE ATT&CK. يُستخدم عندما يحتاج محللو SOC إلى التحقيق في تهديدات Windows أو بناء استعلامات كشف أو إجراء تحليل جنائي للخط الزمني لنقاط نهاية Windows ووحدات تحكم المجال."
 description_zh: "在 Splunk 中分析 Windows Security、System 和 Sysmon 事件日志，用映射到 MITRE ATT&CK 的 SPL 查询检测认证攻击、权限提升、持久化和横向移动；适用于 Windows 终端和域控的取证时间线分析及检测规则编写。"
 examples_zh:
   - "在 Splunk 里查 Windows 安全日志有没有暴力破解后成功登录再横向移动"
   - "用 Sysmon 和 Security 日志写 SPL 检测持久化注册表项和计划任务创建"
-examples_ar:
-  - "استخدم تحليل سجلات أحداث Windows في Splunk لهذه المهمة"
-  - "ساعدني في تطبيق تحليل سجلات أحداث Windows في Splunk على مشروعي الحالي"
 ---
 # Analyzing Windows Event Logs in Splunk
 

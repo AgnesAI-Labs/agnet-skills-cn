@@ -1,6 +1,5 @@
 ---
 name: expo
-name_ar: "تطوير تطبيقات Expo"
 description: >-
   Build, deploy, and update React Native apps with Expo. Covers file-based
   routing with Expo Router (stacks, tabs, drawers, deep linking), EAS Build and
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - expo
   - react-native
@@ -25,15 +23,11 @@ examples:
   - Use expo for this task
   - Help me apply expo to my current project
 name_zh: "Expo 移动应用开发"
-description_ar: "بناء تطبيقات React Native ونشرها وتحديثها باستخدام Expo. يغطي التوجيه القائم على الملفات عبر Expo Router (المكدسات والتبويبات والأدراج والروابط العميقة) وEAS Build وSubmit والتحديثات عبر الهواء وأكثر من 50 وحدة SDK للكاميرا والموقع والإشعارات. يُستخدم عند إعداد Expo أو إضافة التنقل أو تكوين البناء أو دمج واجهات برمجة أجهزة الجهاز الأصلية. كلمات التفعيل: expo، expo router، eas build، react native expo، التوجيه القائم على الملفات للجوال، الروابط العميقة."
 description_zh: >-
   使用 Expo 构建、部署和更新 React Native 应用，涵盖 Expo Router 文件路由、EAS Build/Submit、OTA 更新及相机、定位、通知等 SDK 模块。
 examples_zh:
   - "用 Expo Router 给这个 React Native 应用加上底部标签页和详情页路由"
   - "配置 EAS Build，并推一个 OTA 更新紧急修复登录 bug"
-examples_ar:
-  - "استخدم تطوير تطبيقات Expo لهذه المهمة"
-  - "ساعدني في تطبيق تطوير تطبيقات Expo على مشروعي الحالي"
 ---
 
 # Expo

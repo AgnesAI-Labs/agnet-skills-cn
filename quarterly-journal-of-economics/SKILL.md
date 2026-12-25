@@ -1,6 +1,5 @@
 ---
 name: "quarterly-journal-of-economics"
-name_ar: "مجلة Quarterly Journal of Economics"
 description: >-
   Use when targeting Quarterly Journal of Economics (QJE) or deciding whether an economics manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - quarterly
   - journal
@@ -18,14 +16,10 @@ examples:
   - Use quarterly journal of economics for this task
   - Help me apply quarterly journal of economics to my current project
 name_zh: "《Quarterly Journal of Economics》期刊匹配"
-description_ar: "تُستخدم عند استهداف Quarterly Journal of Economics (QJE) أو تقييم مدى ملاءمة مخطوطة اقتصادية لهذه الدورية. تضبط معايير الملاءمة والتأطير والدليل المنهجي والأسلوب التحريري وإعادة التحقق من التقديم الرسمي وتقديرات الرفض المكتبي."
 description_zh: "判断经济学稿件是否适合投《Quarterly Journal of Economics》（QJE）：梳理这本哈佛编辑的 top-5 广义期刊的定位与偏好、贡献框定方式、方法证据门槛和写作体例，并提示官方投稿复核要点与直接拒稿风险。用于选刊、改投重定位和投稿前的整体匹配评估。"
 examples_zh:
   - "这篇经济学稿件适不适合投 Quarterly Journal of Economics？帮我做整体匹配评估"
   - "从 QJE 的定位看，我这个选题应该怎么改框架再投？"
-examples_ar:
-  - "استخدم مجلة Quarterly Journal of Economics لهذه المهمة"
-  - "ساعدني في تطبيق مجلة Quarterly Journal of Economics على مشروعي الحالي"
 ---
 
 # Quarterly Journal of Economics (quarterly-journal-of-economics)

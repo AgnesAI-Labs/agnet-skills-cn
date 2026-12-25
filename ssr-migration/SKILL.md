@@ -1,6 +1,5 @@
 ---
 name: ssr-migration
-name_ar: "الترحيل إلى SSR"
 description: >-
   Migrate client-side rendered (CSR) React/Vue applications to server-side
   rendering (SSR) or static site generation (SSG) using Next.js, Nuxt, or Astro.
@@ -15,7 +14,6 @@ license: Apache-2.0
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - ssr
   - ssg
@@ -26,15 +24,11 @@ examples:
   - Use ssr migration for this task
   - Help me apply ssr migration to my current project
 name_zh: "SSR 服务端渲染迁移"
-description_ar: "رحّل تطبيقات React/Vue المقدّمة من العميل (CSR) إلى التقديم من الخادم (SSR) أو التوليد الثابت (SSG) باستخدام Next.js أو Nuxt أو Astro. استخدمه عندما تحتاج إلى تحسين SEO، أو تقليل زمن البايت الأول، أو إصلاح مشكلات الصفحة الفارغة للزواحف، أو تحسين Core Web Vitals. يغطي التبني التدريجي، وأنماط جلب البيانات، وتصحيح أخطاء الترطيب (hydration)، وتهيئة النشر. كلمات التفعيل: SSR، SSG، server-side rendering، static generation، Next.js migration، SEO، hydration، TTFB، Core Web Vitals."
 description_zh: >-
   指导把客户端渲染的 React 或 Vue 单页应用渐进迁移到服务端渲染或静态生成，使用 Next.js、Nuxt 或 Astro。涵盖逐页渲染策略分类、水合不一致修复、数据获取改造与部署配置。
 examples_zh:
   - "帮我把现有的 Vite 营销站点迁移到 Next.js，提升 SEO 和首字节时间"
   - "这个仪表盘页面出现 hydration mismatch 报错，帮我排查修复"
-examples_ar:
-  - "استخدم الترحيل إلى SSR لهذه المهمة"
-  - "ساعدني في تطبيق الترحيل إلى SSR على مشروعي الحالي"
 ---
 
 # SSR Migration

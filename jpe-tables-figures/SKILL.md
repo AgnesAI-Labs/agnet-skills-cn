@@ -1,6 +1,5 @@
 ---
 name: "jpe-tables-figures"
-name_ar: "الجداول والأشكال في JPE"
 description: >-
   Use when finalizing the main exhibits (tables and figures) of a Journal of Political Economy (JPE) manuscript so each one carries economic content and is self-contained. Sets exhibit design and notes standards; it does not decide which results to report (see jpe-robustness).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jpe
   - tables
@@ -18,14 +16,10 @@ examples:
   - Use jpe tables figures for this task
   - Help me apply jpe tables figures to my current project
 name_zh: "《Journal of Political Economy》图表制作"
-description_ar: "استخدم هذه المهارة عند وضع اللمسات الأخيرة على المعروضات الرئيسية (الجداول والأشكال) لمخطوطة في Journal of Political Economy (JPE) بحيث يحمل كل منها مضموناً اقتصادياً ويكون مكتفياً ذاتياً. تحدد معايير تصميم المعروضات وملاحظاتها؛ ولا تقرر النتائج التي يجب الإبلاغ عنها (راجع jpe-robustness)."
 description_zh: "规范《Journal of Political Economy》（JPE）正文主表、图与表注的设计，让每张图表都能独立读出结果量级与经济含义，并判断哪些展示放正文、哪些进在线附录。适合定稿阶段自查图表是否自洽可读。"
 examples_zh:
   - "JPE 的主回归表塞了十几列，帮我精简并重写表注"
   - "检查我论文里的图是不是只是装饰，能不能一眼看出经济含义"
-examples_ar:
-  - "استخدم الجداول والأشكال في JPE لهذه المهمة"
-  - "ساعدني في تطبيق الجداول والأشكال في JPE على مشروعي الحالي"
 ---
 
 # Tables & Figures (jpe-tables-figures)

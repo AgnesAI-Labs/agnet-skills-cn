@@ -1,23 +1,17 @@
 ---
 name: vscode-ext-commands
-name_ar: "أوامر إضافات VS Code"
 name_zh: "VS Code 命令规范"
-description_ar: "إرشادات للمساهمة بالأوامر في إضافات VS Code. يحدد اصطلاح التسمية، والظهور، والتوطين، وغيرها من السمات ذات الصلة، وفق إرشادات تطوير إضافات VS Code ومكتباتها وأفضل ممارساتها."
 description: Guidelines for contributing commands in VS Code extensions. Indicates naming convention, visibility, localization and other relevant attributes, following VS Code extension development guidelines, libraries and good practices
 description_zh: "为 VS Code 扩展贡献命令的规范指南：命名约定、可见性、本地化与相关属性，遵循 VS Code 扩展开发指引。给扩展加命令时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Add a command to our extension properly"
   - "Review the command naming conventions"
 examples_zh:
   - "给我们的扩展规范地加一个命令"
   - "核对一下命令命名约定"
-examples_ar:
-  - "أضف أمرًا إلى الإضافة الخاصة بنا بالطريقة الصحيحة"
-  - "راجع اصطلاحات تسمية الأوامر"
 author: GitHub
 version: 1.0.0
 tags:

@@ -1,6 +1,5 @@
 ---
 name: applitools-migration-skill
-name_ar: "الترحيل من Applitools إلى SmartUI"
 description: >-
   Migrate visual testing from Applitools Eyes (Eyes SDKs, Ultrafast Grid,
   Classic runner, Eyes Storybook, Eyes Images) to TestMu AI SmartUI in any
@@ -17,7 +16,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - applitools
   - migration
@@ -26,15 +24,11 @@ examples:
   - Use applitools migration skill for this task
   - Help me apply applitools migration skill to my current project
 name_zh: "Applitools 迁移到 SmartUI"
-description_ar: "يرحّل الاختبار البصري من Applitools Eyes (Eyes SDKs وUltrafast Grid وClassic runner وEyes Storybook وEyes Images) إلى TestMu AI SmartUI بأي لغة أو إطار: Playwright وCypress وSelenium (JS وJava وPython وC# وRuby) وWebdriverIO وPuppeteer وTestCafe وAppium وStorybook. يُستخدم كلما أراد شخص الانتقال من Applitools إلى SmartUI أو LambdaTest، أو ذكر @applitools/eyes-* أو eyes.open أو eyes.check أو Target.window أو cy.eyesCheckWindow أو APPLITOOLS_API_KEY أو applitools.config.js أو مستويات المطابقة أو Ultrafast Grid أو خطوط أساس Applitools، أو طلب المكافئ في SmartUI لاستدعاء أو إعداد أو مستوى مطابقة في Eyes."
 description_zh: >-
   将 Applitools Eyes 的视觉测试迁移到 TestMu AI SmartUI，覆盖 Playwright、Cypress、Selenium、WebdriverIO、Appium、Storybook 等框架，完成 API 调用、配置、匹配级别和基线转换。
 examples_zh:
   - "把我们的 Playwright 视觉测试从 Applitools Eyes 迁移到 SmartUI"
   - "帮我找出项目里所有 eyes.check 调用并替换成 SmartUI 的等价写法"
-examples_ar:
-  - "استخدم الترحيل من Applitools إلى SmartUI لهذه المهمة"
-  - "ساعدني في تطبيق الترحيل من Applitools إلى SmartUI على مشروعي الحالي"
 ---
 
 # Applitools Eyes to TestMu AI SmartUI migration

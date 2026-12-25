@@ -1,6 +1,5 @@
 ---
 name: "jape-rebuttal"
-name_ar: "الرد على المراجعين لـ JAE"
 description: >-
   Use when drafting the response letter for a Journal of Applied Econometrics (JAE) revise-and-resubmit — replying to single-blind anonymous referees and the Editor-in-Chief on applied-econometrics objections (identification on real data, inference, robustness) while keeping the JAE Data Archive package in sync with every revised result.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jape
   - rebuttal
@@ -17,14 +15,10 @@ examples:
   - Use jape rebuttal for this task
   - Help me apply jape rebuttal to my current project
 name_zh: "《Journal of Applied Econometrics》审稿回复"
-description_ar: "يُستخدم عند صياغة خطاب الرد لمراجعة وإعادة تقديم revise-and-resubmit في Journal of Applied Econometrics (JAE) — الرد على المحكمين المجهولين في المراجعة أحادية التعمية ورئيس التحرير حول اعتراضات الاقتصاد القياسي التطبيقي (التحديد على بيانات حقيقية، الاستدلال، المتانة) مع الإبقاء على حزمة أرشيف بيانات JAE متزامنة مع كل نتيجة معدّلة."
 description_zh: "为《Journal of Applied Econometrics》修改再投撰写回复信，回应单盲审稿人和主编关于真实数据识别、推断与稳健性的质疑，并让 Data Archive 数据代码包与每个修订结果同步。"
 examples_zh:
   - "收到 Journal of Applied Econometrics 修改意见，帮我起草给主编和审稿人的回复信"
   - "审稿人质疑我的识别和推断，帮我补检验并同步更新 Data Archive 的数据代码包"
-examples_ar:
-  - "استخدم الرد على المراجعين لـ JAE لهذه المهمة"
-  - "ساعدني في تطبيق الرد على المراجعين لـ JAE على مشروعي الحالي"
 ---
 
 # Rebuttal for JAE (jape-rebuttal)

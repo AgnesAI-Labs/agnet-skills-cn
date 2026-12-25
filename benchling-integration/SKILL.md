@@ -1,6 +1,5 @@
 ---
 name: benchling-integration
-name_ar: "تكامل Benchling"
 description: >-
   Benchling Python SDK and REST API integration for registry entities,
   inventory, ELN entries, workflows, Benchling Apps, and Data Warehouse queries.
@@ -11,7 +10,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - benchling
   - integration
@@ -19,15 +17,11 @@ examples:
   - Use benchling integration for this task
   - Help me apply benchling integration to my current project
 name_zh: "Benchling 集成"
-description_ar: "تكامل Benchling Python SDK وREST API لكيانات السجل والمخزون ومدخلات ELN وسير العمل وتطبيقات Benchling واستعلامات Data Warehouse. تُستخدم عند أتمتة بيانات المختبر باستخدام benchling-sdk أو v2 API."
 description_zh: >-
   通过 Benchling Python SDK 和 REST API 操作注册实体、库存、ELN 条目、工作流和 Data Warehouse，适用于实验室数据自动化与序列导入。
 examples_zh:
   - "用 benchling-sdk 把一份 FASTA 序列导入 Benchling 并创建注册实体"
   - "查询某个库存位置下的所有样本，导出成表格方便审计"
-examples_ar:
-  - "استخدم تكامل Benchling لهذه المهمة"
-  - "ساعدني في تطبيق تكامل Benchling على مشروعي الحالي"
 ---
 
 # Benchling Integration

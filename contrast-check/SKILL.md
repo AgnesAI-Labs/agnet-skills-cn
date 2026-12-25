@@ -1,6 +1,5 @@
 ---
 name: contrast-check
-name_ar: "فحص التباين"
 description: >-
   Calculates the WCAG 2.x contrast ratio between two colors, grades it against
   the AA and AAA thresholds for body text, large text and non-text UI parts, and
@@ -15,7 +14,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - accessibility
   - wcag
@@ -26,15 +24,11 @@ examples:
   - Use contrast check for this task
   - Help me apply contrast check to my current project
 name_zh: "WCAG 色彩对比度检查"
-description_ar: "يحسب نسبة تباين WCAG 2.x بين لونين، ويقيّمها مقابل عتبات AA وAAA لنص المتن والنص الكبير وأجزاء واجهة المستخدم غير النصية، ويجد أقرب درجة لون تجتاز. استخدمه عندما يطلب أحد «افحص التباين»، «هل هذا النص مقروء على هذه الخلفية»، «هل تلبي لوحتنا WCAG AA»، «أصلح النص منخفض التباين»، «دقّق رموز التصميم لإمكانية الوصول»، أو يجلب اكتشاف تباين فاشل من تدقيق. يتعامل مع قيم hex وrgb()، والشفافية، واللوحات الكاملة، والسمات الفاتحة والداكنة، وبوابة CI."
 description_zh: >-
   计算两种颜色之间的 WCAG 2.x 对比度，按 AA 和 AAA 阈值评估正文、大字与非文本 UI 元素，并找出最接近的合规色值。适合检查文字可读性、审计设计令牌、修复低对比度问题或在 CI 中设置门禁。
 examples_zh:
   - "帮我算一下 #767676 在白色背景上的 WCAG 对比度够不够 AA"
   - "检查我们整套深色主题设计令牌的对比度，并给出最接近的合规色值"
-examples_ar:
-  - "استخدم فحص التباين لهذه المهمة"
-  - "ساعدني في تطبيق فحص التباين على مشروعي الحالي"
 ---
 
 # Contrast Check

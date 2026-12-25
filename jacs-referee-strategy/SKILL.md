@@ -1,6 +1,5 @@
 ---
 name: "jacs-referee-strategy"
-name_ar: "JACS: استراتيجية المحكمين"
 description: >-
   Use when suggesting/excluding reviewers and pre-empting likely referee objections for a Journal of the American Chemical Society (JACS) manuscript. Plans the review-facing strategy — it does not run experiments or write the paper.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jacs
   - referee
@@ -18,14 +16,10 @@ examples:
   - Use jacs referee strategy for this task
   - Help me apply jacs referee strategy to my current project
 name_zh: "《Journal of the American Chemical Society》审稿人策略"
-description_ar: "يُستخدم عند اقتراح/استبعاد المحكمين واستباق اعتراضات المحكمين المحتملة لمخطوطة في مجلة الجمعية الأمريكية للكيمياء (JACS). يخطط لاستراتيجية مواجهة المراجعة، ولا يجري التجارب أو يكتب الورقة."
 description_zh: "在 JACS 投稿时规划推荐与回避审稿人，并提前预判可能收到的审稿质疑：在 Paragon Plus 系统里挑选能判断相关工作且独立合适的审稿人，像挑剔的审稿人那样压力测试稿件，为修改轮次准备应对。"
 examples_zh:
   - "帮我给 JACS 投稿挑选合适的推荐审稿人并说明回避哪些人"
   - "站在 JACS 审稿人的角度挑我这篇论文的漏洞，看看会被怎么质疑"
-examples_ar:
-  - "استخدم JACS: استراتيجية المحكمين لهذه المهمة"
-  - "ساعدني في تطبيق JACS: استراتيجية المحكمين على مشروعي الحالي"
 ---
 
 # Referee Strategy (jacs-referee-strategy)

@@ -1,6 +1,5 @@
 ---
 name: orama
-name_ar: "Orama"
 description: >-
   Orama is an in-process search engine for JavaScript and TypeScript: full-text,
   vector and hybrid search that runs in the browser, on a server or at the edge
@@ -15,7 +14,6 @@ license: Apache-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 tags:
   - search
   - full-text
@@ -26,15 +24,11 @@ examples:
   - Use orama for this task
   - Help me apply orama to my current project
 name_zh: "Orama 进程内搜索引擎"
-description_ar: "Orama محرك بحث داخل العملية لـ JavaScript وTypeScript: بحث نصي كامل ومتجهي وهجين يعمل في المتصفح أو على خادم أو عند الحافة دون خدمة خارجية. استخدمه عندما يطلب المستخدم «إضافة بحث إلى موقع الوثائق» أو «بحث من جانب العميل» أو «بحث متسامح مع الأخطاء المطبعية» أو «بحث متعدد الأوجه في JavaScript» أو «بحث متجهي دون قاعدة بيانات» أو يذكر Orama أو @orama/orama. يغطي المخططات والمرشحات والأوجه والترتيب والتضمينات وReact وحفظ الفهرس في ملف."
 description_zh: >-
   Orama 是面向 JavaScript 和 TypeScript 的进程内搜索引擎，零依赖，支持全文检索、向量检索和混合检索，可直接运行在浏览器、服务端或边缘环境，无需外部搜索服务。
 examples_zh:
   - "给文档站加上 Orama 客户端全文搜索，要支持拼写容错和分面筛选"
   - "用 Orama 实现不依赖数据库的向量检索，并支持把索引保存到文件"
-examples_ar:
-  - "استخدم Orama لهذه المهمة"
-  - "ساعدني في تطبيق Orama على مشروعي الحالي"
 ---
 
 # Orama — Full-Text & Vector Search Engine

@@ -1,6 +1,5 @@
 ---
 name: "hlr-footnotes-and-cite-check"
-name_ar: "حواشي HLR وفحص الاستشهادات"
 description: >-
   Use when building and stress-testing the heavy footnote apparatus of a Harvard Law Review (HLR) piece so it survives the student-editor cite-check / source-pull. Builds and audits the apparatus for pull-readiness; it does not set Bluebook form per citation (hlr-sources-and-bluebook) or manage the editor relationship (hlr-student-editor-review).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - hlr
   - footnotes
@@ -19,14 +17,10 @@ examples:
   - Use hlr footnotes and cite check for this task
   - Help me apply hlr footnotes and cite check to my current project
 name_zh: "《Harvard Law Review》脚注与引注核查"
-description_ar: "استخدمه عند بناء جهاز الحواشي الكثيف لمقال في Harvard Law Review (HLR) واختباره بصرامة ليجتاز فحص الاستشهادات/سحب المصادر من المحرر الطلابي. يبني الجهاز ويدققه للجاهزية للسحب؛ ولا يضبط صيغة Bluebook لكل استشهاد (hlr-sources-and-bluebook) ولا يدير علاقة المحرر (hlr-student-editor-review)."
 description_zh: "搭建并自查哈佛法律评论稿件庞大的脚注体系，逐条核对每个引注是否支持命题、引文是否精确、页码是否准确，以经受学生编辑的 cite-check 与 source-pull 检索；不负责统一 Bluebook 格式或处理编辑沟通。"
 examples_zh:
   - "我的 HLR 文章准备投稿，帮我审计整篇脚注引注能不能扛住学生编辑的 source-pull"
   - "帮我整理这篇哈佛法律评论文章的脚注，逐条检查引文和 pinpoint cite 是否准确"
-examples_ar:
-  - "استخدم حواشي HLR وفحص الاستشهادات لهذه المهمة"
-  - "ساعدني في تطبيق حواشي HLR وفحص الاستشهادات على مشروعي الحالي"
 ---
 
 # Footnotes and Cite-Check (hlr-footnotes-and-cite-check)

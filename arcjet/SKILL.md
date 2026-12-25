@@ -1,6 +1,5 @@
 ---
 name: arcjet
-name_ar: "Arcjet"
 description: >-
   Expert guidance for Arcjet, the developer-first security platform that
   provides rate limiting, bot protection, email validation, and attack detection
@@ -12,7 +11,6 @@ license: Apache-2.0
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 tags:
   - rate-limiting
   - bot-protection
@@ -23,15 +21,11 @@ examples:
   - Use arcjet for this task
   - Help me apply arcjet to my current project
 name_zh: "Arcjet 安全防护"
-description_ar: "إرشاد خبير لـ Arcjet، منصة الأمان الموجهة للمطورين التي توفر تحديد المعدل وحماية البوتات والتحقق من البريد واكتشاف الهجمات كـ SDK يركز على الكود. يساعد المطورين على إضافة طبقات أمان إلى تطبيقات Next.js وNode.js وغيرها من تطبيقات JavaScript/TypeScript دون إدارة بنية تحتية."
 description_zh: >-
   为 Next.js、Node.js 等 JavaScript/TypeScript 应用接入 Arcjet 安全 SDK，提供限流、机器人防护、邮箱验证和攻击检测，无需自建基础设施。
 examples_zh:
   - "帮我在 Next.js 注册接口上接入 Arcjet 限流和机器人防护"
   - "用 Arcjet 给这个 Express API 按 API Key 做限流，并校验用户邮箱"
-examples_ar:
-  - "استخدم Arcjet لهذه المهمة"
-  - "ساعدني في تطبيق Arcjet على مشروعي الحالي"
 ---
 
 # Arcjet — Application Security Layer

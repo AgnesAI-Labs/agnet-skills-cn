@@ -1,6 +1,5 @@
 ---
 name: flutter
-name_ar: "تطوير تطبيقات Flutter"
 description: >-
   Expert guidance for Flutter, Google's UI toolkit for building natively
   compiled applications for mobile, web, and desktop from a single Dart
@@ -12,7 +11,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - mobile
   - cross-platform
@@ -23,15 +21,11 @@ examples:
   - Use flutter for this task
   - Help me apply flutter to my current project
 name_zh: "Flutter 跨平台开发"
-description_ar: "إرشاد خبير لـ Flutter، مجموعة أدوات واجهة المستخدم من Google لبناء تطبيقات مترجمة أصليًا للجوال والويب وسطح المكتب من قاعدة كود Dart واحدة. يساعد المطورين على بناء تطبيقات عالية الأداء متعددة المنصات باستخدام أدوات عرض مخصصة وإدارة الحالة وقنوات المنصة والنشر إلى الإنتاج."
 description_zh: >-
   使用 Google 的 Flutter 工具包，从单一 Dart 代码库构建移动、Web 和桌面端的原生编译应用，涵盖自定义组件、Riverpod 状态管理、GoRouter 导航、Dio 网络请求、平台通道与发布部署。
 examples_zh:
   - "帮我用 Flutter 和 Riverpod 搭一个跨平台应用的基础结构"
   - "怎么通过平台通道在 Flutter 里调用原生 Android 代码"
-examples_ar:
-  - "استخدم تطوير تطبيقات Flutter لهذه المهمة"
-  - "ساعدني في تطبيق تطوير تطبيقات Flutter على مشروعي الحالي"
 ---
 
 # Flutter — Cross-Platform UI Framework

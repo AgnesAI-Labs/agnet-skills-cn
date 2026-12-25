@@ -1,23 +1,17 @@
 ---
 name: suggest-awesome-github-copilot-skills
-name_ar: "اقتراح مهارات GitHub Copilot"
 name_zh: "Copilot 技能推荐"
-description_ar: "اقترح مهارات GitHub Copilot ذات الصلة من مستودع awesome-copilot بناءً على سياق المستودع الحالي وسجل المحادثة، مع تجنّب التكرار مع المهارات القائمة في هذا المستودع، وتحديد المهارات القديمة التي تحتاج إلى تحديث."
 description: Suggest relevant GitHub Copilot skills from the awesome-copilot repository based on current repository context and chat history, avoiding duplicates with existing skills in this repository, and identifying outdated skills that need updates.
 description_zh: "根据仓库上下文从 awesome-copilot 仓库推荐相关的 Copilot skills：避开已有重复，并识别需要更新的过期技能。想扩充仓库技能集时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Suggest skills worth adding to this repo"
   - "Which skills are stale?"
 examples_zh:
   - "推荐几个值得加的 Copilot 技能"
   - "哪些技能已经过时了？"
-examples_ar:
-  - "اقترح مهارات تستحق الإضافة إلى هذا المستودع"
-  - "أي المهارات قديمة؟"
 author: GitHub
 version: 1.0.0
 tags:

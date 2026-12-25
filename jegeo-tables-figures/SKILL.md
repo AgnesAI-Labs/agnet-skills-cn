@@ -1,6 +1,5 @@
 ---
 name: "jegeo-tables-figures"
-name_ar: "الجداول والأشكال — JEG"
 description: >-
   Use when exhibits — especially maps — for a Journal of Economic Geography (JEG) manuscript are dense, decorative, or do not answer the spatial question. Makes maps and tables argue; it does not invent results.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jegeo
   - tables
@@ -18,14 +16,10 @@ examples:
   - Use jegeo tables figures for this task
   - Help me apply jegeo tables figures to my current project
 name_zh: "《Journal of Economic Geography》图表规范"
-description_ar: "استخدمها عندما تكون عروض مخطوطة Journal of Economic Geography (JEG) — خاصة الخرائط — كثيفة أو تزيينية أو لا تجيب على السؤال المكاني. تجعل الخرائط والجداول تحاجّ؛ ولا تختلق نتائج."
 description_zh: "《Journal of Economic Geography》的地图和表格要真正承担论证：地图展示文章利用的空间变化而非仅标出数据位置，分类断点本身即论点，回归表需交代权重矩阵、截断与尺度等空间推断选择。"
 examples_zh:
   - "这张地图只是彩色分级图没讲出论点，帮我按 JEG 规范重做"
   - "这些系数表能不能改成更能呈现空间梯度和断点的图表"
-examples_ar:
-  - "استخدم الجداول والأشكال — JEG لهذه المهمة"
-  - "ساعدني في تطبيق الجداول والأشكال — JEG على مشروعي الحالي"
 ---
 
 # Tables and Figures (jegeo-tables-figures)

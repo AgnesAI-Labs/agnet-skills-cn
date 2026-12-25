@@ -1,6 +1,5 @@
 ---
 name: "mgsci-rebuttal"
-name_ar: "الرد على المحكّمين في Management Science"
 description: >-
   Use when planning and drafting the revision and point-by-point response for a Management Science (INFORMS) R&R — prioritizing the Department Editor's binding concerns, addressing analytical-proof or empirical-identification objections, preserving double-anonymization, and keeping the revision within the page cap and Data-and-Code-Disclosure requirements. It handles the post-decision response; it does not run a fresh submission (mgsci-submission).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - mgsci
   - rebuttal
@@ -17,14 +15,10 @@ examples:
   - Use mgsci rebuttal for this task
   - Help me apply mgsci rebuttal to my current project
 name_zh: "《Management Science》审稿回复"
-description_ar: "استخدمه عند التخطيط وصياغة المراجعة والرد النقطة بنقطة على R&R في Management Science (INFORMS) — إعطاء الأولوية لمخاوف محرر القسم الملزمة، ومعالجة اعتراضات البرهان التحليلي أو التحديد التجريبي، والحفاظ على إخفاء الهوية المزدوج، وإبقاء المراجعة ضمن حد الصفحات ومتطلبات Data-and-Code-Disclosure. يتولى الرد بعد القرار؛ ولا يشغّل تقديمًا جديدًا (mgsci-submission)."
 description_zh: "为 Management Science 修改再投录用决策规划修订与逐点回复，优先处理学系编辑必须解决的关切，回应证明或识别质疑，维持双盲匿名，并把加强后的论文控制在修订页数上限和数据代码披露要求内。"
 examples_zh:
   - "Management Science 给了 R&R，帮我拆解学系编辑信里哪些是必须回的"
   - "帮我起草管理科学大修的逐条回复信并控制页数"
-examples_ar:
-  - "استخدم الرد على المحكّمين في Management Science لهذه المهمة"
-  - "ساعدني في تطبيق الرد على المحكّمين في Management Science على مشروعي الحالي"
 ---
 
 # R&R Rebuttal (mgsci-rebuttal)

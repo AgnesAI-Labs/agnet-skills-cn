@@ -1,6 +1,5 @@
 ---
 name: "communications-on-pure-and-applied-mathematics"
-name_ar: "Communications on Pure and Applied Mathematics"
 description: >-
   Use when targeting Communications on Pure and Applied Mathematics (CPAM) or deciding whether an analysis, PDE, or applied-mathematics manuscript fits this Courant/Wiley venue. Encodes the journal's fit, framing, proof standard, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - communications
   - pure
@@ -19,14 +17,10 @@ examples:
   - Use communications on pure and applied mathematics for this task
   - Help me apply communications on pure and applied mathematics to my current project
 name_zh: "《Communications on Pure and Applied Mathematics》期刊匹配"
-description_ar: "استخدمه عند استهداف Communications on Pure and Applied Mathematics (CPAM) أو تقرير ما إذا كانت مخطوطة تحليل أو PDE أو رياضيات تطبيقية تناسب منصة Courant/Wiley هذه. يشفّر ملاءمة المجلة والتأطير ومعيار البرهان والأسلوب المنزلي وإعادة الفحص الرسمي للتقديم واستدلالات الرفض المكتبي."
 description_zh: "判断分析、偏微分方程、数学物理或应用数学稿件是否适合投 Wiley 与 Courant 研究所合办的 Communications on Pure and Applied Mathematics（CPAM），核对期刊定位与框架、证明标准、体例格式和直接拒稿风险。"
 examples_zh:
   - "我这篇非线性 PDE 正则性证明的论文够得上 CPAM 的深度要求吗？"
   - "帮我按 CPAM 的证明标准和体例重新组织这篇应用数学论文的引言与贡献"
-examples_ar:
-  - "استخدم Communications on Pure and Applied Mathematics لهذه المهمة"
-  - "ساعدني في تطبيق Communications on Pure and Applied Mathematics على مشروعي الحالي"
 ---
 
 # Communications on Pure and Applied Mathematics (communications-on-pure-and-applied-mathematics)

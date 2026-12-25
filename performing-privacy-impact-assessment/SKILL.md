@@ -1,6 +1,5 @@
 ---
 name: "performing-privacy-impact-assessment"
-name_ar: "تقييم أثر الخصوصية"
 description: >-
   'Automates the Privacy Impact Assessment (PIA) workflow including data flow mapping, privacy risk scoring matrices, GDPR Article 35 DPIA and CCPA/CPRA alignment checks, data inventory cataloging, and remediation tracking. Implements the NIST Privacy Framework PRAM methodology and ICO DPIA guidance for systematic identification and mitigation of privacy risks across processing activities. Use when conducting privacy assessments for new systems, evaluating regulatory compliance posture, or building automated privacy governance programs. '
 author: "mukul975"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - privacy
   - impact
@@ -18,14 +16,10 @@ examples:
   - Use performing privacy impact assessment for this task
   - Help me apply performing privacy impact assessment to my current project
 name_zh: "隐私影响评估"
-description_ar: "يؤتمت سير عمل تقييم أثر الخصوصية (PIA) بما فيه رسم خرائط تدفق البيانات، ومصفوفات تقييم مخاطر الخصوصية، وفحوص مواءمة DPIA المادة 35 من GDPR وCCPA/CPRA، وفهرسة جرد البيانات، وتتبع المعالجة. يطبّق منهجية PRAM لإطار NIST للخصوصية وإرشادات ICO لـ DPIA لتحديد مخاطر الخصوصية والتخفيف منها منهجيًا عبر أنشطة المعالجة. استخدمه عند إجراء تقييمات خصوصية للأنظمة الجديدة، أو تقييم وضع الامتثال التنظيمي، أو بناء برامج حوكمة خصوصية آلية."
 description_zh: "自动化隐私影响评估（PIA）流程，包括数据流映射、隐私风险评分矩阵、GDPR 第 35 条 DPIA 与 CCPA/CPRA 对齐检查、数据清单编目和整改跟踪，参照 NIST 隐私框架与 ICO 指南。"
 examples_zh:
   - "上线前帮这个处理个人数据的新系统做一份 GDPR 第 35 条 DPIA"
   - "按 NIST 隐私框架对这个业务做隐私风险评分并整理整改清单"
-examples_ar:
-  - "استخدم تقييم أثر الخصوصية لهذه المهمة"
-  - "ساعدني في تطبيق تقييم أثر الخصوصية على مشروعي الحالي"
 ---
 
 # Performing Privacy Impact Assessment

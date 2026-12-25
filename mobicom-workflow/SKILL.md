@@ -1,6 +1,5 @@
 ---
 name: "mobicom-workflow"
-name_ar: "سير عمل MobiCom"
 description: >-
   Use when planning a MobiCom campaign across the rolling two-deadlines-per-year calendar — deciding which round to target and which edition it feeds, building a backward schedule that leaves room for over-the-air experiments, and sequencing the two-round review, rebuttal, and one-shot revision so a slip does not silently cost an edition.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - mobicom
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use mobicom workflow for this task
   - Help me apply mobicom workflow to my current project
 name_zh: "MobiCom 项目流程"
-description_ar: "استخدمه عند تخطيط حملة MobiCom عبر تقويم الموعدين المتدحرجين سنويًا — تقرير أي جولة تستهدف وأي إصدار تغذّي، وبناء جدول عكسي يترك مجالًا لتجارب عبر الهواء، وترتيب المراجعة ذات الجولتين والرد والمراجعة لمرة واحدة حتى لا يكلّف التأخير إصدارًا بصمت."
 description_zh: "按 MobiCom 每年两轮滚动截稿的日历规划整个投稿战役：确认目标轮次对应哪一届会议，倒排留出空口实验时间，并把两轮评审、审稿回复和 one-shot revision 串起来，避免错过一轮就悄悄损失一届。"
 examples_zh:
   - "MobiCom 一年有两轮投稿，帮我确认夏季轮和冬季轮各对应哪届会议并排时间表"
   - "按 MobiCom 的滚动截稿帮我倒排一份计划，要留出 real-device 实验的时间"
-examples_ar:
-  - "استخدم سير عمل MobiCom لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل MobiCom على مشروعي الحالي"
 ---
 
 # MobiCom Workflow

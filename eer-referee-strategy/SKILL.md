@@ -1,6 +1,5 @@
 ---
 name: "eer-referee-strategy"
-name_ar: "استراتيجية محكّمي EER"
 description: >-
   Use when anticipating the objections a European Economic Review (EER) referee will raise — under single-anonymized review across any field — and pre-empting them before submission. Maps likely pushback to fixes; it does not draft the response letter (use eer-rebuttal after a decision).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - eer
   - referee
@@ -18,14 +16,10 @@ examples:
   - Use eer referee strategy for this task
   - Help me apply eer referee strategy to my current project
 name_zh: "《European Economic Review》审稿人策略"
-description_ar: "استخدمها عند توقّع الاعتراضات التي سيثيرها محكّم European Economic Review (EER) — في مراجعة أحادية التعمية عبر أي مجال — واستباقها قبل التقديم. ترسم الدفع المتوقع مقابل الإصلاحات؛ ولا تصوغ خطاب الرد (استخدم eer-rebuttal بعد القرار)."
 description_zh: "在投稿前预判 European Economic Review 单匿名审稿人会提出的质疑并提前化解：分析编辑桌拒风险和可能的审稿人构成，把预计的攻击点转化为论文中的防御段落；不负责写回复信。"
 examples_zh:
   - "帮我站在 EER 审稿人的角度，预演他们会攻击我论文的哪些点并写进正文预防"
   - "这篇 European Economic Review 稿件快到编辑桌拒边缘了，帮我看看新颖性和契合度够不够"
-examples_ar:
-  - "استخدم استراتيجية محكّمي EER لهذه المهمة"
-  - "ساعدني في تطبيق استراتيجية محكّمي EER على مشروعي الحالي"
 ---
 
 # Referee Strategy (eer-referee-strategy)

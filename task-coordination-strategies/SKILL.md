@@ -1,6 +1,5 @@
 ---
 name: task-coordination-strategies
-name_ar: "استراتيجيات تنسيق المهام"
 description: >-
   Decompose complex tasks, design dependency graphs, and coordinate multi-agent
   work with proper task descriptions and workload balancing. Use this skill when
@@ -12,7 +11,6 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - task
   - coordination
@@ -21,15 +19,11 @@ examples:
   - Use task coordination strategies for this task
   - Help me apply task coordination strategies to my current project
 name_zh: "多智能体任务协调"
-description_ar: "فكّك المهام المعقدة، وصمّم مخططات التبعيات، ونسّق العمل متعدد الوكلاء بوصف مهام مناسب وموازنة أعباء. استخدم هذه المهارة عند تفكيك العمل لفرق الوكلاء، أو إدارة تبعيات المهام، أو مراقبة تقدم الفريق."
 description_zh: >-
   将复杂任务拆解为可并行的工作单元，设计依赖关系图，编写含明确验收标准的任务描述，并监控和平衡智能体团队的工作量。
 examples_zh:
   - "把这次全栈功能开发拆成可并行且带依赖关系的任务列表"
   - "团队里有个智能体任务积压太多，帮我重新平衡工作量"
-examples_ar:
-  - "استخدم استراتيجيات تنسيق المهام لهذه المهمة"
-  - "ساعدني في تطبيق استراتيجيات تنسيق المهام على مشروعي الحالي"
 ---
 
 # Task Coordination Strategies

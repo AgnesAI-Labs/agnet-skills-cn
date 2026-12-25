@@ -1,6 +1,5 @@
 ---
 name: "aos-topic-selection"
-name_ar: "اختيار موضوع AOS"
 description: >-
   Use when choosing or sharpening a research question for an Accounting, Organizations and Society (AOS) manuscript — testing whether the question genuinely concerns the social, organizational, behavioral or institutional life of accounting, and picking the intellectual tradition the question demands. Screens fit; it does not build the theory (aos-theory-development).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - aos
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use aos topic selection for this task
   - Help me apply aos topic selection to my current project
 name_zh: "《Accounting, Organizations and Society》选题定位"
-description_ar: "يُستخدم عند اختيار سؤال بحثي لمخطوطة Accounting, Organizations and Society (AOS) أو شحذه — اختبار ما إذا كان السؤال يتعلق فعلًا بالحياة الاجتماعية أو التنظيمية أو السلوكية أو المؤسسية للمحاسبة، واختيار التقليد الفكري الذي يتطلبه السؤال. يفرز الملاءمة؛ ولا يبني النظرية (aos-theory-development)."
 description_zh: "判断研究问题是否真正落在《Accounting, Organizations and Society》关心的会计的社会、组织、行为与制度层面，在 JAR、JAE、TAR 等同类期刊之间做取舍，并选出问题所需的学术传统；适合有现象或数据但提不出 AOS 式问题的阶段。"
 examples_zh:
   - "我这个拿预算做权力运作的题目算不算 AOS 的菜，还是更适合投 TAR？"
   - "有田野点和数据但还没有 AOS 认的问题，帮我把研究问题磨到它的核心议题上"
-examples_ar:
-  - "استخدم اختيار موضوع AOS لهذه المهمة"
-  - "ساعدني في تطبيق اختيار موضوع AOS على مشروعي الحالي"
 ---
 
 # Topic Selection & AOS Fit (aos-topic-selection)

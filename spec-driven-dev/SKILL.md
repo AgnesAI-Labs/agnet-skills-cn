@@ -1,6 +1,5 @@
 ---
 name: spec-driven-dev
-name_ar: "التطوير المدفوع بالمواصفات"
 description: >-
   Write specifications before code — the agent creates detailed technical specs,
   validates them, then implements. Use when someone asks to "write a spec
@@ -15,7 +14,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - spec
   - planning
@@ -26,15 +24,11 @@ examples:
   - Use spec driven dev for this task
   - Help me apply spec driven dev to my current project
 name_zh: "规范驱动开发"
-description_ar: "اكتب المواصفات قبل الشيفرة — ينشئ الوكيل مواصفات تقنية مفصّلة ويتحقق منها ثم ينفّذ. استخدمه عندما يطلب أحد \"اكتب مواصفة أولًا\" أو \"خطّط قبل البرمجة\" أو \"أنشئ وثيقة تصميم تقني\" أو \"التطوير المدفوع بالمواصفات\" أو \"تطوير بأسلوب Kiro\" أو \"تحقق من فكرتي قبل البناء\" أو \"اكتب RFC\" أو \"أنشئ وثيقة معمارية قبل التنفيذ\". يغطي استخراج المتطلبات وقالب المواصفات التقنية وقوائم التحقق وخطوط التنفيذ وسير عمل المواصفة إلى الشيفرة."
 description_zh: >-
   在编码前编写并验证详细技术规格，再按规格实现，覆盖需求提取、技术规格模板、校验清单、实现计划以及 RFC 和架构文档。
 examples_zh:
   - "在写代码之前先帮我写一份技术规格并验证一下"
   - "给这个新功能写一份 RFC 和实现计划，再按规格开始编码"
-examples_ar:
-  - "استخدم التطوير المدفوع بالمواصفات لهذه المهمة"
-  - "ساعدني في تطبيق التطوير المدفوع بالمواصفات على مشروعي الحالي"
 ---
 
 # Spec-Driven Development

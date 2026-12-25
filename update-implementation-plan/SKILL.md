@@ -1,23 +1,17 @@
 ---
 name: update-implementation-plan
-name_ar: "تحديث خطة التنفيذ"
 name_zh: "实现计划更新"
-description_ar: "حدّث ملف خطة تنفيذ موجود بالمتطلبات الجديدة أو المحدّثة لتوفير ميزات جديدة أو إعادة هيكلة شيفرة قائمة أو ترقية حزم أو تصميم أو معمارية أو بنية تحتية."
 description: Update an existing implementation plan file with new or update requirements to provide new features, refactoring existing code or upgrading packages, design, architecture or infrastructure.
 description_zh: "根据新增或变更的需求更新既有的实现计划文件：涵盖新特性、重构、包升级、设计、架构或基建，输出机器可读、确定性强、可自主执行的结构。计划需要随需求演进时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 examples:
   - "Update the implementation plan with the new scope"
   - "Revise the plan for the upgraded requirements"
 examples_zh:
   - "按新需求更新实现计划"
   - "把计划修订到覆盖新范围"
-examples_ar:
-  - "حدّث خطة التنفيذ بالنطاق الجديد"
-  - "راجع الخطة وفق المتطلبات المرقّاة"
 author: GitHub
 version: 1.0.0
 tags:

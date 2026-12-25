@@ -1,6 +1,5 @@
 ---
 name: "aeja-theory-model"
-name_ar: "النموذج النظري AEJ: Applied"
 description: >-
   Use when an American Economic Journal: Applied Economics (AEJ: Applied) manuscript needs a model to interpret, discipline, or structure its empirical estimates — not to lead the paper. Calibrates how much theory belongs in an empirical-first journal and where it goes; it does not design the identification (aeja-identification) or build a standalone structural estimation.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - aeja
   - theory
@@ -18,14 +16,10 @@ examples:
   - Use aeja theory model for this task
   - Help me apply aeja theory model to my current project
 name_zh: "《American Economic Journal: Applied Economics》理论模型"
-description_ar: "يُستخدم عندما تحتاج مخطوطة American Economic Journal: Applied Economics (AEJ: Applied) إلى نموذج لتفسير تقديراتها التجريبية أو ضبطها أو هيكلتها — لا لقيادة الورقة. يضبط مقدار النظرية المناسب في مجلة تجريبية أولًا وأين توضع؛ ولا يصمّم التعريف (aeja-identification) أو يبني تقديرًا بنيويًا مستقلًا."
 description_zh: "为 AEJ: Applied 的实证估计配一个恰当体量的模型来解读、约束或组织结果，而不是让理论喧宾夺主：判断该用不含模型的简单说明、概念框架还是轻量结构模型，并说明它在论文中的位置。"
 examples_zh:
   - "审稿人问我的约简式估计机制是什么，该补一个多重的模型？"
   - "这篇 AEJ Applied 论文该不该放一个结构性模型来算福利效应？"
-examples_ar:
-  - "استخدم النموذج النظري AEJ: Applied لهذه المهمة"
-  - "ساعدني في تطبيق النموذج النظري AEJ: Applied على مشروعي الحالي"
 ---
 
 # Theory & Model for Interpretation (aeja-theory-model)

@@ -1,6 +1,5 @@
 ---
 name: "jae-workflow"
-name_ar: "JAE: سير العمل"
 description: >-
   Use when deciding which jae-* sub-skill to invoke next, or when sequencing manuscript work from topic selection through rebuttal for a Journal of Accounting and Economics (JAE) manuscript. Routes — it does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jae
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use jae workflow for this task
   - Help me apply jae workflow to my current project
 name_zh: "《Journal of Accounting and Economics》项目流程"
-description_ar: "يُستخدم عند تقرير أي مهارة فرعية jae-* تُستدعى تاليًا، أو عند تسلسل عمل المخطوطة من اختيار الموضوع حتى الرد على المحكمين لمخطوطة في Journal of Accounting and Economics (JAE). يوجّه المهارات المتخصصة ولا يستبدلها."
 description_zh: "充当《Journal of Accounting and Economics》（JAE）稿件的流程路由器，根据当前阶段判断下一步该调用哪个 jae 专项技能，安排从选题到审稿回复的推进顺序；只负责分流，不替代专项技能。"
 examples_zh:
   - "我在写 JAE 稿件，刚定完题目，接下来该用哪个 jae 技能，按顺序排一下"
   - "帮我把 JAE 从选题、投稿到审稿回复的整个流程理一遍，现在该做哪步"
-examples_ar:
-  - "استخدم JAE: سير العمل لهذه المهمة"
-  - "ساعدني في تطبيق JAE: سير العمل على مشروعي الحالي"
 ---
 
 # Journal of Accounting and Economics Workflow (jae-workflow)

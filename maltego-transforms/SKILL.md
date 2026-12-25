@@ -1,6 +1,5 @@
 ---
 name: maltego-transforms
-name_ar: "تحويلات Maltego"
 description: >-
   Build custom Maltego transforms in Python with the maltego-transforms SDK, so
   any API or data source appears as connected nodes in Maltego's link-analysis
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 tags:
   - maltego
   - transforms
@@ -24,15 +22,11 @@ examples:
   - Use maltego transforms for this task
   - Help me apply maltego transforms to my current project
 name_zh: "Maltego 自定义转换"
-description_ar: "ابنِ تحويلات Maltego مخصصة بلغة Python باستخدام SDK الخاص بـ maltego-transforms، ليظهر أي API أو مصدر بيانات كعقد متصلة في رسم تحليل الروابط في Maltego. استخدمه عند رسم النطاقات وعناوين IP وعناوين البريد والأشخاص والمؤسسات، أو كتابة تحويلات OSINT أو استخبارات التهديدات، أو الترحيل من مكتبتَي maltego-trx وCanari المؤرشفتين."
 description_zh: >-
   用 maltego-transforms Python SDK 构建自定义 Maltego 转换，把任意 API 或数据源接入链接分析图，适用于 OSINT 与威胁情报或旧库迁移。
 examples_zh:
   - "写一个 Maltego 转换，从域名查出证书透明日志里的子域名"
   - "把旧的 maltego-trx 项目迁移到 maltego-transforms SDK"
-examples_ar:
-  - "استخدم تحويلات Maltego لهذه المهمة"
-  - "ساعدني في تطبيق تحويلات Maltego على مشروعي الحالي"
 ---
 
 # Maltego Transforms

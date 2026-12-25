@@ -1,6 +1,5 @@
 ---
 name: "telnyx-kit-quickstart"
-name_ar: "البدء السريع مع Telnyx"
 description: >-
   Go from zero to a working Telnyx integration in one session: account and key setup, the first verified API call, and the provisioning each product needs before it will work. Use when starting a NEW Telnyx build or when a first call fails with an auth, provisioning, or compliance error.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - kit
@@ -18,14 +16,10 @@ examples:
   - Use telnyx kit quickstart for this task
   - Help me apply telnyx kit quickstart to my current project
 name_zh: "Telnyx 快速上手指南"
-description_ar: "انتقل من الصفر إلى تكامل Telnyx عامل في جلسة واحدة: إعداد الحساب والمفتاح، وأول استدعاء API متحقَّق منه، والتوفير اللازم لكل منتج قبل أن يعمل. استخدمه عند بدء بناء Telnyx جديد أو عندما يفشل أول استدعاء بخطأ مصادقة أو توفير أو امتثال."
 description_zh: "一个会话内完成从零到可用的 Telnyx 集成：配置账户和 API 密钥、发出首个验证过的 API 调用，并完成各产品所需的前置开通与合规配置，适合新建 Telnyx 项目或首个调用报认证、开通错误时。"
 examples_zh:
   - "我刚注册 Telnyx，帮我从配置 API 密钥到发出第一条短信跑通"
   - "第一次调 Telnyx API 就报认证和合规错误，帮我一步步排查并开通"
-examples_ar:
-  - "استخدم البدء السريع مع Telnyx لهذه المهمة"
-  - "ساعدني في تطبيق البدء السريع مع Telnyx على مشروعي الحالي"
 ---
 
 # Telnyx Quickstart

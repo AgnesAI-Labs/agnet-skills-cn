@@ -1,6 +1,5 @@
 ---
 name: canny
-name_ar: "Canny"
 description: >-
   Canny is a hosted product-feedback tool with feature-request boards, voting, a
   public roadmap and a changelog. Use when a user asks to set up a feature
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - canny
   - feedback
@@ -24,15 +22,11 @@ examples:
   - Use canny for this task
   - Help me apply canny to my current project
 name_zh: "Canny 产品反馈管理"
-description_ar: "Canny أداة مستضافة لملاحظات المنتج مع لوحات طلبات ميزات وتصويت وخارطة طريق عامة وسجل تغييرات. تُستخدم عندما يطلب المستخدم إعداد لوحة طلبات ميزات، أو تعريف المستخدمين المسجلين في Canny، أو تضمين أداة الملاحظات، أو إنشاء منشورات أو سردها عبر Canny API، أو تغيير حالة منشور، أو التحقق من webhooks Canny."
 description_zh: >-
   Canny 是托管的产品反馈工具，提供功能需求看板、投票、公开路线图和更新日志，支持嵌入反馈组件、通过 REST API 创建和查询帖子、修改状态以及校验 webhook。
 examples_zh:
   - "把客服工单里的功能需求同步到 Canny 看板里"
   - "功能上线后，帮我用 Canny API 把相关帖子的状态改成已完成并回复用户"
-examples_ar:
-  - "استخدم Canny لهذه المهمة"
-  - "ساعدني في تطبيق Canny على مشروعي الحالي"
 ---
 
 # Canny

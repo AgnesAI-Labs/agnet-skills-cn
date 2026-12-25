@@ -1,6 +1,5 @@
 ---
 name: pdfkit
-name_ar: "PDFKit"
 description: >-
   PDFKit is a JavaScript library that generates PDF files in Node.js and the
   browser, with text, images, vector graphics, tables, custom fonts and
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - pdf
   - pdfkit
@@ -24,15 +22,11 @@ examples:
   - Use pdfkit for this task
   - Help me apply pdfkit to my current project
 name_zh: "PDFKit 生成 PDF"
-description_ar: "PDFKit مكتبة JavaScript تولّد ملفات PDF في Node.js والمتصفح، مع النصوص والصور والرسوم المتجهة والجداول والخطوط المخصصة والإخراج المتدفق. استخدمه عند طلب «توليد PDF باستخدام Node» أو «إنشاء فاتورة أو تقرير PDF» أو «إضافة أرقام صفحات إلى مستند PDFKit» أو «رسم جدول في PDFKit» أو «بث PDF من مسار Express»."
 description_zh: >-
   PDFKit 是用于 Node.js 和浏览器的 JavaScript PDF 生成库，支持文本、图片、矢量图形、表格、自定义字体和流式输出。适用于用代码生成发票、报表、带页码的文档，或从 Express 路由直接流式输出 PDF。
 examples_zh:
   - "用 Node 和 PDFKit 生成一张带明细表格的发票 PDF"
   - "给这份长报告 PDF 加上第 X 页 共 Y 页的页码"
-examples_ar:
-  - "استخدم PDFKit لهذه المهمة"
-  - "ساعدني في تطبيق PDFKit على مشروعي الحالي"
 ---
 
 # PDFKit

@@ -1,6 +1,5 @@
 ---
 name: "orgsci-topic-selection"
-name_ar: "اختيار موضوع OrgSci"
 description: >-
   Use when choosing or sharpening a research question for an Organization Science manuscript — testing whether it is a theory-driven question about organizations spanning micro to macro, and whether Organization Science (rather than ASQ, AMJ, Management Science, or a field journal) is the right venue.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - orgsci
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use orgsci topic selection for this task
   - Help me apply orgsci topic selection to my current project
 name_zh: "《Organization Science》选题定位"
-description_ar: "استخدمه عند اختيار سؤال بحثي لمخطوطة Organization Science أو شحذه — فحص ما إذا كان سؤالًا نظريًا مدفوعًا حول التنظيمات يمتد من الجزئي إلى الكلي، وما إذا كانت Organization Science (لا ASQ أو AMJ أو Management Science أو دورية مجال) هي الجهة الصحيحة."
 description_zh: "锐化 Organization Science 稿件的选题：检验它是不是关于组织的理论驱动问题、能否跨越微观到宏观层次，并判断是否比 ASQ、AMJ、Management Science 或领域专刊更合适。适合有现象或数据但还没找到清晰研究问题时使用。"
 examples_zh:
   - "我有组织访谈数据但研究问题还很模糊，帮我按 Organization Science 的标准锐化选题"
   - "这个微观团队行为研究适合投 Organization Science 还是 ASQ？"
-examples_ar:
-  - "استخدم اختيار موضوع OrgSci لهذه المهمة"
-  - "ساعدني في تطبيق اختيار موضوع OrgSci على مشروعي الحالي"
 ---
 
 # Topic Selection & Venue Fit (orgsci-topic-selection)

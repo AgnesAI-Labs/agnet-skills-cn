@@ -1,6 +1,5 @@
 ---
 name: "international-conference-on-principles-and-practice-of-constraint-programming"
-name_ar: "المؤتمر الدولي لمبادئ وممارسة البرمجة بالقيد"
 description: >-
   Use when targeting International Conference on Principles and Practice of Constraint Programming (CP) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for constraints.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - international
   - conference
@@ -21,14 +19,10 @@ examples:
   - Use international conference on principles and practice of constraint programming for this task
   - Help me apply international conference on principles and practice of constraint programming to my current project
 name_zh: "CP 会议匹配"
-description_ar: "استخدمه عند الاستهداف في المؤتمر الدولي لمبادئ وممارسة البرمجة بالقيد (CP) أو عند تقرير مدى ملاءمة مخطوطة علوم حاسوب لهذه المنصة. يرمّز ملاءمة المؤتمر وتأطيره ومستوى الأدلة وفحوص دورة التقديم ونهج الرد على المراجعات ومخاطر الرفض الأولي لمجال القيود."
 description_zh: "判断约束编程、组合优化、传播、搜索与建模语言论文是否适合投 CP 会议：看重算法清晰度和经基准测试的建模优势，并涵盖会议定位、周期核查、审稿回复策略与桌拒风险。"
 examples_zh:
   - "我的约束传播算法论文适合投 CP 会议吗？"
   - "帮我按 CP 的评审标准检查这篇建模语言工作的基准对比"
-examples_ar:
-  - "استخدم المؤتمر الدولي لمبادئ وممارسة البرمجة بالقيد لهذه المهمة"
-  - "ساعدني في تطبيق المؤتمر الدولي لمبادئ وممارسة البرمجة بالقيد على مشروعي الحالي"
 ---
 
 # International Conference on Principles and Practice of Constraint Programming (CP)

@@ -1,6 +1,5 @@
 ---
 name: "jru-robustness"
-name_ar: "المتانة في JRU"
 description: >-
   Use when a Journal of Risk and Uncertainty (JRU) result may be sensitive to specification, incentive frame, sample, or inference. Organizes robustness by the threat to the risk/uncertainty parameter; it does not invent evidence or citations.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jru
   - robustness
@@ -17,14 +15,10 @@ examples:
   - Use jru robustness for this task
   - Help me apply jru robustness to my current project
 name_zh: "《Journal of Risk and Uncertainty》稳健性检验"
-description_ar: "استخدم هذه المهارة عندما تكون نتيجة مجلة المخاطر وعدم اليقين (JRU) حساسة للمواصفات أو إطار الحوافز أو العينة أو الاستدلال. تنظّم المتانة بحسب التهديد المحدق بمعامل المخاطر وعدم اليقين؛ ولا تبتكر أدلة أو استشهادات."
 description_zh: "当《Journal of Risk and Uncertainty》（JRU）的风险参数结果对函数形式、激励框架、样本或推断敏感时，按威胁来源组织稳健性检验：CRRA、CARA 等函数形式切换，风险与模糊偏好的设定，多重假设校正等。不编造证据或引用。"
 examples_zh:
   - "我的风险厌恶系数换 CRRA 和 CARA 后变了，帮我按威胁组织一组稳健性检验"
   - "审稿人问结果是不是随机激励或投注顺序造成的，帮我设计稳健性方案"
-examples_ar:
-  - "استخدم المتانة في JRU لهذه المهمة"
-  - "ساعدني في تطبيق المتانة في JRU على مشروعي الحالي"
 ---
 
 # Robustness Strategy (jru-robustness)

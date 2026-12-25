@@ -1,6 +1,5 @@
 ---
 name: better-auth
-name_ar: "Better Auth"
 description: >-
   Add authentication to any framework with Better Auth. Use when a user asks to
   implement auth, set up login/signup, add OAuth providers, implement session
@@ -11,7 +10,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - better-auth
   - authentication
@@ -22,15 +20,11 @@ examples:
   - Use better auth for this task
   - Help me apply better auth to my current project
 name_zh: "Better Auth 身份认证"
-description_ar: "إضافة المصادقة إلى أي إطار عمل باستخدام Better Auth. تُستخدم عندما يطلب المستخدم تنفيذ المصادقة أو إعداد تسجيل الدخول/التسجيل أو إضافة مزوّدي OAuth أو تنفيذ إدارة الجلسات أو الاختيار بين مكتبات المصادقة لتطبيقات TypeScript."
 description_zh: >-
   基于 Better Auth 的 TypeScript 身份认证方案，支持邮箱密码、OAuth 登录、魔法链接、双因素认证、会话和组织管理，适配任意框架与数据库。
 examples_zh:
   - "给这个 Next.js 应用加上邮箱登录和 GitHub 登录"
   - "用 Better Auth 配合 Drizzle 和 Postgres 实现会话管理和受保护路由"
-examples_ar:
-  - "استخدم Better Auth لهذه المهمة"
-  - "ساعدني في تطبيق Better Auth على مشروعي الحالي"
 ---
 
 # Better Auth

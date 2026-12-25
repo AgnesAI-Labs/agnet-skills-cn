@@ -1,8 +1,6 @@
 ---
 name: architecture-blueprint-generator
-name_ar: "مولّد مخطط البنية"
 name_zh: 架构蓝图生成
-description_ar: "مولّد مخطط بنية مشروع شامل يحلل قواعد الكود لإنشاء توثيق معماري مفصل. يكتشف تلقائيًا مكدسات التقنية وأنماط البنية، ويولّد مخططات بصرية، ويوثّق أنماط التنفيذ، ويقدم مخططات قابلة للتوسع للحفاظ على اتساق البنية وتوجيه التطوير الجديد."
 description: >-
   Comprehensive project architecture blueprint generator that analyzes
   codebases to create detailed architectural documentation. Automatically
@@ -15,15 +13,10 @@ description_zh: >-
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples_zh:
   - 生成一份架构蓝图
   - 把这个项目的架构整理出来
   - 给后续开发一份架构说明
-examples_ar:
-  - "ولّد مخطط بنية"
-  - "وثّق بنية هذا المشروع"
-  - "أنشئ مخططًا للتطوير الجديد"
 examples:
   - Generate an architecture blueprint
   - Document this project's architecture

@@ -1,6 +1,5 @@
 ---
 name: apache-spark
-name_ar: "Apache Spark"
 description: >-
   Apache Spark is a distributed engine for batch, SQL and streaming data
   processing, used from Python through PySpark. Use when a user asks to process
@@ -12,7 +11,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - spark
   - pyspark
@@ -23,15 +21,11 @@ examples:
   - Use apache spark for this task
   - Help me apply apache spark to my current project
 name_zh: "Apache Spark 分布式计算"
-description_ar: "Apache Spark محرك موزع لمعالجة البيانات الدفعية وSQL والمتدفقة، يُستخدم من Python عبر PySpark. يُستخدم عندما يطلب المستخدم معالجة البيانات الضخمة أو إجراء حسابات موزعة أو بناء خطوط ETL أو تحليل البيانات على نطاق واسع أو قراءة Parquet من S3 أو التدفق من Kafka باستخدام PySpark."
 description_zh: >-
   Apache Spark 是分布式批处理、SQL 和流处理引擎，本技能通过 PySpark 覆盖本地与集群运行、DataFrame 操作、SQL 查询以及从 Kafka 读取的 Structured Streaming。
 examples_zh:
   - "用 PySpark 把 S3 上的原始购买日志加工成每日营收表并写出 Parquet"
   - "帮我写一个 Structured Streaming 任务，按 5 分钟窗口统计 Kafka 事件里的注册数"
-examples_ar:
-  - "استخدم Apache Spark لهذه المهمة"
-  - "ساعدني في تطبيق Apache Spark على مشروعي الحالي"
 ---
 
 # Apache Spark

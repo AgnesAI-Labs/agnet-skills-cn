@@ -1,23 +1,17 @@
 ---
 name: csharp-nunit
-name_ar: "NUnit"
 name_zh: "NUnit 最佳实践"
-description_ar: "احصل على أفضل ممارسات اختبار الوحدات NUnit، بما في ذلك الاختبارات القائمة على البيانات"
 description: Get best practices for NUnit unit testing, including data-driven tests
 description_zh: "NUnit 单元测试最佳实践，覆盖常规测试与数据驱动测试，测试项目按 [ProjectName].Tests 命名。用 NUnit 写测试时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 examples:
   - "Refactor these NUnit tests to use TestCase"
   - "Review our NUnit test structure"
 examples_zh:
   - "把这几个 NUnit 测试改成参数化用例"
   - "评审一下我们的 NUnit 测试结构"
-examples_ar:
-  - "أعد هيكلة اختبارات NUnit هذه لاستخدام TestCase"
-  - "راجع بنية اختبارات NUnit لدينا"
 author: GitHub
 version: 1.0.0
 tags:

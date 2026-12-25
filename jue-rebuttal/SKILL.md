@@ -1,6 +1,5 @@
 ---
 name: "jue-rebuttal"
-name_ar: "الرد على المحكّمين في JUE"
 description: >-
   Use when a Journal of Urban Economics (JUE) decision letter (R&R or reject-and-resubmit) needs a response-letter strategy and a revision plan. Turns referee reports into a point-by-point response and routes the analytical work back through the pack; it does not run the new analysis itself.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jue
   - rebuttal
@@ -17,14 +15,10 @@ examples:
   - Use jue rebuttal for this task
   - Help me apply jue rebuttal to my current project
 name_zh: "《Journal of Urban Economics》审稿回复"
-description_ar: "استخدم هذه المهارة عندما يحتاج خطاب القرار من مجلة الاقتصاد الحضري (JUE) (مراجعة وإعادة تقديم أو رفض وإعادة تقديم) إلى استراتيجية لخطاب الاستجابة وخطة مراجعة. تحوّل تقارير المحكّمين إلى رد نقطة بنقطة وتعيد العمل التحليلي عبر الحزمة؛ ولا تجري التحليل الجديد بنفسها."
 description_zh: "应对《Journal of Urban Economics》（JUE）的返修或拒后重投：先读编辑信确定哪些意见是必须满足的，再逐条处理排序、溢出、空间尺度、空间标准误等质疑，决定哪些照办、哪些申辩、哪些延后。不代替重跑分析。"
 examples_zh:
   - "JUE 给了 R&R，审稿人都在质疑空间溢出，帮我制定修改计划和回复信"
   - "编辑信和审稿人意见冲突，帮我判断哪些必须照办、怎么回应"
-examples_ar:
-  - "استخدم الرد على المحكّمين في JUE لهذه المهمة"
-  - "ساعدني في تطبيق الرد على المحكّمين في JUE على مشروعي الحالي"
 ---
 
 # Rebuttal Strategy (jue-rebuttal)

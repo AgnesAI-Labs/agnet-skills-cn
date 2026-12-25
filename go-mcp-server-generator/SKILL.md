@@ -1,23 +1,17 @@
 ---
 name: go-mcp-server-generator
-name_ar: "مولّد خادم Go MCP"
 name_zh: "Go MCP 服务器生成"
-description_ar: "ينشئ مشروع خادم Go MCP كاملًا بهيكل وتبعيات وتنفيذ مناسبين باستخدام حزمة github.com/modelcontextprotocol/go-sdk الرسمية."
 description: Generate a complete Go MCP server project with proper structure, dependencies, and implementation using the official github.com/modelcontextprotocol/go-sdk.
 description_zh: "用官方 github.com/modelcontextprotocol/go-sdk 生成结构规范、依赖齐全的完整 Go MCP 服务器项目。要新建 Go 版 MCP 服务器时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Generate a Go MCP server project"
   - "Scaffold the MCP server with tools"
 examples_zh:
   - "生成一个 Go 版 MCP 服务器项目"
   - "把带工具的 MCP 服务器脚手架搭出来"
-examples_ar:
-  - "أنشئ مشروع خادم Go MCP"
-  - "أنشئ هيكل خادم MCP مع الأدوات"
 author: GitHub
 version: 1.0.0
 tags:

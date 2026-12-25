@@ -1,6 +1,5 @@
 ---
 name: phylogenetics
-name_ar: "تحليل السلالات التطورية"
 description: >-
   Builds and analyzes phylogenetic trees using MAFFT multiple sequence
   alignment, IQ-TREE maximum likelihood with ModelFinder and branch support, and
@@ -14,22 +13,17 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - phylogenetics
 examples:
   - Use phylogenetics for this task
   - Help me apply phylogenetics to my current project
 name_zh: "系统发育树构建"
-description_ar: "يبني أشجار السلالات التطورية ويحلّلها باستخدام محاذاة التسلسلات المتعددة MAFFT، وأقصى احتمال IQ-TREE مع ModelFinder ودعم الفروع، والاستدلال التقريبي FastTree. يستخدم ETE3 لملخصات الأشجار وتصورها. ينطبق على تسلسلات النوكليوتيدات أو البروتينات المتماثلة، وأشجار الجينات الميكروبية، وعائلات البروتينات، والتأريخ التطوري المُفسّر بحذر."
 description_zh: >-
   使用 MAFFT 多序列比对、IQ-TREE 最大似然法（含 ModelFinder 和分支支持度）与 FastTree 构建和分析系统发育树，并用 ETE3 汇总和可视化。适用于同源核酸或蛋白序列、微生物基因树、蛋白家族以及谨慎解读的定年系统发育分析。
 examples_zh:
   - "用 MAFFT 比对这批同源蛋白序列再用 IQ-TREE 建树"
   - "给我的基因树标注分支支持度并导出可视化图"
-examples_ar:
-  - "استخدم تحليل السلالات التطورية لهذه المهمة"
-  - "ساعدني في تطبيق تحليل السلالات التطورية على مشروعي الحالي"
 ---
 
 # Phylogenetics

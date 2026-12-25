@@ -1,6 +1,5 @@
 ---
 name: "sigcomm-review-process"
-name_ar: "عملية مراجعة SIGCOMM"
 description: >-
   Use when explaining or planning around ACM SIGCOMM peer review — double-blind HotCRP reviewing, SIGCOMM 2027's collaborative reviewing with a single consensus review and no rebuttal or one-shot revision, the three decisions (conference accept with shepherd, CCR accept, reject), reciprocal reviewers, the general-accessibility test, and how the SIGCOMM 2026 early-reject/rebuttal/one-shot pipeline differed.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - sigcomm
   - review
@@ -18,14 +16,10 @@ examples:
   - Use sigcomm review process for this task
   - Help me apply sigcomm review process to my current project
 name_zh: "ACM SIGCOMM 审稿流程"
-description_ar: "يُستخدم عند شرح مراجعة أقران ACM SIGCOMM أو التخطيط لها — المراجعة المزدوجة التعمية في HotCRP، والمراجعة التعاونية في SIGCOMM 2027 بمراجعة توافقية واحدة دون رد أو تعديل لمرة واحدة، والقرارات الثلاثة (قبول في المؤتمر مع مشرف، قبول في CCR، رفض)، والمراجعون المتبادلون، واختبار إمكانية الوصول العام، وكيف اختلفت مسار SIGCOMM 2026 للرفض المبكر/الرد/التعديل لمرة واحدة."
 description_zh: "解释 ACM SIGCOMM 的双盲 HotCRP 评审、2027年协作评审与单一共识意见、无回复和一次修改流程、会议录用配 shepherd、CCR 录用、拒绝三种决定以及相互审稿人要求。"
 examples_zh:
   - "SIGCOMM 2027 的协作评审没有 rebuttal 是怎么回事？"
   - "帮我理解 SIGCOMM 的会议录用、CCR 录用和拒绝三种结果"
-examples_ar:
-  - "استخدم عملية مراجعة SIGCOMM لهذه المهمة"
-  - "ساعدني في تطبيق عملية مراجعة SIGCOMM على مشروعي الحالي"
 ---
 
 # SIGCOMM Review Process

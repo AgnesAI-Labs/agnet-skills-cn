@@ -1,6 +1,5 @@
 ---
 name: "uist-writing-style"
-name_ar: "أسلوب الكتابة في UIST"
 description: >-
   Use when drafting or revising a UIST paper — structuring the systems-paper arc (walkthrough before mechanism), writing an implementation section with real technical depth, pairing every capability claim with a figure or measurement, and fitting the argument inside the 10-page or 5-page two-column limit.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - uist
   - style
@@ -17,14 +15,10 @@ examples:
   - Use uist writing style for this task
   - Help me apply uist writing style to my current project
 name_zh: "ACM UIST 写作规范"
-description_ar: "يُستخدم عند صياغة ورقة UIST أو تنقيحها — هيكلة قوس ورقة الأنظمة (الاستعراض قبل الآلية)، وكتابة قسم التنفيذ بعمق تقني حقيقي، وربط كل ادعاء قدرة بشكل أو قياس، وملاءمة الحجة داخل حد 10 صفحات أو 5 صفحات بعمودين."
 description_zh: "修改 UIST 论文的结构与表达：系统论文要按先走查体验、后讲机制的弧线展开；实现部分要有真正的技术深度；每条能力主张都配上图或测量；论证要能放进双栏 10 页或 5 页限制。"
 examples_zh:
   - "按 UIST 论文的结构帮我调整章节，让读者先体验系统再看实现细节"
   - "我的 UIST 稿件 10 页放不下，怎么把每条能力主张配好图并精简机制描述？"
-examples_ar:
-  - "استخدم أسلوب الكتابة في UIST لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب الكتابة في UIST على مشروعي الحالي"
 ---
 
 # UIST Writing Style

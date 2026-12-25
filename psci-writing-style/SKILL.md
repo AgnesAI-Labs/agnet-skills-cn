@@ -1,6 +1,5 @@
 ---
 name: "psci-writing-style"
-name_ar: "أسلوب كتابة Psychological Science"
 description: >-
   Use when drafting or polishing a Psychological Science manuscript to fit its distinctive word format (Introduction + Discussion + footnotes + acknowledgments + appendices <= 2,000 words combined; Method + Results excluded; 150-word structured abstract) in APA 7th-edition style. Tightens prose and format; it does not invent content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - psci
   - style
@@ -17,14 +15,10 @@ examples:
   - Use psci writing style for this task
   - Help me apply psci writing style to my current project
 name_zh: "《Psychological Science》写作风格"
-description_ar: "يُستخدم عند صياغة مخطوطة Psychological Science أو تحسينها لتناسب صيغة الكلمات المميزة (المقدمة + المناقشة + الحواشي + الشكر + الملاحق ≤ 2000 كلمة إجمالاً؛ الطريقة + النتائج مستثناة؛ ملخص منظم من 150 كلمة) بأسلوب APA الإصدار السابع. يشد النثر والصيغة؛ ولا يبتكر المحتوى."
 description_zh: "按《Psychological Science》独特的字数格式撰写和打磨稿件：引言、讨论、脚注、致谢和附录合计不超过 2000 词（方法与结果不计），配 150 词结构式摘要，全文遵循 APA 第 7 版。技能帮你精简行文与格式，不编造内容。"
 examples_zh:
   - "我的 Psychological Science 引言和讨论超字数了，帮我压缩但保留核心论证"
   - "帮我按《心理科学》要求写一段 150 词的结构式摘要并检查 APA 第 7 版格式"
-examples_ar:
-  - "استخدم أسلوب كتابة Psychological Science لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب كتابة Psychological Science على مشروعي الحالي"
 ---
 
 # Writing Style (psci-writing-style)

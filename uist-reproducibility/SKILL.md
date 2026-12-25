@@ -1,6 +1,5 @@
 ---
 name: "uist-reproducibility"
-name_ar: "قابلية استنساخ UIST"
 description: >-
   Use when making a UIST paper's results replicable — reporting implementation parameters and measurement protocols so a lab could rebuild the system, specifying hardware down to parts and calibration, logging technical evaluations deterministically, and writing honest availability statements for interface systems.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - uist
   - reproducibility
@@ -17,14 +15,10 @@ examples:
   - Use uist reproducibility for this task
   - Help me apply uist reproducibility to my current project
 name_zh: "ACM UIST 可复现性"
-description_ar: "يُستخدم عند جعل نتائج ورقة UIST قابلة للتكرار — الإبلاغ عن معاملات التنفيذ وبروتوكولات القياس حتى يتمكن مختبر من إعادة بناء النظام، وتحديد العتاد حتى الأجزاء والمعايرة، وتسجيل التقييمات التقنية بشكل حتمي، وكتابة بيانات توافر صادقة لأنظمة الواجهات."
 description_zh: "让 UIST 论文的结果可被复现：报告实现参数与测量协议，让有能力的实验室能重建系统；把硬件细节精确到部件和校准；以确定性方式记录技术评估；并为交互系统撰写诚实的可用性声明，覆盖构建、测量与研究三类记录。"
 examples_zh:
   - "帮我按 UIST 的要求补齐硬件部件、校准和测量协议的可复现信息"
   - "我的 UIST 论文代码暂不公开，可用性声明该怎么诚实写？"
-examples_ar:
-  - "استخدم قابلية استنساخ UIST لهذه المهمة"
-  - "ساعدني في تطبيق قابلية استنساخ UIST على مشروعي الحالي"
 ---
 
 # UIST Reproducibility

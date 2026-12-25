@@ -1,6 +1,5 @@
 ---
 name: "fast-topic-selection"
-name_ar: "اختيار موضوع FAST"
 description: >-
   Use when deciding whether a storage project belongs at USENIX FAST or should be routed to OSDI, ATC, NSDI, EuroSys, HotStorage, MSST, SYSTOR, or a storage journal (ACM TOS), and when distinguishing FAST from general-systems siblings by storage-contribution shape, real-device evidence, and the two-deadline calendar.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - fast
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use fast topic selection for this task
   - Help me apply fast topic selection to my current project
 name_zh: "FAST 选题定位"
-description_ar: "استخدم عند تقرير ما إذا كان مشروع تخزين يناسب USENIX FAST أم يجب توجيهه إلى OSDI أو ATC أو NSDI أو EuroSys أو HotStorage أو MSST أو SYSTOR أو مجلة تخزين (ACM TOS)، وعند تمييز FAST عن أشقائها في الأنظمة العامة عبر شكل مساهمة التخزين، وأدلة الأجهزة الحقيقية، وتقويم الموعدين."
 description_zh: "判断存储项目该投 USENIX FAST 还是 OSDI、ATC、NSDI、EuroSys、HotStorage、MSST、SYSTOR 或 ACM TOS：FAST 只看存储贡献、真实设备证据和双截止日期节奏，区别于一般系统会议。"
 examples_zh:
   - "我这个文件系统项目投 FAST 还是 OSDI 更合适？"
   - "我的论文其实讲的是调度和网络，还适合 FAST 吗？"
-examples_ar:
-  - "استخدم اختيار موضوع FAST لهذه المهمة"
-  - "ساعدني في تطبيق اختيار موضوع FAST على مشروعي الحالي"
 ---
 
 # FAST Topic Selection

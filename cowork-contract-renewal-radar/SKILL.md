@@ -1,6 +1,5 @@
 ---
 name: cowork-contract-renewal-radar
-name_ar: "رادار تجديد العقود"
 description: >-
   Sweep a contracts folder and extract every renewal date, auto-renew clause,
   notice window, and price-escalation term into a renewal calendar -- then
@@ -12,7 +11,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - cowork
   - contract
@@ -22,15 +20,11 @@ examples:
   - Use cowork contract renewal radar for this task
   - Help me apply cowork contract renewal radar to my current project
 name_zh: "合同续约雷达"
-description_ar: "امسح مجلد عقود واستخرج كل تاريخ تجديد وشرط تجديد تلقائي ونافذة إشعار وبند زيادة سعر إلى تقويم تجديد — ثم أنشئ تذكيرات تقويم قبل كل موعد إشعار عبر أدوات كتابة التقويم في Cowork. المهارة التي تمنع التجديدات التلقائية من مباغتتك."
 description_zh: >-
   扫描合同文件夹，提取每份合同的续约日期、自动续约条款、通知窗口和涨价条款，汇总成续约日历，并通过 Cowork 日历写入工具在通知截止日前创建提醒。
 examples_zh:
   - "扫描这个合同文件夹，把所有自动续约和通知截止日整理成一张续约日历"
   - "帮我给这些供应商合同的通知截止日前一周创建日历提醒"
-examples_ar:
-  - "استخدم رادار تجديد العقود لهذه المهمة"
-  - "ساعدني في تطبيق رادار تجديد العقود على مشروعي الحالي"
 ---
 
 # Cowork Contract Renewal Radar

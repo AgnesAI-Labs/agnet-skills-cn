@@ -1,6 +1,5 @@
 ---
 name: wordpress
-name_ar: "منصة WordPress"
 description: >-
   WordPress is an open-source CMS for websites, blogs and online stores,
   extended with themes, plugins and a REST API. Use when installing or scripting
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - wordpress
   - cms
@@ -24,15 +22,11 @@ examples:
   - Use wordpress for this task
   - Help me apply wordpress to my current project
 name_zh: "WordPress 开发"
-description_ar: "WordPress هو نظام إدارة محتوى مفتوح المصدر للمواقع والمدونات والمتاجر الإلكترونية، يُوسَّع بالسمات والإضافات وواجهة REST API. يُستخدم عند تثبيت WordPress أو برمجته بـ WP-CLI، أو بناء سمة كتلية باستخدام theme.json، أو تسجيل أنواع منشورات مخصصة أو مسارات REST، أو تشغيل WordPress بلا رأس خلف واجهة Next.js أمامية، أو إضافة نقاط نهاية WooCommerce."
 description_zh: >-
   WordPress 开源 CMS 的安装、主题与插件开发，涵盖 WP-CLI 脚本、基于 theme.json 的区块主题、自定义文章类型与 REST 路由、无头前端集成。
 examples_zh:
   - "用 WP-CLI 脚本批量注册自定义文章类型和 REST 路由"
   - "基于 theme.json 开发一个区块主题并接到 Next.js 前端"
-examples_ar:
-  - "استخدم منصة WordPress لهذه المهمة"
-  - "ساعدني في تطبيق منصة WordPress على مشروعي الحالي"
 ---
 
 # WordPress

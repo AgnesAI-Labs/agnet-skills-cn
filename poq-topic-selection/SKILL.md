@@ -1,6 +1,5 @@
 ---
 name: "poq-topic-selection"
-name_ar: "اختيار الموضوع لمجلة POQ"
 description: >-
   Use when deciding whether a project fits Public Opinion Quarterly (POQ) and which submission type to target. POQ is the leading journal of public opinion and survey methodology, so the test is a contribution to opinion/communication theory, to current public opinion, or to survey validity — not a generic social-science finding. Helps frame the question; it does not collect data.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - poq
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use poq topic selection for this task
   - Help me apply poq topic selection to my current project
 name_zh: "《Public Opinion Quarterly》选题定位"
-description_ar: "استخدمها عند تقرير ما إذا كان المشروع يناسب Public Opinion Quarterly (POQ) وأي نوع تقديم تستهدفه. POQ هي المجلة الرائدة في الرأي العام ومنهجية المسح، لذا الاختبار إسهام في نظرية الرأي/الاتصال أو في الرأي العام الحالي أو في صلاحية المسح — لا نتيجة علوم اجتماعية عامة. تساعد في تأطير السؤال؛ ولا تجمع البيانات."
 description_zh: "判断项目是否适合投《Public Opinion Quarterly》（POQ）以及选哪种投稿类型：该刊只收舆论与传播理论贡献、当下舆论分析或调查效度方法研究，不接受泛泛的社会科学发现。"
 examples_zh:
   - "我的调查实验研究适合投 POQ 吗？"
   - "POQ 的 Polls in Context 和 Research Note 该选哪种，帮我判断"
-examples_ar:
-  - "استخدم اختيار الموضوع لمجلة POQ لهذه المهمة"
-  - "ساعدني في تطبيق اختيار الموضوع لمجلة POQ على مشروعي الحالي"
 ---
 
 # Topic Selection & Fit (poq-topic-selection)

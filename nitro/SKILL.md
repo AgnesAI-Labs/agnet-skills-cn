@@ -1,6 +1,5 @@
 ---
 name: nitro
-name_ar: "Nitro"
 description: >-
   Nitro is a server engine that builds file-routed web servers once and deploys
   them to Node.js, Bun, Deno, Cloudflare, Vercel, Netlify or AWS Lambda; it is
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - server
   - api
@@ -25,15 +23,11 @@ examples:
   - Use nitro for this task
   - Help me apply nitro to my current project
 name_zh: "Nitro 服务端引擎"
-description_ar: "Nitro محرك خادم يبني خوادم ويب موجّهة بالملفات مرة واحدة وينشرها إلى Node.js وBun وDeno وCloudflare وVercel وNetlify أو AWS Lambda؛ وهو طبقة الخادم في Nuxt. استخدمه عندما يطلب شخص «إنشاء خادم API» أو «بناء مسارات خادم» أو «النشر إلى Cloudflare Workers أو Vercel أو Netlify» أو «خادم JavaScript شامل» أو «خادم Nitro». يغطي المسارات والبرمجيات الوسيطة والتخزين والتخزين المؤقت والمهام المجدولة والإعدادات المسبقة."
 description_zh: >-
   基于 h3 的服务端框架，用文件路由编写一次即可通过预设部署到 Node.js、Bun、Deno、Cloudflare、Vercel、Netlify 或 AWS Lambda，是 Nuxt 的服务端层，支持中间件、存储、缓存和定时任务。
 examples_zh:
   - "用 Nitro 写一个带缓存和定时刷新任务的商品 API 服务"
   - "把 Nitro 项目部署到 Cloudflare Workers，preset 该怎么配置？"
-examples_ar:
-  - "استخدم Nitro لهذه المهمة"
-  - "ساعدني في تطبيق Nitro على مشروعي الحالي"
 ---
 
 # Nitro

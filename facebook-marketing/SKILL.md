@@ -1,6 +1,5 @@
 ---
 name: facebook-marketing
-name_ar: "تسويق فيسبوك"
 description: >-
   Create, optimize, and automate Facebook content for Pages, Groups, and Ads.
   Use when someone asks to "grow Facebook page", "create Facebook ads", "manage
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - facebook
   - social-media
@@ -24,15 +22,11 @@ examples:
   - Use facebook marketing for this task
   - Help me apply facebook marketing to my current project
 name_zh: "Facebook 营销"
-description_ar: "أنشئ محتوى فيسبوك للصفحات والمجموعات والإعلانات وحسّنه وأتمته. استخدم عندما يطلب المستخدم \"تنمية صفحة فيسبوك\" أو \"إنشاء إعلانات فيسبوك\" أو \"إدارة مجموعة فيسبوك\" أو \"تكامل Facebook API\" أو \"أتمتة النشر على فيسبوك\" أو \"تحليلات فيسبوك\" أو \"استراتيجية تسويق فيسبوك\". يغطي الصفحات والمجموعات والنشر عبر Graph API وAds Manager API وروبوتات Messenger واستراتيجيات النمو."
 description_zh: >-
   为 Facebook 主页、群组和广告创建内容与增长策略，涵盖 Graph API 发布、Ads Manager API、Messenger 机器人和数据分析。
 examples_zh:
   - "给我们的 SaaS 社区制定一份 Facebook 群组互动和增长策略"
   - "用 Graph API 写一个自动定时发布 Facebook 主页帖子的脚本"
-examples_ar:
-  - "استخدم تسويق فيسبوك لهذه المهمة"
-  - "ساعدني في تطبيق تسويق فيسبوك على مشروعي الحالي"
 ---
 
 # Facebook Marketing

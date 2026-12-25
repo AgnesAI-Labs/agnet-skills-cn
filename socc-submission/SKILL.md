@@ -1,6 +1,5 @@
 ---
 name: "socc-submission"
-name_ar: "تقديم ورقة إلى SoCC"
 description: >-
   Use when auditing an ACM SoCC (Symposium on Cloud Computing) research-paper submission for HotCRP readiness, covering the two-round abstract+paper deadlines, the acmart/sigconf 12-page (full) or 6-page (short) budget with unlimited references, dual-anonymous review, the systems-and-data reproducibility posture, and desk-reject triage before the AoE cutoff.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - socc
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use socc submission for this task
   - Help me apply socc submission to my current project
 name_zh: "ACM SoCC 投稿检查"
-description_ar: "استخدمه عند تدقيق تقديم ورقة بحثية إلى ACM SoCC (Symposium on Cloud Computing) لجهوزية HotCRP، ويغطي موعدي الملخص والورقة في جولتين، وميزانية acmart/sigconf من 12 صفحة (كاملة) أو 6 صفحات (قصيرة) مع مراجع غير محدودة، والمراجعة مزدوجة الإخفاء، ووضع قابلية إعادة الإنتاج للأنظمة والبيانات، وفرز الرفض المكتبي قبل موعد AoE."
 description_zh: "按 HotCRP 要求审计 SoCC 投稿：核对两轮的摘要与全文截止时间、acmart/sigconf 的 12 页全文或 6 页短文限额（参考文献不计）、双匿名、系统与数据两方面的可复现性姿态，以及 AoE 截止前的桌拒风险排查。"
 examples_zh:
   - "SoCC 投稿前帮我审核页数、双匿名和 HotCRP 提交信息"
   - "SoCC 摘要截止和全文截止差几天，帮我做一份投稿前检查"
-examples_ar:
-  - "استخدم تقديم ورقة إلى SoCC لهذه المهمة"
-  - "ساعدني في تطبيق تقديم ورقة إلى SoCC على مشروعي الحالي"
 ---
 
 # SoCC Submission
