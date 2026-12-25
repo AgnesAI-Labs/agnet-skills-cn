@@ -1,6 +1,5 @@
 ---
 name: "imc-reproducibility"
-name_ar: "قابلية استنساخ IMC"
 description: >-
   Use when strengthening ACM IMC reproducibility and availability evidence, covering the artifact-availability declaration, measurement provenance (vantage points, dates, tool versions), dataset release with schema, honest reproducibility for a moving Internet, the Replicability Track, and consistency between what the paper claims and what the released data contains.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - imc
   - reproducibility
@@ -17,14 +15,10 @@ examples:
   - Use imc reproducibility for this task
   - Help me apply imc reproducibility to my current project
 name_zh: "IMC 可复现性"
-description_ar: "استخدمه عند تقوية أدلة قابلية الاستنساخ والتوفر في ACM IMC، ويغطي إعلان توفر المادة، ومنشأ القياس (نقاط الرؤية والتواريخ وإصدارات الأدوات)، وإصدار مجموعات البيانات مع المخطط، وقابلية استنساخ صادقة لإنترنت متحرك، ومسار Replicability، واتساق ما تدّعيه الورقة مع ما تحتويه البيانات المنشورة."
 description_zh: "增强 ACM IMC 稿件的可复现性与可用性证据：填写 artifact-availability 声明，记录观测点、日期和工具版本等测量来源，带 schema 发布数据集，区分分析复现与方法复现，并对接 Replicability Track 的要求。"
 examples_zh:
   - "我的 IMC 论文要交 artifact-availability 声明，数据集和脚本怎么组织才够可复现？"
   - "动态网络没法重采同样数据，IMC 的分析复现和方法复现分别要做到什么程度？"
-examples_ar:
-  - "استخدم قابلية استنساخ IMC لهذه المهمة"
-  - "ساعدني في تطبيق قابلية استنساخ IMC على مشروعي الحالي"
 ---
 
 # IMC Reproducibility

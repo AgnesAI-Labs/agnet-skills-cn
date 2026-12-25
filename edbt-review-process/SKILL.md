@@ -1,6 +1,5 @@
 ---
 name: "edbt-review-process"
-name_ar: "عملية مراجعة EDBT"
 description: >-
   Use when reasoning about how an EDBT research submission is evaluated, covering Microsoft CMT reviewing, the author-feedback phase, the accept / revise / reject decision, the in-cycle revise-and-resubmit second read by the original reviewers, the cycle-to-conference roll, and how EDBT's rolling model differs from SIGMOD/VLDB/ICDE and the co-located ICDT.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - edbt
   - review
@@ -18,14 +16,10 @@ examples:
   - Use edbt review process for this task
   - Help me apply edbt review process to my current project
 name_zh: "EDBT 审稿流程"
-description_ar: "استخدمها عند التفكير في كيفية تقييم تقديم بحثي في EDBT، بما يغطي مراجعة Microsoft CMT، ومرحلة ملاحظات المؤلف، وقرار القبول / المراجعة / الرفض، والقراءة الثانية للمراجعة وإعادة التقديم داخل الدورة من المراجعين الأصليين، وترحيل الدورة إلى المؤتمر، وكيف يختلف نموذج EDBT المتدحرج عن SIGMOD/VLDB/ICDE وICDT المصاحب."
 description_zh: "解释 EDBT 研究论文如何评审：Microsoft CMT 评审、author-feedback 阶段、accept/revise/reject 决定、同周期内原审稿人的 revise-and-resubmit 二次审读、周期到会议的顺延，以及 EDBT 滚动模式与 SIGMOD/VLDB/ICDE、ICDT 的差异。"
 examples_zh:
   - "EDBT 给了 revise，这和直接拒绝有什么区别？帮我理解同一周期内的重审流程"
   - "EDBT 滚动周期和 SIGMOD 的单次截稿有什么不同，帮我判断该选哪个轮次"
-examples_ar:
-  - "استخدم عملية مراجعة EDBT لهذه المهمة"
-  - "ساعدني في تطبيق عملية مراجعة EDBT على مشروعي الحالي"
 ---
 
 # EDBT Review Process

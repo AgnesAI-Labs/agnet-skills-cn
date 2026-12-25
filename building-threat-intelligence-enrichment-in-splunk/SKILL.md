@@ -1,6 +1,5 @@
 ---
 name: "building-threat-intelligence-enrichment-in-splunk"
-name_ar: "إثراء استخبارات التهديد في Splunk"
 description: >-
   Build automated IOC enrichment pipelines in Splunk Enterprise Security by ingesting threat feeds into KV Store collections and correlating them against security events via lookup tables, modular inputs, and the Threat Intelligence Framework. Use when wiring threat intel into Splunk correlation searches to flag IOC matches and cut SOC triage time.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - threat
   - intelligence
@@ -19,14 +17,10 @@ examples:
   - Use building threat intelligence enrichment in splunk for this task
   - Help me apply building threat intelligence enrichment in splunk to my current project
 name_zh: "Splunk 威胁情报富化"
-description_ar: "بناء خطوط أنابيب آلية لإثراء IOC في Splunk Enterprise Security عبر استيعاب تغذيات التهديد في مجموعات KV Store وربطها بأحداث الأمان عبر جداول البحث والمدخلات المعيارية وإطار Threat Intelligence. تُستخدم عند توصيل استخبارات التهديد بعمليات الارتباط في Splunk لتمييز تطابق IOC وتقليل زمن فرز SOC."
 description_zh: "在 Splunk Enterprise Security 中构建自动化 IOC 富化管道，把威胁情报源摄入 KV Store 集合，借助查找表、模块化输入和威胁情报框架与安全事件关联匹配，缩短 SOC 分诊时间。"
 examples_zh:
   - "把 MISP 和 VirusTotal 的威胁情报源接进 Splunk ES，用 lookup 关联安全事件"
   - "帮我配置 Splunk 威胁情报框架，让匹配到 IOC 的事件自动打标签告警"
-examples_ar:
-  - "استخدم إثراء استخبارات التهديد في Splunk لهذه المهمة"
-  - "ساعدني في تطبيق إثراء استخبارات التهديد في Splunk على مشروعي الحالي"
 ---
 
 # Building Threat Intelligence Enrichment in Splunk

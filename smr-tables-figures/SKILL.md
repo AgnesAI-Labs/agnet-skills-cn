@@ -1,6 +1,5 @@
 ---
 name: "smr-tables-figures"
-name_ar: "جداول وأشكال SMR"
 description: >-
   Use when designing tables and figures for a Sociological Methods & Research (SMR) paper — self-contained simulation grids, method-comparison tables, diagnostic plots, and equation/notation exhibits in ASA-styled format. Designs exhibits; does not write prose or run analyses.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - smr
   - tables
@@ -18,14 +16,10 @@ examples:
   - Use smr tables figures for this task
   - Help me apply smr tables figures to my current project
 name_zh: "《Sociological Methods & Research》图表制作"
-description_ar: "استخدمه عند تصميم الجداول والأشكال لورقة Sociological Methods & Research (SMR) — شبكات محاكاة مكتفية ذاتيًا، وجداول مقارنة المناهج، ومخططات تشخيصية، ومعروضات المعادلات والترميز بأسلوب ASA. يصمّم المعروضات؛ ولا يكتب النص أو ينفّذ التحليلات."
 description_zh: "设计 SMR 方法论文的表格与图形：以自足的模拟结果网格和方法对比表为核心，配诊断图与公式记号展示，采用 ASA 排版风格，让审稿人无需正文也能直接核对结论。"
 examples_zh:
   - "帮我把 SMR 论文的模拟结果整理成一张可独立阅读的对比表"
   - "SMR 论文的图表该怎么排，帮我把方法比较表和诊断图画出来"
-examples_ar:
-  - "استخدم جداول وأشكال SMR لهذه المهمة"
-  - "ساعدني في تطبيق جداول وأشكال SMR على مشروعي الحالي"
 ---
 
 # SMR Tables and Figures

@@ -1,6 +1,5 @@
 ---
 name: meeting-to-tasks
-name_ar: "الاجتماعات إلى مهام"
 description: >-
   Takes meeting transcripts, extracts action items with owners and deadlines,
   detects implicit commitments, generates structured meeting summaries, and
@@ -12,7 +11,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - meeting
   - to
@@ -21,15 +19,11 @@ examples:
   - Use meeting to tasks for this task
   - Help me apply meeting to tasks to my current project
 name_zh: "会议转任务"
-description_ar: "يأخذ نصوص الاجتماعات ويستخرج بنود العمل مع المسؤولين والمواعيد النهائية ويكشف الالتزامات الضمنية وينشئ ملخصات اجتماعات منظمة ويخرج ملفات مهام متوافقة مع Linear وGitHub Issues وأدوات إدارة المشاريع الأخرى."
 description_zh: >-
   从会议转录中提取决策、行动项、负责人和截止日期，识别隐含承诺，并生成兼容 Linear 与 GitHub Issues 的任务文件。
 examples_zh:
   - "把这份会议记录拆成 Linear 任务，标出负责人和截止时间"
   - "从团队周会转录里找出所有隐含承诺并生成任务清单"
-examples_ar:
-  - "استخدم الاجتماعات إلى مهام لهذه المهمة"
-  - "ساعدني في تطبيق الاجتماعات إلى مهام على مشروعي الحالي"
 ---
 
 # Meeting to Tasks

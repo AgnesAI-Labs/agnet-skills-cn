@@ -1,6 +1,5 @@
 ---
 name: rive
-name_ar: "Rive"
 description: >-
   Build interactive animations with Rive — load .riv files, control state
   machines, respond to user input, and embed runtime animations in web and
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - rive
   - animation
@@ -24,15 +22,11 @@ examples:
   - Use rive for this task
   - Help me apply rive to my current project
 name_zh: "Rive 交互动画"
-description_ar: "ابنِ رسومًا متحركة تفاعلية باستخدام Rive — حمّل ملفات .riv، وتحكم في آلات الحالة، واستجب لمدخلات المستخدم، وأدمج رسومًا متحركة وقت التشغيل في تطبيقات الويب والجوال. استخدمه عندما تتضمن المهام رسومًا متحركة تفاعلية للواجهة، أو رسوم شخصيات ذات منطق حالة، أو أيقونات متحركة بحالات التمرير والنقر، أو تفاعلات شبيهة بالألعاب في تطبيقات الإنتاج."
 description_zh: >-
   使用 Rive 构建交互动画：加载 .riv 文件，通过状态机输入控制动画并响应用户操作，在 Web 和移动应用中嵌入运行时动画，适合 UI 动效、角色动画和带悬停点击状态的图标等场景。
 examples_zh:
   - "帮我用 Rive 做一个鼠标移入时播放悬停动画的图标"
   - "在 React 项目里加载 .riv 文件并绑定状态机输入控制按钮动画"
-examples_ar:
-  - "استخدم Rive لهذه المهمة"
-  - "ساعدني في تطبيق Rive على مشروعي الحالي"
 ---
 
 # Rive

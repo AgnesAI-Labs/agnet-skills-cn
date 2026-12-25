@@ -1,6 +1,5 @@
 ---
 name: "qe-submission"
-name_ar: "تقديم QE"
 description: >-
   Use when running the final pre-submission preflight for Quantitative Economics (QE) via the Econometric Society online portal — membership gate, submission fee, PDF format rules, the Econometrica-transfer option, public-posting requirement, and the no-asterisks house style. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - qe
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use qe submission for this task
   - Help me apply qe submission to my current project
 name_zh: "《Quantitative Economics》投稿检查"
-description_ar: "استخدمها عند إجراء الفحص النهائي قبل التقديم للاقتصاد الكمي (QE) عبر بوابة Econometric Society الإلكترونية — شرط العضوية ورسوم التقديم وقواعد تنسيق PDF وخيار النقل إلى Econometrica ومتطلب النشر العام وأسلوب الدار الخالي من النجوم. فحوصات نهائية؛ ولا تصوغ المحتوى."
 description_zh: "提交《Quantitative Economics》（QE）前的最后核查：通过 Econometric Society 在线投稿系统逐项确认作者会籍门槛、投稿费、PDF 排版与行数限制、转投 Econometrica 的选项和公开预印本要求，同时检查全文不用显著性星号。适合临近截止时做定稿把关，不负责撰写正文。"
 examples_zh:
   - "明天要在 Econometric Society 系统投 QE，帮我逐项核对会籍、投稿费和 PDF 格式"
   - "QE 投稿能选转投 Econometrica 吗？公开预印本有没有强制要求？"
-examples_ar:
-  - "استخدم تقديم QE لهذه المهمة"
-  - "ساعدني في تطبيق تقديم QE على مشروعي الحالي"
 ---
 
 # Submission Preflight (qe-submission)

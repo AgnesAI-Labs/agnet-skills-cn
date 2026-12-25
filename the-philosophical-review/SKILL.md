@@ -1,6 +1,5 @@
 ---
 name: "the-philosophical-review"
-name_ar: "مجلة The Philosophical Review"
 description: >-
   Use when targeting The Philosophical Review or deciding whether an analytic philosophy manuscript fits this venue. Encodes the journal's fit, the argument-rigor and originality bar, dialectical-engagement expectations, house style and double-blind norms, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - philosophical
   - review
@@ -17,14 +15,10 @@ examples:
   - Use the philosophical review for this task
   - Help me apply the philosophical review to my current project
 name_zh: "《The Philosophical Review》期刊匹配"
-description_ar: "يُستخدم عند استهداف مجلة The Philosophical Review أو تحديد ما إذا كانت مخطوطة في الفلسفة التحليلية تناسب هذه الوجهة. يشفّر ملاءمة المجلة ومعيار صرامة الحجة والأصالة وتوقعات التفاعل الجدلي وأسلوب المجلة ومعايير التحكيم المزدوج وإعادة فحص التقديم الرسمي وتقارير الرفض الإداري."
 description_zh: "判断分析哲学稿件是否适合投《The Philosophical Review》：该刊要求论点清晰、论证严密且具有原创性，并能切实回应最强反对意见。技能会检查论证与辩证对话质量、该刊写作体例与双盲规范，并做投稿前复核与直接拒稿风险评估。"
 examples_zh:
   - "我这篇知识论论文够不够投 The Philosophical Review，论证够不够硬？"
   - "按 The Philosophical Review 的要求检查我的稿件对最强反对意见的回应和双盲格式"
-examples_ar:
-  - "استخدم مجلة The Philosophical Review لهذه المهمة"
-  - "ساعدني في تطبيق مجلة The Philosophical Review على مشروعي الحالي"
 ---
 
 # The Philosophical Review (the-philosophical-review)

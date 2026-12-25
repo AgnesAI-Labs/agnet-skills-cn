@@ -1,6 +1,5 @@
 ---
 name: "jms-contribution-framing"
-name_ar: "صياغة المساهمة — JMS"
 description: >-
   Use when the "so what for management theory and practice" is the bottleneck for a Journal of Management Studies (JMS) manuscript — sharpening the one-sentence contribution and the implications. Crystallises the claim; it does not build the theory (jms-theory-development) or position against the literature (jms-literature-positioning).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jms
   - contribution
@@ -18,14 +16,10 @@ examples:
   - Use jms contribution framing for this task
   - Help me apply jms contribution framing to my current project
 name_zh: "《Journal of Management Studies》贡献凝练"
-description_ar: "استخدمها عندما تكون «ماذا يعني ذلك لنظرية الإدارة وممارستها» هي العقبة لمخطوطة Journal of Management Studies (JMS) — بصقل مساهمة الجملة الواحدة والآثار. تبلور الادعاء؛ ولا تبني النظرية (jms-theory-development) ولا تحدد الموقع مقابل الأدبيات (jms-literature-positioning)."
 description_zh: "当《Journal of Management Studies》（JMS）稿件对管理理论与实践“所以呢”说不清时，提炼一句话贡献与管理启示，让讨论部分说清楚这篇论文改变了理论对话中的什么认识，避免贡献过度夸大或埋没在文字里。"
 examples_zh:
   - "JMS 审稿人问这篇论文到底贡献了什么，帮我凝练一句话贡献和启示部分"
   - "我的讨论只是复述结果，帮我改写成对管理研究理论对话有推进的收尾"
-examples_ar:
-  - "استخدم صياغة المساهمة — JMS لهذه المهمة"
-  - "ساعدني في تطبيق صياغة المساهمة — JMS على مشروعي الحالي"
 ---
 
 # Contribution Framing (jms-contribution-framing)

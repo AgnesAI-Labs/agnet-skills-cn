@@ -1,6 +1,5 @@
 ---
 name: nanostores
-name_ar: "Nano Stores"
 description: >-
   Nano Stores is a tiny, framework-agnostic state manager built from many small
   atomic stores (atoms, maps, computed stores) with lazy subscriptions. Use when
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - state-management
   - framework-agnostic
@@ -25,15 +23,11 @@ examples:
   - Use nanostores for this task
   - Help me apply nanostores to my current project
 name_zh: "Nano Stores 状态管理"
-description_ar: "Nano Stores مدير حالة صغير مستقل عن الإطار مبني من مخازن ذرية صغيرة كثيرة (atoms، maps، computed stores) باشتراكات كسولة. استخدمه عندما يريد المستخدم حالة مشتركة في React أو Preact أو Vue أو Svelte أو Solid أو Lit أو Angular أو JS خالص، أو يحتاج مخازن بيانات مشتقة أو غير متزامنة، أو يريد مشاركة الحالة بين الجزر في Astro، أو يسأل عن كيفية الترحيل من Redux أو Zustand أو Context إلى nanostores."
 description_zh: >-
   极轻量、框架无关的状态管理库，用 atoms、maps、computed 等原子 store 组合共享状态，支持 React、Vue、Svelte、Solid、Astro 等并带惰性订阅。
 examples_zh:
   - "用 nanostores 让 React 和 Vue 两个 island 共享同一个购物车状态"
   - "我想从 Zustand 迁移到 nanostores，派生 store 和异步数据该怎么写？"
-examples_ar:
-  - "استخدم Nano Stores لهذه المهمة"
-  - "ساعدني في تطبيق Nano Stores على مشروعي الحالي"
 ---
 
 # Nanostores — Tiny State Manager

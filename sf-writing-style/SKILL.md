@@ -1,6 +1,5 @@
 ---
 name: "sf-writing-style"
-name_ar: "أسلوب الكتابة لمجلة Social Forces"
 description: >-
   Use when drafting or polishing a Social Forces (SF) manuscript so it reads for a general social-science audience, follows Chicago Manual of Style (17th ed.) author-date, and fits the reference-inclusive 10,000-word cap. Tightens prose and format; it does not invent content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - sf
   - style
@@ -17,14 +15,10 @@ examples:
   - Use sf writing style for this task
   - Help me apply sf writing style to my current project
 name_zh: "《Social Forces》写作风格"
-description_ar: "يُستخدم عند صياغة مخطوطة Social Forces (SF) أو تحسينها لتُقرأ لجمهور عام في العلوم الاجتماعية، وتتبع نمط Chicago Manual of Style (الطبعة 17) مؤلف-تاريخ، وتتوافق مع حد 10,000 كلمة شاملة المراجع. يحكم النثر والتنسيق ولا يختلق المحتوى."
 description_zh: "打磨《Social Forces》稿件文风，使其面向广泛社会科学读者、遵循 Chicago 第17版作者-年份制，并压缩到含参考文献1万字以内，不虚构内容。"
 examples_zh:
   - "帮我把这篇 Social Forces 稿件按 Chicago 第17版作者-年份制润色并压到1万字"
   - "审稿人嫌我写得不够面向广泛读者，按《社会力量》的风格改写引言"
-examples_ar:
-  - "استخدم أسلوب الكتابة لمجلة Social Forces لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب الكتابة لمجلة Social Forces على مشروعي الحالي"
 ---
 
 # Writing Style (sf-writing-style)

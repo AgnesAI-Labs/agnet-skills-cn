@@ -1,6 +1,5 @@
 ---
 name: "jse-tju-validation"
-name_ar: "التحقق من النتائج في JSE-TJU"
 description: >-
   Use when choosing and designing evidence for a manuscript submitted to 《系统工程学报》 (Journal of Systems Engineering, Tianjin University), with separate standards for numerical experiments, simulation, real data, case studies, out-of-sample prediction, optimization comparisons, and empirical research on financial or socioeconomic systems.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jse
   - tju
@@ -18,14 +16,10 @@ examples:
   - Use jse tju validation for this task
   - Help me apply jse tju validation to my current project
 name_zh: "《系统工程学报》验证设计"
-description_ar: "استخدم هذه المهارة عند اختيار وتصميم الأدلة لمخطوطة مقدمة إلى مجلة 《系统工程学报》 (Journal of Systems Engineering, Tianjin University)، مع معايير منفصلة للتجارب العددية، والمحاكاة، والبيانات الحقيقية، ودراسات الحالة، والتنبؤ خارج العينة، ومقارنات التحسين، والبحث التجريبي عن النظم المالية أو الاجتماعية-الاقتصادية."
 description_zh: "选择和设计《系统工程学报》稿件的证据，按数值实验、仿真、真实数据、案例、样本外预测、优化比较和金融社会经济系统实证分别设定标准，并要求每条主张与相称证据闭环。"
 examples_zh:
   - "我的《系统工程学报》稿件有模型和定理，帮我设计数值实验和仿真的验证方案"
   - "审稿人质疑证据和主张不匹配，帮我做主张—证据矩阵并补对照"
-examples_ar:
-  - "استخدم التحقق من النتائج في JSE-TJU لهذه المهمة"
-  - "ساعدني في تطبيق التحقق من النتائج في JSE-TJU على مشروعي الحالي"
 ---
 
 # 《系统工程学报》验证设计（jse-tju-validation）

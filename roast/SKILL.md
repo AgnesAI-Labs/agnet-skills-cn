@@ -1,6 +1,5 @@
 ---
 name: roast
-name_ar: "نقد الفكرة القاسي"
 description: >-
   Roast an idea: a 5-angle panel (Critic, Champion, Analyst, Investigator,
   Customer) attacks it, then a Judge returns one GO / RESHAPE / KILL verdict
@@ -14,22 +13,17 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - roast
 examples:
   - Use roast for this task
   - Help me apply roast to my current project
 name_zh: "商业创意毒舌评审"
-description_ar: "اشوِ فكرة نقدًا قاسيًا: لجنة من 5 زوايا (الناقد، والمؤيد، والمحلل، والمحقق، والعميل) تهاجمها، ثم يعيد الحكم قرارًا واحدًا: GO / RESHAPE / KILL مع أرخص اختبار لتقليل مخاطرها. استخدمه كلما أراد المستخدم اختبار فكرة عمل تحت ضغط أو التحقق منها، أو طلب رأيًا ثانيًا قاسيًا قبل البناء، أو سأل هل هذه فكرة جيدة، أو قال ادعُ اللجنة، أو شغّل /roast."
 description_zh: >-
   组建由评论者、拥护者、分析师、调查员和客户组成的五方评审团，从多个角度拆解商业创意，再由裁判给出 GO、RESHAPE 或 KILL 的结论以及最低成本的风险验证测试。
 examples_zh:
   - "帮我毒舌评审一下这个会员制咖啡订阅的创业点子"
   - "上线前给这个 AI 笔记产品来个残酷的第二意见"
-examples_ar:
-  - "استخدم نقد الفكرة القاسي لهذه المهمة"
-  - "ساعدني في تطبيق نقد الفكرة القاسي على مشروعي الحالي"
 ---
 
 # Roast — 5-Angle Idea Panel → One Verdict

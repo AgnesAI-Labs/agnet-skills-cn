@@ -1,6 +1,5 @@
 ---
 name: python-anti-patterns
-name_ar: "الأنماط المضادة في Python"
 description: >-
   Use this skill when reviewing Python code for common anti-patterns to avoid.
   Use as a checklist when reviewing code, before finalizing implementations, or
@@ -11,7 +10,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - python
   - anti
@@ -20,15 +18,11 @@ examples:
   - Use python anti patterns for this task
   - Help me apply python anti patterns to my current project
 name_zh: "Python 反模式清单"
-description_ar: "استخدم هذه المهارة عند مراجعة كود Python للأنماط المضادة الشائعة التي يجب تجنبها. استخدمها قائمة تحقق عند مراجعة الكود، أو قبل إنهاء التنفيذ، أو عند تنقيح مشكلات قد تنبع من ممارسات سيئة معروفة."
 description_zh: >-
   以清单形式汇总 Python 常见反模式，涵盖超时重试逻辑、硬编码配置、错误处理、资源泄漏和内部类型暴露等问题，用于代码审查、提交前自查和排错。
 examples_zh:
   - "审查这个 Python 模块，按反模式清单找出超时重试和资源泄漏的问题"
   - "提交前帮我过一遍这段代码，看看有没有常见反模式"
-examples_ar:
-  - "استخدم الأنماط المضادة في Python لهذه المهمة"
-  - "ساعدني في تطبيق الأنماط المضادة في Python على مشروعي الحالي"
 ---
 
 # Python Anti-Patterns Checklist

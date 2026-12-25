@@ -1,6 +1,5 @@
 ---
 name: imcp
-name_ar: "iMCP"
 description: >-
   iMCP is a macOS menu bar app that exposes Messages, Contacts, Calendar,
   Reminders, Location, Maps, Weather, Phone, Voicemail and Shortcuts to AI
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - mcp
   - macos
@@ -24,15 +22,11 @@ examples:
   - Use imcp for this task
   - Help me apply imcp to my current project
 name_zh: "iMCP 苹果数据桥接"
-description_ar: "iMCP تطبيق شريط قوائم في macOS يعرض Messages وContacts وCalendar وReminders وLocation وMaps وWeather وPhone وVoicemail وShortcuts للعملاء بالذكاء الاصطناعي عبر خادم MCP محلي. استخدمه عند: ربط Claude Desktop أو Claude Code أو Cursor ببيانات Apple، أو الاستعلام عن جهات الاتصال/التذكيرات من مساعد ذكاء اصطناعي، أو دمج تطبيقات macOS مع وكلاء الذكاء الاصطناعي."
 description_zh: >-
   iMCP 是 macOS 菜单栏应用，通过本地 MCP 服务器把信息、通讯录、日历、提醒事项、地图、天气、电话等 Apple 数据开放给 Claude Desktop、Claude Code、Cursor 等 AI 客户端。
 examples_zh:
   - "把 iMCP 连到 Claude Code，让我能查询日历和提醒事项"
   - "帮我通过 iMCP 读取今天的日历和未完成提醒，整理今日计划"
-examples_ar:
-  - "استخدم iMCP لهذه المهمة"
-  - "ساعدني في تطبيق iMCP على مشروعي الحالي"
 ---
 
 # iMCP

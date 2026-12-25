@@ -1,6 +1,5 @@
 ---
 name: file-upload-processor
-name_ar: "معالجة رفع الملفات"
 description: >-
   When the user needs to build file upload functionality for a web application.
   Use when the user mentions "file upload," "image upload," "upload endpoint,"
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - file-upload
   - cloud-storage
@@ -25,15 +23,11 @@ examples:
   - Use file upload processor for this task
   - Help me apply file upload processor to my current project
 name_zh: "Web 文件上传功能开发"
-description_ar: "يُستخدم عندما يحتاج المستخدم إلى بناء وظيفة رفع الملفات لتطبيق ويب. يُستخدم عند ذكر «رفع الملفات» أو «رفع الصور» أو «نقطة نهاية الرفع» أو «الرفع متعدد الأجزاء» أو «الرابط الموقّع مسبقًا» أو «الرفع إلى S3» أو «التحقق من الملف» أو «الرفع إلى التخزين السحابي» أو «قبول ملفات المستخدم». يتناول نقاط نهاية الرفع والتحقق من الملفات (النوع والحجم والبصمة السحرية) وتكامل التخزين السحابي وتتبع حالة الرفع. لإعداد الحاويات والروابط الموقّعة مسبقًا بعمق، راجع s3-storage."
 description_zh: >-
   为 Web 应用构建安全的文件上传功能，处理分片表单上传、大文件预签名 URL、基于魔数的文件类型校验、大小限制、S3/GCS/R2 云存储集成以及上传状态跟踪。
 examples_zh:
   - "给这个 Express 接口加上图片上传，要校验文件头而不只看扩展名"
   - "大视频上传老是超时，帮我改成客户端直接传到 S3 的预签名上传"
-examples_ar:
-  - "استخدم معالجة رفع الملفات لهذه المهمة"
-  - "ساعدني في تطبيق معالجة رفع الملفات على مشروعي الحالي"
 ---
 
 # File Upload Processor

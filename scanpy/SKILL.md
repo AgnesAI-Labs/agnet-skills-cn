@@ -1,6 +1,5 @@
 ---
 name: scanpy
-name_ar: "Scanpy"
 description: >-
   Performs Scanpy single-cell RNA-seq QC, normalization, HVG selection,
   PCA/UMAP/t-SNE, clustering, exploratory marker ranking, pseudobulk
@@ -14,22 +13,17 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - scanpy
 examples:
   - Use scanpy for this task
   - Help me apply scanpy to my current project
 name_zh: "Scanpy 单细胞分析"
-description_ar: "ينفذ باستخدام Scanpy مراقبة الجودة لتسلسل RNA أحادي الخلية والتطبيع واختيار HVG وتحليل PCA/UMAP/t-SNE والتجميع وترتيب العلامات الاستكشافي وإعداد pseudobulk والتصور وتحويل ملفات RDS من Seurat أو SingleCellExperiment إلى h5ad. ينطبق على مسارات عمل scRNA-seq الاستكشافية القائمة مع مصدر واضح لبيانات العد والتعبير؛ تغطي المهارات المكملة نماذج scvi-tools وتفاصيل تنسيق AnnData."
 description_zh: >-
   使用 Scanpy 完成单细胞 RNA-seq 分析，包括质控、归一化、高变基因筛选、降维、聚类、标记基因排序、可视化以及 Seurat 对象转 h5ad。
 examples_zh:
   - "用 Scanpy 对这份单细胞数据做质控、PCA 和 Leiden 聚类"
   - "把这个 Seurat 的 RDS 文件转成 h5ad 并跑 UMAP 可视化"
-examples_ar:
-  - "استخدم Scanpy لهذه المهمة"
-  - "ساعدني في تطبيق Scanpy على مشروعي الحالي"
 ---
 
 # Scanpy: Single-Cell Analysis

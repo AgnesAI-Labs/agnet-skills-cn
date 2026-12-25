@@ -1,6 +1,5 @@
 ---
 name: happy-dom
-name_ar: "Happy DOM"
 description: >-
   Run DOM tests without a browser using Happy DOM — fast JavaScript DOM
   implementation. Use when someone asks to "test without a browser", "Happy
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - testing
   - dom
@@ -24,15 +22,11 @@ examples:
   - Use happy dom for this task
   - Help me apply happy dom to my current project
 name_zh: "Happy DOM 测试环境"
-description_ar: "شغّل اختبارات DOM بدون متصفح باستخدام Happy DOM — تنفيذ JavaScript سريع لـ DOM. استخدمه عندما يطلب أحد «الاختبار بدون متصفح» أو «Happy DOM» أو «بيئة DOM سريعة للاختبارات» أو «استبدال jsdom» أو «بيئة DOM لـ Vitest» أو «DOM من جانب الخادم». يغطي إعداد بيئة الاختبار وتكامل Vitest/Jest واختبار SSR ومقارنة الأداء مع jsdom."
 description_zh: >-
   Happy DOM 是无需浏览器的 JavaScript DOM 实现，可在 Node.js 或 Bun 中为 Vitest、Jest 提供快速 DOM 测试环境，也适合服务端渲染、HTML 解析与邮件模板生成。
 examples_zh:
   - "把 Vitest 的测试环境换成 Happy DOM 来提升速度"
   - "用 Happy DOM 在服务端渲染并解析邮件模板"
-examples_ar:
-  - "استخدم Happy DOM لهذه المهمة"
-  - "ساعدني في تطبيق Happy DOM على مشروعي الحالي"
 ---
 
 # Happy DOM

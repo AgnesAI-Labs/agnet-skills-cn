@@ -1,6 +1,5 @@
 ---
 name: "colt-author-response"
-name_ar: "رد مؤلفي COLT"
 description: >-
   Use when drafting a COLT (Conference on Learning Theory) rebuttal after initial reviews, handling proof-correctness objections, tightness and novelty-of-technique challenges, the area-chair identity-reveal rule, and concession strategy for theorem-first papers where one unrepaired gap outweighs every polished answer.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - colt
   - author
@@ -18,14 +16,10 @@ examples:
   - Use colt author response for this task
   - Help me apply colt author response to my current project
 name_zh: "COLT 作者答复"
-description_ar: "استخدمه عند صياغة رد COLT (Conference on Learning Theory) بعد المراجعات الأولية، والتعامل مع اعتراضات صحة البرهان، وتحديات الإحكام وحداثة التقنية، وقاعدة كشف هوية قائد الجلسة، واستراتيجية التنازل للأوراق التي تقدم المبرهنة أولاً حيث تفوق فجوة واحدة غير مُصلحة كل إجابة مصقولة."
 description_zh: "撰写 COLT 审稿回复：处理证明正确性质疑、紧界与技术创新性质疑，注意领域主席可在审稿回复期向审稿人透露身份的特殊规则，并针对定理优先论文选择何处让步、何处补证。"
 examples_zh:
   - "COLT 审稿人说命题 2 证明有漏洞，帮我组织回复并指出附录哪一行补上了"
   - "审稿人质疑我的界不够紧，帮我写 COLT rebuttal 并决定哪些部分让步"
-examples_ar:
-  - "استخدم رد مؤلفي COLT لهذه المهمة"
-  - "ساعدني في تطبيق رد مؤلفي COLT على مشروعي الحالي"
 ---
 
 # COLT Author Response

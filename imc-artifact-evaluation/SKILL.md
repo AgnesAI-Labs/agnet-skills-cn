@@ -1,6 +1,5 @@
 ---
 name: "imc-artifact-evaluation"
-name_ar: "تقييم مواد IMC"
 description: >-
   Use when preparing an ACM IMC artifact for release, covering the artifact-availability declaration, post-acceptance availability shepherding, DOI-issuing dataset archives, documenting measurement provenance and vantage points, Community Contribution Award eligibility, and the difference between the anonymized review artifact and the public release.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - imc
   - artifact
@@ -18,14 +16,10 @@ examples:
   - Use imc artifact evaluation for this task
   - Help me apply imc artifact evaluation to my current project
 name_zh: "IMC 产物评估"
-description_ar: "استخدمه عند إعداد مادة ACM IMC للإصدار، ويغطي إعلان توفر المادة، ورعاية التوفر بعد القبول، وأرشيفات مجموعات البيانات التي تصدر DOI، وتوثيق منشأ القياس ونقاط الرؤية، وأهلية جائزة Community Contribution Award، والفرق بين مادة المراجعة المجهولة والإصدار العام."
 description_zh: "在向 ACM IMC 提交或发布测量产物时，梳理 artifact-availability 声明、录用后的可用性 shepherd 流程、DOI 数据集归档、测量来源与观测点记录，以及匿名评审产物与公开版本的差别。"
 examples_zh:
   - "我的 IMC 论文要提交 artifact-availability 声明，评审版和公开版分别该怎么准备？"
   - "IMC 录用后的 shepherd 会检查什么，数据集要怎么归档才能拿 Community Contribution Award？"
-examples_ar:
-  - "استخدم تقييم مواد IMC لهذه المهمة"
-  - "ساعدني في تطبيق تقييم مواد IMC على مشروعي الحالي"
 ---
 
 # IMC Artifact Evaluation

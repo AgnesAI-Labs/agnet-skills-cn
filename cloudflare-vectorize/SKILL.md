@@ -1,6 +1,5 @@
 ---
 name: cloudflare-vectorize
-name_ar: "Cloudflare Vectorize"
 description: >-
   Cloudflare Vectorize is a managed vector database that Cloudflare Workers
   query through a binding, used for semantic search and retrieval-augmented
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - cloudflare
   - vectorize
@@ -25,15 +23,11 @@ examples:
   - Use cloudflare vectorize for this task
   - Help me apply cloudflare vectorize to my current project
 name_zh: "Cloudflare Vectorize 向量库"
-description_ar: "Cloudflare Vectorize قاعدة بيانات متجهات مُدارة يستعلم عنها Cloudflare Workers عبر ارتباط، وتُستخدم للبحث الدلالي والتوليد المعزز بالاسترجاع (RAG) بتضمينات Workers AI. تُستخدم عند بناء بحث دلالي على Cloudflare Workers، أو خط RAG على الحافة، أو عند تخزين التضمينات والاستعلام عنها بتصفية البيانات الوصفية ومساحات الأسماء دون تشغيل قاعدة بيانات متجهات منفصلة."
 description_zh: >-
   Cloudflare 托管的向量数据库，Worker 通过绑定查询，支持元数据过滤和命名空间，常与 Workers AI 的嵌入模型配合做语义搜索和 RAG。
 examples_zh:
   - "用 Cloudflare Vectorize 给文档站点建索引，实现语义搜索"
   - "给每个客户建独立的 Vectorize 命名空间做知识库检索"
-examples_ar:
-  - "استخدم Cloudflare Vectorize لهذه المهمة"
-  - "ساعدني في تطبيق Cloudflare Vectorize على مشروعي الحالي"
 ---
 
 # Cloudflare Vectorize

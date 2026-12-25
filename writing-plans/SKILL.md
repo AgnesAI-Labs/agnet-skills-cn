@@ -1,23 +1,17 @@
 ---
 name: writing-plans
-name_ar: "كتابة خطط التنفيذ"
 name_zh: "实现计划撰写"
-description_ar: "يُستخدم عندما تكون لديك مواصفة أو متطلبات لمهمة متعددة الخطوات، قبل لمس الكود."
 description: Use when you have a spec or requirements for a multi-step task, before touching code
 description_zh: "动手写代码之前，为多步任务写实现计划：写给没见过这个代码库和规格的工程师——精确的接口与测试先行，假定对方知道接口和测试后就能写出地道代码。接到规格后、动工前使用。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 examples:
   - "Write the implementation plan from this spec"
   - "Plan the steps before we touch code"
 examples_zh:
   - "按这份规格写实现计划"
   - "动代码之前先把步骤规划好"
-examples_ar:
-  - "اكتب خطة التنفيذ من هذه المواصفة"
-  - "خطّط للخطوات قبل أن نلمس الكود"
 author: Jesse Vincent
 version: 1.0.0
 tags:

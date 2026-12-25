@@ -1,6 +1,5 @@
 ---
 name: "jcp-tables-figures"
-name_ar: "الجداول والأشكال — JCP"
 description: >-
   Use when building the exhibits for a Journal of Consumer Psychology (JCP) manuscript — condition-means tables, mediation/moderation path figures, interaction plots, and APA-formatted statistical reporting that makes the process visible. Builds the exhibits; it does not run the analysis (jcp-data-analysis).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jcp
   - tables
@@ -18,14 +16,10 @@ examples:
   - Use jcp tables figures for this task
   - Help me apply jcp tables figures to my current project
 name_zh: "《Journal of Consumer Psychology》图表制作"
-description_ar: "استخدمها عند بناء العروض لمخطوطة Journal of Consumer Psychology (JCP) — جداول متوسطات الشروط، ورسوم مسارات الوساطة/التعديل، ورسوم التفاعل، والتقرير الإحصائي بتنسيق APA الذي يجعل العملية مرئية. تبني العروض؛ ولا تجري التحليل (jcp-data-analysis)."
 description_zh: "制作 Journal of Consumer Psychology 稿件的展示材料：各条件均值表、中介与调节路径图、交互效应图，以及按 APA 格式呈现并让心理过程可见的统计报告。"
 examples_zh:
   - "帮我把这篇 JCP 多研究论文的均值表改成带效应量和置信区间的 APA 格式"
   - "中介结果都写在正文里了，帮我画一张符合 Journal of Consumer Psychology 规范的路径图"
-examples_ar:
-  - "استخدم الجداول والأشكال — JCP لهذه المهمة"
-  - "ساعدني في تطبيق الجداول والأشكال — JCP على مشروعي الحالي"
 ---
 
 # Tables & Figures (jcp-tables-figures)

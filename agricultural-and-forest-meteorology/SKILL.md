@@ -1,6 +1,5 @@
 ---
 name: "agricultural-and-forest-meteorology"
-name_ar: "Agricultural and Forest Meteorology"
 description: >-
   Use when targeting Agricultural and Forest Meteorology or deciding whether a land–atmosphere manuscript fits this venue. Encodes the journal's fit, the land–atmosphere-process and flux-measurement bar, micrometeorological evidence expectations, Elsevier house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - agricultural
   - forest
@@ -18,14 +16,10 @@ examples:
   - Use agricultural and forest meteorology for this task
   - Help me apply agricultural and forest meteorology to my current project
 name_zh: "《Agricultural and Forest Meteorology》期刊匹配"
-description_ar: "يُستخدم عند استهداف Agricultural and Forest Meteorology أو تقرير مدى ملاءمة مخطوطة الغلاف الجوي–الأرض لهذا المحفل. يضبط ملاءمة المجلة، وعتبة العملية الغلافية–الأرضية وقياس التدفقات، وتوقعات الأدلة الميكرو-أرصادية، وأسلوب Elsevier الداخلي، وإعادة فحص التقديم الرسمي، ومحددات الرفض السريع."
 description_zh: "核实稿件是否契合 Elsevier 的《Agricultural and Forest Meteorology》：要求真正的陆面—大气过程贡献，涉及能量水分碳交换、微气象、涡度相关通量观测、物候及作物或森林与气候互作，并提示投稿前复核与退稿雷区。"
 examples_zh:
   - "我的农田蒸散观测研究适合投 Agricultural and Forest Meteorology 还是纯农学期刊？"
   - "这个只用气候模式模拟的论文为什么可能被 AFM 直接退稿？"
-examples_ar:
-  - "استخدم Agricultural and Forest Meteorology لهذه المهمة"
-  - "ساعدني في تطبيق Agricultural and Forest Meteorology على مشروعي الحالي"
 ---
 
 # Agricultural and Forest Meteorology (agricultural-and-forest-meteorology)

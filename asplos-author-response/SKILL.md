@@ -1,6 +1,5 @@
 ---
 name: "asplos-author-response"
-name_ar: "رد المؤلفين في ASPLOS"
 description: >-
   Use when drafting an ASPLOS author response inside the short fixed window — triaging reviews into factual errors versus questions versus disagreements, budgeting for the ~800 words reviewers are expected to read, arguing only from evidence already in the submission, and positioning the paper for the Accept / Major Revision / Reject decision.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - asplos
   - author
@@ -18,14 +16,10 @@ examples:
   - Use asplos author response for this task
   - Help me apply asplos author response to my current project
 name_zh: "ASPLOS 作者答复"
-description_ar: "يُستخدم عند صياغة رد المؤلفين في ASPLOS ضمن النافذة القصيرة الثابتة — فرز المراجعات إلى أخطاء واقعية وأسئلة وخلافات، وإدارة ميزانية نحو 800 كلمة يتوقع المحكمون قراءتها، والحجة فقط من الأدلة الموجودة أصلًا في التقديم، وتهيئة الورقة لقرار القبول/المراجعة الكبرى/الرفض."
 description_zh: "在 ASPLOS 短暂固定的审稿回复窗口内起草作者答复：把审稿意见分成事实错误、直接问题和证据分歧，控制审稿人实际只读约 800 词的篇幅，只用投稿中已有的证据论证，为 Accept/Major Revision/Reject 争取有利结果。"
 examples_zh:
   - "ASPLOS rebuttal 只有几天，帮我把审稿意见分成事实错误和问题并压到 800 词内"
   - "审稿人质疑我的模拟器结果，ASPLOS 回复里该怎么用稿中已有证据争辩？"
-examples_ar:
-  - "استخدم رد المؤلفين في ASPLOS لهذه المهمة"
-  - "ساعدني في تطبيق رد المؤلفين في ASPLOS على مشروعي الحالي"
 ---
 
 # ASPLOS Author Response

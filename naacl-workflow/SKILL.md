@@ -1,6 +1,5 @@
 ---
 name: "naacl-workflow"
-name_ar: "سير عمل NAACL"
 description: >-
   Use when planning a research project's calendar toward NAACL — handling the chapter's skipped-year rhythm, choosing an ARR cycle when the edition's feeding cycles are not yet announced, backward-planning data and annotation work, and keeping a decision tree for commit-versus-wait-versus-reroute moments.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - naacl
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use naacl workflow for this task
   - Help me apply naacl workflow to my current project
 name_zh: "NAACL 投稿流程"
-description_ar: "استخدمه عند تخطيط تقويم مشروع بحثي نحو NAACL — التعامل مع إيقاع سنة التخطي للفصل، واختيار دورة ARR عندما لا تكون دورات تغذية الإصدار معلنة بعد، والتخطيط العكسي لعمل البيانات والتعليق، والاحتفاظ بشجرة قرار للحظات الالتزام مقابل الانتظار مقابل إعادة التوجيه."
 description_zh: "为瞄准 NAACL 的研究项目排时间表：应对该会议跳过年份的节奏，在喂稿周期尚未公布时选对 ARR 周期，倒推数据与标注进度，并准备承诺、观望或改投其他会议的决策树。"
 examples_zh:
   - "我想把这篇论文投到 NAACL 2027，从今天起倒推 ARR 周期该怎么排？"
   - "NAACL 可能会停办一届，帮我列一个承诺还是改投其他会议的决策树"
-examples_ar:
-  - "استخدم سير عمل NAACL لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل NAACL على مشروعي الحالي"
 ---
 
 # NAACL Workflow

@@ -1,6 +1,5 @@
 ---
 name: ant-design
-name_ar: "Ant Design"
 description: >-
   Ant Design (antd) is a React component library of 70+ enterprise UI components
   (tables, forms, date pickers, modals, menus) with design-token theming through
@@ -16,7 +15,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - react
   - antd
@@ -27,15 +25,11 @@ examples:
   - Use ant design for this task
   - Help me apply ant design to my current project
 name_zh: "Ant Design 企业级组件开发"
-description_ar: "Ant Design (antd) مكتبة مكونات React تضم أكثر من 70 مكون واجهة مؤسسية (جداول ونماذج ومنتقيات تاريخ ونوافذ منبثقة وقوائم) مع تخصيص سمة design-token عبر ConfigProvider. يُستخدم لبناء لوحات الإدارة وأدوات الواجهة الخلفية ولوحات المعلومات كثيفة البيانات: جداول مرقمة من الخادم مع عوامل تصفية وإجراءات جماعية ونماذج متحققة وسمات داكنة أو خاصة بالعلامة التجارية وantd داخل Next.js دون وميض المحتوى غير المنسق. كلمات التشغيل: «antd table» و«Ant Design form validation» و«customize antd theme» و«antd dark mode» و«antd with Next.js App Router» و«upgrade antd 5 to 6»."
 description_zh: >-
   Ant Design 是基于 React 的企业级 UI 组件库，提供 70 多个组件和基于设计令牌的 ConfigProvider 主题定制，适用于后台管理、数据密集表格、复杂表单和暗色主题界面开发。
 examples_zh:
   - "用 Ant Design 的 Table 做一个带服务端分页、筛选和批量停用的客户列表"
   - "帮我把 antd 项目换成品牌色暗色主题，并检查升级到 v6 需要注意什么"
-examples_ar:
-  - "استخدم Ant Design لهذه المهمة"
-  - "ساعدني في تطبيق Ant Design على مشروعي الحالي"
 ---
 
 # Ant Design — Enterprise React Components for Data-Heavy Apps

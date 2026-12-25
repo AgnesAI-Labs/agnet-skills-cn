@@ -1,23 +1,17 @@
 ---
 name: doc-and-modernize
-name_ar: "توثيق النظام وتحديثه"
 name_zh: "文档与现代化"
-description_ar: "سير عملان مرتبطان لقاعدة برمجية مستنسخة محليًا، في مهارة واحدة. ينتج وضع التوثيق مستندًا معماريًا واحدًا شاملًا وقابلًا للتحقق أساسًا بقراءة الملفات على القرص (محلي أولًا) — استخدمه كلما أراد المستخدم فهم قاعدة برمجية أو رسم خريطتها أو توثيقها أو بحثها أو الانضمام إليها («research this repo»، «write up the architecture»، «do an architecture deep dive»، «document how this codebase works»، «map the system design»، «create an onboarding doc»). يولّد وضع التحديث خطة مرحلية لتحديث نظام قديم أو ترحيله أو ترقيته أو إعادة كتابته («modernize this»، «plan the migration»، «how would we rewrite this»، «how do we get off this legacy stack»)؛ وإذا لم يوجد مستند معماري بعد فسيشغّل وضع التوثيق أولًا ثم يتابع مباشرةً إلى الخطة. يفترض أن الحزمة القديمة قد تكون ميتة، ويجري فحص جدوى محدود الزمن، ويختار أعلى درجة قابلة للتحقيق في سلّم أمان بدل اشتراط بوابة CI خضراء بالكامل للحزمة القديمة مسبقًا."
 description: "Two related workflows for a locally-cloned codebase, in one skill. Documentation mode produces a single, comprehensive, verifiable architecture document primarily by reading files on disk (local-first) — use it whenever the user wants to understand, map, document, research, or onboard onto a codebase (\"research this repo\", \"write up the architecture\", \"do an architecture deep dive\", \"document how this codebase works\", \"map the system design\", \"create an onboarding doc\"). Modernization mode generates a phased plan to modernize, migrate, upgrade, or rewrite a legacy system (\"modernize this\", \"plan the migration\", \"how would we rewrite this\", \"how do we get off this legacy stack\"); if no architecture document exists yet it first runs Documentation mode, then continues straight through to the plan. It assumes the legacy stack may be dead, runs a time-boxed feasibility spike, and picks the highest achievable rung on a safety ladder instead of demanding a fully-green legacy CI gate up front."
 description_zh: "本地代码库的两个工作流：文档模式基于磁盘代码产出一份带引用、可验证的完整架构文档（研究仓库、梳理架构、新人入门）；现代化模式生成分阶段的遗留系统现代化/迁移/重写计划。需要理解仓库或规划改造时使用。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 examples:
   - "Document this codebase's architecture"
   - "Plan how to modernize this legacy system"
 examples_zh:
   - "把这个代码库的架构写成文档"
   - "为这套老系统做一个现代化改造计划"
-examples_ar:
-  - "وثّق معمارية قاعدة البرمجيات هذه"
-  - "خطّط لتحديث هذا النظام القديم"
 author: GitHub
 version: 1.0.0
 tags:

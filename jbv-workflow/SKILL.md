@@ -1,6 +1,5 @@
 ---
 name: "jbv-workflow"
-name_ar: "سير العمل — JBV"
 description: >-
   Use when deciding which jbv-* sub-skill to invoke next, or when sequencing manuscript work from topic selection through rebuttal for a Journal of Business Venturing (JBV) manuscript. Routes — it does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jbv
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use jbv workflow for this task
   - Help me apply jbv workflow to my current project
 name_zh: "《Journal of Business Venturing》项目流程"
-description_ar: "استخدمها عند تقرير مهارة jbv-* الفرعية التي تستدعيها تاليًا، أو عند ترتيب عمل المخطوطة من اختيار الموضوع حتى الرد على المحكمين لمخطوطة في Journal of Business Venturing (JBV). توجّه — ولا تحل محل — المهارات المتخصصة."
 description_zh: "拿不准下一步该用哪个 jbv 技能时用它路由，把 Journal of Business Venturing 稿件从选题定位、理论构建、研究设计、分析、图表、投稿到返修答复按顺序串起来；只负责分流，不替代各专项技能。"
 examples_zh:
   - "我这篇 JBV 稿件理论已经写完了，接下来该做哪块？"
   - "帮我按 Journal of Business Venturing 的投稿节奏排一下从选题到返修的完整顺序"
-examples_ar:
-  - "استخدم سير العمل — JBV لهذه المهمة"
-  - "ساعدني في تطبيق سير العمل — JBV على مشروعي الحالي"
 ---
 
 # Journal of Business Venturing Workflow (jbv-workflow)

@@ -1,6 +1,5 @@
 ---
 name: "detecting-suspicious-oauth-application-consent"
-name_ar: "كشف موافقة تطبيقات OAuth المشبوهة"
 description: >-
   Detect risky OAuth application consent grants in Azure AD / Microsoft Entra ID using Microsoft Graph API, audit logs, and permission analysis to identify illicit consent grant attacks.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - suspicious
   - oauth
@@ -19,14 +17,10 @@ examples:
   - Use detecting suspicious oauth application consent for this task
   - Help me apply detecting suspicious oauth application consent to my current project
 name_zh: "可疑 OAuth 应用授权检测"
-description_ar: "اكتشف منح موافقة تطبيقات OAuth المحفوفة بالمخاطر في Azure AD / Microsoft Entra ID باستخدام Microsoft Graph API وسجلات التدقيق وتحليل الأذونات لتحديد هجمات منح الموافقة غير المشروعة."
 description_zh: "使用 Microsoft Graph API、审计日志和权限分析，检测 Azure AD/Entra ID 中高风险的 OAuth 应用同意授权，识别非法的 consent grant 攻击。"
 examples_zh:
   - "查审计日志里有哪些用户给陌生 OAuth 应用授予了高权限"
   - "分析 Graph API 的授权记录，找出可疑的非法同意授权攻击"
-examples_ar:
-  - "استخدم كشف موافقة تطبيقات OAuth المشبوهة لهذه المهمة"
-  - "ساعدني في تطبيق كشف موافقة تطبيقات OAuth المشبوهة على مشروعي الحالي"
 ---
 
 # Detecting Suspicious OAuth Application Consent

@@ -1,6 +1,5 @@
 ---
 name: "telnyx-video-ruby"
-name_ar: "الفيديو — Ruby SDK"
 description: >-
   Create and manage video rooms for real-time video communication and conferencing. This skill provides Ruby SDK examples.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - video
@@ -18,14 +16,10 @@ examples:
   - Use telnyx video ruby for this task
   - Help me apply telnyx video ruby to my current project
 name_zh: "Telnyx 视频会议室（Ruby）"
-description_ar: "أنشئ وأدِر غرف الفيديو للتواصل المرئي الفوري والمؤتمرات. توفّر هذه المهارة أمثلة Ruby SDK."
 description_zh: "Ruby 客户端操作 Telnyx Video 房间资源，可新建视频会议室、查看现有房间、调整设置或删除房间，适合远程会议类应用。"
 examples_zh:
   - "Ruby 里怎么新建一个 Telnyx 视频房间"
   - "用 Ruby SDK 列出视频房间并更新配置"
-examples_ar:
-  - "استخدم الفيديو — Ruby SDK لهذه المهمة"
-  - "ساعدني في تطبيق الفيديو — Ruby SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

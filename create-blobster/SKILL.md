@@ -1,23 +1,17 @@
 ---
 name: create-blobster
-name_ar: "إنشاء Blobster"
 name_zh: "Blobster 形象定制"
-description_ar: "صمّم وعرض واعتمد صورة رمزية أو أيقونة Blobster مخصصة لوكيل OpenClaw أو Template من المحادثة."
 description: Design, render, preview, and apply a custom Blobster avatar or icon for an OpenClaw agent or Template from chat.
 description_zh: "在聊天中为 OpenClaw 智能体或模板设计、渲染、预览并应用自定义 Blobster 吉祥物头像或图标。想给智能体做形象时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 examples:
   - "Design a Blobster avatar for my agent"
   - "Update the template's icon"
 examples_zh:
   - "给我的智能体设计一个 Blobster 头像"
   - "更新一下模板的图标"
-examples_ar:
-  - "صمّم صورة رمزية Blobster لوكيلي"
-  - "حدّث أيقونة القالب"
 author: OpenClaw
 version: 1.0.0
 tags:

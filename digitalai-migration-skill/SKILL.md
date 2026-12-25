@@ -1,6 +1,5 @@
 ---
 name: digitalai-migration-skill
-name_ar: "ترحيل Digital.ai إلى TestMu AI"
 description: >-
   Migrate test automation from Digital.ai Continuous Testing (Experitest /
   SeeTest) to TestMu AI (formerly LambdaTest) in any language or framework.
@@ -20,7 +19,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - digitalai
   - migration
@@ -29,15 +27,11 @@ examples:
   - Use digitalai migration skill for this task
   - Help me apply digitalai migration skill to my current project
 name_zh: "Digital.ai 测试迁移"
-description_ar: "رحّل أتمتة الاختبار من Digital.ai Continuous Testing (Experitest / SeeTest) إلى TestMu AI (LambdaTest سابقًا) بأي لغة أو إطار. يغطي شبكات cloud.seetest.io وcompany.experitest.com، ومصادقة accessKey، وdigitalai:options، ومحددات deviceQuery، ومراجع cloud: app، وأوامر seetest:client.*، وCloud Agent. استخدمها كلما أراد شخص نقل أو تبديل أو ترحيل أو توجيه الاختبارات من Digital.ai Continuous Testing إلى TestMu AI أو LambdaTest، أو سأل عن مكافئ TestMu أو LT:Options لقدرة أو تهيئة أو علم CLI أو API من Digital.ai Continuous Testing، أو ذكر seetest أو experitest أو digitalai:options أو deviceQuery أو SEETEST_IO_ACCESS_KEY أو قيم cloud: app أو seetest:client أو reportUrl، أو أراد خطة ترحيل أو تقديرًا أو PR أو قائمة تحقق لمستودع يعمل حاليًا على Digital.ai Continuous Testing، حتى دون كلمة migrate."
 description_zh: >-
   将任意语言或框架的测试自动化从 Digital.ai Continuous Testing（Experitest/SeeTest）迁移到 TestMu AI（原 LambdaTest），覆盖访问密钥认证、定位器、云应用引用和迁移计划。
 examples_zh:
   - "帮我把这个还在用 seetest:client 的仓库迁移到 TestMu AI 的 LT:Options 配置。"
   - "列出 Digital.ai 的 deviceQuery 写法在 TestMu AI 里对应的替代方案。"
-examples_ar:
-  - "استخدم ترحيل Digital.ai إلى TestMu AI لهذه المهمة"
-  - "ساعدني في تطبيق ترحيل Digital.ai إلى TestMu AI على مشروعي الحالي"
 ---
 
 # Digital.ai Continuous Testing to TestMu AI migration

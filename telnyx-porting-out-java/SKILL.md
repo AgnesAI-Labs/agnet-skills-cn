@@ -1,6 +1,5 @@
 ---
 name: "telnyx-porting-out-java"
-name_ar: "ترحيل الأرقام إلى الخارج — Java SDK"
 description: >-
   Manage port-out requests when numbers are being ported away from Telnyx. List, view, and update port-out status. This skill provides Java SDK examples.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - porting
@@ -19,14 +17,10 @@ examples:
   - Use telnyx porting out java for this task
   - Help me apply telnyx porting out java to my current project
 name_zh: "Telnyx 号码携出（Java）"
-description_ar: "أدِر طلبات الترحيل الصادر عند نقل الأرقام بعيدًا عن Telnyx. اعرض وحدّث حالة الترحيل الصادر. توفّر هذه المهارة أمثلة Java SDK."
 description_zh: "Telnyx Java SDK 示例，列出、查看并更新号码携出（port-out）请求的状态，适用于号码正在被转往其他运营商时，覆盖客户端初始化与鉴权、限流错误处理。"
 examples_zh:
   - "用 Java SDK 查一下有哪些号码正在从 Telnyx 携出"
   - "用 Java SDK，查看携出请求详情并更新它的状态"
-examples_ar:
-  - "استخدم ترحيل الأرقام إلى الخارج — Java SDK لهذه المهمة"
-  - "ساعدني في تطبيق ترحيل الأرقام إلى الخارج — Java SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

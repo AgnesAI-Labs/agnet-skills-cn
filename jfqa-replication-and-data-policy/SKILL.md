@@ -1,6 +1,5 @@
 ---
 name: "jfqa-replication-and-data-policy"
-name_ar: "سياسة التكرار والبيانات — JFQA"
 description: >-
   Use when building the code and data archive required by the Journal of Financial and Quantitative Analysis (JFQA) Code Sharing Policy — source code reproducing all findings, raw or pseudo datasets, and a read-me with an execution roadmap, deposited in the JFQA Dataverse at the Harvard University Dataverse. Use to prepare the mandatory archive for accepted post-2024 submissions and to request any exception at initial submission.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jfqa
   - replication
@@ -19,14 +17,10 @@ examples:
   - Use jfqa replication and data policy for this task
   - Help me apply jfqa replication and data policy to my current project
 name_zh: "《Journal of Financial and Quantitative Analysis》复现与数据政策"
-description_ar: "استخدمها عند بناء أرشيف الكود والبيانات الذي تتطلبه سياسة مشاركة الكود في Journal of Financial and Quantitative Analysis (JFQA) — كود المصدر الذي يعيد إنتاج كل النتائج، ومجموعات البيانات الخام أو شبه الخام، وملف read-me بخريطة تنفيذ، مودعة في JFQA Dataverse لدى Harvard University Dataverse. استخدمها لإعداد الأرشيف الإلزامي للتقديمات المقبولة بعد 2024 ولطلب أي استثناء عند التقديم الأولي."
 description_zh: "按《Journal of Financial and Quantitative Analysis》（JFQA）的代码共享政策准备复现存档：能重现全部结果的源代码、原始或伪数据集、带执行路线的 read-me，存入哈佛大学 Dataverse 下的 JFQA 空间；2024 年起录用的投稿必须提交。"
 examples_zh:
   - "我的论文已被 JFQA 录用，帮我按 Code Sharing Policy 整理要交的代码和数据包"
   - "数据受版权限制不能公开，JFQA 允许申请什么例外？"
-examples_ar:
-  - "استخدم سياسة التكرار والبيانات — JFQA لهذه المهمة"
-  - "ساعدني في تطبيق سياسة التكرار والبيانات — JFQA على مشروعي الحالي"
 ---
 
 # JFQA Replication & Data Policy (jfqa-replication-and-data-policy)

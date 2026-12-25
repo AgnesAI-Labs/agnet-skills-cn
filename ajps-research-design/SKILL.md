@@ -1,6 +1,5 @@
 ---
 name: "ajps-research-design"
-name_ar: "تصميم البحث AJPS"
 description: >-
   Use when defending the research design of an American Journal of Political Science (AJPS) manuscript — causal identification for observational work, experimental and survey-experimental design, formal-empirical linkage, or case-based inference. AJPS reviewers are quantitatively demanding, so identification must license the claim being made. Strengthens the design; it does not write code.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ajps
   - research
@@ -18,14 +16,10 @@ examples:
   - Use ajps research design for this task
   - Help me apply ajps research design to my current project
 name_zh: "《American Journal of Political Science》研究设计"
-description_ar: "يُستخدم عند الدفاع عن تصميم البحث لمخطوطة American Journal of Political Science (AJPS) — التعريف السببي للأعمال الرصدية، أو التصميم التجريبي وتجربة الاستقصاء، أو الربط الشكلي–التجريبي، أو الاستدلال القائم على الحالات. محكّمو AJPS صارمون كميًا، لذا يجب أن يسمح التعريف بالادعاء المطروح. يقوّي التصميم؛ ولا يكتب الشيفرة."
 description_zh: "帮助 AJPS 投稿论文论证研究设计，涵盖观察性研究的因果识别、实验与调查实验设计、形式模型与实证衔接以及个案推断，回应审稿人对识别策略和推断效度的质疑。只强化设计论证，不写代码。"
 examples_zh:
   - "审稿人质疑我的 DID 设计存在混淆因素，帮我按 AJPS 标准补强识别策略"
   - "我的调查实验准备投 AJPS，帮我检查外推效度和因果识别是否站得住"
-examples_ar:
-  - "استخدم تصميم البحث AJPS لهذه المهمة"
-  - "ساعدني في تطبيق تصميم البحث AJPS على مشروعي الحالي"
 ---
 
 # Research Design (ajps-research-design)

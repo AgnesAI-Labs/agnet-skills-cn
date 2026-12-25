@@ -1,6 +1,5 @@
 ---
 name: "eurosys-related-work"
-name_ar: "الأعمال ذات الصلة في EuroSys"
 description: >-
   Use when positioning a EuroSys submission in the systems literature — mapping the SOSP/OSDI/NSDI/ATC/ASPLOS neighbor space plus EuroSys's own two-decade proceedings line, handling concurrent arXiv and workshop versions under double-blind rules, and declaring overlap with earlier submissions of the same work.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - eurosys
   - related
@@ -18,14 +16,10 @@ examples:
   - Use eurosys related work for this task
   - Help me apply eurosys related work to my current project
 name_zh: "EuroSys 相关工作"
-description_ar: "استخدمه عند تحديد موقع تقديم EuroSys في أدبيات الأنظمة — رسم فضاء الجوار SOSP/OSDI/NSDI/ATC/ASPLOS إضافة إلى سلسلة وقائع EuroSys الممتدة عقدين، والتعامل مع النسخ المتزامنة على arXiv والورش وفق قواعد التعمية المزدوجة، والإفصاح عن التداخل مع تقديمات سابقة للعمل نفسه."
 description_zh: "把 EuroSys 投稿放进系统领域文献版图：对照 SOSP/OSDI/NSDI/ATC/ASPLOS 及 EuroSys 历年论文，处理同期 arXiv 与 workshop 版本及双盲规则，并声明与早期投稿的重叠。"
 examples_zh:
   - "帮我检查 EuroSys 论文相关工作的覆盖有没有漏掉关键系统论文"
   - "我的工作有 arXiv 预印本，EuroSys 双盲该怎么处理？"
-examples_ar:
-  - "استخدم الأعمال ذات الصلة في EuroSys لهذه المهمة"
-  - "ساعدني في تطبيق الأعمال ذات الصلة في EuroSys على مشروعي الحالي"
 ---
 
 # EuroSys Related Work

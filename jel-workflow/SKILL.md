@@ -1,6 +1,5 @@
 ---
 name: "jel-workflow"
-name_ar: "سير العمل — JEL"
 description: >-
   Use when deciding which jel-* sub-skill to invoke next, or when sequencing a survey/review article from topic selection through revision for a Journal of Economic Literature (JEL) submission. Routes — it does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jel
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use jel workflow for this task
   - Help me apply jel workflow to my current project
 name_zh: "《Journal of Economic Literature》综述流程"
-description_ar: "استخدمها عند تقرير مهارة jel-* الفرعية التي تستدعيها تاليًا، أو عند ترتيب مقال مسح/مراجعة من اختيار الموضوع حتى المراجعة لتقديم إلى Journal of Economic Literature (JEL). توجّه — ولا تحل محل — المهارات المتخصصة."
 description_zh: "《Journal of Economic Literature》综述或评论文章的路由器，沿选题、提案、通读文献、搭建框架、综合与平衡、写作、投稿到修改的生命周期，判断下一步该用哪个 jel 子技能。"
 examples_zh:
   - "我准备写 JEL 综述，帮我排出从计划书到修改回复的完整流程"
   - "JEL 综述做到一半，框架和覆盖都齐了，接下来该用哪个技能"
-examples_ar:
-  - "استخدم سير العمل — JEL لهذه المهمة"
-  - "ساعدني في تطبيق سير العمل — JEL على مشروعي الحالي"
 ---
 
 # JEL Workflow Router (jel-workflow)

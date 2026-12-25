@@ -1,6 +1,5 @@
 ---
 name: "hlr-argument-structure"
-name_ar: "بنية حجة HLR"
 description: >-
   Use when organizing the body of a Harvard Law Review (HLR) piece along the doctrine to theory to normative-prescription arc that legal scholarship rewards. Structures the argument and its internal logic; it does not forge the thesis (hlr-thesis-and-contribution) or format the citations (hlr-sources-and-bluebook).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - hlr
   - argument
@@ -18,14 +16,10 @@ examples:
   - Use hlr argument structure for this task
   - Help me apply hlr argument structure to my current project
 name_zh: "《Harvard Law Review》论证结构"
-description_ar: "استخدمه عند تنظيم متن مقال في Harvard Law Review (HLR) وفق قوس العقيدة إلى النظرية إلى الوصفة المعيارية الذي تكافئه الأبحاث القانونية. يهيكل الحجة ومنطقها الداخلي؛ ولا يصنع الأطروحة (hlr-thesis-and-contribution) ولا ينسق الاستشهادات (hlr-sources-and-bluebook)."
 description_zh: "按哈佛法律评论推崇的“教义梳理→理论诊断→规范处方”主线组织正文，让每一部分各司其职、层层递进，解决论证松散重复或处方缺少诊断支撑的问题；不负责确定论点或整理引注。"
 examples_zh:
   - "我的哈佛法律评论文章正文写到一半散掉了，帮我按教义—理论—处方的结构重排各部分"
   - "审稿编辑说我的规范建议来得太突然，帮我检查 HLR 论证链条哪里断了"
-examples_ar:
-  - "استخدم بنية حجة HLR لهذه المهمة"
-  - "ساعدني في تطبيق بنية حجة HLR على مشروعي الحالي"
 ---
 
 # Argument Structure (hlr-argument-structure)

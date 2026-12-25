@@ -1,6 +1,5 @@
 ---
 name: "artbull-writing-style-and-citation"
-name_ar: "الأسلوب والاستشهاد في Art Bulletin"
 description: >-
   Use when polishing prose and formatting citations for an Art Bulletin article to The Chicago Manual of Style — endnotes (not author-date), full credit-line captions, and consistent CAA-style formatting. Art-historical writing must be precise about objects and rigorous in its notes. Handles style and citation; it does not do the analysis.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - artbull
   - style
@@ -18,14 +16,10 @@ examples:
   - Use artbull writing style and citation for this task
   - Help me apply artbull writing style and citation to my current project
 name_zh: "《The Art Bulletin》写作风格与引注"
-description_ar: "يُستخدم عند صقل النثر وتنسيق الاستشهادات لمقال Art Bulletin وفق The Chicago Manual of Style — حواشي ختامية (لا مؤلف-تاريخ)، وتسميات بخط ائتمان كامل، وتنسيق متسق بأسلوب CAA. يجب أن تكون الكتابة التاريخية للفن دقيقة بشأن الأعمال وصارمة في حواشيها. يتعامل مع الأسلوب والاستشهاد؛ ولا يجري التحليل."
 description_zh: "按《Chicago Manual of Style》和 CAA 出版风格指南打磨《The Art Bulletin》文章的文字与引注：使用尾注而非脚注、完整规范的图注与来源行、对作品媒介和制作精确表述，并保持注释一致。"
 examples_zh:
   - "帮我把艺术通报稿件的引注改成芝加哥尾注格式，并统一图注和版权行"
   - "我的艺术通报稿件里有些引注格式不一致，按 CAA 风格指南检查一遍"
-examples_ar:
-  - "استخدم الأسلوب والاستشهاد في Art Bulletin لهذه المهمة"
-  - "ساعدني في تطبيق الأسلوب والاستشهاد في Art Bulletin على مشروعي الحالي"
 ---
 
 # Writing Style & Citation (artbull-writing-style-and-citation)

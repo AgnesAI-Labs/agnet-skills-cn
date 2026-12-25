@@ -1,6 +1,5 @@
 ---
 name: "jfr-mechanism"
-name_ar: "الآلية — 金融研究"
 description: >-
   Use when the mechanism section of a 《金融研究》 (Journal of Financial Research) manuscript stops at "promotes / inhibits" — to pin the effect to a concrete financial channel (credit / risk-taking / balance-sheet / information) with channel-specific evidence rather than a generic mediation regression.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jfr
   - mechanism
@@ -17,14 +15,10 @@ examples:
   - Use jfr mechanism for this task
   - Help me apply jfr mechanism to my current project
 name_zh: "《金融研究》机制分析"
-description_ar: "استخدمها عندما يتوقف قسم الآلية في مخطوطة 《金融研究》 (Journal of Financial Research) عند «يعزز / يثبط» — لتثبيت الأثر على قناة مالية ملموسة (الائتمان / تحمل المخاطر / الميزانية / المعلومات) بأدلة خاصة بالقناة لا بانحدار وساطة عام."
 description_zh: "当《金融研究》稿件的机制分析停在“促进/抑制”时，把效应落到可命名的金融渠道——信贷、风险承担、资产负债表、信息——并用各渠道特有的可证伪证据，而不是泛泛的中介变量回归。"
 examples_zh:
   - "审稿人问通过什么渠道传导，帮我用风险承担渠道的证据重构机制部分"
   - "我做了好几个中介变量回归，但说不清哪条金融渠道，怎么改？"
-examples_ar:
-  - "استخدم الآلية — 金融研究 لهذه المهمة"
-  - "ساعدني في تطبيق الآلية — 金融研究 على مشروعي الحالي"
 ---
 
 # 金融渠道机制（jfr-mechanism）

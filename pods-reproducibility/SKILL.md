@@ -1,6 +1,5 @@
 ---
 name: "pods-reproducibility"
-name_ar: "قابلية تكرار PODS"
 description: >-
   Use when strengthening the verifiability of an ACM PODS paper — a complete claim-to-proof map, self-contained proofs in the at-submission appendix (no external appendices), correctly stated assumptions, honest scope and open cases, the full-version-on-arXiv norm, and consistency between what the paper claims and what the proofs actually establish.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - pods
   - reproducibility
@@ -17,14 +15,10 @@ examples:
   - Use pods reproducibility for this task
   - Help me apply pods reproducibility to my current project
 name_zh: "PODS 可复现性"
-description_ar: "يُستخدم عند تعزيز قابلية التحقق لورقة ACM PODS — خريطة كاملة من الادعاء إلى البرهان، وبراهين مستقلة في ملحق التقديم (لا ملاحق خارجية)، وافتراضات مصاغة بشكل صحيح، ونطاق صادق وحالات مفتوحة، وقاعدة النسخة الكاملة على arXiv، واتساق ما تدعيه الورقة مع ما تثبته البراهين فعلاً."
 description_zh: "强化 ACM PODS 论文的可验证性：完整的结论到证明对照表、随投稿提交的自足证明附录（PODS 不允许外部附录）、正确陈述的假设、诚实的范围与开放问题、arXiv 完整版惯例，以及主张与证明实际所证内容的一致性。"
 examples_zh:
   - "PODS 不允许在线附录，帮我检查每个定理是否都在正文或附录里有完整证明"
   - "我的摘要主张和证明实际证的结论不一致，怎么改才符合 PODS 要求？"
-examples_ar:
-  - "استخدم قابلية تكرار PODS لهذه المهمة"
-  - "ساعدني في تطبيق قابلية تكرار PODS على مشروعي الحالي"
 ---
 
 # PODS Reproducibility

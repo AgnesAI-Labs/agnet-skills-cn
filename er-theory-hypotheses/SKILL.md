@@ -1,6 +1,5 @@
 ---
 name: "er-theory-hypotheses"
-name_ar: "النظرية والفرضيات في المجلة الاقتصادية"
 description: >-
   Use when writing the theoretical analysis and hypothesis-development section of an Economic-Research manuscript — deriving testable, directional, falsifiable hypotheses that map one-to-one onto the empirical design.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - er
   - theory
@@ -18,14 +16,10 @@ examples:
   - Use er theory hypotheses for this task
   - Help me apply er theory hypotheses to my current project
 name_zh: "《经济研究》理论假设"
-description_ar: "استخدمه عند كتابة قسم التحليل النظري وتطوير الفرضيات في مخطوطة Economic Research Journal — اشتقاق فرضيات قابلة للاختبار ومتجهة وقابلة للتكذيب تتطابق واحدًا لواحد مع التصميم التجريبي."
 description_zh: "撰写《经济研究》的理论分析与研究假设一节：可用数理模型推导命题，或采用机制化逻辑推演的三层结构，让每条假设都有明确方向、挂靠具体理论、可证伪，并与实证设计一一对应。"
 examples_zh:
   - "我的《经济研究》理论分析一节写成了文献综述续篇，帮我改成有方向的假设推导"
   - "审稿人问 H2 是从哪个理论推出来的，帮我重写理论分析并把假设和实证检验对齐"
-examples_ar:
-  - "استخدم النظرية والفرضيات في المجلة الاقتصادية لهذه المهمة"
-  - "ساعدني في تطبيق النظرية والفرضيات في المجلة الاقتصادية على مشروعي الحالي"
 ---
 
 # 理论分析与研究假设（er-theory-hypotheses）

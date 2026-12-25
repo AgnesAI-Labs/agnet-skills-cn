@@ -1,6 +1,5 @@
 ---
 name: "isca-camera-ready"
-name_ar: "النسخة النهائية لـ ISCA"
 description: >-
   Use when converting an accepted ISCA paper into its published form — de-anonymizing authors, acknowledgments, and artifact links; satisfying the edition's publisher workflow under the alternating ACM/IEEE arrangement; integrating shepherd requirements and badges; and preparing the June talk and attendance logistics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - isca
   - camera
@@ -18,14 +16,10 @@ examples:
   - Use isca camera ready for this task
   - Help me apply isca camera ready to my current project
 name_zh: "ISCA 最终版准备"
-description_ar: "يُستخدم عند تحويل ورقة ISCA المقبولة إلى صيغتها المنشورة — إزالة إخفاء هوية المؤلفين والإقرارات وروابط المنتجات، واستيفاء سير عمل الناشر للطبعة وفق ترتيب ACM/IEEE المتناوب، ودمج متطلبات المشرف والشارات، وإعداد عرض يونيو ولوجستيات الحضور."
 description_zh: "把录用的 ISCA 论文整理成正式出版版本：恢复作者信息、致谢与产物链接，按该届 ACM 或 IEEE 轮换的出版方流程完成排版和版权，落实 shepherd 要求与产物徽章展示，并准备 6 月会议报告和参会安排。"
 examples_zh:
   - "ISCA 论文录用了，帮我检查去匿名有没有遗漏，包括 PDF 元数据和致谢"
   - "最终版要提交给 ACM 还是 IEEE？帮我把出版流程和徽章信息整理清楚"
-examples_ar:
-  - "استخدم النسخة النهائية لـ ISCA لهذه المهمة"
-  - "ساعدني في تطبيق النسخة النهائية لـ ISCA على مشروعي الحالي"
 ---
 
 # ISCA Camera-Ready

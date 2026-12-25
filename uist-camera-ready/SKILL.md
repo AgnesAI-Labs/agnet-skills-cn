@@ -1,6 +1,5 @@
 ---
 name: "uist-camera-ready"
-name_ar: "النسخة النهائية لـ UIST"
 description: >-
   Use when converting a conditional UIST acceptance into a published paper — delivering the rebuttal-promised changes by the end-of-July PCS/TAPS upload, working the ACM TAPS pipeline with alt text for every figure and table, de-anonymizing correctly, finalizing the video figure and the mandatory 30-second video preview, and preparing the talk and demo.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - uist
   - camera
@@ -18,14 +16,10 @@ examples:
   - Use uist camera ready for this task
   - Help me apply uist camera ready to my current project
 name_zh: "ACM UIST 最终版准备"
-description_ar: "يُستخدم عند تحويل قبول UIST المشروط إلى ورقة منشورة — إنجاز التغييرات الموعودة في الرد قبل موعد الرفع في PCS/TAPS نهاية يوليو، والتعامل مع مسار ACM TAPS مع نص بديل لكل شكل وجدول، وإزالة إخفاء الهوية بشكل صحيح، وإنهاء فيديو الشكل ومعاينة الفيديو الإلزامية البالغة 30 ثانية، وتجهيز العرض التوضيحي."
 description_zh: "把 UIST 的有条件录用转成正式发表：在七月底 PCS/TAPS 上传前完成审稿回复承诺的修改，按 ACM TAPS 流程为每张图表补 alt text、正确解除匿名，定稿视频图和必须的 30 秒视频预告，并准备报告与 demo。"
 examples_zh:
   - "UIST 条件录用了，帮我列出 TAPS 上传前必须落实的回复承诺修改和 alt text"
   - "UIST 最终版的 30 秒视频预告和视频图要按什么规格做？"
-examples_ar:
-  - "استخدم النسخة النهائية لـ UIST لهذه المهمة"
-  - "ساعدني في تطبيق النسخة النهائية لـ UIST على مشروعي الحالي"
 ---
 
 # UIST Camera-Ready

@@ -1,6 +1,5 @@
 ---
 name: "imc-submission"
-name_ar: "تقديم IMC"
 description: >-
   Use when auditing an ACM IMC submission for HotCRP readiness, covering the paper-registration step, the acmart template with BBL upload, the full/short page limits, double-blind anonymity including vantage-point details, the mandatory Ethics section, the artifact-availability declaration, cycle choice, and desk-reject triage before the AoE cutoff.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - imc
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use imc submission for this task
   - Help me apply imc submission to my current project
 name_zh: "IMC 投稿检查"
-description_ar: "استخدمه عند تدقيق تقديم ACM IMC لجاهزية HotCRP، ويغطي خطوة تسجيل الورقة، وقالب acmart مع رفع BBL، وحدود الصفحات الكاملة/القصيرة، والتعمية المزدوجة بما في ذلك تفاصيل نقاط الرؤية، وقسم الأخلاقيات الإلزامي، وإعلان توفر المادة، واختيار الدورة، وفرز الرفض المكتبي قبل موعد AoE."
 description_zh: "对 ACM IMC 投稿做 HotCRP 提交前审计：论文注册步骤、acmart 模板与 BBL 上传、全文和短文页数限制、含观测点细节的双盲匿名、必备的 Ethics 章节和 artifact-availability 声明，以及 AoE 截止前的桌拒排查。"
 examples_zh:
   - "帮我按 IMC 的 acmart 要求检查这篇投稿的页数、伦理声明和匿名是否合规"
   - "IMC 投稿的 artifact-availability 声明和双盲观测点细节该怎么处理？"
-examples_ar:
-  - "استخدم تقديم IMC لهذه المهمة"
-  - "ساعدني في تطبيق تقديم IMC على مشروعي الحالي"
 ---
 
 # IMC Submission

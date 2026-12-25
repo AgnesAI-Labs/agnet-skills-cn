@@ -1,6 +1,5 @@
 ---
 name: sql-database-assistant
-name_ar: "مساعد قواعد بيانات SQL"
 description: >-
   Write, fix and speed up SQL: slow queries, EXPLAIN plans, indexes, ORM
   migrations (Prisma, Drizzle, SQLAlchemy). Load whenever a query is slow or
@@ -11,7 +10,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - sql
   - database
@@ -20,15 +18,11 @@ examples:
   - Use sql database assistant for this task
   - Help me apply sql database assistant to my current project
 name_zh: "SQL 数据库助手"
-description_ar: "اكتب وأصلح وسرّع SQL: الاستعلامات البطيئة، ومخططات EXPLAIN، والفهارس، وترحيلات ORM (Prisma وDrizzle وSQLAlchemy). حمّله كلما كان استعلام بطيئًا أو خاطئًا، أو احتاج المستخدم كتابة SQL، أو ترحيل ORM."
 description_zh: >-
   日常 SQL 编写与排障助手，能把需求转成 SQL、分析 EXPLAIN 执行计划、给出索引建议、检测 N+1 问题，并生成 Prisma、Drizzle、SQLAlchemy 等 ORM 的迁移脚本。
 examples_zh:
   - "帮我写一条 SQL，统计每个客户最近 30 天的订单总金额"
   - "这个查询在 PostgreSQL 上很慢，帮我看看 EXPLAIN 计划并优化"
-examples_ar:
-  - "استخدم مساعد قواعد بيانات SQL لهذه المهمة"
-  - "ساعدني في تطبيق مساعد قواعد بيانات SQL على مشروعي الحالي"
 ---
 
 # SQL Database Assistant - POWERFUL Tier Skill

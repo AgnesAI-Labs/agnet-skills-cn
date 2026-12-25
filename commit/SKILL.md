@@ -1,8 +1,6 @@
 ---
 name: commit
-name_ar: "إنشاء الالتزامات"
 name_zh: 提交信息撰写
-description_ar: "استخدمه لكل طلب للالتزام بالتغييرات أو صياغة رسالة التزام. ينشئ التزامات تقليدية بأسلوب Sentry مع مراجع المشكلات."
 description: >-
   Use for every request to commit changes or draft a commit message. Creates
   Sentry-style conventional commits with issue references.
@@ -11,15 +9,10 @@ description_zh: >-
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples_zh:
   - 把这次改动提交了
   - 帮我写条提交信息
   - 这次改了什么，写个 commit
-examples_ar:
-  - "التزم بهذه التغييرات"
-  - "اكتب رسالة التزام لهذا"
-  - "صِغ الالتزام"
 examples:
   - Commit these changes
   - Write a commit message for this

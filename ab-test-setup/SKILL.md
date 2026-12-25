@@ -1,6 +1,5 @@
 ---
 name: ab-test-setup
-name_ar: "إعداد اختبار A/B"
 description: >-
   Use before planning or launching any A/B, split or multivariate test, or when
   asked if a result is significant. Sizes the test with
@@ -12,7 +11,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - ab
   - test
@@ -21,15 +19,11 @@ examples:
   - Use ab test setup for this task
   - Help me apply ab test setup to my current project
 name_zh: "A/B 测试设计"
-description_ar: "يُستخدم قبل التخطيط أو الإطلاق لأي اختبار A/B أو تقسيم أو اختبار متعدد المتغيرات، أو عند السؤال عمّا إذا كانت النتيجة ذات دلالة. يحدد حجم الاختبار باستخدام sample_size_calculator.py ويكتب الفرضية والمقياس وقاعدة الإيقاف أولًا، حتى لا يُستدعى مبكرًا على الضوضاء."
 description_zh: >-
   在规划或上线 A/B、分流和多变量测试前确定假设、主指标与停止规则，并用样本量计算工具评估所需流量，避免因过早查看数据而误判显著性。也适用于判断已有实验结果是否显著。
 examples_zh:
   - "我打算把注册按钮改成绿色，帮我设计一个规范的 A/B 测试方案"
   - "这个实验的转化率提升了 2%，样本量够不够，结果显著吗"
-examples_ar:
-  - "استخدم إعداد اختبار A/B لهذه المهمة"
-  - "ساعدني في تطبيق إعداد اختبار A/B على مشروعي الحالي"
 ---
 
 # A/B Test Setup

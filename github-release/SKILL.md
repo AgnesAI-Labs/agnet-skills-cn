@@ -1,23 +1,17 @@
 ---
 name: github-release
-name_ar: "إصدار GitHub"
 name_zh: "GitHub 发版"
-description_ar: "يوجّه IA خلال إصدار نسخة جديدة من مكتبة GitHub من البداية إلى النهاية. يتعامل تلقائيًا مع إصدار SemVer وتنسيق Keep a Changelog."
 description: Guides IA through releasing a new version of a GitHub library end-to-end. Handles SemVer versioning and Keep a Changelog formatting automatically.
 description_zh: "端到端自动化单包 GitHub 仓库的发布流程：SemVer 版本判定、Keep a Changelog 格式的变更日志撰写、PR 创建与发布，仅依赖 gh 与 git。要发新版本时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Release version 1.4.0 for this library"
   - "Prepare the changelog and release PR"
 examples_zh:
   - "给这个库发一个 1.4.0 版本"
   - "把 changelog 和发版 PR 准备好"
-examples_ar:
-  - "أصدر الإصدار 1.4.0 لهذه المكتبة"
-  - "جهّز سجل التغييرات وطلب سحب الإصدار"
 author: GitHub
 version: 1.0.0
 tags:

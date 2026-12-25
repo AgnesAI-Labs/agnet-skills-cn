@@ -1,6 +1,5 @@
 ---
 name: "ceq-inference"
-name_ar: "الاستدلال الإحصائي في CEQ"
 description: >-
   Use when scrutinizing statistical inference for a 《经济学(季刊)》 (China Economic Quarterly, CEQ) manuscript — choosing and justifying the clustering level, handling weak instruments with robust inference, correcting for multiple hypothesis testing, and reporting standard errors that survive a technical reviewer. Default robust SEs are rarely enough at CEQ.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ceq
   - inference
@@ -17,14 +15,10 @@ examples:
   - Use ceq inference for this task
   - Help me apply ceq inference to my current project
 name_zh: "《经济学(季刊)》统计推断"
-description_ar: "تُستخدم عند تدقيق الاستدلال الإحصائي لمخطوطة 《经济学(季刊)》(China Economic Quarterly، CEQ) — اختيار مستوى التجميع وتبريره، والتعامل مع الأدوات الضعيفة باستدلال متين، وتصحيح اختبار الفرضيات المتعددة، وإبلاغ أخطاء معيارية تصمد أمام مراجع تقني. الأخطاء المعيارية المتينة الافتراضية نادرًا ما تكفي في CEQ."
 description_zh: "审视《经济学(季刊)》稿件的统计推断细节：选择和论证聚类层级、用稳健推断处理弱工具变量、做多重假设检验校正，并让标准误经得起技术型审稿人推敲，因为默认稳健标准误通常不够。"
 examples_zh:
   - "帮我说明为什么在省还是行业层面聚类，按 CEQ 审稿人会怎么看？"
   - "第一阶段 F 值偏低、又跑了很多子样本，该怎么补弱工具和多重检验校正？"
-examples_ar:
-  - "استخدم الاستدلال الإحصائي في CEQ لهذه المهمة"
-  - "ساعدني في تطبيق الاستدلال الإحصائي في CEQ على مشروعي الحالي"
 ---
 
 # 推断细节（ceq-inference）

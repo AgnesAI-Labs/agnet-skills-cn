@@ -7,10 +7,6 @@ category: "development"
 category_name: "Developer Tools"
 category_name_zh: "开发工具"
 examples_zh: ["帮我把现有 Web 应用接入 AI 模型 API，支持流式对话。"]
-name_ar: "دمج واجهات نماذج الذكاء الاصطناعي"
-description_ar: "ادمج واجهات نماذج الذكاء الاصطناعي أو شخّص أعطالها أو انقلها بالاستناد إلى الوثائق الرسمية، مع دعم البث والأدوات والوسائط المتعددة والتضمينات."
-category_name_ar: "أدوات المطوّرين"
-examples_ar: ["ادمج واجهة نموذج ذكاء اصطناعي في تطبيق ويب قائم لدعم المحادثة المتدفقة."]
 license: MIT
 metadata:
   author: "kiki 77 (debraday885-lab)"

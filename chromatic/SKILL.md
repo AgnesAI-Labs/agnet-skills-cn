@@ -1,6 +1,5 @@
 ---
 name: chromatic
-name_ar: "Chromatic"
 description: >-
   Chromatic is a visual testing service from the Storybook team that snapshots
   every story in a cloud browser and shows visual diffs for review on each pull
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - visual-testing
   - storybook
@@ -25,15 +23,11 @@ examples:
   - Use chromatic for this task
   - Help me apply chromatic to my current project
 name_zh: "Chromatic 视觉测试"
-description_ar: "Chromatic خدمة اختبار مرئي من فريق Storybook تلتقط لقطة لكل قصة في متصفح سحابي وتعرض فروقًا مرئية للمراجعة على كل طلب سحب. تُستخدم عندما يريد المستخدم اختبار الانحدار المرئي مع Storybook، أو يذكر «chromatic» أو «visual regression» أو «Storybook testing» أو «UI review» أو «visual diff» أو «component snapshot testing». لمقارنة لقطات الشاشة العامة، انظر percy."
 description_zh: >-
   Storybook 团队提供的视觉回归测试服务，在云端浏览器中为每个 story 截图并与基线对比，在 PR 中展示视觉差异供审查。
 examples_zh:
   - "帮我接入 Chromatic，在 CI 里为按钮组件各主题和尺寸生成视觉快照"
   - "把 Chromatic 加到 GitHub Actions，提交 PR 时自动展示视觉差异"
-examples_ar:
-  - "استخدم Chromatic لهذه المهمة"
-  - "ساعدني في تطبيق Chromatic على مشروعي الحالي"
 ---
 
 # Chromatic

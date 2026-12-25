@@ -1,6 +1,5 @@
 ---
 name: applicant-screening
-name_ar: "فرز المتقدمين"
 description: >-
   Screen job applications against requirements and score candidates objectively.
   Use when a user asks to review applications, evaluate candidates, screen
@@ -12,7 +11,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - hiring
   - screening
@@ -23,15 +21,11 @@ examples:
   - Use applicant screening for this task
   - Help me apply applicant screening to my current project
 name_zh: "求职者简历筛选"
-description_ar: "يفرز طلبات الوظائف مقابل المتطلبات ويقيّم المرشحين بموضوعية. يُستخدم عندما يطلب المستخدم مراجعة الطلبات أو تقييم المرشحين أو فرز السير الذاتية أو ترتيب المتقدمين أو تقييم المؤهلات مقابل وصف وظيفي أو وضع قائمة قصيرة للمرشحين أو بناء بطاقة تقييم توظيف."
 description_zh: >-
   根据职位要求建立加权评分标准，客观评估每份简历并生成带依据的候选人排名与入围名单，通过统一标准减少招聘偏见。
 examples_zh:
   - "这是前端工程师的岗位描述和 20 份简历，帮我打分并排出面试名单"
   - "按这个岗位要求制定一份简历评分表，再重新评估之前的候选人"
-examples_ar:
-  - "استخدم فرز المتقدمين لهذه المهمة"
-  - "ساعدني في تطبيق فرز المتقدمين على مشروعي الحالي"
 ---
 
 # Applicant Screening

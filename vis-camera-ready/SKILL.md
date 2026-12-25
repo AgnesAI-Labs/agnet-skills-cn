@@ -1,6 +1,5 @@
 ---
 name: "vis-camera-ready"
-name_ar: "النسخة النهائية لـ IEEE VIS"
 description: >-
   Use when preparing an accepted IEEE VIS paper for its IEEE TVCG camera-ready, covering de-anonymization, the VGTC/TVCG template and journal metadata (DOI, ORCID, IEEE keywords/index terms), integrating the second-round required changes without scope creep, permanentizing open-materials links, the Open Practices disclosure form, and the Graphics Replicability Stamp handoff.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - vis
   - camera
@@ -18,14 +16,10 @@ examples:
   - Use vis camera ready for this task
   - Help me apply vis camera ready to my current project
 name_zh: "IEEE VIS 最终版准备"
-description_ar: "يُستخدم عند إعداد ورقة IEEE VIS مقبولة لنسختها النهائية في IEEE TVCG، ويغطي إلغاء إخفاء الهوية، وقالب VGTC/TVCG وبيانات المجلة (DOI وORCID وكلمات IEEE المفتاحية/مصطلحات الفهرس)، ودمج تغييرات الجولة الثانية المطلوبة دون توسع في النطاق، وتثبيت روابط المواد المفتوحة، ونموذج إفصاح الممارسات المفتوحة، وتسليم ختم قابلية تكرار الرسوميات."
 description_zh: "把录用的 IEEE VIS 论文准备成 IEEE TVCG 最终版：解除匿名、套用 VGTC/TVCG 模板并补齐 DOI、ORCID、IEEE 关键词等期刊元数据，整合第二轮必改内容且不扩范围，固化开放材料链接，填写 Open Practices 披露表并衔接 GRSI 印章。"
 examples_zh:
   - "IEEE VIS 论文录用了，帮我核对 TVCG 最终版模板、ORCID 和关键词元数据"
   - "第二轮必须修改的内容怎么整合进最终版又不超出范围？"
-examples_ar:
-  - "استخدم النسخة النهائية لـ IEEE VIS لهذه المهمة"
-  - "ساعدني في تطبيق النسخة النهائية لـ IEEE VIS على مشروعي الحالي"
 ---
 
 # VIS Camera Ready

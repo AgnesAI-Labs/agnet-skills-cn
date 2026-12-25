@@ -1,6 +1,5 @@
 ---
 name: "detecting-malicious-scheduled-tasks-with-sysmon"
-name_ar: "كشف المهام المجدولة الخبيثة بـ Sysmon"
 description: >-
   'Detect malicious scheduled task creation and modification using Sysmon Event IDs 1 (Process Create for schtasks.exe), 11 (File Create for task XML), and Windows Security Event 4698/4702. The analyst correlates task creation with suspicious parent processes, public directory paths, and encoded command arguments to identify persistence and lateral movement via scheduled tasks. Activates for requests involving scheduled task detection, Sysmon persistence hunting, or T1053.005 Scheduled Task/Job analysis. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - malicious
   - scheduled
@@ -19,14 +17,10 @@ examples:
   - Use detecting malicious scheduled tasks with sysmon for this task
   - Help me apply detecting malicious scheduled tasks with sysmon to my current project
 name_zh: "Sysmon 恶意计划任务检测"
-description_ar: "اكتشف إنشاء وتعديل المهام المجدولة الخبيثة باستخدام Sysmon Event IDs 1 (إنشاء العملية لـ schtasks.exe) و11 (إنشاء ملف لـ XML المهمة) وWindows Security Event 4698/4702. يربط المحلل إنشاء المهمة بالعمليات الأب المشبوهة ومسارات المجلدات العامة ومعاملات الأوامر المُرمّزة لتحديد الاستمرار والحركة الجانبية عبر المهام المجدولة. يتفعّل للطلبات المتعلقة بكشف المهام المجدولة، أو صيد استمرار Sysmon، أو تحليل T1053.005 Scheduled Task/Job."
 description_zh: "结合 Sysmon 事件 ID 1（schtasks.exe 进程创建）、11（任务 XML 文件创建）和 Windows 安全事件 4698/4702，关联可疑父进程、公共目录路径和编码命令行参数，发现计划任务持久化与横向移动（T1053.005）。"
 examples_zh:
   - "分析 Sysmon 日志，找出由可疑父进程调用 schtasks 创建的计划任务"
   - "排查系统里指向公共目录且带编码参数的可疑计划任务"
-examples_ar:
-  - "استخدم كشف المهام المجدولة الخبيثة بـ Sysmon لهذه المهمة"
-  - "ساعدني في تطبيق كشف المهام المجدولة الخبيثة بـ Sysmon على مشروعي الحالي"
 ---
 # Detecting Malicious Scheduled Tasks with Sysmon
 

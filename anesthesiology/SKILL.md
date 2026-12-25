@@ -1,6 +1,5 @@
 ---
 name: "anesthesiology"
-name_ar: "مجلة Anesthesiology"
 description: >-
   Use when targeting Anesthesiology or deciding whether an anesthesiology, perioperative-medicine, pain, or critical-care study fits this venue. Encodes the journal's fit, the perioperative-trial and translational bar, reporting-guideline and registration requirements, ASA house style, official-submission re-check, and desk-reject heuristics. Venue-fit aid only, not clinical advice.
 author: "brycewang-stanford"
@@ -9,21 +8,16 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - anesthesiology
 examples:
   - Use anesthesiology for this task
   - Help me apply anesthesiology to my current project
 name_zh: "《Anesthesiology》匹配"
-description_ar: "يُستخدم عند استهداف مجلة Anesthesiology أو تحديد ما إذا كانت دراسة في التخدير أو طب الفترة المحيطة بالجراحة أو الألم أو الرعاية الحرجة تناسب هذا المنبر. يضم معايير الملاءمة للمجلة ومعيار التجارب المحيطة بالجراحة والبحث الانتقالي ومتطلبات الإبلاغ والتسجيل وأسلوب ASA وإعادة التحقق الرسمية قبل التقديم واستدلالات الرفض المكتبي. أداة لملاءمة المنبر فقط، وليست استشارة سريرية."
 description_zh: "衡量麻醉学、围术期医学、疼痛或重症研究是否适合投美国麻醉医师学会旗舰刊 Anesthesiology；技能考察围术期临床试验与转化证据门槛、报告指南和注册要求、ASA 体例及桌拒风险。"
 examples_zh:
   - "我的术后疼痛管理随机试验适不适合投 Anesthesiology"
   - "帮我按该刊标准检查这篇围术期队列研究的报告指南和证据水平"
-examples_ar:
-  - "استخدم مجلة Anesthesiology لهذه المهمة"
-  - "ساعدني في تطبيق مجلة Anesthesiology على مشروعي الحالي"
 ---
 
 # Anesthesiology (anesthesiology)

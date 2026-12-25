@@ -1,6 +1,5 @@
 ---
 name: "enumerating-cloud-with-cloudfox"
-name_ar: "تعداد السحابة بـ CloudFox"
 description: >-
   Run CloudFox's read-only Describe/List/Get enumeration (all-checks, role-trusts, secrets, endpoints, and permissions commands) to map AWS and Azure attack paths and surface exploitable misconfigurations. Use immediately after obtaining a cloud credential to build situational awareness, find exposed resources and secrets, or map sts:AssumeRole trust relationships for lateral-movement/privilege-escalation planning.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - enumerating
   - cloud
@@ -18,14 +16,10 @@ examples:
   - Use enumerating cloud with cloudfox for this task
   - Help me apply enumerating cloud with cloudfox to my current project
 name_zh: "CloudFox 云环境枚举"
-description_ar: "شغّل تعداد CloudFox للقراءة فقط (Describe/List/Get) (all-checks، role-trusts، secrets، endpoints، وأوامر permissions) لرسم مسارات هجوم AWS وAzure وإظهار حالات سوء التهيئة القابلة للاستغلال. استخدمها فور الحصول على بيانات اعتماد سحابية لبناء الوعي بالموقف، أو العثور على موارد وأسرار مكشوفة، أو رسم علاقات ثقة sts:AssumeRole لتخطيط الحركة الجانبية/تصعيد الامتيازات."
 description_zh: "运行 CloudFox 只读的 Describe/List/Get 枚举命令（all-checks、role-trusts、secrets、endpoints 等），梳理 AWS 和 Azure 攻击路径，发现可利用的错误配置、暴露资源和 AssumeRole 信任关系。"
 examples_zh:
   - "刚拿到一个 AWS 凭据，用 CloudFox 做只读枚举摸清可访问的资源和权限"
   - "用 CloudFox 的 role-trusts 梳理跨账户 AssumeRole 信任关系"
-examples_ar:
-  - "استخدم تعداد السحابة بـ CloudFox لهذه المهمة"
-  - "ساعدني في تطبيق تعداد السحابة بـ CloudFox على مشروعي الحالي"
 ---
 # Enumerating Cloud with CloudFox
 

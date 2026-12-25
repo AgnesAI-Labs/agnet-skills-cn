@@ -1,23 +1,17 @@
 ---
 name: ai-seo
-name_ar: "SEO للذكاء الاصطناعي (AEO/GEO)"
 name_zh: "AI 搜索优化"
-description_ar: "يُستخدم عندما يريد المستخدم أن يُستشهد به ويُوصى به في إجابات الذكاء الاصطناعي (ChatGPT، Perplexity، AI Overviews)، أو يسأل لماذا يستشهد الذكاء الاصطناعي بمنافس، أو أي المحتوى يُستشهد به، أو ما إذا كان llms.txt أو تنسيق صفحة يستحق العناء: AEO، GEO، ظهور الذكاء الاصطناعي، مواقع قابلة للقراءة للوكلاء. لـ SEO التقني وداخل الصفحة راجع seo-audit. للبيانات المنظمة راجع schema."
 description: "When the user wants to get cited and recommended in AI answers (ChatGPT, Perplexity, AI Overviews), or asks why AI cites a competitor, which content gets cited, or whether llms.txt or a page format is worth it: AEO, GEO, AI visibility, agent-readable sites. For technical and on-page SEO, see seo-audit. For structured data, see schema."
 description_zh: "让内容在 ChatGPT、Perplexity、Google AI Overviews 等 AI 回答中被引用和推荐，涵盖 AEO、GEO、AI 可见性与面向代理的站点结构优化。在做 AI 引用优化或排查竞争对手为何被引用时使用。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 examples:
   - "Why does ChatGPT cite our competitor?"
   - "Should we add llms.txt to our site?"
 examples_zh:
   - "为什么 ChatGPT 总是引用竞品的内容？"
   - "我们要不要给网站加 llms.txt？"
-examples_ar:
-  - "لماذا يستشهد ChatGPT بمنافسنا؟"
-  - "هل ينبغي أن نضيف llms.txt إلى موقعنا؟"
 author: Corey Haines
 version: 2.12.7
 tags:

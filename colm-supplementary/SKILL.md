@@ -1,6 +1,5 @@
 ---
 name: "colm-supplementary"
-name_ar: "ملاحق COLM"
 description: >-
   Use when deciding what goes into a COLM paper's appendices and supplementary material versus the strict 9-page main text — verbatim prompts, full evaluation configurations, per-task result tables, contamination analyses, human-evaluation protocols, and anonymized code/data packages that survive double-blind review.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - colm
   - supplementary
@@ -17,14 +15,10 @@ examples:
   - Use colm supplementary for this task
   - Help me apply colm supplementary to my current project
 name_zh: "COLM 补充材料"
-description_ar: "استخدمه عند تقرير ما يوضع في ملاحق ورقة COLM وموادها التكميلية مقابل النص الرئيسي الصارم من 9 صفحات — المطالبات الحرفية، وتكوينات التقييم الكاملة، وجداول النتائج لكل مهمة، وتحليلات التلوث، وبروتوكولات التقييم البشري، وحزم الكود والبيانات المجهولة التي تصمد أمام المراجعة المزدوجة التعمية."
 description_zh: "决定 COLM 论文哪些内容放正文、附录或补充材料：正文严格 9 页，附录承载逐字提示词、完整评估配置、逐任务结果表、污染分析和人工评估协议，并确保匿名代码和数据包通过双盲评审。"
 examples_zh:
   - "COLM 正文只有 9 页，帮我安排哪些提示词和结果表进附录、哪些必须留在正文"
   - "帮我检查 COLM 补充材料里的代码和数据有没有泄露作者身份"
-examples_ar:
-  - "استخدم ملاحق COLM لهذه المهمة"
-  - "ساعدني في تطبيق ملاحق COLM على مشروعي الحالي"
 ---
 
 # COLM Supplementary Material

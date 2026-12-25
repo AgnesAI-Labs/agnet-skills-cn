@@ -1,6 +1,5 @@
 ---
 name: deno
-name_ar: "Deno للتطوير الآمن"
 description: >-
   Assists with building secure JavaScript and TypeScript applications using the
   Deno runtime. Use when creating servers, CLI tools, or scripts with Deno's
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - deno
   - typescript
@@ -24,15 +22,11 @@ examples:
   - Use deno for this task
   - Help me apply deno to my current project
 name_zh: "Deno 运行时"
-description_ar: "يساعد في بناء تطبيقات JavaScript وTypeScript آمنة باستخدام بيئة تشغيل Deno. استخدمها عند إنشاء خوادم أو أدوات CLI أو سكربتات بأدوات Deno المدمجة ونموذج الأذونات وتوافق npm وواجهات معايير الويب. كلمات التفعيل: deno، deno deploy، deno serve، deno kv، deno permissions، secure runtime، jsr."
 description_zh: >-
   使用 Deno 运行时构建安全的 JavaScript 和 TypeScript 应用，涵盖原生 TypeScript 执行、权限模型、npm 兼容、Web 标准 API、内置测试与格式化工具以及 Deno KV 等服务端能力。
 examples_zh:
   - "用 Deno 写一个带权限控制的命令行工具，并编译成可执行文件。"
   - "帮我把这个 Node 项目迁移到 Deno，尽量用内置的测试和格式化工具。"
-examples_ar:
-  - "استخدم Deno للتطوير الآمن لهذه المهمة"
-  - "ساعدني في تطبيق Deno للتطوير الآمن على مشروعي الحالي"
 ---
 
 # Deno

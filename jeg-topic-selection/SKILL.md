@@ -1,6 +1,5 @@
 ---
 name: "jeg-topic-selection"
-name_ar: "اختيار الموضوع — JEG"
 description: >-
   Use when deciding whether a project is a first-order economic-growth question that fits the Journal of Economic Growth (JEG) — a specialist Springer Nature outlet for growth and dynamic macroeconomics, not a general-interest journal. Screens scope, ambition, and theory/empirics fit before writing.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jeg
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use jeg topic selection for this task
   - Help me apply jeg topic selection to my current project
 name_zh: "《Journal of Economic Growth》选题定位"
-description_ar: "استخدمها عند تقرير ما إذا كان مشروع سؤالًا من الدرجة الأولى في النمو الاقتصادي يناسب Journal of Economic Growth (JEG) — منفذ متخصص من Springer Nature للنمو والاقتصاد الكلي الديناميكي، لا مجلة اهتمام عام. تفحص النطاق والطموح وملاءمة النظرية/التجريبيات قبل الكتابة."
 description_zh: "判断项目是否属于《Journal of Economic Growth》这类增长与动态宏观专业刊的一流增长问题，要求因变量本身就是长期增长、发展或其动态，而不是把增长当附带结果。"
 examples_zh:
   - "我的研究只是顺带提到增长，够不够 JEG 的选题范围"
   - "帮我在 JEG 和综合刊之间判断这个增长与人口转型选题的定位"
-examples_ar:
-  - "استخدم اختيار الموضوع — JEG لهذه المهمة"
-  - "ساعدني في تطبيق اختيار الموضوع — JEG على مشروعي الحالي"
 ---
 
 # Topic Selection (jeg-topic-selection)

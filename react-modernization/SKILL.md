@@ -1,6 +1,5 @@
 ---
 name: react-modernization
-name_ar: "تحديث مشاريع React"
 description: >-
   Upgrade React applications to latest versions, migrate from class components
   to hooks, and adopt concurrent features. Use when modernizing React codebases,
@@ -11,7 +10,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - react
   - modernization
@@ -19,15 +17,11 @@ examples:
   - Use react modernization for this task
   - Help me apply react modernization to my current project
 name_zh: "React 现代化升级"
-description_ar: "ترقية تطبيقات React إلى أحدث الإصدارات، والانتقال من المكونات الصنفية إلى hooks، وتبنّي الميزات المتزامنة. استخدمها عند تحديث قواعد شيفرة React، أو الترحيل إلى React Hooks، أو الترقية إلى أحدث إصدارات React."
 description_zh: >-
   升级 React 应用版本、将类组件迁移到 hooks、采用并发特性，涵盖 React 16 到 19 的破坏性变更、状态管理改造和 codemod 自动化迁移。
 examples_zh:
   - "帮我把这个 React 16 项目升级到 React 19，并处理破坏性变更"
   - "这些类组件帮我迁移成函数组件加 hooks"
-examples_ar:
-  - "استخدم تحديث مشاريع React لهذه المهمة"
-  - "ساعدني في تطبيق تحديث مشاريع React على مشروعي الحالي"
 ---
 
 # React Modernization

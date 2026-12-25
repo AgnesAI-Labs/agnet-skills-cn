@@ -1,6 +1,5 @@
 ---
 name: "joap-tables-figures"
-name_ar: "الجداول والأشكال — JAP"
 description: >-
   Use when building tables and figures for a Journal of Applied Psychology (JAP) manuscript in APA 7th-edition style — correlation/descriptives tables, CFA/SEM path diagrams, multilevel (HLM) result tables, and meta-analytic forest/funnel plots. Exhibits must carry effect sizes, CIs, and reliabilities and be self-contained. Designs exhibits; it does not run the analysis.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - joap
   - tables
@@ -18,14 +16,10 @@ examples:
   - Use joap tables figures for this task
   - Help me apply joap tables figures to my current project
 name_zh: "《Journal of Applied Psychology》图表制作"
-description_ar: "استخدمها عند بناء جداول وأشكال لمخطوطة Journal of Applied Psychology (JAP) بأسلوب APA الإصدار السابع — جداول الارتباط/الوصفية، ومخططات مسارات CFA/SEM، وجداول نتائج متعددة المستويات (HLM)، ومخططات الغابة/القمع التلوية. يجب أن تحمل العروض أحجام الأثر وفترات الثقة ومعاملات الثبات وتكون مستقلة. تصمم العروض؛ ولا تجري التحليل."
 description_zh: "按 APA 第 7 版体例为《Journal of Applied Psychology》（JAP）稿件制作表格与图：均值—标准差—相关—信度表、CFA/SEM 路径图、多层 HLM 结果表和元分析森林图/漏斗图，图表须包含效应量、置信区间与信度并保持自明。"
 examples_zh:
   - "帮我把 JAP 的 CFA 路径图和 HLM 结果表改成 APA 第 7 版体例并补上效应量区间"
   - "我的 JAP 元分析还缺森林图和漏斗图，帮我设计一张规范的图"
-examples_ar:
-  - "استخدم الجداول والأشكال — JAP لهذه المهمة"
-  - "ساعدني في تطبيق الجداول والأشكال — JAP على مشروعي الحالي"
 ---
 
 # Tables & Figures (joap-tables-figures)

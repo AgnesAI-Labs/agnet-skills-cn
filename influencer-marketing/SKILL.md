@@ -1,23 +1,17 @@
 ---
 name: influencer-marketing
-name_ar: "تسويق المؤثرين"
 name_zh: "达人合作营销"
-description_ar: "يُستخدم عندما يريد المستخدم شراكات مع صنّاع المحتوى أو المؤثرين أو السفراء، أو يسأل عن المنشئين المناسبين، أو ما يُدفع، أو الحقوق المشتراة، أو نجاح الرعاية: التحقق، والعقود، والملخصات، والمحتوى المولّد من المستخدمين (UGC)، ورعايات النشرات الإخبارية والبودكاست، وإفصاح FTC. لمدفوعات التسويق بالعمولة راجع referrals. لدعوة المجتمع راجع community-marketing. لمحتوى المنشئين كنوع من الإعلانات راجع ad-creative."
 description: "When the user wants creator, influencer, or ambassador partnerships, or asks which creators fit, what to pay, which rights to buy, or whether a sponsorship worked: vetting, contracts, briefs, UGC, newsletter and podcast sponsorships, FTC disclosure. For affiliate payouts, see referrals. For community advocacy, see community-marketing. For creator content as ads, see ad-creative."
 description_zh: "创作者/达人/大使合作：尽调、合同、brief、UGC、newsletter 与播客赞助、FTC 披露，并回答该找谁、付多少钱、买哪些权益、赞助是否有效。做达人投放时使用。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 examples:
   - "Which creators fit our product?"
   - "Was this sponsorship worth the spend?"
 examples_zh:
   - "哪些达人适合我们的产品？"
   - "这次赞助花得值吗？"
-examples_ar:
-  - "أي المنشئين يناسبون منتجنا؟"
-  - "هل كانت قيمة هذه الرعاية تستحق الإنفاق؟"
 author: Corey Haines
 version: 1.4.4
 tags:

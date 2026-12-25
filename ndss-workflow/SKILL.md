@@ -1,6 +1,5 @@
 ---
 name: "ndss-workflow"
-name_ar: "سير عمل NDSS"
 description: >-
   Use when planning an NDSS submission calendar — choosing between the summer and fall cycles, backward-planning from the AoE deadline through early-reject, rebuttal, notification, camera-ready, and the Seoul symposium, and placing NDSS honestly inside the security big-four retargeting year.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ndss
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use ndss workflow for this task
   - Help me apply ndss workflow to my current project
 name_zh: "NDSS 投稿流程"
-description_ar: "استخدمه عند تخطيط تقويم تقديم NDSS — الاختيار بين دورتي الصيف والخريف، والتخطيط العكسي من موعد AoE عبر الرفض المبكر والرد والإشعار والنسخة النهائية وندوة سيول، ووضع NDSS بأمانة داخل سنة إعادة التوجيه للأربعة الكبار في الأمان."
 description_zh: "规划 NDSS 投稿日历：在夏季和秋季两个周期之间选择，从 AoE 截止日倒推第一轮评审、早期拒稿、审稿回复、通知、最终版到首尔研讨会的日期，并安排安全四大之间的改投节奏。"
 examples_zh:
   - "我想投 NDSS 2027，夏季和秋季两个周期哪个更适合我的进度？"
   - "帮我按 NDSS 的截止时间倒推实验完成、投稿和 rebuttal 的时间表"
-examples_ar:
-  - "استخدم سير عمل NDSS لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل NDSS على مشروعي الحالي"
 ---
 
 # NDSS Workflow

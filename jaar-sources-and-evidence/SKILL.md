@@ -1,6 +1,5 @@
 ---
 name: "jaar-sources-and-evidence"
-name_ar: "JAAR: المصادر والأدلة"
 description: >-
   Use when handling the evidence base of a Journal of the American Academy of Religion (JAAR) article — primary texts, traditions, historical documents, material/visual sources, or ethnographic fieldwork. Plans rigorous, transparent source work for humanities scholarship in the study of religion; it does not run statistics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jaar
   - sources
@@ -18,14 +16,10 @@ examples:
   - Use jaar sources and evidence for this task
   - Help me apply jaar sources and evidence to my current project
 name_zh: "《Journal of the American Academy of Religion》史料与证据"
-description_ar: "يُستخدم عند التعامل مع قاعدة الأدلة لمقال في مجلة الجمعية الأمريكية لأكاديمية الدين (JAAR): النصوص الأولية والتقاليد والوثائق التاريخية والمصادر المادية أو البصرية أو العمل الميداني الإثنوغرافي. يخطط لعمل مصدري دقيق وشفاف للبحث الإنساني في دراسة الدين، ولا يُجري إحصاءات."
 description_zh: "规划 JAAR 论文的证据基础：处理经文、注疏、礼仪文本、历史档案、物质与视觉材料及民族志田野等一手材料，确保史料选择、运用与论证主张相匹配，讲清人文研究的来源透明性，不涉及统计。"
 examples_zh:
   - "帮我梳理这篇 JAAR 论文要用的经文本、历史档案和田野记录，并说明选择依据"
   - "审稿人质疑我的史料不足以支撑结论，帮我检查证据链并补强"
-examples_ar:
-  - "استخدم JAAR: المصادر والأدلة لهذه المهمة"
-  - "ساعدني في تطبيق JAAR: المصادر والأدلة على مشروعي الحالي"
 ---
 
 # Sources & Evidence (jaar-sources-and-evidence)

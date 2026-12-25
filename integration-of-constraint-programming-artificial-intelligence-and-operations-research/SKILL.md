@@ -1,6 +1,5 @@
 ---
 name: "integration-of-constraint-programming-artificial-intelligence-and-operations-research"
-name_ar: "المؤتمر الدولي لتكامل البرمجة بالقيد والذكاء الاصطناعي وبحوث العمليات"
 description: >-
   Use when targeting Integration of Constraint Programming, Artificial Intelligence, and Operations Research (CPAIOR) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for AI/OR optimization.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - integration
   - constraint
@@ -22,14 +20,10 @@ examples:
   - Use integration of constraint programming artificial intelligence and operations research for this task
   - Help me apply integration of constraint programming artificial intelligence and operations research to my current project
 name_zh: "CPAIOR 会议匹配"
-description_ar: "استخدمه عند الاستهداف في تكامل البرمجة بالقيد والذكاء الاصطناعي وبحوث العمليات (CPAIOR) أو عند تقرير مدى ملاءمة مخطوطة علوم حاسوب لهذه المنصة. يرمّز ملاءمة المؤتمر وتأطيره ومستوى الأدلة وفحوص دورة التقديم ونهج الرد على المراجعات ومخاطر الرفض الأولي لتحسين الذكاء الاصطناعي/بحوث العمليات."
 description_zh: "判断约束规划、人工智能与运筹交叉的优化论文是否适合投 CPAIOR：看重混合优化建模与算法性能可信度，提供会议定位、投稿周期检查、审稿回复策略和直接拒稿风险判断。"
 examples_zh:
   - "我的约束规划与机器学习混合优化论文适合投 CPAIOR 吗？"
   - "按 CPAIOR 的评审口味帮我检查这篇调度优化稿件的证据够不够"
-examples_ar:
-  - "استخدم المؤتمر الدولي لتكامل البرمجة بالقيد والذكاء الاصطناعي وبحوث العمليات لهذه المهمة"
-  - "ساعدني في تطبيق المؤتمر الدولي لتكامل البرمجة بالقيد والذكاء الاصطناعي وبحوث العمليات على مشروعي الحالي"
 ---
 
 # Integration of Constraint Programming, Artificial Intelligence, and Operations Research (CPAIOR)

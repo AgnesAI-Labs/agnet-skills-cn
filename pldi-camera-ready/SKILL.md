@@ -1,6 +1,5 @@
 ---
 name: "pldi-camera-ready"
-name_ar: "نسخة PLDI النهائية"
 description: >-
   Use when turning an accepted PLDI paper into its PACMPL Issue PLDI article — de-anonymization, acmsmall journal formatting, ACM rights and open-access handling, delivering every author-response commitment, and coordinating the Zenodo artifact and June conference presentation.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - pldi
   - camera
@@ -18,14 +16,10 @@ examples:
   - Use pldi camera ready for this task
   - Help me apply pldi camera ready to my current project
 name_zh: "PLDI 最终版准备"
-description_ar: "استخدمه عند تحويل ورقة PLDI مقبولة إلى مقالة PLDI في عدد PACMPL — إزالة الإخفاء الهوية، وتنسيق acmsmall الدوري، ومعالجة حقوق ACM والوصول المفتوح، والوفاء بكل التزامات رد المؤلف، وتنسيق المادة الأثرية على Zenodo وعرض المؤتمر في يونيو."
 description_zh: "把录用 PLDI 论文做成 PACMPL Issue PLDI 期刊文章：去除匿名、套用 acmsmall 期刊格式、处理 ACM 版权与开放获取，落实作者答复中的每项承诺，并协调 Zenodo 产物与 6 月会议报告。"
 examples_zh:
   - "PLDI 论文录用了，帮我按 PACMPL 的 acmsmall 格式准备最终版"
   - "帮我核对 PLDI 最终版是否兑现了所有作者答复承诺，并整理 ACM 版权和产物归档"
-examples_ar:
-  - "استخدم نسخة PLDI النهائية لهذه المهمة"
-  - "ساعدني في تطبيق نسخة PLDI النهائية على مشروعي الحالي"
 ---
 
 # PLDI Camera-Ready

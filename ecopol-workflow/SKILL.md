@@ -1,6 +1,5 @@
 ---
 name: "ecopol-workflow"
-name_ar: "سير عمل Economic Policy"
 description: >-
   Use when deciding which ecopol-* sub-skill to invoke next, or when sequencing manuscript work from topic pitch through post-panel revision for an Economic Policy (EP) manuscript. Routes — it does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ecopol
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use ecopol workflow for this task
   - Help me apply ecopol workflow to my current project
 name_zh: "《Economic Policy》项目流程"
-description_ar: "استخدمها عند تقرير أي مهارة فرعية ecopol-* تستدعيها تاليًا، أو عند تسلسل عمل المخطوطة من عرض الموضوع إلى مراجعة ما بعد اللجنة لمخطوطة Economic Policy (EP). توجّه — ولا تحلّ محل — المهارات المتخصصة."
 description_zh: "Economic Policy 投稿全流程的总路由：从选题提案、识别与模型、panel 会议到会后修改发表，根据当前阶段指引使用哪个 ecopol-* 子技能。"
 examples_zh:
   - "我准备向 Economic Policy 提案，现在该从哪个子技能开始做？"
   - "我的 EP 论文已经通过 panel 会议了，接下来按流程该做会后回复还是最终版检查？"
-examples_ar:
-  - "استخدم سير عمل Economic Policy لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل Economic Policy على مشروعي الحالي"
 ---
 
 # Economic Policy Workflow Router (ecopol-workflow)

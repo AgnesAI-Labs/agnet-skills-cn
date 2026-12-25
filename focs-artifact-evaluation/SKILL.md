@@ -1,6 +1,5 @@
 ---
 name: "focs-artifact-evaluation"
-name_ar: "تقييم آثار FOCS"
 description: >-
   Use when planning the durable evidence objects around a FOCS (IEEE Symposium on Foundations of Computer Science) paper — a venue with no artifact track where the public arXiv/ECCC full version is the artifact of record, plus proof certificates, checker code, and the IEEE Xplore version's supporting role.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - focs
   - artifact
@@ -18,14 +16,10 @@ examples:
   - Use focs artifact evaluation for this task
   - Help me apply focs artifact evaluation to my current project
 name_zh: "FOCS 产物评估"
-description_ar: "استخدمه عند التخطيط لكائنات الأدلة الدائمة المرتبطة بورقة FOCS (ندوة IEEE لأساسيات علوم الحاسوب) — وهي جهة لا تملك مسارًا للآثار، حيث يكون الإصدار الكامل العام على arXiv/ECCC هو الأثر المرجعي، إلى جانب شهادات البرهان وشيفرة المدقّق والدور الداعم لإصدار IEEE Xplore."
 description_zh: "规划 FOCS 论文周边的可核查证据：该会没有 artifact track，公开的 arXiv 或 ECCC 完整版才是事实上的产物，技能指导整理证明证书、检查代码与 IEEE Xplore 版本的分工。"
 examples_zh:
   - "投 FOCS 的论文需要准备 artifact 吗？该把完整证明和检查脚本放在哪里？"
   - "帮我规划 FOCS 论文的公开完整版、证明证书和 checker 代码"
-examples_ar:
-  - "استخدم تقييم آثار FOCS لهذه المهمة"
-  - "ساعدني في تطبيق تقييم آثار FOCS على مشروعي الحالي"
 ---
 
 # FOCS Artifact Evaluation

@@ -1,6 +1,5 @@
 ---
 name: "performing-brand-monitoring-for-impersonation"
-name_ar: "مراقبة انتحال العلامة التجارية"
 description: >-
   Monitor for brand impersonation attacks across domains, social media, mobile apps, and dark web channels to detect phishing campaigns, fake sites, and unauthorized brand usage targeting your organization.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - brand
   - impersonation
@@ -17,14 +15,10 @@ examples:
   - Use performing brand monitoring for impersonation for this task
   - Help me apply performing brand monitoring for impersonation to my current project
 name_zh: "品牌仿冒监控"
-description_ar: "راقب هجمات انتحال العلامة التجارية عبر النطاقات ووسائل التواصل الاجتماعي وتطبيقات الجوال وقنوات الويب المظلم لاكتشاف حملات التصيّد والمواقع المزيفة والاستخدام غير المصرّح به للعلامة التجارية ضد مؤسستك."
 description_zh: "在域名、社交媒体、移动应用和暗网渠道持续监控品牌仿冒，用 dnstwist 等工具检测域名抢注、假社交账号、仿冒 App、盗用 Logo 和钓鱼站点，及时发现针对组织的品牌滥用与钓鱼活动。"
 examples_zh:
   - "用 dnstwist 找找和公司域名相似的仿冒域名并接入 Certstream 监控新注册"
   - "监控社交媒体和 App 商店里有没有仿冒我们品牌的账号和应用"
-examples_ar:
-  - "استخدم مراقبة انتحال العلامة التجارية لهذه المهمة"
-  - "ساعدني في تطبيق مراقبة انتحال العلامة التجارية على مشروعي الحالي"
 ---
 # Performing Brand Monitoring for Impersonation
 

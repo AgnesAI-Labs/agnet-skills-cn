@@ -1,6 +1,5 @@
 ---
 name: "configuring-tls-1-3-for-secure-communications"
-name_ar: "تهيئة TLS 1.3 للاتصالات الآمنة"
 description: >-
   Configures TLS 1.3 (RFC 8446) on servers, covering cipher suite and key-exchange group selection, and validates the resulting configuration with openssl s_client and testssl.sh. Use when deploying or hardening TLS 1.3 for secure communications, or when testing a server for common TLS misconfigurations and vulnerabilities.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - tls
   - secure
@@ -18,14 +16,10 @@ examples:
   - Use configuring tls 1 3 for secure communications for this task
   - Help me apply configuring tls 1 3 for secure communications to my current project
 name_zh: "TLS 1.3 安全通信配置"
-description_ar: "يكوّن TLS 1.3 (RFC 8446) على الخوادم، ويغطي اختيار مجموعة التشفير ومجموعة تبادل المفاتيح، ويتحقق من التكوين الناتج باستخدام openssl s_client وtestssl.sh. استخدمه عند نشر أو تحصين TLS 1.3 للاتصالات الآمنة، أو عند اختبار خادم بحثاً عن أخطاء إعداد TLS الشائعة والثغرات."
 description_zh: "在服务器上配置 TLS 1.3（RFC 8446），选择密码套件与密钥交换组，并用 openssl s_client 和 testssl.sh 验证加固结果，排查常见 TLS 错误配置和漏洞。"
 examples_zh:
   - "把 nginx 和 Apache 的 TLS 配置升级到 TLS 1.3，并挑选合适的密码套件"
   - "用 testssl.sh 扫一下这台服务器，看看还有没有 TLS 1.1/1.2 或弱加密套件的问题"
-examples_ar:
-  - "استخدم تهيئة TLS 1.3 للاتصالات الآمنة لهذه المهمة"
-  - "ساعدني في تطبيق تهيئة TLS 1.3 للاتصالات الآمنة على مشروعي الحالي"
 ---
 # Configuring TLS 1.3 for Secure Communications
 

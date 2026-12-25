@@ -1,6 +1,5 @@
 ---
 name: c-level-agents
-name_ar: "وكلاء C-level"
 description: >-
   Use when the founder wants a virtual executive team or a /c-level-agents
   command. Lists the 13 C-suite agents and 21 commands and routes multi-role
@@ -11,7 +10,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - level
   - agents
@@ -19,15 +17,11 @@ examples:
   - Use c level agents for this task
   - Help me apply c level agents to my current project
 name_zh: "虚拟高管团队"
-description_ar: "تُستخدم عندما يريد المؤسس فريقًا تنفيذيًا افتراضيًا أو أمر /c-level-agents. تسرد 13 وكيل C-suite و21 أمرًا وتوجّه القرارات متعددة الأدوار."
 description_zh: >-
   通过斜杠命令和角色智能体组成虚拟高管团队，提供 13 个 C-suite 角色与 21 个命令，覆盖董事会会议、CFO/CMO/CPO 评审、office hours 和跨角色决策路由。
 examples_zh:
   - "用虚拟高管团队开一次董事会，讨论要不要裁掉某条产品线"
   - "让 CFO 视角评审一下我们的单位经济和现金流跑道"
-examples_ar:
-  - "استخدم وكلاء C-level لهذه المهمة"
-  - "ساعدني في تطبيق وكلاء C-level على مشروعي الحالي"
 ---
 
 # c-level-agents — Founder-Mode Executive Team

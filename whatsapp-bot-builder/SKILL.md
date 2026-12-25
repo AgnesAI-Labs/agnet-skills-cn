@@ -1,6 +1,5 @@
 ---
 name: whatsapp-bot-builder
-name_ar: "بناء روبوتات WhatsApp"
 description: >-
   Builds WhatsApp bots and integrations using the WhatsApp Business API (Cloud
   API). Use when the user wants to create a WhatsApp bot, send template
@@ -15,7 +14,6 @@ license: Apache-2.0
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - whatsapp
   - bot
@@ -26,15 +24,11 @@ examples:
   - Use whatsapp bot builder for this task
   - Help me apply whatsapp bot builder to my current project
 name_zh: "WhatsApp 机器人开发"
-description_ar: "يبني روبوتات وتكاملات WhatsApp باستخدام WhatsApp Business API (Cloud API). يُستخدم عندما يريد المستخدم إنشاء روبوت WhatsApp، أو إرسال رسائل قوالب، أو التعامل مع الرسائل الواردة، أو بناء قوائم وأزرار تفاعلية، أو معالجة الوسائط، أو أتمتة تواصل العملاء عبر WhatsApp. كلمات التفعيل: whatsapp bot، whatsapp business api، whatsapp integration، whatsapp cloud api، whatsapp template، whatsapp webhook، whatsapp automation، whatsapp chatbot، meta business، whatsapp flows."
 description_zh: >-
   基于官方 WhatsApp Business Cloud API 构建聊天机器人与集成，涵盖账号与 Webhook 配置、模板消息、交互按钮与列表、媒体处理和客户沟通自动化。
 examples_zh:
   - "用 WhatsApp Cloud API 做一个处理客户咨询并发送模板消息的机器人"
   - "配置 WhatsApp Webhook 接收用户消息并返回带按钮的交互回复"
-examples_ar:
-  - "استخدم بناء روبوتات WhatsApp لهذه المهمة"
-  - "ساعدني في تطبيق بناء روبوتات WhatsApp على مشروعي الحالي"
 ---
 
 # WhatsApp Bot Builder

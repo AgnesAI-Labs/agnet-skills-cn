@@ -1,6 +1,5 @@
 ---
 name: "cre-heterogeneity"
-name_ar: "تحليل التباين في CRE"
 description: >-
   Use when designing or writing heterogeneity analysis for a 《中国农村经济》 manuscript. Enforces rural-relevant cut dimensions and theoretical-justification discipline.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cre
   - heterogeneity
@@ -17,14 +15,10 @@ examples:
   - Use cre heterogeneity for this task
   - Help me apply cre heterogeneity to my current project
 name_zh: "《中国农村经济》异质性分析"
-description_ar: "استخدمه عند تصميم أو كتابة تحليل التباين لمخطوطة في 《中国农村经济》. يفرض أبعاد قطع ذات صلة ريفية وانضباط التبرير النظري."
 description_zh: "为《中国农村经济》稿件设计或撰写异质性分析，按农户禀赋与经营特征、要素市场约束、区域制度环境、政策时间窗、村庄特征等三农相关维度切分，每个维度至少两个子样本并给出理论依据。"
 examples_zh:
   - "审稿人要求补异质性，按《中国农村经济》偏好该怎么切农户维度？"
   - "帮我用土地规模和兼业类型做异质性分析并写清理论依据"
-examples_ar:
-  - "استخدم تحليل التباين في CRE لهذه المهمة"
-  - "ساعدني في تطبيق تحليل التباين في CRE على مشروعي الحالي"
 ---
 
 # 异质性分析（cre-heterogeneity）

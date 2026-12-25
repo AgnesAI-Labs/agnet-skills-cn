@@ -1,23 +1,17 @@
 ---
 name: spring-security
-name_ar: "Spring Security"
 name_zh: "Spring Security 配置"
-description_ar: "هيّئ واختبر وراجع Spring Security 6/7 في تطبيقات Spring Boot 3/4: SecurityFilterChain lambda DSL، وأمن المنهج، وخادم موارد OAuth2 مع JWT، وتسجيل الدخول OIDC، وCSRF/CORS، وترميز كلمات المرور، والرؤوس، وحماية actuator، واختبارات أمان MockMvc. استخدمه عند إضافة المصادقة والتفويض أو تدقيقهما."
 description: "Configure, test and review Spring Security 6/7 in Spring Boot 3/4 apps: SecurityFilterChain lambda DSL, method security, OAuth2 resource server with JWT, OIDC login, CSRF/CORS, password encoding, headers, actuator protection, and MockMvc security tests. Use when adding or auditing authentication and authorization."
 description_zh: "在 Spring Boot 3/4 中配置、测试与评审 Spring Security 6/7：SecurityFilterChain lambda DSL、方法级安全、OAuth2 资源服务器与 JWT、OIDC 登录、CSRF/CORS、密码编码与 MockMvc 安全测试。加或审计认证授权时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Set up JWT resource server security"
   - "Test the security chain with MockMvc"
 examples_zh:
   - "配好 JWT 资源服务器的安全链"
   - "用 MockMvc 测一下安全配置"
-examples_ar:
-  - "أعدّ أمان خادم موارد JWT"
-  - "اختبر سلسلة الأمان باستخدام MockMvc"
 author: GitHub
 version: 1.0.0
 tags:

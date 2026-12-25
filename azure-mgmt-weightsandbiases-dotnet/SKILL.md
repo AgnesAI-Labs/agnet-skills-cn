@@ -1,23 +1,17 @@
 ---
 name: azure-mgmt-weightsandbiases-dotnet
-name_ar: "Azure Weights & Biases (.NET)"
 name_zh: "W&B Azure 资源管理"
-description_ar: "Azure Weights & Biases SDK لـ .NET. تتبع تجارب ML وإدارة النماذج عبر Azure Marketplace. يُستخدم لإنشاء مثيلات W&B وإدارة SSO وتكامل السوق ومراقبة ML. التشغيلات: «Weights and Biases» و«W&B» و«WeightsAndBiases» و«ML experiment tracking» و«model registry» و«experiment management» و«wandb»."
 description: "Azure Weights & Biases SDK for .NET. ML experiment tracking and model management via Azure Marketplace. Use for creating W&B instances, managing SSO, marketplace integration, and ML observability. Triggers: \"Weights and Biases\", \"W&B\", \"WeightsAndBiases\", \"ML experiment tracking\", \"model registry\", \"experiment management\", \"wandb\"."
 description_zh: "Weights & Biases .NET SDK：经 Azure Marketplace 部署和管理 W&B ML 实验追踪实例，覆盖 SSO、市场集成与 ML 可观测。在 Azure 上开通 W&B 时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 examples:
   - "Deploy a W&B instance via Azure Marketplace"
   - "Configure SSO for our Weights and Biases setup"
 examples_zh:
   - "经 Azure Marketplace 部署一个 W&B 实例"
   - "给我们的 W&B 配置单点登录"
-examples_ar:
-  - "انشر مثيل W&B عبر Azure Marketplace"
-  - "هيّئ SSO لإعداد Weights and Biases لدينا"
 author: Microsoft
 version: 1.0.0
 tags:

@@ -1,6 +1,5 @@
 ---
 name: "icassp-writing-style"
-name_ar: "أسلوب كتابة ICASSP"
 description: >-
   Use when revising an ICASSP paper into the IEEE two-column four-page house style — leading with the signal-processing contribution and mechanism, naming the task-matched metric on the first page, compressing method and results into 4+1 pages without a reviewed appendix, and writing math-forward claims that survive a subfield-expert reviewer.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - icassp
   - style
@@ -17,14 +15,10 @@ examples:
   - Use icassp writing style for this task
   - Help me apply icassp writing style to my current project
 name_zh: "ICASSP 写作规范"
-description_ar: "استخدمه عند مراجعة ورقة ICASSP إلى أسلوب المؤسسة ذي العمودين وأربع صفحات في IEEE — البدء بمساهمة معالجة الإشارات وآليتها، وتسمية المقياس المطابق للمهمة في الصفحة الأولى، وضغط المنهج والنتائج في 4+1 صفحات دون ملحق مراجَع، وكتابة ادعاءات رياضية تصمد أمام مراجع خبير في المجال الفرعي."
 description_zh: "把稿件改写成 ICASSP 的 IEEE 双栏四页风格：首页就讲清信号处理贡献与机理、尽早写出任务匹配的指标（WER、SI-SDR、EER、PSNR 等），在没有评审附录的情况下把方法和结果压进 4+1 页，并让数学表述经得起子领域专家审稿。"
 examples_zh:
   - "帮我把这篇 ICASSP 稿件的前言改得更像信号处理论文，第一页就点出贡献和指标"
   - "ICASSP 只有四页，我的方法和实验怎么压缩才能不丢掉机理说明？"
-examples_ar:
-  - "استخدم أسلوب كتابة ICASSP لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب كتابة ICASSP على مشروعي الحالي"
 ---
 
 # ICASSP Writing Style

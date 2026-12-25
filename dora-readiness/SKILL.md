@@ -1,6 +1,5 @@
 ---
 name: dora-readiness
-name_ar: "جاهزية DORA"
 description: >-
   Use when a bank, payment or e-money institution, investment firm, insurer,
   crypto-asset service provider or fund manager in the EU faces DORA (Regulation
@@ -16,7 +15,6 @@ license: MIT
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 tags:
   - dora
   - readiness
@@ -24,15 +22,11 @@ examples:
   - Use dora readiness for this task
   - Help me apply dora readiness to my current project
 name_zh: "DORA 合规就绪评估"
-description_ar: "استخدمها عندما تواجه مؤسسة مصرفية أو مدفوعات أو نقود إلكترونية أو استثمار أو تأمين أو مزوّد أصول مشفرة أو مدير صندوق في الاتحاد الأوروبي DORA (اللائحة 2022/2554، قانون المرونة التشغيلية الرقمية) — هل انقطاع ICT أو حادث سيبراني جسيم، ومتى تستحق التقارير الأولية (4h/24h) والمتوسطة (72h) والنهائية، بما في ذلك عطلات نهاية الأسبوع؛ وسجل المعلومات؛ وعقود ICT أو السحابة التي تفتقد حقوق التدقيق أو خطط الخروج أو شروط المادة 30 الأخرى؛ والنطاق والإطار المبسّط للشركات الصغيرة. ليست لمقاييس DORA DevOps. ثلاثة سكربتات حتمية بمواد مستشهد بها."
 description_zh: >-
   面向欧盟金融机构，依据 DORA 法规判断 ICT 事故是否构成重大事件、计算 4h/24h/72h 报告时限，并检查信息登记册与 ICT 云合同条款。
 examples_zh:
   - "我们银行发生了云服务中断，帮我判断是否属于 DORA 重大 ICT 事故"
   - "检查我们和云厂商的合同是否满足 DORA 第 30 条的审计权和退出计划要求"
-examples_ar:
-  - "استخدم جاهزية DORA لهذه المهمة"
-  - "ساعدني في تطبيق جاهزية DORA على مشروعي الحالي"
 ---
 
 # DORA Readiness

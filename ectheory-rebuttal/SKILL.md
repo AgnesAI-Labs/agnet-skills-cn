@@ -1,6 +1,5 @@
 ---
 name: "ectheory-rebuttal"
-name_ar: "رد Econometric Theory"
 description: >-
   Use when an Econometric Theory (ET) decision letter arrives and a response strategy and letter are needed — handling proof-checking referee objections, fixing assumptions and gaps, and using the online Supplement, then writing a point-by-point response. It structures the revision, not the proofs themselves.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ectheory
   - rebuttal
@@ -17,14 +15,10 @@ examples:
   - Use ectheory rebuttal for this task
   - Help me apply ectheory rebuttal to my current project
 name_zh: "《Econometric Theory》审稿回复"
-description_ar: "استخدمها عندما تصل رسالة قرار Econometric Theory (ET) وتحتاج إلى استراتيجية رد وخطاب — التعامل مع اعتراضات المحكّمين المتعلقة بفحص البراهين، وتصحيح الافتراضات والثغرات، واستخدام الملحق الإلكتروني، ثم كتابة رد نقطة بنقطة. تهيكل المراجعة، لا البراهين نفسها."
 description_zh: "收到 Econometric Theory 决定信后规划修改与回复：应对审稿人对假设和证明步骤的质疑、修补定理缺口、利用在线补充材料，并撰写逐条回复信。"
 examples_zh:
   - "Econometric Theory 给了大修，审稿人质疑我的假设和证明步骤，帮我规划回复和修改"
   - "两位审稿人对证明修改的要求有冲突，按 ET 的处理惯例我该怎么排优先级并写 response？"
-examples_ar:
-  - "استخدم رد Econometric Theory لهذه المهمة"
-  - "ساعدني في تطبيق رد Econometric Theory على مشروعي الحالي"
 ---
 
 # Rebuttal & Revision (ectheory-rebuttal)

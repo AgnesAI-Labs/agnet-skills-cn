@@ -1,6 +1,5 @@
 ---
 name: "pubar-review-process"
-name_ar: "عملية المراجعة في PAR"
 description: >-
   Use when you need to understand how Public Administration Review (PAR) evaluates a manuscript — double-blind review, desk screening for fit/scope/practice-relevance, the reject / major / minor / accept decision spectrum, the role of Evidence for Practice, and the article types. Sets expectations and shapes the paper to survive review; it does not contact editors.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - pubar
   - review
@@ -18,14 +16,10 @@ examples:
   - Use pubar review process for this task
   - Help me apply pubar review process to my current project
 name_zh: "《Public Administration Review》审稿流程"
-description_ar: "استخدمه عندما تحتاج إلى فهم كيفية تقييم Public Administration Review (PAR) للمخطوطة — المراجعة المزدوجة التعمية، والفحص المكتبي للملاءمة/النطاق/الصلة بالممارسة، وطيف القرارات (رفض / تعديل كبير / تعديل بسيط / قبول)، ودور Evidence for Practice، وأنواع المقالات. يضبط التوقعات ويصوغ الورقة لتجاوز المراجعة؛ ولا يتواصل مع المحررين."
 description_zh: "了解《Public Administration Review》（PAR）如何评估稿件：双盲评审、对契合度、范围和实践相关性的初审筛查、拒绝/大修/小修/录用的决定谱、实践启示部分的角色以及稿件类型。帮助设定预期并让论文经得起评审，不负责联系编辑。"
 examples_zh:
   - "投稿前帮我按 PAR 的初审标准做一次风险筛查，看看会不会因实践相关性不足被拒"
   - "帮我理解《公共行政评论》的决定信，以及 Evidence for Practice 在评审中的作用"
-examples_ar:
-  - "استخدم عملية المراجعة في PAR لهذه المهمة"
-  - "ساعدني في تطبيق عملية المراجعة في PAR على مشروعي الحالي"
 ---
 
 # Review Process (pubar-review-process)

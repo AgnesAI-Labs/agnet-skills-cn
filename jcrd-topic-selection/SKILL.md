@@ -1,6 +1,5 @@
 ---
 name: "jcrd-topic-selection"
-name_ar: "اختيار الموضوع — JCRD"
 description: >-
   在为一份计算机学科中文稿件判断是否投《计算机研究与发展》(Journal of Computer Research and Development, JCRD)、以及投常规栏目还是对口专题时调用。覆盖本刊征稿范围与稿件类型匹配、专题(special topic)组稿机制与当期专题主题对接、综述与原创的形态选择、与姊妹刊（计算机学报、软件学报、自动化学报、电子学报、计算机科学）的选路，以及专题客座编辑与截稿时间表的核对。适用于在动笔前判断选题与栏目定位、把工作放到最匹配的落点以提高录用概率的场景。
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jcrd
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use jcrd topic selection for this task
   - Help me apply jcrd topic selection to my current project
 name_zh: "《计算机研究与发展》选题定位"
-description_ar: "استخدمها عند تقرير إرسال مخطوطة حاسوبية صينية إلى Journal of Computer Research and Development (JCRD)، وهل تُقدَّم للقسم العادي أم لموضوع خاص مطابق. تغطي مطابقة نطاق المجلة وأنواع المخطوطات، وآلية تجميع المواضيع الخاصة (special topic) وربطها بموضوع العدد الحالي، واختيار شكل المراجعة أو العمل الأصلي، واختيار المسار بين المجلات الشقيقة (计算机学报، 软件学报، 自动化学报، 电子学报، 计算机科学)، والتحقق من المحرر الضيف والجدول الزمني للموضوع الخاص. مناسبة لتحديد الموضوع وتحديد موقع القسم قبل البدء بالكتابة، ووضع العمل في المنفذ الأنسب لرفع احتمال القبول."
 description_zh: "判断计算机学科中文稿件是否投《计算机研究与发展》，以及走常规栏目还是对口专题：匹配征稿范围与稿件类型，理解专题组稿机制与当期主题，在综述和原创之间取舍，并与计算机学报、软件学报、自动化学报、电子学报等姊妹刊比较落点、核对专题截稿时间表。"
 examples_zh:
   - "我这篇中文计算机视觉论文该投《计算机研究与发展》的常规栏目还是一个对口的专题？"
   - "帮我比较一下这篇系统结构的稿子投 JCRD、计算机学报还是软件学报更合适"
-examples_ar:
-  - "استخدم اختيار الموضوع — JCRD لهذه المهمة"
-  - "ساعدني في تطبيق اختيار الموضوع — JCRD على مشروعي الحالي"
 ---
 
 # 《计算机研究与发展》选题与栏目定位 (JCRD Topic Selection)

@@ -1,8 +1,6 @@
 ---
 name: azure-appconfiguration-py
-name_ar: "Azure App Configuration (Python)"
 name_zh: "Azure 应用配置 Python"
-description_ar: "Azure App Configuration SDK لـ Python. يُستخدم لإدارة الإعداد المركزية وأعلام الميزات والإعدادات الديناميكية. التشغيلات: «azure-appconfiguration» و«AzureAppConfigurationClient» و«feature flags» و«configuration» و«key-value settings»."
 description: |-
   Azure App Configuration SDK for Python. Use for centralized configuration management, feature flags, and dynamic settings.
   Triggers: "azure-appconfiguration", "AzureAppConfigurationClient", "feature flags", "configuration", "key-value settings".
@@ -10,16 +8,12 @@ description_zh: "Azure App Configuration Python SDK：集中配置管理、特�
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Load feature flags in Python"
   - "Set up dynamic configuration refresh"
 examples_zh:
   - "在 Python 里加载特性开关"
   - "配置一下动态刷新"
-examples_ar:
-  - "حمّل أعلام الميزات في Python"
-  - "أعد تحديث الإعداد الديناميكي"
 author: Microsoft
 version: 1.0.0
 tags:

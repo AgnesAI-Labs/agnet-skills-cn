@@ -1,6 +1,5 @@
 ---
 name: "jmsc-managerial-insights"
-name_ar: "الرؤى الإدارية — 管理科学学报"
 description: >-
   Use when deriving managerial insights for a 《管理科学学报》 (Journal of Management Sciences in China) manuscript — translating proven propositions and numerical findings into actionable decision rules tied to model parameters. Insights must follow from the model, NOT be policy slogans like "加强完善推进". Use near the end of the analytical pipeline.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jmsc
   - managerial
@@ -18,14 +16,10 @@ examples:
   - Use jmsc managerial insights for this task
   - Help me apply jmsc managerial insights to my current project
 name_zh: "《管理科学学报》管理启示"
-description_ar: "استخدمها عند استنباط رؤى إدارية لمخطوطة 《管理科学学报》 (Journal of Management Sciences in China) — بترجمة الاقتراحات المبرهنة والنتائج العددية إلى قواعد قرار قابلة للتطبيق مرتبطة بمعلمات النموذج. يجب أن تتبع الرؤى النموذج، لا أن تكون شعارات سياسية مثل «加强完善推进». استخدمها قرب نهاية خط الأنابيب التحليلي."
 description_zh: "把《管理科学学报》稿件中已证明的命题和数值结果转成可执行的决策规则：每条管理启示都要绑定模型参数和具体条件，而不是“加强完善推进”式的政策口号。"
 examples_zh:
   - "帮我把命题 3 的比较静态结论写成一条可操作的管理启示"
   - "审稿人说我的管理启示和模型脱节，帮我改成带参数区间的决策规则"
-examples_ar:
-  - "استخدم الرؤى الإدارية — 管理科学学报 لهذه المهمة"
-  - "ساعدني في تطبيق الرؤى الإدارية — 管理科学学报 على مشروعي الحالي"
 ---
 
 # 管理启示（jmsc-managerial-insights）

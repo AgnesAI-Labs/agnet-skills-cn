@@ -1,6 +1,5 @@
 ---
 name: "hunting-for-suspicious-scheduled-tasks"
-name_ar: "صيد المهام المجدولة المشبوهة"
 description: >-
   Hunts for adversary persistence and execution via Windows scheduled tasks (T1053.005) by analyzing Security Event ID 4698 task-creation events, suspicious task properties, and unusual execution patterns from schtasks.exe/at.exe. Use after detecting schtasks or at.exe in process creation logs, during incident response to enumerate persistence on compromised hosts, or when Event ID 4698 fires for an unusual task.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - suspicious
   - scheduled
@@ -18,14 +16,10 @@ examples:
   - Use hunting for suspicious scheduled tasks for this task
   - Help me apply hunting for suspicious scheduled tasks to my current project
 name_zh: "可疑计划任务排查"
-description_ar: "يصطاد ثبات الخصم وتنفيذه عبر المهام المجدولة في Windows (T1053.005) بتحليل أحداث إنشاء المهام Security Event ID 4698 وخصائص المهام المشبوهة وأنماط التنفيذ غير المعتادة من schtasks.exe/at.exe. استخدمه بعد اكتشاف schtasks أو at.exe في سجلات إنشاء العمليات، أو أثناء الاستجابة للحوادث لتعداد الثبات على مضيفات مخترقة، أو عندما يُطلق Event ID 4698 لمهمة غير معتادة."
 description_zh: "通过分析安全事件 ID 4698 的任务创建事件、可疑任务属性以及 schtasks.exe/at.exe 的异常执行模式，狩猎基于 Windows 计划任务的持久化与执行行为（T1053.005）。"
 examples_zh:
   - "从 4698 事件里找指向 System32 之外路径、由普通用户创建的计划任务"
   - "进程创建日志里出现 schtasks.exe 后，帮我顺藤摸瓜枚举它创建的计划任务和触发条件"
-examples_ar:
-  - "استخدم صيد المهام المجدولة المشبوهة لهذه المهمة"
-  - "ساعدني في تطبيق صيد المهام المجدولة المشبوهة على مشروعي الحالي"
 ---
 
 # Hunting for Suspicious Scheduled Tasks

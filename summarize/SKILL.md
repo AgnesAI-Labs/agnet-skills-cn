@@ -1,23 +1,17 @@
 ---
 name: summarize
-name_ar: "التلخيص"
 name_zh: "内容摘要转写"
-description_ar: "لخّص أو فرّغ عناوين URL وفيديوهات YouTube والفيديوهات والبودكاست والمقالات والنصوص المفرّغة وملفات PDF والملفات المحلية."
 description: Summarize or transcribe URLs, YouTube/videos, podcasts, articles, transcripts, PDFs, and local files.
 description_zh: "用快速 CLI 摘要或转写 URL、YouTube/视频、播客、文章、转写稿、PDF 与本地文件。需要快速提炼内容要点时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Summarize this YouTube video"
   - "Summarize this PDF report"
 examples_zh:
   - "总结一下这个 YouTube 视频"
   - "把这份 PDF 报告摘要一下"
-examples_ar:
-  - "لخّص فيديو YouTube هذا"
-  - "لخّص تقرير PDF هذا"
 author: OpenClaw
 version: 1.0.0
 tags:

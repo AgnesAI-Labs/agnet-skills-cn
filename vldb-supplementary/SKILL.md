@@ -1,6 +1,5 @@
 ---
 name: "vldb-supplementary"
-name_ar: "المواد التكميلية في PVLDB"
 description: >-
   Use when deciding what lives outside a PVLDB paper's page budget, covering the rule that appendices count against the limit, the extended technical report on arXiv under single-blind review, proof and algorithm placement, artifact repositories as the extra-results home, and keeping the paper self-contained for VLDB reviewers.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - vldb
   - supplementary
@@ -17,14 +15,10 @@ examples:
   - Use vldb supplementary for this task
   - Help me apply vldb supplementary to my current project
 name_zh: "VLDB 补充材料"
-description_ar: "يُستخدم عند تحديد ما يقع خارج ميزانية صفحات ورقة PVLDB، ويغطي قاعدة أن الملاحق تُحتسب ضمن الحد، والتقرير الفني الموسّع على arXiv في ظل المراجعة أحادية التعمية، ومكان البراهين والخوارزميات، ومستودعات المنتجات المرافقة بوصفها موطن النتائج الإضافية، وإبقاء الورقة مكتفية ذاتيًا لمراجعي VLDB."
 description_zh: "决定 PVLDB 论文页数预算之外的东西往哪放：附录和致谢都计入 12/8/6 页限制，没有单独的补充材料上传通道；技能会指导把扩展技术报告放 arXiv、安排证明和算法位置、用产物仓库承载额外结果，并保证正文对 VLDB 审稿人自包含。"
 examples_zh:
   - "我的 PVLDB 论文附录超页了，除了 arXiv 技术报告还能把证明放哪？"
   - "VLDB 论文页数不够，哪些内容能移出 PDF 又不影响审稿？"
-examples_ar:
-  - "استخدم المواد التكميلية في PVLDB لهذه المهمة"
-  - "ساعدني في تطبيق المواد التكميلية في PVLDB على مشروعي الحالي"
 ---
 
 # VLDB Supplementary

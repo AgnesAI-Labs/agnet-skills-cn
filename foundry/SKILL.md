@@ -1,6 +1,5 @@
 ---
 name: foundry
-name_ar: "تطوير عقود Solidity بـ Foundry"
 description: >-
   Foundry is a command-line toolkit for Ethereum smart-contract development:
   forge compiles, tests, fuzzes and deploys Solidity contracts, cast calls
@@ -15,7 +14,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - solidity
   - ethereum
@@ -26,15 +24,11 @@ examples:
   - Use foundry for this task
   - Help me apply foundry to my current project
 name_zh: "Foundry 智能合约开发"
-description_ar: "Foundry هي مجموعة أدوات سطر أوامر لتطوير العقود الذكية على Ethereum: يترجم forge ويختبر ويدهس وينشر عقود Solidity، ويستدعي cast العقود ويرسل المعاملات، ويشغّل anvil عقدة محلية، وchisel هو REPL لـ Solidity. استخدمه عندما يطلب المستخدم إعداد مشروع Foundry، أو كتابة اختبارات وحدة أو اختبارات دهس لـ Solidity، أو تفريع الشبكة الرئيسية في اختبار، أو النشر باستخدام forge script، أو التحقق من عقد على Etherscan، أو تتبع الغاز باستخدام forge snapshot، أو قراءة حالة السلسلة وكتابتها باستخدام cast."
 description_zh: >-
   使用 Foundry 工具链开发以太坊智能合约：forge 编译、测试、模糊测试、部署和验证，cast 调用合约与查询链上状态，anvil 启动本地节点，chisel 提供 Solidity REPL。
 examples_zh:
   - "用 Foundry 初始化一个 Solidity 项目，并给代币合约写单元测试和模糊测试"
   - "在本地 anvil 节点 fork 主网，用 cast 读取某个合约的状态"
-examples_ar:
-  - "استخدم تطوير عقود Solidity بـ Foundry لهذه المهمة"
-  - "ساعدني في تطبيق تطوير عقود Solidity بـ Foundry على مشروعي الحالي"
 ---
 
 # Foundry — Blazing Fast Ethereum Development Toolkit

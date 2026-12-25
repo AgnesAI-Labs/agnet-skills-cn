@@ -1,6 +1,5 @@
 ---
 name: "sensys-workflow"
-name_ar: "سير عمل SenSys"
 description: >-
   Use when planning a SenSys campaign against the two-deadline calendar — deciding which deadline to target and which edition it feeds, backward-scheduling so energy campaigns and long-term deployments finish before freeze, budgeting time for the resubmission-with-revision path, and sequencing fit, building, writing, and submission.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - sensys
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use sensys workflow for this task
   - Help me apply sensys workflow to my current project
 name_zh: "SenSys 项目流程"
-description_ar: "يُستخدم عند تخطيط حملة SenSys وفق تقويم الموعدين النهائيين — تحديد الموعد المستهدف وأي طبعة يغذّيه، والجدولة العكسية بحيث تنتهي حملات الطاقة والنشر طويلة الأمد قبل التجميد، وتخصيص وقت لمسار إعادة التقديم مع المراجعة، وترتيب الملاءمة والبناء والكتابة والتقديم."
 description_zh: "围绕 SenSys 双截稿日历规划投稿节奏，决定目标截稿轮次与对应届次，倒排能耗实验和长期部署的完成时间，为第二截稿修改重投预留缓冲，并安排选题、构建、写作与提交顺序。"
 examples_zh:
   - "帮我按 SenSys 的双截稿日历倒排项目计划"
   - "SenSys 投稿选了第二截稿，帮我安排能耗实验和长期部署的时间"
-examples_ar:
-  - "استخدم سير عمل SenSys لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل SenSys على مشروعي الحالي"
 ---
 
 # SenSys Workflow

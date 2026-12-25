@@ -1,6 +1,5 @@
 ---
 name: render
-name_ar: "Render"
 description: >-
   Deploys web apps, APIs, static sites, workers, cron jobs and Postgres on
   Render, the cloud platform configured through a render.yaml Blueprint. Use
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - paas
   - deployment
@@ -24,15 +22,11 @@ examples:
   - Use render for this task
   - Help me apply render to my current project
 name_zh: "Render 云平台部署"
-description_ar: "ينشر تطبيقات الويب وواجهات API والمواقع الثابتة والعاملين ومهام cron وPostgres على منصة Render السحابية المهيأة عبر مخطط render.yaml. يُستخدم عندما يطلب المستخدم استضافة تطبيق على Render، أو كتابة أو إصلاح render.yaml، أو ربط متغيرات البيئة بين الخدمات، أو إعداد النشر التلقائي من Git، أو التوسع التلقائي، أو إضافة نطاق مخصص، أو تشغيل النشر عبر Render API أو CLI."
 description_zh: >-
   在 Render 云平台部署 Web 应用、API、静态站点、后台任务、定时任务和 Postgres，通过 render.yaml Blueprint 配置服务、环境变量、自动部署、扩缩容和自定义域名。
 examples_zh:
   - "帮我把这个 Node 后端、React 前端和 Postgres 部署到 Render 上"
   - "Render 部署报 no open ports detected，帮我检查 render.yaml"
-examples_ar:
-  - "استخدم Render لهذه المهمة"
-  - "ساعدني في تطبيق Render على مشروعي الحالي"
 ---
 
 # Render — Cloud Application Platform

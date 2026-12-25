@@ -1,6 +1,5 @@
 ---
 name: "chi-artifact-evaluation"
-name_ar: "تقييم مخرجات CHI"
 description: >-
   Use when packaging the artifacts behind an ACM CHI paper — prototypes, study instruments, codebooks, datasets, analysis code — for anonymous review scrutiny and for post-acceptance archival release, in a venue with no formal artifact-evaluation committee doing it for you.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - chi
   - artifact
@@ -18,14 +16,10 @@ examples:
   - Use chi artifact evaluation for this task
   - Help me apply chi artifact evaluation to my current project
 name_zh: "ACM CHI 产物评估"
-description_ar: "تُستخدم عند تجهيز المخرجات وراء ورقة ACM CHI — النماذج الأولية وأدوات الدراسة وكتب الأكواد ومجموعات البيانات وكود التحليل — لتدقيق المراجعة المجهولة وللإصدار الأرشيفي بعد القبول، في جهة لا توجد فيها لجنة تقييم مخرجات رسمية تفعل ذلك عنك."
 description_zh: "为 ACM CHI 论文整理原型、研究工具、编码手册、数据集和分析代码等支撑材料，既满足匿名审查时的可审查需求，也便于录用后归档发布；CHI 不设正式产物评估委员会，因此需自行按高标准打包。"
 examples_zh:
   - "帮我把 CHI 论文的原型、访谈编码手册和数据整理成匿名可审查的归档"
   - "CHI 没有正式的产物评估委员会，论文里的代码和数据该怎么打包发布？"
-examples_ar:
-  - "استخدم تقييم مخرجات CHI لهذه المهمة"
-  - "ساعدني في تطبيق تقييم مخرجات CHI على مشروعي الحالي"
 ---
 
 # CHI Artifact Evaluation

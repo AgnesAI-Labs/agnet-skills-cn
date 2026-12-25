@@ -1,6 +1,5 @@
 ---
 name: percy
-name_ar: "Percy"
 description: >-
   When the user wants to perform visual testing with automated screenshot
   comparison using Percy by BrowserStack. Also use when the user mentions
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - visual-testing
   - screenshots
@@ -24,15 +22,11 @@ examples:
   - Use percy for this task
   - Help me apply percy to my current project
 name_zh: "Percy 视觉测试"
-description_ar: "عندما يريد المستخدم إجراء اختبار بصري بمقارنة لقطات شاشة آلية باستخدام Percy من BrowserStack. استخدمه أيضًا عندما يذكر المستخدم «percy» أو «visual testing» أو «screenshot comparison» أو «visual diff» أو «percy snapshot» أو «BrowserStack visual». للاختبار البصري الخاص بـ Storybook، راجع chromatic."
 description_zh: >-
   使用 BrowserStack Percy 做自动化截图对比的视觉测试，支持 Cypress、Playwright、Selenium 和 Storybook 集成，可配置响应式宽度、管理视觉基线并接入 CI 检查。适用于前端页面和组件的视觉回归测试。
 examples_zh:
   - "给 Playwright 测试接入 Percy 做页面截图对比"
   - "配置 Percy 在多宽度的响应式视口下截图"
-examples_ar:
-  - "استخدم Percy لهذه المهمة"
-  - "ساعدني في تطبيق Percy على مشروعي الحالي"
 ---
 
 # Percy

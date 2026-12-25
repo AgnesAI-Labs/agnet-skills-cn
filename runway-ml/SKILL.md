@@ -1,6 +1,5 @@
 ---
 name: runway-ml
-name_ar: "Runway ML"
 description: >-
   Runway ML API generates and edits AI video and images from text, images or
   video, with models such as Gen-4.5, Gen-4 Turbo and Aleph 2.0. Use when
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - runway
   - video-generation
@@ -24,15 +22,11 @@ examples:
   - Use runway ml for this task
   - Help me apply runway ml to my current project
 name_zh: "Runway 视频生成"
-description_ar: "تولّد وتحرّر Runway ML API فيديو وصور AI من نص أو صور أو فيديو، بنماذج مثل Gen-4.5 وGen-4 Turbo وAleph 2.0. يُستخدم عند توليد فيديو من مطالبة أو صورة ثابتة، أو تحرير مقطع بفيديو-إلى-فيديو، أو أتمتة خطوط B-roll أو الإعلانات المنتجية، أو استقصاء مهام Runway من Python أو Node.js."
 description_zh: >-
   通过 Runway ML API 用文本、图像或视频生成和编辑 AI 视频与图片，支持 Gen-4.5、Gen-4 Turbo、Aleph 2.0 等模型，可用 Python 或 Node.js 轮询任务结果。
 examples_zh:
   - "用 Runway 把这张产品照片生成一段广告视频"
   - "用 Aleph 2.0 把这个视频片段做一次视频转视频编辑"
-examples_ar:
-  - "استخدم Runway ML لهذه المهمة"
-  - "ساعدني في تطبيق Runway ML على مشروعي الحالي"
 ---
 
 # Runway ML API

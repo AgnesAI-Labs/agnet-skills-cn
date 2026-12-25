@@ -1,6 +1,5 @@
 ---
 name: "ectheory-literature-positioning"
-name_ar: "أدبيات Econometric Theory"
 description: >-
   Use to stake an Econometric Theory (ET) contribution against the existing theory frontier — which assumptions you weaken, which limit result you generalize, what was previously unproven — using APA author-date citations, not a standalone literature survey.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ectheory
   - literature
@@ -18,14 +16,10 @@ examples:
   - Use ectheory literature positioning for this task
   - Help me apply ectheory literature positioning to my current project
 name_zh: "《Econometric Theory》文献定位"
-description_ar: "استخدمها لتأكيد إسهام Econometric Theory (ET) مقابل حدود النظرية القائمة — أي الافتراضات تضعف، وأي نتيجة حدّية تعمّم، وما لم يكن مثبتًا سابقًا — باستشهادات APA مؤلف-تاريخ، لا مسح أدبيات مستقل."
 description_zh: "把 Econometric Theory 论文的贡献锚定在现有理论前沿：说明你削弱了哪些假设、推广了哪个极限结果、此前什么尚未证明，并按 APA 作者-年份体例在引言中完成定理对定理的定位。"
 examples_zh:
   - "帮我写这篇 Econometric Theory 论文的定位段落：我的正则条件比前人弱在哪里"
   - "审稿人可能说这是某经典结论的特例，帮我按 ET 的 APA 作者-年份引用规范梳理文献对比"
-examples_ar:
-  - "استخدم أدبيات Econometric Theory لهذه المهمة"
-  - "ساعدني في تطبيق أدبيات Econometric Theory على مشروعي الحالي"
 ---
 
 # Literature Positioning (ectheory-literature-positioning)

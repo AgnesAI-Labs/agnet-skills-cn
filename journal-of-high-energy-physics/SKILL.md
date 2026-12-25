@@ -1,6 +1,5 @@
 ---
 name: "journal-of-high-energy-physics"
-name_ar: "دليل التقديم إلى مجلة فيزياء الطاقة العالية (JHEP)"
 description: >-
   Use when targeting Journal of High Energy Physics (JHEP) or deciding whether a high-energy physics manuscript fits this author-formatted, open-access SISSA/Springer venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - high
@@ -19,14 +17,10 @@ examples:
   - Use journal of high energy physics for this task
   - Help me apply journal of high energy physics to my current project
 name_zh: "《Journal of High Energy Physics》期刊匹配"
-description_ar: "استخدم هذه المهارة عند استهداف مجلة فيزياء الطاقة العالية (JHEP) أو عند تحديد ما إذا كانت مخطوطة في فيزياء الطاقة العالية تناسب منصة SISSA/Springer هذه المفتوحة الوصول والتي ينسّق المؤلفون تنسيقها تناسب هذه المجلة. تضمّن ملاءمة المجلة، وصياغة الإطار، ومعيار المنهج والأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، ومبادئ الرفض المكتبي."
 description_zh: "判断高能物理论文是否契合 Journal of High Energy Physics（JHEP）的开放获取、作者自主排版定位，覆盖形式与弦论、量子场论、粒子唯象、对撞机实验及宇宙引力交叉方向，强调正确性、完整性与技术深度，并提示投稿前复核。"
 examples_zh:
   - "这篇弦论唯象的稿子适合 Journal of High Energy Physics 吗？"
   - "投 JHEP 前检查作者自主排版格式和完整性要求"
-examples_ar:
-  - "استخدم دليل التقديم إلى مجلة فيزياء الطاقة العالية (JHEP) لهذه المهمة"
-  - "ساعدني في تطبيق دليل التقديم إلى مجلة فيزياء الطاقة العالية (JHEP) على مشروعي الحالي"
 ---
 
 # Journal of High Energy Physics (journal-of-high-energy-physics)

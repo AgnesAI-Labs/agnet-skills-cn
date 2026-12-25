@@ -1,6 +1,5 @@
 ---
 name: "corl-review-process"
-name_ar: "عملية مراجعة CoRL"
 description: >-
   Use when reasoning about how CoRL reviews a paper — the OpenReview double-anonymous pipeline, reviewer/AC/SAC hierarchy, rubric scoring with weak accept as the acceptance threshold, the first-round rejection gate before rebuttal, the reviewer-AC discussion window, decision meetings, and public reviews for accepted papers.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - corl
   - review
@@ -18,14 +16,10 @@ examples:
   - Use corl review process for this task
   - Help me apply corl review process to my current project
 name_zh: "CoRL 审稿流程"
-description_ar: "استخدمه عند التفكير في كيفية مراجعة CoRL لورقة — خط OpenReview المزدوج التعمية، وهرمية Reviewer/AC/SAC، وتقييم المعايير مع weak accept كعتبة قبول، وبوابة رفض الجولة الأولى قبل الرد، ونافذة نقاش المراجع-AC، واجتماعات القرار، والمراجعات العامة للأوراق المقبولة."
 description_zh: "解释 CoRL 的评审机制：OpenReview 双匿名流程、审稿人/AC/SAC 层级、以 weak accept 为录用门槛的评分规则、审稿回复前的首轮拒稿闸、审稿人与 AC 讨论窗口、决定会议，以及录用后公开评审意见。"
 examples_zh:
   - "CoRL 的首轮拒稿闸是怎么运作的，我的论文会被筛掉吗？"
   - "帮我理解 CoRL 的 OpenReview 评分和 weak accept 门槛"
-examples_ar:
-  - "استخدم عملية مراجعة CoRL لهذه المهمة"
-  - "ساعدني في تطبيق عملية مراجعة CoRL على مشروعي الحالي"
 ---
 
 # CoRL Review Process

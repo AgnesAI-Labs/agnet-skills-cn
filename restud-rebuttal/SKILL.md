@@ -1,6 +1,5 @@
 ---
 name: "restud-rebuttal"
-name_ar: "REStud — الرد على المحكمين"
 description: >-
   Use when a referee report or R&R has arrived for a The Review of Economic Studies (REStud) manuscript and a point-by-point response letter plus aligned manuscript revisions are needed. Structures the revision and the letter; does not redo the science from scratch.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - restud
   - rebuttal
@@ -17,14 +15,10 @@ examples:
   - Use restud rebuttal for this task
   - Help me apply restud rebuttal to my current project
 name_zh: "《The Review of Economic Studies》审稿回复"
-description_ar: "يُستخدم عند وصول تقرير محكم أو قرار R&R لمخطوطة في The Review of Economic Studies (REStud) عند الحاجة إلى خطاب رد نقطة بنقطة وتعديلات متسقة على المخطوطة. يبني هيكل المراجعة والخطاب؛ ولا يعيد إجراء العلم من الصفر."
 description_zh: "收到《The Review of Economic Studies》（REStud）的审稿报告或 R&R 后，组织逐条回复信并同步修改稿件：遵循先改稿件、后写回信的原则，协调多位审稿人的冲突意见，并针对该刊跨轮打磨论文的传统安排修改与答复。"
 examples_zh:
   - "REStud 给了 R&R，帮我先修改稿件再组织逐条回复信"
   - "两位 REStud 审稿人意见冲突，回复信里怎么协调又不自相矛盾？"
-examples_ar:
-  - "استخدم REStud — الرد على المحكمين لهذه المهمة"
-  - "ساعدني في تطبيق REStud — الرد على المحكمين على مشروعي الحالي"
 ---
 
 # REStud Rebuttal (restud-rebuttal)

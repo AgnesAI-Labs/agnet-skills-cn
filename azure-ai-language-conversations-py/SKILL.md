@@ -1,23 +1,17 @@
 ---
 name: azure-ai-language-conversations-py
-name_ar: "Azure AI Language Conversations (Python)"
 name_zh: "Azure 对话语言理解"
-description_ar: "ينفذ فهم اللغة المحادثي (CLU) باستخدام azure-ai-language-conversations Python SDK. يُستخدم عند العمل مع ConversationAnalysisClient لتحليل نية المحادثة والكيانات، أو بناء ميزات NLP، أو دمج فهم اللغة في التطبيقات."
 description: Implement Conversational Language Understanding (CLU) using the azure-ai-language-conversations Python SDK. Use when working with ConversationAnalysisClient to analyze conversation intent and entities, building NLP features, or integrating language understanding into applications.
 description_zh: "用 azure-ai-language-conversations Python SDK 实现对话语言理解（CLU）：通过 ConversationAnalysisClient 分析会话意图与实体。给应用加 NLP 意图识别能力时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Detect intent and entities from user utterances"
   - "Integrate CLU into our chatbot"
 examples_zh:
   - "识别用户这句话的意图和实体"
   - "给我们的机器人接上 CLU"
-examples_ar:
-  - "اكتشف النية والكيانات من عبارات المستخدم"
-  - "دمج CLU في روبوت المحادثة لدينا"
 author: Microsoft
 version: 1.0.0
 tags:

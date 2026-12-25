@@ -1,6 +1,5 @@
 ---
 name: "ieee-journal-on-selected-areas-in-communications"
-name_ar: "مجلة JSAC"
 description: >-
   Use when targeting IEEE Journal on Selected Areas in Communications (JSAC) or deciding whether a communications-and-networking manuscript fits this venue. Encodes the journal's call-driven fit, the high-impact-and-topical bar, the route-by-active-call logic, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ieee
   - journal
@@ -20,14 +18,10 @@ examples:
   - Use ieee journal on selected areas in communications for this task
   - Help me apply ieee journal on selected areas in communications to my current project
 name_zh: "《IEEE Journal on Selected Areas in Communications》期刊匹配"
-description_ar: "استخدمه عند الاستهداف لمجلة IEEE Journal on Selected Areas in Communications (JSAC) أو عند تحديد ما إذا كانت مخطوطة في الاتصالات والشبكات تناسب هذه المنصة. يرمّز ملاءمة المجلة المدفوعة بالنداء، ومعيار التأثير العالي والموضوعي، ومنطق التوجيه بحسب النداء النشط، وأسلوب المجلة، وإعادة فحص التقديم الرسمي، وتقديرات الرفض المكتبي."
 description_zh: "判断通信与网络论文是否适合投 IEEE 通信选定领域期刊（JSAC），核心是按当前征稿专题匹配具体专刊、评估影响力和时效性门槛，并核查期刊写作风格与直接拒稿条件。"
 examples_zh:
   - "我这篇 6G 网络切片论文适合投 JSAC 当前哪个专刊？"
   - "按 JSAC 的影响力和时效性标准评估这篇通信论文"
-examples_ar:
-  - "استخدم مجلة JSAC لهذه المهمة"
-  - "ساعدني في تطبيق مجلة JSAC على مشروعي الحالي"
 ---
 
 # IEEE Journal on Selected Areas in Communications (ieee-journal-on-selected-areas-in-communications)

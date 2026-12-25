@@ -1,6 +1,5 @@
 ---
 name: comfyui
-name_ar: "ComfyUI"
 description: >-
   ComfyUI is a node-based interface and HTTP server for running Stable Diffusion
   and other diffusion models as graph workflows. Use when a user asks to install
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 tags:
   - comfyui
   - stable-diffusion
@@ -24,15 +22,11 @@ examples:
   - Use comfyui for this task
   - Help me apply comfyui to my current project
 name_zh: "ComfyUI 图像生成工作流"
-description_ar: "ComfyUI واجهة قائمة على العقد وخادم HTTP لتشغيل Stable Diffusion وغيره من نماذج الانتشار كسير عمل رسومي. استخدمه عندما يطلب المستخدم تثبيت ComfyUI، أو توليد صور من سكربت عبر ComfyUI API، أو إدراج سير عمل JSON في الصف، أو إضافة عقد ControlNet أو LoRA، أو تثبيت عقد مخصصة عبر ComfyUI-Manager، أو الاستطلاع على النتائج وتنزيل الصور."
 description_zh: >-
   ComfyUI 是基于节点图的 Stable Diffusion 等扩散模型运行界面和 HTTP 服务，支持自定义节点、ControlNet、LoRA，可通过 API 提交工作流 JSON 并下载生成的图片。
 examples_zh:
   - "用 ComfyUI API 跑这个工作流，批量生成 5 张不同种子的图片"
   - "帮我在 ComfyUI 里安装 ControlNet 自定义节点，并说明模型该放哪"
-examples_ar:
-  - "استخدم ComfyUI لهذه المهمة"
-  - "ساعدني في تطبيق ComfyUI على مشروعي الحالي"
 ---
 
 # ComfyUI

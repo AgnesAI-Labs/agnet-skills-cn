@@ -1,23 +1,17 @@
 ---
 name: devfleet
-name_ar: "Claude DevFleet"
 name_zh: "多代理舰队编排"
-description_ar: "نسّق مهام البرمجة متعددة الوكلاء عبر Claude DevFleet — خطّط للمشروع، وأرسل وكلاء متوازين داخل أشجار عمل معزولة، وراقب التقدم، واقرأ تقارير منظمة."
 description: Claude DevFleet経由でマルチエージェントコーディングタスクをオーケストレーション — プロジェクトを計画し、分離された作業ツリー内で平行エージェントを派遣し、進捗を監視し、構造化レポートを読む。
 description_zh: "经 Claude DevFleet 编排多智能体编码任务：规划项目、向隔离的 git 工作树并行派遣智能体、监控进度并阅读结构化报告。需要多个 Claude Code 并行干活时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Dispatch parallel agents across worktrees"
   - "Check the fleet's progress report"
 examples_zh:
   - "向多个工作树并行派遣智能体"
   - "看一下舰队的进度报告"
-examples_ar:
-  - "أرسل وكلاء متوازين عبر أشجار العمل"
-  - "تحقق من تقرير تقدم الأسطول"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

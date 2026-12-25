@@ -1,23 +1,17 @@
 ---
 name: clickhouse-io
-name_ar: "ClickHouse IO"
 name_zh: "ClickHouse 分析"
-description_ar: "أنماط قاعدة بيانات ClickHouse وتحسين الاستعلامات والتحليلات وأفضل ممارسات هندسة البيانات لأحمال العمل التحليلية عالية الأداء."
 description: ClickHouse database patterns, query optimization, analytics, and data engineering best practices for high-performance analytical workloads.
 description_zh: "ClickHouse 数据库模式、查询优化、分析场景与数据工程最佳实践，面向高性能 OLAP 分析工作负载。在 ClickHouse 上做分析查询调优时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 examples:
   - "Optimize this ClickHouse aggregation query"
   - "Design the schema for our event analytics"
 examples_zh:
   - "优化这条 ClickHouse 聚合查询"
   - "为我们的事件分析设计表结构"
-examples_ar:
-  - "حسّن استعلام التجميع هذا في ClickHouse"
-  - "صمّم المخطط لتحليلات الأحداث لدينا"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

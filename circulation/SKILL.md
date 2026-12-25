@@ -1,6 +1,5 @@
 ---
 name: "circulation"
-name_ar: "مجلة Circulation"
 description: >-
   Use when targeting Circulation (AHA) or deciding whether a cardiovascular manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,21 +8,16 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - circulation
 examples:
   - Use circulation for this task
   - Help me apply circulation to my current project
 name_zh: "《Circulation》期刊匹配"
-description_ar: "تُستخدم عند استهداف Circulation (AHA) أو تحديد ما إذا كانت مخطوطة قلبية وعائية تناسب هذه الجهة. ترمّز ملاءمة المجلة والتأطير ومعيار المنهج والأدلة وأسلوب الدار وإعادة الفحص الرسمي قبل الإرسال واستدلالات الرفض المكتبي."
 description_zh: "判断心血管稿件是否适合投美国心脏协会旗舰期刊 Circulation，并帮助重新框定研究定位以通过「能否改变 AHA 指南或临床思维」的门槛，涵盖选刊匹配、体裁风格、证据要求和常见桌拒情形。"
 examples_zh:
   - "这篇心衰临床试验适不适合投 Circulation？帮我评估它的指南影响力"
   - "帮我把这篇机制研究按 Circulation 的临床转化要求重新定位和改写摘要"
-examples_ar:
-  - "استخدم مجلة Circulation لهذه المهمة"
-  - "ساعدني في تطبيق مجلة Circulation على مشروعي الحالي"
 ---
 
 # Circulation (circulation)

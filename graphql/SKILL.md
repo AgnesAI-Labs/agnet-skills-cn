@@ -1,6 +1,5 @@
 ---
 name: graphql
-name_ar: "GraphQL"
 description: >-
   Build and consume GraphQL APIs. Use when a user asks to create a GraphQL
   server, write GraphQL schemas, implement resolvers, set up subscriptions,
@@ -15,7 +14,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - graphql
   - api
@@ -26,15 +24,11 @@ examples:
   - Use graphql for this task
   - Help me apply graphql to my current project
 name_zh: "GraphQL API 开发"
-description_ar: "ابنِ GraphQL APIs واستهلكها. استخدمه عندما يطلب المستخدم إنشاء خادم GraphQL، أو كتابة مخططات GraphQL، أو تنفيذ resolvers، أو إعداد الاشتراكات، أو بناء GraphQL API، أو إضافة مصادقة إلى GraphQL، أو تحسين الاستعلامات بـ DataLoader، أو تنفيذ الترقيم، أو التعامل مع رفع الملفات، أو توليد الأنواع من المخطط، أو استهلاك نقطة نهاية GraphQL، أو الترحيل من REST إلى GraphQL. يغطي Apollo Server وApollo Client وتصميم المخططات وresolvers والاشتراكات والاتحاد وأنماط الإنتاج."
 description_zh: >-
   设计和实现 GraphQL API，涵盖 schema 设计、resolver、实时订阅、认证、DataLoader 优化、游标分页、文件上传、联邦以及 Apollo Server 和 Apollo Client 用法。
 examples_zh:
   - "用 Apollo Server 搭一个带游标分页的博客 GraphQL API。"
   - "给 React 应用加上 Apollo Client 订阅，实现新文章实时通知。"
-examples_ar:
-  - "استخدم GraphQL لهذه المهمة"
-  - "ساعدني في تطبيق GraphQL على مشروعي الحالي"
 ---
 
 # GraphQL

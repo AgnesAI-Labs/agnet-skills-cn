@@ -1,6 +1,5 @@
 ---
 name: "jppm-workflow"
-name_ar: "سير العمل في JPP&M"
 description: >-
   Use when deciding which jppm-* sub-skill to invoke next, or when sequencing manuscript work from topic selection through rebuttal for a Journal of Public Policy & Marketing (JPP&M) submission. Routes to the specialized skills — it does not do their work.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jppm
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use jppm workflow for this task
   - Help me apply jppm workflow to my current project
 name_zh: "《Journal of Public Policy & Marketing》项目流程"
-description_ar: "استخدم هذه المهارة عند تقرير المهارة الفرعية jppm-* التي تستدعيها تالياً، أو عند ترتيب عمل المخطوطة من اختيار الموضوع حتى الرد على المحكّمين لتقديم إلى Journal of Public Policy & Marketing (JPP&M). توجّه إلى المهارات المتخصصة — ولا تؤدي عملها."
 description_zh: "作为 JPP&M 投稿的流程入口，根据当前所处的选题、理论、方法、分析、写作或审稿回复阶段，指出应调用哪个 jppm-* 子技能。只做路由，不代替具体专项工作。"
 examples_zh:
   - "刚开始写 JPP&M 论文，不知道该从哪个子技能入手"
   - "JPP&M 修改稿收到决定了，接下来用哪个技能"
-examples_ar:
-  - "استخدم سير العمل في JPP&M لهذه المهمة"
-  - "ساعدني في تطبيق سير العمل في JPP&M على مشروعي الحالي"
 ---
 
 # JPP&M Workflow Router (jppm-workflow)

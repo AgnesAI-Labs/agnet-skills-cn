@@ -1,23 +1,17 @@
 ---
 name: em-dash
-name_ar: "ضبط الشرطة الطويلة"
 name_zh: "破折号纠偏"
-description_ar: "خبير في تاريخ أصل الشرطة الطويلة (em dash) واستخدامها الصحيح. استخدمها عند كتابة أو مراجعة الكود أو التعليقات أو ملفات البيانات لتجنب الشرطات em en، مع افتراض عدم استخدامها أبدًا واستبدال أي شرطة موجودة بشرطة قصيرة (-). تتضمن معرفة قوية بعلامات الترقيم والاستخدام الصحيح لأحرف الترقيم عند كتابة التعليقات."
 description: Expert on the history, origin, and correct use of the em dash. Use when writing or reviewing code, comments, or data files to avoid em and en dashes, defaulting to never using them and replacing any found with a hyphen (-). Includes strong knowledge of punctuation marks and the proper usage of punctuation characters when writing comments.
 description_zh: "em dash 的历史、起源与正确用法，以及在代码、注释和数据文件里避免使用 em/en dash 的规范：默认不用，发现即替换为连字符。写注释或评审文案里的标点时使用。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 examples:
   - "Replace the em dashes in this file"
   - "Check comments for incorrect dashes"
 examples_zh:
   - "把文件里的长破折号替换掉"
   - "检查一下注释里的标点用法"
-examples_ar:
-  - "استبدل الشرطات الطويلة في هذا الملف"
-  - "تحقق من التعليقات بحثًا عن شرطات غير صحيحة"
 author: GitHub
 version: 1.0.0
 tags:

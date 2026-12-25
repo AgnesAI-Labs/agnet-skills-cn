@@ -1,23 +1,17 @@
 ---
 name: arize-dataset
-name_ar: "مجموعات بيانات Arize"
 name_zh: "Arize 数据集管理"
-description_ar: "ينشئ ويدير ويستعلم عن مجموعات بيانات Arize والأمثلة. يغطي عمليات CRUD للمجموعات وإلحاق الأمثلة وتصدير البيانات وإنشاء مجموعات البيانات من الملفات باستخدام ax CLI. يُستخدم عندما يحتاج المستخدم بيانات اختبار أو أمثلة تقييم أو يذكر إنشاء مجموعة بيانات أو سرد المجموعات أو تصدير مجموعة أو إلحاق أمثلة أو نسخة المجموعة أو مجموعة البيانات الذهبية أو مجموعة الاختبار."
 description: Creates, manages, and queries Arize datasets and examples. Covers dataset CRUD, appending examples, exporting data, and file-based dataset creation using the ax CLI. Use when the user needs test data, evaluation examples, or mentions create dataset, list datasets, export dataset, append examples, dataset version, golden dataset, or test set.
 description_zh: "用 ax CLI 创建、管理和查询 Arize 数据集与样例，覆盖增删改查、追加样例、导出和基于文件建数据集。需要测试数据、评估样例或金标数据集时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 examples:
   - "Create a golden dataset for evaluation"
   - "Export this dataset to a local file"
 examples_zh:
   - "建一个用于评估的金标数据集"
   - "把这个数据集导出到本地文件"
-examples_ar:
-  - "أنشئ مجموعة بيانات ذهبية للتقييم"
-  - "صدّر مجموعة البيانات هذه إلى ملف محلي"
 author: arize
 version: 1.0
 tags:

@@ -1,23 +1,17 @@
 ---
 name: lobster
-name_ar: "Lobster لسير العمل"
 name_zh: "工作流管道执行"
-description_ar: "شغّل سير عمل متعدد الخطوات قابلًا للتكرار بخطوط أنابيب محددة الأنواع ونقاط تحقق للموافقة."
 description: Run repeatable multi-step workflows with typed pipelines and approval checkpoints.
 description_zh: "用 Lobster 跑可复现的多步骤工作流：类型化管道与审批检查点，适合分诊、监控、同步类自动化，发送/删除等动作需人工批准后执行。要把多个工具调用编排成一个可审批流程时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Build a triage pipeline with approvals"
   - "Run this multi-step sync as one workflow"
 examples_zh:
   - "做一个带审批的分诊管道"
   - "把这几步同步编成一个工作流"
-examples_ar:
-  - "ابنِ خط أنابيب للفرز مع موافقات"
-  - "شغّل هذه المزامنة متعددة الخطوات كسير عمل واحد"
 author: OpenClaw
 version: 1.0.0
 tags:

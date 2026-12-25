@@ -1,6 +1,5 @@
 ---
 name: "hunting-advanced-persistent-threats"
-name_ar: "صيد التهديدات المستمرة المتقدمة"
 description: >-
   'Proactively hunts for Advanced Persistent Threat (APT) activity within enterprise environments using hypothesis-driven searches across endpoint telemetry, network logs, and memory artifacts. Use when conducting scheduled threat hunting cycles, investigating anomalous behavior flagged by UEBA, or validating that known APT TTPs are not present in the environment. Activates for requests involving MITRE ATT&CK, Velociraptor, osquery, Zeek, or threat hunting playbooks. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - advanced
   - persistent
@@ -18,14 +16,10 @@ examples:
   - Use hunting advanced persistent threats for this task
   - Help me apply hunting advanced persistent threats to my current project
 name_zh: "APT 高级持续威胁狩猎"
-description_ar: "يصطاد بنشاط لنشاط التهديدات المستمرة المتقدمة (APT) داخل بيئات المؤسسات باستخدام عمليات بحث مدفوعة بالفرضيات عبر تتبع نقاط النهاية وسجلات الشبكة وآثار الذاكرة. استخدمه عند إجراء دورات صيد تهديدات مجدولة، أو التحقيق في سلوك شاذ أشار إليه UEBA، أو التحقق من عدم وجود تكتيكات وتقنيات وإجراءات APT المعروفة في البيئة. يُفعّل للطلبات المتعلقة بـ MITRE ATT&CK أو Velociraptor أو osquery أو Zeek أو كتيبات صيد التهديدات."
 description_zh: "假设驱动的主动威胁狩猎，围绕终端遥测、网络日志和内存痕迹检索，排查高级持续威胁（APT）活动，结合 MITRE ATT&CK、Velociraptor、osquery、Zeek 与 UEBA 告警验证已知 APT TTP 是否存在。"
 examples_zh:
   - "根据这份 APT29 情报，用 Velociraptor 和 osquery 在全网做一轮为期两周的狩猎"
   - "UEBA 报了某个账号的异常登录行为，帮我按 ATT&CK TTP 排查是不是 APT 活动"
-examples_ar:
-  - "استخدم صيد التهديدات المستمرة المتقدمة لهذه المهمة"
-  - "ساعدني في تطبيق صيد التهديدات المستمرة المتقدمة على مشروعي الحالي"
 ---
 # Hunting Advanced Persistent Threats
 

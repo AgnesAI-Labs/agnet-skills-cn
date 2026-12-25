@@ -1,6 +1,5 @@
 ---
 name: "pnas-data"
-name_ar: "بيانات PNAS"
 description: >-
   Use to build PNAS's Data Availability Statement and deposition plan — mandatory deposition of data in an approved repository at submission, accession numbers/DOIs, public + archived code, and materials sharing. "Available on request" is not sufficient for primary data.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - pnas
   - data
@@ -17,14 +15,10 @@ examples:
   - Use pnas data for this task
   - Help me apply pnas data to my current project
 name_zh: "《Proceedings of the National Academy of Sciences》数据与代码可用性"
-description_ar: "استخدمه لبناء بيان توفر البيانات وخطة الإيداع في PNAS — الإيداع الإلزامي للبيانات في مستودع معتمد عند الإرسال، وأرقام الانضمام/DOIs، والشيفرة العامة والمؤرشفة، ومشاركة المواد. «متاحة عند الطلب» لا تكفي للبيانات الأولية."
 description_zh: "为 PNAS 论文撰写数据可用性声明和存储计划：投稿时必须把数据存入认可仓库并给出登录号或 DOI，代码需公开并归档，材料和试剂要有共享方案，不能只写“按要求提供”。"
 examples_zh:
   - "帮我写 PNAS 的数据可用性声明，并把数据存储仓库和登录号规划好"
   - "审稿人说“数据可应要求提供”不够，帮我整理 PNAS 要求的数据和代码归档方案"
-examples_ar:
-  - "استخدم بيانات PNAS لهذه المهمة"
-  - "ساعدني في تطبيق بيانات PNAS على مشروعي الحالي"
 ---
 
 # Data & Code Availability (pnas-data)

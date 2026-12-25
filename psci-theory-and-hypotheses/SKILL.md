@@ -1,6 +1,5 @@
 ---
 name: "psci-theory-and-hypotheses"
-name_ar: "النظرية والفرضيات في Psychological Science"
 description: >-
   Use when stating the theory and hypotheses for a Psychological Science manuscript. The journal's credibility norms require a clear separation of confirmatory (preregistered) from exploratory analyses and theory stated before results. Structures the argument; it does not run analyses.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - psci
   - theory
@@ -18,14 +16,10 @@ examples:
   - Use psci theory and hypotheses for this task
   - Help me apply psci theory and hypotheses to my current project
 name_zh: "《Psychological Science》理论与假设"
-description_ar: "يُستخدم عند صياغة النظرية والفرضيات لمخطوطة Psychological Science. تشترط معايير المصداقية في المجلة فصلاً واضحاً بين التحليلات التوكيدية (المسجلة مسبقاً) والاستكشافية، وصياغة النظرية قبل النتائج. يهيكل الحجة؛ ولا يشغّل التحليلات."
 description_zh: "为《Psychological Science》稿件规范地陈述理论与假设：该刊重视明确的理论主张和诚实的假设状态，要求把理论与验证性假设放在结果之前，把探索性分析明确标为探索性。技能帮你组织论证与预注册中的假设部分，不运行分析。"
 examples_zh:
   - "帮我把这篇心理学论文的理论框架和假设按《心理科学》的要求重写，区分验证性与探索性"
   - "审稿人说我的假设是事后拼凑的，帮我梳理研究开始前的理论预测"
-examples_ar:
-  - "استخدم النظرية والفرضيات في Psychological Science لهذه المهمة"
-  - "ساعدني في تطبيق النظرية والفرضيات في Psychological Science على مشروعي الحالي"
 ---
 
 # Theory & Hypotheses (psci-theory-and-hypotheses)

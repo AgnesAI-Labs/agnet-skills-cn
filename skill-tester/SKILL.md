@@ -1,6 +1,5 @@
 ---
 name: skill-tester
-name_ar: "مختبر المهارات"
 description: >-
   Use when authoring or auditing a skill in this ecosystem, before release.
   Validates structure with skill_validator.py, runs its scripts with
@@ -12,7 +11,6 @@ license: MIT
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - skill
   - tester
@@ -20,15 +18,11 @@ examples:
   - Use skill tester for this task
   - Help me apply skill tester to my current project
 name_zh: "技能质量检测"
-description_ar: "يُستخدم عند تأليف مهارة في هذا النظام البيئي أو تدقيقها قبل الإصدار. يتحقق من البنية بـ skill_validator.py، ويشغّل سكربتاتها بـ script_tester.py، ويقيّم الجودة والأمان بـ quality_scorer.py وsecurity_scorer.py."
 description_zh: >-
   在技能发布前校验、测试和评分：用校验脚本检查结构与文档规范，测试脚本语法和运行结果，并从质量和安全两个维度给出评级。
 examples_zh:
   - "检测这个新技能的结构和脚本，看看质量和安全评分如何"
   - "发布前跑一遍技能校验，确认 SKILL.md 和脚本都符合规范"
-examples_ar:
-  - "استخدم مختبر المهارات لهذه المهمة"
-  - "ساعدني في تطبيق مختبر المهارات على مشروعي الحالي"
 ---
 
 # Skill Tester

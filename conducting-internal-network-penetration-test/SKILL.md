@@ -1,6 +1,5 @@
 ---
 name: "conducting-internal-network-penetration-test"
-name_ar: "اختبار اختراق الشبكة الداخلية"
 description: >-
   Execute an internal network penetration test simulating an insider threat or post-breach attacker to identify lateral movement paths, privilege escalation vectors, and sensitive data exposure within the corporate network.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - internal
   - network
@@ -19,14 +17,10 @@ examples:
   - Use conducting internal network penetration test for this task
   - Help me apply conducting internal network penetration test to my current project
 name_zh: "内网渗透测试"
-description_ar: "نفّذ اختبار اختراق للشبكة الداخلية يحاكي تهديداً داخلياً أو مهاجماً بعد الاختراق لتحديد مسارات الحركة الجانبية ونواقل رفع الصلاحيات وتعرض البيانات الحساسة داخل شبكة الشركة."
 description_zh: "模拟内部威胁或失陷后的攻击者开展内网渗透测试，从已取得标准域账号的假定失陷位置出发，寻找横向移动路径、权限提升手段和敏感数据暴露面，评估单个端点失陷后的影响范围。"
 examples_zh:
   - "我们打算以普通域账号作为起点做一次内网渗透，重点看横向移动和提权路径"
   - "帮我设计内网渗透测试方案，评估从一台失陷工作站能摸到哪些敏感系统"
-examples_ar:
-  - "استخدم اختبار اختراق الشبكة الداخلية لهذه المهمة"
-  - "ساعدني في تطبيق اختبار اختراق الشبكة الداخلية على مشروعي الحالي"
 ---
 
 # Conducting Internal Network Penetration Test

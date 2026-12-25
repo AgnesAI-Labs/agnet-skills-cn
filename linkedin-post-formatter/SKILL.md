@@ -1,23 +1,17 @@
 ---
 name: linkedin-post-formatter
-name_ar: "تنسيق منشورات LinkedIn"
 name_zh: "LinkedIn 排版"
-description_ar: "نسّق واكتب منشورات LinkedIn جاذبة باستخدام تنسيق غامق/مائل بترميز Unicode وفواصل بصرية وأقسام منظمة وأنماط محسّنة للتفاعل. استخدمها لـ: كتابة منشور LinkedIn، تنسيق النص لـ LinkedIn، إنشاء منشور وسائل تواصل، كتابة منشور قيادة فكر، تحويل محتوى إلى صيغة LinkedIn، نص عارض شرائح LinkedIn، تنسيق غامق ومائل بـ Unicode."
 description: "Format and draft compelling LinkedIn posts using Unicode bold/italic styling, visual separators, structured sections, and engagement-optimized patterns. USE FOR: draft LinkedIn post, format text for LinkedIn, create social media post, write thought leadership post, convert content to LinkedIn format, LinkedIn carousel text, Unicode bold italic formatting."
 description_zh: "用 Unicode 粗斜体、视觉分隔符与结构化段落把原始内容打磨成高互动的 LinkedIn 帖子（LinkedIn 不支持 Markdown）。写 LinkedIn 内容或转格式时使用。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 examples:
   - "Format this post for LinkedIn"
   - "Turn this blog into a LinkedIn carousel"
 examples_zh:
   - "把这条内容排成 LinkedIn 帖子"
   - "把这篇博客改成 LinkedIn 轮播文案"
-examples_ar:
-  - "نسّق هذا المنشور لـ LinkedIn"
-  - "حوّل هذه المدونة إلى عارض شرائح لـ LinkedIn"
 author: GitHub
 version: 1.0.0
 tags:

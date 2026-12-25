@@ -1,6 +1,5 @@
 ---
 name: "usenixsec-supplementary"
-name_ar: "الملاحق في USENIX Security"
 description: >-
   Use when deciding what goes where in a USENIX Security Symposium paper — the 13-page body, the mandatory Open Science appendix and the strongly encouraged Ethics appendix, optional appendices after the references, and external artifacts — so nothing decision-critical lands where reviewers won't look.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - usenixsec
   - supplementary
@@ -17,14 +15,10 @@ examples:
   - Use usenixsec supplementary for this task
   - Help me apply usenixsec supplementary to my current project
 name_zh: "USENIX Security 补充材料"
-description_ar: "يُستخدم عند تحديد موضع كل عنصر في ورقة ندوة USENIX Security — الجسم المكوّن من 13 صفحة، وملحق العلوم المفتوحة الإلزامي وملحق الأخلاقيات المشجَّع بشدة، والملاحق الاختيارية بعد المراجع، والقطع الأثرية الخارجية — كي لا يقع أي شيء حاسم للقرار في مكان لا ينظر إليه المراجعون."
 description_zh: "决定 USENIX Security 论文各部分该放在哪里：13 页正文、强制的 Open Science 附录、强烈建议的伦理附录、参考文献后的可选附录，以及外部产物，确保关键决策信息不落在审稿人不会看的位置。"
 examples_zh:
   - "USENIX Security 的伦理附录和参考文献后的附录，内容该怎么分配？"
   - "我的证明和额外实验放不进 13 页正文，USENIX Security 允许多长的附录？"
-examples_ar:
-  - "استخدم الملاحق في USENIX Security لهذه المهمة"
-  - "ساعدني في تطبيق الملاحق في USENIX Security على مشروعي الحالي"
 ---
 
 # USENIX Security Supplementary Material

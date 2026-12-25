@@ -1,6 +1,5 @@
 ---
 name: 3proxy
-name_ar: "3proxy"
 description: >-
   3proxy is a small open-source proxy server that runs HTTP/HTTPS, SOCKS4/5, SNI
   and TCP/UDP port-mapping proxies from one config file. Use when a user asks to
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - 3proxy
   - proxy
@@ -25,15 +23,11 @@ examples:
   - Use 3proxy for this task
   - Help me apply 3proxy to my current project
 name_zh: "3proxy 代理服务"
-description_ar: "3proxy خادم وكيل صغير مفتوح المصدر يشغّل وكلاء HTTP/HTTPS وSOCKS4/5 وSNI وربط منافذ TCP/UDP من ملف إعداد واحد. يُستخدم عندما يطلب المستخدم إعداد وكيل HTTP أو SOCKS5، أو إضافة مستخدمي وكيل وكلمات مرور، أو كتابة قواعد وصول 3proxy، أو تسلسل الوكلاء الأعلى (الوالد) أو تدويرها، أو تحديد النطاق الترددي أو الاتصالات أو حركة المرور الشهرية لكل مستخدم، أو تشغيل 3proxy في Docker، أو إصلاح ملف 3proxy.cfg لا يبدأ."
 description_zh: >-
   3proxy 是轻量开源代理服务器，可用单个配置文件同时提供 HTTP/HTTPS、SOCKS4/5、SNI 和 TCP/UDP 端口映射代理。涵盖用户认证、访问规则、上游代理链与轮换、带宽和流量限制以及 Docker 部署。
 examples_zh:
   - "帮我用 3proxy 搭一个带账号密码的 HTTP 和 SOCKS5 代理，给团队几个人用"
   - "配置 3proxy 把出站流量轮流转发到三个上游 SOCKS5 代理"
-examples_ar:
-  - "استخدم 3proxy لهذه المهمة"
-  - "ساعدني في تطبيق 3proxy على مشروعي الحالي"
 ---
 
 # 3proxy

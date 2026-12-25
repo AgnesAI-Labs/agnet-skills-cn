@@ -1,6 +1,5 @@
 ---
 name: runbook-generator
-name_ar: "مولّد أدلة التشغيل"
 description: >-
   Use when a service needs runbooks for deploy, incident response, maintenance
   or rollback, before launch. Generates them per environment with
@@ -11,7 +10,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - runbook
   - generator
@@ -19,15 +17,11 @@ examples:
   - Use runbook generator for this task
   - Help me apply runbook generator to my current project
 name_zh: "运维手册生成"
-description_ar: "يُستخدم عندما تحتاج خدمة إلى أدلة تشغيل للنشر أو الاستجابة للحوادث أو الصيانة أو التراجع، قبل الإطلاق. يولّدها لكل بيئة باستخدام runbook_generator.py."
 description_zh: >-
   根据服务名称快速生成部署、事件响应、维护和回滚场景的运维手册，包含启停、健康检查、升级路径等标准章节，并支持按环境定制。
 examples_zh:
   - "给支付服务生成一套包含部署和回滚步骤的运维手册"
   - "帮我写一份数据库故障的事件响应 runbook"
-examples_ar:
-  - "استخدم مولّد أدلة التشغيل لهذه المهمة"
-  - "ساعدني في تطبيق مولّد أدلة التشغيل على مشروعي الحالي"
 ---
 
 # Runbook Generator

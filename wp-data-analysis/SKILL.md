@@ -1,6 +1,5 @@
 ---
 name: "wp-data-analysis"
-name_ar: "تحليل البيانات لـ World Politics"
 description: >-
   Use when executing and reporting the analysis for a World Politics manuscript so it survives expert triple-blind review and the Dataverse replication requirement — honest uncertainty, robustness, and triangulation appropriate to comparative cross-national, qualitative, or formal-empirical work. Guides analysis norms; it does not fabricate results.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - wp
   - data
@@ -18,14 +16,10 @@ examples:
   - Use wp data analysis for this task
   - Help me apply wp data analysis to my current project
 name_zh: "《World Politics》数据分析"
-description_ar: "يُستخدم عند تنفيذ وتقرير التحليل لمخطوطة في World Politics بحيث تصمد أمام مراجعة خبيرة ثلاثية إخفاء الهوية ومتطلب التكرار في Dataverse — عدم يقين صادق، ومتانة، وتثليث مناسب للعمل المقارن عبر الدول أو النوعي أو الشكلي التجريبي. يرشد معايير التحليل؛ ولا يلفّق النتائج."
 description_zh: "指导《World Politics》稿件分析与结果报告规范：如实报告不确定性、稳健性与三角互证，兼顾比较跨国、质性或形式模型实证论文，并满足 Dataverse 复现材料要求。"
 examples_zh:
   - "世界政治的审稿人要求补稳健性和异质性，帮我规划主分析和附录分析的呈现方式"
   - "我要提交 World Politics Dataverse 复现包，帮我检查数值结果的可复现报告写法"
-examples_ar:
-  - "استخدم تحليل البيانات لـ World Politics لهذه المهمة"
-  - "ساعدني في تطبيق تحليل البيانات لـ World Politics على مشروعي الحالي"
 ---
 
 # Data Analysis (wp-data-analysis)

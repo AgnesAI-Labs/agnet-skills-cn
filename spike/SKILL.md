@@ -1,23 +1,17 @@
 ---
 name: spike
-name_ar: "أداة spike"
 name_zh: "可行性验证"
-description_ar: "شغّل نماذج أولية سريعة للتخلص منها للتحقق من الجدوى، ومقارنة المناهج، وإصدار حكم."
 description: Run throwaway prototypes to validate feasibility, compare approaches, and report a verdict.
 description_zh: "用一次性的原型（spike）验证可行性、比较方案并给出裁决：用户说先验证一下、快速做个原型、A/B 哪个行时使用；查文档或代码就能回答的问题不适用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Spike whether this approach is feasible"
   - "Compare approaches A and B with a prototype"
 examples_zh:
   - "先做个 spike 验证这条路走不走得通"
   - "用原型对比一下 A 和 B 两个方案"
-examples_ar:
-  - "اختبر جدوى هذا المنهج بنموذج أولي"
-  - "قارن المنهجين A وB بنموذج أولي"
 author: OpenClaw
 version: 1.0.0
 tags:

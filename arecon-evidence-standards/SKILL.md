@@ -1,6 +1,5 @@
 ---
 name: "arecon-evidence-standards"
-name_ar: "معايير الأدلة في ARE"
 description: >-
   Use when appraising the credibility of the primary studies an Annual Review of Economics (ARE) review synthesizes, and when calibrating comprehensiveness, balance, and fair treatment of competing views. Weighs evidence and audits even-handedness; it does not design the spine (arecon-organizing-framework) or run your own identification.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - arecon
   - evidence
@@ -18,14 +16,10 @@ examples:
   - Use arecon evidence standards for this task
   - Help me apply arecon evidence standards to my current project
 name_zh: "《Annual Review of Economics》证据评估与平衡"
-description_ar: "يُستخدم عند تقييم مصداقية الدراسات الأولية التي تجمعها مراجعة Annual Review of Economics (ARE)، وعند معايرة الشمول والتوازن والمعالجة العادلة للآراء المتنافسة. يزن الأدلة ويدقق الإنصاف؛ ولا يصمم العمود الفقري (arecon-organizing-framework) أو يجري تعريفك الخاص."
 description_zh: "评估《Annual Review of Economics》综述所综合的原始研究是否可信，并校准综述的全面性、平衡性和对不同学术立场的公平对待，例如识别过时的 TWFE 双重差分研究、避免偏向作者自己的成果。"
 examples_zh:
   - "我的经济学年度评论里引用的几篇 DID 研究用的是老式 TWFE，该怎么在综述里评价可信度？"
   - "这个领域有对立学派，帮我检查综述是不是偏向了某一派或我自己的工作"
-examples_ar:
-  - "استخدم معايير الأدلة في ARE لهذه المهمة"
-  - "ساعدني في تطبيق معايير الأدلة في ARE على مشروعي الحالي"
 ---
 
 # Evidence Appraisal & Balance (arecon-evidence-standards)

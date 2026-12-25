@@ -1,6 +1,5 @@
 ---
 name: "nbr-workflow"
-name_ar: "سير عمل 南开管理评论"
 description: >-
   Use when deciding which nbr-* sub-skill to invoke next, or when sequencing manuscript work from fit judgment through rebuttal for 《南开管理评论》 (Nankai Business Review). Routes — does not replace — the specialized skills, and re-routes math-model or macro-policy papers to sibling journal stacks.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - nbr
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use nbr workflow for this task
   - Help me apply nbr workflow to my current project
 name_zh: "《南开管理评论》投稿流程"
-description_ar: "استخدمه عند تقرير أي مهارة nbr-* فرعية تستدعيها تاليًا، أو عند ترتيب عمل المخطوطة من حكم الملاءمة إلى الرد لـ《南开管理评论》(Nankai Business Review). يوجّه — ولا يستبدل — المهارات المتخصصة، ويعيد توجيه أوراق النماذج الرياضية أو السياسات الكلية إلى حزم المجلات الشقيقة."
 description_zh: "《南开管理评论》稿件的流程路由：按当前症状指向对口判断、理论缺口、假设推演、测量、问卷与结构方程、实验、质性案例、中国情境化、讨论贡献、投稿检查或审稿回复等 nbr-* 子技能。"
 examples_zh:
   - "我手头这篇管理学初稿下一步该用哪个 nbr 技能？"
   - "准备投《南开管理评论》，帮我按对口判断到返修回复的顺序排一遍"
-examples_ar:
-  - "استخدم سير عمل 南开管理评论 لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل 南开管理评论 على مشروعي الحالي"
 ---
 
 # 《南开管理评论》工作流（nbr-workflow）

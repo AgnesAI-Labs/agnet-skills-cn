@@ -1,6 +1,5 @@
 ---
 name: "qe-topic-selection"
-name_ar: "اختيار الموضوع في QE"
 description: >-
   Use when first judging whether a project fits Quantitative Economics (QE) — a substantive economic question answered with serious quantitative methods (empirical, structural/computational, experimental, or simulation), sister to Econometrica and Theoretical Economics. Tests fit and sharpens the question; it does not design the estimation.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - qe
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use qe topic selection for this task
   - Help me apply qe topic selection to my current project
 name_zh: "《Quantitative Economics》选题定位"
-description_ar: "استخدمها عند الحكم لأول مرة على مدى ملاءمة مشروع للاقتصاد الكمي (QE) — سؤال اقتصادي جوهري يُجاب عنه بأساليب كمية جدية (تجريبية أو هيكلية/حسابية أو تجريبية أو محاكاة)، شقيقة Econometrica وTheoretical Economics. تختبر الملاءمة وتصقل السؤال؛ ولا تصمم التقدير."
 description_zh: "判断一个研究项目是否适合投《Quantitative Economics》（QE）：该刊与 Econometrica、Theoretical Economics 同属 Econometric Society，偏爱用扎实定量方法（实证、结构或计算、实验或模拟）回答实质性经济问题。用来评估选题匹配度并打磨问题，具体估计设计不在此列。"
 examples_zh:
   - "我有个用结构模型估计最低工资影响的项目，适合投 Quantitative Economics 吗？"
   - "在 QE、Econometrica 和田经之间纠结，帮我评估这篇稿子的选题匹配度"
-examples_ar:
-  - "استخدم اختيار الموضوع في QE لهذه المهمة"
-  - "ساعدني في تطبيق اختيار الموضوع في QE على مشروعي الحالي"
 ---
 
 # Topic Selection (qe-topic-selection)

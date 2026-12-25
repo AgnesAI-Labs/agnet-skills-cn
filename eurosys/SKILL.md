@@ -1,6 +1,5 @@
 ---
 name: "eurosys"
-name_ar: "مؤتمر EuroSys للأنظمة"
 description: >-
   Use when targeting EuroSys (EuroSys) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for systems.
 author: "brycewang-stanford"
@@ -9,21 +8,16 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - eurosys
 examples:
   - Use eurosys for this task
   - Help me apply eurosys to my current project
 name_zh: "EuroSys 会议匹配"
-description_ar: "استخدمه عند استهداف EuroSys أو تقرير ما إذا كانت مخطوطة في علوم الحاسوب تناسب هذه المنصة. يرمّز ملاءمة المؤتمر، والتأطير، ومعيار الأدلة، وفحوص دورة التقديم، ووضعية الرد، ومخاطر الرفض المكتبي في الأنظمة."
 description_zh: "判断系统类项目与 EuroSys（欧洲系统研究旗舰会议）是否匹配：覆盖操作系统、分布式系统、存储、云与系统安全，考察实现深度和系统社区相关性，并给出投稿周期与初筛拒稿风险判断。"
 examples_zh:
   - "这篇存储系统论文投 EuroSys 合适吗？"
   - "帮我判断稿件够不够 EuroSys 看重的实现深度"
-examples_ar:
-  - "استخدم مؤتمر EuroSys للأنظمة لهذه المهمة"
-  - "ساعدني في تطبيق مؤتمر EuroSys للأنظمة على مشروعي الحالي"
 ---
 
 # EuroSys (EuroSys)

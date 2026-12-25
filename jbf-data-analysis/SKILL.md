@@ -1,6 +1,5 @@
 ---
 name: "jbf-data-analysis"
-name_ar: "تحليل البيانات — JBF"
 description: >-
   Use when building or auditing the empirical data and estimation pipeline for a Journal of Banking & Finance manuscript, including financial datasets, bank panels, winsorization, fixed effects, robustness, and reproducible scripts.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jbf
   - data
@@ -18,14 +16,10 @@ examples:
   - Use jbf data analysis for this task
   - Help me apply jbf data analysis to my current project
 name_zh: "《Journal of Banking & Finance》数据分析"
-description_ar: "استخدمها عند بناء أو تدقيق خط أنابيب البيانات والتقدير التجريبي لمخطوطة في Journal of Banking & Finance، بما في ذلك مجموعات البيانات المالية، ولوحات البنوك، وتقليم القيم المتطرفة (winsorization)، والتأثيرات الثابتة، والمتانة، والسكربتات القابلة للتكرار."
 description_zh: "构建或审查《Journal of Banking & Finance》（JBF）论文的实证数据与估计流程，涵盖 CRSP、Compustat、Call Reports、BankFocus、Dealscan 等金融数据、银行面板、缩尾、固定效应、稳健性检验及可复现脚本。"
 examples_zh:
   - "帮我构建 JBF 论文的银行面板样本，并处理缩尾、固定效应和聚类标准误"
   - "我的 JBF 数据来自专有金融数据库，帮我整理成可复现但不重分发数据的流程"
-examples_ar:
-  - "استخدم تحليل البيانات — JBF لهذه المهمة"
-  - "ساعدني في تطبيق تحليل البيانات — JBF على مشروعي الحالي"
 ---
 
 # Data Analysis (jbf-data-analysis)

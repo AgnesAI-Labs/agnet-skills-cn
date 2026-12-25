@@ -1,6 +1,5 @@
 ---
 name: "jae-theory-development"
-name_ar: "JAE: تطوير النظرية"
 description: >-
   Use when building the economic argument and predictions for a Journal of Accounting and Economics (JAE) manuscript — grounding hypotheses in agency, information-economics, contracting, or disclosure theory so the paper applies economic theory to explain accounting phenomena rather than reporting a bare correlation.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jae
   - theory
@@ -18,14 +16,10 @@ examples:
   - Use jae theory development for this task
   - Help me apply jae theory development to my current project
 name_zh: "《Journal of Accounting and Economics》理论构建"
-description_ar: "يُستخدم عند بناء الحجة الاقتصادية والتنبؤات لمخطوطة في Journal of Accounting and Economics (JAE): تأصيل الفرضيات في نظرية الوكالة أو اقتصاد المعلومات أو التعاقد أو الإفصاح، بحيث تطبق الورقة النظرية الاقتصادية لشرح الظواهر المحاسبية بدل الإبلاغ عن ارتباط مجرد."
 description_zh: "为《Journal of Accounting and Economics》（JAE）稿件构建经济学论证与可检验预测，用代理理论、信息经济学、契约或披露理论为假设奠基，让论文用经济学解释会计现象而不只是报告相关关系。"
 examples_zh:
   - "审稿人问我 JAE 论文的经济机制是什么，帮我用代理和披露理论重写假设推导"
   - "我的 JAE 回归只有相关性，帮我补上信息经济学机制并推出有方向的预测"
-examples_ar:
-  - "استخدم JAE: تطوير النظرية لهذه المهمة"
-  - "ساعدني في تطبيق JAE: تطوير النظرية على مشروعي الحالي"
 ---
 
 # Theory Development for JAE (jae-theory-development)

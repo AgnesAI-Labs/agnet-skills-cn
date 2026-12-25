@@ -1,6 +1,5 @@
 ---
 name: grafana
-name_ar: "Grafana"
 description: >-
   Grafana is an open-source visualization and dashboarding platform that
   connects to dozens of data sources including Prometheus, PostgreSQL,
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - visualization
   - dashboarding
@@ -24,15 +22,11 @@ examples:
   - Use grafana for this task
   - Help me apply grafana to my current project
 name_zh: "Grafana 可视化平台"
-description_ar: "Grafana منصة مفتوحة المصدر للتصور ولوحات المعلومات، تتصل بعشرات مصادر البيانات منها Prometheus وPostgreSQL وClickHouse وElasticsearch. تتيح بناء لوحات معلومات تفاعلية بلوحات، وإعداد قواعد تنبيه، وإدارة كل شيء ككود عبر تعريفات JSON للوحات المعلومات وإعدادات التوفير (provisioning)."
 description_zh: >-
   Grafana 是开源可视化与仪表板平台，可连接 Prometheus、PostgreSQL、ClickHouse、Elasticsearch 等数据源，构建面板和告警规则，并通过 JSON 与 YAML 配置以代码方式管理。
 examples_zh:
   - "用 Docker 起一个 Grafana，接入 Prometheus 并配置错误率告警。"
   - "把我在界面上建好的仪表板导出成 JSON 放进 git 管理。"
-examples_ar:
-  - "استخدم Grafana لهذه المهمة"
-  - "ساعدني في تطبيق Grafana على مشروعي الحالي"
 ---
 
 # Grafana

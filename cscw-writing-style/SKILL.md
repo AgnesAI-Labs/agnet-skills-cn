@@ -1,6 +1,5 @@
 ---
 name: "cscw-writing-style"
-name_ar: "أسلوب كتابة CSCW"
 description: >-
   Use when drafting or revising CSCW prose — group-level framing, concepts a field can reuse, participant voice handled with care, theory that earns its keep, and length discipline under the 5,000-12,000-word scrutiny band where contribution is weighed against every page.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cscw
   - style
@@ -17,14 +15,10 @@ examples:
   - Use cscw writing style for this task
   - Help me apply cscw writing style to my current project
 name_zh: "ACM CSCW 写作规范"
-description_ar: "استخدمه عند صياغة أو مراجعة نثر CSCW — التأطير على مستوى المجموعة، ومفاهيم يمكن للمجال إعادة استخدامها، وصوت المشاركين يُعالج بعناية، ونظرية تستحق مكانها، وانضباط الطول تحت نطاق التدقيق 5,000-12,000 كلمة حيث تُوزن المساهمة مقابل كل صفحة."
 description_zh: "打磨 CSCW 论文的行文：让群体层面框定、可被领域复用的概念、对参与者声音的谨慎处理与理论论证在不同传统读者间都清晰，并控制篇幅。CSCW 无硬性页数限制，但低于约 5,000 词或超过约 12,000 词会被额外审查，文字要经得起同一批审稿人二次细读。"
 examples_zh:
   - "帮我按 CSCW 的写法重写引言，把群体层面的贡献放到最前面"
   - "我的 CSCW 论文读起来太散，帮我检查概念、参与者引语和理论部分的写法"
-examples_ar:
-  - "استخدم أسلوب كتابة CSCW لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب كتابة CSCW على مشروعي الحالي"
 ---
 
 # CSCW Writing Style

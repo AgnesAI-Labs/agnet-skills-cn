@@ -1,6 +1,5 @@
 ---
 name: "neuron"
-name_ar: "Neuron"
 description: >-
   Use when targeting Neuron or deciding whether a neuroscience manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,21 +8,16 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - neuron
 examples:
   - Use neuron for this task
   - Help me apply neuron to my current project
 name_zh: "《Neuron》期刊匹配"
-description_ar: "استخدمه عند استهداف Neuron أو تقرير ما إذا كانت مخطوطة علوم أعصاب تناسب هذه المنصة. يشفّر ملاءمة المجلة، والتأطير، ومعيار المنهج والأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، وقواعد الرفض المكتبي."
 description_zh: "神经科学稿件能否进入 Cell Press 的 Neuron，关键在于是否做出跨越分子、突触、环路到认知行为的概念性推进，尤其青睐把机制与环路功能或行为连起来的研究。技能覆盖期刊定位、成果框定、方法与证据门槛、写作风格及直接拒稿风险。"
 examples_zh:
   - "我这篇只做了一个模型系统的神经环路研究，够不够投 Neuron？"
   - "按 Neuron 的要求帮我评估稿件的概念突破和期刊匹配度"
-examples_ar:
-  - "استخدم Neuron لهذه المهمة"
-  - "ساعدني في تطبيق Neuron على مشروعي الحالي"
 ---
 
 # Neuron (neuron)

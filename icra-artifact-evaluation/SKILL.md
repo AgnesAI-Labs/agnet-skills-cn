@@ -1,6 +1,5 @@
 ---
 name: "icra-artifact-evaluation"
-name_ar: "تقييم مواد ICRA"
 description: >-
   Use when packaging the artifacts behind an ICRA paper — ROS packages, controllers, simulation environments, trained policies, CAD and PCB files, datasets, and trial logs — into something a robotics reviewer or reader can actually run or audit, given that ICRA has no formal artifact-badging track to certify it for you.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - icra
   - artifact
@@ -18,14 +16,10 @@ examples:
   - Use icra artifact evaluation for this task
   - Help me apply icra artifact evaluation to my current project
 name_zh: "ICRA 产物评估"
-description_ar: "استخدمه عند تعبئة المواد وراء ورقة ICRA — حزم ROS ووحدات التحكم وبيئات المحاكاة والسياسات المدربة وملفات CAD وPCB ومجموعات البيانات وسجلات التجارب — في شيء يمكن لمراجع الروبوتات أو قارئ تشغيله أو تدقيقه فعلًا، نظرًا لأن ICRA لا تملك مسار شارات مواد رسميًا يصدّق لك."
 description_zh: "把 ICRA 论文背后的 ROS 包、控制器、仿真环境、训练好的策略、CAD 与 PCB 文件、数据集和试验日志整理成机器人审稿人或读者能真正运行或审计的形态；ICRA 没有正式的产物徽章赛道，需要自己按产物评估者的标准把关。"
 examples_zh:
   - "帮我整理 ICRA 论文的 ROS 包和仿真环境，让审稿人能直接复现实验"
   - "ICRA 没有 artifact badge，我该把 CAD、PCB 和策略权重打包到什么程度"
-examples_ar:
-  - "استخدم تقييم مواد ICRA لهذه المهمة"
-  - "ساعدني في تطبيق تقييم مواد ICRA على مشروعي الحالي"
 ---
 
 # ICRA Artifact Evaluation

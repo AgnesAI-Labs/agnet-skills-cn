@@ -1,6 +1,5 @@
 ---
 name: "crim-data-analysis"
-name_ar: "تحليل بيانات علم الجريمة"
 description: >-
   Use when executing and reporting the analysis for a Criminology (ASC / Wiley) manuscript so it survives expert review — honest uncertainty, robustness, and methods appropriate to crime counts, longitudinal panels, trajectory models, and recidivism survival. Guides analysis norms; it does not fabricate results.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - crim
   - data
@@ -18,14 +16,10 @@ examples:
   - Use crim data analysis for this task
   - Help me apply crim data analysis to my current project
 name_zh: "《Criminology》数据分析"
-description_ar: "استخدمه عند تنفيذ والإبلاغ عن التحليل لمخطوطة Criminology ‏(ASC / Wiley) بحيث تصمد أمام مراجعة الخبراء — عدم يقين صادق، ومتانة، وطرق مناسبة لأعداد الجرائم، واللوحات الطولية، ونماذج المسارات، وبقاء العود. يرشد أعراف التحليل؛ ولا يختلق النتائج."
 description_zh: "为 ASC/Wiley 的 Criminology 稿件执行并报告分析，要求诚实报告不确定性、稳健性，并匹配犯罪计数、纵向面板、轨迹模型和再犯生存分析等方法，适合撰写结果部分和回应审稿人质疑。"
 examples_zh:
   - "帮我按 Criminology 的要求重做犯罪计数的面板分析和稳健性检验"
   - "我的再犯生存模型审稿人质疑稳健性，帮我补做敏感性分析"
-examples_ar:
-  - "استخدم تحليل بيانات علم الجريمة لهذه المهمة"
-  - "ساعدني في تطبيق تحليل بيانات علم الجريمة على مشروعي الحالي"
 ---
 
 # Data Analysis (crim-data-analysis)

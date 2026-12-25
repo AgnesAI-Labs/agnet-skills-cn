@@ -1,6 +1,5 @@
 ---
 name: "hpca-review-process"
-name_ar: "عملية مراجعة HPCA"
 description: >-
   Use when reasoning about the HPCA review pipeline: the double-blind process, what a single combined rebuttal/revision window means, champion dynamics at the program-committee meeting, how to read each outcome, and how confidentiality and the preprint policy shape expectations.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - hpca
   - review
@@ -18,14 +16,10 @@ examples:
   - Use hpca review process for this task
   - Help me apply hpca review process to my current project
 name_zh: "HPCA 审稿流程"
-description_ar: "استخدمه عند التفكير في خط أنابيب مراجعة HPCA: العملية مزدوجة التعمية، وما تعنيه نافذة الرد/المراجعة الموحدة الواحدة، وديناميكيات المتبني في اجتماع لجنة البرنامج، وكيفية قراءة كل نتيجة، وكيف تشكّل السرية وسياسة المسودات الأولية التوقعات."
 description_zh: "解释 HPCA 的评审管线：双盲评审、合并 rebuttal/修订窗口的含义、程序委员会上的 champion 机制、各类录用结果如何解读，以及保密规则和预印本政策如何影响投稿预期。"
 examples_zh:
   - "HPCA 的 rebuttal 和修订合并在一起是什么意思，这段时间该做什么？"
   - "HPCA 审稿结果出来了是 weak accept，帮我分析它在程序委员会上还有戏吗？"
-examples_ar:
-  - "استخدم عملية مراجعة HPCA لهذه المهمة"
-  - "ساعدني في تطبيق عملية مراجعة HPCA على مشروعي الحالي"
 ---
 
 # HPCA Review Process

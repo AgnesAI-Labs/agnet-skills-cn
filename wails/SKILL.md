@@ -1,6 +1,5 @@
 ---
 name: wails
-name_ar: "إطار Wails"
 description: >-
   Wails is a Go framework for building desktop applications with web frontends:
   the backend is Go, the UI is any web framework (React, Vue, Svelte) rendered
@@ -15,7 +14,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - desktop
   - go
@@ -26,15 +24,11 @@ examples:
   - Use wails for this task
   - Help me apply wails to my current project
 name_zh: "Wails 桌面应用"
-description_ar: "Wails هو إطار عمل Go لبناء تطبيقات سطح المكتب بواجهات أمامية ويب: الخلفية بـ Go، والواجهة بأي إطار ويب (React وVue وSvelte) تُعرض في webview نظام التشغيل، وتُستدعى دوال Go من JavaScript عبر ارتباطات TypeScript مولّدة تلقائيًا. يُستخدم عندما يطلب المستخدم بناء تطبيق سطح مكتب بـ Go، أو تهيئة مشروع Wails، أو ربط دوال Go بالواجهة الأمامية، أو إضافة قوائم أو مربعات حوار أو أحداث أصلية، أو الترجمة المتقاطعة لـ Windows، أو الاختيار بين Wails v2 ونسخة v3 التجريبية. يغطي Wails v2، الإصدار المستقر."
 description_zh: >-
   用 Go 和任意 Web 前端框架（React、Vue、Svelte）构建轻量桌面应用，界面运行在系统 WebView 中，Go 方法通过自动生成的 TypeScript 绑定供前端调用。
 examples_zh:
   - "用 Wails 搭一个笔记应用，点击导出时弹出系统原生保存对话框"
   - "在 Ubuntu 上构建 Wails 应用并交叉编译出 Windows 版本"
-examples_ar:
-  - "استخدم إطار Wails لهذه المهمة"
-  - "ساعدني في تطبيق إطار Wails على مشروعي الحالي"
 ---
 
 # Wails — Desktop Apps with Go and Web Frontend

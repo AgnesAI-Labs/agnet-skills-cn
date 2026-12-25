@@ -1,23 +1,17 @@
 ---
 name: connect-observability
-name_ar: "توصيل القياسات الرصدية"
 name_zh: "遥测接入引导"
-description_ar: "اعثر على قياسات تطبيق Azure أو وكيل Foundry أو وصّلها لطلب صريح يتعلق بالرصد أو المراقبة أو التنبيه أو الصحة أو التشخيص التشغيلي. أكّد نطاق المصدر والوصول إلى القياسات الخاص بالمهمة؛ وليس اتصال التطبيق العام أو إنشاء الموارد أو جاهزية النشر. يمكن أن يسبق تصميم الأدوات/الجمع النشر؛ أجب عن الأسئلة المفاهيمية مباشرة. لا توفير تلقائي ولا تغييرات."
 description: "Find or connect an Azure application's or Foundry agent's telemetry for an explicit observability, monitoring, alerting, health or operational diagnosis request. Confirm source scope and task-specific telemetry access; not generic app connection, resource creation or deployment readiness. Instrumentation/collection design can precede deployment; answer conceptual questions directly. No automatic provisioning or changes."
 description_zh: "为 Azure 应用或 Foundry 智能体查找并连接遥测数据，用于明确的可观测性、监控、告警、健康或运维诊断请求：先确认来源范围与遥测访问权限，不自动开通资源。概念性问题直接回答。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 examples:
   - "Connect our app's telemetry for monitoring"
   - "Find where our agent's traces are going"
 examples_zh:
   - "把我们应用的遥测接进监控"
   - "看看智能体的追踪数据上报到哪了"
-examples_ar:
-  - "وصّل قياسات تطبيقنا للمراقبة"
-  - "اعثر على أين تذهب تتبعات وكيلنا"
 author: Microsoft
 version: 1.0.1
 tags:

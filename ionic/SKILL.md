@@ -1,6 +1,5 @@
 ---
 name: ionic
-name_ar: "إطار Ionic"
 description: >-
   Ionic is an open-source framework for building cross-platform mobile, desktop,
   and progressive web apps using web technologies (HTML, CSS,
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - mobile
   - cross-platform
@@ -24,15 +22,11 @@ examples:
   - Use ionic for this task
   - Help me apply ionic to my current project
 name_zh: "Ionic 跨平台应用开发"
-description_ar: "Ionic إطار عمل مفتوح المصدر لبناء تطبيقات جوال وسطح مكتب وتطبيقات ويب تقدمية متعددة المنصات باستخدام تقنيات الويب (HTML وCSS وJavaScript/TypeScript). استخدمه عند بناء تطبيقات بمكونات واجهة Ionic، أو دمج واجهات برمجة التطبيقات الأصلية للأجهزة عبر Capacitor، أو النشر إلى iOS وAndroid والويب من قاعدة كود واحدة."
 description_zh: >-
   Ionic 是基于 Web 技术构建跨平台移动、桌面和渐进式 Web 应用的开源框架，通过 Capacitor 访问原生设备 API。
 examples_zh:
   - "用 Ionic 加 React 搭一个带底部标签栏的应用并本地预览"
   - "在 Ionic 应用里通过 Capacitor 调用相机"
-examples_ar:
-  - "استخدم إطار Ionic لهذه المهمة"
-  - "ساعدني في تطبيق إطار Ionic على مشروعي الحالي"
 ---
 
 # Ionic — Cross-Platform Apps with Web Technologies

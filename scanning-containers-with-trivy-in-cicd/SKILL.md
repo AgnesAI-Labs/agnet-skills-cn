@@ -1,6 +1,5 @@
 ---
 name: "scanning-containers-with-trivy-in-cicd"
-name_ar: "فحص الحاويات بـ Trivy في CI/CD"
 description: >-
   'Integrates Aqua Security''s Trivy scanner into CI/CD pipelines to detect OS package and application dependency CVEs, Dockerfile misconfigurations, and issues in filesystems or git repositories, and to enforce severity-based quality gates that block vulnerable images from being deployed. Use when building Docker images in CI/CD and needing automated vulnerability scanning and pass/fail gates before registry push or production deployment. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - containers
   - trivy
@@ -18,14 +16,10 @@ examples:
   - Use scanning containers with trivy in cicd for this task
   - Help me apply scanning containers with trivy in cicd to my current project
 name_zh: "CI/CD 集成 Trivy 容器扫描"
-description_ar: "يدمج ماسح Aqua Security Trivy في خطوط CI/CD لكشف CVEs في حزم نظام التشغيل وتبعيات التطبيقات، وسوء تهيئة Dockerfile، والمشكلات في أنظمة الملفات أو مستودعات git، ولفرض بوابات جودة حسب الخطورة تمنع نشر الصور المعرضة للخطر. يُستخدم عند بناء صور Docker في CI/CD والحاجة إلى فحص تلقائي للثغرات وبوابات نجاح/فشل قبل الدفع إلى السجل أو النشر للإنتاج."
 description_zh: "把 Aqua Security 的 Trivy 集成进 CI/CD 流水线，扫描容器镜像的 OS 包与依赖 CVE、Dockerfile 错误配置及文件系统或 Git 仓库问题，并按严重级别设置质量门禁阻止有漏洞的镜像推送。"
 examples_zh:
   - "帮我把 Trivy 加到 GitHub Actions 里，出现高危 CVE 时就阻断镜像推送"
   - "给我们的 CI 流水线加一个 Trivy 质量门禁，只允许无严重漏洞的镜像推仓库"
-examples_ar:
-  - "استخدم فحص الحاويات بـ Trivy في CI/CD لهذه المهمة"
-  - "ساعدني في تطبيق فحص الحاويات بـ Trivy في CI/CD على مشروعي الحالي"
 ---
 
 # Scanning Containers with Trivy in CI/CD

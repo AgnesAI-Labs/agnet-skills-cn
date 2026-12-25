@@ -1,6 +1,5 @@
 ---
 name: "acm-symposium-on-user-interface-software-and-technology"
-name_ar: "مؤتمر UIST"
 description: >-
   Use when targeting ACM Symposium on User Interface Software and Technology (UIST) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for UI systems.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - acm
   - symposium
@@ -21,14 +19,10 @@ examples:
   - Use acm symposium on user interface software and technology for this task
   - Help me apply acm symposium on user interface software and technology to my current project
 name_zh: "ACM UIST 会议匹配"
-description_ar: "يُستخدم عند استهداف ACM Symposium on User Interface Software and Technology (UIST) أو تقرير مدى ملاءمة مخطوطة علوم حاسوب لهذا المحفل. يضبط ملاءمة المؤتمر، والتأطير، وعتبة الأدلة، وفحوص دورة التقديم، وموقف الرد، ومخاطر الرفض السريع (desk-reject) لأنظمة واجهات المستخدم."
 description_zh: "判断交互技术、输入、原型工具、AR/VR 交互、制造与界面工程等方向的稿件是否适合投 ACM UIST，要求交互系统新颖且有有说服力的使用演示，并提供投稿周期核查、审稿回复与桌拒风险提示。"
 examples_zh:
   - "我的新型输入设备论文适合投 UIST 吗？"
   - "UIST 投稿前帮我把交互系统演示的证据梳理一下"
-examples_ar:
-  - "استخدم مؤتمر UIST لهذه المهمة"
-  - "ساعدني في تطبيق مؤتمر UIST على مشروعي الحالي"
 ---
 
 # ACM Symposium on User Interface Software and Technology (UIST)

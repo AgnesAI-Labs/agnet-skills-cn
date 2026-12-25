@@ -1,6 +1,5 @@
 ---
 name: "socs-concept-building"
-name_ar: "بناء المفاهيم في 《社会学研究》"
 description: >-
   Use to extract concepts or mechanisms from empirical materials for 《社会学研究》 (Sociological Studies) — naming a phenomenon, defining it, bounding it, and moving back and forth between materials and sociological theory. Use especially for qualitative work that risks staying at the level of description.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - socs
   - concept
@@ -17,14 +15,10 @@ examples:
   - Use socs concept building for this task
   - Help me apply socs concept building to my current project
 name_zh: "《社会学研究》概念提炼"
-description_ar: "استخدمه لاستخراج المفاهيم أو الآليات من المواد التجريبية لمجلة 《社会学研究》(Sociological Studies) — تسمية ظاهرة وتعريفها وتحديد حدودها والتنقل بين المواد والنظرية السوسيولوجية. استخدمه خاصة للأعمال النوعية التي تخشى البقاء عند مستوى الوصف."
 description_zh: "从田野、访谈等经验材料中提炼《社会学研究》看重的研究概念：给现象命名、作出界定、划清与近邻概念的边界、指明机制内核与适用边界，并让概念与经典或当代社会学理论往返对话。"
 examples_zh:
   - "我的田野材料很丰富但提炼不出概念，帮我想个站得住的社会学概念"
   - "帮我给访谈里发现的这个现象命名并写清定义和适用边界"
-examples_ar:
-  - "استخدم بناء المفاهيم في 《社会学研究》 لهذه المهمة"
-  - "ساعدني في تطبيق بناء المفاهيم في 《社会学研究》 على مشروعي الحالي"
 ---
 
 # 概念提炼（socs-concept-building）

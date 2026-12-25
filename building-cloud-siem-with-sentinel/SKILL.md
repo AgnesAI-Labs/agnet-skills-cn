@@ -1,6 +1,5 @@
 ---
 name: "building-cloud-siem-with-sentinel"
-name_ar: "SIEM سحابي باستخدام Sentinel"
 description: >-
   Deploy Microsoft Sentinel as a cloud-native SIEM/SOAR by configuring multi-cloud data connectors (AWS, Azure, GCP), writing KQL detection and hunting queries, and building automated Logic Apps response playbooks. Use when establishing a centralized SOC for multi-cloud environments, migrating from a legacy SIEM, or performing petabyte-scale threat hunting; not for AWS-only setups where Security Hub/GuardDuty suffice or for endpoint EDR needs.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - cloud
   - siem
@@ -18,14 +16,10 @@ examples:
   - Use building cloud siem with sentinel for this task
   - Help me apply building cloud siem with sentinel to my current project
 name_zh: "Microsoft Sentinel 云 SIEM 搭建"
-description_ar: "نشر Microsoft Sentinel كـ SIEM/SOAR سحابي أصلي عبر تهيئة موصّلات بيانات متعددة السحابات (AWS، Azure، GCP)، وكتابة استعلامات KQL للكشف والاصطياد، وبناء كتب تشغيل استجابة Logic Apps الآلية. تُستخدم عند إنشاء SOC مركزي لبيئات متعددة السحابات، أو الترحيل من SIEM قديم، أو إجراء صيد تهديدات بمقياس بيتابايت؛ وليس لإعدادات AWS فقط حيث يكفي Security Hub/GuardDuty أو لاحتياجات EDR على نقاط النهاية."
 description_zh: "部署 Microsoft Sentinel 作为云原生 SIEM/SOAR：配置针对 AWS、Azure、GCP 的多云数据连接器，编写 KQL 检测与狩猎查询，并用 Logic Apps 构建自动化响应剧本，适合建设多云集中式 SOC 或从传统 SIEM 迁移。"
 examples_zh:
   - "把 AWS CloudTrail 和 Azure 审计日志接入 Sentinel，并写几条 KQL 检测规则"
   - "在 Sentinel 里用 Logic App 做个发现可疑登录自动禁用账号的响应剧本"
-examples_ar:
-  - "استخدم SIEM سحابي باستخدام Sentinel لهذه المهمة"
-  - "ساعدني في تطبيق SIEM سحابي باستخدام Sentinel على مشروعي الحالي"
 ---
 
 # Building Cloud SIEM with Sentinel

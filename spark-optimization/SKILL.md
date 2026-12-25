@@ -1,6 +1,5 @@
 ---
 name: spark-optimization
-name_ar: "تحسين Apache Spark"
 description: >-
   Optimize Apache Spark jobs with partitioning, caching, shuffle optimization,
   and memory tuning. Use when improving Spark performance, debugging slow jobs,
@@ -11,7 +10,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - spark
   - optimization
@@ -19,15 +17,11 @@ examples:
   - Use spark optimization for this task
   - Help me apply spark optimization to my current project
 name_zh: "Apache Spark 性能优化"
-description_ar: "حسّن مهام Apache Spark بالتقسيم والتخزين المؤقت وتحسين الخلط (shuffle) وضبط الذاكرة. استخدمه عند تحسين أداء Spark، أو استكشاف أخطاء المهام البطيئة، أو توسيع خطوط معالجة البيانات."
 description_zh: >-
   优化 Apache Spark 作业，涵盖分区策略、缓存、shuffle 优化、内存与执行器调优，以及处理数据倾斜和大规模数据处理管道。
 examples_zh:
   - "这个 Spark 作业 shuffle 特别慢，帮我优化分区和内存配置"
   - "数据倾斜严重，Spark 作业耗时翻倍，该怎么调优"
-examples_ar:
-  - "استخدم تحسين Apache Spark لهذه المهمة"
-  - "ساعدني في تطبيق تحسين Apache Spark على مشروعي الحالي"
 ---
 
 # Apache Spark Optimization

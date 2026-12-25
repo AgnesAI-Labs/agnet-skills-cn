@@ -1,6 +1,5 @@
 ---
 name: "cte-submission"
-name_ar: "تقديم CTE"
 description: >-
   Use when running the final pre-submission preflight for 《财贸经济》 — format, word count, blind review, references, anti-plagiarism, author info, transparent data sourcing, and supplementary files. 本技能服务于《财贸经济》(Finance & Trade Economics, CTE)。
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cte
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use cte submission for this task
   - Help me apply cte submission to my current project
 name_zh: "《财贸经济》投稿检查"
-description_ar: "استخدمه عند تشغيل الفحص النهائي قبل التقديم لـ 《财贸经济》 — التنسيق، وعدد الكلمات، والمراجعة المجهولة، والمراجع، ومكافحة الانتحال، ومعلومات المؤلف، ومصادر البيانات الشفافة، والملفات التكميلية. هذه المهارة تخدم 《财贸经济》(Finance & Trade Economics, CTE)."
 description_zh: "《财贸经济》提交前的预检清单：核对 DOC 或 DOCX 格式、章节编号、1.5–2.5 万字量级、摘要与关键词、JEL 分类、匿名评审处理（自引、致谢、基金、文件属性）、参考文献格式、查重、数据来源透明和补充材料，并提醒投稿前核对官网当年投稿须知。"
 examples_zh:
   - "明天就要投《财贸经济》了，帮我按投稿清单检查格式、匿名化和参考文献"
   - "我稿子里有基金信息和“作者前期研究”的自引，投稿前怎么处理匿名评审？"
-examples_ar:
-  - "استخدم تقديم CTE لهذه المهمة"
-  - "ساعدني في تطبيق تقديم CTE على مشروعي الحالي"
 ---
 
 # 投稿前 Preflight（cte-submission）

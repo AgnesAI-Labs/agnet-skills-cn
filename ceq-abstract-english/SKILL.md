@@ -1,6 +1,5 @@
 ---
 name: "ceq-abstract-english"
-name_ar: "الملخص الإنجليزي CEQ"
 description: >-
   Use when writing or polishing the English abstract and contribution statement for a 《经济学(季刊)》 (China Economic Quarterly, CEQ) manuscript — producing a tight English abstract (≤ ~100 words per the journal's guideline) that reads to a field economist and benchmarks the contribution against specific papers. Use at the polish stage, after identification and results are final.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ceq
   - abstract
@@ -18,14 +16,10 @@ examples:
   - Use ceq abstract english for this task
   - Help me apply ceq abstract english to my current project
 name_zh: "《经济学(季刊)》英文摘要"
-description_ar: "تُستخدم عند كتابة أو صقل الملخص الإنجليزي وبيان المساهمة لمخطوطة 《经济学(季刊)》(China Economic Quarterly، CEQ) — إنتاج ملخص إنجليزي مكثف (≤~100 كلمة وفق إرشاد المجلة) يُقرأ لخبير اقتصاد ميداني ويقيس المساهمة مقابل أوراق محددة. تُستخدم في مرحلة الصقل، بعد نهائية التحديد والنتائج."
 description_zh: "为《经济学(季刊)》稿件打磨英文摘要与贡献陈述：按刊方要求把摘要控制在约 100 词内，让领域经济学家一眼看懂研究问题、识别方法和量化结论，并用具体论文对标贡献，适合识别与结果定稿后的打磨阶段。"
 examples_zh:
   - "帮我把《经济学(季刊)》的英文摘要压到 100 词内并重写贡献句"
   - "英文摘要现在全是中式英语，按 CEQ 读者能看懂的标准润色一下"
-examples_ar:
-  - "استخدم الملخص الإنجليزي CEQ لهذه المهمة"
-  - "ساعدني في تطبيق الملخص الإنجليزي CEQ على مشروعي الحالي"
 ---
 
 # 英文摘要与贡献陈述（ceq-abstract-english）

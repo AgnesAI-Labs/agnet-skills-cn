@@ -1,6 +1,5 @@
 ---
 name: sql-optimizer
-name_ar: "محسّن SQL"
 description: >-
   Analyze and optimize SQL queries for performance. Use when a user asks to
   optimize a query, speed up a slow query, analyze a query plan, add indexes,
@@ -12,7 +11,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - sql
   - optimization
@@ -23,15 +21,11 @@ examples:
   - Use sql optimizer for this task
   - Help me apply sql optimizer to my current project
 name_zh: "SQL 查询优化器"
-description_ar: "حلّل وحسّن استعلامات SQL للأداء. استخدمه عندما يطلب المستخدم تحسين استعلام، أو تسريع استعلام بطيء، أو تحليل خطة استعلام، أو إضافة فهارس، أو إصلاح استعلامات N+1، أو تقليل زمن الاستعلام، أو ضبط أداء قاعدة البيانات، أو إعادة كتابة SQL للكفاءة. يدعم PostgreSQL وMySQL وSQLite."
 description_zh: >-
   针对 PostgreSQL、MySQL 和 SQLite 分析 SQL 查询的性能问题，重写低效语句、推荐合适索引、解读执行计划并修复 ORM 中的 N+1 查询，输出优化后的 SQL 与改动说明。
 examples_zh:
   - "帮我优化这条 SQL 报表查询，现在要跑 20 秒，目标 1 秒内"
   - "Django ORM 列表页触发了 N+1 查询，帮我找出并重写"
-examples_ar:
-  - "استخدم محسّن SQL لهذه المهمة"
-  - "ساعدني في تطبيق محسّن SQL على مشروعي الحالي"
 ---
 
 # SQL Optimizer

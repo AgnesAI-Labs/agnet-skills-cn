@@ -1,6 +1,5 @@
 ---
 name: "inquiry-into-economic-issues"
-name_ar: "مجلة «استكشاف القضايا الاقتصادية»"
 description: >-
   Use when targeting 《经济问题探索》(Inquiry into Economic Issues — 云南省发展和改革委员会主管、云南省宏观经济研究院（云南省产业研究院）主办的经济类月刊, 1980 创刊, 匿名审稿) or deciding whether a Chinese econ/management manuscript fits this venue. Encodes the journal's fit, framing, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - inquiry
   - economic
@@ -18,14 +16,10 @@ examples:
   - Use inquiry into economic issues for this task
   - Help me apply inquiry into economic issues to my current project
 name_zh: "《经济问题探索》投稿定位"
-description_ar: "استخدمه عند الاستهداف في مجلة «استكشاف القضايا الاقتصادية» (Inquiry into Economic Issues — مجلة شهرية في الاقتصاد تشرف عليها لجنة التنمية والإصلاح بمقاطعة يونان وتصدرها أكاديمية الاقتصاد الكلي بمقاطعة يونان (معهد الصناعة بمقاطعة يونان)، تأسست عام 1980، تخضع لتحكيم مجهول الهوية) أو عند تقرير مدى ملاءمة مخطوطة صينية في الاقتصاد/الإدارة لهذه المنصة. يرمّز ملاءمة المجلة وتأطيرها وأسلوبها الداخلي وإعادة التحقق الرسمي من التقديم واستدلالات الرفض الأولي."
 description_zh: "为《经济问题探索》投稿做选刊与改稿判断：该刊由云南省宏观经济研究院主办、非高校学报，偏好西南开放、边疆经济、产业升级与绿色发展的政策导向研究，并提示摘要四要素、顺序编码制和拒稿风险。"
 examples_zh:
   - "我研究西南边境贸易和区域协同的稿子适合投《经济问题探索》吗？"
   - "帮我把这篇通用经管稿改成《经济问题探索》更接受的区域政策叙事"
-examples_ar:
-  - "استخدم مجلة «استكشاف القضايا الاقتصادية» لهذه المهمة"
-  - "ساعدني في تطبيق مجلة «استكشاف القضايا الاقتصادية» على مشروعي الحالي"
 ---
 
 # 《经济问题探索》投稿（inquiry-into-economic-issues）

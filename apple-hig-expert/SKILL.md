@@ -1,6 +1,5 @@
 ---
 name: apple-hig-expert
-name_ar: "خبير HIG من Apple"
 description: >-
   Use when designing or reviewing iOS, macOS, watchOS or visionOS UI against
   Apple's Human Interface Guidelines, including Liquid Glass, contrast and tap
@@ -11,7 +10,6 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - apple
   - hig
@@ -20,15 +18,11 @@ examples:
   - Use apple hig expert for this task
   - Help me apply apple hig expert to my current project
 name_zh: "Apple HIG 设计规范"
-description_ar: "يُستخدم عند تصميم أو مراجعة واجهة iOS أو macOS أو watchOS أو visionOS وفق إرشادات Apple Human Interface Guidelines، بما في ذلك Liquid Glass والتباين وأهداف اللمس. يفحصها بـ hig_checker.py."
 description_zh: >-
   依据 Apple 人机界面指南设计和审查 iOS、macOS、watchOS、visionOS 界面，涵盖 Liquid Glass 设计语言、对比度与点击区域，并可用 hig_checker.py 检查合规性。
 examples_zh:
   - "帮我按 Apple HIG 审查这个 iOS 设置页设计，检查点击区域和对比度"
   - "我要做一个 visionOS 新界面，先讲一下 Liquid Glass 的设计要点"
-examples_ar:
-  - "استخدم خبير HIG من Apple لهذه المهمة"
-  - "ساعدني في تطبيق خبير HIG من Apple على مشروعي الحالي"
 ---
 
 # Apple HIG Expert

@@ -1,6 +1,5 @@
 ---
 name: plunk
-name_ar: "Plunk"
 description: >-
   Send transactional and marketing emails with Plunk. Use when a user asks to
   send emails from an app, set up email automation, create drip campaigns, or
@@ -11,7 +10,6 @@ license: Apache-2.0
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - plunk
   - email
@@ -22,15 +20,11 @@ examples:
   - Use plunk for this task
   - Help me apply plunk to my current project
 name_zh: "Plunk 邮件发送"
-description_ar: "أرسل رسائل البريد التعاملية والتسويقية باستخدام Plunk. استخدمه عندما يطلب المستخدم إرسال رسائل بريد من تطبيق، أو إعداد أتمتة البريد، أو إنشاء حملات drip، أو استخدام منصة بريد مفتوحة المصدر بسيطة."
 description_zh: >-
   使用开源的 Plunk 邮件平台发送事务邮件和营销邮件，支持事件触发的工作流、滴灌序列、群发活动、联系人管理以及通过 Docker 自托管，后端基于 Amazon SES。
 examples_zh:
   - "用户 Stripe 付款成功后，用 Plunk 自动发一封收据邮件"
   - "在 Plunk 里设计一个包含三封邮件的用户引导序列，并按事件触发"
-examples_ar:
-  - "استخدم Plunk لهذه المهمة"
-  - "ساعدني في تطبيق Plunk على مشروعي الحالي"
 ---
 
 # Plunk

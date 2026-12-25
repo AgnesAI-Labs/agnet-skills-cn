@@ -1,23 +1,17 @@
 ---
 name: power-bi-report-design-consultation
-name_ar: "استشارات تصميم تقارير Power BI"
 name_zh: "Power BI 报表设计"
-description_ar: "مطالبة لتصميم تصورات تقارير Power BI لإنشاء تقارير فعّالة وسهلة الاستخدام ويسهل الوصول إليها مع الاختيار الأمثل للمخططات وتصميم التخطيط."
 description: Power BI report visualization design prompt for creating effective, user-friendly, and accessible reports with optimal chart selection and layout design.
 description_zh: "Power BI 报表可视化设计咨询：选对图表、布局设计，产出有效、友好且无障碍的报表。要设计或改进报表视觉时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 examples:
   - "Redesign this report for clarity"
   - "Pick the right chart for this comparison"
 examples_zh:
   - "把这份报表重新设计得更清晰"
   - "这个对比该用哪种图？"
-examples_ar:
-  - "أعد تصميم هذا التقرير لمزيد من الوضوح"
-  - "اختر المخطط المناسب لهذه المقارنة"
 author: GitHub
 version: 1.0.0
 tags:

@@ -1,6 +1,5 @@
 ---
 name: "iccv-topic-selection"
-name_ar: "اختيار موضوع ICCV"
 description: >-
   Use when deciding whether a computer-vision project should target ICCV, weighing the biennial odd-year cadence and its two-year option cost, what the Marr Prize lineage says about ICCV taste, honest odds at 24% acceptance, and when to hold work for CVPR, ECCV, WACV, or a journal instead of forcing the March deadline.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - iccv
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use iccv topic selection for this task
   - Help me apply iccv topic selection to my current project
 name_zh: "ICCV 选题定位"
-description_ar: "استخدمه عند تحديد ما إذا كان مشروع رؤية حاسوبية يجب أن يستهدف ICCV، مع الموازنة بين الإيقاع الفردي كل سنتين وتكلفة خيار السنتين، وما تقوله سلالة جائزة Marr عن ذوق ICCV، والاحتمالات الصادقة عند قبول 24%، ومتى يُحتفظ بالعمل لـ CVPR أو ECCV أو WACV أو مجلة بدل إجبار موعد مارس."
 description_zh: "判断计算机视觉项目是否应投往两年一届的 ICCV：权衡奇数年周期与等待成本、从 Marr Prize 谱系看 ICCV 的偏好、以约 24% 录用率评估真实胜算，并决定何时保留成果改投 CVPR、ECCV、WACV 或期刊而非硬赶三月截止。"
 examples_zh:
   - "我的视觉项目现在还不成熟，是该赶 ICCV 还是等明年的 CVPR？"
   - "我的工作偏应用和基准分析，适合投 ICCV 吗？"
-examples_ar:
-  - "استخدم اختيار موضوع ICCV لهذه المهمة"
-  - "ساعدني في تطبيق اختيار موضوع ICCV على مشروعي الحالي"
 ---
 
 # ICCV Topic Selection

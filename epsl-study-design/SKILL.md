@@ -1,6 +1,5 @@
 ---
 name: "epsl-study-design"
-name_ar: "تصميم دراسة EPSL"
 description: >-
   Use when designing the sampling, analytical, experimental, or modeling program for an Earth and Planetary Science Letters (EPSL) manuscript so the design can carry a process-level claim — sample context, reference materials, replication, blank control, and model resolution planned before data exist. It guides design decisions; it does not execute the campaign.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - epsl
   - study
@@ -18,14 +16,10 @@ examples:
   - Use epsl study design for this task
   - Help me apply epsl study design to my current project
 name_zh: "《Earth and Planetary Science Letters》研究设计"
-description_ar: "استخدمها عند تصميم برنامج أخذ العينات أو التحليل أو التجربة أو النمذجة لمخطوطة Earth and Planetary Science Letters (EPSL) بحيث يحمل التصميم ادعاءً على مستوى العمليات — سياق العينة، والمواد المرجعية، والتكرار، والتحكم بالفراغ، ودقة النموذج مخطط لها قبل وجود البيانات. توجّه قرارات التصميم؛ ولا تنفّذ الحملة."
 description_zh: "设计 Earth and Planetary Science Letters 稿件的采样、分析、实验或建模方案，使其能支撑过程层面的论断：提前规划样品背景、标样与空白对照、重复实验和模型分辨率检验，避免无背景样品或无分辨率测试等常见硬伤。"
 examples_zh:
   - "帮我设计这次 EPSL 同位素分析的采样与标准物质方案，让设计能撑住过程级结论"
   - "审稿人质疑我的样品没有背景信息，下一轮 Earth and Planetary Science Letters 实验该怎么补设计"
-examples_ar:
-  - "استخدم تصميم دراسة EPSL لهذه المهمة"
-  - "ساعدني في تطبيق تصميم دراسة EPSL على مشروعي الحالي"
 ---
 
 # Study Design (epsl-study-design)

@@ -1,6 +1,5 @@
 ---
 name: "amj-writing-style"
-name_ar: "أسلوب الكتابة AMJ"
 description: >-
   Use for full-manuscript prose polish of an Academy of Management Journal (AMJ) manuscript — front-loading the argument, active voice, structure, and AOM house style. Polishes language and structure; it does not create the theoretical contribution (amj-contribution-framing) or fix the analysis (amj-data-analysis).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - amj
   - style
@@ -17,14 +15,10 @@ examples:
   - Use amj writing style for this task
   - Help me apply amj writing style to my current project
 name_zh: "《Academy of Management Journal》写作规范"
-description_ar: "يُستخدم لصقل نثر المخطوطة كاملةً في Academy of Management Journal (AMJ) — تقديم الحجة في المقدمة، والصوت النشط، والبنية، وأسلوب AOM الداخلي. يصقل اللغة والبنية؛ ولا ينشئ الإسهام النظري (amj-contribution-framing) أو يصلح التحليل (amj-data-analysis)."
 description_zh: "对 AMJ 全文做语言与结构润色：突出前置论证、使用主动语态、理清理论→方法→结果→讨论的脉络并按 AOM 体例排版，在理论和方法定稿之后进行。"
 examples_zh:
   - "我的 AMJ 论文被动句太多、论点埋在术语里，帮我做语言和结构润色"
   - "导言第一页看不出贡献，帮我按 AMJ 的行文习惯重写开篇"
-examples_ar:
-  - "استخدم أسلوب الكتابة AMJ لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب الكتابة AMJ على مشروعي الحالي"
 ---
 
 # Writing Style (amj-writing-style)

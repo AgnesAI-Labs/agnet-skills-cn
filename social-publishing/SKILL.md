@@ -1,6 +1,5 @@
 ---
 name: social-publishing
-name_ar: "النشر على وسائل التواصل"
 description: >-
   Schedule and publish social media posts across 13 platforms (X, LinkedIn,
   Instagram, Facebook Pages, TikTok, Discord, Telegram, YouTube, Reddit,
@@ -13,7 +12,6 @@ license: MIT
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 tags:
   - social
   - publishing
@@ -21,15 +19,11 @@ examples:
   - Use social publishing for this task
   - Help me apply social publishing to my current project
 name_zh: "社媒多平台发布"
-description_ar: "جدوِل وانشر منشورات وسائل التواصل عبر 13 منصة (X وLinkedIn وInstagram وFacebook Pages وTikTok وDiscord وTelegram وYouTube وReddit وWordPress وPinterest) عبر واجهة SocialClaw API. استخدمه عندما يريد المستخدم نشر أو جدولة أو إدارة محتوى وسائل التواصل برمجيًا. يتطلب SOCIALCLAW_API_KEY."
 description_zh: >-
   通过 SocialClaw API 在 X、LinkedIn、Instagram、TikTok、YouTube、Reddit 等 13 个平台发布或定时发布内容，支持上传媒体、内容日历和互动数据分析。
 examples_zh:
   - "把这条新品消息同时发到 X、LinkedIn 和 Telegram，并安排在明早九点"
   - "上传这张海报，通过 SocialClaw 发布到 Instagram 和 Facebook 主页"
-examples_ar:
-  - "استخدم النشر على وسائل التواصل لهذه المهمة"
-  - "ساعدني في تطبيق النشر على وسائل التواصل على مشروعي الحالي"
 ---
 
 # Social Publishing

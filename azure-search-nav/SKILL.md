@@ -1,23 +1,17 @@
 ---
 name: azure-search-nav
-name_ar: "روابط مدخل Azure عبر البحث"
 name_zh: "Azure 门户导航"
-description_ar: "ينشئ رابطًا عميقًا في مدخل Azure إلى شفرة/عنصر قائمة محدد للموارد المدعومة Microsoft.ContainerService وMicrosoft.Kubernetes وMicrosoft.Compute باستخدام واجهة البحث الدلالي aks-search-direct-mid. متى: «find where in the Azure portal to do something»، «search the portal for an operation»، «construct a portal link from a search query and a resource»."
 description: "Builds an Azure portal deep link to a specific blade/menu item for supported Microsoft.ContainerService, Microsoft.Kubernetes, and Microsoft.Compute resources using the aks-search-direct-mid semantic search API. WHEN: 'find where in the Azure portal to do something', 'search the portal for an operation', 'construct a portal link from a search query and a resource'."
 description_zh: "用语义搜索 API 为 Azure 门户特定页签生成深链接，支持 ContainerService、Kubernetes 和 Compute 资源。想知道某个操作在门户里的位置或想分享门户链接时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Find where in the portal to restart a node pool"
   - "Build a portal link for this resource"
 examples_zh:
   - "在门户里去哪里重启节点池？"
   - "给这个资源生成一个门户链接"
-examples_ar:
-  - "ابحث عن موضع إعادة تشغيل مجمع العُقد في المدخل"
-  - "أنشئ رابط مدخل لهذا المورد"
 author: Microsoft
 version: 1.0.1
 tags:

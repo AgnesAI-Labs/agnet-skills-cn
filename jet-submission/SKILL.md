@@ -1,6 +1,5 @@
 ---
 name: "jet-submission"
-name_ar: "التقديم — JET"
 description: >-
   Use when running the final pre-submission preflight for the Journal of Economic Theory (JET) via Elsevier Editorial Manager — editable Word/LaTeX source (no PDF source), 250-word abstract, 1-7 keywords, optional Highlights, author-year proof-stage references, Option C data statement, generative-AI disclosure, and the APC-vs-submission-fee distinction. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jet
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use jet submission for this task
   - Help me apply jet submission to my current project
 name_zh: "《Journal of Economic Theory》投稿检查"
-description_ar: "استخدمها عند إجراء الفحص النهائي قبل التقديم إلى Journal of Economic Theory (JET) عبر Elsevier Editorial Manager — مصدر Word/LaTeX قابل للتحرير (لا مصدر PDF)، وملخص من 250 كلمة، و1-7 كلمات مفتاحية، وHighlights اختيارية، ومراجع المؤلف-السنة في مرحلة البرهان، وبيان بيانات الخيار C، وإفصاح الذكاء الاصطناعي التوليدي، والتمييز بين APC ورسم التقديم. فحوصات نهائية؛ ولا تصوغ المحتوى."
 description_zh: "经由 Elsevier Editorial Manager 投《Journal of Economic Theory》前的终检：可编辑的 Word 或 LaTeX 源文件（不收 PDF 源稿）、250 词摘要、1–7 个关键词、可选 Highlights、数据声明、AI 披露以及 APC 与投稿费的区别。"
 examples_zh:
   - "明天要投 JET，帮我检查源文件、摘要长度、关键词和 AI 披露"
   - "JET 投稿说我交的是 PDF 源稿不合格，帮我核对 Editorial Manager 的要求"
-examples_ar:
-  - "استخدم التقديم — JET لهذه المهمة"
-  - "ساعدني في تطبيق التقديم — JET على مشروعي الحالي"
 ---
 
 # Submission Preflight (jet-submission)

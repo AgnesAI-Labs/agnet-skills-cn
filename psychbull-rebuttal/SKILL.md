@@ -1,6 +1,5 @@
 ---
 name: "psychbull-rebuttal"
-name_ar: "ردود Psychological Bulletin"
 description: >-
   Use when writing the response to a Psychological Bulletin revise-and-resubmit. A synthesis R&R often demands re-running the search, adding studies, or new bias/moderator analyses, so the response must satisfy every reviewer and the editor while keeping the meta-analysis internally consistent. Structures the response letter; it does not fabricate results.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - psychbull
   - rebuttal
@@ -17,14 +15,10 @@ examples:
   - Use psychbull rebuttal for this task
   - Help me apply psychbull rebuttal to my current project
 name_zh: "《Psychological Bulletin》审稿回复"
-description_ar: "يُستخدم عند كتابة الرد على مراجعة وتقديم من جديد في Psychological Bulletin. غالباً ما تتطلب مراجعة وتقديم من جديد للتوليف إعادة البحث أو إضافة دراسات أو تحليلات جديدة للتحيز/المعدّلات، لذا يجب أن يرضي الرد كل مراجع ومحرر مع الحفاظ على اتساق التحليل البعدي داخلياً. يهيكل خطاب الرد؛ ولا يختلق النتائج."
 description_zh: "为《Psychological Bulletin》的修改重投撰写答复信：审稿意见常涉及重新检索、追加研究或新的偏倚与调节分析，任何改动都会牵动下游估计、表格和图形，答复必须在不破坏元分析内部一致性和已存放材料的前提下说服每位审稿人和编辑。只组织答复，不编造结果。"
 examples_zh:
   - "Psychological Bulletin 的 R&R 要求扩大检索并补做偏倚分析，帮我写回复信并规划修订"
   - "审稿人意见牵涉重算效应量，帮我梳理哪些表格和图形需要同步更新并在答复中说明"
-examples_ar:
-  - "استخدم ردود Psychological Bulletin لهذه المهمة"
-  - "ساعدني في تطبيق ردود Psychological Bulletin على مشروعي الحالي"
 ---
 
 # R&R Rebuttal (psychbull-rebuttal)

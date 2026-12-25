@@ -1,6 +1,5 @@
 ---
 name: "jebo-rebuttal"
-name_ar: "الرد على المحكمين — JEBO"
 description: >-
   Use when a Journal of Economic Behavior & Organization (JEBO) decision letter arrives and a response-to-referees strategy is needed — triaging a revise-and-resubmit, ordering concessions vs. pushback, and re-running experiments where required. Plans the revision and response letter; it does not run the new analysis.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jebo
   - rebuttal
@@ -17,14 +15,10 @@ examples:
   - Use jebo rebuttal for this task
   - Help me apply jebo rebuttal to my current project
 name_zh: "《Journal of Economic Behavior & Organization》审稿回复"
-description_ar: "استخدمها عند وصول خطاب قرار من Journal of Economic Behavior & Organization (JEBO) والحاجة إلى استراتيجية رد على المحكمين — فرز مراجعة وإعادة التقديم، وترتيب التنازلات مقابل التمسك بالرأي، وإعادة إجراء التجارب عند اللزوم. تخطط للمراجعة وخطاب الرد؛ ولا تجري التحليل الجديد."
 description_zh: "收到 Journal of Economic Behavior & Organization 决定信后规划返修与回复：分诊返修意见，排序哪些让步、哪些据理力争，并在需要时重跑实验；只负责策略与回复信，不代跑新分析。"
 examples_zh:
   - "JEBO 的返修意见回来了，两位审稿人分歧很大，帮我把让步和反驳的顺序排出来"
   - "审稿人要我补一组被试，帮我按 Journal of Economic Behavior & Organization 的返修要求规划回复信"
-examples_ar:
-  - "استخدم الرد على المحكمين — JEBO لهذه المهمة"
-  - "ساعدني في تطبيق الرد على المحكمين — JEBO على مشروعي الحالي"
 ---
 
 # Rebuttal & Revision (jebo-rebuttal)

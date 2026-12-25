@@ -1,6 +1,5 @@
 ---
 name: pandas
-name_ar: "pandas"
 description: >-
   Assists with loading, cleaning, transforming, and analyzing tabular data using
   pandas. Use when importing CSV/Excel/SQL data, handling missing values,
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - pandas
   - data-analysis
@@ -24,15 +22,11 @@ examples:
   - Use pandas for this task
   - Help me apply pandas to my current project
 name_zh: "Pandas 数据分析"
-description_ar: "يساعد في تحميل البيانات الجدولية وتنظيفها وتحويلها وتحليلها باستخدام pandas. استخدمه عند استيراد بيانات CSV/Excel/SQL، أو التعامل مع القيم المفقودة، أو إجراء تجميعات groupby، أو دمج مجموعات البيانات، أو العمل مع السلاسل الزمنية، أو بناء مجموعات بيانات جاهزة للتحليل. كلمات التفعيل: pandas، dataframe، csv، groupby، merge، time series، data cleaning."
 description_zh: >-
   使用 pandas 加载、清洗、转换和分析表格数据，支持 CSV、Excel、SQL、Parquet 等格式，以及缺失值处理、groupby 聚合、数据集合并和时间序列分析。
 examples_zh:
   - "用 pandas 清洗这份销售数据，处理缺失值后按产品做月度聚合"
   - "帮我把多个来源的客户数据合并，并补全重复和格式不统一的字段"
-examples_ar:
-  - "استخدم pandas لهذه المهمة"
-  - "ساعدني في تطبيق pandas على مشروعي الحالي"
 ---
 
 # Pandas

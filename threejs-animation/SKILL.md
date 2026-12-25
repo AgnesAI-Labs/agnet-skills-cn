@@ -1,6 +1,5 @@
 ---
 name: threejs-animation
-name_ar: "تحريك مشاهد Three.js"
 description: >-
   Keyframe, skeletal and morph-target animation, procedural motion and clip
   blending, on WebGL or with WebGPU and TSL. Use when animating objects, playing
@@ -12,7 +11,6 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - threejs
   - animation
@@ -20,15 +18,11 @@ examples:
   - Use threejs animation for this task
   - Help me apply threejs animation to my current project
 name_zh: "Three.js 动画"
-description_ar: "تحريك بالإطارات المفتاحية والهيكل العظمي وأهداف التشوه، والحركة الإجرائية ومزج المقاطع، على WebGL أو بـ WebGPU وTSL. يُستخدم عند تحريك الكائنات أو تشغيل رسوم glTF المتحركة أو إمالة العظام أو قيادة أهداف التشوه أو مزج المقاطع والانتقال بينها."
 description_zh: >-
   面向 three.js 的关键帧、骨骼和变形目标动画，以及程序化运动和动画片段混合，支持 WebGL 与 WebGPU/TSL，适合驱动 glTF 动画、骨骼姿势和片段交叉淡入淡出。
 examples_zh:
   - "帮我用 three.js 的 AnimationMixer 播放这个 glTF 模型的行走动画"
   - "在 three.js 里实现两个动画片段之间的平滑交叉淡入淡出"
-examples_ar:
-  - "استخدم تحريك مشاهد Three.js لهذه المهمة"
-  - "ساعدني في تطبيق تحريك مشاهد Three.js على مشروعي الحالي"
 ---
 
 # Three.js Animation

@@ -1,6 +1,5 @@
 ---
 name: checkpoint-promotion
-name_ar: "ترقية نقطة التفتيش"
 description: >-
   Gate fine-tuned checkpoints with drift budgets, paired comparison, and
   forgetting checks before promotion. Use after a training run produces a
@@ -12,7 +11,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - checkpoint
   - promotion
@@ -20,15 +18,11 @@ examples:
   - Use checkpoint promotion for this task
   - Help me apply checkpoint promotion to my current project
 name_zh: "模型检查点晋级门禁"
-description_ar: "بوابة لنقاط التفتيش المضبوطة بدقة بحدود الانحراف والمقارنة المزدوجة وفحوصات النسيان قبل الترقية. تُستخدم بعد أن ينتج تشغيل تدريب نقطة تفتيش، أو عند تقرير ما إذا كان نموذج مضبوط يُنشر، أو عندما يحتاج نموذج مُرقّى إلى إعادة بوابة مقابل ذهبيات محدثة."
 description_zh: >-
   在微调模型上线前对检查点做四阶段门禁评估，包括漂移预算、成对比较和灾难性遗忘检查，输出 PROMOTE 或 REJECT 结论。
 examples_zh:
   - "训练跑完了，帮我按四阶段门禁评估这个检查点能不能上线"
   - "用更新后的黄金集重新评审这个已晋级模型的漂移和遗忘情况"
-examples_ar:
-  - "استخدم ترقية نقطة التفتيش لهذه المهمة"
-  - "ساعدني في تطبيق ترقية نقطة التفتيش على مشروعي الحالي"
 ---
 
 # Checkpoint Promotion

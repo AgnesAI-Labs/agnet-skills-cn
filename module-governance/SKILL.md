@@ -1,23 +1,17 @@
 ---
 name: module-governance
-name_ar: "حوكمة الوحدات"
 name_zh: "模块治理"
-description_ar: "أنشئ أو حافظ على تعليمات الوكيل المحلية لوحدة أعمال، وروابط سياق النطاق، وملكية الواجهات عند تنفيذ وحدة جديدة أو تغيير مسؤولياتها. أعد استخدام قواعد مستوى المشروع وسير عمل ECC الحالية؛ إصلاحات الأخطاء العادية والتنسيق ونقاشات التصميم للقراءة فقط لا تبدأ تهيئة توثيق الوحدة."
 description: "Establish or maintain a business module's local agent instructions, domain-context links, and interface ownership when implementing a new module or changing its responsibilities. Reuse project-level rules and existing ECC workflows; ordinary bug fixes, styling, and read-only design discussions do not start module documentation setup."
 description_zh: "新建业务模块或变更其职责时，建立或维护该模块的本地代理指令、领域语境链接与接口所有权：复用项目级规则与既有 ECC 工作流；普通 bug 修复和只读讨论不触发。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 examples:
   - "Set up governance for this new module"
   - "Update the module's ownership rules"
 examples_zh:
   - "给这个新模块建立治理配置"
   - "更新一下模块的归属规则"
-examples_ar:
-  - "هيّئ الحوكمة لهذه الوحدة الجديدة"
-  - "حدّث قواعد ملكية الوحدة"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

@@ -1,6 +1,5 @@
 ---
 name: behat-skill
-name_ar: "اختبارات Behat BDD لـ PHP"
 description: >-
   Generates Behat BDD tests for PHP with Gherkin feature files and MinkContext
   for browser testing. Use when user mentions "Behat", "PHP BDD", "Mink",
@@ -12,7 +11,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - behat
   - skill
@@ -20,15 +18,11 @@ examples:
   - Use behat skill for this task
   - Help me apply behat skill to my current project
 name_zh: "Behat BDD 测试"
-description_ar: "يولّد اختبارات Behat BDD لـ PHP مع ملفات ميزات Gherkin وMinkContext لاختبار المتصفح. تُستخدم عندما يذكر المستخدم «Behat» أو «PHP BDD» أو «Mink» أو «behat.yml». المحفزات: «Behat»، «PHP BDD»، «Mink»، «behat.yml»، «FeatureContext PHP»."
 description_zh: >-
   为 PHP 项目生成 Behat BDD 测试，包括 Gherkin 特性文件、MinkContext 浏览器测试和自定义上下文，适用于 PHP 行为驱动开发。
 examples_zh:
   - "帮我给 PHP 登录功能写一个 Behat 特性文件，并用 Mink 跑浏览器场景"
   - "配置 behat.yml 让 Behat 连接 Selenium 做端到端测试"
-examples_ar:
-  - "استخدم اختبارات Behat BDD لـ PHP لهذه المهمة"
-  - "ساعدني في تطبيق اختبارات Behat BDD لـ PHP على مشروعي الحالي"
 ---
 
 # Behat BDD Skill

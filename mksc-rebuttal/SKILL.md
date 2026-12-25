@@ -1,6 +1,5 @@
 ---
 name: "mksc-rebuttal"
-name_ar: "الرد على المحكّمين في Marketing Science"
 description: >-
   Use when drafting the revision and response letter after a Marketing Science revise-and-resubmit — structuring point-by-point responses to the Senior/Associate Editor and reviewers across a multi-round process, especially on assumptions, identification, counterfactuals, computation, and replication. Drafts the response after revising; it does not interpret the decision (mksc-review-process).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - mksc
   - rebuttal
@@ -17,14 +15,10 @@ examples:
   - Use mksc rebuttal for this task
   - Help me apply mksc rebuttal to my current project
 name_zh: "《Marketing Science》审稿回复"
-description_ar: "استخدمه عند صياغة المراجعة وخطاب الرد بعد مراجعة وإعادة تقديم في Marketing Science — هيكلة الردود النقطة بنقطة إلى المحرر الأول/المساعد والمراجعين عبر عملية متعددة الجولات، خاصة حول الافتراضات والتحديد والحالات المضادة للواقع والحساب والتكرار. يصوغ الرد بعد المراجعة؛ ولا يفسّر القرار (mksc-review-process)."
 description_zh: "在 Marketing Science 修改再投后起草修订与回复信：针对高级编辑、副编辑和审稿人的意见逐条回应，聚焦假设、识别、反事实、计算和复现等争议，在多轮评审中协调互相冲突的审稿要求。"
 examples_zh:
   - "Marketing Science 给了 revise and resubmit，帮我按审稿人关于识别和反事实的质疑写逐条回复"
   - "两位审稿人对模型假设意见冲突，帮我写一封给副编辑的 response 说明取舍"
-examples_ar:
-  - "استخدم الرد على المحكّمين في Marketing Science لهذه المهمة"
-  - "ساعدني في تطبيق الرد على المحكّمين في Marketing Science على مشروعي الحالي"
 ---
 
 # R&R Response & Rebuttal (mksc-rebuttal)

@@ -1,6 +1,5 @@
 ---
 name: "icsme-author-response"
-name_ar: "رد المؤلف على ICSME"
 description: >-
   Use when drafting an IEEE ICSME author response during the double-anonymous author-response period, covering the early-decision cut that decides whether you respond at all, answering the PC's specific "Response Recommended" questions with existing evidence, staying anonymous, and doing it in one round with no Major Revision safety net.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - icsme
   - author
@@ -18,14 +16,10 @@ examples:
   - Use icsme author response for this task
   - Help me apply icsme author response to my current project
 name_zh: "ICSME 审稿回复"
-description_ar: "استخدمه عند صياغة رد مؤلف IEEE ICSME خلال فترة الرد المزدوجة المجهولة، ويغطي القطع بالقرار المبكر الذي يحدد ما إذا كنت سترد أصلًا، والإجابة عن أسئلة اللجنة المحددة «Response Recommended» بالأدلة الموجودة، والبقاء مجهولًا، وفعل ذلك في جولة واحدة بلا شبكة أمان لمراجعة كبرى."
 description_zh: "在 ICSME 双匿名作者答复窗口内撰写审稿回复：先判断论文处于 Accept、Reject 还是 Response Recommended 哪一档，再逐条回答 PC 提出的问题，保持匿名并利用仅有一次、没有大修机会的答复轮次。"
 examples_zh:
   - "收到 ICSME 的 Response Recommended 通知，帮我把审稿人提出的五个问题逐条回复"
   - "ICSME 作者回复要匿名写，帮我把回复信改到不泄露作者身份"
-examples_ar:
-  - "استخدم رد المؤلف على ICSME لهذه المهمة"
-  - "ساعدني في تطبيق رد المؤلف على ICSME على مشروعي الحالي"
 ---
 
 # ICSME Author Response

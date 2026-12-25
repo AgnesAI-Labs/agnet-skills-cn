@@ -7,10 +7,6 @@ category: "business"
 category_name: "Business Operations"
 category_name_zh: "商业运营"
 examples_zh: ["帮我规划一款 AI 知识库产品的核心功能和 MVP 范围。"]
-name_ar: "تخطيط ميزات المنتج"
-description_ar: "خطط للميزات والأولويات والتبعيات ونطاق الإصدارات ومعايير القبول للمنتجات الجديدة والقائمة، واختبر الافتراضات بنسخة أولية عند الحاجة."
-category_name_ar: "عمليات الأعمال"
-examples_ar: ["خطط للميزات الأساسية ونطاق النسخة الأولى لمنتج قاعدة معرفة بالذكاء الاصطناعي."]
 license: MIT
 metadata:
   author: "kiki 77 (debraday885-lab)"

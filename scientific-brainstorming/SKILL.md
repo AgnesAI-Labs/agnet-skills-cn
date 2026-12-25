@@ -1,6 +1,5 @@
 ---
 name: scientific-brainstorming
-name_ar: "العصف الذهني العلمي"
 description: >-
   Facilitates evidence-aware scientific ideation with independent generation,
   structured discussion, explicit assumptions, transparent evaluation,
@@ -14,7 +13,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - scientific
   - brainstorming
@@ -22,15 +20,11 @@ examples:
   - Use scientific brainstorming for this task
   - Help me apply scientific brainstorming to my current project
 name_zh: "科研头脑风暴"
-description_ar: "يسهّل توليد الأفكار العلمية الواعية بالأدلة عبر الإنتاج المستقل والنقاش المنظم والافتراضات الصريحة والتقييم الشفاف والمراجعة الخصومة وسجلات القرارات. يُستخدم في العصف الذهني البحثي المبكر أو ترتيب الاتجاهات المرشحة؛ ويُحال التحقق التجريبي وتصميم الدراسات والمراجعة الأخلاقية أو التنظيمية والأسئلة السريرية إلى الخبراء أو المهارات المناسبة."
 description_zh: >-
   用于早期科研选题与方向优先排序，通过独立发散、结构化讨论、显式假设、对抗式评审和决策记录，产出有证据意识的候选研究方向，而非验证结论。
 examples_zh:
   - "帮我围绕肿瘤早筛的液体活检方向做一轮头脑风暴，列出几个值得探索的候选课题"
   - "把团队提出的三个研究方向按可行性和证据强度排序，并记录取舍理由"
-examples_ar:
-  - "استخدم العصف الذهني العلمي لهذه المهمة"
-  - "ساعدني في تطبيق العصف الذهني العلمي على مشروعي الحالي"
 ---
 
 # Scientific Brainstorming

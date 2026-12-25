@@ -1,6 +1,5 @@
 ---
 name: cron
-name_ar: "cron"
 description: >-
   Schedule recurring tasks with cron on Linux/macOS. Use when a user asks to run
   scripts on a schedule, set up automated backups, schedule data processing, or
@@ -11,7 +10,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - cron
   - scheduling
@@ -22,15 +20,11 @@ examples:
   - Use cron for this task
   - Help me apply cron to my current project
 name_zh: "cron 定时任务"
-description_ar: "جدول المهام المتكررة باستخدام cron على Linux/macOS. استخدمه عندما يطلب مستخدم تشغيل سكربتات وفق جدول، أو إعداد نسخ احتياطية آلية، أو جدولة معالجة بيانات، أو تكوين مهام دورية على خادم."
 description_zh: >-
   在 Linux 和 macOS 上用 cron 配置周期性任务，编写 cron 表达式，设置定时备份、日志轮转、数据同步和健康检查，并处理并发锁与日志输出。
 examples_zh:
   - "帮我写一个每晚两点备份 MySQL 并把日志写到文件的 cron 任务"
   - "配置一个每十分钟执行一次的健康检查脚本，失败时发送告警"
-examples_ar:
-  - "استخدم cron لهذه المهمة"
-  - "ساعدني في تطبيق cron على مشروعي الحالي"
 ---
 
 # cron

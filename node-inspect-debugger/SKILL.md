@@ -1,23 +1,17 @@
 ---
 name: node-inspect-debugger
-name_ar: "مصحح Node inspect"
 name_zh: "Node 调试器"
-description_ar: "صحح Node.js باستخدام node inspect و--inspect ونقاط التوقف وCDP والذاكرة المؤقتة وملفات تعريف CPU."
 description: Debug Node.js with node inspect, --inspect, breakpoints, CDP, heap, and CPU profiles.
 description_zh: "用 node inspect 与 --inspect 调试 Node.js：断点、CDP、堆与 CPU profile，适合隐藏变量、异步卡死、抖动测试、子进程与内存增长排查；默认先用 node inspect，再视需要上 CDP。要深入调试 Node 时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Find why this async call hangs"
   - "Profile the CPU hot path here"
 examples_zh:
   - "查一下这个异步调用为什么卡住"
   - "剖析一下这里的 CPU 热点"
-examples_ar:
-  - "اكتشف سبب تعليق هذا الاستدعاء غير المتزامن"
-  - "خذ ملف تعريف لمسار CPU الساخن هنا"
 author: OpenClaw
 version: 1.0.0
 tags:

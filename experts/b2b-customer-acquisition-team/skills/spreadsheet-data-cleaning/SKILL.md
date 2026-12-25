@@ -1,20 +1,15 @@
 ---
 name: spreadsheet-data-cleaning
 name_zh: "表格数据清洗"
-name_ar: "تنظيف بيانات الجداول"
 description: "Audit and safely clean spreadsheets and structured data. Detect missing values, duplicates and formatting problems, protect long IDs and leading zeros, and produce change logs and reconciliation. Ask before destructive or ambiguous changes."
 description_zh: "通用表格与结构化数据质量检查和安全清洗 Skill。支持 Excel(XLSX/XLS)、CSV/TSV、业务报表、客户名单、订单记录、调查结果、库存财务明细及授权在线表格范围。自动生成数据质量画像（行列数、空值率、重复率、类型与格式异常），执行无歧义规范化（字段名、空格、日期、金额、百分比、电话、枚举）并严格保护前导零与长ID；按主键精确去重、对模糊重复仅列候选不擅自合并主体；对删除、填补、异常替换与跨表合并等高风险操作实行先确认后执行，保留原始文件、输出可追溯变更日志与清洗前后对账校验。当用户要求清理客户名单、检查销售表异常日期或金额、合并多个表格并保留来源、生成可导入CRM的干净文件时触发；不替代数据库ETL/MDM，不做未授权外部数据补全，不将格式转换等同于数据清洗。"
-description_ar: "دقّق بيانات الجداول ونظّفها بأمان. اكتشف القيم المفقودة والتكرار ومشكلات التنسيق، واحفظ الأصفار البادئة والمعرّفات الطويلة، وسجّل التغييرات وطابق النتائج مع المصدر."
 category: "data"
 category_name: "Data Analysis"
 category_name_zh: "数据分析"
-category_name_ar: "تحليل البيانات"
 examples:
   - "Clean my prospect list, remove exact duplicates, and standardize fields."
 examples_zh:
   - "帮我清洗这份客户名单，去除重复记录并统一字段格式。"
-examples_ar:
-  - "نظّف قائمة العملاء المحتملين، وأزل التكرارات المطابقة، ووحّد تنسيق الحقول."
 license: MIT
 metadata:
   display_name_zh: "表格数据清洗"

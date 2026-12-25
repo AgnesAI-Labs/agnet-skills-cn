@@ -1,23 +1,17 @@
 ---
 name: declarative-agent-developer
-name_ar: "مطوّر الوكلاء التصريحيين"
 name_zh: "声明式智能体开发"
-description_ar: "أنشئ وكلاء تصريحيين لـ M365 Copilot وTeams وابنِهم وانشرهم ووطّنهم. استخدم هذه المهارة لأي مهمة تتعلق بوكيل تصريحي — بما في ذلك التوطين والهيكلة وتحرير ملفات التعريف وإضافة القدرات والنشر. يتطلب التوطين ملفات تعريف مُرمّزة وملفات لغات لا تعرف سوى هذه المهارة كيفية إنتاجها. كلمات التفعيل: «create agent»، و«create a declarative agent»، و«new declarative agent»، و«scaffold an agent»، و«new agent project»، و«add a capability»، و«add a plugin»، و«configure my agent»، و«deploy my agent»، و«fix my agent manifest»، و«edit my agent»، و«localize my agent»، و«add localization»، و«translate my agent»، و«multi-language agent»، و«add an API plugin»، و«add an MCP plugin»، و«add OAuth to my plugin»، و«review instructions»، و«improve instructions»، و«fix my instructions»."
 description: "Create, build, deploy, and localize declarative agents for M365 Copilot and Teams. USE THIS SKILL for ANY task involving a declarative agent — including localization, scaffolding, editing manifests, adding capabilities, and deploying. Localization requires tokenized manifests and language files that only this skill knows how to produce. Triggers: \"create agent\", \"create a declarative agent\", \"new declarative agent\", \"scaffold an agent\", \"new agent project\", \"add a capability\", \"add a plugin\", \"configure my agent\", \"deploy my agent\", \"fix my agent manifest\", \"edit my agent\", \"localize my agent\", \"add localization\", \"translate my agent\", \"multi-language agent\", \"add an API plugin\", \"add an MCP plugin\", \"add OAuth to my plugin\", \"review instructions\", \"improve instructions\", \"fix my instructions\""
 description_zh: "为 M365 Copilot 与 Teams 创建、构建、部署和本地化声明式智能体：脚手架、清单编辑、能力与插件添加、部署与多语言本地化（本地化需要本技能专属的 token 化清单与语言文件）。所有声明式智能体任务均触发。"
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 examples:
   - "Create a declarative agent for our support team"
   - "Localize my agent into Japanese"
 examples_zh:
   - "给客服团队建一个声明式智能体"
   - "把我的智能体本地化成日语"
-examples_ar:
-  - "أنشئ وكيلًا تصريحيًا لفريق الدعم لدينا"
-  - "وطّن وكيلي إلى اليابانية"
 author: Microsoft
 version: 1.0.0
 tags:

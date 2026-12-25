@@ -1,6 +1,5 @@
 ---
 name: "jel-comprehensiveness-and-balance"
-name_ar: "الشمول والتوازن — JEL"
 description: >-
   Use when calibrating completeness vs. selectivity and ensuring fairness across schools, authors, and controversies in a Journal of Economic Literature (JEL) survey — including not over-promoting the author's own work. Audits coverage and even-handedness; it does not design the framework (jel-organizing-framework) or write prose (jel-writing-style).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jel
   - comprehensiveness
@@ -18,14 +16,10 @@ examples:
   - Use jel comprehensiveness and balance for this task
   - Help me apply jel comprehensiveness and balance to my current project
 name_zh: "《Journal of Economic Literature》全面性与平衡"
-description_ar: "استخدمها عند معايرة الاكتمال مقابل الانتقائية وضمان الإنصاف عبر المدارس والمؤلفين والخلافات في مسح Journal of Economic Literature (JEL) — بما في ذلك عدم المبالغة في الترويج لعمل المؤلف نفسه. تدقق التغطية والحياد؛ ولا تصمم الإطار (jel-organizing-framework) ولا تكتب النص (jel-writing-style)."
 description_zh: "校准《Journal of Economic Literature》综述的覆盖完整性与选择性，对学派、作者和学术争议保持公正，避免过度突出作者自己的研究，按重要性分层组织文献引用。"
 examples_zh:
   - "审稿人说我的综述偏向我自己的研究，帮我审计引用和立场"
   - "这个领域学派争论很大，帮我检查综述对各方是否公平全面"
-examples_ar:
-  - "استخدم الشمول والتوازن — JEL لهذه المهمة"
-  - "ساعدني في تطبيق الشمول والتوازن — JEL على مشروعي الحالي"
 ---
 
 # Comprehensiveness & Balance (jel-comprehensiveness-and-balance)

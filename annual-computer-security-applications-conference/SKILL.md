@@ -1,6 +1,5 @@
 ---
 name: "annual-computer-security-applications-conference"
-name_ar: "مؤتمر ACSAC"
 description: >-
   Use when targeting Annual Computer Security Applications Conference (ACSAC) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for applied security.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - annual
   - computer
@@ -20,14 +18,10 @@ examples:
   - Use annual computer security applications conference for this task
   - Help me apply annual computer security applications conference to my current project
 name_zh: "ACSAC 会议匹配"
-description_ar: "يُستخدم عند استهداف Annual Computer Security Applications Conference (ACSAC) أو تحديد ما إذا كانت مخطوطة علوم حاسوب تناسب هذا المنبر. يضم ملاءمة المؤتمر والتأطير ومعيار الأدلة وفحوصات دورة التقديم ونهج الرد ومخاطر الرفض المكتبي للأمن التطبيقي."
 description_zh: "衡量应用计算机安全论文是否适合投 Annual Computer Security Applications Conference (ACSAC)，该会关注可部署经验与风险框架；技能涵盖会议匹配、框架、证据门槛、投稿周期、审稿回复策略与桌拒风险。"
 examples_zh:
   - "我的企业级入侵检测系统论文适不适合投 ACSAC，还是更偏理论的安全顶会"
   - "帮我按 ACSAC 的应用安全标准检查这篇论文的部署经验和风险论证"
-examples_ar:
-  - "استخدم مؤتمر ACSAC لهذه المهمة"
-  - "ساعدني في تطبيق مؤتمر ACSAC على مشروعي الحالي"
 ---
 
 # Annual Computer Security Applications Conference (ACSAC)

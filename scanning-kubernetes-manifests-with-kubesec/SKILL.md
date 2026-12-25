@@ -1,6 +1,5 @@
 ---
 name: "scanning-kubernetes-manifests-with-kubesec"
-name_ar: "فحص ملفات Kubernetes باستخدام Kubesec"
 description: >-
   Scores Kubernetes resource manifests with Kubesec to flag misconfiguration and privilege-escalation risk before deployment, mapping each finding back to the securityContext change that fixes it. Use when gating manifests in CI, reviewing YAML or a rendered chart before it reaches a cluster, or explaining why a manifest scored negatively. Keywords: Kubesec, manifest score, securityContext, readOnlyRootFilesystem, runAsNonRoot, CI gate. Do not use for scanning built images for CVEs - use scanning-docker-images-with-trivy; for admission-time enforcement use implementing-opa-gatekeeper-for-policy-enforcement.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - kubernetes
   - manifests
@@ -18,14 +16,10 @@ examples:
   - Use scanning kubernetes manifests with kubesec for this task
   - Help me apply scanning kubernetes manifests with kubesec to my current project
 name_zh: "Kubesec Kubernetes 清单评分"
-description_ar: "يقيّم ملفات موارد Kubernetes باستخدام Kubesec لتحديد سوء التكوين ومخاطر تصعيد الصلاحيات قبل النشر، ويربط كل نتيجة بالتعديل المطلوب في securityContext لإصلاحها. يُستخدم عند منع ملفات Manifest في CI، أو مراجعة YAML أو مخطط مُصيَّر قبل وصوله إلى العنقود، أو شرح سبب حصول Manifest على تقييم سلبي. الكلمات المفتاحية: Kubesec، تقييم Manifest، securityContext، readOnlyRootFilesystem، runAsNonRoot، بوابة CI. لا يُستخدم لفحص الصور المبنية بحثًا عن CVEs - استخدم scanning-docker-images-with-trivy؛ وللفرض وقت القبول استخدم implementing-opa-gatekeeper-for-policy-enforcement."
 description_zh: "用 Kubesec 对 Kubernetes 资源清单做安全评分，标出权限提升、可写宿主挂载和过多 capability 等风险，并针对每项发现给出应修改的 securityContext 建议，适合 CI 门禁和部署前评审。"
 examples_zh:
   - "用 kubesec 给这个 Deployment 的 YAML 打分，并告诉我哪些 securityContext 要改"
   - "在 CI 里加一步 Kubesec 检查，分数为负时阻止清单部署"
-examples_ar:
-  - "استخدم فحص ملفات Kubernetes باستخدام Kubesec لهذه المهمة"
-  - "ساعدني في تطبيق فحص ملفات Kubernetes باستخدام Kubesec على مشروعي الحالي"
 ---
 
 # Scanning Kubernetes Manifests with Kubesec

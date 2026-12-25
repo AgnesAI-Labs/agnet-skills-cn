@@ -1,6 +1,5 @@
 ---
 name: "machine-learning-for-health"
-name_ar: "التعلم الآلي للرعاية الصحية ML4H"
 description: >-
   Use when targeting Machine Learning for Health (ML4H) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for AI for health.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - machine
   - learning
@@ -18,14 +16,10 @@ examples:
   - Use machine learning for health for this task
   - Help me apply machine learning for health to my current project
 name_zh: "ML4H 选刊定位"
-description_ar: "استخدمه عند استهداف مؤتمر Machine Learning for Health (ML4H) أو تقرير ما إذا كانت مخطوطة في علوم الحاسوب تناسب هذا المحفل. يرمّز ملاءمة المؤتمر وصياغة الإطار ومعيار الأدلة وفحوص دورة التقديم وموقف الرد على المحكّمين ومخاطر الرفض المكتبي للذكاء الاصطناعي في الصحة."
 description_zh: "评估医疗健康机器学习稿件是否适合 ML4H 会议，重点看临床预测、生物医学数据和部署评估，考察医学数据泄漏、混杂与部署风险的证据是否到位，并给出投稿周期、反驳姿态与桌拒风险提示。"
 examples_zh:
   - "我的临床预测模型论文适合投 ML4H 吗"
   - "帮我按 ML4H 的评审口味检查这篇生物医学数据论文有没有泄漏和混杂问题"
-examples_ar:
-  - "استخدم التعلم الآلي للرعاية الصحية ML4H لهذه المهمة"
-  - "ساعدني في تطبيق التعلم الآلي للرعاية الصحية ML4H على مشروعي الحالي"
 ---
 
 # Machine Learning for Health (ML4H)

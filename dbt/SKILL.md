@@ -1,6 +1,5 @@
 ---
 name: dbt
-name_ar: "dbt لتحويل البيانات"
 description: >-
   dbt (data build tool) transforms data in your warehouse using SQL SELECT
   statements.
@@ -15,7 +14,6 @@ license: Apache-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 tags:
   - dbt
   - data-transformation
@@ -26,15 +24,11 @@ examples:
   - Use dbt for this task
   - Help me apply dbt to my current project
 name_zh: "dbt 数据转换"
-description_ar: "يحوّل dbt (data build tool) البيانات في مستودعك باستخدام عبارات SQL SELECT. تعلّم إعداد المشروع والنماذج والاختبارات والتوثيق والتجسيدات التزايدية والتكامل مع مستودعات البيانات مثل PostgreSQL وBigQuery وSnowflake."
 description_zh: >-
   dbt 让你用 SQL SELECT 语句在数据仓库中转换数据，自动处理物化、测试、文档和血缘追踪，覆盖项目结构、staging 与 mart 模型、schema 测试、CLI 命令和宏。
 examples_zh:
   - "在我们的 dbt 项目里新增一张每日营收表，包含 staging 和 mart 模型"
   - "dbt 报了一个关于 test 参数的弃用警告，帮我查清楚怎么改"
-examples_ar:
-  - "استخدم dbt لتحويل البيانات لهذه المهمة"
-  - "ساعدني في تطبيق dbt لتحويل البيانات على مشروعي الحالي"
 ---
 
 # dbt

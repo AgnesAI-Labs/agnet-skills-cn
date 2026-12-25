@@ -1,6 +1,5 @@
 ---
 name: "lancet-figures-tables"
-name_ar: "الجداول والأشكال في The Lancet"
 description: >-
   Use to build and check The Lancet's clinical display items — the Table 1 baseline characteristics, Kaplan–Meier curves with numbers at risk, forest plots for subgroups/meta-analyses, the CONSORT/study-flow diagram, and maps for multi-country studies — all with confidence intervals shown.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - lancet
   - figures
@@ -18,14 +16,10 @@ examples:
   - Use lancet figures tables for this task
   - Help me apply lancet figures tables to my current project
 name_zh: "《The Lancet》图表制作"
-description_ar: "استخدم هذه المهارة لإنشاء وفحص عناصر العرض السريرية في The Lancet — جدول الخصائص الأساسية Table 1، ومنحنيات Kaplan–Meier مع الأعداد المعرّضة للخطر، ومخططات الغابة للتحليلات الفرعية/التحليلات الوصفية، ومخطط CONSORT/سير الدراسة، والخرائط للدراسات متعددة البلدان — مع إظهار فواصل الثقة جميعها."
 description_zh: "制作并核查《The Lancet》的临床展示项，包括基线特征表 1、带风险人数的 Kaplan–Meier 曲线、亚组或荟萃分析森林图、CONSORT 或研究流程图，以及多国研究地图，所有效应估计都要标出置信区间。"
 examples_zh:
   - "帮我做一张符合柳叶刀格式的基线特征表和 CONSORT 流程图"
   - "我的 Kaplan–Meier 曲线缺风险人数，森林图也没标置信区间，帮我补齐"
-examples_ar:
-  - "استخدم الجداول والأشكال في The Lancet لهذه المهمة"
-  - "ساعدني في تطبيق الجداول والأشكال في The Lancet على مشروعي الحالي"
 ---
 
 # Clinical Figures & Tables (lancet-figures-tables)

@@ -1,6 +1,5 @@
 ---
 name: quality-documentation-manager
-name_ar: "مدير توثيق الجودة"
 description: >-
   Use for QMS document control: numbering, versioning, change control or 21 CFR
   Part 11 e-signatures. Validates documents with document_validator.py and
@@ -11,7 +10,6 @@ license: MIT
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 tags:
   - quality
   - documentation
@@ -20,15 +18,11 @@ examples:
   - Use quality documentation manager for this task
   - Help me apply quality documentation manager to my current project
 name_zh: "QMS 文档控制"
-description_ar: "استخدمها لضبط وثائق QMS: الترقيم والإصدار وضبط التغيير أو التوقيعات الإلكترونية 21 CFR Part 11. تتحقق من الوثائق بـ document_validator.py وتتتبع الإصدارات بـ document_version_control.py."
 description_zh: >-
   设计和管理 ISO 13485 质量体系的文档控制流程，包括文件编号规则、版本管理、变更控制、审批流转以及 21 CFR Part 11 电子签名合规。
 examples_zh:
   - "设计一套 QMS 文件编号规则，涵盖程序文件、作业指导书和记录表单"
   - "这份 SOP 要从 A 版升到 B 版，帮我走一遍变更控制和审批流程"
-examples_ar:
-  - "استخدم مدير توثيق الجودة لهذه المهمة"
-  - "ساعدني في تطبيق مدير توثيق الجودة على مشروعي الحالي"
 ---
 
 # Quality Documentation Manager

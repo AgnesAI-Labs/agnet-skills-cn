@@ -1,21 +1,14 @@
 ---
 name: resume-modern
-description_ar: "سيرة ذاتية عصرية بسيطة، صفحة A4 واحدة، جاهزة للطباعة أو التصدير إلى PDF."
-name_ar: "سيرة ذاتية عصرية"
 description: 'Modern minimal resume, single A4 page, ready for print or PDF export.'
 description_zh: 现代风格的简历排版
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 examples_zh:
   - 把我的简历排得好看一点
   - 帮我重新排版这份简历
   - 做一份现代风格的简历模板
-examples_ar:
-  - "اجعل سيرتي الذاتية تبدو أفضل"
-  - "أعد تنسيق هذه السيرة الذاتية"
-  - "أنشئ قالب سيرة ذاتية عصريًا"
 examples:
   - Make my resume look better
   - Reformat this resume

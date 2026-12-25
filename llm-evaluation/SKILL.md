@@ -1,6 +1,5 @@
 ---
 name: llm-evaluation
-name_ar: "تقييم تطبيقات LLM"
 description: >-
   Implement comprehensive evaluation strategies for LLM applications using
   automated metrics, human feedback, and benchmarking. Use when testing LLM
@@ -12,7 +11,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - llm
   - evaluation
@@ -20,15 +18,11 @@ examples:
   - Use llm evaluation for this task
   - Help me apply llm evaluation to my current project
 name_zh: "LLM 应用评估"
-description_ar: "نفّذ استراتيجيات تقييم شاملة لتطبيقات LLM باستخدام مقاييس مؤتمتة وتغذية راجعة بشرية ومقارنة معايير. استخدمه عند اختبار أداء LLM أو قياس جودة تطبيق ذكاء اصطناعي أو تأسيس أطر تقييم."
 description_zh: >-
   为大模型应用建立完整评估体系，涵盖 BLEU、ROUGE、BERTScore 等自动指标、人工评估、LLM-as-Judge 和 A/B 测试，用于比较模型与提示词、检测效果回退并跟踪上线后的质量变化。
 examples_zh:
   - "帮我给这个 RAG 问答系统设计一套自动指标加人工评估的评测方案"
   - "我想比较两个提示词版本哪个效果更好，帮我搭一个 LLM-as-Judge 评测"
-examples_ar:
-  - "استخدم تقييم تطبيقات LLM لهذه المهمة"
-  - "ساعدني في تطبيق تقييم تطبيقات LLM على مشروعي الحالي"
 ---
 
 # LLM Evaluation

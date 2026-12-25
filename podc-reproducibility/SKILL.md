@@ -1,6 +1,5 @@
 ---
 name: "podc-reproducibility"
-name_ar: "قابلية تكرار PODC"
 description: >-
   Use when making an ACM PODC paper's result independently checkable — reproducibility for a proofs venue, not an artifact venue. Covers a self-contained proof appendix, an explicit and checkable model/assumption box, honest handling of any optional simulation, and keeping the full version (with proofs) in sync with the 10-page camera-ready.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - podc
   - reproducibility
@@ -17,14 +15,10 @@ examples:
   - Use podc reproducibility for this task
   - Help me apply podc reproducibility to my current project
 name_zh: "PODC 可复现性"
-description_ar: "يُستخدم لجعل نتيجة ورقة ACM PODC قابلة للفحص المستقل — قابلية التكرار لملتقى براهين لا لملتقى مصنوعات. يغطي ملحق برهان مستقلاً، وصندوق نموذج/افتراضات صريحاً وقابلاً للفحص، والتعامل الصادق مع أي محاكاة اختيارية، وإبقاء النسخة الكاملة (مع البراهين) متزامنة مع النسخة النهائية من 10 صفحات."
 description_zh: "让 ACM PODC 论文的定理可被独立核验：写好自足的证明附录、明确可检查的模型与假设框，诚实处理可选的模拟，并保证含全部证明的完整版与 10 页最终版一致。"
 examples_zh:
   - "PODC 没有产物评审，怎么用证明附录和模型说明让结论可被复核？"
   - "我的完整版和 camera-ready 的证明内容有出入，帮我核对同步"
-examples_ar:
-  - "استخدم قابلية تكرار PODC لهذه المهمة"
-  - "ساعدني في تطبيق قابلية تكرار PODC على مشروعي الحالي"
 ---
 
 # PODC Reproducibility

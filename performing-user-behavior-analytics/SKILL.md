@@ -1,6 +1,5 @@
 ---
 name: "performing-user-behavior-analytics"
-name_ar: "تحليلات سلوك المستخدم"
 description: >-
   'Performs User and Entity Behavior Analytics (UEBA) to detect anomalous user activities including impossible travel, unusual access patterns, privilege abuse, and insider threats using SIEM-based behavioral baselines and statistical analysis. Use when SOC teams need to identify compromised accounts or insider threats through deviation from established behavioral norms. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - user
   - behavior
@@ -18,14 +16,10 @@ examples:
   - Use performing user behavior analytics for this task
   - Help me apply performing user behavior analytics to my current project
 name_zh: "用户行为分析 UEBA"
-description_ar: "ينفّذ تحليلات سلوك المستخدم والكيانات (UEBA) لاكتشاف أنشطة المستخدمين الشاذة بما فيها السفر المستحيل وأنماط الوصول غير المعتادة وإساءة استخدام الصلاحيات والتهديدات الداخلية باستخدام خطوط أساس سلوكية قائمة على SIEM وتحليل إحصائي. استخدمه عندما تحتاج فرق SOC إلى تحديد الحسابات المخترقة أو التهديدات الداخلية عبر الانحراف عن الأعراف السلوكية القائمة."
 description_zh: "基于 SIEM 历史认证与访问日志建立行为基线，用统计方法识别不可能旅行、异常访问模式、权限滥用和内鬼威胁等偏离基线的用户活动，帮助 SOC 发现失陷账号。"
 examples_zh:
   - "帮我在 O365 和 AD 登录日志里找不可能旅行和异常时间的登录"
   - "给特权账号做一套行为基线，标出偏离日常习惯的访问"
-examples_ar:
-  - "استخدم تحليلات سلوك المستخدم لهذه المهمة"
-  - "ساعدني في تطبيق تحليلات سلوك المستخدم على مشروعي الحالي"
 ---
 # Performing User Behavior Analytics
 

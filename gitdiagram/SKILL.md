@@ -1,6 +1,5 @@
 ---
 name: gitdiagram
-name_ar: "GitDiagram للمعمارية"
 description: >-
   Shows how a public GitHub repository is built: an AI-made architecture diagram
   with a written explanation, the main components and their source paths, and
@@ -15,7 +14,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - architecture-diagram
   - github
@@ -26,15 +24,11 @@ examples:
   - Use gitdiagram for this task
   - Help me apply gitdiagram to my current project
 name_zh: "GitDiagram 仓库架构图"
-description_ar: "يعرض كيف يُبنى مستودع GitHub عام: مخطط معماري من صنع الذكاء الاصطناعي مع شرح مكتوب، والمكوّنات الرئيسية ومسارات مصدرها، ومصدر Mermaid. يُستخدم عندما يسأل المستخدم «كيف يُبنى owner/repo؟»، أو يريد نظرة عامة معمارية لمشروع مفتوح المصدر قبل قراءة شيفرته، أو يحتاج مصدر Mermaid لمستودع، أو يريد إضافة خادم MCP الخاص بـ GitDiagram إلى Claude Code أو Codex أو Gemini CLI أو Copilot CLI. يغطي الموقع المستضاف ونقطة نهاية .md وأدوات MCP والاستضافة الذاتية."
 description_zh: >-
   读取公开 GitHub 仓库的目录结构、README 和源码样本，生成带文字说明和 Mermaid 源码的 AI 架构图，可通过网页、Markdown 端点或 MCP 服务器供智能体使用。
 examples_zh:
   - "看看 vercel/next.js 这个仓库是怎么组织的，画一张架构图。"
   - "把 redis/redis 的架构图 Mermaid 源码保存到我的笔记旁边。"
-examples_ar:
-  - "استخدم GitDiagram للمعمارية لهذه المهمة"
-  - "ساعدني في تطبيق GitDiagram للمعمارية على مشروعي الحالي"
 ---
 
 # GitDiagram — architecture diagrams for GitHub repositories

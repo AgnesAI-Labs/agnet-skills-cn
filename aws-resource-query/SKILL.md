@@ -1,23 +1,17 @@
 ---
 name: aws-resource-query
-name_ar: "استعلام موارد AWS"
 name_zh: "AWS 资源查询"
-description_ar: "يستعلم عن موارد AWS بلغة طبيعية. يغطي EC2 وS3 وRDS وLambda وECS وEKS وSecrets Manager وIAM وVPC والشبكات والرسائل والمزيد. للقراءة فقط بصرامة — لا كتابات أو حذف أو تعديلات."
 description: Query AWS resources using natural language. Covers EC2, S3, RDS, Lambda, ECS, EKS, Secrets Manager, IAM, VPC, networking, messaging, and more. Strictly read-only — no writes, deletes, or mutations.
 description_zh: "用自然语言查询 AWS 资源，覆盖 EC2、S3、RDS、Lambda、ECS、EKS、Secrets Manager、IAM、VPC 等，严格只读、绝不创建或修改任何资源。需要快速盘点 AWS 资源时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "List the EC2 instances in this region"
   - "Which S3 buckets have public access?"
 examples_zh:
   - "列出这个区域所有的 EC2 实例"
   - "哪些 S3 桶开了公网访问？"
-examples_ar:
-  - "اعرض مثيلات EC2 في هذه المنطقة"
-  - "أي حاويات S3 لديها وصول عام؟"
 author: GitHub
 version: 1.0.0
 tags:

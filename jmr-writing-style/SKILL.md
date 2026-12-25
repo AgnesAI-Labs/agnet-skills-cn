@@ -1,6 +1,5 @@
 ---
 name: "jmr-writing-style"
-name_ar: "أسلوب الكتابة — JMR"
 description: >-
   Use when polishing prose for a Journal of Marketing Research (JMR) manuscript — a third-person 200-word abstract, AMA author-year citations, the exact-statistics number conventions, and a front-loaded research argument that clears JMR's dual bar without drifting into managerial Journal-of-Marketing framing. Late-stage polish only.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jmr
   - style
@@ -17,14 +15,10 @@ examples:
   - Use jmr writing style for this task
   - Help me apply jmr writing style to my current project
 name_zh: "《Journal of Marketing Research》写作规范"
-description_ar: "استخدمها عند صقل نص مخطوطة Journal of Marketing Research (JMR) — ملخص بضمير الغائب من 200 كلمة، واستشهادات AMA بالمؤلف-السنة، واصطلاحات أرقام الإحصاءات الدقيقة، وحجة بحثية مقدَّمة تجتاز عتبة JMR المزدوجة دون الانحراف إلى تأطير Journal of Marketing الإداري. صقل متأخر فقط."
 description_zh: "润色《Journal of Marketing Research》（JMR）稿件的文字：第三人称、200 词以内的摘要，AMA 作者—年份引用，精确统计量的数字报告惯例，以及前置研究论证，避开偏管理杂志的推销式口吻。"
 examples_zh:
   - "JMR 摘要要求第三人称且不超 200 词，帮我改写现在这篇第一人称的摘要"
   - "帮我把这篇 JMR 稿件的引用和数字报告统一成 AMA 风格和精确统计写法"
-examples_ar:
-  - "استخدم أسلوب الكتابة — JMR لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب الكتابة — JMR على مشروعي الحالي"
 ---
 
 # Writing Style (jmr-writing-style)

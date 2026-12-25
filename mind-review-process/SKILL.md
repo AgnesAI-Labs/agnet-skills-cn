@@ -1,6 +1,5 @@
 ---
 name: "mind-review-process"
-name_ar: "عملية مراجعة Mind"
 description: >-
   Use to understand how Mind evaluates a submission — triple-anonymous peer review, quality as the sole criterion, the role of expert referees, and what it means for a journal that receives over 800 submissions a year. Sets expectations and shapes the paper to survive review; it does not contact editors.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - mind
   - review
@@ -18,14 +16,10 @@ examples:
   - Use mind review process for this task
   - Help me apply mind review process to my current project
 name_zh: "《Mind》审稿流程"
-description_ar: "استخدمه لفهم كيفية تقييم Mind للتقديم — مراجعة الأقران ثلاثية التعمية، والجودة معيارها الوحيد، ودور المحكّمين الخبراء، وما يعنيه لمجلة تستقبل أكثر من 800 تقديم سنويًا. يضع التوقعات ويشكّل المقال ليصمد للمراجعة؛ ولا يتواصل مع المحررين."
 description_zh: "解释 Mind 如何评审投稿：三重匿名审稿、以质量作为唯一标准、专家审稿人的角色，以及在每年超过 800 篇投稿下的严格筛选，帮助投稿前预设审稿期待并调整稿件。"
 examples_zh:
   - "Mind 的三重匿名审稿具体怎么运作，我该怎么准备稿件"
   - "帮我按 Mind 超过 800 篇投稿的筛选强度压力测试这篇论文"
-examples_ar:
-  - "استخدم عملية مراجعة Mind لهذه المهمة"
-  - "ساعدني في تطبيق عملية مراجعة Mind على مشروعي الحالي"
 ---
 
 # Review Process (mind-review-process)

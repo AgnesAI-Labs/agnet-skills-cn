@@ -1,6 +1,5 @@
 ---
 name: phaser
-name_ar: "Phaser"
 description: >-
   Phaser is an open-source HTML5 framework for 2D browser games, with scenes,
   Arcade and Matter.js physics, sprite animation, tilemaps, tweens, particles
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - game-engine
   - html5
@@ -25,15 +23,11 @@ examples:
   - Use phaser for this task
   - Help me apply phaser to my current project
 name_zh: "Phaser 2D 游戏开发"
-description_ar: "Phaser إطار HTML5 مفتوح المصدر لألعاب المتصفح ثنائية الأبعاد، مع المشاهد وفيزياء Arcade وMatter.js وتحريك sprites والخرائط المربعة والـ tweens والجسيمات ومعالجة الإدخال، ويُعرض بـ WebGL. استخدمه عندما يطلب المستخدم «صنع لعبة متصفح» أو «بناء لعبة منصات أو أركيد بـ JavaScript/TypeScript» أو «إعداد Phaser مع Vite» أو «إضافة خريطة مربعة أو فيزياء أو جسيمات» أو «ترقية لعبة من Phaser 3 إلى Phaser 4»."
 description_zh: >-
   pgvector 是 PostgreSQL 的向量扩展，可在普通表中存储嵌入向量并按相似度检索，无需单独向量库。涵盖向量列类型、HNSW 与 IVFFlat 索引、过滤检索以及 Node.js 和 Drizzle ORM 用法。
 examples_zh:
   - "用 Phaser 和 Vite 做一个收集金币的平台跳跃游戏原型"
   - "把 Phaser 3 的旧教程代码升级到 Phaser 4"
-examples_ar:
-  - "استخدم Phaser لهذه المهمة"
-  - "ساعدني في تطبيق Phaser على مشروعي الحالي"
 ---
 
 # Phaser

@@ -1,23 +1,16 @@
 ---
 name: planning-and-task-breakdown
-name_ar: "التخطيط وتفكيك المهام"
 name_zh: 任务拆解与排期
-description_ar: "يفكك العمل إلى مهام مرتبة. استخدمه عندما تكون لديك مواصفة أو متطلبات واضحة وتحتاج إلى تفكيك العمل إلى مهام قابلة للتنفيذ. استخدمه عندما تبدو المهمة كبيرة جدًا للبدء، أو عندما تحتاج إلى تقدير النطاق، أو عندما يكون العمل المتوازي ممكنًا."
 description: Breaks work into ordered tasks. Use when you have a spec or clear requirements and need to break work into implementable tasks. Use when a task feels too large to start, when you need to estimate scope, or when parallel work is possible.
 description_zh: >-
   拿到规格却不知道从哪下手？把工作拆成有顺序、能单独验证的小任务，标出依赖关系和可以并行的部分，让每一步都有明确的完成标准。适合任务太大无法一次做完，或者需要多个会话、多个代理协作的时候。
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples_zh:
   - 把这个方案拆成任务
   - 这活太大，不知道从哪开始
   - 拆一下任务，标出哪些能并行
-examples_ar:
-  - "فكّك هذه المواصفة إلى مهام"
-  - "هذا كبير جدًا للبدء، ساعدني في تخطيطه"
-  - "قسّم العمل وأظهر ما يمكن تشغيله بالتوازي"
 examples:
   - Break this spec into tasks
   - This is too big to start, help me plan it

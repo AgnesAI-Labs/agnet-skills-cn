@@ -1,6 +1,5 @@
 ---
 name: "detecting-golden-ticket-attacks-in-kerberos-logs"
-name_ar: "كشف هجمات التذكرة الذهبية"
 description: >-
   Detect Golden Ticket attacks in Active Directory using Splunk and KQL queries against domain controller event logs, looking for Kerberos TGT anomalies such as mismatched encryption types, impossible ticket lifetimes, non-existent accounts, and forged PAC signatures. Use when hunting for Kerberos ticket forgery or krbtgt-based persistence (MITRE T1558.001) in AD environments.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - golden
   - ticket
@@ -20,14 +18,10 @@ examples:
   - Use detecting golden ticket attacks in kerberos logs for this task
   - Help me apply detecting golden ticket attacks in kerberos logs to my current project
 name_zh: "Kerberos 黄金票据检测"
-description_ar: "اكتشف هجمات التذكرة الذهبية في Active Directory باستخدام استعلامات Splunk وKQL على سجلات أحداث متحكم المجال، بالبحث عن شذوذ Kerberos TGT مثل عدم تطابق أنواع التشفير، وأعمار التذاكر المستحيلة، والحسابات غير الموجودة، وتوقيعات PAC المزوّرة. استخدمها عند البحث عن تزوير تذاكر Kerberos أو استمرار قائم على krbtgt (MITRE T1558.001) في بيئات AD."
 description_zh: "用 Splunk 和 KQL 查询域控事件日志，通过加密类型不匹配、不可能的票据有效期、不存在账户和伪造 PAC 签名等 Kerberos TGT 异常，发现黄金票据攻击和基于 krbtgt 的持久化（MITRE T1558.001）。"
 examples_zh:
   - "用 Splunk 查域控日志里加密类型异常、票据生命周期离谱的 TGT"
   - "排查有没有 krbtgt 被用来伪造黄金票据的痕迹"
-examples_ar:
-  - "استخدم كشف هجمات التذكرة الذهبية لهذه المهمة"
-  - "ساعدني في تطبيق كشف هجمات التذكرة الذهبية على مشروعي الحالي"
 ---
 
 # Detecting Golden Ticket Attacks in Kerberos Logs

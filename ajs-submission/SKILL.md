@@ -1,6 +1,5 @@
 ---
 name: "ajs-submission"
-name_ar: "تقديم AJS"
 description: >-
   Use when running the final pre-submission preflight for the American Journal of Sociology (AJS) via Editorial Manager — the $30 submission fee (waived for sole-author grad students), the separate cover page for double-blind review, the ~150-word abstract, mandatory figure alt text, AJS house style, and the originality statement. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ajs
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use ajs submission for this task
   - Help me apply ajs submission to my current project
 name_zh: "《American Journal of Sociology》投稿检查"
-description_ar: "يُستخدم عند إجراء الفحص النهائي قبل تقديم American Journal of Sociology (AJS) عبر Editorial Manager — رسم التقديم البالغ 30 دولارًا (معفى لطلاب الدراسات العليا المؤلفين الوحيدين)، وصفحة الغلاف المنفصلة للمراجعة المزدوجة الإخفاء، والملخص من نحو 150 كلمة، والنص البديل الإلزامي للأشكال، وأسلوب AJS الداخلي، وبيان الأصالة. فحوص نهائية؛ ولا يصوغ المحتوى."
 description_zh: "在 Editorial Manager 上为 AJS 投稿做提交前检查，包括 30 美元投稿费（独立作者的博士生可免）、双盲用的单独封面页、约 150 词摘要、每张图必填的替代文本、AJS 自家体例和原创性声明。"
 examples_zh:
   - "明天投 AJS，帮我检查封面页是否单独上传、全文有没有泄露作者信息"
   - "AJS 投稿费怎么减免，我的摘要和图的替代文本都齐了吗"
-examples_ar:
-  - "استخدم تقديم AJS لهذه المهمة"
-  - "ساعدني في تطبيق تقديم AJS على مشروعي الحالي"
 ---
 
 # Submission Preflight (ajs-submission)

@@ -1,23 +1,17 @@
 ---
 name: co-marketing
-name_ar: "التسويق المشترك"
 name_zh: "联合营销"
-description_ar: "تُستخدم عندما يريد المستخدم شركاء تسويق مشترك أو حملات مشتركة، أو يسأل هل يناسب شريك، أو هل يؤثر عدم توافق الحجم، أو كيف تُوزع الأعمال والعملاء المحتملون: شركاء التكامل، والترويج المتبادل، والمحتوى المشترك العلامة، والندوات المشتركة. لبرامج الإحالة، انظر referrals. لشراكات الإطلاق، انظر launch. لإدارة الحدث، انظر events."
 description: "When the user wants co-marketing partners or joint campaigns, or asks whether a partner fits, a size mismatch matters, or how to split work and leads: integration partners, cross-promotion, co-branded content, joint webinars. For referral programs, see referrals. For launch partnerships, see launch. For running the event, see events."
 description_zh: "寻找联合营销伙伴和策划联合活动：集成伙伴、交叉推广、联合品牌内容、联合网络研讨会，并回答伙伴是否匹配、规模不匹配影响、工作与线索怎么分。做合作伙伴营销时使用。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 examples:
   - "Find co-marketing partners for our launch"
   - "Should we run a joint webinar with them?"
 examples_zh:
   - "给我们这次发布找几个联合营销伙伴"
   - "要不要跟他们办一场联合研讨会？"
-examples_ar:
-  - "ابحث عن شركاء تسويق مشترك لإطلاقنا"
-  - "هل نعقد ندوة مشتركة معهم؟"
 author: Corey Haines
 version: 2.0.7
 tags:

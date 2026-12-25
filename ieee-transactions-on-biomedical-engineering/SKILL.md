@@ -1,6 +1,5 @@
 ---
 name: "ieee-transactions-on-biomedical-engineering"
-name_ar: "مجلة TBME"
 description: >-
   Use when targeting IEEE Transactions on Biomedical Engineering (TBME) or deciding whether a biomedical-engineering methods manuscript fits this venue. Encodes the journal's fit, the engineering-method-validated-on-biological-or-clinical-data bar, validation rigor, the TBME-vs-NBME-vs-TMI routing, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ieee
   - transactions
@@ -19,14 +17,10 @@ examples:
   - Use ieee transactions on biomedical engineering for this task
   - Help me apply ieee transactions on biomedical engineering to my current project
 name_zh: "《IEEE Transactions on Biomedical Engineering》期刊匹配"
-description_ar: "استخدمه عند الاستهداف لمجلة IEEE Transactions on Biomedical Engineering (TBME) أو عند تحديد ما إذا كانت مخطوطة منهج في الهندسة الطبية الحيوية تناسب هذه المنصة. يرمّز ملاءمة المجلة، ومعيار المنهج الهندسي المتحقق منه على بيانات بيولوجية أو سريرية، وصرامة التحقق، وتوجيه TBME مقابل NBME مقابل TMI، وأسلوب المجلة، وإعادة فحص التقديم الرسمي، وتقديرات الرفض المكتبي."
 description_zh: "判断生物医学工程方法论文是否适合投 IEEE 生物医学工程汇刊（TBME），要求工程方法在生物学或临床数据上得到验证，并帮助在 TBME、NBME 和 TMI 之间做选择。"
 examples_zh:
   - "我的可穿戴心电算法论文投 TBME 还是 TMI 更合适？"
   - "按 TBME 的要求检查这篇生物信号论文的验证证据"
-examples_ar:
-  - "استخدم مجلة TBME لهذه المهمة"
-  - "ساعدني في تطبيق مجلة TBME على مشروعي الحالي"
 ---
 
 # IEEE Transactions on Biomedical Engineering (ieee-transactions-on-biomedical-engineering)

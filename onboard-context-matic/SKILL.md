@@ -1,23 +1,17 @@
 ---
 name: onboard-context-matic
-name_ar: "جولة إعداد context-matic"
 name_zh: "context-matic 入门"
-description_ar: "جولة تفاعلية للتعريف بخادم context-matic MCP. تُرشد المستخدم عبر وظائف الخادم، وتعرض جميع واجهات API المتاحة، وتدعه يختار واحدة لاستكشافها، وتشرحها بلغة مشروعه، وتعرض model_search وendpoint_search مباشرة، وتنتهي بقائمة بما يمكن للمستخدم طلبه من الوكيل. استخدمها للإعداد الأول: «ماذا يمكن لهذا MCP أن يفعل؟» أو «اعرض واجهات API المتاحة» أو «عرّفني» أو «كيف أستخدم خادم context-matic» أو «أعطني جولة». لا تستخدمها لدمج API فعليًا من البداية إلى النهاية (استخدم integrate-context-matic بدلاً منها)."
 description: "Interactive onboarding tour for the context-matic MCP server. Walks the user through what the server does, shows all available APIs, lets them pick one to explore, explains it in their project language, demonstrates model_search and endpoint_search live, and ends with a menu of things the user can ask the agent to do. USE FOR: first-time setup; \"what can this MCP do?\"; \"show me the available APIs\"; \"onboard me\"; \"how do I use the context-matic server\"; \"give me a tour\". DO NOT USE FOR: actually integrating an API end-to-end (use integrate-context-matic instead)."
 description_zh: "context-matic MCP 服务器的交互式入门导览：介绍服务器用途、展示全部可用 API、选一个现场演示 model_search 与 endpoint_search，并以可执行事项菜单收尾。首次了解该 MCP 时使用；真实集成走 integrate-context-matic。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 examples:
   - "Give me a tour of context-matic"
   - "What can this MCP server do?"
 examples_zh:
   - "带我逛一圈 context-matic"
   - "这个 MCP 服务器都能干什么？"
-examples_ar:
-  - "أعطني جولة في context-matic"
-  - "ماذا يستطيع خادم MCP هذا أن يفعل؟"
 author: GitHub
 version: 1.0.0
 tags:

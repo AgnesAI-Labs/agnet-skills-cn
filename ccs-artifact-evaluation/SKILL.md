@@ -1,6 +1,5 @@
 ---
 name: "ccs-artifact-evaluation"
-name_ar: "تقييم مخرجات CCS"
 description: >-
   Use when packaging ACM CCS artifacts for the artifact-evaluation committee and the ACM badges — Artifacts Available, Artifacts Evaluated Functional, Artifacts Evaluated Reusable, and Results Reproduced — covering what security evaluators inspect, how to make attacks and defenses turnkey, and how to justify withheld artifacts.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ccs
   - artifact
@@ -18,14 +16,10 @@ examples:
   - Use ccs artifact evaluation for this task
   - Help me apply ccs artifact evaluation to my current project
 name_zh: "ACM CCS 产物评估"
-description_ar: "تُستخدم عند تجهيز مخرجات ACM CCS للجنة تقييم المخرجات وشارات ACM — Artifacts Available وArtifacts Evaluated Functional وArtifacts Evaluated Reusable وResults Reproduced — بما يغطي ما يفحصه مقيمو الأمان، وكيفية جعل الهجمات والدفاعات جاهزة للاستخدام الفوري، وكيفية تبرير المخرجات المحجوبة."
 description_zh: "用于 ACM CCS 录用后的产物评估流程，整理代码、攻击与防御实验等材料以争取 Artifacts Available、Functional、Reusable 和 Results Reproduced 等 ACM 徽章，说明安全评估者会检查什么、如何做成开箱即用，以及不能公开时的正当理由。"
 examples_zh:
   - "按 ACM CCS 产物评估要求整理攻击复现脚本和实验数据"
   - "我的防御实现拿不到 Reusable 徽章，该怎么打包才够格？"
-examples_ar:
-  - "استخدم تقييم مخرجات CCS لهذه المهمة"
-  - "ساعدني في تطبيق تقييم مخرجات CCS على مشروعي الحالي"
 ---
 
 # CCS Artifact Evaluation

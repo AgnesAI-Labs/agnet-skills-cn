@@ -1,6 +1,5 @@
 ---
 name: "performing-network-forensics-with-wireshark"
-name_ar: "الأدلة الجنائية للشبكة بـ Wireshark"
 description: >-
   Capture and analyze network traffic using Wireshark and tshark to reconstruct network events from PCAP/PCAPNG files, extract transferred files and credentials, and identify command-and-control communications. Use when analyzing captured traffic from a security incident, reconstructing data exfiltration, or finding network indicators of compromise during malware analysis.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - network
   - forensics
@@ -18,14 +16,10 @@ examples:
   - Use performing network forensics with wireshark for this task
   - Help me apply performing network forensics with wireshark to my current project
 name_zh: "Wireshark 网络取证"
-description_ar: "التقط حركة الشبكة وحلّلها باستخدام Wireshark وtshark لإعادة بناء أحداث الشبكة من ملفات PCAP/PCAPNG، واستخراج الملفات المنقولة وبيانات الاعتماد، وتحديد اتصالات القيادة والتحكم. استخدمه عند تحليل حركة المرور الملتقطة من حادث أمني، أو إعادة بناء تسريب البيانات، أو إيجاد مؤشرات اختراق شبكية أثناء تحليل البرمجيات الخبيثة."
 description_zh: "使用 Wireshark 和 tshark 分析 PCAP/PCAPNG 流量，重建网络事件，提取传输的文件和凭据，识别 C2 通信和数据外带，寻找恶意软件分析中的网络失陷指标。"
 examples_zh:
   - "分析这个 PCAP，找出 C2 通信和可能的文件外传"
   - "用 tshark 从抓包里把通过 HTTP 上传的文件和明文凭据提取出来"
-examples_ar:
-  - "استخدم الأدلة الجنائية للشبكة بـ Wireshark لهذه المهمة"
-  - "ساعدني في تطبيق الأدلة الجنائية للشبكة بـ Wireshark على مشروعي الحالي"
 ---
 
 # Performing Network Forensics with Wireshark

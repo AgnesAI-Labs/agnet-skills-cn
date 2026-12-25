@@ -1,23 +1,17 @@
 ---
 name: rebase-current-branch
-name_ar: "إعادة تأسيس الفرع الحالي"
 name_zh: "分支变基"
-description_ar: "أعد تأسيس فرع الميزة الموجود حاليًا على أحدث فرع افتراضي في المنبع. استخدمه عند طلب تحديث فرع باستخدام main أو master، أو إعادة تأسيس الفرع الحالي على الفرع الافتراضي، أو مزامنة فرع ميزة قبل المراجعة. يكتشف ما إذا كان المستودع يستخدم main أو master ويرشد إلى معالجة آمنة للتعارضات."
 description: Rebase the currently checked out feature branch onto the latest upstream default branch. Use when asked to update a branch with main or master, rebase the current branch onto the default branch, or sync a feature branch before review. Detects whether the repository uses main or master and guides safe conflict handling.
 description_zh: "把当前检出的特性分支 rebase 到上游最新默认分支（自动识别 main/master）：审查前同步分支并安全处理冲突。要更新分支基线时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Rebase this branch onto main"
   - "Sync my feature branch before review"
 examples_zh:
   - "把这个分支 rebase 到 main"
   - "评审前同步一下我的特性分支"
-examples_ar:
-  - "أعد تأسيس هذا الفرع على main"
-  - "زامن فرع الميزة الخاص بي قبل المراجعة"
 author: GitHub
 version: 1.0.0
 tags:

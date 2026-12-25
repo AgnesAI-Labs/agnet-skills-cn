@@ -1,6 +1,5 @@
 ---
 name: "hunting-for-persistence-mechanisms-in-windows"
-name_ar: "صيد آليات الثبات في Windows"
 description: >-
   Systematically hunts for adversary persistence mechanisms across Windows endpoints, covering registry Run/RunOnce keys, services, startup folders, scheduled tasks, and WMI event subscriptions. Use when performing a broad persistence sweep during incident response or building SIEM detections that cover the full range of Windows persistence techniques (MITRE T1547).
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - persistence
   - mechanisms
@@ -18,14 +16,10 @@ examples:
   - Use hunting for persistence mechanisms in windows for this task
   - Help me apply hunting for persistence mechanisms in windows to my current project
 name_zh: "Windows 持久化机制排查"
-description_ar: "يصطاد منهجيًا آليات ثبات الخصم عبر نقاط نهاية Windows، ويغطي مفاتيح Run/RunOnce في السجل والخدمات ومجلدات بدء التشغيل والمهام المجدولة واشتراكات أحداث WMI. استخدمه عند إجراء مسح واسع للثبات أثناء الاستجابة للحوادث أو بناء كشوفات SIEM تغطي النطاق الكامل لتقنيات ثبات Windows (MITRE T1547)."
 description_zh: "系统排查 Windows 端点的持久化机制，覆盖注册表 Run/RunOnce 键、服务、启动文件夹、计划任务和 WMI 事件订阅，适合事件响应期间的全面持久化清扫或构建覆盖 MITRE T1547 的 SIEM 检测。"
 examples_zh:
   - "应急时给我一份完整的 Windows 持久化排查清单，逐项检查 Run 键、服务、计划任务和 WMI 订阅"
   - "用 Sysmon 12/13/14 和 4697/4698 构建检测规则，覆盖常见 Windows 持久化手法"
-examples_ar:
-  - "استخدم صيد آليات الثبات في Windows لهذه المهمة"
-  - "ساعدني في تطبيق صيد آليات الثبات في Windows على مشروعي الحالي"
 ---
 
 # Hunting for Persistence Mechanisms in Windows

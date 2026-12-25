@@ -1,6 +1,5 @@
 ---
 name: "cjms-solution-algorithm"
-name_ar: "خوارزمية الحل في CJMS"
 description: >-
   Use when choosing the solution route and delivering the algorithm section of a 《中国管理科学》 (Chinese Journal of Management Science) manuscript — exact vs heuristic vs learning-based, with pseudocode, property analysis, and baseline comparison. Covers solving the model; the experiments that showcase it belong to cjms-numerical-experiments.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cjms
   - solution
@@ -18,14 +16,10 @@ examples:
   - Use cjms solution algorithm for this task
   - Help me apply cjms solution algorithm to my current project
 name_zh: "《中国管理科学》求解算法"
-description_ar: "تُستخدم عند اختيار مسار الحل وتقديم قسم الخوارزمية لمخطوطة 《中国管理科学》(Chinese Journal of Management Science) — دقيق مقابل استدلالي مقابل قائم على التعلم، مع الشيفرة الزائفة وتحليل الخصائص ومقارنة خط الأساس. يغطي حل النموذج؛ والتجارب التي تعرضه تنتمي إلى cjms-numerical-experiments."
 description_zh: "为《中国管理科学》稿件选择求解路线并撰写算法节：根据模型结构在求解器、精确算法、启发式、强化学习和解析解之间决策，交付伪代码、性质分析、基线对比和可复述的参数设置。"
 examples_zh:
   - "模型建好了，帮我判断该用 Gurobi 直接解还是设计启发式算法并给出理由"
   - "审稿人说算法创新性不足，帮我补伪代码、性质分析和与已发表算法的对比"
-examples_ar:
-  - "استخدم خوارزمية الحل في CJMS لهذه المهمة"
-  - "ساعدني في تطبيق خوارزمية الحل في CJMS على مشروعي الحالي"
 ---
 
 # 求解与算法设计（cjms-solution-algorithm）

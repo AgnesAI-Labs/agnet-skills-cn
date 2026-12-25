@@ -1,6 +1,5 @@
 ---
 name: "aeri-identification"
-name_ar: "التعريف AER: Insights"
 description: >-
   Use when the identification argument is the bottleneck for an American Economic Review: Insights (AER: Insights) short-format manuscript — causal identification in an empirical design, parameter identification in a structural model, or treatment-effect identification in an experiment. Stress-tests the strategy so it is clean enough to defend in a few pages, before exhibits are finalized.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - aeri
   - identification
@@ -17,14 +15,10 @@ examples:
   - Use aeri identification for this task
   - Help me apply aeri identification to my current project
 name_zh: "《American Economic Review: Insights》识别策略"
-description_ar: "يُستخدم عندما تكون حجة التعريف هي عنق الزجاجة لمخطوطة American Economic Review: Insights (AER: Insights) قصيرة الصيغة — التعريف السببي في تصميم تجريبي، أو تعريف المعاملات في نموذج بنيوي، أو تعريف أثر المعالجة في تجربة. يجهد الاستراتيجية لتكون نظيفة بما يكفي للدفاع عنها في بضع صفحات، قبل إنهاء المعروضات."
 description_zh: "强化《American Economic Review: Insights》（AER: Insights）短稿的识别论证：实证设计的因果识别、结构模型的参数识别或实验的处理效应识别，要求用一两句话和一张核心图自洽地辨明可信度，因为短篇幅容不下冗长补救。"
 examples_zh:
   - "AER Insights 篇幅这么短，我的 DID 识别怎么用一张图说清楚？"
   - "结构模型里这个参数靠什么识别？帮我用审稿人能接受的方式写出来"
-examples_ar:
-  - "استخدم التعريف AER: Insights لهذه المهمة"
-  - "ساعدني في تطبيق التعريف AER: Insights على مشروعي الحالي"
 ---
 
 # Identification — Clean Enough to Defend Short (aeri-identification)

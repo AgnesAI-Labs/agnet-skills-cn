@@ -1,6 +1,5 @@
 ---
 name: "telnyx-sip-integrations-go"
-name_ar: "تكاملات SIP — Go SDK"
 description: >-
   Manage call recordings, media storage, Dialogflow integration, and external connections for SIP trunking. This skill provides Go SDK examples.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - sip
@@ -19,14 +17,10 @@ examples:
   - Use telnyx sip integrations go for this task
   - Help me apply telnyx sip integrations go to my current project
 name_zh: "Telnyx SIP 集成（Go）"
-description_ar: "أدِر تسجيلات المكالمات وتخزين الوسائط وتكامل Dialogflow والاتصالات الخارجية لـ SIP trunking. توفّر هذه المهارة أمثلة Go SDK."
 description_zh: "基于 Telnyx Go SDK，管理 SIP 中继相关的通话录音、媒体存储、Dialogflow 集成和外部连接（external connections），附带请求构造与限流、校验、鉴权错误处理写法。"
 examples_zh:
   - "用 Go SDK 配置通话录音和媒体存储"
   - "用 Go SDK，把 Dialogflow 集成和外部连接接到 SIP 中继承上"
-examples_ar:
-  - "استخدم تكاملات SIP — Go SDK لهذه المهمة"
-  - "ساعدني في تطبيق تكاملات SIP — Go SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

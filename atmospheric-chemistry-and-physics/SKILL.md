@@ -1,6 +1,5 @@
 ---
 name: "atmospheric-chemistry-and-physics"
-name_ar: "Atmospheric Chemistry and Physics"
 description: >-
   Use when targeting Atmospheric Chemistry and Physics (ACP) or deciding whether an atmospheric-composition manuscript fits this open-access, interactive-peer-review venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - atmospheric
   - chemistry
@@ -18,14 +16,10 @@ examples:
   - Use atmospheric chemistry and physics for this task
   - Help me apply atmospheric chemistry and physics to my current project
 name_zh: "《Atmospheric Chemistry and Physics》期刊匹配"
-description_ar: "يُستخدم عند استهداف Atmospheric Chemistry and Physics (ACP) أو تحديد ما إذا كانت مخطوطة تركيب الغلاف الجوي تناسب هذا المنبر المفتوح الوصول ذي المراجعة الأقران التفاعلية. يضم معايير الملاءمة للمجلة والتأطير ومعيار المنهج والأدلة والأسلوب الداخلي وإعادة التحقق الرسمية قبل التقديم واستدلالات الرفض المكتبي."
 description_zh: "面向大气化学与物理期刊 Atmospheric Chemistry and Physics 的投稿匹配指导，涵盖 EGU/Copernicus 开放获取与互动同行评审定位、选题框定、方法证据门槛、写作风格和桌拒风险。"
 examples_zh:
   - "我这项大气气溶胶研究适不适合投 ACP？"
   - "按 ACP 的开放互动评审要求检查我的稿件和回复准备"
-examples_ar:
-  - "استخدم Atmospheric Chemistry and Physics لهذه المهمة"
-  - "ساعدني في تطبيق Atmospheric Chemistry and Physics على مشروعي الحالي"
 ---
 
 # Atmospheric Chemistry and Physics (atmospheric-chemistry-and-physics)

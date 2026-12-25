@@ -1,6 +1,5 @@
 ---
 name: imagemagick
-name_ar: "ImageMagick"
 description: >-
   ImageMagick is a command-line toolkit for converting, resizing, cropping,
   compositing and inspecting images in over 200 formats. Use it to batch resize
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - image-processing
   - cli
@@ -24,15 +22,11 @@ examples:
   - Use imagemagick for this task
   - Help me apply imagemagick to my current project
 name_zh: "ImageMagick 图像处理"
-description_ar: "ImageMagick مجموعة أدوات سطر أوامر لتحويل الصور وتغيير حجمها وقصّها وتركيبها وفحصها بأكثر من 200 تنسيق. استخدمه لتغيير حجم الصور دفعة واحدة، أو تحويل PNG أو SVG إلى WebP، أو توليد صور مصغرة، أو إضافة علامات مائية، أو بناء أوراق تلامس وصور GIF متحركة، أو قراءة بيانات الصورة الوصفية بـ `magick` و`magick mogrify` و`magick identify`."
 description_zh: >-
   ImageMagick 是命令行图像处理工具集，支持 200 多种格式的转换、缩放、裁剪、合成和信息读取，适合批量生成缩略图、转 WebP、加水印、制作拼图和 GIF。
 examples_zh:
   - "把 uploads 目录里的所有照片批量生成 300 像素的 WebP 缩略图"
   - "帮我给这篇博客文章做一张 1200x630 的分享卡片图"
-examples_ar:
-  - "استخدم ImageMagick لهذه المهمة"
-  - "ساعدني في تطبيق ImageMagick على مشروعي الحالي"
 ---
 
 # ImageMagick — Command-Line Image Processing

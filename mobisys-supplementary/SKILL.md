@@ -1,6 +1,5 @@
 ---
 name: "mobisys-supplementary"
-name_ar: "المواد التكميلية في MobiSys"
 description: >-
   Use when preparing MobiSys supplementary material — appendices, extra device sweeps, protocol details, demo video and media, and artifacts under the 12-page-body, single-blind, and reviewer-discretion constraints, including how to split a mobile-systems paper between body, references-and-appendix overflow, and HotCRP fields.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - mobisys
   - supplementary
@@ -17,14 +15,10 @@ examples:
   - Use mobisys supplementary for this task
   - Help me apply mobisys supplementary to my current project
 name_zh: "MobiSys 补充材料"
-description_ar: "استخدمه عند إعداد المواد التكميلية لـ MobiSys — الملاحق، ومسوحات الأجهزة الإضافية، وتفاصيل البروتوكول، وفيديو ووسائط العرض التوضيحي، والقطع الأثرية ضمن قيود متن الـ12 صفحة والتعمية الأحادية وتقدير المراجعين، بما يشمل كيفية تقسيم ورقة أنظمة هواتف بين المتن وفائض المراجع والملاحق وحقول HotCRP."
 description_zh: "准备 MobiSys 补充材料：在 12 页正文、参考文献与无页数限制的附录及 HotCRP 字段之间划分附录、额外设备扫测、协议细节、demo 视频与媒体，以及由评审自行决定是否查看的产物。"
 examples_zh:
   - "哪些内容该放 MobiSys 正文、哪些放附录？帮我按评审可能不读附录的原则划分"
   - "我们的 MobiSys 系统交互性强，帮我规划 demo 视频和补充材料该怎么准备"
-examples_ar:
-  - "استخدم المواد التكميلية في MobiSys لهذه المهمة"
-  - "ساعدني في تطبيق المواد التكميلية في MobiSys على مشروعي الحالي"
 ---
 
 # MobiSys Supplementary

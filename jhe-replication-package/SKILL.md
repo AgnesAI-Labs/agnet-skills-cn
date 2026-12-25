@@ -1,6 +1,5 @@
 ---
 name: "jhe-replication-package"
-name_ar: "حزمة التكرار — JHE"
 description: >-
   Use when assembling the data, code, and access documentation for a Journal of Health Economics (JHE) manuscript — where much health data is restricted (claims, administrative, EHR) and the journal's policy encourages rather than mandates deposit. Packages reproducibility and a credible restricted-data access path; it does not run the analysis.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jhe
   - replication
@@ -18,14 +16,10 @@ examples:
   - Use jhe replication package for this task
   - Help me apply jhe replication package to my current project
 name_zh: "《Journal of Health Economics》复现包"
-description_ar: "استخدمها عند تجميع البيانات والكود وتوثيق الوصول لمخطوطة Journal of Health Economics (JHE) — حيث كثير من البيانات الصحية مقيّد (مطالبات، وإدارية، وسجلات صحية إلكترونية) وسياسة المجلة تشجّع الإيداع بدل إلزامه. تحزم قابلية التكرار ومسار وصول موثوق للبيانات المقيّدة؛ ولا تجري التحليل."
 description_zh: "为《Journal of Health Economics》（JHE）稿件整理数据、代码与访问说明：面对医保理赔、行政记录、电子病历等受限健康数据，该刊以鼓励而非强制存储为主，重点是把复现性和合法的受限数据获取路径写清楚。"
 examples_zh:
   - "我的分析用了 Medicare 理赔数据，怎么按 JHE 要求写数据可用性声明和访问路径？"
   - "帮我整理一份能说明结果可复现的代码包和受限数据申请说明"
-examples_ar:
-  - "استخدم حزمة التكرار — JHE لهذه المهمة"
-  - "ساعدني في تطبيق حزمة التكرار — JHE على مشروعي الحالي"
 ---
 
 # Replication Package (jhe-replication-package)

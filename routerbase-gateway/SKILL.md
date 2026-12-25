@@ -1,6 +1,5 @@
 ---
 name: routerbase-gateway
-name_ar: "بوابة RouterBase"
 description: >-
   Integrate AI applications with RouterBase as an OpenAI-compatible gateway. Use
   when a user wants to migrate OpenAI SDK calls to RouterBase, configure
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - routerbase
   - openai-compatible
@@ -24,15 +22,11 @@ examples:
   - Use routerbase gateway for this task
   - Help me apply routerbase gateway to my current project
 name_zh: "RouterBase 网关集成"
-description_ar: "دمج تطبيقات الذكاء الاصطناعي مع RouterBase كبوابة متوافقة مع OpenAI. استخدمه عندما يريد المستخدم ترحيل استدعاءات OpenAI SDK إلى RouterBase، أو ضبط ROUTERBASE_API_KEY، أو اختيار معرفات النماذج، أو تصميم مسارات احتياطية للنماذج، أو استدعاء إكمالات المحادثة، أو بث الردود، أو استخدام استدعاء الأدوات أو وضع JSON، أو توليد وسائط صورة أو فيديو أو صوت عبر نقاط نهاية RouterBase."
 description_zh: >-
   把 AI 应用接入 RouterBase 的 OpenAI 兼容网关，支持迁移 OpenAI SDK 调用、配置 API Key、选择模型、设计回退路由，以及聊天补全、流式响应、工具调用和图像视频音频生成。
 examples_zh:
   - "把项目里的 OpenAI SDK 调用改成走 RouterBase 网关"
   - "帮我给 RouterBase 设计主备模型回退路由"
-examples_ar:
-  - "استخدم بوابة RouterBase لهذه المهمة"
-  - "ساعدني في تطبيق بوابة RouterBase على مشروعي الحالي"
 ---
 
 # RouterBase Gateway

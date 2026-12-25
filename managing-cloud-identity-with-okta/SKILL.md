@@ -1,6 +1,5 @@
 ---
 name: "managing-cloud-identity-with-okta"
-name_ar: "إدارة الهوية السحابية مع Okta"
 description: >-
   Implement Okta as a centralized cloud identity provider: configure SSO with AWS, Azure, and GCP, deploy phishing-resistant MFA with Okta FastPass, automate user provisioning/deprovisioning, and enforce adaptive access policies on device posture and risk signals. Use when standing up Okta SSO, rolling out FastPass MFA, automating identity lifecycle, or building risk-based conditional access for cloud environments.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - cloud
   - identity
@@ -18,14 +16,10 @@ examples:
   - Use managing cloud identity with okta for this task
   - Help me apply managing cloud identity with okta to my current project
 name_zh: "Okta 云身份统一管理"
-description_ar: "طبّق Okta كمزوّد هوية سحابية مركزي: اضبط SSO مع AWS وAzure وGCP، وانشر MFA مقاومًا للتصيد عبر Okta FastPass، وأتمت تزويد المستخدمين وإلغاء تزويدهم، وفرض سياسات وصول تكيفية بناءً على حالة الجهاز وإشارات المخاطر. استخدمه عند إعداد Okta SSO أو نشر FastPass MFA أو أتمتة دورة حياة الهوية أو بناء وصول مشروط قائم على المخاطر لبيئات سحابية."
 description_zh: "以 Okta 作为集中式云身份提供商，配置与 AWS、Azure、GCP 的 SSO 联邦，部署抗钓鱼的 Okta FastPass MFA，自动化用户开通与回收，并基于设备合规与风险信号实施自适应访问策略。"
 examples_zh:
   - "用 Okta 统一 AWS、Azure 和 GCP 的控制台登录并开启 FastPass MFA"
   - "在 Okta 里配置基于设备状态和用户风险的自适应访问策略"
-examples_ar:
-  - "استخدم إدارة الهوية السحابية مع Okta لهذه المهمة"
-  - "ساعدني في تطبيق إدارة الهوية السحابية مع Okta على مشروعي الحالي"
 ---
 
 # Managing Cloud Identity with Okta

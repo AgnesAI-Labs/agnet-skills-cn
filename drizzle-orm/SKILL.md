@@ -1,6 +1,5 @@
 ---
 name: drizzle-orm
-name_ar: "Drizzle ORM"
 description: >-
   Drizzle ORM is a lightweight, type-safe TypeScript ORM whose query builder
   maps directly to SQL, with a companion CLI (drizzle-kit) that generates and
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - orm
   - typescript
@@ -25,15 +23,11 @@ examples:
   - Use drizzle orm for this task
   - Help me apply drizzle orm to my current project
 name_zh: "Drizzle ORM 开发"
-description_ar: "Drizzle ORM مكتبة TypeScript خفيفة وآمنة الأنواع يربط فيها باني الاستعلامات بـ SQL مباشرةً، مع CLI مرافقة (drizzle-kit) تولّد الترحيلات وتطبّقها. استخدمها عندما يطلب المستخدم تعريف مخطط قاعدة بيانات في TypeScript، أو كتابة استعلامات Postgres أو MySQL أو SQLite مكتوبة الأنواع، أو تشغيل drizzle-kit generate أو migrate أو push، أو ربط Drizzle بـ Neon أو Turso أو Cloudflare D1 أو PGlite أو node-postgres."
 description_zh: >-
   Drizzle ORM 是轻量级类型安全 TypeScript ORM，查询构建器直接映射 SQL，配合 drizzle-kit 生成和执行迁移，支持 Postgres、MySQL、SQLite 等。
 examples_zh:
   - "用 Drizzle 定义用户表 schema，然后生成并执行数据库迁移"
   - "帮我写一个类型安全的 Drizzle 查询，联表统计仪表盘数据"
-examples_ar:
-  - "استخدم Drizzle ORM لهذه المهمة"
-  - "ساعدني في تطبيق Drizzle ORM على مشروعي الحالي"
 ---
 
 # Drizzle ORM — TypeScript SQL That Feels Like SQL

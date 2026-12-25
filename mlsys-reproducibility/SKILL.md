@@ -1,6 +1,5 @@
 ---
 name: "mlsys-reproducibility"
-name_ar: "قابلية تكرار MLSys"
 description: >-
   Use when hardening the reproducibility of MLSys performance claims, pinning the full system layer from driver to interconnect, separating ML randomness from systems noise, choosing repetition counts and variance reporting for throughput and latency numbers, and disclosing hardware, workloads, and cost so strangers can re-measure results.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - mlsys
   - reproducibility
@@ -17,14 +15,10 @@ examples:
   - Use mlsys reproducibility for this task
   - Help me apply mlsys reproducibility to my current project
 name_zh: "MLSys 可复现性"
-description_ar: "استخدمه عند تقوية قابلية تكرار ادعاءات أداء MLSys، وتثبيت طبقة النظام كاملة من المشغّل إلى الترابط البيني، وفصل عشوائية ML عن ضوضاء الأنظمة، واختيار أعداد التكرار والإبلاغ عن التباين لأرقام الإنتاجية والكمون، والإفصاح عن العتاد وأحمال العمل والكلفة ليتمكن الغرباء من إعادة قياس النتائج."
 description_zh: "加固 MLSys 性能结论的可复现性：从驱动到互联固定完整系统栈，区分机器学习随机性与系统噪声，为吞吐和延迟数字选择重复次数与方差报告方式，并披露硬件、工作负载和成本，让别人能重新测量。"
 examples_zh:
   - "帮我按 MLSys 的要求整理实验的可复现性报告，把驱动版本、种子和方差都写清楚"
   - "如何区分我们的性能波动是模型随机性还是机器噪声？给个 MLSys 评审认可的重复测量方案"
-examples_ar:
-  - "استخدم قابلية تكرار MLSys لهذه المهمة"
-  - "ساعدني في تطبيق قابلية تكرار MLSys على مشروعي الحالي"
 ---
 
 # MLSys Reproducibility

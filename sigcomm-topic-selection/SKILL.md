@@ -1,6 +1,5 @@
 ---
 name: "sigcomm-topic-selection"
-name_ar: "اختيار الموضوع لـ SIGCOMM"
 description: >-
   Use when deciding whether a project is a strong ACM SIGCOMM fit, choosing the research versus experience track, identifying the networking-stack mechanism at the core of the contribution, and routing misfits to NSDI, MobiCom, CoNEXT, IMC, SIGMETRICS, or a systems venue before writing begins.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - sigcomm
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use sigcomm topic selection for this task
   - Help me apply sigcomm topic selection to my current project
 name_zh: "ACM SIGCOMM 选题定位"
-description_ar: "يُستخدم عند تقرير ما إذا كان المشروع مناسبًا بقوة لـ ACM SIGCOMM، واختيار مسار البحث مقابل الخبرة، وتحديد آلية حزمة الشبكات في جوهر المساهمة، وتوجيه غير الملائمين إلى NSDI أو MobiCom أو CoNEXT أو IMC أو SIGMETRICS أو أحد منافذ الأنظمة قبل بدء الكتابة."
 description_zh: "判断项目是否适合 ACM SIGCOMM，选择研究轨道或经验轨道，提炼贡献核心的网络栈机制，并在动笔前把不匹配的工作分流到 NSDI、MobiCom、CoNEXT、IMC 或 SIGMETRICS。"
 examples_zh:
   - "这个只要仿真的网络机制研究适合投 SIGCOMM 吗？"
   - "帮我选 SIGCOMM 的研究轨道还是经验轨道，并判断要不要改投 NSDI"
-examples_ar:
-  - "استخدم اختيار الموضوع لـ SIGCOMM لهذه المهمة"
-  - "ساعدني في تطبيق اختيار الموضوع لـ SIGCOMM على مشروعي الحالي"
 ---
 
 # SIGCOMM Topic Selection

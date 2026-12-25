@@ -1,6 +1,5 @@
 ---
 name: book-to-skill
-name_ar: "من الكتاب إلى مهارة"
 description: >-
   Use when turning a book, docs folder or spec collection (PDF, EPUB, DOCX,
   HTML, Markdown) into an agent skill, before summarizing it by hand. Extracts
@@ -12,7 +11,6 @@ license: MIT
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 tags:
   - book
   - to
@@ -21,15 +19,11 @@ examples:
   - Use book to skill for this task
   - Help me apply book to skill to my current project
 name_zh: "书籍转技能"
-description_ar: "تُستخدم عند تحويل كتاب أو مجلد وثائق أو مجموعة مواصفات (PDF، EPUB، DOCX، HTML، Markdown) إلى مهارة وكيل، قبل تلخيصه يدويًا. تستخرج بـ extract_document.py، وتجمع الفصول والمسرد وورقة الغش، وتتحقق عبر book_skill_validator.py، وتفرض بوابة حقوق."
 description_zh: >-
   把书籍、文档文件夹或规范集（PDF、EPUB、DOCX、HTML、Markdown）提取结构并编译为 AI 技能，生成章节文件、术语表和速查表，并带版权校验。
 examples_zh:
   - "把这本书的 EPUB 转成一个可按章节加载的技能，别只做摘要"
   - "用这个文档文件夹生成一个带术语表和速查表的 agent skill"
-examples_ar:
-  - "استخدم من الكتاب إلى مهارة لهذه المهمة"
-  - "ساعدني في تطبيق من الكتاب إلى مهارة على مشروعي الحالي"
 ---
 
 # Book-to-Skill Converter

@@ -1,6 +1,5 @@
 ---
 name: "performing-subdomain-enumeration-with-subfinder"
-name_ar: "تعداد النطاقات الفرعية بـ Subfinder"
 description: >-
   Enumerate subdomains of target domains using ProjectDiscovery's Subfinder passive reconnaissance tool to map the attack surface during security assessments.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - subdomain
   - enumeration
@@ -18,14 +16,10 @@ examples:
   - Use performing subdomain enumeration with subfinder for this task
   - Help me apply performing subdomain enumeration with subfinder to my current project
 name_zh: "Subfinder 子域名枚举"
-description_ar: "عدّد النطاقات الفرعية للنطاقات المستهدفة باستخدام أداة الاستطلاع السلبي Subfinder من ProjectDiscovery لرسم سطح الهجوم أثناء التقييمات الأمنية."
 description_zh: "使用 ProjectDiscovery 的 Subfinder 被动侦察工具枚举目标域名的子域名，配置 Shodan、Censys、VirusTotal 等被动源 API，在渗透测试和资产测绘阶段绘制外部攻击面。"
 examples_zh:
   - "用 subfinder 对 example.com 做一次被动子域名枚举"
   - "先配好 Shodan 和 Censys 的 key，再跑 subfinder 把目标域名的子域名全列出来"
-examples_ar:
-  - "استخدم تعداد النطاقات الفرعية بـ Subfinder لهذه المهمة"
-  - "ساعدني في تطبيق تعداد النطاقات الفرعية بـ Subfinder على مشروعي الحالي"
 ---
 
 # Performing Subdomain Enumeration with Subfinder

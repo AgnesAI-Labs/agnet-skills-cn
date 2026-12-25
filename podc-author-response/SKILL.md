@@ -1,6 +1,5 @@
 ---
 name: "podc-author-response"
-name_ar: "رد المؤلف PODC"
 description: >-
   Use when writing an ACM PODC rebuttal/author response, if the cycle runs one — covering how to correct a proof misreading, supply a missing lemma or bound within the anonymity envelope, prioritize soundness questions over taste, and behave correctly given that PODC has no revision round to fall back on.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - podc
   - author
@@ -18,14 +16,10 @@ examples:
   - Use podc author response for this task
   - Help me apply podc author response to my current project
 name_zh: "PODC 作者答复"
-description_ar: "يُستخدم عند كتابة رد المؤلف/الرد على المراجعات في ACM PODC، إن جرت الدورة به — يغطي كيفية تصحيح سوء فهم برهان، وتقديم فرضية أو حد ناقص داخل قيد السرية، وتقديم أسئلة السلامة المنطقية على التفضيلات، والتصرف الصحيح علماً بأن PODC لا تملك جولة مراجعة للتراجع إليها."
 description_zh: "为 ACM PODC 撰写作者答复：纠正审稿人对证明的误读、在匿名限制内补上缺失引理或界、优先回应正确性问题，并记住 PODC 没有修改重投轮次，答复机会需先确认是否存在。"
 examples_zh:
   - "PODC 这届有 rebuttal 吗？如果有该怎么回应审稿人对证明的误读？"
   - "审稿人指出的引理我正文里其实证了，帮我起草 PODC 作者答复"
-examples_ar:
-  - "استخدم رد المؤلف PODC لهذه المهمة"
-  - "ساعدني في تطبيق رد المؤلف PODC على مشروعي الحالي"
 ---
 
 # PODC Author Response

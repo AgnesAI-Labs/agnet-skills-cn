@@ -1,6 +1,5 @@
 ---
 name: paywall-upgrade-cro
-name_ar: "تحسين ترقية الجدار المدفوع"
 description: >-
   Use when designing or fixing an in-app paywall, upgrade modal, feature gate or
   trial-expiry screen. Applies upgrade-moment patterns for users who have
@@ -11,7 +10,6 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - paywall
   - upgrade
@@ -20,15 +18,11 @@ examples:
   - Use paywall upgrade cro for this task
   - Help me apply paywall upgrade cro to my current project
 name_zh: "付费墙转化优化"
-description_ar: "استخدمه عند تصميم أو إصلاح جدار مدفوع داخل التطبيق، أو نافذة ترقية، أو بوابة ميزة، أو شاشة انتهاء التجربة. يطبّق أنماط لحظة الترقية للمستخدمين الذين رأوا القيمة بالفعل. لصفحة التسعير العامة: page-cro."
 description_zh: >-
   设计或优化应用内付费墙、升级弹窗、功能锁和试用到期页面的转化策略，在用户已获得价值时触发升级引导。适用于订阅产品的付费墙文案、触发时机与升级流程改进。
 examples_zh:
   - "帮我优化试用到期弹窗，提高付费转化率"
   - "设计一个功能锁付费墙，在用户用到第三次时触发升级"
-examples_ar:
-  - "استخدم تحسين ترقية الجدار المدفوع لهذه المهمة"
-  - "ساعدني في تطبيق تحسين ترقية الجدار المدفوع على مشروعي الحالي"
 ---
 
 # Paywall and Upgrade Screen CRO

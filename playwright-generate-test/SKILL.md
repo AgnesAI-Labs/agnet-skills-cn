@@ -1,23 +1,17 @@
 ---
 name: playwright-generate-test
-name_ar: "توليد اختبار Playwright"
 name_zh: "Playwright 生成测试"
-description_ar: "ولّد اختبار Playwright بناءً على سيناريو باستخدام Playwright MCP."
 description: Generate a Playwright test based on a scenario using Playwright MCP
 description_zh: "基于给定场景用 Playwright MCP 生成测试：按规定的探索步骤走完后再产出测试代码。要把场景变成自动化测试时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Generate a Playwright test for this scenario"
   - "Turn the login flow into an automated test"
 examples_zh:
   - "按这个场景生成一个 Playwright 测试"
   - "把登录流程写成自动化用例"
-examples_ar:
-  - "ولّد اختبار Playwright لهذا السيناريو"
-  - "حوّل تدفق تسجيل الدخول إلى اختبار آلي"
 author: GitHub
 version: 1.0.0
 tags:

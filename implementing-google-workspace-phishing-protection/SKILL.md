@@ -1,6 +1,5 @@
 ---
 name: "implementing-google-workspace-phishing-protection"
-name_ar: "تنفيذ الحماية من التصيد في Google Workspace"
 description: >-
   Configures Google Workspace advanced phishing and malware protection settings in the Admin Console — pre-delivery message scanning, attachment protection, spoofing/impersonation detection, and Enhanced Safe Browsing enforcement. Use when hardening Gmail against phishing, spoofing, and malware, or when tuning Workspace email security policies.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - google
   - workspace
@@ -19,14 +17,10 @@ examples:
   - Use implementing google workspace phishing protection for this task
   - Help me apply implementing google workspace phishing protection to my current project
 name_zh: "Google Workspace 钓鱼防护"
-description_ar: "يهيئ إعدادات الحماية المتقدمة من التصيد والبرمجيات الخبيثة في Google Workspace داخل Admin Console — فحص الرسائل قبل التسليم وحماية المرفقات وكشف الانتحال/التشخصن وإنفاذ Enhanced Safe Browsing. استخدمه عند تقوية Gmail ضد التصيد والانتحال والبرمجيات الخبيثة أو عند ضبط سياسات أمن البريد في Workspace."
 description_zh: "在 Google Workspace 管理控制台配置高级钓鱼和恶意软件防护：投递前消息扫描、附件保护、仿冒与身份冒充检测以及增强安全浏览，用于加固 Gmail 对抗钓鱼、伪造和恶意附件。"
 examples_zh:
   - "在 Workspace 后台开启投递前扫描和附件保护，拦截高危钓鱼邮件"
   - "最近有冒充财务总监的邮件进来，帮我在 Gmail 安全设置里打开身份冒充检测"
-examples_ar:
-  - "استخدم تنفيذ الحماية من التصيد في Google Workspace لهذه المهمة"
-  - "ساعدني في تطبيق تنفيذ الحماية من التصيد في Google Workspace على مشروعي الحالي"
 ---
 # Implementing Google Workspace Phishing Protection
 

@@ -1,6 +1,5 @@
 ---
 name: "the-lancet-public-health"
-name_ar: "مجلة The Lancet Public Health"
 description: >-
   Use when targeting The Lancet Public Health or deciding whether a population-health study fits this venue. Encodes the journal's fit, the population-level intervention, epidemiology, and policy evidence bar, reporting-guideline and registration requirements, Lancet specialty house style, official-submission re-check, and desk-reject heuristics. Venue-fit aid only, not clinical advice.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - lancet
   - public
@@ -18,14 +16,10 @@ examples:
   - Use the lancet public health for this task
   - Help me apply the lancet public health to my current project
 name_zh: "《The Lancet Public Health》期刊匹配"
-description_ar: "يُستخدم عند استهداف مجلة The Lancet Public Health أو تحديد ما إذا كانت دراسة في صحة السكان تناسب هذه الوجهة. يشفّر ملاءمة المجلة ومعيار الأدلة للتدخلات على مستوى السكان وعلم الأوبئة والسياسات ومتطلبات أدلة الإبلاغ والتسجيل وأسلوب Lancet للتخصصات وإعادة فحص التقديم الرسمي وتقارير الرفض الإداري. أداة لتقييم ملاءمة الوجهة فقط، وليست نصيحة سريرية."
 description_zh: "判断人群健康研究是否适合投《The Lancet Public Health》：关注以人群为单位和后果的干预、卫生政策与系统、流行病学与疾病负担及全球健康公平，偏好严格的人群层面研究，核查报告规范与注册要求。"
 examples_zh:
   - "这项评估某国控烟政策人群效应的研究适合投 The Lancet Public Health 吗"
   - "按《柳叶刀公共卫生》的人群层面证据要求帮我评估这篇疾病负担研究"
-examples_ar:
-  - "استخدم مجلة The Lancet Public Health لهذه المهمة"
-  - "ساعدني في تطبيق مجلة The Lancet Public Health على مشروعي الحالي"
 ---
 
 # The Lancet Public Health (the-lancet-public-health)

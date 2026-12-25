@@ -1,23 +1,17 @@
 ---
 name: flowstudio-power-automate-mcp
-name_ar: "أساس MCP لـ Power Automate"
 name_zh: "Power Automate 管线基础"
-description_ar: "المهارة الأساسية لـ Power Automate عبر FlowStudio MCP — إعداد المصادقة، ومساعد MCP القابل لإعادة الاستخدام (Python + Node.js)، واكتشاف الأدوات عبر `list_skills` / `tool_search`، ومعالجة الاستجابات الضخمة. حمّل هذه المهارة أولًا عند ربط وكيل بـ Power Automate. لسير العمل المتخصص، حمّل `flowstudio-power-automate-build` أو `flowstudio-power-automate-debug` أو `flowstudio-power-automate-monitoring` (Pro+) أو `flowstudio-power-automate-governance` (Pro+) — كل منها يحتوي سرد سير العمل، وهذه المهارة توفر البنية التحتية التي تعتمد عليها جميعها. يتطلب اشتراك FlowStudio MCP أو خادمًا متوافقًا — انظر https://mcp.flowstudio.app"
 description: "Foundation skill for Power Automate via FlowStudio MCP — auth setup, the reusable MCP helper (Python + Node.js), tool discovery via `list_skills` / `tool_search`, and oversized-response handling. Load this skill first when connecting an agent to Power Automate. For specialized workflows, load `flowstudio-power-automate-build`, `flowstudio-power-automate-debug`, `flowstudio-power-automate-monitoring` (Pro+), or `flowstudio-power-automate-governance` (Pro+) — each contains the workflow narrative, this skill provides the plumbing they all rely on. Requires a FlowStudio MCP subscription or compatible server — see https://mcp.flowstudio.app"
 description_zh: "FlowStudio MCP 接入 Power Automate 的基础层：认证配置、可复用 MCP 助手（Python/Node.js）、经 list_skills/tool_search 发现工具、超大响应处理。连接智能体到 Power Automate 时先加载本技能。需要订阅。"
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 examples:
   - "Connect my agent to Power Automate"
   - "Discover which tools are available"
 examples_zh:
   - "把我的代理接上 Power Automate"
   - "看看有哪些可用工具"
-examples_ar:
-  - "اربط وكيلي بـ Power Automate"
-  - "اكتشف الأدوات المتاحة"
 author: GitHub
 version: 1.0.0
 tags:

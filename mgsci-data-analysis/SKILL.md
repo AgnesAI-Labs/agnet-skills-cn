@@ -1,6 +1,5 @@
 ---
 name: "mgsci-data-analysis"
-name_ar: "تحليل البيانات في Management Science"
 description: >-
   Use when executing and reporting the analysis for a Management Science (INFORMS) manuscript — proving and numerically verifying analytical results, or estimating and validating empirical models (identification, robustness, inference) to the standard of the relevant Department, and preparing a Data-and-Code-Disclosure-ready replication package. It executes; it does not design the study (mgsci-methods) or frame the contribution (mgsci-contribution-framing).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - mgsci
   - data
@@ -18,14 +16,10 @@ examples:
   - Use mgsci data analysis for this task
   - Help me apply mgsci data analysis to my current project
 name_zh: "《Management Science》数据分析"
-description_ar: "استخدمه عند تنفيذ وتقرير التحليل لمخطوطة Management Science (INFORMS) — إثبات النتائج التحليلية والتحقق منها عدديًا، أو تقدير النماذج التجريبية والتحقق منها (التحديد، المتانة، الاستدلال) وفق معيار القسم المعني، وإعداد حزمة تكرار جاهزة لـ Data-and-Code-Disclosure. ينفّذ؛ ولا يصمم الدراسة (mgsci-methods) ولا يؤطّر المساهمة (mgsci-contribution-framing)."
 description_zh: "执行并报告 Management Science 的分析部分：解析论文的证明与数值验证，或实证论文的识别、稳健性和推断，达到相关学系标准，并准备可供数据编辑核查的数据与代码披露复现包。"
 examples_zh:
   - "帮我把这篇 Management Science 实证论文的稳健性检验补齐并整理复现包"
   - "我的解析模型需要数值验证，帮我按学系标准设计验证和披露材料"
-examples_ar:
-  - "استخدم تحليل البيانات في Management Science لهذه المهمة"
-  - "ساعدني في تطبيق تحليل البيانات في Management Science على مشروعي الحالي"
 ---
 
 # Analysis & Verification (mgsci-data-analysis)

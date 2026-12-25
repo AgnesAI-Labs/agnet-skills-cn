@@ -1,6 +1,5 @@
 ---
 name: "telnyx-voice-streaming-go"
-name_ar: "بث الصوت — Go SDK"
 description: >-
   Stream call audio in real-time, fork media to external destinations, and transcribe speech live. Use for real-time analytics and AI integrations. This skill provides Go SDK examples.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - voice
@@ -19,14 +17,10 @@ examples:
   - Use telnyx voice streaming go for this task
   - Help me apply telnyx voice streaming go to my current project
 name_zh: "Telnyx 语音流媒体（Go）"
-description_ar: "ابثّ صوت المكالمة في الوقت الفعلي، وفرّع الوسائط إلى وجهات خارجية، وفرّغ الكلام مباشرة. استخدمه للتحليلات الفورية وتكاملات الذكاء الاصطناعي. توفّر هذه المهارة أمثلة Go SDK."
 description_zh: "Go SDK 实现 Telnyx 通话音频实时流式传输，可将媒体分叉到外部地址并做在线语音转写，便于接入实时分析和 AI 处理管线。"
 examples_zh:
   - "用 Go SDK 订阅 Telnyx 通话的实时音频流"
   - "Go 里怎么把媒体 fork 到外部地址并实时转写"
-examples_ar:
-  - "استخدم بث الصوت — Go SDK لهذه المهمة"
-  - "ساعدني في تطبيق بث الصوت — Go SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

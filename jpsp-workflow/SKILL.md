@@ -1,6 +1,5 @@
 ---
 name: "jpsp-workflow"
-name_ar: "سير العمل في JPSP"
 description: >-
   Use as the entry point for any Journal of Personality and Social Psychology (JPSP) manuscript. Routes to the right JPSP sub-skill based on where you are in the lifecycle and — first of all — which of the three independently edited sections (ASC, IRGP, PPID) fits the paper. It dispatches; it does not draft content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jpsp
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use jpsp workflow for this task
   - Help me apply jpsp workflow to my current project
 name_zh: "《Journal of Personality and Social Psychology》项目流程"
-description_ar: "استخدم هذه المهارة كنقطة دخول لأي مخطوطة لمجلة الشخصية وعلم النفس الاجتماعي (JPSP). توجه إلى المهارة الفرعية المناسبة من JPSP بحسب مرحلة دورة الحياة — وأولاً وقبل كل شيء — أي من الأقسام الثلاثة المستقلة التحرير (ASC وIRGP وPPID) يناسب الورقة. توزّع المهام؛ ولا تكتب المحتوى."
 description_zh: "JPSP 投稿的总入口：先根据稿件确定适合的独立编辑栏目 ASC、IRGP 或 PPID，再按选题、理论、设计、分析、写作等阶段路由到对应的 jpsp-* 子技能。只负责分派，不撰写内容。"
 examples_zh:
   - "刚准备写 JPSP 论文，先帮我判断该走哪个栏目和哪个子技能"
   - "JPSP 稿子改到一半，不确定下一步该用哪个技能"
-examples_ar:
-  - "استخدم سير العمل في JPSP لهذه المهمة"
-  - "ساعدني في تطبيق سير العمل في JPSP على مشروعي الحالي"
 ---
 
 # JPSP Workflow Router (jpsp-workflow)

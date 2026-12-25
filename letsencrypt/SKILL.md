@@ -1,6 +1,5 @@
 ---
 name: letsencrypt
-name_ar: "شهادات Let's Encrypt وTLS"
 description: >-
   Let's Encrypt is a free, automated certificate authority, and Certbot is its
   official ACME client for getting and renewing TLS certificates. Use this skill
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - letsencrypt
   - tls
@@ -24,15 +22,11 @@ examples:
   - Use letsencrypt for this task
   - Help me apply letsencrypt to my current project
 name_zh: "Let's Encrypt 证书配置"
-description_ar: "Let's Encrypt سلطة شهادات مجانية ومؤتمتة، وCertbot هو عميل ACME الرسمي الخاص بها للحصول على شهادات TLS وتجديدها. استخدم هذه المهارة عند طلب إضافة HTTPS إلى موقع ويب أو الحصول على شهادة SSL مجانية أو إصدار شهادة شاملة (wildcard) أو إعداد التجديد التلقائي أو إصلاح فشل تجديد Certbot أو الحصول على شهادات تلقائيًا في Docker مع Traefik."
 description_zh: >-
   通过 Let's Encrypt 免费自动化证书颁发机构及其官方 ACME 客户端 Certbot 获取和续期 TLS 证书，支持 HTTP-01 与 DNS-01 验证、通配符证书、自动续期，以及在 Docker 中配合 Traefik 自动签发。
 examples_zh:
   - "帮我的 Nginx 站点用 Certbot 申请 Let's Encrypt 证书并开启 HTTPS"
   - "想给 *.example.com 签发通配符证书，并排查为什么自动续期失败了"
-examples_ar:
-  - "استخدم شهادات Let's Encrypt وTLS لهذه المهمة"
-  - "ساعدني في تطبيق شهادات Let's Encrypt وTLS على مشروعي الحالي"
 ---
 
 # Let's Encrypt

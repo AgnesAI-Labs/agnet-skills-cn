@@ -1,8 +1,6 @@
 ---
 name: conventional-commit
-name_ar: "الالتزام التقليدي"
 name_zh: 约定式提交信息
-description_ar: "مطالبة وسير عمل لتوليد رسائل التزام تقليدية بتنسيق XML منظم. يرشد المستخدمين لإنشاء رسائل التزام موحدة ووصفية وفق مواصفة Conventional Commits، بما في ذلك التعليمات والأمثلة والتحقق."
 description: >-
   Prompt and workflow for generating conventional commit messages using a
   structured XML format. Guides users to create standardized, descriptive
@@ -14,15 +12,10 @@ description_zh: >-
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples_zh:
   - 按规范写条提交信息
   - 这个提交信息格式对不对
   - 用约定式提交格式
-examples_ar:
-  - "اكتب رسالة التزام تقليدية"
-  - "نسّق هذا الالتزام بشكل صحيح"
-  - "استخدم مواصفة conventional commits"
 examples:
   - Write a conventional commit message
   - Format this commit properly

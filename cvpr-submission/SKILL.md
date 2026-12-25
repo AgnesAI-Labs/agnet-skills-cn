@@ -1,6 +1,5 @@
 ---
 name: "cvpr-submission"
-name_ar: "تقديم CVPR"
 description: >-
   Use when auditing a CVPR submission before the OpenReview deadline, covering paper registration, profile and enrollment requirements, submission and reciprocal-reviewer quotas, the 8-page limit including figures and tables, the mandatory LLM Usage Statement, anonymity and external-link bans, dual-submission attestations, reviewer-duty enrollment, and desk-reject triage.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cvpr
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use cvpr submission for this task
   - Help me apply cvpr submission to my current project
 name_zh: "CVPR 投稿检查"
-description_ar: "استخدمه عند تدقيق تقديم CVPR قبل موعد OpenReview، ويغطي تسجيل الورقة، ومتطلبات الملف الشخصي والتسجيل، وحصص التقديم والمراجعة المتبادلة، وحد 8 صفحات شامل الأشكال والجداول، وبيان استخدام LLM الإلزامي، وحظر الإخفاء والروابط الخارجية، وشهادات التقديم المزدوج، وتسجيل واجب المراجعة، وفرز الرفض المكتبي."
 description_zh: "在 OpenReview 截稿前审计 CVPR 投稿：注册论文与作者资料、审稿人配额和互审义务、含图表 8 页限制、强制 LLM Usage Statement、匿名与外部链接禁令、重复投稿声明，以及审稿人职责登记和桌拒风险排查。"
 examples_zh:
   - "CVPR 截稿前帮我做投稿审计，重点查 8 页限制、匿名和 LLM Usage Statement"
   - "CVPR 要求登记审稿人义务，我的作者信息、注册和互审配额都符合吗？"
-examples_ar:
-  - "استخدم تقديم CVPR لهذه المهمة"
-  - "ساعدني في تطبيق تقديم CVPR على مشروعي الحالي"
 ---
 
 # CVPR Submission

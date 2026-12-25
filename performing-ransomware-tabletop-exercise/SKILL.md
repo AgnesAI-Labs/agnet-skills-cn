@@ -1,6 +1,5 @@
 ---
 name: "performing-ransomware-tabletop-exercise"
-name_ar: "تمرين طاولة الفدية"
 description: >-
   'Plans and facilitates tabletop exercises simulating ransomware incidents, using realistic scenarios based on threat actors like LockBit and ALPHV/BlackCat with injects covering double extortion and backup destruction, then evaluates responses against NIST CSF and CISA guidelines. Use when planning or running a ransomware tabletop exercise or incident response readiness drill. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - ransomware
   - tabletop
@@ -18,14 +16,10 @@ examples:
   - Use performing ransomware tabletop exercise for this task
   - Help me apply performing ransomware tabletop exercise to my current project
 name_zh: "勒索软件桌面推演"
-description_ar: "يخطط ويسهّل تمارين طاولة تحاكي حوادث برامج الفدية، باستخدام سيناريوهات واقعية مبنية على فاعلي تهديد مثل LockBit وALPHV/BlackCat مع حُقن تغطي الابتزاز المزدوج وتدمير النسخ الاحتياطية، ثم يقيّم الاستجابات مقابل إرشادات NIST CSF وCISA. استخدمه عند تخطيط أو تشغيل تمرين طاولة لفدية أو تدريب جاهزية الاستجابة للحوادث."
 description_zh: "以 LockBit、ALPHV/BlackCat 等真实威胁为背景策划勒索软件桌面演练，注入双重勒索、备份被毁等事件情节，并按 NIST CSF 与 CISA 指南评估组织响应能力。"
 examples_zh:
   - "帮我们设计一场基于 LockBit 场景的勒索软件桌面演练，包含双重勒索注入"
   - "组织高管、法务和运维做一次勒索事件桌面推演，检验决策和通报流程"
-examples_ar:
-  - "استخدم تمرين طاولة الفدية لهذه المهمة"
-  - "ساعدني في تطبيق تمرين طاولة الفدية على مشروعي الحالي"
 ---
 # Performing Ransomware Tabletop Exercise
 

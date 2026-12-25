@@ -1,6 +1,5 @@
 ---
 name: aeo
-name_ar: "تحسين محركات الإجابة (AEO)"
 description: >-
   Use when content should be cited by ChatGPT, Perplexity, Claude or Gemini
   (answer engine optimization), before rewriting it. Scores E-E-A-T and
@@ -12,22 +11,17 @@ license: MIT
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 tags:
   - aeo
 examples:
   - Use aeo for this task
   - Help me apply aeo to my current project
 name_zh: "AEO 答案引擎优化"
-description_ar: "يُستخدم عندما يجب أن يُستشهد بالمحتوى من ChatGPT أو Perplexity أو Claude أو Gemini (تحسين محركات الإجابة)، قبل إعادة كتابته. ينقّط E-E-A-T والبنية باستخدام aeo_audit.py، ويعيد الكتابة بـ aeo_optimizer.py، ويسجّل الاستشهادات بـ citation_tracker.py."
 description_zh: >-
   答案引擎优化，让内容更容易被 ChatGPT、Perplexity、Claude、Gemini 等大语言模型在回答中引用。通过脚本审计 E-E-A-T 与结构、重写内容并跟踪引用记录，适用于 AI 优先的内容运营。
 examples_zh:
   - "帮我审计这篇博客的 E-E-A-T 和结构，提高被 Perplexity 引用的概率"
   - "把这篇产品文档按 AEO 要求重写，并记录它可能被哪些查询引用"
-examples_ar:
-  - "استخدم تحسين محركات الإجابة (AEO) لهذه المهمة"
-  - "ساعدني في تطبيق تحسين محركات الإجابة (AEO) على مشروعي الحالي"
 ---
 
 # Answer Engine Optimization (AEO)

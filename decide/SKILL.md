@@ -1,6 +1,5 @@
 ---
 name: decide
-name_ar: "تسجيل القرار"
 description: >-
   Use for /c-level-agents:decide, or right after the founder approves a
   boardroom memo, to log it as a durable decision.
@@ -10,22 +9,17 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - decide
 examples:
   - Use decide for this task
   - Help me apply decide to my current project
 name_zh: "创始人决策归档"
-description_ar: "استخدمها لـ /c-level-agents:decide، أو مباشرةً بعد موافقة المؤسس على مذكرة مجلس الإدارة، لتسجيلها كقرار دائم."
 description_zh: >-
   在创始人批准董事会备忘录后，把决议记录为长期保留的公司决策，并将原始会议记录与已批准决策分层存储，供后续会议调用。
 examples_zh:
   - "创始人刚批准了这份董事会备忘录，帮我把它归档为正式决策。"
   - "查一下之前归档的定价决策，确认当时的结论和保留的异议。"
-examples_ar:
-  - "استخدم تسجيل القرار لهذه المهمة"
-  - "ساعدني في تطبيق تسجيل القرار على مشروعي الحالي"
 ---
 
 # /c-level-agents:decide — Log the Decision

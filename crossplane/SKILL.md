@@ -1,6 +1,5 @@
 ---
 name: crossplane
-name_ar: "Crossplane"
 description: >-
   Crossplane for infrastructure as code using Kubernetes CRDs. Use when the user
   needs to provision and manage cloud resources declaratively through Kubernetes
@@ -11,7 +10,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - crossplane
   - kubernetes
@@ -22,15 +20,11 @@ examples:
   - Use crossplane for this task
   - Help me apply crossplane to my current project
 name_zh: "Crossplane 基础设施即代码"
-description_ar: "Crossplane للبنية التحتية ككود باستخدام Kubernetes CRDs. استخدمه عندما يحتاج المستخدم إلى توفير وإدارة الموارد السحابية تصريحياً عبر Kubernetes APIs، أو تأليف تجريدات بنية تحتية مخصصة، أو بناء منصات داخلية."
 description_zh: >-
   用 Crossplane 通过 Kubernetes CRD 声明式地创建和管理云资源，组合自定义基础设施抽象并构建内部平台，支持 AWS 等云厂商以及 v2 的命名空间级复合资源。
 examples_zh:
   - "用 Crossplane 给订单团队做一个自助申请 S3 桶的抽象，不让他们直接写 provider YAML"
   - "帮我排查这个 Crossplane 托管资源为什么一直卡在 READY 之前"
-examples_ar:
-  - "استخدم Crossplane لهذه المهمة"
-  - "ساعدني في تطبيق Crossplane على مشروعي الحالي"
 ---
 
 # Crossplane

@@ -1,6 +1,5 @@
 ---
 name: "qje-referee-strategy"
-name_ar: "استراتيجية المحكمين في QJE"
 description: >-
   Use when war-gaming likely referee objections for a Quarterly Journal of Economics (QJE) manuscript before submitting, to close gaps pre-emptively given QJE's ~2-week desk screen and ~1-4% acceptance. Anticipates referee reports; it does not write the post-decision response letter (see qje-rebuttal).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - qje
   - referee
@@ -18,14 +16,10 @@ examples:
   - Use qje referee strategy for this task
   - Help me apply qje referee strategy to my current project
 name_zh: "《Quarterly Journal of Economics》审稿人策略"
-description_ar: "استخدمها عند استباق اعتراضات المحكمين المحتملة لمخطوطة في Quarterly Journal of Economics (QJE) قبل التقديم، لسد الفجوات استباقياً نظراً لفحص QJE المكتبي الذي يستغرق ~أسبوعين ونسبة القبول ~1-4%. تستبق تقارير المحكمين؛ ولا تكتب خطاب الرد بعد القرار (انظر qje-rebuttal)."
 description_zh: "投稿《Quarterly Journal of Economics》（QJE）前预演审稿人可能提出的攻击：结合该刊约两周的编辑初筛和约 1–4% 的录用率，提前补上最可能被抓的漏洞，决定哪些材料放正文、哪些放附录，并拟定推荐或回避审稿人及说明信。"
 examples_zh:
   - "投稿 QJE 前帮我做一次审稿人视角的对抗式检查，找出最可能被直接拒稿的弱点"
   - "我该把哪些稳健性结果放正文、哪些放附录，并推荐哪些审稿人？"
-examples_ar:
-  - "استخدم استراتيجية المحكمين في QJE لهذه المهمة"
-  - "ساعدني في تطبيق استراتيجية المحكمين في QJE على مشروعي الحالي"
 ---
 
 # Referee Strategy (qje-referee-strategy)

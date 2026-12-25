@@ -1,23 +1,17 @@
 ---
 name: import-infrastructure-as-code
-name_ar: "استيراد البنية التحتية كشيفرة"
 name_zh: "Azure 资源导入 Terraform"
-description_ar: "يستورد موارد Azure الموجودة إلى Terraform باستخدام اكتشاف Azure CLI وAzure Verified Modules (AVM). يُستخدم عند طلب هندسة عكسية لبنية Azure الحية، أو توليد Infrastructure as Code من الاشتراكات/مجموعات الموارد/معرفات الموارد الموجودة، أو ربط التبعيات، أو اشتقاق عناوين استيراد دقيقة من مصدر الوحدة المحمّلة، أو منع انحراف التهيئة، أو إنتاج ملفات Terraform قائمة على AVM جاهزة للتحقق والتخطيط لأي نوع مورد Azure."
 description: Import existing Azure resources into Terraform using Azure CLI discovery and Azure Verified Modules (AVM). Use when asked to reverse-engineer live Azure infrastructure, generate Infrastructure as Code from existing subscriptions/resource groups/resource IDs, map dependencies, derive exact import addresses from downloaded module source, prevent configuration drift, and produce AVM-based Terraform files ready for validation and planning across any Azure resource type.
 description_zh: "用 Azure CLI 发现与 Azure Verified Modules 把存量 Azure 资源导入 Terraform：逆向既有基建、生成 IaC、映射依赖、按模块源推导精确导入地址并防止配置漂移。想把线上资源管起来时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Import this resource group into Terraform"
   - "Generate AVM code from our live infra"
 examples_zh:
   - "把这个资源组导入 Terraform"
   - "按线上基建生成 AVM 代码"
-examples_ar:
-  - "استيراد مجموعة الموارد هذه إلى Terraform"
-  - "توليد شيفرة AVM من بنيتنا التحتية الحية"
 author: GitHub
 version: 1.0.0
 tags:

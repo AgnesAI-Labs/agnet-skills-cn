@@ -1,6 +1,5 @@
 ---
 name: "mobisys-related-work"
-name_ar: "العمل ذو الصلة في MobiSys"
 description: >-
   Use when positioning a MobiSys submission against the mobile-systems literature — offload, on-device ML, mobile OS and runtimes, sensing services, and energy — covering the right lanes, handling concurrent work, verifying that cited "MobiSys papers" are MobiSys rather than MobiCom/SenSys/OSDI, and self-citing transparently under single-blind review.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - mobisys
   - related
@@ -18,14 +16,10 @@ examples:
   - Use mobisys related work for this task
   - Help me apply mobisys related work to my current project
 name_zh: "MobiSys 相关工作"
-description_ar: "استخدمه عند تحديد موقع تقديم MobiSys مقابل أدبيات أنظمة الهواتف — التفريغ، وML على الجهاز، وأنظمة ومحركات تشغيل الهواتف، وخدمات الاستشعار، والطاقة — بتغطية المسارات الصحيحة، والتعامل مع الأعمال المتزامنة، والتحقق من أن «أوراق MobiSys» المستشهد بها هي MobiSys لا MobiCom/SenSys/OSDI، والاستشهاد الذاتي بشفافية ضمن المراجعة أحادية التعمية."
 description_zh: "把 MobiSys 投稿在移动系统文献中定位：覆盖卸载、端侧机器学习、移动操作系统与运行时、感知服务和能耗各条脉络，处理同时期工作，核实所引“MobiSys 论文”确实发表在本会议而非 MobiCom、SenSys 或 OSDI，并在单盲评审下透明自引。"
 examples_zh:
   - "帮我检查 MobiSys 的 related work 是否漏掉端侧推理或卸载方向的近邻系统"
   - "我引用的几篇 MobiSys 论文其实是 MobiCom 的，帮我核对并改过来"
-examples_ar:
-  - "استخدم العمل ذو الصلة في MobiSys لهذه المهمة"
-  - "ساعدني في تطبيق العمل ذو الصلة في MobiSys على مشروعي الحالي"
 ---
 
 # MobiSys Related Work

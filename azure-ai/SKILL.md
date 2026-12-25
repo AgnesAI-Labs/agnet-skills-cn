@@ -1,23 +1,17 @@
 ---
 name: azure-ai
-name_ar: "Azure AI"
 name_zh: "Azure AI 服务"
-description_ar: "يبني ويصحح تطبيقات Azure AI Search وSpeech وDocument Intelligence وContent Understanding وTranslator وContent Safety وOpenAI. متى: AI Search، والبحث المتجهي، والبحث الهجين، والبحث الدلالي، والفهرس، وتحويل الكلام إلى نص، وتحويل النص إلى كلام، والنسخ السريع أو الدفعي، وسجلات Speech SDK، ومعرّف الجلسة، ومعرّف النتيجة، وOCR، وترجمة المستندات، والمسرد."
 description: "Build and troubleshoot Azure AI Search, Speech, Document Intelligence, Content Understanding, Translator, Content Safety, and OpenAI apps. WHEN: AI Search, vector search, hybrid search, semantic search, indexer, speech-to-text, text-to-speech, fast or batch transcription, Speech SDK logs, session ID, result ID, OCR, document translation, glossary."
 description_zh: "构建和排查 Azure AI 系列应用：AI Search（向量/混合/语义检索）、语音转文字与文字转语音、Document Intelligence、Content Understanding、翻译、内容安全和 OpenAI。使用这些 Azure AI 服务开发时触发。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 examples:
   - "Add hybrid vector search to my Azure AI Search index"
   - "Debug why Speech SDK transcription returns no result"
 examples_zh:
   - "给我的 Azure AI Search 索引加上混合向量检索"
   - "排查一下 Speech SDK 转写拿不到结果的问题"
-examples_ar:
-  - "أضف بحثًا متجهيًا هجينًا إلى فهرس Azure AI Search لدي"
-  - "صحّح سبب عدم إرجاع نسخ Speech SDK للنتيجة"
 author: Microsoft
 version: 1.2.6
 tags:

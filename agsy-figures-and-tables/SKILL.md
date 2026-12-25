@@ -1,6 +1,5 @@
 ---
 name: "agsy-figures-and-tables"
-name_ar: "رسوم وجداول AgSy"
 description: >-
   Use when building figures and tables for an Agricultural Systems (AgSy) manuscript so exhibits communicate interactions, dynamics, trade-offs, and model performance clearly. AgSy is a systems journal, so the best exhibits show trade-off frontiers, observed-vs-simulated fit, resource flows, and conceptual system diagrams — not just a bar chart of one treatment. Designs exhibits; it does not run the analysis.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - agsy
   - figures
@@ -18,14 +16,10 @@ examples:
   - Use agsy figures and tables for this task
   - Help me apply agsy figures and tables to my current project
 name_zh: "《Agricultural Systems》图表制作"
-description_ar: "يُستخدم عند بناء الرسوم والجداول لمخطوطة Agricultural Systems (AgSy) بحيث تنقل المعروضات التفاعلات والديناميكيات والمقايضات وأداء النموذج بوضوح. AgSy مجلة أنظمة، لذا أفضل المعروضات تُظهر حدود المقايضة، وملاءمة المرصود مقابل المحاكى، وتدفقات الموارد، والمخططات المفاهيمية للنظام — لا مجرد مخطط شريطي لمعاملة واحدة. يصمّم المعروضات؛ ولا ينفّذ التحليل."
 description_zh: "设计《Agricultural Systems》中能传达相互作用、动态、权衡和模型性能的图表：权衡前沿、观测对模拟的拟合、资源流动和系统概念图，而非单处理柱状图，并考虑哪些放正文哪些放补充材料。"
 examples_zh:
   - "帮我把这组情景对比画成 AgSy 喜欢的权衡前沿图"
   - "审稿人说图表没说清模型表现，怎么重做观测与模拟拟合的展示？"
-examples_ar:
-  - "استخدم رسوم وجداول AgSy لهذه المهمة"
-  - "ساعدني في تطبيق رسوم وجداول AgSy على مشروعي الحالي"
 ---
 
 # Figures & Tables (agsy-figures-and-tables)

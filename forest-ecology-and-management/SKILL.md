@@ -1,6 +1,5 @@
 ---
 name: "forest-ecology-and-management"
-name_ar: "بيئة الغابات وإدارتها"
 description: >-
   Use when targeting Forest Ecology and Management or deciding whether a forest-science manuscript fits this venue. Encodes the journal's fit, the ecological-evidence-with-management-relevance bar, silviculture and disturbance expectations, Elsevier house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - forest
   - ecology
@@ -18,14 +16,10 @@ examples:
   - Use forest ecology and management for this task
   - Help me apply forest ecology and management to my current project
 name_zh: "《Forest Ecology and Management》期刊匹配"
-description_ar: "استخدمه عند استهداف Forest Ecology and Management أو تقرير ما إذا كانت مخطوطة علوم غابات تناسب هذه الجهة. يشفّر ملاءمة المجلة، ومعيار الأدلة البيئية ذات الصلة بالإدارة، وتوقعات علم الحراجة والاضطرابات، وأسلوب Elsevier، وإعادة الفحص الرسمي للتقديم، واستدلالات الرفض المكتبي."
 description_zh: "Forest Ecology and Management 的选刊参考：评估森林科学稿件是否适合 Elsevier 的这本期刊，重点判断生态证据是否扎实且明确关联森林经营，覆盖林分动态、造林更新、干扰修复、生物多样性和碳储量等方向。"
 examples_zh:
   - "我的森林经营试验适合投 Forest Ecology and Management 吗？"
   - "帮我在论文里强化生态结果对森林管理的意义以匹配 FEM"
-examples_ar:
-  - "استخدم بيئة الغابات وإدارتها لهذه المهمة"
-  - "ساعدني في تطبيق بيئة الغابات وإدارتها على مشروعي الحالي"
 ---
 
 # Forest Ecology and Management (forest-ecology-and-management)

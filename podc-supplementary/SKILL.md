@@ -1,6 +1,5 @@
 ---
 name: "podc-supplementary"
-name_ar: "ملاحق PODC"
 description: >-
   Use when deciding what goes in the first 10 read-guaranteed pages of an ACM PODC submission versus the full version / appendix, and when choosing between a regular paper and a Brief Announcement — so that nothing which decides acceptance lives past page 10 and every deferred proof remains reachable.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - podc
   - supplementary
@@ -17,14 +15,10 @@ examples:
   - Use podc supplementary for this task
   - Help me apply podc supplementary to my current project
 name_zh: "PODC 补充材料"
-description_ar: "يُستخدم عند تقرير ما يوضع في أول 10 صفحات مضمونة القراءة من تقديم ACM PODC مقابل النسخة الكاملة/الملحق، وعند الاختيار بين ورقة عادية وإعلان قصير — بحيث لا يبقى شيء حاسم للقبول بعد الصفحة 10 ويظل كل برهان مؤجل في متناول القارئ."
 description_zh: "决定 ACM PODC 投稿哪些内容放进保证会被阅读的前 10 页、哪些留给完整版或附录，并在正式论文与 Brief Announcement 之间选择，确保决定录用的关键内容不落在第 10 页之后，延后的证明也仍可查到。"
 examples_zh:
   - "PODC 审稿只看前 10 页，我该把哪些证明留在正文？"
   - "帮我判断该投 PODC 正式论文还是 Brief Announcement，内容怎么拆"
-examples_ar:
-  - "استخدم ملاحق PODC لهذه المهمة"
-  - "ساعدني في تطبيق ملاحق PODC على مشروعي الحالي"
 ---
 
 # PODC Supplementary

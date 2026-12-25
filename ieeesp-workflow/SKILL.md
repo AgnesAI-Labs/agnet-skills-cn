@@ -1,6 +1,5 @@
 ---
 name: "ieeesp-workflow"
-name_ar: "سير عمل IEEE S&P"
 description: >-
   Use when planning an IEEE S&P (Oakland) submission calendar across the two-cycle year, including registration-versus-paper deadlines, the early-reject, rebuttal and interactive-rebuttal windows, the shepherd and camera-ready dates, the one-year embargo clock, and choosing which cycle a project can realistically hit.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ieeesp
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use ieeesp workflow for this task
   - Help me apply ieeesp workflow to my current project
 name_zh: "IEEE S&P 项目流程"
-description_ar: "استخدمه عند تخطيط تقويم تقديم IEEE S&P (Oakland) عبر سنة الدورتين، بما في ذلك مواعيد التسجيل مقابل الورقة، ونوافذ الرفض المبكر والرد والرد التفاعلي، وتواريخ الراعي والنسخة النهائية، وساعة الحظر لسنة، واختيار الدورة التي يمكن للمشروع إدراكها بواقعية."
 description_zh: "按 IEEE S&P 一年两轮投稿周期规划项目时间表：安排注册与全文截止、早期拒稿、审稿回复与交互式阶段、shepherd 和最终版日期、一年禁投期时钟，并判断项目实际能赶上哪一轮。"
 examples_zh:
   - "以 IEEE S&P 2027 第二轮为目标，帮我倒排注册、投稿和 rebuttal 的时间表"
   - "我这个还没做完的实验项目应该赶哪一轮 S&P 周期比较实际？"
-examples_ar:
-  - "استخدم سير عمل IEEE S&P لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل IEEE S&P على مشروعي الحالي"
 ---
 
 # IEEE S&P Workflow

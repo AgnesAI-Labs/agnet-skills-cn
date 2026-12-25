@@ -1,23 +1,17 @@
 ---
 name: image-manipulation-image-magick
-name_ar: "معالجة الصور بـ ImageMagick"
 name_zh: "ImageMagick 图像处理"
-description_ar: "عالج الصور وتلاعب بها باستخدام ImageMagick. يدعم تغيير الحجم والتحويل بين التنسيقات والمعالجة الدفعية واسترجاع بيانات الصورة الوصفية. استخدمه عند العمل مع الصور، أو إنشاء صور مصغرة، أو تغيير حجم الخلفيات، أو تنفيذ عمليات دفعية على الصور."
 description: Process and manipulate images using ImageMagick. Supports resizing, format conversion, batch processing, and retrieving image metadata. Use when working with images, creating thumbnails, resizing wallpapers, or performing batch image operations.
 description_zh: "用 ImageMagick 处理图片：缩放、格式转换、批量处理与元数据读取，跨 Windows/Linux/macOS。做缩略图、壁纸压缩或批量图像操作时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 examples:
   - "Batch resize these images for the web"
   - "Convert this PNG to JPEG with quality 80"
 examples_zh:
   - "批量把这批图压到 web 尺寸"
   - "把这张 PNG 转成质量 80 的 JPEG"
-examples_ar:
-  - "غيّر حجم هذه الصور دفعة واحدة للويب"
-  - "حوّل PNG هذا إلى JPEG بجودة 80"
 author: GitHub
 version: 1.0.0
 tags:

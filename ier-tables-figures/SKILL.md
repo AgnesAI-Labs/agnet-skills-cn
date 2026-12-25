@@ -1,6 +1,5 @@
 ---
 name: "ier-tables-figures"
-name_ar: "جداول ورسوم IER"
 description: >-
   Use when exhibits in an International Economic Review (IER) manuscript are dense, do not carry the argument, or do not present structural/theory results well. Makes each exhibit answer one question; it does not generate the data.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ier
   - tables
@@ -18,14 +16,10 @@ examples:
   - Use ier tables figures for this task
   - Help me apply ier tables figures to my current project
 name_zh: "《International Economic Review》图表制作"
-description_ar: "استخدمه عندما تكون العروض في مخطوطة International Economic Review (IER) كثيفة، أو لا تحمل الحجة، أو لا تعرض النتائج البنيوية/النظرية جيدًا. يجعل كل عرض يجيب عن سؤال واحد؛ ولا يولّد البيانات."
 description_zh: "改进 International Economic Review 稿件中的表格与图：让每个图表只回答一个问题，清楚呈现结构参数识别与精度、理论比较静态或回归的经济量级，并控制在 50 页总上限内，不生成底层数据。"
 examples_zh:
   - "我的结构模型参数表看不出识别和精度，帮我把 IER 表格重新设计一下"
   - "回归表全是系数和星号，怎么改成能讲清经济量级的展示？"
-examples_ar:
-  - "استخدم جداول ورسوم IER لهذه المهمة"
-  - "ساعدني في تطبيق جداول ورسوم IER على مشروعي الحالي"
 ---
 
 # Tables and Figures (ier-tables-figures)

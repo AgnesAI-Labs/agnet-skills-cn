@@ -1,6 +1,5 @@
 ---
 name: "jet-literature-positioning"
-name_ar: "تحديد الموقع في الأدبيات — JET"
 description: >-
   Use when staking a Journal of Economic Theory (JET) contribution against the theory frontier — show precisely which assumption is weakened, which result is generalized, or which new phenomenon is characterized relative to the closest existing theorems. Positions the result; it is not a standalone survey.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jet
   - literature
@@ -18,14 +16,10 @@ examples:
   - Use jet literature positioning for this task
   - Help me apply jet literature positioning to my current project
 name_zh: "《Journal of Economic Theory》文献定位"
-description_ar: "استخدمها عند تثبيت مساهمة Journal of Economic Theory (JET) مقابل حدود النظرية — أظهر بدقة أي افتراض يُخفَّف، أو أي نتيجة تُعمَّم، أو أي ظاهرة جديدة تُوصَف مقارنة بأقرب المبرهنات القائمة. تحدد موقع النتيجة؛ وليست مسحًا مستقلًا."
 description_zh: "相对理论前沿给《Journal of Economic Theory》论文定位：以「弱化了哪条假设、推广了哪个结果、刻画了什么新现象」的形式，对照最接近的已有定理说明精确增量。"
 examples_zh:
   - "帮我写 JET 论文的相关工作段，说清我的定理和最接近结果的差别"
   - "审稿人问这和已有定理有何不同，帮我按假设弱化或推广来表述"
-examples_ar:
-  - "استخدم تحديد الموقع في الأدبيات — JET لهذه المهمة"
-  - "ساعدني في تطبيق تحديد الموقع في الأدبيات — JET على مشروعي الحالي"
 ---
 
 # Literature Positioning (jet-literature-positioning)

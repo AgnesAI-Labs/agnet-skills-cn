@@ -1,6 +1,5 @@
 ---
 name: cloudinary
-name_ar: "Cloudinary"
 description: >-
   Manage images and videos with Cloudinary. Use when a user asks to optimize
   images, add image transformations, implement responsive images, upload media,
@@ -11,7 +10,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - cloudinary
   - images
@@ -22,15 +20,11 @@ examples:
   - Use cloudinary for this task
   - Help me apply cloudinary to my current project
 name_zh: "Cloudinary 媒体管理"
-description_ar: "إدارة الصور والفيديو بـ Cloudinary. تُستخدم عندما يطلب المستخدم تحسين الصور، أو إضافة تحويلات للصور، أو تنفيذ صور متجاوبة، أو رفع الوسائط، أو تقديم أصول محسّنة من CDN."
 description_zh: >-
   Cloudinary 媒体管理平台，支持上传、通过 URL 参数实时变换和优化图片与视频、响应式图片和 CDN 分发，并提供 Next.js 集成与浏览器签名上传。
 examples_zh:
   - "把商品图统一转成 800x600 智能裁剪并输出最佳格式"
   - "实现用户头像上传到 Cloudinary，用签名上传避免暴露 API secret"
-examples_ar:
-  - "استخدم Cloudinary لهذه المهمة"
-  - "ساعدني في تطبيق Cloudinary على مشروعي الحالي"
 ---
 
 # Cloudinary

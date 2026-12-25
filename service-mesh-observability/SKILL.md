@@ -1,6 +1,5 @@
 ---
 name: service-mesh-observability
-name_ar: "مراقبة شبكة الخدمات"
 description: >-
   Implement comprehensive observability for service meshes including distributed
   tracing, metrics, and visualization. Use when setting up mesh monitoring,
@@ -11,7 +10,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - service
   - mesh
@@ -20,15 +18,11 @@ examples:
   - Use service mesh observability for this task
   - Help me apply service mesh observability to my current project
 name_zh: "服务网格可观测性"
-description_ar: "تنفيذ مراقبة شاملة لشبكات الخدمات تشمل التتبع الموزع والمقاييس والتصوّر. استخدمه عند إعداد مراقبة الشبكة أو تصحيح مشكلات زمن الاستجابة أو تطبيق أهداف مستوى الخدمة (SLO) لاتصالات الخدمات."
 description_zh: >-
   为 Istio、Linkerd 等服务网格落地可观测性，包括分布式追踪、指标与仪表盘、延迟和错误排查、服务依赖可视化以及服务间通信的 SLO 定义。
 examples_zh:
   - "给 Istio 服务网格搭建分布式追踪和延迟监控面板"
   - "服务间调用延迟波动很大，帮我排查并定义通信 SLO"
-examples_ar:
-  - "استخدم مراقبة شبكة الخدمات لهذه المهمة"
-  - "ساعدني في تطبيق مراقبة شبكة الخدمات على مشروعي الحالي"
 ---
 
 # Service Mesh Observability

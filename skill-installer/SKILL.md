@@ -1,7 +1,5 @@
 ---
 name: skill-installer
-description_ar: "تثبيت مهارات Codex في $CODEX_HOME/skills من قائمة منسقة أو مسار مستودع GitHub. يُستخدم عندما يطلب المستخدم سرد المهارات القابلة للتثبيت، أو تثبيت مهارة منسقة، أو تثبيت مهارة من مستودع آخر (بما في ذلك المستودعات الخاصة)."
-name_ar: "مثبّت المهارات"
 description: >-
   Install Codex skills into $CODEX_HOME/skills from a curated list or a GitHub
   repo path. Use when a user asks to list installable skills, install a curated
@@ -10,15 +8,10 @@ description_zh: 安装和管理技能
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples_zh:
   - 帮我装一个技能
   - 看看有哪些技能可以安装
   - 把这个技能装到本地
-examples_ar:
-  - "ثبّت لي مهارة"
-  - "ما المهارات المتاحة للتثبيت؟"
-  - "ثبّت هذه المهارة محليًا"
 examples:
   - Install a skill for me
   - What skills are available to install?

@@ -1,6 +1,5 @@
 ---
 name: "mobicom-experiments"
-name_ar: "تجارب MobiCom"
 description: >-
   Use when designing or auditing the evaluation of a MobiCom submission — building real-device testbeds, choosing RF and channel measurement methodology, injecting realistic mobility and interference, profiling energy on hardware, picking tuned baselines, and reporting distributions so wireless reviewers see where the mechanism wins and breaks.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - mobicom
   - experiments
@@ -17,14 +15,10 @@ examples:
   - Use mobicom experiments for this task
   - Help me apply mobicom experiments to my current project
 name_zh: "MobiCom 实验设计"
-description_ar: "استخدمه عند تصميم أو تدقيق تقييم تقديم MobiCom — بناء منصات اختبار بأجهزة حقيقية، واختيار منهجية قياس RF والقنوات، وحقن حركة وتداخل واقعيين، وقياس الطاقة على العتاد، واختيار خطوط أساس مضبوطة، والإبلاغ عن التوزيعات ليرى مراجعو اللاسلكي أين يفوز المنهج وأين ينكسر."
 description_zh: "MobiCom 投稿的评估怎么做：在真实设备测试床上做空口测量，选好 RF 与信道测量方法，注入真实移动性和干扰，在硬件上分析能耗，挑选调好的基线，并用分布而非单点报告结果。"
 examples_zh:
   - "帮我设计一套 MobiCom 认可的真实设备无线实验，说明怎么测信道和移动性干扰"
   - "审稿人嫌我们的评估只在仿真里跑，按 MobiCom 的标准补哪些硬件实验最必要？"
-examples_ar:
-  - "استخدم تجارب MobiCom لهذه المهمة"
-  - "ساعدني في تطبيق تجارب MobiCom على مشروعي الحالي"
 ---
 
 # MobiCom Experiments

@@ -1,6 +1,5 @@
 ---
 name: "hpca-submission"
-name_ar: "تقديم HPCA"
 description: >-
   Use when auditing an HPCA submission for the two-step July gate on HotCRP, the 11-page main-body limit, the IEEE template, double-blind anonymity plus the all-authors reference rule, the AI-use disclosure, artifact-link scrubbing, and final-week sequencing before the paper deadline.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - hpca
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use hpca submission for this task
   - Help me apply hpca submission to my current project
 name_zh: "HPCA 投稿检查"
-description_ar: "استخدمه عند تدقيق تقديم HPCA لبوابة يوليو ذات الخطوتين على HotCRP، وحد المتن الرئيسي 11 صفحة، وقالب IEEE، والتعمية المزدوجة مع قاعدة مراجع جميع المؤلفين، وبيان استخدام الذكاء الاصطناعي، وتنظيف روابط المواد، وتسلسل الأسبوع الأخير قبل موعد الورقة."
 description_zh: "按 HPCA 七月两阶段截稿检查 HotCRP 投稿：正文 11 页上限、IEEE 模板、双盲匿名和参考文献列全作者规则、AI 使用声明、artifact 链接清理，以及截止前一周的时间安排。"
 examples_zh:
   - "HPCA 投稿前帮我做一遍检查：11 页、匿名、IEEE 模板和 AI 声明都合规吗？"
   - "HPCA 的 abstract 注册和全文截稿差一周，帮我排一下最后一周该先做什么"
-examples_ar:
-  - "استخدم تقديم HPCA لهذه المهمة"
-  - "ساعدني في تطبيق تقديم HPCA على مشروعي الحالي"
 ---
 
 # HPCA Submission

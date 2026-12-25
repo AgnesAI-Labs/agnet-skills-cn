@@ -1,6 +1,5 @@
 ---
 name: "cie-topic-selection"
-name_ar: "اختيار موضوع CIE"
 description: >-
   Use to sharpen a topic for 《中国工业经济》 (China Industrial Economics) — anchoring on a clean China-policy quasi-experiment, firm behavior, industrial organization, or the digital economy, backed by stylized facts and 3–5 marginal contributions. Use before drafting, when the research question or contribution is fuzzy.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cie
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use cie topic selection for this task
   - Help me apply cie topic selection to my current project
 name_zh: "《中国工业经济》选题定位"
-description_ar: "تُستخدم لشحذ موضوع لـ 《中国工业经济》(China Industrial Economics) — الاستناد إلى شبه تجربة نظيفة لسياسة صينية، أو سلوك الشركات، أو التنظيم الصناعي، أو الاقتصاد الرقمي، مدعومة بوقائع نمطية و3–5 مساهمات حدية. تُستخدم قبل الصياغة، عندما يكون سؤال البحث أو المساهمة غامضًا."
 description_zh: "帮作者梳理《中国工业经济》选题定位：以干净的中国政策准实验、企业行为、产业组织或数字经济为锚点，要求用特征事实支撑意义，并凝练 3–5 条区别于既有文献的边际贡献。"
 examples_zh:
   - "我有个政策冲击和企业创新数据，帮我判断适不适合投中国工业经济并写边际贡献"
   - "选题意义只会说国家很重视，帮我找特征事实并重写三条边际贡献"
-examples_ar:
-  - "استخدم اختيار موضوع CIE لهذه المهمة"
-  - "ساعدني في تطبيق اختيار موضوع CIE على مشروعي الحالي"
 ---
 
 # 选题与边际贡献（cie-topic-selection）

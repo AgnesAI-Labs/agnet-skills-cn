@@ -1,6 +1,5 @@
 ---
 name: "joap-workflow"
-name_ar: "سير العمل — JAP"
 description: >-
   Use when starting or navigating any Journal of Applied Psychology (JAP) manuscript and you are unsure which sub-skill applies. Use when choosing among article types or returning with a decision letter. Routes by lifecycle stage and article type (Feature Article, Research Report, theory-development article, integrative review, qualitative, meta-analysis), and flags JAP's twin gates — a real I-O theoretical contribution and measurement/design rigor. It dispatches; it does not draft content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - joap
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use joap workflow for this task
   - Help me apply joap workflow to my current project
 name_zh: "《Journal of Applied Psychology》项目流程"
-description_ar: "استخدمها عند بدء أو تصفح أي مخطوطة Journal of Applied Psychology (JAP) وعندما لا تدرك أي مهارة فرعية تنطبق. استخدمها عند الاختيار بين أنواع المقالات أو عند العودة بخطاب قرار. توجّه حسب مرحلة دورة الحياة ونوع المقال (مقال متميز، تقرير بحثي، مقال بناء نظرية، مراجعة تكاملية، نوعي، تحليل بعدي)، وتنبّه إلى عتبتي JAP — مساهمة نظرية حقيقية في علم النفس الصناعي والتنظيمي وصرامة القياس/التصميم. توزّع المهام؛ ولا تصوغ المحتوى."
 description_zh: "寻找《Journal of Applied Psychology》（JAP）投稿的总入口，按生命周期阶段和文章类型（Feature Article、Research Report、理论构建、综述、定性研究、元分析）路由到合适的 joap-* 子技能，并提醒同时应对理论贡献和测量严谨两道关卡。"
 examples_zh:
   - "我要投 JAP 的元分析，不知道从哪开始，帮我找对应流程"
   - "拿到 JAP 的决定信了，现在该用哪个子技能来规划返修？"
-examples_ar:
-  - "استخدم سير العمل — JAP لهذه المهمة"
-  - "ساعدني في تطبيق سير العمل — JAP على مشروعي الحالي"
 ---
 
 # Journal of Applied Psychology Workflow Router (joap-workflow)

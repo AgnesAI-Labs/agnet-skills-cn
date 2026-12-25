@@ -1,6 +1,5 @@
 ---
 name: retool
-name_ar: "Retool"
 description: >-
   Retool is a platform for building internal tools — admin panels, dashboards
   and CRUD apps — on top of your own databases and APIs. Use when a user asks to
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - internal-tools
   - low-code
@@ -25,15 +23,11 @@ examples:
   - Use retool for this task
   - Help me apply retool to my current project
 name_zh: "Retool 内部工具"
-description_ar: "Retool منصة لبناء الأدوات الداخلية — لوحات الإدارة ولوحات المعلومات وتطبيقات CRUD — فوق قواعد بياناتك وواجهات API الخاصة بك. يُستخدم عندما يطلب المستخدم بناء تطبيق Retool أو تعديله، أو تشغيل Retool CLI (init، check، push، publish) من وكيل برمجي، أو كتابة الاستعلامات وروابط {{ }} في تطبيق كلاسيكي، أو أتمتة المهام باستخدام Retool Workflows، أو استضافة Retool ذاتيًا عبر Docker أو Helm."
 description_zh: >-
   基于自有数据库和 API 构建管理后台、仪表盘和 CRUD 内部工具，支持 Retool CLI 构建新应用、经典应用的查询与绑定、Workflows 后端自动化和自托管部署。
 examples_zh:
   - "帮我用 Retool 搭一个退款审批的管理后台并发布"
   - "在经典应用里写一个带校验的退款操作和查询绑定"
-examples_ar:
-  - "استخدم Retool لهذه المهمة"
-  - "ساعدني في تطبيق Retool على مشروعي الحالي"
 ---
 
 # Retool — Build Internal Tools Fast

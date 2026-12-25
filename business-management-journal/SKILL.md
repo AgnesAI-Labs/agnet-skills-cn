@@ -1,6 +1,5 @@
 ---
 name: "business-management-journal"
-name_ar: "مجلة إدارة الأعمال (经济管理)"
 description: >-
   Use when targeting 《经济管理》(Business Management Journal — 中国社会科学院工业经济研究所主办的工商管理学术月刊, 不收费) or deciding whether a Chinese management manuscript fits this venue. Encodes the journal's fit, framing, fee-free policy, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - business
   - management
@@ -18,14 +16,10 @@ examples:
   - Use business management journal for this task
   - Help me apply business management journal to my current project
 name_zh: "《经济管理》选刊定位"
-description_ar: "تُستخدم عند استهداف 《经济管理》(Business Management Journal — مجلة شهرية أكاديمية لإدارة الأعمال تنشرها معهد اقتصاد الصناعة التابع للأكاديمية الصينية للعلوم الاجتماعية، بدون رسوم) أو تحديد ما إذا كانت مخطوطة إدارة صينية تناسب هذه الجهة. ترمّز ملاءمة المجلة والتأطير وسياسة عدم الرسوم وأسلوب الدار وإعادة الفحص الرسمي قبل الإرسال واستدلالات الرفض المكتبي."
 description_zh: "针对中国社会科学院工业经济研究所主办的《经济管理》月刊，评估工商管理类稿件（企业经济、战略、人力资源、营销、公司金融、旅游等）的选题匹配和改写框架，并提醒不要与《经济与管理研究》混淆。"
 examples_zh:
   - "这篇战略管理稿件投《经济管理》合适吗？"
   - "帮我按《经济管理》的定位和格式要求重新组织论文引言"
-examples_ar:
-  - "استخدم مجلة إدارة الأعمال (经济管理) لهذه المهمة"
-  - "ساعدني في تطبيق مجلة إدارة الأعمال (经济管理) على مشروعي الحالي"
 ---
 
 # 《经济管理》投稿（business-management-journal）

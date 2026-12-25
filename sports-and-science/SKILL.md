@@ -1,6 +1,5 @@
 ---
 name: "sports-and-science"
-name_ar: "الرياضة والعلوم"
 description: >-
   Use when targeting 《体育与科学》(Sports & Science, Jiangsu) — a CSSCI sport-science journal distinctive for reflective, interdisciplinary, theory-forward and methodologically self-aware scholarship (academic dialogues, critical essays, problem-and-method debates) in sport humanities & social science. Best for conceptual/critical contributions that advance how the field thinks; route empirical exercise science, applied competitive work, and standard survey社科 to the appropriate specialist venues.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - sports
   - science
@@ -17,14 +15,10 @@ examples:
   - Use sports and science for this task
   - Help me apply sports and science to my current project
 name_zh: "《体育与科学》投稿定位"
-description_ar: "استخدمه عند استهداف 《体育与科学》(Sports & Science، جيانغسو) — مجلة CSSCI لعلوم الرياضة تتميز بأبحاث تأملية متعددة التخصصات وتقدّم النظرية والوعي المنهجي الذاتي (حوارات أكاديمية ومقالات نقدية ونقاشات حول المشكلات والمناهج) في العلوم الإنسانية والاجتماعية للرياضة. الأفضل للمساهمات المفهومية/النقدية التي تدفع طريقة تفكير المجال؛ وجّه علوم التمرين التجريبية والعمل التنافسي التطبيقي والمسح الاجتماعي القياسي إلى المنافذ المتخصصة المناسبة."
 description_zh: "评估体育学稿件是否契合江苏省体育科学研究所主办的《体育与科学》：该刊重思辨性、跨学科、理论批判与方法论反思，欢迎学术对话、概念与理论批判、问题与方法论辩，常规问卷实证和应用训练稿偏弱。"
 examples_zh:
   - "我这篇体育概念反思的文章适合投《体育与科学》吗"
   - "帮我按《体育与科学》的思辨理论取向改写论文的问题和论证"
-examples_ar:
-  - "استخدم الرياضة والعلوم لهذه المهمة"
-  - "ساعدني في تطبيق الرياضة والعلوم على مشروعي الحالي"
 ---
 
 # 《体育与科学》投稿（sports-and-science）

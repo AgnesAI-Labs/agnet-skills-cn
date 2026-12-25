@@ -1,23 +1,17 @@
 ---
 name: swift-protocol-di-testing
-name_ar: "اختبار حقن التبعيات بالبروتوكولات في Swift"
 name_zh: "Swift 协议注入测试"
-description_ar: "حقن تبعيات قائم على البروتوكولات لشيفرة Swift قابلة للاختبار — محاكاة نظام الملفات والشبكة وواجهات API الخارجية باستخدام بروتوكولات مركّزة وSwift Testing."
 description: Protocol-based dependency injection for testable Swift code — mock file system, network, and external APIs using focused protocols and Swift Testing.
 description_zh: "用基于协议的依赖注入让 Swift 代码可测：把文件系统、网络、iCloud 等外部依赖抽象到小而聚焦的协议后，用 Swift Testing 写无 I/O 的确定性测试。想让 Swift 代码可测时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Mock the file system behind a protocol"
   - "Make this network layer testable"
 examples_zh:
   - "用协议把文件系统抽象成可 Mock"
   - "让网络层变得可测"
-examples_ar:
-  - "حاكِ نظام الملفات خلف بروتوكول"
-  - "اجعل طبقة الشبكة هذه قابلة للاختبار"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

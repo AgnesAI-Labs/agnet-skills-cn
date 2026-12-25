@@ -1,6 +1,5 @@
 ---
 name: "acl-submission"
-name_ar: "تقديم ACL"
 description: >-
   Use when auditing an ACL submission before an ACL Rolling Review cycle deadline, covering long/short paper page budgets, the mandatory Limitations section, Responsible NLP checklist, anonymized PDFs and supplements, preprint declarations, dual-submission rules, resubmission linking, and ARR desk-reject triggers on OpenReview.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - acl
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use acl submission for this task
   - Help me apply acl submission to my current project
 name_zh: "ACL 投稿检查"
-description_ar: "يُستخدم عند تدقيق تقديم ACL قبل الموعد النهائي لدورة ACL Rolling Review، ويغطي ميزانيات صفحات الورقة الطويلة/القصيرة، وقسم القيود الإلزامي، وقائمة Responsible NLP، وملفات PDF والملاحق المجهولة، وإقرارات المسودات المسبقة، وقواعد التقديم المزدوج، وربط إعادة التقديم، ومحفزات الرفض السريع لـ ARR على OpenReview."
 description_zh: "在 ARR 周期截止前审计 ACL 投稿：长文/短文页面预算、必需的 Limitations 章节、Responsible NLP 清单、匿名 PDF 和补充材料、预印本声明、双投规则、重投关联以及在 OpenReview 上的桌拒触发条件。"
 examples_zh:
   - "明天 ARR 截止，帮我按 ACL 要求做一遍投稿检查，重点看匿名和 Limitations"
   - "ARR 对预印本和双投怎么规定，我去年投过的版本要怎么关联？"
-examples_ar:
-  - "استخدم تقديم ACL لهذه المهمة"
-  - "ساعدني في تطبيق تقديم ACL على مشروعي الحالي"
 ---
 
 # ACL Submission

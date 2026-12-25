@@ -1,6 +1,5 @@
 ---
 name: "fcr-review-process"
-name_ar: "عملية مراجعة FCR"
 description: >-
   Use to understand how Field Crops Research (FCR) evaluates a manuscript — initial editor screening against the journal's scope boundary, the single-anonymized review model with typically two or more reviewers, and the common reasons for desk rejection (controlled-environment-only, single-site single-season, descriptive/local, out-of-scope species). Sets expectations and shapes the paper to survive review; it does not contact editors.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - fcr
   - review
@@ -18,14 +16,10 @@ examples:
   - Use fcr review process for this task
   - Help me apply fcr review process to my current project
 name_zh: "《Field Crops Research》审稿流程"
-description_ar: "استخدم لفهم كيفية تقييم Field Crops Research (FCR) للمخطوطات — الفرز الأولي للمحرر مقابل حدود نطاق المجلة، ونموذج المراجعة أحادي الإخفاء مع مراجعين اثنين أو أكثر عادة، والأسباب الشائعة للرفض المكتبي (بيئات محكمة فقط، موقع واحد موسم واحد، وصفي/محلي، أنواع خارج النطاق). يضبط التوقعات ويوجه الورقة لتجاوز المراجعة؛ ولا يتواصل مع المحررين."
 description_zh: "解释 Field Crops Research 如何评审稿件：编辑初筛的期刊范围边界、通常两名以上审稿人的单盲评审流程，以及仅温室、单点单季、纯描述或物种不符等常见拒稿原因，帮助投稿前预判风险。"
 examples_zh:
   - "我的研究只有一年一个试验点的数据，投 Field Crops Research 会被编辑直接拒吗？"
   - "想了解 FCR 的审稿流程和常见的 desk reject 原因"
-examples_ar:
-  - "استخدم عملية مراجعة FCR لهذه المهمة"
-  - "ساعدني في تطبيق عملية مراجعة FCR على مشروعي الحالي"
 ---
 
 # Review Process (fcr-review-process)

@@ -7,17 +7,10 @@ description_zh: >-
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-description_ar: "يبسّط الشيفرة للوضوح. يُستخدم عند إعادة هيكلة الشيفرة للوضوح دون تغيير السلوك، أو عندما تعمل الشيفرة لكنها أصعب في القراءة والصيانة والتوسيع مما ينبغي، أو عند مراجعة شيفرة تراكمت فيها تعقيدات غير ضرورية."
-name_ar: "تبسيط الشيفرة"
-category_name_ar: "أدوات المطوّرين"
 examples_zh:
   - 这段代码太绕了，帮我简化
   - 这个函数太长了，拆一下
   - 看看有没有过度设计的地方
-examples_ar:
-  - "بسّط هذه الشيفرة"
-  - "هذه الدالة طويلة جدًا، قسّمها"
-  - "ابحث عن الهندسة المفرطة هنا"
 examples:
   - Simplify this code
   - This function is too long, break it up

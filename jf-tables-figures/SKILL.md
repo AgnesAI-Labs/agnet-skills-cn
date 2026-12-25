@@ -1,6 +1,5 @@
 ---
 name: "jf-tables-figures"
-name_ar: "الجداول والأشكال — JF"
 description: >-
   Use when finalizing tables and figures for a The Journal of Finance (JF) manuscript for the AFA flagship. Enforces accessible, self-contained, general-interest exhibits with Roman-numeral tables, economic-magnitude reporting, and matching Internet Appendix numbering; it does not decide which results to run.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jf
   - tables
@@ -18,14 +16,10 @@ examples:
   - Use jf tables figures for this task
   - Help me apply jf tables figures to my current project
 name_zh: "《The Journal of Finance》图表规范"
-description_ar: "استخدمها عند إنهاء جداول وأشكال مخطوطة The Journal of Finance (JF) لعلم AFA الرائد. تفرض عروضًا متاحة ومستقلة وذات اهتمام عام بجداول بالأرقام الرومانية، وتقرير للأحجام الاقتصادية، وترقيم مطابق لملحق الإنترنت؛ ولا تقرر أي النتائج تُشغَّل."
 description_zh: "收尾《The Journal of Finance》（JF）稿件的表格与图：按罗马数字编号、做到图注和表注自包含、用经济量级而非只报 t 值，并让正文图表与 Internet Appendix 的编号相互对应。"
 examples_zh:
   - "按 JF 的体例检查我的主表，表注能不能让外行读者单看表格就懂？"
   - "帮我把正文表格改成罗马数字编号，并和附录表的编号对齐"
-examples_ar:
-  - "استخدم الجداول والأشكال — JF لهذه المهمة"
-  - "ساعدني في تطبيق الجداول والأشكال — JF على مشروعي الحالي"
 ---
 
 # Tables & Figures (jf-tables-figures)

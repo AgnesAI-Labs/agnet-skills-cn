@@ -1,6 +1,5 @@
 ---
 name: "jape-tables-figures"
-name_ar: "الجداول والرسوم لـ JAE"
 description: >-
   Use when building tables and figures for a Journal of Applied Econometrics (JAE) manuscript under the hard 35-page article limit — keeping core exhibits in the main text while pushing extended results into the unlimited online appendix, and ensuring every exhibit is regeneratable for the JAE Data Archive.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jape
   - tables
@@ -18,14 +16,10 @@ examples:
   - Use jape tables figures for this task
   - Help me apply jape tables figures to my current project
 name_zh: "《Journal of Applied Econometrics》图表制作"
-description_ar: "يُستخدم عند بناء الجداول والرسوم لمخطوطة Journal of Applied Econometrics (JAE) ضمن حد المادة الصارم البالغ 35 صفحة — الإبقاء على المعروضات الأساسية في المتن مع دفع النتائج الموسعة إلى ملحق إلكتروني غير محدود، وضمان قابلية إعادة توليد كل معروضة لأرشيف بيانات JAE."
 description_zh: "在《Journal of Applied Econometrics》35 页硬性篇幅内规划图表，核心结果留在正文、扩展结果放进不限篇幅的在线附录，并确保每张图表都可由 Data Archive 复现。"
 examples_zh:
   - "我的论文超过 Journal of Applied Econometrics 的 35 页限制了，帮我决定哪些表移到在线附录"
   - "帮我整理这篇应用计量论文的图表，让每张图都能从归档数据重新生成"
-examples_ar:
-  - "استخدم الجداول والرسوم لـ JAE لهذه المهمة"
-  - "ساعدني في تطبيق الجداول والرسوم لـ JAE على مشروعي الحالي"
 ---
 
 # Tables & Figures for JAE (jape-tables-figures)

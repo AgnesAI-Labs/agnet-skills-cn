@@ -1,6 +1,5 @@
 ---
 name: brief
-name_ar: "الموجز (Brief)"
 description: >-
   Use for /c-level-agents:brief, or to frame a strategic question (options,
   assumptions, success criteria) as a one-page brief before deliberation.
@@ -10,22 +9,17 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - brief
 examples:
   - Use brief for this task
   - Help me apply brief to my current project
 name_zh: "战略简报撰写"
-description_ar: "تُستخدم لـ /c-level-agents:brief، أو لتأطير سؤال استراتيجي (الخيارات، الافتراضات، معايير النجاح) كموجز من صفحة واحدة قبل المداولة."
 description_zh: >-
   将原始议题或 office-hours 访谈结果整理成一页式战略简报，列明问题、备选方案、假设、约束、受影响角色及成功与终止标准，供决策会议讨论。
 examples_zh:
   - "把我们要不要进入东南亚市场的想法整理成一页战略简报"
   - "根据刚做完的 office-hours 问答，帮我起草一份可供董事会讨论的简报"
-examples_ar:
-  - "استخدم الموجز (Brief) لهذه المهمة"
-  - "ساعدني في تطبيق الموجز (Brief) على مشروعي الحالي"
 ---
 
 # /c-level-agents:brief — One-Page Strategy Brief

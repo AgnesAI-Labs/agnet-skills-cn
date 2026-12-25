@@ -1,6 +1,5 @@
 ---
 name: "sigmetrics-writing-style"
-name_ar: "أسلوب كتابة SIGMETRICS"
 description: >-
   Use when revising an ACM SIGMETRICS paper for a rigorously stated performance contribution on the first page, explicit modeling assumptions and their validity, theorems paired with numerical/empirical validation, evidence proportional to the claim, double-anonymous wording, and disciplined use of the 20-page single-column acmsmall budget.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - sigmetrics
   - style
@@ -17,14 +15,10 @@ examples:
   - Use sigmetrics writing style for this task
   - Help me apply sigmetrics writing style to my current project
 name_zh: "ACM SIGMETRICS 写作风格"
-description_ar: "يُستخدم عند تنقيح ورقة ACM SIGMETRICS لمساهمة أداء مصاغة بصرامة في الصفحة الأولى، وافتراضات نمذجة صريحة وصلاحيتها، ونظريات مقترنة بتحقق عددي/تجريبي، وأدلة متناسبة مع الادعاء، وصياغة مزدوجة التعمية، واستخدام منضبط لميزانية 20 صفحة بعمود واحد بصيغة acmsmall."
 description_zh: "修订 ACM SIGMETRICS 论文，在首页清晰陈述性能贡献，显式给出建模假设及其有效性，定理配对数值或实证验证，证据与主张相称，保持双盲措辞并控制在20页单栏 acmsmall 篇幅内。"
 examples_zh:
   - "按 SIGMETRICS 风格改写论文首页，清晰陈述性能贡献和假设"
   - "帮我修订论文，让证据强度和性能主张相称"
-examples_ar:
-  - "استخدم أسلوب كتابة SIGMETRICS لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب كتابة SIGMETRICS على مشروعي الحالي"
 ---
 
 # SIGMETRICS Writing Style

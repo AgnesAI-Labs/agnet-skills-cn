@@ -1,6 +1,5 @@
 ---
 name: "ahr-workflow"
-name_ar: "سير عمل AHR"
 description: >-
   Use as the entry point for any American Historical Review (AHR) manuscript. Routes to the right AHR sub-skill based on where you are in the lifecycle of a history article — from significance and historiography through archives, interpretation, Chicago-style prose, review, and revision. It dispatches; it does not draft content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ahr
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use ahr workflow for this task
   - Help me apply ahr workflow to my current project
 name_zh: "《The American Historical Review》项目流程"
-description_ar: "يُستخدم كنقطة الدخول لأي مخطوطة American Historical Review (AHR). يوجّه إلى المهارة الفرعية الصحيحة في AHR بناءً على موقعك في دورة حياة مقالة تاريخية — من الأهمية والتأريخ مرورًا بالأرشيفات والتفسير والنثر بأسلوب شيكاغو والمراجعة والتعديل. يرسل المهام؛ ولا يصوغ المحتوى."
 description_zh: "《The American Historical Review》（AHR）投稿的总入口路由：从选题意义、史学史定位、档案、解释方法、Chicago 风格写作到评审和修回，按稿件所处阶段分发到对应的 ahr-* 子技能，负责调度而不起草。"
 examples_zh:
   - "我刚有档案材料还没确定题目，AHR 流程里应该先用哪个技能？"
   - "稿子收到修回意见了，接下来 AHR 流程该怎么走？"
-examples_ar:
-  - "استخدم سير عمل AHR لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل AHR على مشروعي الحالي"
 ---
 
 # AHR Workflow Router (ahr-workflow)

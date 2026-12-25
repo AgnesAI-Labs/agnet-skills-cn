@@ -1,6 +1,5 @@
 ---
 name: chaos-engineering
-name_ar: "هندسة الفوضى"
 description: >-
   Use before running a chaos experiment, gameday or fault injection, or after
   one to write it up. Designs it with steady state and abort criteria in
@@ -12,7 +11,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - chaos-engineering
   - resilience
@@ -24,15 +22,11 @@ examples:
   - Use chaos engineering for this task
   - Help me apply chaos engineering to my current project
 name_zh: "混沌工程实验"
-description_ar: "تُستخدم قبل تشغيل تجربة فوضى أو يوم ألعاب أو حقن أخطاء، أو بعدها لكتابة تقرير عنها. تصممها بحالة مستقرة ومعايير إيقاف في experiment_designer.py، وتقيس نطاق الأثر بـ blast_radius_calculator.py، وتصيغ تقرير ما بعد الحادث."
 description_zh: >-
   规划生产环境混沌实验与故障注入，定义稳态指标和中止条件、评估爆炸半径，并撰写实验复盘报告。
 examples_zh:
   - "帮我设计一个生产环境的 Redis 故障注入实验，并定好中止条件"
   - "算一下这次混沌实验的爆炸半径，评估是否安全"
-examples_ar:
-  - "استخدم هندسة الفوضى لهذه المهمة"
-  - "ساعدني في تطبيق هندسة الفوضى على مشروعي الحالي"
 ---
 
 # Chaos Engineering

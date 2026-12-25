@@ -1,6 +1,5 @@
 ---
 name: "jpe-referee-strategy"
-name_ar: "استراتيجية التعامل مع المحكّمين في JPE"
 description: >-
   Use when running a pre-submission pre-mortem on a Journal of Political Economy (JPE) manuscript to anticipate the price-theory, general-equilibrium, and identification objections a Chicago referee will raise. Builds the threat list and pre-empts it; it does not write the R&R response (see jpe-rebuttal).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jpe
   - referee
@@ -18,14 +16,10 @@ examples:
   - Use jpe referee strategy for this task
   - Help me apply jpe referee strategy to my current project
 name_zh: "《Journal of Political Economy》审稿人策略"
-description_ar: "استخدم هذه المهارة عند إجراء تحليل استباقي للفشل قبل التقديم على مخطوطة في Journal of Political Economy (JPE) لتوقع اعتراضات نظرية السعر والتوازن العام والتحديد السببي التي سيرفعها محكّم من مدرسة شيكاغو. تبني قائمة التهديدات وتستبقها؛ ولا تكتب رد المراجعة وإعادة التقديم (راجع jpe-rebuttal)."
 description_zh: "在投 JPE 前做预演式体检，预判芝加哥风格审稿人会提出的价格理论、一般均衡与识别质疑，建立威胁清单并提前化解。"
 examples_zh:
   - "投 JPE 前帮我预判芝加哥审稿人会问的价格理论和均衡质疑"
   - "帮我给 JPE 稿件做一次投稿前预演，列出可能被攻击的点"
-examples_ar:
-  - "استخدم استراتيجية التعامل مع المحكّمين في JPE لهذه المهمة"
-  - "ساعدني في تطبيق استراتيجية التعامل مع المحكّمين في JPE على مشروعي الحالي"
 ---
 
 # Referee Strategy & Pre-Mortem (jpe-referee-strategy)

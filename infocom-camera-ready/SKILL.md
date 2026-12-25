@@ -1,6 +1,5 @@
 ---
 name: "infocom-camera-ready"
-name_ar: "النسخة النهائية لـ IEEE INFOCOM"
 description: >-
   Use when preparing an accepted IEEE INFOCOM paper for its IEEE Xplore camera-ready, covering de-anonymization, the IEEEtran final format and page budget, the IEEE electronic Copyright Form (eCF), PDF eXpress validation, the author-registration requirement, integrating reviewer-required changes without scope creep, and permanentizing any released artifact links.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - infocom
   - camera
@@ -18,14 +16,10 @@ examples:
   - Use infocom camera ready for this task
   - Help me apply infocom camera ready to my current project
 name_zh: "INFOCOM 最终版准备"
-description_ar: "يُستخدم عند إعداد بحث IEEE INFOCOM المقبول لنسخته النهائية على IEEE Xplore، ويغطي إزالة إخفاء الهوية، وصيغة IEEEtran النهائية وميزانية الصفحات، ونموذج حقوق النشر الإلكتروني IEEE (eCF)، والتحقق عبر PDF eXpress، ومتطلب تسجيل المؤلف، ودمج تعديلات المراجعين دون توسيع النطاق، وتثبيت روابط أي منتجات منشورة."
 description_zh: "处理 IEEE INFOCOM 录用后的 IEEE Xplore 最终版：解除匿名、按 IEEEtran 格式控制页数、提交 IEEE 电子版权表 eCF、通过 PDF eXpress 校验、完成作者注册，并在不扩大范围的前提下整合审稿要求的修改。"
 examples_zh:
   - "INFOCOM 录用了，帮我检查最终版的 IEEEtran 页数、eCF 和 PDF eXpress 流程"
   - "INFOCOM camera-ready 的作者注册和版权表怎么弄，审稿人要求的实验补充怎么放进去？"
-examples_ar:
-  - "استخدم النسخة النهائية لـ IEEE INFOCOM لهذه المهمة"
-  - "ساعدني في تطبيق النسخة النهائية لـ IEEE INFOCOM على مشروعي الحالي"
 ---
 
 # INFOCOM Camera Ready

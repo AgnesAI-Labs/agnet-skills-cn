@@ -1,6 +1,5 @@
 ---
 name: "international-economic-review"
-name_ar: "المجلة الدولية للاقتصاد (IER)"
 description: >-
   Use when targeting International Economic Review (IER) or deciding whether a technically rigorous economics manuscript in theory, econometrics, or macro fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - international
   - economic
@@ -18,14 +16,10 @@ examples:
   - Use international economic review for this task
   - Help me apply international economic review to my current project
 name_zh: "《国际经济评论》期刊匹配"
-description_ar: "استخدمه عند الاستهداف في مجلة International Economic Review (IER) أو عند تقرير مدى ملاءمة مخطوطة اقتصادية صارمة تقنيًا في النظرية أو القياس الاقتصادي أو الاقتصاد الكلي لهذه المنصة. يرمّز ملاءمة المجلة وتأطيرها ومستوى المنهج والأدلة وأسلوبها الداخلي وإعادة التحقق الرسمي من التقديم واستدلالات الرفض الأولي."
 description_zh: "判断理论、计量或宏观方向的技术型经济学稿件是否适合投 International Economic Review（IER）：该刊看重形式贡献的清晰性与技术严谨度，并核对定位、写作体例、官方投稿要求和直接拒稿情形。"
 examples_zh:
   - "我的宏观计量理论论文适合投 International Economic Review 吗？"
   - "按 IER 对技术严谨性的要求帮我评估这篇结构宏观稿件的定位"
-examples_ar:
-  - "استخدم المجلة الدولية للاقتصاد (IER) لهذه المهمة"
-  - "ساعدني في تطبيق المجلة الدولية للاقتصاد (IER) على مشروعي الحالي"
 ---
 
 # International Economic Review (international-economic-review)

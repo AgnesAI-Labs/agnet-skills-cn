@@ -1,6 +1,5 @@
 ---
 name: "jie-contribution-framing"
-name_ar: "صياغة المساهمة — JIE"
 description: >-
   Use to frame the contribution of a Journal of International Economics (JIE) manuscript so it clears the journal's gate that work be original in its motivation or modelling structure — articulating what is new for international trade or international macro/finance, for an audience split between the two halves of the field. Frames the "what's new"; it does not produce the results.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jie
   - contribution
@@ -18,14 +16,10 @@ examples:
   - Use jie contribution framing for this task
   - Help me apply jie contribution framing to my current project
 name_zh: "《Journal of International Economics》贡献凝练"
-description_ar: "استخدمها لتأطير مساهمة مخطوطة Journal of International Economics (JIE) بحيث تجتاز بوابة المجلة التي تشترط أن يكون العمل أصيلًا في دافعه أو بنية نمذجته — بصياغة ما الجديد في التجارة الدولية أو الاقتصاد الكلي/التمويل الدولي، لجمهور منقسم بين شطري المجال. تؤطّر «ما الجديد»؛ ولا تنتج النتائج."
 description_zh: "围绕 JIE 的原创性门槛——研究动机或建模结构必须新颖——凝练国际经济学稿件贡献，说清对国际贸易或国际宏观金融新增了什么，帮助说服编辑和审稿人。"
 examples_zh:
   - "审稿人可能会说我的关税数据研究只是增量，帮我按 JIE 标准写清贡献"
   - "用 JIE 的原创性口径重写引言最后一段，突出建模结构新在哪里"
-examples_ar:
-  - "استخدم صياغة المساهمة — JIE لهذه المهمة"
-  - "ساعدني في تطبيق صياغة المساهمة — JIE على مشروعي الحالي"
 ---
 
 # Contribution Framing (jie-contribution-framing)

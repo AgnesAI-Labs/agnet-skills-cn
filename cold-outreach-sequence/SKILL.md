@@ -1,6 +1,5 @@
 ---
 name: cold-outreach-sequence
-name_ar: "تسلسل التواصل البارد"
 description: >-
   Build personalized cold outreach sequences for LinkedIn and email. Use when
   someone needs to reach prospects, warm up cold leads, or build a systematic
@@ -12,7 +11,6 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - cold
   - outreach
@@ -21,15 +19,11 @@ examples:
   - Use cold outreach sequence for this task
   - Help me apply cold outreach sequence to my current project
 name_zh: "冷启动外联序列"
-description_ar: "ابنِ تسلسلات تواصل بارد مخصصة لـ LinkedIn والبريد الإلكتروني. استخدمه عندما يحتاج شخص ما للوصول إلى العملاء المحتملين أو تدفئة العملاء الباردين أو بناء محرك تواصل منهجي. يغطي البحث وطلبات الاتصال والمتابعات والتحويل."
 description_zh: >-
   为 LinkedIn 和邮件构建个性化的冷启动外联序列，覆盖潜客调研、加好友请求、多轮跟进与转化设计，适合系统化开拓新客户。
 examples_zh:
   - "帮我给这 20 个 SaaS 采购负责人写一套 LinkedIn 加好友和邮件外联序列"
   - "针对已经通过好友的潜在客户，设计 21 天内 4 次跟进的话术"
-examples_ar:
-  - "استخدم تسلسل التواصل البارد لهذه المهمة"
-  - "ساعدني في تطبيق تسلسل التواصل البارد على مشروعي الحالي"
 ---
 
 # Cold Outreach Sequence

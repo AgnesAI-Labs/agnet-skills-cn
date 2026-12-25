@@ -1,6 +1,5 @@
 ---
 name: "stoc-review-process"
-name_ar: "عملية المراجعة في STOC"
 description: >-
   Use when reasoning about how a STOC (ACM Symposium on Theory of Computing) submission is evaluated — the SIGACT program-committee model with external subreviewers, HotCRP mechanics, double-blind conflicts, the November-to-February decision arc, and what best-paper designation and rejection each actually mean.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - stoc
   - review
@@ -18,14 +16,10 @@ examples:
   - Use stoc review process for this task
   - Help me apply stoc review process to my current project
 name_zh: "STOC 审稿流程"
-description_ar: "استخدمه عند التفكير في كيفية تقييم تقديم STOC (ACM Symposium on Theory of Computing) — نموذج لجنة برنامج SIGACT مع مراجعين فرعيين خارجيين، وآليات HotCRP، وتعارضات الإخفاء المزدوج، وقوس القرار من نوفمبر إلى فبراير، وما يعنيه فعلًا كل من تعيين أفضل ورقة والرفض."
 description_zh: "说明 STOC（ACM 计算理论研讨会）投稿如何被评审：SIGACT 程序委员会加外部副审的机制、HotCRP 流程、双盲利益冲突、11 月到 2 月的决定周期，以及最佳论文和拒稿含义，帮助作者理解评审信号。"
 examples_zh:
   - "STOC 的审稿是怎么走流程的？从投稿到通知大概要经历什么"
   - "STOC 决定信说没进最佳论文，这到底意味着什么，我该怎么看待评审结果"
-examples_ar:
-  - "استخدم عملية المراجعة في STOC لهذه المهمة"
-  - "ساعدني في تطبيق عملية المراجعة في STOC على مشروعي الحالي"
 ---
 
 # STOC Review Process

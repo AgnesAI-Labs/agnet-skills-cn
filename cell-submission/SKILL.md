@@ -1,6 +1,5 @@
 ---
 name: "cell-submission"
-name_ar: "إرسال Cell"
 description: >-
   Use as the final preflight before submitting to Cell — a complete checklist across significance, narrative, Highlights/eTOC/Graphical Abstract, Summary, figures, STAR Methods, data, references, and required files. Bundles the checklist and cover-letter templates.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cell
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use cell submission for this task
   - Help me apply cell submission to my current project
 name_zh: "《Cell》投稿检查"
-description_ar: "تُستخدم كفحص نهائي قبل الإرسال إلى Cell — قائمة تحقق كاملة عبر الأهمية والسرد وHighlights/eTOC/Graphical Abstract وSummary والرسوم وSTAR Methods والبيانات والمراجع والملفات المطلوبة. تجمع قائمة التحقق وقوالب خطاب التقديم."
 description_zh: "投 Cell 前的最终预检清单，逐项核对重要性、叙事、Highlights 与 eTOC 及图形摘要、Summary、图表、STAR Methods、数据、参考文献和必需文件，并附带清单与投稿信模板。"
 examples_zh:
   - "明天要投 Cell 了，帮我按完整清单做最后一轮投稿预检"
   - "帮我用模板起草 Cell 投稿信并确认 STAR Methods 和文件齐全"
-examples_ar:
-  - "استخدم إرسال Cell لهذه المهمة"
-  - "ساعدني في تطبيق إرسال Cell على مشروعي الحالي"
 ---
 
 # Submission Preflight & Cover Letter (cell-submission)

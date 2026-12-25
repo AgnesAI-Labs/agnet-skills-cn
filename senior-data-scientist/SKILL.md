@@ -1,6 +1,5 @@
 ---
 name: senior-data-scientist
-name_ar: "عالم البيانات الأول"
 description: >-
   Design experiments and analyze tabular data: A/B tests, causal inference,
   feature engineering, model evaluation. Use whenever the user asks how to set
@@ -12,7 +11,6 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - senior
   - data
@@ -21,15 +19,11 @@ examples:
   - Use senior data scientist for this task
   - Help me apply senior data scientist to my current project
 name_zh: "资深数据科学家"
-description_ar: "تصميم التجارب وتحليل البيانات الجدولية: اختبارات A/B، والاستدلال السببي، وهندسة الميزات، وتقييم النماذج. يُستخدم كلما سأل المستخدم عن إعداد اختبار A/B أو قراءته، أو ما إذا كان تغيير قد حقق تحسنًا، أو أي ميزات يبني، أو مدى جودة نموذج."
 description_zh: >-
   设计和分析实验与表格数据，覆盖 A/B 测试、因果推断、特征工程和模型评估，帮助判断改动是否带来提升以及模型效果如何。
 examples_zh:
   - "帮我设计一个 A/B 测试来验证新结账流程能否提升转化率"
   - "用双重差分方法分析这次改版是否真的带来了销售增长"
-examples_ar:
-  - "استخدم عالم البيانات الأول لهذه المهمة"
-  - "ساعدني في تطبيق عالم البيانات الأول على مشروعي الحالي"
 ---
 
 # Senior Data Scientist

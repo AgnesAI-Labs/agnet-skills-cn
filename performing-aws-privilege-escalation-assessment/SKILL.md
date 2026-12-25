@@ -1,6 +1,5 @@
 ---
 name: "performing-aws-privilege-escalation-assessment"
-name_ar: "تقييم تصعيد الصلاحيات في AWS"
 description: >-
   'Performing authorized privilege escalation assessments in AWS environments to identify IAM misconfigurations that allow users or roles to elevate their permissions using Pacu, CloudFox, Principal Mapper, and manual IAM policy analysis techniques. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - aws
   - privilege
@@ -19,14 +17,10 @@ examples:
   - Use performing aws privilege escalation assessment for this task
   - Help me apply performing aws privilege escalation assessment to my current project
 name_zh: "AWS IAM 权限提升评估"
-description_ar: "إجراء تقييمات مصرّح بها لتصعيد الصلاحيات في بيئات AWS لتحديد إعدادات IAM الخاطئة التي تسمح للمستخدمين أو الأدوار برفع صلاحياتهم باستخدام Pacu وCloudFox وPrincipal Mapper وتقنيات تحليل سياسات IAM اليدوية."
 description_zh: "在 AWS 环境中用 Pacu、CloudFox、Principal Mapper 和手工 IAM 策略分析识别可被利用的权限提升路径，检查 IAM 策略是否符合最小权限、评估泄露凭据的影响范围以及跨账号信任风险。"
 examples_zh:
   - "用 Pacu 和 CloudFox 评估我们 AWS 账号里普通 IAM 用户能否提权到管理员"
   - "用 PMapper 分析 IAM 角色和跨账号信任里的权限提升路径"
-examples_ar:
-  - "استخدم تقييم تصعيد الصلاحيات في AWS لهذه المهمة"
-  - "ساعدني في تطبيق تقييم تصعيد الصلاحيات في AWS على مشروعي الحالي"
 ---
 
 # Performing AWS Privilege Escalation Assessment

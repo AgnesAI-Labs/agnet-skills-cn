@@ -1,6 +1,5 @@
 ---
 name: load-balancer
-name_ar: "موازنة الحمل والوكيل العكسي"
 description: >-
   Configures load balancers and reverse proxies with Nginx and HAProxy: upstream
   pools, least-connections balancing, HTTPS termination, health checks, rate
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - load-balancer
   - nginx
@@ -25,15 +23,11 @@ examples:
   - Use load balancer for this task
   - Help me apply load balancer to my current project
 name_zh: "Nginx 与 HAProxy 负载均衡"
-description_ar: "يهيّئ موازنات الأحمال والوكلاء العكسيين بـ Nginx وHAProxy: مجموعات المنبع وموازنة أقل الاتصالات وإنهاء HTTPS وفحوص الصحة وتحديد المعدل والجلسات اللاصقة ووساطة WebSocket. استخدمه عندما يُطلب «إعداد موازنة الحمل» أو «تكوين وكيل عكسي لـ Nginx» أو «إعداد HAProxy» أو «إضافة إنهاء SSL» أو «تكوين فحوص الصحة» أو «وساطة اتصالات WebSocket» أو «تحديد معدل الحركة» أو «إعداد تجاوز الفشل»."
 description_zh: >-
   配置 Nginx 和 HAProxy 的负载均衡与反向代理，涵盖上游池、最少连接算法、HTTPS 终止、健康检查、限流、会话保持和 WebSocket 代理。
 examples_zh:
   - "给 Node.js API 配一个带 SSL 的 Nginx 反向代理"
   - "用 HAProxy 做主动健康检查并开一个统计页面"
-examples_ar:
-  - "استخدم موازنة الحمل والوكيل العكسي لهذه المهمة"
-  - "ساعدني في تطبيق موازنة الحمل والوكيل العكسي على مشروعي الحالي"
 ---
 
 # Load Balancer

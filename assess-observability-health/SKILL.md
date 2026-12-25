@@ -1,23 +1,17 @@
 ---
 name: assess-observability-health
-name_ar: "تقييم صحة الملاحظة"
 name_zh: "可观测性健康评估"
-description_ar: "يقيّم صحة تطبيق/مورد Azure التشغيلية أو صحة وكيل Foundry من الأدلة المقدمة أو القياس عن بُعد المصرح به: الطلبات الفاشلة وأخطاء وقت التشغيل/الأداة وكمون التطبيق. يعيد نتائج مرتبة وفجوات للقراءة فقط. ليس إنشاء موارد أو إصلاحات برمجية عامة أو جهوزية نشر. طلبات الصحة المباشرة لا تتطلب المنسق؛ أسئلة الصحة/المراقبة المفاهيمية لا تحتاج رحلة."
 description: "Assess operational Azure application/resource or Foundry-agent health from supplied evidence or authorized telemetry: failed requests, runtime/tool errors and application latency. Return ranked findings and gaps read-only. Not resource creation, general coding fixes or deployment readiness. Direct health requests do not require the coordinator; conceptual health/monitoring questions need no journey."
 description_zh: "基于已有证据或授权遥测评估 Azure 应用、资源或 Foundry 智能体的运行健康：失败请求、运行时/工具错误与延迟，输出只读的分级发现与缺口。做健康巡检时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 examples:
   - "Assess the health of this Azure app"
   - "Check our agent's runtime errors and latency"
 examples_zh:
   - "评估一下这个 Azure 应用的健康状况"
   - "看看我们智能体的运行时错误和延迟情况"
-examples_ar:
-  - "قيّم صحة تطبيق Azure هذا"
-  - "افحص أخطاء وقت التشغيل والكمون للوكيل لدينا"
 author: Microsoft
 version: 1.0.1
 tags:

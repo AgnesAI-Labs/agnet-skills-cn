@@ -1,6 +1,5 @@
 ---
 name: attack-tree-construction
-name_ar: "بناء شجرة الهجوم"
 description: >-
   Build comprehensive attack trees to visualize threat paths. Use when mapping
   attack scenarios, identifying defense gaps, or communicating security risks to
@@ -11,7 +10,6 @@ license: MIT
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - attack
   - tree
@@ -20,15 +18,11 @@ examples:
   - Use attack tree construction for this task
   - Help me apply attack tree construction to my current project
 name_zh: "攻击树构建"
-description_ar: "يبني أشجار هجوم شاملة لتصوّر مسارات التهديد. يُستخدم عند رسم سيناريوهات الهجوم أو تحديد فجوات الدفاع أو إيصال مخاطر الأمان لأصحاب المصلحة."
 description_zh: >-
   构建完整的攻击树来可视化威胁路径，分析攻击场景、识别防御缺口，并用于渗透测试规划和向利益相关方沟通安全风险。
 examples_zh:
   - "为我们的 Web 登录系统画一棵攻击树，列出主要攻击路径"
   - "根据这棵攻击树找出防御薄弱环节并排出加固优先级"
-examples_ar:
-  - "استخدم بناء شجرة الهجوم لهذه المهمة"
-  - "ساعدني في تطبيق بناء شجرة الهجوم على مشروعي الحالي"
 ---
 
 # Attack Tree Construction

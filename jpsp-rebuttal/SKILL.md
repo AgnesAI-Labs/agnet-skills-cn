@@ -1,6 +1,5 @@
 ---
 name: "jpsp-rebuttal"
-name_ar: "الرد على المحكّمين في JPSP"
 description: >-
   Use when responding to a Journal of Personality and Social Psychology (JPSP) decision — revise-and-resubmit or accept-with-revision — across a section editor and multiple masked reviewers, deciding when a concern needs new analyses, an internal-meta-analysis update, or new studies. Guides response strategy; it does not fabricate results or write the paper.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jpsp
   - rebuttal
@@ -17,14 +15,10 @@ examples:
   - Use jpsp rebuttal for this task
   - Help me apply jpsp rebuttal to my current project
 name_zh: "《Journal of Personality and Social Psychology》审稿回复"
-description_ar: "استخدم هذه المهارة عند الرد على قرار من Journal of Personality and Social Psychology (JPSP) — مراجعة وإعادة تقديم أو قبول مع تعديل — عبر محرر القسم وعدة محكّمين مجهولي الهوية، وتقرير متى يحتاج الاهتمام إلى تحليلات جديدة أو تحديث تحليل بعدي داخلي أو دراسات جديدة. توجّه استراتيجية الرد؛ ولا تختلق النتائج ولا تكتب الورقة."
 description_zh: "回应 JPSP 的返修或小修决定：面对栏目编辑与多位匿名审稿人，判断哪些问题需要新分析、更新内部元分析或补做研究，并写出回复信。只指导应对策略，不代写论文或捏造结果。"
 examples_zh:
   - "JPSP 给了 R&R，审稿人要新研究，帮我判断哪些必须补、哪些可以说明"
   - "帮我起草给 JPSP 栏目编辑和审稿人的逐条回复信"
-examples_ar:
-  - "استخدم الرد على المحكّمين في JPSP لهذه المهمة"
-  - "ساعدني في تطبيق الرد على المحكّمين في JPSP على مشروعي الحالي"
 ---
 
 # Rebuttal & Response Letter (jpsp-rebuttal)

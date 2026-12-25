@@ -1,6 +1,5 @@
 ---
 name: understand-dashboard
-name_ar: "لوحة Understand-Anything"
 description: >-
   Opens the Understand-Anything dashboard for a project's knowledge graph and
   explains how to read it: layers, search, guided tour, path finder, diff
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - knowledge-graph
   - visualization
@@ -25,15 +23,11 @@ examples:
   - Use understand dashboard for this task
   - Help me apply understand dashboard to my current project
 name_zh: "知识图谱仪表板"
-description_ar: "يفتح لوحة Understand-Anything لرسم المعرفة الخاص بالمشروع ويشرح كيفية قراءتها: الطبقات والبحث والجولة المرشدة ومكتشف المسارات وطبقة الفروق والتصديرات. يُستخدم عندما يقول أحدهم «افتح اللوحة» أو «أرني معمارية هذا المستودع» أو «شغّل /understand-dashboard» أو «تصوّر رسم المعرفة» أو «اعرض الرسم دون Claude Code» أو «اللوحة تطلب رمز وصول»، أو يحتاج العارض على جهاز بعيد أو منفذ مشغول."
 description_zh: >-
   启动 Understand-Anything 知识图谱仪表板并说明如何解读图层、搜索、导览、路径查找、差异叠加和导出等功能，支持在远程机器或端口占用时访问。
 examples_zh:
   - "打开这个仓库的知识图谱仪表板，我想看看整体架构分层"
   - "仪表板提示需要访问令牌，帮我把链接和令牌给我"
-examples_ar:
-  - "استخدم لوحة Understand-Anything لهذه المهمة"
-  - "ساعدني في تطبيق لوحة Understand-Anything على مشروعي الحالي"
 ---
 
 # /understand-dashboard: View a Codebase Knowledge Graph

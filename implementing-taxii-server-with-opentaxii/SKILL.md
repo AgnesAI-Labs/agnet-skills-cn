@@ -1,6 +1,5 @@
 ---
 name: "implementing-taxii-server-with-opentaxii"
-name_ar: "نشر خادم TAXII باستخدام OpenTAXII"
 description: >-
   Deploy and configure a TAXII 2.1 server (Medallion) with Docker, publish and consume STIX 2.1 bundles across collections, and integrate the feed with SIEM/SOAR platforms for automated indicator exchange between organizations. Use when standing up a TAXII server to share threat intel, configuring collections for CTI feeds, or automating STIX indicator ingestion into a SIEM/SOAR.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - taxii
   - server
@@ -18,14 +16,10 @@ examples:
   - Use implementing taxii server with opentaxii for this task
   - Help me apply implementing taxii server with opentaxii to my current project
 name_zh: "TAXII 2.1 威胁情报服务搭建"
-description_ar: "ينشر ويهيّئ خادم TAXII 2.1 (Medallion) باستخدام Docker، وينشر حزم STIX 2.1 ويستهلكها عبر المجموعات، ويدمج التلقيم مع منصات SIEM/SOAR لتبادل المؤشرات الآلي بين المؤسسات. يُستخدم عند إقامة خادم TAXII لمشاركة استخبارات التهديدات، أو تهيئة مجموعات لتلقيمات CTI، أو أتمتة إدخال مؤشرات STIX في SIEM/SOAR."
 description_zh: "用 Docker 部署 Medallion（或 OpenTAXII）TAXII 2.1 服务器，按 collection 发布和消费 STIX 2.1 bundle，并把情报源接入 SIEM/SOAR 实现跨组织自动化指标交换。"
 examples_zh:
   - "用 Docker Compose 起一个 TAXII 2.1 服务器并创建几个情报 collection"
   - "怎么配置 TAXII collection 的读取权限并让 SIEM 自动拉取 STIX bundle"
-examples_ar:
-  - "استخدم نشر خادم TAXII باستخدام OpenTAXII لهذه المهمة"
-  - "ساعدني في تطبيق نشر خادم TAXII باستخدام OpenTAXII على مشروعي الحالي"
 ---
 # Implementing TAXII Server with OpenTAXII
 

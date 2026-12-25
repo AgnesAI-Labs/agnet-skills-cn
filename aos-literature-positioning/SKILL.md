@@ -1,6 +1,5 @@
 ---
 name: "aos-literature-positioning"
-name_ar: "تموضع أدبيات AOS"
 description: >-
   Use when situating an Accounting, Organizations and Society (AOS) manuscript in the literature — entering one of the journal's own long-running conversations, engaging the interdisciplinary sources (organization theory, sociology, psychology) those conversations draw on, and marking precisely what the paper adds. Positions the argument; it does not build the theory itself (aos-theory-development).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - aos
   - literature
@@ -18,14 +16,10 @@ examples:
   - Use aos literature positioning for this task
   - Help me apply aos literature positioning to my current project
 name_zh: "《Accounting, Organizations and Society》文献定位"
-description_ar: "يُستخدم عند وضع مخطوطة Accounting, Organizations and Society (AOS) في الأدبيات — الدخول في أحد الحوارات الطويلة الأمد للمجلة، والتفاعل مع المصادر متعددة التخصصات (نظرية التنظيم وعلم الاجتماع وعلم النفس) التي تستند إليها تلك الحوارات، وتحديد ما تضيفه الورقة بدقة. يضع الحجة؛ ولا يبني النظرية نفسها (aos-theory-development)."
 description_zh: "将 AOS 稿件放入该刊自身的长期对话中，并接上组织理论、社会学、心理学等跨学科来源，明确论文具体推进了什么，回答「为什么属于 AOS 而不是一般管理或社会学期刊」。"
 examples_zh:
   - "审稿人问我的论文为什么投 AOS 而不是 AMJ 或社会学期刊，帮我重写文献定位"
   - "我的引用都集中在会计顶刊的盈余质量链条，帮我接上 AOS 自己的跨学科对话"
-examples_ar:
-  - "استخدم تموضع أدبيات AOS لهذه المهمة"
-  - "ساعدني في تطبيق تموضع أدبيات AOS على مشروعي الحالي"
 ---
 
 # Literature Positioning (aos-literature-positioning)

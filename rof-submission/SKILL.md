@@ -1,6 +1,5 @@
 ---
 name: "rof-submission"
-name_ar: "تقديم RoF"
 description: >-
   Use when running a Review of Finance submission preflight for Editorial Express, regular versus Fast-Track fee choice, 60-page cap, 150-word abstract, double-blind anonymity, Chicago references, cover-letter disclosure, and code-sharing exceptions.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - rof
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use rof submission for this task
   - Help me apply rof submission to my current project
 name_zh: "《Review of Finance》投稿检查"
-description_ar: "استخدمه عند إجراء فحص ما قبل تقديم Review of Finance عبر Editorial Express، واختيار الرسوم العادية مقابل Fast-Track، وسقف 60 صفحة، وملخص 150 كلمة، وسرية التعمية المزدوجة، ومراجع Chicago، وإفصاح خطاب التغطية، واستثناءات مشاركة الشيفرة."
 description_zh: "通过 Editorial Express 提交《Review of Finance》（RoF）稿件前的核查：普通与 Fast-Track 投稿费和退款档位、60 页总上限、150 词摘要、双盲匿名、Chicago 参考文献与代码共享例外。"
 examples_zh:
   - "帮我核对 RoF 投稿的 Fast-Track 费用和 60 页上限"
   - "提交 RoF 之前帮我检查摘要字数、匿名化和参考文献体例"
-examples_ar:
-  - "استخدم تقديم RoF لهذه المهمة"
-  - "ساعدني في تطبيق تقديم RoF على مشروعي الحالي"
 ---
 
 # Review of Finance Submission

@@ -1,6 +1,5 @@
 ---
 name: pptx-quality-gates
-name_ar: "بوابات جودة PPTX"
 description: >-
   Use when validating or repairing an editable PPTX deck for geometry,
   accessibility, native editability, source lineage, and OOXML package
@@ -11,7 +10,6 @@ license: MIT
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 tags:
   - pptx
   - quality
@@ -20,15 +18,11 @@ examples:
   - Use pptx quality gates for this task
   - Help me apply pptx quality gates to my current project
 name_zh: "PPTX 质量门禁校验"
-description_ar: "يُستخدم عند التحقق من عرض PPTX قابل للتحرير أو إصلاحه من ناحية الهندسة وإمكانية الوصول والتحرير الأصلي وتتبع المصدر وسلامة حزمة OOXML."
 description_zh: >-
   在交付前校验或修复可编辑 PPTX 演示文稿，检查几何布局、无障碍阅读顺序、原生可编辑性、来源追溯以及 OOXML 文件包完整性，确保满足确定性通过标准。
 examples_zh:
   - "交付前帮我检查这个 PPTX 的布局越界和 OOXML 包完整性问题"
   - "修复这份演示文稿的无障碍阅读顺序和隐藏幻灯片问题"
-examples_ar:
-  - "استخدم بوابات جودة PPTX لهذه المهمة"
-  - "ساعدني في تطبيق بوابات جودة PPTX على مشروعي الحالي"
 ---
 
 # PPTX Quality Gates

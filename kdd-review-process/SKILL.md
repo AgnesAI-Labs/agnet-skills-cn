@@ -1,6 +1,5 @@
 ---
 name: "kdd-review-process"
-name_ar: "عملية المراجعة في KDD"
 description: >-
   Use when reasoning about how KDD papers get judged in its dual-cycle OpenReview process: per-review rebuttal, area-chair recommendations weighed on merit through reproducibility and ethics, PC-chair decisions, the Resubmit outcome feeding the next cycle, the mixed academic-industry reviewer pool, and generative-AI review rules.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - kdd
   - review
@@ -18,14 +16,10 @@ examples:
   - Use kdd review process for this task
   - Help me apply kdd review process to my current project
 name_zh: "KDD 审稿流程"
-description_ar: "استخدمها عند التفكير في كيفية تقييم أوراق KDD في عملية OpenReview ذات الدورتين: رد لكل مراجعة، وتوصيات رئيس المجال التي تُوزن على أساس الجدارة عبر قابلية التكرار والأخلاقيات، وقرارات رئيس البرنامج، ونتيجة Resubmit التي تغذي الدورة التالية، ومجموعة المحكّمين المختلطة بين الأكاديميا والصناعة، وقواعد مراجعة الذكاء الاصطناعي التوليدي."
 description_zh: "解释 KDD 双周期 OpenReview 审稿机制，包括逐篇反驳、领域主席按可复现性与伦理等维度权衡推荐、程序主席决定、Resubmit 结果如何进入下一周期，以及学术与工业混合审稿池和生成式 AI 审稿规则。"
 examples_zh:
   - "帮我分析这篇 KDD 投稿在领域主席那里可能卡在哪些评审维度"
   - "KDD 的 Resubmit 到底怎么衔接下一个周期，帮我看一下决策流程"
-examples_ar:
-  - "استخدم عملية المراجعة في KDD لهذه المهمة"
-  - "ساعدني في تطبيق عملية المراجعة في KDD على مشروعي الحالي"
 ---
 
 # KDD Review Process

@@ -1,6 +1,5 @@
 ---
 name: "acm-sigaccess-conference-on-computers-and-accessibility"
-name_ar: "مؤتمر ASSETS لإمكانية الوصول"
 description: >-
   Use when targeting ACM SIGACCESS Conference on Computers and Accessibility (ASSETS) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for accessibility.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - acm
   - sigaccess
@@ -20,14 +18,10 @@ examples:
   - Use acm sigaccess conference on computers and accessibility for this task
   - Help me apply acm sigaccess conference on computers and accessibility to my current project
 name_zh: "ACM ASSETS 会议匹配"
-description_ar: "يُستخدم عند استهداف ACM SIGACCESS Conference on Computers and Accessibility (ASSETS) أو تقرير مدى ملاءمة مخطوطة علوم حاسوب لهذا المحفل. يضبط ملاءمة المؤتمر، والتأطير، وعتبة الأدلة، وفحوص دورة التقديم، وموقف الرد، ومخاطر الرفض السريع (desk-reject) لإمكانية الوصول."
 description_zh: "无障碍计算、辅助技术、残障研究、包容性设计与以用户为中心的评估论文的 ACM ASSETS 适配分析：强调基于社区的情境框架与符合伦理的评估设计，并覆盖投稿周期核查、审稿回复准备和桌拒风险。"
 examples_zh:
   - "我这篇面向视障用户的屏幕阅读工具研究适合投 ASSETS 吗？"
   - "帮我按 ASSETS 的伦理和社区参与要求修改这篇辅助技术论文的评估设计"
-examples_ar:
-  - "استخدم مؤتمر ASSETS لإمكانية الوصول لهذه المهمة"
-  - "ساعدني في تطبيق مؤتمر ASSETS لإمكانية الوصول على مشروعي الحالي"
 ---
 
 # ACM SIGACCESS Conference on Computers and Accessibility (ASSETS)

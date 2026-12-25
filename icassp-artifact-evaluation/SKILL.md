@@ -1,6 +1,5 @@
 ---
 name: "icassp-artifact-evaluation"
-name_ar: "مواد ICASSP"
 description: >-
   Use when packaging ICASSP code, data, audio or image samples, model checkpoints, scoring scripts, seeds, and logs, even though ICASSP has no formal artifact badge. Covers what signal-processing reviewers actually open, how single-blind review lets artifacts be public from the start, and how to make a task's measurement reproducible turnkey.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - icassp
   - artifact
@@ -18,14 +16,10 @@ examples:
   - Use icassp artifact evaluation for this task
   - Help me apply icassp artifact evaluation to my current project
 name_zh: "ICASSP 产物评估"
-description_ar: "استخدمه عند تعبئة كود ICASSP والبيانات وعينات الصوت أو الصور ونقاط فحص النماذج ونصوص التقييم والبذور والسجلات، رغم أن ICASSP لا تملك شارة مواد رسمية. يغطي ما يفتحه مراجعو معالجة الإشارات فعليًا، وكيف تتيح المراجعة أحادية التعمية أن تكون المواد عامة من البداية، وكيف تجعل قياس المهمة قابلًا للتكرار جاهزًا للتشغيل."
 description_zh: "为 ICASSP 论文打包证据材料：代码、数据划分、音频或图像样本、模型检查点、评分脚本、随机种子和日志，尽管 ICASSP 没有正式产物徽章；说明信号处理审稿人实际会打开什么，以及单盲评审下材料可以从一开始就公开。"
 examples_zh:
   - "ICASSP 没有 artifact 徽章，那我的评分脚本、检查点和样本该怎么打包才有评审价值？"
   - "帮我把这篇 ICASSP 语音分离论文的代码、数据划分和日志整理成可复现材料"
-examples_ar:
-  - "استخدم مواد ICASSP لهذه المهمة"
-  - "ساعدني في تطبيق مواد ICASSP على مشروعي الحالي"
 ---
 
 # ICASSP Artifact Evaluation

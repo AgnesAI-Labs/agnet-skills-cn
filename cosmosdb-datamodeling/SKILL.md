@@ -1,23 +1,17 @@
 ---
 name: cosmosdb-datamodeling
-name_ar: "نمذجة بيانات Cosmos DB"
 name_zh: "Cosmos DB 建模"
-description_ar: "دليل خطوة بخطوة لالتقاط متطلبات التطبيق الرئيسية لحالة استخدام NoSQL وإنتاج تصميم Azure Cosmos DB Data NoSQL Model باستخدام أفضل الممارسات والأنماط الشائعة، المخرجات: ملف \"cosmosdb_requirements.md\" وملف \"cosmosdb_data_model.md\""
 description: "Step-by-step guide for capturing key application requirements for NoSQL use-case and produce Azure Cosmos DB Data NoSQL Model design using best practices and common patterns, artifacts_produced: \"cosmosdb_requirements.md\" file and \"cosmosdb_data_model.md\" file"
 description_zh: "按最佳实践与常见模式为 NoSQL 用例逐项捕捉关键需求，产出 Azure Cosmos DB NoSQL 数据模型设计，生成 cosmosdb_requirements.md 与 cosmosdb_data_model.md 两个工件。设计 Cosmos 数据模型时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 examples:
   - "Model our NoSQL data for Cosmos DB"
   - "Capture requirements then design the model"
 examples_zh:
   - "为 Cosmos DB 建模我们的 NoSQL 数据"
   - "先整理需求再设计数据模型"
-examples_ar:
-  - "نمذج بيانات NoSQL لدينا لـ Cosmos DB"
-  - "التقط المتطلبات ثم صمّم النموذج"
 author: GitHub
 version: 1.0.0
 tags:

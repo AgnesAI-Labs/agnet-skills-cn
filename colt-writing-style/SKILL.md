@@ -1,6 +1,5 @@
 ---
 name: "colt-writing-style"
-name_ar: "أسلوب كتابة COLT"
 description: >-
   Use when revising a COLT (Conference on Learning Theory) paper for theorem-first exposition — formal setup before results, informal-then-formal theorem statements, proof overviews that sell the technique, quantifier and constant hygiene, and fitting the argument's spine into 12 PMLR-formatted pages.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - colt
   - style
@@ -17,14 +15,10 @@ examples:
   - Use colt writing style for this task
   - Help me apply colt writing style to my current project
 name_zh: "COLT 写作规范"
-description_ar: "استخدمه عند مراجعة ورقة COLT (Conference on Learning Theory) لعرض يقدم المبرهنة أولاً — الإعداد الرسمي قبل النتائج، وصياغات المبرهنة غير الرسمية ثم الرسمية، ونظرات عامة على البرهان تسوّق التقنية، ونظافة المكممات والثوابت، وإدخال العمود الفقري للحجة في 12 صفحة بتنسيق PMLR."
 description_zh: "按 COLT 定理优先风格修改论文：先给形式化设定再给结果，定理先非正式后正式陈述，用证明概览卖出技术，管理量词与常数，并把论证主线装进 12 页 PMLR 格式正文。"
 examples_zh:
   - "帮我按 COLT 风格重写引言和主定理陈述，先给形式化模型再写定理"
   - "帮我检查 COLT 论文的证明概览有没有讲清新意，并把主线压进 12 页"
-examples_ar:
-  - "استخدم أسلوب كتابة COLT لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب كتابة COLT على مشروعي الحالي"
 ---
 
 # COLT Writing Style

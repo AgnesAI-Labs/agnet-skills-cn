@@ -1,6 +1,5 @@
 ---
 name: ppt-master
-name_ar: "إنشاء عروض PowerPoint القابلة للتحرير"
 description: >-
   PPT Master turns a PDF, Word file, web page or pasted text into a natively
   editable PowerPoint (.pptx) deck, with real shapes, slide masters, optional
@@ -15,7 +14,6 @@ license: Apache-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 tags:
   - pptx
   - powerpoint
@@ -26,15 +24,11 @@ examples:
   - Use ppt master for this task
   - Help me apply ppt master to my current project
 name_zh: "PPT Master 可编辑演示文稿生成"
-description_ar: "يحوّل PPT Master ملف PDF أو مستند Word أو صفحة ويب أو نصًا ملصقًا إلى عرض PowerPoint (.pptx) قابل للتحرير أصليًا، بأشكال حقيقية وقوالب شرائح ورسوم متحركة اختيارية وسرد في ملاحظات المتحدث، عبر تشغيل سير عمل داخل وكيل ترميز. يُستخدم عندما يطلب أحدهم \"أنشئ عرضًا من هذا التقرير\" أو \"ابنِ عرضًا تقديميًا من هذا الـ PDF\" أو \"املأ هذا القالب بهذا المحتوى\" أو \"حوّل هذا المستند إلى شرائح\" أو يريد شرائح تبقى قابلة للتحرير بدل الصور المسطحة."
 description_zh: >-
   PPT Master 通过编码智能体把 PDF、Word、网页或文本转成原生可编辑的 PowerPoint 演示文稿，包含真实形状、幻灯片母版、可选动画和演讲者旁白，并支持复用公司品牌模板。
 examples_zh:
   - "把这份 PDF 报告做成一份可编辑的董事会汇报 PPT"
   - "把上季度的品牌模板拿来，替换成今年的新数据生成新演示文稿"
-examples_ar:
-  - "استخدم إنشاء عروض PowerPoint القابلة للتحرير لهذه المهمة"
-  - "ساعدني في تطبيق إنشاء عروض PowerPoint القابلة للتحرير على مشروعي الحالي"
 ---
 
 # PPT Master — editable PowerPoint decks from documents, driven by your agent

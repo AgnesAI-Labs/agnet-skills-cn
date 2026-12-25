@@ -1,6 +1,5 @@
 ---
 name: scouting-report-builder
-name_ar: "منشئ تقارير الكشافة الرياضية"
 description: >-
   Generate player and team scouting reports. Strengths, weaknesses, tendencies,
   film breakdown, matchup advantages.
@@ -10,7 +9,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - scouting
   - report
@@ -19,15 +17,11 @@ examples:
   - Use scouting report builder for this task
   - Help me apply scouting report builder to my current project
 name_zh: "球探报告生成"
-description_ar: "يولّد تقارير كشافة للاعبين والفرق: نقاط القوة والضعف والميول وتحليل مقاطع الفيديو ومزايا المواجهات."
 description_zh: >-
   生成球员与球队的球探报告，涵盖优势、短板、战术倾向、录像拆解和对位优势，并给出具体可执行的战术建议。
 examples_zh:
   - "帮我给这名控球后卫写一份球探报告，重点分析他的挡拆习惯和防守弱点"
   - "根据最近五场比赛录像，生成对手球队的战术倾向和针对性对位建议"
-examples_ar:
-  - "استخدم منشئ تقارير الكشافة الرياضية لهذه المهمة"
-  - "ساعدني في تطبيق منشئ تقارير الكشافة الرياضية على مشروعي الحالي"
 ---
 
 # Scouting Report Builder

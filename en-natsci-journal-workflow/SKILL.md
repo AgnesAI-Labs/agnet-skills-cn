@@ -1,6 +1,5 @@
 ---
 name: "en-natsci-journal-workflow"
-name_ar: "سير عمل مجلات العلوم الطبيعية"
 description: >-
   Use when deciding which English natural-science / clinical / physical / formal-science journal skill to invoke next, comparing fit across the 100-journal natural-science roadmap, or routing a manuscript before venue-specific re-framing.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - en
   - natsci
@@ -19,14 +17,10 @@ examples:
   - Use en natsci journal workflow for this task
   - Help me apply en natsci journal workflow to my current project
 name_zh: "英文自然科学期刊工作流"
-description_ar: "استخدمها عند تقرير أي مهارة مجلة إنجليزية في العلوم الطبيعية/السريرية/الفيزيائية/الصورية تستدعيها تاليًا، أو مقارنة الملاءمة عبر خريطة الـ 100 مجلة للعلوم الطبيعية، أو توجيه مخطوطة قبل إعادة التأطير الخاص بالمنصة."
 description_zh: "英文自然科学、临床、物质与形式科学期刊的投稿路由：基于 100 本自然科学期刊路线图，按学科、推进类型、证据形态和读者广度分类，再转入对应单刊技能做契合度判断与重定位。"
 examples_zh:
   - "我的材料化学论文该投哪本英文自然科学期刊？帮我按 100 本期刊路线图路由"
   - "这篇物理理论文章的读者面该按广还是专来定，帮我选候选期刊"
-examples_ar:
-  - "استخدم سير عمل مجلات العلوم الطبيعية لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل مجلات العلوم الطبيعية على مشروعي الحالي"
 ---
 
 # English natural-science journal workflow (en-natsci-journal-workflow)

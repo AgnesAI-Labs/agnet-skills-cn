@@ -1,6 +1,5 @@
 ---
 name: "ijoc-rebuttal"
-name_ar: "رد IJOC"
 description: >-
   Use when drafting the response to an INFORMS Journal on Computing (IJOC) decision letter — turning referee objections (especially about experiments and reproducibility) into a point-by-point response with re-run evidence. Builds the rebuttal and revision plan; it does not run new analysis on its own (route to ijoc-data-analysis).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ijoc
   - rebuttal
@@ -17,14 +15,10 @@ examples:
   - Use ijoc rebuttal for this task
   - Help me apply ijoc rebuttal to my current project
 name_zh: "《INFORMS Journal on Computing》审稿回复"
-description_ar: "استخدمه عند صياغة الرد على رسالة قرار في INFORMS Journal on Computing (IJOC) — تحويل اعتراضات المحكمين (خصوصًا حول التجارب وقابلية الاستنساخ) إلى رد نقطة بنقطة بأدلة إعادة التشغيل. يبني الرد وخطة المراجعة؛ ولا يشغّل تحليلًا جديدًا بنفسه (وجّه إلى ijoc-data-analysis)."
 description_zh: "针对 INFORMS Journal on Computing（IJOC）的决定信起草逐条回复和修改计划，把审稿人对实验公平性、规模和可复现性的质疑转化为带重跑证据的回应，不自行跑新分析。"
 examples_zh:
   - "收到 IJOC 大修决定，审稿人质疑对比不公平，帮我把回复信和重跑计划写出来"
   - "把这份 IJOC 决定信里的意见整理成逐条可核对的修改计划"
-examples_ar:
-  - "استخدم رد IJOC لهذه المهمة"
-  - "ساعدني في تطبيق رد IJOC على مشروعي الحالي"
 ---
 
 # Rebuttal Strategy (ijoc-rebuttal)

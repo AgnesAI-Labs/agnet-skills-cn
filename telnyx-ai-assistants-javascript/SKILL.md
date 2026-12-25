@@ -1,6 +1,5 @@
 ---
 name: "telnyx-ai-assistants-javascript"
-name_ar: "مساعدو الذكاء الاصطناعي الصوتيون — JavaScript SDK"
 description: >-
   AI voice assistants with custom instructions, knowledge bases, and tool integrations.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - ai
@@ -19,14 +17,10 @@ examples:
   - Use telnyx ai assistants javascript for this task
   - Help me apply telnyx ai assistants javascript to my current project
 name_zh: "Telnyx AI 语音助手配置（JavaScript）"
-description_ar: "مساعدو صوت بالذكاء الاصطناعي بتعليمات مخصصة وقواعد معرفة وتكاملات أدوات."
 description_zh: "用 Telnyx Node.js SDK 构建 AI 语音助手，设置自定义指令、挂载知识库并配置工具集成。"
 examples_zh:
   - "用 JS SDK 做一个接电话的 Telnyx AI 助手"
   - "帮我把知识库关联到现有的 AI 助手"
-examples_ar:
-  - "استخدم مساعدو الذكاء الاصطناعي الصوتيون — JavaScript SDK لهذه المهمة"
-  - "ساعدني في تطبيق مساعدو الذكاء الاصطناعي الصوتيون — JavaScript SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

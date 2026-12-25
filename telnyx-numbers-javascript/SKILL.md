@@ -1,6 +1,5 @@
 ---
 name: "telnyx-numbers-javascript"
-name_ar: "أرقام الهاتف — JavaScript SDK"
 description: >-
   Search, order, and manage phone numbers by location, features, and coverage.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - numbers
@@ -18,14 +16,10 @@ examples:
   - Use telnyx numbers javascript for this task
   - Help me apply telnyx numbers javascript to my current project
 name_zh: "Telnyx 号码搜索与订购（JavaScript）"
-description_ar: "ابحث عن أرقام هاتف واطلبها وأدِرها حسب الموقع والميزات والتغطية."
 description_zh: "使用 Telnyx JavaScript SDK 按地区、功能和覆盖范围搜索可用电话号码，下单订购并管理已购号码，含客户端初始化、API Key 配置与错误处理。"
 examples_zh:
   - "用 JavaScript SDK 按地区搜索可用的美国本地号码并下单购买"
   - "用 JavaScript SDK，查一下带短信和语音功能的号码库存，再管理我刚买的号码"
-examples_ar:
-  - "استخدم أرقام الهاتف — JavaScript SDK لهذه المهمة"
-  - "ساعدني في تطبيق أرقام الهاتف — JavaScript SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

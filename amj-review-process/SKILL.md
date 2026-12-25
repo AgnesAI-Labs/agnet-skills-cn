@@ -1,6 +1,5 @@
 ---
 name: "amj-review-process"
-name_ar: "عملية مراجعة AMJ"
 description: >-
   Use when you need to understand or set expectations for the Academy of Management Journal (AMJ) editorial and peer-review process — desk review, the developmental multi-round R&R culture, and reading a decision letter. Explains the process and how to read decisions; it does not draft the response letter (amj-rebuttal).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - amj
   - review
@@ -18,14 +16,10 @@ examples:
   - Use amj review process for this task
   - Help me apply amj review process to my current project
 name_zh: "《Academy of Management Journal》审稿流程"
-description_ar: "يُستخدم عند الحاجة إلى فهم أو وضع توقعات لعملية التحرير ومراجعة الأقران في Academy of Management Journal (AMJ) — المراجعة المكتبية، وثقافة R&R التطويرية متعددة الجولات، وقراءة خطاب القرار. يشرح العملية وكيفية قراءة القرارات؛ ولا يصوغ خطاب الرد (amj-rebuttal)."
 description_zh: "解释 AMJ 的编辑与同行评审流程：编辑初筛、发展性多轮 R&R 文化以及如何解读决定信（R&R 还是拒稿、大修还是小修），帮助区分审稿人和责任编辑意见的分量。"
 examples_zh:
   - "刚收到 AMJ 的决定信，帮我看看这是 R&R 还是拒稿、接下来怎么办"
   - "AMJ 的 R&R 一般要几轮，帮我理解编辑和审稿人意见的分量"
-examples_ar:
-  - "استخدم عملية مراجعة AMJ لهذه المهمة"
-  - "ساعدني في تطبيق عملية مراجعة AMJ على مشروعي الحالي"
 ---
 
 # Understanding the Review Process (amj-review-process)

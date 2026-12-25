@@ -1,6 +1,5 @@
 ---
 name: magicui
-name_ar: "Magic UI"
 description: >-
   Adds animated React components (marquee, number ticker, shimmer button,
   confetti, globe, animated beam) to landing pages with Magic UI, a
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - magicui
   - react
@@ -25,15 +23,11 @@ examples:
   - Use magicui for this task
   - Help me apply magicui to my current project
 name_zh: "Magic UI 动画组件"
-description_ar: "يضيف مكونات React متحركة (شريط متحرك، وعداد أرقام، وزر لامع، وقصاصات ورقية، وكرة أرضية، وشعاع متحرك) إلى صفحات الهبوط باستخدام Magic UI، مكتبة نسخ المصدر مبنية على Tailwind CSS وshadcn/ui. استخدمه عند طلب إضافة مكونات واجهة متحركة أو بناء قسم رئيسي مبهر لصفحة هبوط أو إنشاء خلفيات جزيئية أو نيزكية أو رسوم نصية أو عدادات أرقام أو أزرار لامعة أو تأثيرات بصرية أخرى في React."
 description_zh: >-
   基于 Tailwind CSS 和 shadcn/ui 的 Magic UI 源码复制式动画 React 组件库，提供跑马灯、数字滚动、闪耀按钮、彩带、地球和光束等落地页效果。
 examples_zh:
   - "给落地页首屏加一个客户 logo 跑马灯，用 Magic UI 的 Marquee"
   - "做一个数字滚动递增的统计栏和彩带庆祝效果"
-examples_ar:
-  - "استخدم Magic UI لهذه المهمة"
-  - "ساعدني في تطبيق Magic UI على مشروعي الحالي"
 ---
 
 # Magic UI

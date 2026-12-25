@@ -1,6 +1,5 @@
 ---
 name: faiss
-name_ar: "البحث المتجهي بـ Faiss"
 description: >-
   Facebook's library for efficient similarity search and clustering of dense
   vectors. Supports billions of vectors, GPU acceleration, and various index
@@ -13,7 +12,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - rag
   - faiss
@@ -25,15 +23,11 @@ examples:
   - Use faiss for this task
   - Help me apply faiss to my current project
 name_zh: "FAISS 向量检索"
-description_ar: "مكتبة Facebook للبحث الفعال عن التشابه وتجميع المتجهات الكثيفة. تدعم مليارات المتجهات وتسريع GPU وأنواع فهارس مختلفة (Flat، IVF، HNSW). استخدمها لبحث k-NN السريع أو الاسترجاع المتجهي واسع النطاق أو عندما تحتاج بحث تشابه خالصاً دون بيانات وصفية. الأفضل للتطبيقات عالية الأداء."
 description_zh: >-
   使用 Facebook 的 FAISS 库做稠密向量的相似度搜索和聚类，支持十亿级向量、GPU 加速和 Flat、IVF、HNSW、PQ 等多种索引。
 examples_zh:
   - "用 FAISS 给这批文档向量建一个 HNSW 索引，做快速近邻检索"
   - "数据量很大，帮我用 IVF 索引和 GPU 加速搭建相似度搜索"
-examples_ar:
-  - "استخدم البحث المتجهي بـ Faiss لهذه المهمة"
-  - "ساعدني في تطبيق البحث المتجهي بـ Faiss على مشروعي الحالي"
 ---
 
 # FAISS - Efficient Similarity Search

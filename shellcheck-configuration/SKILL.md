@@ -1,6 +1,5 @@
 ---
 name: shellcheck-configuration
-name_ar: "تهيئة ShellCheck"
 description: >-
   Master ShellCheck static analysis configuration and usage for shell script
   quality. Use when setting up linting infrastructure, fixing code issues, or
@@ -11,7 +10,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - shellcheck
   - configuration
@@ -19,15 +17,11 @@ examples:
   - Use shellcheck configuration for this task
   - Help me apply shellcheck configuration to my current project
 name_zh: "ShellCheck 配置与使用"
-description_ar: "إتقان تهيئة التحليل الساكن ShellCheck واستخدامه لجودة نصوص shell. استخدمه عند إعداد بنية اللينت أو إصلاح مشكلات الشيفرة أو ضمان قابلية نقل النصوص."
 description_zh: >-
   指导配置和使用 ShellCheck 静态分析来提升 Shell 脚本质量，涵盖 CI/CD 集成、错误码解读、按目标 Shell 配置规则、误报抑制和可移植性检查。
 examples_zh:
   - "给项目配置 ShellCheck，让 CI 在合并前检查所有 shell 脚本"
   - "这条 ShellCheck 警告是什么意思，应该怎么修复"
-examples_ar:
-  - "استخدم تهيئة ShellCheck لهذه المهمة"
-  - "ساعدني في تطبيق تهيئة ShellCheck على مشروعي الحالي"
 ---
 
 # ShellCheck Configuration and Static Analysis

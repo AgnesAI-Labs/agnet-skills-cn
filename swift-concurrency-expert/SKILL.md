@@ -1,6 +1,5 @@
 ---
 name: swift-concurrency-expert
-name_ar: "خبير تزامن Swift"
 description: >-
   Diagnoses and fixes Swift concurrency problems: data-race-safety errors in the
   Swift 6 language mode, actor isolation, Sendable, moving work off the main
@@ -17,7 +16,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - swift
   - concurrency
@@ -28,15 +26,11 @@ examples:
   - Use swift concurrency expert for this task
   - Help me apply swift concurrency expert to my current project
 name_zh: "Swift 并发诊断"
-description_ar: "يشخّص ويصلح مشكلات التزامن في Swift: أخطاء أمان سباقات البيانات في وضع لغة Swift 6، وعزل actor، وSendable، ونقل العمل من main actor، وتغليف واجهات callback في دوال async. يقرأ إعدادات بناء الهدف أولًا، لأن العزل الافتراضي وميزات \"التزامن السهل\" في Swift 6.2 تغيّر معنى الشيفرة نفسها. استخدمه عندما يقول المستخدم \"أصلح أخطاء التزامن هذه في Swift 6\" أو \"sending risks causing data races\" أو \"not concurrency-safe\" أو \"رحّل إلى Swift 6\" أو \"اجعل هذا Sendable\" أو \"هل يجب أن يكون هذا actor\" أو \"@MainActor في كل مكان\"، أو يطلب مراجعة شيفرة async/await."
 description_zh: >-
   诊断并修复 Swift 6 并发问题，包括数据竞争安全报错、actor 隔离、Sendable、主线程任务迁移和把回调 API 封装为 async 函数，并结合构建设置给出最小改动方案。
 examples_zh:
   - "帮我修复这些 Swift 6 报出的 sending risks causing data races 错误"
   - "这个共享缓存有数据竞争，改写成线程安全的 actor"
-examples_ar:
-  - "استخدم خبير تزامن Swift لهذه المهمة"
-  - "ساعدني في تطبيق خبير تزامن Swift على مشروعي الحالي"
 ---
 
 # Swift Concurrency Expert

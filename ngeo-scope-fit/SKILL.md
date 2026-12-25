@@ -1,6 +1,5 @@
 ---
 name: "ngeo-scope-fit"
-name_ar: "ملاءمة النطاق في Nature Geoscience"
 description: >-
   Use when deciding whether an Earth-science result clears Nature Geoscience's broad-interest, cross-disciplinary Earth-system gate, or whether it belongs in a community journal such as JGR, GRL, or Communications Earth & Environment. Diagnoses venue fit; does not write or frame the result.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ngeo
   - scope
@@ -18,14 +16,10 @@ examples:
   - Use ngeo scope fit for this task
   - Help me apply ngeo scope fit to my current project
 name_zh: "《Nature Geoscience》范围匹配"
-description_ar: "استخدمه عند تقرير ما إذا كانت نتيجة في علوم الأرض تجتاز بوابة الاهتمام الواسع ونظام الأرض عبر التخصصات في Nature Geoscience، أو تنتمي إلى مجلة مجتمعية مثل JGR أو GRL أو Communications Earth & Environment. يشخّص ملاءمة المنصة؛ ولا يكتب النتيجة أو يؤطّرها."
 description_zh: "判断地球科学成果能否通过 Nature Geoscience 的“广泛兴趣加跨学科地球系统”双门槛，还是更适合 JGR、GRL 或 Communications Earth & Environment 等社区期刊。技能用两条测试做选刊诊断，适合动笔做图前先定去向。"
 examples_zh:
   - "我的火山学研究有没有达到 Nature Geoscience 的广泛兴趣门槛，还是投 JGR？"
   - "帮我判断这项纯模型的地球科学成果够不够 Nature Geoscience 的范围要求"
-examples_ar:
-  - "استخدم ملاءمة النطاق في Nature Geoscience لهذه المهمة"
-  - "ساعدني في تطبيق ملاءمة النطاق في Nature Geoscience على مشروعي الحالي"
 ---
 
 # Nature Geoscience Scope Fit (ngeo-scope-fit)

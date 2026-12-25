@@ -1,14 +1,11 @@
 ---
 name: agh-plugin-builder
-name_ar: "باني إضافات AGH"
 name_zh: AGH 插件制作
-description_ar: "باني إضافات عام الغرض لـ Agnes Harness (AGH / Agnes Code)، يغطي إنشاء الإضافات، وترحيل نماذج HTML الأولية، والتخصيص، واستكشاف الأخطاء. يُستخدم عند بناء إضافات AGH، أو مناضد العمل، أو أدوات سطح المكتب، أو لوحات المعلومات، أو تحويل HTML إلى إضافات، أو إصلاح الإضافات القائمة."
 description: General-purpose plugin builder for Agnes Harness (AGH / Agnes Code), covering plugin creation, HTML prototype migration, customization, and troubleshooting. Use when building AGH plugins, workbenches, desktop tools, dashboards, converting HTML into plugins, or fixing existing plugins.
 description_zh: 面向 Agnes Harness（AGH / AgnesCode）的通用插件制作、HTML 原型迁移、定制与故障修复。用户要求创建 AGH 插件、工作台、桌面工具、数据看板、将 HTML 转成插件或优化现有插件时使用。仅要求普通网页或独立 HTML 时不自动安装插件；木塔千年固定案例优先使用对应专属 Skill（若已安装）。
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 author: agnes
 version: "0.3.2"
 tags:
@@ -25,10 +22,6 @@ examples_zh:
   - "创建一个用来查看本地日志的 AGH 工作台插件"
   - "把这个独立 HTML 页面迁移成 AGH 插件"
   - "排查并修复现有 AGH 插件的布局和资源加载问题"
-examples_ar:
-  - "ابنِ إضافة منضدة عمل AGH لفحص السجلات المحلية"
-  - "رحّل صفحة HTML المستقلة هذه إلى إضافة AGH"
-  - "أصلح مشكلات التخطيط وتحميل الأصول في إضافة AGH قائمة"
 ---
 
 # AGH 插件制作（v0.3.2）

@@ -1,6 +1,5 @@
 ---
 name: "implementing-ot-incident-response-playbook"
-name_ar: "دليل استجابة حوادث OT"
 description: >-
   'Develops OT-specific incident response playbooks using a SANS PICERL-based Python engine that classifies incident severity (safety, process, access, recon) and coordinates IT SOC, OT engineering, and plant operations, aligned with IEC 62443 and NIST SP 800-82. Use when building ICS/SCADA incident response procedures for the first time, preparing for OT ransomware scenarios, or aligning IR with IEC 62443/NERC CIP reporting requirements. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - ot
   - incident
@@ -19,14 +17,10 @@ examples:
   - Use implementing ot incident response playbook for this task
   - Help me apply implementing ot incident response playbook to my current project
 name_zh: "OT 事件响应预案"
-description_ar: "يطور أدلة استجابة للحوادث خاصة بـ OT باستخدام محرك Python قائم على SANS PICERL يصنف شدة الحادث (السلامة، العملية، الوصول، الاستطلاع) وينسق بين SOC الخاص بـ IT وهندسة OT وعمليات المصنع، بما يتوافق مع IEC 62443 وNIST SP 800-82. يُستخدم عند بناء إجراءات استجابة حوادث ICS/SCADA للمرة الأولى، أو الاستعداد لسيناريوهات فدية OT، أو مواءمة الاستجابة للحوادث مع متطلبات الإبلاغ في IEC 62443/NERC CIP."
 description_zh: "基于 SANS PICERL 编写 OT 专用事件响应预案，用 Python 引擎按安全、工艺、访问、侦察等维度判定事件严重级，协调 IT SOC、OT 工程和工厂运营，对齐 IEC 62443 与 NIST SP 800-82。"
 examples_zh:
   - "帮我写一份 OT/SCADA 事件响应预案，贴合 IEC 62443 和 NIST SP 800-82"
   - "勒索软件袭击工厂时 IT SOC 和工艺工程师各自的处置流程该怎么衔接？"
-examples_ar:
-  - "استخدم دليل استجابة حوادث OT لهذه المهمة"
-  - "ساعدني في تطبيق دليل استجابة حوادث OT على مشروعي الحالي"
 ---
 
 # Implementing OT Incident Response Playbook

@@ -1,6 +1,5 @@
 ---
 name: defi-protocol-templates
-name_ar: "قوالب بروتوكولات DeFi"
 description: >-
   Implement DeFi protocols with production-ready templates for staking, AMMs,
   governance, and flash loans. Use when building decentralized finance
@@ -11,7 +10,6 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - defi
   - protocol
@@ -20,15 +18,11 @@ examples:
   - Use defi protocol templates for this task
   - Help me apply defi protocol templates to my current project
 name_zh: "DeFi 协议模板"
-description_ar: "نفّذ بروتوكولات DeFi بقوالب جاهزة للإنتاج للتخزين المالي وAMMs والحوكمة والقروض الخاطفة. استخدمها عند بناء تطبيقات التمويل اللامركزي أو بروتوكولات العقود الذكية."
 description_zh: >-
   提供质押、AMM、治理和闪电贷等常见 DeFi 协议的生产级智能合约模板，适合构建去中心化金融应用和智能合约协议时参考和复用。
 examples_zh:
   - "帮我照着模板写一个带奖励分配的质押合约。"
   - "我要实现一个简单的 AMM 和一个治理代币系统，有什么现成模板可用？"
-examples_ar:
-  - "استخدم قوالب بروتوكولات DeFi لهذه المهمة"
-  - "ساعدني في تطبيق قوالب بروتوكولات DeFi على مشروعي الحالي"
 ---
 
 # DeFi Protocol Templates

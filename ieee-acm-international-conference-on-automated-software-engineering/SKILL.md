@@ -1,6 +1,5 @@
 ---
 name: "ieee-acm-international-conference-on-automated-software-engineering"
-name_ar: "مؤتمر ASE"
 description: >-
   Use when targeting IEEE/ACM International Conference on Automated Software Engineering (ASE) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for automated software engineering.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ieee
   - acm
@@ -22,14 +20,10 @@ examples:
   - Use ieee acm international conference on automated software engineering for this task
   - Help me apply ieee acm international conference on automated software engineering to my current project
 name_zh: "ASE 投稿适配"
-description_ar: "استخدمه عند الاستهداف لمؤتمر IEEE/ACM International Conference on Automated Software Engineering (ASE) أو عند تحديد ما إذا كانت مخطوطة علوم حاسوب تناسب هذه المنصة. يرمّز ملاءمة المؤتمر وتأطيره ومعيار الأدلة وفحوص دورة التقديم وموقف الرد ومخاطر الرفض المكتبي لهندسة البرمجيات المؤتمتة."
 description_zh: "判断软件工程论文是否适合投 IEEE/ACM 自动化软件工程会议（ASE），涵盖程序分析、测试、修复、合成与 AI 辅助开发，并给出贡献框架、证据门槛、投稿周期核查、审稿回复策略和直接拒稿风险。"
 examples_zh:
   - "我的程序修复论文适合投 ASE 吗？帮我评估一下匹配度"
   - "按 ASE 的证据标准看看这篇测试合成论文还缺什么实验"
-examples_ar:
-  - "استخدم مؤتمر ASE لهذه المهمة"
-  - "ساعدني في تطبيق مؤتمر ASE على مشروعي الحالي"
 ---
 
 # IEEE/ACM International Conference on Automated Software Engineering (ASE)

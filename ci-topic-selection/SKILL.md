@@ -1,6 +1,5 @@
 ---
 name: "ci-topic-selection"
-name_ar: "اختيار موضوع CI"
 description: >-
   Use when deciding whether a project fits Critical Inquiry (CI) and which format to target. CI is the leading interdisciplinary journal of criticism and theory in the arts and humanities, associated with no single school and tied to no single discipline; the test is a theoretical intervention with stakes beyond one field, not subfield novelty or a competent close reading alone. Helps frame the project; it does not gather sources.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ci
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use ci topic selection for this task
   - Help me apply ci topic selection to my current project
 name_zh: "《Critical Inquiry》选题定位"
-description_ar: "تُستخدم عند تقرير ما إذا كان مشروع يناسب Critical Inquiry (CI) وأي تنسيق يستهدف. CI المجلة الرائدة متعددة التخصصات للنقد والنظرية في الفنون والعلوم الإنسانية، غير مرتبطة بمدرسة واحدة ولا بتخصص واحد؛ المعيار تدخل نظري برهانات خارج حقل واحد، لا جدة في حقل فرعي أو قراءة قريبة كفؤة وحدها. تساعد في تأطير المشروع؛ ولا تجمع المصادر."
 description_zh: "判断项目是否适合 Critical Inquiry 并确定投稿体裁：该刊是艺术与人文学科批评理论的跨学科旗舰，不隶属任何学派或学科，通过标准是跨越单一领域的理论介入，而不是子领域的新颖性或单纯细读。"
 examples_zh:
   - "这个研究够不够投 Critical Inquiry，还是只适合专业期刊？"
   - "我想投 Critical Inquiry，先帮我判断选 Article 还是 Critical Response 体裁"
-examples_ar:
-  - "استخدم اختيار موضوع CI لهذه المهمة"
-  - "ساعدني في تطبيق اختيار موضوع CI على مشروعي الحالي"
 ---
 
 # Topic Selection & Fit (ci-topic-selection)

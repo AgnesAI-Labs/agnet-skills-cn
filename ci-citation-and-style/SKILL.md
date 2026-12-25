@@ -1,6 +1,5 @@
 ---
 name: "ci-citation-and-style"
-name_ar: "استشهادات وأسلوب CI"
 description: >-
   Use to format a Critical Inquiry (CI) essay's references and figures to journal standard — Chicago Manual of Style (17th ed.) footnotes numbered consecutively, no works-cited list, with all bibliographical information carried in the notes (and counted toward the word limit), plus images supplied as separate 300 ppi JPEG/TIFF with author-secured permissions. Formats the apparatus; it does not write the argument.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ci
   - citation
@@ -18,14 +16,10 @@ examples:
   - Use ci citation and style for this task
   - Help me apply ci citation and style to my current project
 name_zh: "《Critical Inquiry》引文与格式"
-description_ar: "تُستخدم لتنسيق مراجع ورسوم مقال Critical Inquiry (CI) وفق معيار المجلة — حواشٍ سفلية بأسلوب Chicago Manual of Style (الطبعة 17) مرقمة تسلسليًا، بلا قائمة أعمال مستشهد بها، مع حمل كل المعلومات الببليوغرافية في الحواشي (وتُحتسب ضمن حد الكلمات)، إضافة إلى صور مقدمة كملفات JPEG/TIFF منفصلة بدقة 300 ppi مع أذونات يضمنها المؤلف. ينسّق الأجهزة؛ ولا يكتب الحجة."
 description_zh: "按 Critical Inquiry 规范和 Chicago Manual of Style 第 17 版整理脚注与图像：连续编号脚注、不设参考文献列表、所有书目信息放在注释中并计入字数，图片另交 300 ppi 的 JPEG/TIFF 且由作者取得授权。"
 examples_zh:
   - "帮我把 Critical Inquiry 稿件的引用改成 Chicago 第 17 版连续编号脚注"
   - "CI 不设参考文献列表，我的书目信息怎么放进脚注并统计字数？"
-examples_ar:
-  - "استخدم استشهادات وأسلوب CI لهذه المهمة"
-  - "ساعدني في تطبيق استشهادات وأسلوب CI على مشروعي الحالي"
 ---
 
 # Citation & Style (ci-citation-and-style)

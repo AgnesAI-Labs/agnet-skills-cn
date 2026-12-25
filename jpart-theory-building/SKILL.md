@@ -1,6 +1,5 @@
 ---
 name: "jpart-theory-building"
-name_ar: "بناء النظرية في JPART"
 description: >-
   Use when building the theoretical argument of a Journal of Public Administration Research and Theory (JPART) manuscript into a public-management contribution. JPART's defining demand is theory — its abstract template asks for the theoretical approach first and the implications for theory last. Structures the argument; it does not run analyses.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jpart
   - theory
@@ -17,14 +15,10 @@ examples:
   - Use jpart theory building for this task
   - Help me apply jpart theory building to my current project
 name_zh: "《Journal of Public Administration Research and Theory》理论构建"
-description_ar: "استخدم هذه المهارة عند بناء الحجة النظرية لمخطوطة في Journal of Public Administration Research and Theory (JPART) لتصبح مساهمة في الإدارة العامة. المطلب الجوهري لـ JPART هو النظرية — إذ يطلب قالب الملخص المقاربة النظرية أولاً والآثار النظرية أخيراً. تهيكل الحجة؛ ولا تجري التحليلات."
 description_zh: "把 JPART 稿件的实证结果提升为公共管理理论贡献：明确构念、机制、边界条件与可观察含义，并按该刊摘要模板先讲理论路径、最后落到理论启示。"
 examples_zh:
   - "审稿人说我的 JPART 稿件是找不到理论的发现，帮我补理论框架"
   - "按 JPART 摘要模板重写理论路径和理论启示"
-examples_ar:
-  - "استخدم بناء النظرية في JPART لهذه المهمة"
-  - "ساعدني في تطبيق بناء النظرية في JPART على مشروعي الحالي"
 ---
 
 # Theory Building (jpart-theory-building)

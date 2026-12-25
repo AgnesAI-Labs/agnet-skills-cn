@@ -1,6 +1,5 @@
 ---
 name: ssh
-name_ar: "SSH"
 description: >-
   OpenSSH gives encrypted remote login, file transfer and port forwarding
   between machines. Use when a user asks to connect to a remote server, generate
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - ssh
   - remote
@@ -24,15 +22,11 @@ examples:
   - Use ssh for this task
   - Help me apply ssh to my current project
 name_zh: "OpenSSH 远程连接"
-description_ar: "يوفر OpenSSH تسجيل دخول عن بُعد مشفّرًا ونقل ملفات وتوجيه منافذ بين الأجهزة. استخدمه عندما يطلب المستخدم الاتصال بخادم بعيد، أو توليد مفاتيح SSH أو تثبيتها، أو كتابة ~/.ssh/config، أو الوصول إلى مضيفات عبر bastion باستخدام ProxyJump، أو إنشاء أنفاق محلية أو بعيدة أو SOCKS، أو تقوية sshd، أو إصلاح أخطاء permission denied ومفاتيح المضيف."
 description_zh: >-
   OpenSSH 提供加密远程登录、文件传输和端口转发。覆盖密钥生成与配置、~/.ssh/config 编写、ProxyJump 堡垒机跳转、本地与远程及 SOCKS 隧道、sshd 加固以及权限拒绝和主机密钥错误排查。
 examples_zh:
   - "帮我写 ~/.ssh/config，通过堡垒机 ProxyJump 连接内网数据库服务器"
   - "新服务器要加固 sshd 配置，但别让我把自己锁在外面"
-examples_ar:
-  - "استخدم SSH لهذه المهمة"
-  - "ساعدني في تطبيق SSH على مشروعي الحالي"
 ---
 
 # SSH

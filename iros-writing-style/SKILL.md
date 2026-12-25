@@ -1,6 +1,5 @@
 ---
 name: "iros-writing-style"
-name_ar: "أسلوب كتابة IROS"
 description: >-
   Use when revising an IROS paper for a task-first opening, an integrated-system narrative, the references-counted-in page budget with no supplementary PDF, double-anonymous wording, demo-speak-to-numbers rewrites, and figure-first structure that carries the argument in the body for embodied-systems reviewers.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - iros
   - style
@@ -17,14 +15,10 @@ examples:
   - Use iros writing style for this task
   - Help me apply iros writing style to my current project
 name_zh: "IROS 写作风格"
-description_ar: "استخدم عند تنقيح ورقة IROS لافتتاحية تبدأ بالمهمة، وسرد نظام متكامل، وميزانية صفحات تُحتسب فيها المراجع دون ملف PDF تكميلي، وصياغة مزدوجة التعمية، وإعادة كتابة خطاب العرض إلى أرقام، وبنية تبدأ بالأشكال تحمل الحجة في المتن لمراجعي الأنظمة المتجسدة."
 description_zh: "按 IROS 的写作偏好修改论文：开头直入机器人任务和具身约束，用集成系统而非单点模块的叙事，把参考文献计入页数且没有补充 PDF，保持双盲措辞，把演示口吻改写成数字支撑的陈述，并用图表优先的结构承载论证。"
 examples_zh:
   - "帮我改写 IROS 论文开头，把机器人平台、任务和物理难点放到第一段"
   - "审稿人说我写得太像产品演示，帮我把这些效果描述改成有数字支撑的表述"
-examples_ar:
-  - "استخدم أسلوب كتابة IROS لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب كتابة IROS على مشروعي الحالي"
 ---
 
 # IROS Writing Style

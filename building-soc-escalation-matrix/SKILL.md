@@ -1,6 +1,5 @@
 ---
 name: "building-soc-escalation-matrix"
-name_ar: "مصفوفة تصعيد SOC"
 description: >-
   Build a structured SOC escalation matrix defining severity tiers, response SLAs, tiered escalation paths, and notification procedures for security incidents, using context-driven criteria that combine business risk, asset criticality, and data sensitivity. Use when designing or revising how a SOC triages and escalates incidents across analyst tiers.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - soc
   - escalation
@@ -18,14 +16,10 @@ examples:
   - Use building soc escalation matrix for this task
   - Help me apply building soc escalation matrix to my current project
 name_zh: "SOC 事件升级矩阵"
-description_ar: "بناء مصفوفة تصعيد SOC منظمة تحدد مستويات الخطورة واتفاقيات مستوى استجابة (SLAs) ومسارات تصعيد متدرجة وإجراءات إشعار للحوادث الأمنية، باستخدام معايير سياقية تجمع مخاطر العمل وأهمية الأصل وحساسية البيانات. تُستخدم عند تصميم أو مراجعة كيفية فرز SOC للحوادث وتصعيدها عبر مستويات المحللين."
 description_zh: "为安全运营中心制定结构化的升级矩阵，定义严重级别、响应 SLA、分级升级路径和通知流程，并结合业务风险、资产关键性和数据敏感性做上下文驱动的研判。"
 examples_zh:
   - "帮我们 SOC 设计一套 P1 到 P4 的升级矩阵，明确各级响应时限和升级路径"
   - "现有升级规则只看告警严重度，帮我改成结合资产重要性和数据敏感性的矩阵"
-examples_ar:
-  - "استخدم مصفوفة تصعيد SOC لهذه المهمة"
-  - "ساعدني في تطبيق مصفوفة تصعيد SOC على مشروعي الحالي"
 ---
 
 # Building SOC Escalation Matrix

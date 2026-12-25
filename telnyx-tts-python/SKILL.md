@@ -1,6 +1,5 @@
 ---
 name: "telnyx-tts-python"
-name_ar: "تحويل النص إلى كلام"
 description: >-
   Generate speech from text using Telnyx and third-party TTS providers (AWS, Azure, ElevenLabs, MiniMax, Resemble, Rime, xAI). Returns base64-encoded audio or a binary stream. Also lists available voices per provider.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - tts
@@ -18,14 +16,10 @@ examples:
   - Use telnyx tts python for this task
   - Help me apply telnyx tts python to my current project
 name_zh: "Telnyx 文本转语音（Python）"
-description_ar: "ولّد كلامًا من نص باستخدام Telnyx ومزوّدي TTS من الطرف الثالث (AWS وAzure وElevenLabs وMiniMax وResemble وRime وxAI). يعيد صوتًا مرمّزًا بـ base64 أو تدفقًا ثنائيًا. يعرض أيضًا الأصوات المتاحة لكل مزوّد."
 description_zh: "用 Python SDK 调用 Telnyx 文本转语音接口，可选用 Telnyx 或 AWS、Azure、ElevenLabs、MiniMax、Resemble、Rime、xAI 等服务商生成语音，返回 base64 音频或二进制流，并可列出各服务商音色。"
 examples_zh:
   - "用 Python 调 Telnyx 文本转语音生成一段中文语音并返回 base64 音频"
   - "列出 ElevenLabs 在 Telnyx 上可用的语音音色"
-examples_ar:
-  - "استخدم تحويل النص إلى كلام لهذه المهمة"
-  - "ساعدني في تطبيق تحويل النص إلى كلام على مشروعي الحالي"
 ---
 
 # Telnyx Text-to-Speech - Python

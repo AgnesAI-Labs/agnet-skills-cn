@@ -1,6 +1,5 @@
 ---
 name: "hri-camera-ready"
-name_ar: "نسخة HRI النهائية"
 description: >-
   Use when preparing the camera-ready of an accepted ACM/IEEE HRI paper — de-anonymizing systematically, completing ACM+IEEE dual-publication metadata (CCS concepts, ORCID, rights/eRights form), delivering every rebuttal promise within the 8-page budget, finalizing the video and de-anonymized archive, and passing production checks.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - hri
   - camera
@@ -18,14 +16,10 @@ examples:
   - Use hri camera ready for this task
   - Help me apply hri camera ready to my current project
 name_zh: "ACM/IEEE HRI 最终版准备"
-description_ar: "استخدمه عند إعداد النسخة النهائية لورقة مقبولة في ACM/IEEE HRI — إزالة التعمية بشكل منهجي، وإكمال البيانات الوصفية للنشر المزدوج ACM+IEEE (مفاهيم CCS وORCID ونموذج الحقوق/eRights)، وتنفيذ كل وعد في الرد ضمن ميزانية 8 صفحات، وإنهاء الفيديو والأرشيف منزوع التعمية، واجتياز فحوص الإنتاج."
 description_zh: "准备 ACM/IEEE HRI 录用论文的最终版：系统恢复作者身份、补齐 ACM+IEEE 双出版元数据（CCS 分类、ORCID、版权表）、在 8 页预算内兑现审稿回复承诺、定稿视频与去匿名归档并通过出版检查。"
 examples_zh:
   - "HRI 论文录用了，帮我列出 camera-ready 的去匿名和 ACM/IEEE 元数据补全清单"
   - "rebuttal 时答应补充的分析要放进 HRI 8 页最终版，帮我安排篇幅和改动"
-examples_ar:
-  - "استخدم نسخة HRI النهائية لهذه المهمة"
-  - "ساعدني في تطبيق نسخة HRI النهائية على مشروعي الحالي"
 ---
 
 # HRI Camera-Ready

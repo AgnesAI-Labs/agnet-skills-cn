@@ -1,23 +1,17 @@
 ---
 name: msgraph-sdk
-name_ar: "Microsoft Graph SDK"
 name_zh: "Microsoft Graph SDK"
-description_ar: "ادمج Microsoft Graph SDK في أي مشروع — .NET أو TypeScript/JavaScript أو Python. يغطي أنماط المصادقة (بيانات اعتماد العميل، OBO، الهوية المُدارة)، وإعداد SDK، واستدعاء واجهات Graph، والدفعات، واستعلامات delta، وإشعارات التغيير، والتحديد، ونطاقات الأذونات. استخدمه عند الوصول إلى بيانات Microsoft 365 (المستخدمون، البريد، التقويم، Teams، الملفات، SharePoint) من أي نوع تطبيق."
 description: Integrate Microsoft Graph SDK into any project — .NET, TypeScript/JavaScript, or Python. Covers auth patterns (client credentials, OBO, managed identity), SDK setup, calling Graph APIs, batching, delta queries, change notifications, throttling, and permission scopes. Use when accessing Microsoft 365 data (users, mail, calendar, Teams, files, SharePoint) from any application type.
 description_zh: "把 Microsoft Graph SDK 集成进 .NET、TypeScript 或 Python 项目：认证模式（客户端凭据、OBO、托管标识）、调用 Graph API、批量、delta 查询、变更通知、限流与权限范围。访问 M365 数据时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 examples:
   - "Read user mailboxes via Microsoft Graph"
   - "Implement delta queries for contacts"
 examples_zh:
   - "用 Graph 读取用户邮箱"
   - "给联系人实现 delta 增量查询"
-examples_ar:
-  - "اقرأ علب بريد المستخدمين عبر Microsoft Graph"
-  - "نفّذ استعلامات delta لجهات الاتصال"
 author: GitHub
 version: 1.0.0
 tags:

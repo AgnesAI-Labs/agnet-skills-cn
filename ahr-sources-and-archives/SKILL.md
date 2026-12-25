@@ -1,6 +1,5 @@
 ---
 name: "ahr-sources-and-archives"
-name_ar: "المصادر والأرشيفات AHR"
 description: >-
   Use when handling primary sources and archives for an American Historical Review (AHR) manuscript — distinguishing primary from secondary, criticizing sources, citing manuscripts and collections in Chicago notes, and clearing image permissions. The AHR judges history on the quality and criticism of its evidence. Strengthens source work; it does not invent archival material.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ahr
   - sources
@@ -18,14 +16,10 @@ examples:
   - Use ahr sources and archives for this task
   - Help me apply ahr sources and archives to my current project
 name_zh: "《The American Historical Review》史料与档案"
-description_ar: "يُستخدم عند التعامل مع المصادر الأولية والأرشيفات لمخطوطة American Historical Review (AHR) — تمييز الأولي من الثانوي، ونقد المصادر، والاستشهاد بالمخطوطات والمجموعات في حواشي شيكاغو، وتخليص أذونات الصور. تحكم AHR على التاريخ بجودة أدلته ونقدها. يقوّي عمل المصادر؛ ولا يختلق مواد أرشيفية."
 description_zh: "处理《The American Historical Review》（AHR）稿件的一手史料与档案工作：区分一手与二手材料、开展史料批判、按 Chicago 注释著录手稿与馆藏并说明来源，同时管理图片授权与再现许可。"
 examples_zh:
   - "这篇 AHR 稿件该怎样做史料批判并引用档案馆藏号？"
   - "论文要用档案馆照片，版权和图片授权该怎么处理？"
-examples_ar:
-  - "استخدم المصادر والأرشيفات AHR لهذه المهمة"
-  - "ساعدني في تطبيق المصادر والأرشيفات AHR على مشروعي الحالي"
 ---
 
 # Sources & Archives (ahr-sources-and-archives)

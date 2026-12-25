@@ -1,6 +1,5 @@
 ---
 name: d3
-name_ar: "D3.js"
 description: >-
   Assists with building custom interactive data visualizations using D3.js. Use
   when creating charts, graphs, maps, force layouts, or hierarchical diagrams
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - d3
   - data-visualization
@@ -24,15 +22,11 @@ examples:
   - Use d3 for this task
   - Help me apply d3 to my current project
 name_zh: "D3.js 数据可视化"
-description_ar: "يساعد في بناء تصورات بيانات تفاعلية مخصصة باستخدام D3.js. استخدمه عند إنشاء مخططات ورسوم وخرائط وتخطيطات قوى أو مخططات هرمية تتطلب تحكماً دقيقاً يتجاوز ما توفره مكتبات الرسم. كلمات التشغيل: d3، data visualization، chart، svg، scales، force graph، treemap، choropleth."
 description_zh: >-
   使用 D3.js 构建自定义交互式数据可视化，通过数据绑定 DOM、比例尺、坐标轴、地理投影、力导向布局和层级布局实现细粒度控制，可配合 React 使用。
 examples_zh:
   - "用 D3.js 做一个力导向的关系网络图，节点能拖拽高亮"
   - "写一个实时更新的多图表仪表板，用 D3 的 scale 和坐标轴"
-examples_ar:
-  - "استخدم D3.js لهذه المهمة"
-  - "ساعدني في تطبيق D3.js على مشروعي الحالي"
 ---
 
 # D3.js

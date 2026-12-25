@@ -1,6 +1,5 @@
 ---
 name: "atc-workflow"
-name_ar: "سير عمل ATC"
 description: >-
   Use when planning an ATC (ACM SIGOPS Annual Technical Conference, formerly USENIX ATC) campaign end to end — running the year backward from the 19 January 2027 deadline through the two review rounds, the 72-hour author response, conditional-acceptance shepherding, the post-acceptance artifact evaluation, and the ACM Open Access camera-ready for the June–July 2027 Rennes conference.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - atc
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use atc workflow for this task
   - Help me apply atc workflow to my current project
 name_zh: "ATC 投稿流程"
-description_ar: "يُستخدم عند تخطيط حملة ATC (ACM SIGOPS Annual Technical Conference، سابقًا USENIX ATC) من البداية إلى النهاية — بالرجوع من الموعد النهائي 19 يناير 2027 عبر جولتي المراجعة ورد المؤلفين خلال 72 ساعة ورعاية القبول المشروط وتقييم المصنوعات بعد القبول والنسخة النهائية لـ ACM Open Access لمؤتمر رين في يونيو–يوليو 2027."
 description_zh: "为 ATC 投稿做全流程倒排规划，从 2027 年 1 月 19 日截止往回经过两轮评审、72 小时作者答复、有条件录用 shepherd、录用后 artifact 评估到 6–7 月 Rennes 会议的终版准备。"
 examples_zh:
   - "帮我从 ATC 2027 的 1 月 19 日截止倒排整个投稿时间线"
   - "ATC 从投稿到 camera-ready 有哪些关键节点和后续流程？"
-examples_ar:
-  - "استخدم سير عمل ATC لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل ATC على مشروعي الحالي"
 ---
 
 # ATC Workflow

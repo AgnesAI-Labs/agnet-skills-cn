@@ -1,6 +1,5 @@
 ---
 name: "qe-writing-style"
-name_ar: "أسلوب الكتابة في QE"
 description: >-
   Use when polishing prose, abstract, and introduction for a Quantitative Economics (QE) manuscript so a quantitative method and its economic payoff land for a general-interest Econometric Society readership. Reflects QE house rules (no significance asterisks; report SEs/coverage sets). Polishes exposition; it does not change results or estimation.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - qe
   - style
@@ -17,14 +15,10 @@ examples:
   - Use qe writing style for this task
   - Help me apply qe writing style to my current project
 name_zh: "《Quantitative Economics》写作规范"
-description_ar: "استخدمها عند صقل النثر والملخص والمقدمة لمخطوطة في الاقتصاد الكمي (QE) بحيث تصل الطريقة الكمية وعائدها الاقتصادي لقراء Econometric Society العامين. تعكس قواعد دار QE (بلا نجوم دلالة؛ أبلغ عن الأخطاء المعيارية/مجموعات التغطية). تصقل العرض؛ ولا تغيّر النتائج أو التقدير."
 description_zh: "打磨《Quantitative Economics》（QE）稿件的摘要、引言和行文，让定量方法背后的经济问题与收益能被 Econometric Society 的广义读者读懂；遵循该刊不用星号、报告标准误和覆盖集、摘要不超过 150 词等体例。只改表达，不动结果和估计。"
 examples_zh:
   - "帮我把 QE 论文的引言改到第一页就能看出经济问题，而不是先讲估计量"
   - "QE 摘要不超过 150 词，帮我重写并去掉星号表述"
-examples_ar:
-  - "استخدم أسلوب الكتابة في QE لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب الكتابة في QE على مشروعي الحالي"
 ---
 
 # Writing Style (qe-writing-style)

@@ -1,6 +1,5 @@
 ---
 name: "hlr-thesis-and-contribution"
-name_ar: "أطروحة HLR ومساهمتها"
 description: >-
   Use when articulating the central legal claim and normative payoff of a Harvard Law Review (HLR) piece so it reads as an original contribution, not a doctrinal survey. Forges the thesis; it does not search for preemption (hlr-preemption-check) or build the argument's internal structure (hlr-argument-structure).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - hlr
   - thesis
@@ -18,14 +16,10 @@ examples:
   - Use hlr thesis and contribution for this task
   - Help me apply hlr thesis and contribution to my current project
 name_zh: "《Harvard Law Review》论点与贡献"
-description_ar: "استخدمه عند صياغة الادعاء القانوني المركزي والعائد المعياري لمقال في Harvard Law Review (HLR) ليُقرأ كمساهمة أصيلة لا كمسح عقائدي. يصوغ الأطروحة؛ ولا يبحث عن السبق (hlr-preemption-check) ولا يبني البنية الداخلية للحجة (hlr-argument-structure)."
 description_zh: "把哈佛法律评论选题打磨成原创、规范且有后果的法律主张，明确说出“论点是什么、为什么重要”，避免写成平铺直叙的教义综述，让读者一眼看到规范收益；不做查新或搭建论证结构。"
 examples_zh:
   - "我关于算法歧视的 HLR 文章只会描述法律现状，帮我提炼一句有规范力度和后果的核心主张"
   - "编辑问 so what，帮我把这篇法律的教义分析收束成可辩论的中心论点"
-examples_ar:
-  - "استخدم أطروحة HLR ومساهمتها لهذه المهمة"
-  - "ساعدني في تطبيق أطروحة HLR ومساهمتها على مشروعي الحالي"
 ---
 
 # Thesis and Contribution (hlr-thesis-and-contribution)

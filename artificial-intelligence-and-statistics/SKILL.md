@@ -1,6 +1,5 @@
 ---
 name: "artificial-intelligence-and-statistics"
-name_ar: "مؤتمر AISTATS"
 description: >-
   Use when targeting International Conference on Artificial Intelligence and Statistics (AISTATS) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for AI statistics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - artificial
   - intelligence
@@ -18,14 +16,10 @@ examples:
   - Use artificial intelligence and statistics for this task
   - Help me apply artificial intelligence and statistics to my current project
 name_zh: "AISTATS 会议匹配"
-description_ar: "يُستخدم عند استهداف International Conference on Artificial Intelligence and Statistics (AISTATS) أو تحديد ما إذا كانت مخطوطة علوم حاسوب تناسب هذا المنبر. يضم ملاءمة المؤتمر والتأطير ومعيار الأدلة وفحوصات دورة التقديم ونهج الرد ومخاطر الرفض المكتبي لإحصاءات الذكاء الاصطناعي."
 description_zh: "判断统计机器学习、概率建模、因果与统计推断或理论支撑方法的研究是否适合投 AISTATS：该会偏好统计学根基扎实、在推断或不确定性上优于纯系统新颖性的工作，并覆盖投稿周期核对、审稿回复策略和初审拒稿风险。"
 examples_zh:
   - "我的贝叶斯推断论文投 AISTATS 还是 ICML 更合适？"
   - "帮我判断这篇因果推断方法稿子是否符合 AISTATS 的统计学贡献标准"
-examples_ar:
-  - "استخدم مؤتمر AISTATS لهذه المهمة"
-  - "ساعدني في تطبيق مؤتمر AISTATS على مشروعي الحالي"
 ---
 
 # International Conference on Artificial Intelligence and Statistics (AISTATS)

@@ -1,6 +1,5 @@
 ---
 name: "jaar-review-process"
-name_ar: "عملية مراجعة JAAR"
 description: >-
   Use to understand how the Journal of the American Academy of Religion (JAAR) evaluates a manuscript — editor pre-screening for broad significance, double-blind review, a roughly 90% rejection rate, a months-long timeline, and a commissioned-only book-review section. Sets expectations and shapes the article to survive; it does not contact editors.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jaar
   - review
@@ -18,14 +16,10 @@ examples:
   - Use jaar review process for this task
   - Help me apply jaar review process to my current project
 name_zh: "《Journal of the American Academy of Religion》审稿流程"
-description_ar: "يُستخدم لفهم كيفية تقييم Journal of the American Academy of Religion (JAAR) للمخطوطة — فرز المحرر المسبق للأهمية الواسعة، والمراجعة مزدوجة التعمية، ومعدل رفض يقارب 90%، وجدول زمني يمتد شهوراً، وقسم مراجعة الكتب المطلوب بالتكليف فقط. يضبط التوقعات ويشكّل المقالة للصمود؛ ولا يتواصل مع المحررين."
 description_zh: "说明 JAAR 的稿件评审机制：编辑先筛选题的广泛意义，再进行双盲评审，拒稿率约 90%，审稿周期长达数月，书评栏目只接受约稿；帮助作者建立合理预期并让文章在早期关卡存活，不涉及联系编辑。"
 examples_zh:
   - "JAAR 的审稿要多久、拒稿率多高？帮我判断投稿前还要强化什么"
   - "我想给 JAAR 写书评，是直接投还是先联系编辑？"
-examples_ar:
-  - "استخدم عملية مراجعة JAAR لهذه المهمة"
-  - "ساعدني في تطبيق عملية مراجعة JAAR على مشروعي الحالي"
 ---
 
 # Review Process (jaar-review-process)

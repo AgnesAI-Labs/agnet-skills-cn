@@ -1,6 +1,5 @@
 ---
 name: "telnyx-voice-streaming-ruby"
-name_ar: "بث الصوت — Ruby SDK"
 description: >-
   Stream call audio in real-time, fork media to external destinations, and transcribe speech live. Use for real-time analytics and AI integrations. This skill provides Ruby SDK examples.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - voice
@@ -19,14 +17,10 @@ examples:
   - Use telnyx voice streaming ruby for this task
   - Help me apply telnyx voice streaming ruby to my current project
 name_zh: "Telnyx 语音流媒体（Ruby）"
-description_ar: "ابثّ صوت المكالمة في الوقت الفعلي، وفرّع الوسائط إلى وجهات خارجية، وفرّغ الكلام مباشرة. استخدمه للتحليلات الفورية وتكاملات الذكاء الاصطناعي. توفّر هذه المهارة أمثلة Ruby SDK."
 description_zh: "Ruby 集成 Telnyx 语音流接口，实时获取呼叫音频、分叉媒体至第三方服务并进行在线转写，适用于实时分析与 AI 应用。"
 examples_zh:
   - "Ruby 里怎么实时获取通话音频流"
   - "用 Ruby SDK 分叉媒体到外部地址并转写"
-examples_ar:
-  - "استخدم بث الصوت — Ruby SDK لهذه المهمة"
-  - "ساعدني في تطبيق بث الصوت — Ruby SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

@@ -1,6 +1,5 @@
 ---
 name: "auditing-kubernetes-rbac-privilege-escalation"
-name_ar: "تدقيق رفع صلاحيات RBAC في Kubernetes"
 description: >-
   Finds over-permissive RBAC roles and service-account token abuse paths in a Kubernetes cluster using kubectl auth can-i, rbac-police, kubectl-who-can, and rakkess, tracing which subjects can escalate toward cluster-admin. Use when reviewing who can escalate privileges in a cluster, hunting exploitable RoleBindings during an authorized review, or validating least privilege after an RBAC change. Keywords: RBAC, ClusterRoleBinding, service account token, auth can-i, rbac-police, escalate, bind, impersonate. Do not use for designing and applying hardened RBAC - use implementing-rbac-hardening-for-kubernetes.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - kubernetes
   - rbac
@@ -19,14 +17,10 @@ examples:
   - Use auditing kubernetes rbac privilege escalation for this task
   - Help me apply auditing kubernetes rbac privilege escalation to my current project
 name_zh: "Kubernetes RBAC 提权路径审计"
-description_ar: "يجد أدوار RBAC المفرطة في السماح ومسارات إساءة استخدام رموز حسابات الخدمة في عنقود Kubernetes باستخدام kubectl auth can-i وrbac-police وkubectl-who-can وrakkess، ويتتبع أي الكيانات يمكنها التصعيد نحو cluster-admin. يُستخدم عند مراجعة من يستطيع رفع الصلاحيات في عنقود، أو البحث عن RoleBindings قابلة للاستغلال أثناء مراجعة مصرح بها، أو التحقق من أقل صلاحية بعد تغيير RBAC. الكلمات المفتاحية: RBAC، ClusterRoleBinding، service account token، auth can-i، rbac-police، escalate، bind، impersonate. لا يُستخدم لتصميم وتطبيق RBAC المحصّن - استخدم implementing-rbac-hardening-for-kubernetes."
 description_zh: "用 kubectl auth can-i、rbac-police、kubectl-who-can 和 rakkess 找出 Kubernetes 集群中 RBAC 权限过大的角色和 ServiceAccount 令牌滥用路径，追踪哪些主体可以通过 escalate、bind、impersonate 等权限向 cluster-admin 提权。"
 examples_zh:
   - "用 kubectl auth can-i 和 rbac-police 查哪些 ServiceAccount 能通过 escalate 权限提权到 cluster-admin"
   - "用 rakkess 列出我有权访问的集群资源，找可利用的 bind 和 impersonate 路径"
-examples_ar:
-  - "استخدم تدقيق رفع صلاحيات RBAC في Kubernetes لهذه المهمة"
-  - "ساعدني في تطبيق تدقيق رفع صلاحيات RBAC في Kubernetes على مشروعي الحالي"
 ---
 # Auditing Kubernetes RBAC Privilege Escalation
 

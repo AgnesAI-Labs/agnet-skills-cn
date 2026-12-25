@@ -1,6 +1,5 @@
 ---
 name: pentagi
-name_ar: "PentAGI"
 description: >-
   PentAGI is a self-hosted, autonomous AI penetration-testing system: LLM agents
   plan and run security tools such as nmap and sqlmap inside sandboxed Docker
@@ -15,7 +14,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - pentagi
   - penetration-testing
@@ -26,15 +24,11 @@ examples:
   - Use pentagi for this task
   - Help me apply pentagi to my current project
 name_zh: "PentAGI 渗透测试"
-description_ar: "PentAGI نظام اختبار اختراق مستقل ذاتي الاستضافة بالذكاء الاصطناعي: وكلاء LLM يخططون ويشغّلون أدوات أمان مثل nmap وsqlmap داخل حاويات Docker معزولة ويكتبون تقرير ثغرات. استخدمه عندما يطلب المستخدم أتمتة الاختبار الأمني، أو إعداد اختبار اختراق مستقل، أو نشر ماسح ثغرات مدفوع بالذكاء الاصطناعي، أو بناء منصة اختبار أمني ذاتية الاستضافة، أو قيادة اختبارات الاختراق عبر PentAGI API. فقط للأنظمة المصرّح للمستخدم باختبارها."
 description_zh: >-
   PentAGI 是自托管的自主 AI 渗透测试平台，多智能体在隔离 Docker 容器中规划并运行 nmap、sqlmap 等安全工具，最终生成漏洞报告。适用于自动化安全测试、部署 AI 驱动的漏洞扫描平台或通过 API 触发授权渗透流程。
 examples_zh:
   - "用 Docker Compose 部署一套 PentAGI 对测试环境做授权扫描"
   - "通过 PentAGI API 从 CI 触发一次渗透测试流程"
-examples_ar:
-  - "استخدم PentAGI لهذه المهمة"
-  - "ساعدني في تطبيق PentAGI على مشروعي الحالي"
 ---
 
 # PentAGI

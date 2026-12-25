@@ -1,6 +1,5 @@
 ---
 name: "telnyx-messaging-hosted-python"
-name_ar: "المراسلة المستضافة — Python SDK"
 description: >-
   Set up hosted SMS numbers, toll-free verification, and RCS messaging. Use when migrating numbers or enabling rich messaging features. This skill provides Python SDK examples.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - messaging
@@ -19,14 +17,10 @@ examples:
   - Use telnyx messaging hosted python for this task
   - Help me apply telnyx messaging hosted python to my current project
 name_zh: "Telnyx 托管短信与 RCS 消息（Python）"
-description_ar: "أعدّ أرقام SMS المستضافة، والتحقق من الأرقام المجانية، ومراسلة RCS. استخدمه عند ترحيل الأرقام أو تفعيل ميزات المراسلة الغنية. توفّر هذه المهارة أمثلة Python SDK."
 description_zh: "通过 Telnyx Python SDK 配置托管短信（hosted SMS）号码、免费号码验证（toll-free verification）和 RCS 富消息，适用于号码迁移或开通富媒体消息，附带客户端初始化与 429/422/401 错误捕获。"
 examples_zh:
   - "用 Python SDK，帮我把现有托管短信号码迁到 Telnyx 并提交免费号码验证"
   - "用 Python SDK 开通 RCS 富消息并查看托管短信号码配置"
-examples_ar:
-  - "استخدم المراسلة المستضافة — Python SDK لهذه المهمة"
-  - "ساعدني في تطبيق المراسلة المستضافة — Python SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

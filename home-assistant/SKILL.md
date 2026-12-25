@@ -1,6 +1,5 @@
 ---
 name: home-assistant
-name_ar: "Home Assistant"
 description: >-
   Home Assistant is an open-source home automation server that controls lights,
   sensors, thermostats and other smart devices locally, without a cloud account.
@@ -15,7 +14,6 @@ license: Apache-2.0
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 tags:
   - home-automation
   - smart-home
@@ -26,15 +24,11 @@ examples:
   - Use home assistant for this task
   - Help me apply home assistant to my current project
 name_zh: "Home Assistant 智能家居"
-description_ar: "Home Assistant خادم أتمتة منزلية مفتوح المصدر يتحكم بالإضاءة والمستشعرات ومنظمات الحرارة والأجهزة الذكية الأخرى محليًا دون حساب سحابي. استخدمه عندما يطلب المستخدم تثبيت Home Assistant بـ Docker، أو تحرير configuration.yaml، أو كتابة أتمتة YAML أو تصحيحها، أو فحص الإعداد قبل إعادة التشغيل، أو استدعاء Home Assistant REST API أو WebSocket API برمز وصول طويل الأمد، أو قراءة سجل المستشعرات، أو تشغيل أوامر `ha` على Home Assistant OS."
 description_zh: >-
   Home Assistant 是本地运行的开源家庭自动化服务器，可控制灯光、传感器和温控器等设备；本技能涵盖 Docker 安装、configuration.yaml、YAML 自动化、REST 与 WebSocket API 和 ha 命令。
 examples_zh:
   - "帮我写一个 Home Assistant 自动化，冰箱温度过高时发通知"
   - "用 REST API 查询客厅温度传感器最近一小时的历史数据"
-examples_ar:
-  - "استخدم Home Assistant لهذه المهمة"
-  - "ساعدني في تطبيق Home Assistant على مشروعي الحالي"
 ---
 
 # Home Assistant — Local smart home control from the terminal

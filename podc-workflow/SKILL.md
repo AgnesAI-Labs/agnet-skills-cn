@@ -1,6 +1,5 @@
 ---
 name: "podc-workflow"
-name_ar: "سير عمل PODC"
 description: >-
   Use when planning an ACM PODC campaign end to end — running the single annual cycle backward from the February deadline through abstract registration, lightweight double-blind review, the late-April notification, the May camera-ready, and the arXiv full version — and coordinating the regular-paper-vs-Brief-Announcement decision along the way.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - podc
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use podc workflow for this task
   - Help me apply podc workflow to my current project
 name_zh: "PODC 项目流程"
-description_ar: "يُستخدم عند التخطيط لحملة ACM PODC من البداية للنهاية — تشغيل الدورة السنوية الواحدة بالعكس من موعد فبراير عبر تسجيل الملخص والمراجعة المزدوجة الخفيفة والإشعار في أواخر أبريل والنسخة النهائية في مايو والنسخة الكاملة على arXiv — وتنسيق قرار الورقة العادية مقابل الإعلان القصير على طول الطريق."
 description_zh: "全程规划 ACM PODC 投稿周期：从 2 月截稿倒推摘要注册、轻双盲评审、4 月底通知、5 月最终版到 arXiv 完整版，并在途中协调正式论文与 Brief Announcement 的选择。PODC 一年只有一轮，没有修改重投。"
 examples_zh:
   - "帮我按 2 月截稿倒排一份 PODC 投稿时间表"
   - "PODC 一年一轮，从摘要注册到 camera-ready 该怎么安排？"
-examples_ar:
-  - "استخدم سير عمل PODC لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل PODC على مشروعي الحالي"
 ---
 
 # PODC Workflow

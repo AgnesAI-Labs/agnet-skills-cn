@@ -1,6 +1,5 @@
 ---
 name: "amj-contribution-framing"
-name_ar: "تأطير الإسهام AMJ"
 description: >-
   Use when turning results into an explicit theoretical contribution for an Academy of Management Journal (AMJ) manuscript — the "what new theory do we learn?" statement and the discussion section. Frames the contribution and implications; it does not build the original theory (amj-theory-development) or run the analysis (amj-data-analysis).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - amj
   - contribution
@@ -18,14 +16,10 @@ examples:
   - Use amj contribution framing for this task
   - Help me apply amj contribution framing to my current project
 name_zh: "《Academy of Management Journal》贡献凝练"
-description_ar: "يُستخدم عند تحويل النتائج إلى إسهام نظري صريح لمخطوطة Academy of Management Journal (AMJ) — بيان «أي نظرية جديدة نتعلم؟» وقسم المناقشة. يؤطّر الإسهام والآثار؛ ولا يبني النظرية الأصلية (amj-theory-development) أو ينفّذ التحليل (amj-data-analysis)."
 description_zh: "把 AMJ 论文的研究结果转化为明确的理论贡献，回答「我们学到了什么新理论」并写好讨论部分，区分理论贡献与实践启示，避免讨论只复述发现。"
 examples_zh:
   - "结果都有了但讨论只会重复发现，帮我提炼 AMJ 要的理论贡献陈述"
   - "审稿人说我的贡献是增量式的，帮我重写讨论段落讲清新理论是什么"
-examples_ar:
-  - "استخدم تأطير الإسهام AMJ لهذه المهمة"
-  - "ساعدني في تطبيق تأطير الإسهام AMJ على مشروعي الحالي"
 ---
 
 # Contribution Framing & Discussion (amj-contribution-framing)

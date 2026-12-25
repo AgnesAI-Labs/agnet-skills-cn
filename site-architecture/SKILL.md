@@ -1,23 +1,17 @@
 ---
 name: site-architecture
-name_ar: "بنية الموقع"
 name_zh: "站点信息架构"
-description_ar: "عندما يريد المستخدم تخطيط موقع ويب أو إعادة هيكلته، أو يسأل عن الصفحات التي يحتاجها أو أين ينتمي شيء ما: التسلسل الهرمي، والتنقل، وبنية URL، والربط الداخلي، وبانيات المواقع والترحيل. ليس خرائط موقع XML (راجع seo-audit). للبيانات المنظمة، راجع schema."
 description: "When the user wants to plan or restructure a website, or asks which pages they need or where something belongs: hierarchy, navigation, URL structure, internal linking, website builders and migrations. Not XML sitemaps (see seo-audit). For structured data, see schema."
 description_zh: "规划或重构网站结构：页面层级、导航、URL 模式与内链，兼顾建站工具与迁移；不做 XML sitemap。要规划该有哪些页面、内容放哪时使用。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 examples:
   - "Restructure our docs site hierarchy"
   - "Which pages do we actually need?"
 examples_zh:
   - "重构一下我们文档站的层级"
   - "我们到底需要哪些页面？"
-examples_ar:
-  - "أعد هيكلة تسلسل موقع التوثيق لدينا"
-  - "أي الصفحات نحتاجها فعلاً؟"
 author: Corey Haines
 version: 2.1.3
 tags:

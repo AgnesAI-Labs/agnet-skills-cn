@@ -1,6 +1,5 @@
 ---
 name: "jole-replication-and-data-policy"
-name_ar: "سياسة التكرار والبيانات — JOLE"
 description: >-
   Use when assembling the data and code deposit for an accepted Journal of Labor Economics (JOLE) paper — the JOLE Dataverse Repository, the AER data-availability policy (adopted Feb 2009), and proprietary-data handling. Builds the replication package; it does not run analysis.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jole
   - replication
@@ -19,14 +17,10 @@ examples:
   - Use jole replication and data policy for this task
   - Help me apply jole replication and data policy to my current project
 name_zh: "《Journal of Labor Economics》复现与数据政策"
-description_ar: "استخدمها عند تجميع إيداع البيانات والكود لورقة مقبولة في Journal of Labor Economics (JOLE) — مستودع JOLE Dataverse، وسياسة توفر البيانات في AER (المعتمدة فبراير 2009)، والتعامل مع البيانات الاحتكارية. تبني حزمة التكرار؛ ولا تجري التحليل."
 description_zh: "为已录用的《Journal of Labor Economics》（JOLE）论文整理数据与代码存档：按 JOLE Dataverse 和该刊采用的 AER 数据可用性政策准备数据、程序和说明文档，并妥善处理专有或受限数据。"
 examples_zh:
   - "JOLE 论文刚录用，帮我把数据和程序按 JOLE Dataverse 要求打包并写给审稿人的复现说明"
   - "我的数据是从企业拿到的专有数据，按 JOLE 政策该怎么处理复现包和数据可获取性说明"
-examples_ar:
-  - "استخدم سياسة التكرار والبيانات — JOLE لهذه المهمة"
-  - "ساعدني في تطبيق سياسة التكرار والبيانات — JOLE على مشروعي الحالي"
 ---
 
 # Replication & Data Policy (jole-replication-and-data-policy)

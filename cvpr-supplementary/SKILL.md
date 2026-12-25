@@ -1,6 +1,5 @@
 ---
 name: "cvpr-supplementary"
-name_ar: "ملاحق CVPR"
 description: >-
   Use when deciding what belongs in a CVPR supplementary upload versus the 8-page body, covering the one-week-later supplement deadline, video and qualitative-result norms in computer vision, anonymous code packaging, the no-external-links rule, and keeping decision-critical evidence out of material reviewers may skip.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cvpr
   - supplementary
@@ -17,14 +15,10 @@ examples:
   - Use cvpr supplementary for this task
   - Help me apply cvpr supplementary to my current project
 name_zh: "CVPR 补充材料"
-description_ar: "استخدمه عند تقرير ما ينتمي إلى رفع ملحق CVPR مقابل المتن من 8 صفحات، ويغطي موعد الملحق بعد أسبوع، وأعراف الفيديو والنتائج النوعية في الرؤية الحاسوبية، وتغليف الكود المجهول، وقاعدة عدم وجود روابط خارجية، وإبقاء الأدلة الحاسمة للقرار بعيداً عن مواد قد يتخطاها المراجعون."
 description_zh: "决定 CVPR 的 8 页正文与补充材料各放什么：补充材料截稿晚一周，视觉评审更常查看视频和定性结果。技能帮助安排匿名代码和视频、守住无外链规则，并把决定录用与否的证据留在正文，避免放在审稿人可能不看的材料里。"
 examples_zh:
   - "CVPR 补充材料晚一周截稿，我的定性视频和额外消融该放补充还是正文？"
   - "帮我按 CVPR 规则整理匿名补充材料并检查是否违反外链禁令"
-examples_ar:
-  - "استخدم ملاحق CVPR لهذه المهمة"
-  - "ساعدني في تطبيق ملاحق CVPR على مشروعي الحالي"
 ---
 
 # CVPR Supplementary Material

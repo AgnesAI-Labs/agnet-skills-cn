@@ -1,6 +1,5 @@
 ---
 name: lowcode-tools-migration-skill
-name_ar: "ترحيل أدوات الاختبار منخفضة الكود"
 description: >-
   Migrate test automation from mabl, Testim, Momentic, QA Wolf, Functionize and
   other low-code or managed test services to TestMu AI (formerly LambdaTest) in
@@ -21,7 +20,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - lowcode
   - tools
@@ -31,15 +29,11 @@ examples:
   - Use lowcode tools migration skill for this task
   - Help me apply lowcode tools migration skill to my current project
 name_zh: "低代码测试迁移至 TestMu AI"
-description_ar: "رحّل أتمتة الاختبار من mabl وTestim وMomentic وQA Wolf وFunctionize وغيرها من خدمات الاختبار منخفضة الكود أو المُدارة إلى TestMu AI (سابقًا LambdaTest) بأي لغة أو إطار عمل. يغطي mabl (نشر CLI، تصدير Playwright)، وTestim (@testim/testim-cli، own-grid --host)، وMomentic (اختبارات YAML، momentic run)، وQA Wolf (مستودعات Playwright المملوكة للعميل)، وFunctionize (اختبارات سحابية قائمة على النماذج)، وملفات Selenium IDE ‎.side. استخدمه كلما أراد شخص نقل اختبارات أو تبديلها أو ترحيلها أو توجيهها من أدوات الاختبار منخفضة الكود والمُدارة إلى TestMu AI أو LambdaTest، أو سأل عن مكافئ TestMu أو LT:Options لميزة أو إعداد أو خيار CLI أو API من تلك الأدوات، أو ذكر mabl أو تصدير اختبارات mabl أو Testim أو testim-cli أو Momentic أو momentic run أو QA Wolf أو qawolf، أو أراد خطة ترحيل أو تقديرًا أو PR أو قائمة تحقق لمستودع يستخدم أدوات الاختبار منخفضة الكود والمُدارة، حتى دون كلمة ترحيل."
 description_zh: >-
   将 mabl、Testim、Momentic、QA Wolf、Functionize 等低代码或托管测试服务中的自动化测试迁移到 TestMu AI（原 LambdaTest），生成迁移计划并转换脚本。
 examples_zh:
   - "我们用的是 mabl，想把测试迁到 TestMu AI，先给个迁移计划"
   - "把 QA Wolf 里的 Playwright 测试仓库迁到 LambdaTest 要改哪些配置"
-examples_ar:
-  - "استخدم ترحيل أدوات الاختبار منخفضة الكود لهذه المهمة"
-  - "ساعدني في تطبيق ترحيل أدوات الاختبار منخفضة الكود على مشروعي الحالي"
 ---
 
 # Low-code and managed test tools to TestMu AI migration

@@ -1,6 +1,5 @@
 ---
 name: "orgstud-workflow"
-name_ar: "سير عمل OrgStud"
 description: >-
   Use when deciding which orgstud-* sub-skill to invoke next, or when sequencing manuscript work from topic through rebuttal for an Organization Studies (OS) submission. Routes — it does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - orgstud
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use orgstud workflow for this task
   - Help me apply orgstud workflow to my current project
 name_zh: "《Organization Studies》项目流程"
-description_ar: "استخدمه عند تحديد أي مهارة فرعية orgstud-* تستدعيها تالياً، أو عند ترتيب عمل المخطوطة من الموضوع حتى الرد على المراجعين لإرسال Organization Studies (OS). يوجّه — ولا يستبدل — المهارات المتخصصة."
 description_zh: "《Organization Studies》（OS）投稿流程路由器：根据稿件当前所处阶段（选题、理论、图表、写作、投稿或审稿回复），指出下一步应调用哪个 orgstud-* 子技能，并给出整份稿件的工作顺序。"
 examples_zh:
   - "我刚开始准备投 Organization Studies，不知道从哪一步开始，帮我理一下顺序"
   - "OS 稿件理论部分写完了，接下来该做什么，该用哪个技能"
-examples_ar:
-  - "استخدم سير عمل OrgStud لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل OrgStud على مشروعي الحالي"
 ---
 
 # Organization Studies Workflow Router (orgstud-workflow)

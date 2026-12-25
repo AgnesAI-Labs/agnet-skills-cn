@@ -1,6 +1,5 @@
 ---
 name: "focs-submission"
-name_ar: "تقديم ورقة إلى FOCS"
 description: >-
   Use when running the final pre-upload audit of a FOCS (IEEE Symposium on Foundations of Computer Science) submission — the April HotCRP deadline clock, the abstract-references-plus-ten-pages attention rule, the 11-point single-column format floor, PDF security restrictions, double-blind checks, and SIGACT publication-policy compliance.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - focs
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use focs submission for this task
   - Help me apply focs submission to my current project
 name_zh: "FOCS 投稿检查"
-description_ar: "استخدمه عند إجراء التدقيق النهائي قبل الرفع لتقديم إلى FOCS (ندوة IEEE لأساسيات علوم الحاسوب) — ساعة الموعد النهائي لـ HotCRP في أبريل، وقاعدة الانتباه للخلاصة والمراجع والعشر صفحات، والحد الأدنى للتنسيق بعمود واحد و11 نقطة، وقيود أمان PDF، وفحوص التعمية المزدوجة، والامتثال لسياسة نشر SIGACT."
 description_zh: "FOCS 上传前的最终审计：四月的 HotCRP 截止时间、摘要参考文献加前十页必读规则、11 磅单栏格式底线、PDF 安全限制、双盲检查和 SIGACT 发表政策合规。"
 examples_zh:
   - "帮我按 FOCS 2026 的 CFP 检查投稿 PDF 的格式和双盲要求"
   - "FOCS 截止前要确认哪些 HotCRP 上传细则和篇幅规定？"
-examples_ar:
-  - "استخدم تقديم ورقة إلى FOCS لهذه المهمة"
-  - "ساعدني في تطبيق تقديم ورقة إلى FOCS على مشروعي الحالي"
 ---
 
 # FOCS Submission

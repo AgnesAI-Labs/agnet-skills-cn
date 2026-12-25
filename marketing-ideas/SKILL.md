@@ -1,23 +1,17 @@
 ---
 name: marketing-ideas
-name_ar: "أفكار التسويق"
 name_zh: "营销点子库"
-description_ar: "عندما يريد المستخدم أفكارًا تسويقية أو تكتيكات نمو لمنتج برمجي، أو يسأل عما يمكن تجربته لجذب الانتباه أو العملاء التاليين بوقت أو ميزانية قليلة، أو بعد استنفاد القنوات الواضحة. يستند إلى مكتبة من 139 فكرة. لقناة معينة، راجع تلك المهارة (الإعلانات، والتواصل الاجتماعي، والبريد الإلكتروني، وغيرها). للخطة الكاملة، راجع marketing-plan."
 description: When the user wants marketing ideas or growth tactics for a software product, or asks what to try to get attention or the next customers with little time or budget, or after the obvious channels. Draws on a library of 139 ideas. For a specific channel, see that skill (ads, social, emails, and others). For a full plan, see marketing-plan.
 description_zh: "为软件产品找营销点子与增长打法：内置 139 个经过验证的点子，按处境、阶段与预算匹配；适合没时间没预算或常规渠道打完之后。要找下一个获客动作时使用；完整规划走 marketing-plan。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 examples:
   - "Give me ideas to get our first 100 users"
   - "What should we try with almost no budget?"
 examples_zh:
   - "给我们最初 100 个用户找点获客点子"
   - "预算几乎为零还能试什么？"
-examples_ar:
-  - "أعطني أفكارًا للحصول على أول 100 مستخدم"
-  - "ما الذي يجب أن نجرّبه بميزانية شبه معدومة؟"
 author: Corey Haines
 version: 2.0.5
 tags:

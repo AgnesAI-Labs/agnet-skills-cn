@@ -1,8 +1,6 @@
 ---
 name: content-planning-scheduling
-name_ar: "تخطيط المحتوى وجدولته"
 name_zh: 内容选题与排期
-description_ar: "عندما لا تعرف ما تنشره، أو لا تستطيع مواكبة جدولك، أو تحتاج إلى إعادة خلط التقويم، صرّح فقط بأهدافك والوقت الذي يمكنك التزامه. سيساعدك على ابتكار مواضيع قابلة للتنفيذ ورسم وتيرة لإنجازها؛ يبقى المحتوى المنشور في مكانه، وتُعدّل فقط الخطط القادمة. مثالي للمنشئين الأفراد وفرق المحتوى التي تقوم بتخطيط أسبوعي/شهري."
 description: >-
   When you don't know what to post, can't keep up with your schedule, or need to reshuffle the
   calendar, just state your goals and the time you can commit. It will help you come up with
@@ -14,11 +12,8 @@ description_zh: >-
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 examples_zh:
   - 给我的视频专题策划内容和排期。
-examples_ar:
-  - "خطّط المواضيع وجدول النشر لسلسلة الفيديوهات الخاصة بي."
 examples:
   - Plan the topics and publishing schedule for my video series.
 license: MIT

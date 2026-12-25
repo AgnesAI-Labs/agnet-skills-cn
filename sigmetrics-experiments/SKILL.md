@@ -1,6 +1,5 @@
 ---
 name: "sigmetrics-experiments"
-name_ar: "تجارب SIGMETRICS"
 description: >-
   Use when designing or auditing ACM SIGMETRICS evaluations, covering theorem-plus-validation rigor, stating and testing modeling assumptions, analysis-vs-simulation agreement, real workloads and traces, fairly tuned baselines, statistics and confidence intervals for stochastic systems, learning guarantees, measurement provenance, and matching evidence to the shape of each performance claim.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - sigmetrics
   - experiments
@@ -17,14 +15,10 @@ examples:
   - Use sigmetrics experiments for this task
   - Help me apply sigmetrics experiments to my current project
 name_zh: "ACM SIGMETRICS 实验设计"
-description_ar: "يُستخدم عند تصميم أو تدقيق تقييمات ACM SIGMETRICS، ويغطي صرامة النظرية مع التحقق، وبيان افتراضات النمذجة واختبارها، وتوافق التحليل مع المحاكاة، وأحمال العمل والتتبعات الحقيقية، والخطوط الأساسية المضبوطة بإنصاف، والإحصاءات وفترات الثقة للأنظمة العشوائية، وضمانات التعلم، ومصدر القياسات، ومطابقة الأدلة لشكل كل ادعاء أداء."
 description_zh: "设计或审查 ACM SIGMETRICS 评估，涵盖定理加数值验证的严谨性、建模假设的陈述与检验、解析与仿真一致、真实负载与轨迹、公平调参基线、随机系统置信区间及测量来源。"
 examples_zh:
   - "帮我审查这篇 SIGMETRICS 论文的解析模型和仿真一致性"
   - "审稿人要求置信区间，按 SIGMETRICS 标准补随机系统统计"
-examples_ar:
-  - "استخدم تجارب SIGMETRICS لهذه المهمة"
-  - "ساعدني في تطبيق تجارب SIGMETRICS على مشروعي الحالي"
 ---
 
 # SIGMETRICS Experiments

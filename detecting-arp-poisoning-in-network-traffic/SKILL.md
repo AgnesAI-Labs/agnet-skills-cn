@@ -1,6 +1,5 @@
 ---
 name: "detecting-arp-poisoning-in-network-traffic"
-name_ar: "كشف تسميم ARP"
 description: >-
   Detect Layer 2 ARP poisoning/spoofing by deploying ARPWatch, Dynamic ARP Inspection (DAI), Wireshark packet analysis, and custom Python monitoring scripts that flag gratuitous ARP floods, IP-to-MAC mapping changes, and duplicate IP addresses. Use when investigating suspected man-in-the-middle interception or session hijacking on a local network segment, or when building layer-2 anomaly detection for a SOC.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - arp
   - poisoning
@@ -19,14 +17,10 @@ examples:
   - Use detecting arp poisoning in network traffic for this task
   - Help me apply detecting arp poisoning in network traffic to my current project
 name_zh: "ARP 欺骗流量检测"
-description_ar: "اكتشف تسميم/انتحال ARP في الطبقة الثانية بنشر ARPWatch وDynamic ARP Inspection (DAI) وتحليل حزم Wireshark وسكربتات مراقبة Python مخصصة تشير إلى فيضانات ARP العفوية وتغيّر تعيين IP-to-MAC وعناوين IP المكررة. استخدمها عند التحقيق في اعتراض محتمل لرجل في المنتصف أو اختطاف جلسة على مقطع شبكة محلي، أو عند بناء كشف شذوذ للطبقة الثانية لـ SOC."
 description_zh: "通过 ARPWatch、动态 ARP 检查（DAI）、Wireshark 抓包分析和自定义 Python 监控脚本，检测二层 ARP 投毒/欺骗，识别免费 ARP 洪水、IP-MAC 映射变化和重复 IP。"
 examples_zh:
   - "帮我在交换机上启用 DAI 并部署 ARPWatch，检测本网段的 ARP 投毒"
   - "用 Wireshark 分析这段抓包，看看有没有异常的免费 ARP 或 IP-MAC 映射变化"
-examples_ar:
-  - "استخدم كشف تسميم ARP لهذه المهمة"
-  - "ساعدني في تطبيق كشف تسميم ARP على مشروعي الحالي"
 ---
 
 # Detecting ARP Poisoning in Network Traffic

@@ -1,6 +1,5 @@
 ---
 name: "joap-literature-positioning"
-name_ar: "تحديد الموقع في الأدبيات — JAP"
 description: >-
   Use when positioning a Journal of Applied Psychology (JAP) manuscript against the I-O literature so the theoretical contribution is unmistakable. JAP expects the gap and the advance stated against the closest prior work — and a clear distinction from sibling venues (Personnel Psychology, AMJ, OBHDP, JOB). Stakes the contribution; it does not write the literature review.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - joap
   - literature
@@ -18,14 +16,10 @@ examples:
   - Use joap literature positioning for this task
   - Help me apply joap literature positioning to my current project
 name_zh: "《Journal of Applied Psychology》文献定位"
-description_ar: "استخدمها عند تحديد موقع مخطوطة Journal of Applied Psychology (JAP) مقابل أدبيات علم النفس الصناعي والتنظيمي بحيث لا لبس في المساهمة النظرية. تتوقع JAP ذكر الفجوة والتقدم مقابل أقرب عمل سابق — وتمييزًا واضحًا عن المنافذ الشقيقة (Personnel Psychology، AMJ، OBHDP، JOB). تثبت المساهمة؛ ولا تكتب مراجعة الأدبيات."
 description_zh: "把《Journal of Applied Psychology》（JAP）稿件放在工业与组织心理学（I-O）文献中定位，说明研究缺口、最近的已有工作以及本文对 I-O 理论的推进，并与 Personnel Psychology、AMJ、OBHDP、JOB 等姊妹刊区分开。"
 examples_zh:
   - "帮我改写 JAP 引言，明确说出缺口、最接近的已有研究和对 I-O 理论的贡献"
   - "审稿人问为什么投 JAP 而不是 Personnel Psychology，帮我在定位里说明差别"
-examples_ar:
-  - "استخدم تحديد الموقع في الأدبيات — JAP لهذه المهمة"
-  - "ساعدني في تطبيق تحديد الموقع في الأدبيات — JAP على مشروعي الحالي"
 ---
 
 # Literature Positioning (joap-literature-positioning)

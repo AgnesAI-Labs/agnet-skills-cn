@@ -1,6 +1,5 @@
 ---
 name: parallel-debugging
-name_ar: "التصحيح المتوازي"
 description: >-
   Debug complex issues using competing hypotheses with parallel investigation,
   evidence collection, and root cause arbitration. Use this skill when debugging
@@ -12,7 +11,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - parallel
   - debugging
@@ -20,15 +18,11 @@ examples:
   - Use parallel debugging for this task
   - Help me apply parallel debugging to my current project
 name_zh: "并行假设调试"
-description_ar: "صحّح المشكلات المعقدة باستخدام فرضيات متنافسة مع تحقيق متوازٍ وجمع أدلة وتحكيم في السبب الجذري. استخدم هذه المهارة عند تصحيح أخطاء بأسباب محتملة متعددة، أو إجراء تحليل السبب الجذري، أو تنظيم تدفقات تحقيق متوازية."
 description_zh: >-
   采用竞争性假设分析（ACH）方法并行调查复杂 bug 的多种可能根因，覆盖逻辑错误、数据问题、状态、集成、资源和环境等类别，收集证据并仲裁结论。
 examples_zh:
   - "这个偶发故障有好几种可能原因，帮我并行排查并给出根因判断"
   - "用竞争假设的方法分析这个跨模块问题，列出证据和置信度"
-examples_ar:
-  - "استخدم التصحيح المتوازي لهذه المهمة"
-  - "ساعدني في تطبيق التصحيح المتوازي على مشروعي الحالي"
 ---
 
 # Parallel Debugging

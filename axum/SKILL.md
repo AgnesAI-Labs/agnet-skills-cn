@@ -1,6 +1,5 @@
 ---
 name: axum
-name_ar: "Axum"
 description: >-
   Builds HTTP APIs and web services in Rust with Axum, the Tokio team's web
   framework on top of Tokio, Hyper and Tower. Use when a user asks to create a
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - rust
   - web-framework
@@ -24,15 +22,11 @@ examples:
   - Use axum for this task
   - Help me apply axum to my current project
 name_zh: "Axum Rust Web 框架"
-description_ar: "يبني HTTP APIs وخدمات ويب في Rust باستخدام Axum، إطار الويب من فريق Tokio فوق Tokio وHyper وTower. يُستخدم عندما يطلب المستخدم إنشاء REST API بلغة Rust، أو إضافة مسارات ومستخرجين ومعالجات JSON وحالة مشتركة ووسائط برمجية ومعالجة أخطاء وWebSockets وإيقاف رشيق أو اختبارات بـ Axum، أو ترحيل كود Axum أقدم (صيغة مسارات 0.6/0.7) إلى 0.8."
 description_zh: >-
   用 Rust 的 Axum 框架（基于 Tokio、Hyper 和 Tower）构建 HTTP API，涵盖路由、提取器、共享状态、中间件、错误处理、WebSocket 与测试。
 examples_zh:
   - "用 Axum 写一个带 JSON 处理函数和共享状态的 Rust REST API"
   - "帮我把这段 Axum 0.6 的路由代码升级到 0.8 写法"
-examples_ar:
-  - "استخدم Axum لهذه المهمة"
-  - "ساعدني في تطبيق Axum على مشروعي الحالي"
 ---
 
 # Axum — Ergonomic Rust Web Framework

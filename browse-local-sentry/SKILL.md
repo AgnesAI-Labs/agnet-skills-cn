@@ -1,23 +1,17 @@
 ---
 name: browse-local-sentry
-name_ar: "تصفح Sentry المحلي"
 name_zh: "本地 Sentry 调试"
-description_ar: "يربط متصفح الوكيل بخادم تطوير Sentry محلي (dev-ui على *.dev.getsentry.net أو devserver الكامل)."
 description: "Connects an agent's browser to a local Sentry dev server (dev-ui on *.dev.getsentry.net or the full devserver)."
 description_zh: "把代理浏览器连接到本地 Sentry 开发服务器（*.dev.getsentry.net 上的 dev-ui 或完整 devserver），在真实数据上调试。开发 Sentry 本地环境时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 examples:
   - "Open the local dev-ui in the browser"
   - "Check my local Sentry against prod data"
 examples_zh:
   - "在浏览器里打开本地 dev-ui"
   - "用生产数据验证我本地的 Sentry"
-examples_ar:
-  - "افتح dev-ui المحلي في المتصفح"
-  - "قارن Sentry المحلي لدي ببيانات الإنتاج"
 author: Sentry
 version: 1.0.0
 tags:

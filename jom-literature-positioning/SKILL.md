@@ -1,6 +1,5 @@
 ---
 name: "jom-literature-positioning"
-name_ar: "تحديد موقع الأدبيات في JOM"
 description: >-
   Use when positioning a Journal of Operations Management (JOM) manuscript within the operations and supply chain management conversation — joining a live OM/SCM debate, distinguishing the paper from analytical OM work, and aligning the framing with the target Department's mission.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jom
   - literature
@@ -18,14 +16,10 @@ examples:
   - Use jom literature positioning for this task
   - Help me apply jom literature positioning to my current project
 name_zh: "《Journal of Operations Management》文献定位"
-description_ar: "استخدم هذه المهارة عند تحديد موقع مخطوطة في مجلة أبحاث العمليات (Journal of Operations Management، JOM) ضمن النقاش الدائر في إدارة العمليات وسلسلة التوريد — الانضمام إلى جدل حي في OM/SCM، وتمييز الورقة عن العمل التحليلي في OM، ومواءمة التأطير مع رسالة القسم المستهدف."
 description_zh: "把《Journal of Operations Management》（JOM）稿件的文献定位嵌入运营与供应链管理的现实讨论：指出论文参与哪场 OM/SCM 争论、如何区别于解析优化类运营研究，并贴合目标 Department 的使命。"
 examples_zh:
   - "审稿人问我的 JOM 论文在和什么对话，帮我写一版围绕 OM/SCM 争论的引言"
   - "我的 JOM 稿件引用偏解析建模文献，帮我把相关工作改为面向实证运营管理对话"
-examples_ar:
-  - "استخدم تحديد موقع الأدبيات في JOM لهذه المهمة"
-  - "ساعدني في تطبيق تحديد موقع الأدبيات في JOM على مشروعي الحالي"
 ---
 
 # Literature Positioning for JOM (jom-literature-positioning)

@@ -1,6 +1,5 @@
 ---
 name: "detecting-insider-data-exfiltration-via-dlp"
-name_ar: "كشف تسريب البيانات الداخلي عبر DLP"
 description: >-
   'Detects insider data exfiltration by analyzing DLP policy violations, file access patterns, upload volume anomalies, and off-hours activity in endpoint and cloud logs. Uses pandas for behavioral analytics and statistical baselines. Use when investigating insider threats or building user behavior analytics for data loss prevention. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - insider
   - data
@@ -19,14 +17,10 @@ examples:
   - Use detecting insider data exfiltration via dlp for this task
   - Help me apply detecting insider data exfiltration via dlp to my current project
 name_zh: "DLP 内部数据外泄检测"
-description_ar: "يكشف تسريب البيانات الداخلي بتحليل انتهاكات سياسة DLP، وأنماط الوصول إلى الملفات، وشذوذ حجم الرفع، والنشاط خارج ساعات العمل في سجلات نقاط النهاية والسحابة. يستخدم pandas للتحليلات السلوكية وخطوط الأساس الإحصائية. استخدمها عند التحقيق في التهديدات الداخلية أو بناء تحليلات سلوك المستخدم لمنع فقدان البيانات."
 description_zh: "结合终端和云日志中的 DLP 策略违规、文件访问模式、上传量异常和下班时段活动，使用 pandas 做行为分析与统计基线，识别内部人员的数据外泄行为。"
 examples_zh:
   - "用 pandas 分析 DLP 告警，找出非工作时间大量上传文件的员工"
   - "建立部门文件访问基线，标记上传量异常偏高的账号"
-examples_ar:
-  - "استخدم كشف تسريب البيانات الداخلي عبر DLP لهذه المهمة"
-  - "ساعدني في تطبيق كشف تسريب البيانات الداخلي عبر DLP على مشروعي الحالي"
 ---
 
 # Detecting Insider Data Exfiltration via DLP

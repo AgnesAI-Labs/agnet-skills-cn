@@ -1,6 +1,5 @@
 ---
 name: "configuring-oauth2-authorization-flow"
-name_ar: "تهيئة تدفق تفويض OAuth 2.0"
 description: >-
   Configures secure OAuth 2.0 authorization flows, including Authorization Code with PKCE, Client Credentials, and Device Authorization Grant, covering flow selection, PKCE implementation, token lifecycle management, and scope design per OAuth 2.1. Use when implementing or hardening OAuth 2.0 authentication/authorization for web, mobile, SPA, or machine-to-machine clients.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - oauth2
   - authorization
@@ -18,14 +16,10 @@ examples:
   - Use configuring oauth2 authorization flow for this task
   - Help me apply configuring oauth2 authorization flow to my current project
 name_zh: "OAuth 2.0 授权流程配置"
-description_ar: "يكوّن تدفقات تفويض OAuth 2.0 الآمنة، بما في ذلك Authorization Code مع PKCE وClient Credentials وDevice Authorization Grant، ويغطي اختيار التدفق وتنفيذ PKCE وإدارة دورة حياة الرموز وتصميم النطاقات وفق OAuth 2.1. استخدمه عند تنفيذ أو تحصين مصادقة/تفويض OAuth 2.0 لعملاء الويب أو الجوال أو SPA أو الاتصال بين الآلات."
 description_zh: "配置安全的 OAuth 2.0 授权流程，包括带 PKCE 的授权码模式、客户端凭证模式和设备授权模式，涵盖流程选型、PKCE 实现、令牌生命周期管理和符合 OAuth 2.1 的 scope 设计。"
 examples_zh:
   - "给我们 SPA 和移动端选型并实现 OAuth 2.0 授权码加 PKCE 流程"
   - "检查现有 OAuth 配置有没有不安全的简化模式，并按 OAuth 2.1 加固 scope 和令牌刷新"
-examples_ar:
-  - "استخدم تهيئة تدفق تفويض OAuth 2.0 لهذه المهمة"
-  - "ساعدني في تطبيق تهيئة تدفق تفويض OAuth 2.0 على مشروعي الحالي"
 ---
 # Configuring OAuth 2.0 Authorization Flow
 

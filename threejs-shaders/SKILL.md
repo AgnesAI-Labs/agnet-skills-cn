@@ -1,6 +1,5 @@
 ---
 name: threejs-shaders
-name_ar: "شيدرات Three.js"
 description: >-
   Custom GLSL vertex and fragment shaders: uniforms, varyings, shader chunks,
   extending built-in materials, instanced attributes, plus the same effects as
@@ -12,7 +11,6 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - threejs
   - shaders
@@ -20,15 +18,11 @@ examples:
   - Use threejs shaders for this task
   - Help me apply threejs shaders to my current project
 name_zh: "Three.js 着色器"
-description_ar: "شيدرات GLSL المخصصة للرؤوس والمقاطع: الـ uniforms والـ varyings وأجزاء الشيدر، وتوسيع الخامات المدمجة، وسمات النسخ المتطابق، إضافة إلى التأثيرات نفسها كخامات عُقد بـ TSL على WebGPU. يُستخدم عند كتابة شيدر أو خامة أو تأثير مخصص، أو تحريك الرؤوس في شيدر، أو نقل GLSL إلى TSL."
 description_zh: >-
   编写自定义 GLSL 顶点与片元着色器，涵盖 uniform、varying、shader chunk、扩展内置材质和实例化属性，并讲解 WebGPU 下等价的 TSL 节点材质写法，适合制作溶解、菲涅尔、顶点位移等自定义效果。
 examples_zh:
   - "写一个 GLSL 顶点着色器实现波浪位移效果，并说明怎么传递 uniform"
   - "把这段 GLSL 菲涅尔着色器改写成 WebGPU 的 TSL 节点材质"
-examples_ar:
-  - "استخدم شيدرات Three.js لهذه المهمة"
-  - "ساعدني في تطبيق شيدرات Three.js على مشروعي الحالي"
 ---
 
 # Three.js Shaders

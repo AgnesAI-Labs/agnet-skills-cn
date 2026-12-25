@@ -1,6 +1,5 @@
 ---
 name: "telnyx-sip-ruby"
-name_ar: "SIP — Ruby SDK"
 description: >-
   Configure SIP trunking connections and outbound voice profiles. Use when connecting PBX systems or managing SIP infrastructure. This skill provides Ruby SDK examples.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - sip
@@ -18,14 +16,10 @@ examples:
   - Use telnyx sip ruby for this task
   - Help me apply telnyx sip ruby to my current project
 name_zh: "Telnyx SIP 中继（Ruby）"
-description_ar: "هيّئ اتصالات SIP trunking وملفات تعريف الصوت الصادر. استخدمه عند ربط أنظمة PBX أو إدارة بنية SIP. توفّر هذه المهارة أمثلة Ruby SDK."
 description_zh: "Telnyx Ruby SDK 示例，配置 SIP 中继连接和外呼语音配置文件（outbound voice profile），用于对接 PBX 与 SIP 基础设施，说明 API Key 读取与错误处理方式。"
 examples_zh:
   - "用 Ruby SDK 创建一个 SIP 中继连接对接公司 PBX"
   - "用 Ruby SDK，配置外呼语音配置文件并检查 SIP 连接状态"
-examples_ar:
-  - "استخدم SIP — Ruby SDK لهذه المهمة"
-  - "ساعدني في تطبيق SIP — Ruby SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

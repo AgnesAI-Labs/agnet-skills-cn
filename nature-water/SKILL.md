@@ -1,6 +1,5 @@
 ---
 name: "nature-water"
-name_ar: "Nature Water"
 description: >-
   Use when targeting Nature Water (Nat Water) or deciding whether a water-science or water-engineering manuscript fits this high-impact Nature-family venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - nature
   - water
@@ -17,14 +15,10 @@ examples:
   - Use nature water for this task
   - Help me apply nature water to my current project
 name_zh: "《Nature Water》期刊匹配"
-description_ar: "استخدمه عند استهداف Nature Water (Nat Water) أو تقرير ما إذا كانت مخطوطة علوم مياه أو هندسة مياه تناسب هذه المنصة عالية الأثر من عائلة Nature. يشفّر ملاءمة المجلة، والتأطير، ومعيار المنهج والأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، وقواعد الرفض المكتبي."
 description_zh: "水科学或水工程稿件能否投 Nature Water：该刊覆盖水循环与人类—水界面，包括水资源、水文、水处理与供应、水质与污染物、回用及政策社会维度，要求新颖严谨且对领域和社会有影响。"
 examples_zh:
   - "我的水处理膜论文投 Nature Water 够不够广度和影响？"
   - "按 Nature Water 的标准评估这篇水污染监测论文的技术与政策连接"
-examples_ar:
-  - "استخدم Nature Water لهذه المهمة"
-  - "ساعدني في تطبيق Nature Water على مشروعي الحالي"
 ---
 
 # Nature Water (nature-water)

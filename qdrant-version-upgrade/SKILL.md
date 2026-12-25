@@ -1,23 +1,17 @@
 ---
 name: qdrant-version-upgrade
-name_ar: "ترقية إصدار Qdrant"
 name_zh: "Qdrant 版本升级"
-description_ar: "إرشاد حول كيفية ترقية إصدار Qdrant دون مقاطعة توفر تطبيقك وضمان سلامة البيانات."
 description: Guidance on how to upgrade your Qdrant version without interrupting the availability of your application and ensuring data integrity.
 description_zh: "Qdrant 版本升级指南：在不中断应用可用性的前提下升级并保证数据完整性，注意 Qdrant 与 SDK 的主次版本需匹配。要升级 Qdrant 时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 examples:
   - "Upgrade Qdrant without downtime"
   - "Check SDK version compatibility first"
 examples_zh:
   - "不停机升级 Qdrant"
   - "先核对一下 SDK 版本兼容性"
-examples_ar:
-  - "رقِّ Qdrant دون توقف"
-  - "تحقق أولاً من توافق إصدار SDK"
 author: GitHub
 version: 1.0.0
 tags:

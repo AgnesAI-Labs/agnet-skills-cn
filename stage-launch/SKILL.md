@@ -1,6 +1,5 @@
 ---
 name: stage-launch
-name_ar: "إطلاق الوكيل"
 description: >-
   Use when a managed-agent build sheet is ready to launch ('launch it', 'deploy
   the agent'). Generates and validates API payloads with payload_generator.py
@@ -12,7 +11,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - cma
   - launch
@@ -24,15 +22,11 @@ examples:
   - Use stage launch for this task
   - Help me apply stage launch to my current project
 name_zh: "托管 Agent 上线发布"
-description_ar: "استخدمه عندما تكون ورقة بناء الوكيل المُدار جاهزة للإطلاق ('launch it'، 'deploy the agent'). يولّد ويتحقق من حمولات API عبر payload_generator.py وpayload_validator.py، ويكتب سكربت curl قابلًا للاستئناف عبر launch_script_writer.py يستخدم مفتاح المستخدم الخاص."
 description_zh: >-
   当托管智能体的构建清单准备就绪时，生成并校验 API 载荷，并写出可中断续跑的 curl 启动脚本；脚本按顺序创建环境、智能体和会话，运行时读取用户自己的 API Key，不在聊天或文件中暴露密钥。
 examples_zh:
   - "构建清单已经确认好了，帮我生成启动脚本并校验 API 载荷"
   - "帮我检查发布前的 API Key 是否安全，然后写一份可续跑的 launch.sh"
-examples_ar:
-  - "استخدم إطلاق الوكيل لهذه المهمة"
-  - "ساعدني في تطبيق إطلاق الوكيل على مشروعي الحالي"
 ---
 
 # Phase 2 — Stage → Launch

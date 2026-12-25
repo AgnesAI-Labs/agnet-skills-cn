@@ -1,23 +1,17 @@
 ---
 name: java-junit
-name_ar: "اختبارات Java بـ JUnit"
 name_zh: "JUnit 单测实践"
-description_ar: "كتابة ومراجعة وإصلاح اختبارات وحدة Java باستخدام JUnit 5 وJUnit 6 (Jupiter) وAssertJ وMockito: التأكيدات، والاختبارات المعلمية والمتداخلة، وقواعد التزييف (mocking)، والوقت والعشوائية الحتميان، وSurefire مقابل Failsafe، وتغطية JaCoCo، واختبار الطفرات PIT الاختياري، وضوابط للوكلاء (لا تتخطَّ الاختبارات الفاشلة أو تحذفها أبدًا). يُستخدم عند إضافة أو إعادة هيكلة أو تصحيح اختبارات في مشاريع Maven أو Gradle. محايد تجاه الإطار."
 description: "Write, review and fix Java unit tests with JUnit 5 and JUnit 6 (Jupiter), AssertJ and Mockito: assertions, parameterized and nested tests, mocking rules, deterministic time and randomness, Surefire vs Failsafe, JaCoCo coverage, optional PIT mutation testing, and guardrails for agents (never skip or delete failing tests). Use when adding, refactoring or debugging tests in Maven or Gradle projects. Framework-neutral."
 description_zh: "用 JUnit 5/6（Jupiter）、AssertJ 与 Mockito 写、评审、修复 Java 单元测试：参数化与嵌套测试、Mock 规则、确定性时间与随机、Surefire/Failsafe、JaCoCo 覆盖率与 PIT 变异测试，框架无关，禁止跳过或删除失败测试。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Write deterministic unit tests for this service"
   - "Set up JaCoCo coverage gates"
 examples_zh:
   - "给这个服务写确定性的单测"
   - "配一下 JaCoCo 覆盖率门禁"
-examples_ar:
-  - "اكتب اختبارات وحدة حتمية لهذه الخدمة"
-  - "أعدّ بوابات تغطية JaCoCo"
 author: GitHub
 version: 1.0.0
 tags:

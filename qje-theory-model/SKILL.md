@@ -1,6 +1,5 @@
 ---
 name: "qje-theory-model"
-name_ar: "النموذج النظري في QJE"
 description: >-
   Use when a Quarterly Journal of Economics (QJE) manuscript has a credible empirical result but no conceptual frame — to add the model or framework that turns a coefficient into a lesson with broad implications. Frames the result conceptually; it does not redesign the identification.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - qje
   - theory
@@ -18,14 +16,10 @@ examples:
   - Use qje theory model for this task
   - Help me apply qje theory model to my current project
 name_zh: "《Quarterly Journal of Economics》理论模型"
-description_ar: "استخدمها عندما تملك مخطوطة في Quarterly Journal of Economics (QJE) نتيجة تجريبية موثوقة لكن بلا إطار مفاهيمي — لإضافة النموذج أو الإطار الذي يحوّل المعامل إلى درس ذي تداعيات واسعة. تؤطّر النتيجة مفاهيمياً؛ ولا تعيد تصميم التحديد."
 description_zh: "当《Quarterly Journal of Economics》（QJE）稿件已有可信的实证结果却缺少概念框架时，帮助补上合适的模型或理论框架，把回归系数提升为具有广泛含义的经济学结论。负责概念化与模型定位，不重新设计识别策略。"
 examples_zh:
   - "我的 QJE 实证结果很清楚，但缺少一个概念框架，帮我补一个轻量模型把结论拔高"
   - "审稿人问这个系数背后的经济机制是什么，我该怎么加模型来解释？"
-examples_ar:
-  - "استخدم النموذج النظري في QJE لهذه المهمة"
-  - "ساعدني في تطبيق النموذج النظري في QJE على مشروعي الحالي"
 ---
 
 # Theory & Conceptual Frame (qje-theory-model)

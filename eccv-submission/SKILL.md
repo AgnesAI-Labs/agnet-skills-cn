@@ -1,6 +1,5 @@
 ---
 name: "eccv-submission"
-name_ar: "تقديم ECCV"
 description: >-
   Use when auditing an ECCV submission for the two-step registration-then-paper deadline chain, the 14-page LNCS single-column limit, CET (not AoE) cutoffs, the trailing supplementary deadline, double-blind rules, the four-page dual-submission definition, the social-media embargo, and reviewer-duty exposure before upload.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - eccv
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use eccv submission for this task
   - Help me apply eccv submission to my current project
 name_zh: "ECCV 投稿检查"
-description_ar: "استخدمها عند تدقيق تقديم ECCV لسلسلة موعدي التسجيل ثم الورقة، وحد LNCS من 14 صفحة بعمود واحد، ومواعيد CET (لا AoE)، وموعد الملحق المتأخر، وقواعد التعمية المزدوجة، وتعريف التقديم المزدوج بأربع صفحات، وحظر التواصل الاجتماعي، والتعرض لواجب المراجعة قبل الرفع."
 description_zh: "在 ECCV 上传前做完整审查：两步注册与论文截稿链、14 页 LNCS 单栏上限、按 CET 而非 AoE 截止、晚一周的补充材料截止、双盲规则、四页双投判定、社交媒体禁言期和审稿义务风险。"
 examples_zh:
   - "按 ECCV 的投稿规则检查我的稿件：页数、模板、双盲和补充材料截止时间都合规吗？"
   - "ECCV 截稿是 CET 时间，帮我核对注册、论文和补充材料三个截止点以及双投限制"
-examples_ar:
-  - "استخدم تقديم ECCV لهذه المهمة"
-  - "ساعدني في تطبيق تقديم ECCV على مشروعي الحالي"
 ---
 
 # ECCV Submission

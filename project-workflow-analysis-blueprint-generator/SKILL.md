@@ -1,23 +1,17 @@
 ---
 name: project-workflow-analysis-blueprint-generator
-name_ar: "مولّد مخطط تحليل سير عمل المشروع"
 name_zh: "工作流文档蓝图"
-description_ar: "مولّد مطالبات شامل مستقل عن التقنية لتوثيق سير عمل التطبيقات من البداية إلى النهاية. يكتشف تلقائيًا أنماط معمارية المشروع وحزم التقنيات وأنماط تدفق البيانات لإنشاء مخططات تنفيذ مفصلة تغطي نقاط الدخول وطبقات الخدمة والوصول إلى البيانات ومعالجة الأخطاء ومناهج الاختبار عبر تقنيات متعددة تشمل .NET وJava/Spring وReact ومعماريات الخدمات المصغّرة."
 description: Comprehensive technology-agnostic prompt generator for documenting end-to-end application workflows. Automatically detects project architecture patterns, technology stacks, and data flow patterns to generate detailed implementation blueprints covering entry points, service layers, data access, error handling, and testing approaches across multiple technologies including .NET, Java/Spring, React, and microservices architectures.
 description_zh: "自动识别技术栈与数据流模式，生成端到端应用工作流的实施蓝图：入口、服务层、数据访问、错误处理与测试策略，覆盖 .NET、Java/Spring、React 与微服务架构。要把工作流文档化时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 examples:
   - "Document the end-to-end request flow"
   - "Generate a workflow blueprint for this service"
 examples_zh:
   - "把端到端的请求链路文档化"
   - "给这个服务生成一份工作流蓝图"
-examples_ar:
-  - "وثّق تدفق الطلب من البداية إلى النهاية"
-  - "ولّد مخطط سير عمل لهذه الخدمة"
 author: GitHub
 version: 1.0.0
 tags:

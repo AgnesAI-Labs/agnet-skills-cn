@@ -1,6 +1,5 @@
 ---
 name: atuin
-name_ar: "Atuin"
 description: >-
   Atuin replaces your shell history file with a searchable SQLite database that
   records directory, exit code, duration and host for every command, and can
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - shell
   - history
@@ -25,15 +23,11 @@ examples:
   - Use atuin for this task
   - Help me apply atuin to my current project
 name_zh: "Atuin Shell 历史管理"
-description_ar: "يستبدل Atuin ملف سجل الصدفة بقاعدة بيانات SQLite قابلة للبحث تسجل المجلد ورمز الخروج والمدة والمضيف لكل أمر، ويمكنه مزامنتها مشفرة من الطرف إلى الطرف بين الأجهزة. يُستخدم عندما يطلب المستخدم «البحث في سجل الصدفة» أو «استبدال Ctrl+R» أو «مزامنة السجل بين الأجهزة» أو «العثور على الأمر الذي شغّلته في هذا المجلد» أو «استيراد سجل bash/zsh» أو «رؤية أكثر أوامري استخدامًا» أو «استضافة Atuin ذاتيًا»."
 description_zh: >-
   Atuin 用可搜索的 SQLite 数据库替代 shell 历史记录，保存每条命令的目录、退出码与耗时，并支持端到端加密的多机同步。
 examples_zh:
   - "帮我搜一下上周在项目目录里执行过的那个构建命令"
   - "把我在两台机器上的 zsh 历史用 Atuin 同步起来"
-examples_ar:
-  - "استخدم Atuin لهذه المهمة"
-  - "ساعدني في تطبيق Atuin على مشروعي الحالي"
 ---
 
 # Atuin

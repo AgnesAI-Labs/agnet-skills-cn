@@ -1,6 +1,5 @@
 ---
 name: "asq-rebuttal"
-name_ar: "الرد على المحكمين في ASQ"
 description: >-
   Use when drafting the response to an Administrative Science Quarterly (ASQ) R&R after the manuscript has been revised — structuring the response letter and handling reviewer/editor comments. Drafts the response; it does not perform the underlying revisions (do those first).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - asq
   - rebuttal
@@ -17,14 +15,10 @@ examples:
   - Use asq rebuttal for this task
   - Help me apply asq rebuttal to my current project
 name_zh: "《Administrative Science Quarterly》审稿回复"
-description_ar: "يُستخدم عند صياغة الرد على R&R في Administrative Science Quarterly (ASQ) بعد مراجعة المخطوطة — هيكلة خطاب الرد ومعالجة تعليقات المحكمين/المحرر. يصوغ الرد؛ ولا يجري المراجعات الأساسية (افعلها أولًا)."
 description_zh: "在完成 Administrative Science Quarterly 返修后，帮助组织逐条回应审稿人与编辑的 R&R 回复信，协调审稿人分歧并展示修改如何促进理论成熟，不代替实际改稿。"
 examples_zh:
   - "ASQ R&R 回来了，审稿人意见有冲突，帮我起草逐条回复信"
   - "我已经改完 ASQ 稿件，回复信该怎么组织才能让编辑看到理论上的成熟？"
-examples_ar:
-  - "استخدم الرد على المحكمين في ASQ لهذه المهمة"
-  - "ساعدني في تطبيق الرد على المحكمين في ASQ على مشروعي الحالي"
 ---
 
 # R&R Rebuttal (asq-rebuttal)

@@ -1,6 +1,5 @@
 ---
 name: "cscw-experiments"
-name_ar: "تجارب CSCW"
 description: >-
   Use when designing or auditing the empirical work behind a CSCW paper — interview and ethnographic rigor, trace and log analysis, surveys, deployments, and mixed methods — matching each method's own validity standard and the ethics of studying real communities.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cscw
   - experiments
@@ -17,14 +15,10 @@ examples:
   - Use cscw experiments for this task
   - Help me apply cscw experiments to my current project
 name_zh: "ACM CSCW 实验设计"
-description_ar: "استخدمه عند تصميم أو تدقيق العمل التجريبي خلف ورقة CSCW — صرامة المقابلات والإثنوغرافيا، وتحليل التتبع والسجلات، والمسوحات، والنشر الميداني، والأساليب المختلطة — بمطابقة معيار الصلاحية الخاص بكل أسلوب وأخلاقيات دراسة المجتمعات الحقيقية."
 description_zh: "设计或审查 CSCW 论文的实证研究：访谈、民族志、痕迹与日志分析、问卷、田野部署、受控实验和混合方法。CSCW 按每种方法自身的严谨标准评判，技能帮助对照各方法补齐抽样逻辑、分析过程和真实社区伦理。"
 examples_zh:
   - "帮我审一下这篇 CSCW 访谈研究，12 个受访者的抽样和分析过程够不够严谨？"
   - "CSCW 田野部署研究需要交代哪些社区伦理和日志分析细节？"
-examples_ar:
-  - "استخدم تجارب CSCW لهذه المهمة"
-  - "ساعدني في تطبيق تجارب CSCW على مشروعي الحالي"
 ---
 
 # CSCW Empirical Work

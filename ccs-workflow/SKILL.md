@@ -1,6 +1,5 @@
 ---
 name: "ccs-workflow"
-name_ar: "سير عمل CCS"
 description: >-
   Use when planning an ACM CCS project timeline across the two HotCRP review cycles, from venue fit through abstract registration, full-paper upload, rebuttal, notification, revision, artifact evaluation, ACM camera-ready, and in-person presentation, with backward-planning offsets and the security big-four deadline-hopping calendar.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ccs
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use ccs workflow for this task
   - Help me apply ccs workflow to my current project
 name_zh: "ACM CCS 项目流程"
-description_ar: "تُستخدم عند تخطيط الجدول الزمني لمشروع ACM CCS عبر دورتي مراجعة HotCRP، من ملاءمة الجهة حتى تسجيل الملخص ورفع الورقة الكاملة والرد والإشعار والمراجعة وتقييم المخرجات ونسخة ACM النهائية والعرض حضوريًا، مع إزاحات تخطيط عكسي وتقويم مواعيد الأربعة الكبار في الأمان."
 description_zh: "按 ACM CCS 一年两轮 HotCRP 周期倒排项目时间表，覆盖选会匹配、摘要注册、全文上传、审稿回复、通知、修订、产物评估、ACM 最终版和现场报告，并与安全四大会议截止日做避让规划。"
 examples_zh:
   - "从今天倒排一个投 ACM CCS 一年两轮周期的完整时间表"
   - "我的 CCS 项目要同时避开 USENIX Security 截稿，帮我排一下节点"
-examples_ar:
-  - "استخدم سير عمل CCS لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل CCS على مشروعي الحالي"
 ---
 
 # CCS Workflow

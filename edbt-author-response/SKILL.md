@@ -1,6 +1,5 @@
 ---
 name: "edbt-author-response"
-name_ar: "رد مؤلف EDBT"
 description: >-
   Use when drafting EDBT author responses across the two turns of a cycle — the short author-feedback reply on the initial reviews, and the in-cycle revise-and-resubmit change letter that maps every reviewer request to a concrete revision re-read by the original reviewers under the OpenProceedings process.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - edbt
   - author
@@ -18,14 +16,10 @@ examples:
   - Use edbt author response for this task
   - Help me apply edbt author response to my current project
 name_zh: "EDBT 作者答复"
-description_ar: "استخدمها عند صياغة ردود مؤلف EDBT عبر دورتَي الدورة — رد ملاحظات المؤلف القصير على المراجعات الأولية، وخطاب تغيير المراجعة وإعادة التقديم داخل الدورة الذي يربط كل طلب مراجع بمراجعة محددة يعيد قراءتها المراجعون الأصليون ضمن مسار OpenProceedings."
 description_zh: "起草 EDBT 两轮作者回复：初评后的简短 author-feedback 回复，以及进入 revise 后随修订稿提交、由原审稿人在同一周期内重读的逐条修改说明信，把每条意见对应到具体改动。"
 examples_zh:
   - "EDBT 初评意见出来了，帮我写一段简短有力的 author-feedback 回复"
   - "EDBT 给了 revise，帮我写 change letter，把每条审稿意见对应到正文的具体修改"
-examples_ar:
-  - "استخدم رد مؤلف EDBT لهذه المهمة"
-  - "ساعدني في تطبيق رد مؤلف EDBT على مشروعي الحالي"
 ---
 
 # EDBT Author Response

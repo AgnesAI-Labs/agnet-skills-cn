@@ -1,6 +1,5 @@
 ---
 name: "icassp-submission"
-name_ar: "تقديم ICASSP"
 description: >-
   Use when auditing an ICASSP submission before the CMS portal deadline — the IEEE 4+1 page format, the single-blind rule that the author list must appear, EDICS subject selection, the Compliance-with-Ethical-Standards statement, PDF eXpress validation, the 9-papers-per-author cap, dual-submission policy, and desk-reject triggers.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - icassp
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use icassp submission for this task
   - Help me apply icassp submission to my current project
 name_zh: "ICASSP 投稿检查"
-description_ar: "استخدمه عند تدقيق تقديم ICASSP قبل موعد بوابة CMS — صيغة IEEE 4+1 صفحة، وقاعدة التعمية الأحادية التي تشترط ظهور قائمة المؤلفين، واختيار موضوع EDICS، وبيان الامتثال للمعايير الأخلاقية، والتحقق بـ PDF eXpress، وحد 9 أوراق لكل مؤلف، وسياسة التقديم المزدوج، ومحفزات الرفض المكتبي."
 description_zh: "针对 ICASSP 在 CMS 门户截止前的投稿审查：IEEE 4+1 页格式、单盲下作者名单必须出现、EDICS 主题选择、伦理合规声明、PDF eXpress 校验、每位作者 9 篇上限与一稿多投政策等直接拒稿触发项。"
 examples_zh:
   - "帮我按 ICASSP 的 4+1 页格式检查投稿 PDF，看看第 5 页内容是否合规"
   - "ICASSP 的 EDICS 选错会有影响吗？顺便查一下伦理声明和 PDF eXpress 有没有漏"
-examples_ar:
-  - "استخدم تقديم ICASSP لهذه المهمة"
-  - "ساعدني في تطبيق تقديم ICASSP على مشروعي الحالي"
 ---
 
 # ICASSP Submission

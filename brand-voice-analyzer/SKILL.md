@@ -1,6 +1,5 @@
 ---
 name: brand-voice-analyzer
-name_ar: "محلل صوت العلامة"
 description: >-
   Analyzes a company's content to extract and codify their brand voice into a
   comprehensive style guide. Reads website copy, blog posts, emails, and social
@@ -13,7 +12,6 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - brand
   - voice
@@ -22,15 +20,11 @@ examples:
   - Use brand voice analyzer for this task
   - Help me apply brand voice analyzer to my current project
 name_zh: "品牌语态分析"
-description_ar: "يحلل محتوى الشركة لاستخراج صوت علامتها وتقنينه في دليل أسلوب شامل. يقرأ نصوص الموقع ومنشورات المدونة ورسائل البريد ووسائل التواصل الاجتماعي لتحديد النبرة وأنماط المفردات وبنية الجمل وسمات الشخصية وتفضيلات الكلمات. يولّد brand-voice-guide.md ويراجع المحتوى الجديد مقابله."
 description_zh: >-
   读取公司官网文案、博客、邮件和社交媒体内容，提炼语气、用词习惯、句式、个性特征与偏好词汇，生成品牌语态指南 brand-voice-guide.md，并可按该指南审阅新内容。
 examples_zh:
   - "分析我们官网和博客的文案，整理一份品牌语态指南"
   - "按现有的品牌语态指南，给这篇新品公告打分并指出不符合的地方"
-examples_ar:
-  - "استخدم محلل صوت العلامة لهذه المهمة"
-  - "ساعدني في تطبيق محلل صوت العلامة على مشروعي الحالي"
 ---
 
 # Brand Voice Analyzer

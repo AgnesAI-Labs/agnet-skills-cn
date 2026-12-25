@@ -1,8 +1,6 @@
 ---
 name: user-feedback-analysis
-name_ar: "تحليل ملاحظات المستخدمين"
 name_zh: 用户反馈分析
-description_ar: "عندما تتراكم التعليقات والاستبيانات وسجلات خدمة العملاء، يصعب أن ترى بلمحة ما يقوله الجميع فعلًا. الصق ملاحظاتك الحالية هنا، وسينظم نقاط الألم الرئيسية والتسليطات والاحتياجات الحقيقية مع الاقتباسات الأصلية للمراجعة، مما يسهل تحديد ما يجب معالجته أولًا. مثالي لمراجعات المنتجات واستبيانات الدورات وملاحظات المقابلات وتصنيف الشكاوى. يحلل فقط المحتوى الذي تقدمه — لن يجمع بيانات خاصة تلقائيًا ولن يرد على العملاء نيابة عنك."
 description: >-
   When comments, surveys, and customer service records pile up, it's hard to see at a glance what
   everyone is really saying. Paste your existing feedback here, and it will organize the main pain
@@ -15,11 +13,8 @@ description_zh: >-
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 examples_zh:
   - 这是竞品电饭煲的评论，帮我分析下。
-examples_ar:
-  - "هذه مراجعات لطنجرة أرز منافسة؛ حللها لي."
 examples:
   - These are reviews of a competitor rice cooker; analyze them for me.
 license: MIT

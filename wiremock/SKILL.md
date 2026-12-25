@@ -1,6 +1,5 @@
 ---
 name: wiremock
-name_ar: "أداة WireMock"
 description: >-
   When the user wants to create HTTP mock servers with advanced request
   matching, recording, and proxying using WireMock. Also use when the user
@@ -12,7 +11,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - api-mocking
   - http
@@ -23,15 +21,11 @@ examples:
   - Use wiremock for this task
   - Help me apply wiremock to my current project
 name_zh: "WireMock HTTP 模拟"
-description_ar: "عندما يريد المستخدم إنشاء خوادم HTTP وهمية مع مطابقة طلبات متقدمة وتسجيلات وتمرير وكيل باستخدام WireMock. يُستخدم أيضًا عندما يذكر المستخدم \"wiremock\" أو \"محاكاة HTTP\" أو \"تثبيت الطلبات\" أو \"تسجيل API\" أو \"wire mock\" أو \"خادم HTTP وهمي\". لمحاكاة واجهات API القائمة على واجهة رسومية، راجع mockoon."
 description_zh: >-
   用 WireMock 搭建 HTTP 模拟服务，支持精确请求匹配、录制回放真实 API 流量、响应模板、故障注入和有状态场景，可独立运行或嵌入测试。
 examples_zh:
   - "用 WireMock 模拟支付接口，匹配特定 JSON 请求体并返回自定义响应"
   - "录制真实第三方 API 的请求响应，生成 WireMock stub 映射"
-examples_ar:
-  - "استخدم أداة WireMock لهذه المهمة"
-  - "ساعدني في تطبيق أداة WireMock على مشروعي الحالي"
 ---
 
 # WireMock

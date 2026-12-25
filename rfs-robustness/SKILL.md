@@ -1,6 +1,5 @@
 ---
 name: "rfs-robustness"
-name_ar: "فحوص المتانة لـ RFS"
 description: >-
   Use when results may be fragile or when multiple-testing / out-of-sample discipline is the bottleneck for a The Review of Financial Studies (RFS) manuscript. Builds the robustness battery referees will demand; does NOT design identification or write the rebuttal.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - rfs
   - robustness
@@ -17,14 +15,10 @@ examples:
   - Use rfs robustness for this task
   - Help me apply rfs robustness to my current project
 name_zh: "《The Review of Financial Studies》稳健性检验"
-description_ar: "استخدمه عندما قد تكون النتائج هشة أو عندما يكون انضباط الاختبارات المتعددة / خارج العينة عنق الزجاجة في مخطوطة لمجلة The Review of Financial Studies (RFS). يبني حزمة اختبارات المتانة التي سيطلبها المحكمون؛ ولا يصمم التحديد ولا يكتب الرد."
 description_zh: "针对《The Review of Financial Studies》（RFS）稿件结果可能脆弱的问题，搭建审稿人会要求的稳健性检验组合，并落实多重检验与样本外检验纪律，应对新因子和异象主张。"
 examples_zh:
   - "我这篇 RFS 异象论文测了很多变量，怎么应对多重检验质疑？"
   - "帮我给 RFS 稿件设计一套稳健性检验，看看结果会不会一换设定就没了"
-examples_ar:
-  - "استخدم فحوص المتانة لـ RFS لهذه المهمة"
-  - "ساعدني في تطبيق فحوص المتانة لـ RFS على مشروعي الحالي"
 ---
 
 # Robustness & Multiple-Testing Discipline (rfs-robustness)

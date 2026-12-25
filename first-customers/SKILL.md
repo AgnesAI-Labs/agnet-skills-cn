@@ -1,6 +1,5 @@
 ---
 name: first-customers
-name_ar: "أول العملاء"
 description: >-
   Plans and tracks the direct, one-at-a-time selling that gets a new product or
   service its first 10 to 100 paying customers: sizes the outreach needed from
@@ -17,7 +16,6 @@ license: Apache-2.0
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 tags:
   - sales
   - customer-acquisition
@@ -28,15 +26,11 @@ examples:
   - Use first customers for this task
   - Help me apply first customers to my current project
 name_zh: "首批付费客户获取"
-description_ar: "يخطط ويتتبع البيع المباشر واحدًا تلو الآخر الذي يمنح منتجًا أو خدمة جديدة أول 10 إلى 100 عميل دافع: يقدّر حجم التواصل المطلوب من معدلات تحويل المراحل وساعات المؤسس، ويبني قائمة عملاء محتملين مرتبة حسب القرب، ويشكّل عرض عميل مبكر وسعره، ويصوغ نصوص التواصل والمكالمات، ويقرأ القمع كل أسبوع. يُستخدم عندما يسأل أحد «كيف أحصل على أول عملائي»، «لا أحد يشتري، ماذا أفعل»، «اكتب بريدًا باردًا لمنتجي»، «كم شخصًا أحتاج للتواصل معه»، «هل أتقاضى من المستخدمين الأوائل»، أو «أوصلني إلى 10 عملاء دافعين». يغطي SaaS والخدمات والحرف المحلية والمنتجات غير المبنية بعد."
 description_zh: >-
   规划并跟踪新产品或服务赢得前 10 到 100 位付费客户的直接销售过程：根据转化率估算需要触达的人数，按亲疏排序潜在客户，设计早期客户报价和价格，撰写外联与通话话术，并每周复盘漏斗。
 examples_zh:
   - "产品刚上线还没人买，帮我列个计划拿到前 10 个付费客户"
   - "根据我的转化率算一下，每周要发多少封冷邮件才能签下 20 个客户"
-examples_ar:
-  - "استخدم أول العملاء لهذه المهمة"
-  - "ساعدني في تطبيق أول العملاء على مشروعي الحالي"
 ---
 
 # First Customers

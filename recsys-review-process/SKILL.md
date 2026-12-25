@@ -1,6 +1,5 @@
 ---
 name: "recsys-review-process"
-name_ar: "عملية مراجعة RecSys"
 description: >-
   Use when explaining or planning around ACM RecSys peer review — the mutually-anonymous model with at least three PC members and a Senior PC overseer, the rebuttal phase, how the reproducibility-crisis culture shapes reviewer priorities, the offline-versus-online evaluation lens, and how acceptance leads to ACM Digital Library publication.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - recsys
   - review
@@ -18,14 +16,10 @@ examples:
   - Use recsys review process for this task
   - Help me apply recsys review process to my current project
 name_zh: "ACM RecSys 审稿流程"
-description_ar: "استخدمه عند شرح أو التخطيط حول مراجعة الأقران في ACM RecSys — النموذج المتبادل إخفاء الهوية مع ثلاثة أعضاء PC على الأقل ومشرف Senior PC، ومرحلة الرد، وكيف تشكّل ثقافة أزمة القابلية للتكرار أولويات المراجعين، ومنظور تقييم دون الاتصال مقابل الاتصال، وكيف يؤدي القبول إلى النشر في ACM Digital Library."
 description_zh: "说明并帮助规划 ACM RecSys 的同行评审：实行双盲互匿名、每篇至少三位程序委员加一位资深程序委员把关，设有短暂作者答复阶段，审稿人受可复现性危机文化影响而看重离线到在线的评估链路，录用后进入 ACM Digital Library。"
 examples_zh:
   - "RecSys 的审稿是几位评审？资深 PC 在决定中起什么作用？"
   - "RecSys 审稿人会怎么看我的离线评估？帮我理解他们的评审重点"
-examples_ar:
-  - "استخدم عملية مراجعة RecSys لهذه المهمة"
-  - "ساعدني في تطبيق عملية مراجعة RecSys على مشروعي الحالي"
 ---
 
 # RecSys Review Process

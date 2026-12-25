@@ -1,6 +1,5 @@
 ---
 name: "cie-literature-review"
-name_ar: "مراجعة أدبيات CIE"
 description: >-
   Use when the literature section of a 《中国工业经济》 (China Industrial Economics) manuscript is a citation pile instead of a critical review that locates the gap. Enforces gap-driven 文献述评 (not 罗列), recent-five-year frontier coverage, and a clean separation between literature review and theory analysis.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cie
   - literature
@@ -18,14 +16,10 @@ examples:
   - Use cie literature review for this task
   - Help me apply cie literature review to my current project
 name_zh: "《中国工业经济》文献述评"
-description_ar: "تُستخدم عندما يكون قسم الأدبيات في مخطوطة 《中国工业经济》(China Industrial Economics) كومة استشهادات لا مراجعة نقدية تحدد الفجوة. يفرض 文献述评 مدفوعًا بالفجوة (لا 罗列)، وتغطية الحدود البحثية للسنوات الخمس الأخيرة، وفصلًا نظيفًا بين مراجعة الأدبيات والتحليل النظري."
 description_zh: "用于《中国工业经济》文献述评部分，把罗列式综述改写成按线索分类、指出研究缺口并映射边际贡献的述评，要求覆盖近五年中英文前沿文献，且与理论分析、方法类文献分开。"
 examples_zh:
   - "我的文献综述像在堆引文，帮我按中国工业经济的要求改成缺口驱动的述评"
   - "帮我检查文献综述有没有近五年前沿文献，并说明本文的边际贡献对应哪个不足"
-examples_ar:
-  - "استخدم مراجعة أدبيات CIE لهذه المهمة"
-  - "ساعدني في تطبيق مراجعة أدبيات CIE على مشروعي الحالي"
 ---
 
 # 文献述评（cie-literature-review）

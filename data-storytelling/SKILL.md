@@ -1,6 +1,5 @@
 ---
 name: data-storytelling
-name_ar: "سرد البيانات"
 description: >-
   Transform data into compelling narratives using visualization, context, and
   persuasive structure. Use when presenting analytics to stakeholders, creating
@@ -11,7 +10,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - data
   - storytelling
@@ -19,15 +17,11 @@ examples:
   - Use data storytelling for this task
   - Help me apply data storytelling to my current project
 name_zh: "数据叙事"
-description_ar: "حوّل البيانات إلى روايات مقنعة باستخدام التصور والسياق والبنية الإقناعية. استخدمه عند عرض التحليلات لأصحاب المصلحة، أو إنشاء تقارير بيانات، أو بناء عروض تنفيذية."
 description_zh: >-
   把数据分析结果转化为有说服力的叙事，结合可视化、上下文和结构设计，适合向高管汇报分析结论、制作季度业务复盘、撰写数据报告和投资者演示。
 examples_zh:
   - "把这份季度分析整理成面向管理层的叙事型汇报，突出核心结论"
   - "帮我写一份数据驱动的报告，让非技术读者也能看懂并接受建议"
-examples_ar:
-  - "استخدم سرد البيانات لهذه المهمة"
-  - "ساعدني في تطبيق سرد البيانات على مشروعي الحالي"
 ---
 
 # Data Storytelling

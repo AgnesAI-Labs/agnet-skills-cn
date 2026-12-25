@@ -1,6 +1,5 @@
 ---
 name: elixir
-name_ar: "Elixir"
 description: >-
   Elixir is a functional language on the Erlang VM (BEAM) for concurrent,
   fault-tolerant and distributed systems. Use when someone asks to "write
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - elixir
   - erlang
@@ -24,15 +22,11 @@ examples:
   - Use elixir for this task
   - Help me apply elixir to my current project
 name_zh: "Elixir 语言"
-description_ar: "Elixir لغة وظيفية على آلة Erlang الافتراضية (BEAM) للأنظمة المتزامنة والمتسامحة مع الأعطال والموزعة. استخدمها عندما يطلب شخص «write Elixir» أو «build a Phoenix app» أو «Phoenix LiveView» أو «GenServer» أو «supervision tree» أو «Ecto schema or changeset» أو «mix project»، أو يحتاج إلى عمليات خفيفة، وموثوقية «let it crash»، وواجهات ويب فورية."
 description_zh: >-
   Elixir 是运行在 Erlang VM 上的函数式语言，适合并发、容错和分布式系统，覆盖 GenServer、监督树、Phoenix LiveView 和 Ecto。
 examples_zh:
   - "用 Elixir 写一个 GenServer 限流器，崩溃后能被监督树自动重启"
   - "用 Phoenix LiveView 做一个不写 JavaScript 的实时仪表板"
-examples_ar:
-  - "استخدم Elixir لهذه المهمة"
-  - "ساعدني في تطبيق Elixir على مشروعي الحالي"
 ---
 
 # Elixir — Functional Language for Scalable Applications

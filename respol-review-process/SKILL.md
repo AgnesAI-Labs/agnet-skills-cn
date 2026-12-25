@@ -1,6 +1,5 @@
 ---
 name: "respol-review-process"
-name_ar: "عملية المراجعة (Research Policy)"
 description: >-
   Use when calibrating expectations and choreography for the Research Policy (RP) review cycle — the double-blind process, the out-of-scope desk screen, handling-editor routing, the Research Note option, and what RP referees reward versus reject. Sets expectations; it does not draft the response letter (respol-rebuttal).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - respol
   - review
@@ -18,14 +16,10 @@ examples:
   - Use respol review process for this task
   - Help me apply respol review process to my current project
 name_zh: "《Research Policy》审稿流程"
-description_ar: "يُستخدم عند معايرة التوقعات وتنظيم دورة المراجعة في Research Policy (RP) — العملية المزدوجة المجهولة، وفحص المكتب خارج النطاق، وتوجيه محرر المعالجة، وخيار Research Note، وما يكافئه محكّمو RP وما يرفضونه. يضع التوقعات؛ لا يصوغ رسالة الرد (respol-rebuttal)."
 description_zh: "帮助熟悉 Research Policy（RP）的审稿周期与规则：双盲评审、超出范围的编辑初筛、按领域分配处理编辑、Research Note 选项，以及 RP 审稿人通常奖励和否决的稿件特征。用于设定预期，不负责起草回复信。"
 examples_zh:
   - "Research Policy 的审稿流程是怎样的？被 desk reject 后怎么判断是范围问题？"
   - "我的稿子该投 Research Policy 全文还是 Research Note？帮我分析"
-examples_ar:
-  - "استخدم عملية المراجعة (Research Policy) لهذه المهمة"
-  - "ساعدني في تطبيق عملية المراجعة (Research Policy) على مشروعي الحالي"
 ---
 
 # Review Process (respol-review-process)

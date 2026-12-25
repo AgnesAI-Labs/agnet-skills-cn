@@ -1,6 +1,5 @@
 ---
 name: "jwe-submission"
-name_ar: "التقديم إلى مجلة الاقتصاد العالمي"
 description: >-
   Use for the pre-submission preflight to 《世界经济》 (The Journal of World Economy) — checking footnote (页下注) conventions, reference list at the end, 内容提要 (no official length) + 3–5 keywords, title ≤ 26 characters, bilingual title, blind-review anonymity, and the official online submission site (www.jweonline.cn). Use right before submitting; verify every rule against the journal's current 投稿须知.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jwe
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use jwe submission for this task
   - Help me apply jwe submission to my current project
 name_zh: "《世界经济》投稿检查"
-description_ar: "استخدمها للفحص المسبق قبل التقديم إلى مجلة الاقتصاد العالمي (《世界经济》) — التحقق من قواعد الحواشي السفلية، وقائمة المراجع في النهاية، وملخص المحتوى (لا طول رسمي) + 3–5 كلمات مفتاحية، وعنوان بطول ≤ 26 حرفًا، وعنوان ثنائي اللغة، وإخفاء الهوية في المراجعة المغلقة، وموقع التقديم الإلكتروني الرسمي (www.jweonline.cn). استخدمها قبل التقديم مباشرةً؛ وتحقق من كل قاعدة مقابل دليل التقديم الحالي للمجلة."
 description_zh: "《世界经济》投稿前预检：页下注体例、文末参考文献、内容提要（官网未定字数）与 3–5 个关键词、标题不超过 26 字及中英文题名、双匿名要求，以及唯一官方投稿网站和终审后数据代码提交规定。投稿前逐项核对现行投稿须知。"
 examples_zh:
   - "准备投《世界经济》，帮我核对标题 26 字上限、关键词数量和脚注体例"
   - "投稿前帮我检查正文是否去掉了作者姓名和可泄露身份的提示"
-examples_ar:
-  - "استخدم التقديم إلى مجلة الاقتصاد العالمي لهذه المهمة"
-  - "ساعدني في تطبيق التقديم إلى مجلة الاقتصاد العالمي على مشروعي الحالي"
 ---
 
 # 投稿前 preflight（jwe-submission）

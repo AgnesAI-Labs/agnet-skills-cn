@@ -1,6 +1,5 @@
 ---
 name: redis
-name_ar: "Redis"
 description: >-
   Redis is an in-memory data store used as a cache, session store, message
   broker and counter service. Use when adding a cache layer, storing sessions,
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - redis
   - caching
@@ -24,15 +22,11 @@ examples:
   - Use redis for this task
   - Help me apply redis to my current project
 name_zh: "Redis 内存数据存储"
-description_ar: "Redis هو مخزن بيانات في الذاكرة يُستخدم كذاكرة تخزين مؤقت ومخزن جلسات ووسيط رسائل وخدمة عدّادات. استخدمه عند إضافة طبقة تخزين مؤقت أو تخزين الجلسات أو تحديد معدل API أو تشغيل النشر/الاشتراك أو Streams مع مجموعات المستهلكين أو أخذ قفل موزع أو بناء لوحة صدارة أو تكوين Redis للإنتاج (الثبات، maxmemory، الإخلاء)."
 description_zh: >-
   Redis 是内存数据存储，常用作缓存、会话存储、消息代理和计数器服务，也支持限流、分布式锁、排行榜、Streams 消费组以及生产环境持久化配置。
 examples_zh:
   - "给我的 API 加一层 Redis 缓存并实现滑动窗口限流"
   - "用 Redis 写一个排行榜和带消费者组的 Streams 队列"
-examples_ar:
-  - "استخدم Redis لهذه المهمة"
-  - "ساعدني في تطبيق Redis على مشروعي الحالي"
 ---
 
 # Redis

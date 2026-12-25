@@ -1,23 +1,17 @@
 ---
 name: penpot-uiux-design
-name_ar: "تصميم UI/UX في Penpot"
 name_zh: "Penpot 设计"
-description_ar: "دليل شامل لإنشاء تصاميم UI/UX احترافية في Penpot باستخدام أدوات MCP. استخدم هذه المهارة عندما: (1) إنشاء تصاميم UI/UX جديدة لتطبيقات الويب أو الجوال أو سطح المكتب، (2) بناء أنظمة تصميم بمكوّنات ورموز، (3) تصميم لوحات تحكم أو نماذج أو تنقل أو صفحات هبوط، (4) تطبيق معايير إمكانية الوصول وأفضل الممارسات، (5) اتباع إرشادات المنصات (iOS، Android، Material Design)، (6) مراجعة تصاميم Penpot الحالية لتحسين قابلية الاستخدام. المحفزات: «design a UI» و«create interface» و«build layout» و«design dashboard» و«create form» و«design landing page» و«make it accessible» و«design system» و«component library»."
 description: "Comprehensive guide for creating professional UI/UX designs in Penpot using MCP tools. Use this skill when: (1) Creating new UI/UX designs for web, mobile, or desktop applications, (2) Building design systems with components and tokens, (3) Designing dashboards, forms, navigation, or landing pages, (4) Applying accessibility standards and best practices, (5) Following platform guidelines (iOS, Android, Material Design), (6) Reviewing or improving existing Penpot designs for usability. Triggers: \"design a UI\", \"create interface\", \"build layout\", \"design dashboard\", \"create form\", \"design landing page\", \"make it accessible\", \"design system\", \"component library\"."
 description_zh: "在 Penpot 中创建专业 UI/UX 设计的完整指南（经 penpot-mcp）：界面设计、组件与令牌的设计系统、仪表盘/表单/落地页、无障碍标准与 iOS/Android/Material 平台规范。用 Penpot 做设计时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 examples:
   - "Design a dashboard in Penpot"
   - "Build a component library with tokens"
 examples_zh:
   - "在 Penpot 里设计一个仪表盘"
   - "用令牌搭一套组件库"
-examples_ar:
-  - "صمّم لوحة تحكم في Penpot"
-  - "ابنِ مكتبة مكوّنات برموز تصميم"
 author: GitHub
 version: 1.0.0
 tags:

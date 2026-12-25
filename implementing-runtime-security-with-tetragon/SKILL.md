@@ -1,6 +1,5 @@
 ---
 name: "implementing-runtime-security-with-tetragon"
-name_ar: "أمن وقت التشغيل باستخدام Tetragon"
 description: >-
   Implements eBPF-based runtime observability and in-kernel enforcement in Kubernetes with Cilium Tetragon, monitoring process execution, file access, network connections, and syscalls, and blocking dangerous calls at the kernel level. Use when deploying Tetragon to detect or block syscalls such as ptrace, mount, and unshare, enforcing kernel-level policy, or adding low-overhead runtime detection to a cluster. Keywords: Tetragon, Cilium, eBPF, TracingPolicy, kprobe, enforcement, process lineage. Do not use for Falco-based detection - use detecting-container-runtime-threats-with-falco.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - runtime
   - security
@@ -18,14 +16,10 @@ examples:
   - Use implementing runtime security with tetragon for this task
   - Help me apply implementing runtime security with tetragon to my current project
 name_zh: "Cilium Tetragon 运行时安全"
-description_ar: "ينفذ المراقبة وقت التشغيل والفرض داخل النواة عبر eBPF في Kubernetes باستخدام Cilium Tetragon، ويراقب تنفيذ العمليات والوصول إلى الملفات واتصالات الشبكة واستدعاءات النظام، ويحظر الاستدعاءات الخطرة على مستوى النواة. يُستخدم عند نشر Tetragon لكشف أو حظر استدعاءات النظام مثل ptrace وmount وunshare، أو فرض سياسات على مستوى النواة، أو إضافة كشف منخفض الحمل وقت التشغيل إلى العنقود. كلمات مفتاحية: Tetragon، Cilium، eBPF، TracingPolicy، kprobe، فرض، سلالة العمليات. لا يُستخدم للكشف القائم على Falco — استخدم detecting-container-runtime-threats-with-falco."
 description_zh: "用 Cilium Tetragon 基于 eBPF 在 Kubernetes 内核层面监控进程执行、文件访问、网络连接和系统调用，并通过 TracingPolicy 阻断 ptrace、mount、unshare 等危险调用，实现低开销的运行时检测与强制执行。"
 examples_zh:
   - "给我们的 K8s 集群部署 Tetragon，用 TracingPolicy 拦截容器里的 ptrace 调用"
   - "用 Tetragon 按进程谱系监控容器内的文件访问和网络连接"
-examples_ar:
-  - "استخدم أمن وقت التشغيل باستخدام Tetragon لهذه المهمة"
-  - "ساعدني في تطبيق أمن وقت التشغيل باستخدام Tetragon على مشروعي الحالي"
 ---
 
 # Implementing Runtime Security with Tetragon

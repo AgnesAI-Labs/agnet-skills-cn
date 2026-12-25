@@ -1,6 +1,5 @@
 ---
 name: procurement-optimizer
-name_ar: "محسّن المشتريات"
 description: >-
   Cut spend on software and suppliers: SaaS audit, category spend review, slow
   purchasing cycles, supplier consolidation. Use whenever the user asks which
@@ -11,7 +10,6 @@ license: MIT
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - bizops
   - procurement
@@ -23,15 +21,11 @@ examples:
   - Use procurement optimizer for this task
   - Help me apply procurement optimizer to my current project
 name_zh: "采购支出优化"
-description_ar: "قلّل الإنفاق على البرمجيات والمورّدين: تدقيق SaaS، ومراجعة إنفاق الفئات، ودورات الشراء البطيئة، وتوحيد المورّدين. يُستخدم متى سأل المستخدم عن الأدوات أو المورّدين الذين يجب حذفهم، أو أين يذهب المال، أو لماذا يستغرق الشراء وقتًا طويلًا."
 description_zh: >-
   面向软件和供应商支出的优化分析，包括 SaaS 工具审计、按 UNSPSC 分类梳理支出、采购周期瓶颈分析和风险均衡的供应商整合建议，帮助判断该砍哪些工具、钱花在哪里。
 examples_zh:
   - "帮我审计一下公司所有 SaaS 订阅，找出功能重复可以砍掉的工具"
   - "梳理今年采购支出分类，看看哪些品类占了 80% 的成本"
-examples_ar:
-  - "استخدم محسّن المشتريات لهذه المهمة"
-  - "ساعدني في تطبيق محسّن المشتريات على مشروعي الحالي"
 ---
 
 # Procurement Optimizer — Spend Categorization + Supplier Rationalization

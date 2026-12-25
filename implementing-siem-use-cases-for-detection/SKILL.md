@@ -1,6 +1,5 @@
 ---
 name: "implementing-siem-use-cases-for-detection"
-name_ar: "تنفيذ حالات كشف SIEM"
 description: >-
   'Implements SIEM detection use cases by designing correlation rules, threshold alerts, and behavioral analytics mapped to MITRE ATT&CK techniques across Splunk, Elastic, and Sentinel. Use when SOC teams need to expand detection coverage, formalize use case lifecycle management, or build a detection library aligned to organizational threat profile. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - siem
   - use
@@ -19,14 +17,10 @@ examples:
   - Use implementing siem use cases for detection for this task
   - Help me apply implementing siem use cases for detection to my current project
 name_zh: "SIEM 检测用例库建设"
-description_ar: "ينفّذ حالات استخدام كشف SIEM عبر تصميم قواعد الارتباط والتنبيهات الحدّية والتحليلات السلوكية المرتبطة بتقنيات MITRE ATT&CK عبر Splunk وElastic وSentinel. يُستخدم عندما تحتاج فرق SOC إلى توسيع تغطية الكشف، أو رسم إطار لإدارة دورة حياة حالات الاستخدام، أو بناء مكتبة كشف متوافقة مع الملف التعريفي للتهديدات في المؤسسة."
 description_zh: "在 Splunk、Elastic 和 Microsoft Sentinel 上按 MITRE ATT&CK 技术设计关联规则、阈值告警和行为分析，覆盖检测用例的缺口评估、设计、测试与部署，帮助 SOC 扩展检测覆盖并建立正式用例管理流程。"
 examples_zh:
   - "用 ATT&CK Navigator 盘点我们 SIEM 现有规则的覆盖缺口并补齐检测用例"
   - "按正式流程为我们的 Splunk ES 设计并测试一套新的检测用例"
-examples_ar:
-  - "استخدم تنفيذ حالات كشف SIEM لهذه المهمة"
-  - "ساعدني في تطبيق تنفيذ حالات كشف SIEM على مشروعي الحالي"
 ---
 # Implementing SIEM Use Cases for Detection
 

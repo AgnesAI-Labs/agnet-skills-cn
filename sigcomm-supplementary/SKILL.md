@@ -1,6 +1,5 @@
 ---
 name: "sigcomm-supplementary"
-name_ar: "المواد التكميلية لـ SIGCOMM"
 description: >-
   Use when organizing the material around an ACM SIGCOMM paper — deciding what lives in the 12-page body versus references versus optional appendices, keeping the main paper self-contained, anticipating the shepherd's appendix-necessity approval, and placing extended measurements and proofs outside the cap without hiding load-bearing content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - sigcomm
   - supplementary
@@ -17,14 +15,10 @@ examples:
   - Use sigcomm supplementary for this task
   - Help me apply sigcomm supplementary to my current project
 name_zh: "ACM SIGCOMM 补充材料"
-description_ar: "يُستخدم عند تنظيم المواد المحيطة بورقة ACM SIGCOMM — تقرير ما يوضع في متن الـ12 صفحة مقابل المراجع مقابل الملاحق الاختيارية، وإبقاء الورقة الرئيسية مكتفية ذاتيًا، واستباق موافقة المشرف على ضرورة الملاحق، ووضع القياسات والبراهين الموسّعة خارج الحد دون إخفاء محتوى أساسي."
 description_zh: "组织 ACM SIGCOMM 论文周边材料，划分12页正文、参考文献与可选附录的边界，保持主文自含并预判 shepherd 对附录必要性的审批，把扩展测量与证明放在篇幅之外。"
 examples_zh:
   - "这篇 SIGCOMM 论文的扩展测量放正文还是附录？"
   - "按 SIGCOMM 要求检查主文是否自含、附录是否必要"
-examples_ar:
-  - "استخدم المواد التكميلية لـ SIGCOMM لهذه المهمة"
-  - "ساعدني في تطبيق المواد التكميلية لـ SIGCOMM على مشروعي الحالي"
 ---
 
 # SIGCOMM Supplementary

@@ -1,6 +1,5 @@
 ---
 name: "geophysical-research-letters"
-name_ar: "مجلة Geophysical Research Letters"
 description: >-
   Use when targeting Geophysical Research Letters (GRL) or deciding whether an Earth or space science manuscript fits this high-impact short-format venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - geophysical
   - research
@@ -18,14 +16,10 @@ examples:
   - Use geophysical research letters for this task
   - Help me apply geophysical research letters to my current project
 name_zh: "《Geophysical Research Letters》期刊匹配"
-description_ar: "يُستخدم عند الاستهداف في Geophysical Research Letters (GRL) أو عند تقرير ما إذا كانت مخطوطة في علوم الأرض أو الفضاء تناسب هذه الجهة قصيرة الصيغة وعالية التأثير. يضمّن ملاءمة المجلة وتأطيرها ومعيار الطريقة والأدلة وأسلوبها الداخلي وإعادة فحص التقديم الرسمي واستدلالات الرفض المكتبي."
 description_zh: "短篇高影响地球与空间科学快报投 AGU 旗下 Wiley 出版的 Geophysical Research Letters 前的契合分析：该刊要求简洁而重要，覆盖大气、海洋、固体地球、水文、冰冻圈、生物地球科学与空间物理。"
 examples_zh:
   - "我的大气外强迫研究适合投 Geophysical Research Letters 吗？"
   - "帮我把这篇海洋学成果提炼成一个 GRL 短篇快报的核心发现"
-examples_ar:
-  - "استخدم مجلة Geophysical Research Letters لهذه المهمة"
-  - "ساعدني في تطبيق مجلة Geophysical Research Letters على مشروعي الحالي"
 ---
 
 # Geophysical Research Letters (geophysical-research-letters)

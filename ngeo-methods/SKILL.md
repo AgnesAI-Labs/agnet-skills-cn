@@ -1,6 +1,5 @@
 ---
 name: "ngeo-methods"
-name_ar: "طرق Nature Geoscience"
 description: >-
   Use when building the online Methods section of a Nature Geoscience manuscript so every quantitative Earth-science claim is grounded in data, model diagnostics, and quantified uncertainty. Structures Methods and the reproducibility layer; does not design figures or frame the headline result.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ngeo
   - methods
@@ -17,14 +15,10 @@ examples:
   - Use ngeo methods for this task
   - Help me apply ngeo methods to my current project
 name_zh: "《Nature Geoscience》在线方法编写"
-description_ar: "استخدمه عند بناء قسم Methods عبر الإنترنت لمخطوطة Nature Geoscience بحيث يستند كل ادعاء كمي في علوم الأرض إلى البيانات وتشخيصات النموذج وعدم اليقين المقدّر كميًا. يبني هيكل Methods وطبقة قابلية التكرار؛ ولا يصمم الأشكال أو يؤطّر النتيجة الرئيسية."
 description_zh: "搭建 Nature Geoscience 的在线方法部分，让每项定量地球科学结论都落实到数据、模型诊断与量化的不确定性上。技能区分正文只需保留的关键约束与在线方法应承载的完整可复现细节，涵盖仪器、采样、模型配置、误差传播以及数据与代码可用性陈述。"
 examples_zh:
   - "这些仪器参数和模型配置该放 Nature Geoscience 正文还是在线方法？"
   - "审稿人问我的不确定性怎么传播的，帮我按 online Methods 的要求写清楚"
-examples_ar:
-  - "استخدم طرق Nature Geoscience لهذه المهمة"
-  - "ساعدني في تطبيق طرق Nature Geoscience على مشروعي الحالي"
 ---
 
 # Nature Geoscience Methods (ngeo-methods)

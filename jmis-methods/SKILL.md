@@ -1,6 +1,5 @@
 ---
 name: "jmis-methods"
-name_ar: "المنهجية — JMIS"
 description: >-
   Use when choosing and defending the research design for a Journal of Management Information Systems (JMIS) manuscript — IT-value/platform econometrics, a behavioral survey or experiment, an analytical/economic model, or a design-science/data-science artifact. Matches the method to the IS claim and the ≤50-page budget; it designs the study and hands estimation/evaluation to jmis-data-analysis.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jmis
   - methods
@@ -17,14 +15,10 @@ examples:
   - Use jmis methods for this task
   - Help me apply jmis methods to my current project
 name_zh: "《Journal of Management Information Systems》方法设计"
-description_ar: "استخدمها عند اختيار والدفاع عن تصميم البحث لمخطوطة Journal of Management Information Systems (JMIS) — اقتصاد قياسي لقيمة/منصة تقنية المعلومات، أو مسح/تجربة سلوكية، أو نموذج تحليلي/اقتصادي، أو منتج علم تصميم/علم بيانات. تطابق الطريقة مع ادعاء نظم المعلومات وميزانية ≤50 صفحة؛ تصمم الدراسة وتسلم التقدير/التقييم إلى jmis-data-analysis."
 description_zh: "选定并辩护《Journal of Management Information Systems》（JMIS）稿件的研究设计：IT 价值/平台计量经济学、行为问卷或实验、解析/经济模型、设计科学或数据科学产物，使方法与信息系统主张以及 50 页篇幅相匹配。"
 examples_zh:
   - "我声称 IT 投入提升企业价值，但设计只有横断面相关，按 JMIS 要求该怎么设计识别策略"
   - "设计科学类稿件投 JMIS，方法部分该怎么说明评估标准和证据类型？"
-examples_ar:
-  - "استخدم المنهجية — JMIS لهذه المهمة"
-  - "ساعدني في تطبيق المنهجية — JMIS على مشروعي الحالي"
 ---
 
 # Research Design & Methods (jmis-methods)

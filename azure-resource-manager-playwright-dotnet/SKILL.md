@@ -1,23 +1,17 @@
 ---
 name: azure-resource-manager-playwright-dotnet
-name_ar: "Playwright Testing عبر ARM لـ .NET"
 name_zh: "Playwright 资源管理 .NET"
-description_ar: "SDK لـ Azure Resource Manager الخاص بـ Microsoft Playwright Testing في .NET. تُستخدم لعمليات مستوى الإدارة: إنشاء مساحات عمل Playwright Testing وإدارتها، والتحقق من توافر الأسماء، وإدارة حصص مساحات العمل عبر Azure Resource Manager. ليست لتشغيل اختبارات Playwright — استخدم Azure.Developer.MicrosoftPlaywrightTesting.NUnit لذلك. المحفزات: «Playwright workspace»، «create Playwright Testing workspace»، «manage Playwright resources»، «ARM Playwright»، «PlaywrightWorkspaceResource»، «provision Playwright Testing»."
 description: "Azure Resource Manager SDK for Microsoft Playwright Testing in .NET. Use for MANAGEMENT PLANE operations: creating/managing Playwright Testing workspaces, checking name availability, and managing workspace quotas via Azure Resource Manager. NOT for running Playwright tests - use Azure.Developer.MicrosoftPlaywrightTesting.NUnit for that. Triggers: \"Playwright workspace\", \"create Playwright Testing workspace\", \"manage Playwright resources\", \"ARM Playwright\", \"PlaywrightWorkspaceResource\", \"provision Playwright Testing\"."
 description_zh: "Microsoft Playwright Testing .NET 管理面 SDK：经 Resource Manager 创建和管理测试工作区、检查名称可用性与配额。运行测试本身请用 Playwright Testing NUnit 包。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Provision a Playwright Testing workspace"
   - "Check quotas on our workspace"
 examples_zh:
   - "开通一个 Playwright 测试工作区"
   - "查一下工作区的配额"
-examples_ar:
-  - "زوّد مساحة عمل Playwright Testing"
-  - "افحص الحصص على مساحة العمل لدينا"
 author: Microsoft
 version: 1.0.0
 tags:

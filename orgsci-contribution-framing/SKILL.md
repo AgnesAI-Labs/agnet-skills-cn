@@ -1,6 +1,5 @@
 ---
 name: "orgsci-contribution-framing"
-name_ar: "تأطير مساهمة OrgSci"
 description: >-
   Use when drafting the cover-letter contribution case (a concise statement, ideally under 500 words) and the discussion section for an Organization Science manuscript — articulating the overall contribution to organization research from any of the journal's accepted sources, not novelty for its own sake. This is the single most decisive skill for desk-survival at this venue.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - orgsci
   - contribution
@@ -18,14 +16,10 @@ examples:
   - Use orgsci contribution framing for this task
   - Help me apply orgsci contribution framing to my current project
 name_zh: "《Organization Science》贡献凝练"
-description_ar: "استخدمه عند صياغة بيان المساهمة في خطاب التغطية (بيان موجز، يُفضّل أن يقل عن 500 كلمة) وقسم المناقشة لمخطوطة Organization Science — بتوضيح المساهمة الإجمالية في أبحاث التنظيم من أي من المصادر المقبولة لدى الدورية، لا الجدة لمجردها. هذه المهارة الأكثر حسمًا للنجاة من الرفض المكتبي في هذه الجهة."
 description_zh: "撰写 Organization Science 投稿信中的贡献论证（建议 500 词以内）和讨论部分，清晰说出研究对整个组织研究而非狭隘新颖性的贡献。它是该刊通过编辑初筛最关键的技能，适合编辑回复“有趣但贡献不清”或稿件只谈新颖性时使用。"
 examples_zh:
   - "高级编辑说我的贡献不清楚，帮我按 Organization Science 的标准重写贡献陈述"
   - "帮我写 Organization Science 投稿信里 500 词以内的贡献论证"
-examples_ar:
-  - "استخدم تأطير مساهمة OrgSci لهذه المهمة"
-  - "ساعدني في تطبيق تأطير مساهمة OrgSci على مشروعي الحالي"
 ---
 
 # Contribution Framing & the Contribution Statement (orgsci-contribution-framing)

@@ -1,6 +1,5 @@
 ---
 name: "auditing-aws-s3-bucket-permissions"
-name_ar: "تدقيق أذونات حاويات AWS S3"
 description: >-
   'Systematically audit AWS S3 bucket permissions to identify publicly accessible buckets, overly permissive ACLs, misconfigured bucket policies, and missing encryption settings using AWS CLI, S3audit, and Prowler to enforce least-privilege data access controls. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - aws
   - s3
@@ -19,14 +17,10 @@ examples:
   - Use auditing aws s3 bucket permissions for this task
   - Help me apply auditing aws s3 bucket permissions to my current project
 name_zh: "AWS S3 存储桶权限审计"
-description_ar: "يدقق منهجيًا أذونات حاويات AWS S3 لتحديد الحاويات المتاحة للعموم وقوائم ACL المفرطة في السماح وسياسات الحاويات المسيئة الإعداد وإعدادات التشفير المفقودة باستخدام AWS CLI وS3audit وProwler لفرض ضوابط وصول البيانات بأقل صلاحية."
 description_zh: "系统审计 AWS S3 存储桶权限，用 AWS CLI、S3audit 和 Prowler 找出公开可访问的桶、过度宽松的 ACL、配置错误的桶策略和缺失的加密设置，以落实最小权限的数据访问控制。"
 examples_zh:
   - "用 Prowler 和 S3audit 扫一遍我们所有 S3 桶，列出公开可读和没开加密的"
   - "检查这批 S3 桶策略和 ACL 有没有配置成所有人可写或可列目录"
-examples_ar:
-  - "استخدم تدقيق أذونات حاويات AWS S3 لهذه المهمة"
-  - "ساعدني في تطبيق تدقيق أذونات حاويات AWS S3 على مشروعي الحالي"
 ---
 
 # Auditing AWS S3 Bucket Permissions

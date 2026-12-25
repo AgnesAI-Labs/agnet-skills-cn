@@ -1,6 +1,5 @@
 ---
 name: "curranthro-rebuttal"
-name_ar: "رد Current Anthropology"
 description: >-
   Use when responding to a Current Anthropology (CA) decision OR writing the author's Reply to the published CA✩ Comments. CA has two distinct response tasks — a normal revise-and-resubmit letter to referees/editor before acceptance, and the public, signed Reply to invited commentators printed alongside an accepted Major Article. Structures both; it does not fabricate new evidence.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - curranthro
   - rebuttal
@@ -17,14 +15,10 @@ examples:
   - Use curranthro rebuttal for this task
   - Help me apply curranthro rebuttal to my current project
 name_zh: "《Current Anthropology》审稿回复与评论答复"
-description_ar: "استخدمه عند الرد على قرار Current Anthropology (CA) أو كتابة رد المؤلف على CA✩ Comments المنشورة. لـ CA مهمتان استجابة متمايزتان — خطاب مراجعة وإعادة تقديم عادي للمحكمين/المحرر قبل القبول، ورد عام موقّع على المعلقين المدعوين يُطبع إلى جانب Major Article مقبولة. ينظم الاثنتين؛ ولا يختلق أدلة جديدة."
 description_zh: "应对 Current Anthropology 的两种回复任务：录用前给审稿人和编辑的私下逐条 R&R 答复信，以及 Major Article 录用后针对随刊公开发表的 CA✩ Comments 撰写署名作者 Reply。技能先判断处在哪种任务，再用对应套路组织论证，不编造新证据。"
 examples_zh:
   - "Current Anthropology 给了 R&R，帮我写逐条回复信并规划修订"
   - "我的 CA Major Article 收到国际学者的评论了，帮我组织要发表的作者 Reply"
-examples_ar:
-  - "استخدم رد Current Anthropology لهذه المهمة"
-  - "ساعدني في تطبيق رد Current Anthropology على مشروعي الحالي"
 ---
 
 # Rebuttal & the CA✩ Reply (curranthro-rebuttal)

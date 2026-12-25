@@ -1,6 +1,5 @@
 ---
 name: "comparative-economic-and-social-systems"
-name_ar: "الأنظمة الاقتصادية والاجتماعية المقارنة"
 description: >-
   Use when targeting 《经济社会体制比较》(Comparative Economic and Social Systems — 中央党史和文献研究院主管、中央编译出版社主办的 CSSCI 双月刊, 1985 年创刊, 不收版面/审稿费) or deciding whether a Chinese social-science/econ/management manuscript fits this journal. Applies the journal's fit, comparative framing, abstract/keyword house-style, official-submission-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - comparative
   - economic
@@ -19,14 +17,10 @@ examples:
   - Use comparative economic and social systems for this task
   - Help me apply comparative economic and social systems to my current project
 name_zh: "《经济社会体制比较》期刊匹配"
-description_ar: "استخدمه عند استهداف 《经济社会体制比较》(Comparative Economic and Social Systems — تُشرف عليها 中央党史和文献研究院 وتنشرها 中央编译出版社، مجلة CSSCI كل شهرين، تأسست 1985، لا رسوم نشر/تحكيم) أو تقرير ما إذا كانت مخطوطة صينية في العلوم الاجتماعية/الاقتصاد/الإدارة تناسب هذه المجلة. يطبّق ملاءمة المجلة والتأطير المقارن وأسلوب الملخص/الكلمات المفتاحية وإعادة الفحص الرسمي للتقديم واستدلالات الرفض المكتبي."
 description_zh: "判断中文经济社会学或经管稿件是否适合投 CSSCI 双月刊《经济社会体制比较》，该刊由中央党史和文献研究院主管、中央编译出版社主办，以比较视角与制度分析见长；核对选题契合、比较框架、摘要关键词体例与退稿风险。"
 examples_zh:
   - "我写的市场化改革比较研究适合投《经济社会体制比较》吗？"
   - "帮我把这篇政策罗列型稿件改写成比较制度分析的框架"
-examples_ar:
-  - "استخدم الأنظمة الاقتصادية والاجتماعية المقارنة لهذه المهمة"
-  - "ساعدني في تطبيق الأنظمة الاقتصادية والاجتماعية المقارنة على مشروعي الحالي"
 ---
 
 # 《经济社会体制比较》投稿（comparative-economic-and-social-systems）

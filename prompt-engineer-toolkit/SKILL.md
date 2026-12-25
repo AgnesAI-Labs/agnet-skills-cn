@@ -1,6 +1,5 @@
 ---
 name: prompt-engineer-toolkit
-name_ar: "مجموعة أدوات هندسة الأوامر"
 description: >-
   Use when a marketing team's AI prompts need testing, versioning or governance,
   before shipping a prompt. A/B tests prompts against cases with
@@ -11,7 +10,6 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - prompt
   - engineer
@@ -20,15 +18,11 @@ examples:
   - Use prompt engineer toolkit for this task
   - Help me apply prompt engineer toolkit to my current project
 name_zh: "提示词测试与版本治理"
-description_ar: "يُستخدم عندما تحتاج أوامر الذكاء الاصطناعي في فريق التسويق إلى اختبار أو إصدارات أو حوكمة قبل إطلاق الأمر. يختبر الأوامر عبر حالات باستخدام prompt_tester.py ويحتفظ بنسخ متمايزة باستخدام prompt_versioner.py."
 description_zh: >-
   面向营销团队的提示词治理工具，用结构化用例做 A/B 测试和量化评分，用带 diff 的版本管理跟踪提示词变更，并建立回归检查，在提示词上线前把控质量。
 examples_zh:
   - "帮我对这版营销文案提示词做 A/B 测试，看看哪个效果更好"
   - "把这几个提示词变体纳入版本管理，并跑一遍回归测试"
-examples_ar:
-  - "استخدم مجموعة أدوات هندسة الأوامر لهذه المهمة"
-  - "ساعدني في تطبيق مجموعة أدوات هندسة الأوامر على مشروعي الحالي"
 ---
 
 # Prompt Engineer Toolkit

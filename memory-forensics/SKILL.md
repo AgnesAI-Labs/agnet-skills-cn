@@ -1,6 +1,5 @@
 ---
 name: memory-forensics
-name_ar: "التحليل الجنائي للذاكرة"
 description: >-
   Master memory forensics techniques including memory acquisition, process
   analysis, and artifact extraction using Volatility and related tools. Use when
@@ -12,7 +11,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - memory
   - forensics
@@ -20,15 +18,11 @@ examples:
   - Use memory forensics for this task
   - Help me apply memory forensics to my current project
 name_zh: "内存取证分析"
-description_ar: "أتقن تقنيات التحليل الجنائي للذاكرة بما يشمل الحصول على الذاكرة وتحليل العمليات واستخراج الآثار باستخدام Volatility وأدوات ذات صلة. استخدمه عند تحليل تفريغات الذاكرة أو التحقيق في الحوادث أو إجراء تحليل برمجيات خبيثة من التقاطات RAM."
 description_zh: >-
   使用 Volatility 等工具获取和分析内存转储，提取进程、注入代码、网络连接等痕迹，用于事件响应和恶意软件分析。
 examples_zh:
   - "用 Volatility 3 分析这个内存转储，找出可疑进程和网络连接"
   - "从这台 Windows 机器的内存镜像中提取凭据和进程注入痕迹"
-examples_ar:
-  - "استخدم التحليل الجنائي للذاكرة لهذه المهمة"
-  - "ساعدني في تطبيق التحليل الجنائي للذاكرة على مشروعي الحالي"
 ---
 
 # Memory Forensics

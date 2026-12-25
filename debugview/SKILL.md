@@ -1,8 +1,6 @@
 ---
 name: debugview
-name_ar: "DebugView لتشخيص Windows"
 name_zh: "DebugView 调试捕获"
-description_ar: "واجهة Sysinternals DebugView CLI (DbgViewCli) لالتقاط مخرجات تنقيح Windows في وضع المستخدم ووضع kernel من سطر الأوامر وتحليلها. استخدمها لـ: التقاط مخرجات OutputDebugString، والتقاط kernel DbgPrint/KdPrint، وتسجيل تنقيح وقت الإقلاع، ومراقبة التنقيح عن بُعد، وتصفية مخرجات التنقيح حسب PID أو اسم العملية، وتحليل تفريغات الأعطال، والتقاط التنقيح الآلي بتنفيذ محدود. لا تستخدمها لـ: المنصات غير التابعة لـ Windows، وأطر التسجيل على مستوى التطبيقات (log4j، وserilog)، وAzure Monitor أو القياس عن بُعد السحابي، وتتبّع ETW (استخدم WPR/xperf بدلًا منه)، وتفريغات أعطال وضع المستخدم (استخدم WinDbg). كلمات التفعيل: «debug output»، و«DbgView»، و«DebugView»، و«kernel debug»، و«capture debug logs»، و«boot logging»، و«OutputDebugString»، و«DbgPrint»، و«KdPrint»، و«remote debug monitor»، و«debug capture CLI»."
 description: |-
   Sysinternals DebugView CLI (DbgViewCli) for capturing and analyzing usermode and kernel-mode Windows debug output from the command line.
   USE FOR: capturing OutputDebugString output, kernel DbgPrint/KdPrint capture, boot-time debug logging, remote debug monitoring, filtering debug output by PID or process name, crash dump analysis, automated debug capture with bounded execution.
@@ -12,16 +10,12 @@ description_zh: "用 Sysinternals DebugView CLI（DbgViewCli）在命令行捕�
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 examples:
   - "Capture debug output from this process"
   - "Set up boot-time debug logging"
 examples_zh:
   - "捕获这个进程的调试输出"
   - "配置一下开机阶段的调试日志"
-examples_ar:
-  - "التقط مخرجات التنقيح من هذه العملية"
-  - "أعدّ تسجيل التنقيح أثناء الإقلاع"
 author: Microsoft
 version: 1.0.0
 tags:

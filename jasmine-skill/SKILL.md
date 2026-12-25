@@ -1,6 +1,5 @@
 ---
 name: jasmine-skill
-name_ar: "اختبارات Jasmine"
 description: >-
   Generates Jasmine tests in JavaScript. BDD-style framework with spies and
   async support. Use when user mentions "Jasmine", "jasmine.createSpy",
@@ -12,7 +11,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - jasmine
   - skill
@@ -20,15 +18,11 @@ examples:
   - Use jasmine skill for this task
   - Help me apply jasmine skill to my current project
 name_zh: "Jasmine 测试"
-description_ar: "توليد اختبارات Jasmine بلغة JavaScript. إطار بأسلوب BDD يدعم الجواسيس (spies) والتشغيل غير المتزامن. يُستخدم عند ذكر المستخدم لـ «Jasmine» أو «jasmine.createSpy» أو «toHaveBeenCalled». يُفعّل عند: «Jasmine»، «اختبار jasmine»، «createSpy»، «مواصفات Jasmine»."
 description_zh: >-
   为 JavaScript 项目生成 Jasmine 测试，覆盖 BDD 风格用例、Spy 监视、匹配器和异步测试。
 examples_zh:
   - "帮我给这个计算器模块写一组 Jasmine 测试"
   - "用 jasmine.createSpy 测试这个服务是否被正确调用"
-examples_ar:
-  - "استخدم اختبارات Jasmine لهذه المهمة"
-  - "ساعدني في تطبيق اختبارات Jasmine على مشروعي الحالي"
 ---
 
 # Jasmine Testing Skill

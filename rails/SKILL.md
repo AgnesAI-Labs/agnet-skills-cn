@@ -1,6 +1,5 @@
 ---
 name: rails
-name_ar: "Ruby on Rails"
 description: >-
   Ruby on Rails is a full-stack web framework with ActiveRecord ORM,
   controllers, views, Active Job, Action Cable and built-in authentication. Use
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - ruby
   - rails
@@ -24,15 +22,11 @@ examples:
   - Use rails for this task
   - Help me apply rails to my current project
 name_zh: "Ruby on Rails 开发"
-description_ar: "Ruby on Rails إطار ويب متكامل يتضمن ORM الخاص بـ ActiveRecord، والمتحكمات، والعروض، وActive Job، وAction Cable، ومصادقة مدمجة. استخدمها عندما يُطلب «إنشاء تطبيق Rails»، أو «إضافة نموذج وترحيل»، أو «بناء نقطة نهاية API في Rails»، أو «إضافة تسجيل الدخول إلى Rails»، أو «تشغيل المهام الخلفية»، أو «كتابة اختبارات Rails»، أو «الترقية إلى Rails 8»."
 description_zh: >-
   Ruby on Rails 全栈 Web 框架开发指南，覆盖 ActiveRecord 模型与迁移、路由与控制器、视图、后台任务、Action Cable 以及 Rails 8 内置认证和部署配置。
 examples_zh:
   - "帮我用 Rails 8 建一个带登录功能的博客应用，生成模型和迁移"
   - "把这个后台任务改成 Solid Queue，并补上对应的测试"
-examples_ar:
-  - "استخدم Ruby on Rails لهذه المهمة"
-  - "ساعدني في تطبيق Ruby on Rails على مشروعي الحالي"
 ---
 
 # Ruby on Rails

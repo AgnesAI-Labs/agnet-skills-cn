@@ -1,6 +1,5 @@
 ---
 name: "analyzing-linux-kernel-rootkits"
-name_ar: "تحليل rootkits نواة Linux"
 description: >-
   Detect kernel-level rootkits in Linux memory dumps using Volatility3 linux plugins (check_syscall, lsmod, hidden_modules), rkhunter system scanning, and /proc vs /sys discrepancy analysis to identify hooked syscalls, hidden kernel modules, and tampered system structures.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - linux
   - kernel
@@ -18,14 +16,10 @@ examples:
   - Use analyzing linux kernel rootkits for this task
   - Help me apply analyzing linux kernel rootkits to my current project
 name_zh: "Linux 内核 Rootkit 检测"
-description_ar: "يكتشف rootkits على مستوى النواة في صور ذاكرة Linux باستخدام إضافات Volatility3 لنظام Linux (check_syscall، lsmod، hidden_modules)، وفحص النظام عبر rkhunter، وتحليل الاختلافات بين /proc و/sys لتحديد استدعاءات النظام المخترقة ووحدات النواة المخفية وبنى النظام المعدلة."
 description_zh: "用 Volatility3 的 Linux 插件（check_syscall、lsmod、hidden_modules）检测内存转储中的内核级 rootkit，并结合 rkhunter 系统扫描以及 /proc 与 /sys 的差异比对，发现被劫持的系统调用、隐藏内核模块和被篡改的内核结构。"
 examples_zh:
   - "这份 Linux 内存镜像怀疑中了 rootkit，帮我检查有没有隐藏内核模块和被 hook 的系统调用"
   - "对比 /proc 和 /sys 的输出，找出隐藏的进程和加载模块"
-examples_ar:
-  - "استخدم تحليل rootkits نواة Linux لهذه المهمة"
-  - "ساعدني في تطبيق تحليل rootkits نواة Linux على مشروعي الحالي"
 ---
 
 # Analyzing Linux Kernel Rootkits

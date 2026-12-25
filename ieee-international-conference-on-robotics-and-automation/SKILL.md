@@ -1,6 +1,5 @@
 ---
 name: "ieee-international-conference-on-robotics-and-automation"
-name_ar: "مؤتمر ICRA"
 description: >-
   Use when targeting IEEE International Conference on Robotics and Automation (ICRA) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for robotics flagship.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ieee
   - international
@@ -20,14 +18,10 @@ examples:
   - Use ieee international conference on robotics and automation for this task
   - Help me apply ieee international conference on robotics and automation to my current project
 name_zh: "ICRA 投稿适配"
-description_ar: "استخدمه عند الاستهداف لمؤتمر IEEE International Conference on Robotics and Automation (ICRA) أو عند تحديد ما إذا كانت مخطوطة علوم حاسوب تناسب هذه المنصة. يرمّز ملاءمة المؤتمر وتأطيره ومعيار الأدلة وفحوص دورة التقديم وموقف الرد ومخاطر الرفض المكتبي للرائدة في الروبوتات."
 description_zh: "评估机器人论文是否契合 IEEE 机器人学与自动化国际会议（ICRA），覆盖操作、感知、规划、控制与具身智能，要求清晰的任务定义、硬件或仿真证据以及对真实约束的考虑。"
 examples_zh:
   - "我的机械臂抓取论文适合投 ICRA 吗？"
   - "按 ICRA 的要求检查我的真机实验和任务设定够不够清楚"
-examples_ar:
-  - "استخدم مؤتمر ICRA لهذه المهمة"
-  - "ساعدني في تطبيق مؤتمر ICRA على مشروعي الحالي"
 ---
 
 # IEEE International Conference on Robotics and Automation (ICRA)

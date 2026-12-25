@@ -1,8 +1,6 @@
 ---
 name: security-model
-name_ar: "نموذج الأمان"
 name_zh: 安全模型文档
-description_ar: "يحدد ملفات SECURITY_MODEL.md أو يراجعها أو يحدّثها التي تُخبر أدوات مراجعة الأمان بنموذج تهديد المستودع وحدود الثقة والثوابت وفئات النتائج القابلة للإبلاغ والاستثناءات. يُستخدم عند طلب «اكتب نموذج أمان» أو «نمذجة تهديدات هذا المستودع للمفاسيح» أو «حدد نطاق مراجعة الأمان» أو «ما الذي يُعد ثغرة هنا» أو «حدّث SECURITY_MODEL.md» أو «لماذا أشار الماسح إلى هذا أو فاته» أو للتحقق من أن إرشادات الأمان الحالية ما زالت تطابق الكود. ليس لتشغيل مراجعة أمان أو تعديل سياسة الإفصاح في SECURITY.md."
 description: >-
   Define, review, or update SECURITY_MODEL.md files that tell security review
   tools a repository's threat model, trust boundaries, invariants, reportable
@@ -17,15 +15,10 @@ description_zh: >-
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples_zh:
   - 给这个仓库写份安全模型
   - 定一下什么算漏洞
   - 扫描器为什么报这个
-examples_ar:
-  - "اكتب نموذج أمان لهذا المستودع"
-  - "حدد ما يُعد ثغرة هنا"
-  - "لماذا أشار الماسح إلى هذا"
 examples:
   - Write a security model for this repo
   - Define what counts as a vulnerability here

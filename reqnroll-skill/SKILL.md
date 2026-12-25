@@ -1,6 +1,5 @@
 ---
 name: reqnroll-skill
-name_ar: "Reqnroll"
 description: >-
   Generates production-grade Reqnroll BDD automation scripts for web (Selenium
   3/4) and mobile (Appium 2) testing in C#. Supports parallel NUnit execution
@@ -16,7 +15,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - reqnroll
   - skill
@@ -24,15 +22,11 @@ examples:
   - Use reqnroll skill for this task
   - Help me apply reqnroll skill to my current project
 name_zh: "Reqnroll BDD 自动化"
-description_ar: "يولّد نصوص أتمتة Reqnroll BDD جاهزة للإنتاج لاختبار الويب (Selenium 3/4) والجوال (Appium 2) بلغة C#. يدعم تنفيذ NUnit المتوازي محليًا وعلى سحابة TestMu AI. يُستخدم عندما يطلب المستخدم كتابة اختبارات BDD، أو الأتمتة باستخدام Reqnroll، أو إنشاء ملفات .feature، أو كتابة سيناريوهات Gherkin، أو كتابة تعريفات الخطوات، أو الترحيل من SpecFlow، أو الاختبار على المتصفحات/Android/iOS. كلمات الإطلاق: \"Reqnroll\"، \"BDD\"، \"Gherkin\"، \".feature file\"، \"step definition\"، \"SpecFlow migration\"، \"Selenium C#\"، \"Appium C#\"، \"TestMu\"، \"LambdaTest\"، \"NUnit BDD\"، \"reqnroll.actions.json\"."
 description_zh: >-
   为 C# 编写生产级 Reqnroll BDD 自动化测试，覆盖基于 Selenium 3/4 的 Web 测试和基于 Appium 2 的移动测试，支持 NUnit 并行执行、TestMu AI 云端运行及从 SpecFlow 迁移。
 examples_zh:
   - "帮我用 Reqnroll 写一个登录功能的 Gherkin 场景和步骤定义"
   - "把现有 SpecFlow 项目迁移到 Reqnroll 并接入 TestMu 云端跑浏览器测试"
-examples_ar:
-  - "استخدم Reqnroll لهذه المهمة"
-  - "ساعدني في تطبيق Reqnroll على مشروعي الحالي"
 ---
 
 ## Overview

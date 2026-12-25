@@ -1,6 +1,5 @@
 ---
 name: data-extractor
-name_ar: "مستخرج البيانات"
 description: >-
   Extract structured data from any document format using unified document
   processing. Use when a user asks to extract data from a document, parse a PDF,
@@ -12,7 +11,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - data-extraction
   - document-parsing
@@ -23,15 +21,11 @@ examples:
   - Use data extractor for this task
   - Help me apply data extractor to my current project
 name_zh: "数据提取器"
-description_ar: "استخرج بيانات منظمة من أي صيغة مستند باستخدام معالجة مستندات موحدة. استخدمه عندما يطلب مستخدم استخراج بيانات من مستند، أو تحليل PDF، أو سحب بيانات منظمة من ملفات، أو تحويل مستندات إلى JSON أو CSV، أو استخراج حقول من فواتير أو نماذج، أو كشط بيانات من المستندات."
 description_zh: >-
   用 pdfplumber、PyMuPDF、python-docx、BeautifulSoup、Tesseract OCR 等库从 PDF、DOCX、HTML、TXT、图片等文档提取结构化数据，清洗后输出 JSON 或 CSV，适用于发票、表单和报告解析。
 examples_zh:
   - "从这个 PDF 发票里提取发票号、金额和日期，输出成 JSON"
   - "批量解析这个目录下的 DOCX 文档，把联系人姓名和邮箱整理成 CSV"
-examples_ar:
-  - "استخدم مستخرج البيانات لهذه المهمة"
-  - "ساعدني في تطبيق مستخرج البيانات على مشروعي الحالي"
 ---
 
 # Data Extractor

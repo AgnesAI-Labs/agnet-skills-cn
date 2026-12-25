@@ -1,23 +1,17 @@
 ---
 name: macos-golden-gate-design
-name_ar: "تصميم macOS Golden Gate"
 name_zh: "macOS Golden Gate 设计"
-description_ar: "صمّم أو نفّذ أو راجع أو أعد هيكلة واجهات macOS 27 Golden Gate الأصلية باستخدام SwiftUI أو AppKit. استخدمه عندما يجب أن يطابق تطبيق Mac مجموعة واجهات macOS 27 الحالية من Apple ولغة Liquid Glass المتحفّظة: نوافذ متكاملة، وأشرطة جانبية بكامل الارتفاع، وأشرطة أدوات أصلية، وقوائم مسطحة، وجداول، ونماذج، وحدود واضحة للألواح، ومواد يمكن الوصول إليها، وإزالة البطاقات المتداخلة أو اللوحات المؤطرة أو التزجيج غير الضروري. استخدمه أيضًا لأعمال تحويل تصميمات Figma لنظام macOS 27 إلى كود، ومراجعة الواجهات التي تبدو مقيّدة بإطارات كثيرة."
 description: "Design, implement, review, or refactor native macOS 27 Golden Gate interfaces in SwiftUI or AppKit. Use when a Mac app must match Apple's current macOS 27 UI kit and restrained Liquid Glass language: integrated windows, full-height sidebars, native toolbars, flat lists, tables, and forms, clear pane boundaries, accessible materials, and removal of unnecessary nested cards, framed panels, or glassmorphism. Also use for Figma macOS 27 design-to-code work and audits of interfaces that feel too boxed."
 description_zh: "设计、实现或评审 macOS 27 Golden Gate 原生界面（SwiftUI/AppKit）：一体化窗口、全高侧栏、原生工具栏、扁平列表与表单、清晰的窗格边界，并移除多余的嵌套卡片与玻璃拟态。让 Mac 应用长得像原生时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 examples:
   - "Restyle this window to macOS 27 guidelines"
   - "Audit our app for boxed-looking UI"
 examples_zh:
   - "把这个窗口按 macOS 27 规范重做样式"
   - "检查一下我们的应用有没有太方框感"
-examples_ar:
-  - "أعد تصميم هذه النافذة وفق إرشادات macOS 27"
-  - "راجع تطبيقنا بحثًا عن واجهة تبدو مليئة بالإطارات"
 author: GitHub
 version: 1.0.0
 tags:

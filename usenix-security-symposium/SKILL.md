@@ -1,6 +1,5 @@
 ---
 name: "usenix-security-symposium"
-name_ar: "ندوة USENIX Security"
 description: >-
   Use when targeting USENIX Security Symposium (USENIX Security) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for security flagship.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - usenix
   - security
@@ -18,14 +16,10 @@ examples:
   - Use usenix security symposium for this task
   - Help me apply usenix security symposium to my current project
 name_zh: "USENIX Security 会议匹配"
-description_ar: "يُستخدم عند استهداف ندوة USENIX Security Symposium (USENIX Security) أو تحديد ما إذا كان مخطوط علوم الحاسوب يناسب هذا المكان. يرمّز ملاءمة المؤتمر والتأطير ومعيار الأدلة وفحوص دورة التقديم وموقف الرد ومخاطر الرفض الإداري للأمن الرائد."
 description_zh: "判断安全稿件与 USENIX Security Symposium 的契合度：覆盖系统安全、网络安全、隐私、可用安全、软件安全与测量，看重严谨的产物、测量或漏洞分析以及负责任的漏洞披露；技能会检查会议定位、证据门槛、投稿周期和桌拒风险。"
 examples_zh:
   - "我这篇漏洞测量论文够不够投 USENIX Security？"
   - "按 USENIX Security 的标准评估我的防御系统论文证据够不够硬"
-examples_ar:
-  - "استخدم ندوة USENIX Security لهذه المهمة"
-  - "ساعدني في تطبيق ندوة USENIX Security على مشروعي الحالي"
 ---
 
 # USENIX Security Symposium (USENIX Security)

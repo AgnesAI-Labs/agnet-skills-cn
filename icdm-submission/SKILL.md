@@ -1,6 +1,5 @@
 ---
 name: "icdm-submission"
-name_ar: "تقديم ICDM"
 description: >-
   Use when auditing an ICDM (IEEE International Conference on Data Mining) submission for readiness, covering Research-vs-Applied track choice and its anonymity regime, the triple-blind sweep, the 10-page IEEE all-inclusive cap, the single June deadline, in-paper artifact references, and the desk-level triggers that get an ICDM paper rejected without review.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - icdm
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use icdm submission for this task
   - Help me apply icdm submission to my current project
 name_zh: "ICDM 投稿检查"
-description_ar: "استخدمه عند تدقيق تقديم ICDM (IEEE International Conference on Data Mining) للجاهزية، ويغطي اختيار مسار Research مقابل Applied ونظام التعمية الخاص به، والمسح الثلاثي التعمية، وحد 10 صفحات الشامل في IEEE، وموعد يونيو الواحد، ومراجع المواد داخل الورقة، ومحفزات المستوى المكتبي التي ترفض ورقة ICDM دون مراجعة."
 description_zh: "ICDM 投稿就绪审查重点：研究赛道与应用赛道的选择及其匿名规则、三盲清扫、10 页含参考文献与附录的 IEEE 上限、六月单次截止、正文内引用产物，以及不等评审就直接拒稿的触发项。"
 examples_zh:
   - "帮我逐项检查 ICDM 投稿：研究赛道三盲、10 页上限和正文里的仓库链接"
   - "ICDM 研究赛道和应用赛道的匿名要求不同，我该选哪个赛道投稿？"
-examples_ar:
-  - "استخدم تقديم ICDM لهذه المهمة"
-  - "ساعدني في تطبيق تقديم ICDM على مشروعي الحالي"
 ---
 
 # ICDM Submission

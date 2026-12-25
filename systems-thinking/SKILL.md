@@ -1,6 +1,5 @@
 ---
 name: systems-thinking
-name_ar: "التفكير المنظومي"
 description: >-
   Apply systems thinking to business problems — identify constraints, understand
   feedback loops, anticipate second-order effects, and improve processes. Use
@@ -12,7 +11,6 @@ license: Apache-2.0
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - systems-thinking
   - operations
@@ -23,15 +21,11 @@ examples:
   - Use systems thinking for this task
   - Help me apply systems thinking to my current project
 name_zh: "系统思考"
-description_ar: "طبّق التفكير المنظومي على مشكلات العمل — حدّد القيود، وافهم حلقات التغذية الراجعة، وتوقّع الآثار من الدرجة الثانية، وحسّن العمليات. استخدمه عند: تشخيص سبب تعطّل عملية عمل، أو تحسين العمليات، أو فهم سلوك نظام معقد."
 description_zh: >-
   将系统思考框架应用于商业问题，包括识别瓶颈约束、分析反馈回路、预判二阶效应、自动化悖论与韧性权衡，用于诊断流程故障和优化运营。
 examples_zh:
   - "我们公司的审批流程总是卡住，用约束理论分析瓶颈在哪"
   - "帮我画出这个双边市场的反馈回路并预测改动的二阶影响"
-examples_ar:
-  - "استخدم التفكير المنظومي لهذه المهمة"
-  - "ساعدني في تطبيق التفكير المنظومي على مشروعي الحالي"
 ---
 
 # Systems Thinking

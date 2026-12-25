@@ -1,6 +1,5 @@
 ---
 name: "eacl-camera-ready"
-name_ar: "النسخة النهائية لـ EACL"
 description: >-
   Use when preparing an EACL or Findings-of-ACL-EACL camera-ready after commitment acceptance, covering the extra content page, de-anonymization, AI-assistance disclosure, satisfying the meta-review's required changes, ACL Anthology metadata and CC BY licensing, registration and presentation obligations, and the public artifact release.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - eacl
   - camera
@@ -18,14 +16,10 @@ examples:
   - Use eacl camera ready for this task
   - Help me apply eacl camera ready to my current project
 name_zh: "EACL 最终版准备"
-description_ar: "استخدمها عند إعداد نسخة camera-ready لـ EACL أو Findings-of-ACL-EACL بعد قبول الالتزام، بما يغطي صفحة المحتوى الإضافية، وإزالة إخفاء الهوية، وإفصاح مساعدة AI، وتلبية التغييرات المطلوبة في المراجعة الوصفية، وبيانات ACL Anthology وترخيص CC BY، والتزامات التسجيل والعرض، وإصدار الآثار العام."
 description_zh: "EACL 或 Findings of EACL 录用后的 camera-ready 准备：使用额外一页回应审稿意见、去匿名与 AI 使用声明、完成 meta-review 要求的修改、提交 ACL Anthology 元数据与 CC BY 许可，以及注册和公开产物发布。"
 examples_zh:
   - "我的 EACL 论文录用并进入 Findings 了，帮我列出 camera-ready 需要做的去匿名、版权和 Anthology 元数据事项"
   - "camera-ready 多出来的一页该怎么用，才符合 EACL 对 meta-review 修改的要求？"
-examples_ar:
-  - "استخدم النسخة النهائية لـ EACL لهذه المهمة"
-  - "ساعدني في تطبيق النسخة النهائية لـ EACL على مشروعي الحالي"
 ---
 
 # EACL Camera-Ready

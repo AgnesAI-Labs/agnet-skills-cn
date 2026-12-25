@@ -1,6 +1,5 @@
 ---
 name: "pubar-tables-figures"
-name_ar: "الجداول والأشكال في PAR"
 description: >-
   Use when building tables and figures for a Public Administration Review (PAR) manuscript so exhibits are self-contained, accessible, and communicate effect magnitude to scholars and practitioners alike. PAR excludes tables/figures/appendices from the 8,000-word count, but exhibits still must earn their space. Designs exhibits; it does not run the analysis.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - pubar
   - tables
@@ -18,14 +16,10 @@ examples:
   - Use pubar tables figures for this task
   - Help me apply pubar tables figures to my current project
 name_zh: "《Public Administration Review》图表制作"
-description_ar: "استخدمه عند إعداد الجداول والأشكال لمخطوطة في Public Administration Review (PAR) بحيث تكون المعروضات مكتفية بذاتها وسهلة الوصول وتوضح حجم الأثر للعلماء والممارسين على حد سواء. تستبعد PAR الجداول/الأشكال/الملاحق من عدّ 8,000 كلمة، لكن المعروضات لا بد أن تبرر المساحة التي تشغلها. يصمم المعروضات؛ ولا يُجري التحليل."
 description_zh: "为《Public Administration Review》（PAR）稿件制作表格和图形，让图表自足、易懂，并同时向学者和实践者传达效应量大小：PAR 的字数统计不含表格、图形和附录，但每张图表仍须证明自己值得占版面。技能负责图表设计，不运行分析。"
 examples_zh:
   - "帮我重新设计这篇 PAR 论文的主结果表，让实践者也能一眼看出效应大小"
   - "《公共行政评论》不计图表字数，但审稿人嫌图不清楚，帮我整理一套自足的图表"
-examples_ar:
-  - "استخدم الجداول والأشكال في PAR لهذه المهمة"
-  - "ساعدني في تطبيق الجداول والأشكال في PAR على مشروعي الحالي"
 ---
 
 # Tables & Figures (pubar-tables-figures)

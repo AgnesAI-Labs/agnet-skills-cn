@@ -1,6 +1,5 @@
 ---
 name: "economic-review-cn"
-name_ar: "Economic Review"
 description: >-
   Use when targeting 《经济评论》(Economic Review — 武汉大学主办的综合性经济学双月刊, 1980 年创刊, 不收版面费) or deciding whether a Chinese econ manuscript fits this venue. Encodes the journal's fit, framing, abstract/keyword/citation house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - economic
   - review
@@ -18,14 +16,10 @@ examples:
   - Use economic review cn for this task
   - Help me apply economic review cn to my current project
 name_zh: "《经济评论》投稿定位"
-description_ar: "استخدمها عند استهداف مجلة «Economic Review» (المراجعة الاقتصادية — مجلة اقتصادية شاملة تصدر كل شهرين وتديرها جامعة ووهان، تأسست 1980، بلا رسوم نشر) أو تقرير ما إذا كانت مخطوطة صينية في الاقتصاد تناسب هذه المنصة. ترمّز ملاءمة المجلة، وتأطيرها، وأسلوب الملخص/الكلمات المفتاحية/الاستشهاد، وإعادة التحقق الرسمي عند التقديم، واستدلالات الرفض المكتبي."
 description_zh: "评估中文经济学稿件与《经济评论》的契合度：覆盖规范实证、经济理论与中国经济政策问题，核对免版面费政策、约 3–6 个月审稿周期、第三人称 150 字摘要和 GB/T 7714 顺序编码制参考文献。"
 examples_zh:
   - "我这篇研究收入分配的实证论文适合投《经济评论》吗？"
   - "按《经济评论》的要求把摘要改成第三人称 150 字左右，并检查参考文献是否用 GB/T 7714 顺序编码制"
-examples_ar:
-  - "استخدم Economic Review لهذه المهمة"
-  - "ساعدني في تطبيق Economic Review على مشروعي الحالي"
 ---
 
 # 《经济评论》投稿（economic-review-cn）

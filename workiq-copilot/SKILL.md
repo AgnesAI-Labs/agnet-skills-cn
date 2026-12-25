@@ -1,23 +1,17 @@
 ---
 name: workiq-copilot
-name_ar: "أداة WorkIQ Copilot"
 name_zh: "WorkIQ M365 查询"
-description_ar: "يرشد Copilot CLI حول كيفية استخدام خادم WorkIQ CLI/MCP لاستعلام بيانات Microsoft 365 Copilot (البريد الإلكتروني، والاجتماعات، والمستندات، وTeams، والأشخاص) للحصول على سياق مباشر وملخصات وتوصيات."
 description: Guides the Copilot CLI on how to use the WorkIQ CLI/MCP server to query Microsoft 365 Copilot data (emails, meetings, docs, Teams, people) for live context, summaries, and recommendations.
 description_zh: "指导 Copilot CLI 用 WorkIQ CLI/MCP 服务器查询 Microsoft 365 数据（邮件、会议、文档、Teams、人脉）以获取实时上下文、摘要与建议。要用自然语言问 M365 数据时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 examples:
   - "Summarize my meetings this week via WorkIQ"
   - "Find the latest email thread with this client"
 examples_zh:
   - "用 WorkIQ 总结一下我这周的会议"
   - "找一下和这位客户最新的邮件往来"
-examples_ar:
-  - "لخّص اجتماعاتي هذا الأسبوع عبر WorkIQ"
-  - "اعثر على أحدث سلسلة بريد إلكتروني مع هذا العميل"
 author: GitHub
 version: 1.0.0
 tags:

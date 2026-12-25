@@ -1,6 +1,5 @@
 ---
 name: "jais-methods"
-name_ar: "JAIS: المناهج"
 description: >-
   Use when choosing and defending the research design for a Journal of the Association for Information Systems (JAIS) manuscript — a behavioral survey/experiment, an economics-of-IS identification strategy, a design-science build-and-evaluate cycle, a qualitative/interpretive study, or a review method. Matches method to the IS claim under JAIS's methodological pluralism; it designs the study and hands estimation/evaluation to jais-data-analysis.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jais
   - methods
@@ -17,14 +15,10 @@ examples:
   - Use jais methods for this task
   - Help me apply jais methods to my current project
 name_zh: "《Journal of the Association for Information Systems》研究设计"
-description_ar: "يُستخدم عند اختيار والدفاع عن تصميم البحث لمخطوطة في Journal of the Association for Information Systems (JAIS): مسح/تجربة سلوكية، أو استراتيجية تحديد لاقتصاد نظم المعلومات، أو دورة بناء وتقييم لعلوم التصميم، أو دراسة نوعية/تفسيرية، أو منهج مراجعة. يطابق المنهج مع ادعاء نظم المعلومات في ظل التعددية المنهجية لـ JAIS؛ يصمم الدراسة ويسلّم التقدير/التقييم إلى jais-data-analysis."
 description_zh: "为《Journal of the Association for Information Systems》（JAIS）稿件选择和论证研究设计，覆盖行为调查或实验、IS 经济学识别、设计科学的构建—评估循环、定性诠释研究以及综述方法，使方法与 IS 主张匹配，并把估计评估交给数据分析环节。"
 examples_zh:
   - "我的 JAIS 论文想用横截面调查却要下因果结论，帮我换成更合适的研究设计"
   - "这是 JAIS 的设计科学投稿，帮我规划构建—评估循环并说明怎么证明产物有效"
-examples_ar:
-  - "استخدم JAIS: المناهج لهذه المهمة"
-  - "ساعدني في تطبيق JAIS: المناهج على مشروعي الحالي"
 ---
 
 # Research Design & Methods (jais-methods)

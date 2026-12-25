@@ -1,6 +1,5 @@
 ---
 name: "jibs-writing-style"
-name_ar: "أسلوب الكتابة — JIBS"
 description: >-
   Use when polishing the prose of a Journal of International Business Studies (JIBS) manuscript — a phenomenon-forward narrative, an explicit IB contribution, disciplined cross-cultural terminology, the inclusive word budget, and JIBS Style Guide conventions (11-pt Times New Roman, double-spaced, author-date). Polishes language; it does not fix a thin contribution (jibs-contribution-framing) or weak analysis (jibs-data-analysis).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jibs
   - style
@@ -17,14 +15,10 @@ examples:
   - Use jibs writing style for this task
   - Help me apply jibs writing style to my current project
 name_zh: "《Journal of International Business Studies》写作规范"
-description_ar: "استخدمها عند صقل نص مخطوطة Journal of International Business Studies (JIBS) — سرد يقدّم الظاهرة أولًا، ومساهمة صريحة في الأعمال الدولية، ومصطلحات ثقافية منضبطة، وميزانية الكلمات الشاملة، واصطلاحات دليل أسلوب JIBS (11 نقطة Times New Roman، تباعد مزدوج، مؤلف-تاريخ). تصقل اللغة؛ ولا تصلح مساهمة رقيقة (jibs-contribution-framing) أو تحليلًا ضعيفًا (jibs-data-analysis)."
 description_zh: "打磨 JIBS 稿件行文：以现象开篇的叙事、明确的国际商务贡献陈述、严谨的跨文化术语，以及含摘要和参考文献的字数预算与 JIBS 体例要求。"
 examples_zh:
   - "按 JIBS 体例润色我的引言，让国际商务现象和贡献在第一页就清楚"
   - "稿子超过 JIBS 含参考文献的字数上限了，帮我压缩并统一跨文化术语"
-examples_ar:
-  - "استخدم أسلوب الكتابة — JIBS لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب الكتابة — JIBS على مشروعي الحالي"
 ---
 
 # Writing in JIBS House Style (jibs-writing-style)

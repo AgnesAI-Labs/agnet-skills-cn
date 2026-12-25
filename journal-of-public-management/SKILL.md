@@ -1,6 +1,5 @@
 ---
 name: "journal-of-public-management"
-name_ar: "دليل التقديم إلى مجلة الإدارة العامة (公共管理学报)"
 description: >-
   Use when targeting 《公共管理学报》(Journal of Public Management — 哈尔滨工业大学管理学院主办的公共管理顶级中文季刊, 三审制, 不收版面费/审稿费) or deciding whether a Chinese public-administration/governance manuscript fits this journal. Encodes the journal's fit, framing, abstract house style, fee-free policy, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - public
@@ -18,14 +16,10 @@ examples:
   - Use journal of public management for this task
   - Help me apply journal of public management to my current project
 name_zh: "《公共管理学报》期刊匹配"
-description_ar: "استخدم هذه المهارة عند استهداف 《公共管理学报》 (Journal of Public Management — مجلة فصلية صينية رائدة في الإدارة العامة تصدرها كلية الإدارة بجامعة هاربين للتكنولوجيا، نظام مراجعة ثلاثي، بلا رسوم نشر أو تحكيم) أو عند تحديد ما إذا كانت مخطوطة صينية في الإدارة العامة/الحوكمة تناسب هذه المجلة. تضمّن ملاءمة المجلة، وصياغة الإطار، وأسلوب الملخص لدى المجلة، وسياسة المجانية، وإعادة التحقق الرسمي من التقديم، ومبادئ الرفض المكتبي."
 description_zh: "判断政府治理、公共政策、行政改革、基层治理、数字政府与绩效管理稿件是否适合《公共管理学报》，该刊为哈工大主办的中文顶级季刊，实行三审制且不收费用，强调理论缺口、机制推演和中国情境解释，并提示体例与拒稿风险。"
 examples_zh:
   - "这篇基层数字治理的稿子适合投《公共管理学报》吗？"
   - "按《公共管理学报》三审制和摘要体例检查稿件"
-examples_ar:
-  - "استخدم دليل التقديم إلى مجلة الإدارة العامة (公共管理学报) لهذه المهمة"
-  - "ساعدني في تطبيق دليل التقديم إلى مجلة الإدارة العامة (公共管理学报) على مشروعي الحالي"
 ---
 
 # 《公共管理学报》投稿（journal-of-public-management）

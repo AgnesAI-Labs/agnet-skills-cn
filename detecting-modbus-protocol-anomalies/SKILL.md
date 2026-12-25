@@ -1,6 +1,5 @@
 ---
 name: "detecting-modbus-protocol-anomalies"
-name_ar: "كشف شذوذ بروتوكول Modbus"
 description: >-
   Detect anomalies in Modbus/TCP and Modbus RTU industrial traffic via function code monitoring, register range validation, timing analysis, and deep packet inspection, using Zeek's Modbus analyzer, Suricata IDS with OT rules, and Python Markov chain models of normal transaction sequences. Use for deploying Modbus IDS in OT environments, baselining polling patterns, investigating suspicious Modbus traffic, or building function code allowlists.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - modbus
   - protocol
@@ -18,14 +16,10 @@ examples:
   - Use detecting modbus protocol anomalies for this task
   - Help me apply detecting modbus protocol anomalies to my current project
 name_zh: "Modbus 协议异常检测"
-description_ar: "اكتشف الشذوذ في حركة Modbus/TCP وModbus RTU الصناعية بمراقبة أكواد الوظائف، والتحقق من نطاق السجلات، وتحليل التوقيت، وفحص الحزم العميق، باستخدام محلل Modbus في Zeek، وSuricata IDS بقواعد OT، ونماذج سلاسل ماركوف بـ Python لتسلسلات المعاملات الطبيعية. استخدمها لنشر Modbus IDS في بيئات OT، أو وضع خط أساس لأنماط الاستطلاع، أو التحقيق في حركة Modbus مشبوهة، أو بناء قوائم سماح لأكواد الوظائف."
 description_zh: "通过功能码监控、寄存器范围校验、时序分析、深度包检测，以及 Zeek Modbus 解析器、带 OT 规则的 Suricata 和 Python 马尔可夫链交易序列模型，发现 Modbus/TCP 与 RTU 工业流量的异常。"
 examples_zh:
   - "用 Zeek 的 Modbus 分析器给产线轮询建立基线，找出异常的寄存器读写"
   - "帮我们基于正常交易序列的马尔可夫模型检测 Modbus 异常流量"
-examples_ar:
-  - "استخدم كشف شذوذ بروتوكول Modbus لهذه المهمة"
-  - "ساعدني في تطبيق كشف شذوذ بروتوكول Modbus على مشروعي الحالي"
 ---
 
 # Detecting Modbus Protocol Anomalies

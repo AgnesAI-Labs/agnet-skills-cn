@@ -1,6 +1,5 @@
 ---
 name: "agsy-literature-positioning"
-name_ar: "تحديد موقع الأدبيات AgSy"
 description: >-
   Use when positioning an Agricultural Systems (AgSy) manuscript against the literature so it reads as a systems contribution. AgSy readers span agronomy, modelling, livestock, economics, environment, and food-system science, so the paper must engage the systems and modelling literatures they expect — not only one subfield. Stakes the contribution; it does not write the lit review.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - agsy
   - literature
@@ -18,14 +16,10 @@ examples:
   - Use agsy literature positioning for this task
   - Help me apply agsy literature positioning to my current project
 name_zh: "《Agricultural Systems》文献定位"
-description_ar: "يُستخدم عند تحديد موقع مخطوطة Agricultural Systems (AgSy) مقابل الأدبيات بحيث تُقرأ كإسهام أنظمة. يمتد قرّاء AgSy على الزراعة والنمذجة والثروة الحيوانية والاقتصاد والبيئة وعلم النظم الغذائية، لذا يجب أن تتناول الورقة أدبيات الأنظمة والنمذجة التي يتوقعونها — لا مجالًا فرعيًا واحدًا فقط. يثبت الإسهام؛ ولا يكتب مراجعة الأدبيات."
 description_zh: "帮《Agricultural Systems》稿件在农业系统、建模、畜牧、经济、环境与食物系统等跨学科文献中定位，让论文读起来是系统科学贡献而非单个子领域的又一个数据点。"
 examples_zh:
   - "审稿人说我没引用相关建模文献，怎么在 AgSy 引言里定位我的系统贡献？"
   - "帮我梳理作物—畜牧全过程建模文献，找出本文的系统科学空白"
-examples_ar:
-  - "استخدم تحديد موقع الأدبيات AgSy لهذه المهمة"
-  - "ساعدني في تطبيق تحديد موقع الأدبيات AgSy على مشروعي الحالي"
 ---
 
 # Literature Positioning (agsy-literature-positioning)

@@ -1,6 +1,5 @@
 ---
 name: "jom-data-analysis"
-name_ar: "تحليل البيانات في JOM"
 description: >-
   Use when running and reporting the statistical analysis for a Journal of Operations Management (JOM) empirical manuscript — measurement validity for survey constructs, identification and endogeneity for archival operations data, manipulation checks for behavioral-OM experiments, and robustness. Executes and reports the analysis; it does not design the study (jom-methods) or frame the contribution (jom-contribution-framing).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jom
   - data
@@ -18,14 +16,10 @@ examples:
   - Use jom data analysis for this task
   - Help me apply jom data analysis to my current project
 name_zh: "《Journal of Operations Management》数据分析"
-description_ar: "استخدم هذه المهارة عند إجراء وتقرير التحليل الإحصائي لمخطوطة تجريبية في مجلة أبحاث العمليات (Journal of Operations Management، JOM) — صلاحية القياس لمتغيرات الاستبيان، والتحديد السببي والداخلية لبيانات العمليات الأرشيفية، وفحوص التلاعب للتجارب السلوكية في العمليات، والمتانة. تنفّذ التحليل وتقرّره؛ ولا تصمّم الدراسة (jom-methods) ولا تصوغ المساهمة (jom-contribution-framing)."
 description_zh: "执行并报告《Journal of Operations Management》（JOM）实证稿件的数据分析：问卷构念的测量效度、档案运营数据的识别与内生性、行为运营实验的操作检验和稳健性分析，回应实证研究方法部的审查。"
 examples_zh:
   - "我的 JOM 问卷数据被质疑同源偏差，帮我把测量效度和共同方法偏差检验补齐"
   - "帮我把档案运营面板数据的估计和内生性检验按 JOM 要求完整报告"
-examples_ar:
-  - "استخدم تحليل البيانات في JOM لهذه المهمة"
-  - "ساعدني في تطبيق تحليل البيانات في JOM على مشروعي الحالي"
 ---
 
 # Data Analysis & Validity for Empirical OM (jom-data-analysis)

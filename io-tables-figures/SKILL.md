@@ -1,6 +1,5 @@
 ---
 name: "io-tables-figures"
-name_ar: "الجداول والأشكال لمجلة IO"
 description: >-
   Use when building tables and figures for an International Organization (IO) manuscript so exhibits are self-contained, accessible, reproducible, and count toward the word budget correctly. IO word limits include tables, figures, and notes (but exclude the bibliography), and exhibits must survive IO's pre-publication result verification. Designs exhibits; it does not run the analysis.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - io
   - tables
@@ -18,14 +16,10 @@ examples:
   - Use io tables figures for this task
   - Help me apply io tables figures to my current project
 name_zh: "《International Organization》图表制作"
-description_ar: "استخدم عند إعداد الجداول والأشكال لمخطوطة International Organization (IO) لتكون المعروضات مكتفية ذاتيًا وقابلة للوصول وقابلة للتكرار وتحسب ضمن ميزانية الكلمات بشكل صحيح. تشمل حدود كلمات IO الجداول والأشكال والحواشي (لكن تستثني الببليوغرافيا)، ويجب أن تجتاز المعروضات تحقق IO من النتائج قبل النشر. يصمم المعروضات؛ ولا يشغّل التحليل."
 description_zh: "为 International Organization 稿件设计图表：要求自包含、可访问、可复现，并明确标注分析层级；该刊字数上限计入表格、图和注释（不含参考文献），且图表数值必须能在出版前核验中复现。"
 examples_zh:
   - "International Organization 的字数限制包括图表，帮我检查哪些表该移到补充材料"
   - "我的 IR 结果图单位层级没写清，按 IO 规范该怎么改？"
-examples_ar:
-  - "استخدم الجداول والأشكال لمجلة IO لهذه المهمة"
-  - "ساعدني في تطبيق الجداول والأشكال لمجلة IO على مشروعي الحالي"
 ---
 
 # Tables & Figures (io-tables-figures)

@@ -1,6 +1,5 @@
 ---
 name: "cogpsych-study-design"
-name_ar: "تصميم الدراسة"
 description: >-
   Use when designing the experiments for a Cognitive Psychology (Elsevier) manuscript so they tightly control confounds, discriminate competing models, and have adequate power across a multi-experiment program. Hardens stimulus construction, counterbalancing, design logic, and sample-size justification; it does not write analysis or modeling code.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cogpsych
   - study
@@ -18,14 +16,10 @@ examples:
   - Use cogpsych study design for this task
   - Help me apply cogpsych study design to my current project
 name_zh: "《Cognitive Psychology》研究设计"
-description_ar: "استخدمه عند تصميم التجارب لمخطوطة Cognitive Psychology (Elsevier) بحيث تتحكم بإحكام في العوامل الملبسة، وتميز بين النماذج المتنافسة، وتملك قدرة كافية عبر برنامج متعدد التجارب. يقوّي بناء المحفزات والموازنة ومنطق التصميم وتبرير حجم العينة؛ ولا يكتب كود التحليل أو النمذجة."
 description_zh: "为 Cognitive Psychology 设计实验：构建能区分竞争模型的紧密控制实验、多实验递进项目、刺激材料与平衡方案、混淆变量控制和针对关键对比的功效分析，与理论模型协同设计。"
 examples_zh:
   - "帮我设计一组能区分两个认知模型的多实验方案，并说明刺激材料如何平衡"
   - "审稿人质疑实验功效不足，帮我为关键交互对比做样本量和功效论证"
-examples_ar:
-  - "استخدم تصميم الدراسة لهذه المهمة"
-  - "ساعدني في تطبيق تصميم الدراسة على مشروعي الحالي"
 ---
 
 # Experiment Design (cogpsych-study-design)

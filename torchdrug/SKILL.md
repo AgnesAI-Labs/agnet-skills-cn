@@ -1,6 +1,5 @@
 ---
 name: torchdrug
-name_ar: "TorchDrug للرسوم الجزيئية"
 description: >-
   Builds and troubleshoots TorchDrug 0.2.1 workflows for molecular graphs,
   property prediction, self-supervised pretraining, molecule generation,
@@ -13,22 +12,17 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - torchdrug
 examples:
   - Use torchdrug for this task
   - Help me apply torchdrug to my current project
 name_zh: "TorchDrug 分子图学习"
-description_ar: "يبني ويستكشف مشكلات سير عمل TorchDrug 0.2.1 للرسوم البيانية الجزيئية، والتنبؤ بالخصائص، والتدريب المسبق ذاتي الإشراف، وتوليد الجزيئات، والتخليق العكسي، وتعلّم تمثيل البروتينات، والاستدلال على الرسوم البيانية المعرفية. يُستخدم عندما تستورد الشيفرة torchdrug أو تحتاج إلى مجموعات بياناته أو نماذجه أو مهامه أو Engine."
 description_zh: >-
   基于 TorchDrug 0.2.1 构建和排查分子图工作流，涵盖分子属性预测、自监督预训练、分子生成、逆合成、蛋白质表示学习和知识图谱推理，并提供数据集、模型、任务和 Engine 的用法指导。
 examples_zh:
   - "用 TorchDrug 0.2.1 搭一个分子溶解度预测流程，从数据集到 Engine 训练"
   - "我的 TorchDrug 代码报特征维度不匹配，帮我排查模型和任务配置"
-examples_ar:
-  - "استخدم TorchDrug للرسوم الجزيئية لهذه المهمة"
-  - "ساعدني في تطبيق TorchDrug للرسوم الجزيئية على مشروعي الحالي"
 ---
 
 # TorchDrug

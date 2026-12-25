@@ -1,6 +1,5 @@
 ---
 name: accessibility-auditor
-name_ar: "مدقّق إمكانية الوصول"
 description: >-
   Audit websites for accessibility issues and WCAG compliance. Use when checking
   accessibility, fixing a11y issues, or ensuring WCAG compliance.
@@ -10,7 +9,6 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - accessibility
   - auditor
@@ -18,15 +16,11 @@ examples:
   - Use accessibility auditor for this task
   - Help me apply accessibility auditor to my current project
 name_zh: "网站无障碍审计"
-description_ar: "يدقّق المواقع بحثًا عن مشكلات إمكانية الوصول والامتثال لـ WCAG. يُستخدم عند فحص إمكانية الوصول أو إصلاح مشكلات a11y أو ضمان الامتثال لـ WCAG."
 description_zh: >-
   审计网站的无障碍缺陷并推动达到 WCAG 2.1 AA 合规，涵盖自动化扫描（CLI、jest-axe、Playwright）、键盘操作测试、NVDA/VoiceOver 读屏验证以及 ARIA 模式与常见修复方法。
 examples_zh:
   - "审计我们的官网，找出 WCAG 2.1 AA 不达标的地方并给出修复建议"
   - "用键盘走一遍这个表单页面，检查焦点顺序和焦点陷阱问题"
-examples_ar:
-  - "استخدم مدقّق إمكانية الوصول لهذه المهمة"
-  - "ساعدني في تطبيق مدقّق إمكانية الوصول على مشروعي الحالي"
 ---
 
 # Accessibility Auditor

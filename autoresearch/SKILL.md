@@ -1,23 +1,17 @@
 ---
 name: autoresearch
-name_ar: "البحث الآلي"
 name_zh: "自主实验优化"
-description_ar: "حلقة تجريب متكرر مستقلة لأي مهمة برمجية. يوجّه المستخدم عبر تحديد الأهداف والمقاييس القابلة للقياس وقيود النطاق، ثم يشغّل حلقة مستقلة من تعديل الكود والاختبار والقياس وإبقاء/حذف النتائج. مستوحى من autoresearch لدى Karpathy. استخدمه لـ: التحسين المستقل، والتحسين التكراري، وحلقة التجارب، والبحث الآلي، وضبط الأداء، والتجريب الآلي، وتسلق التلال، وتجربة الأشياء آليًا، وتحسين الكود، وتشغيل التجارب، وحلقة البرمجة المستقلة. لا تستخدمه لـ: المهام لمرة واحدة، وإصلاحات الأخطاء البسيطة، ومراجعة الكود، أو المهام بلا مقياس قابل للقياس."
 description: "Autonomous iterative experimentation loop for any programming task. Guides the user through defining goals, measurable metrics, and scope constraints, then runs an autonomous loop of code changes, testing, measuring, and keeping/discarding results. Inspired by Karpathy's autoresearch. USE FOR: autonomous improvement, iterative optimization, experiment loop, auto research, performance tuning, automated experimentation, hill climbing, try things automatically, optimize code, run experiments, autonomous coding loop. DO NOT USE FOR: one-shot tasks, simple bug fixes, code review, or tasks without a measurable metric."
 description_zh: "面向任意编程任务的自主迭代实验循环：先定义目标、可测指标和范围约束，再自主执行改代码、跑实验、量结果、保留或丢弃的循环。适合性能调优等有可测指标的任务，不适用于一次性修复。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 examples:
   - "Autonomously optimize this function's latency"
   - "Run an experiment loop to improve accuracy"
 examples_zh:
   - "自主迭代优化这个函数的耗时"
   - "跑一轮实验循环把准确率调上去"
-examples_ar:
-  - "حسّن كمون هذه الدالة بشكل مستقل"
-  - "شغّل حلقة تجارب لتحسين الدقة"
 author: luiscantero
 version: 1.0.0
 tags:

@@ -1,6 +1,5 @@
 ---
 name: competitive-intel
-name_ar: "الاستخبارات التنافسية"
 description: >-
   Use for competitor analysis, battlecards, win/loss review or positioning
   against alternatives. Builds a tracking system that feeds positioning, sales
@@ -11,7 +10,6 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - competitive
   - intel
@@ -19,15 +17,11 @@ examples:
   - Use competitive intel for this task
   - Help me apply competitive intel to my current project
 name_zh: "竞争情报分析"
-description_ar: "استخدمه لتحليل المنافسين وبطاقات المعركة ومراجعة الفوز/الخسارة والتموضع مقابل البدائل. يبني نظام تتبع يغذي التموضع والمبيعات وخارطة الطريق."
 description_zh: >-
   系统化追踪竞争对手，构建情报体系支撑市场定位、销售和产品路线图，覆盖竞品识别、分析框架、battlecard 和 win/loss 复盘。
 examples_zh:
   - "帮我给竞品 A 做一张销售能直接用的 battlecard"
   - "最近丢的几个单子帮我做个 win/loss 复盘，找出失败原因"
-examples_ar:
-  - "استخدم الاستخبارات التنافسية لهذه المهمة"
-  - "ساعدني في تطبيق الاستخبارات التنافسية على مشروعي الحالي"
 ---
 
 # Competitive Intelligence

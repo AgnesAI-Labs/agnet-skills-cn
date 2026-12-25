@@ -1,6 +1,5 @@
 ---
 name: "ier-workflow"
-name_ar: "سير عمل IER"
 description: >-
   Use when deciding which ier-* sub-skill to invoke next, or when sequencing manuscript work from topic through rebuttal for an International Economic Review (IER) manuscript. Routes — it does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ier
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use ier workflow for this task
   - Help me apply ier workflow to my current project
 name_zh: "《International Economic Review》项目流程"
-description_ar: "استخدمه عند تحديد أي مهارة فرعية ier-* تستدعيها تاليًا، أو عند ترتيب عمل المخطوطة من الموضوع إلى الرد لمخطوطة International Economic Review (IER). يوجّه — ولا يستبدل — المهارات المتخصصة."
 description_zh: "面向 International Economic Review 稿件的工作流路由，根据当前阶段判断该调用哪个 ier-* 子技能，从选题一路安排到审稿回复，不替代各专门技能的内容。"
 examples_zh:
   - "我的 IER 稿子改到一半了，现在该用哪个 ier 子技能？"
   - "帮我按 IER 投稿从选题到 rebuttal 排一下各阶段该做什么"
-examples_ar:
-  - "استخدم سير عمل IER لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل IER على مشروعي الحالي"
 ---
 
 # IER Workflow Router (ier-workflow)

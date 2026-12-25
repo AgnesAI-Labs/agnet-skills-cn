@@ -1,6 +1,5 @@
 ---
 name: 3dsmax-scripting
-name_ar: "برمجة 3ds Max"
 description: >-
   Covers scripting Autodesk 3ds Max, the 3D modeling and rendering application,
   with MAXScript and Python (pymxs): scene manipulation, object creation,
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - 3dsmax
   - maxscript
@@ -25,15 +23,11 @@ examples:
   - Use 3dsmax scripting for this task
   - Help me apply 3dsmax scripting to my current project
 name_zh: "3ds Max 脚本开发"
-description_ar: "يغطي كتابة السكربتات في Autodesk 3ds Max، تطبيق النمذجة ثلاثية الأبعاد والعرض، عبر MAXScript وPython (pymxs): التلاعب بالمشهد، وإنشاء الكائنات، وتعيين المواد، وإعداد الكاميرات والأضواء، والعمليات الدفعية، وإدخال/إخراج الملفات. يُستخدم في مهام مثل أتمتة سير عمل 3ds Max المتكرر، ومعالجة المشاهد دفعةً، وتشغيل السكربتات دون واجهة عبر 3dsmaxbatch، وإنشاء أدوات مخصصة، أو برمجة إعداد المشهد للعمارة أو تصور المنتجات أو المؤثرات البصرية."
 description_zh: >-
   用 MAXScript 和 Python pymxs 为 Autodesk 3ds Max 编写脚本，涵盖场景操作、对象创建、材质赋予、相机灯光设置、批量处理与文件读写。适用于自动化重复流程、无界面批处理场景或开发自定义工具。
 examples_zh:
   - "写个 MAXScript 把文件夹里所有 max 场景批量导出成 FBX"
   - "提交渲染农场前用脚本检查场景里的缺失贴图和面数"
-examples_ar:
-  - "استخدم برمجة 3ds Max لهذه المهمة"
-  - "ساعدني في تطبيق برمجة 3ds Max على مشروعي الحالي"
 ---
 
 # 3ds Max Scripting

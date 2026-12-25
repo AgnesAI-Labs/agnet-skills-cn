@@ -1,6 +1,5 @@
 ---
 name: "govern-rebuttal"
-name_ar: "ردّ المراجعين لمجلة Governance"
 description: >-
   Use when writing the response to a Governance: An International Journal of Policy, Administration, and Institutions revise-and-resubmit. The response must convert each of the ≥ 2 referees and the editor, answering comparative-reviewer concerns (case selection, generalizability across countries, measurement of institutions, alternative institutional explanations) point by point. Structures the response letter; it does not fabricate new results.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - govern
   - rebuttal
@@ -17,14 +15,10 @@ examples:
   - Use govern rebuttal for this task
   - Help me apply govern rebuttal to my current project
 name_zh: "《Governance: An International Journal of Policy, Administration, and Institutions》审稿回复"
-description_ar: "استخدمه عند كتابة الرد على قرار «مراجعة وإعادة تقديم» لمجلة Governance: An International Journal of Policy, Administration, and Institutions. يجب أن يحوّل الرد كل محكّم (≥ 2) والمحرر، ويجيب نقطة بنقطة عن مخاوف المراجعين المقارنين (اختيار الحالات، والقابلية للتعميم عبر الدول، وقياس المؤسسات، والتفسيرات المؤسسية البديلة). يهيكل خطاب الرد؛ ولا يختلق نتائج جديدة."
 description_zh: "收到 Governance 的修回（R&R）后，起草逐条回应至少两位审稿人和编辑的回复信，重点处理案例选择、跨国普适性、制度测量及替代性制度解释等比较研究质疑；只组织结构化回复，不编造新结果。"
 examples_zh:
   - "Governance 给了 R&R，一位审稿人质疑我案例选择的代表性，回复信该怎么写？"
   - "审稿人提出还有别的制度解释能说明结果，帮我起草 Governance 的逐条回复"
-examples_ar:
-  - "استخدم ردّ المراجعين لمجلة Governance لهذه المهمة"
-  - "ساعدني في تطبيق ردّ المراجعين لمجلة Governance على مشروعي الحالي"
 ---
 
 # R&R Rebuttal (govern-rebuttal)

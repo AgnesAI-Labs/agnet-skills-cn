@@ -1,6 +1,5 @@
 ---
 name: "eurosys-topic-selection"
-name_ar: "اختيار موضوع EuroSys"
 description: >-
   Use when deciding whether a systems project belongs at EuroSys — the ACM SIGOPS-Europe flagship spanning OS, distributed systems, storage, cloud, virtualization, security, and ML systems — or routes better to SOSP, OSDI, NSDI, ASPLOS, ATC, FAST, or SoCC, and how the April slot and dual deadlines affect that call.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - eurosys
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use eurosys topic selection for this task
   - Help me apply eurosys topic selection to my current project
 name_zh: "EuroSys 选题定位"
-description_ar: "استخدمه عند تقرير ما إذا كان مشروع أنظمة ينتمي إلى EuroSys — المنصة الرائدة لـ ACM SIGOPS-Europe التي تغطي أنظمة التشغيل والأنظمة الموزعة والتخزين والسحابة والمحاكاة الافتراضية والأمن وأنظمة التعلم الآلي — أم يوجَّه أفضل إلى SOSP أو OSDI أو NSDI أو ASPLOS أو ATC أو FAST أو SoCC، وكيف تؤثر فتحة أبريل والمواعيد النهائية المزدوجة على هذا القرار."
 description_zh: "判断系统类项目是否适合投 ACM SIGOPS 欧洲旗舰会议 EuroSys，覆盖操作系统、分布式系统、存储、云、虚拟化、安全与机器学习系统，并权衡是否改投 SOSP、OSDI、NSDI、ASPLOS、ATC、FAST 或 SoCC。"
 examples_zh:
   - "我这个系统项目投 EuroSys 还是 OSDI 更合适？"
   - "EuroSys 和 ATC 的定位差别是什么，我的论文算哪边？"
-examples_ar:
-  - "استخدم اختيار موضوع EuroSys لهذه المهمة"
-  - "ساعدني في تطبيق اختيار موضوع EuroSys على مشروعي الحالي"
 ---
 
 # EuroSys Topic Selection

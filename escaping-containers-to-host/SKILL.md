@@ -1,6 +1,5 @@
 ---
 name: "escaping-containers-to-host"
-name_ar: "الهروب من الحاويات إلى المضيف"
 description: >-
   Exploits privileged pods, host mounts, runC CVEs, and exposed Docker sockets to break out of a container and reach the underlying host during an authorized container-security assessment. Use when executing an approved breakout test, demonstrating the real impact of a privileged or hostPath workload, or validating that escape mitigations actually hold. Keywords: container breakout, privileged, hostPath, docker.sock, runC CVE-2019-5736, CVE-2024-21626, release_agent, nsenter. Do not use for defensive detection of these techniques - use detecting-container-escape-attempts.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - escaping
   - containers
@@ -18,14 +16,10 @@ examples:
   - Use escaping containers to host for this task
   - Help me apply escaping containers to host to my current project
 name_zh: "容器逃逸到宿主机"
-description_ar: "يستغل الحاويات ذات الصلاحيات المميزة وعمليات تحميل المضيف وثغرات runC ومقابس Docker المكشوفة للخروج من الحاوية والوصول إلى المضيف الأساسي أثناء تقييم أمني مصرح به للحاويات. استخدمه عند تنفيذ اختبار هروب معتمد، أو إظهار الأثر الحقيقي لحمل عمل مميز أو hostPath، أو التحقق من أن إجراءات التخفيف صامدة فعلًا. الكلمات المفتاحية: اختراق الحاوية، مميز، hostPath، docker.sock، runC CVE-2019-5736، CVE-2024-21626، release_agent، nsenter. لا تستخدمه للاكتشاف الدفاعي لهذه التقنيات — استخدم detecting-container-escape-attempts."
 description_zh: "在授权容器安全评估中利用特权 Pod、宿主机挂载、runC CVE（如 CVE-2019-5736、CVE-2024-21626）和暴露的 Docker socket 突破容器访问宿主机，验证逃逸缓解措施是否有效；不用于防御检测。"
 examples_zh:
   - "在授权的测试集群里用特权 Pod 和 hostPath 挂载演示容器逃逸到宿主机"
   - "检查这个部署的 docker.sock 暴露和 runC 版本是否存在逃逸风险"
-examples_ar:
-  - "استخدم الهروب من الحاويات إلى المضيف لهذه المهمة"
-  - "ساعدني في تطبيق الهروب من الحاويات إلى المضيف على مشروعي الحالي"
 ---
 # Escaping Containers to Host
 

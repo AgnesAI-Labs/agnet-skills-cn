@@ -1,6 +1,5 @@
 ---
 name: "wber-tables-figures"
-name_ar: "الجداول والأشكال في WBER"
 description: >-
   Use when building the exhibits for a The World Bank Economic Review (WBER) manuscript so they read cleanly for a mixed economist + policymaker audience, fit the 40-page cap, and carry the policy magnitude. Designs and audits tables/figures; it does not run the analysis or write the prose.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - wber
   - tables
@@ -18,14 +16,10 @@ examples:
   - Use wber tables figures for this task
   - Help me apply wber tables figures to my current project
 name_zh: "《The World Bank Economic Review》图表制作"
-description_ar: "يُستخدم عند إعداد المعروضات لمخطوطة في The World Bank Economic Review (WBER) لتُقرأ بوضوح لجمهور مختلط من اقتصاديي وصانعي السياسات، وتندرج ضمن حدّ 40 صفحة، وتحمل حجم الأثر السياسي. يصمّم ويدقّق الجداول/الأشكال؛ ولا يجري التحليل ولا يكتب النثر."
 description_zh: "为 WBER 稿件设计并审计表格与图：让经济学家和政策制定者混合读者都能读懂，控制总量在 40 页上限内，并让结果传达政策量级——例如用标准误或置信区间取代星号、报告有政策意义的效应量、避免密集回归表。"
 examples_zh:
   - "帮我把 WBER 论文的回归表改成政策制定者能读懂的形式，标出效应量"
   - "这些图表已经让 WBER 稿件超过 40 页了，帮我精简并保留关键信息"
-examples_ar:
-  - "استخدم الجداول والأشكال في WBER لهذه المهمة"
-  - "ساعدني في تطبيق الجداول والأشكال في WBER على مشروعي الحالي"
 ---
 
 # Tables and Figures (wber-tables-figures)

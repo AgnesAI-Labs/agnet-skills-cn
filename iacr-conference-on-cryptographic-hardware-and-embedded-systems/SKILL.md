@@ -1,6 +1,5 @@
 ---
 name: "iacr-conference-on-cryptographic-hardware-and-embedded-systems"
-name_ar: "مؤتمر CHES"
 description: >-
   Use when targeting IACR Conference on Cryptographic Hardware and Embedded Systems (CHES) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for crypto hardware.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - iacr
   - conference
@@ -21,14 +19,10 @@ examples:
   - Use iacr conference on cryptographic hardware and embedded systems for this task
   - Help me apply iacr conference on cryptographic hardware and embedded systems to my current project
 name_zh: "IACR CHES 会议匹配"
-description_ar: "استخدمه عند الاستهداف لمؤتمر IACR Conference on Cryptographic Hardware and Embedded Systems (CHES) أو عند تحديد ما إذا كانت مخطوطة علوم حاسوب تناسب هذه المنصة. يرمّز ملاءمة المؤتمر وتأطيره ومعيار الأدلة وفحوص دورة التقديم وموقف الرد ومخاطر الرفض المكتبي لعتاد التشفير."
 description_zh: "判断计算机安全稿件是否适合 IACR 密码硬件与嵌入式系统会议（CHES）：该会聚焦密码硬件、侧信道、嵌入式安全、实现攻击与防护，要求精确的泄漏模型和可复现的硬件证据，并梳理贡献框定、投稿周期、审稿回复策略与桌拒风险。"
 examples_zh:
   - "我这篇关于 AES 掩码实现功耗侧信道分析的论文适合投 CHES 吗？"
   - "帮我按 CHES 评审人看重的泄漏模型和硬件可复现证据检查稿件"
-examples_ar:
-  - "استخدم مؤتمر CHES لهذه المهمة"
-  - "ساعدني في تطبيق مؤتمر CHES على مشروعي الحالي"
 ---
 
 # IACR Conference on Cryptographic Hardware and Embedded Systems (CHES)

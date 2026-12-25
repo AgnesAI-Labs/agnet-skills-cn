@@ -1,23 +1,17 @@
 ---
 name: sag
-name_ar: "SAG"
 name_zh: "ElevenLabs 语音"
-description_ar: "تحويل النص إلى كلام من ElevenLabs بتجربة استخدام say بأسلوب ماك."
 description: ElevenLabs text-to-speech with mac-style say UX.
 description_zh: "sag CLI 提供 ElevenLabs 文字转语音并在本地播放，交互体验类 mac say；需要 ELEVENLABS_API_KEY。要让模型开口说话时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 examples:
   - "Read this message out loud"
   - "Say the reminder with a calm voice"
 examples_zh:
   - "把这条消息念出来"
   - "用平静的声音播报提醒"
-examples_ar:
-  - "اقرأ هذه الرسالة بصوت عالٍ"
-  - "قل التذكير بصوت هادئ"
 author: OpenClaw
 version: 1.0.0
 tags:

@@ -1,23 +1,17 @@
 ---
 name: csharp-mstest
-name_ar: "MSTest"
 name_zh: "MSTest 最佳实践"
-description_ar: "احصل على أفضل ممارسات اختبار الوحدات MSTest 3.x/4.x، بما في ذلك واجهات التأكيد الحديثة والاختبارات القائمة على البيانات"
 description: Get best practices for MSTest 3.x/4.x unit testing, including modern assertion APIs and data-driven tests
 description_zh: "MSTest 3.x/4.x 单元测试最佳实践：现代断言 API 与数据驱动测试，测试项目按 [ProjectName].Tests 命名。用 MSTest 写测试时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 examples:
   - "Write MSTest data-driven tests"
   - "Update our tests to modern MSTest APIs"
 examples_zh:
   - "用 MSTest 写数据驱动测试"
   - "把我们的测试更新到新版 MSTest API"
-examples_ar:
-  - "اكتب اختبارات MSTest قائمة على البيانات"
-  - "حدّث اختباراتنا إلى واجهات MSTest الحديثة"
 author: GitHub
 version: 1.0.0
 tags:

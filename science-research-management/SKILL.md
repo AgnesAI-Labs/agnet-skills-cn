@@ -1,6 +1,5 @@
 ---
 name: "science-research-management"
-name_ar: "إدارة البحث العلمي"
 description: >-
   Use when targeting 《科研管理》(Science Research Management — 中国科学院科技战略咨询研究院主办的科研/创新管理月刊, 1980 年创刊) or deciding whether a Chinese R&D/innovation-management manuscript fits this venue. Encodes the journal's fit, framing, abstract/keyword house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - science
   - research
@@ -18,14 +16,10 @@ examples:
   - Use science research management for this task
   - Help me apply science research management to my current project
 name_zh: "《科研管理》选题定位"
-description_ar: "يُستخدم عند استهداف مجلة «إدارة البحث العلمي» (مجلة شهرية لإدارة البحث والابتكار تصدرها معاهد العلوم والتنمية التابعة للأكاديمية الصينية للعلوم، تأسست عام 1980) أو عند تقييم ما إذا كانت مخطوطة صينية في البحث والتطوير أو إدارة الابتكار تناسب هذه المنصة. يرمّز ملاءمة الدورية والتأطير وأسلوب الملخص والكلمات المفتاحية وإعادة فحص التقديم الرسمي واستدلالات الرفض المكتبي السريع."
 description_zh: "针对《科研管理》这本中科院科技战略咨询研究院主办的创新管理月刊，评估研发组织、科技项目管理、创新绩效与产学研协同稿件是否契合，并提示摘要200-300字、关键词3-5个等体例要求。"
 examples_zh:
   - "我们做企业研发管理的实证研究，投《科研管理》需要怎么调整框架？"
   - "对照《科研管理》的体例帮我核对摘要、关键词和参考文献标注"
-examples_ar:
-  - "استخدم إدارة البحث العلمي لهذه المهمة"
-  - "ساعدني في تطبيق إدارة البحث العلمي على مشروعي الحالي"
 ---
 
 # 《科研管理》投稿（science-research-management）

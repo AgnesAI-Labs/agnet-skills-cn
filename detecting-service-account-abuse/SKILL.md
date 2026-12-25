@@ -1,6 +1,5 @@
 ---
 name: "detecting-service-account-abuse"
-name_ar: "كشف إساءة استخدام حسابات الخدمة"
 description: >-
   Detect abuse of service accounts by hunting for anomalous interactive logons, privilege escalation, and lateral movement using EDR/SIEM telemetry (CrowdStrike Falcon, Microsoft Defender, Splunk, Elastic Security, Sysmon, Velociraptor) and Sigma detection rules. Use when hunting for service-account misuse or investigating a service account performing unexpected interactive logons.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - service
   - account
@@ -18,14 +16,10 @@ examples:
   - Use detecting service account abuse for this task
   - Help me apply detecting service account abuse to my current project
 name_zh: "服务账号滥用检测"
-description_ar: "اكتشف إساءة استخدام حسابات الخدمة بالبحث عن تسجيلات دخول تفاعلية شاذة، وتصعيد الامتيازات، والحركة الجانبية باستخدام بيانات EDR/SIEM (CrowdStrike Falcon، Microsoft Defender، Splunk، Elastic Security، Sysmon، Velociraptor) وقواعد كشف Sigma. استخدمها عند البحث عن إساءة استخدام حساب خدمة أو التحقيق في حساب خدمة يجري تسجيلات دخول تفاعلية غير متوقعة."
 description_zh: "利用 CrowdStrike Falcon、Microsoft Defender、Splunk、Elastic Security、Sysmon、Velociraptor 等 EDR/SIEM 遥测和 Sigma 规则，检测服务账号的异常交互式登录、权限提升和横向移动等滥用行为。"
 examples_zh:
   - "找出最近有服务账号发生交互式登录或 RDP 登录的主机"
   - "写一条 Sigma 规则，告警服务账号执行了非预期的提权操作"
-examples_ar:
-  - "استخدم كشف إساءة استخدام حسابات الخدمة لهذه المهمة"
-  - "ساعدني في تطبيق كشف إساءة استخدام حسابات الخدمة على مشروعي الحالي"
 ---
 
 # Detecting Service Account Abuse

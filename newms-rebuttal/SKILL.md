@@ -1,6 +1,5 @@
 ---
 name: "newms-rebuttal"
-name_ar: "الرد على محكّمي NM&S"
 description: >-
   Use when responding to a New Media & Society (NM&S) revise-and-resubmit decision — building a point-by-point response letter to multiple interdisciplinary reviewers plus the editor. Structures the response; it does not fabricate new results.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - newms
   - rebuttal
@@ -17,14 +15,10 @@ examples:
   - Use newms rebuttal for this task
   - Help me apply newms rebuttal to my current project
 name_zh: "《New Media & Society》审稿回复"
-description_ar: "استخدمه عند الرد على قرار مراجعة وإعادة تقديم في New Media & Society (NM&S) — بناء خطاب رد نقطة بنقطة لعدة مراجعين متعددي التخصصات بالإضافة إلى المحرر. يبني هيكل الرد؛ ولا يختلق نتائج جديدة."
 description_zh: "针对《New Media & Society》的修改重投决定，撰写面向多位跨学科审稿人和编辑的逐点回复信与修改计划。帮助调解审稿人之间的分歧、按 R1.1 编号逐条回应并给出修改说明；只组织结构与论证，不编造新结果。"
 examples_zh:
   - "收到 NM&S 的大修意见，两位审稿人要求相反，帮我搭回复信的结构"
   - "帮我起草给 New Media & Society 编辑和审稿人的逐点回复"
-examples_ar:
-  - "استخدم الرد على محكّمي NM&S لهذه المهمة"
-  - "ساعدني في تطبيق الرد على محكّمي NM&S على مشروعي الحالي"
 ---
 
 # Rebuttal & R&R Strategy (newms-rebuttal)

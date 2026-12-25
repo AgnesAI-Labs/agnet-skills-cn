@@ -1,7 +1,5 @@
 ---
 name: data-analysis
-description_ar: "حلّل بيانات جداول البيانات، وولّد رؤى، وأنشئ تصورات، وابنِ تقارير من بيانات Excel/CSV."
-name_ar: "تحليل البيانات"
 description: >-
   Analyze spreadsheet data, generate insights, create visualizations, and build
   reports from Excel/CSV data.
@@ -9,15 +7,10 @@ description_zh: 通用数据分析
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 examples_zh:
   - 分析一下这份销售数据
   - 帮我从这组数据里找出趋势
   - 这份表格能看出什么问题
-examples_ar:
-  - "حلّل بيانات المبيعات هذه"
-  - "اعثر على اتجاهات في مجموعة البيانات هذه"
-  - "ما المشكلات التي يكشفها جدول البيانات هذا؟"
 examples:
   - Analyze this sales data
   - Find trends in this dataset

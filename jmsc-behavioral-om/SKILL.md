@@ -1,6 +1,5 @@
 ---
 name: "jmsc-behavioral-om"
-name_ar: "عمليات سلوكية — 管理科学学报"
 description: >-
   Use when taking the behavioral operations (行为运作) path of a 《管理科学学报》 (Journal of Management Sciences in China) manuscript — designing controlled experiments, manipulation checks, and a behavioral model that identifies the bias parameter, so the contribution is a model that explains behavior, not just an effect. Use when human decisions are the object of study instead of pure analytical modeling; use when reviewers ask where the identifiable behavioral parameter is.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jmsc
   - behavioral
@@ -18,14 +16,10 @@ examples:
   - Use jmsc behavioral om for this task
   - Help me apply jmsc behavioral om to my current project
 name_zh: "《管理科学学报》行为运作建模"
-description_ar: "استخدمها عند اختيار مسار العمليات السلوكية (行为运作) لمخطوطة 《管理科学学报》 (Journal of Management Sciences in China) — تصميم تجارب مضبوطة، وفحوص التلاعب، ونموذج سلوكي يحدد معلمة التحيز، بحيث تكون المساهمة نموذجًا يفسر السلوك لا مجرد أثر. استخدمها عندما تكون القرارات البشرية موضوع الدراسة بدل النمذجة التحليلية المحضة؛ وعندما يسأل المراجعون أين المعلمة السلوكية القابلة للتحديد."
 description_zh: "走《管理科学学报》的行为运作路径：设计受控实验、操纵检验和含行为参数的模型，从数据中识别偏差参数，让贡献成为一个能解释行为的模型而不只是报告实验效应。"
 examples_zh:
   - "我做了一个订货偏差的行为实验，怎么按《管理科学学报》的标准设计操纵检验和行为模型识别？"
   - "审稿人说我的行为运作稿件只有实验没有模型，帮我补一个可识别的行为参数模型"
-examples_ar:
-  - "استخدم عمليات سلوكية — 管理科学学报 لهذه المهمة"
-  - "ساعدني في تطبيق عمليات سلوكية — 管理科学学报 على مشروعي الحالي"
 ---
 
 # 行为运作（jmsc-behavioral-om）

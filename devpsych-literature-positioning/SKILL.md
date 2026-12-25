@@ -1,6 +1,5 @@
 ---
 name: "devpsych-literature-positioning"
-name_ar: "تحديد موقع أدبيات علم النفس التنموي"
 description: >-
   Use when positioning a Developmental Psychology (APA) manuscript against the developmental literature. Positioning here must establish a developmental gap (what is unknown about change, age, or mechanism) and the contribution, while distinguishing the venue from siblings such as Child Development and Developmental Science. Stakes the contribution; it does not write the literature review.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - devpsych
   - literature
@@ -18,14 +16,10 @@ examples:
   - Use devpsych literature positioning for this task
   - Help me apply devpsych literature positioning to my current project
 name_zh: "《Developmental Psychology》文献定位"
-description_ar: "استخدمها عند تحديد موقع مخطوطة في علم النفس التنموي (APA) إزاء الأدبيات التنموية. يجب أن يرسّخ التحديد هنا فجوة تنموية (ما المجهول حول التغير أو العمر أو الآلية) والإسهام، مع تمييز المنصة عن شقيقاتها مثل Child Development وDevelopmental Science. تحدّد الإسهام ولا تكتب المراجعة الأدبية."
 description_zh: "让《Developmental Psychology》稿件的引言明确指出关于变化、年龄或机制的发展性研究缺口，并说明对发展理论的贡献，而非只对某个题目有贡献；同时区隔 Child Development、Developmental Science 等同侪期刊，避免被评“有趣但不是发展取向”。"
 examples_zh:
   - "审稿人说我的稿件只是有趣但不够发展取向，帮我重写引言的发展性缺口"
   - "帮我把这个年龄轨迹发现接到更宏观的发展理论问题上并做好文献定位"
-examples_ar:
-  - "استخدم تحديد موقع أدبيات علم النفس التنموي لهذه المهمة"
-  - "ساعدني في تطبيق تحديد موقع أدبيات علم النفس التنموي على مشروعي الحالي"
 ---
 
 # Literature Positioning (devpsych-literature-positioning)

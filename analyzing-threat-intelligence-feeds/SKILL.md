@@ -1,6 +1,5 @@
 ---
 name: "analyzing-threat-intelligence-feeds"
-name_ar: "تحليل خلاصات استخبارات التهديد"
 description: >-
   'Analyzes structured and unstructured threat intelligence feeds to extract actionable indicators, adversary tactics, and campaign context. Use when ingesting commercial or open-source CTI feeds, evaluating feed quality, normalizing data into STIX 2.1 format, or enriching existing IOCs with campaign attribution. Activates for requests involving ThreatConnect, Recorded Future, Mandiant Advantage, MISP, AlienVault OTX, or automated feed aggregation pipelines. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - threat
   - intelligence
@@ -18,14 +16,10 @@ examples:
   - Use analyzing threat intelligence feeds for this task
   - Help me apply analyzing threat intelligence feeds to my current project
 name_zh: "威胁情报源分析处理"
-description_ar: "يحلل خلاصات استخبارات التهديد المنظمة وغير المنظمة لاستخراج مؤشرات قابلة للتنفيذ وتكتيكات الخصوم وسياق الحملات. يُستخدم عند استيعاب خلاصات CTI تجارية أو مفتوحة المصدر، أو تقييم جودة الخلاصات، أو تطبيع البيانات إلى صيغة STIX 2.1، أو إثراء مؤشرات الاختراق الحالية بإسناد الحملات. يُفعَّل مع الطلبات المتعلقة بـ ThreatConnect أو Recorded Future أو Mandiant Advantage أو MISP أو AlienVault OTX أو خطوط تجميع الخلاصات الآلية."
 description_zh: "分析结构化与非结构化的威胁情报源，提取可用指标、对手战术和战役背景，支持将不同格式（STIX 2.1、OpenIOC、YARA、Sigma）归一化、评估情报源质量与时效，并接入 ThreatConnect、Recorded Future、MISP、AlienVault OTX 等平台。"
 examples_zh:
   - "评估这个新采购的商业威胁情报源的信噪比和相关性"
   - "把 MISP 和 OTX 里的 IOC 归一化成 STIX 2.1 做统一入库"
-examples_ar:
-  - "استخدم تحليل خلاصات استخبارات التهديد لهذه المهمة"
-  - "ساعدني في تطبيق تحليل خلاصات استخبارات التهديد على مشروعي الحالي"
 ---
 # Analyzing Threat Intelligence Feeds
 

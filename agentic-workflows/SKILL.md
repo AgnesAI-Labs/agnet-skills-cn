@@ -1,23 +1,17 @@
 ---
 name: agentic-workflows
-name_ar: "سير العمل الوكيلي"
 name_zh: "智能体工作流路由"
-description_ar: "يوجّه طلبات تصميم/إنشاء/تصحيح/ترقية سير عمل gh-aw إلى المطالبات الصحيحة."
 description: Route gh-aw workflow design/create/debug/upgrade requests to the right prompts.
 description_zh: "把 GitHub Agentic Workflows 的设计、创建、调试和升级请求路由到对应的提示词文件，按任务类型分发。在本仓库中构建或维护 gh-aw 工作流时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 examples:
   - "Create a new agentic workflow for triage"
   - "Debug this gh-aw workflow"
 examples_zh:
   - "帮我创建一个自动分诊的智能体工作流"
   - "调试一下这个 gh-aw 工作流"
-examples_ar:
-  - "أنشئ سير عمل وكيليًا جديدًا لفرز المهام"
-  - "صحّح سير عمل gh-aw هذا"
 author: GitHub
 version: 1.0.0
 tags:

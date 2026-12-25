@@ -1,6 +1,5 @@
 ---
 name: "nature-biotechnology"
-name_ar: "Nature Biotechnology"
 description: >-
   Use when targeting Nature Biotechnology or deciding whether a biotechnology/enabling-methods manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - nature
   - biotechnology
@@ -17,14 +15,10 @@ examples:
   - Use nature biotechnology for this task
   - Help me apply nature biotechnology to my current project
 name_zh: "《Nature Biotechnology》期刊匹配"
-description_ar: "استخدمه عند استهداف Nature Biotechnology أو تقرير ما إذا كانت مخطوطة تقنية حيوية/مناهج تمكينية تناسب هذه المنصة. يشفّر ملاءمة المجلة، والتأطير، ومعيار المنهج والأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، وقواعد الرفض المكتبي."
 description_zh: "生物技术或使能方法稿件能否投 Nature Biotechnology？该刊看重技术在治疗、诊断、农业或生物制造等应用领域的广泛影响和规模化采用，区别于只强调方法学通用进展的 Nature Methods。"
 examples_zh:
   - "我的 CRISPR 递送平台投 Nature Biotechnology 还是 Nature Methods？"
   - "这篇生物制造论文的转化前景够不够 Nature Biotechnology 的标准？"
-examples_ar:
-  - "استخدم Nature Biotechnology لهذه المهمة"
-  - "ساعدني في تطبيق Nature Biotechnology على مشروعي الحالي"
 ---
 
 # Nature Biotechnology (nature-biotechnology)

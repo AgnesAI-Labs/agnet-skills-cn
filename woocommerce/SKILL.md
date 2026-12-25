@@ -1,6 +1,5 @@
 ---
 name: woocommerce
-name_ar: "منصة WooCommerce"
 description: >-
   Build e-commerce stores with WooCommerce for WordPress. Use when a user asks
   to add a shop to WordPress, manage products and orders, customize checkout,
@@ -11,7 +10,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - woocommerce
   - wordpress
@@ -22,15 +20,11 @@ examples:
   - Use woocommerce for this task
   - Help me apply woocommerce to my current project
 name_zh: "WooCommerce 商城开发"
-description_ar: "يبني متاجر إلكترونية باستخدام WooCommerce لـ WordPress. يُستخدم عندما يطلب المستخدم إضافة متجر إلى WordPress، أو إدارة المنتجات والطلبات، أو تخصيص الدفع، أو دمج بوابات الدفع، أو بناء متجر إلكتروني قائم على WordPress."
 description_zh: >-
   基于 WooCommerce 为 WordPress 搭建电商站点，管理商品与订单、定制结账流程、接入支付网关，可通过 REST API、PHP hooks 和 Webhook 扩展。
 examples_zh:
   - "通过 WooCommerce REST API 把所有咖啡商品价格上调 5%"
   - "在结账页加一个礼品留言字段并接入自定义支付网关"
-examples_ar:
-  - "استخدم منصة WooCommerce لهذه المهمة"
-  - "ساعدني في تطبيق منصة WooCommerce على مشروعي الحالي"
 ---
 
 # WooCommerce

@@ -1,23 +1,17 @@
 ---
 name: azure-data-tables-java
-name_ar: "Azure Data Tables (Java)"
 name_zh: "Azure 表存储 Java"
-description_ar: "يبني تطبيقات تخزين الجداول باستخدام Azure Tables SDK لـ Java. يُستخدم عند العمل مع Azure Table Storage أو Cosmos DB Table API لبيانات قيمة-مفتاح NoSQL أو التخزين بلا مخطط أو البيانات المنظمة على نطاق واسع."
 description: Build table storage applications with Azure Tables SDK for Java. Use when working with Azure Table Storage or Cosmos DB Table API for NoSQL key-value data, schemaless storage, or structured data at scale.
 description_zh: "Azure Tables Java SDK：同时支持 Azure Table Storage 和 Cosmos DB Table API 的 NoSQL 键值存储，适合无 schema 的结构化数据。在 Java 中读写表存储时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 examples:
   - "Store entities in Table Storage from Java"
   - "Migrate from Table Storage to Cosmos Table API"
 examples_zh:
   - "在 Java 里往表存储写实体"
   - "从 Table Storage 迁移到 Cosmos Table API"
-examples_ar:
-  - "خزّن الكيانات في Table Storage من Java"
-  - "رحّل من Table Storage إلى Cosmos Table API"
 author: Microsoft
 version: 1.0.0
 tags:

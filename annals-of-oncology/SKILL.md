@@ -1,6 +1,5 @@
 ---
 name: "annals-of-oncology"
-name_ar: "Annals of Oncology"
 description: >-
   Use when targeting Annals of Oncology (ESMO) or deciding whether a clinical or translational oncology study fits this venue. Encodes the journal's fit, the practice-changing trial and ESMO-guideline evidence bar, reporting-guideline and registration requirements, ESMO house style, official-submission re-check, and desk-reject heuristics. Venue-fit aid only, not clinical advice.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - annals
   - oncology
@@ -17,14 +15,10 @@ examples:
   - Use annals of oncology for this task
   - Help me apply annals of oncology to my current project
 name_zh: "《Annals of Oncology》匹配"
-description_ar: "يُستخدم عند استهداف Annals of Oncology (ESMO) أو تحديد ما إذا كانت دراسة أورام سريرية أو انتقالية تناسب هذا المنبر. يضم معايير الملاءمة للمجلة ومعيار الأدلة للتجارب المغيّرة للممارسة وإرشادات ESMO ومتطلبات الإبلاغ والتسجيل وأسلوب ESMO وإعادة التحقق الرسمية قبل التقديم واستدلالات الرفض المكتبي. أداة لملاءمة المنبر فقط، وليست استشارة سريرية."
 description_zh: "衡量临床或转化肿瘤研究是否适合投欧洲肿瘤内科学会旗舰刊 Annals of Oncology，该刊重视改变实践的治疗试验与 ESMO 指南；技能涵盖证据门槛、报告指南与注册要求、ESMO 体例及桌拒风险。"
 examples_zh:
   - "我的 III 期肿瘤试验结果适不适合投 Annals of Oncology"
   - "帮我按 ESMO 的要求检查这篇肿瘤生物标志物研究的报告规范和注册信息"
-examples_ar:
-  - "استخدم Annals of Oncology لهذه المهمة"
-  - "ساعدني في تطبيق Annals of Oncology على مشروعي الحالي"
 ---
 
 # Annals of Oncology (annals-of-oncology)

@@ -1,6 +1,5 @@
 ---
 name: cowork-rfp-response
-name_ar: "استجابة RFP"
 description: >-
   Turn an RFP and a folder of your past proposals, case studies, and capability
   docs into a requirement-by-requirement compliance matrix and a drafted
@@ -12,7 +11,6 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - cowork
   - rfp
@@ -21,15 +19,11 @@ examples:
   - Use cowork rfp response for this task
   - Help me apply cowork rfp response to my current project
 name_zh: "RFP 标书应答"
-description_ar: "حوّل RFP ومجلداً من عروضك السابقة ودراسات الحالة ووثائق القدرات إلى مصفوفة امتثال متطلباً بمتطلب ومسودة استجابة. يرفع علامة على عوامل الاستبعاد والمتطلبات غير القابلة للإجابة قبل أن تهدر أسبوعاً في الكتابة."
 description_zh: >-
   把 RFP 与公司过往方案、案例和能力文档结合，生成逐条需求的合规矩阵和应答草稿，并在投入写作前标出废标项和无法满足的要求。
 examples_zh:
   - "帮我拆解这份 RFP 的所有需求，做成合规矩阵并判断值不值得投标"
   - "根据我们以前的标书和案例，起草这份 RFP 的应答初稿，标出无法满足的条款"
-examples_ar:
-  - "استخدم استجابة RFP لهذه المهمة"
-  - "ساعدني في تطبيق استجابة RFP على مشروعي الحالي"
 ---
 
 # Cowork RFP Response

@@ -1,6 +1,5 @@
 ---
 name: "revacc-tables-figures"
-name_ar: "RAST — الجداول والأشكال"
 description: >-
   Use when the exhibits are the bottleneck for a Review of Accounting Studies (RAST) manuscript — building self-contained accounting panel tables, event-study and equilibrium figures, and a descriptive-statistics block that survives referee scrutiny. Builds the exhibits; it does not run the analysis (revacc-data-analysis) or polish the surrounding prose (revacc-writing-style).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - revacc
   - tables
@@ -18,14 +16,10 @@ examples:
   - Use revacc tables figures for this task
   - Help me apply revacc tables figures to my current project
 name_zh: "《Review of Accounting Studies》图表制作"
-description_ar: "يُستخدم عندما تكون المعروضات عنق الزجاجة لمخطوطة Review of Accounting Studies (RAST) — بناء جداول لوحات محاسبية مكتفية ذاتيًا، وأشكال دراسة الأحداث والتوازن، وكتلة إحصاءات وصفية تصمد أمام تدقيق المحكمين. يبني المعروضات؛ ولا يجري التحليل (revacc-data-analysis) ولا يصقل النص المحيط (revacc-writing-style)."
 description_zh: "为《Review of Accounting Studies》（RAST）稿件设计经得起审稿人推敲的图表：自含式会计面板表、事件研究与均衡图、描述性统计表，以及标注数据来源的变量定义表；有 DID 或事件研究时补上动态效应图。只做图表，不跑分析。"
 examples_zh:
   - "帮我把 RAST 论文的描述性统计表和变量定义表整理到审稿人能复核样本"
   - "我的交错 DID 没有动态效应图，按 RAST 标准该怎么补？"
-examples_ar:
-  - "استخدم RAST — الجداول والأشكال لهذه المهمة"
-  - "ساعدني في تطبيق RAST — الجداول والأشكال على مشروعي الحالي"
 ---
 
 # Tables & Figures (revacc-tables-figures)

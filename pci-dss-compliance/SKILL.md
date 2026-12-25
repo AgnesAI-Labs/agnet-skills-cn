@@ -1,6 +1,5 @@
 ---
 name: pci-dss-compliance
-name_ar: "الامتثال لـ PCI DSS"
 description: >-
   Achieve PCI DSS compliance for handling payment card data — scoping, controls,
   and SAQ selection. Use when storing, processing, or transmitting payment card
@@ -12,7 +11,6 @@ license: Apache-2.0
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - pci-dss
   - payment
@@ -23,15 +21,11 @@ examples:
   - Use pci dss compliance for this task
   - Help me apply pci dss compliance to my current project
 name_zh: "PCI DSS 合规与 SAQ 选型"
-description_ar: "حقق الامتثال لـ PCI DSS للتعامل مع بيانات بطاقات الدفع — تحديد النطاق، والضوابط، واختيار SAQ. استخدمه عند تخزين بيانات بطاقات الدفع أو معالجتها أو نقلها، أو بناء أمان التجارة الإلكترونية، أو تحقيق الامتثال لمعالجة المدفوعات."
 description_zh: >-
   指导商户实现 PCI DSS v4.0.1 合规，重点在确定持卡人数据环境范围、12 项控制要求以及选择合适的 SAQ 自评问卷。适用于存储、处理或传输支付卡数据的场景，以及电商支付安全合规。
 examples_zh:
   - "我们使用 Stripe 托管支付页，应该填哪种 SAQ？"
   - "帮我划定信用卡数据环境的合规范围并列出要做哪些控制项"
-examples_ar:
-  - "استخدم الامتثال لـ PCI DSS لهذه المهمة"
-  - "ساعدني في تطبيق الامتثال لـ PCI DSS على مشروعي الحالي"
 ---
 
 # PCI DSS Compliance

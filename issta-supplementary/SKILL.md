@@ -1,6 +1,5 @@
 ---
 name: "issta-supplementary"
-name_ar: "المواد التكميلية لـ ISSTA"
 description: >-
   Use when deciding what lives in the ISSTA 18-page body versus the artifact and any appendix, covering the no-unlimited-appendix reality, what reviewers will and will not open, splitting a testing/analysis paper between body and package, anonymity of supplementary material, and keeping decision-critical evidence inside the reviewed pages.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - issta
   - supplementary
@@ -17,14 +15,10 @@ examples:
   - Use issta supplementary for this task
   - Help me apply issta supplementary to my current project
 name_zh: "ISSTA 补充材料"
-description_ar: "يُستخدم عند تقرير ما يقع في متن ISSTA المكوّن من 18 صفحة مقابل المنتج وأي ملحق، بما يغطي واقع عدم وجود ملحق غير محدود، وما سيفتحه المراجعون ولن يفتحوه، وتقسيم ورقة اختبار/تحليل بين المتن والحزمة، وتعمية المواد التكميلية، والحفاظ على الأدلة الحاسمة للقرار داخل الصفحات المراجَعة."
 description_zh: "决定 ISSTA 补充材料放在哪：18 页上限把附录计入总篇幅，没有无限附录可用，因此关键证据必须留在正文，额外材料放进产物而不是单独的 PDF 补充文件；同时保持补充材料匿名并确认当前征稿是否允许额外上传。"
 examples_zh:
   - "ISSTA 的 18 页包含附录，帮我决定哪些实验细节该放正文、哪些进产物"
   - "审稿人看不到附录里的关键证明，帮我调整正文和产物的内容分配"
-examples_ar:
-  - "استخدم المواد التكميلية لـ ISSTA لهذه المهمة"
-  - "ساعدني في تطبيق المواد التكميلية لـ ISSTA على مشروعي الحالي"
 ---
 
 # ISSTA Supplementary

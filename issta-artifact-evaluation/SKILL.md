@@ -1,6 +1,5 @@
 ---
 name: "issta-artifact-evaluation"
-name_ar: "تقييم منتجات ISSTA"
 description: >-
   Use when packaging an ISSTA tool, benchmark, and results for the artifact-evaluation track, covering the ACM badges (Artifacts Available via a DOI-issuing archive, Evaluated Functional and Reusable; Results Reproduced only where the call offers it), the anonymous review-time copy, the required container/VM packaging and README/REQUIREMENTS/STATUS/LICENSE files, a runnable entry point, and what ISSTA artifact evaluators actually try first.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - issta
   - artifact
@@ -18,14 +16,10 @@ examples:
   - Use issta artifact evaluation for this task
   - Help me apply issta artifact evaluation to my current project
 name_zh: "ISSTA 产物评估"
-description_ar: "يُستخدم عند تغليف أداة أو معيار أو نتائج ISSTA لمسار تقييم المنتجات، بما يغطي شارات ACM (Artifacts Available عبر أرشيف يصدر DOI، وEvaluated Functional and Reusable؛ وResults Reproduced فقط حيث يعرضه الإعلان)، ونسخة المراجعة المجهولة، وتغليف الحاوية/الآلة الافتراضية المطلوب وملفات README/REQUIREMENTS/STATUS/LICENSE، ونقطة دخول قابلة للتشغيل، وما يجرّبه مقيّمو منتجات ISSTA فعلاً أولاً."
 description_zh: "为 ISSTA 工具、基准和结果打包产物评审材料：按 ACM 徽章要求把产物存入可分配 DOI 的归档，提交匿名评审副本，按需提供容器或虚拟机以及 README、REQUIREMENTS、STATUS、LICENSE 文件，给出可运行入口，并对照评审最先尝试的运行项。"
 examples_zh:
   - "帮我把 ISSTA 的模糊测试工具和基准整理成产物评审包，包括容器和 README"
   - "ISSTA 的 Artifacts Available 和 Reusable 徽章还差什么，帮我逐项核对"
-examples_ar:
-  - "استخدم تقييم منتجات ISSTA لهذه المهمة"
-  - "ساعدني في تطبيق تقييم منتجات ISSTA على مشروعي الحالي"
 ---
 
 # ISSTA Artifact Evaluation

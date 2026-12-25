@@ -1,6 +1,5 @@
 ---
 name: "jfm-empirical-design"
-name_ar: "التصميم التجريبي — JFM"
 description: >-
   Use when the market-data design and microstructure measurement are the bottleneck for a Journal of Financial Markets (JFM) manuscript — TAQ/order-book cleaning, liquidity and price-impact construction, sample filters. Hardens measurement; it does not invent evidence or citations.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jfm
   - empirical
@@ -18,14 +16,10 @@ examples:
   - Use jfm empirical design for this task
   - Help me apply jfm empirical design to my current project
 name_zh: "《Journal of Financial Markets》实证设计"
-description_ar: "استخدمها عندما يكون تصميم بيانات السوق وقياس البنية الدقيقة هما العقبة لمخطوطة Journal of Financial Markets (JFM) — تنظيف TAQ/دفتر الأوامر، وبناء السيولة وأثر السعر، وفلاتر العينة. تقوّي القياس؛ ولا تختلق أدلة أو استشهادات."
 description_zh: "解决《Journal of Financial Markets》（JFM）稿件中市场数据设计与微观结构测量的问题：TAQ 与订单簿数据清洗、流动性和价格冲击指标构建、样本筛选，避免结果只是度量方式或过滤规则造成的假象。"
 examples_zh:
   - "我的 TAQ 数据还在用临时规则清洗，帮我按 JFM 标准制定成交报价匹配和异常值过滤流程"
   - "用 Amihud 日度指标去讲日内效应被审稿人质疑了，怎么改成正经的日内测量？"
-examples_ar:
-  - "استخدم التصميم التجريبي — JFM لهذه المهمة"
-  - "ساعدني في تطبيق التصميم التجريبي — JFM على مشروعي الحالي"
 ---
 
 # Empirical Design & Microstructure Measurement (jfm-empirical-design)

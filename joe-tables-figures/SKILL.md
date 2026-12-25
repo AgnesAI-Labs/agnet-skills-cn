@@ -1,6 +1,5 @@
 ---
 name: "joe-tables-figures"
-name_ar: "الجداول والأشكال — JoE"
 description: >-
   Use when building the Monte Carlo tables and theory-illustrating figures for a Journal of Econometrics (JoE) manuscript. Covers size/power table conventions, estimator-comparison layout, and figures that make asymptotic and finite-sample behavior legible.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - joe
   - tables
@@ -18,14 +16,10 @@ examples:
   - Use joe tables figures for this task
   - Help me apply joe tables figures to my current project
 name_zh: "《Journal of Econometrics》图表制作"
-description_ar: "استخدمها عند بناء جداول Monte Carlo والأشكال التوضيحية للنظرية لمخطوطة Journal of Econometrics (JoE). تغطي اصطلاحات جداول الحجم/الطاقة، وتخطيط مقارنة المقدّرات، والأشكال التي تجعل السلوك المقارب وفي العينات المحدودة واضحًا."
 description_zh: "为《Journal of Econometrics》（JoE）稿件制作蒙特卡洛模拟表和理论示意图：规范 size/power 分表与估计量对比布局，让图表清楚呈现定理预言的收敛速度、覆盖率和有限样本行为。"
 examples_zh:
   - "我的蒙特卡洛表格把 size 和 power 混在一起了，帮我按 JoE 惯例重新设计表格布局"
   - "帮我把渐近定理的有限样本表现画成能说明收敛率和覆盖率的图"
-examples_ar:
-  - "استخدم الجداول والأشكال — JoE لهذه المهمة"
-  - "ساعدني في تطبيق الجداول والأشكال — JoE على مشروعي الحالي"
 ---
 
 # Tables & Figures (joe-tables-figures)

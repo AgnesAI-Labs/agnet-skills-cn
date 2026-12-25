@@ -1,6 +1,5 @@
 ---
 name: "misq-contribution-framing"
-name_ar: "تأطير مساهمة MISQ"
 description: >-
   Use when turning results or a built artifact into an explicit contribution for a MIS Quarterly manuscript — stating what new IS knowledge the paper produces (behavioral mechanism, design principles, economic effect, or organizational insight), why it matters for both IS theory and practice, and why it justifies its page budget. Frames the contribution; it does not run the analysis (misq-data-analysis).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - misq
   - contribution
@@ -18,14 +16,10 @@ examples:
   - Use misq contribution framing for this task
   - Help me apply misq contribution framing to my current project
 name_zh: "《MIS Quarterly》贡献凝练"
-description_ar: "استخدمه عند تحويل النتائج أو قطعة أثرية مبنية إلى مساهمة صريحة لمخطوطة MIS Quarterly — بيان المعرفة الجديدة في نظم المعلومات التي تنتجها الورقة (آلية سلوكية، مبادئ تصميم، أثر اقتصادي، أو رؤية تنظيمية)، ولماذا تهمّ لنظرية وممارسة نظم المعلومات معًا، ولماذا تبرر ميزانيتها الصفحية. يؤطّر المساهمة؛ ولا يشغّل التحليل (misq-data-analysis)."
 description_zh: "把已有结果或构建好的系统提炼成明确的 IS 贡献：写清论文产出了什么新知识（行为机制、设计原则、经济效应或组织洞察）、对 IS 理论与实践为何重要、如何撑起 55–65 页的篇幅，并适配行为、设计科学、经济学和组织研究各自的贡献语言。"
 examples_zh:
   - "审稿人说我的贡献是 incremental，帮我按 MISQ 的标准重写贡献陈述"
   - "我的系统做完了，帮我把设计原则和理论贡献写成 MISQ 能接受的 contribution"
-examples_ar:
-  - "استخدم تأطير مساهمة MISQ لهذه المهمة"
-  - "ساعدني في تطبيق تأطير مساهمة MISQ على مشروعي الحالي"
 ---
 
 # Contribution Framing (misq-contribution-framing)

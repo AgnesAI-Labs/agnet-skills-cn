@@ -1,6 +1,5 @@
 ---
 name: "agsy-topic-selection"
-name_ar: "اختيار الموضوع AgSy"
 description: >-
   Use when deciding whether a project fits Agricultural Systems (AgSy) and which article type to target. AgSy is a systems-science journal, so the test is a genuine systems question — interactions among components, across hierarchical levels (field → farm → landscape → region → food system), trade-offs, and emergent behavior — analyzed with integrated modelling, NOT a single-factor field trial. Helps frame the question; it does not collect data.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - agsy
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use agsy topic selection for this task
   - Help me apply agsy topic selection to my current project
 name_zh: "《Agricultural Systems》选题定位"
-description_ar: "يُستخدم عند تقرير ما إذا كان المشروع يناسب Agricultural Systems (AgSy) وأي نوع مقال تستهدف. AgSy مجلة علوم أنظمة، لذا الاختبار هو سؤال أنظمة حقيقي — تفاعلات بين المكوّنات، عبر المستويات الهرمية (حقل → مزرعة → مشهد → إقليم → نظام غذائي)، ومقايضات، وسلوك ناشئ — يُحلَّل بنمذجة متكاملة، لا تجربة حقلية بعامل واحد. يساعد على تأطير السؤال؛ ولا يجمع البيانات."
 description_zh: "检验项目是否属于《Agricultural Systems》的系统科学问题：关注多组分交互、田块到食物系统的层级、权衡与涌现行为，并借助集成建模分析，而非单因素田间试验；同时确定文章类型。"
 examples_zh:
   - "我的田间试验怎么判断是不是 AgSy 要的系统问题？"
   - "这个研究该投 AgSy 的 research paper、short communication 还是 perspective？"
-examples_ar:
-  - "استخدم اختيار الموضوع AgSy لهذه المهمة"
-  - "ساعدني في تطبيق اختيار الموضوع AgSy على مشروعي الحالي"
 ---
 
 # Topic Selection & Fit (agsy-topic-selection)

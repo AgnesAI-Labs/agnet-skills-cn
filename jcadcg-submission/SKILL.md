@@ -1,6 +1,5 @@
 ---
 name: "jcadcg-submission"
-name_ar: "التقديم — JCAD&CG"
 description: >-
   在向《计算机辅助设计与图形学学报》(Journal of Computer-Aided Design & Computer Graphics, JCAD&CG) 正式提交稿件前做投稿就绪审计时调用。覆盖官网 jcad.cn 在线投稿系统注册与提交、DOC/PDF/ZIP/RAR 电子版格式、题目 20 字以内、中英文摘要与关键词、中图分类号(TP)、GB/T 7714 参考文献中英文对照、图形结果与演示视频的匿名化、学术不端查重、栏目归属与退稿风险分诊。适用于把一份计算机图形学/CAD/可视化/VR 方向的中文原创论文打磨到符合本刊同行评议门槛的场景。
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jcadcg
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use jcadcg submission for this task
   - Help me apply jcadcg submission to my current project
 name_zh: "《计算机辅助设计与图形学学报》投稿检查"
-description_ar: "استخدمها عند إجراء تدقيق جاهزية التقديم قبل إرسال المخطوطة رسميًا إلى Journal of Computer-Aided Design & Computer Graphics (JCAD&CG). تغطي التسجيل والتقديم في نظام التقديم الإلكتروني jcad.cn، وصيغ النسخ الإلكترونية DOC/PDF/ZIP/RAR، والعنوان في حدود 20 حرفًا، والملخصات والكلمات المفتاحية بالصينية والإنجليزية، ورقم تصنيف المكتبة الصينية (TP)، والمقابل الإنجليزي لمراجع GB/T 7714، وإخفاء هوية نتائج الرسوميات والفيديو التوضيحي، وفحص الانتحال الأكاديمي، وتوزيع القسم وخطر الرفض. مناسبة لصقل ورقة أصلية بالصينية في الرسوميات/CAD/التصور/VR لتلبية عتبة مراجعة الأقران في المجلة."
 description_zh: "上传官网 jcad.cn 之前给《计算机辅助设计与图形学学报》稿件做投稿就绪审计：核对 DOC/PDF/ZIP/RAR 电子版、20 字以内的题目、中英文摘要与关键词、TP 中图分类号、GB/T 7714 中英文对照参考文献、图形结果与演示视频匿名化、查重及栏目归属和退稿风险。"
 examples_zh:
   - "帮我按《计算机辅助设计与图形学学报》的投稿须知检查这份 PDF 的格式和匿名化"
   - "这篇可视化论文准备投《计算机辅助设计与图形学学报》，题目超过 20 字了，帮我压缩并检查摘要和中图分类号"
-examples_ar:
-  - "استخدم التقديم — JCAD&CG لهذه المهمة"
-  - "ساعدني في تطبيق التقديم — JCAD&CG على مشروعي الحالي"
 ---
 
 # 《计算机辅助设计与图形学学报》投稿就绪审计

@@ -1,6 +1,5 @@
 ---
 name: "reverse-engineering-ransomware-encryption-routine"
-name_ar: "هندسة روتين تشفير برامج الفدية عكسيًا"
 description: >-
   Reverse engineer ransomware encryption routines to identify cryptographic algorithms, key generation flaws, and potential decryption opportunities using static and dynamic analysis.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - reverse
   - engineering
@@ -20,14 +18,10 @@ examples:
   - Use reverse engineering ransomware encryption routine for this task
   - Help me apply reverse engineering ransomware encryption routine to my current project
 name_zh: "勒索软件加密例程逆向分析"
-description_ar: "هندس إجراءات تشفير برامج الفدية عكسيًا لتحديد الخوارزميات التشفيرية وعيوب توليد المفاتيح وفرص فك التشفير المحتملة باستخدام التحليل الساكن والديناميكي."
 description_zh: "静态与动态分析勒索软件的混合加密实现，识别 AES/ChaCha20 等对称算法、RSA/Curve25519 非对称密钥保护方式、密钥生成与 IV 处理缺陷，判断是否存在无需赎金的解密机会。"
 examples_zh:
   - "分析这个勒索样本的加密流程，看它的密钥生成有没有实现缺陷"
   - "帮我逆向 Rhysida 家族的加密例程，确认用的是哪些算法和 IV 生成方式"
-examples_ar:
-  - "استخدم هندسة روتين تشفير برامج الفدية عكسيًا لهذه المهمة"
-  - "ساعدني في تطبيق هندسة روتين تشفير برامج الفدية عكسيًا على مشروعي الحالي"
 ---
 # Reverse Engineering Ransomware Encryption Routine
 

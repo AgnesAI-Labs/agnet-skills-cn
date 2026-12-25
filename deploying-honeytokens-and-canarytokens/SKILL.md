@@ -1,6 +1,5 @@
 ---
 name: "deploying-honeytokens-and-canarytokens"
-name_ar: "رموز الهوني وCanarytokens"
 description: >-
   Plants Canarytokens-based decoy artifacts (honey credentials, DNS tokens, web-bug URLs, AWS keys, documents, kubeconfigs) using Thinkst's open-source Canarytokens project and alerts via email or webhook when a token is touched. Use for high-fidelity intrusion detection in low-telemetry areas like file shares or credential stores, or to catch credential dumping and data-theft staging.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - honeytokens
   - canarytokens
@@ -17,14 +15,10 @@ examples:
   - Use deploying honeytokens and canarytokens for this task
   - Help me apply deploying honeytokens and canarytokens to my current project
 name_zh: "蜜标与 Canarytokens 部署"
-description_ar: "يزرع عناصر خداعية قائمة على Canarytokens (بيانات اعتماد عسلية، ورموز DNS، وعناوين web-bug، ومفاتيح AWS، ومستندات، وملفات kubeconfig) باستخدام مشروع Thinkst مفتوح المصدر Canarytokens، وينبّه عبر البريد الإلكتروني أو webhook عند لمس أي رمز. استخدمها للكشف عالي الدقة عن الاختراق في مناطق قليلة البيانات القياسية مثل مشاركات الملفات أو مخازن بيانات الاعتماد، أو لالتقاط تفريغ بيانات الاعتماد وتجهيز سرقة البيانات."
 description_zh: "使用 Thinkst 开源 Canarytokens 项目在文件共享和凭据库等低遥测区域放置诱饵凭据、DNS 令牌、web bug URL、AWS 密钥、文档和 kubeconfig 等，被触碰时通过邮件或 webhook 告警。"
 examples_zh:
   - "帮我在文件共享里放几个 Canarytoken 文档和假 AWS 密钥，触发时发邮件告警"
   - "用自托管的 canarytokens-docker 生成 DNS 令牌和 web bug 链接，接入我们的告警 webhook"
-examples_ar:
-  - "استخدم رموز الهوني وCanarytokens لهذه المهمة"
-  - "ساعدني في تطبيق رموز الهوني وCanarytokens على مشروعي الحالي"
 ---
 # Deploying Honeytokens and Canarytokens
 

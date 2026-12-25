@@ -1,6 +1,5 @@
 ---
 name: "ppopp-artifact-evaluation"
-name_ar: "تقييم مصنوعات PPoPP"
 description: >-
   Use when packaging a PPoPP artifact for the post-acceptance, CGO-shared artifact-evaluation track, covering PPoPP's specific badge policy (Functional or Reusable plus Results Reproduced, no "Results Replicated"; Available granted by the publisher from a deposit link), reproducible parallel measurements on evaluators' hardware, and the separate AE deadline.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ppopp
   - artifact
@@ -18,14 +16,10 @@ examples:
   - Use ppopp artifact evaluation for this task
   - Help me apply ppopp artifact evaluation to my current project
 name_zh: "PPoPP 产物评估"
-description_ar: "يُستخدم عند تجهيز مصنوع (artifact) لمؤتمر PPoPP لمسار تقييم المصنوعات بعد القبول المشترك مع CGO، ويغطي سياسة الشارات الخاصة بـ PPoPP (Functional أو Reusable مع Results Reproduced، دون \"Results Replicated\"؛ وتُمنح Available من الناشر عبر رابط إيداع)، والقياسات المتوازية القابلة للتكرار على أجهزة المُقيّمين، وموعد AE المنفصل."
 description_zh: "为 PPoPP 录用后的 CGO 联合产物评估打包材料：按其特殊徽章政策（Functional 或 Reusable 加 Results Reproduced，不设 Results Replicated）、在评估者硬件上复现并行测量，并注意独立于最终版的截止日期。"
 examples_zh:
   - "PPoPP 产物评估要交什么，徽章怎么申请？帮我核对政策"
   - "我的并行基准在别人的机器上复现不了，PPoPP 产物评估怎么准备？"
-examples_ar:
-  - "استخدم تقييم مصنوعات PPoPP لهذه المهمة"
-  - "ساعدني في تطبيق تقييم مصنوعات PPoPP على مشروعي الحالي"
 ---
 
 # PPoPP Artifact Evaluation

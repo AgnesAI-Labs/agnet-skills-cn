@@ -1,6 +1,5 @@
 ---
 name: "international-conference-on-principles-of-knowledge-representation-and-reasoning"
-name_ar: "المؤتمر الدولي لمبادئ تمثيل المعرفة والاستدلال"
 description: >-
   Use when targeting International Conference on Principles of Knowledge Representation and Reasoning (KR) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for knowledge representation.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - international
   - conference
@@ -21,14 +19,10 @@ examples:
   - Use international conference on principles of knowledge representation and reasoning for this task
   - Help me apply international conference on principles of knowledge representation and reasoning to my current project
 name_zh: "KR 会议匹配"
-description_ar: "استخدمه عند الاستهداف في المؤتمر الدولي لمبادئ تمثيل المعرفة والاستدلال (KR) أو عند تقرير مدى ملاءمة مخطوطة علوم حاسوب لهذه المنصة. يرمّز ملاءمة المؤتمر وتأطيره ومستوى الأدلة وفحوص دورة التقديم ونهج الرد على المراجعات ومخاطر الرفض الأولي لتمثيل المعرفة."
 description_zh: "判断逻辑、推理、本体、非单调推理、论辩和可解释符号 AI 论文是否适合投 KR：要求表示承诺与形式语义处于核心位置，并梳理投稿周期检查、审稿回复准备与桌拒风险。"
 examples_zh:
   - "我的非单调推理论文适合投 KR 吗？"
   - "按 KR 对形式语义的要求帮我评估这篇论辩框架工作的定位"
-examples_ar:
-  - "استخدم المؤتمر الدولي لمبادئ تمثيل المعرفة والاستدلال لهذه المهمة"
-  - "ساعدني في تطبيق المؤتمر الدولي لمبادئ تمثيل المعرفة والاستدلال على مشروعي الحالي"
 ---
 
 # International Conference on Principles of Knowledge Representation and Reasoning (KR)

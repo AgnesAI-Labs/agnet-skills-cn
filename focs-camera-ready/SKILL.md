@@ -1,6 +1,5 @@
 ---
 name: "focs-camera-ready"
-name_ar: "النسخة النهائية لـ FOCS"
 description: >-
   Use when converting a FOCS (IEEE Symposium on Foundations of Computer Science) acceptance into its deliverables — the IEEE proceedings version with copyright and de-anonymization steps, the public arXiv/ECCC full version the CFP expects, the New York talk, and award-eligibility hygiene.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - focs
   - camera
@@ -18,14 +16,10 @@ examples:
   - Use focs camera ready for this task
   - Help me apply focs camera ready to my current project
 name_zh: "FOCS 最终版准备"
-description_ar: "استخدمه عند تحويل قبول في FOCS (ندوة IEEE لأساسيات علوم الحاسوب) إلى مخرجاته — إصدار IEEE للمؤتمر مع خطوات حقوق النشر وإزالة إخفاء الهوية، والإصدار الكامل العام على arXiv/ECCC الذي يتوقعه CFP، وعرض نيويورك، وضوابط الأهلية للجوائز."
 description_zh: "把 FOCS 录用转化为两类交付物：符合 IEEE 规格并完成版权与去匿名的会议论文集版本，以及 CFP 要求的带完整证明的公开 arXiv 或 ECCC 完整版，同时安排纽约报告和奖项资格相关事项。"
 examples_zh:
   - "FOCS 录用了，帮我梳理 IEEE 论文集版本和 arXiv 完整版分别要做什么"
   - "FOCS camera-ready 截止前帮我检查版权表、去匿名和公开版本链接"
-examples_ar:
-  - "استخدم النسخة النهائية لـ FOCS لهذه المهمة"
-  - "ساعدني في تطبيق النسخة النهائية لـ FOCS على مشروعي الحالي"
 ---
 
 # FOCS Camera-Ready

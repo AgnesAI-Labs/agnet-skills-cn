@@ -1,6 +1,5 @@
 ---
 name: "restud-theory-model"
-name_ar: "REStud — النموذج النظري"
 description: >-
   Use when building, sharpening, or stress-testing the theoretical model in a The Review of Economic Studies (REStud) manuscript — whether a pure-theory paper or an empirical paper with a model — and when routing proofs to the online appendix. Develops the model and its economic payoff; does not run the empirics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - restud
   - theory
@@ -18,14 +16,10 @@ examples:
   - Use restud theory model for this task
   - Help me apply restud theory model to my current project
 name_zh: "《The Review of Economic Studies》理论模型"
-description_ar: "يُستخدم عند بناء أو شحذ أو اختبار الضغط للنموذج النظري في مخطوطة The Review of Economic Studies (REStud) — سواء أكانت ورقة نظرية خالصة أم ورقة تجريبية تتضمن نموذجًا — وعند توجيه البراهين إلى الملحق الإلكتروني. يطوّر النموذج وعائده الاقتصادي؛ ولا يجري التحليلات التجريبية."
 description_zh: "为《The Review of Economic Studies》（REStud）稿件构建、打磨或压力测试理论模型，无论纯理论论文还是带模型的实证论文都适用：突出模型的经济含义，并把冗长证明整理到在线附录。只处理模型，不跑实证。"
 examples_zh:
   - "这篇 REStud 纯理论论文的命题证明太长，帮我把证明移到在线附录并突出经济含义"
   - "我的实证论文带模型但假设没写清，帮我补全模型和证明结构"
-examples_ar:
-  - "استخدم REStud — النموذج النظري لهذه المهمة"
-  - "ساعدني في تطبيق REStud — النموذج النظري على مشروعي الحالي"
 ---
 
 # REStud Theory / Model (restud-theory-model)

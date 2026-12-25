@@ -1,6 +1,5 @@
 ---
 name: "geb-workflow"
-name_ar: "سير عمل مجلة GEB"
 description: >-
   Use when deciding which geb-* sub-skill to invoke next, or when sequencing manuscript work from topic selection through rebuttal for a Games and Economic Behavior (GEB) submission. Routes — it does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - geb
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use geb workflow for this task
   - Help me apply geb workflow to my current project
 name_zh: "《Games and Economic Behavior》项目流程"
-description_ar: "يُستخدم عند تقرير أي مهارة فرعية geb-* تُستدعى بعد ذلك، أو عند ترتيب عمل المخطوطة من اختيار الموضوع حتى الرد على المراجعين لتقديم إلى Games and Economic Behavior (GEB). يوجه — ولا يحل محل — المهارات المتخصصة."
 description_zh: "Games and Economic Behavior 投稿的工作流路由，根据当前阶段提示调用哪个 geb 子技能，覆盖从选题、贡献凝练、证明与实验到返修回复的顺序。"
 examples_zh:
   - "准备投 Games and Economic Behavior，帮我排一下从选题到返修要做什么"
   - "这个 GEB 稿件现在卡在引言，下一步该用哪个环节的技能？"
-examples_ar:
-  - "استخدم سير عمل مجلة GEB لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل مجلة GEB على مشروعي الحالي"
 ---
 
 # GEB Workflow Router (geb-workflow)

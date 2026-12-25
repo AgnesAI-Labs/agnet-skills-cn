@@ -1,6 +1,5 @@
 ---
 name: "uai-camera-ready"
-name_ar: "النسخة النهائية لـ UAI"
 description: >-
   Use when converting an accepted UAI paper into its PMLR proceedings version, covering de-anonymization, final formatting against the UAI template, metadata for the PMLR volume, restoring public code and data links, poster and spotlight preparation for the conference, and sequencing work back from the camera-ready deadline.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - uai
   - camera
@@ -18,14 +16,10 @@ examples:
   - Use uai camera ready for this task
   - Help me apply uai camera ready to my current project
 name_zh: "UAI 最终版准备"
-description_ar: "يُستخدم عند تحويل ورقة UAI المقبولة إلى نسخة إصدارات PMLR، بما يشمل إزالة إخفاء الهوية والتنسيق النهائي وفق قالب UAI وبيانات المجلد في PMLR واستعادة روابط الشيفرة والبيانات العامة وتجهيز الملصق والعرض المميز للمؤتمر وترتيب العمل عكسياً من موعد النسخة النهائية."
 description_zh: "把录用的 UAI 论文转成 PMLR 论文集版本：解除匿名、按 UAI 模板完成最终排版、补齐 PMLR 卷所需元数据、恢复公开的代码与数据链接，并规划 poster 与 spotlight 材料，从最终版截止日倒排工作。"
 examples_zh:
   - "UAI 论文录用了，帮我列一份七月 PMLR 最终版截止前要做的事项清单"
   - "帮我把 UAI 接收稿解除匿名并核对 PMLR 模板和卷元数据"
-examples_ar:
-  - "استخدم النسخة النهائية لـ UAI لهذه المهمة"
-  - "ساعدني في تطبيق النسخة النهائية لـ UAI على مشروعي الحالي"
 ---
 
 # UAI Camera Ready

@@ -1,6 +1,5 @@
 ---
 name: "acm-conference-on-intelligent-user-interfaces"
-name_ar: "مؤتمر IUI لواجهات المستخدم الذكية"
 description: >-
   Use when targeting ACM Conference on Intelligent User Interfaces (IUI) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for intelligent interfaces.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - acm
   - conference
@@ -20,14 +18,10 @@ examples:
   - Use acm conference on intelligent user interfaces for this task
   - Help me apply acm conference on intelligent user interfaces to my current project
 name_zh: "ACM IUI 会议匹配"
-description_ar: "يُستخدم عند استهداف ACM Conference on Intelligent User Interfaces (IUI) أو تقرير مدى ملاءمة مخطوطة علوم حاسوب لهذا المحفل. يضبط ملاءمة المؤتمر، والتأطير، وعتبة الأدلة، وفحوص دورة التقديم، وموقف الرد، ومخاطر الرفض السريع (desk-reject) للواجهات الذكية."
 description_zh: "AI 增强交互、自适应界面、推荐界面与可解释交互类论文的 ACM IUI 匹配评估：给出贡献定位、证据门槛、投稿周期核查、审稿回复准备和桌拒风险判断。"
 examples_zh:
   - "我这篇可解释推荐界面的用户实验适合投 IUI 吗？"
   - "帮我按 IUI 的偏好重写这篇自适应界面论文，突出智能交互贡献"
-examples_ar:
-  - "استخدم مؤتمر IUI لواجهات المستخدم الذكية لهذه المهمة"
-  - "ساعدني في تطبيق مؤتمر IUI لواجهات المستخدم الذكية على مشروعي الحالي"
 ---
 
 # ACM Conference on Intelligent User Interfaces (IUI)

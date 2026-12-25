@@ -1,6 +1,5 @@
 ---
 name: "wp-transparency-and-data-policy"
-name_ar: "سياسة الشفافية والبيانات في World Politics"
 description: >-
   Use when preparing replication / transparency materials for a World Politics manuscript. World Politics requires authors who rely on quantitative data to deposit replication materials in the World Politics Dataverse after acceptance and before publication, with an explanatory file that lets others replicate the exact numerical results; embargoes up to two years may be approved by the editorial committee. Prepares the package; it does not waive requirements.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - wp
   - transparency
@@ -19,14 +17,10 @@ examples:
   - Use wp transparency and data policy for this task
   - Help me apply wp transparency and data policy to my current project
 name_zh: "《World Politics》数据透明政策"
-description_ar: "يُستخدم عند إعداد مواد الاستنساخ / الشفافية لمخطوطة في World Politics. تشترط World Politics على المؤلفين الذين يعتمدون على بيانات كمية إيداع مواد الاستنساخ في World Politics Dataverse بعد القبول وقبل النشر، مع ملف توضيحي يمكّن الآخرين من استنساخ النتائج العددية الدقيقة؛ وقد توافق اللجنة التحريرية على حظر نشر يصل إلى عامين. يجهّز الحزمة؛ ولا يعفي من المتطلبات."
 description_zh: "准备《World Politics》稿件的复现与透明材料：依赖定量数据的作者录用后、出版前须向 World Politics Dataverse 提交可复现精确数值的材料包，特殊情况可申请最长两年禁运。"
 examples_zh:
   - "稿子被 World Politics 录用了，帮我准备 Dataverse 复现包和说明文件"
   - "我的跨国调查数据有专利限制，怎么向世界政治申请禁运并在文中说明"
-examples_ar:
-  - "استخدم سياسة الشفافية والبيانات في World Politics لهذه المهمة"
-  - "ساعدني في تطبيق سياسة الشفافية والبيانات في World Politics على مشروعي الحالي"
 ---
 
 # Transparency & Data Policy (wp-transparency-and-data-policy)

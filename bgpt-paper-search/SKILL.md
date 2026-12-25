@@ -1,6 +1,5 @@
 ---
 name: bgpt-paper-search
-name_ar: "بحث أوراق BGPT"
 description: >-
   Searches BGPT scientific papers by topic or DOI and retrieves claim-level
   evidence extracted from full text, including experiments, reported statistics,
@@ -12,7 +11,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - bgpt
   - paper
@@ -21,15 +19,11 @@ examples:
   - Use bgpt paper search for this task
   - Help me apply bgpt paper search to my current project
 name_zh: "BGPT 文献证据检索"
-description_ar: "يبحث في أوراق BGPT العلمية حسب الموضوع أو DOI ويستخرج أدلة على مستوى الادعاء مستخلصة من النص الكامل، بما في ذلك التجارب والإحصاءات المبلّغ عنها والنطاق والقيود والمصدر. تُستخدم لمراجعات الأدبيات وتوليف الأدلة والعثور على تفاصيل تجريبية تتجاوز الملخصات."
 description_zh: >-
   通过 BGPT 按主题或 DOI 检索科学论文，提取全文中的论断级证据，包括实验、统计数据、适用范围和局限性，适合文献综述与证据综合。
 examples_zh:
   - "帮我用 BGPT 查一下关于 mRNA 疫苗免疫持久性的论文，整理成证据表"
   - "根据这个 DOI 找出论文里关键实验数据和适用条件的原文证据"
-examples_ar:
-  - "استخدم بحث أوراق BGPT لهذه المهمة"
-  - "ساعدني في تطبيق بحث أوراق BGPT على مشروعي الحالي"
 ---
 
 # BGPT Paper Search

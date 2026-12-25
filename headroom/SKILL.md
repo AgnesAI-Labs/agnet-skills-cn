@@ -1,6 +1,5 @@
 ---
 name: headroom
-name_ar: "Headroom"
 description: >-
   Headroom is a local compression layer that shrinks tool outputs, logs, JSON,
   files and RAG chunks before they reach an LLM, so long agent sessions cost
@@ -15,7 +14,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - headroom
   - token-compression
@@ -26,15 +24,11 @@ examples:
   - Use headroom for this task
   - Help me apply headroom to my current project
 name_zh: "Headroom 上下文压缩"
-description_ar: "Headroom طبقة ضغط محلية تصغّر مخرجات الأدوات والسجلات وJSON والملفات وأجزاء RAG قبل وصولها إلى LLM، لتكلف الجلسات الطويلة للوكلاء رموزًا أقل. يعمل كمكتبة Python أو TypeScript، أو وكيل HTTP، أو غلاف لوكلاء البرمجة، أو خادم MCP. استخدمه عندما يطلب المستخدم «تقليل استخدام الرموز» أو «ضغط مخرجات الأدوات» أو «تقليل فاتورة Claude Code» أو «تشغيل headroom proxy» أو «تغليف claude بـ headroom» أو «استدعاء compress() على الرسائل»."
 description_zh: >-
   Headroom 是本地压缩层，在工具输出、日志、JSON、文件和 RAG 片段送入大语言模型前进行压缩以节省 token，可作库、HTTP 代理、编码智能体包装器或 MCP 服务器使用。
 examples_zh:
   - "用 Headroom 代理包住 Claude Code，看看能省多少 token"
   - "对这条超长的工具输出调用 compress() 再发给模型"
-examples_ar:
-  - "استخدم Headroom لهذه المهمة"
-  - "ساعدني في تطبيق Headroom على مشروعي الحالي"
 ---
 
 # Headroom — compress what your agent reads before the model sees it

@@ -1,6 +1,5 @@
 ---
 name: cash-flow-forecaster
-name_ar: "متوقع التدفق النقدي"
 description: >-
   Build a 13-week rolling cash flow forecast from bank exports, AR aging, AP
   bills, payroll, and recurring commitments -- the report that tells a small
@@ -12,7 +11,6 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - cash
   - flow
@@ -21,15 +19,11 @@ examples:
   - Use cash flow forecaster for this task
   - Help me apply cash flow forecaster to my current project
 name_zh: "13周现金流预测"
-description_ar: "بناء توقّع تدفق نقدي متدحرج لـ 13 أسبوعًا من صادرات البنوك وتقادم AR وفواتير AP والرواتب والالتزامات المتكررة — التقرير الذي يخبر الشركة الصغيرة إن كانت ستنجو من الربع. يعلّم أسابيع الضيق مبكرًا بما يكفي للتحرك."
 description_zh: >-
   根据银行流水、应收账款账龄、应付账单、工资排期和固定支出构建 13 周滚动现金流预测，提前标出资金紧张的周次。
 examples_zh:
   - "用这几个月的银行流水帮我做一份13周现金流预测，标出哪周会吃紧"
   - "我有应收发票和工资表，帮我排一下接下来一个季度的现金进出"
-examples_ar:
-  - "استخدم متوقع التدفق النقدي لهذه المهمة"
-  - "ساعدني في تطبيق متوقع التدفق النقدي على مشروعي الحالي"
 ---
 
 # Cash Flow Forecaster

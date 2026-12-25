@@ -1,6 +1,5 @@
 ---
 name: "aejmic-replication-package"
-name_ar: "حزمة التكرار AEJ: Micro"
 description: >-
   Use when assembling the proof appendix and any code/data deposit for an American Economic Journal: Microeconomics (AEJ: Micro) manuscript under the AEA Data and Code Availability Policy. Covers proof appendices for pure theory plus numerical/structural/experimental code; it does not run your estimation.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - aejmic
   - replication
@@ -18,14 +16,10 @@ examples:
   - Use aejmic replication package for this task
   - Help me apply aejmic replication package to my current project
 name_zh: "《American Economic Journal: Microeconomics》复现包"
-description_ar: "يُستخدم عند تجميع ملحق البراهين وأي إيداع شيفرة/بيانات لمخطوطة American Economic Journal: Microeconomics (AEJ: Micro) بموجب سياسة توفر البيانات والشيفرة في AEA. يغطي ملاحق البراهين للنظرية البحتة إضافة إلى شيفرة عددية/بنيوية/تجريبية؛ ولا يشغّل تقديرك."
 description_zh: "按 AEA 数据与代码可用性政策整理 AEJ: Micro 的证明附录及代码数据存放：纯理论论文要有自足的证明附录，涉及数值例子、模拟、结构估计或实验的还要提交 AEA 数据代码仓库。"
 examples_zh:
   - "我的证明附录写得像「显然可得」，帮我改成自足可核验的版本"
   - "论文里的数值模拟代码要怎么存入 AEA 数据仓库？"
-examples_ar:
-  - "استخدم حزمة التكرار AEJ: Micro لهذه المهمة"
-  - "ساعدني في تطبيق حزمة التكرار AEJ: Micro على مشروعي الحالي"
 ---
 
 # Replication Package: Proofs + Code (aejmic-replication-package)

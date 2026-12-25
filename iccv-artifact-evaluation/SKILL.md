@@ -1,6 +1,5 @@
 ---
 name: "iccv-artifact-evaluation"
-name_ar: "تقييم مواد ICCV"
 description: >-
   Use when packaging code, models, or data for an ICCV paper at review or release time, covering anonymous in-archive code under the do-not-cite-your-repo rule, the June-to-October release runway after acceptance, weight and license decisions in a field whose landmark releases became infrastructure, and reuse-grade packaging.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - iccv
   - artifact
@@ -18,14 +16,10 @@ examples:
   - Use iccv artifact evaluation for this task
   - Help me apply iccv artifact evaluation to my current project
 name_zh: "ICCV 产物评估"
-description_ar: "استخدمه عند تعبئة الكود أو النماذج أو البيانات لورقة ICCV وقت المراجعة أو الإصدار، ويغطي الكود المجهول في الأرشيف تحت قاعدة عدم الاستشهاد بمستودعك، ومهلة الإصدار من يونيو إلى أكتوبر بعد القبول، وقرارات الأوزان والتراخيص في مجال أصبحت فيه الإصدارات البارزة بنية تحتية، والتعبئة بمستوى إعادة الاستخدام."
 description_zh: "面向 ICCV 论文的代码、模型与数据打包：评审阶段按不得引用自己仓库的规则提交匿名压缩包，录用后六到十月窗口公开发布，处理权重与许可证决策，并让产物达到可复用的包装水准。"
 examples_zh:
   - "ICCV 审稿阶段我想放代码，怎么打包才能既匿名又不违反不能引用自己仓库的规则"
   - "ICCV 录用后模型权重和许可证该怎么安排公开发布"
-examples_ar:
-  - "استخدم تقييم مواد ICCV لهذه المهمة"
-  - "ساعدني في تطبيق تقييم مواد ICCV على مشروعي الحالي"
 ---
 
 # ICCV Artifact Evaluation

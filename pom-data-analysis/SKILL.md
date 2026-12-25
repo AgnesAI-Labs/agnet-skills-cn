@@ -1,6 +1,5 @@
 ---
 name: "pom-data-analysis"
-name_ar: "تحليل بيانات POM"
 description: >-
   Use when executing and reporting the analysis for a Production and Operations Management (POM) manuscript — proving and numerically illustrating an analytical model, or estimating and validating an empirical / behavioral / operations-data-science study. Executes and reports; it does not pick the method (pom-methods) or frame the contribution (pom-contribution-framing).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - pom
   - data
@@ -18,14 +16,10 @@ examples:
   - Use pom data analysis for this task
   - Help me apply pom data analysis to my current project
 name_zh: "《Production and Operations Management》数据分析"
-description_ar: "يُستخدم عند تنفيذ وتقرير التحليل لمخطوطة Production and Operations Management (POM) — إثبات نموذج تحليلي وتوضيحه عددياً، أو تقدير دراسة تجريبية/سلوكية/علم بيانات عمليات والتحقق منها. ينفذ ويقرر؛ ولا يختار الطريقة (pom-methods) ولا يؤطر المساهمة (pom-contribution-framing)."
 description_zh: "执行并报告《Production and Operations Management》（POM）稿件的分析：解析建模论文要给出证明与数值示例，实证、行为或运营数据科学研究要完成估计与验证。只负责执行与报告，不负责选方法或框定贡献。"
 examples_zh:
   - "POM 模型论文的命题证明和数值算例该怎么组织和呈现？"
   - "审稿人说我的估计量级不清楚，帮我补效应大小和置信区间"
-examples_ar:
-  - "استخدم تحليل بيانات POM لهذه المهمة"
-  - "ساعدني في تطبيق تحليل بيانات POM على مشروعي الحالي"
 ---
 
 # Analysis & Results (pom-data-analysis)

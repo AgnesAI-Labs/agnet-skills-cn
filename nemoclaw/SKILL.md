@@ -1,6 +1,5 @@
 ---
 name: nemoclaw
-name_ar: "NemoClaw"
 description: >-
   NemoClaw is NVIDIA's open-source reference stack that installs and runs an AI
   agent (OpenClaw by default; Hermes and LangChain Deep Agents Code also
@@ -15,7 +14,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - nemoclaw
   - sandbox
@@ -26,15 +24,11 @@ examples:
   - Use nemoclaw for this task
   - Help me apply nemoclaw to my current project
 name_zh: "NemoClaw 沙盒"
-description_ar: "NemoClaw هي الحزمة المرجعية مفتوحة المصدر من NVIDIA التي تثبّت وتشغّل وكيل ذكاء اصطناعي (OpenClaw افتراضيًا؛ وHermes وLangChain Deep Agents Code مدعومان أيضًا) داخل صندوق رمل NVIDIA OpenShell بسياسة شبكة ترفض افتراضيًا، واستدلال مُدار، وعزل بيانات الاعتماد. استخدمه عندما يذكر المستخدم «nemoclaw» أو «openclaw sandbox» أو «openshell» أو «sandboxed agent» أو «agent security sandbox»، أو يريد تشغيل وكيل مستقل في بيئة معزولة بتحكم في الخروج وتوجيه للاستدلال."
 description_zh: >-
   NVIDIA 开源参考栈，在 OpenShell 沙盒中以默认拒绝网络策略和凭证隔离运行 OpenClaw、Hermes 等 AI 智能体，适合需要出站控制和推理路由的安全实验环境。
 examples_zh:
   - "用 NemoClaw 把 OpenClaw 智能体放进一个默认拒绝外联的沙盒里运行"
   - "让沙盒里的智能体能访问 GitHub，然后查看被拦截的网络请求记录"
-examples_ar:
-  - "استخدم NemoClaw لهذه المهمة"
-  - "ساعدني في تطبيق NemoClaw على مشروعي الحالي"
 ---
 
 # NemoClaw

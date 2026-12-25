@@ -1,6 +1,5 @@
 ---
 name: "analyzing-docker-container-forensics"
-name_ar: "التحليل الجنائي لحاويات Docker"
 description: >-
   Investigate compromised Docker containers by analyzing images, layers, volumes, logs, and runtime artifacts to identify malicious activity and evidence.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - docker
   - container
@@ -18,14 +16,10 @@ examples:
   - Use analyzing docker container forensics for this task
   - Help me apply analyzing docker container forensics to my current project
 name_zh: "Docker 容器取证分析"
-description_ar: "يحقق في حاويات Docker المخترقة بتحليل الصور والطبقات والمجلدات والسجلات ومصنوعات وقت التشغيل لتحديد النشاط الخبيث والأدلة."
 description_zh: "调查失陷的 Docker 容器：分析镜像、层、卷、日志和运行时痕迹，识别容器逃逸、权限提升、恶意镜像和配置错误，并可用 dive、docker-explorer、Trivy 等工具做镜像分析与漏洞扫描。"
 examples_zh:
   - "这个 Docker 容器疑似被入侵，帮我检查它的镜像层、日志和运行时异常"
   - "分析从 registry 拉下来的可疑镜像，看有没有藏后门或被植入恶意文件"
-examples_ar:
-  - "استخدم التحليل الجنائي لحاويات Docker لهذه المهمة"
-  - "ساعدني في تطبيق التحليل الجنائي لحاويات Docker على مشروعي الحالي"
 ---
 
 # Analyzing Docker Container Forensics

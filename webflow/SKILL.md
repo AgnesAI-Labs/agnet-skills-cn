@@ -1,6 +1,5 @@
 ---
 name: webflow
-name_ar: "منصة Webflow"
 description: >-
   Webflow is a visual website builder with a built-in CMS and hosting, plus a
   Data API v2 for managing content from code. Use when someone asks to "update
@@ -15,7 +14,6 @@ license: Apache-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 tags:
   - webflow
   - cms
@@ -26,15 +24,11 @@ examples:
   - Use webflow for this task
   - Help me apply webflow to my current project
 name_zh: "Webflow 建站与 CMS"
-description_ar: "Webflow منصة بناء مواقع مرئية مع نظام إدارة محتوى (CMS) واستضافة مدمجين، بالإضافة إلى Data API v2 لإدارة المحتوى من الشيفرة. يُستخدم عندما يطلب أحدهم \"تحديث Webflow CMS من سكربت\" أو \"مزامنة المحتوى إلى Webflow\" أو \"نشر عنصر Webflow\" أو \"Webflow webhook\" أو \"Webflow API\" أو \"ربط Claude بـ Webflow\" أو \"بناء موقع في Webflow\". يغطي رموز الموقع، وعناصر CMS، والنشر، وتوصيل المحتوى المباشر، وخطافات الويب مع فحص التوقيع، وخادم MCP ومكوّنات الشيفرة."
 description_zh: >-
   Webflow 是可视化建站工具，内置 CMS 与托管，并提供 Data API v2 用代码管理内容。涵盖站点令牌、CMS 条目发布、带签名校验的 Webhook、MCP 服务器和代码组件。
 examples_zh:
   - "用 Data API v2 把博客文章同步到 Webflow CMS 并发布"
   - "配置 Webflow 表单提交的签名校验 Webhook 并推送到 Slack"
-examples_ar:
-  - "استخدم منصة Webflow لهذه المهمة"
-  - "ساعدني في تطبيق منصة Webflow على مشروعي الحالي"
 ---
 
 # Webflow

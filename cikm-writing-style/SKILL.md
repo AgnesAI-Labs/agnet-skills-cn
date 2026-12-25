@@ -1,6 +1,5 @@
 ---
 name: "cikm-writing-style"
-name_ar: "أسلوب الكتابة في CIKM"
 description: >-
   Use when revising a CIKM manuscript for the tri-community readership — writing an opening that lands with IR, data-mining, and knowledge-management reviewers simultaneously, compressing into appendix-inclusive page budgets, keeping claims inside the evidence, and maintaining double-blind and disclosure-compliant prose.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cikm
   - style
@@ -17,14 +15,10 @@ examples:
   - Use cikm writing style for this task
   - Help me apply cikm writing style to my current project
 name_zh: "CIKM 写作规范"
-description_ar: "تُستخدم عند مراجعة مخطوطة CIKM لجمهور ثلاثي المجتمعات — كتابة افتتاحية تصل إلى مراجعي IR وتنقيب البيانات وإدارة المعرفة في آن، والضغط في ميزانيات صفحات محتسبة للملاحق، وإبقاء الادعاءات داخل الأدلة، والحفاظ على نثر مزدوج التعمية ومتوافق مع الإفصاح."
 description_zh: "面向 CIKM 三类社区读者改稿：开头一页同时击中 IR 的任务与评估、数据挖掘的机制与增量、知识管理/数据库的数据现实，在附录计入页数的预算内压缩篇幅，保持主张不超出证据并符合双盲与披露要求。"
 examples_zh:
   - "帮我重写 CIKM 论文引言，让检索、挖掘和数据库审稿人在第一页都找到关注点"
   - "CIKM 全文加附录不能超 10 页，帮我压缩篇幅同时保持核心主张完整"
-examples_ar:
-  - "استخدم أسلوب الكتابة في CIKM لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب الكتابة في CIKM على مشروعي الحالي"
 ---
 
 # CIKM Writing Style

@@ -1,6 +1,5 @@
 ---
 name: "journal-of-business-economics"
-name_ar: "مجلة اقتصاديات الأعمال والإدارة"
 description: >-
   Use when targeting 《商业经济与管理》(Journal of Business Economics — 浙江工商大学主办的"商"字特色学术月刊, 1981 创刊, 双向匿名审稿, 不收费) or deciding whether a Chinese business/management manuscript fits this venue. Encodes the journal's fit, framing, double-blind house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - business
@@ -18,14 +16,10 @@ examples:
   - Use journal of business economics for this task
   - Help me apply journal of business economics to my current project
 name_zh: "《商业经济与管理》期刊匹配"
-description_ar: "استخدم هذه المهارة عند الاستهداف إلى مجلة اقتصاديات الأعمال والإدارة (《商业经济与管理》，Journal of Business Economics — مجلة أكاديمية شهرية ذات طابع «الأعمال» تصدرها جامعة تشجيانغ غونغشانغ، تأسست عام 1981، مراجعة مزدوجة مجهولة، بلا رسوم) أو تقرير مدى ملاءمة مخطوطة صينية في الأعمال/الإدارة لهذه المنصة. ترمّز ملاءمة المجلة والتأطير والأسلوب الداخلي للمراجعة المزدوجة المجهولة وإعادة الفحص الرسمي للتقديم واستدلالات الرفض المكتبي."
 description_zh: "中文经管稿件能否投《商业经济与管理》（浙江工商大学主办的「商」字特色月刊）？该技能按商业流通、消费、平台与服务业、企业管理、营销与供应链、区域商务等方向判断契合度，并提示双向匿名、不收版面费与审稿费、篇幅约 1 万字、仅走官方采编系统 zzs.zjgsu.edu.cn 等事实。"
 examples_zh:
   - "我的平台经济与企业供应链论文适合投《商业经济与管理》吗？帮我判断契合度"
   - "帮我把这篇通用管理稿改写成《商业经济与管理》更接受的商务问题叙事并控制在一万字"
-examples_ar:
-  - "استخدم مجلة اقتصاديات الأعمال والإدارة لهذه المهمة"
-  - "ساعدني في تطبيق مجلة اقتصاديات الأعمال والإدارة على مشروعي الحالي"
 ---
 
 # 《商业经济与管理》投稿（journal-of-business-economics）

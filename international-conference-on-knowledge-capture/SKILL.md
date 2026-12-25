@@ -1,6 +1,5 @@
 ---
 name: "international-conference-on-knowledge-capture"
-name_ar: "المؤتمر الدولي لالتقاط المعرفة"
 description: >-
   Use when targeting International Conference on Knowledge Capture (K-CAP) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for knowledge capture.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - international
   - conference
@@ -19,14 +17,10 @@ examples:
   - Use international conference on knowledge capture for this task
   - Help me apply international conference on knowledge capture to my current project
 name_zh: "K-CAP 会议匹配"
-description_ar: "استخدمه عند الاستهداف في المؤتمر الدولي لالتقاط المعرفة (K-CAP) أو عند تقرير مدى ملاءمة مخطوطة علوم حاسوب لهذه المنصة. يرمّز ملاءمة المؤتمر وتأطيره ومستوى الأدلة وفحوص دورة التقديم ونهج الرد على المراجعات ومخاطر الرفض الأولي لالتقاط المعرفة."
 description_zh: "判断知识获取、知识工程、人机知识工作流和结构化知识系统论文是否适合投 K-CAP：重点在获取、维护或运用知识，而非只用知识图谱，并覆盖会议定位、周期核查和桌拒风险。"
 examples_zh:
   - "我的知识图谱维护方法论文适合投 K-CAP 吗？"
   - "按 K-CAP 的要求帮我判断这篇人机协作知识获取工作的贡献"
-examples_ar:
-  - "استخدم المؤتمر الدولي لالتقاط المعرفة لهذه المهمة"
-  - "ساعدني في تطبيق المؤتمر الدولي لالتقاط المعرفة على مشروعي الحالي"
 ---
 
 # International Conference on Knowledge Capture (K-CAP)

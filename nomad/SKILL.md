@@ -1,6 +1,5 @@
 ---
 name: nomad
-name_ar: "Nomad"
 description: >-
   HashiCorp Nomad is a workload orchestrator that schedules containers, VMs and
   standalone binaries across a cluster using HCL job files. Use when writing
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 tags:
   - nomad
   - orchestrator
@@ -24,15 +22,11 @@ examples:
   - Use nomad for this task
   - Help me apply nomad to my current project
 name_zh: "Nomad 作业编排"
-description_ar: "HashiCorp Nomad منسّق أحمال عمل يجدول الحاويات والآلات الافتراضية والملفات التنفيذية المستقلة عبر عنقود باستخدام ملفات مهمة HCL. استخدمه عند كتابة مواصفات مهام Nomad، أو تشغيل nomad job run وplan، أو تهيئة نشرات الكناري، أو المهام الدفعية والدورية، أو مهام النظام، أو التوسيع التلقائي، أو تسجيل خدمة Consul، أو أسرار Vault في القوالب."
 description_zh: >-
   HashiCorp Nomad 是工作负载编排器，用 HCL 作业文件在集群中调度容器、虚拟机和独立二进制，支持金丝雀发布、批处理与周期任务、自动扩缩容以及 Consul 服务注册和 Vault 密钥注入。
 examples_zh:
   - "写一个 Nomad 作业文件，用金丝雀发布把服务升级到 v1.4.3"
   - "配置一个 Nomad 周期批处理任务，每天夜里执行备份"
-examples_ar:
-  - "استخدم Nomad لهذه المهمة"
-  - "ساعدني في تطبيق Nomad على مشروعي الحالي"
 ---
 
 # Nomad

@@ -1,6 +1,5 @@
 ---
 name: "crim-rebuttal"
-name_ar: "الرد في علم الجريمة"
 description: >-
   Use when writing the response to a Criminology (ASC / Wiley) revise-and-resubmit. Criminology revisions usually require converting multiple expert reviewers across the field's disciplines while keeping the editor confident the revision is convergent and the theoretical contribution intact. Structures the response letter; it does not fabricate new results.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - crim
   - rebuttal
@@ -17,14 +15,10 @@ examples:
   - Use crim rebuttal for this task
   - Help me apply crim rebuttal to my current project
 name_zh: "《Criminology》审稿回复"
-description_ar: "استخدمه عند كتابة الرد على مراجعة وإعادة تقديم في Criminology ‏(ASC / Wiley). تتطلب مراجعات Criminology عادة تحويل عدة مراجعين خبراء عبر تخصصات المجال مع إبقاء المحرر واثقاً أن المراجعة متقاربة والمساهمة النظرية سليمة. ينظم خطاب الرد؛ ولا يختلق نتائج جديدة."
 description_zh: "为 Criminology 的 R&R 撰写回复信，需同时说服发展心理、定量犯罪学、理论等不同学科的专家审稿人，并让编辑确信修订收敛且理论贡献不丢。"
 examples_zh:
   - "收到 Criminology 的 R&R，帮我写给多位跨学科审稿人的逐条回复"
   - "审稿人意见互相矛盾，帮我协调修订并写回复信保住理论贡献"
-examples_ar:
-  - "استخدم الرد في علم الجريمة لهذه المهمة"
-  - "ساعدني في تطبيق الرد في علم الجريمة على مشروعي الحالي"
 ---
 
 # R&R Rebuttal (crim-rebuttal)

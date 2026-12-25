@@ -1,6 +1,5 @@
 ---
 name: "analyzing-disk-image-with-autopsy"
-name_ar: "تحليل صورة القرص بـ Autopsy"
 description: >-
   Perform comprehensive forensic analysis of raw (dd), E01, or AFF disk images with Autopsy and The Sleuth Kit, recovering deleted files, examining metadata and embedded artifacts, keyword searching, and building investigation timelines with visual reports. Use for structured analysis of a forensic disk image or when stakeholders need visual reports from evidence.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - disk
   - image
@@ -18,14 +16,10 @@ examples:
   - Use analyzing disk image with autopsy for this task
   - Help me apply analyzing disk image with autopsy to my current project
 name_zh: "Autopsy 磁盘映像取证分析"
-description_ar: "ينفّذ تحليلًا جنائيًا شاملًا لصور الأقراص الخام (dd) أو E01 أو AFF باستخدام Autopsy وThe Sleuth Kit، ويستعيد الملفات المحذوفة، ويفحص البيانات الوصفية والمصنوعات المدمجة، ويبحث بالكلمات المفتاحية، ويبني جداول زمنية للتحقيق بتقارير مرئية. يُستخدم للتحليل المنظم لصورة قرص جنائية أو عندما يحتاج أصحاب المصلحة إلى تقارير مرئية من الأدلة."
 description_zh: "用 Autopsy 和 The Sleuth Kit 对 raw（dd）、E01 或 AFF 磁盘映像做全面取证：恢复删除文件、检查元数据与嵌入式痕迹、关键词检索、构建调查时间线并生成可视化报告，适合结构化分析证据盘或向非技术干系人汇报。"
 examples_zh:
   - "用 Autopsy 分析这块 E01 证据盘，恢复被删除的文件并生成时间线"
   - "给这个 dd 镜像建个调查时间线，重点看文档访问和下载记录"
-examples_ar:
-  - "استخدم تحليل صورة القرص بـ Autopsy لهذه المهمة"
-  - "ساعدني في تطبيق تحليل صورة القرص بـ Autopsy على مشروعي الحالي"
 ---
 
 # Analyzing Disk Image with Autopsy

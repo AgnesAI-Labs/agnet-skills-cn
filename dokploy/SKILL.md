@@ -1,6 +1,5 @@
 ---
 name: dokploy
-name_ar: "Dokploy"
 description: >-
   Dokploy is an open-source, self-hosted platform (an alternative to Heroku,
   Vercel and Netlify) that deploys applications, Docker Compose stacks and
@@ -16,7 +15,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - self-hosted
   - paas
@@ -27,15 +25,11 @@ examples:
   - Use dokploy for this task
   - Help me apply dokploy to my current project
 name_zh: "Dokploy 自托管部署平台"
-description_ar: "Dokploy منصة مفتوحة المصدر مستضافة ذاتيًا (بديل Heroku وVercel وNetlify) تنشر التطبيقات وحزم Docker Compose وقواعد البيانات على خادمك الخاص باستخدام Docker Swarm وTraefik، مع لوحة ويب وشهادات Let's Encrypt تلقائية وHTTP API. استخدمها عندما يطلب المستخدم «install Dokploy on a VPS» أو «deploy an app with Dokploy» أو «deploy a docker-compose project to Dokploy» أو «add a domain with HTTPS» أو «trigger a Dokploy deployment from CI» أو «create a Postgres database in Dokploy» أو «set up zero-downtime deploys»."
 description_zh: >-
   Dokploy 是开源自托管部署平台，基于 Docker Swarm 和 Traefik 在自有服务器上部署应用、Compose 栈和数据库，提供 Web 面板、自动 HTTPS 和 HTTP API。
 examples_zh:
   - "帮我在新 VPS 上安装 Dokploy 并部署一个 Node.js API"
   - "配置 GitHub Actions 在镜像推送后自动触发 Dokploy 部署"
-examples_ar:
-  - "استخدم Dokploy لهذه المهمة"
-  - "ساعدني في تطبيق Dokploy على مشروعي الحالي"
 ---
 
 # Dokploy — Self-Hosted PaaS

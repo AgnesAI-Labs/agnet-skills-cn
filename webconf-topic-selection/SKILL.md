@@ -1,6 +1,5 @@
 ---
 name: "webconf-topic-selection"
-name_ar: "اختيار الموضوع لمؤتمر WWW"
 description: >-
   Use when deciding whether a project belongs at the Web Conference (WWW) at all, which of the ten research tracks should review it, whether the short-paper or Web4Good lane fits better, and when the work should instead route to WSDM, SIGIR, CIKM, KDD, ICWSM, WebSci, or an ML flagship.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - webconf
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use webconf topic selection for this task
   - Help me apply webconf topic selection to my current project
 name_zh: "WWW 选题定位"
-description_ar: "يُستخدم عند تحديد ما إذا كان المشروع ينتمي أصلًا إلى مؤتمر الويب (WWW)، وأي مسار من مسارات البحث العشرة يجب أن يراجعه، وما إذا كان مسار الورقة القصيرة أو Web4Good أنسب، ومتى يجب توجيه العمل بدلًا من ذلك إلى WSDM أو SIGIR أو CIKM أو KDD أو ICWSM أو WebSci أو مؤتمر رائد في تعلّم الآلة."
 description_zh: "判断项目是否具有 Web 原生价值、该投十个研究 track 中的哪一个、短文或 Web4Good 赛道是否更合适，以及何时应改投 WSDM、SIGIR、CIKM、KDD、ICWSM、WebSci 或机器学习顶会。"
 examples_zh:
   - "帮我判断这个推荐系统项目是不是够 Web 原生，值不值得投 WWW，还是改投 WSDM 或 SIGIR"
   - "我这篇社交媒体短文该走 Web4Good 还是下个月投 WSDM"
-examples_ar:
-  - "استخدم اختيار الموضوع لمؤتمر WWW لهذه المهمة"
-  - "ساعدني في تطبيق اختيار الموضوع لمؤتمر WWW على مشروعي الحالي"
 ---
 
 # Web Conference Topic Selection

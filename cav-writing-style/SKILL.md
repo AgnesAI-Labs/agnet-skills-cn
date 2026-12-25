@@ -1,6 +1,5 @@
 ---
 name: "cav-writing-style"
-name_ar: "أسلوب الكتابة في CAV"
 description: >-
   Use when revising a CAV (Computer Aided Verification) paper for a precise verification contribution on the first page, an explicit soundness/completeness statement, theorem-and-proof discipline in the LNCS page budget, fair benchmark claims, honest scope and limits, and double-blind wording for Regular Papers (the only double-blind CAV 2027 category).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cav
   - style
@@ -17,14 +15,10 @@ examples:
   - Use cav writing style for this task
   - Help me apply cav writing style to my current project
 name_zh: "CAV 写作规范"
-description_ar: "تُستخدم عند مراجعة ورقة CAV (Computer Aided Verification) لأجل مساهمة تحقق دقيقة في الصفحة الأولى، وبيان صريح للسلامة/الاكتمال، وانضباط المبرهنات والإثباتات ضمن ميزانية صفحات LNCS، وادعاءات معايير عادلة، ونطاق وحدود صادقة، وصياغة مزدوجة التعمية لـ Regular Papers (فئة CAV 2027 الوحيدة مزدوجة التعمية)."
 description_zh: "修改 CAV 论文以在第一页给出精确的验证贡献、明确 soundness/完整性声明、在 LNCS 页数内安排定理与证明、公平陈述基准结果、如实标明范围与局限，并让 Regular Paper 保持双盲措辞。"
 examples_zh:
   - "帮我改写 CAV 论文首页，让验证贡献和形式化保证一目了然"
   - "CAV 的定理证明占太多 LNCS 页数，怎么组织正文和附录？"
-examples_ar:
-  - "استخدم أسلوب الكتابة في CAV لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب الكتابة في CAV على مشروعي الحالي"
 ---
 
 # CAV Writing Style

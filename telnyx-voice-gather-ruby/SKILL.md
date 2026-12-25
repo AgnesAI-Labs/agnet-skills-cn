@@ -1,6 +1,5 @@
 ---
 name: "telnyx-voice-gather-ruby"
-name_ar: "جمع المدخلات الصوتية — Ruby SDK"
 description: >-
   Collect DTMF input and speech from callers using standard gather or AI-powered gather. Build interactive voice menus and AI voice assistants. This skill provides Ruby SDK examples.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - voice
@@ -19,14 +17,10 @@ examples:
   - Use telnyx voice gather ruby for this task
   - Help me apply telnyx voice gather ruby to my current project
 name_zh: "Telnyx 语音采集（Ruby）"
-description_ar: "اجمع مدخلات DTMF والكلام من المتصلين باستخدام gather القياسي أو المدعوم بالذكاء الاصطناعي. ابنِ قوائم صوتية تفاعلية ومساعدين صوتيين بالذكاء الاصطناعي. توفّر هذه المهارة أمثلة Ruby SDK."
 description_zh: "Ruby 调用 Telnyx 语音采集 API，可选用标准或 AI 驱动的 gather 获取按键与语音输入，构建交互式语音菜单与语音助手。"
 examples_zh:
   - "Ruby 里怎么用 gather 收集呼叫方按键"
   - "用 Ruby SDK 配一个 AI 语音采集"
-examples_ar:
-  - "استخدم جمع المدخلات الصوتية — Ruby SDK لهذه المهمة"
-  - "ساعدني في تطبيق جمع المدخلات الصوتية — Ruby SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

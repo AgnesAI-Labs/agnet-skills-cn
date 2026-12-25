@@ -1,6 +1,5 @@
 ---
 name: wireguard
-name_ar: "نفق WireGuard"
 description: >-
   Deploy and manage WireGuard VPN tunnels. Use when a user asks to set up a
   WireGuard server, create peer configurations, build mesh networks, configure
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - wireguard
   - vpn
@@ -25,15 +23,11 @@ examples:
   - Use wireguard for this task
   - Help me apply wireguard to my current project
 name_zh: "WireGuard VPN 组网"
-description_ar: "نشر وإدارة أنفاق VPN الخاصة بـ WireGuard. يُستخدم عندما يطلب المستخدم إعداد خادم WireGuard، أو إنشاء إعدادات الأقران، أو بناء شبكات شبكية (mesh)، أو تكوين النفق المنقسم، أو إعداد روابط من موقع إلى موقع، أو أتمتة تزويد الأقران، أو التكامل مع DNS (Pi-hole/AdGuard)، أو إدارة المفاتيح، أو مراقبة الاتصالات، أو بناء شبكات تراكب قائمة على WireGuard. يغطي إعداد الخادم، وإدارة الأقران، والتوجيه، وتكامل DNS، وأنماط النشر للإنتاج."
 description_zh: >-
   部署和管理 WireGuard VPN 隧道，包括服务端配置、对端管理与自动签发、网状网络、分流、站点互联、DNS 集成和监控。
 examples_zh:
   - "搭一个 WireGuard 服务端，并给 5 位同事生成客户端配置和二维码"
   - "用 WireGuard 把两个办公室内网通过站点到站点隧道连起来"
-examples_ar:
-  - "استخدم نفق WireGuard لهذه المهمة"
-  - "ساعدني في تطبيق نفق WireGuard على مشروعي الحالي"
 ---
 
 # WireGuard

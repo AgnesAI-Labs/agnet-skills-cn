@@ -1,6 +1,5 @@
 ---
 name: "implementing-api-gateway-security-controls"
-name_ar: "عناصر أمان بوابة API"
 description: >-
   'Configures API gateways such as Kong, AWS API Gateway, Azure APIM, or Apigee as a centralized security enforcement point, covering authentication enforcement, rate limiting and throttling, request validation, IP allowlisting, TLS termination, and threat protection. Use when securing API traffic at the gateway layer, setting up gateway-level authentication and quota management, or centralizing API protection before requests reach backend services.'
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - api
   - gateway
@@ -19,14 +17,10 @@ examples:
   - Use implementing api gateway security controls for this task
   - Help me apply implementing api gateway security controls to my current project
 name_zh: "API 网关安全控制配置"
-description_ar: "يضبط بوابات API مثل Kong أو AWS API Gateway أو Azure APIM أو Apigee كنقطة فرض أمان مركزية، ويغطي فرض المصادقة وتحديد المعدل والخنق والتحقق من الطلبات وقائمة IP المسموحة وإنهاء TLS وحماية التهديدات. استخدمه عند تأمين حركة API في طبقة البوابة، أو إعداد مصادقة وإدارة حصص على مستوى البوابة، أو مركزة حماية API قبل وصول الطلبات إلى الخدمات الخلفية."
 description_zh: "将 Kong、AWS API Gateway、Azure APIM 或 Apigee 配置为集中式安全执行点，覆盖认证校验、限流与配额、按 OpenAPI 做请求校验、IP 白名单、TLS/mTLS 终止以及 WAF 威胁防护。"
 examples_zh:
   - "在 Kong 上用插件统一给所有微服务接口加上 JWT 校验、限流和 IP 白名单"
   - "用 OpenAPI 规范在 AWS API Gateway 配置请求校验和请求频率配额"
-examples_ar:
-  - "استخدم عناصر أمان بوابة API لهذه المهمة"
-  - "ساعدني في تطبيق عناصر أمان بوابة API على مشروعي الحالي"
 ---
 # Implementing API Gateway Security Controls
 

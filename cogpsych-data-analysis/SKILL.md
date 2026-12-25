@@ -1,6 +1,5 @@
 ---
 name: "cogpsych-data-analysis"
-name_ar: "تحليل البيانات في علم النفس المعرفي"
 description: >-
   Use when analyzing data and fitting/comparing models for a Cognitive Psychology (Elsevier) manuscript. The journal expects principled model fitting and comparison (AIC/BIC/Bayes factors), parameter and model recovery, (generalized) linear mixed models or hierarchical Bayesian estimation where apt, and effect sizes with uncertainty — all reproducible from shared code. Guides the analysis and modeling; it does not fabricate results.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cogpsych
   - data
@@ -18,14 +16,10 @@ examples:
   - Use cogpsych data analysis for this task
   - Help me apply cogpsych data analysis to my current project
 name_zh: "《Cognitive Psychology》数据分析"
-description_ar: "استخدمه عند تحليل البيانات وملاءمة ومقارنة النماذج لمخطوطة في Cognitive Psychology (Elsevier). تتوقع المجلة ملاءمة ومقارنة نماذج مبدئية (AIC/BIC/Bayes factors)، واستعادة المعاملات والنماذج، ونماذج خطية مختلطة (معممة) أو تقدير بايزي هرمي حيث يلزم، وأحجام تأثير مع عدم يقين — وكل ذلك قابل للتكرار من كود مشترك. يرشد التحليل والنمذجة؛ ولا يختلق النتائج."
 description_zh: "指导 Cognitive Psychology 稿件的分析和建模：以 AIC/BIC/贝叶斯因子做模型拟合比较、参数与模型可恢复性检验、混合模型或分层贝叶斯估计，并报告带不确定性的效应量，保证结果可由共享代码重新生成。"
 examples_zh:
   - "帮我用 AIC/BIC 和贝叶斯因子比较我的两个认知模型，并做参数恢复检验"
   - "审稿人要求补分层贝叶斯分析和效应量置信区间，帮我设计分析方案"
-examples_ar:
-  - "استخدم تحليل البيانات في علم النفس المعرفي لهذه المهمة"
-  - "ساعدني في تطبيق تحليل البيانات في علم النفس المعرفي على مشروعي الحالي"
 ---
 
 # Data Analysis & Model Fitting (cogpsych-data-analysis)

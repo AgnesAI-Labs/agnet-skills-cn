@@ -1,6 +1,5 @@
 ---
 name: "epsl-reporting-and-reproducibility"
-name_ar: "إبلاغ وقابلية تكرار EPSL"
 description: >-
   Use when assembling the supplementary material, data-availability statement, and FAIR data deposit for an Earth and Planetary Science Letters (EPSL) manuscript. EPSL follows Elsevier's research-data policies and the community expects deposition in discipline repositories — EarthChem, PANGAEA, IRIS/EarthScope, MagIC, NASA PDS, Zenodo. It guides reporting and deposit; it does not generate the data.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - epsl
   - reporting
@@ -18,14 +16,10 @@ examples:
   - Use epsl reporting and reproducibility for this task
   - Help me apply epsl reporting and reproducibility to my current project
 name_zh: "《Earth and Planetary Science Letters》数据报告与可复现性"
-description_ar: "استخدمها عند تجميع المواد التكميلية وبيان توافر البيانات وإيداع بيانات FAIR لمخطوطة Earth and Planetary Science Letters (EPSL). تتبع EPSL سياسات بيانات البحث لدى Elsevier ويتوقع المجتمع الإيداع في مستودعات التخصص — EarthChem، PANGAEA، IRIS/EarthScope، MagIC، NASA PDS، Zenodo. توجّه الإبلاغ والإيداع؛ ولا تولّد البيانات."
 description_zh: "为 Earth and Planetary Science Letters 稿件整理补充材料、数据可用性声明和 FAIR 数据存缴：按 Elsevier 研究数据政策，把地球化学表格、地震波形、古地磁数据、模型代码等存入 EarthChem、PANGAEA、IRIS、MagIC、Zenodo 等学科仓库。"
 examples_zh:
   - "这篇 EPSL 论文的数据该存到 EarthChem 还是 PANGAEA，帮我写数据可用性声明"
   - "帮我整理 Earth and Planetary Science Letters 的补充材料清单和 FAIR 存缴计划"
-examples_ar:
-  - "استخدم إبلاغ وقابلية تكرار EPSL لهذه المهمة"
-  - "ساعدني في تطبيق إبلاغ وقابلية تكرار EPSL على مشروعي الحالي"
 ---
 
 # Reporting & Reproducibility (epsl-reporting-and-reproducibility)

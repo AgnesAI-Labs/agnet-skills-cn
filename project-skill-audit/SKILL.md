@@ -1,6 +1,5 @@
 ---
 name: project-skill-audit
-name_ar: "تدقيق مهارات المشروع"
 description: >-
   Audits a repository to decide which agent skills it should have: inventories
   the skills and instruction files already present, mines session history,
@@ -17,7 +16,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - agent-skills
   - audit
@@ -28,15 +26,11 @@ examples:
   - Use project skill audit for this task
   - Help me apply project skill audit to my current project
 name_zh: "项目技能审计"
-description_ar: "يدقّق مستودعًا لتحديد المهارات التي ينبغي أن يملكها الوكيل: يجرد المهارات وملفات التعليمات الموجودة، ويستخرج من سجل الجلسات والذاكرة والسكربتات والالتزامات الإجراءات المتكررة، ويعيد قائمة مرتّبة بالمهارات المطلوب إنشاؤها أو تحديثها أو دمجها أو إحالتها، كل منها مدعوم بأدلة. ويذكر أيضًا ما ينبغي أن يكون قاعدة في ملف التعليمات أو خطّافًا أو سكربتًا بدل مهارة. يُستخدم عندما يسأل المستخدم \"ما المهارات التي ينبغي أن يملكها هذا المشروع\" أو \"دقّق مهاراتنا\" أو \"هل مهاراتنا قديمة\" أو \"أي سير عمل نحوله إلى مهارات\" أو \"راجع تغطية المهارات\" أو \"لماذا يعيد الوكيل فعل هذا يدويًا\"."
 description_zh: >-
   审计仓库现有技能与指令文件，结合会话历史、记忆、脚本和提交记录挖掘反复出现的工作流程，输出应新建、更新、合并或淘汰的技能清单及证据，并判断哪些内容更适合写成规则、钩子或脚本。
 examples_zh:
   - "看看这个项目应该有哪些技能，顺便审计现有技能是否过时"
   - "帮我分析哪些重复手动流程应该沉淀成 agent 技能"
-examples_ar:
-  - "استخدم تدقيق مهارات المشروع لهذه المهمة"
-  - "ساعدني في تطبيق تدقيق مهارات المشروع على مشروعي الحالي"
 ---
 
 # Project Skill Audit

@@ -1,6 +1,5 @@
 ---
 name: "amr-data-analysis"
-name_ar: "فحص منطق النظرية AMR"
 description: >-
   Use when stress-testing the LOGIC of an Academy of Management Review (AMR) theory manuscript — checking logical coherence, running thought experiments and counterfactuals, addressing alternative explanations and disconfirming cases, and verifying each proposition follows from its argument. This is ARGUMENT DEVELOPMENT, NOT data analysis; AMR publishes no datasets, no statistics, and no empirical results.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - amr
   - data
@@ -18,14 +16,10 @@ examples:
   - Use amr data analysis for this task
   - Help me apply amr data analysis to my current project
 name_zh: "《Academy of Management Review》论证逻辑检验"
-description_ar: "يُستخدم عند إجهاد منطق مخطوطة نظرية في Academy of Management Review (AMR) — فحص التماسك المنطقي، وتشغيل تجارب فكرية وسيناريوهات مضادة، ومعالجة التفسيرات البديلة والحالات الداحضة، والتحقق من أن كل قضية تتبع من حجتها. هذا تطوير للحجة لا تحليل بيانات؛ لا تنشر AMR مجموعات بيانات أو إحصاءات أو نتائج تجريبية."
 description_zh: "压力测试 AMR 理论的逻辑：检查逻辑一致性、做思想实验与反事实、处理替代解释和反例、验证每个命题是否真由论证推出；属于论证发展而非数据分析，因为 AMR 不发表实证数据。"
 examples_zh:
   - "帮我针对这篇 AMR 理论稿做反事实和反例检验，看命题能不能站住"
   - "审稿人质疑我的命题推导跳跃，帮我逐条检查论证的逻辑链条"
-examples_ar:
-  - "استخدم فحص منطق النظرية AMR لهذه المهمة"
-  - "ساعدني في تطبيق فحص منطق النظرية AMR على مشروعي الحالي"
 ---
 
 # Argument Development & Logic Check (amr-data-analysis)

@@ -1,6 +1,5 @@
 ---
 name: data-masking
-name_ar: "إخفاء البيانات"
 description: >-
   Mask, redact, and anonymize sensitive data (PII, PCI, PHI) in databases, logs,
   and APIs. Use when protecting PII in dev/staging environments, redacting
@@ -12,7 +11,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - data-masking
   - pii
@@ -23,15 +21,11 @@ examples:
   - Use data masking for this task
   - Help me apply data masking to my current project
 name_zh: "数据脱敏与匿名化"
-description_ar: "أخفِ واحجب وأزل هوية البيانات الحساسة (PII، PCI، PHI) في قواعد البيانات والسجلات وAPIs. استخدمه عند حماية PII في بيئات التطوير/الاختبار، أو حجب البيانات الحساسة من السجلات، أو إخفاء هوية البيانات للتحليلات، أو تطبيق k-anonymity والخصوصية التفاضلية لمشاركة بيانات متوافقة مع GDPR."
 description_zh: >-
   在数据库、日志和 API 中屏蔽、脱敏并匿名化 PII、PCI、PHI 等敏感数据，覆盖开发测试环境安全副本、日志清洗、分析用匿名化和基于 k-匿名与差分隐私的合规共享。
 examples_zh:
   - "把生产库脱敏后同步一份到测试环境，邮箱和手机号保留格式但换成假数据"
   - "写一个日志中间件，自动清洗掉里面的身份证号和信用卡号"
-examples_ar:
-  - "استخدم إخفاء البيانات لهذه المهمة"
-  - "ساعدني في تطبيق إخفاء البيانات على مشروعي الحالي"
 ---
 
 # Data Masking

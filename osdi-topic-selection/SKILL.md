@@ -1,6 +1,5 @@
 ---
 name: "osdi-topic-selection"
-name_ar: "اختيار موضوع OSDI"
 description: >-
   Use when deciding whether a systems project fits OSDI, choosing between its Research and Operational Systems tracks, or routing the work to SOSP, NSDI, FAST, EuroSys, or the post-USENIX ATC instead — applying the built-and-measured test before a December deadline is spent on a misfit.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - osdi
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use osdi topic selection for this task
   - Help me apply osdi topic selection to my current project
 name_zh: "OSDI 选题定位"
-description_ar: "استخدمه عند تقرير ما إذا كان مشروع أنظمة يناسب OSDI، أو الاختيار بين مساري البحث والأنظمة التشغيلية، أو توجيه العمل إلى SOSP أو NSDI أو FAST أو EuroSys أو ATC بعد USENIX بدلاً منه — بتطبيق اختبار البناء والقياس قبل إنفاق موعد ديسمبر على عمل غير مناسب."
 description_zh: "判断系统项目是否适合投 OSDI，以及选 Research 还是 Operational Systems 赛道：用“必须有真实构建与测量”的标准检验，并对照 SOSP、NSDI、FAST、EuroSys 和 ATC 给出改投建议。"
 examples_zh:
   - "我这个系统项目适合投 OSDI 吗，还是应该去 SOSP 或 NSDI"
   - "帮我在 OSDI 的 Research 和 Operational Systems 两个赛道之间做选择"
-examples_ar:
-  - "استخدم اختيار موضوع OSDI لهذه المهمة"
-  - "ساعدني في تطبيق اختيار موضوع OSDI على مشروعي الحالي"
 ---
 
 # OSDI Topic Selection

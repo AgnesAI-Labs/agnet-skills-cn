@@ -1,6 +1,5 @@
 ---
 name: grounded-vault
-name_ar: "مستودع المعرفة الموثّق"
 description: >-
   Use when maintaining a durable Markdown knowledge store that agents compile
   from sources, when every number or quote in a wiki page must trace back to an
@@ -13,7 +12,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - grounded
   - vault
@@ -21,15 +19,11 @@ examples:
   - Use grounded vault for this task
   - Help me apply grounded vault to my current project
 name_zh: "溯源知识库"
-description_ar: "استخدمه عند صيانة مخزن معرفة Markdown دائم تجمّعه الوكلاء من المصادر، أو عندما يجب أن يعود كل رقم أو اقتباس في صفحة wiki إلى مصدر ثابت، أو عندما تحتاج الصفحات المجمّعة إلى كشف رخيص للانحراف عن الكود الذي تصفه. يعلّم بنية raw/wiki/archive وروابط الأثر لكل ادعاء وبصمات git لفحوص التقادم بدون رموز."
 description_zh: >-
   维护分层的 Markdown 知识库，让每条编译出的结论都能追溯到不可变来源，并用 git 指纹低成本检测页面相对代码是否过期。
 examples_zh:
   - "按 raw/wiki/archive 三层结构建一个可溯源的 Markdown 知识库。"
   - "检查这些 wiki 页面的引用来源是否过期，有变化就归档并更新。"
-examples_ar:
-  - "استخدم مستودع المعرفة الموثّق لهذه المهمة"
-  - "ساعدني في تطبيق مستودع المعرفة الموثّق على مشروعي الحالي"
 ---
 
 # Grounded Vault

@@ -1,6 +1,5 @@
 ---
 name: foremost
-name_ar: "استعادة الملفات بـ Foremost"
 description: >-
   Recover deleted files and carve artifacts from disk images and memory dumps
   with Foremost. Use when a user asks to extract files from a raw disk image,
@@ -12,7 +11,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - foremost
   - file-carving
@@ -23,15 +21,11 @@ examples:
   - Use foremost for this task
   - Help me apply foremost to my current project
 name_zh: "Foremost 文件恢复"
-description_ar: "يسترجع الملفات المحذوفة وينحت الآثار من صور الأقراص ومطالعات الذاكرة باستخدام Foremost. استخدمه عندما يطلب المستخدم استخراج ملفات من صورة قرص خام، أو استعادة صور محذوفة بالخطأ، أو سحب ملفات مضمّنة من كتلة CTF، أو نحت الآثار من مساحة غير مخصصة."
 description_zh: >-
   使用 Foremost 从磁盘镜像、内存转储或任意二进制数据中按文件头尾特征恢复已删除的文件和嵌入内容，支持自定义文件类型配置，适合数据恢复和 CTF 取证。
 examples_zh:
   - "帮我从这个磁盘镜像里恢复被删掉的 JPG 和 PDF 文件"
   - "这个 CTF 的二进制文件里藏了东西，用 Foremost 把嵌入文件挖出来"
-examples_ar:
-  - "استخدم استعادة الملفات بـ Foremost لهذه المهمة"
-  - "ساعدني في تطبيق استعادة الملفات بـ Foremost على مشروعي الحالي"
 ---
 
 # Foremost

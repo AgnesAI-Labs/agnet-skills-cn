@@ -1,6 +1,5 @@
 ---
 name: "fast-artifact-evaluation"
-name_ar: "تقييم أدلة FAST"
 description: >-
   Use when packaging a USENIX FAST artifact for the USENIX Artifact Evaluation scheme (Artifacts Available, Artifacts Functional, Results Reproduced), covering what a storage AEC checks first, DOI-issuing archives, the artifact appendix, and the special challenges of storage artifacts that need specific devices, large traces, or long endurance runs on the separate post-acceptance timeline.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - fast
   - artifact
@@ -18,14 +16,10 @@ examples:
   - Use fast artifact evaluation for this task
   - Help me apply fast artifact evaluation to my current project
 name_zh: "FAST 产物评估"
-description_ar: "استخدم عند تجهيز دليل USENIX FAST وفق مخطط تقييم الأدلة في USENIX (Artifacts Available، Artifacts Functional، Results Reproduced)، ويغطي ما تفحصه لجنة التقييم في التخزين أولاً، وأرشيفات إصدار DOI، وملحق الدليل، والتحديات الخاصة بأدلة التخزين التي تحتاج أجهزة محددة أو آثاراً كبيرة أو اختبارات تحمّل طويلة ضمن الجدول الزمني المنفصل بعد القبول."
 description_zh: "为 USENIX FAST 产物评估打包：覆盖 Artifacts Available、Functional、Results Reproduced 三级徽章、评审时匿名产物与归档产物的区别、DOI 存档、产物附录，以及需要特定设备、大规模 trace 或长耐久测试的存储类产物的特殊安排。"
 examples_zh:
   - "FAST 论文录用了，USENIX 产物评估的包要怎么组织？"
   - "我的存储实验需要特定 SSD，FAST 产物评估怎么处理硬件依赖？"
-examples_ar:
-  - "استخدم تقييم أدلة FAST لهذه المهمة"
-  - "ساعدني في تطبيق تقييم أدلة FAST على مشروعي الحالي"
 ---
 
 # FAST Artifact Evaluation

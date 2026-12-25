@@ -1,6 +1,5 @@
 ---
 name: merge
-name_ar: "الدمج"
 description: >-
   Use to land the winning AgentHub branch, archive the others and clean up
   worktrees.
@@ -10,22 +9,17 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - merge
 examples:
   - Use merge for this task
   - Help me apply merge to my current project
 name_zh: "优胜分支合并"
-description_ar: "استخدمه لإدراج فرع AgentHub الفائز وأرشفة الفروع الأخرى وتنظيف أشجار العمل."
 description_zh: >-
   把 AgentHub 中胜出的智能体分支合并到基准分支，用 git 标签归档落选分支并清理对应工作树，保留历史提交。
 examples_zh:
   - "把 AgentHub 评估排名第一的分支合并到主分支并归档其他分支"
   - "合并胜出分支后清理多余的工作树并生成合并摘要"
-examples_ar:
-  - "استخدم الدمج لهذه المهمة"
-  - "ساعدني في تطبيق الدمج على مشروعي الحالي"
 ---
 
 # /agenthub:merge — Merge Winner

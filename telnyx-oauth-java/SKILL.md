@@ -1,6 +1,5 @@
 ---
 name: "telnyx-oauth-java"
-name_ar: "OAuth — Java SDK"
 description: >-
   Implement OAuth 2.0 authentication flows for Telnyx API access. This skill provides Java SDK examples.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - oauth
@@ -18,14 +16,10 @@ examples:
   - Use telnyx oauth java for this task
   - Help me apply telnyx oauth java to my current project
 name_zh: "Telnyx OAuth 2.0 认证（Java）"
-description_ar: "نفّذ تدفقات مصادقة OAuth 2.0 للوصول إلى Telnyx API. توفّر هذه المهارة أمثلة Java SDK."
 description_zh: "Telnyx Java SDK 示例，实现 Telnyx API 的 OAuth 2.0 认证流程，获取和刷新访问令牌并用于 API 调用，覆盖客户端初始化与鉴权、限流错误处理。"
 examples_zh:
   - "用 Java SDK 实现 Telnyx API 的 OAuth 2.0 取令牌和刷新流程"
   - "用 Java SDK，帮我排查 OAuth 访问令牌过期后调用 Telnyx API 返回 401 的问题"
-examples_ar:
-  - "استخدم OAuth — Java SDK لهذه المهمة"
-  - "ساعدني في تطبيق OAuth — Java SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

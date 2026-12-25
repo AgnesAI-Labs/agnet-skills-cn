@@ -1,6 +1,5 @@
 ---
 name: "jpam-transparency-and-data"
-name_ar: "الشفافية والبيانات في JPAM"
 description: >-
   Use when preparing the replication / transparency materials for a Journal of Policy Analysis and Management (JPAM) manuscript — depositing data and code in a public repository so the reported results can be reproduced, with an honest exemption path for restricted administrative data. Prepares the package; it does not waive requirements.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jpam
   - transparency
@@ -18,14 +16,10 @@ examples:
   - Use jpam transparency and data for this task
   - Help me apply jpam transparency and data to my current project
 name_zh: "《Journal of Policy Analysis and Management》数据与复现"
-description_ar: "استخدم هذه المهارة عند إعداد مواد التكرار / الشفافية لمخطوطة في Journal of Policy Analysis and Management (JPAM) — إيداع البيانات والكود في مستودع عام بحيث يمكن إعادة إنتاج النتائج المبلغة، مع مسار إعفاء صادق للبيانات الإدارية المقيدة. تجهز الحزمة؛ ولا تتنازل عن المتطلبات."
 description_zh: "为 JPAM 稿件准备透明与复现材料：把支撑结果的数据和代码存入公共仓库并撰写数据可用性声明，同时处理受限行政数据的豁免申请路径。"
 examples_zh:
   - "帮我为 JPAM 稿件整理公开仓库和受限行政数据的豁免申请"
   - "JPAM 接收前要交复现包，帮我把数据和代码说明补齐"
-examples_ar:
-  - "استخدم الشفافية والبيانات في JPAM لهذه المهمة"
-  - "ساعدني في تطبيق الشفافية والبيانات في JPAM على مشروعي الحالي"
 ---
 
 # Transparency & Replication Data (jpam-transparency-and-data)

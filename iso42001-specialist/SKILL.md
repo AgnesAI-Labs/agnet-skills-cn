@@ -1,6 +1,5 @@
 ---
 name: iso42001-specialist
-name_ar: "أخصائي ISO/IEC 42001"
 description: >-
   Use for ISO/IEC 42001 AI management system work: gap analysis against Clauses
   4-10, the AI risk register and Annex A controls, or the internal audit plan.
@@ -12,7 +11,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - iso42001
   - specialist
@@ -20,15 +18,11 @@ examples:
   - Use iso42001 specialist for this task
   - Help me apply iso42001 specialist to my current project
 name_zh: "ISO 42001 AI 管理体系"
-description_ar: "يُستخدم لأعمال نظام إدارة الذكاء الاصطناعي ISO/IEC 42001: تحليل الفجوات مقابل البنود 4-10، وسجل مخاطر الذكاء الاصطناعي وضوابط الملحق A، أو خطة التدقيق الداخلي. يشغّل aims_gap_analyzer.py وai_risk_register_builder.py وaims_audit_scheduler.py."
 description_zh: >-
   面向 ISO/IEC 42001 人工智能管理体系的落地，执行第 4 到 10 条差距分析、构建 AI 风险登记册与附录 A 控制映射，并制定第 9.2 条内部审核计划。
 examples_zh:
   - "帮我们做 ISO 42001 差距分析并列出整改优先级"
   - "建立 AI 风险登记册并映射到附录 A 控制措施"
-examples_ar:
-  - "استخدم أخصائي ISO/IEC 42001 لهذه المهمة"
-  - "ساعدني في تطبيق أخصائي ISO/IEC 42001 على مشروعي الحالي"
 ---
 
 # ISO/IEC 42001 AI Management System Specialist

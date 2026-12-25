@@ -1,6 +1,5 @@
 ---
 name: "asian-conference-on-computer-vision"
-name_ar: "مؤتمر ACCV"
 description: >-
   Use when targeting Asian Conference on Computer Vision (ACCV) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for computer vision regional flagship.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - asian
   - conference
@@ -19,14 +17,10 @@ examples:
   - Use asian conference on computer vision for this task
   - Help me apply asian conference on computer vision to my current project
 name_zh: "ACCV 会议匹配"
-description_ar: "يُستخدم عند استهداف Asian Conference on Computer Vision (ACCV) أو تحديد ما إذا كانت مخطوطة علوم حاسوب تناسب هذا المنبر. يضم ملاءمة المؤتمر والتأطير ومعيار الأدلة وفحوصات دورة التقديم ونهج الرد ومخاطر الرفض المكتبي للمنصة الإقليمية الرائدة في الرؤية الحاسوبية."
 description_zh: "判断计算机视觉方法与应用研究是否适合投亚洲计算机视觉会议（ACCV）这一具有亚太社区影响力的国际会议，覆盖选会定位、贡献框架、证据门槛、投稿周期核对、审稿回复策略与初审拒稿风险。"
 examples_zh:
   - "我的视觉算法论文投 ACCV 还是 CVPR/ICCV 更合适？"
   - "帮我看这篇计算机视觉稿子是否达到 ACCV 的证据和实验标准"
-examples_ar:
-  - "استخدم مؤتمر ACCV لهذه المهمة"
-  - "ساعدني في تطبيق مؤتمر ACCV على مشروعي الحالي"
 ---
 
 # Asian Conference on Computer Vision (ACCV)

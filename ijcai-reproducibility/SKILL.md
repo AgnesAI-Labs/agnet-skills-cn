@@ -1,6 +1,5 @@
 ---
 name: "ijcai-reproducibility"
-name_ar: "قابلية استنساخ IJCAI"
 description: >-
   Use when strengthening IJCAI or IJCAI-ECAI reproducibility evidence for theory, algorithms, datasets, and computational experiments under the official convincing/credible/irreproducible reviewer rubric and optional reproducibility-section guidance.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ijcai
   - reproducibility
@@ -17,14 +15,10 @@ examples:
   - Use ijcai reproducibility for this task
   - Help me apply ijcai reproducibility to my current project
 name_zh: "IJCAI 可复现性"
-description_ar: "استخدمه عند تقوية أدلة قابلية الاستنساخ في IJCAI أو IJCAI-ECAI للنظرية والخوارزميات ومجموعات البيانات والتجارب الحسابية وفق معيار المراجع الرسمي convincing/credible/irreproducible وإرشادات قسم قابلية الاستنساخ الاختياري."
 description_zh: "按 IJCAI、IJCAI-ECAI 的 convincing/credible/irreproducible 评审标准和可选的复现性章节，为理论、算法、数据集和计算实验补强复现证据，使主要结果至少达到 credible。"
 examples_zh:
   - "按 IJCAI 的复现性评分标准检查我的算法和数据集说明"
   - "想让 IJCAI 评审给出 convincing 的复现性评价，我还需要补充哪些材料？"
-examples_ar:
-  - "استخدم قابلية استنساخ IJCAI لهذه المهمة"
-  - "ساعدني في تطبيق قابلية استنساخ IJCAI على مشروعي الحالي"
 ---
 
 # IJCAI Reproducibility

@@ -1,6 +1,5 @@
 ---
 name: "naacl-artifact-evaluation"
-name_ar: "تقييم قطع NAACL"
 description: >-
   Use when packaging datasets, models, prompts, or annotation materials for a NAACL-bound submission — building the artifact around the Responsible NLP checklist's artifact questions, documenting provenance and licensing for language data, and handling community-owned or Indigenous-language resources correctly.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - naacl
   - artifact
@@ -18,14 +16,10 @@ examples:
   - Use naacl artifact evaluation for this task
   - Help me apply naacl artifact evaluation to my current project
 name_zh: "NAACL 产物评估"
-description_ar: "استخدمه عند تجميع مجموعات البيانات أو النماذج أو الموجّهات أو مواد التعليق لتقديم إلى NAACL — بناء القطعة الأثرية حول أسئلة القطع الأثرية في قائمة Responsible NLP، وتوثيق المصدر والترخيص لبيانات اللغة، والتعامل الصحيح مع الموارد المملوكة للمجتمع أو بلغات السكان الأصليين."
 description_zh: "投 NAACL 前整理数据集、模型、提示词和标注材料：对照 Responsible NLP 清单的科学产物部分说明语料来源与许可，规范社区所有或原住民语言资源的处理方式，让审稿人能追踪与核验。"
 examples_zh:
   - "我的语料包含原住民语言数据，按 NAACL 要求该怎么写许可和来源说明？"
   - "帮我把提示词和标注指南打包成 NAACL 审稿人能查验的产物材料"
-examples_ar:
-  - "استخدم تقييم قطع NAACL لهذه المهمة"
-  - "ساعدني في تطبيق تقييم قطع NAACL على مشروعي الحالي"
 ---
 
 # NAACL Artifact Evaluation

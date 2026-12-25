@@ -1,6 +1,5 @@
 ---
 name: "qe-identification-strategy"
-name_ar: "استراتيجية التحديد في QE"
 description: >-
   Use when the identification argument is the bottleneck for a Quantitative Economics (QE) manuscript — whether causal identification in an empirical design, parameter identification in a structural/computational model, or treatment-effect identification in an experiment. Stress-tests the strategy to the QE general-interest quantitative bar before exhibits are finalized.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - qe
   - identification
@@ -18,14 +16,10 @@ examples:
   - Use qe identification strategy for this task
   - Help me apply qe identification strategy to my current project
 name_zh: "《Quantitative Economics》识别策略"
-description_ar: "استخدمها عندما تكون حجة التحديد عنق الزجاجة لمخطوطة في الاقتصاد الكمي (QE) — سواء التحديد السببي في تصميم تجريبي أو تحديد المعلمات في نموذج هيكلي/حسابي أو تحديد أثر المعالجة في تجربة. تختبر الاستراتيجية بإجهاد مقابل معيار QE الكمي العام قبل إنهاء العروض."
 description_zh: "当识别论证是《Quantitative Economics》（QE）稿件瓶颈时使用：无论是实证设计的因果识别、结构或计算模型的参数识别，还是实验中的处理效应识别，都要按 QE 面向广泛读者的定量标准做压力测试，确保从数据到目标对象的映射清晰可辩护。最好在图表定稿前完成。"
 examples_zh:
   - "我的 QE 结构模型参数估出来了，但说不清数据靠什么识别这些参数，帮我做识别论证"
   - "帮我用计量经济学会的标准压力测试这篇论文的因果识别设计"
-examples_ar:
-  - "استخدم استراتيجية التحديد في QE لهذه المهمة"
-  - "ساعدني في تطبيق استراتيجية التحديد في QE على مشروعي الحالي"
 ---
 
 # Identification Strategy (qe-identification-strategy)

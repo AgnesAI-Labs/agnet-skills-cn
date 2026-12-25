@@ -1,6 +1,5 @@
 ---
 name: "ccs-review-process"
-name_ar: "عملية مراجعة CCS"
 description: >-
   Use when explaining or planning around ACM CCS peer review, the two-cycle HotCRP workflow, decision categories including minor revision, the rebuttal window, the adversarial reviewer pool, ethics and disclosure scrutiny, meta-review dynamics, and ACM proceedings outcomes.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ccs
   - review
@@ -18,14 +16,10 @@ examples:
   - Use ccs review process for this task
   - Help me apply ccs review process to my current project
 name_zh: "ACM CCS 审稿流程"
-description_ar: "تُستخدم عند شرح أو التخطيط حول مراجعة الأقران في ACM CCS، وسير عمل HotCRP بدورتين، وفئات القرار بما فيها المراجعة الطفيفة، ونافذة الرد، ومجمّع المراجعين العدائيين، وتدقيق الأخلاقيات والإفصاح، وديناميكيات الميتا-مراجعة، ونتائج مجريات ACM."
 description_zh: "解释并规划 ACM CCS 的同行评审：一年两轮 HotCRP 周期、包括 minor revision 在内的决定类别、作者答复窗口、对抗性审稿人池、伦理与披露审查、meta-review 机制以及 ACM 论文集出版形式，帮作者判断审稿阶段该做什么。"
 examples_zh:
   - "CCS 两轮 HotCRP 审稿各是什么时间节点，rebuttal 有多长？"
   - "CCS 的 minor revision 之后还要再审一轮吗？"
-examples_ar:
-  - "استخدم عملية مراجعة CCS لهذه المهمة"
-  - "ساعدني في تطبيق عملية مراجعة CCS على مشروعي الحالي"
 ---
 
 # CCS Review Process

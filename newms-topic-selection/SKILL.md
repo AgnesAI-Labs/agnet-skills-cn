@@ -1,6 +1,5 @@
 ---
 name: "newms-topic-selection"
-name_ar: "اختيار موضوع NM&S"
 description: >-
   Use when judging whether a topic fits New Media & Society (NM&S) and how to frame it for an interdisciplinary digital-media-and-society readership. Tests fit and stakes; it does not design the study or write the paper.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - newms
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use newms topic selection for this task
   - Help me apply newms topic selection to my current project
 name_zh: "《New Media & Society》选题定位"
-description_ar: "استخدمه عند الحكم على ما إذا كان موضوع يناسب New Media & Society (NM&S) وكيفية تأطيره لجمهور متعدد التخصصات في الإعلام الرقمي والمجتمع. يختبر الملاءمة والرهانات؛ ولا يصمم الدراسة أو يكتب الورقة."
 description_zh: "判断选题是否适合《New Media & Society》并如何为跨学科的“数字媒介与社会”读者框定：该刊关注新媒介与社会如何相互塑造，读者涵盖社会学、传播学、STS、政治学与人文学科。技能用四部分适配测试检验选题的社会意义，并区分该刊与同类期刊的边界。"
 examples_zh:
   - "我这个只研究单个 App 的选题够不够 NM&S 的跨学科分量？"
   - "帮我按 New Media & Society 的偏好重新框定这个社交媒体研究的选题"
-examples_ar:
-  - "استخدم اختيار موضوع NM&S لهذه المهمة"
-  - "ساعدني في تطبيق اختيار موضوع NM&S على مشروعي الحالي"
 ---
 
 # Topic Selection & Fit (newms-topic-selection)

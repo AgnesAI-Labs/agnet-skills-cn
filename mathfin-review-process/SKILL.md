@@ -1,6 +1,5 @@
 ---
 name: "mathfin-review-process"
-name_ar: "عملية مراجعة التمويل الرياضي"
 description: >-
   Use when navigating the Mathematical Finance (Wiley) review process — single-blind editor screening, associate-editor handling, and referees who verify proofs line by line. Explains what reviewers at this theory venue check first, common desk-screen failure patterns for theorem-first papers, and how to read review-stage signals.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - mathfin
   - review
@@ -18,14 +16,10 @@ examples:
   - Use mathfin review process for this task
   - Help me apply mathfin review process to my current project
 name_zh: "《Mathematical Finance》审稿流程"
-description_ar: "استخدمه للتنقل في عملية مراجعة Mathematical Finance (Wiley) — الفرز التحريري أحادي التعمية، ومناولة المحرر المساعد، ومحكّمون يتحققون من البراهين سطرًا بسطر. يشرح ما يفحصه المراجعون أولاً في هذه المنصة النظرية، وأنماط فشل الفرز المكتبي الشائعة للأوراق التي تبدأ بالنظرية، وكيفية قراءة إشارات مرحلة المراجعة."
 description_zh: "了解 Mathematical Finance 的审稿流程：编辑初筛、副编辑处理、逐行核验证明的审稿人，说明该理论刊先看什么、定理型论文常见的初筛失败模式，以及如何解读审稿阶段信号。"
 examples_zh:
   - "帮我预判这篇定理论文在 Mathematical Finance 初筛会被卡在哪"
   - "Mathematical Finance 是单盲还是双盲，审稿流程大概要多久"
-examples_ar:
-  - "استخدم عملية مراجعة التمويل الرياضي لهذه المهمة"
-  - "ساعدني في تطبيق عملية مراجعة التمويل الرياضي على مشروعي الحالي"
 ---
 
 # Review Process (mathfin-review-process)

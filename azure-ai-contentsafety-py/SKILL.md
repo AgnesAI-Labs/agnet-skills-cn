@@ -1,8 +1,6 @@
 ---
 name: azure-ai-contentsafety-py
-name_ar: "Azure AI Content Safety (Python)"
 name_zh: "Azure 内容安全 Python"
-description_ar: "Azure AI Content Safety SDK لـ Python. يُستخدم لاكتشاف المحتوى الضار في النص والصور بتصنيف متعدد الشدة. التشغيلات: «azure-ai-contentsafety» و«ContentSafetyClient» و«content moderation» و«harmful content» و«text analysis» و«image analysis»."
 description: |-
   Azure AI Content Safety SDK for Python. Use for detecting harmful content in text and images with multi-severity classification.
   Triggers: "azure-ai-contentsafety", "ContentSafetyClient", "content moderation", "harmful content", "text analysis", "image analysis".
@@ -10,16 +8,12 @@ description_zh: "Azure AI Content Safety Python SDK：检测文本和图像中�
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 examples:
   - "Classify harmful text with ContentSafetyClient"
   - "Analyze this image for unsafe content"
 examples_zh:
   - "用 ContentSafetyClient 给文本做有害分级"
   - "检查这张图有没有不安全内容"
-examples_ar:
-  - "صنّف النص الضار بـ ContentSafetyClient"
-  - "حلّل هذه الصورة بحثًا عن محتوى غير آمن"
 author: Microsoft
 version: 1.0.0
 tags:

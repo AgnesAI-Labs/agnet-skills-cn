@@ -1,6 +1,5 @@
 ---
 name: local-seo-manager
-name_ar: "إدارة SEO المحلي"
 description: >-
   Use for any local business's Google Business Profile, Maps ranking,
   service-area pages, citations or review replies, before writing. Checks NAP
@@ -12,7 +11,6 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - local
   - seo
@@ -21,15 +19,11 @@ examples:
   - Use local seo manager for this task
   - Help me apply local seo manager to my current project
 name_zh: "本地商家 SEO 管理"
-description_ar: "استخدمه لملف Google Business Profile لأي عمل محلي أو ترتيب الخرائط أو صفحات مناطق الخدمة أو الاستشهادات أو ردود المراجعات، قبل الكتابة. يتحقق من اتساق NAP بـ nap_checker.py ويولّد LocalBusiness schema وصفحات المناطق بسكريبتاته."
 description_zh: >-
   面向本地服务商家的 Google Business Profile、地图排名、服务区域页面、引文和评价回复，检查 NAP 一致性并生成 LocalBusiness 结构化数据。
 examples_zh:
   - "帮我审计这家空调维修店的 Google Business Profile"
   - "检查公司名称地址电话在各目录里是否一致"
-examples_ar:
-  - "استخدم إدارة SEO المحلي لهذه المهمة"
-  - "ساعدني في تطبيق إدارة SEO المحلي على مشروعي الحالي"
 ---
 
 # Local SEO Manager

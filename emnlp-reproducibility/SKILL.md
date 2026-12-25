@@ -1,6 +1,5 @@
 ---
 name: "emnlp-reproducibility"
-name_ar: "قابلية تكرار EMNLP"
 description: >-
   Use when hardening an EMNLP paper's reproducibility record — answering the Responsible NLP checklist truthfully under desk-reject enforcement, pinning model versions and API snapshot dates, logging decoding parameters and prompts, documenting data licensing and annotation, and reporting compute so another lab could rerun the study.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - emnlp
   - reproducibility
@@ -17,14 +15,10 @@ examples:
   - Use emnlp reproducibility for this task
   - Help me apply emnlp reproducibility to my current project
 name_zh: "EMNLP 可复现性"
-description_ar: "استخدمها عند تقوية سجل قابلية التكرار لورقة EMNLP — الإجابة عن قائمة Responsible NLP بصدق في ظل فرض الرفض المكتبي، وتثبيت إصدارات النماذج وتواريخ لقطات API، وتسجيل معاملات فك التشفير والمطالبات، وتوثيق ترخيص البيانات والتعليق، والإبلاغ عن الحوسبة كي يتمكن مختبر آخر من إعادة التجربة."
 description_zh: "强化 EMNLP 论文的可复现记录：如实填写 Responsible NLP checklist（ARR 自 2024 年因不实回答可直接桌拒）、固定模型版本和 API 快照日期、记录解码参数与 prompt、说明数据许可与标注、报告算力以便别处重跑。"
 examples_zh:
   - "帮我逐项核对 EMNLP 的 Responsible NLP checklist，别在桌拒项上翻车"
   - "这篇 EMNLP 论文用了 API 模型，帮我记录快照日期、解码参数和算力信息"
-examples_ar:
-  - "استخدم قابلية تكرار EMNLP لهذه المهمة"
-  - "ساعدني في تطبيق قابلية تكرار EMNLP على مشروعي الحالي"
 ---
 
 # EMNLP Reproducibility

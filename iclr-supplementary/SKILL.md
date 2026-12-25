@@ -1,6 +1,5 @@
 ---
 name: "iclr-supplementary"
-name_ar: "مواد ICLR التكميلية"
 description: >-
   Use when organizing ICLR appendices, supplementary files, anonymous code/data, revised PDFs, private links, and discussion-period updates under OpenReview rules. Use when deciding what stays in the main text versus the appendix, how to label a discussion-period revision so reviewers find changes fast, or how to package anonymous artifacts that remain part of the permanent public record after acceptance.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - iclr
   - supplementary
@@ -17,14 +15,10 @@ examples:
   - Use iclr supplementary for this task
   - Help me apply iclr supplementary to my current project
 name_zh: "ICLR 补充材料"
-description_ar: "استخدمه عند تنظيم ملاحق ICLR والملفات التكميلية والكود/البيانات المجهولة وPDF المعدّلة والروابط الخاصة وتحديثات فترة النقاش وفق قواعد OpenReview. استخدمه عند تحديد ما يبقى في المتن مقابل الملحق، وكيف تسمّي مراجعة فترة النقاش ليجد المراجعون التغييرات بسرعة، أو كيف تعبّئ مواد مجهولة تبقى جزءًا من السجل العام الدائم بعد القبول."
 description_zh: "按 OpenReview 规则组织 ICLR 的附录、补充文件、匿名代码与数据、修订 PDF、私有链接和讨论期更新：决定正文与附录的内容分工，标注讨论期修订让审稿人快速找到改动，并打包录用后仍属于永久公开记录的匿名产物。"
 examples_zh:
   - "ICLR 论文里哪些推导和额外实验该放正文附录，哪些该做成补充文件？"
   - "讨论期我上传了修订 PDF，怎么在附录里标注改动让审稿人一眼看到"
-examples_ar:
-  - "استخدم مواد ICLR التكميلية لهذه المهمة"
-  - "ساعدني في تطبيق مواد ICLR التكميلية على مشروعي الحالي"
 ---
 
 # ICLR Supplementary

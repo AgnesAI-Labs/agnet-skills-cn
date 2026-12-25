@@ -1,6 +1,5 @@
 ---
 name: "computer-vision-and-pattern-recognition"
-name_ar: "مؤتمر الرؤية الحاسوبية والتعرف على الأنماط"
 description: >-
   Use when targeting IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for computer vision flagship.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - computer
   - vision
@@ -19,14 +17,10 @@ examples:
   - Use computer vision and pattern recognition for this task
   - Help me apply computer vision and pattern recognition to my current project
 name_zh: "CVPR 会议匹配"
-description_ar: "استخدمه عند استهداف IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) أو تقرير ما إذا كانت مخطوطة علوم حاسوب تناسب هذه المنصة. يشفّر ملاءمة المؤتمر والتأطير ومعيار الأدلة وفحوصات دورة التقديم وموقف الرد ومخاطر الرفض المكتبي لرائد الرؤية الحاسوبية."
 description_zh: "判断计算机视觉、视觉-语言模型、识别、生成或 3D 方向稿件是否适合投 IEEE/CVF 旗舰会议 CVPR，覆盖会议契合度、显著创新与基准/消融证据要求、投稿周期核查、审稿回复策略和桌拒风险。"
 examples_zh:
   - "我这篇视觉-语言模型新方法的论文够投 CVPR 吗？"
   - "按 CVPR 的审稿口味帮我重写论文框架并检查匿名投稿材料"
-examples_ar:
-  - "استخدم مؤتمر الرؤية الحاسوبية والتعرف على الأنماط لهذه المهمة"
-  - "ساعدني في تطبيق مؤتمر الرؤية الحاسوبية والتعرف على الأنماط على مشروعي الحالي"
 ---
 
 # IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)

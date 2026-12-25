@@ -1,6 +1,5 @@
 ---
 name: "jama-psychiatry"
-name_ar: "JAMA Psychiatry"
 description: >-
   Use when targeting JAMA Psychiatry or deciding whether a clinical-psychiatry or mental-health study fits this venue. Encodes the journal's fit, the psychiatric-trial and observational/neuropsychiatric evidence bar, reporting-guideline and trial-registration requirements, JAMA Network house style, official-submission re-check, and desk-reject heuristics. Venue-fit aid only, not clinical advice.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jama
   - psychiatry
@@ -17,14 +15,10 @@ examples:
   - Use jama psychiatry for this task
   - Help me apply jama psychiatry to my current project
 name_zh: "《JAMA Psychiatry》期刊匹配"
-description_ar: "يُستخدم عند استهداف JAMA Psychiatry أو تقرير ما إذا كانت دراسة طب نفسي سريري أو صحة نفسية تناسب هذه المنصة. يرمّز ملاءمة المجلة ومعيار أدلة التجارب النفسية والملاحظية/العصبية النفسية ومتطلبات إرشادات الإبلاغ وتسجيل التجارب وأسلوب JAMA Network وإعادة التحقق الرسمي من التقديم واستدلالات الرفض المكتبي. أداة لملاءمة المنصة فقط، وليست استشارة سريرية."
 description_zh: "评估临床精神病学与心理健康研究是否适合投向 JAMA Psychiatry，涵盖栏目定位、精神科试验与观察性/神经影像证据门槛、报告规范和试验注册要求、JAMA Network 版式及桌拒风险；仅作选刊参考，不是临床建议。"
 examples_zh:
   - "我的心理治疗随机对照试验适不适合投 JAMA Psychiatry，帮我评估"
   - "帮我对照 JAMA Psychiatry 的证据门槛，判断这篇脑影像研究会不会被桌拒"
-examples_ar:
-  - "استخدم JAMA Psychiatry لهذه المهمة"
-  - "ساعدني في تطبيق JAMA Psychiatry على مشروعي الحالي"
 ---
 
 # JAMA Psychiatry (jama-psychiatry)

@@ -1,6 +1,5 @@
 ---
 name: "ijcai-artifact-evaluation"
-name_ar: "تقييم مواد IJCAI"
 description: >-
   Use when packaging IJCAI or IJCAI-ECAI code, data, proofs, models, and appendices as reproducibility evidence or supplementary material, especially when there is no separate artifact-evaluation badge but reviewers need convincing, anonymous, deadline-safe evidence.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ijcai
   - artifact
@@ -18,14 +16,10 @@ examples:
   - Use ijcai artifact evaluation for this task
   - Help me apply ijcai artifact evaluation to my current project
 name_zh: "IJCAI 产物评估"
-description_ar: "استخدمه عند تعبئة كود IJCAI أو IJCAI-ECAI والبيانات والإثباتات والنماذج والملاحق كدليل قابلية استنساخ أو مادة تكميلية، خصوصًا عندما لا توجد شارة تقييم مواد منفصلة لكن المراجعين يحتاجون أدلة مقنعة ومجهولة وآمنة للموعد."
 description_zh: "为 IJCAI 或 IJCAI-ECAI 论文打包代码、数据、证明、模型和附录作为复现证据或补充材料，针对没有独立产物评估徽章的情况，提供评审认可、匿名且赶得上截止时间的打包方案。"
 examples_zh:
   - "帮我把 IJCAI 论文的代码、数据和证明附录整理成评审可信的复现材料"
   - "IJCAI 没有单独的产物评估徽章，补充材料该怎么组织才有说服力？"
-examples_ar:
-  - "استخدم تقييم مواد IJCAI لهذه المهمة"
-  - "ساعدني في تطبيق تقييم مواد IJCAI على مشروعي الحالي"
 ---
 
 # IJCAI Artifact Evaluation

@@ -1,6 +1,5 @@
 ---
 name: karpathy-coder
-name_ar: "مراجعة الكود المفرط التعقيد"
 description: >-
   Check a diff for overbuilt code: hidden assumptions, needless abstraction,
   non-surgical changes, unverified goals (Karpathy's four principles). Load
@@ -12,7 +11,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - code-quality
   - discipline
@@ -24,15 +22,11 @@ examples:
   - Use karpathy coder for this task
   - Help me apply karpathy coder to my current project
 name_zh: "Karpathy 极简编码审查"
-description_ar: "يفحص الفروق (diff) بحثًا عن كود مفرط البناء: افتراضات خفية، وتجريد لا لزوم له، وتغييرات غير جراحية، وأهداف غير مُتحقّق منها (مبادئ Karpathy الأربعة). حمّله كلما ظن المستخدم أنه بالغ في تعقيد شيء أو أراد فحصًا قبل الالتزام (commit)."
 description_zh: >-
   依据 Andrej Karpathy 的四条原则审查代码差异，识别隐含假设、多余抽象、非手术式改动和未验证目标，附带检测脚本、审查代理与 pre-commit 钩子。
 examples_zh:
   - "提交前帮我按 Karpathy 原则检查这次 diff，看有没有过度设计和多余抽象"
   - "这段代码我是不是写复杂了？用四条原则审一下并给出精简建议"
-examples_ar:
-  - "استخدم مراجعة الكود المفرط التعقيد لهذه المهمة"
-  - "ساعدني في تطبيق مراجعة الكود المفرط التعقيد على مشروعي الحالي"
 ---
 
 # Karpathy Coder — Active Coding Discipline

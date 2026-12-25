@@ -1,6 +1,5 @@
 ---
 name: "telnyx-voice-conferencing-curl"
-name_ar: "المكالمات الجماعية — REST API (curl)"
 description: >-
   Create and manage conference calls, queues, and multi-party sessions. Use when building call centers or conferencing applications. This skill provides REST API (curl) examples.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - voice
@@ -19,14 +17,10 @@ examples:
   - Use telnyx voice conferencing curl for this task
   - Help me apply telnyx voice conferencing curl to my current project
 name_zh: "Telnyx 电话会议（cURL）"
-description_ar: "أنشئ وأدِر مكالمات المؤتمرات والطوابير والجلسات متعددة الأطراف. استخدمه عند بناء مراكز اتصال أو تطبيقات مؤتمرات. توفّر هذه المهارة أمثلة REST API (curl)."
 description_zh: "用 curl 调用 Telnyx 会议接口，创建和管理电话会议、呼叫队列与多方会话，适合呼叫中心和多方会议应用。"
 examples_zh:
   - "用 curl 创建一个多方电话会议并邀请号码加入"
   - "帮我用 curl 把呼叫排进队列并管理会议参与者"
-examples_ar:
-  - "استخدم المكالمات الجماعية — REST API (curl) لهذه المهمة"
-  - "ساعدني في تطبيق المكالمات الجماعية — REST API (curl) على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

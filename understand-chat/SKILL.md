@@ -1,6 +1,5 @@
 ---
 name: understand-chat
-name_ar: "محادثة Understand-Anything"
 description: >-
   Answers questions about a codebase from the knowledge graph built by the
   open-source Understand-Anything plugin, and covers installing the plugin and
@@ -15,7 +14,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - knowledge-graph
   - codebase-analysis
@@ -26,15 +24,11 @@ examples:
   - Use understand chat for this task
   - Help me apply understand chat to my current project
 name_zh: "代码知识图谱问答"
-description_ar: "يجيب عن أسئلة حول قاعدة الشيفرة من رسم المعرفة الذي تبنيه إضافة Understand-Anything مفتوحة المصدر، ويغطي تثبيت الإضافة وإنتاج ذلك الرسم. يُستخدم عندما يسأل أحدهم «كيف يعمل الدفع في هذا المستودع» أو «ما يستدعي هذه الدالة» أو «أين يجري تحديد المعدل» أو «ما يعتمد على هذه الوحدة» أو «شغّل /understand-chat» أو «إعداد Understand-Anything»، أو يريد إجابة على سؤال معماري بمسارات ملفات وأرقام أسطر بدلاً من التخمين."
 description_zh: >-
   基于 Understand-Anything 插件生成的知识图谱回答代码库问题，可定位函数调用链、依赖关系和限流等逻辑的实现位置，并给出带文件路径和行号的结论。
 examples_zh:
   - "这个仓库里结账流程是怎么走的，涉及哪些文件"
   - "谁调用了 toCents 这个函数，改动它会影响什么"
-examples_ar:
-  - "استخدم محادثة Understand-Anything لهذه المهمة"
-  - "ساعدني في تطبيق محادثة Understand-Anything على مشروعي الحالي"
 ---
 
 # /understand-chat: Codebase Questions with Understand-Anything

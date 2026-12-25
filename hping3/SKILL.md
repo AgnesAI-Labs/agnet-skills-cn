@@ -1,6 +1,5 @@
 ---
 name: hping3
-name_ar: "hping3"
 description: >-
   Craft custom TCP/UDP/ICMP packets with hping3. Use when a user asks to test
   firewall rules, probe services with non-default flags, measure RTT to a TCP
@@ -12,7 +11,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - hping3
   - packet-crafting
@@ -23,15 +21,11 @@ examples:
   - Use hping3 for this task
   - Help me apply hping3 to my current project
 name_zh: "hping3 数据包构造"
-description_ar: "اصنع حزم TCP/UDP/ICMP مخصصة بـ hping3. استخدمه عندما يطلب المستخدم اختبار قواعد جدار الحماية، أو فحص الخدمات بأعلام غير افتراضية، أو قياس RTT إلى منفذ TCP، أو رسم المنافذ المفتوحة خلف مضيف يحجب ICMP، أو محاكاة أنماط الحزم لاستكشاف أخطاء الشبكة على أنظمة يتحكم بها."
 description_zh: >-
   hping3 是命令行 TCP/IP 数据包构造工具，可发送自定义标志位和载荷的 TCP、UDP、ICMP 数据包，用于测试防火墙规则、探测过滤 ICMP 的主机端口和精确测量 RTT。
 examples_zh:
   - "用 hping3 测试新加的防火墙规则是否按预期放行"
   - "对这台屏蔽 ICMP 的服务器扫描开放端口并测量 TCP RTT"
-examples_ar:
-  - "استخدم hping3 لهذه المهمة"
-  - "ساعدني في تطبيق hping3 على مشروعي الحالي"
 ---
 
 # hping3

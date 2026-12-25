@@ -1,6 +1,5 @@
 ---
 name: "ieee-transactions-on-information-theory"
-name_ar: "مجلة IEEE Transactions on Information Theory"
 description: >-
   Use when targeting IEEE Transactions on Information Theory or deciding whether an information-theory manuscript fits this venue. Encodes the journal's fit, the theorem-driven achievability-and-converse bar, proof rigor, the paper-vs-correspondence framing, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ieee
   - transactions
@@ -19,14 +17,10 @@ examples:
   - Use ieee transactions on information theory for this task
   - Help me apply ieee transactions on information theory to my current project
 name_zh: "《IEEE Transactions on Information Theory》期刊匹配"
-description_ar: "استخدمه عند الاستهداف لمجلة IEEE Transactions on Information Theory أو عند تحديد ما إذا كانت مخطوطة نظرية معلومات تناسب هذه المنصة. يرمّز ملاءمة المجلة، ومعيار القابلية للتحقيق والعكس المدفوع بالنظرية، وصرامة الإثبات، وتأطير الورقة مقابل المراسلة، وأسلوب المجلة، وإعادة فحص التقديم الرسمي، وتقديرات الرفض المكتبي."
 description_zh: "评估信息论论文是否适合投 IEEE 信息论汇刊，要求以完整证明的定理为核心（如可达性与逆定理匹配、新界或极限刻画），并区分常规长文与 Correspondence 的定位。"
 examples_zh:
   - "我的信道容量论文适合投 IEEE Transactions on Information Theory 吗？"
   - "这篇稀疏恢复论文该按信息论汇刊的 regular paper 还是 correspondence 来写？"
-examples_ar:
-  - "استخدم مجلة IEEE Transactions on Information Theory لهذه المهمة"
-  - "ساعدني في تطبيق مجلة IEEE Transactions on Information Theory على مشروعي الحالي"
 ---
 
 # IEEE Transactions on Information Theory (ieee-transactions-on-information-theory)

@@ -1,6 +1,5 @@
 ---
 name: "jms-workflow"
-name_ar: "سير العمل — JMS"
 description: >-
   Use when deciding which jms-* sub-skill to invoke next, or when sequencing manuscript work from topic through rebuttal for a Journal of Management Studies (JMS) submission. Routes — it does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jms
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use jms workflow for this task
   - Help me apply jms workflow to my current project
 name_zh: "《Journal of Management Studies》项目流程"
-description_ar: "استخدمها عند تقرير مهارة jms-* الفرعية التي تستدعيها تاليًا، أو عند ترتيب عمل المخطوطة من الموضوع حتى الرد على المحكمين لتقديم إلى Journal of Management Studies (JMS). توجّه — ولا تحل محل — المهارات المتخصصة."
 description_zh: "顺着《Journal of Management Studies》（JMS）的投稿周期判断下一步该用哪个 jms-* 子技能，按选题、理论、方法、分析、图表、写作、投稿到审稿回复的顺序提供路由，本身不代替专用技能。"
 examples_zh:
   - "我的 JMS 稿件理论框架搭好了，下一步该做方法还是先写文献定位？"
   - "帮我把这篇 JMS 论文从选题到返修的子技能使用顺序理出来"
-examples_ar:
-  - "استخدم سير العمل — JMS لهذه المهمة"
-  - "ساعدني في تطبيق سير العمل — JMS على مشروعي الحالي"
 ---
 
 # JMS Workflow Router (jms-workflow)

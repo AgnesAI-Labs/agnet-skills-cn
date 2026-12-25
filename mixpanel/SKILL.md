@@ -1,6 +1,5 @@
 ---
 name: mixpanel
-name_ar: "Mixpanel"
 description: >-
   Mixpanel is a product analytics service for tracking events, building funnels
   and retention reports, and segmenting users. Use when a user asks to add
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - mixpanel
   - analytics
@@ -24,15 +22,11 @@ examples:
   - Use mixpanel for this task
   - Help me apply mixpanel to my current project
 name_zh: "Mixpanel 产品分析"
-description_ar: "Mixpanel خدمة تحليلات منتجات لتتبع الأحداث وبناء قمع التحويل وتقارير الاحتفاظ وتقسيم المستخدمين. استخدمه عندما يطلب المستخدم إضافة تتبع Mixpanel إلى تطبيق ويب، أو إرسال أحداث من جانب الخادم من Node.js أو Python، أو تعريف المستخدمين، أو إعداد تحليلات المجموعات على مستوى الشركة، أو استيراد أحداث تاريخية، أو سحب البيانات عبر Query وExport APIs."
 description_zh: >-
   Mixpanel 产品分析服务的使用，涵盖浏览器与服务器端事件埋点、用户识别、企业级分组分析、历史数据导入以及 Query 和 Export API 取数。
 examples_zh:
   - "给 Web 应用接入 Mixpanel 埋点，追踪注册转化漏斗"
   - "用 Mixpanel 导出 API 拉取上周每天的注册用户数"
-examples_ar:
-  - "استخدم Mixpanel لهذه المهمة"
-  - "ساعدني في تطبيق Mixpanel على مشروعي الحالي"
 ---
 
 # Mixpanel

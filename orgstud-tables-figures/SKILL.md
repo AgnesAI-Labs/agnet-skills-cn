@@ -1,6 +1,5 @@
 ---
 name: "orgstud-tables-figures"
-name_ar: "جداول وأشكال OrgStud"
 description: >-
   Use when building the exhibits for an Organization Studies (OS) manuscript — data structures, process-model figures, evidence tables, and (for quantitative work) results tables. Designs exhibits that make the inference auditable; it does not run the analysis (see orgstud-data-analysis).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - orgstud
   - tables
@@ -18,14 +16,10 @@ examples:
   - Use orgstud tables figures for this task
   - Help me apply orgstud tables figures to my current project
 name_zh: "《Organization Studies》图表制作"
-description_ar: "استخدمه عند بناء المعروضات لمخطوطة Organization Studies (OS) — هياكل البيانات، وأشكال نماذج العمليات، وجداول الأدلة، و(للعمل الكمي) جداول النتائج. يصمم معروضات تجعل الاستدلال قابلًا للتدقيق؛ ولا يشغّل التحليل (راجع orgstud-data-analysis)."
 description_zh: "为《Organization Studies》（OS）稿件设计承担论证可审计性的图表与呈现：质性研究的数据结构图、过程模型图、证据表，以及定量研究的结果表，让审稿人能从图表追溯到数据到理论的推断。"
 examples_zh:
   - "我的质性论文引文都散在正文里，帮我设计一套数据结构图和证据表"
   - "给这篇 Organization Studies 的过程研究画一张过程模型图，并检查现有的结果表"
-examples_ar:
-  - "استخدم جداول وأشكال OrgStud لهذه المهمة"
-  - "ساعدني في تطبيق جداول وأشكال OrgStud على مشروعي الحالي"
 ---
 
 # Tables & Figures (orgstud-tables-figures)

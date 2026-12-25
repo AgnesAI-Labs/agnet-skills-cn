@@ -1,6 +1,5 @@
 ---
 name: opentofu
-name_ar: "OpenTofu"
 description: >-
   OpenTofu is the open-source (MPL-2.0, Linux Foundation) fork of Terraform: it
   provisions cloud infrastructure from HCL files with the `tofu` command and
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - opentofu
   - iac
@@ -25,15 +23,11 @@ examples:
   - Use opentofu for this task
   - Help me apply opentofu to my current project
 name_zh: "OpenTofu 基础设施管理"
-description_ar: "OpenTofu هو التفرع مفتوح المصدر (MPL-2.0، Linux Foundation) من Terraform: يهيّئ البنية التحتية السحابية من ملفات HCL بالأمر `tofu` ويقرأ إعدادات Terraform والمزودين والحالة القائمة. استخدمه عندما يطلب المستخدم «إعداد OpenTofu» أو «الترحيل من Terraform إلى OpenTofu» أو «تشفير حالة Terraform» أو «كتابة وحدة tofu» أو «إضافة اختبارات إلى شيفرة البنية التحتية» أو «تخزين الحالة في S3 مع القفل»."
 description_zh: >-
   OpenTofu 是 Terraform 的开源分支，通过 tofu 命令用 HCL 文件配置云基础设施，兼容现有 Terraform 配置、Provider 和状态，并额外支持状态文件加密、测试和远程状态锁定。
 examples_zh:
   - "把现有的 Terraform 项目迁移到 OpenTofu，并加密 state 文件"
   - "给这套 OpenTofu 模块加上测试和 CI 校验"
-examples_ar:
-  - "استخدم OpenTofu لهذه المهمة"
-  - "ساعدني في تطبيق OpenTofu على مشروعي الحالي"
 ---
 
 # OpenTofu

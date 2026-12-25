@@ -1,6 +1,5 @@
 ---
 name: "tar-topic-selection"
-name_ar: "اختيار موضوع TAR"
 description: >-
   Use when choosing or sharpening a research question for a The Accounting Review (TAR) manuscript — testing whether the question is contribution-driven, identifiable with accounting data, and a fit for TAR versus JAR/JAE or a specialist AAA section journal. Selects and scopes the question; it does not build the model (tar-theory-development) or design identification (tar-methods).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - tar
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use tar topic selection for this task
   - Help me apply tar topic selection to my current project
 name_zh: "《The Accounting Review》选题定位"
-description_ar: "استخدمه عند اختيار أو شحذ سؤال بحثي لمخطوطة The Accounting Review (TAR) — اختبار ما إذا كان السؤال مدفوعًا بالمساهمة، وقابلًا للتعريف ببيانات محاسبية، ويناسب TAR مقابل JAR/JAE أو مجلة قسم متخصصة في AAA. يختار السؤال ويحدد نطاقه؛ ولا يبني النموذج (tar-theory-development) أو يصمّم التعريف (tar-methods)."
 description_zh: "为《The Accounting Review》（TAR）稿件选择并打磨研究问题：判断问题是否由贡献驱动、能否用会计数据识别，以及更适合 TAR 还是 JAR、JAE 或 AAA 分会专刊，可基于 Compustat、CRSP、Audit Analytics、EDGAR 数据与制度冲击找可发表选题。"
 examples_zh:
   - "我手上有 Compustat 和 EDGAR 数据，帮我想一个能投 TAR 的会计学研究问题"
   - "这个监管冲击选题适合投 TAR 还是 JAR，帮我判断并重新定位成会计学问题"
-examples_ar:
-  - "استخدم اختيار موضوع TAR لهذه المهمة"
-  - "ساعدني في تطبيق اختيار موضوع TAR على مشروعي الحالي"
 ---
 
 # Topic Selection & TAR Fit (tar-topic-selection)

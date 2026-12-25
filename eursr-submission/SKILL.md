@@ -1,6 +1,5 @@
 ---
 name: "eursr-submission"
-name_ar: "تقديم مخطوطة ESR"
 description: >-
   Use when running the final pre-submission preflight for the European Sociological Review (ESR) via ScholarOne Manuscripts — anonymous-manuscript preparation, word/abstract caps, OUP author-date style, the Data Availability Statement, and replication-package readiness. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - eursr
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use eursr submission for this task
   - Help me apply eursr submission to my current project
 name_zh: "《European Sociological Review》投稿检查"
-description_ar: "يُستخدم عند إجراء الفحص النهائي قبل التقديم لمجلة European Sociological Review (ESR) عبر ScholarOne Manuscripts — إعداد المخطوطة المجهولة، وحدود الكلمات/الملخص، ونمط OUP للمؤلف-التأريخ، وبيان توفر البيانات، وجاهزية حزمة التكرار. فحوصات نهائية؛ ولا يصوغ المحتوى."
 description_zh: "通过 ScholarOne Manuscripts 提交 ESR 前的最终核查：匿名稿准备、字数与摘要上限、牛津大学出版社作者-年份引文体例、数据可用性声明和复现包就绪情况。"
 examples_zh:
   - "明天要交 ESR 了，帮我检查匿名稿和字数上限"
   - "ESR 的 Data Availability Statement 该怎么准备？"
-examples_ar:
-  - "استخدم تقديم مخطوطة ESR لهذه المهمة"
-  - "ساعدني في تطبيق تقديم مخطوطة ESR على مشروعي الحالي"
 ---
 
 # Submission Preflight (eursr-submission)

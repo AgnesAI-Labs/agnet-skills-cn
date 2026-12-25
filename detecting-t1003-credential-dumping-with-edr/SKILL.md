@@ -1,6 +1,5 @@
 ---
 name: "detecting-t1003-credential-dumping-with-edr"
-name_ar: "كشف تفريغ بيانات الاعتماد T1003 بـ EDR"
 description: >-
   Detect OS credential dumping (MITRE T1003) targeting LSASS memory, the SAM database, NTDS.dit, and cached credentials by correlating EDR telemetry, Sysmon process-access events, and Windows security event logs. Use when hunting for Mimikatz-style credential theft, triaging an EDR alert on LSASS access, or scoping an incident after suspected credential dumping.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - t1003
   - credential
@@ -19,14 +17,10 @@ examples:
   - Use detecting t1003 credential dumping with edr for this task
   - Help me apply detecting t1003 credential dumping with edr to my current project
 name_zh: "EDR 凭据转储检测（T1003）"
-description_ar: "اكتشف تفريغ بيانات اعتماد نظام التشغيل (MITRE T1003) الذي يستهدف ذاكرة LSASS، وقاعدة بيانات SAM، وNTDS.dit، وبيانات الاعتماد المخزّنة مؤقتًا بربط بيانات EDR، وأحداث وصول العمليات في Sysmon، وسجلات أحداث أمان Windows. استخدمها عند البحث عن سرقة بيانات اعتماد بأسلوب Mimikatz، أو فرز تنبيه EDR حول الوصول إلى LSASS، أو تحديد نطاق حادث بعد تفريغ مشتبه به لبيانات الاعتماد."
 description_zh: "关联 EDR 遥测、Sysmon 进程访问事件和 Windows 安全日志，检测针对 LSASS 内存、SAM 数据库、NTDS.dit 和缓存凭据的操作系统凭据转储（MITRE T1003），适用于 Mimikatz 类窃取狩猎和 EDR 告警分诊。"
 examples_zh:
   - "EDR 报了一个 LSASS 内存访问告警，帮我判断是不是凭据转储"
   - "关联 Sysmon 进程访问事件，排查哪些主机在做 Mimikatz 式盗取"
-examples_ar:
-  - "استخدم كشف تفريغ بيانات الاعتماد T1003 بـ EDR لهذه المهمة"
-  - "ساعدني في تطبيق كشف تفريغ بيانات الاعتماد T1003 بـ EDR على مشروعي الحالي"
 ---
 
 # Detecting T1003 Credential Dumping with EDR

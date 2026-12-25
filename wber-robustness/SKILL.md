@@ -1,6 +1,5 @@
 ---
 name: "wber-robustness"
-name_ar: "اختبارات المتانة في WBER"
 description: >-
   Use when results for a The World Bank Economic Review (WBER) manuscript may be sensitive to specification, sample, measurement, or inference choices — and you need a threat-organized robustness plan rather than an appendix dump. Organizes checks by identifying threat and by data-quality risks specific to developing-country data; it does not run the estimation.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - wber
   - robustness
@@ -17,14 +15,10 @@ examples:
   - Use wber robustness for this task
   - Help me apply wber robustness to my current project
 name_zh: "《The World Bank Economic Review》稳健性检验"
-description_ar: "يُستخدم عندما قد تكون نتائج مخطوطة في The World Bank Economic Review (WBER) حسّاسة لخيارات المواصفة أو العيّنة أو القياس أو الاستدلال — وتحتاج إلى خطة متانة منظّمة حسب التهديدات بدل تكديس ملحق. ينظّم الفحوص حسب التهديد التعريفي وحسب مخاطر جودة البيانات الخاصة ببيانات الدول النامية؛ ولا يجري التقدير."
 description_zh: "当 WBER 稿件的主结果可能随设定、样本、测量或推断方式变化时，按威胁类型组织稳健性检验计划而不是堆附录：围绕识别威胁和发展中国家数据特有的数据质量风险安排检查，不代跑计量估计。"
 examples_zh:
   - "帮我按识别威胁给 WBER 论文设计一套有逻辑的稳健性检验，而不是堆附录清单"
   - "主结果在换样本后变了，该补哪些稳健性检验才能回应审稿人？"
-examples_ar:
-  - "استخدم اختبارات المتانة في WBER لهذه المهمة"
-  - "ساعدني في تطبيق اختبارات المتانة في WBER على مشروعي الحالي"
 ---
 
 # Robustness Strategy (wber-robustness)

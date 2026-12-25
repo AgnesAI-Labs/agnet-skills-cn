@@ -1,6 +1,5 @@
 ---
 name: chromadb
-name_ar: "ChromaDB"
 description: >-
   Assists with storing, searching, and managing vector embeddings using
   ChromaDB. Use when building RAG pipelines, semantic search engines, or
@@ -12,7 +11,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - chromadb
   - vector-database
@@ -23,15 +21,11 @@ examples:
   - Use chromadb for this task
   - Help me apply chromadb to my current project
 name_zh: "ChromaDB 向量检索"
-description_ar: "يساعد في تخزين تضمينات المتجهات والبحث فيها وإدارتها باستخدام ChromaDB. تُستخدم عند بناء خطوط أنابيب RAG أو محركات البحث الدلالي أو أنظمة التوصية. كلمات التفعيل: chromadb، chroma، vector database، embeddings، semantic search، similarity search، vector store، rag."
 description_zh: >-
   使用 ChromaDB 的 Python 或 JavaScript 客户端存储、检索和管理向量嵌入，支持元数据过滤和本地持久化，适合构建语义搜索和 RAG 管线。
 examples_zh:
   - "用 ChromaDB 写一个带元数据过滤的语义搜索示例"
   - "帮我把现有文档入库到 ChromaDB 并实现增量更新"
-examples_ar:
-  - "استخدم ChromaDB لهذه المهمة"
-  - "ساعدني في تطبيق ChromaDB على مشروعي الحالي"
 ---
 
 # ChromaDB

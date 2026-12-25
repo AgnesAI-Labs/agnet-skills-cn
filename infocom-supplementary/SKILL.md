@@ -1,6 +1,5 @@
 ---
 name: "infocom-supplementary"
-name_ar: "الملاحق التكميلية لـ IEEE INFOCOM"
 description: >-
   Use when deciding what fits inside an IEEE INFOCOM paper's tight IEEEtran budget, covering the rule that appendices count toward the nine pages of text, the absence of a separate supplementary channel at review time, double-blind handling of any released material, and how to split an analytical or systems networking paper between the body and an optional external release.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - infocom
   - supplementary
@@ -17,14 +15,10 @@ examples:
   - Use infocom supplementary for this task
   - Help me apply infocom supplementary to my current project
 name_zh: "INFOCOM 补充材料"
-description_ar: "يُستخدم عند تقرير ما يناسب ميزانية IEEEtran الضيقة لبحث IEEE INFOCOM، ويغطي قاعدة احتساب الملاحق ضمن صفحات النص التسع، وغياب قناة تكميلية منفصلة وقت المراجعة، والتعامل مزدوج التعمية مع أي مواد منشورة، وكيفية تقسيم بحث شبكات تحليلي أو أنظمة بين المتن وإصدار خارجي اختياري."
 description_zh: "在 IEEE INFOCOM 紧凑的 IEEEtran 篇幅内分配内容：附录计入九页正文预算、评审期没有单独补充材料通道、外部分享材料需保持双盲，并决定解析或系统论文哪些内容留在正文、哪些放到可选外部发布。"
 examples_zh:
   - "INFOCOM 的附录算进九页正文吗？我的实验细节该放正文还是外部链接？"
   - "评审期不能单独传补充材料，我的 INFOCOM 论文该怎么拆分正文和发布材料？"
-examples_ar:
-  - "استخدم الملاحق التكميلية لـ IEEE INFOCOM لهذه المهمة"
-  - "ساعدني في تطبيق الملاحق التكميلية لـ IEEE INFOCOM على مشروعي الحالي"
 ---
 
 # INFOCOM Supplementary

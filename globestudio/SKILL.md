@@ -1,23 +1,17 @@
 ---
 name: globestudio
-name_ar: "Globestudio"
 name_zh: "点阵地球可视化"
-description_ar: "ينشئ الخرائط العالمية المنقطة والكرات الأرضية ثلاثية الأبعاد المتحركة ويحررها ويضمّنها باستخدام Globestudio (globestudio.app)، وهو استوديو مجاني مفتوح المصدر يتضمن 21 مظهرًا. استخدمه عندما يريد المستخدم خريطة منقطة أو كرة أرضية منقطة أو ثلاثية الأبعاد أو أرضًا دوارة أو خريطة عالم بأسلوب مميز لقسم البطل في موقع أو خلفية أو شريحة أو منشور اجتماعي أو فيديو؛ أو عندما يلصق رابط globestudio.app أو إعداد ?c=؛ أو عندما يستخدم الكود @globestudio/react أو @globestudio/element أو مكوّن globe-studio أو globestudio.app/embed. استخدمه أيضًا لإبراز دولة أو قارة أو منطقة، ورسم النقاط والأقواس، ومطابقة ألوان العلامة التجارية، أو إعداد تصديرات PNG أو SVG أو GLB أو MP4 أو WebM أو GIF. ليس للخرائط المبلطة التفاعلية أو التوجيه أو الترميز الجغرافي أو تحليل GIS (Mapbox وMapLibre وdeck.gl) أو للرسوم البيانية العادية."
 description: "Creates, edits and embeds dotted world maps and animated 3D globes with Globestudio (globestudio.app), a free open source studio with 21 looks. Use when the user wants a dotted map, a dotted or 3D globe, a spinning earth or a stylized world map for a website hero, background, slide, social post or video; when they paste a globestudio.app link or a ?c= config; or when code uses @globestudio/react, @globestudio/element, the globe-studio web component or globestudio.app/embed. Also use it to highlight a country, continent or region, plot points and arcs, match brand colors, or prepare PNG, SVG, GLB, MP4, WebM or GIF exports. Not for interactive tiled maps, routing, geocoding or GIS analysis (Mapbox, MapLibre, deck.gl), or for ordinary charts."
 description_zh: "用 Globestudio 创建、编辑和嵌入点阵世界地图与动画 3D 地球：21 种外观、高亮国家、描点画弧、匹配品牌色，导出 PNG/SVG/GLB/MP4/GIF，适合网站 hero、背景、幻灯片与视频。需要点阵地图或 3D 地球时使用；交互式瓦片地图不适用。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 examples:
   - "Make a dotted globe for our hero section"
   - "Highlight Japan and the US on the map"
 examples_zh:
   - "给首屏做一个点阵地球"
   - "在地图上高亮日本和美国"
-examples_ar:
-  - "أنشئ كرة أرضية منقطة لقسم البطل لدينا"
-  - "أبرز اليابان والولايات المتحدة على الخريطة"
 author: alevizio
 version: 1.1.4
 tags:

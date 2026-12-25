@@ -1,6 +1,5 @@
 ---
 name: aceternity-ui
-name_ar: "Aceternity UI"
 description: >-
   Aceternity UI is a collection of animated React components (3D cards,
   spotlight, background beams, moving borders, wavy backgrounds) built with
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - aceternity-ui
   - react
@@ -25,15 +23,11 @@ examples:
   - Use aceternity ui for this task
   - Help me apply aceternity ui to my current project
 name_zh: "Aceternity UI 动效组件"
-description_ar: "Aceternity UI مجموعة من مكوّنات React المتحركة (بطاقات ثلاثية الأبعاد، ضوء كشّاف، أشعة خلفية، حدود متحركة، خلفيات متموّجة) مبنية بـ Tailwind CSS ومكتبة motion، وتُثبَّت في مشروعك كمصدر عبر shadcn CLI. يُستخدم عندما يطلب أحد «قسم بطل متحرك» أو «بطاقة إمالة ثلاثية الأبعاد» أو «تأثير ضوء كشّاف» أو «زر بحد متحرك» أو «مكوّن Aceternity» أو «خلفية متوهجة» في تطبيق React أو Next.js."
 description_zh: >-
   Aceternity UI 是用 Tailwind CSS 和 motion 库构建的动画 React 组件集合，如 3D 卡片、聚光灯、背景光束、移动边框等，可通过 shadcn CLI 以源码形式装入项目，适用于 React 与 Next.js 动效页面。
 examples_zh:
   - "用 Aceternity UI 做一个带背景光束和聚光灯效果的首页 hero 区域"
   - "给定价卡片加上鼠标悬停时的 3D 倾斜动效"
-examples_ar:
-  - "استخدم Aceternity UI لهذه المهمة"
-  - "ساعدني في تطبيق Aceternity UI على مشروعي الحالي"
 ---
 
 # Aceternity UI

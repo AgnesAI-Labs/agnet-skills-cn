@@ -1,6 +1,5 @@
 ---
 name: csv-excel-merger
-name_ar: "دمج CSV وExcel"
 description: >-
   Merges, appends, joins, and deduplicates multiple CSV, TSV, and Excel files
   (including multi-sheet workbooks) with pandas - mapping mismatched column
@@ -16,7 +15,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - csv
   - excel
@@ -25,15 +23,11 @@ examples:
   - Use csv excel merger for this task
   - Help me apply csv excel merger to my current project
 name_zh: "CSV 与 Excel 合并清洗"
-description_ar: "يدمج ويضيف ويصل ويحذف تكرار ملفات CSV وTSV وExcel متعددة (بما في ذلك مصنفات متعددة الأوراق) باستخدام pandas — يطابق أسماء الأعمدة غير المتوافقة في مخطط واحد، ويوحّد المفاتيح، ويحل القيم المتعارضة، ويتتبع الملف الذي جاء منه كل صف، ويتحقق من حساب الصفوف. استخدمه عندما يريد المستخدم تجميع جداول بيانات أو تصديرات، أو تكديس ملفات شهرية، أو توحيد قوائم جهات اتصال أو عملاء محتملين، أو وصل ورقتين بأسلوب VLOOKUP على ID أو بريد إلكتروني، أو إزالة تكرار سجلات عبر المصادر، حتى لو قال فقط «ضع هذه معاً» أو «نظّف هذه القوائم في واحدة»."
 description_zh: >-
   用 pandas 合并、追加、关联和去重多个 CSV、TSV 和 Excel 文件（含多工作表），统一不一致的列名、规范化键、处理冲突值、记录每行来源并核对行数。
 examples_zh:
   - "把这一年的 12 份月度销售 CSV 合并成一个文件并去重，保留来源月份"
   - "按邮箱字段把客户表和订单表关联起来，顺便统一两边不一致的列名"
-examples_ar:
-  - "استخدم دمج CSV وExcel لهذه المهمة"
-  - "ساعدني في تطبيق دمج CSV وExcel على مشروعي الحالي"
 ---
 
 # CSV/Excel Merger

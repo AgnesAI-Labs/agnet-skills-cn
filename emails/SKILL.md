@@ -1,23 +1,17 @@
 ---
 name: emails
-name_ar: "تسلسلات البريد"
 name_zh: "邮件序列设计"
-description_ar: "استخدمها عندما يريد المستخدم إنشاء أو تحسين تسلسلات بريد تلقائية، أو يسأل ماذا يرسل، أو متى، أو ما إذا كانت رسالة أو تدفق يعمل: تدفقات الترحيب والإعداد والرعاية والاستعادة. بلا سمات AI مثل «it's not X, it's Y» أو قوائم «no X, no Y, no Z» أو أسطر موضوع «Re:» مزيفة. للتواصل البارد، انظر cold-email. لإعداد التطبيق، انظر onboarding. للرسائل النصية، انظر sms."
 description: "When the user wants to create or improve automated email sequences, or asks what to send, when, or whether an email or flow is working: welcome, onboarding, nurture, and win-back flows. No AI tells like 'it's not X, it's Y', 'no X, no Y, no Z' lists, or fake 'Re:' subject lines. For cold outreach, see cold-email. For in-app onboarding, see onboarding. For texts, see sms."
 description_zh: "创建和改进自动化邮件序列：欢迎、新手引导、培育与挽回流程，回答发什么、何时发、效果好不好；杜绝 AI 腔和假的 Re: 主题行。做邮件自动化时使用；冷外联走 cold-email。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 examples:
   - "Design a welcome email sequence"
   - "Why is our nurture flow not converting?"
 examples_zh:
   - "设计一套欢迎邮件序列"
   - "我们的培育邮件为什么没转化？"
-examples_ar:
-  - "صمّم تسلسل بريد ترحيبي"
-  - "لماذا لا يحقق تدفق الرعاية لدينا تحويلات؟"
 author: Corey Haines
 version: 2.1.9
 tags:

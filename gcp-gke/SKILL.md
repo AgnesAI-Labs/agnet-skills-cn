@@ -1,6 +1,5 @@
 ---
 name: gcp-gke
-name_ar: "عناقيد GKE على Google Cloud"
 description: |-
   Provision and operate production-ready Google Kubernetes Engine (GKE)
   clusters using Autopilot as the golden path. Covers Autopilot vs Standard,
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - gcp
   - gke
@@ -24,15 +22,11 @@ examples:
   - Use gcp gke for this task
   - Help me apply gcp gke to my current project
 name_zh: "GKE Kubernetes 集群运维"
-description_ar: "توفير وتشغيل عناقيد Google Kubernetes Engine (GKE) الجاهزة للإنتاج باستخدام Autopilot كالمسار الذهبي. يغطي Autopilot مقابل Standard، والعناقيد الخاصة، وWorkload Identity، والتوسع التلقائي، ومجموعات عقد GPU/TPU لاستدلال الذكاء الاصطناعي، وتحسين التكلفة باستخدام Spot VMs، والمراقبة عبر Managed Prometheus."
 description_zh: >-
   创建和运维生产级 Google Kubernetes Engine 集群，优先使用 Autopilot，覆盖私有集群、Workload Identity、自动扩缩、GPU/TPU 节点池和成本优化。
 examples_zh:
   - "帮我用 Autopilot 建一个生产 GKE 私有集群并配置 Workload Identity"
   - "在 Spot L4 节点上部署一个 vLLM 推理服务，顺便开启托管 Prometheus 监控"
-examples_ar:
-  - "استخدم عناقيد GKE على Google Cloud لهذه المهمة"
-  - "ساعدني في تطبيق عناقيد GKE على Google Cloud على مشروعي الحالي"
 ---
 
 # GCP Google Kubernetes Engine (GKE)

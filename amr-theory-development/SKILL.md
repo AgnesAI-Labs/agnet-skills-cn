@@ -1,6 +1,5 @@
 ---
 name: "amr-theory-development"
-name_ar: "تطوير النظرية AMR"
 description: >-
   Use when building the actual theory for an Academy of Management Review (AMR) manuscript — turning a positioned puzzle into defined constructs, explicit relationships, propositions, and boundary conditions. Constructs the theory; it does NOT stress-test the argument's logic (that is amr-data-analysis) or design any data collection (AMR has none).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - amr
   - theory
@@ -18,14 +16,10 @@ examples:
   - Use amr theory development for this task
   - Help me apply amr theory development to my current project
 name_zh: "《Academy of Management Review》理论构建"
-description_ar: "يُستخدم عند بناء النظرية الفعلية لمخطوطة Academy of Management Review (AMR) — تحويل لغز محدّد الموقع إلى مفاهيم معرّفة، وعلاقات صريحة، وقضايا، وشروط حدود. يبني النظرية؛ ولا يجهد منطق الحجة (amr-data-analysis) أو يصمّم أي جمع بيانات (لا تملك AMR أيًا)."
 description_zh: "为 AMR 稿件构建核心理论，把已定位的困惑转化为清晰定义的构念、关系、命题和边界条件，按严谨的构建顺序展开；不做逻辑压力测试也不设计数据收集。"
 examples_zh:
   - "困惑和对话都定好了，帮我按 AMR 的要求构建构念、关系和命题"
   - "我的命题底下没有定义清楚的构念，帮我补齐理论构建"
-examples_ar:
-  - "استخدم تطوير النظرية AMR لهذه المهمة"
-  - "ساعدني في تطبيق تطوير النظرية AMR على مشروعي الحالي"
 ---
 
 # Theory Development: Constructs, Relationships, Propositions (amr-theory-development)

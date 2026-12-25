@@ -1,23 +1,17 @@
 ---
 name: acreadiness-generate-instructions
-name_ar: "توليد تعليمات الوكلاء"
 name_zh: "生成智能体指令"
-description_ar: "يولّد ملفات تعليمات وكلاء الذكاء الاصطناعي المخصصة عبر أمر AgentRC instructions. ينتج .github/copilot-instructions.md (افتراضي، ويوصى به لـ Copilot في VS Code) إضافةً إلى ملفات .instructions.md اختيارية لكل منطقة بنطاقات applyTo للمستودعات الأحادية (monorepos). يُستخدم بعد تشغيل /acreadiness-assess لسد الفجوات في ركيزة أدوات الذكاء الاصطناعي."
 description: Generate tailored AI agent instruction files via AgentRC instructions command. Produces .github/copilot-instructions.md (default, recommended for Copilot in VS Code) plus optional per-area .instructions.md files with applyTo globs for monorepos. Use after running /acreadiness-assess to close gaps in the AI Tooling pillar.
 description_zh: "通过 AgentRC 命令生成定制的 AI 代理指令文件，默认生成 .github/copilot-instructions.md，还可按目录生成带 applyTo 通配的 .instructions.md。在完成就绪度评估后补齐 AI 工具化短板时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Generate copilot-instructions.md for this repo"
   - "Refresh the AI agent instructions here"
 examples_zh:
   - "给这个仓库生成 copilot-instructions.md"
   - "重新生成这里的智能体指令文件"
-examples_ar:
-  - "ولّد ملف copilot-instructions.md لهذا المستودع"
-  - "حدّث تعليمات وكلاء الذكاء الاصطناعي هنا"
 author: GitHub
 version: 1.0.0
 tags:

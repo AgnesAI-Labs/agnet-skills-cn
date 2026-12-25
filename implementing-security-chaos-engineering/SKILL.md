@@ -1,6 +1,5 @@
 ---
 name: "implementing-security-chaos-engineering"
-name_ar: "هندسة الفوضى الأمنية"
 description: >-
   'Implements security chaos engineering experiments that deliberately disable or degrade security controls to verify detection and response capabilities. Tests WAF bypass, firewall rule removal, log pipeline disruption, and EDR disablement scenarios using boto3 and subprocess. Use when validating SOC detection coverage and resilience. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - security
   - chaos
@@ -18,14 +16,10 @@ examples:
   - Use implementing security chaos engineering for this task
   - Help me apply implementing security chaos engineering to my current project
 name_zh: "安全混沌工程实验"
-description_ar: "ينفذ تجارب هندسة الفوضى الأمنية التي تعطل أو تضعف ضوابط الأمان عن قصد للتحقق من قدرات الكشف والاستجابة. يختبر تجاوز WAF وإزالة قواعد الجدار الناري وتعطيل خط أنابيب السجلات وتعطيل EDR باستخدام boto3 وsubprocess. يُستخدم عند التحقق من تغطية الكشف ومرونة SOC."
 description_zh: "设计并执行刻意停用或降级安全控制的安全混沌实验，例如临时放开安全组、移除防火墙规则、破坏日志管道或禁用 EDR，用 boto3 和子进程脚本验证 SOC 的检测、告警和响应能力是否可靠。"
 examples_zh:
   - "临时在 AWS 安全组开放 22 端口，验证 GuardDuty 和 Config 会不会在 SLA 内告警"
   - "设计一组安全混沌实验，验证 CloudTrail 被关闭时 SOC 能不能发现"
-examples_ar:
-  - "استخدم هندسة الفوضى الأمنية لهذه المهمة"
-  - "ساعدني في تطبيق هندسة الفوضى الأمنية على مشروعي الحالي"
 ---
 
 # Implementing Security Chaos Engineering

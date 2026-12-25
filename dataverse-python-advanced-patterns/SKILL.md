@@ -1,23 +1,17 @@
 ---
 name: dataverse-python-advanced-patterns
-name_ar: "أنماط Dataverse المتقدمة بـ Python"
 name_zh: "Dataverse 进阶 Python"
-description_ar: "أنشئ كودًا إنتاجيًا لـ Dataverse SDK باستخدام أنماط متقدمة ومعالجة أخطاء وتقنيات تحسين."
 description: Generate production code for Dataverse SDK using advanced patterns, error handling, and optimization techniques.
 description_zh: "用 Dataverse SDK for Python 的高级模式生成生产代码：错误处理与瞬态重试退避、批量操作、分页与性能优化。写生产级 Dataverse 集成时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Add retry logic for transient Dataverse errors"
   - "Bulk update thousands of records efficiently"
 examples_zh:
   - "给 Dataverse 的瞬态错误加重试退避"
   - "高效地批量更新上千条记录"
-examples_ar:
-  - "أضف منطق إعادة المحاولة لأخطاء Dataverse المؤقتة"
-  - "حدّث آلاف السجلات دفعة واحدة بكفاءة"
 author: GitHub
 version: 1.0.0
 tags:

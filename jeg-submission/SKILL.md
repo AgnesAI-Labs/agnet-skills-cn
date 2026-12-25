@@ -1,6 +1,5 @@
 ---
 name: "jeg-submission"
-name_ar: "التقديم — JEG"
 description: >-
   Use when running the final Journal of Economic Growth submission preflight through Springer Nature, including abstract length, title-page metadata, LaTeX or Word source files, declarations, data availability, and Open Choice fee checks.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jeg
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use jeg submission for this task
   - Help me apply jeg submission to my current project
 name_zh: "《Journal of Economic Growth》投稿检查"
-description_ar: "استخدمها عند إجراء الفحص النهائي قبل التقديم إلى Journal of Economic Growth عبر Springer Nature، بما في ذلك طول الملخص، وبيانات الصفحة الأولى، وملفات مصدر LaTeX أو Word، والإقرارات، وتوفر البيانات، وفحوص رسوم Open Choice."
 description_zh: "经由 Springer Nature 提交《Journal of Economic Growth》前的终检：150–250 词摘要、标题页信息与 ORCID、LaTeX 或 Word 源文件、声明、数据可得性、LLM 使用披露和 Open Choice 费用。"
 examples_zh:
   - "这周要投 JEG，帮我按 Springer Nature 要求逐项检查稿件文件"
   - "帮我核对 JEG 投稿的摘要长度、关键词、JEL 代码和声明是否齐全"
-examples_ar:
-  - "استخدم التقديم — JEG لهذه المهمة"
-  - "ساعدني في تطبيق التقديم — JEG على مشروعي الحالي"
 ---
 
 # Submission Preflight (jeg-submission)

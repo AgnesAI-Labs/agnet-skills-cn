@@ -1,6 +1,5 @@
 ---
 name: linkedin-authority-builder
-name_ar: "بناء الحضور القيادي على LinkedIn"
 description: >-
   Build a LinkedIn content system for thought leadership. Use when someone needs
   to establish authority, attract inbound leads, or build a consistent content
@@ -11,7 +10,6 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - linkedin
   - authority
@@ -20,15 +18,11 @@ examples:
   - Use linkedin authority builder for this task
   - Help me apply linkedin authority builder to my current project
 name_zh: "领英影响力运营"
-description_ar: "ابنِ نظام محتوى على LinkedIn لقيادة الفكر. استخدمها عندما يحتاج أحدهم إلى بناء السلطة أو جذب عملاء محتملين واردين أو بناء حضور محتوى ثابت. تغطي التموضع وركائز المحتوى والصيغ وإيقاع النشر."
 description_zh: >-
   为思想领导力打造 LinkedIn 内容体系，从定位梳理、3 到 5 个内容支柱、内容格式与模板、真实日期排期到 30 天迭代协议，帮助建立权威形象、吸引主动咨询线索。
 examples_zh:
   - "帮我在 LinkedIn 上建立行业专家形象，先梳理定位和内容支柱"
   - "给我制定一个 30 天的领英内容排期和迭代计划，目标是吸引 B2B 咨询线索"
-examples_ar:
-  - "استخدم بناء الحضور القيادي على LinkedIn لهذه المهمة"
-  - "ساعدني في تطبيق بناء الحضور القيادي على LinkedIn على مشروعي الحالي"
 ---
 
 # LinkedIn Authority Builder

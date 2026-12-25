@@ -1,6 +1,5 @@
 ---
 name: "the-econometrics-journal"
-name_ar: "مجلة The Econometrics Journal (EctJ)"
 description: >-
   Use when targeting The Econometrics Journal (EctJ) or deciding whether an econometrics manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - econometrics
   - journal
@@ -17,14 +15,10 @@ examples:
   - Use the econometrics journal for this task
   - Help me apply the econometrics journal to my current project
 name_zh: "《The Econometrics Journal》期刊匹配"
-description_ar: "يُستخدم عند استهداف مجلة The Econometrics Journal (EctJ) أو تحديد ما إذا كانت مخطوطة قياس اقتصادي تناسب هذه الوجهة. يشفّر ملاءمة المجلة وتأطير العمل ومعيار المنهج والأدلة وأسلوب المجلة وإعادة فحص التقديم الرسمي وتقارير الرفض الإداري."
 description_zh: "判断计量经济学稿件是否适合投英国皇家经济学会的 The Econometrics Journal：该刊偏理论与方法，收录新估计量、推断程序与计量理论结果，评估方法学推进程度、技术深度、体例与桌拒要点。"
 examples_zh:
   - "我提出了一个新的工具变量估计量，适合投 The Econometrics Journal 吗"
   - "按 EctJ 的计量理论标准帮我评估这篇推断方法论文的贡献和证明要求"
-examples_ar:
-  - "استخدم مجلة The Econometrics Journal (EctJ) لهذه المهمة"
-  - "ساعدني في تطبيق مجلة The Econometrics Journal (EctJ) على مشروعي الحالي"
 ---
 
 # The Econometrics Journal (the-econometrics-journal)

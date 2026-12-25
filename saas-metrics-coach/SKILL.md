@@ -1,6 +1,5 @@
 ---
 name: saas-metrics-coach
-name_ar: "مدرب مقاييس SaaS"
 description: >-
   Use when someone shares SaaS revenue or customer numbers, or asks about ARR,
   MRR, churn, LTV, CAC, NRR or how their SaaS is doing. Computes metrics with
@@ -11,7 +10,6 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - saas
   - metrics
@@ -20,15 +18,11 @@ examples:
   - Use saas metrics coach for this task
   - Help me apply saas metrics coach to my current project
 name_zh: "SaaS 指标教练"
-description_ar: "يُستخدم عندما يشارك أحدهم أرقام إيرادات SaaS أو العملاء، أو يسأل عن ARR أو MRR أو churn أو LTV أو CAC أو NRR أو كيف تؤدي خدمته. يحسب المقاييس باستخدام metrics_calculator.py، والنسبة السريعة واقتصاديات الوحدة."
 description_zh: >-
   扮演资深 SaaS CFO 顾问，根据营收与客户数据计算 ARR、MRR、流失率、LTV、CAC、NRR 等指标，对标行业基准并给出按优先级排序的经营建议。
 examples_zh:
   - "这是本月的 MRR、流失和获客成本，帮我看看 SaaS 健康状况"
   - "帮我算一下 NRR 和 LTV/CAC，并和行业基准对比"
-examples_ar:
-  - "استخدم مدرب مقاييس SaaS لهذه المهمة"
-  - "ساعدني في تطبيق مدرب مقاييس SaaS على مشروعي الحالي"
 ---
 
 # SaaS Metrics Coach

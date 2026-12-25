@@ -1,23 +1,17 @@
 ---
 name: devops-rollout-plan
-name_ar: "خطة إطلاق DevOps"
 name_zh: "发布上线计划"
-description_ar: "أنشئ خطط إطلاق شاملة بفحوص تمهيدية، ونشر خطوة بخطوة، وإشارات تحقق، وإجراءات تراجع، وخطط تواصل لتغييرات البنية التحتية والتطبيقات."
 description: Generate comprehensive rollout plans with preflight checks, step-by-step deployment, verification signals, rollback procedures, and communication plans for infrastructure and application changes
 description_zh: "为基建或应用变更生成完整的发布计划：预检、分步部署、验证信号、回滚程序与沟通计划。重要变更要上线时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Generate a rollout plan for this migration"
   - "What's the rollback path if this fails?"
 examples_zh:
   - "给这次迁移做一份上线计划"
   - "如果失败了回滚怎么做？"
-examples_ar:
-  - "أنشئ خطة إطلاق لهذا الترحيل"
-  - "ما مسار التراجع إذا فشل هذا؟"
 author: GitHub
 version: 1.0.0
 tags:

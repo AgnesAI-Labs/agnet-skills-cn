@@ -1,6 +1,5 @@
 ---
 name: "telnyx-porting-out-ruby"
-name_ar: "ترحيل الأرقام إلى الخارج — Ruby SDK"
 description: >-
   Manage port-out requests when numbers are being ported away from Telnyx. List, view, and update port-out status. This skill provides Ruby SDK examples.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - porting
@@ -19,14 +17,10 @@ examples:
   - Use telnyx porting out ruby for this task
   - Help me apply telnyx porting out ruby to my current project
 name_zh: "Telnyx 号码携出（Ruby）"
-description_ar: "أدِر طلبات الترحيل الصادر عند نقل الأرقام بعيدًا عن Telnyx. اعرض وحدّث حالة الترحيل الصادر. توفّر هذه المهارة أمثلة Ruby SDK."
 description_zh: "Telnyx Ruby SDK 示例，列出、查看并更新号码携出（port-out）请求的状态，适用于号码正在被转往其他运营商时，说明 API Key 读取与错误处理方式。"
 examples_zh:
   - "用 Ruby SDK 查一下有哪些号码正在从 Telnyx 携出"
   - "用 Ruby SDK，查看携出请求详情并更新它的状态"
-examples_ar:
-  - "استخدم ترحيل الأرقام إلى الخارج — Ruby SDK لهذه المهمة"
-  - "ساعدني في تطبيق ترحيل الأرقام إلى الخارج — Ruby SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

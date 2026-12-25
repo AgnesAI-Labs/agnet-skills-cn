@@ -1,6 +1,5 @@
 ---
 name: ontology-validator
-name_ar: "التحقق من الأنطولوجيا"
 description: >-
   Validate material sample annotations against ontology constraints — check that
   class names and property names exist in the ontology, verify domain and range
@@ -18,7 +17,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - ontology
   - validator
@@ -26,15 +24,11 @@ examples:
   - Use ontology validator for this task
   - Help me apply ontology validator to my current project
 name_zh: "本体验证器"
-description_ar: "تحقق من تعليقات عينات المواد وفق قيود الأنطولوجيا — تحقق من وجود أسماء الفئات وأسماء الخصائص في الأنطولوجيا، وفحص اتساق المجال والمدى لعلاقات خصائص الكائنات، وتقييم اكتمال التعليقات (الخصائص المطلوبة والموصى بها والاختيارية)، ووضع علامة على المصطلحات المجهولة أو المخطئة إملائيًا. استخدمه عند التحقق من صحة تعليقات CMSO أو غيرها قبل النشر، أو فحص وجود جميع الخصائص المطلوبة لفئة مثل Crystal Structure أو Unit Cell، أو تدقيق ثلاثيات العلاقات بين النسخ، أو التقاط أخطاء التعليقات مبكرًا في تدفق عمل FAIR للبيانات، حتى لو قال المستخدم فقط «هل تعليقي صحيح» أو «ما الذي ينقصني»."
 description_zh: >-
   依据本体约束校验材料样品标注，检查类和属性是否存在、对象属性的定义域与值域是否一致、必需属性是否齐全，并标出拼写错误或未知术语。
 examples_zh:
   - "检查这份 Crystal Structure 标注有没有缺必需属性，是否正确。"
   - "帮我校验这组样品注释里的类名和属性关系符不符合 CMSO 约束。"
-examples_ar:
-  - "استخدم التحقق من الأنطولوجيا لهذه المهمة"
-  - "ساعدني في تطبيق التحقق من الأنطولوجيا على مشروعي الحالي"
 ---
 
 # Ontology Validator

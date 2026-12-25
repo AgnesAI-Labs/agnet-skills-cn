@@ -1,6 +1,5 @@
 ---
 name: "mind-objections-and-replies"
-name_ar: "الاعتراضات والردود في Mind"
 description: >-
   Use when stress-testing a Mind argument by raising the strongest objections and constructing replies. At a top analytic-philosophy journal, anticipating and answering the best objection is much of the contribution — referees are expert and will supply the objection if you do not. Builds the dialectic; it does not invent positions to knock down.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - mind
   - objections
@@ -18,14 +16,10 @@ examples:
   - Use mind objections and replies for this task
   - Help me apply mind objections and replies to my current project
 name_zh: "《Mind》异议与回应"
-description_ar: "استخدمه عند اختبار حجة مقال في Mind ضاغطًا بإثارة أقوى الاعتراضات وبناء الردود. في مجلة فلسفة تحليلية رائدة، توقّع أفضل اعتراض والرد عليه هو جزء كبير من المساهمة — المحكّمون خبراء وسيقدمون الاعتراض إن لم تفعل. يبني الجدلية؛ ولا يختلق مواقف ليهدمها."
 description_zh: "为 Mind 论文主动提出最强反对意见并构造回应，在顶级分析哲学期刊中，预判并回答最佳质疑本身就是贡献的重要部分；帮助搭建辩证结构，不虚构用于驳倒的立场。"
 examples_zh:
   - "帮我为我的 Mind 论文设想最强的三个反对意见并写回应"
   - "审稿人可能质疑我的论证前提，帮我把异议与回复章节搭起来"
-examples_ar:
-  - "استخدم الاعتراضات والردود في Mind لهذه المهمة"
-  - "ساعدني في تطبيق الاعتراضات والردود في Mind على مشروعي الحالي"
 ---
 
 # Objections & Replies (mind-objections-and-replies)

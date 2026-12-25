@@ -1,6 +1,5 @@
 ---
 name: "corl-workflow"
-name_ar: "سير عمل CoRL"
 description: >-
   Use when planning a CoRL submission cycle end to end — the late-May abstract and paper deadlines, the summer review window, first-round rejection risk, the August one-page rebuttal and discussion period, autumn decisions, the October PMLR camera-ready, and the November conference — including what to do between milestones.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - corl
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use corl workflow for this task
   - Help me apply corl workflow to my current project
 name_zh: "CoRL 投稿流程"
-description_ar: "استخدمه عند تخطيط دورة تقديم CoRL من البداية للنهاية — مواعيد الملخص والورقة في أواخر مايو، ونافذة المراجعة الصيفية، ومخاطر رفض الجولة الأولى، ورد صفحة واحدة في أغسطس وفترة النقاش، وقرارات الخريف، ونسخة PMLR النهائية في أكتوبر، ومؤتمر نوفمبر — بما في ذلك ما يجب فعله بين المعالم."
 description_zh: "端到端规划 CoRL 投稿周期：5 月底摘要与全文截止、夏季审稿、首轮拒稿风险、8 月单页审稿回复与讨论期、秋季决定、10 月 PMLR camera-ready 到 11 月会议，以及各里程碑之间该做什么。"
 examples_zh:
   - "帮我按 CoRL 的 5 月截稿到 11 月会议排一份完整时间表"
   - "CoRL 首轮之后到 rebuttal 之前这段时间该做哪些准备？"
-examples_ar:
-  - "استخدم سير عمل CoRL لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل CoRL على مشروعي الحالي"
 ---
 
 # CoRL Workflow

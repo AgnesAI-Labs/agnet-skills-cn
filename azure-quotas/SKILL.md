@@ -1,23 +1,17 @@
 ---
 name: azure-quotas
-name_ar: "حصص Azure"
 name_zh: "Azure 配额检查"
-description_ar: "فحص وإدارة حصص Azure واستخدامها عبر المزوّدين. لتخطيط النشر والتحقق من السعة واختيار المنطقة. متى: «check quotas»، «service limits»، «current usage»، «request quota increase»، «quota exceeded»، «validate capacity»، «regional availability»، «provisioning limits»، «vCPU limit»، «how many vCPUs available in my subscription»."
 description: "Check/manage Azure quotas and usage across providers. For deployment planning, capacity validation, region selection. WHEN: \"check quotas\", \"service limits\", \"current usage\", \"request quota increase\", \"quota exceeded\", \"validate capacity\", \"regional availability\", \"provisioning limits\", \"vCPU limit\", \"how many vCPUs available in my subscription\"."
 description_zh: "检查和管理 Azure 各供应商的配额与用量，用于部署规划、容量验证和区域选择：vCPU 上限、配额超限、申请提升与区域可用性。部署前想确认容量够不够时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "How many vCPUs are left in my subscription?"
   - "Request a quota increase for this region"
 examples_zh:
   - "我订阅里还剩多少 vCPU 配额？"
   - "给这个区域申请一下配额提升"
-examples_ar:
-  - "كم عدد vCPU المتبقي في اشتراكي؟"
-  - "اطلب زيادة الحصة لهذه المنطقة"
 author: Microsoft
 version: 1.2.2
 tags:

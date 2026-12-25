@@ -1,6 +1,5 @@
 ---
 name: "oopsla-topic-selection"
-name_ar: "اختيار موضوع OOPSLA"
 description: >-
   Use when judging whether a project is OOPSLA-shaped — a PL contribution whose evidence spans design, implementation, formalism, or empirical study — and routing within the SIGPLAN family from OOPSLA's seat: POPL for theory-first, PLDI for implementation-performance, ICFP for functional, Onward! for vision, ECOOP, or SE venues.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - oopsla
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use oopsla topic selection for this task
   - Help me apply oopsla topic selection to my current project
 name_zh: "OOPSLA 选题定位"
-description_ar: "استخدمه عند الحكم على مدى ملاءمة مشروع لـ OOPSLA — مساهمة في لغات البرمجة تمتد أدلتها عبر التصميم أو التنفيذ أو الصياغة الشكلية أو الدراسة التجريبية — وتوجيهه ضمن عائلة SIGPLAN من موقع OOPSLA: POPL للمنحى النظري، وPLDI للأداء التنفيذي، وICFP للوظيفي، وOnward! للرؤية، وECOOP، أو مؤتمرات SE."
 description_zh: "OOPSLA 选题评估：该会覆盖从设计、实现到形式化与实证研究的广泛编程语言贡献，技能测试选题的中心论点，并在 SIGPLAN 家族间分流：理论优先去 POPL、实现性能去 PLDI、函数式去 ICFP、愿景去 Onward!，或考虑 ECOOP 与软件工程会议。"
 examples_zh:
   - "我这篇形式化类型系统论文适合投 OOPSLA 还是 POPL？"
   - "帮我判断这个编程语言工具的贡献在 SIGPLAN 家族里该投哪里"
-examples_ar:
-  - "استخدم اختيار موضوع OOPSLA لهذه المهمة"
-  - "ساعدني في تطبيق اختيار موضوع OOPSLA على مشروعي الحالي"
 ---
 
 # OOPSLA Topic Selection

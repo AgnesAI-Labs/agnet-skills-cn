@@ -1,6 +1,5 @@
 ---
 name: hetzner-cloud
-name_ar: "Hetzner Cloud"
 description: >-
   Manage Hetzner Cloud infrastructure from the terminal. Use when a user asks to
   create a Hetzner server, manage VPS instances, set up firewalls, configure
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - hetzner
   - cloud
@@ -24,15 +22,11 @@ examples:
   - Use hetzner cloud for this task
   - Help me apply hetzner cloud to my current project
 name_zh: "Hetzner Cloud 云服务器管理"
-description_ar: "أدر بنية Hetzner Cloud التحتية من الطرفية. استخدمه عندما يطلب المستخدم إنشاء خادم Hetzner، أو إدارة نسخ VPS، أو إعداد جدران حماية، أو ضبط الشبكات، أو إدارة الأحجام، أو إنشاء لقطات، أو التعامل مع مفاتيح SSH، أو توفير البنية التحتية على Hetzner. يغطي أداة hcloud CLI لجميع أنواع الموارد. لنشر التطبيقات فوق خوادم Hetzner، راجع coolify."
 description_zh: >-
   通过 hcloud CLI 在终端管理 Hetzner Cloud 基础设施，包括云服务器、网络、防火墙、卷、快照、SSH 密钥和负载均衡器的创建与配置。
 examples_zh:
   - "用 hcloud 创建一台带防火墙和卷的生产服务器"
   - "在升级前给这台 Hetzner 服务器打一个快照"
-examples_ar:
-  - "استخدم Hetzner Cloud لهذه المهمة"
-  - "ساعدني في تطبيق Hetzner Cloud على مشروعي الحالي"
 ---
 
 # Hetzner Cloud

@@ -1,6 +1,5 @@
 ---
 name: search-engine-setup
-name_ar: "إعداد محرك البحث"
 description: >-
   Sets up and optimizes search engines for applications. Use when someone asks
   to "add search to my app", "set up Elasticsearch", "configure Algolia", "fix
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - search
   - elasticsearch
@@ -24,15 +22,11 @@ examples:
   - Use search engine setup for this task
   - Help me apply search engine setup to my current project
 name_zh: "搜索引擎集成配置"
-description_ar: "يُعدّ محركات البحث للتطبيقات ويحسنها. يُستخدم عندما يطلب أحدهم «أضف البحث إلى تطبيقي» أو «أعدّ Elasticsearch» أو «اضبط Algolia» أو «أصلح صلة البحث» أو «أضف الإكمال التلقائي» أو «البحث الضبابي» أو «التصفية متعددة الأوجه». يغطي تصميم الفهرس ومزامنة البيانات وAPI البحث والإكمال التلقائي وضبط الصلة وتحليل الاستعلامات."
 description_zh: >-
   为应用搭建和优化搜索引擎，涵盖 Elasticsearch 与 Algolia 的索引设计、数据同步、搜索 API、自动补全、相关性调优和查询分析。
 examples_zh:
   - "帮我为博客搭建 Elasticsearch 索引，支持标题加权搜索和自动补全"
   - "我们电商搜索的相关性太差，帮我调整字段权重和同义词配置"
-examples_ar:
-  - "استخدم إعداد محرك البحث لهذه المهمة"
-  - "ساعدني في تطبيق إعداد محرك البحث على مشروعي الحالي"
 ---
 
 # Search Engine Setup

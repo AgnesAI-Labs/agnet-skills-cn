@@ -1,6 +1,5 @@
 ---
 name: "building-threat-intelligence-platform"
-name_ar: "منصة استخبارات التهديد (TIP)"
 description: >-
   Design and deploy a Threat Intelligence Platform (TIP) by integrating open-source CTI tools (MISP, OpenCTI, TheHive, Cortex) into a unified system with feed ingestion pipelines, enrichment workflows, STIX/TAXII interoperability, and analyst dashboards. Use when architecting or standing up a centralized CTI platform to collect, analyze, and disseminate threat intelligence across a security team.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - threat
   - intelligence
@@ -18,14 +16,10 @@ examples:
   - Use building threat intelligence platform for this task
   - Help me apply building threat intelligence platform to my current project
 name_zh: "威胁情报平台建设"
-description_ar: "تصميم ونشر منصة استخبارات تهديد (TIP) عبر دمج أدوات CTI مفتوحة المصدر (MISP، OpenCTI، TheHive، Cortex) في نظام موحد بخطوط استيعاب التغذيات وسير عمل الإثراء والتشغيل البيني STIX/TAXII ولوحات المحللين. تُستخدم عند هندسة أو إقامة منصة CTI مركزية لجمع استخبارات التهديد وتحليلها ونشرها عبر فريق الأمان."
 description_zh: "整合 MISP、OpenCTI、TheHive 和 Cortex 等开源 CTI 工具，设计并部署统一的威胁情报平台，包括情报源摄入管道、富化工作流、STIX/TAXII 互通和分析师看板。"
 examples_zh:
   - "帮我把 MISP、OpenCTI、TheHive 和 Cortex 集成成一套统一的威胁情报平台"
   - "规划威胁情报平台的架构：情报采集、富化流程、STIX/TAXII 互通和看板"
-examples_ar:
-  - "استخدم منصة استخبارات التهديد (TIP) لهذه المهمة"
-  - "ساعدني في تطبيق منصة استخبارات التهديد (TIP) على مشروعي الحالي"
 ---
 # Building Threat Intelligence Platform
 

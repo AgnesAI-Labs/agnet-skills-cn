@@ -1,6 +1,5 @@
 ---
 name: "acm-symposium-on-theory-of-computing"
-name_ar: "مؤتمر STOC"
 description: >-
   Use when targeting ACM Symposium on Theory of Computing (STOC) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for theory flagship.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - acm
   - symposium
@@ -19,14 +17,10 @@ examples:
   - Use acm symposium on theory of computing for this task
   - Help me apply acm symposium on theory of computing to my current project
 name_zh: "ACM STOC 会议匹配"
-description_ar: "يُستخدم عند استهداف ACM Symposium on Theory of Computing (STOC) أو تقرير مدى ملاءمة مخطوطة علوم حاسوب لهذا المحفل. يضبط ملاءمة المؤتمر، والتأطير، وعتبة الأدلة، وفحوص دورة التقديم، وموقف الرد، ومخاطر الرفض السريع (desk-reject) لنظرية الحوسبة (الحدث الرائد)."
 description_zh: "面向理论计算机科学旗舰会议 ACM STOC，评估算法、复杂性、密码学理论、学习理论与量子计算等稿件是否匹配，关注重要定理贡献和广泛理论意义，并附带投稿检查、定位框定与桌拒风险。"
 examples_zh:
   - "这篇复杂性下界论文适合投 STOC 吗？"
   - "STOC 投稿前帮我看看定理贡献的定位够不够力"
-examples_ar:
-  - "استخدم مؤتمر STOC لهذه المهمة"
-  - "ساعدني في تطبيق مؤتمر STOC على مشروعي الحالي"
 ---
 
 # ACM Symposium on Theory of Computing (STOC)

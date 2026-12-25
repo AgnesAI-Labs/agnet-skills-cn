@@ -1,6 +1,5 @@
 ---
 name: "modern-economic-science"
-name_ar: "العلوم الاقتصادية الحديثة"
 description: >-
   Use when targeting 《当代经济科学》(Modern Economic Science — 教育部主管、西安交通大学主办的综合性经济学双月刊, 1979 年创刊, 双向匿名审稿、不收版面费) or deciding whether a Chinese econ/finance manuscript fits this venue. Encodes the journal's fit, framing, anonymous-review/fee-free policy, abstract/keyword house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - modern
   - economic
@@ -18,14 +16,10 @@ examples:
   - Use modern economic science for this task
   - Help me apply modern economic science to my current project
 name_zh: "《当代经济科学》期刊匹配"
-description_ar: "استخدمه عند استهداف مجلة 《当代经济科学》(Modern Economic Science — مجلة اقتصادية شاملة كل شهرين تشرف عليها وزارة التعليم وتصدرها جامعة شيان جياوتونغ، تأسست 1979، مراجعة مجهولة ثنائية الاتجاه، بلا رسوم نشر) أو تقرير ما إذا كانت مخطوطة اقتصادية/مالية صينية تناسب هذه المنصة. يشفّر ملاءمة المجلة، والتأطير، وسياسة المراجعة المجهولة/المجانية، وأسلوب الملخص/الكلمات المفتاحية، وإعادة التحقق الرسمي من التقديم، وقواعد الرفض المكتبي."
 description_zh: "评估中文经济或金融稿件与《当代经济科学》的匹配度：该刊由教育部主管、西安交通大学主办，是 CSSCI 经济类双月刊，偏好宏观经济、产业组织、金融市场、公司金融、制度经济与高质量发展研究；技能覆盖双向匿名审稿、仅采编系统投稿、摘要 200 字、关键词 3–8 组和标题 20 字以内的体例要求。"
 examples_zh:
   - "帮我看看这篇公司金融的论文适不适合投《当代经济科学》"
   - "按《当代经济科学》的要求检查我的摘要字数、关键词数量和参考文献格式"
-examples_ar:
-  - "استخدم العلوم الاقتصادية الحديثة لهذه المهمة"
-  - "ساعدني في تطبيق العلوم الاقتصادية الحديثة على مشروعي الحالي"
 ---
 
 # 《当代经济科学》投稿（modern-economic-science）

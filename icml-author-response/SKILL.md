@@ -1,6 +1,5 @@
 ---
 name: "icml-author-response"
-name_ar: "رد المؤلف على ICML"
 description: >-
   Use when drafting ICML rebuttals and reviewer-author discussion replies under OpenReview double-blind constraints, where authors respond after initial reviews, the 2027 cycle then allows reviewer and author follow-up rounds (each capped at 5,000 characters), no revised paper can be uploaded during the period, and responses must stay anonymous. Use to triage objections by soundness, originality, significance, clarity, ethics, and reproducibility for the AC.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - icml
   - author
@@ -18,14 +16,10 @@ examples:
   - Use icml author response for this task
   - Help me apply icml author response to my current project
 name_zh: "ICML 审稿回复"
-description_ar: "استخدمه عند صياغة ردود ICML وردود نقاش المراجع والمؤلف تحت قيود OpenReview مزدوجة التعمية، حيث يرد المؤلفون بعد المراجعات الأولية، ثم تتيح دورة 2027 جولات متابعة للمراجع والمؤلف (كل منها بحد 5,000 حرف)، ولا يمكن رفع ورقة معدّلة خلال الفترة، ويجب أن تبقى الردود مجهولة. استخدمه لفرز الاعتراضات حسب الصحة والأصالة والأهمية والوضوح والأخلاقيات وقابلية الاستنساخ لأجل AC."
 description_zh: "在 OpenReview 双盲约束下起草 ICML审稿回复与作者讨论回复：ICML 2027 允许审稿人和作者后续轮次（每轮上限 5000 字符），反馈期不能上传修订论文，需要按正确性、新颖性、重要性、清晰度、伦理和可复现性对质疑分类并保持匿名。"
 examples_zh:
   - "ICML 的 rebuttal 限 5000 字符，帮我按正确性、新颖性和清晰度整理三位审稿人的质疑"
   - "ICML 允许后续追加讨论轮次，第二轮回复该怎么聚焦还有争议的问题"
-examples_ar:
-  - "استخدم رد المؤلف على ICML لهذه المهمة"
-  - "ساعدني في تطبيق رد المؤلف على ICML على مشروعي الحالي"
 ---
 
 # ICML Author Response

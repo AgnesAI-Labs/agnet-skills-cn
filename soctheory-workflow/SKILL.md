@@ -1,6 +1,5 @@
 ---
 name: "soctheory-workflow"
-name_ar: "سير عمل Sociological Theory"
 description: >-
   Use when deciding which soctheory-* sub-skill to invoke next, or when sequencing a Sociological Theory manuscript from theoretical-problem framing through peer-review revision for a Sociological Theory (ST) submission. Routes — does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - soctheory
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use soctheory workflow for this task
   - Help me apply soctheory workflow to my current project
 name_zh: "《Sociological Theory》项目流程"
-description_ar: "استخدمه عند تحديد أي مهارة فرعية soctheory-* يجب استدعاؤها تاليًا، أو عند ترتيب مخطوطة Sociological Theory من تأطير المشكلة النظرية حتى تنقيح مراجعة الأقران لتقديم في Sociological Theory (ST). يوجّه المهارات المتخصصة ولا يحلّ محلها."
 description_zh: "作为《Sociological Theory》稿件的路由器，根据写作阶段（确定理论问题、构建理论、论证、边界、贡献、文献定位、写作、投稿或修改回复）指出该用哪个 soctheory-* 子技能，不替代专项技能。"
 examples_zh:
   - "我在写 ST 论文但不知道下一步该做什么，帮我定位"
   - "帮我排一下《社会学理论》从选题到审稿回复的顺序"
-examples_ar:
-  - "استخدم سير عمل Sociological Theory لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل Sociological Theory على مشروعي الحالي"
 ---
 
 # Sociological Theory Workflow (soctheory-workflow)

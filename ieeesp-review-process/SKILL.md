@@ -1,6 +1,5 @@
 ---
 name: "ieeesp-review-process"
-name_ar: "عملية مراجعة IEEE S&P"
 description: >-
   Use when reasoning about IEEE S&P (Oakland) peer review, including the rounds inside each cycle, early-reject notices, the non-interactive or interactive rebuttal for second-round papers, the Accept/Reject decision set, the Research Ethics Committee, public meta-reviews and shepherding of accepted papers, and the one-year resubmission embargo.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ieeesp
   - review
@@ -18,14 +16,10 @@ examples:
   - Use ieeesp review process for this task
   - Help me apply ieeesp review process to my current project
 name_zh: "IEEE S&P 审稿流程"
-description_ar: "استخدمه عند التفكير في مراجعة الأقران في IEEE S&P (Oakland)، بما في ذلك الجولات داخل كل دورة، وإشعارات الرفض المبكر، والرد غير التفاعلي أو التفاعلي لأوراق الجولة الثانية، ومجموعة قرار Accept/Reject، ولجنة أخلاقيات البحث، والمراجعات الفوقية العامة ورعاية الأوراق المقبولة، وحظر إعادة التقديم لمدة سنة."
 description_zh: "说明 IEEE S&P（Oakland）的同行评审机制：每轮周期内的多轮评审、早期拒稿通知、第二轮论文的交互式或非交互式审稿回复、录用决定集合、研究伦理委员会、公开 meta-review 与 shepherd，以及一年禁投期。"
 examples_zh:
   - "IEEE S&P 一年内不能重投的禁投期是怎么规定的？"
   - "我的论文进了第二轮，非交互式和交互式 rebuttal 有什么区别？"
-examples_ar:
-  - "استخدم عملية مراجعة IEEE S&P لهذه المهمة"
-  - "ساعدني في تطبيق عملية مراجعة IEEE S&P على مشروعي الحالي"
 ---
 
 # IEEE S&P Review Process

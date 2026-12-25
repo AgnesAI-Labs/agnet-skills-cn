@@ -1,23 +1,17 @@
 ---
 name: cli-mastery
-name_ar: "إتقان CLI"
 name_zh: "Copilot CLI 训练"
-description_ar: "تدريب تفاعلي لـ GitHub Copilot CLI. دروس موجّهة، واختبارات، وتحديات سيناريو، ومرجع كامل يغطي أوامر slash والاختصارات والأوضاع والوكلاء والمهارات وMCP والتهيئة. قل «cliexpert» للبدء."
 description: "Interactive training for the GitHub Copilot CLI. Guided lessons, quizzes, scenario challenges, and a full reference covering slash commands, shortcuts, modes, agents, skills, MCP, and configuration. Say \"cliexpert\" to start."
 description_zh: "GitHub Copilot CLI 的交互式训练：引导课程、测验、场景挑战与完整参考，覆盖斜杠命令、快捷键、模式、agents、skills、MCP 与配置。说 cliexpert 开始学习。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 examples:
   - "Teach me the Copilot CLI"
   - "Quiz me on slash commands"
 examples_zh:
   - "教我 Copilot CLI 怎么用"
   - "考考我斜杠命令"
-examples_ar:
-  - "علّمني Copilot CLI"
-  - "اختبرني في أوامر slash"
 author: GitHub
 version: 1.2.0
 tags:

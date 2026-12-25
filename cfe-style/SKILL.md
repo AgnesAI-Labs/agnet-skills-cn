@@ -1,6 +1,5 @@
 ---
 name: "cfe-style"
-name_ar: "أسلوب CFE"
 description: >-
   Use when polishing the language and rhetoric of a 《财经研究》 (Journal of Finance and Economics) manuscript — eliminating empty-significance phrases, fixing vague policy talk, replacing method-flexing with mechanism, and aligning tense / person / hedging with CSSCI house style.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cfe
   - style
@@ -17,14 +15,10 @@ examples:
   - Use cfe style for this task
   - Help me apply cfe style to my current project
 name_zh: "《财经研究》语言风格"
-description_ar: "تُستخدم عند صقل لغة وخطابة مخطوطة 《财经研究》(Journal of Finance and Economics) — إزالة عبارات الأهمية الفارغة، وإصلاح الخطاب السياسي الغامض، واستبدال استعراض المنهج بالآلية، ومواءمة الزمن/الشخص/التحفظ مع أسلوب دار CSSCI."
 description_zh: "润色《财经研究》稿件的语言与修辞：清除“具有重要意义”“提供新视角”等空泛表达，修正含糊的政策口号，用机制说明替代方法炫技，并使时态、人称和谨慎措辞符合 CSSCI 财经期刊的行文体例。"
 examples_zh:
   - "帮我把《财经研究》稿件里的“具有重要意义”和“加强、完善、推进”套话改掉"
   - "稿子读起来像政策工作报告，按财经研究的语言风格润色一遍"
-examples_ar:
-  - "استخدم أسلوب CFE لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب CFE على مشروعي الحالي"
 ---
 
 # 语言风格（cfe-style）

@@ -1,6 +1,5 @@
 ---
 name: "tar-writing-style"
-name_ar: "أسلوب كتابة TAR"
 description: >-
   Use when polishing the prose of a The Accounting Review (TAR) manuscript — front-loading the result, writing for an accounting audience, enforcing Chicago Manual of Style house conventions, the 150-word abstract, and full author anonymization for double-blind review. Polishes prose and style; it does not fix a thin contribution (tar-contribution-framing) or run the submission preflight (tar-submission).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - tar
   - style
@@ -17,14 +15,10 @@ examples:
   - Use tar writing style for this task
   - Help me apply tar writing style to my current project
 name_zh: "《The Accounting Review》写作规范"
-description_ar: "استخدمه عند صقل نثر مخطوطة The Accounting Review (TAR) — تقديم النتيجة في الصدر، والكتابة لجمهور محاسبي، وتطبيق اصطلاحات Chicago Manual of Style الخاصة بالمجلة، وملخص 150 كلمة، والإخفاء الكامل لهوية المؤلف للمراجعة مزدوجة الإخفاء. يصقل النثر والأسلوب؛ ولا يصلح مساهمة رقيقة (tar-contribution-framing) أو ينفّذ الفحص المسبق للتقديم (tar-submission)."
 description_zh: "打磨《The Accounting Review》（TAR）稿件的行文与体例：把结果前置到前两页、面向会计学读者写作、遵循芝加哥手册格式、把摘要控制在 150 词以内，并做到双盲评审所需的完整作者匿名化。"
 examples_zh:
   - "帮我改这篇 TAR 稿件的引言，让主要结果在前两页就清楚呈现"
   - "检查我的 TAR 稿件摘要是否超过 150 词，参考文献和匿名化是否符合芝加哥体例"
-examples_ar:
-  - "استخدم أسلوب كتابة TAR لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب كتابة TAR على مشروعي الحالي"
 ---
 
 # Writing Style & House Conventions (tar-writing-style)

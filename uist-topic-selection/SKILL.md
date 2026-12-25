@@ -1,6 +1,5 @@
 ---
 name: "uist-topic-selection"
-name_ar: "اختيار موضوع UIST"
 description: >-
   Use when deciding whether a project belongs at UIST — testing it against the interface-systems contribution bar (novel technique, toolkit, or hardware that works), making the CHI-vs-UIST routing call explicitly, and re-routing to CSCW, IMWUT, TEI, ISMAR, IUI, or TOCHI when the artifact is not the contribution.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - uist
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use uist topic selection for this task
   - Help me apply uist topic selection to my current project
 name_zh: "ACM UIST 选题定位"
-description_ar: "يُستخدم عند تحديد ما إذا كان المشروع يناسب UIST — اختباره مقابل معيار مساهمة أنظمة الواجهات (تقنية جديدة أو مجموعة أدوات أو عتاد يعمل)، واتخاذ قرار التوجيه بين CHI وUIST بوضوح، وإعادة التوجيه إلى CSCW أو IMWUT أو TEI أو ISMAR أو IUI أو TOCHI عندما لا يكون النتاج هو المساهمة."
 description_zh: "判断项目是否达到 UIST 的界面系统贡献门槛：需要是真正可用的新交互技术、工具包或硬件；技能会明确做 CHI 还是 UIST 的路线选择，并在产物并非核心贡献时建议改投 CSCW、IMWUT、TEI、ISMAR、IUI 或 TOCHI。"
 examples_zh:
   - "我这个新交互硬件项目该投 UIST 还是 CHI？"
   - "论文的贡献主要在用户研究而不是交互技术，还适合 UIST 吗，该改投哪里？"
-examples_ar:
-  - "استخدم اختيار موضوع UIST لهذه المهمة"
-  - "ساعدني في تطبيق اختيار موضوع UIST على مشروعي الحالي"
 ---
 
 # UIST Topic Selection

@@ -1,6 +1,5 @@
 ---
 name: "asr-data-and-transparency"
-name_ar: "البيانات والشفافية في ASR"
 description: >-
   Use when handling data documentation, sharing, and confidentiality for an American Sociological Review (ASR) manuscript. ASR follows the ASA data-sharing policy — share data and documentation after a project's completion or major publications, with confidentiality and proprietary exemptions — rather than a mandatory editor-verified replication deposit. Prepares documentation; it does not over-state requirements.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - asr
   - data
@@ -18,14 +16,10 @@ examples:
   - Use asr data and transparency for this task
   - Help me apply asr data and transparency to my current project
 name_zh: "《American Sociological Review》数据透明与共享"
-description_ar: "يُستخدم عند التعامل مع توثيق البيانات ومشاركتها وسريتها لمخطوطة American Sociological Review (ASR). تتبع ASR سياسة مشاركة البيانات لدى ASA — مشاركة البيانات والتوثيق بعد اكتمال المشروع أو المنشورات الكبرى، مع إعفاءات السرية والملكية — بدلًا من إيداع تكرار إلزامي يتحقق منه المحرر. يجهّز التوثيق؛ ولا يبالغ في المتطلبات."
 description_zh: "按美国社会学学会数据共享政策准备 American Sociological Review 稿件的材料，说明哪些数据与文档应共享、如何处理保密与专有豁免，并如实撰写数据可用性声明。"
 examples_zh:
   - "ASR 要求的数据共享声明怎么写，哪些数据可以因保密不公开？"
   - "帮我整理 ASR 稿件的访谈数据文档和共享方案"
-examples_ar:
-  - "استخدم البيانات والشفافية في ASR لهذه المهمة"
-  - "ساعدني في تطبيق البيانات والشفافية في ASR على مشروعي الحالي"
 ---
 
 # Data & Transparency (asr-data-and-transparency)

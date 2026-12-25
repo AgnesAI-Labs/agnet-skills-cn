@@ -1,6 +1,5 @@
 ---
 name: "vldb-experiments"
-name_ar: "تجارب PVLDB"
 description: >-
   Use when designing or auditing the evaluation of a VLDB paper, covering workload and dataset realism at scale, competitor tuning fairness, scalability curves versus single points, tail-latency and throughput reporting, ablations that isolate the mechanism, and the loss-case disclosure PVLDB reviewers look for first.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - vldb
   - experiments
@@ -17,14 +15,10 @@ examples:
   - Use vldb experiments for this task
   - Help me apply vldb experiments to my current project
 name_zh: "VLDB 实验设计"
-description_ar: "يُستخدم عند تصميم أو تدقيق تقييم ورقة VLDB، ويغطي واقعية أحمال العمل ومجموعات البيانات على نطاق واسع، وإنصاف ضبط المنافسين، ومنحنيات قابلية التوسع مقابل النقاط المفردة، والإبلاغ عن كمون الذيل والإنتاجية، والتجارب الاستئصالية التي تعزل الآلية، والإفصاح عن حالات الخسارة الذي يبحث عنه مراجعو PVLDB أولًا."
 description_zh: "设计与审计 VLDB 论文的实验：大规模真实工作负载与数据集、竞争者调优公平性、可扩展性曲线而非单点数据、尾延迟与吞吐报告、隔离机制的消融实验，以及 PVLDB 审稿人最先寻找的劣势案例披露。"
 examples_zh:
   - "审稿人说我的 VLDB 实验只报了单点性能，帮我补可扩展性曲线和尾延迟"
   - "帮我检查数据库论文的实验有没有给竞争系统公平调优并披露劣势案例"
-examples_ar:
-  - "استخدم تجارب PVLDB لهذه المهمة"
-  - "ساعدني في تطبيق تجارب PVLDB على مشروعي الحالي"
 ---
 
 # VLDB Experiments

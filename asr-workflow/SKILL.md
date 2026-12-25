@@ -1,6 +1,5 @@
 ---
 name: "asr-workflow"
-name_ar: "سير عمل ASR"
 description: >-
   Use as the entry point for any American Sociological Review (ASR) manuscript. Routes to the right ASR sub-skill based on the lifecycle stage and the manuscript type (Article up to 15,000 words vs. Comment/Reply up to 3,000). It dispatches; it does not draft content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - asr
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use asr workflow for this task
   - Help me apply asr workflow to my current project
 name_zh: "《American Sociological Review》投稿流程"
-description_ar: "يُستخدم كنقطة دخول لأي مخطوطة American Sociological Review (ASR). يوجّه إلى المهارة الفرعية الصحيحة من ASR بحسب مرحلة دورة الحياة ونوع المخطوطة (مقال حتى 15,000 كلمة مقابل تعليق/رد حتى 3,000). يوزّع المهام؛ ولا يصوغ المحتوى."
 description_zh: "作为 American Sociological Review 投稿入口，根据稿件所处生命周期和稿件类型（1.5 万字内的 Article 或 3000 字内的 Comment/Reply）派发到对应的 ASR 子技能。"
 examples_zh:
   - "我准备向 ASR 投稿，应该从哪个环节开始？"
   - "我是回复已发表 ASR 文章的 Comment，帮我理一下该用哪些技能"
-examples_ar:
-  - "استخدم سير عمل ASR لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل ASR على مشروعي الحالي"
 ---
 
 # ASR Workflow Router (asr-workflow)

@@ -1,6 +1,5 @@
 ---
 name: "ajs-data-and-transparency"
-name_ar: "البيانات والشفافية AJS"
 description: >-
   Use when handling data documentation, sharing, and confidentiality for an American Journal of Sociology (AJS) manuscript. AJS does NOT advertise a mandatory editor-verified replication package like APSR/AJPS; document thoroughly, share what you ethically can, and verify the current policy. Prepares documentation; it does not over-state requirements.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ajs
   - data
@@ -18,14 +16,10 @@ examples:
   - Use ajs data and transparency for this task
   - Help me apply ajs data and transparency to my current project
 name_zh: "《American Journal of Sociology》数据透明与共享"
-description_ar: "يُستخدم عند التعامل مع توثيق البيانات ومشاركتها وسريتها لمخطوطة American Journal of Sociology (AJS). لا تعلن AJS عن حزمة تكرار إلزامية يتحقق منها المحرر مثل APSR/AJPS؛ وثّق بدقة، وشارك ما يمكنك أخلاقيًا، وتحقق من السياسة الحالية. يُعدّ التوثيق؛ ولا يبالغ في فرض المتطلبات."
 description_zh: "处理 AJS 稿件的数据文档、共享与保密问题；AJS 并未像 APSR、AJPS 那样明示强制编辑复核的复现包，技能帮助撰写透明文档、在伦理允许范围内共享，并提醒核对最新政策避免夸大要求。"
 examples_zh:
   - "AJS 到底要不要交公开的复现数据包，帮我把数据文档和可用性声明写规范"
   - "我的访谈数据涉及受访者隐私，帮我判断哪些材料能共享、哪些要脱敏"
-examples_ar:
-  - "استخدم البيانات والشفافية AJS لهذه المهمة"
-  - "ساعدني في تطبيق البيانات والشفافية AJS على مشروعي الحالي"
 ---
 
 # Data & Transparency (ajs-data-and-transparency)

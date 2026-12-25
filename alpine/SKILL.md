@@ -1,6 +1,5 @@
 ---
 name: alpine
-name_ar: "Alpine.js"
 description: >-
   Alpine.js is a lightweight JavaScript framework for adding interactivity to
   HTML
@@ -15,7 +14,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - javascript
   - html
@@ -26,15 +24,11 @@ examples:
   - Use alpine for this task
   - Help me apply alpine to my current project
 name_zh: "Alpine.js 前端交互"
-description_ar: "Alpine.js إطار JavaScript خفيف لإضافة تفاعلية إلى ترميز HTML. يوفّر بيانات تفاعلية، ومعالجة أحداث، وتلاعبًا بـ DOM عبر سمات HTML — مثل بديل حديث لـ jQuery بصياغة تصريحية."
 description_zh: >-
   Alpine.js 是轻量级 JavaScript 框架，通过 x- 属性在 HTML 标记中直接添加响应式交互，无需构建步骤或单页框架，适合给服务端渲染页面增强交互，也可配合 htmx 使用。
 examples_zh:
   - "用 Alpine.js 给这个服务端渲染的页面加一个可折叠菜单和表单联动"
   - "把这个购物车组件改用 Alpine.js 的 x-data 和 Alpine.store 管理状态"
-examples_ar:
-  - "استخدم Alpine.js لهذه المهمة"
-  - "ساعدني في تطبيق Alpine.js على مشروعي الحالي"
 ---
 
 # Alpine.js

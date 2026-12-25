@@ -1,6 +1,5 @@
 ---
 name: "arpsych-writing-style"
-name_ar: "أسلوب كتابة ARPsych"
 description: >-
   Use when drafting or polishing prose for an Annual Review of Psychology (ARPsych) review so it lands the authoritative-yet-accessible house voice for a broad psychology readership. Shapes voice, abstract, and intro; it does not design the spine (arpsych-organizing-framework) or run final checks (arpsych-submission).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - arpsych
   - style
@@ -17,14 +15,10 @@ examples:
   - Use arpsych writing style for this task
   - Help me apply arpsych writing style to my current project
 name_zh: "《Annual Review of Psychology》写作规范"
-description_ar: "يُستخدم عند صياغة أو صقل نثر مراجعة Annual Review of Psychology (ARPsych) بحيث تحقق الصوت الداخلي الموثوق وسهل الوصول لقراء علم النفس الواسعين. يشكّل الصوت والملخص والمقدمة؛ ولا يصمم العمود الفقري (arpsych-organizing-framework) أو يجري الفحوصات النهائية (arpsych-submission)."
 description_zh: "按《Annual Review of Psychology》的权威而平易的语体打磨稿件：让子领域外的心理学家读得懂又有分析锋芒，写好摘要和引言，避免既像只给同行看的密实专论又像没有分析锋芒的闲聊式综述。"
 examples_zh:
   - "帮我把这篇心理学年度评论综述改成既权威又好读的语体"
   - "心理学年度评论的摘要和引言该怎么写才能吸引全领域的读者？"
-examples_ar:
-  - "استخدم أسلوب كتابة ARPsych لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب كتابة ARPsych على مشروعي الحالي"
 ---
 
 # Writing Style — The ARPsych Voice (arpsych-writing-style)

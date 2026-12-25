@@ -1,6 +1,5 @@
 ---
 name: "jeg-identification-strategy"
-name_ar: "استراتيجية التحديد — JEG"
 description: >-
   Use when the inferential backbone of a Journal of Economic Growth (JEG) manuscript needs stress-testing — empirical papers via causal/econometric identification for growth, theory papers via assumptions, results, proof exposition, and generality. Forks by paper type, as a specialist growth and dynamic-macroeconomics outlet requires.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jeg
   - identification
@@ -18,14 +16,10 @@ examples:
   - Use jeg identification strategy for this task
   - Help me apply jeg identification strategy to my current project
 name_zh: "《Journal of Economic Growth》论证策略"
-description_ar: "استخدمها عندما يحتاج العمود الفقري الاستدلالي لمخطوطة Journal of Economic Growth (JEG) إلى اختبار — الأوراق التجريبية عبر التحديد السببي/الاقتصادي القياسي للنمو، والأوراق النظرية عبر الافتراضات والنتائج وعرض البرهان والعمومية. تتفرع حسب نوع الورقة كما يتطلب منفذ متخصص في النمو والاقتصاد الكلي الديناميكي."
 description_zh: "按论文类型分岔检验《Journal of Economic Growth》稿件：实证增长论文关注内生性、反向因果、系统 GMM 与因果设计，理论论文关注假设的合理性、结论的一般性与证明展开。"
 examples_zh:
   - "我的跨国增长回归被质疑反向因果，帮我按 JEG 标准强化识别"
   - "审稿人说这个增长模型结论依赖未论证的假设，帮我梳理假设和证明"
-examples_ar:
-  - "استخدم استراتيجية التحديد — JEG لهذه المهمة"
-  - "ساعدني في تطبيق استراتيجية التحديد — JEG على مشروعي الحالي"
 ---
 
 # Identification & Argument Strategy (jeg-identification-strategy)

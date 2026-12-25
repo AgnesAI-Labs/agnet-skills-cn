@@ -1,6 +1,5 @@
 ---
 name: "hrm-writing-style"
-name_ar: "أسلوب كتابة HRM"
 description: >-
   Use when the prose, abstract, or introduction are the bottleneck for a Human Resource Management (Wiley "HRM") manuscript — making the HRM/OB argument land and surfacing the practitioner takeaway in the journal's dual-audience voice. Late-stage polish; it does not fix the theory or design (hrm-theory-development, hrm-methods).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - hrm
   - style
@@ -17,14 +15,10 @@ examples:
   - Use hrm writing style for this task
   - Help me apply hrm writing style to my current project
 name_zh: "《Human Resource Management》写作风格"
-description_ar: "استخدمه عندما يكون النثر أو الملخص أو المقدمة عنق الزجاجة لمخطوطة في Human Resource Management (Wiley «HRM») — إيصال حجة HRM/OB وإبراز الخلاصة للممارس بصوت المجلة الموجّه لجمهورين. تلميع متأخر؛ ولا يصلح النظرية أو التصميم (hrm-theory-development، hrm-methods)."
 description_zh: "打磨 Human Resource Management 稿件的行文、摘要和引言，让 HRM/组织行为学论证更有说服力，并按该刊的双读者定位清楚呈现实践启示，适用于投稿前最后润色；不修改理论或设计。"
 examples_zh:
   - "帮我改写 HRM 稿件的摘要和引言，让学术贡献和给 HR 从业者的启示都很醒目"
   - "审稿人说这篇 Human Resource Management 论文读起来像技术报告，帮我润色成该刊的行文语气"
-examples_ar:
-  - "استخدم أسلوب كتابة HRM لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب كتابة HRM على مشروعي الحالي"
 ---
 
 # Writing Style (hrm-writing-style)

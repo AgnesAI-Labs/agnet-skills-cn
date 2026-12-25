@@ -1,6 +1,5 @@
 ---
 name: "icse-supplementary"
-name_ar: "مواد ICSE التكميلية"
 description: >-
   Use when deciding what goes into the 10-page body versus the replication package of an ICSE research-track submission, covering the no-unlimited-appendix page model, anonymized supplementary links and HotCRP uploads, package organization for reviewer navigation, and content-placement rules that protect the review.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - icse
   - supplementary
@@ -17,14 +15,10 @@ examples:
   - Use icse supplementary for this task
   - Help me apply icse supplementary to my current project
 name_zh: "ICSE 补充材料"
-description_ar: "استخدمه عند تحديد ما يدخل في متن 10 صفحات مقابل حزمة التكرار لتقديم مسار أبحاث ICSE، ويغطي نموذج الصفحات بلا ملحق غير محدود، وروابط تكميلية مجهولة ورفعات HotCRP، وتنظيم الحزمة لتنقل المراجع، وقواعد وضع المحتوى التي تحمي المراجعة."
 description_zh: "决定 ICSE 研究赛道投稿中哪些内容放入 10 页正文、哪些放入复现包：ICSE 没有无限页附录，正文 10 页已含所有图表与附录再加最多 2 页参考文献，其余通过匿名链接或 HotCRP 上传作为可选阅读的补充材料。"
 examples_zh:
   - "ICSE 的 10 页正文已经包含附录，我的实验数据和复现包该放在哪里？"
   - "帮我组织 ICSE 的复现包结构，让审稿人能快速找到运行入口和实验脚本"
-examples_ar:
-  - "استخدم مواد ICSE التكميلية لهذه المهمة"
-  - "ساعدني في تطبيق مواد ICSE التكميلية على مشروعي الحالي"
 ---
 
 # ICSE Supplementary Material

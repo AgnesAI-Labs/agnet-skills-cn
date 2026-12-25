@@ -1,6 +1,5 @@
 ---
 name: "jpsp-study-design"
-name_ar: "تصميم الدراسات في JPSP"
 description: >-
   Use when designing the multi-study package for a Journal of Personality and Social Psychology (JPSP) manuscript — sequencing studies, powering each one, choosing experimental / longitudinal / dyadic designs, and planning preregistration. Designs the study set; it does not collect or fabricate data.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jpsp
   - study
@@ -18,14 +16,10 @@ examples:
   - Use jpsp study design for this task
   - Help me apply jpsp study design to my current project
 name_zh: "《Journal of Personality and Social Psychology》研究设计"
-description_ar: "استخدم هذه المهارة عند تصميم حزمة الدراسات المتعددة لمخطوطة مجلة الشخصية وعلم النفس الاجتماعي (JPSP) — ترتيب الدراسات، وتحديد قوة كل دراسة إحصائياً، واختيار التصاميم التجريبية أو الطولية أو الثنائية، وتخطيط التسجيل المسبق. تصمّم مجموعة الدراسات؛ ولا تجمع البيانات ولا تختلقها."
 description_zh: "为 JPSP 设计多研究组合：安排研究顺序与分工、逐项检验统计功效、选择实验、纵向或成对数据等设计，并规划预注册。负责研究组合的设计，不涉及数据收集或造假。"
 examples_zh:
   - "帮我设计一个包含三个研究的 JPSP 方案，每个研究检验理论的不同环节"
   - "我的 JPSP 稿子只有单实验，帮我规划怎样扩展成多研究并算好功效"
-examples_ar:
-  - "استخدم تصميم الدراسات في JPSP لهذه المهمة"
-  - "ساعدني في تطبيق تصميم الدراسات في JPSP على مشروعي الحالي"
 ---
 
 # Study Design — The Multi-Study Package (jpsp-study-design)

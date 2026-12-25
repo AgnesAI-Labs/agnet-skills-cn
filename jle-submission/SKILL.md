@@ -1,6 +1,5 @@
 ---
 name: "jle-submission"
-name_ar: "التقديم — JLE"
 description: >-
   Use when running the final pre-submission preflight for a The Journal of Law and Economics (JLE) manuscript via the Editorial Manager portal — the single-blind title page, the US$100 submission fee, Chicago author-date style, the replication-policy readiness, and disclosures. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jle
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use jle submission for this task
   - Help me apply jle submission to my current project
 name_zh: "《The Journal of Law and Economics》投稿检查"
-description_ar: "استخدمها عند إجراء الفحص النهائي قبل التقديم لمخطوطة The Journal of Law and Economics (JLE) عبر بوابة Editorial Manager — صفحة العنوان أحادية السرية، ورسم التقديم US$100، وأسلوب Chicago بالمؤلف-التاريخ، وجاهزية سياسة التكرار، والإفصاحات. فحوصات نهائية؛ ولا تصوغ المحتوى."
 description_zh: "在 Editorial Manager 上完成 JLE 投稿前最终检查：单盲标题页（需署名而非匿名）、100 美元投稿费、芝加哥作者-年份格式、复现政策准备和披露声明。"
 examples_zh:
   - "明天交 JLE，帮我核对 Editorial Manager 需要的标题页、投稿费和披露信息"
   - "帮我检查 JLE 稿件的芝加哥作者-年份引用和复现政策说明是否就绪"
-examples_ar:
-  - "استخدم التقديم — JLE لهذه المهمة"
-  - "ساعدني في تطبيق التقديم — JLE على مشروعي الحالي"
 ---
 
 # Submission Preflight (jle-submission)

@@ -1,6 +1,5 @@
 ---
 name: bun
-name_ar: "Bun"
 description: >-
   Assists with using Bun as an all-in-one JavaScript/TypeScript runtime, package
   manager, bundler, and test runner. Use when building HTTP servers, managing
@@ -12,7 +11,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - bun
   - javascript-runtime
@@ -23,15 +21,11 @@ examples:
   - Use bun for this task
   - Help me apply bun to my current project
 name_zh: "Bun JavaScript 运行时"
-description_ar: "يساعد في استخدام Bun كبيئة تشغيل JavaScript/TypeScript ومدير حزم ومُجمّع ومشغّل اختبارات في واحد. تُستخدم عند بناء خوادم HTTP، أو إدارة الحزم، أو تشغيل الاختبارات، أو الترحيل من Node.js. كلمات التفعيل: bun، bun serve، bun install، bun test، bun build، javascript runtime، bun runtime."
 description_zh: >-
   Bun 是集 JavaScript/TypeScript 运行时、包管理器、打包器和测试运行器于一体的工具，支持直接运行 .ts 文件、内置 HTTP 服务器和 SQLite 等能力，适用于搭建服务、管理依赖、运行测试或从 Node.js 迁移。
 examples_zh:
   - "用 Bun 内置的 Bun.serve 写一个简单的 HTTP API 服务"
   - "帮我把这个 Express 项目从 Node.js 迁移到 Bun，并跑一遍测试"
-examples_ar:
-  - "استخدم Bun لهذه المهمة"
-  - "ساعدني في تطبيق Bun على مشروعي الحالي"
 ---
 
 # Bun

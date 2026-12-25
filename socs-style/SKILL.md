@@ -1,6 +1,5 @@
 ---
 name: "socs-style"
-name_ar: "أسلوب 《社会学研究》"
 description: >-
   Use when polishing the language of a 《社会学研究》 (Sociological Studies) manuscript — removing both policy-report tone (加强/完善/推进) and pure-technique tone (method-flexing), and restoring a scholarly sociological register with paragraph-leading topic sentences. Use after the problematic and mechanism are settled.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - socs
   - style
@@ -17,14 +15,10 @@ examples:
   - Use socs style for this task
   - Help me apply socs style to my current project
 name_zh: "《社会学研究》学理文风"
-description_ar: "استخدمه عند صقل لغة مخطوطة في 《社会学研究》(Sociological Studies) — إزالة نبرة التقرير السياسي (تعزيز/تحسين/دفع) ونبرة التقنية الخالصة (استعراض المنهج)، واستعادة السجل السوسيولوجي الأكاديمي مع جمل موضوعية في صدر الفقرات. استخدمه بعد استقرار الإشكالية والآلية."
 description_zh: "润色《社会学研究》稿件的语言，去掉“加强、完善、推进”式的政策汇报腔和炫方法的纯技术腔，恢复学理克制的社会学语域，用段首主题句承载判断，让每个大词都能兑现为机制和边界。"
 examples_zh:
   - "帮我删掉这篇稿子里的政策汇报腔和堆砌的大词"
   - "我的《社会学研究》稿子读起来像方法报告，帮我改成学理文风"
-examples_ar:
-  - "استخدم أسلوب 《社会学研究》 لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب 《社会学研究》 على مشروعي الحالي"
 ---
 
 # 学理文风（socs-style）

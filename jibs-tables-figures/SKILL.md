@@ -1,6 +1,5 @@
 ---
 name: "jibs-tables-figures"
-name_ar: "الجداول والأشكال — JIBS"
 description: >-
   Use when finalizing the tables and figures for a Journal of International Business Studies (JIBS) manuscript — cross-country descriptives, correlation/result tables, measurement-invariance and CMV diagnostic exhibits, cross-level interaction plots, and country-coverage maps, all in JIBS Style Guide form and counted inside the word limit. Polishes exhibits; do not invoke until the model and contribution are settled.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jibs
   - tables
@@ -18,14 +16,10 @@ examples:
   - Use jibs tables figures for this task
   - Help me apply jibs tables figures to my current project
 name_zh: "《Journal of International Business Studies》图表制作"
-description_ar: "استخدمها عند إنهاء جداول وأشكال مخطوطة Journal of International Business Studies (JIBS) — الإحصاءات الوصفية عبر الأمم، وجداول الارتباط/النتائج، وعروض تشخيص ثبات القياس وCMV، ورسوم التفاعل عبر المستويات، وخرائط تغطية البلدان، كلها بصيغة دليل أسلوب JIBS وتحسب ضمن حد الكلمات. تصقل العروض؛ لا تستدعيها قبل استقرار النموذج والمساهمة."
 description_zh: "整理 JIBS 投稿的表格与图，涵盖跨国描述统计、相关与结果表、测量不变性和共同方法偏差诊断表、跨层次交互图及国家覆盖地图，并按 JIBS 体例控制图表与字数预算。"
 examples_zh:
   - "帮我把这篇 JIBS 稿件的跨国样本表和国家覆盖地图按体例整理好"
   - "审稿人说跨层次交互图看不懂，帮我重画并精简表格到字数限制内"
-examples_ar:
-  - "استخدم الجداول والأشكال — JIBS لهذه المهمة"
-  - "ساعدني في تطبيق الجداول والأشكال — JIBS على مشروعي الحالي"
 ---
 
 # Exhibits in JIBS House Style (jibs-tables-figures)

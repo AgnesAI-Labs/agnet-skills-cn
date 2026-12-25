@@ -1,6 +1,5 @@
 ---
 name: "hpca-topic-selection"
-name_ar: "اختيار موضوع HPCA"
 description: >-
   Use when deciding whether a project is HPCA-shaped or better routed to ISCA, MICRO, ASPLOS, or a systems/theory venue, weighing whether the machine, the mechanism, or the measurement is the contribution, and whether the main track or the HPCA Industry track fits, from the winter seat of the architecture calendar.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - hpca
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use hpca topic selection for this task
   - Help me apply hpca topic selection to my current project
 name_zh: "HPCA 选题定位"
-description_ar: "استخدمه عند تحديد ما إذا كان المشروع على شكل HPCA أم يُوجَّه أفضل إلى ISCA أو MICRO أو ASPLOS أو منصة أنظمة/نظرية، مع الموازنة بين ما إذا كانت الآلة أو الآلية أو القياس هي المساهمة، وما إذا كان المسار الرئيسي أم مسار HPCA Industry يناسب، من المقعد الشتوي لتقويم المعمارية."
 description_zh: "判断研究项目是否适合 HPCA，还是该转向 ISCA、MICRO、ASPLOS 或系统/理论会议；衡量贡献重心在机器、机制还是测量，以及应投主会还是 HPCA Industry track，并结合体系结构会议日历看时机。"
 examples_zh:
   - "我这个新缓存结构的研究是投 HPCA 还是更适合 ISCA，Industry track 算不算选项？"
   - "帮我判断这篇论文的贡献到底在机制还是测量，HPCA 会不会觉得不够 architecture？"
-examples_ar:
-  - "استخدم اختيار موضوع HPCA لهذه المهمة"
-  - "ساعدني في تطبيق اختيار موضوع HPCA على مشروعي الحالي"
 ---
 
 # HPCA Topic Selection

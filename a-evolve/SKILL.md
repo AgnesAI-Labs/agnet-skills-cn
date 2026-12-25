@@ -1,6 +1,5 @@
 ---
 name: evolving-ai-agents
-name_ar: "تطوير وكلاء الذكاء الاصطناعي"
 description: >-
   Provides guidance for automatically evolving and optimizing AI agents across
   any domain using LLM-driven evolution algorithms. Use when building
@@ -12,7 +11,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - agent evolution
   - self-improving agents
@@ -24,15 +22,11 @@ examples:
   - Use evolving ai agents for this task
   - Help me apply evolving ai agents to my current project
 name_zh: "A-Evolve 智能体演化"
-description_ar: "يقدّم إرشادات لتطوير وكلاء الذكاء الاصطناعي وتحسينهم تلقائيًا في أي مجال باستخدام خوارزميات تطوير مدفوعة بالنماذج اللغوية. يُستخدم عند بناء وكلاء يحسّنون أنفسهم، أو تحسين مطالبات المهارات والوكلاء مقابل معايير، أو تنفيذ حلقات تقييم تلقائية للوكلاء."
 description_zh: >-
   基于 LLM 驱动的演化算法自动优化任意领域的 AI 智能体，把提示词、技能、记忆和工具表示为文件，通过求解-观察-演化循环在基准测试上迭代提升表现，支持自动门禁与回滚。
 examples_zh:
   - "用 A-Evolve 在 SWE-bench 上演化我的编码智能体提示词和技能"
   - "帮我搭一个能自我改进的客服智能体，并保留每次演化的版本历史"
-examples_ar:
-  - "استخدم تطوير وكلاء الذكاء الاصطناعي لهذه المهمة"
-  - "ساعدني في تطبيق تطوير وكلاء الذكاء الاصطناعي على مشروعي الحالي"
 ---
 
 # Evolving AI Agents with A-Evolve

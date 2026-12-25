@@ -1,6 +1,5 @@
 ---
 name: "testing-oauth2-implementation-flaws"
-name_ar: "اختبار عيوب تنفيذ OAuth2"
 description: >-
   Tests OAuth 2.0 and OpenID Connect implementations for authorization code interception, redirect URI manipulation, CSRF in OAuth flows, token leakage, scope escalation, and PKCE bypass, using Burp Suite Professional and the EsPReSSO extension to probe the authorization server, client, and token handling. Use when assessing OAuth2/OIDC flows or SSO systems for misconfigurations enabling account takeover.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - oauth2
   - implementation
@@ -18,14 +16,10 @@ examples:
   - Use testing oauth2 implementation flaws for this task
   - Help me apply testing oauth2 implementation flaws to my current project
 name_zh: "OAuth 2.0 实现缺陷测试"
-description_ar: "يختبر تنفيذات OAuth 2.0 وOpenID Connect بحثًا عن اعتراض رمز التخويل والتلاعب بـ redirect URI وCSRF في تدفقات OAuth وتسريب الرموز وتصعيد النطاق (scope) وتجاوز PKCE، باستخدام Burp Suite Professional وإضافة EsPReSSO لفحص خادم التخويل والعميل ومعالجة الرموز. يُستخدم عند تقييم تدفقات OAuth2/OIDC أو أنظمة SSO بحثًا عن إعدادات خاطئة تسمح بالاستيلاء على الحساب."
 description_zh: "测试 OAuth 2.0 和 OpenID Connect 实现的授权码拦截、redirect_uri 操纵、OAuth 流程 CSRF、令牌泄露、scope 越权和 PKCE 绕过，用 Burp Suite 与 EsPReSSO 扩展探测授权服务器和客户端。"
 examples_zh:
   - "帮我测试这个 OAuth 授权码流程，看 redirect_uri 校验能不能绕过"
   - "用 Burp 和 EsPReSSO 检查一下 state 参数和 PKCE 有没有正确实现"
-examples_ar:
-  - "استخدم اختبار عيوب تنفيذ OAuth2 لهذه المهمة"
-  - "ساعدني في تطبيق اختبار عيوب تنفيذ OAuth2 على مشروعي الحالي"
 ---
 # Testing OAuth2 Implementation Flaws
 

@@ -1,6 +1,5 @@
 ---
 name: "jar-workflow"
-name_ar: "سير عمل JAR"
 description: >-
   Use when deciding which jar-* sub-skill to invoke next, or when sequencing manuscript work from topic selection through rebuttal for a Journal of Accounting Research (JAR) manuscript. Routes — it does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jar
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use jar workflow for this task
   - Help me apply jar workflow to my current project
 name_zh: "《Journal of Accounting Research》项目流程"
-description_ar: "يُستخدم عند تقرير أي مهارة فرعية jar-* تستدعى تاليًا، أو عند تسلسل عمل المخطوطة من اختيار الموضوع حتى الرد على المراجعين لمخطوطة Journal of Accounting Research (JAR). يوجه — ولا يحل محل — المهارات المتخصصة."
 description_zh: "作为《Journal of Accounting Research》（JAR）稿件的分流技能，判断下一步该调用哪个 jar 专项技能，安排从选题到审稿回复的写作顺序；不替代专项技能。"
 examples_zh:
   - "我在写 JAR 稿件，帮我看现在该用哪个 jar 子技能"
   - "帮我把 JAR 论文从选题定位到审稿回复的步骤按顺序排好"
-examples_ar:
-  - "استخدم سير عمل JAR لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل JAR على مشروعي الحالي"
 ---
 
 # Journal of Accounting Research Workflow (jar-workflow)

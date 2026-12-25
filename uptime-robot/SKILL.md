@@ -1,6 +1,5 @@
 ---
 name: uptime-robot
-name_ar: "مراقبة UptimeRobot"
 description: >-
   Monitor website uptime with UptimeRobot. Use when a user asks to monitor
   website availability, get alerts when a site goes down, create a public status
@@ -11,7 +10,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - uptime
   - monitoring
@@ -22,15 +20,11 @@ examples:
   - Use uptime robot for this task
   - Help me apply uptime robot to my current project
 name_zh: "UptimeRobot 可用性监控"
-description_ar: "راقب توافر المواقع باستخدام UptimeRobot. يُستخدم عندما يطلب المستخدم مراقبة توافر موقع أو تلقي تنبيهات عند تعطّل موقع أو إنشاء صفحة حالة عامة أو إعداد مراقبة HTTP/ping/port."
 description_zh: >-
   使用 UptimeRobot 托管服务定时检查网站、API 和服务器可用性，支持 HTTP、关键字、Ping、端口、心跳、SSL 到期等监控类型，并提供多渠道告警和公开状态页。
 examples_zh:
   - "帮我用 UptimeRobot 监控新上线的 API，宕机时发邮件和 Slack 告警"
   - "给官网创建一个公开状态页，并添加每分钟检查一次的 HTTP 监控"
-examples_ar:
-  - "استخدم مراقبة UptimeRobot لهذه المهمة"
-  - "ساعدني في تطبيق مراقبة UptimeRobot على مشروعي الحالي"
 ---
 
 # UptimeRobot

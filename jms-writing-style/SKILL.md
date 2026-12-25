@@ -1,6 +1,5 @@
 ---
 name: "jms-writing-style"
-name_ar: "أسلوب الكتابة — JMS"
 description: >-
   Use when prose and structure are the bottleneck for a Journal of Management Studies (JMS) manuscript — landing the abstract and intro, sustaining a theory-forward narrative, and meeting house conventions (Harvard refs, UK/US English, 200-word abstract). Polishes the writing; it does not invent the contribution (jms-contribution-framing) or run the analysis.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jms
   - style
@@ -17,14 +15,10 @@ examples:
   - Use jms writing style for this task
   - Help me apply jms writing style to my current project
 name_zh: "《Journal of Management Studies》写作规范"
-description_ar: "استخدمها عندما يكون النص والبنية هو العقبة لمخطوطة Journal of Management Studies (JMS) — إيصال الملخص والمقدمة، والحفاظ على سرد نظري أولًا، والالتزام باصطلاحات المجلة (مراجع Harvard، والإنجليزية البريطانية/الأمريكية، وملخص من 200 كلمة). تصقل الكتابة؛ ولا تختلق المساهمة (jms-contribution-framing) ولا تجري التحليل."
 description_zh: "润色《Journal of Management Studies》（JMS）稿件的文字与结构：让摘要和引言点明贡献、保持理论先行的叙事，并符合 Harvard 引用、英式/美式拼写一致、200 词摘要等刊物体例。"
 examples_zh:
   - "我的 JMS 摘要写的都是“本文考察了”，帮我改成直接说贡献的 200 词摘要"
   - "帮我把这篇 JMS 稿件的引言压缩，尽快把理论和贡献亮出来"
-examples_ar:
-  - "استخدم أسلوب الكتابة — JMS لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب الكتابة — JMS على مشروعي الحالي"
 ---
 
 # Writing Style (jms-writing-style)

@@ -1,6 +1,5 @@
 ---
 name: "nbr-rebuttal"
-name_ar: "الرد على محكّمي 南开管理评论"
 description: >-
   Use to draft the revise-and-resubmit (R&R) response letter for 《南开管理评论》 (Nankai Business Review) — addressing reviewer concerns on theoretical contribution, mechanism logic, measurement (reliability/validity/CMV), analysis (mediation/moderation/HLM or experiment/qualitative rigor), and contextualization. Use only after the manuscript itself has been revised, not before.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - nbr
   - rebuttal
@@ -17,14 +15,10 @@ examples:
   - Use nbr rebuttal for this task
   - Help me apply nbr rebuttal to my current project
 name_zh: "《南开管理评论》审稿回复"
-description_ar: "استخدمه لصياغة خطاب رد المراجعة وإعادة التقديم (R&R) لـ《南开管理评论》(Nankai Business Review) — معالجة مخاوف المراجعين حول المساهمة النظرية، ومنطق الآلية، والقياس (الموثوقية/الصلاحية/CMV)، والتحليل (الوساطة/التعديل/HLM أو التجربة/الصرامة النوعية)، والسياقية. استخدمه فقط بعد مراجعة المخطوطة نفسها، لا قبل ذلك."
 description_zh: "起草《南开管理评论》返修稿的逐条回复信：针对理论贡献、假设机理、信效度与共同方法偏差、中介调节或多层分析、实验和质性严谨性以及中国情境化等高频意见，坚持先改正文再写回复。"
 examples_zh:
   - "收到《南开管理评论》R&R，审稿人说理论贡献只是验证，回复信怎么写？"
   - "审稿人同时质疑共同方法偏差和中介方法，帮我整合两份修改和回复"
-examples_ar:
-  - "استخدم الرد على محكّمي 南开管理评论 لهذه المهمة"
-  - "ساعدني في تطبيق الرد على محكّمي 南开管理评论 على مشروعي الحالي"
 ---
 
 # 外审回复（nbr-rebuttal）

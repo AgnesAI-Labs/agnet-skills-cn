@@ -1,6 +1,5 @@
 ---
 name: "international-conference-on-autonomous-agents-and-multiagent-systems"
-name_ar: "المؤتمر الدولي للوكلاء المستقلين وأنظمة الوكلاء المتعددين"
 description: >-
   Use when targeting International Conference on Autonomous Agents and Multiagent Systems (AAMAS) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for agents and multiagent systems.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - international
   - conference
@@ -21,14 +19,10 @@ examples:
   - Use international conference on autonomous agents and multiagent systems for this task
   - Help me apply international conference on autonomous agents and multiagent systems to my current project
 name_zh: "AAMAS 会议匹配"
-description_ar: "استخدمه عند الاستهداف في المؤتمر الدولي للوكلاء المستقلين وأنظمة الوكلاء المتعددين (AAMAS) أو عند تقرير مدى ملاءمة مخطوطة علوم حاسوب لهذه المنصة. يرمّز ملاءمة المؤتمر وتأطيره ومستوى الأدلة وفحوص دورة التقديم ونهج الرد على المراجعات ومخاطر الرفض الأولي للوكلاء وأنظمة الوكلاء المتعددين."
 description_zh: "判断自主智能体、多智能体学习、博弈交互、拍卖、谈判与协调论文是否适合投 AAMAS：要求智能体交互、激励或去中心化决策成为论文核心对象，并梳理投稿周期、审稿回复和桌拒风险。"
 examples_zh:
   - "我的多智能体强化学习协调论文适合投 AAMAS 吗？"
   - "帮我按 AAMAS 的定位评估这篇拍卖机制设计稿件"
-examples_ar:
-  - "استخدم المؤتمر الدولي للوكلاء المستقلين وأنظمة الوكلاء المتعددين لهذه المهمة"
-  - "ساعدني في تطبيق المؤتمر الدولي للوكلاء المستقلين وأنظمة الوكلاء المتعددين على مشروعي الحالي"
 ---
 
 # International Conference on Autonomous Agents and Multiagent Systems (AAMAS)

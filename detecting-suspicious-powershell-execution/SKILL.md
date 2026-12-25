@@ -1,6 +1,5 @@
 ---
 name: "detecting-suspicious-powershell-execution"
-name_ar: "كشف تنفيذ PowerShell المشبوه"
 description: >-
   Hunt for suspicious PowerShell execution (T1059.001) such as encoded commands, download cradles, AMSI bypass, and constrained language mode evasion using EDR telemetry (CrowdStrike, Microsoft Defender for Endpoint), Sysmon, and SIEM queries (Splunk, Elastic). Use when proactively threat hunting, triaging EDR/SIEM alerts, or scoping an incident involving malicious PowerShell activity.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - suspicious
   - powershell
@@ -18,14 +16,10 @@ examples:
   - Use detecting suspicious powershell execution for this task
   - Help me apply detecting suspicious powershell execution to my current project
 name_zh: "可疑 PowerShell 执行检测"
-description_ar: "اصطد تنفيذ PowerShell المشبوه (T1059.001) مثل الأوامر المُرمّزة، وdownloader cradles، وتجاوز AMSI، والتهرب من وضع اللغة المقيّد باستخدام بيانات EDR (CrowdStrike، Microsoft Defender for Endpoint)، وSysmon، واستعلامات SIEM (Splunk، Elastic). استخدمها عند صيد التهديدات استباقيًا، أو فرز تنبيهات EDR/SIEM، أو تحديد نطاق حادث يتضمن نشاط PowerShell خبيثًا."
 description_zh: "借助 CrowdStrike、Microsoft Defender for Endpoint 等 EDR 遥测、Sysmon 和 Splunk/Elastic SIEM 查询，狩猎编码命令、下载执行、AMSI 绕过和受限语言模式规避等可疑 PowerShell 执行（T1059.001）。"
 examples_zh:
   - "用 Sysmon 和 Splunk 查有没有人用编码命令和下载器执行 PowerShell"
   - "排查 EDR 告警里的 PowerShell 活动是否涉及 AMSI 绕过"
-examples_ar:
-  - "استخدم كشف تنفيذ PowerShell المشبوه لهذه المهمة"
-  - "ساعدني في تطبيق كشف تنفيذ PowerShell المشبوه على مشروعي الحالي"
 ---
 
 # Detecting Suspicious Powershell Execution

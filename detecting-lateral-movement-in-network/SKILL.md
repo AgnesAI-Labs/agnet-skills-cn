@@ -1,6 +1,5 @@
 ---
 name: "detecting-lateral-movement-in-network"
-name_ar: "كشف الحركة الجانبية في الشبكة"
 description: >-
   'Identifies lateral movement techniques in enterprise networks by analyzing authentication logs, network flows, SMB traffic, and RDP sessions using Zeek, Velociraptor, and SIEM correlation rules to detect attackers moving between systems. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - lateral
   - movement
@@ -18,14 +16,10 @@ examples:
   - Use detecting lateral movement in network for this task
   - Help me apply detecting lateral movement in network to my current project
 name_zh: "网络横向移动检测"
-description_ar: "يحدد تقنيات الحركة الجانبية في الشبكات المؤسسية بتحليل سجلات المصادقة وتدفقات الشبكة وحركة SMB وجلسات RDP باستخدام Zeek وVelociraptor وقواعد ربط SIEM لكشف انتقال المهاجمين بين الأنظمة."
 description_zh: "分析认证日志、网络流、SMB 流量和 RDP 会话，结合 Zeek、Velociraptor 和 SIEM 关联规则，识别攻击者在内网主机之间移动的横向移动行为。"
 examples_zh:
   - "结合 Zeek 流日志和 Windows 登录日志，找出攻击者在内网横向移动的路径"
   - "用 Velociraptor 收集 SMB 和 RDP 会话数据排查跳板活动"
-examples_ar:
-  - "استخدم كشف الحركة الجانبية في الشبكة لهذه المهمة"
-  - "ساعدني في تطبيق كشف الحركة الجانبية في الشبكة على مشروعي الحالي"
 ---
 # Detecting Lateral Movement in Network
 

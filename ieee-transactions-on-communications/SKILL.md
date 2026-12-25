@@ -1,6 +1,5 @@
 ---
 name: "ieee-transactions-on-communications"
-name_ar: "مجلة TCOM"
 description: >-
   Use when targeting IEEE Transactions on Communications (TCOM) or deciding whether a communication-systems manuscript fits this venue. Encodes the journal's fit, the analysis-plus-simulation bar, the system-performance expectation, the TCOM-vs-TWC-vs-JSAC routing, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ieee
   - transactions
@@ -18,14 +16,10 @@ examples:
   - Use ieee transactions on communications for this task
   - Help me apply ieee transactions on communications to my current project
 name_zh: "《IEEE Transactions on Communications》期刊匹配"
-description_ar: "استخدمه عند الاستهداف لمجلة IEEE Transactions on Communications (TCOM) أو عند تحديد ما إذا كانت مخطوطة أنظمة اتصالات تناسب هذه المنصة. يرمّز ملاءمة المجلة، ومعيار التحليل + المحاكاة، وتوقع أداء النظام، وتوجيه TCOM مقابل TWC مقابل JSAC، وأسلوب المجلة، وإعادة فحص التقديم الرسمي، وتقديرات الرفض المكتبي."
 description_zh: "评估通信系统论文与 IEEE 通信汇刊（TCOM）的匹配度，强调带定量性能分析的系统贡献，需解析推导并以仿真佐证，同时帮助在 TCOM、TWC 和 JSAC 之间选刊。"
 examples_zh:
   - "我的调制检测论文适合投 IEEE TCOM 还是 TWC？"
   - "按 TCOM 的标准检查这篇编码论文的分析与仿真是否配套"
-examples_ar:
-  - "استخدم مجلة TCOM لهذه المهمة"
-  - "ساعدني في تطبيق مجلة TCOM على مشروعي الحالي"
 ---
 
 # IEEE Transactions on Communications (ieee-transactions-on-communications)

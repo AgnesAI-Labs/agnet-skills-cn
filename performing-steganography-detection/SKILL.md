@@ -1,6 +1,5 @@
 ---
 name: "performing-steganography-detection"
-name_ar: "كشف التخفي في الوسائط"
 description: >-
   Detects and extracts hidden data embedded in images, audio, and other media files using steganalysis tools such as StegDetect, zsteg, stegsolve, binwalk, steghide, and OpenStego to uncover covert communication channels. Use when investigating suspected data hiding or exfiltration via media files, espionage/insider-threat cases, or anomalies in media file properties found during standard file analysis.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - steganography
   - detection
@@ -17,14 +15,10 @@ examples:
   - Use performing steganography detection for this task
   - Help me apply performing steganography detection to my current project
 name_zh: "隐写数据检测与提取"
-description_ar: "يكتشف البيانات المخفية المضمّنة في الصور والصوت والملفات الوسائطية الأخرى ويستخرجها باستخدام أدوات تحليل التخفي مثل StegDetect وzsteg وstegsolve وbinwalk وsteghide وOpenStego لكشف قنوات التواصل السرية. استخدمه عند التحقيق في إخفاء أو تسريب بيانات مشتبه عبر الملفات الوسائطية، أو قضايا التجسس/التهديدات الداخلية، أو الشذوذ في خصائص الملفات الوسائطية المكتشفة أثناء تحليل الملفات القياسي."
 description_zh: "用 StegDetect、zsteg、stegsolve、binwalk、steghide、OpenStego 和 ExifTool 检测并提取藏匿在图片、音频等媒体文件中的隐藏数据，排查隐秘通信或数据外泄案件中的媒体异常。"
 examples_zh:
   - "这张图片大小和分辨率不太对劲，帮我查查是不是藏了隐写数据"
   - "用 zsteg 和 binwalk 分析这批 PNG 文件里有没有嵌入的隐藏信息"
-examples_ar:
-  - "استخدم كشف التخفي في الوسائط لهذه المهمة"
-  - "ساعدني في تطبيق كشف التخفي في الوسائط على مشروعي الحالي"
 ---
 
 # Performing Steganography Detection

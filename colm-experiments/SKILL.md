@@ -1,6 +1,5 @@
 ---
 name: "colm-experiments"
-name_ar: "تجارب COLM"
 description: >-
   Use when designing or auditing the empirical core of a COLM paper — contamination analysis for evaluation data, fair baselines under matched prompting and compute, pinned model versions and decoding parameters, uncertainty over runs and samples, scaling coverage, and honest reporting of API-model comparisons.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - colm
   - experiments
@@ -17,14 +15,10 @@ examples:
   - Use colm experiments for this task
   - Help me apply colm experiments to my current project
 name_zh: "COLM 实验设计"
-description_ar: "استخدمه عند تصميم أو تدقيق الجوهر التجريبي لورقة COLM — تحليل التلوث لبيانات التقييم، وخطوط أساس عادلة بمطالبات وحوسبة متطابقة، وإصدارات نماذج ومعاملات فك تشفير مثبتة، وعدم يقين عبر التشغيلات والعينات، وتغطية القياس، والإبلاغ الصادق عن مقارنات نماذج API."
 description_zh: "为 COLM 论文设计或审计实验：做评估数据污染分析、在匹配提示词和算力下的公平基线、固定模型版本和解码参数、报告多次运行与样本的不确定性、覆盖不同规模并诚实报告 API 模型比较。"
 examples_zh:
   - "帮我按 COLM 标准检查实验部分的数据污染声明、基线公平性和模型版本固定"
   - "审稿人说我的 API 基线不公平，帮我设计匹配提示词和算力的对照实验"
-examples_ar:
-  - "استخدم تجارب COLM لهذه المهمة"
-  - "ساعدني في تطبيق تجارب COLM على مشروعي الحالي"
 ---
 
 # COLM Experiments

@@ -1,6 +1,5 @@
 ---
 name: openpiv
-name_ar: "OpenPIV"
 description: >-
   Performs Particle Image Velocimetry (PIV) analysis with OpenPIV. Use when
   extracting velocity fields from PIV image pairs, analyzing fluid dynamics or
@@ -13,22 +12,17 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - openpiv
 examples:
   - Use openpiv for this task
   - Help me apply openpiv to my current project
 name_zh: "OpenPIV 粒子图像测速"
-description_ar: "ينفّذ تحليل قياس سرعة الجسيمات بالصور (PIV) باستخدام OpenPIV. استخدمه عند استخراج حقول السرعة من أزواج صور PIV، أو تحليل ديناميكيات الموائع أو تجارب تصور التدفق، أو الربط التبادلي لنوافذ الاستجواب، أو التحقق من متجهات PIV الشاذة واستبدالها، أو حساب الدوامة ومعدل الانفعال وإحصاءات الاضطراب من حقول السرعة المقيسة."
 description_zh: >-
   使用 OpenPIV 对粒子图像测速（PIV）图像对做分析并提取流场速度矢量，支持互相关计算、异常矢量校验替换、平滑，以及涡量、应变率和湍流统计量计算。
 examples_zh:
   - "用 OpenPIV 从这两张 PIV 图像对里提取速度场并绘制流线"
   - "帮我校验并替换 OpenPIV 结果里的异常矢量，再计算涡量"
-examples_ar:
-  - "استخدم OpenPIV لهذه المهمة"
-  - "ساعدني في تطبيق OpenPIV على مشروعي الحالي"
 ---
 
 # OpenPIV

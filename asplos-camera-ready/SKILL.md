@@ -1,6 +1,5 @@
 ---
 name: "asplos-camera-ready"
-name_ar: "نسخة ASPLOS النهائية"
 description: >-
   Use when converting an ASPLOS acceptance or Major Revision decision into a publishable ACM paper within the six-week window — de-anonymization, ACM rights and template obligations, the revision change note, artifact-appendix integration and badge placement, and Digital Library metadata checks.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - asplos
   - camera
@@ -18,14 +16,10 @@ examples:
   - Use asplos camera ready for this task
   - Help me apply asplos camera ready to my current project
 name_zh: "ASPLOS 最终版准备"
-description_ar: "يُستخدم عند تحويل قبول ASPLOS أو قرار المراجعة الكبرى إلى ورقة ACM قابلة للنشر ضمن نافذة الستة أسابيع — إزالة إخفاء الهوية وحقوق ACM والتزامات القالب وملاحظة تغييرات المراجعة ودمج ملحق المصنوع وموضع الشارة وفحوصات البيانات الوصفية لـ Digital Library."
 description_zh: "在 ASPLOS 录用或 Major Revision 通知后约六周的窗口内完成可发表的 ACM 论文：区分录用论文与修订重投两条路径，系统解除匿名、履行 ACM 版权与模板要求、写修订变更说明、整合产物附录与徽章位置并核对数字图书馆元数据。"
 examples_zh:
   - "ASPLOS 录用了，帮我检查六周 camera-ready 窗口里的匿名解除、ACM 模板和版权表单"
   - "ASPLOS 给了 Major Revision，这次是当投稿重审，camera-ready 阶段的处理有什么不同？"
-examples_ar:
-  - "استخدم نسخة ASPLOS النهائية لهذه المهمة"
-  - "ساعدني في تطبيق نسخة ASPLOS النهائية على مشروعي الحالي"
 ---
 
 # ASPLOS Camera-Ready

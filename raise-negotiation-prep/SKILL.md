@@ -1,6 +1,5 @@
 ---
 name: raise-negotiation-prep
-name_ar: "التحضير لتفاوض الراتب"
 description: >-
   Market salary research, accomplishment quantification, negotiation scripts,
   total compensation analysis, timing strategy.
@@ -10,7 +9,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - raise
   - negotiation
@@ -19,15 +17,11 @@ examples:
   - Use raise negotiation prep for this task
   - Help me apply raise negotiation prep to my current project
 name_zh: "涨薪谈判准备"
-description_ar: "بحث رواتب السوق، وتكميم الإنجازات، ونصوص التفاوض، وتحليل إجمالي التعويضات، واستراتيجية التوقيت."
 description_zh: >-
   为薪资谈判做准备，包括市场薪酬调研、工作成果量化、谈判话术、总薪酬分析和谈判时机策略。
 examples_zh:
   - "我准备和老板谈涨薪，帮我调研同岗位市场薪资并整理成果清单"
   - "给我准备一段谈加薪的话术，顺便算一下总包怎么对比"
-examples_ar:
-  - "استخدم التحضير لتفاوض الراتب لهذه المهمة"
-  - "ساعدني في تطبيق التحضير لتفاوض الراتب على مشروعي الحالي"
 ---
 
 # Raise Negotiation Prep

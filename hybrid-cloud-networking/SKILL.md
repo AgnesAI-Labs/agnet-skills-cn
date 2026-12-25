@@ -1,6 +1,5 @@
 ---
 name: hybrid-cloud-networking
-name_ar: "شبكات السحابة الهجينة"
 description: >-
   Configure secure, high-performance connectivity between on-premises
   infrastructure and cloud platforms using VPN and dedicated connections. Use
@@ -12,7 +11,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - hybrid
   - cloud
@@ -21,15 +19,11 @@ examples:
   - Use hybrid cloud networking for this task
   - Help me apply hybrid cloud networking to my current project
 name_zh: "混合云网络连接"
-description_ar: "اضبط اتصالًا آمنًا وعالي الأداء بين البنية المحلية ومنصات السحابة باستخدام VPN والاتصالات المخصصة. استخدمه عند بناء معماريات السحابة الهجينة، أو ربط مراكز البيانات بالسحابة، أو تنفيذ شبكات آمنة عبر المواقع."
 description_zh: >-
   配置本地数据中心与 AWS、Azure、GCP、OCI 等云平台之间的安全高速连接，涵盖 IPSec VPN、专线接入、BGP 路由，以及 Hub-and-Spoke、多区域和多云等混合网络模式。
 examples_zh:
   - "设计一套把公司机房通过 IPSec VPN 接入 AWS 的混合云网络方案"
   - "帮我对比用 Azure ExpressRoute 专线和 VPN 连接本地机房的成本与延迟"
-examples_ar:
-  - "استخدم شبكات السحابة الهجينة لهذه المهمة"
-  - "ساعدني في تطبيق شبكات السحابة الهجينة على مشروعي الحالي"
 ---
 
 # Hybrid Cloud Networking

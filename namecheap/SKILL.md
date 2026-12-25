@@ -1,23 +1,17 @@
 ---
 name: namecheap
-name_ar: "Namecheap"
 name_zh: "Namecheap DNS 管理"
-description_ar: "أدِر سجلات DNS للنطاقات المسجلة لدى Namecheap عبر API الخاص بها. اسرد النطاقات، واعرض/أضف/حدّث/احذف مدخلات مضيف DNS (A، AAAA، CNAME، MX، TXT، إلخ)، وأرشد المستخدمين خلال إعداد API بما يشمل كشف IP العام وتهيئة بيانات الاعتماد. استخدمه عندما يذكر المستخدم Namecheap أو سجلات DNS أو إدارة النطاقات، أو يريد إضافة/تغيير/حذف سجلات A أو CNAME أو MX أو TXT لنطاقاته."
 description: Manage DNS records for domains registered with Namecheap via their API. List domains, view/add/update/remove DNS host entries (A, AAAA, CNAME, MX, TXT, etc.), and guide users through API setup including public IP detection and credential configuration. Use when the user mentions Namecheap, DNS records, domain management, or wants to add/change/remove A records, CNAME records, MX records, or TXT records for their domains.
 description_zh: "通过 Namecheap API 管理域名 DNS 记录：列出域名、增删改查 A/AAAA/CNAME/MX/TXT 等记录，并引导完成 API 设置（含公网 IP 检测与凭据配置）。管理 Namecheap 域名时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Add an A record for this subdomain"
   - "Update the MX records for our domain"
 examples_zh:
   - "给这个子域名加一条 A 记录"
   - "更新一下我们域名的 MX 记录"
-examples_ar:
-  - "أضف سجل A لهذا النطاق الفرعي"
-  - "حدّث سجلات MX لنطاقنا"
 author: GitHub
 version: 1.0.0
 tags:

@@ -1,6 +1,5 @@
 ---
 name: "popl-camera-ready"
-name_ar: "النسخة النهائية لـ POPL"
 description: >-
   Use when a POPL paper is conditionally accepted — planning the mandatory revision the Review Committee must approve, de-anonymizing for PACMPL Issue POPL, handling ORCID/open-access/APC steps on the ACM side, syncing the paper with its proof artifact, and preparing the January talk.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - popl
   - camera
@@ -18,14 +16,10 @@ examples:
   - Use popl camera ready for this task
   - Help me apply popl camera ready to my current project
 name_zh: "POPL 最终版准备"
-description_ar: "استخدمها عند القبول المشروط لورقة POPL — التخطيط للمراجعة الإلزامية التي يجب أن توافق عليها لجنة المراجعة، ورفع إخفاء الهوية لعدد PACMPL Issue POPL، والتعامل مع خطوات ORCID والوصول المفتوح وAPC من جهة ACM، ومزامنة الورقة مع دليل البرهان، وتحضير محاضرة يناير."
 description_zh: "处理 POPL 有条件录用后的最终版：完成评审委员会必须批准的强制修改、为 PACMPL Issue POPL 去匿名、处理 ORCID、开放获取与 APC 等 ACM 流程、让论文与证明产物保持一致，并准备一月会议报告。"
 examples_zh:
   - "POPL 给了 conditional accept，帮我把委员会要求的修改逐条落实"
   - "POPL camera-ready 要处理 PACMPL 的开放获取和 ORCID，还有一月报告怎么准备？"
-examples_ar:
-  - "استخدم النسخة النهائية لـ POPL لهذه المهمة"
-  - "ساعدني في تطبيق النسخة النهائية لـ POPL على مشروعي الحالي"
 ---
 
 # POPL Camera-Ready and Conditional-Acceptance Revision

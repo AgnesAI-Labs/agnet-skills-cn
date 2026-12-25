@@ -1,6 +1,5 @@
 ---
 name: "ylj-footnotes-and-cite-check"
-name_ar: "تدقيق الحواشي والاستشهادات في YLJ"
 description: >-
   Use when running the final footnote-apparatus audit of a The Yale Law Journal (YLJ) piece — verifying every cite exists, is pinpointed, is correct Bluebook form, and actually supports its sentence, in preparation for (or during) the student source-pull. It verifies; it does not construct new cites (ylj-sources-and-bluebook).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ylj
   - footnotes
@@ -19,14 +17,10 @@ examples:
   - Use ylj footnotes and cite check for this task
   - Help me apply ylj footnotes and cite check to my current project
 name_zh: "《The Yale Law Journal》脚注与引证核查"
-description_ar: "يُستخدم عند إجراء التدقيق النهائي لجهاز الحواشي لمقال في The Yale Law Journal (YLJ) — التحقق من وجود كل استشهاد، ودقة الإشارة إليه، وصحة صيغته وفق Bluebook، وأنه يدعم جملته فعلًا، تحضيرًا لسحب الطلاب للمصادر (أو أثناءه). يتحقق؛ ولا يبني استشهادات جديدة (ylj-sources-and-bluebook)."
 description_zh: "对《The Yale Law Journal》稿件做投稿前及编辑期的脚注审计：确认每条引证存在、精确到页、Bluebook 格式正确且真正支撑对应句子，为编辑部逐条核验资料来源的来源核查做好准备。"
 examples_zh:
   - "投稿前帮我逐条核对这篇耶鲁法律杂志稿子的脚注，看每条引证是否真的支持句子"
   - "学生编辑发来一串来源核查质询，帮我整理回答并修正 Bluebook 短引用"
-examples_ar:
-  - "استخدم تدقيق الحواشي والاستشهادات في YLJ لهذه المهمة"
-  - "ساعدني في تطبيق تدقيق الحواشي والاستشهادات في YLJ على مشروعي الحالي"
 ---
 
 # Footnotes & Cite-Check (ylj-footnotes-and-cite-check)

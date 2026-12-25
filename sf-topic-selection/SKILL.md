@@ -1,6 +1,5 @@
 ---
 name: "sf-topic-selection"
-name_ar: "اختيار الموضوع لمجلة Social Forces"
 description: >-
   Use when deciding whether a project fits Social Forces (SF) and how to frame it. SF is a general social-science journal (centered on sociology) that prizes methodological rigor and a theoretically grounded contribution of interest to a broad audience. Helps frame the question and judge fit; it does not collect data.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - sf
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use sf topic selection for this task
   - Help me apply sf topic selection to my current project
 name_zh: "《Social Forces》选题定位"
-description_ar: "يُستخدم عند تقرير ما إذا كان المشروع يناسب Social Forces (SF) وكيفية تأطيره. SF مجلة عامة للعلوم الاجتماعية (محورها علم الاجتماع) تقدّر الصرامة المنهجية والمساهمة المؤسسة نظريًا ذات الاهتمام لجمهور واسع. يساعد في تأطير السؤال والحكم على الملاءمة ولا يجمع البيانات."
 description_zh: "判断研究项目是否适合《Social Forces》这一以社会学为核心的综合性社会科学期刊，该刊重视方法严谨与面向广泛读者的理论贡献，并帮助框定研究问题和确定定位。"
 examples_zh:
   - "这个社会学计算研究适不适合投 Social Forces？"
   - "帮我判断这篇论文投《社会力量》还是更合适的专业期刊，并拟出核心问题"
-examples_ar:
-  - "استخدم اختيار الموضوع لمجلة Social Forces لهذه المهمة"
-  - "ساعدني في تطبيق اختيار الموضوع لمجلة Social Forces على مشروعي الحالي"
 ---
 
 # Topic Selection & Fit (sf-topic-selection)

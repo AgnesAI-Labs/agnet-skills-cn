@@ -1,6 +1,5 @@
 ---
 name: "hrm-rebuttal"
-name_ar: "رد HRM"
 description: >-
   Use when drafting the revision and response letter after a Human Resource Management (Wiley "HRM") revise-and-resubmit — structuring point-by-point responses to the action editor and reviewers across the journal's developmental, multi-round, double-blind process. Drafts the response after revisions; it does not interpret the decision letter (hrm-review-process).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - hrm
   - rebuttal
@@ -17,14 +15,10 @@ examples:
   - Use hrm rebuttal for this task
   - Help me apply hrm rebuttal to my current project
 name_zh: "《Human Resource Management》审稿回复"
-description_ar: "استخدمه عند صياغة المراجعة وخطاب الرد بعد «مراجعة وإعادة تقديم» في Human Resource Management (Wiley «HRM») — هيكلة ردود نقطة بنقطة للمحرر التنفيذي والمراجعين عبر عملية المجلة التنموية متعددة الجولات مزدوجة التعمية. يصوغ الرد بعد المراجعات؛ ولا يفسر خطاب القرار (hrm-review-process)."
 description_zh: "在修订完 Human Resource Management 稿件后起草给主编和审稿人的逐条回复信，应对该刊发展性、多轮双盲评审文化下的意见分歧；只整理修订说明与回复，不解读决定信。"
 examples_zh:
   - "Human Resource Management 给了 R&R，两位审稿人要求相反，帮我给 action editor 写平衡的逐条回复"
   - "我已经改完 HRM 稿件，帮我把修改对照写成一封回应审稿人和编辑的 response letter"
-examples_ar:
-  - "استخدم رد HRM لهذه المهمة"
-  - "ساعدني في تطبيق رد HRM على مشروعي الحالي"
 ---
 
 # R&R Response & Rebuttal (hrm-rebuttal)

@@ -1,23 +1,17 @@
 ---
 name: nestjs-patterns
-name_ar: "أنماط NestJS"
 name_zh: "NestJS 架构模式"
-description_ar: "أنماط معمارية NestJS للوحدات والمتحكمات والمزوّدات والتحقق من DTO والحرّاس والمعترضات والتهيئة والخلفيات الإنتاجية بـ TypeScript."
 description: NestJS architecture patterns for modules, controllers, providers, DTO validation, guards, interceptors, config, and production-grade TypeScript backends.
 description_zh: "NestJS 生产级架构模式：模块、控制器、provider、DTO 校验、guards、interceptors、配置与 TypeScript 后端组织。构建 NestJS API 或服务时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Structure this NestJS module properly"
   - "Add guards and interceptors to our API"
 examples_zh:
   - "把这个 NestJS 模块的结构理顺"
   - "给我们的 API 加守卫和拦截器"
-examples_ar:
-  - "هيكل وحدة NestJS هذه بشكل صحيح"
-  - "أضف الحرّاس والمعترضات إلى API لدينا"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

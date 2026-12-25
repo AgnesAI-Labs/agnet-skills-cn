@@ -1,6 +1,5 @@
 ---
 name: "implementing-devsecops-security-scanning"
-name_ar: "تنفيذ الفحص الأمني DevSecOps"
 description: >-
   'Integrates SAST, DAST, and SCA into CI/CD pipelines using Semgrep for SAST, Trivy for SCA and container scanning, OWASP ZAP for DAST, and Gitleaks for secrets detection. Use when setting up automated security scanning in CI/CD, shifting security left, meeting compliance mandates (SOC 2, PCI-DSS, ISO 27001), or gating deployments on critical vulnerabilities. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - devsecops
   - security
@@ -17,14 +15,10 @@ examples:
   - Use implementing devsecops security scanning for this task
   - Help me apply implementing devsecops security scanning to my current project
 name_zh: "DevSecOps 流水线安全扫描"
-description_ar: "يدمج SAST وDAST وSCA في مسارات CI/CD باستخدام Semgrep لـ SAST وTrivy لـ SCA وفحص الحاويات وOWASP ZAP لـ DAST وGitleaks لكشف الأسرار. استخدمه عند إعداد فحص أمني آلي في CI/CD أو نقل الأمن إلى اليسار أو استيفاء متطلبات الامتثال (SOC 2 وPCI-DSS وISO 27001) أو تقييد النشر بناءً على الثغرات الحرجة."
 description_zh: "在 CI/CD 中集成 Semgrep（SAST）、Trivy（SCA 与容器扫描）、OWASP ZAP（DAST）和 Gitleaks（密钥检测），在提交阶段拦截漏洞与泄露凭据，可满足 SOC 2、PCI-DSS、ISO 27001 的自动化测试要求。"
 examples_zh:
   - "给 GitHub Actions 流水线加上 Semgrep、Trivy 和 Gitleaks，有严重漏洞就阻断合并"
   - "帮我用 OWASP ZAP 在预发布环境跑一轮 DAST，并把结果汇总到构建报告里"
-examples_ar:
-  - "استخدم تنفيذ الفحص الأمني DevSecOps لهذه المهمة"
-  - "ساعدني في تطبيق تنفيذ الفحص الأمني DevSecOps على مشروعي الحالي"
 ---
 
 # Implementing DevSecOps Security Scanning

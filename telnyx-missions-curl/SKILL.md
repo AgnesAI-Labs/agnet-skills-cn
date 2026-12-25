@@ -1,6 +1,5 @@
 ---
 name: "telnyx-missions-curl"
-name_ar: "المهام — REST API (curl)"
 description: >-
   Create and manage Telnyx Missions — automated workflows, tasks, and sub-resources for AI-driven telecom operations. This skill provides REST API (curl) examples.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - missions
@@ -18,14 +16,10 @@ examples:
   - Use telnyx missions curl for this task
   - Help me apply telnyx missions curl to my current project
 name_zh: "Telnyx Missions 自动化任务（cURL）"
-description_ar: "أنشئ وأدِر Telnyx Missions — سير عمل آلي ومهام وموارد فرعية لعمليات الاتصالات المدفوعة بالذكاء الاصطناعي. توفّر هذه المهارة أمثلة REST API (curl)."
 description_zh: "用 cURL 调用 Telnyx REST API 创建和管理 Telnyx Missions 自动化工作流、任务及子资源，用于 AI 驱动的电信运营场景，以 Bearer API Key 鉴权并处理 429/422/401 响应。"
 examples_zh:
   - "用 cURL 调用 REST API 创建一个 Telnyx Missions 自动化工作流并列出它的任务"
   - "用 cURL 调 REST API，查看某个 Mission 的待执行任务并更新其子资源状态"
-examples_ar:
-  - "استخدم المهام — REST API (curl) لهذه المهمة"
-  - "ساعدني في تطبيق المهام — REST API (curl) على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

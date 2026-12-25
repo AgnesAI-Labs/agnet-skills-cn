@@ -1,6 +1,5 @@
 ---
 name: "amr-rebuttal"
-name_ar: "ردّ AMR"
 description: >-
   Use when writing the response document for an Academy of Management Review (AMR) Revise & Resubmit — structuring point-by-point replies that show the theory was genuinely strengthened, not just defended. Drafts the response; revise the manuscript's theory FIRST (amr-theory-development / amr-data-analysis) before writing the letter.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - amr
   - rebuttal
@@ -17,14 +15,10 @@ examples:
   - Use amr rebuttal for this task
   - Help me apply amr rebuttal to my current project
 name_zh: "《Academy of Management Review》审稿回复"
-description_ar: "يُستخدم عند كتابة وثيقة الرد على Revise & Resubmit في Academy of Management Review (AMR) — هيكلة ردود نقطة بنقطة تُظهر أن النظرية تعززت فعلًا لا دُفع عنها فقط. يصوغ الرد؛ وراجع نظرية المخطوطة أولًا (amr-theory-development / amr-data-analysis) قبل كتابة الخطاب."
 description_zh: "为 AMR 的修改重投（R&R）撰写回复文件，逐条展示理论确实被强化而非只是辩护；提醒先修改稿件理论再写回复信。"
 examples_zh:
   - "收到 AMR 的 R&R，我改完理论后帮我写逐条回复审稿人的文件"
   - "审稿人要求补理论细节，帮我把改动和回复信对应起来写清楚"
-examples_ar:
-  - "استخدم ردّ AMR لهذه المهمة"
-  - "ساعدني في تطبيق ردّ AMR على مشروعي الحالي"
 ---
 
 # R&R Response Document (amr-rebuttal)

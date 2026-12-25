@@ -1,23 +1,17 @@
 ---
 name: azure-servicebus-ts
-name_ar: "Azure Service Bus لـ JavaScript"
 name_zh: "Service Bus TypeScript"
-description_ar: "بناء تطبيقات مراسلة باستخدام SDK الخاص بـ Azure Service Bus لـ JavaScript (@azure/service-bus). استخدمها عند تنفيذ قوائم الانتظار أو الموضوعات/الاشتراكات أو جلسات الرسائل أو معالجة الرسائل الميتة أو أنماط المراسلة المؤسسية."
 description: "Build messaging applications using Azure Service Bus SDK for JavaScript (@azure/service-bus). Use when implementing queues, topics/subscriptions, message sessions, dead-letter handling, or enterprise messaging patterns."
 description_zh: "用 Azure Service Bus JavaScript/TypeScript SDK 构建消息应用：队列、主题订阅、消息会话与死信处理。在 Node/TS 中接入企业消息时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Handle message sessions in TypeScript"
   - "Implement dead-letter handling"
 examples_zh:
   - "在 TypeScript 里处理消息会话"
   - "实现死信处理逻辑"
-examples_ar:
-  - "تعامل مع جلسات الرسائل في TypeScript"
-  - "نفّذ معالجة الرسائل الميتة"
 author: Microsoft
 version: 1.0.0
 tags:

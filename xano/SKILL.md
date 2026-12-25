@@ -1,6 +1,5 @@
 ---
 name: xano
-name_ar: "منصة Xano"
 description: >-
   Xano is a no-code/low-code backend platform for building REST APIs, a
   PostgreSQL database and user authentication without server code. Use when
@@ -15,7 +14,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - no-code-backend
   - api-builder
@@ -26,15 +24,11 @@ examples:
   - Use xano for this task
   - Help me apply xano to my current project
 name_zh: "Xano 无代码后端"
-description_ar: "Xano منصة خلفية بلا كود/منخفضة الكود لبناء واجهات REST API وقاعدة بيانات PostgreSQL ومصادقة مستخدمين دون كود خادم. يُستخدم عندما يطلب أحد «بناء خلفية بـ Xano»، «إنشاء Xano API»، «كتابة XanoScript»، «إضافة تسجيل الدخول والتسجيل إلى Xano»، «ربط واجهة أمامية بـ Xano»، أو «إدارة مساحة عمل Xano من CLI». يغطي الجداول ونقاط نهاية API والمصادقة والمهام الخلفية وwebhooks وXano CLI وDeveloper MCP للعمل مع وكلاء الذكاء الاصطناعي."
 description_zh: >-
   使用 Xano 无代码/低代码平台搭建 REST API、PostgreSQL 数据库和用户认证，支持数据表、接口、后台任务、Webhook 以及 CLI 和 MCP 集成。
 examples_zh:
   - "在 Xano 里建一个带登录注册和商品表的 REST API"
   - "用 Xano CLI 把前端应用连接到后端的用户认证接口"
-examples_ar:
-  - "استخدم منصة Xano لهذه المهمة"
-  - "ساعدني في تطبيق منصة Xano على مشروعي الحالي"
 ---
 
 # Xano — No-Code Backend Builder

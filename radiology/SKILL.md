@@ -1,6 +1,5 @@
 ---
 name: "radiology"
-name_ar: "مجلة Radiology"
 description: >-
   Use when targeting Radiology (RSNA) or deciding whether a medical-imaging study fits this venue. Encodes the journal's fit, the diagnostic-accuracy and imaging-methodology bar, STARD/CLAIM reporting and reproducibility expectations, RSNA house style, official-submission re-check, and desk-reject heuristics. Venue-fit aid only, not clinical advice.
 author: "brycewang-stanford"
@@ -9,21 +8,16 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - radiology
 examples:
   - Use radiology for this task
   - Help me apply radiology to my current project
 name_zh: "《Radiology》期刊匹配"
-description_ar: "تُستخدم عند استهداف Radiology (RSNA) أو تقييم مدى ملاءمة دراسة تصوير طبي لهذه الدورية. تضبط معايير الملاءمة للدورية ودقة التشخيص ومنهجية التصوير وتوقعات الإبلاغ STARD/CLAIM والتكرارية والأسلوب التحريري لـ RSNA وإعادة التحقق من التقديم الرسمي وتقديرات الرفض المكتبي. مساعدة لملاءمة الدورية فقط، وليست نصيحة سريرية."
 description_zh: "判断医学影像研究是否适合投北美放射学会（RSNA）旗下的 Radiology：考察该刊对诊断准确性、影像方法学的证据门槛，STARD/CLAIM 报告与可复现性要求，RSNA 体例和直接拒稿特征。只做选刊与稿件匹配参考，不提供临床或监管建议。"
 examples_zh:
   - "帮我看这篇影像诊断准确性研究适不适合投 Radiology，方法和样本量够不够"
   - "Radiology 要求按 STARD/CLAIM 报告哪些内容？我的稿件还缺什么？"
-examples_ar:
-  - "استخدم مجلة Radiology لهذه المهمة"
-  - "ساعدني في تطبيق مجلة Radiology على مشروعي الحالي"
 ---
 
 # Radiology (radiology)

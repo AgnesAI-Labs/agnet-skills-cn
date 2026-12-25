@@ -1,23 +1,17 @@
 ---
 name: azure-ai-projects-ts
-name_ar: "Azure AI Projects (TS)"
 name_zh: "Azure Foundry TS"
-description_ar: "يبني تطبيقات AI باستخدام Azure AI Projects SDK لـ JavaScript (@azure/ai-projects). يُستخدم عند العمل مع عملاء مشروع Foundry أو الوكلاء أو الاتصالات أو النشرات أو مجموعات البيانات أو الفهارس أو التقييمات أو الحصول على عملاء OpenAI."
 description: "Build AI applications using Azure AI Projects SDK for JavaScript (@azure/ai-projects). Use when working with Foundry project clients, agents, connections, deployments, datasets, indexes, evaluations, or getting OpenAI clients."
 description_zh: "用 Azure AI Projects TypeScript SDK 构建 Foundry 应用：智能体、连接、部署、数据集、索引与评估管理。在 Node/TS 中对接 Azure AI Foundry 时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Get an OpenAI client for our Foundry project"
   - "List deployments in this project"
 examples_zh:
   - "给 Foundry 项目拿一个 OpenAI 客户端"
   - "列出这个项目里的部署"
-examples_ar:
-  - "احصل على عميل OpenAI لمشروع Foundry لدينا"
-  - "اعرض النشرات في هذا المشروع"
 author: Microsoft
 version: 1.0.0
 tags:

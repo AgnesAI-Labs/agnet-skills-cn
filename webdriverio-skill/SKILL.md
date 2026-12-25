@@ -1,6 +1,5 @@
 ---
 name: webdriverio-skill
-name_ar: "اختبار WebdriverIO"
 description: >-
   Generates WebdriverIO (WDIO) automation tests in JavaScript or TypeScript.
   Supports local and TestMu AI cloud. Use when user mentions "WebdriverIO",
@@ -12,7 +11,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - webdriverio
   - skill
@@ -20,15 +18,11 @@ examples:
   - Use webdriverio skill for this task
   - Help me apply webdriverio skill to my current project
 name_zh: "WebdriverIO 自动化测试"
-description_ar: "يولّد اختبارات أتمتة WebdriverIO (WDIO) بلغة JavaScript أو TypeScript. يدعم التشغيل المحلي وسحابة TestMu AI. يُستخدم عندما يذكر المستخدم \"WebdriverIO\" أو \"WDIO\" أو \"wdio.conf\" أو \"browser.url\" أو \"$\" أو \"$$\". يُفعَّل عند: \"WebdriverIO\"، \"WDIO\"، \"wdio\"، \"browser.$\"."
 description_zh: >-
   生成 JavaScript 或 TypeScript 的 WebdriverIO（WDIO）自动化测试，覆盖选择器、页面对象、等待策略等模式，支持本地和 TestMu AI 云执行。
 examples_zh:
   - "给这个购物车页面写一组 WebdriverIO 端到端测试"
   - "把本地 wdio.conf.js 改成在 TestMu AI 云上运行测试"
-examples_ar:
-  - "استخدم اختبار WebdriverIO لهذه المهمة"
-  - "ساعدني في تطبيق اختبار WebdriverIO على مشروعي الحالي"
 ---
 
 # WebdriverIO Automation Skill

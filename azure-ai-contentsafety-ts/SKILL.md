@@ -1,23 +1,17 @@
 ---
 name: azure-ai-contentsafety-ts
-name_ar: "Azure AI Content Safety (TS)"
 name_zh: "Azure 内容安全 TypeScript"
-description_ar: "يحلل النص والصور بحثًا عن محتوى ضار باستخدام Azure AI Content Safety (@azure-rest/ai-content-safety). يُستخدم عند الإشراف على محتوى المستخدمين أو كشف خطاب الكراهية أو العنف أو المحتوى الجنسي أو إيذاء الذات أو إدارة قوائم حجب مخصصة."
 description: "Analyze text and images for harmful content using Azure AI Content Safety (@azure-rest/ai-content-safety). Use when moderating user-generated content, detecting hate speech, violence, sexual content, or self-harm, or managing custom blocklists."
 description_zh: "用 Azure AI Content Safety TypeScript REST SDK 分析文本和图像的有害内容，支持自定义屏蔽词管理。在前端或 Node 中做内容审核时使用。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 examples:
   - "Moderate chat messages in TypeScript"
   - "Add a blocklist to the content safety client"
 examples_zh:
   - "在 TypeScript 里审核聊天消息"
   - "给内容安全客户端加一个屏蔽词列表"
-examples_ar:
-  - "أشرف على رسائل الدردشة في TypeScript"
-  - "أضف قائمة حجب إلى عميل Content Safety"
 author: Microsoft
 version: 1.0.0
 tags:

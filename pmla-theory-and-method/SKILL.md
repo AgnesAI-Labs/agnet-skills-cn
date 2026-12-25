@@ -1,6 +1,5 @@
 ---
 name: "pmla-theory-and-method"
-name_ar: "النظرية والمنهج في PMLA"
 description: >-
   Use when choosing and deploying a theoretical or methodological frame in a PMLA (Publications of the Modern Language Association) essay. PMLA welcomes all theoretical perspectives but expects theory to illuminate texts, not to substitute for reading. Also the home for Theories and Methodologies and The Changing Profession features. Frames the method; it does not perform the close reading.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - pmla
   - theory
@@ -18,14 +16,10 @@ examples:
   - Use pmla theory and method for this task
   - Help me apply pmla theory and method to my current project
 name_zh: "《PMLA》理论与方法"
-description_ar: "استخدمه عند اختيار إطار نظري أو منهجي ونشره في مقال PMLA (Publications of the Modern Language Association). ترحب PMLA بجميع المنظورات النظرية لكنها تتوقع أن تنير النظرية النصوص لا أن تحل محل القراءة. وهو أيضًا موطن قسمَي Theories and Methodologies وThe Changing Profession. يؤطر المنهج؛ ولا ينفّذ القراءة الفاحصة."
 description_zh: "为 PMLA 论文选择并恰当运用理论或方法框架：该刊欢迎各种理论视角，但要求理论照亮文本而非替代阅读；也适用于 Theories and Methodologies 和 The Changing Profession 特辑。"
 examples_zh:
   - "我在 PMLA 论文里用了福柯，审稿人说像是在套模板，帮我调整理论和细读的关系"
   - "帮我判断这篇论文适不适合改写成 PMLA 的 Theories and Methodologies 特辑格式"
-examples_ar:
-  - "استخدم النظرية والمنهج في PMLA لهذه المهمة"
-  - "ساعدني في تطبيق النظرية والمنهج في PMLA على مشروعي الحالي"
 ---
 
 # Theory & Method (pmla-theory-and-method)

@@ -1,6 +1,5 @@
 ---
 name: web3-testing
-name_ar: "اختبار Web3"
 description: >-
   Test smart contracts comprehensively using Hardhat and Foundry with unit
   tests, integration tests, and mainnet forking. Use when testing Solidity
@@ -11,7 +10,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - web3
   - testing
@@ -19,15 +17,11 @@ examples:
   - Use web3 testing for this task
   - Help me apply web3 testing to my current project
 name_zh: "Web3 合约测试"
-description_ar: "اختبر العقود الذكية بشكل شامل باستخدام Hardhat وFoundry مع اختبارات وحدة واختبارات تكامل وتفريع الشبكة الرئيسية (mainnet forking). يُستخدم عند اختبار عقود Solidity، أو إعداد مجموعات اختبار البلوكشين، أو التحقق من بروتوكولات DeFi."
 description_zh: >-
   使用 Hardhat 和 Foundry 全面测试智能合约，涵盖单元测试、集成测试、模糊测试、gas 优化、主网分叉和覆盖率报告，适合验证 Solidity 合约和 DeFi 协议。
 examples_zh:
   - "给这个 ERC-20 合约用 Foundry 写单元测试和模糊测试，覆盖转账边界情况"
   - "用 Hardhat 分叉以太坊主网，测试我们的借贷合约对接 Uniswap 的集成流程"
-examples_ar:
-  - "استخدم اختبار Web3 لهذه المهمة"
-  - "ساعدني في تطبيق اختبار Web3 على مشروعي الحالي"
 ---
 
 # Web3 Smart Contract Testing

@@ -1,6 +1,5 @@
 ---
 name: netdata
-name_ar: "Netdata"
 description: >-
   Netdata is a real-time host and container monitoring agent that collects
   thousands of per-second metrics with no setup, ships hundreds of ready-made
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - netdata
   - monitoring
@@ -25,15 +23,11 @@ examples:
   - Use netdata for this task
   - Help me apply netdata to my current project
 name_zh: "Netdata 监控"
-description_ar: "Netdata وكيل مراقبة فوري للمضيف والحاويات يجمع آلاف المقاييس في الثانية بلا إعداد، ويقدّم مئات التنبيهات الجاهزة، ويخدم لوحة معلومات وREST API من عملية محلية واحدة. استخدمه عند طلب «راقب هذا الخادم» أو «ثبّت Netdata» أو «أضف تنبيه قرص أو RAM» أو «اسحب أرقام CPU من Netdata» أو «صدّر المقاييس إلى Prometheus» أو «لماذا هذا الجهاز بطيء الآن»."
 description_zh: >-
   实时主机与容器监控代理，开箱即用采集每秒级指标，内置数百条告警规则，并在本地提供仪表板和 REST API，可导出指标到 Prometheus。
 examples_zh:
   - "在 VPS 上装 Netdata 并加一条内存使用率超过 90% 的告警"
   - "通过 Netdata 的 REST API 查一下这台服务器现在 CPU 忙不忙"
-examples_ar:
-  - "استخدم Netdata لهذه المهمة"
-  - "ساعدني في تطبيق Netdata على مشروعي الحالي"
 ---
 
 # Netdata — per-second monitoring with alerts out of the box

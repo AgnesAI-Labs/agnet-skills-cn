@@ -1,6 +1,5 @@
 ---
 name: budget-optimizer
-name_ar: "محسّن الميزانية"
 description: >-
   Analyze spending patterns and find savings. 50/30/20 rule, subscription audit,
   debt payoff strategies, emergency fund roadmap.
@@ -10,7 +9,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - budget
   - optimizer
@@ -18,15 +16,11 @@ examples:
   - Use budget optimizer for this task
   - Help me apply budget optimizer to my current project
 name_zh: "个人预算优化"
-description_ar: "يحلل أنماط الإنفاق ويجد التوفير. قاعدة 50/30/20، وتدقيق الاشتراكات، واستراتيجيات سداد الديون، وخارطة طريق صندوق الطوارئ."
 description_zh: >-
   分析个人收支模式并寻找省钱空间，运用 50/30/20 法则、订阅审计、债务偿还策略和应急基金规划，给出可执行的预算方案。
 examples_zh:
   - "帮我分析这几个月的消费记录，用 50/30/20 法则做个预算并找出能省的钱"
   - "盘点一下我所有的订阅服务，哪些可以砍掉，顺便规划还债顺序"
-examples_ar:
-  - "استخدم محسّن الميزانية لهذه المهمة"
-  - "ساعدني في تطبيق محسّن الميزانية على مشروعي الحالي"
 ---
 
 # Budget Optimizer

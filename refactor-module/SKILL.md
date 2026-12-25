@@ -1,6 +1,5 @@
 ---
 name: refactor-module
-name_ar: "إعادة هيكلة الوحدة"
 description: >-
   Transform monolithic Terraform configurations into reusable, maintainable
   modules following HashiCorp's module design principles and community best
@@ -11,7 +10,6 @@ license: MPL-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - refactor
   - module
@@ -19,15 +17,11 @@ examples:
   - Use refactor module for this task
   - Help me apply refactor module to my current project
 name_zh: "Terraform 模块化重构"
-description_ar: "حوّل تكوينات Terraform الأحادية إلى وحدات قابلة لإعادة الاستخدام والصيانة وفق مبادئ تصميم الوحدات من HashiCorp وأفضل ممارسات المجتمع."
 description_zh: >-
   按照 HashiCorp 模块设计原则和社区最佳实践，把单体 Terraform 配置重构为可复用、易维护的模块，并处理变量输出接口、状态迁移和模块文档。
 examples_zh:
   - "把我们这个单体 Terraform 配置拆成可复用的模块"
   - "帮我把现有 Terraform 资源迁移到新模块并规划 state mv"
-examples_ar:
-  - "استخدم إعادة هيكلة الوحدة لهذه المهمة"
-  - "ساعدني في تطبيق إعادة هيكلة الوحدة على مشروعي الحالي"
 ---
 
 # Skill: Refactor Module

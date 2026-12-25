@@ -1,6 +1,5 @@
 ---
 name: "ccs-supplementary"
-name_ar: "ملحق CCS"
 description: >-
   Use when preparing ACM CCS appendices and supplementary material, including the ethics considerations appendix, protocol transcripts, formal proofs, measurement tables, and anonymized supporting material under the 12-page body limit, anonymity, and reviewer-discretion constraints for a security paper.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ccs
   - supplementary
@@ -17,14 +15,10 @@ examples:
   - Use ccs supplementary for this task
   - Help me apply ccs supplementary to my current project
 name_zh: "ACM CCS 补充材料"
-description_ar: "تُستخدم عند تجهيز ملاحق ACM CCS والمواد التكميلية، بما فيها ملحق اعتبارات الأخلاقيات، ونصوص البروتوكولات، والإثباتات الشكلية، وجداول القياس، ومواد داعمة مخفية الهوية ضمن حد متن 12 صفحة، وقيود إخفاء الهوية وتقدير المراجع لورقة أمنية."
 description_zh: "整理 ACM CCS 论文的附录与补充材料：在 12 页正文限制和匿名前提下处理伦理考量附录、协议记录、形式化证明、测量数据表等支持材料，并把握正文必须自足、审稿人可自行决定是否翻阅附录的安全论文惯例。"
 examples_zh:
   - "帮我把形式化证明和协议记录整理进 CCS 附录"
   - "CCS 正文只有 12 页，哪些实验细节该放附录、哪些必须留在正文？"
-examples_ar:
-  - "استخدم ملحق CCS لهذه المهمة"
-  - "ساعدني في تطبيق ملحق CCS على مشروعي الحالي"
 ---
 
 # CCS Supplementary

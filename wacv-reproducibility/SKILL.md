@@ -1,6 +1,5 @@
 ---
 name: "wacv-reproducibility"
-name_ar: "قابلية الاستنساخ في WACV"
 description: >-
   Use when strengthening the reproducibility of a WACV paper, covering the recipe ledger for constraint-aware systems, benchmark and split hygiene, seed and session honesty, device and power reporting for applications claims, and keeping the reproduction package in sync with the paper across the two-round Revise-and-Resubmit lap.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - wacv
   - reproducibility
@@ -17,14 +15,10 @@ examples:
   - Use wacv reproducibility for this task
   - Help me apply wacv reproducibility to my current project
 name_zh: "WACV 可复现性"
-description_ar: "يُستخدم عند تعزيز قابلية الاستنساخ في ورقة WACV، ويغطي سجل الوصفات للأنظمة الواعية بالقيود، ونظافة المعايير والتقسيمات، والصدق في البذور والجلسات، والإبلاغ عن الجهاز والطاقة لادعاءات التطبيقات، وإبقاء حزمة الاستنساخ متزامنة مع الورقة عبر جولة المراجعة وإعادة التقديم ذات الدورتين."
 description_zh: "提高 WACV 论文的可复现性：为约束感知系统维护配方台账、保证基准与数据划分卫生、如实报告种子和会话、为应用主张记录设备与功耗，并在两轮 Revise-and-Resubmit 期间让复现包与论文保持同步。"
 examples_zh:
   - "帮我给 WACV 论文建一份复现配方台账，记录设备、功耗和随机种子"
   - "WACV 改投第二轮后，论文和代码包有哪些地方容易不同步，帮我检查"
-examples_ar:
-  - "استخدم قابلية الاستنساخ في WACV لهذه المهمة"
-  - "ساعدني في تطبيق قابلية الاستنساخ في WACV على مشروعي الحالي"
 ---
 
 # WACV Reproducibility

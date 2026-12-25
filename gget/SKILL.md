@@ -1,6 +1,5 @@
 ---
 name: gget
-name_ar: "استعلامات gget"
 description: >-
   Queries 20+ bioinformatics resources through CLI/Python. Supports quick
   lookups of gene info, BLAST/BLAT, viral sequence downloads, PDB/mmCIF
@@ -14,22 +13,17 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - gget
 examples:
   - Use gget for this task
   - Help me apply gget to my current project
 name_zh: "gget 生信资源查询"
-description_ar: "يستعلم عن أكثر من 20 موردًا معلوماتيًا حيويًا عبر CLI/Python. يدعم عمليات البحث السريع عن معلومات الجينات وBLAST/BLAT وتنزيل التسلسلات الفيروسية وبنى PDB/mmCIF وتعليقات بقايا G2P وتحليل الإثراء وOpenTargets وCOSMIC وCELLxGENE وبيانات الخصوصية/التعبير لدى 8cube للفئران. الأفضل للاستكشاف التفاعلي والاستعلامات البسيطة. للمعالجة الدفعية أو BLAST المتقدم استخدم biopython؛ لسير عمل Python متعدد قواعد البيانات استخدم bioservices."
 description_zh: >-
   通过命令行或 Python 查询 20 多个生物信息学资源，包括基因信息、BLAST/BLAT、病毒序列、PDB 结构、富集分析和表达数据，适合交互式简单查询。
 examples_zh:
   - "用 gget 查一下 TP53 的基因信息并下载对应的蛋白结构"
   - "帮我对这段序列做一次 BLAST，看看和哪些物种匹配"
-examples_ar:
-  - "استخدم استعلامات gget لهذه المهمة"
-  - "ساعدني في تطبيق استعلامات gget على مشروعي الحالي"
 ---
 
 # gget

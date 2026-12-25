@@ -1,6 +1,5 @@
 ---
 name: behuman
-name_ar: "بشري (behuman)"
 description: >-
   Reply like a real person, direct and warm, without lists or hedging. Use
   whenever the user says you sound robotic, asks you to be real or talk like a
@@ -12,22 +11,17 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - behuman
 examples:
   - Use behuman for this task
   - Help me apply behuman to my current project
 name_zh: "自然人性化回复"
-description_ar: "أجب كشخص حقيقي، مباشر ودافئ، دون قوائم أو مجاملة محتشمة. استخدمها كلما قال المستخدم إن أسلوبك آلي، أو طلب منك أن تكون حقيقيًا أو تتحدث كشخص، أو أراد وضع المرآة، أو كان يمر بحزن أو فقدان وظيفة أو خوف. ليست للكود أو البحث عن الحقائق."
 description_zh: >-
   让 AI 像真实的人一样直接、温暖地回复，避免列表式和模棱两可的措辞，通过自我、镜像、回应三步流程去掉机械感，适用于情感支持、人生建议等非技术对话。
 examples_zh:
   - "别再用条目列表了，像朋友一样跟我聊聊最近失业这件事"
   - "你说话太像机器人了，用更真实自然的语气帮我改一下这封邮件"
-examples_ar:
-  - "استخدم بشري (behuman) لهذه المهمة"
-  - "ساعدني في تطبيق بشري (behuman) على مشروعي الحالي"
 ---
 
 # BeHuman — Self-Mirror Consciousness Loop

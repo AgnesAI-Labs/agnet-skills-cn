@@ -1,6 +1,5 @@
 ---
 name: "isr-workflow"
-name_ar: "سير عمل ISR"
 description: >-
   Use when deciding which isr-* sub-skill to invoke next, or when sequencing manuscript work from topic selection through rebuttal for an Information Systems Research (ISR) manuscript. Routes — it does not replace — the specialized skills. Knows ISR's sociotechnical, intradisciplinary mission and its co-equal behavioral and analytical genres.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - isr
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use isr workflow for this task
   - Help me apply isr workflow to my current project
 name_zh: "《Information Systems Research》项目流程"
-description_ar: "يُستخدم عند تقرير أي مهارة فرعية isr-* تستدعيها تالياً، أو عند ترتيب عمل المخطوطة من اختيار الموضوع حتى الردّ لمخطوطة Information Systems Research (ISR). يوجّه — ولا يستبدل — المهارات المتخصصة. يعرف رسالة ISR الاجتماعي-التقنية والداخلية-تخصصية ونوعيها السلوكي والتحليلي المتساويين."
 description_zh: "ISR 稿件工作的技能路由与阶段排序：根据当前进度指出下一步该用哪个 isr-* 子技能，从选题定位一路串到审稿回复，理解 ISR 的社会技术与跨学科定位及其行为、解析两大同等地位的体裁。"
 examples_zh:
   - "我刚开始写一篇 ISR 论文，接下来该先做选题还是先搭理论？"
   - "ISR 稿件进入修改阶段了，帮我梳理从选题到审稿回复还差哪些步骤"
-examples_ar:
-  - "استخدم سير عمل ISR لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل ISR على مشروعي الحالي"
 ---
 
 # Information Systems Research Workflow (isr-workflow)

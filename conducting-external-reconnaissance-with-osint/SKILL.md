@@ -1,6 +1,5 @@
 ---
 name: "conducting-external-reconnaissance-with-osint"
-name_ar: "الاستطلاع الخارجي عبر OSINT"
 description: >-
   Conduct external recon using OSINT techniques to map an organization's external attack surface without touching target systems, gathering DNS records, certificate transparency logs, search results, social media, code repositories, and breach databases into a target profile. Use for the passive info-gathering phase of a pentest, external footprinting, or collecting employee/email intel for a social engineering campaign.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - external
   - reconnaissance
@@ -18,14 +16,10 @@ examples:
   - Use conducting external reconnaissance with osint for this task
   - Help me apply conducting external reconnaissance with osint to my current project
 name_zh: "OSINT 外部侦察"
-description_ar: "أجرِ استطلاعاً خارجياً باستخدام تقنيات OSINT لرسم خريطة سطح الهجوم الخارجي لمؤسسة دون لمس أنظمة الهدف، بجمع سجلات DNS وسجلات شفافية الشهادات ونتائج البحث ووسائل التواصل الاجتماعي ومستودعات الكود وقواعد بيانات الاختراقات في ملف تعريف للهدف. استخدمه لمرحلة جمع المعلومات السلبية في اختبار الاختراق، أو لبصم الأثر الخارجي، أو لجمع استخبارات الموظفين/البريد لحملة هندسة اجتماعية."
 description_zh: "不触碰目标系统的前提下用 OSINT 技术测绘组织外部攻击面：收集 DNS 记录、证书透明日志、搜索结果、社交媒体、代码仓库和泄露库信息，汇总成目标档案，用于渗透前置信息收集或社工情报。"
 examples_zh:
   - "对这次渗透目标做一轮被动外部侦察，整理子域名、邮箱格式和泄露凭证"
   - "用 Amass、theHarvester 和证书透明日志梳理这家公司的外部资产清单"
-examples_ar:
-  - "استخدم الاستطلاع الخارجي عبر OSINT لهذه المهمة"
-  - "ساعدني في تطبيق الاستطلاع الخارجي عبر OSINT على مشروعي الحالي"
 ---
 # Conducting External Reconnaissance with OSINT
 

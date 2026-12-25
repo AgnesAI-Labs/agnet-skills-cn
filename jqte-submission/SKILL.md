@@ -1,6 +1,5 @@
 ---
 name: "jqte-submission"
-name_ar: "التقديم إلى JQTE"
 description: >-
   Use for the pre-submission preflight to 《数量经济技术经济研究》 (JQTE) — checking footnote conventions (脚式编排, renumbered per page), title/keyword/abstract format, the ≥1000-character (style sheet: ≥1200) policy section, abstract ≤500 字 / ≤5 keywords / 600–800-word English Summary / ≥2 JEL codes, the post-acceptance data-and-code release, the online submission system (jqte.net), and author-identification rules. Use right before submitting; verify every numeric rule against the journal's current 投稿须知.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jqte
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use jqte submission for this task
   - Help me apply jqte submission to my current project
 name_zh: "《数量经济技术经济研究》投稿检查"
-description_ar: "استخدم هذه المهارة لفحص ما قبل التقديم إلى 《数量经济技术经济研究》 (JQTE) — فحص اصطلاحات الحواشي (تُعاد ترقيمها في كل صفحة)، وتنسيق العنوان والكلمات المفتاحية والملخص، وقسم السياسات (≥1000 حرف؛ وفق دليل الأسلوب: ≥1200)، والملخص ≤500 حرف / ≤5 كلمات مفتاحية / ملخص إنجليزي 600–800 كلمة / ≥2 رموز JEL، والإفراج عن البيانات والشيفرة بعد القبول، ونظام التقديم الإلكتروني (jqte.net)، وقواعد تعريف المؤلفين. استخدمها قبل التقديم مباشرةً؛ وتحقق من كل قاعدة رقمية مقابل دليل التقديم الحالي للمجلة."
 description_zh: "《数量经济技术经济研究》投稿前预检：脚注逐页编号、题目关键词摘要格式、不少于 1000 字（体例要求 1200 字）的政策建议、摘要不超过 500 字、关键词不超过 5 个、600–800 词英文 Summary、至少两个 JEL 代码、录用后数据代码提交以及官网投稿系统。投稿前逐项核对数字规则。"
 examples_zh:
   - "准备投《数量经济技术经济研究》，帮我核对脚注体例、摘要字数和英文 Summary 长度"
   - "投稿前帮我按官网投稿须知检查作者人数、关键词数量和 JEL 代码"
-examples_ar:
-  - "استخدم التقديم إلى JQTE لهذه المهمة"
-  - "ساعدني في تطبيق التقديم إلى JQTE على مشروعي الحالي"
 ---
 
 # 投稿前 preflight（jqte-submission）

@@ -1,6 +1,5 @@
 ---
 name: "osdi-submission"
-name_ar: "إرسال OSDI"
 description: >-
   Use when running the final pre-upload audit of an OSDI submission on HotCRP — the December 1 / December 8, 2026 registration and full-paper deadlines at 5:59 pm EST (2:59 pm PST), the 12-page/no-appendix check and optional separate supplementary files, institution-level double-blind rules, the renamed-system requirement, track choice, the eight-submission author cap, the Volunteer Candidate Senior Reviewer, and the AI and resubmission rules.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - osdi
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use osdi submission for this task
   - Help me apply osdi submission to my current project
 name_zh: "OSDI 投稿检查"
-description_ar: "استخدمه عند إجراء التدقيق النهائي قبل الرفع لإرسال OSDI على HotCRP — موعدا التسجيل والورقة الكاملة 1 ديسمبر / 8 ديسمبر 2026 الساعة 5:59 مساءً بتوقيت EST (2:59 مساءً بتوقيت PST)، وفحص 12 صفحة/بلا ملحق والملفات التكميلية المنفصلة الاختيارية، وقواعد التعمية المزدوجة على مستوى المؤسسة، ومتطلب إعادة تسمية النظام، واختيار المسار، وحد ثمانية إرسالات للمؤلف، ومراجع كبير مرشح متطوع، وقواعد الذكاء الاصطناعي وإعادة الإرسال."
 description_zh: "在 HotCRP 上传前审计 OSDI 投稿：核对 2026 年 12 月 1 日注册与 8 日全文截稿、12 页且无附录的 PDF、可选独立补充文件、机构级双盲与改名系统要求、赛道选择、作者八篇上限和 AI 与重复投稿规则。"
 examples_zh:
   - "12 月 8 日要交 OSDI 全文，帮我按 CFP 检查页数、匿名和系统改名"
   - "帮我在 HotCRP 提交前核对 OSDI 的作者名额、赛道和补充文件设置"
-examples_ar:
-  - "استخدم إرسال OSDI لهذه المهمة"
-  - "ساعدني في تطبيق إرسال OSDI على مشروعي الحالي"
 ---
 
 # OSDI Submission

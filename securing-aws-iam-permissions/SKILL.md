@@ -1,6 +1,5 @@
 ---
 name: "securing-aws-iam-permissions"
-name_ar: "تأمين أذونات AWS IAM"
 description: >-
   'Hardens AWS IAM configurations to enforce least-privilege access, covering IAM policy scoping, permission boundaries, IAM Access Analyzer integration, and credential rotation strategies. Use when reducing the blast radius of compromised AWS identities, auditing overly permissive IAM policies, or setting up permission boundaries and Access Analyzer findings review across cloud accounts. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - aws
   - iam
@@ -18,14 +16,10 @@ examples:
   - Use securing aws iam permissions for this task
   - Help me apply securing aws iam permissions to my current project
 name_zh: "AWS IAM 最小权限加固"
-description_ar: "يشدد إعدادات AWS IAM لفرض وصول أقل امتياز، ويغطي نطاق سياسات IAM وحدود الأذونات وتكامل IAM Access Analyzer واستراتيجيات تدوير بيانات الاعتماد. يُستخدم عند تقليل نطاق تأثير هويات AWS المخترقة أو تدقيق سياسات IAM المفرطة في التسامح أو إعداد حدود الأذونات ومراجعة نتائج Access Analyzer عبر حسابات السحابة."
 description_zh: "收紧 AWS IAM 配置以落实最小权限：缩小策略范围、设置权限边界、接入 IAM Access Analyzer 并轮换长期凭据，降低 AWS 身份泄露后的影响面，适用于权限审计和合规整改。"
 examples_zh:
   - "Access Analyzer 报了一堆过度宽松的策略，帮我逐个改成最小权限"
   - "帮我们设计一套 IAM 权限边界，并要求所有新账号迁移到临时角色凭据"
-examples_ar:
-  - "استخدم تأمين أذونات AWS IAM لهذه المهمة"
-  - "ساعدني في تطبيق تأمين أذونات AWS IAM على مشروعي الحالي"
 ---
 
 # Securing AWS IAM Permissions

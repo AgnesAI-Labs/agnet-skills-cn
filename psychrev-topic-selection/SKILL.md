@@ -1,6 +1,5 @@
 ---
 name: "psychrev-topic-selection"
-name_ar: "اختيار الموضوع في Psychological Review"
 description: >-
   Use when deciding whether an idea is a genuine theoretical problem with the scope and generality Psychological Review demands — and, critically, whether it is theory rather than an empirical report. Screens fit and frames the problem; it does NOT build the model (that is psychrev-theory-construction) or position it against rivals (psychrev-literature-positioning).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - psychrev
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use psychrev topic selection for this task
   - Help me apply psychrev topic selection to my current project
 name_zh: "《Psychological Review》选题定位"
-description_ar: "استخدمه عند تقرير ما إذا كانت الفكرة مشكلة نظرية حقيقية تستوفي النطاق والعمومية التي تتطلبها Psychological Review — والأهم ما إذا كانت نظرية لا تقريرًا تجريبيًا. يفحص الملاءمة ويؤطّر المشكلة؛ ولا يبني النموذج (تلك مهمة psychrev-theory-construction) ولا يحدد موقعه من المنافسين (psychrev-literature-positioning)."
 description_zh: "判断一个想法是否构成《Psychological Review》要求的、具有足够普遍性的真正理论问题，最关键的是它属于理论而非实证报告；该刊只发理论文章。技能负责筛选契合度并框定问题，不构建模型，也不做竞争模型定位。"
 examples_zh:
   - "这个想法适合投 Psychological Review 吗，还是更适合发一篇实证论文"
   - "帮我判断这个问题的理论普遍性够不够《心理学评论》的要求"
-examples_ar:
-  - "استخدم اختيار الموضوع في Psychological Review لهذه المهمة"
-  - "ساعدني في تطبيق اختيار الموضوع في Psychological Review على مشروعي الحالي"
 ---
 
 # Topic Selection & Theory-Fit Screening (psychrev-topic-selection)

@@ -1,6 +1,5 @@
 ---
 name: "ajps-submission"
-name_ar: "تقديم AJPS"
 description: >-
   Use when running the final pre-submission preflight for the American Journal of Political Science (AJPS) via Editorial Manager — submission-type selection, full anonymizing for double-blind review, word/abstract caps, APSA-or-Chicago formatting, the 25-page Supporting Information limit, and human-subjects/IRB documentation. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ajps
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use ajps submission for this task
   - Help me apply ajps submission to my current project
 name_zh: "《American Journal of Political Science》投稿检查"
-description_ar: "يُستخدم عند إجراء الفحص النهائي قبل تقديم American Journal of Political Science (AJPS) عبر Editorial Manager — اختيار نوع التقديم، والإخفاء الكامل للمراجعة مزدوجة الإخفاء، وحدود الكلمات/الملخص، وتنسيق APSA أو شيكاغو، وحد المعلومات الداعمة البالغ 25 صفحة، ووثائق الموضوعات البشرية/IRB. فحوص نهائية؛ ولا يصوغ المحتوى."
 description_zh: "通过 Editorial Manager 对 AJPS 投稿做提交前最后检查，包括稿件类型选择、双盲匿名化（去掉致谢、基金和会议信息、第三人称自引）、字数与摘要上限、APSA 或 Chicago 格式、25 页 Supporting Information 限制和伦理审查材料。"
 examples_zh:
   - "明天要投 AJPS，帮我逐项检查匿名化和字数上限是否达标"
   - "帮我核对 AJPS 投稿需要哪些人类受试者伦理和 IRB 文档"
-examples_ar:
-  - "استخدم تقديم AJPS لهذه المهمة"
-  - "ساعدني في تطبيق تقديم AJPS على مشروعي الحالي"
 ---
 
 # Submission Preflight (ajps-submission)

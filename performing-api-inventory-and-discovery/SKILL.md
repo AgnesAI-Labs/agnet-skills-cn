@@ -1,6 +1,5 @@
 ---
 name: "performing-api-inventory-and-discovery"
-name_ar: "جرد واكتشاف APIs"
 description: >-
   'Performs API inventory and discovery to identify all API endpoints in an organization''s environment including documented, undocumented, shadow, zombie, and deprecated APIs. The tester uses passive traffic analysis, active scanning, DNS enumeration, JavaScript analysis, and cloud resource inventory to build a comprehensive API catalog. Maps to OWASP API9:2023 Improper Inventory Management. Activates for requests involving API discovery, shadow API detection, API inventory audit, or attack surface mapping. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - api
   - inventory
@@ -18,14 +16,10 @@ examples:
   - Use performing api inventory and discovery for this task
   - Help me apply performing api inventory and discovery to my current project
 name_zh: "API 资产盘点与发现"
-description_ar: "ينفّذ جرد واكتشاف APIs لتحديد جميع نقاط نهاية API في بيئة المؤسسة بما فيها الموثقة وغير الموثقة والظلية والزومبي والمهجورة. يستخدم المختبر تحليل حركة المرور السلبي والفحص النشط وتعداد DNS وتحليل JavaScript وجرد موارد السحابة لبناء كتالوج API شامل. يُطابق OWASP API9:2023 إدارة الجرد غير السليمة. يُفعَّل للطلبات المتعلقة باكتشاف API، أو كشف APIs الظلية، أو تدقيق جرد API، أو رسم خريطة سطح الهجوم."
 description_zh: "通过被动流量分析、主动扫描、DNS 枚举、JavaScript 分析和云资源盘点，发现组织中已记录、未记录、影子、僵尸和弃用的 API 端点，建立完整 API 清单并对应 OWASP API9:2023 不当清单管理。"
 examples_zh:
   - "帮我们盘点公司对外暴露的全部 API，包括文档里没写的影子 API"
   - "分析这批 HAR 流量和 JS 文件，找出前端调用但没登记的 API 端点"
-examples_ar:
-  - "استخدم جرد واكتشاف APIs لهذه المهمة"
-  - "ساعدني في تطبيق جرد واكتشاف APIs على مشروعي الحالي"
 ---
 # Performing API Inventory and Discovery
 

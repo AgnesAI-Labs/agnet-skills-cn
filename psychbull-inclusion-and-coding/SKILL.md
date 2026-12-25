@@ -1,6 +1,5 @@
 ---
 name: "psychbull-inclusion-and-coding"
-name_ar: "الأهلية والترميز في Psychological Bulletin"
 description: >-
   Use when defining eligibility criteria and coding studies for a Psychological Bulletin review or meta-analysis — inclusion/exclusion rules, a codebook, double-coding, and inter-rater reliability. Governs how studies enter and are coded; effect-size modeling lives in psychbull-meta-analysis-methods.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - psychbull
   - inclusion
@@ -18,14 +16,10 @@ examples:
   - Use psychbull inclusion and coding for this task
   - Help me apply psychbull inclusion and coding to my current project
 name_zh: "《Psychological Bulletin》纳入与编码"
-description_ar: "يُستخدم عند تحديد معايير الأهلية وترميز الدراسات لمراجعة أو تحليل بعدي في Psychological Bulletin — قواعد الإدراج/الاستبعاد، وكتاب الشيفرة، والترميز المزدوج، والموثوقية بين المقيمين. يحكم كيف تدخل الدراسات وكيف تُرمز؛ نمذجة حجم التأثير في psychbull-meta-analysis-methods."
 description_zh: "为《Psychological Bulletin》综述或元分析定义纳入排除标准并编码研究：包括资格规则、编码手册、双人独立编码和评分者信度，确保哪些研究进入综述以及其特征如何编码都可复现。它只管纳入与编码流程，效应量建模由元分析方法技能处理。"
 examples_zh:
   - "帮我为这篇投 Psychological Bulletin 的元分析写纳入排除标准和编码手册"
   - "两位编码者对研究特征做双人独立编码，帮我设计信度检验方案"
-examples_ar:
-  - "استخدم الأهلية والترميز في Psychological Bulletin لهذه المهمة"
-  - "ساعدني في تطبيق الأهلية والترميز في Psychological Bulletin على مشروعي الحالي"
 ---
 
 # Inclusion & Coding (psychbull-inclusion-and-coding)

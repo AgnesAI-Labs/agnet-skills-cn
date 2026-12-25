@@ -1,6 +1,5 @@
 ---
 name: "imfer-literature-positioning"
-name_ar: "تموضع أدبيات IMF Economic Review"
 description: >-
   Use when the contribution of an IMF Economic Review (IMFER) manuscript relative to the international-macro frontier and the sibling journals is unclear or undersold. Stakes the claim against JIE/JIMF/JMCB and the IMF research stream; it does not select the topic (imfer-topic-selection) or design identification (imfer-identification).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - imfer
   - literature
@@ -18,14 +16,10 @@ examples:
   - Use imfer literature positioning for this task
   - Help me apply imfer literature positioning to my current project
 name_zh: "《IMF Economic Review》文献定位"
-description_ar: "استخدمه عندما تكون مساهمة مخطوطة في IMF Economic Review (IMFER) نسبة إلى حدود الاقتصاد الكلي الدولي والمجلات الشقيقة غير واضحة أو مبخوسة. يثبت الادعاء مقابل JIE/JIMF/JMCB وتيار أبحاث IMF؛ ولا يختار الموضوع (imfer-topic-selection) ولا يصمم التعريف (imfer-identification)."
 description_zh: "帮助 IMF Economic Review 稿件说清相对国际宏观前沿和同类期刊（JIE、JIMF、JMCB 及 IMF 研究脉络）的贡献，提炼一句话增量，并校准到政策相关前沿而非只堆引用。"
 examples_zh:
   - "审稿人说看不出我的 IMF Economic Review 稿件相比 JIE 已有研究新在哪里，帮我重写贡献陈述"
   - "怎么把我的论文放进 IMF 的 WEO/GFSR 研究脉络里？"
-examples_ar:
-  - "استخدم تموضع أدبيات IMF Economic Review لهذه المهمة"
-  - "ساعدني في تطبيق تموضع أدبيات IMF Economic Review على مشروعي الحالي"
 ---
 
 # Literature Positioning (imfer-literature-positioning)

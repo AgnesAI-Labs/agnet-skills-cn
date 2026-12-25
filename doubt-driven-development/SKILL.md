@@ -1,8 +1,6 @@
 ---
 name: doubt-driven-development
-name_ar: "التطوير القائم على الشك"
 name_zh: 关键决策对抗复核
-description_ar: "يُخضع كل قرار غير بسيط لمراجعة خصومية بسياق جديد قبل أن يثبت. استخدمها عندما تريد فحص كل افتراض قبل المتابعة، أو اختبار خطة بحثًا عن أنماط فشل خفية، أو عندما تكون الصحة أهم من السرعة، أو عند العمل في كود غير مألوف، أو عندما تكون المخاطر عالية (مصادقة الإنتاج، منطق حساس للأمان، ترحيل عالي المخاطر، عمليات غير قابلة للعكس)، أو في أي وقت يكون فيه التحقق من مخرج واثق الآن أرخص من تنقيحه لاحقًا."
 description: >-
   Subjects every non-trivial decision to a fresh-context adversarial review
   before it stands. Use when you want every assumption cross-examined before
@@ -16,15 +14,10 @@ description_zh: >-
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples_zh:
   - 帮我压测一下这个方案
   - 这个假设真的成立吗
   - 这么改会不会有隐患
-examples_ar:
-  - "اختبر هذه الخطة بصرامة"
-  - "تحدَّ افتراضاتي هنا"
-  - "هل هذا النهج آمن بما يكفي؟"
 examples:
   - Stress-test this plan
   - Challenge my assumptions here

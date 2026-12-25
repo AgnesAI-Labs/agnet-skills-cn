@@ -1,6 +1,5 @@
 ---
 name: moviepy
-name_ar: "MoviePy"
 description: >-
   Edit and compose video with Python using MoviePy. Use when a user asks to
   programmatically edit videos, create video montages, add text overlays, build
@@ -15,7 +14,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - moviepy
   - python
@@ -26,15 +24,11 @@ examples:
   - Use moviepy for this task
   - Help me apply moviepy to my current project
 name_zh: "MoviePy 视频编辑"
-description_ar: "حرّر وركّب الفيديو بـ Python باستخدام MoviePy. استخدمه عندما يطلب المستخدم تحرير فيديوهات برمجيًا، أو إنشاء تجميعات فيديو، أو إضافة تراكيب نصية، أو بناء خطوط فيديو آلية، أو تركيب مقاطع متعددة، أو تطبيق مؤثرات فيديو، أو توليد فيديوهات وسائط اجتماعية من قوالب، أو دمج مقاطع، أو استخراج صوت، أو إنشاء GIFs، أو بناء شرائح، أو إضافة انتقالات، أو تغيير حجم الفيديو وقصّه، أو دمج تحرير الفيديو في تطبيقات Python. يغطي MoviePy 2.x للتركيب والمؤثرات والنص والتصيير."
 description_zh: >-
   用 Python 的 MoviePy 以代码方式剪辑和合成视频，支持片段拼接、文字叠加、音频处理、特效、转 GIF 和批量生成，适合自动化视频管线与模板化社交媒体内容制作。
 examples_zh:
   - "用 MoviePy 把十段采访素材拼成带标题卡和背景音乐的成片"
   - "读取 JSON 配置批量生成 30 条 Instagram 故事视频并加上文字叠加"
-examples_ar:
-  - "استخدم MoviePy لهذه المهمة"
-  - "ساعدني في تطبيق MoviePy على مشروعي الحالي"
 ---
 
 # MoviePy

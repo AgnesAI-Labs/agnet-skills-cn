@@ -1,6 +1,5 @@
 ---
 name: "mksc-topic-selection"
-name_ar: "اختيار موضوع Marketing Science"
 description: >-
   Use when choosing or sharpening the research question for a Marketing Science manuscript — testing whether a marketing problem is important AND admits a formal model (structural or analytical), and whether Marketing Science (not JCR/JMR/Management Science) is the right venue.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - mksc
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use mksc topic selection for this task
   - Help me apply mksc topic selection to my current project
 name_zh: "《Marketing Science》选题定位"
-description_ar: "استخدمه عند اختيار سؤال بحثي لمخطوطة Marketing Science أو شحذه — اختبار ما إذا كانت مشكلة تسويقية مهمة وتقبل نموذجًا رسميًا (بنيويًا أو تحليليًا)، وما إذا كانت Marketing Science (لا JCR/JMR/Management Science) هي المنصة الصحيحة."
 description_zh: "判断营销现象是否既能提出重要营销问题、又能写成正式模型（结构计量或博弈论分析模型），并决定它该投 Marketing Science 还是 JCR、JMR、Management Science；选题需同时通过实质重要性与可建模性两道门槛。"
 examples_zh:
   - "我有一个关于平台补贴的营销现象，按 Marketing Science 的标准它够不够重要、能不能建模？"
   - "这篇只做了回归相关性的营销稿投 Marketing Science 还是 JMR 更合适？"
-examples_ar:
-  - "استخدم اختيار موضوع Marketing Science لهذه المهمة"
-  - "ساعدني في تطبيق اختيار موضوع Marketing Science على مشروعي الحالي"
 ---
 
 # Topic Selection & Venue Fit (mksc-topic-selection)

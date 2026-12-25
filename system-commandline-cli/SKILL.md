@@ -1,23 +1,17 @@
 ---
 name: system-commandline-cli
-name_ar: "أوامر System.CommandLine"
 name_zh: "System.CommandLine CLI"
-description_ar: "استخدم هذه المهارة عند إضافة أو تعديل أو مراجعة أوامر CLI في مشروع .NET مبني بـ System.CommandLine. تتضمن المحفّزات: إنشاء أمر CLI جديد، أو إضافة خيارات أو وسائط، أو ربط معالجات الأوامر، أو تسجيل أوامر فرعية، أو بناء مجموعات أوامر، أو أي قرار معماري حول بنية أوامر CLI. استخدمه أيضًا عندما يذكر المستخدم 'System.CommandLine' أو 'CommandBase' أو 'SetAction' أو 'ParseResult' أو 'RootCommand' أو 'subcommand'، أو يطلب إضافة فعل إلى CLI. لا تستخدمه لبرمجة C# العامة، أو واجهات الويب، أو أعمال الواجهة، أو المشاريع غير المتعلقة بـ CLI."
 description: "Use this skill when adding, modifying, or reviewing CLI commands in a .NET project built with System.CommandLine. Triggers include: creating a new CLI command, adding options or arguments, wiring command handlers, registering subcommands, building command groups, or any architecture decision about CLI command structure. Also use when the user mentions 'System.CommandLine', 'CommandBase', 'SetAction', 'ParseResult', 'RootCommand', 'subcommand', or asks to add a verb to the CLI. Do NOT use for general C# coding, web APIs, UI work, or non-CLI projects."
 description_zh: "为基于 System.CommandLine 的 .NET CLI 项目增改或评审命令：选项与参数、handler 接线、子命令注册与命令分组等架构决策。涉及 System.CommandLine 的 CLI 开发时使用；通用 C# 或 Web API 不适用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 examples:
   - "Add a new CLI command with options"
   - "Wire the handler for this subcommand"
 examples_zh:
   - "加一个带选项的新 CLI 命令"
   - "给这个子命令接上 handler"
-examples_ar:
-  - "أضف أمر CLI جديدًا بخيارات"
-  - "اربط المعالج لهذا الأمر الفرعي"
 author: GitHub
 version: 1.0.0
 tags:

@@ -1,6 +1,5 @@
 ---
 name: "nejm-fit"
-name_ar: "ملاءمة NEJM"
 description: >-
   Use this first, before any writing, to stress-test whether a clinical study clears NEJM's bar — practice-changing clinical impact, methodological rigor, and generalizability. Decides NEJM vs Lancet/JAMA vs a specialty journal.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - nejm
   - fit
@@ -17,14 +15,10 @@ examples:
   - Use nejm fit for this task
   - Help me apply nejm fit to my current project
 name_zh: "《The New England Journal of Medicine》期刊匹配"
-description_ar: "استخدمه أولاً قبل أي كتابة، لاختبار ما إذا كانت دراسة سريرية تجتاز معيار NEJM — أثر سريري مغيّر للممارسة، وصرامة منهجية، وقابلية للتعميم. يقرر NEJM مقابل Lancet/JAMA مقابل مجلة تخصصية."
 description_zh: "在动笔前评估临床研究能否达到《The New England Journal of Medicine》（NEJM）的门槛：是否改变临床实践、方法是否严谨、结论是否可推广，并帮助在 NEJM、Lancet、JAMA 和专科期刊之间做选择。"
 examples_zh:
   - "我的随机试验结果能冲 NEJM 还是更适合投专科期刊？"
   - "投稿前帮我按临床重要性、严谨性和普适性三关评估这篇研究"
-examples_ar:
-  - "استخدم ملاءمة NEJM لهذه المهمة"
-  - "ساعدني في تطبيق ملاءمة NEJM على مشروعي الحالي"
 ---
 
 # Clinical Significance Fit (nejm-fit)

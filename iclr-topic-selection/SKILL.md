@@ -1,6 +1,5 @@
 ---
 name: "iclr-topic-selection"
-name_ar: "اختيار موضوع ICLR"
 description: >-
   Use when deciding whether a project is a strong ICLR submission, should be reframed for ICLR, or should be routed to NeurIPS, ICML, AAAI, AISTATS, ACL, CVPR, KDD, or another venue. Use when a project lacks a clear representation-learning insight, when an application result needs a learning contribution to fit ICLR, or when weighing ICLR's deep-learning center of gravity against a better-matched venue.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - iclr
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use iclr topic selection for this task
   - Help me apply iclr topic selection to my current project
 name_zh: "ICLR 选题定位"
-description_ar: "استخدمه عند تحديد ما إذا كان المشروع تقديمًا قويًا لـ ICLR، أو يجب إعادة تأطيره لـ ICLR، أو يجب توجيهه إلى NeurIPS أو ICML أو AAAI أو AISTATS أو ACL أو CVPR أو KDD أو منصة أخرى. استخدمه عندما يفتقر المشروع إلى رؤية واضحة لتمثيل التعلم، أو عندما تحتاج نتيجة تطبيقية إلى مساهمة تعلم لتناسب ICLR، أو عند الموازنة بين ثقل ICLR في التعلم العميق ومنصة أكثر ملاءمة."
 description_zh: "判断项目是否适合投 ICLR、是否需要改写成表示学习叙事，或分流到 NeurIPS、ICML、AAAI、AISTATS、ACL、CVPR、KDD 等会议：在项目缺少清晰表示学习洞见、应用成果需要学习贡献才契合时给出取舍建议。"
 examples_zh:
   - "我这个偏应用的模型工作适不适合投 ICLR，还是应该改投别的会议？"
   - "帮我把项目重新定位成符合 ICLR 口味的表示学习贡献"
-examples_ar:
-  - "استخدم اختيار موضوع ICLR لهذه المهمة"
-  - "ساعدني في تطبيق اختيار موضوع ICLR على مشروعي الحالي"
 ---
 
 # ICLR Topic Selection

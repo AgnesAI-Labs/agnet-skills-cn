@@ -1,21 +1,14 @@
 ---
 name: chat-with-pdf
-description_ar: "الإجابة عن أسئلة حول محتوى PDF والتلخيص واستخراج المعلومات."
-name_ar: "الدردشة مع PDF"
 description: 'Answer questions about PDF content, summarize, and extract information'
 description_zh: 对长 PDF 提问并提取信息
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 examples_zh:
   - 这份 PDF 讲了什么，帮我总结一下
   - 从这份报告里找出关于营收的数据
   - 这份合同里有哪些风险条款
-examples_ar:
-  - "لخّص هذا PDF"
-  - "ابحث عن أرقام الإيرادات في هذا التقرير"
-  - "ما البنود الخطرة في هذا العقد؟"
 examples:
   - Summarize this PDF
   - Find the revenue figures in this report

@@ -1,6 +1,5 @@
 ---
 name: "jape-literature-positioning"
-name_ar: "تحديد الموقع الأدبي لـ JAE"
 description: >-
   Use when positioning a Journal of Applied Econometrics (JAE) manuscript against prior work — applied-econometrics precedent, the methods you apply, and JAE's own corpus and Data Archive of replicable papers. Frames the gap as an application/replication advance under JAE's citation-style-agnostic Free Format.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jape
   - literature
@@ -18,14 +16,10 @@ examples:
   - Use jape literature positioning for this task
   - Help me apply jape literature positioning to my current project
 name_zh: "《Journal of Applied Econometrics》文献定位"
-description_ar: "يُستخدم عند تموضع مخطوطة Journal of Applied Econometrics (JAE) مقابل الأعمال السابقة — أسبقيات الاقتصاد القياسي التطبيقي، والطرق التي تطبقها، ومجموعة JAE نفسها وأرشيف بياناتها من الأوراق القابلة للتكرار. يؤطر الفجوة كتقدم في التطبيق/التكرار ضمن صيغة Free Format غير المرتبطة بأسلوب استشهاد في JAE."
 description_zh: "将《Journal of Applied Econometrics》稿件与已有应用计量研究、所用方法及该刊自身的可复现论文和 Data Archive 对照定位，把研究缺口表述为应用或复现上的推进。"
 examples_zh:
   - "帮我把这篇应用计量论文的相关工作定位到 Journal of Applied Econometrics 的可复现研究脉络上"
   - "我的文献综述没体现 Journal of Applied Econometrics 重视复现的特点，帮我重写定位"
-examples_ar:
-  - "استخدم تحديد الموقع الأدبي لـ JAE لهذه المهمة"
-  - "ساعدني في تطبيق تحديد الموقع الأدبي لـ JAE على مشروعي الحالي"
 ---
 
 # Literature Positioning for JAE (jape-literature-positioning)

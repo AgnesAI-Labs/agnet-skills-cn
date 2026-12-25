@@ -1,6 +1,5 @@
 ---
 name: "pacific-graphics"
-name_ar: "Pacific Graphics"
 description: >-
   Use when targeting Pacific Graphics (Pacific Graphics) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for computer graphics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - pacific
   - graphics
@@ -17,14 +15,10 @@ examples:
   - Use pacific graphics for this task
   - Help me apply pacific graphics to my current project
 name_zh: "Pacific Graphics 会议匹配"
-description_ar: "استخدمه عند استهداف Pacific Graphics أو تقرير ما إذا كانت مخطوطة في علوم الحاسب تناسب هذه الجهة. يتضمن ملاءمة المؤتمر والتأطير ومعيار الأدلة وفحوص دورة الإرسال وموقف الرد ومخاطر الرفض المكتبي في رسوميات الحاسب."
 description_zh: "评估计算机图形学稿件是否适合投 Pacific Graphics，并给出定位与重新框定建议：覆盖图形、可视化、几何计算、渲染、动画和亚太视觉计算方向，同时梳理投稿周期、审稿回复策略与直接拒稿风险。"
 examples_zh:
   - "我的渲染与几何计算论文适合投 Pacific Graphics 吗"
   - "帮我按 Pacific Graphics 的口味重新框定这篇可视化论文的贡献，并检查直接拒稿风险"
-examples_ar:
-  - "استخدم Pacific Graphics لهذه المهمة"
-  - "ساعدني في تطبيق Pacific Graphics على مشروعي الحالي"
 ---
 
 # Pacific Graphics (Pacific Graphics)

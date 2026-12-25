@@ -1,6 +1,5 @@
 ---
 name: python-resilience
-name_ar: "مرونة Python"
 description: >-
   Python resilience patterns including automatic retries, exponential backoff,
   timeouts, and fault-tolerant decorators. Use when adding retry logic,
@@ -12,7 +11,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - python
   - resilience
@@ -20,15 +18,11 @@ examples:
   - Use python resilience for this task
   - Help me apply python resilience to my current project
 name_zh: "Python 容错与重试"
-description_ar: "أنماط المرونة في Python بما في ذلك إعادة المحاولة التلقائية والتراجع الأسي والمهل الزمنية والمزخرفات المتسامحة مع الأخطاء. استخدمها عند إضافة منطق إعادة المحاولة أو تنفيذ المهل الزمنية أو بناء خدمات متسامحة مع الأخطاء أو التعامل مع الأعطال العابرة."
 description_zh: >-
   介绍 Python 弹性容错模式，涵盖自动重试、指数退避与抖动、超时控制、熔断以及区分瞬时故障和永久错误，适用于构建容错服务。
 examples_zh:
   - "给这个外部 API 调用加上重试、指数退避和抖动，用 Tenacity 实现"
   - "帮我区分哪些错误该重试，并给这个微服务加上超时和熔断"
-examples_ar:
-  - "استخدم مرونة Python لهذه المهمة"
-  - "ساعدني في تطبيق مرونة Python على مشروعي الحالي"
 ---
 
 # Python Resilience Patterns

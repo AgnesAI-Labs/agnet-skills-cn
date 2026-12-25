@@ -1,6 +1,5 @@
 ---
 name: frp
-name_ar: "النفق العكسي عبر frp"
 description: >-
   frp is a reverse proxy that lets you publish services running behind NAT or a
   firewall through a server that has a public IP. A server (frps) and a client
@@ -15,7 +14,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - frp
   - reverse-proxy
@@ -26,15 +24,11 @@ examples:
   - Use frp for this task
   - Help me apply frp to my current project
 name_zh: "frp 内网穿透"
-description_ar: "frp وكيل عكسي يتيح نشر الخدمات العاملة خلف NAT أو جدار حماية عبر خادم يملك IP عام. يُعدّ الخادم (frps) والعميل (frpc) في TOML. استخدم هذه المهارة لكشف تطبيق ويب محلي، أو SSH، أو أي منفذ TCP/UDP من أجهزتك، وحماية النفق برمز وTLS، وفحص حالة الوكيل على اللوحة. عبارات التشغيل: 'expose my local server'، 'self-hosted tunnel'، 'frp config'، 'frps frpc'، 'reach my home machine over SSH'، 'alternative to ngrok'."
 description_zh: >-
   通过公网服务器上的 frps 与内网客户端 frpc 暴露 NAT 或防火墙后的服务，支持 TCP、UDP、HTTP 等代理、token 与 TLS 加密及状态面板。
 examples_zh:
   - "帮我把本地 3000 端口的开发站点通过 frp 临时暴露给客户看"
   - "写一份 frps 和 frpc 的 TOML 配置，让我能从外网 SSH 回家里的服务器"
-examples_ar:
-  - "استخدم النفق العكسي عبر frp لهذه المهمة"
-  - "ساعدني في تطبيق النفق العكسي عبر frp على مشروعي الحالي"
 ---
 
 # frp — self-hosted reverse proxy for services behind NAT

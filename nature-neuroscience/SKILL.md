@@ -1,6 +1,5 @@
 ---
 name: "nature-neuroscience"
-name_ar: "Nature Neuroscience"
 description: >-
   Use when targeting Nature Neuroscience (Nat Neurosci) or deciding whether a neuroscience manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - nature
   - neuroscience
@@ -17,14 +15,10 @@ examples:
   - Use nature neuroscience for this task
   - Help me apply nature neuroscience to my current project
 name_zh: "《Nature Neuroscience》期刊匹配"
-description_ar: "استخدمه عند استهداف Nature Neuroscience (Nat Neurosci) أو تقرير ما إذا كانت مخطوطة علوم أعصاب تناسب هذه المنصة. يشفّر ملاءمة المجلة، والتأطير، ومعيار المنهج والأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، وقواعد الرفض المكتبي."
 description_zh: "神经科学稿件是否适合投 Nature Neuroscience：要求从分子、突触到环路、系统和行为层面带来概念推进，结论不能局限于模式动物、脑区或技术细分，并体现 Nature 系严格的编辑初筛。"
 examples_zh:
   - "我的小鼠突触研究意义只限于本领域，投 Nature Neuroscience 合适吗？"
   - "按该刊要求评估这篇神经环路论文的概念新意和广泛意义"
-examples_ar:
-  - "استخدم Nature Neuroscience لهذه المهمة"
-  - "ساعدني في تطبيق Nature Neuroscience على مشروعي الحالي"
 ---
 
 # Nature Neuroscience (nature-neuroscience)

@@ -1,6 +1,5 @@
 ---
 name: devcontainers
-name_ar: "Dev Containers"
 description: >-
   Define reproducible development environments with Dev Containers. Use when a
   user asks to standardize dev environments, set up VS Code remote containers,
@@ -11,7 +10,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - devcontainers
   - docker
@@ -22,15 +20,11 @@ examples:
   - Use devcontainers for this task
   - Help me apply devcontainers to my current project
 name_zh: "Dev Containers 开发环境"
-description_ar: "حدّد بيئات تطوير قابلة للتكرار باستخدام Dev Containers. استخدمها عندما يطلب المستخدم توحيد بيئات التطوير، أو إعداد حاويات VS Code البعيدة، أو إنشاء إعدادات تطوير قابلة للتكرار، أو إدراج المطورين بسرعة أكبر."
 description_zh: >-
   用 Dev Containers 定义可复现的开发环境，通过 .devcontainer/devcontainer.json 预装工具、扩展和数据库，让团队成员在 VS Code 或 Codespaces 中一键获得一致环境。
 examples_zh:
   - "帮我们写一份 devcontainer 配置，包含 Node 22、Postgres 和常用 CLI 工具。"
   - "新同事入职要装一整天环境，帮我用 Dev Containers 把这套开发环境标准化。"
-examples_ar:
-  - "استخدم Dev Containers لهذه المهمة"
-  - "ساعدني في تطبيق Dev Containers على مشروعي الحالي"
 ---
 
 # Dev Containers

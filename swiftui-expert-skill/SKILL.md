@@ -1,6 +1,5 @@
 ---
 name: swiftui-expert-skill
-name_ar: "خبير SwiftUI"
 description: >-
   Use when writing, reviewing, or refactoring SwiftUI code for iOS or macOS,
   including state and `@Observable` data flow, view composition, resizable
@@ -20,7 +19,6 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - swiftui
   - expert
@@ -29,15 +27,11 @@ examples:
   - Use swiftui expert skill for this task
   - Help me apply swiftui expert skill to my current project
 name_zh: "SwiftUI 综合开发"
-description_ar: "استخدمه عند كتابة شيفرة SwiftUI لـ iOS أو macOS أو مراجعتها أو إعادة هيكلتها، بما في ذلك الحالة وتدفق بيانات `@Observable`، وتركيب العروض، والتخطيطات القابلة للتغيير، والمناطق الآمنة، ومقياس العرض، والأداء، والقوائم، والبيئة، والتوطين، والرسوم المتحركة، وLiquid Glass، وترحيل API. استخدمه أيضًا لتخطيطات iPhone Duo أو القابلة للطي أو الشاشات الكبيرة (`NavigationSplitView` على الشاشات الكبيرة، وشريط تبويبات جانبي في iPhone، وإعادة التدفق بعمودين، والشبكات القابلة للطي، و`ArrangementView`، و`ReservedRegion`)، وتأثيرات المفصلة، والأشرطة العمودية، وتشخيص تهيئة `@State` أو الخصائص المُولّدة، وغموض `@ContentBuilder`، والسحب والإفلات `reorderable`، و`URLSession` المخصص لـ `AsyncImage`، وإجراءات السحب خارج List، و`alert`/`confirmationDialog` المرتبط بالعنصر، و`ToolbarOverflowMenu`، و`AnimatableValues`، وواجهات Document (`Document`/`DocumentReader`)، والتقاط أو تحليل `.trace` في Instruments."
 description_zh: >-
   面向 iOS 与 macOS 的 SwiftUI 编码、评审和重构指南，涵盖 @Observable 数据流、视图组合、布局、Liquid Glass、可折叠屏适配以及 Instruments 跟踪分析。
 examples_zh:
   - "评审这段 SwiftUI 代码的状态管理和视图组合是否合理"
   - "帮我在大屏和折叠屏设备上实现 NavigationSplitView 与双栏布局"
-examples_ar:
-  - "استخدم خبير SwiftUI لهذه المهمة"
-  - "ساعدني في تطبيق خبير SwiftUI على مشروعي الحالي"
 ---
 
 # SwiftUI Expert Skill

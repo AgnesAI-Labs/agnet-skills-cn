@@ -1,6 +1,5 @@
 ---
 name: "sigmetrics-topic-selection"
-name_ar: "اختيار موضوع SIGMETRICS"
 description: >-
   Use when deciding whether a computer-systems performance project belongs at ACM SIGMETRICS or should be routed to IMC, SIGCOMM/NSDI/OSDI, INFOCOM, a learning venue (NeurIPS/ICML), or a performance journal (Performance Evaluation/TON/QUESTA), and when picking the right SIGMETRICS track (Theory / Measurement & Applied Modeling / Learning / Operational Systems).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - sigmetrics
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use sigmetrics topic selection for this task
   - Help me apply sigmetrics topic selection to my current project
 name_zh: "ACM SIGMETRICS 选题定位"
-description_ar: "يُستخدم عند تحديد ما إذا كان مشروع أداء أنظمة الحاسوب ينتمي إلى ACM SIGMETRICS أم يُوجَّه إلى IMC أو SIGCOMM/NSDI/OSDI أو INFOCOM أو مكان للتعلم (NeurIPS/ICML) أو مجلة أداء (Performance Evaluation/TON/QUESTA)، وعند اختيار مسار SIGMETRICS المناسب (النظرية / القياس والنمذجة التطبيقية / التعلم / الأنظمة التشغيلية)."
 description_zh: "判断计算机系统性能项目是否适合 ACM SIGMETRICS，或在 IMC、SIGCOMM/NSDI/OSDI、INFOCOM、NeurIPS/ICML 及性能期刊间分流，并选择 Theory、Measurement、Learning 或 Operational Systems 轨道。"
 examples_zh:
   - "这个学习型缓存系统适合投 SIGMETRICS 的哪个轨道？"
   - "帮我判断这个性能测量项目该投 SIGMETRICS 还是 IMC"
-examples_ar:
-  - "استخدم اختيار موضوع SIGMETRICS لهذه المهمة"
-  - "ساعدني في تطبيق اختيار موضوع SIGMETRICS على مشروعي الحالي"
 ---
 
 # SIGMETRICS Topic Selection

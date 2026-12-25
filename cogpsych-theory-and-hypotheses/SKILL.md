@@ -1,6 +1,5 @@
 ---
 name: "cogpsych-theory-and-hypotheses"
-name_ar: "النظرية والفرضيات"
 description: >-
   Use when stating the theory, formalizing the model, and deriving predictions for a Cognitive Psychology (Elsevier) manuscript. The journal rewards a formal/computational account whose parameters mean something and whose predictions discriminate it from rivals. Structures the theory and the model that the experiments test; it does not fit the model or run analyses.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cogpsych
   - theory
@@ -18,14 +16,10 @@ examples:
   - Use cogpsych theory and hypotheses for this task
   - Help me apply cogpsych theory and hypotheses to my current project
 name_zh: "《Cognitive Psychology》理论与假设"
-description_ar: "استخدمه عند صياغة النظرية وإضفاء الطابع الرسمي على النموذج واستخلاص التنبؤات لمخطوطة Cognitive Psychology (Elsevier). تكافئ المجلة التفسير الرسمي أو الحسابي الذي لمعاملاته معنى وتنبؤاته تميزه عن المنافسين. ينظم النظرية والنموذج الذي تختبره التجارب؛ ولا يلائم النموذج أو يشغّل التحليلات."
 description_zh: "帮 Cognitive Psychology 稿件陈述理论并形式化模型：把口头理论转成参数有解释意义的计算或数学模型，推导能与竞争模型区分的预测，并区分验证性预测和探索性发现。"
 examples_zh:
   - "帮我用形式化模型表述这个认知机制，并推导能区分竞争理论的预测"
   - "审稿人说我的模型只是曲线拟合，帮我重构理论说明参数含义和区分性预测"
-examples_ar:
-  - "استخدم النظرية والفرضيات لهذه المهمة"
-  - "ساعدني في تطبيق النظرية والفرضيات على مشروعي الحالي"
 ---
 
 # Theory, Models & Hypotheses (cogpsych-theory-and-hypotheses)

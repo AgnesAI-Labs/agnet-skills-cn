@@ -1,6 +1,5 @@
 ---
 name: channel-economics
-name_ar: "اقتصاديات القنوات"
 description: >-
   Use for a direct vs partner channel review: fully loaded cost to serve,
   channel ROI and the best channel mix under constraints. Runs
@@ -12,7 +11,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - commercial
   - channel-economics
@@ -24,15 +22,11 @@ examples:
   - Use channel economics for this task
   - Help me apply channel economics to my current project
 name_zh: "渠道经济分析"
-description_ar: "تُستخدم لمراجعة القناة المباشرة مقابل الشريكة: التكلفة الكاملة للخدمة، وعائد القناة، وأفضل مزيج قنوات ضمن القيود. تشغّل cost_to_serve_calculator.py وchannel_roi_analyzer.py وchannel_mix_optimizer.py."
 description_zh: >-
   评估直销与合作伙伴渠道的全成本服务、渠道 ROI 和受限条件下的最佳渠道组合，附带成本计算与渠道组合优化脚本。
 examples_zh:
   - "帮我算一下直销和代理商两条渠道各自的完整服务成本和 ROI"
   - "在合作伙伴占比不超过 40% 的约束下，优化明年的渠道投入组合"
-examples_ar:
-  - "استخدم اقتصاديات القنوات لهذه المهمة"
-  - "ساعدني في تطبيق اقتصاديات القنوات على مشروعي الحالي"
 ---
 
 # channel-economics

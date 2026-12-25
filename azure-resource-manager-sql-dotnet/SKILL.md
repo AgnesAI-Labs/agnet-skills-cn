@@ -1,23 +1,17 @@
 ---
 name: azure-resource-manager-sql-dotnet
-name_ar: "Azure SQL عبر ARM لـ .NET"
 name_zh: "Azure SQL 管理 .NET"
-description_ar: "SDK لـ Azure Resource Manager الخاص بـ Azure SQL في .NET. تُستخدم لعمليات مستوى الإدارة: إنشاء خوادم SQL وقواعد البيانات والمجمعات المرنة وقواعد جدار الحماية ومجموعات التبديل الاحتياطي وإدارتها عبر Azure Resource Manager. ليست لعمليات مستوى البيانات (تنفيذ الاستعلامات) — استخدم Microsoft.Data.SqlClient لذلك. المحفزات: «SQL server»، «create SQL database»، «manage SQL resources»، «ARM SQL»، «SqlServerResource»، «provision Azure SQL»، «elastic pool»، «firewall rule»."
 description: "Azure Resource Manager SDK for Azure SQL in .NET. Use for MANAGEMENT PLANE operations: creating/managing SQL servers, databases, elastic pools, firewall rules, and failover groups via Azure Resource Manager. NOT for data plane operations (executing queries) - use Microsoft.Data.SqlClient for that. Triggers: \"SQL server\", \"create SQL database\", \"manage SQL resources\", \"ARM SQL\", \"SqlServerResource\", \"provision Azure SQL\", \"elastic pool\", \"firewall rule\"."
 description_zh: "Azure SQL .NET 管理面 SDK：经 Resource Manager 创建和管理 SQL 服务器、数据库、弹性池、防火墙规则与故障转移组。执行查询请用 Microsoft.Data.SqlClient。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 examples:
   - "Create an elastic pool for our databases"
   - "Add a failover group across regions"
 examples_zh:
   - "给我们的数据库建一个弹性池"
   - "跨区域配置一个故障转移组"
-examples_ar:
-  - "أنشئ مجمعًا مرنًا لقواعد البيانات لدينا"
-  - "أضف مجموعة تبديل احتياطي عبر المناطق"
 author: Microsoft
 version: 1.0.0
 tags:

@@ -1,6 +1,5 @@
 ---
 name: spiderfoot
-name_ar: "SpiderFoot"
 description: >-
   SpiderFoot is an open-source OSINT automation tool whose 200+ modules profile
   a domain, IP address, e-mail address, username or name from public sources.
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - spiderfoot
   - threat-intel
@@ -24,15 +22,11 @@ examples:
   - Use spiderfoot for this task
   - Help me apply spiderfoot to my current project
 name_zh: "SpiderFoot OSINT 情报"
-description_ar: "SpiderFoot أداة أتمتة OSINT مفتوحة المصدر، ووحداتها التي تتجاوز 200 تحلل نطاقًا أو عنوان IP أو بريدًا إلكترونيًا أو اسم مستخدم أو اسمًا من مصادر عامة. استخدمه عند: إجراء تحقيقات OSINT آلية على هدف، أو ربط بيانات عبر عشرات المصادر، أو بناء ملفات استخبارات تهديدات، أو رسم الروابط بين الكيانات."
 description_zh: >-
   SpiderFoot 是开源 OSINT 自动化工具，内置 200 多个模块，从 DNS、Whois、证书透明日志、威胁情报等公开来源对域名、IP、邮箱或用户名做画像和关联分析。
 examples_zh:
   - "用 SpiderFoot 对自有域名做一次被动信息收集扫描"
   - "用 SpiderFoot 命令行对目标 IP 做 OSINT 画像并解析 JSON 结果"
-examples_ar:
-  - "استخدم SpiderFoot لهذه المهمة"
-  - "ساعدني في تطبيق SpiderFoot على مشروعي الحالي"
 ---
 
 # SpiderFoot

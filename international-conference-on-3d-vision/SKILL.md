@@ -1,6 +1,5 @@
 ---
 name: "international-conference-on-3d-vision"
-name_ar: "المؤتمر الدولي للرؤية ثلاثية الأبعاد"
 description: >-
   Use when targeting International Conference on 3D Vision (3DV) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for 3D vision.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - international
   - conference
@@ -19,14 +17,10 @@ examples:
   - Use international conference on 3d vision for this task
   - Help me apply international conference on 3d vision to my current project
 name_zh: "3DV 会议匹配"
-description_ar: "استخدمه عند الاستهداف في المؤتمر الدولي للرؤية ثلاثية الأبعاد (3DV) أو عند تقرير مدى ملاءمة مخطوطة علوم حاسوب لهذه المنصة. يرمّز ملاءمة المؤتمر وتأطيره ومستوى الأدلة وفحوص دورة التقديم ونهج الرد على المراجعات ومخاطر الرفض الأولي للرؤية ثلاثية الأبعاد."
 description_zh: "判断三维重建、几何、深度估计、神经渲染和具身感知论文是否适合投 3DV：要求几何、表示与评估三方面都扎实，并覆盖会议定位、投稿周期、审稿回复准备和桌拒风险。"
 examples_zh:
   - "我的神经渲染与三维重建论文适合投 3DV 吗？"
   - "帮我按 3DV 的偏好评估这篇深度估计工作的定位"
-examples_ar:
-  - "استخدم المؤتمر الدولي للرؤية ثلاثية الأبعاد لهذه المهمة"
-  - "ساعدني في تطبيق المؤتمر الدولي للرؤية ثلاثية الأبعاد على مشروعي الحالي"
 ---
 
 # International Conference on 3D Vision (3DV)

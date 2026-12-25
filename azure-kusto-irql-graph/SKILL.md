@@ -1,23 +1,17 @@
 ---
 name: azure-kusto-irql-graph
-name_ar: "رسوم IRQL"
 name_zh: "IRQL 图可视化"
-description_ar: "يطبّق دوال رسم IRQL على نتائج استعلامات KQL أو IRQL لتصوّر Kusto Explorer. يولّد تعيينات Lift_To_Graph ويؤلّف نداءات Graph_Render_View وGraph_Fold_By_Property وExtract_Node_* وEnrich_Node_* وEnrich_Graph_*. يقبل استعلامًا موردًا أو طلب مصدر أساسي محدودًا باللغة الطبيعية؛ وهو ليس مهارة عامة لتحويل اللغة الطبيعية إلى KQL/IRQL. متى: Lift_To_Graph وGraph_Render_View وGraph_Fold_By_Property وإثراء رسم IRQL وتعيين الرسم لنتائج استعلام موجودة ورسم مزخرف بأيقونات وطي عقد الرسم. استخدم azure-kusto-graph لتحليل make-graph الأصلي أو graph-match أو أقصر المسارات أو المكونات أو الرسوم الدائمة."
 description: "Apply IRQL graph functions to KQL or IRQL query results for Kusto Explorer visualization. Generates Lift_To_Graph mappings and composes Graph_Render_View, Graph_Fold_By_Property, Extract_Node_*, Enrich_Node_*, and Enrich_Graph_* calls. Accepts a supplied query or limited basic natural-language source request; it is not a general natural-language-to-KQL/IRQL skill. WHEN: Lift_To_Graph, Graph_Render_View, Graph_Fold_By_Property, IRQL graph enrichment, graph mapping for existing query results, icon-decorated graph, fold graph nodes. Use azure-kusto-graph for native make-graph analysis, graph-match, shortest paths, components, or persistent graphs."
 description_zh: "把 IRQL 图函数应用到已有 KQL/IRQL 查询结果，生成 Lift_To_Graph 映射并组装 Graph_Render_View 等函数供 Kusto Explorer 可视化。想把查询结果转成图视图时使用；原生 make-graph 分析走 azure-kusto-graph。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Turn this IRQL result into a graph view"
   - "Fold graph nodes by property for visualization"
 examples_zh:
   - "把这条 IRQL 结果转成图视图"
   - "按属性折叠图节点再做可视化"
-examples_ar:
-  - "حوّل نتيجة IRQL هذه إلى عرض رسم"
-  - "اطوِ عقد الرسم حسب الخاصية للتصوّر"
 author: Microsoft
 version: 1.2.1
 tags:

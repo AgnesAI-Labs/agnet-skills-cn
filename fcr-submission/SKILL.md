@@ -1,6 +1,5 @@
 ---
 name: "fcr-submission"
-name_ar: "تقديم FCR"
 description: >-
   Use when running the final pre-submission preflight for Field Crops Research (FCR) via Editorial Manager — article-type selection, abstract (<=400 words) and highlights (3-5 bullets of <=85 characters), complete agronomic reporting, data-availability statement, generative-AI declaration, Elsevier formatting, and the cover letter. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - fcr
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use fcr submission for this task
   - Help me apply fcr submission to my current project
 name_zh: "《Field Crops Research》投稿检查"
-description_ar: "استخدم عند إجراء الفحص الأخير قبل التقديم لـ Field Crops Research (FCR) عبر Editorial Manager — اختيار نوع المقال، والملخص (<=400 كلمة) والأبرز (3-5 نقاط بحد <=85 حرفاً)، والإبلاغ الزراعي الكامل، وبيان توفر البيانات، وإقرار الذكاء الاصطناعي التوليدي، وتنسيق Elsevier، وخطاب التغطية. فحوصات أخيرة؛ ولا يصوغ المحتوى."
 description_zh: "在 Editorial Manager 提交 Field Crops Research 前的最终检查：文章类型、不超过 400 词的摘要、3–5 条不超过 85 字符的 highlights、完整农艺报告、数据可用性与生成式 AI 声明、Elsevier 格式和投稿信。"
 examples_zh:
   - "明天要投 Field Crops Research，帮我按 Editorial Manager 要求逐项检查上传材料"
   - "检查我的 FCR 稿件摘要有没有超过 400 词、highlights 是否合规"
-examples_ar:
-  - "استخدم تقديم FCR لهذه المهمة"
-  - "ساعدني في تطبيق تقديم FCR على مشروعي الحالي"
 ---
 
 # Submission Preflight (fcr-submission)

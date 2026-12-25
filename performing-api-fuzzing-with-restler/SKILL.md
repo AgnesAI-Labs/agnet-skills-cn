@@ -1,6 +1,5 @@
 ---
 name: "performing-api-fuzzing-with-restler"
-name_ar: "تشويش API باستخدام RESTler"
 description: >-
   'Uses Microsoft RESTler to perform stateful REST API fuzzing: compiles an OpenAPI/Swagger spec into a RESTler grammar, configures authentication, and runs test/fuzz-lean/fuzz modes that generate request sequences exercising producer-consumer dependencies, then flags 500 errors, auth bypasses, resource leaks, and injection bugs. Use when fuzzing REST APIs for stateful bugs or running RESTler-based automated API security testing. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - api
   - fuzzing
@@ -18,14 +16,10 @@ examples:
   - Use performing api fuzzing with restler for this task
   - Help me apply performing api fuzzing with restler to my current project
 name_zh: "RESTler REST API 模糊测试"
-description_ar: "يستخدم Microsoft RESTler لإجراء تشويش حالاتي لـ REST API: يجمّع مواصفة OpenAPI/Swagger في قواعد RESTler، ويضبط المصادقة، ويشغّل أنماط test/fuzz-lean/fuzz التي تولّد تسلسلات طلبات تمارس تبعيات المنتج-المستهلك، ثم يرصد أخطاء 500 وتجاوزات المصادقة وتسربات الموارد وعيوب الحقن. استخدمه عند تشويش REST APIs لاكتشاف عيوب حالاتية أو تشغيل اختبار أمان آلي للـ API قائم على RESTler."
 description_zh: "使用 Microsoft RESTler 对 REST API 做有状态模糊测试：将 OpenAPI/Swagger 编译为 RESTler 语法，配置认证后运行 test/fuzz-lean/fuzz 模式，生成跨接口依赖的请求序列，发现 500 错误、认证绕过、资源泄漏和注入缺陷。"
 examples_zh:
   - "用 RESTler 根据我们的 OpenAPI 规范对 staging 环境做有状态 API 模糊测试"
   - "把 RESTler 的 fuzz 模式跑在我们 API 上，重点找 500 错误和认证绕过"
-examples_ar:
-  - "استخدم تشويش API باستخدام RESTler لهذه المهمة"
-  - "ساعدني في تطبيق تشويش API باستخدام RESTler على مشروعي الحالي"
 ---
 # Performing API Fuzzing with RESTler
 

@@ -1,6 +1,5 @@
 ---
 name: "conference-and-labs-of-the-evaluation-forum"
-name_ar: "منتدى التقييم (CLEF)"
 description: >-
   Use when targeting Conference and Labs of the Evaluation Forum (CLEF) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for evaluation forum.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - conference
   - labs
@@ -19,14 +17,10 @@ examples:
   - Use conference and labs of the evaluation forum for this task
   - Help me apply conference and labs of the evaluation forum to my current project
 name_zh: "CLEF 会议匹配"
-description_ar: "استخدمه عند استهداف Conference and Labs of the Evaluation Forum (CLEF) أو تقرير ما إذا كانت مخطوطة علوم حاسوب تناسب هذه المنصة. يشفّر ملاءمة المؤتمر والتأطير ومعيار الأدلة وفحوصات دورة التقديم وموقف الرد ومخاطر الرفض المكتبي لمنتدى التقييم."
 description_zh: "判断信息检索/NLP 评测活动、共享任务、多语言检索或基准方法论文稿是否适合投 Conference and Labs of the Evaluation Forum（CLEF），覆盖会议契合、基准设计与严格评测证据要求、投稿周期、审稿回复与桌拒风险。"
 examples_zh:
   - "我设计的跨语言检索共享任务论文适合投 CLEF 吗？"
   - "帮我按 CLEF 的基准评测标准梳理论文贡献和实验"
-examples_ar:
-  - "استخدم منتدى التقييم (CLEF) لهذه المهمة"
-  - "ساعدني في تطبيق منتدى التقييم (CLEF) على مشروعي الحالي"
 ---
 
 # Conference and Labs of the Evaluation Forum (CLEF)

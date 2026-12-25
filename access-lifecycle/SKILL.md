@@ -1,6 +1,5 @@
 ---
 name: access-lifecycle
-name_ar: "دورة حياة الوصول"
 description: >-
   Use when preparing or running a user access review, checking that leavers lost
   their access, finding orphaned or ownerless service accounts, answering an
@@ -15,7 +14,6 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - access
   - lifecycle
@@ -23,15 +21,11 @@ examples:
   - Use access lifecycle for this task
   - Help me apply access lifecycle to my current project
 name_zh: "用户权限生命周期"
-description_ar: "يُستخدم عند إعداد أو تشغيل مراجعة وصول المستخدمين، أو التحقق من فقدان المغادرين لوصولهم، أو العثور على حسابات خدمة يتيمة أو بلا مالك، أو الرد على طلب مراجع حول ضوابط الوصول لـ SOC 2 أو ISO 27001 أو PCI DSS أو HIPAA أو NIST 800-53، أو التحقق من أن حملة مراجعة منتهية ستصمد. يقارن قائمة الموارد البشرية بمستخرجات الحسابات، ويختبر الحملة من حيث التغطية والمراجعة الذاتية والإلغاءات غير المنفذة والموافقة الشكلية، ويربط كل استثناء بالضوابط التي يخرقها."
 description_zh: >-
   用于准备或执行用户权限复核，核对离职人员账号是否已停用、找出无主或孤立账号，并应对 SOC 2、ISO 27001、PCI DSS、HIPAA 或 NIST 800-53 的审计要求。将 HR 花名册与账号导出比对，检验复核活动的覆盖与撤销执行情况。
 examples_zh:
   - "把这份 HR 离职名单和账号导出对一下，找出还没停用的账号"
   - "帮我们做一次季度权限复核，检查有没有人审批了自己的权限"
-examples_ar:
-  - "استخدم دورة حياة الوصول لهذه المهمة"
-  - "ساعدني في تطبيق دورة حياة الوصول على مشروعي الحالي"
 ---
 
 # Access Lifecycle

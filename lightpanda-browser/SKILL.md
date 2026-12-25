@@ -1,6 +1,5 @@
 ---
 name: lightpanda-browser
-name_ar: "متصفح Lightpanda"
 description: >-
   Lightpanda is a headless browser written in Zig for AI agents and scraping: no
   rendering, a V8 JavaScript engine, a CDP server for Puppeteer and Playwright,
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - headless-browser
   - scraping
@@ -24,15 +22,11 @@ examples:
   - Use lightpanda browser for this task
   - Help me apply lightpanda browser to my current project
 name_zh: "Lightpanda 无头浏览器"
-description_ar: "Lightpanda متصفح بلا واجهة مكتوب بـ Zig لوكلاء الذكاء الاصطناعي والاستخلاص: بلا تصيير، مع محرك JavaScript من V8 وخادم CDP لـ Puppeteer وPlaywright وأمر fetch يفرّغ الصفحات بصيغة Markdown وخادم MCP مدمج. استخدمه عند بناء كاشطات ويب للذكاء الاصطناعي أو منح وكيل متصفحًا خفيفًا أو تشغيل التصفح بلا واجهة حيث يكون Chrome ثقيلًا جدًا."
 description_zh: >-
   Lightpanda 是用 Zig 编写的无头浏览器，专为 AI 智能体和网页抓取设计：不进行渲染、内置 V8 引擎，提供兼容 Puppeteer 和 Playwright 的 CDP 服务、将页面转成 Markdown 的 fetch 命令以及内置 MCP 服务器。
 examples_zh:
   - "用 lightpanda fetch 把这个文档页面抓成 Markdown 喂给大模型"
   - "让 Puppeteer 通过 CDP 连接到 Lightpanda，抓取页面上的所有链接"
-examples_ar:
-  - "استخدم متصفح Lightpanda لهذه المهمة"
-  - "ساعدني في تطبيق متصفح Lightpanda على مشروعي الحالي"
 ---
 
 # Lightpanda Browser

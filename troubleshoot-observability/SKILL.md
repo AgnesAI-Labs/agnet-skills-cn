@@ -1,23 +1,17 @@
 ---
 name: troubleshoot-observability
-name_ar: "استكشاف أعطال المراقبة في Azure"
 name_zh: "Azure 可观测排障"
-description_ar: "تنسيق استكشاف أعطال قابلية المراقبة في Azure لصحة التطبيق أو الوكيل، وفشل وقت التشغيل، وزمن التشغيل، والقياس عن بُعد، والمراقبة، والتنبيهات، والإصلاحات المدعومة بأدلة والتعافي. يُستخدم لتحقيق شامل في قابلية المراقبة أو لإرشادات صريحة عن الأدوات أو الجمع أو التنبيه. ليس لإنشاء الموارد أو التطبيقات أو الوكلاء العام، ولا لنشر النماذج، أو RBAC، أو التكلفة، أو البرمجة. الأسئلة المفاهيمية لا تحتاج إلى رحلة؛ وطلبات المختصين الصريحة تبقى مباشرة. تتطلب الإجراءات موافقة مطبقة."
 description: Coordinate Azure observability troubleshooting for application or agent health, runtime failures, operational latency, telemetry, monitoring, alerts, evidence-backed fixes and recovery. Use for an end-to-end observability investigation or explicit instrumentation, collection or alerting guidance. Not general resource/app/agent creation, model deployment, RBAC, cost or coding. Conceptual questions need no journey; explicit specialist requests stay direct. Actions require applicable approval.
 description_zh: "编排 Azure 可观测性排障：应用或智能体健康、运行时故障、运维延迟、遥测、监控、告警与有证据的修复恢复；支持端到端调查或明确的埋点/采集/告警指引，动作需相应审批。做可观测性调查时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 examples:
   - "Investigate why our telemetry stopped"
   - "Review the alert rules for this app"
 examples_zh:
   - "查一下我们的遥测为什么断了"
   - "评审一下这个应用的告警规则"
-examples_ar:
-  - "حقّق في سبب توقف القياس عن بُعد لدينا"
-  - "راجع قواعد التنبيه لهذا التطبيق"
 author: Microsoft
 version: 1.0.1
 tags:

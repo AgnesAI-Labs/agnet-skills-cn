@@ -1,6 +1,5 @@
 ---
 name: cohere-api
-name_ar: "Cohere API"
 description: >-
   Cohere API for enterprise NLP — embeddings, reranking, RAG, and text
   generation. Use when building RAG pipelines, semantic search, document
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - cohere
   - embeddings
@@ -24,15 +22,11 @@ examples:
   - Use cohere api for this task
   - Help me apply cohere api to my current project
 name_zh: "Cohere API 企业 NLP"
-description_ar: "واجهة Cohere API لمعالجة اللغة الطبيعية المؤسسية — التضمينات وإعادة الترتيب وRAG وتوليد النص. استخدمه عند بناء خطوط RAG أو البحث الدلالي أو إعادة ترتيب المستندات أو تطبيقات NLP المؤسسية. تعالج نماذج Command A استخدام الأدوات والتوليد المعزز بالاسترجاع مع الاستشهادات؛ وتحسّن نماذج Embed وRerank جودة البحث."
 description_zh: >-
   Cohere API 提供企业级 NLP 模型，包括 Command A 文本生成与工具调用、Embed 向量嵌入和 Rerank 重排序，适合构建带引用的 RAG、语义搜索和文档排序。
 examples_zh:
   - "用 Cohere 的 Embed 和 Rerank 搭一条带引用的 RAG 问答流水线"
   - "调用 Cohere Command A 模型做文档问答，并返回引用来源"
-examples_ar:
-  - "استخدم Cohere API لهذه المهمة"
-  - "ساعدني في تطبيق Cohere API على مشروعي الحالي"
 ---
 
 # Cohere API

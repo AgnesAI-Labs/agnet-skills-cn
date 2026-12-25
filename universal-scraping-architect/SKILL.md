@@ -1,6 +1,5 @@
 ---
 name: universal-scraping-architect
-name_ar: "معماري كشط البيانات الشامل"
 description: >-
   Build a scraper or extractor for sites, PDFs or paginated APIs and validate
   the fields (Firecrawl or local Python). Load whenever the user wants data
@@ -11,7 +10,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - universal
   - scraping
@@ -20,15 +18,11 @@ examples:
   - Use universal scraping architect for this task
   - Help me apply universal scraping architect to my current project
 name_zh: "通用数据抓取架构"
-description_ar: "ابنِ كاشطاً أو مستخرجاً للمواقع أو ملفات PDF أو واجهات API ذات صفحات وتحقق من الحقول (باستخدام Firecrawl أو Python المحلي). يُحمَّل كلما أراد المستخدم استخراج بيانات من صفحات أو ملفات أو API، أو تعطّل الكاشط."
 description_zh: >-
   为网站、PDF 或分页 API 设计稳健的数据抽取流水线，支持 Firecrawl API、本地 Python 和混合三种模式，并包含字段校验、路由选择和 token 预算控制。
 examples_zh:
   - "帮我设计一个抓取电商商品页价格和库存的流水线，带字段校验"
   - "这个 PDF 报表解析脚本坏了，帮我改成更稳健的本地抽取流程"
-examples_ar:
-  - "استخدم معماري كشط البيانات الشامل لهذه المهمة"
-  - "ساعدني في تطبيق معماري كشط البيانات الشامل على مشروعي الحالي"
 ---
 
 # Universal Scraping Architect

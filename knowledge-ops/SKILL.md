@@ -1,6 +1,5 @@
 ---
 name: knowledge-ops
-name_ar: "عمليات المعرفة"
 description: >-
   Use when writing, checking or cleaning up SOPs and runbooks. Generates them
   with sop_generator.py, checks 5W2H completeness and links with
@@ -12,7 +11,6 @@ license: MIT
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 tags:
   - bizops
   - sop
@@ -24,15 +22,11 @@ examples:
   - Use knowledge ops for this task
   - Help me apply knowledge ops to my current project
 name_zh: "SOP 与 Runbook 运维"
-description_ar: "استخدمه عند كتابة إجراءات التشغيل القياسية (SOPs) وأدلة التشغيل (runbooks) أو فحصها أو تنظيفها. يولّدها عبر sop_generator.py، ويتحقق من اكتمال 5W2H والروابط عبر runbook_validator.py، ويستوعب قاعدة معرفة موجودة عبر kb_ingester.py."
 description_zh: >-
   撰写和校验公司 SOP 与内部 Runbook，用脚本生成文档、检查 5W2H 完整性、验证链接，并导入既有知识库做健康度检查。
 examples_zh:
   - "用 sop_generator.py 给新员工入职流程生成一份 SOP 文档"
   - "检查这份 Runbook 的 5W2H 是否齐全，并找出失效的链接"
-examples_ar:
-  - "استخدم عمليات المعرفة لهذه المهمة"
-  - "ساعدني في تطبيق عمليات المعرفة على مشروعي الحالي"
 ---
 
 # knowledge-ops

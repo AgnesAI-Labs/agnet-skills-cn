@@ -1,6 +1,5 @@
 ---
 name: deepeval
-name_ar: "DeepEval لتقييم LLM"
 description: >-
   DeepEval is an open-source Python framework that unit-tests LLM applications
   with pytest-style test cases and LLM-as-a-judge metrics. Use when a user asks
@@ -12,7 +11,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - llm-testing
   - evaluation
@@ -23,15 +21,11 @@ examples:
   - Use deepeval for this task
   - Help me apply deepeval to my current project
 name_zh: "DeepEval LLM 评测"
-description_ar: "DeepEval إطار عمل Python مفتوح المصدر لاختبار تطبيقات LLM باختبارات بأسلوب pytest ومقاييس LLM-as-a-judge. استخدمها عندما يطلب المستخدم تقييم روبوت محادثة RAG، أو اختبار إجابات LLM من حيث الصلة أو الوفاء أو الهلوسة، أو كتابة مقياس مخصص، أو تشغيل فحوص جودة LLM في CI."
 description_zh: >-
   DeepEval 是开源 Python 框架，用 pytest 风格测试用例和 LLM-as-a-judge 指标对 LLM 应用做单元测试，适合评估 RAG 聊天机器人、检查回答相关性、忠实度和幻觉，或在 CI 中运行质量检查。
 examples_zh:
   - "帮我用 DeepEval 给这个 RAG 问答应用写一组忠实度和相关性测试。"
   - "我想在 CI 里跑 LLM 回答质量检查，顺便对比两个提示词的效果。"
-examples_ar:
-  - "استخدم DeepEval لتقييم LLM لهذه المهمة"
-  - "ساعدني في تطبيق DeepEval لتقييم LLM على مشروعي الحالي"
 ---
 
 # DeepEval — LLM Testing & Evaluation Framework

@@ -1,6 +1,5 @@
 ---
 name: victoriametrics
-name_ar: "قاعدة VictoriaMetrics للسلاسل الزمنية"
 description: >-
   Deploy and configure VictoriaMetrics as a high-performance time-series
   database for metrics storage and querying. Use when a user needs a
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - victoriametrics
   - time-series
@@ -24,15 +22,11 @@ examples:
   - Use victoriametrics for this task
   - Help me apply victoriametrics to my current project
 name_zh: "VictoriaMetrics 时序数据库"
-description_ar: "انشر واهيئ VictoriaMetrics كقاعدة بيانات سلاسل زمنية عالية الأداء لتخزين المقاييس والاستعلام عنها. يُستخدم عندما يحتاج المستخدم إلى خلفية تخزين طويلة الأمد متوافقة مع Prometheus، أو يريد كتابة استعلامات MetricsQL، أو تهيئة vmagent لجمع المقاييس، أو إعداد وضع عنقود VictoriaMetrics للتوسع الأفقي."
 description_zh: >-
   部署和配置 VictoriaMetrics 作为高性能时序数据库，兼容 Prometheus 生态，支持单节点与集群模式、vmagent 指标采集、MetricsQL 查询以及 vmalert 告警规则。
 examples_zh:
   - "把 Prometheus 的长期存储换成 VictoriaMetrics，保留 90 天且不改现有采集配置"
   - "用 MetricsQL 写个查询，统计各服务最近 5 分钟的错误率"
-examples_ar:
-  - "استخدم قاعدة VictoriaMetrics للسلاسل الزمنية لهذه المهمة"
-  - "ساعدني في تطبيق قاعدة VictoriaMetrics للسلاسل الزمنية على مشروعي الحالي"
 ---
 
 # VictoriaMetrics

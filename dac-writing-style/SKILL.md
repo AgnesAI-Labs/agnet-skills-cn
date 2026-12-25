@@ -1,6 +1,5 @@
 ---
 name: "dac-writing-style"
-name_ar: "أسلوب كتابة DAC"
 description: >-
   Use when drafting or tightening the prose of an ACM/IEEE Design Automation Conference (DAC) Research Manuscript, covering the QoR-forward first-page arc, stating the design-automation contribution as a measured delta, fitting a complete argument into six double-column pages plus a references-only page, building column-width EDA figures, and third-person self-citation for double-blind review.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - dac
   - style
@@ -17,14 +15,10 @@ examples:
   - Use dac writing style for this task
   - Help me apply dac writing style to my current project
 name_zh: "DAC 写作规范"
-description_ar: "استخدمه عند صياغة أو شدّ نثر مخطوطة بحثية في ACM/IEEE Design Automation Conference (DAC)، ويغطي قوس الصفحة الأولى الذي يقدم QoR أولاً، وبيان مساهمة أتمتة التصميم كفارق مقيس، وإدخال حجة كاملة في ست صفحات بعمودين زائد صفحة للمراجع فقط، وبناء أشكال EDA بعرض العمود، والاستشهاد الذاتي بضمير الغائب للمراجعة المزدوجة التعمية."
 description_zh: "起草和收紧 DAC Research Manuscript 的行文：首屏用 QoR 结果前置呈现设计问题和贡献，把设计自动化增量写成可测量的 delta，在六页双栏加一页参考文献内讲完整论证，制作单栏宽度的 EDA 图，并在双盲评审下用第三人称自引。"
 examples_zh:
   - "帮我按 DAC 的写法改首页，把 QoR 提升和设计问题在首屏讲清楚"
   - "DAC 只有六页，帮我压缩方法描述并调整 EDA 图的栏宽和标注"
-examples_ar:
-  - "استخدم أسلوب كتابة DAC لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب كتابة DAC على مشروعي الحالي"
 ---
 
 # DAC Writing Style

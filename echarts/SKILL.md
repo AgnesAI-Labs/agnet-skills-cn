@@ -1,6 +1,5 @@
 ---
 name: echarts
-name_ar: "Apache ECharts"
 description: >-
   Creates interactive data visualizations with Apache ECharts, the open-source
   JavaScript charting library. Use when a user asks to build charts, dashboards,
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - charts
   - interactive
@@ -24,15 +22,11 @@ examples:
   - Use echarts for this task
   - Help me apply echarts to my current project
 name_zh: "Apache ECharts 可视化"
-description_ar: "ينشئ تصورات بيانات تفاعلية باستخدام Apache ECharts، مكتبة JavaScript مفتوحة المصدر للمخططات. استخدمها عندما يطلب المستخدم بناء مخططات أو لوحات معلومات أو رسومات قائمة على البيانات باستخدام ECharts في تطبيقات React أو Vue أو JavaScript العادية، أو عرض مخطط كـ SVG على الخادم، أو الترقية من ECharts 5 إلى 6."
 description_zh: >-
   使用 Apache ECharts 创建交互式数据可视化，支持在 React、Vue 或原生 JS 中绘制图表和仪表板，也能在服务端渲染 SVG，并覆盖 5 到 6 的升级。
 examples_zh:
   - "用 ECharts 画一张上周注册量的折线图，服务端直接输出 SVG 给邮件报告"
   - "帮我用 ECharts 渲染 20 万条传感器数据，页面不能卡顿"
-examples_ar:
-  - "استخدم Apache ECharts لهذه المهمة"
-  - "ساعدني في تطبيق Apache ECharts على مشروعي الحالي"
 ---
 
 # ECharts — Enterprise Data Visualization

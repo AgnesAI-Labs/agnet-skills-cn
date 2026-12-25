@@ -1,23 +1,17 @@
 ---
 name: qdrant-performance-optimization
-name_ar: "تحسين أداء Qdrant"
 name_zh: "Qdrant 性能优化"
-description_ar: "تقنيات مختلفة لتحسين أداء Qdrant، بما في ذلك استراتيجيات الفهرسة وتحسين الاستعلامات واعتبارات العتاد. استخدمها عندما تريد تحسين سرعة وكفاءة نشر Qdrant."
 description: Different techniques to optimize the performance of Qdrant, including indexing strategies, query optimization, and hardware considerations. Use when you want to improve the speed and efficiency of your Qdrant deployment.
 description_zh: "Qdrant 性能优化的各路技巧：索引策略、查询优化与硬件考量，用于提升检索速度与资源效率。部署跑不快时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Speed up our vector search queries"
   - "Tune indexing for faster recall"
 examples_zh:
   - "把我们的向量检索提速"
   - "调一下索引让召回更快"
-examples_ar:
-  - "سرّع استعلامات البحث المتجهي لدينا"
-  - "اضبط الفهرسة لاستدعاء أسرع"
 author: GitHub
 version: 1.0.0
 tags:

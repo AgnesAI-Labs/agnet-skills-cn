@@ -1,6 +1,5 @@
 ---
 name: "ecta-topic-selection"
-name_ar: "اختيار موضوع Econometrica"
 description: >-
   Use when judging whether a result is general, deep, and method-driven enough to belong in Econometrica, and when sharpening the contribution statement. Diagnoses fit and frames the contribution — it does not write proofs (use ecta-theory-model) or position against the literature (use ecta-literature-positioning).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ecta
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use ecta topic selection for this task
   - Help me apply ecta topic selection to my current project
 name_zh: "《Econometrica》选题定位"
-description_ar: "استخدمها عند تقرير ما إذا كانت النتيجة عامة وعميقة وكافية لتنتمي إلى Econometrica، وعند شحذ بيان الإسهام. تشخّص الملاءمة وتؤطّر الإسهام — ولا تكتب البراهين (استخدم ecta-theory-model) أو تحدد الموقع مقابل الأدبيات (استخدم ecta-literature-positioning)."
 description_zh: "判断一个结果是否足够一般、深刻且以方法驱动到能投 Econometrica，并把贡献表述打磨成一句话的定理或估计量加渐近性质，诊断选题契合度。"
 examples_zh:
   - "我这个新估计量算不算 Econometrica 级别的贡献，还是只是已知方法的应用？"
   - "帮我用一句话把这篇 Econometrica 投稿的贡献说成定理或估计量，看看够不够格"
-examples_ar:
-  - "استخدم اختيار موضوع Econometrica لهذه المهمة"
-  - "ساعدني في تطبيق اختيار موضوع Econometrica على مشروعي الحالي"
 ---
 
 # Topic Selection and Contribution Fit (ecta-topic-selection)

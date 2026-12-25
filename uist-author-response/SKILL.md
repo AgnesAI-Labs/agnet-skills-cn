@@ -1,6 +1,5 @@
 ---
 name: "uist-author-response"
-name_ar: "ردود المؤلفين في UIST"
 description: >-
   Use when writing the UIST rebuttal — budgeting the 5,000-character self-contained response, prioritizing factual corrections and novelty defenses over taste disputes, promising only camera-ready changes you can deliver, and writing for the PC discussion that follows rather than for the reviewers alone.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - uist
   - author
@@ -18,14 +16,10 @@ examples:
   - Use uist author response for this task
   - Help me apply uist author response to my current project
 name_zh: "ACM UIST 审稿回复"
-description_ar: "يُستخدم عند كتابة رد UIST — توزيع الرد المستقل بما لا يتجاوز 5000 حرف، وتقديم التصحيحات الوقائعية والدفاع عن الحداثة على الخلافات الذوقية، ووعد بتغييرات النسخة النهائية فقط بما تقدر على تنفيذه، والكتابة لنقاش لجنة البرنامج الذي يلي بدلاً من المراجعين وحدهم."
 description_zh: "撰写 UIST 的 5,000 字符自包含审稿回复：优先做事实更正与新颖性辩护而不是口味之争，只承诺最终版一定能兑现的修改，并针对随后 PC 讨论来写，因为 UIST 的录用条件之一就是审稿回复里承诺的改动。"
 examples_zh:
   - "UIST 审稿人怀疑我的交互设备不可行，5000 字符 rebuttal 该怎么组织？"
   - "帮我写 UIST 审稿回复，只承诺最终版能交付的修改，并为 PC 讨论做准备"
-examples_ar:
-  - "استخدم ردود المؤلفين في UIST لهذه المهمة"
-  - "ساعدني في تطبيق ردود المؤلفين في UIST على مشروعي الحالي"
 ---
 
 # UIST Author Response

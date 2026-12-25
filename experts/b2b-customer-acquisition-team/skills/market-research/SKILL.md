@@ -12,18 +12,11 @@ description_zh: >-
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-description_ar: "أبحاث سوق قائمة على الأدلة لقرارات تتعلق بالأسواق والعملاء والمنافسين والاتجاهات والفرص. يُستخدم لتقدير حجم السوق، وتحليل الصناعة أو المنافسين، وأبحاث طلب العملاء، وتقييم دخول السوق أو فرص المنتج؛ تُستخدم فقط الوحدات ذات الصلة بالسؤال."
-name_ar: "تحليل أبحاث السوق"
-category_name_ar: "عمليات الأعمال"
 sort: 1
 examples_zh:
   - 我想在国内做一款低糖气泡茶，预算不大，帮我市场调研一下
   - 对比一下这几家竞品
   - 这个市场值不值得进
-examples_ar:
-  - "ابحث في هذا السوق لإطلاق شاي فوار قليل السكر"
-  - "قارن بين هؤلاء المنافسين"
-  - "هل يستحق هذا السوق دخوله"
 examples:
   - Research this market for a low-sugar sparkling tea launch
   - Compare these competitors

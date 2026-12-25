@@ -1,6 +1,5 @@
 ---
 name: "kdd-supplementary"
-name_ar: "المواد التكميلية في KDD"
 description: >-
   Use when splitting a KDD paper across its 8 content pages, the optional appendix after the references, and the cited repository, under the camera-ready rule capping references plus appendix at 3 of 12 pages. Covers appendix triage, reviewer-discretion reality, and the one-page cross-cycle resubmission change summary.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - kdd
   - supplementary
@@ -17,14 +15,10 @@ examples:
   - Use kdd supplementary for this task
   - Help me apply kdd supplementary to my current project
 name_zh: "KDD 补充材料"
-description_ar: "استخدمها عند توزيع ورقة KDD على صفحات المحتوى الثماني، والملحق الاختياري بعد المراجع، والمستودع المذكور، تحت قاعدة النسخة النهائية للطباعة التي تحدّ المراجع زائد الملحق بـ 3 من 12 صفحة. تغطي فرز الملحق، وواقع تقدير المحكّمين، وملخص التغييرات من صفحة واحدة لإعادة التقديم عبر الدورات."
 description_zh: "在 KDD 的 8 页正文、参考文献后可选的附录以及论文引用仓库三个容器间分配材料，依据最终版参考文献加附录不超过 3 页的规则做附录取舍，并准备一页跨周期重投变更说明。"
 examples_zh:
   - "帮我决定 KDD 论文里哪些证明放正文、哪些挪到附录和代码仓库"
   - "我要跨周期重投 KDD，帮我写一页变更摘要并整理附录"
-examples_ar:
-  - "استخدم المواد التكميلية في KDD لهذه المهمة"
-  - "ساعدني في تطبيق المواد التكميلية في KDD على مشروعي الحالي"
 ---
 
 # KDD Supplementary

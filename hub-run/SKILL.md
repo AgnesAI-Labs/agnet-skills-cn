@@ -1,6 +1,5 @@
 ---
 name: hub-run
-name_ar: "تشغيل مسابقة AgentHub"
 description: >-
   Use for /hub-run, or to run a whole AgentHub competition end to end: init,
   baseline, spawn, eval and merge.
@@ -10,7 +9,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - hub
   - run
@@ -18,15 +16,11 @@ examples:
   - Use hub run for this task
   - Help me apply hub run to my current project
 name_zh: "AgentHub 全流程运行"
-description_ar: "استخدمه لـ /hub-run، أو لتشغيل مسابقة AgentHub كاملة من البداية إلى النهاية: init وbaseline وspawn وeval وmerge."
 description_zh: >-
   一条命令跑完 AgentHub 竞优全流程，依次完成会话初始化、基线采集、派发多个智能体、等待监控、评估结果并合并胜出分支。
 examples_zh:
   - "用 /hub-run 端到端跑一次 AgentHub 竞优并合并胜者"
   - "帮我启动完整的 AgentHub 流程，评估指标取测试耗时"
-examples_ar:
-  - "استخدم تشغيل مسابقة AgentHub لهذه المهمة"
-  - "ساعدني في تطبيق تشغيل مسابقة AgentHub على مشروعي الحالي"
 ---
 
 # /hub-run — One-Shot Lifecycle

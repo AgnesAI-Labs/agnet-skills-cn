@@ -1,6 +1,5 @@
 ---
 name: "defending-llms-with-guardrails"
-name_ar: "حراسة LLM بالحواجز"
 description: >-
   Deploys Llama Guard 3 safety classification, NeMo Guardrails programmable dialogue rails, and LLM Guard input/output scanner pipelines as complementary runtime defenses that inspect and constrain LLM prompts and responses. Use when adding a production runtime safety layer to an LLM, RAG, or agent application to block jailbreaks, prompt injection (OWASP LLM01), toxic content, or sensitive-data leakage before it reaches or leaves the model.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - defending
   - llms
@@ -18,14 +16,10 @@ examples:
   - Use defending llms with guardrails for this task
   - Help me apply defending llms with guardrails to my current project
 name_zh: "LLM 护栏运行时防护"
-description_ar: "ينشر تصنيف أمان Llama Guard 3، وحواجز الحوار القابلة للبرمجة NeMo Guardrails، وخطوط فحص المدخلات/المخرجات LLM Guard كدفاعات تشغيلية تكميلية تفحص مطالبات LLM واستجاباته وتقيّدها. استخدمها عند إضافة طبقة أمان تشغيلية إلى تطبيق LLM أو RAG أو وكيل لمنع الهجمات التجاوزية أو حقن المطالبات (OWASP LLM01) أو المحتوى السام أو تسرّب البيانات الحساسة قبل وصولها إلى النموذج أو خروجه منه."
 description_zh: "部署 Llama Guard 3 安全分类、NeMo Guardrails 可编程对话护栏和 LLM Guard 输入输出扫描器，作为互补的运行时防线，在提示词和响应进出模型前拦截越狱、提示注入、有害内容和敏感数据泄露。"
 examples_zh:
   - "帮我在 RAG 应用前后加上 Llama Guard 3 和 LLM Guard，拦截提示注入和敏感信息外泄"
   - "用 NeMo Guardrails 写一套 Colang 护栏规则，限制客服机器人的输出范围和话题"
-examples_ar:
-  - "استخدم حراسة LLM بالحواجز لهذه المهمة"
-  - "ساعدني في تطبيق حراسة LLM بالحواجز على مشروعي الحالي"
 ---
 # Defending LLMs with Guardrails
 

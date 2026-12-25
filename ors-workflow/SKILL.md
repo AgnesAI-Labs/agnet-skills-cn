@@ -1,6 +1,5 @@
 ---
 name: "ors-workflow"
-name_ar: "سير عمل ORS"
 description: >-
   Use as the router for an Operations Research (OR) manuscript — given where you are in the OR/MS modeling-to-submission lifecycle, it names the next ors-* skill to invoke. Routes; it does not itself formulate models (ors-theory-development), prove results (ors-methods), or run computational studies (ors-data-analysis).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ors
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use ors workflow for this task
   - Help me apply ors workflow to my current project
 name_zh: "《Operations Research》项目流程"
-description_ar: "استخدمه كموجّه لمخطوطة Operations Research (OR) — وفق موقعك في دورة حياة النمذجة حتى الإرسال في OR/MS، يسمّي مهارة ors-* التالية التي تستدعيها. يوجّه؛ ولا يصوغ النماذج بنفسه (ors-theory-development)، ولا يبرهن النتائج (ors-methods)، ولا يشغّل الدراسات الحاسوبية (ors-data-analysis)."
 description_zh: "《Operations Research》稿件流程路由：根据作者在建模、证明、计算、投稿到修订的生命周期中所处的位置，指出下一步应调用哪个 ors-* 技能，并给出合理的操作顺序。"
 examples_zh:
   - "我刚开始写 Operations Research 论文，帮我排一下从模型到投稿的步骤顺序"
   - "优化模型已经建好了，下一步该证明结果还是先跑计算实验"
-examples_ar:
-  - "استخدم سير عمل ORS لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل ORS على مشروعي الحالي"
 ---
 
 # Workflow Router (ors-workflow)

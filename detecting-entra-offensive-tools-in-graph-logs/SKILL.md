@@ -1,6 +1,5 @@
 ---
 name: "detecting-entra-offensive-tools-in-graph-logs"
-name_ar: "كشف أدوات Entra الهجومية في سجلات Graph"
 description: >-
   Hunt AADGraphActivityLogs and MicrosoftGraphActivityLogs in Microsoft Sentinel/Log Analytics using KQL to fingerprint offensive Entra ID enumeration tools such as ROADtools, AADInternals, and AzureHound, including User-Agent signatures, roadrecon endpoint sweeps, and sign-in correlation. Use when investigating suspicious Microsoft Graph API activity, Entra ID reconnaissance, or building Sentinel analytics rules to detect these tools.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - entra
   - offensive
@@ -20,14 +18,10 @@ examples:
   - Use detecting entra offensive tools in graph logs for this task
   - Help me apply detecting entra offensive tools in graph logs to my current project
 name_zh: "Entra 攻击工具日志溯源"
-description_ar: "اصطد AADGraphActivityLogs وMicrosoftGraphActivityLogs في Microsoft Sentinel/Log Analytics باستخدام KQL لبصم أدوات تعداد Entra ID الهجومية مثل ROADtools وAADInternals وAzureHound، بما في ذلك توقيعات User-Agent ومسح نقاط نهاية roadrecon وربط تسجيل الدخول. استخدمها عند التحقيق في نشاط Microsoft Graph API مشبوه، أو استطلاع Entra ID، أو بناء قواعد تحليلات Sentinel لكشف هذه الأدوات."
 description_zh: "在 Microsoft Sentinel/Log Analytics 中用 KQL 检索 Graph 活动日志，依据 User-Agent 特征、roadrecon 端点扫描和登录关联，识别 ROADtools、AADInternals、AzureHound 等 Entra ID 枚举工具。"
 examples_zh:
   - "在 Sentinel 里用 KQL 查 ROADtools 和 AzureHound 的 Graph 枚举痕迹"
   - "分析 Graph 活动日志的 User-Agent，找出使用 AADInternals 的主机"
-examples_ar:
-  - "استخدم كشف أدوات Entra الهجومية في سجلات Graph لهذه المهمة"
-  - "ساعدني في تطبيق كشف أدوات Entra الهجومية في سجلات Graph على مشروعي الحالي"
 ---
 # Detecting Entra Offensive Tools in Graph Logs
 

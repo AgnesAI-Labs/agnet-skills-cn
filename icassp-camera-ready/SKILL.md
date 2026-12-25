@@ -1,6 +1,5 @@
 ---
 name: "icassp-camera-ready"
-name_ar: "نسخة ICASSP النهائية"
 description: >-
   Use when preparing an accepted ICASSP paper for IEEE Xplore publication, covering the final 4+1 PDF, IEEE PDF eXpress validation, the IEEE electronic copyright form, integrating reviewer-requested fixes without changing the accepted claim, registration and in-person presentation, and choosing open-access options for the proceedings paper.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - icassp
   - camera
@@ -18,14 +16,10 @@ examples:
   - Use icassp camera ready for this task
   - Help me apply icassp camera ready to my current project
 name_zh: "ICASSP 最终版准备"
-description_ar: "استخدمه عند إعداد ورقة مقبولة في ICASSP للنشر على IEEE Xplore، ويغطي PDF النهائي 4+1 والتحقق بـ IEEE PDF eXpress ونموذج حقوق النشر الإلكتروني IEEE ودمج الإصلاحات التي طلبها المراجعون دون تغيير الادعاء المقبول والتسجيل والعرض الحضوري واختيار خيارات الوصول المفتوح لورقة الأبحاث."
 description_zh: "准备 ICASSP 录用论文的 IEEE Xplore 出版材料：最终 4+1 页 PDF、IEEE PDF eXpress 校验、IEEE 电子版权表，在不改变已录用结论的前提下整合审稿人要求的修改，并处理注册、现场报告和开放获取选项。"
 examples_zh:
   - "ICASSP 论文录用了，帮我做最终版检查：4+1 页、PDF eXpress 和版权表"
   - "审稿人要求补一个小实验，ICASSP camera-ready 怎么加进去又不改变原结论？"
-examples_ar:
-  - "استخدم نسخة ICASSP النهائية لهذه المهمة"
-  - "ساعدني في تطبيق نسخة ICASSP النهائية على مشروعي الحالي"
 ---
 
 # ICASSP Camera Ready

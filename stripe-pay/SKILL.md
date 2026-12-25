@@ -1,23 +1,17 @@
 ---
 name: stripe-pay
-name_ar: "مدفوعات Stripe"
 name_zh: "Stripe 转账付款"
-description_ar: "يساعد المستخدمين على إرسال أموال إلى نشاط تجاري آخر على Stripe، أو تحويل أموال إلى معرّف Stripe Profile أو network ID، أو السؤال عمّا إذا كان بإمكان الوكيل الدفع لنشاط تجاري على Stripe. استخدم Stripe Directory للعثور على مستلم أو التحقق منه عندما لا يقدّم المستخدم معرّف Stripe Profile أو network ID دقيقًا."
 description: "Helps users send funds to another Stripe business, transfer money to a Stripe Profile handle or network ID, or ask whether an agent can pay a Stripe business. Use Stripe Directory to find or verify a recipient when the user doesn't provide an exact Stripe Profile handle or network ID."
 description_zh: "经 stripe pay 向另一个 Stripe 商家付款：向 Stripe Profile handle 或 network ID 转账，或判断能否给某商家付款；未给精确 handle 时用 Stripe Directory 查找并核实收款方。"
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 examples:
   - "Send funds to @recipient via Stripe"
   - "Can we pay this vendor through Stripe?"
 examples_zh:
   - "用 Stripe 给 @recipient 转一笔款"
   - "这家供应商能通过 Stripe 付款吗？"
-examples_ar:
-  - "أرسل أموالًا إلى @recipient عبر Stripe"
-  - "هل يمكننا الدفع لهذا المورّد عبر Stripe؟"
 author: Stripe
 version: 1.0.0
 tags:

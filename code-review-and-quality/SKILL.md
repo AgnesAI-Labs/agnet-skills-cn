@@ -1,8 +1,6 @@
 ---
 name: code-review-and-quality
-name_ar: "مراجعة الكود وجودته"
 name_zh: 多维度代码评审
-description_ar: "يجري مراجعة كود متعددة المحاور. تُستخدم قبل دمج أي تغيير. تُستخدم عند مراجعة كود كتبته أنت أو وكيل آخر أو إنسان. تُستخدم عندما تحتاج إلى تقييم جودة الكود عبر أبعاد متعددة قبل دخوله الفرع الرئيسي. تُستخدم عندما يُطلب مراجعة فرق أو طلب سحب، حتى إن كان الفرق ملصقًا ضمنًا."
 description: >-
   Conducts multi-axis code review. Use before merging any change. Use when
   reviewing code written by yourself, another agent, or a human. Use when you
@@ -15,15 +13,10 @@ description_zh: >-
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples_zh:
   - 合并前帮我审一下这次改动
   - 看看这个 PR 质量怎么样
   - 审一下这段代码
-examples_ar:
-  - "راجع هذا الفرق قبل الدمج"
-  - "افحص جودة هذا التغيير"
-  - "راجع طلب السحب هذا"
 examples:
   - Review this diff before I merge
   - Check the quality of this change

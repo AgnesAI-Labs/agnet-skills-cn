@@ -1,6 +1,5 @@
 ---
 name: pydantic
-name_ar: "Pydantic"
 description: >-
   Pydantic validates and serializes Python data using type hints: define a model
   class and it parses, coerces and checks input, then dumps it back to dicts or
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - pydantic
   - validation
@@ -25,15 +23,11 @@ examples:
   - Use pydantic for this task
   - Help me apply pydantic to my current project
 name_zh: "Pydantic 数据校验"
-description_ar: "يتحقق Pydantic من بيانات Python ويسلسلها باستخدام تلميحات الأنواع: عرّف صنف نموذج وسيحلل المدخلات ويحوّلها قسريًا ويتحقق منها ثم يعيد إخراجها إلى قواميس أو JSON. استخدمه عندما يطلب المستخدم التحقق من أجسام طلبات API، أو تحليل JSON، أو تحميل إعدادات مكتوبة بالأنواع من متغيرات البيئة، أو تعريف نماذج البيانات، أو كتابة مدققات مخصصة، أو تحليل الاتحادات الموسومة لأنواع الأحداث، أو ترحيل الكود من Pydantic v1 إلى v2."
 description_zh: >-
   基于 Python 类型注解校验和序列化数据，可定义模型解析请求体、环境变量配置、JSON 与联合类型，编写自定义校验器，并支持从 Pydantic v1 迁移到 v2。
 examples_zh:
   - "用 Pydantic 定义一个订单模型，校验 JSON 请求体并支持自定义校验器"
   - "把这段代码从 Pydantic v1 迁移到 v2，并改成从环境变量加载配置"
-examples_ar:
-  - "استخدم Pydantic لهذه المهمة"
-  - "ساعدني في تطبيق Pydantic على مشروعي الحالي"
 ---
 
 # Pydantic

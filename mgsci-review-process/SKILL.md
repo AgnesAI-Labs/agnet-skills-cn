@@ -1,6 +1,5 @@
 ---
 name: "mgsci-review-process"
-name_ar: "عملية مراجعة Management Science"
 description: >-
   Use to understand how Management Science (INFORMS) review and decisions work — the Department/area-editor desk screen, double-anonymized refereeing, the cross-department fit bar, official turnaround targets, and how to read a decision letter — before or after submitting. It explains the process; it does not draft the response (mgsci-rebuttal).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - mgsci
   - review
@@ -18,14 +16,10 @@ examples:
   - Use mgsci review process for this task
   - Help me apply mgsci review process to my current project
 name_zh: "《Management Science》审稿流程"
-description_ar: "استخدمه لفهم كيفية عمل المراجعة والقرارات في Management Science (INFORMS) — الفرز المكتبي للقسم/محرر المجال، والتحكيم المزدوج إخفاء الهوية، ومعيار الملاءمة العابر للأقسام، وأهداف زمن الاستجابة الرسمية، وكيفية قراءة خطاب القرار — قبل التقديم أو بعده. يشرح العملية؛ ولا يصوغ الرد (mgsci-rebuttal)."
 description_zh: "解释 Management Science 的评审与决策机制：学系与领域编辑初筛、双盲审稿、跨系匹配门槛、官方审稿周期目标，以及如何解读决定信，帮助投稿前后建立预期。"
 examples_zh:
   - "Management Science 投稿后多久能出初审结果，是谁做决定"
   - "我被 Management Science 桌拒了，帮我分析编辑信和可能原因"
-examples_ar:
-  - "استخدم عملية مراجعة Management Science لهذه المهمة"
-  - "ساعدني في تطبيق عملية مراجعة Management Science على مشروعي الحالي"
 ---
 
 # Review Process (mgsci-review-process)

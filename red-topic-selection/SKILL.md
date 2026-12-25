@@ -1,6 +1,5 @@
 ---
 name: "red-topic-selection"
-name_ar: "اختيار موضوع RED"
 description: >-
   Use when testing whether a research question fits the Review of Economic Dynamics (RED) — a journal whose scope is defined by method and lens (dynamic, quantitative economics) rather than subfield. Helps decide if the paper studies a genuinely dynamic mechanism through a dynamic model, and whether it belongs at RED versus a generalist or a specialist outlet.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - red
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use red topic selection for this task
   - Help me apply red topic selection to my current project
 name_zh: "《Review of Economic Dynamics》选题定位"
-description_ar: "استخدمه عند اختبار ما إذا كان سؤال البحث يناسب Review of Economic Dynamics (RED) — وهي مجلة يحدد نطاقها المنهج والعدسة (اقتصاد ديناميكي وكمي) لا المجال الفرعي. يساعد في تحديد ما إذا كانت الورقة تدرس آلية ديناميكية حقًا عبر نموذج ديناميكي، وما إذا كانت تنتمي إلى RED مقابل منفذ عام أو متخصص."
 description_zh: "判断研究问题是否适合《Review of Economic Dynamics》（RED）：该刊由方法与视角界定范围而非子领域，需要看论文是否通过动态模型研究一个真正动态的机制，并权衡投 RED 还是综合性或领域专刊更合适。"
 examples_zh:
   - "我这篇动态宏观选题是投 RED 还是综合性 top-5 更合适？帮我判断范围"
   - "我的研究问题偏静态，是否还属于 RED 的选题范围？"
-examples_ar:
-  - "استخدم اختيار موضوع RED لهذه المهمة"
-  - "ساعدني في تطبيق اختيار موضوع RED على مشروعي الحالي"
 ---
 
 # Topic Selection for RED (red-topic-selection)

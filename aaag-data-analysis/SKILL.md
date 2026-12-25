@@ -1,6 +1,5 @@
 ---
 name: "aaag-data-analysis"
-name_ar: "تحليل بيانات AAAG"
 description: >-
   Use when running and reporting the analysis for an Annals of the American Association of Geographers manuscript — spatial statistics and modeling, remote-sensing accuracy, or qualitative coding and interpretation. Sets analysis and reporting norms across the four areas; it does not choose the design.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - aaag
   - data
@@ -18,14 +16,10 @@ examples:
   - Use aaag data analysis for this task
   - Help me apply aaag data analysis to my current project
 name_zh: "《Annals of the American Association of Geographers》数据分析"
-description_ar: "يُستخدم عند إجراء التحليل والتقرير لمخطوطة في Annals of the American Association of Geographers — الإحصاء المكاني والنمذجة، أو دقة الاستشعار عن بعد، أو الترميز النوعي والتفسير. يضع معايير التحليل والتقارير في المجالات الأربعة؛ ولا يختار التصميم."
 description_zh: "针对《Annals of the American Association of Geographers》（Annals of the AAG）稿件的结果分析提供规范，覆盖空间统计与建模、遥感精度评估以及定性编码与解释。要求分析在空间上诚实、处处报告不确定性，适合撰写结果部分时对照审稿人对自相关、MAUP 或稳健性的质疑。"
 examples_zh:
   - "按 Annals 的要求检查我的空间回归残差有没有空间自相关"
   - "我的遥感分类精度该怎么报告混淆矩阵和误差空间分布？"
-examples_ar:
-  - "استخدم تحليل بيانات AAAG لهذه المهمة"
-  - "ساعدني في تطبيق تحليل بيانات AAAG على مشروعي الحالي"
 ---
 
 # Data Analysis (aaag-data-analysis)

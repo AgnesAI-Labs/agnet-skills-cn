@@ -1,23 +1,17 @@
 ---
 name: deployment-patterns
-name_ar: "أنماط النشر"
 name_zh: "部署模式"
-description_ar: "مسارات نشر، وأنماط خطوط CI/CD، والحاويات بـ Docker، وفحوص الصحة، واستراتيجيات التراجع، وقوائم جاهزية الإنتاج لتطبيقات الويب. استخدمها عند إعداد بنية النشر أو تخطيط الإصدارات."
 description: Deployment workflows, CI/CD pipeline patterns, Docker containerization, health checks, rollback strategies, and production readiness checklists for web applications. Use when setting up deployment infrastructure or planning releases.
 description_zh: "Web 应用的部署工作流与 CI/CD 管道模式：Docker 容器化、健康检查、回滚策略与生产就绪清单。搭建部署基建或规划发版时使用。"
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 examples:
   - "Set up CI/CD for this service"
   - "Design a rollback strategy for the release"
 examples_zh:
   - "给这个服务搭一条 CI/CD 流水线"
   - "为这次发布设计回滚方案"
-examples_ar:
-  - "أعدّ CI/CD لهذه الخدمة"
-  - "صمّم استراتيجية تراجع للإصدار"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

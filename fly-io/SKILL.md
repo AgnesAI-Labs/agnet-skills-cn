@@ -1,6 +1,5 @@
 ---
 name: fly-io
-name_ar: "النشر عبر Fly.io"
 description: >-
   Assists with deploying applications globally on Fly.io edge infrastructure.
   Use when deploying Docker-based apps, configuring multi-region machines,
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - fly-io
   - deployment
@@ -24,15 +22,11 @@ examples:
   - Use fly io for this task
   - Help me apply fly io to my current project
 name_zh: "Fly.io 边缘部署"
-description_ar: "يساعد في نشر التطبيقات عالميًا على البنية التحتية الطرفية لـ Fly.io. استخدمه عند نشر تطبيقات تعتمد على Docker، أو تكوين آلات متعددة المناطق، أو إعداد التخزين الدائم، أو إدارة قواعد البيانات العالمية. كلمات التشغيل: fly.io، fly deploy، fly machines، fly launch، multi-region، edge deployment، flyctl."
 description_zh: >-
   在 Fly.io 边缘基础设施上全局部署应用，覆盖 Docker 应用发布、多区域 Machines 配置、持久卷存储、Tigris 对象存储、WireGuard 内网和 flyctl 日常管理。
 examples_zh:
   - "帮我把这个 Docker 应用部署到 Fly.io，并在美国和新加坡开两个区域"
   - "怎么给 Fly.io 上的服务加持久卷并配置自动扩缩容"
-examples_ar:
-  - "استخدم النشر عبر Fly.io لهذه المهمة"
-  - "ساعدني في تطبيق النشر عبر Fly.io على مشروعي الحالي"
 ---
 
 # Fly.io

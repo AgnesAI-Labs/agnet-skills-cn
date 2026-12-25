@@ -1,6 +1,5 @@
 ---
 name: "acr-implications"
-name_ar: "الإسهام والآثار ACR"
 description: >-
   Use when writing the contribution and implications section for a 《会计研究》 (Accounting Research) manuscript — articulating both the accounting-theory contribution (role of accounting information) and concrete implications for standard-setters, regulators, and audit/reporting practice. Use after results and tables are final.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - acr
   - implications
@@ -17,14 +15,10 @@ examples:
   - Use acr implications for this task
   - Help me apply acr implications to my current project
 name_zh: "《会计研究》贡献与启示"
-description_ar: "يُستخدم عند كتابة قسم الإسهام والآثار لمخطوطة Accounting Research — صياغة كل من الإسهام في نظرية المحاسبة (دور المعلومات المحاسبية) والآثار الملموسة لواضعي المعايير والمنظمين وممارسة التدقيق/الإبلاغ. يُستخدم بعد أن تصبح النتائج والجداول نهائية."
 description_zh: "在结果和表格定稿后撰写《会计研究》的贡献与启示部分：既要凝练会计理论贡献，又要分别给出面向准则制定者、监管者和审计实务的具体可落地建议，避免「丰富文献」「加强监管」式空话。"
 examples_zh:
   - "审稿人说我的文末贡献只有「丰富了文献」，帮我重写这段"
   - "帮我把实证结果转成对准则制定者和监管者的具体建议"
-examples_ar:
-  - "استخدم الإسهام والآثار ACR لهذه المهمة"
-  - "ساعدني في تطبيق الإسهام والآثار ACR على مشروعي الحالي"
 ---
 
 # 贡献与实务启示（acr-implications）

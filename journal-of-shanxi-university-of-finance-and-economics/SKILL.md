@@ -1,6 +1,5 @@
 ---
 name: "journal-of-shanxi-university-of-finance-and-economics"
-name_ar: "دليل التقديم إلى مجلة جامعة شانشي للتمويل والاقتصاد"
 description: >-
   Use when targeting 《山西财经大学学报》(Journal of Shanxi University of Finance and Economics — 山西财经大学主办的月刊, 只收规范实证研究、正文≥25000字、作者须有博士学位/在读博士、非匿名、查重≤10%) or deciding whether a Chinese econ/management manuscript fits this venue. Encodes the journal's strict empirical-only bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - shanxi
@@ -20,14 +18,10 @@ examples:
   - Use journal of shanxi university of finance and economics for this task
   - Help me apply journal of shanxi university of finance and economics to my current project
 name_zh: "《山西财经大学学报》期刊匹配"
-description_ar: "استخدم هذه المهارة عند استهداف 《山西财经大学学报》 (Journal of Shanxi University of Finance and Economics — مجلة شهرية تصدرها جامعة شانشي للتمويل والاقتصاد، لا تنشر إلا البحوث التجريبية المنهجية، ونص المتن ≥25000 حرف، ويشترط أن يكون المؤلف حاملًا للدكتوراه أو طالب دكتوراه، وغير مجهول، ونسبة التشابه ≤10%) أو عند تحديد ما إذا كانت مخطوطة اقتصادية/إدارية صينية تناسب هذه المجلة. تضمّن معيار المجلة الصارم للتجريبية فقط، وأسلوبها، وإعادة التحقق الرسمي من التقديم، ومبادئ الرفض المكتبي."
 description_zh: "评估中文经管稿件能否跨过《山西财经大学学报》的高门槛：只收规范实证研究，不收世界经济、地方经济、综述、纯方法推导、案例和思辨类，并要求正文不少于 25000 字、作者具博士学位、查重不超过 10%，另附体例核对。"
 examples_zh:
   - "这篇上市公司实证稿能过《山西财经大学学报》的门槛吗？"
   - "投稿前检查《山西财经大学学报》作者资质、字数和查重限制"
-examples_ar:
-  - "استخدم دليل التقديم إلى مجلة جامعة شانشي للتمويل والاقتصاد لهذه المهمة"
-  - "ساعدني في تطبيق دليل التقديم إلى مجلة جامعة شانشي للتمويل والاقتصاد على مشروعي الحالي"
 ---
 
 # 《山西财经大学学报》投稿（journal-of-shanxi-university-of-finance-and-economics）

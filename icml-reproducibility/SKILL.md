@@ -1,6 +1,5 @@
 ---
 name: "icml-reproducibility"
-name_ar: "قابلية استنساخ ICML"
 description: >-
   Use when strengthening ICML reproducibility evidence, including code/data availability, random seeds, compute disclosure, appendix evidence, impact-statement support, and reviewer-facing reproducibility claims.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - icml
   - reproducibility
@@ -17,14 +15,10 @@ examples:
   - Use icml reproducibility for this task
   - Help me apply icml reproducibility to my current project
 name_zh: "ICML 可复现性"
-description_ar: "استخدمه عند تقوية أدلة قابلية الاستنساخ في ICML، بما في ذلك توفر الكود/البيانات، والبذور العشوائية، والإفصاح عن الحوسبة، وأدلة الملحق، ودعم بيان التأثير، وادعاءات قابلية الاستنساخ الموجهة للمراجع."
 description_zh: "强化 ICML 论文的可复现证据：代码与数据可用性、随机种子、算力披露、附录证据和影响声明支撑；ICML 作者说明明确指出评审会考虑可复现性与代码可得性，适合用来应对 soundness 相关的质疑。"
 examples_zh:
   - "ICML 审稿人质疑我的结果不可复现，帮我列出数据、代码、种子和算力的补充清单"
   - "帮我把 ICML 的影响声明和可复现性证据对应到论文里的具体实验"
-examples_ar:
-  - "استخدم قابلية استنساخ ICML لهذه المهمة"
-  - "ساعدني في تطبيق قابلية استنساخ ICML على مشروعي الحالي"
 ---
 
 # ICML Reproducibility

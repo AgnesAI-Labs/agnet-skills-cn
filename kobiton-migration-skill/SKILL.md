@@ -1,6 +1,5 @@
 ---
 name: kobiton-migration-skill
-name_ar: "الترحيل من Kobiton إلى TestMu AI"
 description: >-
   Migrate test automation from Kobiton to TestMu AI (formerly LambdaTest) in any
   language or framework. Covers Kobiton real-device Appium cloud
@@ -18,7 +17,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - kobiton
   - migration
@@ -27,15 +25,11 @@ examples:
   - Use kobiton migration skill for this task
   - Help me apply kobiton migration skill to my current project
 name_zh: "Kobiton 测试迁移"
-description_ar: "رحّل أتمتة الاختبارات من Kobiton إلى TestMu AI (المعروفة سابقًا بـ LambdaTest) بأي لغة أو إطار عمل. يغطي سحابة الأجهزة الحقيقية Appium من Kobiton (api.kobiton.com/wd/hub)، وقدرات kobiton:، ومستودع تطبيقات Kobiton (kobiton-store:)، وتصديرات NOVA Scriptless. استخدمه كلما أراد أحد نقل أو تبديل أو تعديل أو توجيه الاختبارات من Kobiton إلى TestMu AI أو LambdaTest، أو سأل عن مكافئ TestMu أو LT:Options لقدرة أو تهيئة أو علامة CLI أو API من Kobiton، أو ذكر api.kobiton.com، وkobiton:، وkobiton-store:، وdeviceGroup، وsessionName، وcaptureScreenshots، وKOBITON_USERNAME، وKOBITON_API_KEY، أو أراد خطة ترحيل أو تقديرًا أو PR أو قائمة تحقق لمستودع يعمل حاليًا على Kobiton، حتى دون كلمة migrate."
 description_zh: >-
   把任意语言和框架的自动化测试从 Kobiton 迁移到 TestMu AI（原 LambdaTest），覆盖 Appium 云能力映射、kobiton 前缀的 capabilities、应用仓库引用和迁移计划。
 examples_zh:
   - "把这个仓库里 Kobiton 的 Appium 测试迁到 TestMu AI，列出需要替换的 capabilities"
   - "帮我评估从 Kobiton 切到 LambdaTest 的改动量并出迁移清单"
-examples_ar:
-  - "استخدم الترحيل من Kobiton إلى TestMu AI لهذه المهمة"
-  - "ساعدني في تطبيق الترحيل من Kobiton إلى TestMu AI على مشروعي الحالي"
 ---
 
 # Kobiton to TestMu AI migration

@@ -1,6 +1,5 @@
 ---
 name: "telnyx-texml-python"
-name_ar: "TeXML — Python SDK"
 description: >-
   Build voice applications using TeXML markup language (TwiML-compatible). Manage applications, calls, conferences, recordings, queues, and streams. This skill provides Python SDK examples.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - texml
@@ -18,14 +16,10 @@ examples:
   - Use telnyx texml python for this task
   - Help me apply telnyx texml python to my current project
 name_zh: "Telnyx TeXML 语音应用（Python）"
-description_ar: "ابنِ تطبيقات صوتية بلغة ترميز TeXML (المتوافقة مع TwiML). أدِر التطبيقات والمكالمات والمؤتمرات والتسجيلات والطوابير والتدفقات. توفّر هذه المهارة أمثلة Python SDK."
 description_zh: "借助 Python SDK 编写 TeXML 语音应用，完成语音应用注册、外呼与来电处理、会议和录音管理、队列调度以及媒体流控制。"
 examples_zh:
   - "用 Python SDK 创建 TeXML 语音应用并把来电转接到队列"
   - "帮我看下用 TeXML 做会议录音管理的 Python 写法"
-examples_ar:
-  - "استخدم TeXML — Python SDK لهذه المهمة"
-  - "ساعدني في تطبيق TeXML — Python SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

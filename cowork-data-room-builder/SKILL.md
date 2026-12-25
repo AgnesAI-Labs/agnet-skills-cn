@@ -1,6 +1,5 @@
 ---
 name: cowork-data-room-builder
-name_ar: "منشئ غرفة البيانات"
 description: >-
   Prepare YOUR data room for a fundraise, acquisition, or bank diligence --
   builds the checklist for your deal stage, sweeps your folders for what you
@@ -13,7 +12,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - cowork
   - data
@@ -23,15 +21,11 @@ examples:
   - Use cowork data room builder for this task
   - Help me apply cowork data room builder to my current project
 name_zh: "融资资料室准备"
-description_ar: "جهّز غرفة البيانات الخاصة بك لجمع التبرعات أو الاستحواذ أو العناية الواجبة المصرفية — يبني قائمة التحقق لمرحلة صفقتك، ويمسح مجلداتك عما لديك بالفعل، وينتج تقرير فجوات، وينظم كل شيء في الهيكل الذي يتوقعه المشترون والمستثمرون. المكمل لجانب البيع لـ cowork-deal-room."
 description_zh: >-
   为融资、并购或银行尽调准备卖方资料室：按交易类型和阶段生成资料清单，扫描现有文件夹找出已有和缺失文件，输出缺口报告，并按投资人和买方期望的结构整理。
 examples_zh:
   - "我们准备做 A 轮融资，帮我把公司文件夹整理成投资人尽调资料室并列出缺失文件"
   - "根据这次并购交易类型生成尽调清单，看看我们已有的资料还缺哪些"
-examples_ar:
-  - "استخدم منشئ غرفة البيانات لهذه المهمة"
-  - "ساعدني في تطبيق منشئ غرفة البيانات على مشروعي الحالي"
 ---
 
 # Cowork Data Room Builder

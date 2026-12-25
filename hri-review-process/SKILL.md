@@ -1,6 +1,5 @@
 ---
 name: "hri-review-process"
-name_ar: "عملية مراجعة HRI"
 description: >-
   Use to understand and navigate the ACM/IEEE HRI full-paper review pipeline — the initial desk check and track assignment, the 1AC/2AC plus three external reviewers, the double-blind two-phase model, the author rebuttal, the online reviewer discussion, the program-committee meeting, and the per-track subcommittees — and to see where author leverage exists.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - hri
   - review
@@ -18,14 +16,10 @@ examples:
   - Use hri review process for this task
   - Help me apply hri review process to my current project
 name_zh: "ACM/IEEE HRI 审稿流程"
-description_ar: "استخدمه لفهم خط أنابيب مراجعة الورقة الكاملة في ACM/IEEE HRI والتنقل فيه — الفحص المكتبي الأولي وإسناد المسار، و1AC/2AC مع ثلاثة مراجعين خارجيين، والنموذج المزدوج التعمية ذو المرحلتين، ورد المؤلف، والنقاش الإلكتروني للمراجعين، واجتماع لجنة البرنامج، واللجان الفرعية لكل مسار — ولرؤية أين توجد نقاط نفوذ المؤلف."
 description_zh: "梳理 ACM/IEEE HRI 全论文评审管线：初审与 track 分配、1AC/2AC 加三位外部审稿人、双盲两阶段评审、作者审稿回复、线上审稿讨论、程序委员会和分 track 小组，指出作者可以在哪些环节发力。"
 examples_zh:
   - "HRI 的审稿流程里 rebuttal 之后还有审稿人讨论吗，作者能做什么？"
   - "我的 HRI 论文被分到 User Studies track，帮我理解这个 track 的评审流程和决定方式"
-examples_ar:
-  - "استخدم عملية مراجعة HRI لهذه المهمة"
-  - "ساعدني في تطبيق عملية مراجعة HRI على مشروعي الحالي"
 ---
 
 # HRI Review Process

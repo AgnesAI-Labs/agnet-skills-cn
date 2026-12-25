@@ -1,6 +1,5 @@
 ---
 name: self-improving-agent
-name_ar: "الوكيل ذاتي التحسين"
 description: >-
   Curate what the agent has learned into durable project knowledge. Reviews
   Claude Code auto-memory (MEMORY.md and its topic files) for learnings worth
@@ -16,7 +15,6 @@ license: MIT
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - self
   - improving
@@ -25,15 +23,11 @@ examples:
   - Use self improving agent for this task
   - Help me apply self improving agent to my current project
 name_zh: "Agent 自我改进"
-description_ar: "ينسّق ما تعلمه الوكيل إلى معرفة مشروع دائمة. يراجع الذاكرة التلقائية لـ Claude Code (MEMORY.md وملفات مواضيعها) بحثًا عن دروس تستحق الحفظ، ويرقّي المؤكد منها إلى CLAUDE.md أو .claude/rules/، ويسجّل التصحيح كدرس يستمر عبر الجلسات، ويشذّب الإدخالات القديمة أو المكررة، ويحوّل الإصلاح المتكرر إلى مهارة قابلة لإعادة الاستخدام. يُستخدم كلما سأل المستخدم عما تعلمته أو حفظته عن المشروع، أو أي الذكريات يجب أن تصبح قواعد دائمة، أو تذكّر درسًا أو التوقف عن تكرار خطأ، أو تنظيف الذاكرة أو تدقيقها أو فحص صحتها."
 description_zh: >-
   把 Claude 自动记忆中的经验整理为长期项目知识，审查 MEMORY.md 并筛选值得保留的内容，提升为 CLAUDE.md 或项目规则，清理过期条目并把反复出现的修复沉淀为技能。
 examples_zh:
   - "帮我整理 MEMORY.md 里关于这个项目的记忆，把可靠的约定提升为项目规则"
   - "审查一下自动记忆，删掉过期重复的条目，并把反复遇到的修复步骤做成技能"
-examples_ar:
-  - "استخدم الوكيل ذاتي التحسين لهذه المهمة"
-  - "ساعدني في تطبيق الوكيل ذاتي التحسين على مشروعي الحالي"
 ---
 
 # Self-Improving Agent

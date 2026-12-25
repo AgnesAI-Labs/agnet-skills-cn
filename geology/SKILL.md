@@ -1,6 +1,5 @@
 ---
 name: "geology"
-name_ar: "مجلة Geology"
 description: >-
   Use when targeting Geology (GSA) or deciding whether a short, high-impact geoscience research letter fits this venue. Encodes the journal's broad-significance-in-tight-length fit, the novelty and rapid-communication bar, GSA house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,21 +8,16 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - geology
 examples:
   - Use geology for this task
   - Help me apply geology to my current project
 name_zh: "《Geology》期刊匹配"
-description_ar: "يُستخدم عند الاستهداف في Geology (GSA) أو عند تقرير ما إذا كانت رسالة بحثية قصيرة عالية التأثير في علوم الأرض تناسب هذه الجهة. يضمّن ملاءمة المجلة للأهمية الواسعة ضمن طول محدود، ومعيار الأصالة والتواصل السريع، وأسلوب GSA الداخلي، وإعادة فحص التقديم الرسمي، واستدلالات الرفض المكتبي."
 description_zh: "短篇高影响地学快报能否投美国地质学会的 Geology：该刊要求成果新颖、广泛重要且在严格篇幅内讲清，适合能快速改变地学读者认识的研究，技能梳理其意义门槛、体例和拒稿风险。"
 examples_zh:
   - "我的这地震学新发现适合投 Geology 的短篇快报吗？"
   - "帮我把这篇地学论文压缩并提炼出面向广泛读者的意义以匹配 Geology"
-examples_ar:
-  - "استخدم مجلة Geology لهذه المهمة"
-  - "ساعدني في تطبيق مجلة Geology على مشروعي الحالي"
 ---
 
 # Geology (geology)

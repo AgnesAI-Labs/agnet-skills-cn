@@ -1,23 +1,17 @@
 ---
 name: java-development
-name_ar: "تطوير Java"
 name_zh: "纯 Java 开发"
-description_ar: "تطوير Java العادي اليومي دون إطار: استخدام Maven وGradle وأغلفتها، وتخطيط المشروع، وإدارة التبعيات والثغرات، وأساليب Java الحديثة حسب نسخة JDK (records، والأنواع المختومة، ومطابقة الأنماط، والخيوط الافتراضية)، وتسجيل SLF4J، ومعالجة الأخطاء وnull، والثابتية، وأساسيات التزامن، والتحليل الساكن والتنسيق (Spotless، Error Prone، ‎-Xlint)، والتغليف (jar، jlink، jpackage)، وCI عبر GitHub Actions. يُستخدم عند كتابة أو بناء أو مراجعة أو صيانة شيفرة Java عادية."
 description: "Day-to-day plain Java development without a framework: Maven and Gradle usage and wrappers, project layout, dependency and vulnerability management, modern Java idioms by JDK version (records, sealed types, pattern matching, virtual threads), SLF4J logging, error and null handling, immutability, concurrency basics, static analysis and formatting (Spotless, Error Prone, -Xlint), packaging (jar, jlink, jpackage) and GitHub Actions CI. Use when writing, building, reviewing or maintaining ordinary Java code."
 description_zh: "不依赖框架的日常 Java 开发：Maven/Gradle 用法、项目布局、依赖与漏洞管理、按 JDK 版本的新特性（record、sealed、模式匹配、虚拟线程）、SLF4J、错误与空值处理、并发基础、静态分析与打包，以及 GitHub Actions CI。写普通 Java 代码时使用。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 examples:
   - "Set up Maven wrappers and CI for this project"
   - "Modernize this code with virtual threads"
 examples_zh:
   - "给这个项目配好 Maven wrapper 和 CI"
   - "用虚拟线程现代化这段代码"
-examples_ar:
-  - "أعدّ أغلفة Maven وCI لهذا المشروع"
-  - "حدّث هذه الشيفرة باستخدام الخيوط الافتراضية"
 author: GitHub
 version: 1.0.0
 tags:

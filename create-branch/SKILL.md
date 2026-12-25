@@ -1,8 +1,6 @@
 ---
 name: create-branch
-name_ar: "إنشاء فرع"
 name_zh: 分支创建
-description_ar: "أنشئ فرع git وفق اصطلاحات تسمية Sentry. استخدمه عند الطلب «أنشئ فرعاً»، «فرع جديد»، «ابدأ فرعاً»، «اعمل فرعاً»، «انتقل إلى فرع جديد»، أو عند بدء عمل جديد على الفرع الافتراضي."
 description: >-
   Create a git branch following Sentry naming conventions. Use when asked to
   "create a branch", "new branch", "start a branch", "make a branch", "switch
@@ -12,15 +10,10 @@ description_zh: >-
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples_zh:
   - 给这次改动建个分支
   - 从主干拉个新分支
   - 开个新分支干活
-examples_ar:
-  - "أنشئ فرعاً لهذا العمل"
-  - "ابدأ فرعاً جديداً"
-  - "أنشئ فرعاً من main"
 examples:
   - Create a branch for this work
   - Start a new branch

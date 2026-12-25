@@ -1,23 +1,17 @@
 ---
 name: frontend-slides
-name_ar: "عروض HTML التقديمية"
 name_zh: "HTML 演示文稿"
-description_ar: "أنشئ عروضًا تقديمية HTML مذهلة غنية بالحركة من الصفر أو عبر تحويل ملفات PowerPoint. استخدمه عندما يريد المستخدم بناء عرض تقديمي، أو تحويل PPT/PPTX إلى الويب، أو إنشاء شرائح لمحاضرة أو عرض ترويجي. يساعد غير المصممين على اكتشاف جمالياتهم عبر الاستكشاف البصري بدل الخيارات المجردة."
 description: Create stunning, animation-rich HTML presentations from scratch or by converting PowerPoint files. Use when the user wants to build a presentation, convert a PPT/PPTX to web, or create slides for a talk/pitch. Helps non-designers discover their aesthetic through visual exploration rather than abstract choices.
 description_zh: "从零创建或由 PPT 转换出零依赖、动画丰富的 HTML 演示文稿，全程在浏览器运行；通过视觉探索帮非设计师找到自己的审美。要做演讲或融资幻灯片时使用。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 examples:
   - "Turn this PPTX into an HTML deck"
   - "Create slides for my pitch"
 examples_zh:
   - "把这份 PPT 转成网页演示"
   - "给我的路演做一组幻灯片"
-examples_ar:
-  - "حوّل ملف PPTX هذا إلى عرض HTML"
-  - "أنشئ شرائح لعرضي الترويجي"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

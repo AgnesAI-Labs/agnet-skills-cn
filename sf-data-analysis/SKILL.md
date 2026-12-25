@@ -1,6 +1,5 @@
 ---
 name: "sf-data-analysis"
-name_ar: "تحليل بيانات Social Forces"
 description: >-
   Use when executing and reporting the analysis for a Social Forces (SF) manuscript so it survives expert, double-anonymized review — honest uncertainty, robustness, and triangulation appropriate to quantitative, demographic, network, or computational work. Guides analysis norms; it does not fabricate results.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - sf
   - data
@@ -18,14 +16,10 @@ examples:
   - Use sf data analysis for this task
   - Help me apply sf data analysis to my current project
 name_zh: "《Social Forces》数据分析"
-description_ar: "يُستخدم عند تنفيذ وإعداد تقرير التحليل لمخطوطة Social Forces (SF) لكي تصمد أمام مراجعة الخبراء المزدوجة التعمية — بصدق في عدم اليقين والمتانة والتثليث المناسب للعمل الكمي أو الديموغرافي أو الشبكي أو الحاسوبي. يوجّه معايير التحليل ولا يختلق النتائج."
 description_zh: "执行并报告《Social Forces》稿件的量化、人口、网络或计算分析，强调诚实的不确定性、稳健性检验与三角互证，以经受专家双盲评审。"
 examples_zh:
   - "帮我把这篇 Social Forces 量化论文的稳健性检验和不确定性报告理清楚"
   - "审稿人要我补三角互证，按《社会力量》的标准该怎么做"
-examples_ar:
-  - "استخدم تحليل بيانات Social Forces لهذه المهمة"
-  - "ساعدني في تطبيق تحليل بيانات Social Forces على مشروعي الحالي"
 ---
 
 # Data Analysis (sf-data-analysis)

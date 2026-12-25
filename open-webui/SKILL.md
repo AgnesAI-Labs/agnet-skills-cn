@@ -1,6 +1,5 @@
 ---
 name: open-webui
-name_ar: "Open WebUI"
 description: >-
   Open WebUI is a self-hosted web chat interface for local and cloud language
   models that connects to Ollama and any OpenAI-compatible API. Use when a user
@@ -15,7 +14,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - open-webui
   - self-hosted
@@ -26,15 +24,11 @@ examples:
   - Use open webui for this task
   - Help me apply open webui to my current project
 name_zh: "Open WebUI 自托管聊天界面"
-description_ar: "Open WebUI واجهة محادثة ويب ذاتية الاستضافة للنماذج اللغوية المحلية والسحابية، تتصل بـ Ollama وأي API متوافق مع OpenAI. استخدمها عندما يطلب المستخدم تثبيت Open WebUI أو نشره باستخدام Docker أو pip، أو ربطه بـ Ollama أو llama.cpp أو vLLM أو OpenAI، أو ضبطه بمتغيرات البيئة، أو إنشاء حساب المسؤول دون متصفح، أو استدعاء API الخاص به لإكمال المحادثات أو RAG، أو رفع ملفات إلى قاعدة معرفة، أو تصدير النماذج المخصصة أو مزامنتها، أو تحديث نسخة Open WebUI ونسخها احتياطيًا."
 description_zh: >-
   部署和使用自托管的 Open WebUI 聊天界面，连接 Ollama 或 OpenAI 兼容后端，管理用户、知识库 RAG、自定义模型，并可通过 HTTP API 调用。
 examples_zh:
   - "用 Docker 部署 Open WebUI 并连上本机的 Ollama。"
   - "通过 Open WebUI 的 API 上传这份 PDF 到知识库，再基于它提问。"
-examples_ar:
-  - "استخدم Open WebUI لهذه المهمة"
-  - "ساعدني في تطبيق Open WebUI على مشروعي الحالي"
 ---
 
 # Open WebUI — Self-hosted chat interface for local and cloud models

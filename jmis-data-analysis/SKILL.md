@@ -1,6 +1,5 @@
 ---
 name: "jmis-data-analysis"
-name_ar: "تحليل البيانات — JMIS"
 description: >-
   Use when the estimation, identification, construct validity, or modeling is the bottleneck for a Journal of Management Information Systems (JMIS) manuscript — econometrics on firm/platform data, SEM/PLS for behavioral constructs, analytical-model derivations, or ML/analytics evaluation. Executes and stress-tests the analysis the design (jmis-methods) chose; it does not redesign the study.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jmis
   - data
@@ -18,14 +16,10 @@ examples:
   - Use jmis data analysis for this task
   - Help me apply jmis data analysis to my current project
 name_zh: "《Journal of Management Information Systems》数据分析"
-description_ar: "استخدمها عندما يكون التقدير أو التحديد أو صدق البناء أو النمذجة هو العقبة لمخطوطة Journal of Management Information Systems (JMIS) — الاقتصاد القياسي على بيانات الشركات/المنصات، أو SEM/PLS للبنى السلوكية، أو اشتقاقات النماذج التحليلية، أو تقييم ML/التحليلات. تنفّذ وتختبر التحليل الذي اختاره التصميم (jmis-methods)؛ ولا تعيد تصميم الدراسة."
 description_zh: "处理《Journal of Management Information Systems》（JMIS）稿件的估计、识别、构念效度与建模问题：企业与平台数据计量、行为构念的 SEM/PLS、解析模型推导，以及机器学习/分析类研究的评估，确保每种证据类型都能经受稳健性与识别检验。"
 examples_zh:
   - "审稿人质疑我的平台数据存在反向因果，按 JMIS 标准该怎么补识别和稳健性"
   - "我的行为问卷只报了 Cronbach α，JMIS 要求的信效度检验还缺什么？"
-examples_ar:
-  - "استخدم تحليل البيانات — JMIS لهذه المهمة"
-  - "ساعدني في تطبيق تحليل البيانات — JMIS على مشروعي الحالي"
 ---
 
 # Data Analysis (jmis-data-analysis)

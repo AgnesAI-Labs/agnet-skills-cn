@@ -1,6 +1,5 @@
 ---
 name: superset
-name_ar: "Apache Superset"
 description: >-
   Apache Superset is an open-source data exploration and visualization platform.
 
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - superset
   - apache-superset
@@ -25,15 +23,11 @@ examples:
   - Use superset for this task
   - Help me apply superset to my current project
 name_zh: "Apache Superset 数据可视化"
-description_ar: "Apache Superset منصة مفتوحة المصدر لاستكشاف البيانات وتصوّرها. تعلّم نشر Docker، واتصالات قواعد البيانات، وإنشاء الرسوم البيانية، وبناء لوحات المعلومات، واستخدام SQL Lab، والوصول البرمجي عبر REST API."
 description_zh: >-
   基于 Apache Superset 搭建本地或单机 BI 环境，包括 Docker Compose 安装、连接数据库、SQL Lab 查询、通过 API 创建图表与仪表板及权限管理。
 examples_zh:
   - "用 Docker Compose 在本机部署一个 Apache Superset 实例"
   - "通过 Superset REST API 创建一张销售趋势图表并加入仪表板"
-examples_ar:
-  - "استخدم Apache Superset لهذه المهمة"
-  - "ساعدني في تطبيق Apache Superset على مشروعي الحالي"
 ---
 
 # Superset

@@ -1,6 +1,5 @@
 ---
 name: threejs-react-three-fiber
-name_ar: "Three.js مع React Three Fiber"
 description: >-
   Building three.js scenes from React with React Three Fiber and drei: renderer
   setup, the scene graph as JSX, frame-loop, state and loading hooks, pointer
@@ -12,7 +11,6 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - threejs
   - react
@@ -22,15 +20,11 @@ examples:
   - Use threejs react three fiber for this task
   - Help me apply threejs react three fiber to my current project
 name_zh: "React Three Fiber 3D 场景"
-description_ar: "بناء مشاهد three.js من React باستخدام React Three Fiber وdrei: إعداد المُصيّر، ومخطط المشهد بصيغة JSX، وحلقة الإطار، وخطافات الحالة والتحميل، وأحداث المؤشر، والأداء التكيفي، على WebGL أو بـ WebGPU وTSL. يُستخدم عند كتابة مكونات React التي تُصيّر three.js."
 description_zh: >-
   使用 React Three Fiber 与 drei 在 React 中构建 Three.js 场景，涵盖渲染器初始化、JSX 场景图、帧循环、状态与加载钩子、指针事件以及自适应性能，支持 WebGL 和 WebGPU/TSL。
 examples_zh:
   - "用 React Three Fiber 写一个可旋转的产品展示组件，并加上环境光"
   - "在 R3F 里加载 GLB 模型并显示加载进度，同时处理组件卸载时的资源释放"
-examples_ar:
-  - "استخدم Three.js مع React Three Fiber لهذه المهمة"
-  - "ساعدني في تطبيق Three.js مع React Three Fiber على مشروعي الحالي"
 ---
 
 # Three.js React Three Fiber

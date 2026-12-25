@@ -1,6 +1,5 @@
 ---
 name: istio
-name_ar: "Istio"
 description: >-
   Istio is an open-source service mesh that adds traffic management, mTLS
   security and observability to Kubernetes workloads through sidecar proxies or
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - istio
   - service-mesh
@@ -24,15 +22,11 @@ examples:
   - Use istio for this task
   - Help me apply istio to my current project
 name_zh: "Istio 服务网格"
-description_ar: "Istio هو شبكة خدمات مفتوحة المصدر تضيف إدارة المرور وأمان mTLS والمراقبة إلى أحمال Kubernetes عبر وكلاء جانبيين أو الوضع المحيط. يُستخدم عندما يحتاج المستخدم إلى تثبيت Istio، أو تكوين توجيه المرور والإصدارات الكنارية، أو mTLS، أو سياسات التفويض، أو قواطع الدائرة، أو حقن الأخطاء، أو بوابات الدخول، أو التتبع للخدمات المصغرة."
 description_zh: >-
   Istio 是面向 Kubernetes 的开源服务网格，通过 Sidecar 代理或 ambient 模式提供流量管理、mTLS 安全、授权策略和可观测性。
 examples_zh:
   - "帮我在 Kubernetes 集群安装 Istio 并配置入口网关"
   - "把 web-app 的 Istio 金丝雀发布按 10% 流量配置好"
-examples_ar:
-  - "استخدم Istio لهذه المهمة"
-  - "ساعدني في تطبيق Istio على مشروعي الحالي"
 ---
 
 # Istio

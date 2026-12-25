@@ -1,6 +1,5 @@
 ---
 name: social-card-gen
-name_ar: "مولّد بطاقات التواصل الاجتماعي"
 description: >-
   Generate platform-specific social post variants (Twitter/X, LinkedIn, Reddit)
   from one source input. Works with or without Node.js script. Includes platform
@@ -11,7 +10,6 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - social
   - card
@@ -20,15 +18,11 @@ examples:
   - Use social card gen for this task
   - Help me apply social card gen to my current project
 name_zh: "多平台社媒帖文生成"
-description_ar: "ولّد نسخًا من منشورات التواصل الاجتماعي مخصصة لكل منصة (Twitter/X وLinkedIn وReddit) من مدخل مصدر واحد. يعمل مع سكربت Node.js أو بدونه. يتضمن تحليل المنصة ومراجعة الجودة وضوابط ضد إزعاج النشر المتكرر عبر المنصات."
 description_zh: >-
   将一条核心信息改写成适配 Twitter/X、LinkedIn、Reddit 等平台的社媒帖文，内置平台风格规则、质量自检和防跨平台刷屏护栏，支持脚本或手动生成。
 examples_zh:
   - "把这篇产品发布公告改写成 Twitter/X、LinkedIn 和 Reddit 三个版本的帖文"
   - "我有一份活动总结，帮我生成各平台的变体并做质量自检"
-examples_ar:
-  - "استخدم مولّد بطاقات التواصل الاجتماعي لهذه المهمة"
-  - "ساعدني في تطبيق مولّد بطاقات التواصل الاجتماعي على مشروعي الحالي"
 ---
 
 # Social Card Generator

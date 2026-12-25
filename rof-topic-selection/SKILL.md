@@ -1,6 +1,5 @@
 ---
 name: "rof-topic-selection"
-name_ar: "اختيار موضوع RoF"
 description: >-
   Use when judging whether a finance idea clears the Review of Finance (RoF) general-interest bar before any estimation or modeling — first-order question, fit with the journal's empirical-and-theoretical scope, and the top-three-finance-journal standard RoF referees apply.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - rof
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use rof topic selection for this task
   - Help me apply rof topic selection to my current project
 name_zh: "《Review of Finance》选题定位"
-description_ar: "استخدمه عند الحكم على ما إذا كانت فكرة تمويل تجتاز عتبة الاهتمام العام في Review of Finance (RoF) قبل أي تقدير أو نمذجة — سؤال من الدرجة الأولى، والملاءمة مع نطاق الدورية التجريبي والنظري، ومعيار أفضل ثلاث دوريات تمويل الذي يطبقه محكمو RoF."
 description_zh: "在估计或建模前判断金融想法是否够《Review of Finance》（RoF）的一般性兴趣门槛：是不是一阶问题、契不契合该刊实证与理论并重的范围，以及金融前三刊的审稿标准。"
 examples_zh:
   - "这个金融选题是不是太小众了，够不够投 RoF？"
   - "帮我评估这个想法能否通过 Review of Finance 的一阶问题门槛"
-examples_ar:
-  - "استخدم اختيار موضوع RoF لهذه المهمة"
-  - "ساعدني في تطبيق اختيار موضوع RoF على مشروعي الحالي"
 ---
 
 # Topic Selection (rof-topic-selection)

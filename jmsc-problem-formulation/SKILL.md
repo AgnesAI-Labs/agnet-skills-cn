@@ -1,6 +1,5 @@
 ---
 name: "jmsc-problem-formulation"
-name_ar: "صياغة المشكلة — 管理科学学报"
 description: >-
   Use when formalizing the decision problem before model building for a 《管理科学学报》 (Journal of Management Sciences in China) manuscript — identifying the decision maker(s), decision variables, timing / information structure, uncertainty, and the objective, so the problem is well-posed. Use right after fit positioning and before jmsc-model-building; use when you cannot yet say who chooses what under which constraints, or when it is unclear whether the problem is optimization, game, or control.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jmsc
   - problem
@@ -18,14 +16,10 @@ examples:
   - Use jmsc problem formulation for this task
   - Help me apply jmsc problem formulation to my current project
 name_zh: "《管理科学学报》问题形式化"
-description_ar: "استخدمها عند صياغة مشكلة القرار قبل بناء النموذج لمخطوطة 《管理科学学报》 (Journal of Management Sciences in China) — بتحديد صانع القرار/صنّاع القرار، ومتغيرات القرار، والتوقيت/بنية المعلومات، وعدم اليقين، والهدف، بحيث تكون المشكلة حسنة الطرح. استخدمها مباشرة بعد تحديد الملاءمة وقبل jmsc-model-building؛ عندما لا تستطيع بعد قول من يختار ماذا تحت أي قيود، أو عندما يلتبس هل المشكلة تحسين أم لعبة أم تحكم."
 description_zh: "在建模前把《管理科学学报》稿件的决策问题形式化：明确决策者、决策变量、时序与信息结构、不确定性和目标约束，确保问题是良定义的，通常在匹配定位之后、模型构建之前使用。"
 examples_zh:
   - "我有个管理现象但说不清谁在什么信息下做什么决策，帮我先把问题形式化"
   - "多主体场景的博弈时序和信息结构该怎么写，才能让《管理科学学报》审稿人认可问题良定义？"
-examples_ar:
-  - "استخدم صياغة المشكلة — 管理科学学报 لهذه المهمة"
-  - "ساعدني في تطبيق صياغة المشكلة — 管理科学学报 على مشروعي الحالي"
 ---
 
 # 决策问题形式化（jmsc-problem-formulation）

@@ -1,6 +1,5 @@
 ---
 name: pw-init
-name_ar: "إعداد Playwright"
 description: >-
   Use when setting up Playwright in a project ('set up playwright', 'add e2e
   tests', 'configure playwright', 'init playwright').
@@ -10,7 +9,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - pw
   - init
@@ -18,15 +16,11 @@ examples:
   - Use pw init for this task
   - Help me apply pw init to my current project
 name_zh: "Playwright 测试环境初始化"
-description_ar: "استخدمه عند إعداد Playwright في مشروع («set up playwright»، «add e2e tests»، «configure playwright»، «init playwright»)."
 description_zh: >-
   为项目搭建可投入生产的 Playwright 端到端测试环境，自动识别前端框架，生成配置文件、目录结构、示例测试、CI 工作流和 npm 脚本。
 examples_zh:
   - "给这个 Next.js 项目初始化 Playwright 端到端测试，顺便生成 CI 配置"
   - "帮我在这个 Vite 项目里配好 Playwright，包括示例测试和目录结构"
-examples_ar:
-  - "استخدم إعداد Playwright لهذه المهمة"
-  - "ساعدني في تطبيق إعداد Playwright على مشروعي الحالي"
 ---
 
 # Initialize Playwright Project

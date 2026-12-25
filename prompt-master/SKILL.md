@@ -1,7 +1,5 @@
 ---
 name: prompt-master
-description_ar: "ينشئ أوامر محسّنة لأدوات الذكاء الاصطناعي. يُفعَّل فقط عندما يطلب المستخدم صراحةً كتابة أو إصلاح أو تحسين أو تكييف أمر لأداة ذكاء اصطناعي محددة (LLM أو Cursor أو Midjourney أو ذكاء الصور أو الفيديو أو وكلاء البرمجة، إلخ). لا يُفعَّل للمحادثة العامة أو مهام البرمجة أو كتابة المستندات أو الأعمال غير المتعلقة بهندسة الأوامر."
-name_ar: "خبير الأوامر"
 description: >-
   Generates optimized prompts for AI tools. Activates only when the user
   explicitly asks to write, fix, improve, or adapt a prompt for a specific AI
@@ -12,15 +10,10 @@ description_zh: 为各种 AI 工具生成精准的提示词
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 examples_zh:
   - 帮我写一个给 Cursor 用的提示词
   - 这个需求怎么描述给 AI 才准确
   - 优化一下我这段提示词
-examples_ar:
-  - "اكتب أمراً لـ Cursor"
-  - "كيف أصوغ هذا للذكاء الاصطناعي؟"
-  - "حسّن هذا الأمر الذي كتبته"
 examples:
   - Write a prompt for Cursor
   - How should I phrase this for an AI?

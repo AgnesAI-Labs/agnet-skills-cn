@@ -1,6 +1,5 @@
 ---
 name: "socs-submission"
-name_ar: "تقديم إلى 《社会学研究》"
 description: >-
   Use for the pre-submission preflight to 《社会学研究》 (Sociological Studies) — checking in-text author-date citation (作者, 年: 页) plus end references (A–Z, 中外文分列, per the journal guide), explanatory footnotes, abstract/keyword limits, the official online system (the journal's only channel), anonymity, and document hygiene. Verify every rule against the journal's current 投稿指南.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - socs
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use socs submission for this task
   - Help me apply socs submission to my current project
 name_zh: "《社会学研究》投稿检查"
-description_ar: "استخدمه للفحص المسبق قبل التقديم إلى 《社会学研究》(Sociological Studies) — التحقق من الاقتباس داخل النص بنمط (المؤلف، السنة: الصفحة) وقائمة المراجع النهائية (A–Z، والمراجع الصينية والأجنبية منفصلة وفق دليل المجلة)، والحواشي التفسيرية، وحدود الملخص/الكلمات المفتاحية، والنظام الإلكتروني الرسمي (القناة الوحيدة للمجلة)، وإخفاء الهوية، ونظافة المستند. تحقّق من كل قاعدة مقابل دليل التقديم الحالي للمجلة."
 description_zh: "投《社会学研究》前的预检：核对文中夹注（作者，年：页）与文末按字母排列、中外文分列的参考文献体例，检查说明性脚注、摘要和关键词字数、官网投稿系统、匿名性与文档规范。"
 examples_zh:
   - "投《社会学研究》前帮我核对夹注、参考文献和脚注格式"
   - "帮我确认摘要关键词字数够不够，顺便检查投稿系统是不是官网唯一渠道"
-examples_ar:
-  - "استخدم تقديم إلى 《社会学研究》 لهذه المهمة"
-  - "ساعدني في تطبيق تقديم إلى 《社会学研究》 على مشروعي الحالي"
 ---
 
 # 投稿前 preflight（socs-submission）

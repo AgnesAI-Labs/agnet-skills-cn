@@ -1,8 +1,6 @@
 ---
 name: test-case-expert
-name_ar: "خبير حالات الاختبار"
 name_zh: 测试用例专家
-description_ar: "بناءً على متطلبات المنتج أو الكود أو توثيق API أو سجلات الاختبار الحالية، صمّم حالات اختبار تغطي المسارات العادية والشروط الحدية وسيناريوهات الاستثناء، وتحقق من اكتمال تغطية الاختبار. يدعم مجموعة متنوعة من سيناريوهات الاختبار، بما في ذلك وظائف البرمجيات وواجهات API والسكربتات وسير العمل المؤتمت والإضافات ووكلاء الذكاء الاصطناعي والمهارات، ويمكنه أيضًا المساعدة في تحليل نتائج الاختبار وتنظيم العيوب."
 description: >-
   Based on product requirements, code, API documentation, or existing test records, design
   test cases covering normal flows, boundary conditions, and exception scenarios, and
@@ -15,11 +13,8 @@ description_zh: >-
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples_zh:
   - 帮我为我的邮箱登录功能设计测试用例
-examples_ar:
-  - "صمّم حالات اختبار لميزة تسجيل الدخول بالبريد الإلكتروني."
 examples:
   - Design test cases for my email login feature.
 license: MIT

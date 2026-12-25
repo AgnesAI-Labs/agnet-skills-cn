@@ -1,6 +1,5 @@
 ---
 name: pinecone
-name_ar: "Pinecone"
 description: >-
   Managed vector database for production AI applications. Fully managed,
   auto-scaling, with hybrid search (dense + sparse), metadata filtering, and
@@ -13,7 +12,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - rag
   - pinecone
@@ -25,15 +23,11 @@ examples:
   - Use pinecone for this task
   - Help me apply pinecone to my current project
 name_zh: "Pinecone 向量数据库"
-description_ar: "قاعدة بيانات متجهية مُدارة لتطبيقات AI الإنتاجية. مُدارة بالكامل وتتوسع تلقائيًا، مع بحث هجين (كثيف + متفرق)، وتصفية بالبيانات الوصفية، ومساحات أسماء. زمن استجابة منخفض (<100ms p95). استخدمه لـ RAG الإنتاجي، أو أنظمة التوصية، أو البحث الدلالي على نطاق واسع. الأنسب للبنية بلا خادم والمُدارة."
 description_zh: >-
   Pinecone 是全托管、自动扩缩容的向量数据库，支持稠密加稀疏混合检索、元数据过滤和命名空间，适用于生产级 RAG、推荐系统和规模化语义搜索。
 examples_zh:
   - "用 Pinecone 搭建一个生产级 RAG 知识库检索"
   - "在 Pinecone 里建索引并做带元数据过滤的混合搜索"
-examples_ar:
-  - "استخدم Pinecone لهذه المهمة"
-  - "ساعدني في تطبيق Pinecone على مشروعي الحالي"
 ---
 
 # Pinecone - Managed Vector Database

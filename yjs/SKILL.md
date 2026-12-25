@@ -1,6 +1,5 @@
 ---
 name: yjs
-name_ar: "إطار Yjs للتعاون الفوري"
 description: >-
   Yjs is a high-performance CRDT (Conflict-free Replicated Data Type) framework
   for building collaborative applications: shared types whose concurrent edits
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - crdt
   - real-time
@@ -25,15 +23,11 @@ examples:
   - Use yjs for this task
   - Help me apply yjs to my current project
 name_zh: "Yjs 协同编辑"
-description_ar: "Yjs إطار عمل عالي الأداء لنوع بيانات CRDT (Conflict-free Replicated Data Type) لبناء تطبيقات تعاونية: أنواع مشتركة تندمج تعديلاتها المتزامنة تلقائيًا. يُستخدم عندما يطلب المستخدم إضافة تحرير تعاوني فوري، أو مؤشرات وحضور مشتركين، أو مزامنة أولية للعمل دون اتصال، أو تعاون نظير-لنظير إلى تطبيق، أو تشغيل خادم y-websocket أو تأمينه، أو حفظ مستندات Yjs بشكل دائم، أو جعل محرر Tiptap أو ProseMirror تعاونيًا."
 description_zh: >-
   Yjs 是高性能 CRDT 框架，用于构建实时协同编辑与离线优先应用。通过 Y.Text、Y.Map 等共享类型自动合并并发修改，可搭配 y-websocket 服务、y-indexeddb 持久化和 Tiptap/ProseMirror 编辑器集成。
 examples_zh:
   - "用 Yjs 给 Tiptap 编辑器加上多人实时协同编辑和共享光标"
   - "帮我搭一个 y-websocket 服务，并校验过期 token 拒绝连接"
-examples_ar:
-  - "استخدم إطار Yjs للتعاون الفوري لهذه المهمة"
-  - "ساعدني في تطبيق إطار Yjs للتعاون الفوري على مشروعي الحالي"
 ---
 
 # Yjs — CRDT Framework for Collaborative Editing

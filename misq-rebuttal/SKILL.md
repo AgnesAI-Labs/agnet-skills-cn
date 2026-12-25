@@ -1,6 +1,5 @@
 ---
 name: "misq-rebuttal"
-name_ar: "الرد على المحكّمين في MISQ"
 description: >-
   Use after a MIS Quarterly revision decision to plan the revision and draft the point-by-point response — prioritizing the Senior Editor's letter, addressing tradition-specific rigor concerns (identification, validity/CMB, artifact evaluation, trustworthiness), updating the transparency materials, and keeping the revised manuscript within its page limit. Drafts the response after the manuscript is actually revised; interpret the decision first with misq-review-process.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - misq
   - rebuttal
@@ -17,14 +15,10 @@ examples:
   - Use misq rebuttal for this task
   - Help me apply misq rebuttal to my current project
 name_zh: "《MIS Quarterly》审稿回复"
-description_ar: "استخدمه بعد قرار مراجعة من MIS Quarterly لتخطيط المراجعة وصياغة الرد النقطة بنقطة — إعطاء الأولوية لخطاب المحرر الأول، ومعالجة مخاوف الصرامة الخاصة بكل تقليد (التحديد، الصلاحية/CMB، تقييم القطع الأثرية، الموثوقية)، وتحديث مواد الشفافية، وإبقاء المخطوطة المراجعة ضمن حد صفحاتها. يصوغ الرد بعد مراجعة المخطوطة فعلاً؛ فسّر القرار أولاً عبر misq-review-process."
 description_zh: "收到 MISQ 修改决定后先规划修订、再起草逐条回复信：以高级编辑信中的优先级为纲，回应行为、设计科学、经济学和质性研究各自的严谨性关切（识别、效度与共同方法偏差、产物评估、可信度），更新透明度材料并守住页数限制。"
 examples_zh:
   - "MISQ 给了 major revision，帮我按高级编辑的意见排出修改优先顺序并写逐条回复"
   - "审稿人要求补充共同方法偏差检验和稳健性，帮我改写稿子并起草 response letter"
-examples_ar:
-  - "استخدم الرد على المحكّمين في MISQ لهذه المهمة"
-  - "ساعدني في تطبيق الرد على المحكّمين في MISQ على مشروعي الحالي"
 ---
 
 # Rebuttal & Response Letter (misq-rebuttal)

@@ -1,6 +1,5 @@
 ---
 name: "analyzing-apt-group-with-mitre-navigator"
-name_ar: "تحليل مجموعة APT بـ MITRE Navigator"
 description: >-
   Query ATT&CK data with attackcti, mitreattack-python, and stix2, then build MITRE ATT&CK Navigator layers and multi-layer heatmap overlays mapping one or more APT groups' TTPs for detection-gap analysis. Use to compare threat-actor technique coverage, find gaps in detection engineering, or produce Navigator visualizations for threat-intel reporting.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - apt
   - group
@@ -19,14 +17,10 @@ examples:
   - Use analyzing apt group with mitre navigator for this task
   - Help me apply analyzing apt group with mitre navigator to my current project
 name_zh: "APT 组织 ATT&CK Navigator 热力图"
-description_ar: "يستعلم بيانات ATT&CK بـ attackcti وmitreattack-python وstix2، ثم يبني طبقات MITRE ATT&CK Navigator وتراكبات خريطة حرارية متعددة الطبقات ترسم TTPs لمجموعة APT أو أكثر لتحليل فجوات الكشف. يُستخدم لمقارنة تغطية تقنيات الفاعلين، أو إيجاد فجوات في هندسة الكشف، أو إنتاج تصورات Navigator لتقارير استخبارات التهديدات."
 description_zh: "用 attackcti、mitreattack-python 和 stix2 查询 ATT&CK 数据，为单个或多个 APT 组织生成 MITRE ATT&CK Navigator 图层与多层热力图叠加，用于比对威胁组织的技术覆盖、发现检测工程缺口并输出情报报告。"
 examples_zh:
   - "帮我把 APT29 的 TTP 做成 ATT&CK Navigator 图层，并和我们的检测覆盖叠加对比"
   - "用 attackcti 查几个 APT 组织的技术，生成多层热力图看检测盲区"
-examples_ar:
-  - "استخدم تحليل مجموعة APT بـ MITRE Navigator لهذه المهمة"
-  - "ساعدني في تطبيق تحليل مجموعة APT بـ MITRE Navigator على مشروعي الحالي"
 ---
 # Analyzing APT Group with MITRE ATT&CK Navigator
 

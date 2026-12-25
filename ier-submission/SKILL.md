@@ -1,6 +1,5 @@
 ---
 name: "ier-submission"
-name_ar: "تقديم IER"
 description: >-
   Use when running the final pre-submission preflight for an International Economic Review (IER) manuscript via the Editorial Express portal — the submission fee gate, the ≤50-page limit, format and style, proprietary-data notification, and the AER data policy. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ier
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use ier submission for this task
   - Help me apply ier submission to my current project
 name_zh: "《International Economic Review》投稿检查"
-description_ar: "استخدمه عند إجراء الفحص النهائي قبل التقديم لمخطوطة في International Economic Review (IER) عبر بوابة Editorial Express — بوابة رسم التقديم، وحد ≤50 صفحة، والتنسيق والأسلوب، وإشعار البيانات الخاصة، وسياسة بيانات AER. فحوصات نهائية؛ ولا يصوغ المحتوى."
 description_zh: "通过 Editorial Express 向 International Economic Review 投稿前的最终检查：投稿费环节、不超过 50 页的限制、格式风格、专有数据申报以及 AER 数据政策，只做检查不写正文。"
 examples_zh:
   - "明天要投 IER 了，帮我按 Editorial Express 要求做一遍提交前检查"
   - "这篇稿子有没有超过 IER 的 50 页上限，专有数据需要现在向编辑申报吗？"
-examples_ar:
-  - "استخدم تقديم IER لهذه المهمة"
-  - "ساعدني في تطبيق تقديم IER على مشروعي الحالي"
 ---
 
 # Submission Preflight (ier-submission)

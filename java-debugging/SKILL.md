@@ -1,23 +1,17 @@
 ---
 name: java-debugging
-name_ar: "تصحيح أخطاء Java"
 name_zh: "Java 调试"
-description_ar: "تصحيح تطبيقات Java بشكل منهجي: تنقيح JDWP عن بُعد، وjdb، والارتباط من VS Code وIntelliJ، وتنقيح اختبارات Maven/Gradle، ووضع التطوير في Spring Boot وQuarkus، والحاويات، ونقاط التوقف/نقاط التسجيل، وقراءة آثار المكدس. يُستخدم عندما يحتاج المستخدم لمعرفة سبب خلل أو استثناء أو سلوك خاطئ أو اختبار فاشل في Java، أو يسأل عن كيفية ارتباط مصحح أخطاء."
 description: "Debug Java applications systematically: JDWP remote debugging, jdb, VS Code and IntelliJ attach, debugging Maven/Gradle tests, Spring Boot and Quarkus dev mode, containers, breakpoints/logpoints, and reading stack traces. Use when the user needs to find the cause of a Java bug, exception, wrong behavior, or failing test, or asks how to attach a debugger."
 description_zh: "系统化调试 Java 应用：JDWP 远程调试（仅绑定回环地址）、jdb、VS Code/IntelliJ attach、Maven/Gradle 测试调试、Spring Boot 与 Quarkus dev 模式、断点与堆栈阅读。日志不够时安全地挂调试器。查 Java bug 时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Find why this exception is thrown"
   - "Attach a debugger to the running JVM"
 examples_zh:
   - "查一下这个异常为什么抛出"
   - "给运行中的 JVM 挂一个调试器"
-examples_ar:
-  - "ابحث عن سبب رفع هذا الاستثناء"
-  - "أرفق مصحح أخطاء بـ JVM قيد التشغيل"
 author: GitHub
 version: 1.0.0
 tags:

@@ -1,8 +1,6 @@
 ---
 name: azure-cosmos-rust
-name_ar: "Azure Cosmos DB (Rust)"
 name_zh: "Cosmos DB Rust"
-description_ar: "مكتبة Azure Cosmos DB لـ Rust (NoSQL API). عمليات CRUD للمستندات والحاويات والبيانات الموزعة عالميًا. التشغيلات: «cosmos db rust» و«CosmosClient rust» و«document crud rust» و«NoSQL rust» و«partition key rust»."
 description: |-
   Azure Cosmos DB library for Rust (NoSQL API). Document CRUD, containers, and globally distributed data.
   Triggers: "cosmos db rust", "CosmosClient rust", "document crud rust", "NoSQL rust", "partition key rust".
@@ -10,16 +8,12 @@ description_zh: "Azure Cosmos DB Rust 库（NoSQL API）：文档增删改查、
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 examples:
   - "Store documents in Cosmos DB from Rust"
   - "Query a container with a partition key"
 examples_zh:
   - "在 Rust 里往 Cosmos DB 写文档"
   - "按分区键查询容器数据"
-examples_ar:
-  - "خزّن المستندات في Cosmos DB من Rust"
-  - "استعلم عن حاوية بمفتاح تقسيم"
 author: Microsoft
 version: 1.0.0
 tags:

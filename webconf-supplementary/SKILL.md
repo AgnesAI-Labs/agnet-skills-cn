@@ -1,6 +1,5 @@
 ---
 name: "webconf-supplementary"
-name_ar: "الملحق التكميلي في WWW"
 description: >-
   Use when deciding what belongs in the Web Conference (WWW) appendix versus the 8 main pages versus an external artifact, under the single-PDF 12-page ceiling where references and appendix share the tail, reviewers need not read past page 8, and no separate supplementary upload exists in the research tracks.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - webconf
   - supplementary
@@ -17,14 +15,10 @@ examples:
   - Use webconf supplementary for this task
   - Help me apply webconf supplementary to my current project
 name_zh: "WWW 补充材料"
-description_ar: "يُستخدم عند تحديد ما ينتمي إلى ملحق مؤتمر الويب (WWW) مقابل الصفحات الرئيسية الثماني مقابل مادة خارجية، في ظل سقف 12 صفحة لـ PDF واحد تتقاسم فيه المراجع والملحق الذيل، ولا يلزم المراجعين بالقراءة بعد الصفحة الثامنة، ولا يوجد رفع تكميلي منفصل في مسارات البحث."
 description_zh: "判断 WWW 论文哪些内容放 8 页正文、哪些放共享 12 页尾部的附录、哪些放外部产物：单 PDF 内参考文献与附录争抢尾部空间，审稿人无义务读第 8 页之后，研究 track 也没有单独补充材料上传。"
 examples_zh:
   - "WWW 的附录和参考文献共享 12 页尾部，帮我看看证明和超参表该怎么取舍"
   - "审稿人只需要读前 8 页，哪些补充材料该塞附录、哪些该放外部仓库"
-examples_ar:
-  - "استخدم الملحق التكميلي في WWW لهذه المهمة"
-  - "ساعدني في تطبيق الملحق التكميلي في WWW على مشروعي الحالي"
 ---
 
 # Web Conference Supplementary Material

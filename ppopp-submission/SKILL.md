@@ -1,6 +1,5 @@
 ---
 name: "ppopp-submission"
-name_ar: "تقديم الأوراق إلى PPoPP"
 description: >-
   Use when auditing a PPoPP research-paper submission for HotCRP readiness, covering the two-column acmart sigplan template, the 10-page text+figures budget with unlimited references, the 100-400 word abstract, double-blind anonymity for parallel-systems work, conflict declaration against the PC and External Review Committee, and desk-reject triage before the AoE cutoff.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ppopp
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use ppopp submission for this task
   - Help me apply ppopp submission to my current project
 name_zh: "PPoPP 投稿检查"
-description_ar: "يُستخدم عند تدقيق ورقة بحثية مقدّمة إلى PPoPP لجهوزية HotCRP، ويغطي قالب acmart sigplan ذا العمودين، وميزانية 10 صفحات للنص والرسوم مع مراجع غير محدودة، والملخص من 100 إلى 400 كلمة، والسرية المزدوجة لأعمال الأنظمة المتوازية، وإعلان التعارض مع لجنة البرنامج ولجنة المراجعة الخارجية، وفرز الرفض المكتبي قبل موعد AoE."
 description_zh: "在 HotCRP 上传前审计 PPoPP 研究论文投稿：双栏 acmart sigplan 模板、正文加图表 10 页且参考文献不限、100–400 词摘要、并行系统工作的双盲匿名、对 PC 与外部评审委员会的利益冲突声明，以及 AoE 截止前的桌拒排查。"
 examples_zh:
   - "明天投 PPoPP，帮我检查双栏模板、10 页限制和匿名"
   - "PPoPP 要声明和外部评审委员会的利益冲突，怎么填？"
-examples_ar:
-  - "استخدم تقديم الأوراق إلى PPoPP لهذه المهمة"
-  - "ساعدني في تطبيق تقديم الأوراق إلى PPoPP على مشروعي الحالي"
 ---
 
 # PPoPP Submission

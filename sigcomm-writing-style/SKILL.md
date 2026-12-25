@@ -1,6 +1,5 @@
 ---
 name: "sigcomm-writing-style"
-name_ar: "أسلوب الكتابة لـ SIGCOMM"
 description: >-
   Use when revising an ACM SIGCOMM paper for its house style — leading with measured operational pain, stating a design principle rather than a behavior, pairing every claim with testbed/trace/deployment evidence, reporting tails instead of superlatives, and fitting the argument into 12 figure-inclusive pages while keeping blinding clean.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - sigcomm
   - style
@@ -17,14 +15,10 @@ examples:
   - Use sigcomm writing style for this task
   - Help me apply sigcomm writing style to my current project
 name_zh: "ACM SIGCOMM 写作风格"
-description_ar: "يُستخدم عند تنقيح ورقة ACM SIGCOMM لأسلوبها الداخلي — البدء بألم تشغيلي مقيس، وذكر مبدأ تصميم بدل سلوك، واقتران كل ادعاء بدليل منصة اختبار/أثر/نشر، والإبلاغ عن الأذيال بدل المبالغات، وإدخال الحجة في 12 صفحة شاملة الأشكال مع الحفاظ على التعمية النظيفة."
 description_zh: "按 ACM SIGCOMM 体例修订论文，以实测运维痛点开篇、陈述设计原则而非行为、让每条论断配测试床轨迹或部署证据、报告尾部百分位而非最高值，并在去匿名前提下压缩进含图12页。"
 examples_zh:
   - "按 SIGCOMM 风格改写论文引言，用实测运维痛点开篇"
   - "帮我检查论文里的最高值表述，改成尾部百分位数据"
-examples_ar:
-  - "استخدم أسلوب الكتابة لـ SIGCOMM لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب الكتابة لـ SIGCOMM على مشروعي الحالي"
 ---
 
 # SIGCOMM Writing Style

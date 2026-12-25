@@ -1,6 +1,5 @@
 ---
 name: provider-ephemeral-resources
-name_ar: "موارد مزوّد Terraform العابرة"
 description: >-
   Implement Terraform provider ephemeral resources with the Plugin Framework:
   the Open/Renew/Close lifecycle, ephemeral schema design, registration via
@@ -15,7 +14,6 @@ license: MPL-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - provider
   - ephemeral
@@ -24,15 +22,11 @@ examples:
   - Use provider ephemeral resources for this task
   - Help me apply provider ephemeral resources to my current project
 name_zh: "Terraform Provider 临时资源"
-description_ar: "تنفيذ موارد مزوّد Terraform العابرة باستخدام Plugin Framework: دورة حياة Open/Renew/Close، وتصميم المخطط العابر، والتسجيل عبر EphemeralResources، والتجديد لبيانات الاعتماد المنتهية، وكيف تتدفق القيم العابرة إلى السمات الكتابية فقط وتكوين المزوّد. يُستخدم عند إضافة مورد عابر، أو إظهار أسرار/رموز/شهادات يجب ألا تُحفظ في الحالة أو الخطة، أو الاختيار بين مورد عابر ومصدر بيانات، أو ربط بيانات اعتماد قصيرة العمر من مزوّد إلى آخر."
 description_zh: >-
   在 Terraform Plugin Framework 中实现临时资源（ephemeral resources），用于生成和续期令牌、密码、短期证书等敏感值，且不会写入 state 或 plan，并说明如何将它们接入 write-only 属性与 provider 配置。
 examples_zh:
   - "给这个 Terraform provider 加一个临时资源，用来签发不落盘的短期访问令牌"
   - "我想把生成的一次性数据库密码传给另一个 provider 的配置，怎么用临时资源实现"
-examples_ar:
-  - "استخدم موارد مزوّد Terraform العابرة لهذه المهمة"
-  - "ساعدني في تطبيق موارد مزوّد Terraform العابرة على مشروعي الحالي"
 ---
 
 # Terraform Provider Ephemeral Resources

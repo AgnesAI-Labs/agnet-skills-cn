@@ -1,6 +1,5 @@
 ---
 name: "implementing-zero-standing-privilege-with-cyberark"
-name_ar: "تنفيذ الامتياز الصفري الثابت باستخدام CyberArk"
 description: >-
   Deploy CyberArk Secure Cloud Access (SCA) to eliminate standing privileges in AWS, Azure, and GCP by provisioning ephemeral, scoped roles on a just-in-time basis governed by the TEA framework (Time, Entitlements, Approvals). Use when designing or implementing zero standing privilege / just-in-time privileged access models with CyberArk, or when replacing persistent cloud admin roles with time-bound, approval-gated sessions.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - zero
   - standing
@@ -19,14 +17,10 @@ examples:
   - Use implementing zero standing privilege with cyberark for this task
   - Help me apply implementing zero standing privilege with cyberark to my current project
 name_zh: "CyberArk 零常驻权限"
-description_ar: "ينشر CyberArk Secure Cloud Access (SCA) لإزالة الامتيازات الثابتة في AWS وAzure وGCP عبر توفير أدوار مؤقتة محدودة النطاق في الوقت المناسب وفق إطار TEA (الوقت، الصلاحيات، الموافقات). يُستخدم عند تصميم أو تنفيذ نماذج الامتياز الصفري الثابت / الوصول المميز في الوقت المناسب مع CyberArk، أو استبدال أدوار مسؤول السحابة الدائمة بجلسات محددة زمنيًا تخضع للموافقة."
 description_zh: "用 CyberArk Secure Cloud Access 在 AWS、Azure、GCP 中消除常驻权限，按时间、权限范围和审批的 TEA 框架按需发放短期、最小范围的角色，会话结束后自动回收，替代长期云管理员角色。"
 examples_zh:
   - "用 CyberArk SCA 把 AWS 管理员权限改成按需申请、时限有效的临时角色"
   - "设计零常驻权限模型，让云控制台访问都要经过审批并限时回收"
-examples_ar:
-  - "استخدم تنفيذ الامتياز الصفري الثابت باستخدام CyberArk لهذه المهمة"
-  - "ساعدني في تطبيق تنفيذ الامتياز الصفري الثابت باستخدام CyberArk على مشروعي الحالي"
 ---
 
 # Implementing Zero Standing Privilege with CyberArk

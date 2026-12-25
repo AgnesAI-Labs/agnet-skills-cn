@@ -1,6 +1,5 @@
 ---
 name: "hunting-for-lateral-movement-via-wmi"
-name_ar: "صيد الحركة الجانبية عبر WMI"
 description: >-
   Detects WMI-based lateral movement (e.g. wmic process call create, Win32_Process.Create()) by analyzing Windows Event ID 4688 and Sysmon Event ID 1 for WmiPrvSE.exe spawning suspicious child processes like cmd.exe or powershell.exe, plus WMI-Activity/Operational events 5857/5860/5861 for subscription-based persistence. Use when hunting for remote code execution via WMI or investigating lateral movement across Windows hosts.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - lateral
   - movement
@@ -18,14 +16,10 @@ examples:
   - Use hunting for lateral movement via wmi for this task
   - Help me apply hunting for lateral movement via wmi to my current project
 name_zh: "WMI 横向移动狩猎"
-description_ar: "يكتشف الحركة الجانبية القائمة على WMI (مثل wmic process call create وWin32_Process.Create()) بتحليل Windows Event ID 4688 وSysmon Event ID 1 بحثًا عن WmiPrvSE.exe الذي ينشئ عمليات فرعية مشبوهة مثل cmd.exe أو powershell.exe، إضافة إلى أحداث WMI-Activity/Operational 5857/5860/5861 للثبات القائم على الاشتراك. استخدمه عند صيد تنفيذ الكود عن بُعد عبر WMI أو التحقيق في الحركة الجانبية عبر مضيفات Windows."
 description_zh: "分析 Windows 事件 ID 4688 与 Sysmon 事件 ID 1，找出 WmiPrvSE.exe 衍生的 cmd.exe、powershell.exe 等可疑子进程，并结合 WMI-Activity/Operational 5857/5860/5861 事件检测基于订阅的持久化与远程 WMI 执行。"
 examples_zh:
   - "在 Sysmon 日志里筛选 WmiPrvSE.exe 拉起 powershell 的进程树，排查 WMI 横向移动"
   - "检查 WMI-Activity 日志里的 5857/5860/5861 事件，看有没有事件订阅持久化"
-examples_ar:
-  - "استخدم صيد الحركة الجانبية عبر WMI لهذه المهمة"
-  - "ساعدني في تطبيق صيد الحركة الجانبية عبر WMI على مشروعي الحالي"
 ---
 # Hunting for Lateral Movement via WMI
 

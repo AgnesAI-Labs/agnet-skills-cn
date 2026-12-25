@@ -1,6 +1,5 @@
 ---
 name: docx
-name_ar: "docx"
 description: >-
   The docx library generates Word (.docx) files from Node.js or the browser in
   code, with no Word installation: paragraphs, tables, images, headers, footers,
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - docx
   - word
@@ -25,15 +23,11 @@ examples:
   - Use docx for this task
   - Help me apply docx to my current project
 name_zh: "docx 生成 Word 文档"
-description_ar: "تولّد مكتبة docx ملفات Word (.docx) من Node.js أو المتصفح برمجيًا، دون تثبيت Word: فقرات، وجداول، وصور، ورؤوس، وتذييلات، وأرقام صفحات، وقوائم مرقّمة أو منقطة. استخدمها عندما يطلب شخص «generate a Word document from data» أو «create a .docx report in Node» أو «build a contract or proposal as docx» أو «add page numbers to a generated Word file»."
 description_zh: >-
   在 Node.js 或浏览器中用 docx 库以代码生成 Word 文档，支持段落、表格、图片、页眉页脚、页码和列表，无需安装 Word。
 examples_zh:
   - "用 docx 库生成一份带表格和页码的月度报告"
   - "帮我写段代码，给生成的 Word 文件加上公司 logo 和保密页眉"
-examples_ar:
-  - "استخدم docx لهذه المهمة"
-  - "ساعدني في تطبيق docx على مشروعي الحالي"
 ---
 
 # docx

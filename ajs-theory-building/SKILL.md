@@ -1,6 +1,5 @@
 ---
 name: "ajs-theory-building"
-name_ar: "بناء النظرية AJS"
 description: >-
   Use when building the theoretical argument of an American Journal of Sociology (AJS) manuscript into a portable, discipline-level contribution. AJS prizes theoretical ambition above a bare finding — explicit concepts, mechanisms, and scope conditions, in the idiom of the work (quantitative, comparative-historical, ethnographic, or formal). Structures the argument; it does not run analyses.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ajs
   - theory
@@ -17,14 +15,10 @@ examples:
   - Use ajs theory building for this task
   - Help me apply ajs theory building to my current project
 name_zh: "《American Journal of Sociology》理论构建"
-description_ar: "يُستخدم عند بناء الحجة النظرية لمخطوطة American Journal of Sociology (AJS) إلى إسهام محمول على مستوى التخصص. تقدّر AJS الطموح النظري فوق مجرد النتيجة — مفاهيم وآليات وشروط نطاق صريحة، بلسان العمل (كمي، أو مقارن-تاريخي، أو إثنوغرافي، أو شكلي). يهيكل الحجة؛ ولا ينفّذ التحليلات."
 description_zh: "把 AJS 论文的发现提炼为可迁移的学科级理论贡献，明确概念、机制和范围条件，适用于定量、比较历史、民族志或形式研究；AJS 视理论雄心高于单一发现本身。"
 examples_zh:
   - "审稿人说我的发现只有描述性，帮我从中提炼出可推广到其他问题的社会学理论"
   - "帮我把这篇定量论文的实证结果上升为 AJS 认可的概念和机制论证"
-examples_ar:
-  - "استخدم بناء النظرية AJS لهذه المهمة"
-  - "ساعدني في تطبيق بناء النظرية AJS على مشروعي الحالي"
 ---
 
 # Theory & Argument Building (ajs-theory-building)

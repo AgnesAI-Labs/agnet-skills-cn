@@ -1,6 +1,5 @@
 ---
 name: "detecting-dnp3-protocol-anomalies"
-name_ar: "كشف شذوذ بروتوكول DNP3"
 description: >-
   Detect anomalies in DNP3 communications used in SCADA/ICS systems by monitoring unauthorized control commands, firmware update attempts, protocol violations, and deviations from baseline traffic using deep packet inspection and machine learning approaches. Use when securing energy-sector or other OT/ICS networks, investigating suspicious DNP3 master/outstation activity, or building an anomaly-based IDS for industrial control traffic.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - dnp3
   - protocol
@@ -18,14 +16,10 @@ examples:
   - Use detecting dnp3 protocol anomalies for this task
   - Help me apply detecting dnp3 protocol anomalies to my current project
 name_zh: "DNP3 工控协议异常检测"
-description_ar: "اكتشف الشذوذ في اتصالات DNP3 المستخدمة في أنظمة SCADA/ICS بمراقبة أوامر التحكم غير المصرح بها، ومحاولات تحديث البرامج الثابتة، وانتهاكات البروتوكول، والانحرافات عن حركة خط الأساس باستخدام فحص الحزم العميق وأساليب التعلم الآلي. استخدمها عند تأمين شبكات قطاع الطاقة أو شبكات OT/ICS الأخرى، أو التحقيق في نشاط DNP3 مشبوه بين master/outstation، أو بناء IDS قائم على الشذوذ لحركة التحكم الصناعي."
 description_zh: "面向 SCADA/ICS 中的 DNP3 通信，利用深度包检测和机器学习监控未授权控制命令、固件升级尝试、协议违规和流量基线偏离，适用于电力等 OT 网络防护和基于异常的工控入侵检测。"
 examples_zh:
   - "分析这段 DNP3 流量里有没有未授权的控制命令或固件升级尝试"
   - "为变电站 DNP3 主站和从站通信建立基线并检测异常"
-examples_ar:
-  - "استخدم كشف شذوذ بروتوكول DNP3 لهذه المهمة"
-  - "ساعدني في تطبيق كشف شذوذ بروتوكول DNP3 على مشروعي الحالي"
 ---
 
 # Detecting DNP3 Protocol Anomalies

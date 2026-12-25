@@ -1,23 +1,17 @@
 ---
 name: product-capability
-name_ar: "قدرة المنتج"
 name_zh: "产品能力规划"
-description_ar: "ترجم نية PRD أو طلبات خارطة الطريق أو نقاشات المنتج إلى خطة قدرات جاهزة للتنفيذ تكشف القيود والثوابت والواجهات والقرارات غير المحسومة قبل بدء العمل متعدد الخدمات. يُستخدم عندما يحتاج المستخدم مسار PRD-to-SRS أصيلًا لـ ECC بدل نثر التخطيط الغامض."
 description: Translate PRD intent, roadmap asks, or product discussions into an implementation-ready capability plan that exposes constraints, invariants, interfaces, and unresolved decisions before multi-service work starts. Use when the user needs an ECC-native PRD-to-SRS lane instead of vague planning prose.
 description_zh: "把 PRD 意图、路线图诉求或产品讨论转成可直接实施的能力计划：在多服务动工之前显式暴露约束、不变量、接口与未决事项，是 ECC 原生的 PRD 到 SRS 通道。要弄清实施前必须成立的条件时使用。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 examples:
   - "Turn this PRD into an implementable capability plan"
   - "List the invariants before multi-service work"
 examples_zh:
   - "把这份 PRD 变成可实施的能力计划"
   - "动工前把约束和不变量列清楚"
-examples_ar:
-  - "حوّل وثيقة PRD هذه إلى خطة قدرات قابلة للتنفيذ"
-  - "اذكر الثوابت قبل العمل متعدد الخدمات"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

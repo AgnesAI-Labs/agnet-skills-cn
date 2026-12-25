@@ -1,6 +1,5 @@
 ---
 name: "implementing-secrets-management-with-vault"
-name_ar: "إدارة الأسرار باستخدام Vault"
 description: >-
   'Deploy HashiCorp Vault for centralized secrets management, covering dynamic secret generation for databases and cloud providers, transit encryption, PKI certificate management, and Kubernetes integration. Use when eliminating hardcoded credentials from application code or CI/CD pipelines, migrating to short-lived auto-rotated secrets, or giving Kubernetes workloads secure access to database or cloud provider credentials. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - secrets
   - management
@@ -18,14 +16,10 @@ examples:
   - Use implementing secrets management with vault for this task
   - Help me apply implementing secrets management with vault to my current project
 name_zh: "HashiCorp Vault 密钥管理部署"
-description_ar: "ينشر HashiCorp Vault لإدارة الأسرار مركزيًا، ويغطي توليد الأسرار الديناميكية لقواعد البيانات ومزودي السحابة، وتشفير transit، وإدارة شهادات PKI، والتكامل مع Kubernetes. يُستخدم عند إزالة بيانات الاعتماد المضمّنة من شيفرة التطبيقات أو خطوط أنابيب CI/CD، أو الترحيل إلى أسرار قصيرة العمر تُدوَّر تلقائيًا، أو منح أحمال عمل Kubernetes وصولًا آمنًا إلى بيانات اعتماد قواعد البيانات أو مزودي السحابة."
 description_zh: "部署 HashiCorp Vault 集中管理密钥，涵盖数据库与云厂商的动态凭据生成、Transit 加密、PKI 证书签发和 Kubernetes 集成，用于消除代码与 CI/CD 中的硬编码凭据并改造成短期自动轮换的密钥。"
 examples_zh:
   - "用 Vault 的动态数据库凭据替换应用配置里的固定密码"
   - "配置 Vault Agent Injector 让 K8s Pod 自动获取数据库凭据"
-examples_ar:
-  - "استخدم إدارة الأسرار باستخدام Vault لهذه المهمة"
-  - "ساعدني في تطبيق إدارة الأسرار باستخدام Vault على مشروعي الحالي"
 ---
 
 # Implementing Secrets Management with Vault

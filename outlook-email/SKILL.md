@@ -1,6 +1,5 @@
 ---
 name: outlook-email
-name_ar: "Outlook Email"
 description: >-
   Send, read, and manage emails via Microsoft Outlook using the Graph API. Use
   when someone asks to "send email via Outlook", "read Outlook inbox", "automate
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 tags:
   - outlook
   - email
@@ -25,15 +23,11 @@ examples:
   - Use outlook email for this task
   - Help me apply outlook email to my current project
 name_zh: "Outlook 邮件自动化"
-description_ar: "أرسل رسائل البريد الإلكتروني واقرأها وأدرها عبر Microsoft Outlook باستخدام Graph API. استخدمه عندما يطلب المستخدم «إرسال بريد عبر Outlook» أو «قراءة صندوق وارد Outlook» أو «أتمتة رسائل Outlook» أو «إدارة مجلدات Outlook» أو «تكامل Outlook API» أو «أتمتة البريد مع Graph API» أو «البحث في رسائل Outlook» أو «معالجة البريد الوارد». يغطي الإرسال (نص عادي، HTML، مرفقات)، والقراءة، والبحث، والمجلدات، والقواعد، والبريد المركّز عبر Microsoft Graph API."
 description_zh: >-
   通过 Microsoft Graph API 发送、读取、搜索和管理 Outlook 邮件，支持纯文本、HTML、附件、文件夹、收件箱规则、自动回复和邮件通知 Webhook。
 examples_zh:
   - "用 Outlook 给团队发一份带附件的周报邮件"
   - "帮我建一条收件箱规则，把客户邮件自动归档到对应文件夹"
-examples_ar:
-  - "استخدم Outlook Email لهذه المهمة"
-  - "ساعدني في تطبيق Outlook Email على مشروعي الحالي"
 ---
 
 # Outlook Email

@@ -1,6 +1,5 @@
 ---
 name: "finman-submission"
-name_ar: "فحص التقديم المسبق (Financial Management)"
 description: >-
   Use when running the final pre-submission preflight for Financial Management (FM) via the FMA portal and ScholarOne — submission fee and membership tiers, format and anonymization rules, and the FMA-specific process quirks. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - finman
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use finman submission for this task
   - Help me apply finman submission to my current project
 name_zh: "《Financial Management》投稿检查"
-description_ar: "يُستخدم عند إجراء فحص ما قبل التقديم النهائي في Financial Management (FM) عبر بوابة FMA وScholarOne — رسوم التقديم ودرجات العضوية وقواعد التنسيق وإخفاء الهوية وتفاصيل الإجراء الخاصة بـ FMA. فحوص أخيرة؛ ولا يصوغ المحتوى."
 description_zh: "在 FMA 提交页面和 ScholarOne 上传 Financial Management 稿件前的最终核对，包括投稿费与会员档位、格式与匿名规则，以及 FMA 先填表缴费再转 ScholarOne 的流程细节。"
 examples_zh:
   - "明天要投 Financial Management，帮我确认 FMA 投稿费档位和 ScholarOne 上传材料"
   - "检查我的 FM 稿件是否符合格式和匿名要求"
-examples_ar:
-  - "استخدم فحص التقديم المسبق (Financial Management) لهذه المهمة"
-  - "ساعدني في تطبيق فحص التقديم المسبق (Financial Management) على مشروعي الحالي"
 ---
 
 # Submission Preflight (finman-submission)

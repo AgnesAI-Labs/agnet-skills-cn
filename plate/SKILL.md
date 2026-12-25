@@ -1,6 +1,5 @@
 ---
 name: plate
-name_ar: "Plate"
 description: >-
   Plate is a plugin-based rich-text editor framework for React, built on Slate,
   with optional shadcn/ui components, Markdown import/export and Yjs real-time
@@ -15,7 +14,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - rich-text
   - editor
@@ -26,15 +24,11 @@ examples:
   - Use plate for this task
   - Help me apply plate to my current project
 name_zh: "Plate 富文本编辑器"
-description_ar: "Plate إطار محرر نصوص غنية قائم على الإضافات لـ React، مبني على Slate، مع مكوّنات shadcn/ui اختيارية واستيراد/تصدير Markdown وتعاون فوري بـ Yjs. استخدمه عندما يطلب المستخدم «إضافة محرر نصوص غنية إلى تطبيق React» أو «بناء محرر بأسلوب Notion باستخدام Plate» أو «تسلسل محتوى Plate إلى Markdown» أو «إضافة تعاون إلى محرر Plate» أو «الترحيل من @udecode/plate-* إلى platejs». يغطي حزم platejs و@platejs/* الحالية، لا حزم @udecode/plate-* السابقة لـ v49."
 description_zh: >-
   Plate 是基于 Slate 的 React 插件化富文本编辑器框架，可选 shadcn/ui 组件，支持 Markdown 导入导出和 Yjs 实时协作。适用于在 React 应用中构建类似 Notion 的编辑器、自定义节点组件和迁移旧版 @udecode/plate 包。
 examples_zh:
   - "用 Plate 在 React 里搭一个支持 Markdown 导入导出的编辑器"
   - "把项目里旧的 @udecode/plate-* 包迁移到 platejs"
-examples_ar:
-  - "استخدم Plate لهذه المهمة"
-  - "ساعدني في تطبيق Plate على مشروعي الحالي"
 ---
 
 # Plate — plugin-based rich-text editor for React

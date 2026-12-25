@@ -1,6 +1,5 @@
 ---
 name: stirling-pdf
-name_ar: "Stirling PDF"
 description: >-
   Stirling PDF is a self-hosted web application with an HTTP API that merges,
   splits, compresses, converts, OCRs, watermarks and password-protects PDF files
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 tags:
   - pdf
   - self-hosted
@@ -25,15 +23,11 @@ examples:
   - Use stirling pdf for this task
   - Help me apply stirling pdf to my current project
 name_zh: "Stirling PDF 文档处理"
-description_ar: "Stirling PDF تطبيق ويب مستضاف ذاتيًا مع HTTP API يدمج ملفات PDF ويقسّمها ويضغطها ويحوّلها ويطبّق OCR عليها ويضيف علامات مائية ويحميها بكلمة مرور على خادمك. استخدمه عندما يطلب المستخدم نشر Stirling PDF بـ Docker، أو تهيئته بمتغيرات بيئة أو settings.yml، أو استدعاء واجهة Stirling PDF API من curl أو Python، أو معالجة ملفات PDF دفعةً واحدة دون رفعها إلى خدمة سحابية، أو ربط عدة عمليات عبر نقطة نهاية pipeline."
 description_zh: >-
   Stirling PDF 是自托管的 PDF 工具集，提供网页界面和 HTTP API，可在自有服务器上合并、拆分、压缩、转换、OCR、加水印和加密 PDF，支持 Docker 部署、环境变量配置以及通过 curl 或 Python 批量处理。
 examples_zh:
   - "用 Docker 部署 Stirling PDF，并合并这批发票后加密"
   - "帮我把文件夹里的扫描件批量 OCR 并压缩，调用 Stirling PDF 的 API"
-examples_ar:
-  - "استخدم Stirling PDF لهذه المهمة"
-  - "ساعدني في تطبيق Stirling PDF على مشروعي الحالي"
 ---
 
 # Stirling PDF — Self-hosted PDF processing with an HTTP API

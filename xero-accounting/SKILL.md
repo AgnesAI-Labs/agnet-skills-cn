@@ -1,6 +1,5 @@
 ---
 name: xero-accounting
-name_ar: "محاسبة Xero"
 description: >-
   Integrate with the Xero accounting API to sync invoices, expenses, bank
   transactions, and contacts — and generate financial reports like P&L and
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - xero
   - accounting
@@ -24,15 +22,11 @@ examples:
   - Use xero accounting for this task
   - Help me apply xero accounting to my current project
 name_zh: "Xero 财务 API 集成"
-description_ar: "يتكامل مع Xero accounting API لمزامنة الفواتير والمصروفات ومعاملات البنك وجهات الاتصال — وتوليد التقارير المالية مثل الأرباح والخسائر والميزانية العمومية. يُستخدم عند: ربط التطبيقات بـ Xero، أو أتمتة سير عمل المحاسبة، أو مزامنة بيانات المحاسبة، أو استخراج التقارير المالية برمجيًا."
 description_zh: >-
   对接 Xero 会计 API 同步发票、费用、银行交易和联系人，并以编程方式生成损益表、资产负债表等财务报表。
 examples_zh:
   - "对接 Xero API 把本月发票和银行流水同步到我们的系统"
   - "用 Xero API 拉取上季度损益表和资产负债表生成报告"
-examples_ar:
-  - "استخدم محاسبة Xero لهذه المهمة"
-  - "ساعدني في تطبيق محاسبة Xero على مشروعي الحالي"
 ---
 
 # Xero Accounting

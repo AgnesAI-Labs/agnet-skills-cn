@@ -1,6 +1,5 @@
 ---
 name: cowork-home-inventory
-name_ar: "جرد المنزل"
 description: >-
   Build an insurance-grade home inventory from a folder of photos and receipts
   -- identifies items, pulls values from receipts, estimates replacement costs,
@@ -12,7 +11,6 @@ license: MIT
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 tags:
   - cowork
   - home
@@ -21,15 +19,11 @@ examples:
   - Use cowork home inventory for this task
   - Help me apply cowork home inventory to my current project
 name_zh: "家庭物品保险清单"
-description_ar: "ابنِ جرد منزل بمستوى التأمين من مجلد صور وإيصالات — يحدد العناصر، ويستخرج القيم من الإيصالات، ويقدّر تكاليف الاستبدال، وينظم حسب الغرفة، وينتج الوثائق التي تتطلبها مطالبة التأمين فعلاً. يحافظ وضع التحديث على حداثته بعد المشتريات الجديدة."
 description_zh: >-
   根据照片和收据建立可用于保险理赔的家庭物品清单：识别物品、读取收据金额、估算重置成本、按房间归类，并支持在新购物品后更新。
 examples_zh:
   - "根据这些房间照片和收据，帮我整理一份按房间分类的家庭物品清单和估值"
   - "我家新买了一台电视和一台洗衣机，把收据加进现有清单并更新重置成本"
-examples_ar:
-  - "استخدم جرد المنزل لهذه المهمة"
-  - "ساعدني في تطبيق جرد المنزل على مشروعي الحالي"
 ---
 
 # Cowork Home Inventory

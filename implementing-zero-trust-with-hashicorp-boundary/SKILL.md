@@ -1,6 +1,5 @@
 ---
 name: "implementing-zero-trust-with-hashicorp-boundary"
-name_ar: "الثقة الصفرية باستخدام HashiCorp Boundary"
 description: >-
   Installs and configures HashiCorp Boundary as a default-deny, identity-aware proxy for infrastructure access, including controller/worker setup, Vault-backed credential brokering, session recording, and OIDC/LDAP auth across an org/project scope hierarchy. Use when replacing VPN or direct network access with just-in-time, credential-less Boundary sessions, or standing up Boundary controllers and workers.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - zero
   - trust
@@ -19,14 +17,10 @@ examples:
   - Use implementing zero trust with hashicorp boundary for this task
   - Help me apply implementing zero trust with hashicorp boundary to my current project
 name_zh: "HashiCorp Boundary 零信任访问"
-description_ar: "يثبّت ويهيّئ HashiCorp Boundary كوكيل واعٍ بالهوية يرفض افتراضيًا للوصول إلى البنية التحتية، بما يشمل إعداد المتحكم/العامل، وتوسيط بيانات الاعتماد المدعوم بـ Vault، وتسجيل الجلسات، ومصادقة OIDC/LDAP عبر هرمية نطاق المؤسسة/المشروع. يُستخدم عند استبدال VPN أو الوصول الشبكي المباشر بجلسات Boundary آنية دون بيانات اعتماد، أو إقامة متحكمات وعمال Boundary."
 description_zh: "安装配置 HashiCorp Boundary 作为默认拒绝的身份感知代理，涵盖 controller/worker 部署、Vault 凭据代理、会话录制、OIDC/LDAP 认证以及组织与项目的范围层级，实现无需 VPN 的临时凭据会话。"
 examples_zh:
   - "部署 Boundary controller 和 worker，并接 Vault 做数据库凭据代理"
   - "配置 Boundary 的 OIDC 登录和会话录制，替代团队直连 VPN"
-examples_ar:
-  - "استخدم الثقة الصفرية باستخدام HashiCorp Boundary لهذه المهمة"
-  - "ساعدني في تطبيق الثقة الصفرية باستخدام HashiCorp Boundary على مشروعي الحالي"
 ---
 
 # Implementing Zero Trust with HashiCorp Boundary

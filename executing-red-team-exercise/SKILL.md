@@ -1,6 +1,5 @@
 ---
 name: "executing-red-team-exercise"
-name_ar: "تنفيذ تمرين الفريق الأحمر"
 description: >-
   'Run a stealthy, MITRE ATT&CK-mapped adversary emulation against an organization''s people, processes, and technology, using C2 infrastructure (Cobalt Strike, Sliver, Brute Ratel, Mythic) through the full attack lifecycle to test SOC detection and response rather than just find vulnerabilities. Use when executing a full-scope red team exercise, adversary simulation/emulation, or a regulatory exercise (TIBER-EU, CBEST, AASE, iCAST) with executive authorization and a signed Rules of Engagement already in place. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - executing
   - red
@@ -19,14 +17,10 @@ examples:
   - Use executing red team exercise for this task
   - Help me apply executing red team exercise to my current project
 name_zh: "红队实战演练执行"
-description_ar: "يجري محاكاة خصم خفية مرتبطة بـ MITRE ATT&CK ضد أفراد المؤسسة وعملياتها وتقنيتها، مستخدمًا بنية C2 (Cobalt Strike وSliver وBrute Ratel وMythic) عبر دورة حياة الهجوم الكاملة لاختبار كشف SOC واستجابته بدلًا من مجرد إيجاد الثغرات. يُستخدم عند تنفيذ تمرين فريق أحمر كامل النطاق، أو محاكاة خصم، أو تمرين تنظيمي (TIBER-EU وCBEST وAASE وiCAST) بوجود تصريح تنفيذي وقواعد اشتباك موقعة مسبقًا."
 description_zh: "在已有执行授权和签署交战规则的前提下，使用 Cobalt Strike、Sliver、Brute Ratel、Mythic 等 C2 基础设施，按 MITRE ATT&CK 对人员、流程和技术实施隐蔽的对手模拟，覆盖完整攻击生命周期，检验 SOC 检测与响应能力。"
 examples_zh:
   - "在签署交战规则后，用 Sliver 执行一次全范围红队演练检验 SOC 响应"
   - "按 TIBER-EU 要求规划并执行一次监管合规的红队对抗演练"
-examples_ar:
-  - "استخدم تنفيذ تمرين الفريق الأحمر لهذه المهمة"
-  - "ساعدني في تطبيق تنفيذ تمرين الفريق الأحمر على مشروعي الحالي"
 ---
 # Executing Red Team Exercise
 

@@ -1,6 +1,5 @@
 ---
 name: "expecon-theory-model"
-name_ar: "النموذج النظري في ExpEcon"
 description: >-
   Use when turning the behavioral or game-theoretic argument behind an Experimental Economics (ExpEcon) manuscript into pre-specified, testable predictions. Develops the hypotheses tested; it does not run estimation or invent citations.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - expecon
   - theory
@@ -18,14 +16,10 @@ examples:
   - Use expecon theory model for this task
   - Help me apply expecon theory model to my current project
 name_zh: "《Experimental Economics》理论模型"
-description_ar: "يُستخدم عند تحويل الحجة السلوكية أو نظرية الألعاب وراء مخطوطة Experimental Economics (ExpEcon) إلى تنبؤات محددة مسبقًا وقابلة للاختبار. يطور الفرضيات المختبرة؛ ولا يشغّل التقدير ولا يختلق اقتباسات."
 description_zh: "把 ExpEcon 稿件背后的行为或博弈论论证转成预先设定、可检验的预测，区分自利、不平等厌恶、互惠、社会形象、level-k、QRE 等竞争性解释，并给出各处理下的均衡点预测。"
 examples_zh:
   - "我的实验数据能被好几种行为模型解释，怎么写出可区分的预测？"
   - "审稿人要理论预测，我的稿子只有直觉，帮我补成正式假说"
-examples_ar:
-  - "استخدم النموذج النظري في ExpEcon لهذه المهمة"
-  - "ساعدني في تطبيق النموذج النظري في ExpEcon على مشروعي الحالي"
 ---
 
 # Theory and Hypotheses (expecon-theory-model)

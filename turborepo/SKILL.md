@@ -1,6 +1,5 @@
 ---
 name: turborepo
-name_ar: "Turborepo للبناء في أحادي المستودع"
 description: >-
   Turborepo is a build system for JavaScript/TypeScript monorepos that caches
   task outputs and runs tasks in dependency order. Use when configuring build
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - turborepo
   - monorepo
@@ -24,15 +22,11 @@ examples:
   - Use turborepo for this task
   - Help me apply turborepo to my current project
 name_zh: "Turborepo 单仓库构建"
-description_ar: "Turborepo نظام بناء لأحادي مستودعات (monorepos) JavaScript/TypeScript يخزّن مخرجات المهام مؤقتًا ويشغّل المهام بترتيب اعتمادياتها. يُستخدم عند تهيئة خطوط أنابيب البناء، أو إعداد التخزين المؤقت، أو تقليم مساحات العمل لـ Docker، أو تحسين CI/CD لمشاريع أحادية المستودع. كلمات التفعيل: turborepo، turbo، monorepo، pipeline، workspace، remote cache، turbo.json."
 description_zh: >-
   Turborepo 是面向 JavaScript/TypeScript monorepo 的构建系统，按依赖顺序执行任务并缓存输出，支持 npm、yarn、pnpm 工作区，适用于配置构建流水线、远程缓存、Docker 部署裁剪以及 CI/CD 优化。
 examples_zh:
   - "帮我搭一个 Turborepo monorepo，包含 web 应用和共享 UI 包"
   - "用 turbo prune 把其中一个服务构建成精简的 Docker 镜像"
-examples_ar:
-  - "استخدم Turborepo للبناء في أحادي المستودع لهذه المهمة"
-  - "ساعدني في تطبيق Turborepo للبناء في أحادي المستودع على مشروعي الحالي"
 ---
 
 # Turborepo

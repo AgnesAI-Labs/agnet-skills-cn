@@ -1,6 +1,5 @@
 ---
 name: "prl-referee-strategy"
-name_ar: "استراتيجية المحكّمين لـ PRL"
 description: >-
   Use when choosing suggested and opposed referees for a Physical Review Letters submission and pre-empting the objections APS referees are likely to raise. Plans referee handling; does not write the manuscript or the rebuttal.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - prl
   - referee
@@ -18,14 +16,10 @@ examples:
   - Use prl referee strategy for this task
   - Help me apply prl referee strategy to my current project
 name_zh: "《Physical Review Letters》审稿人策略"
-description_ar: "يُستخدم عند اختيار المحكّمين المقترحين والمعارضين لإرسال إلى Physical Review Letters واستباق الاعتراضات التي يُرجّح أن يثيرها محكّمو APS. يخطط لمعالجة المحكّمين؛ ولا يكتب المخطوطة أو الرد."
 description_zh: "为 Physical Review Letters（PRL）投稿拟定推荐和回避审稿人，并预先化解 APS 审稿人最可能提出的质疑：PRL 编辑按重要性与广泛性筛选后通常送两到多名审稿人，审稿人即使认可工作正确也可能因重要性不足建议拒绝。技能只规划审稿人应对与预防性论证，不代写正文或回复信。"
 examples_zh:
   - "PRL 投稿系统要填推荐和回避审稿人，帮我列一份名单并说明理由"
   - "帮我预判物理评论快报审稿人会从重要性角度提哪些质疑，提前在正文里回应"
-examples_ar:
-  - "استخدم استراتيجية المحكّمين لـ PRL لهذه المهمة"
-  - "ساعدني في تطبيق استراتيجية المحكّمين لـ PRL على مشروعي الحالي"
 ---
 
 # PRL Referee Strategy (prl-referee-strategy)

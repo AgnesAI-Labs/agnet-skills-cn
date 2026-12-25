@@ -1,6 +1,5 @@
 ---
 name: "er-introduction"
-name_ar: "مقدمة ER"
 description: >-
   Use when drafting or revising the 引言 (introduction) of an 《经济研究》 manuscript — when the opening starts from a remote macro backdrop, when contributions read like "丰富了相关研究", or when the introduction fails to spoil the core finding. 本技能服务于《经济研究》(Economic Research Journal, ERJ)。
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - er
   - introduction
@@ -17,14 +15,10 @@ examples:
   - Use er introduction for this task
   - Help me apply er introduction to my current project
 name_zh: "《经济研究》引言写作"
-description_ar: "استخدمها عند صياغة أو مراجعة المقدمة لمخطوطة Economic Research Journal (ERJ) — عندما تبدأ الافتتاحية من خلفية كلية بعيدة، أو تُقرأ الإسهامات كـ «أثرت الأبحاث ذات الصلة»، أو تفشل المقدمة في كشف النتيجة الأساسية. هذه المهارة لـ Economic Research Journal (ERJ)."
 description_zh: "起草或修改《经济研究》论文的引言：按“现实问题—学术缺口—本文做法—边际贡献—结构”五段漏斗展开，用有张力的中国现实问题或数据事实开场，开头即剧透核心发现，并凝练出不重叠的 3–5 条贡献。"
 examples_zh:
   - "我的引言第一句是“随着我国经济进入高质量发展阶段”，帮我改成《经济研究》要的问题导向开头"
   - "帮我按五段漏斗结构重写这篇《经济研究》稿件的引言，把贡献写成四条不重叠的边际贡献"
-examples_ar:
-  - "استخدم مقدمة ER لهذه المهمة"
-  - "ساعدني في تطبيق مقدمة ER على مشروعي الحالي"
 ---
 
 # 引言写作（er-introduction）

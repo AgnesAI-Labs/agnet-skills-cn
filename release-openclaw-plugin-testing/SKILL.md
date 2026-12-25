@@ -1,23 +1,17 @@
 ---
 name: release-openclaw-plugin-testing
-name_ar: "اختبار إضافات OpenClaw"
 name_zh: "插件发布验证"
-description_ar: "تخطيط وتشغيل التحقق من إضافات OpenClaw قبل الإصدار عبر الإضافات المدمجة، وحزم الحزم، وأوامر دورة الحياة، وdoctor/fix، وذهاب وإياب الإعدادات، وتشغيل البوابة، وتوافق SDK، واختبار Docker E2E، وقبول الحزمة، وإثبات Testbox."
 description: Plan and run pre-release OpenClaw plugin validation across bundled plugins, package artifacts, lifecycle commands, doctor/fix, config round-trip, gateway startup, SDK compatibility, Docker E2E, Package Acceptance, and Testbox proof.
 description_zh: "规划并执行发布前的 OpenClaw 插件验证：内置插件、包产物、生命周期命令、doctor/fix、配置往返、gateway 启动、SDK 兼容、Docker E2E 与 Package Acceptance 证明。要给插件发布建立信心时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Run the plugin lifecycle sweep before release"
   - "Prove the packaged plugin works"
 examples_zh:
   - "发布前把插件生命周期扫一遍"
   - "证明打包后的插件能正常工作"
-examples_ar:
-  - "شغّل مسح دورة حياة الإضافات قبل الإصدار"
-  - "أثبت أن الإضافة المحزومة تعمل"
 author: OpenClaw
 version: 1.0.0
 tags:

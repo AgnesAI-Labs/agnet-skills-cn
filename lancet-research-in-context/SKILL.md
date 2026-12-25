@@ -1,6 +1,5 @@
 ---
 name: "lancet-research-in-context"
-name_ar: "لوحة Research in context في The Lancet"
 description: >-
   Use to build The Lancet's signature Research in context panel — the three mandatory headed parts (Evidence before this study, Added value of this study, Implications of all the available evidence), grounded in a systematic literature search with stated databases, terms, and dates. Mandatory for original research Articles.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - lancet
   - research
@@ -18,14 +16,10 @@ examples:
   - Use lancet research in context for this task
   - Help me apply lancet research in context to my current project
 name_zh: "《The Lancet》研究背景"
-description_ar: "استخدم هذه المهارة لبناء لوحة Research in context المميزة في The Lancet — الأجزاء الثلاثة الإلزامية بعناوينها (Evidence before this study وAdded value of this study وImplications of all the available evidence) — مستندة إلى بحث أدبيات منهجي مع ذكر قواعد البيانات والمصطلحات والتواريخ. إلزامية لمقالات البحث الأصلية."
 description_zh: "撰写《The Lancet》原创研究必备的 Research in context 栏目，按 Evidence before this study、Added value of this study、Implications of all the available evidence 三部分组织，并以写明数据库、检索词和日期的系统文献检索为依据。"
 examples_zh:
   - "帮我写柳叶刀要求的 Research in context 三栏并补上系统检索说明"
   - "我的研究背景栏只写了结论，帮我按三部分结构和检索词重写"
-examples_ar:
-  - "استخدم لوحة Research in context في The Lancet لهذه المهمة"
-  - "ساعدني في تطبيق لوحة Research in context في The Lancet على مشروعي الحالي"
 ---
 
 # Research in Context Panel (lancet-research-in-context)

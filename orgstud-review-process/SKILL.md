@@ -1,6 +1,5 @@
 ---
 name: "orgstud-review-process"
-name_ar: "عملية مراجعة OrgStud"
 description: >-
   Use when calibrating expectations for the Organization Studies (OS) review cycle — desk-screen odds, the developmental double-anonymized process, decision types, and how to read what reviewers and the handling editor are signalling. Sets expectations and reading strategy; it does not draft the response (see orgstud-rebuttal).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - orgstud
   - review
@@ -18,14 +16,10 @@ examples:
   - Use orgstud review process for this task
   - Help me apply orgstud review process to my current project
 name_zh: "《Organization Studies》审稿流程"
-description_ar: "استخدمه عند معايرة التوقعات لدورة مراجعة Organization Studies (OS) — فرص الفحص المكتبي، وعملية التطوير مزدوجة التعمية، وأنواع القرارات، وكيف تقرأ ما يشير إليه المراجعون والمحرر المسؤول. يضع التوقعات واستراتيجية القراءة؛ ولا يصوغ الرد (راجع orgstud-rebuttal)."
 description_zh: "校准对 Organization Studies 审稿周期的预期：编辑初筛概率、双盲的发展性评审流程、决定类型，以及如何读懂审稿人和处理编辑释放的信号。适合投稿前后判断 R&R 是“有诚意的大修”还是高风险重投，并决定修改还是改投同门期刊。"
 examples_zh:
   - "Organization Studies 的编辑初筛有多严，整个审稿周期通常怎样？"
   - "收到 Organization Studies 的 R&R，帮我判断编辑和审稿人释放的是什么信号"
-examples_ar:
-  - "استخدم عملية مراجعة OrgStud لهذه المهمة"
-  - "ساعدني في تطبيق عملية مراجعة OrgStud على مشروعي الحالي"
 ---
 
 # Review Process (orgstud-review-process)

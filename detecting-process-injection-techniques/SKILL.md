@@ -1,6 +1,5 @@
 ---
 name: "detecting-process-injection-techniques"
-name_ar: "كشف تقنيات حقن العمليات"
 description: >-
   'Detects and analyzes process injection techniques used by malware including classic DLL injection, process hollowing, APC injection, thread hijacking, and reflective loading. Uses memory forensics, API monitoring, and behavioral analysis to identify injection artifacts. Activates for requests involving process injection detection, code injection analysis, hollowed process investigation, or in-memory threat detection. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - process
   - injection
@@ -18,14 +16,10 @@ examples:
   - Use detecting process injection techniques for this task
   - Help me apply detecting process injection techniques to my current project
 name_zh: "进程注入检测与内存取证"
-description_ar: "يكشف ويحلّل تقنيات حقن العمليات المستخدمة في البرمجيات الخبيثة، بما فيها حقن DLL الكلاسيكي، وتجويف العمليات، وحقن APC، واختطاف الخيوط، والتحميل الانعكاسي. يستخدم الطب الشرعي للذاكرة، ومراقبة API، والتحليل السلوكي لتحديد آثار الحقن. يتفعّل للطلبات المتعلقة بكشف حقن العمليات، أو تحليل حقن الكود، أو التحقيق في عملية مجوّفة، أو الكشف عن التهديدات في الذاكرة."
 description_zh: "检测并分析经典 DLL 注入、进程镂空、APC 注入、线程劫持和反射式加载等恶意软件进程注入手法，借助内存取证、API 监控和行为分析发现注入痕迹。"
 examples_zh:
   - "分析这份内存镜像，找出是否存在被注入代码的进程"
   - "监控 API 调用，识别远程线程创建和 APC 注入行为"
-examples_ar:
-  - "استخدم كشف تقنيات حقن العمليات لهذه المهمة"
-  - "ساعدني في تطبيق كشف تقنيات حقن العمليات على مشروعي الحالي"
 ---
 
 # Detecting Process Injection Techniques

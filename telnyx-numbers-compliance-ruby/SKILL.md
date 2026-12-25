@@ -1,6 +1,5 @@
 ---
 name: "telnyx-numbers-compliance-ruby"
-name_ar: "امتثال الأرقام — Ruby SDK"
 description: >-
   Manage regulatory requirements, number bundles, supporting documents, and verified numbers for compliance. This skill provides Ruby SDK examples.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - numbers
@@ -19,14 +17,10 @@ examples:
   - Use telnyx numbers compliance ruby for this task
   - Help me apply telnyx numbers compliance ruby to my current project
 name_zh: "Telnyx 号码合规管理（Ruby）"
-description_ar: "أدِر المتطلبات التنظيمية وحزم الأرقام والمستندات الداعمة والأرقام المتحقق منها للامتثال. توفّر هذه المهارة أمثلة Ruby SDK."
 description_zh: "Telnyx Ruby SDK 示例，管理号码的监管要求（regulatory requirements）、号码包（number bundles）、证明文件和已验证号码，用于合规审核，说明 API Key 读取与错误处理方式。"
 examples_zh:
   - "用 Ruby SDK 查看这个号码需要的监管要求并上传证明文件"
   - "用 Ruby SDK，提交号码包并查询已验证号码的合规审核状态"
-examples_ar:
-  - "استخدم امتثال الأرقام — Ruby SDK لهذه المهمة"
-  - "ساعدني في تطبيق امتثال الأرقام — Ruby SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

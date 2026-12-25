@@ -1,6 +1,5 @@
 ---
 name: "ieee-international-symposium-on-mixed-and-augmented-reality"
-name_ar: "ندوة ISMAR"
 description: >-
   Use when targeting IEEE International Symposium on Mixed and Augmented Reality (ISMAR) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for mixed and augmented reality.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ieee
   - international
@@ -21,14 +19,10 @@ examples:
   - Use ieee international symposium on mixed and augmented reality for this task
   - Help me apply ieee international symposium on mixed and augmented reality to my current project
 name_zh: "ISMAR 投稿适配"
-description_ar: "استخدمه عند الاستهداف لندوة IEEE International Symposium on Mixed and Augmented Reality (ISMAR) أو عند تحديد ما إذا كانت مخطوطة علوم حاسوب تناسب هذه المنصة. يرمّز ملاءمة المؤتمر وتأطيره ومعيار الأدلة وفحوص دورة التقديم وموقف الرد ومخاطر الرفض المكتبي للواقع المختلط والمعزز."
 description_zh: "判断 AR/MR 论文是否适合投 IEEE 混合与增强现实国际研讨会（ISMAR），涵盖跟踪、感知、交互、显示和沉浸式计算，要求系统证据、用户或感知层面验证以及部署约束分析。"
 examples_zh:
   - "我的 AR 跟踪算法论文投 ISMAR 合适吗？"
   - "按 ISMAR 的标准检查我的增强现实显示系统评估"
-examples_ar:
-  - "استخدم ندوة ISMAR لهذه المهمة"
-  - "ساعدني في تطبيق ندوة ISMAR على مشروعي الحالي"
 ---
 
 # IEEE International Symposium on Mixed and Augmented Reality (ISMAR)

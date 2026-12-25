@@ -1,6 +1,5 @@
 ---
 name: ahrefs-research
-name_ar: "أبحاث Ahrefs"
 description: >-
   Pulls Ahrefs data through the official MCP server or API v3 and ships a
   competitor gap Kanban with scaffolded pages, a clean link-replication CSV,
@@ -14,7 +13,6 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - ahrefs
   - research
@@ -22,15 +20,11 @@ examples:
   - Use ahrefs research for this task
   - Help me apply ahrefs research to my current project
 name_zh: "Ahrefs 竞品与外链研究"
-description_ar: "يسحب بيانات Ahrefs عبر خادم MCP الرسمي أو API v3 وينتج لوحة كانبان لفجوات المنافسين مع صفحات مسودة، وملف CSV نظيف لتكرار الروابط، ومواصفات صفحات مستخرجة من Reddit، وعناوين URL مستهدفة دقيقة لإدراج الروابط. يُستخدم عندما يطلب المستخدم بحث المنافسين، أو فجوات المحتوى، أو أفضل الصفحات، أو تدقيق الروابط الخلفية، أو «هل DR هذا حقيقي»، أو تعدين مواضيع Reddit، أو اختيار صفحة في موقع محتمل لإدراج رابط."
 description_zh: >-
   通过 Ahrefs 官方 MCP 服务器或 API v3 拉取数据，产出竞品内容差距看板、外链复刻 CSV、Reddit 话题挖掘清单以及精确的外链插入目标页面 URL，适用于竞品调研、外链审计和内容选题。
 examples_zh:
   - "用 Ahrefs 对比我们和竞品的前 100 热门页面，找出内容差距并整理成看板"
   - "帮我审计这批外链的 DR 是不是虚高，并找几个适合插入外链的目标页面"
-examples_ar:
-  - "استخدم أبحاث Ahrefs لهذه المهمة"
-  - "ساعدني في تطبيق أبحاث Ahrefs على مشروعي الحالي"
 ---
 
 # Ahrefs Research for Coding Agents

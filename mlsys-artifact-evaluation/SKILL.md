@@ -1,6 +1,5 @@
 ---
 name: "mlsys-artifact-evaluation"
-name_ar: "تقييم قطع MLSys"
 description: >-
   Use when packaging an accepted MLSys paper's code, configs, and measurement scripts for the venue's post-acceptance artifact evaluation, targeting the Availability, Functional, and Reproducible badges, writing the Artifact Appendix, handling hardware that AE reviewers cannot access, and answering anonymous evaluator questions.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - mlsys
   - artifact
@@ -18,14 +16,10 @@ examples:
   - Use mlsys artifact evaluation for this task
   - Help me apply mlsys artifact evaluation to my current project
 name_zh: "MLSys 产物评估"
-description_ar: "استخدمه عند تجميع كود ورقة MLSys المقبولة وإعداداتها ونصوص قياساتها لتقييم القطع الأثرية بعد القبول في المؤتمر، واستهداف شارات Availability وFunctional وReproducible، وكتابة Artifact Appendix، والتعامل مع العتاد الذي لا يستطيع مقيّمو AE الوصول إليه، والإجابة على أسئلة المقيّمين المجهولة."
 description_zh: "录用后打包 MLSys 论文的代码、配置和测量脚本参加产物评估，瞄准 Availability、Functional、Reproducible 三枚徽章，撰写 Artifact Appendix，为评审拿不到硬件的实验设计替代路径，并匿名回答评估人提问。"
 examples_zh:
   - "MLSys 录用了，帮我按 Artifact Appendix 要求打包代码和脚本去冲三枚徽章"
   - "评估人没有我们用的那种 GPU，帮我设计一条不依赖特定硬件的复现路径"
-examples_ar:
-  - "استخدم تقييم قطع MLSys لهذه المهمة"
-  - "ساعدني في تطبيق تقييم قطع MLSys على مشروعي الحالي"
 ---
 
 # MLSys Artifact Evaluation

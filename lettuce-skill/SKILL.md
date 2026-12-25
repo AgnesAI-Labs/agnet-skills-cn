@@ -1,6 +1,5 @@
 ---
 name: lettuce-skill
-name_ar: "اختبارات Lettuce BDD"
 description: >-
   Generates Lettuce BDD tests for Python with feature files and step
   definitions. Note: Lettuce is legacy/unmaintained; consider Behave for new
@@ -12,7 +11,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - lettuce
   - skill
@@ -20,15 +18,11 @@ examples:
   - Use lettuce skill for this task
   - Help me apply lettuce skill to my current project
 name_zh: "Lettuce BDD 测试"
-description_ar: "يولّد اختبارات Lettuce BDD لـ Python مع ملفات الميزات وتعريفات الخطوات. ملاحظة: Lettuce قديم وغير مُصان؛ فكّر في Behave للمشاريع الجديدة. استخدمه عندما يذكر المستخدم «Lettuce» تحديدًا. يُفعَّل عند: «Lettuce» و«lettuce test» و«lettuce BDD»."
 description_zh: >-
   为 Python 项目生成 Lettuce BDD 测试，包括 feature 特性文件和步骤定义，并支持在 TestMu AI 云端执行；注意 Lettuce 已基本停止维护，新项目建议改用 Behave。
 examples_zh:
   - "用 Lettuce 给登录功能写一个 feature 文件和对应的步骤定义"
   - "把现有的 Lettuce 测试迁移成 Behave，步骤定义应该怎么改？"
-examples_ar:
-  - "استخدم اختبارات Lettuce BDD لهذه المهمة"
-  - "ساعدني في تطبيق اختبارات Lettuce BDD على مشروعي الحالي"
 ---
 
 # Lettuce BDD Skill (Legacy)

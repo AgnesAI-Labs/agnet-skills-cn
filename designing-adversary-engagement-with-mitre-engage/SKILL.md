@@ -1,6 +1,5 @@
 ---
 name: "designing-adversary-engagement-with-mitre-engage"
-name_ar: "إشراك الخصوم بـ MITRE Engage"
 description: >-
   Plan, run, and measure an adversary engagement operation using the MITRE Engage framework so that deployed deception is driven by strategy instead of deployed ad hoc. Covers the Engage Matrix (Prepare, Expose, Affect, Elicit, Understand), the 10-Step Operational Process, mapping engagement Activities to the ATT&CK techniques they expose, and defining measurable Goals and Operational Objectives. Use when a team has honeypots, honeytokens, or canary tokens but no coordinating strategy, when leadership asks "should we engage attackers and how", when building a deception/denial program, when writing an adversary engagement operation plan, or when deciding which deception Activities to deploy against a specific threat actor. Keywords: MITRE Engage, adversary engagement, cyber deception strategy, denial and deception, Engage Matrix, EAC, EGO, Expose Affect Elicit, deception program, honeypot strategy, engagement operation.
 author: "andrewibrah"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - adversary
   - engagement
@@ -19,14 +17,10 @@ examples:
   - Use designing adversary engagement with mitre engage for this task
   - Help me apply designing adversary engagement with mitre engage to my current project
 name_zh: "MITRE Engage 对抗交战设计"
-description_ar: "خطّط ونفّذ وقِس عملية إشراك الخصوم باستخدام إطار MITRE Engage كي يكون الخداع المنشور مدفوعًا بالاستراتيجية لا المنشور عفويًا. يغطي Engage Matrix (Prepare وExpose وAffect وElicit وUnderstand)، والعملية التشغيلية المكوّنة من 10 خطوات، وربط أنشطة الإشراك بتقنيات ATT&CK التي تكشفها، وتحديد أهداف قابلة للقياس وأهداف تشغيلية. استخدمها عندما يملك فريق مصائد أو رموزًا عسلية أو Canary tokens بلا استراتيجية تنسيق، أو عندما يسأل القادة «should we engage attackers and how»، أو عند بناء برنامج خداع/إنكار، أو كتابة خطة عملية لإشراك الخصوم، أو تقرير أنشطة الخداع التي تُنشر ضد فاعل تهديد محدد. الكلمات المفتاحية: MITRE Engage، adversary engagement، cyber deception strategy، denial and deception، Engage Matrix، EAC، EGO، Expose Affect Elicit، deception program، honeypot strategy، engagement operation."
 description_zh: "用 MITRE Engage 框架规划、运行和度量对抗交战行动，依据 Engage 矩阵（Prepare、Expose、Affect、Elicit、Understand）和十步流程，把蜜罐、蜜标、canary 令牌等部署映射到 ATT&CK 技术与可度量目标。"
 examples_zh:
   - "我们部署了不少蜜罐和蜜标但没有统一策略，帮我按 MITRE Engage 设计一套对抗交战计划"
   - "针对某个特定威胁行为体，用 Engage 矩阵挑选诱骗活动并定下可衡量的行动目标"
-examples_ar:
-  - "استخدم إشراك الخصوم بـ MITRE Engage لهذه المهمة"
-  - "ساعدني في تطبيق إشراك الخصوم بـ MITRE Engage على مشروعي الحالي"
 ---
 
 # Designing Adversary Engagement with MITRE Engage

@@ -1,6 +1,5 @@
 ---
 name: solana
-name_ar: "Solana"
 description: >-
   Solana is a high-throughput blockchain with 400 ms slots and sub-cent fees.
   Use this skill to write on-chain programs in Rust with the Anchor framework,
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - blockchain
   - rust
@@ -24,15 +22,11 @@ examples:
   - Use solana for this task
   - Help me apply solana to my current project
 name_zh: "Solana 链上开发"
-description_ar: "Solana بلوكشين عالي الإنتاجية بفواصل زمنية 400 ms ورسوم أقل من سنت. استخدم هذه المهارة لكتابة برامج على السلسلة بلغة Rust مع إطار Anchor، والتخاطب مع الشبكة من TypeScript عبر @solana/kit، وإنشاء رموز SPL باستخدام Solana CLI، والاختبار والنشر إلى devnet. كلمات التفعيل: solana، anchor، smart contract، spl token، program derived address، solana web3.js، devnet."
 description_zh: >-
   使用 Rust 和 Anchor 编写 Solana 链上程序，用 @solana/kit 在 TypeScript 中与网络交互，用 Solana CLI 创建 SPL 代币，并测试和部署到 devnet。
 examples_zh:
   - "用 Anchor 写一个计数器程序并部署到 devnet"
   - "用 @solana/kit 写个脚本给钱包发送 0.001 SOL"
-examples_ar:
-  - "استخدم Solana لهذه المهمة"
-  - "ساعدني في تطبيق Solana على مشروعي الحالي"
 ---
 
 # Solana

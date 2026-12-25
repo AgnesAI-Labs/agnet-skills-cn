@@ -1,6 +1,5 @@
 ---
 name: "eacl-author-response"
-name_ar: "رد مؤلف EACL"
 description: >-
   Use when drafting an EACL author response during the ACL Rolling Review rebuttal window, covering how to triage reviewer points, address the action editor who writes the meta-review, answer NLP objection patterns, run in-window experiments, flag deficient reviews, and decide respond-now versus revise-for-a-later-venue given EACL's single cycle.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - eacl
   - author
@@ -18,14 +16,10 @@ examples:
   - Use eacl author response for this task
   - Help me apply eacl author response to my current project
 name_zh: "EACL 审稿回复"
-description_ar: "استخدمها عند صياغة رد مؤلف EACL أثناء نافذة الرد في ACL Rolling Review، بما يغطي فرز نقاط المراجعين، ومخاطبة المحرر الإجرائي الذي يكتب المراجعة الوصفية، والإجابة على أنماط اعتراضات NLP، وإجراء تجارب داخل النافذة، والإشارة إلى المراجعات الناقصة، وتقرير الرد الآن مقابل المراجعة لمنصة لاحقة نظرًا لدورة EACL الواحدة."
 description_zh: "在 ACL Rolling Review 的审稿回复窗口为 EACL 稿件撰写作者答复：梳理审稿人意见、面向写 meta-review 的 action editor 组织回应、回应 NLP 常见质疑、安排窗口内补实验，并判断各处回复优先级。"
 examples_zh:
   - "EACL 的 ARR 审稿意见出来了，帮我分类整理并起草给审稿人和 action editor 的作者答复"
   - "审稿人说我的多语言基线不够强，在 EACL rebuttal 窗口里我该怎么回应并补一个实验？"
-examples_ar:
-  - "استخدم رد مؤلف EACL لهذه المهمة"
-  - "ساعدني في تطبيق رد مؤلف EACL على مشروعي الحالي"
 ---
 
 # EACL Author Response

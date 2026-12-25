@@ -1,6 +1,5 @@
 ---
 name: ma-playbook
-name_ar: "دليل الاندماج والاستحواذ"
 description: >-
   Buy a company or sell yours: diligence, valuation, terms, integration. Use
   whenever M&A or an exit comes up.
@@ -10,7 +9,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - ma
   - playbook
@@ -18,15 +16,11 @@ examples:
   - Use ma playbook for this task
   - Help me apply ma playbook to my current project
 name_zh: "并购与退出策略"
-description_ar: "اشترِ شركة أو بِع شركتك: الفحص النافي للجهالة، والتقييم، والشروط، والدمج. استخدمه كلما طُرحت عمليات الاندماج والاستحواذ أو الخروج من استثمار."
 description_zh: >-
   覆盖收购公司与被收购双方的并购流程，包括尽职调查、估值方法、交易条款、LOI 与 earnout，以及投后整合框架。
 examples_zh:
   - "我们在考虑收购一家小公司，帮我列一份尽职调查清单"
   - "准备卖掉公司，评估一下出售前的准备和谈判要点"
-examples_ar:
-  - "استخدم دليل الاندماج والاستحواذ لهذه المهمة"
-  - "ساعدني في تطبيق دليل الاندماج والاستحواذ على مشروعي الحالي"
 ---
 
 # M&A Playbook

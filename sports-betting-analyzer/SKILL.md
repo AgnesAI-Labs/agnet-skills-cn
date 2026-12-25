@@ -1,6 +1,5 @@
 ---
 name: sports-betting-analyzer
-name_ar: "محلّل المراهنات الرياضية"
 description: >-
   Analyze spreads, over/unders, prop bets. Historical trends, situational stats,
   value bet identification. For entertainment/education only.
@@ -10,7 +9,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - sports
   - betting
@@ -19,15 +17,11 @@ examples:
   - Use sports betting analyzer for this task
   - Help me apply sports betting analyzer to my current project
 name_zh: "体育盘口分析"
-description_ar: "حلّل الفوارق والزيادة/النقصان والرهانات العرضية. الاتجاهات التاريخية، وإحصاءات الحالات، وتحديد الرهانات ذات القيمة. للترفيه/التعليم فقط."
 description_zh: >-
   分析体育博彩的让分盘、大小球和球员专项盘口，结合历史趋势和情境数据识别价值投注方向，仅供娱乐和学习参考。
 examples_zh:
   - "帮我分析这场 NBA 比赛的让分盘和大小球，找出有价值的方向"
   - "看看这两支球队历史交锋数据，评估这个球员得分盘口"
-examples_ar:
-  - "استخدم محلّل المراهنات الرياضية لهذه المهمة"
-  - "ساعدني في تطبيق محلّل المراهنات الرياضية على مشروعي الحالي"
 ---
 
 # Sports Betting Analyzer

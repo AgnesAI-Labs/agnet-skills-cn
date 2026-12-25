@@ -1,6 +1,5 @@
 ---
 name: "conbio-topic-selection"
-name_ar: "اختيار موضوع Conservation Biology"
 description: >-
   Use when deciding whether a project fits Conservation Biology and which article type to target. Conservation Biology is the Society for Conservation Biology's flagship journal, so the test is novelty plus transferable, direct relevance to conserving biological diversity, not local description alone. Helps frame the question; it does not collect data.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - conbio
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use conbio topic selection for this task
   - Help me apply conbio topic selection to my current project
 name_zh: "《Conservation Biology》选题定位"
-description_ar: "استخدمه عند تقرير ما إذا كان المشروع يناسب Conservation Biology وأي نوع مقال تستهدفه. Conservation Biology هي المجلة الرائدة لجمعية Society for Conservation Biology، لذا الاختبار هو الحداثة زائد الصلة المباشرة القابلة للنقل بحفظ التنوع البيولوجي، لا الوصف المحلي وحده. يساعد في تأطير السؤال؛ ولا يجمع بيانات."
 description_zh: "判断项目是否契合《Conservation Biology》并选择文章类型，按新颖、可迁移且对生物多样性保护有直接意义的标准而非地方性描述来检验选题，帮助在 Contributed Paper、Research Note、Essay 等类型间选择。"
 examples_zh:
   - "我这个只针对本地种群的保护研究适合投 Conservation Biology 吗？"
   - "帮我判断该投 Contributed Paper 还是 Research Note"
-examples_ar:
-  - "استخدم اختيار موضوع Conservation Biology لهذه المهمة"
-  - "ساعدني في تطبيق اختيار موضوع Conservation Biology على مشروعي الحالي"
 ---
 
 # Topic Selection & Fit (conbio-topic-selection)

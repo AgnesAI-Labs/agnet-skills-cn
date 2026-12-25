@@ -1,6 +1,5 @@
 ---
 name: openhands
-name_ar: "OpenHands"
 description: >-
   OpenHands is an open-source autonomous coding agent that edits files, runs
   shell commands and works through multi-step software tasks with any LLM, from
@@ -16,7 +15,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - ai-coding-agent
   - autonomous-agent
@@ -27,15 +25,11 @@ examples:
   - Use openhands for this task
   - Help me apply openhands to my current project
 name_zh: "OpenHands 自主编码代理"
-description_ar: "OpenHands وكيل برمجة مستقل مفتوح المصدر يعدّل الملفات ويشغّل أوامر الصدفة وينجز مهام برمجية متعددة الخطوات مع أي LLM، من واجهة طرفية أو وضع CI دون واجهة أو مركز تحكم ويب ذاتي الاستضافة (Agent Canvas) أو Python SDK. استخدمه عندما يريد المستخدم وكيل برمجة محايدًا عن النماذج وقابلاً للاستضافة الذاتية: «تشغيل OpenHands على هذا المستودع» أو «إصلاح هذا الخطأ بـ OpenHands headless في CI» أو «إعداد OpenHands مع نموذج Ollama محلي» أو «أتمتة وكيل باستخدام OpenHands SDK» أو «إضافة خادم MCP إلى OpenHands» أو «تشغيل Claude Code وCodex من لوحة تحكم واحدة ذاتية الاستضافة»."
 description_zh: >-
   OpenHands 是开源自主编码智能体，能读写文件、执行 shell 命令并完成多步软件开发任务，兼容任意大语言模型，提供终端界面、无头 CI 模式、自托管 Web 控制台和 Python SDK。
 examples_zh:
   - "用 OpenHands headless 在 CI 里修复这个 bug"
   - "帮我用本地 Ollama 模型配置 OpenHands，并在当前仓库运行"
-examples_ar:
-  - "استخدم OpenHands لهذه المهمة"
-  - "ساعدني في تطبيق OpenHands على مشروعي الحالي"
 ---
 
 # OpenHands — Open-Source Autonomous Coding Agent

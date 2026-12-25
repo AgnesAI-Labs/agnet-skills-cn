@@ -1,6 +1,5 @@
 ---
 name: "acr-rebuttal"
-name_ar: "ردّ المحكمين ACR"
 description: >-
   Use when responding to 《会计研究》 (Accounting Research) reviewer reports / an R&R — drafting a point-by-point response letter and 修改说明 that addresses accounting-measure construction, institutional/standard accuracy, identification, and information-mechanism concerns, while keeping the revision anonymous. Use only after the manuscript itself has been revised.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - acr
   - rebuttal
@@ -17,14 +15,10 @@ examples:
   - Use acr rebuttal for this task
   - Help me apply acr rebuttal to my current project
 name_zh: "《会计研究》审稿回复"
-description_ar: "يُستخدم عند الرد على تقارير محكمي Accounting Research / R&R — صياغة خطاب رد نقطة بنقطة وبيان تعديلات يتناول بناء المقاييس المحاسبية، ودقة المؤسسات/المعايير، والتعريف السببي، ومخاوف آلية المعلومات، مع إبقاء المراجعة مجهولة الهوية. يُستخدم فقط بعد تعديل المخطوطة نفسها."
 description_zh: "收到《会计研究》外审意见或修改要求后，先修订正文再起草逐条回复信与匿名修改说明，重点应对度量构造、制度与准则准确性、因果识别和信息机制等审稿人常见质疑，并协调相互冲突的意见。"
 examples_zh:
   - "收到《会计研究》外审意见，帮我把三位审稿人的意见逐条整理成回复信"
   - "两位审稿人对我的度量口径要求相反，回复信里该怎么处理？"
-examples_ar:
-  - "استخدم ردّ المحكمين ACR لهذه المهمة"
-  - "ساعدني في تطبيق ردّ المحكمين ACR على مشروعي الحالي"
 ---
 
 # 外审回复 / R&R（acr-rebuttal）

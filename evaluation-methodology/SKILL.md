@@ -1,6 +1,5 @@
 ---
 name: evaluation-methodology
-name_ar: "منهجية التقييم"
 description: >-
   PluginEval quality methodology, covering dimensions, rubrics, and scoring
   formulas. Use this skill when understanding how plugin quality is measured,
@@ -14,7 +13,6 @@ license: MIT
 category: fun
 category_name: Fun
 category_name_zh: 趣味
-category_name_ar: "الترفيه"
 tags:
   - evaluation
   - methodology
@@ -22,15 +20,11 @@ examples:
   - Use evaluation methodology for this task
   - Help me apply evaluation methodology to my current project
 name_zh: "PluginEval 质量评估方法"
-description_ar: "منهجية جودة PluginEval، وتغطي الأبعاد ومعايير التقييم وصيغ التنقيط. استخدم هذه المهارة عند فهم كيفية قياس جودة الإضافة، أو تفسير درجة منخفضة في بُعد معين، أو تقرير كيفية تحسين دقة تفعيل المهارة أو ملاءمتها للتنسيق، أو تعيين حدود النقاط لسوقك، أو شرح شارات الجودة لشركاء خارجيين مثل Neon."
 description_zh: >-
   介绍 PluginEval 的插件质量评估方法，涵盖静态检查、LLM 评审与蒙特卡洛三层评分、维度权重和徽章等级，帮助解读低分与设定阈值。
 examples_zh:
   - "我的技能在触发准确率这一维度得分很低，看看怎么提升"
   - "解释一下 PluginEval 的 0 到 100 综合评分和徽章等级是怎么算的"
-examples_ar:
-  - "استخدم منهجية التقييم لهذه المهمة"
-  - "ساعدني في تطبيق منهجية التقييم على مشروعي الحالي"
 ---
 
 # Evaluation methodology

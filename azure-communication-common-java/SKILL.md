@@ -1,23 +1,17 @@
 ---
 name: azure-communication-common-java
-name_ar: "Azure Communication Common (Java)"
 name_zh: "Azure 通信公共库 Java"
-description_ar: "أدوات Azure Communication Services المشتركة لـ Java. يُستخدم عند العمل مع CommunicationTokenCredential أو معرّفات المستخدمين أو تحديث الرموز أو المصادقة المشتركة عبر خدمات ACS."
 description: Azure Communication Services common utilities for Java. Use when working with CommunicationTokenCredential, user identifiers, token refresh, or shared authentication across ACS services.
 description_zh: "Azure Communication Services Java 公共工具库：CommunicationTokenCredential、用户标识、令牌刷新与跨 ACS 服务的共享认证。做 ACS 认证基础能力时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Set up token refresh for ACS in Java"
   - "Build user identifiers for Communication Services"
 examples_zh:
   - "在 Java 里配好 ACS 令牌刷新"
   - "构建通信服务的用户标识"
-examples_ar:
-  - "أعد تحديث الرموز لـ ACS في Java"
-  - "ابنِ معرّفات المستخدمين لـ Communication Services"
 author: Microsoft
 version: 1.0.0
 tags:

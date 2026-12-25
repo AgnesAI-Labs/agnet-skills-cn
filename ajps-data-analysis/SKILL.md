@@ -1,6 +1,5 @@
 ---
 name: "ajps-data-analysis"
-name_ar: "تحليل البيانات AJPS"
 description: >-
   Use when executing and reporting the analysis for an American Journal of Political Science (AJPS) manuscript. AJPS will have a third-party verifier re-run your exact code against the numerical results in the main text before publication, so analyze reproducibly from the first line. Guides analysis and reporting norms; it does not fabricate results.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ajps
   - data
@@ -18,14 +16,10 @@ examples:
   - Use ajps data analysis for this task
   - Help me apply ajps data analysis to my current project
 name_zh: "《American Journal of Political Science》数据分析"
-description_ar: "يُستخدم عند تنفيذ والإبلاغ عن التحليل لمخطوطة American Journal of Political Science (AJPS). سيكون لدى AJPS مدقّق مستقل يعيد تشغيل شيفرتك بالضبط مقابل النتائج العددية في المتن قبل النشر، لذا حلّل بشكل قابل للتكرار من السطر الأول. يوجّه أعراف التحليل والإبلاغ؛ ولا يختلق النتائج."
 description_zh: "规范《American Journal of Political Science》（AJPS）稿件的分析与结果报告：AJPS 审稿人方法训练扎实，录用后还有独立第三方按正文数字复跑代码，因此要从第一行起就保证分析可复现、不确定性和效应量报告完整。"
 examples_zh:
   - "帮我把 AJPS 主分析改写成第三方复跑也能完全对上的结果报告"
   - "审稿人要求异质性和替代规格，我该按 AJPS 规范补哪些分析？"
-examples_ar:
-  - "استخدم تحليل البيانات AJPS لهذه المهمة"
-  - "ساعدني في تطبيق تحليل البيانات AJPS على مشروعي الحالي"
 ---
 
 # Data Analysis (ajps-data-analysis)

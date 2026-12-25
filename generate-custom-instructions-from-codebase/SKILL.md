@@ -1,23 +1,17 @@
 ---
 name: generate-custom-instructions-from-codebase
-name_ar: "توليد تعليمات مخصصة من الشيفرة"
 name_zh: "迁移指令生成"
-description_ar: "مولّد تعليمات الهجرة وتطوّر الشيفرة لـ GitHub Copilot. يحلّل الفروق بين نسختين من المشروع (فروع أو التزامات أو إصدارات) لإنشاء تعليمات دقيقة تتيح لـ Copilot الحفاظ على الاتساق أثناء هجرات التقنية أو إعادة الهيكلة الكبرى أو ترقيات إصدارات الأطر."
 description: Migration and code evolution instructions generator for GitHub Copilot. Analyzes differences between two project versions (branches, commits, or releases) to create precise instructions allowing Copilot to maintain consistency during technology migrations, major refactoring, or framework version upgrades.
 description_zh: "为 GitHub Copilot 生成迁移与代码演进的定制指令：分析两个项目版本（分支、提交或发布）的差异，产出让 Copilot 在框架升级、大重构或技术迁移中保持一致性的精确指令。做版本迁移时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Generate instructions for our framework upgrade"
   - "Keep Copilot consistent through this migration"
 examples_zh:
   - "为这次框架升级生成 Copilot 指令"
   - "让 Copilot 在迁移中保持一致"
-examples_ar:
-  - "ولّد تعليمات لترقية إطار العمل لدينا"
-  - "حافظ على اتساق Copilot خلال هذه الهجرة"
 author: GitHub
 version: 1.0.0
 tags:

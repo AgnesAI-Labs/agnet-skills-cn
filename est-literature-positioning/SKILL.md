@@ -1,6 +1,5 @@
 ---
 name: "est-literature-positioning"
-name_ar: "تحديد موقع الأدبيات في ES&T"
 description: >-
   Use when positioning an Environmental Science & Technology (ES&T) manuscript against prior work across environmental chemistry, engineering, toxicology, and policy. ES&T is multidisciplinary, so the paper must engage the right literatures and state the knowledge gap it closes. It frames the gap and citations; it does not fabricate references.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - est
   - literature
@@ -18,14 +16,10 @@ examples:
   - Use est literature positioning for this task
   - Help me apply est literature positioning to my current project
 name_zh: "《Environmental Science & Technology》文献定位"
-description_ar: "استخدمه عند وضع مخطوطة Environmental Science & Technology (ES&T) مقابل الأعمال السابقة عبر الكيمياء البيئية والهندسة وعلم السموم والسياسات. ES&T متعددة التخصصات، لذا يجب أن تتناول الورقة الأدبيات الصحيحة وتحدد الفجوة المعرفية التي تسدها. يؤطر الفجوة والاستشهادات؛ ولا يختلق المراجع."
 description_zh: "帮助把 ES&T 稿件放到环境化学、工程、毒理学与政策等交叉文献中，明确已有认识、知识缺口以及本文如何回应真实环境问题，适用于撰写引言、Critical Review 或 Perspective 的定位段落。"
 examples_zh:
   - "帮我改写 ES&T 稿件的引言，把知识缺口讲清楚"
   - "写一篇环境毒理学 Critical Review 时该怎么定位文献范围？"
-examples_ar:
-  - "استخدم تحديد موقع الأدبيات في ES&T لهذه المهمة"
-  - "ساعدني في تطبيق تحديد موقع الأدبيات في ES&T على مشروعي الحالي"
 ---
 
 # Literature Positioning (est-literature-positioning)

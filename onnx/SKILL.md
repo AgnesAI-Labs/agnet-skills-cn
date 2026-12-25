@@ -1,6 +1,5 @@
 ---
 name: onnx
-name_ar: "ONNX"
 description: >-
   Open Neural Network Exchange (ONNX) is a framework-neutral file format for
   machine-learning models, and ONNX Runtime is the engine that runs them on CPU,
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - model-interoperability
   - optimization
@@ -24,15 +22,11 @@ examples:
   - Use onnx for this task
   - Help me apply onnx to my current project
 name_zh: "ONNX 模型推理"
-description_ar: "Open Neural Network Exchange (ONNX) هو تنسيق ملفات محايد عن الأطر لنماذج التعلم الآلي، وONNX Runtime هو المحرك الذي يشغّلها على CPU وGPU والأجهزة الطرفية. استخدمه عند تصدير نموذج PyTorch أو Hugging Face إلى ONNX، أو تشغيل الاستدلال باستخدام onnxruntime، أو تبسيط نموذج أو تكميمه، أو التحقق من ملف ‎.onnx، أو تجهيز نموذج للأجهزة المحمولة."
 description_zh: >-
   介绍 ONNX 通用模型格式与 ONNX Runtime 推理引擎，涵盖从 PyTorch 或 Hugging Face 导出模型、运行推理、简化、量化以及部署到移动端。
 examples_zh:
   - "把我的 PyTorch 分类器导出成 ONNX，并验证推理结果和原来一致。"
   - "帮我量化这个模型，让它能在 CPU 服务器上跑得更快更省内存。"
-examples_ar:
-  - "استخدم ONNX لهذه المهمة"
-  - "ساعدني في تطبيق ONNX على مشروعي الحالي"
 ---
 
 # ONNX

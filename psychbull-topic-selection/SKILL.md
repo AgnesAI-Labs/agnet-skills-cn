@@ -1,6 +1,5 @@
 ---
 name: "psychbull-topic-selection"
-name_ar: "اختيار موضوع Psychological Bulletin"
 description: >-
   Use when deciding whether a question is review-worthy and meta-analyzable for Psychological Bulletin and which synthesis type fits (meta-analysis, systematic review, meta-review/meta-synthesis, qualitative review). Tests fit for an APA research-synthesis flagship; it does not write the review.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - psychbull
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use psychbull topic selection for this task
   - Help me apply psychbull topic selection to my current project
 name_zh: "《Psychological Bulletin》选题定位"
-description_ar: "يُستخدم عند تقرير ما إذا كان السؤال جديراً بالمراجعة وقابلاً للتحليل البعدي في Psychological Bulletin وأي نوع توليف يناسب (تحليل بعدي، مراجعة منهجية، مراجعة بعدية/توليف بعدي، مراجعة نوعية). يختبر الملاءمة لمنصة توليف الأبحاث الرائدة من APA؛ ولا يكتب المراجعة."
 description_zh: "判断一个问题是否值得综述且适合做元分析，以及契合《Psychological Bulletin》的哪种综合类型：元分析、系统综述、元综述或质性综述。该刊只发对已有研究的综合，不发原创实证研究，技能负责判断选题与综合类型的匹配。"
 examples_zh:
   - "我这个主题适合投 Psychological Bulletin 吗，应该做元分析还是系统综述"
   - "帮我评估这个心理学主题的文献量够不够做一篇《心理学公报》的元综述"
-examples_ar:
-  - "استخدم اختيار موضوع Psychological Bulletin لهذه المهمة"
-  - "ساعدني في تطبيق اختيار موضوع Psychological Bulletin على مشروعي الحالي"
 ---
 
 # Topic Selection & Synthesis Fit (psychbull-topic-selection)

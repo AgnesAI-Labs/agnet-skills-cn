@@ -1,23 +1,17 @@
 ---
 name: arize-trace
-name_ar: "آثار Arize"
 name_zh: "Arize 追踪排查"
-description_ar: "ينزّل ويصدّر ويفحص آثار Arize والمجالات الموجودة لفهم ما يفعله تطبيق LLM أو تصحيح مشكلات وقت التشغيل. يغطي تصدير الآثار بالمعرّف والمجالات بالمعرّف والجلسات بالمعرّف والتحقيق في السبب الجذري باستخدام ax CLI. يُستخدم عندما يريد المستخدم النظر إلى بيانات التتبع الموجودة أو رؤية ما يفعله تطبيق LLM أو تصدير الآثار أو تنزيل المجالات أو التحقيق في الأخطاء أو تحليل تراجعات السلوك."
 description: Downloads, exports, and inspects existing Arize traces and spans to understand what an LLM app is doing or debug runtime issues. Covers exporting traces by ID, spans by ID, sessions by ID, and root-cause investigation using the ax CLI. Use when the user wants to look at existing trace data, see what their LLM app is doing, export traces, download spans, investigate errors, or analyze behavior regressions.
 description_zh: "下载、导出和检查 Arize 已有的 trace 与 span，理解 LLM 应用实际行为或排查运行时问题，支持按 ID 导出与根因分析。想查看已有追踪数据或分析行为回退时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 examples:
   - "Export this trace by ID"
   - "Investigate why spans started erroring today"
 examples_zh:
   - "按 ID 导出这条追踪"
   - "查一下今天 span 为什么开始报错"
-examples_ar:
-  - "صدّر هذا الأثر بالمعرّف"
-  - "حقّق في سبب بدء أخطاء المجالات اليوم"
 author: arize
 version: 1.0
 tags:

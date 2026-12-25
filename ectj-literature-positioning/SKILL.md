@@ -1,6 +1,5 @@
 ---
 name: "ectj-literature-positioning"
-name_ar: "أدبيات Econometrics Journal"
 description: >-
   Use when positioning a The Econometrics Journal (EctJ) paper against econometric theory, applied econometrics, statistics, and machine-learning literatures while keeping the leading-case contribution compact under the roughly 20-page RES format, including the frontier-versus-use citation split.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ectj
   - literature
@@ -18,14 +16,10 @@ examples:
   - Use ectj literature positioning for this task
   - Help me apply ectj literature positioning to my current project
 name_zh: "《The Econometrics Journal》文献定位"
-description_ar: "استخدمها عند تحديد موقع ورقة The Econometrics Journal (EctJ) مقابل نظرية الاقتصاد القياسي، والاقتصاد القياسي التطبيقي، والإحصاء، وأدبيات تعلم الآلة، مع إبقاء إسهام الحالة الرائدة مدمجًا ضمن صيغة RES من نحو 20 صفحة، بما في ذلك فصل الاستشهادات بين الحدود والاستخدام."
 description_zh: "在约 20 页的 RES 篇幅限制下为 The Econometrics Journal 论文做文献定位：厘清与计量理论、应用计量、统计学和机器学习文献的边界，区分前沿延伸与应用使用两类引用。"
 examples_zh:
   - "帮我找出和这篇 EctJ 论文最接近的 5 篇文献，并写清本文与之的差异"
   - "我的相关工作写成了流水账，按 The Econometrics Journal 的定位要求压缩到一页"
-examples_ar:
-  - "استخدم أدبيات Econometrics Journal لهذه المهمة"
-  - "ساعدني في تطبيق أدبيات Econometrics Journal على مشروعي الحالي"
 ---
 
 # EctJ Literature Positioning

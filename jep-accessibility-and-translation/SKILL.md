@@ -1,6 +1,5 @@
 ---
 name: "jep-accessibility-and-translation"
-name_ar: "الوصولية والترجمة — JEP"
 description: >-
   Use when translating technical results, models, and methods into plain language for a Journal of Economic Perspectives (JEP) article — minimizing jargon and notation without dumbing down. Handles language and translation of ideas; defer evidence/number presentation to jep-evidence-without-equations and exhibits to jep-exhibits-for-general-readers.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jep
   - accessibility
@@ -18,14 +16,10 @@ examples:
   - Use jep accessibility and translation for this task
   - Help me apply jep accessibility and translation to my current project
 name_zh: "《Journal of Economic Perspectives》通俗表达"
-description_ar: "استخدمها عند ترجمة النتائج والنماذج والأساليب التقنية إلى لغة مبسطة لمقالة في Journal of Economic Perspectives (JEP) — بتقليل المصطلحات والترميز دون تبسيط مخل. تتولى اللغة وترجمة الأفكار؛ وأرجئ عرض الأدلة/الأرقام إلى jep-evidence-without-equations والعروض إلى jep-exhibits-for-general-readers."
 description_zh: "把《Journal of Economic Perspectives》稿件中的技术结果、模型和方法翻译成平实语言，去掉符号、行话和估计量名称又不降低思想深度，让未从事该子领域的经济学家也能读懂。"
 examples_zh:
   - "我的 JEP 稿件读起来像删了证明的工作论文，帮我改写得通俗易懂"
   - "帮我把这段估计方法术语翻译成经济学直觉，让非本领域读者看懂"
-examples_ar:
-  - "استخدم الوصولية والترجمة — JEP لهذه المهمة"
-  - "ساعدني في تطبيق الوصولية والترجمة — JEP على مشروعي الحالي"
 ---
 
 # Accessibility & Translation (jep-accessibility-and-translation)

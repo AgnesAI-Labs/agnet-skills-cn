@@ -1,6 +1,5 @@
 ---
 name: "crim-research-design"
-name_ar: "تصميم البحث في علم الجريمة"
 description: >-
   Use when defending the research design of a Criminology (ASC / Wiley) manuscript — causal identification for quantitative work, longitudinal and life-course designs, criminal-career and trajectory methods, place-based and experimental designs, or case selection and process tracing for qualitative work. Criminology judges each tradition on its own terms. Strengthens the design; it does not write code.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - crim
   - research
@@ -18,14 +16,10 @@ examples:
   - Use crim research design for this task
   - Help me apply crim research design to my current project
 name_zh: "《Criminology》研究设计"
-description_ar: "استخدمه عند الدفاع عن تصميم البحث لمخطوطة Criminology ‏(ASC / Wiley) — التحديد السببي للعمل الكمي، والتصاميم الطولية ومساق الحياة، وطرق المسار المهني الإجرامي، والتصاميم القائمة على المكان والتجريبية، أو اختيار الحالات وتتبع العملية للعمل النوعي. تحكم Criminology على كل تقليد بشروطه الخاصة. يقوي التصميم؛ ولا يكتب كود."
 description_zh: "为 Criminology 稿件辩护研究设计：定量因果识别、纵向与生命历程设计、犯罪生涯与轨迹方法、地点导向与实验设计，或定性案例选择与过程追踪，并回应暗数、选择和混杂质疑。"
 examples_zh:
   - "审稿人质疑我的纵向犯罪生涯设计的因果推断，帮我重写研究设计"
   - "帮我判断这个准实验设计在 Criminology 能回应对暗数和选择的质疑吗"
-examples_ar:
-  - "استخدم تصميم البحث في علم الجريمة لهذه المهمة"
-  - "ساعدني في تطبيق تصميم البحث في علم الجريمة على مشروعي الحالي"
 ---
 
 # Research Design (crim-research-design)

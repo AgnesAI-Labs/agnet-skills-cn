@@ -1,6 +1,5 @@
 ---
 name: "jmr-data-analysis"
-name_ar: "تحليل البيانات — JMR"
 description: >-
   Use when running and reporting the analysis for a Journal of Marketing Research (JMR) manuscript — selecting the estimator that matches the design, and meeting JMR's hard journal-level reporting mandate of exact p-values, standard errors, and effect sizes, plus replication-ready disclosure. Executes and reports; jmr-methods designs the study and jmr-contribution-framing states the payoff.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jmr
   - data
@@ -18,14 +16,10 @@ examples:
   - Use jmr data analysis for this task
   - Help me apply jmr data analysis to my current project
 name_zh: "《Journal of Marketing Research》数据分析"
-description_ar: "استخدمها عند إجراء وتقرير التحليل لمخطوطة Journal of Marketing Research (JMR) — باختيار المقدّر المطابق للتصميم، والوفاء بمتطلب JMR الصارم على مستوى المجلة لقيم p الدقيقة والأخطاء المعيارية وأحجام الأثر، إضافة إلى إفصاح جاهز للتكرار. تنفّذ وتقرر؛ وjmr-methods تصمم الدراسة وjmr-contribution-framing تذكر المكسب."
 description_zh: "执行并报告《Journal of Marketing Research》（JMR）稿件的分析：选与设计匹配的估计方法，满足该刊硬性的精确报告要求——精确 p 值、标准误、效应量以及可复现级别的披露。"
 examples_zh:
   - "JMR 要求表里写精确 p 值、标准误和效应量，帮我把回归结果重新整理"
   - "审稿人说我的分析支撑不了推断，帮我选对估计方法并补齐复现披露"
-examples_ar:
-  - "استخدم تحليل البيانات — JMR لهذه المهمة"
-  - "ساعدني في تطبيق تحليل البيانات — JMR على مشروعي الحالي"
 ---
 
 # Data Analysis & Reporting (jmr-data-analysis)

@@ -1,6 +1,5 @@
 ---
 name: "one-earth"
-name_ar: "One Earth"
 description: >-
   Use when targeting One Earth or deciding whether a sustainability manuscript fits this Cell Press venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - one
   - earth
@@ -17,14 +15,10 @@ examples:
   - Use one earth for this task
   - Help me apply one earth to my current project
 name_zh: "《One Earth》期刊匹配"
-description_ar: "استخدمها عند استهداف One Earth أو تقرير ما إذا كانت مخطوطة الاستدامة تناسب هذه الدورية من Cell Press. تتضمن مدى ملاءمة الدورية والتأطير ومعيار المنهجية والأدلة وأسلوب الدورية وإعادة الفحص الرسمي عند الإرسال وتقنيات الرفض المكتبي."
 description_zh: "可持续性科学稿件投 Cell Press 的 One Earth 是否合适？该刊关注自然系统、社会系统与应用干预的交汇，偏好解决方案导向、跨学科综合并指向可持续转型的研究。技能检查期刊匹配、大胆框定、方法与证据门槛、写作风格，并提示初筛风险。"
 examples_zh:
   - "我的气候适应政策研究适合投 One Earth 还是 Nature Sustainability？"
   - "按 One Earth 的解决方案导向标准，帮我评估稿件的跨学科贡献"
-examples_ar:
-  - "استخدم One Earth لهذه المهمة"
-  - "ساعدني في تطبيق One Earth على مشروعي الحالي"
 ---
 
 # One Earth (one-earth)

@@ -1,6 +1,5 @@
 ---
 name: "joc-submission"
-name_ar: "التقديم — JoC"
 description: >-
   Use when running the final pre-submission preflight for the Journal of Communication (JoC) via Manuscript Central — format selection, double-anonymous preparation, page/abstract caps, APA-7th formatting, Word (.docx), the Data Availability Statement, and declarations. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - joc
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use joc submission for this task
   - Help me apply joc submission to my current project
 name_zh: "《Journal of Communication》投稿检查"
-description_ar: "استخدمها عند إجراء الفحص النهائي قبل التقديم إلى Journal of Communication (JoC) عبر Manuscript Central — اختيار التنسيق، والإعداد مزدوج التعمية، وحدود الصفحات/الملخص، وتنسيق APA الإصدار السابع، وWord (.docx)، وبيان توفر البيانات، والإقرارات. فحوصات نهائية؛ ولا تصوغ المحتوى."
 description_zh: "在通过 Manuscript Central 投出《Journal of Communication》（JoC）稿件前做最终核对：格式选择、双匿名准备、页数与摘要上限、APA 第 7 版格式、Word 文档、数据可用性声明与各类声明。"
 examples_zh:
   - "明天投 JoC，帮我按 Manuscript Central 的要求检查双匿名和 APA 第 7 版"
   - "JoC 要求提交 Word 文档和摘要不超过 150 词，帮我检查这些格式项"
-examples_ar:
-  - "استخدم التقديم — JoC لهذه المهمة"
-  - "ساعدني في تطبيق التقديم — JoC على مشروعي الحالي"
 ---
 
 # Submission Preflight (joc-submission)

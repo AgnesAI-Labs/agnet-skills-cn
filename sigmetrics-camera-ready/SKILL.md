@@ -1,6 +1,5 @@
 ---
 name: "sigmetrics-camera-ready"
-name_ar: "النسخة النهائية لـ SIGMETRICS"
 description: >-
   Use when preparing an accepted ACM SIGMETRICS paper for its POMACS camera-ready, covering de-anonymization, the acmsmall template and POMACS journal metadata (DOI, ORCID, CCS concepts), incorporating the shepherd's required changes without scope creep, permanentizing artifact links, and the ACM artifact-badge handoff.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - sigmetrics
   - camera
@@ -18,14 +16,10 @@ examples:
   - Use sigmetrics camera ready for this task
   - Help me apply sigmetrics camera ready to my current project
 name_zh: "ACM SIGMETRICS 最终版准备"
-description_ar: "يُستخدم عند إعداد ورقة ACM SIGMETRICS مقبولة لنسختها النهائية في POMACS، ويغطي إزالة إخفاء الهوية، وقالب acmsmall وبيانات مجلة POMACS (DOI، ORCID، مفاهيم CCS)، ودمج التغييرات المطلوبة من المشرف دون توسيع النطاق، وتثبيت روابط الأثر، وتسليم شارة الأثر الخاصة بـ ACM."
 description_zh: "准备录用 ACM SIGMETRICS 论文的 POMACS 最终版，完成去匿名、acmsmall 模板与 POMACS 期刊元数据（DOI、ORCID、CCS 概念），落实 shepherd 要求的改动而不扩大范围并长期化产物链接。"
 examples_zh:
   - "SIGMETRICS 论文录用了，帮我准备 POMACS 最终版和期刊元数据"
   - "检查 SIGMETRICS camera-ready 的 shepherd 要求和产物链接长期化"
-examples_ar:
-  - "استخدم النسخة النهائية لـ SIGMETRICS لهذه المهمة"
-  - "ساعدني في تطبيق النسخة النهائية لـ SIGMETRICS على مشروعي الحالي"
 ---
 
 # SIGMETRICS Camera Ready

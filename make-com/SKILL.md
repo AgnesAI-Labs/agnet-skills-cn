@@ -1,6 +1,5 @@
 ---
 name: make-com
-name_ar: "أتمتة Make.com"
 description: >-
   Make.com (formerly Integromat) is a visual automation platform that connects
   apps into scenarios of modules, routers, iterators and aggregators, without
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - no-code
   - workflow
@@ -25,15 +23,11 @@ examples:
   - Use make com for this task
   - Help me apply make com to my current project
 name_zh: "Make.com 自动化流程"
-description_ar: "Make.com (سابقًا Integromat) منصة أتمتة بصرية تربط التطبيقات في سيناريوهات من الوحدات والموجّهات والمكررات والمجمّعات، دون كود. استخدمه عندما يريد المستخدم بناء سيناريو Make أو تصحيحه، أو ربط البيانات بين الوحدات، أو استدعاء API بوحدة HTTP، أو تشغيل سيناريو عبر webhook، أو التعامل مع الأخطاء بمعالجات Skip وRetry وResume وCommit وRollback."
 description_zh: >-
   在 Make.com（原 Integromat）中用模块、路由、迭代器和聚合器搭建无代码可视化自动化场景，支持数据映射、HTTP 调用、Webhook 触发与错误处理。
 examples_zh:
   - "在 Make.com 里搭一条发票审批自动化流程"
   - "帮我调试这个 Make 场景，为什么 Webhook 触发后数据没往下传"
-examples_ar:
-  - "استخدم أتمتة Make.com لهذه المهمة"
-  - "ساعدني في تطبيق أتمتة Make.com على مشروعي الحالي"
 ---
 
 # Make.com — Visual Workflow Automation Platform

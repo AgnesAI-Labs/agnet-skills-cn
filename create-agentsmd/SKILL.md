@@ -1,23 +1,17 @@
 ---
 name: create-agentsmd
-name_ar: "إنشاء AGENTS.md"
 name_zh: "生成 AGENTS.md"
-description_ar: "مطالبة لتوليد ملف AGENTS.md لمستودع"
 description: Prompt for generating an AGENTS.md file for a repository
 description_zh: "按 agents.md 公开规范为仓库生成完整、准确的 AGENTS.md。需要给仓库写编码代理说明文件时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Create an AGENTS.md for this repo"
   - "Write agent instructions following the spec"
 examples_zh:
   - "给这个仓库生成 AGENTS.md"
   - "按规范写一份代理说明"
-examples_ar:
-  - "أنشئ AGENTS.md لهذا المستودع"
-  - "اكتب تعليمات الوكلاء وفق المواصفة"
 author: GitHub
 version: 1.0.0
 tags:

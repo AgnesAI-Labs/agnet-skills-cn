@@ -1,6 +1,5 @@
 ---
 name: anything-llm
-name_ar: "AnythingLLM"
 description: >-
   All-in-one private AI app that chats with your own documents in workspaces,
   using any local or hosted LLM, a built-in vector database and a developer REST
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - rag
   - document-chat
@@ -24,15 +22,11 @@ examples:
   - Use anything llm for this task
   - Help me apply anything llm to my current project
 name_zh: "AnythingLLM 私有文档问答"
-description_ar: "تطبيق ذكاء اصطناعي خاص متكامل يدردش مع مستنداتك في مساحات عمل، باستخدام أي نموذج LLM محلي أو مستضاف وقاعدة بيانات متجهية مدمجة وواجهة REST API للمطورين. يُستخدم عندما يطلب شخص «تشغيل AnythingLLM في Docker» أو «الدردشة مع ملفات PDF الخاصة بي بشكل خاص» أو «إنشاء مساحة عمل ورفع مستندات عبر API» أو «توليد مفتاح API لـ AnythingLLM» أو «ربط AnythingLLM بـ Ollama»."
 description_zh: >-
   AnythingLLM 是一体化私有 AI 应用，把文档上传到工作区后分块向量化，支持任意本地或托管大语言模型、内置向量数据库和开发者 REST API，适用于私有文档问答与 Docker 部署。
 examples_zh:
   - "帮我在本地用 Docker 跑起 AnythingLLM，并连接 Ollama 做私有 PDF 问答"
   - "通过 AnythingLLM 的 API 创建一个工作区，上传员工手册并生成 API Key"
-examples_ar:
-  - "استخدم AnythingLLM لهذه المهمة"
-  - "ساعدني في تطبيق AnythingLLM على مشروعي الحالي"
 ---
 
 # AnythingLLM — private document chat with workspaces

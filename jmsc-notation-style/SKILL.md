@@ -1,6 +1,5 @@
 ---
 name: "jmsc-notation-style"
-name_ar: "أسلوب الترميز — 管理科学学报"
 description: >-
   Use when unifying notation and tightening mathematical exposition for a 《管理科学学报》 (Journal of Management Sciences in China) manuscript — one symbol one meaning, explicit assumptions, rigorous statements in the body, and full proofs moved to the appendix to keep the body readable. Use as a late-stage statute pass before submission.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jmsc
   - notation
@@ -18,14 +16,10 @@ examples:
   - Use jmsc notation style for this task
   - Help me apply jmsc notation style to my current project
 name_zh: "《管理科学学报》记号与文风"
-description_ar: "استخدمها عند توحيد الترميز وشدّ العرض الرياضي لمخطوطة 《管理科学学报》 (Journal of Management Sciences in China) — رمز واحد معنى واحد، وافتراضات صريحة، وصياغات صارمة في المتن، ونقل البراهين الكاملة إلى الملحق لإبقاء المتن مقروءًا. استخدمها كمرور نظامي متأخر قبل التقديم."
 description_zh: "统一《管理科学学报》稿件的记号并收紧数学表述：一个符号只表示一个含义，假设集中显式列出，定理和命题在正文严谨陈述而把完整证明移到附录，保持正文可读。"
 examples_zh:
   - "全文记号乱套了，同一个量出现两种符号，帮我统一并整理一份符号表"
   - "正文被长证明压得读不下，帮我按《管理科学学报》体例把证明挪到附录"
-examples_ar:
-  - "استخدم أسلوب الترميز — 管理科学学报 لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب الترميز — 管理科学学报 على مشروعي الحالي"
 ---
 
 # 记号与数理文风（jmsc-notation-style）

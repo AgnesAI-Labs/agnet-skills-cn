@@ -1,6 +1,5 @@
 ---
 name: iron-session
-name_ar: "جلسات iron-session"
 description: >-
   Stores login sessions in encrypted, signed cookies with iron-session, so a
   Next.js or Node.js app needs no session database. Use when a user asks for
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - iron-session
   - sessions
@@ -24,15 +22,11 @@ examples:
   - Use iron session for this task
   - Help me apply iron session to my current project
 name_zh: "iron-session 会话管理"
-description_ar: "يخزن جلسات تسجيل الدخول في ملفات تعريف ارتباط مشفرة وموقعة باستخدام iron-session، لذا لا يحتاج تطبيق Next.js أو Node.js إلى قاعدة بيانات جلسات. استخدمه عندما يطلب المستخدم مصادقة جلسات قائمة على ملفات تعريف الارتباط، أو جلسات بلا حالة، أو تدفق تسجيل دخول وخروج مع App Router، أو حماية الصفحات بجلسة، أو تدوير كلمة مرور الجلسة، أو ترقية iron-session من v8 إلى v9."
 description_zh: >-
   使用 iron-session 将登录会话保存在加密签名的 Cookie 中，让 Next.js 或 Node.js 应用无需会话数据库即可实现无状态登录认证。
 examples_zh:
   - "帮我给 Next.js 16 应用加上基于 iron-session 的登录和退出流程"
   - "把项目里的 iron-session 从 v8 升级到 v9，排查用户被登出的问题"
-examples_ar:
-  - "استخدم جلسات iron-session لهذه المهمة"
-  - "ساعدني في تطبيق جلسات iron-session على مشروعي الحالي"
 ---
 
 # iron-session

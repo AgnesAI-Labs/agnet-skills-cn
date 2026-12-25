@@ -1,6 +1,5 @@
 ---
 name: "jmis-writing-style"
-name_ar: "أسلوب الكتابة — JMIS"
 description: >-
   Use when the prose is the bottleneck for a Journal of Management Information Systems (JMIS) manuscript — an abstract and introduction that land the IS-management contribution, and a body that reads for a method-literate but management-minded IS audience. Late-stage polish; do not invoke before the mechanism, identification, and contribution are settled.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jmis
   - style
@@ -17,14 +15,10 @@ examples:
   - Use jmis writing style for this task
   - Help me apply jmis writing style to my current project
 name_zh: "《Journal of Management Information Systems》写作规范"
-description_ar: "استخدمها عندما يكون النص هو العقبة لمخطوطة Journal of Management Information Systems (JMIS) — ملخص ومقدمة يصلان بمساهمة إدارة نظم المعلومات، ومتن يُقرأ لجمهور نظم معلومات ملم بالطرق لكنه إداري التوجه. صقل متأخر؛ لا تستدعيها قبل استقرار الآلية والتحديد والمساهمة."
 description_zh: "润色《Journal of Management Information Systems》（JMIS）稿件的摘要、引言与正文，让信息系统管理贡献清晰落地，行文面向懂方法但更关心管理的读者。适合机制、识别和贡献都已敲定后的收尾阶段，不适合过早调用。"
 examples_zh:
   - "我的 JMIS 摘要超过 150 词还塞了引用，帮我改写并突出管理贡献"
   - "机制已经定好了，帮我把 JMIS 的引言改写成让 IS 管理读者一眼看到贡献的开头"
-examples_ar:
-  - "استخدم أسلوب الكتابة — JMIS لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب الكتابة — JMIS على مشروعي الحالي"
 ---
 
 # Writing Style (jmis-writing-style)

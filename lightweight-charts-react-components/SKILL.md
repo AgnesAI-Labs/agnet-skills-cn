@@ -1,23 +1,17 @@
 ---
 name: lightweight-charts-react-components
-name_ar: "مخططات lightweight-charts في React"
 name_zh: "轻量金融图表 React"
-description_ar: "وصفات lightweight-charts-react-components لمكتبة TradingView lightweight-charts في React. سلاسل الشموع والخطوط والمساحات؛ لوحات الحجم والمؤشرات؛ تحديثات WebSocket فورية؛ سجل لا نهائي عند التمرير؛ وسائل إيضاح OHLC للتلامس ونوافذ منبثقة؛ علامات التداول وخطوط الأسعار؛ مخططات متزامنة؛ خيارات رقمية ومحاور منحنى العائد. استخدمها عند إضافة مخطط مالي أو تداول في تطبيق React أو إصلاحه، أو عند ذكر المستخدم lightweight-charts أو مخططات TradingView في React أو هذه الحزمة."
 description: lightweight-charts-react-components recipes for TradingView lightweight-charts in React. Candlestick, line, and area series; volume and indicator panes; realtime WebSocket updates; infinite history on scroll; crosshair OHLC legends and tooltips; trade markers and price lines; synchronized charts; numeric options and yield-curve axes. Use when adding or fixing a financial or trading chart in a React app, or when the user mentions lightweight-charts, TradingView charts in React, or this package.
 description_zh: "TradingView lightweight-charts 的 React 封装组件用法：蜡烛/线/面积序列、成交量与指标窗格、WebSocket 实时更新、滚动加载历史、十字线图例与 tooltip、交易标记与价格线、同步图表。给 React 应用加金融图表时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 examples:
   - "Add a candlestick chart with volume"
   - "Stream realtime updates into the chart"
 examples_zh:
   - "加一个带成交量的 K 线图"
   - "把实时数据流接进图表"
-examples_ar:
-  - "أضف مخطط شموع مع الحجم"
-  - "بثّ التحديثات الفورية إلى المخطط"
 author: ukorvl
 version: 1.0
 tags:

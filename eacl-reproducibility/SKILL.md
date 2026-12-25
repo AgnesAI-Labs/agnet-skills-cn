@@ -1,6 +1,5 @@
 ---
 name: "eacl-reproducibility"
-name_ar: "قابلية تكرار EACL"
 description: >-
   Use when running the Responsible NLP checklist as a claims audit for an EACL paper, covering hyperparameter and compute disclosure, verbatim prompt and decoding reporting, data-contamination stance, variance and significance reporting, multilingual coverage claims, and consistency between the checklist answers and what the paper actually contains.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - eacl
   - reproducibility
@@ -17,14 +15,10 @@ examples:
   - Use eacl reproducibility for this task
   - Help me apply eacl reproducibility to my current project
 name_zh: "EACL 可复现性"
-description_ar: "استخدمها عند إجراء قائمة Responsible NLP كتدقيق ادعاءات لورقة EACL، بما يغطي الإفصاح عن المعاملات الفائقة والحوسبة، والإبلاغ الحرفي عن المطالبة وفك التشفير، وموقف تلوث البيانات، والإبلاغ عن التباين والدلالة، وادعاءات التغطية متعددة اللغات، والاتساق بين إجابات القائمة وما تحتويه الورقة فعلًا."
 description_zh: "把 Responsible NLP 清单当作 EACL 稿件的主张核验来逐条审查：超参数与算力披露、提示词与解码设置原文、数据污染立场、方差与显著性报告、多语言覆盖声明，以及清单答案与正文是否一致。"
 examples_zh:
   - "帮我逐条核对这篇 EACL 投稿的 Responsible NLP 检查表，看答案和正文有没有对不上的地方"
   - "审稿前自检：我的 EACL 论文对提示词、算力和数据污染的披露够不够充分？"
-examples_ar:
-  - "استخدم قابلية تكرار EACL لهذه المهمة"
-  - "ساعدني في تطبيق قابلية تكرار EACL على مشروعي الحالي"
 ---
 
 # EACL Reproducibility

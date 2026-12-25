@@ -1,6 +1,5 @@
 ---
 name: "hri-related-work"
-name_ar: "الأعمال ذات الصلة في HRI"
 description: >-
   Use when writing or auditing the related-work and positioning of an ACM/IEEE HRI full paper — covering HRI's crossing literatures (robotics, HCI, psychology, design), writing a delta-first argument that credits each community, and keeping self-citation compatible with double-blind review.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - hri
   - related
@@ -18,14 +16,10 @@ examples:
   - Use hri related work for this task
   - Help me apply hri related work to my current project
 name_zh: "ACM/IEEE HRI 相关工作"
-description_ar: "استخدمه عند كتابة أو تدقيق الأعمال ذات الصلة وتموضع ورقة كاملة في ACM/IEEE HRI — تغطية الأدبيات المتقاطعة في HRI (الروبوتات وتفاعل الإنسان والحاسوب وعلم النفس والتصميم)، وكتابة حجة تبدأ بالفروق وتُنصف كل مجتمع، والحفاظ على توافق الاستشهاد الذاتي مع المراجعة مزدوجة التعمية."
 description_zh: "撰写或审计 ACM/IEEE HRI 论文的相关工作与定位：同时覆盖机器人学、HCI、心理学和设计等交叉文献，用差异优先的论证给每个社群应有的引用位置，并让自引与双盲评审兼容。"
 examples_zh:
   - "HRI 审稿人说我的相关工作只像 ICRA 综述，帮我重写以覆盖心理学和 HCI 文献"
   - "帮我把这篇 HRI 论文的研究定位和交叉领域的文献脉络写清楚，自引也要匿名处理"
-examples_ar:
-  - "استخدم الأعمال ذات الصلة في HRI لهذه المهمة"
-  - "ساعدني في تطبيق الأعمال ذات الصلة في HRI على مشروعي الحالي"
 ---
 
 # HRI Related Work

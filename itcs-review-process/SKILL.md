@@ -1,6 +1,5 @@
 ---
 name: "itcs-review-process"
-name_ar: "عملية مراجعة ITCS"
 description: >-
   Use to model the ITCS reviewing pipeline — a program committee plus external reviewers, conceptual-novelty weighting, lightweight double-blind, no author-response/rebuttal phase, and a single accept/reject decision — and to understand where the (limited) author leverage actually is.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - itcs
   - review
@@ -18,14 +16,10 @@ examples:
   - Use itcs review process for this task
   - Help me apply itcs review process to my current project
 name_zh: "ITCS 审稿流程"
-description_ar: "يُستخدم لنمذجة مسار المراجعة في ITCS — لجنة برنامج مع مراجعين خارجيين، وترجيح الأصالة المفاهيمية، وتعمية مزدوجة خفيفة، وغياب مرحلة ردّ المؤلفين/الردّ، وقرار قبول/رفض واحد — وفهم أين تكمن (المحدودة) قوة المؤلف فعلاً."
 description_zh: "梳理 ITCS 的评审流程：程序委员会加外部审稿人、以概念新颖性为主要权重、轻量双盲、没有作者回复或反驳阶段，只有一次录用或拒绝决定，并指出作者的有限发力空间在哪里。"
 examples_zh:
   - "ITCS 的审稿人只看概念新颖性还是也看技术难度？帮我理解它的评审标准"
   - "ITCS 一轮出结果没有反驳阶段，我该在投稿前重点检查什么？"
-examples_ar:
-  - "استخدم عملية مراجعة ITCS لهذه المهمة"
-  - "ساعدني في تطبيق عملية مراجعة ITCS على مشروعي الحالي"
 ---
 
 # ITCS Review Process

@@ -1,6 +1,5 @@
 ---
 name: pandas-ai
-name_ar: "PandasAI"
 description: >-
   PandasAI lets you ask questions about pandas DataFrames and CSV files in plain
   English, using an LLM that writes and runs the analysis code. Use when a user
@@ -12,7 +11,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - pandas-ai
   - pandas
@@ -23,15 +21,11 @@ examples:
   - Use pandas ai for this task
   - Help me apply pandas ai to my current project
 name_zh: "PandasAI 对话式分析"
-description_ar: "يتيح PandasAI طرح أسئلة حول DataFrames في pandas وملفات CSV بلغة إنجليزية بسيطة، باستخدام LLM يكتب شيفرة التحليل ويشغّلها. استخدمه عندما يريد المستخدم محادثة DataFrame، أو الاستعلام عن عدة جداول معًا، أو توليد مخططات من طلب نصي، أو تشغيل PandasAI 3 مع OpenAI أو نموذج Ollama محلي."
 description_zh: >-
   PandasAI 让用户用自然语言向 pandas DataFrame 和 CSV 提问，由大语言模型生成并执行分析代码，返回文本、数字、表格或图表，支持多个数据表联合查询和本地 Ollama 模型。
 examples_zh:
   - "帮我用 PandasAI 分析这份销售 CSV，按地区统计月度趋势并画图"
   - "配置 PandasAI 3 使用本地 Ollama 模型，然后查询用户表里的流失情况"
-examples_ar:
-  - "استخدم PandasAI لهذه المهمة"
-  - "ساعدني في تطبيق PandasAI على مشروعي الحالي"
 ---
 
 # PandasAI

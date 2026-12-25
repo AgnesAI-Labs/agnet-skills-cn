@@ -1,23 +1,17 @@
 ---
 name: evm-token-decimals
-name_ar: "منازل EVM العشرية"
 name_zh: "EVM 代币精度"
-description_ar: "يمنع أخطاء عدم تطابق المنازل العشرية الصامتة عبر سلاسل EVM. يغطي الاستعلام عن المنازل العشرية وقت التشغيل، وتخزين السلاسل المدعومة مؤقتًا، وانحراف دقة الرموز المربوطة، والتسوية الآمنة للبوتات ولوحات المعلومات وأدوات DeFi."
 description: EVMチェーン全体でサイレントな小数点不一致バグを防ぐ。ランタイムでの小数点照会、チェーン対応キャッシング、ブリッジドトークンの精度ドリフト、ボット・ダッシュボード・DeFiツール向けの安全な正規化をカバーします。
 description_zh: "防止 EVM 链上代币小数位不一致导致的静默 bug：运行时查询 decimals、链感知缓存、跨链桥代币的精度漂移与安全归一化，适用于机器人、仪表盘与 DeFi 工具。读取 ERC-20 余额或估值时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Read this ERC-20 balance with correct decimals"
   - "Normalize bridged token amounts safely"
 examples_zh:
   - "按正确精度读取这个 ERC-20 余额"
   - "安全地归一化跨链桥代币的数量"
-examples_ar:
-  - "اقرأ رصيد ERC-20 هذا بالمنازل العشرية الصحيحة"
-  - "وحّد كميات الرموز المربوطة بأمان"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

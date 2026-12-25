@@ -1,6 +1,5 @@
 ---
 name: "imfer-replication-package"
-name_ar: "حزمة تكرار IMF Economic Review"
 description: >-
   Use when an IMF Economic Review (IMFER) manuscript's data and code must be packaged for reproducibility — including restricted IMF/central-bank data paths, cross-country source lineage, and a runnable environment. Builds the package; it does not produce the exhibits (imfer-tables-figures) or run the submission preflight (imfer-submission).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - imfer
   - replication
@@ -18,14 +16,10 @@ examples:
   - Use imfer replication package for this task
   - Help me apply imfer replication package to my current project
 name_zh: "《IMF Economic Review》复现包"
-description_ar: "استخدمه عندما يجب تعبئة بيانات وكود مخطوطة IMF Economic Review (IMFER) لقابلية الاستنساخ — بما في ذلك مسارات بيانات IMF/البنوك المركزية المقيّدة، ومنشأ المصادر عبر الدول، وبيئة قابلة للتشغيل. يبني الحزمة؛ ولا ينتج العروض (imfer-tables-figures) ولا يشغّل فحص التقديم (imfer-submission)."
 description_zh: "为 IMF Economic Review 稿件打包数据和代码复现包：处理 IMF 项目数据、央行微观数据等受限来源的获取路径，记录跨国数据来源谱系与版本，固定环境与随机种子，让复现在部分输入不可分发时仍原则上可行。"
 examples_zh:
   - "我的 IMF Economic Review 稿件用了受限的央行数据，复现包该怎么组织数据可用性说明？"
   - "帮我整理跨国数据从 IFS、BOP、WEO 到结果表的来源谱系和可运行环境"
-examples_ar:
-  - "استخدم حزمة تكرار IMF Economic Review لهذه المهمة"
-  - "ساعدني في تطبيق حزمة تكرار IMF Economic Review على مشروعي الحالي"
 ---
 
 # Replication Package (imfer-replication-package)

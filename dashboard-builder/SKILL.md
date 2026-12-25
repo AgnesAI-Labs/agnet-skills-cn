@@ -1,23 +1,17 @@
 ---
 name: dashboard-builder
-name_ar: "منشئ لوحات المعلومات"
 name_zh: "监控仪表盘搭建"
-description_ar: "يبني لوحات مراقبة تجيب عن أسئلة مشغّلي النظام الحقيقية في Grafana وSigNoz والمنصات المشابهة. استخدمه عند تحويل المقاييس إلى لوحات عاملة بدلاً من لوحات مظاهر."
 description: Grafana、SigNoz、および同様のプラットフォーム用の実際のオペレータ質問に答える監視ダッシュボードを構築します。メトリクスを虚栄ボードではなく機能するダッシュボードに変える場合に使用します。
 description_zh: "为 Grafana、SigNoz 等平台构建回答真实运维问题的监控仪表盘：目标不是展示所有指标，而是回答是否健康、哪里出问题、趋势如何。把指标变成能用的看板时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Build a dashboard for service health"
   - "Cut the vanity metrics from this board"
 examples_zh:
   - "搭一个看服务健康度的仪表盘"
   - "把看板里的虚荣指标砍掉"
-examples_ar:
-  - "ابنِ لوحة معلومات لصحة الخدمة"
-  - "احذف مقاييس المظاهر من هذه اللوحة"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

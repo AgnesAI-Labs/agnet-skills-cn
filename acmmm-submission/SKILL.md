@@ -1,6 +1,5 @@
 ---
 name: "acmmm-submission"
-name_ar: "تقديم ACM MM"
 description: >-
   Use when auditing an ACM MM (ACM Multimedia) submission for OpenReview readiness — thematic-area choice, the 6-8 page ACM sigconf budget, references-only overflow, double-blind anonymity versus the single-blind Reproducibility/Open-Source/Dataset tracks, supplementary media, dual submission, desk-reject triggers, and last-week sequencing.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - acmmm
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use acmmm submission for this task
   - Help me apply acmmm submission to my current project
 name_zh: "ACM MM 投稿检查"
-description_ar: "يُستخدم عند تدقيق تقديم ACM MM (ACM Multimedia) من حيث جاهزية OpenReview — اختيار المجال الموضوعي، وميزانية 6-8 صفحات بنمط ACM sigconf، وتجاوز المراجع فقط، وإخفاء الهوية المزدوج مقابل المسارات أحادية الإخفاء (Reproducibility/Open-Source/Dataset)، ووسائط تكميلية، والتقديم المزدوج، ومحفزات الرفض السريع، وتسلسل الأسبوع الأخير."
 description_zh: "对 ACM MM 投稿做 OpenReview 提交前审计：主题领域选择、6–8 页 ACM sigconf 篇幅与仅限参考文献的溢出页、双盲匿名与单盲赛道差异、补充媒体、重复投稿、桌拒触发条件及最后一周的时间安排。"
 examples_zh:
   - "投稿 ACM MM 前帮我检查篇幅、匿名和主题领域选择有没有问题"
   - "ACM MM 主会和 Reproducibility 赛道的匿名要求有什么区别？"
-examples_ar:
-  - "استخدم تقديم ACM MM لهذه المهمة"
-  - "ساعدني في تطبيق تقديم ACM MM على مشروعي الحالي"
 ---
 
 # ACM MM Submission

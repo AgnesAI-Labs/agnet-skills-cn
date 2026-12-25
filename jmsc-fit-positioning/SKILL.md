@@ -1,6 +1,5 @@
 ---
 name: "jmsc-fit-positioning"
-name_ar: "الملاءمة وتحديد الموقع — 管理科学学报"
 description: >-
   Use when judging whether a manuscript fits 《管理科学学报》 (Journal of Management Sciences in China) — a 数理/定量 (mathematical / quantitative) management-science journal whose deliverable is a model plus provable properties plus an algorithm. Use when the draft is regression coefficients + policy talk, or survey-SEM, to detect OFF-FIT and re-route to 管理世界 / 南开管理评论 / 金融研究. Use before drafting and whenever a reviewer asks whether the contribution is in method or in conclusion.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jmsc
   - fit
@@ -18,14 +16,10 @@ examples:
   - Use jmsc fit positioning for this task
   - Help me apply jmsc fit positioning to my current project
 name_zh: "《管理科学学报》匹配定位"
-description_ar: "استخدمها عند الحكم على مدى ملاءمة مخطوطة لـ《管理科学学报》 (Journal of Management Sciences in China) — مجلة إدارة علمية 数理/كمية (رياضية/كمية) مخرجها نموذج زائد خصائص قابلة للبرهان زائد خوارزمية. استخدمها عندما تكون المسودة معاملات انحدار + حديث سياسات، أو مسح-SEM، لرصد عدم الملاءمة وإعادة التوجيه إلى 管理世界 / 南开管理评论 / 金融研究. استخدمها قبل الصياغة وكلما سأل مراجع هل المساهمة في الطريقة أم في الخلاصة."
 description_zh: "判断稿件是否适合数理/定量取向的《管理科学学报》：该刊交付物是模型、可证明的性质与算法；若稿件只有回归系数加政策讨论或问卷-SEM，应识别为不对口并转投《管理世界》《南开管理评论》或《金融研究》等。"
 examples_zh:
   - "我手头是回归结果加政策建议，这篇稿子到底该投《管理科学学报》吗？"
   - "帮我判断这篇问卷-SEM 研究是不是不对口《管理科学学报》，该改投哪本刊"
-examples_ar:
-  - "استخدم الملاءمة وتحديد الموقع — 管理科学学报 لهذه المهمة"
-  - "ساعدني في تطبيق الملاءمة وتحديد الموقع — 管理科学学报 على مشروعي الحالي"
 ---
 
 # 匹配度与赛道定位（jmsc-fit-positioning）

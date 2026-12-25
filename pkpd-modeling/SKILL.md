@@ -1,6 +1,5 @@
 ---
 name: pkpd-modeling
-name_ar: "نمذجة PK/PD"
 description: >-
   Pharmacokinetic and pharmacodynamic modelling and simulation -
   non-compartmental analysis, compartmental and population PK, PK/PD and
@@ -22,7 +21,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - pkpd
   - modeling
@@ -30,15 +28,11 @@ examples:
   - Use pkpd modeling for this task
   - Help me apply pkpd modeling to my current project
 name_zh: "药代/药效动力学建模"
-description_ar: "نمذجة ومحاكاة الحرائك الدوائية والديناميكية الدوائية (PK/PD) — التحليل غير المقصور على المقصورات، والحرائك المقصورية والسكانية، وPK/PD والاستجابة للتعرض، وTMDD، وتوجيه PBPK، والتكافؤ الحيوي، والقياس التماثلي والجرعة الأولى في الإنسان، والتنبؤ بتفاعل الأدوية، والمراقبة العلاجية الدوائية البايزية. استخدمه عند تحليل بيانات التركيز-الزمن، أو اشتقاق مقاييس التعرض، أو ملاءمة نماذج PK أو PD، أو تقييم أنظمة الجرعات. المحفزات: «pharmacokinetics» و«pharmacodynamics» و«PK/PD» و«NCA» و«non-compartmental» و«AUC» و«Cmax» و«lambda z» و«half-life» و«clearance» و«volume of distribution» و«compartmental model» و«population PK» و«popPK» و«NONMEM» و«nlmixr2» و«Pharmpy» و«Monolix» و«exposure-response» و«Emax» و«EC50» و«indirect response» و«effect compartment» و«TMDD» و«PBPK» و«bioequivalence» و«RSABE» و«ABEL» و«allometric scaling» و«first-in-human» و«MABEL» و«drug-drug interaction» و«DDI» و«ICH M12» و«concentration-QTc» و«therapeutic drug monitoring» و«MIPD» و«dosing regimen»."
 description_zh: >-
   药代动力学与药效动力学建模与模拟，涵盖非房室分析、房室模型与群体 PK、PK/PD 暴露-效应、TMDD、PBPK、生物等效性、异速缩放、首次人体剂量、药物相互作用预测和贝叶斯治疗药物监测。适用于分析浓度-时间数据、拟合模型和评估给药方案。
 examples_zh:
   - "对这份浓度-时间数据做非房室分析，算出 AUC 和半衰期"
   - "用 Emax 模型拟合这份暴露-效应数据并估算 EC50"
-examples_ar:
-  - "استخدم نمذجة PK/PD لهذه المهمة"
-  - "ساعدني في تطبيق نمذجة PK/PD على مشروعي الحالي"
 ---
 
 # Pharmacokinetic and Pharmacodynamic Modelling

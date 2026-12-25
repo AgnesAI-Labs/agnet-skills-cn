@@ -1,6 +1,5 @@
 ---
 name: "financial-cryptography-and-data-security"
-name_ar: "التشفير المالي وأمن البيانات"
 description: >-
   Use when targeting Financial Cryptography and Data Security (FC) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for financial security.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - financial
   - cryptography
@@ -19,14 +17,10 @@ examples:
   - Use financial cryptography and data security for this task
   - Help me apply financial cryptography and data security to my current project
 name_zh: "FC 会议匹配"
-description_ar: "يُستخدم عند استهداف Financial Cryptography and Data Security (FC) أو عند تقرير مدى ملاءمة مخطوطة في علوم الحاسب لهذا المؤتمر. يوثّق ملاءمة المؤتمر وصياغة الإطار ومعيار الأدلة وفحوص دورة التقديم وموقف الردّ ومخاطر الرفض المكتبي في الأمن المالي."
 description_zh: "面向 Financial Cryptography and Data Security（FC）的选会参考：判断金融密码学、区块链、数字资产、支付系统或金融安全论文是否契合该会，解析其偏重的技术机制与经济或运营背景、证据门槛、投稿周期与回复姿态。"
 examples_zh:
   - "我的支付协议安全论文适合投 FC 会议吗？"
   - "帮我对照 Financial Cryptography and Data Security 的审稿口味重写贡献定位"
-examples_ar:
-  - "استخدم التشفير المالي وأمن البيانات لهذه المهمة"
-  - "ساعدني في تطبيق التشفير المالي وأمن البيانات على مشروعي الحالي"
 ---
 
 # Financial Cryptography and Data Security (FC)

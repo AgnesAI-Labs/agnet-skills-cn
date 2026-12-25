@@ -1,6 +1,5 @@
 ---
 name: "jeem-rebuttal"
-name_ar: "الرد على المحكمين — JEEM"
 description: >-
   Use when a Journal of Environmental Economics and Management (JEEM) decision letter or referee report needs a response strategy — triaging R&R demands, planning new spatial/valuation robustness, and writing the response letter the editor and field referees expect. Plans the revision; it loops back to the analysis skills for the actual work.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jeem
   - rebuttal
@@ -17,14 +15,10 @@ examples:
   - Use jeem rebuttal for this task
   - Help me apply jeem rebuttal to my current project
 name_zh: "《Journal of Environmental Economics and Management》审稿回复"
-description_ar: "استخدمها عند الحاجة إلى استراتيجية رد على خطاب قرار أو تقرير محكم من Journal of Environmental Economics and Management (JEEM) — فرز مطالب R&R، والتخطيط لمتانة مكانية/تقييم جديدة، وكتابة خطاب الرد الذي يتوقعه المحرر ومحكمو المجال. تخطط للمراجعة؛ وتعود إلى مهارات التحليل للعمل الفعلي."
 description_zh: "收到 JEEM 的 R&R 或拒后重投决定后，在方法审稿人与政策审稿人意见冲突时排定必修与婉拒项，规划空间标准误、替代估值设定或泄漏分析，并写出编辑与领域审稿人期待的逐条回复。"
 examples_zh:
   - "两个 JEEM 审稿人意见相反，一个要空间标准误一个要政策含义，怎么兼顾"
   - "JEEM 要求补做泄漏分析，帮我规划修改并起草回复信"
-examples_ar:
-  - "استخدم الرد على المحكمين — JEEM لهذه المهمة"
-  - "ساعدني في تطبيق الرد على المحكمين — JEEM على مشروعي الحالي"
 ---
 
 # Rebuttal Strategy (jeem-rebuttal)

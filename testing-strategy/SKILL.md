@@ -7,18 +7,11 @@ description_zh: >-
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-description_ar: "إرشادات لكتابة اختبارات فعّالة في هذا المشروع."
-name_ar: "تصميم استراتيجية اختبار البرمجيات"
-category_name_ar: "أدوات المطوّرين"
 sort: 1
 examples_zh:
   - 帮我规划这个功能的测试策略
   - 这些改动该测哪些场景
   - 补一份测试计划
-examples_ar:
-  - "خطّط استراتيجية اختبار لهذه الميزة"
-  - "ما السيناريوهات التي يجب أن أختبرها لهذه التغييرات؟"
-  - "اكتب خطة اختبار"
 examples:
   - Plan a testing strategy for this feature
   - What scenarios should I test for these changes?

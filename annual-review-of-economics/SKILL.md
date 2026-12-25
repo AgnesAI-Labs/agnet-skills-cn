@@ -1,6 +1,5 @@
 ---
 name: "annual-review-of-economics"
-name_ar: "Annual Review of Economics"
 description: >-
   Use when targeting Annual Review of Economics or deciding whether a synthesis / review manuscript fits this venue. Encodes the journal's fit, framing, evidence bar, house style, the solicited/invited proposal route, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - annual
   - review
@@ -18,14 +16,10 @@ examples:
   - Use annual review of economics for this task
   - Help me apply annual review of economics to my current project
 name_zh: "《Annual Review of Economics》匹配"
-description_ar: "يُستخدم عند استهداف Annual Review of Economics أو تحديد ما إذا كانت مخطوطة تركيبية/مراجعة تناسب هذا المنبر. يضم معايير الملاءمة للمجلة والتأطير ومعيار الأدلة والأسلوب الداخلي ومسار المقترحات المطلوبة/المدعوة وإعادة التحقق الرسمية قبل التقديم واستدلالات الرفض المكتبي."
 description_zh: "综述类稿件该不该投 Annual Review of Economics？该刊发表邀稿性质的权威综述，为广泛专业读者综合经济学子领域现状，看重全面平衡的专家整合而非新实证结果。"
 examples_zh:
   - "我受邀写一篇行为经济学的领域综述，怎么符合 Annual Review of Economics 的定位"
   - "帮我判断这份经济学综述提案够不够权威全面，还是只是文献汇总"
-examples_ar:
-  - "استخدم Annual Review of Economics لهذه المهمة"
-  - "ساعدني في تطبيق Annual Review of Economics على مشروعي الحالي"
 ---
 
 # Annual Review of Economics (annual-review-of-economics)

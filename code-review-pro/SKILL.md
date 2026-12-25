@@ -1,6 +1,5 @@
 ---
 name: code-review-pro
-name_ar: "مراجعة كود احترافية"
 description: >-
   Performs a deep code review of files, modules, a diff, or a branch - finding
   security vulnerabilities (mapped to OWASP Top 10:2025), correctness bugs,
@@ -15,7 +14,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - code
   - review
@@ -24,15 +22,11 @@ examples:
   - Use code review pro for this task
   - Help me apply code review pro to my current project
 name_zh: "深度代码审查"
-description_ar: "يجري مراجعة عميقة للكود لملفات أو وحدات أو فروق أو فرع — يكتشف ثغرات الأمان (مربوطة بـ OWASP Top 10:2025)، وأخطاء الصحة، ومشكلات الأداء، ومشاكل قابلية الصيانة — ويعيد النتائج مرتبة حسب الخطورة مع الأدلة والإصلاحات الملموسة. استخدمه عندما يطلب المستخدم مراجعة أو تدقيقاً أو فحصاً سريعاً للكود، أو يسأل «هل هذا آمن»، «ما المشكلة في هذا»، «ابحث عن الأخطاء»، أو يريد فحصاً أمنياً أو أدائياً قبل الإصدار. لإضافة تعليقات على سطور طلب سحب في GitHub، استخدم git-pr-reviewer."
 description_zh: >-
   对文件、模块、diff 或分支做深度审查，发现安全漏洞（映射 OWASP Top 10:2025）、正确性 bug、性能和维护性问题，输出按严重程度排序并附证据与具体修复方案的发现。
 examples_zh:
   - "上线前帮我深度审查这个分支的 diff，重点看安全漏洞和性能问题"
   - "审计这几个 API 文件，找出可能的 SQL 注入和并发 bug"
-examples_ar:
-  - "استخدم مراجعة كود احترافية لهذه المهمة"
-  - "ساعدني في تطبيق مراجعة كود احترافية على مشروعي الحالي"
 ---
 
 # Code Review Pro

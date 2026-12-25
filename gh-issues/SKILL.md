@@ -1,23 +1,17 @@
 ---
 name: gh-issues
-name_ar: "معالجة قضايا GitHub"
 name_zh: "Issue 自动修复"
-description_ar: "أتمتة إصلاح القضايا إلى طلبات سحب أو معالجة ملاحظات المراجعة على تلك الطلبات باستخدام عمّال خلفيين."
 description: Automate issue-to-PR fixes or address review feedback on those PRs with background workers.
 description_zh: "用后台 worker 把 GitHub issue 自动转成修复 PR，或在其 PR 上处理评审意见：优先 gh CLI，高级命令缺字段时才用 gh api。要做 issue 到 PR 的自动化闭环时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Turn this issue into a fix PR"
   - "Address the review comments on that PR"
 examples_zh:
   - "把这个 issue 自动修成 PR"
   - "处理那个 PR 上的评审意见"
-examples_ar:
-  - "حوّل هذه القضية إلى طلب سحب للإصلاح"
-  - "عالج تعليقات المراجعة على ذلك الطلب"
 author: OpenClaw
 version: 1.0.0
 tags:

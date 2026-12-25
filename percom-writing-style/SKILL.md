@@ -1,6 +1,5 @@
 ---
 name: "percom-writing-style"
-name_ar: "أسلوب كتابة PerCom"
 description: >-
   Use when revising an IEEE PerCom paper for a pervasive-computing contribution on the first page, cross-subject claims stated precisely, a limitations section that argues rather than recites, evidence proportional to the claim, double-blind wording, and disciplined use of the tight IEEEtran 9-page budget.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - percom
   - style
@@ -17,14 +15,10 @@ examples:
   - Use percom writing style for this task
   - Help me apply percom writing style to my current project
 name_zh: "IEEE PerCom 写作风格"
-description_ar: "استخدمه عند مراجعة ورقة IEEE PerCom لمساهمة حوسبة شاملة في الصفحة الأولى، ومزاعم cross-subject مصوغة بدقة، وقسم قيود يحاجّ بدلاً من السرد، وأدلة متناسبة مع المزاعم، وصياغة مزدوجة التعمية، واستخدام منضبط لميزانية IEEEtran 9 صفحات الضيقة."
 description_zh: "按 IEEE PerCom 的写作要求修改论文：第一页就点明普适计算贡献，精确陈述跨被试主张，写出有论证而非罗列局限的局限性章节，让证据与主张成比例，保持双盲措辞并克制使用紧凑的 9 页篇幅。"
 examples_zh:
   - "审稿人说我的 PerCom 论文像普通机器学习论文，帮我在第一页突出普适计算贡献"
   - "帮我把 PerCom 论文的跨被试结论和局限性部分改得更准确克制"
-examples_ar:
-  - "استخدم أسلوب كتابة PerCom لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب كتابة PerCom على مشروعي الحالي"
 ---
 
 # PerCom Writing Style

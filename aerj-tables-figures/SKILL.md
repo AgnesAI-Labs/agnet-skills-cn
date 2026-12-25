@@ -1,6 +1,5 @@
 ---
 name: "aerj-tables-figures"
-name_ar: "جداول ورسوم AERJ"
 description: >-
   Use when building tables and figures for an American Educational Research Journal (AERJ) manuscript. Exhibits must be self-contained, accessible, and formatted to APA 7th edition, and they must be anonymized for masked review. Improves exhibits; it does not generate data.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - aerj
   - tables
@@ -18,14 +16,10 @@ examples:
   - Use aerj tables figures for this task
   - Help me apply aerj tables figures to my current project
 name_zh: "《American Educational Research Journal》图表规范"
-description_ar: "يُستخدم عند بناء الجداول والرسوم لمخطوطة American Educational Research Journal (AERJ). يجب أن تكون المعروضات مستقلة بذاتها وميسّرة الوصول ومنسّقة وفق APA الإصدار السابع، وأن تكون مجهولة الهوية للمراجعة المجهولة. يحسّن المعروضات؛ ولا يولّد البيانات."
 description_zh: "制作《American Educational Research Journal》（AERJ）中符合 APA 第 7 版且可独立阅读、无障碍的表格和图表，并在匿名评审下清除会暴露机构或数据来源的线索。"
 examples_zh:
   - "帮我把这张 AERJ 表格改成 APA 第七版格式并补全注释"
   - "审稿人说图表不清晰还带机构名，怎么改才既符合 APA 又不暴露身份？"
-examples_ar:
-  - "استخدم جداول ورسوم AERJ لهذه المهمة"
-  - "ساعدني في تطبيق جداول ورسوم AERJ على مشروعي الحالي"
 ---
 
 # Tables & Figures (aerj-tables-figures)

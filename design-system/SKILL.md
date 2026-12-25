@@ -1,23 +1,17 @@
 ---
 name: design-system
-name_ar: "نظام التصميم"
 name_zh: "设计系统建设"
-description_ar: "بناء أنظمة تصميم جاهزة للإنتاج بإمكانية الوصول والاستجابة والسمات ومجموعات المكوّنات والرموز. تكامل Figma وStorybook ومكتبات المكوّنات."
 description: アクセシビリティ、レスポンシブネス、テーマ設定、コンポーネント群、トークンを備えた本番環境対応デザインシステムの構築。Figma、Storybook、コンポーネントライブラリ統合。
 description_zh: "构建生产级设计系统：无障碍、响应式、主题、组件群与设计令牌，支持 Figma、Storybook 与组件库集成。初始化或扩展设计系统时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 examples:
   - "Bootstrap a design system for our product"
   - "Add design tokens and themes"
 examples_zh:
   - "为我们的产品搭一套设计系统"
   - "补上设计令牌和主题"
-examples_ar:
-  - "ابدأ نظام تصميم لمنتجنا"
-  - "أضف رموز التصميم والسمات"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

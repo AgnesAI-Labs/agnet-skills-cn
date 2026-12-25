@@ -1,6 +1,5 @@
 ---
 name: "spq-topic-selection"
-name_ar: "اختيار موضوع SPQ"
 description: >-
   Use when deciding whether a project fits Social Psychology Quarterly (SPQ) and whether to target an Article or a Note. SPQ is the leading journal of sociological social psychology, so the test is whether the work illuminates the link between social structure and the individual — not whether it is a clever psychology finding or a macro-sociology result. Helps frame the question; it does not collect data.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - spq
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use spq topic selection for this task
   - Help me apply spq topic selection to my current project
 name_zh: "《Social Psychology Quarterly》选题定位"
-description_ar: "استخدمه عند تقرير ما إذا كان مشروع يناسب Social Psychology Quarterly (SPQ) وما إذا كان يستهدف Article أو Note. SPQ هي المجلة الرائدة في علم النفس الاجتماعي السوسيولوجي، لذا الاختبار هو هل يضيء العمل الرابط بين البنية الاجتماعية والفرد — لا هل هو نتيجة نفسية بارعة أو نتيجة سوسيولوجية كلية. يساعد في تأطير السؤال؛ ولا يجمع بيانات."
 description_zh: "确认项目是否适合 SPQ 以及该投 Article 还是 Note：核心标准不是心理学上是否巧妙或宏观社会学是否重要，而是能否增进对社会结构与过程如何连接个体的理解，先筛选再投入。"
 examples_zh:
   - "帮我判断这个选题适不适合 SPQ，该投 Article 还是 Note"
   - "我的研究偏认知心理，帮我看看够不够 SPQ 要求的结构与个体联系"
-examples_ar:
-  - "استخدم اختيار موضوع SPQ لهذه المهمة"
-  - "ساعدني في تطبيق اختيار موضوع SPQ على مشروعي الحالي"
 ---
 
 # Topic Selection & Fit (spq-topic-selection)

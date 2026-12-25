@@ -1,6 +1,5 @@
 ---
 name: contract-review
-name_ar: "مراجعة العقود"
 description: >-
   Analyze contracts for risks, check completeness, and provide actionable
   recommendations. Use when a user asks to review a contract, check an agreement
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - contract
   - legal
@@ -24,15 +22,11 @@ examples:
   - Use contract review for this task
   - Help me apply contract review to my current project
 name_zh: "合同审查"
-description_ar: "حلّل العقود بحثاً عن المخاطر، وتحقّق من الاكتمال، وقدم توصيات قابلة للتنفيذ. استخدمه عندما يطلب مستخدم مراجعة عقد، أو فحص اتفاقية بحثاً عن علامات حمراء، أو تحليل شروط العقد، أو إيجاد بنود خطرة، أو مراجعة NDA، أو تقييم اتفاقية خدمة، أو تدقيق شروط عقد عمل. يدعم عقود العمل وNDAs واتفاقيات الخدمة وعقود الموردين."
 description_zh: >-
   分析合同中的风险、检查条款完整性并给出可执行的修改建议，支持劳动合同、NDA、服务协议和供应商合同等多种类型。
 examples_zh:
   - "帮我审查这份 SaaS 服务协议，看看有哪些风险条款"
   - "检查这份劳动合同的竞业限制和终止条款是否合理"
-examples_ar:
-  - "استخدم مراجعة العقود لهذه المهمة"
-  - "ساعدني في تطبيق مراجعة العقود على مشروعي الحالي"
 ---
 
 # Contract Review

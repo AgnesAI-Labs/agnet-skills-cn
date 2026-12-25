@@ -1,6 +1,5 @@
 ---
 name: "ieee-international-conference-on-software-analysis-evolution-and-reengineering"
-name_ar: "مؤتمر SANER"
 description: >-
   Use when targeting IEEE International Conference on Software Analysis, Evolution and Reengineering (SANER) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for software analysis.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ieee
   - international
@@ -22,14 +20,10 @@ examples:
   - Use ieee international conference on software analysis evolution and reengineering for this task
   - Help me apply ieee international conference on software analysis evolution and reengineering to my current project
 name_zh: "SANER 投稿适配"
-description_ar: "استخدمه عند الاستهداف لمؤتمر IEEE International Conference on Software Analysis, Evolution and Reengineering (SANER) أو عند تحديد ما إذا كانت مخطوطة علوم حاسوب تناسب هذه المنصة. يرمّز ملاءمة المؤتمر وتأطيره ومعيار الأدلة وفحوص دورة التقديم وموقف الرد ومخاطر الرفض المكتبي لتحليل البرمجيات."
 description_zh: "判断软件分析论文与 IEEE 软件分析、演化与再工程国际会议（SANER）的契合度，涵盖逆向工程、再工程、演化与代码智能，要求有实用工具证据和明确的再工程价值。"
 examples_zh:
   - "我的代码克隆检测工具论文投 SANER 合适吗？"
   - "按 SANER 的标准看看这篇再工程论文的工具评估还缺什么"
-examples_ar:
-  - "استخدم مؤتمر SANER لهذه المهمة"
-  - "ساعدني في تطبيق مؤتمر SANER على مشروعي الحالي"
 ---
 
 # IEEE International Conference on Software Analysis, Evolution and Reengineering (SANER)

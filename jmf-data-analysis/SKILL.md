@@ -1,6 +1,5 @@
 ---
 name: "jmf-data-analysis"
-name_ar: "تحليل البيانات — JMF"
 description: >-
   Use when executing and reporting the analysis for a Journal of Marriage and Family (JMF) manuscript so it survives expert double-blind review — honest uncertainty, robustness, attention to selection and non-independence, and correct handling of complex-survey, longitudinal, and dyadic data. Guides analysis norms; it does not fabricate results.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jmf
   - data
@@ -18,14 +16,10 @@ examples:
   - Use jmf data analysis for this task
   - Help me apply jmf data analysis to my current project
 name_zh: "《Journal of Marriage and Family》数据分析"
-description_ar: "استخدمها عند تنفيذ وتقرير التحليل لمخطوطة Journal of Marriage and Family (JMF) بحيث تصمد أمام المراجعة الخبيرة مزدوجة التعمية — عدم يقين صادق، ومتانة، وانتباه للاختيار وعدم الاستقلال، ومعالجة صحيحة لبيانات المسوح المعقدة والطولية والثنائية. توجّه معايير التحليل؛ ولا تختلق النتائج."
 description_zh: "梳理《Journal of Marriage and Family》（JMF）稿件的结果分析执行与报告规范，应对复杂抽样权重、面板流失、缺失值以及伴侣和家庭成员的非独立性，给出稳健性、选择检验与异质性分析，经得起方法学见长的双盲审稿人检验，不编造结果。"
 examples_zh:
   - "审稿人问夫妻双方数据不独立会不会影响标准误，JMF 稿子里该怎么补稳健性检验"
   - "我的追踪数据缺失严重，按《婚姻与家庭杂志》的标准该怎么报告和做选择检验？"
-examples_ar:
-  - "استخدم تحليل البيانات — JMF لهذه المهمة"
-  - "ساعدني في تطبيق تحليل البيانات — JMF على مشروعي الحالي"
 ---
 
 # Data Analysis (jmf-data-analysis)

@@ -1,6 +1,5 @@
 ---
 name: "jfqa-identification-strategy"
-name_ar: "استراتيجية التحديد — JFQA"
 description: >-
   Use when building a credible identification / research design for a Journal of Financial and Quantitative Analysis (JFQA) empirical finance paper — portfolio sorts and Fama-MacBeth, panel fixed effects, staggered DID on regulatory shocks, IV / natural experiments, RDD at thresholds, and event studies — with the inference finance referees demand. For theoretical submissions, pivot to assumptions, results, and proof exposition.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jfqa
   - identification
@@ -18,14 +16,10 @@ examples:
   - Use jfqa identification strategy for this task
   - Help me apply jfqa identification strategy to my current project
 name_zh: "《Journal of Financial and Quantitative Analysis》识别策略"
-description_ar: "استخدمها عند بناء تصميم تحديد/بحث موثوق لورقة تمويل تجريبية في Journal of Financial and Quantitative Analysis (JFQA) — فرز المحافظ وFama-MacBeth، والتأثيرات الثابتة في اللوحات، وDID المتدرج على صدمات تنظيمية، وIV/التجارب الطبيعية، وRDD عند العتبات، ودراسات الأحداث — مع الاستدلال الذي يطلبه محكمو التمويل. للتقديمات النظرية، انتقل إلى الافتراضات والنتائج وعرض البرهان."
 description_zh: "构建《Journal of Financial and Quantitative Analysis》（JFQA）实证金融论文的识别与研究设计：组合排序与 Fama-MacBeth、面板固定效应、交错 DID、工具变量、断点回归和事件研究，并配上该刊审稿人要求的推断方法。"
 examples_zh:
   - "我的 JFQA 稿子用组合排序，怎么论证这不是数据挖掘出来的溢价？"
   - "帮我设计一个基于监管冲击的交错 DID，并按 JFQA 要求说明推断稳健性"
-examples_ar:
-  - "استخدم استراتيجية التحديد — JFQA لهذه المهمة"
-  - "ساعدني في تطبيق استراتيجية التحديد — JFQA على مشروعي الحالي"
 ---
 
 # JFQA Identification Strategy (jfqa-identification-strategy)

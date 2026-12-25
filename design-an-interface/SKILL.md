@@ -1,6 +1,5 @@
 ---
 name: design-an-interface
-name_ar: "تصميم واجهة برمجية"
 description: >-
   Designs the public interface of a module before any implementation exists:
   writes the caller scenarios first, produces three candidates with genuinely
@@ -16,7 +15,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - api-design
   - interface-design
@@ -27,15 +25,11 @@ examples:
   - Use design an interface for this task
   - Help me apply design an interface to my current project
 name_zh: "模块接口设计"
-description_ar: "يصمّم الواجهة العامة لوحدة قبل وجود أي تنفيذ: يكتب سيناريوهات المستدعي أولًا، وينتج ثلاثة مرشحين بأشكال مختلفة جوهريًا، ويتحقق من الأنواع لكل منهم مقابل السيناريوهات، ويقيّمهم وفق معايير قابلة للقياس ويسجّل القرار. استخدمها عندما يقول شخص «design the API for this module» أو «what should this signature look like» أو «compare interface options» أو «this function is awkward to call» أو «show me alternatives before I build it»، أو عندما يكون على وشك إضافة وحدة أو نقطة دخول مكتبة أو نقطة نهاية أو أمر تعتمد عليه أكواد أخرى."
 description_zh: >-
   在写实现之前设计模块的公共接口：先写调用方场景，再给出三个形态差异明显的候选方案，逐个做类型检查和评分比较，并记录最终决策。
 examples_zh:
   - "帮我为这个通知模块设计 API，先对比几种不同的函数签名方案。"
   - "这个函数调用起来很别扭，帮我看看接口怎么重新设计更合理。"
-examples_ar:
-  - "استخدم تصميم واجهة برمجية لهذه المهمة"
-  - "ساعدني في تطبيق تصميم واجهة برمجية على مشروعي الحالي"
 ---
 
 # Design an Interface

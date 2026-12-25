@@ -1,6 +1,5 @@
 ---
 name: "conducting-memory-forensics-with-volatility"
-name_ar: "التحليل الجنائي للذاكرة باستخدام Volatility"
 description: >-
   'Performs memory forensics analysis using Volatility 3 to extract evidence of malware execution, process injection, network connections, and credential theft from RAM dumps captured during incident response. Covers memory acquisition, process analysis, DLL inspection, and malware detection. Activates for requests involving memory forensics, RAM analysis, Volatility framework, memory dump investigation, volatile evidence analysis, or live memory acquisition. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - memory
   - forensics
@@ -18,14 +16,10 @@ examples:
   - Use conducting memory forensics with volatility for this task
   - Help me apply conducting memory forensics with volatility to my current project
 name_zh: "Volatility 内存取证"
-description_ar: "يجري تحليلاً جنائياً للذاكرة باستخدام Volatility 3 لاستخراج أدلة تنفيذ البرمجيات الخبيثة وحقن العمليات واتصالات الشبكة وسرقة بيانات الاعتماد من تفريغات RAM الملتقطة أثناء الاستجابة للحوادث. يغطي اقتناء الذاكرة وتحليل العمليات وفحص DLL واكتشاف البرمجيات الخبيثة. يُفعّل للطلبات المتعلقة بالتحليل الجنائي للذاكرة، أو تحليل RAM، أو إطار Volatility، أو التحقيق في تفريغات الذاكرة، أو تحليل الأدلة المتطايرة، أو اقتناء الذاكرة الحية."
 description_zh: "使用 Volatility 3 对事件响应中采集的 RAM 镜像做内存取证，提取恶意软件执行、进程注入、网络连接和凭证窃取证据，覆盖内存采集、进程与 DLL 分析及恶意载荷检测。"
 examples_zh:
   - "拿这台的 WinPmem 内存镜像用 Volatility 3 查有没有进程注入和可疑网络连接"
   - "从这台机器的内存转储里提取恶意代码特征、DLL 列表和可能的口令哈希痕迹"
-examples_ar:
-  - "استخدم التحليل الجنائي للذاكرة باستخدام Volatility لهذه المهمة"
-  - "ساعدني في تطبيق التحليل الجنائي للذاكرة باستخدام Volatility على مشروعي الحالي"
 ---
 
 # Conducting Memory Forensics with Volatility

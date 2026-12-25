@@ -1,6 +1,5 @@
 ---
 name: "performing-wireless-network-penetration-test"
-name_ar: "اختبار اختراق الشبكات اللاسلكية"
 description: >-
   Execute a wireless network penetration test to assess WiFi security by capturing handshakes, cracking WPA2/WPA3 keys, detecting rogue access points, and testing wireless segmentation using Aircrack-ng and related tools.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - wireless
   - network
@@ -19,14 +17,10 @@ examples:
   - Use performing wireless network penetration test for this task
   - Help me apply performing wireless network penetration test to my current project
 name_zh: "WiFi 无线网络渗透测试"
-description_ar: "نفّذ اختبار اختراق للشبكة اللاسلكية لتقييم أمان WiFi بالتقاط المصافحات وتخمين مفاتيح WPA2/WPA3 واكتشاف نقاط الوصول المزيفة واختبار تقسيم الشبكة اللاسلكية باستخدام Aircrack-ng وأدوات ذات صلة."
 description_zh: "完整开展无线网络渗透测试，评估 WPA2-PSK、WPA2-Enterprise、WPA3-SAE 加密与认证，捕获握手破解密钥，检测流氓 AP 和客户端隔离情况并验证无线分段，也覆盖蓝牙与门户认证场景。"
 examples_zh:
   - "对办公楼的 WiFi 做一次全面渗透测试，包括握手抓包和流氓 AP 检测"
   - "这个企业无线用的是 WPA2-Enterprise，帮我评估认证机制和客户端隔离配置"
-examples_ar:
-  - "استخدم اختبار اختراق الشبكات اللاسلكية لهذه المهمة"
-  - "ساعدني في تطبيق اختبار اختراق الشبكات اللاسلكية على مشروعي الحالي"
 ---
 
 # Performing Wireless Network Penetration Test

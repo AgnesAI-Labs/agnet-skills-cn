@@ -1,6 +1,5 @@
 ---
 name: "demog-workflow"
-name_ar: "سير عمل الديموغرافيا"
 description: >-
   Use as the entry point for any Demography (PAA / Duke University Press) manuscript. Routes to the right Demography sub-skill based on where you are in the lifecycle and which article type (Research Article, Research Note, Commentary) fits. It dispatches; it does not draft content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - demog
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use demog workflow for this task
   - Help me apply demog workflow to my current project
 name_zh: "《Demography》项目流程"
-description_ar: "استخدمها كنقطة دخول لأي مخطوطة في Demography (PAA / Duke University Press). توجّه إلى المهارة الفرعية المناسبة في Demography حسب موقعك في دورة الحياة ونوع المقال الملائم (Research Article أو Research Note أو Commentary). توزّع المهام ولا تصوغ المحتوى."
 description_zh: "《Demography》投稿的总入口路由：先确认论文是否提出真正的人口科学问题（人口如何变化、为何变化及有何后果），再根据当前生命周期阶段和文章类型（Research Article、Research Note、Commentary）分派到对应的 demog-* 技能。"
 examples_zh:
   - "我刚完成一篇人口迁移论文，准备投 Demography，该从哪个环节开始？"
   - "帮我判断这篇文章在 Demography 里选 Article 还是 Note，然后告诉我下一步技能"
-examples_ar:
-  - "استخدم سير عمل الديموغرافيا لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل الديموغرافيا على مشروعي الحالي"
 ---
 
 # Demography Workflow Router (demog-workflow)

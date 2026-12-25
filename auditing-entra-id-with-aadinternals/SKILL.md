@@ -1,6 +1,5 @@
 ---
 name: "auditing-entra-id-with-aadinternals"
-name_ar: "تدقيق Entra ID بـ AADInternals"
 description: >-
   Drive the AADInternals PowerShell toolkit to perform Microsoft Entra ID tenant reconnaissance, access-token acquisition across Microsoft APIs, and federation/AD FS backdoor testing (Golden SAML, T1606.002) for defensive validation. Use during an authorized Entra ID/Microsoft 365 red-team assessment to map external attack surface or verify AD FS signing certs resist Golden SAML.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - entra
   - id
@@ -18,14 +16,10 @@ examples:
   - Use auditing entra id with aadinternals for this task
   - Help me apply auditing entra id with aadinternals to my current project
 name_zh: "AADInternals Entra ID 安全审计"
-description_ar: "يشغّل مجموعة أدوات AADInternals PowerShell لتنفيذ استطلاع مستأجر Microsoft Entra ID والحصول على رموز الوصول عبر واجهات Microsoft APIs واختبار الباب الخلفي للاتحاد/AD FS (Golden SAML، T1606.002) للتحقق الدفاعي. يُستخدم أثناء تقييم فريق أحمر مصرح به لـ Entra ID/Microsoft 365 لرسم سطح الهجوم الخارجي أو التحقق من مقاومة شهادات توقيع AD FS لـ Golden SAML."
 description_zh: "驱动 AADInternals PowerShell 工具包做 Microsoft Entra ID 租户侦察、跨 Microsoft API 的访问令牌获取以及联合身份/AD FS 后门测试（Golden SAML，T1606.002），用于授权红队测绘外部攻击面或验证 AD FS 签名证书抗风险能力。"
 examples_zh:
   - "用 AADInternals 做一次租户外部侦察，看看哪些用户允许邮件密码喷洒"
   - "测试我们的 AD FS 能否被 Golden SAML 伪造令牌，验证签名证书是否安全"
-examples_ar:
-  - "استخدم تدقيق Entra ID بـ AADInternals لهذه المهمة"
-  - "ساعدني في تطبيق تدقيق Entra ID بـ AADInternals على مشروعي الحالي"
 ---
 # Auditing Entra ID with AADInternals
 

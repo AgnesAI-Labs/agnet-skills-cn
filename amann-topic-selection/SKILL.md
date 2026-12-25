@@ -1,6 +1,5 @@
 ---
 name: "amann-topic-selection"
-name_ar: "اختيار الموضوع Annals"
 description: >-
   Use when judging whether a management/organization literature is an Academy of Management Annals (Annals)-scale review topic — mature, important, fragmented, and integrable into a new framework — rather than a narrow review. Decides fit and frames the review's animating problem; it does not gather the literature (amann-literature-synthesis) or write the proposal (amann-proposal-framing).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - amann
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use amann topic selection for this task
   - Help me apply amann topic selection to my current project
 name_zh: "《Academy of Management Annals》选题定位"
-description_ar: "يُستخدم عند الحكم على ما إذا كانت أدبيات الإدارة/التنظيم موضوع مراجعة بمقياس Academy of Management Annals (Annals) — ناضجة ومهمة ومجزأة وقابلة للدمج في إطار جديد — لا مراجعة ضيقة. يقرر الملاءمة ويؤطّر المشكلة المحرّكة للمراجعة؛ ولا يجمع الأدبيات (amann-literature-synthesis) أو يكتب المقترح (amann-proposal-framing)."
 description_zh: "某管理或组织文献是否够格成为管理学会年鉴规模的综述选题——成熟、重要、碎片化且能整合成新框架，而非狭窄的小综述？本技能帮助你做选题匹配并确定综述的核心问题。"
 examples_zh:
   - "我想做某个管理构念的综述，这个选题够不够 Annals 的体量和整合空间"
   - "我的领域太新太散，帮我判断该投 Annals 还是 Annual Review 或 AMR"
-examples_ar:
-  - "استخدم اختيار الموضوع Annals لهذه المهمة"
-  - "ساعدني في تطبيق اختيار الموضوع Annals على مشروعي الحالي"
 ---
 
 # Topic Selection for an Annals Review (amann-topic-selection)

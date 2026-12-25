@@ -1,6 +1,5 @@
 ---
 name: "humrel-theory-development"
-name_ar: "تطوير نظرية Human Relations"
 description: >-
   Use when building the theoretical engine for a Human Relations (HR) manuscript — mechanisms grounded in social theory, process vs. variance logic, constructs, and boundary conditions. Builds the argument; it does not choose methods or run analysis.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - humrel
   - theory
@@ -18,14 +16,10 @@ examples:
   - Use humrel theory development for this task
   - Help me apply humrel theory development to my current project
 name_zh: "《Human Relations》理论构建"
-description_ar: "استخدمه عند بناء المحرك النظري لمخطوطة في Human Relations (HR) — آليات مؤسسة في النظرية الاجتماعية، ومنطق العملية مقابل التباين، والبنى، والشروط الحدية. يبني الحجة؛ ولا يختار المناهج ولا يشغّل التحليل."
 description_zh: "为 Human Relations 稿件构建理论引擎：以社会理论为基础的社会机制、过程与方差逻辑、核心构念和边界条件，回应“理论太薄”“事后拼凑”等批评；不负责选择方法或分析。"
 examples_zh:
   - "我的 HR 稿子理论只是方框加箭头，没有社会机制，帮我重搭理论框架"
   - "Human Relations 审稿人说我把 resilience 当装饰词，帮我用社会理论重新论证这个概念"
-examples_ar:
-  - "استخدم تطوير نظرية Human Relations لهذه المهمة"
-  - "ساعدني في تطبيق تطوير نظرية Human Relations على مشروعي الحالي"
 ---
 
 # Theory Development (humrel-theory-development)

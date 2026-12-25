@@ -1,6 +1,5 @@
 ---
 name: "physical-review-b"
-name_ar: "Physical Review B"
 description: >-
   Use when targeting Physical Review B (PRB) or deciding whether a condensed matter or materials physics manuscript fits this APS archival venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - physical
   - review
@@ -17,14 +15,10 @@ examples:
   - Use physical review b for this task
   - Help me apply physical review b to my current project
 name_zh: "《Physical Review B》期刊匹配"
-description_ar: "استخدمه عند استهداف Physical Review B (PRB) أو تقرير ما إذا كانت مخطوطة في فيزياء المادة المكثفة أو فيزياء المواد تناسب هذه الجهة الأرشيفية من APS. يتضمن ملاءمة الدورية والتأطير ومعيار المنهجية والأدلة وأسلوب الدورية وإعادة الفحص الرسمي عند الإرسال وتقنيات الرفض المكتبي."
 description_zh: "判断凝聚态物理或材料物理稿件是否契合 APS 的 Physical Review B：覆盖强关联电子、拓扑相、半导体、磁性材料、超导、纳米体系等方向，梳理期刊定位、写法与证据要求及直接拒稿风险。"
 examples_zh:
   - "帮我看看这篇拓扑绝缘体论文适不适合投 Physical Review B"
   - "按 PRB 的体例和审稿期待检查我的凝聚态论文引言与结论"
-examples_ar:
-  - "استخدم Physical Review B لهذه المهمة"
-  - "ساعدني في تطبيق Physical Review B على مشروعي الحالي"
 ---
 
 # Physical Review B (physical-review-b)

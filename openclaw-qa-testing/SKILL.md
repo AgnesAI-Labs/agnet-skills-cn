@@ -1,23 +1,17 @@
 ---
 name: openclaw-qa-testing
-name_ar: "اختبارات ضمان الجودة في OpenClaw"
 name_zh: "OpenClaw QA 场景"
-description_ar: "شغّل سيناريوهات qa-lab وqa-channel في OpenClaw ومخرجاتها ومساراتها المباشرة وراقبها وصحّحها ووسّعها أو اشرحها."
 description: Run, watch, debug, extend, or explain OpenClaw qa-lab and qa-channel scenarios, artifacts, and live lanes.
 description_zh: "运行、观察、调试、扩展或解释 OpenClaw 的 qa-lab 与 qa-channel 场景、产物与真实通道，仅限仓库内 QA。要操作 QA 场景时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Run this qa-lab scenario"
   - "Explain what this qa-channel test proves"
 examples_zh:
   - "跑一下这个 qa-lab 场景"
   - "讲一下这个 qa-channel 测试验证了什么"
-examples_ar:
-  - "شغّل سيناريو qa-lab هذا"
-  - "اشرح ما يثبته اختبار qa-channel هذا"
 author: OpenClaw
 version: 1.0.0
 tags:

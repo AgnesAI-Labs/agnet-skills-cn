@@ -1,23 +1,17 @@
 ---
 name: azure-communication-callautomation-java
-name_ar: "Azure Call Automation (Java)"
 name_zh: "Azure 通话自动化 Java"
-description_ar: "يبني تدفقات أتمتة المكالمات باستخدام Azure Communication Services Call Automation Java SDK. يُستخدم عند تنفيذ أنظمة IVR وتوجيه المكالمات وتسجيلها والتعرف على DTMF وتحويل النص إلى كلام أو تدفقات مكالمات مدعومة بالذكاء الاصطناعي."
 description: Build call automation workflows with Azure Communication Services Call Automation Java SDK. Use when implementing IVR systems, call routing, call recording, DTMF recognition, text-to-speech, or AI-powered call flows.
 description_zh: "用 Azure Communication Services Call Automation Java SDK 构建服务端通话自动化工作流：IVR、呼叫路由、通话录音、DTMF 识别、文字转语音与 AI 通话流。做电话自动化时使用。"
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 examples:
   - "Build an IVR flow in Java"
   - "Add DTMF recognition and recording to calls"
 examples_zh:
   - "在 Java 里搭一个 IVR 话务流程"
   - "给通话加上按键识别和录音"
-examples_ar:
-  - "ابنِ تدفق IVR في Java"
-  - "أضف التعرف على DTMF والتسجيل للمكالمات"
 author: Microsoft
 version: 1.0.0
 tags:

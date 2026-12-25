@@ -1,6 +1,5 @@
 ---
 name: "jbes-tables-figures"
-name_ar: "الجداول والأشكال — JBES"
 description: >-
   Use when designing the simulation tables and figures for a Journal of Business & Economic Statistics (JBES) methods paper so size, power, coverage, and the empirical results are legible to both statisticians and applied economists. Improves exhibits; it does not change results.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jbes
   - tables
@@ -18,14 +16,10 @@ examples:
   - Use jbes tables figures for this task
   - Help me apply jbes tables figures to my current project
 name_zh: "《Journal of Business & Economic Statistics》图表制作"
-description_ar: "استخدمها عند تصميم جداول وأشكال المحاكاة لورقة منهجية في Journal of Business & Economic Statistics (JBES) بحيث تكون الحجم والطاقة والتغطية والنتائج التجريبية واضحة للإحصائيين والاقتصاديين التطبيقيين. تحسّن العروض؛ ولا تغيّر النتائج."
 description_zh: "设计《Journal of Business & Economic Statistics》（JBES）方法论文的模拟表和图表，使 size、power、coverage 与实证结果对统计学者和应用经济学家都清晰可读，并标明 DGP、样本量、重复次数与名义水平。"
 examples_zh:
   - "我的 JBES 模拟表格太密，帮我重排成能一眼看出 size 和 power 的表格"
   - "帮我检查 JBES 图表是否缺基线对比和置信带，并补全表注信息"
-examples_ar:
-  - "استخدم الجداول والأشكال — JBES لهذه المهمة"
-  - "ساعدني في تطبيق الجداول والأشكال — JBES على مشروعي الحالي"
 ---
 
 # Tables & Figures (jbes-tables-figures)

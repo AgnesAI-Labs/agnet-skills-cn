@@ -1,6 +1,5 @@
 ---
 name: "sigir-related-work"
-name_ar: "الأعمال ذات الصلة لـ SIGIR"
 description: >-
   Use when positioning a paper against the information-retrieval literature for SIGIR — tracing lineage through SIGIR/TOIS/TREC canon, contrasting mechanisms with the nearest recent SIGIR papers, avoiding venue misattribution (DPR is EMNLP, ANCE is ICLR, NCF is WWW), and handling arXiv-era concurrent work in a fast-moving field.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - sigir
   - related
@@ -18,14 +16,10 @@ examples:
   - Use sigir related work for this task
   - Help me apply sigir related work to my current project
 name_zh: "ACM SIGIR 相关工作"
-description_ar: "يُستخدم عند وضع ورقة في سياق أدبيات استرجاع المعلومات لـ SIGIR — تتبع خطوط التأثير عبر مرجع SIGIR/TOIS/TREC، ومقارنة الآليات بأقرب أوراق SIGIR الحديثة، وتجنب نسب الأوراق إلى المكان الخاطئ (DPR في EMNLP، وANCE في ICLR، وNCF في WWW)، والتعامل مع الأعمال المتزامنة في عصر arXiv في مجال سريع التغير."
 description_zh: "在信息检索文献中定位 SIGIR 投稿，梳理 SIGIR、TOIS、TREC 脉络，与最近的前人机制对比，避免把 DPR、ANCE、NCF 等论文的会议标错，并处理 arXiv 时代的同期工作。"
 examples_zh:
   - "这篇检索论文的相关工作该怎么梳理 SIGIR/TOIS/TREC 脉络？"
   - "帮我核对引用出处，别把 DPR 或 ANCE 的会议标错"
-examples_ar:
-  - "استخدم الأعمال ذات الصلة لـ SIGIR لهذه المهمة"
-  - "ساعدني في تطبيق الأعمال ذات الصلة لـ SIGIR على مشروعي الحالي"
 ---
 
 # SIGIR Related Work

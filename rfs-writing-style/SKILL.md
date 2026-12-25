@@ -1,6 +1,5 @@
 ---
 name: "rfs-writing-style"
-name_ar: "أسلوب الكتابة لـ RFS"
 description: >-
   Use as a late-stage polish when prose, contribution framing, or the abstract/introduction is the bottleneck for a The Review of Financial Studies (RFS) manuscript. Sharpens exposition; does NOT change the empirics, identification, or results.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - rfs
   - style
@@ -17,14 +15,10 @@ examples:
   - Use rfs writing style for this task
   - Help me apply rfs writing style to my current project
 name_zh: "《The Review of Financial Studies》写作风格"
-description_ar: "استخدمه كتحسين في مرحلة متأخرة عندما يكون الأسلوب أو تأطير المساهمة أو الملخص/المقدمة عنق الزجاجة في مخطوطة لمجلة The Review of Financial Studies (RFS). يشحذ العرض؛ ولا يغيّر التجريب أو التحديد أو النتائج."
 description_zh: "在识别、稳健性和图表都定型后，对《The Review of Financial Studies》（RFS）稿件做最终表达打磨：摘要与引言前两页把新问题和答案讲清楚，收紧过度保留的措辞与术语堆砌。"
 examples_zh:
   - "帮我打磨 RFS 摘要和引言，让新发现前两页就能看到"
   - "这篇 RFS 稿子写得又长又绕，帮我收紧表达"
-examples_ar:
-  - "استخدم أسلوب الكتابة لـ RFS لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب الكتابة لـ RFS على مشروعي الحالي"
 ---
 
 # Writing & Contribution Framing (rfs-writing-style)

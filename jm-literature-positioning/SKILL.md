@@ -1,6 +1,5 @@
 ---
 name: "jm-literature-positioning"
-name_ar: "تحديد الموقع في الأدبيات — JM"
 description: >-
   Use when positioning a Journal of Marketing (JM) manuscript in the literature — joining a substantive marketing conversation and defending against the "new-context replication" rejection. Positions the paper; it does not build the mechanism (jm-theory-development) or write the contribution statement (jm-contribution-framing).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jm
   - literature
@@ -18,14 +16,10 @@ examples:
   - Use jm literature positioning for this task
   - Help me apply jm literature positioning to my current project
 name_zh: "《Journal of Marketing》文献定位"
-description_ar: "استخدمها عند تحديد موقع مخطوطة Journal of Marketing (JM) في الأدبيات — الانضمام إلى حوار تسويقي جوهري والدفاع أمام رفض «تكرار السياق الجديد». تحدد موقع الورقة؛ ولا تبني الآلية (jm-theory-development) ولا تكتب بيان المساهمة (jm-contribution-framing)."
 description_zh: "将 JM 稿件接入实质性的营销学术对话，抵制只靠没人研究过 X 在 Y 情境的找空白式定位和新情境复制式拒稿理由。"
 examples_zh:
   - "我的引言现在是没有研究过这个空白式写法，帮我改成 JM 要求的实质性对话"
   - "审稿人说我们只是把已有发现应用到新情境，帮我重新定位文献和贡献"
-examples_ar:
-  - "استخدم تحديد الموقع في الأدبيات — JM لهذه المهمة"
-  - "ساعدني في تطبيق تحديد الموقع في الأدبيات — JM على مشروعي الحالي"
 ---
 
 # Literature Positioning (jm-literature-positioning)

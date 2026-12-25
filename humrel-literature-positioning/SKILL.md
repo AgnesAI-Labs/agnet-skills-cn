@@ -1,6 +1,5 @@
 ---
 name: "humrel-literature-positioning"
-name_ar: "تموضع أدبيات Human Relations"
 description: >-
   Use when staking a Human Relations (HR) manuscript's contribution against the relevant scholarly conversation and adjacent journals. Positions the paper; it does not develop the theory or run analysis.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - humrel
   - literature
@@ -18,14 +16,10 @@ examples:
   - Use humrel literature positioning for this task
   - Help me apply humrel literature positioning to my current project
 name_zh: "《Human Relations》文献定位"
-description_ar: "استخدمه عند تثبيت مساهمة مخطوطة في Human Relations (HR) مقابل المحادثة العلمية ذات الصلة والمجلات المجاورة. يضع الورقة؛ ولا يطور النظرية ولا يشغّل التحليل."
 description_zh: "为 Human Relations 稿件在相关学术对话与相邻期刊（Organization Studies、JMS、AMJ、Work, Employment and Society）之间确立贡献，把文献综述改写成有论证、能引出研究空缺的对话式定位；不负责发展理论或分析。"
 examples_zh:
   - "我的 Human Relations 稿件文献部分像带注释的书目，帮我重写成能立住贡献的对话"
   - "审稿人说这项研究 OS 或 JMS 也做过，帮我论证它为什么是 Human Relations 的论文"
-examples_ar:
-  - "استخدم تموضع أدبيات Human Relations لهذه المهمة"
-  - "ساعدني في تطبيق تموضع أدبيات Human Relations على مشروعي الحالي"
 ---
 
 # Literature Positioning (humrel-literature-positioning)

@@ -1,6 +1,5 @@
 ---
 name: "facct-writing-style"
-name_ar: "أسلوب كتابة FAccT"
 description: >-
   Use when revising an ACM FAccT paper so that a fairness/accountability/transparency contribution is legible on the first page to a mixed CS+law+social-science reviewer pool, claims are scoped to who is affected, limitations and harms are argued rather than recited, the interdisciplinary framing is native, and the acmart page budget and endmatter statements are used well.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - facct
   - style
@@ -17,14 +15,10 @@ examples:
   - Use facct writing style for this task
   - Help me apply facct writing style to my current project
 name_zh: "FAccT 写作规范"
-description_ar: "استخدم عند مراجعة ورقة ACM FAccT بحيث تكون مساهمة العدالة/المساءلة/الشفافية واضحة من الصفحة الأولى للجنة مراجعة مختلطة من علوم الحاسوب والقانون والعلوم الاجتماعية، مع تحديد نطاق الادعاءات بمن يتأثر، ومناقشة القيود والأضرار لا سردها، وتأطير متعدد التخصصات أصيل، واستخدام جيد لميزانية صفحات acmart وبيانات الخاتمة."
 description_zh: "修改 FAccT 论文，让公平、问责、透明贡献在跨计算机、法律与社会科学评审池面前一读即懂：标题页就点明受影响人群，把局限与危害论证而非罗列，合理使用 acmart 页数预算与尾注声明。"
 examples_zh:
   - "帮我把 FAccT 论文首页改成混合评审池一眼能懂的贡献陈述"
   - "我的局限性和危害部分像在念清单，怎么改成有论证的写法？"
-examples_ar:
-  - "استخدم أسلوب كتابة FAccT لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب كتابة FAccT على مشروعي الحالي"
 ---
 
 # FAccT Writing Style

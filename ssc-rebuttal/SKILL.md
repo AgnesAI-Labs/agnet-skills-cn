@@ -1,6 +1,5 @@
 ---
 name: "ssc-rebuttal"
-name_ar: "الرد على المحكّمين في 《中国社会科学》"
 description: >-
   Use when responding to external-review (外审) comments from 《中国社会科学》 (Social Sciences in China) — drafting a point-by-point response letter that defends or strengthens the original proposition, deepens theory and cross-disciplinary dialogue, and revises the manuscript before writing replies. Use after revising the text, not before.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ssc
   - rebuttal
@@ -17,14 +15,10 @@ examples:
   - Use ssc rebuttal for this task
   - Help me apply ssc rebuttal to my current project
 name_zh: "《中国社会科学》外审回复"
-description_ar: "استخدمه عند الرد على ملاحظات المراجعة الخارجية من 《中国社会科学》(Social Sciences in China) — صياغة خطاب رد نقطةً بنقطة يدافع عن القضية الأصلية أو يعزّزها، ويعمّق النظرية والحوار متعدد التخصصات، مع تنقيح المخطوطة قبل كتابة الردود. استخدمه بعد تنقيح النص، لا قبله."
 description_zh: "收到《中国社会科学》外审或编辑部修改意见后，先修订正文再撰写逐条回复信：对命题与理论质疑正面回应，深化理论对话与跨学科论证，并标明每处修改所在的章节段落与新增证据。"
 examples_zh:
   - "收到《中国社会科学》外审意见了，帮我按逐条模板写外审回复信"
   - "审稿人质疑我的命题过度外推，回复里该怎么收窄命题并说明修改位置"
-examples_ar:
-  - "استخدم الرد على المحكّمين في 《中国社会科学》 لهذه المهمة"
-  - "ساعدني في تطبيق الرد على المحكّمين في 《中国社会科学》 على مشروعي الحالي"
 ---
 
 # 外审回复（ssc-rebuttal）

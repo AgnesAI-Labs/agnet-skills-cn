@@ -1,6 +1,5 @@
 ---
 name: qwik
-name_ar: "Qwik"
 description: >-
   Qwik is a resumable web framework that delivers instant-loading applications
   by eliminating hydration. Use when building a Qwik City app: components,
@@ -12,7 +11,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - typescript
   - frontend
@@ -23,15 +21,11 @@ examples:
   - Use qwik for this task
   - Help me apply qwik to my current project
 name_zh: "Qwik 可恢复 Web 框架"
-description_ar: "Qwik إطار ويب قابل للاستئناف يقدم تطبيقات فورية التحميل بإلغاء الترطيب. استخدمها عند بناء تطبيق Qwik City: المكونات، والإشارات، ونماذج routeLoader$ وrouteAction$، والتخطيطات، والوسيطات، ومهايئات النشر، أو الاختيار بين Qwik 1.x ومرشح الإصدار 2.0."
 description_zh: >-
   Qwik 通过将应用状态序列化进 HTML 消除 hydration 实现即时加载，本技能覆盖 Qwik City 组件、signals、routeLoader$、表单 Action、布局、中间件与部署适配器。
 examples_zh:
   - "用 Qwik City 建一个带 routeLoader$ 数据加载的商品列表页"
   - "这个 Qwik 项目要部署到 Cloudflare Pages，怎么配置适配器"
-examples_ar:
-  - "استخدم Qwik لهذه المهمة"
-  - "ساعدني في تطبيق Qwik على مشروعي الحالي"
 ---
 
 # Qwik

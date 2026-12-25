@@ -1,6 +1,5 @@
 ---
 name: "er-reproducibility"
-name_ar: "قابلية تكرار ER"
 description: >-
   Use when organizing a reproducible research package (folder structure, master do-file, data availability statement) so empirical results survive 《经济研究》 referee scrutiny and录用后的扩展资料提交.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - er
   - reproducibility
@@ -17,14 +15,10 @@ examples:
   - Use er reproducibility for this task
   - Help me apply er reproducibility to my current project
 name_zh: "《经济研究》可复现研究包"
-description_ar: "استخدمها عند تنظيم حزمة بحث قابلة للتكرار (بنية المجلدات، وملف do الرئيسي، وبيان توافر البيانات) بحيث تصمد النتائج التجريبية أمام فحص محكّمي Economic Research Journal (ERJ) وتقديم المواد الإضافية بعد القبول."
 description_zh: "为《经济研究》实证稿件整理可复现研究包：标准目录结构（data/raw、code、output 分离）、00_master.do 一键运行、数据可得性声明与 README，确保审稿人和录用后扩展资料提交时结果能被重跑。"
 examples_zh:
   - "帮我按《经济研究》的要求把 Stata 脚本整理成带 master do-file 的可复现研究包"
   - "收到《经济研究》R&R，我要在干净环境里重跑三个月前的结果，帮我理顺目录和代码"
-examples_ar:
-  - "استخدم قابلية تكرار ER لهذه المهمة"
-  - "ساعدني في تطبيق قابلية تكرار ER على مشروعي الحالي"
 ---
 
 # 可复现研究包（er-reproducibility）

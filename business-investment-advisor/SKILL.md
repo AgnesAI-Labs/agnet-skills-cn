@@ -1,6 +1,5 @@
 ---
 name: business-investment-advisor
-name_ar: "مستشار الاستثمار التجاري"
 description: >-
   Use when deciding whether a capital expense is worth it (equipment, property,
   an acquisition, hiring, technology), or for ROI, IRR, NPV, payback, build vs
@@ -11,7 +10,6 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - business
   - investment
@@ -20,15 +18,11 @@ examples:
   - Use business investment advisor for this task
   - Help me apply business investment advisor to my current project
 name_zh: "企业投资回报评估"
-description_ar: "تُستخدم عند تقرير ما إذا كانت النفقات الرأسمالية تستحق (معدات، عقار، استحواذ، توظيف، تقنية)، أو لأجل ROI أو IRR أو NPV أو فترة الاسترداد أو build vs buy أو lease vs buy."
 description_zh: >-
   评估设备采购、房产、收购、招聘或技术投入等企业资本支出是否值得，计算 ROI、IRR、NPV 和回收期，并支持多方案对比及自建还是购买、租赁还是购置等决策分析。
 examples_zh:
   - "公司要花 50 万买一台新设备，帮我算一下 ROI 和回收期值不值得投"
   - "比较一下自建团队和采购现成方案，用 NPV 和 IRR 给出建议"
-examples_ar:
-  - "استخدم مستشار الاستثمار التجاري لهذه المهمة"
-  - "ساعدني في تطبيق مستشار الاستثمار التجاري على مشروعي الحالي"
 ---
 
 # Business Investment Advisor

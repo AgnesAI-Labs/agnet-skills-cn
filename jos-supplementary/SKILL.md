@@ -1,6 +1,5 @@
 ---
 name: "jos-supplementary"
-name_ar: "المواد التكميلية في JOS"
 description: >-
   当你要为投向《软件学报》(Journal of Software, JOS) 的稿件组织附录、补充材料与多媒体附件时使用。覆盖正文与附录的内容切分原则（决定录用的内容不得移出正文）、补充材料的类型与格式、多媒体/在线附件的引用方式、与可复现材料的关系、以及附录在评审与出版两阶段的不同处理，帮助你把《软件学报》(Journal of Software) 稿件的核心留在正文、把支撑细节稳妥地放进补充材料。
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jos
   - supplementary
@@ -17,14 +15,10 @@ examples:
   - Use jos supplementary for this task
   - Help me apply jos supplementary to my current project
 name_zh: "《软件学报》补充材料"
-description_ar: "استخدم هذه المهارة عند تنظيم الملاحق والمواد التكميلية والمرفقات متعددة الوسائط لمخطوطة مقدّمة إلى مجلة البرمجيات (Journal of Software، JOS). تغطي مبدأ تقسيم النص والملحق (لا يجوز نقل المحتوى الحاسم للقبول خارج النص)، وأنواع المواد التكميلية وصيغها، وطريقة إحالة المرفقات متعددة الوسائط/الإلكترونية، وعلاقتها بمواد التكرار، واختلاف معالجة الملحق في مرحلتي المراجعة والنشر."
 description_zh: "组织《软件学报》稿件的附录、补充材料与多媒体附件：判断哪些决定性内容必须留正文、哪些支撑细节可放附录或补充材料，规范补充材料类型格式和在线附件引用方式，并处理附录在评审与出版两阶段的不同处理。"
 examples_zh:
   - "我的《软件学报》论文正文太长，帮我把哪些推导和细节移到附录并写好引用"
   - "帮我为这篇软件论文组织补充材料，处理多媒体附件引用和可获取性说明"
-examples_ar:
-  - "استخدم المواد التكميلية في JOS لهذه المهمة"
-  - "ساعدني في تطبيق المواد التكميلية في JOS على مشروعي الحالي"
 ---
 
 # 《软件学报》附录与补充材料 (Journal of Software Supplementary)

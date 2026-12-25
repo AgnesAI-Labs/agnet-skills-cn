@@ -1,6 +1,5 @@
 ---
 name: "devpsych-submission"
-name_ar: "تقديم إلى Developmental Psychology"
 description: >-
   Use when running the final pre-submission preflight for Developmental Psychology (APA) via Editorial Manager — length-tier compliance, the abstract and Public Significance Statement, APA 7th + JARS reporting, masked-review anonymization, the data-availability statement, and preregistration/data DOIs. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - devpsych
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use devpsych submission for this task
   - Help me apply devpsych submission to my current project
 name_zh: "《Developmental Psychology》投稿检查"
-description_ar: "استخدمها عند إجراء الفحص النهائي قبل تقديم Developmental Psychology (APA) عبر Editorial Manager — الامتثال لفئة الطول، والملخص، وبيان الأهمية العامة، وإفصاح APA 7th + JARS، وإخفاء الهوية للمراجعة التعمية، وبيان توافر البيانات، ومعرّفات DOI للتسجيل المسبق/البيانات. فحوص نهائية ولا تصوغ المحتوى."
 description_zh: "通过 Editorial Manager 投递《Developmental Psychology》前的最终预检：核对长度等级、摘要与 Public Significance Statement、APA 第 7 版和 JARS 报告、匿名评审去标识、数据可用性声明以及预注册和数据 DOI，排查发展性主张、格式和透明度三类常见拒稿问题。"
 examples_zh:
   - "明天在 Editorial Manager 投 Developmental Psychology，帮我检查长度等级、匿名和 Public Significance Statement"
   - "帮我按 APA 第 7 版和 JARS 检查稿件并确认数据可用性声明和预注册 DOI"
-examples_ar:
-  - "استخدم تقديم إلى Developmental Psychology لهذه المهمة"
-  - "ساعدني في تطبيق تقديم إلى Developmental Psychology على مشروعي الحالي"
 ---
 
 # Submission Preflight (devpsych-submission)

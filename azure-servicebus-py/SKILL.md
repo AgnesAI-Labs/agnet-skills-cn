@@ -1,8 +1,6 @@
 ---
 name: azure-servicebus-py
-name_ar: "Azure Service Bus لـ Python"
 name_zh: "Service Bus Python"
-description_ar: "SDK الخاص بـ Azure Service Bus لمراسلة Python. تُستخدم لقوائم الانتظار والموضوعات والاشتراكات وأنماط المراسلة المؤسسية. المحفزات: «service bus»، «ServiceBusClient»، «queue»، «topic»، «subscription»، «message broker»."
 description: |-
   Azure Service Bus SDK for Python messaging. Use for queues, topics, subscriptions, and enterprise messaging patterns.
   Triggers: "service bus", "ServiceBusClient", "queue", "topic", "subscription", "message broker".
@@ -10,16 +8,12 @@ description_zh: "Azure Service Bus Python SDK：队列、主题、订阅与企�
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Send a message to our queue in Python"
   - "Consume from a topic subscription"
 examples_zh:
   - "在 Python 里往队列发一条消息"
   - "从主题订阅里消费消息"
-examples_ar:
-  - "أرسل رسالة إلى قائمة الانتظار لدينا في Python"
-  - "استهلك من اشتراك موضوع"
 author: Microsoft
 version: 1.0.0
 tags:

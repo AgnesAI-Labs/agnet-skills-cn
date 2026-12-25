@@ -1,6 +1,5 @@
 ---
 name: "fcr-writing-style"
-name_ar: "أسلوب كتابة FCR"
 description: >-
   Use when drafting or polishing a Field Crops Research (FCR) manuscript so it reads for a general agronomy/crop-science audience, follows FCR structure, and meets the format expectations (abstract <=400 words, 3-5 highlights of <=85 characters, grammatically sound English, concise results, a discussion that interprets rather than repeats). Tightens prose and format; it does not invent content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - fcr
   - style
@@ -17,14 +15,10 @@ examples:
   - Use fcr writing style for this task
   - Help me apply fcr writing style to my current project
 name_zh: "《Field Crops Research》写作风格"
-description_ar: "استخدم عند صياغة أو تنقيح مخطوطة Field Crops Research (FCR) بحيث تُقرأ لجمهور عام في الزراعة/علم المحاصيل، وتتبع بنية FCR، وتلبي توقعات التنسيق (ملخص <=400 كلمة، 3-5 أبرز بحد <=85 حرفاً، إنجليزية سليمة قواعدياً، نتائج موجزة، مناقشة تفسر لا تكرر). يشدّ النثر والتنسيق؛ ولا يختلق محتوى."
 description_zh: "按 Field Crops Research 的体例打磨稿件，使写法面向广泛的农学与作物科学读者：结构聚焦、方法完整、结果简洁、讨论重在解释而非复述，并满足摘要不超过 400 词、3–5 条 highlights 和英文语法要求。"
 examples_zh:
   - "帮我把这篇 FCR 稿件的讨论从重复结果改成有解释力的写法"
   - "按 Field Crops Research 的风格润色摘要和 highlights"
-examples_ar:
-  - "استخدم أسلوب كتابة FCR لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب كتابة FCR على مشروعي الحالي"
 ---
 
 # Writing Style (fcr-writing-style)

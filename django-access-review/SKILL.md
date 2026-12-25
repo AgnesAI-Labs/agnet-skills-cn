@@ -1,23 +1,17 @@
 ---
 name: django-access-review
-name_ar: "مراجعة وصول Django"
 name_zh: "Django 越权审查"
-description_ar: "مراجعة أمان التحكم في الوصول وIDOR في Django. استخدمها عند مراجعة عروض Django، أو DRF viewsets، أو استعلامات ORM، أو أي كود Python/Django يتعامل مع تفويض المستخدم. كلمات التفعيل: «IDOR»، «access control»، «authorization»، «Django permissions»، «object permissions»، «tenant isolation»، «broken access»."
 description: "Django access control and IDOR security review. Use when reviewing Django views, DRF viewsets, ORM queries, or any Python/Django code handling user authorization. Trigger keywords: \"IDOR\", \"access control\", \"authorization\", \"Django permissions\", \"object permissions\", \"tenant isolation\", \"broken access\"."
 description_zh: "Django 访问控制与 IDOR 安全审查：审 Django 视图、DRF viewset、ORM 查询等处理用户授权的代码，检查对象级权限与租户隔离。提到 IDOR、越权、权限审查时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Check these viewsets for IDOR"
   - "Review tenant isolation in our ORM queries"
 examples_zh:
   - "检查这些 viewset 有没有越权漏洞"
   - "审查一下 ORM 查询的租户隔离"
-examples_ar:
-  - "تحقق من هذه الـ viewsets بحثًا عن IDOR"
-  - "راجع عزل المستأجرين في استعلامات ORM لدينا"
 author: Sentry
 version: 1.0.0
 tags:

@@ -1,6 +1,5 @@
 ---
 name: "implementing-aws-iam-permission-boundaries"
-name_ar: "تنفيذ حدود أذونات AWS IAM"
 description: >-
   Configures AWS IAM permission boundaries that cap the maximum permissions an identity-based policy can grant to a user or role, so effective permissions are the intersection of the identity policy and the boundary even if the policy grants AdministratorAccess. Use when letting security teams delegate IAM role and policy creation to developers for self-service while enforcing least-privilege ceilings and preventing privilege escalation.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - aws
   - iam
@@ -19,14 +17,10 @@ examples:
   - Use implementing aws iam permission boundaries for this task
   - Help me apply implementing aws iam permission boundaries to my current project
 name_zh: "AWS IAM 权限边界配置"
-description_ar: "يهيئ حدود أذونات AWS IAM التي تحدد سقف الأذونات القصوى التي يمكن لسياسة مقترنة بالهوية منحها لمستخدم أو دور، بحيث تكون الأذونات الفعلية تقاطع سياسة الهوية والحد حتى لو منحت السياسة AdministratorAccess. استخدمه عند تمكين فرق الأمن من تفويض إنشاء أدوار وسياسات IAM للمطورين للخدمة الذاتية مع فرض حدود أقل الامتيازات ومنع تصعيد الأذونات."
 description_zh: "配置 AWS IAM 权限边界来限定身份策略可授予的最大权限，使最终有效权限为身份策略与边界的交集，即使策略给了 AdministratorAccess 也不会越界，便于安全团队把角色和策略创建下放给开发者自助的同时守住最小权限。"
 examples_zh:
   - "给开发者自助建角色的权限加一个 permission boundary，防止他们给自己开出管理员权限"
   - "检查这个 IAM Role 的权限边界和身份策略交集，确认实际有效权限没有越权"
-examples_ar:
-  - "استخدم تنفيذ حدود أذونات AWS IAM لهذه المهمة"
-  - "ساعدني في تطبيق تنفيذ حدود أذونات AWS IAM على مشروعي الحالي"
 ---
 
 # Implementing AWS IAM Permission Boundaries

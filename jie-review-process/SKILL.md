@@ -1,6 +1,5 @@
 ---
 name: "jie-review-process"
-name_ar: "عملية المراجعة — JIE"
 description: >-
   Use to understand how editorial handling and refereeing work at the Journal of International Economics (JIE) — the regular/short/PRP submission types, the Prior Review Process expedite option that carries decision letters and referee reports from AER/Econometrica/JPE/QJE/REStud, desk-reject odds, and (Co-)Editor routing between trade and international macro/finance. Sets expectations; it does not draft content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jie
   - review
@@ -18,14 +16,10 @@ examples:
   - Use jie review process for this task
   - Help me apply jie review process to my current project
 name_zh: "《Journal of International Economics》审稿流程"
-description_ar: "استخدمها لفهم كيفية التعامل التحريري والتحكيم في Journal of International Economics (JIE) — أنواع التقديم العادي/القصير/PRP، وخيار عملية المراجعة المسبقة (Prior Review Process) الذي يحمل خطابات القرار وتقارير المحكمين من AER/Econometrica/JPE/QJE/REStud، واحتمالات الرفض المكتبي، وتوجيه (المحررين المشاركين) بين التجارة والاقتصاد الكلي/التمويل الدولي. تضبط التوقعات؛ ولا تصوغ المحتوى."
 description_zh: "解释 JIE 的编辑处理与审稿机制：常规、短文和 Prior Review Process 投稿类型，可携带 AER 等期刊审稿意见的加速通道，桌拒风险及贸易与宏观金融领域的编辑分流。"
 examples_zh:
   - "我手上有 REStud 的审稿意见，能用 JIE 的 Prior Review Process 加速吗"
   - "帮我了解 JIE 的桌拒概率和应该建议哪位编辑处理我的贸易论文"
-examples_ar:
-  - "استخدم عملية المراجعة — JIE لهذه المهمة"
-  - "ساعدني في تطبيق عملية المراجعة — JIE على مشروعي الحالي"
 ---
 
 # Review Process (jie-review-process)

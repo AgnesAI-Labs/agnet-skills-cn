@@ -1,6 +1,5 @@
 ---
 name: "telnyx-storage-curl"
-name_ar: "التخزين — REST API (curl)"
 description: >-
   Manage cloud storage buckets and objects using the S3-compatible Telnyx Storage API. This skill provides REST API (curl) examples.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - storage
@@ -18,14 +16,10 @@ examples:
   - Use telnyx storage curl for this task
   - Help me apply telnyx storage curl to my current project
 name_zh: "Telnyx 对象存储（cURL）"
-description_ar: "أدِر دلاء التخزين السحابي وكائناته باستخدام واجهة Telnyx Storage API المتوافقة مع S3. توفّر هذه المهارة أمثلة REST API (curl)."
 description_zh: "用 cURL 调用 Telnyx REST API 操作兼容 S3 的 Telnyx Storage API，创建和管理云存储桶（bucket）与对象（object），以 Bearer API Key 鉴权并处理 429/422/401 响应。"
 examples_zh:
   - "用 cURL 调用 REST API 创建 Telnyx 对象存储桶并上传一个文件对象"
   - "用 cURL 调 REST API，列出存储桶里的对象并生成下载链接"
-examples_ar:
-  - "استخدم التخزين — REST API (curl) لهذه المهمة"
-  - "ساعدني في تطبيق التخزين — REST API (curl) على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

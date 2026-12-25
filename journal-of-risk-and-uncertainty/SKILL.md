@@ -1,6 +1,5 @@
 ---
 name: "journal-of-risk-and-uncertainty"
-name_ar: "دليل التقديم إلى مجلة المخاطر وعدم اليقين (JRU)"
 description: >-
   Use when targeting Journal of Risk and Uncertainty (JRU) or deciding whether a decision-under-risk manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - risk
@@ -18,14 +16,10 @@ examples:
   - Use journal of risk and uncertainty for this task
   - Help me apply journal of risk and uncertainty to my current project
 name_zh: "《Journal of Risk and Uncertainty》期刊匹配"
-description_ar: "استخدم هذه المهارة عند استهداف مجلة المخاطر وعدم اليقين (JRU) أو عند تحديد ما إذا كانت مخطوطة في القرار تحت المخاطر تناسب هذه المجلة. تضمّن ملاءمة المجلة، وصياغة الإطار، ومعيار المنهج والأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، ومبادئ الرفض المكتبي."
 description_zh: "评估风险与不确定性决策研究是否契合 Journal of Risk and Uncertainty，内容横跨期望效用及其替代、模糊性、行为决策理论和生命健康风险评估，看重对风险选择建模或测量的推进，并给出投稿定位与检查建议。"
 examples_zh:
   - "这篇模糊性与风险偏好的实验稿适合投 Journal of Risk and Uncertainty 吗？"
   - "投 JRU 前检查对风险选择模型的推进和理论贡献"
-examples_ar:
-  - "استخدم دليل التقديم إلى مجلة المخاطر وعدم اليقين (JRU) لهذه المهمة"
-  - "ساعدني في تطبيق دليل التقديم إلى مجلة المخاطر وعدم اليقين (JRU) على مشروعي الحالي"
 ---
 
 # Journal of Risk and Uncertainty (journal-of-risk-and-uncertainty)

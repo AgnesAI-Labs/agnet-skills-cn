@@ -1,6 +1,5 @@
 ---
 name: gcp-firestore
-name_ar: "Firestore على Google Cloud"
 description: |-
   Build real-time applications with Google Cloud Firestore. Model data with
   collections and documents, execute queries with composite indexes, set up
@@ -12,7 +11,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - gcp
   - firestore
@@ -23,15 +21,11 @@ examples:
   - Use gcp firestore for this task
   - Help me apply gcp firestore to my current project
 name_zh: "Firestore 实时数据库"
-description_ar: "بناء تطبيقات فورية باستخدام Google Cloud Firestore. نمذجة البيانات بالمجموعات والمستندات، وتنفيذ الاستعلامات بفهارس مركبة، وإعداد مستمعين فوريين للتحديثات الحية، وتمكين الثبات دون اتصال، وكتابة قواعد الأمان للتحكم في وصول العملاء."
 description_zh: >-
   使用 Google Cloud Firestore 构建实时应用，包括集合与文档建模、复合索引查询、实时监听、离线持久化和客户端安全规则。
 examples_zh:
   - "给这个聊天应用设计 Firestore 集合结构并写好安全规则"
   - "帮我写一个监听订单文档变化的实时更新代码，支持离线缓存"
-examples_ar:
-  - "استخدم Firestore على Google Cloud لهذه المهمة"
-  - "ساعدني في تطبيق Firestore على Google Cloud على مشروعي الحالي"
 ---
 
 # GCP Firestore

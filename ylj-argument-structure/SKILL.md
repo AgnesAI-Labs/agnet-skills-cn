@@ -1,6 +1,5 @@
 ---
 name: "ylj-argument-structure"
-name_ar: "بنية الحجة في The Yale Law Journal"
 description: >-
   Use when organizing the Parts of a The Yale Law Journal (YLJ) article into a doctrine→theory→normative arc. It sequences the argument and pressure-tests counterarguments; it does not polish prose (use ylj-writing-style) or format citations (use ylj-sources-and-bluebook).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ylj
   - argument
@@ -18,14 +16,10 @@ examples:
   - Use ylj argument structure for this task
   - Help me apply ylj argument structure to my current project
 name_zh: "《The Yale Law Journal》论证结构"
-description_ar: "يُستخدم عند تنظيم أجزاء مقال في The Yale Law Journal (YLJ) في قوس عقيدة→نظرية→معيارية. يرتّب الحجة ويختبر الحجج المضادة ضغطًا؛ ولا يصقل النثر (استخدم ylj-writing-style) ولا ينسّق الاستشهادات (استخدم ylj-sources-and-bluebook)."
 description_zh: "把《The Yale Law Journal》（YLJ）文章的各个部分组织成学说到理论再到规范的论证弧线：先展示法律实然及断裂，再用理论框架解释，最后提出规范主张，并压测反方论点。"
 examples_zh:
   - "我的耶鲁法律杂志文章第三部分很突兀，帮我按学说、理论、规范的弧线重排结构"
   - "帮我压测这篇 YLJ 文章有没有没回应的反方论点"
-examples_ar:
-  - "استخدم بنية الحجة في The Yale Law Journal لهذه المهمة"
-  - "ساعدني في تطبيق بنية الحجة في The Yale Law Journal على مشروعي الحالي"
 ---
 
 # Argument Structure (ylj-argument-structure)

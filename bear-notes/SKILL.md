@@ -1,23 +1,17 @@
 ---
 name: bear-notes
-name_ar: "ملاحظات Bear"
 name_zh: "Bear 笔记"
-description_ar: "إنشاء ملاحظات Bear والبحث فيها وإدارتها عبر grizzly CLI."
 description: Create, search, and manage Bear notes via grizzly CLI.
 description_zh: "在 macOS 上通过 grizzly CLI 创建、搜索和管理 Bear 笔记。需要用终端操作 Bear 笔记时使用。"
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 examples:
   - "Create a Bear note for this idea"
   - "Search my Bear notes for the API design"
 examples_zh:
   - "把的想法记到 Bear 里"
   - "在 Bear 笔记里搜一下 API 设计"
-examples_ar:
-  - "أنشئ ملاحظة Bear لهذه الفكرة"
-  - "ابحث في ملاحظات Bear عن تصميم API"
 author: OpenClaw
 version: 1.0.0
 tags:

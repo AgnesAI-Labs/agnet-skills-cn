@@ -1,6 +1,5 @@
 ---
 name: finetuning
-name_ar: "الضبط الدقيق للنماذج"
 description: >-
   Fine-tune models on Microsoft Foundry using SFT (supervised), DPO
   (preference), or RFT (reinforcement with graders). Covers dataset preparation,
@@ -16,22 +15,17 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - finetuning
 examples:
   - Use finetuning for this task
   - Help me apply finetuning to my current project
 name_zh: "Microsoft Foundry 模型微调"
-description_ar: "الضبط الدقيق للنماذج على Microsoft Foundry باستخدام SFT (المُشرف) أو DPO (التفضيل) أو RFT (التعزيز بالمقيّمين). يغطي إعداد مجموعات البيانات وتقديم مهام التدريب والنشر والتقييم. استخدمه لـ: الضبط الدقيق، SFT، DPO، RFT، بيانات التدريب، المقيّم، التقطير، نموذج مضبوط، مهمة تدريب، رفع ملفات كبيرة، معايرة المقيّم، نشر نموذج مضبوط، تقييم نموذج مضبوط. لا تستخدمه لـ: نشر النماذج العام دون ضبط دقيق (استخدم deploy-model)، إنشاء الوكلاء (استخدم agents)، تحسين الموجهات دون تدريب (استخدم prompt-optimizer)."
 description_zh: >-
   在 Microsoft Foundry 上用 SFT 监督微调、DPO 偏好优化或带评分器的 RFT 强化学习微调模型，覆盖训练数据准备、训练任务提交与监控、评分器校准、模型部署和效果评估。
 examples_zh:
   - "帮我在 Microsoft Foundry 上准备 SFT 训练数据并提交微调任务"
   - "微调好的模型要怎么部署和评估，给我一套完整流程"
-examples_ar:
-  - "استخدم الضبط الدقيق للنماذج لهذه المهمة"
-  - "ساعدني في تطبيق الضبط الدقيق للنماذج على مشروعي الحالي"
 ---
 
 # Fine-Tuning on Microsoft Foundry

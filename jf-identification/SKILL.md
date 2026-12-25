@@ -1,6 +1,5 @@
 ---
 name: "jf-identification"
-name_ar: "التحديد — JF"
 description: >-
   Use when the causal-identification strategy is the bottleneck for a corporate / empirical The Journal of Finance (JF) manuscript — natural experiments, IV, DID, RDD. Stress-tests the design; for asset-pricing tests use jf-empirical-design.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jf
   - identification
@@ -17,14 +15,10 @@ examples:
   - Use jf identification for this task
   - Help me apply jf identification to my current project
 name_zh: "《The Journal of Finance》因果识别"
-description_ar: "استخدمها عندما تكون استراتيجية التحديد السببي هي العقبة لمخطوطة شركات/تجريبية في The Journal of Finance (JF) — التجارب الطبيعية، وIV، وDID، وRDD. تختبر التصميم؛ لاختبارات تسعير الأصول استخدم jf-empirical-design."
 description_zh: "当《The Journal of Finance》公司金融或实证论文的因果识别成为瓶颈时，审视自然实验、工具变量、DID 和 RDD 设计，回应排他性约束与平行趋势等主要质疑。"
 examples_zh:
   - "我的公司金融论文用了 DID，帮我按 JF 的标准做识别压力测试"
   - "审稿人攻击我的工具变量排他性，帮我设计应对与替代识别"
-examples_ar:
-  - "استخدم التحديد — JF لهذه المهمة"
-  - "ساعدني في تطبيق التحديد — JF على مشروعي الحالي"
 ---
 
 # Causal Identification (jf-identification)

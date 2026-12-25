@@ -1,6 +1,5 @@
 ---
 name: "jm-submission"
-name_ar: "التقديم — JM"
 description: >-
   Use when running the final pre-submission preflight for a Journal of Marketing (JM) manuscript — the ScholarOne (Sage Track) portal, double-anonymized formatting, the 50-page inclusive limit, exact-statistic reporting, the Data Availability Statement, and the JM Dataverse plan. Checks readiness to submit; it does not handle the post-decision response (jm-rebuttal).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jm
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use jm submission for this task
   - Help me apply jm submission to my current project
 name_zh: "《Journal of Marketing》投稿检查"
-description_ar: "استخدمها عند إجراء الفحص النهائي قبل التقديم لمخطوطة Journal of Marketing (JM) — بوابة ScholarOne (Sage Track)، والتنسيق مزدوج التعمية، وحد 50 صفحة الشامل، وتقرير الإحصاءات الدقيق، وبيان توفر البيانات، وخطة JM Dataverse. تفحص جاهزية التقديم؛ ولا تدير الرد بعد القرار (jm-rebuttal)."
 description_zh: "在 ScholarOne（Sage Track）上做 JM 投稿前检查：双盲格式、含图表 50 页上限、精确统计量报告、数据可用性声明和 JM Dataverse 计划。"
 examples_zh:
   - "这周要交 JM，帮我按 ScholarOne 要求检查双盲匿名、页数上限和统计报告"
   - "帮我核对 JM 投稿的数据可用性声明和 JM Dataverse 计划是否齐备"
-examples_ar:
-  - "استخدم التقديم — JM لهذه المهمة"
-  - "ساعدني في تطبيق التقديم — JM على مشروعي الحالي"
 ---
 
 # Pre-Submission Preflight (jm-submission)

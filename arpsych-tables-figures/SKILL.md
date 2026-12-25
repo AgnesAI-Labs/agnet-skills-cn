@@ -1,6 +1,5 @@
 ---
 name: "arpsych-tables-figures"
-name_ar: "جداول وأشكال ARPsych"
 description: >-
   Use when designing the summary tables and conceptual figures for an Annual Review of Psychology (ARPsych) review — the who-found-what tables and the one framework diagram that carries the spine. Designs exhibits; it does not design the spine itself (arpsych-organizing-framework) or run a meta-analysis (arpsych-transparency-and-reproducibility).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - arpsych
   - tables
@@ -18,14 +16,10 @@ examples:
   - Use arpsych tables figures for this task
   - Help me apply arpsych tables figures to my current project
 name_zh: "《Annual Review of Psychology》图表制作"
-description_ar: "يُستخدم عند تصميم جداول الملخصات والأشكال المفاهيمية لمراجعة Annual Review of Psychology (ARPsych) — جداول «من وجد ماذا» ومخطط الإطار الواحد الذي يحمل العمود الفقري. يصمم المعروضات؛ ولا يصمم العمود الفقري نفسه (arpsych-organizing-framework) أو يجري تحليلًا تلويًا (arpsych-transparency-and-reproducibility)."
 description_zh: "为《Annual Review of Psychology》综述设计汇总表和概念图：把谁发现了什么做成一张表，并设计一张承载分析主干、读者愿意截图记住的标志性框架图，以及必要的元分析森林图或效应汇总图。"
 examples_zh:
   - "帮我为心理学年度评论的综述设计那张标志性的概念框架图"
   - "这篇心理学综述的 who-found-what 表列该怎么设才方便比较？"
-examples_ar:
-  - "استخدم جداول وأشكال ARPsych لهذه المهمة"
-  - "ساعدني في تطبيق جداول وأشكال ARPsych على مشروعي الحالي"
 ---
 
 # Tables & Figures — Exhibits That Carry the Spine (arpsych-tables-figures)

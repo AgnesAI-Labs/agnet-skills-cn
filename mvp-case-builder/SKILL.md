@@ -1,6 +1,5 @@
 ---
 name: mvp-case-builder
-name_ar: "باني حالة MVP"
 description: >-
   Construct statistical arguments for MVP/awards. Narrative framing, comparison
   to past winners, advanced metrics, counter-arguments.
@@ -10,7 +9,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - mvp
   - case
@@ -19,15 +17,11 @@ examples:
   - Use mvp case builder for this task
   - Help me apply mvp case builder to my current project
 name_zh: "MVP 奖项论证"
-description_ar: "ابنِ حججًا إحصائية لـ MVP/الجوائز. تأطير سردي، ومقارنة بالفائزين السابقين، ومقاييس متقدمة، وحجج مضادة."
 description_zh: >-
   为体育赛事 MVP 或各类奖项构建统计分析论证，包括叙事框架、与历届获奖者对比、高阶数据指标解释以及反驳对手观点的论据。
 examples_zh:
   - "帮我为这位球员写一份 MVP 论证，结合高阶数据和历届获奖者对比"
   - "反驳一下对手球迷的论点，用统计数据和叙事框架说明他为什么该拿 MVP"
-examples_ar:
-  - "استخدم باني حالة MVP لهذه المهمة"
-  - "ساعدني في تطبيق باني حالة MVP على مشروعي الحالي"
 ---
 
 # Mvp Case Builder

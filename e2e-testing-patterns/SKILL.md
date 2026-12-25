@@ -1,6 +1,5 @@
 ---
 name: e2e-testing-patterns
-name_ar: "أنماط اختبار E2E"
 description: >-
   Master end-to-end testing with Playwright and Cypress to build reliable test
   suites that catch bugs, improve confidence, and enable fast deployment. Use
@@ -12,7 +11,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - e2e
   - testing
@@ -21,15 +19,11 @@ examples:
   - Use e2e testing patterns for this task
   - Help me apply e2e testing patterns to my current project
 name_zh: "端到端测试模式"
-description_ar: "أتقن الاختبار الشامل باستخدام Playwright وCypress لبناء مجموعات اختبار موثوقة تكتشف الأخطاء، وتزيد الثقة، وتتيح نشرًا سريعًا. استخدمها عند تنفيذ اختبارات E2E، أو تنقيح اختبارات متذبذبة، أو تأسيس معايير الاختبار."
 description_zh: >-
   基于 Playwright 和 Cypress 编写可靠、可维护的端到端测试，覆盖测试金字塔、关键用户流程、常见陷阱和失败测试调试方法。
 examples_zh:
   - "帮我用 Playwright 给登录和结算流程写一套 E2E 测试"
   - "这个 Cypress 测试经常随机失败，帮我排查并改成稳定的写法"
-examples_ar:
-  - "استخدم أنماط اختبار E2E لهذه المهمة"
-  - "ساعدني في تطبيق أنماط اختبار E2E على مشروعي الحالي"
 ---
 
 # E2E Testing Patterns

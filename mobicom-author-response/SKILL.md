@@ -1,6 +1,5 @@
 ---
 name: "mobicom-author-response"
-name_ar: "رد المؤلف في MobiCom"
 description: >-
   Use when writing a MobiCom rebuttal after round-two reviews or executing a one-shot revision — triaging reviewer points by severity, fitting a factual, concession-honest rebuttal into its length limit, and turning a required-changes list into a change-highlighted revision with a change summary that the same reviewers can verify.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - mobicom
   - author
@@ -18,14 +16,10 @@ examples:
   - Use mobicom author response for this task
   - Help me apply mobicom author response to my current project
 name_zh: "MobiCom 审稿回复"
-description_ar: "استخدمه عند كتابة رد MobiCom بعد مراجعات الجولة الثانية أو تنفيذ مراجعة لمرة واحدة — فرز نقاط المراجعين حسب الشدة، ووضع رد واقعي وصريح التنازلات ضمن حد طوله، وتحويل قائمة التغييرات المطلوبة إلى مراجعة مبرزة للتغييرات مع ملخص تغييرات يستطيع المراجعون أنفسهم التحقق منه."
 description_zh: "MobiCom 第二轮评审结束后写审稿回复或执行 one-shot revision：按严重程度分诊审稿意见，在篇幅限制内写出基于事实、该承认就承认的回复，并把 required-changes 清单转成高亮改动和变更摘要供同一批审稿人核验。"
 examples_zh:
   - "MobiCom 第二轮意见出来了，帮我把审稿点按严重程度分诊并起草 rebuttal"
   - "要交 one-shot revision 了，帮我把 required changes 逐条落实并写变更摘要"
-examples_ar:
-  - "استخدم رد المؤلف في MobiCom لهذه المهمة"
-  - "ساعدني في تطبيق رد المؤلف في MobiCom على مشروعي الحالي"
 ---
 
 # MobiCom Author Response

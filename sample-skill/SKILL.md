@@ -1,6 +1,5 @@
 ---
 name: sample-text-processor
-name_ar: "معالج نصوص تجريبي"
 description: >-
   Reference BASIC-tier skill used as a fixture by skill-tester. Counts words and
   characters and applies basic text transformations. Use when validating
@@ -12,7 +11,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - sample
   - skill
@@ -20,15 +18,11 @@ examples:
   - Use sample text processor for this task
   - Help me apply sample text processor to my current project
 name_zh: "示例文本处理器"
-description_ar: "مهارة مرجعية بالمستوى الأساسي تُستخدم كعينة اختبار بواسطة skill-tester. تعدّ الكلمات والأحرف وتطبّق تحويلات نصية أساسية. يُستخدم عند التحقق من skill-tester نفسه أو عند الحاجة إلى تخطيط مهارة بسيط ومعروف الجودة للنسخ. ليست مهارة إنتاجية."
 description_zh: >-
   供 skill-tester 使用的参考级基础技能，演示计数单词字符和基础文本转换，用于验证技能测试工具或作为最小可用技能模板，不是生产技能。
 examples_zh:
   - "用示例文本处理器统计这段文字的字数和词数"
   - "把这个文本转成大写并输出 JSON 格式的统计结果"
-examples_ar:
-  - "استخدم معالج نصوص تجريبي لهذه المهمة"
-  - "ساعدني في تطبيق معالج نصوص تجريبي على مشروعي الحالي"
 ---
 
 # Sample Text Processor

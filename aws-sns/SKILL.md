@@ -1,6 +1,5 @@
 ---
 name: aws-sns
-name_ar: "Amazon SNS"
 description: >-
   Use Amazon SNS for pub/sub messaging and notifications. Create topics and
 
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 tags:
   - aws
   - sns
@@ -25,15 +23,11 @@ examples:
   - Use aws sns for this task
   - Help me apply aws sns to my current project
 name_zh: "Amazon SNS 消息通知"
-description_ar: "يُستخدم Amazon SNS لمراسلة النشر/الاشتراك والإشعارات. ينشئ المواضيع ويدير الاشتراكات عبر البروتوكولات (SQS وLambda وHTTP والبريد والرسائل النصية). يهيّئ تصفية الرسائل وإشعارات الدفع المحمولة وبنى التوزيع المتفرع."
 description_zh: >-
   使用 Amazon SNS 进行发布订阅消息和通知，创建主题与订阅、按属性过滤消息，并通过 SQS、Lambda、HTTP、邮件、短信或移动推送接收。
 examples_zh:
   - "帮我建一个 SNS 主题，把消息扇出到两个 SQS 队列"
   - "在 SNS 主题上配置消息过滤策略，只推送高优先级告警"
-examples_ar:
-  - "استخدم Amazon SNS لهذه المهمة"
-  - "ساعدني في تطبيق Amazon SNS على مشروعي الحالي"
 ---
 
 # AWS SNS

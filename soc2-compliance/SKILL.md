@@ -1,6 +1,5 @@
 ---
 name: soc2-compliance
-name_ar: "الامتثال لـ SOC 2"
 description: >-
   Use when the user asks to prepare for SOC 2 audits, map Trust Service
   Criteria, build control matrices, collect audit evidence, perform gap
@@ -11,7 +10,6 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - soc2
   - compliance
@@ -19,15 +17,11 @@ examples:
   - Use soc2 compliance for this task
   - Help me apply soc2 compliance to my current project
 name_zh: "SOC 2 合规"
-description_ar: "استخدمه عندما يطلب المستخدم التحضير لتدقيقات SOC 2، أو ربط معايير Trust Service Criteria، أو بناء مصفوفات الضوابط، أو جمع أدلة التدقيق، أو إجراء تحليل الفجوات، أو تقييم الجاهزية لـ SOC 2 Type I مقابل Type II."
 description_zh: >-
   为 SaaS 企业准备 SOC 2 Type I 和 Type II 审计，涵盖 Trust Service Criteria 映射、控制矩阵生成、证据收集、差距分析和审计就绪评估。
 examples_zh:
   - "帮我们 SaaS 产品梳理 SOC 2 的 Trust Service Criteria 范围"
   - "生成一份 SOC 2 控制矩阵，并做一次差距分析"
-examples_ar:
-  - "استخدم الامتثال لـ SOC 2 لهذه المهمة"
-  - "ساعدني في تطبيق الامتثال لـ SOC 2 على مشروعي الحالي"
 ---
 
 # SOC 2 Compliance

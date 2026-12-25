@@ -1,23 +1,17 @@
 ---
 name: churn-prevention
-name_ar: "منع التسرّب"
 name_zh: "流失挽留"
-description_ar: "تُستخدم عندما يريد المستخدم تقليل التسرّب، أو يسأل لماذا يلغي العملاء، أو هل يقدم خصمًا أم إيقافًا مؤقتًا: تدفقات الإلغاء، واستبيانات الخروج، وعروض الإنقاذ، ومتابعة المدفوعات الفاشلة (dunning). لرسائل الاستعادة، انظر emails. لشاشات الترقية داخل التطبيق، انظر paywalls."
 description: "When the user wants to reduce churn, or asks why customers cancel, whether to offer a discount or pause: cancellation flows, exit surveys, save offers, dunning and failed-payment recovery. For win-back emails, see emails. For in-app upgrade screens, see paywalls."
 description_zh: "减少主动流失（用户主动取消）与被动流失（扣款失败）：取消流程、退出调研、挽留报价、催缴与失败支付恢复。想降低流失率或讨论该不该给折扣时使用。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 examples:
   - "Why are our customers cancelling?"
   - "Design a save offer for the cancel flow"
 examples_zh:
   - "我们的客户为什么在退订？"
   - "为取消流程设计一个挽留优惠"
-examples_ar:
-  - "لماذا يلغي عملاؤنا؟"
-  - "صمّم عرض إنقاذ لتدفق الإلغاء"
 author: Corey Haines
 version: 2.0.7
 tags:

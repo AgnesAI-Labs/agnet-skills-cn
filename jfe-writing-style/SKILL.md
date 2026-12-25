@@ -1,6 +1,5 @@
 ---
 name: "jfe-writing-style"
-name_ar: "أسلوب الكتابة — JFE"
 description: >-
   Use when the prose of a Journal of Financial Economics (JFE) manuscript needs to reach the journal's register — precise, evidence-forward, and free of hedging or overclaiming. Polishes language and structure; it does not change the empirics or the contribution.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jfe
   - style
@@ -17,14 +15,10 @@ examples:
   - Use jfe writing style for this task
   - Help me apply jfe writing style to my current project
 name_zh: "《Journal of Financial Economics》写作规范"
-description_ar: "استخدمها عندما يحتاج نص مخطوطة Journal of Financial Economics (JFE) إلى بلوغ سجل المجلة — دقيق، ومدفوع بالأدلة، وخالٍ من التحفظات أو المبالغة. تصقل اللغة والبنية؛ ولا تغيّر التجريبيات أو المساهمة."
 description_zh: "让《Journal of Financial Economics》（JFE）稿件的文字达到该刊语域：精确、证据先行、少对冲、不过度宣称，每处论断都与证据校准，引言第一页就能看到贡献所在。"
 examples_zh:
   - "这句话写得太满，“proves”换成什么更符合 JFE 的克制风格？"
   - "帮我把引言改得贡献更醒目，去掉那些含糊的拖延段落"
-examples_ar:
-  - "استخدم أسلوب الكتابة — JFE لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب الكتابة — JFE على مشروعي الحالي"
 ---
 
 # Writing Style (jfe-writing-style)

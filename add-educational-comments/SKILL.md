@@ -1,8 +1,6 @@
 ---
 name: add-educational-comments
-name_ar: "إضافة تعليقات تعليمية"
 name_zh: 教学式注释
-description_ar: "يضيف تعليقات تعليمية إلى الملف المحدد، أو يطلب الملف المطلوب التعليق عليه إن لم يُقدَّم أحد."
 description: >-
   Add educational comments to the file specified, or prompt asking for file to
   comment if one is not provided.
@@ -11,15 +9,10 @@ description_zh: >-
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples_zh:
   - 给这个文件加些讲解注释
   - 这段代码注释写得通俗点
   - 这是教学用的，注释详细些
-examples_ar:
-  - "أضف تعليقات تعليمية إلى هذا الملف"
-  - "اشرح هذه الشيفرة ضمنيًا"
-  - "وثّق هذا للمتعلمين"
 examples:
   - Add educational comments to this file
   - Explain this code inline

@@ -1,6 +1,5 @@
 ---
 name: "ijoc-theory-development"
-name_ar: "تطوير نظرية IJOC"
 description: >-
   Use when the algorithm or model formulation, its correctness, and its theoretical guarantees are the bottleneck for an INFORMS Journal on Computing (IJOC) manuscript. Pins down formulation, complexity, and what the method provably does before experiments are finalized; it does not run the experiments.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ijoc
   - theory
@@ -18,14 +16,10 @@ examples:
   - Use ijoc theory development for this task
   - Help me apply ijoc theory development to my current project
 name_zh: "《INFORMS Journal on Computing》理论构建"
-description_ar: "استخدمه عندما تكون صياغة الخوارزمية أو النموذج وصحتها وضماناتها النظرية عنق الزجاجة لمخطوطة في INFORMS Journal on Computing (IJOC). يثبت الصياغة والتعقيد وما يفعله المنهج بشكل قابل للإثبات قبل إنهاء التجارب؛ ولا يشغّل التجارب."
 description_zh: "当 INFORMS Journal on Computing（IJOC）稿件的算法或模型表述、正确性和理论保证是瓶颈时，明确模型形式、复杂度和方法能证明什么，包括不变量、终止性、收敛性和近似比，不代跑实验。"
 examples_zh:
   - "审稿人要复杂度分析和正确性证明，帮我梳理 IJOC 这篇启发式方法的理论基础"
   - "我的整数规划模型表述对不对、割平面是否有效都还没论证，帮我检查"
-examples_ar:
-  - "استخدم تطوير نظرية IJOC لهذه المهمة"
-  - "ساعدني في تطبيق تطوير نظرية IJOC على مشروعي الحالي"
 ---
 
 # Algorithm & Model Formulation (ijoc-theory-development)

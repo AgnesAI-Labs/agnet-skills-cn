@@ -1,23 +1,17 @@
 ---
 name: sql-code-review
-name_ar: "مراجعة شيفرة SQL"
 name_zh: "SQL 代码评审"
-description_ar: "مساعد عالمي لمراجعة شيفرة SQL ينفّذ تحليلًا شاملًا للأمان وقابلية الصيانة وجودة الشيفرة عبر جميع قواعد بيانات SQL (MySQL وPostgreSQL وSQL Server وOracle). يركز على منع حقن SQL، والتحكم في الوصول، ومعايير الشيفرة، واكتشاف الأنماط المضادة. يكمّل موجّه تحسين SQL لتغطية تطوير شاملة."
 description: Universal SQL code review assistant that performs comprehensive security, maintainability, and code quality analysis across all SQL databases (MySQL, PostgreSQL, SQL Server, Oracle). Focuses on SQL injection prevention, access control, code standards, and anti-pattern detection. Complements SQL optimization prompt for complete development coverage.
 description_zh: "跨数据库（MySQL、PostgreSQL、SQL Server、Oracle）的 SQL 代码评审：SQL 注入防护、访问控制、代码标准与反模式识别，与优化助手互补。评审 SQL 时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 examples:
   - "Review this stored procedure for injection risks"
   - "Check access control in our SQL scripts"
 examples_zh:
   - "评审一下这个存储过程有没有注入风险"
   - "检查一下 SQL 脚本里的权限控制"
-examples_ar:
-  - "راجع هذا الإجراء المخزّن لمخاطر الحقن"
-  - "تحقّق من التحكم في الوصول في سكربتات SQL لدينا"
 author: GitHub
 version: 1.0.0
 tags:

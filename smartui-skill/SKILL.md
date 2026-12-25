@@ -1,6 +1,5 @@
 ---
 name: smartui-skill
-name_ar: "SmartUI للاختبار البصري"
 description: >-
   Sets up SmartUI visual regression testing on TestMu AI cloud and adds
   snapshots to existing tests: what to install, the browser and viewport config,
@@ -16,7 +15,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - smartui
   - skill
@@ -24,15 +22,11 @@ examples:
   - Use smartui skill for this task
   - Help me apply smartui skill to my current project
 name_zh: "SmartUI 视觉回归测试"
-description_ar: "يهيّئ اختبار الانحدار البصري SmartUI على سحابة TestMu AI ويضيف لقطات إلى الاختبارات الحالية: ما يجب تثبيته، وإعداد المتصفح ومنفذ العرض، وموضع استدعاء اللقطة، والأمر الذي يشغّلها. يعمل مع Playwright وSelenium وCypress وPuppeteer وWebdriverIO، أو مع قائمة عناوين URL خام دون شيفرة اختبار. استخدمه عندما يذكر المستخدم \"SmartUI\" أو \"visual regression\" أو \"screenshot comparison\" أو \"visual testing\". يُفعَّل عند: \"SmartUI\"، \"visual regression\"، \"screenshot comparison\"، \"pixel diff\"، \"visual testing LambdaTest\"، \"add a snapshot\"، \"set up SmartUI\"."
 description_zh: >-
   在 TestMu AI 云上配置 SmartUI 视觉回归测试，为 Playwright、Selenium、Cypress、Puppeteer 等现有测试添加截图快照，对比不同浏览器和视口下的像素差异。
 examples_zh:
   - "给现有的 Playwright 测试加上 SmartUI 截图快照，在多个视口下对比"
   - "帮我在 TestMu AI 上配置 SmartUI 视觉回归，并接进 CI 流水线"
-examples_ar:
-  - "استخدم SmartUI للاختبار البصري لهذه المهمة"
-  - "ساعدني في تطبيق SmartUI للاختبار البصري على مشروعي الحالي"
 ---
 
 # SmartUI Visual Regression Skill

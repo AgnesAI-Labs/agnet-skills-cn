@@ -1,6 +1,5 @@
 ---
 name: cal-com
-name_ar: "Cal.com"
 description: >-
   Cal.com is an open-source scheduling platform for booking pages, availability
   and calendar sync, with an embed, a REST API v2 and webhooks. Use when the
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 tags:
   - scheduling
   - calendar
@@ -25,15 +23,11 @@ examples:
   - Use cal com for this task
   - Help me apply cal com to my current project
 name_zh: "Cal.com 预约调度"
-description_ar: "Cal.com منصة جدولة مفتوحة المصدر لصفحات الحجز والتوافر ومزامنة التقويم، مع تضمين وREST API v2 وwebhooks. تُستخدم عندما يريد المستخدم إضافة أداة حجز إلى موقع React أو موقع عادي، أو إنشاء أنواع أحداث، أو سرد الفترات الحرة، أو إنشاء الحجوزات أو إلغاؤها أو إعادة جدولتها عبر Cal.com API، أو التحقق من webhooks الحجز، أو إعداد أحداث فريق round-robin، أو استضافة نسخة المجتمع (Cal.diy) ذاتيًا بـ Docker."
 description_zh: >-
   Cal.com 是开源预约调度平台，支持预约页面、可用时间和日历同步，提供 React 嵌入组件、REST API v2 和 webhook，可用于创建事件类型、查询空闲时段、管理预约和自托管社区版 Cal.diy。
 examples_zh:
   - "在定价页加一个 Cal.com 预约组件，用户点选时间就能约演示"
   - "用 Cal.com API v2 查询下周的空闲时段并创建一条预约"
-examples_ar:
-  - "استخدم Cal.com لهذه المهمة"
-  - "ساعدني في تطبيق Cal.com على مشروعي الحالي"
 ---
 
 # Cal.com — Scheduling Infrastructure

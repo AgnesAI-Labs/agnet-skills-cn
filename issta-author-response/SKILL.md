@@ -1,6 +1,5 @@
 ---
 name: "issta-author-response"
-name_ar: "ردّ المؤلفين في ISSTA"
 description: >-
   Use when drafting an ISSTA author response for the rebuttal window or planning a Major-Revision resubmission, covering evidence-anchored replies, the Accept/Major-Revision/Reject outcome model, converting reviewer asks into a revision ledger, anonymity in the response, and the difference between a rebuttal claim and a promised change.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - issta
   - author
@@ -18,14 +16,10 @@ examples:
   - Use issta author response for this task
   - Help me apply issta author response to my current project
 name_zh: "ISSTA 审稿回复"
-description_ar: "يُستخدم عند صياغة ردّ مؤلفي ISSTA لنافذة الردّ أو التخطيط لإعادة تقديم مراجعة كبرى، بما يغطي الردود المسنودة بالأدلة، ونموذج النتيجة Accept/Major-Revision/Reject، وتحويل طلبات المراجعين إلى سجل مراجعة، والحفاظ على التعمية في الردّ، والفرق بين ادعاء الردّ والتغيير الموعود."
 description_zh: "撰写 ISSTA 作者回复或规划大修再交：围绕技术可靠性和基线公平等影响决定的意见逐条回应，处理 Accept、Major Revision、Reject 三种结果，把审稿要求转化成分工明确的修订台账，保持回复匿名，并区分回复承诺与实际落实的修改。"
 examples_zh:
   - "ISSTA 第一轮给了 Major Revision，帮我按审稿意见列一份修订台账"
   - "这条审稿意见我只能在回复里解释、改不了，怎么措辞才不会被当成空头承诺？"
-examples_ar:
-  - "استخدم ردّ المؤلفين في ISSTA لهذه المهمة"
-  - "ساعدني في تطبيق ردّ المؤلفين في ISSTA على مشروعي الحالي"
 ---
 
 # ISSTA Author Response

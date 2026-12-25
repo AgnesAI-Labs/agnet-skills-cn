@@ -1,6 +1,5 @@
 ---
 name: threejs-asset-pipeline
-name_ar: "خط أصول Three.js"
 description: >-
   Shrinking glTF assets for three.js with gltf-transform: inspect, validate and
   optimize commands, Draco, meshopt and quantization, KTX2, WebP and AVIF
@@ -12,7 +11,6 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - threejs
   - asset
@@ -21,15 +19,11 @@ examples:
   - Use threejs asset pipeline for this task
   - Help me apply threejs asset pipeline to my current project
 name_zh: "Three.js 资产优化"
-description_ar: "تصغير أصول glTF لـ three.js باستخدام gltf-transform: أوامر inspect وvalidate وoptimize، وضغط Draco وmeshopt والتكميم، وأنسجة KTX2 وWebP وAVIF، وإعداد المُحمِّل الذي يحتاجه كل ناتج، وgltfjsx لـ React. يُستخدم عند ضغط النماذج ثلاثية الأبعاد أو تحسينها أو التحقق منها قبل تحميلها."
 description_zh: >-
   使用 gltf-transform 压缩和优化 three.js 的 glTF 资产，包括检查与校验、Draco、meshopt 和量化、KTX2、WebP、AVIF 纹理压缩、对应加载器配置以及 React 的 gltfjsx。
 examples_zh:
   - "帮我把这个 3D 模型用 gltf-transform 压缩，开启 Draco 和 WebP 纹理"
   - "优化这个 glb 文件前先 inspect 一下，看看体积主要花在哪"
-examples_ar:
-  - "استخدم خط أصول Three.js لهذه المهمة"
-  - "ساعدني في تطبيق خط أصول Three.js على مشروعي الحالي"
 ---
 
 # Three.js Asset Pipeline

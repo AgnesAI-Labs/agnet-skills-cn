@@ -1,6 +1,5 @@
 ---
 name: "asq-methods"
-name_ar: "مناهج ASQ"
 description: >-
   Use when choosing and justifying the research design for an Administrative Science Quarterly (ASQ) manuscript — qualitative (grounded-theory, ethnographic, historical) or quantitative — and setting the rigor bar. Designs the study; it does not run the analysis (see asq-data-analysis).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - asq
   - methods
@@ -17,14 +15,10 @@ examples:
   - Use asq methods for this task
   - Help me apply asq methods to my current project
 name_zh: "《Administrative Science Quarterly》研究设计"
-description_ar: "يُستخدم عند اختيار وتبرير تصميم البحث لمخطوطة Administrative Science Quarterly (ASQ) — نوعي (النظرية المجذرة والإثنوغرافيا والتاريخ) أو كمي — وتحديد معيار الصرامة. يصمم الدراسة؛ ولا يجري التحليل (انظر asq-data-analysis)."
 description_zh: "为 Administrative Science Quarterly 稿件选择并论证研究设计，比较定性（扎根理论、民族志、历史）与定量路线，并设定理论抽样、可信度保障、识别策略等方法严谨性标准。"
 examples_zh:
   - "我的 ASQ 研究该选定性还是定量设计，帮我论证研究设计的严谨性"
   - "定性研究被质疑缺乏理论抽样和可信度保障，ASQ 的要求是什么？"
-examples_ar:
-  - "استخدم مناهج ASQ لهذه المهمة"
-  - "ساعدني في تطبيق مناهج ASQ على مشروعي الحالي"
 ---
 
 # Methods & Research Design (asq-methods)

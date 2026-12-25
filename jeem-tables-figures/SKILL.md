@@ -1,6 +1,5 @@
 ---
 name: "jeem-tables-figures"
-name_ar: "الجداول والأشكال — JEEM"
 description: >-
   Use when the exhibits of a Journal of Environmental Economics and Management (JEEM) manuscript — regression tables, event-study plots, maps, WTP/demand-curve figures — do not yet show the environmental signal cleanly. Designs publication-grade exhibits in JEEM/Elsevier house style; it does not run the analysis (jeem-robustness) or write the prose (jeem-writing-style).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jeem
   - tables
@@ -18,14 +16,10 @@ examples:
   - Use jeem tables figures for this task
   - Help me apply jeem tables figures to my current project
 name_zh: "《Journal of Environmental Economics and Management》图表规范"
-description_ar: "استخدمها عندما لا تُظهر عروض مخطوطة Journal of Environmental Economics and Management (JEEM) — جداول الانحدار، ورسوم دراسات الأحداث، والخرائط، ورسوم WTP/منحنى الطلب — الإشارة البيئية بوضوح بعد. تصمم عروضًا بمستوى النشر بأسلوب JEEM/Elsevier؛ ولا تجري التحليل (jeem-robustness) ولا تكتب النص (jeem-writing-style)."
 description_zh: "用 JEEM/Elsevier 版式设计能直接讲出环境信号的图表：事件研究图、政策地图、RD 图、支付意愿密度和需求曲线等，善用地理与时间维度，让识别变化和福利量级一眼可见。"
 examples_zh:
   - "把这个政策的处理区域和对比区域画成 JEEM 风格的清晰地图"
   - "我的估值结果用事件研究图还是系数表更好？帮我按 JEEM 规范重做"
-examples_ar:
-  - "استخدم الجداول والأشكال — JEEM لهذه المهمة"
-  - "ساعدني في تطبيق الجداول والأشكال — JEEM على مشروعي الحالي"
 ---
 
 # Tables and Figures (jeem-tables-figures)

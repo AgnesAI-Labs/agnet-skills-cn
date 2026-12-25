@@ -1,6 +1,5 @@
 ---
 name: prd-writing
-name_ar: "كتابة وثيقة متطلبات المنتج"
 description: >-
   A method for writing a Product Requirements Document (PRD), a short spec that
   states the problem, success metrics, scope, user stories with acceptance
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 tags:
   - prd
   - requirements
@@ -24,15 +22,11 @@ examples:
   - Use prd writing for this task
   - Help me apply prd writing to my current project
 name_zh: "PRD 撰写"
-description_ar: "طريقة لكتابة وثيقة متطلبات المنتج (PRD)، وهي مواصفة قصيرة تذكر المشكلة ومقاييس النجاح والنطاق وقصص المستخدم مع معايير القبول والحالات الحدّية ومعايير الإطلاق دون فرض طريقة التنفيذ. يُستخدم عندما يطلب المستخدم كتابة أو هيكلة أو مراجعة PRD أو مواصفات منتج أو موجز ميزة أو قصص مستخدم ومعايير قبول."
 description_zh: >-
   提供撰写产品需求文档的方法和模板，涵盖问题陈述、成功指标、范围与非目标、带验收标准的用户故事、边界情况和分阶段发布计划，同时不限定具体实现方式。
 examples_zh:
   - "帮我按模板写一份用户邀请功能的产品需求文档"
   - "帮我评审这份 PRD，看看验收标准和边界情况有没有遗漏"
-examples_ar:
-  - "استخدم كتابة وثيقة متطلبات المنتج لهذه المهمة"
-  - "ساعدني في تطبيق كتابة وثيقة متطلبات المنتج على مشروعي الحالي"
 ---
 
 # PRD Writing — Product Requirements Documents

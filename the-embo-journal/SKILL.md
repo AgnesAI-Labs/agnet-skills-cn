@@ -1,6 +1,5 @@
 ---
 name: "the-embo-journal"
-name_ar: "مجلة The EMBO Journal (EMBO J)"
 description: >-
   Use when targeting The EMBO Journal (EMBO J) or deciding whether a mechanistic molecular biology manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - embo
   - journal
@@ -17,14 +15,10 @@ examples:
   - Use the embo journal for this task
   - Help me apply the embo journal to my current project
 name_zh: "《The EMBO Journal》期刊匹配"
-description_ar: "يُستخدم عند استهداف مجلة The EMBO Journal (EMBO J) أو تحديد ما إذا كانت مخطوطة في بيولوجيا الجزيئات الميكانيكية تناسب هذه الوجهة. يشفّر ملاءمة المجلة وتأطير العمل ومعيار المنهج والأدلة وأسلوب المجلة وإعادة فحص التقديم الرسمي وتقارير الرفض الإداري."
 description_zh: "判断机制性分子生物学稿件是否适合投 EMBO Press 旗舰刊 The EMBO Journal：覆盖细胞与分子生物学、结构生物学和遗传学，要求清晰的概念性推进，说明透明同行评审模式、证据门槛与过程要求。"
 examples_zh:
   - "这篇研究细胞信号通路的机制论文适合投 The EMBO Journal 吗"
   - "按 EMBO J 的透明评审和概念推进标准帮我评估这篇分子生物学稿件"
-examples_ar:
-  - "استخدم مجلة The EMBO Journal (EMBO J) لهذه المهمة"
-  - "ساعدني في تطبيق مجلة The EMBO Journal (EMBO J) على مشروعي الحالي"
 ---
 
 # The EMBO Journal (the-embo-journal)

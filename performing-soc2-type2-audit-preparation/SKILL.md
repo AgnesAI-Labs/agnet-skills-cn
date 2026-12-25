@@ -1,6 +1,5 @@
 ---
 name: "performing-soc2-type2-audit-preparation"
-name_ar: "التحضير لتدقيق SOC 2 Type II"
 description: >-
   'Automates SOC 2 Type II audit preparation including gap assessment against AICPA Trust Services Criteria (CC1-CC9), evidence collection from cloud providers and identity systems, control testing validation, remediation tracking, and continuous compliance monitoring. Covers all five TSC categories (Security, Availability, Processing Integrity, Confidentiality, Privacy) with automated evidence gathering from AWS, Azure, GCP, Okta, GitHub, and Jira. Use when preparing for or maintaining SOC 2 Type II certification. '
 author: "mukul975"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - soc2
   - type2
@@ -19,14 +17,10 @@ examples:
   - Use performing soc2 type2 audit preparation for this task
   - Help me apply performing soc2 type2 audit preparation to my current project
 name_zh: "SOC 2 Type II 审计准备"
-description_ar: "يؤتمت التحضير لتدقيق SOC 2 Type II بما فيه تقييم الفجوات مقابل AICPA Trust Services Criteria (CC1-CC9)، وجمع الأدلة من مزودي السحابة وأنظمة الهوية، والتحقق من اختبار الضوابط، وتتبع المعالجة، والمراقبة المستمرة للامتثال. يغطي فئات TSC الخمس (الأمان، والتوافر، وسلامة المعالجة، والسرية، والخصوصية) مع جمع الأدلة الآلي من AWS وAzure وGCP وOkta وGitHub وJira. استخدمه عند التحضير لشهادة SOC 2 Type II أو الحفاظ عليها."
 description_zh: "自动化 SOC 2 Type II 审计准备，对照 AICPA 信任服务准则 CC1-CC9 做差距评估，从 AWS、Azure、GCP、Okta、GitHub、Jira 等收集证据，验证控制有效运行并跟踪整改。"
 examples_zh:
   - "我们准备做 SOC 2 Type II 审计，先对照 Trust Services Criteria 做一次差距评估"
   - "自动从 AWS、Okta 和 GitHub 收集控制运行证据，整理成审计材料"
-examples_ar:
-  - "استخدم التحضير لتدقيق SOC 2 Type II لهذه المهمة"
-  - "ساعدني في تطبيق التحضير لتدقيق SOC 2 Type II على مشروعي الحالي"
 ---
 
 # Performing SOC 2 Type II Audit Preparation

@@ -1,6 +1,5 @@
 ---
 name: "conext-submission"
-name_ar: "تقديم CoNEXT"
 description: >-
   Use when auditing an ACM CoNEXT submission for HotCRP readiness, covering the choice between the December and June cycles, the mandatory paper-registration step, the ACM acmart page budget (long ≤16 + ≤4 appendix; short ≤10 + ≤2 appendix), double-anonymous review, the reproducibility badge opt-in due at submission, PACMNET publication, and desk-reject triage before the cutoff.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - conext
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use conext submission for this task
   - Help me apply conext submission to my current project
 name_zh: "ACM CoNEXT 投稿检查"
-description_ar: "استخدمه عند تدقيق تقديم ACM CoNEXT من أجل جاهزية HotCRP، ويغطي الاختيار بين دورتي ديسمبر ويونيو، وخطوة تسجيل الورقة الإلزامية، وميزانية صفحات ACM acmart (طويلة ≤16 + ≤4 ملحق؛ قصيرة ≤10 + ≤2 ملحق)، والمراجعة المزدوجة التعمية، والموافقة الاختيارية على شارة قابلية التكرار المستحقة عند التقديم، والنشر في PACMNET، وفرز الرفض المكتبي قبل الموعد النهائي."
 description_zh: "向 CoNEXT HotCRP 系统上传前审计投稿材料：在 12 月与 6 月两个周期之间选择、完成强制论文注册、遵守 ACM acmart 页数预算（长文不超过 16 页加 4 页附录，短文不超过 10 页加 2 页）、双盲要求、截稿时的可复现徽章 opt-in 与 PACMNET 出版事项。"
 examples_zh:
   - "帮我按 CoNEXT 的 acmart 页数限制检查论文并做投稿前审计"
   - "CoNEXT 12 月和 6 月两个周期我该选哪个，注册要怎么弄？"
-examples_ar:
-  - "استخدم تقديم CoNEXT لهذه المهمة"
-  - "ساعدني في تطبيق تقديم CoNEXT على مشروعي الحالي"
 ---
 
 # CoNEXT Submission

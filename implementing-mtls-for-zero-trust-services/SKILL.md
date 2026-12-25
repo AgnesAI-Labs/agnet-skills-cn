@@ -1,6 +1,5 @@
 ---
 name: "implementing-mtls-for-zero-trust-services"
-name_ar: "mTLS لخدمات الثقة الصفرية"
 description: >-
   'Configures mutual TLS (mTLS) authentication between microservices using Python cryptography library for certificate generation and ssl module for TLS verification. Validates certificate chains, checks expiration, and audits mTLS deployment status. Use when implementing zero-trust service-to-service authentication. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - mtls
   - zero
@@ -19,14 +17,10 @@ examples:
   - Use implementing mtls for zero trust services for this task
   - Help me apply implementing mtls for zero trust services to my current project
 name_zh: "零信任服务 mTLS"
-description_ar: "يضبط مصادقة TLS المتبادلة (mTLS) بين الخدمات المصغرة باستخدام مكتبة cryptography بلغة Python لتوليد الشهادات ووحدة ssl للتحقق من TLS. يتحقق من سلاسل الشهادات، ويفحص الانتهاء، ويدقق حالة نشر mTLS. يُستخدم عند تنفيذ مصادقة خدمة-إلى-خدمة للثقة الصفرية."
 description_zh: "配置微服务间的双向 TLS（mTLS）认证，用 Python cryptography 生成证书、用 ssl 模块校验证书链和有效期，并可审计服务间的 mTLS 部署状态，用于零信任服务间身份认证。"
 examples_zh:
   - "用 Python cryptography 给微服务生成客户端和服务端证书，实现双向 TLS 校验"
   - "审计我们哪些内部服务还在用单向 TLS，需要补上 mTLS"
-examples_ar:
-  - "استخدم mTLS لخدمات الثقة الصفرية لهذه المهمة"
-  - "ساعدني في تطبيق mTLS لخدمات الثقة الصفرية على مشروعي الحالي"
 ---
 
 # Implementing mTLS for Zero Trust Services

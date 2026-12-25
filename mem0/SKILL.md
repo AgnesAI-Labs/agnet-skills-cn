@@ -1,6 +1,5 @@
 ---
 name: mem0
-name_ar: "Mem0"
 description: >-
   Adds persistent, personalized long-term memory to LLM apps and agents with
   Mem0, the open-source memory layer: it extracts facts from conversations,
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - memory
   - ai-agents
@@ -25,15 +23,11 @@ examples:
   - Use mem0 for this task
   - Help me apply mem0 to my current project
 name_zh: "Mem0 长期记忆"
-description_ar: "يضيف ذاكرة طويلة المدى دائمة ومخصّصة لتطبيقات ووكلاء LLM عبر Mem0، طبقة الذاكرة مفتوحة المصدر: تستخرج الحقائق من المحادثات وتخزنها في قاعدة بيانات متجهية وتسترجعها في جلسات لاحقة. استخدمه عندما يطلب المستخدم جعل روبوت محادثة أو وكيل يتذكر تفضيلات المستخدم عبر الجلسات، أو إضافة ذاكرة إلى تطبيق ذكاء اصطناعي، أو البحث عن الذكريات المخزنة وتحديثها وحذفها لكل مستخدم."
 description_zh: >-
   为 LLM 应用和智能体接入 Mem0 开源记忆层，从对话中提取事实存入向量库，并在后续会话中检索、更新或删除用户记忆。
 examples_zh:
   - "给客服机器人加上跨会话记忆，记住每个客户的偏好"
   - "按用户搜索并删除 Mem0 里过期的偏好记录"
-examples_ar:
-  - "استخدم Mem0 لهذه المهمة"
-  - "ساعدني في تطبيق Mem0 على مشروعي الحالي"
 ---
 
 # Mem0 — Memory Layer for AI Agents

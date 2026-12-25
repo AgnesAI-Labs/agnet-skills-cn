@@ -1,6 +1,5 @@
 ---
 name: trpc
-name_ar: "tRPC لواجهات API آمنة النوع"
 description: >-
   tRPC builds end-to-end type-safe TypeScript APIs without schemas or code
   generation: the server defines procedures, the client calls them with full
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - trpc
   - typescript
@@ -24,15 +22,11 @@ examples:
   - Use trpc for this task
   - Help me apply trpc to my current project
 name_zh: "tRPC 类型安全 API"
-description_ar: "tRPC يبني واجهات API من TypeScript آمنة النوع من الطرف إلى الطرف دون مخططات أو توليد شيفرة: يعرّف الخادم الإجراءات، ويستدعيها العميل باستدلال نوعي كامل. يُستخدم عندما يطلب أحدهم «أضف tRPC» أو «أعدّ موجّه tRPC» أو «استدعِ واجهتي بأمان النوع» أو «استخدم tRPC مع React Query أو Next.js» أو ترحيل تطبيق tRPC v10 إلى v11."
 description_zh: >-
   tRPC 让 TypeScript 服务端与客户端共享类型，无需 schema、OpenAPI 或代码生成即可端到端类型安全地调用 API；技能涵盖定义 router、服务端适配、客户端调用、React Query 集成以及从 v10 迁移到 v11。
 examples_zh:
   - "给这个 Next.js 项目加上 tRPC，并定义一个需要登录鉴权的接口"
   - "在 React 里用 tRPC 加 TanStack Query 调用后端查询，并实现分页"
-examples_ar:
-  - "استخدم tRPC لواجهات API آمنة النوع لهذه المهمة"
-  - "ساعدني في تطبيق tRPC لواجهات API آمنة النوع على مشروعي الحالي"
 ---
 
 # tRPC — End-to-End Type-Safe APIs

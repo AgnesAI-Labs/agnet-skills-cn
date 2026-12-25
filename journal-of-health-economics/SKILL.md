@@ -1,6 +1,5 @@
 ---
 name: "journal-of-health-economics"
-name_ar: "دليل التقديم إلى مجلة اقتصاديات الصحة (JHE)"
 description: >-
   Use when targeting Journal of Health Economics (JHE) or deciding whether a health-economics manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - health
@@ -18,14 +16,10 @@ examples:
   - Use journal of health economics for this task
   - Help me apply journal of health economics to my current project
 name_zh: "《Journal of Health Economics》期刊匹配"
-description_ar: "استخدم هذه المهارة عند استهداف مجلة اقتصاديات الصحة (JHE) أو عند تحديد ما إذا كانت مخطوطة في اقتصاديات الصحة تناسب هذه المجلة. تضمّن ملاءمة المجلة، وصياغة الإطار، ومعيار المنهج والأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، ومبادئ الرفض المكتبي."
 description_zh: "评估医疗市场、保险、医疗服务提供者行为与健康政策类稿件是否匹配 Journal of Health Economics（JHE）的定位，强调用可信识别和经济机制回答实质健康经济学问题，并给出框定、方法和投稿前检查建议。"
 examples_zh:
   - "这篇医保支付改革的实证稿能投 Journal of Health Economics 吗？"
   - "投 JHE 前检查识别设计和政策机制是否讲清楚"
-examples_ar:
-  - "استخدم دليل التقديم إلى مجلة اقتصاديات الصحة (JHE) لهذه المهمة"
-  - "ساعدني في تطبيق دليل التقديم إلى مجلة اقتصاديات الصحة (JHE) على مشروعي الحالي"
 ---
 
 # Journal of Health Economics (journal-of-health-economics)

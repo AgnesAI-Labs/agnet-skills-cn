@@ -1,6 +1,5 @@
 ---
 name: numerical-integration
-name_ar: "التكامل العددي"
 description: >-
   Select and configure time integration methods for ODE and PDE simulations —
   choose among explicit Runge-Kutta, BDF, Rosenbrock, and Adams families, set
@@ -18,7 +17,6 @@ license: Apache-2.0
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - numerical
   - integration
@@ -26,15 +24,11 @@ examples:
   - Use numerical integration for this task
   - Help me apply numerical integration to my current project
 name_zh: "数值积分与时间步进"
-description_ar: "اختر وهيئ طرق التكامل الزمني لمحاكيات ODE وPDE — اختر بين عائلات Runge-Kutta الصريحة وBDF وRosenbrock وAdams، وعيّن تفاوتات الخطأ النسبية والمطلقة، ونفّذ تحكم حجم خطوة تكيفيًا بمتحكمات خطوة P/PI، وخطّط تقسيم عامل IMEX للمصطلحات المختلطة الصلبة وغير الصلبة، وقدّر أخطاء التقسيم. استخدمه عند اختيار مُكامل لمحاكاة جديدة، أو تشخيص رفض الخطوات أو إخفاقات التفاوت، أو إعداد تقسيم عامل لمشكلات مجال الطور أو الانتشار-التفاعل، أو الاختيار بين التقدم الزمني الصريح والضمني، حتى لو قال المستخدم فقط «الحلّال لدي يستمر في رفض الخطوات» أو «أي طريقة ODE أستخدم»."
 description_zh: >-
   为 ODE 和 PDE 仿真选择时间积分方法，配置相对与绝对误差容限、自适应步长和 IMEX 算子分裂，并诊断步长被拒或收敛问题。
 examples_zh:
   - "我的 Allen-Cahn 方程求解器总在拒绝步长，该换哪种 ODE 积分器？"
   - "帮我把这个反应扩散问题拆成 IMEX 算子分裂并设置误差容限。"
-examples_ar:
-  - "استخدم التكامل العددي لهذه المهمة"
-  - "ساعدني في تطبيق التكامل العددي على مشروعي الحالي"
 ---
 
 # Numerical Integration

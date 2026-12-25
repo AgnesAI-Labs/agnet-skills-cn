@@ -1,6 +1,5 @@
 ---
 name: convex
-name_ar: "Convex"
 description: >-
   Convex is a reactive backend where the database, server functions and file
   storage are written in TypeScript and query results update live in every
@@ -15,7 +14,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - convex
   - real-time
@@ -26,15 +24,11 @@ examples:
   - Use convex for this task
   - Help me apply convex to my current project
 name_zh: "Convex 响应式后端"
-description_ar: "Convex خلفية تفاعلية حيث تُكتب قاعدة البيانات ودوال الخادم وتخزين الملفات بلغة TypeScript وتتحدث نتائج الاستعلام مباشرة في كل عميل متصل. استخدمه عند بناء تطبيق Convex: المخطط والفهارس، والاستعلامات، والطفرات والإجراءات، وuseQuery وuseMutation في React، والمصادقة، والترقيم، ورفع الملفات، والدوال المجدولة ومهام cron، والبحث النصي الكامل والمتجهي. كلمات التشغيل: convex، reactive backend، convex schema، convex functions، npx convex dev."
 description_zh: >-
   Convex 是响应式后端平台，数据库、服务端函数和文件存储都用 TypeScript 编写，查询结果实时更新到所有客户端。覆盖 schema 与索引、query/mutation/action、React 集成、认证、分页、文件上传、定时任务和全文与向量搜索。
 examples_zh:
   - "帮我在 Convex 里建一个带索引的聊天消息表，并写一个实时更新的 useQuery 列表"
   - "用 Convex 实现一个支持全文搜索的客服文章检索，给出 schema 和查询函数"
-examples_ar:
-  - "استخدم Convex لهذه المهمة"
-  - "ساعدني في تطبيق Convex على مشروعي الحالي"
 ---
 
 # Convex

@@ -1,6 +1,5 @@
 ---
 name: "telnyx-voice-conferencing-python"
-name_ar: "المكالمات الجماعية — Python SDK"
 description: >-
   Create and manage conference calls, queues, and multi-party sessions. Use when building call centers or conferencing applications. This skill provides Python SDK examples.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - voice
@@ -19,14 +17,10 @@ examples:
   - Use telnyx voice conferencing python for this task
   - Help me apply telnyx voice conferencing python to my current project
 name_zh: "Telnyx 电话会议（Python）"
-description_ar: "أنشئ وأدِر مكالمات المؤتمرات والطوابير والجلسات متعددة الأطراف. استخدمه عند بناء مراكز اتصال أو تطبيقات مؤتمرات. توفّر هذه المهارة أمثلة Python SDK."
 description_zh: "用 Python SDK 搭建 Telnyx 多方电话会议和呼叫队列，可创建会议、增删参与方并维护会话，适合呼叫中心类应用。"
 examples_zh:
   - "用 Python SDK 创建 Telnyx 电话会议"
   - "帮我看下用 Python 管理呼叫队列和多方会话的示例"
-examples_ar:
-  - "استخدم المكالمات الجماعية — Python SDK لهذه المهمة"
-  - "ساعدني في تطبيق المكالمات الجماعية — Python SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

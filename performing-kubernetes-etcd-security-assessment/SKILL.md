@@ -1,6 +1,5 @@
 ---
 name: "performing-kubernetes-etcd-security-assessment"
-name_ar: "تقييم أمان Kubernetes etcd"
 description: >-
   Assesses the security posture of the etcd cluster backing Kubernetes: encryption at rest, TLS peer and client transport, access control, backup encryption, and network isolation. Use when auditing or hardening a control plane, reviewing whether Secrets are encrypted at rest, or protecting etcd backups, since etcd stores Secrets, RBAC policy, and ConfigMaps in plaintext by default. Keywords: etcd, EncryptionConfiguration, encryption at rest, peer TLS, snapshot, backup, control plane. Do not use for broad cluster-wide CIS checks - use performing-kubernetes-cis-benchmark-with-kube-bench.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - kubernetes
   - etcd
@@ -19,14 +17,10 @@ examples:
   - Use performing kubernetes etcd security assessment for this task
   - Help me apply performing kubernetes etcd security assessment to my current project
 name_zh: "Kubernetes etcd 安全评估"
-description_ar: "يقيّم الوضع الأمني لعنقود etcd الذي يدعم Kubernetes: التشفير أثناء الراحة، ونقل TLS للأقران والعملاء، والتحكم في الوصول، وتشفير النسخ الاحتياطية، والعزل الشبكي. استخدمه عند تدقيق أو تقوية لوحة التحكم، أو مراجعة تشفير Secrets أثناء الراحة، أو حماية نسخ etcd الاحتياطية، لأن etcd يخزّن Secrets وسياسة RBAC وConfigMaps كنص صريح افتراضيًا. كلمات مفتاحية: etcd، EncryptionConfiguration، encryption at rest، peer TLS، snapshot، backup، control plane. لا تستخدمه لفحوص CIS الواسعة للعنقود — استخدم performing-kubernetes-cis-benchmark-with-kube-bench."
 description_zh: "评估支撑 Kubernetes 的 etcd 集群安全，覆盖静态加密、peer 与客户端 TLS、访问控制、快照备份加密和网络隔离，解决 Secret 默认明文存储带来的控制面风险。"
 examples_zh:
   - "检查我们的 etcd 有没有开启 EncryptionConfiguration 静态加密，Secret 是不是明文存的"
   - "审计 etcd 的 peer TLS、访问控制和快照备份加密，给出加固建议"
-examples_ar:
-  - "استخدم تقييم أمان Kubernetes etcd لهذه المهمة"
-  - "ساعدني في تطبيق تقييم أمان Kubernetes etcd على مشروعي الحالي"
 ---
 
 # Performing Kubernetes etcd Security Assessment

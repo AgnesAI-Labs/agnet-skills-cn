@@ -1,6 +1,5 @@
 ---
 name: "gastroenterology"
-name_ar: "دليل مجلة Gastroenterology"
 description: >-
   Use when targeting Gastroenterology (AGA) or deciding whether a GI/hepatology manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,21 +8,16 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - gastroenterology
 examples:
   - Use gastroenterology for this task
   - Help me apply gastroenterology to my current project
 name_zh: "《Gastroenterology》期刊匹配"
-description_ar: "يُستخدم عند الاستهداف بمجلة Gastroenterology (AGA) أو عند تقييم ما إذا كانت مخطوطة في أمراض الجهاز الهضمي/الكبد تناسب هذه المجلة. يضم معايير الملاءمة والتأطير ومستوى المنهج والأدلة والأسلوب التحريري للمجلة وإعادة فحص التقديم الرسمي وتقديرات الرفض المكتبي."
 description_zh: "消化道与肝病学稿件投美国胃肠病学会旗舰刊 Gastroenterology 前的契合评估：该刊同时看重机制性基础与转化科学以及临床试验，技能覆盖其定位、证据门槛、行文体例与投稿前核查。"
 examples_zh:
   - "我的肠道菌群机制研究适合投 Gastroenterology 吗？"
   - "帮我对照 Gastroenterology 的要求检查这篇肝病临床论文的定位"
-examples_ar:
-  - "استخدم دليل مجلة Gastroenterology لهذه المهمة"
-  - "ساعدني في تطبيق دليل مجلة Gastroenterology على مشروعي الحالي"
 ---
 
 # Gastroenterology (gastroenterology)

@@ -1,6 +1,5 @@
 ---
 name: "advanced-functional-materials"
-name_ar: "Advanced Functional Materials"
 description: >-
   Use when targeting Advanced Functional Materials (Adv. Funct. Mater.) or deciding whether a functional-materials manuscript fits this high-impact Wiley venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - advanced
   - functional
@@ -18,14 +16,10 @@ examples:
   - Use advanced functional materials for this task
   - Help me apply advanced functional materials to my current project
 name_zh: "《Advanced Functional Materials》期刊匹配"
-description_ar: "يُستخدم عند استهداف Advanced Functional Materials (Adv. Funct. Mater.) أو تقرير مدى ملاءمة مخطوطة مواد وظيفية لهذا المحفل عالي التأثير التابع لـ Wiley. يضبط ملاءمة المجلة، والتأطير، وعتبة الطريقة والأدلة، والأسلوب الداخلي، وإعادة فحص التقديم الرسمي، ومحددات الرفض السريع."
 description_zh: "评估功能材料稿件是否适合 Wiley 的 Advanced Functional Materials：看重以功能和应用定义价值的材料研究，要求把结构或成分设计、机理与器件级性能联系起来，定位略低于 Advanced Materials 但同样强调严谨与器件导向。"
 examples_zh:
   - "我的发光材料器件论文投 Advanced Functional Materials 还是 Advanced Materials？"
   - "AFM 更看重功能性能，帮我把稿件的结构-功能-应用链条理一下"
-examples_ar:
-  - "استخدم Advanced Functional Materials لهذه المهمة"
-  - "ساعدني في تطبيق Advanced Functional Materials على مشروعي الحالي"
 ---
 
 # Advanced Functional Materials (advanced-functional-materials)

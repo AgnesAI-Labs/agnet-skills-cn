@@ -1,6 +1,5 @@
 ---
 name: macos-spm-app-packaging
-name_ar: "تغليف تطبيقات macOS عبر SwiftPM"
 description: >-
   Turns a Swift Package Manager executable into a real macOS .app without an
   Xcode project: builds the binary, assembles the bundle and Info.plist, signs
@@ -16,7 +15,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - macos
   - swiftpm
@@ -27,15 +25,11 @@ examples:
   - Use macos spm app packaging for this task
   - Help me apply macos spm app packaging to my current project
 name_zh: "macOS SwiftPM 应用打包"
-description_ar: "يحوّل ملفًا تنفيذيًا من Swift Package Manager إلى تطبيق macOS ‏.app حقيقي دون مشروع Xcode: يبني الملف التنفيذي، ويجمّع الحزمة وInfo.plist، ويوقّعها، وللتوزيع يوثّقها ويكمل التصديق عليها ويغلّفها في ملف zip أو صورة قرص. يغطي الثنائيات الشاملة والموارد والأيقونات واستحقاقات وقت التشغيل المحصّن وقراءة سجل التوثيق ومصادر تحديث Sparkle. استخدمه عندما يقول المستخدم «غلّف تطبيق SwiftPM» أو «أنشئ .app من swift build» أو «بلا مشروع Xcode» أو «وقّع ووثّق» أو «يقول Gatekeeper إن التطبيق تالف» أو «فشل التوثيق» أو «أنشئ ثنائيًا شاملًا» أو «أطلق DMG»."
 description_zh: >-
   将 Swift Package Manager 可执行文件打包成真正的 macOS .app，涵盖构建、组装 bundle 与 Info.plist、签名、公证与装订，以及 zip 或 DMG 分发。
 examples_zh:
   - "把我的 SwiftPM 可执行文件打成 .app 并做签名和公证"
   - "没有 Xcode 项目，怎么生成通用二进制并打包成 DMG"
-examples_ar:
-  - "استخدم تغليف تطبيقات macOS عبر SwiftPM لهذه المهمة"
-  - "ساعدني في تطبيق تغليف تطبيقات macOS عبر SwiftPM على مشروعي الحالي"
 ---
 
 # macOS SwiftPM App Packaging

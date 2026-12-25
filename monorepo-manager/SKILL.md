@@ -1,6 +1,5 @@
 ---
 name: monorepo-manager
-name_ar: "مدير المستودعات الأحادية"
 description: >-
   Manage dependencies, workspace configurations, and cross-package relationships
   in monorepos using npm workspaces, pnpm, Yarn, Turborepo, or Nx. Use when
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - monorepo
   - dependencies
@@ -25,15 +23,11 @@ examples:
   - Use monorepo manager for this task
   - Help me apply monorepo manager to my current project
 name_zh: "Monorepo 依赖管理"
-description_ar: "أدِر التبعيات وتهيئات مساحات العمل والعلاقات بين الحزم في المستودعات الأحادية باستخدام npm workspaces أو pnpm أو Yarn أو Turborepo أو Nx. استخدمه عند مزامنة إصدارات التبعيات عبر الحزم، أو حل تعارضات الإصدارات، أو تحليل رسم التبعيات، أو إعداد تنسيق البناء. كلمات التشغيل: monorepo، workspace، dependency sync، version conflict، turborepo، nx، pnpm workspace، cross-package، internal dependency."
 description_zh: >-
   分析并维护 monorepo 的依赖图和跨包关系，检测版本不一致、同步共享依赖、解决工作区冲突并配置构建编排，支持 npm workspaces、pnpm、Yarn、Turborepo 和 Nx。
 examples_zh:
   - "帮我检查 monorepo 里各个包用的 React 版本不一致的问题并统一"
   - "分析这个 pnpm workspace 的内部依赖图，找出循环依赖和版本冲突"
-examples_ar:
-  - "استخدم مدير المستودعات الأحادية لهذه المهمة"
-  - "ساعدني في تطبيق مدير المستودعات الأحادية على مشروعي الحالي"
 ---
 
 # Monorepo Manager

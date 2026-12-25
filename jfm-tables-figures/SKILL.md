@@ -1,6 +1,5 @@
 ---
 name: "jfm-tables-figures"
-name_ar: "الجداول والأشكال — JFM"
 description: >-
   Use when microstructure exhibits — spreads, depth, price-impact, order-flow, and event-study plots — are the bottleneck for a Journal of Financial Markets (JFM) manuscript. Sharpens the exhibits; it does not invent evidence or citations.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jfm
   - tables
@@ -18,14 +16,10 @@ examples:
   - Use jfm tables figures for this task
   - Help me apply jfm tables figures to my current project
 name_zh: "《Journal of Financial Markets》图表规范"
-description_ar: "استخدمها عندما تكون عروض البنية الدقيقة — الفروق، والعمق، وأثر السعر، وتدفق الأوامر، ورسوم دراسات الأحداث — هي العقبة لمخطوطة Journal of Financial Markets (JFM). تصقل العروض؛ ولا تختلق أدلة أو استشهادات."
 description_zh: "打磨《Journal of Financial Markets》（JFM）的微观结构图表：点差、深度、价格冲击、订单流和事件研究图，统一基点与美分等单位，并补上展示事件前后价差和深度路径的图。"
 examples_zh:
   - "帮我把 JFM 主表改成一眼能看到核心流动性结果的写法，并统一 bps 单位"
   - "我的市场结构事件缺事件研究图，帮我设计一张展示点差和深度路径的图"
-examples_ar:
-  - "استخدم الجداول والأشكال — JFM لهذه المهمة"
-  - "ساعدني في تطبيق الجداول والأشكال — JFM على مشروعي الحالي"
 ---
 
 # Tables and Figures (jfm-tables-figures)

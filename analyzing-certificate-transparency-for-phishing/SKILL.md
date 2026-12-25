@@ -1,6 +1,5 @@
 ---
 name: "analyzing-certificate-transparency-for-phishing"
-name_ar: "تحليل شفافية الشهادات للتصيد"
 description: >-
   Monitor Certificate Transparency logs using crt.sh and Certstream to detect phishing domains, lookalike certificates, and unauthorized certificate issuance targeting your organization.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - certificate
   - transparency
@@ -18,14 +16,10 @@ examples:
   - Use analyzing certificate transparency for phishing for this task
   - Help me apply analyzing certificate transparency for phishing to my current project
 name_zh: "CT 日志钓鱼域名检测"
-description_ar: "يراقب سجلات شفافية الشهادات (Certificate Transparency) باستخدام crt.sh وCertstream لكشف نطاقات التصيد، والشهادات المشابهة، وإصدار الشهادات غير المصرح به التي تستهدف مؤسستك."
 description_zh: "结合 crt.sh 与 Certstream 监测证书透明度日志，及时发现仿冒品牌证书的钓鱼域名、针对自有域名的未授权证书签发以及证书类攻击基础设施，并可用于搭建自动化告警流程。"
 examples_zh:
   - "持续监控 CT 日志，有仿冒我们公司品牌的新证书就告警"
   - "用 crt.sh 查一下最近有哪些和 ourbrand.com 相似的钓鱼域名签了证书"
-examples_ar:
-  - "استخدم تحليل شفافية الشهادات للتصيد لهذه المهمة"
-  - "ساعدني في تطبيق تحليل شفافية الشهادات للتصيد على مشروعي الحالي"
 ---
 # Analyzing Certificate Transparency for Phishing
 

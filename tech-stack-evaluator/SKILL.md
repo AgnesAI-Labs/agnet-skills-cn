@@ -1,6 +1,5 @@
 ---
 name: tech-stack-evaluator
-name_ar: "مقيّم حزمة التقنيات"
 description: >-
   Compare frameworks or tech stacks before committing: side-by-side scoring,
   total cost of ownership, ecosystem health and migration risk. Use whenever the
@@ -12,7 +11,6 @@ license: MIT
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - tech
   - stack
@@ -21,15 +19,11 @@ examples:
   - Use tech stack evaluator for this task
   - Help me apply tech stack evaluator to my current project
 name_zh: "技术栈对比评估"
-description_ar: "قارن الأطر أو حزم التقنيات قبل الالتزام: تقييم جنبًا إلى جنب، وإجمالي تكلفة الملكية، وصحة النظام البيئي، ومخاطر الترحيل. استخدمه كلما سأل المستخدم أي إطار يختار، أو X مقابل Y، أو هل يغيّر الحزمة، أو هل الترحيل يستحق."
 description_zh: >-
   在选型定案前横向对比框架与技术栈，提供加权评分、多年总拥有成本测算、生态健康度和迁移风险分析，帮助判断该选哪个框架、是否值得切换。
 examples_zh:
   - "Next.js 和 Remix 我该选哪个？帮我做个带权重的对比分析"
   - "我们想把后端从 Django 迁移到 FastAPI，帮我算算总成本和迁移风险"
-examples_ar:
-  - "استخدم مقيّم حزمة التقنيات لهذه المهمة"
-  - "ساعدني في تطبيق مقيّم حزمة التقنيات على مشروعي الحالي"
 ---
 
 # Technology Stack Evaluator

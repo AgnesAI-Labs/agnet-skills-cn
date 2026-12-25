@@ -1,6 +1,5 @@
 ---
 name: provider-configuration
-name_ar: "تكوين مزوّد Terraform"
 description: >-
   Implement Terraform provider configuration and authentication with the Plugin
   Framework: provider schema for credentials (Optional + Sensitive attributes),
@@ -19,7 +18,6 @@ license: MPL-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - provider
   - configuration
@@ -27,15 +25,11 @@ examples:
   - Use provider configuration for this task
   - Help me apply provider configuration to my current project
 name_zh: "Terraform Provider 配置与鉴权"
-description_ar: "تنفيذ تكوين مزوّد Terraform ومصادقته باستخدام Plugin Framework: مخطط المزوّد لبيانات الاعتماد (سمات Optional + Sensitive)، والرجوع إلى متغيرات البيئة، وسلاسل مزوّدات الاعتماد (تكوين ثابت، ثم متغيرات البيئة، ثم ملف الاعتماد المشترك، ثم هوية المنصة)، وحراسات القيمة المجهولة في Configure()، وتنقيح الأسرار، والتحقق من بيانات الاعتماد وقت التكوين، والتشخيصات التي تسمي كل مصدر جُرّب. يُستخدم عند تنفيذ أو مراجعة أسلوب Configure للمزوّد أو مخططه، أو إضافة خيارات مصادقة (مفاتيح API، رموز، ملفات تعريف، ملفات اعتماد، assume-role)، أو تحديد كيفية استخلاص المزوّد لبيانات الاعتماد، أو تصحيح أخطاء «no valid credential sources» أو أخطاء الاعتماد المفقود، أو اختبار وحدة لاستخلاص بيانات الاعتماد."
 description_zh: >-
   用 Terraform Plugin Framework 实现 provider 的配置与认证，包括凭据 schema、环境变量回退、凭据提供链、敏感信息脱敏、配置时校验和清晰诊断信息，解决无有效凭据类报错。
 examples_zh:
   - "帮我的 Terraform provider 实现一套凭据链，依次从配置、环境变量和共享凭据文件读取"
   - "用户总报找不到有效凭据，帮我改进 Configure 方法的诊断信息"
-examples_ar:
-  - "استخدم تكوين مزوّد Terraform لهذه المهمة"
-  - "ساعدني في تطبيق تكوين مزوّد Terraform على مشروعي الحالي"
 ---
 
 # Terraform Provider Configuration and Authentication

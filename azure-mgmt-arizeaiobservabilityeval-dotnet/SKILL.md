@@ -1,8 +1,6 @@
 ---
 name: azure-mgmt-arizeaiobservabilityeval-dotnet
-name_ar: "Azure MGMT Arize AI Observability (.NET)"
 name_zh: "Arize Azure 资源管理"
-description_ar: "Azure Resource Manager SDK لـ Arize AI Observability and Evaluation (.NET). يُستخدم عند إدارة مؤسسات Arize AI على Azure عبر Azure Marketplace، أو إنشاء/تحديث/حذف موارد Arize، أو دمج مراقبة ML من Arize في تطبيقات .NET. التشغيلات: «Arize AI» و«ML observability» و«ArizeAIObservabilityEval» و«Arize organization»."
 description: |-
   Azure Resource Manager SDK for Arize AI Observability and Evaluation (.NET). Use when managing Arize AI organizations 
   on Azure via Azure Marketplace, creating/updating/deleting Arize resources, or integrating Arize ML observability 
@@ -11,16 +9,12 @@ description_zh: "通过 Azure Resource Manager 管理 Azure 上的 Arize AI 可�
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 examples:
   - "Create an Arize AI resource on Azure"
   - "Delete our Arize organization resource"
 examples_zh:
   - "在 Azure 上创建一个 Arize AI 资源"
   - "删除我们的 Arize 组织资源"
-examples_ar:
-  - "أنشئ مورد Arize AI على Azure"
-  - "احذف مورد مؤسسة Arize لدينا"
 author: Microsoft
 version: 1.0.0
 tags:

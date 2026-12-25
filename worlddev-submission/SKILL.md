@@ -1,6 +1,5 @@
 ---
 name: "worlddev-submission"
-name_ar: "التقديم إلى World Development"
 description: >-
   Use when running the final pre-submission preflight for World Development (WD) via Elsevier Editorial Manager — double-anonymized formatting, abstract/keyword limits, declarations, data statement, and house style. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - worlddev
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use worlddev submission for this task
   - Help me apply worlddev submission to my current project
 name_zh: "《World Development》投稿检查"
-description_ar: "يُستخدم عند إجراء الفحص النهائي قبل التقديم لـ World Development (WD) عبر Elsevier Editorial Manager — تنسيق مزدوج إخفاء الهوية، وحدود الملخص والكلمات المفتاحية، والإقرارات، وبيان البيانات، والأسلوب الداخلي. فحوص نهائية؛ ولا يصوغ المحتوى."
 description_zh: "通过 Elsevier Editorial Manager 投《World Development》前的最终检查：双盲格式、摘要与关键词限制、各类声明、数据可用性说明和该刊体例，只做核查不负责起草内容。"
 examples_zh:
   - "明天要往 Elsevier Editorial Manager 提交世界发展稿件，帮我做最后一遍匿名和格式检查"
   - "帮我核对世界发展投稿的摘要长度、关键词、声明和数据可用性说明要求"
-examples_ar:
-  - "استخدم التقديم إلى World Development لهذه المهمة"
-  - "ساعدني في تطبيق التقديم إلى World Development على مشروعي الحالي"
 ---
 
 # Submission Preflight (worlddev-submission)

@@ -1,6 +1,5 @@
 ---
 name: nwb-conversion
-name_ar: "تحويل NWB"
 description: >-
   Converts neuroscience acquisition data to Neurodata Without Borders files with
   NeuroConv and PyNWB, preserves metadata and timebases, checks evidence-based
@@ -15,7 +14,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - nwb
   - conversion
@@ -23,15 +21,11 @@ examples:
   - Use nwb conversion for this task
   - Help me apply nwb conversion to my current project
 name_zh: "NWB 神经数据转换"
-description_ar: "يحوّل بيانات الاكتساب العصبي إلى ملفات Neurodata Without Borders بـ NeuroConv وPyNWB، ويحفظ البيانات الوصفية والأسس الزمنية، ويتحقق من محاذاة الساعات القائمة على الأدلة، وينتج تحقق المخطط ونتائج NWB Inspector وفحوص الذهاب والإياب. استخدمه لتحويل NWB والمزامنة للتصوير الضوئي ثنائي الفوتون أحادي القناة المستوي TIFF مع CSV موضع سلوكي بطوابع زمنية؛ هذه المهارة لا تنفّذ فرز البصمات ولا تدّعي دعمًا مختبرًا لصيغ اكتساب اعتباطية."
 description_zh: >-
   使用 NeuroConv 和 PyNWB 将双光子 TIFF 成像与带时间戳的行为位置 CSV 转换为 NWB 神经数据文件，保留元数据与时间基准，并做时钟对齐、模式校验和往返验证。
 examples_zh:
   - "把这次双光子 TIFF 成像和带时间戳的行为位置 CSV 转成 NWB 文件。"
   - "帮我检查这份 NWB 文件的 schema 校验和 NWB Inspector 结果是否通过。"
-examples_ar:
-  - "استخدم تحويل NWB لهذه المهمة"
-  - "ساعدني في تطبيق تحويل NWB على مشروعي الحالي"
 ---
 
 # Validated NWB conversion

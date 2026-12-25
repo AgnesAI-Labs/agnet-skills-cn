@@ -1,6 +1,5 @@
 ---
 name: "jf-internet-appendix"
-name_ar: "ملحق الإنترنت — JF"
 description: >-
   Use when deciding what belongs in the Internet Appendix vs. the main text of a The Journal of Finance (JF) manuscript. Allocates content and structures the appendix per JF's actual policy; it does not generate the results.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jf
   - internet
@@ -18,14 +16,10 @@ examples:
   - Use jf internet appendix for this task
   - Help me apply jf internet appendix to my current project
 name_zh: "《The Journal of Finance》网络附录"
-description_ar: "استخدمها عند تقرير ما ينتمي إلى ملحق الإنترنت مقابل المتن الرئيسي لمخطوطة The Journal of Finance (JF). توزّع المحتوى وتبني الملحق وفق سياسة JF الفعلية؛ ولا تولّد النتائج."
 description_zh: "判断哪些内容该放《The Journal of Finance》主文、哪些放进 Internet Appendix：附录在投稿时附在稿件同一 PDF 末尾而非单独上传、不计入 60 页篇幅限制，并按该刊实际政策组织结构。"
 examples_zh:
   - "论文快到 JF 的 60 页上限了，帮我决定哪些证明和稳健性挪到网络附录"
   - "JF 要求 Internet Appendix 放在同一个 PDF 末尾，帮我按规范整理附录"
-examples_ar:
-  - "استخدم ملحق الإنترنت — JF لهذه المهمة"
-  - "ساعدني في تطبيق ملحق الإنترنت — JF على مشروعي الحالي"
 ---
 
 # Internet Appendix (jf-internet-appendix)

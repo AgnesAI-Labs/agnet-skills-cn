@@ -1,6 +1,5 @@
 ---
 name: "jie-topic-selection"
-name_ar: "اختيار الموضوع — JIE"
 description: >-
   Use when checking whether a paper fits the Journal of International Economics (JIE) scope and clears its originality gate — trade patterns and commercial policy, exchange rates, open-economy macro, international finance, sovereign debt, factor mobility, spatial economics, and whether the motivation or modelling structure is original. Tests fit; it does not pick your topic for you.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jie
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use jie topic selection for this task
   - Help me apply jie topic selection to my current project
 name_zh: "《Journal of International Economics》选题定位"
-description_ar: "استخدمها عند التحقق من ملاءمة ورقة لنطاق Journal of International Economics (JIE) واجتيازها بوابة الأصالة — أنماط التجارة والسياسة التجارية، وأسعار الصرف، والاقتصاد الكلي للاقتصاد المفتوح، والتمويل الدولي، والدين السيادي، وحركة العوامل، والاقتصاد المكاني، وما إذا كان الدافع أو بنية النمذجة أصيلين. تختبر الملاءمة؛ ولا تختار موضوعك نيابة عنك."
 description_zh: "判断论文是否属于 JIE 范围并达到原创性门槛：贸易格局与商业政策、汇率、开放经济宏观、国际金融、主权债务、要素流动和空间经济学等主题的契合度检查。"
 examples_zh:
   - "这个汇率传递的题目是投 JIE 还是 JME 更合适，帮我看范围契合度"
   - "帮我判断放在封闭经济下也成立的政策评估能不能投 JIE"
-examples_ar:
-  - "استخدم اختيار الموضوع — JIE لهذه المهمة"
-  - "ساعدني في تطبيق اختيار الموضوع — JIE على مشروعي الحالي"
 ---
 
 # Topic Selection (jie-topic-selection)

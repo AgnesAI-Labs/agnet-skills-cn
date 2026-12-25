@@ -1,6 +1,5 @@
 ---
 name: "phg-contribution-framing"
-name_ar: "تأطير مساهمة PiHG"
 description: >-
   Use when framing the forward-looking contribution of a Progress in Human Geography (PiHG) review essay — the portable "so what / what next" agenda the field can carry forward. Frames and stakes the contribution; it does not make the critical move (see phg-critical-intervention) or polish prose (see phg-writing-style).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - phg
   - contribution
@@ -18,14 +16,10 @@ examples:
   - Use phg contribution framing for this task
   - Help me apply phg contribution framing to my current project
 name_zh: "《Progress in Human Geography》贡献凝练"
-description_ar: "استخدمه عند تأطير المساهمة الاستشرافية لمقال مراجعة في Progress in Human Geography (PiHG) — أجندة «ما المغزى / ما التالي» القابلة للنقل التي يمكن للمجال حملها. يؤطر المساهمة ويبرز رهانها؛ ولا يصنع الحركة النقدية (راجع phg-critical-intervention) أو يصقل النثر (راجع phg-writing-style)."
 description_zh: "为《Progress in Human Geography》（PiHG）综述文章凝练前瞻性贡献：把批判性介入转化为可携带、能激发后续研究议程的“所以呢/下一步”，让文章体现“进展”而非止于批判。"
 examples_zh:
   - "我的 Progress in Human Geography 综述批判很犀利但结尾没有未来议程，帮我凝练贡献"
   - "帮我写 PiHG 论文的结尾，把论点转化为领域可继续推进的研究议程"
-examples_ar:
-  - "استخدم تأطير مساهمة PiHG لهذه المهمة"
-  - "ساعدني في تطبيق تأطير مساهمة PiHG على مشروعي الحالي"
 ---
 
 # Contribution Framing (phg-contribution-framing)

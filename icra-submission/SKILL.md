@@ -1,6 +1,5 @@
 ---
 name: "icra-submission"
-name_ar: "تقديم ICRA"
 description: >-
   Use when auditing an ICRA paper for upload — PaperPlaza account and metadata, the 6-page-plus-2-reference-page limit, IEEE two-column template compliance, the double-anonymous rule introduced in the 2026 cycle, video-attachment specs (180 s, 20 MB), dual-submission conflicts with RA-L, and return-without-review triggers.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - icra
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use icra submission for this task
   - Help me apply icra submission to my current project
 name_zh: "ICRA 投稿检查"
-description_ar: "استخدمه عند تدقيق ورقة ICRA للرفع — حساب PaperPlaza والبيانات الوصفية، وحد 6 صفحات + 2 صفحة مراجع، والامتثال لقالب IEEE ذي العمودين، وقاعدة التعمية المزدوجة المجهولة المقدمة في دورة 2026، ومواصفات مرفق الفيديو (180 ثانية، 20 MB)، وتعارضات التقديم المزدوج مع RA-L، ومحفزات الإرجاع دون مراجعة."
 description_zh: "对 ICRA 直接投稿做上传前审查：PaperPlaza 账户与元数据、6 页正文加最多 2 页仅参考文献的页数限制、IEEE 双栏模板、2026 届引入的双匿名规则、视频附件规格（180 秒、20 MB）、与 RA-L 的一稿多投冲突，以及不送审直接退回的触发项。"
 examples_zh:
   - "帮我按 ICRA 的 6+2 页限制检查论文，并确认视频附件不超过 180 秒和 20 MB"
   - "ICRA 2026 起要求双匿名，帮我扫一遍 PDF 和视频里有没有作者信息"
-examples_ar:
-  - "استخدم تقديم ICRA لهذه المهمة"
-  - "ساعدني في تطبيق تقديم ICRA على مشروعي الحالي"
 ---
 
 # ICRA Submission

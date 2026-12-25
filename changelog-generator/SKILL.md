@@ -1,6 +1,5 @@
 ---
 name: changelog-generator
-name_ar: "مولّد سجل التغييرات"
 description: >-
   Write release notes and CHANGELOG.md from commits and pick the next semver
   version. Use whenever the user is cutting a release, asks what changed since
@@ -11,7 +10,6 @@ license: MIT
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 tags:
   - changelog
   - generator
@@ -19,15 +17,11 @@ examples:
   - Use changelog generator for this task
   - Help me apply changelog generator to my current project
 name_zh: "更新日志生成"
-description_ar: "اكتب ملاحظات الإصدار وCHANGELOG.md من الالتزامات واختر إصدار semver التالي. تُستخدم كلما كان المستخدم يصدر إصدارًا، أو يسأل عما تغيّر منذ الأخير أو أي إصدار يأتي تاليًا، أو يريد فحص التزامات lint أولًا."
 description_zh: >-
   根据 Conventional Commits 提交记录生成发布说明并更新 CHANGELOG.md，计算下一个 semver 版本号，还能在合并前校验提交格式。
 examples_zh:
   - "根据上次发布以来的提交生成 CHANGELOG.md 条目，并告诉我该升到哪个版本"
   - "检查一下这批提交是否符合 Conventional Commits 规范"
-examples_ar:
-  - "استخدم مولّد سجل التغييرات لهذه المهمة"
-  - "ساعدني في تطبيق مولّد سجل التغييرات على مشروعي الحالي"
 ---
 
 # Changelog Generator

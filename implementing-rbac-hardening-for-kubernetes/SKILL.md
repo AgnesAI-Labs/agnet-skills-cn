@@ -1,6 +1,5 @@
 ---
 name: "implementing-rbac-hardening-for-kubernetes"
-name_ar: "تقوية RBAC في Kubernetes"
 description: >-
   Hardens Kubernetes RBAC by designing least-privilege Roles and ClusterRoles, auditing RoleBindings, eliminating cluster-admin sprawl, separating service accounts, and integrating an external OIDC identity provider. Use when tightening cluster access control, removing excessive ClusterRoleBindings, or hardening service-account permissions against escalation and lateral movement. Keywords: RBAC, Role, ClusterRole, RoleBinding, least privilege, service account, OIDC, cluster-admin. Do not use for discovering existing escalation paths - use auditing-kubernetes-rbac-privilege-escalation.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - rbac
   - kubernetes
@@ -17,14 +15,10 @@ examples:
   - Use implementing rbac hardening for kubernetes for this task
   - Help me apply implementing rbac hardening for kubernetes to my current project
 name_zh: "Kubernetes RBAC 加固"
-description_ar: "يقوّي RBAC في Kubernetes عبر تصميم Roles وClusterRoles بأقل صلاحية، وتدقيق RoleBindings، وإزالة انتشار cluster-admin، وفصل حسابات الخدمة، ودمج مزود هوية OIDC خارجي. يُستخدم عند تشديد التحكم في الوصول إلى العنقود، أو إزالة ClusterRoleBindings المفرطة، أو تقوية صلاحيات حسابات الخدمة ضد التصعيد والحركة الجانبية. كلمات مفتاحية: RBAC، Role، ClusterRole، RoleBinding، أقل صلاحية، حساب الخدمة، OIDC، cluster-admin. لا يُستخدم لاكتشاف مسارات التصعيد الحالية — استخدم auditing-kubernetes-rbac-privilege-escalation."
 description_zh: "加固 Kubernetes RBAC：设计最小权限的 Role 与 ClusterRole、审计 RoleBinding、清理过多的 cluster-admin 授权、分离 ServiceAccount 权限并接入外部 OIDC 身份提供方，防止权限提升与横向移动。"
 examples_zh:
   - "审计集群里所有 ClusterRoleBinding，找出过度授权和 cluster-admin 泛滥的地方"
   - "把管理员接入外部 OIDC 登录，并给每个微服务单独建最小权限 ServiceAccount"
-examples_ar:
-  - "استخدم تقوية RBAC في Kubernetes لهذه المهمة"
-  - "ساعدني في تطبيق تقوية RBAC في Kubernetes على مشروعي الحالي"
 ---
 
 # Implementing RBAC Hardening for Kubernetes

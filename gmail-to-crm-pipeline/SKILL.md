@@ -1,6 +1,5 @@
 ---
 name: gmail-to-crm-pipeline
-name_ar: "خط أنابيب Gmail إلى CRM"
 description: >-
   Uses MCP Connectors to read Gmail inbound leads, score them by ICP fit, draft
   personalized responses, and log qualified leads to your CRM. Turns your inbox
@@ -11,7 +10,6 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - gmail
   - to
@@ -21,15 +19,11 @@ examples:
   - Use gmail to crm pipeline for this task
   - Help me apply gmail to crm pipeline to my current project
 name_zh: "Gmail 邮件线索转 CRM"
-description_ar: "يستخدم موصّلات MCP لقراءة العملاء المحتملين الواردين في Gmail، وتقييمهم وفق ملاءمة ICP، وصياغة ردود مخصصة، وتسجيل العملاء المحتملين المؤهلين في CRM. يحوّل بريدك الوارد إلى خط أنابيب مؤتمت."
 description_zh: >-
   通过 MCP 连接器读取 Gmail 收件箱中的潜在客户邮件，按理想客户画像评分、起草个性化回复，并把合格线索和联系人信息写入 CRM 数据库。
 examples_zh:
   - "把今天 Gmail 里没读的询价邮件筛选出来，按 ICP 打分后写入 CRM。"
   - "给符合画像的潜在客户起草回复草稿，并把联系人和公司信息录入 Supabase。"
-examples_ar:
-  - "استخدم خط أنابيب Gmail إلى CRM لهذه المهمة"
-  - "ساعدني في تطبيق خط أنابيب Gmail إلى CRM على مشروعي الحالي"
 ---
 
 # Gmail-to-CRM Pipeline

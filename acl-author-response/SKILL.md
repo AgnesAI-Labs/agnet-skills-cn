@@ -1,6 +1,5 @@
 ---
 name: "acl-author-response"
-name_ar: "استجابة المؤلف ACL"
 description: >-
   Use when drafting an ACL author response inside an ACL Rolling Review cycle on OpenReview, covering the response window before meta-review, reviewer discussion dynamics, score-change strategy, flagging review issues to the area chair, anonymity rules, and deciding between responding now versus revising for a later ARR cycle.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - acl
   - author
@@ -18,14 +16,10 @@ examples:
   - Use acl author response for this task
   - Help me apply acl author response to my current project
 name_zh: "ACL 审稿回复"
-description_ar: "يُستخدم عند صياغة استجابة المؤلف في ACL ضمن دورة ACL Rolling Review على OpenReview، ويغطي نافذة الرد قبل المراجعة الشاملة (meta-review)، وديناميكيات نقاش المحكمين، واستراتيجية تغيير الدرجات، وإبلاغ رئيس المجال بمشكلات المراجعة، وقواعد إخفاء الهوية، والاختيار بين الرد الآن أو المراجعة لدورة ARR لاحقة."
 description_zh: "在 ACL Rolling Review 周期内起草作者答复：把握 meta-review 前的回复窗口、审稿人讨论动态与提分策略，把评审中的问题向领域主席标注，遵守匿名规则，并权衡本轮回复还是修改后投下一个 ARR 周期。"
 examples_zh:
   - "ARR 的审稿意见出来了，帮我写一份给领域主席和审稿人的回复"
   - "两轮 ARR 投稿之间该怎么决定是回复本轮还是改投下一轮？"
-examples_ar:
-  - "استخدم استجابة المؤلف ACL لهذه المهمة"
-  - "ساعدني في تطبيق استجابة المؤلف ACL على مشروعي الحالي"
 ---
 
 # ACL Author Response

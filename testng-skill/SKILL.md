@@ -1,6 +1,5 @@
 ---
 name: testng-skill
-name_ar: "اختبارات TestNG"
 description: >-
   Generates TestNG tests in Java with groups, data providers, parallel
   execution, XML suite configuration, and listeners. Use when user mentions
@@ -12,7 +11,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - testng
   - skill
@@ -20,15 +18,11 @@ examples:
   - Use testng skill for this task
   - Help me apply testng skill to my current project
 name_zh: "TestNG 测试"
-description_ar: "يولّد اختبارات TestNG بلغة Java مع المجموعات وموفّرات البيانات والتنفيذ المتوازي وإعداد جناح XML والمستمعين (listeners). يُستخدم عند ذكر المستخدم «TestNG» أو «@DataProvider» أو «testng.xml» أو «groups». يُفعَّل عند: «TestNG»، «@DataProvider»، «testng.xml»، «TestNG suite»، «parallel tests Java»."
 description_zh: >-
   生成 Java 的 TestNG 测试，支持测试分组、@DataProvider、并行执行、testng.xml 套件配置、监听器和软断言。
 examples_zh:
   - "帮我用 TestNG 写一组带分组的登录接口测试，并用 DataProvider 提供多组数据"
   - "配置 testng.xml 让这些测试并行执行，再加一个失败时截图的监听器"
-examples_ar:
-  - "استخدم اختبارات TestNG لهذه المهمة"
-  - "ساعدني في تطبيق اختبارات TestNG على مشروعي الحالي"
 ---
 
 # TestNG Testing Skill

@@ -1,6 +1,5 @@
 ---
 name: "implementing-ransomware-backup-strategy"
-name_ar: "استراتيجية نسخ احتياطي للفدية"
 description: >-
   'Designs a ransomware-resilient backup strategy using the 3-2-1-1-0 methodology (3 copies, 2 media types, 1 offsite, 1 immutable/air-gapped, 0 restore errors), configuring RPO/RTO-aligned schedules, isolating backup credentials, and automating restore testing. Use when planning ransomware backup resilience or air-gapped/immutable backup architecture. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - ransomware
   - backup
@@ -18,14 +16,10 @@ examples:
   - Use implementing ransomware backup strategy for this task
   - Help me apply implementing ransomware backup strategy to my current project
 name_zh: "勒索软件弹性备份策略"
-description_ar: "يصمم استراتيجية نسخ احتياطي مرنة أمام الفدية باستخدام منهجية 3-2-1-1-0 (3 نسخ، نوعا وسائط، نسخة خارج الموقع، نسخة غير قابلة للتغيير/معزولة هوائيًا، 0 أخطاء استعادة)، مع إعداد جداول متوافقة مع RPO/RTO، وعزل بيانات اعتماد النسخ الاحتياطي، وأتمتة اختبار الاستعادة. يُستخدم عند تخطيط مرونة النسخ الاحتياطي ضد الفدية أو بنية نسخ احتياطي معزولة هوائيًا/غير قابلة للتغيير."
 description_zh: "按 3-2-1-1-0 方法（3 份副本、2 种介质、1 份异地、1 份不可变或气隙、0 恢复错误）设计抵御勒索软件的备份策略，配置与 RPO/RTO 匹配的计划、隔离备份凭据并自动化恢复测试。"
 examples_zh:
   - "按 3-2-1-1-0 原则帮我设计一套勒索软件打不掉的备份架构，并定好 RPO/RTO"
   - "怎么隔离备份系统的凭据，并定时自动演练恢复验证 0 错误？"
-examples_ar:
-  - "استخدم استراتيجية نسخ احتياطي للفدية لهذه المهمة"
-  - "ساعدني في تطبيق استراتيجية نسخ احتياطي للفدية على مشروعي الحالي"
 ---
 # Implementing Ransomware Backup Strategy
 

@@ -1,6 +1,5 @@
 ---
 name: "soil-biology-and-biochemistry"
-name_ar: "بيولوجيا وكيمياء التربة"
 description: >-
   Use when targeting Soil Biology & Biochemistry or deciding whether a soil-science manuscript fits this venue. Encodes the journal's fit, the soil-process-mechanism bar, evidence and data-reporting expectations, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - soil
   - biology
@@ -18,14 +16,10 @@ examples:
   - Use soil biology and biochemistry for this task
   - Help me apply soil biology and biochemistry to my current project
 name_zh: "《Soil Biology & Biochemistry》期刊匹配"
-description_ar: "استخدمه عند استهداف Soil Biology & Biochemistry أو تقرير ما إذا كانت مخطوطة في علوم التربة تناسب هذا المنفذ. يرمّز ملاءمة المجلة، ومعيار آلية عمليات التربة، وتوقعات الأدلة والإبلاغ عن البيانات، وأسلوب المجلة، وإعادة الفحص الرسمي للتقديم، وقواعد الرفض المكتبي."
 description_zh: "核对土壤科学稿件是否适合 Elsevier 的 Soil Biology & Biochemistry：该刊要求土壤生物与生化过程的机制性理解，如有机质动态、微生物生态、养分循环、土壤碳与胞外酶，不接受只有群落描述或农艺结果而无过程机制的调查。"
 examples_zh:
   - "我的土壤微生物群落调查适不适合投 Soil Biology & Biochemistry"
   - "帮我按 SBB 的机制性要求把这篇土壤碳循环论文重新框定"
-examples_ar:
-  - "استخدم بيولوجيا وكيمياء التربة لهذه المهمة"
-  - "ساعدني في تطبيق بيولوجيا وكيمياء التربة على مشروعي الحالي"
 ---
 
 # Soil Biology & Biochemistry (soil-biology-and-biochemistry)

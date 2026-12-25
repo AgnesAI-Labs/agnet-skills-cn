@@ -1,6 +1,5 @@
 ---
 name: "jedpsych-open-science-and-transparency"
-name_ar: "العلم المفتوح والشفافية — JEP"
 description: >-
   Use when meeting the Journal of Educational Psychology's open-science requirements — the Transparency and Openness subsection stating data/materials/analysis-code availability with persistent identifiers, JARS-compliant reporting, preregistration disclosure (encouraged, not mandatory), and Open Science Badges. Prepares compliance for masked review; it does not waive requirements.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jedpsych
   - open
@@ -19,14 +17,10 @@ examples:
   - Use jedpsych open science and transparency for this task
   - Help me apply jedpsych open science and transparency to my current project
 name_zh: "《Journal of Educational Psychology》开放科学与透明度"
-description_ar: "استخدمها عند تلبية متطلبات العلم المفتوح لـ Journal of Educational Psychology — قسم الشفافية والانفتاح الذي يوضح توفر البيانات/المواد/كود التحليل بمعرّفات دائمة، والتقرير المتوافق مع JARS، والإفصاح عن التسجيل المسبق (مشجَّع لا إلزامي)، وشارات العلم المفتوح. تجهّز الامتثال للمراجعة المخفية؛ ولا تعفي من المتطلبات."
 description_zh: "按 APA 透明与开放框架准备《Journal of Educational Psychology》的透明与开放小节：说明数据、材料和代码是否存入带持久标识符的可信仓库，处理预注册披露与开放科学徽章，并保证盲审时链接匿名。"
 examples_zh:
   - "教育心理学杂志要求的透明与开放小节该怎么写，帮我理清数据和代码的存放说明"
   - "我的数据不能公开，怎么在教育心理学杂志稿件里合规地说明并申请开放科学徽章"
-examples_ar:
-  - "استخدم العلم المفتوح والشفافية — JEP لهذه المهمة"
-  - "ساعدني في تطبيق العلم المفتوح والشفافية — JEP على مشروعي الحالي"
 ---
 
 # Open Science & Transparency (jedpsych-open-science-and-transparency)

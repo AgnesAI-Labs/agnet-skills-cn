@@ -1,8 +1,6 @@
 ---
 name: azure-storage-blob-rust
-name_ar: "Azure Blob Storage لـ Rust"
 name_zh: "Blob 存储 Rust"
-description_ar: "مكتبة Azure Blob Storage لـ Rust. رفع blobs وإدارتها وحاوياتها وتنزيلها. المحفزات: «blob storage rust»، «BlobClient rust»، «upload blob rust»، «download blob rust»، «storage container rust»، «BlobServiceClient rust»."
 description: |-
   Azure Blob Storage library for Rust. Upload, download, and manage blobs and containers.
   Triggers: "blob storage rust", "BlobClient rust", "upload blob rust", "download blob rust", "storage container rust", "BlobServiceClient rust".
@@ -10,16 +8,12 @@ description_zh: "Azure Blob Storage Rust 库：上传、下载和管理 Blob 与
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Upload a file to blob storage from Rust"
   - "Download a blob as a stream"
 examples_zh:
   - "在 Rust 里把文件上传到 Blob 存储"
   - "以流方式下载一个 Blob"
-examples_ar:
-  - "ارفع ملفًا إلى تخزين blob من Rust"
-  - "نزّل blob كتدفق"
 author: Microsoft
 version: 1.0.0
 tags:

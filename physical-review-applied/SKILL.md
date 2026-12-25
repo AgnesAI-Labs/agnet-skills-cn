@@ -1,6 +1,5 @@
 ---
 name: "physical-review-applied"
-name_ar: "Physical Review Applied"
 description: >-
   Use when targeting Physical Review Applied (PRApplied) or deciding whether an applied-physics manuscript bridging fundamental physics and devices, quantum technology, photonics, energy, or sensing fits this APS venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - physical
   - review
@@ -18,14 +16,10 @@ examples:
   - Use physical review applied for this task
   - Help me apply physical review applied to my current project
 name_zh: "《Physical Review Applied》期刊匹配"
-description_ar: "استخدمه عند استهداف Physical Review Applied (PRApplied) أو تقرير ما إذا كانت مخطوطة فيزياء تطبيقية تربط الفيزياء الأساسية بالأجهزة أو تقنية الكم أو الفوتونيات أو الطاقة أو الاستشعار تناسب هذه الجهة من APS. يتضمن ملاءمة الدورية والتأطير ومعيار المنهجية والأدلة وأسلوب الدورية وإعادة الفحص الرسمي عند الإرسال وتقنيات الرفض المكتبي."
 description_zh: "评估应用物理稿件是否适合 APS 的 Physical Review Applied：看工作在基础物理与器件、量子技术、光子学、能源或传感之间是否建立了清晰联系，并检查易读性、方法证据标准、体例与直接拒稿风险。"
 examples_zh:
   - "我做的量子器件工作适合投 Physical Review Applied 吗"
   - "帮我按 PRApplied 的定位重写引言，强调物理机制如何带来实际功能"
-examples_ar:
-  - "استخدم Physical Review Applied لهذه المهمة"
-  - "ساعدني في تطبيق Physical Review Applied على مشروعي الحالي"
 ---
 
 # Physical Review Applied (physical-review-applied)

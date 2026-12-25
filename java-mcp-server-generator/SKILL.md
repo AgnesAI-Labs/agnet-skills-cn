@@ -1,23 +1,17 @@
 ---
 name: java-mcp-server-generator
-name_ar: "مولّد خوادم MCP بـ Java"
 name_zh: "Java MCP 服务器生成"
-description_ar: "استخدم هذه المهارة عندما يريد المستخدم إنشاء خادم Model Context Protocol (MCP) بلغة Java أو في تطبيق Spring Boot. استخدمها أيضًا عندما يريد المستخدم أن يستعمل وكلاء AI، مثل GitHub Copilot أو Claude، شيفرة Java أو واجهة API أو قاعدة بيانات. استخدمها حتى لو لم يذكر المستخدم «MCP». تبني المهارة مشروع Maven أو Gradle مع MCP Java SDK 2.x والأدوات واختبارات JUnit وإعداد العميل. لا تستخدمها لخوادم Quarkus/Quarkiverse MCP (استخدم تعليمة quarkus-mcp-server-sse)، ولا لعميل MCP، ولا لخادم بلغة أخرى."
 description: "Use this skill when the user wants to create a Model Context Protocol (MCP) server in Java or in a Spring Boot app. Also use it when the user wants AI agents, such as GitHub Copilot or Claude, to use Java code, an API, or a database. Use it even if the user does not say \"MCP\". The skill makes a Maven or Gradle project with the MCP Java SDK 2.x, tools, JUnit tests, and client configuration. Do not use it for Quarkus/Quarkiverse MCP servers (use the `quarkus-mcp-server-sse` instruction), for an MCP client or for a server in another language."
 description_zh: "用官方 MCP Java SDK 2.x 创建 Java/Spring Boot 的 MCP 服务器：Maven/Gradle 项目、工具、JUnit 测试与客户端配置。想让智能体调用 Java 代码或数据库时使用；Quarkus 场景走 quarkus 专属技能。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 examples:
   - "Generate an MCP server for our Java API"
   - "Expose this database as MCP tools"
 examples_zh:
   - "为我们的 Java API 生成一个 MCP 服务器"
   - "把数据库暴露成 MCP 工具"
-examples_ar:
-  - "ولّد خادم MCP لواجهة Java API لدينا"
-  - "اعرض قاعدة البيانات هذه كأدوات MCP"
 author: GitHub
 version: 1.0.0
 tags:

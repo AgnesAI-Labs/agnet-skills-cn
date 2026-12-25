@@ -1,6 +1,5 @@
 ---
 name: "cell-writing"
-name_ar: "الكتابة لـ Cell"
 description: >-
   Use to structure a Cell Article and hold its length — Summary, Introduction, Results, Discussion, STAR Methods, figure legends, references — with main-text length and display-item budgets, and Results subheadings driving the single arc.
 author: "brycewang-stanford"
@@ -9,21 +8,16 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cell
 examples:
   - Use cell writing for this task
   - Help me apply cell writing to my current project
 name_zh: "《Cell》正文写作"
-description_ar: "تُستخدم لهيكلة مقالة Cell والالتزام بطولها — Summary وIntroduction وResults وDiscussion وSTAR Methods وتسميات الرسوم والمراجع — ضمن ميزانيات طول المتن وعناصر العرض، مع عناوين فرعية للنتائج تقود القوس الواحد."
 description_zh: "搭建 Cell Article 的正文结构并控制篇幅：Summary、Introduction、Results、Discussion、STAR Methods、图注和参考文献，把握正文与图表预算，用 Results 小标题驱动单一主线。"
 examples_zh:
   - "帮我按 Cell Article 的结构重排正文并控制主文和图的总量"
   - "我的 Results 小标题太零散，怎么用它们串起 Cell 要求的主线？"
-examples_ar:
-  - "استخدم الكتابة لـ Cell لهذه المهمة"
-  - "ساعدني في تطبيق الكتابة لـ Cell على مشروعي الحالي"
 ---
 
 # Main-Text Writing & Structure (cell-writing)

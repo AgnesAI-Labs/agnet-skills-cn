@@ -1,6 +1,5 @@
 ---
 name: aws-dynamodb
-name_ar: "Amazon DynamoDB"
 description: >-
   Amazon DynamoDB is a fully managed NoSQL key-value and document database with
   single-digit millisecond reads and writes. Use this skill to design tables
@@ -15,7 +14,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - aws
   - dynamodb
@@ -26,15 +24,11 @@ examples:
   - Use aws dynamodb for this task
   - Help me apply aws dynamodb to my current project
 name_zh: "Amazon DynamoDB 数据库"
-description_ar: "Amazon DynamoDB قاعدة بيانات NoSQL مُدارة بالكامل من نوع قيمة-مفتاح ومستند بقراءات وكتابات بمللي ثانية أحادية الرقم. استخدم هذه المهارة لتصميم الجداول بمفاتيح التقسيم والترتيب، وإضافة فهارس ثانوية عالمية ومحلية، وكتابة واستعلام العناصر باستخدام AWS CLI وboto3، واستخدام الكتابات الشرطية والمعاملات، وتفعيل التدفقات وTTL، وتطبيق تصميم الجدول الواحد. يُستخدم عندما يقول شخص «أنشئ جدول DynamoDB» أو «استعلم بمفتاح الترتيب» أو «أضف GSI» أو «أجعل العناصر تنتهي تلقائيًا»."
 description_zh: >-
   设计和管理 DynamoDB 表，包括分区键与排序键、二级索引、单表设计、条件写入、事务、Streams 与 TTL，并用 AWS CLI 或 boto3 读写查询。
 examples_zh:
   - "帮我给订单表设计分区键和排序键，并加一个按用户查询的 GSI"
   - "写一个 DynamoDB 事务，库存充足时才扣减并同时创建订单"
-examples_ar:
-  - "استخدم Amazon DynamoDB لهذه المهمة"
-  - "ساعدني في تطبيق Amazon DynamoDB على مشروعي الحالي"
 ---
 
 # AWS DynamoDB

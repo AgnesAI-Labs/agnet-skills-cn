@@ -1,6 +1,5 @@
 ---
 name: "amj-theory-development"
-name_ar: "تطوير النظرية AMJ"
 description: >-
   Use when the theoretical argument and hypotheses are the bottleneck for an Academy of Management Journal (AMJ) manuscript — building a mechanism and deriving testable hypotheses a priori. Constructs the theory; it does not run the analysis (amj-data-analysis) or write the final contribution paragraph (amj-contribution-framing).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - amj
   - theory
@@ -18,14 +16,10 @@ examples:
   - Use amj theory development for this task
   - Help me apply amj theory development to my current project
 name_zh: "《Academy of Management Journal》理论构建"
-description_ar: "يُستخدم عندما تكون الحجة النظرية والفرضيات عنق الزجاجة لمخطوطة Academy of Management Journal (AMJ) — بناء آلية واشتقاق فرضيات قابلة للاختبار مسبقًا. يبني النظرية؛ ولا ينفّذ التحليل (amj-data-analysis) أو يكتب فقرة الإسهام النهائية (amj-contribution-framing)."
 description_zh: "当理论论证和假设是 AMJ 稿件的瓶颈时，构建机制并先验推导可检验假设，避免无机制的直白预测或照结果倒写假设（HARKing），并为中介和调节建立理论。"
 examples_zh:
   - "我的假设都是『A 与 B 正相关』没有机制，帮我重写 AMJ 的理论推导"
   - "数据里有中介变量但没理论化，帮我补出机制和假设"
-examples_ar:
-  - "استخدم تطوير النظرية AMJ لهذه المهمة"
-  - "ساعدني في تطبيق تطوير النظرية AMJ على مشروعي الحالي"
 ---
 
 # Theory Development & Hypotheses (amj-theory-development)

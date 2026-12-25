@@ -1,6 +1,5 @@
 ---
 name: timesfm-forecasting
-name_ar: "التنبؤ بالسلاسل الزمنية باستخدام TimesFM"
 description: >-
   Performs zero-shot time-series forecasting with Google's TimesFM, including
   regular-grid CSV preparation, quantile forecasts, XReg covariates, and
@@ -13,7 +12,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - timesfm
   - forecasting
@@ -21,15 +19,11 @@ examples:
   - Use timesfm forecasting for this task
   - Help me apply timesfm forecasting to my current project
 name_zh: "TimesFM 时序预测工作流"
-description_ar: "ينفّذ التنبؤ بالسلاسل الزمنية بدون تدريب (zero-shot) باستخدام TimesFM من Google، بما في ذلك إعداد CSV على شبكة منتظمة، وتنبؤات الكميات (quantile)، ومتغيرات XReg المشتركة، والتقييم على بيانات محجوزة. يستخدم نقطة فحص TimesFM 2.5 المرخصة بـ Apache افتراضيًا، ويوثّق واجهة TimesFM 3.0 متعددة المتغيرات المختلفة ومتطلبات ترخيص الأوزان."
 description_zh: >-
   使用 Google 的 TimesFM 基础模型做零样本时间序列预测，涵盖规则网格 CSV 准备、分位数预测、XReg 协变量和留出集评估，默认使用 Apache 许可的 TimesFM 2.5 权重并说明 3.0 的差异。
 examples_zh:
   - "用 TimesFM 2.5 对这份每日销量 CSV 做零样本预测，输出 90% 置信区间"
   - "想用 TimesFM 3.0 的多变量接口并加入外部协变量，有哪些许可和 API 注意事项？"
-examples_ar:
-  - "استخدم التنبؤ بالسلاسل الزمنية باستخدام TimesFM لهذه المهمة"
-  - "ساعدني في تطبيق التنبؤ بالسلاسل الزمنية باستخدام TimesFM على مشروعي الحالي"
 ---
 
 # TimesFM Forecasting

@@ -1,6 +1,5 @@
 ---
 name: "journal-of-international-business-studies"
-name_ar: "دليل التقديم إلى مجلة دراسات الأعمال الدولية (JIBS)"
 description: >-
   Use when targeting Journal of International Business Studies (JIBS) or deciding whether an international-business / cross-border manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - international
@@ -19,14 +17,10 @@ examples:
   - Use journal of international business studies for this task
   - Help me apply journal of international business studies to my current project
 name_zh: "《Journal of International Business Studies》期刊匹配"
-description_ar: "استخدم هذه المهارة عند استهداف مجلة دراسات الأعمال الدولية (JIBS) أو عند تحديد ما إذا كانت مخطوطة في الأعمال الدولية أو الأعمال العابرة للحدود تناسب هذه المجلة. تضمّن ملاءمة المجلة، وصياغة الإطار، ومعيار المنهج والأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، ومبادئ الرفض المكتبي."
 description_zh: "评估国际商务与跨境研究稿件是否适合 Academy of International Business 旗舰刊 JIBS，要求国际或跨境维度处于核心而非附带，涉及跨国企业、FDI、跨国距离、全球战略与制度差异，并说明跨学科贡献与投稿前检查。"
 examples_zh:
   - "这篇跨国企业进入模式的稿子适合投 JIBS 吗？"
   - "检查我的国际商务论文是否把跨境维度放在了核心位置"
-examples_ar:
-  - "استخدم دليل التقديم إلى مجلة دراسات الأعمال الدولية (JIBS) لهذه المهمة"
-  - "ساعدني في تطبيق دليل التقديم إلى مجلة دراسات الأعمال الدولية (JIBS) على مشروعي الحالي"
 ---
 
 # Journal of International Business Studies (journal-of-international-business-studies)

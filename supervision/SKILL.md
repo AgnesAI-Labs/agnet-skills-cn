@@ -1,6 +1,5 @@
 ---
 name: supervision
-name_ar: "Supervision"
 description: >-
   Supervision is a Python library of reusable computer-vision utilities: it
   wraps detection results in one Detections object, draws boxes, labels, masks
@@ -16,7 +15,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - computer-vision
   - object-detection
@@ -27,15 +25,11 @@ examples:
   - Use supervision for this task
   - Help me apply supervision to my current project
 name_zh: "Supervision 视觉工具库"
-description_ar: "Supervision مكتبة Python لأدوات رؤية حاسوبية قابلة لإعادة الاستخدام: تغلّف نتائج الكشف في كائن Detections واحد، وترسم الصناديق والتسميات والأقنعة وخرائط الحرارة على الإطارات، وتعدّ الأجسام في المناطق أو عبر الخطوط، وتشغّل الفيديو عبر دالة راجعة، وتحوّل مجموعات البيانات بين صيغ YOLO وCOCO. استخدمه عندما يقول المستخدم \"أشّر الاكتشافات على فيديو\" أو \"عدّ الأشخاص العابرين لخط\" أو \"عدّ الأجسام في منطقة مضلّعة\" أو \"قطّع صورة كبيرة لكشف الأجسام الصغيرة\" أو \"حوّل مجموعة بيانات COCO إلى YOLO\". لا يشحن نموذجًا أو متتبّعًا."
 description_zh: >-
   Python 计算机视觉工具库 Supervision，把检测结果统一封装为 Detections 对象，支持绘制标注、区域与越线计数、视频处理、切片推理及 YOLO 与 COCO 数据集转换。
 examples_zh:
   - "用 supervision 统计停车场摄像头左侧区域内的车辆数量"
   - "把这份 YOLO 数据集转换为 COCO 格式并留出 20% 验证集"
-examples_ar:
-  - "استخدم Supervision لهذه المهمة"
-  - "ساعدني في تطبيق Supervision على مشروعي الحالي"
 ---
 
 # Supervision — model-agnostic utilities for detection, annotation, zones and datasets

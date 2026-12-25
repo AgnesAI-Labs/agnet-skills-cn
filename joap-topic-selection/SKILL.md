@@ -1,6 +1,5 @@
 ---
 name: "joap-topic-selection"
-name_ar: "اختيار الموضوع — JAP"
 description: >-
   Use when deciding whether an I-O / applied-psychology project fits the Journal of Applied Psychology (JAP) and which article type to target. JAP wants a genuine theoretical contribution to work-and-organizational science backed by rigorous measurement, not a rigorous study with no theoretical advance. Frames the question and tests fit; it does not collect data.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - joap
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use joap topic selection for this task
   - Help me apply joap topic selection to my current project
 name_zh: "《Journal of Applied Psychology》选题定位"
-description_ar: "استخدمها عند تقرير ما إذا كان مشروع علم نفس صناعي/تنظيمي أو تطبيقي يناسب Journal of Applied Psychology (JAP) وأي نوع مقال تستهدفه. تريد JAP مساهمة نظرية حقيقية في علم العمل والتنظيم تدعمها قياسات صارمة، لا دراسة صارمة بلا تقدم نظري. تؤطر السؤال وتختبر الملاءمة؛ ولا تجمع البيانات."
 description_zh: "测试一个工业与组织心理学或应用心理学项目是否适合投《Journal of Applied Psychology》（JAP）以及该选哪种文章类型；该刊既要对工作与组织现象有真正的理论贡献，也要有扎实的测量与设计，两者缺一不可。"
 examples_zh:
   - "我这个领导力选题对 I-O 理论有新意吗，够不够投 JAP？"
   - "帮我判断这项研究该按 JAP 的 Feature Article 还是 Research Report 来写"
-examples_ar:
-  - "استخدم اختيار الموضوع — JAP لهذه المهمة"
-  - "ساعدني في تطبيق اختيار الموضوع — JAP على مشروعي الحالي"
 ---
 
 # Topic Selection & Fit (joap-topic-selection)

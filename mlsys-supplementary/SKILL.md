@@ -1,6 +1,5 @@
 ---
 name: "mlsys-supplementary"
-name_ar: "المواد التكميلية في MLSys"
 description: >-
   Use when deciding what goes into an MLSys appendix versus the 10-page body, exploiting the venue's unlimited separately-uploaded appendix that reviewers are not required to read, organizing configs, traces, extended results, and anonymized code pointers, and keeping supplementary material blinded for the research track.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - mlsys
   - supplementary
@@ -17,14 +15,10 @@ examples:
   - Use mlsys supplementary for this task
   - Help me apply mlsys supplementary to my current project
 name_zh: "MLSys 补充材料"
-description_ar: "استخدمه عند تقرير ما يذهب إلى ملحق MLSys مقابل متن 10 صفحات، والاستفادة من ملحق المؤتمر غير المحدود المرفوع منفصلاً والذي لا يُلزم المراجعون بقراءته، وتنظيم الإعدادات والآثار والنتائج الموسعة ومؤشرات الكود المجهولة، وإبقاء المواد التكميلية مخفية الهوية للمسار البحثي."
 description_zh: "决定 MLSys 投稿的哪些内容放 10 页正文、哪些放可无限长但评审没有义务阅读的独立附录：配置、trace、扩展结果和匿名代码指针该如何组织，并确保 research track 的补充材料保持盲化。"
 examples_zh:
   - "哪些内容该放进 MLSys 的 10 页正文、哪些丢进附录？帮我按审稿人会不会读来划分"
   - "帮我整理 MLSys 附录里的配置文件和 trace，并检查有没有泄露身份的信息"
-examples_ar:
-  - "استخدم المواد التكميلية في MLSys لهذه المهمة"
-  - "ساعدني في تطبيق المواد التكميلية في MLSys على مشروعي الحالي"
 ---
 
 # MLSys Supplementary

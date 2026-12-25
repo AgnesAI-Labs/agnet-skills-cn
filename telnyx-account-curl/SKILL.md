@@ -1,6 +1,5 @@
 ---
 name: "telnyx-account-curl"
-name_ar: "الحساب — REST API (curl)"
 description: >-
   Manage account balance, payments, invoices, webhooks, and view audit logs and detail records. This skill provides REST API (curl) examples.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - account
@@ -18,14 +16,10 @@ examples:
   - Use telnyx account curl for this task
   - Help me apply telnyx account curl to my current project
 name_zh: "Telnyx 账户账单与审计（cURL）"
-description_ar: "أدِر رصيد الحساب والمدفوعات والفواتير وwebhooks، واعرض سجلات التدقيق وسجلات التفاصيل. توفّر هذه المهارة أمثلة REST API (curl)."
 description_zh: "通过 Telnyx REST API（curl）管理账户余额、付款、发票和 webhook 配置，并查询审计日志与通话/消息明细记录（detail records）。"
 examples_zh:
   - "用 curl 查一下 Telnyx 账户余额和最近一张发票"
   - "用 curl 列出上个月的 Telnyx 审计日志"
-examples_ar:
-  - "استخدم الحساب — REST API (curl) لهذه المهمة"
-  - "ساعدني في تطبيق الحساب — REST API (curl) على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

@@ -1,6 +1,5 @@
 ---
 name: "modeling-threats-with-opencti"
-name_ar: "نمذجة التهديدات بـ OpenCTI"
 description: >-
   Deploy OpenCTI (Filigran) via Docker Compose and use the pycti Python client to model threat actors, intrusion sets, campaigns, and indicators as a STIX 2.1 knowledge graph with relationships (uses, attributed-to, targets). Use when building a centralized threat-intel knowledge base, correlating IOCs from multiple feeds into one adversary graph, or producing STIX bundles for detection engineering.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - modeling
   - threats
@@ -18,14 +16,10 @@ examples:
   - Use modeling threats with opencti for this task
   - Help me apply modeling threats with opencti to my current project
 name_zh: "OpenCTI 威胁建模知识图谱"
-description_ar: "انشر OpenCTI (Filigran) عبر Docker Compose واستخدم عميل pycti في Python لنمذجة الجهات الفاعلة في التهديدات ومجموعات الاختراق والحملات والمؤشرات كرسم معرفة STIX 2.1 بعلاقات (uses، attributed-to، targets). استخدمه عند بناء قاعدة معرفة مركزية لاستخبارات التهديدات، أو ربط IOCs من عدة مصادر في رسم خصم واحد، أو إنتاج حزم STIX لهندسة الكشف."
 description_zh: "用 Docker Compose 部署 OpenCTI 并借助 pycti 把威胁组织、入侵集合、攻击活动、恶意软件和指标建模为 STIX 2.1 知识图谱，建立 uses、attributed-to、targets 等关系，用于集中威胁情报库和检测工程。"
 examples_zh:
   - "用 Docker 部署 OpenCTI 并用 pycti 把几个 APT 组织和相关指标建成知识图谱"
   - "把 MISP 里的 IOC 汇入 OpenCTI 并关联到对应的攻击活动和分析报告"
-examples_ar:
-  - "استخدم نمذجة التهديدات بـ OpenCTI لهذه المهمة"
-  - "ساعدني في تطبيق نمذجة التهديدات بـ OpenCTI على مشروعي الحالي"
 ---
 # Modeling Threats with OpenCTI
 

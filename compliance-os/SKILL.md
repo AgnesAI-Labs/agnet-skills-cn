@@ -1,6 +1,5 @@
 ---
 name: compliance-os
-name_ar: "نظام الامتثال"
 description: >-
   Use when running several compliance frameworks at once: which apply, where
   controls overlap, a mock audit or one evidence checklist. Runs
@@ -12,7 +11,6 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - compliance
   - os
@@ -20,15 +18,11 @@ examples:
   - Use compliance os for this task
   - Help me apply compliance os to my current project
 name_zh: "多框架合规统筹"
-description_ar: "استخدمه عند تشغيل عدة أطر امتثال في آنٍ واحد: أيها ينطبق، وأين تتداخل الضوابط، أو تدقيق تجريبي أو قائمة أدلة واحدة. يشغّل framework_selector.py وcross_framework_mapper.py وaudit_simulator.py وevidence_pool_generator.py."
 description_zh: >-
   同时管理多个合规框架时使用，判断哪些框架适用、控制项在哪里重叠，并生成模拟审计、统一证据清单和审计日历。
 examples_zh:
   - "我们准备同时做 SOC2 和 ISO 27001，帮我看看哪些控制项可以复用"
   - "帮我生成一份多框架统一的证据收集清单"
-examples_ar:
-  - "استخدم نظام الامتثال لهذه المهمة"
-  - "ساعدني في تطبيق نظام الامتثال على مشروعي الحالي"
 ---
 
 # Compliance OS — Meta-Orchestrator

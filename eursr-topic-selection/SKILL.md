@@ -1,6 +1,5 @@
 ---
 name: "eursr-topic-selection"
-name_ar: "اختيار موضوع ESR"
 description: >-
   Use when deciding whether a sociology project fits the European Sociological Review (ESR) and whether to write a full Article, a Comment/Reply, or a Data Brief. ESR is Europe's flagship quantitative-sociology journal, so the test is a portable mechanism studied with a rigorous comparative or longitudinal quantitative design. Frames the question; it does not collect data.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - eursr
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use eursr topic selection for this task
   - Help me apply eursr topic selection to my current project
 name_zh: "《European Sociological Review》选题定位"
-description_ar: "يُستخدم عند تقرير ما إذا كان مشروع سوسيولوجي يناسب European Sociological Review (ESR) وما إذا كان يُكتب كمقالة كاملة أو تعليق/رد أو موجز بيانات. ESR هي المجلة الرائدة لسوسيولوجيا الكم في أوروبا، لذا فالمعيار هو آلية قابلة للانتقال تُدرس بتصميم كمي مقارن أو طولي صارم. يؤطر السؤال؛ ولا يجمع البيانات."
 description_zh: "判断社会学项目是否适合投欧洲定量社会学旗舰期刊 ESR，以及应写完整 Article、Comment/Reply 还是 Data Brief；检验标准是能否用严谨的比较或纵向定量设计研究可迁移的机制。"
 examples_zh:
   - "我这个跨国社会学研究适合投 ESR 吗？"
   - "论文被说成「单国研究」，怎么重新定位选题才够 ESR 门槛？"
-examples_ar:
-  - "استخدم اختيار موضوع ESR لهذه المهمة"
-  - "ساعدني في تطبيق اختيار موضوع ESR على مشروعي الحالي"
 ---
 
 # Topic Selection & Fit (eursr-topic-selection)

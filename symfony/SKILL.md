@@ -1,6 +1,5 @@
 ---
 name: symfony
-name_ar: "Symfony"
 description: >-
   Symfony is a PHP framework for building web applications and APIs from
   reusable components: routing and controllers, dependency injection, Doctrine
@@ -15,7 +14,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - php
   - framework
@@ -26,15 +24,11 @@ examples:
   - Use symfony for this task
   - Help me apply symfony to my current project
 name_zh: "Symfony 框架开发"
-description_ar: "Symfony إطار PHP لبناء تطبيقات ويب وواجهات API من مكوّنات قابلة لإعادة الاستخدام: التوجيه والمتحكمات، وحقن التبعيات، وDoctrine ORM، والتحقق، والأمان، وطابور Messenger. استخدمه عندما يطلب المستخدم إنشاء مشروع Symfony أو ترقيته، أو كتابة متحكمات أو كيانات أو ترحيلات، أو التحقق من حمولات الطلبات، أو تشغيل مهام خلفية بـ Messenger، أو بناء REST API مع API Platform، أو تصحيح أخطاء الخدمات والمسارات عبر bin/console."
 description_zh: >-
   使用 PHP 框架 Symfony 构建 Web 应用与 API，涵盖路由控制器、依赖注入、Doctrine ORM、验证、安全、Messenger 队列以及 API Platform。
 examples_zh:
   - "用 Symfony 写一个带请求体校验的 JSON 接口"
   - "把欢迎邮件的发送放到 Messenger 后台队列里处理"
-examples_ar:
-  - "استخدم Symfony لهذه المهمة"
-  - "ساعدني في تطبيق Symfony على مشروعي الحالي"
 ---
 
 # Symfony — Enterprise PHP Framework

@@ -1,23 +1,17 @@
 ---
 name: azure-kusto-graph
-name_ar: "رسوم Kusto"
 name_zh: "Kusto 图查询"
-description_ar: "يبني ويستعلم عن رسوم Kusto من اللغة الطبيعية. يغطي الرسوم العابرة (make-graph) ونماذج/لقطات الرسوم الدائمة ومطابقة الأنماط (graph-match) وأقصر المسارات والمكونات المتصلة وتصدير الرسم إلى جدول. يولّد تفكير الحواف أولًا: عرّف الحواف وعرّف عمليات البحث عن العقد وunion وmake-graph. متى: make-graph وgraph-match وgraph-shortest-paths وgraph-to-table وgraph-mark-components والرسم الدائم ونموذج الرسم ولقطة الرسم وبناء رسم من البيانات والعثور على مسارات بين العقد ومطابقة الأنماط في الرسم والمكونات المتصلة والرسم العابر وKusto graph وKQL graph."
 description: "Build and query Kusto graphs from natural language. Covers transient graphs (make-graph), persistent graph models/snapshots, pattern matching (graph-match), shortest paths, connected components, and graph-to-table export. Generates the edges-first thinking: define edges, define node lookups, union, make-graph. WHEN: make-graph, graph-match, graph-shortest-paths, graph-to-table, graph-mark-components, persistent graph, graph model, graph snapshot, build a graph from data, find paths between nodes, pattern matching in graph, connected components, transient graph, Kusto graph, KQL graph."
 description_zh: "从自然语言构建和查询 Kusto 图：临时图（make-graph）、持久图模型/快照、graph-match 模式匹配、最短路径与连通分量，遵循先定边再建图的思路。需要做图关系分析时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 examples:
   - "Find the shortest path between these nodes"
   - "Build a graph from our event relationships"
 examples_zh:
   - "找出这两个节点之间的最短路径"
   - "按事件关系建一张图再查连通分量"
-examples_ar:
-  - "اعثر على أقصر مسار بين هذه العقد"
-  - "ابنِ رسمًا من علاقات أحداثنا"
 author: Microsoft
 version: 1.2.1
 tags:

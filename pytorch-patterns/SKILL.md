@@ -1,23 +1,17 @@
 ---
 name: pytorch-patterns
-name_ar: "أنماط PyTorch"
 name_zh: "PyTorch 训练模式"
-description_ar: "أنماط وأفضل ممارسات التعلم العميق في PyTorch لبناء خطوط أنابيب تدريب ومعماريات نماذج وتحميل بيانات قوية وفعّالة وقابلة للتكرار."
 description: PyTorch deep learning patterns and best practices for building robust, efficient, and reproducible training pipelines, model architectures, and data loading.
 description_zh: "PyTorch 深度学习模式与最佳实践：健壮高效的训练管道、模型架构与数据加载，强调可复现性。写新模型或训练脚本时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 examples:
   - "Make this training pipeline reproducible"
   - "Optimize the DataLoader for throughput"
 examples_zh:
   - "让训练流程可以复现"
   - "优化一下 DataLoader 的吞吐"
-examples_ar:
-  - "اجعل خط أنابيب التدريب هذا قابلاً للتكرار"
-  - "حسّن DataLoader لتحسين الإنتاجية"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

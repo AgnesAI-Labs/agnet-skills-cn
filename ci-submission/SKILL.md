@@ -1,6 +1,5 @@
 ---
 name: "ci-submission"
-name_ar: "إرسال CI"
 description: >-
   Use when running the final pre-submission preflight for Critical Inquiry (CI) via Editorial Manager — format selection, the 9,500-word limit (including discursive notes and all bibliographical information), Microsoft Word manuscript, Chicago (17th ed.) footnotes with no works-cited list, separate 300 ppi JPEG/TIFF images with author-secured permissions, and the no-simultaneous-submission rule. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ci
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use ci submission for this task
   - Help me apply ci submission to my current project
 name_zh: "《Critical Inquiry》投稿检查"
-description_ar: "تُستخدم عند تنفيذ الفحص النهائي قبل الإرسال إلى Critical Inquiry (CI) عبر Editorial Manager — اختيار التنسيق، وحد 9,500 كلمة (بما فيه الحواشي الاستطرادية وكل المعلومات الببليوغرافية)، ومخطوطة Microsoft Word، وحواشٍ سفلية بأسلوب Chicago (الطبعة 17) بلا قائمة أعمال مستشهد بها، وصور JPEG/TIFF منفصلة بدقة 300 ppi بأذونات يضمنها المؤلف، وقاعدة عدم الإرسال المتزامن. فحوصات نهائية؛ ولا تكتب المحتوى."
 description_zh: "在 Editorial Manager 上提交 Critical Inquiry 投稿前的最终检查：格式选择、含注释和书目信息的 9,500 词上限、Microsoft Word 稿件、Chicago 第 17 版脚注且无参考文献列表、另附 300 ppi 图像与授权，以及禁止同时多投。"
 examples_zh:
   - "投 Critical Inquiry 前帮我核对 9,500 词上限、脚注格式和图像文件"
   - "我的稿件用 Word 提交吗？按 CI 的 Editorial Manager 清单逐项检查"
-examples_ar:
-  - "استخدم إرسال CI لهذه المهمة"
-  - "ساعدني في تطبيق إرسال CI على مشروعي الحالي"
 ---
 
 # Submission Preflight (ci-submission)

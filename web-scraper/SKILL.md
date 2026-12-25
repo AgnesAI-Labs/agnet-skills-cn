@@ -1,6 +1,5 @@
 ---
 name: web-scraper
-name_ar: "كشط الويب"
 description: >-
   Extract structured data from web pages and load it into databases. Use when a
   user asks to scrape a website, build a data pipeline, extract data from a
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 tags:
   - scraping
   - data-extraction
@@ -25,15 +23,11 @@ examples:
   - Use web scraper for this task
   - Help me apply web scraper to my current project
 name_zh: "网页数据抓取"
-description_ar: "استخرج بيانات منظّمة من صفحات الويب وحمّلها إلى قواعد البيانات. يُستخدم عندما يطلب المستخدم كشط موقع ويب، أو بناء خط أنابيب بيانات، أو استخراج بيانات من صفحة ويب، أو سحب الأسعار من موقع، أو جمع الروابط، أو تجميع قوائم المنتجات، أو تنزيل محتوى الصفحة، أو تحليل HTML، أو إعداد ETL، أو أتمتة جمع البيانات. يتعامل مع HTML الثابت، والصفحات المعروضة بـ JavaScript، ووكلاء مكافحة الروبوتات (Bright Data)، وتحويل البيانات، وإزالة التكرار، والتحميل إلى قاعدة البيانات."
 description_zh: >-
   从网页提取结构化数据并入库，支持静态 HTML、JavaScript 渲染页面、CSS 选择器提取、分页处理、反爬代理（Bright Data）、去重和写入数据库。
 examples_zh:
   - "抓取这个电商网站的商品列表和价格，分页全部翻完导出成 CSV"
   - "写个脚本每天抓取竞品定价页并把变化写入 PostgreSQL"
-examples_ar:
-  - "استخدم كشط الويب لهذه المهمة"
-  - "ساعدني في تطبيق كشط الويب على مشروعي الحالي"
 ---
 
 # Web Scraper

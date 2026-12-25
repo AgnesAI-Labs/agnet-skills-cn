@@ -1,6 +1,5 @@
 ---
 name: "govern-transparency-and-data"
-name_ar: "بيان البيانات لمجلة Governance"
 description: >-
   Use when preparing the Data Availability Statement and replication materials for a Governance: An International Journal of Policy, Administration, and Institutions manuscript. Governance requires the statement (mandatory) and encourages sharing data/code in a DOI-citable repository, but does not run a verified pre-publication reproduction check like APSR. Builds the statement and materials; it does not waive requirements.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - govern
   - transparency
@@ -18,14 +16,10 @@ examples:
   - Use govern transparency and data for this task
   - Help me apply govern transparency and data to my current project
 name_zh: "《Governance: An International Journal of Policy, Administration, and Institutions》数据透明度"
-description_ar: "استخدمه عند إعداد بيان توفر البيانات ومواد التكرار لمخطوطة في مجلة Governance: An International Journal of Policy, Administration, and Institutions. تشترط المجلة البيان (إلزامي) وتشجع على مشاركة البيانات/الكود في مستودع قابل للاستشهاد بـ DOI، لكنها لا تُجري فحص استنساخ مُتحقق منه قبل النشر مثل APSR. يبني البيان والمواد؛ ولا يتنازل عن المتطلبات."
 description_zh: "为 Governance 稿件准备数据可用性声明与复制材料，说明该刊强制要求声明并鼓励把数据与代码放入可获 DOI 的仓库，但没有 APSR 式的出版前复现核验；只帮助整理声明与材料，不降低要求。"
 examples_zh:
   - "投 Governance 需要写 Data Availability Statement，我的访谈数据不能公开该怎么措辞？"
   - "帮我把 Governance 论文的代码和跨国治理指数整理成可复制的仓库材料并写清声明"
-examples_ar:
-  - "استخدم بيان البيانات لمجلة Governance لهذه المهمة"
-  - "ساعدني في تطبيق بيان البيانات لمجلة Governance على مشروعي الحالي"
 ---
 
 # Transparency & Data (govern-transparency-and-data)

@@ -1,6 +1,5 @@
 ---
 name: restate
-name_ar: "Restate"
 description: >-
   Restate is a durable execution engine that makes distributed application code
   resilient to crashes, with SDKs for TypeScript, Java, Go and more. Use when
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - durable-execution
   - restate
@@ -25,15 +23,11 @@ examples:
   - Use restate for this task
   - Help me apply restate to my current project
 name_zh: "Restate 持久执行"
-description_ar: "Restate هو محرك تنفيذ متين يجعل كود التطبيقات الموزعة صامدًا أمام الأعطال، مع مجموعات SDK لـ TypeScript وJava وGo وغيرها. يُستخدم عندما يطلب المستخدم «التنفيذ المتين» أو «Restate» أو «سير العمل المرن» أو «المعاملات الموزعة» أو «نمط Saga» أو «خدمات تحمل الأعطال» أو «استبدال Temporal بحل أخف». يغطي المعالجات المتينة، والكائنات الافتراضية، وسير العمل، وأنماط Saga."
 description_zh: >-
   Restate 是持久执行引擎，让分布式应用在崩溃后从断点继续执行而不丢失状态或重复副作用，支持 TypeScript、Java、Go 等 SDK 的持久处理器、虚拟对象、工作流和 Saga。
 examples_zh:
   - "用 Restate 写一个崩溃后可恢复的支付处理服务"
   - "帮我在电商下单流程里用 Saga 模式实现分布式补偿"
-examples_ar:
-  - "استخدم Restate لهذه المهمة"
-  - "ساعدني في تطبيق Restate على مشروعي الحالي"
 ---
 
 # Restate

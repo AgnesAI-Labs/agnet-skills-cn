@@ -1,6 +1,5 @@
 ---
 name: gguf-quantization
-name_ar: "تكميم GGUF"
 description: >-
   GGUF format and llama.cpp quantization for efficient CPU/GPU inference. Use
   when deploying models on consumer hardware, Apple Silicon, or when needing
@@ -11,7 +10,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - gguf
   - quantization
@@ -23,15 +21,11 @@ examples:
   - Use gguf quantization for this task
   - Help me apply gguf quantization to my current project
 name_zh: "GGUF 模型量化"
-description_ar: "صيغة GGUF وتكميم llama.cpp للاستدلال الفعّال على CPU/GPU. يُستخدم عند نشر النماذج على عتاد المستهلك أو Apple Silicon، أو عند الحاجة إلى تكميم مرن من 2 إلى 8 بت دون متطلبات GPU."
 description_zh: >-
   使用 llama.cpp 将模型转换为 GGUF 格式并做 2 到 8 位量化，以便在消费级硬件、Apple Silicon 或 CPU 上高效推理，支持 K-quant 方法和重要性矩阵。
 examples_zh:
   - "把这个 HuggingFace 模型转成 GGUF 并量化到 Q4_K_M，方便在 Mac 上跑"
   - "用重要性矩阵重新量化这个模型，对比 Q4 和 Q8 的显存占用"
-examples_ar:
-  - "استخدم تكميم GGUF لهذه المهمة"
-  - "ساعدني في تطبيق تكميم GGUF على مشروعي الحالي"
 ---
 
 # GGUF - Quantization Format for llama.cpp

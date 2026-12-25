@@ -1,6 +1,5 @@
 ---
 name: supermemory
-name_ar: "Supermemory"
 description: >-
   Supermemory is a hosted memory and context API for AI agents: it extracts
   facts from conversations and documents, keeps a per-user profile, and returns
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - memory
   - ai-agents
@@ -25,15 +23,11 @@ examples:
   - Use supermemory for this task
   - Help me apply supermemory to my current project
 name_zh: "Supermemory 记忆 API"
-description_ar: "Supermemory واجهة ذاكرة وسياق مستضافة لوكلاء الذكاء الاصطناعي: تستخرج الوقائع من المحادثات والمستندات، وتحفظ ملفًا لكل مستخدم، وتعيد السياق المناسب عبر البحث. استخدمه عند بناء مساعدين يتذكرون المستخدمين عبر الجلسات، أو إضافة ذاكرة طويلة الأمد إلى روبوت دردشة، أو ربط Supermemory بـ Claude Code أو عميل MCP آخر، أو مزامنة Notion أو Google Drive أو GitHub في قاعدة معرفة قابلة للبحث."
 description_zh: >-
   面向 AI 智能体的托管记忆与上下文 API，可从对话和文档中提取事实、维护用户画像，并通过搜索返回相关上下文，支持接入 MCP 与 Notion 等数据源。
 examples_zh:
   - "把 Supermemory 接入客服机器人，让它记住每位用户的历史对话"
   - "把团队的 Notion 文档同步到 Supermemory 以便检索"
-examples_ar:
-  - "استخدم Supermemory لهذه المهمة"
-  - "ساعدني في تطبيق Supermemory على مشروعي الحالي"
 ---
 
 # Supermemory

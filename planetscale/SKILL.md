@@ -1,6 +1,5 @@
 ---
 name: planetscale
-name_ar: "PlanetScale"
 description: >-
   PlanetScale is a managed database platform running Vitess (MySQL-compatible),
   Postgres and Neki (sharded Postgres), with Git-like database branches, deploy
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - database
   - mysql
@@ -25,15 +23,11 @@ examples:
   - Use planetscale for this task
   - Help me apply planetscale to my current project
 name_zh: "PlanetScale 数据库"
-description_ar: "PlanetScale منصة قواعد بيانات مُدارة تشغّل Vitess (متوافق مع MySQL) وPostgres وNeki (Postgres مُقسّم)، مع فروع قواعد بيانات شبيهة بـ Git، وطلبات نشر لتغييرات مخطط غير حاجبة، ورؤى الاستعلامات. استخدمه عند طلب «إعداد PlanetScale» أو «إنشاء فرع PlanetScale» أو «تشغيل طلب نشر» أو «استخدام pscale CLI» أو «الاتصال بـ PlanetScale من دوال بلا خادم أو الحافة» أو «فحص الاستعلامات البطيئة على PlanetScale»."
 description_zh: >-
   PlanetScale 托管 Vitess（兼容 MySQL）、Postgres 和 Neki 数据库，提供类似 Git 的数据库分支、无锁表结构的 deploy request 以及查询洞察。适用于创建分支、执行 schema 变更、用 pscale CLI 管理以及排查慢查询。
 examples_zh:
   - "在 PlanetScale 上开一个分支给 orders 表加字段再发起 deploy request"
   - "用 pscale CLI 查一下生产库最近的慢查询"
-examples_ar:
-  - "استخدم PlanetScale لهذه المهمة"
-  - "ساعدني في تطبيق PlanetScale على مشروعي الحالي"
 ---
 
 # PlanetScale

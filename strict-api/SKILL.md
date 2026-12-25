@@ -1,6 +1,5 @@
 ---
 name: strict-api
-name_ar: "واجهات API الصارمة"
 description: >-
   Use when the user says 'no hallucinations', 'verify APIs' or 'don't invent
   functions', or code depends on a library version you have not checked.
@@ -12,7 +11,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - strict
   - api
@@ -20,15 +18,11 @@ examples:
   - Use strict api for this task
   - Help me apply strict api to my current project
 name_zh: "API 真实性核验"
-description_ar: "استخدمه عندما يقول المستخدم \"بلا هلوسة\" أو \"تحقق من واجهات API\" أو \"لا تختلق دوالًا\"، أو تعتمد الشيفرة على إصدار مكتبة لم تتحقق منه. يتطلب إثبات أن كل دالة واستيراد ومتغير موجود في الإصدار المثبّت قبل استخدامه."
 description_zh: >-
   在写代码前强制核验每个方法、导入和变量确实存在于当前安装的库版本中，要求提供证据，避免凭空编造不存在的函数和 API，适用于依赖版本不确定或用户要求不得幻觉的场景。
 examples_zh:
   - "不许编造函数，先确认这个库的当前版本里有没有这个方法再用"
   - "帮我核对代码里调用的 API 在已安装版本中是否真实存在"
-examples_ar:
-  - "استخدم واجهات API الصارمة لهذه المهمة"
-  - "ساعدني في تطبيق واجهات API الصارمة على مشروعي الحالي"
 ---
 
 # Strict API Verification

@@ -1,6 +1,5 @@
 ---
 name: "worlddev-referee-strategy"
-name_ar: "استراتيجية المحكمين في World Development"
 description: >-
   Use when anticipating the objections a World Development (WD) manuscript will draw under double-anonymized, multidisciplinary review. Pre-empts referee pushback before submission; it does not invent evidence or citations.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - worlddev
   - referee
@@ -18,14 +16,10 @@ examples:
   - Use worlddev referee strategy for this task
   - Help me apply worlddev referee strategy to my current project
 name_zh: "《World Development》审稿人策略"
-description_ar: "يُستخدم عند توقّع الاعتراضات التي ستثيرها مخطوطة في World Development (WD) في مراجعة مزدوجة إخفاء الهوية ومتعددة التخصصات. يستبق دفاع المحكمين قبل التقديم؛ ولا يختلق الأدلة أو الاستشهادات."
 description_zh: "投稿前预演《World Development》双盲多学科审稿可能提出的质疑，尤其是经济学家与非经济学审稿人的标准冲突，并区分哪些需要现在修改、哪些留在回复信中辩护。"
 examples_zh:
   - "投稿前帮我想想 World Development 的经济学家和非经济学审稿人会怎么挑刺"
   - "上一篇在兄弟刊被拒的意见还没回应，帮我预演这篇可能遇到的审稿质疑"
-examples_ar:
-  - "استخدم استراتيجية المحكمين في World Development لهذه المهمة"
-  - "ساعدني في تطبيق استراتيجية المحكمين في World Development على مشروعي الحالي"
 ---
 
 # Referee Strategy (worlddev-referee-strategy)

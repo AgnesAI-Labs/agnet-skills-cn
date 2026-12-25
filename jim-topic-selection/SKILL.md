@@ -1,6 +1,5 @@
 ---
 name: "jim-topic-selection"
-name_ar: "اختيار الموضوع — JIM"
 description: >-
   Use when choosing or auditing a research question for a Journal of International Marketing (JIM) manuscript — testing whether the international dimension is the theoretical core and whether JIM beats sibling outlets. It vets the question; jim-theory-development builds the mechanism.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jim
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use jim topic selection for this task
   - Help me apply jim topic selection to my current project
 name_zh: "《Journal of International Marketing》选题定位"
-description_ar: "استخدمها عند اختيار أو تدقيق سؤال بحثي لمخطوطة Journal of International Marketing (JIM) — باختبار ما إذا كان البعد الدولي هو النواة النظرية وما إذا كانت JIM تفوق المنافذ الشقيقة. تفحص السؤال؛ وjim-theory-development تبني الآلية."
 description_zh: "考察研究问题是否把跨国维度作为 JIM 的理论核心而非背景，并比较 JIM 与 JIBS、IMR、JWB、Journal of Marketing 等期刊的契合度。"
 examples_zh:
   - "这个题目拿掉国家差异后还讲得通，帮我判断它还能不能投 JIM"
   - "帮我测试这个多国数据集里哪个研究问题才真正达到 JIM 的跨国理论门槛"
-examples_ar:
-  - "استخدم اختيار الموضوع — JIM لهذه المهمة"
-  - "ساعدني في تطبيق اختيار الموضوع — JIM على مشروعي الحالي"
 ---
 
 # Topic Selection (jim-topic-selection)

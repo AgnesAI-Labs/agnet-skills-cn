@@ -1,6 +1,5 @@
 ---
 name: "oopsla-workflow"
-name_ar: "سير عمل OOPSLA"
 description: >-
   Use when planning an OOPSLA campaign on the two-round clock — choosing October vs April entry, budgeting for Minor or Major Revision paths, mapping acceptance to the OOPSLA1 or OOPSLA2 PACMPL issue, scheduling artifact evaluation, and landing the SPLASH talk, with dates re-anchored to the live cycle.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - oopsla
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use oopsla workflow for this task
   - Help me apply oopsla workflow to my current project
 name_zh: "OOPSLA 项目流程"
-description_ar: "استخدمه عند تخطيط حملة OOPSLA وفق جدول الجولتين — اختيار الدخول في أكتوبر أو أبريل، ووضع ميزانية لمسارات المراجعة الطفيفة أو الجوهرية، وربط القبول بعدد PACMPL الخاص بـ OOPSLA1 أو OOPSLA2، وجدولة تقييم المخرجات، وتأمين حديث SPLASH، مع إعادة تثبيت التواريخ على الدورة الحالية."
 description_zh: "围绕 OOPSLA 两轮时钟规划投稿路径：选择 10 月或 4 月入口，预估小修/大修的时间成本，把录用映射到 OOPSLA1 或 OOPSLA2 的 PACMPL 期次，安排产物评估并衔接 SPLASH 报告；帮助团队在轮次、修改结果和会议日程间做路径选择。"
 examples_zh:
   - "帮我规划 OOPSLA 是该投 10 月轮还是 4 月轮，以及后续修改和 SPLASH 的时间"
   - "OOPSLA 两轮都什么时候截稿、录用后对应哪个 PACMPL 期次？"
-examples_ar:
-  - "استخدم سير عمل OOPSLA لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل OOPSLA على مشروعي الحالي"
 ---
 
 # OOPSLA Workflow

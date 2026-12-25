@@ -1,6 +1,5 @@
 ---
 name: "nature-photonics"
-name_ar: "Nature Photonics"
 description: >-
   Use when targeting Nature Photonics (Nat Photonics) or deciding whether an optics or photonics manuscript fits this high-impact, broad-significance Nature-family venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - nature
   - photonics
@@ -17,14 +15,10 @@ examples:
   - Use nature photonics for this task
   - Help me apply nature photonics to my current project
 name_zh: "《Nature Photonics》期刊匹配"
-description_ar: "استخدمه عند استهداف Nature Photonics (Nat Photonics) أو تقرير ما إذا كانت مخطوطة بصريات أو فوتونيات تناسب هذه المنصة عالية الأثر واسعة الأهمية من عائلة Nature. يشفّر ملاءمة المجلة، والتأطير، ومعيار المنهج والأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، وقواعد الرفض المكتبي."
 description_zh: "光学或光子学稿件能否投 Nature Photonics：要求从基础光与物质相互作用到光子技术应用有突破，既服务光子学研究者，也要向相邻物理、材料和技术社区说明广泛意义。"
 examples_zh:
   - "我的超表面透镜论文投 Nature Photonics 够不够突破性？"
   - "按该刊标准检查这篇光通信器件论文的意义说明和体例"
-examples_ar:
-  - "استخدم Nature Photonics لهذه المهمة"
-  - "ساعدني في تطبيق Nature Photonics على مشروعي الحالي"
 ---
 
 # Nature Photonics (nature-photonics)

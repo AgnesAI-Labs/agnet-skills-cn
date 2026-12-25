@@ -1,6 +1,5 @@
 ---
 name: "micro-workflow"
-name_ar: "سير عمل MICRO"
 description: >-
   Use when planning a MICRO campaign end to end — the April-to-Athens 2026 cycle clock, the four-venue architecture calendar (MICRO/ISCA/HPCA/ASPLOS) seen from MICRO's October seat, resubmission lattices after each outcome, and starting the MICRO 2027 evaluation stack early enough to matter.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - micro
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use micro workflow for this task
   - Help me apply micro workflow to my current project
 name_zh: "MICRO 项目流程"
-description_ar: "استخدمه عند تخطيط حملة MICRO من البداية للنهاية — ساعة دورة أبريل-أثينا 2026، وتقويم المعمارية للمؤتمرات الأربعة (MICRO/ISCA/HPCA/ASPLOS) من مقعد أكتوبر في MICRO، وشبكات إعادة التقديم بعد كل نتيجة، وبدء حزمة تقييم MICRO 2027 مبكرًا بما يكفي ليؤثر."
 description_zh: "端到端规划 MICRO 投稿，从 2026 年 4 月截止到 10 月雅典会议的周期时钟，宏观审视 MICRO、ISCA、HPCA、ASPLOS 四大体系结构会议日历，安排每种结果后的重投路径并提前启动下一届评估准备。"
 examples_zh:
   - "帮我规划 MICRO、ISCA、HPCA、ASPLOS 四个会议的重投时间表"
   - "MICRO 这次没中，帮我排一下下一轮该投哪个会和要补的实验"
-examples_ar:
-  - "استخدم سير عمل MICRO لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل MICRO على مشروعي الحالي"
 ---
 
 # MICRO Workflow

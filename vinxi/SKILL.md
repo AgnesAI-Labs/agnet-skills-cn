@@ -1,6 +1,5 @@
 ---
 name: vinxi
-name_ar: "إطار Vinxi لتأليف التطبيقات"
 description: >-
   Vinxi is a JavaScript SDK for composing full-stack apps and meta-frameworks
   from routers (static, http, spa, client) on top of Vite and Nitro. Use when
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - vinxi
   - vite
@@ -24,15 +22,11 @@ examples:
   - Use vinxi for this task
   - Help me apply vinxi to my current project
 name_zh: "Vinxi 全栈框架"
-description_ar: "Vinxi حزمة SDK بـ JavaScript لتأليف تطبيقات متكاملة وأطر عمل وصفية من الموجّهات (static وhttp وspa وclient) فوق Vite وNitro. يُستخدم عند صيانة تطبيق أو إطار عمل مبني أصلًا على Vinxi، أو عندما يسأل مستخدم كيف تعمل موجّهات Vinxi وcreateApp وأداة vinxi CLI. لاحظ أن SolidStart 2 وTanStack Start الحالي لم يعودا يستخدمانه."
 description_zh: >-
   Vinxi 是构建在 Vite 和 Nitro 之上的 JavaScript SDK，通过 static、http、spa、client 等路由器组合全栈应用和元框架，适合维护已有 Vinxi 项目或排查其配置。
 examples_zh:
   - "这个老项目还在用 SolidStart 1.x 和 Vinxi，帮我理清 app.config.ts 里的路由配置"
   - "用 Vinxi 配一个带 API 路由和 SSR 的 React 应用"
-examples_ar:
-  - "استخدم إطار Vinxi لتأليف التطبيقات لهذه المهمة"
-  - "ساعدني في تطبيق إطار Vinxi لتأليف التطبيقات على مشروعي الحالي"
 ---
 
 # Vinxi — Full-Stack JavaScript SDK

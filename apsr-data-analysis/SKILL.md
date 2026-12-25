@@ -1,6 +1,5 @@
 ---
 name: "apsr-data-analysis"
-name_ar: "تحليل بيانات APSR"
 description: >-
   Use when executing and reporting the analysis for an American Political Science Review (APSR) manuscript so it survives expert, double-anonymous review — honest uncertainty, robustness, and triangulation appropriate to quantitative, experimental, or computational work. Guides analysis norms; it does not fabricate results.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - apsr
   - data
@@ -18,14 +16,10 @@ examples:
   - Use apsr data analysis for this task
   - Help me apply apsr data analysis to my current project
 name_zh: "《American Political Science Review》数据分析"
-description_ar: "يُستخدم عند تنفيذ وتقديم التحليل لمخطوطة American Political Science Review (APSR) بما ينجح في المراجعة الخبيرة مزدوجة إخفاء الهوية — عدم يقين صادق ومتانة وتثليث مناسب للعمل الكمي أو التجريبي أو الحسابي. يوجّه معايير التحليل؛ ولا يختلق النتائج."
 description_zh: "按《American Political Science Review》的标准执行和报告实证分析：诚实报告不确定性、做真正能检验结果的稳健性检验，并让代码与图表可复现以供编辑部复核，适用于定量、实验和计算类稿件。"
 examples_zh:
   - "APSR 审稿人质疑我只报了显著性星号，帮我补上置信区间和实质解释"
   - "帮我把 APSR 论文的稳健性检验做得更有说服力，而不是堆砌规格"
-examples_ar:
-  - "استخدم تحليل بيانات APSR لهذه المهمة"
-  - "ساعدني في تطبيق تحليل بيانات APSR على مشروعي الحالي"
 ---
 
 # Data Analysis (apsr-data-analysis)

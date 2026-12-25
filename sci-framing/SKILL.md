@@ -1,6 +1,5 @@
 ---
 name: "sci-framing"
-name_ar: "تأطير Science"
 description: >-
   Use when locking the conceptual advance and the "why now" before drafting for Science (AAAS) — converts a correct result into a Science-shaped narrative that leads with the broad advance rather than the background, and seeds the title, abstract, and cover letter.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - sci
   - framing
@@ -17,14 +15,10 @@ examples:
   - Use sci framing for this task
   - Help me apply sci framing to my current project
 name_zh: "《Science》贡献框定"
-description_ar: "يُستخدم عند تثبيت التقدم المفاهيمي و«لماذا الآن» قبل الصياغة لمجلة Science (AAAS): يحول نتيجة صحيحة إلى سرد على نمط Science يبدأ بالتقدم الواسع لا بالخلفية، ويضع بذور العنوان والملخص وخطاب التغطية."
 description_zh: "在动笔前锁定 Science（AAAS）论文的概念推进和「为何是现在」，把正确的结果改写成以广泛进展开头的叙事，并为标题、摘要和投稿信埋好伏笔。"
 examples_zh:
   - "帮我把这个结果框定成 Science 喜欢的那种广泛进展叙事"
   - "帮我写出一句话的核心推进，并据此拟标题和摘要"
-examples_ar:
-  - "استخدم تأطير Science لهذه المهمة"
-  - "ساعدني في تطبيق تأطير Science على مشروعي الحالي"
 ---
 
 # Advance Framing (sci-framing)

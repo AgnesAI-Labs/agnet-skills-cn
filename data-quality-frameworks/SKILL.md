@@ -1,6 +1,5 @@
 ---
 name: data-quality-frameworks
-name_ar: "أطر جودة البيانات"
 description: >-
   Implement data quality validation with Great Expectations, dbt tests, and data
   contracts. Use when building data quality pipelines, implementing validation
@@ -11,7 +10,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - data
   - quality
@@ -20,15 +18,11 @@ examples:
   - Use data quality frameworks for this task
   - Help me apply data quality frameworks to my current project
 name_zh: "数据质量框架"
-description_ar: "نفّذ التحقق من جودة البيانات باستخدام Great Expectations واختبارات dbt وعقود البيانات. استخدمه عند بناء خطوط جودة البيانات، أو تنفيذ قواعد التحقق، أو إنشاء عقود بيانات."
 description_zh: >-
   用 Great Expectations、dbt tests 和数据契约实现数据质量校验，覆盖质量维度、测试金字塔、CI/CD 自动校验和监控，适合构建可靠的数据管道。
 examples_zh:
   - "用 Great Expectations 给这张用户表写一套校验规则并生成报告"
   - "在 dbt 里补全测试套件，并给上下游团队定义一份数据契约"
-examples_ar:
-  - "استخدم أطر جودة البيانات لهذه المهمة"
-  - "ساعدني في تطبيق أطر جودة البيانات على مشروعي الحالي"
 ---
 
 # Data Quality Frameworks

@@ -1,6 +1,5 @@
 ---
 name: "jeg-tables-figures"
-name_ar: "الجداول والأشكال — JEG"
 description: >-
   Use when preparing Journal of Economic Growth exhibits: growth-regression tables, convergence plots, transition paths, calibration moments, historical-data maps, robustness tables, and appendix diagnostics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jeg
   - tables
@@ -18,14 +16,10 @@ examples:
   - Use jeg tables figures for this task
   - Help me apply jeg tables figures to my current project
 name_zh: "《Journal of Economic Growth》图表规范"
-description_ar: "استخدمها عند إعداد عروض Journal of Economic Growth: جداول انحدار النمو، ورسوم التقارب، ومسارات الانتقال، ولحظات المعايرة، وخرائط البيانات التاريخية، وجداول المتانة، وتشخيصات الملحق."
 description_zh: "《Journal of Economic Growth》的图表涵盖增长回归表、收敛图、转移路径、校准矩、历史数据地图、稳健性表和附录诊断，要求每个图表在样本、固定效应、聚类和单位上都有清晰注释。"
 examples_zh:
   - "把这个增长收敛结果做成 JEG 规范的图表并补全注释"
   - "这些校准矩和转移路径的输出太乱，帮我重新设计成清晰的展示结构"
-examples_ar:
-  - "استخدم الجداول والأشكال — JEG لهذه المهمة"
-  - "ساعدني في تطبيق الجداول والأشكال — JEG على مشروعي الحالي"
 ---
 
 # Tables & Figures (jeg-tables-figures)

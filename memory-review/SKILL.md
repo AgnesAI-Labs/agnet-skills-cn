@@ -1,6 +1,5 @@
 ---
 name: memory-review
-name_ar: "مراجعة الذاكرة"
 description: >-
   Review what the agent has learned in auto-memory: what to promote to permanent
   rules, stale entries to prune, duplicates to merge. Use whenever the user runs
@@ -11,7 +10,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - memory
   - review
@@ -19,15 +17,11 @@ examples:
   - Use memory review for this task
   - Help me apply memory review to my current project
 name_zh: "自动记忆审查"
-description_ar: "راجع ما تعلّمه الوكيل في الذاكرة التلقائية: ما يجب ترقيته إلى قواعد دائمة، والمدخلات القديمة لحذفها، والمكررات لدمجها. استخدمه كلما شغّل المستخدم /si:memory-review أو سأل عمّا تعلّمته أو ما يجب الاحتفاظ به."
 description_zh: >-
   审查 Claude Code 自动记忆内容，识别应升级为长期规则的条目、过期条目和重复条目，给出整理与清理建议。
 examples_zh:
   - "帮我审查一下 MEMORY.md 里哪些条目该保留、哪些已经过期"
   - "检查我的自动记忆有没有重复内容，整理成精简规则"
-examples_ar:
-  - "استخدم مراجعة الذاكرة لهذه المهمة"
-  - "ساعدني في تطبيق مراجعة الذاكرة على مشروعي الحالي"
 ---
 
 # /si:memory-review — Analyze Auto-Memory

@@ -1,6 +1,5 @@
 ---
 name: monorepo-navigator
-name_ar: "ملاح المستودعات الأحادية"
 description: >-
   Use for Turborepo, Nx, pnpm-workspace or Lerna setup, affected-only builds,
   remote caching or a multi-repo to monorepo move. Maps packages and the
@@ -11,7 +10,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - monorepo
   - navigator
@@ -19,15 +17,11 @@ examples:
   - Use monorepo navigator for this task
   - Help me apply monorepo navigator to my current project
 name_zh: "Monorepo 构建导航"
-description_ar: "استخدمه لإعداد Turborepo أو Nx أو pnpm-workspace أو Lerna، والبناء للمتأثر فقط، والتخزين المؤقت البعيد، أو نقل مستودعات متعددة إلى مستودع أحادي. يرسم الحزم ورسم التبعيات عبر monorepo_analyzer.py."
 description_zh: >-
   针对 Turborepo、Nx、pnpm workspace 或 Lerna 项目，梳理包结构与依赖图，配置仅构建受影响包、远程缓存，并规划从多仓迁移到 monorepo。
 examples_zh:
   - "帮我梳理这个 Turborepo 仓库的包依赖图，配置只构建受影响的包"
   - "我们想把几个仓库合并成 monorepo，帮我规划 Lerna 到 pnpm workspace 的迁移"
-examples_ar:
-  - "استخدم ملاح المستودعات الأحادية لهذه المهمة"
-  - "ساعدني في تطبيق ملاح المستودعات الأحادية على مشروعي الحالي"
 ---
 
 # Monorepo Navigator

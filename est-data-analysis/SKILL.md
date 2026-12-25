@@ -1,6 +1,5 @@
 ---
 name: "est-data-analysis"
-name_ar: "تحليل بيانات ES&T"
 description: >-
   Use when executing and reporting the analysis for an Environmental Science & Technology (ES&T) manuscript so it survives expert review — analytical QA/QC, honest uncertainty, statistics appropriate to environmental data, and closed mass balances. It guides analysis and reporting norms; it does not fabricate results.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - est
   - data
@@ -18,14 +16,10 @@ examples:
   - Use est data analysis for this task
   - Help me apply est data analysis to my current project
 name_zh: "《Environmental Science & Technology》数据分析"
-description_ar: "استخدمه عند تنفيذ وتحليل ووصف التحليل لمخطوطة في Environmental Science & Technology (ES&T) بحيث تصمد أمام المراجعة الخبيرة — ضبط الجودة/ضمان الجودة التحليلي، وعدم اليقين الصادق، وإحصاءات مناسبة للبيانات البيئية، وموازنات كتلية مغلقة. يوجّه معايير التحليل والإبلاغ؛ ولا يلفّق النتائج."
 description_zh: "为 Environmental Science & Technology 稿件执行并报告分析：明确 QA/QC（空白、加标回收、CRM、LOD/LOQ、校准曲线、替代物回收与非检出值处理）、诚实报告不确定度、使用适合环境数据的统计方法并闭合质量平衡。"
 examples_zh:
   - "帮我按 ES&T 的 QA/QC 要求整理这批水样数据的空白、回收率和检出限报告"
   - "审稿人问质量平衡是否闭合，帮我检查 Environmental Science & Technology 分析结果的不确定度和统计方法"
-examples_ar:
-  - "استخدم تحليل بيانات ES&T لهذه المهمة"
-  - "ساعدني في تطبيق تحليل بيانات ES&T على مشروعي الحالي"
 ---
 
 # Data Analysis (est-data-analysis)

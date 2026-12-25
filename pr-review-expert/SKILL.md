@@ -1,6 +1,5 @@
 ---
 name: pr-review-expert
-name_ar: "مراجعة طلبات الدمج"
 description: >-
   File-by-file pull request review for bugs, security and quality, with a merge
   verdict. Load whenever the user asks to review, look over or check a PR or
@@ -11,7 +10,6 @@ license: MIT
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - pr
   - review
@@ -20,15 +18,11 @@ examples:
   - Use pr review expert for this task
   - Help me apply pr review expert to my current project
 name_zh: "PR 审查专家"
-description_ar: "مراجعة طلب الدمج ملفًا تلو الآخر للبحث عن الأخطاء والأمان والجودة، مع حكم نهائي بخصوص الدمج. يُحمَّل كلما طلب المستخدم مراجعة طلب دمج أو فحص فرق (diff) قبل الدمج."
 description_zh: >-
   逐文件审查 GitHub PR 或 GitLab MR，覆盖缺陷、安全风险、破坏性变更、测试覆盖率变化和性能影响，给出带优先级和合并结论的评审报告。
 examples_zh:
   - "帮我审查这个 PR 的改动，重点看有没有安全漏洞和破坏性变更"
   - "合并前帮我检查一下这次 diff 的影响范围和测试覆盖情况"
-examples_ar:
-  - "استخدم مراجعة طلبات الدمج لهذه المهمة"
-  - "ساعدني في تطبيق مراجعة طلبات الدمج على مشروعي الحالي"
 ---
 
 # PR Review Expert

@@ -1,6 +1,5 @@
 ---
 name: "lang-rebuttal"
-name_ar: "الرد على محكّمي مجلة Language"
 description: >-
   Use when responding to a Language (LSA) decision — a revise-and-resubmit response letter, or an author Rejoinder in the Perspectives target-article-and-commentaries format. Turns reviewer objections into a point-by-point revision plan that engages rival frameworks and firms up evidence. Structures the response; it does not fabricate new results.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - lang
   - rebuttal
@@ -17,14 +15,10 @@ examples:
   - Use lang rebuttal for this task
   - Help me apply lang rebuttal to my current project
 name_zh: "《Language》审稿回复"
-description_ar: "استخدم هذه المهارة عند الرد على قرار من مجلة Language التابعة لجمعية LSA — خطاب رد على طلب المراجعة وإعادة التقديم، أو Rejoinder للمؤلف بصيغة المقال المستهدف والتعليقات في Perspectives. يحوّل اعتراضات المحكّمين إلى خطة مراجعة نقطة بنقطة تتعامل مع الأطر المنافسة وتقوّي الأدلة. يبني هيكل الرد؛ ولا يختلق نتائج جديدة."
 description_zh: "回应《Language》修改再投决定或 Perspectives 栏目作者答辩，把评审意见转成逐条修改计划，正面回应竞争框架并以数据和预测加强论证；负责组织结构，不编造新结果。"
 examples_zh:
   - "Language 给了 revise and resubmit，帮我写逐条回复信"
   - "我的 Perspectives 目标文章收到评论，帮我起草作者答辩"
-examples_ar:
-  - "استخدم الرد على محكّمي مجلة Language لهذه المهمة"
-  - "ساعدني في تطبيق الرد على محكّمي مجلة Language على مشروعي الحالي"
 ---
 
 # Rebuttal & Response (lang-rebuttal)

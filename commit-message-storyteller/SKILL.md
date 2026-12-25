@@ -1,23 +1,17 @@
 ---
 name: commit-message-storyteller
-name_ar: "رسائل الالتزام السردية"
 name_zh: "叙事式提交信息"
-description_ar: "يحلل فروق git أو التغييرات المجمّعة ويولّد رسائل التزام سردية تشرح سبب إجراء التغيير، لا ما تغيّر فقط — وفق تنسيق Conventional Commits. استخدمه عند الطلب: «اكتب رسالة التزام»، «صف تغييراتي»، «ما العنوان الذي أستخدمه للالتزام»، أو «لخّص الفرق». يعمل مع مخرجات git diff أو الملفات المجمّعة أو الأوصاف النصية للتغييرات. لا يشغّل git commit؛ لتجميع الملفات وإجراء الالتزام، استخدم مهارة git-commit."
 description: "Analyzes git diffs or staged changes and generates narrative commit messages that explain WHY a change was made, not just what changed — following Conventional Commits format. Use when asked to \"write a commit message\", \"describe my changes\", \"what should I commit this as\", or \"summarize my diff\". Works with git diff output, staged files, or plain descriptions of changes. Does not run git commit; to stage files and make the commit, use the git-commit skill."
 description_zh: "分析 git diff 或暂存变更，按 Conventional Commits 生成解释变更原因而非只罗列改动的叙事式提交信息。写 commit message 或描述改动时使用；不执行 git commit。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Write a commit message for my staged changes"
   - "Describe why this change was made"
 examples_zh:
   - "给暂存的改动写个提交信息"
   - "说明一下这次改动为什么这么改"
-examples_ar:
-  - "اكتب رسالة التزام لتغييراتي المجمّعة"
-  - "صف سبب إجراء هذا التغيير"
 author: GitHub
 version: 1.0.0
 tags:

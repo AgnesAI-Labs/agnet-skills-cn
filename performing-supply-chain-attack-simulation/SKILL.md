@@ -1,6 +1,5 @@
 ---
 name: "performing-supply-chain-attack-simulation"
-name_ar: "محاكاة هجوم سلسلة التوريد"
 description: >-
   Simulates and detects software supply chain attacks: typosquatting detection via Levenshtein distance against popular PyPI package names, dependency confusion testing against private registries, SHA-256 package hash verification, and known-CVE scanning with pip-audit. Use when auditing a project's dependencies for malicious or confused packages, or when assessing package-registry supply-chain risk.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - supply
   - chain
@@ -19,14 +17,10 @@ examples:
   - Use performing supply chain attack simulation for this task
   - Help me apply performing supply chain attack simulation to my current project
 name_zh: "软件供应链攻击模拟检测"
-description_ar: "يحاكي ويكتشف هجمات سلسلة توريد البرمجيات: كشف typosquatting بمسافة Levenshtein مقابل أسماء حزم PyPI الشائعة، واختبار التباس التبعيات ضد السجلات الخاصة، والتحقق من تجزئة الحزم بـ SHA-256، وفحص CVEs المعروفة بـ pip-audit. استخدمه عند تدقيق تبعيات مشروع بحثًا عن حزم خبيثة أو ملتبسة، أو تقييم مخاطر سلسلة التوريد لسجل الحزم."
 description_zh: "模拟并检测软件供应链攻击：用 Levenshtein 距离识别仿冒 PyPI 包的抢注包，测试私有源依赖混淆，做 SHA-256 完整性校验并用 pip-audit 扫描已知 CVE，适用于审计项目依赖的供应链风险。"
 examples_zh:
   - "帮我检查项目依赖里有没有和常用 PyPI 包名字很像的仿冒包"
   - "用 pip-audit 扫一下这个 requirements.txt 并验证包哈希有没有被篡改"
-examples_ar:
-  - "استخدم محاكاة هجوم سلسلة التوريد لهذه المهمة"
-  - "ساعدني في تطبيق محاكاة هجوم سلسلة التوريد على مشروعي الحالي"
 ---
 
 # Performing Supply Chain Attack Simulation

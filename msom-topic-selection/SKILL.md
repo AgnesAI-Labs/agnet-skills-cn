@@ -1,6 +1,5 @@
 ---
 name: "msom-topic-selection"
-name_ar: "اختيار موضوع M&SOM"
 description: >-
   Use when shaping or stress-testing a research question for Manufacturing & Service Operations Management (M&SOM) — confirming an operations decision is central, choosing the analytical-vs-empirical lane, and matching the question to the right editorial Department before any modeling or data work begins.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - msom
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use msom topic selection for this task
   - Help me apply msom topic selection to my current project
 name_zh: "《Manufacturing & Service Operations Management》选题定位"
-description_ar: "استخدمه عند تشكيل سؤال بحثي لـ Manufacturing & Service Operations Management (M&SOM) أو اختباره ضاغطًا — تأكيد مركزية قرار العمليات، واختيار المسار التحليلي مقابل التجريبي، ومطابقة السؤال مع القسم التحريري الصحيح قبل بدء أي نمذجة أو عمل بيانات."
 description_zh: "在建模或收数据之前检验研究问题是否适合投 Manufacturing & Service Operations Management：确认一个运营决策处于核心而非背景，在分析建模与实证两条路线中做选择，并把问题匹配到六个编辑部门之一。"
 examples_zh:
   - "我这个库存决策问题投 MSOM 合适还是投一般 OR 期刊更合适？"
   - "帮我判断这个题目里的运营决策到底是什么，该投 M&SOM 的哪个 Department"
-examples_ar:
-  - "استخدم اختيار موضوع M&SOM لهذه المهمة"
-  - "ساعدني في تطبيق اختيار موضوع M&SOM على مشروعي الحالي"
 ---
 
 # Topic Selection & M&SOM Fit (msom-topic-selection)

@@ -1,6 +1,5 @@
 ---
 name: "aeja-robustness"
-name_ar: "المتانة AEJ: Applied"
 description: >-
   Use when an American Economic Journal: Applied Economics (AEJ: Applied) manuscript's headline estimate must be shown to survive specification, sample, and inference choices before submission or in an R&R. Builds the robustness suite a sophisticated referee expects; it does not establish the primary identification (aeja-identification) or format the exhibits (aeja-tables-figures).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - aeja
   - robustness
@@ -17,14 +15,10 @@ examples:
   - Use aeja robustness for this task
   - Help me apply aeja robustness to my current project
 name_zh: "《American Economic Journal: Applied Economics》稳健性检验"
-description_ar: "يُستخدم عندما يجب إثبات أن التقدير الرئيسي لمخطوطة American Economic Journal: Applied Economics (AEJ: Applied) يصمد أمام اختيارات المواصفات والعينة والاستدلال قبل التقديم أو في R&R. يبني جناح المتانة الذي يتوقعه محكّم متقدّم؛ ولا يثبت التعريف الأساسي (aeja-identification) أو ينسّق المعروضات (aeja-tables-figures)."
 description_zh: "在投稿或 R&R 阶段证明 AEJ: Applied 的核心估计能经受设定、样本和推断选择：针对每个具体设计威胁配一条对应检查，回应带宽、聚类和样本选择等质疑，并提前防范规格搜索的担忧。"
 examples_zh:
   - "审稿人问我结果对聚类层级和带宽是否稳健，帮我设计检验"
   - "帮我给这篇 AEJ Applied 论文搭一套有针对性的稳健性检验，而不是堆一堆回归"
-examples_ar:
-  - "استخدم المتانة AEJ: Applied لهذه المهمة"
-  - "ساعدني في تطبيق المتانة AEJ: Applied على مشروعي الحالي"
 ---
 
 # Robustness Suite (aeja-robustness)

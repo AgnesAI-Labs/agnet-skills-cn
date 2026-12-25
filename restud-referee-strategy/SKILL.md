@@ -1,6 +1,5 @@
 ---
 name: "restud-referee-strategy"
-name_ar: "REStud — استراتيجية المحكمين"
 description: >-
   Use when anticipating the referee pool and their likely objections for a The Review of Economic Studies (REStud) manuscript, and when pre-empting those objections in the paper before submission. Maps reviewers and hardens the paper against them; does not write the rebuttal (that is restud-rebuttal).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - restud
   - referee
@@ -18,14 +16,10 @@ examples:
   - Use restud referee strategy for this task
   - Help me apply restud referee strategy to my current project
 name_zh: "《The Review of Economic Studies》审稿人策略"
-description_ar: "يُستخدم عند توقع مجموعة المحكمين واعتراضاتهم المحتملة على مخطوطة في The Review of Economic Studies (REStud)، وعند استباق تلك الاعتراضات في الورقة قبل الإرسال. يرسم خريطة المراجعين ويحصّن الورقة ضدهم؛ ولا يكتب الرد (وهو مهمة restud-rebuttal)."
 description_zh: "投稿《The Review of Economic Studies》（REStud）前预判可能的审稿人群体及其质疑：结合该刊审稿人可见作者身份的特点，决定建议或回避哪些审稿人、哪些稳健性检验提前放进正文、哪些留作后续补充，并主动直面设计或模型中的薄弱点。"
 examples_zh:
   - "投稿 REStud 前帮我预判审稿人可能的攻击，并规划哪些稳健性检查提前放进正文"
   - "REStud 投稿表里建议和回避审稿人怎么写？帮我想一份策略"
-examples_ar:
-  - "استخدم REStud — استراتيجية المحكمين لهذه المهمة"
-  - "ساعدني في تطبيق REStud — استراتيجية المحكمين على مشروعي الحالي"
 ---
 
 # REStud Referee Strategy (restud-referee-strategy)

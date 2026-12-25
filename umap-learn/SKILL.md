@@ -1,6 +1,5 @@
 ---
 name: umap-learn
-name_ar: "مكتبة UMAP-learn"
 description: >-
   Applies UMAP-learn to nonlinear dimensionality reduction, 2D/3D embeddings,
   clustering preprocessing, supervised or semi-supervised UMAP, DensMAP,
@@ -11,7 +10,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - umap
   - learn
@@ -19,15 +17,11 @@ examples:
   - Use umap learn for this task
   - Help me apply umap learn to my current project
 name_zh: "UMAP 降维分析"
-description_ar: "يطبّق UMAP-learn على تقليل الأبعاد غير الخطي، والتمثيلات ثنائية وثلاثية الأبعاد، وتمهيد التجميع، وUMAP الموجّه أو شبه الموجّه، وسير عمل DensMAP وAlignedUMAP وParametric UMAP."
 description_zh: >-
   使用 umap-learn 进行非线性降维，包括生成 2D 或 3D 嵌入、聚类预处理、有监督和半监督降维以及 DensMAP、AlignedUMAP 和 Parametric UMAP 等工作流。
 examples_zh:
   - "帮我对这份高维特征做 UMAP 降维并画出 2D 散点图，看看聚类效果"
   - "用有监督 UMAP 按标签投影数据，并调整 n_neighbors 和 min_dist 参数"
-examples_ar:
-  - "استخدم مكتبة UMAP-learn لهذه المهمة"
-  - "ساعدني في تطبيق مكتبة UMAP-learn على مشروعي الحالي"
 ---
 
 # UMAP-Learn

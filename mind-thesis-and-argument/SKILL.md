@@ -1,6 +1,5 @@
 ---
 name: "mind-thesis-and-argument"
-name_ar: "الأطروحة والحجة في Mind"
 description: >-
   Use when building the central argument of a Mind article — stating a sharp thesis and constructing a valid, sound argument for it. This is the core of an analytic-philosophy paper: explicit premises, a valid inference to the conclusion, and defensible premises. Structures the argument; it does not generate the philosophical content for you.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - mind
   - thesis
@@ -18,14 +16,10 @@ examples:
   - Use mind thesis and argument for this task
   - Help me apply mind thesis and argument to my current project
 name_zh: "《Mind》中心论证构建"
-description_ar: "استخدمه عند بناء الحجة المركزية لمقال في Mind — صياغة أطروحة حادة وبناء حجة صحيحة وسليمة لها. هذا جوهر ورقة الفلسفة التحليلية: مقدمات صريحة، واستدلال صحيح إلى النتيجة، ومقدمات قابلة للدفاع. يبني هيكل الحجة؛ ولا يولّد المحتوى الفلسفي عنك."
 description_zh: "把投给 Mind 的哲学论文中心论点打磨成可被同行反驳的明确命题，并展开显式前提、有效推理和经得起推敲的前提，解决“有意思但没真正论证”“说不清哪条前提在起作用”的问题；只搭建论证结构，不代写哲学内容。"
 examples_zh:
   - "审稿人说我的论文 suggestive 但没有真正论证，按 Mind 的标准帮我把论点和前提整理成显式论证"
   - "我有个关于模糊性的直觉，帮我写成一句能被同行反驳的明确命题，并列出推理步骤"
-examples_ar:
-  - "استخدم الأطروحة والحجة في Mind لهذه المهمة"
-  - "ساعدني في تطبيق الأطروحة والحجة في Mind على مشروعي الحالي"
 ---
 
 # Thesis & Argument (mind-thesis-and-argument)

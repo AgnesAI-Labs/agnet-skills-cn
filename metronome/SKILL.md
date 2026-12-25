@@ -1,23 +1,17 @@
 ---
 name: metronome
-name_ar: "Metronome"
 name_zh: "Metronome 计费集成"
-description_ar: "يوجّه قرارات دمج الفوترة القائمة على الاستخدام في Metronome — استقبال الأحداث (مفردة ودفعية، خمول التكرار، المقاييس القابلة للفوترة)، وتصميم العقود (بطاقات الأسعار، التجاوزات، التسعير متعدد الأبعاد، المنتجات)، ودورة الفوترة (فترات السماح، الإنهاء، المزامنة مع Stripe)، وإدارة الأرصدة والالتزامات (مدفوع مسبقًا، مدفوع لاحقًا، الحدود، إعادة الشحن التلقائي)، وتكامل Stripe (فوترة المتأخرات، مزودو الضرائب، حدود البنود). استخدمه عند بناء أو تعديل أو مراجعة أي تكامل Metronome — بما يشمل استقبال أحداث الاستخدام، وإنشاء العملاء أو العقود أو بطاقات الأسعار، وتصميم مفاتيح مجموعات المقاييس القابلة للفوترة، وإدارة الأرصدة والالتزامات، وتهيئة الفوترة، ومزامنة الفواتير مع Stripe Billing، و فوترة تطبيقات الذكاء الاصطناعي لاستخدام الرموز، وإعداد التسعير الذاتي (PLG)، ومراجعة صحة العملاء واحتراق الالتزامات والمحافظ والتجديدات، أو الترحيل من Stripe Billing Meters إلى Metronome."
 description: Guides Metronome usage-based billing integration decisions — event ingestion (single and batch, idempotency, billable metrics), contract design (rate cards, overrides, dimensional pricing, products), invoicing lifecycle (grace periods, finalization, Stripe sync), credit and commit management (prepaid, postpaid, thresholds, auto-recharge), and Stripe integration (arrears invoicing, tax providers, line item limits). Use when building, modifying, or reviewing any Metronome integration — including ingesting usage events, creating customers, contracts, or rate cards, designing billable metric group keys, managing credits and commits, configuring invoicing, syncing invoices with Stripe Billing, billing AI applications for token usage, setting up self-serve (PLG) pricing, reviewing customer health, commit burn, portfolios, or renewals, or migrating from Stripe Billing Meters to Metronome.
 description_zh: "Metronome 按用量计费的集成决策指南：事件摄取与幂等、合约设计（费率卡、维度定价）、账单生命周期与 Stripe 同步、信用与承诺管理。构建或评审 Metronome 集成时使用。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 examples:
   - "Design the rate card for our usage billing"
   - "Sync Metronome invoices with Stripe Billing"
 examples_zh:
   - "为我们的用量计费设计费率卡"
   - "把 Metronome 账单和 Stripe 同步起来"
-examples_ar:
-  - "صمّم بطاقة الأسعار لفوترة الاستخدام لدينا"
-  - "زامن فواتير Metronome مع Stripe Billing"
 author: Stripe
 version: 1.0.0
 tags:

@@ -1,6 +1,5 @@
 ---
 name: "telnyx-webrtc-ruby"
-name_ar: "WebRTC — Ruby SDK"
 description: >-
   Manage WebRTC credentials and mobile push notification settings. Use when building browser-based or mobile softphone applications. This skill provides Ruby SDK examples.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - webrtc
@@ -18,14 +16,10 @@ examples:
   - Use telnyx webrtc ruby for this task
   - Help me apply telnyx webrtc ruby to my current project
 name_zh: "Telnyx WebRTC 凭据管理（Ruby）"
-description_ar: "أدِر بيانات اعتماد WebRTC وإعدادات إشعارات الدفع للجوال. استخدمه عند بناء تطبيقات هاتف ناعم للمتصفح أو الجوال. توفّر هذه المهارة أمثلة Ruby SDK."
 description_zh: "Ruby 服务调用 Telnyx WebRTC 接口管理凭据和移动推送通知配置，为浏览器及手机软电话应用提供鉴权与推送参数。"
 examples_zh:
   - "Ruby 里怎么创建和撤销 WebRTC 凭据"
   - "用 Ruby SDK 更新 Telnyx 移动推送设置"
-examples_ar:
-  - "استخدم WebRTC — Ruby SDK لهذه المهمة"
-  - "ساعدني في تطبيق WebRTC — Ruby SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

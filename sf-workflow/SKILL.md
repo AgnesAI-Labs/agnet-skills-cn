@@ -1,6 +1,5 @@
 ---
 name: "sf-workflow"
-name_ar: "سير عمل مجلة Social Forces"
 description: >-
   Use as the entry point for any Social Forces (SF) manuscript. Routes to the right SF sub-skill based on where you are in the lifecycle, keeping the paper aimed at a general social-science audience and inside the journal's reference-inclusive 10,000-word cap and 10-panel exhibit limit. It dispatches; it does not draft content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - sf
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use sf workflow for this task
   - Help me apply sf workflow to my current project
 name_zh: "《Social Forces》项目流程"
-description_ar: "استخدمه كنقطة دخول لأي مخطوطة في Social Forces (SF). يوجّه إلى المهارة الفرعية المناسبة من SF وفق مرحلتك في دورة الحياة، مع إبقاء الورقة موجّهة لجمهور عام في العلوم الاجتماعية وضمن حد 10,000 كلمة شاملة المراجع وحد 10 ألواح عرض. يوزّع العمل ولا يصوغ المحتوى."
 description_zh: "《Social Forces》稿件全周期入口，按当前所处阶段路由到对应子技能，并始终提醒保持面向广泛社会科学读者、含参考文献1万字上限和10个图表面板的限制。"
 examples_zh:
   - "我刚决定投 Social Forces，按投稿生命周期下一步该做什么？"
   - "帮我规划 Social Forces 投稿全流程，提醒1万字含文献和10面板限制"
-examples_ar:
-  - "استخدم سير عمل مجلة Social Forces لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل مجلة Social Forces على مشروعي الحالي"
 ---
 
 # Social Forces Workflow Router (sf-workflow)

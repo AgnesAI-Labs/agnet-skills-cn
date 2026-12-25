@@ -1,23 +1,17 @@
 ---
 name: marketing-council
-name_ar: "مجلس التسويق"
 name_zh: "营销大师会"
-description_ar: "عندما يريد المستخدم آراء عدة خبراء في قرار تسويقي، أو يسأل عما سيقوله مسوّق مشهور عنه: مجلس محاكى (Seth Godin وDavid Ogilvy وApril Dunford وByron Sharp وغيرهم)، كل منهم مستند إلى أطره الموثقة، مع مواضع الخلاف والتوصية. للتنفيذ، سلّم المهمة إلى المهارة ذات الصلة."
 description: "When the user wants several expert takes on a marketing decision, or asks what a famous marketer would say about it: a simulated board (Seth Godin, David Ogilvy, April Dunford, Byron Sharp, and more), each grounded in their documented frameworks, where they disagree, and a recommendation. To execute, hand off to the relevant skill."
 description_zh: "召集模拟的营销顾问董事会（Seth Godin、Ogilvy、April Dunford、Byron Sharp 等），各自基于其成文框架就你的营销问题发表看法、彼此分歧并给出建议；执行再转交对应技能。想听大师视角时使用。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 examples:
   - "What would Ogilvy say about our positioning?"
   - "Convene the marketing council on this plan"
 examples_zh:
   - "Ogilvy 会怎么看我们的定位？"
   - "为这个方案开一次营销大师会"
-examples_ar:
-  - "ماذا سيقول Ogilvy عن تموضعنا؟"
-  - "اعقد مجلس التسويق حول هذه الخطة"
 author: Corey Haines
 version: 1.0.3
 tags:

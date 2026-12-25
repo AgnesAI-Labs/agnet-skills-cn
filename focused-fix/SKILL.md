@@ -1,6 +1,5 @@
 ---
 name: focused-fix
-name_ar: "إصلاح مركّز"
 description: >-
   Use when a whole feature or module is broken and needs fixing end to end
   ('make X work', 'the Y module is broken'). Maps every file and dependency of
@@ -11,7 +10,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - focused
   - fix
@@ -19,15 +17,11 @@ examples:
   - Use focused fix for this task
   - Help me apply focused fix to my current project
 name_zh: "模块端到端修复"
-description_ar: "استخدمه عندما تكون ميزة أو وحدة بأكملها معطلة وتحتاج إلى إصلاح من البداية إلى النهاية ('اجعل X يعمل'، 'وحدة Y معطلة'). يرسم خريطة لكل ملف واعتماد في المجال قبل تغيير أي شيء. لا تحتاجه إصلاحات الأخطاء السريعة المفردة."
 description_zh: >-
   当整个功能或模块出问题时，先梳理该区域的所有文件和内外依赖，再逐项诊断问题、系统性修复并验证，适用于让某个功能整体恢复可用，而非零散的单点小修复。
 examples_zh:
   - "整个支付模块现在都用不了，帮我从头到尾查一遍并修好"
   - "让通知功能完整跑通，涉及的依赖和测试都要检查"
-examples_ar:
-  - "استخدم إصلاح مركّز لهذه المهمة"
-  - "ساعدني في تطبيق إصلاح مركّز على مشروعي الحالي"
 ---
 
 # Focused Fix — Deep-Dive Feature Repair

@@ -1,6 +1,5 @@
 ---
 name: "implementing-ransomware-kill-switch-detection"
-name_ar: "كشف مفتاح إيقاف برامج الفدية"
 description: >-
   'Analyzes ransomware kill switch mechanisms, including mutex-based execution guards, domain-based kill switches (e.g. WannaCry-style), and registry termination checks, then implements mutex vaccination and kill switch domain monitoring to stop ransomware before it runs. Use when analyzing a sample''s execution guards or deploying vaccination/monitoring as a defensive control. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - ransomware
   - kill
@@ -19,14 +17,10 @@ examples:
   - Use implementing ransomware kill switch detection for this task
   - Help me apply implementing ransomware kill switch detection to my current project
 name_zh: "勒索软件终止开关检测"
-description_ar: "يحلل آليات مفتاح الإيقاف في برامج الفدية، بما في ذلك حراس التنفيذ القائمة على الـ mutex ومفاتيح الإيقاف القائمة على النطاقات (مثل أسلوب WannaCry) وفحوص إنهاء السجل، ثم ينفذ تطعيم الـ mutex ومراقبة نطاقات مفتاح الإيقاف لإيقاف برامج الفدية قبل تشغيلها. يُستخدم عند تحليل حراس تنفيذ عينة أو نشر التطعيم/المراقبة كضابط دفاعي."
 description_zh: "分析勒索软件样本的终止开关机制，如互斥锁执行守卫、域名型开关（类似 WannaCry）和注册表终止检查，并实施互斥锁占用（vaccination）和域名监控，在恶意代码运行前阻断其加密行为。"
 examples_zh:
   - "分析这个勒索软件样本有没有互斥锁或域名型 kill switch，并提取开关信息"
   - "在终端上部署互斥锁占用和域名监控，阻止已知勒索家族运行"
-examples_ar:
-  - "استخدم كشف مفتاح إيقاف برامج الفدية لهذه المهمة"
-  - "ساعدني في تطبيق كشف مفتاح إيقاف برامج الفدية على مشروعي الحالي"
 ---
 
 # Implementing Ransomware Kill Switch Detection

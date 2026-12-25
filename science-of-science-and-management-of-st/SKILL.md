@@ -1,6 +1,5 @@
 ---
 name: "science-of-science-and-management-of-st"
-name_ar: "علم العلوم وإدارة العلوم والتكنولوجيا"
 description: >-
   Use when targeting 《科学学与科学技术管理》(Science of Science and Management of S&T — 天津市科技发展战略研究院主办、中国科学学与科技政策研究会会刊, 1980 年创刊) or deciding whether a Chinese science-of-science/S&T-management manuscript fits this venue. Encodes the journal's fit, framing, abstract/keyword house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - science
   - management
@@ -18,14 +16,10 @@ examples:
   - Use science of science and management of st for this task
   - Help me apply science of science and management of st to my current project
 name_zh: "《科学学与科学技术管理》选题定位"
-description_ar: "يُستخدم عند استهداف مجلة «علم العلوم وإدارة العلوم والتكنولوجيا» (مجلة تصدرها جمعية تيانجين لاستراتيجيات التنمية العلمية والتكنولوجية والجمعية الصينية لعلم العلوم وسياسات العلوم والتكنولوجيا، تأسست عام 1980) أو عند تقييم ما إذا كانت مخطوطة صينية في علم العلوم وإدارة العلوم والتكنولوجيا تناسب هذه المنصة. يرمّز ملاءمة الدورية والتأطير وأسلوب الملخص والكلمات المفتاحية وإعادة فحص التقديم الرسمي واستدلالات الرفض المكتبي السريع."
 description_zh: "面向《科学学与科学技术管理》的中文投稿选题与定位工具，该刊由天津市科技发展战略研究院主办、1980年创刊。帮助判断科学学与科技管理稿件是否匹配，给出框架改写、摘要关键词体例、高频拒稿风险与改投方向。"
 examples_zh:
   - "这篇科技政策评估的稿子适不适合投《科学学与科学技术管理》？"
   - "按《科学学与科学技术管理》的要求帮我检查摘要字数和关键词数量，并说说最可能被拒的理由"
-examples_ar:
-  - "استخدم علم العلوم وإدارة العلوم والتكنولوجيا لهذه المهمة"
-  - "ساعدني في تطبيق علم العلوم وإدارة العلوم والتكنولوجيا على مشروعي الحالي"
 ---
 
 # 《科学学与科学技术管理》投稿（science-of-science-and-management-of-st）

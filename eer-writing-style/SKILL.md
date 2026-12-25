@@ -1,6 +1,5 @@
 ---
 name: "eer-writing-style"
-name_ar: "أسلوب كتابة EER"
 description: >-
   Use when revising prose for a European Economic Review (EER) manuscript — the abstract, introduction arc, research highlights, and Elsevier house conventions. Makes the general-interest idea land; it does not establish identification, theory, or exhibits.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - eer
   - style
@@ -17,14 +15,10 @@ examples:
   - Use eer writing style for this task
   - Help me apply eer writing style to my current project
 name_zh: "《European Economic Review》写作规范"
-description_ar: "استخدمها عند مراجعة نثر مخطوطة European Economic Review (EER) — الملخص، وقوس المقدمة، وأبرز نقاط البحث، واصطلاحات Elsevier الداخلية. تجعل الفكرة ذات الاهتمام العام تصل؛ ولا تثبت التحديد أو النظرية أو المعروضات."
 description_zh: "按 Elsevier 体例修改 European Economic Review 稿件：摘要不超过 250 词、研究亮点 3–5 条、JEL 代码与关键词、利益冲突声明，以及能抓住一般经济学读者的引言弧线和结果先行表述；不负责识别、理论或图表。"
 examples_zh:
   - "帮我把这篇 EER 论文的摘要控制在 250 词内并补上 3–5 条研究亮点"
   - "我的 European Economic Review 引言开头太技术化，帮我改成一般读者也能抓住问题"
-examples_ar:
-  - "استخدم أسلوب كتابة EER لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب كتابة EER على مشروعي الحالي"
 ---
 
 # Writing Style (eer-writing-style)

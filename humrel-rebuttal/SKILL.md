@@ -1,6 +1,5 @@
 ---
 name: "humrel-rebuttal"
-name_ar: "رد Human Relations"
 description: >-
   Use when drafting the response to a Human Relations (HR) R&R after the manuscript has been revised — structuring the response letter and handling reviewer/editor comments in HR's developmental, theory-first culture. Drafts the response; it does not perform the underlying revisions (do those first).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - humrel
   - rebuttal
@@ -17,14 +15,10 @@ examples:
   - Use humrel rebuttal for this task
   - Help me apply humrel rebuttal to my current project
 name_zh: "《Human Relations》审稿回复"
-description_ar: "استخدمه عند صياغة الرد على قرار R&R في Human Relations (HR) بعد مراجعة المخطوطة — هيكلة خطاب الرد والتعامل مع تعليقات المراجعين/المحرر في ثقافة HR التنموية التي تضع النظرية أولًا. يصوغ الرد؛ ولا يجري المراجعات الأساسية (افعلها أولًا)."
 description_zh: "在完成 Human Relations 稿件的修订后，起草给编辑和审稿人的逐条回复信，应对该刊发展性、理论优先文化下的意见分歧，把修订写成有实质的回应；不代做稿件修改本身。"
 examples_zh:
   - "Human Relations 给了 R&R，两位审稿人意见打架，帮我给编辑写逐条回复信"
   - "编辑让我 deepen the theoretical contribution，Human Relations 的 rebuttal 该怎么组织才到位？"
-examples_ar:
-  - "استخدم رد Human Relations لهذه المهمة"
-  - "ساعدني في تطبيق رد Human Relations على مشروعي الحالي"
 ---
 
 # R&R Rebuttal (humrel-rebuttal)

@@ -1,6 +1,5 @@
 ---
 name: "implementing-rsa-key-pair-management"
-name_ar: "إدارة أزواج مفاتيح RSA"
 description: >-
   Generates, stores, rotates, and manages RSA key pairs following NIST SP 800-57 guidelines, covering serialization formats (PEM, DER, PKCS#8), passphrase protection, and key strength validation. Use when creating or rotating RSA keys for signatures, key exchange, or encryption, or when auditing existing keys for proper storage and NIST-compliant strength.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - rsa
   - key
@@ -19,14 +17,10 @@ examples:
   - Use implementing rsa key pair management for this task
   - Help me apply implementing rsa key pair management to my current project
 name_zh: "RSA 密钥对管理"
-description_ar: "يولد ويخزن ويدير أزواج مفاتيح RSA وفق إرشادات NIST SP 800-57، ويغطي صيغ التسلسل (PEM، DER، PKCS#8)، وحماية عبارة المرور، والتحقق من قوة المفتاح. يُستخدم عند إنشاء أو تدوير مفاتيح RSA للتوقيع أو تبادل المفاتيح أو التشفير، أو عند تدقيق المفاتيح الحالية للتأكد من تخزينها المناسب وقوتها المتوافقة مع NIST."
 description_zh: "按 NIST SP 800-57 生成、存储、轮换和管理 RSA 密钥对，涵盖 PEM、DER、PKCS#8 序列化格式、口令保护和密钥强度校验，也用于审计现有密钥的存储方式与合规性。"
 examples_zh:
   - "按 NIST SP 800-57 生成 3072 位 RSA 密钥，用 PKCS#8 加密存储并设计轮换周期"
   - "审计我们服务里的 RSA 密钥，看长度是否合规、私钥有没有加口令保护"
-examples_ar:
-  - "استخدم إدارة أزواج مفاتيح RSA لهذه المهمة"
-  - "ساعدني في تطبيق إدارة أزواج مفاتيح RSA على مشروعي الحالي"
 ---
 # Implementing RSA Key Pair Management
 

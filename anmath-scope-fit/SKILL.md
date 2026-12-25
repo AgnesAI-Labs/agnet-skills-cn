@@ -1,6 +1,5 @@
 ---
 name: "anmath-scope-fit"
-name_ar: "ملاءمة نطاق Annals of Mathematics"
 description: >-
   Use when judging whether a pure-mathematics result clears the Annals of Mathematics importance and originality bar and falls within scope, before investing in framing or submission. Assesses fit and significance; does not evaluate whether the proof is correct (that is the proof's job).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - anmath
   - scope
@@ -18,14 +16,10 @@ examples:
   - Use anmath scope fit for this task
   - Help me apply anmath scope fit to my current project
 name_zh: "《Annals of Mathematics》期刊匹配"
-description_ar: "يُستخدم عند الحكم على ما إذا كانت نتيجة رياضيات بحتة تتجاوز معيار الأهمية والأصالة في Annals of Mathematics وتقع ضمن النطاق، قبل الاستثمار في التأطير أو التقديم. يقيّم الملاءمة والأهمية؛ ولا يقيّم ما إذا كان البرهان صحيحًا (تلك مهمة البرهان)."
 description_zh: "在投入框架写作或投稿前，判断纯数学结果是否越过 Annals of Mathematics 的重要性与原创性门槛并属于该刊范围；只评估匹配度与意义，不负责判断证明是否正确。"
 examples_zh:
   - "我这个结果够不够 Annals of Mathematics 的级别，还是投子领域顶刊更现实"
   - "合作者坚持投 Annals of Mathematics，帮我做一次诚实的内部筛选评估"
-examples_ar:
-  - "استخدم ملاءمة نطاق Annals of Mathematics لهذه المهمة"
-  - "ساعدني في تطبيق ملاءمة نطاق Annals of Mathematics على مشروعي الحالي"
 ---
 
 # Scope and Significance Fit (anmath-scope-fit)

@@ -1,6 +1,5 @@
 ---
 name: "jpam-tables-figures"
-name_ar: "الجداول والأشكال في JPAM"
 description: >-
   Use when building tables and figures for a Journal of Policy Analysis and Management (JPAM) manuscript — self-contained, decision-legible exhibits that show the policy effect, its uncertainty, the design's validity, and cost-benefit / distributional results. Designs exhibits; it does not run the estimation.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jpam
   - tables
@@ -18,14 +16,10 @@ examples:
   - Use jpam tables figures for this task
   - Help me apply jpam tables figures to my current project
 name_zh: "《Journal of Policy Analysis and Management》图表制作"
-description_ar: "استخدم هذه المهارة عند إعداد الجداول والأشكال لمخطوطة في Journal of Policy Analysis and Management (JPAM) — معروضات مكتفية ذاتياً ومقروءة للقرار تُظهر أثر السياسة وعدم اليقين حوله وصلاحية التصميم ونتائج التكلفة والعائد/التوزيع. تصمم المعروضات؛ ولا تنفذ التقدير."
 description_zh: "为 JPAM 稿件设计自足、便于决策者阅读的图表，直观呈现政策效应、其不确定性、研究设计有效性和成本收益分配结果，让政策制定者不看方法部分也能抓住主结果。"
 examples_zh:
   - "把 JPAM 的主结果图改得让政策制定者一眼看懂"
   - "帮我设计展示成本收益和分配结果的 JPAM 图表"
-examples_ar:
-  - "استخدم الجداول والأشكال في JPAM لهذه المهمة"
-  - "ساعدني في تطبيق الجداول والأشكال في JPAM على مشروعي الحالي"
 ---
 
 # Tables & Figures (jpam-tables-figures)

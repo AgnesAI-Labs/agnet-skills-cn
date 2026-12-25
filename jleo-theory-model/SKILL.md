@@ -1,6 +1,5 @@
 ---
 name: "jleo-theory-model"
-name_ar: "النظرية والنموذج — JLEO"
 description: >-
   Use when building or sharpening the formal model for a Journal of Law, Economics, and Organization (JLEO) manuscript — transaction-cost, incomplete-contracts / property-rights, principal-agent, or political-agency models of institutions and organizations. Right-sizes and disciplines the model; it does not run the empirics (jleo-identification, jleo-robustness).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jleo
   - theory
@@ -18,14 +16,10 @@ examples:
   - Use jleo theory model for this task
   - Help me apply jleo theory model to my current project
 name_zh: "《Journal of Law, Economics, and Organization》理论模型"
-description_ar: "استخدمها عند بناء أو صقل النموذج الشكلي لمخطوطة Journal of Law, Economics, and Organization (JLEO) — نماذج تكلفة المعاملة، أو العقود الناقصة/حقوق الملكية، أو الوكيل-الموكل، أو الوكالة السياسية للمؤسسات والمنظمات. تضبط حجم النموذج وتحكمه؛ ولا تجري التجريبيات (jleo-identification، jleo-robustness)."
 description_zh: "构建或打磨 JLEO 形式模型：交易成本、不完全契约与产权、委托代理或政治代理模型，把制度直觉形式化为可检验预测，并说明模型相对直觉新增了什么。"
 examples_zh:
   - "帮我给这个制度论证搭一个 JLEO 的不完全契约模型并推导可检验预测"
   - "审稿人问模型除了直觉还增加了什么，帮我收紧 JLEO 理论模型的假设和比较静态"
-examples_ar:
-  - "استخدم النظرية والنموذج — JLEO لهذه المهمة"
-  - "ساعدني في تطبيق النظرية والنموذج — JLEO على مشروعي الحالي"
 ---
 
 # Theory & Model Craft (jleo-theory-model)

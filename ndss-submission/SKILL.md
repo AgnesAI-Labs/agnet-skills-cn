@@ -1,6 +1,5 @@
 ---
 name: "ndss-submission"
-name_ar: "تقديم NDSS"
 description: >-
   Use when performing the final pre-upload audit of an NDSS submission — HotCRP fields, the AoE deadline, NDSS template and 13-page compliance, double-blind sweep, ethics readiness, the six-per-author cap, overlap rules, and desk-reject triage in the last week.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ndss
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use ndss submission for this task
   - Help me apply ndss submission to my current project
 name_zh: "NDSS 投稿检查"
-description_ar: "استخدمه عند تنفيذ التدقيق النهائي قبل الرفع لتقديم NDSS — حقول HotCRP، وموعد AoE، وامتثال قالب NDSS و13 صفحة، ومسح التعمية المزدوجة، وجاهزية الأخلاقيات، وحد ست أوراق لكل مؤلف، وقواعد التداخل، وفرز الرفض المكتبي في الأسبوع الأخير."
 description_zh: "NDSS 上传截止周的最后把关：HotCRP 字段、Anywhere-on-Earth 时区截止、模板与 13 页正文合规、双盲清扫、伦理准备、每作者六篇限制、重复投稿规则和最后一周的直接拒稿排查。"
 examples_zh:
   - "明天 NDSS 截止了，帮我按 HotCRP 要求过一遍硬门槛和 13 页页数"
   - "检查我的 NDSS PDF 有没有漏掉匿名、伦理声明或超了作者篇数限制"
-examples_ar:
-  - "استخدم تقديم NDSS لهذه المهمة"
-  - "ساعدني في تطبيق تقديم NDSS على مشروعي الحالي"
 ---
 
 # NDSS Submission

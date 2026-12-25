@@ -1,6 +1,5 @@
 ---
 name: "jpam-research-design"
-name_ar: "تصميم البحث في JPAM"
 description: >-
   Use when defending the causal identification of a Journal of Policy Analysis and Management (JPAM) manuscript — RCTs, difference-in-differences / event study, regression discontinuity / kink, instrumental variables, and synthetic control for policy and program evaluation. Strengthens the design and its assumptions; it does not write estimation code.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jpam
   - research
@@ -18,14 +16,10 @@ examples:
   - Use jpam research design for this task
   - Help me apply jpam research design to my current project
 name_zh: "《Journal of Policy Analysis and Management》研究设计"
-description_ar: "استخدم هذه المهارة عند الدفاع عن التحديد السببي لمخطوطة في Journal of Policy Analysis and Management (JPAM) — التجارب العشوائية المضبوطة، والفرق في الفروق / دراسة الحدث، والانقطاع في الانحدار / الانحدار الملتوي، والمتغيرات الآلية، والتحكم التوليفي لتقييم السياسات والبرامج. تعزز التصميم وافتراضاته؛ ولا تكتب كود التقدير."
 description_zh: "为 JPAM 的政策与项目评估稿件捍卫因果识别，覆盖 RCT、双重差分与事件研究、断点回归、工具变量和合成控制，帮助明确估计目标与假设并排除最强竞争解释，不负责编写估计代码。"
 examples_zh:
   - "审稿人质疑我 JPAM 稿件的平行趋势假设，帮我加强双重差分设计论证"
   - "帮我为 JPAM 的政策评估论文写清估计目标、假设和竞争解释"
-examples_ar:
-  - "استخدم تصميم البحث في JPAM لهذه المهمة"
-  - "ساعدني في تطبيق تصميم البحث في JPAM على مشروعي الحالي"
 ---
 
 # Research Design & Identification (jpam-research-design)

@@ -1,6 +1,5 @@
 ---
 name: "demog-literature-positioning"
-name_ar: "تحديد موقع أدبيات الديموغرافيا"
 description: >-
   Use when positioning a Demography (PAA / Duke University Press) manuscript against the population-science literature so it reads as a contribution of general interest to demographers. Demography readers span fertility, mortality, migration, family, and health, so the paper must engage the demographic literatures they expect. Stakes the contribution; it does not write the lit review.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - demog
   - literature
@@ -18,14 +16,10 @@ examples:
   - Use demog literature positioning for this task
   - Help me apply demog literature positioning to my current project
 name_zh: "《Demography》文献定位"
-description_ar: "استخدمها عند تحديد موقع مخطوطة Demography (PAA / Duke University Press) إزاء أدبيات علم السكان بحيث تُقرأ كإسهام ذي أهمية عامة لدى الديموغرافيين. يشمل قرّاء Demography الخصوبة والوفيات والهجرة والأسرة والصحة، لذا يجب أن تتناول الورقة الأدبيات الديموغرافية المتوقعة. تحدّد الإسهام ولا تكتب المراجعة الأدبية."
 description_zh: "把《Demography》稿件放进人口科学的文献脉络中，使其成为生育、死亡、迁移、家庭和健康各方向人口学家都关心的贡献：识别稿件所属的人口学对话，回应“漏了人口学文献”“只是应用论文”的审稿意见，并凸显对一般读者的意义。"
 examples_zh:
   - "审稿人说我的 Demography 稿件只是使用人口数据的应用研究，怎么重做文献定位？"
   - "帮我在引言里把这项迁移研究接到人口科学的中心争论上"
-examples_ar:
-  - "استخدم تحديد موقع أدبيات الديموغرافيا لهذه المهمة"
-  - "ساعدني في تطبيق تحديد موقع أدبيات الديموغرافيا على مشروعي الحالي"
 ---
 
 # Literature Positioning (demog-literature-positioning)

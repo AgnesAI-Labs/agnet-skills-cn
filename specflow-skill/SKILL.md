@@ -1,6 +1,5 @@
 ---
 name: specflow-skill
-name_ar: "SpecFlow للاختبارات السلوكية"
 description: >-
   Generates SpecFlow BDD tests for C#/.NET with Gherkin feature files and step
   bindings. Use when user mentions "SpecFlow", "C# BDD", ".NET Gherkin",
@@ -12,7 +11,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - specflow
   - skill
@@ -20,15 +18,11 @@ examples:
   - Use specflow skill for this task
   - Help me apply specflow skill to my current project
 name_zh: "SpecFlow BDD 测试"
-description_ar: "يولّد اختبارات SpecFlow BDD لـ C#/.NET مع ملفات ميزات Gherkin وربط الخطوات. استخدمه عندما يذكر المستخدم \"SpecFlow\" أو \"C# BDD\" أو \".NET Gherkin\" أو \"[Binding]\" أو \"[Given]/[When]/[Then]\". يُفعَّل عند: \"SpecFlow\"، \"C# BDD\"، \".NET BDD\"، \"step bindings\"، \"[Binding]\"."
 description_zh: >-
   为 C#/.NET 生成 SpecFlow BDD 测试，包括 Gherkin feature 文件、step 绑定和 Hooks，支持 NUnit 或 xUnit 运行以及 TestMu AI 云端执行。
 examples_zh:
   - "给 .NET 登录功能写 SpecFlow feature 文件和 step 绑定"
   - "用 SpecFlow 和 NUnit 写 C# BDD 测试，并接入 TestMu AI 云端执行"
-examples_ar:
-  - "استخدم SpecFlow للاختبارات السلوكية لهذه المهمة"
-  - "ساعدني في تطبيق SpecFlow للاختبارات السلوكية على مشروعي الحالي"
 ---
 
 # SpecFlow BDD Skill

@@ -1,6 +1,5 @@
 ---
 name: "ndss-camera-ready"
-name_ar: "النسخة النهائية لـ NDSS"
 description: >-
   Use when converting an accepted NDSS paper into the final open-access version — satisfying Minor/Major Revision conditions, de-anonymizing, restoring disclosure specifics, adding earned artifact badges, and meeting the Internet Society proceedings and camera-ready requirements by the January deadline.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ndss
   - camera
@@ -18,14 +16,10 @@ examples:
   - Use ndss camera ready for this task
   - Help me apply ndss camera ready to my current project
 name_zh: "NDSS 最终版准备"
-description_ar: "استخدمه عند تحويل ورقة NDSS مقبولة إلى نسختها النهائية مفتوحة الوصول — استيفاء شروط المراجعة الصغيرة/الكبيرة، وإزالة إخفاء الهوية، واستعادة تفاصيل الإفصاح، وإضافة شارات القطع الأثرية المستحقة، وتلبية متطلبات وقائع Internet Society والنسخة النهائية قبل موعد يناير."
 description_zh: "把录用的 NDSS 论文转成最终开放获取版本：满足 Minor 或 Major Revision 的修改条件、解除匿名、恢复披露细节、加上已获产物徽章，并在 1 月截止前符合 Internet Society 论文集与 camera-ready 要求。"
 examples_zh:
   - "我的 NDSS 论文是 Major Revision 后录用，最终版要带哪些修改和附件？"
   - "按 NDSS 的 camera-ready 要求检查匿名、披露时间和徽章材料"
-examples_ar:
-  - "استخدم النسخة النهائية لـ NDSS لهذه المهمة"
-  - "ساعدني في تطبيق النسخة النهائية لـ NDSS على مشروعي الحالي"
 ---
 
 # NDSS Camera-Ready

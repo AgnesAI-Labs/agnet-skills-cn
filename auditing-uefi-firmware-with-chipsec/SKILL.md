@@ -1,6 +1,5 @@
 ---
 name: "auditing-uefi-firmware-with-chipsec"
-name_ar: "تدقيق البرنامج الثابت UEFI بـ CHIPSEC"
 description: >-
   Use Intel CHIPSEC to assess platform firmware configuration, SPI flash write protection, BIOS lock, SMM/SMRR, and Secure Boot variable state, dump SPI flash, and triage UEFI variables for firmware-level threats.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - uefi
   - firmware
@@ -18,14 +16,10 @@ examples:
   - Use auditing uefi firmware with chipsec for this task
   - Help me apply auditing uefi firmware with chipsec to my current project
 name_zh: "CHIPSEC UEFI 固件审计"
-description_ar: "يستخدم Intel CHIPSEC لتقييم إعداد البرنامج الثابت للمنصة وحماية الكتابة في SPI flash وقفل BIOS وSMM/SMRR وحالة متغيرات Secure Boot، وتفريغ SPI flash وفرز متغيرات UEFI بحثًا عن تهديدات على مستوى البرنامج الثابت."
 description_zh: "用 Intel CHIPSEC 评估平台固件配置、SPI 闪存写保护、BIOS 锁、SMM/SMRR 和 Secure Boot 变量状态，转储 SPI 闪存并分诊 UEFI 变量以排查固件级威胁。"
 examples_zh:
   - "用 chipsec 检查这台机器的 SPI 写保护和 BIOS 锁是否正常开启"
   - "转储 SPI 闪存并检查 UEFI 变量有没有异常篡改"
-examples_ar:
-  - "استخدم تدقيق البرنامج الثابت UEFI بـ CHIPSEC لهذه المهمة"
-  - "ساعدني في تطبيق تدقيق البرنامج الثابت UEFI بـ CHIPSEC على مشروعي الحالي"
 ---
 # Auditing UEFI Firmware with CHIPSEC
 

@@ -1,6 +1,5 @@
 ---
 name: "io-writing-style"
-name_ar: "أسلوب كتابة مجلة IO"
 description: >-
   Use when drafting or polishing an International Organization (IO) manuscript so it reads for international-relations scholars across paradigms, fits the word caps (Research Article <= 14,000; Research Note <= 8,000; Essay <= 10,000, including tables, figures, and notes but excluding the bibliography), and meets IO format conventions (double-blind, third-person self-citation, short author-date footnotes, separate abstract/word-count/acknowledgments). Tightens prose and format; it does not invent content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - io
   - style
@@ -17,14 +15,10 @@ examples:
   - Use io writing style for this task
   - Help me apply io writing style to my current project
 name_zh: "《International Organization》写作风格"
-description_ar: "استخدم عند صياغة أو صقل مخطوطة International Organization (IO) لتُقرأ لعلماء العلاقات الدولية عبر التوجهات الفكرية، وتناسب حدود الكلمات (Research Article <= 14,000؛ Research Note <= 8,000؛ Essay <= 10,000، شاملة الجداول والأشكال والحواشي لكن باستثناء الببليوغرافيا)، وتلبي اصطلاحات تنسيق IO (التعمية المزدوجة، الاقتباس الذاتي بضمير الغائب، حواشي المؤلف-التاريخ القصيرة، فصل الملخص/عدد الكلمات/الإقرارات). يضبط النثر والتنسيق؛ ولا يختلق المحتوى."
 description_zh: "按《International Organization》的写作与格式规范润色稿件：让持不同理论传统的国际关系学者都能读懂，遵守 Research Article 14000 词、Research Note 8000 词、Essay 10000 词的篇幅上限（含图表注释、不含参考文献），并处理双盲自引、短作者-年份脚注、单独提交摘要等要求。"
 examples_zh:
   - "帮我把这篇 IO 稿件的引言改到不同流派的国际关系学者都能读懂"
   - "论文超了 IO 的 14000 词上限，帮我在不丢论证的情况下删减并检查格式"
-examples_ar:
-  - "استخدم أسلوب كتابة مجلة IO لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب كتابة مجلة IO على مشروعي الحالي"
 ---
 
 # Writing Style (io-writing-style)

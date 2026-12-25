@@ -1,6 +1,5 @@
 ---
 name: chro-advisor
-name_ar: "مستشار الموارد البشرية"
 description: >-
   People strategy: hiring plans, comp bands, org structure, performance,
   retention. Use whenever the user asks who to hire, what to pay, how to
@@ -11,7 +10,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - chro
   - advisor
@@ -19,15 +17,11 @@ examples:
   - Use chro advisor for this task
   - Help me apply chro advisor to my current project
 name_zh: "CHRO 人力资源顾问"
-description_ar: "استراتيجية الأفراد: خطط التوظيف، ونطاقات الأجور، والهيكل التنظيمي، والأداء، والاحتفاظ. تُستخدم كلما سأل المستخدم من يوظف، وكم يدفع، وكيف يهيكل الفرق، أو لماذا يغادر الموظفون."
 description_zh: >-
   面向 CHRO 的人员战略框架，涵盖招聘计划、薪酬带宽、组织架构、绩效管理和员工留存，帮助把业务目标转化为组织需求。
 examples_zh:
   - "帮我设计明年的招聘计划和预算，匹配业务增长目标"
   - "技术团队离职率偏高，帮我分析原因并设计一套薪酬带宽和职级体系"
-examples_ar:
-  - "استخدم مستشار الموارد البشرية لهذه المهمة"
-  - "ساعدني في تطبيق مستشار الموارد البشرية على مشروعي الحالي"
 ---
 
 # CHRO Advisor

@@ -1,6 +1,5 @@
 ---
 name: "hlr-student-editor-review"
-name_ar: "مراجعة محرر HLR الطلابي"
 description: >-
   Use when working with Harvard Law Review (HLR) student editors after an offer — the intensive substantive and technical edit, the cite-check / source-pull, and author responsiveness. Manages the relationship and process; it does not run the pre-offer placement (hlr-placement-strategy) or the author-side cite apparatus build (hlr-footnotes-and-cite-check).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - hlr
   - student
@@ -19,14 +17,10 @@ examples:
   - Use hlr student editor review for this task
   - Help me apply hlr student editor review to my current project
 name_zh: "《Harvard Law Review》学生编辑协作"
-description_ar: "استخدمه عند العمل مع محرري Harvard Law Review (HLR) الطلابيين بعد العرض — التحرير الموضوعي والتقني المكثف وفحص الاستشهادات/سحب المصادر واستجابة المؤلف. يدير العلاقة والعملية؛ ولا ينفذ النشر قبل العرض (hlr-placement-strategy) ولا بناء جهاز الاستشهادات من جهة المؤلف (hlr-footnotes-and-cite-check)."
 description_zh: "帮助作者在拿到哈佛法律评论 offer 后与法学学生编辑打交道：应对密集的实质与文字编辑、cite-check/source-pull 以及对作者及时回应的要求，保护论点同时顺利走完流程；不负责投稿前的 placement 或自己整理脚注。"
 examples_zh:
   - "哈佛法律评论的学生编辑对我的论证提出大改意见，怎么沟通才能既配合又保住核心论点？"
   - "HLR 编辑发来 source-pull 清单，要我补引文和回应 query，该怎么高效处理？"
-examples_ar:
-  - "استخدم مراجعة محرر HLR الطلابي لهذه المهمة"
-  - "ساعدني في تطبيق مراجعة محرر HLR الطلابي على مشروعي الحالي"
 ---
 
 # Student-Editor Review (hlr-student-editor-review)

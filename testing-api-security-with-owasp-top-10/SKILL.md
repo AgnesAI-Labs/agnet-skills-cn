@@ -1,6 +1,5 @@
 ---
 name: "testing-api-security-with-owasp-top-10"
-name_ar: "أمان API وفق OWASP Top 10"
 description: >-
   Systematically assesses REST, GraphQL, and gRPC API endpoints against the OWASP API Security Top 10 (2023) using Burp Suite and Postman for automated and manual testing. Use during authorized API penetration tests, before deploying new endpoints to production, or when validating API gateway controls and rate limiting.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - api
   - security
@@ -20,14 +18,10 @@ examples:
   - Use testing api security with owasp top 10 for this task
   - Help me apply testing api security with owasp top 10 to my current project
 name_zh: "OWASP API Top 10 安全测试"
-description_ar: "يقيّم بشكل منهجي نقاط نهاية REST وGraphQL وgRPC وفق OWASP API Security Top 10 (2023) باستخدام Burp Suite وPostman للاختبار الآلي واليدوي. يُستخدم أثناء اختبارات اختراق API المصرح بها أو قبل نشر نقاط نهاية جديدة إلى الإنتاج أو عند التحقق من ضوابط بوابة API وتحديد معدل الطلبات."
 description_zh: "对照 OWASP API Security Top 10（2023）系统评估 REST、GraphQL 和 gRPC 接口，使用 Burp Suite、Postman 和 ffuf 做自动化与手工测试，覆盖授权、认证、限流和资源消耗等风险。"
 examples_zh:
   - "按 OWASP API Security Top 10 给这套 REST 接口做一次全面安全测试"
   - "帮我用 Postman 和 ffuf 对照 API Top 10 检查这些接口的越权和限流问题"
-examples_ar:
-  - "استخدم أمان API وفق OWASP Top 10 لهذه المهمة"
-  - "ساعدني في تطبيق أمان API وفق OWASP Top 10 على مشروعي الحالي"
 ---
 
 # Testing API Security with OWASP Top 10

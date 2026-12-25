@@ -1,6 +1,5 @@
 ---
 name: langsmith-observability
-name_ar: "LangSmith للملاحظة"
 description: >-
   LLM observability platform for tracing, evaluation, and monitoring. Use when
   debugging LLM applications, evaluating model outputs against datasets,
@@ -12,7 +11,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - observability
   - langsmith
@@ -24,15 +22,11 @@ examples:
   - Use langsmith observability for this task
   - Help me apply langsmith observability to my current project
 name_zh: "LangSmith LLM 可观测"
-description_ar: "منصة قابلية ملاحظة لتطبيقات LLM للتتبع والتقييم والمراقبة. استخدم هذه المهارة عند تصحيح تطبيقات LLM أو تقييم مخرجات النماذج مقابل مجموعات البيانات أو مراقبة أنظمة الإنتاج أو بناء خطوط اختبار منهجية لتطبيقات الذكاء الاصطناعي."
 description_zh: >-
   用于大语言模型应用追踪、评估和监控的可观测平台，支持调试提示词与链、按数据集评估输出、监控生产系统并分析延迟、token 用量和成本。
 examples_zh:
   - "用 LangSmith 追踪这个链的输入输出，看看哪一步延迟最高"
   - "在 LangSmith 上建一个评估数据集，用自定义评估器跑回归测试"
-examples_ar:
-  - "استخدم LangSmith للملاحظة لهذه المهمة"
-  - "ساعدني في تطبيق LangSmith للملاحظة على مشروعي الحالي"
 ---
 
 # LangSmith - LLM Observability Platform

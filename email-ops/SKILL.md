@@ -1,23 +1,17 @@
 ---
 name: email-ops
-name_ar: "عمليات البريد"
 name_zh: "邮箱操作流程"
-description_ar: "فرز صندوق بريد قائم على الأدلة، وصياغة مسودات، والتحقق من الإرسال، وسير عمل متابعة آمن للبريد المُرسل خاص بـ ECC. استخدمه عندما يريد المستخدم تنظيم بريده، أو إنشاء مسودة أو إرسالها عبر سطح البريد الفعلي، أو إثبات ما وصل إلى البريد المُرسل."
 description: ECC用の証拠ベースのメールボックストリアージ、ドラフト作成、送信検証、および送信済みメールセーフフォローアップワークフロー。ユーザーがメールを整理したり、実際のメールサーフェスを通じてドラフトまたは送信したい、または送信済みメールに何が到着したかを証明したい場合に使用します。
 description_zh: "面向 ECC 的证据优先邮箱工作流：邮箱分诊、起草、发送校验，以及验证邮件真的落入已发送。需要真正操作邮箱而非泛泛写作时使用。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 examples:
   - "Triage my inbox and draft replies"
   - "Prove this email landed in Sent"
 examples_zh:
   - "帮我分诊一下收件箱并起草回复"
   - "验证一下这封邮件进了已发送"
-examples_ar:
-  - "افرز بريدي واحِد صندوق الوارد واكتب مسودات للردود"
-  - "أثبت أن هذه الرسالة وصلت إلى Sent"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

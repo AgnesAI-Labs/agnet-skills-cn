@@ -1,6 +1,5 @@
 ---
 name: "jais-contribution-framing"
-name_ar: "JAIS: تأطير المساهمة"
 description: >-
   Use when sharpening the theoretical contribution of a Journal of the Association for Information Systems (JAIS) manuscript — stating what the paper adds to IS knowledge, matching the contribution claim to the chosen category, and making it legible to a pluralistic, theory-forward reviewer pool. Frames and tests the contribution; it does not build the theory (jais-theory-development) or run the analysis (jais-data-analysis).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jais
   - contribution
@@ -18,14 +16,10 @@ examples:
   - Use jais contribution framing for this task
   - Help me apply jais contribution framing to my current project
 name_zh: "《Journal of the Association for Information Systems》贡献凝练"
-description_ar: "يُستخدم عند شحذ المساهمة النظرية لمخطوطة في Journal of the Association for Information Systems (JAIS): بيان ما تضيفه الورقة إلى معرفة نظم المعلومات، ومطابقة ادعاء المساهمة بالفئة المختارة، وجعله مقروءًا لمجموعة محكمين تعددية وتقدمية نظريًا. يؤطر ويختبر المساهمة، ولا يبني النظرية (jais-theory-development) أو يجري التحليل (jais-data-analysis)."
 description_zh: "提炼《Journal of the Association for Information Systems》（JAIS）稿件的理论贡献，明确论文为信息系统知识增加了什么，使贡献声明与所投栏目类别相符，并让多元、重理论的审稿群体一眼看懂；不负责构建理论或做分析。"
 examples_zh:
   - "审稿人说我的 JAIS 论文贡献不清楚，帮我把对 IS 理论的贡献提炼成明确表述"
   - "帮我把 JAIS 论文的贡献声明和所投栏目对上，别让编辑觉得是增量研究"
-examples_ar:
-  - "استخدم JAIS: تأطير المساهمة لهذه المهمة"
-  - "ساعدني في تطبيق JAIS: تأطير المساهمة على مشروعي الحالي"
 ---
 
 # Contribution Framing (jais-contribution-framing)

@@ -1,6 +1,5 @@
 ---
 name: opsgenie
-name_ar: "Opsgenie"
 description: >-
   Opsgenie is Atlassian's alert and on-call management service, driven through
   its REST API v2. Use when a user needs to set up alert routing, escalation
@@ -12,7 +11,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - opsgenie
   - alert-management
@@ -23,15 +21,11 @@ examples:
   - Use opsgenie for this task
   - Help me apply opsgenie to my current project
 name_zh: "Opsgenie 告警值班"
-description_ar: "Opsgenie خدمة إدارة التنبيهات والمناوبات من Atlassian، تُدار عبر REST API v2. استخدمه عندما يحتاج المستخدم إلى إعداد توجيه التنبيهات، أو سياسات التصعيد، أو جداول المناوبة، أو تكامل Alertmanager، أو التخطيط للانتقال بعيدًا عن Opsgenie قبل انتهاء دعمه في أبريل 2027."
 description_zh: >-
   Opsgenie 是 Atlassian 的告警与值班管理服务，通过 REST API v2 配置告警路由、升级策略、值班轮换和 Alertmanager 集成，也可用于规划 2027 年 4 月停止支持前的迁移。
 examples_zh:
   - "在 Opsgenie 里建一个支付告警路由，出错时通知平台组值班"
   - "帮我查一下现在谁在值班，并创建一条升级策略"
-examples_ar:
-  - "استخدم Opsgenie لهذه المهمة"
-  - "ساعدني في تطبيق Opsgenie على مشروعي الحالي"
 ---
 
 # Opsgenie

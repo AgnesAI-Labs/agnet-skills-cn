@@ -1,6 +1,5 @@
 ---
 name: nda-generator
-name_ar: "مولّد اتفاقيات السرية"
 description: >-
   Generate professional Non-Disclosure Agreements for meetings, partnerships,
   and employment. Use when a user asks to create an NDA, draft a confidentiality
@@ -12,7 +11,6 @@ license: Apache-2.0
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 tags:
   - nda
   - legal
@@ -23,15 +21,11 @@ examples:
   - Use nda generator for this task
   - Help me apply nda generator to my current project
 name_zh: "NDA 协议生成"
-description_ar: "أنشئ اتفاقيات عدم إفصاح احترافية للاجتماعات والشراكات والتوظيف. استخدمه عندما يطلب المستخدم إنشاء NDA، أو صياغة اتفاقية سرية، أو توليد مستند عدم إفصاح، أو صنع NDA لاجتماع، أو إعداد NDA متبادل لشراكة. يدعم اتفاقيات NDA أحادية ومتبادلة."
 description_zh: >-
   按会议、合作、雇佣、承包商等场景生成结构完整的保密协议，支持双向和单向 NDA，涵盖保密条款、义务、期限、例外和救济方式。
 examples_zh:
   - "帮我起草一份两家公司合作时用的双向保密协议"
   - "给新入职的工程师准备一份单向 NDA，保护公司技术资料"
-examples_ar:
-  - "استخدم مولّد اتفاقيات السرية لهذه المهمة"
-  - "ساعدني في تطبيق مولّد اتفاقيات السرية على مشروعي الحالي"
 ---
 
 # NDA Generator

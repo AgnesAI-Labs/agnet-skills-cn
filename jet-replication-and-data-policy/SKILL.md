@@ -1,6 +1,5 @@
 ---
 name: "jet-replication-and-data-policy"
-name_ar: "سياسة التكرار والبيانات — JET"
 description: >-
   Use when handling the Journal of Economic Theory (JET) data/code expectations — JET is theorem-proof oriented, but Elsevier Option C applies when research data exist: deposit/cite/link data in a repository or explain why sharing is not possible. Focuses on reproducible computation when a paper has any, plus generative-AI disclosure. Light by design.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jet
   - replication
@@ -19,14 +17,10 @@ examples:
   - Use jet replication and data policy for this task
   - Help me apply jet replication and data policy to my current project
 name_zh: "《Journal of Economic Theory》数据与复现代码政策"
-description_ar: "استخدمها عند التعامل مع توقعات البيانات/الكود في Journal of Economic Theory (JET) — JET موجهة للمبرهنات والبراهين، لكن خيار Elsevier C ينطبق عند وجود بيانات بحث: أودع/استشهد/اربط البيانات في مستودع أو اشرح لماذا لا يمكن مشاركتها. تركّز على الحوسبة القابلة للتكرار عندما تحتوي الورقة عليها، إضافة إلى إفصاح الذكاء الاصطناعي التوليدي. خفيفة بالتصميم."
 description_zh: "处理《Journal of Economic Theory》的数据代码期望：纯理论论文无强制复现档案，但涉及研究数据时按 Elsevier Option C 存入仓库并引用或说明无法共享的原因，同时做好生成式 AI 使用披露。"
 examples_zh:
   - "我的 JET 论文有数值模拟，该怎么按 Elsevier Option C 处理数据和代码"
   - "JET 投稿时的生成式 AI 使用披露该怎么写"
-examples_ar:
-  - "استخدم سياسة التكرار والبيانات — JET لهذه المهمة"
-  - "ساعدني في تطبيق سياسة التكرار والبيانات — JET على مشروعي الحالي"
 ---
 
 # Replication & Data Policy (jet-replication-and-data-policy)

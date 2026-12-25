@@ -1,6 +1,5 @@
 ---
 name: redis-om
-name_ar: "Redis OM"
 description: >-
   Redis OM maps JavaScript or Python objects to Redis JSON documents or hashes
   and builds RediSearch indexes from the schema, so you can save, fetch and
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - redis
   - orm
@@ -25,15 +23,11 @@ examples:
   - Use redis om for this task
   - Help me apply redis om to my current project
 name_zh: "Redis OM 对象映射"
-description_ar: "Redis OM يعيّن كائنات JavaScript أو Python إلى مستندات Redis JSON أو التجزئات ويبني فهارس RediSearch من المخطط، حتى تتمكن من حفظ الكيانات وجلبها والبحث فيها دون أوامر Redis الخام. استخدمه عندما تحتاج إلى نمذجة البيانات في Redis كقاعدة بيانات أساسية، أو إضافة بحث نصي كامل أو بحث بالوسوم أو رقمي أو جغرافي إلى بيانات Redis، أو إعداد redis-om في Node.js (TypeScript) أو Python (FastAPI وPydantic)."
 description_zh: >-
   Redis OM 将 JavaScript 或 Python 对象映射为 Redis JSON 文档或哈希，并根据 schema 自动构建 RediSearch 索引，无需手写原始 Redis 命令即可保存、读取和检索实体。
 examples_zh:
   - "用 Redis OM 给 Node.js 项目做一个商品目录搜索接口"
   - "在 FastAPI 里用 redis-om 定义模型并支持全文和地理检索"
-examples_ar:
-  - "استخدم Redis OM لهذه المهمة"
-  - "ساعدني في تطبيق Redis OM على مشروعي الحالي"
 ---
 
 # Redis OM

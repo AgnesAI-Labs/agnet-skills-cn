@@ -1,6 +1,5 @@
 ---
 name: "telnyx-kit-debugging"
-name_ar: "تشخيص أخطاء Telnyx"
 description: >-
   Triage Telnyx API errors and runtime failures fast: exact error-code meanings, retryability, silent-failure traps (TeXML attribute case, dead webhooks, 10DLC filtering), and where to look when calls or messages fail with no error at all. Do not use for pre-launch architecture or compliance review when no runtime failure has occurred.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - kit
@@ -17,14 +15,10 @@ examples:
   - Use telnyx kit debugging for this task
   - Help me apply telnyx kit debugging to my current project
 name_zh: "Telnyx API 故障排查"
-description_ar: "افرز أخطاء Telnyx API وإخفاقات التشغيل بسرعة: معاني رموز الأخطاء الدقيقة، وقابلية إعادة المحاولة، ومزالق الفشل الصامت (حالة أحرف سمات TeXML، وwebhooks الميتة، وترشيح 10DLC)، وأين تنظر عندما تفشل المكالمات أو الرسائل دون أي خطأ. لا تستخدمه لمعمارية ما قبل الإطلاق أو مراجعة امتثال عند عدم حدوث إخفاق تشغيلي."
 description_zh: "快速分诊 Telnyx API 错误和运行故障：解释错误码含义、判断能否重试，提示静默失败陷阱（如 TeXML 属性大小写、失效 webhook、10DLC 过滤），并指出通话或消息失败却无报错时的排查位置。"
 examples_zh:
   - "Telnyx 发短信返回 40300，帮我判断是不是用户退订导致的"
   - "我的 TeXML 应用接不到通话也看不到报错，该怎么排查"
-examples_ar:
-  - "استخدم تشخيص أخطاء Telnyx لهذه المهمة"
-  - "ساعدني في تطبيق تشخيص أخطاء Telnyx على مشروعي الحالي"
 ---
 
 # Telnyx Debugging & Observability

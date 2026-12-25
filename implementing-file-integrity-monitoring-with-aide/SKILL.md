@@ -1,6 +1,5 @@
 ---
 name: "implementing-file-integrity-monitoring-with-aide"
-name_ar: "تنفيذ مراقبة سلامة الملفات باستخدام AIDE"
 description: >-
   Configures AIDE (Advanced Intrusion Detection Environment) for file integrity monitoring on Linux, covering baseline database creation, scheduled integrity checks via cron, change detection, and alerting on unauthorized modifications. Use when setting up host-based file integrity monitoring, detecting unauthorized file changes, or meeting compliance requirements for FIM on Linux systems.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - file
   - integrity
@@ -18,14 +16,10 @@ examples:
   - Use implementing file integrity monitoring with aide for this task
   - Help me apply implementing file integrity monitoring with aide to my current project
 name_zh: "AIDE 文件完整性监控"
-description_ar: "يهيئ AIDE (Advanced Intrusion Detection Environment) لمراقبة سلامة الملفات على Linux، بما يشمل إنشاء قاعدة البيانات الأساسية وجدولة فحوص السلامة عبر cron وكشف التغييرات والتنبيه عند التعديلات غير المصرح بها. استخدمه عند إعداد مراقبة سلامة الملفات القائمة على المضيف أو كشف تغييرات الملفات غير المصرح بها أو تلبية متطلبات الامتثال لـ FIM على أنظمة Linux."
 description_zh: "在 Linux 上配置 AIDE 做主机文件完整性监控：生成配置、初始化基线数据库、通过 cron 定时校验，比对新旧状态以检测未授权的文件改动并告警，满足 FIM 合规要求。"
 examples_zh:
   - "帮我写一份 AIDE 配置，监控 /etc 和 /usr/bin 并在文件被改时发告警"
   - "用 AIDE 初始化基线数据库并配置每天凌晨自动跑完整性检查"
-examples_ar:
-  - "استخدم تنفيذ مراقبة سلامة الملفات باستخدام AIDE لهذه المهمة"
-  - "ساعدني في تطبيق تنفيذ مراقبة سلامة الملفات باستخدام AIDE على مشروعي الحالي"
 ---
 
 # Implementing File Integrity Monitoring with AIDE

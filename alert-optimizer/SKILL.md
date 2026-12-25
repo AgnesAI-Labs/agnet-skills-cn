@@ -1,6 +1,5 @@
 ---
 name: alert-optimizer
-name_ar: "محسّن التنبيهات"
 description: >-
   Restructure and optimize alert rules for monitoring platforms (Sentry,
   PagerDuty, Datadog, OpsGenie). Use when someone asks to "reduce alert noise",
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - alerting
   - on-call
@@ -24,15 +22,11 @@ examples:
   - Use alert optimizer for this task
   - Help me apply alert optimizer to my current project
 name_zh: "告警规则与值班优化"
-description_ar: "يعيد هيكلة قواعد التنبيهات ويحسّنها لمنصات المراقبة (Sentry، PagerDuty، Datadog، OpsGenie). يُستخدم عندما يطلب أحد «reduce alert noise» أو «fix alert fatigue» أو «create alert rules» أو «set up escalation policies» أو «tune alerting thresholds» أو «create on-call runbooks». يولّد تهيئات تنبيهات خاصة بالمنصة وسياسات تصعيد متدرجة."
 description_zh: >-
   根据错误监控数据重构告警规则，划分严重等级、设计升级策略并生成值班手册，支持 Sentry、PagerDuty、Datadog 和 OpsGenie，适用于降低告警噪音和缓解告警疲劳。
 examples_zh:
   - "我们的 Sentry 告警太吵了，帮我按严重等级重写规则并配置升级策略"
   - "给数据库死锁告警写一份值班处理手册，包含诊断步骤和升级路径"
-examples_ar:
-  - "استخدم محسّن التنبيهات لهذه المهمة"
-  - "ساعدني في تطبيق محسّن التنبيهات على مشروعي الحالي"
 ---
 
 # Alert Optimizer

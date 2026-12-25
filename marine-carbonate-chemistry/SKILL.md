@@ -1,6 +1,5 @@
 ---
 name: marine-carbonate-chemistry
-name_ar: "كيمياء الكربونات البحرية"
 description: >-
   Solves seawater carbonate chemistry with PyCO2SYS for chemical oceanography,
   ocean acidification, and marine carbon-cycle research. Use for paired total
@@ -15,7 +14,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - marine
   - carbonate
@@ -24,15 +22,11 @@ examples:
   - Use marine carbonate chemistry for this task
   - Help me apply marine carbonate chemistry to my current project
 name_zh: "海洋碳酸盐化学计算"
-description_ar: "يحل كيمياء الكربونات في مياه البحر باستخدام PyCO2SYS لعلوم المحيطات الكيميائية وتحمّض المحيطات وأبحاث دورة الكربون البحرية. استخدمه لقياسات القلوية الكلية المقترنة والكربون غير العضوي الذائب وpH أو قياسات pCO2/fCO2 في مياه البحر؛ وتوزيع أنواع الكربونات؛ وتشبع الأراغونيت والكالسيت؛ ومعاملات Revelle؛ وتصحيحات درجة الحرارة والضغط من المختبر إلى الموقع؛ وانتشار عدم اليقين في القياس. ينطبق على حسابات نظام الكربونات، لا على التوزيع الكيميائي المائي العام أو تقدير تدفق الغازات بين الهواء والبحر."
 description_zh: >-
   用 PyCO2SYS 计算海水碳酸盐化学，处理总碱度、溶解无机碳、pH、pCO2、矿物饱和度、Revelle 因子、温压校正及不确定度传播。
 examples_zh:
   - "用 PyCO2SYS 算一下这批瓶装海水的文石饱和度"
   - "把实验室测的总碱度和 DIC 换算成现场条件下的 pH 和 pCO2"
-examples_ar:
-  - "استخدم كيمياء الكربونات البحرية لهذه المهمة"
-  - "ساعدني في تطبيق كيمياء الكربونات البحرية على مشروعي الحالي"
 ---
 
 # Marine Carbonate Chemistry

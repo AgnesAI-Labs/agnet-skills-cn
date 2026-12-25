@@ -1,6 +1,5 @@
 ---
 name: "marketing-science"
-name_ar: "علم التسويق"
 description: >-
   Use when targeting Marketing Science or deciding whether a quantitative-marketing manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - marketing
   - science
@@ -17,14 +15,10 @@ examples:
   - Use marketing science for this task
   - Help me apply marketing science to my current project
 name_zh: "《Marketing Science》营销科学选刊定位"
-description_ar: "استخدمه عند استهداف مجلة Marketing Science أو تقرير ما إذا كانت مخطوطة تسويق كمي تناسب هذه المنصة. يشفّر مدى ملاءمة المجلة، والتأطير، ومعيار المنهج والأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، وقواعد الرفض المكتبي."
 description_zh: "评估定量营销稿件是否适合 INFORMS 的 Marketing Science，关注解析模型或结构与实证产业组织研究、需求与供给识别以及有管理含义的形式化贡献，并核对体例与桌拒情形。"
 examples_zh:
   - "我这个消费者需求结构模型适合投 Marketing Science 吗"
   - "帮我检查这篇定价实证的识别策略够不够 Marketing Science 的门槛"
-examples_ar:
-  - "استخدم علم التسويق لهذه المهمة"
-  - "ساعدني في تطبيق علم التسويق على مشروعي الحالي"
 ---
 
 # Marketing Science (marketing-science)

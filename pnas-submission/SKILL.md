@@ -1,6 +1,5 @@
 ---
 name: "pnas-submission"
-name_ar: "الإرسال إلى PNAS"
 description: >-
   Use as the final preflight before submitting to PNAS — a complete checklist across significance, track, Significance Statement, abstract, classification + keywords, figures, statistics, data, references, and required files. Bundles a checklist and a PNAS cover-letter template. Emits GO/NO-GO.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - pnas
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use pnas submission for this task
   - Help me apply pnas submission to my current project
 name_zh: "《Proceedings of the National Academy of Sciences》投稿检查"
-description_ar: "استخدمه كفحص مسبق نهائي قبل الإرسال إلى PNAS — قائمة تحقق كاملة تغطي الأهمية، والمسار، وبيان الأهمية، والملخص، والتصنيف + الكلمات المفتاحية، والأشكال، والإحصاءات، والبيانات، والمراجع، والملفات المطلوبة. يجمع قائمة تحقق وقالب خطاب تغطية لـ PNAS. يصدر GO/NO-GO."
 description_zh: "作为投 PNAS 前的最终预检，把意义、投稿赛道、Significance Statement、摘要、分类与关键词、图表、统计、数据、参考文献和必需文件逐项过一遍，附检查清单和 PNAS 投稿信模板，并给出能否提交的结论。"
 examples_zh:
   - "帮我在上传前对 PNAS 稿件做一遍完整 preflight，并告诉我能不能投"
   - "帮我检查 PNAS 投稿必需文件是否齐全，并起草投稿信"
-examples_ar:
-  - "استخدم الإرسال إلى PNAS لهذه المهمة"
-  - "ساعدني في تطبيق الإرسال إلى PNAS على مشروعي الحالي"
 ---
 
 # Submission Preflight (pnas-submission)

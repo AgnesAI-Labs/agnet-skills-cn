@@ -1,6 +1,5 @@
 ---
 name: "telnyx-voice-conferencing-go"
-name_ar: "المكالمات الجماعية — Go SDK"
 description: >-
   Create and manage conference calls, queues, and multi-party sessions. Use when building call centers or conferencing applications. This skill provides Go SDK examples.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - voice
@@ -19,14 +17,10 @@ examples:
   - Use telnyx voice conferencing go for this task
   - Help me apply telnyx voice conferencing go to my current project
 name_zh: "Telnyx 电话会议（Go）"
-description_ar: "أنشئ وأدِر مكالمات المؤتمرات والطوابير والجلسات متعددة الأطراف. استخدمه عند بناء مراكز اتصال أو تطبيقات مؤتمرات. توفّر هذه المهارة أمثلة Go SDK."
 description_zh: "Go SDK 的 Telnyx 电话会议能力：建立多方通话、维护会议参与者、管理呼叫队列与会话状态，面向呼叫中心场景。"
 examples_zh:
   - "用 Go SDK 建立电话会议并加入参与者"
   - "Go 里怎么创建呼叫队列并控制多方会话"
-examples_ar:
-  - "استخدم المكالمات الجماعية — Go SDK لهذه المهمة"
-  - "ساعدني في تطبيق المكالمات الجماعية — Go SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

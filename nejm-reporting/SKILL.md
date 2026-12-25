@@ -1,6 +1,5 @@
 ---
 name: "nejm-reporting"
-name_ar: "تقارير NEJM"
 description: >-
   Use to select and enforce the correct EQUATOR reporting guideline for a clinical study headed to NEJM — CONSORT for RCTs (with the participant flow diagram), STROBE for observational, PRISMA for systematic reviews — and to build the required checklist and diagram before submission.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - nejm
   - reporting
@@ -17,14 +15,10 @@ examples:
   - Use nejm reporting for this task
   - Help me apply nejm reporting to my current project
 name_zh: "《The New England Journal of Medicine》报告规范"
-description_ar: "استخدمه لاختيار وفرض إرشاد تقارير EQUATOR الصحيح لدراسة سريرية متوجهة إلى NEJM — CONSORT للتجارب العشوائية (مع مخطط تدفق المشاركين)، وSTROBE للملاحظية، وPRISMA للمراجعات المنهجية — وبناء قائمة التحقق والمخطط المطلوبين قبل التقديم."
 description_zh: "投《The New England Journal of Medicine》（NEJM）的临床研究该用哪套 EQUATOR 报告指南：随机对照试验用 CONSORT 并配流程图，观察性研究用 STROBE，系统评价用 PRISMA，并生成带页码行号的检查表。"
 examples_zh:
   - "我的随机对照试验要投 NEJM，帮我按 CONSORT 做 25 项检查表和流程图"
   - "这篇观察性研究该用 STROBE 还是 PRISMA？按 NEJM 要求整理检查表"
-examples_ar:
-  - "استخدم تقارير NEJM لهذه المهمة"
-  - "ساعدني في تطبيق تقارير NEJM على مشروعي الحالي"
 ---
 
 # Reporting Guidelines (nejm-reporting)

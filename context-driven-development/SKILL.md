@@ -1,6 +1,5 @@
 ---
 name: context-driven-development
-name_ar: "التطوير المدفوع بالسياق"
 description: >-
   Creates and maintains project context artifacts (product.md, tech-stack.md,
   workflow.md, tracks.md) in a `conductor/` directory. Scaffolds new projects
@@ -15,7 +14,6 @@ license: MIT
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 tags:
   - context
   - driven
@@ -24,15 +22,11 @@ examples:
   - Use context driven development for this task
   - Help me apply context driven development to my current project
 name_zh: "上下文驱动开发"
-description_ar: "ينشئ ويصون مخرجات سياق المشروع (product.md، tech-stack.md، workflow.md، tracks.md) في دليل `conductor/`. يبني المشاريع الجديدة من الصفر، ويستخرج السياق من قواعد الكود القائمة، ويتحقق من اتساق المخرجات قبل التنفيذ، ويزامن الوثائق مع تطور المشروع. استخدمه عند إعداد مشروع، أو إنشاء/تحديث وثائق المنتج، أو إدارة ملف مكدس التقنية، أو تعريف سير عمل التطوير، أو تتبع وحدات العمل، أو التعريف بقاعدة كود قائمة، أو تشغيل بناء المشروع."
 description_zh: >-
   在 conductor 目录中创建和维护产品、技术栈、工作流和任务追踪等项目上下文文档，支持新项目脚手架、从现有代码库提取上下文以及文档一致性校验。
 examples_zh:
   - "帮我给这个新项目初始化 conductor 目录和产品上下文文档"
   - "从现有代码库提取技术栈和工作流，生成项目上下文"
-examples_ar:
-  - "استخدم التطوير المدفوع بالسياق لهذه المهمة"
-  - "ساعدني في تطبيق التطوير المدفوع بالسياق على مشروعي الحالي"
 ---
 
 # Context-Driven Development

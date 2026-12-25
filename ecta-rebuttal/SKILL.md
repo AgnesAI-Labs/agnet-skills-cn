@@ -1,6 +1,5 @@
 ---
 name: "ecta-rebuttal"
-name_ar: "رد Econometrica"
 description: >-
   Use when a revise-and-resubmit or referee reports arrive for an Econometrica manuscript and you must write the response letter and plan the revision. Structures the rebuttal and revision; it does not re-derive the theorems (use ecta-theory-model) or rebuild the package (use ecta-replication-package).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ecta
   - rebuttal
@@ -17,14 +15,10 @@ examples:
   - Use ecta rebuttal for this task
   - Help me apply ecta rebuttal to my current project
 name_zh: "《Econometrica》审稿回复"
-description_ar: "استخدمها عندما تصل تقارير مراجعة أو طلب مراجعة وإعادة تقديم لمخطوطة Econometrica وتحتاج إلى كتابة خطاب الرد وتخطيط المراجعة. تهيكل الرد والمراجعة؛ ولا تعيد اشتقاق النظريات (استخدم ecta-theory-model) أو تبني الحزمة (استخدم ecta-replication-package)."
 description_zh: "收到 Econometrica 的修改再投或审稿报告后，组织结构化回复信与修改计划：应对证明缺口、一般性限制和有限样本证据要求，满足副主编的条件，并准备数据编辑的可复现检查。"
 examples_zh:
   - "Econometrica 给了 R&R，审稿人指出证明有缺口，帮我规划修改和逐条回复信"
   - "我已经到 conditional acceptance，帮我列出还需满足副主编最后条件和数据编辑检查的事项"
-examples_ar:
-  - "استخدم رد Econometrica لهذه المهمة"
-  - "ساعدني في تطبيق رد Econometrica على مشروعي الحالي"
 ---
 
 # Rebuttal and Revision (ecta-rebuttal)

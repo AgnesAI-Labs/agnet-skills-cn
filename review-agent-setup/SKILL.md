@@ -1,6 +1,5 @@
 ---
 name: review-agent-setup
-name_ar: "إعداد وكيل المراجعة"
 description: >-
   Configure human-in-the-loop gating for AI agent review actions in Claude Code.
   Use when setting up a project where an agent may post PR reviews, comments,
@@ -12,7 +11,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - review
   - agent
@@ -21,15 +19,11 @@ examples:
   - Use review agent setup for this task
   - Help me apply review agent setup to my current project
 name_zh: "AI 评审人工审批门禁"
-description_ar: "اضبط بوابات بوجود الإنسان في الحلقة لإجراءات مراجعة وكلاء الذكاء الاصطناعي في Claude Code. يُستخدم عند إعداد مشروع قد ينشر فيه الوكيل مراجعات PR أو تعليقات أو عمليات دمج أو يعدّل إعداد CI، وتريد سجل موافقات قابلًا للتدقيق التشفيري ببوابات يفرضها Cedar."
 description_zh: >-
   在 Claude Code 中为 AI 代理的 PR 评审、评论、合并和 CI 修改等操作配置人工审批门禁，用 Cedar 策略强制拦截并生成 Ed25519 签名的可审计回执。
 examples_zh:
   - "给这个项目配置 AI 代理评审门禁，合并 PR 前必须人工批准"
   - "帮我验证一下这些审批回执的签名是否完整"
-examples_ar:
-  - "استخدم إعداد وكيل المراجعة لهذه المهمة"
-  - "ساعدني في تطبيق إعداد وكيل المراجعة على مشروعي الحالي"
 ---
 
 # review-agent-governance — Setup

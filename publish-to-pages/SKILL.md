@@ -1,23 +1,17 @@
 ---
 name: publish-to-pages
-name_ar: "النشر على GitHub Pages"
 name_zh: "发布到 Pages"
-description_ar: "انشر العروض التقديمية ومحتوى الويب على GitHub Pages. يحوّل PPTX أو PDF أو HTML أو Google Slides إلى رابط مباشر على GitHub Pages. يتولى إنشاء المستودع وتحويل الملفات وتمكين Pages ويعيد الرابط المباشر. استخدمه عندما يريد المستخدم نشر عرض تقديمي أو ملف HTML أو مشاركته عبر GitHub Pages."
 description: Publish presentations and web content to GitHub Pages. Converts PPTX, PDF, HTML, or Google Slides to a live GitHub Pages URL. Handles repo creation, file conversion, Pages enablement, and returns the live URL. Use when the user wants to publish, deploy, or share a presentation or HTML file via GitHub Pages.
 description_zh: "把演示文稿和网页内容一键发布到 GitHub Pages：转换 PPTX、PDF、HTML 或 Google Slides，处理建仓、文件转换与 Pages 开启，返回可访问的 URL。要通过 GitHub Pages 分发内容时使用。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 examples:
   - "Publish this deck to GitHub Pages"
   - "Share this HTML demo as a live URL"
 examples_zh:
   - "把这份演示发布到 GitHub Pages"
   - "把这个 HTML demo 变成可访问链接"
-examples_ar:
-  - "انشر هذه الشرائح على GitHub Pages"
-  - "شارك هذا العرض التوضيحي HTML كرابط مباشر"
 author: GitHub
 version: 1.0.0
 tags:

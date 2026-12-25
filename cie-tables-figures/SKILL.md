@@ -1,6 +1,5 @@
 ---
 name: "cie-tables-figures"
-name_ar: "جداول ورسوم CIE"
 description: >-
   Use when finalizing regression tables and figures for a 《中国工业经济》 (China Industrial Economics) manuscript. Enforces three-line tables, footnote conventions, column discipline, event-study/figure aesthetics — and the journal's hallmark requirement that every key table is followed by an economic-magnitude interpretation, not just significance stars.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cie
   - tables
@@ -18,14 +16,10 @@ examples:
   - Use cie tables figures for this task
   - Help me apply cie tables figures to my current project
 name_zh: "《中国工业经济》图表规范"
-description_ar: "تُستخدم عند إنهاء جداول الانحدار والرسوم لمخطوطة 《中国工业经济》(China Industrial Economics). يفرض الجداول ثلاثية الخطوط، وأعراف الحواشي، وانضباط الأعمدة، وجماليات دراسة الأحداث/الرسوم — والمتطلب المميز للمجلة بأن كل جدول رئيسي يتبعه تفسير للمقدار الاقتصادي، لا نجوم المعنوية فقط."
 description_zh: "规范《中国工业经济》稿件的回归表格与图形：三线表、列数不超过 6 列、表注与事件研究图美观，并要求每张主表后写出系数的经济量级及其占均值或标准差的比重，而不是只标显著性星号。"
 examples_zh:
   - "帮我把这张 8 列的回归表改成符合中国工业经济要求的三线表并补经济量级解读"
   - "我的事件研究图太乱，帮我按期刊规范重画并说明系数对应的实际变化量"
-examples_ar:
-  - "استخدم جداول ورسوم CIE لهذه المهمة"
-  - "ساعدني في تطبيق جداول ورسوم CIE على مشروعي الحالي"
 ---
 
 # 表格与图形（cie-tables-figures）

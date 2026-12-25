@@ -1,6 +1,5 @@
 ---
 name: tilda
-name_ar: "Tilda لبناء المواقع"
 description: >-
   Build and customize websites with Tilda — zero-code website builder with
   advanced customization. Use when someone asks to "build a website with Tilda",
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - tilda
   - website-builder
@@ -25,15 +23,11 @@ examples:
   - Use tilda for this task
   - Help me apply tilda to my current project
 name_zh: "Tilda 建站"
-description_ar: "بناء مواقع الويب وتخصيصها باستخدام Tilda — منشئ مواقع بدون شيفرة مع تخصيص متقدم. يُستخدم عندما يطلب أحدهم «بناء موقع باستخدام Tilda» أو «Tilda Publishing» أو «تخصيص موقع Tilda» أو «Tilda API» أو «منشئ صفحات الهبوط» أو «موقع بدون شيفرة» أو «شيفرة Tilda المخصصة» أو «دمج Tilda مع خدمات خارجية». يغطي البناء القائم على الكتل، وHTML/CSS/JS المخصص، وTilda API، ومعالجة النماذج، والتجارة الإلكترونية، والتكاملات."
 description_zh: >-
   使用无代码建站平台 Tilda 搭建和定制网站，涵盖区块式页面搭建、自定义 HTML/CSS/JS、Zero Block、Tilda API、表单与 Webhook、电商店铺以及 SEO 和分析配置，适合营销站与落地页。
 examples_zh:
   - "用 Tilda 搭一个营销落地页，并在区块里加入自定义 HTML 动画"
   - "把 Tilda 表单提交的数据通过 Webhook 接到我们的 CRM"
-examples_ar:
-  - "استخدم Tilda لبناء المواقع لهذه المهمة"
-  - "ساعدني في تطبيق Tilda لبناء المواقع على مشروعي الحالي"
 ---
 
 # Tilda Publishing

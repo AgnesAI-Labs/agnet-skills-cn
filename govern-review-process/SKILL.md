@@ -1,6 +1,5 @@
 ---
 name: "govern-review-process"
-name_ar: "عملية المراجعة لمجلة Governance"
 description: >-
   Use when you need to understand how Governance: An International Journal of Policy, Administration, and Institutions evaluates a manuscript — double-blind review by at least two referees, desk screening for scope (corporate governance and literature reviews are desk-rejected), the reject / R&R / accept decision categories, and how comparative-institutional reviewers judge. Sets expectations and shapes the paper to survive review; it does not contact editors.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - govern
   - review
@@ -18,14 +16,10 @@ examples:
   - Use govern review process for this task
   - Help me apply govern review process to my current project
 name_zh: "《Governance: An International Journal of Policy, Administration, and Institutions》审稿流程"
-description_ar: "استخدمه عند الحاجة إلى فهم كيفية تقييم مجلة Governance: An International Journal of Policy, Administration, and Institutions للمخطوطة — مراجعة مزدوجة التعمية من محكّمين اثنين على الأقل، وفحص مكتبي للنطاق (تُرفض الحوكمة المؤسسية ومراجعات الأدبيات في الفحص المكتبي)، وفئات القرار الرفض / R&R / القبول، وكيف يحكم المراجعون المؤسسيون المقارنون. يحدد التوقعات ويصوغ الورقة لاجتياز المراجعة؛ ولا يتواصل مع المحررين."
 description_zh: "说明 Governance 如何评估稿件：至少两位审稿人的双盲评审、对选题范围的初审（公司治理与文献综述会被桌拒）、拒稿/修回/录用决策类别，以及比较制度审稿人的评判方式，帮助预判审稿结果并调整论文；不联系编辑。"
 examples_zh:
   - "Governance 的初审会桌拒哪些主题？我写的是公司治理的文献综述还能投吗？"
   - "这篇 Governance 稿件现在适合投还是等结果出来再说？帮我理清期刊的审稿流程和决策类型"
-examples_ar:
-  - "استخدم عملية المراجعة لمجلة Governance لهذه المهمة"
-  - "ساعدني في تطبيق عملية المراجعة لمجلة Governance على مشروعي الحالي"
 ---
 
 # Review Process (govern-review-process)

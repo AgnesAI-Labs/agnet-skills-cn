@@ -1,6 +1,5 @@
 ---
 name: "hunting-for-data-staging-before-exfiltration"
-name_ar: "صيد تجهيز البيانات قبل التسريب"
 description: >-
   Detect data-staging activity (MITRE ATT&CK T1074) by analyzing EDR/Sysmon process-creation and file-system telemetry (Event ID 4688, Sysmon 1/11) for 7-Zip/RAR/tar archive creation, unusual temp or hidden folder access, and anomalous consolidation of files from multiple directories. Use when hunting for pre-exfiltration staging behavior, building detection rules for archiver abuse, or validating monitoring coverage for T1074.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - data
   - staging
@@ -19,14 +17,10 @@ examples:
   - Use hunting for data staging before exfiltration for this task
   - Help me apply hunting for data staging before exfiltration to my current project
 name_zh: "外传前数据暂存狩猎"
-description_ar: "اكشف نشاط تجهيز البيانات (MITRE ATT&CK T1074) بتحليل تتبع EDR/Sysmon لإنشاء العمليات ونظام الملفات (معرّف الحدث 4688، Sysmon 1/11) بحثًا عن إنشاء أرشيفات 7-Zip/RAR/tar، والوصول غير المعتاد لمجلدات مؤقتة أو مخفية، والتجمع الشاذ لملفات من أدلة متعددة. استخدمه عند صيد سلوك التجهيز قبل التسريب، أو بناء قواعد كشف لإساءة استخدام الأدوات المؤرشفة، أو التحقق من تغطية المراقبة لـ T1074."
 description_zh: "基于 EDR/Sysmon 进程创建与文件系统遥测（事件 ID 4688、Sysmon 1/11），检测 7-Zip、RAR、tar 打包压缩、异常访问临时或隐藏目录以及跨目录批量汇聚文件等外传前暂存行为（MITRE ATT&CK T1074）。"
 examples_zh:
   - "从 Sysmon 1/11 日志里找同一条命令行连续压缩多个目录的异常打包行为"
   - "排查有没有主机把多个共享目录的文件汇聚到 %TEMP% 再压缩成 rar"
-examples_ar:
-  - "استخدم صيد تجهيز البيانات قبل التسريب لهذه المهمة"
-  - "ساعدني في تطبيق صيد تجهيز البيانات قبل التسريب على مشروعي الحالي"
 ---
 
 # Hunting for Data Staging Before Exfiltration

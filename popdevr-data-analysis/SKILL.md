@@ -1,6 +1,5 @@
 ---
 name: "popdevr-data-analysis"
-name_ar: "تحليل بيانات PDR"
 description: >-
   Use when executing and reporting the analysis for a Population and Development Review (PDR, Wiley / Population Council) manuscript so it survives expert, double-anonymized review — correct rate construction, honest uncertainty, and demographic methods done right, with the development/policy meaning of each quantity made clear. Guides analysis and reporting norms; it does not fabricate results.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - popdevr
   - data
@@ -18,14 +16,10 @@ examples:
   - Use popdevr data analysis for this task
   - Help me apply popdevr data analysis to my current project
 name_zh: "《Population and Development Review》数据分析"
-description_ar: "يُستخدم عند تنفيذ وتقرير التحليل لمخطوطة Population and Development Review (PDR، Wiley / Population Council) بحيث تصمد أمام مراجعة خبيرة مزدوجة التعمية — بناء صحيح للمعدلات، وعدم يقين صادق، وأساليب ديموغرافية صحيحة، مع توضيح المعنى التنموي/السياسي لكل كمية. يوجه معايير التحليل والتقرير؛ ولا يختلق النتائج."
 description_zh: "为《Population and Development Review》（PDR）稿件执行并报告分析，以通过专家双匿名评审：正确构造率与生命表、诚实报告不确定性、规范使用分解、事件史、年龄—时期—队列和预测等方法，并说明每个数量对发展政策的意义。"
 examples_zh:
   - "帮我按 PDR 要求检查出生率构造和生命表，并说明它对发展的含义"
   - "这篇 PDR 论文做了分解分析，结果部分怎么报告不确定性和政策意义？"
-examples_ar:
-  - "استخدم تحليل بيانات PDR لهذه المهمة"
-  - "ساعدني في تطبيق تحليل بيانات PDR على مشروعي الحالي"
 ---
 
 # Data Analysis (popdevr-data-analysis)

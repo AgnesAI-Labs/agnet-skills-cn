@@ -1,7 +1,5 @@
 ---
 name: slack-gif-creator
-description_ar: "معرفة وأدوات لإنشاء صور GIF متحركة محسّنة لـ Slack. توفّر قيودًا وأدوات تحقق ومفاهيم تحريك. يُستخدم عندما يطلب المستخدمون صور GIF متحركة لـ Slack مثل «اصنع لي GIF لـ X يفعل Y من أجل Slack»."
-name_ar: "منشئ صور Slack المتحركة"
 description: >-
   Knowledge and utilities for creating animated GIFs optimized for Slack.
   Provides constraints, validation tools, and animation concepts. Use when users
@@ -10,15 +8,10 @@ description_zh: 制作 Slack 尺寸的动图
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 examples_zh:
   - 做一个适合发 Slack 的动图
   - 帮我做个庆祝用的 GIF
   - 生成一个小尺寸的动图
-examples_ar:
-  - "اصنع GIF بمقاس مناسب لـ Slack"
-  - "أنشئ GIF احتفاليًا"
-  - "ولّد GIF صغيرًا متحركًا"
 examples:
   - Make a GIF sized for Slack
   - Create a celebration GIF

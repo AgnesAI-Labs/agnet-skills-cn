@@ -1,6 +1,5 @@
 ---
 name: dbt-transformation-patterns
-name_ar: "أنماط تحويل dbt"
 description: >-
   Master dbt (data build tool) for analytics engineering with model
   organization, testing, documentation, and incremental strategies. Use when
@@ -12,7 +11,6 @@ license: MIT
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 tags:
   - dbt
   - transformation
@@ -21,15 +19,11 @@ examples:
   - Use dbt transformation patterns for this task
   - Help me apply dbt transformation patterns to my current project
 name_zh: "dbt 数据建模"
-description_ar: "أتقن dbt (data build tool) لهندسة التحليلات من خلال تنظيم النماذج والاختبار والتوثيق والاستراتيجيات التزايدية. استخدمها عند بناء تحويلات البيانات أو إنشاء نماذج البيانات أو تطبيق أفضل ممارسات هندسة التحليلات."
 description_zh: >-
   面向分析工程的 dbt 最佳实践，覆盖模型分层（staging、intermediate、marts）、命名规范、测试策略、文档与血缘以及增量模型实现，适合构建数据转换管道。
 examples_zh:
   - "按 staging、intermediate、marts 三层帮我组织这个 dbt 项目的模型目录"
   - "给这个订单模型加上 dbt 测试和文档，并改造成增量物化"
-examples_ar:
-  - "استخدم أنماط تحويل dbt لهذه المهمة"
-  - "ساعدني في تطبيق أنماط تحويل dbt على مشروعي الحالي"
 ---
 
 # dbt Transformation Patterns

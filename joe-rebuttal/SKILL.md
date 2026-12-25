@@ -1,6 +1,5 @@
 ---
 name: "joe-rebuttal"
-name_ar: "الرد على المحكمين — JoE"
 description: >-
   Use after a Journal of Econometrics (JoE) revision request to plan the response letter and revised manuscript — handling technical referee objections on assumptions, asymptotics, and Monte Carlo, and resubmitting through the live official route (note the fee can re-trigger on resubmissions over one year old).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - joe
   - rebuttal
@@ -17,14 +15,10 @@ examples:
   - Use joe rebuttal for this task
   - Help me apply joe rebuttal to my current project
 name_zh: "《Journal of Econometrics》审稿回复"
-description_ar: "استخدمها بعد طلب مراجعة من Journal of Econometrics (JoE) لتخطيط خطاب الرد والمخطوطة المراجعة — بمعالجة اعتراضات المحكمين التقنية حول الافتراضات والمقاربات وMonte Carlo، وإعادة التقديم عبر المسار الرسمي الحيّ (لاحظ أن الرسم قد يُعاد تفعيله في إعادة التقديم الأقدم من سنة)."
 description_zh: "收到《Journal of Econometrics》（JoE）的修回通知后，规划回复信和修订稿：逐条应对审稿人对假设、渐近理论和蒙特卡洛模拟的技术质疑，并提醒重新提交走当前官方入口、超过一年的重新提交可能再次产生费用。"
 examples_zh:
   - "JoE 修回意见质疑我的正则条件和蒙特卡洛设计，帮我起草逐条回复信和修改计划"
   - "准备重新提交 JoE 修订稿，帮我确认当前门户流程和一年内重新提交的收费规定"
-examples_ar:
-  - "استخدم الرد على المحكمين — JoE لهذه المهمة"
-  - "ساعدني في تطبيق الرد على المحكمين — JoE على مشروعي الحالي"
 ---
 
 # Revision Rebuttal (joe-rebuttal)

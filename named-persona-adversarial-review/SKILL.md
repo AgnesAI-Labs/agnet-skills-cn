@@ -1,6 +1,5 @@
 ---
 name: named-persona-adversarial-review
-name_ar: "مراجعة خصومية بشخصيات مسمّاة"
 description: >-
   Use when a PR has architectural or UX impact, or automated review feels
   generic, and you want it reviewed through named engineers' documented views
@@ -12,7 +11,6 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - named
   - persona
@@ -22,15 +20,11 @@ examples:
   - Use named persona adversarial review for this task
   - Help me apply named persona adversarial review to my current project
 name_zh: "具名工程师视角评审"
-description_ar: "استخدمه عندما يكون لـ PR أثر معماري أو على UX، أو عندما تبدو المراجعة الآلية عامة، وتريد مراجعته عبر آراء مهندسين مسمّين موثّقة (Torvalds، Thompson، Carmack، Beck، Jobs، Cagan). يستشهد بالمصدر لكل نقد شخصية."
 description_zh: >-
   针对有架构或 UX 影响的 PR，以 Torvalds、Thompson、Carmack、Beck、Jobs、Cagan 等具名工程师公开记录的观点进行对抗式评审，每条批评都注明来源。
 examples_zh:
   - "用 Torvalds 和 Carmack 的真实观点评审这个 PR，指出架构上的问题"
   - "自动评审结果太泛了，换用具名工程师的视角做一次对抗式评审并标出处"
-examples_ar:
-  - "استخدم مراجعة خصومية بشخصيات مسمّاة لهذه المهمة"
-  - "ساعدني في تطبيق مراجعة خصومية بشخصيات مسمّاة على مشروعي الحالي"
 ---
 
 # Named-Persona Adversarial Review

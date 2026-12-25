@@ -9,17 +9,10 @@ description_zh: 把纯文本或 Markdown 整理成带 frontmatter、标题与摘
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-description_ar: "ينسّق الملفات النصية أو ملفات Markdown بالبيانات الأمامية والعناوين والملخصات والعناوين الفرعية والنص الغامق والقوائم وكتل الشيفرة. يُستخدم عندما يطلب المستخدم «تنسيق Markdown» أو «تحسين المقال» أو «إضافة تنسيق» أو تحسين تخطيط المقال. يُخرج إلى {filename}-formatted.md."
-name_ar: "تنسيق Markdown BaoYu"
-category_name_ar: "تحليل البيانات"
 examples_zh:
   - 把这篇文章整理成规范格式，加上标题和摘要
   - 帮我给这份 Markdown 补 frontmatter
   - 把这段乱糟糟的文本整理成结构化的 Markdown
-examples_ar:
-  - "نسّق هذا المقال بعناوين وملخص"
-  - "أضف بيانات أمامية إلى ملف Markdown هذا"
-  - "حوّل هذا النص الفوضوي إلى Markdown منظّم"
 examples:
   - Format this article with headings and a summary
   - Add frontmatter to this Markdown file

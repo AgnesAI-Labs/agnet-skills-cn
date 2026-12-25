@@ -1,6 +1,5 @@
 ---
 name: "implementing-patch-management-workflow"
-name_ar: "سير عمل إدارة التحديثات"
 description: >-
   Patch management is the systematic process of identifying, testing, deploying, and verifying software updates to remediate vulnerabilities across an organization's IT infrastructure. An effective patc
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - patch
   - management
@@ -18,14 +16,10 @@ examples:
   - Use implementing patch management workflow for this task
   - Help me apply implementing patch management workflow to my current project
 name_zh: "补丁管理流程"
-description_ar: "إدارة التحديثات هي العملية المنهجية لتحديد تحديثات البرامج واختبارها ونشرها والتحقق منها لمعالجة الثغرات عبر البنية التحتية لتقنية المعلومات في المؤسسة. برنامج تحديثات فعّال ينظم هذه الخطوات."
 description_zh: "建立系统化的 IT 补丁管理流程：资产盘点与漏洞识别、补丁测试、灰度部署、验证和报告，协调变更窗口并跟踪修复 SLA，减少软件漏洞在整个基础设施上的暴露窗口。"
 examples_zh:
   - "帮我设计一套从漏洞扫描到测试、灰度部署和验证的补丁管理流程"
   - "怎么跟踪每台服务器的补丁状态，并给出超期未修复的升级机制？"
-examples_ar:
-  - "استخدم سير عمل إدارة التحديثات لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل إدارة التحديثات على مشروعي الحالي"
 ---
 # Implementing Patch Management Workflow
 

@@ -1,6 +1,5 @@
 ---
 name: "telnyx-voice-media-go"
-name_ar: "وسائط الصوت — Go SDK"
 description: >-
   Play audio files, use text-to-speech, and record calls. Use when building IVR systems, playing announcements, or recording conversations. This skill provides Go SDK examples.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - voice
@@ -19,14 +17,10 @@ examples:
   - Use telnyx voice media go for this task
   - Help me apply telnyx voice media go to my current project
 name_zh: "Telnyx 语音媒体播放（Go）"
-description_ar: "شغّل ملفات صوتية، واستخدم تحويل النص إلى كلام، وسجّل المكالمات. استخدمه عند بناء أنظمة IVR أو تشغيل إعلانات أو تسجيل المحادثات. توفّر هذه المهارة أمثلة Go SDK."
 description_zh: "Go SDK 的 Telnyx 语音媒体操作：播放音频文件、调用文本转语音播报、开始或停止通话录音，面向 IVR 与客服质检录音场景。"
 examples_zh:
   - "用 Go SDK 在通话中播放音频并开始录音"
   - "Go 里怎么用文本转语音给呼叫方播报"
-examples_ar:
-  - "استخدم وسائط الصوت — Go SDK لهذه المهمة"
-  - "ساعدني في تطبيق وسائط الصوت — Go SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

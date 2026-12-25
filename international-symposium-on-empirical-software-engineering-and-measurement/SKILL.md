@@ -1,6 +1,5 @@
 ---
 name: "international-symposium-on-empirical-software-engineering-and-measurement"
-name_ar: "الندوة الدولية لهندسة البرمجيات التجريبية والقياس"
 description: >-
   Use when targeting International Symposium on Empirical Software Engineering and Measurement (ESEM) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for empirical software engineering.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - international
   - symposium
@@ -21,14 +19,10 @@ examples:
   - Use international symposium on empirical software engineering and measurement for this task
   - Help me apply international symposium on empirical software engineering and measurement to my current project
 name_zh: "ESEM 会议匹配"
-description_ar: "استخدمه عند الاستهداف في الندوة الدولية لهندسة البرمجيات التجريبية والقياس (ESEM) أو عند تقرير مدى ملاءمة مخطوطة علوم حاسوب لهذه المنصة. يرمّز ملاءمة المؤتمر وتأطيره ومستوى الأدلة وفحوص دورة التقديم ونهج الرد على المراجعات ومخاطر الرفض الأولي لهندسة البرمجيات التجريبية."
 description_zh: "判断实证软件工程、测量、实验、定性方法、调查与证据综合论文是否适合投 ESEM：要求研究设计、效度和测量成为主要门槛，并核对投稿周期、审稿回复策略和桌拒风险。"
 examples_zh:
   - "我的实证软件工程调查论文适合投 ESEM 吗？"
   - "按 ESEM 对研究效度的要求帮我评估这篇软件工程测量研究的定位"
-examples_ar:
-  - "استخدم الندوة الدولية لهندسة البرمجيات التجريبية والقياس لهذه المهمة"
-  - "ساعدني في تطبيق الندوة الدولية لهندسة البرمجيات التجريبية والقياس على مشروعي الحالي"
 ---
 
 # International Symposium on Empirical Software Engineering and Measurement (ESEM)

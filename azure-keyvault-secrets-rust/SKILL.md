@@ -1,8 +1,6 @@
 ---
 name: azure-keyvault-secrets-rust
-name_ar: "Azure Key Vault Secrets (Rust)"
 name_zh: "Key Vault 机密 Rust"
-description_ar: "مكتبة Azure Key Vault Secrets لـ Rust. خزّن واسترجع الأسرار وكلمات المرور ومفاتيح API. التشغيلات: «keyvault secrets rust» و«SecretClient rust» و«get secret rust» و«set secret rust» و«list secrets rust»."
 description: |-
   Azure Key Vault Secrets library for Rust. Store and retrieve secrets, passwords, and API keys.
   Triggers: "keyvault secrets rust", "SecretClient rust", "get secret rust", "set secret rust", "list secrets rust".
@@ -10,16 +8,12 @@ description_zh: "Azure Key Vault Secrets Rust 库：安全存储和读取机密�
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Read a connection string from Key Vault"
   - "Store an API key from Rust"
 examples_zh:
   - "从 Key Vault 读连接字符串"
   - "在 Rust 里存一个 API 密钥"
-examples_ar:
-  - "اقرأ سلسلة اتصال من Key Vault"
-  - "خزّن مفتاح API من Rust"
 author: Microsoft
 version: 1.0.0
 tags:

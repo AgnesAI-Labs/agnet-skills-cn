@@ -1,6 +1,5 @@
 ---
 name: "communications-earth-and-environment"
-name_ar: "Communications Earth & Environment"
 description: >-
   Use when targeting Communications Earth & Environment or deciding whether an earth, environmental, or planetary-science manuscript fits this venue. Encodes the journal's fit, the solid-and-complete-advance bar, Nature Portfolio reporting/data standards, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - communications
   - earth
@@ -18,14 +16,10 @@ examples:
   - Use communications earth and environment for this task
   - Help me apply communications earth and environment to my current project
 name_zh: "《Communications Earth & Environment》期刊匹配"
-description_ar: "استخدمه عند استهداف Communications Earth & Environment أو تقرير ما إذا كانت مخطوطة علوم الأرض أو البيئة أو الكواكب تناسب هذه المنصة. يشفّر ملاءمة المجلة، ومعيار التقدم المتين والكامل، ومعايير إعداد التقارير والبيانات في Nature Portfolio، والأسلوب المنزلي، وإعادة الفحص الرسمي للتقديم، واستدلالات الرفض المكتبي."
 description_zh: "判断地球、环境或行星科学稿件是否适合投 Communications Earth & Environment，并帮助按该刊「扎实、完整、面向广泛读者」的推进标准重新框定，涵盖 Nature Portfolio 的报告与数据规范、写作风格和桌拒情形。"
 examples_zh:
   - "这篇气候模型论文适不适合投 Communications Earth & Environment？帮我评估匹配度"
   - "帮我按 Communications Earth & Environment 的广泛读者要求重新写摘要和引言"
-examples_ar:
-  - "استخدم Communications Earth & Environment لهذه المهمة"
-  - "ساعدني في تطبيق Communications Earth & Environment على مشروعي الحالي"
 ---
 
 # Communications Earth & Environment (communications-earth-and-environment)

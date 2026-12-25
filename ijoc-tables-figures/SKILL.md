@@ -1,6 +1,5 @@
 ---
 name: "ijoc-tables-figures"
-name_ar: "جداول ورسوم IJOC"
 description: >-
   Use when the computational exhibits — performance profiles, runtime-vs-size plots, and results tables — are dense, misleading, or do not answer the question for an INFORMS Journal on Computing (IJOC) manuscript. Designs exhibits that make the computational claim legible; it does not generate the underlying results.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ijoc
   - tables
@@ -18,14 +16,10 @@ examples:
   - Use ijoc tables figures for this task
   - Help me apply ijoc tables figures to my current project
 name_zh: "《INFORMS Journal on Computing》图表制作"
-description_ar: "استخدمه عندما تكون العروض الحسابية — ملفات تعريف الأداء، ورسوم وقت التشغيل مقابل الحجم، وجداول النتائج — كثيفة أو مضللة أو لا تجيب عن السؤال لمخطوطة في INFORMS Journal on Computing (IJOC). يصمم عروضًا تجعل الادعاء الحسابي مقروءًا؛ ولا يولّد النتائج الأساسية."
 description_zh: "为 INFORMS Journal on Computing（IJOC）稿件设计计算类图表：性能 profile、运行时间随规模变化的曲线和结果表，让计算优势一眼可读，避免密集误导的展示方式，不生成底层结果。"
 examples_zh:
   - "我的求解器对比表密密麻麻没人看得懂，帮我按 IJOC 风格重做成性能 profile"
   - "审稿人说图表看不出优势，帮我把 IJOC 的运行时间图表改清楚"
-examples_ar:
-  - "استخدم جداول ورسوم IJOC لهذه المهمة"
-  - "ساعدني في تطبيق جداول ورسوم IJOC على مشروعي الحالي"
 ---
 
 # Performance Exhibits (ijoc-tables-figures)

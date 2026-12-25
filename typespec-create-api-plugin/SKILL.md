@@ -1,23 +1,17 @@
 ---
 name: typespec-create-api-plugin
-name_ar: "إنشاء إضافة API بـ TypeSpec"
 name_zh: "TypeSpec API 插件"
-description_ar: "أنشئ إضافة TypeSpec API تتضمن عمليات REST والمصادقة وبطاقات Adaptive لـ Microsoft 365 Copilot."
 description: Generate a TypeSpec API plugin with REST operations, authentication, and Adaptive Cards for Microsoft 365 Copilot
 description_zh: "生成面向 M365 Copilot 的 TypeSpec API 插件：REST 操作、认证与 Adaptive Cards，对接外部 REST API。要用 TypeSpec 建 API 插件时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Create an API plugin from our REST service"
   - "Add auth to the TypeSpec plugin"
 examples_zh:
   - "把我们的 REST 服务做成 API 插件"
   - "给 TypeSpec 插件加上认证"
-examples_ar:
-  - "أنشئ إضافة API من خدمة REST لدينا"
-  - "أضف المصادقة إلى إضافة TypeSpec"
 author: GitHub
 version: 1.0.0
 tags:

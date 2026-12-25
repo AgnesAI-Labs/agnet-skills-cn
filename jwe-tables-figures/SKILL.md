@@ -1,6 +1,5 @@
 ---
 name: "jwe-tables-figures"
-name_ar: "الجداول والأشكال في مجلة الاقتصاد العالمي"
 description: >-
   Use when finalizing the main tables and figures of a 《世界经济》 (The Journal of World Economy) manuscript — trimming over-wide regression tables, standardizing notes / clustering / significance, and presenting open-economy-specific objects (event-study plots, gravity tables, GVC decompositions). Use after results are settled.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jwe
   - tables
@@ -18,14 +16,10 @@ examples:
   - Use jwe tables figures for this task
   - Help me apply jwe tables figures to my current project
 name_zh: "《世界经济》图表制作"
-description_ar: "استخدمها عند وضع اللمسات النهائية على الجداول والأشكال الرئيسية لمخطوطة لمجلة الاقتصاد العالمي (《世界经济》) — تقليم جداول الانحدار العريضة، وتوحيد الملاحظات / التجميع / الدلالة الإحصائية، وعرض الكائنات الخاصة بالاقتصاد المفتوح (مخططات دراسة الحدث، وجداول الجاذبية، وتفكيك سلاسل القيمة العالمية). استخدمها بعد أن تستقر النتائج."
 description_zh: "定稿《世界经济》的主表与图：精简过宽的回归表、统一表注与聚类标准误和显著性标记，并专业地呈现事件研究图、引力回归表和 GVC 分解等开放经济对象。结果确定后使用。"
 examples_zh:
   - "我的主回归表有十几列，帮我压到 4–6 列并规范表注和聚类说明"
   - "帮我把引力回归表和 GVC 分解按《世界经济》的规范重新呈现"
-examples_ar:
-  - "استخدم الجداول والأشكال في مجلة الاقتصاد العالمي لهذه المهمة"
-  - "ساعدني في تطبيق الجداول والأشكال في مجلة الاقتصاد العالمي على مشروعي الحالي"
 ---
 
 # 表格与图（jwe-tables-figures）

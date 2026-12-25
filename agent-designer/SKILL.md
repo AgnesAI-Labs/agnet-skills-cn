@@ -1,6 +1,5 @@
 ---
 name: agent-designer
-name_ar: "مصمّم الوكلاء"
 description: >-
   Design multi-agent systems (supervisor, swarm, pipeline) and tool schemas;
   find bottlenecks in run logs. Use whenever agents split work or a run is slow
@@ -11,7 +10,6 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - agent
   - designer
@@ -19,15 +17,11 @@ examples:
   - Use agent designer for this task
   - Help me apply agent designer to my current project
 name_zh: "多智能体设计"
-description_ar: "يصمّم أنظمة متعددة الوكلاء (مشرف، سرب، خط أنابيب) ومخططات الأدوات؛ ويكتشف الاختناقات في سجلات التشغيل. يُستخدم كلما وزّع الوكلاء العمل أو كان التشغيل بطيئًا أو مكلفًا. ليس لملفات سير عمل Claude Code (workflow-builder)."
 description_zh: >-
   设计多智能体系统架构（主管、蜂群、流水线）并生成工具 schema，同时分析执行日志找出延迟和成本瓶颈。适合在智能体需要拆分任务或运行缓慢、开销过高时使用。
 examples_zh:
   - "根据这些需求帮我选一个多智能体架构，并生成 Anthropic 格式的工具 schema"
   - "分析这份智能体运行日志，找出成功率和延迟的瓶颈在哪里"
-examples_ar:
-  - "استخدم مصمّم الوكلاء لهذه المهمة"
-  - "ساعدني في تطبيق مصمّم الوكلاء على مشروعي الحالي"
 ---
 
 # Agent Designer — Multi-Agent System Architecture

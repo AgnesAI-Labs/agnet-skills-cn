@@ -1,6 +1,5 @@
 ---
 name: "telnyx-numbers-services-go"
-name_ar: "خدمات الأرقام — Go SDK"
 description: >-
   Configure voicemail, voice channels, and emergency (E911) services for your phone numbers. This skill provides Go SDK examples.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - numbers
@@ -19,14 +17,10 @@ examples:
   - Use telnyx numbers services go for this task
   - Help me apply telnyx numbers services go to my current project
 name_zh: "Telnyx 号码增值服务（Go）"
-description_ar: "هيّئ البريد الصوتي وقنوات الصوت وخدمات الطوارئ (E911) لأرقام هاتفك. توفّر هذه المهارة أمثلة Go SDK."
 description_zh: "基于 Telnyx Go SDK，为电话号码配置语音信箱（voicemail）、语音通道（voice channels）和紧急呼叫 E911 服务，附带请求构造与限流、校验、鉴权错误处理写法。"
 examples_zh:
   - "用 Go SDK 给这个号码开通语音信箱和 E911 紧急服务"
   - "用 Go SDK，调整号码的语音通道数量并检查 E911 地址配置"
-examples_ar:
-  - "استخدم خدمات الأرقام — Go SDK لهذه المهمة"
-  - "ساعدني في تطبيق خدمات الأرقام — Go SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

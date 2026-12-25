@@ -1,6 +1,5 @@
 ---
 name: "journal-of-industrial-engineering-and-engineering-management"
-name_ar: "مجلة الهندسة الصناعية وإدارة الهندسة"
 description: >-
   Use when targeting 《管理工程学报》(Journal of Industrial Engineering and Engineering Management — 浙江大学主办、教育部主管的管理工程类双月刊, 1987 年创刊, 国内唯一对口管理工程学科的学术刊) or deciding whether a Chinese industrial-engineering/operations manuscript fits this venue. Encodes the journal's fit, framing, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - industrial
@@ -19,14 +17,10 @@ examples:
   - Use journal of industrial engineering and engineering management for this task
   - Help me apply journal of industrial engineering and engineering management to my current project
 name_zh: "《管理工程学报》期刊匹配"
-description_ar: "استخدم هذه المهارة عند استهداف 《管理工程学报》 (Journal of Industrial Engineering and Engineering Management — مجلة تصدر كل شهرين في الهندسة الصناعية وإدارة الهندسة تصدرها جامعة تشجيانغ وتشرف عليها وزارة التعليم، تأسست عام 1987، وهي المجلة الأكاديمية الصينية الوحيدة المتخصصة في تخصص الهندسة الصناعية) أو عند تحديد ما إذا كانت مخطوطة صينية في هندسة الصناعة/العمليات تناسب هذه المجلة. تضمّن ملاءمة المجلة، وصياغة الإطار، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، ومبادئ الرفض المكتبي."
 description_zh: "判断工业工程与运营管理稿件是否契合《管理工程学报》的学科定位，聚焦制造与服务运营、供应链、工程项目管理、质量管理与优化决策，偏好模型、算法和数值实验支撑的方法贡献，并给出投稿前体例核对与拒稿风险。"
 examples_zh:
   - "这篇供应链库存优化的模型稿适合投《管理工程学报》吗？"
   - "按《管理工程学报》要求检查算法、数值实验和体例"
-examples_ar:
-  - "استخدم مجلة الهندسة الصناعية وإدارة الهندسة لهذه المهمة"
-  - "ساعدني في تطبيق مجلة الهندسة الصناعية وإدارة الهندسة على مشروعي الحالي"
 ---
 
 # 《管理工程学报》投稿（journal-of-industrial-engineering-and-engineering-management）

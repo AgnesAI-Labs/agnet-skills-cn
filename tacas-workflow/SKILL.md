@@ -1,6 +1,5 @@
 ---
 name: "tacas-workflow"
-name_ar: "سير عمل TACAS"
 description: >-
   Use when planning a TACAS (ETAPS) project timeline from category choice and venue fit through the EasyChair paper deadline, the mandatory tool-paper artifact deadline, the rebuttal window, notification, the voluntary post-acceptance artifact round, LNCS camera-ready, and presentation, with backward-planning offsets that account for TACAS's single annual round and its parallel paper+artifact review.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - tacas
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use tacas workflow for this task
   - Help me apply tacas workflow to my current project
 name_zh: "TACAS 项目流程"
-description_ar: "استخدمه عند تخطيط الجدول الزمني لمشروع TACAS (ETAPS) من اختيار الفئة وملاءمة المنفذ عبر موعد ورقة EasyChair، وموعد مخرجات أوراق الأدوات الإلزامي، ونافذة الرد، والإشعار، وجولة المخرجات الطوعية بعد القبول، والنسخة النهائية في LNCS، والعرض، مع إزاحات تخطيط عكسي تراعي جولة TACAS السنوية الواحدة ومراجعتها المتوازية للورقة والمخرجات."
 description_zh: "为 TACAS（ETAPS）投稿排期：从类别选择与期刊匹配出发，安排 EasyChair 论文截止、工具论文强制制品截止（约晚两周且与 PC 并行评审）、审稿回复窗口、录用通知、录用后自愿制品轮次、LNCS 最终版到报告的倒推计划。"
 examples_zh:
   - "帮我从 TACAS 的 EasyChair 截止日倒推整条时间线，包括工具制品截止和 rebuttal"
   - "今年 ETAPS 日历公布了，帮我排一份 TACAS 投稿和制品的项目计划"
-examples_ar:
-  - "استخدم سير عمل TACAS لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل TACAS على مشروعي الحالي"
 ---
 
 # TACAS Workflow

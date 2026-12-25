@@ -1,6 +1,5 @@
 ---
 name: "jf-submission"
-name_ar: "التقديم — JF"
 description: >-
   Use when running the final pre-submission preflight for The Journal of Finance (JF) — the AFA online portal, the tiered submission fee, the 60-page limit, the bundled Internet Appendix, code sharing, and disclosure statements.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jf
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use jf submission for this task
   - Help me apply jf submission to my current project
 name_zh: "《The Journal of Finance》投稿检查"
-description_ar: "استخدمها عند إجراء الفحص النهائي قبل التقديم إلى The Journal of Finance (JF) — بوابة AFA الإلكترونية، ورسم التقديم المتدرج، وحد 60 صفحة، وملحق الإنترنت المرفق، ومشاركة الكود، وبيانات الإفصاح."
 description_zh: "在通过 AFA 在线系统向《The Journal of Finance》（JF）提交前的最后预检：分级投稿费、60 页篇幅限制、随稿打包的 Internet Appendix、代码共享和披露声明等逐项核对。"
 examples_zh:
   - "明天就要投 JF 了，帮我按 AFA 门户的要求核对文件清单和投稿费档位"
   - "JF 投稿到底要不要写 cover letter？披露声明里 AI 使用该怎么填？"
-examples_ar:
-  - "استخدم التقديم — JF لهذه المهمة"
-  - "ساعدني في تطبيق التقديم — JF على مشروعي الحالي"
 ---
 
 # Pre-Submission Preflight (jf-submission)

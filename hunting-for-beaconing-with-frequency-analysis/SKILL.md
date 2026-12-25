@@ -1,6 +1,5 @@
 ---
 name: "hunting-for-beaconing-with-frequency-analysis"
-name_ar: "صيد الإشارات المتكررة بتحليل التردد"
 description: >-
   Identify command-and-control beaconing patterns in network traffic by applying statistical frequency analysis, jitter calculation, and coefficient of variation scoring to detect periodic callbacks from compromised endpoints.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - beaconing
   - frequency
@@ -18,14 +16,10 @@ examples:
   - Use hunting for beaconing with frequency analysis for this task
   - Help me apply hunting for beaconing with frequency analysis to my current project
 name_zh: "C2 心跳周期频率分析狩猎"
-description_ar: "حدّد أنماط الإشارات المتكررة (beaconing) للقيادة والتحكم في حركة الشبكة بتطبيق التحليل الإحصائي للترددات وحساب الاهتزاز (jitter) وتقييم معامل الاختلاف لاكتشاف الاتصالات الدورية من نقاط نهاية مخترقة."
 description_zh: "对网络流量应用统计频率分析、抖动计算和变异系数评分，识别失陷端点周期性回连的 C2 心跳（beaconing）模式，适合在代理、防火墙、Zeek 日志中排查定时外联。"
 examples_zh:
   - "用 Zeek conn.log 做频率分析，找出心跳间隔规律、抖动小的可疑外联"
   - "用变异系数给这些代理日志打分，把周期回连 C2 的失陷主机挑出来"
-examples_ar:
-  - "استخدم صيد الإشارات المتكررة بتحليل التردد لهذه المهمة"
-  - "ساعدني في تطبيق صيد الإشارات المتكررة بتحليل التردد على مشروعي الحالي"
 ---
 
 # Hunting for Beaconing with Frequency Analysis

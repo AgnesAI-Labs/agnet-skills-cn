@@ -1,6 +1,5 @@
 ---
 name: "aaai-submission"
-name_ar: "تقديم AAAI"
 description: >-
   Use when auditing an AAAI main technical track submission for OpenReview readiness, double-blind anonymity, page limits, reproducibility checklist, supplementary material, author limits, multiple-submission policy, and AAAI AI-use policy compliance.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - aaai
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use aaai submission for this task
   - Help me apply aaai submission to my current project
 name_zh: "AAAI 投稿检查"
-description_ar: "يُستخدم عند تدقيق تقديم إلى المسار التقني الرئيسي في AAAI من حيث جاهزية OpenReview، وإخفاء الهوية المزدوج، وحدود الصفحات، وقائمة فحص قابلية التكرار، والمواد التكميلية، وحدود المؤلفين، وسياسة التقديم المتعدد، والامتثال لسياسة استخدام الذكاء الاصطناعي في AAAI."
 description_zh: "在投递 AAAI 主技术赛道前做 OpenReview 提交审计：双盲匿名、页数限制（正文 7 页加 2 页参考文献）、单独上传的可复现性清单、补充材料、作者数量与署名变更规则、重复投稿政策以及 AI 使用政策合规。"
 examples_zh:
   - "投稿 AAAI 前帮我检查 PDF 是否符合双盲要求和 9 页限制"
   - "AAAI 的可复现性清单现在要单独上传，我该检查哪些字段？"
-examples_ar:
-  - "استخدم تقديم AAAI لهذه المهمة"
-  - "ساعدني في تطبيق تقديم AAAI على مشروعي الحالي"
 ---
 
 # AAAI Submission

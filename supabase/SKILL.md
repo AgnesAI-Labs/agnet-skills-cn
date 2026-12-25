@@ -1,6 +1,5 @@
 ---
 name: supabase
-name_ar: "Supabase"
 description: >-
   Use when doing ANY task involving Supabase. Triggers: Supabase products
   (Database, Auth, Edge Functions, Realtime, Storage, Vectors, Cron, Queues);
@@ -19,22 +18,17 @@ license: MIT
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - supabase
 examples:
   - Use supabase for this task
   - Help me apply supabase to my current project
 name_zh: "Supabase 全栈开发"
-description_ar: "استخدمه لأي مهمة تتعلق بـ Supabase. المحفّزات: منتجات Supabase (قاعدة البيانات، والمصادقة، وEdge Functions، وRealtime، وStorage، وVectors، وCron، وQueues)؛ ومكتبات العملاء وتكاملات SSR (supabase-js و@supabase/ssr) في Next.js وReact وSvelteKit وAstro وRemix؛ ومشكلات المصادقة (تسجيل الدخول، وتسجيل الخروج، والجلسات، وJWT، والكوكيز، وgetSession، وgetUser، وgetClaims، وRLS)؛ وSupabase CLI أو خادم MCP؛ وتغييرات المخطط، والترحيلات، والمخططات التصريحية، والتدقيقات الأمنية، وامتدادات Postgres (pg_graphql وpg_cron وpg_vector)؛ وتصحيح واستكشاف أخطاء مشاريع Supabase أو سلوكها غير المتوقع (أخطاء HTTP، وأخطاء Postgres، ومفاجآت RLS، وpermission denied، ومشكلات ذاكرة المخطط المؤقتة، والمهلات، وانهيارات Edge Function، وانقطاعات Realtime، وإخفاقات Storage) وقراءة السجلات أو الاستعلام منها (Logs Explorer وClickHouse)."
 description_zh: >-
   涵盖 Supabase 数据库、Auth、Edge Functions、Realtime、Storage 与 CLI、MCP，以及 supabase-js 集成、迁移、RLS 和项目排错。
 examples_zh:
   - "用 supabase-js 在 Next.js 里实现邮箱登录和会话刷新"
   - "帮我排查 Supabase 项目里 RLS 导致的 permission denied 报错"
-examples_ar:
-  - "استخدم Supabase لهذه المهمة"
-  - "ساعدني في تطبيق Supabase على مشروعي الحالي"
 ---
 
 # Supabase

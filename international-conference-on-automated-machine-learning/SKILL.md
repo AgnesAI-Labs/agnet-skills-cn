@@ -1,6 +1,5 @@
 ---
 name: "international-conference-on-automated-machine-learning"
-name_ar: "المؤتمر الدولي لتعلم الآلة الآلي"
 description: >-
   Use when targeting International Conference on Automated Machine Learning (AutoML Conference) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for automated ML.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - international
   - conference
@@ -20,14 +18,10 @@ examples:
   - Use international conference on automated machine learning for this task
   - Help me apply international conference on automated machine learning to my current project
 name_zh: "AutoML 会议匹配"
-description_ar: "استخدمه عند الاستهداف في المؤتمر الدولي لتعلم الآلة الآلي (AutoML Conference) أو عند تقرير مدى ملاءمة مخطوطة علوم حاسوب لهذه المنصة. يرمّز ملاءمة المؤتمر وتأطيره ومستوى الأدلة وفحوص دورة التقديم ونهج الرد على المراجعات ومخاطر الرفض الأولي لتعلم الآلة الآلي."
 description_zh: "判断神经架构搜索、超参数优化、AutoML 系统、元学习和基准测试论文是否适合投 AutoML Conference：奖励改进搜索过程本身而非只刷榜，并涵盖投稿周期、审稿回复策略和桌拒风险。"
 examples_zh:
   - "我的超参数优化方法论文适合投 AutoML Conference 吗？"
   - "帮我按 AutoML Conference 的口味检查这篇 NAS 工作的贡献定位"
-examples_ar:
-  - "استخدم المؤتمر الدولي لتعلم الآلة الآلي لهذه المهمة"
-  - "ساعدني في تطبيق المؤتمر الدولي لتعلم الآلة الآلي على مشروعي الحالي"
 ---
 
 # International Conference on Automated Machine Learning (AutoML Conference)

@@ -1,23 +1,17 @@
 ---
 name: gtm-enterprise-account-planning
-name_ar: "تخطيط حسابات المؤسسات"
 name_zh: "企业客户作战"
-description_ar: "تخطيط استراتيجي للحسابات وتنفيذ لصفقات المؤسسات. استخدمه عند تخطيط دورات البيع المعقدة، أو إدارة أصحاب المصلحة المتعددين، أو تطبيق تأهيل MEDDICC، أو تتبع صحة الصفقة، أو بناء خطط عمل متبادلة. يتضمن نمط «MAP راكد يساوي صفقة ميتة»."
 description: "Strategic account planning and execution for enterprise deals. Use when planning complex sales cycles, managing multiple stakeholders, applying MEDDICC qualification, tracking deal health, or building mutual action plans. Includes the \"stale MAP equals dead deal\" pattern."
 description_zh: "企业级大单的战略客户规划与执行：复杂销售周期、多干系人管理、MEDDICC 资格认定、商机健康跟踪与共同行动计划（MAP 过期即死单模式）。做大客户攻坚时使用。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 examples:
   - "Plan this enterprise deal systematically"
   - "Build a mutual action plan with the buyer"
 examples_zh:
   - "系统地规划一下这个企业大单"
   - "和客户一起定一份共同行动计划"
-examples_ar:
-  - "خطّط لصفقة المؤسسة هذه بشكل منهجي"
-  - "ابنِ خطة عمل متبادلة مع المشتري"
 author: "Smit Patel (https://linkedin.com/in/smitkpatel)"
 version: 1.0.0
 tags:

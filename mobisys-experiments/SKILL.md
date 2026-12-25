@@ -1,6 +1,5 @@
 ---
 name: "mobisys-experiments"
-name_ar: "تجارب MobiSys"
 description: >-
   Use when designing or auditing the evaluation of a MobiSys submission — building real-device testbeds, instrumenting energy and thermal behavior, measuring latency and frame-rate tails, bounding memory footprint, choosing tuned system baselines, and running deployments or user studies, so systems reviewers see where the system wins and breaks on the device.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - mobisys
   - experiments
@@ -17,14 +15,10 @@ examples:
   - Use mobisys experiments for this task
   - Help me apply mobisys experiments to my current project
 name_zh: "MobiSys 实验设计"
-description_ar: "استخدمه عند تصميم أو تدقيق تقييم تقديم MobiSys — بناء منصات اختبار بأجهزة حقيقية، وقياس سلوك الطاقة والحرارة، وقياس الكمون وذيول معدل الإطارات، وتحديد بصمة الذاكرة، واختيار خطوط أساس نظامية مضبوطة، وتشغيل نشرات أو دراسات مستخدمين، ليرى مراجعو الأنظمة أين يفوز النظام وأين ينكسر على الجهاز."
 description_zh: "MobiSys 投稿的评估要回答系统在设备上哪里赢：在真实设备测试床上构建系统，测量能耗与热行为、延迟与帧率尾部、内存占用，挑选调好的系统基线，并做部署或用户研究，让系统审稿人看到系统在设备上哪里赢、哪里崩。"
 examples_zh:
   - "审稿人说要看到我们在真实手机上的能耗和热数据，按 MobiSys 标准该怎么做"
   - "帮我把这篇 MobiSys 论文的评估改成每个设备行为主张对应一个实验的结构"
-examples_ar:
-  - "استخدم تجارب MobiSys لهذه المهمة"
-  - "ساعدني في تطبيق تجارب MobiSys على مشروعي الحالي"
 ---
 
 # MobiSys Experiments

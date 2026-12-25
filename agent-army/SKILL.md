@@ -1,6 +1,5 @@
 ---
 name: agent-army
-name_ar: "جيش الوكلاء"
 description: >-
   Deploy a 2-layer parallel agent hierarchy for large, parallelizable work — big
   refactors, multi-file migrations, codebase-wide audits, bulk generation. A
@@ -16,7 +15,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - agent
   - army
@@ -24,15 +22,11 @@ examples:
   - Use agent army for this task
   - Help me apply agent army to my current project
 name_zh: "双层智能体军团"
-description_ar: "ينشر هرمية وكلاء متوازية من طبقتين للأعمال الكبيرة القابلة للتوازي — إعادة الهيكلة الضخمة، والترحيل متعدد الملفات، وتدقيق قاعدة الشيفرة كاملة، والتوليد بالجملة. ينسّق قائد من أعلى مستوى (Fable أو Opus) الأسراب؛ ويختار المستخدم مستوى قوة (Max Power / Heavy / Balanced / Economy) يحدد مزيج نماذج Opus/Sonnet/Haiku لكل طبقة. الطبقة 1 بين 3 و50+ وكيلًا متخصصًا، لكل منها نافذة سياق كاملة خاصة؛ والطبقة 2 وكيلان فرعيان أو أكثر لكل عضو. يشمل أمان git، والتحجيم المتدرج، وبوابة ما قبل النشر، وفحوص الإكمال الوهمي، والمتابعة متعددة الموجات."
 description_zh: >-
   部署两层并行智能体层级结构处理大型可并行任务，如大规模重构、多文件迁移和全代码库审计。顶层指挥官负责侦察、组队与验收，用户可选算力档位决定各层 Opus/Sonnet/Haiku 模型配比，每个一级智能体拥有独立完整上下文窗口。
 examples_zh:
   - "用智能体军团把整个仓库的旧 API 调用批量迁移到新接口"
   - "对这套代码库做一次全面审计，按最高算力档位并行展开"
-examples_ar:
-  - "استخدم جيش الوكلاء لهذه المهمة"
-  - "ساعدني في تطبيق جيش الوكلاء على مشروعي الحالي"
 ---
 
 # Agent Army

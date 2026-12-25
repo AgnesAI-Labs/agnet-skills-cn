@@ -1,23 +1,17 @@
 ---
 name: arize-prompt-optimization
-name_ar: "تحسين مطالبات Arize"
 name_zh: "Arize 提示词优化"
-description_ar: "يحسّن ويطوّر ويصحح مطالبات LLM باستخدام بيانات التتبع الإنتاجية والتقييمات والتعليقات. يستخرج المطالبات من المجالات ويجمع إشارة الأداء ويشغّل حلقة تحسين مبنية على البيانات باستخدام ax CLI. يُستخدم عندما يذكر المستخدم تحسين المطالبة أو تحسينها أو جعل AI يستجيب بشكل أفضل أو تحسين جودة الإخراج أو هندسة المطالبات أو ضبطها أو تحسين مطالبة النظام."
 description: Optimizes, improves, and debugs LLM prompts using production trace data, evaluations, and annotations. Extracts prompts from spans, gathers performance signal, and runs a data-driven optimization loop using the ax CLI. Use when the user mentions optimize prompt, improve prompt, make AI respond better, improve output quality, prompt engineering, prompt tuning, or system prompt improvement.
 description_zh: "基于生产 trace 数据、评估结果和人工标注优化、改进和调试 LLM 提示词，从 span 中提取提示词并跑数据驱动的优化循环。需要提升提示词和输出质量时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 examples:
   - "Optimize our system prompt using production data"
   - "Improve the output quality of this prompt"
 examples_zh:
   - "用生产数据优化我们的系统提示词"
   - "提升这条提示词的输出质量"
-examples_ar:
-  - "حسّن مطالبة النظام لدينا باستخدام البيانات الإنتاجية"
-  - "حسّن جودة إخراج هذه المطالبة"
 author: arize
 version: 1.0
 tags:

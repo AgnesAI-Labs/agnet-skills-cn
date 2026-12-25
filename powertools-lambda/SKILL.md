@@ -1,6 +1,5 @@
 ---
 name: powertools-lambda
-name_ar: "Powertools لوظائف AWS Lambda"
 description: >-
   Powertools for AWS Lambda is an open-source toolkit that adds structured JSON
   logging, X-Ray tracing, CloudWatch metrics (EMF), idempotency, batch
@@ -15,7 +14,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - aws
   - lambda
@@ -26,15 +24,11 @@ examples:
   - Use powertools lambda for this task
   - Help me apply powertools lambda to my current project
 name_zh: "AWS Lambda Powertools"
-description_ar: "Powertools for AWS Lambda مجموعة أدوات مفتوحة المصدر تضيف تسجيل JSON منظّم وتتبع X-Ray ومقاييس CloudWatch (EMF) وضمان التنفيذ مرة واحدة والمعالجة الدفعية وجلب المعاملات ومعالجات أحداث API إلى وظائف Lambda بلغات Python وTypeScript وJava و.NET. يُستخدم عندما يريد المستخدم تحسين مراقبة Lambda أو معالجات آمنة لإعادة المحاولة أو فشل الدفعات الجزئي في SQS أو يسأل عن \"aws-lambda-powertools\" أو \"Powertools logger\" أو \"Lambda idempotency\" أو \"EMF metrics\"."
 description_zh: >-
   Powertools for AWS Lambda 是 AWS 维护的开源工具集，为 Python、TypeScript、Java 和 .NET 的 Lambda 函数提供结构化 JSON 日志、X-Ray 追踪、CloudWatch 指标、幂等性、批处理与参数获取等能力。
 examples_zh:
   - "帮我给现有的 Python Lambda 函数加上 Powertools 的结构化日志和指标"
   - "用 Lambda 幂等性工具避免 SQS 重试导致重复扣款"
-examples_ar:
-  - "استخدم Powertools لوظائف AWS Lambda لهذه المهمة"
-  - "ساعدني في تطبيق Powertools لوظائف AWS Lambda على مشروعي الحالي"
 ---
 
 # Powertools for AWS Lambda

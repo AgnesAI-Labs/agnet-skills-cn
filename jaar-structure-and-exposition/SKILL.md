@@ -1,6 +1,5 @@
 ---
 name: "jaar-structure-and-exposition"
-name_ar: "JAAR: الهيكل والعرض"
 description: >-
   Use when organizing a Journal of the American Academy of Religion (JAAR) article so a method-conscious argument unfolds clearly within the ~8,000-12,000-word range (including references and footnotes). Builds the essay's architecture; it does not generate content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jaar
   - structure
@@ -18,14 +16,10 @@ examples:
   - Use jaar structure and exposition for this task
   - Help me apply jaar structure and exposition to my current project
 name_zh: "《Journal of the American Academy of Religion》结构与论述"
-description_ar: "يُستخدم عند تنظيم مقال في مجلة الجمعية الأمريكية لأكاديمية الدين (JAAR) بحيث تتضح حجة واعية بالمنهج ضمن نطاق 8,000-12,000 كلمة تقريبًا (شاملًا المراجع والحواشي). يبني معمارية المقال، ولا يولّد المحتوى."
 description_zh: "组织 JAAR 论文的结构，让有方法意识的论证在约 8000 到 12000 词（含参考文献和脚注）内清晰展开：人文学术随笔没有固定的方法和结果章节，本技能设计论文架构、安排章节推进并让广泛意义显眼。"
 examples_zh:
   - "我的 JAAR 稿子章节太多读者容易迷路，帮我重新设计文章结构"
   - "这篇宗教学论文要在 1 万词内讲清论证，帮我列一份带字数分配的提纲"
-examples_ar:
-  - "استخدم JAAR: الهيكل والعرض لهذه المهمة"
-  - "ساعدني في تطبيق JAAR: الهيكل والعرض على مشروعي الحالي"
 ---
 
 # Structure & Exposition (jaar-structure-and-exposition)

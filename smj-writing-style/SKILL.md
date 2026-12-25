@@ -1,6 +1,5 @@
 ---
 name: "smj-writing-style"
-name_ar: "أسلوب كتابة SMJ"
 description: >-
   Use for late-stage prose polish of a Strategic Management Journal (SMJ) manuscript — clarity, structure, and house style. Improves the writing; it does not change the theory, analysis, or contribution claim.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - smj
   - style
@@ -17,14 +15,10 @@ examples:
   - Use smj writing style for this task
   - Help me apply smj writing style to my current project
 name_zh: "《Strategic Management Journal》写作风格"
-description_ar: "استخدمه لصقل النص في المراحل المتأخرة من مخطوطة Strategic Management Journal (SMJ) — الوضوح والبنية وأسلوب المجلة. يحسّن الكتابة؛ ولا يغيّر النظرية أو التحليل أو ادعاء المساهمة."
 description_zh: "在理论与分析定稿后润色 SMJ 稿件的语言和结构，按战略管理实证论文的预期章节弧线（引言—理论与假设—方法—结果—讨论）提升清晰度，清理堆砌术语和模糊表述。"
 examples_zh:
   - "SMJ 论文主体写完了，帮我按期刊写作规范润色一遍"
   - "审稿人嫌我的 SMJ 稿子读起来不清楚，帮我梳理行文和章节结构"
-examples_ar:
-  - "استخدم أسلوب كتابة SMJ لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب كتابة SMJ على مشروعي الحالي"
 ---
 
 # Writing Style & House Conventions (smj-writing-style)

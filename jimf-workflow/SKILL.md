@@ -1,6 +1,5 @@
 ---
 name: "jimf-workflow"
-name_ar: "سير العمل — JIMF"
 description: >-
   Use when deciding which jimf-* sub-skill to invoke next, or when sequencing a Journal of International Money and Finance (JIMF) manuscript from topic through rebuttal. Routes — it does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jimf
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use jimf workflow for this task
   - Help me apply jimf workflow to my current project
 name_zh: "《Journal of International Money and Finance》项目流程"
-description_ar: "استخدمها عند تقرير مهارة jimf-* الفرعية التي تستدعيها تاليًا، أو عند ترتيب مخطوطة Journal of International Money and Finance (JIMF) من الموضوع حتى الرد على المحكمين. توجّه — ولا تحل محل — المهارات المتخصصة."
 description_zh: "JIMF 稿件的流程路由：从选题到回复审稿意见，按稿件当前阶段指出应调用的 jimf-* 子技能，不替代专项技能本身。"
 examples_zh:
   - "JIMF 稿子识别部分做完了，接下来该做稳健性还是先写正文"
   - "帮我梳理投 JIMF 从选题、识别、实证设计到 rebuttal 的完整顺序"
-examples_ar:
-  - "استخدم سير العمل — JIMF لهذه المهمة"
-  - "ساعدني في تطبيق سير العمل — JIMF على مشروعي الحالي"
 ---
 
 # JIMF Workflow Router (jimf-workflow)

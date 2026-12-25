@@ -1,6 +1,5 @@
 ---
 name: "rje-replication-and-data-policy"
-name_ar: "سياسة التكرار والبيانات لـ RJE"
 description: >-
   Use to assemble a reproducible replication package for a RAND Journal of Economics (RJE) industrial-organization manuscript and to handle RJE's supporting-information rules correctly — the journal discourages supplementary material and does not host data/code itself. Reflects what is and is NOT confirmed in RJE policy.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - rje
   - replication
@@ -19,14 +17,10 @@ examples:
   - Use rje replication and data policy for this task
   - Help me apply rje replication and data policy to my current project
 name_zh: "《The RAND Journal of Economics》复现与数据政策"
-description_ar: "استخدمه لتجميع حزمة تكرار قابلة لإعادة الإنتاج لمخطوطة تنظيم صناعي في RAND Journal of Economics (RJE)، وللتعامل بشكل صحيح مع قواعد المعلومات الداعمة في RJE — فالدورية تثبط المواد التكميلية ولا تستضيف البيانات/الشيفرة بنفسها. يعكس ما هو مؤكد وما هو غير مؤكد في سياسة RJE."
 description_zh: "准备《The RAND Journal of Economics》（RJE）的可复现复现包，并准确处理该刊的支持信息规则：该刊不强制数据代码存档，也不自行托管数据与代码。"
 examples_zh:
   - "RJE 要求交复现包吗？帮我按该刊政策整理数据和代码"
   - "帮我确认 RJE 的支持信息政策，以及要不要附数据代码"
-examples_ar:
-  - "استخدم سياسة التكرار والبيانات لـ RJE لهذه المهمة"
-  - "ساعدني في تطبيق سياسة التكرار والبيانات لـ RJE على مشروعي الحالي"
 ---
 
 # Replication & Data Policy (rje-replication-and-data-policy)

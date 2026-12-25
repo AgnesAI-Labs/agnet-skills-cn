@@ -1,6 +1,5 @@
 ---
 name: "jse-tju-robustness-reproducibility"
-name_ar: "المتانة وقابلية التكرار في JSE-TJU"
 description: >-
   Use when stress-testing and packaging the reproducibility evidence for 《系统工程学报》 (Journal of Systems Engineering, Tianjin University), including parameter sensitivity, initial conditions, alternative models and metrics, extreme scenarios, Monte Carlo repetition, random seeds, software versions, data and code statements, and explicit failure boundaries.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jse
   - tju
@@ -19,14 +17,10 @@ examples:
   - Use jse tju robustness reproducibility for this task
   - Help me apply jse tju robustness reproducibility to my current project
 name_zh: "《系统工程学报》稳健性与可复现性"
-description_ar: "استخدم هذه المهارة عند اختبار الضغط وتغليف أدلة قابلية التكرار لمجلة 《系统工程学报》 (Journal of Systems Engineering, Tianjin University)، بما في ذلك حساسية المعاملات، والظروف الأولية، والنماذج والمقاييس البديلة، والسيناريوهات المتطرفة، وتكرار Monte Carlo، والبذور العشوائية، وإصدارات البرمجيات، وبيانات وشيفرة البيانات، وحدود الفشل الصريحة."
 description_zh: "做《系统工程学报》稿件的稳健性与可复现性压力测试：参数敏感性、初始条件、替代模型与指标、极端情景、蒙特卡洛重复、随机种子、软件版本、数据与代码声明及明确的失败边界。"
 examples_zh:
   - "帮我对《系统工程学报》稿件的核心结论做参数、初值、模型和情景五层压力测试"
   - "审稿人问可复现性，帮我整理随机种子、软件版本和代码说明"
-examples_ar:
-  - "استخدم المتانة وقابلية التكرار في JSE-TJU لهذه المهمة"
-  - "ساعدني في تطبيق المتانة وقابلية التكرار في JSE-TJU على مشروعي الحالي"
 ---
 
 # 《系统工程学报》稳健性与可复现性（jse-tju-robustness-reproducibility）

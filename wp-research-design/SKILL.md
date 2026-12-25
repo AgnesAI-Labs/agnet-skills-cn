@@ -1,6 +1,5 @@
 ---
 name: "wp-research-design"
-name_ar: "تصميم البحث لمجلة World Politics"
 description: >-
   Use when defending the research design of a World Politics manuscript — comparative-historical and case selection, quantitative cross-national identification, qualitative process tracing, experiments, or formal-empirical linkage for cross-case questions. World Politics expects explicit research design and appropriate methods, judged on each tradition's own terms. Strengthens the design; it does not write code.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - wp
   - research
@@ -18,14 +16,10 @@ examples:
   - Use wp research design for this task
   - Help me apply wp research design to my current project
 name_zh: "《World Politics》研究设计"
-description_ar: "يُستخدم عند الدفاع عن تصميم بحث لمخطوطة في World Politics — التصميم المقارن التاريخي واختيار الحالات، والتحديد الكمي عبر الوطني، والتتبع الكيفي للعمليات، والتجارب، أو الربط الشكلي بالتجريبي للأسئلة العابرة للحالات. تتوقع World Politics تصميم بحث صريحًا وأساليب مناسبة، وتُقيَّم كل تقاليد البحث وفق معاييرها الخاصة. يقوّي التصميم؛ ولا يكتب الكود."
 description_zh: "论证《World Politics》稿件的研究设计：比较历史与案例选择、跨国定量识别、质性过程追踪、实验或形式模型与实证的连接，并按定量与定性各自传统回应审稿质疑。"
 examples_zh:
   - "帮我为 World Politics 稿件论证比较历史案例选择，回应审稿人对外部效度的质疑"
   - "我用了过程追踪加跨国面板，帮我按世界政治的期待把研究设计写清楚"
-examples_ar:
-  - "استخدم تصميم البحث لمجلة World Politics لهذه المهمة"
-  - "ساعدني في تطبيق تصميم البحث لمجلة World Politics على مشروعي الحالي"
 ---
 
 # Research Design (wp-research-design)

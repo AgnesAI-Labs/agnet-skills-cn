@@ -1,6 +1,5 @@
 ---
 name: openai-sdk
-name_ar: "OpenAI SDK"
 description: >-
   Integrate OpenAI APIs into applications. Use when a user asks to add GPT or
   ChatGPT to an app, generate text with OpenAI, build a chatbot, use GPT-6 or
@@ -15,7 +14,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - openai
   - gpt
@@ -26,15 +24,11 @@ examples:
   - Use openai sdk for this task
   - Help me apply openai sdk to my current project
 name_zh: "OpenAI API 应用集成"
-description_ar: "دمج OpenAI APIs في التطبيقات. استخدمه عندما يطلب المستخدم إضافة GPT أو ChatGPT إلى تطبيق، أو توليد نص باستخدام OpenAI، أو بناء روبوت محادثة، أو استخدام GPT-6 أو نماذج الاستدلال، أو توليد التضمينات، أو استخدام استدعاء الدوال، أو بث الاستجابات، أو الحصول على JSON منظم، أو فحص المحتوى، أو توليد الصور، أو نسخ الصوت، أو الترحيل من Assistants API أو Chat Completions أو DALL-E أو Whisper. يغطي Responses API والأدوات والبث والرؤية والتضمينات والاعتدال وتوليد الصور والنسخ."
 description_zh: >-
   在应用中集成 OpenAI API，覆盖 Responses API、文本生成、流式输出、函数调用、结构化输出、视觉、嵌入、内容审核、图像生成和语音转写。
 examples_zh:
   - "用 Responses API 给客服机器人加上工具调用和流式回复。"
   - "把这份扫描合同转成结构化 JSON，用 OpenAI 的视觉和结构化输出。"
-examples_ar:
-  - "استخدم OpenAI SDK لهذه المهمة"
-  - "ساعدني في تطبيق OpenAI SDK على مشروعي الحالي"
 ---
 
 # OpenAI SDK

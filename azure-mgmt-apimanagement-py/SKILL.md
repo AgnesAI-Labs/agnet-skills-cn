@@ -1,8 +1,6 @@
 ---
 name: azure-mgmt-apimanagement-py
-name_ar: "Azure API Management (Python)"
 name_zh: "APIM 管理 Python"
-description_ar: "Azure API Management SDK لـ Python. يُستخدم لإدارة خدمات APIM وAPIs والمنتجات والاشتراكات والسياسات. التشغيلات: «azure-mgmt-apimanagement» و«ApiManagementClient» و«APIM» و«API gateway» و«API Management»."
 description: |-
   Azure API Management SDK for Python. Use for managing APIM services, APIs, products, subscriptions, and policies.
   Triggers: "azure-mgmt-apimanagement", "ApiManagementClient", "APIM", "API gateway", "API Management".
@@ -10,16 +8,12 @@ description_zh: "Azure API Management Python SDK：管理 APIM 服务、API、�
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "List APIs in our APIM instance"
   - "Manage product subscriptions via Python"
 examples_zh:
   - "列出我们 APIM 实例里的 API"
   - "用 Python 管理产品订阅"
-examples_ar:
-  - "اعرض APIs في مثيل APIM لدينا"
-  - "أدر اشتراكات المنتج عبر Python"
 author: Microsoft
 version: 1.0.0
 tags:

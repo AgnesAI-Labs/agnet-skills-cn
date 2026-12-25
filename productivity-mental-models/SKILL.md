@@ -1,6 +1,5 @@
 ---
 name: productivity-mental-models
-name_ar: "النماذج الذهنية للإنتاجية"
 description: >-
   Apply proven mental models to boost personal and team productivity — focus
   techniques, decision frameworks, and task management principles. Use when:
@@ -12,7 +11,6 @@ license: Apache-2.0
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 tags:
   - productivity
   - mental-models
@@ -23,15 +21,11 @@ examples:
   - Use productivity mental models for this task
   - Help me apply productivity mental models to my current project
 name_zh: "生产力思维模型"
-description_ar: "طبّق نماذج ذهنية مجرّبة لتعزيز إنتاجية الأفراد والفرق — تقنيات التركيز وأطر القرار ومبادئ إدارة المهام. يُستخدم عند: تحسين الإنتاجية الشخصية، واتخاذ قرارات أفضل وأسرع، وتدريب الفرق على عادات عمل فعّالة."
 description_zh: >-
   运用经过验证的思维模型提升个人与团队效率，包括克服知行差距、单任务专注、降低认知切换成本、最重要任务法、五问法和外化等方法。
 examples_zh:
   - "帮我把每天的日程按最重要任务法重新设计一下"
   - "团队反复出现同一个问题，用五问法帮我做根因分析"
-examples_ar:
-  - "استخدم النماذج الذهنية للإنتاجية لهذه المهمة"
-  - "ساعدني في تطبيق النماذج الذهنية للإنتاجية على مشروعي الحالي"
 ---
 
 # Productivity Mental Models

@@ -1,6 +1,5 @@
 ---
 name: "imfer-submission"
-name_ar: "تقديم IMF Economic Review"
 description: >-
   Use when running the final pre-submission preflight for an IMF Economic Review (IMFER) manuscript via Editorial Manager — double-blind anonymization, italicized abstract with JEL codes, Chicago style, separate author-bio file, and the data-availability statement. Final checks; it does not draft content (imfer-writing-style) or plan the rebuttal (imfer-rebuttal).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - imfer
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use imfer submission for this task
   - Help me apply imfer submission to my current project
 name_zh: "《IMF Economic Review》投稿检查"
-description_ar: "استخدمه عند إجراء الفحص النهائي قبل التقديم لمخطوطة IMF Economic Review (IMFER) عبر Editorial Manager — التعمية المزدوجة، والملخص المائل مع رموز JEL، وأسلوب شيكاغو، وملف سيرة المؤلف المنفصل، وبيان توفر البيانات. فحوصات نهائية؛ ولا يصوغ المحتوى (imfer-writing-style) ولا يخطط الرد (imfer-rebuttal)."
 description_zh: "通过 Editorial Manager 提交 IMF Economic Review 前的最终预检：双盲匿名、斜体摘要与 JEL 代码、Chicago 引注体例、独立作者简介文件和数据可用性声明，确保主文件不泄露作者身份。"
 examples_zh:
   - "明天要交 IMF Economic Review，帮我检查匿名、斜体摘要和 JEL 代码有没有遗漏"
   - "IMF Economic Review 的 Editorial Manager 投稿需要哪些文件，作者简介要单独上传吗？"
-examples_ar:
-  - "استخدم تقديم IMF Economic Review لهذه المهمة"
-  - "ساعدني في تطبيق تقديم IMF Economic Review على مشروعي الحالي"
 ---
 
 # Submission Preflight (imfer-submission)

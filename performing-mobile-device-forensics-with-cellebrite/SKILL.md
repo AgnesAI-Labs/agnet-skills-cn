@@ -1,6 +1,5 @@
 ---
 name: "performing-mobile-device-forensics-with-cellebrite"
-name_ar: "الأدلة الجنائية للأجهزة المحمولة بـ Cellebrite"
 description: >-
   Acquire and analyze mobile device data using Cellebrite UFED Touch/4PC, UFED Physical Analyzer, and open-source alternatives (ALEAPP, iLEAPP, MEAT, libimobiledevice) to extract communications, call logs, location data, and application artifacts. Use when extracting or recovering deleted evidence from smartphones or tablets during criminal, corporate, or employee-misuse investigations.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - mobile
   - device
@@ -19,14 +17,10 @@ examples:
   - Use performing mobile device forensics with cellebrite for this task
   - Help me apply performing mobile device forensics with cellebrite to my current project
 name_zh: "Cellebrite 移动设备取证"
-description_ar: "اكتسب بيانات الأجهزة المحمولة وحلّلها باستخدام Cellebrite UFED Touch/4PC وUFED Physical Analyzer وبدائل مفتوحة المصدر (ALEAPP، iLEAPP، MEAT، libimobiledevice) لاستخراج الاتصالات وسجلات المكالمات وبيانات الموقع وآثار التطبيقات. استخدمه عند استخراج أو استعادة أدلة محذوفة من الهواتف الذكية أو الأجهزة اللوحية أثناء تحقيقات جنائية أو مؤسسية أو إساءة استخدام موظفين."
 description_zh: "使用 Cellebrite UFED Touch/4PC、Physical Analyzer 以及 ALEAPP、iLEAPP、libimobiledevice 等开源工具提取和分析手机数据，恢复通信记录、通话日志、定位数据和应用证据。"
 examples_zh:
   - "用 Cellebrite 对这部涉案手机做完整提取，恢复已删除的聊天记录和定位数据"
   - "用 ALEAPP 和 iLEAPP 分析 Android 与 iOS 备份里的通信和应用痕迹"
-examples_ar:
-  - "استخدم الأدلة الجنائية للأجهزة المحمولة بـ Cellebrite لهذه المهمة"
-  - "ساعدني في تطبيق الأدلة الجنائية للأجهزة المحمولة بـ Cellebrite على مشروعي الحالي"
 ---
 
 # Performing Mobile Device Forensics with Cellebrite

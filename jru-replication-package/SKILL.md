@@ -1,6 +1,5 @@
 ---
 name: "jru-replication-package"
-name_ar: "حزمة التكرار في JRU"
 description: >-
   Use when assembling the data, code, and experiment materials for a Journal of Risk and Uncertainty (JRU) manuscript and writing its Data Availability Statement. Builds a transparent, reproducible package; it does not invent evidence or citations.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jru
   - replication
@@ -18,14 +16,10 @@ examples:
   - Use jru replication package for this task
   - Help me apply jru replication package to my current project
 name_zh: "《Journal of Risk and Uncertainty》复现包"
-description_ar: "استخدم هذه المهارة عند تجميع البيانات والشيفرة ومواد التجربة لمخطوطة مجلة المخاطر وعدم اليقين (JRU) وكتابة بيان توفر البيانات الخاص بها. تبني حزمة شفافة قابلة للتكرار؛ ولا تبتكر أدلة أو استشهادات."
 description_zh: "组装《Journal of Risk and Uncertainty》（JRU）稿件的数据、代码和实验材料并撰写数据可得性声明：整理 z-Tree、oTree、Qualtrics 实验文件与结构估计代码，区分可公开和受人类受试者限制的材料，做成他人可复现的复现包。"
 examples_zh:
   - "帮我整理 oTree 实验材料和估计代码，写成 JRU 要求的数据可得性声明"
   - "实验数据受伦理限制不能公开，JRU 的复现包里该怎么说明"
-examples_ar:
-  - "استخدم حزمة التكرار في JRU لهذه المهمة"
-  - "ساعدني في تطبيق حزمة التكرار في JRU على مشروعي الحالي"
 ---
 
 # Replication Package (jru-replication-package)

@@ -1,23 +1,17 @@
 ---
 name: plan-canvas
-name_ar: "لوحة الخطة"
 name_zh: "计划画布评审"
-description_ar: "افتح الخطط ومخرجات HTML في لوحة متصفح محلية حيث يعلّق الإنسان على العناصر ويتحدث ويوافق أو يطلب تغييرات دون مغادرة الصفحة. استخدمه عند تقديم خطة للمراجعة، أو عندما تكون التغذية الراجعة مثل «حرّك هذا، غيّر ذاك» أسهل بالإشارة بدلًا من الكتابة."
 description: "Open plans and HTML artifacts in a local browser canvas where the human annotates elements, chats, and approves or requests changes without leaving the page. Use when presenting a plan for review, or when feedback like \"move this, change that\" is easier pointed at than typed."
 description_zh: "在本地浏览器画布中打开计划与 HTML 产物，用户直接在元素上标注、聊天并给出批准或改需求裁决，代理阻塞等待单一结论；反馈用指的比打的快时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 examples:
   - "Put the plan on canvas for review"
   - "They want to move a section, use the canvas"
 examples_zh:
   - "把计划放到画布上评审"
   - "他想挪动某一节，用画布来改"
-examples_ar:
-  - "ضع الخطة على اللوحة للمراجعة"
-  - "يريدون نقل قسم، استخدم اللوحة"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

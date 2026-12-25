@@ -1,6 +1,5 @@
 ---
 name: "south-china-journal-of-economics"
-name_ar: "مجلة جنوب الصين للاقتصاد"
 description: >-
   Use when targeting 《南方经济》(South China Journal of Economics — 广东省社会科学院/广东经济学会主办的经济学月刊, 匿名审稿、不收版面费) or deciding whether a Chinese econ manuscript fits this venue. Encodes the journal's fit, framing, anonymous-review/fee-free policy, abstract/keyword house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - south
   - china
@@ -19,14 +17,10 @@ examples:
   - Use south china journal of economics for this task
   - Help me apply south china journal of economics to my current project
 name_zh: "《南方经济》投稿定位"
-description_ar: "استخدمه عند استهداف 《南方经济》(South China Journal of Economics — مجلة شهرية للاقتصاد تصدرها أكاديمية قوانغدونغ للعلوم الاجتماعية/جمعية قوانغدونغ للاقتصاد، بمراجعة مجهولة الهوية ودون رسوم نشر) أو تقرير ما إذا كانت مخطوطة اقتصادية صينية تناسب هذا المنفذ. يرمّز ملاءمة المجلة وتأطيرها وسياسة المراجعة المجهولة/عدم الرسوم وأسلوب الملخص/الكلمات المفتاحية وإعادة الفحص الرسمي للتقديم وقواعد الرفض المكتبي."
 description_zh: "评估经济学稿件是否适合广东省社科院与广东经济学会主办的《南方经济》月刊，并给定位和改写建议：该刊为 CSSCI 来源、匿名审稿且不收版面费，偏好粤港澳大湾区、开放经济、产业升级、企业创新、数字经济与宏观财政金融等应用研究。"
 examples_zh:
   - "帮我判断这篇粤港澳大湾区的研究能否投《南方经济》"
   - "《南方经济》的匿名审稿和摘要格式要求是什么，帮我做投稿前定位"
-examples_ar:
-  - "استخدم مجلة جنوب الصين للاقتصاد لهذه المهمة"
-  - "ساعدني في تطبيق مجلة جنوب الصين للاقتصاد على مشروعي الحالي"
 ---
 
 # 《南方经济》投稿（south-china-journal-of-economics）

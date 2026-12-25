@@ -1,6 +1,5 @@
 ---
 name: "phg-submission"
-name_ar: "الإرسال إلى PiHG"
 description: >-
   Use when running the final pre-submission preflight for Progress in Human Geography (PiHG) via SAGE Track — genre selection, double-anonymous preparation, the ~8,000-word inclusive cap, the ~100-word abstract, 5+ keywords, SAGE Harvard style, ORCID, and ethics declarations. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - phg
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use phg submission for this task
   - Help me apply phg submission to my current project
 name_zh: "《Progress in Human Geography》投稿检查"
-description_ar: "استخدمه عند إجراء الفحص المسبق النهائي قبل الإرسال إلى Progress in Human Geography (PiHG) عبر SAGE Track — اختيار النوع، وإعداد التعمية المزدوجة، وحد الشمول ~8,000 كلمة، والملخص ~100 كلمة، و5+ كلمات مفتاحية، وأسلوب SAGE Harvard، وORCID، وإقرارات الأخلاقيات. فحوص نهائية؛ ولا يصوغ المحتوى."
 description_zh: "在 SAGE Track 投递《Progress in Human Geography》（PiHG）前做最终预检：文章类型选择、双匿名准备、约 8000 词的总字数上限、约 100 词摘要、5 个以上关键词、SAGE Harvard 格式、ORCID 与伦理声明。"
 examples_zh:
   - "明天要在 SAGE Track 提交 Progress in Human Geography，帮我做投稿前全面检查"
   - "帮我核对 PiHG 稿件字数、摘要、关键词和双匿名是否符合要求"
-examples_ar:
-  - "استخدم الإرسال إلى PiHG لهذه المهمة"
-  - "ساعدني في تطبيق الإرسال إلى PiHG على مشروعي الحالي"
 ---
 
 # Submission Preflight (phg-submission)

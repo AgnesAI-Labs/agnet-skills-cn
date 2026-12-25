@@ -1,6 +1,5 @@
 ---
 name: "psychbull-tables-figures"
-name_ar: "جداول وأشكال Psychological Bulletin"
 description: >-
   Use when building exhibits for a Psychological Bulletin manuscript — the PRISMA flow diagram, forest plots, funnel/bias plots, moderator bubble plots, and MARS-ready summary tables in APA 7th-edition format. Guides exhibit design; it does not generate the underlying estimates.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - psychbull
   - tables
@@ -18,14 +16,10 @@ examples:
   - Use psychbull tables figures for this task
   - Help me apply psychbull tables figures to my current project
 name_zh: "《Psychological Bulletin》图表制作"
-description_ar: "يُستخدم عند بناء المعروضات لمخطوطة Psychological Bulletin — مخطط تدفق PRISMA، ومخططات الغابة، ومخططات القمع/التحيز، ومخططات الفقاعات للمعدّلات، وجداول ملخص جاهزة لـ MARS بصيغة APA الإصدار السابع. يوجّه تصميم المعروضات؛ ولا يولّد التقديرات الأساسية."
 description_zh: "为《Psychological Bulletin》稿件制作标准图表：PRISMA 流程图、森林图、漏斗图与偏倚图、调节变量气泡图，以及符合 APA 第 7 版的 MARS 汇总表。技能负责图表设计，底层的效应量估计来自分析类技能。"
 examples_zh:
   - "帮我把这篇元分析画成规范的森林图和 PRISMA 流程图"
   - "审稿人要求加调节变量气泡图和漏斗图，帮我按《心理学公报》的 APA 格式设计"
-examples_ar:
-  - "استخدم جداول وأشكال Psychological Bulletin لهذه المهمة"
-  - "ساعدني في تطبيق جداول وأشكال Psychological Bulletin على مشروعي الحالي"
 ---
 
 # Tables & Figures (psychbull-tables-figures)

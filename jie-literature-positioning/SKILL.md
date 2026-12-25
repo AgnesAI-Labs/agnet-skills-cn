@@ -1,6 +1,5 @@
 ---
 name: "jie-literature-positioning"
-name_ar: "تحديد الموقع في الأدبيات — JIE"
 description: >-
   Use to position a Journal of International Economics (JIE) manuscript against the international-trade or open-economy-macro frontier — staking the contribution against gravity/structural-trade or international-finance literatures without writing a standalone survey. Sharpens positioning; it does not draft the paper.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jie
   - literature
@@ -18,14 +16,10 @@ examples:
   - Use jie literature positioning for this task
   - Help me apply jie literature positioning to my current project
 name_zh: "《Journal of International Economics》文献定位"
-description_ar: "استخدمها لتحديد موقع مخطوطة Journal of International Economics (JIE) مقابل حدود التجارة الدولية أو الاقتصاد الكلي للاقتصاد المفتوح — بتثبيت المساهمة مقابل أدبيات الجاذبية/التجارة البنيوية أو التمويل الدولي دون كتابة مسح مستقل. تصقل تحديد الموقع؛ ولا تصوغ الورقة."
 description_zh: "将 JIE 稿件定位到国际贸易或开放经济宏观金融的前沿，与引力/结构贸易或国际金融文献划清贡献边界，避免把文献部分写成罗列式综述。"
 examples_zh:
   - "帮我重写 JIE 稿件的文献部分，说明相对结构引力文献的增量在哪"
   - "审稿人说我的国际金融文献比较集选错了，帮我重新定位贡献"
-examples_ar:
-  - "استخدم تحديد الموقع في الأدبيات — JIE لهذه المهمة"
-  - "ساعدني في تطبيق تحديد الموقع في الأدبيات — JIE على مشروعي الحالي"
 ---
 
 # Literature Positioning (jie-literature-positioning)

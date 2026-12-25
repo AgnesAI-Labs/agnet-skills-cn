@@ -1,6 +1,5 @@
 ---
 name: "performing-privilege-escalation-assessment"
-name_ar: "تقييم تصعيد الصلاحيات"
 description: >-
   'Performs privilege escalation assessments on compromised Linux and Windows systems to identify paths from low-privilege access to root or SYSTEM-level control. The tester enumerates misconfigurations, vulnerable services, kernel exploits, SUID binaries, unquoted service paths, and credential stores to demonstrate the full impact of an initial compromise. Activates for requests involving privilege escalation testing, local exploitation, post-compromise escalation, or OS-level security assessment. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - privilege
   - escalation
@@ -18,14 +16,10 @@ examples:
   - Use performing privilege escalation assessment for this task
   - Help me apply performing privilege escalation assessment to my current project
 name_zh: "权限提升评估"
-description_ar: "ينفّذ تقييمات تصعيد الصلاحيات على أنظمة Linux وWindows المخترقة لتحديد مسارات من وصول منخفض الصلاحيات إلى تحكم بمستوى root أو SYSTEM. يعدّد المختبر الإعدادات الخاطئة والخدمات الضعيفة واستغلالات النواة وثنائيات SUID ومسارات الخدمات غير المقتبسة ومخازن بيانات الاعتماد لإثبات الأثر الكامل للاختراق الأولي. يُفعَّل للطلبات المتعلقة باختبار تصعيد الصلاحيات، أو الاستغلال المحلي، أو التصعيد بعد الاختراق، أو تقييم أمان نظام التشغيل."
 description_zh: "在已获得低权限访问的 Linux 和 Windows 主机上枚举错误配置、脆弱服务、内核漏洞、SUID 二进制、未加引号的服务路径和凭据存储，找出提权到 root 或 SYSTEM 的路径。"
 examples_zh:
   - "假设我现在只有普通用户权限，帮我在这台 Linux 上找提权到 root 的路子"
   - "检查这台 Windows 有没有 unquoted service path 和可滥用的配置来提权"
-examples_ar:
-  - "استخدم تقييم تصعيد الصلاحيات لهذه المهمة"
-  - "ساعدني في تطبيق تقييم تصعيد الصلاحيات على مشروعي الحالي"
 ---
 # Performing Privilege Escalation Assessment
 

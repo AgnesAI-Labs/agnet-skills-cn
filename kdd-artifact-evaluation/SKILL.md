@@ -1,6 +1,5 @@
 ---
 name: "kdd-artifact-evaluation"
-name_ar: "تقييم المخرجات البحثية في KDD"
 description: >-
   Use when packaging code, datasets, configs, and deployment evidence for a KDD paper, where the repository cited in the submission is the only artifact reviewers can reach because rebuttals ban links. Covers anonymized repo construction, scale-claim harnesses, ADS evidence without production data, and post-acceptance release.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - kdd
   - artifact
@@ -18,14 +16,10 @@ examples:
   - Use kdd artifact evaluation for this task
   - Help me apply kdd artifact evaluation to my current project
 name_zh: "KDD 产物评估"
-description_ar: "استخدمها عند تجهيز الكود ومجموعات البيانات والتهيئات وأدلة النشر لورقة KDD، حيث يكون المستودع المذكور في التقديم هو المخرج الوحيد الذي يستطيع المحكّمون الوصول إليه لأن الردود تحظر الروابط. تغطي بناء مستودع مجهول الهوية، وأدوات اختبار ادعاءات الحجم، وأدلة ADS دون بيانات الإنتاج، والإصدار بعد القبول."
 description_zh: "在 KDD 投稿组装阶段规划匿名代码仓库、配置、数据加载器和部署证据，应对反驳阶段禁止超链接、评审只能访问论文内所引仓库的约束，并衔接录用后的正式发布。"
 examples_zh:
   - "帮我为 KDD 投稿搭一个能通过产物审查的匿名代码仓库"
   - "KDD 反驳阶段不能放链接，我该往论文引用的仓库放哪些实验和部署证据"
-examples_ar:
-  - "استخدم تقييم المخرجات البحثية في KDD لهذه المهمة"
-  - "ساعدني في تطبيق تقييم المخرجات البحثية في KDD على مشروعي الحالي"
 ---
 
 # KDD Artifact Evaluation

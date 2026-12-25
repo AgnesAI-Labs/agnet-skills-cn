@@ -1,6 +1,5 @@
 ---
 name: "qje-rebuttal"
-name_ar: "الرد على المحكمين في QJE"
 description: >-
   Use when a Quarterly Journal of Economics (QJE) decision letter arrives (R&R or reject-and-resubmit) and a response strategy and letter are needed. Structures the revision and response; it does not redo the analysis (route to the relevant qje-* skill for that).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - qje
   - rebuttal
@@ -17,14 +15,10 @@ examples:
   - Use qje rebuttal for this task
   - Help me apply qje rebuttal to my current project
 name_zh: "《Quarterly Journal of Economics》审稿回复"
-description_ar: "استخدمها عندما يصلك خطاب قرار من Quarterly Journal of Economics (QJE) (R&R أو رفض وإعادة تقديم) وتحتاج إلى استراتيجية رد وخطاب. تنظم المراجعة والرد؛ ولا تعيد التحليل (وجّه ذلك إلى مهارة qje-* ذات الصلة)."
 description_zh: "收到《Quarterly Journal of Economics》（QJE）的 R&R 或拒稿重投决定信后，规划修改并起草审稿回复信：依据责任编辑信件的优先级拆解审稿意见，组织逐条回应和修改清单。侧重应对策略与信件结构，需要重跑分析时请转用相关 qje-* 技能。"
 examples_zh:
   - "QJE 给了 R&R，帮我按编辑信件的优先级拆解意见并起草回复策略"
   - "这两份 QJE 审稿意见互相冲突，我该怎么取舍并写回复信？"
-examples_ar:
-  - "استخدم الرد على المحكمين في QJE لهذه المهمة"
-  - "ساعدني في تطبيق الرد على المحكمين في QJE على مشروعي الحالي"
 ---
 
 # Rebuttal & Revision (qje-rebuttal)

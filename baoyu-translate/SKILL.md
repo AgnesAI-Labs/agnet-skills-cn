@@ -1,7 +1,5 @@
 ---
 name: baoyu-translate
-description_ar: "يجب استخدام هذه المهارة عندما يطلب المستخدم «translate» أو «翻译» أو «精翻» أو «translate article» أو «translate to Chinese» أو «translate to English» أو «改成中文» أو «改成英文» أو «convert to Chinese» أو «localize» أو «本地化» أو «refined translation» أو «精细翻译» أو «proofread translation» أو «快速翻译» أو «快翻» أو «这篇文章翻译一下»، أو يقدم URL أو ملفًا بنية ترجمة. تدعم ثلاثة أوضاع (سريع/عادي/مُتقن) مع دعم مسرد مخصص."
-name_ar: "ترجمة baoyu"
 description: >-
   This skill should be used when the user asks to "translate", "翻译", "精翻",
   "translate article", "translate to Chinese", "translate to English", "改成中文",
@@ -13,15 +11,10 @@ description_zh: 中英互译，支持精翻
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 examples_zh:
   - 把这篇英文文章精翻成中文
   - 翻译这份文档，保持术语一致
   - 把这段中文翻译成地道的英文
-examples_ar:
-  - "ترجم هذه المقالة إلى الصينية"
-  - "ترجم هذا المستند مع الحفاظ على اتساق المصطلحات"
-  - "ترجم هذا إلى إنجليزية طبيعية"
 examples:
   - Translate this article into Chinese
   - Translate this doc keeping terminology consistent

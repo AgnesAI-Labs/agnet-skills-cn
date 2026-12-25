@@ -1,6 +1,5 @@
 ---
 name: sentence-transformers
-name_ar: "Sentence Transformers"
 description: >-
   Framework for state-of-the-art sentence, text, and image embeddings. Provides
   5000+ pre-trained models for semantic similarity, clustering, and retrieval.
@@ -13,7 +12,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - sentence transformers
   - embeddings
@@ -25,15 +23,11 @@ examples:
   - Use sentence transformers for this task
   - Help me apply sentence transformers to my current project
 name_zh: "Sentence Transformers 嵌入模型"
-description_ar: "إطار لتضمينات الجمل والنصوص والصور المتقدمة. يوفر أكثر من 5000 نموذج مُدرّب مسبقًا للتشابه الدلالي والتجميع والاسترجاع. يدعم النماذج متعددة اللغات والخاصة بالمجال والمتعددة الوسائط. يُستخدم لتوليد التضمينات لـ RAG أو البحث الدلالي أو مهام التشابه. الأفضل لتوليد التضمينات في الإنتاج."
 description_zh: >-
   基于 transformers 的 Python 句向量框架，提供 5000 多个预训练模型，用于生成句子、文本和图像嵌入，支持语义相似度、聚类、检索、RAG 和多语言场景。
 examples_zh:
   - "帮我用 Sentence Transformers 生成这批文档的向量，用于 RAG 检索"
   - "比较几个预训练模型在中文语义相似度任务上的效果"
-examples_ar:
-  - "استخدم Sentence Transformers لهذه المهمة"
-  - "ساعدني في تطبيق Sentence Transformers على مشروعي الحالي"
 ---
 
 # Sentence Transformers - State-of-the-Art Embeddings

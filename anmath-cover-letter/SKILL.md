@@ -1,6 +1,5 @@
 ---
 name: "anmath-cover-letter"
-name_ar: "رسالة غلاف Annals of Mathematics"
 description: >-
   Use when drafting the cover note to the editors for an Annals of Mathematics submission — concisely conveying the main result, its significance, scope fit, and any priority/overlap disclosures. Frames the submission; does not write the paper. Verify whether a cover letter is requested on the official submission page.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - anmath
   - cover
@@ -18,14 +16,10 @@ examples:
   - Use anmath cover letter for this task
   - Help me apply anmath cover letter to my current project
 name_zh: "《Annals of Mathematics》投稿信"
-description_ar: "يُستخدم عند صياغة الرسالة المرافقة للمحررين لتقديم مخطوطة إلى Annals of Mathematics — لنقل النتيجة الرئيسية وأهميتها وملاءمة النطاق وأي إفصاحات عن الأولوية/التداخل بإيجاز. يؤطر التقديم؛ ولا يكتب الورقة. تحقق مما إذا كانت الرسالة المرافقة مطلوبة في صفحة التقديم الرسمية."
 description_zh: "为 Annals of Mathematics 投稿起草给编辑的简短投稿信，凝练主结果、意义、与期刊范围的契合以及任何优先权或重叠披露；动笔前提醒核对官方页面是否要求投稿信及形式。"
 examples_zh:
   - "帮我把这篇 Annals of Mathematics 论文的主要结果和意义写成简短的编辑投稿信"
   - "我的论文已在 arXiv 预印，投稿信里该怎么披露优先权和重叠情况"
-examples_ar:
-  - "استخدم رسالة غلاف Annals of Mathematics لهذه المهمة"
-  - "ساعدني في تطبيق رسالة غلاف Annals of Mathematics على مشروعي الحالي"
 ---
 
 # Cover Letter to the Editors (anmath-cover-letter)

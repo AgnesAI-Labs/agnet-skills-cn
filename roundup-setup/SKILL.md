@@ -1,23 +1,17 @@
 ---
 name: roundup-setup
-name_ar: "إعداد الموجز"
 name_zh: "Roundup 配置"
-description_ar: "تعريف تفاعلي يتعرّف على أسلوب تواصلك وجماهيرك ومصادر بياناتك لضبط إحاطات حالة شخصية. الصق أمثلة من التحديثات التي تكتبها بالفعل، وأجب عن أسئلة قليلة، فيعاير roundup نفسه لتوافق سير عملك."
 description: Interactive onboarding that learns your communication style, audiences, and data sources to configure personalized status briefings. Paste in examples of updates you already write, answer a few questions, and roundup calibrates itself to your workflow.
 description_zh: "Roundup 的交互式引导：通过对话学习你的沟通风格、受众与数据源来配置个性化状态简报；粘贴你写过的更新示例并回答几个问题即可完成校准。首次配置 Roundup 时使用。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 examples:
   - "Set up my roundup configuration"
   - "Calibrate it to my writing style"
 examples_zh:
   - "配置一下我的 Roundup"
   - "按我的写作风格校准"
-examples_ar:
-  - "أعدّ ضبط إعدادات الموجز"
-  - "عايره على أسلوب كتابتي"
 author: GitHub
 version: 1.0.0
 tags:

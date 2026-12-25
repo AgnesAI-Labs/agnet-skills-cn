@@ -1,23 +1,17 @@
 ---
 name: knowledge-meeting-ingest
-name_ar: "استيعاب نصوص الاجتماعات"
 name_zh: "会议纪要摄取"
-description_ar: "استوعب نصوص الاجتماعات من أي مسجّل في Knowledge مع إثراء الحضور، وملاحظات المصدر، والقرارات والالتزامات المدعومة، والتحقق من الجوهر والتسلسل. المدخلات المقتصرة على الملخص ليست استيعابًا متحققًا منه للاجتماع."
 description: Ingest meeting transcripts from any recorder into Knowledge with attendee enrichment, source notes, supported decisions and commitments, and verification of substance and sequence. Summary-only input is not a verified meeting ingestion.
 description_zh: "把任意录音工具的会议转写摄取进 Knowledge：参会人实体更新、来源注记、决策与承诺的结构化条目，并对实质内容与时序做核验；仅凭摘要不算已核验的会议摄取。"
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 examples:
   - "Ingest this meeting transcript"
   - "Extract the decisions from our standup"
 examples_zh:
   - "把这份会议转写摄取进知识库"
   - "从站会记录里提取决策"
-examples_ar:
-  - "استوعب نص هذا الاجتماع"
-  - "استخرج القرارات من اجتماعنا اليومي"
 author: OpenClaw
 version: 1.0.0
 tags:

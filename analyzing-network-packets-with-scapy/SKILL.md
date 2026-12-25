@@ -1,6 +1,5 @@
 ---
 name: "analyzing-network-packets-with-scapy"
-name_ar: "تحليل حزم الشبكة بـ Scapy"
 description: >-
   Use Scapy to craft, send, sniff, and dissect TCP/UDP/ICMP/DNS packets, analyze pcap files, implement SYN scans, and detect anomalous traffic such as fragmented or malformed packets. Use when performing authorized network reconnaissance, protocol-level forensic analysis, or building traffic anomaly detection during security testing.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - network
   - packets
@@ -18,14 +16,10 @@ examples:
   - Use analyzing network packets with scapy for this task
   - Help me apply analyzing network packets with scapy to my current project
 name_zh: "Scapy 数据包分析与构造"
-description_ar: "يستخدم Scapy لإنشاء حزم TCP/UDP/ICMP/DNS وإرسالها والتقاطها وتحليلها، وتحليل ملفات pcap، وتنفيذ فحوصات SYN، واكتشاف الحركة الشاذة مثل الحزم المجزأة أو المشوهة. يُستخدم عند إجراء استطلاع شبكي مصرح به، أو تحليل جنائي على مستوى البروتوكول، أو بناء كشف شذوذ الحركة أثناء اختبار الأمن."
 description_zh: "用 Scapy 构造、发送、嗅探和解析 TCP/UDP/ICMP/DNS 数据包，分析 pcap 文件、实现 SYN 扫描，并检测异常分片或畸形报文等异常流量；适用于授权的网络侦察、协议级取证或流量异常检测。"
 examples_zh:
   - "用 Scapy 读这个 pcap，提取所有 DNS 查询和异常的畸形 TCP 包"
   - "帮我写段 Scapy 脚本做 SYN 扫描并抓回响应判断开放端口"
-examples_ar:
-  - "استخدم تحليل حزم الشبكة بـ Scapy لهذه المهمة"
-  - "ساعدني في تطبيق تحليل حزم الشبكة بـ Scapy على مشروعي الحالي"
 ---
 
 # Analyzing Network Packets with Scapy

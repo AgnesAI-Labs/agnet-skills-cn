@@ -1,23 +1,17 @@
 ---
 name: knowledge-automation
-name_ar: "أتمتة استيعاب المعرفة"
 name_zh: "知识摄取自动化"
-description_ar: "أنشئ أتمتات مجدولة لاستيعاب البيانات في Knowledge مع عامل مُتحقَّق منه، وصلاحية الخزنة الخاصة، وتشغيل مجدول متكامل من البداية إلى النهاية. استخدمه عندما يُطلب جدولة الاستيعاب المتكرر من أي مصدر أو إصلاحه."
 description: Create scheduled Knowledge ingestion automations with a verified worker, private-vault authority, and an end-to-end scheduled run. Use when asked to schedule or repair recurring ingestion from any source.
 description_zh: "创建带已验证 worker、私有 vault 授权与端到端定时运行的 Knowledge 摄取自动化：先盘点既有自动化再创建替换，确认来源、目标 vault、频率与时区。要定时或修复周期性知识摄取时使用。"
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 examples:
   - "Schedule daily ingestion from this source"
   - "Fix the broken knowledge automation"
 examples_zh:
   - "给这个来源配一个每日摄取计划"
   - "修一下坏掉的知识自动化"
-examples_ar:
-  - "جدولة استيعاب يومي من هذا المصدر"
-  - "إصلاح أتمتة المعرفة المعطلة"
 author: OpenClaw
 version: 1.0.0
 tags:

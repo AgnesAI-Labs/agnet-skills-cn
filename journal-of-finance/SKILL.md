@@ -1,6 +1,5 @@
 ---
 name: "journal-of-finance"
-name_ar: "دليل التقديم إلى مجلة التمويل (JF)"
 description: >-
   Use when targeting Journal of Finance (JF) or deciding whether a finance manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - finance
@@ -17,14 +15,10 @@ examples:
   - Use journal of finance for this task
   - Help me apply journal of finance to my current project
 name_zh: "《The Journal of Finance》期刊匹配"
-description_ar: "استخدم هذه المهارة عند استهداف مجلة التمويل (JF) أو عند تحديد ما إذا كانت مخطوطة في التمويل تناسب هذه المجلة. تضمّن ملاءمة المجلة، وصياغة الإطار، ومعيار المنهج والأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، ومبادئ الرفض المكتبي."
 description_zh: "评估金融学稿件是否够格投美国金融学会会刊 Journal of Finance（JF），覆盖资产定价、公司金融、银行与家庭金融，强调研究需对整个金融学界有广泛意义，并梳理该刊的框定策略与投稿前检查。"
 examples_zh:
   - "这篇公司金融论文够不够投 Journal of Finance 的分量？"
   - "投 JF 前帮我判断贡献是否对整个金融学界有意义"
-examples_ar:
-  - "استخدم دليل التقديم إلى مجلة التمويل (JF) لهذه المهمة"
-  - "ساعدني في تطبيق دليل التقديم إلى مجلة التمويل (JF) على مشروعي الحالي"
 ---
 
 # Journal of Finance (journal-of-finance)

@@ -1,6 +1,5 @@
 ---
 name: pptx-deck-context
-name_ar: "سياق عرض PPTX"
 description: >-
   Use when preparing the narrative, sources, and design context for a new
   editable PPTX deck.
@@ -10,7 +9,6 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - pptx
   - deck
@@ -19,15 +17,11 @@ examples:
   - Use pptx deck context for this task
   - Help me apply pptx deck context to my current project
 name_zh: "PPTX 演示文稿叙事规划"
-description_ar: "يُستخدم عند إعداد السرد والمصادر وسياق التصميم لعرض PPTX جديد قابل للتحرير."
 description_zh: >-
   在生成可编辑 PPTX 之前准备业务叙事、来源脉络和设计约束，确认受众、决策目标、页数、语言、素材来源和品牌要求，并选定叙事框架。
 examples_zh:
   - "帮我为这份新演示文稿确定受众、叙事框架和每页的核心信息"
   - "准备一份面向投资人的 PPT 叙事大纲，用 SCQA 框架梳理来源和结构"
-examples_ar:
-  - "استخدم سياق عرض PPTX لهذه المهمة"
-  - "ساعدني في تطبيق سياق عرض PPTX على مشروعي الحالي"
 ---
 
 # PPTX Deck Context

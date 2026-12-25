@@ -1,6 +1,5 @@
 ---
 name: qdrant-vector-search
-name_ar: "البحث المتجهي في Qdrant"
 description: >-
   High-performance vector similarity search engine for RAG and semantic search.
   Use when building production RAG systems requiring fast nearest neighbor
@@ -12,7 +11,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - rag
   - vector search
@@ -24,15 +22,11 @@ examples:
   - Use qdrant vector search for this task
   - Help me apply qdrant vector search to my current project
 name_zh: "Qdrant 向量检索"
-description_ar: "محرك بحث عالي الأداء لتشابه المتجهات لـ RAG والبحث الدلالي. استخدمها عند بناء أنظمة RAG إنتاجية تتطلب بحثاً سريعاً عن أقرب الجيران أو بحثاً هجيناً مع التصفية أو تخزيناً متجهاً قابلاً للتوسع بأداء مدعوم بـ Rust."
 description_zh: >-
   使用 Qdrant 高性能向量数据库构建 RAG 和语义搜索系统，支持近邻检索、带元数据过滤的混合搜索、多向量存储、量化和分布式扩展。
 examples_zh:
   - "用 Qdrant 建一个向量集合，存论文摘要并支持带元数据过滤的混合检索"
   - "帮我用 Qdrant 和 sentence-transformers 搭建一个 RAG 检索层"
-examples_ar:
-  - "استخدم البحث المتجهي في Qdrant لهذه المهمة"
-  - "ساعدني في تطبيق البحث المتجهي في Qdrant على مشروعي الحالي"
 ---
 
 # Qdrant - Vector Similarity Search Engine

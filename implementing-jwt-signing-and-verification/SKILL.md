@@ -1,6 +1,5 @@
 ---
 name: "implementing-jwt-signing-and-verification"
-name_ar: "توقيع JWT والتحقق منه"
 description: >-
   Implements secure JWT (RFC 7519) signing and verification using HMAC-SHA256, RSA-PSS, ES256, and EdDSA, including token expiration, claims validation, and defenses against algorithm-confusion, none-algorithm, and key-injection attacks. Use when adding or hardening JWT-based authentication/authorization, or when auditing token verification code for common JWT vulnerabilities.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - jwt
   - signing
@@ -18,14 +16,10 @@ examples:
   - Use implementing jwt signing and verification for this task
   - Help me apply implementing jwt signing and verification to my current project
 name_zh: "JWT 签名与验证"
-description_ar: "ينفذ توقيع والتحقق الآمنين من JWT (RFC 7519) باستخدام HMAC-SHA256 وRSA-PSS وES256 وEdDSA، بما في ذلك انتهاء الرموز والتحقق من المطالبات والدفاعات ضد هجمات التباس الخوارزمية وخوارزمية none وحقن المفاتيح. يُستخدم عند إضافة أو تقوية المصادقة/التفويض القائم على JWT، أو عند تدقيق شيفرة التحقق من الرموز بحثًا عن ثغرات JWT الشائعة."
 description_zh: "按 RFC 7519 实现安全的 JWT 签发与验签，支持 HMAC-SHA256、RSA-PSS、ES256 和 EdDSA，覆盖过期时间、声明校验以及防御算法混淆、none 算法和密钥注入攻击。"
 examples_zh:
   - "审查我们的 JWT 验证代码，看有没有接受 alg=none 或算法混淆的漏洞"
   - "用 RS256 签发并验证 JWT，加上过期校验和 kid 轮换密钥"
-examples_ar:
-  - "استخدم توقيع JWT والتحقق منه لهذه المهمة"
-  - "ساعدني في تطبيق توقيع JWT والتحقق منه على مشروعي الحالي"
 ---
 # Implementing JWT Signing and Verification
 

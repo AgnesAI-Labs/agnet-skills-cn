@@ -1,6 +1,5 @@
 ---
 name: "mind-conceptual-analysis-and-method"
-name_ar: "التحليل المفاهيمي والمنهج في Mind"
 description: >-
   Use when sharpening the concepts, distinctions, and method of a Mind article — defining key terms precisely, drawing distinctions, deploying thought experiments, and choosing the right philosophical method. Analytic philosophy lives or dies on conceptual precision and parsimony. Tightens the conceptual machinery; it does not settle the substantive question for you.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - mind
   - conceptual
@@ -19,14 +17,10 @@ examples:
   - Use mind conceptual analysis and method for this task
   - Help me apply mind conceptual analysis and method to my current project
 name_zh: "《Mind》概念分析与方法"
-description_ar: "استخدمه عند شحذ مفاهيم مقال في Mind وتمييزاته ومنهجه — تعريف المصطلحات المفتاحية بدقة، ووضع التمييزات، واستخدام التجارب الذهنية، واختيار المنهج الفلسفي المناسب. الفلسفة التحليلية تحيا أو تموت بالدقة المفاهيمية والاقتصاد. يشدد الآلة المفاهيمية؛ ولا يحسم السؤال الجوهري عنك."
 description_zh: "打磨 Mind 稿件的核心概念、区分与方法，精确定义关键术语、划定概念边界、运用思想实验并选择适合问题的哲学方法，让分析哲学论证建立在可靠的词项上；只收紧概念工具，不代你判定实质问题。"
 examples_zh:
   - "帮我检查这篇 Mind 论文里关键术语有没有前后偷换含义"
   - "这个心灵哲学问题该用思想实验还是概念分析，帮我选方法"
-examples_ar:
-  - "استخدم التحليل المفاهيمي والمنهج في Mind لهذه المهمة"
-  - "ساعدني في تطبيق التحليل المفاهيمي والمنهج في Mind على مشروعي الحالي"
 ---
 
 # Conceptual Analysis & Method (mind-conceptual-analysis-and-method)

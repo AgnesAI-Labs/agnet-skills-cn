@@ -1,6 +1,5 @@
 ---
 name: "uai-submission"
-name_ar: "تقديم UAI"
 description: >-
   Use when auditing a UAI submission for OpenReview readiness, covering the February paper deadline, the 8-page main part with unlimited appendices in one PDF, the 15 MB file cap, the optional 50 MB supplementary ZIP, double-blind rules, the reviewer-volunteer agreement, dual-submission checks, and desk-reject triage before upload.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - uai
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use uai submission for this task
   - Help me apply uai submission to my current project
 name_zh: "UAI 投稿检查"
-description_ar: "يُستخدم عند تدقيق تقديم UAI لجهوزيته في OpenReview، بما يشمل موعد فبراير للورقة والجزء الرئيسي ذا الصفحات الثماني مع ملاحق غير محدودة في ملف PDF واحد وحد الملف 15 ميغابايت وملف ZIP التكميلي الاختياري بحجم 50 ميغابايت وقواعد المراجعة المزدوجة الإخفاء واتفاقية المراجع المتطوع وفحوص التقديم المزدوج وفرز الرفض الإداري قبل الرفع."
 description_zh: "上传 UAI OpenReview 之前做投稿审计：二月截稿、正文 8 页但附录不限且须放在同一个 PDF、15 MB 文件上限、可选 50 MB 补充 ZIP、双盲规则、审稿志愿者协议、重复投稿检查和桌拒风险。"
 examples_zh:
   - "UAI 截稿前帮我核对单 PDF 页数、文件大小和双盲要求"
   - "我的 UAI 补充材料 ZIP 有 60 MB，该怎么拆分或压缩才符合投稿规定？"
-examples_ar:
-  - "استخدم تقديم UAI لهذه المهمة"
-  - "ساعدني في تطبيق تقديم UAI على مشروعي الحالي"
 ---
 
 # UAI Submission

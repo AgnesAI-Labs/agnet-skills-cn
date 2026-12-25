@@ -1,6 +1,5 @@
 ---
 name: "lancet-rebuttal"
-name_ar: "الرد على محكّمي The Lancet"
 description: >-
   Use after Lancet reviews arrive (including the statistical reviewer and the editor's letter) to triage the decision, answer statistical and clinical comments, and draft a point-by-point response that quotes the reviewer, gives evidence, quotes the revised manuscript text, and keeps causal language cautious. Do not run before the main text is actually revised.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - lancet
   - rebuttal
@@ -17,14 +15,10 @@ examples:
   - Use lancet rebuttal for this task
   - Help me apply lancet rebuttal to my current project
 name_zh: "《The Lancet》审稿回复"
-description_ar: "استخدم هذه المهارة بعد وصول مراجعات The Lancet (بما فيها المحكّم الإحصائي ورسالة المحرر) لفرز القرار والرد على التعليقات الإحصائية والسريرية وصياغة رد نقطة بنقطة يستشهد بالمحكّم ويقدّم الأدلة ويقتبس نص المخطوطة المراجَعة ويبقي اللغة السببية حذرة. لا تشغّلها قبل أن يُراجَع النص الرئيسي فعلياً."
 description_zh: "收到《The Lancet》审稿意见后梳理决定类型，先读编辑来信中强调和否决的事项，再回应统计学与临床审稿人的逐条意见，起草引用审稿原话、给出证据并摘录修改后正文的逐点回复，保持因果表述谨慎。"
 examples_zh:
   - "柳叶刀给了大修，帮我先拆解编辑信里哪些是必须解决的"
   - "帮我写一封逐条回应统计审稿人意见的 rebuttal，并引用修改后的原文"
-examples_ar:
-  - "استخدم الرد على محكّمي The Lancet لهذه المهمة"
-  - "ساعدني في تطبيق الرد على محكّمي The Lancet على مشروعي الحالي"
 ---
 
 # Reviewer Rebuttal (lancet-rebuttal)

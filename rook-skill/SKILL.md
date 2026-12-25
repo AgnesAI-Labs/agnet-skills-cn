@@ -1,6 +1,5 @@
 ---
 name: rook-skill
-name_ar: "Rook"
 description: >-
   Use rook to test, evaluate, red-team or regression-check an AI agent the user
   owns, or to interpret saved Rook results. Does not apply to ordinary unit
@@ -11,7 +10,6 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - rook
   - skill
@@ -19,15 +17,11 @@ examples:
   - Use rook skill for this task
   - Help me apply rook skill to my current project
 name_zh: "Rook 智能体评测"
-description_ar: "استخدم rook لاختبار وكيل ذكاء اصطناعي يملكه المستخدم أو تقييمه أو اختباره بفريق أحمر أو فحص انحداره، أو لتفسير نتائج Rook المحفوظة. لا ينطبق على اختبارات الوحدة العادية، أو أتمتة المتصفح، أو فحوص واجهة الويب التي لا يوجد فيها وكيل ذكاء اصطناعي تحت الاختبار."
 description_zh: >-
   用 Rook 对自有 AI 智能体进行测试、评估、红队对抗或回归检查，也能解读已保存的 Rook 结果；不适用于普通单元测试或无智能体被测的浏览器自动化。
 examples_zh:
   - "用 Rook 帮我给这个客服智能体生成测试场景并跑一轮评估"
   - "分析这份保存的 Rook 评测结果，总结主要失败原因"
-examples_ar:
-  - "استخدم Rook لهذه المهمة"
-  - "ساعدني في تطبيق Rook على مشروعي الحالي"
 ---
 
 # Test agents with Rook

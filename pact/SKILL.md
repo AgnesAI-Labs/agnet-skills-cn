@@ -1,6 +1,5 @@
 ---
 name: pact
-name_ar: "Pact"
 description: >-
   Sets up consumer-driven contract testing with Pact JS: a consumer test that
   writes a pact file, a provider verification that replays it, and a Pact Broker
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - contract-testing
   - pact
@@ -25,15 +23,11 @@ examples:
   - Use pact for this task
   - Help me apply pact to my current project
 name_zh: "Pact 契约测试"
-description_ar: "يعدّ اختبار العقود المدفوع بالمستهلك باستخدام Pact JS: اختبار مستهلك يكتب ملف pact، وتحقق من المزود يعيد تشغيله، وPact Broker أو PactFlow مع can-i-deploy في CI. استخدمه عندما يذكر المستخدم «pact» أو «contract testing» أو «consumer-driven contracts» أو «provider verification» أو «can-i-deploy» أو «Pact Broker»، أو يريد منع خدمتين من إفساد بعضهما دون اختبارات شاملة."
 description_zh: >-
   使用 Pact JS 搭建消费者驱动的契约测试，包括写入 pact 文件的消费者测试、回放验证的提供方测试，以及用 Pact Broker 或 PactFlow 配合 can-i-deploy 在 CI 中控制部署。
 examples_zh:
   - "帮我在订单服务和支付服务之间搭一套 Pact 契约测试"
   - "在 CI 里配置 Pact Broker 和 can-i-deploy，防止提供方改字段后破坏调用方"
-examples_ar:
-  - "استخدم Pact لهذه المهمة"
-  - "ساعدني في تطبيق Pact على مشروعي الحالي"
 ---
 
 # Pact Contract Testing (Pact JS)

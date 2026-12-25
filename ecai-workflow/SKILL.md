@@ -1,6 +1,5 @@
 ---
 name: "ecai-workflow"
-name_ar: "سير عمل ECAI"
 description: >-
   Use to plan an ECAI campaign end to end — run the single-round year backward from the paper deadline through the abstract/registration step, summary-reject phase, rebuttal window, notification, and the open-access camera-ready, adapting to whether the edition is a standalone ECAI (FAIA/PAIS) or the joint IJCAI-ECAI 2026.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ecai
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use ecai workflow for this task
   - Help me apply ecai workflow to my current project
 name_zh: "ECAI 项目流程"
-description_ar: "استخدمها لتخطيط حملة ECAI من البداية إلى النهاية — شغّل السنة ذات الجولة الواحدة عكسيًا من موعد الورقة عبر خطوة الملخص/التسجيل، ومرحلة الرفض الملخّص، ونافذة الرد، والإشعار، والنسخة النهائية مفتوحة الوصول، مع التكيّف مع كون الدورة ECAI مستقلة (FAIA/PAIS) أو IJCAI-ECAI 2026 المشتركة."
 description_zh: "从论文截稿倒排整个 ECAI 投稿周期：包括摘要注册、summary-reject 初筛、审稿回复窗口、录用通知和开放获取最终版，并区分独立 ECAI（FAIA/PAIS）与 IJCAI-ECAI 2026 联合会议两种流程。"
 examples_zh:
   - "帮我从 ECAI 的全文截稿日倒排一份完整投稿计划，包括摘要截止和 rebuttal 时间"
   - "ECAI 2026 和往届独立 ECAI 的流程有什么不同？按这个差异给我排一下项目时间线"
-examples_ar:
-  - "استخدم سير عمل ECAI لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل ECAI على مشروعي الحالي"
 ---
 
 # ECAI Workflow

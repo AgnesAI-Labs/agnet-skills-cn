@@ -1,6 +1,5 @@
 ---
 name: "icdt-camera-ready"
-name_ar: "نسخة ICDT النهائية"
 description: >-
   Use when preparing the final LIPIcs camera-ready for an accepted ICDT (International Conference on Database Theory) paper — the lipics-v2021 final document, mandatory ACM CCS concepts and keywords, author ORCIDs, de-anonymization, complete proofs and the full-version link, CC-BY licensing, and passing the Dagstuhl/DROPS production checks that mint the DOI.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - icdt
   - camera
@@ -18,14 +16,10 @@ examples:
   - Use icdt camera ready for this task
   - Help me apply icdt camera ready to my current project
 name_zh: "ICDT 最终版准备"
-description_ar: "استخدمه عند إعداد نسخة LIPIcs النهائية لورقة مقبولة في ICDT (International Conference on Database Theory) — مستند lipics-v2021 النهائي، ومفاهيم ACM CCS والكلمات المفتاحية الإلزامية، وORCIDs المؤلفين، وإزالة التعمية، والأدلة الكاملة ورابط النسخة الكاملة، وترخيص CC-BY، واجتياز فحوص إنتاج Dagstuhl/DROPS التي تصك DOI."
 description_zh: "为录用的 ICDT 论文准备 LIPIcs 最终版：使用 lipics-v2021 模板、补齐强制 ACM CCS 概念与关键词、作者 ORCID、解除匿名、保留完整证明与完整版链接、采用 CC-BY 许可，并通过 Dagstuhl/DROPS 的出版检查以生成 DOI。"
 examples_zh:
   - "ICDT 录用了，帮我按 lipics-v2021 模板检查最终版和 ORCID 等元数据"
   - "ICDT camera-ready 需要解除匿名并补全证明，帮我列一个检查清单"
-examples_ar:
-  - "استخدم نسخة ICDT النهائية لهذه المهمة"
-  - "ساعدني في تطبيق نسخة ICDT النهائية على مشروعي الحالي"
 ---
 
 # ICDT Camera-Ready

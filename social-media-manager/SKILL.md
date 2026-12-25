@@ -1,6 +1,5 @@
 ---
 name: social-media-manager
-name_ar: "مدير وسائل التواصل الاجتماعي"
 description: >-
   Plan social media: strategy, content calendar, community management, follower
   growth. Use whenever the user asks what to post and when, or how to grow
@@ -11,7 +10,6 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - social
   - media
@@ -20,15 +18,11 @@ examples:
   - Use social media manager for this task
   - Help me apply social media manager to my current project
 name_zh: "社媒运营规划"
-description_ar: "خطّط لوسائل التواصل الاجتماعي: الاستراتيجية، وتقويم المحتوى، وإدارة المجتمع، ونمو المتابعين. استخدمه كلما سأل المستخدم عمّا ينشره ومتى، أو كيف يزيد المتابعين. للمنشورات المفردة: social-content."
 description_zh: >-
   制定社交媒体运营策略、内容日历、社区管理和涨粉计划，覆盖从零搭建、审计优化和规模化三种模式，帮助把社媒流量转化为业务结果。
 examples_zh:
   - "帮我制定下个月的社媒内容日历，目标是给产品官网引流"
   - "账号涨粉停滞了，帮我做一次现状审计并给出增长策略"
-examples_ar:
-  - "استخدم مدير وسائل التواصل الاجتماعي لهذه المهمة"
-  - "ساعدني في تطبيق مدير وسائل التواصل الاجتماعي على مشروعي الحالي"
 ---
 
 # Social Media Manager

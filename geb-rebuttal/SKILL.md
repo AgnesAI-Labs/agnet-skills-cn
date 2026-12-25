@@ -1,6 +1,5 @@
 ---
 name: "geb-rebuttal"
-name_ar: "الرد على المراجعين في GEB"
 description: >-
   Use after a Games and Economic Behavior revise-and-resubmit to organize responses on theory novelty, equilibrium/proof details, experiments, simulations, Editor-in-Charge priorities, and Elsevier revision files.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - geb
   - rebuttal
@@ -17,14 +15,10 @@ examples:
   - Use geb rebuttal for this task
   - Help me apply geb rebuttal to my current project
 name_zh: "《Games and Economic Behavior》审稿回复"
-description_ar: "يُستخدم بعد قرار التنقيح وإعادة التقديم في Games and Economic Behavior لتنظيم الردود حول حداثة النظرية وتفاصيل التوازن/البراهين والتجارب والمحاكاة وأولويات المحرر المسؤول وملفات التنقيح لدى Elsevier."
 description_zh: "在 Games and Economic Behavior 返修时按理论正确性、新意与定位、实验数值证据、负责编辑关注点和 Elsevier 修改文件要求组织逐条回复，兼顾审稿人的博弈论专业质疑。"
 examples_zh:
   - "GEB 返修意见质疑我的均衡选择，帮我起草逐条回复"
   - "帮我把 Games and Economic Behavior 的 R&R 整理成回复信和修改清单"
-examples_ar:
-  - "استخدم الرد على المراجعين في GEB لهذه المهمة"
-  - "ساعدني في تطبيق الرد على المراجعين في GEB على مشروعي الحالي"
 ---
 
 # R&R Rebuttal (geb-rebuttal)

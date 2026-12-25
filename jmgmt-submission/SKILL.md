@@ -1,6 +1,5 @@
 ---
 name: "jmgmt-submission"
-name_ar: "التقديم — JOM"
 description: >-
   Use when running the final pre-submission preflight for the Journal of Management (JOM) via SAGE/ScholarOne — the 50-page limit, 15-word title, 250-word abstract, masked review, the anonymized data transparency table, the JOM Style Guide, the no-stars reporting rule, the AI-use disclosure, and required declarations. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jmgmt
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use jmgmt submission for this task
   - Help me apply jmgmt submission to my current project
 name_zh: "《Journal of Management》投稿检查"
-description_ar: "استخدمها عند إجراء الفحص النهائي قبل التقديم إلى Journal of Management (JOM) عبر SAGE/ScholarOne — حد 50 صفحة، وعنوان من 15 كلمة، وملخص من 250 كلمة، والمراجعة المخفية، وجدول شفافية البيانات المجهول، ودليل أسلوب JOM، وقاعدة التقرير بلا نجمات، وإفصاح استخدام الذكاء الاصطناعي، والإقرارات المطلوبة. فحوصات نهائية؛ ولا تصوغ المحتوى."
 description_zh: "在通过 SAGE/ScholarOne 提交《Journal of Management》（Journal of Management，JOM）稿件前预检：50 页总页数限制、15 词以内的标题、250 词摘要、匿名评审要求、去标识化的数据透明表、JOM 格式指南、不用星号报告显著度、AI 使用披露与必备声明。"
 examples_zh:
   - "明天提交 JOM，帮我检查标题、摘要和 50 页限制是否达标"
   - "JOM 投稿的匿名数据透明表和 AI 使用披露声明该怎么填？"
-examples_ar:
-  - "استخدم التقديم — JOM لهذه المهمة"
-  - "ساعدني في تطبيق التقديم — JOM على مشروعي الحالي"
 ---
 
 # Submission Preflight (jmgmt-submission)

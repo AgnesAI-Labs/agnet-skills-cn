@@ -1,6 +1,5 @@
 ---
 name: "amj-workflow"
-name_ar: "سير عمل AMJ"
 description: >-
   Use when deciding which amj-* sub-skill to invoke next, or when sequencing manuscript work from topic selection through rebuttal for an Academy of Management Journal (AMJ) manuscript. Routes — it does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - amj
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use amj workflow for this task
   - Help me apply amj workflow to my current project
 name_zh: "《Academy of Management Journal》投稿流程"
-description_ar: "يُستخدم عند تقرير أي مهارة فرعية amj-* تستدعيها تاليًا، أو عند تسلسل عمل المخطوطة من اختيار الموضوع حتى الرد لمخطوطة Academy of Management Journal (AMJ). يوجّه — ولا يستبدل — المهارات المتخصصة."
 description_zh: "AMJ 稿件写作的总路由，按从选题、理论、文献、方法、数据分析到贡献、图表、写作、投稿和回复的阶段，告诉你当前该调用哪个 amj-* 子技能。"
 examples_zh:
   - "我要投 AMJ，现在有数据有初稿，接下来按什么顺序推进各项准备"
   - "AMJ 投稿卡在方法部分，下一步该用哪个子技能"
-examples_ar:
-  - "استخدم سير عمل AMJ لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل AMJ على مشروعي الحالي"
 ---
 
 # Academy of Management Journal Workflow (amj-workflow)

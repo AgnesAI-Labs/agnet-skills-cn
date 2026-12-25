@@ -1,6 +1,5 @@
 ---
 name: "conducting-social-engineering-pretext-call"
-name_ar: "مكالمة الاحتيال في الهندسة الاجتماعية"
 description: >-
   Plan and execute authorized vishing (voice phishing) pretext calls to assess employee susceptibility to social engineering and evaluate security awareness controls.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - social
   - engineering
@@ -19,14 +17,10 @@ examples:
   - Use conducting social engineering pretext call for this task
   - Help me apply conducting social engineering pretext call to my current project
 name_zh: "社会工程话术电话测试"
-description_ar: "خطّط ونفّذ مكالمات pretext مصرح بها للتصيد الصوتي (vishing) لتقييم قابلية الموظفين للهندسة الاجتماعية وتقييم ضوابط الوعي الأمني."
 description_zh: "规划并执行授权的语音钓鱼（vishing）pretext 电话，模拟权威身份诱导目标透露信息或执行操作，检验员工是否遵守身份核验流程及安全意识培训效果。"
 examples_zh:
   - "帮我写几个 vishing 话术场景，测试客服是否会按流程核实来电人身份"
   - "设计一次授权 pretext 电话演练，评估财务人员对假冒 IT 支持的警觉度"
-examples_ar:
-  - "استخدم مكالمة الاحتيال في الهندسة الاجتماعية لهذه المهمة"
-  - "ساعدني في تطبيق مكالمة الاحتيال في الهندسة الاجتماعية على مشروعي الحالي"
 ---
 
 # Conducting Social Engineering Pretext Call

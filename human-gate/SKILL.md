@@ -1,6 +1,5 @@
 ---
 name: human-gate
-name_ar: "بوابة الموافقة البشرية"
 description: >-
   Use before shipping anything that needs human sign-off (a plan, spec, report,
   page, migration or irreversible action). Builds a review page with
@@ -12,7 +11,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - human
   - gate
@@ -20,15 +18,11 @@ examples:
   - Use human gate for this task
   - Help me apply human gate to my current project
 name_zh: "人工审核门禁"
-description_ar: "استخدمه قبل تسليم أي شيء يحتاج موافقة بشرية (خطة أو مواصفات أو تقرير أو صفحة أو ترحيل أو إجراء لا رجعة فيه). يبني صفحة مراجعة بـ review_page_builder.py ويشغّل human_gate.py، الذي يرفض الإغلاق مع عائق مفتوح أو دون مراجع مسمّى."
 description_zh: >-
   在发布需要人工签字的方案、规格、报告、页面或迁移之前，生成带批注锚点的评审页面并运行门禁脚本，若仍有未关闭的阻塞项或未指定审核人则拒绝放行。
 examples_zh:
   - "这份上线方案准备发给团队评审，帮我生成审核页面并确认审核人已指定"
   - "发布前跑一遍人工门禁，检查评审意见里的阻塞项是否都关闭了"
-examples_ar:
-  - "استخدم بوابة الموافقة البشرية لهذه المهمة"
-  - "ساعدني في تطبيق بوابة الموافقة البشرية على مشروعي الحالي"
 ---
 
 # Human Gate

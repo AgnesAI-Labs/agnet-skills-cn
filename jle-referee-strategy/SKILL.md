@@ -1,6 +1,5 @@
 ---
 name: "jle-referee-strategy"
-name_ar: "استراتيجية المحكمين — JLE"
 description: >-
   Use when anticipating the objections a law-and-economics referee at The Journal of Law and Economics (JLE) will raise, so a manuscript pre-empts them before submission or addresses them in revision. Plans the defense around JLE's single-blind process; it does not draft the response letter (jle-rebuttal) or run the submission preflight (jle-submission).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jle
   - referee
@@ -18,14 +16,10 @@ examples:
   - Use jle referee strategy for this task
   - Help me apply jle referee strategy to my current project
 name_zh: "《The Journal of Law and Economics》审稿人策略"
-description_ar: "استخدمها عند توقع اعتراضات محكم القانون والاقتصاد في The Journal of Law and Economics (JLE)، بحيث تستبقها المخطوطة قبل التقديم أو تعالجها في المراجعة. تخطط للدفاع حول عملية JLE أحادية السرية؛ ولا تصوغ خطاب الرد (jle-rebuttal) ولا تجري فحص التقديم (jle-submission)."
 description_zh: "以 JLE 法经济学审稿人的视角预判可能的质疑并提前设防，围绕 JLE 的单盲评审机制规划哪些稳健性检验现在做、哪些留到返修。"
 examples_zh:
   - "按 JLE 单盲审稿的特点，帮我模拟审稿人最可能攻击哪些法律识别环节"
   - "我拿不准哪些稳健性检验趁投稿前做、哪些留到返修，帮我按 JLE 审稿人视角排一下"
-examples_ar:
-  - "استخدم استراتيجية المحكمين — JLE لهذه المهمة"
-  - "ساعدني في تطبيق استراتيجية المحكمين — JLE على مشروعي الحالي"
 ---
 
 # Referee Strategy (jle-referee-strategy)

@@ -1,6 +1,5 @@
 ---
 name: flaky-test-fixes-skill
-name_ar: "إصلاح الاختبارات المتقطعة"
 description: >-
   A diagnosis-first procedure for flaky tests in any UI or integration suite
   (Playwright, Selenium, Cypress, WebdriverIO, Jest, pytest): reproduce and
@@ -15,7 +14,6 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - flaky
   - test
@@ -25,15 +23,11 @@ examples:
   - Use flaky test fixes skill for this task
   - Help me apply flaky test fixes skill to my current project
 name_zh: "不稳定测试诊断修复"
-description_ar: "إجراء يشخّص أولًا الاختبارات المتقطعة في أي مجموعة واجهة مستخدم أو تكامل (Playwright، Selenium، Cypress، WebdriverIO، Jest، pytest): أعد الإنتاج وقِس، وصنّف السبب، وأصلح السبب، وأثبت الإصلاح. يُستخدم عندما يفشل اختبار بشكل متقطع أو ينجح بإعادة المحاولة أو يفشل فقط في CI أو فقط بالتوازي أو فقط في المجموعة الكاملة، أو عندما يقول المستخدم «متقطع» أو «غير منتظم» أو «يعمل على جهازي» أو «اعزل هذا الاختبار» أو يطلب إضافة إعادة محاولة أو انتظار أو مهلة أطول."
 description_zh: >-
   面向任意 UI 或集成测试套件（Playwright、Selenium、Cypress、Jest、pytest 等）的不稳定测试诊断流程：先复现并量化失败率，再分类根因、修复根因并证明修复有效，避免靠加重试或延长超时掩盖问题。
 examples_zh:
   - "这个用例重试就过，帮我找出真正的不稳定原因"
   - "有个测试只在并行跑全量套件时才挂，该怎么诊断"
-examples_ar:
-  - "استخدم إصلاح الاختبارات المتقطعة لهذه المهمة"
-  - "ساعدني في تطبيق إصلاح الاختبارات المتقطعة على مشروعي الحالي"
 ---
 
 # Flaky test fixes

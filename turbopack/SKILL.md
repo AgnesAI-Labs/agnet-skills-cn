@@ -1,6 +1,5 @@
 ---
 name: turbopack
-name_ar: "Turbopack للمُجمِّع التزايدي"
 description: >-
   Turbopack is the Rust-based incremental bundler built into Next.js, the
   default for next dev and next build since Next.js 16. Use when someone asks to
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - bundler
   - rust
@@ -24,15 +22,11 @@ examples:
   - Use turbopack for this task
   - Help me apply turbopack to my current project
 name_zh: "Turbopack 打包器"
-description_ar: "Turbopack هو المُجمِّع التزايدي المبني على Rust والمدمج في Next.js، وهو الافتراضي لـ next dev وnext build منذ Next.js 16. يُستخدم عندما يطلب أحدهم تهيئة Turbopack، أو ترحيل إعداد webpack أو المُحمِّلات إلى خيار turbopack في next.config، أو إصلاح خطأ بناء Turbopack، أو العودة إلى webpack باستخدام --webpack."
 description_zh: >-
   Turbopack 是 Next.js 内置的 Rust 增量打包器，自 Next.js 16 起成为 next dev 和 next build 的默认选项；技能涵盖配置 turbopack 选项、从 webpack 配置和 loader 迁移、排查构建错误以及用 --webpack 切回。
 examples_zh:
   - "把项目里的 webpack loader 迁移到 next.config 的 turbopack 配置"
   - "Turbopack 构建时报了个不支持的 webpack 特性，帮我排查或切回 webpack"
-examples_ar:
-  - "استخدم Turbopack للمُجمِّع التزايدي لهذه المهمة"
-  - "ساعدني في تطبيق Turbopack للمُجمِّع التزايدي على مشروعي الحالي"
 ---
 
 # Turbopack — Rust-Powered Bundler for Next.js

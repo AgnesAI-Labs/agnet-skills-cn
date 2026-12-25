@@ -1,6 +1,5 @@
 ---
 name: "mobisys-workflow"
-name_ar: "سير عمل MobiSys"
 description: >-
   Use when planning a MobiSys project timeline backward from the single early-December paper deadline through registration, two-round review with an early-reject cut, the rebuttal, notification, artifact evaluation, camera-ready, and the June conference — with device-experiment lead time built in and the one-deadline-per-year risk made explicit.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - mobisys
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use mobisys workflow for this task
   - Help me apply mobisys workflow to my current project
 name_zh: "MobiSys 项目流程"
-description_ar: "استخدمه عند تخطيط الجدول الزمني لمشروع MobiSys عكسيًا من موعد الورقة الواحد في أوائل ديسمبر عبر التسجيل والمراجعة ذات الجولتين مع قطع الرفض المبكر والرد والإشعار وتقييم القطع الأثرية والنسخة النهائية ومؤتمر يونيو — مع بناء وقت استباقي لتجارب الأجهزة وإبراز خطر الموعد الواحد سنويًا."
 description_zh: "以 MobiSys 唯一一次十二月初截稿为终点倒排项目时间线：从摘要注册、两轮评审与 early-reject 截断、审稿回复、通知、产物评估、camera-ready 到六月会议，并给设备实验留出提前量、明确一年只此一次截稿的风险。"
 examples_zh:
   - "帮我按 MobiSys 的日程从 12 月截稿倒推一份含设备实验的项目计划"
   - "MobiSys 的 timeline 里 artifact evaluation 和 camera-ready 怎么衔接？"
-examples_ar:
-  - "استخدم سير عمل MobiSys لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل MobiSys على مشروعي الحالي"
 ---
 
 # MobiSys Workflow

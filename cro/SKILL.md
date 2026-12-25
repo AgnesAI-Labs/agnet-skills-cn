@@ -1,23 +1,17 @@
 ---
 name: cro
-name_ar: "CRO"
 name_zh: "转化率优化"
-description_ar: "عندما يريد المستخدم تحويلات أكثر من صفحة أو نموذج، أو يسأل لماذا لا تتحول صفحة، أو ماذا يغيّر أولاً، أو ما إذا كان يضيف أو يحذف حقلاً أو عنصراً: صفحات الهبوط والتسعير، أو نماذج العملاء المحتملين، أو رابط URL مشترك للحصول على تغذية راجعة. لتدفقات التسجيل، انظر signup. للتنشيط، انظر onboarding. للنوافذ المنبثقة، انظر popups. لتشغيل الاختبار، انظر ab-testing."
 description: "When the user wants more conversions from a page or form, or asks why a page isn't converting, what to change first, or whether to add or remove a field or element: landing and pricing pages, lead forms, or a URL shared for feedback. For signup flows, see signup. For activation, see onboarding. For popups, see popups. For running the test, see ab-testing."
 description_zh: "分析页面和表单给出可行动的转化率优化建议：落地页、定价页、线索表单，或直接发 URL 请人反馈；回答该先改什么、字段该不该增删。做 CRO 时使用；跑测试走 ab-testing。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 examples:
   - "Why isn't this landing page converting?"
   - "Should we remove the phone field?"
 examples_zh:
   - "这个落地页为什么不转化？"
   - "手机号这个字段该不该去掉？"
-examples_ar:
-  - "لماذا لا تتحول صفحة الهبوط هذه؟"
-  - "هل نحذف حقل الهاتف؟"
 author: Corey Haines
 version: 2.0.6
 tags:

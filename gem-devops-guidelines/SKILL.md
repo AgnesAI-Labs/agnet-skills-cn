@@ -1,23 +1,17 @@
 ---
 name: gem-devops-guidelines
-name_ar: "إرشادات DevOps"
 name_zh: "DevOps 实践指南"
-description_ar: "تصميم أو مراجعة البنية التحتية والنشر وCI/CD وDocker وKubernetes وفحوص الصحة والتراجع وأعلام الميزات والجاهزية للإنتاج وسير عمل إصدارات الهاتف. يُستخدم لمهام DevOps أو المنصات أو الحاويات أو خطوط الأنابيب أو الإصدارات."
 description: Design or review infrastructure, deployment, CI/CD, Docker, Kubernetes, health checks, rollback, feature flags, production readiness, and mobile release workflows. Use for DevOps, platform, container, pipeline, or release tasks.
 description_zh: "设计或评审基建、部署、CI/CD、Docker、Kubernetes、健康检查、回滚、特性开关、生产就绪与移动端发布工作流。做 DevOps、平台、容器、流水线或发布任务时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 examples:
   - "Review our deployment pipeline"
   - "Set up feature flags and rollback strategy"
 examples_zh:
   - "评审一下我们的部署流水线"
   - "配好特性开关和回滚方案"
-examples_ar:
-  - "راجع خط أنابيب النشر لدينا"
-  - "اضبط أعلام الميزات واستراتيجية التراجع"
 author: GitHub
 version: 1.0.0
 tags:

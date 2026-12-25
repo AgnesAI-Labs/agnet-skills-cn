@@ -1,6 +1,5 @@
 ---
 name: restic
-name_ar: "Restic"
 description: >-
   Back up and restore data with Restic. Use when a user asks to set up backups,
   create encrypted backups, back up to S3 or cloud storage, implement a backup
@@ -15,7 +14,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - restic
   - backup
@@ -26,15 +24,11 @@ examples:
   - Use restic for this task
   - Help me apply restic to my current project
 name_zh: "Restic 加密备份"
-description_ar: "نسخ البيانات احتياطيًا واستعادتها باستخدام Restic. يُستخدم عندما يطلب المستخدم إعداد النسخ الاحتياطي، أو إنشاء نسخ مشفرة، أو النسخ إلى S3 أو التخزين السحابي، أو تنفيذ استراتيجية نسخ احتياطي، أو استعادة الملفات من نسخة احتياطية، أو إزالة التكرار في مساحة التخزين، أو جدولة نسخ احتياطي تلقائي، أو نسخ قواعد البيانات أو الخوادم احتياطيًا، أو إعداد نسخ احتياطي خارج الموقع. يغطي تهيئة المستودع، وعمليات النسخ والاستعادة، وإدارة اللقطات، والتقليم، والتشفير، وخلفيات تخزين متعددة (محلي، S3، SFTP، B2، Azure، GCS)."
 description_zh: >-
   使用 Restic 进行加密且块级去重的备份与恢复，支持本地磁盘、S3、SFTP、Azure、GCS 等后端，涵盖仓库初始化、快照管理、保留策略和自动化定时备份。
 examples_zh:
   - "帮我配置每天定时用 Restic 加密备份到 S3 并保留最近 30 天"
   - "从昨天的快照里恢复误删的那个配置文件"
-examples_ar:
-  - "استخدم Restic لهذه المهمة"
-  - "ساعدني في تطبيق Restic على مشروعي الحالي"
 ---
 
 # Restic

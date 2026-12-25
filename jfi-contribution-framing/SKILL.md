@@ -1,6 +1,5 @@
 ---
 name: "jfi-contribution-framing"
-name_ar: "صياغة المساهمة — JFI"
 description: >-
   Use when framing the contribution of a Journal of Financial Intermediation (JFI) paper around what it teaches about intermediation — the institution, the friction, the mechanism, and the economic consequence — so it clears the desk screen and reads as banking, not generic finance. It frames; it does not write the paper.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jfi
   - contribution
@@ -18,14 +16,10 @@ examples:
   - Use jfi contribution framing for this task
   - Help me apply jfi contribution framing to my current project
 name_zh: "《Journal of Financial Intermediation》贡献凝练"
-description_ar: "استخدمها عند تأطير مساهمة ورقة في Journal of Financial Intermediation (JFI) حول ما تعلّمه عن الوساطة — المؤسسة، والاحتكاك، والآلية، والنتيجة الاقتصادية — بحيث تجتاز الفحص المكتبي وتُقرأ كعمل مصرفي لا كتمويل عام. تؤطّر؛ ولا تكتب الورقة."
 description_zh: "围绕“中介”来框定《Journal of Financial Intermediation》（JFI）论文的贡献：说清所研究的机构、摩擦、机制和经济后果，让摘要和引言前几页就能通过该刊的主动初筛，读起来是银行金融而不是泛泛的金融研究。"
 examples_zh:
   - "帮我把摘要和引言改成突出银行中介机制的写法，别看起来像一般公司金融"
   - "我的贡献段没有点出机构摩擦，怎么按中介四要素来重写？"
-examples_ar:
-  - "استخدم صياغة المساهمة — JFI لهذه المهمة"
-  - "ساعدني في تطبيق صياغة المساهمة — JFI على مشروعي الحالي"
 ---
 
 # Contribution Framing (jfi-contribution-framing)

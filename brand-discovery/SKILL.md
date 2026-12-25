@@ -1,23 +1,17 @@
 ---
 name: brand-discovery
-name_ar: "اكتشاف العلامة التجارية"
 name_zh: "品牌探索访谈"
-description_ar: "تُستخدم عندما تحتاج علامة تجارية إلى اكتشاف هويتها أو التعبير عنها عبر مقابلات منظمة متعددة الجلسات. تغطي الغاية والتموضع والجمهور والشخصية والصوت والسرد والتوتر بين المؤسس والعلامة عبر 8 وحدات باستخدام laddering و5 Whys وتقنيات إسقاطية. تنتج جلسة قابلة للاستئناف بحالة محفوظة على القرص وكتاب علامة رئيسي (90_SYNTHESIS.md)."
 description: Use when a brand needs to discover or articulate its identity through structured multi-session interviews. Covers purpose, positioning, audience, personality, voice, narrative, and founder-brand tension across 8 modules using laddering, 5 Whys, and projective techniques. Produces a resumable session with disk-persisted state and a master brandbook (90_SYNTHESIS.md).
 description_zh: "通过结构化的多轮访谈帮品牌发现和表达自身定位，覆盖宗旨、定位、受众、个性、语气、叙事与创始人张力八个模块，产出可续传的会话与总品牌手册（90_SYNTHESIS.md）。梳理品牌定位时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 examples:
   - "Interview me to articulate our brand identity"
   - "Build a brandbook for our design team"
 examples_zh:
   - "访谈我梳理出我们的品牌定位"
   - "为设计团队做一本品牌手册"
-examples_ar:
-  - "قابلني للتعبير عن هوية علامتنا التجارية"
-  - "ابنِ كتاب علامة لفريق التصميم لدينا"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

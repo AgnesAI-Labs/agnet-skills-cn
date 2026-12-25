@@ -1,23 +1,17 @@
 ---
 name: openclaw-test-heap-leaks
-name_ar: "تسريبات الكومة في اختبارات OpenClaw"
 name_zh: "测试内存泄漏排查"
-description_ar: "حقّق في نمو ذاكرة اختبارات pnpm في OpenClaw، ونفاد ذاكرة Vitest (OOM)، وارتفاعات RSS، وفروق لقطات الكومة."
 description: Investigate OpenClaw pnpm test memory growth, Vitest OOMs, RSS spikes, and heap snapshot deltas.
 description_zh: "排查 OpenClaw pnpm test 的内存增长、Vitest OOM、RSS 尖峰与堆快照差值：有堆快照时不要只凭 RSS 猜，快照差值先当分诊证据、等 retainer/dominator 佐证后再下结论。测试内存问题排查用。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 examples:
   - "Vitest OOMs on this suite, investigate"
   - "Compare heap snapshots before and after the test"
 examples_zh:
   - "这个套件跑 Vitest 直接 OOM 了，查一下"
   - "对比一下测试前后的堆快照"
-examples_ar:
-  - "يحدث OOM في Vitest مع هذه المجموعة، حقّق في الأمر"
-  - "قارن لقطات الكومة قبل الاختبار وبعده"
 author: OpenClaw
 version: 1.0.0
 tags:

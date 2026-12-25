@@ -1,6 +1,5 @@
 ---
 name: "mgsci-literature-positioning"
-name_ar: "تحديد موقع الأدبيات في Management Science"
 description: >-
   Use when positioning a Management Science (INFORMS) manuscript in its literature — joining the right Department's conversation, citing canonical analytical and empirical work in author-year style, and making the cross-department contribution legible so a Department Editor sees both fit and novelty. It positions; it does not state the contribution sentences (mgsci-contribution-framing).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - mgsci
   - literature
@@ -18,14 +16,10 @@ examples:
   - Use mgsci literature positioning for this task
   - Help me apply mgsci literature positioning to my current project
 name_zh: "《Management Science》文献定位"
-description_ar: "استخدمه عند تحديد موقع مخطوطة Management Science (INFORMS) في أدبياتها — الانضمام إلى محادثة القسم المناسب، والاستشهاد بالأعمال التحليلية والتجريبية الكلاسيكية بأسلوب مؤلف-سنة، وجعل المساهمة العابرة للأقسام واضحة ليرى محرر القسم الملاءمة والجدة معًا. يحدد الموقع؛ ولا يصوغ جمل المساهمة (mgsci-contribution-framing)."
 description_zh: "将 Management Science 稿件放进对应学系的学术对话，引用解析与实证经典文献并采用作者-年份体例，让跨学系贡献可被学系编辑看懂，避免只指出研究空白。"
 examples_zh:
   - "我的引言只是在指出没人研究过，帮我重写成加入学系学术对话的定位"
   - "帮我查这篇运营管理论文漏掉了哪些该学系的经典文献"
-examples_ar:
-  - "استخدم تحديد موقع الأدبيات في Management Science لهذه المهمة"
-  - "ساعدني في تطبيق تحديد موقع الأدبيات في Management Science على مشروعي الحالي"
 ---
 
 # Literature Positioning (mgsci-literature-positioning)

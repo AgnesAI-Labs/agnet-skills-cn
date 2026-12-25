@@ -1,23 +1,17 @@
 ---
 name: m365-agents-dotnet
-name_ar: "وكلاء Microsoft 365 لـ .NET"
 name_zh: "M365 Agents SDK .NET"
-description_ar: "Microsoft 365 Agents SDK لـ .NET. ابنِ وكلاء متعددي القنوات لـ Teams/M365/Copilot Studio مع استضافة ASP.NET Core وتوجيه AgentApplication ومصادقة قائمة على MSAL. كلمات التشغيل: «Microsoft 365 Agents SDK»، «Microsoft.Agents»، «AddAgentApplicationOptions»، «AgentApplication»، «AddAgentAspNetAuthentication»، «Copilot Studio client»، «IAgentHttpAdapter»."
 description: "Microsoft 365 Agents SDK for .NET. Build multichannel agents for Teams/M365/Copilot Studio with ASP.NET Core hosting, AgentApplication routing, and MSAL-based auth. Triggers: \"Microsoft 365 Agents SDK\", \"Microsoft.Agents\", \"AddAgentApplicationOptions\", \"AgentApplication\", \"AddAgentAspNetAuthentication\", \"Copilot Studio client\", \"IAgentHttpAdapter\"."
 description_zh: "Microsoft 365 Agents SDK for .NET：构建面向 Teams/M365/Copilot Studio 的多渠道智能体，含 ASP.NET Core 托管、AgentApplication 路由与 MSAL 认证。用 .NET 开发 M365 智能体时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Build a Teams agent with the Agents SDK"
   - "Wire MSAL auth into our agent"
 examples_zh:
   - "用 Agents SDK 做一个 Teams 智能体"
   - "给我们的智能体接上 MSAL 认证"
-examples_ar:
-  - "ابنِ وكيل Teams باستخدام Agents SDK"
-  - "اربط مصادقة MSAL بوكيلنا"
 author: Microsoft
 version: 1.0.0
 tags:

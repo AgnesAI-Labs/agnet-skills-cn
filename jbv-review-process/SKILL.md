@@ -1,6 +1,5 @@
 ---
 name: "jbv-review-process"
-name_ar: "عملية المراجعة — JBV"
 description: >-
   Use when understanding how the Journal of Business Venturing (JBV) review process works — Co-EIC / area-editor routing, double-anonymized review by a minimum of two reviewers, desk-reject risk for off-phenomenon work, and reading a JBV decision letter. Explains the process and reads the letter; the response is drafted with jbv-rebuttal.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jbv
   - review
@@ -18,14 +16,10 @@ examples:
   - Use jbv review process for this task
   - Help me apply jbv review process to my current project
 name_zh: "《Journal of Business Venturing》审稿流程"
-description_ar: "استخدمها لفهم آلية عملية المراجعة في Journal of Business Venturing (JBV) — توجيه المحررين المشاركين/محرر المجال، والمراجعة مزدوجة التعمية من محكمين اثنين على الأقل، وخطر الرفض المكتبي للأعمال الخارجة عن الظاهرة، وقراءة خطاب قرار JBV. تشرح العملية وتقرأ الخطاب؛ ويُصاغ الرد عبر jbv-rebuttal."
 description_zh: "解释 Journal of Business Venturing 的审稿机制：共同主编与领域编辑的分流、至少两位审稿人的双匿名评审、偏离创业现象的桌拒风险，以及如何解读 JBV 的决定信。"
 examples_zh:
   - "收到 JBV 的拒稿信，帮我读一下编辑到底在说什么、还有没有改投再战的空间"
   - "投 Journal of Business Venturing 之前想了解双匿名评审和桌拒风险，这个流程是怎样的？"
-examples_ar:
-  - "استخدم عملية المراجعة — JBV لهذه المهمة"
-  - "ساعدني في تطبيق عملية المراجعة — JBV على مشروعي الحالي"
 ---
 
 # Review Process (jbv-review-process)

@@ -1,23 +1,17 @@
 ---
 name: azure-kusto-irql
-name_ar: "استعلامات IRQL"
 name_zh: "IRQL 安全狩猎"
-description_ar: "يؤلّف استعلامات IRQL (Incident Response Query Language) لتحقيقات الأمن السيبراني في Kusto. يترجم أسئلة البحث باللغة الطبيعية إلى خطوط IRQL قابلة للتركيب باستخدام دوال Get_* وExtract_* وEnrich_*. متى: استعلام IRQL، والبحث الأمني، وبحث التهديدات بـ KQL، واستعلام الاستجابة للحوادث، وتأليف خط بحث، وفشل تسجيل الدخول، والتحقيق في التصيد، والحركة الجانبية، وتنفيذ العمليات، وأحداث إنشاء الملفات."
 description: "Compose IRQL (Incident Response Query Language) queries for Kusto cybersecurity investigations. Translates natural language hunting questions into composable IRQL pipelines using Get_*, Extract_*, and Enrich_* functions. WHEN: IRQL query, security hunt, threat hunting KQL, incident response query, compose hunting pipeline, failed logins, phishing investigation, lateral movement, process execution, file creation events."
 description_zh: "为 Kusto 网络安全调查编写 IRQL 查询：把自然语言的狩猎问题翻译成可组合的 IRQL 流水线（Get_*、Extract_*、Enrich_* 函数），覆盖失败登录、钓鱼、横向移动等场景。做威胁狩猎时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Hunt for failed logins across our tenant"
   - "Investigate possible lateral movement"
 examples_zh:
   - "在全租户范围内狩猎失败的登录记录"
   - "调查一下有没有横向移动的迹象"
-examples_ar:
-  - "ابحث عن عمليات تسجيل الدخول الفاشلة عبر مستأجرنا"
-  - "حقّق في حركة جانبية محتملة"
 author: Microsoft
 version: 1.2.1
 tags:

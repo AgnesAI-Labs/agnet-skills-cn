@@ -1,6 +1,5 @@
 ---
 name: "nature-reviews-clinical-oncology"
-name_ar: "Nature Reviews Clinical Oncology"
 description: >-
   Use when targeting Nature Reviews Clinical Oncology or deciding whether a clinical-oncology review or perspective fits this invited-review venue. Encodes the journal's fit, the commissioned-review and authoritative-synthesis bar, scope and house style, the topic-proposal route, official-submission re-check, and desk-reject heuristics. Venue-fit aid only, not clinical advice.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - nature
   - reviews
@@ -19,14 +17,10 @@ examples:
   - Use nature reviews clinical oncology for this task
   - Help me apply nature reviews clinical oncology to my current project
 name_zh: "《Nature Reviews Clinical Oncology》期刊匹配"
-description_ar: "استخدمه عند استهداف Nature Reviews Clinical Oncology أو تقرير ما إذا كانت مراجعة أو منظور في الأورام السريرية يناسب منصة المراجعات المدعوّة. يشفّر ملاءمة المجلة، ومعيار المراجعة المدعوّة والتوليف الموثوق، والنطاق وأسلوب المجلة، ومسار مقترح الموضوع، وإعادة التحقق الرسمي من التقديم، وقواعد الرفض المكتبي. أداة ملاءمة للمنصة فقط، وليست نصيحة سريرية."
 description_zh: "临床肿瘤学综述或观点稿件与 Nature Reviews Clinical Oncology 的契合度：该刊几乎全为约稿的权威综述和前瞻性观点，不发临床试验或原始队列，需提出经编辑认可或接受的选题提案。"
 examples_zh:
   - "我写了一篇免疫治疗综述想投 Nature Reviews Clinical Oncology，可行吗？"
   - "按该刊标准评估这篇肿瘤精准医疗观点文章的选题价值，并说明提案路径"
-examples_ar:
-  - "استخدم Nature Reviews Clinical Oncology لهذه المهمة"
-  - "ساعدني في تطبيق Nature Reviews Clinical Oncology على مشروعي الحالي"
 ---
 
 # Nature Reviews Clinical Oncology (nature-reviews-clinical-oncology)

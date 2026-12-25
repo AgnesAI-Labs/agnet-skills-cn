@@ -1,6 +1,5 @@
 ---
 name: "ieee-international-conference-on-data-mining"
-name_ar: "مؤتمر ICDM"
 description: >-
   Use when targeting IEEE International Conference on Data Mining (ICDM) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for data mining.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ieee
   - international
@@ -20,14 +18,10 @@ examples:
   - Use ieee international conference on data mining for this task
   - Help me apply ieee international conference on data mining to my current project
 name_zh: "ICDM 投稿适配"
-description_ar: "استخدمه عند الاستهداف لمؤتمر IEEE International Conference on Data Mining (ICDM) أو عند تحديد ما إذا كانت مخطوطة علوم حاسوب تناسب هذه المنصة. يرمّز ملاءمة المؤتمر وتأطيره ومعيار الأدلة وفحوص دورة التقديم وموقف الرد ومخاطر الرفض المكتبي لتعدين البيانات."
 description_zh: "判断数据挖掘论文是否适合 IEEE 数据挖掘国际会议（ICDM），面向挖掘算法、模式发现、图挖掘、异常检测和应用分析，要求基线扎实、发现类论断站得住脚。"
 examples_zh:
   - "我的异常检测论文适合投 ICDM 吗？"
   - "按 ICDM 的偏好检查我的图挖掘基线和结论是否可靠"
-examples_ar:
-  - "استخدم مؤتمر ICDM لهذه المهمة"
-  - "ساعدني في تطبيق مؤتمر ICDM على مشروعي الحالي"
 ---
 
 # IEEE International Conference on Data Mining (ICDM)

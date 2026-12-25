@@ -1,6 +1,5 @@
 ---
 name: "curranthro-review-process"
-name_ar: "عملية مراجعة Current Anthropology"
 description: >-
   Use when you need to understand how Current Anthropology (CA) evaluates a manuscript — editorial screening, peer review, and the distinctive CA✩ Treatment in which an accepted Major Article is sent to invited commentators whose signed Comments are published alongside it, followed by the author's Reply. Sets expectations and shapes the paper to survive both review and public commentary; it does not contact editors.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - curranthro
   - review
@@ -18,14 +16,10 @@ examples:
   - Use curranthro review process for this task
   - Help me apply curranthro review process to my current project
 name_zh: "《Current Anthropology》审稿流程"
-description_ar: "استخدمه عندما تحتاج إلى فهم كيفية تقييم Current Anthropology (CA) للمخطوطة — الفرز التحريري، ومراجعة الأقران، وCA✩ Treatment المميز حيث تُرسل Major Article المقبولة إلى معلقين مدعوين تُنشر تعليقاتهم الموقعة إلى جانبها، ويتبعها رد المؤلف. يضع التوقعات ويشكل الورقة لتصمد أمام المراجعة والتعليق العام معاً؛ ولا يتواصل مع المحررين."
 description_zh: "解释 Current Anthropology 如何评估稿件：编辑初筛、同行评审，以及标志性的 CA✩ Treatment——录用的 Major Article 会送给受邀评论者，署名评论与作者 Reply 一同刊发。技能帮助预判评审和公开评论中的失败点，选择文章类型并做提交前压力测试，但不联系编辑。"
 examples_zh:
   - "投 Current Anthropology 前，帮我按 CA✩ Treatment 的压力测试一下稿件"
   - "Current Anthropology 的 Major Article、Report 和 Forum 评审流程有什么不同？"
-examples_ar:
-  - "استخدم عملية مراجعة Current Anthropology لهذه المهمة"
-  - "ساعدني في تطبيق عملية مراجعة Current Anthropology على مشروعي الحالي"
 ---
 
 # Review Process & the CA✩ Treatment (curranthro-review-process)

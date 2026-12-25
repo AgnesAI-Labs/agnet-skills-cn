@@ -1,23 +1,17 @@
 ---
 name: change-impact
-name_ar: "تحليل أثر التغيير"
 name_zh: "变更影响分析"
-description_ar: "إجراء تحليل أثر مدعوم بالأدلة قبل تغيير الكود أو البيانات أو الواجهات أو وثائق الحوكمة، ثم مقارنة الأثر المخطط مع الفرق الفعلي بعد التنفيذ. يغطي مسارات الاستدعاء والبيانات والمخطط وعقود API والاختبارات والوثائق وADRs والنشر والترحيل والتراجع. تُستخدم للتغييرات عبر الوحدات أو عالية المخاطر، وترحيل قواعد البيانات، والمصادقة، والواجهات العامة، وأسئلة نطاق الأثر، وفحوصات ما قبل التغيير، والمواءمة بعد التنفيذ."
 description: Perform evidence-backed impact analysis before changing code, data, interfaces, or governance documents, then compare the planned impact with the actual diff after implementation. Covers call paths, data and schema, API contracts, tests, documentation, ADRs, deployment, migration, and rollback. Use for cross-module or high-risk changes, database migrations, authentication, public interfaces, blast-radius questions, pre-change checks, and post-implementation alignment.
 description_zh: "在改动代码、数据、接口或治理文档之前做有证据支撑的影响分析，实现后再对比计划影响与实际 diff：调用路径、数据与 schema、API 契约、测试、文档、部署与回滚。跨模块或高风险变更时使用，默认只读。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 examples:
   - "What's the blast radius of changing this API?"
   - "Analyze impact before this database migration"
 examples_zh:
   - "改这个 API 会影响多大范围？"
   - "这次数据库迁移前先做影响分析"
-examples_ar:
-  - "ما نطاق أثر تغيير API هذا؟"
-  - "حلّل الأثر قبل ترحيل قاعدة البيانات هذا"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

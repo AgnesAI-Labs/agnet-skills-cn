@@ -1,6 +1,5 @@
 ---
 name: "jpe-workflow"
-name_ar: "سير العمل في JPE"
 description: >-
   Use when deciding which jpe-* sub-skill to invoke next, or when sequencing manuscript work from topic selection through rebuttal for a Journal of Political Economy (JPE) manuscript. Routes — it does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jpe
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use jpe workflow for this task
   - Help me apply jpe workflow to my current project
 name_zh: "《Journal of Political Economy》项目流程"
-description_ar: "استخدم هذه المهارة عند تقرير المهارة الفرعية jpe-* التي تستدعيها تالياً، أو عند ترتيب عمل المخطوطة من اختيار الموضوع حتى الرد على المحكّمين لمخطوطة في Journal of Political Economy (JPE). توجّه — ولا تستبدل — المهارات المتخصصة."
 description_zh: "按选题、理论模型、识别、图表、写作到审稿回复的阶段，判断下一步该调用哪个 jpe-* 子技能，并给出 JPE 投稿全流程的排序建议。只做路由指路，具体工作交给对应的专项技能。"
 examples_zh:
   - "我的 JPE 稿子模型已定，接下来该先做哪一步"
   - "投 JPE 的整个流程帮我排一下顺序，从选题到审稿回复"
-examples_ar:
-  - "استخدم سير العمل في JPE لهذه المهمة"
-  - "ساعدني في تطبيق سير العمل في JPE على مشروعي الحالي"
 ---
 
 # JPE Workflow Router (jpe-workflow)

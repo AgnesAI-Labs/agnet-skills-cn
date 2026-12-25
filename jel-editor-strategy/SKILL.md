@@ -1,6 +1,5 @@
 ---
 name: "jel-editor-strategy"
-name_ar: "استراتيجية المحرر — JEL"
 description: >-
   Use when working with the editor and referees of a Journal of Economic Literature (JEL) survey — scope negotiation, what survey referees evaluate, and revision expectations. Plans the interaction; it does not run the submission preflight (jel-submission) or draft the response letter (jel-revision).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jel
   - editor
@@ -18,14 +16,10 @@ examples:
   - Use jel editor strategy for this task
   - Help me apply jel editor strategy to my current project
 name_zh: "《Journal of Economic Literature》编辑策略"
-description_ar: "استخدمها عند العمل مع محرر ومحكمي مسح Journal of Economic Literature (JEL) — التفاوض على النطاق، وما يقيّمه محكمو المسح، وتوقعات المراجعة. تخطط للتفاعل؛ ولا تجري فحص التقديم (jel-submission) ولا تصوغ خطاب الرد (jel-revision)."
 description_zh: "规划与《Journal of Economic Literature》编辑和审稿人的互动：范围协商、综述审稿人真正评估什么（覆盖、平衡、框架而非识别策略）以及修改周期和轮次的预期。"
 examples_zh:
   - "JEL 编辑让我扩大或缩减综述范围，我该怎么回应和谈判"
   - "综述稿的审稿人会和论文审稿人关注点有什么不同？帮我预判"
-examples_ar:
-  - "استخدم استراتيجية المحرر — JEL لهذه المهمة"
-  - "ساعدني في تطبيق استراتيجية المحرر — JEL على مشروعي الحالي"
 ---
 
 # Editor & Referee Strategy for a Survey (jel-editor-strategy)

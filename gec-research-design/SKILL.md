@@ -1,6 +1,5 @@
 ---
 name: "gec-research-design"
-name_ar: "تصميم البحث لمجلة GEC"
 description: >-
   Use when defending the research design of a Global Environmental Change (GEC) manuscript — quantitative causal inference, qualitative case work and process tracing, experiments and surveys, or mixed-methods integration. GEC welcomes methodological pluralism but judges each tradition on its own terms. Strengthens the design; it does not write code.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - gec
   - research
@@ -18,14 +16,10 @@ examples:
   - Use gec research design for this task
   - Help me apply gec research design to my current project
 name_zh: "《Global Environmental Change》研究设计"
-description_ar: "يُستخدم عند الدفاع عن تصميم البحث لمخطوطة Global Environmental Change (GEC) — الاستدلال السببي الكمي، والعمل النوعي بالحالات وتتبع العمليات، والتجارب والمسوحات، أو التكامل المختلط. ترحب GEC بالتعددية المنهجية لكنها تحكم على كل تقليد وفق شروطه. يقوي التصميم؛ ولا يكتب كودًا."
 description_zh: "为 Global Environmental Change 稿件论证研究设计，涵盖定量因果推断、定性个案与过程追踪、实验调查和混合方法整合，按各方法传统自身标准接受跨学科审稿检验。"
 examples_zh:
   - "我的 GEC 定性个案研究被审稿人质疑因果推断，怎么加强设计论证？"
   - "帮我为 Global Environmental Change 稿件设计混合方法并说明整合逻辑"
-examples_ar:
-  - "استخدم تصميم البحث لمجلة GEC لهذه المهمة"
-  - "ساعدني في تطبيق تصميم البحث لمجلة GEC على مشروعي الحالي"
 ---
 
 # Research Design (gec-research-design)

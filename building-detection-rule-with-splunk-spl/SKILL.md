@@ -1,6 +1,5 @@
 ---
 name: "building-detection-rule-with-splunk-spl"
-name_ar: "قاعدة كشف بـ Splunk SPL"
 description: >-
   Build effective detection rules using Splunk Search Processing Language (SPL) correlation searches to identify security threats in SOC environments.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - detection
   - rule
@@ -19,14 +17,10 @@ examples:
   - Use building detection rule with splunk spl for this task
   - Help me apply building detection rule with splunk spl to my current project
 name_zh: "Splunk SPL 检测规则编写"
-description_ar: "بناء قواعد كشف فعّالة باستخدام عمليات ارتباط Splunk Search Processing Language (SPL) لتحديد التهديدات الأمنية في بيئات SOC."
 description_zh: "编写有效的 Splunk SPL 关联搜索检测规则，聚合、关联并富化安全事件，为 SOC 分析师生成可行动的 notable event，并基于 MITRE ATT&CK 技术覆盖缺口设计检测逻辑。"
 examples_zh:
   - "帮我写一条 Splunk SPL 关联搜索，检测同一账号短时间内异地登录后权限变更"
   - "用 SPL 把这个可疑进程链写成 ES 的 notable event 检测规则"
-examples_ar:
-  - "استخدم قاعدة كشف بـ Splunk SPL لهذه المهمة"
-  - "ساعدني في تطبيق قاعدة كشف بـ Splunk SPL على مشروعي الحالي"
 ---
 
 # Building Detection Rules with Splunk SPL

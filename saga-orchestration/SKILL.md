@@ -1,6 +1,5 @@
 ---
 name: saga-orchestration
-name_ar: "تنسيق Saga"
 description: >-
   Implement saga patterns for distributed transactions and cross-aggregate
   workflows. Use this skill when implementing distributed transactions across
@@ -15,7 +14,6 @@ license: MIT
 category: fun
 category_name: Fun
 category_name_zh: 趣味
-category_name_ar: "الترفيه"
 tags:
   - saga
   - orchestration
@@ -23,15 +21,11 @@ examples:
   - Use saga orchestration for this task
   - Help me apply saga orchestration to my current project
 name_zh: "Saga 分布式事务编排"
-description_ar: "ينفذ أنماط saga للمعاملات الموزعة وسير عمل عبر التجميعات. استخدم هذه المهارة عند تنفيذ معاملات موزعة عبر الخدمات الدقيقة حيث 2PC غير متاح، أو تصميم إجراءات تعويض لسير عمل طلبات فاشل يمتد عبر المخزون والدفع والشحن، أو بناء منسقي saga مدفوعين بالأحداث لأنظمة حجز السفر التي يجب أن تلغي حجوزات الفنادق والرحلات وتأجير السيارات ذرياً، أو تصحيح حالات saga عالقة في الإنتاج حيث لا تكتمل خطوات التعويض."
 description_zh: >-
   实现分布式事务的 Saga 模式，为跨微服务的订单、支付、库存等流程设计补偿动作和编排或编舞协调器，并排查生产环境中的补偿卡住问题。
 examples_zh:
   - "帮我给下单流程设计一套跨库存、支付和物流的 Saga 补偿逻辑"
   - "生产环境有 Saga 卡在 COMPENSATING 状态，帮我排查原因"
-examples_ar:
-  - "استخدم تنسيق Saga لهذه المهمة"
-  - "ساعدني في تطبيق تنسيق Saga على مشروعي الحالي"
 ---
 
 # Saga Orchestration

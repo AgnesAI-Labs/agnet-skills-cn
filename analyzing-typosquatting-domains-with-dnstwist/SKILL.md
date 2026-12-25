@@ -1,6 +1,5 @@
 ---
 name: "analyzing-typosquatting-domains-with-dnstwist"
-name_ar: "تحليل نطاقات التصيد بـ dnstwist"
 description: >-
   Generate domain permutations with dnstwist and check DNS resolution to detect typosquatting, homograph phishing, and brand impersonation domains registered against your organization. Use when asked to monitor for lookalike domains, investigate a phishing domain, or assess brand-impersonation risk.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - typosquatting
   - domains
@@ -18,14 +16,10 @@ examples:
   - Use analyzing typosquatting domains with dnstwist for this task
   - Help me apply analyzing typosquatting domains with dnstwist to my current project
 name_zh: "dnstwist 仿冒域名检测"
-description_ar: "يولّد تبديلات النطاق باستخدام dnstwist ويتحقق من حل DNS لاكتشاف typosquatting والتصيد المتجانس وانتحال العلامة التجارية للنطاقات المسجلة ضد مؤسستك. يُستخدم عند طلب مراقبة النطاقات المشابهة أو التحقيق في نطاق تصيد أو تقييم مخاطر انتحال العلامة التجارية."
 description_zh: "用 dnstwist 生成域名排列组合（字符替换、转置、同形异义等）并检查 DNS 解析，再结合 ssdeep 和 pHash 计算网页相似度，检测针对本组织的错别字抢注、同形钓鱼和品牌仿冒域名。"
 examples_zh:
   - "用 dnstwist 扫一下我们主域名有哪些已注册的仿冒变体"
   - "生成这个品牌的域名变体，筛出正在解析的可疑钓鱼站"
-examples_ar:
-  - "استخدم تحليل نطاقات التصيد بـ dnstwist لهذه المهمة"
-  - "ساعدني في تطبيق تحليل نطاقات التصيد بـ dnstwist على مشروعي الحالي"
 ---
 # Analyzing Typosquatting Domains with DNSTwist
 

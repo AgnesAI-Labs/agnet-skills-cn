@@ -1,6 +1,5 @@
 ---
 name: "demog-writing-style"
-name_ar: "أسلوب كتابة الديموغرافيا"
 description: >-
   Use when drafting or polishing a Demography (PAA / Duke University Press) manuscript so it reads for population scientists across components, follows the journal's house style (loosely APA), and fits the limits (Research Articles <= 8,000 words main text; Notes <= 4,000; Commentaries <= 2,000; abstract <= 200 words; up to 5 keywords; 3-5 highlights). Tightens prose and format; it does not invent content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - demog
   - style
@@ -17,14 +15,10 @@ examples:
   - Use demog writing style for this task
   - Help me apply demog writing style to my current project
 name_zh: "《Demography》写作风格"
-description_ar: "استخدمها عند صياغة أو تحسين مخطوطة Demography (PAA / Duke University Press) بحيث تُقرأ لعلماء السكان عبر المكوّنات، وتتبع أسلوب المجلة (APA بمرونة)، وتتلاءم مع الحدود (Research Articles <= 8,000 كلمة للنص الرئيسي؛ وNotes <= 4,000؛ وCommentaries <= 2,000؛ والملخص <= 200 كلمة؛ وحتى 5 كلمات مفتاحية؛ و3-5 أبرز نقاط). تشدّد النثر والتنسيق ولا تختلق المحتوى."
 description_zh: "打磨《Demography》稿件使其面向各分支人口学家可读：遵循该刊宽松的 APA 体例，并满足各文章类型的字数与前置材料上限（Research Article 正文不超过 8,000 词、Note 4,000、Commentary 2,000；摘要不超过 200 词、最多 5 个关键词、3–5 条 highlights）。"
 examples_zh:
   - "帮我按 Demography 的体例压缩研究论文正文并重写 200 词以内的摘要和 highlights"
   - "Demography 要求最多 5 个关键词和 3-5 条 highlights，帮我检查并打磨语言"
-examples_ar:
-  - "استخدم أسلوب كتابة الديموغرافيا لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب كتابة الديموغرافيا على مشروعي الحالي"
 ---
 
 # Writing Style (demog-writing-style)

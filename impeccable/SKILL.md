@@ -1,6 +1,5 @@
 ---
 name: impeccable
-name_ar: "Impeccable"
 description: >-
   Impeccable is a design skill pack for AI coding agents: one /impeccable skill
   with 24 commands (init, audit, critique, polish, typeset, layout and more)
@@ -16,7 +15,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - frontend-design
   - ui-audit
@@ -27,15 +25,11 @@ examples:
   - Use impeccable for this task
   - Help me apply impeccable to my current project
 name_zh: "Impeccable 界面设计审查"
-description_ar: "Impeccable حزمة مهارات تصميم لوكلاء البرمجة بالذكاء الاصطناعي: مهارة /impeccable واحدة بـ 24 أمرًا (init وaudit وcritique وpolish وtypeset وlayout وغيرها) إضافة إلى CLI يمسح HTML وCSS وJSX وعناوين URL الحية بحثًا عن 61 نمطًا معاكسًا حتميًا لواجهات الذكاء الاصطناعي المولدة. استخدمه عندما يقول المستخدم «واجهتي المولدة بالذكاء الاصطناعي تبدو عامة» أو «ثبّت impeccable» أو «شغّل /impeccable audit» أو «لمّع هذه الصفحة قبل الإطلاق» أو «أوقف التدرجات البنفسجية وInter في كل مكان»، أو يريد مدقق تصميم لملفات الواجهة في CI أو كخطاف وكيل في Claude Code أو Cursor أو Codex أو GitHub Copilot أو Grok Build."
 description_zh: >-
   Impeccable 是面向 AI 编码代理的设计技能包，提供 24 个设计命令和检测 61 种 AI 生成界面反模式的命令行工具，可审查 HTML、CSS、JSX 和线上 URL，并接入 CI 或代理钩子。
 examples_zh:
   - "我刚生成的定价页看起来很有 AI 味，用 impeccable 审查并优化一下"
   - "把 impeccable 检测接入 CI，拦截紫色渐变和过扁的字号层级"
-examples_ar:
-  - "استخدم Impeccable لهذه المهمة"
-  - "ساعدني في تطبيق Impeccable على مشروعي الحالي"
 ---
 
 # Impeccable — design vocabulary and anti-pattern detector for AI coding agents

@@ -1,6 +1,5 @@
 ---
 name: alembic
-name_ar: "Alembic"
 description: >-
   Manage database migrations for SQLAlchemy with Alembic. Use when a user asks
   to version database schemas, autogenerate migration scripts from models, run
@@ -12,7 +11,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - alembic
   - migrations
@@ -23,15 +21,11 @@ examples:
   - Use alembic for this task
   - Help me apply alembic to my current project
 name_zh: "Alembic 数据库迁移"
-description_ar: "يدير ترحيلات قواعد البيانات لـ SQLAlchemy باستخدام Alembic. يُستخدم عندما يطلب المستخدم إصدار مخططات قواعد البيانات، أو توليد سكربتات الترحيل تلقائيًا من النماذج، أو تشغيل الترحيلات أو التراجع عنها، أو إعداد ترحيلات SQLAlchemy غير المتزامنة، أو التعامل مع تغييرات المخطط بأمان في الإنتاج."
 description_zh: >-
   用 Alembic 管理 SQLAlchemy 数据库迁移，包括根据模型自动生成迁移脚本、执行或回滚迁移、编写数据迁移以及配置异步 SQLAlchemy 环境，适用于生产环境的表结构版本管理。
 examples_zh:
   - "帮我给这个 SQLAlchemy 项目初始化 Alembic，并自动生成新增字段的迁移脚本"
   - "在生产库执行迁移前，先输出要运行的 SQL 让我审核，并准备好回滚脚本"
-examples_ar:
-  - "استخدم Alembic لهذه المهمة"
-  - "ساعدني في تطبيق Alembic على مشروعي الحالي"
 ---
 
 # Alembic

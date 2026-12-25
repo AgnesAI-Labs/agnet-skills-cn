@@ -12,18 +12,11 @@ description_zh: >-
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-description_ar: "راجع الأوراق والمقترحات وأقسام المنهجية والمراجعات الأدبية والكتابة البحثية وفق معيار ثابت من تسعة أبعاد: الدرجات، والعيوب الجوهرية المميزة عن الأجزاء القابلة للتحسين، ونصائح مراجعة ملموسة. يتطلب أن يقدّم المستخدم النص أو القسم أو الملف؛ لا درجات دون مادة."
-name_ar: "التقييم العلمي"
-category_name_ar: "التعليم والبحث"
 sort: 2
 examples_zh:
   - 帮我审一下这篇论文的方法部分严不严谨
   - 这个开题报告有哪些硬伤
   - 这条结论有没有文献支撑
-examples_ar:
-  - "راجع قسم المنهجية في هذه الورقة"
-  - "اكتشف نقاط الضعف في هذا المقترح"
-  - "تحقّق مما إذا كان هذا الادعاء مدعومًا باستشهاداته"
 examples:
   - Review the methods section of this paper
   - Find the weak points in this proposal

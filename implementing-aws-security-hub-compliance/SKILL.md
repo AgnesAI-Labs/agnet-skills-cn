@@ -1,6 +1,5 @@
 ---
 name: "implementing-aws-security-hub-compliance"
-name_ar: "نشر AWS Security Hub للامتثال"
 description: >-
   'Deploy AWS Security Hub, backed by AWS Config, to aggregate findings from GuardDuty, Inspector, Macie, Firewall Manager, and Prowler across multi-account AWS Organizations, enable standards like CIS AWS Foundations and PCI DSS, and automate remediation via EventBridge and Lambda. Use for centralizing AWS compliance monitoring or executive compliance dashboards; not for threat detection (GuardDuty) or data classification (Macie). '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - aws
   - security
@@ -19,14 +17,10 @@ examples:
   - Use implementing aws security hub compliance for this task
   - Help me apply implementing aws security hub compliance to my current project
 name_zh: "AWS Security Hub 合规聚合"
-description_ar: "ينشر AWS Security Hub المدعوم بـ AWS Config لتجميع النتائج من GuardDuty وInspector وMacie وFirewall Manager وProwler عبر AWS Organizations متعددة الحسابات، وتمكين معايير مثل CIS AWS Foundations وPCI DSS، وأتمتة الإصلاح عبر EventBridge وLambda. استخدمه لتوحيد مراقبة الامتثال في AWS أو لوحات الامتثال التنفيذية؛ وليس لكشف التهديدات (GuardDuty) أو تصنيف البيانات (Macie)."
 description_zh: "部署由 AWS Config 支撑的 AWS Security Hub，在多账号 AWS Organizations 中聚合 GuardDuty、Inspector、Macie、Firewall Manager 与 Prowler 的发现，启用 CIS AWS Foundations、PCI DSS 等合规标准，并通过 EventBridge 与 Lambda 自动修复。"
 examples_zh:
   - "把多个 AWS 账号的 GuardDuty、Inspector 和 Macie 发现汇总到 Security Hub，并启用 CIS 和 PCI DSS 标准"
   - "用 EventBridge 和 Lambda 对 Security Hub 的高危合规发现做自动修复"
-examples_ar:
-  - "استخدم نشر AWS Security Hub للامتثال لهذه المهمة"
-  - "ساعدني في تطبيق نشر AWS Security Hub للامتثال على مشروعي الحالي"
 ---
 
 # Implementing AWS Security Hub Compliance

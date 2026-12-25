@@ -1,6 +1,5 @@
 ---
 name: "detecting-typosquatting-packages-in-npm-pypi"
-name_ar: "كشف الحزم المتشابهة في npm وPyPI"
 description: >-
   'Detects typosquatting attacks in npm and PyPI package registries by analyzing package name similarity using Levenshtein distance and other string metrics, examining publish date heuristics to identify recently created packages mimicking established ones, and flagging download count anomalies where suspicious packages have disproportionately low usage compared to their legitimate targets. The analyst queries the PyPI JSON API and npm registry API to gather package metadata for automated comparison. Activates for requests involving package typosquatting detection, dependency confusion analysis, malicious package identification, or software supply chain threat hunting in package registries. '
 author: "mukul975"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - typosquatting
   - packages
@@ -19,14 +17,10 @@ examples:
   - Use detecting typosquatting packages in npm pypi for this task
   - Help me apply detecting typosquatting packages in npm pypi to my current project
 name_zh: "npm PyPI 包名仿冒检测"
-description_ar: "يكشف هجمات التشابه الإملائي في مستودعي npm وPyPI بتحليل تشابه أسماء الحزم باستخدام مسافة Levenshtein ومقاييس سلاسل أخرى، وفحص استدلالات تاريخ النشر لتحديد الحزم المنشأة حديثًا التي تحاكي حزمًا راسخة، والإشارة إلى شذوذ عدد التنزيلات حيث يكون استخدام الحزم المشبوهة منخفضًا بشكل غير متناسب مقارنة بأهدافها الشرعية. يستعلم المحلل عن PyPI JSON API وnpm registry API لجمع البيانات الوصفية للحزم للمقارنة الآلية. يتفعّل للطلبات المتعلقة بكشف التشابه الإملائي للحزم، أو تحليل ارتباك التبعيات، أو تحديد الحزم الخبيثة، أو صيد تهديدات سلسلة التوريد البرمجية في مستودعات الحزم."
 description_zh: "通过 Levenshtein 距离等字符串相似度、发布时间启发式和下载量异常指标，对比 PyPI JSON API 与 npm registry API 的包元数据，发现模仿知名库的包名仿冒（typosquatting）包。"
 examples_zh:
   - "对比 PyPI 和 npm 上的包名相似度，找出模仿知名库的新建包"
   - "检查这几个下载量低但名字很像 requests 的包是不是仿冒恶意包"
-examples_ar:
-  - "استخدم كشف الحزم المتشابهة في npm وPyPI لهذه المهمة"
-  - "ساعدني في تطبيق كشف الحزم المتشابهة في npm وPyPI على مشروعي الحالي"
 ---
 # Detecting Typosquatting Packages in npm and PyPI
 

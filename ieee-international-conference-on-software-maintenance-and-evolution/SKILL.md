@@ -1,6 +1,5 @@
 ---
 name: "ieee-international-conference-on-software-maintenance-and-evolution"
-name_ar: "مؤتمر ICSME"
 description: >-
   Use when targeting IEEE International Conference on Software Maintenance and Evolution (ICSME) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for software maintenance.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ieee
   - international
@@ -21,14 +19,10 @@ examples:
   - Use ieee international conference on software maintenance and evolution for this task
   - Help me apply ieee international conference on software maintenance and evolution to my current project
 name_zh: "ICSME 投稿匹配"
-description_ar: "استخدمه عند الاستهداف لمؤتمر IEEE International Conference on Software Maintenance and Evolution (ICSME) أو عند تحديد ما إذا كانت مخطوطة علوم حاسوب تناسب هذه المنصة. يرمّز ملاءمة المؤتمر وتأطيره ومعيار الأدلة وفحوص دورة التقديم وموقف الرد ومخاطر الرفض المكتبي لصيانة البرمجيات."
 description_zh: "判断软件维护、演化、程序理解、重构、技术债或实证软件工程论文是否适合投 IEEE ICSME，帮助梳理贡献定位、真实仓库证据、投稿周期与审稿回复策略，并规避选题不合范围导致的直接拒稿。"
 examples_zh:
   - "帮我评估这篇技术债论文和 ICSME 的匹配度"
   - "按 ICSME 的会议要求检查我的仓库挖掘论文是否够格"
-examples_ar:
-  - "استخدم مؤتمر ICSME لهذه المهمة"
-  - "ساعدني في تطبيق مؤتمر ICSME على مشروعي الحالي"
 ---
 
 # IEEE International Conference on Software Maintenance and Evolution (ICSME)

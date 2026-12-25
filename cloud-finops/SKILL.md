@@ -1,6 +1,5 @@
 ---
 name: cloud-finops
-name_ar: "Cloud FinOps"
 description: >-
   Use for any cloud cost question on AWS, Azure or Google Cloud - a bill that
   jumped or one service that spiked (NAT gateway, egress, storage), cost anomaly
@@ -15,7 +14,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - cloud
   - finops
@@ -23,15 +21,11 @@ examples:
   - Use cloud finops for this task
   - Help me apply cloud finops to my current project
 name_zh: "云 FinOps 成本分析"
-description_ar: "تُستخدم لأي سؤال حول تكاليف السحابة على AWS أو Azure أو Google Cloud — فاتورة قفزت أو خدمة ارتفعت (NAT gateway، egress، تخزين)، أو حدود تنبيه شذوذ التكلفة، أو الإنفاق غير الموسوم أو غير المخصص وتنظيف الوسوم للعرض أو إعادة المحاسبة، أو Savings Plans أو Reserved Instances أو خصومات الاستخدام الملتزم (الاستغلال، التغطية، الالتزام غير المستخدم، معدل التوفير الفعلي، هل تشتري المزيد)، أو ما إذا كانت التكلفة لكل طلب أو لكل عميل قد تدهورت. يقرأ تصدير فوترة FOCUS بسكربتات stdlib."
 description_zh: >-
   基于 FOCUS 标准账单导出，用本地脚本分析 AWS、Azure、GCP 云成本问题，包括费用突增、异常告警阈值、未打标签支出、预留实例与节省计划利用率以及单位成本恶化。
 examples_zh:
   - "这个月 AWS 账单突然涨了，帮我分析是哪个服务引起的"
   - "分析我们的 Savings Plans 覆盖率和使用率，判断该不该追加购买"
-examples_ar:
-  - "استخدم Cloud FinOps لهذه المهمة"
-  - "ساعدني في تطبيق Cloud FinOps على مشروعي الحالي"
 ---
 
 # Cloud FinOps

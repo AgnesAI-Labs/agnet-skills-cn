@@ -1,6 +1,5 @@
 ---
 name: "jama-scope-fit"
-name_ar: "JAMA: ملاءمة النطاق"
 description: >-
   Use when judging whether a clinical study clears JAMA's general-medical-importance bar before investing in a full submission. Assesses fit and article-type match; it does NOT design the study or write the paper.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jama
   - scope
@@ -18,14 +16,10 @@ examples:
   - Use jama scope fit for this task
   - Help me apply jama scope fit to my current project
 name_zh: "《JAMA》范围与重要性匹配"
-description_ar: "يُستخدم عند الحكم على ما إذا كانت الدراسة السريرية تتجاوز معيار الأهمية الطبية العامة لـ JAMA قبل الاستثمار في تقديم كامل. يقيّم الملاءمة ومطابقة نوع المقال؛ ولا يصمم الدراسة أو يكتب الورقة."
 description_zh: "在投入完整投稿前判断临床研究能否达到 JAMA 的总体医学重要性门槛，评估与 JAMA 的契合度和文章类型是否匹配；不负责研究设计或写作。"
 examples_zh:
   - "这个结果感觉太专科了，帮我判断够不够 JAMA 的总体医学重要性"
   - "我该投 JAMA 正刊、JAMA 子刊还是专科期刊，帮我做范围匹配评估"
-examples_ar:
-  - "استخدم JAMA: ملاءمة النطاق لهذه المهمة"
-  - "ساعدني في تطبيق JAMA: ملاءمة النطاق على مشروعي الحالي"
 ---
 
 # Scope & Importance Fit (jama-scope-fit)

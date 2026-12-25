@@ -1,23 +1,17 @@
 ---
 name: azure-mgmt-apicenter-dotnet
-name_ar: "Azure API Center (.NET)"
 name_zh: "API Center .NET"
-description_ar: "Azure API Center SDK لـ .NET. إدارة مركزية لجرد API مع الحكم والإصدارات والاكتشاف. يُستخدم لإنشاء خدمات API ومساحات العمل وAPIs والإصدارات والتعريفات والبيئات والنشرات ومخططات البيانات الوصفية. التشغيلات: «API Center» و«ApiCenterService» و«ApiCenterWorkspace» و«ApiCenterApi» و«API inventory» و«API governance» و«API versioning» و«API catalog» و«API discovery»."
 description: "Azure API Center SDK for .NET. Centralized API inventory management with governance, versioning, and discovery. Use for creating API services, workspaces, APIs, versions, definitions, environments, deployments, and metadata schemas. Triggers: \"API Center\", \"ApiCenterService\", \"ApiCenterWorkspace\", \"ApiCenterApi\", \"API inventory\", \"API governance\", \"API versioning\", \"API catalog\", \"API discovery\"."
 description_zh: "Azure API Center .NET SDK：集中管理 API 清单，覆盖治理、版本控制与发现，可管理服务、工作区、API、版本、定义、环境、部署与元数据结构。做 API 目录治理时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Register a new API in API Center"
   - "List the API inventory for our org"
 examples_zh:
   - "在 API Center 登记一个新 API"
   - "盘点一下我们组织的 API 清单"
-examples_ar:
-  - "سجّل API جديدًا في API Center"
-  - "اعرض جرد API لمؤسستنا"
 author: Microsoft
 version: 1.0.0
 tags:

@@ -1,6 +1,5 @@
 ---
 name: "jeg-replication-and-data-policy"
-name_ar: "سياسة التكرار والبيانات — JEG"
 description: >-
   Use when preparing Journal of Economic Growth (JEG) data availability statements, replication code, calibration files, digitized historical sources, GIS layers, and Springer Nature research-data documentation for empirical, quantitative, or theoretical growth and comparative-development papers.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jeg
   - replication
@@ -19,14 +17,10 @@ examples:
   - Use jeg replication and data policy for this task
   - Help me apply jeg replication and data policy to my current project
 name_zh: "《Journal of Economic Growth》复现与数据政策"
-description_ar: "استخدمها عند إعداد بيانات توفر البيانات وكود التكرار وملفات المعايرة والمصادر التاريخية المرقمنة وطبقات GIS وتوثيق بيانات البحث في Springer Nature لمخطوطات النمو والتنمية المقارنة التجريبية أو الكمية أو النظرية في Journal of Economic Growth (JEG)."
 description_zh: "按 Springer Nature 的研究数据政策准备《Journal of Economic Growth》的数据可得性声明、复现代码、校准文件、数字化史料与 GIS 图层文档，并给出受限数据的获取说明。"
 examples_zh:
   - "JEG 投稿要写数据可得性声明，帮我把公开和受限数据分别说明"
   - "帮我整理历史增长数据的来源、许可和复现代码包以满足 JEG 要求"
-examples_ar:
-  - "استخدم سياسة التكرار والبيانات — JEG لهذه المهمة"
-  - "ساعدني في تطبيق سياسة التكرار والبيانات — JEG على مشروعي الحالي"
 ---
 
 # Replication & Data Policy (jeg-replication-and-data-policy)

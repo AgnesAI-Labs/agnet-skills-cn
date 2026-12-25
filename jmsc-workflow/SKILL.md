@@ -1,6 +1,5 @@
 ---
 name: "jmsc-workflow"
-name_ar: "سير العمل — 管理科学学报"
 description: >-
   Use when deciding which jmsc-* sub-skill to invoke next, or when sequencing a 《管理科学学报》 (Journal of Management Sciences in China) manuscript from decision-problem formulation through rebuttal. The key fork is 数理 (model/proof/algorithm) vs 经验实证 (regression/survey). Routes — does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jmsc
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use jmsc workflow for this task
   - Help me apply jmsc workflow to my current project
 name_zh: "《管理科学学报》项目流程"
-description_ar: "استخدمها عند تقرير مهارة jmsc-* الفرعية التي تستدعيها تاليًا، أو عند ترتيب مخطوطة 《管理科学学报》 (Journal of Management Sciences in China) من صياغة مشكلة القرار حتى الرد على المحكمين. التفرع الرئيسي هو 数理 (نموذج/برهان/خوارزمية) مقابل 经验实证 (انحدار/مسح). توجّه — ولا تحل محل — المهارات المتخصصة."
 description_zh: "在《管理科学学报》的写作流程中判断下一个该用的 jmsc-* 子技能，覆盖从决策问题形式化到审稿回复的全过程，关键分叉是先判断属于数理型（模型/证明/算法）还是经验实证型。"
 examples_zh:
   - "我不确定这篇稿子该走《管理科学学报》的数理主线还是先做匹配定位，帮我指个方向"
   - "帮我给这篇《管理科学学报》论文从问题形式化到返修回复排一套技能调用顺序"
-examples_ar:
-  - "استخدم سير العمل — 管理科学学报 لهذه المهمة"
-  - "ساعدني في تطبيق سير العمل — 管理科学学报 على مشروعي الحالي"
 ---
 
 # 《管理科学学报》工作流（jmsc-workflow）

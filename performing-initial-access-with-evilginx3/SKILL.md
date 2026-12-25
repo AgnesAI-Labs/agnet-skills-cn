@@ -1,6 +1,5 @@
 ---
 name: "performing-initial-access-with-evilginx3"
-name_ar: "الوصول الأولي بـ EvilGinx3"
 description: >-
   Perform authorized initial access using EvilGinx3 adversary-in-the-middle phishing framework to capture session tokens and bypass multi-factor authentication during red team engagements.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - initial
   - access
@@ -18,14 +16,10 @@ examples:
   - Use performing initial access with evilginx3 for this task
   - Help me apply performing initial access with evilginx3 to my current project
 name_zh: "EvilGinx3 初始访问钓鱼"
-description_ar: "نفّذ وصولًا أوليًا مصرّحًا به باستخدام إطار التصيّد الرجل-في-الوسط EvilGinx3 لالتقاط رموز الجلسات وتجاوز المصادقة متعددة العوامل خلال مهام الفريق الأحمر."
 description_zh: "在授权红队行动中使用 EvilGinx3 中间人钓鱼框架搭建反向代理，捕获受害者的完整认证流程、会话 Cookie 与 MFA 令牌，演示绕过多因素认证的初始访问风险。"
 examples_zh:
   - "红队演练里用 EvilGinx3 搭一个反向代理钓鱼站点，演示如何绕过 MFA 拿到会话"
   - "帮我部署 EvilGinx3 并配置好针对 Microsoft 登录页的钓鱼链接"
-examples_ar:
-  - "استخدم الوصول الأولي بـ EvilGinx3 لهذه المهمة"
-  - "ساعدني في تطبيق الوصول الأولي بـ EvilGinx3 على مشروعي الحالي"
 ---
 # Performing Initial Access with EvilGinx3
 

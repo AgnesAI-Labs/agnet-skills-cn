@@ -1,6 +1,5 @@
 ---
 name: "icse-artifact-evaluation"
-name_ar: "تقييم مواد ICSE"
 description: >-
   Use when preparing an artifact for the ICSE Artifact Evaluation track after paper acceptance, covering the ACM badge system (Available, Reusable, Results Reproduced/Replicated), evaluator-proof packaging, archival requirements, open licensing, and the January-window timeline anchored to recent cycles.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - icse
   - artifact
@@ -18,14 +16,10 @@ examples:
   - Use icse artifact evaluation for this task
   - Help me apply icse artifact evaluation to my current project
 name_zh: "ICSE 产物评估"
-description_ar: "استخدمه عند إعداد مادة لمسار تقييم مواد ICSE بعد قبول الورقة، ويغطي نظام شارات ACM (Available وReusable وResults Reproduced/Replicated)، والتعبئة المثبتة للمقيّم، ومتطلبات الأرشفة، والترخيص المفتوح، والجدول الزمني لنافذة يناير المرتبط بالدورات الحديثة."
 description_zh: "ICSE 录用论文的 Artifact Evaluation 赛道准备：按 ACM 标准申请 Available、Reusable、Results Reproduced/Replicated 徽章，完成评审人友好的打包、归档要求与开放许可，并把握近期周期的一月窗口时间安排。"
 examples_zh:
   - "ICSE 论文录用了，帮我把 artifact 整理到能拿 Results Reproduced 徽章的程度"
   - "ICSE artifact evaluation 的一月窗口前，我需要准备哪些归档和许可证材料"
-examples_ar:
-  - "استخدم تقييم مواد ICSE لهذه المهمة"
-  - "ساعدني في تطبيق تقييم مواد ICSE على مشروعي الحالي"
 ---
 
 # ICSE Artifact Evaluation

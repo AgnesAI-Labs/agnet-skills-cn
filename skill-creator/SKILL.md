@@ -10,18 +10,11 @@ description_zh: 编写新 Agent Skill 的规范与方法
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-description_ar: "أنشئ مهارات جديدة، وعدّل المهارات الحالية وحسّنها، وقس أداء المهارات. يُستخدم عندما يريد المستخدمون إنشاء مهارة من الصفر، أو تحرير مهارة حالية أو تحسينها، أو تشغيل تقييمات لاختبار مهارة، أو قياس أداء مهارة بتحليل التباين، أو تحسين وصف مهارة لدقة تفعيل أفضل."
-name_ar: "منشئ المهارات"
-category_name_ar: "أدوات المطوّرين"
 sort: 2
 examples_zh:
   - 帮我写一个新的技能
   - 把这个流程做成一个 skill
   - 按规范创建一个技能包
-examples_ar:
-  - "ساعدني في كتابة مهارة جديدة"
-  - "حوّل مسار العمل هذا إلى مهارة"
-  - "أنشئ حزمة مهارة وفق المواصفات"
 examples:
   - Help me write a new skill
   - Turn this workflow into a skill

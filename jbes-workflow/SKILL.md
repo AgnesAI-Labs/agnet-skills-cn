@@ -1,6 +1,5 @@
 ---
 name: "jbes-workflow"
-name_ar: "سير العمل — JBES"
 description: >-
   Use when deciding which jbes-* sub-skill to invoke next, or when sequencing methods-paper work from topic selection through rebuttal for a Journal of Business & Economic Statistics (JBES) submission. Routes — it does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jbes
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use jbes workflow for this task
   - Help me apply jbes workflow to my current project
 name_zh: "《Journal of Business & Economic Statistics》项目流程"
-description_ar: "استخدمها عند تقرير مهارة jbes-* الفرعية التي تستدعيها تاليًا، أو عند ترتيب عمل الورقة المنهجية من اختيار الموضوع حتى الرد على المحكمين لتقديم إلى Journal of Business & Economic Statistics (JBES). توجّه — ولا تحل محل — المهارات المتخصصة."
 description_zh: "作为《Journal of Business & Economic Statistics》（JBES）稿件分流技能，判断当前阶段应调用哪个 jbes 专项技能，并安排方法论文从选题到审稿回复的推进顺序。"
 examples_zh:
   - "我在写 JBES 方法论文，帮我判断现在该用哪个 jbes 子技能"
   - "帮我把 JBES 从选题、理论验证到投稿和回复的流程理一遍"
-examples_ar:
-  - "استخدم سير العمل — JBES لهذه المهمة"
-  - "ساعدني في تطبيق سير العمل — JBES على مشروعي الحالي"
 ---
 
 # JBES Workflow Router (jbes-workflow)

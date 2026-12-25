@@ -1,6 +1,5 @@
 ---
 name: otel-js
-name_ar: "OpenTelemetry لـ Node.js"
 description: >-
   OpenTelemetry for Node.js adds distributed tracing and metrics to a service
   and exports them over OTLP to any backend. Use when a user asks to add
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - opentelemetry
   - tracing
@@ -24,15 +22,11 @@ examples:
   - Use otel js for this task
   - Help me apply otel js to my current project
 name_zh: "OpenTelemetry Node.js 遥测"
-description_ar: "يضيف OpenTelemetry لـ Node.js التتبع الموزع والمقاييس إلى الخدمة ويصدّرها عبر OTLP إلى أي خلفية. استخدمه عندما يطلب المستخدم إضافة تتبع موزع، أو جمع المقاييس، أو أدوات تتبع طلبات HTTP، أو تتبع استعلامات قواعد البيانات، أو إعداد الرصد للخدمات المصغرة. يغطي SDK الحالي (resourceFromAttributes، وخطاف محمّل ESM، وقواعد نقطة نهاية OTLP)."
 description_zh: >-
   为 Node.js 服务接入 OpenTelemetry，自动埋点采集分布式追踪和指标并通过 OTLP 导出到任意后端，可追踪 HTTP 请求、Express 路由和数据库查询。
 examples_zh:
   - "给订单 API 加上 OpenTelemetry 追踪，发送到 4318 端口的 Collector"
   - "帮我给 Express 服务配置 OTel 指标并导出到 Grafana Tempo"
-examples_ar:
-  - "استخدم OpenTelemetry لـ Node.js لهذه المهمة"
-  - "ساعدني في تطبيق OpenTelemetry لـ Node.js على مشروعي الحالي"
 ---
 
 # OpenTelemetry for Node.js

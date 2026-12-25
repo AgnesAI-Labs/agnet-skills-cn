@@ -1,6 +1,5 @@
 ---
 name: "limnology-and-oceanography"
-name_ar: "الملاءمة لمجلة Limnology and Oceanography"
 description: >-
   Use when targeting Limnology and Oceanography or deciding whether an aquatic-sciences manuscript fits this venue. Encodes the journal's fit, the aquatic-process-insight bar, biogeochemical and plankton/microbial evidence expectations, ASLO house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - limnology
   - oceanography
@@ -17,14 +15,10 @@ examples:
   - Use limnology and oceanography for this task
   - Help me apply limnology and oceanography to my current project
 name_zh: "《Limnology and Oceanography》选刊定位"
-description_ar: "استخدمها عند الاستهداف في Limnology and Oceanography أو عند تقرير ما إذا كانت مخطوطة في علوم المياه تناسب هذه المجلة. يرمّز ملاءمة المجلة ومعيار رؤية العمليات المائية وتوقعات الأدلة الجيوكيميائية الحيوية والعوالق/الميكروبات وأسلوب ASLO وإعادة فحص التقديم الرسمي واستدلالات الرفض المكتبي."
 description_zh: "评估水生科学稿件是否适合 ASLO 旗舰刊 Limnology and Oceanography，考察淡水与海洋过程洞察门槛、生物地球化学和浮游与微生物证据要求、ASLO 体例及高频桌拒情形。"
 examples_zh:
   - "我的湖泊碳循环研究适不适合投 Limnology and Oceanography"
   - "帮我判断这篇近海浮游微生物论文的证据够不够该刊门槛"
-examples_ar:
-  - "استخدم الملاءمة لمجلة Limnology and Oceanography لهذه المهمة"
-  - "ساعدني في تطبيق الملاءمة لمجلة Limnology and Oceanography على مشروعي الحالي"
 ---
 
 # Limnology and Oceanography (limnology-and-oceanography)

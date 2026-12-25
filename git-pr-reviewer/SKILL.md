@@ -1,6 +1,5 @@
 ---
 name: git-pr-reviewer
-name_ar: "مراجع طلبات السحب"
 description: >-
   Review pull requests for code quality, security issues, and best practices.
   Use when reviewing PRs, checking code changes, or analyzing diffs before
@@ -11,7 +10,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - git
   - pr
@@ -20,15 +18,11 @@ examples:
   - Use git pr reviewer for this task
   - Help me apply git pr reviewer to my current project
 name_zh: "Git PR 代码审查"
-description_ar: "راجع طلبات السحب لجودة الشيفرة والمشكلات الأمنية وأفضل الممارسات. يُستخدم عند مراجعة طلبات السحب، أو فحص تغييرات الشيفرة، أو تحليل الفروق قبل الدمج."
 description_zh: >-
   审查 pull request 中的代码质量、安全漏洞、性能问题和测试覆盖，按检查清单逐项核对并输出问题汇总与审批建议。
 examples_zh:
   - "审查当前分支相对 main 的改动，重点看安全问题和测试覆盖。"
   - "合并前检查这个 PR 有没有 SQL 注入、硬编码密钥之类的隐患。"
-examples_ar:
-  - "استخدم مراجع طلبات السحب لهذه المهمة"
-  - "ساعدني في تطبيق مراجع طلبات السحب على مشروعي الحالي"
 ---
 
 # Git PR Reviewer

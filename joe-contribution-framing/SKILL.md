@@ -1,6 +1,5 @@
 ---
 name: "joe-contribution-framing"
-name_ar: "صياغة المساهمة — JoE"
 description: >-
   Use when a Journal of Econometrics (JoE) manuscript has a correct result but fails to articulate why it matters to econometrics. Frames the methodological contribution as a general, reusable advance rather than a narrow technical fix.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - joe
   - contribution
@@ -18,14 +16,10 @@ examples:
   - Use joe contribution framing for this task
   - Help me apply joe contribution framing to my current project
 name_zh: "《Journal of Econometrics》贡献凝练"
-description_ar: "استخدمها عندما تحتوي مخطوطة Journal of Econometrics (JoE) على نتيجة صحيحة لكنها تفشل في بيان لماذا تهم الاقتصاد القياسي. تؤطّر المساهمة المنهجية كتقدم عام قابل لإعادة الاستخدام لا كإصلاح تقني ضيق."
 description_zh: "当《Journal of Econometrics》（JoE）稿件的结果正确却没说清为什么对计量经济学重要时，把方法贡献框定为可推广、可复用的普适推进，而不是一次性的技术修补。"
 examples_zh:
   - "审稿人说我的估计量承认正确但不知道谁会用，帮我重写贡献陈述让它成为通用方法"
   - "帮我把这个计量方法的小修正提炼成对计量经济学领域有普遍意义的贡献"
-examples_ar:
-  - "استخدم صياغة المساهمة — JoE لهذه المهمة"
-  - "ساعدني في تطبيق صياغة المساهمة — JoE على مشروعي الحالي"
 ---
 
 # Contribution Framing (joe-contribution-framing)

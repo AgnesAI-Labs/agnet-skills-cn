@@ -1,6 +1,5 @@
 ---
 name: ffmpeg
-name_ar: "معالجة الوسائط بـ FFmpeg"
 description: >-
   Transcode, convert, edit, and process audio and video with FFmpeg. Use when a
   user asks to convert video formats (webm to mp4, mkv to mp4), extract audio
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - ffmpeg
   - video
@@ -25,15 +23,11 @@ examples:
   - Use ffmpeg for this task
   - Help me apply ffmpeg to my current project
 name_zh: "FFmpeg 音视频处理"
-description_ar: "حوّل وعدّل وعالج الصوت والفيديو باستخدام FFmpeg. استخدم عندما يطلب المستخدم تحويل صيغ الفيديو (webm إلى mp4، mkv إلى mp4)، أو استخراج الصوت من الفيديو، أو ضغط ملفات الفيديو، أو قص المقاطع، أو دمج الفيديوهات، أو إضافة ترجمات، أو إنشاء صور مصغرة، أو تطبيق مرشحات، أو تغيير الدقة أو معدل البت، أو إعادة ترميز الوسائط، أو إنشاء GIF من الفيديو، أو إضافة علامات مائية، أو تسوية الصوت، أو بث الوسائط، أو بناء خطوط معالجة وسائط مؤتمتة."
 description_zh: >-
   使用 FFmpeg 转码、转换、剪辑和处理音视频，涵盖格式转换、提取音频、压缩体积、裁剪拼接、添加字幕、生成缩略图、应用滤镜、调整分辨率和码率、制作 GIF、加水印与音频响度标准化。
 examples_zh:
   - "把这个 WebM 视频转成 iPhone 能播放的 MP4，顺便压缩到 20MB 以内"
   - "从这段视频里每 10 秒截一张缩略图，再把背景音乐提取成 MP3"
-examples_ar:
-  - "استخدم معالجة الوسائط بـ FFmpeg لهذه المهمة"
-  - "ساعدني في تطبيق معالجة الوسائط بـ FFmpeg على مشروعي الحالي"
 ---
 
 # FFmpeg

@@ -1,6 +1,5 @@
 ---
 name: "past-and-present"
-name_ar: "Past & Present"
 description: >-
   Use when targeting Past & Present or deciding whether a social, economic, or cultural history manuscript fits this venue. Encodes the journal's fit, its problem-driven "big question" argument bar, primary-source and historiographical expectations, Chicago house style and double-blind norms, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - past
   - present
@@ -17,14 +15,10 @@ examples:
   - Use past and present for this task
   - Help me apply past and present to my current project
 name_zh: "《Past & Present》期刊匹配"
-description_ar: "استخدمه عند استهداف Past & Present أو تقرير ما إذا كانت مخطوطة تاريخ اجتماعي أو اقتصادي أو ثقافي تناسب هذه الجهة. يتضمن ملاءمة الدورية ومعيار حجتها «السؤال الكبير» المدفوعة بمشكلة وتوقعات المصادر الأولية والتأريخ وأسلوب Chicago وأعراف التعمية المزدوجة وإعادة الفحص الرسمي عند الإرسال وتقنيات الرفض المكتبي."
 description_zh: "判断社会、经济或文化史稿件是否契合《Past & Present》：围绕该刊以重大问题驱动论证的传统，检查一手史料与史学史功底、Chicago 格式与双盲规范，并给出直接拒稿风险提示。"
 examples_zh:
   - "我写的英国工人运动史论文适不适合投 Past & Present"
   - "帮我按 Past & Present 的“大问题”取径重新组织论证并检查投稿要求"
-examples_ar:
-  - "استخدم Past & Present لهذه المهمة"
-  - "ساعدني في تطبيق Past & Present على مشروعي الحالي"
 ---
 
 # Past & Present (past-and-present)

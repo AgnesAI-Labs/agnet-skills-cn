@@ -1,23 +1,17 @@
 ---
 name: knowledge-source-ingest
-name_ar: "استيعاب المصادر الخارجية"
 name_zh: "外部源增量摄取"
-description_ar: "استوعب المصادر الخارجية القابلة للتعداد في Knowledge بشكل تدريجي مع هوية مصدر أساسية، وبيانات لقطات محفوظة، ومقارنة فروق واعية بالتداخل، وتسوية العناصر المتغيرة أو المحذوفة. يشمل أداة بيانات وصفية عامة، ومحوّل Discrawl للقراءة فقط، ومُنظّم قراءة Slack، وقارئ Gmail للقراءة فقط (عبر Composio CLI) مع مُنظّمه."
 description: Incrementally ingest enumerable external sources into Knowledge with canonical source identity, retained snapshot manifests, overlap-aware diffing, and reconciliation of changed or deleted items. Includes a generic manifest tool, a read-only Discrawl adapter, a Slack read normalizer, and a read-only Gmail reader (through the Composio CLI) with its normalizer.
 description_zh: "把可枚举的外部源（聊天频道、issue 流、订阅源、邮箱）增量摄取进 Knowledge：规范源身份、保留快照清单、重叠感知 diff 与变更/删除项的对账，附 Discrawl/Slack/Gmail 适配器。持续订阅类来源的摄取时使用。"
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 examples:
   - "Ingest our Slack channel into knowledge"
   - "Diff what changed since the last ingest"
 examples_zh:
   - "把我们的 Slack 频道摄取进知识库"
   - "对比一下上次摄取之后有哪些变化"
-examples_ar:
-  - "استوعب قناة Slack الخاصة بنا في المعرفة"
-  - "قارن ما تغيّر منذ آخر استيعاب"
 author: OpenClaw
 version: 1.0.0
 tags:

@@ -1,23 +1,17 @@
 ---
 name: expo-brownfield
-name_ar: "دمج Expo في تطبيق أصلي (Brownfield)"
 name_zh: "Expo 棕地集成"
-description_ar: "يدمج Expo وReact Native في تطبيق iOS أو Android أصلي موجود. يُستخدم للدمج البنيوي أو تضمين شاشة React Native في SwiftUI/UIKit أو Kotlin أو تغليف AAR/XCFramework. يغطي الأساليب المعزولة والمتكاملة. لبناء أو توزيع تطبيق أصلي بحت باستخدام EAS استخدم eas-app-stores."
 description: Integrate Expo and React Native into an existing native iOS or Android app. Use for brownfield, embedding a React Native screen in SwiftUI/UIKit or Kotlin, or AAR/XCFramework packaging. Covers isolated and integrated approaches. For building or distributing a purely native app with EAS, use eas-app-stores.
 description_zh: "把 Expo 和 React Native 渐进式集成进既有原生 iOS/Android 应用：在 SwiftUI/UIKit 或 Kotlin 中嵌入 RN 屏幕、AAR/XCFramework 打包，覆盖隔离与一体化两种方式。给原生应用加 RN 时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 examples:
   - "Embed a React Native screen in our iOS app"
   - "Package Expo as an XCFramework"
 examples_zh:
   - "在我们的 iOS 应用里嵌入一个 RN 屏幕"
   - "把 Expo 打包成 XCFramework"
-examples_ar:
-  - "ضمّن شاشة React Native في تطبيق iOS لدينا"
-  - "غلّف Expo كـ XCFramework"
 author: Expo
 version: 1.0.0
 tags:

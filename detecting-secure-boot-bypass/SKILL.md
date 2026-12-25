@@ -1,6 +1,5 @@
 ---
 name: "detecting-secure-boot-bypass"
-name_ar: "كشف تجاوز Secure Boot"
 description: >-
   Detect UEFI Secure Boot bypasses and bootkits such as BlackLotus and Bootkitty by verifying Secure Boot state, checking dbx revocation currency, and hashing EFI boot binaries against known-bad sets using mokutil, efi-readvar/dbxtool, CHIPSEC, sbverify/pesign, and Windows Confirm-SecureBootUEFI. Use when auditing fleet dbx rollout after a bootkit advisory or hunting for pre-OS persistence on a suspected-compromised endpoint.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - secure
   - boot
@@ -18,14 +16,10 @@ examples:
   - Use detecting secure boot bypass for this task
   - Help me apply detecting secure boot bypass to my current project
 name_zh: "UEFI Secure Boot 绕过检测"
-description_ar: "اكتشف تجاوزات UEFI Secure Boot وbootkits مثل BlackLotus وBootkitty بالتحقق من حالة Secure Boot، وفحص حداثة إلغاء dbx، وتجزئة ملفات إقلاع EFI مقابل مجموعات سيئة معروفة باستخدام mokutil وefi-readvar/dbxtool وCHIPSEC وsbverify/pesign وWindows Confirm-SecureBootUEFI. استخدمها عند تدقيق نشر dbx عبر الأسطول بعد استشارة bootkit أو البحث عن استمرار قبل نظام التشغيل على نقطة نهاية مشتبه باختراقها."
 description_zh: "检测 BlackLotus、Bootkitty 等 UEFI Secure Boot 绕过和引导套件，校验 Secure Boot 状态、dbx 吊销列表更新和 EFI 启动二进制哈希，使用 mokutil、dbxtool、CHIPSEC、sbverify 和 Confirm-SecureBootUEFI。"
 examples_zh:
   - "用 mokutil 和 dbxtool 检查这些 Linux 主机的 Secure Boot 状态和 dbx 吊销列表是否过期"
   - "排查这台疑似失陷的主机有没有被 Bootkitty 这类引导套件植入"
-examples_ar:
-  - "استخدم كشف تجاوز Secure Boot لهذه المهمة"
-  - "ساعدني في تطبيق كشف تجاوز Secure Boot على مشروعي الحالي"
 ---
 # Detecting Secure Boot Bypass
 

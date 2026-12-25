@@ -1,6 +1,5 @@
 ---
 name: polar
-name_ar: "Polar"
 description: >-
   Polar is a merchant-of-record billing platform for software: it sells
   products, subscriptions, license keys and usage-based plans and handles
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - payments
   - subscriptions
@@ -24,15 +22,11 @@ examples:
   - Use polar for this task
   - Help me apply polar to my current project
 name_zh: "Polar 订阅计费"
-description_ar: "Polar منصة فوترة كتاجر مسجل للبرمجيات: تبيع المنتجات والاشتراكات ومفاتيح الترخيص والخطط القائمة على الاستخدام وتتولى ضريبة المبيعات الدولية. يُستخدم عندما يطلب مطور إضافة المدفوعات أو الاشتراكات عبر Polar، أو إنشاء جلسات الدفع، أو التعامل مع خطافات Polar، أو التحقق من مفاتيح الترخيص، أو الاختبار في بيئة Polar التجريبية."
 description_zh: >-
   Polar 是面向软件商户的销售税代缴计费平台，支持一次性购买、订阅、许可证密钥和按量计费，处理全球增值税与销售税，涵盖 checkout 会话、webhook、密钥校验和沙箱测试。
 examples_zh:
   - "用 Polar 给 Next.js 应用加上 Pro 订阅，并接入 webhook 开通权限"
   - "帮我用 Polar 的许可证密钥给命令行工具加上付费授权校验"
-examples_ar:
-  - "استخدم Polar لهذه المهمة"
-  - "ساعدني في تطبيق Polar على مشروعي الحالي"
 ---
 
 # Polar — Monetization for Developers

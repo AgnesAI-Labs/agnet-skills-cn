@@ -1,6 +1,5 @@
 ---
 name: "interspeech-author-response"
-name_ar: "رد المؤلف على مراجعي INTERSPEECH"
 description: >-
   Use when INTERSPEECH reviews arrive and a rebuttal is due (13–20 April 2027; 24 April – 1 May in 2026) — triaging three-or-more speech reviewers with mixed science/engineering instincts, answering WER/MOS evidence doubts with material already in the 4-page record, keeping replies anonymous, and writing for the meta-reviewer who decides in June.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - interspeech
   - author
@@ -18,14 +16,10 @@ examples:
   - Use interspeech author response for this task
   - Help me apply interspeech author response to my current project
 name_zh: "INTERSPEECH 审稿回复"
-description_ar: "استخدمه عند وصول مراجعات INTERSPEECH وحلول موعد الرد (13–20 أبريل 2027؛ 24 أبريل – 1 مايو في 2026) — فرز ثلاثة مراجعين أو أكثر لمهارات علمية/هندسية مختلطة، والرد على شكوك أدلة WER/MOS بمواد موجودة أصلًا في سجل الصفحات الأربع، والحفاظ على سرية الردود، والكتابة للمراجع التلخيصي (meta-reviewer) الذي يقرر في يونيو."
 description_zh: "在 INTERSPEECH 的审稿回复窗口内处理三位以上科学与工程背景混杂的审稿人：用四页正文里已有的证据回应 WER/MOS 质疑、保持匿名，并写给六月做 meta-review 的领域主席。"
 examples_zh:
   - "INTERSPEECH 的 rebuttal 快截止了，帮我回应对 WER 提升不显著的质疑"
   - "三位审稿人对 MOS 实验意见不一致，INTERSPEECH 的回复该怎么写？"
-examples_ar:
-  - "استخدم رد المؤلف على مراجعي INTERSPEECH لهذه المهمة"
-  - "ساعدني في تطبيق رد المؤلف على مراجعي INTERSPEECH على مشروعي الحالي"
 ---
 
 # INTERSPEECH Author Response

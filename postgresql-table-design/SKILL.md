@@ -1,6 +1,5 @@
 ---
 name: postgresql-table-design
-name_ar: "تصميم جداول PostgreSQL"
 description: >-
   Use this skill when designing or reviewing a PostgreSQL-specific schema.
   Covers best-practices, data types, indexing, constraints, performance
@@ -11,7 +10,6 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - postgresql
   - table
@@ -20,15 +18,11 @@ examples:
   - Use postgresql table design for this task
   - Help me apply postgresql table design to my current project
 name_zh: "PostgreSQL 表结构设计"
-description_ar: "استخدم هذه المهارة عند تصميم أو مراجعة مخطط خاص بـ PostgreSQL. تغطي أفضل الممارسات وأنواع البيانات والفهرسة والقيود وأنماط الأداء والميزات المتقدمة"
 description_zh: >-
   面向 PostgreSQL 的表结构设计与评审指南，涵盖数据类型选择、约束、索引策略、性能模式、分区以及半结构化数据存储等高级特性，也适用于线上库的无停机改表规划。
 examples_zh:
   - "帮我评审这个 PostgreSQL 表结构，看看字段类型和索引有没有问题"
   - "这张订单表数据量很大，帮我设计按时间分区的方案"
-examples_ar:
-  - "استخدم تصميم جداول PostgreSQL لهذه المهمة"
-  - "ساعدني في تطبيق تصميم جداول PostgreSQL على مشروعي الحالي"
 ---
 
 # PostgreSQL Table Design

@@ -1,6 +1,5 @@
 ---
 name: "privacy-enhancing-technologies-symposium"
-name_ar: "ندوة تقنيات تعزيز الخصوصية"
 description: >-
   Use when targeting Privacy Enhancing Technologies Symposium (PETS) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for privacy.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - privacy
   - enhancing
@@ -19,14 +17,10 @@ examples:
   - Use privacy enhancing technologies symposium for this task
   - Help me apply privacy enhancing technologies symposium to my current project
 name_zh: "PETS 会议匹配"
-description_ar: "يُستخدم عند استهداف ندوة تقنيات تعزيز الخصوصية (PETS) أو تقرير ما إذا كانت مخطوطة علوم حاسوب تناسب هذا المحفل. يحدّد ملاءمة المؤتمر والتأطير ومعيار الأدلة وفحوصات دورة التقديم وموقف الرد على المراجعات ومخاطر الرفض المكتبي للخصوصية."
 description_zh: "判断隐私计算或隐私保护文稿是否适合投 Privacy Enhancing Technologies Symposium（PETS），覆盖匿名、差分隐私、隐私测量与政策感知系统等方向；该会要求隐私主张有明确对抗模型，且形式化或实证证据与之匹配。技能给出契合度、叙事框架、证据门槛、投稿周期核查、审稿回复姿态与直接拒稿风险，并提醒以当年 CFP 和作者指南为准。"
 examples_zh:
   - "我这篇差分隐私方向的论文适合投 PETS 吗，帮我评估契合度和对抗模型是否够清楚"
   - "帮我把这篇隐私测量文稿按 Privacy Enhancing Technologies Symposium 的偏好重新框定，并列出可能被拒的风险"
-examples_ar:
-  - "استخدم ندوة تقنيات تعزيز الخصوصية لهذه المهمة"
-  - "ساعدني في تطبيق ندوة تقنيات تعزيز الخصوصية على مشروعي الحالي"
 ---
 
 # Privacy Enhancing Technologies Symposium (PETS)

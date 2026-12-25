@@ -1,6 +1,5 @@
 ---
 name: "jpsp-theory-and-hypotheses"
-name_ar: "النظرية والفرضيات في JPSP"
 description: >-
   Use when building the theoretical argument and deriving testable hypotheses for a Journal of Personality and Social Psychology (JPSP) manuscript, where theoretical innovation is the primary bar and each study in the package must test a specific derivation. Structures the theory; it does not invent constructs or results.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jpsp
   - theory
@@ -18,14 +16,10 @@ examples:
   - Use jpsp theory and hypotheses for this task
   - Help me apply jpsp theory and hypotheses to my current project
 name_zh: "《Journal of Personality and Social Psychology》理论与假设"
-description_ar: "استخدم هذه المهارة عند بناء الحجة النظرية واستنباط فرضيات قابلة للاختبار لمخطوطة مجلة الشخصية وعلم النفس الاجتماعي (JPSP)، حيث الابتكار النظري هو المعيار الأساسي ويجب أن تختبر كل دراسة في الحزمة اشتقاقاً محدداً. تهيكل النظرية؛ ولا تبتكر المفاهيم أو النتائج."
 description_zh: "为 JPSP 稿件构建理论论证并推导可检验假设；JPSP 的首要门槛是理论创新，组合中的每项研究都要检验具体的理论推导。负责理论结构，不凭空编造构念或结果。"
 examples_zh:
   - "JPSP 审稿人质疑理论新颖性，帮我重构理论论证并让每个研究对应一条推导"
   - "帮我把这个社会心理学现象提炼成有生成力的理论假设"
-examples_ar:
-  - "استخدم النظرية والفرضيات في JPSP لهذه المهمة"
-  - "ساعدني في تطبيق النظرية والفرضيات في JPSP على مشروعي الحالي"
 ---
 
 # Theory & Hypotheses (jpsp-theory-and-hypotheses)

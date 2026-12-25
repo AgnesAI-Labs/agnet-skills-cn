@@ -1,23 +1,17 @@
 ---
 name: expo-app-clip
-name_ar: "App Clip في Expo"
 name_zh: "iOS App Clip"
-description_ar: "يضيف هدف iOS App Clip إلى تطبيق Expo. يُستخدم عندما يذكر المستخدم App Clip أو AASA أو apple-app-site-association أو appclips أو smart app banner أو يريد نشر iOS Clip خفيف يُستدعى من URL إلى جانب تطبيقه الرئيسي."
 description: Add an iOS App Clip target to an Expo app. Use when the user mentions App Clip, AASA, apple-app-site-association, appclips, smart app banner, or wants to ship a lightweight iOS Clip invoked from a URL alongside their parent app.
 description_zh: "给 Expo 应用添加 iOS App Clip target：AASA 配置、smart app banner 与轻量级 URL 触发的 Clip。提到 App Clip 或 apple-app-site-association 时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Add an App Clip to our Expo app"
   - "Set up the AASA file for the clip"
 examples_zh:
   - "给我们的 Expo 应用加 App Clip"
   - "为 Clip 配置一下 AASA 文件"
-examples_ar:
-  - "أضف App Clip إلى تطبيق Expo لدينا"
-  - "أعدّ ملف AASA للـ Clip"
 author: Expo
 version: 1.0.0
 tags:

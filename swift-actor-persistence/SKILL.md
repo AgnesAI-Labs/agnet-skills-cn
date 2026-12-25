@@ -1,23 +1,17 @@
 ---
 name: swift-actor-persistence
-name_ar: "استمرارية Actor في Swift"
 name_zh: "Swift Actor 持久化"
-description_ar: "استمرارية بيانات آمنة للخيوط في Swift باستخدام actors — ذاكرة تخزين مؤقت في الذاكرة مع تخزين مدعوم بملف، يزيل سباقات البيانات بالتصميم."
 description: Thread-safe data persistence in Swift using actors — in-memory cache with file-backed storage, eliminating data races by design.
 description_zh: "用 Swift actor 实现线程安全的数据持久化：内存缓存加文件落盘的组合模式，从设计上消除数据竞争（编译期保证）。做 Swift 并发数据层时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 examples:
   - "Build a thread-safe cache with actors"
   - "Persist this store safely across threads"
 examples_zh:
   - "用 actor 做一个线程安全的缓存"
   - "让这个存储跨线程安全落盘"
-examples_ar:
-  - "ابنِ ذاكرة تخزين مؤقت آمنة للخيوط باستخدام actors"
-  - "احفظ هذا المخزن بأمان عبر الخيوط"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

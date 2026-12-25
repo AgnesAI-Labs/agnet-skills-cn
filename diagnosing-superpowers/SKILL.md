@@ -1,23 +1,17 @@
 ---
 name: diagnosing-superpowers
-name_ar: "تشخيص جلسات Superpowers"
 name_zh: "Superpowers 会话诊断"
-description_ar: "استخدمها عندما تسوء جلسة superpowers ويريد شريكك البشري معرفة السبب — عمل متكرر، أو خطط مُتجاهلة، أو تعثّرات، أو نتائج سيئة، أو مهارة لم تُفعّل، أو «it took too long»، أو «why is it so expensive»، أو «what is it doing» — أو يريد إنشاء تقرير خطأ لمشرفي superpowers، للجلسة الحالية أو جلسة سابقة محددة بمعرّف أو مسار، على أي harness."
 description: "Use when a superpowers session went wrong and your human partner wants to know why — repeated work, ignored plans, stumbles, poor results, a skill that didn't fire, \"it took too long\", \"why is it so expensive\", \"what is it doing\" — or wants to build a bug report for the superpowers maintainers, for the current session or a past one identified by id or path, on any harness."
 description_zh: "当 superpowers 会话出问题（重复劳动、无视计划、技能未触发、耗时过长、费用过高）时，读取磁盘上的会话记录并基于证据报告发生了什么；也可为维护者整理 bug 报告。只报告，不做诊断结论。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Why did that session take so long?"
   - "Build a bug report from this session transcript"
 examples_zh:
   - "那次会话为什么跑了这么久？"
   - "根据会话记录整理一份 bug 报告"
-examples_ar:
-  - "لماذا استغرقت تلك الجلسة وقتًا طويلًا؟"
-  - "ابنِ تقرير خطأ من نص هذه الجلسة"
 author: Jesse Vincent
 version: 1.0.0
 tags:

@@ -1,23 +1,17 @@
 ---
 name: azure-security-keyvault-secrets-java
-name_ar: "أسرار Azure Key Vault لـ Java"
 name_zh: "Key Vault 机密 Java"
-description_ar: "SDK الخاص بأسرار Azure Key Vault لـ Java لإدارة الأسرار. استخدمها عند تخزين كلمات المرور أو مفاتيح API أو سلاسل الاتصال أو غيرها من بيانات التهيئة الحساسة أو استرجاعها أو إدارتها."
 description: Azure Key Vault Secrets Java SDK for secret management. Use when storing, retrieving, or managing passwords, API keys, connection strings, or other sensitive configuration data.
 description_zh: "Azure Key Vault Secrets Java SDK：安全存储和管理密码、API 密钥、连接字符串等敏感配置。在 Java 中管理机密时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 examples:
   - "Store an API key in Key Vault from Java"
   - "Read our DB connection string securely"
 examples_zh:
   - "在 Java 里把 API 密钥存进 Key Vault"
   - "安全地读取数据库连接字符串"
-examples_ar:
-  - "خزّن مفتاح API في Key Vault من Java"
-  - "اقرأ سلسلة اتصال قاعدة البيانات لدينا بأمان"
 author: Microsoft
 version: 1.0.0
 tags:

@@ -1,6 +1,5 @@
 ---
 name: "amann-proposal-framing"
-name_ar: "تأطير المقترح Annals"
 description: >-
   Use when writing the short proposal that gates an Academy of Management Annals (Annals) review — the ≤5-page, four-heading proposal submitted under the twice-yearly deadlines before any full review is invited. Builds the proposal; it does not gather the literature (amann-literature-synthesis) or run the portal preflight (amann-submission).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - amann
   - proposal
@@ -18,14 +16,10 @@ examples:
   - Use amann proposal framing for this task
   - Help me apply amann proposal framing to my current project
 name_zh: "《Academy of Management Annals》提案构思"
-description_ar: "يُستخدم عند كتابة المقترح القصير الذي يفتح مراجعة Academy of Management Annals (Annals) — مقترح ≤5 صفحات بأربعة عناوين يُقدَّم ضمن مواعيد مرتين سنويًا قبل طلب أي مراجعة كاملة. يبني المقترح؛ ولا يجمع الأدبيات (amann-literature-synthesis) أو ينفّذ الفحص النهائي للبوابة (amann-submission)."
 description_zh: "撰写管理学会年鉴的门槛材料——正文不超过 5 页、含四个标题栏目的提案，在每年 4 月 1 日与 10 月 1 日截止前提交，只有提案获邀才会进入完整综述评审。"
 examples_zh:
   - "帮我按 Annals 的四个标题要求写一份 5 页以内的综述提案"
   - "10 月 1 日截止前要交 Annals 提案，帮我看这份草稿够不够格"
-examples_ar:
-  - "استخدم تأطير المقترح Annals لهذه المهمة"
-  - "ساعدني في تطبيق تأطير المقترح Annals على مشروعي الحالي"
 ---
 
 # Proposal Framing — the Gate (amann-proposal-framing)

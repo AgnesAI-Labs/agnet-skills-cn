@@ -1,6 +1,5 @@
 ---
 name: compliance-checker
-name_ar: "مدقق الامتثال"
 description: >-
   Audits a codebase or business process for regulatory compliance across GDPR,
   HIPAA, SOC2, CCPA, and PCI-DSS. Scans for PII handling, data retention,
@@ -13,7 +12,6 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - compliance
   - checker
@@ -21,15 +19,11 @@ examples:
   - Use compliance checker for this task
   - Help me apply compliance checker to my current project
 name_zh: "合规审计检查"
-description_ar: "يدقق قاعدة كود أو عملية أعمال للامتثال التنظيمي عبر GDPR وHIPAA وSOC2 وCCPA وPCI-DSS. يفحص التعامل مع PII والاحتفاظ بالبيانات والتشفير وضوابط الوصول وتسجيل التدقيق وإدارة الموافقة ومشكلات نقل البيانات. يولّد تقرير امتثال منظماً بالنتائج وتحليل الفجوات وخطوات المعالجة ومتطلبات الأدلة."
 description_zh: >-
   依据 GDPR、HIPAA、SOC2、CCPA 和 PCI-DSS 审计代码库或业务流程，扫描 PII 处理、数据留存、加密、访问控制、审计日志等问题，输出结构化合规报告与整改步骤。
 examples_zh:
   - "帮我按 GDPR 和 SOC2 扫描这个代码库，看看有什么合规缺口"
   - "检查我们的用户数据处理流程是否符合 HIPAA"
-examples_ar:
-  - "استخدم مدقق الامتثال لهذه المهمة"
-  - "ساعدني في تطبيق مدقق الامتثال على مشروعي الحالي"
 ---
 
 # Compliance Checker

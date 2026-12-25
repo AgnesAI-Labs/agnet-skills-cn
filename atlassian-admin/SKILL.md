@@ -1,6 +1,5 @@
 ---
 name: atlassian-admin
-name_ar: "إدارة Atlassian"
 description: >-
   Use for Atlassian org administration: Jira or Confluence users and groups,
   permissions, SSO, marketplace apps or security policy. Audits permissions with
@@ -11,7 +10,6 @@ license: MIT
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - atlassian
   - admin
@@ -19,15 +17,11 @@ examples:
   - Use atlassian admin for this task
   - Help me apply atlassian admin to my current project
 name_zh: "Atlassian 组织管理"
-description_ar: "يُستخدم لإدارة مؤسسة Atlassian: مستخدمو ومجموعات Jira أو Confluence والأذونات وSSO وتطبيقات السوق أو سياسة الأمان. يدقق الأذونات بـ permission_audit_tool.py."
 description_zh: >-
   管理 Atlassian 组织后台，包括 Jira 与 Confluence 的用户和用户组、权限方案、SSO、Marketplace 应用与安全策略，并可用脚本审计权限配置。
 examples_zh:
   - "帮我把新入职的 5 名员工加入 Jira 和 Confluence 的研发组"
   - "审计一下我们 Jira 项目里哪些用户组权限过宽"
-examples_ar:
-  - "استخدم إدارة Atlassian لهذه المهمة"
-  - "ساعدني في تطبيق إدارة Atlassian على مشروعي الحالي"
 ---
 
 # Atlassian Administrator Expert

@@ -1,23 +1,17 @@
 ---
 name: using-git-worktrees
-name_ar: "استخدام أشجار عمل Git"
 name_zh: "Git worktree 隔离"
-description_ar: "يُستخدم عند بدء عمل على ميزة يحتاج إلى عزلة عن مساحة العمل الحالية أو قبل تنفيذ خطط التوطين — يضمن وجود مساحة عمل معزولة عبر الأدوات الأصلية أو العودة إلى git worktree"
 description: Use when starting feature work that needs isolation from current workspace or before executing implementation plans - ensures an isolated workspace exists via native tools or git worktree fallback
 description_zh: "开始需要与当前工作区隔离的特性开发或执行实现计划之前使用：确保存在隔离工作区——优先用平台原生工具，必要时回退到手动 git worktree；先检测已有隔离再创建。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Set up an isolated workspace for this feature"
   - "Create a worktree before implementing the plan"
 examples_zh:
   - "给这个特性开一个隔离的工作区"
   - "实施计划之前先建好 worktree"
-examples_ar:
-  - "أنشئ مساحة عمل معزولة لهذه الميزة"
-  - "أنشئ شجرة عمل قبل تنفيذ الخطة"
 author: Jesse Vincent
 version: 1.0.0
 tags:

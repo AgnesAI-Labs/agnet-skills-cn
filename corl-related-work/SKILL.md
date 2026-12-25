@@ -1,6 +1,5 @@
 ---
 name: "corl-related-work"
-name_ar: "الأعمال ذات الصلة في CoRL"
 description: >-
   Use when positioning a CoRL paper against the literature — the robot-learning lineage across CoRL/RSS/ICRA, the ML-methods stream from NeurIPS/ICLR/ICML, the fast-moving VLA and foundation-model wave, classical robotics baselines, concurrent arXiv work, and PMLR citation hygiene including the year-offset trap.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - corl
   - related
@@ -18,14 +16,10 @@ examples:
   - Use corl related work for this task
   - Help me apply corl related work to my current project
 name_zh: "CoRL 相关工作"
-description_ar: "استخدمه عند تحديد موقع ورقة CoRL مقابل الأدبيات — سلالة تعلم الروبوتات عبر CoRL/RSS/ICRA، ومساق أساليب ML من NeurIPS/ICLR/ICML، وموجة VLA والنماذج التأسيسية سريعة الحركة، وخطوط أساس الروبوتات الكلاسيكية، وأعمال arXiv المتزامنة، ونظافة استشهادات PMLR بما في ذلك فخ إزاحة السنة."
 description_zh: "为 CoRL 论文做文献定位，覆盖 CoRL/RSS/ICRA 的机器人学习脉络、NeurIPS/ICLR/ICML 的方法线、快速演进的 VLA 与基础模型、经典机器人基线、同期 arXiv 工作，以及 PMLR 引用年份偏移的注意点。"
 examples_zh:
   - "帮我重写 CoRL 论文的相关工作，串起机器人学习和 ML 方法两条线"
   - "我只引了机器人会议，审稿人说没覆盖 VLA 和基础模型文献，怎么补？"
-examples_ar:
-  - "استخدم الأعمال ذات الصلة في CoRL لهذه المهمة"
-  - "ساعدني في تطبيق الأعمال ذات الصلة في CoRL على مشروعي الحالي"
 ---
 
 # CoRL Related Work

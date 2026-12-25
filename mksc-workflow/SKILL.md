@@ -1,6 +1,5 @@
 ---
 name: "mksc-workflow"
-name_ar: "سير عمل Marketing Science"
 description: >-
   Use when deciding which mksc-* sub-skill to invoke next, or when sequencing a Marketing Science manuscript from modeling-driven topic selection through R&R rebuttal. Routes — it does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - mksc
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use mksc workflow for this task
   - Help me apply mksc workflow to my current project
 name_zh: "《Marketing Science》项目流程"
-description_ar: "استخدمه عند تقرير أي مهارة فرعية mksc-* تستدعيها تاليًا، أو عند ترتيب مخطوطة Marketing Science من اختيار الموضوع المدفوع بالنمذجة إلى رد R&R. يوجّه — ولا يستبدل — المهارات المتخصصة."
 description_zh: "Marketing Science 投稿的流程路由：从以模型为导向的选题定位，到建模、方法、估计、写作、投稿和 R&R 回复，告诉你当前阶段该调用哪个 mksc-* 子技能，默认目标为 INFORMS 旗下的 Marketing Science。"
 examples_zh:
   - "刚开始写 Marketing Science 的稿子，不知道该从选题还是建模入手"
   - "我的模型估计跑完了，接下来该用哪个 mksc 技能来写贡献和正文？"
-examples_ar:
-  - "استخدم سير عمل Marketing Science لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل Marketing Science على مشروعي الحالي"
 ---
 
 # Marketing Science Workflow (mksc-workflow)

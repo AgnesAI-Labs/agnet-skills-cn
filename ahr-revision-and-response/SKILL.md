@@ -1,6 +1,5 @@
 ---
 name: "ahr-revision-and-response"
-name_ar: "المراجعة والرد AHR"
 description: >-
   Use when responding to an American Historical Review (AHR) decision — a revise-and-resubmit or rejection. AHR articles are read by at least six demanding specialists, so the response must address expert reports while protecting the argument and keeping the manuscript anonymized. Structures the revision and response letter; it does not fabricate new evidence.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ahr
   - revision
@@ -18,14 +16,10 @@ examples:
   - Use ahr revision and response for this task
   - Help me apply ahr revision and response to my current project
 name_zh: "《The American Historical Review》审稿回复"
-description_ar: "يُستخدم عند الرد على قرار American Historical Review (AHR) — مراجعة وإعادة تقديم أو رفض. تُقرأ مقالات AHR من ستة متخصصين صارمين على الأقل، لذا يجب أن يتناول الرد تقارير الخبراء مع حماية الحجة وإبقاء المخطوطة مجهولة الهوية. يهيكل المراجعة وخطاب الرد؛ ولا يختلق أدلة جديدة."
 description_zh: "回应《The American Historical Review》（AHR）的修回或拒稿决定：面对至少六位严格专家的报告，在保持匿名前提下逐条答复、保护核心史学论点、协调分歧意见，并说明需要补充的档案工作。"
 examples_zh:
   - "AHR 给了 R&R，六位审稿人意见很多，帮我起草回复信和修改计划"
   - "审稿人质疑我对某份史料的解读，怎么在答复里补强又不冲淡论点？"
-examples_ar:
-  - "استخدم المراجعة والرد AHR لهذه المهمة"
-  - "ساعدني في تطبيق المراجعة والرد AHR على مشروعي الحالي"
 ---
 
 # Revision & Response (ahr-revision-and-response)

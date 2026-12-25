@@ -1,6 +1,5 @@
 ---
 name: "finman-referee-strategy"
-name_ar: "استراتيجية مواجهة المحكمين (Financial Management)"
 description: >-
   Use when pre-empting the objections a Financial Management (FM) referee is likely to raise, before pressing submit — red-teaming the paper from the perspective of an applied-finance reviewer who weighs relevance, rigor, and the "so-what." Anticipates pushback; it does not run the submission preflight (finman-submission) or draft a response to an actual report (finman-rebuttal).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - finman
   - referee
@@ -18,14 +16,10 @@ examples:
   - Use finman referee strategy for this task
   - Help me apply finman referee strategy to my current project
 name_zh: "《Financial Management》审稿人策略"
-description_ar: "يُستخدم لاستباق الاعتراضات التي قد يثيرها محكم Financial Management (FM) قبل الضغط على تقديم — باختبار الورقة من منظور مراجع تمويل تطبيقي يزن الصلة والصرامة و«أهمية النتيجة». يتوقع الدفع المضاد؛ ولا ينفذ فحص التقديم المسبق (finman-submission) ولا يصوغ ردًا على تقرير فعلي (finman-rebuttal)."
 description_zh: "投稿前从应用金融审稿人视角对 Financial Management 稿件做红队预演，预判关于增量贡献、专而窄、严谨但无趣及识别弱点等质疑，并据此调整正文与投稿信以主动化解。"
 examples_zh:
   - "投 Financial Management 前帮我模拟审稿人可能挑的毛病"
   - "担心审稿人说这篇只是专门领域小论文，怎么在投稿信里提前回应？"
-examples_ar:
-  - "استخدم استراتيجية مواجهة المحكمين (Financial Management) لهذه المهمة"
-  - "ساعدني في تطبيق استراتيجية مواجهة المحكمين (Financial Management) على مشروعي الحالي"
 ---
 
 # Referee Strategy (finman-referee-strategy)

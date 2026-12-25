@@ -1,23 +1,17 @@
 ---
 name: aws-well-architected-review
-name_ar: "مراجعة AWS Well-Architected"
 name_zh: "AWS 架构评审"
-description_ar: "يجري مراجعة AWS Well-Architected Framework لحمل العمل الحالي من IaC والبنية، ويولّد نتائج ومشكلات GitHub للتحسينات."
 description: Perform an AWS Well-Architected Framework review of the current workload IaC and architecture, generating findings and GitHub issues for improvements.
 description_zh: "按 AWS Well-Architected 框架对当前工作负载的 IaC 与架构做结构化评审，识别六大支柱风险并为改进项创建 GitHub issue。做云架构健康检查时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Run a Well-Architected review on our workload"
   - "Find risks across all six WAF pillars"
 examples_zh:
   - "对我们的工作负载做一次 Well-Architected 评审"
   - "从六大支柱找出架构风险"
-examples_ar:
-  - "أجرِ مراجعة Well-Architected لحمل العمل لدينا"
-  - "ابحث عن مخاطر عبر أعمدة WAF الستة"
 author: GitHub
 version: 1.0.0
 tags:

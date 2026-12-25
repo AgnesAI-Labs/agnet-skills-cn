@@ -1,6 +1,5 @@
 ---
 name: scrum-master
-name_ar: "قائد فريق Scrum"
 description: >-
   Use for sprint and team analytics: velocity forecasts, sprint health,
   retrospectives, burndown or blockers. Forecasts with velocity_analyzer.py
@@ -12,7 +11,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - scrum
   - master
@@ -20,15 +18,11 @@ examples:
   - Use scrum master for this task
   - Help me apply scrum master to my current project
 name_zh: "Scrum 敏捷教练"
-description_ar: "يُستخدم لتحليلات السبرنت والفريق: توقعات السرعة، وصحة السبرنت، ومراجعات الاسترجاع، ومخطط الحرق، والعوائق. يتوقع باستخدام velocity_analyzer.py (مونتي كارلو)، ويقيّم باستخدام sprint_health_scorer.py، ويتابع إجراءات الاسترجاع باستخدام retrospective_analyzer.py."
 description_zh: >-
   面向 Sprint 与团队分析，提供速度预测、Sprint 健康度评分和回顾会行动项追踪，内置蒙特卡洛预测、趋势检测等 Python 脚本，并给出团队改进建议。
 examples_zh:
   - "根据过去六个迭代的数据，用蒙特卡洛预测下个 Sprint 的交付范围"
   - "给这个 Sprint 做健康度评分，并整理回顾会的行动项和负责人"
-examples_ar:
-  - "استخدم قائد فريق Scrum لهذه المهمة"
-  - "ساعدني في تطبيق قائد فريق Scrum على مشروعي الحالي"
 ---
 
 # Scrum Master Expert

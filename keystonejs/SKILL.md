@@ -1,6 +1,5 @@
 ---
 name: keystonejs
-name_ar: "KeystoneJS لإدارة المحتوى"
 description: >-
   Keystone is an open-source headless CMS and application framework for Node.js
   that turns a TypeScript schema into a GraphQL API, a Prisma database layer and
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - cms
   - headless-cms
@@ -24,15 +22,11 @@ examples:
   - Use keystonejs for this task
   - Help me apply keystonejs to my current project
 name_zh: "Keystone 无头 CMS"
-description_ar: "Keystone نظام إدارة محتوى بلا واجهة (headless CMS) وإطار تطبيقات مفتوح المصدر لـ Node.js يحوّل مخطط TypeScript إلى GraphQL API وطبقة قاعدة بيانات Prisma وواجهة إدارة. استخدمه لتعريف مخططات المحتوى، أو إضافة الجلسات والتحكم في الوصول بحسب الأدوار، أو كتابة خطافات دورة الحياة، أو توسيع GraphQL API، أو ترقية مشروع Keystone 6 إلى @keystone-6/core 8 (محوّلات Prisma 7، وNext 16)."
 description_zh: >-
   基于 TypeScript schema 的 Node.js 开源无头 CMS 与框架，自动生成 GraphQL API、Prisma 数据层和管理界面，支持会话、RBAC、生命周期钩子和文件存储。
 examples_zh:
   - "用 Keystone 定义一个带角色权限的博客内容模型，自动生成后台和 GraphQL 接口"
   - "把这个 Keystone 6 项目升级到 @keystone-6/core 8 并处理 Prisma 7 适配器改动"
-examples_ar:
-  - "استخدم KeystoneJS لإدارة المحتوى لهذه المهمة"
-  - "ساعدني في تطبيق KeystoneJS لإدارة المحتوى على مشروعي الحالي"
 ---
 
 # KeystoneJS — Headless CMS & Application Framework

@@ -1,6 +1,5 @@
 ---
 name: "jm-theory-development"
-name_ar: "بناء النظرية — JM"
 description: >-
   Use when building the conceptual logic for a Journal of Marketing (JM) manuscript — grounding theory in a real-world marketing phenomenon, deriving predictions, and accommodating an empirics-first route. Builds the argument; it does not select the question (jm-topic-selection) or run the analysis (jm-data-analysis).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jm
   - theory
@@ -18,14 +16,10 @@ examples:
   - Use jm theory development for this task
   - Help me apply jm theory development to my current project
 name_zh: "《Journal of Marketing》理论构建"
-description_ar: "استخدمها عند بناء المنطق المفاهيمي لمخطوطة Journal of Marketing (JM) — تأسيس النظرية في ظاهرة تسويقية واقعية، واستنباط التنبؤات، واستيعاب مسار التجريبيات أولًا. تبني الحجة؛ ولا تختار السؤال (jm-topic-selection) ولا تجري التحليل (jm-data-analysis)."
 description_zh: "从真实营销现象出发为 JM 稿件建立概念逻辑：推导预测、容纳实证先行的研究路径，并说明机制为何发生，而不是硬套通用理论。"
 examples_zh:
   - "我有很强的实证结果但缺少解释，帮我按 JM 现象先行的方法补上理论逻辑"
   - "审稿人问为什么会有这个效应，帮我推导机制和可检验预测"
-examples_ar:
-  - "استخدم بناء النظرية — JM لهذه المهمة"
-  - "ساعدني في تطبيق بناء النظرية — JM على مشروعي الحالي"
 ---
 
 # Theory Development, Phenomenon-First (jm-theory-development)

@@ -1,6 +1,5 @@
 ---
 name: "world-economic-papers"
-name_ar: "مجلة World Economic Papers"
 description: >-
   Use when targeting 《世界经济文汇》(World Economic Papers — 复旦大学经济学院主办的双月刊, 国内较早实行双向匿名审稿的经济学刊) or deciding whether an international-economics/open-economy manuscript fits this venue. Encodes the journal's double-blind review, 摘要≤200字/3关键词/音序参考文献 house style, official re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - world
   - economic
@@ -18,14 +16,10 @@ examples:
   - Use world economic papers for this task
   - Help me apply world economic papers to my current project
 name_zh: "《世界经济》文汇投稿匹配"
-description_ar: "يُستخدم عند الاستهداف لمجلة World Economic Papers (مجلة فصلية تصدرها كلية الاقتصاد بجامعة Fudan، وهي من أوائل المجلات الاقتصادية في الصين التي تطبّق المراجعة المزدوجة مجهولة الهوية) أو عند تحديد ما إذا كانت مخطوطة في الاقتصاد الدولي أو الاقتصاد المفتوح تناسب هذا المنفذ. يرمّز مراجعة المجلة المزدوجة مجهولة الهوية، وأسلوبها الداخلي (ملخص لا يتجاوز 200 حرف، و3 كلمات مفتاحية، ومراجع مرتبة صوتيًا)، وإعادة الفحص الرسمي، واستدلالات الرفض المكتبي."
 description_zh: "面向复旦大学《世界经济文汇》的选刊与改写工具，梳理该刊国际经济、国际金融与开放宏观的选题偏好、双向匿名审稿、摘要 200 字与 3 个关键词、音序参考文献等体例及高频拒稿风险。"
 examples_zh:
   - "帮我看看这篇国际金融论文投《世界经济文汇》的参数：摘要字数、关键词和参考文献排序"
   - "我这个开放宏观的选题适不适合《世界经济文汇》，常被拒稿的点有哪些"
-examples_ar:
-  - "استخدم مجلة World Economic Papers لهذه المهمة"
-  - "ساعدني في تطبيق مجلة World Economic Papers على مشروعي الحالي"
 ---
 
 # 《世界经济文汇》投稿（world-economic-papers）

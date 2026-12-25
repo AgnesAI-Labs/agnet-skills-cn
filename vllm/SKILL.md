@@ -1,6 +1,5 @@
 ---
 name: serving-llms-vllm
-name_ar: "خدمة النماذج اللغوية باستخدام vLLM"
 description: >-
   Serves LLMs with high throughput using vLLM's PagedAttention and continuous
   batching. Use when deploying production LLM APIs, optimizing inference
@@ -13,7 +12,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - vllm
   - inference serving
@@ -25,15 +23,11 @@ examples:
   - Use serving llms vllm for this task
   - Help me apply serving llms vllm to my current project
 name_zh: "vLLM 高吞吐推理服务"
-description_ar: "يقدّم نماذج اللغة الكبيرة (LLMs) بإنتاجية عالية باستخدام PagedAttention وcontinuous batching في vLLM. يُستخدم عند نشر واجهات LLM البرمجية للإنتاج، أو تحسين زمن الاستدلال/الإنتاجية، أو تقديم نماذج بذاكرة GPU محدودة. يدعم نقاط نهاية متوافقة مع OpenAI، والتكميم (GPTQ/AWQ/FP8)، والتوازي التنسوري."
 description_zh: >-
   使用 vLLM 的 PagedAttention 和连续批处理高吞吐部署大语言模型推理服务，支持 OpenAI 兼容接口、GPTQ/AWQ/FP8 量化、张量并行以及离线批量推理。
 examples_zh:
   - "用 vLLM 起一个 OpenAI 兼容的推理服务，开张量并行跑 70B 模型"
   - "显存只有 24GB，帮我用 AWQ 量化部署这个模型并做一下压测"
-examples_ar:
-  - "استخدم خدمة النماذج اللغوية باستخدام vLLM لهذه المهمة"
-  - "ساعدني في تطبيق خدمة النماذج اللغوية باستخدام vLLM على مشروعي الحالي"
 ---
 
 # vLLM - High-Performance LLM Serving

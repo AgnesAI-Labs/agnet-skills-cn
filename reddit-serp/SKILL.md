@@ -1,6 +1,5 @@
 ---
 name: reddit-serp
-name_ar: "Reddit SERP"
 description: >-
   Finds unlocked Reddit threads that already rank on Google page 1 or get cited
   by AI Overviews and ChatGPT for bottom-of-funnel keywords, and writes
@@ -15,7 +14,6 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - reddit
   - serp
@@ -23,15 +21,11 @@ examples:
   - Use reddit serp for this task
   - Help me apply reddit serp to my current project
 name_zh: "Reddit SEO 获客"
-description_ar: "يعثر على خيوط Reddit غير المقفلة التي تتصدر بالفعل الصفحة الأولى في Google أو تستشهد بها نظرات الذكاء الاصطناعي وChatGPT للكلمات المفتاحية في أسفل المسار، ويكتب `seo/reddit-serp-queue.md` بروابط خيوط مرتبة وملاحظات عن قواعد المجتمعات الفرعية وردود ممارسين جاهزة للنشر تنجو من الإشراف. استخدمه عندما يطلب المستخدم تسويق Reddit أو SEO لـ Reddit أو «أريد أن أُذكر على Reddit» أو أن يظهر في نتائج «أفضل X على Reddit» أو يسأل عن خيوط Reddit التي يستشهد بها مساعدو الذكاء الاصطناعي."
 description_zh: >-
   找出已在 Google 首页排名或被 AI Overviews 与 ChatGPT 引用的 Reddit 帖子，按购买意图关键词排序，生成符合版规且能通过审核的回复队列。
 examples_zh:
   - "找 best invoicing software 相关的 Reddit 高排名帖子并写回复"
   - "整理一份 Reddit SEO 帖子回复队列，包含子版块版规注意事项"
-examples_ar:
-  - "استخدم Reddit SERP لهذه المهمة"
-  - "ساعدني في تطبيق Reddit SERP على مشروعي الحالي"
 ---
 
 # Reddit SERP

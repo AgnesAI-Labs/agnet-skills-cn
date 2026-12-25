@@ -1,6 +1,5 @@
 ---
 name: "detecting-malicious-npm-packages"
-name_ar: "كشف حزم npm الخبيثة"
 description: >-
   Triage npm packages and lockfiles for install-script malware, credential exfiltration, and worming behavior using GuardDog, manual tarball inspection, and dynamic detonation with network/filesystem monitoring. Use when vetting a new dependency, reviewing a package.json/package-lock.json during code review, checking lockfiles against a supply-chain advisory's known-bad versions, or investigating a host suspected of installing a trojanized package.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - malicious
   - npm
@@ -18,14 +16,10 @@ examples:
   - Use detecting malicious npm packages for this task
   - Help me apply detecting malicious npm packages to my current project
 name_zh: "恶意 npm 包检测"
-description_ar: "افرز حزم npm وملفات القفل بحثًا عن برمجيات خبيثة في سكربتات التثبيت، وتسريب بيانات اعتماد، وسلوك دودي باستخدام GuardDog، وفحص الأقراص المضغوطة يدويًا، والتفجير الديناميكي مع مراقبة الشبكة/نظام الملفات. استخدمها عند فحص تبعية جديدة، أو مراجعة package.json/package-lock.json أثناء مراجعة الكود، أو التحقق من ملفات القفل مقابل إصدارات معروفة سيئة في استشارة سلسلة توريد، أو التحقيق في مضيف يُشتبه بتثبيته حزمة محصّنة بأحصنة."
 description_zh: "使用 GuardDog、手动检查 tarball 以及带网络与文件系统监控的动态沙箱运行，对 npm 包和 lockfile 做分诊，识别安装脚本恶意代码、凭据窃取和蠕虫式传播行为。"
 examples_zh:
   - "用 GuardDog 检查这个 npm 包的安装脚本有没有窃取凭据"
   - "审查这份 package-lock.json，看看有没有被换成已知恶意版本的依赖"
-examples_ar:
-  - "استخدم كشف حزم npm الخبيثة لهذه المهمة"
-  - "ساعدني في تطبيق كشف حزم npm الخبيثة على مشروعي الحالي"
 ---
 # Detecting Malicious npm Packages
 

@@ -1,6 +1,5 @@
 ---
 name: "detecting-network-anomalies-with-zeek"
-name_ar: "كشف شذوذ الشبكة بـ Zeek"
 description: >-
   Deploy and configure Zeek (formerly Bro) to passively analyze network traffic, generate structured connection/DNS/HTTP/SSL/file logs, detect anomalous behavior, and write custom scripts for organization-specific threats. Use for passive monitoring at network choke points, feeding SIEM/threat hunting with protocol metadata, or retrospective log analysis during incident response; not a substitute for inline IDS/IPS or host agents.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - network
   - anomalies
@@ -18,14 +16,10 @@ examples:
   - Use detecting network anomalies with zeek for this task
   - Help me apply detecting network anomalies with zeek to my current project
 name_zh: "Zeek 网络异常检测部署"
-description_ar: "انشر Zeek (Bro سابقًا) واضبطه لتحليل حركة الشبكة سلبيًا، وتوليد سجلات منظمة للاتصالات/DNS/HTTP/SSL/الملفات، وكشف السلوك الشاذ، وكتابة سكربتات مخصصة لتهديدات المؤسسة. استخدمها للمراقبة السلبية عند نقاط الاختناق الشبكي، أو تغذية SIEM/صيد التهديدات ببيانات وصفية للبروتوكولات، أو تحليل السجلات بأثر رجعي أثناء الاستجابة للحوادث؛ وليست بديلًا عن IDS/IPS المضمّن أو وكلاء المضيف."
 description_zh: "部署并配置 Zeek（原 Bro）被动分析网络流量，生成结构化连接、DNS、HTTP、SSL 和文件日志，检测异常行为并编写针对组织特定威胁的自定义脚本，可用于网络关键节点监控和 SIEM 数据供给。"
 examples_zh:
   - "帮我在核心交换机镜像口部署 Zeek 并输出到 SIEM 做协议元数据分析"
   - "写一个 Zeek 脚本检测内网主机访问非常规端口的异常连接"
-examples_ar:
-  - "استخدم كشف شذوذ الشبكة بـ Zeek لهذه المهمة"
-  - "ساعدني في تطبيق كشف شذوذ الشبكة بـ Zeek على مشروعي الحالي"
 ---
 # Detecting Network Anomalies with Zeek
 

@@ -1,6 +1,5 @@
 ---
 name: "aejpol-replication-package"
-name_ar: "حزمة التكرار AEJ: Policy"
 description: >-
   Use when assembling the data and code deposit for an AEJ: Economic Policy manuscript to satisfy the AEA Data and Code Availability Policy and the AEA Data Editor's pre-publication reproducibility check. Builds the openICPSR deposit, README, and restricted-data access paths; it does not run the analysis or write the paper.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - aejpol
   - replication
@@ -18,14 +16,10 @@ examples:
   - Use aejpol replication package for this task
   - Help me apply aejpol replication package to my current project
 name_zh: "《American Economic Journal: Economic Policy》复现包"
-description_ar: "يُستخدم عند تجميع إيداع البيانات والشيفرة لمخطوطة AEJ: Economic Policy لتلبية سياسة توفر البيانات والشيفرة في AEA وفحص قابلية التكرار قبل النشر لمحرر البيانات في AEA. يبني إيداع openICPSR وREADME ومسارات الوصول إلى البيانات المقيّدة؛ ولا ينفّذ التحليل أو يكتب الورقة."
 description_zh: "组装《American Economic Journal: Economic Policy》（AEJ: Economic Policy）稿件的复现包，满足 AEA 数据与代码可用政策及 AEA 数据编辑的出版前复现核查：openICPSR 存档、README、目录结构与受限数据获取路径。"
 examples_zh:
   - "帮我把 AEJ Policy 论文的数据和代码整理成能过 AEA 数据编辑核查的 openICPSR 复现包"
   - "数据有版权限制不能公开，复现包里该怎么写合规的获取路径？"
-examples_ar:
-  - "استخدم حزمة التكرار AEJ: Policy لهذه المهمة"
-  - "ساعدني في تطبيق حزمة التكرار AEJ: Policy على مشروعي الحالي"
 ---
 
 # Replication Package — AEA Data Editor Compliance (aejpol-replication-package)

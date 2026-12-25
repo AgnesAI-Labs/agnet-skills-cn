@@ -1,6 +1,5 @@
 ---
 name: "qje-replication-package"
-name_ar: "حزمة تكرار QJE"
 description: >-
   Use when assembling the data and code replication package for a Quarterly Journal of Economics (QJE) manuscript — required for accepted empirical papers under QJE's data-availability policy. Builds a reproducible deposit; it does not perform the analysis itself.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - qje
   - replication
@@ -18,14 +16,10 @@ examples:
   - Use qje replication package for this task
   - Help me apply qje replication package to my current project
 name_zh: "《Quarterly Journal of Economics》复现包"
-description_ar: "استخدمها عند تجميع حزمة البيانات والشيفرة القابلة للتكرار لمخطوطة في Quarterly Journal of Economics (QJE) — مطلوبة للأوراق التجريبية المقبولة بموجب سياسة توافر البيانات في QJE. تبني إيداعاً قابلاً للتكرار؛ ولا تجري التحليل نفسه."
 description_zh: "按《Quarterly Journal of Economics》（QJE）的数据可用性政策，为已接收的实证论文整理可复现的数据与代码包：包括向 QJE Dataverse（Harvard Dataverse）归档、编写 README、生成全部图表的流水线，以及受限或专有数据的披露方案。只负责打包，不重跑分析。"
 examples_zh:
   - "这篇 QJE 论文快录用了，帮我把数据代码整理成能上传 QJE Dataverse 的复现包"
   - "QJE 的复现政策对受限数据怎么要求？帮我写一份合规方案"
-examples_ar:
-  - "استخدم حزمة تكرار QJE لهذه المهمة"
-  - "ساعدني في تطبيق حزمة تكرار QJE على مشروعي الحالي"
 ---
 
 # Replication Package (qje-replication-package)

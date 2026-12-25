@@ -1,6 +1,5 @@
 ---
 name: "ier-replication-package"
-name_ar: "حزمة تكرار IER"
 description: >-
   Use when assembling the data/code deposit and proof appendix for an International Economic Review (IER) manuscript under its AER-style data availability policy. Covers the deposit, README, data availability statement, and self-contained proofs; it does not write the analysis code.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ier
   - replication
@@ -18,14 +16,10 @@ examples:
   - Use ier replication package for this task
   - Help me apply ier replication package to my current project
 name_zh: "《International Economic Review》复现包"
-description_ar: "استخدمه عند تجميع إيداع البيانات/الكود وملحق الإثبات لمخطوطة في International Economic Review (IER) تحت سياسة توفر البيانات بأسلوب AER. يغطي الإيداع وREADME وبيان توفر البيانات والأدلة القائمة بذاتها؛ ولا يكتب كود التحليل."
 description_zh: "按 International Economic Review 采用的 AER 式数据可用性政策，整理数据与代码存档、README、数据可用性声明和自包含的证明附录，不负责撰写分析代码。"
 examples_zh:
   - "帮我把 IER 论文的数据、代码和 README 整理成符合 AER 式数据政策的复现包"
   - "审稿人说附录证明不完整，帮我把这些证明补成自包含的附录"
-examples_ar:
-  - "استخدم حزمة تكرار IER لهذه المهمة"
-  - "ساعدني في تطبيق حزمة تكرار IER على مشروعي الحالي"
 ---
 
 # Replication Package and Proof Appendix (ier-replication-package)

@@ -1,6 +1,5 @@
 ---
 name: ar-run
-name_ar: "ar-run"
 description: >-
   Use for /ar-run, or to run one manual autoresearch iteration: edit, evaluate,
   keep or discard.
@@ -10,7 +9,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - ar
   - run
@@ -18,15 +16,11 @@ examples:
   - Use ar run for this task
   - Help me apply ar run to my current project
 name_zh: "单轮自动研究执行"
-description_ar: "يُستخدم للأمر /ar-run، أو لتشغيل تكرار بحث آلي يدوي واحد: تحرير، تقييم، إبقاء أو حذف."
 description_zh: >-
   通过 /ar-run 执行一轮手动自动研究迭代，回顾历史结果后只做一次修改、提交并评估，决定保留或丢弃，并根据轮次逐步提升探索策略。
 examples_zh:
   - "帮我跑一轮自动研究迭代，基于历史结果提出一个改动并评估效果"
   - "对这个推荐模型做一次单轮实验，修改后提交看看指标有没有提升"
-examples_ar:
-  - "استخدم ar-run لهذه المهمة"
-  - "ساعدني في تطبيق ar-run على مشروعي الحالي"
 ---
 
 # /ar-run — Single Experiment Iteration

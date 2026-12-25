@@ -1,6 +1,5 @@
 ---
 name: ai-scientist
-name_ar: "AI Scientist"
 description: >-
   The AI Scientist-v2 is Sakana AI's open-source research agent that turns a
   topic description into research ideas, runs machine-learning experiments with
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - research
   - science
@@ -24,15 +22,11 @@ examples:
   - Use ai scientist for this task
   - Help me apply ai scientist to my current project
 name_zh: "AI Scientist 自动化科研"
-description_ar: "AI Scientist-v2 وكيل بحث مفتوح المصدر من Sakana AI يحوّل وصف موضوع إلى أفكار بحثية، ويشغّل تجارب تعلم آلي ببحث شجري وكيلي، ويكتب ورقة LaTeX مع استشهادات. يُستخدم عندما يريد أحد أتمتة أبحاث التعلم الآلي، أو توليد الفرضيات واختبارها، أو تشغيل «AI Scientist» أو «AI-Scientist-v2»، أو دراسة الاكتشاف العلمي الآلي."
 description_zh: >-
   使用 Sakana AI 开源的 AI Scientist-v2 代理，从主题描述生成研究想法、通过代理树搜索自动运行机器学习实验，并撰写带引用的 LaTeX 论文，适用于自动化科研与假设验证探索。
 examples_zh:
   - "用 AI Scientist-v2 围绕扩散模型加速这个主题生成研究想法并跑一个实验"
   - "帮我把 AI Scientist-v2 装好，用一个低预算配置跑完一个想法并输出论文 PDF"
-examples_ar:
-  - "استخدم AI Scientist لهذه المهمة"
-  - "ساعدني في تطبيق AI Scientist على مشروعي الحالي"
 ---
 
 # AI Scientist

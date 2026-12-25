@@ -1,6 +1,5 @@
 ---
 name: "fast-supplementary"
-name_ar: "ملاحق FAST"
 description: >-
   Use when deciding what belongs in a USENIX FAST paper body versus its artifact and appendices, covering the USENIX two-column page budget (references excluded), the rule that decision-critical storage evidence stays inside the reviewed pages, double-blind supplementary material, and how to split a storage paper between body and package.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - fast
   - supplementary
@@ -17,14 +15,10 @@ examples:
   - Use fast supplementary for this task
   - Help me apply fast supplementary to my current project
 name_zh: "FAST 补充材料"
-description_ar: "استخدم عند تحديد ما يخص متن ورقة USENIX FAST وما يخص دليلها وملاحقها، ويغطي ميزانية صفحات USENIX ذا العمودين (باستثناء المراجع)، وقاعدة بقاء أدلة التخزين الحاسمة للقرار ضمن الصفحات المراجَعة، والمواد التكميلية مزدوجة الإخفاء، وكيفية تقسيم ورقة تخزين بين المتن والحزمة."
 description_zh: "决定 FAST 论文正文与产物、附录的分工：USENIX 双栏页数预算不含参考文献，决定结论的存储证据必须留在评审正文中，补充材料需保持双盲，存储论文的正文与软件包要清晰拆分。"
 examples_zh:
   - "FAST 的 12 页装不下额外实验，哪些能放 artifact 和附录？"
   - "FAST 补充材料要保持匿名吗，正文和包怎么分？"
-examples_ar:
-  - "استخدم ملاحق FAST لهذه المهمة"
-  - "ساعدني في تطبيق ملاحق FAST على مشروعي الحالي"
 ---
 
 # FAST Supplementary

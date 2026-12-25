@@ -1,6 +1,5 @@
 ---
 name: "jfr-policy-implication"
-name_ar: "الآثار السياسية — 金融研究"
 description: >-
   Use to write the policy-implication section of a 《金融研究》 (Journal of Financial Research) manuscript — addressing the monetary authority, financial regulators, or financial institutions with implications that follow from the evidence and are more operational than 经济研究, without sliding into a policy-report tone.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jfr
   - policy
@@ -18,14 +16,10 @@ examples:
   - Use jfr policy implication for this task
   - Help me apply jfr policy implication to my current project
 name_zh: "《金融研究》政策含义"
-description_ar: "استخدمها لكتابة قسم الآثار السياسية لمخطوطة 《金融研究》 (Journal of Financial Research) — بمخاطبة السلطة النقدية أو المنظمين الماليين أو المؤسسات المالية بآثار تتبع الأدلة وتكون أكثر قابلة للتطبيق من 经济研究، دون الانزلاق إلى نبرة تقرير السياسة."
 description_zh: "撰写《金融研究》稿件的政策含义部分：面向货币当局、金融监管机构或金融机构给出由本文证据直接支撑、比《经济研究》更具操作性的建议，同时避免滑向工作报告腔。"
 examples_zh:
   - "帮我把文末空泛的“加强完善”改成面向监管机构的可操作建议"
   - "我的政策含义怎么写得比《经济研究》更落地，又不像是工作汇报？"
-examples_ar:
-  - "استخدم الآثار السياسية — 金融研究 لهذه المهمة"
-  - "ساعدني في تطبيق الآثار السياسية — 金融研究 على مشروعي الحالي"
 ---
 
 # 政策含义（jfr-policy-implication）

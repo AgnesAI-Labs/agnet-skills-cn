@@ -1,6 +1,5 @@
 ---
 name: content-creator
-name_ar: "منشئ المحتوى"
 description: >-
   Use when someone asks for 'content creator' by name. Deprecated alias: hands
   writing to content-production and planning to content-strategy.
@@ -10,7 +9,6 @@ license: MIT
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 tags:
   - content
   - creator
@@ -18,15 +16,11 @@ examples:
   - Use content creator for this task
   - Help me apply content creator to my current project
 name_zh: "内容创作（已弃用别名）"
-description_ar: "استخدمه عندما يطلب أحد «content creator» بالاسم. اسم مستعار مهجور: يسلّم الكتابة إلى content-production والتخطيط إلى content-strategy."
 description_zh: >-
   已弃用的旧别名技能，原 content-creator 已拆分为 content-production 和 content-strategy，根据用户意图把请求转交给对应的新技能。
 examples_zh:
   - "我想写一篇内容，用 content creator"
   - "帮我做个内容规划，应该走哪个技能？"
-examples_ar:
-  - "استخدم منشئ المحتوى لهذه المهمة"
-  - "ساعدني في تطبيق منشئ المحتوى على مشروعي الحالي"
 ---
 
 # Content Creator → Redirected

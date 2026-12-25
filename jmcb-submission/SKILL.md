@@ -1,6 +1,5 @@
 ---
 name: "jmcb-submission"
-name_ar: "التقديم — JMCB"
 description: >-
   Use when running the final pre-submission preflight for a Journal of Money, Credit and Banking (JMCB) manuscript via Editorial Express — the page limit, the submission fee, the title-page/format rules, the data-exemption request, and house citation style. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jmcb
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use jmcb submission for this task
   - Help me apply jmcb submission to my current project
 name_zh: "《Journal of Money, Credit and Banking》投稿检查"
-description_ar: "استخدمها عند إجراء الفحص النهائي قبل التقديم لمخطوطة Journal of Money, Credit and Banking (JMCB) عبر Editorial Express — حد الصفحات، ورسم التقديم، وقواعد صفحة العنوان/التنسيق، وطلب إعفاء البيانات، وأسلوب الاستشهاد في المجلة. فحوصات نهائية؛ ولا تصوغ المحتوى."
 description_zh: "通过 Editorial Express 做 JMCB 投稿前检查：约 40 页篇幅建议、投稿费、标题页和格式规则、受限银行数据的豁免申请以及期刊引用体例。"
 examples_zh:
   - "明天要交 JMCB，帮我核对 Editorial Express 上的篇幅、费用和标题页格式"
   - "我用的是受限监管数据，帮我准备 JMCB 的数据豁免申请和投稿材料"
-examples_ar:
-  - "استخدم التقديم — JMCB لهذه المهمة"
-  - "ساعدني في تطبيق التقديم — JMCB على مشروعي الحالي"
 ---
 
 # Submission Preflight (jmcb-submission)

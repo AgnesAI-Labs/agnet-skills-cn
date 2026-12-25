@@ -1,6 +1,5 @@
 ---
 name: "cvpr-review-process"
-name_ar: "عملية مراجعة CVPR"
 description: >-
   Use when reasoning about how CVPR review actually works at 16,000-submission scale, covering the OpenReview pipeline and timeline, reviewer-duty enforcement and desk rejects, conference-approved LLM tools and the external-LLM ban, AC and discussion dynamics, oral/highlight/poster decision tiers, and calibrating expectations to a ~25% acceptance rate.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cvpr
   - review
@@ -18,14 +16,10 @@ examples:
   - Use cvpr review process for this task
   - Help me apply cvpr review process to my current project
 name_zh: "CVPR 审稿流程"
-description_ar: "استخدمه عند التفكير في كيفية عمل مراجعة CVPR فعلياً على مقياس 16,000 تقديم، ويغطي خط OpenReview والجدول الزمني، وإنفاذ واجب المراجعة والرفض المكتبي، وأدوات LLM المعتمدة من المؤتمر وحظر LLM الخارجي، وديناميكيات AC والنقاش، ودرجات قرار oral/highlight/poster، ومعايرة التوقعات لمعدل قبول ~25%."
 description_zh: "解读 16,000 投稿量级下 CVPR 的评审机制：OpenReview 流程与时间线、审稿人履职要求和桌拒、会议认可的 LLM 工具与外部 LLM 禁令、领域主席与讨论动态、口头/亮点/海报决定层级，以及约 25% 录取率下的预期校准。"
 examples_zh:
   - "CVPR 投稿后到出结果的流程是怎样的，作者在讨论阶段有什么杠杆？"
   - "CVPR 审稿人可以用 LLM 吗？帮我理解审稿规则和 desk reject 风险"
-examples_ar:
-  - "استخدم عملية مراجعة CVPR لهذه المهمة"
-  - "ساعدني في تطبيق عملية مراجعة CVPR على مشروعي الحالي"
 ---
 
 # CVPR Review Process

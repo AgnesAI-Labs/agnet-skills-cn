@@ -1,6 +1,5 @@
 ---
 name: "nature-reviews-methods-primers"
-name_ar: "Nature Reviews Methods Primers"
 description: >-
   Use when targeting Nature Reviews Methods Primers (Nat Rev Methods Primers) or deciding whether a cross-disciplinary methods "Primer" proposal fits this commissioned Springer Nature venue. Encodes the journal's fit, framing, methods-and-reproducibility bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - nature
   - reviews
@@ -19,14 +17,10 @@ examples:
   - Use nature reviews methods primers for this task
   - Help me apply nature reviews methods primers to my current project
 name_zh: "《Nature Reviews Methods Primers》期刊匹配"
-description_ar: "استخدمه عند استهداف Nature Reviews Methods Primers (Nat Rev Methods Primers) أو تقرير ما إذا كان مقترح «Primer» مناهج متعدد التخصصات يناسب منصة Springer Nature المدعوّة. يشفّر ملاءمة المجلة، والتأطير، ومعيار المناهج وقابلية التكرار، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، وقواعد الرفض المكتبي."
 description_zh: "跨学科方法 Primer 提案能否投 Nature Reviews Methods Primers：该刊专注方法综述、不发原创研究，Primer 要讲清方法能做什么、如何做好、常见陷阱与局限、数据质量评估和可复现性。"
 examples_zh:
   - "我的冷冻电镜方法 Primer 提案投 Nature Reviews Methods Primers 合适吗？"
   - "按该刊 Primer 的体例要求检查这篇计算方法综述的结构和内容"
-examples_ar:
-  - "استخدم Nature Reviews Methods Primers لهذه المهمة"
-  - "ساعدني في تطبيق Nature Reviews Methods Primers على مشروعي الحالي"
 ---
 
 # Nature Reviews Methods Primers (nature-reviews-methods-primers)

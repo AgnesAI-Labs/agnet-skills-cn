@@ -1,6 +1,5 @@
 ---
 name: research-summarizer
-name_ar: "ملخّص البحث"
 description: >-
   Use when summarizing a research paper, article or report, comparing several
   sources or extracting citations into a brief. Formats with format_summary.py
@@ -11,7 +10,6 @@ license: MIT
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 tags:
   - research
   - summarizer
@@ -19,15 +17,11 @@ examples:
   - Use research summarizer for this task
   - Help me apply research summarizer to my current project
 name_zh: "研究资料摘要与引用"
-description_ar: "يُستخدم عند تلخيص ورقة بحثية أو مقال أو تقرير، أو مقارنة عدة مصادر، أو استخراج الاستشهادات في موجز. ينسّق باستخدام format_summary.py ويستخرج الاستشهادات باستخدام extract_citations.py."
 description_zh: >-
   将已有的论文、文章或报告压缩成结构化摘要，支持多来源对比和引用信息提取，并可格式化输出为便于决策的简报。
 examples_zh:
   - "帮我把这篇论文总结成一页要点并提取所有引用"
   - "对比这三份行业报告的核心结论和差异"
-examples_ar:
-  - "استخدم ملخّص البحث لهذه المهمة"
-  - "ساعدني في تطبيق ملخّص البحث على مشروعي الحالي"
 ---
 
 # Research Summarizer

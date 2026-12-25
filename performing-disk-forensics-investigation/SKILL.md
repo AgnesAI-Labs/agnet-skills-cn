@@ -1,6 +1,5 @@
 ---
 name: "performing-disk-forensics-investigation"
-name_ar: "تحقيق الأدلة الجنائية للقرص"
 description: >-
   'Conduct disk forensics investigations using forensic imaging, file system analysis, and timeline reconstruction, with tools such as FTK Imager, Autopsy, and The Sleuth Kit, for evidence acquisition, deleted file recovery, and artifact examination. Use when a security incident requires forensic analysis of persistent storage or when evidence must be preserved for legal or HR proceedings. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - disk
   - forensics
@@ -18,14 +16,10 @@ examples:
   - Use performing disk forensics investigation for this task
   - Help me apply performing disk forensics investigation to my current project
 name_zh: "磁盘取证调查"
-description_ar: "أجرِ تحقيقات جنائية للقرص باستخدام التصوير الجنائي وتحليل أنظمة الملفات وإعادة بناء الخط الزمني، بأدوات مثل FTK Imager وAutopsy وThe Sleuth Kit، لاكتساب الأدلة واستعادة الملفات المحذوفة وفحص الآثار. استخدمه عندما يتطلب حادث أمني تحليلًا جنائيًا للتخزين الدائم أو عندما يجب الحفاظ على الأدلة لإجراءات قانونية أو موارد بشرية."
 description_zh: "通过取证镜像、文件系统解析和时间线重建开展磁盘取证，使用 FTK Imager、Autopsy 和 The Sleuth Kit 完成证据固定、已删除文件恢复、浏览器与应用痕迹检验，适合事件调查及法务取证场景。"
 examples_zh:
   - "对这台涉事笔记本做磁盘取证并重建用户活动时间线"
   - "用 Autopsy 分析这块磁盘镜像，恢复被删除的浏览器历史和应用痕迹"
-examples_ar:
-  - "استخدم تحقيق الأدلة الجنائية للقرص لهذه المهمة"
-  - "ساعدني في تطبيق تحقيق الأدلة الجنائية للقرص على مشروعي الحالي"
 ---
 
 # Performing Disk Forensics Investigation

@@ -1,6 +1,5 @@
 ---
 name: "journal-of-the-mechanics-and-physics-of-solids"
-name_ar: "مجلة ميكانيكا وفيزياء المواد الصلبة (JMPS)"
 description: >-
   Use when targeting the Journal of the Mechanics and Physics of Solids (JMPS) or deciding whether a fundamental solid-mechanics manuscript fits this venue. Encodes the journal's fit, the physical-insight-plus-mathematical-rigor bar, breadth across solid mechanics, the JMPS-vs-plasticity-journal routing, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - mechanics
@@ -19,14 +17,10 @@ examples:
   - Use journal of the mechanics and physics of solids for this task
   - Help me apply journal of the mechanics and physics of solids to my current project
 name_zh: "《Journal of the Mechanics and Physics of Solids》期刊匹配"
-description_ar: "استخدم هذه المهارة عند استهداف مجلة ميكانيكا وفيزياء المواد الصلبة (JMPS) أو عند تقييم مدى ملاءمة مخطوطة أساسية في ميكانيكا المواد الصلبة لهذه الجهة. توضح مدى ملاءمة المجلة، ومعيار البصيرة الفيزيائية مع الصرامة الرياضية، واتساع المجال في ميكانيكا المواد الصلبة، والتوجيه بين JMPS ومجلة اللدونة، وإعادة التحقق الرسمي من التقديم، واستدلالات الرفض المكتبي."
 description_zh: "判断基础固体力学稿件是否适合 Journal of the Mechanics and Physics of Solids，覆盖本构理论、断裂损伤、微观力学、失稳分岔及软材料力学，要求物理洞见与数学严谨兼具，并说明与塑性类期刊的分流及桌拒要点。"
 examples_zh:
   - "这篇软材料失稳力学的稿子适合投 JMPS 吗？"
   - "判断我的断裂力学稿件该投 JMPS 还是塑性类期刊"
-examples_ar:
-  - "استخدم مجلة ميكانيكا وفيزياء المواد الصلبة (JMPS) لهذه المهمة"
-  - "ساعدني في تطبيق مجلة ميكانيكا وفيزياء المواد الصلبة (JMPS) على مشروعي الحالي"
 ---
 
 # Journal of the Mechanics and Physics of Solids (journal-of-the-mechanics-and-physics-of-solids)

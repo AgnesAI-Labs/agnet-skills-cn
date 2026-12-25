@@ -1,6 +1,5 @@
 ---
 name: "implementing-saml-sso-with-okta"
-name_ar: "تسجيل الدخول الموحد SAML مع Okta"
 description: >-
   Implement SAML 2.0 Single Sign-On using Okta as the Identity Provider, covering SP-initiated and IdP-initiated flows, attribute mapping, certificate management, SHA-256 signature enforcement, and Single Logout. Use when configuring Okta SAML SSO for an application, hardening SAML certificate rotation and signing, or testing and troubleshooting SAML assertion flows with a tracer tool.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - saml
   - sso
@@ -18,14 +16,10 @@ examples:
   - Use implementing saml sso with okta for this task
   - Help me apply implementing saml sso with okta to my current project
 name_zh: "Okta SAML 单点登录配置"
-description_ar: "ينفذ تسجيل الدخول الموحد SAML 2.0 باستخدام Okta كمزود هوية، ويغطي التدفقات التي يبدأها SP أو IdP، وربط السمات، وإدارة الشهادات، وفرض توقيع SHA-256، وتسجيل الخروج الموحد. يُستخدم عند إعداد SAML SSO عبر Okta لتطبيق، أو تقوية تدوير شهادات SAML وتوقيعها، أو اختبار واستكشاف تدفقات تأكيدات SAML بأداة تتبع."
 description_zh: "以 Okta 作为身份提供商配置 SAML 2.0 单点登录，覆盖 SP 发起与 IdP 发起的认证流程、属性映射与断言加密、SHA-256 签名强制、证书轮换以及单点登出（SLO），并可用 SAML tracer 排查断言交互。"
 examples_zh:
   - "帮我把内部应用接到 Okta SAML SSO，配好 SP 和 IdP 发起的流程"
   - "用 SAML tracer 排查 Okta 登录后属性映射为什么不对"
-examples_ar:
-  - "استخدم تسجيل الدخول الموحد SAML مع Okta لهذه المهمة"
-  - "ساعدني في تطبيق تسجيل الدخول الموحد SAML مع Okta على مشروعي الحالي"
 ---
 # Implementing SAML SSO with Okta
 

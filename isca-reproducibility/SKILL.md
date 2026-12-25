@@ -1,6 +1,5 @@
 ---
 name: "isca-reproducibility"
-name_ar: "قابلية تكرار نتائج ISCA"
 description: >-
   Use when making an ISCA paper's results regenerable — pinning simulator versions and local patches, archiving per-figure configuration manifests, recording workload provenance and sampling seeds, quantifying run-to-run variation on real hardware, and keeping the environment resurrectable through the February window.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - isca
   - reproducibility
@@ -17,14 +15,10 @@ examples:
   - Use isca reproducibility for this task
   - Help me apply isca reproducibility to my current project
 name_zh: "ISCA 可复现性"
-description_ar: "يُستخدم لجعل نتائج ورقة ISCA قابلة لإعادة التوليد — تثبيت إصدارات المحاكي والتعديلات المحلية، وأرشفة بيانات إعداد كل شكل، وتسجيل مصدر أعباء العمل وبذور أخذ العينات، وقياس التباين بين التشغيلات على عتاد حقيقي، والحفاظ على إمكانية إحياء البيئة خلال نافذة فبراير."
 description_zh: "让 ISCA 的仿真结果可重新生成：锁定仿真器版本与本地补丁，归档每张图对应的配置清单，记录工作负载来源和采样随机种子，量化真实硬件上的运行波动，并保证二月反驳窗口期间环境仍可恢复。"
 examples_zh:
   - "帮我整理 ISCA 论文每张图对应的仿真配置和补丁版本"
   - "反驳窗口快到了，我得重新跑出论文里的全部数字，帮我先搭好可复现的环境记录"
-examples_ar:
-  - "استخدم قابلية تكرار نتائج ISCA لهذه المهمة"
-  - "ساعدني في تطبيق قابلية تكرار نتائج ISCA على مشروعي الحالي"
 ---
 
 # ISCA Reproducibility

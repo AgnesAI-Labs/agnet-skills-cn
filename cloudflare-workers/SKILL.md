@@ -1,6 +1,5 @@
 ---
 name: cloudflare-workers
-name_ar: "Cloudflare Workers"
 description: >-
   Cloudflare Workers is an edge computing platform for running JavaScript,
   TypeScript, and WebAssembly close to users worldwide with sub-millisecond cold
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - cloudflare
   - edge-computing
@@ -24,15 +22,11 @@ examples:
   - Use cloudflare workers for this task
   - Help me apply cloudflare workers to my current project
 name_zh: "Cloudflare Workers 边缘计算"
-description_ar: "Cloudflare Workers منصة حوسبة طرفية لتشغيل JavaScript وTypeScript وWebAssembly قرب المستخدمين حول العالم ببدايات باردة دون المللي ثانية. تُستخدم عند العمل مع بيئة Workers أو Wrangler CLI أو KV أو D1 أو R2 أو Durable Objects أو Queues أو Hyperdrive، أو عندما يطلب المستخدم بناء دالة طرفية ونشرها."
 description_zh: >-
   基于 V8 isolate 的边缘计算平台，可在全球节点运行 JavaScript、TypeScript 和 WebAssembly，配合 Wrangler CLI 使用 KV、D1、R2、Durable Objects 和 Queues 等服务。
 examples_zh:
   - "用 Wrangler 写一个边缘 API，把响应缓存在 KV 里"
   - "搭一个定时 Worker，用 Queues 把数据同步到 D1 数据库"
-examples_ar:
-  - "استخدم Cloudflare Workers لهذه المهمة"
-  - "ساعدني في تطبيق Cloudflare Workers على مشروعي الحالي"
 ---
 
 # Cloudflare Workers

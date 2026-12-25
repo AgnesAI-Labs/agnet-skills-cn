@@ -1,6 +1,5 @@
 ---
 name: testcontainers
-name_ar: "Testcontainers لاختبارات التكامل"
 description: >-
   When the user wants to run integration tests with real dependencies using
   Docker containers managed by Testcontainers. Also use when the user mentions
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - integration-testing
   - docker
@@ -24,15 +22,11 @@ examples:
   - Use testcontainers for this task
   - Help me apply testcontainers to my current project
 name_zh: "Testcontainers 集成测试"
-description_ar: "يُستخدم عندما يريد المستخدم تشغيل اختبارات التكامل بعناصر تبعية حقيقية باستخدام حاويات Docker تديرها Testcontainers. يُستخدم أيضًا عند ذكر المستخدم «testcontainers» أو «اختبار التكامل مع Docker» أو «اختبارات تكامل قواعد البيانات» أو «اختبارات في حاويات» أو «الاختبار مع قاعدة بيانات حقيقية». لمحاكاة API بدون حاويات، راجع mockoon أو wiremock."
 description_zh: >-
   使用 Testcontainers 管理的一次性 Docker 容器运行依赖真实服务的集成测试，可启动 PostgreSQL、MySQL、MongoDB、Kafka、RabbitMQ 等，支持 Node.js、Java、Python、Go 和 .NET。
 examples_zh:
   - "帮我用 Testcontainers 给这个服务写一个连接真实 PostgreSQL 的集成测试"
   - "用 Testcontainers 在 Java 项目里启动 Kafka 容器测试消息消费"
-examples_ar:
-  - "استخدم Testcontainers لاختبارات التكامل لهذه المهمة"
-  - "ساعدني في تطبيق Testcontainers لاختبارات التكامل على مشروعي الحالي"
 ---
 
 # Testcontainers

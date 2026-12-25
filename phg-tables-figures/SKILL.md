@@ -1,6 +1,5 @@
 ---
 name: "phg-tables-figures"
-name_ar: "جداول وأشكال PiHG"
 description: >-
   Use when designing the conceptual exhibits of a Progress in Human Geography (PiHG) review essay — typologies, framework diagrams, concept genealogies, and synthesis tables that do argumentative work. For a review journal these are conceptual, not data graphics. Designs exhibits; it does not build the argument itself.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - phg
   - tables
@@ -18,14 +16,10 @@ examples:
   - Use phg tables figures for this task
   - Help me apply phg tables figures to my current project
 name_zh: "《Progress in Human Geography》图表制作"
-description_ar: "استخدمه عند تصميم المعروضات المفاهيمية لمقال مراجعة في Progress in Human Geography (PiHG) — التصنيفات ومخططات الأطر وأنساب المفاهيم وجداول التركيب التي تؤدي عملًا حجاجيًا. في دورية مراجعة تكون هذه مفاهيمية لا رسومًا بيانية للبيانات. يصمم المعروضات؛ ولا يبني الحجة نفسها."
 description_zh: "为《Progress in Human Geography》（PiHG）综述设计概念性图表：类型学、框架图、概念谱系和综合对照表，让图表承担论证工作而非做数据展示，因为综述期刊没有实证图表。"
 examples_zh:
   - "帮我为 Progress in Human Geography 综述设计一张概念框架图和综合对照表"
   - "我的 PiHG 论文需要一个类型学来组织文献，帮我设计有论证作用的表格或图"
-examples_ar:
-  - "استخدم جداول وأشكال PiHG لهذه المهمة"
-  - "ساعدني في تطبيق جداول وأشكال PiHG على مشروعي الحالي"
 ---
 
 # Conceptual Exhibits (phg-tables-figures)

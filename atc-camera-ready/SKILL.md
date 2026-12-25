@@ -1,6 +1,5 @@
 ---
 name: "atc-camera-ready"
-name_ar: "نسخة ATC النهائية"
 description: >-
   Use when preparing the ATC (ACM SIGOPS Annual Technical Conference, formerly USENIX ATC) camera-ready after a conditional accept — de-anonymizing systematically, folding in the shepherd's required revisions, permanentizing artifact links, completing ACM Open Access metadata and any APC, and passing production checks by the 28 May 2027 camera-ready deadline for the Rennes proceedings.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - atc
   - camera
@@ -18,14 +16,10 @@ examples:
   - Use atc camera ready for this task
   - Help me apply atc camera ready to my current project
 name_zh: "ATC 最终版准备"
-description_ar: "يُستخدم عند تجهيز نسخة ATC (ACM SIGOPS Annual Technical Conference، سابقًا USENIX ATC) النهائية بعد قبول مشروط — إزالة إخفاء الهوية منهجيًا، ودمج مراجعات الراعي المطلوبة، وتثبيت روابط المصنوعات بشكل دائم، وإكمال بيانات ACM Open Access وأي APC، واجتياز فحوصات الإنتاج قبل الموعد النهائي للنسخة النهائية 28 مايو 2027 لمحاضر رين."
 description_zh: "ATC 有条件录用后的 camera-ready 准备，涵盖系统性去匿名、落实 shepherd 要求的修改、固化 artifact 链接、完成 ACM Open Access 元数据与 APC，并在 2027 年 5 月截止前通过制作检查。"
 examples_zh:
   - "ATC 有条件录用了，帮我核对 shepherd 的修改并准备 camera-ready"
   - "ATC 终版要提交 ACM Open Access 元数据，我需要准备哪些材料？"
-examples_ar:
-  - "استخدم نسخة ATC النهائية لهذه المهمة"
-  - "ساعدني في تطبيق نسخة ATC النهائية على مشروعي الحالي"
 ---
 
 # ATC Camera-Ready

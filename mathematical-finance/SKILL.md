@@ -1,6 +1,5 @@
 ---
 name: "mathematical-finance"
-name_ar: "التمويل الرياضي"
 description: >-
   Use when targeting Mathematical Finance or deciding whether a quantitative / mathematical-finance manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - mathematical
   - finance
@@ -17,14 +15,10 @@ examples:
   - Use mathematical finance for this task
   - Help me apply mathematical finance to my current project
 name_zh: "《Mathematical Finance》选刊定位"
-description_ar: "استخدمه عند استهداف مجلة Mathematical Finance أو تقرير ما إذا كانت مخطوطة تمويل كمي/رياضي تناسب هذه المنصة. يشفّر مدى ملاءمة المجلة، والتأطير، ومعيار المنهج والأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، وقواعد الرفض المكتبي."
 description_zh: "评估量化或数理金融稿件是否适合 Wiley 期刊 Mathematical Finance，考察随机过程、衍生品定价、最优控制与风险度量等方向的数学严谨性、方法论创新与金融建模贡献门槛，以及体例和桌拒情形。"
 examples_zh:
   - "我这篇随机波动率定价论文适不适合投 Mathematical Finance"
   - "帮我判断这个风险度量定理够不够 Mathematical Finance 的贡献要求"
-examples_ar:
-  - "استخدم التمويل الرياضي لهذه المهمة"
-  - "ساعدني في تطبيق التمويل الرياضي على مشروعي الحالي"
 ---
 
 # Mathematical Finance (mathematical-finance)

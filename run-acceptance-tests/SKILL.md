@@ -1,6 +1,5 @@
 ---
 name: run-acceptance-tests
-name_ar: "تشغيل اختبارات القبول"
 description: >-
   Guide for running acceptance tests for a Terraform provider. Use this when
   asked to run an acceptance test or to run a test with the prefix `TestAcc`,
@@ -12,7 +11,6 @@ license: MPL-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - run
   - acceptance
@@ -21,15 +19,11 @@ examples:
   - Use run acceptance tests for this task
   - Help me apply run acceptance tests to my current project
 name_zh: "Terraform 验收测试运行"
-description_ar: "دليل لتشغيل اختبارات القبول لمزوّد Terraform. يُستخدم عند طلب تشغيل اختبار قبول أو تشغيل اختبار بالبادئة `TestAcc`، أو عندما يفشل اختبار بسبب متغيرات بيئة مفقودة، أو عند تشخيص اختبار قبول فاشل أو ناجح بشكل مريب."
 description_zh: >-
   指导运行 Terraform provider 的验收测试（TestAcc 前缀的 Go 测试），处理缺失环境变量、确认测试凭据指向测试账号，并诊断失败或异常通过的测试。
 examples_zh:
   - "帮我跑一下 TestAccFeatureHappyPath 这个验收测试"
   - "验收测试报缺少环境变量，帮我排查该怎么配置"
-examples_ar:
-  - "استخدم تشغيل اختبارات القبول لهذه المهمة"
-  - "ساعدني في تطبيق تشغيل اختبارات القبول على مشروعي الحالي"
 ---
 
 An acceptance test is a Go test function with the prefix `TestAcc`.

@@ -1,23 +1,17 @@
 ---
 name: openapi-to-application-java-spring-boot
-name_ar: "Spring Boot من OpenAPI"
 name_zh: "OpenAPI 转 Spring Boot"
-description_ar: "ولّد تطبيق Spring Boot (Java) من مواصفة OpenAPI 3 بمنهج التصميم أولاً: ينتج openapi-generator (عبر Maven أو Gradle) واجهات API وDTOs، وأنت تنفّذ المتحكمات والخدمات والاستمرارية والأمان والاختبارات. استخدمه عند طلب بناء أو تهيئة أو تنفيذ API لـ Spring Boot من ملف OpenAPI/Swagger."
 description: "Generate a Spring Boot (Java) application from an OpenAPI 3 specification using the spec-first approach: openapi-generator (Maven or Gradle) produces API interfaces and DTOs, you implement controllers, services, persistence, security and tests. Use when asked to build, scaffold or implement a Spring Boot API from an OpenAPI/Swagger file."
 description_zh: "以 spec-first 方式从 OpenAPI 3 规范生成 Spring Boot (Java) 应用：openapi-generator 在构建期只产出接口与 DTO（不提交生成代码），实现层手写控制器、服务、持久化、安全与测试。从 Swagger 文件搭 Spring Boot API 时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Scaffold a Spring Boot API from this spec"
   - "Set up spec-first codegen in Maven"
 examples_zh:
   - "按这份规范搭一个 Spring Boot API"
   - "在 Maven 里配好 spec-first 代码生成"
-examples_ar:
-  - "هيّئ API لـ Spring Boot من هذه المواصفة"
-  - "أعدّ توليد الشيفرة من المواصفة أولاً في Maven"
 author: GitHub
 version: 1.0.0
 tags:

@@ -1,6 +1,5 @@
 ---
 name: "revedres-transparency-and-reproducibility"
-name_ar: "RER — الشفافية وقابلية التكرار"
 description: >-
   Use when settling coding reliability, open materials, PRISMA/MARS reporting, and a reproducible meta-analysis for a Review of Educational Research (RER) manuscript. Makes the review auditable and re-runnable; it does not run the substantive robustness analyses (revedres-comprehensiveness-and-balance) or design the exhibits (revedres-tables-figures).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - revedres
   - transparency
@@ -18,14 +16,10 @@ examples:
   - Use revedres transparency and reproducibility for this task
   - Help me apply revedres transparency and reproducibility to my current project
 name_zh: "《Review of Educational Research》透明度与可复现性"
-description_ar: "يُستخدم عند حسم موثوقية الترميز والمواد المفتوحة وإبلاغ PRISMA/MARS والتحليل الميتا القابل للتكرار لمخطوطة Review of Educational Research (RER). يجعل المراجعة قابلة للتدقيق وإعادة التشغيل؛ ولا يجري تحليلات المتانة الجوهرية (revedres-comprehensiveness-and-balance) ولا يصمم المعروضات (revedres-tables-figures)."
 description_zh: "让《Review of Educational Research》（RER）综述可审计、可重跑：量化编码信度，公开检索策略、编码手册与分析脚本，并按 PRISMA 和 MARS 规范报告。"
 examples_zh:
   - "帮我整理 RER 综述的编码信度报告和要公开的材料清单"
   - "审稿人问这个元分析能不能被复现，帮我补透明度和可复现性材料"
-examples_ar:
-  - "استخدم RER — الشفافية وقابلية التكرار لهذه المهمة"
-  - "ساعدني في تطبيق RER — الشفافية وقابلية التكرار على مشروعي الحالي"
 ---
 
 # Transparency & Reproducibility (revedres-transparency-and-reproducibility)

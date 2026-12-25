@@ -1,6 +1,5 @@
 ---
 name: wagmi
-name_ar: "خطافات wagmi"
 description: >-
   wagmi is a set of React hooks for Ethereum, built on viem, for connecting
   wallets, reading contracts, sending transactions and switching chains. Use it
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - wagmi
   - viem
@@ -24,15 +22,11 @@ examples:
   - Use wagmi for this task
   - Help me apply wagmi to my current project
 name_zh: "wagmi 钱包交互开发"
-description_ar: "wagmi هي مجموعة خطافات React لـ Ethereum، مبنية على viem، لربط المحافظ، وقراءة العقود، وإرسال المعاملات، وتبديل السلاسل. يُستخدم عندما يطلب المستخدم ربط المحافظ في React، أو قراءة بيانات البلوكشين في المكوّنات، أو إرسال معاملات من الواجهة الأمامية، أو ترقية wagmi من الإصدار 2 إلى 3، أو بناء واجهة مستخدم Web3 في React أو Next.js."
 description_zh: >-
   基于 viem 的以太坊 React Hooks 库 wagmi，用于连接钱包、读取合约、发送交易和切换链，每个读写 Hook 都集成 TanStack Query 状态，并支持从 v2 升级到 v3。
 examples_zh:
   - "在 Next.js 应用里用 wagmi 加一个连接 MetaMask 的钱包登录按钮"
   - "这个项目还在用 wagmi v2，帮我升级到 v3 并改掉不兼容的 Hook"
-examples_ar:
-  - "استخدم خطافات wagmi لهذه المهمة"
-  - "ساعدني في تطبيق خطافات wagmi على مشروعي الحالي"
 ---
 
 # wagmi

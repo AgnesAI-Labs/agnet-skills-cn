@@ -1,6 +1,5 @@
 ---
 name: detox-skill
-name_ar: "مهارة Detox"
 description: >-
   Generates Detox E2E tests for React Native apps in JavaScript. Gray-box
   testing framework with automatic synchronization. Supports local
@@ -14,7 +13,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - detox
   - skill
@@ -22,15 +20,11 @@ examples:
   - Use detox skill for this task
   - Help me apply detox skill to my current project
 name_zh: "Detox 测试生成"
-description_ar: "يولّد اختبارات Detox E2E لتطبيقات React Native بـ JavaScript. إطار اختبار رمادي بمزامنة تلقائية. يدعم المحاكيات المحلية وTestMu AI cloud. استخدمها عندما يذكر المستخدم «Detox» أو «React Native test» أو «element(by.id())» أو «device.launchApp». يتفعّل على: «Detox»، «React Native E2E»، «React Native test»، «element(by.id)»، «device.launchApp»."
 description_zh: >-
   为 React Native 应用生成 JavaScript 编写的 Detox 端到端测试，支持 element(by.id()) 等定位器、设备控制和本地模拟器或 TestMu AI 云端执行。
 examples_zh:
   - "帮我给登录页生成 Detox 测试，用 element(by.id()) 定位输入框和按钮。"
   - "我要在 TestMu AI 云端跑这个 React Native 应用的 Detox 测试，怎么写配置？"
-examples_ar:
-  - "استخدم مهارة Detox لهذه المهمة"
-  - "ساعدني في تطبيق مهارة Detox على مشروعي الحالي"
 ---
 
 # Detox Automation Skill

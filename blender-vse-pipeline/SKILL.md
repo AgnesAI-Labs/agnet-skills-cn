@@ -1,6 +1,5 @@
 ---
 name: blender-vse-pipeline
-name_ar: "محرر تسلسل الفيديو في Blender"
 description: >-
   Automate video editing in Blender's Video Sequence Editor with Python. Use
   when the user wants to add video, image, or audio strips, create transitions,
@@ -12,7 +11,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - blender
   - video-editing
@@ -23,15 +21,11 @@ examples:
   - Use blender vse pipeline for this task
   - Help me apply blender vse pipeline to my current project
 name_zh: "Blender VSE 视频剪辑自动化"
-description_ar: "أتمتة تحرير الفيديو في Video Sequence Editor في Blender بـ Python. تُستخدم عندما يريد المستخدم إضافة شرائح فيديو أو صور أو صوت، أو إنشاء انتقالات، أو تطبيق مؤثرات، أو بناء خطوط زمنية للتحرير، أو تجميع اللقطات دفعيًا، أو تقدير أوقات التصيير، أو برمجة أي سير عمل VSE من سطر الأوامر."
 description_zh: >-
   用 Python 自动化 Blender 视频序列编辑器（VSE），添加视频、图片、音频片段，制作转场特效、拼接剪辑时间线并渲染成片。
 examples_zh:
   - "按这份镜头清单用脚本在 Blender VSE 里自动拼出剪辑时间线"
   - "批量给视频片段加上片头文字并渲染最终成片"
-examples_ar:
-  - "استخدم محرر تسلسل الفيديو في Blender لهذه المهمة"
-  - "ساعدني في تطبيق محرر تسلسل الفيديو في Blender على مشروعي الحالي"
 ---
 
 # Blender VSE Pipeline

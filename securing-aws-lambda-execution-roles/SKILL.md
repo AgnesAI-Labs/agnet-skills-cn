@@ -1,6 +1,5 @@
 ---
 name: "securing-aws-lambda-execution-roles"
-name_ar: "تأمين أدوار تنفيذ AWS Lambda"
 description: >-
   'Hardens AWS Lambda execution roles by writing least-privilege IAM policies, applying permission boundaries, restricting resource-based policies, validating permissions with IAM Access Analyzer, and enforcing role scoping through SCPs. Use when deploying new Lambda functions, remediating overly permissive Lambda roles found in an audit, or building reusable least-privilege IAM role templates for serverless teams. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - aws
   - lambda
@@ -19,14 +17,10 @@ examples:
   - Use securing aws lambda execution roles for this task
   - Help me apply securing aws lambda execution roles to my current project
 name_zh: "AWS Lambda 执行角色加固"
-description_ar: "يشدد أدوار تنفيذ AWS Lambda عبر كتابة سياسات IAM بأقل امتياز وتطبيق حدود الأذونات وتقييد السياسات القائمة على الموارد والتحقق من الأذونات باستخدام IAM Access Analyzer وفرض نطاق الأدوار عبر SCPs. يُستخدم عند نشر دوال Lambda جديدة أو معالجة أدوار Lambda المفرطة في التسامح المكتشفة في تدقيق أو بناء قوالب أدوار IAM قابلة لإعادة الاستخدام بأقل امتياز لفرق الخدمات دون خادم."
 description_zh: "为新部署的 Lambda 函数编写最小权限 IAM 执行角色：限制策略资源、应用权限边界和资源策略，用 IAM Access Analyzer 验证并借 SCP 约束角色范围，适用于无服务器团队的角色模板。"
 examples_zh:
   - "这个 Lambda 的执行角色用了 AdministratorAccess，帮我改成最小权限策略"
   - "根据 CloudTrail 里这个函数实际调用的 API，生成一个最小权限的 Lambda 执行角色"
-examples_ar:
-  - "استخدم تأمين أدوار تنفيذ AWS Lambda لهذه المهمة"
-  - "ساعدني في تطبيق تأمين أدوار تنفيذ AWS Lambda على مشروعي الحالي"
 ---
 
 # Securing AWS Lambda Execution Roles

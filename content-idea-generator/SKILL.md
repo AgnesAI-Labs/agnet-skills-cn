@@ -1,6 +1,5 @@
 ---
 name: content-idea-generator
-name_ar: "مولد أفكار المحتوى"
 description: >-
   Generate content ideas rooted in positioning. Use when someone needs "content
   ideas," "what should I post," "blog topics," "LinkedIn ideas," or is stuck on
@@ -11,7 +10,6 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - content
   - idea
@@ -20,15 +18,11 @@ examples:
   - Use content idea generator for this task
   - Help me apply content idea generator to my current project
 name_zh: "内容选题生成"
-description_ar: "ولّد أفكار محتوى متجذرة في التموضع. استخدمه عندما يحتاج أحد إلى «أفكار محتوى»، «ماذا أنشر»، «مواضيع مدونة»، «أفكار LinkedIn»، أو يعلق في ما ينبغي إنشاؤه."
 description_zh: >-
   基于清晰定位生成内容选题，覆盖痛点指出、反主流观点、幕后故事、资源清单等角度，并对每个选题做质量筛选。
 examples_zh:
   - "帮我给 LinkedIn 想 10 个选题，要围绕我们的定位"
   - "我下周不知道发什么，帮我出几个博客选题"
-examples_ar:
-  - "استخدم مولد أفكار المحتوى لهذه المهمة"
-  - "ساعدني في تطبيق مولد أفكار المحتوى على مشروعي الحالي"
 ---
 
 # Content Idea Generator

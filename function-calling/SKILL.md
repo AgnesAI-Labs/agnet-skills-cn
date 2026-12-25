@@ -1,6 +1,5 @@
 ---
 name: function-calling
-name_ar: "استدعاء الدوال"
 description: >-
   Function calling (tool use) lets an LLM request calls to your own functions
   while your code runs them and returns the results in a loop. Covers the OpenAI
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - function-calling
   - tool-use
@@ -24,15 +22,11 @@ examples:
   - Use function calling for this task
   - Help me apply function calling to my current project
 name_zh: "函数调用与工具使用"
-description_ar: "يتيح استدعاء الدوال (استخدام الأدوات) لنموذج لغوي كبير أن يطلب استدعاء دوالك بينما يشغّلها كودك ويعيد النتائج في حلقة. يغطي Responses API من OpenAI وواجهة Messages API من Anthropic والاستدعاءات المتوازية وtool_choice والمخططات الصارمة ومعالجة الأخطاء. يُستخدم عند بناء وكلاء ذكاء اصطناعي مزودين بأدوات، أو تمكين النماذج اللغوية من الاستعلام عن واجهات API أو قواعد البيانات، أو إنشاء سير عمل وكيلي."
 description_zh: >-
   讲解如何让大语言模型通过工具调用请求执行自定义函数并回传结果，涵盖 OpenAI Responses API、Anthropic Messages API、并行调用、严格 schema 和错误处理。
 examples_zh:
   - "用 OpenAI Responses API 写一个能查询天气和数据库的智能体工具调用循环"
   - "给这个 Claude Messages 接口加上并行工具调用和参数校验"
-examples_ar:
-  - "استخدم استدعاء الدوال لهذه المهمة"
-  - "ساعدني في تطبيق استدعاء الدوال على مشروعي الحالي"
 ---
 
 # Function Calling

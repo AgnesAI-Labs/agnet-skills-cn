@@ -1,6 +1,5 @@
 ---
 name: "gcb-figures-and-tables"
-name_ar: "الأشكال والجداول لمجلة GCB"
 description: >-
   Use when building figures, tables, and the mandatory graphical abstract for a Global Change Biology (GCB) manuscript. GCB rewards mechanism-first, self-contained, accessible exhibits and requires a graphical abstract depicting the driver-to-response link. Guides exhibit design; it does not invent data.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - gcb
   - figures
@@ -18,14 +16,10 @@ examples:
   - Use gcb figures and tables for this task
   - Help me apply gcb figures and tables to my current project
 name_zh: "《Global Change Biology》图表制作"
-description_ar: "يُستخدم عند إنشاء الأشكال والجداول والملخص الرسومي الإلزامي لمخطوطة في Global Change Biology (GCB). تكافئ GCB المعروضات التي تبدأ بالآلية وذاتية الاكتفاء وسهلة الوصول، وتشترط ملخصًا رسوميًا يصور العلاقة من العامل المحرك إلى الاستجابة. يرشد إلى تصميم المعروضات؛ ولا يختلق البيانات."
 description_zh: "设计 Global Change Biology 的图、表和必需的图形摘要，强调机理优先、自含且易读，图形摘要须呈现驱动因子到生物响应的机制联系，并检查分辨率、可读性和无障碍要求。"
 examples_zh:
   - "帮我为 GCB 论文设计一张能体现驱动因子到响应机制的图形摘要"
   - "我的 Global Change Biology 主图太挤，怎么按期刊要求重做机制图？"
-examples_ar:
-  - "استخدم الأشكال والجداول لمجلة GCB لهذه المهمة"
-  - "ساعدني في تطبيق الأشكال والجداول لمجلة GCB على مشروعي الحالي"
 ---
 
 # Figures & Tables (gcb-figures-and-tables)

@@ -1,6 +1,5 @@
 ---
 name: "pubar-rebuttal"
-name_ar: "رد المراجعة في PAR"
 description: >-
   Use when writing the response to a Public Administration Review (PAR) revise-and-resubmit. PAR weighs both scholarly rigor and the practitioner "so-what," so the response must convert each reviewer, satisfy the handling editor, and keep the Evidence for Practice intact. Structures the response letter; it does not fabricate new results.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - pubar
   - rebuttal
@@ -17,14 +15,10 @@ examples:
   - Use pubar rebuttal for this task
   - Help me apply pubar rebuttal to my current project
 name_zh: "《Public Administration Review》审稿回复"
-description_ar: "استخدمه عند كتابة الرد على قرار تعديل وإعادة تقديم في Public Administration Review (PAR). توازن PAR بين الصرامة العلمية وأهمية الممارسة («so-what»)، لذا يجب أن يقنع الرد كل مراجع وأن يلبي متطلبات المحرر المسؤول ويبقي Evidence for Practice سليمًا. ينظّم خطاب الرد؛ ولا يختلق نتائج جديدة."
 description_zh: "为《Public Administration Review》（PAR）的修改重投撰写答复信：PAR 同时看重学术严谨性和对实践者的意义，答复必须争取每位审稿人、满足处理编辑，并保留实践启示部分。技能只组织答复信，不编造新结果。"
 examples_zh:
   - "PAR 给了大修，两位审稿人对实践启示部分都不满意，帮我写回复信"
   - "帮我起草《公共行政评论》的逐条答复，同时保住 Evidence for Practice 要点"
-examples_ar:
-  - "استخدم رد المراجعة في PAR لهذه المهمة"
-  - "ساعدني في تطبيق رد المراجعة في PAR على مشروعي الحالي"
 ---
 
 # R&R Rebuttal (pubar-rebuttal)

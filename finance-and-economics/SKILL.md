@@ -1,6 +1,5 @@
 ---
 name: "finance-and-economics"
-name_ar: "العلوم المالية والاقتصاد (Finance and Economics)"
 description: >-
   Use when targeting 《财经科学》(Finance and Economics — 西南财经大学主办的月刊, 1957 创刊, 西部最早的经济理论刊物, 不收费) or deciding whether a finance/public-finance/regional-economy manuscript fits this venue. Encodes the journal's fee-free policy, 关键词3–8/参考文献≥5条/顺序编码制 house style, official re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - finance
   - economics
@@ -17,14 +15,10 @@ examples:
   - Use finance and economics for this task
   - Help me apply finance and economics to my current project
 name_zh: "《财经科学》期刊定位"
-description_ar: "يُستخدم عند استهداف مجلة«علوم المالية والاقتصاد»(Finance and Economics — مجلة شهرية تصدرها جامعة ساوثويسترن للتمويل والاقتصاد، تأسست عام 1957، أقدم مجلة نظرية اقتصادية في غرب الصين، بلا رسوم) أو عند تقرير مدى ملاءمة مخطوطة في المالية أو المالية العامة أو الاقتصاد الإقليمي لهذه المجلة. يوثّق سياسة المجلة المجانية، وأسلوبها (3–8 كلمات مفتاحية، ≥5 مراجع، نظام الترقيم التسلسلي)، والتحقق الرسمي، وقواعد الرفض المكتبي."
 description_zh: "判断金融、财政、产业或区域经济中文稿件是否适合投西南财经大学主办的《财经科学》，梳理该刊不收投稿费与版面费的立场、关键词 3–8 个与参考文献 5 条以上的顺序编码制体例，以及投稿前核查和拒稿风险。"
 examples_zh:
   - "我这篇区域金融研究适合投《财经科学》吗？"
   - "帮我按《财经科学》的投稿须知检查关键词和参考文献格式"
-examples_ar:
-  - "استخدم العلوم المالية والاقتصاد (Finance and Economics) لهذه المهمة"
-  - "ساعدني في تطبيق العلوم المالية والاقتصاد (Finance and Economics) على مشروعي الحالي"
 ---
 
 # 《财经科学》投稿（finance-and-economics）

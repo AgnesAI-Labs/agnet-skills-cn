@@ -1,6 +1,5 @@
 ---
 name: "smj-review-process"
-name_ar: "عملية المراجعة في SMJ"
 description: >-
   Use when interpreting the Strategic Management Journal (SMJ) review process and a decision letter, and planning the revision strategy. Explains the process and triages the decision; the actual response letter is drafted in smj-rebuttal.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - smj
   - review
@@ -18,14 +16,10 @@ examples:
   - Use smj review process for this task
   - Help me apply smj review process to my current project
 name_zh: "《Strategic Management Journal》审稿流程"
-description_ar: "استخدمه عند تفسير عملية المراجعة في Strategic Management Journal (SMJ) وخطاب القرار، والتخطيط لاستراتيجية التنقيح. يشرح العملية ويفرز القرار؛ أما خطاب الرد الفعلي فيُصاغ في smj-rebuttal."
 description_zh: "解释 SMJ 投稿后经由 Wiley Research Exchange 的评审与决策流程，帮助解读决定信、权衡相互冲突的审稿意见，并规划修订策略或是否值得再投；具体回复信由 smj-rebuttal 处理。"
 examples_zh:
   - "SMJ 的决定信里编辑这段话是什么意思，帮我解读下一步该怎么走"
   - "两个审稿人意见冲突，按 SMJ 审稿流程说说我该怎么权衡修订"
-examples_ar:
-  - "استخدم عملية المراجعة في SMJ لهذه المهمة"
-  - "ساعدني في تطبيق عملية المراجعة في SMJ على مشروعي الحالي"
 ---
 
 # Understanding the Review Process (smj-review-process)

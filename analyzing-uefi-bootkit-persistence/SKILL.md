@@ -1,6 +1,5 @@
 ---
 name: "analyzing-uefi-bootkit-persistence"
-name_ar: "تحليل استمرارية UEFI bootkit"
 description: >-
   'Analyzes UEFI bootkit persistence (SPI flash implants, ESP modifications, Secure Boot bypass, UEFI variable manipulation) using chipsec for firmware integrity verification, detecting known families like BlackLotus, LoJax, and MoonBounce. Use for UEFI malware analysis, firmware persistence investigation, or Secure Boot bypass detection. '
 author: "mukul975"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - uefi
   - bootkit
@@ -18,14 +16,10 @@ examples:
   - Use analyzing uefi bootkit persistence for this task
   - Help me apply analyzing uefi bootkit persistence to my current project
 name_zh: "UEFI Bootkit 持久化分析"
-description_ar: "يحلل استمرارية UEFI bootkit (زرعات SPI flash وتعديلات ESP وتجاوز Secure Boot والتلاعب بمتغيرات UEFI) باستخدام chipsec للتحقق من سلامة البرنامج الثابت، ويكتشف العائلات المعروفة مثل BlackLotus وLoJax وMoonBounce. يُستخدم لتحليل برمجيات UEFI الخبيثة أو التحقيق في استمرارية البرنامج الثابت أو كشف تجاوز Secure Boot."
 description_zh: "用 chipsec 检查固件完整性，分析 UEFI bootkit 持久化手法，包括 SPI 闪存植入、ESP 修改、Secure Boot 绕过和 UEFI 变量篡改，并能识别 BlackLotus、LoJax、MoonBounce 等已知家族。"
 examples_zh:
   - "用 chipsec 检查这台机器的 SPI 闪存和 Secure Boot 状态有没有被 bootkit 篡改"
   - "分析这段固件镜像，看是否带有 BlackLotus 或 MoonBounce 的痕迹"
-examples_ar:
-  - "استخدم تحليل استمرارية UEFI bootkit لهذه المهمة"
-  - "ساعدني في تطبيق تحليل استمرارية UEFI bootkit على مشروعي الحالي"
 ---
 
 # Analyzing UEFI Bootkit Persistence

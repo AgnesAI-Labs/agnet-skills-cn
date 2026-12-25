@@ -1,6 +1,5 @@
 ---
 name: "icsme-reproducibility"
-name_ar: "قابلية استنساخ ICSME"
 description: >-
   Use when strengthening IEEE ICSME reproducibility and open-science evidence, covering the data-availability statement, anonymized-but-runnable artifacts, mining and LLM provenance pinning, claim-to-evidence mapping, honest degrees of reproducibility, and consistency between the paper and the artifact ahead of the ROSE-Festival IEEE badges.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - icsme
   - reproducibility
@@ -17,14 +15,10 @@ examples:
   - Use icsme reproducibility for this task
   - Help me apply icsme reproducibility to my current project
 name_zh: "ICSME 可复现性"
-description_ar: "استخدمه عند تقوية أدلة قابلية الاستنساخ والعلوم المفتوحة في IEEE ICSME، ويغطي بيان توفر البيانات، والمواد المجهولة القابلة للتشغيل، وتثبيت منشأ التعدين وLLM، وربط الادعاء بالدليل، ودرجات صادقة لقابلية الاستنساخ، واتساق الورقة مع المادة قبل شارات IEEE في مهرجان ROSE."
 description_zh: "在投稿前和最终版前强化 ICSME 的可复现性与开放科学证据：撰写数据可用性声明、提供匿名但可运行的产物、固定挖掘与 LLM 版本来源、建立论断到证据的映射，并保证论文与产物在 ROSE Festival 徽章评审下保持一致。"
 examples_zh:
   - "帮我写 ICSME 的数据可用性声明并做一份论断到证据的对照表"
   - "检查我的论文和复现包之间有没有对不上的数字"
-examples_ar:
-  - "استخدم قابلية استنساخ ICSME لهذه المهمة"
-  - "ساعدني في تطبيق قابلية استنساخ ICSME على مشروعي الحالي"
 ---
 
 # ICSME Reproducibility

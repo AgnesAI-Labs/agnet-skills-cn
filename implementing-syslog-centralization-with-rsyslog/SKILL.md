@@ -1,6 +1,5 @@
 ---
 name: "implementing-syslog-centralization-with-rsyslog"
-name_ar: "توسيط سجلات syslog باستخدام rsyslog"
 description: >-
   Configure rsyslog for centralized log collection with TLS encryption, custom templates, and log rotation, generating server and client configuration files with GnuTLS stream drivers, x509 certificate authentication, per-host log segregation, and reliable queue settings. Use when building a centralized, encrypted syslog pipeline, hardening rsyslog client/server configs for high-availability log infrastructure, or troubleshooting TLS-based syslog forwarding.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - syslog
   - centralization
@@ -18,14 +16,10 @@ examples:
   - Use implementing syslog centralization with rsyslog for this task
   - Help me apply implementing syslog centralization with rsyslog to my current project
 name_zh: "rsyslog 集中式日志传输"
-description_ar: "يهيّئ rsyslog لجمع السجلات مركزيًا مع تشفير TLS وقوالب مخصصة وتدوير السجلات، ويولّد ملفات تهيئة للخادم والعميل مع مشغلات GnuTLS ومصادقة شهادات x509 وفصل سجلات كل مضيف وإعدادات قوائم انتظار موثوقة. يُستخدم عند بناء خط أنابيب syslog مركزي مشفّر، أو تقوية تهيئة عميل/خادم rsyslog لبنية سجلات عالية التوافر، أو استكشاف أخطاء إعادة توجيه syslog عبر TLS."
 description_zh: "配置 rsyslog 实现 TLS 加密的集中日志收集，使用 GnuTLS 流驱动和 x509 证书认证生成服务端与客户端配置，支持按主机分目录、JSON 模板、磁盘辅助队列和日志轮转，并可通过 SSH 下发验证。"
 examples_zh:
   - "生成一套带 TLS 和 x509 认证的 rsyslog 服务端与客户端配置并部署到几台日志源主机"
   - "帮我排查 rsyslog 经 TLS 转发日志到 6514 端口收不到的问题"
-examples_ar:
-  - "استخدم توسيط سجلات syslog باستخدام rsyslog لهذه المهمة"
-  - "ساعدني في تطبيق توسيط سجلات syslog باستخدام rsyslog على مشروعي الحالي"
 ---
 
 

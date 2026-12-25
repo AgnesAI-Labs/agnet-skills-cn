@@ -1,6 +1,5 @@
 ---
 name: mise
-name_ar: "mise"
 description: >-
   Manages per-project tool versions (Node.js, Python, Go, Rust, Ruby and
   hundreds more), environment variables and tasks from one mise.toml file, as a
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - mise
   - version-manager
@@ -25,15 +23,11 @@ examples:
   - Use mise for this task
   - Help me apply mise to my current project
 name_zh: "mise 环境管理"
-description_ar: "يدير إصدارات الأدوات لكل مشروع (Node.js، Python، Go، Rust، Ruby ومئات غيرها)، ومتغيرات البيئة والمهام من ملف mise.toml واحد، كملف تنفيذي واحد يستبدل nvm وpyenv وrbenv وasdf. استخدمه عندما يطلب المستخدم تثبيت إصدارات Node.js/Python/Go لكل مشروع، أو استبدال nvm/pyenv/asdf، أو مشاركة متطلبات الأدوات مع فريق أو CI، أو تثبيت الإصدارات المحلولة، أو تعريف مهام المشروع."
 description_zh: >-
   mise 单一二进制工具，通过 mise.toml 按项目管理 Node.js、Python、Go 等工具版本、环境变量和任务，可替代 nvm、pyenv、rbenv 和 asdf。
 examples_zh:
   - "用 mise 给这个仓库固定 Node.js 和 Python 版本并共享给团队"
   - "把项目里的 nvm 配置迁移到 mise.toml，并定义常用任务"
-examples_ar:
-  - "استخدم mise لهذه المهمة"
-  - "ساعدني في تطبيق mise على مشروعي الحالي"
 ---
 
 # mise

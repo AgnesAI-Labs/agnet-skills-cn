@@ -1,6 +1,5 @@
 ---
 name: "molcell-rebuttal"
-name_ar: "الرد على محكّمي Molecular Cell"
 description: >-
   Use after Molecular Cell reviews arrive to triage the decision, prioritize the (often mechanism-completing) new experiments by impact × feasibility, and draft a point-by-point response that is respectful, evidence-led, and closes the mechanistic gaps reviewers demand. Do not run before the experiments and revision are actually done.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - molcell
   - rebuttal
@@ -17,14 +15,10 @@ examples:
   - Use molcell rebuttal for this task
   - Help me apply molcell rebuttal to my current project
 name_zh: "《Molecular Cell》审稿回复"
-description_ar: "استخدمه بعد وصول مراجعات Molecular Cell لفرز القرار، وترتيب أولويات التجارب الجديدة (التي غالبًا تكمل الآلية) حسب الأثر × الجدوى، وصياغة رد نقطة بنقطة محترم وقائم على الأدلة يسد الفجوات الميكانيكية التي يطلبها المراجعون. لا تشغّله قبل إنجاز التجارب والمراجعة فعلاً."
 description_zh: "Molecular Cell 审稿意见到来后，先判断决定类型，再按影响×可行性给（常常需要补机制实验的）新实验排序，并起草尊重、以证据为据的逐条回复，补上审稿人要求的机制缺口；应在实验和修订真正完成后再写。"
 examples_zh:
   - "Molecular Cell 审稿人要求补点突变和分离功能实验，帮我按重要性和可行性排优先级"
   - "修回实验做完了，帮我起草一封逐条回应 Molecular Cell 审稿人的 rebuttal letter"
-examples_ar:
-  - "استخدم الرد على محكّمي Molecular Cell لهذه المهمة"
-  - "ساعدني في تطبيق الرد على محكّمي Molecular Cell على مشروعي الحالي"
 ---
 
 # Reviewer Rebuttal (molcell-rebuttal)

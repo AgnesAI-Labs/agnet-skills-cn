@@ -1,23 +1,17 @@
 ---
 name: sap-cloud-integration
-name_ar: "SAP Cloud Integration"
 name_zh: "SAP CPI 集成"
-description_ar: "إرشاد خاص بزمن تشغيل SAP Cloud Integration (CPI، جزء من SAP Integration Suite) لبناء iFlows وتشخيص مشكلاتها. يُستخدم عند كتابة أو مراجعة سكربتات CPI Groovy، أو الاختيار بين الترويسات وخصائص التبادل، أو تصميم العمليات الفرعية للاستثناءات، أو أنماط JMS retry أو idempotency أو مخزن البيانات، أو تشخيص أخطاء المحولات (SFTP، HTTP/OAuth، SOAP، IDoc، OData، AS2، Cloud Connector) من نص سجل معالجة الرسائل (MPL). ليس لـ SAP PI/PO أو تطوير ABAP أو Java/Groovy العام خارج CPI."
 description: SAP Cloud Integration (CPI, part of SAP Integration Suite) runtime-specific guidance for building and troubleshooting iFlows. Use when writing or reviewing CPI Groovy scripts, choosing headers vs. exchange properties, designing exception subprocesses, JMS retry, idempotency or data store patterns, or diagnosing adapter errors (SFTP, HTTP/OAuth, SOAP, IDoc, OData, AS2, Cloud Connector) from Message Processing Log (MPL) text. Not for SAP PI/PO, ABAP development, or generic Java/Groovy outside CPI.
 description_zh: "SAP Cloud Integration（CPI）运行时专属指引：iFlow 构建与排障、Groovy 脚本、header 与 exchange property 的取舍、异常子流程、JMS 重试与幂等、从 MPL 文本诊断各适配器错误。仅适用于 CPI，不适用于 PI/PO 或通用 Java/Groovy。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 examples:
   - "Why did my SFTP adapter fail in MPL?"
   - "Design the JMS retry for this iFlow"
 examples_zh:
   - "查一下 MPL 里 SFTP 适配器为什么失败"
   - "给这条 iFlow 设计 JMS 重试"
-examples_ar:
-  - "لماذا فشل محول SFTP الخاص بي في MPL؟"
-  - "صمّم JMS retry لـ iFlow هذا"
 author: GitHub
 version: 1.0.0
 tags:

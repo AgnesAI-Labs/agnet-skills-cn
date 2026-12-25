@@ -1,6 +1,5 @@
 ---
 name: "nature-energy"
-name_ar: "Nature Energy"
 description: >-
   Use when targeting Nature Energy or deciding whether an energy research manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - nature
   - energy
@@ -17,14 +15,10 @@ examples:
   - Use nature energy for this task
   - Help me apply nature energy to my current project
 name_zh: "《Nature Energy》期刊匹配"
-description_ar: "استخدمه عند استهداف Nature Energy أو تقرير ما إذا كانت مخطوطة أبحاث طاقة تناسب هذه المنصة. يشفّر ملاءمة المجلة، والتأطير، ومعيار المنهج والأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، وقواعد الرفض المكتبي."
 description_zh: "能源研究稿件与 Nature Energy 的契合度：该刊覆盖能源生产、输配、存储与使用的全链条，要求太阳能电池或储能材料等结果对整个能源研究界有意义，能源政策研究则须立足技术现实。"
 examples_zh:
   - "我的钙钛矿电池论文只能吸引材料同行，能投 Nature Energy 吗？"
   - "按 Nature Energy 的跨学科标准检查这篇储能系统论文的意义和体例"
-examples_ar:
-  - "استخدم Nature Energy لهذه المهمة"
-  - "ساعدني في تطبيق Nature Energy على مشروعي الحالي"
 ---
 
 # Nature Energy (nature-energy)

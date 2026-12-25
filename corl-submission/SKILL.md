@@ -1,6 +1,5 @@
 ---
 name: "corl-submission"
-name_ar: "تقديم CoRL"
 description: >-
   Use when preparing or auditing a CoRL OpenReview submission — the corl_2026 LaTeX template, the 8-page main text with a mandatory Limitations section counted inside it, uncounted references and appendix, the supplementary file and 250 MB video, double-anonymous rules, abstract registration, and dual-submission checks.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - corl
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use corl submission for this task
   - Help me apply corl submission to my current project
 name_zh: "CoRL 投稿检查"
-description_ar: "استخدمه عند إعداد أو تدقيق تقديم CoRL على OpenReview — قالب corl_2026 LaTeX، ومتن من 8 صفحات مع قسم Limitations إلزامي يُحتسب داخله، ومراجع وملحق غير محتسبين، والملف التكميلي وفيديو 250 MB، وقواعد التعمية المزدوجة، وتسجيل الملخص، وفحوصات التقديم المزدوج."
 description_zh: "准备或审计 CoRL 的 OpenReview 投稿：corl_2026 LaTeX 模板、含必填 Limitations 的 8 页正文、不计页数的参考文献和附录、补充文件与 250 MB 视频、双匿名规则、摘要注册和重复投稿检查。"
 examples_zh:
   - "帮我按 CoRL 的 8 页限制和必填 Limitations 章节检查投稿 PDF"
   - "CoRL 的 OpenReview 注册、匿名和视频大小要求帮我逐项核对"
-examples_ar:
-  - "استخدم تقديم CoRL لهذه المهمة"
-  - "ساعدني في تطبيق تقديم CoRL على مشروعي الحالي"
 ---
 
 # CoRL Submission

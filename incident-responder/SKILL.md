@@ -1,6 +1,5 @@
 ---
 name: incident-responder
-name_ar: "المستجيب للحوادث"
 description: >-
   Production incident response automation. Reads logs, checks recent deploys,
   identifies root cause, suggests fixes, drafts incident comms, creates
@@ -13,7 +12,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - incident
   - responder
@@ -21,15 +19,11 @@ examples:
   - Use incident responder for this task
   - Help me apply incident responder to my current project
 name_zh: "生产故障响应"
-description_ar: "أتمتة الاستجابة لحوادث الإنتاج. يقرأ السجلات، ويتحقق من عمليات النشر الأخيرة، ويحدد السبب الجذري، ويقترح الإصلاحات، ويصوغ مراسلات الحادثة، وينشئ قوالب ما بعد الحادث. تصنيف الخطورة (SEV1-4)، ومسارات التصعيد، وتحديثات صفحة الحالة. يولّد incident-report.md مع الخط الزمني والسبب الجذري وتقييم الأثر وخطوات المعالجة وتدابير المنع."
 description_zh: >-
   自动化处理生产故障：读取日志、检查最近部署、定位根因、提出修复建议、起草面向不同受众的事故通报，并生成包含时间线、影响评估和预防措施的事后报告。
 examples_zh:
   - "服务从半小时前开始报错，帮我查日志和最近部署找出根因"
   - "帮我起草这次 SEV2 故障的对外状态页更新和复盘报告"
-examples_ar:
-  - "استخدم المستجيب للحوادث لهذه المهمة"
-  - "ساعدني في تطبيق المستجيب للحوادث على مشروعي الحالي"
 ---
 
 # Incident Responder

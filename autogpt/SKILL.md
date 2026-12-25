@@ -1,6 +1,5 @@
 ---
 name: autogpt-agents
-name_ar: "وكلاء AutoGPT"
 description: >-
   Autonomous AI agent platform for building and deploying continuous agents. Use
   when creating visual workflow agents, deploying persistent autonomous agents,
@@ -11,7 +10,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - agents
   - autogpt
@@ -23,15 +21,11 @@ examples:
   - Use autogpt agents for this task
   - Help me apply autogpt agents to my current project
 name_zh: "AutoGPT 智能体平台"
-description_ar: "منصة وكلاء AI مستقلة لبناء ونشر وكلاء مستمرين. يُستخدم عند إنشاء وكلاء سير عمل مرئيين أو نشر وكلاء مستقلين دائمين أو بناء أنظمة أتمتة AI متعددة الخطوات ومعقدة."
 description_zh: >-
   用于构建和部署持续运行的自主 AI 智能体，支持可视化工作流编排、Webhook 与定时触发，以及多步骤自动化管线。
 examples_zh:
   - "用 AutoGPT 搭一个每天早上汇总行业新闻并发送邮件的智能体"
   - "帮我用可视化节点创建一个监听 Webhook 自动处理工单的流程"
-examples_ar:
-  - "استخدم وكلاء AutoGPT لهذه المهمة"
-  - "ساعدني في تطبيق وكلاء AutoGPT على مشروعي الحالي"
 ---
 
 # AutoGPT - Autonomous AI Agent Platform

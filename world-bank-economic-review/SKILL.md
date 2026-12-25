@@ -1,6 +1,5 @@
 ---
 name: "world-bank-economic-review"
-name_ar: "مجلة World Bank Economic Review"
 description: >-
   Use when targeting World Bank Economic Review (WBER) or deciding whether a development-economics manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - world
   - bank
@@ -19,14 +17,10 @@ examples:
   - Use world bank economic review for this task
   - Help me apply world bank economic review to my current project
 name_zh: "《The World Bank Economic Review》期刊匹配"
-description_ar: "يُستخدم عند الاستهداف لمجلة World Bank Economic Review (WBER) أو عند تحديد ما إذا كانت مخطوطة اقتصاديات تنمية تناسب هذا المنفذ. يرمّز ملاءمة المجلة والتأطير ومعيار المنهج والأدلة والأسلوب الداخلي وإعادة الفحص الرسمي للتقديم واستدلالات الرفض المكتبي."
 description_zh: "评估发展经济学稿件是否适合投《The World Bank Economic Review》（WBER），按该刊面向发展政策制定者的定位梳理选题契合度、计量可信度与政策相关性并重的双重标准、写作风格和直接拒稿风险。"
 examples_zh:
   - "这篇发展经济学论文适不适合投 World Bank Economic Review？帮我看看政策相关性够不够"
   - "帮我把稿件改写成 WBER 喜欢的样子，既讲清楚计量可信度又突出政策含义"
-examples_ar:
-  - "استخدم مجلة World Bank Economic Review لهذه المهمة"
-  - "ساعدني في تطبيق مجلة World Bank Economic Review على مشروعي الحالي"
 ---
 
 # World Bank Economic Review (world-bank-economic-review)

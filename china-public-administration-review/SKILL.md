@@ -1,6 +1,5 @@
 ---
 name: "china-public-administration-review"
-name_ar: "مراجعة الإدارة العامة الصينية (公共管理评论)"
 description: >-
   Use when targeting 《公共管理评论》(China Public Administration Review — 教育部主管、清华大学主办的公共管理学术季刊, 2004 年创刊, 匿名评审) or deciding whether a Chinese public-administration/governance manuscript fits this journal. Encodes the journal's fit, framing, abstract/keyword house style, anonymous-review rules, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - china
   - public
@@ -19,14 +17,10 @@ examples:
   - Use china public administration review for this task
   - Help me apply china public administration review to my current project
 name_zh: "《公共管理评论》期刊定位"
-description_ar: "تُستخدم عند استهداف 《公共管理评论》(China Public Administration Review — مجلة فصلية أكاديمية للإدارة العامة تشرف عليها وزارة التعليم وتصدرها جامعة تسينغهوا، تأسست 2004، مراجعة مجهولة) أو تحديد ما إذا كانت مخطوطة إدارة عامة/حوكمة صينية تناسب هذه المجلة. ترمّز ملاءمة المجلة والتأطير وأسلوب الدار في الملخص/الكلمات المفتاحية وقواعد المراجعة المجهولة وإعادة الفحص الرسمي قبل الإرسال واستدلالات الرفض المكتبي."
 description_zh: "判断公共管理或治理论文是否适合《公共管理评论》：该刊由教育部主管、清华大学主办的公共管理学术季刊，重视理论对话与机制扎实，覆盖公共治理理论、政策过程、行政改革、基层治理和数字政府等，并提供行文与投稿复核建议。"
 examples_zh:
   - "我的基层治理调研稿适合投《公共管理评论》吗？"
   - "按《公共管理评论》的栏目和匿名评审体例调整这篇政策过程论文"
-examples_ar:
-  - "استخدم مراجعة الإدارة العامة الصينية (公共管理评论) لهذه المهمة"
-  - "ساعدني في تطبيق مراجعة الإدارة العامة الصينية (公共管理评论) على مشروعي الحالي"
 ---
 
 # 《公共管理评论》投稿（china-public-administration-review）

@@ -1,6 +1,5 @@
 ---
 name: influxdb
-name_ar: "InfluxDB"
 description: >-
   InfluxDB is an open-source time-series database for metrics, events and sensor
   data. Use when a user needs to run InfluxDB 2 or InfluxDB 3 Core, create
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - influxdb
   - time-series
@@ -24,15 +22,11 @@ examples:
   - Use influxdb for this task
   - Help me apply influxdb to my current project
 name_zh: "InfluxDB 时序数据库"
-description_ar: "InfluxDB قاعدة بيانات سلاسل زمنية مفتوحة المصدر للمقاييس والأحداث وبيانات المستشعرات. يُستخدم عندما يحتاج المستخدم إلى تشغيل InfluxDB 2 أو InfluxDB 3 Core، أو إنشاء حزم (buckets) وقواعد بيانات ورموز API، أو كتابة line protocol، أو الاستعلام بـ Flux أو SQL أو InfluxQL، أو ضبط فترات الاحتفاظ، أو تقليل دقة البيانات عبر المهام، أو التنبيه على الحدود."
 description_zh: >-
   InfluxDB 是开源的时序数据库，用于存储指标、事件和传感器数据；支持 InfluxDB 2 和 3 Core 的桶与数据库管理、行协议写入、Flux/SQL/InfluxQL 查询、保留策略、降采样任务和阈值告警。
 examples_zh:
   - "在 InfluxDB 2 里建一个指标桶，原始数据保留 30 天、小时聚合保留一年"
   - "帮我用 SQL 在 InfluxDB 3 Core 上查询最近一小时的传感器数据"
-examples_ar:
-  - "استخدم InfluxDB لهذه المهمة"
-  - "ساعدني في تطبيق InfluxDB على مشروعي الحالي"
 ---
 
 # InfluxDB

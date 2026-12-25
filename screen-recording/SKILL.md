@@ -1,23 +1,17 @@
 ---
 name: screen-recording
-name_ar: "تسجيل الشاشة"
 name_zh: "录屏 GIF 制作"
-description_ar: "ينشئ عروض GIF متحركة مشروحة وتسجيلات شاشة لطلبات السحب والتوثيق. يغطي التقاط الإطارات وتوقيتها وإنشاء GIF عبر imageio ومسارات عمل الشرح لكل إطار."
 description: Create annotated animated GIF demos and screen recordings for pull requests and documentation. Covers frame capture, timing, imageio-based GIF creation, and per-frame annotation workflows.
 description_zh: "为 PR 与文档制作带标注的动画 GIF 演示和录屏：帧捕获、节奏控制、基于 imageio 的 GIF 生成与逐帧标注。要展示功能或工作流动图时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Record a GIF demo of this feature"
   - "Annotate the GIF frames for the PR"
 examples_zh:
   - "给这个功能录一段 GIF 演示"
   - "给 PR 用的 GIF 加上标注"
-examples_ar:
-  - "سجّل عرضًا بصيغة GIF لهذه الميزة"
-  - "أضف شروحًا إلى إطارات GIF لطلب PR"
 author: GitHub
 version: 1.0.0
 tags:

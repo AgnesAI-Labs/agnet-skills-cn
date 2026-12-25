@@ -1,6 +1,5 @@
 ---
 name: "telnyx-email-domains-curl"
-name_ar: "نطاقات إرسال البريد الإلكتروني"
 description: >-
   Manage email sending domains, verify DNS records (SPF, DKIM, DMARC, MX), check domain health, and configure domain-level webhooks for delivery events.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - email
@@ -19,14 +17,10 @@ examples:
   - Use telnyx email domains curl for this task
   - Help me apply telnyx email domains curl to my current project
 name_zh: "Telnyx 邮件域名管理（cURL）"
-description_ar: "أدِر نطاقات إرسال البريد الإلكتروني، وتحقق من سجلات DNS (SPF وDKIM وDMARC وMX)، وافحص صحة النطاق، وهيّئ webhooks على مستوى النطاق لأحداث التسليم."
 description_zh: "用 curl 管理 Telnyx 邮件发信域名：添加并验证 SPF、DKIM、DMARC、MX 等 DNS 记录，检查域名健康状态，并为投递事件配置域名级 webhook。"
 examples_zh:
   - "用 curl 添加一个发信域名并查看需要配置的 DNS 记录"
   - "检查我的 Telnyx 发信域名 SPF 和 DKIM 是否验证通过"
-examples_ar:
-  - "استخدم نطاقات إرسال البريد الإلكتروني لهذه المهمة"
-  - "ساعدني في تطبيق نطاقات إرسال البريد الإلكتروني على مشروعي الحالي"
 ---
 
 # Telnyx Email Domains — curl

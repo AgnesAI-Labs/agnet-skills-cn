@@ -1,6 +1,5 @@
 ---
 name: ssrf-detection
-name_ar: "اكتشاف SSRF"
 description: >-
   Finds server-side request forgery (SSRF) risk in code that fetches a
   user-supplied URL, and fixes it with a tested URL-validation guard (scheme
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - ssrf
   - web-security
@@ -25,15 +23,11 @@ examples:
   - Use ssrf detection for this task
   - Help me apply ssrf detection to my current project
 name_zh: "SSRF 漏洞检测与修复"
-description_ar: "يجد مخاطر تزوير الطلبات من جهة الخادم (SSRF) في الشيفرة التي تجلب عنوان URL يقدّمه المستخدم، ويصلحها بحارس تحقق من URL مختبر (قائمة سماح للمخططات، وحل DNS مقابل النطاقات الخاصة/المحلية للرابط، والاتصال بالـ IP المحلول لسد ثغرة DNS rebinding). استخدمه عند مراجعة webhook، أو معاينة رابط، أو استيراد صورة، أو مولّد PDF، أو أي ميزة تجلب URL خارجيًا من جهة الخادم، أو عند تقوية الوصول إلى بيانات تعريف السحابة (IMDSv2)."
 description_zh: >-
   在服务端获取用户提供 URL 的代码中查找 SSRF 风险，并用经过测试的 URL 校验防护修复，包括协议白名单、解析 DNS 后拦截内网与链路本地地址、直连已解析 IP 防止 DNS 重绑定，以及加固云元数据访问。
 examples_zh:
   - "审查我们的链接预览功能有没有 SSRF 风险，并给出修复方案"
   - "帮我加固图片导入功能，阻止它访问 169.254.169.254 等内网地址"
-examples_ar:
-  - "استخدم اكتشاف SSRF لهذه المهمة"
-  - "ساعدني في تطبيق اكتشاف SSRF على مشروعي الحالي"
 ---
 
 # SSRF Detection

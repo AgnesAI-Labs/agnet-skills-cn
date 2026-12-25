@@ -1,6 +1,5 @@
 ---
 name: "chi-topic-selection"
-name_ar: "اختيار موضوع CHI"
 description: >-
   Use when deciding whether a project belongs at ACM CHI, which of CHI's contribution types it makes, and which reviewer-matching descriptors should route it to the right experts — or whether the work is better routed to UIST, CSCW, DIS, IUI, ASSETS, IMWUT, or TOCHI before any drafting starts.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - chi
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use chi topic selection for this task
   - Help me apply chi topic selection to my current project
 name_zh: "ACM CHI 选题定位"
-description_ar: "تُستخدم عند تقرير ما إذا كان مشروع ينتمي إلى ACM CHI، وأي من أنواع مساهمات CHI يحقق، وأي وصفات مطابقة للمراجعين يجب أن توجهه إلى الخبراء المناسبين — أو ما إذا كان العمل أفضل توجيهًا إلى UIST أو CSCW أو DIS أو IUI أو ASSETS أو IMWUT أو TOCHI قبل بدء أي صياغة."
 description_zh: "判断项目是否该投 ACM CHI、属于哪类贡献、应选哪些审稿人匹配 descriptor 以路由到合适专家，或者是否更适合改投 UIST、CSCW、DIS、IUI、ASSETS、IMWUT 或 TOCHI。"
 examples_zh:
   - "这个交互设计项目投 ACM CHI 还是 UIST、DIS 更合适？"
   - "帮我判断这篇稿子属于 CHI 的哪种贡献类型，并选好审稿人 descriptor"
-examples_ar:
-  - "استخدم اختيار موضوع CHI لهذه المهمة"
-  - "ساعدني في تطبيق اختيار موضوع CHI على مشروعي الحالي"
 ---
 
 # CHI Topic Selection

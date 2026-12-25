@@ -1,6 +1,5 @@
 ---
 name: "cps-topic-selection"
-name_ar: "اختيار موضوع CPS"
 description: >-
   Use when deciding whether a research question fits Comparative Political Studies (CPS) and how to frame its comparative contribution. Tests comparative leverage and travel; it does not design the study or write the paper.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cps
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use cps topic selection for this task
   - Help me apply cps topic selection to my current project
 name_zh: "《Comparative Political Studies》选题定位"
-description_ar: "استخدمه عند تقرير ما إذا كان سؤال بحثي يناسب Comparative Political Studies (CPS) وكيفية تأطير مساهمته المقارنة. يختبر الرافعة المقارنة وقابلية الانتقال؛ ولا يصمم الدراسة أو يكتب الورقة."
 description_zh: "判断研究问题是否适合投 Comparative Political Studies 以及如何框定其比较贡献，检验比较杠杆和跨情境可迁移性，适合区分 CPS 与国别区域期刊或一般政治学旗舰刊。"
 examples_zh:
   - "我这个单一国家案例研究适合投 CPS 吗？"
   - "帮我判断这项比较政治选题该投 CPS 还是区域研究期刊，并把比较贡献框出来"
-examples_ar:
-  - "استخدم اختيار موضوع CPS لهذه المهمة"
-  - "ساعدني في تطبيق اختيار موضوع CPS على مشروعي الحالي"
 ---
 
 # Topic Selection & Comparative Fit (cps-topic-selection)

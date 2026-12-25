@@ -1,6 +1,5 @@
 ---
 name: "jams-theory-development"
-name_ar: "تطوير النظرية لـ JAMS"
 description: >-
   Use when building the conceptual framework and mechanism for a Journal of the Academy of Marketing Science (JAMS) manuscript — deriving hypotheses from marketing theory, specifying mediators and boundary conditions, and carrying the logic through to a managerial implication. Builds the argument; it does not select the question (jams-topic-selection) or run the analysis (jams-data-analysis).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jams
   - theory
@@ -18,14 +16,10 @@ examples:
   - Use jams theory development for this task
   - Help me apply jams theory development to my current project
 name_zh: "《Journal of the Academy of Marketing Science》理论构建"
-description_ar: "يُستخدم عند بناء الإطار المفاهيمي والآلية لمخطوطة Journal of the Academy of Marketing Science (JAMS) — استنتاج الفرضيات من النظرية التسويقية، وتحديد الوسطاء وشروط الحدود، وتمرير المنطق إلى أثر إداري. يبني الحجة؛ ولا يختار السؤال (jams-topic-selection) ولا يجري التحليل (jams-data-analysis)."
 description_zh: "为《Journal of the Academy of Marketing Science》（JAMS）稿件构建概念框架与机制，从营销理论推导假设、明确中介与边界条件，并把逻辑延伸到管理启示。"
 examples_zh:
   - "我的 JAMS 论文有漂亮的实证结果但缺营销理论框架，帮我补机制和假设推导"
   - "审稿人会问为什么选这些调节变量，帮我完善 JAMS 理论论证"
-examples_ar:
-  - "استخدم تطوير النظرية لـ JAMS لهذه المهمة"
-  - "ساعدني في تطبيق تطوير النظرية لـ JAMS على مشروعي الحالي"
 ---
 
 # Theory Development (jams-theory-development)

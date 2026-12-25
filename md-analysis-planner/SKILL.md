@@ -1,6 +1,5 @@
 ---
 name: md-analysis-planner
-name_ar: "مخطط تحليل الديناميكا الجزيئية"
 description: >-
   Plan molecular dynamics post-processing for materials simulations, including
   RDF, MSD and diffusion, VACF/VDOS, coordination numbers, bond-angle
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - md
   - analysis
@@ -22,15 +20,11 @@ examples:
   - Use md analysis planner for this task
   - Help me apply md analysis planner to my current project
 name_zh: "分子动力学分析规划"
-description_ar: "خطّط لمعالجة لاحقة للديناميكا الجزيئية في محاكاة المواد، بما يشمل RDF وMSD والانتشار وVACF/VDOS وأعداد التنسيق وتوزيعات زوايا الروابط ومنحنيات الإجهاد-الانفعال وكشف الاتزان وفك PBC واختيارات صيغة المسار. استخدمه قبل كتابة نصوص تحليل MD أو الوثوق بنتائج مشتقة من المسارات."
 description_zh: >-
   为材料模拟的分子动力学后处理做规划，确定 RDF、MSD 扩散、VACF/VDOS、配位数、键角分布和应力应变等分析及轨迹前置条件。
 examples_zh:
   - "我准备分析这批 MD 轨迹的扩散系数，先帮我规划需要哪些后处理"
   - "判断我的轨迹是否适合计算 VACF 和 VDOS，并列出所需输入"
-examples_ar:
-  - "استخدم مخطط تحليل الديناميكا الجزيئية لهذه المهمة"
-  - "ساعدني في تطبيق مخطط تحليل الديناميكا الجزيئية على مشروعي الحالي"
 ---
 
 # MD Analysis Planner

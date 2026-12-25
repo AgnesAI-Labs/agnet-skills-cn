@@ -1,6 +1,5 @@
 ---
 name: "est-study-design"
-name_ar: "تصميم الدراسة في ES&T"
 description: >-
   Use when designing experiments, sampling campaigns, or modeling studies for Environmental Science & Technology (ES&T) so the design survives expert review — environmental relevance, controls, replication, mass/energy balances, and a QA/QC plan built in from the start. It guides design decisions; it does not run the study.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - est
   - study
@@ -18,14 +16,10 @@ examples:
   - Use est study design for this task
   - Help me apply est study design to my current project
 name_zh: "《Environmental Science & Technology》研究设计"
-description_ar: "استخدمه عند تصميم التجارب أو حملات أخذ العينات أو الدراسات النمذجية لمخطوطة في Environmental Science & Technology (ES&T) بحيث يصمد التصميم أمام المراجعة الخبيرة — الملاءمة البيئية، والضوابط، والتكرار، وموازنات الكتلة/الطاقة، وخطة ضبط الجودة/ضمان الجودة مدمجة من البداية. يوجّه قرارات التصميم؛ ولا يجري الدراسة."
 description_zh: "为 ES&T 实验、采样活动或模拟研究打设计基础：确保环境相关性、设置对照与重复、闭合质量/能量平衡并把 QA/QC 计划前置，避免在审稿时被质疑设计无法支撑结论。"
 examples_zh:
   - "帮我审查这个环境采样方案在 ES&T 审稿时可能被挑什么问题"
   - "设计一个介观实验时质量平衡和对照组该怎么设置？"
-examples_ar:
-  - "استخدم تصميم الدراسة في ES&T لهذه المهمة"
-  - "ساعدني في تطبيق تصميم الدراسة في ES&T على مشروعي الحالي"
 ---
 
 # Study Design (est-study-design)

@@ -1,6 +1,5 @@
 ---
 name: nginx
-name_ar: "Nginx"
 description: >-
   Assists with configuring Nginx as a web server, reverse proxy, and load
   balancer. Use when serving static files, proxying to application servers,
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 tags:
   - nginx
   - reverse-proxy
@@ -24,15 +22,11 @@ examples:
   - Use nginx for this task
   - Help me apply nginx to my current project
 name_zh: "Nginx 配置"
-description_ar: "يساعد في تهيئة Nginx كخادم ويب ووكيل عكسي وموازن أحمال. استخدمه عند خدمة الملفات الثابتة، أو التوكيل إلى خوادم التطبيقات، أو إعداد إنهاء TLS، أو تهيئة التخزين المؤقت، أو تحديد المعدل، أو كتابة ترويسات الأمان. كلمات التشغيل: nginx، reverse proxy، load balancer، tls، ssl، server block، location block."
 description_zh: >-
   配置 Nginx 作为 Web 服务器、反向代理和负载均衡器，覆盖静态文件服务、代理应用服务、TLS 终止、缓存、限流和安全响应头。
 examples_zh:
   - "写一份 Nginx 配置，把 Node.js 应用反向代理并开启 HTTPS"
   - "给 Nginx 配置后端健康检查和负载均衡，再加一个限流规则"
-examples_ar:
-  - "استخدم Nginx لهذه المهمة"
-  - "ساعدني في تطبيق Nginx على مشروعي الحالي"
 ---
 
 # Nginx

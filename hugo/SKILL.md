@@ -1,6 +1,5 @@
 ---
 name: hugo
-name_ar: "Hugo"
 description: >-
   Hugo is a static site generator that turns Markdown content and templates into
   a complete HTML website in seconds, with no database or server runtime. Use
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 tags:
   - hugo
   - static-site-generator
@@ -25,15 +23,11 @@ examples:
   - Use hugo for this task
   - Help me apply hugo to my current project
 name_zh: "Hugo 静态站点生成器"
-description_ar: "Hugo مولّد مواقع ثابتة يحوّل محتوى Markdown والقوالب إلى موقع HTML كامل في ثوانٍ دون قاعدة بيانات أو بيئة تشغيل للخادم. استخدمه عندما يطلب المستخدم إنشاء موقع أو مدونة Hugo، أو إضافة قالب، أو كتابة منشورات بـ front matter، أو المعاينة بـ hugo server، أو ضبط hugo.toml، أو بناء الموقع للإنتاج، أو العثور على مسودات غير منشورة، أو نشر موقع Hugo على GitHub Pages أو دلو سحابي."
 description_zh: >-
   Hugo 是静态网站生成器，能把 Markdown 内容和模板在几秒内生成完整 HTML 网站，无需数据库或服务端运行时；支持主题、front matter 写作、本地预览、生产构建以及部署到 GitHub Pages 或云存储桶。
 examples_zh:
   - "帮我用 Hugo 建一个个人博客，配上主题和第一篇文章并本地预览"
   - "把当前 Hugo 站点构建出来部署到 GitHub Pages，顺便列出还没发布的草稿"
-examples_ar:
-  - "استخدم Hugo لهذه المهمة"
-  - "ساعدني في تطبيق Hugo على مشروعي الحالي"
 ---
 
 # Hugo — Static sites from Markdown and templates

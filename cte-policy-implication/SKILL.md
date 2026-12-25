@@ -1,6 +1,5 @@
 ---
 name: "cte-policy-implication"
-name_ar: "الآثار السياسية في CTE"
 description: >-
   Use when drafting or strengthening the policy-implications section of a 《财贸经济》 manuscript. Frames implications at the significance / institutional level but anchored in concrete Chinese fiscal / financial / trade policy levers — not the empty "加强完善推进" formula. 本技能服务于《财贸经济》(Finance & Trade Economics, CTE)。
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cte
   - policy
@@ -18,14 +16,10 @@ examples:
   - Use cte policy implication for this task
   - Help me apply cte policy implication to my current project
 name_zh: "《财贸经济》政策含义"
-description_ar: "استخدمه عند صياغة أو تقوية قسم الآثار السياسية لمخطوطة في 《财贸经济》. يؤطر الآثار على مستوى الأهمية/المؤسسات لكن مرسومة في روافع سياسة مالية/مصرفية/تجارية صينية ملموسة — لا صيغة «تعزيز وتحسين ودفع» الفارغة. هذه المهارة تخدم 《财贸经济》(Finance & Trade Economics, CTE)."
 description_zh: "打磨《财贸经济》文末的政策含义：把“加强、完善、推进、深化”的套话改成“意义层加具体政策抓手”，明确哪类主体、哪种政策工具、哪档参数，让每条建议与本文机制和异质性结论严格对应，既体现财政金融制度含义又不写成部委备忘录。"
 examples_zh:
   - "帮我改写《财贸经济》稿件的政策建议，把加强完善推进换成有具体政策对象的建议"
   - "审稿人说政策含义太薄，怎么让结论更贴合我论文的异质性发现？"
-examples_ar:
-  - "استخدم الآثار السياسية في CTE لهذه المهمة"
-  - "ساعدني في تطبيق الآثار السياسية في CTE على مشروعي الحالي"
 ---
 
 # 政策含义（cte-policy-implication）

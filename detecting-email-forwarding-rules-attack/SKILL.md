@@ -1,6 +1,5 @@
 ---
 name: "detecting-email-forwarding-rules-attack"
-name_ar: "كشف هجوم قواعد تحويل البريد"
 description: >-
   Detect malicious inbox/mail-flow forwarding rules that adversaries create to maintain persistent access to email communications for intelligence collection and business email compromise. Use when hunting for suspicious auto-forwarding, hidden mailbox rules, or T1114-style email collection persistence after a compromised account or BEC incident.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - email
   - forwarding
@@ -19,14 +17,10 @@ examples:
   - Use detecting email forwarding rules attack for this task
   - Help me apply detecting email forwarding rules attack to my current project
 name_zh: "邮箱转发规则后门检测"
-description_ar: "اكتشف قواعد تحويل صندوق الوارد/مسار البريد الخبيثة التي ينشئها الخصوم للحفاظ على وصول دائم إلى مراسلات البريد لجمع المعلومات والاحتيال في البريد الإلكتروني للأعمال. استخدمها عند البحث عن تحويل تلقائي مشبوه، أو قواعد بريد مخفية، أو استمرار جمع البريد من نوع T1114 بعد اختراق حساب أو حادث BEC."
 description_zh: "检测攻击者为长期窃取邮件通信而创建的恶意收件箱或邮件流转发规则，覆盖可疑自动转发、隐藏邮箱规则以及账户失陷或 BEC 事件后的 T1114 式邮件收集持久化。"
 examples_zh:
   - "排查所有邮箱里是否存在规则会自动转发到外部陌生地址"
   - "账号疑似被黑后，帮我检查 Exchange 里有没有隐藏的邮件转发后门"
-examples_ar:
-  - "استخدم كشف هجوم قواعد تحويل البريد لهذه المهمة"
-  - "ساعدني في تطبيق كشف هجوم قواعد تحويل البريد على مشروعي الحالي"
 ---
 
 # Detecting Email Forwarding Rules Attack

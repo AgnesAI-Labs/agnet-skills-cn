@@ -1,6 +1,5 @@
 ---
 name: "oopsla-supplementary"
-name_ar: "ملاحق OOPSLA"
 description: >-
   Use when deciding what rides along with an OOPSLA submission beyond the 23-page body — appendices, full proofs or mechanizations, extended tables, anonymized code — keeping the package double-anonymous, self-consistent with the PDF, and honest about what reviewers are obliged to read versus what a revision can absorb.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - oopsla
   - supplementary
@@ -17,14 +15,10 @@ examples:
   - Use oopsla supplementary for this task
   - Help me apply oopsla supplementary to my current project
 name_zh: "OOPSLA 补充材料"
-description_ar: "استخدمه عند تحديد ما يُرفق بإرسال OOPSLA إضافة إلى المتن المكوّن من 23 صفحة — الملاحق، والبراهين أو الميكنة الكاملة، والجداول الموسعة، والشيفرة مجهولة الهوية — مع إبقاء الحزمة مزدوجة التعمية ومتسقة مع PDF وصادقة بشأن ما يُلزم المراجعين بقراءته مقابل ما يمكن أن تستوعبه المراجعة."
 description_zh: "决定 OOPSLA 投稿在 23 页正文之外附带什么：附录、完整证明或机器化、扩展表格与匿名代码，确保整个材料包保持双盲、与 PDF 一致，并分清审稿人有义务读的内容与可留待修改阶段吸收的内容。核心原则是审稿人只读正文也能在四种结果间作出判断。"
 examples_zh:
   - "我的完整证明和扩展表该放在 OOPSLA 正文还是附录里？"
   - "帮我整理 OOPSLA 的附录和匿名代码，确保不会破坏双盲又和正文一致"
-examples_ar:
-  - "استخدم ملاحق OOPSLA لهذه المهمة"
-  - "ساعدني في تطبيق ملاحق OOPSLA على مشروعي الحالي"
 ---
 
 # OOPSLA Supplementary Material

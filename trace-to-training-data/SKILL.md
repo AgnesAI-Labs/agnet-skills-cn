@@ -1,6 +1,5 @@
 ---
 name: trace-to-training-data
-name_ar: "تحويل الآثار إلى بيانات تدريب"
 description: >-
   Convert evaluation traces and production logs into SFT examples and preference
   pairs. Use when graded traces or failure examples exist and need to become
@@ -12,7 +11,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - trace
   - to
@@ -22,15 +20,11 @@ examples:
   - Use trace to training data for this task
   - Help me apply trace to training data to my current project
 name_zh: "评估轨迹转训练数据"
-description_ar: "تحويل آثار التقييم وسجلات الإنتاج إلى أمثلة SFT وأزواج تفضيل. يُستخدم عند وجود آثار مُقيَّمة أو أمثلة فشل تحتاج إلى أن تصبح بيانات تدريب، أو عند تطبيق أخذ العينات بالرفض على مخرجات النماذج، أو عند بناء أزواج DPO من تشغيلات ناجحة وفاشلة."
 description_zh: >-
   将评估轨迹和生产日志转换为 SFT 样本与偏好对，涵盖从已评分的 trace 生成 messages 格式数据、对模型输出做拒绝采样，以及用通过和失败的运行构建 DPO 偏好数据对。
 examples_zh:
   - "把 runs 目录下已评分的评估轨迹转成 SFT 的 messages 训练数据"
   - "基于通过和失败的运行记录构建 DPO 偏好对，并注意数据清洗"
-examples_ar:
-  - "استخدم تحويل الآثار إلى بيانات تدريب لهذه المهمة"
-  - "ساعدني في تطبيق تحويل الآثار إلى بيانات تدريب على مشروعي الحالي"
 ---
 
 # Trace To Training Data

@@ -1,6 +1,5 @@
 ---
 name: "telnyx-account-access-ruby"
-name_ar: "الوصول إلى الحساب — Ruby SDK"
 description: >-
   Configure account addresses, authentication providers, IP access controls, billing groups, and integration secrets. This skill provides Ruby SDK examples.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - account
@@ -19,14 +17,10 @@ examples:
   - Use telnyx account access ruby for this task
   - Help me apply telnyx account access ruby to my current project
 name_zh: "Telnyx 账户访问配置（Ruby）"
-description_ar: "هيّئ عناوين الحساب، ومزوّدي المصادقة، وضوابط وصول IP، ومجموعات الفوترة، وأسرار التكامل. توفّر هذه المهارة أمثلة Ruby SDK."
 description_zh: "在 Ruby 里通过 Telnyx SDK 调整账户地址、认证提供商、IP 访问限制、账单分组和集成密钥等设置。"
 examples_zh:
   - "用 Ruby SDK 更新 Telnyx 账户的账单分组配置"
   - "用 Ruby 查看账户的认证提供商列表"
-examples_ar:
-  - "استخدم الوصول إلى الحساب — Ruby SDK لهذه المهمة"
-  - "ساعدني في تطبيق الوصول إلى الحساب — Ruby SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

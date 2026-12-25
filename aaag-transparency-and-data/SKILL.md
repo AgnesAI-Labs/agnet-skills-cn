@@ -1,6 +1,5 @@
 ---
 name: "aaag-transparency-and-data"
-name_ar: "الشفافية والبيانات AAAG"
 description: >-
   Use when handling data documentation, sharing, and spatial-data ethics for an Annals of the American Association of Geographers manuscript — provenance (sources, projections, processing), reproducibility, and geoprivacy / human-subjects protection. Prepares documentation; it does not over-state a verification gate the policy does not impose.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - aaag
   - transparency
@@ -18,14 +16,10 @@ examples:
   - Use aaag transparency and data for this task
   - Help me apply aaag transparency and data to my current project
 name_zh: "《Annals of the American Association of Geographers》数据透明与共享"
-description_ar: "يُستخدم عند التعامل مع توثيق البيانات ومشاركتها وأخلاقيات البيانات المكانية لمخطوطة Annals of the American Association of Geographers — المنشأ (المصادر، الإسقاطات، المعالجة)، وقابلية التكرار، والخصوصية الجيومكانية / حماية المشاركين البشر. يُعدّ التوثيق؛ ولا يبالغ في فرض بوابة تحقق لا تفرضها السياسة."
 description_zh: "为《Annals of the American Association of Geographers》稿件准备数据说明与共享方案，覆盖空间数据来源与许可证、投影和面单元、处理流程、时间对齐、可复现性以及地理隐私和受试者保护。适合撰写数据可用性声明或回应复现性质疑。"
 examples_zh:
   - "帮我写一份符合 Annals 要求的数据可用性声明，说明空间数据的来源和投影"
   - "包含精细位置信息的数据该怎么脱敏后再共享才符合地理隐私要求？"
-examples_ar:
-  - "استخدم الشفافية والبيانات AAAG لهذه المهمة"
-  - "ساعدني في تطبيق الشفافية والبيانات AAAG على مشروعي الحالي"
 ---
 
 # Transparency & Spatial Data (aaag-transparency-and-data)

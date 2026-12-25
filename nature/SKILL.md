@@ -1,6 +1,5 @@
 ---
 name: "nature"
-name_ar: "Nature"
 description: >-
   Use when targeting Nature or deciding whether a manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,21 +8,16 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - nature
 examples:
   - Use nature for this task
   - Help me apply nature to my current project
 name_zh: "《Nature》期刊匹配"
-description_ar: "استخدمه عند استهداف Nature أو تقرير ما إذا كانت مخطوطة تناسب هذه المنصة. يشفّر ملاءمة المجلة، والتأطير، ومعيار المنهج والأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، وقواعد الرفض المكتبي."
 description_zh: "稿件能否投 Nature：该刊只选极少数对跨学科科学家都意义非凡的单一决定性突破，几乎全部来稿在送审前被编辑直接拒稿，技能会评估广泛意义门槛、叙事框架与投稿体例。"
 examples_zh:
   - "导师说这篇论文该冲 Nature，帮我客观评估够不够广泛意义"
   - "按 Nature 的标准检查这篇稿件的叙事和初筛风险"
-examples_ar:
-  - "استخدم Nature لهذه المهمة"
-  - "ساعدني في تطبيق Nature على مشروعي الحالي"
 ---
 
 # Nature (nature)

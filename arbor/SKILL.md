@@ -1,6 +1,5 @@
 ---
 name: arbor
-name_ar: "Arbor"
 description: >-
   Applies Arbor Hypothesis Tree Refinement to research artifacts with repeatable
   evaluators, including model training, agent harnesses, data synthesis and
@@ -14,22 +13,17 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - arbor
 examples:
   - Use arbor for this task
   - Help me apply arbor to my current project
 name_zh: "Arbor 假设树优化"
-description_ar: "يطبّق Arbor Hypothesis Tree Refinement على مخرجات البحث بمقيّمين قابلين للتكرار، بما في ذلك تدريب النماذج وأطر الوكلاء وتوليف البيانات وتحسين المعايير. يستخدم فرضيات دائمة وتجارب معزولة وانتشار الأدلة ومقارنة مرشحين محجوزين لدورات بحث متعددة التجارب. يتضمن مدير حالة بمكتبة قياسية وإرشادات لـ RUC-NLPIR Arbor CLI."
 description_zh: >-
   将 Arbor 假设树细化方法应用于模型训练、智能体框架、数据合成和基准优化等研究任务，用持久假设、隔离实验、证据传播和留出对比组织多轮自动优化。
 examples_zh:
   - "帮我用 Arbor 假设树方法优化这个模型训练流程，组织多轮实验迭代"
   - "给这个基准优化任务搭建持久假设树，追踪每个假设的实验证据"
-examples_ar:
-  - "استخدم Arbor لهذه المهمة"
-  - "ساعدني في تطبيق Arbor على مشروعي الحالي"
 ---
 
 # Arbor — Autonomous Optimization via Hypothesis Tree Refinement

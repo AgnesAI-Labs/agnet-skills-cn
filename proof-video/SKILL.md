@@ -1,23 +1,17 @@
 ---
 name: proof-video
-name_ar: "فيديو الإثبات"
 name_zh: "视觉证据标注"
-description_ar: "التقاط وتعليق لقطات وفيديوهات العلاقات العامة (PR) بأسهم مقاسة ومحيطات وأدلة محاذاة وأقواس تباعد وتسميات توضيحية وتكبير وإشارات سرعة."
 description: Capture and annotate PR screenshots and videos with measured arrows, outlines, alignment guides, spacing brackets, captions, zoom, and speed cues.
 description_zh: "为 PR 截图与视频做测量级标注：带刻度箭头、描边、对齐参考线、间距括号、字幕、缩放与速度提示，按共享的视觉证据工作流采集。要给 PR 配可视化证据时使用。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 examples:
   - "Annotate this PR screenshot with arrows"
   - "Add spacing brackets to show the fix"
 examples_zh:
   - "给这张 PR 截图加测量箭头"
   - "用间距括号标出修复效果"
-examples_ar:
-  - "علّق على لقطة PR هذه بأسهم"
-  - "أضف أقواس تباعد لإظهار الإصلاح"
 author: OpenClaw
 version: 1.0.0
 tags:

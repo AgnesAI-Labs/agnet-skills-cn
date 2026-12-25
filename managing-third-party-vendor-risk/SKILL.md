@@ -1,6 +1,5 @@
 ---
 name: "managing-third-party-vendor-risk"
-name_ar: "إدارة مخاطر الموردين الخارجيين"
 description: >-
   Build and run a third-party/vendor risk management (TPRM) program aligned to NIST SP 800-161 C-SCRM: inventory and tier vendors, issue SIG/CAIQ questionnaires, review SOC 2/ISO 27001 evidence, set contractual right-to-audit clauses, monitor vendors continuously, and offboard securely. Use when assessing a new vendor, standing up a vendor-risk program, tiering a portfolio, reviewing a SOC 2/CAIQ, or writing security terms into a contract.
 author: "andrewibrah"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - third
   - party
@@ -19,14 +17,10 @@ examples:
   - Use managing third party vendor risk for this task
   - Help me apply managing third party vendor risk to my current project
 name_zh: "第三方供应商风险管理"
-description_ar: "ابنِ برنامج إدارة مخاطر الطرف الثالث/الموردين (TPRM) وشغّله بما يتوافق مع NIST SP 800-161 C-SCRM: جرد الموردين وتصنيفهم إلى فئات، وإصدار استبيانات SIG/CAIQ، ومراجعة أدلة SOC 2/ISO 27001، وإدراج شروط الحق في التدقيق التعاقدية، ومراقبة الموردين باستمرار، وإنهاء الخدمة بأمان. استخدمه عند تقييم مورد جديد، أو إنشاء برنامج مخاطر موردين، أو تصنيف محفظة إلى فئات، أو مراجعة SOC 2/CAIQ، أو كتابة شروط أمنية في عقد."
 description_zh: "按 NIST SP 800-161 C-SCRM 建立第三方风险（TPRM）项目：供应商清单与分级、SIG/CAIQ 问卷、SOC 2 与 ISO 27001 证据审查、合同审计权限条款、持续监控和安全下线，覆盖第四方风险。"
 examples_zh:
   - "按 NIST SP 800-161 给我们的供应商体系做风险分级并设计年度评估流程"
   - "帮我审查这家供应商的 SOC 2 Type II 报告和 CAIQ 问卷里有哪些风险点"
-examples_ar:
-  - "استخدم إدارة مخاطر الموردين الخارجيين لهذه المهمة"
-  - "ساعدني في تطبيق إدارة مخاطر الموردين الخارجيين على مشروعي الحالي"
 ---
 
 # Managing Third-Party Vendor Risk

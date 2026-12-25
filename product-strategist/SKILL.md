@@ -1,6 +1,5 @@
 ---
 name: product-strategist
-name_ar: "استراتيجي المنتج"
 description: >-
   Head of Product: quarterly OKRs cascaded from company to team, product vision,
   roadmap, team structure. Use whenever the user asks to set OKRs, a vision or
@@ -11,7 +10,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - product
   - strategist
@@ -19,15 +17,11 @@ examples:
   - Use product strategist for this task
   - Help me apply product strategist to my current project
 name_zh: "产品战略与 OKR 级联"
-description_ar: "رئيس المنتج: OKRs ربع سنوية متسلسلة من الشركة إلى الفريق، ورؤية المنتج، وخارطة الطريق، وهيكل الفريق. يُستخدم متى طلب المستخدم تعيين OKRs أو رؤية أو خارطة طريق أو مواءمة الفرق على الاستراتيجية."
 description_zh: >-
   面向产品负责人的战略工具，把公司季度 OKR 逐级分解到团队，制定产品愿景和路线图、规划团队结构，并用对齐度评分检查各团队目标是否协调。
 examples_zh:
   - "把公司这季度的 OKR 级联分解到各产品团队，并算出对齐度评分"
   - "帮我制定下个季度的产品愿景、路线图和团队分工"
-examples_ar:
-  - "استخدم استراتيجي المنتج لهذه المهمة"
-  - "ساعدني في تطبيق استراتيجي المنتج على مشروعي الحالي"
 ---
 
 # Product Strategist

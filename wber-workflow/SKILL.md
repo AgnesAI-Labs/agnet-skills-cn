@@ -1,6 +1,5 @@
 ---
 name: "wber-workflow"
-name_ar: "سير عمل WBER"
 description: >-
   Use when deciding which wber-* sub-skill to invoke next, or when sequencing manuscript work from topic selection through rebuttal for a The World Bank Economic Review (WBER) submission. Routes — it does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - wber
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use wber workflow for this task
   - Help me apply wber workflow to my current project
 name_zh: "《The World Bank Economic Review》项目流程"
-description_ar: "يُستخدم عند تحديد أي مهارة فرعية من wber-* يجب استدعاؤها تاليًا، أو عند ترتيب عمل المخطوطة من اختيار الموضوع حتى الرد لتقديم إلى The World Bank Economic Review (WBER). يوجّه — ولا يحل محل — المهارات المتخصصة."
 description_zh: "作为 WBER 稿件的流程路由：根据当前阶段告诉你接下来该用哪个 wber-* 子技能，并安排从选题定位、识别策略、文献定位、稳健性、复现包、图表到审稿回复的整条稿件工作顺序；它不替代各专项技能。"
 examples_zh:
   - "我的 WBER 稿件现在该用哪个子技能，下一步做什么？"
   - "帮我排出 WBER 从选题到审稿回复的完整工作顺序，标出现在处于哪一步"
-examples_ar:
-  - "استخدم سير عمل WBER لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل WBER على مشروعي الحالي"
 ---
 
 # WBER Workflow Router (wber-workflow)

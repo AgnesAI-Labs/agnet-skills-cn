@@ -1,6 +1,5 @@
 ---
 name: "mksc-literature-positioning"
-name_ar: "تحديد موقع الأدبيات في Marketing Science"
 description: >-
   Use when positioning a Marketing Science manuscript in its literature — locating the contribution among structural and analytical modeling precedents and the relevant substantive stream (pricing, advertising/digital, channels/retail, branding, platforms, analytics), and disclosing self-overlap. Positions the paper; it does not state the headline contribution (mksc-contribution-framing).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - mksc
   - literature
@@ -18,14 +16,10 @@ examples:
   - Use mksc literature positioning for this task
   - Help me apply mksc literature positioning to my current project
 name_zh: "《Marketing Science》文献定位"
-description_ar: "استخدمه عند تحديد موقع مخطوطة Marketing Science في أدبياتها — تحديد المساهمة بين سوابق النمذجة البنيوية والتحليلية والتيار الجوهري ذي الصلة (التسعير، الإعلان/الرقمي، القنوات/التجزئة، العلامات، المنصات، التحليلات)، والإفصاح عن التداخل الذاتي. يحدد موقع الورقة؛ ولا يذكر المساهمة الرئيسية (mksc-contribution-framing)."
 description_zh: "把 Marketing Science 稿件同时定位在建模谱系与实质营销文献两条轴上：找清基准模型（BLP 需求、动态离散选择、渠道定价博弈、拍卖或搜索模型）及定价、广告、渠道、品牌、平台等研究流，并说明与自引工作的区别。"
 examples_zh:
   - "我的模型基于 BLP，帮我梳理它和以往结构需求模型相比新在哪，并定位到对应营销文献流"
   - "审稿人说这是已有模型的小扩展，帮我重新梳理 modeling lineage 并写清增量"
-examples_ar:
-  - "استخدم تحديد موقع الأدبيات في Marketing Science لهذه المهمة"
-  - "ساعدني في تطبيق تحديد موقع الأدبيات في Marketing Science على مشروعي الحالي"
 ---
 
 # Literature Positioning (mksc-literature-positioning)

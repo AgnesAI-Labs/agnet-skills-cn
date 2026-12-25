@@ -1,6 +1,5 @@
 ---
 name: cc-connect
-name_ar: "ربط وكلاء البرمجة بالمراسلة"
 description: >-
   Bridge local AI coding agents (Claude Code, Cursor, Gemini CLI, Codex) to
   messaging platforms (Slack, Telegram, Discord). Use when: controlling AI
@@ -12,7 +11,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - ai-agents
   - messaging
@@ -23,15 +21,11 @@ examples:
   - Use cc connect for this task
   - Help me apply cc connect to my current project
 name_zh: "cc-connect 聊天桥接"
-description_ar: "جسر وكلاء البرمجة المحليين بالذكاء الاصطناعي (Claude Code، Cursor، Gemini CLI، Codex) إلى منصات المراسلة (Slack، Telegram، Discord). تُستخدم عند: التحكم في وكلاء AI من دردشة الفريق، أو إرسال مهام البرمجة عبر Slack/Telegram، أو بناء سير عمل AI متاح للفريق."
 description_zh: >-
   把本机的 Claude Code、Codex、Cursor、Gemini CLI 等 AI 编码代理接入 Slack、Telegram、Discord、飞书等聊天平台，在团队聊天中直接收发编码任务。
 examples_zh:
   - "把本机的 Claude Code 接到 Slack，让我在频道里直接发编码任务"
   - "配置 cc-connect 让 Telegram 能接收 AI 代理的回复"
-examples_ar:
-  - "استخدم ربط وكلاء البرمجة بالمراسلة لهذه المهمة"
-  - "ساعدني في تطبيق ربط وكلاء البرمجة بالمراسلة على مشروعي الحالي"
 ---
 
 # CC-Connect

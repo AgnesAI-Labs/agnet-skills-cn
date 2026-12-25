@@ -1,23 +1,17 @@
 ---
 name: spring-observability
-name_ar: "قابلية المراقبة في Spring"
 name_zh: "Spring 可观测性"
-description_ar: "أضف وراجع قابلية المراقبة في تطبيقات Spring Boot 3/4: كشف Actuator ومجسات الصحة، ومقاييس Micrometer، وObservation API، وتتبع OpenTelemetry والتصدير OTLP/Prometheus، والتسجيل المنظّم بمعرّفات الارتباط، والاستخدام الآمن لـ heapdump/threaddump. استخدمه عند أتمتة القياس أو المراقبة أو استكشاف أخطاء خدمة Spring Boot."
 description: "Add and review observability in Spring Boot 3/4 apps: Actuator exposure and health probes, Micrometer metrics, Observation API, OpenTelemetry tracing and OTLP/Prometheus export, structured logging with correlation ids, and safe use of heapdump/threaddump. Use when instrumenting, monitoring or troubleshooting a Spring Boot service."
 description_zh: "给 Spring Boot 3/4 应用加可观测性并做评审：Actuator 暴露与健康探测、Micrometer 指标、Observation API、OpenTelemetry 追踪与 OTLP/Prometheus 导出、带关联 id 的结构化日志。埋点或排查 Spring 服务时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 examples:
   - "Add tracing with OTLP export"
   - "Expose health probes for Kubernetes"
 examples_zh:
   - "加上 OpenTelemetry 追踪并导出 OTLP"
   - "为 K8s 暴露健康探测端点"
-examples_ar:
-  - "أضف التتبع مع تصدير OTLP"
-  - "اكشف مجسات الصحة لـ Kubernetes"
 author: GitHub
 version: 1.0.0
 tags:

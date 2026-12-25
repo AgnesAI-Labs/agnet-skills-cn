@@ -1,6 +1,5 @@
 ---
 name: "smr-literature-positioning"
-name_ar: "تحديد موقع الأدبيات في SMR"
 description: >-
   Use when positioning a Sociological Methods & Research (SMR) manuscript against the methods literature across sociology, statistics, econometrics, psychometrics, and computational social science, and avoiding sibling-journal misattribution. Maps the contribution onto prior methods; does not derive or simulate.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - smr
   - literature
@@ -18,14 +16,10 @@ examples:
   - Use smr literature positioning for this task
   - Help me apply smr literature positioning to my current project
 name_zh: "《Sociological Methods & Research》文献定位"
-description_ar: "استخدمه عند تحديد موقع مخطوطة Sociological Methods & Research (SMR) مقابل أدبيات المناهج في علم الاجتماع والإحصاء والاقتصاد القياسي والقياس النفسي والعلوم الاجتماعية الحوسبية، وتجنّب النسبة الخاطئة إلى المجلات الشقيقة. يربط المساهمة بالمناهج السابقة؛ ولا يشتق أو يحاكي."
 description_zh: "将 SMR 稿件放到方法学文献中定位，覆盖社会学、统计学、计量经济学、心理测量与计算社会科学，厘清最接近的既有方法与贡献差异，避免遗漏前人推导或误引邻近学科期刊。"
 examples_zh:
   - "帮我按方法文献给这篇 SMR 投稿梳理一篇小的方法定位综述"
   - "我要投 SMR，帮我排查有没有漏掉最接近的既有估计量文献"
-examples_ar:
-  - "استخدم تحديد موقع الأدبيات في SMR لهذه المهمة"
-  - "ساعدني في تطبيق تحديد موقع الأدبيات في SMR على مشروعي الحالي"
 ---
 
 # SMR Literature Positioning

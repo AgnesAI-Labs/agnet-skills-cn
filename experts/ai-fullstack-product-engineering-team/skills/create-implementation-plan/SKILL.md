@@ -1,23 +1,17 @@
 ---
 name: create-implementation-plan
-name_ar: "إنشاء خطة تنفيذ"
 name_zh: "实现计划生成"
-description_ar: "أنشئ ملف خطة تنفيذ جديد للميزات الجديدة، أو إعادة هيكلة الكود القائم، أو ترقية الحزم، أو التصميم، أو المعمارية، أو البنية التحتية."
 description: Create a new implementation plan file for new features, refactoring existing code or upgrading packages, design, architecture or infrastructure.
 description_zh: "为新特性、重构、升级、设计、架构或基建创建机器可读、确定性强、可自主执行的结构化实现计划文件。动手前需要一份执行计划时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 examples:
   - "Create an implementation plan for this feature"
   - "Plan the migration before we touch code"
 examples_zh:
   - "给这个特性写一份实现计划"
   - "动代码之前先把迁移计划做出来"
-examples_ar:
-  - "أنشئ خطة تنفيذ لهذه الميزة"
-  - "خطّط الترحيل قبل أن نلمس الكود"
 author: GitHub
 version: 1.0.0
 tags:

@@ -1,6 +1,5 @@
 ---
 name: "jcr-tables-figures"
-name_ar: "الجداول والأشكال — JCR"
 description: >-
   Use when building the exhibits for a Journal of Consumer Research (JCR) manuscript — study-summary tables, mediation/moderation results, interaction and spotlight plots, conceptual/process figures, and CCT data displays — in Chicago house style, mindful of the 60-page embedding rule and the web appendix. Late-stage polish; settle the contribution first (jcr-contribution-framing).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jcr
   - tables
@@ -18,14 +16,10 @@ examples:
   - Use jcr tables figures for this task
   - Help me apply jcr tables figures to my current project
 name_zh: "《Journal of Consumer Research》图表制作"
-description_ar: "استخدمها عند بناء العروض لمخطوطة Journal of Consumer Research (JCR) — جداول ملخص الدراسات، ونتائج الوساطة/التعديل، ورسوم التفاعل والإبراز، ورسوم المفاهيم/العمليات، وعروض بيانات CCT — بأسلوب Chicago، مع مراعاة قاعدة تضمين 60 صفحة وملحق الويب. صقل متأخر؛ استقر على المساهمة أولًا (jcr-contribution-framing)."
 description_zh: "按 Chicago 体例制作 Journal of Consumer Research 稿件的展示材料：研究汇总表、中介与调节结果、交互与 spotlight 图、概念与过程图以及 CCT 数据展示，并留意 60 页计入规则和网络附录的分工。"
 examples_zh:
   - "帮我把这篇 JCR 多研究论文的汇总表和过程图统一成芝加哥体例"
   - "哪些图表要留在正文、哪些放网络附录，才不超 Journal of Consumer Research 的 60 页限制？"
-examples_ar:
-  - "استخدم الجداول والأشكال — JCR لهذه المهمة"
-  - "ساعدني في تطبيق الجداول والأشكال — JCR على مشروعي الحالي"
 ---
 
 # Tables & Figures (jcr-tables-figures)

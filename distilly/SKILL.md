@@ -1,7 +1,5 @@
 ---
 name: distilly
-description_ar: "قطّر مواد مصدرية لزميل أو علاقة أو شخصية مشهورة إلى ملفات شخصية قابلة لإعادة الاستخدام للوكلاء."
-name_ar: "Distilly"
 description: >-
   Distill colleague, relationship, or celebrity source material into reusable
   Person Profiles for agents.
@@ -9,15 +7,10 @@ description_zh: 把某个人的思维方式蒸馏成可复用的技能
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 examples_zh:
   - 把这段访谈里的思维方式提炼成一个技能
   - 从这篇文章里提炼可复用的方法
   - 帮我总结这个人的思考框架
-examples_ar:
-  - "قطّر أسلوب التفكير من هذه المقابلة إلى مهارة"
-  - "استخرج طريقة قابلة لإعادة الاستخدام من هذا المقال"
-  - "لخّص إطار تفكير هذا الشخص"
 examples:
   - Distill the thinking style from this interview into a skill
   - Extract a reusable method from this article

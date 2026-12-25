@@ -1,6 +1,5 @@
 ---
 name: hunter-io
-name_ar: "Hunter.io"
 description: >-
   Hunter.io is an email-finding and verification service with a REST API: list
   the public email addresses of a company domain, find one person's work email,
@@ -15,7 +14,6 @@ license: Apache-2.0
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 tags:
   - hunter
   - email
@@ -26,15 +24,11 @@ examples:
   - Use hunter io for this task
   - Help me apply hunter io to my current project
 name_zh: "Hunter.io 邮箱查找"
-description_ar: "Hunter.io خدمة للعثور على البريد الإلكتروني والتحقق منه مع REST API: اذكر عناوين البريد العلنية لنطاق شركة، واعثر على بريد عمل شخص واحد، وتحقق مما إذا كان العنوان قابلًا للتسليم، واكتشف نمط بريد الشركة. استخدمه عند طلب «العثور على عناوين بريد لنطاق» أو «العثور على بريد شخص في شركة» أو «التحقق من عنوان بريد بـ Hunter» أو «اكتشاف صيغة بريد شركة»، أو لتوليد العملاء المحتملين وتحديد نطاق OSINT المصرح به أو محاكاة التصيد."
 description_zh: >-
   通过 Hunter.io 的 REST API 按公司域名查找公开邮箱、定位某人的工作邮箱、校验邮箱是否可送达并识别公司的邮箱命名规律，适合线索挖掘和授权范围内的信息搜集。
 examples_zh:
   - "用 Hunter.io 查一下 example.com 这个域名下的公开邮箱和邮箱命名规则"
   - "帮我批量校验这份开发信线索列表里的邮箱是否真实可达"
-examples_ar:
-  - "استخدم Hunter.io لهذه المهمة"
-  - "ساعدني في تطبيق Hunter.io على مشروعي الحالي"
 ---
 
 # Hunter.io

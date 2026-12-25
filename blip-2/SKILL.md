@@ -1,6 +1,5 @@
 ---
 name: blip-2-vision-language
-name_ar: "BLIP-2 للرؤية واللغة"
 description: >-
   Vision-language pre-training framework bridging frozen image encoders and
   LLMs. Use when you need image captioning, visual question answering,
@@ -12,7 +11,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - multimodal
   - vision-language
@@ -23,15 +21,11 @@ examples:
   - Use blip 2 vision language for this task
   - Help me apply blip 2 vision language to my current project
 name_zh: "BLIP-2 视觉语言"
-description_ar: "إطار عمل للتدريب المسبق على الرؤية واللغة يجسر بين مشفّرات الصور المجمّدة ونماذج LLM. تُستخدم عند الحاجة إلى شرح الصور (captioning) والإجابة على الأسئلة البصرية واسترجاع الصورة-النص أو الدردشة متعددة الوسائط بأداء zero-shot متقدّم."
 description_zh: >-
   介绍 Salesforce 的 BLIP-2 视觉语言预训练框架，结合冻结的图像编码器与大语言模型，实现图像描述、视觉问答和图文检索等零样本任务。
 examples_zh:
   - "用 BLIP-2 给这批商品图片自动生成自然语言描述"
   - "搭建一个基于 BLIP-2 的视觉问答脚本，回答图片里有什么物体"
-examples_ar:
-  - "استخدم BLIP-2 للرؤية واللغة لهذه المهمة"
-  - "ساعدني في تطبيق BLIP-2 للرؤية واللغة على مشروعي الحالي"
 ---
 
 # BLIP-2: Vision-Language Pre-training

@@ -1,6 +1,5 @@
 ---
 name: "cikm-camera-ready"
-name_ar: "نسخة CIKM النهائية"
 description: >-
   Use when turning an accepted CIKM paper into its ACM proceedings version inside the short notification-to-camera-ready window, covering de-anonymization, the e-rights and TAPS pipeline into the ACM Digital Library, CCS concepts and metadata, GenAI-disclosure retention, artifact link publication, and Rome presentation logistics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cikm
   - camera
@@ -18,14 +16,10 @@ examples:
   - Use cikm camera ready for this task
   - Help me apply cikm camera ready to my current project
 name_zh: "CIKM 最终版准备"
-description_ar: "تُستخدم عند تحويل ورقة CIKM مقبولة إلى نسخة مجريات ACM في نافذة قصيرة من الإشعار إلى camera-ready، بما يغطي إزالة التعمية، ومسار e-rights وTAPS إلى ACM Digital Library، ومفاهيم CCS والبيانات الوصفية، والحفاظ على إفصاح GenAI، ونشر رابط المخرجات، ولوجستيات عرض روما."
 description_zh: "指导 CIKM 录用论文在通知到 camera-ready 的短窗口内完成 ACM 论文集版本：去匿名、e-rights 与 TAPS 上传、CCS 概念和元数据、保留 GenAI 披露、公开制品链接及会议报告准备。"
 examples_zh:
   - "CIKM 论文录用了，投稿到 camera-ready 只有半个月，帮我列出 ACM TAPS 和去匿名待办"
   - "帮我检查 CIKM camera-ready 的 CCS 概念、GenAI 披露和制品链接是否齐全"
-examples_ar:
-  - "استخدم نسخة CIKM النهائية لهذه المهمة"
-  - "ساعدني في تطبيق نسخة CIKM النهائية على مشروعي الحالي"
 ---
 
 # CIKM Camera Ready

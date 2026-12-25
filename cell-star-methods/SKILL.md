@@ -1,6 +1,5 @@
 ---
 name: "cell-star-methods"
-name_ar: "STAR Methods في Cell"
 description: >-
   Use to build Cell's mandatory STAR Methods — the Key Resources Table, the three Resource Availability subsections, Experimental Model and Subject Details, Method Details, and Quantification and Statistical Analysis, in the exact required order.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cell
   - star
@@ -18,14 +16,10 @@ examples:
   - Use cell star methods for this task
   - Help me apply cell star methods to my current project
 name_zh: "《Cell》STAR Methods 写作"
-description_ar: "تُستخدم لبناء STAR Methods الإلزامي في Cell — جدول Key Resources، والأقسام الثلاثة لـ Resource Availability، وExperimental Model and Subject Details، وMethod Details، وQuantification and Statistical Analysis، بالترتيب المطلوب تمامًا."
 description_zh: "构建 Cell 强制要求的 STAR Methods 方法部分：按精确顺序写 Key Resources Table、三项 Resource Availability 子节、实验模型与对象详情、方法细节以及定量与统计分析，避免写成自由文本 Methods。"
 examples_zh:
   - "帮我把 Cell 稿件的 Methods 改写成规范的 STAR Methods 顺序"
   - "Key Resources Table 里的抗体和试剂信息该怎么填 RRID 和货号？"
-examples_ar:
-  - "استخدم STAR Methods في Cell لهذه المهمة"
-  - "ساعدني في تطبيق STAR Methods في Cell على مشروعي الحالي"
 ---
 
 # STAR Methods (cell-star-methods)

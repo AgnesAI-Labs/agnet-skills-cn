@@ -1,6 +1,5 @@
 ---
 name: capa-officer
-name_ar: "مسؤول CAPA"
 description: >-
   Use for CAPA work in a medical device QMS: root cause analysis (5-Why,
   fishbone), corrective action plans, effectiveness checks or CAPA metrics.
@@ -12,7 +11,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - capa
   - officer
@@ -20,15 +18,11 @@ examples:
   - Use capa officer for this task
   - Help me apply capa officer to my current project
 name_zh: "医疗 CAPA 质量官"
-description_ar: "تُستخدم لأعمال CAPA في نظام إدارة الجودة للأجهزة الطبية: تحليل السبب الجذري (5-Why، عظمة السمكة)، وخطط الإجراءات التصحيحية، وفحوصات الفعالية أو مقاييس CAPA. يتتبع CAPAs بـ capa_tracker.py ويحلل الأسباب بـ root_cause_analyzer.py."
 description_zh: >-
   面向医疗器械质量管理体系（QMS）的 CAPA 工作，涵盖 5-Why 和鱼骨图根因分析、纠正措施计划、有效性验证和 CAPA 指标，并配套 capa_tracker.py 与 root_cause_analyzer.py 工具。
 examples_zh:
   - "帮我针对这次产品召回做一份 CAPA 根因分析，用 5-Why 和鱼骨图"
   - "检查这条 CAPA 的纠正措施是否有效，并更新 CAPA 跟踪表"
-examples_ar:
-  - "استخدم مسؤول CAPA لهذه المهمة"
-  - "ساعدني في تطبيق مسؤول CAPA على مشروعي الحالي"
 ---
 
 # CAPA Officer

@@ -1,6 +1,5 @@
 ---
 name: "ectheory-review-process"
-name_ar: "عملية مراجعة Econometric Theory"
 description: >-
   Use to understand and prepare for the Econometric Theory (ET) review process — single-anonymous refereeing (reviewers see the author), the Article/Miscellanea/ET-Interview article types, and war-gaming the proof-checking referee before submitting.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ectheory
   - review
@@ -18,14 +16,10 @@ examples:
   - Use ectheory review process for this task
   - Help me apply ectheory review process to my current project
 name_zh: "《Econometric Theory》审稿流程"
-description_ar: "استخدمها لفهم والتحضير لعملية مراجعة Econometric Theory (ET) — التحكيم أحادي التعمية (يرى المحكّمون المؤلف)، وأنواع المقال Article/Miscellanea/ET-Interview، والتدريب الافتراضي مع محكّم فاحص البراهين قبل التقديم."
 description_zh: "了解 Econometric Theory（ET）的单匿名评审规则：评审人知道作者身份、无需双盲匿名，并区分 Article、Miscellanea 与邀约 ET Interview 三类稿件；帮助作者在投稿前预演审稿人对定理证明和引理的质疑。"
 examples_zh:
   - "帮我对照 Econometric Theory 的单匿名审稿流程，预判审稿人会挑我定理证明里的哪些漏洞"
   - "ET 投 Article 还是 Miscellanea 有什么区别，单匿名下自引需要怎么写"
-examples_ar:
-  - "استخدم عملية مراجعة Econometric Theory لهذه المهمة"
-  - "ساعدني في تطبيق عملية مراجعة Econometric Theory على مشروعي الحالي"
 ---
 
 # Review Process (ectheory-review-process)

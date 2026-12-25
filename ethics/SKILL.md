@@ -1,6 +1,5 @@
 ---
 name: "ethics"
-name_ar: "مجلة Ethics"
 description: >-
   Use when targeting Ethics or deciding whether a moral, political, or legal philosophy manuscript fits this venue. Encodes the journal's fit across theoretical and applied moral philosophy, the normative-argument and originality bar, dialectical-engagement expectations, house style and double-blind norms, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,21 +8,16 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ethics
 examples:
   - Use ethics for this task
   - Help me apply ethics to my current project
 name_zh: "《Ethics》期刊匹配"
-description_ar: "استخدمه عند استهداف Ethics أو تقرير ما إذا كانت مخطوطة في الفلسفة الأخلاقية أو السياسية أو القانونية تناسب هذه المنصة. يرمّز ملاءمة المجلة عبر الفلسفة الأخلاقية النظرية والتطبيقية، ومعيار الحجة المعيارية والأصالة، وتوقعات التفاعل الجدلي، والأسلوب الداخلي وأعراف التعمية المزدوجة، وإعادة الفحص الرسمي عند التقديم، واستدلالات الرفض المكتبي."
 description_zh: "判断道德、政治或法哲学稿件是否适合投 University of Chicago Press 的 Ethics 期刊，涵盖理论伦理学、元伦理学、应用伦理等方向，并核对规范性论证的说服力、原创性、立场交锋和双盲投稿惯例。"
 examples_zh:
   - "我的应用伦理论文能投 Ethics 期刊吗？它要有理论层面的贡献吗？"
   - "帮我看这篇规范伦理学的稿件是否符合 Ethics 的选题和写作标准"
-examples_ar:
-  - "استخدم مجلة Ethics لهذه المهمة"
-  - "ساعدني في تطبيق مجلة Ethics على مشروعي الحالي"
 ---
 
 # Ethics (ethics)

@@ -1,6 +1,5 @@
 ---
 name: "jonc-submission"
-name_ar: "التقديم إلى JOC"
 description: >-
   在向《通信学报》(Journal on Communications, JOC) 正式提交稿件前做投稿就绪审计时调用。覆盖官网 infocomm-journal.com/txxb 与 CBPT 在线投稿系统 cbpt.infocomm-journal.com、行文次序（中文题名≤20字/中英文结构式摘要/关键词≥4/中图分类号 TN/文献标识码/文章编号）、约 12000 字符篇幅、GB/T 7714 参考文献、知网查重重复率 20% 红线、不收稿件处理费但审稿费 300 元/篇与版面费 600 元/面、栏目归属与一稿多投禁令，并在提交前做退稿风险分诊。适用于把一份通信/网络/信息安全/信号处理方向的中文原创长文打磨到符合本刊三审制门槛的场景。
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jonc
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use jonc submission for this task
   - Help me apply jonc submission to my current project
 name_zh: "《通信学报》投稿检查"
-description_ar: "استخدم هذه المهارة عند إجراء تدقيق جاهزية التقديم قبل الإرسال الرسمي إلى مجلة الاتصالات (Journal on Communications، JOC). تغطي الموقع infocomm-journal.com/txxb ونظام التقديم الإلكتروني CBPT في cbpt.infocomm-journal.com، وترتيب النص (العنوان الصيني ≤20 حرفاً/الملخص الهيكلي بالصينية والإنجليزية/الكلمات المفتاحية ≥4/تصنيف المكتبة الصينية TN/رمز الوثيقة/رقم المقال)، وحدود نحو 12000 حرف، ومراجع GB/T 7714، وحد التشابه 20% في فحص CNKI، وعدم وجود رسوم لمعالجة المخطوطات مع رسوم مراجعة 300 يوان/مقالة وطباعة 600 يوان/صفحة، وتصنيف القسم ومنع التقديم المتعدد، وفرز مخاطر الرفض قبل التقديم."
 description_zh: "向《通信学报》正式提交前的投稿就绪审计：核对官网与 CBPT 系统、行文次序、中文题名≤20 字、中英文结构式摘要、关键词≥4、约 12000 字符篇幅、GB/T 7714 参考文献、知网查重 20% 红线以及审稿费 300 元/篇和版面费 600 元/面等要求。"
 examples_zh:
   - "帮我按《通信学报》投稿审计清单检查这篇稿件的题目字数、摘要和查重风险"
   - "准备在 CBPT 系统提交《通信学报》，帮我核对篇幅、参考文献和费用要求"
-examples_ar:
-  - "استخدم التقديم إلى JOC لهذه المهمة"
-  - "ساعدني في تطبيق التقديم إلى JOC على مشروعي الحالي"
 ---
 
 # 《通信学报》投稿就绪审计

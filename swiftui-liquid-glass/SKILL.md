@@ -1,6 +1,5 @@
 ---
 name: swiftui-liquid-glass
-name_ar: "Liquid Glass في SwiftUI"
 description: >-
   Applies and reviews Liquid Glass in SwiftUI apps: decides which views should
   get the material and which should not, uses glassEffect, GlassEffectContainer,
@@ -16,7 +15,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - swiftui
   - liquid-glass
@@ -27,15 +25,11 @@ examples:
   - Use swiftui liquid glass for this task
   - Help me apply swiftui liquid glass to my current project
 name_zh: "SwiftUI Liquid Glass"
-description_ar: "يطبّق ويراجع Liquid Glass في تطبيقات SwiftUI: يقرّر أي العروض يجب أن تحصل على المادة وأيها لا، ويستخدم glassEffect وGlassEffectContainer وأنماط أزرار الزجاج وانتقالات التحوّل (morphing) بشكل صحيح، وينظّف الأشرطة والخلفيات التي تعارض مظهر النظام، ويضيف بدائل لإصدارات نظام التشغيل قبل 26. استخدمه عندما يقول المستخدم \"تبنَّ Liquid Glass\" أو \"حدّث التطبيق لتصميم iOS 26\" أو \"أضف تأثير زجاج إلى هذا العرض\" أو \"اجعل هذا الزر زجاجيًا\" أو \"راجع استخدامي لـ Liquid Glass\" أو \"glassEffect لا يتحوّل\"، أو يسأل كيف يُبقي التطبيق يُبنى لـ iOS 18 مع استخدام المادة الجديدة."
 description_zh: >-
   在 SwiftUI 应用中正确采用和评审 Liquid Glass 材质，决定哪些视图使用玻璃效果、使用 glassEffect 与 GlassEffectContainer 实现形变过渡，并为 iOS 26 以下版本提供兼容回退。
 examples_zh:
   - "帮我把这个地图控制按钮组改成 Liquid Glass 玻璃效果"
   - "检查我的 Liquid Glass 用法，glassEffect 为什么没有形变动画"
-examples_ar:
-  - "استخدم Liquid Glass في SwiftUI لهذه المهمة"
-  - "ساعدني في تطبيق Liquid Glass في SwiftUI على مشروعي الحالي"
 ---
 
 # SwiftUI Liquid Glass

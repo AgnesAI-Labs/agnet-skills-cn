@@ -1,6 +1,5 @@
 ---
 name: adonisjs
-name_ar: "AdonisJS"
 description: >-
   Builds full-stack web applications with AdonisJS — a batteries-included
   Node.js framework with ORM, auth, validation, and mailer built-in. Use when
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - nodejs
   - framework
@@ -25,15 +23,11 @@ examples:
   - Use adonisjs for this task
   - Help me apply adonisjs to my current project
 name_zh: "AdonisJS 全栈框架"
-description_ar: "يبني تطبيقات ويب متكاملة (full-stack) بـ AdonisJS — إطار Node.js شامل يتضمن ORM ومصادقة وتحققًا ومرسل بريد مدمجين. يُستخدم عندما يطلب أحد «بناء تطبيق ويب بـ Node.js» أو «Laravel لـ Node.js» أو «إطار Node متكامل» أو «AdonisJS» أو «خلفية شاملة» أو «Node.js مع ORM ومصادقة مدمجين». يغطي Lucid ORM، والمصادقة (جلسات، رموز، اجتماعية)، والتحقق بـ VineJS، وقوالب Edge، والنشر."
 description_zh: >-
   使用 AdonisJS 构建全栈 Web 应用，这个 Node.js 框架内置 Lucid ORM、认证、VineJS 校验、邮件和队列，类似 Node.js 版的 Laravel。涵盖路由控制器、模型迁移、令牌认证与部署。
 examples_zh:
   - "用 AdonisJS 7 搭一个带登录注册的全栈 Web 应用，用 Lucid ORM 建表"
   - "给这个 AdonisJS 项目加基于令牌的 REST API 认证"
-examples_ar:
-  - "استخدم AdonisJS لهذه المهمة"
-  - "ساعدني في تطبيق AdonisJS على مشروعي الحالي"
 ---
 
 # AdonisJS

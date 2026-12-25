@@ -1,6 +1,5 @@
 ---
 name: "cell-data"
-name_ar: "بيانات Cell"
 description: >-
   Use to build Cell's data and code deposition plan and the Data and Code Availability statement that lives inside STAR Methods Resource Availability — approved repositories, accessions/DOIs at submission, and Cell's three-bullet availability format with Mendeley Data as Elsevier's default.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cell
   - data
@@ -17,14 +15,10 @@ examples:
   - Use cell data for this task
   - Help me apply cell data to my current project
 name_zh: "《Cell》数据与代码存缴"
-description_ar: "تُستخدم لبناء خطة إيداع البيانات والكود في Cell وبيان Data and Code Availability داخل STAR Methods Resource Availability — المستودعات المعتمدة، وأرقام الانضمام/DOIs عند الإرسال، وصيغة التوافر الثلاثية النقاط في Cell مع Mendeley Data كافتراضي لـ Elsevier."
 description_zh: "为 Cell 稿件制定数据与代码存缴计划，并撰写放在 STAR Methods 资源可用性下的 Data and Code Availability 声明：选好认可的数据库、投稿时就提供登录号或 DOI，按 Cell 的三条式可用性格式写清，以 Mendeley Data 为默认库。"
 examples_zh:
   - "Cell 投稿前帮我写 STAR Methods 里的数据与代码可用性声明"
   - "测序数据和自写分析代码该存到哪个库、怎么给登录号？"
-examples_ar:
-  - "استخدم بيانات Cell لهذه المهمة"
-  - "ساعدني في تطبيق بيانات Cell على مشروعي الحالي"
 ---
 
 # Data & Code Availability (cell-data)

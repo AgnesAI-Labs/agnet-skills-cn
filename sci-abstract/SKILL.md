@@ -1,6 +1,5 @@
 ---
 name: "sci-abstract"
-name_ar: "ملخص Science"
 description: >-
   Use when writing the two front-matter artifacts Science (AAAS) demands — the one-sentence summary for the table of contents and the ≤125-word single-paragraph abstract — both readable by any scientist and both leading with the quantified advance rather than the method. Late-stage polish skill for the flagship AAAS weekly.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - sci
   - abstract
@@ -17,14 +15,10 @@ examples:
   - Use sci abstract for this task
   - Help me apply sci abstract to my current project
 name_zh: "《Science》摘要与一句话总结"
-description_ar: "يُستخدم عند كتابة المادتين المطلوبتين في الصفحات الأولى لمجلة Science (AAAS): الملخص المكوّن من جملة واحدة لدليل المحتويات، والملخص المكوّن من فقرة واحدة في 125 كلمة أو أقل؛ وكلاهما مقروء لأي عالم ويبدأ بالإنجاز الكمي لا بالمنهج. مهارة صقل في المرحلة المتأخرة للأسبوعية الرائدة من AAAS."
 description_zh: "撰写 Science（AAAS）要求的两项前置文本：用于目录的一句话摘要（约 125 字符以内）和不超过 125 词的单段摘要，两者都要面向任何领域科学家可读并先讲量化进展而非方法。"
 examples_zh:
   - "帮我给这篇 Science 论文写一句话总结和 125 词摘要"
   - "我的摘要像方法回顾，帮我改成以量化发现开头的 Science 风格"
-examples_ar:
-  - "استخدم ملخص Science لهذه المهمة"
-  - "ساعدني في تطبيق ملخص Science على مشروعي الحالي"
 ---
 
 # Abstract & One-Sentence Summary (sci-abstract)

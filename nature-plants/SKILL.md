@@ -1,6 +1,5 @@
 ---
 name: "nature-plants"
-name_ar: "Nature Plants"
 description: >-
   Use when targeting Nature Plants or deciding whether a plant-science manuscript fits this venue. Encodes the journal's fit, the broad-significance and Nature-framing bar, evidence and reproducibility expectations, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - nature
   - plants
@@ -17,14 +15,10 @@ examples:
   - Use nature plants for this task
   - Help me apply nature plants to my current project
 name_zh: "《Nature Plants》期刊匹配"
-description_ar: "استخدمه عند استهداف Nature Plants أو تقرير ما إذا كانت مخطوطة علوم نبات تناسب هذه المنصة. يشفّر ملاءمة المجلة، ومعيار الأهمية الواسعة والتأطير بأسلوب Nature، وتوقعات الأدلة وقابلية التكرار، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، وقواعد الرفض المكتبي."
 description_zh: "植物科学稿件能否投 Nature Plants：覆盖分子细胞生物学、发育、生理、遗传、演化、生态与作物科学，要求结果对整个植物科学读者群体有广泛意义，而非单一专科文献里的稳妥增量。"
 examples_zh:
   - "我的拟南芥基因功能研究投 Nature Plants 够不够广泛意义？"
   - "按该刊要求评估这篇作物抗逆论文的证据、可复现性和体例"
-examples_ar:
-  - "استخدم Nature Plants لهذه المهمة"
-  - "ساعدني في تطبيق Nature Plants على مشروعي الحالي"
 ---
 
 # Nature Plants (nature-plants)

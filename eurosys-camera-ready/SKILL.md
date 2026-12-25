@@ -1,6 +1,5 @@
 ---
 name: "eurosys-camera-ready"
-name_ar: "نسخة النشر النهائية في EuroSys"
 description: >-
   Use when converting an accepted EuroSys paper into its ACM proceedings version — flipping acmart out of review/anonymous mode, restoring authors and acknowledgments, completing ACM rights and metadata steps, attaching sysartifacts badges, and meeting the single camera-ready date that serves both the spring and fall cohorts.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - eurosys
   - camera
@@ -18,14 +16,10 @@ examples:
   - Use eurosys camera ready for this task
   - Help me apply eurosys camera ready to my current project
 name_zh: "EuroSys 最终版准备"
-description_ar: "استخدمه عند تحويل ورقة EuroSys المقبولة إلى نسخة وقائع ACM — إخراج acmart من وضع المراجعة/التعمية، واستعادة المؤلفين والشكر، وإكمال خطوات حقوق وبيانات ACM الوصفية، وإرفاق شارات sysartifacts، والالتزام بتاريخ النسخة النهائية الواحد الذي يخدم مجموعتي الربيع والخريف."
 description_zh: "将录用的 EuroSys 论文转为 ACM 会议最终版：关闭 acmart 匿名模式、恢复作者与致谢、完成 ACM 版权与元数据、附加 sysartifacts 徽章，并赶在统一 camera-ready 截止日期前提交。"
 examples_zh:
   - "EuroSys 论文录用了，帮我列出 camera-ready 前要改哪些地方"
   - "acmart 从匿名审稿模式切到最终版需要改什么？"
-examples_ar:
-  - "استخدم نسخة النشر النهائية في EuroSys لهذه المهمة"
-  - "ساعدني في تطبيق نسخة النشر النهائية في EuroSys على مشروعي الحالي"
 ---
 
 # EuroSys Camera Ready

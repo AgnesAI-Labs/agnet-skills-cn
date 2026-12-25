@@ -1,6 +1,5 @@
 ---
 name: "jmsc-submission"
-name_ar: "التقديم — 管理科学学报"
 description: >-
   Use when running the pre-submission preflight to 《管理科学学报》 (Journal of Management Sciences in China) — checking length (≤8000 chars; review ≤12000), abstract (≤300 chars), keywords (3–8), bilingual title/abstract, numbered-reference style 〔1〕 by order of appearance, formula numbering, theorem/symbol typesetting, and the online system (jmsc.tju.edu.cn). Use when the model/proof/algorithm/numerical/style passes are done and you need a final house-style and system checklist. Verify every rule against the journal's current 投稿指南.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jmsc
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use jmsc submission for this task
   - Help me apply jmsc submission to my current project
 name_zh: "《管理科学学报》投稿检查"
-description_ar: "استخدمها عند إجراء الفحص النهائي قبل التقديم إلى 《管理科学学报》 (Journal of Management Sciences in China) — التحقق من الطول (≤8000 حرف؛ مراجعة ≤12000)، والملخص (≤300 حرف)، والكلمات المفتاحية (3–8)، والعنوان/الملخص ثنائي اللغة، وأسلوب المراجع المرقمة 〔1〕 حسب ترتيب الظهور، وترقيم المعادلات، وتنسيق المبرهنات/الرموز، والنظام الإلكتروني (jmsc.tju.edu.cn). استخدمها بعد انتهاء مرورات النموذج/البرهان/الخوارزمية/العددي/الأسلوب وعند الحاجة إلى قائمة نهائية لأسلوب المجلة والنظام. تحقق من كل قاعدة مقابل 投稿指南 الحالية للمجلة."
 description_zh: "投《管理科学学报》前逐项核对：通过 jmsc.tju.edu.cn 投稿，全文不超过 8000 字（综述不超过 12000 字）、摘要不超过 300 字、关键词 3–8 个、中英文标题摘要、按出现顺序的〔1〕式编号引用、公式编号及定理和符号排印规范。"
 examples_zh:
   - "准备投《管理科学学报》，帮我核对字数、摘要 300 字和〔1〕式参考文献格式"
   - "投稿前帮我按《管理科学学报》要求检查公式编号、中英文摘要和符号排印"
-examples_ar:
-  - "استخدم التقديم — 管理科学学报 لهذه المهمة"
-  - "ساعدني في تطبيق التقديم — 管理科学学报 على مشروعي الحالي"
 ---
 
 # 投稿前 preflight（jmsc-submission）

@@ -1,6 +1,5 @@
 ---
 name: "pnasnexus-figures"
-name_ar: "أشكال PNAS Nexus"
 description: >-
   Use to finalize PNAS Nexus display items — count figures and tables against the graphical-element budget, size to journal column widths, set legible fonts, show-the-data with n and defined error bars, scale bars, colorblind-safe palettes, legend structure, and image integrity (raw, unprocessed images must be retained). Enforces figure rigor before submission.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - pnasnexus
   - figures
@@ -17,14 +15,10 @@ examples:
   - Use pnasnexus figures for this task
   - Help me apply pnasnexus figures to my current project
 name_zh: "《PNAS Nexus》图表制作"
-description_ar: "يُستخدم لإتمام العناصر المرئية في PNAS Nexus — احتساب الأشكال والجداول ضمن ميزانية العناصر الرسومية، وضبط الأحجام على عرض أعمدة المجلة، وتعيين خطوط مقروءة، وإظهار البيانات مع n وأشرطة خطأ معرّفة، وأشرطة مقياس، ولوحات ألوان آمنة لعمى الألوان، وبنية المفتاح، وسلامة الصور (يجب الاحتفاظ بالصور الخام غير المعالجة). يفرض صرامة الأشكال قبل التقديم."
 description_zh: "定稿 PNAS Nexus 的图表并控制图表预算：按页面长度限制计算图与表的占位，按栏宽设定尺寸和字号，展示数据点与样本量、定义误差棒和比例尺，使用色盲友好配色并保留原始图像以保证图像完整性。"
 examples_zh:
   - "按 PNAS Nexus 的页面预算，我这几张图要不要合并？"
   - "帮我检查这张柱状图的误差棒、n 值和色盲友好配色是否达标"
-examples_ar:
-  - "استخدم أشكال PNAS Nexus لهذه المهمة"
-  - "ساعدني في تطبيق أشكال PNAS Nexus على مشروعي الحالي"
 ---
 
 # Display Items (pnasnexus-figures)

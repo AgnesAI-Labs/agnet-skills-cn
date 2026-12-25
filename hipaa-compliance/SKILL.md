@@ -1,6 +1,5 @@
 ---
 name: hipaa-compliance
-name_ar: "الامتثال لـ HIPAA"
 description: >-
   HIPAA compliance for software that handles protected health information (PHI):
   which data counts as PHI, what the Security Rule requires of encryption,
@@ -15,7 +14,6 @@ license: Apache-2.0
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - hipaa
   - healthcare
@@ -26,15 +24,11 @@ examples:
   - Use hipaa compliance for this task
   - Help me apply hipaa compliance to my current project
 name_zh: "HIPAA 合规"
-description_ar: "امتثال HIPAA للبرمجيات التي تتعامل مع معلومات الصحة المحمية (PHI): ما البيانات التي تُعد PHI، وما يتطلبه Security Rule من تشفير وتحكم في الوصول وعناصر تدقيق وتسجيل خروج، وكيف تعمل اتفاقيات الشركاء التجاريين، ومواعيد Breach Notification Rule. استخدمه عندما يسأل أحد «اجعل هذا التطبيق متوافقًا مع HIPAA» أو «شفّر PHI» أو «أضف سجل تدقيق لسجلات المرضى» أو «تحقق مما يحتاجه BAA» أو «جهّز لمراجعة أمنية في مستشفى». ليس نصيحة قانونية."
 description_zh: >-
   面向处理受保护健康信息（PHI）的软件，说明哪些数据属于 PHI，以及安全规则对加密、访问控制、审计和 BAA 的要求与数据泄露通知期限。
 examples_zh:
   - "我们是一个检验结果 SaaS，帮我评估 HIPAA 合规差距"
   - "给患者记录加审计日志并加密 PHI，需要做哪些改动"
-examples_ar:
-  - "استخدم الامتثال لـ HIPAA لهذه المهمة"
-  - "ساعدني في تطبيق الامتثال لـ HIPAA على مشروعي الحالي"
 ---
 
 # HIPAA Compliance

@@ -1,6 +1,5 @@
 ---
 name: "jie-data-analysis"
-name_ar: "تحليل البيانات — JIE"
 description: >-
   Use when building or auditing the empirical analysis for a Journal of International Economics (JIE) manuscript — constructing bilateral trade panels, estimating PPML gravity, running open-economy panels and local projections, calibrating/estimating structural models, and producing the robustness suite international-economics referees expect. Strengthens the analysis; it does not fabricate results.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jie
   - data
@@ -18,14 +16,10 @@ examples:
   - Use jie data analysis for this task
   - Help me apply jie data analysis to my current project
 name_zh: "《Journal of International Economics》数据分析"
-description_ar: "استخدمها عند بناء أو تدقيق التحليل التجريبي لمخطوطة Journal of International Economics (JIE) — بناء لوحات التجارة الثنائية، وتقدير جاذبية PPML، وتشغيل لوحات الاقتصاد المفتوح والإسقاطات المحلية، ومعايرة/تقدير النماذج البنيوية، وإنتاج حزمة المتانة التي يتوقعها محكمو الاقتصاد الدولي. تقوّي التحليل؛ ولا تختلق النتائج."
 description_zh: "构建与审查 JIE 实证分析：双边贸易面板与 PPML 引力模型、开放经济面板和局部投影、结构模型校准估计，以及国际贸易审稿人预期的全套稳健性检验。"
 examples_zh:
   - "我用 UN Comtrade 和 CEPII 引力数据搭了双边贸易面板，帮我检查 PPML 设定和聚类"
   - "帮我给这篇 JIE 稿件补齐引力回归的稳健性检验并整理结果"
-examples_ar:
-  - "استخدم تحليل البيانات — JIE لهذه المهمة"
-  - "ساعدني في تطبيق تحليل البيانات — JIE على مشروعي الحالي"
 ---
 
 # Data Analysis (jie-data-analysis)

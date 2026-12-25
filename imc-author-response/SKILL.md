@@ -1,6 +1,5 @@
 ---
 name: "imc-author-response"
-name_ar: "رد المؤلف على IMC"
 description: >-
   Use when drafting ACM IMC author responses, covering the initial-review rebuttal and — distinctively — the One-Shot-Revision resubmission that must address a bounded set of action points, keep double-blind anonymity, satisfy the reviewer champion, and be re-judged by the same reviewers at the next deadline.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - imc
   - author
@@ -18,14 +16,10 @@ examples:
   - Use imc author response for this task
   - Help me apply imc author response to my current project
 name_zh: "IMC 审稿回复"
-description_ar: "استخدمه عند صياغة ردود مؤلف ACM IMC، ويغطي رد المراجعة الأولية — وميزةً — إعادة تقديم One-Shot-Revision التي يجب أن تعالج مجموعة محدودة من نقاط العمل، وتبقي التعمية المزدوجة، وترضي المراجع المتبني، وتُعاد مراجعتها من المراجعين أنفسهم في الموعد التالي."
 description_zh: "起草 ACM IMC 的初审 rebuttal，以及 One-Shot-Revision 重新投稿所需的修改说明：针对限定 action points 逐项回应、保持双盲匿名、说服 reviewer champion，并在下个截稿日接受同一批审稿人复审。"
 examples_zh:
   - "IMC 一审意见回来了，帮我写 rebuttal 回复审稿人对观测点代表性的质疑"
   - "收到 IMC 的 One-Shot-Revision，帮我起草面向同一批审稿人的修改说明"
-examples_ar:
-  - "استخدم رد المؤلف على IMC لهذه المهمة"
-  - "ساعدني في تطبيق رد المؤلف على IMC على مشروعي الحالي"
 ---
 
 # IMC Author Response

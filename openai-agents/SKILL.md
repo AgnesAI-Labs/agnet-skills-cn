@@ -1,6 +1,5 @@
 ---
 name: openai-agents
-name_ar: "OpenAI Agents SDK"
 description: >-
   The OpenAI Agents SDK is a Python framework (openai-agents) for building
   agents that call tools, hand work to other agents, run guardrails and stream
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 tags:
   - openai
   - agents
@@ -25,15 +23,11 @@ examples:
   - Use openai agents for this task
   - Help me apply openai agents to my current project
 name_zh: "OpenAI Agents SDK 智能体"
-description_ar: "OpenAI Agents SDK إطار عمل Python (openai-agents) لبناء وكلاء يستدعون الأدوات، ويسلّمون العمل لوكلاء آخرين، ويشغّلون الحواجز الوقائية ويبثّون النتائج، مع تتبع مدمج ودعم MCP. استخدمه عند بناء تدفق عمل متعدد الوكلاء بنماذج OpenAI، أو إضافة أدوات دوال أو تسليمات أو حواجز إدخال أو جلسات، أو عندما يذكر المستخدم openai-agents أو Runner.run أو Agents SDK (خلف Swarm)."
 description_zh: >-
   OpenAI Agents SDK 是构建智能体的 Python 框架，支持函数工具、智能体间交接、护栏、会话、流式输出、追踪和 MCP，是 Swarm 的正式后继。
 examples_zh:
   - "用 OpenAI Agents SDK 写一个分诊代理，把账单问题交给专门代理。"
   - "给这个智能体加一个输入护栏，拦截与业务无关的提问。"
-examples_ar:
-  - "استخدم OpenAI Agents SDK لهذه المهمة"
-  - "ساعدني في تطبيق OpenAI Agents SDK على مشروعي الحالي"
 ---
 
 # OpenAI Agents SDK

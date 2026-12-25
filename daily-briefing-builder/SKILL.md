@@ -1,6 +1,5 @@
 ---
 name: daily-briefing-builder
-name_ar: "منشئ الموجز اليومي"
 description: >-
   Generate a clean morning brief in Claude Code — pulls today's priorities,
   unposted content, and weather from your vault.
@@ -10,7 +9,6 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - daily
   - briefing
@@ -19,15 +17,11 @@ examples:
   - Use daily briefing builder for this task
   - Help me apply daily briefing builder to my current project
 name_zh: "每日简报生成"
-description_ar: "ولّد موجزاً صباحياً نظيفاً في Claude Code — يجلب أولويات اليوم والمحتوى غير المنشور والطقس من خزينتك."
 description_zh: >-
   在 Claude Code 会话中读取 Obsidian 仓库里当天的行动文件、扫描未发布内容并获取天气，生成简洁的晨间简报，支持精简、标准和深度三种模式，无需外部 API。
 examples_zh:
   - "读一下我 Obsidian 仓库里今天的待办，生成一份晨间简报，顺便带上天气"
   - "周一了，帮我出一份深度版每日简报，看看上周有哪些事拖延了"
-examples_ar:
-  - "استخدم منشئ الموجز اليومي لهذه المهمة"
-  - "ساعدني في تطبيق منشئ الموجز اليومي على مشروعي الحالي"
 ---
 
 # Daily Briefing Builder

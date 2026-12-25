@@ -1,6 +1,5 @@
 ---
 name: cline
-name_ar: "Cline"
 description: >-
   Cline is an open-source autonomous coding agent that runs in VS Code,
   JetBrains IDEs, the terminal (npm package `cline`) and a desktop app, and
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - ai-coding
   - autonomous-agent
@@ -25,15 +23,11 @@ examples:
   - Use cline for this task
   - Help me apply cline to my current project
 name_zh: "Cline 编程代理"
-description_ar: "Cline وكيل برمجة مستقل مفتوح المصدر يعمل في VS Code وبيئات JetBrains والطرفية (حزمة npm `cline`) وتطبيق سطح المكتب، ويعدّل الملفات ويشغّل الأوامر ويستخدم أدوات MCP بموافقتك. تُستخدم عندما يطلب المستخدم إعداد Cline، أو تشغيله بدون واجهة في CI، أو اختيار مزوّد نموذج، أو كتابة .clinerules، أو توصيل خادم MCP، أو التبديل بين Plan وAct، أو التحكم بأسلوب الموافقة التلقائية أو YOLO، أو تسليم إعادة هيكلة متعددة الملفات لوكيل."
 description_zh: >-
   开源自主编程代理 Cline，支持 VS Code、JetBrains、终端 CLI 和桌面端，可在批准下读写文件、执行命令并调用 MCP 工具，支持 Plan/Act 模式和 .clinerules 项目规则。
 examples_zh:
   - "在 CI 里用 Cline CLI 无头模式审查这个 PR 并给出修改建议"
   - "配置 Cline 的 .clinerules 和 MCP 服务器，用 Plan 模式重构这个模块"
-examples_ar:
-  - "استخدم Cline لهذه المهمة"
-  - "ساعدني في تطبيق Cline على مشروعي الحالي"
 ---
 
 # Cline

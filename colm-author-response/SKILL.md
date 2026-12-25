@@ -1,6 +1,5 @@
 ---
 name: "colm-author-response"
-name_ar: "رد مؤلفي COLM"
 description: >-
   Use when writing a COLM rebuttal in the OpenReview discussion phase — triaging reviews released in late May, running cache-based follow-up experiments inside the roughly two-and-a-half-week window, answering contamination and baseline-fairness objections with evidence, and writing for the area chair who decides in July.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - colm
   - author
@@ -18,14 +16,10 @@ examples:
   - Use colm author response for this task
   - Help me apply colm author response to my current project
 name_zh: "COLM 作者答复"
-description_ar: "استخدمه عند كتابة رد COLM في مرحلة نقاش OpenReview — فرز المراجعات الصادرة في أواخر مايو، وإجراء تجارب متابعة قائمة على الذاكرة المؤقتة خلال نافذة الأسبوعين والنصف تقريباً، والرد على اعتراضات التلوث وإنصاف خطوط الأساس بالأدلة، والكتابة لقائد الجلسة الذي يقرر في يوليو."
 description_zh: "撰写 COLM 在 OpenReview 讨论期的 rebuttal：在约十八天窗口内把审稿意见分箱、跑基于缓存或小预算的补充实验、用证据回应数据污染和基线公平性质疑，并为 7 月做决定的领域主席组织答复。"
 examples_zh:
   - "COLM 审稿意见出来了，帮我分诊意见并规划 18 天 rebuttal 里能做哪些缓存实验"
   - "审稿人质疑我的评估数据被污染，帮我写有证据的 COLM rebuttal 段落"
-examples_ar:
-  - "استخدم رد مؤلفي COLM لهذه المهمة"
-  - "ساعدني في تطبيق رد مؤلفي COLM على مشروعي الحالي"
 ---
 
 # COLM Author Response

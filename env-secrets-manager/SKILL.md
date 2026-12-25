@@ -1,6 +1,5 @@
 ---
 name: env-secrets-manager
-name_ar: "مدير أسرار البيئة"
 description: >-
   Use when auditing .env files, planning credential rotation, chasing a missing
   env var in production or hardening a repo against leaked secrets. Scans for
@@ -11,7 +10,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - env
   - secrets
@@ -20,15 +18,11 @@ examples:
   - Use env secrets manager for this task
   - Help me apply env secrets manager to my current project
 name_zh: "环境密钥安全审计"
-description_ar: "استخدمها عند تدقيق ملفات .env، أو تخطيط تدوير بيانات الاعتماد، أو ملاحقة متغير بيئة مفقود في الإنتاج، أو تقوية مستودع ضد الأسرار المسرّبة. تفحص الأسرار الملتزم بها والانحراف باستخدام env_auditor.py."
 description_zh: >-
   审计 .env 文件和仓库中的密钥泄露，检查环境变量漂移，提供凭证轮换与应急处置建议，用 env_auditor.py 生成分级报告。
 examples_zh:
   - "提交前帮我扫描仓库里有没有硬编码的密钥或令牌"
   - "生产环境少了一个环境变量，帮我排查 .env 文件并评估是否需要轮换密钥"
-examples_ar:
-  - "استخدم مدير أسرار البيئة لهذه المهمة"
-  - "ساعدني في تطبيق مدير أسرار البيئة على مشروعي الحالي"
 ---
 
 # Env & Secrets Manager

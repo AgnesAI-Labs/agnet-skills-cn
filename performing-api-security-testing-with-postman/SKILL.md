@@ -1,6 +1,5 @@
 ---
 name: "performing-api-security-testing-with-postman"
-name_ar: "اختبار أمان API بـ Postman"
 description: >-
   'Uses Postman to build structured API security test collections covering the OWASP API Security Top 10—authentication bypass, authorization flaws, injection, and data exposure—with multi-role environments, automated test scripts, and OWASP ZAP/Newman integration for CI/CD. Use when building repeatable Postman-based API security regression tests or automating OWASP API Top 10 coverage in a pipeline. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - api
   - security
@@ -18,14 +16,10 @@ examples:
   - Use performing api security testing with postman for this task
   - Help me apply performing api security testing with postman to my current project
 name_zh: "Postman API 安全测试"
-description_ar: "يستخدم Postman لبناء مجموعات اختبار أمان API منظمة تغطي OWASP API Security Top 10 — تجاوز المصادقة وعيوب التفويض والحقن وتسريب البيانات — مع بيئات متعددة الأدوار وسكربتات اختبار آلية وتكامل OWASP ZAP/Newman لـ CI/CD. استخدمه عند بناء اختبارات انحدار أمني قابلة للتكرار لـ API قائمة على Postman أو أتمتة تغطية OWASP API Top 10 في خط أنابيب."
 description_zh: "用 Postman 构建覆盖 OWASP API Security Top 10 的结构化安全测试集合，包含认证绕过、授权缺陷、注入和数据泄露场景，配置多角色环境、自动化测试脚本，并通过 Newman 和 OWASP ZAP 集成到 CI/CD。"
 examples_zh:
   - "用 Postman 写一套覆盖 OWASP API Top 10 的安全测试集合并用 Newman 在 CI 里跑"
   - "配置多角色 Postman 环境，系统测试 API 的越权访问问题"
-examples_ar:
-  - "استخدم اختبار أمان API بـ Postman لهذه المهمة"
-  - "ساعدني في تطبيق اختبار أمان API بـ Postman على مشروعي الحالي"
 ---
 # Performing API Security Testing with Postman
 

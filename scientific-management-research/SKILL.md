@@ -1,6 +1,5 @@
 ---
 name: "scientific-management-research"
-name_ar: "أبحاث الإدارة العلمية"
 description: >-
   Use when targeting 《科学管理研究》(Scientific Management Research — 内蒙古自治区软科学研究会主办的科学管理/科技政策双月刊) or deciding whether a Chinese S&T-management/policy manuscript fits this venue. Encodes the journal's fit, framing, bilingual abstract house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - scientific
   - management
@@ -18,14 +16,10 @@ examples:
   - Use scientific management research for this task
   - Help me apply scientific management research to my current project
 name_zh: "《科学管理研究》选题定位"
-description_ar: "يُستخدم عند استهداف مجلة «أبحاث الإدارة العلمية» (مجلة تصدر كل شهرين عن جمعية منغوليا الداخلية ذاتية الحكم لأبحاث العلوم اللينة في الإدارة العلمية وسياسات العلوم والتكنولوجيا) أو عند تقييم ما إذا كانت مخطوطة صينية في الإدارة العلمية وسياسات العلوم والتكنولوجيا تناسب هذه المنصة. يرمّز ملاءمة الدورية والتأطير وأسلوب الملخص ثنائي اللغة وإعادة فحص التقديم الرسمي واستدلالات الرفض المكتبي السريع."
 description_zh: "针对内蒙古自治区软科学研究会主办的《科学管理研究》，评估创新管理、科技政策评价、区域科技与企业研发稿件是否适合，并提醒中英文摘要100-200字、关键词3-5个及中英文标题要求。"
 examples_zh:
   - "关于区域创新政策的论文投《科学管理研究》要怎么定位？"
   - "按《科学管理研究》要求检查中英文摘要和关键词，并建议改投方向"
-examples_ar:
-  - "استخدم أبحاث الإدارة العلمية لهذه المهمة"
-  - "ساعدني في تطبيق أبحاث الإدارة العلمية على مشروعي الحالي"
 ---
 
 # 《科学管理研究》投稿（scientific-management-research）

@@ -1,6 +1,5 @@
 ---
 name: knip
-name_ar: "Knip لكشف الكود غير المستخدم"
 description: >-
   Find and remove unused files, dependencies, and exports in
   JavaScript/TypeScript projects with Knip. Use when someone asks to "find
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - unused-code
   - dependencies
@@ -25,15 +23,11 @@ examples:
   - Use knip for this task
   - Help me apply knip to my current project
 name_zh: "Knip 未使用代码清理"
-description_ar: "ابحث عن الملفات والاعتماديات والتصديرات غير المستخدمة وأزلها في مشاريع JavaScript/TypeScript باستخدام Knip. استخدمه عندما يطلب أحد «العثور على كود غير مستخدم»، أو «تنظيف الاعتماديات»، أو «إزالة الكود الميت»، أو «العثور على تصديرات غير مستخدمة»، أو «Knip»، أو «تقليل حجم الحزمة بإزالة الملفات غير المستخدمة»، أو «تدقيق اعتماديات npm». يغطي الملفات والاعتماديات والتصديرات والأنواع غير المستخدمة والتكامل مع CI."
 description_zh: >-
   在整个 JavaScript 或 TypeScript 项目中找出未使用的文件、依赖、导出和类型，支持框架入口识别、CI 集成与修复模式，帮助清理死代码和缩减包体积。
 examples_zh:
   - "用 Knip 审计这个老项目里没人用的依赖和导出文件"
   - "把 Knip 加进 CI，有新增未使用导出就让构建失败"
-examples_ar:
-  - "استخدم Knip لكشف الكود غير المستخدم لهذه المهمة"
-  - "ساعدني في تطبيق Knip لكشف الكود غير المستخدم على مشروعي الحالي"
 ---
 
 # Knip

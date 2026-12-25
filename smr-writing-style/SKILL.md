@@ -1,6 +1,5 @@
 ---
 name: "smr-writing-style"
-name_ar: "أسلوب كتابة SMR"
 description: >-
   Use when revising prose for a Sociological Methods & Research (SMR) manuscript — methods-paper introduction arc, ASA citation style, the ≤150-word non-parenthetical abstract, and clear exposition of estimands, assumptions, and results. Edits prose and conformance; does not derive or simulate.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - smr
   - style
@@ -17,14 +15,10 @@ examples:
   - Use smr writing style for this task
   - Help me apply smr writing style to my current project
 name_zh: "《Sociological Methods & Research》写作风格"
-description_ar: "استخدمه عند تنقيح النص لمخطوطة Sociological Methods & Research (SMR) — قوس المقدمة في أوراق المناهج، ونمط اقتباس ASA، والملخص ≤150 كلمة بلا أقواس، والعرض الواضح للتقديرات والافتراضات والنتائج. يحرّر النص ويضبط المطابقة؛ ولا يشتق أو يحاكي."
 description_zh: "修改 SMR 稿件的行文：按方法论文的引言推进顺序写清应用场景中的方法问题、既有方法为何失效和本文贡献，遵守 ASA 引文格式与 150 词非括号摘要，并把估计量、假设和结果表述清楚。"
 examples_zh:
   - "帮我按 SMR 方法论文的引言弧线改写开头几段"
   - "SMR 摘要超了 150 词还用了括号，帮我改到合规并润色全文"
-examples_ar:
-  - "استخدم أسلوب كتابة SMR لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب كتابة SMR على مشروعي الحالي"
 ---
 
 # SMR Writing Style

@@ -1,6 +1,5 @@
 ---
 name: "journal-of-clinical-endocrinology-and-metabolism"
-name_ar: "مجلة الغدد الصماء والتمثيل الغذائي السريري"
 description: >-
   Use when targeting the Journal of Clinical Endocrinology and Metabolism or deciding whether a clinical-endocrinology or metabolism study fits this venue. Encodes the journal's broad endocrine-organ fit, the clinical-evidence and methodological bar, reporting-guideline and registration requirements, Endocrine Society/OUP house style, official-submission re-check, and desk-reject heuristics. Venue-fit aid only, not clinical advice.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - clinical
@@ -19,14 +17,10 @@ examples:
   - Use journal of clinical endocrinology and metabolism for this task
   - Help me apply journal of clinical endocrinology and metabolism to my current project
 name_zh: "《Journal of Clinical Endocrinology and Metabolism》期刊匹配"
-description_ar: "استخدم هذه المهارة عند الاستهداف إلى Journal of Clinical Endocrinology and Metabolism أو تقرير مدى ملاءمة دراسة في الغدد الصماء السريرية أو التمثيل الغذائي لهذه المنصة. ترمّز الملاءمة الواسعة لأعضاء جهاز الغدد الصماء، ومعيار الأدلة السريرية والمنهجية، ومتطلبات أدلة الإبلاغ والتسجيل، والأسلوب الداخلي لـ Endocrine Society/OUP، وإعادة الفحص الرسمي للتقديم، واستدلالات الرفض المكتبي. مساعدة للملاءمة فقط، وليست نصيحة سريرية."
 description_zh: "《Journal of Clinical Endocrinology and Metabolism》（JCEM，内分泌学会与牛津大学出版社合办）覆盖甲状腺、肾上腺、垂体、骨矿盐、生殖内分泌、肥胖、血脂到糖尿病等广泛内分泌器官。该技能评估临床内分泌或代谢研究是否对口，要求对诊断、治疗或病理生理有临床重要推进，纯动物研究或无人类转化的单中心病例系列契合度弱。"
 examples_zh:
   - "我的甲状腺结节队列研究适合投 JCEM 吗？帮我评估临床推进和期刊匹配"
   - "帮我把这篇糖尿病代谢论文按《临床内分泌与代谢杂志》的临床证据和报告规范整理"
-examples_ar:
-  - "استخدم مجلة الغدد الصماء والتمثيل الغذائي السريري لهذه المهمة"
-  - "ساعدني في تطبيق مجلة الغدد الصماء والتمثيل الغذائي السريري على مشروعي الحالي"
 ---
 
 # Journal of Clinical Endocrinology and Metabolism (journal-of-clinical-endocrinology-and-metabolism)

@@ -1,6 +1,5 @@
 ---
 name: "analyzing-windows-registry-for-artifacts"
-name_ar: "تحليل آثار سجل Windows"
 description: >-
   Extract and analyze Windows Registry hives with tools like RegRipper and Registry Explorer to uncover user activity, installed software, autostart/persistence entries, and evidence of system compromise. Use when investigating registry-based persistence, reconstructing user or system activity, or performing DFIR triage on a Windows image.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - windows
   - registry
@@ -18,14 +16,10 @@ examples:
   - Use analyzing windows registry for artifacts for this task
   - Help me apply analyzing windows registry for artifacts to my current project
 name_zh: "Windows 注册表取证分析"
-description_ar: "يستخرج ويحلل خلايا سجل Windows بأدوات مثل RegRipper وRegistry Explorer للكشف عن نشاط المستخدم والبرامج المثبتة وإدخالات بدء التشغيل/الاستمرارية وأدلة اختراق النظام. يُستخدم عند التحقيق في استمرارية قائمة على السجل أو إعادة بناء نشاط المستخدم أو النظام أو إجراء فرز DFIR لصورة Windows."
 description_zh: "用 RegRipper、Registry Explorer 等工具提取并分析 Windows 注册表 hive（SAM、SYSTEM、SOFTWARE、NTUSER.DAT、UsrClass.dat），还原用户活动、安装软件、自启动与持久化项以及系统失陷痕迹。"
 examples_zh:
   - "用 RegRipper 分析这个 NTUSER.DAT，还原用户最近打开过哪些文件"
   - "检查 SAM 和 SYSTEM 里的自启动项和服务，找注册表持久化痕迹"
-examples_ar:
-  - "استخدم تحليل آثار سجل Windows لهذه المهمة"
-  - "ساعدني في تطبيق تحليل آثار سجل Windows على مشروعي الحالي"
 ---
 
 # Analyzing Windows Registry for Artifacts

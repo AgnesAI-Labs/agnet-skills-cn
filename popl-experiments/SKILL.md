@@ -1,6 +1,5 @@
 ---
 name: "popl-experiments"
-name_ar: "التجارب في أوراق POPL"
 description: >-
   Use when designing the empirical component of a POPL paper — deciding whether evidence should be a mechanization, a prototype, case studies, or benchmarks; reporting proof effort and case-study coverage honestly; and keeping performance numbers in a supporting role so the formal claim stays the paper's center of gravity.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - popl
   - experiments
@@ -17,14 +15,10 @@ examples:
   - Use popl experiments for this task
   - Help me apply popl experiments to my current project
 name_zh: "POPL 实证评估"
-description_ar: "استخدمها عند تصميم الجانب التجريبي لورقة POPL — تقرير ما إذا كان الدليل يجب أن يكون حوسبة برهان أو نموذجًا أوليًا أو دراسات حالة أو معايير أداء؛ والإبلاغ بأمانة عن جهد البرهان وتغطية دراسات الحالة؛ وإبقاء أرقام الأداء في دور مساند كي تبقى الدعوى الشكلية مركز ثقل الورقة."
 description_zh: "设计 POPL 论文的实证部分：判断证据该是机械化证明、原型、案例研究还是基准测试，如实报告证明工作量和案例覆盖，并让性能数字退居辅助，保持形式化主张为论文核心。"
 examples_zh:
   - "我的 POPL 论文有原型实现，这部分实验该怎么设计才不喧宾夺主？"
   - "帮我把案例研究的工作量和覆盖范围按 POPL 审稿人认可的方式报告"
-examples_ar:
-  - "استخدم التجارب في أوراق POPL لهذه المهمة"
-  - "ساعدني في تطبيق التجارب في أوراق POPL على مشروعي الحالي"
 ---
 
 # POPL Experiments and Empirical Evidence

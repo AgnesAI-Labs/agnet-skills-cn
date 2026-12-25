@@ -1,6 +1,5 @@
 ---
 name: step-ca
-name_ar: "سلطة الشهادات step-ca"
 description: >-
   Runs a private certificate authority with step-ca from Smallstep, issuing
   short-lived TLS certificates for internal services. Use when a user asks to
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - step-ca
   - pki
@@ -24,15 +22,11 @@ examples:
   - Use step ca for this task
   - Help me apply step ca to my current project
 name_zh: "step-ca 私有证书颁发"
-description_ar: "يشغّل سلطة شهادات خاصة باستخدام step-ca من Smallstep، ويصدر شهادات TLS قصيرة الأجل للخدمات الداخلية. استخدمه عندما يطلب المستخدم إصدار شهادات TLS داخلية، أو إعداد mTLS بين الخدمات، أو إنشاء PKI خاصة أو CA داخلية، أو تجديد الشهادات تلقائيًا، أو توجيه عملاء ACME إلى CA خاصة."
 description_zh: >-
   使用 Smallstep 的 step-ca 运行私有证书颁发机构，为内部服务签发短有效期 TLS 证书，支持 mTLS、自动续期与吊销，并可通过 step 命令行或 ACME 客户端接入，相当于内网的 Let's Encrypt。
 examples_zh:
   - "帮我用 step-ca 搭一个团队内部 CA，给内网服务签发 TLS 证书"
   - "给这两个微服务配置基于 step-ca 的 mTLS 和证书自动续期"
-examples_ar:
-  - "استخدم سلطة الشهادات step-ca لهذه المهمة"
-  - "ساعدني في تطبيق سلطة الشهادات step-ca على مشروعي الحالي"
 ---
 
 # step-ca (Smallstep)

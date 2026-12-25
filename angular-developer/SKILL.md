@@ -1,23 +1,17 @@
 ---
 name: angular-developer
-name_ar: "مطوّر Angular"
 name_zh: "Angular 开发"
-description_ar: "يولّد كود Angular ويقدم إرشادات معمارية. يُفعَّل عند إنشاء مشروع أو مكون أو خدمة، أو عند طلب أفضل الممارسات في التفاعلية (signals وlinkedSignal والموارد) والنماذج وحقن التبعيات والتوجيه وSSR وإمكانية الوصول (ARIA) والرسوم المتحركة والتنسيق (أنماط المكونات وTailwind CSS) والاختبار أو إنشاء أدوات CLI."
 description: Angular コードを生成し、アーキテクチャ ガイダンスを提供します。プロジェクトの作成、コンポーネント、またはサービスを作成するとき、または反応性（シグナル、linkedSignal、リソース）、フォーム、依存性注入、ルーティング、SSR、アクセシビリティ（ARIA）、アニメーション、スタイリング（コンポーネント スタイル、Tailwind CSS）、テスト、または CLI ツール作成のベスト プラクティスについてトリガーされます。
 description_zh: "生成 Angular 代码并提供架构指导，覆盖组件、服务、信号响应式、表单、依赖注入、路由、SSR、无障碍、动画、样式与测试的最佳实践。在任何 Angular 项目开发场景中触发。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 examples:
   - "Create a new Angular component with signals"
   - "Refactor this service to use the new DI pattern"
 examples_zh:
   - "用信号机制写一个新的 Angular 组件"
   - "按新的依赖注入模式重构这个服务"
-examples_ar:
-  - "أنشئ مكون Angular جديدًا باستخدام signals"
-  - "أعد هيكلة هذه الخدمة لتستخدم نمط DI الجديد"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

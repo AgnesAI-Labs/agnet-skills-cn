@@ -1,23 +1,17 @@
 ---
 name: react18-legacy-context
-name_ar: "السياق القديم في React 18"
 name_zh: "React 旧 Context 迁移"
-description_ar: "يوفر نمط الترحيل الكامل من API السياق القديم في React (contextTypes، childContextTypes، getChildContext) إلى API createContext الحديث. استخدم هذه المهارة كلما رحّلت السياق القديم في المكونات الصنفية - فهو دائمًا ترحيل عبر الملفات يتطلب تحديث المزوّد وكل المستهلكين معًا. استخدمها قبل لمس أي شيفرة contextTypes أو childContextTypes، لأن ترحيل المزوّد فقط دون المستهلكين (أو العكس) سيسبب فشلًا في التشغيل. اقرأ هذه المهارة دائمًا قبل كتابة أي ترحيل للسياق - خطوات التنسيق عبر الملفات هنا تمنع أشهر أخطاء ترحيل السياق."
 description: Provides the complete migration pattern for React legacy context API (contextTypes, childContextTypes, getChildContext) to the modern createContext API. Use this skill whenever migrating legacy context in class components - this is always a cross-file migration requiring the provider AND all consumers to be updated together. Use it before touching any contextTypes or childContextTypes code, because migrating only the provider without the consumers (or vice versa) will cause a runtime failure. Always read this skill before writing any context migration - the cross-file coordination steps here prevent the most common context migration bugs.
 description_zh: "把 React 旧版 Context API（contextTypes、childContextTypes、getChildContext）迁到 createContext：跨文件迁移必须同时改 provider 与所有消费方，只改一头会运行时报错；React 19 已移除旧 API。迁移旧 Context 时使用。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 examples:
   - "Migrate our legacy context to createContext"
   - "Update the provider and consumers together"
 examples_zh:
   - "把旧版 Context 迁到 createContext"
   - "provider 和消费方要一起改"
-examples_ar:
-  - "رحّل سياقنا القديم إلى createContext"
-  - "حدّث المزوّد والمستهلكين معًا"
 author: GitHub
 version: 1.0.0
 tags:

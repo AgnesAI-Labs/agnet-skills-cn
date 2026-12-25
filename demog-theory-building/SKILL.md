@@ -1,6 +1,5 @@
 ---
 name: "demog-theory-building"
-name_ar: "بناء نظرية الديموغرافيا"
 description: >-
   Use when building the argument of a Demography (PAA / Duke University Press) manuscript into a population-science contribution — whether the work is formal/mathematical demography, an explanatory account of fertility/mortality/migration, or a measurement/decomposition advance. Demography rewards a clear mechanism or a sharpened estimate over a bare correlation. Structures the argument; it does not run analyses.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - demog
   - theory
@@ -17,14 +15,10 @@ examples:
   - Use demog theory building for this task
   - Help me apply demog theory building to my current project
 name_zh: "《Demography》理论构建"
-description_ar: "استخدمها عند بناء حجة مخطوطة Demography (PAA / Duke University Press) لتصبح إسهامًا في علم السكان — سواء كان العمل ديموغرافيا رسمية/رياضية، أو تفسيرًا للخصوبة/الوفيات/الهجرة، أو تقدمًا في القياس/التفكيك. تكافئ Demography آلية واضحة أو تقديرًا مُحكمًا بدل الارتباط المجرد. تهيكل الحجة ولا تنفّذ التحليلات."
 description_zh: "把《Demography》稿件的证据提升为人口科学贡献：无论形式/数理人口学、生育死亡迁移的解释性研究还是测量与分解进展，都要凝练明确机制、范围条件和可观测含义，避免只给相关关系或描述性结果，使其回应“so what”和“为什么”的审稿质疑。"
 examples_zh:
   - "审稿人说我的 Demography 论文没理论，帮我从结果里提炼机制和范围条件"
   - "帮我把这项死亡差异的实证发现组织成能推进人口科学的论证"
-examples_ar:
-  - "استخدم بناء نظرية الديموغرافيا لهذه المهمة"
-  - "ساعدني في تطبيق بناء نظرية الديموغرافيا على مشروعي الحالي"
 ---
 
 # Theory & Argument Building (demog-theory-building)

@@ -1,6 +1,5 @@
 ---
 name: "atc-related-work"
-name_ar: "الأعمال ذات الصلة في ATC"
 description: >-
   Use when writing or auditing the related-work and positioning of an ATC (ACM SIGOPS Annual Technical Conference, formerly USENIX ATC) systems paper — covering the systems literature lanes, positioning against OSDI/SOSP/NSDI/EuroSys/FAST, writing delta-first comparisons, and keeping self-citation double-blind.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - atc
   - related
@@ -18,14 +16,10 @@ examples:
   - Use atc related work for this task
   - Help me apply atc related work to my current project
 name_zh: "ATC 相关工作"
-description_ar: "يُستخدم عند كتابة أو تدقيق العمل ذي الصلة وتموضع ورقة أنظمة في ATC (ACM SIGOPS Annual Technical Conference، سابقًا USENIX ATC) — تغطية مسارات أدبيات الأنظمة والتموضع مقابل OSDI/SOSP/NSDI/EuroSys/FAST وكتابة مقارنات تبدأ بالدلتا وإبقاء الاستشهاد الذاتي مزدوج التعمية."
 description_zh: "撰写或审查 ATC 系统论文的相关工作与定位，覆盖 OSDI、SOSP、NSDI、EuroSys、FAST 等系统文献脉络，强调增量式对比而非引用罗列，并确保自引在双盲评审下合规。"
 examples_zh:
   - "帮我改写 ATC 论文的相关工作，清楚说明相对 OSDI/SOSP 工作的增量"
   - "ATC 双盲评审下自引怎么处理，相关工作还要避开哪些坑？"
-examples_ar:
-  - "استخدم الأعمال ذات الصلة في ATC لهذه المهمة"
-  - "ساعدني في تطبيق الأعمال ذات الصلة في ATC على مشروعي الحالي"
 ---
 
 # ATC Related Work

@@ -1,6 +1,5 @@
 ---
 name: "isr-topic-selection"
-name_ar: "اختيار موضوع ISR"
 description: >-
   Use when shaping or sanity-checking a research question for Information Systems Research (ISR) — testing sociotechnical, intradisciplinary fit, IT-artifact centrality, the level(s) of analysis, and whether the question belongs at ISR versus MISQ, JMIS, or Management Science. Locks the question and genre; it does not build the mechanism (isr-theory-development).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - isr
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use isr topic selection for this task
   - Help me apply isr topic selection to my current project
 name_zh: "《Information Systems Research》选题定位"
-description_ar: "يُستخدم عند صياغة أو فحص سؤال بحث لمخطوطة Information Systems Research (ISR) — اختبار الملاءمة الاجتماعي-التقنية والداخلية-تخصصية، ومركزية أثر تقنية المعلومات، ومستوى/مستويات التحليل، وهل ينتمي السؤال إلى ISR أم إلى MISQ أو JMIS أو Management Science. يثبّت السؤال والنوع؛ ولا يبني الآلية (isr-theory-development)."
 description_zh: "打磨或检验 ISR 的研究问题是否适配：考察社会技术视角、跨学科对话、IT 制品的中心性、分析层次，以及该问题应投 ISR 还是 MISQ、JMIS 或 Management Science；确定问题与体裁后交给理论构建技能。"
 examples_zh:
   - "我这个研究问题算不算 ISR 的题目，还是更适合投 MISQ？"
   - "帮我用 ISR 的适配标准检查一下论文选题，特别是 IT 制品是不是真正核心"
-examples_ar:
-  - "استخدم اختيار موضوع ISR لهذه المهمة"
-  - "ساعدني في تطبيق اختيار موضوع ISR على مشروعي الحالي"
 ---
 
 # Topic Selection & ISR Fit (isr-topic-selection)

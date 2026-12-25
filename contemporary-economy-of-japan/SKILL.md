@@ -1,6 +1,5 @@
 ---
 name: "contemporary-economy-of-japan"
-name_ar: "الاقتصاد الياباني المعاصر"
 description: >-
   Use when targeting 《现代日本经济》(Contemporary Economy of Japan — 吉林大学与中华全国日本经济学会联合主办的双月刊, 1982 创刊, CSSCI) or deciding whether a Japan/East-Asia comparative-economics manuscript fits this venue. Encodes the journal's fit, 摘要≤300字/关键词5–7/参考文献≥9条顺序编码 house style, official re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - contemporary
   - economy
@@ -18,14 +16,10 @@ examples:
   - Use contemporary economy of japan for this task
   - Help me apply contemporary economy of japan to my current project
 name_zh: "《现代日本经济》期刊匹配"
-description_ar: "استخدمه عند استهداف 《现代日本经济》(Contemporary Economy of Japan — تصدرها جامعة 吉林大学 وجمعية 中华全国日本经济学会 معاً كل شهرين، تأسست 1982، CSSCI) أو تقرير ما إذا كانت مخطوطة في الاقتصاد الياباني/شرق آسيا المقارن تناسب هذه المنصة. يشفّر ملاءمة المجلة، وأسلوب المنزل: ملخص ≤300 حرف/كلمات مفتاحية 5–7/مراجع ≥9 بترقيم متسلسل، وإعادة الفحص الرسمي، واستدلالات الرفض المكتبي."
 description_zh: "判断日本经济或东亚比较经济学稿件是否适合投吉林大学与中华全国日本经济学会合办的 CSSCI 双月刊《现代日本经济》，核对摘要 300 字以内、关键词 5–7 个、参考文献不少于 9 条顺序编码等体例及选题契合与退稿风险。"
 examples_zh:
   - "我这篇中日贸易投资比较的稿子适合投《现代日本经济》吗？"
   - "帮我按《现代日本经济》的体例检查摘要、关键词和参考文献"
-examples_ar:
-  - "استخدم الاقتصاد الياباني المعاصر لهذه المهمة"
-  - "ساعدني في تطبيق الاقتصاد الياباني المعاصر على مشروعي الحالي"
 ---
 
 # 《现代日本经济》投稿（contemporary-economy-of-japan）

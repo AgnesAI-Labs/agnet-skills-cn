@@ -1,6 +1,5 @@
 ---
 name: "cre-workflow"
-name_ar: "سير عمل CRE"
 description: >-
   Use when deciding which cre-* sub-skill to invoke next, or when sequencing manuscript work from topic selection through rebuttal for 《中国农村经济》 (China Rural Economy). Routes — does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cre
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use cre workflow for this task
   - Help me apply cre workflow to my current project
 name_zh: "《中国农村经济》投稿流程"
-description_ar: "استخدمه عند تقرير أي مهارة فرعية cre-* تستدعيها بعد ذلك، أو عند ترتيب عمل المخطوطة من اختيار الموضوع عبر الرد لـ 《中国农村经济》(China Rural Economy). يوجّه — ولا يستبدل — المهارات المتخصصة."
 description_zh: "《中国农村经济》投稿的总路由，按当前症状把用户分派到对应的 cre-* 子技能，并串起从选题、识别、机制、写作到回复的完整稿件流程。"
 examples_zh:
   - "我有一份三农初稿，帮我判断现在最大的瓶颈该用哪个 cre 子技能"
   - "按中国农村经济的投稿流程帮我排一下从选题到 rebuttal 的顺序"
-examples_ar:
-  - "استخدم سير عمل CRE لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل CRE على مشروعي الحالي"
 ---
 
 # 中国农村经济工作流（cre-workflow）

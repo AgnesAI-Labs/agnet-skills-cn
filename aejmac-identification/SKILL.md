@@ -1,6 +1,5 @@
 ---
 name: "aejmac-identification"
-name_ar: "التعريف السببي AEJ: Macro"
 description: >-
   Use when the empirical identification of a macro shock or dynamic causal effect is the bottleneck for an American Economic Journal: Macroeconomics (AEJ: Macro) manuscript — SVAR, local projections, narrative, high-frequency/proxy-VAR, or micro-data macro designs. Stress-tests the identification to the AEJ: Macro broad-interest quantitative bar; for model-parameter identification see aejmac-theory-model.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - aejmac
   - identification
@@ -17,14 +15,10 @@ examples:
   - Use aejmac identification for this task
   - Help me apply aejmac identification to my current project
 name_zh: "《American Economic Journal: Macroeconomics》因果识别"
-description_ar: "يُستخدم عندما يكون التعريف التجريبي لصدمة كلية أو أثر سببي ديناميكي هو عنق الزجاجة لمخطوطة American Economic Journal: Macroeconomics (AEJ: Macro) — SVAR، أو الإسقاطات المحلية، أو السردي، أو high-frequency/proxy-VAR، أو تصاميم الاقتصاد الكلي بالبيانات الجزئية. يجهد التعريف مقابل عتبة الكمّ ذي الاهتمام الواسع في AEJ: Macro؛ لتعريف معاملات النموذج راجع aejmac-theory-model."
 description_zh: "当宏观冲击或动态因果效应的识别成为 AEJ: Macro 稿件瓶颈时检验设计：覆盖 SVAR、局部投影、叙事冲击、高频/代理 SVAR 和微观数据宏观设计，要求从数据到脉冲响应、乘数等动态对象的映射明确可辩护。"
 examples_zh:
   - "我的 SVAR 只用了递归 Cholesky 排序，怎么回应审稿人对排序的质疑？"
   - "局部投影的滞后阶数和推断设定很随意，帮我规范化"
-examples_ar:
-  - "استخدم التعريف السببي AEJ: Macro لهذه المهمة"
-  - "ساعدني في تطبيق التعريف السببي AEJ: Macro على مشروعي الحالي"
 ---
 
 # Empirical Identification (aejmac-identification)

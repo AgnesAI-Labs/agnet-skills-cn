@@ -1,6 +1,5 @@
 ---
 name: "telnyx-stt-python"
-name_ar: "تحويل الكلام إلى نص"
 description: >-
   Transcribe audio to text via the OpenAI-compatible transcription endpoint. Supports multiple models, languages, and keyword biasing. Also lists available speech-to-text providers and service types.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - stt
@@ -18,14 +16,10 @@ examples:
   - Use telnyx stt python for this task
   - Help me apply telnyx stt python to my current project
 name_zh: "Telnyx 语音转文字（Python）"
-description_ar: "فرّغ الصوت إلى نص عبر نقطة نهاية التفريغ المتوافقة مع OpenAI. يدعم نماذج ولغات متعددة وانحياز الكلمات المفتاحية. يعرض أيضًا مزوّدي تحويل الكلام إلى نص وأنواع الخدمات المتاحة."
 description_zh: "调用 OpenAI 兼容的 Telnyx 语音转文字接口，把音频转录为文本，支持多模型、多语言和关键词加权，也能查询可用的转写服务商与业务类型。"
 examples_zh:
   - "用 Python 调 Telnyx 语音转文字接口转写这段音频的 URL"
   - "查一下 Telnyx 现在支持哪些语音转文字模型和服务商"
-examples_ar:
-  - "استخدم تحويل الكلام إلى نص لهذه المهمة"
-  - "ساعدني في تطبيق تحويل الكلام إلى نص على مشروعي الحالي"
 ---
 
 # Telnyx Speech-to-Text - Python

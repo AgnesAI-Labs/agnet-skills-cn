@@ -1,6 +1,5 @@
 ---
 name: "telnyx-account-access-go"
-name_ar: "الوصول إلى الحساب — Go SDK"
 description: >-
   Configure account addresses, authentication providers, IP access controls, billing groups, and integration secrets. This skill provides Go SDK examples.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - account
@@ -19,14 +17,10 @@ examples:
   - Use telnyx account access go for this task
   - Help me apply telnyx account access go to my current project
 name_zh: "Telnyx 账户访问配置（Go）"
-description_ar: "هيّئ عناوين الحساب، ومزوّدي المصادقة، وضوابط وصول IP، ومجموعات الفوترة، وأسرار التكامل. توفّر هذه المهارة أمثلة Go SDK."
 description_zh: "在 Go 项目中用 Telnyx Go SDK 管理账户访问设置，包括地址簿、认证提供商、IP 访问控制、账单分组与集成密钥。"
 examples_zh:
   - "用 Go SDK 给 Telnyx 账户添加发货地址并设置 IP 访问白名单"
   - "在 Go 服务启动时创建 Telnyx 集成密钥"
-examples_ar:
-  - "استخدم الوصول إلى الحساب — Go SDK لهذه المهمة"
-  - "ساعدني في تطبيق الوصول إلى الحساب — Go SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

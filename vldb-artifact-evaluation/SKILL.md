@@ -1,6 +1,5 @@
 ---
 name: "vldb-artifact-evaluation"
-name_ar: "تقييم المنتجات المرافقة في PVLDB"
 description: >-
   Use when preparing a PVLDB artifact for the pVLDB Reproducibility Evaluation or the ACM availability badge, covering the mandatory participation rule for EA&B papers, the four artifact surfaces evaluators rebuild, packaging for a rerun by strangers, and positioning for the Best Reproducible Paper Award at VLDB.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - vldb
   - artifact
@@ -18,14 +16,10 @@ examples:
   - Use vldb artifact evaluation for this task
   - Help me apply vldb artifact evaluation to my current project
 name_zh: "VLDB 产物评估"
-description_ar: "يُستخدم عند إعداد منتج مرافق لـ PVLDB من أجل تقييم قابلية الاستنساخ pVLDB أو شارة التوفر من ACM، ويغطي قاعدة المشاركة الإلزامية لأوراق EA&B، والأسطح الأربعة للمنتج التي يعيد المُقيّمون بناءها، والتغليف لإعادة التشغيل من قِبل أشخاص غير معروفين، والتموضع للفوز بجائزة Best Reproducible Paper Award في VLDB."
 description_zh: "为录用后的 PVLDB 论文准备 pVLDB 可复现性评估或 ACM 可用性徽章：EA&B 论文必须参与，技能会梳理评估者要重建的四类产物面、如何打包让陌生人也能重跑实验，以及如何争取 VLDB 最佳可复现论文奖。"
 examples_zh:
   - "PVLDB 论文录用了，帮我准备 pVLDB 可复现性评估的打包清单"
   - "EA&B 论文必须参加可复现性评估吗，需要打包哪些内容和 README？"
-examples_ar:
-  - "استخدم تقييم المنتجات المرافقة في PVLDB لهذه المهمة"
-  - "ساعدني في تطبيق تقييم المنتجات المرافقة في PVLDB على مشروعي الحالي"
 ---
 
 # VLDB Artifact Evaluation

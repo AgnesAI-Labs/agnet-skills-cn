@@ -1,6 +1,5 @@
 ---
 name: "conducting-pass-the-ticket-attack"
-name_ar: "هجوم تذكرة المرور (Pass-the-Ticket)"
 description: >-
   Perform Pass-the-Ticket (PtT) lateral movement by extracting Kerberos TGT/TGS tickets from LSASS memory on a compromised host and injecting them into another session to impersonate the ticket owner without knowing their password. Use during authorized post-exploitation to move laterally or escalate access via stolen Kerberos tickets, or to validate detections for Kerberos ticket theft and reuse.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - pass
   - ticket
@@ -18,14 +16,10 @@ examples:
   - Use conducting pass the ticket attack for this task
   - Help me apply conducting pass the ticket attack to my current project
 name_zh: "Kerberos 票据传递攻击"
-description_ar: "نفّذ الحركة الجانبية بهجوم Pass-the-Ticket (PtT) عبر استخراج تذاكر Kerberos TGT/TGS من ذاكرة LSASS على مضيف مخترق وحقنها في جلسة أخرى لانتحال هوية مالك التذكرة دون معرفة كلمته السرية. استخدمه أثناء الاستغلال اللاحق المصرح به للتحرك جانبياً أو رفع الوصول عبر تذاكر Kerberos المسروقة، أو للتحقق من اكتشافات سرقة تذاكر Kerberos وإعادة استخدامها."
 description_zh: "从失陷主机 LSASS 内存提取 Kerberos TGT/TGS 票据并注入其他会话，在不知道密码的情况下冒充票据持有者进行横向移动和权限提升，常用于授权后渗透及票据盗用检测验证。"
 examples_zh:
   - "在授权后渗透阶段用 Rubeus 导出 LSASS 里的 Kerberos 票据，测试横向移动"
   - "验证我们的 SIEM 能不能检测到票据从一台主机被提取并在别处重放"
-examples_ar:
-  - "استخدم هجوم تذكرة المرور (Pass-the-Ticket) لهذه المهمة"
-  - "ساعدني في تطبيق هجوم تذكرة المرور (Pass-the-Ticket) على مشروعي الحالي"
 ---
 # Conducting Pass-the-Ticket Attack
 

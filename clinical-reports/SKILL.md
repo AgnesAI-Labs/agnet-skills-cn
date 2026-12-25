@@ -1,6 +1,5 @@
 ---
 name: clinical-reports
-name_ar: "التقارير السريرية"
 description: >-
   Creates safety-bounded draft structures and runs local deterministic checks
   for clinical case, diagnostic, trial, safety, and aggregate research reports.
@@ -12,7 +11,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - clinical
   - reports
@@ -20,15 +18,11 @@ examples:
   - Use clinical reports for this task
   - Help me apply clinical reports to my current project
 name_zh: "临床报告草稿生成"
-description_ar: "ينشئ هياكل مسودات محدودة السلامة ويشغّل فحوصات محلية حتمية لتقارير الحالات السريرية والتشخيصية والتجارب والسلامة والأبحاث المجمّعة. يُستخدم فقط مع مدخلات اصطناعية أو منزوعة الهوية أو مجمّعة وبيانات مصدر مُتحقق منها؛ وكل مخرج يتطلب مراجعة مؤهلة."
 description_zh: >-
   基于经验证的来源事实清单，生成临床病例、诊断、试验、安全及汇总研究报告的草稿结构与本地确定性检查，仅接受合成、去标识或聚合数据，输出需人工复核。
 examples_zh:
   - "根据这份去标识病例事实清单生成病例报告草稿并跑一遍结构检查"
   - "帮我搭一份临床试验汇总安全报告的模板并核对字段一致性"
-examples_ar:
-  - "استخدم التقارير السريرية لهذه المهمة"
-  - "ساعدني في تطبيق التقارير السريرية على مشروعي الحالي"
 ---
 
 # Clinical Reports

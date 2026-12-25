@@ -1,6 +1,5 @@
 ---
 name: "curranthro-literature-positioning"
-name_ar: "تحديد موقع أدبيات Current Anthropology"
 description: >-
   Use when positioning a Current Anthropology (CA) manuscript against the literature so it reads as an all-fields, agenda-setting contribution that can withstand the CA✩ comment-and-reply Treatment. CA readers and commentators span every subfield and many world traditions, so the paper must engage the conversations they expect and decenter a US/Anglophone-only canon. Stakes the contribution and citational politics; it does not write the lit review.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - curranthro
   - literature
@@ -18,14 +16,10 @@ examples:
   - Use curranthro literature positioning for this task
   - Help me apply curranthro literature positioning to my current project
 name_zh: "《Current Anthropology》文献定位"
-description_ar: "استخدمه عند تحديد موقع مخطوطة Current Anthropology (CA) مقابل الأدبيات بحيث تُقرأ كمساهمة شاملة لكل المجالات تحدد جدول الأعمال وتصمد أمام CA✩ comment-and-reply Treatment. يغطي قراء CA ومعلقوها كل فرع فرعي وكثيراً من التقاليد العالمية، لذا يجب أن تتفاعل الورقة مع المحادثات التي يتوقعونها وأن تُبعد القانون الأمريكي/الأنجلوفوني فقط عن المركز. يضع المساهمة وسياسات الاستشهاد؛ ولا يكتب مراجعة الأدبيات."
 description_zh: "做 Current Anthropology 稿件的文献定位，使其成为所有人类学子领域都看得懂的议程设置贡献：接通活跃的人类学对话、回应评论者期待的文献脉络，并实践跨国期刊的引用政治，纳入研究地区和世界传统的学术成果而不只引欧美经典。你引用的文献也会影响 CA✩ 评论人阵容。"
 examples_zh:
   - "帮我改写 Current Anthropology 稿件的引言，让非本子领域的读者也看懂我对话的脉络"
   - "审稿人说我只引了欧美经典文献，怎么在文献定位里纳入研究对象地区的学术传统？"
-examples_ar:
-  - "استخدم تحديد موقع أدبيات Current Anthropology لهذه المهمة"
-  - "ساعدني في تطبيق تحديد موقع أدبيات Current Anthropology على مشروعي الحالي"
 ---
 
 # Literature Positioning (curranthro-literature-positioning)

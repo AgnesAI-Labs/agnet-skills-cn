@@ -1,6 +1,5 @@
 ---
 name: "sigir-supplementary"
-name_ar: "ملاحق SIGIR"
 description: >-
   Use when deciding what goes inside a SIGIR paper's page budget versus the cited repository — SIGIR counts appendices inside the 9-page (full) and 4-page (short) limits with only references free, so overflow material must be re-homed into run files, repository docs, or cut, without hiding review-critical evidence outside the paper.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - sigir
   - supplementary
@@ -17,14 +15,10 @@ examples:
   - Use sigir supplementary for this task
   - Help me apply sigir supplementary to my current project
 name_zh: "ACM SIGIR 补充材料"
-description_ar: "يُستخدم عند تحديد ما يوضع ضمن صفحات ورقة SIGIR مقابل المستودع المُشار إليه — يحتسب SIGIR الملاحق ضمن حد 9 صفحات (الكاملة) و4 صفحات (القصيرة) ولا تُستثنى إلا المراجع، لذا يجب نقل المواد الفائضة إلى ملفات تشغيل أو وثائق مستودع أو حذفها، دون إخفاء أدلة حاسمة للمراجعة خارج الورقة."
 description_zh: "判断 SIGIR 论文篇幅内外的内容分配，附录计入9页全文和4页短文上限且仅参考文献不计，溢出材料需改放入运行文件、仓库文档或删减，不能把关键评审证据藏在论文之外。"
 examples_zh:
   - "SIGIR 附录也算页数，多出来的内容该放哪？"
   - "帮我检查论文里的关键证据有没有被移到仓库文档里"
-examples_ar:
-  - "استخدم ملاحق SIGIR لهذه المهمة"
-  - "ساعدني في تطبيق ملاحق SIGIR على مشروعي الحالي"
 ---
 
 # SIGIR Supplementary

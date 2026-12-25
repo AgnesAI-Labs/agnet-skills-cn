@@ -1,23 +1,17 @@
 ---
 name: revops
-name_ar: "عمليات الإيرادات"
 name_zh: "收入运营设计"
-description_ar: "عندما يريد المستخدم تصميم عمليات الإيرادات، أو يسأل متى يكون العميل المحتمل جاهزًا للمبيعات، أو لماذا يختلف فريق المبيعات والتسويق حول جودة العملاء المحتملين: مراحل دورة الحياة، وMQL وSQL، والتنقيط، والتوجيه، والتسليم، ومراحل خط البيع، وأتمتة CRM. لنسخ التواصل الصادر راجع cold-email. لتدفقات البريد راجع emails."
 description: "When the user wants to design revenue operations, or asks when a lead is ready for sales or why sales and marketing disagree on lead quality: lifecycle stages, MQL and SQL, scoring, routing, handoff, pipeline stages, CRM automation. For outbound copy, see cold-email. For email flows, see emails."
 description_zh: "设计收入运营体系：生命周期阶段、MQL/SQL 定义、评分、路由与交接、pipeline 阶段与 CRM 自动化，把市场、销售与客户成功连成统一的收入引擎。要理顺线索流转时使用。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 examples:
   - "When should a lead go to sales?"
   - "Design our lead scoring and routing"
 examples_zh:
   - "线索到什么状态才转给销售？"
   - "设计一下我们的线索评分和路由"
-examples_ar:
-  - "متى ينبغي إرسال العميل المحتمل إلى المبيعات؟"
-  - "صمّم تنقيط العملاء المحتملين وتوجيههم"
 author: Corey Haines
 version: 2.2.4
 tags:

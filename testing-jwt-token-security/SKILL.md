@@ -1,6 +1,5 @@
 ---
 name: "testing-jwt-token-security"
-name_ar: "أمان رموز JWT"
 description: >-
   Assessing JSON Web Token implementations for cryptographic weaknesses, algorithm confusion attacks, and authorization bypass vulnerabilities during security engagements.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - jwt
   - token
@@ -18,14 +16,10 @@ examples:
   - Use testing jwt token security for this task
   - Help me apply testing jwt token security to my current project
 name_zh: "JWT 令牌安全评估"
-description_ar: "تقييم تنفيذات JSON Web Token بحثًا عن نقاط ضعف تشفيرية وهجمات الخلط بين الخوارزميات وثغرات تجاوز التخويل أثناء المهام الأمنية."
 description_zh: "评估 JSON Web Token 实现的加密弱点、算法混淆攻击和授权绕过，用 jwt_tool、Burp JWT 扩展和 hashcat 爆破 HMAC 密钥，检查 Bearer、Cookie 和 SSO 场景下的令牌安全。"
 examples_zh:
   - "拿一个有效的 JWT，帮我用 jwt_tool 测试它的签名算法和密钥强度"
   - "评估一下我们微服务间传递的 JWT 有没有算法混淆或缺少过期校验的问题"
-examples_ar:
-  - "استخدم أمان رموز JWT لهذه المهمة"
-  - "ساعدني في تطبيق أمان رموز JWT على مشروعي الحالي"
 ---
 
 # Testing JWT Token Security

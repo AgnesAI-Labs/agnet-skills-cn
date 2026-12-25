@@ -1,6 +1,5 @@
 ---
 name: design-system-patterns
-name_ar: "أنماط نظام التصميم"
 description: >-
   Build scalable design systems with design tokens, theming infrastructure, and
   component architecture patterns. Use when creating design tokens, implementing
@@ -12,7 +11,6 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - design
   - system
@@ -21,15 +19,11 @@ examples:
   - Use design system patterns for this task
   - Help me apply design system patterns to my current project
 name_zh: "设计系统架构"
-description_ar: "ابنِ أنظمة تصميم قابلة للتوسع برموز التصميم وبنية السمات وأنماط معمارية للمكوّنات. استخدمها عند إنشاء رموز التصميم، أو تنفيذ تبديل السمات، أو بناء مكتبات المكوّنات، أو تأسيس أسس نظام التصميم."
 description_zh: >-
   讲解可扩展设计系统的架构模式，包括 design token 层级、主题切换基础设施、组件库 API 设计、Figma token 到代码的工作流等，适用于搭建多品牌和明暗主题体系。
 examples_zh:
   - "帮我设计一套支持明暗切换和多品牌主题的 design token 架构。"
   - "我们要建组件库，帮我梳理 token 分级和组件 API 的规范。"
-examples_ar:
-  - "استخدم أنماط نظام التصميم لهذه المهمة"
-  - "ساعدني في تطبيق أنماط نظام التصميم على مشروعي الحالي"
 ---
 
 # Design System Patterns

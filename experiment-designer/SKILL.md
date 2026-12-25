@@ -1,6 +1,5 @@
 ---
 name: experiment-designer
-name_ar: "مصمم التجارب"
 description: >-
   Plan A/B tests and product experiments: hypotheses, sample size, priority,
   reading results. Use whenever the user asks if a test won, how long to run it
@@ -11,7 +10,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - experiment
   - designer
@@ -19,15 +17,11 @@ examples:
   - Use experiment designer for this task
   - Help me apply experiment designer to my current project
 name_zh: "产品实验设计"
-description_ar: "يخطط اختبارات A/B والتجارب المنتجية: الفرضيات وحجم العينة والأولوية وقراءة النتائج. يُستخدم متى سأل المستخدم عما إذا فاز اختبار، أو كم مدة تشغيله، أو ماذا يختبر."
 description_zh: >-
   规划 A/B 测试和产品实验，涵盖假设撰写、样本量与最小可检测效应计算、ICE 优先级排序以及结果统计解读。
 examples_zh:
   - "帮我给新版结算页设计一个 A/B 测试，写清假设和成功指标"
   - "这个测试才跑一周就显著了，帮我判断样本量够不够、能不能下结论"
-examples_ar:
-  - "استخدم مصمم التجارب لهذه المهمة"
-  - "ساعدني في تطبيق مصمم التجارب على مشروعي الحالي"
 ---
 
 # Experiment Designer

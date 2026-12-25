@@ -1,23 +1,17 @@
 ---
 name: marketing-plan
-name_ar: "خطة التسويق"
 name_zh: "营销年度计划"
-description_ar: "عندما يريد المستخدم خطة تسويق أو خطة دخول سوق كاملة لعميل أو شركة مستشارة أو منتجه الخاص، أو يسأل عن كيفية ترتيب أو إعطاء أولوية لعدة مبادرات بفريق وميزانية محددين: القنوات، الميزانية، الفريق، الأهداف عبر AARRR، قياس حجم السوق. للتحديد الموقعي أولاً، راجع product-marketing. للأفكار فقط، راجع marketing-ideas."
 description: "When the user wants a full marketing or go-to-market plan for a client, an advised company, or their own product, or asks how to sequence or prioritize several initiatives with a fixed team and budget: channels, budget, team, goals across AARRR, market sizing. For positioning first, see product-marketing. For ideas only, see marketing-ideas."
 description_zh: "以 fCMO 视角产出可执行的 12 个月营销计划：按 AARRR 组织渠道、预算、团队与目标，含市场体量估算，并在固定团队预算下排定多项举措的先后。要一份完整 GTM 计划时使用。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 examples:
   - "Build a 12-month marketing plan"
   - "Prioritize our channels with this budget"
 examples_zh:
   - "做一份 12 个月的营销计划"
   - "在现有预算下给渠道排个优先级"
-examples_ar:
-  - "ابنِ خطة تسويق لمدة 12 شهرًا"
-  - "رتّب أولويات قنواتنا ضمن هذه الميزانية"
 author: Corey Haines
 version: 1.2.6
 tags:

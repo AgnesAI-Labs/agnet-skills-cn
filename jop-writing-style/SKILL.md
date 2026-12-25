@@ -1,6 +1,5 @@
 ---
 name: "jop-writing-style"
-name_ar: "أسلوب الكتابة في JOP"
 description: >-
   Use when shaping prose, length, and formatting for a The Journal of Politics (JOP) manuscript. JOP counts pages, not words — Research Article <= 35 and Short Article <= 10, double-spaced 12-point, inclusive of notes, references, and exhibits — and follows the JOP Style Guide under double-blind review. Polishes and fits to length; it does not draft the substance.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jop
   - style
@@ -17,14 +15,10 @@ examples:
   - Use jop writing style for this task
   - Help me apply jop writing style to my current project
 name_zh: "《The Journal of Politics》写作规范"
-description_ar: "استخدم هذه المهارة عند تشكيل النثر والطول والتنسيق لمخطوطة في مجلة السياسة (The Journal of Politics، JOP). يحسب JOP الصفحات لا الكلمات — Research Article ≤35 وShort Article ≤10، تباعد مزدوج وحجم 12 نقطة، شاملاً الحواشي والمراجع والمعروضات — ويتبع دليل أسلوب JOP في ظل المراجعة المزدوجة السرية. تنقّح وتلائم الطول ولا تصوغ الجوهر."
 description_zh: "调整《The Journal of Politics》（JOP）稿件的行文、长度与格式：JOP 按页数计而非按词计，研究论文 35 页、短文 10 页，双倍行距 12 号字且计入注释、参考文献和图表，并遵守双盲下的 JOP 格式指南。"
 examples_zh:
   - "帮我把这篇 JOP 稿件压进 35 页，连注释和参考文献都算在内"
   - "JOP 稿件需要按格式指南和双盲要求润色排版，帮我把行文和篇幅一起调整"
-examples_ar:
-  - "استخدم أسلوب الكتابة في JOP لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب الكتابة في JOP على مشروعي الحالي"
 ---
 
 # Writing Style & Length (jop-writing-style)

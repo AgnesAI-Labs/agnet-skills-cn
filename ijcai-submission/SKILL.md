@@ -1,6 +1,5 @@
 ---
 name: "ijcai-submission"
-name_ar: "تقديم IJCAI"
 description: >-
   Use when auditing an IJCAI main-track submission for submission-site readiness, abstract and author-information deadlines, page limits, double-blind anonymity, supplementary files, reproducibility, resubmission information, author limits, dual-submission policy, and LLM-use policy.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ijcai
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use ijcai submission for this task
   - Help me apply ijcai submission to my current project
 name_zh: "IJCAI 投稿检查"
-description_ar: "استخدمه عند تدقيق تقديم المسار الرئيسي في IJCAI لجاهزية موقع التقديم، ومواعيد الملخص ومعلومات المؤلف، وحدود الصفحات، والتعمية المزدوجة، والملفات التكميلية، وقابلية الاستنساخ، ومعلومات إعادة التقديم، وحدود المؤلفين، وسياسة التقديم المزدوج، وسياسة استخدام LLM."
 description_zh: "在投 IJCAI 主轨前审查投稿系统就绪情况：摘要和作者信息截止、页数限制、双盲匿名、补充文件、复现性、重投信息、作者数量限制、双投政策和 LLM 使用政策。"
 examples_zh:
   - "明天要交 IJCAI 主轨了，帮我按投稿页面要求做最终检查"
   - "帮我核对这篇 IJCAI 稿子的双盲、ORCID 和 LLM 使用声明是否合规"
-examples_ar:
-  - "استخدم تقديم IJCAI لهذه المهمة"
-  - "ساعدني في تطبيق تقديم IJCAI على مشروعي الحالي"
 ---
 
 # IJCAI Submission

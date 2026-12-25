@@ -1,6 +1,5 @@
 ---
 name: snowflake-development
-name_ar: "التطوير على Snowflake"
 description: >-
   Use for Snowflake work: SQL, Dynamic Tables, Streams and Tasks, Cortex AI
   functions and agents, Snowpark Python, dbt on Snowflake, or Snowflake errors.
@@ -11,7 +10,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - snowflake
   - development
@@ -19,15 +17,11 @@ examples:
   - Use snowflake development for this task
   - Help me apply snowflake development to my current project
 name_zh: "Snowflake 开发"
-description_ar: "استخدمه لأعمال Snowflake: SQL، والجداول الديناميكية، والتدفقات والمهام، ووظائف ووكلاء Cortex AI، وSnowpark Python، وdbt على Snowflake، أو أخطاء Snowflake. يساعد في الاستعلامات عبر snowflake_query_helper.py."
 description_zh: >-
   面向 Snowflake 的开发指导，覆盖 SQL 规范、半结构化数据、MERGE 更新、Dynamic Tables、Streams 与 Tasks、Cortex AI 函数与智能体、Snowpark Python 及 dbt。
 examples_zh:
   - "帮我写一条 Snowflake SQL 用 MERGE 把订单增量 upsert 到目标表"
   - "Streams 和 Tasks 怎么配合做动态表管道的增量更新"
-examples_ar:
-  - "استخدم التطوير على Snowflake لهذه المهمة"
-  - "ساعدني في تطبيق التطوير على Snowflake على مشروعي الحالي"
 ---
 
 # Snowflake Development

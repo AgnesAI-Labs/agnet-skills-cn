@@ -1,6 +1,5 @@
 ---
 name: "etp-submission"
-name_ar: "تقديم مخطوطة ETP"
 description: >-
   Use when running the final pre-submission preflight for Entrepreneurship Theory and Practice (ETP) via ScholarOne Manuscripts — page/format limits, the double-anonymization scrub, APA references, article type, and required statements.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - etp
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use etp submission for this task
   - Help me apply etp submission to my current project
 name_zh: "《Entrepreneurship Theory and Practice》投稿检查"
-description_ar: "استخدمه عند تنفيذ الفحص النهائي قبل التقديم إلى Entrepreneurship Theory and Practice (ETP) عبر ScholarOne Manuscripts — حدود الصفحات/التنسيق، وتنظيف التعمية المزدوجة، ومراجع APA، ونوع المقال، والبيانات المطلوبة."
 description_zh: "在 ScholarOne 提交 ETP 稿件前做最终核对：页数与格式限制、双匿名清洗、APA 参考文献格式、文章类型选择（Original Article 或 Research Brief）以及必需声明。"
 examples_zh:
   - "明天要在 ScholarOne 交 ETP 稿件，帮我检查匿名化和格式"
   - "ETP 的 Original Article 和 Research Brief 有什么区别、我该选哪个？"
-examples_ar:
-  - "استخدم تقديم مخطوطة ETP لهذه المهمة"
-  - "ساعدني في تطبيق تقديم مخطوطة ETP على مشروعي الحالي"
 ---
 
 # Submission Preflight (etp-submission)

@@ -1,6 +1,5 @@
 ---
 name: step-functions
-name_ar: "AWS Step Functions"
 description: >-
   AWS Step Functions runs serverless workflows defined as state machines in
   Amazon States Language (ASL): Lambda and direct AWS service calls with
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 tags:
   - aws
   - step-functions
@@ -25,15 +23,11 @@ examples:
   - Use step functions for this task
   - Help me apply step functions to my current project
 name_zh: "AWS Step Functions 工作流"
-description_ar: "تشغّل AWS Step Functions سير عمل بلا خادم معرّفًا كآلات حالة بلغة Amazon States Language (ASL): استدعاءات Lambda وخدمات AWS المباشرة مع خطوات تفريع وتوازٍ وmap، وإعادة المحاولة، والتقاط الأخطاء، وعمليات استدعاء راجعة لموافقة بشرية. استخدمه عندما يريد المستخدم تنسيق دوال Lambda، أو بناء سير عمل أو saga في AWS، أو إضافة إعادة محاولة ومعالجة أخطاء لعملية متعددة الخطوات، أو الانتظار للحصول على موافقة، أو كتابة JSON بنمط ASL مع JSONata."
 description_zh: >-
   使用 AWS Step Functions 以 Amazon States Language 定义无服务器状态机工作流，编排 Lambda 与 AWS 服务调用，支持分支、并行、Map、重试、错误捕获和人工审批回调。
 examples_zh:
   - "帮我给这个不稳定的 Lambda 步骤加上重试和错误捕获"
   - "用 Step Functions 写一个退款前需要人工审批的工作流"
-examples_ar:
-  - "استخدم AWS Step Functions لهذه المهمة"
-  - "ساعدني في تطبيق AWS Step Functions على مشروعي الحالي"
 ---
 
 # AWS Step Functions

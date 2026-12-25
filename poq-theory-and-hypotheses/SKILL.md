@@ -1,6 +1,5 @@
 ---
 name: "poq-theory-and-hypotheses"
-name_ar: "النظرية والفرضيات لمجلة POQ"
 description: >-
   Use when building the theoretical argument and hypotheses of a Public Opinion Quarterly (POQ) manuscript — whether the contribution is to opinion/communication theory or to survey methodology. POQ rewards explicit constructs, mechanisms, and testable hypotheses, and methods papers need a clear claim about a survey-error source. Structures the argument; it does not run analyses.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - poq
   - theory
@@ -18,14 +16,10 @@ examples:
   - Use poq theory and hypotheses for this task
   - Help me apply poq theory and hypotheses to my current project
 name_zh: "《Public Opinion Quarterly》理论与假设"
-description_ar: "استخدمها عند بناء الحجة النظرية والفرضيات لمخطوطة Public Opinion Quarterly (POQ) — سواء كان الإسهام في نظرية الرأي/الاتصال أو في منهجية المسح. تكافئ POQ البنيات والآليات الصريحة والفرضيات القابلة للاختبار، وتحتاج أوراق المنهج إلى ادعاء واضح بشأن مصدر خطأ مسح. تهيكل الحجة؛ ولا تجري التحليلات."
 description_zh: "把《Public Opinion Quarterly》（POQ）稿件的理论论证与假设立起来：无论贡献在舆论传播理论还是调查方法，都要明确构念、机制和可检验假设；方法论文需对某个调查误差来源提出清晰主张。"
 examples_zh:
   - "我的 POQ 实证结果很强但讲不出所以然，帮我构建理论和可检验假设"
   - "这篇方法论文该怎么提出关于测量误差来源的明确假设？"
-examples_ar:
-  - "استخدم النظرية والفرضيات لمجلة POQ لهذه المهمة"
-  - "ساعدني في تطبيق النظرية والفرضيات لمجلة POQ على مشروعي الحالي"
 ---
 
 # Theory & Hypotheses (poq-theory-and-hypotheses)

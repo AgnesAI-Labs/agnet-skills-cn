@@ -1,6 +1,5 @@
 ---
 name: gradio
-name_ar: "Gradio"
 description: >-
   Gradio is a Python library that turns a function into a web UI and an API,
   used for machine-learning demos. Use it when a user asks to build a demo for a
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - ml-demos
   - web-ui
@@ -24,15 +22,11 @@ examples:
   - Use gradio for this task
   - Help me apply gradio to my current project
 name_zh: "Gradio 界面演示"
-description_ar: "Gradio مكتبة Python تحوّل الدالة إلى واجهة ويب وAPI، وتُستخدم لعروض تعلّم الآلة. استخدمه عندما يطلب المستخدم بناء عرض لنموذج، أو إنشاء واجهة روبوت محادثة، أو قبول إدخال صورة أو صوت أو ملف، أو مشاركة نموذج أولي عبر رابط عام مؤقت، أو استدعاء تطبيق Gradio من الكود، أو نشر عرض على Hugging Face Spaces."
 description_zh: >-
   Gradio 是 Python 库，可把函数包装成浏览器界面和 HTTP API，支持聊天界面、图像音频文件输入、临时公网分享链接以及部署到 Hugging Face Spaces。
 examples_zh:
   - "用 Gradio 给我这个模型写一个上传图片就能看分类结果的演示页面。"
   - "把这段函数做成带流式输出的 ChatInterface，并生成一个临时分享链接。"
-examples_ar:
-  - "استخدم Gradio لهذه المهمة"
-  - "ساعدني في تطبيق Gradio على مشروعي الحالي"
 ---
 
 # Gradio

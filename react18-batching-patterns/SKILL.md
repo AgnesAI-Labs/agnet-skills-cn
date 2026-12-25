@@ -1,23 +1,17 @@
 ---
 name: react18-batching-patterns
-name_ar: "أنماط الدفعات في React 18"
 name_zh: "React18 批量更新"
-description_ar: "يوفر أنماطًا دقيقة لتشخيص وإصلاح تراجعات الدفعات التلقائية في المكونات الصنفية بـ React 18. استخدم هذه المهارة كلما احتوى مكون صنفي على استدعاءات setState متعددة في طريقة غير متزامنة، أو داخل setTimeout، أو داخل Promise .then() أو .catch()، أو في معالج حدث أصلي. استخدمها قبل كتابة أي استدعاء flushSync - شجرة القرار هنا تمنع الإفراط غير الضروري في flushSync. استخدمها أيضًا عند إصلاح فشل الاختبارات الناتج عن تأكيدات الحالة الوسيطة التي تنكسر بعد الترقية إلى React 18."
 description: Provides exact patterns for diagnosing and fixing automatic batching regressions in React 18 class components. Use this skill whenever a class component has multiple setState calls in an async method, inside setTimeout, inside a Promise .then() or .catch(), or in a native event handler. Use it before writing any flushSync call - the decision tree here prevents unnecessary flushSync overuse. Also use this skill when fixing test failures caused by intermediate state assertions that break after React 18 upgrade.
 description_zh: "诊断修复 React 18 类组件自动批量更新的回退问题：异步方法、setTimeout、Promise 回调与原生事件里的多次 setState；写 flushSync 前先走决策树避免滥用；也用于修升级后中间态断言挂掉的测试。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 examples:
   - "Our class component state updates broke after 18"
   - "Do we actually need flushSync here?"
 examples_zh:
   - "升到 18 后类组件的 state 更新出问题了"
   - "这里真的需要 flushSync 吗？"
-examples_ar:
-  - "انكسرت تحديثات حالة مكوننا الصنفي بعد 18"
-  - "هل نحتاج فعلًا إلى flushSync هنا؟"
 author: GitHub
 version: 1.0.0
 tags:

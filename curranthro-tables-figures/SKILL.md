@@ -1,6 +1,5 @@
 ---
 name: "curranthro-tables-figures"
-name_ar: "جداول وأشكال Current Anthropology"
 description: >-
   Use when building exhibits for a Current Anthropology (CA) manuscript — photographs, maps, site plans, artifact images, kinship diagrams, transcripts, and evidence tables — so they are self-contained, ethically cleared (consent, permissions, heritage), within CA's figure caps, and submitted in the right file formats. Designs exhibits; it does not run analysis or clear permissions for you.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - curranthro
   - tables
@@ -18,14 +16,10 @@ examples:
   - Use curranthro tables figures for this task
   - Help me apply curranthro tables figures to my current project
 name_zh: "《Current Anthropology》图表与展示材料"
-description_ar: "استخدمه عند بناء المعروضات لمخطوطة Current Anthropology (CA) — الصور والخرائط ومخططات المواقع وصور القطع الأثرية ومخططات القرابة والنصوص المنسوخة وجداول الأدلة — بحيث تكون مكتفية بذاتها ومُخلاة أخلاقياً (الموافقة، الأذونات، التراث) وضمن حدود أشكال CA ومقدمة بالتنسيقات الصحيحة. يصمم المعروضات؛ ولا يشغّل التحليل أو يخلّص الأذونات لك."
 description_zh: "设计 Current Anthropology 稿件的照片、地图、遗址平面图、器物图像、亲属关系图、转录文本和证据表等展示材料：要求自含、可读、符合各类型的图件数量上限和 TIFF/EPS 单独提交格式，并满足同意、授权和遗产伦理要求，避免在 CA✩ 公开评论中被质疑。"
 examples_zh:
   - "帮我设计 Current Anthropology 稿件的遗址平面图和亲属图，检查哪些需要授权"
   - "我的访谈转录文本做成表格放正文还是附录，图件数量和格式有什么限制？"
-examples_ar:
-  - "استخدم جداول وأشكال Current Anthropology لهذه المهمة"
-  - "ساعدني في تطبيق جداول وأشكال Current Anthropology على مشروعي الحالي"
 ---
 
 # Tables, Figures & Exhibits (curranthro-tables-figures)

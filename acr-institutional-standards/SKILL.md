@@ -1,6 +1,5 @@
 ---
 name: "acr-institutional-standards"
-name_ar: "الخلفية المؤسسية والمعايير ACR"
 description: >-
   Use when writing or verifying the institutional / accounting-standard / regulatory background for a 《会计研究》 (Accounting Research) manuscript — getting standard clauses, regulatory rules, and effective dates exactly right, since precise institutional detail is a defining bar of this journal. Use before measurement and identification.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - acr
   - institutional
@@ -18,14 +16,10 @@ examples:
   - Use acr institutional standards for this task
   - Help me apply acr institutional standards to my current project
 name_zh: "《会计研究》制度与准则背景"
-description_ar: "يُستخدم عند كتابة أو التحقق من الخلفية المؤسسية / المعايير المحاسبية / التنظيمية لمخطوطة Accounting Research — الحصول على بنود المعايير والقواعد التنظيمية وتواريخ السريان بدقة تامة، لأن الدقة المؤسسية عتبة فارقة في هذه المجلة. يُستخدم قبل القياس والتعريف."
 description_zh: "撰写或核验《会计研究》稿件的制度与准则背景：把准则名称、文号、版本、生效与过渡时点、适用主体和豁免查准，因为条款细节的准确性是该刊审稿的硬门槛，并需论证制度变更的外生性。"
 examples_zh:
   - "帮我核对新收入准则的文号、施行时间和适用主体有没有写错"
   - "审稿人质疑我的制度背景不准确，这段准则描述该怎么改？"
-examples_ar:
-  - "استخدم الخلفية المؤسسية والمعايير ACR لهذه المهمة"
-  - "ساعدني في تطبيق الخلفية المؤسسية والمعايير ACR على مشروعي الحالي"
 ---
 
 # 制度与准则背景（acr-institutional-standards）

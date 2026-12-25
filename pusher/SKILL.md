@@ -1,6 +1,5 @@
 ---
 name: pusher
-name_ar: "Pusher Channels"
 description: >-
   Pusher Channels is a hosted real-time messaging service: your server triggers
   events over HTTP and browsers receive them over WebSockets, with no socket
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - realtime
   - websocket
@@ -25,15 +23,11 @@ examples:
   - Use pusher for this task
   - Help me apply pusher to my current project
 name_zh: "Pusher 实时消息"
-description_ar: "Pusher Channels خدمة مراسلة فورية مستضافة: يُطلق الخادم الأحداث عبر HTTP وتستقبلها المتصفحات عبر WebSockets، دون بنية تحتية للمقابس تديرها. استخدم هذه المهارة عندما يريد المستخدم إضافة إشعارات مباشرة أو لوحات معلومات أو محادثة أو مؤشرات كتابة أو قوائم حضور عبر pusher / pusher-js، أو تفويض القنوات الخاصة وقنوات الحضور، أو إرسال إطلاقات دفعية، أو التحقق من ويبهوكات Pusher."
 description_zh: >-
   基于 Pusher Channels 托管服务实现实时消息推送，服务端通过 HTTP 触发事件、浏览器经 WebSocket 接收，涵盖私有与 presence 频道鉴权、批量触发和 webhook 校验。
 examples_zh:
   - "给这个聊天页面加上 Pusher 的在线状态列表和输入中提示"
   - "用 pusher-js 订阅私有频道并写一个服务端鉴权接口"
-examples_ar:
-  - "استخدم Pusher Channels لهذه المهمة"
-  - "ساعدني في تطبيق Pusher Channels على مشروعي الحالي"
 ---
 
 # Pusher

@@ -1,6 +1,5 @@
 ---
 name: "cav-author-response"
-name_ar: "رد المؤلف CAV"
 description: >-
   Use when drafting a CAV (Computer Aided Verification) author response (rebuttal) for a paper that has passed the two-stage review's first filter, covering how to answer soundness/proof objections, benchmark-fairness challenges, and novelty-delta doubts with verifiable evidence while preserving double-anonymity for Regular Papers.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cav
   - author
@@ -18,14 +16,10 @@ examples:
   - Use cav author response for this task
   - Help me apply cav author response to my current project
 name_zh: "CAV 作者答复"
-description_ar: "تُستخدم عند صياغة رد المؤلف (rebuttal) لـ CAV (Computer Aided Verification) لبحث اجتاز الفلتر الأول للمراجعة ذات المرحلتين، بما يغطي كيفية الرد على اعتراضات السلامة/الإثبات، وتحديات عدالة المعايير، وشكوك فارق الجِدة بأدلة قابلة للتحقق مع الحفاظ على التعمية المزدوجة لأوراق Regular Papers."
 description_zh: "为通过 CAV 两阶段评审初筛的论文起草审稿回复，用可核验的证据回应 soundness/证明、基准公平性和新颖性增量等质疑，并对 Regular Paper 保持双盲。"
 examples_zh:
   - "CAV 进入 rebuttal 阶段，审稿人质疑证明的 soundness，帮我起草回复"
   - "帮我回应 CAV 审稿人对基准公平性和 novelty delta 的质疑"
-examples_ar:
-  - "استخدم رد المؤلف CAV لهذه المهمة"
-  - "ساعدني في تطبيق رد المؤلف CAV على مشروعي الحالي"
 ---
 
 # CAV Author Response

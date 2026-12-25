@@ -1,6 +1,5 @@
 ---
 name: seo-blog-images
-name_ar: "صور مدونة SEO"
 description: >-
   Plan, generate, compress, verify, and wire high-CTR cover images and inline
   proof visuals into blog posts (MDX, Astro, Next.js, Hugo, HTML) with strict
@@ -14,7 +13,6 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - seo
   - blog
@@ -23,15 +21,11 @@ examples:
   - Use seo blog images for this task
   - Help me apply seo blog images to my current project
 name_zh: "SEO 博客配图"
-description_ar: "يخطط ويولّد ويضغط ويراجع ويربط صور الغلاف عالية CTR والصور التوضيحية داخل المقالات (MDX، Astro، Next.js، Hugo، HTML) مع فحوصات صارمة لـ SEO الصور. يُستخدم عند إضافة غلاف مدونة أو صورة OG، أو توليد رسوم توضيحية دون حشو AI، أو التقاط لقطات منتج حقيقية أو مخططات بيانات، أو تدقيق نص alt وأسماء الملفات وسمات Core Web Vitals."
 description_zh: >-
   为博客文章规划、生成、压缩、校验并接入高点击率封面图和内联配图，支持 MDX、Astro、Next.js、Hugo 等，并检查图片 alt、文件名和 Core Web Vitals 属性。
 examples_zh:
   - "给这篇博客生成一张封面图，并补全 alt 文本和宽高属性"
   - "审计博客里所有图片的文件名和 alt 是否符合 SEO 要求"
-examples_ar:
-  - "استخدم صور مدونة SEO لهذه المهمة"
-  - "ساعدني في تطبيق صور مدونة SEO على مشروعي الحالي"
 ---
 
 # Blog images and image SEO

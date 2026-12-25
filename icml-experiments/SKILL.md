@@ -1,6 +1,5 @@
 ---
 name: "icml-experiments"
-name_ar: "تجارب ICML"
 description: >-
   Use when stress-testing ICML experimental evidence before submission or rebuttal, including strong tuned baselines, mechanism-isolating ablations, seed variance and confidence intervals, compute disclosure, data leakage and split construction, reproducibility, negative results, and fit to ICML soundness, originality, and significance scoring.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - icml
   - experiments
@@ -17,14 +15,10 @@ examples:
   - Use icml experiments for this task
   - Help me apply icml experiments to my current project
 name_zh: "ICML 实验设计"
-description_ar: "استخدمه عند اختبار الأدلة التجريبية لـ ICML بصرامة قبل التقديم أو الرد، بما في ذلك خطوط أساس قوية مضبوطة، واستئصالات تعزل الآليات، وتباين البذور وفترات الثقة، والإفصاح عن الحوسبة، وتسرب البيانات وبناء التقسيمات، وقابلية الاستنساخ، والنتائج السلبية، وملاءمة تسجيل ICML للصحة والأصالة والأهمية."
 description_zh: "在 ICML 投稿或审稿回复前压测实验证据：强而调优的基线、隔离单一机制的消融、种子方差与置信区间、算力披露、数据泄漏与划分检查、可复现性、负面结果，以及是否符合 ICML 对 soundness、originality、significance 的评分。"
 examples_zh:
   - "ICML 审稿人质疑我的实验数据有泄漏，帮我检查划分构造和去重过程"
   - "帮我补上 ICML 论文各实验的种子方差、置信区间和算力开销"
-examples_ar:
-  - "استخدم تجارب ICML لهذه المهمة"
-  - "ساعدني في تطبيق تجارب ICML على مشروعي الحالي"
 ---
 
 # ICML Experiments

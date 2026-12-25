@@ -1,6 +1,5 @@
 ---
 name: "asr-rebuttal"
-name_ar: "الرد على المحكمين في ASR"
 description: >-
   Use when writing the response to an American Sociological Review (ASR) revise-and-resubmit. ASR R&Rs typically demand substantial revision and reviewers may span different methodological traditions, so the response must convert each reviewer while keeping the editor confident. Structures the response letter; it does not fabricate new results.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - asr
   - rebuttal
@@ -17,14 +15,10 @@ examples:
   - Use asr rebuttal for this task
   - Help me apply asr rebuttal to my current project
 name_zh: "《American Sociological Review》审稿回复"
-description_ar: "يُستخدم عند كتابة الرد على قرار مراجعة وإعادة تقديم في American Sociological Review (ASR). تتطلب R&R في ASR عادةً مراجعة كبيرة وقد يمتد المحكمون عبر تقاليد منهجية مختلفة، لذا يجب أن يحوّل الرد كل محكم مع إبقاء المحرر واثقًا. يهيكل خطاب الرد؛ ولا يختلق نتائج جديدة."
 description_zh: "帮助撰写 American Sociological Review 修改重投的回复信，针对来自不同方法传统的审稿人逐条回应实质修改，并在满足质疑者的同时让编辑确信修订方向一致。"
 examples_zh:
   - "ASR 给了 R&R，审稿人一个偏定量一个偏定性，帮我写回复信"
   - "编辑信里列了优先问题，ASR 返修回复该怎么组织？"
-examples_ar:
-  - "استخدم الرد على المحكمين في ASR لهذه المهمة"
-  - "ساعدني في تطبيق الرد على المحكمين في ASR على مشروعي الحالي"
 ---
 
 # R&R Rebuttal (asr-rebuttal)

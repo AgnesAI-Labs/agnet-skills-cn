@@ -1,6 +1,5 @@
 ---
 name: "demog-tables-figures"
-name_ar: "جداول ورسوم الديموغرافيا"
 description: >-
   Use when building tables and figures for a Demography (PAA / Duke University Press) manuscript so exhibits are self-contained, accessible, and within the journal's limits (Research Articles up to ~8 tables and figures; Research Notes up to 4). Covers distinctive demographic graphics — population pyramids, Lexis surfaces, survival curves, age schedules. Designs exhibits; it does not run the analysis.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - demog
   - tables
@@ -18,14 +16,10 @@ examples:
   - Use demog tables figures for this task
   - Help me apply demog tables figures to my current project
 name_zh: "《Demography》图表制作"
-description_ar: "استخدمها عند إعداد الجداول والرسوم لمخطوطة Demography (PAA / Duke University Press) بحيث تكون المعروضات مكتفية ذاتيًا وسهلة الوصول وضمن حدود المجلة (حتى نحو 8 جداول ورسوم لمقالات البحث؛ وحتى 4 للملاحظات البحثية). تغطي الرسوم الديموغرافية المميزة — الأهرامات السكانية، وأسطح Lexis، ومنحنيات البقاء، والجداول العمرية. تصمّم المعروضات ولا تنفّذ التحليل."
 description_zh: "制作《Demography》稿件自含、易懂且符合数量限制的表格与图形：研究论文约 8 个、研究简报约 4 个图表，覆盖人口金字塔、Lexis 曲面、生存曲线、年龄别率曲线等人口学特色图形，并判断哪些放正文、哪些移入在线附录。"
 examples_zh:
   - "帮我为 Demography 论文设计人口金字塔和 Lexis 曲面图，控制图表总数不超限"
   - "审稿人说我的生存曲线图不自含，帮我改标签和注释并精简多余图表"
-examples_ar:
-  - "استخدم جداول ورسوم الديموغرافيا لهذه المهمة"
-  - "ساعدني في تطبيق جداول ورسوم الديموغرافيا على مشروعي الحالي"
 ---
 
 # Tables & Figures (demog-tables-figures)

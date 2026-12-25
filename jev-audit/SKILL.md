@@ -1,6 +1,5 @@
 ---
 name: jev-audit
-name_ar: "تدقيق Jev"
 description: >-
   Audit a codebase for LLM calls that are really classifications in disguise,
   then produce a costed swap plan for a System One model. Use when asked to cut
@@ -14,7 +13,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - jev
   - audit
@@ -22,15 +20,11 @@ examples:
   - Use jev audit for this task
   - Help me apply jev audit to my current project
 name_zh: "Jev 推理成本审计"
-description_ar: "دقّق قاعدة كود بحثًا عن استدعاءات LLM هي في الحقيقة تصنيفات متنكرة، ثم أنتج خطة استبدال مُسعّرة بنموذج System One. استخدمها عند طلب خفض تكلفة أو زمن استدلال الذكاء الاصطناعي، أو عند تحديد نطاق ارتباط أداء لعميل، أو عند مراجعة حلقة وكيل تبدو بطيئة، أو عند السؤال «أين يمكننا استخدام Jev هنا». تنتج جدولًا مرتّبًا للمرشحين بزمن انتقال وتغيرات دولارية مقاسة."
 description_zh: >-
   审计代码库中本质是分类任务的 LLM 调用，找出可用 System One 模型替换的候选点，并产出带实测延迟和费用差值的替换方案排名表。
 examples_zh:
   - "帮我们排查代码里哪些 LLM 调用其实只是分类，算一下换成 Jev 能省多少"
   - "这个智能体循环感觉太慢，分析一下哪些调用可以改用 Jev"
-examples_ar:
-  - "استخدم تدقيق Jev لهذه المهمة"
-  - "ساعدني في تطبيق تدقيق Jev على مشروعي الحالي"
 ---
 
 # Inference-cost audit

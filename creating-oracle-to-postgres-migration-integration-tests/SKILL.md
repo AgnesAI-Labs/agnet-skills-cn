@@ -1,23 +1,17 @@
 ---
 name: creating-oracle-to-postgres-migration-integration-tests
-name_ar: "اختبارات تكامل ترحيل Oracle إلى Postgres"
 name_zh: "Oracle 基线集成测试"
-description_ar: "ينشئ حالات اختبار تكامل تستهدف Oracle لمخرجات وصول بيانات .NET. تلتقط الاختبارات سلوك Oracle المتوقع كخط أساس مرجعي؛ تُكتب مرة واحدة ثم تُنقل لاحقاً إلى PostgreSQL بترحيل مشروع الاختبار في المرحلة 6. استخدمه فقط خلال المرحلة 3، قبل بدء أي عمل ترحيل إلى PostgreSQL. لا تستدعِه خلال المرحلة 6 أو ضد مشروع تم ترحيله بالفعل."
 description: Creates integration test cases targeting Oracle for .NET data access artifacts. Tests capture Oracle expected behavior as the authoritative baseline; they are written once and later ported to PostgreSQL by migrating the test project in Phase 6. Use only during Phase 3, before any PostgreSQL migration work has begun. Do not invoke during Phase 6 or against a project that has already been migrated.
 description_zh: "为 .NET 数据访问产物创建针对 Oracle 的集成测试：以 Oracle 行为为权威基线，一次编写、阶段 6 迁移测试项目时移植到 PostgreSQL。仅在阶段 3（PG 迁移未开始）使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 examples:
   - "Capture Oracle behavior as baseline tests"
   - "Write integration tests before migrating"
 examples_zh:
   - "把 Oracle 行为固化成基线测试"
   - "迁移之前先写好集成测试"
-examples_ar:
-  - "التقط سلوك Oracle كاختبارات خط أساس"
-  - "اكتب اختبارات تكامل قبل الترحيل"
 author: GitHub
 version: 1.0.0
 tags:

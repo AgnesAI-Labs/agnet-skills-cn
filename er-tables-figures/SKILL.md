@@ -1,6 +1,5 @@
 ---
 name: "er-tables-figures"
-name_ar: "جداول وأشكال المجلة الاقتصادية"
 description: >-
   Use when finalizing regression tables and figures for an Economic-Research manuscript. Enforces three-line table style, footnote conventions, column-count discipline, and figure aesthetics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - er
   - tables
@@ -18,14 +16,10 @@ examples:
   - Use er tables figures for this task
   - Help me apply er tables figures to my current project
 name_zh: "《经济研究》表格与图形"
-description_ar: "استخدمه عند إنهاء جداول الانحدار والأشكال لمخطوطة في Economic Research Journal. يفرض نمط الجدول الثلاثي، وأعراف الحواشي، والانضباط في عدد الأعمدة، وجماليات الأشكال."
 description_zh: "按《经济研究》规范定稿回归表格与图形：使用三线表（booktabs）并保留脚注惯例、控制列数避免信息密度过高、用 esttab/outreg2 等代码导出，同时兼顾图形分辨率、配色与规范的坐标轴标注。"
 examples_zh:
   - "我的主表有 9 列，帮我把这张《经济研究》回归表拆成符合三线表规范的版本"
   - "这篇《经济研究》稿件的图分辨率太低、配色太花，帮我按规范重做"
-examples_ar:
-  - "استخدم جداول وأشكال المجلة الاقتصادية لهذه المهمة"
-  - "ساعدني في تطبيق جداول وأشكال المجلة الاقتصادية على مشروعي الحالي"
 ---
 
 # 表格与图形（er-tables-figures）

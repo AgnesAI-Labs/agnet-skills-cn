@@ -1,23 +1,17 @@
 ---
 name: document-api-endpoint
-name_ar: "توثيق نقطة نهاية API"
 name_zh: "API 端点文档化"
-description_ar: "وثّق نقطة نهاية Sentry API واكتب أنواعها. اكتب أو أصلح مزخرفات @extend_schema، وحدد TypedDicts للاستجابة، ونمّط معاملات الطلب، وصحّح انحراف الأنواع بين المخطط المعلن والاستجابة في وقت التشغيل، وتحقق من المواصفة المولّدة. استخدمها عند الطلب: «document an endpoint»، «add OpenAPI docs»، «add/fix @extend_schema»، «type an endpoint response»، «fix the response type»، «fix type drift»، «reuse a response type»، «split an overloaded endpoint»، «specify the response schema»، «add a TypedDict response»، «migrate a legacy api-docs path»، «fix a parameter type»، أو «make an endpoint public» / «promote an endpoint» (الترقية قسم واحد هنا)."
 description: "Document and type a Sentry API endpoint. Write or fix @extend_schema decorators, specify response TypedDicts, type request parameters, correct type drift between the declared schema and the runtime response, and validate the generated spec. Use when asked to \"document an endpoint\", \"add OpenAPI docs\", \"add/fix @extend_schema\", \"type an endpoint response\", \"fix the response type\", \"fix type drift\", \"reuse a response type\", \"split an overloaded endpoint\", \"specify the response schema\", \"add a TypedDict response\", \"migrate a legacy api-docs path\", \"fix a parameter type\", or \"make an endpoint public\" / \"promote an endpoint\" (promotion is one section here)."
 description_zh: "文档化 Sentry API 端点并补全类型：编写或修复 @extend_schema 装饰器、指定响应 TypedDict、标注请求参数、修复声明 schema 与运行时响应之间的类型漂移并校验生成的规格。给端点补 OpenAPI 文档时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Document this endpoint with extend_schema"
   - "Fix the response type drift here"
 examples_zh:
   - "用 extend_schema 给这个端点补文档"
   - "修一下这里的响应类型漂移"
-examples_ar:
-  - "وثّق نقطة النهاية هذه باستخدام extend_schema"
-  - "أصلح انحراف نوع الاستجابة هنا"
 author: Sentry
 version: 1.0.0
 tags:

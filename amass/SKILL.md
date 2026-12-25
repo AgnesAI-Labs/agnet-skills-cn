@@ -1,6 +1,5 @@
 ---
 name: amass
-name_ar: "OWASP Amass"
 description: >-
   OWASP Amass maps an organization's external attack surface: it finds
   subdomains, IP addresses, netblocks and ASNs from passive sources and active
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - amass
   - dns
@@ -25,15 +23,11 @@ examples:
   - Use amass for this task
   - Help me apply amass to my current project
 name_zh: "OWASP Amass 攻击面测绘"
-description_ar: "يرسم OWASP Amass سطح الهجوم الخارجي للمؤسسة: يعثر على النطاقات الفرعية وعناوين IP وكتل الشبكات وASNs من مصادر سلبية وتقنيات DNS نشطة ويخزّنها في قاعدة بيانات أصول. يُستخدم عند: تعداد النطاقات الفرعية الشامل، واكتشاف سطح الهجوم، والعثور على المضيفات المنسية قبل اختبار اختراق، وتتبّع الأصول الظاهرة حديثًا، وبناء رسم بياني لبنية الهدف التحتية."
 description_zh: >-
   使用 OWASP Amass v5 从被动情报源和主动 DNS、TLS 探测中发现子域名、IP、网段与 ASN，并存入资产数据库持续跟踪新增资产，适用于渗透测试前的攻击面发现。
 examples_zh:
   - "渗透测试开始前，用 Amass 把我们主域名下的所有子域名和 IP 段都找出来"
   - "对比上个月的结果，看看 Amass 数据库里新出现了哪些主机资产"
-examples_ar:
-  - "استخدم OWASP Amass لهذه المهمة"
-  - "ساعدني في تطبيق OWASP Amass على مشروعي الحالي"
 ---
 
 # OWASP Amass

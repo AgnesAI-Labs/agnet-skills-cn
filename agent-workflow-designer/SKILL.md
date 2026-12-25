@@ -1,6 +1,5 @@
 ---
 name: agent-workflow-designer
-name_ar: "مصمّم سير عمل الوكلاء"
 description: >-
   Use when architecting a multi-step LLM or agent pipeline, choosing single vs
   multi-agent, or fixing context bloat and broken handoffs. Scaffolds the
@@ -11,7 +10,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - agent
   - workflow
@@ -20,15 +18,11 @@ examples:
   - Use agent workflow designer for this task
   - Help me apply agent workflow designer to my current project
 name_zh: "智能体工作流设计"
-description_ar: "يُستخدم عند تصميم خط أنابيب متعدد الخطوات لنماذج LLM أو الوكلاء، أو الاختيار بين وكيل واحد ومتعدد، أو إصلاح تضخم السياق والتسليمات المعطلة. يبني هيكل النمط وعقود التسليم ومعالجة الفشل باستخدام workflow_scaffolder.py."
 description_zh: >-
   架构多步骤 LLM 或智能体流水线，判断何时用单智能体或多智能体，生成工作流骨架、交接契约和失败处理策略，并解决上下文膨胀与交接中断问题。适合实现前先确定工作流结构。
 examples_zh:
   - "帮我设计一个多步骤的文档处理工作流，明确各阶段交接和重试策略"
   - "这个长流程上下文越跑越满，帮我换成多智能体结构并生成配置骨架"
-examples_ar:
-  - "استخدم مصمّم سير عمل الوكلاء لهذه المهمة"
-  - "ساعدني في تطبيق مصمّم سير عمل الوكلاء على مشروعي الحالي"
 ---
 
 # Agent Workflow Designer

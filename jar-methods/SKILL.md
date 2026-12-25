@@ -1,6 +1,5 @@
 ---
 name: "jar-methods"
-name_ar: "منهجية البحث لـ JAR"
 description: >-
   Use when the research design and identification strategy are the bottleneck for a Journal of Accounting Research (JAR) manuscript — choosing the setting, source of identifying variation, and sample to support a causal accounting claim. Designs the study; it does not run the estimation, clustering, or robustness (jar-data-analysis).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jar
   - methods
@@ -17,14 +15,10 @@ examples:
   - Use jar methods for this task
   - Help me apply jar methods to my current project
 name_zh: "《Journal of Accounting Research》研究设计"
-description_ar: "يُستخدم عندما يكون تصميم البحث واستراتيجية التحديد عنق الزجاجة لمخطوطة Journal of Accounting Research (JAR) — اختيار السياق ومصدر التباين المحدد والعينة لدعم ادعاء محاسبي سببي. يصمم الدراسة؛ ولا يجري التقدير أو التجميع أو المتانة (jar-data-analysis)."
 description_zh: "在《Journal of Accounting Research》（JAR）稿件中解决研究设计与识别策略瓶颈：选择研究场景、识别变异来源和样本，以支撑因果性会计主张；不负责估计、聚类或稳健性检验。"
 examples_zh:
   - "我的 JAR 论文只是面板回归，没有识别变异，帮我设计合适的因果研究方案"
   - "审稿人说这是相关不是因果，帮我为 JAR 稿件找合适的识别策略和样本"
-examples_ar:
-  - "استخدم منهجية البحث لـ JAR لهذه المهمة"
-  - "ساعدني في تطبيق منهجية البحث لـ JAR على مشروعي الحالي"
 ---
 
 # Research Design & Identification (jar-methods)

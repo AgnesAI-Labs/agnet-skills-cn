@@ -1,6 +1,5 @@
 ---
 name: "devpsych-tables-figures"
-name_ar: "جداول ورسوم علم النفس التنموي"
 description: >-
   Use when building tables and figures for a Developmental Psychology (APA) manuscript. The journal uses APA 7th-edition style and rewards exhibits that make developmental change visible — trajectory plots, age-on-the-x-axis figures, model-implied growth curves — with effect sizes and uncertainty. Designs exhibits; it does not run the analysis.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - devpsych
   - tables
@@ -18,14 +16,10 @@ examples:
   - Use devpsych tables figures for this task
   - Help me apply devpsych tables figures to my current project
 name_zh: "《Developmental Psychology》图表制作"
-description_ar: "استخدمها عند إعداد الجداول والرسوم لمخطوطة في Developmental Psychology (APA). تستخدم المجلة أسلوب APA الإصدار السابع وتكافئ المعروضات التي تُظهر التغير التنموي — مخططات المسار، ورسوم العمر على المحور x، ومنحنيات النمو التي يستنتجها النموذج — بأحجام التأثير وعدم اليقين. تصمّم المعروضات ولا تنفّذ التحليل."
 description_zh: "《Developmental Psychology》稿件使用 APA 第 7 版表格与图形：用年龄或时间作横轴、个体轨迹叠加模型隐含均值曲线并展示不确定性，让发展变化一眼可见，而不是用年龄组均值柱状图掩盖个体内变化，同时配齐效应量与置信区间。"
 examples_zh:
   - "帮我重画发展心理学稿件的轨迹图，用年龄作横轴展示个体曲线和模型均值"
   - "审稿人说我的图看不出发展模式，按 APA 第 7 版改成带不确定性的增长曲线"
-examples_ar:
-  - "استخدم جداول ورسوم علم النفس التنموي لهذه المهمة"
-  - "ساعدني في تطبيق جداول ورسوم علم النفس التنموي على مشروعي الحالي"
 ---
 
 # Tables & Figures (devpsych-tables-figures)

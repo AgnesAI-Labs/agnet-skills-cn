@@ -1,6 +1,5 @@
 ---
 name: "chi-supplementary"
-name_ar: "ملحق CHI"
 description: >-
   Use when assembling supplementary materials for an ACM CHI submission — the video figure with mandatory closed captions, appendices, study instruments, code and data archives — all due with the paper on the single September deadline, anonymized end to end, plus the camera-ready video preview.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - chi
   - supplementary
@@ -17,14 +15,10 @@ examples:
   - Use chi supplementary for this task
   - Help me apply chi supplementary to my current project
 name_zh: "ACM CHI 补充材料"
-description_ar: "تُستخدم عند تجميع المواد التكميلية لإرسال ACM CHI — الشكل الفيديوي مع ترجمات نصية إلزامية، والملاحق، وأدوات الدراسة، وأرشيفات الكود والبيانات — كلها مستحقة مع الورقة في الموعد الوحيد في سبتمبر، مجهولة الهوية من البداية للنهاية، إضافة إلى معاينة الفيديو للنسخة النهائية."
 description_zh: "组装 ACM CHI 投稿的补充材料：带强制字幕的视频图、附录、研究工具、代码和数据归档，全部与论文在同一个九月截止日提交并全程匿名，另含最终版视频预览的要求。"
 examples_zh:
   - "帮我把 CHI 投稿的视频图加上字幕并和附录一起整理好"
   - "CHI 的补充材料和论文同一天截止，代码和数据怎么匿名上传？"
-examples_ar:
-  - "استخدم ملحق CHI لهذه المهمة"
-  - "ساعدني في تطبيق ملحق CHI على مشروعي الحالي"
 ---
 
 # CHI Supplementary Materials

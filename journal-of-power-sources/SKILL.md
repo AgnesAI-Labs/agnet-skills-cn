@@ -1,6 +1,5 @@
 ---
 name: "journal-of-power-sources"
-name_ar: "دليل التقديم إلى مجلة مصادر الطاقة"
 description: >-
   Use when targeting Journal of Power Sources or deciding whether an electrochemical-power-device manuscript fits this venue. Encodes the journal's fit, the device-and-electrochemistry contribution bar, cell-level performance and diagnostics rigor, house style, the device-vs-materials routing, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - power
@@ -18,14 +16,10 @@ examples:
   - Use journal of power sources for this task
   - Help me apply journal of power sources to my current project
 name_zh: "《Journal of Power Sources》期刊匹配"
-description_ar: "استخدم هذه المهارة عند استهداف مجلة مصادر الطاقة أو عند تحديد ما إذا كانت مخطوطة عن جهاز طاقة كهروكيميائي تناسب هذه المجلة. تضمّن ملاءمة المجلة، ومعيار مساهمة الجهاز والكيمياء الكهربائية، وصرامة الأداء والتشخيص على مستوى الخلية، وأسلوب المجلة، وتوجيه الجهاز مقابل المواد، وإعادة التحقق الرسمي من التقديم، ومبادئ الرفض المكتبي."
 description_zh: "判断电化学电源器件稿件是否适合 Journal of Power Sources，聚焦电池、燃料电池与超级电容器的器件与电化学层面，要求围绕电极、电解质、界面或电芯结构解释容量、倍率、寿命等表现，并提示与材料类期刊的分流。"
 examples_zh:
   - "这篇锂离子电池热失控诊断的稿子适合投 Journal of Power Sources 吗？"
   - "判断我的电极材料文章该投电源期刊还是材料类期刊"
-examples_ar:
-  - "استخدم دليل التقديم إلى مجلة مصادر الطاقة لهذه المهمة"
-  - "ساعدني في تطبيق دليل التقديم إلى مجلة مصادر الطاقة على مشروعي الحالي"
 ---
 
 # Journal of Power Sources (journal-of-power-sources)

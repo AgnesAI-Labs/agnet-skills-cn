@@ -1,6 +1,5 @@
 ---
 name: "diabetes-care"
-name_ar: "Diabetes Care"
 description: >-
   Use when targeting Diabetes Care (ADA) or deciding whether a diabetes/endocrinology manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - diabetes
   - care
@@ -17,14 +15,10 @@ examples:
   - Use diabetes care for this task
   - Help me apply diabetes care to my current project
 name_zh: "《Diabetes Care》期刊匹配"
-description_ar: "استخدمها عند استهداف Diabetes Care (ADA) أو تقرير ما إذا كانت مخطوطة في السكري/الغدد الصماء تناسب هذه المنصة. ترمّز ملاءمة المجلة، وتأطيرها، ومعيار الطريقة والأدلة، وأسلوبها الداخلي، وإعادة التحقق الرسمي عند التقديم، واستدلالات الرفض المكتبي."
 description_zh: "判断糖尿病或内分泌稿件是否适合投 Diabetes Care（ADA 临床旗舰刊），核对临床与转化研究定位、证据门槛、ADA 格式规范，并预判编辑直接拒稿的风险点和改投方向。"
 examples_zh:
   - "我这篇 2 型糖尿病随机对照试验的结果，投 Diabetes Care 够不够格？"
   - "帮我看这篇肥胖与代谢的临床稿是否符合 Diabetes Care 的选题和格式要求，有哪些初审被拒的风险？"
-examples_ar:
-  - "استخدم Diabetes Care لهذه المهمة"
-  - "ساعدني في تطبيق Diabetes Care على مشروعي الحالي"
 ---
 
 # Diabetes Care (diabetes-care)

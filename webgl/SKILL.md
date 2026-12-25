@@ -1,6 +1,5 @@
 ---
 name: webgl
-name_ar: "رسومات WebGL"
 description: >-
   Render 3D graphics in the browser with WebGL — set up rendering pipelines,
   write vertex and fragment shaders in GLSL, manage buffers and textures, handle
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - webgl
   - 3d
@@ -24,15 +22,11 @@ examples:
   - Use webgl for this task
   - Help me apply webgl to my current project
 name_zh: "WebGL 3D 渲染"
-description_ar: "عرض رسومات ثلاثية الأبعاد في المتصفح باستخدام WebGL — إعداد خطوط أنابيب العرض، وكتابة تظليل الرؤوس والقطع بلغة GLSL، وإدارة المخازن المؤقتة والأنسجة، والتعامل مع تحويلات الكاميرا، وبناء مشاهد ثلاثية الأبعاد تفاعلية. يُستخدم عندما تتضمن المهام تصورًا ثلاثي الأبعاد، أو عرضًا مسرّعًا بواسطة GPU، أو تظليلات مخصصة، أو بناء تطبيقات ويب كثيفة الرسومات."
 description_zh: >-
   在浏览器中用 WebGL 渲染 3D 图形，搭建渲染管线、编写 GLSL 顶点与片元着色器、管理缓冲区纹理、处理相机变换并构建交互式 3D 场景。
 examples_zh:
   - "用 WebGL2 写一个带纹理的旋转立方体页面"
   - "这个 WebGL 画布一片黑，帮我排查着色器哪里出错了"
-examples_ar:
-  - "استخدم رسومات WebGL لهذه المهمة"
-  - "ساعدني في تطبيق رسومات WebGL على مشروعي الحالي"
 ---
 
 # WebGL

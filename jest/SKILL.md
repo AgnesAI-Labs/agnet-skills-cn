@@ -1,6 +1,5 @@
 ---
 name: jest
-name_ar: "Jest"
 description: >-
   Jest is a JavaScript and TypeScript testing framework from the OpenJS
   Foundation that bundles a test runner, assertions, mocking, snapshots and code
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - javascript
   - testing
@@ -24,15 +22,11 @@ examples:
   - Use jest for this task
   - Help me apply jest to my current project
 name_zh: "Jest 测试框架"
-description_ar: "Jest إطار اختبار لـ JavaScript وTypeScript من مؤسسة OpenJS يجمع مشغّل الاختبارات والتوكيدات والمحاكاة واللقطات وتغطية الكود في حزمة واحدة. استخدمها عند الحاجة إلى كتابة اختبارات وحدات، أو محاكاة الوحدات أو المؤقتات، أو اختبار الكود غير المتزامن، أو فرض عتبات التغطية، أو تشغيل الاختبارات في وضع المراقبة، أو ربط Jest بـ CI لمشاريع Node.js أو React أو TypeScript."
 description_zh: >-
   Jest 是 OpenJS 基金会维护的 JavaScript 和 TypeScript 测试框架，集成测试运行器、断言、Mock、快照和覆盖率统计，可用于 Node.js、React 或 TypeScript 项目。
 examples_zh:
   - "给我的 TypeScript API 配置 Jest，覆盖率低于 80% 时让 CI 失败"
   - "帮我测试一个使用了 setTimeout 的函数，不想真的等待"
-examples_ar:
-  - "استخدم Jest لهذه المهمة"
-  - "ساعدني في تطبيق Jest على مشروعي الحالي"
 ---
 
 # Jest — JavaScript Testing Framework

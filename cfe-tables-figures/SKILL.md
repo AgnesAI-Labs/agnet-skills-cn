@@ -1,6 +1,5 @@
 ---
 name: "cfe-tables-figures"
-name_ar: "جداول ورسوم CFE"
 description: >-
   Use when finalizing regression tables and figures for a Journal-of-Finance-and-Economics manuscript. Enforces three-line table style, footnote conventions, column-count discipline, variable-definition table, and figure aesthetics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cfe
   - tables
@@ -18,14 +16,10 @@ examples:
   - Use cfe tables figures for this task
   - Help me apply cfe tables figures to my current project
 name_zh: "《财经研究》图表规范"
-description_ar: "تُستخدم عند إنهاء جداول الانحدار والرسوم لمخطوطة Journal of Finance and Economics. يفرض أسلوب الجدول ثلاثي الخطوط، وأعراف الحواشي السفلية، وانضباط عدد الأعمدة، وجدول تعريف المتغيرات، وجماليات الرسوم."
 description_zh: "定稿《财经研究》的回归表与图形：要求三线表、规范的脚注、控制列数与信息密度、提供变量定义表，并按 CSSCI 财经期刊审美处理图形配色、分辨率和数据来源标注。"
 examples_zh:
   - "我的主回归表列数太多还加边框，按《财经研究》的三线表规范重排"
   - "审稿人嫌表格信息密度过高，帮我拆表和补变量定义表"
-examples_ar:
-  - "استخدم جداول ورسوم CFE لهذه المهمة"
-  - "ساعدني في تطبيق جداول ورسوم CFE على مشروعي الحالي"
 ---
 
 # 表格与图形（cfe-tables-figures）

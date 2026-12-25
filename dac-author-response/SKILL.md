@@ -1,6 +1,5 @@
 ---
 name: "dac-author-response"
-name_ar: "رد مؤلفي DAC"
 description: >-
   Use when handling reviewer feedback for an ACM/IEEE Design Automation Conference (DAC) Research Manuscript — writing a concise, evidence-first rebuttal IF a cycle ever runs an author-response period (DAC 2027 does not), and otherwise converting DAC reviews into a targeted response-to-reviewers when rerouting a rejected paper to ICCAD, DATE, ASP-DAC, or a journal.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - dac
   - author
@@ -18,14 +16,10 @@ examples:
   - Use dac author response for this task
   - Help me apply dac author response to my current project
 name_zh: "DAC 作者答复"
-description_ar: "استخدمه عند التعامل مع تغذية المراجعين الراجعة لمخطوطة بحثية في ACM/IEEE Design Automation Conference (DAC) — كتابة رد موجز يقدم الأدلة أولاً إذا أجرت دورة ما فترة استجابة للمؤلفين (DAC 2027 لا يفعل)، وإلا تحويل مراجعات DAC إلى استجابة موجهة للمراجعين عند إعادة توجيه ورقة مرفوضة إلى ICCAD أو DATE أو ASP-DAC أو مجلة."
 description_zh: "处理 DAC Research Manuscript 的审稿反馈：DAC 2027 没有作者答复期，只有从 11 月截稿直接到 3 月通知的评审流程；如果未来某届开设 response 窗口则写简短、以证据为先的 rebuttal，否则把审稿意见转化为转投 ICCAD、DATE、ASP-DAC 或期刊时的针对性回应。"
 examples_zh:
   - "DAC 没有 rebuttal 机会，审稿意见说基线不公平，我转投 ICCAD 时该怎么回应？"
   - "收到 DAC 拒稿后准备改投 DATE，帮我根据审稿意见整理修改说明"
-examples_ar:
-  - "استخدم رد مؤلفي DAC لهذه المهمة"
-  - "ساعدني في تطبيق رد مؤلفي DAC على مشروعي الحالي"
 ---
 
 # DAC Author Response

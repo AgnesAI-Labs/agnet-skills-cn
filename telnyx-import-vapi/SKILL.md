@@ -1,6 +1,5 @@
 ---
 name: "telnyx-import-vapi"
-name_ar: "استيراد مساعدي Vapi"
 description: >-
   Import Vapi voice assistants into Telnyx with all configurations — instructions, greeting, voice settings, tools, and call analysis. Supports selective import by assistant ID and covers all SDK languages.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - import
@@ -18,14 +16,10 @@ examples:
   - Use telnyx import vapi for this task
   - Help me apply telnyx import vapi to my current project
 name_zh: "Telnyx 导入 Vapi 语音助手"
-description_ar: "استورد مساعدي Vapi الصوتيين إلى Telnyx بجميع الإعدادات — التعليمات والتحية وإعدادات الصوت والأدوات وتحليل المكالمات. يدعم الاستيراد الانتقائي بمعرّف المساعد ويغطي جميع لغات SDK."
 description_zh: "把 Vapi 语音助手迁移到 Telnyx，导入指令、开场白、语音设置、工具和通话分析等全部配置，支持按助手 ID 选择性导入，覆盖各 SDK 语言。"
 examples_zh:
   - "按助手 ID 把 Vapi 里的两个语音助手导入 Telnyx"
   - "把 Vapi 语音助手的指令、开场白和通话分析配置完整迁到 Telnyx"
-examples_ar:
-  - "استخدم استيراد مساعدي Vapi لهذه المهمة"
-  - "ساعدني في تطبيق استيراد مساعدي Vapi على مشروعي الحالي"
 ---
 
 # Import Vapi Assistants into Telnyx

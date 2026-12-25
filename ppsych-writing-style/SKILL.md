@@ -1,6 +1,5 @@
 ---
 name: "ppsych-writing-style"
-name_ar: "أسلوب الكتابة لـ PoPS"
 description: >-
   Use when revising a Perspectives on Psychological Science (PoPS) piece for the PoPS voice — broad, provocative, accessible to psychologists outside the subfield, signposted, with a strong opening, a forward-looking close, an APA reference style, and a ≤200-word review-style abstract. Polishes prose and structure; it does not design the framework (ppsych-organizing-framework) or appraise evidence (ppsych-comprehensiveness-and-balance).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ppsych
   - style
@@ -17,14 +15,10 @@ examples:
   - Use ppsych writing style for this task
   - Help me apply ppsych writing style to my current project
 name_zh: "《Perspectives on Psychological Science》写作风格"
-description_ar: "يُستخدم عند تنقيح عمل في Perspectives on Psychological Science (PoPS) ليتّسم بصوت PoPS: واسع ومثير للتفكير وسهل الوصول لعلماء النفس خارج المجال الفرعي، مع إشارات إرشادية وافتتاحية قوية وخاتمة متطلعة إلى الأمام، ونمط مراجع APA، وملخص بأسلوب المراجعة لا يتجاوز 200 كلمة. يصقل النثر والبنية؛ ولا يصمّم الإطار (ppsych-organizing-framework) ولا يقيّم الأدلة (ppsych-comprehensiveness-and-balance)."
 description_zh: "把《Perspectives on Psychological Science》（PoPS）稿件打磨成该刊的视角文体：视野开阔、有观点、面向非本领域的心理学家也能读懂，段落有路标，开篇有力、结尾展望未来，采用 APA 参考文献格式和不超过 200 词的综述式摘要。只管行文与结构，不设计框架，也不评估证据。"
 examples_zh:
   - "帮我把这篇 PoPS 综述改得更像观点文章，开篇更有力、行文更照顾外领域读者"
   - "我的摘要写成了实证论文风格，帮我改成不超过 200 词的 Perspectives on Psychological Science 综述式摘要"
-examples_ar:
-  - "استخدم أسلوب الكتابة لـ PoPS لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب الكتابة لـ PoPS على مشروعي الحالي"
 ---
 
 # PoPS Writing Style — the Perspective Voice (ppsych-writing-style)

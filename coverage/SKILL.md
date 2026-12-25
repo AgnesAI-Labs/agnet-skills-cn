@@ -1,6 +1,5 @@
 ---
 name: coverage
-name_ar: "التغطية"
 description: >-
   Find what is not tested: map untested pages and flows and coverage gaps. Use
   whenever the user asks what needs tests, about missing tests or test coverage.
@@ -10,22 +9,17 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - coverage
 examples:
   - Use coverage for this task
   - Help me apply coverage to my current project
 name_zh: "测试覆盖率分析"
-description_ar: "اعثر على ما لا يُختبر: ارسم خريطة الصفحات والتدفقات غير المختبرة وفجوات التغطية. استخدمه كلما سأل المستخدم ماذا يحتاج اختبارات، أو عن اختبارات مفقودة أو تغطية الاختبار."
 description_zh: >-
   梳理应用所有可测试面，包括页面路由、组件、API 端点和用户流程，对照现有测试生成覆盖率矩阵，找出缺口并按优先级给出补测计划。
 examples_zh:
   - "看看我们这个项目还有哪些页面和 API 没被测试覆盖，列出缺口"
   - "帮我盘点一下现有测试，按优先级排一份还需要补的测试清单"
-examples_ar:
-  - "استخدم التغطية لهذه المهمة"
-  - "ساعدني في تطبيق التغطية على مشروعي الحالي"
 ---
 
 # Analyze Test Coverage Gaps

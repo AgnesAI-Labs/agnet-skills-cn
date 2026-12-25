@@ -1,6 +1,5 @@
 ---
 name: streamlit
-name_ar: "Streamlit"
 description: >-
   Streamlit is a Python framework that turns a script into an interactive web
   app. Use it to build data dashboards, ML model demos, chat interfaces and
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - dashboards
   - python
@@ -24,15 +22,11 @@ examples:
   - Use streamlit for this task
   - Help me apply streamlit to my current project
 name_zh: "Streamlit 数据应用"
-description_ar: "Streamlit إطار Python يحوّل سكربت إلى تطبيق ويب تفاعلي. استخدمه لبناء لوحات بيانات وعروض توضيحية لنماذج ML وواجهات دردشة وأدوات داخلية بـ Python خالصة بلا شيفرة واجهة أمامية. كلمات التفعيل: \"ابنِ تطبيق Streamlit\"، \"لوحة معلومات بـ Python\"، \"st.cache_data\"، \"streamlit run\"، \"انشر تطبيق Streamlit\"."
 description_zh: >-
   Streamlit 是把 Python 脚本变成交互式 Web 应用的框架，用纯 Python 快速构建数据仪表盘、机器学习模型演示、聊天界面和内部工具，无需写前端代码，并支持缓存、会话状态和多页面应用。
 examples_zh:
   - "帮我用 Streamlit 把这个 CSV 做成一个可筛选的数据仪表盘"
   - "用 Streamlit 写一个带历史记录的聊天机器人界面"
-examples_ar:
-  - "استخدم Streamlit لهذه المهمة"
-  - "ساعدني في تطبيق Streamlit على مشروعي الحالي"
 ---
 
 # Streamlit — Python Data Apps

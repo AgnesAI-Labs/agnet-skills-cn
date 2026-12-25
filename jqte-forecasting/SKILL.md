@@ -1,6 +1,5 @@
 ---
 name: "jqte-forecasting"
-name_ar: "التنبؤ في JQTE"
 description: >-
   Use when a 《数量经济技术经济研究》 (JQTE) manuscript makes a forecasting or prediction claim — macro forecasting, business-cycle / sentiment indices, mixed-frequency nowcasting, or model-based prediction. Enforces genuine out-of-sample evaluation (RMSE / MAE / directional accuracy / Diebold-Mariano), a proper benchmark, and a recursive / rolling design. The fastest desk-reject here is reporting in-sample fit only.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jqte
   - forecasting
@@ -17,14 +15,10 @@ examples:
   - Use jqte forecasting for this task
   - Help me apply jqte forecasting to my current project
 name_zh: "《数量经济技术经济研究》预测评估"
-description_ar: "استخدم هذه المهارة عندما تقدم مخطوطة 《数量经济技术经济研究》 (JQTE) ادعاءً بالتنبؤ أو التوقع — التنبؤ الكلي، ومؤشرات الدورة الاقتصادية أو المعنويات، والتنبؤ الآنّي بالتردد المختلط، أو التنبؤ القائم على النماذج. تفرض تقييماً حقيقياً خارج العينة (RMSE / MAE / الدقة الاتجاهية / Diebold-Mariano)، ومقارنة مرجعية مناسبة، وتصميماً تعاودياً أو متدرجاً. أسرع رفض مكتبي هنا هو الإبلاغ عن جودة الملاءمة داخل العينة فقط."
 description_zh: "审查《数量经济技术经济研究》稿件的预测声称：宏观预测、景气或情绪指标、混频 nowcasting 等必须有真正的样本外评估、合理基准和递归或滚动设计，报告 RMSE、方向准确率和 Diebold-Mariano 检验。只报样本内拟合是最常见的拒稿原因。"
 examples_zh:
   - "我的预测论文只报了样本内 R²，帮我补样本外评估和 DM 检验"
   - "帮我设计混频 nowcasting 的滚动窗口基准对比方案"
-examples_ar:
-  - "استخدم التنبؤ في JQTE لهذه المهمة"
-  - "ساعدني في تطبيق التنبؤ في JQTE على مشروعي الحالي"
 ---
 
 # 预测评估（jqte-forecasting）

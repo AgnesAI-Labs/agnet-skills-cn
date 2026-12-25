@@ -1,6 +1,5 @@
 ---
 name: "naacl-supplementary"
-name_ar: "المواد التكميلية في NAACL"
 description: >-
   Use when deciding what goes into the content pages, the uncounted sections, the appendix, and the optional uploads of a NAACL-bound ARR submission — allocating material by what reviewers are actually obliged to read, and keeping glossed language examples and long tables from starving the main argument.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - naacl
   - supplementary
@@ -17,14 +15,10 @@ examples:
   - Use naacl supplementary for this task
   - Help me apply naacl supplementary to my current project
 name_zh: "NAACL 补充材料"
-description_ar: "استخدمه عند تقرير ما يذهب إلى صفحات المحتوى والأقسام غير المحسوبة والملحق والتحميلات الاختيارية لتقديم ARR متوجه إلى NAACL — توزيع المواد حسب ما يُلزم المراجعون بقراءته فعلاً، ومنع أمثلة اللغة المشروحة والجداول الطويلة من تجويع الحجة الرئيسية."
 description_zh: "划分 NAACL 投稿中正文页、不计页数的章节、附录和可选上传附件的归属：按审稿人实际必须阅读的范围安排材料，避免带注释的语言例子和长表格挤占正文论证空间，并说明各层的审阅义务。"
 examples_zh:
   - "我的长表格和提示词放到正文还是附录？按 NAACL 的审稿约定帮我分配"
   - "附录里加了大量带注释的语言例子，怎么压缩才不掏空 NAACL 正文论证？"
-examples_ar:
-  - "استخدم المواد التكميلية في NAACL لهذه المهمة"
-  - "ساعدني في تطبيق المواد التكميلية في NAACL على مشروعي الحالي"
 ---
 
 # NAACL Supplementary

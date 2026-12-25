@@ -1,6 +1,5 @@
 ---
 name: "amann-writing-style"
-name_ar: "أسلوب الكتابة Annals"
 description: >-
   Use when revising an Academy of Management Annals (Annals) review for the house voice — authoritative, integrative, agenda-setting "reviews with an attitude," with a strong problem-first opening and a contribution-stating abstract. Polishes prose and structure; it does not design the framework (amann-organizing-framework) or run the submission preflight (amann-submission).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - amann
   - style
@@ -17,14 +15,10 @@ examples:
   - Use amann writing style for this task
   - Help me apply amann writing style to my current project
 name_zh: "《Academy of Management Annals》写作规范"
-description_ar: "يُستخدم عند مراجعة مراجعة Academy of Management Annals (Annals) لتحقيق الصوت الداخلي — «مراجعات بموقف» موثوقة وتكاملية وتضع الأجندة، بافتتاحية قوية تبدأ بالمشكلة وملخص يذكر الإسهام. يصقل النثر والبنية؛ ولا يصمّم الإطار (amann-organizing-framework) أو ينفّذ الفحص النهائي للتقديم (amann-submission)."
 description_zh: "按管理学会年鉴的「有态度的综述」文风打磨稿件，做到权威、整合、议题引领，开头直击领域问题、摘要直接陈述贡献，并调整结构与语气。"
 examples_zh:
   - "我的 Annals 综述草稿太平淡没有立场，帮我改成有议程设置感的文风"
   - "帮我把摘要从论文式的『我们发现』改成综述式的贡献陈述"
-examples_ar:
-  - "استخدم أسلوب الكتابة Annals لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب الكتابة Annals على مشروعي الحالي"
 ---
 
 # Annals Writing Style — "Reviews with an Attitude" (amann-writing-style)

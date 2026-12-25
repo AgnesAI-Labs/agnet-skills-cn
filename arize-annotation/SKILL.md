@@ -1,23 +1,17 @@
 ---
 name: arize-annotation
-name_ar: "التعليق التوضيحي في Arize"
 name_zh: "Arize 标注管理"
-description_ar: "ينشئ ويدير إعدادات التعليق التوضيحي (مخططات تسمية فئوية ومستمرة وحرة) وقوائم انتظار التعليق التوضيحي (تدفقات مراجعة بشرية) على Arize. يطبّق التعليقات البشرية على مجالات المشروع عبر Python SDK. يُستخدم عندما يذكر المستخدم إعداد التعليق أو قائمة انتظار التعليق أو مخطط التسمية أو التغذية الراجعة البشرية أو التعليق الجماعي على المجالات أو update_annotations أو قائمة انتظار وسم أو annotate record أو مراجعة بشرية."
 description: Creates and manages annotation configs (categorical, continuous, freeform label schemas) and annotation queues (human review workflows) on Arize. Applies human annotations to project spans via the Python SDK. Use when the user mentions annotation config, annotation queue, label schema, human feedback, bulk annotate spans, update_annotations, labeling queue, annotate record, or human review.
 description_zh: "在 Arize 上创建和管理标注配置（分类、连续、自由文本标签结构）与标注队列（人工评审流程），并通过 Python SDK 给项目 span 应用人工标注。需要人工评审或批量标注时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Create an annotation queue for human review"
   - "Bulk annotate these spans as good or bad"
 examples_zh:
   - "建一个人工评审的标注队列"
   - "把这些 span 批量标成好或坏"
-examples_ar:
-  - "أنشئ قائمة انتظار تعليق للمراجعة البشرية"
-  - "علّق جماعيًا على هذه المجالات كجيدة أو سيئة"
 author: arize
 version: 1.0
 tags:

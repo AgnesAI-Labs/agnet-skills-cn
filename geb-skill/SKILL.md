@@ -1,6 +1,5 @@
 ---
 name: geb-skill
-name_ar: "Geb لاختبار المتصفح"
 description: >-
   Generates Geb browser automation tests in Groovy with Spock integration.
   jQuery-like content DSL and page object pattern. Use when user mentions "Geb",
@@ -12,7 +11,6 @@ license: MIT
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 tags:
   - geb
   - skill
@@ -20,15 +18,11 @@ examples:
   - Use geb skill for this task
   - Help me apply geb skill to my current project
 name_zh: "Geb 浏览器自动化测试"
-description_ar: "يولّد اختبارات أتمتة المتصفح بإطار Geb بلغة Groovy مع تكامل Spock. لغة DSL شبيهة بـ jQuery للمحتوى ونمط كائنات الصفحة. يُستخدم عندما يذكر المستخدم «Geb» أو «Groovy test» أو «GebSpec» أو «Browser.drive». يُفعّل عند: «Geb» و«GebSpec» و«Groovy browser test» و«Browser.drive»."
 description_zh: >-
   用 Groovy 和 Spock 编写 Geb 浏览器自动化测试，采用类 jQuery 的内容 DSL 和页面对象模式，支持本地运行及 TestMu AI 云端执行。
 examples_zh:
   - "写一个 GebSpec 测试，验证用户登录后能跳转到个人主页"
   - "帮我给登录页建一个页面对象，并用 Gradle 配置 geb-spock 依赖"
-examples_ar:
-  - "استخدم Geb لاختبار المتصفح لهذه المهمة"
-  - "ساعدني في تطبيق Geb لاختبار المتصفح على مشروعي الحالي"
 ---
 
 # Geb Automation Skill

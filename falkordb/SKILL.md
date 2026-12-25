@@ -1,6 +1,5 @@
 ---
 name: falkordb
-name_ar: "قاعدة بيانات FalkorDB الرسومية"
 description: >-
   FalkorDB is a graph database that runs as a Redis module and answers
   openCypher queries. Use it to store knowledge graphs, agent memory or
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - falkordb
   - graph-database
@@ -25,15 +23,11 @@ examples:
   - Use falkordb for this task
   - Help me apply falkordb to my current project
 name_zh: "FalkorDB 图数据库"
-description_ar: "FalkorDB قاعدة بيانات رسومية تعمل كوحدة Redis وتجيب على استعلامات openCypher. استخدمها لتخزين الرسوم المعرفية أو ذاكرة الوكيل أو البيانات المترابطة ولتشغيل بحث التشابه المتجهي بجوار اجتياز الرسم. عبارات التشغيل - \"run FalkorDB\"، \"GRAPH.QUERY\"، \"store a knowledge graph in FalkorDB\"، \"falkordb Python client\"، \"vector index on graph nodes\"، \"graph database on Redis\"، \"Cypher in Docker\"."
 description_zh: >-
   使用运行在 Redis 上的 FalkorDB 图数据库执行 openCypher 查询，存储知识图谱或智能体记忆，并在图遍历旁做向量相似度检索。
 examples_zh:
   - "用 FalkorDB 建一个供应链知识图谱，写几条 openCypher 查询"
   - "把文档切片和向量嵌入存进 FalkorDB，做 GraphRAG 混合检索"
-examples_ar:
-  - "استخدم قاعدة بيانات FalkorDB الرسومية لهذه المهمة"
-  - "ساعدني في تطبيق قاعدة بيانات FalkorDB الرسومية على مشروعي الحالي"
 ---
 
 # FalkorDB — a Redis-module graph database with Cypher and vector search

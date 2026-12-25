@@ -1,6 +1,5 @@
 ---
 name: "ijcai-writing-style"
-name_ar: "أسلوب كتابة IJCAI"
 description: >-
   Use when revising an IJCAI or IJCAI-ECAI paper for broad AI significance, 7-page-body compression, self-contained exposition, double-blind wording, optional ethics discussion, reproducibility clarity, and policy-safe use of LLM editing.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ijcai
   - style
@@ -17,14 +15,10 @@ examples:
   - Use ijcai writing style for this task
   - Help me apply ijcai writing style to my current project
 name_zh: "IJCAI 写作风格"
-description_ar: "استخدمه عند مراجعة ورقة IJCAI أو IJCAI-ECAI لأهمية الذكاء الاصطناعي الواسعة، وضغط متن 7 صفحات، والعرض القائم بذاته، وصياغة مزدوجة التعمية، ومناقشة الأخلاقيات الاختيارية، ووضوح قابلية الاستنساخ، والاستخدام الآمن للسياسة في تحرير LLM."
 description_zh: "按 IJCAI、IJCAI-ECAI 的要求改写论文：突出面向广义 AI 社区的重要性、在 7 页正文内自包含地讲清贡献、使用双盲措辞、适当讨论伦理与复现性，并合规使用 LLM 润色。"
 examples_zh:
   - "帮我把 IJCAI 论文压到 7 页正文内，同时第一页就能看出广受关注的重要性"
   - "我的论文补充材料承担了太多论证，怎么按 IJCAI 的要求改成正文自包含？"
-examples_ar:
-  - "استخدم أسلوب كتابة IJCAI لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب كتابة IJCAI على مشروعي الحالي"
 ---
 
 # IJCAI Writing Style

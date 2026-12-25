@@ -1,23 +1,17 @@
 ---
 name: md-to-docx
-name_ar: "Markdown إلى Word"
 name_zh: "Markdown 转 Word"
-description_ar: "حوّل ملفات Markdown إلى مستندات Word (.docx) منسقة احترافيًا بصور PNG مضمّنة — JavaScript خالص، دون حاجة لأدوات خارجية"
 description: Convert Markdown files to professionally formatted Word (.docx) documents with embedded PNG images — pure JavaScript, no external tools required
 description_zh: "把 Markdown 转成排版规范、内嵌 PNG 图片的 Word（.docx）文档：纯 JavaScript（docx + marked），无需 Pandoc、LibreOffice 或任何本地二进制。要把 md 交付成 Word 文档时使用。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 examples:
   - "Convert this markdown to a Word document"
   - "Keep the images embedded in the docx"
 examples_zh:
   - "把这份 markdown 转成 Word 文档"
   - "让 docx 里的图片保持内嵌"
-examples_ar:
-  - "حوّل هذا Markdown إلى مستند Word"
-  - "احتفظ بالصور مضمّنة في ملف docx"
 author: GitHub
 version: 1.0.0
 tags:

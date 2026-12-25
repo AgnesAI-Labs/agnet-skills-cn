@@ -1,6 +1,5 @@
 ---
 name: "facct-supplementary"
-name_ar: "ملاحق FAccT"
 description: >-
   Use when deciding what belongs in an ACM FAccT paper body versus its endmatter statements, appendices, and supplementary material — the 14-page acmart budget, the extra endmatter page for ethics/adverse-impacts statements, the rule that decision-critical evidence stays in the reviewed pages, mutually-anonymous supplementary material, and how to split an interdisciplinary paper between body, endmatter, and artifact.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - facct
   - supplementary
@@ -17,14 +15,10 @@ examples:
   - Use facct supplementary for this task
   - Help me apply facct supplementary to my current project
 name_zh: "FAccT 补充材料"
-description_ar: "استخدم عند تحديد ما يخص متن ورقة ACM FAccT وما يخص بيانات خاتمتها وملاحقها وموادها التكميلية — ميزانية 14 صفحة في acmart، والصفحة الإضافية للخاتمة الخاصة ببيانات الأخلاقيات/الآثار الضارة، وقاعدة بقاء الأدلة الحاسمة للقرار ضمن الصفحات المراجَعة، والمواد التكميلية المجهولة متبادلاً، وكيفية تقسيم ورقة متعددة التخصصات بين المتن والخاتمة والدليل."
 description_zh: "决定 FAccT 论文正文与尾注声明、附录及补充材料的划分：14 页 acmart 预算加额外一页尾注、伦理与不利影响声明有独立匿名规则，决定性的证据必须留在评审页面内。"
 examples_zh:
   - "FAccT 的 14 页装不下附录，哪些该放尾注哪些该放补充材料？"
   - "FAccT 的 Ethical Considerations 放在正文还是尾注页？"
-examples_ar:
-  - "استخدم ملاحق FAccT لهذه المهمة"
-  - "ساعدني في تطبيق ملاحق FAccT على مشروعي الحالي"
 ---
 
 # FAccT Supplementary

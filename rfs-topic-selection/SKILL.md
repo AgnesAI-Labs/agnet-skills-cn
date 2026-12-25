@@ -1,6 +1,5 @@
 ---
 name: "rfs-topic-selection"
-name_ar: "اختيار موضوع RFS"
 description: >-
   Use when the research question or contribution is the bottleneck for a The Review of Financial Studies (RFS) manuscript. Pressure-tests novelty-plus-rigor fit and drafts the contribution claim; does NOT design the empirics or position the literature in detail.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - rfs
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use rfs topic selection for this task
   - Help me apply rfs topic selection to my current project
 name_zh: "《The Review of Financial Studies》选题定位"
-description_ar: "استخدمه عندما يكون السؤال البحثي أو المساهمة عنق الزجاجة في مخطوطة لمجلة The Review of Financial Studies (RFS). يختبر ملاءمة الجِدّة مع الصرامة ويصوغ ادعاء المساهمة؛ ولا يصمم التجريب ولا يحدد موقع الأدبيات بالتفصيل."
 description_zh: "检验《The Review of Financial Studies》（RFS）选题的新颖性与严谨性是否双达标，把模糊的想法凝练成可以写在一句话里的贡献主张，判断是否够格而非投领域刊。"
 examples_zh:
   - "这个选题是不是太增量了，够不够投 RFS？"
   - "帮我提炼这篇 RFS 论文的核心贡献，现在只有数据和方法没有新问题"
-examples_ar:
-  - "استخدم اختيار موضوع RFS لهذه المهمة"
-  - "ساعدني في تطبيق اختيار موضوع RFS على مشروعي الحالي"
 ---
 
 # Topic Selection & Novelty Fit (rfs-topic-selection)

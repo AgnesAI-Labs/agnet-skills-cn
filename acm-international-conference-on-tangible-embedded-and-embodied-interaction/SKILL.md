@@ -1,6 +1,5 @@
 ---
 name: "acm-international-conference-on-tangible-embedded-and-embodied-interaction"
-name_ar: "مؤتمر TEI للتفاعل الملموس والمجسّد"
 description: >-
   Use when targeting ACM International Conference on Tangible, Embedded, and Embodied Interaction (TEI) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for tangible interaction.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - acm
   - international
@@ -22,14 +20,10 @@ examples:
   - Use acm international conference on tangible embedded and embodied interaction for this task
   - Help me apply acm international conference on tangible embedded and embodied interaction to my current project
 name_zh: "ACM TEI 会议匹配"
-description_ar: "يُستخدم عند استهداف ACM International Conference on Tangible, Embedded, and Embodied Interaction (TEI) أو تقرير مدى ملاءمة مخطوطة علوم حاسوب لهذا المحفل. يضبط ملاءمة المؤتمر، والتأطير، وعتبة الأدلة، وفحوص دورة التقديم، وموقف الرد، ومخاطر الرفض السريع (desk-reject) للتفاعل الملموس."
 description_zh: "实体界面、具身交互、制造材料、传感器与体验设计论文的 ACM TEI 适配评估：强调实体制品与交互证据不可分割，并给出贡献定位、投稿周期检查、审稿回复策略与桌拒风险。"
 examples_zh:
   - "我这篇可触摸交互装置的设计研究适合投 TEI 吗？"
   - "帮我按 TEI 的要求把这篇实体交互论文的制品制作和用户体验证据写清楚"
-examples_ar:
-  - "استخدم مؤتمر TEI للتفاعل الملموس والمجسّد لهذه المهمة"
-  - "ساعدني في تطبيق مؤتمر TEI للتفاعل الملموس والمجسّد على مشروعي الحالي"
 ---
 
 # ACM International Conference on Tangible, Embedded, and Embodied Interaction (TEI)

@@ -1,6 +1,5 @@
 ---
 name: datalad
-name_ar: "DataLad"
 description: >-
   Retrieves, versions, and publishes scientific datasets with DataLad and
   git-annex, and captures computational provenance with datalad run, rerun, and
@@ -17,22 +16,17 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - datalad
 examples:
   - Use datalad for this task
   - Help me apply datalad to my current project
 name_zh: "DataLad 数据管理"
-description_ar: "يسترجع ويصدر إصدارات وينشر مجموعات البيانات العلمية باستخدام DataLad وgit-annex، ويلتقط مصدر الحساب باستخدام datalad run وrerun وcontainers-run. استخدمه عند استنساخ أو جلب بيانات من OpenNeuro أو DANDI أو datasets.datalad.org أو أي مجموعة بيانات DataLad؛ أو عندما يُقرأ ملف في مجموعة بيانات كرابط رمزي مكسور أو مؤشر صغير بدلاً من بيانات حقيقية؛ أو عندما يحتاج تحليل إلى سجل مقروء آلياً لكيفية إنتاج كل مخرج ليُعاد تنفيذه؛ أو عند نشر مجموعة بيانات إلى أشقاء مثل مستودع GitHub زائد تخزين بعيد. استخدمه أيضاً للاختيار بين DataLad وGit العادي لمستودع يحمل بيانات."
 description_zh: >-
   用 DataLad 和 git-annex 获取、版本管理和发布科研数据集，从 OpenNeuro、DANDI 等克隆数据，用 datalad run 记录计算来源以便复现，并处理指针文件、子数据集和存储发布。
 examples_zh:
   - "用 DataLad 克隆 OpenNeuro 上的这个数据集，并检查哪些文件只是指针"
   - "用 datalad run 重新跑一遍分析流程，记录每个输出是怎么生成的"
-examples_ar:
-  - "استخدم DataLad لهذه المهمة"
-  - "ساعدني في تطبيق DataLad على مشروعي الحالي"
 ---
 
 # DataLad

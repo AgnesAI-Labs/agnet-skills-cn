@@ -1,23 +1,17 @@
 ---
 name: rust-testing
-name_ar: "اختبار Rust"
 name_zh: "Rust 测试模式"
-description_ar: "أنماط اختبار Rust بما في ذلك اختبارات الوحدات والتكامل والاختبار غير المتزامن والاختبار القائم على الخصائص والمحاكاة والتغطية. يتبع منهجية TDD."
 description: Rust testing patterns including unit tests, integration tests, async testing, property-based testing, mocking, and coverage. Follows TDD methodology.
 description_zh: "Rust 测试模式：单元测试、集成测试、异步测试、属性测试、Mock 与覆盖率，遵循 TDD 方法论。写 Rust 测试时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Write integration tests for this module"
   - "Add property-based tests here"
 examples_zh:
   - "给这个模块写集成测试"
   - "补几个属性测试"
-examples_ar:
-  - "كتابة اختبارات تكامل لهذه الوحدة"
-  - "إضافة اختبارات قائمة على الخصائص هنا"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

@@ -1,6 +1,5 @@
 ---
 name: "configuring-pfsense-firewall-rules"
-name_ar: "تهيئة قواعد جدار pfSense"
 description: >-
   'Configures pfSense firewall rules, NAT policies, IPsec/OpenVPN tunnels, and traffic shaping to enforce network segmentation and control traffic between zones such as DMZ, internal, guest, and IoT. Use when deploying a pfSense perimeter or internal firewall, setting up port-forwarding NAT, configuring site-to-site or remote-access VPNs, or applying QoS/bandwidth policies. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - pfsense
   - firewall
@@ -18,14 +16,10 @@ examples:
   - Use configuring pfsense firewall rules for this task
   - Help me apply configuring pfsense firewall rules to my current project
 name_zh: "pfSense 防火墙规则配置"
-description_ar: "يكوّن قواعد جدار pfSense وسياسات NAT وأنفاق IPsec/OpenVPN وتشكيل حركة المرور لفرض تقسيم الشبكة والتحكم في المرور بين مناطق مثل DMZ والداخلية والضيوف وإنترنت الأشياء. استخدمه عند نشر جدار pfSense محيطي أو داخلي، أو إعداد NAT لتحويل المنافذ، أو تكوين VPN موقع-لموقع أو للوصول عن بعد، أو تطبيق سياسات QoS/عرض النطاق."
 description_zh: "配置 pfSense 防火墙规则、NAT 策略、IPsec/OpenVPN 隧道和流量整形，在 DMZ、内网、访客和 IoT 等区域间执行分段与访问控制，支持端口转发、站点到站点 VPN 及 QoS 策略。"
 examples_zh:
   - "帮我在 pfSense 上给 DMZ、内网和访客 VLAN 配访问规则和端口转发 NAT"
   - "搭一条总部到分部的 IPsec 站点到站点 VPN，并给 VoIP 流量配 QoS 限速"
-examples_ar:
-  - "استخدم تهيئة قواعد جدار pfSense لهذه المهمة"
-  - "ساعدني في تطبيق تهيئة قواعد جدار pfSense على مشروعي الحالي"
 ---
 # Configuring pfSense Firewall Rules
 

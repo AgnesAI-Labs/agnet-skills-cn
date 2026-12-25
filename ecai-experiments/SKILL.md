@@ -1,6 +1,5 @@
 ---
 name: "ecai-experiments"
-name_ar: "تجارب ECAI"
 description: >-
   Use when designing or auditing the evidence in an ECAI paper — choosing proof versus experiment by claim shape across ECAI's breadth (theory/KR, planning/search, ML, multi-agent, applied), fair baselines, seeds and spread, honest ablations, and provenance, all supporting a claim inside a 7-page body.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ecai
   - experiments
@@ -17,14 +15,10 @@ examples:
   - Use ecai experiments for this task
   - Help me apply ecai experiments to my current project
 name_zh: "ECAI 实验设计"
-description_ar: "استخدمها عند تصميم أو تدقيق الأدلة في ورقة ECAI — اختيار البرهان مقابل التجربة بحسب شكل الادعاء عبر اتساع ECAI (النظرية/KR، والتخطيط/البحث، وML، والوكلاء المتعددون، والتطبيق)، وخطوط أساس عادلة، والبذور والتباين، والاستئصال الصادق، والأصل، وكلها تدعم ادعاءً داخل متن من 7 صفحات."
 description_zh: "设计和审查 ECAI 论文的证据：按理论/KR、规划与搜索、机器学习、多智能体或应用等不同主张形态选择证明或实验，确保基线公平、随机种子与方差报告、消融诚实且结果可溯源，并全部装进 7 页正文。"
 examples_zh:
   - "帮我审查这篇 ECAI 投稿的实验：证明和实验部分跟论文主张匹配吗？"
   - "我的 ECAI 论文只有 7 页，实验部分该保留哪些基线、随机种子和消融？"
-examples_ar:
-  - "استخدم تجارب ECAI لهذه المهمة"
-  - "ساعدني في تطبيق تجارب ECAI على مشروعي الحالي"
 ---
 
 # ECAI Experiments

@@ -1,6 +1,5 @@
 ---
 name: "research-and-development-management"
-name_ar: "Research and Development Management"
 description: >-
   Use when targeting 《研究与发展管理》(R&D Management — 复旦大学主办的研发/创新管理双月刊, 三审三校) or deciding whether a Chinese R&D/innovation-management manuscript fits this venue. Encodes the journal's fit, framing, abstract/footnote house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - research
   - development
@@ -18,14 +16,10 @@ examples:
   - Use research and development management for this task
   - Help me apply research and development management to my current project
 name_zh: "《研究与发展管理》期刊匹配"
-description_ar: "يُستخدم عند الاستهداف بمجلة Research and Development Management (مجلة فصلية لإدارة البحث والتطوير والابتكار تنشرها جامعة فودان، بثلاث مراجعات وثلاث تدقيقات) أو عند تقرير ما إذا كانت مخطوطة صينية لإدارة البحث والتطوير/الابتكار تناسب هذه الدورية. يرمّز ملاءمة الدورية، والتأطير، وأسلوب الملخص/الحواشي، والفحص الرسمي لإعادة التقديم، واستدلالات الرفض المكتبي."
 description_zh: "对接《研究与发展管理》（复旦大学主办的研发与创新管理双月刊）：判断稿件是否契合企业研发、开放式创新、知识管理、创新网络、产学研合作、技术转移或数字化研发等方向，并说明 200 字以上中文摘要、当页脚注、5000 字篇幅和三审三校等要求。"
 examples_zh:
   - "这篇企业开放式创新的稿子适不适合投《研究与发展管理》？"
   - "按《研究与发展管理》要求把中文摘要补到 200 字以上并加上中图分类号"
-examples_ar:
-  - "استخدم Research and Development Management لهذه المهمة"
-  - "ساعدني في تطبيق Research and Development Management على مشروعي الحالي"
 ---
 
 # 《研究与发展管理》投稿（research-and-development-management）

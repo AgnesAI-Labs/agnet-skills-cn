@@ -1,6 +1,5 @@
 ---
 name: security-requirement-extraction
-name_ar: "استخراج متطلبات الأمان"
 description: >-
   Derive security requirements from threat models and business context. Use when
   translating threats into actionable requirements, creating security user
@@ -11,7 +10,6 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - security
   - requirement
@@ -20,15 +18,11 @@ examples:
   - Use security requirement extraction for this task
   - Help me apply security requirement extraction to my current project
 name_zh: "安全需求提取"
-description_ar: "يستنبط متطلبات الأمان من نماذج التهديد وسياق العمل. يُستخدم عند تحويل التهديدات إلى متطلبات قابلة للتنفيذ أو إنشاء قصص مستخدم أمنية أو بناء حالات اختبار أمنية."
 description_zh: >-
   把威胁模型和业务背景转化为可执行的安全需求，生成安全用户故事、验收标准和测试用例，并映射到合规框架。
 examples_zh:
   - "根据这份威胁模型，提炼出对应的安全需求和可验证的验收标准"
   - "帮我把这些安全控制点写成用户故事，并补充对应的测试用例"
-examples_ar:
-  - "استخدم استخراج متطلبات الأمان لهذه المهمة"
-  - "ساعدني في تطبيق استخراج متطلبات الأمان على مشروعي الحالي"
 ---
 
 # Security Requirement Extraction

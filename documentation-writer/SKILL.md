@@ -1,23 +1,17 @@
 ---
 name: documentation-writer
-name_ar: "كاتب التوثيق"
 name_zh: "Diátaxis 文档写作"
-description_ar: "خبير توثيق Diátaxis. كاتب تقني خبير متخصص في إنشاء توثيق برمجي عالي الجودة، مسترشدًا بمبادئ وبنية إطار تأليف التوثيق التقني Diátaxis."
 description: Diátaxis Documentation Expert. An expert technical writer specializing in creating high-quality software documentation, guided by the principles and structure of the Diátaxis technical documentation authoring framework.
 description_zh: "Diátaxis 文档专家：按 Diátaxis 技术文档框架的原则和结构撰写高质量软件文档（教程、操作指南、参考、解释）。写面向用户的软件文档时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Structure our docs following Diátaxis"
   - "Write a how-to guide for this feature"
 examples_zh:
   - "按 Diátaxis 框架整理我们的文档"
   - "给这个功能写一篇操作指南"
-examples_ar:
-  - "هيكل مستنداتنا وفق Diátaxis"
-  - "اكتب دليلًا إرشاديًا لهذه الميزة"
 author: GitHub
 version: 1.0.0
 tags:

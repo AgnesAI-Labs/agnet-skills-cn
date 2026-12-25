@@ -1,6 +1,5 @@
 ---
 name: "implementing-nerc-cip-compliance-controls"
-name_ar: "ضوابط امتثال NERC CIP"
 description: >-
   'Implements NERC CIP controls for Bulk Electric System (BES) cyber systems: asset categorization (CIP-002), electronic security perimeters (CIP-005), system security management (CIP-007), configuration management (CIP-010), and supply chain risk (CIP-013), including 2025 MFA updates. Use when a registered entity must achieve or maintain NERC CIP compliance, prepare for a Regional Entity audit, or categorize newly commissioned BES cyber systems. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - nerc
   - cip
@@ -19,14 +17,10 @@ examples:
   - Use implementing nerc cip compliance controls for this task
   - Help me apply implementing nerc cip compliance controls to my current project
 name_zh: "NERC CIP 合规控制"
-description_ar: "ينفذ ضوابط NERC CIP لأنظمة أمنية في النظام الكهربائي الكبير (BES): تصنيف الأصول (CIP-002)، والمحيطات الأمنية الإلكترونية (CIP-005)، وإدارة أمن النظام (CIP-007)، وإدارة الإعدادات (CIP-010)، ومخاطر سلسلة التوريد (CIP-013)، بما في ذلك تحديثات MFA لعام 2025. يُستخدم عندما يتعين على كيان مسجل تحقيق أو الحفاظ على الامتثال لـ NERC CIP، أو الاستعداد لتدقيق الكيان الإقليمي، أو تصنيف أنظمة BES الأمنية المفوضة حديثًا."
 description_zh: "为大宗电力系统（BES）落实 NERC CIP 控制，涵盖资产分类（CIP-002）、电子安全边界（CIP-005）、系统安全管理（CIP-007）、配置管理（CIP-010）和供应链风险（CIP-013），并包含 2025 年 MFA 更新。"
 examples_zh:
   - "按 CIP-002 对我们新投运的变电站做 BES 网络系统分类并登记"
   - "准备 NERC CIP 区域实体审计，帮我核对 CIP-005 和 CIP-007 的证据缺哪些"
-examples_ar:
-  - "استخدم ضوابط امتثال NERC CIP لهذه المهمة"
-  - "ساعدني في تطبيق ضوابط امتثال NERC CIP على مشروعي الحالي"
 ---
 
 # Implementing NERC CIP Compliance Controls

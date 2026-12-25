@@ -1,6 +1,5 @@
 ---
 name: "journal-of-the-academy-of-marketing-science"
-name_ar: "دليل التقديم إلى مجلة أكاديمية علوم التسويق (JAMS)"
 description: >-
   Use when targeting Journal of the Academy of Marketing Science (JAMS) or deciding whether a marketing manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - academy
@@ -19,14 +17,10 @@ examples:
   - Use journal of the academy of marketing science for this task
   - Help me apply journal of the academy of marketing science to my current project
 name_zh: "《Journal of the Academy of Marketing Science》期刊匹配"
-description_ar: "استخدم هذه المهارة عند استهداف مجلة أكاديمية علوم التسويق (JAMS) أو عند تحديد ما إذا كانت مخطوطة في التسويق تناسب هذه المجلة. تضمّن ملاءمة المجلة، وصياغة الإطار، ومعيار المنهج والأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، ومبادئ الرفض المكتبي."
 description_zh: "评估营销稿件是否适合 Academy of Marketing Science 会刊 JAMS，该刊在营销战略、B2B 与关系营销方面见长，要求理论扎实且有可推广的管理启示，帮助判断选题与框定并完成投稿前复核。"
 examples_zh:
   - "这篇 B2B 关系营销的稿子适合投 JAMS 吗？"
   - "投 Journal of the Academy of Marketing Science 前检查理论贡献和管理启示"
-examples_ar:
-  - "استخدم دليل التقديم إلى مجلة أكاديمية علوم التسويق (JAMS) لهذه المهمة"
-  - "ساعدني في تطبيق دليل التقديم إلى مجلة أكاديمية علوم التسويق (JAMS) على مشروعي الحالي"
 ---
 
 # Journal of the Academy of Marketing Science (journal-of-the-academy-of-marketing-science)

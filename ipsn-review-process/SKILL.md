@@ -1,6 +1,5 @@
 ---
 name: "ipsn-review-process"
-name_ar: "عملية مراجعة IPSN"
 description: >-
   Use when reasoning about how an IPSN-lineage submission is evaluated, covering double-blind review, the per-track (IP / SPOTS) program committees, the rebuttal, Best Paper and Best Research Artifact judging, and how IPSN's process differs from SenSys's revision model, OpenReview venues, and CPS-IoT Week neighbors.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ipsn
   - review
@@ -18,14 +16,10 @@ examples:
   - Use ipsn review process for this task
   - Help me apply ipsn review process to my current project
 name_zh: "IPSN 审稿流程"
-description_ar: "استخدم عند التفكير في كيفية تقييم تقديم من سلالة IPSN، بما يغطي المراجعة المزدوجة التعمية، ولجان البرنامج لكل مسار (IP / SPOTS)، والرد، وتحكيم أفضل ورقة وأفضل مخرج بحثي، وكيف تختلف عملية IPSN عن نموذج التنقيح في SenSys ومنابر OpenReview وجيران CPS-IoT Week."
 description_zh: "解释 IPSN 的评审机制：双盲审稿、按 IP 与 SPOTS 分赛道的程序委员会、反驳环节、最佳论文与最佳研究产物奖的评审方式，以及它和 SenSys 修订模式、OpenReview 场所和 CPS-IoT Week 周边会议的区别。"
 examples_zh:
   - "IPSN 审稿是双盲单轮还是像期刊那样可以修改后再交？帮我理清楚"
   - "IPSN 的 IP 和 SPOTS 两个赛道分别由谁审稿、决定怎么做出？"
-examples_ar:
-  - "استخدم عملية مراجعة IPSN لهذه المهمة"
-  - "ساعدني في تطبيق عملية مراجعة IPSN على مشروعي الحالي"
 ---
 
 # IPSN Review Process

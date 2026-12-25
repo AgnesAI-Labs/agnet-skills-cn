@@ -1,6 +1,5 @@
 ---
 name: "cjms-tables-figures"
-name_ar: "جداول ورسوم CJMS"
 description: >-
   Use when preparing tables, figures, formulas and pseudocode exhibits for a 《中国管理科学》 (Chinese Journal of Management Science) manuscript — three-line tables, equation-editor formulas with unified numbering, algorithm boxes, and convergence/sensitivity plots. Formats exhibits; the analysis behind them belongs to earlier skills.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cjms
   - tables
@@ -18,14 +16,10 @@ examples:
   - Use cjms tables figures for this task
   - Help me apply cjms tables figures to my current project
 name_zh: "《中国管理科学》图表规范"
-description_ar: "تُستخدم عند إعداد الجداول والرسوم والصيغ ومعروضات الشيفرة الزائفة لمخطوطة 《中国管理科学》(Chinese Journal of Management Science) — جداول ثلاثية الخطوط، وصيغ في محرر المعادلات بترقيم موحد، ومربعات خوارزميات، ورسوم تقارب/حساسية. ينسّق المعروضات؛ والتحليل وراءها ينتمي إلى المهارات السابقة."
 description_zh: "规范《中国管理科学》稿件中的图表、公式和算法框：三线表、最优值加粗、均值方差报告、用公式编译器排印并统一编号的公式、Algorithm 算法框，以及收敛图和敏感性图的清晰排版。"
 examples_zh:
   - "帮我把这篇中国管理科学稿件的表格改成三线表，公式统一编号并用公式编辑器排印"
   - "我的收敛图和敏感性图挤在一起，帮我按期刊规范重新设计图件"
-examples_ar:
-  - "استخدم جداول ورسوم CJMS لهذه المهمة"
-  - "ساعدني في تطبيق جداول ورسوم CJMS على مشروعي الحالي"
 ---
 
 # 图表与公式规范（cjms-tables-figures）

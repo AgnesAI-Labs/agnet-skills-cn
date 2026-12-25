@@ -1,6 +1,5 @@
 ---
 name: inventory-reorder-planner
-name_ar: "مخطط إعادة طلب المخزون"
 description: >-
   Turn sales history and current stock counts into reorder points, order
   quantities, and a this-week purchase list -- so a product business stops
@@ -12,7 +11,6 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - inventory
   - reorder
@@ -21,15 +19,11 @@ examples:
   - Use inventory reorder planner for this task
   - Help me apply inventory reorder planner to my current project
 name_zh: "库存补货规划"
-description_ar: "يحول سجل المبيعات وأعداد المخزون الحالية إلى نقاط إعادة طلب وكميات طلب وقائمة شراء لهذا الأسبوع — حتى تتوقف أعمال المنتجات عن نفاد المنتجات الرابحة وعن تجميد النقد في المنتجات الخاسرة. يتعامل مع الموسمية ومهل الموردين وتنظيف المخزون الراكد."
 description_zh: >-
   根据销售历史和当前库存计算各 SKU 的补货点、订货量和本周采购清单，处理季节性、供应商交期和滞销库存清理。
 examples_zh:
   - "根据上季度销售数据算出下周该补哪些货"
   - "帮我分析库存里哪些 SKU 积压需要清仓"
-examples_ar:
-  - "استخدم مخطط إعادة طلب المخزون لهذه المهمة"
-  - "ساعدني في تطبيق مخطط إعادة طلب المخزون على مشروعي الحالي"
 ---
 
 # Inventory Reorder Planner

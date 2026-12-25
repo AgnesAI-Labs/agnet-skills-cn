@@ -1,6 +1,5 @@
 ---
 name: "poq-writing-style"
-name_ar: "أسلوب الكتابة لمجلة POQ"
 description: >-
   Use when drafting or polishing a Public Opinion Quarterly (POQ) manuscript so it reads for a public-opinion and survey-methodology audience and fits the type caps (Original Article ≤ 6,500 words of text and notes; Research Note < 3,000; Polls in Context ≤ 2,500). POQ word counts cover text and notes but exclude figures, tables, references, and appendices. Tightens prose and format; it does not invent content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - poq
   - style
@@ -17,14 +15,10 @@ examples:
   - Use poq writing style for this task
   - Help me apply poq writing style to my current project
 name_zh: "《Public Opinion Quarterly》写作风格"
-description_ar: "استخدمها عند صياغة أو تنقيح مخطوطة Public Opinion Quarterly (POQ) بحيث تُقرأ لجمهور الرأي العام ومنهجية المسح وتناسب حدود الأنواع (Original Article ≤ 6,500 كلمة من النص والحواشي؛ Research Note < 3,000؛ Polls in Context ≤ 2,500). عدّ الكلمات في POQ يشمل النص والحواشي ويستبعد الأشكال والجداول والمراجع والملاحق. تضبط النثر والصيغة؛ ولا تختلق المحتوى."
 description_zh: "按《Public Opinion Quarterly》（POQ）的读者和字数规范打磨稿件：Original Article 6,500 词、Research Note 3,000 词、Polls in Context 2,500 词（均含正文与注释），图表、参考文献和附录不计入，措辞需让舆论学者和方法学者都读得懂。"
 examples_zh:
   - "我的 POQ 原创论文超过 6,500 词了，帮我在保留论证下压缩"
   - "帮我把 POQ 稿件改得既能让舆论学者也能让调查方法学者读懂"
-examples_ar:
-  - "استخدم أسلوب الكتابة لمجلة POQ لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب الكتابة لمجلة POQ على مشروعي الحالي"
 ---
 
 # Writing Style (poq-writing-style)

@@ -1,6 +1,5 @@
 ---
 name: "cpa-rebuttal"
-name_ar: "الرد على المراجعين في CPA"
 description: >-
   Use when responding to reviewer reports for a 《中国行政管理》 revision. Produces the point-by-point response letter and aligned manuscript edits, with special attention to theory-frame and method-fit comments common at PA journals. 本技能服务于《中国行政管理》(Chinese Public Administration, CPA)。
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cpa
   - rebuttal
@@ -17,14 +15,10 @@ examples:
   - Use cpa rebuttal for this task
   - Help me apply cpa rebuttal to my current project
 name_zh: "《中国行政管理》审稿回复"
-description_ar: "استخدمه عند الرد على تقارير المراجعين لمراجعة في 《中国行政管理》. ينتج خطاب الرد نقطة بنقطة وتعديلات المخطوطة المتوافقة، مع اهتمام خاص بتعليقات الإطار النظري وملاءمة المنهج الشائعة في مجلات الإدارة العامة. هذه المهارة تخدم 《中国行政管理》(Chinese Public Administration, CPA)."
 description_zh: "针对《中国行政管理》的修改或外审意见写逐条回复信并同步修订正文，坚持先改正文再写回复，重点回应公共管理期刊常见的理论框架与方法匹配质疑，并标注修订位置。"
 examples_zh:
   - "收到《中国行政管理》的外审意见，帮我写逐条修改回复"
   - "审稿人质疑我的理论框架，帮我起草礼貌又有依据的答复"
-examples_ar:
-  - "استخدم الرد على المراجعين في CPA لهذه المهمة"
-  - "ساعدني في تطبيق الرد على المراجعين في CPA على مشروعي الحالي"
 ---
 
 # 修改回复（cpa-rebuttal）

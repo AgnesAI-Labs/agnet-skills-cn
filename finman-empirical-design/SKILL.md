@@ -1,6 +1,5 @@
 ---
 name: "finman-empirical-design"
-name_ar: "التصميم التجريبي (Financial Management)"
 description: >-
   Use when the sample construction, variable measurement, panel structure, or inference of a Financial Management (FM) manuscript is fragile — before identification can be trusted or exhibits finalized. Hardens the data layer; it does not establish the causal claim (finman-identification) or run robustness (finman-robustness).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - finman
   - empirical
@@ -18,14 +16,10 @@ examples:
   - Use finman empirical design for this task
   - Help me apply finman empirical design to my current project
 name_zh: "《Financial Management》实证设计"
-description_ar: "يُستخدم عندما يكون بناء العينة أو قياس المتغيرات أو هيكل البيانات اللوحية أو الاستدلال في مخطوطة Financial Management (FM) هشًا — قبل الوثوق بالتحديد السببي أو إنهاء الأشكال. يقوّي طبقة البيانات؛ ولا يثبت الادعاء السببي (finman-identification) ولا ينفذ فحوص المتانة (finman-robustness)."
 description_zh: "加固 Financial Management 稿件的实证数据层，检查 CRSP、Compustat 等样本筛选与幸存者偏差、关键变量定义、面板结构和标准误聚类是否经得起审稿人复现，在识别策略之前先把数据基础做扎实。"
 examples_zh:
   - "帮我审查这篇 FMA 投稿的 Compustat 样本筛选和面板设定有没有漏洞"
   - "审稿人质疑我的标准误聚类，怎么重新论证 Financial Management 稿件的实证设计？"
-examples_ar:
-  - "استخدم التصميم التجريبي (Financial Management) لهذه المهمة"
-  - "ساعدني في تطبيق التصميم التجريبي (Financial Management) على مشروعي الحالي"
 ---
 
 # Empirical Design (finman-empirical-design)

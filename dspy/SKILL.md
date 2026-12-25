@@ -1,6 +1,5 @@
 ---
 name: dspy
-name_ar: "DSPy"
 description: >-
   Build complex AI systems with declarative programming, optimize prompts
   automatically, create modular RAG systems and agents with DSPy - Stanford
@@ -11,7 +10,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - prompt engineering
   - dspy
@@ -23,15 +21,11 @@ examples:
   - Use dspy for this task
   - Help me apply dspy to my current project
 name_zh: "DSPy 声明式 LM 编程"
-description_ar: "ابنِ أنظمة AI معقدة بالبرمجة التصريحية، وحسّن المطالبات تلقائيًا، وأنشئ أنظمة RAG ووكلاء معياريين باستخدام DSPy — إطار Stanford NLP لبرمجة LM المنهجية."
 description_zh: >-
   使用斯坦福 NLP 的 DSPy 框架以声明式方式构建大语言模型系统，定义签名和模块，自动优化提示词，搭建模块化 RAG、智能体和分类器。
 examples_zh:
   - "用 DSPy 把这个问答任务改写成声明式流水线，并用数据自动优化提示词"
   - "帮我用 DSPy 搭一个模块化 RAG 系统，接本地 Ollama 模型"
-examples_ar:
-  - "استخدم DSPy لهذه المهمة"
-  - "ساعدني في تطبيق DSPy على مشروعي الحالي"
 ---
 
 # DSPy: Declarative Language Model Programming

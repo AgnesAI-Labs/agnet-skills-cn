@@ -1,6 +1,5 @@
 ---
 name: "arecon-submission"
-name_ar: "تقديم ARE"
 description: >-
   Use when running the final delivery preflight for a commissioned Annual Review of Economics (ARE) review via the Annual Reviews production system — disclosure statements, reference/format compliance, figure permissions, and the transparency/reproducibility of any meta-analysis the review itself contains. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - arecon
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use arecon submission for this task
   - Help me apply arecon submission to my current project
 name_zh: "《Annual Review of Economics》交付检查"
-description_ar: "يُستخدم عند إجراء الفحص النهائي للتسليم لمراجعة مكلّفة في Annual Review of Economics (ARE) عبر نظام إنتاج Annual Reviews — إقرارات الإفصاح والامتثال للمراجع/التنسيق وأذونات الأشكال وشفافية/قابلية إعادة إنتاج أي تحليل تلوي تحتويه المراجعة نفسها. فحوصات نهائية؛ ولا يصوغ المحتوى."
 description_zh: "通过 Annual Reviews 制作系统交付《Annual Review of Economics》约稿综述前的最终检查：披露声明、参考文献与格式合规、图件授权，以及综述中元分析的透明性与可复现性材料。"
 examples_zh:
   - "经济学年度评论的综述快交付了，帮我核对 Annual Reviews 要求的声明、格式和图件权限"
   - "我的经济学年度评论里包含一个元分析，交付前要补哪些透明性材料？"
-examples_ar:
-  - "استخدم تقديم ARE لهذه المهمة"
-  - "ساعدني في تطبيق تقديم ARE على مشروعي الحالي"
 ---
 
 # Delivery Preflight (arecon-submission)

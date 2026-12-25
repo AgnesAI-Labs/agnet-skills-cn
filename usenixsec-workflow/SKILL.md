@@ -1,6 +1,5 @@
 ---
 name: "usenixsec-workflow"
-name_ar: "سير عمل USENIX Security"
 description: >-
   Use when planning a USENIX Security Symposium project end to end — choosing between the two annual cycles, mapping the registration-to-camera-ready calendar for a chosen cycle, sequencing artifact and ethics work early, and coordinating a team across the multi-deadline Big-Four calendar.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - usenixsec
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use usenixsec workflow for this task
   - Help me apply usenixsec workflow to my current project
 name_zh: "USENIX Security 项目流程"
-description_ar: "يُستخدم عند تخطيط مشروع لندوة USENIX Security من البداية إلى النهاية — الاختيار بين الدورتين السنويتين، ورسم تقويم التسجيل حتى النسخة النهائية للدورة المختارة، وترتيب عمل القطع الأثرية والأخلاقيات مبكرًا، وتنسيق الفريق عبر تقويم المحافل الأربعة الكبرى متعدد المواعيد."
 description_zh: "把 USENIX Security 项目从选轮次管到最终版：在一年两轮之间做选择，为选定轮次排出从注册到最终版的日历，尽早安排产物与伦理工作，并在多截止日期的四大安全会议日历下协调团队。"
 examples_zh:
   - "帮我比较 USENIX Security 一年两轮的时间线，选一个适合我们团队的轮次"
   - "团队同时准备多个安全会议，帮我排一份 USENIX Security 的注册到终稿日历"
-examples_ar:
-  - "استخدم سير عمل USENIX Security لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل USENIX Security على مشروعي الحالي"
 ---
 
 # USENIX Security Workflow

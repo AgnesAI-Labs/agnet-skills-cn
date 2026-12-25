@@ -1,6 +1,5 @@
 ---
 name: "mksc-submission"
-name_ar: "تقديم Marketing Science"
 description: >-
   Use when preparing to submit a Marketing Science manuscript through ScholarOne — blinding for double-anonymous review, choosing the track (regular / Frontiers / Database / Practice), assembling the replication package, the cover letter, preferred AEs/reviewers, and the optional Open Option. Preflight only; it does not interpret decisions (mksc-review-process).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - mksc
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use mksc submission for this task
   - Help me apply mksc submission to my current project
 name_zh: "《Marketing Science》投稿检查"
-description_ar: "استخدمه عند التحضير لتقديم مخطوطة Marketing Science عبر ScholarOne — التعمية للمراجعة المزدوجة، واختيار المسار (regular / Frontiers / Database / Practice)، وتجميع حزمة التكرار، وخطاب الغلاف، والمحررون المساعدون/المراجعون المفضّلون، وOpen Option الاختياري. فحص مسبق فقط؛ ولا يفسّر القرارات (mksc-review-process)."
 description_zh: "Marketing Science 经 ScholarOne 投稿前的预检：按双匿名要求做盲化处理，选择 Regular、Frontiers、Database 或 Practice 轨道，准备复现包、cover letter、推荐 AE 与审稿人，并决定是否选择 Open Option。"
 examples_zh:
   - "准备投 Marketing Science 了，帮我确认选哪个 track 以及复现包和 cover letter 齐不齐"
   - "帮我把投 Marketing Science 的稿件去掉作者信息并按要求做好双匿名"
-examples_ar:
-  - "استخدم تقديم Marketing Science لهذه المهمة"
-  - "ساعدني في تطبيق تقديم Marketing Science على مشروعي الحالي"
 ---
 
 # Submission Preflight (mksc-submission)

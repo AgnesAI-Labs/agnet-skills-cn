@@ -1,6 +1,5 @@
 ---
 name: "analyzing-windows-prefetch-with-python"
-name_ar: "تحليل Windows Prefetch بـ Python"
 description: >-
   Parse Windows Prefetch (.pf) files with the windowsprefetch Python library to reconstruct application execution history, run counts, and accessed file/volume lists. Use when investigating renamed or masquerading binaries, verifying program execution timelines, or hunting for suspicious execution patterns in incident response.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - windows
   - prefetch
@@ -18,14 +16,10 @@ examples:
   - Use analyzing windows prefetch with python for this task
   - Help me apply analyzing windows prefetch with python to my current project
 name_zh: "Python 解析 Windows Prefetch"
-description_ar: "يحلل ملفات Windows Prefetch (.pf) باستخدام مكتبة windowsprefetch في Python لإعادة بناء سجل تشغيل التطبيقات وعدد مرات التشغيل وقوائم الملفات/وحدات التخزين التي جرى الوصول إليها. يُستخدم عند التحقيق في ثنائيات مُعاد تسميتها أو متنكرة، أو التحقق من الخط الزمني لتشغيل البرامج، أو البحث عن أنماط تنفيذ مشبوهة في الاستجابة للحوادث."
 description_zh: "用 windowsprefetch Python 库解析 Windows Prefetch（.pf）文件，重建应用执行历史、运行次数和访问过的文件与卷列表；适合调查改名或伪装的可执行文件、核验执行时间线和狩猎可疑执行模式。"
 examples_zh:
   - "用 windowsprefetch 解析这些 pf 文件，重点找改名伪装的可执行程序"
   - "对比 Prefetch 里的程序名和加载的资源，看看有没有可疑文件被执行"
-examples_ar:
-  - "استخدم تحليل Windows Prefetch بـ Python لهذه المهمة"
-  - "ساعدني في تطبيق تحليل Windows Prefetch بـ Python على مشروعي الحالي"
 ---
 # Analyzing Windows Prefetch with Python
 

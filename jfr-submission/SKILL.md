@@ -1,6 +1,5 @@
 ---
 name: "jfr-submission"
-name_ar: "التقديم — 金融研究"
 description: >-
   Use for the pre-submission preflight to 《金融研究》 (Journal of Financial Research) — checking word count (~20k chars), ~200-char abstract, 3–5 keywords, three JEL codes, note conventions (①②③ with continuous numbering), the online submission system (jryj.org.cn), double-blind anonymity, and document hygiene. Verify every rule against the journal's current 来稿须知.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jfr
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use jfr submission for this task
   - Help me apply jfr submission to my current project
 name_zh: "《金融研究》投稿检查"
-description_ar: "استخدمها للفحص النهائي قبل التقديم إلى 《金融研究》 (Journal of Financial Research) — التحقق من عدد الكلمات (~20 ألف حرف)، وملخص من ~200 حرف، و3–5 كلمات مفتاحية، وثلاثة أكواد JEL، واصطلاحات الحواشي (①②③ بترقيم متصل)، ونظام التقديم الإلكتروني (jryj.org.cn)، والإخفاء مزدوج التعمية، ونظافة المستند. تحقق من كل قاعدة مقابل 来稿须知 الحالية للمجلة."
 description_zh: "向《金融研究》投稿前的最终核对：约 2 万字篇幅、200 字左右摘要、3–5 个中文关键词、3 个 JEL 分类号、①②③ 连续编号脚注、jryj.org.cn 在线投稿系统、双盲匿名和文档规范。"
 examples_zh:
   - "准备投《金融研究》，帮我核对摘要字数、JEL 码和脚注编号是否符合来稿须知"
   - "投稿系统是 jryj.org.cn，帮我做一份投前最后的格式自查清单"
-examples_ar:
-  - "استخدم التقديم — 金融研究 لهذه المهمة"
-  - "ساعدني في تطبيق التقديم — 金融研究 على مشروعي الحالي"
 ---
 
 # 投稿前 preflight（jfr-submission）

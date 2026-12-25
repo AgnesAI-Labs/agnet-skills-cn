@@ -1,6 +1,5 @@
 ---
 name: research-finance
-name_ar: "تمويل البحث"
 description: >-
   Use for R&D program money: multi-period budgets with indirect cost split, burn
   and runway against milestones, or capitalize vs expense routing. Runs
@@ -11,7 +10,6 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - research-ops
   - research-finance
@@ -23,15 +21,11 @@ examples:
   - Use research finance for this task
   - Help me apply research finance to my current project
 name_zh: "研发项目财务管理"
-description_ar: "يُستخدم لأموال برامج البحث والتطوير: الميزانيات متعددة الفترات مع تقسيم التكاليف غير المباشرة، ومعدل الاستهلاك ومدى الاستدامة مقابل المعالم، أو توجيه الرسملة مقابل المصروفات. يشغّل program_budget_planner.py وburn_runway_tracker.py وcapex_vs_opex_router.py."
 description_zh: >-
   管理内部研发项目与组合的财务，包括含间接费用分摊的多周期预算、消耗率与资金跑道跟踪，以及资本化与费用化处理路径，并附带假设说明。
 examples_zh:
   - "帮我给这个研发项目做一份含间接费用分摊的年度预算"
   - "根据目前的支出速度测算研发项目的 burn rate 和 runway"
-examples_ar:
-  - "استخدم تمويل البحث لهذه المهمة"
-  - "ساعدني في تطبيق تمويل البحث على مشروعي الحالي"
 ---
 
 # research-finance

@@ -1,6 +1,5 @@
 ---
 name: "etp-literature-positioning"
-name_ar: "تحديد موقع الأدبيات في ETP"
 description: >-
   Use when staking the contribution of an Entrepreneurship Theory and Practice (ETP) manuscript against the entrepreneurship frontier and its sibling journals (JBV, SEJ, AMJ, Research Policy).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - etp
   - literature
@@ -18,14 +16,10 @@ examples:
   - Use etp literature positioning for this task
   - Help me apply etp literature positioning to my current project
 name_zh: "《Entrepreneurship Theory and Practice》文献定位"
-description_ar: "استخدمه عند تثبيت مساهمة مخطوطة Entrepreneurship Theory and Practice (ETP) مقابل حدود ريادة الأعمال والمجلات الشقيقة (JBV وSEJ وAMJ وResearch Policy)."
 description_zh: "把 ETP 论文的贡献建立在创业研究前沿及其竞争期刊（JBV、SEJ、AMJ、Research Policy）的对话上，明确本文改变了哪一领域认知、为何以 ETP 为归宿，避免被批「增量研究」。"
 examples_zh:
   - "审稿人说这篇论文只是增量贡献，帮我重新梳理与创业文献的对话"
   - "怎么在引言里说明这篇稿子属于 ETP 而不是 JBV 或 AMJ？"
-examples_ar:
-  - "استخدم تحديد موقع الأدبيات في ETP لهذه المهمة"
-  - "ساعدني في تطبيق تحديد موقع الأدبيات في ETP على مشروعي الحالي"
 ---
 
 # Literature Positioning (etp-literature-positioning)

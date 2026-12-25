@@ -1,23 +1,17 @@
 ---
 name: v-development
-name_ar: "تطوير لغة V"
 name_zh: "V 语言开发"
-description_ar: "وجّه GitHub Copilot خلال تطوير لغة V: تثبيت سلسلة الأدوات، وهيكل المشروع مع v.mod، والبناء، والاختبار، والتنسيق، وكتابة كود V اصطلاحي بما في ذلك معالجة الأخطاء بـ Option/Result. يُستخدم عندما يعمل المستخدم مع ملفات مصدر V أو مشاريع v.mod أو يسأل عن قواعد وأدوات واصطلاحات V."
 description: "Guide GitHub Copilot through V language development: installing the toolchain, project layout with v.mod, building, testing, formatting, and writing idiomatic V including Option/Result error handling. Use when the user works with V source files, v.mod projects, or asks about V syntax, tooling, and conventions."
 description_zh: "V 语言（vlang）开发指南：工具链安装、v.mod 项目布局、构建测试格式化，以及 Option/Result 错误处理等惯用写法。涉及 V 源码或 v.mod 项目时使用。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 examples:
   - "Set up a V project with v.mod"
   - "Handle errors with Option and Result properly"
 examples_zh:
   - "用 v.mod 搭一个 V 项目"
   - "按 Option/Result 的方式处理错误"
-examples_ar:
-  - "أعدّ مشروع V باستخدام v.mod"
-  - "عالج الأخطاء باستخدام Option وResult بشكل صحيح"
 author: GitHub
 version: 1.0.0
 tags:

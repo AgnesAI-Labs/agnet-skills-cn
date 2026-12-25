@@ -1,6 +1,5 @@
 ---
 name: "jqte-tables-figures"
-name_ar: "الجداول والأشكال في JQTE"
 description: >-
   Use when finalizing tables and figures for a 《数量经济技术经济研究》 (JQTE) manuscript — making sure measurement / forecast / decomposition results carry quantitative interpretation (magnitudes, units, shares, rankings, trends) rather than only significance stars, and that every table/figure states its source and method. Use after estimates and sensitivity are settled.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jqte
   - tables
@@ -18,14 +16,10 @@ examples:
   - Use jqte tables figures for this task
   - Help me apply jqte tables figures to my current project
 name_zh: "《数量经济技术经济研究》图表制作"
-description_ar: "استخدم هذه المهارة عند وضع اللمسات الأخيرة على الجداول والأشكال لمخطوطة 《数量经济技术经济研究》 (JQTE) — التأكد من أن نتائج القياس أو التنبؤ أو التفكيك تحمل تفسيراً كمياً (المقادير والوحدات والحصص والترتيب والاتجاهات) بدلاً من نجوم الدلالة فقط، وأن كل جدول أو شكل يذكر مصدره وطريقته. استخدمها بعد استقرار التقديرات والحساسية."
 description_zh: "定稿《数量经济技术经济研究》的表格与图：测度、预测、分解结果要给出量级、单位、份额、排名或趋势等量化解读，而不只是显著性星号，每张图表还需注明数据来源与测算方法。估计和敏感性都确定后使用。"
 examples_zh:
   - "我的表里只有系数和星号，帮我补上经济量级和量的解读"
   - "帮我在每张测度图上标注数据来源、测算方法和单位"
-examples_ar:
-  - "استخدم الجداول والأشكال في JQTE لهذه المهمة"
-  - "ساعدني في تطبيق الجداول والأشكال في JQTE على مشروعي الحالي"
 ---
 
 # 表格与图（jqte-tables-figures）

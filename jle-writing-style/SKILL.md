@@ -1,6 +1,5 @@
 ---
 name: "jle-writing-style"
-name_ar: "أسلوب الكتابة — JLE"
 description: >-
   Use when revising the prose, abstract, and introduction of a The Journal of Law and Economics (JLE) manuscript so the legal institution and the design land early, in University of Chicago Press house style with Chicago author-date citations. Polishes exposition; it does not change the result (jle-identification / jle-robustness) or the exhibits.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jle
   - style
@@ -17,14 +15,10 @@ examples:
   - Use jle writing style for this task
   - Help me apply jle writing style to my current project
 name_zh: "《The Journal of Law and Economics》写作规范"
-description_ar: "استخدمها عند مراجعة نص وملخص ومقدمة مخطوطة The Journal of Law and Economics (JLE) بحيث تصل المؤسسة القانونية والتصميم مبكرًا، بأسلوب University of Chicago Press واستشهادات Chicago بالمؤلف-التاريخ. تصقل العرض؛ ولا تغيّر النتيجة (jle-identification / jle-robustness) أو العروض."
 description_zh: "以芝加哥大学出版社体例和作者-年份引用打磨 JLE 稿件：让法律制度和研究设计在前言中尽早交代，摘要写明规则的核心效应与不确定性，兼顾法学与经济学读者。"
 examples_zh:
   - "帮我重写 JLE 引言，把法律问题和效应提到前面而不是埋在制度背景里"
   - "我的 JLE 摘要没写清效应大小和标准误，帮我按芝大风格改写"
-examples_ar:
-  - "استخدم أسلوب الكتابة — JLE لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب الكتابة — JLE على مشروعي الحالي"
 ---
 
 # Writing Style (jle-writing-style)

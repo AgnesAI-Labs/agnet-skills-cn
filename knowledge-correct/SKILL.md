@@ -1,23 +1,17 @@
 ---
 name: knowledge-correct
-name_ar: "تصحيح المعرفة"
 name_zh: "知识更正撤回"
-description_ar: "صحّح أو اسحب ادعاءات المعرفة المحفوظة المحددة، أو العلاقات الصريحة، أو الصفحات بناءً على طلب المستخدم، مع الحفاظ على المصدر وفحص المعرفة المتأثرة. استخدمه لـ «هذا خطأ» أو «اسحب ذلك» أو إشارة محادثة في Knowledge؛ وليس لحل التناقضات تلقائيًا أو المحو المادي."
 description: "Correct or withdraw specific saved Knowledge claims, explicit relationships, or pages at the user's request, preserving provenance and inspecting affected knowledge. Use for “that's wrong”, “retract that”, or a Knowledge chat reference; not automatic contradiction resolution or physical erasure."
 description_zh: "按用户要求更正或撤回已保存的 Knowledge 条目、显式关系或页面：保留出处并检查受影响的知识；适用于说错了、撤回那条等更正请求，不做自动矛盾消解或物理删除。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "That's wrong, correct the knowledge"
   - "Retract that claim about the launch date"
 examples_zh:
   - "不对，帮我把这条知识改过来"
   - "撤回那条关于发布日期的记录"
-examples_ar:
-  - "هذا خطأ، صحّح المعرفة"
-  - "اسحب ذلك الادعاء عن تاريخ الإطلاق"
 author: OpenClaw
 version: 1.0.0
 tags:

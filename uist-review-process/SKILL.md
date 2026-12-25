@@ -1,6 +1,5 @@
 ---
 name: "uist-review-process"
-name_ar: "عملية مراجعة UIST"
 description: >-
   Use when interpreting the UIST review pipeline — anonymous PC-plus-external review of papers and videos, the rebuttal's role, PC-meeting decisions, conditional acceptance mechanics, reading systems-reviewer psychology, and choosing the demo/poster fallback or resubmission path after a rejection.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - uist
   - review
@@ -18,14 +16,10 @@ examples:
   - Use uist review process for this task
   - Help me apply uist review process to my current project
 name_zh: "ACM UIST 审稿流程"
-description_ar: "يُستخدم عند تفسير مسار مراجعة UIST — المراجعة المجهولة من لجنة البرنامج والمراجعين الخارجيين للأوراق والفيديوهات، ودور الرد، وقرارات اجتماع لجنة البرنامج، وآلية القبول المشروط، وفهم نفسية مراجعي الأنظمة، واختيار مسار العرض التوضيحي/الملصق البديل أو إعادة التقديم بعد الرفض."
 description_zh: "解释 UIST 的评审机制：匿名 PC 加外部评审阅读论文与视频，审稿回复的作用，PC 会议如何做决定，有条件录用的含义，系统类审稿人的关注心理，以及被拒后选择 demo/poster 或底稿再投的路径。"
 examples_zh:
   - "UIST 的有条件录用到底是什么意思，PC 会议之后会怎样？"
   - "UIST 被拒了还有 demo 或 poster 可以投吗，帮我评估哪条路更合适"
-examples_ar:
-  - "استخدم عملية مراجعة UIST لهذه المهمة"
-  - "ساعدني في تطبيق عملية مراجعة UIST على مشروعي الحالي"
 ---
 
 # UIST Review Process

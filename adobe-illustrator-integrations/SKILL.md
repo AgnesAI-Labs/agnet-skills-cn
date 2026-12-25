@@ -1,23 +1,17 @@
 ---
 name: adobe-illustrator-integrations
-name_ar: "تكاملات Adobe Illustrator"
 name_zh: "Illustrator 集成开发"
-description_ar: "يبني ويصحّح ويحزم ويوثّق تكاملات Adobe Illustrator: لوحات إضافات CEP، وإضافات SDK بلغة C++‎ (.aip)، وإضافات UXP القادمة، وخوادم MCP التي تقود Illustrator، وأتمتة استخدام الحاسوب، وسكربتات نظام التشغيل (batch، PowerShell، bash، AppleScript) التي تشغّل ExtendScript في Illustrator. يُستخدم عند إنشاء أو إصلاح إضافة أو ملحق لـ Illustrator، أو الاختيار بين سكربت وامتداد وملحق، أو ربط أداة ذكاء اصطناعي بـ Illustrator، أو أتمتة Illustrator من سطر الأوامر، أو كتابة توثيق التثبيت والاستخدام لأداة Illustrator ستنشرها. يشارك adobe-illustrator-scripting للتعامل مع DOM الخاص بـ ExtendScript."
 description: "Build, debug, package, and document Adobe Illustrator integrations: CEP extension panels, C++ SDK plug-ins (.aip), the coming UXP plugins, MCP servers that drive Illustrator, computer-use automation, and OS scripts (batch, PowerShell, bash, AppleScript) that run ExtendScript in Illustrator. Use when creating or fixing an Illustrator extension or plug-in, choosing between a script, extension, or plug-in, connecting an AI tool to Illustrator, automating Illustrator from the command line, or writing install and usage docs for an Illustrator tool someone will publish. Pairs with adobe-illustrator-scripting for the ExtendScript DOM."
 description_zh: "构建、调试、打包和记录 Adobe Illustrator 的各类集成：CEP 扩展面板、C++ SDK 插件、UXP 插件、驱动 Illustrator 的 MCP 服务器，以及命令行自动化脚本。在开发或修复 Illustrator 扩展、把 AI 工具接入 Illustrator 时使用。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 examples:
   - "Build a CEP panel that drives Illustrator"
   - "Decide between a script and a plug-in for Illustrator"
 examples_zh:
   - "帮我做一个能驱动 Illustrator 的 CEP 面板"
   - "这个 Illustrator 需求该用脚本还是插件实现？"
-examples_ar:
-  - "ابنِ لوحة CEP تقود Illustrator"
-  - "قرّر بين سكربت وملحق لـ Illustrator"
 author: GitHub
 version: 1.0.0
 tags:

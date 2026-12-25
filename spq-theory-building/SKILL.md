@@ -1,6 +1,5 @@
 ---
 name: "spq-theory-building"
-name_ar: "بناء النظرية في SPQ"
 description: >-
   Use when building the theoretical argument of a Social Psychology Quarterly (SPQ) manuscript into a contribution to sociological social psychology — whether the work is in the symbolic-interaction, social-structure-and-personality, group-processes, identity, or affect tradition. SPQ rewards an explicit social-psychological mechanism linking structure to the individual, not a bare finding. Structures the argument; it does not run analyses.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - spq
   - theory
@@ -17,14 +15,10 @@ examples:
   - Use spq theory building for this task
   - Help me apply spq theory building to my current project
 name_zh: "《Social Psychology Quarterly》理论构建"
-description_ar: "استخدمه عند بناء الحجة النظرية لمخطوطة Social Psychology Quarterly (SPQ) لتصبح مساهمة في علم النفس الاجتماعي السوسيولوجي — سواء كان العمل في تقليد التفاعل الرمزي، أو البنية الاجتماعية والشخصية، أو عمليات الجماعة، أو الهوية، أو الوجدان. تكافئ SPQ آلية اجتماعية-نفسية صريحة تربط البنية بالفرد، لا مجرد نتيجة. يبني الحجة؛ ولا ينفّذ التحليلات."
 description_zh: "把 SPQ 稿件的结果提升为对社会学社会心理学的理论贡献：无论属于符号互动、社会结构与人格、群体过程、认同还是情感传统，都要写出连接结构到个体的明确社会心理机制、范围条件和贡献。"
 examples_zh:
   - "帮我给 SPQ 实验结果补上连接社会结构与个体的社会心理机制"
   - "我的 SPQ 论文只有发现没有理论，帮我按对应传统构建论证"
-examples_ar:
-  - "استخدم بناء النظرية في SPQ لهذه المهمة"
-  - "ساعدني في تطبيق بناء النظرية في SPQ على مشروعي الحالي"
 ---
 
 # Theory & Argument Building (spq-theory-building)

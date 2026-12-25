@@ -1,6 +1,5 @@
 ---
 name: "msom-writing-style"
-name_ar: "أسلوب كتابة M&SOM"
 description: >-
   Use when polishing the prose of a Manufacturing & Service Operations Management (M&SOM) manuscript — front-loading the operational insight, controlling mathematical notation, writing the structured abstract, and applying INFORMS author-year house style within the 32-page typeset cap. Late-stage polish; do not invoke before the model/identification is settled.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - msom
   - style
@@ -17,14 +15,10 @@ examples:
   - Use msom writing style for this task
   - Help me apply msom writing style to my current project
 name_zh: "《Manufacturing & Service Operations Management》写作规范"
-description_ar: "استخدمه عند تلميع نثر مخطوطة Manufacturing & Service Operations Management (M&SOM) — تقديم البصيرة العملياتية في المقدمة، وضبط الترميز الرياضي، وكتابة الملخص المنظم، وتطبيق أسلوب INFORMS مؤلف-سنة ضمن حد 32 صفحة منسّقة. تلميع متأخر؛ لا تستدعيه قبل استقرار النموذج/التحديد."
 description_zh: "打磨投 Manufacturing & Service Operations Management（M&SOM）稿件的行文：把运营洞见前置、控制数学记号密度、写好结构化摘要，并符合 INFORMS 作者—年份体例和 32 页排版上限，宜在模型与识别定稿后做最后润色。"
 examples_zh:
   - "帮我把 M&SOM 论文的引言改成先讲运营洞见再上公式"
   - "按 M&SOM 的结构化摘要要求重写摘要，并检查全文有没有超 32 页"
-examples_ar:
-  - "استخدم أسلوب كتابة M&SOM لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب كتابة M&SOM على مشروعي الحالي"
 ---
 
 # Writing Style (msom-writing-style)

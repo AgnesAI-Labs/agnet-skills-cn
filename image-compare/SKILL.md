@@ -1,6 +1,5 @@
 ---
 name: image-compare
-name_ar: "مقارنة الصور"
 description: >-
   Compares two images and reports whether, how much and where they differ: the
   count of changed pixels, an SSIM score, the bounding box of every changed
@@ -15,7 +14,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - image-diff
   - visual-regression
@@ -26,15 +24,11 @@ examples:
   - Use image compare for this task
   - Help me apply image compare to my current project
 name_zh: "图像对比"
-description_ar: "يقارن صورتين ويبلّغ عما إذا كانتا تختلفان وكم وأين: عدد البكسلات المتغيرة، ودرجة SSIM، ومربع إحاطة كل منطقة متغيرة، وصورة فرق. استخدمه عندما يطلب أحد «قارن لقطتي الشاشة هاتين» أو «ما تغيّر بين قبل وبعد» أو «هل يطابق البناء التصميم» أو «قارن هاتين الصورتين» أو «ابحث عن الانحدار البصري» أو يريد فحص صورة ناجح/فاشل في CI. يتعامل مع الأحجام والمقاييس المختلفة والتنسيقات ذات الفقد ومناطق التجاهل وضجيج التصيير."
 description_zh: >-
   比较两张图片并报告是否不同、差异像素数、SSIM 相似度、每处变化区域的边界框以及差异图，支持不同尺寸、有损格式、忽略区域和渲染噪声，适合视觉回归检查。
 examples_zh:
   - "对比改 CSS 前后的两张产品页截图，告诉我差异在哪"
   - "把这个 2 倍导出的设计稿和实际页面截图做一次视觉回归比对"
-examples_ar:
-  - "استخدم مقارنة الصور لهذه المهمة"
-  - "ساعدني في تطبيق مقارنة الصور على مشروعي الحالي"
 ---
 
 # Image Compare

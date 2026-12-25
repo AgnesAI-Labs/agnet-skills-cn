@@ -1,6 +1,5 @@
 ---
 name: temporal-python-testing
-name_ar: "اختبار Temporal في Python"
 description: >-
   Test Temporal workflows with pytest, time-skipping, and mocking strategies.
   Covers unit testing, integration testing, replay testing, and local
@@ -12,7 +11,6 @@ license: MIT
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 tags:
   - temporal
   - python
@@ -21,15 +19,11 @@ examples:
   - Use temporal python testing for this task
   - Help me apply temporal python testing to my current project
 name_zh: "Temporal Python 测试"
-description_ar: "اختبر سير عمل Temporal باستخدام pytest وتخطي الوقت واستراتيجيات المحاكاة. يغطي اختبار الوحدات، واختبار التكامل، واختبار إعادة التشغيل، وإعداد التطوير المحلي. استخدمه عند تنفيذ اختبارات سير عمل Temporal أو تصحيح إخفاقات الاختبارات."
 description_zh: >-
   使用 pytest、时间跳过和 mock 策略测试 Temporal 工作流，覆盖单元测试、集成测试、重放测试和本地开发环境搭建，帮助调试工作流测试失败。
 examples_zh:
   - "帮我给这个 Temporal 工作流写一套带时间跳过的 pytest 单元测试"
   - "我的 Temporal 工作流重放测试报错了，帮我排查确定性问题"
-examples_ar:
-  - "استخدم اختبار Temporal في Python لهذه المهمة"
-  - "ساعدني في تطبيق اختبار Temporal في Python على مشروعي الحالي"
 ---
 
 # Temporal Python Testing Strategies

@@ -1,6 +1,5 @@
 ---
 name: "telnyx-storage-python"
-name_ar: "التخزين — Python SDK"
 description: >-
   Manage cloud storage buckets and objects using the S3-compatible Telnyx Storage API. This skill provides Python SDK examples.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - storage
@@ -18,14 +16,10 @@ examples:
   - Use telnyx storage python for this task
   - Help me apply telnyx storage python to my current project
 name_zh: "Telnyx 云存储（Python）"
-description_ar: "أدِر دلاء التخزين السحابي وكائناته باستخدام واجهة Telnyx Storage API المتوافقة مع S3. توفّر هذه المهارة أمثلة Python SDK."
 description_zh: "用 Python SDK 操作 Telnyx Storage 的 S3 兼容接口，管理云存储桶与对象，涵盖桶的创建列举、对象上传下载和删除等常见场景。"
 examples_zh:
   - "用 Python SDK 列一下 Telnyx Storage 里所有存储桶和对象"
   - "帮我用 Python 把本地文件上传到 Telnyx Storage 的指定桶里"
-examples_ar:
-  - "استخدم التخزين — Python SDK لهذه المهمة"
-  - "ساعدني في تطبيق التخزين — Python SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

@@ -1,6 +1,5 @@
 ---
 name: "acm-symposium-on-operating-systems-principles"
-name_ar: "مؤتمر SOSP"
 description: >-
   Use when targeting ACM Symposium on Operating Systems Principles (SOSP) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for systems flagship.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - acm
   - symposium
@@ -20,14 +18,10 @@ examples:
   - Use acm symposium on operating systems principles for this task
   - Help me apply acm symposium on operating systems principles to my current project
 name_zh: "ACM SOSP 会议匹配"
-description_ar: "يُستخدم عند استهداف ACM Symposium on Operating Systems Principles (SOSP) أو تقرير مدى ملاءمة مخطوطة علوم حاسوب لهذا المحفل. يضبط ملاءمة المؤتمر، والتأطير، وعتبة الأدلة، وفحوص دورة التقديم، وموقف الرد، ومخاطر الرفض السريع (desk-reject) لأنظمة التشغيل (الحدث الرائد)."
 description_zh: "判断操作系统、分布式系统、存储、可靠性与系统抽象方向的稿件是否适合系统旗舰会议 ACM SOSP，重视新抽象或新架构、真实实现与负载验证，并提供会议定位、投稿周期检查和审稿回复建议。"
 examples_zh:
   - "我这篇分布式存储系统论文能冲 SOSP 吗？"
   - "SOSP 投稿前该检查哪些格式和被桌拒的风险点？"
-examples_ar:
-  - "استخدم مؤتمر SOSP لهذه المهمة"
-  - "ساعدني في تطبيق مؤتمر SOSP على مشروعي الحالي"
 ---
 
 # ACM Symposium on Operating Systems Principles (SOSP)

@@ -1,6 +1,5 @@
 ---
 name: "sigmod-author-response"
-name_ar: "ردود المؤلفين لـ SIGMOD"
 description: >-
   Use when writing SIGMOD author feedback during a PACMMOD round or the revision letter after a major/minor-revision verdict, covering the mid-round feedback window, the four-page letter limit, per-reviewer change highlighting, the extra content page, and anonymity that must hold through resubmission.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - sigmod
   - author
@@ -18,14 +16,10 @@ examples:
   - Use sigmod author response for this task
   - Help me apply sigmod author response to my current project
 name_zh: "ACM SIGMOD 审稿回复"
-description_ar: "يُستخدم عند كتابة تغذية المؤلفين الراجعة في SIGMOD خلال جولة PACMMOD أو خطاب المراجعة بعد حكم مراجعة كبرى/صغرى، ويغطي نافذة التغذية الراجعة منتصف الجولة، وحد الأربع صفحات للخطاب، وإبراز التغييرات لكل مراجع، وصفحة المحتوى الإضافية، وإخفاء الهوية الذي يجب أن يصمد حتى إعادة التقديم."
 description_zh: "撰写 SIGMOD 在 PACMMOD 轮次中的作者反馈或大修小修后的修订信，把握轮中反馈窗口、四页篇幅限制、按审稿人逐条高亮修改、额外内容页以及须坚持到重投的匿名要求。"
 examples_zh:
   - "PACMMOD 轮次的作者反馈只有四页，帮我起草"
   - "SIGMOD 大修意见回来，帮我写逐条修改说明并保持匿名"
-examples_ar:
-  - "استخدم ردود المؤلفين لـ SIGMOD لهذه المهمة"
-  - "ساعدني في تطبيق ردود المؤلفين لـ SIGMOD على مشروعي الحالي"
 ---
 
 # SIGMOD Author Response

@@ -1,6 +1,5 @@
 ---
 name: "the-classical-quarterly"
-name_ar: "مجلة The Classical Quarterly (CQ)"
 description: >-
   Use when targeting The Classical Quarterly (CQ) or deciding whether a Greek or Latin philology, textual-criticism, or literary-interpretation manuscript fits this venue. Encodes the journal's classical-philology fit, the textual-command argument bar, original-language and critical expectations, classics house style and anonymization norms, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - classical
   - quarterly
@@ -17,14 +15,10 @@ examples:
   - Use the classical quarterly for this task
   - Help me apply the classical quarterly to my current project
 name_zh: "《The Classical Quarterly》期刊匹配"
-description_ar: "يُستخدم عند استهداف مجلة The Classical Quarterly (CQ) أو تحديد ما إذا كانت مخطوطة في فقه اللغة اليونانية أو اللاتينية أو نقد النصوص أو التفسير الأدبي تناسب هذه الوجهة. يشفّر ملاءمة المجلة لفقه اللغة الكلاسيكي ومعيار حجة الإتقان النصي وتوقعات اللغة الأصلية والنقد وأسلوب Classics ومعايير إخفاء الهوية وإعادة فحص التقديم الرسمي وتقارير الرفض الإداري."
 description_zh: "判断希腊或拉丁语文学、文本校勘与古典文本阐释稿件是否适合投《The Classical Quarterly》（CQ）：要求精细、受语文学控制的论证，考察原文语言功底、校勘与评注规范、古典学体例与匿名要求，并说明直接拒稿的常见情形。"
 examples_zh:
   - "这篇拉丁文本校勘的论文适合投 The Classical Quarterly 吗"
   - "帮我按古典季刊的语言与校勘标准检查这篇希腊悲剧阐释稿"
-examples_ar:
-  - "استخدم مجلة The Classical Quarterly (CQ) لهذه المهمة"
-  - "ساعدني في تطبيق مجلة The Classical Quarterly (CQ) على مشروعي الحالي"
 ---
 
 # The Classical Quarterly (the-classical-quarterly)

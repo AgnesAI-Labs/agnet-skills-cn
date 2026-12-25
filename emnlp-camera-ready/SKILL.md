@@ -1,6 +1,5 @@
 ---
 name: "emnlp-camera-ready"
-name_ar: "النسخة النهائية لـ EMNLP"
 description: >-
   Use when converting an accepted EMNLP paper — Main or Findings — into its ACL Anthology camera-ready form: de-anonymization, integrating response-phase commitments, Limitations and checklist-appendix handling, Anthology metadata hygiene, artifact link restoration, and Budapest presentation and registration logistics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - emnlp
   - camera
@@ -18,14 +16,10 @@ examples:
   - Use emnlp camera ready for this task
   - Help me apply emnlp camera ready to my current project
 name_zh: "EMNLP 最终版准备"
-description_ar: "استخدمها عند تحويل ورقة EMNLP مقبولة — Main أو Findings — إلى نسختها النهائية في ACL Anthology: إزالة إخفاء الهوية، ودمج التزامات مرحلة الرد، والتعامل مع Limitations وملحق القائمة، ونظافة بيانات Anthology، واستعادة روابط الآثار، ولوجستيات العرض والتسجيل في بودابست."
 description_zh: "把录用的 EMNLP 主会或 Findings 论文转为 ACL Anthology 最终版：去除匿名、整合回复期承诺的修改、处理 Limitations 与 checklist 附录、清理 Anthology 元数据、恢复 artifact 链接及布达佩斯会议注册和报告安排。"
 examples_zh:
   - "我的 EMNLP 主会论文录用了，帮我把回复期承诺的修改合进最终版并去匿名"
   - "EMNLP 的 Findings 论文最终版要生成 Anthology 版本，帮我检查 Limitations 和元数据"
-examples_ar:
-  - "استخدم النسخة النهائية لـ EMNLP لهذه المهمة"
-  - "ساعدني في تطبيق النسخة النهائية لـ EMNLP على مشروعي الحالي"
 ---
 
 # EMNLP Camera Ready

@@ -1,6 +1,5 @@
 ---
 name: "siggraph-submission"
-name_ar: "إرسال المخطوطات إلى SIGGRAPH"
 description: >-
   Use when auditing an ACM SIGGRAPH / SIGGRAPH Asia Technical Papers submission for Linklings readiness, covering the two-step form-then-upload deadline, the acmart (>=2.16) format and the 7-page conference-track budget, the dual-track vs Journal-only choice, the mandatory representative image and supplemental video, and desk-risk triage before the UTC cutoff.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - siggraph
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use siggraph submission for this task
   - Help me apply siggraph submission to my current project
 name_zh: "SIGGRAPH 投稿检查"
-description_ar: "يُستخدم عند تدقيق إرسال ACM SIGGRAPH / SIGGRAPH Asia Technical Papers لجهوزية Linklings، ويغطي موعد النموذج ثم الرفع على خطوتين، وتنسيق acmart (>=2.16) وميزانية 7 صفحات لمسار المؤتمر، واختيار المسار المزدوج مقابل Journal فقط، والصورة التمثيلية الإلزامية والفيديو التكميلي، وفرز مخاطر الرفض المكتبي قبل موعد UTC."
 description_zh: "审核 ACM SIGGRAPH / SIGGRAPH Asia 技术论文在 Linklings 的准备情况，覆盖两步表单与上传截稿、acmart 2.16 以上格式、会议轨道7页篇幅、双轨选择、必需代表图与补充视频及 UTC 截止前风险排查。"
 examples_zh:
   - "提交前帮我检查 SIGGRAPH Asia 论文的 acmart 格式和7页篇幅"
   - "核对 SIGGRAPH 投稿的两步截稿、补充视频和双轨选择"
-examples_ar:
-  - "استخدم إرسال المخطوطات إلى SIGGRAPH لهذه المهمة"
-  - "ساعدني في تطبيق إرسال المخطوطات إلى SIGGRAPH على مشروعي الحالي"
 ---
 
 # SIGGRAPH Submission

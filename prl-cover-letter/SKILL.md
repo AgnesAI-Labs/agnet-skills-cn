@@ -1,6 +1,5 @@
 ---
 name: "prl-cover-letter"
-name_ar: "خطاب تقديم لـ PRL"
 description: >-
   Use when writing the cover letter for a Physical Review Letters submission, which must justify to APS editors why the work meets PRL's importance-and-broad-interest criteria. Drafts the editorial case; does not edit the manuscript itself.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - prl
   - cover
@@ -18,14 +16,10 @@ examples:
   - Use prl cover letter for this task
   - Help me apply prl cover letter to my current project
 name_zh: "《Physical Review Letters》投稿信"
-description_ar: "يُستخدم عند كتابة خطاب التقديم لإرسال إلى Physical Review Letters، والذي يجب أن يبرّر لمحرري APS لماذا يستوفي العمل معياري الأهمية والاهتمام الواسع لدى PRL. يصوغ الحجة التحريرية؛ ولا يحرّر المخطوطة نفسها."
 description_zh: "为 Physical Review Letters（PRL）撰写投稿信，核心任务是向 APS 编辑论证工作为何达到重要性和广泛兴趣门槛、值得在 PRL 而非专业分刊评审，并可在信中建议或回避审稿人。只起草给编辑的论证与推荐名单，不修改正文，也不代替审稿人策略规划。"
 examples_zh:
   - "帮我给这篇 PRL 稿件写投稿信，重点讲清楚为什么重要并值得广泛关注"
   - "上次投 PRL 因重要性不足被拒，这次想在 cover letter 里回应并建议合适的审稿人"
-examples_ar:
-  - "استخدم خطاب تقديم لـ PRL لهذه المهمة"
-  - "ساعدني في تطبيق خطاب تقديم لـ PRL على مشروعي الحالي"
 ---
 
 # PRL Cover Letter (prl-cover-letter)

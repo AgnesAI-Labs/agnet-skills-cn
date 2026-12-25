@@ -1,6 +1,5 @@
 ---
 name: "humrel-contribution-framing"
-name_ar: "تأطير مساهمة Human Relations"
 description: >-
   Use when sharpening the theoretical contribution and the "so what" for a Human Relations (HR) manuscript once results exist. Frames the contribution; it does not develop the underlying theory or run analysis.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - humrel
   - contribution
@@ -18,14 +16,10 @@ examples:
   - Use humrel contribution framing for this task
   - Help me apply humrel contribution framing to my current project
 name_zh: "《Human Relations》贡献凝练"
-description_ar: "استخدمه عند شحذ المساهمة النظرية و«وماذا بعد» لمخطوطة في Human Relations (HR) بعد توفر النتائج. يؤطر المساهمة؛ ولا يطور النظرية الأساسية ولا يشغّل التحليل."
 description_zh: "在结果已定后为 Human Relations 稿件提炼理论贡献和“所以呢”的答案，把“我们发现了 X”提升为改变领域对工作与组织理解的理论陈述，避免读成案例描述或管理操作手册；不负责发展理论或分析。"
 examples_zh:
   - "我的 HR 稿子结果出来了但说不清理论贡献，帮我凝练成一句改变领域理解的主张"
   - "审稿人说 findings interesting but theoretical contribution 不够，帮我改 Human Relations 的讨论部分"
-examples_ar:
-  - "استخدم تأطير مساهمة Human Relations لهذه المهمة"
-  - "ساعدني في تطبيق تأطير مساهمة Human Relations على مشروعي الحالي"
 ---
 
 # Contribution Framing (humrel-contribution-framing)

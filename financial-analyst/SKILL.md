@@ -1,6 +1,5 @@
 ---
 name: financial-analyst
-name_ar: "المحلل المالي"
 description: >-
   Analyze financial statements, value a company with a DCF, explain budget
   variance, build rolling forecasts. Use whenever the user asks what a business
@@ -11,7 +10,6 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - financial
   - analyst
@@ -19,15 +17,11 @@ examples:
   - Use financial analyst for this task
   - Help me apply financial analyst to my current project
 name_zh: "财务分析与 DCF 估值"
-description_ar: "تحليل القوائم المالية، وتقييم الشركة باستخدام DCF، وشرح انحراف الميزانية، وبناء توقعات متجددة. يُستخدم كلما سأل المستخدم عن قيمة عمل تجاري أو سبب تجاوز الإنفاق للميزانية."
 description_zh: >-
   分析财务报表、用 DCF 评估公司价值、解释预算差异并构建滚动预测，内置比率计算、DCF 估值、预算差异分析和预测构建脚本，适用于财务建模、管理报告和投资分析。
 examples_zh:
   - "根据这三张报表帮我算一下公司的盈利和偿债比率"
   - "用 DCF 模型估一下这家公司值多少钱，WACC 按 10% 算"
-examples_ar:
-  - "استخدم المحلل المالي لهذه المهمة"
-  - "ساعدني في تطبيق المحلل المالي على مشروعي الحالي"
 ---
 
 # Financial Analyst Skill

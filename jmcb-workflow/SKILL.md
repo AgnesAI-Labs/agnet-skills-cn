@@ -1,6 +1,5 @@
 ---
 name: "jmcb-workflow"
-name_ar: "سير العمل — JMCB"
 description: >-
   Use when deciding which jmcb-* sub-skill to invoke next, or when sequencing manuscript work from topic selection through rebuttal for a Journal of Money, Credit and Banking (JMCB) submission. Routes — it does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jmcb
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use jmcb workflow for this task
   - Help me apply jmcb workflow to my current project
 name_zh: "《Journal of Money, Credit and Banking》项目流程"
-description_ar: "استخدمها عند تقرير مهارة jmcb-* الفرعية التي تستدعيها تاليًا، أو عند ترتيب عمل المخطوطة من اختيار الموضوع حتى الرد على المحكمين لتقديم إلى Journal of Money, Credit and Banking (JMCB). توجّه — ولا تحل محل — المهارات المتخصصة."
 description_zh: "JMCB 稿件从选题到审稿回复的流程路由：按当前可能阶段指出该用哪个 jmcb-* 子技能，只做导航。"
 examples_zh:
   - "我的 JMCB 稿子实证设计做完了，下一步该做识别还是稳健性"
   - "帮我列出 JMCB 投稿从选题到 rebuttal 的技能使用顺序"
-examples_ar:
-  - "استخدم سير العمل — JMCB لهذه المهمة"
-  - "ساعدني في تطبيق سير العمل — JMCB على مشروعي الحالي"
 ---
 
 # JMCB Workflow Router (jmcb-workflow)

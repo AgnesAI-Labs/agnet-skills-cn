@@ -1,6 +1,5 @@
 ---
 name: "arpsych-comprehensiveness-and-balance"
-name_ar: "الشمول والتوازن في ARPsych"
 description: >-
   Use when checking that an Annual Review of Psychology (ARPsych) review covers the literature even-handedly — across labs, paradigms, and rival theories — weighs evidence by credibility, and avoids self-promotion. Audits coverage and fairness; it does not build the search (arpsych-literature-synthesis) or design the spine (arpsych-organizing-framework).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - arpsych
   - comprehensiveness
@@ -18,14 +16,10 @@ examples:
   - Use arpsych comprehensiveness and balance for this task
   - Help me apply arpsych comprehensiveness and balance to my current project
 name_zh: "《Annual Review of Psychology》全面性与平衡"
-description_ar: "يُستخدم عند التحقق من أن مراجعة Annual Review of Psychology (ARPsych) تغطي الأدبيات بإنصاف — عبر المختبرات والنماذج والنظريات المنافسة — وتزن الأدلة بحسب المصداقية وتتجنب الترويج للذات. يدقق التغطية والإنصاف؛ ولا يبني البحث (arpsych-literature-synthesis) أو يصمم العمود الفقري (arpsych-organizing-framework)."
 description_zh: "检查《Annual Review of Psychology》综述是否跨实验室、研究范式和竞争理论均衡覆盖，并按证据可信度加权，避免把有争议的效应写成定论或过度引用作者自己的研究。"
 examples_zh:
   - "帮我检查这篇心理学年度评论综述是不是过度偏向某个实验室或某种范式"
   - "综述里两个对立理论一个写得多一个一笔带过，怎么调整才平衡？"
-examples_ar:
-  - "استخدم الشمول والتوازن في ARPsych لهذه المهمة"
-  - "ساعدني في تطبيق الشمول والتوازن في ARPsych على مشروعي الحالي"
 ---
 
 # Comprehensiveness & Balance (arpsych-comprehensiveness-and-balance)

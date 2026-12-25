@@ -1,6 +1,5 @@
 ---
 name: ansible
-name_ar: "Ansible"
 description: >-
   Ansible is an agentless automation tool that configures servers and deploys
   applications over SSH from YAML playbooks. Use when the user needs to write
@@ -12,7 +11,6 @@ license: Apache-2.0
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 tags:
   - ansible
   - configuration-management
@@ -23,15 +21,11 @@ examples:
   - Use ansible for this task
   - Help me apply ansible to my current project
 name_zh: "Ansible 自动化运维"
-description_ar: "Ansible أداة أتمتة بلا وكيل تهيّئ الخوادم وتنشر التطبيقات عبر SSH من دفاتر playbooks بصيغة YAML. يُستخدم عندما يحتاج المستخدم إلى كتابة playbooks أو إدارة الجرد (inventory) أو إنشاء roles أو حماية الأسرار بـ Ansible Vault أو تشغيل عمليات نشر متدرجة متعددة الخوادم عبر البيئات."
 description_zh: >-
   Ansible 是无代理自动化工具，通过 SSH 和 YAML playbook 配置服务器、部署应用，本技能覆盖 inventory、角色、Ansible Vault 加密和跨环境滚动部署。
 examples_zh:
   - "写一个 Ansible playbook 给我两台 Web 服务器安装并配置 nginx"
   - "帮我们做一次滚动发布，每次只更新两台服务器到 2.1.0 版本"
-examples_ar:
-  - "استخدم Ansible لهذه المهمة"
-  - "ساعدني في تطبيق Ansible على مشروعي الحالي"
 ---
 
 # Ansible

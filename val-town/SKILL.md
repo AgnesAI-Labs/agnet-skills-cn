@@ -1,6 +1,5 @@
 ---
 name: val-town
-name_ar: "منصة Val Town للدوال السحابية"
 description: >-
   Write and deploy server-side TypeScript functions instantly with Val Town. Use
   when someone asks to "deploy a function quickly", "serverless TypeScript",
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 tags:
   - serverless
   - typescript
@@ -25,15 +23,11 @@ examples:
   - Use val town for this task
   - Help me apply val town to my current project
 name_zh: "Val Town 无服务器函数"
-description_ar: "اكتب وانشر دوال TypeScript من جانب الخادم فورًا باستخدام Val Town. يُستخدم عندما يطلب أحدهم «نشر دالة بسرعة» أو «TypeScript بلا خادم» أو «نقطة نهاية API سريعة» أو «معالج webhook» أو «مهمة cron في السحابة» أو «Val Town» أو «API فورية بلا بنية تحتية» أو «نشر سكربت بدون خادم». يغطي محفزات HTTP وcron والبريد الإلكتروني، وتخزين SQLite، ومتغيرات البيئة، وأداة vt CLI."
 description_zh: >-
   使用 Val Town 编写并即时部署 TypeScript 或 JavaScript 服务端函数，支持 HTTP、定时和邮件触发器、SQLite 存储、环境变量以及 vt CLI 本地开发。
 examples_zh:
   - "在 Val Town 上写一个定时函数，每小时检查服务状态并记录到 SQLite"
   - "帮我做一个接收 GitHub Webhook 并转发到 Slack 的 Val Town 函数"
-examples_ar:
-  - "استخدم منصة Val Town للدوال السحابية لهذه المهمة"
-  - "ساعدني في تطبيق منصة Val Town للدوال السحابية على مشروعي الحالي"
 ---
 
 # Val Town

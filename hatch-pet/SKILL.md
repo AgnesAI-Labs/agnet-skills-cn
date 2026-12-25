@@ -1,7 +1,5 @@
 ---
 name: hatch-pet
-description_ar: "أنشئ حيوانات أليفة متحركة وأطلسات spritesheet متوافقة مع Codex وأصلحها وتحقق منها وراجعها بصريًا وعبّئها من رسوم الشخصيات أو الصور المولدة أو إشارات علامة الشركة أو العميل المحتمل أو المراجع البصرية. استخدمه عندما يريد المستخدم سير عمل حيوانات Codex lightweight-worker، أو نمط حيوان مخصص غير بكسلي، أو حيوانًا تميمة لعميل محتمل أو شركة، أو أطلس حيوان متحرك كامل 8x9 بخلايا غير مستخدمة شفافة وأوراق QA التلامسية وتعبئة pet.json. تُركّب هذه المهارة مهارة النظام المثبتة $imagegen للتوليد البصري وتستخدم نصوصًا مضمّنة لتجميع spritesheet بشكل حتمي."
-name_ar: "حيوانات Codex المتحركة"
 description: >-
   Create, repair, validate, visually QA, and package Codex-compatible animated
   pets and pet spritesheets from character art, generated images, company or
@@ -15,15 +13,10 @@ description_zh: 生成动画宠物与配套 spritesheet
 category: fun
 category_name: Fun
 category_name_zh: 趣味
-category_name_ar: "الترفيه"
 examples_zh:
   - 给我的项目做一只动画宠物
   - 生成一套公司吉祥物的 spritesheet
   - 按这个形象做一只电子宠物
-examples_ar:
-  - "أنشئ حيوانًا متحركًا لمشروعي"
-  - "ولّد spritesheet لتميمة شركة"
-  - "أنشئ حيوانًا رقميًا من هذا التصميم"
 examples:
   - Make an animated pet for my project
   - Generate a company mascot spritesheet

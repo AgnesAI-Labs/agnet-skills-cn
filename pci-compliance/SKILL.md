@@ -1,6 +1,5 @@
 ---
 name: pci-compliance
-name_ar: "الامتثال لمعيار PCI"
 description: >-
   Implement PCI DSS compliance requirements for secure handling of payment card
   data and payment systems. Use when securing payment processing, achieving PCI
@@ -11,7 +10,6 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - pci
   - compliance
@@ -19,15 +17,11 @@ examples:
   - Use pci compliance for this task
   - Help me apply pci compliance to my current project
 name_zh: "PCI DSS 合规实施"
-description_ar: "طبّق متطلبات الامتثال لمعيار PCI DSS للتعامل الآمن مع بيانات بطاقات الدفع وأنظمة الدفع. استخدمه عند تأمين معالجة المدفوعات، أو تحقيق الامتثال لـ PCI، أو تنفيذ تدابير أمان بطاقات الدفع."
 description_zh: >-
   落实 PCI DSS 支付卡数据安全标准要求，覆盖 12 项核心要求、合规等级、数据最小化、令牌化和加密。适用于支付系统安全建设、处理信用卡信息、缩小合规范围和准备 PCI DSS 评估。
 examples_zh:
   - "帮我们梳理处理信用卡数据的系统要满足哪些 PCI DSS 要求"
   - "如何用支付服务商令牌化来缩小 PCI 合规范围"
-examples_ar:
-  - "استخدم الامتثال لمعيار PCI لهذه المهمة"
-  - "ساعدني في تطبيق الامتثال لمعيار PCI على مشروعي الحالي"
 ---
 
 # PCI Compliance

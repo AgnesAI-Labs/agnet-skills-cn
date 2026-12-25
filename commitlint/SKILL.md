@@ -1,6 +1,5 @@
 ---
 name: commitlint
-name_ar: "Commitlint"
 description: >-
   commitlint checks that Git commit messages follow the Conventional Commits
   format (type(scope): subject) and fails when they do not. Use when a user asks
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - commitlint
   - git
@@ -24,15 +22,11 @@ examples:
   - Use commitlint for this task
   - Help me apply commitlint to my current project
 name_zh: "commitlint 提交规范检查"
-description_ar: "يتحقق commitlint من أن رسائل التزام Git تتبع تنسيق Conventional Commits ‎(type(scope): subject)‎ ويفشل عندما لا تفعل. استخدمه عندما يطلب المستخدم توحيد رسائل الالتزام، أو فرض اصطلاحات الالتزام بخطاف husky commit-msg، أو فحص التزامات CI أو التزامات PR، أو تخصيص القواعد، أو تجهيز الالتزامات لسجلات التغيير الآلية والإصدار الدلالي."
 description_zh: >-
   检查 Git 提交信息是否符合 Conventional Commits 格式，可在 husky commit-msg 钩子和 CI 中强制校验，支持自定义规则以配合自动生成 changelog 和语义化版本。
 examples_zh:
   - "给这个仓库配上 husky 和 commitlint，规范提交信息格式"
   - "怎么把 commitlint 的 scope 限制成 monorepo 里的包名？"
-examples_ar:
-  - "استخدم Commitlint لهذه المهمة"
-  - "ساعدني في تطبيق Commitlint على مشروعي الحالي"
 ---
 
 # commitlint

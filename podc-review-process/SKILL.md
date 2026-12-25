@@ -1,6 +1,5 @@
 ---
 name: "podc-review-process"
-name_ar: "عملية مراجعة PODC"
 description: >-
   Use when reasoning about how an ACM PODC submission is evaluated — covering lightweight double-blind review, a program committee that reads proofs, the accept/reject decision with no journal-style revision round, the Brief Announcements track's lighter bar, and how PODC's process differs from DISC, SPAA, and the sequential-theory venues STOC/FOCS/SODA.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - podc
   - review
@@ -18,14 +16,10 @@ examples:
   - Use podc review process for this task
   - Help me apply podc review process to my current project
 name_zh: "PODC 审稿流程"
-description_ar: "يُستخدم عند التحليل لكيفية تقييم تقديم ACM PODC — يغطي المراجعة المزدوجة الخفيفة، ولجنة برنامج تقرأ البراهين، وقرار القبول/الرفض بلا جولة مراجعة على غرار المجلات، ومعيار مسار الإعلانات القصيرة الأخف، وكيف تختلف عملية PODC عن DISC وSPAA وملتقيات النظرية المتسلسلة STOC/FOCS/SODA."
 description_zh: "解释 ACM PODC 如何评审稿件：轻双盲、阅读证明的程序委员会、只给录用或拒绝且没有期刊式修改轮次、Brief Announcement 较轻的门槛，以及它与 DISC、SPAA 和 STOC/FOCS/SODA 等理论会的差别。"
 examples_zh:
   - "PODC 被拒后还能修改再投吗？它的审稿流程是怎样的？"
   - "PODC 正式论文和 Brief Announcement 的录用标准差在哪？"
-examples_ar:
-  - "استخدم عملية مراجعة PODC لهذه المهمة"
-  - "ساعدني في تطبيق عملية مراجعة PODC على مشروعي الحالي"
 ---
 
 # PODC Review Process

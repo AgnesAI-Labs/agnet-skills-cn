@@ -1,6 +1,5 @@
 ---
 name: deepread
-name_ar: "القراءة العميقة"
 description: >-
   Use when the user asks to deeply read a book, article, PDF, or document set;
   extract claims and evidence; build a knowledge map; or learn through Feynman
@@ -12,22 +11,17 @@ license: MIT
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 tags:
   - deepread
 examples:
   - Use deepread for this task
   - Help me apply deepread to my current project
 name_zh: "深度精读分析"
-description_ar: "استخدمها عندما يطلب المستخدم قراءة كتاب أو مقال أو PDF أو مجموعة مستندات قراءة عميقة؛ أو استخراج الادعاءات والأدلة؛ أو بناء خريطة معرفية؛ أو التعلم عبر شرح فينمان واسترجاعه. تغطي أوضاع القراءة السريعة والعميقة والخريطة وفينمان والكتاب كاملًا."
 description_zh: >-
   面向书籍、文章、PDF 和文档集的深度阅读方法，支持快速、精读、知识地图、费曼讲解和整本书等模式，提炼论点与证据、构建论证树并生成复习问题。
 examples_zh:
   - "帮我精读这篇文章，梳理作者的核心论点、证据链和论证漏洞。"
   - "读完这本书后，帮我做一张知识地图并出几道费曼式复述题。"
-examples_ar:
-  - "استخدم القراءة العميقة لهذه المهمة"
-  - "ساعدني في تطبيق القراءة العميقة على مشروعي الحالي"
 ---
 
 # DeepRead

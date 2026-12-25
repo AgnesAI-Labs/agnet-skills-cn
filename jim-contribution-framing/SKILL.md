@@ -1,6 +1,5 @@
 ---
 name: "jim-contribution-framing"
-name_ar: "صياغة المساهمة — JIM"
 description: >-
   Use when articulating what a Journal of International Marketing (JIM) manuscript contributes — converting results into theory advances for international marketing and decisions for border-crossing managers, and defending against the "context extension" verdict. It frames the payoff; jim-writing-style polishes the prose.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jim
   - contribution
@@ -18,14 +16,10 @@ examples:
   - Use jim contribution framing for this task
   - Help me apply jim contribution framing to my current project
 name_zh: "《Journal of International Marketing》贡献凝练"
-description_ar: "استخدمها عند صياغة ما تسهم به مخطوطة Journal of International Marketing (JIM) — تحويل النتائج إلى تقدم نظري في التسويق الدولي وقرارات للمديرين العابرين للحدود، والدفاع أمام حكم «تمديد السياق». تؤطّر المكسب؛ وjim-writing-style تصقل النص."
 description_zh: "帮 JIM 稿件把结果转化为国际营销理论进展和跨境管理者决策，论证跨国维度确实改变了理论，避免被审稿人判为单纯的情境延伸。"
 examples_zh:
   - "审稿人说我们的研究只是把国内结论搬到国外，帮我按 JIM 双重要求重写贡献段"
   - "帮我提炼这篇 JIM 稿件的理论贡献和给跨境营销经理的具体决策建议"
-examples_ar:
-  - "استخدم صياغة المساهمة — JIM لهذه المهمة"
-  - "ساعدني في تطبيق صياغة المساهمة — JIM على مشروعي الحالي"
 ---
 
 # Contribution Framing (jim-contribution-framing)

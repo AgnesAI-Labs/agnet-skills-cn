@@ -1,23 +1,17 @@
 ---
 name: first-ask
-name_ar: "توضيح المطلوب أولًا"
 name_zh: "先问后做"
-description_ar: "سير عمل تفاعلي لصقل المهمة مدعوم بأداة الإدخال: يستجوب النطاق والمخرجات والقيود قبل تنفيذ المهمة؛ يتطلب إضافة Joyride."
 description: "Interactive, input-tool powered, task refinement workflow: interrogates scope, deliverables, constraints before carrying out the task; Requires the Joyride extension."
 description_zh: "交互式、基于输入工具的任务澄清流程：先和用户一起弄清范围、交付物与约束，再执行任务；需要 Joyride 扩展。任务描述含糊时使用。"
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 examples:
   - "Interview me before doing this task"
   - "Clarify the scope first, then execute"
 examples_zh:
   - "动手之前先问清楚我的需求"
   - "先把范围确认了再执行"
-examples_ar:
-  - "قابلني قبل تنفيذ هذه المهمة"
-  - "وضّح النطاق أولًا ثم نفّذ"
 author: GitHub
 version: 1.0.0
 tags:

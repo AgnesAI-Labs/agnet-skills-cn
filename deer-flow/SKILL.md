@@ -1,6 +1,5 @@
 ---
 name: deer-flow
-name_ar: "DeerFlow للبحث العميق"
 description: >-
   Installs and runs DeerFlow 2.0, ByteDance's open-source "super agent harness"
   that gives a lead agent sub-agents, long-term memory, a sandbox for running
@@ -16,7 +15,6 @@ license: Apache-2.0
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - deerflow
   - agent-harness
@@ -27,15 +25,11 @@ examples:
   - Use deer flow for this task
   - Help me apply deer flow to my current project
 name_zh: "DeerFlow 智能体框架"
-description_ar: "يثبّت DeerFlow 2.0 ويشغّله، وهو «خطاف الوكيل الخارق» مفتوح المصدر من ByteDance الذي يمنح وكيلًا رئيسيًا وكلاء فرعيين وذاكرة طويلة الأمد وصندوقًا لتشغيل الكود ومكتبة مهارات للبحث العميق والتقارير وعروض الشرائح. استخدمها عندما يريد المستخدم إعداد DeerFlow باستخدام Docker أو محليًا، أو تهيئة النماذج في config.yaml، أو اختيار وضع الصندوق، أو استدعاءه من Python عبر DeerFlowClient، أو تنقيح إعداد معطّل باستخدام make doctor. كلمات التفعيل تتضمن «set up DeerFlow»، و«run a deep research agent»، و«super agent harness»، و«deer-flow config.yaml»."
 description_zh: >-
   安装和运行字节开源的 DeerFlow 2.0 超级智能体框架，主智能体可调用子智能体、长期记忆和代码沙箱，并加载深度研究、数据分析、PPT 生成等技能，支持 Docker 或本地部署及 Python 客户端调用。
 examples_zh:
   - "帮我在本机用 Docker 把 DeerFlow 2.0 跑起来，并配置好模型。"
   - "用 DeerFlowClient 写个脚本，对指定主题跑一次深度研究并导出报告。"
-examples_ar:
-  - "استخدم DeerFlow للبحث العميق لهذه المهمة"
-  - "ساعدني في تطبيق DeerFlow للبحث العميق على مشروعي الحالي"
 ---
 
 # DeerFlow — a super agent harness for long research and build tasks

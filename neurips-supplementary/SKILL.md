@@ -1,6 +1,5 @@
 ---
 name: "neurips-supplementary"
-name_ar: "المواد التكميلية في NeurIPS"
 description: >-
   Use when deciding what NeurIPS material belongs in the main PDF body, the references, text appendices, the mandatory Paper Checklist, the separate code/data ZIP, or an external public artifact, and how to keep every supplemental component anonymous under double-blind review.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - neurips
   - supplementary
@@ -17,14 +15,10 @@ examples:
   - Use neurips supplementary for this task
   - Help me apply neurips supplementary to my current project
 name_zh: "NeurIPS 补充材料"
-description_ar: "استخدمه عند تقرير ما يذهب من مواد NeurIPS إلى متن PDF الرئيسي، والمراجع، وملاحق النص، وPaper Checklist الإلزامية، وملف ZIP المنفصل للكود/البيانات، أو قطعة أثرية عامة خارجية، وكيفية إبقاء كل مكوّن تكميلي مجهول الهوية ضمن المراجعة المزدوجة التعمية."
 description_zh: "决定 NeurIPS 稿件的各部分该放哪里：正文、参考文献、文字附录、必填 Paper Checklist、独立的代码数据 ZIP，还是外部公开产物；同时确保所有补充组件都符合双盲匿名。帮助避免把核心贡献藏进附录，也避免正文塞满本该外放的材料。"
 examples_zh:
   - "这些额外消融实验应该放 NeurIPS 正文还是附录？"
   - "帮我规划 NeurIPS 的补充材料，同时保证所有附件都不泄露身份"
-examples_ar:
-  - "استخدم المواد التكميلية في NeurIPS لهذه المهمة"
-  - "ساعدني في تطبيق المواد التكميلية في NeurIPS على مشروعي الحالي"
 ---
 
 # NeurIPS Supplementary

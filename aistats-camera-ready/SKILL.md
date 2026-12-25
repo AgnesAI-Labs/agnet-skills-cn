@@ -1,6 +1,5 @@
 ---
 name: "aistats-camera-ready"
-name_ar: "النسخة النهائية AISTATS"
 description: >-
   Use when preparing accepted AISTATS papers for PMLR camera-ready submission, covering the 9-page final body, two-column layout reflow, author de-anonymization, proceedings forms, metadata, final appendix handling, registration, in-person presentation obligations, and public artifact release.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - aistats
   - camera
@@ -18,14 +16,10 @@ examples:
   - Use aistats camera ready for this task
   - Help me apply aistats camera ready to my current project
 name_zh: "AISTATS 最终版准备"
-description_ar: "يُستخدم عند إعداد أوراق AISTATS المقبولة لتقديم النسخة النهائية إلى PMLR، ويغطي متنًا نهائيًا من 9 صفحات، وإعادة تدفق التخطيط بعمودين، وإزالة إخفاء هوية المؤلفين، ونماذج الوقائع، والبيانات الوصفية، والتعامل النهائي مع الملحق، والتسجيل، والتزامات العرض الحضوري، وإصدار المخرجات العام."
 description_zh: "AISTATS 录用后准备 PMLR 最终版：把 9 页正文改成双栏排版、解除作者匿名、填写 proceedings 表单和元数据、处理最终附录、会议注册与现场报告义务，并公开发布研究制品。"
 examples_zh:
   - "AISTATS 录用了，帮我检查 PMLR camera-ready 的九页正文和去匿名清单"
   - "最终版需要把作者信息、致谢和代码链接都补回去，还要填哪些注册和声明？"
-examples_ar:
-  - "استخدم النسخة النهائية AISTATS لهذه المهمة"
-  - "ساعدني في تطبيق النسخة النهائية AISTATS على مشروعي الحالي"
 ---
 
 # AISTATS Camera Ready

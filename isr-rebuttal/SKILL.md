@@ -1,6 +1,5 @@
 ---
 name: "isr-rebuttal"
-name_ar: "الردّ على مراجعي ISR"
 description: >-
   Use when planning and drafting the response to an Information Systems Research (ISR) revise-and-resubmit — prioritizing the Senior Editor's binding concerns, addressing genre-specific reviewer asks (assumptions/proofs, identification/validity, evaluation), updating the contribution statement, and using the electronic companion. Drafts the revision and response; it runs after isr-review-process.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - isr
   - rebuttal
@@ -17,14 +15,10 @@ examples:
   - Use isr rebuttal for this task
   - Help me apply isr rebuttal to my current project
 name_zh: "《Information Systems Research》审稿回复"
-description_ar: "يُستخدم عند التخطيط لردّ Information Systems Research (ISR) على دعوة المراجعة وإعادة التقديم — إعطاء الأولوية لمخاوف المحرر الأول الملزمة، ومعالجة طلبات المراجعين الخاصة بالنوع (الافتراضات/البراهين، التحديد/الصلاحية، التقييم)، وتحديث بيان المساهمة، واستخدام الملحق الإلكتروني. يصوغ المراجعة والردّ؛ ويأتي بعد isr-review-process."
 description_zh: "在收到 ISR 修改再投（R&R）通知后规划修改与回复信：优先回应领域编辑（Senior Editor）有约束力的意见，逐项处理审稿人在假设证明、识别效度或评估上的要求，更新约 500 词贡献陈述，并善用电子附录。"
 examples_zh:
   - "ISR 给了 R&R，帮我把领域编辑和审稿人的意见排个优先级并起草回复信"
   - "修改稿要更新贡献陈述，还有好几条识别性追问，帮我一起规划"
-examples_ar:
-  - "استخدم الردّ على مراجعي ISR لهذه المهمة"
-  - "ساعدني في تطبيق الردّ على مراجعي ISR على مشروعي الحالي"
 ---
 
 # R&R Rebuttal (isr-rebuttal)

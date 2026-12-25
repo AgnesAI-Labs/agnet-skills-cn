@@ -1,6 +1,5 @@
 ---
 name: "art-history"
-name_ar: "Art History"
 description: >-
   Use when targeting Art History (the Association for Art History journal) or deciding whether a theoretically engaged art-history manuscript fits this venue. Encodes the journal's fit as a critically and methodologically reflective venue, the argument and close-analysis bar, primary-source command, Chicago house style, image-rights expectations, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - art
   - history
@@ -17,14 +15,10 @@ examples:
   - Use art history for this task
   - Help me apply art history to my current project
 name_zh: "《Art History》期刊匹配"
-description_ar: "يُستخدم عند استهداف Art History (مجلة Association for Art History) أو تحديد ما إذا كانت مخطوطة تاريخ فن ذات انخراط نظري تناسب هذا المنبر. يضم ملاءمة المجلة كمنبر نقدي ومنهجي متفكر ومعيار الحجة والتحليل الدقيق وإتقان المصادر الأولية وأسلوب Chicago وتوقعات حقوق الصور وإعادة التحقق الرسمية قبل التقديم واستدلالات الرفض المكتبي."
 description_zh: "判断艺术史稿件是否适合投《Art History》（Art History，英国艺术史协会期刊）：该刊以理论与方法批判性参与为特色，要求原创论证与细致作品分析结合、掌握一手文献；覆盖芝加哥格式、图像版权、投稿前官方核对和初审拒稿提示。"
 examples_zh:
   - "我这篇社会艺术史文章投 Art History 合不合适，还是只适合更传统的期刊？"
   - "帮我按 Art History 的定位检查稿件里的理论对话和一手文献够不够"
-examples_ar:
-  - "استخدم Art History لهذه المهمة"
-  - "ساعدني في تطبيق Art History على مشروعي الحالي"
 ---
 
 # Art History (art-history)

@@ -1,6 +1,5 @@
 ---
 name: kyverno
-name_ar: "Kyverno"
 description: >-
   Kyverno is a Kubernetes-native policy engine that validates, mutates, and
   generates resources and verifies image signatures using YAML policies (no Rego
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - kubernetes
   - policy
@@ -25,15 +23,11 @@ examples:
   - Use kyverno for this task
   - Help me apply kyverno to my current project
 name_zh: "Kyverno 策略引擎"
-description_ar: "Kyverno محرّك سياسات أصيل في Kubernetes يتحقق من الموارد ويعدّلها ويولّدها ويتحقق من تواقيع الصور باستخدام سياسات YAML (دون حاجة إلى Rego). استخدم هذه المهارة عند طلب فرض أمان Pod أو حدود الموارد عبر سياسات القبول، أو حقن القيم الافتراضية، أو إنشاء NetworkPolicies أو حصص لكل namespace، أو التحقق من تواقيع cosign، أو اختبار السياسات باستخدام kyverno CLI، أو ترحيل ClusterPolicy إلى ValidatingPolicy قبل Kyverno 1.20."
 description_zh: >-
   Kyverno 是 Kubernetes 原生策略引擎，用 YAML 策略校验、变更和生成资源并验证镜像签名，无需 Rego，涵盖安全基线、NetworkPolicy 生成和 1.20 迁移。
 examples_zh:
   - "写个 Kyverno 策略，禁止 latest 标签并要求 Pod 设置资源限制"
   - "把旧的 ClusterPolicy 迁移成 CEL 的 ValidatingPolicy，赶在升级 1.20 前完成"
-examples_ar:
-  - "استخدم Kyverno لهذه المهمة"
-  - "ساعدني في تطبيق Kyverno على مشروعي الحالي"
 ---
 
 # Kyverno — Kubernetes Native Policy Engine

@@ -1,6 +1,5 @@
 ---
 name: "expecon-rebuttal"
-name_ar: "الرد على المراجعات في ExpEcon"
 description: >-
   Use when responding to a revise-and-resubmit or referee report for an Experimental Economics (ExpEcon) manuscript — including when a referee demands a new treatment, more sessions, or raises a deception/power concern. Plans the response; it does not run the new analysis.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - expecon
   - rebuttal
@@ -17,14 +15,10 @@ examples:
   - Use expecon rebuttal for this task
   - Help me apply expecon rebuttal to my current project
 name_zh: "《Experimental Economics》审稿回复"
-description_ar: "يُستخدم عند الرد على قرار تعديل وإعادة إرسال أو تقرير محكّم لمخطوطة Experimental Economics (ExpEcon) — بما في ذلك عندما يطالب محكّم بمعالجة جديدة أو جلسات أكثر أو يثير قلقًا حول الخداع/القوة. يخطط الرد؛ ولا يشغّل التحليل الجديد."
 description_zh: "应对 ExpEcon 的 R&R 或审稿报告：判断哪些意见让步、反驳或补跑，处理审稿人要求加新处理组或增加实验场次、质疑欺骗或检验功效等常见难题，并形成连贯的修改计划。"
 examples_zh:
   - "审稿人要求我加一个新处理组，ExpEcon 的 R&R 该怎么权衡成本？"
   - "两位审稿人对实验功效的判断相反，回复信怎么组织？"
-examples_ar:
-  - "استخدم الرد على المراجعات في ExpEcon لهذه المهمة"
-  - "ساعدني في تطبيق الرد على المراجعات في ExpEcon على مشروعي الحالي"
 ---
 
 # Rebuttal Strategy (expecon-rebuttal)

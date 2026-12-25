@@ -1,6 +1,5 @@
 ---
 name: "rfs-workflow"
-name_ar: "سير عمل RFS"
 description: >-
   Use when deciding which rfs-* sub-skill to invoke next, or when sequencing manuscript work from topic selection through rebuttal for a The Review of Financial Studies (RFS) manuscript. Routes — does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - rfs
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use rfs workflow for this task
   - Help me apply rfs workflow to my current project
 name_zh: "《The Review of Financial Studies》项目流程"
-description_ar: "استخدمه عند تقرير أي مهارة فرعية من rfs-* تستدعيها تاليًا، أو عند ترتيب عمل المخطوطة من اختيار الموضوع حتى الرد لمخطوطة The Review of Financial Studies (RFS). يوجّه ولا يستبدل المهارات المتخصصة."
 description_zh: "在《The Review of Financial Studies》（RFS）稿件的选题定位、识别、稳健性、图表到审稿回复各阶段做导航，指出当前该调用哪个 rfs-* 子技能。"
 examples_zh:
   - "我投 RFS 的稿子写完后不知道该先改哪块，帮我排个顺序"
   - "RFS 一轮修回意见回来了，帮我判断该用哪些子技能"
-examples_ar:
-  - "استخدم سير عمل RFS لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل RFS على مشروعي الحالي"
 ---
 
 # RFS Manuscript Workflow (rfs-workflow)

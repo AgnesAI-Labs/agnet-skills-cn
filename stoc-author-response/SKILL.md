@@ -1,6 +1,5 @@
 ---
 name: "stoc-author-response"
-name_ar: "رد المؤلفين في STOC"
 description: >-
   Use when planning author-side communication for a STOC (ACM Symposium on Theory of Computing) submission, where no standing rebuttal phase exists — covering pre-emptive writing that answers objections in advance, chair-mediated technical clarifications if the PC asks, and the FOCS resubmission letter after a rejection.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - stoc
   - author
@@ -18,14 +16,10 @@ examples:
   - Use stoc author response for this task
   - Help me apply stoc author response to my current project
 name_zh: "STOC 作者答复"
-description_ar: "استخدمه عند تخطيط التواصل من جهة المؤلف لتقديم STOC (ACM Symposium on Theory of Computing)، حيث لا توجد مرحلة رد دائمة — ويغطي الكتابة الاستباقية التي تجيب عن الاعتراضات مسبقًا، والتوضيحات التقنية بوساطة الرئيس إذا سألت لجنة PC، وخطاب إعادة التقديم إلى FOCS بعد الرفض."
 description_zh: "应对 STOC（ACM 计算理论研讨会）没有常规反驳环节的作者侧沟通：在正文中预先化解可能的质疑，PC 要求时通过主席做技术澄清，并撰写被拒后改投 FOCS 的 resubmission 说明信。"
 examples_zh:
   - "STOC 没有 rebuttal 环节，我该怎么在正文里提前回应审稿人可能的质疑"
   - "论文被 STOC 拒了准备改投 FOCS，帮我写一封说明与前一版本差异的投稿信"
-examples_ar:
-  - "استخدم رد المؤلفين في STOC لهذه المهمة"
-  - "ساعدني في تطبيق رد المؤلفين في STOC على مشروعي الحالي"
 ---
 
 # STOC Author Response

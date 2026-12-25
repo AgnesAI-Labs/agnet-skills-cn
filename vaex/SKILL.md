@@ -1,6 +1,5 @@
 ---
 name: vaex
-name_ar: "مكتبة Vaex لتحليل البيانات الضخمة"
 description: >-
   Processes large tabular scientific datasets with Vaex expressions, filtered
   views, streamed statistics, binned visualizations, and file conversion. Use
@@ -13,22 +12,17 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - vaex
 examples:
   - Use vaex for this task
   - Help me apply vaex to my current project
 name_zh: "Vaex 大数据分析"
-description_ar: "يعالج مجموعات البيانات العلمية الجدولية الكبيرة بعبارات Vaex والعروض المفلترة والإحصاءات المتدفقة والتصورات ذات الصناديق وتحويل الملفات. يُستخدم لتحليل HDF5 أو Arrow أو CSV أو Parquet الأكبر من الذاكرة، وهندسة الميزات الافتراضية، أو المعالجة المسبقة لتعلم الآلة مع Vaex؛ ويميز هذه العمليات عن المقدِّرات والتحويلات التي تجسّد البيانات."
 description_zh: >-
   使用 Vaex 处理超过内存容量的大型表格科学数据，包括表达式与虚拟列、过滤视图、流式统计、分箱可视化和文件格式转换。
 examples_zh:
   - "这份 50GB 的 Parquet 数据内存放不下，帮我用 Vaex 统计各分类的均值"
   - "用 Vaex 对 HDF5 数据做分箱直方图并导出为 Arrow 文件"
-examples_ar:
-  - "استخدم مكتبة Vaex لتحليل البيانات الضخمة لهذه المهمة"
-  - "ساعدني في تطبيق مكتبة Vaex لتحليل البيانات الضخمة على مشروعي الحالي"
 ---
 
 # Vaex

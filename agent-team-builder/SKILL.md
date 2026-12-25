@@ -1,6 +1,5 @@
 ---
 name: agent-team-builder
-name_ar: "باني فرق الوكلاء"
 description: >-
   Designs and deploys custom agent teams for specific business workflows.
   Interactive discovery of business processes, then generates complete team
@@ -12,7 +11,6 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - agent
   - team
@@ -21,15 +19,11 @@ examples:
   - Use agent team builder for this task
   - Help me apply agent team builder to my current project
 name_zh: "智能体团队构建"
-description_ar: "يصمّم وينشر فرق وكلاء مخصصة لسير عمل أعمال محدد. استكشاف تفاعلي لعمليات الأعمال، ثم توليد تهيئات فرق كاملة بأدوار وكلاء متخصصة، ووصول للأدوات، وبروتوكولات تواصل، وقواعد تسليم."
 description_zh: >-
   通过交互式需求调研梳理业务流程，为特定业务场景生成完整的智能体团队配置，包括专业角色、工具权限、通信协议和交接规则。只生成配置文件，不直接部署或执行智能体。
 examples_zh:
   - "帮我为售后工单流程设计一套智能体团队配置，先了解下我们的处理环节"
   - "生成一个包含销售和客服角色的智能体团队配置，并写好交接规则"
-examples_ar:
-  - "استخدم باني فرق الوكلاء لهذه المهمة"
-  - "ساعدني في تطبيق باني فرق الوكلاء على مشروعي الحالي"
 ---
 
 # Agent Team Builder

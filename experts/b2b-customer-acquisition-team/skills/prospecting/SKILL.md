@@ -1,23 +1,17 @@
 ---
 name: prospecting
-name_ar: "استكشاف العملاء المحتملين"
 name_zh: "潜客名单构建"
-description_ar: "يُستخدم عندما يريد المستخدم إيجاد عملاء محتملين مؤهلين للتواصل الخارجي، أو يسأل عن من يستهدف أولاً، أو أي إشارة يفضّل، أو أين يجد المشترين الذين لديهم المشكلة: إشارات الشراء، والإثراء، والتحقق، وبحث الحسابات. تحقق من عناوين البريد قبل التسلسل، ولا تكشط LinkedIn أبداً: حدد الجماهير في Sales Navigator واجلب جهات الاتصال من بيانات مرخصة. للتواصل الخارجي راجع cold-email. لبحث المنافسين راجع competitor-profiling."
 description: "When the user wants to find and qualify prospects for outbound, or asks who to target first, which signal to prioritize, or where to spot buyers with the problem: buying signals, enrichment, verification, account research. Verify emails before a sequence, never scrape LinkedIn: define audiences in Sales Navigator and pull contacts from licensed data. For outreach, see cold-email. For competitor research, see competitor-profiling."
 description_zh: "为外联找到并筛选合格潜客：购买信号、数据富化、核验与客户研究，覆盖 B2B SaaS、通用 B2B、本地小企业与早期需求信号发现；序列发送前先验邮箱，不抓 LinkedIn。建潜客名单时使用。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 examples:
   - "Who should we target first?"
   - "Verify these emails before the sequence"
 examples_zh:
   - "我们先打谁？"
   - "发序列之前把这些邮箱核验一下"
-examples_ar:
-  - "من ينبغي أن نستهدف أولاً؟"
-  - "تحقق من عناوين البريد هذه قبل التسلسل"
 author: Corey Haines
 version: 1.8.0
 tags:

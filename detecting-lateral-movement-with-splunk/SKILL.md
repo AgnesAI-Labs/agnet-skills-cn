@@ -1,6 +1,5 @@
 ---
 name: "detecting-lateral-movement-with-splunk"
-name_ar: "كشف الحركة الجانبية بـ Splunk"
 description: >-
   Detect adversary lateral movement across networks using Splunk SPL queries against Windows authentication logs, SMB traffic, and remote service (WMI/PsExec/RDP) abuse. Use when hunting for MITRE ATT&CK TA0008 lateral movement activity or investigating suspected pivoting between hosts during an incident, with Splunk as the SIEM.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - lateral
   - movement
@@ -18,14 +16,10 @@ examples:
   - Use detecting lateral movement with splunk for this task
   - Help me apply detecting lateral movement with splunk to my current project
 name_zh: "Splunk 横向移动检测"
-description_ar: "اكتشف الحركة الجانبية للخصم عبر الشبكات باستخدام استعلامات Splunk SPL على سجلات مصادقة Windows وحركة SMB وإساءة استخدام الخدمات البعيدة (WMI/PsExec/RDP). استخدمها عند البحث عن نشاط الحركة الجانبية MITRE ATT&CK TA0008 أو التحقيق في تحوّل مشتبه به بين المضيفين أثناء حادث، مع Splunk كـ SIEM."
 description_zh: "针对 Windows 认证日志、SMB 流量以及 WMI、PsExec、RDP 等远程服务滥用，编写 Splunk SPL 查询来发现 MITRE ATT&CK TA0008 横向移动，适用于事件响应期间排查主机间的跳转。"
 examples_zh:
   - "写几条 Splunk SPL 查询，检测 PsExec 和 WMI 远程执行留下的痕迹"
   - "用 Splunk 分析 RDP 和 SMB 登录，排查被入侵主机横向移动到了哪些机器"
-examples_ar:
-  - "استخدم كشف الحركة الجانبية بـ Splunk لهذه المهمة"
-  - "ساعدني في تطبيق كشف الحركة الجانبية بـ Splunk على مشروعي الحالي"
 ---
 
 # Detecting Lateral Movement with Splunk

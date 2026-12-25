@@ -1,6 +1,5 @@
 ---
 name: "acm-sigplan-symposium-on-principles-and-practice-of-parallel-programming"
-name_ar: "مؤتمر PPoPP"
 description: >-
   Use when targeting ACM SIGPLAN Symposium on Principles and Practice of Parallel Programming (PPoPP) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for parallel programming.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - acm
   - sigplan
@@ -22,14 +20,10 @@ examples:
   - Use acm sigplan symposium on principles and practice of parallel programming for this task
   - Help me apply acm sigplan symposium on principles and practice of parallel programming to my current project
 name_zh: "ACM SIGPLAN PPoPP 会议匹配"
-description_ar: "يُستخدم عند استهداف ACM SIGPLAN Symposium on Principles and Practice of Parallel Programming (PPoPP) أو تقرير مدى ملاءمة مخطوطة علوم حاسوب لهذا المحفل. يضبط ملاءمة المؤتمر، والتأطير، وعتبة الأدلة، وفحوص دورة التقديم، وموقف الرد، ومخاطر الرفض السريع (desk-reject) للبرمجة المتوازية."
 description_zh: "判断并行编程模型、编译器、运行时、同步机制以及多核/GPU 系统方向的稿件是否适合投 ACM SIGPLAN PPoPP，要求语言或运行时洞见与可量化的扩展性证据，并覆盖投稿流程与审稿回复策略。"
 examples_zh:
   - "我的 GPU 同步原语论文适合 PPoPP 吗？"
   - "PPoPP 投稿前该补哪些扩展性实验和证据？"
-examples_ar:
-  - "استخدم مؤتمر PPoPP لهذه المهمة"
-  - "ساعدني في تطبيق مؤتمر PPoPP على مشروعي الحالي"
 ---
 
 # ACM SIGPLAN Symposium on Principles and Practice of Parallel Programming (PPoPP)

@@ -1,6 +1,5 @@
 ---
 name: formbricks
-name_ar: "منصة الاستبيانات Formbricks"
 description: >-
   Formbricks is an open-source survey and experience management platform that
   shows in-app and website surveys to targeted users and collects their
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - surveys
   - feedback
@@ -25,15 +23,11 @@ examples:
   - Use formbricks for this task
   - Help me apply formbricks to my current project
 name_zh: "Formbricks 应用内调研"
-description_ar: "Formbricks هو منصة مفتوحة المصدر للاستبيانات وإدارة التجارب تعرض استبيانات داخل التطبيق وعلى الموقع لمستخدمين مستهدفين وتجمع ملاحظاتهم. استخدمه عندما يطلب أحدهم 'إضافة استبيانات إلى تطبيقي'، أو 'Formbricks'، أو 'ملاحظات داخل التطبيق'، أو 'استبيان NPS'، أو 'أبحاث المستخدمين'، أو 'أداة ملاحظات المنتج'، أو 'بديل Typeform مفتوح المصدر'. يغطي SDK JavaScript، ومحفزات الإجراءات، وتحديد المستخدمين، وواجهة الإدارة، وخطافات الويب، والاستضافة الذاتية."
 description_zh: >-
   使用开源调研与体验管理平台 Formbricks 在应用内和网站定向展示问卷，基于用户行为触发并收集反馈，涵盖 JavaScript SDK、用户识别、管理 API、webhook 和自托管部署。
 examples_zh:
   - "帮我在应用结账成功后弹出一个 NPS 调研问卷"
   - "用 Formbricks 的自定义事件触发功能，用户首次使用某功能时收集反馈"
-examples_ar:
-  - "استخدم منصة الاستبيانات Formbricks لهذه المهمة"
-  - "ساعدني في تطبيق منصة الاستبيانات Formbricks على مشروعي الحالي"
 ---
 
 # Formbricks

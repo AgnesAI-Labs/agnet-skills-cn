@@ -1,6 +1,5 @@
 ---
 name: "performing-external-network-penetration-test"
-name_ar: "اختبار اختراق الشبكة الخارجية"
 description: >-
   Conduct a comprehensive external network penetration test to identify vulnerabilities in internet-facing infrastructure using PTES methodology, reconnaissance, scanning, exploitation, and reporting.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - external
   - network
@@ -19,14 +17,10 @@ examples:
   - Use performing external network penetration test for this task
   - Help me apply performing external network penetration test to my current project
 name_zh: "外部网络渗透测试"
-description_ar: "أجرِ اختبار اختراق شامل للشبكة الخارجية لتحديد الثغرات في البنية التحتية المتصلة بالإنترنت باستخدام منهجية PTES والاستطلاع والفحص والاستغلال والتقارير."
 description_zh: "按 PTES 方法论对互联网暴露资产（防火墙、Web 服务器、邮件服务器、DNS、VPN 网关和云端点）开展侦察、扫描、利用和报告编写，全面识别外部可被利用的漏洞。"
 examples_zh:
   - "帮我们按 PTES 流程做一轮外部网络渗透测试，目标是公网暴露的资产"
   - "对这几个公网域名和 VPN 入口做侦察扫描，并整理成渗透测试报告"
-examples_ar:
-  - "استخدم اختبار اختراق الشبكة الخارجية لهذه المهمة"
-  - "ساعدني في تطبيق اختبار اختراق الشبكة الخارجية على مشروعي الحالي"
 ---
 
 # Performing External Network Penetration Test

@@ -1,6 +1,5 @@
 ---
 name: coolify
-name_ar: "Coolify"
 description: >-
   Deploy and manage applications, databases, and services on Coolify. Use when a
   user asks to deploy an app to Coolify, manage Coolify deployments, check
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - coolify
   - paas
@@ -25,15 +23,11 @@ examples:
   - Use coolify for this task
   - Help me apply coolify to my current project
 name_zh: "Coolify 应用部署"
-description_ar: "انشر وأدر التطبيقات وقواعد البيانات والخدمات على Coolify. استخدمه عندما يطلب مستخدم نشر تطبيق على Coolify، أو إدارة عمليات نشر Coolify، أو فحص سجلات النشر، أو مزامنة متغيرات البيئة، أو إنشاء/إدارة قواعد البيانات على Coolify، أو إطلاق عملية نشر، أو إدارة خوادم Coolify، أو استكشاف أخطاء Coolify. يغطي Coolify CLI وREST API. لتوفير البنية التحتية على Hetzner، انظر hetzner-cloud."
 description_zh: >-
   通过 Coolify CLI 与 REST API 部署和管理应用、数据库与服务，查看部署日志、同步环境变量、触发部署并管理服务器资源，支持 CI/CD 集成。Coolify 是可自托管的开源 PaaS，以 Docker 容器方式部署到自有服务器。
 examples_zh:
   - "帮我把这个 Next.js 应用部署到 Coolify，并同步一下环境变量"
   - "在 Coolify 上建一个带自动备份的 PostgreSQL 数据库，并查看最近一次部署日志"
-examples_ar:
-  - "استخدم Coolify لهذه المهمة"
-  - "ساعدني في تطبيق Coolify على مشروعي الحالي"
 ---
 
 # Coolify

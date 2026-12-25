@@ -1,6 +1,5 @@
 ---
 name: "jwe-policy-implication"
-name_ar: "دلالات السياسة في مجلة الاقتصاد العالمي"
 description: >-
   Use when writing the policy-implication section of a 《世界经济》 (The Journal of World Economy) manuscript — pitching at the opening-up policy level (trade, exchange rate, capital account, industrial opening) rather than as a domestic operational to-do list. Use after results, channels, and heterogeneity are settled.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jwe
   - policy
@@ -18,14 +16,10 @@ examples:
   - Use jwe policy implication for this task
   - Help me apply jwe policy implication to my current project
 name_zh: "《世界经济》政策含义"
-description_ar: "استخدمها عند كتابة قسم دلالات السياسة العامة في مخطوطة لمجلة الاقتصاد العالمي (《世界经济》) — بالطرح على مستوى سياسة الانفتاح (التجارة، وسعر الصرف، وحساب رأس المال، والانفتاح الصناعي) لا على أساس قائمة مهام تشغيلية محلية. استخدمها بعد أن تستقر النتائج والقنوات وعدم التجانس."
 description_zh: "撰写《世界经济》稿件的政策含义：落在贸易、汇率、资本账户、产业开放和全球价值链等对外开放政策工具上，每条建议由本文识别的机制或边界推出，而不是国内操作清单。结果、渠道和异质性确定后使用。"
 examples_zh:
   - "文末政策建议写成了加强完善推进的清单，帮我改成对外开放政策层面的含义"
   - "帮我根据关税转嫁的识别结果，提炼针对中间品关税谈判的政策建议"
-examples_ar:
-  - "استخدم دلالات السياسة في مجلة الاقتصاد العالمي لهذه المهمة"
-  - "ساعدني في تطبيق دلالات السياسة في مجلة الاقتصاد العالمي على مشروعي الحالي"
 ---
 
 # 开放政策含义（jwe-policy-implication）

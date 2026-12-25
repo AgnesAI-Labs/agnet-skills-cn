@@ -1,6 +1,5 @@
 ---
 name: "mksc-theory-development"
-name_ar: "تطوير النظرية في Marketing Science"
 description: >-
   Use when building the formal model for a Marketing Science manuscript — turning a marketing phenomenon into an analytical (game-theoretic) model or a structural econometric model with a clear identification argument. Develops the model and mechanism; it does not run the estimation (mksc-data-analysis) or pick the empirical genre at a high level (mksc-methods).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - mksc
   - theory
@@ -18,14 +16,10 @@ examples:
   - Use mksc theory development for this task
   - Help me apply mksc theory development to my current project
 name_zh: "《Marketing Science》模型构建"
-description_ar: "استخدمه عند بناء النموذج الرسمي لمخطوطة Marketing Science — تحويل ظاهرة تسويقية إلى نموذج تحليلي (نظرية ألعاب) أو نموذج اقتصادي قياسي بنيوي بحجة تحديد واضحة. يطوّر النموذج والآلية؛ ولا يشغّل التقدير (mksc-data-analysis) ولا يختار النوع التجريبي على مستوى عالٍ (mksc-methods)."
 description_zh: "把营销现象落成 Marketing Science 论文所需的正式模型：把营销现象转成博弈论分析模型或结构计量模型，明确原始假设、收益与均衡，或给出识别策略，并推出比较静态和可检验含义。"
 examples_zh:
   - "这个渠道竞争现象只有口头机制，帮我写成有玩家、时序和收益的博弈论模型并求均衡"
   - "我的需求模型缺少识别论证，帮我说明哪种变异能识别各个结构参数"
-examples_ar:
-  - "استخدم تطوير النظرية في Marketing Science لهذه المهمة"
-  - "ساعدني في تطبيق تطوير النظرية في Marketing Science على مشروعي الحالي"
 ---
 
 # Model & Mechanism Development (mksc-theory-development)

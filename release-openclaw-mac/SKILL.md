@@ -1,23 +1,17 @@
 ---
 name: release-openclaw-mac
-name_ar: "إصدار OpenClaw لنظام macOS"
 name_zh: "OpenClaw mac 发布"
-description_ar: "تشغيل أو استعادة توقيع إصدار OpenClaw لنظام macOS، والتصديق (notarization)، وappcast، وترقية الأصول."
 description: Run or recover OpenClaw macOS release signing, notarization, appcast, and asset promotion.
 description_zh: "运行或恢复 OpenClaw 的 macOS 发布签名、公证、appcast 与产物晋升。要处理 mac 侧发布资产或恢复 mac 发布时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Notarize and promote the mac release assets"
   - "Recover the failed mac signing step"
 examples_zh:
   - "给 mac 发布资产做公证并晋升"
   - "恢复一下失败的 mac 签名环节"
-examples_ar:
-  - "صدّق أصول إصدار macOS ورقّها"
-  - "استعد خطوة توقيع macOS الفاشلة"
 author: OpenClaw
 version: 1.0.0
 tags:

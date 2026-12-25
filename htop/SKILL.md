@@ -1,6 +1,5 @@
 ---
 name: htop
-name_ar: "htop"
 description: >-
   htop is an interactive process viewer for Linux, macOS and BSD that shows CPU,
   memory and per-process usage live, with filtering, tree view and kill/renice
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - htop
   - monitoring
@@ -24,15 +22,11 @@ examples:
   - Use htop for this task
   - Help me apply htop to my current project
 name_zh: "htop 进程监控"
-description_ar: "htop عارض عمليات تفاعلي لـ Linux وmacOS وBSD يعرض استخدام CPU والذاكرة ولكل عملية بشكل حي، مع تصفية وعرض شجري وإنهاء/إعادة أولوية من لوحة المفاتيح. استخدمه عندما يطلب المستخدم فحص استخدام CPU أو الذاكرة، أو العثور على عمليات مستهلكة للموارد، أو مراقبة أداء الخادم، أو تشخيص اختناقات النظام، مع vmstat وiostat وss وأدوات مشابهة."
 description_zh: >-
   htop 是 Linux、macOS 和 BSD 上的交互式进程查看器，实时显示 CPU、内存和进程占用，支持过滤、树状视图和键盘发送信号，适合排查系统性能瓶颈。
 examples_zh:
   - "服务器变慢，帮我用 htop 找出占用 CPU 最高的进程"
   - "解释一下 htop 里 D 状态和 RES 列的含义，并检查当前内存占用"
-examples_ar:
-  - "استخدم htop لهذه المهمة"
-  - "ساعدني في تطبيق htop على مشروعي الحالي"
 ---
 
 # htop / System Monitoring

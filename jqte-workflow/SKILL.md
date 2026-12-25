@@ -1,6 +1,5 @@
 ---
 name: "jqte-workflow"
-name_ar: "سير العمل في JQTE"
 description: >-
   Use when deciding which jqte-* sub-skill to invoke next, or when sequencing manuscript work from fit positioning through rebuttal for 《数量经济技术经济研究》 (The Journal of Quantitative & Technological Economics, JQTE). Routes — does not replace — the specialized skills, and cross-routes to other journals when the contribution is clean causal, industrial-policy, or pure modeling.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jqte
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use jqte workflow for this task
   - Help me apply jqte workflow to my current project
 name_zh: "《数量经济技术经济研究》项目流程"
-description_ar: "استخدم هذه المهارة عند تحديد أي مهارة فرعية jqte-* تستدعيها تالياً، أو عند ترتيب عمل المخطوطة من تحديد الملاءمة حتى الرد على المحكّمين لمجلة 《数量经济技术经济研究》 (The Journal of Quantitative & Technological Economics، JQTE). توجه المهام — ولا تحل محل — المهارات المتخصصة، وتوجّه إلى مجلات أخرى عندما تكون المساهمة سببية نظيفة أو سياسة صناعية أو نمذجة محضة."
 description_zh: "作为《数量经济技术经济研究》投稿的流程路由：从匹配定位、选题、文献、测度、计量方法、预测、IO/CGE 到投稿与回复，指出当前该调用的 jqte-* 子技能，并在贡献偏干净因果或纯建模时提示改投方向。只做路由，不替代专项技能。"
 examples_zh:
   - "这篇稿子该投《数量经济技术经济研究》吗？下一步用哪个子技能"
   - "有测度结果但不知道怎么组织成稿，帮我规划 JQTE 全流程"
-examples_ar:
-  - "استخدم سير العمل في JQTE لهذه المهمة"
-  - "ساعدني في تطبيق سير العمل في JQTE على مشروعي الحالي"
 ---
 
 # 数量经济技术经济研究工作流（jqte-workflow）

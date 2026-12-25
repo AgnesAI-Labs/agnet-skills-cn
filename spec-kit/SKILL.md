@@ -1,6 +1,5 @@
 ---
 name: spec-kit
-name_ar: "Spec Kit"
 description: >-
   Spec Kit is GitHub's open-source toolkit that installs a set of agent commands
   into a project so a coding agent builds features from a written specification:
@@ -17,7 +16,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - spec-kit
   - spec-driven-development
@@ -28,15 +26,11 @@ examples:
   - Use spec kit for this task
   - Help me apply spec kit to my current project
 name_zh: "Spec Kit 规范驱动工具"
-description_ar: "Spec Kit عدة مفتوحة المصدر من GitHub تثبّت مجموعة أوامر وكلاء في المشروع ليبني وكيل البرمجة الميزات من مواصفة مكتوبة: specify ثم plan ثم tasks ثم implement ثم converge مقابل المواصفة. يتضمن أيضًا عمليات اختيارية لإصلاح الأخطاء وتقييم الفكرة. استخدمه عندما يطلب أحد \"إعداد Spec Kit\" أو \"تشغيل specify init\" أو \"استخدام التطوير المدفوع بالمواصفات في هذا المستودع\" أو \"كتابة المواصفة قبل الشيفرة\" أو \"تشغيل /speckit-specify أو /speckit-plan\" أو \"إصلاح هذا الخطأ بتشخيص مسجّل\" أو \"تقييم ما إذا كانت هذه الفكرة تستحق البناء\". يغطي التثبيت وصيغة الأوامر لكل وكيل وتخطيط المخرجات والامتدادات والترقيات."
 description_zh: >-
   GitHub 开源的 Spec Kit 工具包，向项目安装 specify、plan、tasks、implement 等智能体命令，让编码智能体依据书面规格分步开发功能，也支持缺陷修复和想法评估流程。
 examples_zh:
   - "在这个仓库里初始化 Spec Kit，用规范驱动开发加一个新功能"
   - "用 Spec Kit 的缺陷修复流程，记录诊断结论后再改这个 bug"
-examples_ar:
-  - "استخدم Spec Kit لهذه المهمة"
-  - "ساعدني في تطبيق Spec Kit على مشروعي الحالي"
 ---
 
 # Spec Kit — Spec-driven development commands for coding agents

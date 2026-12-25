@@ -1,6 +1,5 @@
 ---
 name: "jf-workflow"
-name_ar: "سير العمل — JF"
 description: >-
   Use when deciding which jf-* sub-skill to invoke next, or when sequencing manuscript work from topic selection through rebuttal for The Journal of Finance (JF). Routes — it does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jf
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use jf workflow for this task
   - Help me apply jf workflow to my current project
 name_zh: "《The Journal of Finance》项目流程"
-description_ar: "استخدمها عند تقرير مهارة jf-* الفرعية التي تستدعيها تاليًا، أو عند ترتيب عمل المخطوطة من اختيار الموضوع حتى الرد على المحكمين لـ The Journal of Finance (JF). توجّه — ولا تحل محل — المهارات المتخصصة."
 description_zh: "《The Journal of Finance》（JF）投稿全流程的路由技能：根据你当前所处的阶段（选题、文献定位、稳健性、写作、图表、投稿到审稿回复），指明下一步该调用哪个 jf-* 子技能，本身不替代具体技能。"
 examples_zh:
   - "我在写一篇冲刺 JF 的稿子，现在结果出来了，下一步该做什么？"
   - "给我排一条从选题到 R&R 回复的 JF 投稿路线图"
-examples_ar:
-  - "استخدم سير العمل — JF لهذه المهمة"
-  - "ساعدني في تطبيق سير العمل — JF على مشروعي الحالي"
 ---
 
 # Workflow Router (jf-workflow)

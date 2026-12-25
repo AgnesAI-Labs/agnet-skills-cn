@@ -1,6 +1,5 @@
 ---
 name: "eer-tables-figures"
-name_ar: "جداول ورسوم EER"
 description: >-
   Use when building or revising exhibits for a European Economic Review (EER) manuscript so they report standard errors, read cleanly, and follow Elsevier economics norms. Designs tables and figures; it does not run the estimation or write the surrounding prose.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - eer
   - tables
@@ -18,14 +16,10 @@ examples:
   - Use eer tables figures for this task
   - Help me apply eer tables figures to my current project
 name_zh: "《European Economic Review》图表制作"
-description_ar: "استخدمها عند إعداد أو مراجعة معروضات مخطوطة European Economic Review (EER) بحيث تبلّغ الأخطاء المعيارية، وتُقرأ بوضوح، وتتبع معايير اقتصاد Elsevier. تصمّم الجداول والرسوم؛ ولا تشغّل التقدير أو تكتب النثر المحيط."
 description_zh: "按 Elsevier 经济学规范为 European Economic Review 论文设计表格与图形：报告标准误和置信区间、保持图表自足可读、减少装饰性星号，突出效应大小，并为最终制作准备可编辑源文件；不跑估计也不写正文。"
 examples_zh:
   - "帮我重做这篇 EER 论文的主表，补上标准误并去掉密密麻麻的显著性星号"
   - "European Economic Review 的图太乱了，帮我设计成几张自带不确定性区间的清晰图"
-examples_ar:
-  - "استخدم جداول ورسوم EER لهذه المهمة"
-  - "ساعدني في تطبيق جداول ورسوم EER على مشروعي الحالي"
 ---
 
 # Tables & Figures (eer-tables-figures)

@@ -1,6 +1,5 @@
 ---
 name: hyperframes-explainer-builder
-name_ar: "باني فيديو الشرح"
 description: >-
   Turn a website URL, product docs, or a founder's rambling description into a
   tight 60-90 second explainer video built in HyperFrames -- problem/solution
@@ -12,7 +11,6 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - hyperframes
   - explainer
@@ -21,15 +19,11 @@ examples:
   - Use hyperframes explainer builder for this task
   - Help me apply hyperframes explainer builder to my current project
 name_zh: "HyperFrames 产品解说视频"
-description_ar: "حوّل رابط موقع أو وثائق منتج أو وصفًا غير مرتب لمؤسس إلى فيديو شرح مكثّف من 60-90 ثانية مبني في HyperFrames -- سرد المشكلة/الحل ومشاهد مرور متحركة للمنتج وترجمات وتعليق صوتي، جاهزًا لقسم البطل في الصفحة الرئيسية ورسائل المبيعات والتهيئة."
 description_zh: >-
   把网站链接、产品文档或创始人口述整理成 60 到 90 秒的产品解说视频，包含问题与解决方案叙事、动画演示场景、字幕和配音，适合首页主视觉、销售邮件和用户引导。
 examples_zh:
   - "根据我们的官网和产品文档，做一支 75 秒的产品解说视频放到首页"
   - "把这段产品介绍整理成带配音和字幕的 HyperFrames 解说片"
-examples_ar:
-  - "استخدم باني فيديو الشرح لهذه المهمة"
-  - "ساعدني في تطبيق باني فيديو الشرح على مشروعي الحالي"
 ---
 
 # HyperFrames Explainer Builder

@@ -1,8 +1,6 @@
 ---
 name: convert-word-to-md
-name_ar: "تحويل Word إلى Markdown"
 name_zh: Word 转 Markdown
-description_ar: "يحوّل وثائق Word ‏(.docx) إلى Markdown بحيث يمكن تحليل محتوياتها وتلخيصها والبحث فيها واستخراجها بدقة. استخدم هذه المهارة كلما شارك المستخدم ملف .docx أو أشار إليه أو سأل عنه — حتى لو لم يقل «تحويل» أو «markdown» صراحة. يشمل ذلك طلبات «قراءة» أو «تلخيص» أو «مراجعة» أو «استخراج بيانات من» أو «مقارنة» أو «تحليل» وثيقة Word أو سيرة ذاتية أو تقرير أو عقد أو عرض. شغّل دائماً سكربت التحويل المرفق لإنتاج Markdown أولاً؛ لا تحاول تحليل محتوى .docx مباشرة أو كتابة كود تحويل مخصص. استخدم هذه المهارة أيضاً لطلبات الدفعات التي تشمل مجلداً كاملاً من وثائق Word. مهم: عندما يشير المستخدم إلى مجلد أو مجموعة وثائق تحتوي أنواع ملفات متعددة (.pdf، .docx، .xlsx)، استدعِ كل المهارات الشقيقة الثلاث — convert-pdf-to-md وconvert-word-to-md وconvert-excel-to-md — حتى لا يُتجاهل أي نوع ملف بصمت."
 description: >-
   Converts Word (.docx) documents into Markdown so their contents can be
   accurately analyzed, summarized, searched, or extracted from. Use this skill
@@ -23,15 +21,10 @@ description_zh: >-
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 examples_zh:
   - 把这个 docx 转成 markdown
   - 读一下这份 Word 文档
   - 从这份报告里提取内容
-examples_ar:
-  - "حوّل ملف docx هذا إلى markdown"
-  - "اقرأ وثيقة Word هذه"
-  - "استخرج المحتوى من هذا التقرير"
 examples:
   - Convert this docx to markdown
   - Read this Word document

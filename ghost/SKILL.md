@@ -1,6 +1,5 @@
 ---
 name: ghost
-name_ar: "منصة Ghost"
 description: >-
   Ghost is an open-source Node.js publishing platform for blogs, newsletters and
   paid membership sites. Use this skill to run Ghost with Docker or ghost-cli,
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 tags:
   - cms
   - blog
@@ -25,15 +23,11 @@ examples:
   - Use ghost for this task
   - Help me apply ghost to my current project
 name_zh: "Ghost 内容发布平台"
-description_ar: "Ghost منصة نشر مفتوحة المصدر مبنية على Node.js للمدونات والنشرات البريدية ومواقع العضوية المدفوعة. تُستخدم هذه المهارة لتشغيل Ghost بـ Docker أو ghost-cli، وقراءة المنشورات والوسوم من Content API لواجهة Next.js بلا واجهة خلفية، وإدارة الأعضاء عبر Admin API، أو إعداد نشرات بريدية مدفوعة بـ Stripe. الكلمات المفتاحية: Ghost CMS، Ghost blog، Ghost Content API، headless Ghost، Ghost newsletter، Ghost members."
 description_zh: >-
   Ghost 是基于 Node.js 的开源博客、邮件通讯和付费会员发布平台，可通过 Docker 或 ghost-cli 运行，用 Content API 对接无头前端并用 Admin API 管理会员和 Stripe 订阅。
 examples_zh:
   - "帮我把 Ghost 用 Docker 部署起来，再用 Content API 给 Next.js 前端取文章"
   - "写个脚本通过 Admin API 把付费会员同步到我的 CRM"
-examples_ar:
-  - "استخدم منصة Ghost لهذه المهمة"
-  - "ساعدني في تطبيق منصة Ghost على مشروعي الحالي"
 ---
 
 # Ghost — Professional Publishing Platform

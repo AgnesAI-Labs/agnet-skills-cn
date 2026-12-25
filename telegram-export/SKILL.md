@@ -1,6 +1,5 @@
 ---
 name: telegram-export
-name_ar: "تصدير Telegram"
 description: >-
   Exports and downloads Telegram chats, media, and channel content. Use when a
   user asks to export Telegram chat history, download media from Telegram
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 tags:
   - telegram
   - telethon
@@ -25,15 +23,11 @@ examples:
   - Use telegram export for this task
   - Help me apply telegram export to my current project
 name_zh: "Telegram 聊天导出"
-description_ar: "يصدّر وينزّل محادثات Telegram ووسائطه ومحتوى القنوات. استخدمه عندما يطلب المستخدم تصدير سجل محادثات Telegram، أو تنزيل الوسائط من قنوات Telegram أو مجموعاته، أو أرشفة محادثات Telegram، أو نسخ رسائل Telegram احتياطيًا، أو استخراج الصور أو الفيديوهات أو الروابط من Telegram، أو التنزيل بالجملة من قنوات Telegram، أو ترحيل بيانات Telegram. يغطي التصدير المدمج في Telegram Desktop وسكربتات Python المبنية على مكتبة Telethon."
 description_zh: >-
   导出和下载 Telegram 聊天记录、媒体与频道内容，支持 Telegram Desktop 内置导出和基于 Telethon 的 Python 脚本，用于聊天归档、频道媒体批量下载和数据迁移。
 examples_zh:
   - "把整个 Telegram 频道的历史消息和图片都导出到本地归档"
   - "用 Telethon 把群聊里分享过的所有链接提取出来做研究"
-examples_ar:
-  - "استخدم تصدير Telegram لهذه المهمة"
-  - "ساعدني في تطبيق تصدير Telegram على مشروعي الحالي"
 ---
 
 # telegram-export

@@ -1,6 +1,5 @@
 ---
 name: gcloud
-name_ar: "gcloud — سطر أوامر Google Cloud"
 description: >-
   The Google Cloud CLI (gcloud) manages Google Cloud resources from the
   terminal. Use when the user asks to create a VM, upload to a bucket, deploy a
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - gcp
   - google-cloud
@@ -24,15 +22,11 @@ examples:
   - Use gcloud for this task
   - Help me apply gcloud to my current project
 name_zh: "Google Cloud CLI 管理"
-description_ar: "واجهة سطر أوامر Google Cloud (gcloud) تدير موارد Google Cloud من الطرفية. يُستخدم عندما يطلب المستخدم إنشاء آلة افتراضية أو الرفع إلى حاوية (bucket) أو نشر دالة Cloud Run أو منح دور IAM أو إنشاء عنقود GKE أو تبديل مشاريع GCP، أو يحتاج إلى أوامر gcloud لـ Compute Engine أو Cloud Storage أو IAM أو Cloud SQL أو Pub/Sub."
 description_zh: >-
   通过 gcloud 命令行管理 Google Cloud 资源，包括创建虚拟机、上传存储桶、部署 Cloud Run 函数、授予 IAM 角色、创建 GKE 集群和切换项目。
 examples_zh:
   - "列出 staging 项目里正在运行的虚拟机及它们的 IP 地址"
   - "给应用授予导出存储桶的读取权限，不要下载密钥文件"
-examples_ar:
-  - "استخدم gcloud — سطر أوامر Google Cloud لهذه المهمة"
-  - "ساعدني في تطبيق gcloud — سطر أوامر Google Cloud على مشروعي الحالي"
 ---
 
 # Google Cloud CLI

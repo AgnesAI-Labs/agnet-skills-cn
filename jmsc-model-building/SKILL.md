@@ -1,6 +1,5 @@
 ---
 name: "jmsc-model-building"
-name_ar: "بناء النموذج — 管理科学学报"
 description: >-
   Use when building the formal model for a 《管理科学学报》 (Journal of Management Sciences in China) manuscript — making decision variables, parameters, constraints, objective function, and assumptions all explicit, and justifying each assumption against the modeling goal. Use after jmsc-problem-formulation and before jmsc-proofs.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jmsc
   - model
@@ -17,14 +15,10 @@ examples:
   - Use jmsc model building for this task
   - Help me apply jmsc model building to my current project
 name_zh: "《管理科学学报》模型构建"
-description_ar: "استخدمها عند بناء النموذج الشكلي لمخطوطة 《管理科学学报》 (Journal of Management Sciences in China) — بجعل متغيرات القرار والمعلمات والقيود ودالة الهدف والافتراضات كلها صريحة، وتبرير كل افتراض مقابل هدف النمذجة. استخدمها بعد jmsc-problem-formulation وقبل jmsc-proofs."
 description_zh: "建立《管理科学学报》稿件的正式模型：把决策变量、参数、约束、目标函数和假设全部写清，并逐条辩护每项假设与建模目标的关系，保证模型完整且可辩护。"
 examples_zh:
   - "我的模型里假设一大堆但说不清为什么需要，帮我整理成带辩护的分类假设"
   - "要建一个两阶段决策模型投《管理科学学报》，帮我检查变量、约束和目标函数有没有缺项"
-examples_ar:
-  - "استخدم بناء النموذج — 管理科学学报 لهذه المهمة"
-  - "ساعدني في تطبيق بناء النموذج — 管理科学学报 على مشروعي الحالي"
 ---
 
 # 模型构建（jmsc-model-building）

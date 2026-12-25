@@ -1,6 +1,5 @@
 ---
 name: chief-ai-officer-advisor
-name_ar: "مستشار مسؤول AI"
 description: >-
   Use for AI strategy decisions: API vs fine-tune vs build, EU AI Act or US
   state risk classification, when self-hosting pays off, or AI hiring order.
@@ -12,7 +11,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - chief
   - ai
@@ -22,15 +20,11 @@ examples:
   - Use chief ai officer advisor for this task
   - Help me apply chief ai officer advisor to my current project
 name_zh: "首席 AI 官顾问"
-description_ar: "تُستخدم لقرارات استراتيجية AI: API مقابل الضبط الدقيق مقابل البناء، وتصنيف المخاطر في EU AI Act أو قوانين الولايات الأمريكية، ومتى تستحق الاستضافة الذاتية، أو ترتيب التوظيف في AI. تشغّل model_buildvsbuy_calculator.py وai_risk_classifier.py وai_cost_economics.py."
 description_zh: >-
   面向创业公司首席 AI 官或创始人的 AI 战略决策支持，覆盖自建还是调用 API、监管风险分类、自托管成本拐点和 AI 团队招聘顺序。
 examples_zh:
   - "我们的 AI 功能应该直接调 API 还是自己微调部署，帮我算算三年总成本"
   - "这个客服 AI 用例在欧盟 AI 法案下属于什么风险等级，该怎么治理"
-examples_ar:
-  - "استخدم مستشار مسؤول AI لهذه المهمة"
-  - "ساعدني في تطبيق مستشار مسؤول AI على مشروعي الحالي"
 ---
 
 # Chief AI Officer Advisor

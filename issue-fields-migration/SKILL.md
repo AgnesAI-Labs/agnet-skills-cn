@@ -1,23 +1,17 @@
 ---
 name: issue-fields-migration
-name_ar: "ترحيل حقول Issues"
 name_zh: "Issue 字段迁移"
-description_ar: "ترحيل جماعي للبيانات الوصفية إلى حقول مشكلات GitHub من مصدرين: تسميات المستودع (مثل تسميات الأولوية إلى حقل Priority) وحقول Project V2. يُستخدم عند قول المستخدمين \"رحّل تسمياتي إلى حقول Issues\" أو \"رحّل حقول المشروع إلى حقول Issues\" أو \"حوّل التسميات إلى حقول Issues\" أو \"انسخ قيم حقول المشروع إلى حقول Issues\"، أو عند السؤال عن اعتماد حقول Issues. حقول Issues هي بيانات وصفية مصنّفة على مستوى المؤسسة (اختيار واحد، نص، رقم، تاريخ) تستبدل الحلول الالتفافية القائمة على التسميات بحقول منظمة قابلة للبحث عبر المستودعات."
 description: "Bulk-migrate metadata to GitHub issue fields from two sources: repo labels (e.g. priority labels to a Priority field) and Project V2 fields. Use when users say \"migrate my labels to issue fields\", \"migrate project fields to issue fields\", \"convert labels to issue fields\", \"copy project field values to issue fields\", or ask about adopting issue fields. Issue fields are org-level typed metadata (single select, text, number, date) that replace label-based workarounds with structured, searchable, cross-repo fields."
 description_zh: "把仓库标签（如 priority 标签）和 Project V2 字段批量迁移到 GitHub issue fields：issue fields 是组织级结构化元数据（单选、文本、数字、日期），替代标签式变通方案。要采用 issue fields 时使用。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 examples:
   - "Migrate my priority labels to issue fields"
   - "Copy project field values to issue fields"
 examples_zh:
   - "把优先级标签迁到 issue 字段"
   - "把项目字段值复制到 issue 字段"
-examples_ar:
-  - "رحّل تسميات الأولوية الخاصة بي إلى حقول Issues"
-  - "انسخ قيم حقول المشروع إلى حقول Issues"
 author: GitHub
 version: 1.0.0
 tags:

@@ -1,6 +1,5 @@
 ---
 name: fastapi-templates
-name_ar: "قوالب FastAPI"
 description: >-
   Create production-ready FastAPI projects with async patterns, dependency
   injection, and comprehensive error handling. Use when building new FastAPI
@@ -11,7 +10,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - fastapi
   - templates
@@ -19,15 +17,11 @@ examples:
   - Use fastapi templates for this task
   - Help me apply fastapi templates to my current project
 name_zh: "FastAPI 项目模板"
-description_ar: "أنشئ مشاريع FastAPI جاهزة للإنتاج بأنماط غير متزامنة، وحقن اعتماديات، ومعالجة أخطاء شاملة. استخدم عند بناء تطبيقات FastAPI جديدة أو إعداد مشاريع API خلفية."
 description_zh: >-
   搭建生产级 FastAPI 项目结构与模板，涵盖异步模式、依赖注入、中间件、错误处理、数据库集成和测试规范。
 examples_zh:
   - "帮我从零搭一个 FastAPI 后端项目，用异步 SQLAlchemy 和依赖注入"
   - "给这个 FastAPI 项目补上规范的项目目录结构和测试示例"
-examples_ar:
-  - "استخدم قوالب FastAPI لهذه المهمة"
-  - "ساعدني في تطبيق قوالب FastAPI على مشروعي الحالي"
 ---
 
 # FastAPI Project Templates

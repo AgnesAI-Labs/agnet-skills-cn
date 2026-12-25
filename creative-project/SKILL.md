@@ -1,23 +1,17 @@
 ---
 name: creative-project
-name_ar: "مشروع إبداعي"
 name_zh: "创意视觉项目"
-description_ar: "صمّم أو راجع الهوية التجارية والهويات المرئية والشعارات والملصقات والرسوم التوضيحية وأصول وسائل التواصل باستخدام أعمال المشروع أو مراجع الصور. افحص اللغة المرئية القائمة، واختر المراجع، وكرّر على مرشحين مسمين."
 description: Design or revise branding, visual identities, logos, posters, illustrations, and social-media assets using project artwork or image references. Inspect the existing visual language, choose references, and iterate on named candidates.
 description_zh: "设计或修订品牌、视觉识别、Logo、海报、插画与社媒素材：先摸清既有视觉语言、选定参考，再在命名候选间迭代。做视觉创意工作时使用。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 examples:
   - "Design a poster for this campaign"
   - "Refresh our logo based on these references"
 examples_zh:
   - "为这次活动设计一张海报"
   - "参考这些图迭代一下我们的 Logo"
-examples_ar:
-  - "صمّم ملصقاً لهذه الحملة"
-  - "حدّث شعارنا بناءً على هذه المراجع"
 author: OpenClaw
 version: 1.0.0
 tags:

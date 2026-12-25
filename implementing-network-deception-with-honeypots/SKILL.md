@@ -1,6 +1,5 @@
 ---
 name: "implementing-network-deception-with-honeypots"
-name_ar: "الخداع الشبكي بالمصائد"
 description: >-
   Deploy and manage network honeypots using OpenCanary, T-Pot, or Cowrie to detect unauthorized access, lateral movement, and attacker reconnaissance.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - network
   - deception
@@ -18,14 +16,10 @@ examples:
   - Use implementing network deception with honeypots for this task
   - Help me apply implementing network deception with honeypots to my current project
 name_zh: "网络蜜罐欺骗"
-description_ar: "نشر وإدارة مصائد الشبكة باستخدام OpenCanary أو T-Pot أو Cowrie لكشف الوصول غير المصرح به والحركة الجانبية والاستطلاع من المهاجمين."
 description_zh: "使用 OpenCanary、T-Pot 或 Cowrie 部署和管理网络蜜罐，发现未授权访问、横向移动和攻击者侦察，为网络入侵提供早期预警信号。"
 examples_zh:
   - "用 T-Pot 部署一个网络蜜罐，记录攻击者的扫描和暴力破解行为"
   - "怎么在 DMZ 放几台 OpenCanary 和 Cowrie 蜜罐，并接入告警？"
-examples_ar:
-  - "استخدم الخداع الشبكي بالمصائد لهذه المهمة"
-  - "ساعدني في تطبيق الخداع الشبكي بالمصائد على مشروعي الحالي"
 ---
 
 # Implementing Network Deception with Honeypots

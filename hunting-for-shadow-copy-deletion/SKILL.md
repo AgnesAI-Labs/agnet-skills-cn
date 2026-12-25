@@ -1,6 +1,5 @@
 ---
 name: "hunting-for-shadow-copy-deletion"
-name_ar: "صيد حذف نسخ الظل"
 description: >-
   Runs a hypothesis-driven threat hunt for Volume Shadow Copy deletion (T1490) by querying SIEM/EDR telemetry for vssadmin, wmic shadowcopy, and PowerShell shadow-copy-deletion commands. Use when hunting for ransomware preparation or anti-forensics activity, after threat intel flags active campaigns, or when alerts trigger on shadow-copy deletion commands.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - shadow
   - copy
@@ -18,14 +16,10 @@ examples:
   - Use hunting for shadow copy deletion for this task
   - Help me apply hunting for shadow copy deletion to my current project
 name_zh: "卷影副本删除行为狩猎"
-description_ar: "يجري صيدًا مدفوعًا بالفرضيات لحذف Volume Shadow Copy (T1490) باستعلام تتبع SIEM/EDR عن أوامر vssadmin وwmic shadowcopy وأوامر حذف نسخ الظل في PowerShell. استخدمه عند صيد تجهيز الفدية أو نشاط مكافحة الطب الشرعي، أو بعد أن تشير استخبارات التهديدات إلى حملات نشطة، أو عندما تُطلق التنبيهات على أوامر حذف نسخ الظل."
 description_zh: "针对卷影副本删除（T1490）的假设驱动狩猎，通过查询 SIEM/EDR 遥测中的 vssadmin、wmic shadowcopy 与 PowerShell 删除卷影命令，识别勒索软件准备或反取证活动。"
 examples_zh:
   - "在 EDR 日志里查找 vssadmin delete shadows、wmic shadowcopy delete 等命令的执行记录"
   - "排查域内主机有没有无故删除卷影副本，判断是否是勒索软件在作准备"
-examples_ar:
-  - "استخدم صيد حذف نسخ الظل لهذه المهمة"
-  - "ساعدني في تطبيق صيد حذف نسخ الظل على مشروعي الحالي"
 ---
 
 # Hunting For Shadow Copy Deletion

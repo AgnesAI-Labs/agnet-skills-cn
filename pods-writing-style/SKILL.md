@@ -1,6 +1,5 @@
 ---
 name: "pods-writing-style"
-name_ar: "أسلوب كتابة PODS"
 description: >-
   Use when revising an ACM PODS paper for a precise model and result on the first page, exact theorem statements with matching bounds, complete and self-contained proofs (body plus at-submission appendix), honest assumptions and open cases, double-anonymous wording, and disciplined use of the acmsmall 15-page budget.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - pods
   - style
@@ -17,14 +15,10 @@ examples:
   - Use pods writing style for this task
   - Help me apply pods writing style to my current project
 name_zh: "PODS 写作风格"
-description_ar: "يُستخدم عند مراجعة ورقة ACM PODS لنموذج ونتيجة دقيقين في الصفحة الأولى، وصياغات مبرهنات دقيقة مع حدود مطابقة، وبراهين كاملة ومستقلة (المتن زائد ملحق التقديم)، وافتراضات صادقة وحالات مفتوحة، وصياغة مجهولة مزدوجاً، واستخدام منضبط لميزانية acmsmall من 15 صفحة."
 description_zh: "修改 ACM PODS 论文：第一页给出精确模型与结果，定理陈述准确且界与陈述匹配，证明完整自足（正文加随稿附录），诚实列出假设与开放问题，使用双盲措辞并严格遵守 acmsmall 15 页预算。"
 examples_zh:
   - "帮我按 PODS 风格重写第一页，把模型和结果说清楚"
   - "审稿人说定理表述太模糊，帮我逐条改为精确陈述并对应下界"
-examples_ar:
-  - "استخدم أسلوب كتابة PODS لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب كتابة PODS على مشروعي الحالي"
 ---
 
 # PODS Writing Style

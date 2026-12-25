@@ -1,23 +1,17 @@
 ---
 name: agent-sort
-name_ar: "فرز حزمة ECC"
 name_zh: "ECC 组件分拣"
-description_ar: "يبني خطة تثبيت ECC مدعومة بالأدلة لمستودع محدد بفرز المهارات والأوامر والقواعد والخطافات والإضافات إلى دلوين: DAILY وLIBRARY باستخدام جولات مراجعة متوازية واعية بالمستودع. يُستخدم عندما ينبغي تقليم ECC إلى ما يحتاجه المشروع فعلًا بدل تحميل الحزمة كاملة."
 description: Build an evidence-backed ECC install plan for a specific repo by sorting skills, commands, rules, hooks, and extras into DAILY vs LIBRARY buckets using parallel repo-aware review passes. Use when ECC should be trimmed to what a project actually needs instead of loading the full bundle.
 description_zh: "通过并行的仓库感知审查，把技能、命令、规则、钩子等 ECC 组件按 DAILY 与 LIBRARY 分类，为特定仓库生成有依据的精简安装计划。在 ECC 需要按项目实际需要裁剪时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Trim ECC to what this repo actually needs"
   - "Sort commands and hooks into daily vs library buckets"
 examples_zh:
   - "把 ECC 精简到这个仓库真正需要的范围"
   - "把这些命令和钩子按日常、储备两类分拣"
-examples_ar:
-  - "قلّم ECC إلى ما يحتاجه هذا المستودع فعلًا"
-  - "افزر الأوامر والخطافات إلى دلوين يومي ومكتبي"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

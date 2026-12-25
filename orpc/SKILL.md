@@ -1,6 +1,5 @@
 ---
 name: orpc
-name_ar: "oRPC"
 description: >-
   oRPC is a TypeScript framework for building end-to-end type-safe APIs: you
   write server procedures with Zod schemas and get a typed client, an RPC
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - typescript
   - rpc
@@ -25,15 +23,11 @@ examples:
   - Use orpc for this task
   - Help me apply orpc to my current project
 name_zh: "oRPC 类型安全 API"
-description_ar: "oRPC إطار TypeScript لبناء APIs آمنة الأنواع من الطرف إلى الطرف: تكتب إجراءات الخادم بمخططات Zod وتحصل على عميل مهيكل، ونقطة نهاية RPC، ونقطة نهاية REST، ووثيقة OpenAPI دون توليد شيفرة. استخدمه عند طلب «بناء API آمن النوع» أو «بديل tRPC مع OpenAPI» أو «API TypeScript بعقد أولاً» أو «توليد مواصفة OpenAPI من الموجّه الخاص بي» أو «مشاركة الأنواع بين الخادم والعميل»."
 description_zh: >-
   oRPC 是 TypeScript 端到端类型安全 API 框架，用 Zod 定义服务端过程即可自动得到类型化客户端、RPC 端点、REST 端点和 OpenAPI 文档，无需代码生成。
 examples_zh:
   - "给现有的 Node 服务用 oRPC 搭一套类型安全的 API"
   - "从这个 oRPC 路由生成 OpenAPI 文档给合作方团队"
-examples_ar:
-  - "استخدم oRPC لهذه المهمة"
-  - "ساعدني في تطبيق oRPC على مشروعي الحالي"
 ---
 
 # oRPC — Type-safe APIs with typed client and OpenAPI

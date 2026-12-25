@@ -1,6 +1,5 @@
 ---
 name: clerk-auth
-name_ar: "Clerk Auth"
 description: >-
   Clerk is a hosted authentication and user-management service with drop-in UI
   components, social login, email/password, organizations, RBAC and webhooks.
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - clerk
   - authentication
@@ -24,15 +22,11 @@ examples:
   - Use clerk auth for this task
   - Help me apply clerk auth to my current project
 name_zh: "Clerk 身份认证"
-description_ar: "Clerk خدمة مصادقة وإدارة مستخدمين مستضافة بمكوّنات واجهة جاهزة، ودخول اجتماعي، وبريد/كلمة مرور، ومؤسسات، وRBAC، وwebhooks. تُستخدم عند إضافة تسجيل الدخول إلى تطبيقات Next.js أو React أو Express، أو حماية المسارات بـ clerkMiddleware، أو إعداد مؤسسات وأدوار متعددة المستأجرين، أو مزامنة مستخدمي Clerk مع قاعدة بياناتك."
 description_zh: >-
   Clerk 是托管身份认证与用户管理服务，提供现成登录组件、社交登录、多租户组织、RBAC 和 Webhook，适用于 Next.js、React、Express 应用的登录与路由保护。
 examples_zh:
   - "用 Clerk 给这个 Next.js 应用加上登录，保护 /dashboard 下的所有路由"
   - "配置 Clerk 组织角色，只允许管理员创建项目并把用户同步到 Postgres"
-examples_ar:
-  - "استخدم Clerk Auth لهذه المهمة"
-  - "ساعدني في تطبيق Clerk Auth على مشروعي الحالي"
 ---
 
 # Clerk Authentication

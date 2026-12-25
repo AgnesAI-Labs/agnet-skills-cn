@@ -1,23 +1,17 @@
 ---
 name: peekaboo
-name_ar: "Peekaboo"
 name_zh: "macOS UI 自动化"
-description_ar: "التقط واجهة macOS وأتمتها باستخدام Peekaboo CLI."
 description: Capture and automate macOS UI with the Peekaboo CLI.
 description_zh: "用 Peekaboo CLI 检查并自动化 macOS UI：定位目标元素、执行操作并验证结果（示例为 v4 语法，先查版本与 help）。需要操控 Mac 界面时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 examples:
   - "Click the submit button and verify"
   - "Screenshot this dialog after the action"
 examples_zh:
   - "点一下提交按钮并验证结果"
   - "操作完给这个对话框截个图"
-examples_ar:
-  - "انقر على زر الإرسال وتحقق"
-  - "التقط لقطة لهذا الحوار بعد الإجراء"
 author: OpenClaw
 version: 1.0.0
 tags:

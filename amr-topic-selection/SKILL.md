@@ -1,6 +1,5 @@
 ---
 name: "amr-topic-selection"
-name_ar: "اختيار الموضوع AMR"
 description: >-
   Use when the theoretical puzzle is the bottleneck for an Academy of Management Review (AMR) manuscript — deciding whether an idea is theory-worthy and AMR-fit before any theorizing begins. Frames the puzzle; it does NOT build constructs (that is amr-theory-development) or design any empirical study (AMR has none).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - amr
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use amr topic selection for this task
   - Help me apply amr topic selection to my current project
 name_zh: "《Academy of Management Review》选题定位"
-description_ar: "يُستخدم عندما يكون اللغز النظري عنق الزجاجة لمخطوطة Academy of Management Review (AMR) — تقرير ما إذا كانت الفكرة تستحق النظرية وتناسب AMR قبل أي تنظير. يؤطّر اللغز؛ ولا يبني المفاهيم (amr-theory-development) أو يصمّم أي دراسة تجريبية (لا تملك AMR أيًا)."
 description_zh: "当理论困惑是 AMR 稿件的瓶颈时，判断一个想法是否够得上理论构建并符合 AMR 定位：是否存在值得解释的「理论困惑」，而非只是可执行的实证研究。"
 examples_zh:
   - "我这个现象挺有意思但还没有理论，够不够格投 AMR"
   - "帮我判断这个想法是值得构建理论还是只是一个该去跑数据的实证研究"
-examples_ar:
-  - "استخدم اختيار الموضوع AMR لهذه المهمة"
-  - "ساعدني في تطبيق اختيار الموضوع AMR على مشروعي الحالي"
 ---
 
 # Topic Selection: Is There a Theoretical Puzzle? (amr-topic-selection)

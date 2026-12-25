@@ -1,6 +1,5 @@
 ---
 name: reflect
-name_ar: "تأمل ومراجعة الاتجاه"
 description: >-
   Use when the user says 'step back', 'zoom out', 'are we on track' or 'sanity
   check this', or work has gone deep into details without a check on direction.
@@ -11,22 +10,17 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - reflect
 examples:
   - Use reflect for this task
   - Help me apply reflect to my current project
 name_zh: "方向校准复盘"
-description_ar: "استخدمه عندما يقول المستخدم «تراجع خطوة» أو «انظر من بعيد» أو «هل نحن على المسار الصحيح» أو «تحقق من هذا»، أو عندما يغوص العمل في التفاصيل دون التحقق من الاتجاه. يعيد تقييم الاتجاه والافتراضات والتحيز عبر خمسة أبعاد."
 description_zh: >-
   在讨论陷入细节时暂停下来，从宏观视角、差距分析、反思性提问、偏见检查和上下文对齐五个维度重新评估方向与假设，并给出继续、转向或暂停的明确建议。
 examples_zh:
   - "我们是不是有点钻牛角尖了，帮我退一步看看整体方向对不对"
   - "暂停一下做个 sanity check，评估当前方案有没有遗漏的前提"
-examples_ar:
-  - "استخدم تأمل ومراجعة الاتجاه لهذه المهمة"
-  - "ساعدني في تطبيق تأمل ومراجعة الاتجاه على مشروعي الحالي"
 ---
 
 # Reflect — Mid-Conversation Reassessment

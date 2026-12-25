@@ -1,6 +1,5 @@
 ---
 name: "cikm-review-process"
-name_ar: "عملية مراجعة CIKM"
 description: >-
   Use when reasoning about CIKM peer review — the EasyChair pipeline (double-blind for Full/Short, single-blind for Applied/Resource/Demo), the mixed IR/data-mining/knowledge-management reviewer pool, per-track evaluation criteria, the ACM Peer Review Policy including the no-AI-written-reviews rule, notification timing, and what actually moves borderline decisions.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cikm
   - review
@@ -18,14 +16,10 @@ examples:
   - Use cikm review process for this task
   - Help me apply cikm review process to my current project
 name_zh: "CIKM 审稿流程"
-description_ar: "تُستخدم عند التفكير في مراجعة أقران CIKM — خط EasyChair (مزدوج التعمية لـ Full/Short، أحادي التعمية لـ Applied/Resource/Demo)، ومجمّع مراجعين مختلط من IR/تنقيب البيانات/إدارة المعرفة، ومعايير التقييم لكل مسار، وسياسة ACM Peer Review بما فيها قاعدة عدم قبول مراجعات مكتوبة بـ AI، وتوقيت الإشعار، وما يحرّك القرارات الحدية فعلًا."
 description_zh: "解析 CIKM 审稿机制：EasyChair 流程、Full/Short 双盲与 Applied/Resource/Demo 单盲、IR/数据挖掘/知识管理混合审稿人池及各 track 的评价标准，同时说明 ACM 审稿政策中的禁止 AI 写审稿规定与通知节点。"
 examples_zh:
   - "我投的是 CIKM Short track，帮我分析双盲和混合审稿人池会关注什么"
   - "帮我按 CIKM 2026 审稿时间线倒排修改和准备计划，注意没有 author response"
-examples_ar:
-  - "استخدم عملية مراجعة CIKM لهذه المهمة"
-  - "ساعدني في تطبيق عملية مراجعة CIKM على مشروعي الحالي"
 ---
 
 # CIKM Review Process

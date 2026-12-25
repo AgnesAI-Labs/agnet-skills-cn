@@ -1,6 +1,5 @@
 ---
 name: "icalp-reproducibility"
-name_ar: "قابلية استنساخ ICALP"
 description: >-
   Use when making an ICALP (EATCS) theory result independently checkable — writing complete, self-contained proofs in the appendix and a full version (arXiv/ECCC/HAL), pinning any computational steps to reproducible certificates, and (optionally) formalizing key theorems in Coq/Lean/Isabelle, since ICALP has no runnable-artifact track and proof verifiability is the analogue of reproducibility.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - icalp
   - reproducibility
@@ -17,14 +15,10 @@ examples:
   - Use icalp reproducibility for this task
   - Help me apply icalp reproducibility to my current project
 name_zh: "ICALP 可复现性"
-description_ar: "استخدمه عند جعل نتيجة نظرية في ICALP (EATCS) قابلة للفحص المستقل — كتابة أدلة كاملة قائمة بذاتها في الملحق ونسخة كاملة (arXiv/ECCC/HAL)، وتثبيت أي خطوات حسابية بشهادات قابلة للتكرار، و(اختياريًا) صياغة النظريات الرئيسية شكليًا في Coq/Lean/Isabelle، لأن ICALP لا تملك مسار مواد قابلة للتشغيل وقابلية التحقق من الإثبات هي نظير قابلية الاستنساخ."
 description_zh: "让 ICALP 理论结果可被独立核查：在附录和完整版（arXiv/ECCC/HAL）中给出自洽完整的证明，把计算步骤固定为可复现证书，并可选在 Coq/Lean/Isabelle 中形式化关键定理，因为证明可验证性就是理论会议的复现标准。"
 examples_zh:
   - "帮我把 ICALP 论文的完整证明补全到 appendix 并准备 arXiv 全版本"
   - "我想把 ICALP 论文的核心定理在 Lean 里形式化，值得做吗、怎么对应到完整版？"
-examples_ar:
-  - "استخدم قابلية استنساخ ICALP لهذه المهمة"
-  - "ساعدني في تطبيق قابلية استنساخ ICALP على مشروعي الحالي"
 ---
 
 # ICALP Reproducibility (proof verifiability and the full version)

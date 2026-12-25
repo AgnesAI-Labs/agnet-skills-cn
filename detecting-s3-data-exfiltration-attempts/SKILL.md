@@ -1,6 +1,5 @@
 ---
 name: "detecting-s3-data-exfiltration-attempts"
-name_ar: "كشف تسريب بيانات S3"
 description: >-
   'Detecting data exfiltration attempts from AWS S3 buckets by analyzing CloudTrail S3 data events, VPC Flow Logs, GuardDuty findings, Amazon Macie alerts, and S3 access patterns to identify unauthorized bulk downloads and cross-account data transfers. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - s3
   - data
@@ -19,14 +17,10 @@ examples:
   - Use detecting s3 data exfiltration attempts for this task
   - Help me apply detecting s3 data exfiltration attempts to my current project
 name_zh: "S3 数据外泄检测"
-description_ar: "اكتشف محاولات تسريب البيانات من حزم AWS S3 بتحليل أحداث بيانات S3 في CloudTrail، وسجلات VPC Flow Logs، ونتائج GuardDuty، وتنبيهات Amazon Macie، وأنماط الوصول إلى S3 لتحديد التنزيلات الجماعية غير المصرح بها ونقل البيانات بين الحسابات."
 description_zh: "分析 CloudTrail S3 数据事件、VPC Flow Logs、GuardDuty 发现、Amazon Macie 告警和 S3 访问模式，识别针对 AWS S3 存储桶的未授权批量下载和跨账户数据传输。"
 examples_zh:
   - "分析 CloudTrail 的 S3 数据事件，找出异常的大量对象下载"
   - "排查有没有别的 AWS 账户在批量复制我们的 S3 桶数据"
-examples_ar:
-  - "استخدم كشف تسريب بيانات S3 لهذه المهمة"
-  - "ساعدني في تطبيق كشف تسريب بيانات S3 على مشروعي الحالي"
 ---
 
 # Detecting S3 Data Exfiltration Attempts

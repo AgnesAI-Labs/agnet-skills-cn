@@ -1,6 +1,5 @@
 ---
 name: "jhr-tables-figures"
-name_ar: "الجداول والأشكال — JHR"
 description: >-
   Use when preparing Journal of Human Resources (JHR) tables, figures, online appendix exhibits, reconciliation tables, event-study and first-stage diagnostics, and policy-readable empirical displays that fit inside the page limit counting tables and figures.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jhr
   - tables
@@ -18,14 +16,10 @@ examples:
   - Use jhr tables figures for this task
   - Help me apply jhr tables figures to my current project
 name_zh: "《Journal of Human Resources》图表规范"
-description_ar: "استخدمها عند إعداد جداول Journal of Human Resources (JHR)، والأشكال، وعروض الملحق الإلكتروني، وجداول المصالحة، وتشخيصات دراسات الأحداث والمرحلة الأولى، وعروض تجريبية مقروءة سياسيًا تتسع ضمن حد الصفحات الذي يحسب الجداول والأشكال."
 description_zh: "为《Journal of Human Resources》（JHR）准备表格、图、在线附录展品和前人与本文结果对照表：包含事件研究与第一阶段诊断，并让表图计入 40 页限制后仍然精炼易读。"
 examples_zh:
   - "我的 JHR 表太多超出篇幅了，帮我精简并整理在线附录结构"
   - "帮我做一张和前人类似研究对照的估计表，放进 JHR 稿件里"
-examples_ar:
-  - "استخدم الجداول والأشكال — JHR لهذه المهمة"
-  - "ساعدني في تطبيق الجداول والأشكال — JHR على مشروعي الحالي"
 ---
 
 # Tables & Figures (jhr-tables-figures)

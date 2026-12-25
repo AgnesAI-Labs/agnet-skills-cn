@@ -1,23 +1,17 @@
 ---
 name: email-drafter
-name_ar: "صياغة رسائل البريد"
 name_zh: "邮件代笔"
-description_ar: "اكتب مسودات رسائل بريد مهنية وراجعها لتطابق أسلوبك الكتابي الشخصي. يحلّل رسائلك المرسلة من حيث النبرة والتحية والبنية وأنماط التوقيع عبر WorkIQ، ثم يولّد مسودات واعية بالسياق لأي مستلم. استخدمها لـ: draft email، write email، compose email، reply email، follow-up email، analyze email tone، email style."
 description: "Draft and review professional emails that match your personal writing style. Analyzes your sent emails for tone, greeting, structure, and sign-off patterns via WorkIQ, then generates context-aware drafts for any recipient. USE FOR: draft email, write email, compose email, reply email, follow-up email, analyze email tone, email style."
 description_zh: "起草和评审符合个人写作风格的专业邮件：经 WorkIQ 分析已发邮件的语气、称呼、结构与落款模式，为任意收件人生成上下文感知的草稿。要写正式邮件时使用。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 examples:
   - "Draft a reply to this client email"
   - "Write a follow-up email to the vendor"
 examples_zh:
   - "按我的风格起草一封回复客户的邮件"
   - "给供应商写一封跟进邮件"
-examples_ar:
-  - "اكتب ردًا على رسالة العميل هذه"
-  - "اكتب رسالة متابعة إلى المورّد"
 author: GitHub
 version: 1.0.0
 tags:

@@ -1,6 +1,5 @@
 ---
 name: "journal-of-operations-management"
-name_ar: "دليل التقديم إلى مجلة إدارة العمليات (JOM)"
 description: >-
   Use when targeting Journal of Operations Management (JOM) or deciding whether an empirical / survey-based / behavioral operations-and-supply-chain manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - operations
@@ -18,14 +16,10 @@ examples:
   - Use journal of operations management for this task
   - Help me apply journal of operations management to my current project
 name_zh: "《Journal of Operations Management》期刊匹配"
-description_ar: "استخدم هذه المهارة عند استهداف مجلة إدارة العمليات (JOM) أو عند تحديد ما إذا كانت مخطوطة تجريبية أو استقصائية أو سلوكية في إدارة العمليات وسلاسل التوريد تناسب هذه المجلة. تضمّن ملاءمة المجلة، وصياغة الإطار، ومعيار المنهج والأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، ومبادئ الرفض المكتبي."
 description_zh: "判断运营与供应链管理实证稿件是否适合 Journal of Operations Management（注意与管理学 Journal of Management 区分），该刊偏重问卷、行为与理论驱动的实证研究并重视构念测量，帮助匹配设计与投稿要求。"
 examples_zh:
   - "这篇供应链韧性问卷调查稿适合投 Journal of Operations Management 吗？"
   - "投 JOM 运营管理前检查构念测量和研究设计"
-examples_ar:
-  - "استخدم دليل التقديم إلى مجلة إدارة العمليات (JOM) لهذه المهمة"
-  - "ساعدني في تطبيق دليل التقديم إلى مجلة إدارة العمليات (JOM) على مشروعي الحالي"
 ---
 
 # Journal of Operations Management (journal-of-operations-management)

@@ -1,6 +1,5 @@
 ---
 name: "ecj-rebuttal"
-name_ar: "رد مراجعة EJ"
 description: >-
   Use when a The Economic Journal (EJ) decision letter (R&R or reject-with-encouragement) has arrived and you need to draft the response-to-referees letter and revision plan. Structures the response and the diff; it does not redo the analysis (route back to ecj-identification / ecj-theory-model / ecj-robustness first).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ecj
   - rebuttal
@@ -17,14 +15,10 @@ examples:
   - Use ecj rebuttal for this task
   - Help me apply ecj rebuttal to my current project
 name_zh: "《The Economic Journal》审稿回复"
-description_ar: "استخدمها عندما تصل رسالة قرار The Economic Journal (EJ) (R&R أو رفض مع تشجيع) وتحتاج إلى صياغة خطاب الرد على المحكّمين وخطة المراجعة. تهيكل الرد والفرق؛ ولا تعيد التحليل (عُد أولًا إلى ecj-identification / ecj-theory-model / ecj-robustness)."
 description_zh: "收到 The Economic Journal 的 R&R 或鼓励再投决定信后，起草给审稿人的逐条回复和修改计划：梳理编辑信与审稿意见的优先级，安排哪些修改执行、哪些礼貌反驳，并整理修改差异。"
 examples_zh:
   - "收到 The Economic Journal 的 R&R 了，帮我按审稿意见列一份逐条修改和回复计划"
   - "审稿人要求重做稳健性检验，帮我规划修改顺序并起草 point-by-point response letter"
-examples_ar:
-  - "استخدم رد مراجعة EJ لهذه المهمة"
-  - "ساعدني في تطبيق رد مراجعة EJ على مشروعي الحالي"
 ---
 
 # R&R Response & Rebuttal (ecj-rebuttal)

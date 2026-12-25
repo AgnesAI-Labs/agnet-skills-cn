@@ -1,8 +1,6 @@
 ---
 name: find-bugs
-name_ar: "العثور على الأخطاء"
 name_zh: 缺陷与安全隐患排查
-description_ar: "العثور على الأخطاء والثغرات الأمنية ومشكلات جودة الكود في تغييرات الفرع المحلي. يُستخدم عند الطلب لمراجعة التغييرات أو اكتشاف الأخطاء أو مراجعة الأمن أو تدقيق الكود في الفرع الحالي."
 description: >-
   Find bugs, security vulnerabilities, and code quality issues in local branch
   changes. Use when asked to review changes, find bugs, security review, or
@@ -12,15 +10,10 @@ description_zh: >-
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples_zh:
   - 看看这次改动有没有 bug
   - 这段 diff 有什么风险
   - 查一下有没有安全问题
-examples_ar:
-  - "ابحث عن الأخطاء في تغييرات فرعي"
-  - "دقّق هذا الفرق بحثًا عن مشكلات"
-  - "هل توجد مشكلات أمنية في هذه التغييرات"
 examples:
   - Find bugs in my branch changes
   - Audit this diff for problems

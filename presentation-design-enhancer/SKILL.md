@@ -1,6 +1,5 @@
 ---
 name: presentation-design-enhancer
-name_ar: "محسّن تصميم العروض"
 description: >-
   Transform text-heavy slides into visual storytelling. Suggest layout
   improvements, icon usage, and data visualization.
@@ -10,7 +9,6 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - presentation
   - design
@@ -19,15 +17,11 @@ examples:
   - Use presentation design enhancer for this task
   - Help me apply presentation design enhancer to my current project
 name_zh: "PPT 视觉优化"
-description_ar: "حوّل الشرائح المزدحمة بالنصوص إلى سرد بصري. اقترح تحسينات التخطيط واستخدام الأيقونات وتصور البيانات."
 description_zh: >-
   把文字堆砌的幻灯片改造成有视觉叙事的演示文稿，针对布局调整、图标运用和数据可视化给出具体、可执行的改进建议。
 examples_zh:
   - "我这页 PPT 全是文字，帮我重新排版并建议用哪些图标"
   - "把这份季度汇报里的数据改成更直观的图表展示"
-examples_ar:
-  - "استخدم محسّن تصميم العروض لهذه المهمة"
-  - "ساعدني في تطبيق محسّن تصميم العروض على مشروعي الحالي"
 ---
 
 # Presentation Design Enhancer

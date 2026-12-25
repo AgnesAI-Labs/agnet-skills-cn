@@ -1,23 +1,17 @@
 ---
 name: django-patterns
-name_ar: "أنماط Django"
 name_zh: "Django 架构模式"
-description_ar: "أنماط معمارية Django، وتصميم REST API بـ DRF، وأفضل ممارسات ORM، والتخزين المؤقت، والإشارات، والوسيط، وتطبيقات Django بمستوى الإنتاج."
 description: Django architecture patterns, REST API design with DRF, ORM best practices, caching, signals, middleware, and production-grade Django apps.
 description_zh: "Django 架构模式：DRF 的 REST API 设计、ORM 最佳实践、缓存、signals、中间件与生产级应用结构。构建可扩展的 Django 应用时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 examples:
   - "Design the DRF API structure properly"
   - "Review our ORM queries for N+1 issues"
 examples_zh:
   - "把 DRF 的接口结构设计好"
   - "查一下我们的 ORM 有没有 N+1 问题"
-examples_ar:
-  - "صمّم بنية DRF API بشكل صحيح"
-  - "راجع استعلامات ORM لدينا بحثًا عن مشكلات N+1"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

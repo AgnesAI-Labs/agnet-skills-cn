@@ -1,8 +1,6 @@
 ---
 name: information-verification-citation
-name_ar: "التحقق من المعلومات والاستشهادات"
 name_zh: 信息核查与引用整理
-description_ar: "هل الادعاءات في مقال أو تقرير أو حتى جملة واحدة صحيحة؟ هل تتطابق الأرقام؟ هل يمكن تتبع الاستشهادات إلى مصادرها؟ يفكّك الادعاءات القابلة للتحقق، ويفحصها مقابل المواد التي توفرها والمصادر المتاحة لتقديم استنتاجات وأدلة داعمة واقتراحات تعديل، ويجمع قائمة مراجع. لا يختلق أدبيات أو معرّفات DOI أو روابط دون أساس. مثالي للتحقق من الحقائق واتساق العبارات والمراجع قبل التقديم."
 description: >-
   Are the claims in an article, report, or even a single sentence correct? Do the numbers match
   up? Can the citations be traced back? Break down the verifiable claims, check them against the
@@ -16,11 +14,8 @@ description_zh: >-
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 examples_zh:
   - 帮我核查这篇文章里的数据和引用，没依据的标出来。
-examples_ar:
-  - "تحقق من الأرقام والاستشهادات في هذا المقال وحدّد أي شيء بلا مصدر."
 examples:
   - Check the numbers and citations in this article and flag anything without a source.
 license: MIT

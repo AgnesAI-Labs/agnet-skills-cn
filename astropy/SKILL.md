@@ -1,6 +1,5 @@
 ---
 name: astropy
-name_ar: "Astropy"
 description: >-
   Core Python library for astronomy and astrophysics workflows that need Astropy
   APIs, including units/quantities, coordinates, FITS I/O, tables, time systems,
@@ -12,22 +11,17 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - astropy
 examples:
   - Use astropy for this task
   - Help me apply astropy to my current project
 name_zh: "Astropy 天文数据分析"
-description_ar: "مكتبة Python الأساسية لسير عمل الفلك والفيزياء الفلكية التي تحتاج واجهات Astropy، بما في ذلك الوحدات/الكميات والإحداثيات وإدخال/إخراج FITS والجداول وأنظمة الوقت وWCS وعلم الكونيات. يُستخدم عند تنفيذ أو تصحيح كود تحليل البيانات الفلكية بـ Astropy."
 description_zh: >-
   使用 Python 天文学核心库 Astropy 完成单位换算、坐标变换、FITS 文件读写、时间处理、WCS 和宇宙学计算等天文数据分析任务。
 examples_zh:
   - "用 Astropy 把赤经赤纬从 ICRS 转换到银道坐标系"
   - "帮我读取这个 FITS 文件里的图像数据，做坐标换算和源表筛选"
-examples_ar:
-  - "استخدم Astropy لهذه المهمة"
-  - "ساعدني في تطبيق Astropy على مشروعي الحالي"
 ---
 
 # Astropy

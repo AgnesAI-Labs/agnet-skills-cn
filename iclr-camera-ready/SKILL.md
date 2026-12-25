@@ -1,6 +1,5 @@
 ---
 name: "iclr-camera-ready"
-name_ar: "نسخة ICLR النهائية"
 description: >-
   Use when preparing an accepted ICLR paper for camera-ready submission, OpenReview metadata, poster instructions, slide deck, project page, video, and publication logistics. Use when de-anonymizing the final PDF, folding in promised discussion-period fixes, confirming the camera-ready page allowance for the current cycle, or assembling poster and presentation assets for ICLR's poster-heavy program.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - iclr
   - camera
@@ -18,14 +16,10 @@ examples:
   - Use iclr camera ready for this task
   - Help me apply iclr camera ready to my current project
 name_zh: "ICLR 最终版准备"
-description_ar: "استخدمه عند إعداد ورقة ICLR مقبولة للتقديم النهائي وبيانات OpenReview الوصفية وتعليمات الملصق وشرائح العرض وصفحة المشروع والفيديو ولوجستيات النشر. استخدمه عند إزالة تعمية PDF النهائي، أو دمج الإصلاحات الموعودة في فترة النقاش، أو تأكيد مساحة صفحات النسخة النهائية للدورة الحالية، أو تجميع أصول الملصق والعرض لبرنامج ICLR الكثيف بالملصقات."
 description_zh: "为录用的 ICLR 论文准备最终版及配套材料：解除匿名、把讨论期承诺的修改并入最终 PDF、确认当届最终版页数（ICLR 2027 正文放宽到 10 页），并完善 OpenReview 元数据、海报、幻灯片、项目页和视频等以海报为主的项目素材。"
 examples_zh:
   - "ICLR 录用了，帮我把讨论期答应的修改和匿名信息一起处理到最终版"
   - "ICLR camera-ready 阶段除了 PDF 还要准备哪些海报、视频和项目页材料？"
-examples_ar:
-  - "استخدم نسخة ICLR النهائية لهذه المهمة"
-  - "ساعدني في تطبيق نسخة ICLR النهائية على مشروعي الحالي"
 ---
 
 # ICLR Camera Ready

@@ -1,6 +1,5 @@
 ---
 name: "jape-submission"
-name_ar: "تقديم مخطوطة إلى JAE"
 description: >-
   Use when running the final pre-submission preflight for the Journal of Applied Econometrics (JAE) via Editorial Express — Free Format PDF submission, the 100-word citation-free summary, the 35-page limit, any-consistent-style references, the no-submission-fee policy, the optional open-access charge, and the three-papers-under-review cap. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jape
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use jape submission for this task
   - Help me apply jape submission to my current project
 name_zh: "《Journal of Applied Econometrics》投稿检查"
-description_ar: "يُستخدم عند إجراء الفحص النهائي قبل التقديم لمخطوطة Journal of Applied Econometrics (JAE) عبر Editorial Express — تقديم PDF بصيغة Free Format، والملخص المحدد بـ 100 كلمة الخالي من الاقتباسات، وحد 35 صفحة، ومراجع بأي أسلوب متسق، وسياسة عدم وجود رسوم تقديم، ورسوم الوصول المفتوح الاختيارية، وحد ثلاث أوراق قيد المراجعة. فحوصات نهائية؛ ولا يصوغ المحتوى."
 description_zh: "执行《Journal of Applied Econometrics》投前检查：Editorial Express 的 Free Format PDF、100 词无引用摘要、35 页正文上限、任意一致参考文献格式、免投稿费与在审不超三篇的限制。"
 examples_zh:
   - "准备在 Editorial Express 提交 Journal of Applied Econometrics 稿件，帮我核对页数、摘要和费用规则"
   - "帮我检查这篇应用计量论文的 100 词无引用摘要和 35 页限制是否符合要求"
-examples_ar:
-  - "استخدم تقديم مخطوطة إلى JAE لهذه المهمة"
-  - "ساعدني في تطبيق تقديم مخطوطة إلى JAE على مشروعي الحالي"
 ---
 
 # Submission Preflight for JAE (jape-submission)

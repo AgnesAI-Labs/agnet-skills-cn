@@ -1,6 +1,5 @@
 ---
 name: "hrm-tables-figures"
-name_ar: "جداول ورسوم HRM"
 description: >-
   Use when exhibits are the bottleneck for a Human Resource Management (Wiley "HRM") manuscript — the descriptives/correlation table, the model build-up, interaction and simple-slope plots, the theoretical-model figure, and (for qualitative work) the data-structure figure. Builds reader-ready exhibits; it does not run the analysis (hrm-data-analysis).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - hrm
   - tables
@@ -18,14 +16,10 @@ examples:
   - Use hrm tables figures for this task
   - Help me apply hrm tables figures to my current project
 name_zh: "《Human Resource Management》图表制作"
-description_ar: "استخدمه عندما تكون العروض عنق الزجاجة لمخطوطة في Human Resource Management (Wiley «HRM») — جدول الوصفية/الارتباط، وبناء النموذج، ورسوم التفاعل والميل البسيط، وشكل النموذج النظري، و(للأعمال النوعية) شكل بنية البيانات. يبني عروضًا جاهزة للقارئ؛ ولا يشغّل التحليل (hrm-data-analysis)."
 description_zh: "为 Human Resource Management 稿件制作符合管理学期刊规范的图表：含均值、标准差与信度的描述统计与相关表、模型递进表、交互与简单斜率图、理论模型图，以及定性研究的数据结构图；不负责分析。"
 examples_zh:
   - "我的 HRM 相关表缺了均值和信度，回归表也没体现模型递进，帮我重做表格"
   - "这篇 Human Resource Management 论文有显著交互项但没画图，帮我设计简单斜率图"
-examples_ar:
-  - "استخدم جداول ورسوم HRM لهذه المهمة"
-  - "ساعدني في تطبيق جداول ورسوم HRM على مشروعي الحالي"
 ---
 
 # Tables & Figures (hrm-tables-figures)

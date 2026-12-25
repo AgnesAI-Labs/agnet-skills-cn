@@ -1,6 +1,5 @@
 ---
 name: data-migration
-name_ar: "ترحيل البيانات"
 description: >-
   Plans and scripts data migrations between SQL databases: schema mapping, type
   conversion, batched and resumable loading, validation and cutover. Use when
@@ -15,7 +14,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - migration
   - database
@@ -26,15 +24,11 @@ examples:
   - Use data migration for this task
   - Help me apply data migration to my current project
 name_zh: "数据迁移"
-description_ar: "يخطط ويكتب سكربتات ترحيل البيانات بين قواعد SQL: تعيين المخطط، وتحويل الأنواع، والتحميل بالدفعات القابل للاستئناف، والتحقق والتحويل النهائي. استخدمه عندما يذكر المستخدم \"data migration\" أو \"database migration\" أو \"migrate from MySQL to PostgreSQL\" أو \"schema migration\" أو \"ETL pipeline\" أو \"data transfer\" أو \"database consolidation\" أو \"legacy migration\" أو \"move data between databases\". يغطي تحليل المخطط والتعيين والتحويل والمعالجة بالدفعات والتحقق وتخطيط التحويل النهائي. لتحسين الاستعلامات أثناء الترحيل، انظر sql-optimizer."
 description_zh: >-
   规划和编写 SQL 数据库之间的数据迁移脚本，涵盖 schema 分析映射、类型转换、按依赖顺序批量加载、断点续传、迁移后校验和切换计划，可先在预发环境试运行。
 examples_zh:
   - "帮我规划一份从 MySQL 迁移到 PostgreSQL 的方案，包括字段映射和批量加载脚本"
   - "把两个老库合并成一个，生成迁移脚本并做行数和校验和验证"
-examples_ar:
-  - "استخدم ترحيل البيانات لهذه المهمة"
-  - "ساعدني في تطبيق ترحيل البيانات على مشروعي الحالي"
 ---
 
 # Data Migration

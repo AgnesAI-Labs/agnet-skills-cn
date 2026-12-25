@@ -1,6 +1,5 @@
 ---
 name: "bjps-submission"
-name_ar: "إرسال BJPS"
 description: >-
   Use when running the final pre-submission preflight for the British Journal of Political Science (BJPS) — format selection, double-blind anonymization, word/abstract caps, Cambridge (Harvard author-date) house style, ORCID, and declarations. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - bjps
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use bjps submission for this task
   - Help me apply bjps submission to my current project
 name_zh: "《British Journal of Political Science》投稿检查"
-description_ar: "تُستخدم عند تنفيذ فحص الجاهزية النهائي قبل الإرسال إلى British Journal of Political Science (BJPS) — اختيار التنسيق، وإخفاء الهوية المزدوج، وحدود الكلمات/الملخص، وأسلوب الدار في Cambridge (Harvard author-date)، وORCID، والإقرارات. فحوصات نهائية؛ ولا تكتب المحتوى."
 description_zh: "投稿 British Journal of Political Science 前的最终核对，涵盖 Research Article、Letter、Comment 的格式选择、双盲匿名化、字数与摘要上限、Cambridge Harvard 作者-年份体例、ORCID 与声明。"
 examples_zh:
   - "明天投 BJPS，帮我检查匿名化和格式是否符合 Research Article 要求"
   - "BJPS 的参考文献体例和摘要字数上限是什么？"
-examples_ar:
-  - "استخدم إرسال BJPS لهذه المهمة"
-  - "ساعدني في تطبيق إرسال BJPS على مشروعي الحالي"
 ---
 
 # Submission Preflight (bjps-submission)

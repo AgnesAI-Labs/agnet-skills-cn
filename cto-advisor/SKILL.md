@@ -1,6 +1,5 @@
 ---
 name: cto-advisor
-name_ar: "مستشار التقنية (CTO)"
 description: >-
   CTO decisions: tech debt, architecture direction, scaling the engineering
   team, technology evaluation, DORA metrics. Use whenever the user asks whether
@@ -11,7 +10,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - cto
   - advisor
@@ -19,15 +17,11 @@ examples:
   - Use cto advisor for this task
   - Help me apply cto advisor to my current project
 name_zh: "CTO 技术顾问"
-description_ar: "قرارات CTO: الدين التقني، واتجاه المعمارية، وتوسيع فريق الهندسة، وتقييم التقنية، ومقاييس DORA. استخدمه كلما سأل المستخدم هل يعيد الكتابة، أو كيف ينمّي فريق الهندسة، أو على أي تقنية يراهن."
 description_zh: >-
   面向 CTO 的技术决策支持：技术债评估、架构方向、研发团队扩张、技术选型、构建还是采购以及 DORA 指标分析。
 examples_zh:
   - "我们这套老系统是该重写还是逐步重构，帮我从技术债和成本角度评估"
   - "研发团队明年要从 20 人扩到 60 人，帮我规划组织架构和关键技术选型"
-examples_ar:
-  - "استخدم مستشار التقنية (CTO) لهذه المهمة"
-  - "ساعدني في تطبيق مستشار التقنية (CTO) على مشروعي الحالي"
 ---
 
 # CTO Advisor

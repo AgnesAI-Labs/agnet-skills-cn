@@ -1,6 +1,5 @@
 ---
 name: "sci-writing"
-name_ar: "كتابة Science"
 description: >-
   Use when choosing the Science (AAAS) Research Article format (standard vs extended online) and holding its length and structure budgets — main-text word caps, figure caps, argument-ordered Results, and deciding what belongs in the main text versus Supplementary Materials.
 author: "brycewang-stanford"
@@ -9,21 +8,16 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - sci
 examples:
   - Use sci writing for this task
   - Help me apply sci writing to my current project
 name_zh: "《Science》正文写作"
-description_ar: "يُستخدم عند اختيار تنسيق Research Article في Science (AAAS) (قياسي مقابل موسّع عبر الإنترنت) والالتزام بميزانيات الطول والبنية: حدود كلمات النص الرئيسي وحدود الأشكال، ونتائج مرتبة حسب الحجة، وتحديد ما يتبع النص الرئيسي وما يتبع Supplementary Materials."
 description_zh: "选定 Science（AAAS）研究论文格式（标准版或扩展在线版）并管住篇幅与结构：正文字数上限、图表数量、按论证逻辑而非实验顺序组织结果，以及决定什么留在正文、什么放进补充材料。"
 examples_zh:
   - "这篇 Science 稿件正文超字数了，帮我从方法和结果里精简"
   - "帮我判断该用标准研究论文还是扩展在线格式，并重排结果结构"
-examples_ar:
-  - "استخدم كتابة Science لهذه المهمة"
-  - "ساعدني في تطبيق كتابة Science على مشروعي الحالي"
 ---
 
 # Main-Text Writing & Format (sci-writing)

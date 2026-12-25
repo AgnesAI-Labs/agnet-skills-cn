@@ -1,6 +1,5 @@
 ---
 name: "aistats-review-process"
-name_ar: "عملية مراجعة AISTATS"
 description: >-
   Use when explaining or planning around AISTATS peer review, OpenReview review release, author-reviewer discussion, reviewer volunteer expectations, reviewer confidentiality, decision criteria, meta-review dynamics, the statistician-heavy reviewer pool, and PMLR proceedings outcomes.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - aistats
   - review
@@ -18,14 +16,10 @@ examples:
   - Use aistats review process for this task
   - Help me apply aistats review process to my current project
 name_zh: "AISTATS 审稿流程"
-description_ar: "يُستخدم عند شرح أو التخطيط حول مراجعة الأقران في AISTATS، وإصدار مراجعات OpenReview، ونقاش المؤلف–المحكم، وتوقعات تطوّع المحكمين، وسرية المحكمين، ومعايير القرار، وديناميكيات المراجعة الشاملة، ومجموعة المحكمين الغنية بالإحصائيين، ونتائج وقائع PMLR."
 description_zh: "解释 AISTATS 同行评审与 OpenReview 流程：评审公开、作者与审稿人讨论、审稿志愿者要求与保密义务、决策标准、领域主席元评审动态、以统计学者为主的审稿人池以及 PMLR 论文集结果。"
 examples_zh:
   - "AISTATS 的审稿和讨论是怎么安排的？审稿意见什么时候公开？"
   - "AISTATS 审稿人为什么要我担任 reciprocal reviewer，不履行会怎样？"
-examples_ar:
-  - "استخدم عملية مراجعة AISTATS لهذه المهمة"
-  - "ساعدني في تطبيق عملية مراجعة AISTATS على مشروعي الحالي"
 ---
 
 # AISTATS Review Process

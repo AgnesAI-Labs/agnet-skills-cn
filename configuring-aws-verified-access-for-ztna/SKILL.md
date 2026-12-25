@@ -1,6 +1,5 @@
 ---
 name: "configuring-aws-verified-access-for-ztna"
-name_ar: "تهيئة AWS Verified Access لـ ZTNA"
 description: >-
   Configure AWS Verified Access to provide VPN-less zero trust network access to internal apps, combining identity trust providers (IAM Identity Center, Okta/OIDC), device posture providers (CrowdStrike, Jamf), Cedar policy authoring, and Terraform deployment. Use when replacing VPN access with ZTNA, writing Cedar access policies, or deploying Verified Access instances, groups, and endpoints across AWS accounts.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - aws
   - verified
@@ -19,14 +17,10 @@ examples:
   - Use configuring aws verified access for ztna for this task
   - Help me apply configuring aws verified access for ztna to my current project
 name_zh: "AWS Verified Access 零信任接入"
-description_ar: "كوّن AWS Verified Access لتوفير وصول شبكي ثقة صفر بلا VPN إلى التطبيقات الداخلية، بدمج مزودي ثقة الهوية (IAM Identity Center، Okta/OIDC)، ومزودي حالة الجهاز (CrowdStrike، Jamf)، وتأليف سياسات Cedar، والنشر عبر Terraform. استخدمه عند استبدال وصول VPN بـ ZTNA، أو كتابة سياسات وصول Cedar، أو نشر مثيلات ومجموعات ونقاط نهاية Verified Access عبر حسابات AWS."
 description_zh: "配置 AWS Verified Access 为内部应用提供免 VPN 的零信任网络访问，整合 IAM Identity Center、Okta/OIDC 等身份信任提供方和 CrowdStrike、Jamf 设备态势，编写 Cedar 策略并用 Terraform 跨账号部署。"
 examples_zh:
   - "帮我把内网应用从 VPN 迁到 AWS Verified Access，用 Cedar 写基于身份和设备的访问策略"
   - "用 Terraform 在多个 AWS 账号里部署 Verified Access 实例、分组和终端节点"
-examples_ar:
-  - "استخدم تهيئة AWS Verified Access لـ ZTNA لهذه المهمة"
-  - "ساعدني في تطبيق تهيئة AWS Verified Access لـ ZTNA على مشروعي الحالي"
 ---
 
 # Configuring AWS Verified Access for ZTNA

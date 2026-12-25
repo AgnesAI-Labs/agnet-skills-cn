@@ -1,6 +1,5 @@
 ---
 name: "facct-reproducibility"
-name_ar: "قابلية التكرار في ACM FAccT"
 description: >-
   Use when strengthening ACM FAccT transparency and reproducibility — releasing code, data, and analysis for quantitative audits; documenting datasets and models with datasheets, model cards, and data statements; making qualitative and participatory work auditable without breaking confidentiality; pinning provenance for scraped and model-generated data; and keeping the paper, the supplementary material, and any released artifact consistent.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - facct
   - reproducibility
@@ -17,14 +15,10 @@ examples:
   - Use facct reproducibility for this task
   - Help me apply facct reproducibility to my current project
 name_zh: "FAccT 可复现性"
-description_ar: "يُستخدم عند تعزيز شفافية ACM FAccT وقابليتها للتكرار — نشر الكود والبيانات والتحليل للتدقيقات الكمية؛ وتوثيق مجموعات البيانات والنماذج بصحائف البيانات وبطاقات النماذج وبيانات البيانات؛ وجعل العمل النوعي والتشاركي قابلًا للتدقيق دون الإخلال بالسرية؛ وتثبيت المصدر للبيانات المكشوطة والمولدة بالنماذج؛ والحفاظ على اتساق الورقة والمواد التكميلية وأي مادة منشورة."
 description_zh: "强化 FAccT 论文的透明度与可复现性：发布代码数据并配备数据表、模型卡，让定性参与式研究在保护参与者前提下可审计，记录抓取或模型生成数据的来源，并保持论文、补充材料与发布产物一致。"
 examples_zh:
   - "FAccT 论文要公开审计代码和数据，又不泄露参与者信息，怎么做？"
   - "帮我检查论文和补充材料里的数据来源描述是否一致"
-examples_ar:
-  - "استخدم قابلية التكرار في ACM FAccT لهذه المهمة"
-  - "ساعدني في تطبيق قابلية التكرار في ACM FAccT على مشروعي الحالي"
 ---
 
 # FAccT Reproducibility

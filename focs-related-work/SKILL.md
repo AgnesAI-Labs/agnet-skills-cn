@@ -1,6 +1,5 @@
 ---
 name: "focs-related-work"
-name_ar: "الأعمال ذات الصلة في FOCS"
 description: >-
   Use when building the related-work and citation apparatus of a FOCS (IEEE Symposium on Foundations of Computer Science) paper — tracing result lineages across the FOCS/STOC record, citing arXiv/ECCC full versions with version pins, handling concurrent preprints, and keeping self-citation double-blind-safe.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - focs
   - related
@@ -18,14 +16,10 @@ examples:
   - Use focs related work for this task
   - Help me apply focs related work to my current project
 name_zh: "FOCS 相关工作"
-description_ar: "استخدمه عند بناء جهاز الأعمال ذات الصلة والاستشهادات في ورقة FOCS (ندوة IEEE لأساسيات علوم الحاسوب) — تتبّع مسارات النتائج عبر سجل FOCS/STOC، والاستشهاد بالإصدارات الكاملة على arXiv/ECCC مع تثبيت الإصدارات، والتعامل مع المطبوعات المسبقة المتزامنة، والحفاظ على أمان الاستشهاد الذاتي تحت التعمية المزدوجة."
 description_zh: "构建 FOCS 论文的相关工作与引用体系：沿 FOCS/STOC 脉络梳理结果谱系、为 arXiv 或 ECCC 完整版标注版本、处理同期预印本，并让自引在双盲下安全可查。"
 examples_zh:
   - "帮我把这个定理在 FOCS/STOC 历史上的谱系整理成相关工作表"
   - "FOCS 双盲投稿里自引怎么引用才不泄露身份？"
-examples_ar:
-  - "استخدم الأعمال ذات الصلة في FOCS لهذه المهمة"
-  - "ساعدني في تطبيق الأعمال ذات الصلة في FOCS على مشروعي الحالي"
 ---
 
 # FOCS Related Work

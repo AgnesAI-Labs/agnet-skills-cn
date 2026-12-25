@@ -1,6 +1,5 @@
 ---
 name: "mlsys-topic-selection"
-name_ar: "اختيار موضوع MLSys"
 description: >-
   Use when deciding whether a project belongs at MLSys rather than OSDI, SOSP, NSDI, ASPLOS, ATC, EuroSys, or the ML conferences, testing for genuine ML-systems co-design, choosing between the research and industrial tracks, and sharpening the systems-for-ML or ML-for-systems framing before writing starts.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - mlsys
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use mlsys topic selection for this task
   - Help me apply mlsys topic selection to my current project
 name_zh: "MLSys 选题定位"
-description_ar: "استخدمه عند تقرير ما إذا كان مشروع ينتمي إلى MLSys بدلاً من OSDI أو SOSP أو NSDI أو ASPLOS أو ATC أو EuroSys أو مؤتمرات ML، واختبار التصميم المشترك الحقيقي بين ML والأنظمة، والاختيار بين المسارين البحثي والصناعي، وشحذ تأطير الأنظمة لـ ML أو ML للأنظمة قبل بدء الكتابة."
 description_zh: "决定项目该投 MLSys 还是 OSDI、SOSP、NSDI、ASPLOS、ATC 或机器学习会议：检验是否存在真正的机器学习与系统协同设计，选择 research track 还是 industrial track，并在动笔前收窄 systems-for-ML 或 ML-for-systems 的定位。"
 examples_zh:
   - "我这篇做 LLM 推理调度的工作投 MLSys 还是 OSDI 更合适？"
   - "帮我判断这个项目算 systems for ML 还是普通机器学习论文，能不能通过 MLSys 的协同设计检验"
-examples_ar:
-  - "استخدم اختيار موضوع MLSys لهذه المهمة"
-  - "ساعدني في تطبيق اختيار موضوع MLSys على مشروعي الحالي"
 ---
 
 # MLSys Topic Selection

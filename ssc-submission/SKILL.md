@@ -1,6 +1,5 @@
 ---
 name: "ssc-submission"
-name_ar: "تقديم إلى 《中国社会科学》"
 description: >-
   Use when running the pre-submission preflight for 《中国社会科学》 (Social Sciences in China) — checking footnote (页下注) conventions, abstract/keyword limits, bilingual title/abstract, the online submission system (sscp.portal.founderss.cn), anonymity, and document hygiene. Use right before submitting; verify every rule against the journal's current 投稿须知.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ssc
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use ssc submission for this task
   - Help me apply ssc submission to my current project
 name_zh: "《中国社会科学》投稿检查"
-description_ar: "استخدمه عند إجراء الفحص المسبق قبل التقديم لمجلة 《中国社会科学》(Social Sciences in China) — التحقق من اصطلاحات الحواشي السفلية (الحواشي السفلية)، وحدود الملخص/الكلمات المفتاحية، والعنوان/الملخص ثنائي اللغة، ونظام التقديم الإلكتروني (sscp.portal.founderss.cn)، وإخفاء الهوية، ونظافة المستند. استخدمه قبل التقديم مباشرة؛ وتحقق من كل قاعدة مقابل دليل التقديم الحالي للمجلة."
 description_zh: "在提交《中国社会科学》前做投稿预检：核对页下注（脚注）体例、300 字以内中英文摘要与 3–5 个关键词、中英文标题、双向匿名、2 万字篇幅上限、Word 原稿与签字版作者承诺书及投稿系统信息，并以官网当期《投稿须知》为准。"
 examples_zh:
   - "准备投《中国社会科学》了，帮我按投稿须知做一遍投稿前逐项检查"
   - "看看我的稿件页下注、中英文摘要和匿名信息是否符合《中国社会科学》的体例"
-examples_ar:
-  - "استخدم تقديم إلى 《中国社会科学》 لهذه المهمة"
-  - "ساعدني في تطبيق تقديم إلى 《中国社会科学》 على مشروعي الحالي"
 ---
 
 # 投稿前 preflight（ssc-submission）

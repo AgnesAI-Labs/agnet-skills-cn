@@ -1,6 +1,5 @@
 ---
 name: "soctheory-contribution-framing"
-name_ar: "تأطير المساهمة في Sociological Theory"
 description: >-
   Use when articulating the theoretical contribution of a Sociological Theory (ST) manuscript — naming the new way of seeing it provides and differentiating it from prior theory. Frames the contribution; it does NOT build the theory (soctheory-theory-construction) or audit its reasoning (soctheory-argument-development).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - soctheory
   - contribution
@@ -18,14 +16,10 @@ examples:
   - Use soctheory contribution framing for this task
   - Help me apply soctheory contribution framing to my current project
 name_zh: "《Sociological Theory》贡献凝练"
-description_ar: "استخدمه عند التعبير عن المساهمة النظرية لمخطوطة Sociological Theory (ST) — تسمية طريقة الرؤية الجديدة التي تقدمها وتمييزها عن النظرية السابقة. يؤطّر المساهمة؛ ولا يبني النظرية (soctheory-theory-construction) أو يدقّق استدلالها (soctheory-argument-development)."
 description_zh: "说清《Sociological Theory》稿件提供了什么新的看待方式、与既有理论差在哪里，把贡献段从复述命题改成能一句话讲出社会学家因此能做什么；不负责构建理论本身。"
 examples_zh:
   - "帮我用一句话讲清这篇 ST 论文的理论贡献是什么"
   - "审稿人说看不出新意，帮我重写 ST 论文的贡献段"
-examples_ar:
-  - "استخدم تأطير المساهمة في Sociological Theory لهذه المهمة"
-  - "ساعدني في تطبيق تأطير المساهمة في Sociological Theory على مشروعي الحالي"
 ---
 
 # Contribution Framing: What New Way of Seeing (soctheory-contribution-framing)

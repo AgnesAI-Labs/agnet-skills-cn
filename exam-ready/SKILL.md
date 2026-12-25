@@ -1,23 +1,17 @@
 ---
 name: exam-ready
-name_ar: "الاستعداد للاختبار"
 name_zh: "考前资料整理"
-description_ar: "فعّل هذه المهارة عندما يوفر طالب مادة دراسية (PDF أو ملاحظات ملصقة) ومنهجًا دراسيًا ويريد الاستعداد لاختبار. تستخرج التعريفات والنقاط والكلمات المفتاحية والرسوم والجمل الجاهزة للاختبار وأسئلة التدريب حصريًا من المادة المقدمة."
 description: Activate this skill when a student provides study material (PDF or pasted notes) and a syllabus, and wants to prepare for an exam. Extracts key definitions, points, keywords, diagrams, exam-ready sentences, and practice questions strictly from the provided material.
 description_zh: "学生提供学习材料（PDF 或粘贴的笔记）与考纲后做考前准备：严格从给定材料中提取关键定义、要点、关键词、图表、可直接作答的句子和练习题。备考时使用。"
 category: education
 category_name: "Education & Research"
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 examples:
   - "Prepare me for the midterm from these notes"
   - "Extract practice questions from this PDF"
 examples_zh:
   - "根据这些笔记帮我准备期中考试"
   - "从这份 PDF 里整理练习题"
-examples_ar:
-  - "جهزني للاختبار النصفي من هذه الملاحظات"
-  - "استخرج أسئلة تدريبية من هذا PDF"
 author: GitHub
 version: 1.0.0
 tags:

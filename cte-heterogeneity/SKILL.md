@@ -1,6 +1,5 @@
 ---
 name: "cte-heterogeneity"
-name_ar: "تحليل التباين في CTE"
 description: >-
   Use when designing or writing heterogeneity analysis for a 《财贸经济》 manuscript. Enforces China-finance-institution-relevant cut dimensions and theoretical-justification discipline. 本技能服务于《财贸经济》(Finance & Trade Economics, CTE)。
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cte
   - heterogeneity
@@ -17,14 +15,10 @@ examples:
   - Use cte heterogeneity for this task
   - Help me apply cte heterogeneity to my current project
 name_zh: "《财贸经济》异质性分析"
-description_ar: "استخدمه عند تصميم أو كتابة تحليل التباين لمخطوطة في 《财贸经济》. يفرض أبعاد قطع ذات صلة بالمالية والمؤسسات الصينية وانضباط التبرير النظري. هذه المهارة تخدم 《财贸经济》(Finance & Trade Economics, CTE)."
 description_zh: "设计《财贸经济》稿件的异质性分析：按企业特征、市场与要素约束、财政制度环境、区域城市层级、周期时间窗等财经制度相关维度切分，至少三个维度、每个维度两个子样本，要求理论依据并报告 Chow 检验或交互项的组间差异，避免只切“东中西”。"
 examples_zh:
   - "审稿人让我补异质性分析，帮我按《财贸经济》偏好设计几个与财税制度相关的切分维度"
   - "我只切了东中西和国企民企，怎么补做更有理论依据的异质性检验？"
-examples_ar:
-  - "استخدم تحليل التباين في CTE لهذه المهمة"
-  - "ساعدني في تطبيق تحليل التباين في CTE على مشروعي الحالي"
 ---
 
 # 异质性分析（cte-heterogeneity）

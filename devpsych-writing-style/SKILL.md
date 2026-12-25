@@ -1,6 +1,5 @@
 ---
 name: "devpsych-writing-style"
-name_ar: "أسلوب كتابة علم النفس التنموي"
 description: >-
   Use when drafting or polishing a Developmental Psychology (APA) manuscript to fit its house style — APA 7th edition, JARS-compliant reporting, the manuscript length tier (brief report to multi-study/longitudinal report), the abstract, and the required Public Significance Statement. Tightens prose and format; it does not invent content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - devpsych
   - style
@@ -17,14 +15,10 @@ examples:
   - Use devpsych writing style for this task
   - Help me apply devpsych writing style to my current project
 name_zh: "《Developmental Psychology》写作风格"
-description_ar: "استخدمها عند صياغة أو تحسين مخطوطة Developmental Psychology (APA) لتلائم أسلوبها الداخلي — APA الإصدار السابع، وإبلاغ متوافق مع JARS، وفئة طول المخطوطة (من التقرير الموجز إلى تقرير متعدد الدراسات/طولي)، والملخص، وبيان الأهمية العامة المطلوب. تشدّد النثر والتنسيق ولا تختلق المحتوى."
 description_zh: "按 Developmental Psychology 的期刊规范打磨稿件：遵循 APA 第 7 版与 JARS 报告标准，匹配 brief report 到多研究纵向报告的篇幅档位，并写好摘要与必需的 Public Significance Statement。"
 examples_zh:
   - "帮我把这篇发展心理学稿件的摘要和 Public Significance Statement 改成符合 Developmental Psychology 要求的样子"
   - "我的青少年追踪研究写成了 8000 词，按 Developmental Psychology 的篇幅档位该怎么压缩和调整行文？"
-examples_ar:
-  - "استخدم أسلوب كتابة علم النفس التنموي لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب كتابة علم النفس التنموي على مشروعي الحالي"
 ---
 
 # Writing Style (devpsych-writing-style)

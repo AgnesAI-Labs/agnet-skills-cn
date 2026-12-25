@@ -1,23 +1,17 @@
 ---
 name: kotlin-mcp-server-generator
-name_ar: "مولّد خادم Kotlin MCP"
 name_zh: "Kotlin MCP 服务器生成"
-description_ar: "أنشئ مشروع خادم Kotlin MCP كاملًا بهيكل واعتماديات وتنفيذ مناسبين باستخدام المكتبة الرسمية io.modelcontextprotocol:kotlin-sdk."
 description: "Generate a complete Kotlin MCP server project with proper structure, dependencies, and implementation using the official io.modelcontextprotocol:kotlin-sdk library."
 description_zh: "用官方 io.modelcontextprotocol:kotlin-sdk 生成结构规范、依赖齐全的完整 Kotlin MCP 服务器项目。要新建 Kotlin 版 MCP 服务器时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Generate a Kotlin MCP server project"
   - "Scaffold MCP tools in Kotlin"
 examples_zh:
   - "生成一个 Kotlin 版 MCP 服务器项目"
   - "用 Kotlin 搭一套 MCP 工具"
-examples_ar:
-  - "أنشئ مشروع خادم Kotlin MCP"
-  - "أنشئ هيكل أدوات MCP بلغة Kotlin"
 author: GitHub
 version: 1.0.0
 tags:

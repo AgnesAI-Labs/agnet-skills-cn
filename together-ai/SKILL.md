@@ -1,6 +1,5 @@
 ---
 name: together-ai
-name_ar: "Together AI للنماذج المفتوحة"
 description: >-
   Together AI is a cloud platform that runs open-source AI models behind an API:
   chat and reasoning LLMs, image generation, and fine-tuning on your own data.
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - llm-hosting
   - open-source-models
@@ -25,15 +23,11 @@ examples:
   - Use together ai for this task
   - Help me apply together ai to my current project
 name_zh: "Together AI 模型推理"
-description_ar: "Together AI منصة سحابية تشغّل نماذج ذكاء اصطناعي مفتوحة المصدر خلف API: نماذج لغوية للمحادثة والاستدلال، وتوليد الصور، والضبط الدقيق على بياناتك. يُستخدم عندما يريد المستخدم استدعاء نماذج مفتوحة مثل GLM أو DeepSeek أو Qwen أو gpt-oss عبر API متوافق مع OpenAI، أو بث إخراج المحادثة، أو الحصول على JSON يتوافق مع مخطط، أو توليد صور، أو ضبط نموذج دقيقًا باستخدام Together Python SDK أو CLI."
 description_zh: >-
   Together AI 是提供开源模型 API 的云平台，支持聊天与推理大语言模型、图像生成以及基于自有数据的微调，可通过 OpenAI 兼容接口调用 GLM、DeepSeek、Qwen 等模型，实现流式输出、结构化 JSON 和图像生成。
 examples_zh:
   - "用 Together AI 的 OpenAI 兼容接口调用 DeepSeek 模型，并开启流式输出"
   - "用 Together 的 Python SDK 拿一份问答数据微调 Qwen 模型"
-examples_ar:
-  - "استخدم Together AI للنماذج المفتوحة لهذه المهمة"
-  - "ساعدني في تطبيق Together AI للنماذج المفتوحة على مشروعي الحالي"
 ---
 
 # Together AI

@@ -1,6 +1,5 @@
 ---
 name: image-analysis
-name_ar: "تحليل الصور"
 description: >-
   Turns an image into facts an agent can build from: file properties, a color
   palette with the area each color covers, the colors and sizes of individual
@@ -15,7 +14,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - image-analysis
   - color-palette
@@ -26,15 +24,11 @@ examples:
   - Use image analysis for this task
   - Help me apply image analysis to my current project
 name_zh: "图像分析"
-description_ar: "يحوّل الصورة إلى حقائق يمكن للوكيل البناء عليها: خصائص الملف، ولوحة ألوان مع المساحة التي يغطيها كل لون، وألوان العناصر الفردية وأحجامها، ووصف منظم للتخطيط والأسلوب. استخدمه عندما يطلب أحد «استخرج الألوان من لقطة الشاشة هذه» أو «احصل على لوحة من هذه الصورة» أو «طابق CSS مع هذا النموذج» أو «ما الألوان والأحجام التي يستخدمها هذا التصميم» أو «صِف صورة المرجع هذه» أو «لماذا تبدو هذه الصورة خاطئة». يُنتج متغيرات CSS أو كتلة سمة Tailwind أو موجزًا مكتوبًا."
 description_zh: >-
   把图片转成可量化的事实：文件属性、各颜色覆盖面积占比、元素颜色与尺寸，以及布局和风格的文字描述，可输出 CSS 变量、Tailwind 主题或设计简报。
 examples_zh:
   - "从这张截图里提取配色和元素尺寸，生成一份 CSS 变量"
   - "帮我看一下这张产品图的主色调，做一份 Tailwind 主题配置"
-examples_ar:
-  - "استخدم تحليل الصور لهذه المهمة"
-  - "ساعدني في تطبيق تحليل الصور على مشروعي الحالي"
 ---
 
 # Image Analysis

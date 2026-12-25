@@ -1,6 +1,5 @@
 ---
 name: cucumber
-name_ar: "Cucumber"
 description: >-
   Cucumber runs behavior-driven (BDD) tests written as plain-language Gherkin
   feature files and matches each Given/When/Then step to code. Use when the user
@@ -15,7 +14,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - bdd
   - gherkin
@@ -26,15 +24,11 @@ examples:
   - Use cucumber for this task
   - Help me apply cucumber to my current project
 name_zh: "Cucumber BDD 测试"
-description_ar: "يشغّل Cucumber اختبارات مدفوعة بالسلوك (BDD) مكتوبة كملفات ميزات Gherkin بلغة بسيطة ويطابق كل خطوة Given/When/Then مع الكود. استخدمه عندما يريد المستخدم كتابة ملفات ميزات، أو تنفيذ تعريفات الخطوات بلغة JavaScript أو TypeScript مع cucumber-js، أو مشاركة الحالة عبر World، أو إضافة خطافات ووسوم وملفات تعريف، أو تشغيل سيناريوهات BDD في CI. استخدمه أيضاً عندما يذكر المستخدم \"cucumber\" أو \"BDD\" أو \"Gherkin\" أو \"feature files\" أو \"given-when-then\" أو \"step definitions\" أو \"behavior-driven\". لاختبار العقود، انظر pact."
 description_zh: >-
   用 cucumber-js 编写并运行行为驱动开发测试，把 Gherkin 的 Given/When/Then 步骤映射到 TypeScript 代码，支持 World 共享状态、钩子、标签过滤、profiles 与 CI 集成。
 examples_zh:
   - "给这个 TypeScript 项目补一套登录流程的 Cucumber BDD 测试"
   - "把产品经理写的结算场景转成 Gherkin 步骤桩，并加上 CI profile"
-examples_ar:
-  - "استخدم Cucumber لهذه المهمة"
-  - "ساعدني في تطبيق Cucumber على مشروعي الحالي"
 ---
 
 # Cucumber

@@ -1,6 +1,5 @@
 ---
 name: "implementing-gcp-organization-policy-constraints"
-name_ar: "تنفيذ قيود GCP Organization Policy"
 description: >-
   Implements GCP Organization Policy constraints via gcloud and Terraform, such as restricting external IPs, resource locations, default service accounts, and service account keys, plus dry-run testing of policy impact before enforcement. Use when enforcing security guardrails across an org's resource hierarchy, or hardening GCP config at the org, folder, or project level.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - gcp
   - organization
@@ -19,14 +17,10 @@ examples:
   - Use implementing gcp organization policy constraints for this task
   - Help me apply implementing gcp organization policy constraints to my current project
 name_zh: "GCP 组织策略约束"
-description_ar: "ينفّذ قيود GCP Organization Policy عبر gcloud وTerraform، مثل تقييد عناوين IP الخارجية ومواقع الموارد والحسابات الخدمية الافتراضية ومفاتيح الحسابات الخدمية، إضافة إلى اختبار جاف لتأثير السياسة قبل الإنفاذ. استخدمه عند فرض حواجز أمنية عبر التسلسل الهرمي للموارد في مؤسسة، أو تقوية إعدادات GCP على مستوى المؤسسة أو المجلد أو المشروع."
 description_zh: "用 gcloud 和 Terraform 实施 GCP Organization Policy 约束，例如禁止外部 IP、限制资源区域、禁用默认服务账号和阻止创建服务账号密钥，并能在正式生效前用 dry-run 评估策略影响。"
 examples_zh:
   - "用 Terraform 给整个组织设置禁止外部 IP 和限制资源区域的策略约束"
   - "先 dry-run 看看禁止服务账号密钥这条组织策略会影响哪些现有项目"
-examples_ar:
-  - "استخدم تنفيذ قيود GCP Organization Policy لهذه المهمة"
-  - "ساعدني في تطبيق تنفيذ قيود GCP Organization Policy على مشروعي الحالي"
 ---
 
 # Implementing GCP Organization Policy Constraints

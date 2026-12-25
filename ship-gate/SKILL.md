@@ -1,6 +1,5 @@
 ---
 name: ship-gate
-name_ar: "بوابة الإطلاق"
 description: >-
   Use before deploying or going live ('am I ready to ship', 'can I deploy',
   'preflight check'). Scans the codebase with ship_gate_scanner.py across
@@ -12,7 +11,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - ship
   - gate
@@ -20,15 +18,11 @@ examples:
   - Use ship gate for this task
   - Help me apply ship gate to my current project
 name_zh: "上线前发布门禁"
-description_ar: "استخدمه قبل النشر أو الإطلاق («هل أنا جاهز للإطلاق» أو «هل يمكنني النشر» أو «فحص ما قبل الإطلاق»). يفحص قاعدة الشيفرة باستخدام ship_gate_scanner.py عبر الأمان وقواعد البيانات والنشر والذكاء الاصطناعي والاعتماديات والمراقبة، ويوقف عند العناصر الحرجة."
 description_zh: >-
   在部署或上线前扫描代码库，覆盖安全、数据库、部署、AI、依赖和可观测性等类别，输出通过、失败或人工确认结果，并在关键项未通过时拦截发布。
 examples_zh:
   - "我要发布到生产了，先跑一遍上线门禁检查"
   - "部署前审计一下这个项目的安全、数据库迁移和依赖风险"
-examples_ar:
-  - "استخدم بوابة الإطلاق لهذه المهمة"
-  - "ساعدني في تطبيق بوابة الإطلاق على مشروعي الحالي"
 ---
 
 # Ship Gate

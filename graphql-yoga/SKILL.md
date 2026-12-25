@@ -1,6 +1,5 @@
 ---
 name: graphql-yoga
-name_ar: "GraphQL Yoga"
 description: >-
   GraphQL Yoga is a fully featured GraphQL server from The Guild that runs on
   any JavaScript runtime (Node.js, Bun, Deno, Cloudflare Workers, AWS Lambda).
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - graphql
   - server
@@ -24,15 +22,11 @@ examples:
   - Use graphql yoga for this task
   - Help me apply graphql yoga to my current project
 name_zh: "GraphQL Yoga 服务端"
-description_ar: "GraphQL Yoga خادم GraphQL متكامل الميزات من The Guild يعمل على أي بيئة تشغيل JavaScript (Node.js وBun وDeno وCloudflare Workers وAWS Lambda). استخدمه عند طلب بناء GraphQL API بـ graphql-yoga، أو إضافة اشتراكات أو رفع ملفات أو تخزين مؤقت للاستجابات أو حدود عمق أو تحديد معدل أو إخفاء أخطاء، أو الانتقال من Apollo Server إلى Yoga ومكوّنات Envelop."
 description_zh: >-
   GraphQL Yoga 是 The Guild 的全功能 GraphQL 服务器，可在 Node.js、Bun、Deno、Cloudflare Workers 等运行时运行，支持 SSE 订阅、文件上传、缓存、限流和错误屏蔽。
 examples_zh:
   - "用 GraphQL Yoga v5 写一个用户 API，加上 SSE 订阅和错误屏蔽。"
   - "给 Yoga 服务器加响应缓存和查询深度限制，并写一个不联网的测试。"
-examples_ar:
-  - "استخدم GraphQL Yoga لهذه المهمة"
-  - "ساعدني في تطبيق GraphQL Yoga على مشروعي الحالي"
 ---
 
 # GraphQL Yoga

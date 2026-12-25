@@ -1,6 +1,5 @@
 ---
 name: llamafile
-name_ar: "LLM محمول بملف واحد عبر llamafile"
 description: >-
   llamafile packages a large language model and the llama.cpp runtime into one
   executable that runs on Linux, macOS, Windows and BSD without installation.
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - local-llm
   - inference
@@ -24,15 +22,11 @@ examples:
   - Use llamafile for this task
   - Help me apply llamafile to my current project
 name_zh: "llamafile 单文件运行"
-description_ar: "تحزم llamafile نموذجًا لغويًا كبيرًا وبيئة تشغيل llama.cpp في ملف تنفيذي واحد يعمل على Linux وmacOS وWindows وBSD دون تثبيت. استخدمه عند تشغيل LLM دون اتصال من ملف واحد أو تقديم API محلي متوافق مع OpenAI أو Anthropic أو إعداد مطالبات لمرة واحدة بـ --cli أو تجميع نموذج GGUF بـ zipalign أو توزيع تطبيق ذكاء اصطناعي محمول."
 description_zh: >-
   llamafile 把大语言模型和 llama.cpp 运行时打包成单个可执行文件，在 Linux、macOS、Windows 和 BSD 上无需安装即可离线运行，支持本地 OpenAI 或 Anthropic 兼容 API、--cli 单次提示以及用 zipalign 打包 GGUF 模型。
 examples_zh:
   - "用 llamafile 离线批量总结这个文件夹里的所有报告"
   - "把我的 GGUF 模型和 llamafile 打包成一个同事双击就能聊天的单文件"
-examples_ar:
-  - "استخدم LLM محمول بملف واحد عبر llamafile لهذه المهمة"
-  - "ساعدني في تطبيق LLM محمول بملف واحد عبر llamafile على مشروعي الحالي"
 ---
 
 # llamafile — Single-File LLM Executables

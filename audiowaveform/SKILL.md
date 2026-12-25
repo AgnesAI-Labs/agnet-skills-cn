@@ -1,6 +1,5 @@
 ---
 name: audiowaveform
-name_ar: "Audiowaveform"
 description: >-
   Generate waveform visualizations from audio files. Use when a user asks to
   create waveform images, build audio player visualizations, generate waveform
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - audiowaveform
   - waveform
@@ -25,15 +23,11 @@ examples:
   - Use audiowaveform for this task
   - Help me apply audiowaveform to my current project
 name_zh: "audiowaveform 音频波形"
-description_ar: "يولّد تصوّرات الشكل الموجي من ملفات الصوت. يُستخدم عندما يطلب المستخدم إنشاء صور موجة أو بناء تصوّرات لمشغّل الصوت أو توليد بيانات الموجة لمشغلات الويب أو إنشاء معاينات حلقات بودكاست أو بناء صور مصغرة للصوت أو عرض PNG للموجة لوسائل التواصل أو استخراج بيانات الذروة بصيغة JSON أو دمج توليد الموجة في خطوط معالجة الصوت. يغطي audiowaveform CLI وإخراج بيانات JSON/ثنائية وتكامل مشغّل الويب."
 description_zh: >-
   基于 BBC 的 audiowaveform 工具从音频文件生成波形 PNG 图片，或导出 JSON 与二进制峰值数据，供播客播放器、音乐平台和社交媒体预览使用。
 examples_zh:
   - "给这期播客生成一张 1200 像素宽的波形预览图"
   - "把这段音频转成 JSON 峰值数据，接进网页播放器"
-examples_ar:
-  - "استخدم Audiowaveform لهذه المهمة"
-  - "ساعدني في تطبيق Audiowaveform على مشروعي الحالي"
 ---
 
 # Audiowaveform

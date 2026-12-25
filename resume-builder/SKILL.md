@@ -1,8 +1,6 @@
 ---
 name: resume-builder
-name_ar: "منشئ السيرة الذاتية"
 name_zh: 可编辑简历构建器
-description_ar: "نظّم خبراتك الحقيقية في سيرة ذاتية رئيسية واضحة قابلة للتعديل المستمر؛ حدّثها تدريجيًا من سيرة قديمة، أو رتّب التعليم والخبرة والمشاريع والمهارات من الصفر."
 description: >-
   Organize your real experiences into a clear, continuously editable master resume; update
   incrementally from an old resume, or sort out education, experience, projects, and skills from
@@ -12,11 +10,8 @@ description_zh: >-
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 examples_zh:
   - 根据我的旧简历制作一份可编辑的中文基础简历。
-examples_ar:
-  - "أنشئ سيرة ذاتية أساسية قابلة للتعديل بالصينية من سيرتي القديمة."
 examples:
   - Build an editable Chinese base resume from my old resume.
 license: MIT

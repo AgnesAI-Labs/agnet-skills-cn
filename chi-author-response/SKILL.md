@@ -1,6 +1,5 @@
 ---
 name: "chi-author-response"
-name_ar: "رد المؤلف CHI"
 description: >-
   Use when an ACM CHI paper receives a revise-and-resubmit invitation (minor or major revisions) and the four-week window opens — planning the revision triage, making tracked changes reviewers can audit, and writing the response letter that carries the paper through the round-2 accept/reject decision.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - chi
   - author
@@ -18,14 +16,10 @@ examples:
   - Use chi author response for this task
   - Help me apply chi author response to my current project
 name_zh: "ACM CHI 作者答复"
-description_ar: "تُستخدم عندما تتلقى ورقة ACM CHI دعوة مراجعة وإعادة إرسال (تعديلات طفيفة أو كبيرة) وتُفتح نافذة الأسابيع الأربعة — تخطيط فرز المراجعة، وإجراء تغييرات متتبعة يستطيع المراجعون تدقيقها، وكتابة خطاب الرد الذي يعبر بالورقة إلى قرار القبول/الرفض في الجولة الثانية."
 description_zh: "收到 ACM CHI 的小修或大修（R&R）邀请并进入四周修改窗口时，规划修订分诊、做出审稿人可核查的修订标记，并撰写能支撑第二轮录用决定的回复信。"
 examples_zh:
   - "CHI 给了大修和四周时间，帮我排一下修订优先级和回复信结构"
   - "怎么在 CHI 的修订稿里标出改动方便审稿人核查，并写回复信？"
-examples_ar:
-  - "استخدم رد المؤلف CHI لهذه المهمة"
-  - "ساعدني في تطبيق رد المؤلف CHI على مشروعي الحالي"
 ---
 
 # CHI Author Response

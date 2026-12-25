@@ -1,6 +1,5 @@
 ---
 name: datadog
-name_ar: "Datadog"
 description: >-
   Datadog is a hosted observability platform for infrastructure monitoring,
   application performance monitoring (APM), log management, and alerting. Use
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - datadog
   - monitoring
@@ -24,15 +22,11 @@ examples:
   - Use datadog for this task
   - Help me apply datadog to my current project
 name_zh: "Datadog 可观测性"
-description_ar: "Datadog منصة رصد مستضافة لمراقبة البنية التحتية ومراقبة أداء التطبيقات (APM) وإدارة السجلات والتنبيه. استخدمه عندما يحتاج المستخدم إلى إعداد وكلاء Datadog، أو إنشاء لوحات معلومات، أو تكوين المراقبات والتنبيهات، أو دمج الخدمات، أو الاستعلام عن المقاييس والسجلات عبر Datadog API."
 description_zh: >-
   配置和管理 Datadog 全栈可观测性，包括安装 Agent、配置集成、创建监控告警与仪表盘、接入 APM 链路追踪、日志采集管道以及通过 API 查询指标和日志。
 examples_zh:
   - "帮我在这些主机上装 Datadog Agent，并给 CPU 使用率配一个告警"
   - "用 Datadog API 查一下过去一小时 error 日志里的高频错误"
-examples_ar:
-  - "استخدم Datadog لهذه المهمة"
-  - "ساعدني في تطبيق Datadog على مشروعي الحالي"
 ---
 
 # Datadog

@@ -1,6 +1,5 @@
 ---
 name: remix
-name_ar: "Remix"
 description: >-
   Assists with building full-stack React web applications with Remix v2 and its
   successor, React Router framework mode. Use when creating apps with nested
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - remix
   - react
@@ -25,15 +23,11 @@ examples:
   - Use remix for this task
   - Help me apply remix to my current project
 name_zh: "Remix 全栈框架"
-description_ar: "يساعد في بناء تطبيقات ويب React متكاملة باستخدام Remix v2 وخليفته React Router framework mode. يُستخدم عند إنشاء تطبيقات بتوجيه متداخل، وأنماط loader/action، وتحسين تدريجي، أو عند النشر إلى Node.js أو Cloudflare Workers أو محولات أخرى، أو عند الترحيل من Remix v2 إلى React Router v7. كلمات الإطلاق: remix، remix run، loader، action، useFetcher، مسارات متداخلة، تحسين تدريجي، remix إلى react router."
 description_zh: >-
   使用 Remix v2 及其后继 React Router framework mode 构建全栈 React 应用，涵盖嵌套路由、loader/action 数据模式、渐进增强以及向 React Router v7 迁移。
 examples_zh:
   - "用 Remix 写一个带嵌套路由和表单渐进增强的任务管理应用"
   - "帮我把 Remix v2 项目迁移到 React Router v7 的 framework mode"
-examples_ar:
-  - "استخدم Remix لهذه المهمة"
-  - "ساعدني في تطبيق Remix على مشروعي الحالي"
 ---
 
 # Remix

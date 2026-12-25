@@ -1,6 +1,5 @@
 ---
 name: vision-sft
-name_ar: "الضبط الدقيق لنماذج الرؤية (SFT)"
 description: >-
   Fine-tune vision-language models (VLMs) with supervised learning on image+text
   data. Use when adapting a VLM to a visual domain or task, configuring
@@ -12,7 +11,6 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - vision
   - sft
@@ -20,15 +18,11 @@ examples:
   - Use vision sft for this task
   - Help me apply vision sft to my current project
 name_zh: "视觉语言模型微调"
-description_ar: "اضبط نماذج الرؤية-اللغة (VLMs) بدقة بالتعلم المراقب على بيانات الصور + النص. يُستخدم عند تكييف VLM مع مجال بصري أو مهمة، أو تهيئة LoRA مع برج رؤية مجمّد، أو تصحيح ضبط دقيق لـ VLM يتدرب دون أن يتعلم."
 description_zh: >-
   在图像加文本数据上用监督学习微调视觉语言模型，指导冻结视觉塔与投影层、只对语言模型施加 LoRA 等配置，并排查训练不收敛的问题。
 examples_zh:
   - "帮我给这个医疗影像数据集配一套 VLM 微调方案，视觉塔冻结、LoRA 只加在 LLM 上"
   - "视觉语言模型微调跑了几轮 loss 都不降，帮我检查是不是哪里配错了"
-examples_ar:
-  - "استخدم الضبط الدقيق لنماذج الرؤية (SFT) لهذه المهمة"
-  - "ساعدني في تطبيق الضبط الدقيق لنماذج الرؤية (SFT) على مشروعي الحالي"
 ---
 
 # Vision-Language SFT

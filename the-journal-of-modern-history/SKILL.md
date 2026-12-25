@@ -1,6 +1,5 @@
 ---
 name: "the-journal-of-modern-history"
-name_ar: "مجلة The Journal of Modern History"
 description: >-
   Use when targeting The Journal of Modern History or deciding whether a modern-European history manuscript fits this venue. Encodes the journal's fit, its archival-rigor-with-broad-significance bar, primary-source and historiographical expectations, Chicago house style and double-blind norms, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - modern
@@ -18,14 +16,10 @@ examples:
   - Use the journal of modern history for this task
   - Help me apply the journal of modern history to my current project
 name_zh: "《The Journal of Modern History》期刊匹配"
-description_ar: "يُستخدم عند استهداف مجلة The Journal of Modern History أو تحديد ما إذا كانت مخطوطة في تاريخ أوروبا الحديث تناسب هذه الوجهة. يشفّر ملاءمة المجلة ومعيار الصرامة الأرشيفية مع الأهمية الواسعة وتوقعات المصادر الأولية والكتابة التاريخية وأسلوب Chicago ومعايير التحكيم المزدوج وإعادة فحص التقديم الرسمي وتقارير الرفض الإداري."
 description_zh: "判断近代欧洲史稿件是否适合投芝加哥大学出版社的《The Journal of Modern History》（JMH）：该刊要求档案严谨与解释意义兼具，覆盖文艺复兴至今的欧洲及其全球联系，考察史学史对话、芝加哥体例与双盲规范以及投稿前审查要点。"
 examples_zh:
   - "这篇关于法国大革命时期外交史的论文适合投 The Journal of Modern History 吗"
   - "按 JMH 的档案严谨性和广泛意义要求帮我检查这篇现代欧洲史稿件"
-examples_ar:
-  - "استخدم مجلة The Journal of Modern History لهذه المهمة"
-  - "ساعدني في تطبيق مجلة The Journal of Modern History على مشروعي الحالي"
 ---
 
 # The Journal of Modern History (the-journal-of-modern-history)

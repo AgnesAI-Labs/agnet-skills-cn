@@ -1,6 +1,5 @@
 ---
 name: "jmis-tables-figures"
-name_ar: "الجداول والأشكال — JMIS"
 description: >-
   Use when the exhibits are the bottleneck for a Journal of Management Information Systems (JMIS) manuscript — regression/SEM tables, platform/value figures, measurement-model exhibits, or artifact-evaluation charts that must carry the argument inside the 50-page budget. Finalizes exhibits and labeling; it does not run the analysis (jmis-data-analysis) or polish prose (jmis-writing-style).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jmis
   - tables
@@ -18,14 +16,10 @@ examples:
   - Use jmis tables figures for this task
   - Help me apply jmis tables figures to my current project
 name_zh: "《Journal of Management Information Systems》图表制作"
-description_ar: "استخدمها عندما تكون العروض هي العقبة لمخطوطة Journal of Management Information Systems (JMIS) — جداول الانحدار/SEM، وأشكال المنصة/القيمة، وعروض نموذج القياس، أو مخططات تقييم المنتج التي يجب أن تحمل الحجة ضمن ميزانية 50 صفحة. تنهي العروض والتوسيم؛ ولا تجري التحليل (jmis-data-analysis) ولا تصقل النص (jmis-writing-style)."
 description_zh: "定稿《Journal of Management Information Systems》（JMIS）稿件的表格与图：回归/SEM 表、平台与价值示意图、测量模型展示和产物评估图，要求图表自明、在 50 页预算内承担论证任务并规范标注。"
 examples_zh:
   - "我的 JMIS 测量模型表缺了信效度指标，帮我补上并排成自明的图表"
   - "帮我把这篇平台研究的回归表精简到能放进 JMIS 的 50 页里"
-examples_ar:
-  - "استخدم الجداول والأشكال — JMIS لهذه المهمة"
-  - "ساعدني في تطبيق الجداول والأشكال — JMIS على مشروعي الحالي"
 ---
 
 # Tables and Figures (jmis-tables-figures)

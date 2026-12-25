@@ -1,6 +1,5 @@
 ---
 name: "jru-rebuttal"
-name_ar: "الرد على المحكّمين في JRU"
 description: >-
   Use when a Journal of Risk and Uncertainty (JRU) decision letter has arrived and you need a response-letter strategy. Triages referee reports into a revision plan and reply; it does not invent evidence or citations.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jru
   - rebuttal
@@ -17,14 +15,10 @@ examples:
   - Use jru rebuttal for this task
   - Help me apply jru rebuttal to my current project
 name_zh: "《Journal of Risk and Uncertainty》审稿回复"
-description_ar: "استخدم هذه المهارة عند وصول خطاب قرار من مجلة المخاطر وعدم اليقين (JRU) والحاجة إلى استراتيجية لخطاب الاستجابة. تفرز تقارير المحكّمين إلى خطة مراجعة ورد؛ ولا تبتكر أدلة أو استشهادات."
 description_zh: "收到《Journal of Risk and Uncertainty》（JRU）决定信后制定回复策略：把审稿意见整理成修改计划和回复信，处理审稿人之间的分歧，并在不显防御的前提下纠正误读。只起草回复，不编造证据或引用。"
 examples_zh:
   - "JRU 返回 R&R，两位审稿人一个要理论一个要稳健性，帮我制定回复方案"
   - "审稿人误读了我的模型，帮我写一段既要纠正又不失礼的回复"
-examples_ar:
-  - "استخدم الرد على المحكّمين في JRU لهذه المهمة"
-  - "ساعدني في تطبيق الرد على المحكّمين في JRU على مشروعي الحالي"
 ---
 
 # Rebuttal Strategy (jru-rebuttal)

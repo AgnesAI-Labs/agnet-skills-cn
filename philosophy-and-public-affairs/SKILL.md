@@ -1,6 +1,5 @@
 ---
 name: "philosophy-and-public-affairs"
-name_ar: "Philosophy & Public Affairs"
 description: >-
   Use when targeting Philosophy & Public Affairs or deciding whether an applied/political-moral philosophy manuscript on a matter of public concern fits this venue. Encodes the journal's fit, the rigorous-argument and public-significance bar, dialectical-engagement expectations, house style and double-blind norms, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - philosophy
   - public
@@ -18,14 +16,10 @@ examples:
   - Use philosophy and public affairs for this task
   - Help me apply philosophy and public affairs to my current project
 name_zh: "《Philosophy & Public Affairs》期刊匹配"
-description_ar: "استخدمه عند استهداف Philosophy & Public Affairs أو تقرير ما إذا كانت مخطوطة فلسفة تطبيقية/سياسية-أخلاقية حول مسألة تهم العامة تناسب هذه الجهة. يتضمن ملاءمة الدورية ومعيار الحجة الصارمة والأهمية العامة وتوقعات التفاعل الجدلي وأسلوب الدورية وأعراف التعمية المزدوجة وإعادة الفحص الرسمي عند الإرسال وتقنيات الرفض المكتبي."
 description_zh: "判断涉及公共关切的哲学或政治道德哲学稿件是否适合投《Philosophy & Public Affairs》：检查论证是否严谨且具公共意义、是否充分参与对立观点、是否遵循社内体例与双盲规范并评估直接拒稿风险。"
 examples_zh:
   - "我的论文讨论移民正义，适不适合投 Philosophy & Public Affairs"
   - "帮我按 Philosophy & Public Affairs 的标准检查论证是否足够严谨、是否回应了对立观点"
-examples_ar:
-  - "استخدم Philosophy & Public Affairs لهذه المهمة"
-  - "ساعدني في تطبيق Philosophy & Public Affairs على مشروعي الحالي"
 ---
 
 # Philosophy & Public Affairs (philosophy-and-public-affairs)

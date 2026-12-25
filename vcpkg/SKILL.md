@@ -1,23 +1,17 @@
 ---
 name: vcpkg
-name_ar: "مدير حزم vcpkg للغة C++"
 name_zh: "vcpkg 包管理"
-description_ar: "دليل لإعداد vcpkg في مشاريع C++ وإدارة إصدارات الاعتماديات والترجمة المتقاطعة. يغطي تهيئة المانيفست وتكامل CMake وVisual Studio والترحيل من النمط التقليدي إلى المانيفست وتثبيت الإصدارات وخطوط الأساس والتجاوزات والمثلثات والترجمة المتقاطعة. يُستخدم عندما يعمل المستخدم مع إعداد مشروع vcpkg أو التثبيت أو إدارة الإصدارات أو البناء عبر المنصات. للمهام المتخصصة، تغطي مراجع إضافية السجلات المخصصة ومنافذ الطبقة (references/registries.md)، وCI/CD والتخزين المؤقت الثنائي (references/ci.md)، واستكشاف الأخطاء ودورة حياة الاعتماديات (references/troubleshooting.md)."
 description: Guide for setting up vcpkg in C++ projects, managing dependency versions, and cross-compiling. Covers manifest initialization, CMake and Visual Studio integration, classic-to-manifest migration, version pinning, baselines, overrides, triplets, and cross-compilation. Use when a user is working with vcpkg project setup, installation, version management, or cross-platform builds. For specialized tasks, additional references cover custom registries and overlay ports (references/registries.md), CI/CD and binary caching (references/ci.md), and troubleshooting and dependency lifecycle (references/troubleshooting.md).
 description_zh: "C++ 项目中 vcpkg 的设置、版本管理与交叉编译指南：manifest 初始化、CMake/Visual Studio 集成、classic 转 manifest、版本钉定、baseline 与 triplet，附自定义 registry、CI 缓存与排障参考。用 vcpkg 管依赖时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 examples:
   - "Set up vcpkg manifest mode for this project"
   - "Pin dependency versions with a baseline"
 examples_zh:
   - "给这个项目配好 vcpkg manifest 模式"
   - "用 baseline 钉定依赖版本"
-examples_ar:
-  - "أعدّ وضع المانيفست في vcpkg لهذا المشروع"
-  - "ثبّت إصدارات الاعتماديات باستخدام خط أساس"
 author: GitHub
 version: 1.0.0
 tags:

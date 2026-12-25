@@ -1,6 +1,5 @@
 ---
 name: "arpsych-editor-strategy"
-name_ar: "استراتيجية المحرر في ARPsych"
 description: >-
   Use when managing scope, length, deadlines, and the production relationship with the Annual Review of Psychology (ARPsych) Editor and Annual Reviews production team. Handles the editorial/production process; it does not get the initial invitation (arpsych-proposal-and-commissioning) or run the final file preflight (arpsych-submission).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - arpsych
   - editor
@@ -18,14 +16,10 @@ examples:
   - Use arpsych editor strategy for this task
   - Help me apply arpsych editor strategy to my current project
 name_zh: "《Annual Review of Psychology》编辑策略"
-description_ar: "يُستخدم عند إدارة النطاق والطول والمواعيد النهائية وعلاقة الإنتاج مع محرر Annual Review of Psychology (ARPsych) وفريق إنتاج Annual Reviews. يتعامل مع العملية التحريرية/الإنتاجية؛ ولا يحصل على الدعوة الأولية (arpsych-proposal-and-commissioning) أو يجري الفحص النهائي للملفات (arpsych-submission)."
 description_zh: "管理《Annual Review of Psychology》约稿的范围、篇幅、截止时间以及与编辑和 Annual Reviews 制作团队的沟通，例如稿件超长或延期时如何与编辑协商、委员会对选题重叠有疑问时怎么回应。"
 examples_zh:
   - "心理学年度评论的约稿快超长又延期了，该怎么跟编辑沟通范围和交稿时间？"
   - "编辑委员会问我的综述和另一篇是否有重叠，怎么回应比较合适？"
-examples_ar:
-  - "استخدم استراتيجية المحرر في ARPsych لهذه المهمة"
-  - "ساعدني في تطبيق استراتيجية المحرر في ARPsych على مشروعي الحالي"
 ---
 
 # Editor Strategy — Working the Production Relationship (arpsych-editor-strategy)

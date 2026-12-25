@@ -1,6 +1,5 @@
 ---
 name: "chinese-public-administration"
-name_ar: "الإدارة العامة الصينية (中国行政管理)"
 description: >-
   Use when targeting 《中国行政管理》(Chinese Public Administration — 国务院办公厅主管、中国行政管理学会主办, 不收版面费/审稿费) or deciding whether a Chinese public-administration/governance manuscript fits this journal. Encodes the journal's fit, framing, fee-free policy and review timeline, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - chinese
   - public
@@ -18,14 +16,10 @@ examples:
   - Use chinese public administration for this task
   - Help me apply chinese public administration to my current project
 name_zh: "《中国行政管理》期刊定位"
-description_ar: "تُستخدم عند استهداف 《中国行政管理》(Chinese Public Administration — تشرف عليها الأمانة العامة لمجلس الدولة وتصدرها الجمعية الصينية للإدارة العامة، بدون رسوم نشر/مراجعة) أو تحديد ما إذا كانت مخطوطة إدارة عامة/حوكمة صينية تناسب هذه المجلة. ترمّز ملاءمة المجلة والتأطير وسياسة عدم الرسوم والجدول الزمني للمراجعة وأسلوب الدار وإعادة الفحص الرسمي قبل الإرسال واستدلالات الرفض المكتبي."
 description_zh: "判断行政管理或政府治理稿件是否适合《中国行政管理》：该刊由国务院办公厅主管、中国行政管理学会主办，不收版面费和审稿费，覆盖行政改革、政策执行、数字政府、基层治理和公共服务，兼顾学术性与决策影响力。"
 examples_zh:
   - "这篇数字政府治理研究适合投《中国行政管理》吗？"
   - "按《中国行政管理》对治理实践解释力的要求改写稿件的政策部分"
-examples_ar:
-  - "استخدم الإدارة العامة الصينية (中国行政管理) لهذه المهمة"
-  - "ساعدني في تطبيق الإدارة العامة الصينية (中国行政管理) على مشروعي الحالي"
 ---
 
 # 《中国行政管理》投稿（chinese-public-administration）

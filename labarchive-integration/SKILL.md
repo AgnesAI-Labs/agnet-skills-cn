@@ -1,6 +1,5 @@
 ---
 name: labarchive-integration
-name_ar: "تكامل LabArchives"
 description: >-
   Integrates with the official LabArchives ELN REST-like API and Inventory API
   v1. Supports regional endpoint selection, signed-request construction, user
@@ -12,7 +11,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - labarchive
   - integration
@@ -20,15 +18,11 @@ examples:
   - Use labarchive integration for this task
   - Help me apply labarchive integration to my current project
 name_zh: "LabArchives 电子实验记录集成"
-description_ar: "يتكامل مع واجهة LabArchives ELN REST-like الرسمية وInventory API v1. يدعم اختيار نقطة النهاية الإقليمية وبناء الطلبات الموقّعة وتفويض المستخدم وتدفقات UID والتحقق المحلي من حاوية LA وسير عمل تكامل LabArchives المُتحقق منه."
 description_zh: >-
   对接 LabArchives 官方 ELN API 与 Inventory API v1，涵盖区域端点选择、签名请求构造、用户授权、本地容器校验与集成工作流。
 examples_zh:
   - "用 LabArchives ELN API 读取这个笔记本的实验条目和附件"
   - "帮我构造带签名的 LabArchives API 请求，查询库存里的存储位置"
-examples_ar:
-  - "استخدم تكامل LabArchives لهذه المهمة"
-  - "ساعدني في تطبيق تكامل LabArchives على مشروعي الحالي"
 ---
 
 # LabArchives Integration

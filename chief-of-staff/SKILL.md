@@ -1,6 +1,5 @@
 ---
 name: chief-of-staff
-name_ar: "رئيس مكتب"
 description: >-
   Use when a founder question needs routing to the right C-suite advisor, or a
   cross-functional decision needs a board meeting convened. Loads company
@@ -11,7 +10,6 @@ license: MIT
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 tags:
   - chief
   - of
@@ -20,15 +18,11 @@ examples:
   - Use chief of staff for this task
   - Help me apply chief of staff to my current project
 name_zh: "幕僚长协同"
-description_ar: "تُستخدم عندما يحتاج سؤال مؤسس إلى توجيه إلى مستشار C-suite المناسب، أو يحتاج قرار متعدد الوظائف إلى عقد اجتماع مجلس إدارة. يحمّل سياق الشركة، ويولّف الإجابات، ويتتبع القرارات."
 description_zh: >-
   连接创始人与各位 C 级顾问的调度层，把问题路由给合适的高管角色、组织跨部门决策会议并汇总结论、记录决策。
 examples_zh:
   - "我有个跨部门的定价问题，帮我召集 CFO、CCO 和 CDO 一起讨论并汇总建议"
   - "把刚才关于明年招聘的决策记录下来"
-examples_ar:
-  - "استخدم رئيس مكتب لهذه المهمة"
-  - "ساعدني في تطبيق رئيس مكتب على مشروعي الحالي"
 ---
 
 # Chief of Staff

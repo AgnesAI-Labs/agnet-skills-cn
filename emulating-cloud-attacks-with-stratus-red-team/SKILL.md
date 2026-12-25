@@ -1,6 +1,5 @@
 ---
 name: "emulating-cloud-attacks-with-stratus-red-team"
-name_ar: "محاكاة الهجمات السحابية بـ Stratus"
 description: >-
   Install and run Stratus Red Team to detonate granular, MITRE ATT&CK-mapped AWS, Azure, GCP, and Kubernetes attack techniques through their warmup-detonate-revert-cleanup lifecycle, then verify the telemetry they generate. Use to validate that cloud detections (CloudTrail, GuardDuty, Microsoft Sentinel, GCP SCC, Falco) actually fire, or to run a repeatable purple-team exercise generating realistic attacker telemetry.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - emulating
   - cloud
@@ -21,14 +19,10 @@ examples:
   - Use emulating cloud attacks with stratus red team for this task
   - Help me apply emulating cloud attacks with stratus red team to my current project
 name_zh: "Stratus 云攻击模拟"
-description_ar: "ثبّت Stratus Red Team وشغّله لتفجير تقنيات هجوم AWS وAzure وGCP وKubernetes الحبيبية المرتبطة بـ MITRE ATT&CK عبر دورة warmup-detonate-revert-cleanup، ثم تحقق من البيانات القياسية التي تولّدها. استخدمها للتحقق من أن عمليات الكشف السحابية (CloudTrail، GuardDuty، Microsoft Sentinel، GCP SCC، Falco) تطلق فعلًا، أو لتنفيذ تمرين فريق أرجواني قابل للتكرار يولّد بيانات قياسية واقعية للمهاجم."
 description_zh: "安装并运行 Stratus Red Team，通过预热-触发-还原-清理生命周期执行映射到 MITRE ATT&CK 的 AWS、Azure、GCP 和 Kubernetes 攻击技术，并验证 CloudTrail、GuardDuty、Sentinel、Falco 等检测是否触发。"
 examples_zh:
   - "用 Stratus Red Team 在 AWS 上触发 IAM 提权技术，验证 GuardDuty 会不会告警"
   - "跑一次可重复的紫队演练，生成真实攻击遥测来测试云检测覆盖"
-examples_ar:
-  - "استخدم محاكاة الهجمات السحابية بـ Stratus لهذه المهمة"
-  - "ساعدني في تطبيق محاكاة الهجمات السحابية بـ Stratus على مشروعي الحالي"
 ---
 # Emulating Cloud Attacks with Stratus Red Team
 

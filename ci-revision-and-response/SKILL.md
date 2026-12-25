@@ -1,6 +1,5 @@
 ---
 name: "ci-revision-and-response"
-name_ar: "المراجعة والرد في CI"
 description: >-
   Use when revising a Critical Inquiry (CI) essay after a decision and writing the response to readers and editors. CI acceptance typically follows author revisions, and the editors-in-chief read closely, so the revision must strengthen the intervention and the response must address every point without diluting the argument. Structures the revision and response; it does not fabricate new readings or evidence.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ci
   - revision
@@ -18,14 +16,10 @@ examples:
   - Use ci revision and response for this task
   - Help me apply ci revision and response to my current project
 name_zh: "《Critical Inquiry》修订与回复"
-description_ar: "تُستخدم عند مراجعة مقال Critical Inquiry (CI) بعد قرار وكتابة الرد على القراء والمحررين. قبول CI يتبع عادة مراجعات المؤلف، والمحررون الرئيسيون يقرؤون عن قرب، لذا يجب أن تقوّي المراجعة التدخل وأن يعالج الرد كل نقطة دون تمييع الحجة. يهيكل المراجعة والرد؛ ولا يختلق قراءات أو أدلة جديدة."
 description_zh: "收到 Critical Inquiry 决定后的修订阶段：该刊录用通常发生在作者修改之后且主编会细读，因此修订必须强化核心介入，回复需逐点回应编辑和读者质疑又不稀释原有论点。"
 examples_zh:
   - "Critical Inquiry 让我修改后再提交，帮我规划怎么强化论点并写回复"
   - "编辑提了五条意见，回复时怎么逐条回应又不把论点改弱？"
-examples_ar:
-  - "استخدم المراجعة والرد في CI لهذه المهمة"
-  - "ساعدني في تطبيق المراجعة والرد في CI على مشروعي الحالي"
 ---
 
 # Revision & Response (ci-revision-and-response)

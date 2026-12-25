@@ -1,6 +1,5 @@
 ---
 name: theharvester
-name_ar: "theHarvester للاستطلاع المفتوح"
 description: >-
   theHarvester is an open-source OSINT tool that collects subdomains, email
   addresses, IP addresses and URLs for a domain from public sources such as
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 tags:
   - theharvester
   - email
@@ -25,15 +23,11 @@ examples:
   - Use theharvester for this task
   - Help me apply theharvester to my current project
 name_zh: "theHarvester OSINT 收集"
-description_ar: "theHarvester أداة OSINT مفتوحة المصدر تجمع النطاقات الفرعية وعناوين البريد الإلكتروني وعناوين IP وعناوين URL لنطاق من مصادر عامة مثل سجلات شفافية الشهادات (certificate transparency) ومحركات البحث وواجهات API لاستخبارات التهديدات. يُستخدم للاستطلاع السلبي قبل بدء المهمة ولتعداد النطاقات الفرعية والعثور على رسائل بريد الموظفين المكشوفة وفحص سطح الهجوم على النطاقات المصرح لك بتقييمها."
 description_zh: >-
   theHarvester 是开源 OSINT 工具，从证书透明度日志、搜索引擎和威胁情报 API 等公开来源收集域名的子域名、邮箱、IP 和 URL，适用于被动侦察和授权范围内的攻击面排查。
 examples_zh:
   - "帮我用 theHarvester 对这个域名做被动侦察，收集子域名和邮箱"
   - "对这个已授权的目标域名做一次攻击面检查，找出暴露的员工邮箱"
-examples_ar:
-  - "استخدم theHarvester للاستطلاع المفتوح لهذه المهمة"
-  - "ساعدني في تطبيق theHarvester للاستطلاع المفتوح على مشروعي الحالي"
 ---
 
 # theHarvester

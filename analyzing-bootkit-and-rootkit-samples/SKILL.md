@@ -1,6 +1,5 @@
 ---
 name: "analyzing-bootkit-and-rootkit-samples"
-name_ar: "تحليل عينات bootkit وrootkit"
 description: >-
   'Analyzes bootkit and advanced rootkit malware infecting the Master Boot Record (MBR), Volume Boot Record (VBR), or UEFI firmware for below-OS persistence, covering boot sector analysis, UEFI module inspection, and anti-rootkit detection. Use when compromise survives OS reinstallation or antivirus/EDR fails to detect malware despite clear infection signs. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - bootkit
   - rootkit
@@ -18,14 +16,10 @@ examples:
   - Use analyzing bootkit and rootkit samples for this task
   - Help me apply analyzing bootkit and rootkit samples to my current project
 name_zh: "Bootkit 与 Rootkit 样本分析"
-description_ar: "يحلل برمجيات bootkit وrootkit المتقدمة التي تصيب سجل الإقلاع الرئيسي (MBR)، أو سجل إقلاع وحدة التخزين (VBR)، أو برنامج UEFI الثابت لاستمرارية تحت مستوى نظام التشغيل، ويغطي تحليل قطاع الإقلاع، وفحص وحدة UEFI، وكشف مضادات rootkit. يُستخدم عندما ينجو الاختراق من إعادة تثبيت نظام التشغيل أو يفشل antivirus/EDR في كشف البرمجيات الخبيثة رغم علامات العدوى الواضحة."
 description_zh: "分析感染 MBR、VBR 或 UEFI 固件的高级 bootkit 与 rootkit，覆盖引导扇区检查、UEFI 固件模块提取与反 rootkit 检测；当系统重装后仍失陷，或杀毒与 EDR 查不出异常却已有明显感染迹象时使用。"
 examples_zh:
   - "重装系统后还是检出异常，帮我看看这台机器的 MBR 和 UEFI 固件有没有 bootkit"
   - "用 UEFITool 和 chipsec 分析这个可疑固件样本里的持久化模块"
-examples_ar:
-  - "استخدم تحليل عينات bootkit وrootkit لهذه المهمة"
-  - "ساعدني في تطبيق تحليل عينات bootkit وrootkit على مشروعي الحالي"
 ---
 
 # Analyzing Bootkit and Rootkit Samples

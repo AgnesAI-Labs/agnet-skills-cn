@@ -1,6 +1,5 @@
 ---
 name: "nature-geoscience"
-name_ar: "Nature Geoscience"
 description: >-
   Use when targeting Nature Geoscience or deciding whether an earth science manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - nature
   - geoscience
@@ -17,14 +15,10 @@ examples:
   - Use nature geoscience for this task
   - Help me apply nature geoscience to my current project
 name_zh: "《Nature Geoscience》期刊匹配"
-description_ar: "استخدمه عند استهداف Nature Geoscience أو تقرير ما إذا كانت مخطوطة علوم أرض تناسب هذه المنصة. يشفّر ملاءمة المجلة، والتأطير، ومعيار المنهج والأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، وقواعد الرفض المكتبي."
 description_zh: "地球科学稿件能否投 Nature Geoscience：覆盖固体地球、海洋、大气与行星科学，要求对地球作为耦合动态系统的认识有概念推进，结论须对子学科之外的研究者也有意义。"
 examples_zh:
   - "我的海洋化学数据论文如何向气候或生物地球化学读者说明意义？按 Nature Geoscience 标准评估"
   - "这篇地幔动力学研究投 Nature Geoscience 够不够跨子学科影响？"
-examples_ar:
-  - "استخدم Nature Geoscience لهذه المهمة"
-  - "ساعدني في تطبيق Nature Geoscience على مشروعي الحالي"
 ---
 
 # Nature Geoscience (nature-geoscience)

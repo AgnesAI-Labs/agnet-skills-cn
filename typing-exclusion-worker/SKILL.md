@@ -1,23 +1,17 @@
 ---
 name: typing-exclusion-worker
-name_ar: "عامل استبعاد فحص الأنواع"
 name_zh: "类型豁免清理工"
-description_ar: "عامل استبعاد فحص الأنواع في Python: احذف وحدات الاستبعاد المسندة في mypy على دفعات صغيرة محدودة النطاق، وأصلح مشكلات الأنواع، وشغّل التحقق، وأنتج ملخص إنجاز منظماً. يُستخدم عند تشغيل عمال ديون فحص الأنواع بالتوازي أو عند طلب حذف وحدات من تجاوزات استبعاد mypy في pyproject."
 description: "Python typing exclusion worker: remove assigned mypy exclusion modules in small scoped batches, fix typing issues, run validation, and produce a structured completion summary. Use when running parallel typing-debt workers or when asked to remove modules from pyproject mypy exclusion overrides."
 description_zh: "Python 类型豁免清理 worker：小批量地从 pyproject 的 mypy 排除清单移除被指派的模块、修复类型问题、跑校验并产出结构化完成摘要；用于并行清理类型债的 worker。清理 mypy 豁免时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Remove my assigned modules from mypy exclusions"
   - "Fix the typing issues in this batch"
 examples_zh:
   - "把我分到的模块从 mypy 豁免里移除"
   - "修一下这批的类型问题"
-examples_ar:
-  - "احذف الوحدات المسندة إليّ من استبعادات mypy"
-  - "أصلح مشكلات الأنواع في هذه الدفعة"
 author: Sentry
 version: 1.0.0
 tags:

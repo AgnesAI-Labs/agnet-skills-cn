@@ -1,6 +1,5 @@
 ---
 name: "journal-of-consumer-research"
-name_ar: "دليل التقديم إلى مجلة أبحاث المستهلك (JCR)"
 description: >-
   Use when targeting Journal of Consumer Research (JCR) or deciding whether a consumer-behavior manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - consumer
@@ -18,14 +16,10 @@ examples:
   - Use journal of consumer research for this task
   - Help me apply journal of consumer research to my current project
 name_zh: "《Journal of Consumer Research》期刊匹配"
-description_ar: "استخدم هذه المهارة عند استهداف مجلة أبحاث المستهلك (JCR) أو عند تحديد ما إذا كانت مخطوطة في سلوك المستهلك تناسب هذه المجلة. تضمّن ملاءمة المجلة، وصياغة الإطار، ومعيار المنهج والأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، ومبادئ الرفض المكتبي."
 description_zh: "作为 FT50 跨学科旗舰刊，《Journal of Consumer Research》（JCR）偏好用心理学、社会学、经济学、人类学等多视角建立消费理论的研究，核心是一个效应、底层机制（中介）和边界条件（调节）的完整多研究过程证据；该技能帮助你判断消费者行为稿件是否契合并据此重搭证据结构。"
 examples_zh:
   - "我的跨学科消费行为研究适合投 JCR 吗？帮我评估理论贡献的深度和一般性"
   - "帮我把这组消费实验按《消费者研究杂志》的多研究中介调节证据结构重新组织"
-examples_ar:
-  - "استخدم دليل التقديم إلى مجلة أبحاث المستهلك (JCR) لهذه المهمة"
-  - "ساعدني في تطبيق دليل التقديم إلى مجلة أبحاث المستهلك (JCR) على مشروعي الحالي"
 ---
 
 # Journal of Consumer Research (journal-of-consumer-research)

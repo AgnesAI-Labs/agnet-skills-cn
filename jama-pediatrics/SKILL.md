@@ -1,6 +1,5 @@
 ---
 name: "jama-pediatrics"
-name_ar: "JAMA Pediatrics"
 description: >-
   Use when targeting JAMA Pediatrics or deciding whether a child- or adolescent-health study fits this venue. Encodes the journal's fit, the pediatric clinical and population-research evidence bar, pediatric design and ethics requirements, reporting-guideline and trial-registration expectations, JAMA Network house style, official-submission re-check, and desk-reject heuristics. Venue-fit aid only, not clinical advice.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jama
   - pediatrics
@@ -17,14 +15,10 @@ examples:
   - Use jama pediatrics for this task
   - Help me apply jama pediatrics to my current project
 name_zh: "《JAMA Pediatrics》期刊匹配"
-description_ar: "يُستخدم عند استهداف JAMA Pediatrics أو تقرير ما إذا كانت دراسة صحة طفل أو مراهق تناسب هذه المنصة. يرمّز ملاءمة المجلة ومعيار الأدلة السريرية والسكانية لطب الأطفال ومتطلبات التصميم والأخلاقيات للأطفال وتوقعات إرشادات الإبلاغ وتسجيل التجارب وأسلوب JAMA Network وإعادة التحقق الرسمي من التقديم واستدلالات الرفض المكتبي. أداة لملاءمة المنصة فقط، وليست استشارة سريرية."
 description_zh: "评估婴幼儿、儿童和青少年健康研究是否适合投向 JAMA Pediatrics，涵盖儿科临床与人群研究证据门槛、儿科设计与伦理要求、报告规范和试验注册期望及桌拒风险；仅作选刊参考，不是临床建议。"
 examples_zh:
   - "我这个青少年健康状况的大样本队列，适合投 JAMA Pediatrics 吗"
   - "帮我按 JAMA Pediatrics 的儿科伦理和报告规范检查稿件"
-examples_ar:
-  - "استخدم JAMA Pediatrics لهذه المهمة"
-  - "ساعدني في تطبيق JAMA Pediatrics على مشروعي الحالي"
 ---
 
 # JAMA Pediatrics (jama-pediatrics)

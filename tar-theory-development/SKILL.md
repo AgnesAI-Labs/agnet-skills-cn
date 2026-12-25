@@ -1,6 +1,5 @@
 ---
 name: "tar-theory-development"
-name_ar: "تطوير النظرية في TAR"
 description: >-
   Use when the economic mechanism, analytical model, or predictions are the bottleneck for a The Accounting Review (TAR) manuscript — articulating why an accounting effect occurs and deriving testable predictions or model propositions. Builds the argument; it does not design identification (tar-methods) or run the estimation (tar-data-analysis).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - tar
   - theory
@@ -18,14 +16,10 @@ examples:
   - Use tar theory development for this task
   - Help me apply tar theory development to my current project
 name_zh: "《The Accounting Review》理论构建"
-description_ar: "استخدمه عندما تكون الآلية الاقتصادية أو النموذج التحليلي أو التنبؤات عنق الزجاجة لمخطوطة The Accounting Review (TAR) — التعبير عن سبب حدوث أثر محاسبي واشتقاق تنبؤات قابلة للاختبار أو قضايا نموذجية. يبني الحجة؛ ولا يصمّم التعريف (tar-methods) أو ينفّذ التقدير (tar-data-analysis)."
 description_zh: "为《The Accounting Review》（TAR）稿件发展经济机制、解析模型与可检验预测：说清会计效应为何发生，推导模型命题和比较静态，并识别信息不对称、代理成本和实体效应等中介渠道，避免围绕档案结果倒推假设。"
 examples_zh:
   - "我的预测只写了披露 X 与结果 Y 相关，按 TAR 要求帮我把经济机制和假设推出来"
   - "这篇 TAR 解析论文的模型还缺均衡和比较静态，帮我补全并写出可检验预测"
-examples_ar:
-  - "استخدم تطوير النظرية في TAR لهذه المهمة"
-  - "ساعدني في تطبيق تطوير النظرية في TAR على مشروعي الحالي"
 ---
 
 # Mechanism & Model Development (tar-theory-development)

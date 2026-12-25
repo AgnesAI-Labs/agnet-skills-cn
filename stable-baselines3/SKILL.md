@@ -1,6 +1,5 @@
 ---
 name: stable-baselines3
-name_ar: "Stable Baselines3"
 description: >-
   Trains and evaluates single-agent reinforcement learning with Stable
   Baselines3 (PPO, SAC, DQN, TD3, DDPG, A2C), Gymnasium custom environments,
@@ -13,7 +12,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - stable
   - baselines3
@@ -21,15 +19,11 @@ examples:
   - Use stable baselines3 for this task
   - Help me apply stable baselines3 to my current project
 name_zh: "Stable Baselines3 强化学习"
-description_ar: "يدرّب ويقيّم التعلم المعزز أحادي الوكيل باستخدام Stable Baselines3 (PPO وSAC وDQN وTD3 وDDPG وA2C)، وبيئات Gymnasium المخصصة، والتفريغات المتجهة، وعمليات الاستدعاء الراجعة، وتطبيع نقاط التفتيش. ينطبق على تجارب التعلم المعزز القابلة لإعادة الإنتاج، والتحكم المستمر، والأفعال المنفصلة، وسياسات SB3-Contrib المتكررة أو المقنّعة."
 description_zh: >-
   使用 Stable Baselines3 训练和评估单智能体强化学习模型，支持 PPO、SAC、DQN、TD3、DDPG、A2C 等算法，以及 Gymnasium 自定义环境、向量化环境、回调与模型保存评估。
 examples_zh:
   - "用 Stable Baselines3 的 PPO 在自定义 Gymnasium 环境里训练一个智能体"
   - "帮我给 SB3 训练加上回调，定期保存 checkpoint 并记录评估指标"
-examples_ar:
-  - "استخدم Stable Baselines3 لهذه المهمة"
-  - "ساعدني في تطبيق Stable Baselines3 على مشروعي الحالي"
 ---
 
 # Stable Baselines3

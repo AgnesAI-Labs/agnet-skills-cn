@@ -1,23 +1,17 @@
 ---
 name: react18-dep-compatibility
-name_ar: "توافق تبعيات React 18"
 name_zh: "React18 依赖兼容"
-description_ar: "مصفوفة توافق تبعيات React 18.3.1 وReact 19."
 description: React 18.3.1 and React 19 dependency compatibility matrix.
 description_zh: "React 18.3.1 与 React 19 的依赖兼容矩阵：判断依赖是否支持目标 React 版本、解决 peer 依赖冲突、决定升级顺序。查依赖兼容性时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Does this library support React 19?"
   - "Resolve the peer dependency conflict"
 examples_zh:
   - "这个库支持 React 19 吗？"
   - "解决一下 peer 依赖冲突"
-examples_ar:
-  - "هل تدعم هذه المكتبة React 19؟"
-  - "حل تعارض التبعيات النظيرة"
 author: GitHub
 version: 1.0.0
 tags:

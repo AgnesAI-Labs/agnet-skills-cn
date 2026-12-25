@@ -1,6 +1,5 @@
 ---
 name: tanstack-router
-name_ar: "TanStack Router"
 description: >-
   Type-safe routing for React with file-based routes, validated search params,
   loaders, and automatic code splitting. Use when someone asks to "set up
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - react
   - routing
@@ -25,15 +23,11 @@ examples:
   - Use tanstack router for this task
   - Help me apply tanstack router to my current project
 name_zh: "TanStack Router 路由"
-description_ar: "توجيه آمن الأنواع لـ React بمسارات قائمة على الملفات، ومعاملات بحث متحقّق منها، ومحمّلات، وتقسيم شيفرة تلقائي. استخدمه عندما يطلب أحد \"إعداد التوجيه لـ React\" أو \"موجّه آمن الأنواع\" أو \"TanStack Router\" أو \"التوجيه القائم على الملفات\" أو \"التحقق من معاملات البحث\" أو \"استبدال React Router بشيء آمن الأنواع\" أو \"إضافة تحميل بيانات على مستوى المسار\". يغطي التوجيه القائم على الملفات، ومعاملات البحث بـ Zod، ومحمّلات المسار، وتقسيم الشيفرة، والتخطيطات."
 description_zh: >-
   为 React 应用配置类型安全的 TanStack Router，支持文件路由、Zod 校验的搜索参数、路由 loader、布局和自动代码分割。
 examples_zh:
   - "用 TanStack Router 的文件路由搭一个带筛选参数校验的仪表板"
   - "把项目从 React Router 迁移到类型安全的 TanStack Router"
-examples_ar:
-  - "استخدم TanStack Router لهذه المهمة"
-  - "ساعدني في تطبيق TanStack Router على مشروعي الحالي"
 ---
 
 # TanStack Router

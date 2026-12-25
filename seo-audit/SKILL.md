@@ -1,23 +1,17 @@
 ---
 name: seo-audit
-name_ar: "تدقيق SEO"
 name_zh: "SEO 诊断"
-description_ar: "يُستخدم عندما يريد المستخدم تدقيق SEO أو تشخيصه، أو يسأل لماذا انخفضت الزيارات أو لماذا لا تتصدر صفحة أو هل إعداد مثل canonicals أو hreflang أو عمليات إعادة التوجيه صحيح: SEO التقني، والفهرسة، وتحديثات Google، وعلى الصفحة والعناوين، وCore Web Vitals، وSEO المحلي. ابدأ من هنا عندما يقول أحد ببساطة إن SEO سيئ. للصفحات على نطاق واسع، راجع programmatic-seo. للبيانات المنظمة، راجع schema. لبحث الذكاء الاصطناعي، راجع ai-seo."
 description: "When the user wants to audit or diagnose SEO, or asks why traffic dropped, a page won't rank, or whether a setup like canonicals, hreflang, or redirects is right: technical SEO, indexing, Google updates, on-page and titles, Core Web Vitals, local SEO. Start here when someone just says their SEO is bad. For pages at scale, see programmatic-seo. For structured data, see schema. For AI search, see ai-seo."
 description_zh: "审计与诊断 SEO：技术 SEO、索引、Google 更新影响、页面与标题、Core Web Vitals、本地 SEO；有人泛泛地说 SEO 不行时从这里开始。做 SEO 检查时使用。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 examples:
   - "Why did our organic traffic drop?"
   - "Is our canonical setup correct?"
 examples_zh:
   - "我们自然流量为什么掉了？"
   - "我们的 canonical 配置对吗？"
-examples_ar:
-  - "لماذا انخفضت زياراتنا العضوية؟"
-  - "هل إعداد canonical صحيح؟"
 author: Corey Haines
 version: 2.2.10
 tags:

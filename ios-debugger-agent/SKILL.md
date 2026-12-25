@@ -1,6 +1,5 @@
 ---
 name: ios-debugger-agent
-name_ar: "وكيل تصحيح iOS"
 description: >-
   Builds an iOS app, installs and launches it on a simulator, then collects
   evidence about a runtime problem: unified logs, console output, screenshots,
@@ -16,7 +15,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - ios
   - simulator
@@ -27,15 +25,11 @@ examples:
   - Use ios debugger agent for this task
   - Help me apply ios debugger agent to my current project
 name_zh: "iOS 模拟器调试"
-description_ar: "يبني تطبيق iOS ويثبته ويشغله على المحاكي، ثم يجمع أدلة حول مشكلة وقت التشغيل: السجلات الموحدة، وإخراج الطرفية، ولقطات الشاشة، وشجرة إمكانية الوصول، وتقارير الأعطال، وجلسة LLDB. يعمل مع أدوات سطر أوامر Apple (xcodebuild وsimctl وdevicectl وlldb) ومع خادم MCP الخاص بـ Xcode عند اتصاله. استخدمه عندما يقول المستخدم «شغّل التطبيق على المحاكي» أو «لماذا تبقى هذه الشاشة فارغة» أو «يتعطل عند التشغيل» أو «انقر عبر مسار الدفع وأرني ما يحدث» أو «التقط السجلات» أو «أرفق المصحح» أو «التقط لقطة شاشة للمحاكي»."
 description_zh: >-
   构建 iOS 应用并在模拟器上安装启动，采集统一日志、控制台输出、截图、无障碍树、崩溃报告和 LLDB 调试会话，以定位运行时问题。
 examples_zh:
   - "帮我把这个 iOS 应用跑到模拟器上，看看为什么启动就崩溃"
   - "在模拟器里点一遍结算流程并截图告诉我发生了什么"
-examples_ar:
-  - "استخدم وكيل تصحيح iOS لهذه المهمة"
-  - "ساعدني في تطبيق وكيل تصحيح iOS على مشروعي الحالي"
 ---
 
 # iOS Debugger Agent

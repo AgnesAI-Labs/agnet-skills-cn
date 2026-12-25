@@ -1,6 +1,5 @@
 ---
 name: modal
-name_ar: "Modal"
 description: >-
   Modal is a serverless cloud platform for running Python on demand, including
   on-demand GPUs. Use when deploying or serving AI/ML models, running
@@ -13,22 +12,17 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - modal
 examples:
   - Use modal for this task
   - Help me apply modal to my current project
 name_zh: "Modal 无服务器计算"
-description_ar: "Modal منصة سحابية بلا خادم لتشغيل Python عند الطلب، بما يشمل GPUs عند الطلب. استخدمه عند نشر أو تقديم نماذج AI/ML، أو تشغيل أحمال عمل مسرّعة بـ GPU (تدريب، ضبط دقيق، استدلال)، أو تقديم نقاط نهاية ويب، أو جدولة مهام دفعية، أو توسيع كود Python إلى حاويات سحابية عبر Modal SDK."
 description_zh: >-
   按需运行 Python 代码的无服务器云平台，提供按需 GPU，适合部署 AI/ML 模型、GPU 训练微调与推理、Web 端点、定时批处理任务，以及用 SDK 把 Python 代码扩展到云容器。
 examples_zh:
   - "用 Modal 部署一个带 GPU 的 Whisper 转写服务并暴露 Web 端点"
   - "把这批图片处理任务提交到 Modal 上并行跑，按需申请 H100"
-examples_ar:
-  - "استخدم Modal لهذه المهمة"
-  - "ساعدني في تطبيق Modal على مشروعي الحالي"
 ---
 
 # Modal

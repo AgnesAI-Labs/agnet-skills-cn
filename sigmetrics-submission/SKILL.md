@@ -1,6 +1,5 @@
 ---
 name: "sigmetrics-submission"
-name_ar: "تقديم SIGMETRICS"
 description: >-
   Use when auditing an ACM SIGMETRICS submission for HotCRP readiness, covering the choice among the three rolling deadlines (summer/fall/winter), the separate abstract-registration step, the 20-page single-column acmsmall budget plus unlimited references, double-anonymous review (and the Operational Systems Track exception), track selection, POMACS publication, and desk-reject triage before the AoE cutoff.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - sigmetrics
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use sigmetrics submission for this task
   - Help me apply sigmetrics submission to my current project
 name_zh: "ACM SIGMETRICS 投稿检查"
-description_ar: "يُستخدم عند تدقيق مساهمة ACM SIGMETRICS لجهوزية HotCRP، ويغطي الاختيار بين المواعيد المتجددة الثلاثة (الصيف/الخريف/الشتاء)، وخطوة تسجيل الملخص المنفصلة، وميزانية 20 صفحة بعمود واحد بصيغة acmsmall مع مراجع غير محدودة، والمراجعة مزدوجة التعمية (واستثناء مسار Operational Systems)، واختيار المسار، والنشر في POMACS، وفرز الرفض المكتبي قبل موعد AoE."
 description_zh: "审核 ACM SIGMETRICS 投稿的 HotCRP 准备，覆盖夏秋冬三个滚动截稿的选择、单独摘要注册、20页单栏 acmsmall 篇幅加不限参考文献、双匿名（运营系统轨道例外）、轨道选择与 AoE 截止前风险排查。"
 examples_zh:
   - "提交前帮我检查 SIGMETRICS 投稿的20页单栏和摘要注册"
   - "SIGMETRICS 三个滚动截稿怎么选？帮我核对 AoE 截止和轨道"
-examples_ar:
-  - "استخدم تقديم SIGMETRICS لهذه المهمة"
-  - "ساعدني في تطبيق تقديم SIGMETRICS على مشروعي الحالي"
 ---
 
 # SIGMETRICS Submission

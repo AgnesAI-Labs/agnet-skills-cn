@@ -1,6 +1,5 @@
 ---
 name: "lancet-workflow"
-name_ar: "سير عمل مهارات The Lancet"
 description: >-
   Use when deciding which lancet-* sub-skill to invoke next, or when sequencing a clinical or global-health manuscript from significance test through reviewer rebuttal for The Lancet. Routes — it does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - lancet
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use lancet workflow for this task
   - Help me apply lancet workflow to my current project
 name_zh: "《The Lancet》项目流程"
-description_ar: "استخدم هذه المهارة عند تحديد أي مهارة فرعية من lancet-* تستدعيها تالياً، أو عند ترتيب مخطوطة سريرية أو لصحة عالمية من اختبار الأهمية حتى الرد على المحكّمين لمجلة The Lancet. توجّه — ولا تحل محل — المهارات المتخصصة."
 description_zh: "《The Lancet》投稿全流程的路由器，按当前稿件阶段推荐下一步应使用的 lancet 系列技能，从重要性定位、研究设计、写作、统计到审稿回复，并提示目标是否为《The Lancet》正刊而非子刊。"
 examples_zh:
   - "我的柳叶刀稿件刚拿到大修，不知道该先用哪个技能"
   - "帮我理一下从选题定位到审稿回复的柳叶刀投稿流程"
-examples_ar:
-  - "استخدم سير عمل مهارات The Lancet لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل مهارات The Lancet على مشروعي الحالي"
 ---
 
 # Lancet Workflow Router (lancet-workflow)

@@ -1,23 +1,17 @@
 ---
 name: video-editing
-name_ar: "تحرير الفيديو"
 name_zh: "AI 辅助剪辑"
-description_ar: "سير عمل تحرير الفيديو بمساعدة الذكاء الاصطناعي لقطع اللقطات الحقيقية وهيكلتها وتعزيزها. يغطي خط الأنابيب الكامل من الالتقاط الخام عبر FFmpeg وRemotion وElevenLabs وfal.ai ولمسة نهائية في Descript أو CapCut. يُستخدم عندما يريد المستخدم تحرير فيديو أو قص لقطات أو إنشاء مدونات فيديو أو بناء محتوى فيديو."
 description: AI-assisted video editing workflows for cutting, structuring, and augmenting real footage. Covers the full pipeline from raw capture through FFmpeg, Remotion, ElevenLabs, fal.ai, and final polish in Descript or CapCut. Use when the user wants to edit video, cut footage, create vlogs, or build video content.
 description_zh: "AI 辅助的真实素材剪辑工作流（非提示词生成）：从原始拍摄经 FFmpeg、Remotion、ElevenLabs、fal.ai 到 Descript/CapCut 精修的完整管线。要剪辑、结构化或增强已有视频时使用。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 examples:
   - "Cut this footage into a tight vlog"
   - "Structure the raw clips with FFmpeg"
 examples_zh:
   - "把这些素材剪成一支紧凑的 vlog"
   - "用 FFmpeg 把原始片段理顺"
-examples_ar:
-  - "اقطع هذه اللقطات إلى مدونة فيديو مكثفة"
-  - "هيكل المقاطع الخام باستخدام FFmpeg"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

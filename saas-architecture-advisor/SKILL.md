@@ -1,6 +1,5 @@
 ---
 name: saas-architecture-advisor
-name_ar: "مستشار هندسة SaaS"
 description: >-
   Advises on multi-tenant SaaS architecture decisions including tenancy models,
   data isolation strategies, tenant routing, and scaling patterns. Use when
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - saas
   - multi-tenant
@@ -25,15 +23,11 @@ examples:
   - Use saas architecture advisor for this task
   - Help me apply saas architecture advisor to my current project
 name_zh: "SaaS 多租户架构顾问"
-description_ar: "يقدم المشورة حول قرارات هندسة SaaS متعددة المستأجرين بما في ذلك نماذج الاستئجار واستراتيجيات عزل البيانات وتوجيه المستأجرين وأنماط التوسع. يُستخدم عندما يبني أحدهم منتج SaaS، أو يحوّل من مستأجر واحد إلى متعدد، أو يقيّم استراتيجيات العزل. كلمات مفاتيح: multi-tenant، SaaS architecture، tenant isolation، shared database، per-tenant database، row-level security، tenant routing، SaaS patterns."
 description_zh: >-
   为多租户 SaaS 架构决策提供建议，包括租户隔离模型、数据隔离策略、租户路由和扩展模式，帮助在成本、合规和规模之间做权衡。
 examples_zh:
   - "我们在做医疗 SaaS，需要满足 HIPAA，该选共享库还是每租户独立数据库"
   - "帮我设计一个从单租户迁移到多租户的租户路由方案"
-examples_ar:
-  - "استخدم مستشار هندسة SaaS لهذه المهمة"
-  - "ساعدني في تطبيق مستشار هندسة SaaS على مشروعي الحالي"
 ---
 
 # SaaS Architecture Advisor

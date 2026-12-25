@@ -1,6 +1,5 @@
 ---
 name: "detecting-broken-object-property-level-authorization"
-name_ar: "كشف كسر تفويض خصائص الكائن"
 description: >-
   Detect and test for OWASP API3:2023 Broken Object Property Level Authorization (BOPLA), covering excessive data exposure in API responses and mass assignment via injected request-body properties. Use when reviewing API responses/requests for over-exposed or over-writable object fields, or building detection rules and test cases for property-level authorization gaps that object-level checks miss.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - broken
   - object
@@ -20,14 +18,10 @@ examples:
   - Use detecting broken object property level authorization for this task
   - Help me apply detecting broken object property level authorization to my current project
 name_zh: "API 对象属性级授权漏洞检测"
-description_ar: "اكتشف واختبر OWASP API3:2023 لانكسار التفويض على مستوى خصائص الكائن (BOPLA)، بما يغطي التعرض المفرط للبيانات في استجابات API والإسناد الجماعي عبر خصائص حقنها في جسم الطلب. استخدمها عند مراجعة استجابات/طلبات API بحثًا عن حقول كائن مفرطة التعرض أو قابلة للكتابة، أو بناء قواعد كشف وحالات اختبار لفجوات التفويض على مستوى الخصائص التي تفوتها فحوص مستوى الكائن."
 description_zh: "围绕 OWASP API3:2023 BOPLA 检测和测试接口的过量数据暴露与批量赋值问题，检查响应里泄露的敏感字段和请求体中可被注入写入的属性，补充对象级检查覆盖不到的授权缺口。"
 examples_zh:
   - "检查这个 API 的响应是不是返回了不该暴露的用户敏感字段"
   - "测试修改用户接口是否存在批量赋值可以篡改角色字段"
-examples_ar:
-  - "استخدم كشف كسر تفويض خصائص الكائن لهذه المهمة"
-  - "ساعدني في تطبيق كشف كسر تفويض خصائص الكائن على مشروعي الحالي"
 ---
 
 # Detecting Broken Object Property Level Authorization

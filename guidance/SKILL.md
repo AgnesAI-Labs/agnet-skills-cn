@@ -1,6 +1,5 @@
 ---
 name: guidance
-name_ar: "Guidance"
 description: >-
   Control LLM output with regex and grammars, guarantee valid JSON/XML/code
   generation, enforce structured formats, and build multi-step workflows with
@@ -11,7 +10,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - prompt engineering
   - guidance
@@ -23,15 +21,11 @@ examples:
   - Use guidance for this task
   - Help me apply guidance to my current project
 name_zh: "Guidance 约束生成"
-description_ar: "تحكم في مخرجات LLM باستخدام التعبيرات النمطية والقواعد، واضمن توليد JSON/XML/كود صالح، وفرض تنسيقات منظمة، وابنِ سير عمل متعدد الخطوات باستخدام Guidance — إطار التوليد المقيّد من Microsoft Research."
 description_zh: >-
   Guidance 是微软研究院的约束生成框架，通过正则和语法控制大语言模型输出，保证 JSON、XML 和代码格式合法，并可用 Python 式流程编排多步任务。
 examples_zh:
   - "用 Guidance 让模型按正则只输出合法的订单号"
   - "保证模型返回严格符合 schema 的 JSON 并接入 Python 流程"
-examples_ar:
-  - "استخدم Guidance لهذه المهمة"
-  - "ساعدني في تطبيق Guidance على مشروعي الحالي"
 ---
 
 # Guidance: Constrained LLM Generation

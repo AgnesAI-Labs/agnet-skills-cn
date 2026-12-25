@@ -1,6 +1,5 @@
 ---
 name: "performing-lateral-movement-detection"
-name_ar: "كشف الحركة الجانبية"
 description: >-
   'Detects lateral movement techniques including Pass-the-Hash, PsExec, WMI execution, RDP pivoting, and SMB-based spreading by correlating Windows Security/Sysmon event logs, network flow data (NetFlow/Zeek), and endpoint telemetry in a SIEM, mapped to MITRE ATT&CK Lateral Movement (TA0008) techniques with sample SPL detection queries. Use when a SOC team needs to detect attackers pivoting between internal systems after initial compromise, trace an attacker''s movement path during an incident investigation, or build detection engineering rules for TA0008; not for detecting initial access or external attacks. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - lateral
   - movement
@@ -18,14 +16,10 @@ examples:
   - Use performing lateral movement detection for this task
   - Help me apply performing lateral movement detection to my current project
 name_zh: "横向移动检测"
-description_ar: "يكشف تقنيات الحركة الجانبية بما فيها Pass-the-Hash وPsExec وتنفيذ WMI والتكميل عبر RDP والانتشار عبر SMB بربط سجلات أحداث Windows Security/Sysmon وبيانات تدفق الشبكة (NetFlow/Zeek) وتلمترية الطرفيات في SIEM، مرتبطة بتقنيات MITRE ATT&CK Lateral Movement (TA0008) مع استعلامات كشف SPL نموذجية. استخدمه عندما تحتاج فرق SOC إلى كشف المهاجمين الذين يتنقلون بين الأنظمة الداخلية بعد الاختراق الأولي، أو تتبع مسار حركة المهاجم أثناء التحقيق في حادث، أو بناء قواعد هندسة كشف لـ TA0008؛ لا لكشف الوصول الأولي أو الهجمات الخارجية."
 description_zh: "关联 Windows 安全日志、Sysmon、NetFlow/Zeek 流量和终端遥测，检测 Pass-the-Hash、PsExec、WMI 执行、RDP 跳板和 SMB 扩散等横向移动手法，并映射到 MITRE ATT&CK TA0008。"
 examples_zh:
   - "帮我写几条 SPL 检测规则，覆盖 PsExec 和 Pass-the-Hash 的横向移动行为"
   - "排查一下这批 Sysmon 和 NetFlow 日志，有没有攻击者在内网跳板的痕迹"
-examples_ar:
-  - "استخدم كشف الحركة الجانبية لهذه المهمة"
-  - "ساعدني في تطبيق كشف الحركة الجانبية على مشروعي الحالي"
 ---
 # Performing Lateral Movement Detection
 

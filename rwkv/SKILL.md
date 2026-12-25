@@ -1,6 +1,5 @@
 ---
 name: rwkv-architecture
-name_ar: "هيكل RWKV"
 description: >-
   RNN+Transformer hybrid with O(n) inference. Linear time, infinite context, no
   KV cache. Train like GPT (parallel), infer like RNN (sequential). Linux
@@ -12,7 +11,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - rwkv
   - model architecture
@@ -24,15 +22,11 @@ examples:
   - Use rwkv architecture for this task
   - Help me apply rwkv architecture to my current project
 name_zh: "RWKV 线性架构"
-description_ar: "هجين RNN+Transformer مع استدلال O(n). زمن خطي، سياق لا نهائي، بلا ذاكرة KV cache. يُدرَّب مثل GPT (بالتوازي) ويستنتج مثل RNN (بالتسلسل). مشروع Linux Foundation AI. في الإنتاج لدى Windows وOffice وNeMo. RWKV-7 (مارس 2025). نماذج حتى 14B معامل."
 description_zh: >-
   介绍 RWKV 这种结合 RNN 与 Transformer 的混合架构，支持线性时间推理、无限上下文且无需 KV 缓存，涵盖文本生成、长上下文处理、微调以及与 Transformer 的对比。
 examples_zh:
   - "用 RWKV 处理一份百万 token 的长文档并总结"
   - "比较 RWKV 和 Transformer 在长上下文推理时的内存占用"
-examples_ar:
-  - "استخدم هيكل RWKV لهذه المهمة"
-  - "ساعدني في تطبيق هيكل RWKV على مشروعي الحالي"
 ---
 
 # RWKV - Receptance Weighted Key Value

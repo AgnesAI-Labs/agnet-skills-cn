@@ -1,6 +1,5 @@
 ---
 name: "ppsych-literature-synthesis"
-name_ar: "تركيب الأدبيات لـ PoPS"
 description: >-
   Use when systematically gathering and synthesizing literature across psychology sub-areas for a Perspectives on Psychological Science (PoPS) integrative review, theoretical statement, or meta-science piece — coverage discipline, and for meta-science the systematic evidence about the field's practices. Builds the evidence corpus; it does not impose the analytical spine (ppsych-organizing-framework) or audit balance (ppsych-comprehensiveness-and-balance).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ppsych
   - literature
@@ -18,14 +16,10 @@ examples:
   - Use ppsych literature synthesis for this task
   - Help me apply ppsych literature synthesis to my current project
 name_zh: "《Perspectives on Psychological Science》文献综合"
-description_ar: "يُستخدم عند جمع الأدبيات وتركيبها منهجيًا عبر المجالات الفرعية لعلم النفس من أجل مراجعة تكاملية أو بيان نظري أو عمل علم-دراسات علمية في Perspectives on Psychological Science (PoPS): انضباط التغطية، وفي علم-الدراسات العلمية الأدلة المنهجية حول ممارسات المجال. يبني مجموعة الأدلة؛ ولا يفرض الهيكل التحليلي (ppsych-organizing-framework) ولا يدقق التوازن (ppsych-comprehensiveness-and-balance)."
 description_zh: "在心理学各子领域之间系统搜集与综合文献，为《Perspectives on Psychological Science》（PoPS）的整合性综述、理论陈述或元科学文章建立证据库；强调跨领域阅读纪律，元科学选题还要系统梳理该领域实践的研究证据。它负责搭建语料，不设定分析主线，也不审计立场平衡。"
 examples_zh:
   - "我要写一篇 PoPS 的整合综述，帮我把社会心理学和认知神经科学里关于自我控制的文献系统梳理出来"
   - "做元科学选题时，怎么系统搜集心理学可重复性实践的文献证据"
-examples_ar:
-  - "استخدم تركيب الأدبيات لـ PoPS لهذه المهمة"
-  - "ساعدني في تطبيق تركيب الأدبيات لـ PoPS على مشروعي الحالي"
 ---
 
 # Literature Synthesis (ppsych-literature-synthesis)

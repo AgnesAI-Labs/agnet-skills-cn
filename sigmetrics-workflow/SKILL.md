@@ -1,6 +1,5 @@
 ---
 name: "sigmetrics-workflow"
-name_ar: "سير عمل SIGMETRICS"
 description: >-
   Use when planning an ACM SIGMETRICS project timeline across the three rolling deadlines (summer/fall/winter), from venue fit through abstract registration, submission, shepherding, the one-shot revision round, POMACS publication, and presentation, with backward-planning offsets for a performance-evaluation paper and honest handling of the rolling-deadline cadence and the 12-month resubmission bar.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - sigmetrics
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use sigmetrics workflow for this task
   - Help me apply sigmetrics workflow to my current project
 name_zh: "ACM SIGMETRICS 项目流程"
-description_ar: "يُستخدم عند تخطيط جدول مشروع ACM SIGMETRICS عبر المواعيد المتجددة الثلاثة (الصيف/الخريف/الشتاء)، من ملاءمة المكان عبر تسجيل الملخص والتقديم والإرشاد وجولة المراجعة الواحدة والنشر في POMACS والعرض، مع إزاحات تخطيط عكسي لورقة تقييم الأداء والتعامل الصادق مع إيقاع المواعيد المتجددة وحظر إعادة التقديم 12 شهرًا."
 description_zh: "围绕 ACM SIGMETRICS 夏秋冬三个滚动截稿规划项目时间线，从选刊、摘要注册、投稿、shepherding、一次性修改到 POMACS 出版与报告，倒排性能评估论文节点并处理12个月重投限制。"
 examples_zh:
   - "帮我按 SIGMETRICS 三个滚动截稿规划一整年的投稿节奏"
   - "SIGMETRICS 从摘要注册到一次性修改和 POMACS 出版怎么排期"
-examples_ar:
-  - "استخدم سير عمل SIGMETRICS لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل SIGMETRICS على مشروعي الحالي"
 ---
 
 # SIGMETRICS Workflow

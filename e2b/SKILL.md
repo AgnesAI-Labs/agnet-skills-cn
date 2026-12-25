@@ -1,6 +1,5 @@
 ---
 name: e2b
-name_ar: "E2B لصناديق الرمل"
 description: >-
   E2B is a cloud platform that gives AI agents secure, isolated sandboxes —
   ephemeral Linux VMs with a filesystem, package managers, and internet access —
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - sandbox
   - code-execution
@@ -25,15 +23,11 @@ examples:
   - Use e2b for this task
   - Help me apply e2b to my current project
 name_zh: "E2B 代码执行沙箱"
-description_ar: "E2B منصة سحابية تمنح وكلاء AI صناديق رمل آمنة ومعزولة — أجهزة Linux افتراضية مؤقتة بنظام ملفات ومديري حزم ووصول إلى الإنترنت — لتشغيل الكود المولّد بالذكاء الاصطناعي بأمان. استخدمها عندما يريد المستخدم أن ينفّذ وكيل Python أو JavaScript، أو يثبّت حزمًا، أو يقرأ/يكتب ملفات، أو يشغّل عملية طويلة دون تعريض المضيف للخطر، أو يريد ربط تنفيذ الكود بحلقة وكيل LangChain أو CrewAI أو حلقة مخصصة."
 description_zh: >-
   E2B 为 AI 智能体提供云端隔离沙箱，在临时 Linux 虚拟机里安全运行 AI 生成的 Python 或 JavaScript 代码、安装依赖和读写文件。
 examples_zh:
   - "让智能体在 E2B 沙箱里分析这份 CSV 并返回 matplotlib 图表"
   - "给 LangChain 智能体接一个 E2B 代码执行工具"
-examples_ar:
-  - "استخدم E2B لصناديق الرمل لهذه المهمة"
-  - "ساعدني في تطبيق E2B لصناديق الرمل على مشروعي الحالي"
 ---
 
 # E2B — Sandboxed Code Execution for AI

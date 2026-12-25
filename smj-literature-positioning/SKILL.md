@@ -1,6 +1,5 @@
 ---
 name: "smj-literature-positioning"
-name_ar: "تحديد موقع الأدبيات في SMJ"
 description: >-
   Use when positioning a Strategic Management Journal (SMJ) manuscript within the live strategy conversation. Structures the framing and gap; it does not build the mechanism (see smj-theory-development) or frame the contribution claim (see smj-contribution-framing).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - smj
   - literature
@@ -18,14 +16,10 @@ examples:
   - Use smj literature positioning for this task
   - Help me apply smj literature positioning to my current project
 name_zh: "《Strategic Management Journal》文献定位"
-description_ar: "استخدمه عند تحديد موقع مخطوطة لمجلة Strategic Management Journal (SMJ) داخل النقاش الاستراتيجي الراهن. يبني التأطير والفجوة؛ ولا يبني الآلية (انظر smj-theory-development) أو يؤطّر ادعاء المساهمة (انظر smj-contribution-framing)."
 description_zh: "为投《Strategic Management Journal》（SMJ）的稿件定位其进入的战略学学术对话，按“对话—现状—卡点—缺口”漏斗重排文献综述，指出应引用的近期 SMJ 文献与尚未解决的争议，避免只按时间罗列谁发现了什么。不负责构建理论机制或贡献声明。"
 examples_zh:
   - "帮我把这篇战略管理论文的文献综述改成 SMJ 要求的对话式定位"
   - "审稿人说看不出我的新意，帮我按 SMJ 的文献定位重写引言里的缺口"
-examples_ar:
-  - "استخدم تحديد موقع الأدبيات في SMJ لهذه المهمة"
-  - "ساعدني في تطبيق تحديد موقع الأدبيات في SMJ على مشروعي الحالي"
 ---
 
 # Literature Positioning (smj-literature-positioning)

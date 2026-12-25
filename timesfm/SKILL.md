@@ -1,6 +1,5 @@
 ---
 name: timesfm
-name_ar: "TimesFM للتنبؤ بالسلاسل الزمنية"
 description: >-
   Forecasts time series with Google's pretrained TimesFM foundation model,
   zero-shot and with no training step. Use when the user asks to forecast sales
@@ -12,7 +11,6 @@ license: Apache-2.0
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - forecasting
   - time-series
@@ -22,15 +20,11 @@ examples:
   - Use timesfm for this task
   - Help me apply timesfm to my current project
 name_zh: "TimesFM 零样本预测"
-description_ar: "يتنبأ بالسلاسل الزمنية باستخدام نموذج Google الأساسي المُدرَّب مسبقًا TimesFM، دون تدريب (zero-shot). يُستخدم عندما يطلب المستخدم التنبؤ بالمبيعات أو الطلب، أو توقع مقاييس الخادم، أو الحصول على فترات تنبؤ، أو إضافة متغيرات مشتركة (covariates)، أو تمييز الشذوذ مقابل تنبؤ دون بناء نموذج مخصص."
 description_zh: >-
   使用 Google Research 的预训练 TimesFM 基础模型直接预测时间序列，无需训练即可零样本输出点预测和分位数，适用于销售与需求预测、服务器指标预测、预测区间和异常标记。
 examples_zh:
   - "用 TimesFM 预测我们下个月的日活走势，并给出预测区间"
   - "不训练模型，直接拿 TimesFM 对这段服务器 CPU 指标做异常检测"
-examples_ar:
-  - "استخدم TimesFM للتنبؤ بالسلاسل الزمنية لهذه المهمة"
-  - "ساعدني في تطبيق TimesFM للتنبؤ بالسلاسل الزمنية على مشروعي الحالي"
 ---
 
 # TimesFM

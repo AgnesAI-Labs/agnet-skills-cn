@@ -1,6 +1,5 @@
 ---
 name: "journal-of-finance-and-economics"
-name_ar: "دليل التقديم إلى مجلة بحوث التمويل (财经研究)"
 description: >-
   Use when targeting 《财经研究》(Journal of Finance and Economics — 教育部主管、上海财经大学主办的综合性经济理论月刊, 1956 创刊, 国家社科基金资助期刊, 双向匿名审稿, 不收审稿费/版面费, 期刊社 qks.sufe.edu.cn) or deciding whether a Chinese econ manuscript fits this venue. Encodes the journal's fit, framing, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - finance
@@ -18,14 +16,10 @@ examples:
   - Use journal of finance and economics for this task
   - Help me apply journal of finance and economics to my current project
 name_zh: "《财经研究》期刊匹配"
-description_ar: "استخدم هذه المهارة عند استهداف 《财经研究》 (Journal of Finance and Economics — مجلة شهرية شاملة في النظرية الاقتصادية تشرف عليها وزارة التعليم وتصدرها جامعة شنغهاي للتمويل والاقتصاد، تأسست عام 1956، وممولة من الصندوق الوطني للعلوم الاجتماعية، تحكيم مزدوج مجهول الهوية، لا تفرض رسوم تحكيم أو نشر، موقعها qks.sufe.edu.cn) أو عند تحديد ما إذا كانت مخطوطة اقتصادية صينية تناسب هذه المجلة. تضمّن ملاءمة المجلة، وصياغة الإطار، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، ومبادئ الرفض المكتبي."
 description_zh: "判断中文经济学稿件是否契合《财经研究》覆盖财政、金融、产业、企业与区域经济的定位，说明该刊重视规范实证和清晰问题意识的取向、双向匿名审稿与免费政策，并给出选题框定、改投方向和拒稿风险提示。"
 examples_zh:
   - "这篇财政支出与企业创新的稿子适合投《财经研究》吗？"
   - "按《财经研究》的双向匿名要求检查版式和首页信息"
-examples_ar:
-  - "استخدم دليل التقديم إلى مجلة بحوث التمويل (财经研究) لهذه المهمة"
-  - "ساعدني في تطبيق دليل التقديم إلى مجلة بحوث التمويل (财经研究) على مشروعي الحالي"
 ---
 
 # 《财经研究》投稿（journal-of-finance-and-economics）

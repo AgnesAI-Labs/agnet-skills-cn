@@ -1,6 +1,5 @@
 ---
 name: "devpsych-rebuttal"
-name_ar: "الرد على مراجعة علم النفس التنموي"
 description: >-
   Use when writing the response to a Developmental Psychology (APA) revise-and-resubmit. Reviews here often demand measurement-invariance tests, attrition analyses, added robustness, fuller JARS disclosure, or stronger transparency. The response must address every point and strengthen the developmental claim while staying in the length tier and masked. Structures the response letter; it does not fabricate new results.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - devpsych
   - rebuttal
@@ -17,14 +15,10 @@ examples:
   - Use devpsych rebuttal for this task
   - Help me apply devpsych rebuttal to my current project
 name_zh: "《Developmental Psychology》审稿回复"
-description_ar: "استخدمها عند كتابة الرد على مراجعة وإعادة تقديم في Developmental Psychology (APA). غالبًا ما تطلب المراجعات هنا اختبارات ثبات القياس، وتحليلات التسرب، ومتانة إضافية، وإفصاح JARS أوفى، أو شفافية أقوى. يجب أن يعالج الرد كل نقطة ويعزّز الادعاء التنموي مع البقاء في فئة الطول والتعمية. يهيكل خطاب الرد ولا يختلق نتائج جديدة."
 description_zh: "撰写《Developmental Psychology》修回的逐条回复信：常见要求包括测量不变性检验、流失分析、补充稳健性、更完整的 JARS 披露或透明度材料，回复要逐点回应并在长度等级和匿名要求内强化发展性主张，让编辑相信论点可信。"
 examples_zh:
   - "审稿人要求补测量不变性和流失分析，帮我规划修订并写 Developmental Psychology 回复信"
   - "R&R 要求加强开放科学披露，但篇幅有限，回复信里怎么安排？"
-examples_ar:
-  - "استخدم الرد على مراجعة علم النفس التنموي لهذه المهمة"
-  - "ساعدني في تطبيق الرد على مراجعة علم النفس التنموي على مشروعي الحالي"
 ---
 
 # R&R Rebuttal (devpsych-rebuttal)

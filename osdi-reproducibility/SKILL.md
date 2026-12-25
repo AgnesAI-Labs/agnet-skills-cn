@@ -1,6 +1,5 @@
 ---
 name: "osdi-reproducibility"
-name_ar: "قابلية تكرار OSDI"
 description: >-
   Use when building reproducibility into an OSDI systems project — recording hardware, configuration, workload, and measurement provenance while experiments run, keeping paper and artifact from drifting apart, and setting up for the post-acceptance sysartifacts evaluation and open-access scrutiny.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - osdi
   - reproducibility
@@ -17,14 +15,10 @@ examples:
   - Use osdi reproducibility for this task
   - Help me apply osdi reproducibility to my current project
 name_zh: "OSDI 可复现性"
-description_ar: "استخدمه عند بناء قابلية التكرار في مشروع أنظمة OSDI — تسجيل العتاد والإعداد وحمل العمل ومصدر القياس أثناء تشغيل التجارب، ومنع انفصال الورقة عن المادة الأثرية، والاستعداد لتقييم sysartifacts بعد القبول والتدقيق المفتوح."
 description_zh: "在 OSDI 系统项目中把可复现性做进实验过程：实验进行时记录硬件、配置、负载和测量来源，防止论文与产物脱节，为录用后的 sysartifacts 评估和 USENIX 开放获取审查做好准备。"
 examples_zh:
   - "帮我在跑 OSDI 实验时建立硬件配置和负载的可复现记录"
   - "我的 OSDI 论文数字要被公开复核，帮我检查哪些来源没记录清楚"
-examples_ar:
-  - "استخدم قابلية تكرار OSDI لهذه المهمة"
-  - "ساعدني في تطبيق قابلية تكرار OSDI على مشروعي الحالي"
 ---
 
 # OSDI Reproducibility

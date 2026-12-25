@@ -1,6 +1,5 @@
 ---
 name: "ipsn-writing-style"
-name_ar: "أسلوب كتابة IPSN"
 description: >-
   Use when revising an IPSN-lineage paper for a real sensing problem on the first page, a load-bearing information-processing or platform contribution, ground-truth methodology, energy/latency/accuracy budgets, honest deployment reporting, double-blind wording, and disciplined use of the ≤12-page ACM two-column budget.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ipsn
   - style
@@ -17,14 +15,10 @@ examples:
   - Use ipsn writing style for this task
   - Help me apply ipsn writing style to my current project
 name_zh: "IPSN 写作风格"
-description_ar: "استخدم عند تنقيح ورقة من سلالة IPSN لمشكلة استشعار حقيقية في الصفحة الأولى، ومساهمة أساسية في معالجة المعلومات أو المنصة، ومنهجية الحقيقة المرجعية، وميزانيات الطاقة/الكمون/الدقة، والإبلاغ الصادق عن النشر، والصياغة المزدوجة التعمية، والاستخدام المنضبط لميزانية ≤12 صفحة بعمودين من ACM."
 description_zh: "按 IPSN 的阅读期待改写论文：第一页就摆出真实的传感问题和物理预算，突出信息处理或平台方面的核心贡献，交代真值测量方法、能耗延迟与精度预算，如实报告部署情况，用双盲措辞把内容装在不超过 12 页的 ACM 双栏版面里。"
 examples_zh:
   - "帮我改写 IPSN 论文的引言，让传感问题和硬件约束在第一页就立住"
   - "论文读起来像离线机器学习结果，帮我按 IPSN 写作习惯加入真值方法和能耗预算"
-examples_ar:
-  - "استخدم أسلوب كتابة IPSN لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب كتابة IPSN على مشروعي الحالي"
 ---
 
 # IPSN Writing Style

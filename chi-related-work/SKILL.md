@@ -1,6 +1,5 @@
 ---
 name: "chi-related-work"
-name_ar: "الأعمال ذات الصلة في CHI"
 description: >-
   Use when building the related-work section of an ACM CHI paper — covering the HCI venue family and the non-CS disciplines CHI draws on, positioning against the last few CHI cycles, keeping self-citation anonymous — in a venue where insufficient contextualization is the top assisted desk-reject ground.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - chi
   - related
@@ -18,14 +16,10 @@ examples:
   - Use chi related work for this task
   - Help me apply chi related work to my current project
 name_zh: "ACM CHI 相关工作"
-description_ar: "تُستخدم عند بناء قسم الأعمال ذات الصلة لورقة ACM CHI — تغطية عائلة جهات HCI والتخصصات غير الحاسوبية التي يستقي منها CHI، والتموضع مقابل دورات CHI القليلة الأخيرة، وإبقاء الاستشهاد الذاتي مجهولًا — في جهة يكون فيها ضعف التأطير السياقي هو أكثر أسباب الرفض المكتبي المدعوم."
 description_zh: "构建 ACM CHI 论文的相关工作：覆盖 HCI 会议家族与 CHI 借鉴的非计算机学科，对齐近几届 CHI 的研究脉络并保持自引匿名——在该刊文献情境不足是最常触发的辅助桌拒理由。"
 examples_zh:
   - "帮我补全 CHI 论文的相关工作，对齐最近几届 CHI 的研究"
   - "审稿前筛选说我的 CHI 稿件缺乏文献情境，怎么把相关工作写扎实？"
-examples_ar:
-  - "استخدم الأعمال ذات الصلة في CHI لهذه المهمة"
-  - "ساعدني في تطبيق الأعمال ذات الصلة في CHI على مشروعي الحالي"
 ---
 
 # CHI Related Work

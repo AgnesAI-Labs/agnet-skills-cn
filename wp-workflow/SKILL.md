@@ -1,6 +1,5 @@
 ---
 name: "wp-workflow"
-name_ar: "سير عمل World Politics"
 description: >-
   Use as the entry point for any World Politics manuscript. Routes to the right World Politics sub-skill based on where you are in the lifecycle and whether you are writing a research article or a review article. World Politics is a comparative-politics + international-relations specialist, so the router's first job is to confirm the question travels across cases. It dispatches; it does not draft content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - wp
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use wp workflow for this task
   - Help me apply wp workflow to my current project
 name_zh: "《World Politics》项目流程"
-description_ar: "يُستخدم كنقطة دخول لأي مخطوطة في World Politics. يوجّه إلى المهارة الفرعية الصحيحة لـ World Politics وفقًا لمرحلتك في دورة الحياة وما إذا كنت تكتب مقال بحث أو مقال مراجعة. World Politics متخصصة في السياسة المقارنة + العلاقات الدولية، لذا فأول مهمة للموجّه هي التأكد من أن السؤال يتنقل عبر الحالات. يوزّع المهام؛ ولا يكتب المحتوى."
 description_zh: "《World Politics》投稿的总入口，按稿件所处生命周期阶段以及做研究论文还是评论文章，路由到相应子技能，并首先确认问题能跨越案例或体系。"
 examples_zh:
   - "我想投 World Politics，现在在选题阶段，该从哪个技能开始"
   - "收到世界政治的修改重投信了，帮我查下一步该用哪个技能"
-examples_ar:
-  - "استخدم سير عمل World Politics لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل World Politics على مشروعي الحالي"
 ---
 
 # World Politics Workflow Router (wp-workflow)

@@ -1,6 +1,5 @@
 ---
 name: "conext-supplementary"
-name_ar: "ملاحق CoNEXT"
 description: >-
   Use when deciding what goes in the ACM CoNEXT main body versus the appendix budget versus the artifact — splitting content by decision-criticality so nothing a reviewer needs to accept the paper hides in an appendix or repository, within the acmart limits (long ≤4 appendix pages, short ≤2).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - conext
   - supplementary
@@ -17,14 +15,10 @@ examples:
   - Use conext supplementary for this task
   - Help me apply conext supplementary to my current project
 name_zh: "ACM CoNEXT 补充材料"
-description_ar: "استخدمه عند تقرير ما يوضع في متن ACM CoNEXT مقابل ميزانية الملحق مقابل المخرجات — بتقسيم المحتوى حسب الأهمية للقرار بحيث لا يختبئ أي شيء يحتاجه المراجع لقبول الورقة في ملحق أو مستودع، ضمن حدود acmart (طويلة ≤4 صفحات ملحق، قصيرة ≤2)."
 description_zh: "决定 ACM CoNEXT 论文的哪些内容放正文、哪些放附录和 artifact，按决策关键性原则把审稿人判断录用所需的内容留在正文，并遵守附录页数上限（长文不超过 4 页、短文不超过 2 页）。"
 examples_zh:
   - "我这些额外实验该放 CoNEXT 正文还是附录？"
   - "帮我按 CoNEXT 的决策关键性规则把材料分到正文、附录和 artifact"
-examples_ar:
-  - "استخدم ملاحق CoNEXT لهذه المهمة"
-  - "ساعدني في تطبيق ملاحق CoNEXT على مشروعي الحالي"
 ---
 
 # CoNEXT Supplementary

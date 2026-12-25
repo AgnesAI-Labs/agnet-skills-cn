@@ -1,23 +1,17 @@
 ---
 name: update-llms
-name_ar: "تحديث llms.txt"
 name_zh: "llms.txt 更新"
-description_ar: "حدّث ملف llms.txt في المجلد الجذر ليعكس التغييرات في التوثيق أو المواصفات وفق مواصفة llms.txt في https://llmstxt.org/"
 description: "Update the llms.txt file in the root folder to reflect changes in documentation or specifications following the llms.txt specification at https://llmstxt.org/"
 description_zh: "按 llms.txt 规范更新仓库根目录已有的 llms.txt：反映文档、规格或仓库结构的变化，为 LLM 提供内容位置的高层指引。文档变更后同步 llms.txt 时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Update our llms.txt after the docs change"
   - "Reflect the new API section in llms.txt"
 examples_zh:
   - "文档改了，同步一下 llms.txt"
   - "把新的 API 章节反映到 llms.txt"
-examples_ar:
-  - "حدّث llms.txt بعد تغيّر التوثيق"
-  - "اعكس قسم API الجديد في llms.txt"
 author: GitHub
 version: 1.0.0
 tags:

@@ -1,6 +1,5 @@
 ---
 name: "jim-data-analysis"
-name_ar: "تحليل البيانات — JIM"
 description: >-
   Use when estimating and reporting results for a Journal of International Marketing (JIM) manuscript — measurement-invariance testing (MGCFA/alignment), multilevel models with country-level predictors, multi-group SEM, and multi-country panels. It executes and reports; jim-methods designed the study.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jim
   - data
@@ -18,14 +16,10 @@ examples:
   - Use jim data analysis for this task
   - Help me apply jim data analysis to my current project
 name_zh: "《Journal of International Marketing》数据分析"
-description_ar: "استخدمها عند تقدير وتقرير النتائج لمخطوطة Journal of International Marketing (JIM) — اختبار ثبات القياس (MGCFA/alignment)، ونماذج متعددة المستويات بمتنبئات على مستوى البلد، وSEM متعدد المجموعات، ولوحات متعددة البلدان. تنفّذ وتقرر؛ وjim-methods صممت الدراسة."
 description_zh: "估计和报告 JIM 稿件的跨国数据结果：MGCFA 与对齐法的测量不变性阶梯、含国家层预测变量的多层模型、多组 SEM 和多国面板分析。"
 examples_zh:
   - "帮我跑一下这个跨文化量表的 MGCFA 不变性阶梯，按 JIM 要求报告各级结果"
   - "审稿人说跨国比较不可解释，帮我检查测量不变性并决定是否释放约束"
-examples_ar:
-  - "استخدم تحليل البيانات — JIM لهذه المهمة"
-  - "ساعدني في تطبيق تحليل البيانات — JIM على مشروعي الحالي"
 ---
 
 # Cross-National Data Analysis (jim-data-analysis)

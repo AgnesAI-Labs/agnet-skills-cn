@@ -1,6 +1,5 @@
 ---
 name: gdpr-data-handling
-name_ar: "معالجة البيانات وفق GDPR"
 description: >-
   Implement GDPR-compliant data handling with consent management, data subject
   rights, and privacy by design. Use when building systems that process EU
@@ -12,7 +11,6 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - gdpr
   - data
@@ -21,15 +19,11 @@ examples:
   - Use gdpr data handling for this task
   - Help me apply gdpr data handling to my current project
 name_zh: "GDPR 数据处理实践"
-description_ar: "تنفيذ معالجة بيانات متوافقة مع GDPR مع إدارة الموافقات وحقوق أصحاب البيانات والخصوصية بالتصميم. يُستخدم عند بناء أنظمة تعالج البيانات الشخصية للاتحاد الأوروبي، أو تنفيذ ضوابط خصوصية، أو إجراء مراجعات امتثال GDPR."
 description_zh: >-
   提供符合 GDPR 的数据处理实现指南，涵盖个人数据分类、合法性基础、数据主体权利、同意管理和隐私优先架构设计。
 examples_zh:
   - "帮我给用户数据表设计 GDPR 合规的保留期限和匿名化方案"
   - "这个系统要处理欧盟用户数据，帮我审查数据处理协议和同意流程"
-examples_ar:
-  - "استخدم معالجة البيانات وفق GDPR لهذه المهمة"
-  - "ساعدني في تطبيق معالجة البيانات وفق GDPR على مشروعي الحالي"
 ---
 
 # GDPR Data Handling

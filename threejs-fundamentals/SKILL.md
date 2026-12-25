@@ -1,6 +1,5 @@
 ---
 name: threejs-fundamentals
-name_ar: "أساسيات Three.js"
 description: >-
   Three.js scene setup: scenes and fog, cameras, the renderer and tone mapping,
   the animation loop, object hierarchies, transforms, core math and cleanup, on
@@ -12,7 +11,6 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - threejs
   - fundamentals
@@ -20,15 +18,11 @@ examples:
   - Use threejs fundamentals for this task
   - Help me apply threejs fundamentals to my current project
 name_zh: "Three.js 基础"
-description_ar: "إعداد مشهد Three.js: المشاهد والضباب، والكاميرات، والمُصيّر ورسم الخرائط اللونية (tone mapping)، وحلقة التحريك، وتسلسلات الكائنات، والتحويلات، والرياضيات الأساسية والتنظيف، على WebGL أو بـ WebGPU وTSL. يُستخدم عند إنشاء مشهد من الصفر أو تهيئة كاميرا أو مُصيّر أو التعامل مع تغيير الحجم أو ترتيب الكائنات."
 description_zh: >-
   three.js 场景基础配置，涵盖场景与雾、透视和正交相机、渲染器与色调映射、动画循环、对象层级、变换、核心数学和资源清理，支持 WebGL 与 WebGPU/TSL。
 examples_zh:
   - "帮我从零搭一个 three.js 场景，配置相机、渲染器和自适应窗口大小"
   - "three.js 渲染颜色发灰，帮我检查渲染器的色调映射设置"
-examples_ar:
-  - "استخدم أساسيات Three.js لهذه المهمة"
-  - "ساعدني في تطبيق أساسيات Three.js على مشروعي الحالي"
 ---
 
 # Three.js Fundamentals

@@ -1,6 +1,5 @@
 ---
 name: "etp-contribution-framing"
-name_ar: "تأطير المساهمة في ETP"
 description: >-
   Use when sharpening the headline claim of an Entrepreneurship Theory and Practice (ETP) manuscript into a contribution to entrepreneurship theory AND practice.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - etp
   - contribution
@@ -18,14 +16,10 @@ examples:
   - Use etp contribution framing for this task
   - Help me apply etp contribution framing to my current project
 name_zh: "《Entrepreneurship Theory and Practice》贡献凝练"
-description_ar: "استخدمه عند شحذ الادعاء الرئيسي لمخطوطة في Entrepreneurship Theory and Practice (ETP) ليصبح مساهمة في نظرية ريادة الأعمال وممارستها معًا."
 description_zh: "把 ETP 稿件的核心主张提炼成对创业理论与实践的双重贡献：既要有明确的理论推进（新构念、机制或边界条件），也要有由机制推导出的实践启示，避免实践部分流于套话。"
 examples_zh:
   - "审稿人问这篇 ETP 论文一句话贡献是什么，帮我把主张凝练出来"
   - "我的实践启示写得太空泛，怎么让它紧扣创业理论机制？"
-examples_ar:
-  - "استخدم تأطير المساهمة في ETP لهذه المهمة"
-  - "ساعدني في تطبيق تأطير المساهمة في ETP على مشروعي الحالي"
 ---
 
 # Contribution Framing (etp-contribution-framing)

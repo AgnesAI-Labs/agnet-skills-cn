@@ -1,6 +1,5 @@
 ---
 name: "mobicom-submission"
-name_ar: "تقديم MobiCom"
 description: >-
   Use when running the final pre-upload audit of a MobiCom submission — confirming the right per-edition HotCRP site and round, the AoE cutoff printed as an Eastern clock time, the 12-page double-column cap, the abstract-registration prerequisite, and the double-blind sweep including wireless-testbed identity leaks.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - mobicom
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use mobicom submission for this task
   - Help me apply mobicom submission to my current project
 name_zh: "MobiCom 投稿检查"
-description_ar: "استخدمه عند تشغيل التدقيق النهائي قبل الرفع لتقديم MobiCom — تأكيد موقع HotCRP الصحيح لكل إصدار والجولة، وقطع AoE المطبوع كوقت بتوقيت الشرقي، وحد 12 صفحة بعمودين، وشرط تسجيل الملخص المسبق، ومسح التعمية المزدوجة بما يشمل تسريبات هوية منصات اختبار اللاسلكي."
 description_zh: "MobiCom 上传前的最终审计：确认当届 HotCRP 站点与轮次、按 AoE 标注的截稿时刻、双栏 12 页上限、摘要注册前置步骤，以及包括无线测试床身份在内的双盲排查。"
 examples_zh:
   - "MobiCom 投稿前帮我按 checklist 核对 HotCRP 轮次、12 页上限和摘要注册"
   - "帮我扫一遍这篇 MobiCom 稿件的双盲漏洞，尤其是测试床和固件型号会不会暴露身份"
-examples_ar:
-  - "استخدم تقديم MobiCom لهذه المهمة"
-  - "ساعدني في تطبيق تقديم MobiCom على مشروعي الحالي"
 ---
 
 # MobiCom Submission

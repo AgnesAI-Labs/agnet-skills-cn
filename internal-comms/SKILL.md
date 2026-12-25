@@ -1,7 +1,5 @@
 ---
 name: internal-comms
-description_ar: "مجموعة موارد تساعدني في كتابة جميع أنواع الاتصالات الداخلية بالتنسيقات التي تفضلها شركتي. ينبغي أن يستخدم Claude هذه المهارة عند الطلب كتابة نوع من الاتصالات الداخلية (تقارير الحالة، تحديثات القيادة، تحديثات 3P، نشرات الشركة، الأسئلة الشائعة، تقارير الحوادث، تحديثات المشاريع، إلخ)."
-name_ar: "التواصل الداخلي"
 description: >-
   A set of resources to help me write all kinds of internal communications,
   using the formats that my company likes to use. Claude should use this skill
@@ -12,15 +10,10 @@ description_zh: 撰写状态报告、FAQ 与内部通讯
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 examples_zh:
   - 写一份项目状态报告
   - 帮我写一封内部通知
   - 整理一份常见问题 FAQ
-examples_ar:
-  - "اكتب تحديث حالة مشروع"
-  - "صغ إعلانًا داخليًا"
-  - "أعدّ قائمة أسئلة شائعة"
 examples:
   - Write a project status update
   - Draft an internal announcement

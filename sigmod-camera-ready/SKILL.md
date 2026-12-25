@@ -1,6 +1,5 @@
 ---
 name: "sigmod-camera-ready"
-name_ar: "النسخة النهائية لـ SIGMOD"
 description: >-
   Use when converting an accepted SIGMOD research paper into its PACMMOD journal version, covering the port from the ACM submission template to PACMMOD format, de-anonymization, per-round issue placement, ACM DL metadata, conference presentation logistics, and the post-acceptance artifact and ARI handoff.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - sigmod
   - camera
@@ -18,14 +16,10 @@ examples:
   - Use sigmod camera ready for this task
   - Help me apply sigmod camera ready to my current project
 name_zh: "ACM SIGMOD 最终版准备"
-description_ar: "يُستخدم عند تحويل ورقة أبحاث SIGMOD مقبولة إلى نسختها في مجلة PACMMOD، ويغطي النقل من قالب تقديم ACM إلى تنسيق PACMMOD، وإزالة إخفاء الهوية، وتوزيع المشكلات لكل جولة، وبيانات ACM DL، ولوجستيات عرض المؤتمر، وتسليم الأثر وARI بعد القبول."
 description_zh: "把录用 SIGMOD 研究论文转为 PACMMOD 期刊版，完成 ACM 投稿模板到 PACMMOD 格式迁移、去匿名、按轮次安排刊期、ACM DL 元数据、会议报告安排，以及录用后的产物与 ARI 移交。"
 examples_zh:
   - "SIGMOD 论文录用了，帮我从 ACM 模板迁到 PACMMOD 格式"
   - "检查 SIGMOD camera-ready 的元数据、去匿名和产物移交"
-examples_ar:
-  - "استخدم النسخة النهائية لـ SIGMOD لهذه المهمة"
-  - "ساعدني في تطبيق النسخة النهائية لـ SIGMOD على مشروعي الحالي"
 ---
 
 # SIGMOD Camera Ready

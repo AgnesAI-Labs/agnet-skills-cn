@@ -1,6 +1,5 @@
 ---
 name: auth-system-setup
-name_ar: "إعداد نظام المصادقة"
 description: >-
   When the user wants to set up authentication and authorization for a web
   application. Use when the user mentions "auth," "login," "OAuth," "SSO,"
@@ -15,7 +14,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - authentication
   - authorization
@@ -26,15 +24,11 @@ examples:
   - Use auth system setup for this task
   - Help me apply auth system setup to my current project
 name_zh: "Web 认证系统搭建"
-description_ar: "يُستخدم عندما يريد المستخدم إعداد المصادقة والتفويض لتطبيق ويب. يُستخدم عندما يذكر المستخدم «auth» أو «login» أو «OAuth» أو «SSO» أو «single sign-on» أو «role-based access» أو «RBAC» أو «permissions» أو «user roles» أو «access control» أو «authentication» أو «authorization». يغطي تكامل مزوّد OAuth 2.0 وإدارة الجلسات وبنية الأدوار/الأذونات. لمهام JWT تحديدًا، انظر jwt-handler. للمراجعة الأمنية، انظر security-audit."
 description_zh: >-
   为 Web 应用设计和实现完整的认证授权体系，涵盖 OAuth 2.0 接入（Google、GitHub、Microsoft）、会话与令牌管理、RBAC 及权限架构，并生成迁移与测试代码。
 examples_zh:
   - "给这个 Express 加 PostgreSQL 项目接上 Google OAuth 登录"
   - "帮我给多租户 Django 应用设计基于角色的权限模型"
-examples_ar:
-  - "استخدم إعداد نظام المصادقة لهذه المهمة"
-  - "ساعدني في تطبيق إعداد نظام المصادقة على مشروعي الحالي"
 ---
 
 # Auth System Setup

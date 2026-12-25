@@ -1,6 +1,5 @@
 ---
 name: "telnyx-mpp-payment"
-name_ar: "الدفع عبر MPP"
 description: >-
   Add credit to a Telnyx account through Machine Payment Protocol (MPP) using Stripe Link or Tempo USDC, then verify the transaction and balance.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - mpp
@@ -18,14 +16,10 @@ examples:
   - Use telnyx mpp payment for this task
   - Help me apply telnyx mpp payment to my current project
 name_zh: "Telnyx MPP 账户充值"
-description_ar: "أضف رصيدًا إلى حساب Telnyx عبر Machine Payment Protocol (MPP) باستخدام Stripe Link أو Tempo USDC، ثم تحقّق من المعاملة والرصيد."
 description_zh: "通过 Machine Payment Protocol（MPP）给 Telnyx 账户充值：向 account-credit 接口请求触发 402 Payment Required 后，用 Stripe Link 或 Tempo USDC 完成支付并重试，再核验交易与余额。"
 examples_zh:
   - "用 Stripe Link 通过 MPP 给 Telnyx 账户充 50 美元"
   - "MPP 支付后怎么核验交易状态和到账余额"
-examples_ar:
-  - "استخدم الدفع عبر MPP لهذه المهمة"
-  - "ساعدني في تطبيق الدفع عبر MPP على مشروعي الحالي"
 ---
 
 # Pay into your Telnyx account with MPP

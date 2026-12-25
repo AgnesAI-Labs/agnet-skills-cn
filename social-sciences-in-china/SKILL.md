@@ -1,6 +1,5 @@
 ---
 name: "social-sciences-in-china"
-name_ar: "علوم الاجتماع في الصين"
 description: >-
   Use when a manuscript targets 《中国社会科学》(Social Sciences in China) — the CASS flagship and the single most prestigious cross-disciplinary social-science journal in China. Apply to judge fit (思想性 over 技术炫技), to reframe a paper around a 重大问题 + 原创理论 + 中国自主知识体系, or to polish toward its grand-but-rigorous house style. Not for narrow empirical notes.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - social
   - sciences
@@ -18,14 +16,10 @@ examples:
   - Use social sciences in china for this task
   - Help me apply social sciences in china to my current project
 name_zh: "《中国社会科学》投稿定位"
-description_ar: "استخدمه عندما تستهدف مخطوطة مجلة 《中国社会科学》(Social Sciences in China) — المنشور الرائد لـ CASS وأعرق مجلة اجتماعية متعددة التخصصات في الصين. طبّقه للحكم على الملاءمة (الوزن الفكري قبل الاستعراض التقني)، أو لإعادة تأطير ورقة حول قضية كبرى + نظرية أصلية + نظام معرفي صيني مستقل، أو لصقلها نحو أسلوبها الفخم الصارم. غير مناسب للملاحظات التجريبية الضيقة."
 description_zh: "评估稿件能否投《中国社会科学》并帮助重定位：该刊是中国社科院主办的综合性社科第一刊，重思想分量而非方法复杂度，要求重大理论与现实问题、原创理论贡献和中国自主知识体系，对琐碎的技术型实证不友好。"
 examples_zh:
   - "我这篇用大数据做识别的实证稿，够不够格投《中国社会科学》"
   - "帮我按《中国社会科学》的要求把论文重新框定为重大理论问题"
-examples_ar:
-  - "استخدم علوم الاجتماع في الصين لهذه المهمة"
-  - "ساعدني في تطبيق علوم الاجتماع في الصين على مشروعي الحالي"
 ---
 
 # 《中国社会科学》投稿（social-sciences-in-china）

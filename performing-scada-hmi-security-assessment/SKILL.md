@@ -1,6 +1,5 @@
 ---
 name: "performing-scada-hmi-security-assessment"
-name_ar: "تقييم أمان SCADA HMI"
 description: >-
   'Perform security assessments of SCADA Human-Machine Interface (HMI) systems to identify vulnerabilities in web-based HMIs, thin-client configurations, authentication mechanisms, and communication channels between HMI and PLCs, aligned with IEC 62443 and NIST SP 800-82 guidelines. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - scada
   - hmi
@@ -19,14 +17,10 @@ examples:
   - Use performing scada hmi security assessment for this task
   - Help me apply performing scada hmi security assessment to my current project
 name_zh: "SCADA HMI 安全评估"
-description_ar: "أجرِ تقييمات أمنية لأنظمة واجهة الإنسان-الآلة (HMI) في SCADA لتحديد الثغرات في واجهات HMI القائمة على الويب وإعدادات thin-client وآليات المصادقة وقنوات الاتصال بين HMI وPLCs، وفق إرشادات IEC 62443 وNIST SP 800-82."
 description_zh: "评估 SCADA 人机界面系统安全，检查 Web 型 HMI、瘦客户端配置、认证机制以及 HMI 与 PLC 之间的通信通道，对照 IEC 62443 和 NIST SP 800-82 识别漏洞。"
 examples_zh:
   - "对这套 Web 型 HMI 做安全评估，检查认证、会话和到 PLC 的通信安全"
   - "按 IEC 62443 要求审计 HMI 系统的配置弱点和默认凭据"
-examples_ar:
-  - "استخدم تقييم أمان SCADA HMI لهذه المهمة"
-  - "ساعدني في تطبيق تقييم أمان SCADA HMI على مشروعي الحالي"
 ---
 
 # Performing SCADA HMI Security Assessment

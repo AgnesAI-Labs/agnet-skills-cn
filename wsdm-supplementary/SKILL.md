@@ -1,6 +1,5 @@
 ---
 name: "wsdm-supplementary"
-name_ar: "الملاحق والإضافات في WSDM"
 description: >-
   Use when deciding what goes where in a WSDM submission whose appendices count inside the page cap - triage between the 9-page body, the uncounted references and ethics section, and the cited external repository; compression tactics for proofs, prompts, and hyperparameter tables under WSDM's historically tight budget.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - wsdm
   - supplementary
@@ -17,14 +15,10 @@ examples:
   - Use wsdm supplementary for this task
   - Help me apply wsdm supplementary to my current project
 name_zh: "WSDM 补充材料"
-description_ar: "يُستخدم عند تحديد ما يذهب أين في تقديم WSDM الذي تُحتسب ملاحقه داخل حد الصفحات — الفرز بين متن من 9 صفحات، والمراجع وقسم الأخلاقيات غير المحتسبين، والمستودع الخارجي المشار إليه؛ وتكتيكات الضغط للبراهين والمطالبات وجداول المعاملات الفائقة تحت الميزانية الضيقة تاريخيًا لـ WSDM."
 description_zh: "在附录计入页数上限的 WSDM 投稿里分配内容：9 页正文、不计页数的参考文献与伦理章节、以及外部引用仓库之间如何取舍，并在紧张页数下压缩证明、提示词和超参表。"
 examples_zh:
   - "WSDM 正文只有 9 页还含附录，帮我把超参表和证明压缩排进去"
   - "参考文献和伦理章节不计页数，帮我安排哪些内容放正文、哪些放外部仓库"
-examples_ar:
-  - "استخدم الملاحق والإضافات في WSDM لهذه المهمة"
-  - "ساعدني في تطبيق الملاحق والإضافات في WSDM على مشروعي الحالي"
 ---
 
 # WSDM Supplementary Material

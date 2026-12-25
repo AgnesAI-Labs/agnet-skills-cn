@@ -1,6 +1,5 @@
 ---
 name: "jar-writing-style"
-name_ar: "أسلوب الكتابة لـ JAR"
 description: >-
   Use when polishing the prose of a Journal of Accounting Research (JAR) manuscript — a design-forward, economically literate style that states the question, setting, and identification early and reads like recent empirical-archival accounting papers. Polishes prose and house style; it does not build the contribution (jar-contribution-framing) or format exhibits (jar-tables-figures).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jar
   - style
@@ -17,14 +15,10 @@ examples:
   - Use jar writing style for this task
   - Help me apply jar writing style to my current project
 name_zh: "《Journal of Accounting Research》写作风格"
-description_ar: "يُستخدم عند صقل نثر مخطوطة Journal of Accounting Research (JAR) — أسلوب وجّه نحو التصميم وملم بالنحو الاقتصادي يذكر السؤال والسياق والتحديد مبكرًا ويقرأ كأوراق المحاسبة التجريبية الأرشيفية الحديثة. يصقل النثر والأسلوب المنزلي؛ ولا يبني المساهمة (jar-contribution-framing) ولا ينسق المعروضات (jar-tables-figures)."
 description_zh: "按《Journal of Accounting Research》（JAR）设计先行的实证会计文风润色稿件，在开头就交代研究问题、场景与识别，行文接近近期实证档案论文；不负责贡献表述或图表格式。"
 examples_zh:
   - "我的 JAR 引言把研究问题、场景和识别都埋在文献综述后面，帮我重写"
   - "帮我把这篇 JAR 论文的文字改得更像近期实证会计论文，并统一引用格式"
-examples_ar:
-  - "استخدم أسلوب الكتابة لـ JAR لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب الكتابة لـ JAR على مشروعي الحالي"
 ---
 
 # Writing Style (jar-writing-style)

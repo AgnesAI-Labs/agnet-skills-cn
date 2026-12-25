@@ -1,6 +1,5 @@
 ---
 name: "etp-review-process"
-name_ar: "عملية مراجعة ETP"
 description: >-
   Use when calibrating expectations for the Entrepreneurship Theory and Practice (ETP) review cycle — desk-reject odds, the developmental double-anonymized review, R&R norms, and revision choreography.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - etp
   - review
@@ -18,14 +16,10 @@ examples:
   - Use etp review process for this task
   - Help me apply etp review process to my current project
 name_zh: "《Entrepreneurship Theory and Practice》审稿流程"
-description_ar: "استخدمه عند معايرة التوقعات لدورة مراجعة Entrepreneurship Theory and Practice (ETP) — احتمالات الرفض المكتبي، والمراجعة التطويرية مزدوجة التعمية، وأعراف R&R، وتنظيم المراجعة."
 description_zh: "说明 ETP 的评审周期与决策逻辑：编辑初筛拒稿概率、发展性双匿名评审文化、R&R 的投入判断以及收到决定信后如何解读信号，帮助作者校准预期。"
 examples_zh:
   - "ETP 的审稿周期一般多长，R&R 胜算怎么判断？"
   - "拿到 ETP 的决定信，帮我解读是拒稿、大修还是小修"
-examples_ar:
-  - "استخدم عملية مراجعة ETP لهذه المهمة"
-  - "ساعدني في تطبيق عملية مراجعة ETP على مشروعي الحالي"
 ---
 
 # Review Process (etp-review-process)

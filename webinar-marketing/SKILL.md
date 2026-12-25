@@ -1,6 +1,5 @@
 ---
 name: webinar-marketing
-name_ar: "تسويق الندوات"
 description: >-
   Use when planning, promoting or fixing a webinar or virtual event
   (registrations, show-up, follow-up, conversion). Scores each funnel stage with
@@ -11,7 +10,6 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - webinar
   - marketing
@@ -19,15 +17,11 @@ examples:
   - Use webinar marketing for this task
   - Help me apply webinar marketing to my current project
 name_zh: "网络研讨会营销策划"
-description_ar: "يُستخدم عند تخطيط أو الترويج أو إصلاح ندوة عبر الويب أو فعالية افتراضية (التسجيلات، والحضور، والمتابعة، والتحويل). يقيّم كل مرحلة من مراحل القمع باستخدام webinar_funnel_scorer.py لتحديد موضع التسرب."
 description_zh: >-
   规划、推广和优化网络研讨会或线上活动，覆盖报名、出席、现场互动与跟进转化，并用漏斗评分脚本定位流失环节。
 examples_zh:
   - "帮我从零策划一场下月的线上产品发布会研讨会"
   - "研讨会报名不少但到场率很低，分析一下漏斗哪里漏了"
-examples_ar:
-  - "استخدم تسويق الندوات لهذه المهمة"
-  - "ساعدني في تطبيق تسويق الندوات على مشروعي الحالي"
 ---
 
 # Webinar & Virtual Event Marketing

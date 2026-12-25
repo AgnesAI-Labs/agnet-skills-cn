@@ -1,6 +1,5 @@
 ---
 name: "icassp-topic-selection"
-name_ar: "اختيار موضوع ICASSP"
 description: >-
   Use when deciding whether a project fits ICASSP, the IEEE Signal Processing Society flagship spanning all signal processing, and specifically for the ICASSP-versus-Interspeech routing decision for speech work, plus routing to ICIP, EUSIPCO, WASPAA, SPS journals, or ML venues by identifying the signal-processing primitive of the contribution.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - icassp
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use icassp topic selection for this task
   - Help me apply icassp topic selection to my current project
 name_zh: "ICASSP 选题定位"
-description_ar: "استخدمه عند تحديد ما إذا كان المشروع يناسب ICASSP، مؤتمر IEEE Signal Processing Society الرئيسي الذي يغطي كل معالجة الإشارات، وتحديدًا لقرار التوجيه بين ICASSP وInterspeech لأعمال الكلام، إضافة إلى التوجيه إلى ICIP أو EUSIPCO أو WASPAA أو مجلات SPS أو منصات تعلم الآلة بتحديد البدائية الأساسية لمعالجة الإشارات في المساهمة."
 description_zh: "判断项目是否适合投向覆盖全部信号处理方向的 IEEE 旗舰会议 ICASSP，找出贡献对应的信号处理原语，并处理语音工作在 ICASSP 与 Interspeech 之间的分流，以及向 ICIP、EUSIPCO、WASPAA、SPS 期刊或机器学习会议改投的取舍。"
 examples_zh:
   - "我这篇语音增强论文该投 ICASSP 还是 Interspeech？帮我比较一下"
   - "我的工作主要是通信雷达阵列估计，适不适合投 ICASSP？贡献该怎么定位"
-examples_ar:
-  - "استخدم اختيار موضوع ICASSP لهذه المهمة"
-  - "ساعدني في تطبيق اختيار موضوع ICASSP على مشروعي الحالي"
 ---
 
 # ICASSP Topic Selection

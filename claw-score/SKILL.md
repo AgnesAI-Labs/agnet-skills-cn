@@ -1,23 +1,17 @@
 ---
 name: claw-score
-name_ar: "Claw Score"
 name_zh: "成熟度记分卡"
-description_ar: "تدقيق أو تحديث مستندات بطاقة تقييم نضج OpenClaw من تصنيف الجذر ودرجات النضج ومخرجات أدلة QA دون استخدام بيانات discrawl الخاصة بالمشرفين أو تقارير الجرد الملتزمة."
 description: Audit or refresh OpenClaw maturity scorecard docs from root taxonomy, maturity scores, and QA evidence artifacts without using maintainer discrawl data or committed inventory reports.
 description_zh: "基于根分类、成熟度评分与 QA 证据产物审计或刷新 OpenClaw 成熟度记分卡文档，不使用 discrawl 数据或已提交的盘点报告。维护记分卡时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 examples:
   - "Refresh the maturity scorecard"
   - "Audit the scorecard against QA evidence"
 examples_zh:
   - "刷新一下成熟度记分卡"
   - "用 QA 证据核对记分卡"
-examples_ar:
-  - "حدّث بطاقة تقييم النضج"
-  - "دقّق البطاقة مقابل أدلة QA"
 author: OpenClaw
 version: 1.0.0
 tags:

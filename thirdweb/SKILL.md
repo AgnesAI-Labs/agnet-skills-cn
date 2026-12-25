@@ -1,6 +1,5 @@
 ---
 name: thirdweb
-name_ar: "thirdweb لمطوري Web3"
 description: >-
   thirdweb is a web3 development platform: a TypeScript and React SDK for
   connecting wallets, reading and writing smart contracts, deploying prebuilt
@@ -15,7 +14,6 @@ license: Apache-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 tags:
   - web3
   - sdk
@@ -26,15 +24,11 @@ examples:
   - Use thirdweb for this task
   - Help me apply thirdweb to my current project
 name_zh: "thirdweb Web3 开发"
-description_ar: "thirdweb منصة تطوير Web3: حزمة SDK بلغة TypeScript وReact لتوصيل المحافظ وقراءة العقود الذكية والكتابة فيها ونشر عقود ERC-20 وERC-721 وERC-1155 وسوق جاهزة ومحافظ داخل التطبيق (تسجيل الدخول بالبريد الإلكتروني والشبكات الاجتماعية) ومحافظ خادم لمعاملات الواجهة الخلفية وعناصر شراء العملات النقدية بالعملات المشفرة. يُستخدم عندما يطلب أحدهم إضافة زر توصيل محفظة أو سك NFT من الواجهة الخلفية أو نشر رمز دون كتابة Solidity أو تأهيل مستخدمين دون MetaMask."
 description_zh: >-
   thirdweb 是 Web3 开发平台，提供 TypeScript 和 React SDK，用于连接钱包、读写智能合约、部署 ERC-20、ERC-721、ERC-1155 与市场合约，支持邮箱社交登录钱包、服务端钱包和法币购买组件。
 examples_zh:
   - "帮我在 React 页面加一个 thirdweb 连接钱包按钮，支持邮箱和社交登录"
   - "用 thirdweb 部署一个 NFT 合约，再从后端服务端钱包铸造"
-examples_ar:
-  - "استخدم thirdweb لمطوري Web3 لهذه المهمة"
-  - "ساعدني في تطبيق thirdweb لمطوري Web3 على مشروعي الحالي"
 ---
 
 # thirdweb

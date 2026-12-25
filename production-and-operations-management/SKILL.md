@@ -1,6 +1,5 @@
 ---
 name: "production-and-operations-management"
-name_ar: "إدارة الإنتاج والعمليات"
 description: >-
   Use when targeting Production and Operations Management (POM) or deciding whether a broad operations-management analytical or empirical manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - production
   - operations
@@ -18,14 +16,10 @@ examples:
   - Use production and operations management for this task
   - Help me apply production and operations management to my current project
 name_zh: "《Production and Operations Management》选刊定位"
-description_ar: "يُستخدم عند استهداف Production and Operations Management (POM) أو تقرير ما إذا كانت مخطوطة تحليلية أو تجريبية واسعة في إدارة العمليات تناسب هذا المحفل. يحدّد ملاءمة المجلة والتأطير ومعيار المنهج والأدلة والأسلوب الداخلي وإعادة فحص التقديم الرسمي واستدلالات الرفض المكتبي."
 description_zh: "判断运营管理的分析建模或实证研究是否适合 Production and Operations Management（POM）：该刊是 POMS 会刊，方法包容，供应链、运营战略、可持续运营、医疗与服务运营以及运营同营销和金融的交叉都收，看重运营问题重要性与贡献严谨度。技能覆盖选题契合、框架、方法与证据门槛、格式体例和直接拒稿风险。"
 examples_zh:
   - "我这篇供应链实证研究投 POM 还是 M&SOM 更合适，帮我做选刊判断"
   - "帮我按 Production and Operations Management 的偏好重新组织这篇运营管理论文的问题与贡献陈述"
-examples_ar:
-  - "استخدم إدارة الإنتاج والعمليات لهذه المهمة"
-  - "ساعدني في تطبيق إدارة الإنتاج والعمليات على مشروعي الحالي"
 ---
 
 # Production and Operations Management (production-and-operations-management)

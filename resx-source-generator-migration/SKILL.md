@@ -1,23 +1,17 @@
 ---
 name: resx-source-generator-migration
-name_ar: "ترحيل RESX إلى مولّد المصدر"
 name_zh: "resx 迁源生成器"
-description_ar: "يرحّل مشروعًا يستخدم ملفات .designer.cs محفوظة في المستودع خلف ملفات .resx إلى استخدام مولّد مصدر بدلاً منها."
 description: Migrates a project that uses checked-in .designer.cs files behind .resx to using a source-generator instead
 description_zh: "把随 .resx 一起入库的 .designer.cs 文件迁移为使用源生成器：消除手写 designer 文件、改由生成器产出强类型资源访问。改造资源文件管理方式时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Migrate our resx files to the source generator"
   - "Remove the checked-in designer files"
 examples_zh:
   - "把 resx 迁到源生成器方案"
   - "把入库的 designer 文件清掉"
-examples_ar:
-  - "رحّل ملفات resx لدينا إلى مولّد المصدر"
-  - "أزل ملفات المصمم المحفوظة"
 author: GitHub
 version: 1.0.0
 tags:

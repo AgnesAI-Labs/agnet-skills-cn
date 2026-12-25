@@ -1,6 +1,5 @@
 ---
 name: "strategic-management-journal"
-name_ar: "Strategic Management Journal"
 description: >-
   Use when targeting Strategic Management Journal (SMJ) or deciding whether a strategy / firm-performance manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - strategic
   - management
@@ -18,14 +16,10 @@ examples:
   - Use strategic management journal for this task
   - Help me apply strategic management journal to my current project
 name_zh: "《Strategic Management Journal》期刊匹配"
-description_ar: "استخدمه عند استهداف Strategic Management Journal (SMJ) أو تقرير ما إذا كانت مخطوطة في الاستراتيجية/أداء الشركات تناسب هذا المنفذ. يرمّز ملاءمة المجلة وتأطيرها ومعيار المنهج والأدلة وأسلوبها وإعادة الفحص الرسمي للتقديم وقواعد الرفض المكتبي."
 description_zh: "判断战略管理或企业绩效类稿件是否适合投《Strategic Management Journal》（SMJ）：围绕企业如何获得并维持竞争优势的问题定位、贡献框定、方法与证据门槛、期刊行文风格和直接拒稿风险给出选刊与改写建议。"
 examples_zh:
   - "这篇研究企业竞争优势来源的稿件适合投《战略管理杂志》SMJ 吗"
   - "帮我把这篇通用管理学论文改写成 SMJ 更看重的战略问题和贡献"
-examples_ar:
-  - "استخدم Strategic Management Journal لهذه المهمة"
-  - "ساعدني في تطبيق Strategic Management Journal على مشروعي الحالي"
 ---
 
 # Strategic Management Journal (strategic-management-journal)

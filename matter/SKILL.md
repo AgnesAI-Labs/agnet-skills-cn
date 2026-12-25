@@ -1,6 +1,5 @@
 ---
 name: "matter"
-name_ar: "Matter"
 description: >-
   Use when targeting Matter (Matter) or deciding whether a materials manuscript fits this Cell Press primary-research venue spanning atoms to systems with societal relevance. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,21 +8,16 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - matter
 examples:
   - Use matter for this task
   - Help me apply matter to my current project
 name_zh: "《Matter》期刊定位"
-description_ar: "استخدمه عند استهداف مجلة Matter أو تقرير ما إذا كانت مخطوطة مواد تناسب هذه المنصة البحثية الأولى من Cell Press الممتدة من الذرات إلى الأنظمة ذات الصلة المجتمعية. يشفّر مدى ملاءمة المجلة، والتأطير، ومعيار المنهج والأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، وقواعد الرفض المكتبي."
 description_zh: "评估材料科学稿件是否适合 Cell Press 的研究型期刊 Matter，该刊覆盖从原子到系统的材料研究并强调社会相关性，考察其概念重要性、叙事驱动风格、方法证据门槛和体例。"
 examples_zh:
   - "我这篇储能材料论文适合投 Matter 还是 Joule"
   - "帮我判断这个纳米材料工作够不够 Matter 的概念新颖性和社会影响要求"
-examples_ar:
-  - "استخدم Matter لهذه المهمة"
-  - "ساعدني في تطبيق Matter على مشروعي الحالي"
 ---
 
 # Matter (matter)

@@ -1,23 +1,17 @@
 ---
 name: ai-prompt-engineering-safety-review
-name_ar: "مراجعة أمان هندسة المطالبات"
 name_zh: "提示词安全审查"
-description_ar: "مطالبة شاملة لمراجعة وتحسين أمان هندسة مطالبات الذكاء الاصطناعي. تحلل المطالبات من حيث السلامة والتحيز والثغرات الأمنية والفعالية مع تقديم توصيات تحسين مفصلة وأطر واسعة ومنهجيات اختبار ومحتوى تعليمي."
 description: Comprehensive AI prompt engineering safety review and improvement prompt. Analyzes prompts for safety, bias, security vulnerabilities, and effectiveness while providing detailed improvement recommendations with extensive frameworks, testing methodologies, and educational content.
 description_zh: "全面审查 AI 提示词的安全性、偏见、安全漏洞与有效性，并给出带测试方法和框架的改进建议。在做提示词安全加固或质量评估时使用。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 examples:
   - "Review this system prompt for safety issues"
   - "Check my prompt for bias and injection risks"
 examples_zh:
   - "帮我审查这个系统提示词有没有安全问题"
   - "检查一下这段提示词的偏见和注入风险"
-examples_ar:
-  - "راجع مطالبة النظام هذه بحثًا عن مشكلات أمان"
-  - "افحص مطالبتي بحثًا عن مخاطر التحيز والحقن"
 author: GitHub
 version: 1.0.0
 tags:

@@ -1,6 +1,5 @@
 ---
 name: kamal
-name_ar: "النشر باستخدام Kamal"
 description: >-
   Deploy web applications to any server with Kamal — zero-downtime Docker
   deployments without Kubernetes. Use when someone asks to "deploy to a VPS",
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - deployment
   - docker
@@ -25,15 +23,11 @@ examples:
   - Use kamal for this task
   - Help me apply kamal to my current project
 name_zh: "Kamal 容器部署"
-description_ar: "انشر تطبيقات الويب على أي خادم باستخدام Kamal — نشر Docker دون توقف ودون Kubernetes. استخدمه عندما يطلب أحد «النشر على VPS»، أو «النشر دون Kubernetes»، أو «Kamal deploy»، أو «نشر Docker بسيط»، أو «نشر Rails/Node/Python على خادم»، أو «نشر دون توقف على الأجهزة المادية»، أو «استبدال Heroku بـ VPS». يغطي النشر القائم على Docker، وانعدام التوقف عبر kamal-proxy، والخوادم المتعددة، والأسرار، والخدمات الملحقة."
 description_zh: >-
   用 Kamal 把容器化 Web 应用零停机部署到任意 VPS 或裸机服务器，无需 Kubernetes，支持 kamal-proxy、多机部署、密钥管理和附属服务。
 examples_zh:
   - "用 Kamal 把这个 Next.js 应用零停机部署到 Hetzner 服务器"
   - "给 Rails 应用配一个 web 服务加后台 worker 的 Kamal 部署配置"
-examples_ar:
-  - "استخدم النشر باستخدام Kamal لهذه المهمة"
-  - "ساعدني في تطبيق النشر باستخدام Kamal على مشروعي الحالي"
 ---
 
 # Kamal

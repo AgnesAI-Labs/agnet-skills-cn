@@ -1,6 +1,5 @@
 ---
 name: "journal-of-financial-and-quantitative-analysis"
-name_ar: "دليل التقديم إلى مجلة التحليل المالي والكمي (JFQA)"
 description: >-
   Use when targeting Journal of Financial and Quantitative Analysis (JFQA) or deciding whether a finance manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - financial
@@ -19,14 +17,10 @@ examples:
   - Use journal of financial and quantitative analysis for this task
   - Help me apply journal of financial and quantitative analysis to my current project
 name_zh: "《Journal of Financial and Quantitative Analysis》期刊匹配"
-description_ar: "استخدم هذه المهارة عند استهداف مجلة التحليل المالي والكمي (JFQA) أو عند تحديد ما إذا كانت مخطوطة في التمويل تناسب هذه المجلة. تضمّن ملاءمة المجلة، وصياغة الإطار، ومعيار المنهج والأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، ومبادئ الرفض المكتبي."
 description_zh: "判断金融稿件是否匹配 Journal of Financial and Quantitative Analysis（JFQA）偏爱测量严谨、技术规范的实证公司金融与资产定价研究的定位，说明其略低于金融前三刊的定位差异、方法要求与投稿前的自查要点。"
 examples_zh:
   - "帮我看看这篇资产定价实证稿适不适合 JFQA"
   - "JFQA 投稿前检查方法严谨性和格式要求"
-examples_ar:
-  - "استخدم دليل التقديم إلى مجلة التحليل المالي والكمي (JFQA) لهذه المهمة"
-  - "ساعدني في تطبيق دليل التقديم إلى مجلة التحليل المالي والكمي (JFQA) على مشروعي الحالي"
 ---
 
 # Journal of Financial and Quantitative Analysis (journal-of-financial-and-quantitative-analysis)

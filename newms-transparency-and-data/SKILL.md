@@ -1,6 +1,5 @@
 ---
 name: "newms-transparency-and-data"
-name_ar: "الشفافية والبيانات في NM&S"
 description: >-
   Use when handling research ethics, transparency, and data sharing for a New Media & Society (NM&S) manuscript — consent and anonymization, the ethics of scraping and platform ToS, qualitative analytic transparency, and any quantitative data/code sharing. Prepares ethics and documentation; it does not over-state requirements.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - newms
   - transparency
@@ -18,14 +16,10 @@ examples:
   - Use newms transparency and data for this task
   - Help me apply newms transparency and data to my current project
 name_zh: "《New Media & Society》研究伦理与数据"
-description_ar: "استخدمه عند التعامل مع أخلاقيات البحث والشفافية ومشاركة البيانات لمخطوطة New Media & Society (NM&S) — الموافقة وإخفاء الهوية، وأخلاقيات الكشط وشروط استخدام المنصات، والشفافية التحليلية النوعية، وأي مشاركة بيانات/كود كمية. يجهّز الأخلاقيات والتوثيق؛ ولا يبالغ في المتطلبات."
 description_zh: "处理《New Media & Society》稿件的科研伦理、透明度与数据共享：知情同意与匿名化、抓取平台数据时的使用条款与公私界限、质性分析的透明记录以及量化数据与代码的共享方式。帮助把伦理与文档做到位，又不过度拔高复制要求。"
 examples_zh:
   - "我抓取了平台公开帖子，NM&S 会怎么看待同意和使用条款问题？"
   - "帮我按 New Media & Society 的要求整理匿名化说明和数据可用性声明"
-examples_ar:
-  - "استخدم الشفافية والبيانات في NM&S لهذه المهمة"
-  - "ساعدني في تطبيق الشفافية والبيانات في NM&S على مشروعي الحالي"
 ---
 
 # Research Ethics, Transparency & Data (newms-transparency-and-data)

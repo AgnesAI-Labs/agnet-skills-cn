@@ -1,6 +1,5 @@
 ---
 name: "energy-storage-materials"
-name_ar: "Energy Storage Materials"
 description: >-
   Use when targeting Energy Storage Materials or deciding whether an electrochemical-energy-storage materials manuscript fits this venue. Encodes the journal's fit, the materials-structure-property-mechanism bar, characterization rigor, house style, the materials-vs-device routing, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - energy
   - storage
@@ -18,14 +16,10 @@ examples:
   - Use energy storage materials for this task
   - Help me apply energy storage materials to my current project
 name_zh: "《Energy Storage Materials》期刊匹配"
-description_ar: "استخدمها عند استهداف Energy Storage Materials أو تقرير ما إذا كانت مخطوطة مواد تخزين طاقة كهروكيميائية تناسب هذه المنصة. ترمّز ملاءمة المجلة، ومعيار البنية-الخاصية-الآلية للمواد، وصرامة التوصيف، والأسلوب الداخلي، وتوجيه المواد مقابل الجهاز، وإعادة التحقق الرسمي عند التقديم، واستدلالات الرفض المكتبي."
 description_zh: "判断电化学储能材料稿件是否适合 Elsevier 的 Energy Storage Materials：聚焦电极与电解质材料的结构—性能—机理关系，要求材料尺度的证据和表征严谨性，区分材料洞察与纯器件工程路径，并给出桌拒风险判断。"
 examples_zh:
   - "我这篇电极材料论文偏器件性能，Energy Storage Materials 会不会觉得缺材料机制？"
   - "帮我按 Energy Storage Materials 的 structure-property-mechanism 标准检查表征够不够严谨"
-examples_ar:
-  - "استخدم Energy Storage Materials لهذه المهمة"
-  - "ساعدني في تطبيق Energy Storage Materials على مشروعي الحالي"
 ---
 
 # Energy Storage Materials (energy-storage-materials)

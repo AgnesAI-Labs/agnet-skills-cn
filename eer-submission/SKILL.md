@@ -1,6 +1,5 @@
 ---
 name: "eer-submission"
-name_ar: "تقديم EER"
 description: >-
   Use when running the final pre-submission preflight for the European Economic Review (EER) via Editorial Manager — submission fee, single-anonymized review, Elsevier format and house-style rules, declarations, and the data/replication policy. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - eer
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use eer submission for this task
   - Help me apply eer submission to my current project
 name_zh: "《European Economic Review》投稿检查"
-description_ar: "استخدمها عند إجراء الفحص النهائي قبل تقديم European Economic Review (EER) عبر Editorial Manager — رسوم التقديم، والمراجعة أحادية التعمية، وقواعد تنسيق Elsevier والأسلوب الداخلي، والإقرارات، وسياسة البيانات/التكرار. فحوص نهائية؛ ولا تصوغ المحتوى."
 description_zh: "通过 Editorial Manager 向 European Economic Review 投稿前的最终核查：投稿费、单匿名评审、Elsevier 格式与刊物体例、各类声明以及数据与复现政策的披露；不负责起草内容。"
 examples_zh:
   - "明天要在 Editorial Manager 投 EER 了，帮我把投稿费、格式和声明清单核对一遍"
   - "帮我检查这篇 European Economic Review 稿件的利益冲突声明和复现就绪情况"
-examples_ar:
-  - "استخدم تقديم EER لهذه المهمة"
-  - "ساعدني في تطبيق تقديم EER على مشروعي الحالي"
 ---
 
 # Submission Preflight (eer-submission)

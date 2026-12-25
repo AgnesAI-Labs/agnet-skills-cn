@@ -1,6 +1,5 @@
 ---
 name: kafka
-name_ar: "الأنظمة المدفوعة بالأحداث مع Apache Kafka"
 description: >-
   Build event-driven systems with Apache Kafka. Use when a user asks to set up
   message streaming, implement event sourcing, build pub/sub systems, process
@@ -11,7 +10,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - kafka
   - streaming
@@ -22,15 +20,11 @@ examples:
   - Use kafka for this task
   - Help me apply kafka to my current project
 name_zh: "Kafka 事件流"
-description_ar: "يُبنى أنظمة مدفوعة بالأحداث باستخدام Apache Kafka. استخدمه عندما يطلب المستخدم إعداد بث الرسائل، أو تنفيذ sourcing الأحداث، أو بناء أنظمة نشر/اشتراك (pub/sub)، أو معالجة تدفقات البيانات في الوقت الحقيقي، أو ربط الخدمات المصغرة بمراسلة غير متزامنة."
 description_zh: >-
   基于 Apache Kafka 搭建事件驱动系统，覆盖消息流、发布订阅、事件溯源、实时数据管道和微服务异步通信，含本地 broker 与 Node.js、Python 生产消费示例。
 examples_zh:
   - "用 Docker 起一个单节点 Kafka，然后写个 Node.js 生产者发布订单事件"
   - "两个微服务要读同一个订单流，帮我写 Kafka 消费者代码"
-examples_ar:
-  - "استخدم الأنظمة المدفوعة بالأحداث مع Apache Kafka لهذه المهمة"
-  - "ساعدني في تطبيق الأنظمة المدفوعة بالأحداث مع Apache Kafka على مشروعي الحالي"
 ---
 
 # Apache Kafka

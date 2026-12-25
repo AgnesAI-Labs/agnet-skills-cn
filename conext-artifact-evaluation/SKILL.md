@@ -1,6 +1,5 @@
 ---
 name: "conext-artifact-evaluation"
-name_ar: "تقييم مخرجات CoNEXT"
 description: >-
   Use when converting an accepted ACM CoNEXT paper's package into optional ACM reproducibility badges via the CoNEXT reproducibility committee — from the badge opt-in due before submission, to the one-page artifact description due within a week of acceptance, to the Available / Functional / Reusable / Reproduced criteria and evaluator-proof reuse docs.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - conext
   - artifact
@@ -18,14 +16,10 @@ examples:
   - Use conext artifact evaluation for this task
   - Help me apply conext artifact evaluation to my current project
 name_zh: "ACM CoNEXT 产物评估"
-description_ar: "استخدمه عند تحويل حزمة ورقة ACM CoNEXT المقبولة إلى شارات قابلية تكرار ACM الاختيارية عبر لجنة قابلية التكرار في CoNEXT — من الموافقة الاختيارية على الشارة المستحقة قبل التقديم، إلى وصف المخرجات من صفحة واحدة المستحق خلال أسبوع من القبول، إلى معايير Available / Functional / Reusable / Reproduced ووثائق إعادة الاستخدام المقاومة للمقيّم."
 description_zh: "把已被 ACM CoNEXT 录用的论文材料包转为可选的 ACM 可复现徽章：从截稿前必须勾选的徽章 opt-in，到录用后一周内提交的一页 artifact 说明，再到 Available、Functional、Reusable、Reproduced 评审标准与方便评估者复用的文档。"
 examples_zh:
   - "我想让 CoNEXT 论文拿 ACM 可复现徽章，什么时候该 opt-in？"
   - "帮我写 CoNEXT 可复现委员会要的一页 artifact 说明"
-examples_ar:
-  - "استخدم تقييم مخرجات CoNEXT لهذه المهمة"
-  - "ساعدني في تطبيق تقييم مخرجات CoNEXT على مشروعي الحالي"
 ---
 
 # CoNEXT Artifact Evaluation

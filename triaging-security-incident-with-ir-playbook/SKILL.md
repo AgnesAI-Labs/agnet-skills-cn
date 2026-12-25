@@ -1,6 +1,5 @@
 ---
 name: "triaging-security-incident-with-ir-playbook"
-name_ar: "تصنيف الحوادث بدفاتر الاستجابة"
 description: >-
   Classifies and prioritizes security incidents using structured IR playbooks and SIEM/case-management queries (Splunk, TheHive) to determine severity, assign response teams, and initiate the appropriate response procedures. Use when a new SOC alert needs triage, multiple concurrent incidents require prioritization, or automated triage rules need validation or tuning.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - triaging
   - security
@@ -20,14 +18,10 @@ examples:
   - Use triaging security incident with ir playbook for this task
   - Help me apply triaging security incident with ir playbook to my current project
 name_zh: "基于 IR 剧本的事件分诊"
-description_ar: "يصنّف الحوادث الأمنية ويرتّب أولوياتها باستخدام دفاتر الاستجابة للحوادث (IR) المنظمة واستعلامات SIEM/إدارة الحالات (Splunk وTheHive) لتحديد الخطورة، وتعيين فرق الاستجابة، وبدء إجراءات الاستجابة المناسبة. يُستخدم عندما يحتاج تنبيه SOC جديد إلى تصنيف، أو تتطلب حوادث متزامنة متعددة ترتيب أولويات، أو تحتاج قواعد التصنيف الآلي إلى تحقق أو ضبط."
 description_zh: "用结构化事件响应剧本和 SIEM/工单查询（Splunk、TheHive）对安全事件分类定级、分配响应团队并启动对应的处置流程，适用于新告警分诊、并发事件排序和自动分诊规则调优。"
 examples_zh:
   - "来了一个新告警，按 IR 剧本判断严重级别并指定负责的响应团队"
   - "同时有好几个事件在排队，帮我按业务影响排序并匹配对应的 playbook"
-examples_ar:
-  - "استخدم تصنيف الحوادث بدفاتر الاستجابة لهذه المهمة"
-  - "ساعدني في تطبيق تصنيف الحوادث بدفاتر الاستجابة على مشروعي الحالي"
 ---
 
 # Triaging Security Incidents with IR Playbooks

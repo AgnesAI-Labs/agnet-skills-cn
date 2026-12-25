@@ -1,23 +1,17 @@
 ---
 name: imsg
-name_ar: "أداة imsg لرسائل iMessage"
 name_zh: "iMessage 收发"
-description_ar: "يستخدم واجهة imsg CLI من وكلاء OpenClaw لرسائل iMessage/SMS المباشرة والمجموعات والردود والتفاعلات والاستطلاعات والمراقبة وإجراءات API الخاصة."
 description: Use the imsg CLI from OpenClaw agents for iMessage/SMS DMs, groups, replies, reactions, polls, watching, and private-API actions.
 description_zh: "OpenClaw 智能体用 imsg CLI 操作 iMessage/SMS：私信、群组、回复、表情回应、投票、消息监听与私有 API 能力；message 工具能覆盖的先用 message 工具。需要操作 iMessage 时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Send an iMessage to my wife"
   - "Watch for replies from this thread"
 examples_zh:
   - "用 iMessage 给我老婆发条消息"
   - "盯着这个对话有没有新回复"
-examples_ar:
-  - "أرسل رسالة iMessage إلى زوجتي"
-  - "راقب الردود على هذا الموضوع"
 author: OpenClaw
 version: 1.0.0
 tags:

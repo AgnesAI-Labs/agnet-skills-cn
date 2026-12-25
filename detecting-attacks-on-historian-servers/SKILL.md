@@ -1,6 +1,5 @@
 ---
 name: "detecting-attacks-on-historian-servers"
-name_ar: "كشف الهجمات على خوادم المؤرخات"
 description: >-
   'Detect cyber attacks on OT historian servers (OSIsoft PI, Ignition, GE Proficy, Wonderware InSQL) using a Python detector that flags unauthorized queries, data manipulation, and lateral-movement indicators as historians pivot between IT and OT networks. Use when monitoring historians bridging IT/OT zones for compromise, investigating historian-specific CVE exploitation, or validating historian data integrity after a suspected OT incident. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - attacks
   - historian
@@ -18,14 +16,10 @@ examples:
   - Use detecting attacks on historian servers for this task
   - Help me apply detecting attacks on historian servers to my current project
 name_zh: "工控历史数据库服务器攻击检测"
-description_ar: "اكشف الهجمات الإلكترونية على خوادم مؤرخي OT (OSIsoft PI، Ignition، GE Proficy، Wonderware InSQL) باستخدام كاشف Python يشير إلى الاستعلامات غير المصرح بها والتلاعب بالبيانات ومؤشرات الحركة الجانبية بينما تنتقل المؤرخات بين شبكتي IT وOT. استخدمها عند مراقبة المؤرخات التي تربط مناطق IT/OT بحثًا عن اختراق، أو التحقيق في استغلال CVE خاص بالمؤرخات، أو التحقق من سلامة بيانات المؤرخ بعد حادث OT مشتبه به."
 description_zh: "用 Python 检测器监控 OSIsoft PI、Ignition、GE Proficy、Wonderware InSQL 等 OT 历史数据库服务器，识别未授权查询、数据篡改和借道历史库在 IT/OT 间横向移动的迹象。"
 examples_zh:
   - "写个 Python 检测脚本监控 PI 历史库，标记异常查询和跨 IT/OT 的横向访问"
   - "怀疑有人改过历史数据库里的工艺数据，帮我做数据完整性校验和攻击排查"
-examples_ar:
-  - "استخدم كشف الهجمات على خوادم المؤرخات لهذه المهمة"
-  - "ساعدني في تطبيق كشف الهجمات على خوادم المؤرخات على مشروعي الحالي"
 ---
 
 # Detecting Attacks on Historian Servers

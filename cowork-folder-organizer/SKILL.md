@@ -1,6 +1,5 @@
 ---
 name: cowork-folder-organizer
-name_ar: "منظم المجلدات"
 description: >-
   Cowork-style cleanup of a messy folder or shared drive -- classifies every
   file, proposes a target structure, renames to a consistent convention,
@@ -12,7 +11,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - cowork
   - folder
@@ -21,15 +19,11 @@ examples:
   - Use cowork folder organizer for this task
   - Help me apply cowork folder organizer to my current project
 name_zh: "文件夹智能整理"
-description_ar: "تنظيف بأسلوب Cowork لمجلد فوضوي أو قرص مشترك — يصنّف كل ملف، ويقترح هيكلاً هدفاً، ويعيد التسمية وفق اصطلاح متسق، ويزيل التكرارات، ويكتب فهرساً. استخدمه على التنزيلات وسطح المكتب ومجلدات العملاء والأقراص المشتركة للفرق."
 description_zh: >-
   整理杂乱文件夹或团队共享盘，对每个文件分类、提出目标目录结构、按统一规则重命名并去重，最后生成索引，所有移动可追溯、可撤销。
 examples_zh:
   - "帮我把下载文件夹整理一下，按项目和时间重新分类并去重"
   - "整理这个客户文件夹，统一文件命名规范并生成一份目录索引"
-examples_ar:
-  - "استخدم منظم المجلدات لهذه المهمة"
-  - "ساعدني في تطبيق منظم المجلدات على مشروعي الحالي"
 ---
 
 # Cowork Folder Organizer

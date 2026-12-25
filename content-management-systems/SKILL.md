@@ -1,23 +1,17 @@
 ---
 name: content-management-systems
-name_ar: "أنظمة إدارة المحتوى"
 name_zh: "CMS 开发"
-description_ar: "سير عمل لبناء وتعديل أنظمة إدارة المحتوى عبر WordPress وShopify وWix وSquarespace وDrupal وWooCommerce وJoomla وHubSpot CMS Hub وWebflow وAdobe Experience Manager والمنصات المشابهة. استخدمه عند العمل على سمات أو إضافات أو تطبيقات أو وحدات أو لوحات إدارة أو رفع وسائط أو نماذج محتوى أو محررات أو خطوط Markdown أو تدفقات تصدير ساكنة."
 description: Workflow for building and modifying content management systems across WordPress, Shopify, Wix, Squarespace, Drupal, WooCommerce, Joomla, HubSpot CMS Hub, Webflow, Adobe Experience Manager, and similar platforms. Use when working on CMS themes, plugins, apps, modules, admin panels, media uploads, content models, editors, markdown pipelines, or static export workflows.
 description_zh: "WordPress、Shopify、Wix、Drupal、Webflow 等内容管理系统的构建与修改工作流：主题、插件、应用、模块、管理面板、媒体上传、内容模型、编辑器与静态导出。做 CMS 相关开发时使用。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 examples:
   - "Build a custom theme for this WordPress site"
   - "Add a field to our content model"
 examples_zh:
   - "给这个 WordPress 站点做一个自定义主题"
   - "给我们的内容模型加一个字段"
-examples_ar:
-  - "ابنِ سمة مخصصة لموقع WordPress هذا"
-  - "أضف حقلاً إلى نموذج المحتوى لدينا"
 author: GitHub
 version: 1.0.0
 tags:

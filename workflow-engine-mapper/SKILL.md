@@ -1,6 +1,5 @@
 ---
 name: workflow-engine-mapper
-name_ar: "مُخطِّط محركات سير العمل"
 description: >-
   Map computational materials tasks onto workflow engines such as atomate2,
   jobflow, AiiDA, pyiron, or a simple one-off script. Use when deciding how to
@@ -12,7 +11,6 @@ license: Apache-2.0
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - workflow
   - engine
@@ -21,15 +19,11 @@ examples:
   - Use workflow engine mapper for this task
   - Help me apply workflow engine mapper to my current project
 name_zh: "工作流引擎选型映射"
-description_ar: "يرسم مهام المواد الحسابية على محركات سير عمل مثل atomate2 أو jobflow أو AiiDA أو pyiron أو سكربت منفرد بسيط. يُستخدم عند تحديد كيفية هيكلة حملة قابلة لإعادة الإنتاج، أو DAG، أو استراتيجية إعادة التشغيل، أو سجل الأصل (provenance)، أو تخطيط التخزين، أو مسار الترحيل من سكربتات مخصصة إلى سير عمل مُدار."
 description_zh: >-
   将计算材料学任务映射到 atomate2、jobflow、AiiDA、pyiron 或一次性脚本等工作流引擎，帮助确定可复现实验的组织方式、DAG、重启策略和来源记录。
 examples_zh:
   - "这批第一性原理计算任务该用 atomate2 还是 AiiDA，帮我选型"
   - "把零散的 VASP 脚本整理成可复现的工作流和 DAG 结构"
-examples_ar:
-  - "استخدم مُخطِّط محركات سير العمل لهذه المهمة"
-  - "ساعدني في تطبيق مُخطِّط محركات سير العمل على مشروعي الحالي"
 ---
 
 # Workflow Engine Mapper

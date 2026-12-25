@@ -1,6 +1,5 @@
 ---
 name: "popdevr-transparency-and-data"
-name_ar: "الشفافية والبيانات لمجلة PDR"
 description: >-
   Use when preparing the data-availability statement and reproducibility materials for a Population and Development Review (PDR, Wiley / Population Council) manuscript. PDR follows Wiley's data-sharing and research-integrity expectations — a data availability statement, ORCID, and reproducible, well-documented materials deposited in a FAIR repository (verify current policy). Covers restricted-data exemptions. Prepares the materials; it does not waive requirements.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - popdevr
   - transparency
@@ -18,14 +16,10 @@ examples:
   - Use popdevr transparency and data for this task
   - Help me apply popdevr transparency and data to my current project
 name_zh: "《Population and Development Review》透明与数据"
-description_ar: "استخدمها عند إعداد بيان توفر البيانات ومواد قابلية التكرار لمخطوطة Population and Development Review (PDR، Wiley / Population Council). تتبع PDR توقعات Wiley لمشاركة البيانات والنزاهة البحثية — بيان توفر البيانات، وORCID، ومواد موثقة جيدًا وقابلة للتكرار مودعة في مستودع FAIR (تحقق من السياسة الحالية). تغطي إعفاءات البيانات المقيدة. تجهز المواد؛ ولا تسقط المتطلبات."
 description_zh: "准备《Population and Development Review》（PDR）的数据可用性声明与可复现材料：遵循 Wiley 的数据共享与科研诚信要求，写数据可用性声明、提供 ORCID，把可复现且文档齐全的材料存入 FAIR 仓库并提供持久标识符，也处理受限数据豁免。"
 examples_zh:
   - "帮我按 Wiley 和 PDR 的政策写数据可用性声明"
   - "我的数据有伦理限制不能公开，PDR 的数据透明要求该怎么满足？"
-examples_ar:
-  - "استخدم الشفافية والبيانات لمجلة PDR لهذه المهمة"
-  - "ساعدني في تطبيق الشفافية والبيانات لمجلة PDR على مشروعي الحالي"
 ---
 
 # Transparency & Data (popdevr-transparency-and-data)

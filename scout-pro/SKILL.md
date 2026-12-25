@@ -1,6 +1,5 @@
 ---
 name: scout-pro
-name_ar: "المستكشف المتقدم"
 description: >-
   Enhanced skill navigator that maps conversation history, recommends
   multi-skill chains, identifies patterns from past usage, and learns from
@@ -12,7 +11,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - scout
   - pro
@@ -20,15 +18,11 @@ examples:
   - Use scout pro for this task
   - Help me apply scout pro to my current project
 name_zh: "技能导航 Pro"
-description_ar: "ملاح مهارات معزز يرسم تاريخ المحادثة ويوصي بسلاسل متعددة المهارات ويحدد الأنماط من الاستخدام السابق ويتعلم من نتائج الجلسات. يتجاوز scout الأساسي بتحليل عميق للسياق وتنسيق لسير العمل."
 description_zh: >-
   增强版技能导航器，会通读完整对话历史，梳理目标与卡点，推荐可组合的多技能工作流，并从过往使用和会话结果中总结有效模式与经验日志。
 examples_zh:
   - "根据我们刚才讨论的内容，推荐一套适合从零搭建 API 服务的技能组合流程"
   - "回顾这次会话的经历，总结哪些技能搭配最有效并记进学习日志"
-examples_ar:
-  - "استخدم المستكشف المتقدم لهذه المهمة"
-  - "ساعدني في تطبيق المستكشف المتقدم على مشروعي الحالي"
 ---
 
 # Scout Pro

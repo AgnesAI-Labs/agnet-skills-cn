@@ -1,6 +1,5 @@
 ---
 name: c-level-skills
-name_ar: "مهارات C-level"
 description: >-
   Find which C-level advisor fits a question: 14 C-suite roles, board meetings,
   culture, M&A. Use whenever the user asks which advisor to use.
@@ -10,7 +9,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - level
   - skills
@@ -18,15 +16,11 @@ examples:
   - Use c level skills for this task
   - Help me apply c level skills to my current project
 name_zh: "高管技能导航"
-description_ar: "اعثر على المستشار C-level المناسب للسؤال: 14 دورًا في C-suite، واجتماعات مجلس الإدارة، والثقافة، والاندماج والاستحواذ. تُستخدم كلما سأل المستخدم أي مستشار يستخدم."
 description_zh: >-
   高管顾问技能包的索引，说明 14 个 C-suite 角色、董事会会议、文化与并购等 33 个技能分别解决什么问题，帮助用户找到该用哪位顾问。
 examples_zh:
   - "我有个关于企业文化的问题，应该找哪个高管顾问技能"
   - "帮我看一下这个技能包里有没有适合做并购评估的顾问"
-examples_ar:
-  - "استخدم مهارات C-level لهذه المهمة"
-  - "ساعدني في تطبيق مهارات C-level على مشروعي الحالي"
 ---
 
 # C-Level Advisory Bundle — Index

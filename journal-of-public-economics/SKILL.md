@@ -1,6 +1,5 @@
 ---
 name: "journal-of-public-economics"
-name_ar: "دليل التقديم إلى مجلة الاقتصاد العام (JPubE)"
 description: >-
   Use when targeting Journal of Public Economics (JPubE) or deciding whether a public-economics manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - public
@@ -18,14 +16,10 @@ examples:
   - Use journal of public economics for this task
   - Help me apply journal of public economics to my current project
 name_zh: "《Journal of Public Economics》期刊匹配"
-description_ar: "استخدم هذه المهارة عند استهداف مجلة الاقتصاد العام (JPubE) أو عند تحديد ما إذا كانت مخطوطة في الاقتصاد العام تناسب هذه المجلة. تضمّن ملاءمة المجلة، وصياغة الإطار، ومعيار المنهج والأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، ومبادئ الرفض المكتبي."
 description_zh: "评估税收、公共品、社会保险、再分配与政治经济稿件是否适合 Journal of Public Economics，要求把可信识别或公共财政模型与政府政策及福利问题相连，帮助提炼机制与福利含义并做投稿前自查。"
 examples_zh:
   - "这篇税收抵免对劳动供给的稿子适合投 Journal of Public Economics 吗？"
   - "投 JPubE 前检查福利含义和机制提炼是否到位"
-examples_ar:
-  - "استخدم دليل التقديم إلى مجلة الاقتصاد العام (JPubE) لهذه المهمة"
-  - "ساعدني في تطبيق دليل التقديم إلى مجلة الاقتصاد العام (JPubE) على مشروعي الحالي"
 ---
 
 # Journal of Public Economics (journal-of-public-economics)

@@ -1,6 +1,5 @@
 ---
 name: "iros-experiments"
-name_ar: "تجارب IROS"
 description: >-
   Use when designing or auditing IROS experiments — real-robot trial counts, success criteria set in advance, reset procedures, failure taxonomies, baseline fairness on matched hardware, sim-to-real gap reporting, small-n statistics, and the claim-to-evidence ladder that embodied-systems reviewers apply before they trust a demo.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - iros
   - experiments
@@ -17,14 +15,10 @@ examples:
   - Use iros experiments for this task
   - Help me apply iros experiments to my current project
 name_zh: "IROS 实验设计"
-description_ar: "استخدم عند تصميم أو تدقيق تجارب IROS — أعداد تجارب الروبوت الحقيقي، ومعايير النجاح المحددة مسبقًا، وإجراءات إعادة الضبط، وتصنيفات الفشل، ونزاهة خط الأساس على عتاد مطابق، والإبلاغ عن فجوة المحاكاة إلى الواقع، وإحصاءات العينات الصغيرة، وسلم الادعاء إلى الدليل الذي يطبقه مراجعو الأنظمة المتجسدة قبل الثقة بعرض توضيحي."
 description_zh: "规划 IROS 的机器人实验：事先定好成功判据，报告真机试验次数、重置流程和失败分类，在匹配硬件上配置公平基线，说明仿真到实机的差距并谨慎处理小样本统计，让证据逐级支撑系统主张。"
 examples_zh:
   - "帮我按 IROS 的要求设计真机抓取实验，包括试验次数和成功判据"
   - "审稿人说我们只做了 5 次试验，帮我补充失败分类和小样本统计说明"
-examples_ar:
-  - "استخدم تجارب IROS لهذه المهمة"
-  - "ساعدني في تطبيق تجارب IROS على مشروعي الحالي"
 ---
 
 # IROS Experiments

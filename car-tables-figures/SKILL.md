@@ -1,6 +1,5 @@
 ---
 name: "car-tables-figures"
-name_ar: "جداول ورسوم CAR"
 description: >-
   Use when building the exhibits of a Contemporary Accounting Research (CAR) manuscript — descriptive/correlation/results tables for archival work, experimental cell-means and ANOVA tables, model figures, and appendices — formatted to the CAR Style Guide (each exhibit on a new page, variable definitions, footnotes not endnotes). Builds exhibits; it does not run the analysis (car-data-analysis).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - car
   - tables
@@ -18,14 +16,10 @@ examples:
   - Use car tables figures for this task
   - Help me apply car tables figures to my current project
 name_zh: "《Contemporary Accounting Research》图表制作"
-description_ar: "تُستخدم عند إعداد معروضات مخطوطة Contemporary Accounting Research (CAR) — جداول وصفية/ارتباط/نتائج للعمل الأرشيفي، وجداول متوسطات خلايا تجريبية وANOVA، ورسوم النماذج، والملاحق — منسّقة وفق CAR Style Guide (كل معروض في صفحة جديدة، تعريفات المتغيرات، حواشٍ سفلية لا نهايات). يبني المعروضات؛ ولا ينفذ التحليل (car-data-analysis)."
 description_zh: "为 Contemporary Accounting Research 稿件制作符合 CAR Style Guide 的图表与附录，包括档案研究的描述相关结果表、实验单元格均值和方差分析表、模型图，要求每表另起一页、附变量定义并用脚注而非尾注。"
 examples_zh:
   - "帮我按 CAR 格式重排实证表格并补变量定义附录"
   - "CAR 实验结果的 cell means 和 ANOVA 表该怎么呈现？"
-examples_ar:
-  - "استخدم جداول ورسوم CAR لهذه المهمة"
-  - "ساعدني في تطبيق جداول ورسوم CAR على مشروعي الحالي"
 ---
 
 # Tables & Figures (car-tables-figures)

@@ -1,6 +1,5 @@
 ---
 name: "mlsys-submission"
-name_ar: "تقديم MLSys"
 description: >-
   Use when auditing an MLSys submission for OpenReview readiness, covering the two-column 10-page body excluding references, the separate appendix upload, double-blind rules that still permit arXiv posting, research-versus-industrial track requirements, dual-submission exceptions, style-kit compliance, and desk-reject triage before the deadline.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - mlsys
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use mlsys submission for this task
   - Help me apply mlsys submission to my current project
 name_zh: "MLSys 投稿检查"
-description_ar: "استخدمه عند تدقيق تقديم MLSys لجاهزية OpenReview، بما يشمل متن 10 صفحات بعمودين باستثناء المراجع، ورفع الملحق المنفصل، وقواعد التعمية المزدوجة التي لا تزال تسمح بالنشر على arXiv، ومتطلبات المسار البحثي مقابل الصناعي، واستثناءات التقديم المزدوج، والالتزام بحزمة الأنماط، وفرز الرفض المكتبي قبل الموعد."
 description_zh: "在截止前审查 MLSys 投稿的 OpenReview 就绪情况：双栏 10 页正文（不含参考文献）、单独的附录上传、允许同时挂 arXiv 的双盲规则、research 与 industrial track 的不同要求、双投例外和样式包合规，并排查桌拒风险。"
 examples_zh:
   - "投 MLSys 前帮我核对格式：10 页双栏、附录分文件上传和双盲规则都满足吗？"
   - "帮我看看这篇 MLSys 稿件有哪些可能被 desk reject 的问题，industrial track 要不要选"
-examples_ar:
-  - "استخدم تقديم MLSys لهذه المهمة"
-  - "ساعدني في تطبيق تقديم MLSys على مشروعي الحالي"
 ---
 
 # MLSys Submission

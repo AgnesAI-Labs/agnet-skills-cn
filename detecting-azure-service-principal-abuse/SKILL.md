@@ -1,6 +1,5 @@
 ---
 name: "detecting-azure-service-principal-abuse"
-name_ar: "كشف إساءة استخدام مديري خدمة Azure"
 description: >-
   Detect Azure service principal abuse in Microsoft Entra ID using KQL detection queries (Sentinel/Splunk) against Azure AD Audit and Sign-in Logs, covering added credentials, privileged role assignment, admin consent bypass, and service principal enumeration. Use when investigating suspected privilege escalation or persistence via service principals, or building threat-hunting queries for Entra ID identity abuse.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - azure
   - service
@@ -19,14 +17,10 @@ examples:
   - Use detecting azure service principal abuse for this task
   - Help me apply detecting azure service principal abuse to my current project
 name_zh: "Azure 服务主体滥用检测"
-description_ar: "اكتشف إساءة استخدام مدير خدمة Azure في Microsoft Entra ID باستخدام استعلامات الكشف KQL (Sentinel/Splunk) على سجلات تدقيق وتسجيل الدخول في Azure AD، وتغطي بيانات الاعتماد المضافة، وتعيين الدور المتميز، وتجاوز موافقة المسؤول، وتعداد مديري الخدمة. استخدمها عند التحقيق في تصعيد امتيازات مشتبه به أو استمرار عبر مديري الخدمة، أو بناء استعلامات صيد تهديدات لإساءة استخدام هوية Entra ID."
 description_zh: "针对 Entra ID 的 Azure AD 审计日志和登录日志编写 Sentinel/Splunk KQL 检测规则，捕获为服务主体添加凭据、分配特权角色、绕过管理员同意和服务主体枚举等滥用行为。"
 examples_zh:
   - "写一条 Sentinel KQL 规则，检测有人在服务主体上添加新凭据"
   - "排查最近有哪些服务主体被分配了高权限角色"
-examples_ar:
-  - "استخدم كشف إساءة استخدام مديري خدمة Azure لهذه المهمة"
-  - "ساعدني في تطبيق كشف إساءة استخدام مديري خدمة Azure على مشروعي الحالي"
 ---
 
 # Detecting Azure Service Principal Abuse

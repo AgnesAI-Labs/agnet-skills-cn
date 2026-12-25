@@ -1,6 +1,5 @@
 ---
 name: "cte-identification"
-name_ar: "تحديد التصميم التجريبي في CTE"
 description: >-
   Use when the empirical identification strategy is the bottleneck for a 《财贸经济》 manuscript — fiscal / tax / financial / trade policy shocks and firm- / city- / bank-level quasi-experimental designs (DID, IV, RDD, DML). Stress-tests the design and the policy endogeneity before drafting tables. 本技能服务于《财贸经济》(Finance & Trade Economics, CTE)。
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cte
   - identification
@@ -17,14 +15,10 @@ examples:
   - Use cte identification for this task
   - Help me apply cte identification to my current project
 name_zh: "《财贸经济》因果识别"
-description_ar: "استخدمه عندما تكون استراتيجية التحديد التجريبي هي عنق الزجاجة لمخطوطة في 《财贸经济》 — صدمات السياسة المالية/الضريبية/المصرفية/التجارية وتصاميم شبه تجريبية على مستوى الشركة/المدينة/البنك (DID، IV، RDD، DML). يختبر التصميم والداخلية السياسية ضغطياً قبل صياغة الجداول. هذه المهارة تخدم 《财贸经济》(Finance & Trade Economics, CTE)."
 description_zh: "当实证识别成为《财贸经济》稿件的瓶颈时，强化财税、金融、贸易政策冲击的准实验设计：DID（含交错与连续处理）、RDD、IV、双重机器学习 DML、合成控制与 OLS 的优先级排序，并专项压力测试政策内生、反向因果和预期效应等财经数据常见问题。"
 examples_zh:
   - "我的《财贸经济》稿件只有 OLS 加控制变量，怎么用增值税留抵退税的分批推行构造 DID？"
   - "审稿人质疑税收试点城市是内生的，帮我检查识别策略和工具变量"
-examples_ar:
-  - "استخدم تحديد التصميم التجريبي في CTE لهذه المهمة"
-  - "ساعدني في تطبيق تحديد التصميم التجريبي في CTE على مشروعي الحالي"
 ---
 
 # 因果识别策略（cte-identification）

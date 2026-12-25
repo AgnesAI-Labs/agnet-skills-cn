@@ -1,6 +1,5 @@
 ---
 name: "sigmod-experiments"
-name_ar: "تجارب SIGMOD"
 description: >-
   Use when designing or auditing the evaluation of a SIGMOD paper, covering workload realism and standard benchmark usage, baseline tuning fairness, scalability and tail-latency methodology, ablations that isolate the mechanism, and the setup disclosure a data-systems PC demands before trusting any speedup.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - sigmod
   - experiments
@@ -17,14 +15,10 @@ examples:
   - Use sigmod experiments for this task
   - Help me apply sigmod experiments to my current project
 name_zh: "ACM SIGMOD 实验设计"
-description_ar: "يُستخدم عند تصميم أو تدقيق تقييم ورقة SIGMOD، ويغطي واقعية أحمال العمل واستخدام المعايير القياسية، وإنصاف ضبط الخطوط الأساسية، ومنهجية قابلية التوسع وزمن الاستجابة الذيلية، والاستئصال المعزول للآلية، والإفصاح عن الإعداد الذي تتطلبه لجنة أنظمة البيانات قبل الوثوق بأي تسريع."
 description_zh: "设计或审查 SIGMOD 论文评估，覆盖负载真实性与标准基准、基线调参公平性、可扩展性和尾部延迟方法、隔离机制的消融，以及数据系统审稿人要求实验设置披露后才相信加速比。"
 examples_zh:
   - "帮我审查这篇 SIGMOD 论文的负载真实性和基线调参公平性"
   - "按 SIGMOD 要求补可扩展性和尾部延迟实验"
-examples_ar:
-  - "استخدم تجارب SIGMOD لهذه المهمة"
-  - "ساعدني في تطبيق تجارب SIGMOD على مشروعي الحالي"
 ---
 
 # SIGMOD Experiments

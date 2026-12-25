@@ -1,6 +1,5 @@
 ---
 name: "telnyx-voice-streaming-curl"
-name_ar: "بث الصوت — REST API (curl)"
 description: >-
   Stream call audio in real-time, fork media to external destinations, and transcribe speech live. Use for real-time analytics and AI integrations. This skill provides REST API (curl) examples.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - voice
@@ -19,14 +17,10 @@ examples:
   - Use telnyx voice streaming curl for this task
   - Help me apply telnyx voice streaming curl to my current project
 name_zh: "Telnyx 语音流媒体（cURL）"
-description_ar: "ابثّ صوت المكالمة في الوقت الفعلي، وفرّع الوسائط إلى وجهات خارجية، وفرّغ الكلام مباشرة. استخدمه للتحليلات الفورية وتكاملات الذكاء الاصطناعي. توفّر هذه المهارة أمثلة REST API (curl)."
 description_zh: "用 curl 调用 Telnyx 语音流推送接口，实时推送通话音频、将媒体分叉转发到外部目标并实时转写语音，服务于实时分析与 AI 集成。"
 examples_zh:
   - "用 curl 开启通话音频的实时流推送"
   - "怎么用 curl 把媒体分叉到外部 WebSocket 地址"
-examples_ar:
-  - "استخدم بث الصوت — REST API (curl) لهذه المهمة"
-  - "ساعدني في تطبيق بث الصوت — REST API (curl) على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

@@ -1,6 +1,5 @@
 ---
 name: "est-topic-selection"
-name_ar: "اختيار موضوع ES&T"
 description: >-
   Use when deciding whether a problem fits Environmental Science & Technology (ES&T) and which article type to target. ES&T rewards demonstrated environmental significance and transformational, direction-setting work over incremental lab results, so this skill pressure-tests the "so what for the environment?" question before you invest. It frames the contribution; it does not run experiments.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - est
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use est topic selection for this task
   - Help me apply est topic selection to my current project
 name_zh: "《Environmental Science & Technology》选题定位"
-description_ar: "استخدمه عند تقرير ما إذا كانت مشكلة تناسب Environmental Science & Technology (ES&T) وأي نوع مقال تستهدف. تكافئ ES&T الأهمية البيئية المُثبتة والعمل التحويلي المحدد للاتجاه أكثر من النتائج المخبرية التراكمية، لذا تختبر هذه المهارة سؤال «فما البيئة؟» قبل أن تستثمر. يؤطر المساهمة؛ ولا يجري التجارب."
 description_zh: "判断研究问题是否适合投 ES&T 以及应选哪种文章类型。该刊偏好具有明确环境意义和引领方向的工作而非增量实验室结果，此技能帮助你提前检验「对环境有什么价值」。"
 examples_zh:
   - "我这个新材料表征结果能投 ES&T 吗，还是更适合专业期刊？"
   - "怎么把现在这个选题提炼成 ES&T 看重的重要环境问题？"
-examples_ar:
-  - "استخدم اختيار موضوع ES&T لهذه المهمة"
-  - "ساعدني في تطبيق اختيار موضوع ES&T على مشروعي الحالي"
 ---
 
 # Topic Selection & Fit (est-topic-selection)

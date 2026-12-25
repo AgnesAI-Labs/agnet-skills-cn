@@ -1,6 +1,5 @@
 ---
 name: davinci-resolve
-name_ar: "أتمتة DaVinci Resolve"
 description: >-
   Automate and script DaVinci Resolve workflows. Use when a user asks to script
   DaVinci Resolve via Python/Lua API, automate color grading, batch render
@@ -15,7 +14,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - davinci-resolve
   - video-editing
@@ -26,15 +24,11 @@ examples:
   - Use davinci resolve for this task
   - Help me apply davinci resolve to my current project
 name_zh: "DaVinci Resolve 脚本自动化"
-description_ar: "أتمتة سير عمل DaVinci Resolve وبرمجتها. استخدمها عندما يطلب المستخدم برمجة DaVinci Resolve عبر واجهة Python/Lua API، أو أتمتة تصحيح الألوان، أو عرض المشاريع دفعة واحدة، أو إدارة الجداول الزمنية برمجيًا، أو أتمتة استيراد الوسائط، أو بناء طوابير العرض، أو إنشاء تركيبات Fusion عبر سكربت، أو أتمتة معالجة صوت Fairlight، أو إدارة قواعد بيانات المشاريع، أو إنشاء سكربتات أدوات مخصصة، أو دمج Resolve في خطوط الإنتاج. يغطي Resolve Scripting API (Python/Lua) وبرمجة Fusion وأتمتة سير العمل."
 description_zh: >-
   通过 Python/Lua 脚本 API 自动化 DaVinci Resolve 工作流，包括项目管理、时间线操作、批量调色、媒体导入、渲染队列、Fusion 合成脚本和 Fairlight 音频处理。
 examples_zh:
   - "写个脚本把项目库里所有时间线批量导出为 ProRes 422 HQ"
   - "用 Resolve 脚本给第一条视频轨的所有片段套用同一个 LUT 并调色"
-examples_ar:
-  - "استخدم أتمتة DaVinci Resolve لهذه المهمة"
-  - "ساعدني في تطبيق أتمتة DaVinci Resolve على مشروعي الحالي"
 ---
 
 # DaVinci Resolve

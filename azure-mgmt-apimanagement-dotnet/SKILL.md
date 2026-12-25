@@ -1,23 +1,17 @@
 ---
 name: azure-mgmt-apimanagement-dotnet
-name_ar: "Azure API Management (.NET)"
 name_zh: "APIM 管理 .NET"
-description_ar: "Azure Resource Manager SDK لـ API Management في .NET. يُستخدم لعمليات مستوى الإدارة: إنشاء/إدارة خدمات APIM وAPIs والمنتجات والاشتراكات والسياسات والمستخدمين والمجموعات والبوابات والخلفيات عبر Azure Resource Manager. التشغيلات: «API Management» و«APIM service» و«create APIM» و«manage APIs» و«ApiManagementServiceResource» و«API policies» و«APIM products» و«APIM subscriptions»."
 description: "Azure Resource Manager SDK for API Management in .NET. Use for MANAGEMENT PLANE operations: creating/managing APIM services, APIs, products, subscriptions, policies, users, groups, gateways, and backends via Azure Resource Manager. Triggers: \"API Management\", \"APIM service\", \"create APIM\", \"manage APIs\", \"ApiManagementServiceResource\", \"API policies\", \"APIM products\", \"APIM subscriptions\"."
 description_zh: "Azure Resource Manager 的 API Management .NET SDK（管理面）：创建和管理 APIM 服务、API、产品、订阅、策略、用户组、网关与后端。做 APIM 资源开通和管理时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Create an APIM service instance"
   - "Apply a rate-limit policy to an API"
 examples_zh:
   - "创建一个 APIM 服务实例"
   - "给某个 API 配限流策略"
-examples_ar:
-  - "أنشئ مثيل خدمة APIM"
-  - "طبّق سياسة تحديد معدل على API"
 author: Microsoft
 version: 1.0.0
 tags:

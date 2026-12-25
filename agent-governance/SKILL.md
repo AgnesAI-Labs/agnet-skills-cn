@@ -1,8 +1,6 @@
 ---
 name: agent-governance
-name_ar: "حوكمة الوكلاء"
 name_zh: "智能体治理"
-description_ar: "أنماط وتقنيات لإضافة ضوابط الحوكمة والسلامة والثقة إلى أنظمة وكلاء الذكاء الاصطناعي. استخدم هذه المهارة عند: بناء وكلاء ذكاء اصطناعي يستدعون أدوات خارجية (APIs، قواعد بيانات، أنظمة ملفات)؛ تنفيذ ضوابط وصول قائمة على السياسات لاستخدام الوكيل للأدوات؛ إضافة تصنيف نوايا دلالي لكشف المطالبات الخطرة؛ إنشاء أنظمة تنقيط الثقة لسير عمل متعدد الوكلاء؛ بناء مسارات تدقيق لإجراءات الوكيل وقراراته؛ فرض حدود المعدل، أو مرشحات المحتوى، أو قيود الأدوات على الوكلاء؛ العمل مع أي إطار وكلاء (PydanticAI، CrewAI، OpenAI Agents، LangChain، AutoGen)."
 description: |-
   Patterns and techniques for adding governance, safety, and trust controls to AI agent systems. Use this skill when:
   - Building AI agents that call external tools (APIs, databases, file systems)
@@ -16,16 +14,12 @@ description_zh: "为 AI 智能体系统添加治理、安全与信任控制：�
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 examples:
   - "Add tool access controls to my agent"
   - "Set up audit trails for agent actions"
 examples_zh:
   - "给我的智能体加上工具调用权限控制"
   - "为智能体的操作建立审计记录"
-examples_ar:
-  - "أضف ضوابط وصول للأدوات إلى وكيلي"
-  - "أعدّ مسارات تدقيق لإجراءات الوكيل"
 author: GitHub
 version: 1.0.0
 tags:

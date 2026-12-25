@@ -1,6 +1,5 @@
 ---
 name: "socc-related-work"
-name_ar: "الأعمال ذات الصلة في SoCC"
 description: >-
   Use when positioning an ACM SoCC submission against both the systems literature (OSDI, NSDI, EuroSys, ATC, SOSP, SoCC) and the data-management literature (SIGMOD, VLDB), writing delta-first contrast rather than a citation catalog, keeping self-citations dual-anonymous, and handling concurrent, preprint, and prior-version overlap.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - socc
   - related
@@ -18,14 +16,10 @@ examples:
   - Use socc related work for this task
   - Help me apply socc related work to my current project
 name_zh: "ACM SoCC 相关工作"
-description_ar: "استخدمه عند تحديد موقع تقديم ACM SoCC مقابل أدبيات الأنظمة (OSDI وNSDI وEuroSys وATC وSOSP وSoCC) وأدبيات إدارة البيانات (SIGMOD وVLDB)، وكتابة تباين يبدأ بالفرق بدلًا من فهرس اقتباسات، والإبقاء على الاستشهادات الذاتية مزدوجة الإخفاء، والتعامل مع التداخل مع الأعمال المتزامنة وقبل الطبع والإصدارات السابقة."
 description_zh: "让 SoCC 投稿的相关工作同时覆盖系统文献（OSDI、NSDI、EuroSys、ATC、SOSP、SoCC）和数据管理文献（SIGMOD、VLDB），以差异为先做对比而非文献清单，处理自引匿名、同期工作、预印本和旧版本重叠。"
 examples_zh:
   - "帮我按系统和数据管理两条线重写 SoCC 论文的相关工作"
   - "SoCC 相关工作被人说只引了系统会议，帮我补上 SIGMOD/VLDB 的对比"
-examples_ar:
-  - "استخدم الأعمال ذات الصلة في SoCC لهذه المهمة"
-  - "ساعدني في تطبيق الأعمال ذات الصلة في SoCC على مشروعي الحالي"
 ---
 
 # SoCC Related Work

@@ -1,6 +1,5 @@
 ---
 name: "commres-transparency-and-data"
-name_ar: "الشفافية والبيانات في أبحاث الاتصال"
 description: >-
   Use when preparing the transparency, open-science, and reproducibility materials for a Communication Research (CR) manuscript — data-availability statement, deposited data/code/materials, preregistration, and the restricted-data path. Prepares the materials; it does not waive requirements.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - commres
   - transparency
@@ -18,14 +16,10 @@ examples:
   - Use commres transparency and data for this task
   - Help me apply commres transparency and data to my current project
 name_zh: "《Communication Research》透明与数据"
-description_ar: "استخدمه عند تجهيز مواد الشفافية والعلم المفتوح وقابلية التكرار لمخطوطة Communication Research (CR) — بيان توافر البيانات، والبيانات/الكود/المواد المودعة، والتسجيل المسبق، ومسار البيانات المقيدة. يجهز المواد؛ ولا يعفي من المتطلبات."
 description_zh: "为 Communication Research 稿件准备透明度与开放科学材料：数据可用性声明、存放的数据代码和材料、预注册，以及数据因隐私或平台限制无法公开时的受限数据路径。"
 examples_zh:
   - "帮我写 Communication Research 投稿的数据可用性声明和预注册说明"
   - "我的数据涉及隐私不能公开，帮我按限制数据路径准备透明度材料"
-examples_ar:
-  - "استخدم الشفافية والبيانات في أبحاث الاتصال لهذه المهمة"
-  - "ساعدني في تطبيق الشفافية والبيانات في أبحاث الاتصال على مشروعي الحالي"
 ---
 
 # Transparency & Data (commres-transparency-and-data)

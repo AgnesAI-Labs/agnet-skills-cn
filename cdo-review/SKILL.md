@@ -1,6 +1,5 @@
 ---
 name: cdo-review
-name_ar: "مراجعة CDO"
 description: >-
   Use for /c-level-agents:cdo-review, or to challenge a plan touching
   training-data rights, data architecture or data monetization.
@@ -10,7 +9,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - cdo
   - review
@@ -18,15 +16,11 @@ examples:
   - Use cdo review for this task
   - Help me apply cdo review to my current project
 name_zh: "CDO 数据战略评审"
-description_ar: "تُستخدم لـ /c-level-agents:cdo-review، أو لتحدي خطة تمس حقوق بيانات التدريب أو معمارية البيانات أو تحقيق الدخل من البيانات."
 description_zh: >-
   从首席数据官视角审视涉及训练数据授权、数据架构或数据变现的计划，用六个关键问题检验相关决策是否成立。
 examples_zh:
   - "帮我用 CDO 视角挑战这份用客户数据训练模型的计划"
   - "数据架构选 Snowflake 还是 Databricks，先按 CDO 六问审一遍"
-examples_ar:
-  - "استخدم مراجعة CDO لهذه المهمة"
-  - "ساعدني في تطبيق مراجعة CDO على مشروعي الحالي"
 ---
 
 # /c-level-agents:cdo-review — CDO Forcing Questions

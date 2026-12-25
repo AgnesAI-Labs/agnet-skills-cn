@@ -1,6 +1,5 @@
 ---
 name: "telnyx-messaging-hosted-go"
-name_ar: "المراسلة المستضافة — Go SDK"
 description: >-
   Set up hosted SMS numbers, toll-free verification, and RCS messaging. Use when migrating numbers or enabling rich messaging features. This skill provides Go SDK examples.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - messaging
@@ -19,14 +17,10 @@ examples:
   - Use telnyx messaging hosted go for this task
   - Help me apply telnyx messaging hosted go to my current project
 name_zh: "Telnyx 托管号码与 RCS 消息（Go）"
-description_ar: "أعدّ أرقام SMS المستضافة، والتحقق من الأرقام المجانية، ومراسلة RCS. استخدمه عند ترحيل الأرقام أو تفعيل ميزات المراسلة الغنية. توفّر هذه المهارة أمثلة Go SDK."
 description_zh: "在 Go 里用 Telnyx Go SDK 设置托管 SMS 号码、办理 toll-free 号码验证，并配置 RCS 消息功能。"
 examples_zh:
   - "用 Go SDK 设置托管 SMS 号码并提交 toll-free 验证"
   - "用 Go 查一下 RCS 是否已经启用"
-examples_ar:
-  - "استخدم المراسلة المستضافة — Go SDK لهذه المهمة"
-  - "ساعدني في تطبيق المراسلة المستضافة — Go SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

@@ -1,6 +1,5 @@
 ---
 name: "testing-for-json-web-token-vulnerabilities"
-name_ar: "اختبار ثغرات JWT"
 description: >-
   Tests JWT implementations for algorithm confusion, "none" algorithm bypass, kid/jku parameter injection, and weak secret exploitation using jwt_tool and Burp Suite's JWT Editor extension, aiming to achieve authentication bypass and privilege escalation. Use when assessing JWT-based auth/session management, OAuth2/OIDC token handling, or SSO systems during a security engagement.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - json
   - web
@@ -19,14 +17,10 @@ examples:
   - Use testing for json web token vulnerabilities for this task
   - Help me apply testing for json web token vulnerabilities to my current project
 name_zh: "JWT 漏洞测试"
-description_ar: "يختبر تنفيذات JWT بحثًا عن الخلط بين الخوارزميات وتجاوز خوارزمية «none» وحقن معاملات kid/jku واستغلال الأسرار الضعيفة باستخدام jwt_tool وإضافة JWT Editor في Burp Suite، بهدف تحقيق تجاوز المصادقة وتصعيد الامتيازات. يُستخدم عند تقييم مصادقة/إدارة جلسات تعتمد على JWT أو معالجة رموز OAuth2/OIDC أو أنظمة SSO أثناء مهمة أمنية."
 description_zh: "用 jwt_tool 和 Burp 的 JWT Editor 测试 JWT 实现的算法混淆、none 算法绕过、kid/jku 参数注入和弱密钥爆破，尝试实现认证绕过与权限提升，适用于 OAuth2/OIDC 与 SSO 系统评估。"
 examples_zh:
   - "用 jwt_tool 测试这个应用的 JWT，看能不能用 none 算法或弱密钥绕过认证"
   - "帮我试一下 kid 参数注入和 RS256 转 HS256 的算法混淆攻击"
-examples_ar:
-  - "استخدم اختبار ثغرات JWT لهذه المهمة"
-  - "ساعدني في تطبيق اختبار ثغرات JWT على مشروعي الحالي"
 ---
 
 # Testing for JSON Web Token Vulnerabilities

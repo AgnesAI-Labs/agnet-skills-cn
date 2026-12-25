@@ -1,6 +1,5 @@
 ---
 name: ably
-name_ar: "Ably"
 description: >-
   Ably is a hosted realtime messaging service: clients publish and subscribe to
   named channels over WebSockets, see who is present, replay message history,
@@ -16,7 +15,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - realtime
   - pubsub
@@ -27,15 +25,11 @@ examples:
   - Use ably for this task
   - Help me apply ably to my current project
 name_zh: "Ably 实时消息"
-description_ar: "Ably خدمة رسائل فورية مستضافة: ينشر العملاء في قنوات مسمّاة ويشتركون فيها عبر WebSockets، ويرون من هو حاضر، ويعيدون تشغيل سجل الرسائل، ويستأنفون بعد انقطاع الاتصال. يُستخدم عندما يطلب المستخدم «إضافة تحديثات فورية» أو «دفع إشعارات مباشرة إلى المتصفح» أو «إظهار من هو متصل» أو «إضافة غرفة دردشة بمؤشرات كتابة» أو «النشر من دالة بلا خادم» أو «مصادقة عملاء Ably دون كشف مفتاح API». يغطي SDK JavaScript ably 2.x (Realtime وREST)، ومصادقة رموز JWT، والحضور، والسجل والإرجاع، والنشر الدفعي، وSDK ‏@ably/chat 1.x."
 description_zh: >-
   Ably 是托管实时消息平台，客户端通过 WebSocket 订阅频道、感知在线状态、回放历史消息并在断线后恢复。涵盖 ably 2.x JavaScript SDK、JWT 鉴权、presence、批量发布以及 @ably/chat 聊天 SDK。
 examples_zh:
   - "用 Ably 给订单页面加实时状态推送，不要在前端暴露 API key"
   - "用 @ably/chat 做一个带输入提示和表情回应的聊天室"
-examples_ar:
-  - "استخدم Ably لهذه المهمة"
-  - "ساعدني في تطبيق Ably على مشروعي الحالي"
 ---
 
 # Ably — Realtime Infrastructure as a Service

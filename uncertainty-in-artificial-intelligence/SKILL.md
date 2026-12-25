@@ -1,6 +1,5 @@
 ---
 name: "uncertainty-in-artificial-intelligence"
-name_ar: "مؤتمر UAI لعدم اليقين في الذكاء الاصطناعي"
 description: >-
   Use when targeting Conference on Uncertainty in Artificial Intelligence (UAI) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for AI statistics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - uncertainty
   - artificial
@@ -18,14 +16,10 @@ examples:
   - Use uncertainty in artificial intelligence for this task
   - Help me apply uncertainty in artificial intelligence to my current project
 name_zh: "UAI 会议匹配"
-description_ar: "يُستخدم عند استهداف مؤتمر الذكاء الاصطناعي وعدم اليقين (UAI) أو تحديد ما إذا كان مخطوط علوم الحاسوب يناسب هذا المكان. يرمّز ملاءمة المؤتمر والتأطير ومعيار الأدلة وفحوص دورة التقديم وموقف الرد ومخاطر الرفض الإداري لإحصاءات الذكاء الاصطناعي."
 description_zh: "评估计算机论文是否适合投 UAI（Conference on Uncertainty in Artificial Intelligence）。该会聚焦概率推理、图模型、因果推断、不确定性决策与校准机器学习，要求不确定性建模本身就是贡献；技能检查匹配度、贡献框定、证据门槛、投稿周期与桌拒风险。"
 examples_zh:
   - "帮我判断这篇贝叶斯推断论文适不适合投 UAI"
   - "按 UAI 的标准看看我的校准机器学习论文还缺哪些证据"
-examples_ar:
-  - "استخدم مؤتمر UAI لعدم اليقين في الذكاء الاصطناعي لهذه المهمة"
-  - "ساعدني في تطبيق مؤتمر UAI لعدم اليقين في الذكاء الاصطناعي على مشروعي الحالي"
 ---
 
 # Conference on Uncertainty in Artificial Intelligence (UAI)

@@ -1,6 +1,5 @@
 ---
 name: "sigir-reproducibility"
-name_ar: "قابلية تكرار SIGIR"
 description: >-
   Use when strengthening the reproducibility of a SIGIR paper or preparing a SIGIR Reproducibility track submission — pinning the retrieval pipeline, seeds and variance for neural rankers, documenting collection versions and index settings, and structuring a reproduction study of published IR results with honest divergence analysis.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - sigir
   - reproducibility
@@ -17,14 +15,10 @@ examples:
   - Use sigir reproducibility for this task
   - Help me apply sigir reproducibility to my current project
 name_zh: "ACM SIGIR 可复现性"
-description_ar: "يُستخدم عند تعزيز قابلية تكرار ورقة SIGIR أو إعداد مساهمة لمسار Reproducibility في SIGIR — تثبيت خط الاسترجاع، والبذور والتباين للمرتّبات العصبية، وتوثيق إصدارات المجموعات وإعدادات الفهرس، وبناء دراسة تكرار لنتائج استرجاع منشورة مع تحليل صادق للاختلافات."
 description_zh: "强化 SIGIR 论文可复现性或准备 Reproducibility 轨道投稿，锁定检索流水线、神经排序器随机种子与方差、记录集合版本和索引设置，并对复现既有 IR 结果的差异做如实分析。"
 examples_zh:
   - "我想投 SIGIR Reproducibility 轨道，复现研究该怎么组织？"
   - "帮我锁定神经排序器的随机种子并报告方差"
-examples_ar:
-  - "استخدم قابلية تكرار SIGIR لهذه المهمة"
-  - "ساعدني في تطبيق قابلية تكرار SIGIR على مشروعي الحالي"
 ---
 
 # SIGIR Reproducibility

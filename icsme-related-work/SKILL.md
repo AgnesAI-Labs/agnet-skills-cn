@@ -1,6 +1,5 @@
 ---
 name: "icsme-related-work"
-name_ar: "أعمال ICSME ذات الصلة"
 description: >-
   Use when positioning an IEEE ICSME submission against the software-maintenance and evolution literature across ICSME, SANER, MSR, ICPC, SCAM, ICSE/FSE, and the SE journals (TSE, EMSE), writing delta-first contrast rather than a citation catalog, keeping self-citations double-anonymous, and handling replication overlap and prior-version eligibility.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - icsme
   - related
@@ -18,14 +16,10 @@ examples:
   - Use icsme related work for this task
   - Help me apply icsme related work to my current project
 name_zh: "ICSME 相关工作"
-description_ar: "استخدمه عند تموضع تقديم IEEE ICSME مقابل أدبيات صيانة البرمجيات وتطورها عبر ICSME وSANER وMSR وICPC وSCAM وICSE/FSE ومجلات هندسة البرمجيات (TSE وEMSE)، وكتابة التباين المبدوء بالفرق بدل كتالوج الاستشهادات، وإبقاء الاستشهادات الذاتية مزدوجة المجهولة، والتعامل مع تداخل التكرار وأهلية الإصدار السابق."
 description_zh: "把 ICSME 稿件放到软件维护与演化文献脉络中定位，覆盖 ICSME、SANER、MSR、ICPC、SCAM、ICSE/FSE 和 TSE、EMSE 期刊，要求写出对最接近工作的差异而非罗列引用，并处理自我引用匿名与重复研究、早期版本的资格问题。"
 examples_zh:
   - "帮我重写 ICSME 相关工作，讲清和最近三篇维护性研究到底差在哪"
   - "我的工作算重复已有研究吗？帮我判断是否符合 ICSME 的早期版本和重复研究规则"
-examples_ar:
-  - "استخدم أعمال ICSME ذات الصلة لهذه المهمة"
-  - "ساعدني في تطبيق أعمال ICSME ذات الصلة على مشروعي الحالي"
 ---
 
 # ICSME Related Work

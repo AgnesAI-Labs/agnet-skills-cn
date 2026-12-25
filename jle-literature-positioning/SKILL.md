@@ -1,6 +1,5 @@
 ---
 name: "jle-literature-positioning"
-name_ar: "تحديد الموقع في الأدبيات — JLE"
 description: >-
   Use when the marginal contribution of a The Journal of Law and Economics (JLE) manuscript is fuzzy or undersold and must be staked precisely against prior law-and-economics work. Positions the contribution; it does not fix the identification (jle-identification) or the prose (jle-writing-style).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jle
   - literature
@@ -18,14 +16,10 @@ examples:
   - Use jle literature positioning for this task
   - Help me apply jle literature positioning to my current project
 name_zh: "《The Journal of Law and Economics》文献定位"
-description_ar: "استخدمها عندما تكون المساهمة الحدية لمخطوطة The Journal of Law and Economics (JLE) غامضة أو مبخوسة ويجب تثبيتها بدقة مقابل أعمال القانون والاقتصاد السابقة. تحدد موقع المساهمة؛ ولا تصلح التحديد (jle-identification) أو النص (jle-writing-style)."
 description_zh: "把 JLE 稿件的边际贡献精确对标法经济学既有文献，说清新增的是答案、法律变异来源、制度或辖区、机制，还是法律对象的测量。"
 examples_zh:
   - "审稿人问相比最近的科斯传统论文我们新在哪，帮我重写 JLE 贡献定位"
   - "帮我改掉引言里只把 Coase、Becker 当背景的写法，写清边际贡献"
-examples_ar:
-  - "استخدم تحديد الموقع في الأدبيات — JLE لهذه المهمة"
-  - "ساعدني في تطبيق تحديد الموقع في الأدبيات — JLE على مشروعي الحالي"
 ---
 
 # Literature Positioning (jle-literature-positioning)

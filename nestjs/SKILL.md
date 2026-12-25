@@ -1,6 +1,5 @@
 ---
 name: nestjs
-name_ar: "NestJS"
 description: >-
   NestJS is a TypeScript framework for building server-side Node.js applications
   with modules, dependency injection, controllers, guards and pipes. Use when
@@ -12,7 +11,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - typescript
   - node
@@ -23,15 +21,11 @@ examples:
   - Use nestjs for this task
   - Help me apply nestjs to my current project
 name_zh: "NestJS 后端框架"
-description_ar: "NestJS إطار عمل TypeScript لبناء تطبيقات Node.js من جانب الخادم بوحدات وحقن تبعيات ومتحكمات وحرّاس وأنابيب. استخدمه عند إنشاء REST API في NestJS، أو إضافة التحقق، أو حرّاس JWT، أو TypeORM أو اختبارات، أو ترقية مشروع NestJS 11 إلى 12."
 description_zh: >-
   基于 TypeScript 的服务端框架，采用模块、依赖注入、控制器、守卫和管道组织代码，适合构建 REST API、接入校验、JWT 鉴权、TypeORM 和测试，也覆盖从 v11 升级到 v12。
 examples_zh:
   - "用 NestJS 新建一个带 JWT 登录保护和 DTO 校验的文章接口"
   - "把我的 NestJS 11 服务升级到 12，需要处理 ESM 和配置哪些改动？"
-examples_ar:
-  - "استخدم NestJS لهذه المهمة"
-  - "ساعدني في تطبيق NestJS على مشروعي الحالي"
 ---
 
 # NestJS

@@ -1,23 +1,17 @@
 ---
 name: azure-enterprise-infra-planner
-name_ar: "مخطط بنية Azure للمؤسسات"
 name_zh: "Azure 企业基建规划"
-description_ar: "يصمم ويجهّز بنية Azure للمؤسسات من أوصاف أحمال العمل. لمهندسي السحابة والمنصة الذين يخططون للشبكات والهوية والأمان والامتثال وطوبولوجيات الموارد المتعددة بتوافق WAF. يولّد Bicep أو Terraform مباشرة (بدون azd). متى: «خطّط بنية Azure التحتية» و«صمّم منطقة هبوط Azure» و«صمّم شبكة hub-spoke» و«خطّط طوبولوجيا DR متعددة المناطق» و«أعد VNets وجدرانًا نارية ونقاط نهاية خاصة» و«نشر Bicep على نطاق الاشتراك» و«Azure Backup لأحمال VM». فضّل azure-prepare لسير العمل المرتكز على التطبيق."
 description: "Architect and provision enterprise Azure infrastructure from workload descriptions. For cloud architects and platform engineers planning networking, identity, security, compliance, and multi-resource topologies with WAF alignment. Generates Bicep or Terraform directly (no azd). WHEN: 'plan Azure infrastructure', 'architect Azure landing zone', 'design hub-spoke network', 'plan multi-region DR topology', 'set up VNets firewalls and private endpoints', 'subscription-scope Bicep deployment', 'Azure Backup for VM workloads'. PREFER azure-prepare FOR app-centric workflows."
 description_zh: "从工作负载描述出发规划企业级 Azure 基础设施并直接生成 Bicep 或 Terraform：落地平台、中心辐射网络、多区域容灾、防火墙与私有端点，兼顾 WAF 与安全合规。做基建级规划时使用；应用导向流程优先用 azure-prepare。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 examples:
   - "Architect a hub-spoke landing zone"
   - "Plan multi-region DR topology in Bicep"
 examples_zh:
   - "规划一个中心辐射型落地平台"
   - "用 Bicep 设计多区域容灾拓扑"
-examples_ar:
-  - "صمّم منطقة هبوط hub-spoke"
-  - "خطّط طوبولوجيا DR متعددة المناطق في Bicep"
 author: Microsoft
 version: 1.4.2
 tags:

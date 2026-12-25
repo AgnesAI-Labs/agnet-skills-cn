@@ -1,6 +1,5 @@
 ---
 name: "jep-editor-strategy"
-name_ar: "استراتيجية المحرر — JEP"
 description: >-
   Use when working with the Journal of Economic Perspectives (JEP) editorial team — the managing-editor-led model and the symposium structure — on scope, length, framing, and the invited/commissioned process. Handles editor interaction strategy; defer the final submission preflight to jep-submission and post-decision edits to jep-revision.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jep
   - editor
@@ -18,14 +16,10 @@ examples:
   - Use jep editor strategy for this task
   - Help me apply jep editor strategy to my current project
 name_zh: "《Journal of Economic Perspectives》编辑策略"
-description_ar: "استخدمها عند العمل مع الفريق التحريري لـ Journal of Economic Perspectives (JEP) — النموذج الذي يقوده المحرر الإداري وبنية الندوة — في النطاق والطول والتأطير وعملية الدعوة/التكليف. تتولى استراتيجية التفاعل مع المحرر؛ وأرجئ فحص التقديم النهائي إلى jep-submission والتعديلات بعد القرار إلى jep-revision."
 description_zh: "理解《Journal of Economic Perspectives》以主编与管理编辑为核心、多为约稿的编辑模式，以及专题研讨会的共用框架和篇幅约束，规划与编辑团队沟通和范围协商的策略。"
 examples_zh:
   - "JEP 编辑邀请我写稿，这个编辑主导的流程和匿名审稿刊有什么不同"
   - "我的文章归属某个 JEP 专题，怎么和别的文章对齐框架和篇幅"
-examples_ar:
-  - "استخدم استراتيجية المحرر — JEP لهذه المهمة"
-  - "ساعدني في تطبيق استراتيجية المحرر — JEP على مشروعي الحالي"
 ---
 
 # Editor Strategy (jep-editor-strategy)

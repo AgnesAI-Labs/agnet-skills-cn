@@ -1,6 +1,5 @@
 ---
 name: "rss-artifact-evaluation"
-name_ar: "تقييم مخرجات RSS"
 description: >-
   Use when packaging the artifacts behind an RSS (Robotics: Science and Systems) paper — code, trained policies, trial ledgers, hardware documentation, and footage — first as anonymous review-time evidence and then as the public release the venue's free open-access proceedings culture expects, without any badge program to structure it.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - rss
   - artifact
@@ -18,14 +16,10 @@ examples:
   - Use rss artifact evaluation for this task
   - Help me apply rss artifact evaluation to my current project
 name_zh: "RSS 产物评估"
-description_ar: "استخدمه عند تجميع المخرجات خلف ورقة RSS (Robotics: Science and Systems) — الشيفرة، والسياسات المدرّبة، وسجلات التجارب، ووثائق العتاد، واللقطات — أولًا كأدلة مجهولة وقت المراجعة، ثم كإصدار عام تتوقعه ثقافة أعمال المؤتمر المفتوحة الوصول المجانية، دون أي برنامج شارات لتنظيم ذلك."
 description_zh: "为 RSS（Robotics: Science and Systems）论文打包代码、训练策略、试验台账、硬件文档与视频等产物，先满足匿名评审阶段证据要求，再规划符合其免费开放获取会议文化的公开发布。"
 examples_zh:
   - "帮我整理 RSS 论文要公开的代码、策略权重和硬件文档清单"
   - "RSS 没有 artifact badge 流程，评审阶段的匿名产物该怎么打包？"
-examples_ar:
-  - "استخدم تقييم مخرجات RSS لهذه المهمة"
-  - "ساعدني في تطبيق تقييم مخرجات RSS على مشروعي الحالي"
 ---
 
 # RSS Artifact Evaluation

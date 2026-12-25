@@ -1,6 +1,5 @@
 ---
 name: "jfi-identification-strategy"
-name_ar: "استراتيجية التحديد — JFI"
 description: >-
   Use when auditing the core analytical engine of a Journal of Financial Intermediation (JFI) paper — for empirics, the causal design that separates credit supply from demand in banking data; for theory, the assumptions, equilibrium discipline, and proof exposition. It pressure-tests the design; it does not run the analysis.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jfi
   - identification
@@ -18,14 +16,10 @@ examples:
   - Use jfi identification strategy for this task
   - Help me apply jfi identification strategy to my current project
 name_zh: "《Journal of Financial Intermediation》识别策略"
-description_ar: "استخدمها عند تدقيق المحرك التحليلي الأساسي لورقة Journal of Financial Intermediation (JFI) — للتجريبيات، التصميم السببي الذي يفصل عرض الائتمان عن الطلب في بيانات البنوك؛ وللنظرية، الافتراضات وانضباط التوازن وعرض البرهان. تختبر التصميم؛ ولا تجري التحليل."
 description_zh: "审查《Journal of Financial Intermediation》（JFI）论文的核心分析引擎：实证部分看如何在银行数据中把信贷供给与需求分离，理论部分看假设、均衡刻画和证明呈现，确保经得起该刊以识别严苛著称的审稿。"
 examples_zh:
   - "帮我论证这个银行信贷数据的设计确实分离了供给和需求，而不是需求冲击"
   - "我的理论模型假设被审稿人质疑太随意，该怎么补足均衡纪律？"
-examples_ar:
-  - "استخدم استراتيجية التحديد — JFI لهذه المهمة"
-  - "ساعدني في تطبيق استراتيجية التحديد — JFI على مشروعي الحالي"
 ---
 
 # Identification Strategy (jfi-identification-strategy)

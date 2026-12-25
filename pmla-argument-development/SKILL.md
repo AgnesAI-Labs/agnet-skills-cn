@@ -1,6 +1,5 @@
 ---
 name: "pmla-argument-development"
-name_ar: "تطوير الحجة في PMLA"
 description: >-
   Use when building the argument of a PMLA (Publications of the Modern Language Association) essay into a significant contribution to literary and language studies. PMLA rewards a clear, consequential claim whose implications are drawn out — not a description or a reading without stakes. Structures the argument; it does not perform the close reading or invent evidence.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - pmla
   - argument
@@ -18,14 +16,10 @@ examples:
   - Use pmla argument development for this task
   - Help me apply pmla argument development to my current project
 name_zh: "《PMLA》论证构建"
-description_ar: "استخدمه عند بناء حجة مقال في PMLA (Publications of the Modern Language Association) لتصبح مساهمة مهمة في الدراسات الأدبية واللغوية. تكافئ PMLA مزاعم واضحة ذات نتائج تُستخلص — لا وصفًا أو قراءة بلا رهانات. يبني هيكل الحجة؛ ولا ينفّذ القراءة الفاحصة أو يختلق الأدلة."
 description_zh: "把 PMLA 论文的解读发展成文学与语言研究的重要贡献：提炼清晰且有后果的论文命题，把含义充分展开，避免只描述文本而没有立场，让文章成为领域可用得上的论证。"
 examples_zh:
   - "我的 PMLA 论文细读很丰富但说不清楚所以然，帮我构建论证和命题"
   - "帮我检查这篇文学研究论文的论点是否足以构成对领域的贡献"
-examples_ar:
-  - "استخدم تطوير الحجة في PMLA لهذه المهمة"
-  - "ساعدني في تطبيق تطوير الحجة في PMLA على مشروعي الحالي"
 ---
 
 # Argument Development (pmla-argument-development)

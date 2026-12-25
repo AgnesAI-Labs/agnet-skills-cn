@@ -1,6 +1,5 @@
 ---
 name: "icse-reproducibility"
-name_ar: "قابلية استنساخ ICSE"
 description: >-
   Use when building the verifiability story of an ICSE research-track paper, covering the open-science policy's sharing-by-default expectation, the Data Availability section, anonymized replication packages at review time, provenance pinning for mining and LLM studies, and honest non-sharing justifications.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - icse
   - reproducibility
@@ -17,14 +15,10 @@ examples:
   - Use icse reproducibility for this task
   - Help me apply icse reproducibility to my current project
 name_zh: "ICSE 可复现性"
-description_ar: "استخدمه عند بناء قصة قابلية التحقق لورقة مسار أبحاث ICSE، ويغطي توقع المشاركة افتراضيًا في سياسة العلوم المفتوحة، وقسم توفر البيانات، وحزم التكرار المجهولة وقت المراجعة، وتثبيت المنشأ لدراسات التعدين وLLM، ومبررات صادقة لعدم المشاركة."
 description_zh: "ICSE 研究赛道论文的可验证性论证：ICSE 把可验证性与透明度列为五项评分标准之一，需要写好数据可用性章节、在评审期提供匿名复现包、为软件挖掘与大模型研究固定数据溯源，并诚实说明无法共享的理由。"
 examples_zh:
   - "ICSE 2028 把可验证性和透明度列为评分标准，帮我写 Data Availability 章节"
   - "我的 ICSE 研究用到了私有仓库数据，无法公开共享该怎么诚实说明"
-examples_ar:
-  - "استخدم قابلية استنساخ ICSE لهذه المهمة"
-  - "ساعدني في تطبيق قابلية استنساخ ICSE على مشروعي الحالي"
 ---
 
 # ICSE Reproducibility

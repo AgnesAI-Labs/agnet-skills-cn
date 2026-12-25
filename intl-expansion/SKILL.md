@@ -1,6 +1,5 @@
 ---
 name: intl-expansion
-name_ar: "التوسع الدولي"
 description: >-
   Use when expanding to a new country: market selection, entry mode,
   localization, regulation and regional go-to-market.
@@ -10,7 +9,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - intl
   - expansion
@@ -18,15 +16,11 @@ examples:
   - Use intl expansion for this task
   - Help me apply intl expansion to my current project
 name_zh: "国际市场扩张"
-description_ar: "استخدم عند التوسع إلى بلد جديد: اختيار السوق، وطريقة الدخول، والتوطين، والأنظمة التنظيمية، والتوجه إلى السوق إقليميًا."
 description_zh: >-
   提供进入新市场的框架，涵盖市场选择、进入模式、本地化清单、监管评估和区域市场推广策略。
 examples_zh:
   - "我们想把 SaaS 产品拓展到日本市场，帮我做进入策略分析"
   - "帮我评估进入德国市场的模式选择和本地化清单"
-examples_ar:
-  - "استخدم التوسع الدولي لهذه المهمة"
-  - "ساعدني في تطبيق التوسع الدولي على مشروعي الحالي"
 ---
 
 # International Expansion

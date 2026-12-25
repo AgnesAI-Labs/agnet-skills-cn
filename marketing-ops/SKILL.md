@@ -1,6 +1,5 @@
 ---
 name: marketing-ops
-name_ar: "عمليات التسويق"
 description: >-
   Use when a marketing request spans several skills (a campaign across content,
   SEO, CRO and channels) or it is unclear which skill fits. Routes and sequences
@@ -11,7 +10,6 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - marketing
   - ops
@@ -19,15 +17,11 @@ examples:
   - Use marketing ops for this task
   - Help me apply marketing ops to my current project
 name_zh: "营销运营编排"
-description_ar: "استخدمه عندما يمتد طلب تسويقي عبر عدة مهارات (حملة تشمل المحتوى وSEO وCRO والقنوات) أو لا يتضح أي مهارة تناسبها. يوجّه العمل ويرتّبه ويتتبعه باستخدام campaign_tracker.py."
 description_zh: >-
   当营销需求跨越内容、SEO、CRO 和渠道等多个技能时，负责路由、排序和协调执行，并用追踪脚本记录营销活动进度。
 examples_zh:
   - "我们要做一次新品发布营销，帮我把内容、SEO 和投放排个顺序"
   - "这个营销问题该用哪个技能，帮我判断一下并安排流程"
-examples_ar:
-  - "استخدم عمليات التسويق لهذه المهمة"
-  - "ساعدني في تطبيق عمليات التسويق على مشروعي الحالي"
 ---
 
 # Marketing Ops

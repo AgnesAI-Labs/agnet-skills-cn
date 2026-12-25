@@ -1,6 +1,5 @@
 ---
 name: autoskill
-name_ar: "AutoSkill"
 description: >-
   Analyzes user-requested Screenpipe history windows to detect repeated research
   workflows, match existing scientific skills, and stage new skill drafts or
@@ -15,22 +14,17 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - autoskill
 examples:
   - Use autoskill for this task
   - Help me apply autoskill to my current project
 name_zh: "AutoSkill 技能发现"
-description_ar: "يحلل نوافذ سجل Screenpipe التي يطلبها المستخدم لاكتشاف تدفقات البحث المتكررة، ومطابقتها مع المهارات العلمية الموجودة، وتجهيز مسودات مهارات جديدة أو وصفات تركيب للمراجعة. يتطلب HTTP API قابلة للوصول من Screenpipe، عادةً على localhost:3030. يجري الكشف واستنتاج التضمين محليًا؛ ويتلقى LLM المختار ملخصات مجموعات التطبيقات/العناوين المنقّحة ووصف المهارات المطابقة. يُستخدم فقط عندما يطلب المستخدم صراحة تحليل عمله الأخير واقتراح مهارات."
 description_zh: >-
   分析 Screenpipe 记录的近期工作窗口，识别重复出现的研究流程，匹配已有技能并生成新技能草稿或组合方案供审阅，检测与向量计算均在本地完成。
 examples_zh:
   - "根据我最近一周的屏幕记录，看看有哪些重复流程可以沉淀成技能"
   - "分析我这几天的工作轨迹，推荐几个适合固化成技能的流程"
-examples_ar:
-  - "استخدم AutoSkill لهذه المهمة"
-  - "ساعدني في تطبيق AutoSkill على مشروعي الحالي"
 ---
 
 # autoskill

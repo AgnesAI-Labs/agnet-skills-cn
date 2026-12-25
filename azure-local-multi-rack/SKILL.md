@@ -1,23 +1,17 @@
 ---
 name: azure-local-multi-rack
-name_ar: "Azure Local متعدد الرفوف"
 name_zh: "Azure Local 多机架"
-description_ar: "خطّط وانشر وشغّل وصحح نشرات Azure Local متعددة الرفوف (على مقياس الرف) — رفوف مدمجة مسبقًا تتوسع إلى مئات الأجهزة، مبنية على Network Fabric Controller وCluster Manager وتخزين SAN والشبكة المُدارة. يُستخدم لمستوى التحكم Microsoft.NetworkCloud وMicrosoft.ManagedNetworkFabric. ليس لـ Azure Local القياسي 1-16 عقدة، ولا للعناقيد الواعية بالرفوف (رفان كمناطق توفر، حتى 8 عقد، تكرار متزامن) — تلك قياس عادية. متى: multi-rack وAzure Local على مقياس الرف ورف التجميع ورف الحوسبة وNetwork Fabric Controller وNFC وCluster Manager والشبكة المُدارة ونطاق العزل وaz networkcloud وaz networkfabric والشبكة المنطقية متعددة الرفوف وArc VM متعدد الرفوف."
 description: "Plan, deploy, operate, and troubleshoot multi-rack (rack scale) deployments of Azure Local — preintegrated racks scaling to hundreds of machines, built on Network Fabric Controller, Cluster Manager, SAN storage, and managed network fabric. Use for the Microsoft.NetworkCloud and Microsoft.ManagedNetworkFabric control plane. NOT for standard 1-16 node Azure Local, and NOT for rack-aware clusters (two racks as availability zones, up to 8 nodes, synchronous replication) — those are standard scale. WHEN: multi-rack, rack scale Azure Local, aggregation rack, compute rack, Network Fabric Controller, NFC, Cluster Manager, network fabric, isolation domain, az networkcloud, az networkfabric, multi-rack logical network, multi-rack Arc VM."
 description_zh: "规划、部署和运维 Azure Local 多机架（机架级）部署：集成机架可扩展到数百台机器，基于 Network Fabric Controller、Cluster Manager、SAN 存储与托管网络构造。不适用于 1-16 节点标准部署和机架感知集群。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Plan a multi-rack Azure Local deployment"
   - "Configure the aggregation rack network fabric"
 examples_zh:
   - "规划一次多机架 Azure Local 部署"
   - "配置汇聚机架的网络构造"
-examples_ar:
-  - "خطّط لنشر Azure Local متعدد الرفوف"
-  - "هيّئ الشبكة المُدارة لرف التجميع"
 author: Microsoft
 version: 1.0.1
 tags:

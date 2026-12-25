@@ -1,6 +1,5 @@
 ---
 name: "jfe-robustness"
-name_ar: "المتانة — JFE"
 description: >-
   Use when a Journal of Financial Economics (JFE) result needs the exhaustive robustness battery the journal is known for — alternative measures, subsamples, specifications, and falsification. Builds the stress-test plan; it does not choose the core estimator (jfe-empirical-design) or the identification design (jfe-identification).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jfe
   - robustness
@@ -17,14 +15,10 @@ examples:
   - Use jfe robustness for this task
   - Help me apply jfe robustness to my current project
 name_zh: "《Journal of Financial Economics》稳健性检验"
-description_ar: "استخدمها عندما تحتاج نتيجة Journal of Financial Economics (JFE) إلى حزمة المتانة الشاملة التي تشتهر بها المجلة — مقاييس بديلة، وعينات فرعية، ومواصفات، وتزييف. تبني خطة اختبار الإجهاد؛ ولا تختار المقدّر الأساسي (jfe-empirical-design) أو تصميم التحديد (jfe-identification)."
 description_zh: "搭建《Journal of Financial Economics》（JFE）稿件招牌式的稳健性检验矩阵：替代度量、子样本、不同设定和证伪检验，并区分哪些放正文、哪些放 Internet Appendix。"
 examples_zh:
   - "JFE 审稿人肯定会问不同度量下结果还在不在，帮我列一份系统的稳健性清单"
   - "帮我想几个能证伪主结果的安慰剂检验放在 Internet Appendix"
-examples_ar:
-  - "استخدم المتانة — JFE لهذه المهمة"
-  - "ساعدني في تطبيق المتانة — JFE على مشروعي الحالي"
 ---
 
 # Robustness Battery (jfe-robustness)

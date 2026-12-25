@@ -1,6 +1,5 @@
 ---
 name: azure-cli
-name_ar: "Azure CLI"
 description: >-
   The Azure CLI (`az`) manages Microsoft Azure resources from the terminal. Use
   when the user needs to sign in to Azure, create resource groups, VMs, storage
@@ -12,7 +11,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - azure
   - cli
@@ -23,15 +21,11 @@ examples:
   - Use azure cli for this task
   - Help me apply azure cli to my current project
 name_zh: "Azure CLI 管理"
-description_ar: "Azure CLI (`az`) تدير موارد Microsoft Azure من الطرفية. يُستخدم عندما يحتاج المستخدم إلى تسجيل الدخول إلى Azure أو إنشاء مجموعات موارد أو VMs أو حسابات تخزين أو تطبيقات Function أو عناقيد AKS أو شبكات افتراضية أو الاستعلام عن الموارد بـ JMESPath أو برمجة عمليات Azure في CI."
 description_zh: >-
   使用 Azure CLI（az）在终端管理 Azure 资源，包括登录、创建资源组、虚拟机、存储账户、Function 应用、AKS 集群与虚拟网络，并支持 JMESPath 查询和 CI 脚本。
 examples_zh:
   - "用 az 命令创建一台开放 HTTPS 端口的 Web 虚拟机"
   - "帮我写个 Azure CLI 脚本查询所有资源组里的虚拟机状态"
-examples_ar:
-  - "استخدم Azure CLI لهذه المهمة"
-  - "ساعدني في تطبيق Azure CLI على مشروعي الحالي"
 ---
 
 # Azure CLI

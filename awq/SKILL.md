@@ -1,6 +1,5 @@
 ---
 name: awq-quantization
-name_ar: "التكميم AWQ"
 description: >-
   Activation-aware weight quantization for 4-bit LLM compression with 3x speedup
   and minimal accuracy loss. Use when deploying large models (7B-70B) on limited
@@ -13,7 +12,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - optimization
   - awq
@@ -25,15 +23,11 @@ examples:
   - Use awq quantization for this task
   - Help me apply awq quantization to my current project
 name_zh: "AWQ 4 位量化"
-description_ar: "تكميم الأوزان الواعي بالتنشيط لضغط LLM إلى 4 بت بسرعة 3x وخسارة دقة ضئيلة. يُستخدم عند نشر نماذج كبيرة (7B-70B) على ذاكرة GPU محدودة، أو عندما تحتاج إلى استدلال أسرع من GPTQ مع الحفاظ على دقة أفضل، أو للنماذج المضبوطة بالتعليمات والمتعددة الوسائط. فائز بجائزة أفضل ورقة في MLSys 2024."
 description_zh: >-
   激活感知权重量化方法，可在几乎不损失精度的前提下将大语言模型压缩到 4 位并提升约 3 倍推理速度，适合显存受限的 7B 到 70B 模型部署。
 examples_zh:
   - "帮我把这个 13B 模型用 AWQ 量化成 4 位，部署到 24G 显存的卡上"
   - "用 vLLM 加载 AWQ 量化模型时应该选哪个 kernel 后端"
-examples_ar:
-  - "استخدم التكميم AWQ لهذه المهمة"
-  - "ساعدني في تطبيق التكميم AWQ على مشروعي الحالي"
 ---
 
 # AWQ (Activation-aware Weight Quantization)

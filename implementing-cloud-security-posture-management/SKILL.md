@@ -1,6 +1,5 @@
 ---
 name: "implementing-cloud-security-posture-management"
-name_ar: "تنفيذ إدارة الوضع الأمني السحابي"
 description: >-
   'Continuously monitor multi-cloud environments (AWS, Azure, GCP) for misconfigurations, compliance violations, and security risks using Prowler, ScoutSuite, AWS Security Hub, Microsoft Defender for Cloud, and GCP Security Command Center. Use for cross-cloud posture monitoring, CIS/SOC 2/PCI DSS compliance, or drift-detection workflows; not for runtime workload protection or application security testing. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - cloud
   - security
@@ -19,14 +17,10 @@ examples:
   - Use implementing cloud security posture management for this task
   - Help me apply implementing cloud security posture management to my current project
 name_zh: "云安全态势管理"
-description_ar: "يراقب باستمرار البيئات متعددة السحابات (AWS وAzure وGCP) بحثاً عن سوء الإعدادات ومخالفات الامتثال والمخاطر الأمنية باستخدام Prowler وScoutSuite وAWS Security Hub وMicrosoft Defender for Cloud وGCP Security Command Center. استخدمه لمراقبة الوضع عبر السحابات أو امتثال CIS/SOC 2/PCI DSS أو سير عمل كشف الانحراف؛ وليس لحماية الأحمال أثناء التشغيل أو اختبار أمن التطبيقات."
 description_zh: "用 Prowler、ScoutSuite、AWS Security Hub 和 Microsoft Defender for Cloud 等持续监控多云环境的配置错误、合规违规与配置漂移，按 CIS、SOC 2、PCI DSS 基线核查。"
 examples_zh:
   - "用 Prowler 给三个云账号做一次 CIS 基线检查并汇总配置错误"
   - "怎么持续监控 AWS 和 Azure 的资源变更，发现偏离合规基线的漂移？"
-examples_ar:
-  - "استخدم تنفيذ إدارة الوضع الأمني السحابي لهذه المهمة"
-  - "ساعدني في تطبيق تنفيذ إدارة الوضع الأمني السحابي على مشروعي الحالي"
 ---
 
 # Implementing Cloud Security Posture Management

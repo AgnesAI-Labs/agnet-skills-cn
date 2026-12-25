@@ -1,6 +1,5 @@
 ---
 name: "epsl-submission"
-name_ar: "تقديم EPSL"
 description: >-
   Use when running the final pre-submission preflight for Earth and Planetary Science Letters (EPSL) via Editorial Manager — letters-format length check, title page and highlights, declarations (competing interests, authorship, AI use), data-availability statement with repository DOIs, and figure/table file compliance. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - epsl
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use epsl submission for this task
   - Help me apply epsl submission to my current project
 name_zh: "《Earth and Planetary Science Letters》投稿检查"
-description_ar: "استخدمها عند إجراء الفحص النهائي قبل تقديم Earth and Planetary Science Letters (EPSL) عبر Editorial Manager — فحص طول صيغة الرسائل، وصفحة العنوان وأبرز النقاط، والإقرارات (المصالح المتنافسة، والتأليف، واستخدام AI)، وبيان توافر البيانات بمعرّفات المستودع، والامتثال لملفات الأشكال/الجداول. فحوص نهائية؛ ولا تصوغ المحتوى."
 description_zh: "通过 Editorial Manager 向 Earth and Planetary Science Letters 投稿前的最终核查：Letters 篇幅与约 6,500 词正文上限、标题页和研究亮点、利益冲突与 AI 使用等声明、带仓库 DOI 的数据可用性声明，以及图表文件合规。"
 examples_zh:
   - "明天要在 Editorial Manager 投 EPSL 了，帮我把篇幅、声明和数据可用性声明全查一遍"
   - "帮我检查这篇 Earth and Planetary Science Letters 稿件有没有超 Letters 字数上限或漏声明"
-examples_ar:
-  - "استخدم تقديم EPSL لهذه المهمة"
-  - "ساعدني في تطبيق تقديم EPSL على مشروعي الحالي"
 ---
 
 # Submission Preflight (epsl-submission)

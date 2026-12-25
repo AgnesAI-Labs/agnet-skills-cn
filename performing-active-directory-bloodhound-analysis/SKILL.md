@@ -1,6 +1,5 @@
 ---
 name: "performing-active-directory-bloodhound-analysis"
-name_ar: "تحليل Active Directory بـ BloodHound"
 description: >-
   Use BloodHound and SharpHound (or AzureHound) to enumerate Active Directory relationships and graph attack paths from a compromised user to Domain Admin. Use when performing AD red-team reconnaissance, mapping privilege-escalation chains from group memberships, ACLs, and trusts, or auditing AD for exploitable misconfigurations.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - active
   - directory
@@ -19,14 +17,10 @@ examples:
   - Use performing active directory bloodhound analysis for this task
   - Help me apply performing active directory bloodhound analysis to my current project
 name_zh: "BloodHound 域内提权链分析"
-description_ar: "استخدم BloodHound وSharpHound (أو AzureHound) لتعداد علاقات Active Directory ومسارات الهجوم البيانية من مستخدم مخترق إلى Domain Admin. استخدمه عند إجراء استطلاع فريق أحمر لـ AD، أو رسم سلاسل تصعيد الصلاحيات من عضويات المجموعات وACLs والثقات، أو تدقيق AD لاكتشاف إعدادات خاطئة قابلة للاستغلال."
 description_zh: "用 BloodHound 和 SharpHound（或 AzureHound）枚举 Active Directory 的对象关系，基于组成员、ACL 滥用和信任链绘制从普通域用户到 Domain Admin 的攻击路径，用于 AD 红队侦察和可被利用配置审计。"
 examples_zh:
   - "用 SharpHound 采集域数据后导入 BloodHound，找从普通域用户到 Domain Admin 的路径"
   - "审计我们 AD 里哪些 ACL 和组嵌套能被利用来做权限提升"
-examples_ar:
-  - "استخدم تحليل Active Directory بـ BloodHound لهذه المهمة"
-  - "ساعدني في تطبيق تحليل Active Directory بـ BloodHound على مشروعي الحالي"
 ---
 
 # Performing Active Directory BloodHound Analysis

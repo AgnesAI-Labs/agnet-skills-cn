@@ -1,6 +1,5 @@
 ---
 name: team-chemistry-evaluator
-name_ar: "مقيّم كيمياء الفريق"
 description: >-
   Analyze roster fit and personality dynamics. Leadership assessment, role
   clarity, locker room culture, trade/signing impact.
@@ -10,7 +9,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - team
   - chemistry
@@ -19,15 +17,11 @@ examples:
   - Use team chemistry evaluator for this task
   - Help me apply team chemistry evaluator to my current project
 name_zh: "球队化学反应评估"
-description_ar: "حلّل ملاءمة القائمة وديناميكيات الشخصيات. تقييم القيادة، ووضوح الأدوار، وثقافة غرفة تبديل الملابس، وأثر التبادل/التعاقد."
 description_zh: >-
   分析球队阵容契合度与性格动态，包括领导力结构、角色清晰度、更衣室文化和交易签约对团队化学反应的潜在影响。
 examples_zh:
   - "评估这笔交易会不会破坏球队现有的更衣室氛围"
   - "分析这套新阵容的角色分配和球权平衡问题"
-examples_ar:
-  - "استخدم مقيّم كيمياء الفريق لهذه المهمة"
-  - "ساعدني في تطبيق مقيّم كيمياء الفريق على مشروعي الحالي"
 ---
 
 # Team Chemistry Evaluator

@@ -1,6 +1,5 @@
 ---
 name: cursor-ai
-name_ar: "Cursor"
 description: >-
   Build software with Cursor, the AI-powered code editor. Use when a user asks
   to configure Cursor rules, write project rules (.cursor/rules, AGENTS.md), use
@@ -12,7 +11,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - ai-coding
   - ide
@@ -23,15 +21,11 @@ examples:
   - Use cursor ai for this task
   - Help me apply cursor ai to my current project
 name_zh: "Cursor AI 编码"
-description_ar: "ابنِ برمجيات باستخدام Cursor، محرر الكود المدعوم بالذكاء الاصطناعي. استخدمه عندما يطلب مستخدم تكوين قواعد Cursor، أو كتابة قواعد مشروع (.cursor/rules، AGENTS.md)، أو استخدام Agent (سابقاً Composer) لتعديلات متعددة الملفات، أو دمج خوادم MCP، أو تحسين تدفقات البرمجة المدعومة بالذكاء الاصطناعي."
 description_zh: >-
   围绕 AI 代码编辑器 Cursor 配置仓库级规则（.cursor/rules、AGENTS.md）、MCP 服务器，并用 Agent 模式完成多文件修改与 AI 辅助编码工作流优化。
 examples_zh:
   - "给这个仓库写一份 Cursor 规则文件，规定 API 路由的代码风格"
   - "在 .cursor/mcp.json 里配置一个 MCP 服务器，并说明怎么让 Agent 批量改文件"
-examples_ar:
-  - "استخدم Cursor لهذه المهمة"
-  - "ساعدني في تطبيق Cursor على مشروعي الحالي"
 ---
 
 # Cursor — AI-First Code Editor

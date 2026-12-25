@@ -1,6 +1,5 @@
 ---
 name: "jel-revision"
-name_ar: "المراجعة — JEL"
 description: >-
   Use when responding to editor and referee feedback on a Journal of Economic Literature (JEL) survey — coverage gaps, balance complaints, framework/structure asks, and accessibility. Drafts the response letter and revision plan; it does not run the submission preflight (jel-submission) or redesign the spine from scratch (jel-organizing-framework).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jel
   - revision
@@ -17,14 +15,10 @@ examples:
   - Use jel revision for this task
   - Help me apply jel revision to my current project
 name_zh: "《Journal of Economic Literature》修回策略"
-description_ar: "استخدمها عند الرد على ملاحظات المحرر والمحكمين حول مسح Journal of Economic Literature (JEL) — ثغرات التغطية، وشكاوى التوازن، ومطالب الإطار/البنية، وإمكانية الوصول. تصوغ خطاب الرد وخطة المراجعة؛ ولا تجري فحص التقديم (jel-submission) ولا تعيد تصميم العمود الفقري من الصفر (jel-organizing-framework)."
 description_zh: "回应《Journal of Economic Literature》编辑与审稿人对综述的反馈：补上缺失文献、化解平衡性投诉、调整框架结构并提升可读性，分类型起草逐条回复信与修改计划。"
 examples_zh:
   - "JEL 综述的审稿意见说漏了重要文献，帮我规划怎么补进框架并写回复"
   - "编辑要求调整综述结构和篇幅，帮我起草回复信和修改清单"
-examples_ar:
-  - "استخدم المراجعة — JEL لهذه المهمة"
-  - "ساعدني في تطبيق المراجعة — JEL على مشروعي الحالي"
 ---
 
 # Revision & Response for a Survey (jel-revision)

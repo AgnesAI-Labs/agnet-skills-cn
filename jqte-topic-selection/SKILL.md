@@ -1,6 +1,5 @@
 ---
 name: "jqte-topic-selection"
-name_ar: "اختيار الموضوع في JQTE"
 description: >-
   Use to sharpen a topic for 《数量经济技术经济研究》 (JQTE) — turning a vague empirical idea into a measurement / forecasting / method-application question with a clear quantitative object, a method-side novelty, and value for China's planning or technology decisions. Use before drafting, when the contribution shape is still fuzzy.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jqte
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use jqte topic selection for this task
   - Help me apply jqte topic selection to my current project
 name_zh: "《数量经济技术经济研究》选题"
-description_ar: "استخدم هذه المهارة لصقل موضوع لمجلة 《数量经济技术经济研究》 (JQTE) — تحويل فكرة تجريبية غامضة إلى سؤال قياس أو تنبؤ أو تطبيق طريقة بموضوع كمي واضح، وجِدّة من جهة الطريقة، وقيمة لقرارات التخطيط أو التقنية في الصين. استخدمها قبل الصياغة، عندما لا يزال شكل المساهمة غامضاً."
 description_zh: "打磨《数量经济技术经济研究》的选题：把泛泛的实证想法收成有明确量化对象、方法侧新意且服务中国规划或技术决策的测度、预测或方法应用题目。适合尚未动笔、贡献形态还模糊时使用。"
 examples_zh:
   - "我有个模糊的实证想法，帮我把核心对象收成可量化的测度命题"
   - "这个选题落在本刊数量经济还是技术经济主线上？方法新意够不够"
-examples_ar:
-  - "استخدم اختيار الموضوع في JQTE لهذه المهمة"
-  - "ساعدني في تطبيق اختيار الموضوع في JQTE على مشروعي الحالي"
 ---
 
 # 选题（jqte-topic-selection）

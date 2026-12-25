@@ -1,6 +1,5 @@
 ---
 name: microsoft-teams
-name_ar: "Microsoft Teams"
 description: >-
   Build bots, automate workflows, and manage Microsoft Teams programmatically
   via Microsoft Graph API. Use when someone asks to "build a Teams bot",
@@ -15,7 +14,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - microsoft-teams
   - graph-api
@@ -26,15 +24,11 @@ examples:
   - Use microsoft teams for this task
   - Help me apply microsoft teams to my current project
 name_zh: "Microsoft Teams 集成"
-description_ar: "ابنِ روبوتات وأتمت سير العمل وأدر Microsoft Teams برمجيًا عبر Microsoft Graph API. استخدمه عندما يطلب شخص «إنشاء روبوت Teams» أو «أتمتة رسائل Teams» أو «إنشاء قنوات Teams» أو «التكامل مع Teams» أو «webhook Teams» أو «إرسال إشعارات Teams» أو «إدارة اجتماعات Teams» أو «تطوير تطبيقات Teams». يغطي webhooks سير العمل (بديل موصلات Office 365 المتوقفة) وGraph API للقنوات والاجتماعات والروبوتات عبر Teams SDK."
 description_zh: >-
   通过 Microsoft Graph API 和 Teams SDK 构建机器人、自动化工作流和消息通知，管理 Teams 频道与会议，涵盖 Workflows Webhook 等最新集成方式。
 examples_zh:
   - "在 Teams 里建一个部署通知机器人，通过 Workflows Webhook 推送到 DevOps 频道"
   - "用 Graph API 自动创建团队频道并安排会议"
-examples_ar:
-  - "استخدم Microsoft Teams لهذه المهمة"
-  - "ساعدني في تطبيق Microsoft Teams على مشروعي الحالي"
 ---
 
 # Microsoft Teams

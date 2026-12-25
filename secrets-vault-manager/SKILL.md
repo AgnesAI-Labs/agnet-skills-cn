@@ -1,6 +1,5 @@
 ---
 name: secrets-vault-manager
-name_ar: "مدير الخزائن والأسرار"
 description: >-
   Use when setting up HashiCorp Vault, AWS Secrets Manager, Azure Key Vault or
   GCP Secret Manager, rotating secrets or auditing secret access. Generates
@@ -12,7 +11,6 @@ license: MIT
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - secrets
   - vault
@@ -21,15 +19,11 @@ examples:
   - Use secrets vault manager for this task
   - Help me apply secrets vault manager to my current project
 name_zh: "Vault 密钥库管理"
-description_ar: "يُستخدم عند إعداد HashiCorp Vault أو AWS Secrets Manager أو Azure Key Vault أو GCP Secret Manager أو تدوير الأسرار أو تدقيق الوصول إليها. يولّد الإعدادات باستخدام vault_config_generator.py ويخطط للتدوير باستخدام rotation_planner.py ويحلل سجلات التدقيق."
 description_zh: >-
   面向生产环境的密钥基础设施管理，覆盖 HashiCorp Vault 集群搭建、认证方式与策略设计、云原生密钥存储集成、自动轮换、动态密钥和审计日志分析。
 examples_zh:
   - "帮我设计一套 Vault 策略，让不同服务只能读取自己路径下的数据库凭据"
   - "规划数据库凭据的双账号轮换流程，并生成配置和审计方案"
-examples_ar:
-  - "استخدم مدير الخزائن والأسرار لهذه المهمة"
-  - "ساعدني في تطبيق مدير الخزائن والأسرار على مشروعي الحالي"
 ---
 
 # Secrets Vault Manager

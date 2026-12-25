@@ -1,6 +1,5 @@
 ---
 name: "cikm-experiments"
-name_ar: "تجارب CIKM"
 description: >-
   Use when designing or auditing the empirical program of a CIKM paper — matching evidence to the claim's lanes across retrieval, mining, and knowledge-management evaluation cultures, choosing datasets and baselines that survive a blended panel, isolating the boundary mechanism, and meeting applied-track deployment-evidence bars.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cikm
   - experiments
@@ -17,14 +15,10 @@ examples:
   - Use cikm experiments for this task
   - Help me apply cikm experiments to my current project
 name_zh: "CIKM 实验设计"
-description_ar: "تُستخدم عند تصميم أو تدقيق البرنامج التجريبي لورقة CIKM — مطابقة الأدلة لادعاءاتها عبر ثقافات تقييم الاسترجاع والتنقيب وإدارة المعرفة، واختيار مجموعات بيانات وخطوط أساس تصمد أمام لجنة مختلطة، وعزل آلية الحدود، وتلبية معايير أدلة النشر لمسار التطبيقات."
 description_zh: "为 CIKM 论文设计或审查实证方案，覆盖检索、数据挖掘和知识管理三套评审文化的评估标准，选择能通过混合评审组的基线和数据集，隔离边界机制并满足 applied track 的落地证据要求。"
 examples_zh:
   - "帮我按 CIKM 检索与数据挖掘两个评审口径检查实验部分的基线和显著性检验"
   - "我的 CIKM applied track 论文缺少部署证据，帮我设计实验补足"
-examples_ar:
-  - "استخدم تجارب CIKM لهذه المهمة"
-  - "ساعدني في تطبيق تجارب CIKM على مشروعي الحالي"
 ---
 
 # CIKM Experiments

@@ -1,23 +1,17 @@
 ---
 name: systematic-debugging
-name_ar: "التصحيح المنهجي"
 name_zh: "系统化调试"
-description_ar: "استخدمه عند مواجهة أي خطأ أو فشل اختبار أو سلوك غير متوقع، قبل اقتراح الإصلاحات."
 description: Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes
 description_zh: "遇到任何 bug、测试失败或意外行为时、在提出修复之前使用的系统化调试方法：核心原则是先找根因，只修症状即失败。任何调试场景的纪律要求。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Find the root cause before fixing"
   - "Debug this flaky test systematically"
 examples_zh:
   - "先找根因再动手修"
   - "系统化地排查这个抖动测试"
-examples_ar:
-  - "اعثر على السبب الجذري قبل الإصلاح"
-  - "صحّح هذا الاختبار المتذبذب بشكل منهجي"
 author: Jesse Vincent
 version: 1.0.0
 tags:

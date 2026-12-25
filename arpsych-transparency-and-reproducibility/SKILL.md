@@ -1,6 +1,5 @@
 ---
 name: "arpsych-transparency-and-reproducibility"
-name_ar: "الشفافية وإعادة الإنتاج في ARPsych"
 description: >-
   Use when documenting the literature search and making any embedded meta-analysis reproducible for an Annual Review of Psychology (ARPsych) review. Covers search transparency, meta-analytic rigor, and open materials; it does not run the narrative search (arpsych-literature-synthesis) or design exhibits (arpsych-tables-figures).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - arpsych
   - transparency
@@ -18,14 +16,10 @@ examples:
   - Use arpsych transparency and reproducibility for this task
   - Help me apply arpsych transparency and reproducibility to my current project
 name_zh: "《Annual Review of Psychology》透明度与可复现性"
-description_ar: "يُستخدم عند توثيق البحث الأدبي وجعل أي تحليل تلوي مضمّن قابلًا لإعادة الإنتاج لمراجعة Annual Review of Psychology (ARPsych). يغطي شفافية البحث ودقة التحليل التلوي والمواد المفتوحة؛ ولا يجري البحث السردي (arpsych-literature-synthesis) أو يصمم المعروضات (arpsych-tables-figures)."
 description_zh: "为《Annual Review of Psychology》综述记录文献检索与筛选过程，并让其中嵌入的元分析可复现：包括检索透明、元分析严谨性以及需要公开存放的检索日志、编码表和效应量数据。"
 examples_zh:
   - "心理学年度评论的综述要报告系统检索，帮我写一份可复现的检索说明"
   - "我的心理学年度评论里嵌了元分析，需要公开哪些数据和代码才算透明？"
-examples_ar:
-  - "استخدم الشفافية وإعادة الإنتاج في ARPsych لهذه المهمة"
-  - "ساعدني في تطبيق الشفافية وإعادة الإنتاج في ARPsych على مشروعي الحالي"
 ---
 
 # Transparency & Reproducibility (arpsych-transparency-and-reproducibility)

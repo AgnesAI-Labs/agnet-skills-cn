@@ -1,6 +1,5 @@
 ---
 name: ci-cd-pipeline-builder
-name_ar: "باني خطوط CI/CD"
 description: >-
   Generate a CI/CD workflow for a repo from its detected stack: lint, test,
   build, deploy. Load whenever the user says the repo has no CI, wants tests run
@@ -11,7 +10,6 @@ license: MIT
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 tags:
   - ci
   - cd
@@ -21,15 +19,11 @@ examples:
   - Use ci cd pipeline builder for this task
   - Help me apply ci cd pipeline builder to my current project
 name_zh: "CI/CD 流水线生成"
-description_ar: "توليد سير عمل CI/CD لمستودع من حزمته المكتشفة: lint، اختبار، بناء، نشر. حمّله كلما قال المستخدم إن المستودع بلا CI، أو يريد تشغيل الاختبارات عند الدفع، أو يحتاج YAML لخط أنابيب."
 description_zh: >-
   根据仓库检测到的技术栈自动生成包含 lint、测试、构建和部署的 CI/CD 工作流，支持 GitHub Actions 和 GitLab CI。
 examples_zh:
   - "这个仓库还没有 CI，帮我按项目技术栈生成一条测试加部署的 GitHub Actions 流水线"
   - "给现有仓库生成一份带缓存和矩阵测试的 GitLab CI 配置"
-examples_ar:
-  - "استخدم باني خطوط CI/CD لهذه المهمة"
-  - "ساعدني في تطبيق باني خطوط CI/CD على مشروعي الحالي"
 ---
 
 # CI/CD Pipeline Builder

@@ -1,6 +1,5 @@
 ---
 name: "securing-serverless-functions"
-name_ar: "تأمين الدوال بدون خادم"
 description: >-
   'Hardens serverless compute platforms (AWS Lambda, Azure Functions, Google Cloud Functions): least-privilege IAM roles, dependency vulnerability scanning, secrets management integration, input validation, function URL authentication, and runtime monitoring. Use when deploying serverless functions with sensitive access, auditing for overly permissive roles, or adding functions to a DevSecOps pipeline. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - serverless
   - functions
@@ -17,14 +15,10 @@ examples:
   - Use securing serverless functions for this task
   - Help me apply securing serverless functions to my current project
 name_zh: "无服务器函数安全加固"
-description_ar: "يقوي منصات الحوسبة بدون خادم (AWS Lambda، Azure Functions، Google Cloud Functions): أدوار IAM بأقل امتياز، وفحص ثغرات التبعيات، وتكامل إدارة الأسرار، والتحقق من المدخلات، ومصادقة Function URL، ومراقبة التشغيل. يُستخدم عند نشر دوال بدون خادم بوصول حساس، أو تدقيق أدوار شديدة السماح، أو إضافة دوال إلى خط DevSecOps."
 description_zh: "加固 AWS Lambda、Azure Functions 和 Google Cloud Functions：最小权限 IAM 角色、依赖漏洞扫描、集成密钥管理服务、输入校验、函数 URL 认证和运行时监控，适用于部署和 DevSecOps 审计。"
 examples_zh:
   - "帮我把这个带敏感权限的 Lambda 函数改成最小权限并接入 Secrets Manager"
   - "审计我们的 Azure Functions，看看有没有硬编码密钥或过宽的角色"
-examples_ar:
-  - "استخدم تأمين الدوال بدون خادم لهذه المهمة"
-  - "ساعدني في تطبيق تأمين الدوال بدون خادم على مشروعي الحالي"
 ---
 
 # Securing Serverless Functions

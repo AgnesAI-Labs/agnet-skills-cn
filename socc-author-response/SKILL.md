@@ -1,6 +1,5 @@
 ---
 name: "socc-author-response"
-name_ar: "رد المؤلفين في SoCC"
 description: >-
   Use when drafting an ACM SoCC author response (rebuttal) during a round's response window, covering the single written turn, answering both the systems and the data/measurement reviewer, supplying the tail-latency and cost numbers reviewers ask for, staying within dual anonymity, and the fact that SoCC has no Major-Revision round to fall back on.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - socc
   - author
@@ -18,14 +16,10 @@ examples:
   - Use socc author response for this task
   - Help me apply socc author response to my current project
 name_zh: "ACM SoCC 作者答复"
-description_ar: "استخدمه عند صياغة رد مؤلفي ACM SoCC (rebuttal) خلال نافذة الرد في الجولة، ويغطي الجولة المكتوبة الواحدة، والرد على المحكّمين في الأنظمة والبيانات/القياس معًا، وتقديم أرقام زمن التأخير الذيل والتكلفة التي يطلبها المحكّمون، والبقاء ضمن إخفاء الهوية المزدوج، وحقيقة أن SoCC لا تملك جولة Major-Revision يمكن الرجوع إليها."
 description_zh: "在 SoCC 的单一书面作者答复窗口内起草审稿回复：同时回应来自 SIGOPS 的系统审稿人和 SIGMOD 的数据与测量审稿人，补上他们追问的尾延迟与成本数字，遵守双匿名且注意 SoCC 没有大修轮次可挽回。"
 examples_zh:
   - "SoCC 审稿意见出来了，帮我写 rebuttal 回应系统和测量两类审稿人"
   - "审稿人要尾延迟和成本数据，SoCC 作者答复里该怎么给才不超规则"
-examples_ar:
-  - "استخدم رد المؤلفين في SoCC لهذه المهمة"
-  - "ساعدني في تطبيق رد المؤلفين في SoCC على مشروعي الحالي"
 ---
 
 # SoCC Author Response

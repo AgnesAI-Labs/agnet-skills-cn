@@ -1,6 +1,5 @@
 ---
 name: relion
-name_ar: "RELION"
 description: >-
   Validates and executes RELION single-particle cryo-EM refinement and half-map
   postprocessing. Supports STAR optics/acquisition checks, particle-stack
@@ -12,22 +11,17 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - relion
 examples:
   - Use relion for this task
   - Help me apply relion to my current project
 name_zh: "RELION 冷冻电镜"
-description_ar: "يتحقق من تنقية cryo-EM أحادية الجسيمات ومعالجة نصف الخريطة اللاحقة في RELION ويشغلها. يدعم فحوصات بصريات/اكتساب STAR، واتساق كومة الجسيمات، ومجموعات أنصاف المعيار الذهبي، والتحقق من القناع الناعم، والتشخيص بارتباط الغلاف الكروي فورييه، وإرشادات إعادة التشغيل."
 description_zh: >-
   验证并执行 RELION 单颗粒冷冻电镜精修和 half-map 后处理，包括 STAR 光学与采集检查、颗粒栈一致性、金标准 half set、软掩膜验证和 FSC 诊断。
 examples_zh:
   - "检查这个 RELION 项目的 STAR 采集参数和颗粒栈是否一致"
   - "帮我对金标准 half-map 做软掩膜后处理并检查 FSC 曲线"
-examples_ar:
-  - "استخدم RELION لهذه المهمة"
-  - "ساعدني في تطبيق RELION على مشروعي الحالي"
 ---
 
 # RELION single-particle refinement

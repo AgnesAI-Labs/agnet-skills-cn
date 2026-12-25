@@ -1,6 +1,5 @@
 ---
 name: "the-lancet-respiratory-medicine"
-name_ar: "مجلة The Lancet Respiratory Medicine"
 description: >-
   Use when targeting The Lancet Respiratory Medicine or deciding whether a respiratory or critical-care study fits this venue. Encodes the journal's fit, the practice-changing trial and major-cohort evidence bar, reporting-guideline and registration requirements, Lancet specialty house style, official-submission re-check, and desk-reject heuristics. Venue-fit aid only, not clinical advice.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - lancet
   - respiratory
@@ -18,14 +16,10 @@ examples:
   - Use the lancet respiratory medicine for this task
   - Help me apply the lancet respiratory medicine to my current project
 name_zh: "《The Lancet Respiratory Medicine》期刊匹配"
-description_ar: "يُستخدم عند استهداف مجلة The Lancet Respiratory Medicine أو تحديد ما إذا كانت دراسة في أمراض الجهاز التنفسي أو العناية الحرجة تناسب هذه الوجهة. يشفّر ملاءمة المجلة ومعيار الأدلة للتجارب المغيّرة للممارسة والأفواج الكبرى ومتطلبات أدلة الإبلاغ والتسجيل وأسلوب Lancet للتخصصات وإعادة فحص التقديم الرسمي وتقارير الرفض الإداري. أداة لتقييم ملاءمة الوجهة فقط، وليست نصيحة سريرية."
 description_zh: "判断呼吸医学或重症监护稿件是否适合投《The Lancet Respiratory Medicine》：覆盖哮喘、慢阻肺、肺间质与肺血管病、呼吸道感染、睡眠与通气及重症医学，偏好改变实践的试验与大型队列，并核对报告规范与注册。"
 examples_zh:
   - "这篇重症肺炎的大型队列研究适合投 The Lancet Respiratory Medicine 吗"
   - "按《柳叶刀呼吸医学》的报告规范和试验证据标准帮我评估这篇哮喘研究"
-examples_ar:
-  - "استخدم مجلة The Lancet Respiratory Medicine لهذه المهمة"
-  - "ساعدني في تطبيق مجلة The Lancet Respiratory Medicine على مشروعي الحالي"
 ---
 
 # The Lancet Respiratory Medicine (the-lancet-respiratory-medicine)

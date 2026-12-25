@@ -1,6 +1,5 @@
 ---
 name: markdown-new
-name_ar: "تحويل الروابط إلى Markdown"
 description: >-
   Convert any public URL into clean, LLM-ready Markdown using the markdown.new
   service. Use for content extraction, RAG ingestion, article summarization,
@@ -11,7 +10,6 @@ license: Apache-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 tags:
   - markdown
   - web-scraping
@@ -22,15 +20,11 @@ examples:
   - Use markdown new for this task
   - Help me apply markdown new to my current project
 name_zh: "网页转 Markdown"
-description_ar: "حوّل أي عنوان URL عام إلى Markdown نظيف جاهز لنماذج LLMs باستخدام خدمة markdown.new. استخدمه لاستخراج المحتوى وإدخاله في RAG وتلخيص المقالات والبحث والأرشفة وقراءة الويب الموفرة للرموز."
 description_zh: >-
   借助 markdown.new 服务把任意公开 URL 转成干净的、适合 LLM 使用的 Markdown，去除导航和广告，用于内容提取、RAG 摄入、文章摘要和网页归档。
 examples_zh:
   - "用 markdown.new 把这个网页转成 Markdown 再帮我总结"
   - "批量把这几个文章链接转成干净文本做 RAG 入库"
-examples_ar:
-  - "استخدم تحويل الروابط إلى Markdown لهذه المهمة"
-  - "ساعدني في تطبيق تحويل الروابط إلى Markdown على مشروعي الحالي"
 ---
 
 # markdown-new

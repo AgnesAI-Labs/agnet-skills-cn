@@ -1,6 +1,5 @@
 ---
 name: "amr-workflow"
-name_ar: "سير عمل AMR"
 description: >-
   Use when deciding which amr-* sub-skill to invoke next, or when sequencing a theory-building manuscript from theoretical-puzzle framing through developmental-review revision for an Academy of Management Review (AMR) submission. Routes — does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - amr
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use amr workflow for this task
   - Help me apply amr workflow to my current project
 name_zh: "《Academy of Management Review》投稿流程"
-description_ar: "يُستخدم عند تقرير أي مهارة فرعية amr-* تستدعيها تاليًا، أو عند تسلسل مخطوطة بناء نظرية من تأطير اللغز النظري حتى مراجعة تطويرية لتقديم إلى Academy of Management Review (AMR). يوجّه — ولا يستبدل — المهارات المتخصصة."
 description_zh: "AMR 理论稿件写作的总路由，按从理论困惑定位、文献定位、理论构建、逻辑检验到投稿和回复的阶段，告诉你当前该调用哪个 amr-* 子技能。"
 examples_zh:
   - "我准备写一篇投 AMR 的理论文章，从选题到投稿该怎么安排步骤"
   - "AMR 稿件改到一半不知道下一步做什么，帮我选对应的子技能"
-examples_ar:
-  - "استخدم سير عمل AMR لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل AMR على مشروعي الحالي"
 ---
 
 # AMR Theory-Building Workflow (amr-workflow)

@@ -1,6 +1,5 @@
 ---
 name: "jf-literature-positioning"
-name_ar: "تحديد الموقع في الأدبيات — JF"
 description: >-
   Use when the introduction and related-work sections of a The Journal of Finance (JF) manuscript fail to state a crisp marginal contribution against the finance literature. Positions the paper; it does not survey it.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jf
   - literature
@@ -18,14 +16,10 @@ examples:
   - Use jf literature positioning for this task
   - Help me apply jf literature positioning to my current project
 name_zh: "《The Journal of Finance》文献定位"
-description_ar: "استخدمها عندما تفشل المقدمة والأعمال ذات الصلة في مخطوطة The Journal of Finance (JF) في بيان مساهمة حدية واضحة مقابل أدبيات التمويل. تحدد موقع الورقة؛ ولا تجري مسحًا لها."
 description_zh: "在《The Journal of Finance》（JF）稿件的引言和文献部分说不清边际贡献时，帮助把论文真正定位到金融学文献前沿：找出最贴近的 3–5 篇标杆文献，说明本文新增了什么，把文献织进贡献段落而不是罗列成编年清单。适合改写引言或回应“这早已被某篇论文做过”的质疑。"
 examples_zh:
   - "帮我改写引言，让编辑一眼看出本文相对最接近的那几篇金融学论文新增了什么"
   - "审稿人说我的贡献在 Sharpe (1964) 之后只是增量，我该怎么重新定位文献部分？"
-examples_ar:
-  - "استخدم تحديد الموقع في الأدبيات — JF لهذه المهمة"
-  - "ساعدني في تطبيق تحديد الموقع في الأدبيات — JF على مشروعي الحالي"
 ---
 
 # Literature Positioning & Contribution (jf-literature-positioning)

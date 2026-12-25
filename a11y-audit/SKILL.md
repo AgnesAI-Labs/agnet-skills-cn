@@ -1,6 +1,5 @@
 ---
 name: a11y-audit
-name_ar: "تدقيق إمكانية الوصول"
 description: >-
   Use for any accessibility audit or a11y fix (WCAG 2.2 A/AA, color contrast,
   compliance report, CI check) in React, Next.js, Vue, Angular, Svelte or HTML.
@@ -12,7 +11,6 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - a11y
   - audit
@@ -20,15 +18,11 @@ examples:
   - Use a11y audit for this task
   - Help me apply a11y audit to my current project
 name_zh: "无障碍扫描修复"
-description_ar: "يُستخدم لأي تدقيق لإمكانية الوصول أو إصلاح a11y (WCAG 2.2 A/AA، تباين الألوان، تقرير امتثال، فحص CI) في React أو Next.js أو Vue أو Angular أو Svelte أو HTML. يفحص باستخدام a11y_scanner.py ويتحقق من التباين بـ contrast_checker.py، ثم يصلح ويعيد التحقق."
 description_zh: >-
   面向 React、Next.js、Vue、Angular、Svelte 和 HTML 项目的 WCAG 2.2 A/AA 无障碍审计与修复，按扫描、修复、验证三阶段流程定位问题，给出对应框架的修改前后代码，并生成合规报告。
 examples_zh:
   - "扫描这个 React 项目里的无障碍问题，按严重程度列出来并给出修复代码"
   - "检查我们页面的颜色对比度是否满足 WCAG AA，并生成一份合规报告"
-examples_ar:
-  - "استخدم تدقيق إمكانية الوصول لهذه المهمة"
-  - "ساعدني في تطبيق تدقيق إمكانية الوصول على مشروعي الحالي"
 ---
 
 # Accessibility Audit

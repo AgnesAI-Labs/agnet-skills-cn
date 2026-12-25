@@ -1,6 +1,5 @@
 ---
 name: "worlddev-workflow"
-name_ar: "سير عمل World Development"
 description: >-
   Use when deciding which worlddev-* sub-skill to invoke next, or when sequencing manuscript work from topic through rebuttal for a World Development (WD) submission. Routes — it does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - worlddev
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use worlddev workflow for this task
   - Help me apply worlddev workflow to my current project
 name_zh: "《World Development》项目流程"
-description_ar: "يُستخدم عند تحديد أي مهارة فرعية worlddev-* يجب استدعاؤها بعد ذلك، أو عند ترتيب عمل المخطوطة من الموضوع حتى الردّ لتقديم إلى World Development (WD). يوجّه — ولا يستبدل — المهارات المتخصصة."
 description_zh: "《World Development》投稿的流程路由入口，根据稿件当前阶段指引应使用哪个 worlddev 子技能，从选题、理论框架、识别、稳健性一路排到投稿与审稿回复。"
 examples_zh:
   - "我刚开始写投 World Development 的稿子，接下来该用哪个 worlddev 技能"
   - "世界发展稿件数据已经跑完，帮我排一下从识别、稳健性到投稿的步骤"
-examples_ar:
-  - "استخدم سير عمل World Development لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل World Development على مشروعي الحالي"
 ---
 
 # World Development Workflow Router (worlddev-workflow)

@@ -5,17 +5,10 @@ description_zh: 撰写方案书与提案
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-description_ar: "أنشئ مقترحات أعمال مقنعة تفوز بالصفقات والشراكات."
-name_ar: "كتابة المقترحات"
-category_name_ar: "إنشاء المحتوى"
 examples_zh:
   - 帮我写一份项目方案书
   - 整理一份给客户的提案
   - 把这段需求写成正式方案
-examples_ar:
-  - "اكتب مقترح مشروع"
-  - "أعدّ مسودة عرض تقديمي للعميل"
-  - "حوّل هذه المتطلبات إلى مقترح رسمي"
 examples:
   - Write a project proposal
   - Draft a client pitch

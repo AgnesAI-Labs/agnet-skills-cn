@@ -1,6 +1,5 @@
 ---
 name: nvm
-name_ar: "nvm"
 description: >-
   nvm (Node Version Manager) is a shell script that installs several Node.js
   versions side by side in your home directory and switches between them per
@@ -16,7 +15,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - nvm
   - nodejs
@@ -27,15 +25,11 @@ examples:
   - Use nvm for this task
   - Help me apply nvm to my current project
 name_zh: "nvm Node 版本管理"
-description_ar: "nvm (مدير إصدارات Node) نص صدفة يثبّت عدة إصدارات Node.js جنبًا إلى جنب في مجلدك الرئيسي ويبدّل بينها لكل جلسة طرفية أو لكل مشروع. استخدم هذه المهارة عندما يطلب المستخدم تثبيت أو ترقية Node.js دون sudo، أو تشغيل مشروع على إصدار Node مختلف، أو تثبيت إصدار بـ `.nvmrc`، أو الانتقال إلى أحدث LTS، أو الاحتفاظ بحزم npm العالمية عند الترقية، أو إصلاح «nvm: command not found» في النصوص وDocker وCI. يعمل على Linux وmacOS وWSL مع bash أو zsh أو أصداف POSIX أخرى؛ وليس لـ Windows الأصلي."
 description_zh: >-
   nvm 通过 shell 脚本在用户目录并排安装多个 Node.js 版本并按会话或项目切换，支持 .nvmrc 锁定版本、升级 LTS 并保留全局 npm 包。
 examples_zh:
   - "打开这个老项目时自动切到 .nvmrc 里指定的 Node 版本。"
   - "把本机的 Node 升到最新 LTS，同时保留之前全局装的 npm 工具。"
-examples_ar:
-  - "استخدم nvm لهذه المهمة"
-  - "ساعدني في تطبيق nvm على مشروعي الحالي"
 ---
 
 # nvm — install and switch Node.js versions per project

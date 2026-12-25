@@ -1,6 +1,5 @@
 ---
 name: "micro-related-work"
-name_ar: "العمل ذو الصلة في MICRO"
 description: >-
   Use when building a MICRO paper's related-work coverage and positioning — sweeping the four-venue architecture literature plus journals and industry disclosures, differentiating by mechanism structure and cost rather than by numbers, obeying MICRO's all-author citation format, and verifying venue attribution via dblp before citing.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - micro
   - related
@@ -18,14 +16,10 @@ examples:
   - Use micro related work for this task
   - Help me apply micro related work to my current project
 name_zh: "MICRO 相关工作"
-description_ar: "استخدمه عند بناء تغطية وتحديد موقع العمل ذي الصلة لورقة MICRO — مسح أدبيات المعمارية للمؤتمرات الأربعة إضافة إلى المجلات وإفصاحات الصناعة، والتمييز ببنية الآلية وكلفتها لا بالأرقام، واتباع صيغة استشهاد MICRO لجميع المؤلفين، والتحقق من نسبة المنصة عبر dblp قبل الاستشهاد."
 description_zh: "构建 MICRO 论文的相关工作，扫过四大体系结构会议及期刊和产业披露，按机制结构与成本而非数字差异做区分，遵守全作者引用格式，并在引用前用 dblp 核对会议归属。"
 examples_zh:
   - "帮我用 dblp 核对 MICRO 相关工作里的会议归属和全作者引用"
   - "我的相关工作在做数字比较，帮我改成按机制结构区分"
-examples_ar:
-  - "استخدم العمل ذو الصلة في MICRO لهذه المهمة"
-  - "ساعدني في تطبيق العمل ذو الصلة في MICRO على مشروعي الحالي"
 ---
 
 # MICRO Related Work

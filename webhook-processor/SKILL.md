@@ -1,6 +1,5 @@
 ---
 name: webhook-processor
-name_ar: "معالج خطافات الويب"
 description: >-
   Build and configure webhook processing systems with retry logic, signature
   verification, and dead letter queues. Use when you need to receive, validate,
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - webhooks
   - retry-logic
@@ -24,15 +22,11 @@ examples:
   - Use webhook processor for this task
   - Help me apply webhook processor to my current project
 name_zh: "Webhook 处理系统"
-description_ar: "بناء وتكوين أنظمة معالجة خطافات الويب (webhooks) مع منطق إعادة المحاولة والتحقق من التوقيع وقوائم الرسائل الميتة. يُستخدم عندما تحتاج إلى استقبال خطافات ويب واردة من مزودي الدفع أو منصات التحكم بالإصدارات أو واجهات API للطرف الثالث والتحقق منها ومعالجتها بشكل موثوق. كلمات التفعيل: webhook، وعنوان URL للاستدعاء الراجع، ومعالج الأحداث، وإعادة المحاولة، والثبات (idempotency)، ومعالجة الحمولة."
 description_zh: >-
   构建可靠的 Webhook 接收与处理系统，包含签名校验、指数退避重试、幂等去重和死信队列，适用于支付平台、代码托管等第三方回调。
 examples_zh:
   - "给支付平台的 Webhook 回调搭一个带重试和死信队列的处理服务"
   - "接收 GitHub push 事件时怎么验签并保证不重复处理"
-examples_ar:
-  - "استخدم معالج خطافات الويب لهذه المهمة"
-  - "ساعدني في تطبيق معالج خطافات الويب على مشروعي الحالي"
 ---
 
 # Webhook Processor

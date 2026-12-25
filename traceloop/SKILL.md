@@ -1,6 +1,5 @@
 ---
 name: traceloop
-name_ar: "Traceloop OpenLLMetry لتتبع LLM"
 description: >-
   Traceloop's OpenLLMetry SDK adds OpenTelemetry tracing to LLM applications: it
   auto-instruments OpenAI, Anthropic, LangChain, LlamaIndex and vector
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - observability
   - opentelemetry
@@ -25,15 +23,11 @@ examples:
   - Use traceloop for this task
   - Help me apply traceloop to my current project
 name_zh: "Traceloop LLM 可观测性"
-description_ar: "Traceloop's OpenLLMetry SDK يضيف تتبع OpenTelemetry إلى تطبيقات LLM: يؤتمت أجهزة OpenAI وAnthropic وLangChain وLlamaIndex وقواعد البيانات المتجهية، ويصدّر الامتدادات (spans) إلى أي خادم OTLP (Grafana Tempo وDatadog وHoneycomb وJaeger وTraceloop Cloud). يُستخدم عندما يطلب أحدهم «تتبع استدعاءات LLM» أو «إضافة قابلية المراقبة إلى تطبيق الذكاء الاصطناعي» أو «OpenLLMetry» أو «Traceloop» أو «مراقبة استخدام الرموز والزمن» أو «إرسال آثار LLM إلى Grafana/Honeycomb/Datadog»."
 description_zh: >-
   Traceloop 的 OpenLLMetry SDK 为 LLM 应用添加 OpenTelemetry 追踪，可自动埋点 OpenAI、Anthropic、LangChain、LlamaIndex 和向量数据库，并把 span 导出到 Grafana Tempo、Datadog、Honeycomb 等 OTLP 后端。
 examples_zh:
   - "用 OpenLLMetry 给本地 RAG 流水线加上追踪，看看每步耗时"
   - "把 LLM 调用的 span 导出到 Honeycomb，但不要记录提示词内容"
-examples_ar:
-  - "استخدم Traceloop OpenLLMetry لتتبع LLM لهذه المهمة"
-  - "ساعدني في تطبيق Traceloop OpenLLMetry لتتبع LLM على مشروعي الحالي"
 ---
 
 # Traceloop (OpenLLMetry)

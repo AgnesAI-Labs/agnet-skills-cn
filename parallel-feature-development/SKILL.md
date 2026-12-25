@@ -1,6 +1,5 @@
 ---
 name: parallel-feature-development
-name_ar: "تطوير الميزات بالتوازي"
 description: >-
   Coordinate parallel feature development with file ownership strategies,
   conflict avoidance rules, and integration patterns for multi-agent
@@ -17,7 +16,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - parallel
   - feature
@@ -26,15 +24,11 @@ examples:
   - Use parallel feature development for this task
   - Help me apply parallel feature development to my current project
 name_zh: "并行功能开发"
-description_ar: "نسّق تطوير الميزات بالتوازي باستراتيجيات ملكية الملفات وقواعد تجنب التعارض وأنماط التكامل للتنفيذ متعدد الوكلاء. استخدم هذه المهارة عند تفكيك ميزة كبيرة إلى مسارات عمل مستقلة، أو عندما يحتاج وكيلان أو أكثر إلى تنفيذ طبقات مختلفة من النظام نفسه في الوقت ذاته، أو عند تثبيت ملكية الملفات لمنع تعارضات الدمج في قاعدة شيفرة مشتركة، أو عند تصميم عقود واجهات ليتمكن المنفذون المتوازون من البناء على APIs بعضهم قبل جهوزها، أو عند تقرير استخدام شرائح رأسية أم طبقات أفقية لميزة متكاملة."
 description_zh: >-
   协调多智能体并行实现功能，按目录、模块或分层划分文件所有权以避免合并冲突，并设计接口契约和集成策略。
 examples_zh:
   - "把这个全栈功能拆成几个并行工作流，并给每个智能体分配文件所有权"
   - "两个智能体要同时实现前后端，帮我设计接口契约和分支管理方式"
-examples_ar:
-  - "استخدم تطوير الميزات بالتوازي لهذه المهمة"
-  - "ساعدني في تطبيق تطوير الميزات بالتوازي على مشروعي الحالي"
 ---
 
 # Parallel Feature Development

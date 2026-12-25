@@ -1,6 +1,5 @@
 ---
 name: "oopsla-reproducibility"
-name_ar: "قابلية تكرار OOPSLA"
 description: >-
   Use when hardening an OOPSLA paper's empirical claims to the SIGPLAN Empirical Evaluation Guidelines — managed-runtime measurement discipline, warmup and variance reporting, corpus and benchmark provenance, environment pinning, and a Data-Availability Statement that the eventual artifact can actually honor.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - oopsla
   - reproducibility
@@ -17,14 +15,10 @@ examples:
   - Use oopsla reproducibility for this task
   - Help me apply oopsla reproducibility to my current project
 name_zh: "OOPSLA 可复现性"
-description_ar: "استخدمه عند تقوية المزاعم التجريبية لورقة OOPSLA وفق إرشادات التقييم التجريبي من SIGPLAN — انضباط القياس في بيئات التشغيل المُدارة، والإبلاغ عن الإحماء والتباين، ومصدر المدونات والمعايير، وتثبيت البيئة، وبيان توفر بيانات يمكن للمادة الأثرية النهائية الوفاء به فعليًا."
 description_zh: "按 SIGPLAN 实证评估指南强化 OOPSLA 论文的实证论断：受管运行时的测量纪律、预热与方差报告、语料和基准来源、环境固定，以及产物能真正兑现的 Data-Availability Statement。两轮制下审稿人可用小修或大修要求严谨性，提前做好比返修省事。"
 examples_zh:
   - "审稿人说我缺少预热和方差报告，按 OOPSLA 的 SIGPLAN 指南我该怎么补？"
   - "帮我检查 OOPSLA 论文的测量方法，确保数据可用性声明能兑现"
-examples_ar:
-  - "استخدم قابلية تكرار OOPSLA لهذه المهمة"
-  - "ساعدني في تطبيق قابلية تكرار OOPSLA على مشروعي الحالي"
 ---
 
 # OOPSLA Reproducibility

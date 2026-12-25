@@ -1,6 +1,5 @@
 ---
 name: rabbitmq
-name_ar: "RabbitMQ"
 description: >-
   RabbitMQ is an open-source message broker: publishers send messages to
   exchanges, which route them into queues that consumers read and acknowledge.
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - rabbitmq
   - messaging
@@ -25,15 +23,11 @@ examples:
   - Use rabbitmq for this task
   - Help me apply rabbitmq to my current project
 name_zh: "RabbitMQ 消息队列"
-description_ar: "RabbitMQ وسيط رسائل مفتوح المصدر: ينشر المنتجون الرسائل إلى المبادلات، التي توجّهها إلى الطوابير التي يقرأها المستهلكون ويؤكدون استلامها. استخدمه عندما تتضمن المهام طوابير المهام، ومعالجة الوظائف الخلفية، والتواصل بين الخدمات، والتوزيع للنشر/الاشتراك، والتوجيه حسب الموضوع، وطوابير الرسائل الميتة، وإعادة المحاولة مع تراجع، والرسائل المؤجلة، وطوابير الأولوية، والطلب-الاستجابة (RPC)، أو التسليم الموثوق مع التأكيدات وتأكيدات الناشر."
 description_zh: >-
   RabbitMQ 消息代理的实践指南，覆盖交换机类型、任务队列、发布订阅、主题路由、死信队列、延迟消息、优先级队列、RPC 以及确认和发布者确认机制。
 examples_zh:
   - "帮我用 RabbitMQ 死信队列设计一个订单超时自动取消的延迟消息方案"
   - "消费者处理失败时需要重试并退避，RabbitMQ 这边该怎么配置"
-examples_ar:
-  - "استخدم RabbitMQ لهذه المهمة"
-  - "ساعدني في تطبيق RabbitMQ على مشروعي الحالي"
 ---
 
 # RabbitMQ

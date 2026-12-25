@@ -1,6 +1,5 @@
 ---
 name: landing-page-optimizer
-name_ar: "محسّن صفحات الهبوط"
 description: >-
   Optimize landing pages for conversions, performance, and SEO. Use when
   improving landing pages, increasing conversions, or optimizing page
@@ -11,7 +10,6 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - landing
   - page
@@ -20,15 +18,11 @@ examples:
   - Use landing page optimizer for this task
   - Help me apply landing page optimizer to my current project
 name_zh: "落地页转化优化"
-description_ar: "حسّن صفحات الهبوط للتحويل والأداء وSEO. استخدم هذه المهارة عند تحسين صفحات الهبوط أو زيادة التحويلات أو تحسين أداء الصفحة."
 description_zh: >-
   从转化率、页面性能和 SEO 三个维度审计并优化落地页，涵盖首屏优化、CTA 设计、图片与 CSS 性能、Core Web Vitals、结构化数据和跟踪配置。
 examples_zh:
   - "帮我审计这个落地页的首屏和转化元素，列出优先改进项"
   - "这个落地页 LCP 太慢，优化图片和 CSS 并检查 SEO 元标签"
-examples_ar:
-  - "استخدم محسّن صفحات الهبوط لهذه المهمة"
-  - "ساعدني في تطبيق محسّن صفحات الهبوط على مشروعي الحالي"
 ---
 
 # Landing Page Optimizer

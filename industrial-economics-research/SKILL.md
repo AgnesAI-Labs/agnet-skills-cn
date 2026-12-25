@@ -1,6 +1,5 @@
 ---
 name: "industrial-economics-research"
-name_ar: "أبحاث الاقتصاد الصناعي"
 description: >-
   Use when targeting 《产业经济研究》(Industrial Economics Research — 江苏省教育厅主管、南京财经大学主办的产业经济专业双月刊, 2002 年创刊, CSSCI) or deciding whether a Chinese industrial-econ manuscript fits this venue. Encodes the journal's fit, framing, abstract/keyword house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - industrial
   - economics
@@ -18,14 +16,10 @@ examples:
   - Use industrial economics research for this task
   - Help me apply industrial economics research to my current project
 name_zh: "《产业经济研究》投稿定位"
-description_ar: "يُستخدم عند استهداف مجلة «أبحاث الاقتصاد الصناعي»(Industrial Economics Research — مجلة مختصة بالاقتصاد الصناعي، تصدر كل شهرين، تديرها إدارة التعليم في مقاطعة Jiangsu وتصدرها جامعة Nanjing University of Finance and Economics، تأسست عام 2002، ومصنّفة CSSCI) أو عند تقرير مدى ملاءمة مخطوطة صينية في الاقتصاد الصناعي لهذه الدورية. يرمّز ملاءمة الدورية وتأطيرها وأسلوب الملخص/الكلمات المفتاحية وإعادة التحقق من الإرسال الرسمي واستراتيجيات الرفض المكتبي."
 description_zh: "为《产业经济研究》投稿做定位与选刊判断：该刊由南京财经大学主办、CSSCI 收录，偏好产业组织、竞争政策、企业创新与数字化转型、产业链绿色转型等实证与政策评估，并提示摘要关键词体例与拒稿风险。"
 examples_zh:
   - "我研究数字经济下制造业企业创新的稿件适合投《产业经济研究》吗？"
   - "帮我把这篇产业政策评估论文改成《产业经济研究》更容易接受的叙事框架"
-examples_ar:
-  - "استخدم أبحاث الاقتصاد الصناعي لهذه المهمة"
-  - "ساعدني في تطبيق أبحاث الاقتصاد الصناعي على مشروعي الحالي"
 ---
 
 # 《产业经济研究》投稿（industrial-economics-research）

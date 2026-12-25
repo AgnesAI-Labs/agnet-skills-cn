@@ -1,6 +1,5 @@
 ---
 name: "jcr-theory-development"
-name_ar: "بناء النظرية — JCR"
 description: >-
   Use when building the conceptual core of a Journal of Consumer Research (JCR) manuscript — the psychological process and hypotheses for an experiments paper, or the interpretive theorization for a Consumer Culture Theory (CCT) paper. Builds the mechanism; it does not run the studies (jcr-methods/jcr-data-analysis).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jcr
   - theory
@@ -18,14 +16,10 @@ examples:
   - Use jcr theory development for this task
   - Help me apply jcr theory development to my current project
 name_zh: "《Journal of Consumer Research》理论构建"
-description_ar: "استخدمها عند بناء النواة المفاهيمية لمخطوطة Journal of Consumer Research (JCR) — العملية النفسية والفرضيات لورقة تجارب، أو التأطير النظري التفسيري لورقة في نظرية ثقافة المستهلك (CCT). تبني الآلية؛ ولا تجري الدراسات (jcr-methods/jcr-data-analysis)."
 description_zh: "为 Journal of Consumer Research 稿件搭建概念核心：实验论文的心理过程与假设，或消费文化理论（CCT）论文的解释性理论化，构建出机制本身。"
 examples_zh:
   - "这篇 JCR 实验论文只有效应没有机制，帮我按 Journal of Consumer Research 的标准把概念核心补起来"
   - "我的 CCT 田野材料怎么提升成 Journal of Consumer Research 要求的解释性理论？"
-examples_ar:
-  - "استخدم بناء النظرية — JCR لهذه المهمة"
-  - "ساعدني في تطبيق بناء النظرية — JCR على مشروعي الحالي"
 ---
 
 # Theory Development (jcr-theory-development)

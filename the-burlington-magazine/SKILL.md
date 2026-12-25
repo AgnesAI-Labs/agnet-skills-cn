@@ -1,6 +1,5 @@
 ---
 name: "the-burlington-magazine"
-name_ar: "مجلة The Burlington Magazine"
 description: >-
   Use when targeting The Burlington Magazine or deciding whether a connoisseurship, attribution, or object-based art-history manuscript fits this venue. Encodes the journal's fit as the leading venue for connoisseurship, attribution, provenance, and museum/exhibition scholarship, the evidentiary bar for object-based claims, primary-source command, house style, image-rights expectations, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - burlington
   - magazine
@@ -17,14 +15,10 @@ examples:
   - Use the burlington magazine for this task
   - Help me apply the burlington magazine to my current project
 name_zh: "《The Burlington Magazine》期刊匹配"
-description_ar: "يُستخدم عند استهداف مجلة The Burlington Magazine أو تحديد ما إذا كانت مخطوطة في التذوق الفني أو النسبة أو تاريخ الفن القائم على القطع تناسب هذه الوجهة. يشفّر ملاءمة المجلة كوجهة رائدة في التذوق والنسبة والنسب (provenance) ودراسات المتاحف والمعارض ومعيار الأدلة للادعاءات القائمة على القطع وإتقان المصادر الأولية وأسلوب المجلة وتوقعات حقوق الصور وإعادة فحص التقديم الرسمي وتقارير الرفض الإداري."
 description_zh: "判断鉴赏学、归属鉴定、流传考据或博物馆展览类艺术史稿件是否适合投《The Burlington Magazine》：该刊重在具体作品或物证的精确考证，评估证据门槛、一手资料掌握、图像版权与桌拒判断。"
 examples_zh:
   - "这篇对一幅油画做作者归属和流传考证的文章适合投 The Burlington Magazine 吗"
   - "帮我按《伯灵顿杂志》的物证导向检查这篇鉴赏学论文的证据和图片版权"
-examples_ar:
-  - "استخدم مجلة The Burlington Magazine لهذه المهمة"
-  - "ساعدني في تطبيق مجلة The Burlington Magazine على مشروعي الحالي"
 ---
 
 # The Burlington Magazine (the-burlington-magazine)

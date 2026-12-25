@@ -1,6 +1,5 @@
 ---
 name: "telnyx-texml-javascript"
-name_ar: "TeXML — JavaScript SDK"
 description: >-
   Build voice applications using TeXML markup language (TwiML-compatible). Manage applications, calls, conferences, recordings, queues, and streams. This skill provides JavaScript SDK examples.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - texml
@@ -18,14 +16,10 @@ examples:
   - Use telnyx texml javascript for this task
   - Help me apply telnyx texml javascript to my current project
 name_zh: "Telnyx TeXML 语音应用（JavaScript）"
-description_ar: "ابنِ تطبيقات صوتية بلغة ترميز TeXML (المتوافقة مع TwiML). أدِر التطبيقات والمكالمات والمؤتمرات والتسجيلات والطوابير والتدفقات. توفّر هذه المهارة أمثلة JavaScript SDK."
 description_zh: "在 Node.js 或 JavaScript 项目中使用 TeXML 构建语音流程，管理语音应用、通话、会议、录音、队列和流资源，兼容 TwiML 写法。"
 examples_zh:
   - "用 JavaScript 和 TeXML 搭一个语音应用的来电流程"
   - "Node.js 里怎么用 TeXML 接口管理会议和流"
-examples_ar:
-  - "استخدم TeXML — JavaScript SDK لهذه المهمة"
-  - "ساعدني في تطبيق TeXML — JavaScript SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

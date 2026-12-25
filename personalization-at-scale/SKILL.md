@@ -1,6 +1,5 @@
 ---
 name: personalization-at-scale
-name_ar: "التخصيص على نطاق واسع"
 description: >-
   Generate unique personalized first lines for hundreds of prospects using
   company news, LinkedIn activity, and mutual connections. Saves 10+ hours of
@@ -12,7 +11,6 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - personalization
   - at
@@ -21,15 +19,11 @@ examples:
   - Use personalization at scale for this task
   - Help me apply personalization at scale to my current project
 name_zh: "批量个性化外联"
-description_ar: "ولّد أسطرًا أولى شخصية فريدة لمئات العملاء المحتملين باستخدام أخبار الشركة ونشاط LinkedIn والاتصالات المشتركة. يوفّر أكثر من 10 ساعات من البحث اليدوي لكل حملة. استخدمه عندما تحتاج إلى تواصل شخصي بكميات كبيرة."
 description_zh: >-
   基于公司新闻、LinkedIn 动态和共同人脉，为数百名潜在客户批量生成独一无二的个性化开场白，用于规模化冷邮件外联。适用于需要大批量个性化触达的销售场景。
 examples_zh:
   - "根据这 200 个潜在客户的 LinkedIn 动态写个性化开场白"
   - "给这批目标客户生成基于公司近期新闻的冷邮件第一句"
-examples_ar:
-  - "استخدم التخصيص على نطاق واسع لهذه المهمة"
-  - "ساعدني في تطبيق التخصيص على نطاق واسع على مشروعي الحالي"
 ---
 
 # Personalization at Scale

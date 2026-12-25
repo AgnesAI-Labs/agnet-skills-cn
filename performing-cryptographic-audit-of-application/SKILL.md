@@ -1,6 +1,5 @@
 ---
 name: "performing-cryptographic-audit-of-application"
-name_ar: "تدقيق التشفير في التطبيقات"
 description: >-
   A cryptographic audit systematically reviews an application's use of cryptographic primitives, protocols, and key management to identify vulnerabilities such as weak algorithms, insecure modes, hardco
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - cryptographic
   - audit
@@ -18,14 +16,10 @@ examples:
   - Use performing cryptographic audit of application for this task
   - Help me apply performing cryptographic audit of application to my current project
 name_zh: "应用密码学审计"
-description_ar: "يدقق التدقيق التشفيري منهجيًا في استخدام التطبيق للعناصر الأولية والبروتوكولات التشفيرية وإدارة المفاتيح لتحديد الثغرات مثل الخوارزميات الضعيفة والأوضاع غير الآمنة والمفاتيح المضمّنة."
 description_zh: "系统审查应用的密码学原语、协议和密钥管理使用，识别弱算法、不安全模式、硬编码密钥、熵不足和协议配置缺陷，并构建自动化脚本扫描 Python 代码与配置文件中的常见密码学弱点。"
 examples_zh:
   - "检查我们的 Python 服务有没有用 MD5、ECB 或硬编码密钥这类密码学问题"
   - "帮我写个密码学审计脚本，扫描项目配置里的弱加密配置"
-examples_ar:
-  - "استخدم تدقيق التشفير في التطبيقات لهذه المهمة"
-  - "ساعدني في تطبيق تدقيق التشفير في التطبيقات على مشروعي الحالي"
 ---
 # Performing Cryptographic Audit of Application
 

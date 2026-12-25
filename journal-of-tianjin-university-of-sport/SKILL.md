@@ -1,6 +1,5 @@
 ---
 name: "journal-of-tianjin-university-of-sport"
-name_ar: "مجلة جامعة تيانجين للرياضة"
 description: >-
   Use when targeting 《天津体育学院学报》(Journal of Tianjin University of Sport) — a CSSCI comprehensive sport-science journal hosted by Tianjin University of Sport, with a recognized tilt toward 运动人体科学 (exercise physiology / biochemistry / biomechanics / sports medicine / motor control) alongside training and sport humanities & social science. Best for rigorous experimental/measurement exercise-science work and well-evidenced studies needing mechanistic depth; route applied competitive practice to 《中国体育科技》 and history/social-theory work to the social-science-leaning venues.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - tianjin
@@ -19,14 +17,10 @@ examples:
   - Use journal of tianjin university of sport for this task
   - Help me apply journal of tianjin university of sport to my current project
 name_zh: "《天津体育学院学报》期刊匹配"
-description_ar: "استخدم هذه المهارة عند استهداف 《天津体育学院学报》(مجلة جامعة تيانجين للرياضة) — مجلة رياضية شاملة ضمن CSSCI تصدرها جامعة تيانجين للرياضة، مع ميل معترف به نحو علوم جسم الإنسان الرياضي (فسيولوجيا التمرين / الكيمياء الحيوية / الميكانيكا الحيوية / الطب الرياضي / التحكم الحركي) إلى جانب التدريب والعلوم الإنسانية والاجتماعية الرياضية. الأفضل للأعمال التجريبية/القياسية الصارمة في علوم التمرين والدراسات المدعومة بأدلة قوية التي تحتاج إلى عمق ميكانيكي؛ وجّه الممارسة التنافسية التطبيقية إلى 《中国体育科技》 وأعمال التاريخ/النظرية الاجتماعية إلى الجهات المائلة للعلوم الاجتماعية."
 description_zh: "判断体育学稿件是否适合《天津体育学院学报》，该刊相对偏重运动人体科学（生理生化、生物力学、运动医学、运动控制），要求机制清楚与测量实验严谨，同时提示竞技应用与社科理论稿件应改投的期刊。"
 examples_zh:
   - "这篇运动生物力学测试稿适合投《天津体育学院学报》吗？"
   - "按《天津体育学院学报》的机制与测量要求检查实验设计"
-examples_ar:
-  - "استخدم مجلة جامعة تيانجين للرياضة لهذه المهمة"
-  - "ساعدني في تطبيق مجلة جامعة تيانجين للرياضة على مشروعي الحالي"
 ---
 
 # 《天津体育学院学报》投稿（journal-of-tianjin-university-of-sport）

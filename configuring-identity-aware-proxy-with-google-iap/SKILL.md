@@ -1,6 +1,5 @@
 ---
 name: "configuring-identity-aware-proxy-with-google-iap"
-name_ar: "تهيئة Google Cloud IAP"
 description: >-
   'Configures Google Cloud Identity-Aware Proxy (IAP) via gcloud to enforce per-request identity verification on Compute Engine, App Engine, Cloud Run, and GKE, including IAM bindings, Access Context Manager access levels, session/reauth settings, and service-account programmatic access. Use when replacing VPN access with identity-based access to GCP backends or configuring context-aware, zero-trust policies for Google Cloud services. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - identity
   - aware
@@ -20,14 +18,10 @@ examples:
   - Use configuring identity aware proxy with google iap for this task
   - Help me apply configuring identity aware proxy with google iap to my current project
 name_zh: "Google IAP 身份感知代理配置"
-description_ar: "يكوّن Google Cloud Identity-Aware Proxy (IAP) عبر gcloud لفرض التحقق من الهوية لكل طلب على Compute Engine وApp Engine وCloud Run وGKE، بما في ذلك ارتباطات IAM ومستويات وصول Access Context Manager وإعدادات الجلسة/إعادة المصادقة والوصول البرمجي لحساب الخدمة. استخدمه عند استبدال وصول VPN بوصول قائم على الهوية إلى خلفيات GCP، أو تكوين سياسات واعية بالسياق وثقة صفر لخدمات Google Cloud."
 description_zh: "通过 gcloud 配置 Google Cloud Identity-Aware Proxy，为 Compute Engine、App Engine、Cloud Run 和 GKE 强制逐请求身份验证，涵盖 IAM 绑定、访问级别、会话重认证及服务账号访问。"
 examples_zh:
   - "帮我在 GKE 和 Cloud Run 服务上启用 Google IAP，并配好 IAM 访问绑定"
   - "想用 IAP 替代 VPN 访问内部工具，帮我配置基于设备态势和地理位置的访问级别"
-examples_ar:
-  - "استخدم تهيئة Google Cloud IAP لهذه المهمة"
-  - "ساعدني في تطبيق تهيئة Google Cloud IAP على مشروعي الحالي"
 ---
 
 # Configuring Identity-Aware Proxy with Google IAP

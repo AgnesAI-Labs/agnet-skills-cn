@@ -1,8 +1,6 @@
 ---
 name: breakdown-feature-prd
-name_ar: "تفكيك PRD للميزة"
 name_zh: 需求文档拆分
-description_ar: "موجز لإنشاء وثائق متطلبات المنتج (PRDs) للميزات الجديدة، بناءً على Epic."
 description: >-
   Prompt for creating Product Requirements Documents (PRDs) for new features,
   based on an Epic.
@@ -11,15 +9,10 @@ description_zh: >-
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 examples_zh:
   - 把这个大需求拆成需求文档
   - 给这个功能写份 PRD
   - 拆一下，看能分成几块做
-examples_ar:
-  - "فكّك هذا الـ epic إلى PRD"
-  - "اكتب وثيقة متطلبات لهذه الميزة"
-  - "قسّم هذه الميزة إلى مخرجات"
 examples:
   - Break down this epic into a PRD
   - Write a requirement doc for this feature

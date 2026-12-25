@@ -1,23 +1,17 @@
 ---
 name: secret-scanning
-name_ar: "فحص الأسرار"
 name_zh: "密钥扫描配置"
-description_ar: "دليل لإعداد وإدارة فحص الأسرار في GitHub وحماية الدفع والأنماط المخصصة ومعالجة تنبيهات الأسرار. لفحص الأسرار قبل الالتزام في وكلاء البرمجة بالذكاء الاصطناعي عبر GitHub MCP Server، تشير هذه المهارة إلى إضافة Advanced Security (`advanced-security@copilot-plugins`). استخدمها عند تفعيل فحص الأسرار أو إعداد حماية الدفع أو تعريف أنماط مخصصة أو فرز التنبيهات أو معالجة عمليات الدفع المحظورة أو عندما يحتاج الوكيل إلى فحص الشفرة بحثًا عن أسرار قبل الالتزام."
 description: "Guide for configuring and managing GitHub secret scanning, push protection, custom patterns, and secret alert remediation. For pre-commit secret scanning in AI coding agents via the GitHub MCP Server, this skill references the Advanced Security plugin (`advanced-security@copilot-plugins`). Use this skill when enabling secret scanning, setting up push protection, defining custom patterns, triaging alerts, resolving blocked pushes, or when an agent needs to scan code for secrets before committing."
 description_zh: "配置管理 GitHub secret scanning、push protection、自定义模式与告警处置：开启扫描、定义自定义模式、分诊告警、解除被拦截的推送，以及代理提交前扫密钥。管理泄露防护时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Enable push protection for our org"
   - "Resolve the blocked push from secret scanning"
 examples_zh:
   - "给组织开 push protection"
   - "处理一下被密钥扫描拦截的推送"
-examples_ar:
-  - "فعّل حماية الدفع لمؤسستنا"
-  - "عالج عملية الدفع المحظورة بسبب فحص الأسرار"
 author: GitHub
 version: 1.0.0
 tags:

@@ -1,6 +1,5 @@
 ---
 name: pm-skills
-name_ar: "مهارات إدارة المشاريع"
 description: >-
   Router for project-management skills: sprints, portfolio health, Jira,
   Confluence, stakeholder comms, plus a delivery loop. Use whenever a delivery
@@ -12,7 +11,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - project-management
   - orchestrator
@@ -24,15 +22,11 @@ examples:
   - Use pm skills for this task
   - Help me apply pm skills to my current project
 name_zh: "项目管理技能路由"
-description_ar: "موجّه لمهارات إدارة المشاريع: السبرنتات، وصحة المحفظة، وJira، وConfluence، وتواصل أصحاب المصلحة، بالإضافة إلى حلقة تسليم. استخدمه متى كان طلب التسليم غير واضح بشأن أي مهارة PM تناسبه، أو يطلب المستخدم تشغيل حلقة تسليم أو سحب بيانات Jira في واحدة."
 description_zh: >-
   项目管理技能的路由编排器，能根据交付请求匹配冲刺、项目组合健康度、Jira、Confluence、干系人沟通等 8 个子技能，还可运行交付循环，通过 Atlassian MCP 拉取实时 Jira 数据并用脚本校验每一步。
 examples_zh:
   - "我这个季度要做项目组合健康度评估，该用哪个项目管理技能"
   - "帮我启动一轮交付循环，从 Jira 拉取当前冲刺数据并做分析"
-examples_ar:
-  - "استخدم مهارات إدارة المشاريع لهذه المهمة"
-  - "ساعدني في تطبيق مهارات إدارة المشاريع على مشروعي الحالي"
 ---
 
 # Project Management — Domain Orchestrator & Delivery Loop

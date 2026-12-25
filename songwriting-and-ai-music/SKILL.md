@@ -13,18 +13,11 @@ description_zh: >-
 category: fun
 category_name: Fun
 category_name_zh: 趣味
-description_ar: "اكتب بنية الأغنية والكلمات والقافية والقوس العاطفي، وأنتج كتلة أسلوب Suno ووسوم كلمات يمكن للمستخدم لصقها في وضع Suno المخصص الخاص به. يطلب موضوعًا أو مزاجًا عندما لا يُقدّم أي منهما. لا يولّد الصوت ولا يسجّل الدخول إلى Suno. ليس للترجمة أو البرمجة أو المراجعات الأدبية الأكاديمية."
-name_ar: "كتابة الأغاني والموسيقى بالذكاء الاصطناعي"
-category_name_ar: "الترفيه"
 sort: 1
 examples_zh:
   - 帮我写一首关于深夜加班的歌，中文，偏民谣
   - 帮我改一下这段歌词的韵脚
   - 给我一个 Suno 风格提示词
-examples_ar:
-  - "اكتب أغنية فولك عن العمل الإضافي في وقت متأخر من الليل"
-  - "صحّح القافية والوزن في هذه الكلمات"
-  - "أعطني مطالبة أسلوب Suno"
 examples:
   - Write a folk song about late-night overtime
   - Fix the rhyme and meter in these lyrics

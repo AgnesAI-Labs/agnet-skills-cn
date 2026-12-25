@@ -1,6 +1,5 @@
 ---
 name: "performing-soc-tabletop-exercise"
-name_ar: "تمرين طاولة SOC"
 description: >-
   'Performs tabletop exercises for SOC teams simulating security incidents through discussion-based scenarios to test incident response procedures, communication workflows, and decision-making under pressure without impacting production systems. Use when organizations need to validate IR playbooks, train analysts, or meet compliance requirements for incident response testing. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - soc
   - tabletop
@@ -18,14 +16,10 @@ examples:
   - Use performing soc tabletop exercise for this task
   - Help me apply performing soc tabletop exercise to my current project
 name_zh: "SOC 桌面推演"
-description_ar: "ينفّذ تمارين طاولة لفرق SOC تحاكي حوادث أمنية عبر سيناريوهات قائمة على النقاش لاختبار إجراءات الاستجابة للحوادث وسير عمل التواصل واتخاذ القرار تحت الضغط دون التأثير على أنظمة الإنتاج. استخدمه عندما تحتاج المؤسسات إلى التحقق من أدلة التشغيل للاستجابة للحوادث، أو تدريب المحللين، أو تلبية متطلبات الامتثال لاختبار الاستجابة للحوادث."
 description_zh: "为 SOC 团队设计讨论式安全事件桌面推演场景，在不影响生产系统的情况下检验事件响应流程、沟通协作和压力下的决策能力，验证 IR 手册并满足合规演练要求。"
 examples_zh:
   - "给 SOC 分析师安排一次桌面推演，模拟大规模数据泄露的处置流程"
   - "年度合规要求做事件响应演练，帮我设计一个 SOC 推演场景和评估表"
-examples_ar:
-  - "استخدم تمرين طاولة SOC لهذه المهمة"
-  - "ساعدني في تطبيق تمرين طاولة SOC على مشروعي الحالي"
 ---
 # Performing SOC Tabletop Exercise
 

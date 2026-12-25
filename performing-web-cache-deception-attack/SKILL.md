@@ -1,6 +1,5 @@
 ---
 name: "performing-web-cache-deception-attack"
-name_ar: "هجوم خداع ذاكرة التخزين المؤقت"
 description: >-
   Executes web cache deception attacks by exploiting path normalization discrepancies between CDN/reverse-proxy caching layers (Cloudflare, Akamai, Varnish, Nginx) and origin servers to cache and retrieve sensitive authenticated content. Use when testing applications behind CDNs for cache-key misconfigurations, during bug bounty hunting on aggressively cached sites, or when assessing sensitive data exposure through cache layer misconfiguration.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - web
   - cache
@@ -19,14 +17,10 @@ examples:
   - Use performing web cache deception attack for this task
   - Help me apply performing web cache deception attack to my current project
 name_zh: "Web 缓存欺骗攻击测试"
-description_ar: "ينفّذ هجمات خداع ذاكرة التخزين المؤقت للويب باستغلال تباين تطبيع المسارات بين طبقات التخزين المؤقت CDN/الوكيل العكسي (Cloudflare، Akamai، Varnish، Nginx) وخوادم الأصل لتخزين محتوى موثّق حساس واسترجاعه. استخدمه عند اختبار التطبيقات خلف CDNs لإعدادات مفتاح التخزين الخاطئة، أو أثناء مكافآت الأخطاء على مواقع مُخزّنة بقوة، أو تقييم تعرّض البيانات الحساسة عبر إعداد خاطئ لطبقة التخزين."
 description_zh: "利用 CDN 和反向代理（Cloudflare、Akamai、Varnish、Nginx）与源站之间路径规范化差异，构造请求让缓存层缓存并回传需认证的敏感页面，用于测试缓存键配置错误导致的数据泄露。"
 examples_zh:
   - "这个站点用了 Cloudflare 缓存，帮我测一下有没有 Web 缓存欺骗导致登录页面被缓存"
   - "用 Burp 试几种路径后缀变体，看源站和 CDN 对规范化处理是否不一致"
-examples_ar:
-  - "استخدم هجوم خداع ذاكرة التخزين المؤقت لهذه المهمة"
-  - "ساعدني في تطبيق هجوم خداع ذاكرة التخزين المؤقت على مشروعي الحالي"
 ---
 
 # Performing Web Cache Deception Attack

@@ -1,6 +1,5 @@
 ---
 name: excalibur
-name_ar: "محرك ألعاب Excalibur"
 description: >-
   Excalibur.js is a TypeScript-first 2D game engine for the browser with actors,
   scenes, collision physics, animation, sound, input and a Tiled map plugin. Use
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - game-engine
   - typescript
@@ -24,15 +22,11 @@ examples:
   - Use excalibur for this task
   - Help me apply excalibur to my current project
 name_zh: "Excalibur.js 游戏引擎"
-description_ar: "Excalibur.js محرك ألعاب ثنائي الأبعاد يركز على TypeScript للمتصفح، ويضم فاعلين ومشاهد وفيزياء تصادم ورسومًا متحركة وصوتًا وإدخالًا وإضافة لخرائط Tiled. يُستخدم عندما يريد المستخدم بناء لعبة متصفح أو تصحيحها باستخدام Excalibur، أو تحميل خرائط Tiled، أو تحريك أوراق الاستدعاء (sprite sheets)، أو التعامل مع إدخال لوحة المفاتيح أو المؤشر، أو إدارة المشاهد والكاميرات."
 description_zh: >-
   使用 Excalibur.js 这个 TypeScript 2D 游戏引擎开发浏览器游戏，涵盖场景、Actor、碰撞物理、动画、输入、相机及 Tiled 地图插件。
 examples_zh:
   - "用 Excalibur 搭一个 2D 平台跳跃游戏，先让一个方块能左右移动和跳跃"
   - "加载我的 Tiled 关卡地图，英雄碰到金币时让金币消失"
-examples_ar:
-  - "استخدم محرك ألعاب Excalibur لهذه المهمة"
-  - "ساعدني في تطبيق محرك ألعاب Excalibur على مشروعي الحالي"
 ---
 
 # Excalibur.js — TypeScript-First 2D Game Engine

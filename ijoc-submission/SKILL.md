@@ -1,6 +1,5 @@
 ---
 name: "ijoc-submission"
-name_ar: "تقديم IJOC"
 description: >-
   Use when running the final pre-submission preflight for an INFORMS Journal on Computing (IJOC) submission via ScholarOne — page limit, LaTeX template, single-blind rules, technical-area choice, and the GitHub code/data deposit. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ijoc
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use ijoc submission for this task
   - Help me apply ijoc submission to my current project
 name_zh: "《INFORMS Journal on Computing》投稿检查"
-description_ar: "استخدمه عند إجراء الفحص النهائي قبل التقديم لـ INFORMS Journal on Computing (IJOC) عبر ScholarOne — حد الصفحات، وقالب LaTeX، وقواعد التعمية الأحادية، واختيار المجال التقني، وإيداع الكود/البيانات على GitHub. فحوصات نهائية؛ ولا يصوغ المحتوى."
 description_zh: "通过 ScholarOne 向 INFORMS Journal on Computing（IJOC）投稿前的最终预检：25 页限制、LaTeX 模板、单盲规则、技术领域选择以及 GitHub 代码与数据存档准备。"
 examples_zh:
   - "明天要投 IJOC 了，帮我按 ScholarOne 要求检查页数、模板和单盲格式"
   - "IJOC 要求的 GitHub 软件与数据仓库还没建好，帮我列一下提交前要准备什么"
-examples_ar:
-  - "استخدم تقديم IJOC لهذه المهمة"
-  - "ساعدني في تطبيق تقديم IJOC على مشروعي الحالي"
 ---
 
 # Submission Preflight (ijoc-submission)

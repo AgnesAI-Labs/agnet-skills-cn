@@ -1,6 +1,5 @@
 ---
 name: "conducting-phishing-incident-response"
-name_ar: "الاستجابة لحوادث التصيد"
 description: >-
   Respond to phishing incidents by analyzing reported emails, extracting indicators, sandboxing URLs/attachments, assessing credential compromise, quarantining malicious messages organization-wide, and remediating affected accounts. Use when investigating a reported phishing or credential-phishing email, a suspected spearphishing incident, or when a mailbox-wide purge and account remediation is needed.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - phishing
   - incident
@@ -18,14 +16,10 @@ examples:
   - Use conducting phishing incident response for this task
   - Help me apply conducting phishing incident response to my current project
 name_zh: "钓鱼事件响应"
-description_ar: "استجب لحوادث التصيد بتحليل الرسائل المبلّغ عنها، واستخراج المؤشرات، وفحص URLs/المرفقات في صندوق رمل، وتقييم اختراق بيانات الاعتماد، وحجر الرسائل الخبيثة على مستوى المؤسسة، ومعالجة الحسابات المتأثرة. استخدمه عند التحقيق في بريد تصيد أو تصيد بيانات اعتماد مبلّغ عنه، أو حادث تصيد موجّه مشتبه به، أو عند الحاجة إلى تطهير شامل لصندوق البريد ومعالجة الحسابات."
 description_zh: "处理钓鱼事件：分析上报邮件、提取失陷指标、沙箱检测 URL 和附件、评估凭证是否泄露，在全组织范围隔离恶意邮件并修复受影响账号。"
 examples_zh:
   - "有员工点了可疑邮件里的链接，帮我分析邮件头、沙箱跑附件并评估账号是否泄露"
   - "全公司收到同一封钓鱼邮件，帮我定位所有收件人并批量清除、重置受影响账号"
-examples_ar:
-  - "استخدم الاستجابة لحوادث التصيد لهذه المهمة"
-  - "ساعدني في تطبيق الاستجابة لحوادث التصيد على مشروعي الحالي"
 ---
 
 # Conducting Phishing Incident Response

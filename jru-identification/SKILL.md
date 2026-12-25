@@ -1,6 +1,5 @@
 ---
 name: "jru-identification"
-name_ar: "التحديد في JRU"
 description: >-
   Use when identifying a risk or uncertainty parameter is the bottleneck for a Journal of Risk and Uncertainty (JRU) manuscript — incentive-compatible elicitation in an experiment, or structural/empirical estimation of risk preferences, VSL, or insurance demand. Stress-tests how the data pin the primitive; it does not invent evidence or citations.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jru
   - identification
@@ -17,14 +15,10 @@ examples:
   - Use jru identification for this task
   - Help me apply jru identification to my current project
 name_zh: "《Journal of Risk and Uncertainty》识别策略"
-description_ar: "استخدم هذه المهارة عندما يكون تحديد معامل المخاطر أو عدم اليقين عنق الزجاجة لمخطوطة مجلة المخاطر وعدم اليقين (JRU) — الاستنطاق المتوافق مع الحوافز في تجربة، أو التقدير الهيكلي أو التجريبي لتفضيلات المخاطر أو VSL أو الطلب على التأمين. تختبر كيف تثبّت البيانات المبدأ الأولي؛ ولا تبتكر أدلة أو استشهادات."
 description_zh: "当风险或不确定性参数的识别成为《Journal of Risk and Uncertainty》（JRU）稿件瓶颈时，检验实验的激励相容、选择清单或 BDM 等诱发机制能否干净测出参数，以及结构估计、VSL、保险需求回归的识别假设。只做识别压力测试，不编造证据或引用。"
 examples_zh:
   - "我的风险偏好实验用选择清单，审稿人质疑不激励相容，帮我检查并修改设计"
   - "帮我评估结构模型的变量变异是否真的识别了风险参数而不是信念"
-examples_ar:
-  - "استخدم التحديد في JRU لهذه المهمة"
-  - "ساعدني في تطبيق التحديد في JRU على مشروعي الحالي"
 ---
 
 # Identification Strategy (jru-identification)

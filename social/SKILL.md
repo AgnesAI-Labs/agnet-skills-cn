@@ -1,23 +1,17 @@
 ---
 name: social
-name_ar: "التسويق الاجتماعي"
 name_zh: "社媒内容策划"
-description_ar: "عندما يريد المستخدم محتوى اجتماعيًا عضويًا لـ LinkedIn أو X أو Instagram أو TikTok أو Facebook، أو يسأل عمّا ينشره، أو أي صيغة يفضّل، أو من أي حساب: المنشورات والخيوط والصور الدوارة وسكربتات الفيديو القصير والتقاويم ومنشورات البناء العلني من الالتزامات والاستماع. بلا بصمات ذكاء اصطناعي مثل \"إنه ليس X، إنه Y\" أو النثر المتكلّف. لاستراتيجية المحتوى انظر content-strategy. للإعلانات المدفوعة انظر ad-creative. للصحافة انظر public-relations."
 description: "When the user wants organic social content for LinkedIn, X, Instagram, TikTok, or Facebook, or asks what to post, which format to favor, or from which account: posts, threads, carousels, short-form video scripts, calendars, build-in-public posts from commits, listening. No AI tells like 'it's not X, it's Y' or broetry. For content strategy, see content-strategy. For paid ads, see ad-creative. For press, see public-relations."
 description_zh: "为 LinkedIn、X、Instagram、TikTok、Facebook 做自然流量社媒内容：帖子、thread、轮播、短视频脚本、日历与 build in public；杜绝 AI 腔和 broetry。做社媒运营时使用；付费素材走 ad-creative。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 examples:
   - "Plan a week of LinkedIn posts"
   - "Turn our commits into build-in-public posts"
 examples_zh:
   - "规划一周的 LinkedIn 内容"
   - "把我们的提交变成 build in public 帖子"
-examples_ar:
-  - "خطّط منشورات LinkedIn لأسبوع"
-  - "حوّل التزاماتنا إلى منشورات بناء علني"
 author: Corey Haines
 version: 2.6.1
 tags:

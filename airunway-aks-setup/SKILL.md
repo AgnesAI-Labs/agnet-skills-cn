@@ -1,23 +1,17 @@
 ---
 name: airunway-aks-setup
-name_ar: "إعداد AI Runway على AKS"
 name_zh: "AI Runway AKS 部署"
-description_ar: "يعدّ AI Runway على AKS — من عنقود عارٍ إلى نموذج يعمل. يغطي التحقق من العنقود، وتثبيت المتحكم، وتقييم GPU، وإعداد المزوّد، وأول نشر. متى تُستخدم: «setup AI Runway» أو «onboard AKS cluster» أو «install AI Runway» أو «airunway setup» أو «deploy model to AKS» أو «GPU inference on AKS» أو «KAITO setup on AKS» أو «run LLM on AKS» أو «vLLM on AKS» أو «set up model serving on AKS» أو «AI Runway controller»."
 description: "Set up AI Runway on AKS — from bare cluster to running model. Covers cluster verification, controller install, GPU assessment, provider setup, and first deployment. WHEN: \"setup AI Runway\", \"onboard AKS cluster\", \"install AI Runway\", \"airunway setup\", \"deploy model to AKS\", \"GPU inference on AKS\", \"KAITO setup on AKS\", \"run LLM on AKS\", \"vLLM on AKS\", \"set up model serving on AKS\", \"AI Runway controller\"."
 description_zh: "在 AKS 上从裸集群一步步搭建到模型运行：集群验证、控制器安装、GPU 评估、供应商配置与首次部署。在 AKS 上部署 LLM 或 GPU 推理服务时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 examples:
   - "Set up AI Runway on our AKS cluster"
   - "Deploy a model to AKS with GPU inference"
 examples_zh:
   - "帮我在 AKS 集群上部署 AI Runway"
   - "把模型部署到 AKS 做 GPU 推理"
-examples_ar:
-  - "أعدّ AI Runway على عنقود AKS لدينا"
-  - "انشر نموذجًا على AKS باستدلال GPU"
 author: Microsoft
 version: 1.1.2
 tags:

@@ -1,23 +1,17 @@
 ---
 name: wiki-qa
-name_ar: "أسئلة وأجوبة الويكي"
 name_zh: "源码问答"
-description_ar: "يجيب عن أسئلة حول مستودع شيفرة باستخدام تحليل ملفات المصدر. يُستخدم عندما يسأل المستخدم كيف يعمل شيء ما، أو يريد فهم مكوّن، أو يحتاج مساعدة في التنقل داخل قاعدة الشيفرة."
 description: Answers questions about a code repository using source file analysis. Use when the user asks a question about how something works, wants to understand a component, or needs help navigating the codebase.
 description_zh: "完全基于源码证据回答仓库相关问题：某个东西怎么运作、理解某个组件、导航代码库。问代码库问题时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "How does the retry logic actually work?"
   - "Explain this module from the source"
 examples_zh:
   - "重试逻辑到底是怎么工作的？"
   - "从源码讲讲这个模块"
-examples_ar:
-  - "كيف يعمل منطق إعادة المحاولة فعليًا؟"
-  - "اشرح هذه الوحدة من المصدر"
 author: Microsoft
 version: 1.0.0
 tags:

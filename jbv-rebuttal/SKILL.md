@@ -1,6 +1,5 @@
 ---
 name: "jbv-rebuttal"
-name_ar: "الرد على المحكمين — JBV"
 description: >-
   Use after a Journal of Business Venturing (JBV) R&R to plan revisions and draft the point-by-point response letter — prioritizing the handling editor's concerns, defending or strengthening the entrepreneurship contribution, and addressing selection/survivorship/identification threats across multiple rounds. Drafts the revision plan and response; interpret the letter first with jbv-review-process.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jbv
   - rebuttal
@@ -17,14 +15,10 @@ examples:
   - Use jbv rebuttal for this task
   - Help me apply jbv rebuttal to my current project
 name_zh: "《Journal of Business Venturing》审稿回复"
-description_ar: "استخدمها بعد R&R من Journal of Business Venturing (JBV) للتخطيط للمراجعات وصياغة خطاب رد نقطة بنقطة — بإعطاء أولوية لمخاوف المحرر المسؤول، والدفاع عن مساهمة ريادة الأعمال أو تقويتها، ومعالجة تهديدات الاختيار/البقاء/التحديد عبر جولات متعددة. تصوغ خطة المراجعة والرد؛ وفسّر الخطاب أولًا عبر jbv-review-process."
 description_zh: "拿到 Journal of Business Venturing 的返修决定后，先排序责任编辑的关注点，再起草逐条回复信与修回计划：守住或强化创业学贡献，并回应多轮审稿中的选择、幸存和识别质疑。"
 examples_zh:
   - "刚收到 JBV 的大修意见，帮我按编辑的关注点排优先级并起草逐条回复信"
   - "两位审稿人对创业贡献的看法冲突，Journal of Business Venturing 的答复该怎么调和？"
-examples_ar:
-  - "استخدم الرد على المحكمين — JBV لهذه المهمة"
-  - "ساعدني في تطبيق الرد على المحكمين — JBV على مشروعي الحالي"
 ---
 
 # R&R Rebuttal (jbv-rebuttal)

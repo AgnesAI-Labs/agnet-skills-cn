@@ -1,6 +1,5 @@
 ---
 name: "jbf-rebuttal"
-name_ar: "الرد على المحكمين — JBF"
 description: >-
   Use when responding to a Journal of Banking & Finance revise-and-resubmit, including triaging referee reports, strengthening identification, adding robustness, preserving anonymity where needed, and drafting a point-by-point response letter.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jbf
   - rebuttal
@@ -17,14 +15,10 @@ examples:
   - Use jbf rebuttal for this task
   - Help me apply jbf rebuttal to my current project
 name_zh: "《Journal of Banking & Finance》审稿回复"
-description_ar: "استخدمها عند الرد على مراجعة وإعادة تقديم من Journal of Banking & Finance، بما في ذلك فرز تقارير المحكمين، وتقوية التحديد، وإضافة اختبارات المتانة، والحفاظ على السرية عند الحاجة، وصياغة خطاب رد نقطة بنقطة."
 description_zh: "回应《Journal of Banking & Finance》（JBF）修改再投决定，对审稿意见分类取舍，强化识别、补充稳健性、保留必要的匿名性，并起草立场坚定、以证据为中心的逐条回复信。"
 examples_zh:
   - "收到 JBF 修改决定，帮我先对审稿意见分类，再写逐条回复信"
   - "审稿人要更多识别和稳健性证据，帮我起草 JBF 回复并列出需要补的检验"
-examples_ar:
-  - "استخدم الرد على المحكمين — JBF لهذه المهمة"
-  - "ساعدني في تطبيق الرد على المحكمين — JBF على مشروعي الحالي"
 ---
 
 # R&R Rebuttal (jbf-rebuttal)

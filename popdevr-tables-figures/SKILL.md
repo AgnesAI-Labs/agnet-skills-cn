@@ -1,6 +1,5 @@
 ---
 name: "popdevr-tables-figures"
-name_ar: "الجداول والأشكال لمجلة PDR"
 description: >-
   Use when building tables and figures for a Population and Development Review (PDR, Wiley / Population Council) manuscript so exhibits are self-contained, accessible, and legible to a broad demography-and-development readership. Covers distinctive demographic graphics (population pyramids, age schedules, survival curves, projection fans) and cross-country comparative exhibits. Designs exhibits; it does not run the analysis.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - popdevr
   - tables
@@ -18,14 +16,10 @@ examples:
   - Use popdevr tables figures for this task
   - Help me apply popdevr tables figures to my current project
 name_zh: "《Population and Development Review》图表制作"
-description_ar: "استخدمها عند إعداد الجداول والأشكال لمخطوطة في Population and Development Review (PDR، Wiley / Population Council) بحيث تكون المعروضات مكتفية بذاتها ومتاحة وسهلة القراءة لجمهور عريض من الديموغرافيين وباحثي التنمية. تغطي الرسوم الديموغرافية المميزة (أهرامات السكان، مقاييس الأعمار، منحنيات البقاء، مروحات التوقعات) والمعروضات المقارنة بين البلدان. تصمم المعروضات؛ ولا تجري التحليل."
 description_zh: "《Population and Development Review》（PDR）稿件的表与图制作：人口金字塔、年龄分布、生存曲线、预测扇形图和跨国比较图，使图表自足可读，能把人口格局及其发展含义传达给经济学或环境领域的广泛读者。"
 examples_zh:
   - "帮我按 PDR 规范设计人口金字塔和预测扇形图，并标注清楚"
   - "这篇 PDR 稿件的跨国比较表该怎么精简得让非人口学家也看得懂？"
-examples_ar:
-  - "استخدم الجداول والأشكال لمجلة PDR لهذه المهمة"
-  - "ساعدني في تطبيق الجداول والأشكال لمجلة PDR على مشروعي الحالي"
 ---
 
 # Tables & Figures (popdevr-tables-figures)

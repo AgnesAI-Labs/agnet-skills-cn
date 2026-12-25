@@ -1,6 +1,5 @@
 ---
 name: "edbt-reproducibility"
-name_ar: "قابلية تكرار EDBT"
 description: >-
   Use when strengthening EDBT reproducibility for a database-systems paper, covering a runnable artifact, pinned environments and workloads, dataset and query-log provenance, claim-to-evidence mapping, honest degrees of reproducibility, and consistency between the paper and the package for the open-access OpenProceedings record.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - edbt
   - reproducibility
@@ -17,14 +15,10 @@ examples:
   - Use edbt reproducibility for this task
   - Help me apply edbt reproducibility to my current project
 name_zh: "EDBT 可复现性"
-description_ar: "استخدمها عند تقوية قابلية تكرار EDBT لورقة أنظمة قواعد بيانات، بما يغطي أثرًا قابلًا للتشغيل، وبيئات وأحمالًا مثبّتة، وأصل مجموعات البيانات وسجلات الاستعلام، وربط الادعاء بالدليل، ودرجات صادقة من قابلية التكرار، والاتساق بين الورقة والحزمة لسجل OpenProceedings مفتوح الوصول."
 description_zh: "强化 EDBT 数据库系统论文的可复现性：可运行 artifact、固定的环境与负载、数据集和查询日志来源、结论到证据的映射、诚实标注可复现程度，以及论文与包在 OpenProceedings 记录上保持一致。"
 examples_zh:
   - "帮我给 EDBT 论文建一张 claim 到证据位置的映射表，检查可复现性缺口"
   - "审稿人问我的 EDBT artifact 能复现到什么程度，帮我按诚实分级来写说明"
-examples_ar:
-  - "استخدم قابلية تكرار EDBT لهذه المهمة"
-  - "ساعدني في تطبيق قابلية تكرار EDBT على مشروعي الحالي"
 ---
 
 # EDBT Reproducibility

@@ -1,6 +1,5 @@
 ---
 name: "performing-hardware-security-module-integration"
-name_ar: "تكامل وحدة أمان العتاد"
 description: >-
   Integrates Hardware Security Modules (HSMs) via the PKCS#11 interface using python-pkcs11, performing key generation, signing, encryption, verification, and token/slot queries against SoftHSM2, AWS CloudHSM, or YubiHSM2. Use when implementing HSM-backed key management or validating HSM configuration for FIPS 140-2/3 compliance.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - hardware
   - security
@@ -19,14 +17,10 @@ examples:
   - Use performing hardware security module integration for this task
   - Help me apply performing hardware security module integration to my current project
 name_zh: "硬件安全模块（HSM）集成"
-description_ar: "يدمج وحدات أمان العتاد (HSMs) عبر واجهة PKCS#11 باستخدام python-pkcs11، وينفّذ توليد المفاتيح والتوقيع والتشفير والتحقق واستعلامات الرموز/الفتحات على SoftHSM2 أو AWS CloudHSM أو YubiHSM2. استخدمه عند تنفيذ إدارة مفاتيح مدعومة بـ HSM أو التحقق من إعداد HSM لامتثال FIPS 140-2/3."
 description_zh: "通过 PKCS#11 接口和 python-pkcs11 集成 HSM，执行密钥生成、签名、加密、验签以及 token/slot 查询，适用于 SoftHSM2、AWS CloudHSM、YubiHSM2 以及 FIPS 140-2/3 合规验证。"
 examples_zh:
   - "用 python-pkcs11 连上 SoftHSM2，写个生成密钥并签名的示例"
   - "验证我们的 YubiHSM2 配置是否符合 FIPS 140-2/3 要求"
-examples_ar:
-  - "استخدم تكامل وحدة أمان العتاد لهذه المهمة"
-  - "ساعدني في تطبيق تكامل وحدة أمان العتاد على مشروعي الحالي"
 ---
 
 # Performing Hardware Security Module Integration

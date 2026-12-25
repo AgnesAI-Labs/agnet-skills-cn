@@ -1,6 +1,5 @@
 ---
 name: "mobisys-topic-selection"
-name_ar: "اختيار موضوع MobiSys"
 description: >-
   Use when deciding whether a project belongs at MobiSys — testing whether the core contribution is a mobile or embedded system, application, or service whose on-device behavior is the result, and routing wireless, sensor-network, distributed-systems, ubicomp, or early-idea misfits to MobiCom, SenSys, NSDI/OSDI, IMWUT, or HotMobile.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - mobisys
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use mobisys topic selection for this task
   - Help me apply mobisys topic selection to my current project
 name_zh: "MobiSys 选题定位"
-description_ar: "استخدمه عند تقرير ما إذا كان مشروع ينتمي إلى MobiSys — اختبار ما إذا كانت المساهمة الأساسية نظامًا أو تطبيقًا أو خدمة للهواتف أو الأنظمة المدمجة يكون سلوكها على الجهاز هو النتيجة، وتوجيه اللاسلكي وشبكات الاستشعار والأنظمة الموزعة والحوسبة الشاملة والأفكار المبكرة غير المتناسبة إلى MobiCom أو SenSys أو NSDI/OSDI أو IMWUT أو HotMobile."
 description_zh: "判断项目是否属于 MobiSys：核心贡献应是运行在移动或嵌入式设备上的系统、应用或服务（运行时、平台机制、端侧推理、感知管线、卸载调度），并排除无线、传感器网络、分布式系统、普适计算或太早期想法的稿件，分流到 MobiCom、SenSys、NSDI/OSDI、IMWUT 或 HotMobile。"
 examples_zh:
   - "这篇做手机上端侧推理引擎的论文投 MobiSys 还是 MobiCom？"
   - "帮我判断我的可穿戴应用研究是不是 MobiSys 意义上的移动系统贡献"
-examples_ar:
-  - "استخدم اختيار موضوع MobiSys لهذه المهمة"
-  - "ساعدني في تطبيق اختيار موضوع MobiSys على مشروعي الحالي"
 ---
 
 # MobiSys Topic Selection

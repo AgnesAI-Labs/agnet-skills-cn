@@ -1,6 +1,5 @@
 ---
 name: "ectheory-workflow"
-name_ar: "سير عمل Econometric Theory"
 description: >-
   Use as the router for an Econometric Theory (ET) manuscript — decides which ectheory-* skill to invoke next across the theorem-proof lifecycle, from topic selection through single-anonymous review and rebuttal. Start here when unsure where you are.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ectheory
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use ectheory workflow for this task
   - Help me apply ectheory workflow to my current project
 name_zh: "《Econometric Theory》投稿流程"
-description_ar: "استخدمها كموجّه لمخطوطة Econometric Theory (ET) — تقرر أي مهارة ectheory-* تستدعيها تاليًا عبر دورة النظرية والبرهان، من اختيار الموضوع إلى المراجعة أحادية التعمية والرد. ابدأ هنا عند عدم اليقين بموقعك."
 description_zh: "Econometric Theory 稿件的路由入口：按定理-证明生命周期判断下一步该调用哪个 ectheory-* 子技能，覆盖从选题、假设与证明、模拟到单匿名审稿和审稿回复的全过程。"
 examples_zh:
   - "我刚开始写一篇冲 Econometric Theory 的定理证明论文，不知道第一步先做什么"
   - "ET 稿子改到一半卡住了，帮我判断瓶颈在假设、证明还是模拟"
-examples_ar:
-  - "استخدم سير عمل Econometric Theory لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل Econometric Theory على مشروعي الحالي"
 ---
 
 # Workflow Router (ectheory-workflow)

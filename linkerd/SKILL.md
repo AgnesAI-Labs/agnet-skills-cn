@@ -1,6 +1,5 @@
 ---
 name: linkerd
-name_ar: "شبكة الخدمات Linkerd"
 description: >-
   Linkerd is a lightweight service mesh for Kubernetes that adds automatic mTLS,
   retries, timeouts, traffic splitting, authorization policy and golden-metric
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - linkerd
   - service-mesh
@@ -24,15 +22,11 @@ examples:
   - Use linkerd for this task
   - Help me apply linkerd to my current project
 name_zh: "Linkerd 服务网格"
-description_ar: "Linkerd شبكة خدمات خفيفة لـ Kubernetes تضيف mTLS تلقائيًا وإعادة المحاولات والمهلات وتقسيم الحركة وسياسة التفويض ومراقبة المقاييس الذهبية دون تغيير شيفرة التطبيق. استخدمها عند تثبيت Linkerd أو دمج مساحة أسماء في الشبكة أو تشغيل إطلاق كناري أو تقييد الخدمات التي يمكنها استدعاء بعضها أو ربط العناقيد."
 description_zh: >-
   Linkerd 是面向 Kubernetes 的轻量服务网格，无需改代码即可提供自动 mTLS、重试、超时、流量切分、授权策略和金指标可观测性，适用于安装、命名空间接入、金丝雀发布和多集群互联。
 examples_zh:
   - "帮我把订单服务的命名空间接入 Linkerd，并确认 mTLS 已经生效"
   - "用 Linkerd 的 HTTPRoute 给新版支付服务做 10% 的金丝雀流量"
-examples_ar:
-  - "استخدم شبكة الخدمات Linkerd لهذه المهمة"
-  - "ساعدني في تطبيق شبكة الخدمات Linkerd على مشروعي الحالي"
 ---
 
 # Linkerd

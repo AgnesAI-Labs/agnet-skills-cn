@@ -1,6 +1,5 @@
 ---
 name: analytics-tracking
-name_ar: "تتبع التحليلات"
 description: >-
   Use for any GA4, Google Tag Manager, event-tracking or conversion-tracking
   setup, audit or broken-event debug, before touching tags. Generates the event
@@ -12,7 +11,6 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - analytics
   - tracking
@@ -20,15 +18,11 @@ examples:
   - Use analytics tracking for this task
   - Help me apply analytics tracking to my current project
 name_zh: "GA4 埋点与转化追踪"
-description_ar: "يُستخدم لأي إعداد أو تدقيق أو تصحيح حدث معطّل في GA4 أو Google Tag Manager أو تتبع الأحداث أو تتبع التحويلات، قبل لمس العلامات. يولّد تصنيف الأحداث وخطة التتبع باستخدام tracking_plan_generator.py. تحليل أداء الحملات: campaign-analytics."
 description_zh: >-
   负责 GA4、Google Tag Manager 的事件埋点与转化追踪，包括从零设计事件分类和追踪方案、审计现有埋点、排查失效事件，并借助脚本生成追踪计划。
 examples_zh:
   - "帮我们为 SaaS 产品设计一套 GA4 事件命名规范和转化追踪方案"
   - "最近注册转化在 GA4 里对不上，帮我排查是哪个 GTM 标签配置错了"
-examples_ar:
-  - "استخدم تتبع التحليلات لهذه المهمة"
-  - "ساعدني في تطبيق تتبع التحليلات على مشروعي الحالي"
 ---
 
 # Analytics Tracking

@@ -1,23 +1,17 @@
 ---
 name: react18-lifecycle-patterns
-name_ar: "أنماط دورة الحياة في React 18"
 name_zh: "React18 生命周期迁移"
-description_ar: "يوفر أنماط الترحيل الدقيقة قبل/بعد لطرق دورة الحياة الثلاث غير الآمنة في المكونات الصنفية - componentWillMount وcomponentWillReceiveProps وcomponentWillUpdate - مع استهداف React 18.3.1. استخدم هذه المهارة كلما احتاج مكون صنفي إلى ترحيل طرق دورة الحياة، أو عند الاختيار بين getDerivedStateFromProps وcomponentDidUpdate، أو عند إضافة getSnapshotBeforeUpdate، أو عند إصلاح تحذيرات دورة الحياة UNSAFE_ في React 18. استخدم هذه المهارة دائمًا قبل كتابة أي شيفرة ترحيل لدورة الحياة - لا تخمّن النمط من الذاكرة، فأشجار القرار هنا تمنع أشهر أخطاء الترحيل."
 description: Provides exact before/after migration patterns for the three unsafe class component lifecycle methods - componentWillMount, componentWillReceiveProps, and componentWillUpdate - targeting React 18.3.1. Use this skill whenever a class component needs its lifecycle methods migrated, when deciding between getDerivedStateFromProps vs componentDidUpdate, when adding getSnapshotBeforeUpdate, or when fixing React 18 UNSAFE_ lifecycle warnings. Always use this skill before writing any lifecycle migration code - do not guess the pattern from memory, the decision trees here prevent the most common migration mistakes.
 description_zh: "三个不安全类组件生命周期（componentWillMount/ReceiveProps/Update）迁移到 React 18.3.1 的前后对照：按语义类别选 getDerivedStateFromProps 或 componentDidUpdate，含 getSnapshotBeforeUpdate。迁生命周期前先读决策树。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 examples:
   - "Migrate componentWillReceiveProps properly"
   - "Fix the UNSAFE_ lifecycle warnings"
 examples_zh:
   - "规范地迁移 componentWillReceiveProps"
   - "消掉这些 UNSAFE_ 生命周期警告"
-examples_ar:
-  - "رحّل componentWillReceiveProps بشكل صحيح"
-  - "أصلح تحذيرات دورة الحياة UNSAFE_"
 author: GitHub
 version: 1.0.0
 tags:

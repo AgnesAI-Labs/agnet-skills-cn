@@ -1,6 +1,5 @@
 ---
 name: "rje-tables-figures"
-name_ar: "جداول وأشكال RJE"
 description: >-
   Use to design tables and figures for a RAND Journal of Economics (RJE) industrial-organization manuscript — parameter, elasticity, markup, merger-simulation, and counterfactual-welfare exhibits — formatted under the RJE Style Guide (numbered sections, unnumbered subsections, flush-right equations) and disciplined by the hard page caps. Exhibit design, not estimation.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - rje
   - tables
@@ -18,14 +16,10 @@ examples:
   - Use rje tables figures for this task
   - Help me apply rje tables figures to my current project
 name_zh: "《The RAND Journal of Economics》图表制作"
-description_ar: "استخدمه لتصميم الجداول والأشكال لمخطوطة تنظيم صناعي في RAND Journal of Economics (RJE) — عروض المعاملات والمرونات والهوامش ومحاكاة الاندماج والرفاه للمكافئات المضادة — منسقة وفق دليل أسلوب RJE (أقسام مرقمة، وأقسام فرعية غير مرقمة، ومعادلات محاذاة لليمين) ومنضبطة بسقف الصفحات الصارم. تصميم المعروضات، وليس التقدير."
 description_zh: "设计《The RAND Journal of Economics》（RJE）产业组织论文的参数、弹性、加成率、并购模拟与反事实福利图表，遵循该刊体例（编号章节、不编号小节、公式编号右对齐）并受硬页数限制。"
 examples_zh:
   - "帮我把 RJE 的弹性矩阵和并购模拟结果做成主表"
   - "RJE 的公式编号格式和图表体例怎么弄，帮我把图表排好"
-examples_ar:
-  - "استخدم جداول وأشكال RJE لهذه المهمة"
-  - "ساعدني في تطبيق جداول وأشكال RJE على مشروعي الحالي"
 ---
 
 # Tables & Figures (rje-tables-figures)

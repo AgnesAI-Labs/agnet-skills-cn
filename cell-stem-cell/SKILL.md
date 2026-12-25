@@ -1,6 +1,5 @@
 ---
 name: "cell-stem-cell"
-name_ar: "مجلة Cell Stem Cell"
 description: >-
   Use when targeting Cell Stem Cell or deciding whether a stem-cell or regenerative-biology manuscript fits this Cell Press venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cell
   - stem
@@ -17,14 +15,10 @@ examples:
   - Use cell stem cell for this task
   - Help me apply cell stem cell to my current project
 name_zh: "《Cell Stem Cell》期刊定位"
-description_ar: "تُستخدم عند استهداف Cell Stem Cell أو تحديد ما إذا كانت مخطوطة خلايا جذعية أو بيولوجيا تجديدية تناسب جهة Cell Press هذه. ترمّز ملاءمة المجلة والتأطير ومعيار المنهج والأدلة وأسلوب الدار وإعادة الفحص الرسمي قبل الإرسال واستدلالات الرفض المكتبي."
 description_zh: "判断干细胞或再生医学稿件是否适合 Cell Stem Cell：解读该刊以干细胞/祖细胞为核心的机制研究定位、框架与证据门槛、行文体例、官方投稿复核与桌拒常见原因。"
 examples_zh:
   - "这篇重编程和类器官的稿子投 Cell Stem Cell 合适吗？"
   - "帮我按 Cell Stem Cell 对机制研究的要求检查实验证据"
-examples_ar:
-  - "استخدم مجلة Cell Stem Cell لهذه المهمة"
-  - "ساعدني في تطبيق مجلة Cell Stem Cell على مشروعي الحالي"
 ---
 
 # Cell Stem Cell (cell-stem-cell)

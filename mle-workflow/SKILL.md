@@ -1,23 +1,17 @@
 ---
 name: mle-workflow
-name_ar: "سير عمل هندسة ML"
 name_zh: "ML 工程工作流"
-description_ar: "سير عمل هندسة تعلّم الآلة الإنتاجي لعقود البيانات والتدريب القابل للتكرار وتقييم النماذج والنشر والمراقبة والتراجع. استخدمه عند بناء أو مراجعة أو تقوية أنظمة ML بما يتجاوز دفاتر Jupyter لمرة واحدة."
 description: Production machine-learning engineering workflow for data contracts, reproducible training, model evaluation, deployment, monitoring, and rollback. Use when building, reviewing, or hardening ML systems beyond one-off notebooks.
 description_zh: "生产级机器学习工程工作流：数据契约、可复现训练、模型评估、部署、监控与回滚，把一次性 notebook 变成有质量门禁的 ML 系统。构建或加固 ML 系统时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 examples:
   - "Set up reproducible training for this model"
   - "Add monitoring and rollback to our ML pipeline"
 examples_zh:
   - "给这个模型配上可复现的训练流程"
   - "给 ML 流水线加监控和回滚"
-examples_ar:
-  - "هيّئ تدريبًا قابلاً للتكرار لهذا النموذج"
-  - "أضف المراقبة والتراجع إلى خط ML لدينا"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

@@ -1,8 +1,6 @@
 ---
 name: review-testing
-name_ar: "مراجعة الاختبارات"
 name_zh: 测试代码评审
-description_ar: "راجع كود الاختبارات من حيث الجودة والتصميم والاكتمال بعد تنفيذ ميزة أو إصلاح خطأ. يُستخدم عندما يطلب المستخدم «راجع اختباراتي» أو «تحقق من جودة اختباراتي» أو «هل هذه الاختبارات جيدة بما يكفي» أو «راجع الاختبارات»، أو بعد إكمال تنفيذ ميزة تتضمن اختبارات. يُستخدم أيضًا عندما تبدو الاختبارات هشة أو متقلبة أو سطحية. يراجع الكود الإنتاجي للعثور على فجوات التغطية."
 description: >-
   Review test code for quality, design, and completeness after implementing a
   feature or fixing a bug. Use when the user asks to "review my tests", "check
@@ -15,15 +13,10 @@ description_zh: >-
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples_zh:
   - 帮我审一下这些测试
   - 这些测试够不够
   - 看看测试有没有漏的场景
-examples_ar:
-  - "راجع اختباراتي"
-  - "هل هذه الاختبارات جيدة بما يكفي"
-  - "تحقق من جودة الاختبارات والتغطية"
 examples:
   - Review my tests
   - Are these tests good enough

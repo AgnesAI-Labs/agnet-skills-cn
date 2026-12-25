@@ -1,6 +1,5 @@
 ---
 name: "est-reporting-and-reproducibility"
-name_ar: "الإبلاغ وقابلية التكرار في ES&T"
 description: >-
   Use when assembling the Supporting Information (SI), data-availability statement, and public-data/code deposit for an Environmental Science & Technology (ES&T) manuscript. ES&T expects materials, data, and protocols to be deposited in public databases and a data-availability statement, with SI submitted alongside the manuscript. It guides reporting and deposit; it does not generate the underlying data.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - est
   - reporting
@@ -18,14 +16,10 @@ examples:
   - Use est reporting and reproducibility for this task
   - Help me apply est reporting and reproducibility to my current project
 name_zh: "《Environmental Science & Technology》数据报告与复现"
-description_ar: "استخدمه عند تجميع المعلومات الداعمة (SI) وبيان توافر البيانات وإيداع البيانات/الشيفرة العامة لمخطوطة في Environmental Science & Technology (ES&T). تتوقع ES&T إيداع المواد والبيانات والبروتوكولات في قواعد بيانات عامة وإرفاق بيان توافر البيانات، مع تقديم SI مع المخطوطة. يوجّه الإبلاغ والإيداع؛ ولا يولّد البيانات الأساسية."
 description_zh: "整理 ES&T 投稿所需的 Supporting Information、数据可用性声明以及材料、数据与实验方案的公共数据库存缴，让稿件随附 SI 并通过可复现性审查。"
 examples_zh:
   - "帮我把 ES&T 稿件的 Supporting Information 目录和文件清单整理出来"
   - "我的数据可用性声明该怎么写才符合 ES&T 要求？"
-examples_ar:
-  - "استخدم الإبلاغ وقابلية التكرار في ES&T لهذه المهمة"
-  - "ساعدني في تطبيق الإبلاغ وقابلية التكرار في ES&T على مشروعي الحالي"
 ---
 
 # Reporting & Reproducibility (est-reporting-and-reproducibility)

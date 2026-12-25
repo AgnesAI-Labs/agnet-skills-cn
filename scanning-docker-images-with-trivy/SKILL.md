@@ -1,6 +1,5 @@
 ---
 name: "scanning-docker-images-with-trivy"
-name_ar: "فحص صور Docker بـ Trivy"
 description: >-
   Scans a Docker image with Trivy for vulnerabilities in OS packages and language dependencies, misconfiguration, exposed secrets, and licence violations, emitting SARIF, CycloneDX, or SPDX output. Use when scanning or gating a specific image, wiring an image scan into CI/CD, or checking an image during an incident investigation. Keywords: Trivy, image scan, --severity, --exit-code, SARIF, ignore file, .trivyignore. Do not use for cluster-wide scanning or non-image targets - use performing-container-security-scanning-with-trivy; when the toolchain is Grype use scanning-container-images-with-grype.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - docker
   - images
@@ -18,14 +16,10 @@ examples:
   - Use scanning docker images with trivy for this task
   - Help me apply scanning docker images with trivy to my current project
 name_zh: "Trivy Docker 镜像扫描"
-description_ar: "يفحص صورة Docker بـ Trivy بحثاً عن ثغرات في حزم نظام التشغيل وتبعيات اللغات، وسوء التهيئة، والأسرار المكشوفة، وانتهاكات الترخيص، ويُخرج SARIF أو CycloneDX أو SPDX. يُستخدم عند فحص أو تقييد صورة محددة، أو ربط فحص صورة بـ CI/CD، أو فحص صورة أثناء تحقيق في حادث. كلمات مفاتيح: Trivy، image scan، --severity، --exit-code، SARIF، ignore file، .trivyignore. لا يُستخدم للمسح على مستوى المجموعة أو الأهداف غير الصورية - استخدم performing-container-security-scanning-with-trivy؛ وعندما تكون السلسلة Grype استخدم scanning-container-images-with-grype."
 description_zh: "用 Trivy 扫描单个 Docker 镜像中的 OS 包与语言依赖漏洞、配置错误、泄露密钥和许可证违规，输出 SARIF、CycloneDX 或 SPDX 格式结果，适用于镜像门禁、CI 接入和事件调查。"
 examples_zh:
   - "扫一下这个本地 Docker 镜像，输出 SARIF 报告并列出高危漏洞"
   - "用 .trivyignore 忽略已确认的误报，然后重新扫描这个镜像并设置 --exit-code"
-examples_ar:
-  - "استخدم فحص صور Docker بـ Trivy لهذه المهمة"
-  - "ساعدني في تطبيق فحص صور Docker بـ Trivy على مشروعي الحالي"
 ---
 # Scanning Docker Images with Trivy
 

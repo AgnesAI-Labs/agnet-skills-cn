@@ -1,6 +1,5 @@
 ---
 name: "performing-memory-forensics-with-volatility3-plugins"
-name_ar: "إضافات Volatility3"
 description: >-
   Analyze memory dumps using Volatility3 plugins to detect injected code, rootkits, credential theft, and malware artifacts in Windows, Linux, and macOS memory images.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - memory
   - forensics
@@ -19,14 +17,10 @@ examples:
   - Use performing memory forensics with volatility3 plugins for this task
   - Help me apply performing memory forensics with volatility3 plugins to my current project
 name_zh: "Volatility3 插件内存取证"
-description_ar: "حلّل تفريغات الذاكرة باستخدام إضافات Volatility3 لاكتشاف الشيفرة المحقونة وrootkits وسرقة بيانات الاعتماد وآثار البرمجيات الخبيثة في صور ذاكرة Windows وLinux وmacOS."
 description_zh: "使用 Volatility3 的 malfind、psscan、cmdline 等插件分析 Windows、Linux 和 macOS 内存镜像，检测注入代码、rootkit、凭据窃取与恶意网络连接等磁盘取证看不到的痕迹。"
 examples_zh:
   - "用 windows.malfind 和 psscan 分析这个内存转储，找注入代码和隐藏进程"
   - "用 Volatility3 插件从内存镜像里提取恶意进程和网络连接"
-examples_ar:
-  - "استخدم إضافات Volatility3 لهذه المهمة"
-  - "ساعدني في تطبيق إضافات Volatility3 على مشروعي الحالي"
 ---
 # Performing Memory Forensics with Volatility3 Plugins
 

@@ -1,6 +1,5 @@
 ---
 name: "jme-review-process"
-name_ar: "عملية المراجعة — JME"
 description: >-
   Use when you need to understand how the Journal of Monetary Economics (JME) review process actually works — single anonymized (single-blind) review with at least two reviewers, the distinctive "up or out" first-revision rule, the ~50% publication-likelihood threshold for an R&R, suggested referees, and reconsideration.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jme
   - review
@@ -18,14 +16,10 @@ examples:
   - Use jme review process for this task
   - Help me apply jme review process to my current project
 name_zh: "《Journal of Monetary Economics》审稿流程"
-description_ar: "استخدمها عندما تحتاج إلى فهم كيفية عمل عملية المراجعة في Journal of Monetary Economics (JME) فعلًا — مراجعة أحادية التعمية مع محكمين اثنين على الأقل، وقاعدة «صعود أو خروج» المميزة للمراجعة الأولى، وعتبة احتمال النشر ~50% لـ R&R، والمحكمين المقترحين، وإعادة النظر."
 description_zh: "了解 JME 实际审稿机制：单匿名评审、至少两位审稿人、首次返修的 up-or-out 规则、R&R 约 50% 发表概率门槛、建议审稿人和复议途径。"
 examples_zh:
   - "JME 的 up or out 到底是什么意思，会怎么影响我的修改策略"
   - "帮我了解 JME 审稿流程中建议审稿人和排除审稿人该怎么用"
-examples_ar:
-  - "استخدم عملية المراجعة — JME لهذه المهمة"
-  - "ساعدني في تطبيق عملية المراجعة — JME على مشروعي الحالي"
 ---
 
 # Review Process (jme-review-process)

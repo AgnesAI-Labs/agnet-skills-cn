@@ -1,6 +1,5 @@
 ---
 name: sqlite
-name_ar: "SQLite"
 description: >-
   SQLite is a serverless, zero-configuration embedded SQL database that keeps a
   whole database in one file. Use when creating or querying a .db file with the
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - sqlite
   - sql
@@ -24,15 +22,11 @@ examples:
   - Use sqlite for this task
   - Help me apply sqlite to my current project
 name_zh: "SQLite 嵌入式数据库"
-description_ar: "SQLite قاعدة بيانات SQL مدمجة بلا خادم وبلا تهيئة تحفظ قاعدة البيانات كاملة في ملف واحد. استخدمه عند إنشاء أو الاستعلام من ملف .db بقشرة sqlite3، أو استيراد CSV، أو استخدام SQLite من Node.js (better-sqlite3) أو Python (sqlite3)، أو تفعيل وضع WAL والمفاتيح الأجنبية، أو إضافة البحث النصي الكامل FTS5، أو أخذ نسخة احتياطية آمنة."
 description_zh: >-
   SQLite 是无需服务器、零配置的嵌入式关系数据库，整个库保存在单个文件中。涵盖 sqlite3 命令行、CSV 导入、WAL 模式与外键、FTS5 全文检索、Node.js 的 better-sqlite3 与 Python 用法及安全备份。
 examples_zh:
   - "用 sqlite3 把 customers.csv 导入新建的 .db 文件并建好表"
   - "给这个 SQLite 数据库开启 WAL 模式和外键，并加上 FTS5 全文搜索"
-examples_ar:
-  - "استخدم SQLite لهذه المهمة"
-  - "ساعدني في تطبيق SQLite على مشروعي الحالي"
 ---
 
 # SQLite

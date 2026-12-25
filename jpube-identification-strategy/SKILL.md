@@ -1,6 +1,5 @@
 ---
 name: "jpube-identification-strategy"
-name_ar: "استراتيجية التحديد في JPubE"
 description: >-
   Use when the causal identification strategy is the bottleneck for a Journal of Public Economics (JPubE) manuscript — bunching at tax kinks/notches, regression kink (RKD), DID off reform rollout, IV from policy instruments, RDD at eligibility thresholds. Stress-tests the design against public-finance norms before tables are drafted.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jpube
   - identification
@@ -18,14 +16,10 @@ examples:
   - Use jpube identification strategy for this task
   - Help me apply jpube identification strategy to my current project
 name_zh: "《Journal of Public Economics》识别策略"
-description_ar: "استخدم هذه المهارة عندما تكون استراتيجية التحديد السببي عنق الزجاجة لمخطوطة مجلة الاقتصاد العام (JPubE) — التكتّل عند انحناءات الضرائب أو درجاتها، وانحدار الانحناء (RKD)، وDID على مراحل تنفيذ الإصلاح، والمتغيرات الأداتية (IV) من أدوات السياسة، وRDD عند حدود الأهلية. تختبر التصميم مقابل معايير المالية العامة قبل صياغة الجداول."
 description_zh: "当因果识别成为 JPubE 稿件瓶颈时，检验并打磨设计：税制折点或断点处的聚束、回归扭结 RKD、改革推行的 DiD、政策工具变量、资格门槛 RDD，并按公共财政规范做压力测试。"
 examples_zh:
   - "我的 JPubE 稿子用的是交错 DID，帮我评估够不够公共财政的识别标准"
   - "聚束估计的反事实密度怎么构造才经得起审稿人质疑"
-examples_ar:
-  - "استخدم استراتيجية التحديد في JPubE لهذه المهمة"
-  - "ساعدني في تطبيق استراتيجية التحديد في JPubE على مشروعي الحالي"
 ---
 
 # Identification Strategy (jpube-identification-strategy)

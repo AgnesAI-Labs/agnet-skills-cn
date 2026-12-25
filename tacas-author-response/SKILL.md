@@ -1,6 +1,5 @@
 ---
 name: "tacas-author-response"
-name_ar: "رد المؤلفين في TACAS"
 description: >-
   Use when drafting a TACAS (ETAPS) author response for the rebuttal window, covering the short single-round rebuttal, answering soundness and benchmark-fairness objections with checkable evidence, addressing artifact concerns for tool papers, respecting the per-category blind model when it applies, and reading which objections a rebuttal can and cannot move.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - tacas
   - author
@@ -18,14 +16,10 @@ examples:
   - Use tacas author response for this task
   - Help me apply tacas author response to my current project
 name_zh: "TACAS 作者答复"
-description_ar: "استخدمه عند صياغة رد مؤلفي TACAS (ETAPS) لنافذة الرد، ويغطي الرد القصير في جولة واحدة، والإجابة عن اعتراضات السلامة وعدالة المعايير بأدلة قابلة للفحص، ومعالجة مخاوف المخرجات لأوراق الأدوات، واحترام النموذج الأعمى لكل فئة عند انطباقه، وقراءة أي الاعتراضات يستطيع الرد تحريكها وأيها لا."
 description_zh: "在 TACAS（ETAPS）审稿回复窗口内撰写作者答复：只有一轮简短发言机会，重点纠正误读并给出可核查事实回应可靠性与基准公平性质疑，兼顾工具论文的制品问题，并判断哪些意见值得争、哪些争不动。"
 examples_zh:
   - "TACAS 审稿意见出来了，帮我在 rebuttal 里回应算法可靠性和基准公平性的质疑"
   - "这是 TACAS 工具论文的答复窗口，帮我挑出真正影响录用的意见来回应"
-examples_ar:
-  - "استخدم رد المؤلفين في TACAS لهذه المهمة"
-  - "ساعدني في تطبيق رد المؤلفين في TACAS على مشروعي الحالي"
 ---
 
 # TACAS Author Response

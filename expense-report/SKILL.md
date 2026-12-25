@@ -1,6 +1,5 @@
 ---
 name: expense-report
-name_ar: "تقرير المصروفات"
 description: >-
   Organize, categorize, and summarize business expenses for reimbursement and
   tax preparation. Use when a user asks to create an expense report, organize
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - expense
   - report
@@ -24,15 +22,11 @@ examples:
   - Use expense report for this task
   - Help me apply expense report to my current project
 name_zh: "费用报销汇总"
-description_ar: "ينظّم مصروفات الأعمال ويصنّفها ويلخصها لطلب التعويض وإعداد الضرائب. يُستخدم عندما يطلب المستخدم إنشاء تقرير مصروفات، أو تنظيم الإيصالات، أو تصنيف المصروفات، أو تلخيص الإنفاق، أو تجهيز المصروفات للتعويض، أو تجميع مصروفات الأعمال للإقرار الضريبي. يتعامل مع الإيصالات وبيانات CSV والإدخالات اليدوية."
 description_zh: >-
   整理、分类和汇总商务费用，从收据、CSV 或手工录入中提取数据，计算总额并生成适用于报销或报税的规范报告。
 examples_zh:
   - "把这趟出差的收据整理成一份费用报销报告，按类别汇总"
   - "从这份月度消费 CSV 生成年度报税用的费用汇总表"
-examples_ar:
-  - "استخدم تقرير المصروفات لهذه المهمة"
-  - "ساعدني في تطبيق تقرير المصروفات على مشروعي الحالي"
 ---
 
 # Expense Report

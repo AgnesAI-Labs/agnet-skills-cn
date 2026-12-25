@@ -1,6 +1,5 @@
 ---
 name: meeting-analyzer
-name_ar: "محلل الاجتماعات"
 description: >-
   Use when the user shares meeting transcripts (.vtt, .srt, .txt, Otter,
   Granola, Zoom) or asks how they come across in meetings. Measures speaking
@@ -11,7 +10,6 @@ license: MIT
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 tags:
   - meeting
   - analyzer
@@ -19,15 +17,11 @@ examples:
   - Use meeting analyzer for this task
   - Help me apply meeting analyzer to my current project
 name_zh: "会议发言分析"
-description_ar: "استخدمه عندما يشارك المستخدم نصوص اجتماعات (.vtt، .srt، .txt، Otter، Granola، Zoom) أو يسأل عن صورته في الاجتماعات. يقيس نسبة التحدث وكلمات الحشو وأنماط التجنب ويقدّم تدريبًا."
 description_zh: >-
   分析会议转录文本，统计发言占比、口头禅和回避模式，并给出沟通表达、领导力与人际互动方面的具体反馈和辅导建议。
 examples_zh:
   - "分析我上周的 Zoom 会议记录，看看我的发言占比和口头禅"
   - "帮我评估我在这次会议中的表达直接性和引导能力"
-examples_ar:
-  - "استخدم محلل الاجتماعات لهذه المهمة"
-  - "ساعدني في تطبيق محلل الاجتماعات على مشروعي الحالي"
 ---
 
 # Meeting Insights Analyzer

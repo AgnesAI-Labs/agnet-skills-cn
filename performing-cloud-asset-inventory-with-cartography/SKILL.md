@@ -1,6 +1,5 @@
 ---
 name: "performing-cloud-asset-inventory-with-cartography"
-name_ar: "جرد أصول السحابة بـ Cartography"
 description: >-
   Run Cartography to sync AWS, GCP, or Azure resources into a Neo4j graph database, mapping relationships such as IAM permission chains, network paths, and cross-account trust. Use when building a cloud asset inventory, querying the graph to identify attack paths, or generating security reports across multi-cloud infrastructure.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - cloud
   - asset
@@ -19,14 +17,10 @@ examples:
   - Use performing cloud asset inventory with cartography for this task
   - Help me apply performing cloud asset inventory with cartography to my current project
 name_zh: "Cartography 云资产图谱盘点"
-description_ar: "شغّل Cartography لمزامنة موارد AWS أو GCP أو Azure في قاعدة بيانات رسم بياني Neo4j، ورسم علاقات مثل سلاسل أذونات IAM ومسارات الشبكة والثقة بين الحسابات. استخدمه عند بناء جرد أصول سحابي، أو الاستعلام عن الرسم البياني لتحديد مسارات الهجوم، أو توليد تقارير أمنية عبر بنية متعددة السحابات."
 description_zh: "运行 Cartography 把 AWS、GCP 或 Azure 资源同步到 Neo4j 图数据库，映射 IAM 权限链、网络路径和跨账号信任等关系，用于构建云资产清单、查询攻击路径和生成多云安全报告。"
 examples_zh:
   - "用 Cartography 把我们 AWS 和 GCP 的资源同步到 Neo4j 并查询跨账号信任关系"
   - "在 Neo4j 里写 Cypher 查询分析哪些 IAM 角色能到达敏感 S3 桶"
-examples_ar:
-  - "استخدم جرد أصول السحابة بـ Cartography لهذه المهمة"
-  - "ساعدني في تطبيق جرد أصول السحابة بـ Cartography على مشروعي الحالي"
 ---
 
 # Performing Cloud Asset Inventory with Cartography

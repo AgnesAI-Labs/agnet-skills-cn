@@ -1,6 +1,5 @@
 ---
 name: "analyzing-network-traffic-for-incidents"
-name_ar: "تحليل حركة الشبكة للحوادث"
 description: >-
   'Analyzes network traffic captures and flow data to identify adversary activity during security incidents, including command-and-control communications, lateral movement, data exfiltration, and exploitation attempts. Uses Wireshark, Zeek, and NetFlow analysis techniques. Activates for requests involving network traffic analysis, packet capture investigation, PCAP analysis, network forensics, C2 traffic detection, or exfiltration detection. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - network
   - traffic
@@ -18,14 +16,10 @@ examples:
   - Use analyzing network traffic for incidents for this task
   - Help me apply analyzing network traffic for incidents to my current project
 name_zh: "事件响应网络流量分析"
-description_ar: "يحلل لقطات حركة الشبكة وبيانات التدفق لتحديد نشاط الخصم أثناء الحوادث الأمنية، بما في ذلك اتصالات القيادة والتحكم (C2) والحركة الجانبية وتسريب البيانات ومحاولات الاستغلال. يستخدم تقنيات تحليل Wireshark وZeek وNetFlow. يُفعَّل مع الطلبات المتعلقة بتحليل حركة الشبكة أو التحقيق في لقطات الحزم أو تحليل PCAP أو التحليل الجنائي للشبكة أو كشف حركة C2 أو كشف التسريب."
 description_zh: "分析网络抓包与流量数据以识别事件中的攻击者活动，包括 C2 通信、横向移动、数据外泄和漏洞利用尝试，运用 Wireshark、Zeek 与 NetFlow 技术；适用于 PCAP 调查、网络取证以及 C2 或外传流量的确认。"
 examples_zh:
   - "基于这份 PCAP 复盘事件，确认主机有没有 C2 回连和外泄流量"
   - "用 Zeek 日志分析这次入侵中攻击者在内网横向移动的路径"
-examples_ar:
-  - "استخدم تحليل حركة الشبكة للحوادث لهذه المهمة"
-  - "ساعدني في تطبيق تحليل حركة الشبكة للحوادث على مشروعي الحالي"
 ---
 
 # Analyzing Network Traffic for Incidents

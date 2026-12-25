@@ -1,6 +1,5 @@
 ---
 name: "jegeo-topic-selection"
-name_ar: "اختيار الموضوع — JEG"
 description: >-
   Use when choosing or sharpening the research question for a Journal of Economic Geography (JEG) manuscript so it genuinely bridges geographical economics and human geography. Tests two-community fit and scope; it does not invent evidence or citations.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jegeo
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use jegeo topic selection for this task
   - Help me apply jegeo topic selection to my current project
 name_zh: "《Journal of Economic Geography》选题定位"
-description_ar: "استخدمها عند اختيار أو صقل سؤال البحث لمخطوطة Journal of Economic Geography (JEG) بحيث يجسر حقًا بين الاقتصاد الجغرافي والجغرافيا البشرية. تختبر ملاءمة المجتمعين والنطاق؛ ولا تختلق أدلة أو استشهادات."
 description_zh: "用「双社群测试」判断研究问题是否真正连接地理经济学与人文地理学，避免只是披着 JEG 外衣的城市经济学、贸易或一般应用微观选题，并在动工前校准契合度。"
 examples_zh:
   - "我的选题是不是更像 Journal of Urban Economics 而不是 JEG 的论文"
   - "帮我用双社群标准检验这个集聚选题能不能投 JEG"
-examples_ar:
-  - "استخدم اختيار الموضوع — JEG لهذه المهمة"
-  - "ساعدني في تطبيق اختيار الموضوع — JEG على مشروعي الحالي"
 ---
 
 # Topic Selection (jegeo-topic-selection)

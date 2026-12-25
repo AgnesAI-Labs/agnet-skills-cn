@@ -1,6 +1,5 @@
 ---
 name: "qje-topic-selection"
-name_ar: "اختيار الموضوع في QJE"
 description: >-
   Use when scoping or pressure-testing a research question for a Quarterly Journal of Economics (QJE) submission — checks fit, the "big idea" bar, and breadth of the takeaway for QJE's general-interest readership. Diagnoses scope fit; it does not design the empirics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - qje
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use qje topic selection for this task
   - Help me apply qje topic selection to my current project
 name_zh: "《Quarterly Journal of Economics》选题定位"
-description_ar: "استخدمها عند تحديد نطاق سؤال بحثي أو اختباره بإجهاد لتقديم إلى Quarterly Journal of Economics (QJE) — تفحص الملاءمة ومعيار «الفكرة الكبيرة» واتساع الخلاصة لقراء QJE العامين. تشخّص ملاءمة النطاق؛ ولا تصمم التجريبيات."
 description_zh: "评估研究问题是否达到《Quarterly Journal of Economics》（QJE）的选题标准：核查问题的重要性、是否具备“大想法”以及结论对广义读者的普适性，并帮助收窄或重塑研究问题。只做选题范围与匹配诊断，不涉及具体实证设计。"
 examples_zh:
   - "帮我看这个研究问题够不够 QJE 的“大想法”标准，还是只适合领域期刊"
   - "我有一组数据但讲不出广泛启示，帮我重新框定成 QJE 题目"
-examples_ar:
-  - "استخدم اختيار الموضوع في QJE لهذه المهمة"
-  - "ساعدني في تطبيق اختيار الموضوع في QJE على مشروعي الحالي"
 ---
 
 # Topic Selection & Fit (qje-topic-selection)

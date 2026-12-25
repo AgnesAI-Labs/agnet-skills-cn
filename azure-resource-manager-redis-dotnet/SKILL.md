@@ -1,23 +1,17 @@
 ---
 name: azure-resource-manager-redis-dotnet
-name_ar: "Azure Cache for Redis عبر ARM لـ .NET"
 name_zh: "Redis 缓存管理 .NET"
-description_ar: "SDK لـ Azure Resource Manager الخاص بـ Redis في .NET. تُستخدم لعمليات مستوى الإدارة: إنشاء نسخ Azure Cache for Redis وقواعد جدار الحماية ومفاتيح الوصول وجداول التصحيحات والخوادم المرتبطة (التكرار الجغرافي) ونقاط النهاية الخاصة وإدارتها عبر Azure Resource Manager. ليست لعمليات مستوى البيانات (get/set للمفاتيح، pub/sub) — استخدم StackExchange.Redis لذلك. المحفزات: «Redis cache»، «create Redis»، «manage Redis»، «ARM Redis»، «RedisResource»، «provision Redis»، «Azure Cache for Redis»."
 description: "Azure Resource Manager SDK for Redis in .NET. Use for MANAGEMENT PLANE operations: creating/managing Azure Cache for Redis instances, firewall rules, access keys, patch schedules, linked servers (geo-replication), and private endpoints via Azure Resource Manager. NOT for data plane operations (get/set keys, pub/sub) - use StackExchange.Redis for that. Triggers: \"Redis cache\", \"create Redis\", \"manage Redis\", \"ARM Redis\", \"RedisResource\", \"provision Redis\", \"Azure Cache for Redis\"."
 description_zh: "Azure Cache for Redis .NET 管理面 SDK：创建和管理缓存实例、防火墙、访问密钥、补丁计划、异地复制与私有端点。数据面读写请用 StackExchange.Redis。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 examples:
   - "Provision an Azure Cache for Redis instance"
   - "Rotate the Redis access keys"
 examples_zh:
   - "开通一个 Azure Redis 缓存实例"
   - "轮换一下 Redis 访问密钥"
-examples_ar:
-  - "زوّد نسخة Azure Cache for Redis"
-  - "دوّر مفاتيح وصول Redis"
 author: Microsoft
 version: 1.0.0
 tags:

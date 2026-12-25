@@ -1,6 +1,5 @@
 ---
 name: "agriculture-ecosystems-and-environment"
-name_ar: "Agriculture, Ecosystems & Environment"
 description: >-
   Use when targeting Agriculture, Ecosystems & Environment or deciding whether an agroecosystem-environment manuscript fits this venue. Encodes the journal's fit, the field-to-landscape environmental-outcome bar, data-reporting expectations, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - agriculture
   - ecosystems
@@ -18,14 +16,10 @@ examples:
   - Use agriculture ecosystems and environment for this task
   - Help me apply agriculture ecosystems and environment to my current project
 name_zh: "《Agriculture, Ecosystems & Environment》期刊匹配"
-description_ar: "يُستخدم عند استهداف Agriculture, Ecosystems & Environment أو تقرير مدى ملاءمة مخطوطة بيئة النظم الزراعية لهذا المحفل. يضبط ملاءمة المجلة، وعتبة النتيجة البيئية من الحقل إلى المشهد، وتوقعات الإبلاغ عن البيانات، والأسلوب الداخلي، وإعادة فحص التقديم الرسمي، ومحددات الرفض السريع."
 description_zh: "核实稿件是否适合 Elsevier 的《Agriculture, Ecosystems & Environment》（AGEE）：核心贡献须是田块到景观尺度的农业生态系统管理环境效应，如养分与温室气体通量、生物多样性、水土质量和生态系统服务，而非纯产量研究。"
 examples_zh:
   - "我的农业管理对土壤氮流失影响的研究，契合 AGEE 还是该投农学期刊？"
   - "这个田块尺度试验怎么重新框架才能达到 AGEE 的环境效应要求？"
-examples_ar:
-  - "استخدم Agriculture, Ecosystems & Environment لهذه المهمة"
-  - "ساعدني في تطبيق Agriculture, Ecosystems & Environment على مشروعي الحالي"
 ---
 
 # Agriculture, Ecosystems & Environment (agriculture-ecosystems-and-environment)

@@ -1,6 +1,5 @@
 ---
 name: "journal-of-shenyang-sport-university"
-name_ar: "دليل التقديم إلى مجلة جامعة شنيانغ للرياضة"
 description: >-
   Use when targeting 《沈阳体育学院学报》(Journal of Shenyang Sport University) — a CSSCI comprehensive sport-science journal hosted by Shenyang Sport University in northeast China, covering the full breadth of sport science with a recognized strength in winter sport (冰雪运动) alongside training, exercise science and sport humanities & social science. Best for well-evidenced studies across sub-fields, and a natural home for winter-sport / ice-and-snow research; route to specialist venues when a sharper home exists.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - shenyang
@@ -19,14 +17,10 @@ examples:
   - Use journal of shenyang sport university for this task
   - Help me apply journal of shenyang sport university to my current project
 name_zh: "《沈阳体育学院学报》期刊匹配"
-description_ar: "استخدم هذه المهارة عند استهداف 《沈阳体育学院学报》 (Journal of Shenyang Sport University) — مجلة CSSCI شاملة في علوم الرياضة تستضيفها جامعة شنيانغ للرياضة في شمال شرق الصين، وتغطي كامل اتساع علوم الرياضة مع قوة معروفة في الرياضات الشتوية (冰雪运动) إلى جانب التدريب وعلوم التمارين وعلوم الرياضة الإنسانية والاجتماعية. الأنسب للدراسات جيدة الإثبات عبر التخصصات الفرعية، وموطن طبيعي لأبحاث الرياضات الشتوية/الثلج والجليد؛ وجّهها إلى منصات متخصصة حين يوجد موطن أدق."
 description_zh: "判断体育学各子学科稿件是否适合《沈阳体育学院学报》，该刊为东北的 CSSCI 综合体育学报，以冰雪运动和冬季项目研究见长，兼顾训练、运动人体科学与体育人文社科，并说明问题、设计、证据闭环的要求与改投路线。"
 examples_zh:
   - "这篇后冬奥冰雪产业政策的稿子适合投《沈阳体育学院学报》吗？"
   - "按《沈阳体育学院学报》的要求检查研究设计完整性"
-examples_ar:
-  - "استخدم دليل التقديم إلى مجلة جامعة شنيانغ للرياضة لهذه المهمة"
-  - "ساعدني في تطبيق دليل التقديم إلى مجلة جامعة شنيانغ للرياضة على مشروعي الحالي"
 ---
 
 # 《沈阳体育学院学报》投稿（journal-of-shenyang-sport-university）

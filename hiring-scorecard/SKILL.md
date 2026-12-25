@@ -1,6 +1,5 @@
 ---
 name: hiring-scorecard
-name_ar: "بطاقة تقييم التوظيف"
 description: >-
   Creates structured hiring scorecards for any role. Takes job title,
   requirements, and team context. Generates comprehensive scorecard with
@@ -12,7 +11,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - hiring
   - scorecard
@@ -20,15 +18,11 @@ examples:
   - Use hiring scorecard for this task
   - Help me apply hiring scorecard to my current project
 name_zh: "招聘评分卡"
-description_ar: "ينشئ بطاقات تقييم توظيف منظمة لأي دور. يأخذ المسمى الوظيفي والمتطلبات وسياق الفريق. يولّد بطاقة تقييم شاملة بمعيار تسجيل مرجّح وأسئلة مقابلة لكل كفاءة ومصفوفة تقييم وأعلام حمراء/خضراء وأسئلة التحقق من المراجع."
 description_zh: >-
   根据岗位名称、要求和团队背景生成结构化招聘评分卡，包含加权评分细则、各能力项的面试问题、评估矩阵、红旗与绿灯信号和背景调查问题。
 examples_zh:
   - "帮我给高级后端工程师岗位做一份面试评分卡"
   - "为这个产品经理岗位设计加权评分标准和面试问题"
-examples_ar:
-  - "استخدم بطاقة تقييم التوظيف لهذه المهمة"
-  - "ساعدني في تطبيق بطاقة تقييم التوظيف على مشروعي الحالي"
 ---
 
 # Hiring Scorecard Generator

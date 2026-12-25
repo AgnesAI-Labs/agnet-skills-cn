@@ -1,6 +1,5 @@
 ---
 name: "eurovis"
-name_ar: "مؤتمر EuroVis للتصور"
 description: >-
   Use when targeting EuroVis (EuroVis) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for visualization.
 author: "brycewang-stanford"
@@ -9,21 +8,16 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - eurovis
 examples:
   - Use eurovis for this task
   - Help me apply eurovis to my current project
 name_zh: "EuroVis 会议匹配"
-description_ar: "يُستخدم عند استهداف EuroVis أو تقييم مدى ملاءمة مخطوطة علوم حاسوب لهذا الملتقى. يضم معايير الملاءمة للمؤتمر، والتأطير، ومستوى الأدلة، وفحوصات دورة التقديم، وموقف الرد على المراجعات، ومخاطر الرفض المكتبي في مجال التصور المرئي."
 description_zh: "评估可视化论文与欧洲可视化会议 EuroVis 的契合程度，涵盖信息可视化、可视分析和科学可视化，重点看专业新颖性与分析价值，并提示投稿周期与桌拒风险。"
 examples_zh:
   - "这篇可视分析论文投 EuroVis 还是 IEEE VIS 更合适？"
   - "EuroVis 审稿人最看重可视化的哪部分贡献？"
-examples_ar:
-  - "استخدم مؤتمر EuroVis للتصور لهذه المهمة"
-  - "ساعدني في تطبيق مؤتمر EuroVis للتصور على مشروعي الحالي"
 ---
 
 # EuroVis (EuroVis)

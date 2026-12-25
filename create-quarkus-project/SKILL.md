@@ -1,23 +1,17 @@
 ---
 name: create-quarkus-project
-name_ar: "إنشاء مشروع Quarkus"
 name_zh: "Quarkus 项目脚手架"
-description_ar: "أنشئ مشروع Quarkus جديداً (Maven أو Gradle) باستخدام Quarkus CLI أو code.quarkus.io API أو إضافة Maven، واختر الإضافات، وشغّله في وضع التطوير. استخدمه عند الطلب لبناء هيكل أو تمهيد أو بدء تطبيق Quarkus أو REST API."
 description: Create a new Quarkus project (Maven or Gradle) with the Quarkus CLI, code.quarkus.io API or Maven plugin, choose extensions, and run it in dev mode. Use when asked to scaffold, bootstrap or start a Quarkus application or REST API.
 description_zh: "用 Quarkus CLI、code.quarkus.io API 或 Maven 插件创建新的 Quarkus 项目（Maven/Gradle），选择扩展并以 dev 模式运行。要新建 Quarkus 应用或 REST API 时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Scaffold a new Quarkus project"
   - "Start this Quarkus app in dev mode"
 examples_zh:
   - "搭一个新的 Quarkus 项目"
   - "以 dev 模式跑这个 Quarkus 应用"
-examples_ar:
-  - "ابنِ هيكل مشروع Quarkus جديد"
-  - "ابدأ تطبيق Quarkus هذا في وضع التطوير"
 author: GitHub
 version: 1.0.0
 tags:

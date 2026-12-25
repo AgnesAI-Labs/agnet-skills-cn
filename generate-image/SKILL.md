@@ -1,23 +1,17 @@
 ---
 name: generate-image
-name_ar: "توليد الصور"
 name_zh: "AI 生图"
-description_ar: "توليد الصور باستخدام الذكاء الاصطناعي. يُستخدم عند الطلب توليد صور أو textures أو أيقونات أو sprites أو أعمال فنية أو أصول بصرية أو mockups أو إنشاؤها. يدعم OpenAI (gpt-image-2) وGoogle Gemini (Nano Banana). يتطلب مفتاح API للمزوّد المختار."
 description: Generate images using AI. Use when asked to generate, create, or make images, textures, icons, sprites, artwork, visual assets, or mockups. Supports OpenAI (gpt-image-2) and Google Gemini (Nano Banana). Requires an API key for the chosen provider.
 description_zh: "用 AI 生成图像：纹理、图标、精灵图、美术素材或 mockup，支持 OpenAI（gpt-image-2）与 Google Gemini（Nano Banana），需要所选供应商的 API key。需要生成图片时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 examples:
   - "Generate an icon for our app"
   - "Create a hero image for the landing page"
 examples_zh:
   - "给我们的应用生成一个图标"
   - "给落地页做一张主视觉"
-examples_ar:
-  - "ولّد أيقونة لتطبيقنا"
-  - "أنشئ صورة رئيسية لصفحة الهبوط"
 author: GitHub
 version: 2.1.0
 tags:

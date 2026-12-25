@@ -7,13 +7,8 @@ description_zh: >-
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-description_ar: "حوّل مواد المنتج والتغليف والمؤهلات والمنصة المستهدفة والجمهور والمراجع البصرية إلى خطة بصرية قابلة للتنفيذ للتجارة الإلكترونية: استراتيجية التحويل، ولوحات الصور الرئيسية وصفحة التفاصيل وListing وA+، ونصوص الصور، وملاحظات التصميم، ومطالبات توليد الصور، ومراجعة الأدلة والامتثال — لـ Taobao وTmall وJD وPinduoduo وDouyin وAmazon وShopify وTikTok Shop وTemu وShopee وLazada. لا يختلق المؤهلات أو البيانات أو المبيعات أو المراجعات أو الشهادات أو ادعاءات الفعالية."
-name_ar: "التخطيط البصري وكتابة النصوص للتجارة الإلكترونية"
-category_name_ar: "التصميم والإبداع"
 examples_zh:
   - 为一款 480ml 随行保温杯策划 5 张淘宝主图，目标用户是通勤和上学人群。卖点是杯身轻便、杯盖可拆洗，有米白和浅绿两种颜色。请提供每张图的构图、图内文案和生图提示词，不要编造未提供的性能或认证信息。
-examples_ar:
-  - "خطّط لخمس صور رئيسية على Taobao لكوب حرارى سعة 480 مل للمتنقلين والطلاب: جسم خفيف، وغطاء قابل للفك، ولونان أبيض وأخضر فاتح. أعطني التكوين والنص والمطالبة لكل صورة، دون اختلاق مواصفات أو شهادات."
 examples:
   - Plan five Taobao main images for a 480ml insulated tumbler aimed at commuters and students. Selling points are a light body, a removable lid for washing, and off-white and light green colorways. Give me the composition, on-image copy, and generation prompt for each image, and do not invent specs or certifications.
 author: feichanggege

@@ -1,6 +1,5 @@
 ---
 name: gemini-cli
-name_ar: "أداة Gemini CLI"
 description: >-
   Gemini CLI is Google's open-source AI agent for the terminal: it reads and
   edits code, runs shell commands, and connects to MCP servers using Gemini
@@ -15,7 +14,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - ai-coding
   - terminal
@@ -26,15 +24,11 @@ examples:
   - Use gemini cli for this task
   - Help me apply gemini cli to my current project
 name_zh: "Gemini CLI 终端智能体"
-description_ar: "Gemini CLI هو وكيل ذكاء اصطناعي مفتوح المصدر من Google للطرفية: يقرأ الشيفرة ويعدّلها، ويشغّل أوامر الصدفة، ويتصل بخوادم MCP باستخدام نماذج Gemini. يُستخدم عندما يطلب أحد تثبيت Gemini CLI أو تشغيل gemini في سكربت أو إعداد GEMINI.md أو إضافة خادم MCP إلى Gemini CLI أو عزل Gemini CLI في صندوق رمل أو تسجيل الدخول إلى Gemini CLI. يغطي التثبيت الحالي والمصادقة (انتهت الطبقة المجانية لحسابات Google في 18 يونيو 2026) والوضع بلا واجهة وGEMINI.md وMCP وSandboxing."
 description_zh: >-
   Google 开源终端 AI 代理，使用 Gemini 模型读写代码、执行 shell 命令并连接 MCP 服务器，支持 GEMINI.md 项目上下文、无头模式、认证和沙箱。
 examples_zh:
   - "帮我安装并登录 Gemini CLI，顺便配置 GEMINI.md 和沙箱模式"
   - "在 CI 里用 Gemini CLI 无头模式每晚生成依赖更新报告"
-examples_ar:
-  - "استخدم أداة Gemini CLI لهذه المهمة"
-  - "ساعدني في تطبيق أداة Gemini CLI على مشروعي الحالي"
 ---
 
 # Gemini CLI — Google's AI Coding Agent for the Terminal

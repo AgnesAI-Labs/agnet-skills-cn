@@ -1,6 +1,5 @@
 ---
 name: test-generator
-name_ar: "مولّد الاختبارات"
 description: >-
   Generate unit, integration, and end-to-end tests for existing code. Use when a
   user asks to write tests, add test coverage, create unit tests, generate
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - testing
   - unit-tests
@@ -25,15 +23,11 @@ examples:
   - Use test generator for this task
   - Help me apply test generator to my current project
 name_zh: "测试代码生成"
-description_ar: "يولّد اختبارات الوحدة والتكامل والاختبارات الشاملة للكود الموجود. يُستخدم عندما يطلب المستخدم كتابة اختبارات أو إضافة تغطية اختبارات أو إنشاء اختبارات وحدة أو توليد اختبارات تكامل أو بناء اختبارات e2e أو تحسين تغطية الكود أو كتابة مواصفات أو إضافة الاختبار إلى مشروع. يدعم Jest وVitest وPytest وPlaywright وReact Testing Library وCypress. يحلل الكود لإنتاج تأكيدات ذات معنى وحالات حدية وإعدادات محاكاة."
 description_zh: >-
   为现有代码生成单元测试、集成测试和端到端测试，支持 Jest、Vitest、Pytest、Playwright、React Testing Library 和 Cypress，自动分析代码并产出有意义的断言、边界用例和 mock 设置。
 examples_zh:
   - "帮我给这个工具函数模块生成完整的 Jest 单元测试"
   - "为这个登录流程生成 Playwright 端到端测试，覆盖异常情况"
-examples_ar:
-  - "استخدم مولّد الاختبارات لهذه المهمة"
-  - "ساعدني في تطبيق مولّد الاختبارات على مشروعي الحالي"
 ---
 
 # Test Generator

@@ -1,23 +1,17 @@
 ---
 name: agents-md
-name_ar: "AGENTS.md"
 name_zh: "AGENTS.md 维护"
-description_ar: "ينشئ ويصون ملفات تعليمات المشروع الموجزة AGENTS.md وCLAUDE.md. يُستخدم عند طلب إنشاء AGENTS.md أو تحديثه، أو صيانة توثيق الوكلاء، أو إعداد CLAUDE.md، أو توثيق أعراف وكلاء المستودع، أو إبقاء تعليمات وكلاء البرمجة أدنى حد ومسنودة بمراجع."
 description: Creates and maintains concise AGENTS.md and CLAUDE.md project instruction files. Use when asked to create AGENTS.md, update AGENTS.md, maintain agent docs, set up CLAUDE.md, document repository agent conventions, or keep coding-agent instructions minimal and reference-backed.
 description_zh: "创建和维护精炼的 AGENTS.md 与 CLAUDE.md 项目指令文件，保持编码代理指令简短且有引用支撑。当被要求创建或更新 AGENTS.md、整理代理约定文档时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Create an AGENTS.md for this repo"
   - "Update our CLAUDE.md conventions"
 examples_zh:
   - "给这个仓库创建 AGENTS.md"
   - "更新一下我们的 CLAUDE.md 约定"
-examples_ar:
-  - "أنشئ AGENTS.md لهذا المستودع"
-  - "حدّث أعراف CLAUDE.md لدينا"
 author: Sentry
 version: 1.0.0
 tags:

@@ -1,6 +1,5 @@
 ---
 name: "ceq-topic-selection"
-name_ar: "اختيار موضوع CEQ"
 description: >-
   Use when shaping or sharpening a 《经济学(季刊)》 (China Economic Quarterly, CEQ) research question — turning data/correlation into a clean causal, model-able, internationally-legible topic that a field economist can recognize as a contribution. Use before literature review and identification.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ceq
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use ceq topic selection for this task
   - Help me apply ceq topic selection to my current project
 name_zh: "《经济学(季刊)》选题定位"
-description_ar: "تُستخدم عند تشكيل أو شحذ سؤال بحثي لـ 《经济学(季刊)》(China Economic Quarterly، CEQ) — تحويل البيانات/الارتباط إلى موضوع سببي نظيف قابل للنمذجة وواضح دوليًا يمكن لخبير اقتصاد ميداني أن يعترف به كمساهمة. تُستخدم قبل مراجعة الأدبيات والتحديد."
 description_zh: "打磨或收窄《经济学(季刊)》的研究问题：把数据和相关性转化为干净因果、可建模、国际可对话的选题，让领域经济学家一眼认出贡献；适合文献综述和识别策略之前。"
 examples_zh:
   - "我手上只有数据和相关性，帮我把题目改造成 CEQ 偏好的干净因果问题"
   - "这个选题像政策评估，怎么改才让领域经济学家看出贡献？"
-examples_ar:
-  - "استخدم اختيار موضوع CEQ لهذه المهمة"
-  - "ساعدني في تطبيق اختيار موضوع CEQ على مشروعي الحالي"
 ---
 
 # 选题（ceq-topic-selection）

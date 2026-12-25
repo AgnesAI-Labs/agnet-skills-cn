@@ -1,6 +1,5 @@
 ---
 name: agent-run-forensics
-name_ar: "تحليل تشغيل الوكلاء الجنائي"
 description: >-
   Use when asked why an agent did something, what a past session or run changed,
   whether tests really passed, or to verify a session summary. Answers from the
@@ -12,7 +11,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - agent
   - run
@@ -21,15 +19,11 @@ examples:
   - Use agent run forensics for this task
   - Help me apply agent run forensics to my current project
 name_zh: "智能体运行取证"
-description_ar: "يُستخدم عند السؤال عن سبب فعل وكيل شيئًا ما، أو ما غيّرته جلسة أو تشغيل سابق، أو ما إذا كانت الاختبارات نجحت فعلًا، أو للتحقق من ملخص جلسة. يجيب من النص المسجّل لا من الذاكرة، باستخدام trace_finder.py وtrace_timeline.py وclaim_checker.py."
 description_zh: >-
   回答智能体为什么做了某件事、过去会话或运行改了什么、测试是否真的通过等问题，从记录下来的 transcript 而非记忆出发，用 trace_finder.py、trace_timeline.py 和 claim_checker.py 核对时间线与声明。
 examples_zh:
   - "查一下上个会话里是什么时候把 config.yaml 改掉的，并还原改动过程"
   - "核对这次会话总结里说的测试全部通过是否属实"
-examples_ar:
-  - "استخدم تحليل تشغيل الوكلاء الجنائي لهذه المهمة"
-  - "ساعدني في تطبيق تحليل تشغيل الوكلاء الجنائي على مشروعي الحالي"
 ---
 
 # Agent Run Forensics

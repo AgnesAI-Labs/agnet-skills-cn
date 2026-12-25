@@ -1,6 +1,5 @@
 ---
 name: animate
-name_ar: "توليد رسوم متحركة"
 description: >-
   Generate animated videos and motion graphics from natural language
   descriptions. Creates a standalone Vite + React project with Framer Motion
@@ -13,22 +12,17 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - animate
 examples:
   - Use animate for this task
   - Help me apply animate to my current project
 name_zh: "AI 动效视频生成"
-description_ar: "يولّد فيديوهات متحركة ورسومًا جرافيكية حركية من أوصاف باللغة الطبيعية. يُنشئ مشروع Vite + React مستقلًا بمشاهد Framer Motion تعمل تلقائيًا في المتصفح. يُستخدم عندما يريد المستخدم إنشاء رسوم متحركة أو جرافيك حركي أو مقدمات فيديو أو عروض تقديمية متحركة أو عروض توضيحية للمنتج."
 description_zh: >-
   根据自然语言描述生成动画视频与动态图形，输出独立的 Vite + React + Framer Motion 项目，包含 3 到 7 个自动播放的场景，适用于视频片头、动画演示和产品展示。
 examples_zh:
   - "帮我做一个 15 秒的产品发布开场动画，包含标题、问题、功能和结尾四个场景"
   - "用 Framer Motion 生成一个介绍我们数据可视化产品的动态演示页面"
-examples_ar:
-  - "استخدم توليد رسوم متحركة لهذه المهمة"
-  - "ساعدني في تطبيق توليد رسوم متحركة على مشروعي الحالي"
 ---
 
 # Animation Generator

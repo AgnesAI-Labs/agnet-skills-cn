@@ -1,6 +1,5 @@
 ---
 name: "performing-yara-rule-development-for-detection"
-name_ar: "تطوير قواعد YARA للكشف"
 description: >-
   Develops precise YARA and YARA-X rules for malware detection by identifying unique strings, byte sequences, PE header traits, and behavioral indicators in unpacked malware artifacts while minimizing false positives. Use when building detection signatures for threat hunting, classifying malware families, or authoring rules from IOCs such as C2 URLs, mutex names, and encryption constants.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - yara
   - rule
@@ -19,14 +17,10 @@ examples:
   - Use performing yara rule development for detection for this task
   - Help me apply performing yara rule development for detection to my current project
 name_zh: "YARA 检测规则编写"
-description_ar: "يطوّر قواعد YARA وYARA-X دقيقة لكشف البرمجيات الخبيثة بتحديد السلاسل الفريدة وتسلسلات البايت وسمات ترويسة PE والمؤشرات السلوكية في آثار البرمجيات الخبيثة المفكوكة مع تقليل الإيجابيات الكاذبة. استخدمه عند بناء تواقيع كشف لصيد التهديدات، أو تصنيف عائلات البرمجيات الخبيثة، أو تأليف قواعد من IOCs مثل عناوين URL للـ C2 وأسماء mutex وثوابت التشفير."
 description_zh: "为恶意软件检测编写精确的 YARA 和 YARA-X 规则，从脱壳后的样本中提取唯一字符串、字节序列、PE 头特征、C2 URL、互斥体名和加密常量，并尽量压低误报率。"
 examples_zh:
   - "根据这个样本里的 C2 URL 和互斥体名，写一条误报率低的 YARA 规则"
   - "帮我优化现有 YARA 规则，减少对正常文件的误报并适配 YARA-X"
-examples_ar:
-  - "استخدم تطوير قواعد YARA للكشف لهذه المهمة"
-  - "ساعدني في تطبيق تطوير قواعد YARA للكشف على مشروعي الحالي"
 ---
 # Performing YARA Rule Development for Detection
 

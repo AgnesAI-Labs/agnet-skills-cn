@@ -1,6 +1,5 @@
 ---
 name: exploratory-data-analysis
-name_ar: "التحليل الاستكشافي للبيانات"
 description: >-
   Performs bounded, local exploratory analysis of explicitly supported
   scientific files. Supports redacted CSV/TSV/JSON profiles; optional NumPy,
@@ -14,7 +13,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - exploratory
   - data
@@ -23,15 +21,11 @@ examples:
   - Use exploratory data analysis for this task
   - Help me apply exploratory data analysis to my current project
 name_zh: "探索性数据分析"
-description_ar: "ينفذ تحليلًا استكشافيًا محليًا محدود النطاق لملفات علمية مدعومة صراحةً. يدعم ملفات تعريف CSV/TSV/JSON المحجوبة؛ وفحصًا اختياريًا لـ NumPy وHDF5 وFASTA/FASTQ وبيانات الصور الوصفية الأساسية؛ وتدقيقات القيم المفقودة والتسرب؛ وحساسية القيم الشاذة والتحويلات؛ وهياكل تقارير EDA الصارمة. التنسيقات الأخرى للاسترشاد فقط، والتنسيقات غير المعروفة تفشل بشكل مغلق."
 description_zh: >-
   对本地受支持的科学数据文件做有边界的探索性分析，包括 CSV/TSV/JSON 概况、缺失与泄漏审计、异常值和变换敏感性检查及报告框架。
 examples_zh:
   - "对这份实验数据 CSV 做探索性分析，检查缺失值和潜在的数据泄漏"
   - "检查这个 HDF5 文件的字段结构和异常值，生成一份 EDA 报告框架"
-examples_ar:
-  - "استخدم التحليل الاستكشافي للبيانات لهذه المهمة"
-  - "ساعدني في تطبيق التحليل الاستكشافي للبيانات على مشروعي الحالي"
 ---
 
 # Exploratory Data Analysis

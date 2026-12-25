@@ -1,6 +1,5 @@
 ---
 name: "soctheory-theory-construction"
-name_ar: "بناء النظرية في Sociological Theory"
 description: >-
   Use when building the actual theory for a Sociological Theory (ST) manuscript — turning a positioned problem into defined concepts, explicit mechanisms, internally consistent propositions, and scope conditions. Constructs the theory; it does NOT stress-test the argument's validity against rivals (soctheory-argument-development) or set the domain limits (soctheory-boundary-conditions).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - soctheory
   - theory
@@ -18,14 +16,10 @@ examples:
   - Use soctheory theory construction for this task
   - Help me apply soctheory theory construction to my current project
 name_zh: "《Sociological Theory》理论构建"
-description_ar: "استخدمه عند بناء النظرية الفعلية لمخطوطة Sociological Theory (ST) — تحويل مشكلة محدّدة الموقع إلى مفاهيم معرّفة وآليات صريحة وافتراضات متسقة داخليًا وشروط نطاق. يبني النظرية؛ ولا يختبر صلاحية الحجة ضد المنافسين (soctheory-argument-development) أو يضع حدود المجال (soctheory-boundary-conditions)."
 description_zh: "构建《Sociological Theory》稿件的理论本身：从已定位的问题出发，转化为界定清楚的概念、明确机制、内部一致的命题与范围条件，让概念之间的关系由机制推出而非直接断言。"
 examples_zh:
   - "帮我把 ST 论文里的命题细化成有概念定义和机制的完整理论"
   - "我的理论论文有命题但缺少概念界定，按 ST 的构建要求补上"
-examples_ar:
-  - "استخدم بناء النظرية في Sociological Theory لهذه المهمة"
-  - "ساعدني في تطبيق بناء النظرية في Sociological Theory على مشروعي الحالي"
 ---
 
 # Theory Construction: Concepts, Mechanisms, Propositions (soctheory-theory-construction)

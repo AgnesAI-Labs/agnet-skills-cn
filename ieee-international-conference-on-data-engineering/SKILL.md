@@ -1,6 +1,5 @@
 ---
 name: "ieee-international-conference-on-data-engineering"
-name_ar: "مؤتمر ICDE"
 description: >-
   Use when targeting IEEE International Conference on Data Engineering (ICDE) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for data engineering.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ieee
   - international
@@ -20,14 +18,10 @@ examples:
   - Use ieee international conference on data engineering for this task
   - Help me apply ieee international conference on data engineering to my current project
 name_zh: "ICDE 投稿适配"
-description_ar: "استخدمه عند الاستهداف لمؤتمر IEEE International Conference on Data Engineering (ICDE) أو عند تحديد ما إذا كانت مخطوطة علوم حاسوب تناسب هذه المنصة. يرمّز ملاءمة المؤتمر وتأطيره ومعيار الأدلة وفحوص دورة التقديم وموقف الرد ومخاطر الرفض المكتبي لهندسة البيانات."
 description_zh: "评估数据工程论文与 IEEE 数据工程国际会议（ICDE）的匹配度，涵盖数据库系统、数据流、图数据、云数据管理和分析系统，要求在真实数据负载上给出系统或算法证据。"
 examples_zh:
   - "我的图数据库查询优化论文投 ICDE 还是 VLDB？"
   - "按 ICDE 的标准检查我的流式分析实验和数据规模"
-examples_ar:
-  - "استخدم مؤتمر ICDE لهذه المهمة"
-  - "ساعدني في تطبيق مؤتمر ICDE على مشروعي الحالي"
 ---
 
 # IEEE International Conference on Data Engineering (ICDE)

@@ -1,6 +1,5 @@
 ---
 name: "jmgmt-literature-positioning"
-name_ar: "تحديد الموقع في الأدبيات — JOM"
 description: >-
   Use when the contribution-relative-to-prior-work is the bottleneck for a Journal of Management (JOM) manuscript — staking the gap against the right conversation and against sibling journals (AMJ, SMJ, JMS, Org Science). Positions the paper; it does not build the theory (jmgmt-theory-development) or write the discussion (jmgmt-contribution-framing).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jmgmt
   - literature
@@ -18,14 +16,10 @@ examples:
   - Use jmgmt literature positioning for this task
   - Help me apply jmgmt literature positioning to my current project
 name_zh: "《Journal of Management》文献定位"
-description_ar: "استخدمها عندما تكون المساهمة نسبة إلى الأعمال السابقة هي العقبة لمخطوطة Journal of Management (JOM) — بتثبيت الفجوة مقابل الحوار الصحيح ومقابل المجلات الشقيقة (AMJ، SMJ، JMS، Org Science). تحدد موقع الورقة؛ ولا تبني النظرية (jmgmt-theory-development) ولا تكتب المناقشة (jmgmt-contribution-framing)."
 description_zh: "锁定《Journal of Management》（Journal of Management，JOM）稿件的文献缺口与对话对象，明确它相对于 AMJ、SMJ、JMS、Organization Science 等姊妹刊的差异，讲清本文在哪个理论对话中做出了增量贡献。"
 examples_zh:
   - "帮我在引言里点明这篇论文要加入的 JOM 理论对话，而不是泛泛综述"
   - "审稿人说我的贡献是增量的，怎么对比 AMJ 和 SMJ 的已发表文献来定位缺口？"
-examples_ar:
-  - "استخدم تحديد الموقع في الأدبيات — JOM لهذه المهمة"
-  - "ساعدني في تطبيق تحديد الموقع في الأدبيات — JOM على مشروعي الحالي"
 ---
 
 # Literature Positioning (jmgmt-literature-positioning)

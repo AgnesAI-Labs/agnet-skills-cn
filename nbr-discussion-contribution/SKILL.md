@@ -1,6 +1,5 @@
 ---
 name: "nbr-discussion-contribution"
-name_ar: "مساهمة المناقشة في 南开管理评论"
 description: >-
   Use to write the discussion section for 《南开管理评论》 (Nankai Business Review) so it loops back to the introduction's gap and advances a management theory — extension, boundary condition, or integration — rather than restating results. Use when the discussion only summarizes findings, or when the theoretical-contribution paragraph repeats the hypotheses without saying what changed in the theory.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - nbr
   - discussion
@@ -18,14 +16,10 @@ examples:
   - Use nbr discussion contribution for this task
   - Help me apply nbr discussion contribution to my current project
 name_zh: "《南开管理评论》讨论与理论贡献"
-description_ar: "استخدمه لكتابة قسم المناقشة لـ《南开管理评论》(Nankai Business Review) بحيث يعود إلى فجوة المقدمة ويطوّر نظرية إدارية — توسيعًا أو شرط حدود أو تكاملًا — بدلاً من إعادة سرد النتائج. استخدمه عندما تكتفي المناقشة بتلخيص النتائج، أو عندما تكرر فقرة المساهمة النظرية الفرضيات دون ذكر ما تغيّر في النظرية."
 description_zh: "重写《南开管理评论》稿件的讨论与理论贡献：回扣引言提出的缺口，明确以扩展、边界条件或整合哪一种方式推进管理学理论，示范如何点名理论、机制与条件，而不是复述假设结果。"
 examples_zh:
   - "讨论部分只复述了 H1 成立，按《南开管理评论》的标准怎么写出理论贡献？"
   - "帮我把理论贡献段改成边界条件命题，点名理论、机制和适用条件"
-examples_ar:
-  - "استخدم مساهمة المناقشة في 南开管理评论 لهذه المهمة"
-  - "ساعدني في تطبيق مساهمة المناقشة في 南开管理评论 على مشروعي الحالي"
 ---
 
 # 讨论与理论贡献（nbr-discussion-contribution）

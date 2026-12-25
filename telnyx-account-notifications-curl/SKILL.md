@@ -1,6 +1,5 @@
 ---
 name: "telnyx-account-notifications-curl"
-name_ar: "إشعارات الحساب — REST API (curl)"
 description: >-
   Configure notification channels and settings for account alerts and events. This skill provides REST API (curl) examples.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - account
@@ -19,14 +17,10 @@ examples:
   - Use telnyx account notifications curl for this task
   - Help me apply telnyx account notifications curl to my current project
 name_zh: "Telnyx 账户通知设置（cURL）"
-description_ar: "هيّئ قنوات الإشعارات وإعداداتها لتنبيهات الحساب وأحداثه. توفّر هذه المهارة أمثلة REST API (curl)."
 description_zh: "用 curl 调用 Telnyx REST API 配置账户告警和事件的通知渠道与通知设置，例如邮件、webhook 等通知目标及开关。"
 examples_zh:
   - "用 curl 给 Telnyx 账户加一个告警通知渠道"
   - "用 curl 查看当前的账户通知设置"
-examples_ar:
-  - "استخدم إشعارات الحساب — REST API (curl) لهذه المهمة"
-  - "ساعدني في تطبيق إشعارات الحساب — REST API (curl) على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

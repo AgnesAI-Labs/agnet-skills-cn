@@ -1,23 +1,17 @@
 ---
 name: create-canvas-extension
-name_ar: "إنشاء امتداد Canvas"
 name_zh: "Canvas 扩展开发"
-description_ar: "أنشئ أو سجّل امتداد canvas في مستودع awesome-copilot. استخدمه عند طلب بناء هيكل امتداد canvas جديد، أو إنشاء plugin.json الخاص به، أو إضافة امتداد قابل لإعادة الاستخدام إلى إضافة واحدة أو أكثر، أو ترحيل بيانات الامتداد. الامتدادات كود مصدري قابل لإعادة الاستخدام تحت extensions/؛ وبيانات الإضافة القابلة للشحن تنتمي تحت plugins/."
 description: Create or register a canvas extension in the awesome-copilot repository. Use when asked to scaffold a new canvas extension, create its plugin.json, add a reusable extension to one or more plugins, or migrate extension metadata. Extensions are reusable source under extensions/; shippable plugin manifests belong under plugins/.
 description_zh: "在 awesome-copilot 仓库创建或注册 canvas 扩展：脚手架新扩展、创建 plugin.json、给插件挂可复用扩展或迁移元数据。扩展源码放 extensions/，可交付的插件清单放 plugins/。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 examples:
   - "Scaffold a new canvas extension"
   - "Register this extension to a plugin"
 examples_zh:
   - "新建一个 canvas 扩展"
   - "把这个扩展注册到插件里"
-examples_ar:
-  - "ابنِ هيكل امتداد canvas جديد"
-  - "سجّل هذا الامتداد إلى إضافة"
 author: GitHub
 version: 1.0.0
 tags:

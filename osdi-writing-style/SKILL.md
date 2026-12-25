@@ -1,6 +1,5 @@
 ---
 name: "osdi-writing-style"
-name_ar: "أسلوب كتابة OSDI"
 description: >-
   Use when drafting or revising an OSDI paper's prose and structure — building the pain → abstraction → mechanism → measurement narrative, fitting it into the 12-page reviewed body with no appendix escape hatch (supplementary files are optional reading), front-loading the first two pages for OSDI '27's possible early review round, avoiding padding, and writing for a PC given no rebuttal to clarify with.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - osdi
   - style
@@ -17,14 +15,10 @@ examples:
   - Use osdi writing style for this task
   - Help me apply osdi writing style to my current project
 name_zh: "OSDI 写作风格"
-description_ar: "استخدمه عند صياغة نثر ورقة OSDI وبناها أو مراجعتهما — بناء سرد الألم → التجريد → الآلية → القياس، وملاءمته في المتن المراجَع من 12 صفحة دون منفذ ملحق (الملفات التكميلية قراءة اختيارية)، وتقديم أول صفحتين لاحتمال جولة المراجعة المبكرة في OSDI '27، وتجنب الحشو، والكتابة للجنة البرنامج لأن لا رد لاستيضاحها."
 description_zh: "按 OSDI 的阅读方式组织论文叙事与结构：写出“痛点→抽象→机制→测量”的主线，在 12 页无附录约束内铺陈并优先写厚前两页以应对可能的早期评审，避免注水，并面向没有审稿回复的 PC 写作。"
 examples_zh:
   - "帮我按 OSDI 的叙事弧线重构论文前两页和引言的写法"
   - "我的 OSDI 稿子像实验报告，帮我改成从问题到机制再到测量的论证结构"
-examples_ar:
-  - "استخدم أسلوب كتابة OSDI لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب كتابة OSDI على مشروعي الحالي"
 ---
 
 # OSDI Writing Style

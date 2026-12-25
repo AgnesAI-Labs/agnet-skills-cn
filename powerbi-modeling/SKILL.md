@@ -1,23 +1,17 @@
 ---
 name: powerbi-modeling
-name_ar: "نمذجة البيانات في Power BI"
 name_zh: "Power BI 建模"
-description_ar: "مساعد نمذجة دلالية لـ Power BI لبناء نماذج بيانات مُحسّنة. يُستخدم عند العمل مع النماذج الدلالية في Power BI أو إنشاء المقاييس أو تصميم مخططات النجم أو إعداد العلاقات أو تطبيق RLS أو تحسين أداء النموذج. يُفعَّل مع الأسئلة حول حسابات DAX وعلاقات الجداول وتصميم جداول الأبعاد والوقائع واصطلاحات التسمية وتوثيق النموذج والعلاقات المتعددة وأساسيات اتجاه الفلترة ومجموعات الحسابات وأفضل الممارسات في نمذجة البيانات. يتصل دائمًا بالنموذج النشط أولًا عبر أدوات MCP الخاصة بـ power-bi-modeling لفهم بنية البيانات قبل تقديم التوصيات."
 description: Power BI semantic modeling assistant for building optimized data models. Use when working with Power BI semantic models, creating measures, designing star schemas, configuring relationships, implementing RLS, or optimizing model performance. Triggers on queries about DAX calculations, table relationships, dimension/fact table design, naming conventions, model documentation, cardinality, cross-filter direction, calculation groups, and data model best practices. Always connects to the active model first using power-bi-modeling MCP tools to understand the data structure before providing guidance.
 description_zh: "Power BI 语义建模助手：度量值、星型模型、关系配置、RLS 与模型性能优化，先连接当前模型理解数据结构再给建议。建或优化语义模型时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 examples:
   - "Design a star schema for these facts"
   - "Set up RLS by region"
 examples_zh:
   - "给这些事实表设计一个星型模型"
   - "按区域配置一下行级安全"
-examples_ar:
-  - "صمّم مخطط نجم لهذه جداول الوقائع"
-  - "اضبط RLS حسب المنطقة"
 author: GitHub
 version: 1.0.0
 tags:

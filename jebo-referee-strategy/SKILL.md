@@ -1,6 +1,5 @@
 ---
 name: "jebo-referee-strategy"
-name_ar: "استراتيجية المحكمين — JEBO"
 description: >-
   Use when anticipating the objections a Journal of Economic Behavior & Organization (JEBO) referee will raise before submitting — demand effects, mechanism-vs-alternative, external validity, sibling-journal fit. Pre-empts the modal JEBO referee; it does not draft the rebuttal to a received report.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jebo
   - referee
@@ -18,14 +16,10 @@ examples:
   - Use jebo referee strategy for this task
   - Help me apply jebo referee strategy to my current project
 name_zh: "《Journal of Economic Behavior & Organization》审稿人策略"
-description_ar: "استخدمها عند توقع اعتراضات محكم Journal of Economic Behavior & Organization (JEBO) قبل التقديم — آثار الطلب، والآلية مقابل البديل، والصلاحية الخارجية، وملاءمة المجلات الشقيقة. تستبق المحكم النمطي في JEBO؛ ولا تصوغ ردًا على تقرير مستلم."
 description_zh: "投稿前预判 Journal of Economic Behavior & Organization 审稿人最可能提出的质疑：需求效应、机制与替代解释、外部有效性以及是否更像兄弟刊物，并提前修补漏洞。"
 examples_zh:
   - "帮我站在 JEBO 审稿人的角度挑一遍稿子的毛病，看哪个质疑会最致命"
   - "审稿人可能说我的结果该发在别的刊，Journal of Economic Behavior & Organization 投稿前该怎么先堵这个口？"
-examples_ar:
-  - "استخدم استراتيجية المحكمين — JEBO لهذه المهمة"
-  - "ساعدني في تطبيق استراتيجية المحكمين — JEBO على مشروعي الحالي"
 ---
 
 # Referee Strategy (jebo-referee-strategy)

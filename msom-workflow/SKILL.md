@@ -1,6 +1,5 @@
 ---
 name: "msom-workflow"
-name_ar: "سير عمل M&SOM"
 description: >-
   Use when deciding which msom-* sub-skill to invoke next, or when sequencing manuscript work from topic selection through rebuttal for a Manufacturing & Service Operations Management (M&SOM) manuscript. Routes — it does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - msom
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use msom workflow for this task
   - Help me apply msom workflow to my current project
 name_zh: "《Manufacturing & Service Operations Management》投稿流程"
-description_ar: "استخدمه عند تقرير أي مهارة msom-* فرعية تستدعيها تاليًا، أو عند ترتيب عمل المخطوطة من اختيار الموضوع إلى الرد لمخطوطة Manufacturing & Service Operations Management (M&SOM). يوجّه — ولا يستبدل — المهارات المتخصصة."
 description_zh: "“M&SOM”（Manufacturing & Service Operations Management）稿件推进的路由器：按当前阶段判断下一步该调用哪个 msom-* 子技能，把选题、写作、识别与审稿回复串起来，适合不确定下一步或整个工作流混乱时使用。"
 examples_zh:
   - "我的 M&SOM 稿件写完了引言，接下来该做哪一步？"
   - "准备投 M&SOM，帮我排一下从选题到审稿回复的完整工作流"
-examples_ar:
-  - "استخدم سير عمل M&SOM لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل M&SOM على مشروعي الحالي"
 ---
 
 # Manufacturing & Service Operations Management Workflow (msom-workflow)

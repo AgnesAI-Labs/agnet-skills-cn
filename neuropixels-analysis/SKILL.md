@@ -1,6 +1,5 @@
 ---
 name: neuropixels-analysis
-name_ar: "تحليل Neuropixels"
 description: >-
   Analyzes Neuropixels extracellular recordings end-to-end with SpikeInterface.
   Covers loading SpikeGLX/Open Ephys/NWB data, preprocessing, drift/motion
@@ -14,7 +13,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - neuropixels
   - analysis
@@ -22,15 +20,11 @@ examples:
   - Use neuropixels analysis for this task
   - Help me apply neuropixels analysis to my current project
 name_zh: "Neuropixels 记录分析"
-description_ar: "يحلل تسجيلات Neuropixels خارج الخلوية من البداية للنهاية باستخدام SpikeInterface. يغطي تحميل بيانات SpikeGLX/Open Ephys/NWB، والمعالجة المسبقة، وتصحيح الانجراف/الحركة، وفرز البصمات Kilosort4 (وCPU)، ومقاييس الجودة، وتنظيم الوحدات (قائم على العتبة، وUnitRefine القائم على النموذج، والمراجعة البصرية بمساعدة AI). استخدمه عند العمل بتسجيلات Neuropixels 1.0/2.0، أو فرز البصمات، أو تحليل الفيزيولوجيا الكهربائية خارج الخلوية."
 description_zh: >-
   基于 SpikeInterface 端到端分析 Neuropixels 细胞外电生理记录，覆盖 SpikeGLX、Open Ephys、NWB 数据加载、预处理、漂移校正、Kilosort4 峰电位分选、质量指标和单元筛选。
 examples_zh:
   - "用 SpikeInterface 处理一份 Neuropixels 2.0 记录，跑 Kilosort4 分选并做单元筛选"
   - "帮我加载 SpikeGLX 数据，检查并校正电极漂移后计算质量指标"
-examples_ar:
-  - "استخدم تحليل Neuropixels لهذه المهمة"
-  - "ساعدني في تطبيق تحليل Neuropixels على مشروعي الحالي"
 ---
 
 # Neuropixels Data Analysis

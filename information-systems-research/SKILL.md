@@ -1,6 +1,5 @@
 ---
 name: "information-systems-research"
-name_ar: "أبحاث نظم المعلومات"
 description: >-
   Use when targeting Information Systems Research (ISR) or deciding whether an information-systems behavioral / economic / design-science manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - information
   - systems
@@ -18,14 +16,10 @@ examples:
   - Use information systems research for this task
   - Help me apply information systems research to my current project
 name_zh: "《Information Systems Research》期刊匹配"
-description_ar: "يُستخدم عند استهداف Information Systems Research (ISR) أو عند تقرير مدى ملاءمة مخطوطة سلوكية/اقتصادية/تصميم علمي في نظم المعلومات لهذه الدورية. يرمّز ملاءمة الدورية وتأطيرها ومعيار المنهج والدليل وأسلوب الدورية وإعادة التحقق من الإرسال الرسمي واستراتيجيات الرفض المكتبي."
 description_zh: "判断信息系统行为、经济或设计科学稿件是否适合投 Information Systems Research（ISR）：关注理论贡献、分析模型与计量识别取向，并核对写作体例、官方投稿要求与直接拒稿风险。"
 examples_zh:
   - "我的信息系统实证论文适合投 ISR 还是 MISQ？"
   - "按 ISR 的定位帮我评估这篇设计科学稿件的贡献够不够"
-examples_ar:
-  - "استخدم أبحاث نظم المعلومات لهذه المهمة"
-  - "ساعدني في تطبيق أبحاث نظم المعلومات على مشروعي الحالي"
 ---
 
 # Information Systems Research (information-systems-research)

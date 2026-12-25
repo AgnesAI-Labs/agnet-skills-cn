@@ -1,6 +1,5 @@
 ---
 name: "cscw-submission"
-name_ar: "تقديم CSCW"
 description: >-
   Use when readying a CSCW manuscript for upload — confirming the current pathway (rolling into PACM HCI/CSCW, or ToCHI, for CSCW 2027 as of 2026-11-24), the single-column ACM template, the word-length scrutiny band, anonymization of author and community identifiers, ethics statements, and desk-risk triage.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cscw
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use cscw submission for this task
   - Help me apply cscw submission to my current project
 name_zh: "ACM CSCW 投稿检查"
-description_ar: "استخدمه عند تجهيز مخطوطة CSCW للرفع — تأكيد المسار الحالي (rolling into PACM HCI/CSCW، أو ToCHI، لـ CSCW 2027 اعتباراً من 2026-11-24)، وقالب ACM أحادي العمود، ونطاق تدقيق الطول بالكلمات، وإخفاء هوية المؤلف وبيانات المجتمع، وبيانات الأخلاقيات، وفرز مخاطر الرفض المكتبي."
 description_zh: "CSCW 投稿前的完整预检：先确认当前通道（2027 年经滚动 PACM HCI/CSCW，符合范围的 ToCHI 录用也可参会展示），再核对单栏 ACM 模板、约 5,000–12,000 词的字数审查带、作者与社区标识匿名化、伦理声明和桌拒风险。"
 examples_zh:
   - "明天要投 CSCW，帮我按 2027 滚动投稿通道检查稿件格式和匿名化"
   - "我的 CSCW 稿件 13,000 词了，投稿前要不要压缩？帮我做退稿风险排查"
-examples_ar:
-  - "استخدم تقديم CSCW لهذه المهمة"
-  - "ساعدني في تطبيق تقديم CSCW على مشروعي الحالي"
 ---
 
 # CSCW Submission

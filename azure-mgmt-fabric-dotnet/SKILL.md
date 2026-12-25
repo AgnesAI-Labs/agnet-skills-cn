@@ -1,23 +1,17 @@
 ---
 name: azure-mgmt-fabric-dotnet
-name_ar: "Azure Fabric (.NET)"
 name_zh: "Fabric 容量管理 .NET"
-description_ar: "Azure Resource Manager SDK لـ Fabric في .NET. يُستخدم لعمليات مستوى الإدارة: تجهيز سعات Microsoft Fabric وتوسيعها وتعليقها/استئنافها وفحص توفر الاسم وسرد SKUs عبر Azure Resource Manager. التشغيلات: «Fabric capacity» و«create capacity» و«suspend capacity» و«resume capacity» و«Fabric SKU» و«provision Fabric» و«ARM Fabric» و«FabricCapacityResource»."
 description: "Azure Resource Manager SDK for Fabric in .NET. Use for MANAGEMENT PLANE operations: provisioning, scaling, suspending/resuming Microsoft Fabric capacities, checking name availability, and listing SKUs via Azure Resource Manager. Triggers: \"Fabric capacity\", \"create capacity\", \"suspend capacity\", \"resume capacity\", \"Fabric SKU\", \"provision Fabric\", \"ARM Fabric\", \"FabricCapacityResource\"."
 description_zh: "Microsoft Fabric .NET 管理面 SDK：开通、扩缩、暂停/恢复 Fabric 容量，检查名称可用性并查询 SKU。管理 Fabric 算力容量时使用，工作区内数据操作另有 SDK。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Pause the Fabric capacity to save cost"
   - "Check Fabric SKU availability in our region"
 examples_zh:
   - "暂停 Fabric 容量来省成本"
   - "查一下我们区域可用的 Fabric SKU"
-examples_ar:
-  - "علّق سعة Fabric لتوفير التكلفة"
-  - "تحقق من توفر Fabric SKU في منطقتنا"
 author: Microsoft
 version: 1.0.0
 tags:

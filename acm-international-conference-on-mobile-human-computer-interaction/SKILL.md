@@ -1,6 +1,5 @@
 ---
 name: "acm-international-conference-on-mobile-human-computer-interaction"
-name_ar: "مؤتمر MobileHCI للتفاعل المتنقل"
 description: >-
   Use when targeting ACM International Conference on Mobile Human-Computer Interaction (MobileHCI) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for mobile HCI.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - acm
   - international
@@ -22,14 +20,10 @@ examples:
   - Use acm international conference on mobile human computer interaction for this task
   - Help me apply acm international conference on mobile human computer interaction to my current project
 name_zh: "ACM MobileHCI 会议匹配"
-description_ar: "يُستخدم عند استهداف ACM International Conference on Mobile Human-Computer Interaction (MobileHCI) أو تقرير مدى ملاءمة مخطوطة علوم حاسوب لهذا المحفل. يضبط ملاءمة المؤتمر، والتأطير، وعتبة الأدلة، وفحوص دورة التقديم، وموقف الرد، ومخاطر الرفض السريع (desk-reject) للتفاعل بين الإنسان والحاسوب على الأجهزة المتنقلة."
 description_zh: "移动交互、可穿戴界面、设备端传感、移动用户研究与交互设计论文的 MobileHCI 匹配：判断是否适合 ACM MobileHCI，并覆盖贡献框架、设备约束下的证据标准、投稿周期核查、审稿回复策略和桌拒风险。"
 examples_zh:
   - "我这篇智能手表手势交互的用户研究适不适合投 MobileHCI？"
   - "帮我按 MobileHCI 的要求补充这篇移动端界面的设备约束和用户证据"
-examples_ar:
-  - "استخدم مؤتمر MobileHCI للتفاعل المتنقل لهذه المهمة"
-  - "ساعدني في تطبيق مؤتمر MobileHCI للتفاعل المتنقل على مشروعي الحالي"
 ---
 
 # ACM International Conference on Mobile Human-Computer Interaction (MobileHCI)

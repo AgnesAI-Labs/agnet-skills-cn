@@ -1,6 +1,5 @@
 ---
 name: find-community
-name_ar: "العثور على المجتمع المناسب"
 description: >-
   Finds the places where a defined group of customers already talks to each
   other, measures each place for activity, how often the target problem comes
@@ -16,7 +15,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - community
   - audience-research
@@ -27,15 +25,11 @@ examples:
   - Use find community for this task
   - Help me apply find community to my current project
 name_zh: "客户社区发现与参与"
-description_ar: "يعثر على الأماكن التي يتحدث فيها بالفعل جمهور محدد من العملاء مع بعضهم، ويقيس نشاط كل مكان ومدى تكرار مشكلة المستهدف وإشارات الشراء وقواعد النشر، ويعيد خريطة مجتمعات مرتبة مع خطة مشاركة لمدة 30 يومًا. يُستخدم عندما يسأل أحد «أين يتواجد عملائي»، «أي مجتمع أبني له»، «ابحث عن subreddits ومنتديات لمنتجي»، «من الذي أخدمه»، «كيف أشارك دون إزعاج»، أو «هل أبدأ مجتمعي الخاص». يغطي المؤسسين الذين يختارون جمهورًا لخدمته، والمنتجات التي ليس لها جمهور بعد، وأدوات المطورين، والمهن المحلية، ومجالات B2B."
 description_zh: >-
   找出目标客户已经聚集的论坛、subreddit、群组、行业协会等社区，评估各社区的活跃度、目标问题出现频率、购买信号和发帖规则，输出排名社区地图和 30 天参与计划。
 examples_zh:
   - "我的产品是给理疗诊所老板用的，帮找找他们都混在哪些社区"
   - "想为开发者工具找推广社区，怎么参与才不像发广告"
-examples_ar:
-  - "استخدم العثور على المجتمع المناسب لهذه المهمة"
-  - "ساعدني في تطبيق العثور على المجتمع المناسب على مشروعي الحالي"
 ---
 
 # Find Community

@@ -1,23 +1,17 @@
 ---
 name: pydantic-models-py
-name_ar: "نماذج Pydantic في Python"
 name_zh: "Pydantic 模型"
-description_ar: "أنشئ نماذج Pydantic تتبع النمط متعدد النماذج بمتغيرات Base وCreate وUpdate وResponse وInDB. استخدمه عند تعريف مخططات طلبات/استجابات API، أو نماذج قواعد البيانات، أو التحقق من البيانات في تطبيقات Python باستخدام Pydantic v2."
 description: Create Pydantic models following the multi-model pattern with Base, Create, Update, Response, and InDB variants. Use when defining API request/response schemas, database models, or data validation in Python applications using Pydantic v2.
 description_zh: "按多模型模式创建 Pydantic 模型：Base、Create、Update、Response 与 InDB 变体，用于 API 请求/响应 schema、数据模型与校验（Pydantic v2）。定义 API 契约时使用。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 examples:
   - "Create CRUD models for this resource"
   - "Define the response schema properly"
 examples_zh:
   - "给这个资源建一套增删改查模型"
   - "把响应 schema 定义规范"
-examples_ar:
-  - "أنشئ نماذج CRUD لهذا المورد"
-  - "عرّف مخطط الاستجابة بشكل صحيح"
 author: Microsoft
 version: 1.0.0
 tags:

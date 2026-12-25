@@ -1,6 +1,5 @@
 ---
 name: "telnyx-twilio-migration"
-name_ar: "الترحيل من Twilio"
 description: >-
   Migrate from Twilio to Telnyx. Orchestrates a complete 6-phase migration: discovery, planning, setup, code migration, validation, and cleanup. Covers voice (TwiML to TeXML, Call Control API), messaging, WebRTC, SIP trunking, verify, fax, video, IoT, number lookup, and porting. Includes automated scanners, validation scripts, and integration tests.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - twilio
@@ -18,14 +16,10 @@ examples:
   - Use telnyx twilio migration for this task
   - Help me apply telnyx twilio migration to my current project
 name_zh: "Twilio 迁移至 Telnyx"
-description_ar: "رحّل من Twilio إلى Telnyx. ينسّق ترحيلًا كاملًا من 6 مراحل: الاكتشاف، والتخطيط، والإعداد، وترحيل الشيفرة، والتحقق، والتنظيف. يغطي الصوت (TwiML إلى TeXML، وCall Control API)، والمراسلة، وWebRTC، وSIP trunking، والتحقق، والفاكس، والفيديو، وIoT، والبحث عن الأرقام، والترحيل. يتضمن ماسحات آلية وسكربتات تحقق واختبارات تكامل."
 description_zh: "从 Twilio 迁移到 Telnyx 的六阶段流程：发现、规划、环境搭建、代码改造、验证和清理，覆盖 TwiML 转 TeXML 与 Call Control、消息、WebRTC、SIP 中继、Verify、传真、视频、IoT、号码查询和携号转网，含扫描器、校验脚本与集成测试。"
 examples_zh:
   - "帮我评估现有 Twilio 语音应用迁移到 Telnyx 的步骤"
   - "把 Twilio 的 TwiML 代码和短信调用迁移到 Telnyx TeXML 与消息 API"
-examples_ar:
-  - "استخدم الترحيل من Twilio لهذه المهمة"
-  - "ساعدني في تطبيق الترحيل من Twilio على مشروعي الحالي"
 ---
 
 # Twilio to Telnyx Migration

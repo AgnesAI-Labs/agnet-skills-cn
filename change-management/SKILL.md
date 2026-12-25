@@ -1,6 +1,5 @@
 ---
 name: change-management
-name_ar: "إدارة التغيير"
 description: >-
   Use when rolling out a reorg, pivot, tool switch, leadership change or product
   kill. Plans it with ADKAR, communication templates and resistance patterns.
@@ -10,7 +9,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - change
   - management
@@ -18,15 +16,11 @@ examples:
   - Use change management for this task
   - Help me apply change management to my current project
 name_zh: "组织变革管理"
-description_ar: "تُستخدم عند إطلاق هيكلة جديدة أو تحول أو تبديل أداة أو تغيير قيادة أو إلغاء منتج. تخطط ذلك بـ ADKAR وقوالب تواصل وأنماط مقاومة."
 description_zh: >-
   用 ADKAR 模型规划重组、战略转型、工具切换、领导层变动或产品下线，提供沟通模板和阻力应对策略。
 examples_zh:
   - "下个月公司要换成新的 CRM，帮我制定一套变革沟通计划"
   - "团队要重组并拆分小组，用 ADKAR 模型帮我评估员工的阻力点"
-examples_ar:
-  - "استخدم إدارة التغيير لهذه المهمة"
-  - "ساعدني في تطبيق إدارة التغيير على مشروعي الحالي"
 ---
 
 # Change Management Playbook

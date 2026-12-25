@@ -1,6 +1,5 @@
 ---
 name: "jfm-referee-strategy"
-name_ar: "استراتيجية المحكمين — JFM"
 description: >-
   Use when anticipating the microstructure referee's objections for a Journal of Financial Markets (JFM) manuscript — a pre-submission pre-mortem and, post-decision, a triage of the report. Anticipates and triages; it does not invent evidence or citations.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jfm
   - referee
@@ -18,14 +16,10 @@ examples:
   - Use jfm referee strategy for this task
   - Help me apply jfm referee strategy to my current project
 name_zh: "《Journal of Financial Markets》审稿人策略"
-description_ar: "استخدمها عند توقع اعتراضات محكم البنية الدقيقة لمخطوطة Journal of Financial Markets (JFM) — تشريح مسبق قبل التقديم، وبعد القرار فرز التقرير. تتوقع وتفرز؛ ولا تختلق أدلة أو استشهادات."
 description_zh: "投稿前以微观结构审稿人的视角给《Journal of Financial Markets》（JFM）稿件做预演，或在收到报告后分诊哪些意见致命、哪些可修、哪些该回推，并估算这些要求是否在 R&R 可达范围内。"
 examples_zh:
   - "投稿前帮我模拟 JFM 审稿人会怎么攻击我的流动性测量"
   - "这份 JFM 审稿报告里哪几条是致命的，哪些可以争辩？"
-examples_ar:
-  - "استخدم استراتيجية المحكمين — JFM لهذه المهمة"
-  - "ساعدني في تطبيق استراتيجية المحكمين — JFM على مشروعي الحالي"
 ---
 
 # Referee Strategy (jfm-referee-strategy)

@@ -1,23 +1,17 @@
 ---
 name: ad-creative
-name_ar: "المحتوى الإعلاني"
 name_zh: "广告创意文案"
-description_ar: "يُستخدم عندما يريد المستخدم كتابة محتوى إعلاني أو الحكم عليه، أو يسأل أي إعلان أو خطّاف أو زاوية يشغّل أو يوقف: العناوين والنص الأساسي والصيغ لـ Google وMeta وLinkedIn وTikTok، وزوايا جديدة عند إجهاد المحتوى الإبداعي. تسمّي فرضيات الاختبار المقياس والمقارنة والاتجاه المتوقع. بلا سمات ذكاء اصطناعي مثل «ليس X، بل Y». لاستراتيجية الحملة راجع ads. لصفحات الهبوط راجع copywriting."
 description: "When the user wants to write or judge ad creative, or asks which ad, hook, or angle to run or kill: headlines, primary text, and variations for Google, Meta, LinkedIn, and TikTok, fresh angles when creative fatigues. Test hypotheses name the metric, comparison, and expected direction. No AI tells like 'it's not X, it's Y'. For campaign strategy, see ads. For landing pages, see copywriting."
 description_zh: "编写和评审广告创意，为 Google、Meta、LinkedIn、TikTok 生成标题、正文和变体，并在素材疲劳时提供新角度。在做广告文案迭代或判断该跑哪条素材时使用。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 examples:
   - "Write 5 ad headlines for Meta"
   - "Which ad hook should I run next?"
 examples_zh:
   - "帮我写 5 条 Meta 广告标题"
   - "下一轮该用哪个广告钩子？"
-examples_ar:
-  - "اكتب 5 عناوين إعلانية لـ Meta"
-  - "أي خطّاف إعلاني أشغّله تاليًا؟"
 author: Corey Haines
 version: 2.13.5
 tags:

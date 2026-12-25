@@ -1,8 +1,6 @@
 ---
 name: lesson-plan-writing
-name_ar: "كتابة خطط الدروس"
 name_zh: 教案设计
-description_ar: "بناءً على موضوع التدريس ومستوى الطلاب ومتطلبات المقرر، يساعد في صياغة أهداف التدريس وتصميم أنشطة الصف وتنظيم إجراءات التدريس ومحتوى التمارين، ويولّد مسودات خطط دروس واضحة البنية وسهلة التعديل. مناسب للتحضير اليومي للدروس وتصميم المناهج وإعداد الأنشطة التعليمية."
 description: >-
   Based on the teaching topic, student grade level, and course requirements, assist in
   formulating teaching objectives, designing classroom activities, and arranging teaching
@@ -14,11 +12,8 @@ description_zh: >-
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 examples_zh:
   - 给初中一年级写一节 45 分钟的「分数大小比较」教案，班上 40 人。
-examples_ar:
-  - "اكتب خطة درس مدتها 45 دقيقة حول مقارنة الكسور لصف سابع يضم 40 طالبًا."
 examples:
   - Write a 45-minute lesson plan on comparing fractions for a grade 7 class of 40 students.
 license: MIT

@@ -1,6 +1,5 @@
 ---
 name: "wp-writing-style"
-name_ar: "أسلوب كتابة World Politics"
 description: >-
   Use when drafting or polishing a World Politics manuscript so it reads across cases, follows the World Politics house style, and fits the limits (≤ 12,500 words including notes and references; abstract ≤ 150 words; online supplement ≤ 15 pages). Manuscripts are double spaced with the word count indicated and anonymized for triple-blind review. Tightens prose and format; it does not invent content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - wp
   - style
@@ -17,14 +15,10 @@ examples:
   - Use wp writing style for this task
   - Help me apply wp writing style to my current project
 name_zh: "《World Politics》写作风格"
-description_ar: "يُستخدم عند صياغة أو تلميع مخطوطة في World Politics بحيث تُقرأ عبر الحالات، وتتبع أسلوب دار World Politics، وتتسق مع الحدود (≤ 12,500 كلمة بما في ذلك الحواشي والمراجع؛ ملخص ≤ 150 كلمة؛ ملحق إلكتروني ≤ 15 صفحة). المخطوطات بتباعد مزدوج مع بيان عدد الكلمات وإخفاء الهوية للمراجعة ثلاثية التعمية. يشدد النثر والتنسيق؛ ولا يختلق المحتوى."
 description_zh: "打磨《World Politics》稿件行文，使其对研究其他案例的比较政治与国际关系读者友好，遵循作者-年份体例，并控制 12,500 词（含注释与参考文献）、150 词摘要和 15 页补充材料上限。"
 examples_zh:
   - "帮我按世界政治的体例把这篇稿子压到 12500 词以内，同时保留跨案例的说服力"
   - "这篇世界政治论文的匿名版本还有自我引用露馅，帮我做提交前的最后打磨"
-examples_ar:
-  - "استخدم أسلوب كتابة World Politics لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب كتابة World Politics على مشروعي الحالي"
 ---
 
 # Writing Style (wp-writing-style)

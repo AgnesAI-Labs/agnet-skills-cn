@@ -1,6 +1,5 @@
 ---
 name: linkedin-engagement
-name_ar: "التفاعل على LinkedIn"
 description: >-
   Use for LinkedIn comments, connection notes, DMs or outreach plans, or
   checking outreach volume is safe. Plans targets with
@@ -12,7 +11,6 @@ license: MIT
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 tags:
   - linkedin
   - engagement
@@ -20,15 +18,11 @@ examples:
   - Use linkedin engagement for this task
   - Help me apply linkedin engagement to my current project
 name_zh: "领英互动拓客"
-description_ar: "استخدمها لتعليقات LinkedIn وملاحظات الربط والرسائل المباشرة وخطط التواصل أو للتحقق من أن حجم التواصل آمن. تخطط الأهداف بـ comment_target_planner.py وتصوغ الملاحظات بـ outreach_message_builder.py وتتحقق من الحدود بـ outreach_volume_guard.py."
 description_zh: >-
   规划 LinkedIn 评论、好友验证语、私信和触达方案，通过脚本挑选评论目标账号、起草消息并检查每日互动量是否安全，不涉及任何自动发送或爬取操作。
 examples_zh:
   - "帮我列一份值得互动的领英账号清单，并规划一周的评论节奏"
   - "给我写几条加行业同行的连接请求附言，顺便看看我每天的触达量会不会超限"
-examples_ar:
-  - "استخدم التفاعل على LinkedIn لهذه المهمة"
-  - "ساعدني في تطبيق التفاعل على LinkedIn على مشروعي الحالي"
 ---
 
 # LinkedIn Engagement — comments first, outreach second

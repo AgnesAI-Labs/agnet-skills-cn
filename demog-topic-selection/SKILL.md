@@ -1,6 +1,5 @@
 ---
 name: "demog-topic-selection"
-name_ar: "اختيار موضوع الديموغرافيا"
 description: >-
   Use when deciding whether a project fits Demography (PAA / Duke University Press) and which article type to target. Demography is the multidisciplinary population-science flagship, so the test is general interest to demographers and a genuine population-change question, not just use of demographic data. Helps frame the question; it does not collect data.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - demog
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use demog topic selection for this task
   - Help me apply demog topic selection to my current project
 name_zh: "《Demography》选题定位"
-description_ar: "استخدمها عند تقرير ما إذا كان المشروع يناسب Demography (PAA / Duke University Press) وأي نوع مقال تستهدفه. Demography هي المنصة الرائدة متعددة التخصصات لعلم السكان، لذا فالمعيار هو الاهتمام العام لدى الديموغرافيين وسؤال حقيقي حول التغير السكاني، لا مجرد استخدام بيانات ديموغرافية. تساعد في تأطير السؤال ولا تجمع البيانات."
 description_zh: "判断项目是否适合投《Demography》以及该选哪种文章类型：核心是是否提出真正的人口变化问题——人口如何变化、怎样测量人口构成与变化、生育死亡迁移的成因与后果——并对人口学家具有普遍意义，而非仅仅使用了人口普查数据。"
 examples_zh:
   - "同事说我的研究不像人口学，帮我看它适不适合投 Demography"
   - "帮我判断这个研究该投 Demography 的 Research Article、Research Note 还是 Commentary"
-examples_ar:
-  - "استخدم اختيار موضوع الديموغرافيا لهذه المهمة"
-  - "ساعدني في تطبيق اختيار موضوع الديموغرافيا على مشروعي الحالي"
 ---
 
 # Topic Selection & Fit (demog-topic-selection)

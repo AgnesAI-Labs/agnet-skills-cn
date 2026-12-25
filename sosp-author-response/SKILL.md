@@ -1,6 +1,5 @@
 ---
 name: "sosp-author-response"
-name_ar: "رد المؤلفين في SOSP"
 description: >-
   Use when drafting a SOSP author response during the pre-PC-meeting rebuttal window, keeping it within the venue's norms — correcting factual errors, answering direct reviewer questions, staying near the 500-word guidance, and never introducing new experiments, new data, or promises of future work.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - sosp
   - author
@@ -18,14 +16,10 @@ examples:
   - Use sosp author response for this task
   - Help me apply sosp author response to my current project
 name_zh: "ACM SOSP 作者答复"
-description_ar: "استخدمه عند صياغة رد مؤلفي SOSP خلال نافذة الرد قبل اجتماع PC، مع الالتزام بمعايير المنفذ — تصحيح الأخطاء الواقعية، والإجابة عن أسئلة المحكّمين المباشرة، والبقاء قريبًا من إرشاد 500 كلمة، وعدم إدخال تجارب جديدة أو بيانات جديدة أو وعود بعمل مستقبلي أبدًا."
 description_zh: "在 SOSP 会前审稿回复窗口内起草答复：遵守该会严格章程，只纠正评审中的事实错误并回答审稿人明确提出的问题，控制在约 500 词内，不引入新实验、新数据或未来工作承诺。"
 examples_zh:
   - "帮我写 SOSP 的 author response，只纠正事实错误并控制字数"
   - "SOSP 审稿人问了一个明确问题，帮我在答复窗口内简短回应"
-examples_ar:
-  - "استخدم رد المؤلفين في SOSP لهذه المهمة"
-  - "ساعدني في تطبيق رد المؤلفين في SOSP على مشروعي الحالي"
 ---
 
 # SOSP Author Response

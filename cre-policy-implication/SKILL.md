@@ -1,6 +1,5 @@
 ---
 name: "cre-policy-implication"
-name_ar: "الآثار السياسية في CRE"
 description: >-
   Use when drafting or strengthening the policy-implications section of a 《中国农村经济》 manuscript. Frames implications at the significance / institutional level but anchored in concrete 三农 scenarios — not the empty "加强完善推进" formula.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cre
   - policy
@@ -18,14 +16,10 @@ examples:
   - Use cre policy implication for this task
   - Help me apply cre policy implication to my current project
 name_zh: "《中国农村经济》政策含义"
-description_ar: "استخدمه عند صياغة أو تقوية قسم الآثار السياسية لمخطوطة في 《中国农村经济》. يؤطر الآثار على مستوى الأهمية/المؤسسات لكن مرسومة في سيناريوهات 三农 ملموسة — لا صيغة «تعزيز وتحسين ودفع» الفارغة."
 description_zh: "为《中国农村经济》稿件撰写或强化政策含义，把结论落到具体三农对象与制度层面（哪类农户、哪个环节、哪项政策），拒绝空泛的“加强完善推进”式套话。"
 examples_zh:
   - "我的政策建议太空了，按《中国农村经济》要求改写成落到农户类型的制度含义"
   - "帮我检查政策含义是否紧扣本文证据并删除套话"
-examples_ar:
-  - "استخدم الآثار السياسية في CRE لهذه المهمة"
-  - "ساعدني في تطبيق الآثار السياسية في CRE على مشروعي الحالي"
 ---
 
 # 政策含义（cre-policy-implication）

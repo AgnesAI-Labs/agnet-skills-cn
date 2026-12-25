@@ -1,6 +1,5 @@
 ---
 name: uploadthing
-name_ar: "رفع الملفات عبر UploadThing"
 description: >-
   Adds type-safe file uploads to TypeScript apps with UploadThing, a hosted file
   upload and storage service. Use when a user asks to implement file uploads,
@@ -12,7 +11,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - uploadthing
   - file-upload
@@ -23,15 +21,11 @@ examples:
   - Use uploadthing for this task
   - Help me apply uploadthing to my current project
 name_zh: "UploadThing 文件上传"
-description_ar: "يضيف رفع ملفات آمن الأنواع إلى تطبيقات TypeScript باستخدام UploadThing، خدمة رفع وتخزين ملفات مستضافة. يُستخدم عندما يطلب المستخدم تنفيذ رفع الملفات أو التعامل مع رفع الصور في Next.js أو إضافة رفع الملفات بالسحب والإفلات أو دمج تخزين ملفات مدعوم بـ S3 دون إدارة بنية تحتية."
 description_zh: >-
   在 TypeScript 应用中接入 UploadThing 托管文件上传服务，定义类型安全的文件路由、限制文件类型与大小、在 Next.js 中使用拖拽上传组件并实现服务端文件管理。
 examples_zh:
   - "给 Next.js 的头像上传功能加上类型校验和 2MB 大小限制"
   - "帮我做一个支持多文件拖拽上传 PDF 的 UploadThing 组件"
-examples_ar:
-  - "استخدم رفع الملفات عبر UploadThing لهذه المهمة"
-  - "ساعدني في تطبيق رفع الملفات عبر UploadThing على مشروعي الحالي"
 ---
 
 # UploadThing

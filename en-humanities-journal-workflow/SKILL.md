@@ -1,6 +1,5 @@
 ---
 name: "en-humanities-journal-workflow"
-name_ar: "سير عمل المجلات الإنسانية"
 description: >-
   Use when deciding which English humanities journal skill to invoke next, comparing fit across the 36-journal humanities roadmap, or routing a manuscript before venue-specific re-framing. Routes by sub-field (history / philosophy / literary studies / classics / art history / religion / linguistics / musicology), contribution type (argument, interpretation, theory, edition), and the venue's house style and review norms.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - en
   - humanities
@@ -19,14 +17,10 @@ examples:
   - Use en humanities journal workflow for this task
   - Help me apply en humanities journal workflow to my current project
 name_zh: "英文人文学科期刊工作流"
-description_ar: "استخدمها عند تقرير أي مهارة مجلة إنجليزية في العلوم الإنسانية تستدعيها تاليًا، أو مقارنة الملاءمة عبر خريطة الـ 36 مجلة إنسانية، أو توجيه مخطوطة قبل إعادة التأطير الخاص بالمنصة. توجّه حسب المجال الفرعي (التاريخ / الفلسفة / الدراسات الأدبية / الكلاسيكيات / تاريخ الفن / الدين / اللسانيات / علم الموسيقى)، ونوع الإسهام (حجة، تفسير، نظرية، طبعة)، والأسلوب الداخلي للمنصة ومعايير المراجعة."
 description_zh: "英文人文学科期刊的投稿路由：覆盖 36 本人文学科期刊路线图，按子领域（历史、哲学、文学、古典学、艺术史、宗教、语言学、音乐学）、贡献类型（论证、阐释、理论、校勘）及刊物体例与评审惯例分类，再转入对应单刊技能。"
 examples_zh:
   - "我这篇英国史档案研究适合投哪些英文历史学期刊？帮我按人文学科路线图筛"
   - "帮我根据子领域和贡献类型，在 36 本英文人文期刊里找最合适的投稿目标"
-examples_ar:
-  - "استخدم سير عمل المجلات الإنسانية لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل المجلات الإنسانية على مشروعي الحالي"
 ---
 
 # Humanities journal workflow (en-humanities-journal-workflow)

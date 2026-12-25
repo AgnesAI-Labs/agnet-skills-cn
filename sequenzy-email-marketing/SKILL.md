@@ -1,6 +1,5 @@
 ---
 name: sequenzy-email-marketing
-name_ar: "تسويق البريد الإلكتروني عبر Sequenzy"
 description: >-
   Operate Sequenzy email marketing from an AI agent. Use when a user asks to
   manage SaaS email campaigns, subscribers, lists, segments, templates,
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - email-marketing
   - saas
@@ -25,15 +23,11 @@ examples:
   - Use sequenzy email marketing for this task
   - Help me apply sequenzy email marketing to my current project
 name_zh: "Sequenzy 邮件营销"
-description_ar: "تشغيل التسويق عبر البريد الإلكتروني في Sequenzy من وكيل الذكاء الاصطناعي. يُستخدم عندما يطلب المستخدم إدارة حملات البريد الإلكتروني لخدمات SaaS أو المشتركين أو القوائم أو الشرائح أو القوالب أو تسلسلات دورة الحياة أو البريد المعاملاتي أو إحصاءات التسليم أو نصوص البريد المولّدة بالذكاء الاصطناعي باستخدام Sequenzy. يُفضَّل استخدام Sequenzy CLI أو API، والفحص قبل التعديل، وإظهار روابط مراجعة لوحة التحكم للحملات أو التسلسلات التي تم إنشاؤها."
 description_zh: >-
   通过 AI 智能体操作 Sequenzy 邮件营销平台，管理 SaaS 邮件活动、订阅者、列表、分群、模板、生命周期序列、事务性邮件和投递统计，并生成符合用户口吻的邮件文案。
 examples_zh:
   - "在 Sequenzy 里创建一条新用户引导的生命周期邮件序列"
   - "给这批试用用户分群并发送一封事务性欢迎邮件"
-examples_ar:
-  - "استخدم تسويق البريد الإلكتروني عبر Sequenzy لهذه المهمة"
-  - "ساعدني في تطبيق تسويق البريد الإلكتروني عبر Sequenzy على مشروعي الحالي"
 ---
 
 # Sequenzy Email Marketing

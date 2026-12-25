@@ -1,6 +1,5 @@
 ---
 name: "pnas-workflow"
-name_ar: "سير عمل PNAS"
 description: >-
   Use when deciding which pnas-* sub-skill to invoke next, or when sequencing a manuscript from significance test through reviewer rebuttal for PNAS (Proceedings of the National Academy of Sciences). Routes — it does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - pnas
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use pnas workflow for this task
   - Help me apply pnas workflow to my current project
 name_zh: "《Proceedings of the National Academy of Sciences》项目流程"
-description_ar: "استخدمه عند تحديد أي مهارة فرعية pnas-* تستدعيها تالياً، أو عند ترتيب مخطوطة من اختبار الأهمية حتى الرد على المراجعين لـ PNAS (Proceedings of the National Academy of Sciences). يوجّه — ولا يستبدل — المهارات المتخصصة."
 description_zh: "PNAS 稿件流程路由器：不替代任何专项技能，而是根据当前阶段（期刊匹配、意义声明、正文写作、投稿检查、审稿回复等）指出下一步该调用哪个 pnas-* 子技能，并把从意义测试到反驳信回复的全流程串起来。"
 examples_zh:
   - "我刚决定投 PNAS，接下来该先做哪一步？"
   - "PNAS 稿件写到 Discussion 了，后面还有哪些 pnas 技能要跑？"
-examples_ar:
-  - "استخدم سير عمل PNAS لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل PNAS على مشروعي الحالي"
 ---
 
 # PNAS Workflow Router (pnas-workflow)

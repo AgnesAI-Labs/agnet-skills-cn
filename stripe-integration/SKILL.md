@@ -1,6 +1,5 @@
 ---
 name: stripe-integration
-name_ar: "تكامل Stripe"
 description: >-
   Implement Stripe payment processing for robust, PCI-compliant payment flows
   including checkout, subscriptions, and webhooks. Use when integrating Stripe
@@ -12,7 +11,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - stripe
   - integration
@@ -20,15 +18,11 @@ examples:
   - Use stripe integration for this task
   - Help me apply stripe integration to my current project
 name_zh: "Stripe 支付集成"
-description_ar: "نفّذ معالجة مدفوعات Stripe لتدفقات دفع متينة ومتوافقة مع PCI بما في ذلك الدفع والاشتراكات وwebhooks. استخدمه عند دمج مدفوعات Stripe، أو بناء أنظمة اشتراكات، أو تنفيذ تدفقات دفع آمنة."
 description_zh: >-
   实现符合 PCI 规范的 Stripe 支付处理流程，涵盖 Checkout 结账、订阅计费、Webhook、退款与争议处理、支付方式管理以及欧洲 SCA 强客户认证，适用于 Web 和移动应用集成。
 examples_zh:
   - "帮我在网站里接入 Stripe Checkout 一次性支付和订阅扣款"
   - "需要处理 Stripe 退款和争议，并实现欧洲支付的 SCA 认证"
-examples_ar:
-  - "استخدم تكامل Stripe لهذه المهمة"
-  - "ساعدني في تطبيق تكامل Stripe على مشروعي الحالي"
 ---
 
 # Stripe Integration

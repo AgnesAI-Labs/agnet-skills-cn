@@ -1,6 +1,5 @@
 ---
 name: ms-access
-name_ar: "Microsoft Access"
 description: >-
   Builds and manages Microsoft Access databases, queries, forms, reports, and
   VBA automation. Use when someone asks to "create Access database", "write
@@ -15,7 +14,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - microsoft-access
   - database
@@ -26,15 +24,11 @@ examples:
   - Use ms access for this task
   - Help me apply ms access to my current project
 name_zh: "Microsoft Access 数据库"
-description_ar: "يبني ويدير قواعد بيانات Microsoft Access والاستعلامات والنماذج والتقارير وأتمتة VBA. استخدمه عندما يطلب شخص «إنشاء قاعدة بيانات Access» أو «كتابة استعلامات Access» أو «بناء نماذج Access» أو «ماكرو Access VBA» أو «الترحيل من Access» أو «تقرير Access» أو «ربط Access بـ SQL Server» أو «قراءة ملف .accdb» أو «تحويل Access إلى تطبيق ويب». يغطي تصميم الجداول والعلاقات وAccess SQL والنماذج والتقارير وأتمتة VBA وقراءة ملفات .accdb/.mdb من النصوص والترحيل إلى SQL Server أو Dataverse أو قاعدة بيانات مفتوحة المصدر."
 description_zh: >-
   构建和管理 Microsoft Access 数据库、查询、窗体、报表和 VBA 自动化，涵盖表设计与关系、Access SQL、读取 .accdb/.mdb 文件，以及迁移到 SQL Server、Dataverse 或其他数据库。
 examples_zh:
   - "帮我用 Access 设计一个订单管理数据库，包含表关系、查询和录入窗体"
   - "写个 VBA 宏按月生成销售报表并导出 PDF"
-examples_ar:
-  - "استخدم Microsoft Access لهذه المهمة"
-  - "ساعدني في تطبيق Microsoft Access على مشروعي الحالي"
 ---
 
 # Microsoft Access

@@ -1,6 +1,5 @@
 ---
 name: "ijcai-workflow"
-name_ar: "سير عمل IJCAI"
 description: >-
   Use when planning an IJCAI or IJCAI-ECAI project timeline from venue fit through abstract registration, full-paper upload, author information, PPI payment, summary-reject risk, author response, notification, camera-ready, in-person presentation, and artifact release.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ijcai
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use ijcai workflow for this task
   - Help me apply ijcai workflow to my current project
 name_zh: "IJCAI 项目流程"
-description_ar: "استخدمه عند تخطيط الجدول الزمني لمشروع IJCAI أو IJCAI-ECAI من ملاءمة المنصة عبر تسجيل الملخص ورفع الورقة الكاملة ومعلومات المؤلف ودفع PPI ومخاطر الرفض الملخص ورد المؤلف والإشعار والنسخة النهائية والعرض الحضوري وإصدار المواد."
 description_zh: "规划 IJCAI 或 IJCAI-ECAI 投稿项目的完整时间线：从选会场、摘要注册、全文与作者信息提交、PPI 缴费、summary reject 风险，到作者回复、录用通知、最终版、现场报告和产物发布。"
 examples_zh:
   - "按 IJCAI 2027 的时间表帮我安排这篇论文从摘要到最终版的计划"
   - "IJCAI 的摘要、全文、作者信息和缴费截止分别是什么时候，怎么倒排？"
-examples_ar:
-  - "استخدم سير عمل IJCAI لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل IJCAI على مشروعي الحالي"
 ---
 
 # IJCAI Workflow

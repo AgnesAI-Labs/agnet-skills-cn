@@ -1,6 +1,5 @@
 ---
 name: "aeri-tables-figures"
-name_ar: "جداول ورسوم AER: Insights"
 description: >-
   Use when building or trimming the exhibits of an American Economic Review: Insights (AER: Insights) short-format manuscript to the hard five-exhibit budget, one page each, no significance asterisks. Designs the minimum exhibit set; it does not run the analysis behind them.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - aeri
   - tables
@@ -18,14 +16,10 @@ examples:
   - Use aeri tables figures for this task
   - Help me apply aeri tables figures to my current project
 name_zh: "《American Economic Review: Insights》图表制作"
-description_ar: "يُستخدم عند بناء أو تقليم معروضات مخطوطة American Economic Review: Insights (AER: Insights) قصيرة الصيغة إلى الميزانية الصارمة البالغة خمسة معروضات، صفحة لكل منها، بلا نجوم دلالة. يصمّم الحد الأدنى من مجموعة المعروضات؛ ولا ينفّذ التحليل وراءها."
 description_zh: "精简和设计《American Economic Review: Insights》（AER: Insights）短稿的图表，在最多五个、每个一页、每个占 200 词额度的硬约束下选出最小核心图表集，遵循 AEA 不用显著性星号的规范。"
 examples_zh:
   - "我草稿里有七张图表，AER Insights 最多五张，帮我砍到最关键的五个"
   - "这个多面板表把主结果埋住了，帮我重做成 AER Insights 风格的单个核心图"
-examples_ar:
-  - "استخدم جداول ورسوم AER: Insights لهذه المهمة"
-  - "ساعدني في تطبيق جداول ورسوم AER: Insights على مشروعي الحالي"
 ---
 
 # Tables & Figures — Five-Exhibit Budget (aeri-tables-figures)

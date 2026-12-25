@@ -1,6 +1,5 @@
 ---
 name: laravel
-name_ar: "Laravel"
 description: >-
   Laravel is a PHP web framework for building full-stack applications and JSON
   APIs with Eloquent ORM, Blade views, the Artisan CLI, queues, events and
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - php
   - laravel
@@ -24,15 +22,11 @@ examples:
   - Use laravel for this task
   - Help me apply laravel to my current project
 name_zh: "Laravel 框架"
-description_ar: "Laravel إطار ويب بلغة PHP لبناء تطبيقات متكاملة وواجهات JSON APIs باستخدام Eloquent ORM وواجهات Blade وArtisan CLI وقوائم الانتظار والأحداث ومصادقة Sanctum. استخدم هذه المهارة عند طلب إنشاء تطبيق Laravel، أو إضافة نماذج وترحيلات ومتحكّمات وطلبات نماذج ومسارات API ومهام مصطفّة ومصادقة بالرموز، أو تشغيل أوامر Artisan، أو الترقية من Laravel 12 إلى 13."
 description_zh: >-
   Laravel 是全栈 PHP Web 框架，涵盖 Eloquent ORM、Blade 模板、Artisan CLI、队列、事件和 Sanctum 认证，可用于构建 Web 应用和 JSON API 及从 12 升级到 13。
 examples_zh:
   - "用 Laravel 写一个受 Sanctum token 保护的订单 API，带表单验证"
   - "把 PDF 发票生成改造成队列任务，避免阻塞请求"
-examples_ar:
-  - "استخدم Laravel لهذه المهمة"
-  - "ساعدني في تطبيق Laravel على مشروعي الحالي"
 ---
 
 # Laravel — The PHP Framework for Web Artisans

@@ -1,6 +1,5 @@
 ---
 name: "joc-rebuttal"
-name_ar: "الرد على المحكمين — JoC"
 description: >-
   Use when revising a Journal of Communication (JoC) manuscript after a revise-and-resubmit. The hard problem at JoC is that communication is a multi-paradigm field, so a single R&R can carry post-positivist, interpretive, critical, and computational reviewers who want incompatible things — inside a fixed 35-page cap. Plans the revision and response memo; it does not fabricate new results.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - joc
   - rebuttal
@@ -17,14 +15,10 @@ examples:
   - Use joc rebuttal for this task
   - Help me apply joc rebuttal to my current project
 name_zh: "《Journal of Communication》审稿回复"
-description_ar: "استخدمها عند مراجعة مخطوطة Journal of Communication (JoC) بعد مراجعة وإعادة تقديم. المشكلة الصعبة في JoC أن الاتصال مجال متعدد الأطر، لذا يمكن أن يحمل R&R واحد محكمين ما بعد وضعيين وتفسيريين ونقديين وحسابيين يريدون أشياء متعارضة — ضمن سقف 35 صفحة ثابت. تخطط للمراجعة ومذكرة الرد؛ ولا تختلق نتائج جديدة."
 description_zh: "处理《Journal of Communication》（JoC）的返修：传播学是多范式领域，同一篇 R&R 可能同时收到后实证、解释主义、批判和计算取向审稿人互相冲突的要求，需在约 35 页的硬上限内规划修订并撰写回复备忘。"
 examples_zh:
   - "JoC 返修里一位批判取向和一位后实证取向审稿人的要求互相打架，怎么回应？"
   - "只有 35 页还要回应四位审稿人，帮我规划 JoC 的修订和回复信"
-examples_ar:
-  - "استخدم الرد على المحكمين — JoC لهذه المهمة"
-  - "ساعدني في تطبيق الرد على المحكمين — JoC على مشروعي الحالي"
 ---
 
 # R&R Revision & Response (joc-rebuttal)

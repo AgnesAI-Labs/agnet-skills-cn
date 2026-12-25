@@ -1,6 +1,5 @@
 ---
 name: geopandas
-name_ar: "GeoPandas للبيانات المكانية"
 description: >-
   Guidance and local audit tools for Python workflows that directly use
   GeoPandas GeoSeries, GeoDataFrame, spatial operations, or vector-data I/O.
@@ -10,22 +9,17 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - geopandas
 examples:
   - Use geopandas for this task
   - Help me apply geopandas to my current project
 name_zh: "GeoPandas 矢量数据分析"
-description_ar: "إرشادات وأدوات تدقيق محلية لسير عمل Python التي تستخدم مباشرةً GeoSeries وGeoDataFrame والعمليات المكانية أو إدخال/إخراج البيانات المتجهية في GeoPandas."
 description_zh: >-
   针对 GeoPandas 1.2.0 的 Python 矢量数据处理指南与本地审计工具，涵盖 GeoDataFrame 空间操作、CRS 与反子午线处理、几何有效性以及文件读写。
 examples_zh:
   - "帮我检查这个 GeoDataFrame 的几何有效性并修复无效多边形"
   - "把这两个图层做空间连接和裁剪，注意坐标系是否一致"
-examples_ar:
-  - "استخدم GeoPandas للبيانات المكانية لهذه المهمة"
-  - "ساعدني في تطبيق GeoPandas للبيانات المكانية على مشروعي الحالي"
 ---
 
 # GeoPandas

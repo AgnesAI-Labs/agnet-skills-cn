@@ -1,6 +1,5 @@
 ---
 name: openviking
-name_ar: "OpenViking"
 description: >-
   OpenViking is an open-source context database for AI agents: one virtual file
   system under viking:// that holds an agent's knowledge, memories and skills,
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 tags:
   - context-database
   - agent-memory
@@ -25,15 +23,11 @@ examples:
   - Use openviking for this task
   - Help me apply openviking to my current project
 name_zh: "OpenViking 智能体记忆库"
-description_ar: "OpenViking قاعدة بيانات سياق مفتوحة المصدر لوكلاء AI: نظام ملفات افتراضي واحد تحت viking:// يحتوي معرفة الوكيل وذكرياته ومهاراته، مع ملخصات مولّدة وبحث دلالي. استخدمه عندما يريد المستخدم ذاكرة وكيل دائمة عبر الجلسات، أو يريد استيراد مستندات أو مستودعات ليبحث فيها الوكلاء، أو يسأل عن CLI الخاص بـ ov أو openviking-server أو عناوين viking://، أو يريد ربط Claude Code أو Codex أو Cursor بخادم ذاكرة مشترك."
 description_zh: >-
   OpenViking 是面向 AI 智能体的开源上下文数据库，以 viking:// 虚拟文件系统统一存放知识、记忆和技能，自动生成摘要并支持语义检索，可为 Claude Code、Codex、Cursor 提供跨会话持久记忆。
 examples_zh:
   - "把我们的 API 文档导入 OpenViking，让智能体能按语义搜索"
   - "让 Claude Code 通过共享记忆服务跨会话记住我的偏好设置"
-examples_ar:
-  - "استخدم OpenViking لهذه المهمة"
-  - "ساعدني في تطبيق OpenViking على مشروعي الحالي"
 ---
 
 # OpenViking

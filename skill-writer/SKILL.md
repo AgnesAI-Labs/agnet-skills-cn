@@ -1,23 +1,17 @@
 ---
 name: skill-writer
-name_ar: "كاتب المهارات"
 name_zh: "技能撰写"
-description_ar: "إنشاء مهارات الوكلاء وتجميعها وتحسينها تدريجيًا وفق مواصفات Agent Skills. يُستخدم عند طلب «أنشئ مهارة» أو «اكتب مهارة» أو «جمّع مصادر في مهارة» أو «حسّن مهارة من أمثلة إيجابية/سلبية» أو «حدّث مهارة» أو «صِن وثائق المهارة وتسجيلها». يتناول التقاط المصدر، وجولات الدقة، والتأليف، والتسجيل، والتحقق."
 description: "Create, synthesize, and iteratively improve agent skills following the Agent Skills specification. Use when asked to \"create a skill\", \"write a skill\", \"synthesize sources into a skill\", \"improve a skill from positive/negative examples\", \"update a skill\", or \"maintain skill docs and registration\". Handles source capture, precision passes, authoring, registration, and validation."
 description_zh: "按 Agent Skills 规范创建、综合与迭代改进智能体技能的权威工作流：来源捕获、精度打磨、编写、注册与校验，目标是在动笔前最大化高价值输入覆盖、最小化浪费的运行 token。写或改技能时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Create a skill from these sources"
   - "Improve the skill based on failure examples"
 examples_zh:
   - "把这几份资料综合成一个技能"
   - "按失败案例改进这个技能"
-examples_ar:
-  - "أنشئ مهارة من هذه المصادر"
-  - "حسّن المهارة بناءً على أمثلة الفشل"
 author: Sentry
 version: 1.0.0
 tags:

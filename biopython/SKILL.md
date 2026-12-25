@@ -1,6 +1,5 @@
 ---
 name: biopython
-name_ar: "Biopython"
 description: >-
   Provides Biopython workflows for sequence manipulation, file parsing
   (FASTA/GenBank/PDB), phylogenetics, and programmatic NCBI/PubMed access
@@ -12,22 +11,17 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - biopython
 examples:
   - Use biopython for this task
   - Help me apply biopython to my current project
 name_zh: "Biopython 生物信息"
-description_ar: "توفّر Biopython سير عمل لمعالجة التسلسلات وتحليل الملفات (FASTA/GenBank/PDB) والتطورية والوصول البرمجي إلى NCBI/PubMed (Bio.Entrez). يدعم المعالجة الدفعية وخطوط أنابيب البيولوجيا الجزيئية المخصصة وأتمتة BLAST وتحليل البنية وتحليل الزخارف (motif)."
 description_zh: >-
   提供 Biopython 生信工作流，涵盖序列操作、FASTA/GenBank/PDB 解析、系统发育分析和通过 Bio.Entrez 访问 NCBI 数据库，支持 BLAST 与结构分析。
 examples_zh:
   - "用 Biopython 读取一个 GenBank 文件，提取所有 CDS 序列并翻译成蛋白"
   - "通过 Bio.Entrez 批量下载 PubMed 上关于 CRISPR 的文献摘要"
-examples_ar:
-  - "استخدم Biopython لهذه المهمة"
-  - "ساعدني في تطبيق Biopython على مشروعي الحالي"
 ---
 
 # Biopython: Computational Molecular Biology in Python

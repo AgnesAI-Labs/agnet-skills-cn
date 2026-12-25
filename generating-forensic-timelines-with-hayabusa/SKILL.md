@@ -1,6 +1,5 @@
 ---
 name: "generating-forensic-timelines-with-hayabusa"
-name_ar: "إنشاء الجداول الزمنية الجنائية باستخدام Hayabusa"
 description: >-
   Run Hayabusa against collected Windows EVTX files to apply Sigma detection rules and produce a prioritized, chronological CSV/JSON timeline with severity levels, MITRE ATT&CK mappings, and per-host/per-Event-ID metrics. Use during DFIR triage to turn raw event logs into a fast, SIEM-free incident timeline, or to export results into Timesketch or Timeline Explorer for collaborative analysis.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - forensic
   - timelines
@@ -18,14 +16,10 @@ examples:
   - Use generating forensic timelines with hayabusa for this task
   - Help me apply generating forensic timelines with hayabusa to my current project
 name_zh: "Hayabusa 取证时间线生成"
-description_ar: "تشغيل Hayabusa على ملفات EVTX الخاصة بـ Windows المجمّعة لتطبيق قواعد كشف Sigma وإنتاج جدول زمني مرتّب زمنيًا ومُرتّب بالأولوية بصيغة CSV/JSON مع مستويات الخطورة وتعيينات MITRE ATT&CK ومقاييس لكل مضيف/Event-ID. يُستخدم أثناء فرز DFIR لتحويل سجلات الأحداث الخام إلى جدول زمني سريع للحوادث دون الحاجة إلى SIEM، أو لتصدير النتائج إلى Timesketch أو Timeline Explorer للتحليل التعاوني."
 description_zh: "用 Hayabusa 对收集到的 Windows EVTX 日志应用 Sigma 规则，生成按严重级别、MITRE ATT&CK 映射和每主机/事件 ID 统计排序的时间线 CSV/JSON，适合 DFIR 分诊阶段在无 SIEM 环境下快速形成事件时间线，并可导入 Timesketch 或 Timeline Explorer。"
 examples_zh:
   - "用 Hayabusa 把这批 EVTX 日志跑出时间线，按严重级别排序并导出 JSON"
   - "应急现场没有 SIEM，用 Hayabusa 快速生成主机事件时间线并导入 Timesketch"
-examples_ar:
-  - "استخدم إنشاء الجداول الزمنية الجنائية باستخدام Hayabusa لهذه المهمة"
-  - "ساعدني في تطبيق إنشاء الجداول الزمنية الجنائية باستخدام Hayabusa على مشروعي الحالي"
 ---
 # Generating Forensic Timelines with Hayabusa
 

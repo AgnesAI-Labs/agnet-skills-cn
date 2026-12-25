@@ -1,6 +1,5 @@
 ---
 name: "implementing-ics-firewall-with-tofino"
-name_ar: "تنفيذ جدار حماية ICS باستخدام Tofino"
 description: >-
   'Deploys and configures Tofino industrial firewalls (Belden/Hirschmann) to protect SCADA systems and PLCs, using deep packet inspection of OT protocols (Modbus, EtherNet/IP, OPC, S7comm) to enforce access control between ICS zones. Use when deploying zone-level firewall protection in front of PLCs/RTUs, enforcing IEC 62443 zone/conduit boundaries, or adding compensating controls for unpatchable legacy PLCs. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - ics
   - firewall
@@ -18,14 +16,10 @@ examples:
   - Use implementing ics firewall with tofino for this task
   - Help me apply implementing ics firewall with tofino to my current project
 name_zh: "Tofino 工控防火墙"
-description_ar: "ينشر ويهيئ جدران حماية Tofino الصناعية (Belden/Hirschmann) لحماية أنظمة SCADA وPLCs، باستخدام الفحص العميق للحزم لبروتوكولات OT (Modbus وEtherNet/IP وOPC وS7comm) لفرض التحكم في الوصول بين مناطق ICS. استخدمه عند نشر حماية جدار حماية على مستوى المنطقة أمام PLCs/RTUs أو فرض حدود المناطق/القنوات IEC 62443 أو إضافة ضوابط تعويضية لـ PLCs القديمة غير القابلة للترقيع."
 description_zh: "在工厂网络部署 Tofino 工业防火墙（Belden/Hirschmann），通过深度解析 Modbus、EtherNet/IP、OPC、S7comm 等 OT 协议，在 ICS 区域之间强制执行访问控制，常用于 PLC/RTU 前的分层防护和 IEC 62443 边界落实。"
 examples_zh:
   - "在 PLC 前面部署 Tofino 防火墙，用深度包检测只允许合法的 Modbus 读写"
   - "老 PLC 没法打补丁，怎么用 Tofino 规则加补偿控制并划分区域？"
-examples_ar:
-  - "استخدم تنفيذ جدار حماية ICS باستخدام Tofino لهذه المهمة"
-  - "ساعدني في تطبيق تنفيذ جدار حماية ICS باستخدام Tofino على مشروعي الحالي"
 ---
 
 # Implementing ICS Firewall with Tofino

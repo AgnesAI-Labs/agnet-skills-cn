@@ -1,6 +1,5 @@
 ---
 name: "analyzing-api-gateway-access-logs"
-name_ar: "تحليل سجلات وصول بوابة API"
 description: >-
   'Parses API Gateway access logs (AWS API Gateway, Kong, Nginx) to detect BOLA/IDOR attacks, rate limit bypass, credential scanning, and injection attempts. Uses pandas for statistical analysis of request patterns and anomaly detection. Use when investigating API abuse or building API-specific threat detection rules. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - api
   - gateway
@@ -19,14 +17,10 @@ examples:
   - Use analyzing api gateway access logs for this task
   - Help me apply analyzing api gateway access logs to my current project
 name_zh: "API 网关访问日志分析"
-description_ar: "يحلل سجلات وصول API Gateway (AWS API Gateway، Kong، Nginx) لكشف هجمات BOLA/IDOR، وتجاوز حد المعدل، وفحص بيانات الاعتماد، ومحاولات الحقن. يستخدم pandas للتحليل الإحصائي لأنماط الطلبات وكشف الشذوذ. يُستخدم عند التحقيق في إساءة استخدام API أو بناء قواعد كشف تهديدات خاصة بـ API."
 description_zh: "解析 AWS API Gateway、Kong 或 Nginx 的访问日志，用 pandas 统计请求模式并结合异常检测，发现 BOLA/IDOR 越权访问、限流绕过、凭据扫描和注入尝试；用于调查 API 滥用行为或编写 API 专用检测规则。"
 examples_zh:
   - "分析这批 API 网关访问日志，找出同一用户越权遍历对象 ID 的请求"
   - "从 Kong 日志里检测有没有针对接口的凭据扫描和限流绕过"
-examples_ar:
-  - "استخدم تحليل سجلات وصول بوابة API لهذه المهمة"
-  - "ساعدني في تطبيق تحليل سجلات وصول بوابة API على مشروعي الحالي"
 ---
 
 # Analyzing API Gateway Access Logs

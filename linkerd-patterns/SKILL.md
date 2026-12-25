@@ -1,6 +1,5 @@
 ---
 name: linkerd-patterns
-name_ar: "أنماط Linkerd"
 description: >-
   Implement Linkerd service mesh patterns for lightweight, security-focused
   service mesh deployments. Use when setting up Linkerd, configuring traffic
@@ -11,7 +10,6 @@ license: MIT
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - linkerd
   - patterns
@@ -19,15 +17,11 @@ examples:
   - Use linkerd patterns for this task
   - Help me apply linkerd patterns to my current project
 name_zh: "Linkerd 网格模式"
-description_ar: "طبّق أنماط شبكة خدمات Linkerd لنشر شبكات خدمات خفيفة ومركّزة على الأمن. استخدمها عند إعداد Linkerd أو تكوين سياسات الحركة أو تنفيذ شبكات الثقة الصفرية بأقل حجم نفقات."
 description_zh: >-
   面向生产环境的 Linkerd 服务网格实践模式，涵盖安装、命名空间注入、自动 mTLS、ServiceProfile 重试、金丝雀流量切分、授权策略、多集群部署和监控排障模板。
 examples_zh:
   - "给我一套 Linkerd 金丝雀发布的配置模板，按 10% 流量切分"
   - "怎么用 Linkerd 的 Server 授权策略限制只有网关能调用订单服务？"
-examples_ar:
-  - "استخدم أنماط Linkerd لهذه المهمة"
-  - "ساعدني في تطبيق أنماط Linkerd على مشروعي الحالي"
 ---
 
 # Linkerd Patterns

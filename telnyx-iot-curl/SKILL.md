@@ -1,6 +1,5 @@
 ---
 name: "telnyx-iot-curl"
-name_ar: "إنترنت الأشياء (IoT) — REST API (curl)"
 description: >-
   Manage IoT SIM cards, eSIMs, data plans, and wireless connectivity. Use when building IoT/M2M solutions. This skill provides REST API (curl) examples.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - iot
@@ -18,14 +16,10 @@ examples:
   - Use telnyx iot curl for this task
   - Help me apply telnyx iot curl to my current project
 name_zh: "Telnyx IoT SIM 卡管理（cURL）"
-description_ar: "أدِر بطاقات SIM وeSIM وخطط البيانات والاتصال اللاسلكي لإنترنت الأشياء. استخدمه عند بناء حلول IoT/M2M. توفّر هذه المهارة أمثلة REST API (curl)."
 description_zh: "用 curl 调用 Telnyx IoT REST API 管理 IoT SIM 卡、eSIM、数据套餐以及无线连接，适合构建 IoT/M2M 方案。"
 examples_zh:
   - "用 curl 列出账户下所有 IoT SIM 卡的激活状态"
   - "用 curl 给一张 eSIM 切换数据套餐"
-examples_ar:
-  - "استخدم إنترنت الأشياء (IoT) — REST API (curl) لهذه المهمة"
-  - "ساعدني في تطبيق إنترنت الأشياء (IoT) — REST API (curl) على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

@@ -1,6 +1,5 @@
 ---
 name: "joap-rebuttal"
-name_ar: "الرد على المحكمين — JAP"
 description: >-
   Use when writing the response to a Journal of Applied Psychology (JAP) revise-and-resubmit. JAP R&Rs typically demand stronger theory, added rigor (alternative models, CMV checks, robustness), and fuller transparency across multiple reviewers and an action editor. The response must address every point, strengthen the contribution, and keep masking intact. Structures the response letter; it does not fabricate results.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - joap
   - rebuttal
@@ -17,14 +15,10 @@ examples:
   - Use joap rebuttal for this task
   - Help me apply joap rebuttal to my current project
 name_zh: "《Journal of Applied Psychology》审稿回复"
-description_ar: "استخدمها عند كتابة الرد على مراجعة وإعادة تقديم من Journal of Applied Psychology (JAP). تطلب R&R في JAP عادة نظرية أقوى، وصرامة مضافة (نماذج بديلة، وفحوص CMV، ومتانة)، وشفافية أوفى عبر مراجعين متعددين ومحرر إجراءات. يجب أن يعالج الرد كل نقطة، ويقوي المساهمة، ويحافظ على الإخفاء. تنظم خطاب الرد؛ ولا تختلق النتائج."
 description_zh: "起草《Journal of Applied Psychology》（JAP）返修回复信：JAP 的 R&R 通常多轮且要求更锋利的理论贡献、更强的严谨性（替代模型、共同方法偏差检验、稳健性）和更完整的透明度，回复须逐条说服审稿人和编辑并保持匿名稿不破盲。"
 examples_zh:
   - "收到 JAP 返修意见，审稿人要求补替代模型和共同方法偏差检验，帮我规划回复信"
   - "JAP 第二轮返修，行动编辑强调理论贡献不够，回复信该怎么重写贡献论证？"
-examples_ar:
-  - "استخدم الرد على المحكمين — JAP لهذه المهمة"
-  - "ساعدني في تطبيق الرد على المحكمين — JAP على مشروعي الحالي"
 ---
 
 # R&R Rebuttal (joap-rebuttal)

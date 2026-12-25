@@ -1,6 +1,5 @@
 ---
 name: "jfm-internet-appendix"
-name_ar: "ملحق الإنترنت — JFM"
 description: >-
   Use when assembling the Internet Appendix, data codebook, and replication materials for a Journal of Financial Markets (JFM) manuscript — what stays in the main text vs. the appendix, and the TAQ/proprietary-data access path. Organizes supporting material; it does not invent evidence or citations.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jfm
   - internet
@@ -18,14 +16,10 @@ examples:
   - Use jfm internet appendix for this task
   - Help me apply jfm internet appendix to my current project
 name_zh: "《Journal of Financial Markets》网络附录"
-description_ar: "استخدمها عند تجميع ملحق الإنترنت ودليل ترميز البيانات ومواد التكرار لمخطوطة Journal of Financial Markets (JFM) — ما يبقى في المتن مقابل الملحق، ومسار الوصول إلى بيانات TAQ/البيانات الاحتكارية. تنظم المواد الداعمة؛ ولا تختلق أدلة أو استشهادات."
 description_zh: "整理《Journal of Financial Markets》（JFM）稿件的 Internet Appendix、数据代码簿和复现材料：划分正文与附录的边界，并写明 TAQ 或专有订单簿数据的获取路径。"
 examples_zh:
   - "帮我把过多的次要稳健性表挪进 JFM 的 Internet Appendix，并统一编号"
   - "复现包里要怎么记录 LOBSTER 这类商业数据的访问方式？"
-examples_ar:
-  - "استخدم ملحق الإنترنت — JFM لهذه المهمة"
-  - "ساعدني في تطبيق ملحق الإنترنت — JFM على مشروعي الحالي"
 ---
 
 # Internet Appendix & Replication (jfm-internet-appendix)

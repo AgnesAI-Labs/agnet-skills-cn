@@ -1,6 +1,5 @@
 ---
 name: "jegeo-robustness"
-name_ar: "المتانة — JEG"
 description: >-
   Use when results for a Journal of Economic Geography (JEG) manuscript may be sensitive to spatial scale, the weight matrix, spatial autocorrelation, sample, or specification. Organizes robustness by spatial threat; it does not invent results.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jegeo
   - robustness
@@ -17,14 +15,10 @@ examples:
   - Use jegeo robustness for this task
   - Help me apply jegeo robustness to my current project
 name_zh: "《Journal of Economic Geography》稳健性检验"
-description_ar: "استخدمها عندما قد تكون نتائج مخطوطة Journal of Economic Geography (JEG) حساسة للمقياس المكاني أو مصفوفة الأوزان أو الارتباط الذاتي المكاني أو العينة أو المواصفة. تنظم المتانة حسب التهديد المكاني؛ ولا تختلق نتائج."
 description_zh: "针对空间尺度、可变面元问题（MAUP）、空间权重矩阵、空间自相关推断、样本与设定等威胁，按具体空间风险组织《Journal of Economic Geography》稿件的稳健性检验。"
 examples_zh:
   - "换个空间尺度结果就变了，帮我按 JEG 审稿人的思路设计稳健性检验"
   - "我的回归用不同权重矩阵结果不稳，帮我组织一整套空间稳健性检验"
-examples_ar:
-  - "استخدم المتانة — JEG لهذه المهمة"
-  - "ساعدني في تطبيق المتانة — JEG على مشروعي الحالي"
 ---
 
 # Robustness Strategy (jegeo-robustness)

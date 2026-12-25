@@ -1,6 +1,5 @@
 ---
 name: a2a-protocol
-name_ar: "بروتوكول A2A"
 description: >-
   Builds Agent2Agent (A2A) servers and clients, the open protocol (originally
   from Google, now under the Linux Foundation) that lets AI agents from
@@ -17,7 +16,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - a2a
   - agents
@@ -27,15 +25,11 @@ examples:
   - Use a2a protocol for this task
   - Help me apply a2a protocol to my current project
 name_zh: "A2A 智能体协议"
-description_ar: "يبني خوادم وعملاء Agent2Agent (A2A)، وهو البروتوكول المفتوح (أصله من Google، ويتبع الآن مؤسسة Linux Foundation) الذي يتيح لوكلاء الذكاء الاصطناعي من أطر مختلفة استدعاء بعضهم بعضًا. يُستخدم عندما يريد المستخدم إنشاء وكيل متوافق مع A2A، أو بناء بطاقة وكيل (Agent Card)، أو تنفيذ إدارة المهام، أو ربط وكلاء عبر الأطر، أو إعداد اكتشاف الوكلاء، أو التعامل مع استجابات البث، أو تنفيذ الإشعارات الفورية، أو تنسيق سير عمل متعدد الوكلاء. كلمات التشغيل: a2a، agent to agent، agent2agent، a2a protocol، a2a server، a2a client، agent card، agent interoperability، agent collaboration، multi-agent، agent discovery، a2a sdk، a2a task."
 description_zh: >-
   基于 Linux 基金会维护的 Agent2Agent 协议构建 A2A 服务端与客户端，实现 Agent Card、任务管理、流式响应、推送通知、智能体发现与跨框架多智能体编排。适用于不同框架的 AI 智能体互相调用。
 examples_zh:
   - "给这个客服智能体加一个 A2A 服务端，并生成标准的 Agent Card"
   - "把 LangGraph 和 CrewAI 两边的智能体通过 A2A 协议连起来做任务编排"
-examples_ar:
-  - "استخدم بروتوكول A2A لهذه المهمة"
-  - "ساعدني في تطبيق بروتوكول A2A على مشروعي الحالي"
 ---
 
 # A2A Protocol

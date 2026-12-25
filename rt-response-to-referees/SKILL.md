@@ -1,6 +1,5 @@
 ---
 name: "rt-response-to-referees"
-name_ar: "الرد على المحكمين"
 description: >-
   Use after an R&R (or the simulated rehearsal) to turn a referee report into a point-by-point response letter plus a revision plan — editor first, every comment answered, each empirical fix backed by a real re-run via the target pack's skill and the execution bridge. Defers the venue's response format to the pack + source-map.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - rt
   - response
@@ -18,14 +16,10 @@ examples:
   - Use rt response to referees for this task
   - Help me apply rt response to referees to my current project
 name_zh: "审稿意见逐条回复"
-description_ar: "يُستخدم بعد R&R (أو البروفة المحاكاة) لتحويل تقرير محكم إلى خطاب رد نقطة بنقطة بالإضافة إلى خطة تنقيح — المحرر أولاً، والإجابة عن كل تعليق، وكل إصلاح تجريبي مدعوم بإعادة تشغيل حقيقية عبر مهارة الحزمة المستهدفة وجسر التنفيذ. يترك تنسيق الرد الخاص بالمكان للحزمة + خريطة المصدر."
 description_zh: "修回后把审稿报告转成逐条回复信和修订计划：先处理编辑意见，逐条回应每位审稿人，每个实证修改都通过目标期刊技能和执行桥接真实重跑验证。"
 examples_zh:
   - "R&R 意见回来了，帮我逐条回复并列出每个实证修改该怎么重跑"
   - "帮我把模拟审稿的报告整理成一份正式回复信和修订计划"
-examples_ar:
-  - "استخدم الرد على المحكمين لهذه المهمة"
-  - "ساعدني في تطبيق الرد على المحكمين على مشروعي الحالي"
 ---
 
 # Response-to-Referees (rt-response-to-referees)

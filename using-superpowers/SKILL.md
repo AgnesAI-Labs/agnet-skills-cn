@@ -1,23 +1,17 @@
 ---
 name: using-superpowers
-name_ar: "استخدام Superpowers"
 name_zh: "技能使用守则"
-description_ar: "يُستخدم عند بدء أي محادثة — يحدد كيفية العثور على المهارات واستخدامها، ويتطلب استدعاء المهارة قبل أي رد، بما في ذلك الأسئلة التوضيحية"
 description: Use when starting any conversation - establishes how to find and use skills, requiring skill invocation before ANY response including clarifying questions
 description_zh: "每次会话开始时使用的元技能：确立如何查找与使用技能，要求在任何回应（包括澄清提问）之前先考虑调用可能适用的技能——只要有 1% 可能适用就必须调用。维持技能优先的工作纪律。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Check which skills apply before answering"
   - "Follow the superpowers workflow"
 examples_zh:
   - "回答之前先看看有没有适用的技能"
   - "按技能优先的流程来干活"
-examples_ar:
-  - "تحقق من المهارات المنطبقة قبل الإجابة"
-  - "اتبع سير عمل Superpowers"
 author: Jesse Vincent
 version: 1.0.0
 tags:

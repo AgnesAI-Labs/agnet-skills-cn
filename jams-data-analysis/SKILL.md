@@ -1,6 +1,5 @@
 ---
 name: "jams-data-analysis"
-name_ar: "تحليل البيانات لـ JAMS"
 description: >-
   Use when running and reporting the analysis for a Journal of the Academy of Marketing Science (JAMS) manuscript — selecting the estimator that matches the design (SEM/PLS, HLM, regression/econometrics, experiments, meta-analysis), reporting effect sizes and uncertainty, and translating estimates into managerial magnitudes. Executes and reports; jams-methods designs the study and jams-contribution-framing states the payoff.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jams
   - data
@@ -18,14 +16,10 @@ examples:
   - Use jams data analysis for this task
   - Help me apply jams data analysis to my current project
 name_zh: "《Journal of the Academy of Marketing Science》数据分析"
-description_ar: "يُستخدم عند إجراء وتقرير التحليل لمخطوطة في Journal of the Academy of Marketing Science (JAMS) — اختيار المقدّر المطابق للتصميم (SEM/PLS، HLM، الانحدار/الاقتصاد القياسي، التجارب، التحليل التلوي)، والإبلاغ عن أحجام الأثر وعدم اليقين، وترجمة التقديرات إلى مقادير إدارية. ينفذ ويقرير؛ يصمم jams-methods الدراسة ويبيّن jams-contribution-framing العائد."
 description_zh: "执行并报告《Journal of the Academy of Marketing Science》（JAMS）稿件分析，按设计选择 SEM/PLS、多层模型、回归计量、实验或元分析等估计方法，报告效应量与不确定性并把估计翻译成管理意义上的量级。"
 examples_zh:
   - "我的 JAMS 数据收齐了，帮我选合适的估计方法并报告效应量和管理量级"
   - "审稿人说 JAMS 分析不支持推论，帮我把模型和报告方式改到能支撑结论"
-examples_ar:
-  - "استخدم تحليل البيانات لـ JAMS لهذه المهمة"
-  - "ساعدني في تطبيق تحليل البيانات لـ JAMS على مشروعي الحالي"
 ---
 
 # Data Analysis & Reporting (jams-data-analysis)

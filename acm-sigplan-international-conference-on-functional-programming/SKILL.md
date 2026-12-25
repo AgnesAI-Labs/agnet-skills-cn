@@ -1,6 +1,5 @@
 ---
 name: "acm-sigplan-international-conference-on-functional-programming"
-name_ar: "مؤتمر ICFP"
 description: >-
   Use when targeting ACM SIGPLAN International Conference on Functional Programming (ICFP) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for functional programming.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - acm
   - sigplan
@@ -21,14 +19,10 @@ examples:
   - Use acm sigplan international conference on functional programming for this task
   - Help me apply acm sigplan international conference on functional programming to my current project
 name_zh: "ACM SIGPLAN ICFP 会议匹配"
-description_ar: "يُستخدم عند استهداف ACM SIGPLAN International Conference on Functional Programming (ICFP) أو تقرير مدى ملاءمة مخطوطة علوم حاسوب لهذا المحفل. يضبط ملاءمة المؤتمر، والتأطير، وعتبة الأدلة، وفحوص دورة التقديم، وموقف الرد، ومخاطر الرفض السريع (desk-reject) للبرمجة الوظيفية."
 description_zh: "面向函数式编程国际会议 ACM SIGPLAN ICFP，判断函数式编程、类型系统、语义、编译器与定理证明等稿件是否对口，强调技术深度和语言社区相关性，并提供投稿周期检查与审稿回复建议。"
 examples_zh:
   - "这篇依赖类型语言论文适合投 ICFP 吗？"
   - "ICFP 审稿人通常会挑哪些毛病，帮我提前看看"
-examples_ar:
-  - "استخدم مؤتمر ICFP لهذه المهمة"
-  - "ساعدني في تطبيق مؤتمر ICFP على مشروعي الحالي"
 ---
 
 # ACM SIGPLAN International Conference on Functional Programming (ICFP)

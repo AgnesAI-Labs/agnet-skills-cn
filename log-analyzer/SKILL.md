@@ -1,6 +1,5 @@
 ---
 name: log-analyzer
-name_ar: "محلل السجلات"
 description: >-
   Analyzes application logs, server logs, and error traces to identify root
   causes, patterns, and anomalies. Use when debugging production incidents,
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - logs
   - debugging
@@ -24,15 +22,11 @@ examples:
   - Use log analyzer for this task
   - Help me apply log analyzer to my current project
 name_zh: "日志分析与故障定位"
-description_ar: "يحلل سجلات التطبيقات وسجلات الخوادم وتتبعات الأخطاء لتحديد الأسباب الجذرية والأنماط والشذوذ. استخدمه عند تصحيح الحوادث الإنتاجية أو التحقيق في ارتفاع الأخطاء أو تحليل تقارير الأعطال أو ربط الأحداث عبر مصادر سجلات متعددة. كلمات التشغيل: السجلات، الأخطاء، تتبع المكدس، الأعطال، الاستثناءات، التصحيح، الحوادث، أخطاء 500، المهلة، ارتفاع زمن الاستجابة."
 description_zh: >-
   解析应用日志、服务器日志和错误堆栈，识别根因、模式和异常，支持 JSON、syslog 和多行堆栈，用于生产故障排查和错误激增调查。
 examples_zh:
   - "分析这批 Nginx 错误日志，找出 500 报错的根因"
   - "把这半小时的日志按时间线串起来，总结故障经过"
-examples_ar:
-  - "استخدم محلل السجلات لهذه المهمة"
-  - "ساعدني في تطبيق محلل السجلات على مشروعي الحالي"
 ---
 
 # Log Analyzer

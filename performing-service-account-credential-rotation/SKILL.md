@@ -1,6 +1,5 @@
 ---
 name: "performing-service-account-credential-rotation"
-name_ar: "تدوير بيانات اعتماد حسابات الخدمة"
 description: >-
   Automates credential rotation for service accounts across Active Directory, cloud platforms, and application databases to eliminate stale secrets and reduce compromise risk. Use when rotating or automating rotation of service account passwords, API keys, or secrets stored in a vault.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - service
   - account
@@ -19,14 +17,10 @@ examples:
   - Use performing service account credential rotation for this task
   - Help me apply performing service account credential rotation to my current project
 name_zh: "服务账号凭据轮换"
-description_ar: "يؤتمت تدوير بيانات الاعتماد لحسابات الخدمة عبر Active Directory والمنصات السحابية وقواعد بيانات التطبيقات لإزالة الأسرار القديمة وتقليل مخاطر الاختراق. استخدمه عند تدوير أو أتمتة تدوير كلمات مرور حسابات الخدمة أو مفاتيح API أو الأسرار المخزنة في خزنة."
 description_zh: "自动化 Active Directory、云平台和应用数据库的服务账号凭据轮换，定期替换密码、API 密钥和保险库中的密钥，并同步到所有依赖方，消除长期共享密钥的暴露风险。"
 examples_zh:
   - "帮我设计服务账号的自动化凭据轮换流程，覆盖 AD、云和数据库"
   - "这些应用使用的 API 密钥已经好几年没换了，怎么安全地轮换并同步到各系统"
-examples_ar:
-  - "استخدم تدوير بيانات اعتماد حسابات الخدمة لهذه المهمة"
-  - "ساعدني في تطبيق تدوير بيانات اعتماد حسابات الخدمة على مشروعي الحالي"
 ---
 
 # Performing Service Account Credential Rotation

@@ -1,8 +1,6 @@
 ---
 name: resume-content-optimization
-name_ar: "تحسين محتوى السيرة الذاتية"
 name_zh: 简历内容优化
-description_ar: "نظّم الخبرات المتناثرة في محتوى سيرة ذاتية ملائم للوظيفة المستهدفة وواضح وموثوق. يشمل تشخيص السيرة الحالية، ومطابقتها بندًا ببند مع الوصف الوظيفي، واستخلاص أبرز النقاط من المشاريع والخبرات، وتحديد التعديلات ذات الأولوية من منظور المسؤول عن التوظيف؛ يمكن استخدامه سواء كانت لديك سيرة ذاتية، أو أنت على وشك التقديم، أو تنتقل بين الأدوار، أو تجمع مواد البحث عن عمل من الصفر."
 description: >-
   Organize scattered experiences into resume content that is relevant to the target position,
   clear, and credible. This includes diagnosing an existing resume, matching it against the job
@@ -15,11 +13,8 @@ description_zh: >-
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 examples_zh:
   - 我想投递用户运营岗位。请帮我诊断下我的经历，告诉我怎么优化我的简历。
-examples_ar:
-  - "أريد التقديم على وظيفة عمليات المستخدمين. شخّص خبرتي وأخبرني كيف أحسّن سيرتي الذاتية."
 examples:
   - I want to apply for a user operations role. Diagnose my experience and tell me how to improve my resume.
 license: MIT

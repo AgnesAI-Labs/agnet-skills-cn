@@ -1,6 +1,5 @@
 ---
 name: stride-analysis-patterns
-name_ar: "أنماط تحليل STRIDE"
 description: >-
   Apply STRIDE methodology to systematically identify threats. Use when
   analyzing system security, conducting threat modeling sessions, or creating
@@ -11,7 +10,6 @@ license: MIT
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 tags:
   - stride
   - analysis
@@ -20,15 +18,11 @@ examples:
   - Use stride analysis patterns for this task
   - Help me apply stride analysis patterns to my current project
 name_zh: "STRIDE 威胁分析"
-description_ar: "طبّق منهجية STRIDE لتحديد التهديدات بشكل منهجي. استخدمه عند تحليل أمن النظام، أو إجراء جلسات نمذجة التهديدات، أو إنشاء وثائق الأمن."
 description_zh: >-
   应用 STRIDE 方法论系统识别安全威胁，覆盖六类威胁分类和威胁分析矩阵，适用于系统架构安全评审、威胁建模会议、安全设计决策以及合规审计文档准备。
 examples_zh:
   - "帮我用 STRIDE 对这套支付系统的架构做一次威胁建模"
   - "给我们的微服务设计写一份 STRIDE 威胁分析文档"
-examples_ar:
-  - "استخدم أنماط تحليل STRIDE لهذه المهمة"
-  - "ساعدني في تطبيق أنماط تحليل STRIDE على مشروعي الحالي"
 ---
 
 # STRIDE Analysis Patterns

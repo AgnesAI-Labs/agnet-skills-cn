@@ -1,6 +1,5 @@
 ---
 name: prometheus
-name_ar: "Prometheus"
 description: >-
   Prometheus is an open-source monitoring server that scrapes metrics from your
   services over HTTP, stores them as time series, and evaluates PromQL queries
@@ -16,7 +15,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - prometheus
   - promql
@@ -27,15 +25,11 @@ examples:
   - Use prometheus for this task
   - Help me apply prometheus to my current project
 name_zh: "Prometheus 监控与 PromQL"
-description_ar: "Prometheus خادم مراقبة مفتوح المصدر يجمع المقاييس من خدماتك عبر HTTP ويخزنها كسلاسل زمنية ويقيّم استعلامات PromQL وقواعد التنبيه. استخدم هذه المهارة لكتابة إعدادات جمع prometheus.yml واكتشاف الخدمات، وإضافة قواعد التسجيل والتنبيه، والتحقق منها بـ promtool، واختبار التنبيهات، والاستعلام عبر HTTP API، وضبط الاحتفاظ. عبارات التشغيل: \"إعداد Prometheus\"، \"اجمع مقاييس هذه الخدمة\"، \"اكتب قاعدة تنبيه\"، \"استعلام PromQL\"، \"promtool check\"، \"أعد تحميل إعدادات Prometheus\". توجيه التنبيهات يوجد في prometheus-alertmanager."
 description_zh: >-
   Prometheus 开源监控服务器技能，涵盖抓取配置与服务发现、recording 与告警规则编写、用 promtool 校验和单元测试告警、HTTP 查询 API 以及数据保留设置。
 examples_zh:
   - "帮我写一条 PromQL 查询过去 5 分钟的错误率并配成告警规则"
   - "用 promtool 校验我的 Prometheus 配置并给告警规则写单元测试"
-examples_ar:
-  - "استخدم Prometheus لهذه المهمة"
-  - "ساعدني في تطبيق Prometheus على مشروعي الحالي"
 ---
 
 # Prometheus — metrics collection, PromQL and alerting rules

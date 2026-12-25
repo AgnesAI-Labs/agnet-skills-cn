@@ -1,6 +1,5 @@
 ---
 name: pulse
-name_ar: "Pulse"
 description: >-
   Use for what people are saying right now about a topic (trends, sentiment,
   complaints, tool comparisons) across Reddit, Hacker News and the web in a
@@ -11,22 +10,17 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - pulse
 examples:
   - Use pulse for this task
   - Help me apply pulse to my current project
 name_zh: "全网舆情速览"
-description_ar: "استخدمه لمعرفة ما يقوله الناس حاليًا عن موضوع (الاتجاهات، والمشاعر، والشكاوى، ومقارنات الأدوات) عبر Reddit وHacker News والويب في نافذة زمنية حديثة. يعيد موجزًا موثقًا بالاستشهادات مع إشارات التفاعل."
 description_zh: >-
   汇总近期 Reddit、Hacker News 与全网关于某个话题的讨论，输出带引用的简报，包含热度信号、情绪倾向、工具对比和跨平台模式分析。
 examples_zh:
   - "最近一周 Reddit 和 Hacker News 上怎么评价 Cursor 和 Windsurf"
   - "帮我看看最近网上对这款新发布的开源数据库有什么吐槽和好评"
-examples_ar:
-  - "استخدم Pulse لهذه المهمة"
-  - "ساعدني في تطبيق Pulse على مشروعي الحالي"
 ---
 
 # Pulse — Multi-Source Recency Research

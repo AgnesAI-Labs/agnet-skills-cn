@@ -1,8 +1,6 @@
 ---
 name: mcp-security-audit
-name_ar: "تدقيق أمان MCP"
 name_zh: "MCP 配置安全审计"
-description_ar: "دقّق إعدادات خوادم MCP (بروتوكول سياق النموذج) بحثًا عن مشكلات أمنية. استخدم هذه المهارة عند: مراجعة ملفات .mcp.json بحثًا عن مخاطر أمنية؛ فحص وسائط خادم MCP بحثًا عن أسرار مضمّنة أو أنماط حقن صدفة؛ التحقق من أن تبعيات مشغّل حزم MCP تستخدم إصدارات دقيقة مراجعة، لا أسماء مجردة أو @latest أو نطاقات؛ كشف مراجع npm/npx وbunx وpnpm dlx وyarn dlx وnpm exec وuvx وuv tool run وpipx run القابلة للتغيير في إعدادات MCP؛ تدقيق خوادم MCP التي يسجلها مشروع وما إذا كانت في قائمة معتمدة؛ فحص استخدام متغيرات البيئة مقابل بيانات اعتماد مضمّنة في إعدادات MCP؛ أي طلب مثل «هل إعداد MCP لدي آمن؟» أو «دقّق خوادم MCP لدي» أو «افحص .mcp.json». الكلمات المفتاحية: [mcp, security, audit, secrets, shell-injection, supply-chain, governance]"
 description: |-
   Audit MCP (Model Context Protocol) server configurations for security issues. Use this skill when:
   - Reviewing .mcp.json files for security risks
@@ -17,16 +15,12 @@ description_zh: "审计 MCP 服务器配置的安全问题：硬编码密钥与 
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 examples:
   - "Is my MCP config secure?"
   - "Audit our registered MCP servers"
 examples_zh:
   - "我的 MCP 配置安全吗？"
   - "审计一下我们注册的 MCP 服务器"
-examples_ar:
-  - "هل إعداد MCP لدي آمن؟"
-  - "دقّق خوادم MCP المسجلة لدينا"
 author: GitHub
 version: 1.0.0
 tags:

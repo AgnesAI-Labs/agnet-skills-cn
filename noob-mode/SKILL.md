@@ -1,23 +1,17 @@
 ---
 name: noob-mode
-name_ar: "وضع المبتدئ"
 name_zh: "小白模式"
-description_ar: "طبقة ترجمة بلغة إنجليزية مبسطة لمستخدمي Copilot CLI غير التقنيين. تترجم كل موجّه موافقة ورسالة خطأ ومخرجات تقنية إلى إنجليزية واضحة بلا مصطلحات مع مؤشرات مخاطر ملوّنة."
 description: Plain-English translation layer for non-technical Copilot CLI users. Translates every approval prompt, error message, and technical output into clear, jargon-free English with color-coded risk indicators.
 description_zh: "面向非技术用户的 Copilot CLI 白话翻译层：把每个确认提示、报错与技术输出翻成无术语的大白话，并配颜色标注的风险提示。律师、PM、设计等非工程背景用户使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Explain this approval prompt plainly"
   - "What does this error mean in plain English?"
 examples_zh:
   - "用大白话解释一下这个确认提示"
   - "这个报错到底是什么意思？"
-examples_ar:
-  - "اشرح موجّه الموافقة هذا ببساطة"
-  - "ماذا يعني هذا الخطأ بلغة إنجليزية بسيطة؟"
 author: GitHub
 version: 1.0.0
 tags:

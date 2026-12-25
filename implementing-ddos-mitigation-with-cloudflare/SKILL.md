@@ -1,6 +1,5 @@
 ---
 name: "implementing-ddos-mitigation-with-cloudflare"
-name_ar: "تنفيذ التخفيف من DDoS باستخدام Cloudflare"
 description: >-
   Configure Cloudflare DDoS protection with managed rulesets, rate limiting, WAF rules, Bot Management, and origin protection to mitigate volumetric, protocol, and application-layer attacks.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - ddos
   - mitigation
@@ -18,14 +16,10 @@ examples:
   - Use implementing ddos mitigation with cloudflare for this task
   - Help me apply implementing ddos mitigation with cloudflare to my current project
 name_zh: "Cloudflare DDoS 缓解"
-description_ar: "يهيئ حماية Cloudflare DDoS بمجموعات قواعد مُدارة وتحديد المعدل وقواعد WAF وBot Management وحماية الأصل للتخفيف من الهجمات الحجمية والبروتوكولية وهجمات طبقة التطبيق."
 description_zh: "在 Cloudflare 上配置托管规则集、速率限制、WAF 规则、Bot 管理和源站保护，缓解容量型、协议型和应用层 DDoS 攻击，如 SYN 洪水、DNS 反射和 HTTP 洪水。"
 examples_zh:
   - "给我们的官网配上 Cloudflare DDoS 防护，限制单 IP 请求速率并开启 Bot 管理"
   - "上次被 HTTP 洪水打了，怎么调 WAF 规则和源站保护来扛住应用层攻击？"
-examples_ar:
-  - "استخدم تنفيذ التخفيف من DDoS باستخدام Cloudflare لهذه المهمة"
-  - "ساعدني في تطبيق تنفيذ التخفيف من DDoS باستخدام Cloudflare على مشروعي الحالي"
 ---
 
 # Implementing DDoS Mitigation with Cloudflare

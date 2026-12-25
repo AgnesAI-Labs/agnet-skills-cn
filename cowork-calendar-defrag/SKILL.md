@@ -1,6 +1,5 @@
 ---
 name: cowork-calendar-defrag
-name_ar: "إزالة تجزئة التقويم"
 description: >-
   Audit your calendar with Cowork's calendar tools -- measure meeting load and
   fragmentation, identify which recurring meetings earn their slot, propose
@@ -12,7 +11,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - cowork
   - calendar
@@ -21,15 +19,11 @@ examples:
   - Use cowork calendar defrag for this task
   - Help me apply cowork calendar defrag to my current project
 name_zh: "日程碎片整理"
-description_ar: "دقّق تقويمك بأدوات التقويم في Cowork — قِس عبء الاجتماعات وتجزئتها، وحدد الاجتماعات المتكررة التي تستحق مكانها، واقترح دمجها وكتل التركيز، وصِغ الرسائل الدبلوماسية التي تستعيد أسبوعك."
 description_zh: >-
   用 Cowork 日历工具审计日程，统计会议负荷与碎片化程度，评估哪些周期性会议值得保留，提出合并方案与专注时段建议，并起草礼貌的沟通消息来夺回整块时间。
 examples_zh:
   - "分析我过去四周和下周的日历，看看会议碎片化有多严重，并建议合并哪些重复会议"
   - "帮我把周三下午清出一块两小时的专注时段，并起草婉拒不必要会议的消息"
-examples_ar:
-  - "استخدم إزالة تجزئة التقويم لهذه المهمة"
-  - "ساعدني في تطبيق إزالة تجزئة التقويم على مشروعي الحالي"
 ---
 
 # Cowork Calendar Defrag

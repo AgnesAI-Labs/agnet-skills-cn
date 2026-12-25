@@ -1,6 +1,5 @@
 ---
 name: "cscw-related-work"
-name_ar: "الأعمال ذات الصلة في CSCW"
 description: >-
   Use when positioning a CSCW paper's related work — engaging the venue's own concept lineage, the PACMHCI-era literature, neighboring HCI venues, and the social sciences CSCW borrows from, with era-correct citations and anonymity-safe self-references for journal-model review.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cscw
   - related
@@ -18,14 +16,10 @@ examples:
   - Use cscw related work for this task
   - Help me apply cscw related work to my current project
 name_zh: "ACM CSCW 相关工作"
-description_ar: "استخدمه عند تحديد موقع الأعمال ذات الصلة لورقة CSCW — التفاعل مع سلالة مفاهيم المنصة نفسها، وأدبيات حقبة PACMHCI، ومنصات HCI المجاورة، والعلوم الاجتماعية التي يستعير منها CSCW، باستشهادات صحيحة الحقبة وإشارات ذاتية آمنة من حيث الإخفاء لمراجعة نموذج المجلة."
 description_zh: "为 CSCW 论文定位相关工作：梳理 CSCW 自身概念谱系（awareness、articulation work 等）、PACMHCI 时代近 3–5 年文献、邻近 HCI 会议和所借用的社会科学传统，要求引用符合时代，并在期刊式双盲评审下安全自引。"
 examples_zh:
   - "帮我改写 CSCW 论文的相关工作，把 awareness 和 articulation work 的概念谱系接上"
   - "审稿人说我的 CSCW 相关工作最新引用停在期刊时代之前，怎么补？"
-examples_ar:
-  - "استخدم الأعمال ذات الصلة في CSCW لهذه المهمة"
-  - "ساعدني في تطبيق الأعمال ذات الصلة في CSCW على مشروعي الحالي"
 ---
 
 # CSCW Related Work

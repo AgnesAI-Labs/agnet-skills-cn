@@ -1,6 +1,5 @@
 ---
 name: "podc-artifact-evaluation"
-name_ar: "تقييم مصنوعات PODC"
 description: >-
   Use when an author expects an artifact-evaluation or badge track at ACM PODC and needs redirecting — PODC has NO artifact track and no ACM badges. This skill converts artifact-culture instincts into what PODC actually evaluates: proof-appendix completeness, model/assumption rigor, and the honest, optional role of any simulation.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - podc
   - artifact
@@ -18,14 +16,10 @@ examples:
   - Use podc artifact evaluation for this task
   - Help me apply podc artifact evaluation to my current project
 name_zh: "PODC 产物评估"
-description_ar: "يُستخدم عندما يتوقع المؤلف مسار تقييم مصنوعات أو شارات في ACM PODC ويحتاج إلى تصحيح المسار — لا يوجد في PODC مسار للمصنوعات ولا شارات ACM. يحوّل هذا التكوين مهارات ثقافة المصنوعات إلى ما يقيمه PODC فعلاً: اكتمال ملحق البرهان، وصرامة النموذج/الافتراضات، والدور الصادق والاختياري لأي محاكاة."
 description_zh: "纠正对 PODC 产物评审的预期：PODC 没有产物评审赛道和 ACM 徽章，审的是定理与证明。这个技能把产物文化转为 PODC 真正看重的东西：证明附录完整、模型与假设严谨，以及模拟在理论论文中诚实且可选的位置。"
 examples_zh:
   - "PODC 有没有 artifact evaluation 或 ACM 徽章？我该准备什么产物？"
   - "我没有可运行系统只有证明，投稿 PODC 还需要准备代码或数据吗？"
-examples_ar:
-  - "استخدم تقييم مصنوعات PODC لهذه المهمة"
-  - "ساعدني في تطبيق تقييم مصنوعات PODC على مشروعي الحالي"
 ---
 
 # PODC Artifact Evaluation (there isn't one — read this)

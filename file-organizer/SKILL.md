@@ -1,21 +1,14 @@
 ---
 name: file-organizer
-description_ar: "تنظيم الملفات وإعادة تسميتها بناءً على تحليل محتواها"
-name_ar: "تنظيم الملفات"
 description: Organize and rename files based on content analysis
 description_zh: 按内容分析整理和重命名文件
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 examples_zh:
   - 帮我整理一下下载文件夹
   - 把这些文件按类型重命名归档
   - 清理这个目录，按内容分类
-examples_ar:
-  - "نظّم مجلد التنزيلات لدي"
-  - "أعد تسمية هذه المستندات وصنّفها حسب النوع"
-  - "رتّب هذا المجلد حسب المحتوى"
 examples:
   - Organize my Downloads folder
   - Rename and file these documents by type

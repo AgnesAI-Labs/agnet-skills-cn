@@ -1,6 +1,5 @@
 ---
 name: scrcpy
-name_ar: "scrcpy"
 description: >-
   scrcpy shows an Android phone or tablet screen on the computer and lets you
   control it with the keyboard and mouse over USB or Wi-Fi, with no app on the
@@ -16,7 +15,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - scrcpy
   - android
@@ -27,15 +25,11 @@ examples:
   - Use scrcpy for this task
   - Help me apply scrcpy to my current project
 name_zh: "scrcpy 安卓投屏控制"
-description_ar: "يعرض scrcpy شاشة هاتف أو جهاز لوحي Android على الحاسوب ويتيح التحكم بها بلوحة المفاتيح والفأرة عبر USB أو Wi-Fi، دون تطبيق على الجهاز ودون صلاحيات root. يُستخدم عندما يطلب المستخدم «عكس شاشة هاتفي» أو «تسجيل شاشة Android» أو «التحكم في الهاتف من حاسوبي» أو «الاتصال بالهاتف عبر Wi-Fi» أو «تسجيل عرض توضيحي لتطبيقي» أو «استخدام كاميرا الهاتف كمصدر فيديو» أو يحتاج إلى أعلام scrcpy. يغطي التثبيت واتصال adb والوضع اللاسلكي والتسجيل والصوت والكاميرا والتشغيل بلا واجهة والضبط. للأجهزة التي يملكها المستخدم أو يُسمح له باستخدامها فقط."
 description_zh: >-
   通过 USB 或 Wi-Fi 把 Android 手机或平板画面投到电脑，并用键盘鼠标控制设备，无需在手机上安装应用或 root，支持录屏、音频、摄像头镜像和无窗口模式。
 examples_zh:
   - "用 scrcpy 连上我的安卓手机，录一段 60 秒的 Bug 复现视频"
   - "帮我通过 Wi-Fi 投屏安卓平板并调整码率让画面更流畅"
-examples_ar:
-  - "استخدم scrcpy لهذه المهمة"
-  - "ساعدني في تطبيق scrcpy على مشروعي الحالي"
 ---
 
 # scrcpy — mirror, control and record an Android device

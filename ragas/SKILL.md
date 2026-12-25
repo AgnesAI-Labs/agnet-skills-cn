@@ -1,6 +1,5 @@
 ---
 name: ragas
-name_ar: "Ragas"
 description: >-
   Ragas is an open-source Python framework for evaluating RAG pipelines and LLM
   applications with metrics such as faithfulness, response relevancy, context
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - rag
   - evaluation
@@ -24,15 +22,11 @@ examples:
   - Use ragas for this task
   - Help me apply ragas to my current project
 name_zh: "Ragas RAG 评估"
-description_ar: "Ragas إطار عمل Python مفتوح المصدر لتقييم خطوط أنابيب RAG وتطبيقات LLM بمقاييس مثل الأمانة وملاءمة الاستجابة ودقة السياق واسترجاع السياق. استخدمها عند طلب تقييم أو تنقيط نظام RAG، أو توليد مجموعة اختبار صناعية من المستندات، أو إضافة فحوص جودة RAG إلى CI، أو كتابة مقياس مخصص يُحكم عليه بواسطة LLM."
 description_zh: >-
   使用开源 Python 框架 Ragas 评估 RAG 管线和大语言模型应用，计算忠实度、回答相关性、上下文精确率和召回率等指标，还可从文档生成合成测试集。
 examples_zh:
   - "用 Ragas 给我们的 RAG 系统打分，重点看忠实度和上下文召回率"
   - "从这批知识库文档生成合成测试集，并把 RAG 质量检查接入 CI"
-examples_ar:
-  - "استخدم Ragas لهذه المهمة"
-  - "ساعدني في تطبيق Ragas على مشروعي الحالي"
 ---
 
 # Ragas — RAG Evaluation Framework

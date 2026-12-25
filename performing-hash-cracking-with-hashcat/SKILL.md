@@ -1,6 +1,5 @@
 ---
 name: "performing-hash-cracking-with-hashcat"
-name_ar: "تخمين التجزئات بـ Hashcat"
 description: >-
   Cracks password hashes with Hashcat, covering hash-type identification, dictionary/brute-force/rule-based attack modes, custom rule creation, GPU benchmarking, and password-strength/compliance reporting. Use for authorized penetration testing or security audits that need to evaluate password strength or crack captured hashes.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - hash
   - cracking
@@ -18,14 +16,10 @@ examples:
   - Use performing hash cracking with hashcat for this task
   - Help me apply performing hash cracking with hashcat to my current project
 name_zh: "Hashcat 哈希破解"
-description_ar: "يخمّن تجزئات كلمات المرور باستخدام Hashcat، ويغطي تحديد نوع التجزئة، وأنماط الهجوم القائمة على القواميس/القوة الغاشمة/القواعد، وإنشاء قواعد مخصصة، وقياس GPU، والتقارير عن قوة كلمات المرور/الامتثال. استخدمه لاختبار الاختراق المصرّح به أو التدقيق الأمني الذي يحتاج إلى تقييم قوة كلمات المرور أو تخمين التجزئات الملتقطة."
 description_zh: "使用 Hashcat 进行密码哈希识别与破解，涵盖字典、暴力、规则攻击模式、自定义规则编写、GPU 基准测试以及密码强度与合规报告，适用于授权渗透测试和密码策略审计。"
 examples_zh:
   - "这批 NTLM 哈希用 hashcat 跑字典加规则破解，顺便告诉我哪个密码强度最弱"
   - "做一次 GPU 基准测试，评估我们的密码策略演练需要多久才能跑完"
-examples_ar:
-  - "استخدم تخمين التجزئات بـ Hashcat لهذه المهمة"
-  - "ساعدني في تطبيق تخمين التجزئات بـ Hashcat على مشروعي الحالي"
 ---
 # Performing Hash Cracking with Hashcat
 

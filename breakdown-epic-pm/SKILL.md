@@ -1,23 +1,17 @@
 ---
 name: breakdown-epic-pm
-name_ar: "تفكيك Epic لإدارة المنتج"
 name_zh: "Epic PRD 撰写"
-description_ar: "موجز لإنشاء وثيقة متطلبات منتج (PRD) لـ epic جديد. تُستخدم هذه PRD كمدخل لتوليد مواصفة المعمارية التقنية."
 description: Prompt for creating an Epic Product Requirements Document (PRD) for a new epic. This PRD will be used as input for generating a technical architecture specification.
 description_zh: "为新的 Epic 生成产品需求文档（PRD），作为后续生成技术架构说明的输入。开始一个大特性立项时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Write an epic PRD for this idea"
   - "Draft the PRD before architecture work"
 examples_zh:
   - "给这个想法写一份 Epic PRD"
   - "先出 PRD 再做架构设计"
-examples_ar:
-  - "اكتب PRD لـ epic لهذه الفكرة"
-  - "اكتب مسودة PRD قبل عمل المعمارية"
 author: GitHub
 version: 1.0.0
 tags:

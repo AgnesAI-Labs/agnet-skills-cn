@@ -1,6 +1,5 @@
 ---
 name: freqtrade
-name_ar: "بوت التداول Freqtrade"
 description: >-
   Freqtrade is a free, open-source crypto trading bot written in Python: you
   write a strategy class, download exchange candles, backtest it, then run it in
@@ -16,7 +15,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - freqtrade
   - crypto
@@ -27,15 +25,11 @@ examples:
   - Use freqtrade for this task
   - Help me apply freqtrade to my current project
 name_zh: "Freqtrade 加密交易机器人"
-description_ar: "Freqtrade هو روبوت تداول عملات رقمية مجاني ومفتوح المصدر مكتوب بلغة Python: تكتب فئة استراتيجية، وتنزّل شموع المنصة، وتختبرها رجعيًا، ثم تشغّله في وضع التشغيل التجريبي (أوامر محاكاة) قبل المخاطرة بالمال. استخدمه عندما يقول المستخدم 'اختبر استراتيجية عملات رقمية رجعيًا'، أو 'نزّل الشموع التاريخية لـ freqtrade'، أو 'اكتب استراتيجية freqtrade'، أو 'شغّل روبوت تداول تجريبيًا'، أو 'أعدّ FreqUI'. ليس نصيحة مالية: الاستراتيجيات عادة تخسر المال، والتداول الحي قد يخسر كله. تُعتمد هذه المهارة وضع التشغيل التجريبي افتراضيًا ولا تتعامل مع مفاتيح المنصات أبدًا."
 description_zh: >-
   用 Python 编写策略类并下载交易所历史 K 线做回测，默认以 dry-run 模拟盘运行，也可配置 FreqUI 和 REST API，全程不处理交易所密钥。
 examples_zh:
   - "帮我写一个 EMA 12/26 金叉的 Freqtrade 策略，用 BTC 和 ETH 两个月数据回测"
   - "给这个策略配置 dry-run 模式跑几天，不要动用真实资金"
-examples_ar:
-  - "استخدم بوت التداول Freqtrade لهذه المهمة"
-  - "ساعدني في تطبيق بوت التداول Freqtrade على مشروعي الحالي"
 ---
 
 # Freqtrade — write, backtest and dry-run crypto trading strategies

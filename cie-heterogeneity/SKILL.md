@@ -1,6 +1,5 @@
 ---
 name: "cie-heterogeneity"
-name_ar: "عدم التجانس في CIE"
 description: >-
   Use when the heterogeneity analysis of a 《中国工业经济》 (China Industrial Economics) manuscript is thin — only one crude cut (e.g. east/central/west). Pushes multi-dimensional cuts (ownership, size, industry, factor intensity, market structure, region) each tied to an economic interpretation, not just a significant subsample.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cie
   - heterogeneity
@@ -17,14 +15,10 @@ examples:
   - Use cie heterogeneity for this task
   - Help me apply cie heterogeneity to my current project
 name_zh: "《中国工业经济》异质性分析"
-description_ar: "تُستخدم عندما يكون تحليل عدم التجانس لمخطوطة 《中国工业经济》(China Industrial Economics) هزيلًا — قطعًا خامًا واحدًا فقط (مثلًا شرق/وسط/غرب). يدفع نحو قطع متعددة الأبعاد (الملكية، الحجم، الصناعة، كثافة العوامل، بنية السوق، المنطقة) كل منها مرتبط بتفسير اقتصادي، لا مجرد عينة فرعية معنوية."
 description_zh: "针对《中国工业经济》稿件的异质性分析，要求从所有制、企业规模、行业属性、要素密集度、市场结构、融资约束等维度做至少三组切分，并为每个维度给出经济解释和组间系数差异检验，避免只切东中西一刀。"
 examples_zh:
   - "审稿人说我的异质性只切了东中西，帮我重新设计多维度的异质性分析"
   - "我的子样本回归每组都显著，但怎么检验组间差异并写出经济含义？"
-examples_ar:
-  - "استخدم عدم التجانس في CIE لهذه المهمة"
-  - "ساعدني في تطبيق عدم التجانس في CIE على مشروعي الحالي"
 ---
 
 # 异质性分析（cie-heterogeneity）

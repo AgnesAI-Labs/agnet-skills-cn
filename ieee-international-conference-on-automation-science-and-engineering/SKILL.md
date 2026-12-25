@@ -1,6 +1,5 @@
 ---
 name: "ieee-international-conference-on-automation-science-and-engineering"
-name_ar: "مؤتمر CASE"
 description: >-
   Use when targeting IEEE International Conference on Automation Science and Engineering (CASE) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for automation.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ieee
   - international
@@ -21,14 +19,10 @@ examples:
   - Use ieee international conference on automation science and engineering for this task
   - Help me apply ieee international conference on automation science and engineering to my current project
 name_zh: "IEEE CASE 投稿适配"
-description_ar: "استخدمه عند الاستهداف لمؤتمر IEEE International Conference on Automation Science and Engineering (CASE) أو عند تحديد ما إذا كانت مخطوطة علوم حاسوب تناسب هذه المنصة. يرمّز ملاءمة المؤتمر وتأطيره ومعيار الأدلة وفحوص دورة التقديم وموقف الرد ومخاطر الرفض المكتبي للأتمتة."
 description_zh: "判断自动化论文是否契合 IEEE 自动化科学与工程国际会议（CASE），领域包括制造、物流、赛博物理系统、调度与工业机器人，要求算法设计结合运营或制造场景的实证证据。"
 examples_zh:
   - "我的车间调度论文投 IEEE CASE 合适还是投 ICRA？"
   - "按 CASE 的要求看看这篇工业机器人论文的证据够不够落地"
-examples_ar:
-  - "استخدم مؤتمر CASE لهذه المهمة"
-  - "ساعدني في تطبيق مؤتمر CASE على مشروعي الحالي"
 ---
 
 # IEEE International Conference on Automation Science and Engineering (CASE)

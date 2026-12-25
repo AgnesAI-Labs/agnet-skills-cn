@@ -1,6 +1,5 @@
 ---
 name: "poq-tables-figures"
-name_ar: "الجداول والأشكال لمجلة POQ"
 description: >-
   Use when building tables and figures for a Public Opinion Quarterly (POQ) manuscript so exhibits are self-contained, accessible, and show survey-based uncertainty correctly. POQ word caps count text and notes but exclude figures and tables, so exhibits carry weight without costing the budget — but they must report design-based uncertainty and weighting. Designs exhibits; it does not run the analysis.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - poq
   - tables
@@ -18,14 +16,10 @@ examples:
   - Use poq tables figures for this task
   - Help me apply poq tables figures to my current project
 name_zh: "《Public Opinion Quarterly》图表制作"
-description_ar: "استخدمها عند إعداد الجداول والأشكال لمخطوطة Public Opinion Quarterly (POQ) بحيث تكون المعروضات مكتفية بذاتها ومتاحة وتُظهر عدم اليقين القائم على المسح بشكل صحيح. حدود كلمات POQ تحسب النص والحواشي وتستبعد الأشكال والجداول، لذا تحمل المعروضات وزنًا دون استهلاك الميزانية — لكن يجب أن تبلّغ عن عدم اليقين القائم على التصميم والترجيح. تصمم المعروضات؛ ولا تجري التحليل."
 description_zh: "为《Public Opinion Quarterly》（POQ）稿件制作自足、易读且正确表达调查不确定性的表和图：报告基于设计的不确定性、加权和基数 N，并利用 POQ 字数上限不计图表的规则合理承载证据。"
 examples_zh:
   - "帮我重做 POQ 的结果表，把抽样权重和加权后的基数 N 标清楚"
   - "POQ 字数不算图表，帮我把关键趋势做成一张能自明的图"
-examples_ar:
-  - "استخدم الجداول والأشكال لمجلة POQ لهذه المهمة"
-  - "ساعدني في تطبيق الجداول والأشكال لمجلة POQ على مشروعي الحالي"
 ---
 
 # Tables & Figures (poq-tables-figures)

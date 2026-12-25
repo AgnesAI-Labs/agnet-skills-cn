@@ -1,23 +1,17 @@
 ---
 name: api-design
-name_ar: "تصميم REST API"
 name_zh: "REST API 设计"
-description_ar: "أنماط تصميم REST API بما في ذلك تسمية الموارد ورموز الحالة والترقيم والتصفية واستجابات الأخطاء والإصدارات وتحديد المعدل لـ APIs الإنتاجية. يُستخدم عند تصميم أو مراجعة نقاط نهاية REST أو أسماء الموارد أو رموز الحالة أو الترقيم أو الإصدارات."
 description: REST API design patterns including resource naming, status codes, pagination, filtering, error responses, versioning, and rate limiting for production APIs. Use when designing or reviewing REST endpoints, resource names, status codes, pagination, or versioning.
 description_zh: "生产级 REST API 设计模式：资源命名、状态码、分页、过滤、错误响应、版本控制与限流。在设计或评审 REST 接口时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 examples:
   - "Design the REST endpoints for the orders service"
   - "Review our pagination and error response conventions"
 examples_zh:
   - "设计订单服务的 REST 接口"
   - "评审一下我们的分页和错误响应约定"
-examples_ar:
-  - "صمّم نقاط نهاية REST لخدمة الطلبات"
-  - "راجع اصطلاحات الترقيم واستجابات الأخطاء لدينا"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

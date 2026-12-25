@@ -1,6 +1,5 @@
 ---
 name: sox
-name_ar: "SoX"
 description: >-
   Processes audio files with SoX (Sound eXchange). Use when a user asks to apply
   audio effects, mix and combine audio tracks, convert audio formats, batch
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - sox
   - audio
@@ -25,15 +23,11 @@ examples:
   - Use sox for this task
   - Help me apply sox to my current project
 name_zh: "SoX 音频处理"
-description_ar: "يعالج ملفات الصوت باستخدام SoX (Sound eXchange). استخدمه عندما يطلب المستخدم تطبيق تأثيرات صوتية، أو مزج مسارات صوتية ودمجها، أو تحويل صيغ الصوت، أو معالجة ملفات الصوت دفعةً واحدة، أو تطبيع مستوى الصوت، أو قصّ الصمت، أو إضافة صدى أو reverb، أو تغيير الإيقاع أو النغمة، أو تقسيم ملفات الصوت، أو إنشاء مخططات طيفية، أو توليد نغمات اختبار، أو إعادة أخذ عينات الصوت، أو بناء خطوط معالجة صوتية. يغطي جميع تأثيرات SoX وتحويل الصيغ والمزج وسير العمل الدفعي."
 description_zh: >-
   使用 SoX（Sound eXchange）处理音频，支持格式转换、混音合并、音量归一化、静音裁剪、混响回声均衡等效果、变调变速、频谱图和批量处理。
 examples_zh:
   - "把这 12 集播客原始录音批量裁剪静音并统一音量"
   - "用 SoX 把这段音频转成 16kHz 单声道 wav 并加一点混响"
-examples_ar:
-  - "استخدم SoX لهذه المهمة"
-  - "ساعدني في تطبيق SoX على مشروعي الحالي"
 ---
 
 # SoX (Sound eXchange)

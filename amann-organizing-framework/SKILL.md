@@ -1,6 +1,5 @@
 ---
 name: "amann-organizing-framework"
-name_ar: "الإطار التنظيمي Annals"
 description: >-
   Use when building the novel integrative framework that an Academy of Management Annals (Annals) review must deliver — the theory-advancing "new way of seeing the field" that is the acceptance bar, not a catalog of papers. Designs the spine; it does not gather the literature (amann-literature-synthesis) or appraise evidence balance (amann-evidence-standards).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - amann
   - organizing
@@ -18,14 +16,10 @@ examples:
   - Use amann organizing framework for this task
   - Help me apply amann organizing framework to my current project
 name_zh: "《Academy of Management Annals》组织框架"
-description_ar: "يُستخدم عند بناء الإطار التكاملي الجديد الذي يجب أن تقدمه مراجعة Academy of Management Annals (Annals) — «طريقة جديدة لرؤية المجال» الدافعة للنظرية وهي عتبة القبول، لا فهرس أوراق. يصمّم العمود الفقري؛ ولا يجمع الأدبيات (amann-literature-synthesis) أو يقيّم توازن الأدلة (amann-evidence-standards)."
 description_zh: "构建管理学会年鉴综述必须交付的新颖整合框架，即能推进理论的「重新看这个领域的方式」，而非按主题罗列论文；帮助设计统领全文的主线和论证骨架。"
 examples_zh:
   - "我的综述草稿读起来像一堆论文的清单，帮我设计一个能统领全文的整合框架"
   - "帮我想出一句话概括这篇 Annals 综述带来的新视角，并据此重排章节"
-examples_ar:
-  - "استخدم الإطار التنظيمي Annals لهذه المهمة"
-  - "ساعدني في تطبيق الإطار التنظيمي Annals على مشروعي الحالي"
 ---
 
 # Organizing Framework — the Acceptance Bar (amann-organizing-framework)

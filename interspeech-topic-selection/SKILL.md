@@ -1,6 +1,5 @@
 ---
 name: "interspeech-topic-selection"
-name_ar: "اختيار موضوع INTERSPEECH"
 description: >-
   Use when deciding whether a project belongs at INTERSPEECH, the ISCA flagship speech conference, or should be routed to ICASSP, ASRU/SLT, Odyssey, SSW, ACL/EMNLP, or a speech journal — testing whether spoken language is the contribution, matching subfields to the reviewer pool, and choosing between the 4-page and Long Paper tracks.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - interspeech
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use interspeech topic selection for this task
   - Help me apply interspeech topic selection to my current project
 name_zh: "INTERSPEECH 选题定位"
-description_ar: "استخدم عند تقرير ما إذا كان المشروع ينتمي إلى INTERSPEECH، الحدث الرئيسي للأحاديث الصوتية لدى ISCA، أو ينبغي توجيهه إلى ICASSP أو ASRU/SLT أو Odyssey أو SSW أو ACL/EMNLP أو مجلة صوتية — باختبار ما إذا كانت اللغة المنطوقة هي المساهمة، ومطابقة المجالات الفرعية لمجموعة المراجعين، والاختيار بين المسار ذي 4 صفحات والورقة الطويلة."
 description_zh: "判断项目该投 ISCA 旗舰会议 INTERSPEECH，还是改投 ICASSP、ASRU/SLT、Odyssey、SSW、ACL/EMNLP 或语音期刊：检验口语语言本身是否为核心贡献，匹配子领域与审稿池，并选择 4 页常规轨或 Long Paper。"
 examples_zh:
   - "我的语音与文本交叉论文适合投 INTERSPEECH 还是 ACL？"
   - "帮我判断这个语音合成项目投 INTERSPEECH 应该走 4 页还是 Long Paper"
-examples_ar:
-  - "استخدم اختيار موضوع INTERSPEECH لهذه المهمة"
-  - "ساعدني في تطبيق اختيار موضوع INTERSPEECH على مشروعي الحالي"
 ---
 
 # INTERSPEECH Topic Selection

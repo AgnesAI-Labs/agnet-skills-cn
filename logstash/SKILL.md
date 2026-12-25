@@ -1,6 +1,5 @@
 ---
 name: logstash
-name_ar: "Logstash"
 description: >-
   Configure Logstash for log ingestion, parsing, transformation, and output to
   Elasticsearch and other destinations. Use when a user needs to build log
@@ -12,7 +11,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - logstash
   - logging
@@ -23,15 +21,11 @@ examples:
   - Use logstash for this task
   - Help me apply logstash to my current project
 name_zh: "Logstash 日志管道"
-description_ar: "اضبط Logstash لاستقبال السجلات وتحليلها وتحويلها وإخراجها إلى Elasticsearch ووجهات أخرى. استخدمه عندما يحتاج المستخدم إلى بناء خطوط معالجة للسجلات أو كتابة أنماط Grok أو تحليل سجلات غير مهيكلة أو إثراء الأحداث أو إعداد نشر Logstash متعدد الخطوط."
 description_zh: >-
   配置 Logstash 完成日志采集、解析、转换和输出，编写 Grok 模式、解析非结构化日志、丰富事件，并搭建多管道部署。
 examples_zh:
   - "用 Grok 解析 nginx 访问日志并输出到 Elasticsearch"
   - "按来源把日志拆成几条独立的 Logstash 管道"
-examples_ar:
-  - "استخدم Logstash لهذه المهمة"
-  - "ساعدني في تطبيق Logstash على مشروعي الحالي"
 ---
 
 # Logstash

@@ -1,6 +1,5 @@
 ---
 name: protobuf
-name_ar: "Protocol Buffers"
 description: >-
   Define data schemas with Protocol Buffers (protobuf), Google's
   language-neutral binary serialization format, and generate typed code for
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - protobuf
   - grpc
@@ -25,15 +23,11 @@ examples:
   - Use protobuf for this task
   - Help me apply protobuf to my current project
 name_zh: "Protocol Buffers 协议定义"
-description_ar: "تعريف مخططات البيانات باستخدام Protocol Buffers (protobuf)، وهو صيغة التسلسل الثنائي المحايدة للغة من Google، وتوليد شيفرة مُنمّطة لـ TypeScript وGo وPython ولغات أخرى. يُستخدم عندما يسأل المستخدم عن «ملفات .proto» أو «مخطط protobuf» أو «تعريف خدمة gRPC» أو «buf generate» أو «protoc» أو «التسلسل الثنائي»، أو عن كيفية تغيير مخطط دون كسر العملاء الحاليين (أرقام الحقول، الحقول المحجوزة، التوافق العكسي)."
 description_zh: >-
   使用 Protocol Buffers 定义跨语言数据结构并生成 TypeScript、Go、Python 等代码，涵盖 .proto 编写、gRPC 服务定义、buf/protoc 生成，以及通过字段编号和保留字段安全演进 schema。
 examples_zh:
   - "帮我写一个 proto3 schema，并用 buf 生成 TypeScript 代码"
   - "我想给已上线的消息新增一个字段，怎么改才不会破坏老客户端？"
-examples_ar:
-  - "استخدم Protocol Buffers لهذه المهمة"
-  - "ساعدني في تطبيق Protocol Buffers على مشروعي الحالي"
 ---
 
 # Protocol Buffers — Efficient Binary Serialization

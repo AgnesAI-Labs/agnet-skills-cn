@@ -1,6 +1,5 @@
 ---
 name: "implementing-delinea-secret-server-for-pam"
-name_ar: "تنفيذ Delinea Secret Server لإدارة الوصول المميز"
 description: >-
   'Implements Delinea Secret Server for privileged access management, covering secret vault configuration, role-based access policies, automated password rotation, session recording, and Active Directory/cloud integration. Use when centralizing privileged credential management, replacing spreadsheet-based secrets, automating password rotation, or meeting PAM compliance (SOX, PCI-DSS, HIPAA, NIST 800-53). '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - delinea
   - secret
@@ -19,14 +17,10 @@ examples:
   - Use implementing delinea secret server for pam for this task
   - Help me apply implementing delinea secret server for pam to my current project
 name_zh: "Delinea Secret Server 凭据管理"
-description_ar: "ينفّذ Delinea Secret Server لإدارة الوصول المميز، بما يشمل تكوين خزان الأمانات وسياسات الوصول القائمة على الأدوار والتدوير الآلي لكلمات المرور وتسجيل الجلسات والتكامل مع Active Directory والسحابة. استخدمه لتوحيد إدارة بيانات الاعتماد المميزة أو استبدال الأمانات في جداول البيانات أو أتمتة تدوير كلمات المرور أو استيفاء امتثال PAM (SOX وPCI-DSS وHIPAA وNIST 800-53)."
 description_zh: "部署 Delinea Secret Server 管理特权凭据，涵盖保险库配置、基于角色的访问策略、密码自动轮换、会话录制以及 Active Directory 和云平台集成，满足 SOX、PCI-DSS、HIPAA、NIST 800-53 等 PAM 要求。"
 examples_zh:
   - "把运维团队存在表格里的共享管理员密码迁到 Delinea Secret Server 并开启自动轮换"
   - "在 Secret Server 里给数据库服务账号配置基于角色的访问和会话录制"
-examples_ar:
-  - "استخدم تنفيذ Delinea Secret Server لإدارة الوصول المميز لهذه المهمة"
-  - "ساعدني في تطبيق تنفيذ Delinea Secret Server لإدارة الوصول المميز على مشروعي الحالي"
 ---
 
 # Implementing Delinea Secret Server for PAM

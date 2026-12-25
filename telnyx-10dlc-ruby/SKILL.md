@@ -1,6 +1,5 @@
 ---
 name: "telnyx-10dlc-ruby"
-name_ar: "تسجيل 10DLC — Ruby SDK"
 description: >-
   10DLC brand and campaign registration for US A2P messaging compliance. Assign phone numbers to campaigns.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - 10dlc
@@ -18,14 +16,10 @@ examples:
   - Use telnyx 10dlc ruby for this task
   - Help me apply telnyx 10dlc ruby to my current project
 name_zh: "Telnyx 10DLC 品牌活动注册（Ruby）"
-description_ar: "تسجيل العلامات والحملات في 10DLC للامتثال لرسائل A2P في الولايات المتحدة. عيّن أرقام الهاتف للحملات."
 description_zh: "在 Ruby 项目中通过 Telnyx SDK 创建 10DLC 品牌、提交活动申请、查询审核状态并关联电话号码。"
 examples_zh:
   - "用 Ruby SDK 提交 Telnyx 10DLC 品牌注册并跟踪活动状态"
   - "用 Ruby 把短信号码关联到 10DLC 活动"
-examples_ar:
-  - "استخدم تسجيل 10DLC — Ruby SDK لهذه المهمة"
-  - "ساعدني في تطبيق تسجيل 10DLC — Ruby SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

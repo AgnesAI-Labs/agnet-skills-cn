@@ -1,6 +1,5 @@
 ---
 name: "aerj-transparency-and-data-policy"
-name_ar: "الشفافية وسياسة البيانات AERJ"
 description: >-
   Use when preparing the transparency, reporting, and data-availability materials for an American Educational Research Journal (AERJ) manuscript. AERJ expects work to meet the AERA Standards for Reporting on Empirical Social Science Research (quantitative + qualitative) and the AERA Code of Ethics expectations on making data available. Prepares the materials; it does not waive requirements.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - aerj
   - transparency
@@ -19,14 +17,10 @@ examples:
   - Use aerj transparency and data policy for this task
   - Help me apply aerj transparency and data policy to my current project
 name_zh: "《American Educational Research Journal》数据政策"
-description_ar: "يُستخدم عند إعداد مواد الشفافية والإبلاغ وتوفر البيانات لمخطوطة American Educational Research Journal (AERJ). تتوقع AERJ أن يستوفي العمل معايير AERA للإبلاغ عن أبحاث العلوم الاجتماعية التجريبية (كمية + نوعية) وتوقعات مدونة أخلاقيات AERA بشأن إتاحة البيانات. يُعدّ المواد؛ ولا يعفي من المتطلبات."
 description_zh: "为《American Educational Research Journal》（AERJ）稿件准备透明性、研究报告和数据可用材料，对齐 AERA 实证社会科学报告标准及伦理规范中的数据共享期望，包括无法公开的人类被试数据的处理说明。"
 examples_zh:
   - "按 AERA 报告标准帮我检查 AERJ 稿件的透明性说明和数据可用声明"
   - "访谈数据受 IRB 和隐私限制不能公开，AERJ 的数据共享部分该怎么写？"
-examples_ar:
-  - "استخدم الشفافية وسياسة البيانات AERJ لهذه المهمة"
-  - "ساعدني في تطبيق الشفافية وسياسة البيانات AERJ على مشروعي الحالي"
 ---
 
 # Transparency & Data Policy (aerj-transparency-and-data-policy)

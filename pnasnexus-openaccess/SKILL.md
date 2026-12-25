@@ -1,6 +1,5 @@
 ---
 name: "pnasnexus-openaccess"
-name_ar: "الوصول المفتوح PNAS Nexus"
 description: >-
   Use to settle PNAS Nexus's open-access decisions — confirm the gold-OA model and the article processing charge (APC), check eligibility for waivers/discounts (low-/middle-income countries, Read & Publish, membership) and funder compliance, and choose the license (CC BY vs CC BY-NC). This is PNAS Nexus's signature pre-submission decision; it replaces flagship PNAS's Direct/Contributed track choice (PNAS Nexus has no such track).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - pnasnexus
   - openaccess
@@ -17,14 +15,10 @@ examples:
   - Use pnasnexus openaccess for this task
   - Help me apply pnasnexus openaccess to my current project
 name_zh: "《PNAS Nexus》开放获取与费用"
-description_ar: "يُستخدم لحسم قرارات الوصول المفتوح في PNAS Nexus — تأكيد نموذج الوصول المفتوح الذهبي ورسوم معالجة المقال (APC)، وفحص أهلية الإعفاءات/التخفيضات (الدول منخفضة/متوسطة الدخل، Read & Publish، العضوية) والامتثال لمتطلبات الممولين، واختيار الترخيص (CC BY مقابل CC BY-NC). هذا قرار ما قبل التقديم المميز في PNAS Nexus؛ يحل محل اختيار مسار Direct/Contributed في PNAS الرئيسية (فلا يوجد مسار كهذا في PNAS Nexus)."
 description_zh: "处理 PNAS Nexus 的金色开放获取决定：确认文章处理费（APC）、低收入国家、Read & Publish 和会员的减免资格、资助方合规，并在 CC BY 与 CC BY-NC 许可证之间选择。该刊没有 PNAS 的 Direct/Contributed 通道之分。"
 examples_zh:
   - "PNAS Nexus 的 APC 大概多少，我所在国家能申请减免吗？"
   - "我该选 CC BY 还是 CC BY-NC？帮我看资助方的要求"
-examples_ar:
-  - "استخدم الوصول المفتوح PNAS Nexus لهذه المهمة"
-  - "ساعدني في تطبيق الوصول المفتوح PNAS Nexus على مشروعي الحالي"
 ---
 
 # Open Access, APC & License (pnasnexus-openaccess)

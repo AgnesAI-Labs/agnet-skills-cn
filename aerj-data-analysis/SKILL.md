@@ -1,6 +1,5 @@
 ---
 name: "aerj-data-analysis"
-name_ar: "تحليل البيانات AERJ"
 description: >-
   Use when planning or reporting the analysis for an American Educational Research Journal (AERJ) manuscript — multilevel/HLM and growth models, IRT/measurement, quasi-experimental estimation, or qualitative coding and thematic analysis. Analysis must meet the AERA reporting standards (warrant + transparency). Strengthens analysis reporting; it does not run models for you.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - aerj
   - data
@@ -18,14 +16,10 @@ examples:
   - Use aerj data analysis for this task
   - Help me apply aerj data analysis to my current project
 name_zh: "《American Educational Research Journal》数据分析"
-description_ar: "يُستخدم عند تخطيط أو الإبلاغ عن التحليل لمخطوطة American Educational Research Journal (AERJ) — النماذج متعددة المستويات/HLM ونماذج النمو، وIRT/القياس، والتقدير شبه التجريبي، أو الترميز النوعي والتحليل المواضيعي. يجب أن يستوفي التحليل معايير الإبلاغ في AERA (المسوّغ + الشفافية). يقوّي تقرير التحليل؛ ولا يشغّل النماذج لك."
 description_zh: "规范《American Educational Research Journal》（AERJ）稿件的分析与结果报告：多层/HML 与增长模型、IRT/测量、准实验估计或质性编码，要求证据可靠、逻辑透明并符合 AERA 报告标准。"
 examples_zh:
   - "我的学生嵌套在学校数据该用多层模型怎么报告 ICC 和随机效应？"
   - "审稿人质疑我的质性编码不够严谨，AERJ 数据分析部分该怎么写？"
-examples_ar:
-  - "استخدم تحليل البيانات AERJ لهذه المهمة"
-  - "ساعدني في تطبيق تحليل البيانات AERJ على مشروعي الحالي"
 ---
 
 # Data Analysis (aerj-data-analysis)

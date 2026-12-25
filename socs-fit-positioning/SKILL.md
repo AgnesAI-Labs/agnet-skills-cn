@@ -1,6 +1,5 @@
 ---
 name: "socs-fit-positioning"
-name_ar: "تقييم الملاءمة في 《社会学研究》"
 description: >-
   Use to judge whether a manuscript fits 《社会学研究》 (Sociological Studies) — distinguishing a genuine sociological problematic from an economics-style policy-evaluation paper, and re-routing the latter to economics or cross-disciplinary journals. Use first, before drafting, when discipline fit is uncertain.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - socs
   - fit
@@ -18,14 +16,10 @@ examples:
   - Use socs fit positioning for this task
   - Help me apply socs fit positioning to my current project
 name_zh: "《社会学研究》匹配定位"
-description_ar: "استخدمه للحكم على ما إذا كانت مخطوطة تناسب 《社会学研究》(Sociological Studies) — التمييز بين إشكالية سوسيولوجية حقيقية وورقة تقييم سياسات بأسلوب اقتصادي، وإعادة توجيه الأخيرة إلى مجلات الاقتصاد أو المجلات متعددة التخصصات. استخدمه أولًا، قبل الصياغة، حين تكون ملاءمة التخصص غير مؤكدة."
 description_zh: "在动笔前判断稿件是否对口《社会学研究》：区分真正的社会学问题意识与经济学的政策评估写法，把以 CGSS、CFPS、CLDS 数据做净效应、落点是政策建议的稿子识别出来并建议转投经济或跨学科期刊。"
 examples_zh:
   - "帮我判断这篇用 CFPS 做的稿子算社会学论文还是政策评估"
   - "我的落点全是政策建议，帮我看看适不适合投《社会学研究》"
-examples_ar:
-  - "استخدم تقييم الملاءمة في 《社会学研究》 لهذه المهمة"
-  - "ساعدني في تطبيق تقييم الملاءمة في 《社会学研究》 على مشروعي الحالي"
 ---
 
 # 匹配度与定位（socs-fit-positioning）

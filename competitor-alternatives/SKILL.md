@@ -1,6 +1,5 @@
 ---
 name: competitor-alternatives
-name_ar: "بدائل المنافسين"
 description: >-
   Use when creating an 'X vs Y', '[product] alternative' or comparison page,
   before drafting. Builds the comparison matrix with
@@ -12,7 +11,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - competitor
   - alternatives
@@ -20,15 +18,11 @@ examples:
   - Use competitor alternatives for this task
   - Help me apply competitor alternatives to my current project
 name_zh: "竞品对比页生成"
-description_ar: "استخدمه عند إنشاء صفحة «X مقابل Y» أو «بديل [منتج]» أو صفحة مقارنة، قبل الصياغة. يبني مصفوفة المقارنة باستخدام comparison_matrix_builder.py ويختار أحد أربعة تنسيقات صفحات ببنية عادلة وموثقة المصادر."
 description_zh: >-
   撰写 X vs Y 或竞品替代方案对比页面前，构建对比矩阵并选择四种页面结构之一，保证内容公平、有来源引用且利于搜索排名。
 examples_zh:
   - "帮我写一篇我们产品 vs Notion 的对比页面"
   - "写一篇 Notion alternatives 文章，要公平对比并引用数据来源"
-examples_ar:
-  - "استخدم بدائل المنافسين لهذه المهمة"
-  - "ساعدني في تطبيق بدائل المنافسين على مشروعي الحالي"
 ---
 
 # Competitor & Alternative Pages

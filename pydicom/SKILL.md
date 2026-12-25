@@ -1,6 +1,5 @@
 ---
 name: pydicom
-name_ar: "pydicom"
 description: >-
   Reads, inspects, writes, transforms, and preflights local DICOM datasets and
   pixel data. Applies to DICOM metadata, transfer syntaxes, compression plugins,
@@ -11,22 +10,17 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - pydicom
 examples:
   - Use pydicom for this task
   - Help me apply pydicom to my current project
 name_zh: "pydicom 医学影像处理"
-description_ar: "يقرأ مجموعات بيانات DICOM المحلية وبيانات البكسل ويفحصها ويكتبها ويحوّلها ويجري فحوصًا مسبقة عليها. ينطبق على البيانات الوصفية لـ DICOM، وصيغ النقل، وإضافات الضغط، والإطارات، والعناصر الخاصة، وJSON، ومراجعة إزالة الهوية المحدودة."
 description_zh: >-
   读写、检查和转换本地 DICOM 数据集与像素数据，支持元数据、传输语法、压缩插件、多帧图像、私有元素和 JSON，并提供有边界的去标识化审查流程。
 examples_zh:
   - "读取这个 CT 文件夹里的 DICOM 元数据，列出序列和传输语法信息"
   - "写个脚本对这批 DICOM 文件做去标识化，去掉患者隐私字段并生成审查报告"
-examples_ar:
-  - "استخدم pydicom لهذه المهمة"
-  - "ساعدني في تطبيق pydicom على مشروعي الحالي"
 ---
 
 # pydicom

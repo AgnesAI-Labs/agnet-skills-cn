@@ -1,6 +1,5 @@
 ---
 name: "acl-reproducibility"
-name_ar: "قابلية التكرار ACL"
 description: >-
   Use when strengthening reproducibility evidence for an ACL paper reviewed through ACL Rolling Review, covering the Responsible NLP checklist end to end, hyperparameter and compute reporting, prompt and decoding disclosure for LLM experiments, data contamination auditing, variance across runs, and checklist-to-paper consistency.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - acl
   - reproducibility
@@ -17,14 +15,10 @@ examples:
   - Use acl reproducibility for this task
   - Help me apply acl reproducibility to my current project
 name_zh: "ACL 可复现性"
-description_ar: "يُستخدم عند تعزيز أدلة قابلية التكرار لورقة ACL المراجعة عبر ACL Rolling Review، ويغطي قائمة Responsible NLP من البداية إلى النهاية، والإبلاغ عن المعاملات الفائقة والحوسبة، والكشف عن المطالبات وفك التشفير لتجارب LLM، وتدقيق تلوث البيانات، والتباين عبر التشغيلات، واتساق قائمة الفحص مع الورقة."
 description_zh: "强化 ACL Rolling Review 稿件的可复现证据：逐项填写强制性的 Responsible NLP 清单，报告超参数与算力、披露 LLM 实验的提示词和解码设置、审计数据污染、说明多次运行的方差，并确保清单与论文内容一致。"
 examples_zh:
   - "帮我逐项核对 Responsible NLP 清单和论文里报告的超参数算力是否一致"
   - "我的 LLM 实验要披露哪些提示词、解码参数和多次运行的方差？"
-examples_ar:
-  - "استخدم قابلية التكرار ACL لهذه المهمة"
-  - "ساعدني في تطبيق قابلية التكرار ACL على مشروعي الحالي"
 ---
 
 # ACL Reproducibility

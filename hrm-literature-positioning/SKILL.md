@@ -1,6 +1,5 @@
 ---
 name: "hrm-literature-positioning"
-name_ar: "تموضع أدبيات HRM"
 description: >-
   Use when staking the contribution of a Human Resource Management (Wiley "HRM") manuscript against the right conversation — and against the siblings it is confused with (HRMJ, Personnel Psychology, JAP, AMJ). Positions the paper; it does not sharpen the one-line claim (hrm-contribution-framing).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - hrm
   - literature
@@ -18,14 +16,10 @@ examples:
   - Use hrm literature positioning for this task
   - Help me apply hrm literature positioning to my current project
 name_zh: "《Human Resource Management》文献定位"
-description_ar: "استخدمه عند تثبيت مساهمة مخطوطة في Human Resource Management (Wiley «HRM») مقابل المحادثة الصحيحة — ومقابل المجلات الشقيقة التي تُخلط بها (HRMJ وPersonnel Psychology وJAP وAMJ). يضع الورقة؛ ولا يشحذ الادعاء في سطر واحد (hrm-contribution-framing)."
 description_zh: "帮助 Human Resource Management 稿件找准学术对话并区分易混淆的相近期刊（HRMJ、Personnel Psychology、JAP、AMJ），把文献综述从百科全书式罗列改成能建立研究空缺的论证；不负责凝练贡献句。"
 examples_zh:
   - "我的 HRM 引言像在读文献综述大全，帮我改成能立住研究空缺的对话式综述"
   - "审稿人说这篇稿子像 Personnel Psychology 的微观研究，帮我论证它为什么属于 Human Resource Management"
-examples_ar:
-  - "استخدم تموضع أدبيات HRM لهذه المهمة"
-  - "ساعدني في تطبيق تموضع أدبيات HRM على مشروعي الحالي"
 ---
 
 # Literature Positioning (hrm-literature-positioning)

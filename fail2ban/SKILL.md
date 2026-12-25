@@ -1,6 +1,5 @@
 ---
 name: fail2ban
-name_ar: "حماية الخوادم بـ Fail2Ban"
 description: >-
   Protect servers from brute force attacks with Fail2Ban. Use when a user asks
   to block repeated failed login attempts, protect SSH, secure web servers from
@@ -11,7 +10,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - fail2ban
   - brute-force
@@ -22,15 +20,11 @@ examples:
   - Use fail2ban for this task
   - Help me apply fail2ban to my current project
 name_zh: "Fail2Ban 防暴力破解"
-description_ar: "احمِ الخوادم من هجمات القوة الغاشمة باستخدام Fail2Ban. استخدم عندما يطلب المستخدم حظر محاولات تسجيل الدخول الفاشلة المتكررة، أو حماية SSH، أو تأمين خوادم الويب من القوة الغاشمة، أو حظر عناوين IP الخبيثة تلقائياً."
 description_zh: >-
   使用 Fail2Ban 监控日志中的登录失败并自动封禁恶意 IP，保护 SSH、Nginx、Apache 等服务，支持自定义过滤规则和告警监控。
 examples_zh:
   - "我的 VPS 的 SSH 总被暴力尝试登录，帮我配置 Fail2Ban 自动封禁"
   - "上线前测试这个自定义过滤规则，确认能匹配攻击日志再启用 jail"
-examples_ar:
-  - "استخدم حماية الخوادم بـ Fail2Ban لهذه المهمة"
-  - "ساعدني في تطبيق حماية الخوادم بـ Fail2Ban على مشروعي الحالي"
 ---
 
 # Fail2Ban

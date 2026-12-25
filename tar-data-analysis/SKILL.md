@@ -1,6 +1,5 @@
 ---
 name: "tar-data-analysis"
-name_ar: "تحليل البيانات في TAR"
 description: >-
   Use when running and reporting the estimation for a The Accounting Review (TAR) manuscript — the estimator, fixed effects, standard-error clustering, robustness, and the data-authenticity / code-access documentation TAR requires. Executes and reports the analysis; it does not design identification (tar-methods) or frame the contribution (tar-contribution-framing).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - tar
   - data
@@ -18,14 +16,10 @@ examples:
   - Use tar data analysis for this task
   - Help me apply tar data analysis to my current project
 name_zh: "《The Accounting Review》数据分析"
-description_ar: "استخدمه عند تشغيل والإبلاغ عن التقدير لمخطوطة في The Accounting Review (TAR) — المقدّر، والآثار الثابتة، وتجميع الأخطاء المعيارية، والمتانة، وتوثيق أصالة البيانات/الوصول إلى الشيفرة الذي تتطلبه TAR. ينفّذ التقدير ويبلّغ عنه؛ ولا يصمّم التعريف (tar-methods) أو يؤطّر المساهمة (tar-contribution-framing)."
 description_zh: "执行并报告《The Accounting Review》（TAR）稿件的估计分析：选择估计量与固定效应、聚类标准误、稳健性和替代度量，并整理该刊要求的数据真实性与代码访问文档，使结果能经得起审稿人对稳健性的追问。"
 examples_zh:
   - "帮我检查这篇 TAR 稿件的固定效应、聚类标准误和稳健性检验设置"
   - "《会计评论》要求的数据真实性文件和代码访问材料该怎么打包"
-examples_ar:
-  - "استخدم تحليل البيانات في TAR لهذه المهمة"
-  - "ساعدني في تطبيق تحليل البيانات في TAR على مشروعي الحالي"
 ---
 
 # Estimation, Robustness & Data Authenticity (tar-data-analysis)

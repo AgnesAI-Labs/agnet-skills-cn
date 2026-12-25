@@ -1,6 +1,5 @@
 ---
 name: "vis-review-process"
-name_ar: "عملية مراجعة IEEE VIS"
 description: >-
   Use when reasoning about how an IEEE VIS full-paper submission is evaluated, covering the two-phase review that mirrors IEEE TVCG, the primary/secondary/external (and optional junior) reviewer roles, the six-area routing through Area Paper Chairs, the conditional-accept second round, and how VIS's journal-integrated process differs from a single accept/reject conference and from CHI/CVPR.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - vis
   - review
@@ -18,14 +16,10 @@ examples:
   - Use vis review process for this task
   - Help me apply vis review process to my current project
 name_zh: "IEEE VIS 审稿流程"
-description_ar: "يُستخدم لتحليل كيفية تقييم التقديم الكامل للأوراق في IEEE VIS، ويغطي المراجعة ذات المرحلتين التي تحاكي IEEE TVCG، وأدوار المراجعين الأساسي والثانوي والخارجي (والمراجع المساعد الاختياري)، والتوجيه عبر المجالات الستة بواسطة رؤساء أوراق المناطق، والجولة الثانية للقبول المشروط، وكيف تختلف عملية VIS المدمجة مع المجلات عن مؤتمر قبول/رفض واحد وعن CHI/CVPR."
 description_zh: "解释 IEEE VIS 全文如何被评审：镜像 IEEE TVCG 的两阶段评审、主审/副审/外部审稿人（及可选初级审稿人）的角色、经由领域论文主席的六大领域分流、有条件录用的第二轮，以及这种期刊化流程与单轮会议及 CHI/CVPR 的差别。"
 examples_zh:
   - "IEEE VIS 的两阶段评审是怎么走的，拿到 conditional accept 后还要做什么？"
   - "VIS 审稿里的 primary、secondary 和 external reviewer 分别起什么作用？"
-examples_ar:
-  - "استخدم عملية مراجعة IEEE VIS لهذه المهمة"
-  - "ساعدني في تطبيق عملية مراجعة IEEE VIS على مشروعي الحالي"
 ---
 
 # VIS Review Process

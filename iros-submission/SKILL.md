@@ -1,6 +1,5 @@
 ---
 name: "iros-submission"
-name_ar: "تقديم إلى IROS"
 description: >-
   Use when auditing an IROS paper for the PaperPlaza upload — author PINs and metadata, the content-page limit with references counted in, IEEE two-column format, the 2026 double-anonymous rule, the 60-second/10 MB video attachment and its own deadline, dual-submission traps shared with ICRA and RA-L, and return-without-review triggers.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - iros
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use iros submission for this task
   - Help me apply iros submission to my current project
 name_zh: "IROS 投稿检查"
-description_ar: "استخدم عند تدقيق ورقة IROS لرفع PaperPlaza — أرقام PIN للمؤلفين والبيانات الوصفية، وحد صفحات المحتوى مع احتساب المراجع، وتنسيق IEEE بعمودين، وقاعدة التعمية المزدوجة لعام 2026، ومرفق الفيديو بحد 60 ثانية/10 MB وموعده الخاص، ومصائد التقديم المزدوج المشتركة مع ICRA وRA-L، ومحفزات الإعادة دون مراجعة."
 description_zh: "核查 IROS 在 PaperPlaza 上的投稿准备：作者 PIN 与元数据、含参考文献在内的页数上限、IEEE 双栏格式、2026 年起双匿名要求、60 秒且不超过 10 MB 的视频附件及其单独截止时间，以及和 ICRA、RA-L 共享的双投陷阱与直接退稿情形。"
 examples_zh:
   - "帮我对 IROS 投稿做一次 PaperPlaza 提交前检查，特别是页数和视频附件限制"
   - "论文和 ICRA 的另一篇有重合，IROS 的双投规则允许吗？"
-examples_ar:
-  - "استخدم تقديم إلى IROS لهذه المهمة"
-  - "ساعدني في تطبيق تقديم إلى IROS على مشروعي الحالي"
 ---
 
 # IROS Submission

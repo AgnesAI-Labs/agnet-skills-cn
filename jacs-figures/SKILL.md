@@ -1,6 +1,5 @@
 ---
 name: "jacs-figures"
-name_ar: "JACS: الرسوم والمخططات"
 description: >-
   Use when building schemes, spectra, structures, and reaction/mechanism figures in ACS style for a Journal of the American Chemical Society (JACS) manuscript. Designs and audits graphics — it does not generate the underlying data.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jacs
   - figures
@@ -17,14 +15,10 @@ examples:
   - Use jacs figures for this task
   - Help me apply jacs figures to my current project
 name_zh: "《Journal of the American Chemical Society》图表制作"
-description_ar: "يُستخدم عند إعداد المخططات والأطياف والتراكيب ورسوم التفاعلات/الميكانيزمات بأسلوب ACS لمخطوطة في مجلة الجمعية الأمريكية للكيمياء (JACS). يصمم ويدقق الرسوم، ولا يولّد البيانات الأساسية."
 description_zh: "按 ACS 规范设计并审查 JACS 稿件中的反应式、机理循环、谱图、结构图和 TOC 摘要图，检查字体、键长、面板标注等约定与可读性，并明确各类图件必须传达的信息；不负责生成数据。"
 examples_zh:
   - "帮我按 ACS 规范画一个催化循环机理图，并检查键长和字体"
   - "我的 JACS 稿件的谱图标注太乱，帮我重排并检查面板字母和图例"
-examples_ar:
-  - "استخدم JACS: الرسوم والمخططات لهذه المهمة"
-  - "ساعدني في تطبيق JACS: الرسوم والمخططات على مشروعي الحالي"
 ---
 
 # Schemes, Structures, and Figures (ACS Style) (jacs-figures)

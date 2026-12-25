@@ -1,6 +1,5 @@
 ---
 name: skypilot-multi-cloud-orchestration
-name_ar: "تنسيق SkyPilot متعدد السحب"
 description: >-
   Multi-cloud orchestration for ML workloads with automatic cost optimization.
   Use when you need to run training or batch jobs across multiple clouds,
@@ -12,7 +11,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - infrastructure
   - multi-cloud
@@ -24,15 +22,11 @@ examples:
   - Use skypilot multi cloud orchestration for this task
   - Help me apply skypilot multi cloud orchestration to my current project
 name_zh: "SkyPilot 多云编排"
-description_ar: "تنسيق متعدد السحب لأحمال عمل ML مع تحسين تلقائي للتكلفة. يُستخدم عند الحاجة لتشغيل تدريب أو وظائف دفعية عبر عدة سحب، والاستفادة من المثيلات الفورية مع استعادة تلقائية، أو تحسين تكاليف GPU عبر المزوّدين."
 description_zh: >-
   用 SkyPilot 在多云环境编排机器学习负载并自动优化成本，支持跨云训练与批处理作业、抢占式实例自动恢复、多节点分布式训练和统一管理 20 多家云厂商。
 examples_zh:
   - "用 SkyPilot 在 AWS 和 GCP 之间自动选最便宜的 GPU 跑训练"
   - "写一个 SkyPilot 任务配置，用抢占实例跑批处理并开启自动恢复"
-examples_ar:
-  - "استخدم تنسيق SkyPilot متعدد السحب لهذه المهمة"
-  - "ساعدني في تطبيق تنسيق SkyPilot متعدد السحب على مشروعي الحالي"
 ---
 
 # SkyPilot Multi-Cloud Orchestration

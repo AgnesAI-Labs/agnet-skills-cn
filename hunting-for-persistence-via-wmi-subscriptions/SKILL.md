@@ -1,6 +1,5 @@
 ---
 name: "hunting-for-persistence-via-wmi-subscriptions"
-name_ar: "صيد الثبات عبر اشتراكات WMI"
 description: >-
   Hunts for adversary persistence via WMI event subscriptions (MITRE T1546.003) by monitoring the creation of WMI event filters, consumers, and filter-to-consumer bindings that trigger malicious code execution on system events. Use when investigating fileless, trigger-based persistence on Windows hosts or auditing WMI repository contents for malicious event subscriptions.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - persistence
   - wmi
@@ -18,14 +16,10 @@ examples:
   - Use hunting for persistence via wmi subscriptions for this task
   - Help me apply hunting for persistence via wmi subscriptions to my current project
 name_zh: "WMI 事件订阅持久化狩猎"
-description_ar: "يصطاد ثبات الخصم عبر اشتراكات أحداث WMI (MITRE T1546.003) بمراقبة إنشاء مرشحات أحداث WMI والمستهلكين وروابط المرشح بالمستهلك التي تُطلق تنفيذ كود خبيث على أحداث النظام. استخدمه عند التحقيق في ثبات بلا ملفات قائم على المحفزات على مضيفات Windows أو تدقيق محتويات مستودع WMI بحثًا عن اشتراكات أحداث خبيثة."
 description_zh: "监控 WMI 事件过滤器、消费者及过滤器到消费者绑定的创建，狩猎利用 WMI 事件订阅实现的无文件、触发式持久化（MITRE T1546.003），可审计 WMI 仓库内容中的恶意订阅。"
 examples_zh:
   - "检查 Sysmon 19/20/21 事件，找出刚创建的 WMI 事件过滤器、消费者和绑定"
   - "系统重启后恶意样本又活了但 Run 键和计划任务都是干净的，排查 WMI 事件订阅持久化"
-examples_ar:
-  - "استخدم صيد الثبات عبر اشتراكات WMI لهذه المهمة"
-  - "ساعدني في تطبيق صيد الثبات عبر اشتراكات WMI على مشروعي الحالي"
 ---
 
 # Hunting for Persistence via WMI Subscriptions

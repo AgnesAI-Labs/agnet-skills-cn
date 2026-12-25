@@ -1,6 +1,5 @@
 ---
 name: design-md
-name_ar: "DESIGN.md لنظام التصميم"
 description: >-
   Use DESIGN.md files to give AI agents a complete design system in plain text.
   Drop a DESIGN.md into your project root and any AI coding agent generates
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - design-system
   - ui
@@ -24,15 +22,11 @@ examples:
   - Use design md for this task
   - Help me apply design md to my current project
 name_zh: "DESIGN.md 设计规范"
-description_ar: "استخدم ملفات DESIGN.md لتزويد وكلاء AI بنظام تصميم كامل بنص عادي. ضع DESIGN.md في جذر مشروعك فيولّد أي وكيل برمجة AI واجهة مستخدم متسقة ومطابقة لهذا التصميم بدقة البكسل. استخدمها عند: بناء واجهة المستخدم مع وكلاء AI، أو الحفاظ على اتساق التصميم عبر المكونات المولّدة بالذكاء الاصطناعي، أو إعادة إنشاء مظهر مواقع حالية."
 description_zh: >-
   用纯文本 DESIGN.md 文件把完整设计系统交给 AI 智能体，记录配色、字体、组件、间距和布局原则，让 AI 生成的界面与设计规范保持一致。
 examples_zh:
   - "帮我在项目根目录创建一份 DESIGN.md，描述这套品牌视觉规范。"
   - "按照项目里的 DESIGN.md 重新生成首页，保证风格和现有设计一致。"
-examples_ar:
-  - "استخدم DESIGN.md لنظام التصميم لهذه المهمة"
-  - "ساعدني في تطبيق DESIGN.md لنظام التصميم على مشروعي الحالي"
 ---
 
 # DESIGN.md

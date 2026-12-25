@@ -1,6 +1,5 @@
 ---
 name: "acl-topic-selection"
-name_ar: "اختيار الموضوع ACL"
 description: >-
   Use when deciding whether a project fits ACL versus EMNLP, NAACL, EACL, TACL, Computational Linguistics, COLM, or an ML venue, covering contribution typing for NLP work, long-versus-short paper choice, the annual theme track, Findings-tier expectations, and sharpening the computational-linguistics framing before writing starts.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - acl
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use acl topic selection for this task
   - Help me apply acl topic selection to my current project
 name_zh: "ACL 选题定位"
-description_ar: "يُستخدم عند تقرير ما إذا كان المشروع يناسب ACL مقابل EMNLP أو NAACL أو EACL أو TACL أو Computational Linguistics أو COLM أو محفل تعلم آلي، ويغطي تصنيف الإسهام لعمل NLP، واختيار الورقة الطويلة مقابل القصيرة، والمسار الموضوعي السنوي، وتوقعات طبقة Findings، وشحذ التأطير اللساني الحاسوبي قبل بدء الكتابة."
 description_zh: "判断项目适合投 ACL 还是 EMNLP、NAACL、EACL、TACL、Computational Linguistics、COLM 或 ML 会议：为 NLP 工作归类贡献类型、选择长文或短文、考虑主题 track 与 Findings 档位，并在动笔前打磨计算语言学定位。"
 examples_zh:
   - "我这篇 NLP 论文投 ACL 主会还是 EMNLP、COLM 更合适？"
   - "帮我判断我的工作算资源贡献还是方法贡献，该投 ACL 长文还是短文？"
-examples_ar:
-  - "استخدم اختيار الموضوع ACL لهذه المهمة"
-  - "ساعدني في تطبيق اختيار الموضوع ACL على مشروعي الحالي"
 ---
 
 # ACL Topic Selection

@@ -1,6 +1,5 @@
 ---
 name: "acm-conference-on-recommender-systems"
-name_ar: "مؤتمر RecSys لأنظمة التوصية"
 description: >-
   Use when targeting ACM Conference on Recommender Systems (RecSys) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for recommender systems.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - acm
   - conference
@@ -19,14 +17,10 @@ examples:
   - Use acm conference on recommender systems for this task
   - Help me apply acm conference on recommender systems to my current project
 name_zh: "ACM RecSys 会议匹配"
-description_ar: "يُستخدم عند استهداف ACM Conference on Recommender Systems (RecSys) أو تقرير مدى ملاءمة مخطوطة علوم حاسوب لهذا المحفل. يضبط ملاءمة المؤتمر، والتأطير، وعتبة الأدلة، وفحوص دورة التقديم، وموقف الرد، ومخاطر الرفض السريع (desk-reject) لأنظمة التوصية."
 description_zh: "推荐、排序、用户建模、评估、公平性及已部署系统方向论文是否适合 ACM RecSys？它从契合度分析、贡献重定位、证据要求、投稿周期核查、审稿回复策略到桌拒风险逐项给建议。"
 examples_zh:
   - "我这篇在线推荐系统上线效果的论文适合投 RecSys 吗？"
   - "帮我按 RecSys 的评审口味补强这篇推荐算法的离线评估与基线"
-examples_ar:
-  - "استخدم مؤتمر RecSys لأنظمة التوصية لهذه المهمة"
-  - "ساعدني في تطبيق مؤتمر RecSys لأنظمة التوصية على مشروعي الحالي"
 ---
 
 # ACM Conference on Recommender Systems (RecSys)

@@ -1,6 +1,5 @@
 ---
 name: remotion-video-toolkit
-name_ar: "أدوات فيديو Remotion"
 description: >-
   Programmatic video creation with React using Remotion. Use when a user asks to
   create videos with code, generate personalized videos, build animated data
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - remotion
   - video
@@ -24,15 +22,11 @@ examples:
   - Use remotion video toolkit for this task
   - Help me apply remotion video toolkit to my current project
 name_zh: "Remotion 代码视频制作"
-description_ar: "إنشاء الفيديو برمجيًا باستخدام React مع Remotion. يُستخدم عندما يطلب المستخدم إنشاء فيديوهات بالكود، أو توليد فيديوهات مخصصة، أو بناء تصورات بيانية متحركة، أو إضافة ترجمات بأسلوب TikTok، أو تصيير الفيديو برمجيًا، أو أتمتة إنتاج الفيديو. يدعم التصيير عبر CLI، والنشر على AWS Lambda وGoogle Cloud Run."
 description_zh: >-
   使用 React 和 Remotion 以代码方式制作视频，支持复用组件模板、个性化视频生成、动画数据可视化和 TikTok 风格字幕，可通过 CLI、AWS Lambda 或 Cloud Run 渲染。
 examples_zh:
   - "用 Remotion 做一个带动态字幕的短视频模板并渲染成 MP4"
   - "帮我用 React 组件生成一批个性化的欢迎视频"
-examples_ar:
-  - "استخدم أدوات فيديو Remotion لهذه المهمة"
-  - "ساعدني في تطبيق أدوات فيديو Remotion على مشروعي الحالي"
 ---
 
 # Remotion Video Toolkit

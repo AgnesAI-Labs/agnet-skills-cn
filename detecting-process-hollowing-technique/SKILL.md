@@ -1,6 +1,5 @@
 ---
 name: "detecting-process-hollowing-technique"
-name_ar: "كشف تقنية تجويف العمليات"
 description: >-
   Detect process hollowing (MITRE T1055.012) by analyzing memory-mapped sections, hollowed process indicators, and parent-child anomalies using EDR telemetry, Volatility's malfind plugin, pe-sieve, Hollows Hunter, and Sysmon Event ID 25. Use when investigating a legitimate-looking process (svchost.exe, explorer.exe, rundll32.exe) suspected of hosting injected code via NtUnmapViewOfSection.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - process
   - hollowing
@@ -18,14 +16,10 @@ examples:
   - Use detecting process hollowing technique for this task
   - Help me apply detecting process hollowing technique to my current project
 name_zh: "进程镂空检测"
-description_ar: "اكتشف تجويف العمليات (MITRE T1055.012) بتحليل الأقسام المعيّنة في الذاكرة، ومؤشرات العملية المجوّفة، وشذوذ الأب-الابن باستخدام بيانات EDR، وإضافة malfind في Volatility، وpe-sieve، وHollows Hunter، وSysmon Event ID 25. استخدمها عند التحقيق في عملية تبدو شرعية (svchost.exe، explorer.exe، rundll32.exe) يُشتبه باستضافتها كودًا محقونًا عبر NtUnmapViewOfSection."
 description_zh: "结合 EDR 遥测、Volatility malfind、pe-sieve、Hollows Hunter 和 Sysmon 事件 ID 25，分析内存映射段、镂空进程指标和父子进程异常，检测通过 NtUnmapViewOfSection 注入代码的进程镂空（T1055.012）。"
 examples_zh:
   - "svchost.exe 看起来正常但行为可疑，用 pe-sieve 和 malfind 查是否被进程镂空"
   - "分析 Sysmon 事件 ID 25 进程内存变化，识别被注入代码的进程"
-examples_ar:
-  - "استخدم كشف تقنية تجويف العمليات لهذه المهمة"
-  - "ساعدني في تطبيق كشف تقنية تجويف العمليات على مشروعي الحالي"
 ---
 
 # Detecting Process Hollowing Technique

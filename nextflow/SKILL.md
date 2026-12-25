@@ -1,6 +1,5 @@
 ---
 name: nextflow
-name_ar: "Nextflow"
 description: >-
   Builds, runs, and debugs Nextflow DSL2 pipelines and nf-core workflows. Use
   for Nextflow, nf-core, .nf files, nextflow.config,
@@ -13,22 +12,17 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - nextflow
 examples:
   - Use nextflow for this task
   - Help me apply nextflow to my current project
 name_zh: "Nextflow 流水线"
-description_ar: "يبني ويشغّل ويصحح خطوط Nextflow DSL2 وسير عمل nf-core. استخدمه لـ Nextflow وnf-core وملفات .nf وnextflow.config والعمليات/القنوات/العوامل وجداول العينات وnf-test والوحدات/الخطوط الفرعية وتهيئة الحاويات والمنفّذ ونشر HPC/SLURM أو السحابة وتشغيلات الخطوط الفاشلة أو المستأنفة."
 description_zh: >-
   构建、运行和调试 Nextflow DSL2 流水线与 nf-core 工作流，涵盖 process、channel、模块、samplesheet、nf-test、容器与执行器配置，以及 HPC/Slurm 和云部署。
 examples_zh:
   - "帮我写一个 Nextflow DSL2 流水线，用 samplesheet 并行处理测序样本"
   - "在 SLURM 集群上运行 nf-core/rnaseq，从失败处继续执行"
-examples_ar:
-  - "استخدم Nextflow لهذه المهمة"
-  - "ساعدني في تطبيق Nextflow على مشروعي الحالي"
 ---
 
 # Nextflow

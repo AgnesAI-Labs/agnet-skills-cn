@@ -1,6 +1,5 @@
 ---
 name: "ngeo-figures"
-name_ar: "أشكال Nature Geoscience"
 description: >-
   Use when designing or auditing display items for a Nature Geoscience manuscript, where 4-6 figures/tables must carry the Earth-system advance and its uncertainty for a broad readership. Designs figure strategy; does not run the analysis or write prose.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ngeo
   - figures
@@ -17,14 +15,10 @@ examples:
   - Use ngeo figures for this task
   - Help me apply ngeo figures to my current project
 name_zh: "《Nature Geoscience》图表制作"
-description_ar: "استخدمه عند تصميم أو تدقيق عناصر العرض لمخطوطة Nature Geoscience، حيث يجب أن تحمل 4-6 أشكال/جداول تقدم نظام الأرض وعدم اليقين فيه لجمهور واسع. يصمم استراتيجية الأشكال؛ ولا يشغّل التحليل أو يكتب النثر."
 description_zh: "设计或审查 Nature Geoscience 稿件的展示项：Article 通常限 4–6 个图表，主图要一眼传达地球系统推进与不确定性，其余每张只讲一个补充论点。技能帮助筛选地图、剖面与时间序列，控制面板密度与图注长度，并在超过上限时合并展示项或移入补充材料。"
 examples_zh:
   - "我手上有十几张图和剖面，Nature Geoscience 只能放 4–6 个，帮我挑主图"
   - "审稿人说我的图在单栏宽度下看不清，按 Nature Geoscience 标准怎么改？"
-examples_ar:
-  - "استخدم أشكال Nature Geoscience لهذه المهمة"
-  - "ساعدني في تطبيق أشكال Nature Geoscience على مشروعي الحالي"
 ---
 
 # Nature Geoscience Figures (ngeo-figures)

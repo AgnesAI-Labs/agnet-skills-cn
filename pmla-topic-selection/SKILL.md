@@ -1,6 +1,5 @@
 ---
 name: "pmla-topic-selection"
-name_ar: "اختيار موضوع PMLA"
 description: >-
   Use when deciding whether a literary or language-studies project fits PMLA (Publications of the Modern Language Association) and which venue to target. PMLA is the discipline's generalist flagship, so the test is interest to scholars and teachers of language and literature broadly, not narrow specialist novelty. Helps frame the question; it does not gather sources.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - pmla
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use pmla topic selection for this task
   - Help me apply pmla topic selection to my current project
 name_zh: "《PMLA》选题定位"
-description_ar: "استخدمه عند تقرير ما إذا كان مشروع أدبي أو لغوي يناسب PMLA (Publications of the Modern Language Association) وأي جهة يستهدف. PMLA هي المنصة العامة للتخصص، لذا فالمعيار هو أهمية الموضوع لعلماء ومعلّمي اللغة والأدب عمومًا، لا الجدة التخصصية الضيقة. يساعد في تأطير السؤال؛ ولا يجمع المصادر."
 description_zh: "判断文学或语言研究项目是否适合投 PMLA 以及应瞄准哪个栏目：该刊是学科通识旗舰，标准是对广大语言文学学者和教师的吸引力，而非狭窄的专家新颖性。"
 examples_zh:
   - "我这个维多利亚时期小说研究适合投 PMLA 吗"
   - "帮我评估这个选题对 PMLA 的广大会员是否有足够吸引力，而不是只对子领域重要"
-examples_ar:
-  - "استخدم اختيار موضوع PMLA لهذه المهمة"
-  - "ساعدني في تطبيق اختيار موضوع PMLA على مشروعي الحالي"
 ---
 
 # Topic Selection & Fit (pmla-topic-selection)

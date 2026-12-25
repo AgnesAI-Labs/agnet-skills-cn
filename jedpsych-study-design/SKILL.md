@@ -1,6 +1,5 @@
 ---
 name: "jedpsych-study-design"
-name_ar: "تصميم الدراسة — JEP"
 description: >-
   Use when designing studies for a Journal of Educational Psychology manuscript so they meet the journal's standards for educational settings — nesting (students in classes/schools), cluster-level power, measurement of learning constructs, ecological validity, and preregistration where appropriate. Strengthens the design and pre-analysis plan; it does not write code.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jedpsych
   - study
@@ -18,14 +16,10 @@ examples:
   - Use jedpsych study design for this task
   - Help me apply jedpsych study design to my current project
 name_zh: "《Journal of Educational Psychology》研究设计"
-description_ar: "استخدمها عند تصميم دراسات لمخطوطة Journal of Educational Psychology بحيث تلبي معايير المجلة للسياقات التعليمية — التداخل (الطلاب في الصفوف/المدارس)، والقوة على مستوى العنقود، وقياس بنى التعلم، والصلاحية البيئية، والتسجيل المسبق حيث يناسب. تقوّي التصميم وخطة التحليل المسبقة؛ ولا تكتب الكود."
 description_zh: "设计符合《Journal of Educational Psychology》标准的教育现场研究，把随机化、检验力和分析层级与班级、学校的嵌套结构对齐，强化学习构念测量与生态效度，并完善预注册和预分析计划。"
 examples_zh:
   - "我在几所学校做课堂干预，帮我检查随机化层级和集群检验力是否够"
   - "帮我为教育心理学杂志写一份课堂实验的预注册分析计划"
-examples_ar:
-  - "استخدم تصميم الدراسة — JEP لهذه المهمة"
-  - "ساعدني في تطبيق تصميم الدراسة — JEP على مشروعي الحالي"
 ---
 
 # Study Design (jedpsych-study-design)

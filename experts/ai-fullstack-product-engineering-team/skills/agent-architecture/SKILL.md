@@ -1,23 +1,17 @@
 ---
 name: agent-architecture
-name_ar: "معمارية الوكلاء"
 name_zh: "智能体架构设计"
-description_ar: "يصمّم معماريات وكلاء الذكاء الاصطناعي عبر استكشاف المتطلبات، أو يدقّق ويشخّص العيوب المعمارية في الوكلاء القائمين. المعمارية فقط؛ يستثني التنفيذ ومراجعة الشيفرة العامة."
 description: Design AI agent architectures through requirements discovery, or audit and diagnose architectural flaws in existing agents. Architecture only; excludes implementation and general code review.
 description_zh: "通过需求发现过程设计 AI 智能体架构，或审计诊断现有智能体的架构缺陷。只做架构层面，不涉及具体实现与通用代码审查。在设计新智能体或评估已有架构时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 examples:
   - "Design the architecture for my support agent"
   - "Audit this agent's architecture"
 examples_zh:
   - "帮我设计客服智能体的架构"
   - "审查一下这个智能体的架构问题"
-examples_ar:
-  - "صمّم معمارية وكيل الدعم الخاص بي"
-  - "دقّق معمارية هذا الوكيل"
 author: GitHub
 version: 1.0.0
 tags:

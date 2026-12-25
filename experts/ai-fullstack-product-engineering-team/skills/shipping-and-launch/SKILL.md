@@ -1,23 +1,16 @@
 ---
 name: shipping-and-launch
-name_ar: "النشر والإطلاق"
 name_zh: 上线发布检查
-description_ar: "يجهّز إطلاقات الإنتاج. استخدمه عند الاستعداد للنشر إلى الإنتاج، أو عند السؤال عما يجب توفره قبل الإطلاق. استخدمه عندما تحتاج إلى قائمة تحقق ما قبل الإطلاق، أو عند إعداد المراقبة، أو تخطيط إطلاق تدريجي، أو تحتاج إلى استراتيجية تراجع."
 description: Prepares production launches. Use when preparing to deploy to production, or when asking what needs to be in place before shipping. Use when you need a pre-launch checklist, when setting up monitoring, when planning a staged rollout, or when you need a rollback strategy.
 description_zh: >-
   上线前的检查清单：测试、依赖审计、监控、灰度与回滚方案，逐项确认还差什么才能发。适合准备部署生产环境、做数据迁移，或者要判断这次发布能不能上的时候。
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples_zh:
   - 帮我列一份上线检查清单
   - 这次发布还差什么
   - 这个功能要上生产了，看看风险
-examples_ar:
-  - "أعطني قائمة تحقق ما قبل الإطلاق"
-  - "ما الناقص قبل أن نطلق هذا؟"
-  - "خطّط للإطلاق والتراجع"
 examples:
   - Give me a pre-launch checklist
   - What's missing before we ship this?

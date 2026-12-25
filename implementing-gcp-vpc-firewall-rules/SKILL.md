@@ -1,6 +1,5 @@
 ---
 name: "implementing-gcp-vpc-firewall-rules"
-name_ar: "تنفيذ قواعد جدار حماية GCP VPC"
 description: >-
   Implements and audits GCP VPC firewall rules using gcloud, covering auditing overly permissive rules, creating restrictive ingress/egress rules, hierarchical firewall policies, and monitoring rule effectiveness with VPC Flow Logs. Use when deploying GCP workloads needing network access controls, auditing firewall configs, or responding to Security Command Center findings; not for Cloud Armor or DNS-based filtering.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - gcp
   - vpc
@@ -19,14 +17,10 @@ examples:
   - Use implementing gcp vpc firewall rules for this task
   - Help me apply implementing gcp vpc firewall rules to my current project
 name_zh: "GCP VPC 防火墙规则"
-description_ar: "ينفّذ ويدقق قواعد جدار حماية GCP VPC باستخدام gcloud، بما يشمل تدقيق القواعد المفرطة السماح وإنشاء قواعد دخول/خروج مقيّدة وسياسات جدار حماية هرمية ومراقبة فعالية القواعد عبر VPC Flow Logs. استخدمه عند نشر أحمال GCP التي تحتاج إلى ضوابط وصول شبكي أو تدقيق إعدادات جدار الحماية أو الاستجابة لنتائج Security Command Center؛ وليس لـ Cloud Armor أو التصفية القائمة على DNS."
 description_zh: "用 gcloud 实施和审计 GCP VPC 防火墙规则：找出过于宽松的规则，创建严格的入站和出站规则以及分层防火墙策略，并用 VPC Flow Logs 验证规则是否真正生效。"
 examples_zh:
   - "审计我们所有 VPC 里允许 0.0.0.0/0 入站的防火墙规则并给出收紧建议"
   - "给新项目创建只放行内网和负载均衡流量的 GCP 防火墙规则"
-examples_ar:
-  - "استخدم تنفيذ قواعد جدار حماية GCP VPC لهذه المهمة"
-  - "ساعدني في تطبيق تنفيذ قواعد جدار حماية GCP VPC على مشروعي الحالي"
 ---
 
 # Implementing GCP VPC Firewall Rules

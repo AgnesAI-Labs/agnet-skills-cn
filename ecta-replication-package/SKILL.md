@@ -1,6 +1,5 @@
 ---
 name: "ecta-replication-package"
-name_ar: "حزمة تكرار Econometrica"
 description: >-
   Use when assembling the code and data deposit for an Econometrica manuscript under the journal's Data and Code Availability Policy, including reproducible Monte Carlo and (for empirical work) data provenance. Builds and audits the replication package; it does not design the simulations (use ecta-robustness) or format exhibits (use ecta-tables-figures).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ecta
   - replication
@@ -18,14 +16,10 @@ examples:
   - Use ecta replication package for this task
   - Help me apply ecta replication package to my current project
 name_zh: "《Econometrica》复现包"
-description_ar: "استخدمها عند تجميع إيداع الكود والبيانات لمخطوطة Econometrica وفق سياسة توافر البيانات والكود للمجلة، بما في ذلك مونتي كارلو القابلة للتكرار و(للعمل التجريبي) أصل البيانات. تبني حزمة التكرار وتدققها؛ ولا تصمّم المحاكيات (استخدم ecta-robustness) أو تنسّق المعروضات (استخدم ecta-tables-figures)."
 description_zh: "按 Econometrica 的数据和代码可获取政策整理代码与数据存档：确保蒙特卡洛结果能从干净环境逐位复现、实证数据来源和访问路径有记录，并准备数据编辑的复现性核验。"
 examples_zh:
   - "帮我按 Econometrica 的数据政策整理复现包，确保蒙特卡洛表能干净重跑"
   - "数据编辑要核验我的实证论文复现性，帮我检查数据来源记录和代码是否齐全"
-examples_ar:
-  - "استخدم حزمة تكرار Econometrica لهذه المهمة"
-  - "ساعدني في تطبيق حزمة تكرار Econometrica على مشروعي الحالي"
 ---
 
 # Replication Package (ecta-replication-package)

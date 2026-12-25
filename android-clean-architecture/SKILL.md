@@ -1,23 +1,17 @@
 ---
 name: android-clean-architecture
-name_ar: "Clean Architecture لـ Android"
 name_zh: "Android 整洁架构"
-description_ar: "أنماط Clean Architecture في مشاريع Android وKotlin Multiplatform — بنية الوحدات وقواعد الاعتماديات وUseCase وRepository وأنماط طبقة البيانات."
 description: Android と Kotlin Multiplatform プロジェクトのクリーンアーキテクチャパターン — モジュール構造、依存関係ルール、UseCase、Repository、データ層パターン。
 description_zh: "Android 与 Kotlin Multiplatform 项目的整洁架构模式：模块结构、依赖规则、UseCase、Repository 与数据层设计（Room、SQLDelight、Ktor）。在组织 Android 项目结构时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Structure this Android app with clean architecture"
   - "Review the module boundaries in our KMP project"
 examples_zh:
   - "用整洁架构组织这个 Android 应用"
   - "审查一下 KMP 项目的模块边界"
-examples_ar:
-  - "نظّم تطبيق Android هذا باستخدام Clean Architecture"
-  - "راجع حدود الوحدات في مشروع KMP لدينا"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

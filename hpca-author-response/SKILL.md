@@ -1,6 +1,5 @@
 ---
 name: "hpca-author-response"
-name_ar: "رد المؤلف على HPCA"
 description: >-
   Use when drafting an HPCA rebuttal and revision in the single combined window: triaging objections by what the window can fix, running a small number of new experiments, writing for the program-committee room and its champion, and revising the paper diff-minimally so response and revision agree.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - hpca
   - author
@@ -18,14 +16,10 @@ examples:
   - Use hpca author response for this task
   - Help me apply hpca author response to my current project
 name_zh: "HPCA 审稿回复"
-description_ar: "استخدمه عند صياغة ردّ HPCA ومراجعته في النافذة الموحدة الواحدة: فرز الاعتراضات وفق ما يمكن للنافذة إصلاحه، وتشغيل عدد قليل من التجارب الجديدة، والكتابة لقاعة لجنة البرنامج ومتبنيها، ومراجعة الورقة بأقل تعديلات diff لتتوافق الاستجابة والمراجعة."
 description_zh: "在 HPCA 仅有的合并 rebuttal/修订窗口内起草回复与小幅改稿：按窗口能解决的程度给审稿意见分级，补做少量关键实验，面向程序委员会和论文 champion 写作，并让修改与回复承诺保持一致。"
 examples_zh:
   - "HPCA 给了一个 rebuttal 加修订的合并窗口，三个审稿人意见很杂，帮我分级取舍并起草回复"
   - "为了回应 HPCA 审稿人的 baseline 质疑，这周只能补一组实验，帮我决定补哪个并写成回复"
-examples_ar:
-  - "استخدم رد المؤلف على HPCA لهذه المهمة"
-  - "ساعدني في تطبيق رد المؤلف على HPCA على مشروعي الحالي"
 ---
 
 # HPCA Author Response

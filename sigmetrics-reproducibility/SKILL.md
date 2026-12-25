@@ -1,6 +1,5 @@
 ---
 name: "sigmetrics-reproducibility"
-name_ar: "قابلية تكرار SIGMETRICS"
 description: >-
   Use when strengthening ACM SIGMETRICS reproducibility, covering proofs and their assumptions as reproducible artifacts, seeded simulators whose figures regenerate and match the analysis, measurement/trace provenance, claim-to-evidence mapping, honest degrees of reproducibility, and consistency between what the paper proves/measures and what the artifact contains.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - sigmetrics
   - reproducibility
@@ -17,14 +15,10 @@ examples:
   - Use sigmetrics reproducibility for this task
   - Help me apply sigmetrics reproducibility to my current project
 name_zh: "ACM SIGMETRICS 可复现性"
-description_ar: "يُستخدم عند تعزيز قابلية تكرار ACM SIGMETRICS، ويغطي البراهين وافتراضاتها كأثر قابل للتكرار، والمحاكيات المبذورة التي تعيد توليد الأشكال وتطابق التحليل، ومصدر القياسات/التتبعات، وربط الادعاءات بالأدلة، ودرجات القابلية للتكرار الصادقة، واتساق ما تبرهنه الورقة أو تقيسه مع ما يحتويه الأثر."
 description_zh: "提升 ACM SIGMETRICS 论文可复现性，把证明及其假设作为可复现产物，使用带种子且图表可重新生成并与分析一致的仿真器，记录测量与轨迹来源、主张到证据映射并诚实说明复现程度。"
 examples_zh:
   - "SIGMETRICS 的定理和证明怎么作为可复现产物提供？"
   - "帮我让带种子的仿真器重新生成图表并和分析对上"
-examples_ar:
-  - "استخدم قابلية تكرار SIGMETRICS لهذه المهمة"
-  - "ساعدني في تطبيق قابلية تكرار SIGMETRICS على مشروعي الحالي"
 ---
 
 # SIGMETRICS Reproducibility

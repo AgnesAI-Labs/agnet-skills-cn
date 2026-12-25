@@ -1,6 +1,5 @@
 ---
 name: gatus
-name_ar: "Gatus لمراقبة الحالة"
 description: >-
   Gatus is a self-hosted health check and status page tool written in Go,
   configured from a single YAML file. Use when a user asks to monitor HTTP, TCP,
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 tags:
   - uptime
   - health-check
@@ -24,15 +22,11 @@ examples:
   - Use gatus for this task
   - Help me apply gatus to my current project
 name_zh: "Gatus 健康检查与状态页"
-description_ar: "Gatus أداة للفحص الصحي وصفحات الحالة تُستضاف ذاتيًا ومكتوبة بلغة Go، وتُضبط من ملف YAML واحد. يُستخدم عندما يطلب المستخدم مراقبة نقاط نهاية HTTP أو TCP أو DNS أو ICMP أو TLS، أو تعريف شروط النجاح/الفشل على رمز الحالة أو زمن الاستجابة أو جسم JSON، أو إرسال تنبيهات Slack أو PagerDuty أو بريد إلكتروني، أو نشر صفحة حالة، أو تشغيل مراقب توفر دون قاعدة بيانات."
 description_zh: >-
   用单个 YAML 文件配置的自托管健康检查与状态页工具，可监控 HTTP、TCP、DNS、ICMP 和 TLS 端点，按状态码、响应时间或响应体判定并触发告警。
 examples_zh:
   - "帮我写一份 Gatus 配置，监控 Node.js API 和前端并设置连续失败时发 Slack 告警"
   - "Gatus 改完条件后启动不了，帮我看看 YAML 里条件语法哪里写错了"
-examples_ar:
-  - "استخدم Gatus لمراقبة الحالة لهذه المهمة"
-  - "ساعدني في تطبيق Gatus لمراقبة الحالة على مشروعي الحالي"
 ---
 
 # Gatus — Lightweight Health Check Dashboard

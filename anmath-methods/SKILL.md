@@ -1,6 +1,5 @@
 ---
 name: "anmath-methods"
-name_ar: "استراتيجية البرهان في Annals of Mathematics"
 description: >-
   Use when laying out the proof strategy of a pure-mathematics manuscript for Annals of Mathematics — the architecture of the argument, the key lemmas and propositions, the novel technique, and where the difficulty lies. Designs and exposes the proof plan; does not check final correctness line-by-line (see anmath-referee-strategy).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - anmath
   - methods
@@ -17,14 +15,10 @@ examples:
   - Use anmath methods for this task
   - Help me apply anmath methods to my current project
 name_zh: "《Annals of Mathematics》证明策略"
-description_ar: "يُستخدم عند وضع استراتيجية البرهان لمخطوطة رياضيات بحتة لمجلة Annals of Mathematics — هيكل الحجة واللمّات والمقترحات الرئيسية والتقنية الجديدة وموضع الصعوبة. يصمم ويكشف خطة البرهان؛ ولا يتحقق من الصحة النهائية سطرًا بسطر (انظر anmath-referee-strategy)."
 description_zh: "梳理 Annals of Mathematics 稿件的证明策略与论证架构：整体证明计划、关键引理与命题、新颖技巧以及难点所在，帮助读者在陷入细节前看清路线；不逐行核对最终正确性。"
 examples_zh:
   - "我的证明基本完成但结构没写清楚，帮我拆分成引理并写清整体策略"
   - "审稿人看不出新想法在哪，帮我标出证明里的关键技术难点和路线图"
-examples_ar:
-  - "استخدم استراتيجية البرهان في Annals of Mathematics لهذه المهمة"
-  - "ساعدني في تطبيق استراتيجية البرهان في Annals of Mathematics على مشروعي الحالي"
 ---
 
 # Proof Strategy and Architecture (anmath-methods)

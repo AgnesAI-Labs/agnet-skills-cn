@@ -1,23 +1,17 @@
 ---
 name: springboot-tdd
-name_ar: "التطوير المدفوع بالاختبار في Spring Boot"
 name_zh: "Spring Boot TDD"
-description_ar: "تطوير مدفوع بالاختبار لـ Spring Boot باستخدام JUnit 5 وMockito وMockMvc وTestcontainers وJaCoCo. استخدمه عند إضافة ميزات أو إصلاح أخطاء أو إعادة الهيكلة."
 description: Desarrollo guiado por pruebas para Spring Boot usando JUnit 5, Mockito, MockMvc, Testcontainers y JaCoCo. Usar al agregar funcionalidades, corregir bugs o refactorizar.
 description_zh: "Spring Boot 的测试驱动开发：JUnit 5、Mockito、MockMvc、Testcontainers 与 JaCoCo，单测+集成 80% 以上覆盖率。加功能、修 bug 或重构时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Write the test first for this endpoint"
   - "Set up Testcontainers for our tests"
 examples_zh:
   - "先写测试再实现这个接口"
   - "给测试配上 Testcontainers"
-examples_ar:
-  - "اكتب الاختبار أولًا لنقطة النهاية هذه"
-  - "أعدّ Testcontainers لاختباراتنا"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

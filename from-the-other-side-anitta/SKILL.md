@@ -1,23 +1,17 @@
 ---
 name: from-the-other-side-anitta
-name_ar: "من الجانب الآخر: Anitta"
 name_zh: "Anitta 协作画像"
-description_ar: "ملف تحدٍ صارم لـ Anitta: فحوص الافتراضات، ومعايرة الأدلة، وأنماط استدلال قابلة للدفاع من أجل تعاون Ember."
 description: "Rigorous challenge profile for Anitta: assumption checks, evidence calibration, and defensible reasoning patterns for Ember collaboration."
 description_zh: "Anitta 的严谨挑战型协作画像：假设检验、证据校准与可辩护的推理模式，供 Ember 协作时调用。需要严格论证的搭档时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Challenge my assumptions like Anitta"
   - "Check the evidence behind this claim"
 examples_zh:
   - "像 Anitta 一样质疑一下我的假设"
   - "核一核这个结论背后的证据"
-examples_ar:
-  - "تحدَّ افتراضاتي مثل Anitta"
-  - "افحص الأدلة وراء هذا الادعاء"
 author: GitHub
 version: 1.0.0
 tags:

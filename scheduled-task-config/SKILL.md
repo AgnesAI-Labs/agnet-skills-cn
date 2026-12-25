@@ -1,8 +1,6 @@
 ---
 name: scheduled-task-config
-name_ar: "إعداد المهام المجدولة"
 name_zh: 定时任务配置
-description_ar: "تريد إعداد مهمة مثل «إرسال تقرير أسبوعي قبل نهاية العمل كل يوم جمعة» لكنك تتعثر عند Cron والمناطق الزمنية وصياغة الطلب في كل مرة؟ تنظم هذه المهارة كلماتك في مواصفات مهمة قابلة للتحقق وأمر تنفيذ مستقل جاهز للصق، مع بيان النواقص والمخاطر. عند تعديل إعداد موجود، تمس فقط الحقول التي تحددها. لا تنشئ مهامًا مجدولة أو تبدأها نيابةً عنك في Agnes."
 description: >-
   Want to set up a task such as "submit a weekly report before the end of work every Friday" but
   find yourself stuck on Cron, time zones, and what to say each time? This Skill will organize
@@ -16,11 +14,8 @@ description_zh: >-
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples_zh:
   - 帮我配置一个每周五 18:00 生成周报的定时任务，时区是 Asia/Shanghai；数据来自我提供的工作记录在线表。
-examples_ar:
-  - "أعدّ مهمة تقرير أسبوعي تعمل كل يوم جمعة في الساعة 18:00 بتوقيت Asia/Shanghai؛ وتأتي البيانات من جدول سجل العمل الذي سأقدمه."
 examples:
   - Set up a weekly report task that runs every Friday at 18:00 in Asia/Shanghai; the data comes from the work-log spreadsheet I provide.
 license: MIT

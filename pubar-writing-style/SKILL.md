@@ -1,6 +1,5 @@
 ---
 name: "pubar-writing-style"
-name_ar: "أسلوب الكتابة في PAR"
 description: >-
   Use when drafting or polishing a Public Administration Review (PAR) manuscript so it reads for scholars AND practitioners, carries strong Evidence for Practice, and fits the limits (≤ 8,000 words incl. abstract/endnotes/references; abstract ≤ 150 words). Tightens prose and format; it does not invent content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - pubar
   - style
@@ -17,14 +15,10 @@ examples:
   - Use pubar writing style for this task
   - Help me apply pubar writing style to my current project
 name_zh: "《Public Administration Review》写作风格"
-description_ar: "استخدمه عند صياغة أو صقل مخطوطة في Public Administration Review (PAR) بحيث تُقرأ للعلماء والممارسين معًا، وتحمل Evidence for Practice قويًا، وتلتزم بالحدود (≤ 8,000 كلمة بما يشمل الملخص/الحواشي الختامية/المراجع؛ الملخص ≤ 150 كلمة). يشدّ النثر والتنسيق؛ ولا يختلق المحتوى."
 description_zh: "把《Public Administration Review》（PAR）稿件写得既能被学者也能被实践者读懂，并带有力的实践启示要点、符合格式限制：正文含摘要、尾注和参考文献不超过 8000 词，摘要不超过 150 词。技能只打磨行文与格式，不编造内容。"
 examples_zh:
   - "帮我把这篇 PAR 论文改写成公共管理学者和实践者都读得懂的行文"
   - "我的《公共行政评论》稿件加上参考文献超了 8000 词，帮我精简并压缩 150 词摘要"
-examples_ar:
-  - "استخدم أسلوب الكتابة في PAR لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب الكتابة في PAR على مشروعي الحالي"
 ---
 
 # Writing Style (pubar-writing-style)

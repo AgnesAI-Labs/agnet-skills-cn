@@ -1,23 +1,17 @@
 ---
 name: azure-resource-manager-cosmosdb-dotnet
-name_ar: "إدارة Cosmos DB عبر ARM لـ .NET"
 name_zh: "Cosmos DB 管理 .NET"
-description_ar: "SDK لـ Azure Resource Manager الخاص بـ Cosmos DB في .NET. تُستخدم لعمليات مستوى الإدارة: إنشاء حسابات Cosmos DB وقواعد البيانات والحاويات وإعدادات الإنتاجية وRBAC وإدارتها عبر Azure Resource Manager. ليست لعمليات مستوى البيانات (CRUD على المستندات) — استخدم Microsoft.Azure.Cosmos لذلك. المحفزات: «Cosmos DB account»، «create Cosmos account»، «manage Cosmos resources»، «ARM Cosmos»، «CosmosDBAccountResource»، «provision Cosmos DB»."
 description: "Azure Resource Manager SDK for Cosmos DB in .NET. Use for MANAGEMENT PLANE operations: creating/managing Cosmos DB accounts, databases, containers, throughput settings, and RBAC via Azure Resource Manager. NOT for data plane operations (CRUD on documents) - use Microsoft.Azure.Cosmos for that. Triggers: \"Cosmos DB account\", \"create Cosmos account\", \"manage Cosmos resources\", \"ARM Cosmos\", \"CosmosDBAccountResource\", \"provision Cosmos DB\"."
 description_zh: "Azure Cosmos DB .NET 管理面 SDK：经 Resource Manager 创建和管理 Cosmos 账户、数据库、容器、吞吐设置与 RBAC。数据面文档操作请用 Microsoft.Azure.Cosmos。"
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 examples:
   - "Provision a Cosmos DB account in .NET"
   - "Update throughput settings on this container"
 examples_zh:
   - "在 .NET 里开通一个 Cosmos DB 账户"
   - "调整这个容器的吞吐设置"
-examples_ar:
-  - "زوّد حساب Cosmos DB في .NET"
-  - "حدّث إعدادات الإنتاجية في هذه الحاوية"
 author: Microsoft
 version: 1.0.0
 tags:

@@ -1,6 +1,5 @@
 ---
 name: cypress
-name_ar: "Cypress"
 description: >-
   Assists with end-to-end testing of web applications using Cypress. Use when
   writing E2E tests, setting up component testing, configuring CI pipelines with
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 tags:
   - cypress
   - e2e-testing
@@ -24,15 +22,11 @@ examples:
   - Use cypress for this task
   - Help me apply cypress to my current project
 name_zh: "Cypress 端到端测试"
-description_ar: "يساعد في الاختبار الشامل للتطبيقات الويب باستخدام Cypress. استخدمه عند كتابة اختبارات E2E، أو إعداد اختبار المكونات، أو تكوين خطوط CI بالتوازي، أو بناء أوامر اختبار مخصصة. كلمات التشغيل: cypress، e2e testing، end-to-end، cypress run، cy.get، integration testing، browser testing."
 description_zh: >-
   使用 Cypress 16 为 Web 应用编写端到端测试和组件测试，覆盖安装配置、测试编写、网络拦截、并行 CI 流水线和自定义命令，测试直接在浏览器中运行。
 examples_zh:
   - "给结算流程写 Cypress 端到端测试，覆盖填写地址和支付成功两种路径"
   - "配置 Cypress 并行 CI 并录制测试视频，Node 22 环境"
-examples_ar:
-  - "استخدم Cypress لهذه المهمة"
-  - "ساعدني في تطبيق Cypress على مشروعي الحالي"
 ---
 
 # Cypress

@@ -1,6 +1,5 @@
 ---
 name: "aeja-replication-package"
-name_ar: "حزمة التكرار AEJ: Applied"
 description: >-
   Use when assembling the data and code replication package for an American Economic Journal: Applied Economics (AEJ: Applied) manuscript to pass the AEA Data and Code Availability Policy and the AEA Data Editor's pre-publication reproducibility check. Builds the openICPSR deposit and README; it does not run the analysis or write the paper.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - aeja
   - replication
@@ -18,14 +16,10 @@ examples:
   - Use aeja replication package for this task
   - Help me apply aeja replication package to my current project
 name_zh: "《American Economic Journal: Applied Economics》复现包"
-description_ar: "يُستخدم عند تجميع حزمة البيانات والشيفرة لمخطوطة American Economic Journal: Applied Economics (AEJ: Applied) لاجتياز سياسة توفر البيانات والشيفرة في AEA وفحص قابلية التكرار قبل النشر لمحرر البيانات في AEA. يبني إيداع openICPSR وREADME؛ ولا ينفّذ التحليل أو يكتب الورقة."
 description_zh: "为 AEJ: Applied 稿件整理数据与代码复现包以满足 AEA 数据与代码可用性政策及 AEA 数据编辑的出版前可复现检查：搭建 openICPSR 仓库与 README，并规划受限数据的存放方式。"
 examples_zh:
   - "AEJ Applied 录用了，帮我按 AEA 数据编辑要求准备 openICPSR 复现包和 README"
   - "我的数据有保密限制，复现包里该怎么处理这部分？"
-examples_ar:
-  - "استخدم حزمة التكرار AEJ: Applied لهذه المهمة"
-  - "ساعدني في تطبيق حزمة التكرار AEJ: Applied على مشروعي الحالي"
 ---
 
 # Replication Package & AEA Data Policy (aeja-replication-package)

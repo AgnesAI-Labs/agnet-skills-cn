@@ -1,6 +1,5 @@
 ---
 name: "fse-topic-selection"
-name_ar: "اختيار موضوع ESEC/FSE"
 description: >-
   Use when deciding whether a software-engineering project belongs at ESEC/FSE or should be routed to ICSE, ASE, ISSTA, MSR, ICSME, or an SE journal (EMSE/TSE/TOSEM), and when distinguishing FSE from its sibling general-SE flagship ICSE by contribution shape, evidence maturity, and the PACMSE journal-style fit.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - fse
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use fse topic selection for this task
   - Help me apply fse topic selection to my current project
 name_zh: "ACM FSE 选题定位"
-description_ar: "استخدمه عند تقرير ما إذا كان مشروع هندسة برمجيات ينتمي إلى ESEC/FSE أم يجب توجيهه إلى ICSE أو ASE أو ISSTA أو MSR أو ICSME أو مجلة هندسة برمجيات (EMSE/TSE/TOSEM)، وعند التمييز بين FSE ونظيرها الرائد العام ICSE من حيث شكل المساهمة، ونضج الأدلة، والملاءمة لأسلوب مجلة PACMSE."
 description_zh: "判断软件工程课题该投 ESEC/FSE 还是 ICSE、ASE、ISSTA、MSR、ICSME 或 EMSE、TSE、TOSEM 等期刊，并从贡献形态、证据成熟度和 PACMSE 期刊定位区分 FSE 与 ICSE。"
 examples_zh:
   - "我这个软件工程实证研究适合投 FSE 还是 ICSE？"
   - "帮我判断这个程序分析工具论文在 ESEC/FSE 算不算在范围内"
-examples_ar:
-  - "استخدم اختيار موضوع ESEC/FSE لهذه المهمة"
-  - "ساعدني في تطبيق اختيار موضوع ESEC/FSE على مشروعي الحالي"
 ---
 
 # FSE Topic Selection

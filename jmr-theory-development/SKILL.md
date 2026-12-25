@@ -1,6 +1,5 @@
 ---
 name: "jmr-theory-development"
-name_ar: "بناء النظرية — JMR"
 description: >-
   Use when building the conceptual core of a Journal of Marketing Research (JMR) manuscript — deriving behavioral hypotheses with a testable process mechanism, or specifying the economic primitives and behavioral assumptions of a structural/econometric model. Adapts theory to JMR's two dominant genres without inflating into a managerial Journal-of-Marketing narrative.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jmr
   - theory
@@ -18,14 +16,10 @@ examples:
   - Use jmr theory development for this task
   - Help me apply jmr theory development to my current project
 name_zh: "《Journal of Marketing Research》理论构建"
-description_ar: "استخدمها عند بناء النواة المفاهيمية لمخطوطة Journal of Marketing Research (JMR) — اشتقاق فرضيات سلوكية بآلية عملية قابلة للاختبار، أو تحديد البديهيات الاقتصادية والافتراضات السلوكية لنموذج بنيوي/اقتصادي قياسي. تكيّف النظرية مع النوعين السائدين في JMR دون التضخم إلى سرد إداري بأسلوب Journal of Marketing."
 description_zh: "搭建《Journal of Marketing Research》（JMR）稿件的概念核心：为行为学路径推导带可检验过程机制的假设，或为结构/计量模型设定经济原语和行为假设，避免膨胀成偏管理导向的 Journal of Marketing 式叙事。"
 examples_zh:
   - "帮我把这个消费者行为效应背后的心理机制写成 JMR 可检验的假设"
   - "这篇 JMR 结构模型缺明确的假设和识别逻辑，帮我补出理论部分"
-examples_ar:
-  - "استخدم بناء النظرية — JMR لهذه المهمة"
-  - "ساعدني في تطبيق بناء النظرية — JMR على مشروعي الحالي"
 ---
 
 # Theory & Mechanism Development (jmr-theory-development)

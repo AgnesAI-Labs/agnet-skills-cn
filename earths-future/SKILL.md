@@ -1,6 +1,5 @@
 ---
 name: "earths-future"
-name_ar: "Earth's Future"
 description: >-
   Use when targeting Earth's Future (Earth's Future) or deciding whether an Anthropocene, Earth-system-futures, or sustainability manuscript fits this AGU open-access venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - earths
   - future
@@ -17,14 +15,10 @@ examples:
   - Use earths future for this task
   - Help me apply earths future to my current project
 name_zh: "《Earth's Future》期刊匹配"
-description_ar: "استخدمها عند استهداف Earth's Future أو تقرير ما إذا كانت مخطوطة عن الأنثروبوسين أو مستقبل نظام الأرض أو الاستدامة تناسب منصة AGU مفتوحة الوصول هذه. ترمّز ملاءمة المجلة، وتأطيرها، ومعيار الطريقة والأدلة، وأسلوبها الداخلي، وإعادة التحقق الرسمي عند التقديم، واستدلالات الرفض المكتبي."
 description_zh: "评估人类世、地球系统未来与可持续性稿件是否适合投 AGU 开放获取期刊 Earth's Future：涵盖自然科学与人类维度交叉的选题定位、方法与证据门槛、期刊格式规范，以及初审被拒的常见情形。"
 examples_zh:
   - "这篇研究气候变化下沿海城市韧性的稿子适合投 Earth's Future 吗？"
   - "按 Earth's Future 的定位检查我的地球系统情景论文，看看选题和证据够不够"
-examples_ar:
-  - "استخدم Earth's Future لهذه المهمة"
-  - "ساعدني في تطبيق Earth's Future على مشروعي الحالي"
 ---
 
 # Earth's Future (earths-future)

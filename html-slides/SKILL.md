@@ -5,17 +5,10 @@ description_zh: 用 HTML 和 reveal.js 做演示
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-description_ar: "أنشئ عروضًا تقديمية بصيغة HTML وreveal.js."
-name_ar: "شرائح HTML"
-category_name_ar: "التصميم والإبداع"
 examples_zh:
   - 把这篇文章做成 HTML 演示稿
   - 用 reveal.js 做一份分享用的幻灯片
   - 生成一个能在浏览器里翻页的演示
-examples_ar:
-  - "حوّل هذا المقال إلى شرائح HTML"
-  - "ابنِ عرضًا باستخدام reveal.js لمحادثة"
-  - "أنشئ شرائح عرض تعمل في المتصفح"
 examples:
   - Turn this article into HTML slides
   - Build a reveal.js deck for a talk

@@ -1,6 +1,5 @@
 ---
 name: traefik
-name_ar: "Traefik للوكيل العكسي"
 description: >-
   Route traffic and manage TLS with Traefik reverse proxy. Use when a user asks
   to set up a reverse proxy, route traffic to Docker containers, auto-provision
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - traefik
   - reverse-proxy
@@ -25,15 +23,11 @@ examples:
   - Use traefik for this task
   - Help me apply traefik to my current project
 name_zh: "Traefik 反向代理"
-description_ar: "توجيه حركة المرور وإدارة TLS باستخدام Traefik reverse proxy. يُستخدم عندما يطلب المستخدم إعداد reverse proxy، أو توجيه الحركة إلى حاويات Docker، أو توفير شهادات SSL تلقائيًا باستخدام Let's Encrypt، أو إعداد موازنة الحمل، أو تهيئة HTTPS لخدمات متعددة، أو استخدام بديل حديث لـ nginx مع Docker، أو إعداد توجيه قائم على المسار أو المضيف، أو إضافة وسيط (تحديد المعدل، مصادقة، ترويسات)، أو إدارة الدخول للتطبيقات المحوّاة."
 description_zh: >-
   使用 Traefik 反向代理路由流量并管理 TLS，支持从 Docker 标签自动发现服务、通过 Let's Encrypt 自动签发证书、按路径或域名路由、负载均衡以及限流和鉴权等中间件，适合容器化环境的入口管理。
 examples_zh:
   - "用 Traefik 给同一台服务器上的 4 个 Docker 服务自动配置 HTTPS 路由"
   - "在 Traefik 里配置按路径的路由和限流中间件，并设置健康检查负载均衡"
-examples_ar:
-  - "استخدم Traefik للوكيل العكسي لهذه المهمة"
-  - "ساعدني في تطبيق Traefik للوكيل العكسي على مشروعي الحالي"
 ---
 
 # Traefik

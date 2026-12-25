@@ -1,23 +1,17 @@
 ---
 name: fsharp-testing
-name_ar: "اختبار F#"
 name_zh: "F# 测试模式"
-description_ar: "أطر اختبار F#، والاختبار القائم على الخصائص، والمناهج الوظيفية."
 description: "F#テストフレームワーク、プロパティベーステスト、および関数型アプローチ。"
 description_zh: "F# 应用测试模式：xUnit、FsUnit、Unquote、FsCheck 与属性测试等函数式测试方法。给 F# 代码写测试时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Write property-based tests with FsCheck"
   - "Set up xUnit for our F# project"
 examples_zh:
   - "用 FsCheck 写属性测试"
   - "给我们的 F# 项目配上 xUnit"
-examples_ar:
-  - "اكتب اختبارات قائمة على الخصائص باستخدام FsCheck"
-  - "أعدّ xUnit لمشروع F# الخاص بنا"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

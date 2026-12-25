@@ -1,6 +1,5 @@
 ---
 name: "earth-system-science-data"
-name_ar: "Earth System Science Data"
 description: >-
   Use when targeting Earth System Science Data (ESSD) or deciding whether an earth-system dataset fits this venue. Encodes the journal's data-paper fit, the open-deposition-with-DOI requirement, quality and reuse-documentation bar, Copernicus house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - earth
   - system
@@ -19,14 +17,10 @@ examples:
   - Use earth system science data for this task
   - Help me apply earth system science data to my current project
 name_zh: "《Earth System Science Data》期刊匹配"
-description_ar: "استخدمها عند استهداف Earth System Science Data (ESSD) أو تقرير ما إذا كانت مجموعة بيانات لنظام الأرض تناسب هذه المنصة. ترمّز ملاءمة المجلة لأوراق البيانات، ومتطلب الإيداع المفتوح بمعرّف DOI، ومعيار الجودة وتوثيق إعادة الاستخدام، وأسلوب Copernicus الداخلي، وإعادة التحقق الرسمي عند التقديم، واستدلالات الرفض المكتبي."
 description_zh: "判断地球系统数据集是否适合投 Earth System Science Data（ESSD）：强调数据论文定位、带 DOI 的开放存储、质量控制和可复用文档、Copernicus 格式规范，并给出投稿前核对与拒稿风险提示。"
 examples_zh:
   - "我有一个带质量控制的全球土壤湿度数据集，适合写成 ESSD 数据论文吗？"
   - "按 Earth System Science Data 的要求检查这篇数据论文：开放存储 DOI 和复用说明是否齐全？"
-examples_ar:
-  - "استخدم Earth System Science Data لهذه المهمة"
-  - "ساعدني في تطبيق Earth System Science Data على مشروعي الحالي"
 ---
 
 # Earth System Science Data (earth-system-science-data)

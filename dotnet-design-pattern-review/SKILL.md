@@ -1,23 +1,17 @@
 ---
 name: dotnet-design-pattern-review
-name_ar: "مراجعة أنماط تصميم .NET"
 name_zh: "C# 设计模式评审"
-description_ar: "راجع كود C#/.NET من حيث تنفيذ أنماط التصميم واقترح تحسينات."
 description: "Review the C#/.NET code for design pattern implementation and suggest improvements."
 description_zh: "评审 C#/.NET 代码的设计模式实现并给出改进建议（只评审不改代码），关注命令、策略等模式的正确使用。想知道代码设计模式用得对不对时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 examples:
   - "Review the design patterns in this module"
   - "Is this a proper strategy implementation?"
 examples_zh:
   - "评审一下这个模块的设计模式"
   - "这个策略模式的实现对吗？"
-examples_ar:
-  - "راجع أنماط التصميم في هذه الوحدة"
-  - "هل هذا تنفيذ صحيح لنمط strategy؟"
 author: GitHub
 version: 1.0.0
 tags:

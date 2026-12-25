@@ -1,6 +1,5 @@
 ---
 name: compliance-readiness
-name_ar: "جاهزية الامتثال"
 description: >-
   Use for /compliance-os:compliance-readiness, or before adding a framework or
   planning the annual audit calendar.
@@ -10,7 +9,6 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - compliance
   - readiness
@@ -18,15 +16,11 @@ examples:
   - Use compliance readiness for this task
   - Help me apply compliance readiness to my current project
 name_zh: "合规就绪度评估"
-description_ar: "استخدمه لـ /compliance-os:compliance-readiness، أو قبل إضافة إطار أو تخطيط تقويم التدقيق السنوي."
 description_zh: >-
   在引入新合规框架或规划年度审计日历前，用六个问题压力测试现有合规项目，评估框架范围、跨框架重叠和证据复用效率。
 examples_zh:
   - "我们打算明年新增 HIPAA 合规，帮我评估现在的合规项目准备度"
   - "帮我规划年度审计日历，并检查审计员独立性是否满足要求"
-examples_ar:
-  - "استخدم جاهزية الامتثال لهذه المهمة"
-  - "ساعدني في تطبيق جاهزية الامتثال على مشروعي الحالي"
 ---
 
 # /compliance-os:compliance-readiness — Compliance Officer Forcing Questions

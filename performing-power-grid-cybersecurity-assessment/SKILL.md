@@ -1,6 +1,5 @@
 ---
 name: "performing-power-grid-cybersecurity-assessment"
-name_ar: "تقييم أمن الشبكة الكهربائية"
 description: >-
   Conduct cybersecurity assessments of power grid infrastructure spanning generation, transmission substations, distribution, and EMS control centers, covering NERC CIP compliance verification, IEC 61850 (GOOSE/MMS) substation protocol analysis, and synchrophasor (PMU) network security against threats like Industroyer/CrashOverride. Use for periodic NERC CIP assessments, substation automation or EMS/SCADA security reviews, or regional entity compliance audits; not for non-BES systems or generic OT assessments without power grid specifics.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - power
   - grid
@@ -19,14 +17,10 @@ examples:
   - Use performing power grid cybersecurity assessment for this task
   - Help me apply performing power grid cybersecurity assessment to my current project
 name_zh: "电网网络安全评估"
-description_ar: "أجرِ تقييمات أمن سيبراني لبنية الشبكة الكهربائية التي تشمل التوليد ومحطات النقل الفرعية والتوزيع ومراكز تحكم EMS، بما يغطي التحقق من امتثال NERC CIP وتحليل بروتوكولات محطات IEC 61850 (GOOSE/MMS) وأمن شبكة synchrophasor (PMU) ضد تهديدات مثل Industroyer/CrashOverride. استخدمه لتقييمات NERC CIP الدورية، أو مراجعات أمن أتمتة المحطات الفرعية أو EMS/SCADA، أو تدقيقات امتثال الكيانات الإقليمية؛ لا للأنظمة غير BES أو تقييمات OT العامة دون خصوصيات الشبكة الكهربائية."
 description_zh: "面向发电、输电变电站、配电和 EMS 控制中心的电网网络安全评估，覆盖 NERC CIP 合规核查、IEC 61850（GOOSE/MMS）变电站协议分析和 PMU 同步相量网络防护，防范 Industroyer 等威胁。"
 examples_zh:
   - "按 NERC CIP 要求评估这个变电站的 IEC 61850 GOOSE 和 MMS 通信安全"
   - "检查 EMS 控制中心和 PMU 同步相量网络的网络安全措施"
-examples_ar:
-  - "استخدم تقييم أمن الشبكة الكهربائية لهذه المهمة"
-  - "ساعدني في تطبيق تقييم أمن الشبكة الكهربائية على مشروعي الحالي"
 ---
 
 # Performing Power Grid Cybersecurity Assessment

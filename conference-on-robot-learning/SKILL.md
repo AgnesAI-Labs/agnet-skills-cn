@@ -1,6 +1,5 @@
 ---
 name: "conference-on-robot-learning"
-name_ar: "مؤتمر تعلم الروبوتات (CoRL)"
 description: >-
   Use when targeting Conference on Robot Learning (CoRL) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for robot learning.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - conference
   - robot
@@ -18,14 +16,10 @@ examples:
   - Use conference on robot learning for this task
   - Help me apply conference on robot learning to my current project
 name_zh: "CoRL 会议匹配"
-description_ar: "استخدمه عند استهداف Conference on Robot Learning (CoRL) أو تقرير ما إذا كانت مخطوطة علوم حاسوب تناسب هذه المنصة. يشفّر ملاءمة المؤتمر والتأطير ومعيار الأدلة وفحوصات دورة التقديم وموقف الرد ومخاطر الرفض المكتبي لتعلم الروبوتات."
 description_zh: "判断机器人学习、模仿学习、强化学习、灵巧操作、sim-to-real 或具身基础模型论文是否适合投 Conference on Robot Learning（CoRL），强调学习对鲁棒具身行为的贡献而非只展示仿真奖励曲线；覆盖契合度、证据门槛与桌拒风险。"
 examples_zh:
   - "我做的灵巧操作策略学习论文适合投 CoRL 吗？"
   - "帮我判断这篇 sim-to-real 工作该投 CoRL、ICRA 还是 RSS"
-examples_ar:
-  - "استخدم مؤتمر تعلم الروبوتات (CoRL) لهذه المهمة"
-  - "ساعدني في تطبيق مؤتمر تعلم الروبوتات (CoRL) على مشروعي الحالي"
 ---
 
 # Conference on Robot Learning (CoRL)

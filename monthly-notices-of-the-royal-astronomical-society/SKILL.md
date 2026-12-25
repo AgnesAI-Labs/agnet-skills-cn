@@ -1,6 +1,5 @@
 ---
 name: "monthly-notices-of-the-royal-astronomical-society"
-name_ar: "Monthly Notices of the Royal Astronomical Society"
 description: >-
   Use when targeting Monthly Notices of the Royal Astronomical Society (MNRAS) or deciding whether an astronomy manuscript fits this RAS/OUP venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - monthly
   - notices
@@ -20,14 +18,10 @@ examples:
   - Use monthly notices of the royal astronomical society for this task
   - Help me apply monthly notices of the royal astronomical society to my current project
 name_zh: "《Monthly Notices of the Royal Astronomical Society》期刊匹配"
-description_ar: "استخدمه عند استهداف Monthly Notices of the Royal Astronomical Society (MNRAS) أو تقرير ما إذا كانت مخطوطة فلكية تناسب هذه المنصة من RAS/OUP. يشفّر ملاءمة المجلة، والتأطير، ومعيار المنهج والأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، وقواعد الرفض المكتبي."
 description_zh: "判断天文学稿件是否适合投牛津大学出版社代表皇家天文学会出版的 Monthly Notices of the Royal Astronomical Society（MNRAS）：该刊是覆盖观测、理论与计算的全领域档案型期刊，看重完整性、方法严谨性和误差刻画，而非叙事新颖性。"
 examples_zh:
   - "我这篇星系巡天观测论文投 MNRAS 还是 ApJ 更合适？"
   - "MNRAS 看重误差分析的完整性，帮我检查这篇天体物理计算的方法和不确定度描述够不够完整"
-examples_ar:
-  - "استخدم Monthly Notices of the Royal Astronomical Society لهذه المهمة"
-  - "ساعدني في تطبيق Monthly Notices of the Royal Astronomical Society على مشروعي الحالي"
 ---
 
 # Monthly Notices of the Royal Astronomical Society (monthly-notices-of-the-royal-astronomical-society)

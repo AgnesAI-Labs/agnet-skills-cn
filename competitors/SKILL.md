@@ -1,23 +1,17 @@
 ---
 name: competitors
-name_ar: "صفحات المنافسين"
 name_zh: "对比页制作"
-description_ar: "عندما يريد المستخدم إنشاء أو تدقيق صفحات المقارنة والبدائل («X مقابل Y»، «بديل X»، «أفضل بدائل X»)، أو يسأل عما يجوز أن تقوله صفحة عامة عن منافس: تنسيقات الصفحات، والادعاءات العادلة، والصفحات القديمة. لبحث المنافسين، انظر competitor-profiling. لبطاقات المعركة الداخلية، انظر sales-enablement."
 description: "When the user wants to create or audit comparison and alternative pages ('X vs Y', 'X alternative', 'best X alternatives'), or asks what a public page may say about a competitor: page formats, fair claims, and outdated pages. For researching competitors, see competitor-profiling. For internal battle cards, see sales-enablement."
 description_zh: "创建或审计对比页与替代方案页（X vs Y、X alternative、best X alternatives）：页面格式、公平宣称与过期页面处理。想做竞争性搜索词排名的落地页时使用。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 examples:
   - "Write an X vs Y comparison page"
   - "Audit our alternative pages for stale claims"
 examples_zh:
   - "写一个 X vs Y 的对比页"
   - "检查我们的替代方案页有没有过时宣称"
-examples_ar:
-  - "اكتب صفحة مقارنة X مقابل Y"
-  - "دقّق صفحات البدائل لدينا بحثاً عن ادعاءات قديمة"
 author: Corey Haines
 version: 2.3.3
 tags:

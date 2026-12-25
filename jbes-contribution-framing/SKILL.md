@@ -1,6 +1,5 @@
 ---
 name: "jbes-contribution-framing"
-name_ar: "صياغة المساهمة — JBES"
 description: >-
   Use when sharpening the core methodological contribution of a Journal of Business & Economic Statistics (JBES) paper into one legible claim that pairs novelty with empirical relevance. Frames the contribution; it does not develop the theory or run the analysis.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jbes
   - contribution
@@ -18,14 +16,10 @@ examples:
   - Use jbes contribution framing for this task
   - Help me apply jbes contribution framing to my current project
 name_zh: "《Journal of Business & Economic Statistics》贡献凝练"
-description_ar: "استخدمها عند صقل المساهمة المنهجية الأساسية لورقة في Journal of Business & Economic Statistics (JBES) إلى ادعاء واحد واضح يجمع بين الجِدّة والأهمية التجريبية. تؤطّر المساهمة؛ ولا تطوّر النظرية ولا تجري التحليل."
 description_zh: "将《Journal of Business & Economic Statistics》（JBES）方法论文的核心方法贡献收拢成一个兼顾新颖性与实证相关性的明确声明，让处理编辑一眼抓住。"
 examples_zh:
   - "我的 JBES 论文贡献点列了一堆，帮我收拢成一句编辑能抓住的核心贡献"
   - "审稿人不确定这篇是方法论文还是应用论文，帮我明确 JBES 贡献表述"
-examples_ar:
-  - "استخدم صياغة المساهمة — JBES لهذه المهمة"
-  - "ساعدني في تطبيق صياغة المساهمة — JBES على مشروعي الحالي"
 ---
 
 # Contribution Framing (jbes-contribution-framing)

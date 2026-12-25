@@ -1,6 +1,5 @@
 ---
 name: "jpube-tables-figures"
-name_ar: "الجداول والأشكال في JPubE"
 description: >-
   Use when designing the exhibits for a Journal of Public Economics (JPubE) manuscript — bunching density plots, event-study and RD/RKD graphs, incidence and distributional figures, and self-contained tables. Makes the public-finance design visible; it does not run the analysis (use jpube-data-analysis).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jpube
   - tables
@@ -18,14 +16,10 @@ examples:
   - Use jpube tables figures for this task
   - Help me apply jpube tables figures to my current project
 name_zh: "《Journal of Public Economics》图表制作"
-description_ar: "استخدم هذه المهارة عند تصميم العروض لمخطوطة مجلة الاقتصاد العام (JPubE) — مخططات كثافة التكتّل، ورسوم دراسة الأحداث وRD/RKD، وأشكال العبء والتوزيع، وجداول مكتفية بذاتها. تجعل تصميم المالية العامة مرئياً؛ ولا تجري التحليل (استخدم jpube-data-analysis)."
 description_zh: "设计 JPubE 稿件图表，让公共财政识别一眼可见：聚束密度图、事件研究与 RD/RKD 图、税负归宿与分布图，以及可独立读懂的表格。负责呈现识别设计，不负责跑分析。"
 examples_zh:
   - "帮我把 JPubE 论文的税制折点聚束结果画成清晰的密度图"
   - "我的 JPubE 回归表太密，帮我重做成突出识别变化的图表"
-examples_ar:
-  - "استخدم الجداول والأشكال في JPubE لهذه المهمة"
-  - "ساعدني في تطبيق الجداول والأشكال في JPubE على مشروعي الحالي"
 ---
 
 # Tables & Figures (jpube-tables-figures)

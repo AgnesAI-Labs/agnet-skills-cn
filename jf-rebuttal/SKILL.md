@@ -1,6 +1,5 @@
 ---
 name: "jf-rebuttal"
-name_ar: "الرد على المحكمين — JF"
 description: >-
   Use when drafting the response to a The Journal of Finance (JF) revise-and-resubmit (or addressing a reject-with-comments). Structures the response letter and revision plan after the manuscript is revised.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jf
   - rebuttal
@@ -17,14 +15,10 @@ examples:
   - Use jf rebuttal for this task
   - Help me apply jf rebuttal to my current project
 name_zh: "《The Journal of Finance》审稿回复"
-description_ar: "استخدمها عند صياغة الرد على مراجعة وإعادة تقديم في The Journal of Finance (JF) (أو معالجة رفض مع تعليقات). تنظم خطاب الرد وخطة المراجعة بعد مراجعة المخطوطة."
 description_zh: "收到《The Journal of Finance》（JF）的修回（R&R）邀请后，起草给处理编辑和审稿人的回复信与修订计划，把每条意见对应到具体改动。针对该刊约 5% 的录用率和高比例直接拒稿，强调以编辑信而非某位审稿人的意见来确定修订优先级。"
 examples_zh:
   - "刚收到 JF 的 R&R，帮我按编辑信的意见排一份修订计划和逐条回复信框架"
   - "JF 审稿人要求补一组流动性检验，回复信里该怎么说明改动位置？"
-examples_ar:
-  - "استخدم الرد على المحكمين — JF لهذه المهمة"
-  - "ساعدني في تطبيق الرد على المحكمين — JF على مشروعي الحالي"
 ---
 
 # Rebuttal & Response Letter (jf-rebuttal)

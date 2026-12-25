@@ -1,6 +1,5 @@
 ---
 name: "jpam-submission"
-name_ar: "التقديم في JPAM"
 description: >-
   Use when running the final pre-submission preflight for the Journal of Policy Analysis and Management (JPAM) via Wiley Research Exchange — article-type selection, anonymized preparation, the APPAM membership-or-fee requirement, abstract/format, ORCID, data-availability statement, and declarations. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jpam
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use jpam submission for this task
   - Help me apply jpam submission to my current project
 name_zh: "《Journal of Policy Analysis and Management》投稿检查"
-description_ar: "استخدم هذه المهارة عند إجراء الفحص النهائي قبل التقديم لـ Journal of Policy Analysis and Management (JPAM) عبر Wiley Research Exchange — اختيار نوع المقال، وإعداد النسخة المجهولة، وشرط عضوية APPAM أو الرسوم، والملخص/التنسيق، وORCID، وبيان توفر البيانات، والإقرارات. فحوصات نهائية؛ ولا تكتب المحتوى."
 description_zh: "通过 Wiley Research Exchange 提交 JPAM 稿件前的最终检查：文章类型选择、匿名化处理、APPAM 会员或投稿费要求、摘要格式、ORCID、数据可用性声明和各项声明，只做核查不改内容。"
 examples_zh:
   - "明天要交 JPAM，帮我最后检查匿名化和 APPAM 会员要求"
   - "通过 Wiley Research Exchange 提交 JPAM 前核对摘要、ORCID 和数据声明"
-examples_ar:
-  - "استخدم التقديم في JPAM لهذه المهمة"
-  - "ساعدني في تطبيق التقديم في JPAM على مشروعي الحالي"
 ---
 
 # Submission Preflight (jpam-submission)

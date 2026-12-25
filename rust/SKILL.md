@@ -1,6 +1,5 @@
 ---
 name: rust
-name_ar: "Rust"
 description: >-
   Rust is a compiled, memory-safe systems programming language whose toolchain
   (rustup, rustc, Cargo, Clippy, rustfmt) builds, tests, lints and packages
@@ -17,7 +16,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - rust
   - cargo
@@ -28,15 +26,11 @@ examples:
   - Use rust for this task
   - Help me apply rust to my current project
 name_zh: "Rust 开发与工具链"
-description_ar: "Rust لغة برمجة أنظمة مُترجمة وآمنة للذاكرة، تبني سلسلة أدواتها (rustup، rustc، Cargo، Clippy، rustfmt) الكود وتختبره وتفحصه وتحزمه. استخدم هذه المهارة لتثبيت سلسلة أدوات Rust أو تثبيت إصدارها، أو بدء crate أو مساحة عمل Cargo متعددة الـcrates، أو إضافة تبعيات، أو إصلاح أخطاء مدقق الاقتراض، أو تصميم معالجة الأخطاء بـ Result، أو تقييد CI على clippy وfmt، أو الترحيل إلى إصدار 2024، أو إصدار ثنائي محسّن. المحفزات: «إعداد Rust»، «cargo new»، «cargo workspace»، «أصلح خطأ مدقق الاقتراض هذا»، «تحذيرات clippy»، «الترحيل إلى الإصدار 2024»، «تثبيت إصدار Rust»، «بناء CLI بـ Rust»."
 description_zh: >-
   介绍 Rust 语言及其工具链（rustup、rustc、Cargo、Clippy、rustfmt），涵盖安装与版本固定、crate 与 workspace 管理、借用检查器报错修复、错误处理、CI 检查以及迁移到 2024 edition。
 examples_zh:
   - "用 cargo 新建一个多 crate 的 Rust workspace 并配置 CI 检查"
   - "帮我修复这个 borrow of moved value 的借用检查错误"
-examples_ar:
-  - "استخدم Rust لهذه المهمة"
-  - "ساعدني في تطبيق Rust على مشروعي الحالي"
 ---
 
 # Rust — Memory-Safe Systems Language and Cargo Toolchain

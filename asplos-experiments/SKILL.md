@@ -1,6 +1,5 @@
 ---
 name: "asplos-experiments"
-name_ar: "تجارب ASPLOS"
 description: >-
   Use when designing or auditing the evaluation of an ASPLOS paper — choosing among real silicon, FPGA prototypes, and simulators with cycle-accuracy caveats stated, selecting workload suites and baselines that hold up across three communities, attributing wins via ablation, and reporting energy, area, and overhead honestly.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - asplos
   - experiments
@@ -17,14 +15,10 @@ examples:
   - Use asplos experiments for this task
   - Help me apply asplos experiments to my current project
 name_zh: "ASPLOS 实验设计"
-description_ar: "يُستخدم عند تصميم أو تدقيق تقييم ورقة ASPLOS — الاختيار بين السيليكون الحقيقي ونماذج FPGA والمحاكيات مع ذكر تحفظات دقة الدورات، واختيار أجنحة أحمال العمل وخطوط الأساس التي تصمد عبر ثلاثة مجتمعات، ونسبة المكاسب عبر الإزالة، والإبلاغ عن الطاقة والمساحة والتكلفة بصدق."
 description_zh: "设计或审查 ASPLOS 论文的评估：在真实芯片、FPGA 原型和周期级模拟器之间按误差模型取舍并说明局限，选择跨体系结构、系统和编程语言三个社区都站得住的工作负载与基线，通过消融归因收益，并如实报告能耗、面积和开销。"
 examples_zh:
   - "审稿人说我的 ASPLOS 模拟器实验没说明误差，帮我补充实验平台选择和局限说明"
   - "帮我把 ASPLOS 的消融实验和能耗面积开销报告设计得更完整"
-examples_ar:
-  - "استخدم تجارب ASPLOS لهذه المهمة"
-  - "ساعدني في تطبيق تجارب ASPLOS على مشروعي الحالي"
 ---
 
 # ASPLOS Experiments

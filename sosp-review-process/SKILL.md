@@ -1,6 +1,5 @@
 ---
 name: "sosp-review-process"
-name_ar: "عملية المراجعة في SOSP"
 description: >-
   Use when reasoning about how a SOSP submission is evaluated — double-blind HotCRP reviewing, staged review rounds, PC-chair-audited conflicts, the pre-PC-meeting author response, the single-track PC meeting where every decision is argued live, notification, and shepherded acceptance outcomes.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - sosp
   - review
@@ -18,14 +16,10 @@ examples:
   - Use sosp review process for this task
   - Help me apply sosp review process to my current project
 name_zh: "ACM SOSP 审稿流程"
-description_ar: "استخدمه عند التفكير في كيفية تقييم تقديم SOSP — مراجعة HotCRP مزدوجة الإخفاء، وجولات مراجعة متدرجة، وتعارضات يدقّقها رئيس PC، ورد المؤلفين قبل اجتماع PC، واجتماع PC أحادي المسار الذي يُناقش فيه كل قرار مباشرة، والإشعار، ونتائج القبول بإشراف shepherd."
 description_zh: "理解 SOSP 的评审过程：HotCRP 双盲审稿、分阶段评审轮次、程序主席核查利益冲突、会前作者答复、单轨程序委员会会议上逐项辩论决定、录用通知以及带 shepherd 的录用结果。"
 examples_zh:
   - "帮我了解 SOSP 从四月投稿到七月通知之间的评审阶段"
   - "SOSP 的单轨 PC 会议怎么讨论论文，我该怎么配合作者答复"
-examples_ar:
-  - "استخدم عملية المراجعة في SOSP لهذه المهمة"
-  - "ساعدني في تطبيق عملية المراجعة في SOSP على مشروعي الحالي"
 ---
 
 # SOSP Review Process

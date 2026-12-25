@@ -1,6 +1,5 @@
 ---
 name: "jde-identification-strategy"
-name_ar: "استراتيجية التحديد — JDE"
 description: >-
   Use when the causal identification strategy is the bottleneck for a Journal of Development Economics (JDE) manuscript — RCT/field experiment, DID, IV, RDD in low- and middle-income settings. Stress-tests the design against development-economics empirical norms before tables are drafted.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jde
   - identification
@@ -18,14 +16,10 @@ examples:
   - Use jde identification strategy for this task
   - Help me apply jde identification strategy to my current project
 name_zh: "《Journal of Development Economics》识别策略"
-description_ar: "استخدمها عندما تكون استراتيجية التحديد السببي هي العقبة لمخطوطة Journal of Development Economics (JDE) — RCT/تجربة ميدانية، أو DID، أو IV، أو RDD في بيئات الدخل المنخفض والمتوسط. تختبر التصميم مقابل المعايير التجريبية لاقتصاديات التنمية قبل صياغة الجداول."
 description_zh: "当因果识别成为投 Journal of Development Economics 的瓶颈时，针对中低收入情境下的 RCT 与田野实验、DID、IV、RDD 等设计，按发展经济学实证规范做压力测试，在制表前把识别问题处理干净。"
 examples_zh:
   - "我的 DID 用了交错时间的双向固定效应，按 Journal of Development Economics 的要求该怎么换现代估计量？"
   - "这个 RDD 的断点带宽和排他性约束够不够 JDE 的标准，帮我做一次识别压力测试"
-examples_ar:
-  - "استخدم استراتيجية التحديد — JDE لهذه المهمة"
-  - "ساعدني في تطبيق استراتيجية التحديد — JDE على مشروعي الحالي"
 ---
 
 # Identification Strategy (jde-identification-strategy)

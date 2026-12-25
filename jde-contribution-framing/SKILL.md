@@ -1,6 +1,5 @@
 ---
 name: "jde-contribution-framing"
-name_ar: "صياغة المساهمة — JDE"
 description: >-
   Use when sharpening the development-economics takeaway of a Journal of Development Economics (JDE) manuscript — the explicit "what this teaches about development" claim that an editor and referees can restate in one sentence. Frames the contribution; it is not a writing-polish pass.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jde
   - contribution
@@ -18,14 +16,10 @@ examples:
   - Use jde contribution framing for this task
   - Help me apply jde contribution framing to my current project
 name_zh: "《Journal of Development Economics》贡献凝练"
-description_ar: "استخدمها عند صقل الخلاصة التنموية لمخطوطة Journal of Development Economics (JDE) — ادعاء «ما الذي يعلّمه هذا عن التنمية» الصريح الذي يمكن للمحرر والمحكمين إعادة صياغته في جملة واحدة. تؤطّر المساهمة؛ وليست مرحلة صقل كتابي."
 description_zh: "提炼 Journal of Development Economics 稿件的发展经济学启示，让编辑和审稿人能用一句话复述这项研究对贫困、增长或政策意味着什么，而不是只读到一个发展中国家的结果。"
 examples_zh:
   - "我的结果只讲了系数，帮我按 Journal of Development Economics 的标准提炼一句发展经济学启示"
   - "审稿人说这读起来像某个发展中国家的个案，帮我重写 JDE 论文的贡献陈述"
-examples_ar:
-  - "استخدم صياغة المساهمة — JDE لهذه المهمة"
-  - "ساعدني في تطبيق صياغة المساهمة — JDE على مشروعي الحالي"
 ---
 
 # Contribution Framing (jde-contribution-framing)

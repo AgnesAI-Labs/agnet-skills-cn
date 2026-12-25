@@ -1,6 +1,5 @@
 ---
 name: "analyzing-linux-audit-logs-for-intrusion"
-name_ar: "تحليل سجلات تدقيق Linux للاختراق"
 description: >-
   'Uses the Linux Audit framework (auditd) with ausearch and aureport utilities to detect intrusion attempts, unauthorized access, privilege escalation, and suspicious system activity. Covers audit rule configuration, log querying, timeline reconstruction, and integration with SIEM platforms. Activates for requests involving auditd analysis, Linux audit log investigation, ausearch queries, aureport summaries, or host-based intrusion detection on Linux. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - linux
   - audit
@@ -19,14 +17,10 @@ examples:
   - Use analyzing linux audit logs for intrusion for this task
   - Help me apply analyzing linux audit logs for intrusion to my current project
 name_zh: "Linux auditd 入侵日志分析"
-description_ar: "يستخدم إطار Linux Audit (auditd) مع أداتي ausearch وaureport لاكتشاف محاولات الاختراق والوصول غير المصرح به ورفع الصلاحيات والنشاط النظامي المشبوه. يغطي تهيئة قواعد التدقيق والاستعلام في السجلات وإعادة بناء الخط الزمني والتكامل مع منصات SIEM. يُفعَّل مع الطلبات المتعلقة بتحليل auditd أو التحقيق في سجلات تدقيق Linux أو استعلامات ausearch أو ملخصات aureport أو كشف الاختراق المعتمد على المضيف في Linux."
 description_zh: "使用 Linux Audit 框架（auditd）配合 ausearch 与 aureport 检测入侵尝试、未授权访问、权限提升和可疑系统活动，涵盖审计规则配置、日志查询、时间线重建以及与 SIEM 平台的集成。"
 examples_zh:
   - "用 ausearch 查这台 Linux 主机最近有没有提权和异常文件访问"
   - "帮我配置 auditd 规则监控 /etc/passwd 改动，并生成时间线报告"
-examples_ar:
-  - "استخدم تحليل سجلات تدقيق Linux للاختراق لهذه المهمة"
-  - "ساعدني في تطبيق تحليل سجلات تدقيق Linux للاختراق على مشروعي الحالي"
 ---
 
 # Analyzing Linux Audit Logs for Intrusion

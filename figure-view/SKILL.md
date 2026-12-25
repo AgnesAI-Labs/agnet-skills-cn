@@ -1,6 +1,5 @@
 ---
 name: figure-view
-name_ar: "عرض الأشكال والرسوم"
 description: >-
   Use when an agent produces or hands over a diagram, chart, screenshot or other
   image file: render HTML, SVG, PNG, JPG, GIF or WebP figures to a PNG the agent
@@ -16,7 +15,6 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - figure
   - view
@@ -24,15 +22,11 @@ examples:
   - Use figure view for this task
   - Help me apply figure view to my current project
 name_zh: "图表渲染与预览"
-description_ar: "يُستخدم عندما ينتج الوكيل أو يسلّم مخططًا أو رسمًا بيانيًا أو لقطة شاشة أو أي ملف صورة آخر: يعرض أشكال HTML أو SVG أو PNG أو JPG أو GIF أو WebP كصورة PNG يمكن للوكيل معاينتها قبل ادعاء صحة الشكل، ويسلّم الأشكال كروابط file:// مع عناصر تحكم بتكبير المتصفح بدلًا من معاينات مضمّنة غير قابلة للتكبير، ويعرضها مكبّرة في الطرفية مع التكبير والتحريك والملاءمة. سكربتات بالمكتبة القياسية مع Chrome أو Chromium أو Edge المحلي؛ يعمل العارض في طرفيات Kitty الرسومية (kitty، Ghostty، WezTerm، Konsole، herdr). ليس لتصميم الشكل نفسه."
 description_zh: >-
   把 HTML、SVG、PNG、JPG、GIF、WebP 等图表渲染成 PNG 让智能体先自检再交付，支持用带浏览器缩放控制的 file:// 链接输出，以及在 Kitty 图形终端中放大、平移和适配查看。
 examples_zh:
   - "把我生成的这张架构图渲染成 PNG，确认排版没问题再交给我"
   - "在终端里把这个 SVG 图表放大显示，我要看看坐标轴标签有没有重叠"
-examples_ar:
-  - "استخدم عرض الأشكال والرسوم لهذه المهمة"
-  - "ساعدني في تطبيق عرض الأشكال والرسوم على مشروعي الحالي"
 ---
 
 # Figure View

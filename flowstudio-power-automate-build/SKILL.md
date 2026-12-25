@@ -1,23 +1,17 @@
 ---
 name: flowstudio-power-automate-build
-name_ar: "بناء تدفقات Power Automate"
 name_zh: "Power Automate 构建"
-description_ar: "بناء تدفقات Power Automate السحابية وتهيئتها ونشرها باستخدام خادم FlowStudio MCP. يبني وكيلك تعريفات التدفقات ويربط الاتصالات وينشر ويختبر — كل ذلك عبر MCP دون فتح البوابة. حمّل هذه المهارة عند الطلب لـ: إنشاء تدفق، بناء تدفق جديد، نشر تعريف تدفق، تهيئة سير عمل Power Automate، إنشاء JSON للتدفق، تحديث إجراءات تدفق قائم، ترقيع تعريف تدفق، إضافة إجراءات إلى تدفق، ربط الاتصالات، أو إنشاء تعريف سير عمل من الصفر. يتطلب اشتراك FlowStudio MCP — انظر https://mcp.flowstudio.app"
 description: "Build, scaffold, and deploy Power Automate cloud flows using the FlowStudio MCP server. Your agent constructs flow definitions, wires connections, deploys, and tests — all via MCP without opening the portal. Load this skill when asked to: create a flow, build a new flow, deploy a flow definition, scaffold a Power Automate workflow, construct a flow JSON, update an existing flow's actions, patch a flow definition, add actions to a flow, wire up connections, or generate a workflow definition from scratch. Requires a FlowStudio MCP subscription — see https://mcp.flowstudio.app"
 description_zh: "用 FlowStudio MCP 构建、脚手架化并部署 Power Automate 云端流：构造流定义、接连接、部署与测试，全程无需打开门户。建流或改流动作时使用。需要订阅。"
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 examples:
   - "Scaffold a new Power Automate flow"
   - "Add an approval action to this flow"
 examples_zh:
   - "搭一个新的云端流"
   - "给这条流加一个审批动作"
-examples_ar:
-  - "هيّئ تدفق Power Automate جديدًا"
-  - "أضف إجراء موافقة إلى هذا التدفق"
 author: GitHub
 version: 1.0.0
 tags:

@@ -1,23 +1,17 @@
 ---
 name: node-connect
-name_ar: "اتصال العقد"
 name_zh: "节点连接诊断"
-description_ar: "شخّص أعطال اتصال عقدة المتصفح أو Android/iOS/macOS الأصلية في OpenClaw Control UI عبر حالات المسار والمصادقة والاقتران وQR/رمز الإعداد وإعادة الاتصال."
 description: Diagnose OpenClaw Control UI browser and native Android, iOS, or macOS node connection failures across route, auth, pairing, QR/setup-code, and reconnect states.
 description_zh: "诊断 OpenClaw Control UI 浏览器端与原生 Android/iOS/macOS 节点的连接失败：按路由、认证、配对、二维码/设置码与重连各状态逐一排查，修复后证明该客户端的新连接可用。节点连不上时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 examples:
   - "My Mac node won't connect to the gateway"
   - "Fix the pairing flow on this Android device"
 examples_zh:
   - "我的 Mac 节点连不上 Gateway"
   - "修一下这台 Android 设备的配对流程"
-examples_ar:
-  - "عقدة Mac لدي لا تتصل بالبوابة"
-  - "أصلح تدفق الاقتران على جهاز Android هذا"
 author: OpenClaw
 version: 1.0.0
 tags:

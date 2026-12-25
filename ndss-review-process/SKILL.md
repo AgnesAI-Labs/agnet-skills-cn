@@ -1,6 +1,5 @@
 ---
 name: "ndss-review-process"
-name_ar: "عملية مراجعة NDSS"
 description: >-
   Use when interpreting where an NDSS submission stands — the two-round pipeline inside each cycle, the early reject with Round-1 reviews, rebuttal and interactive discussion, the Accept / Minor Revision / Major Revision decision set, and the Ethics Review Board's role.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ndss
   - review
@@ -18,14 +16,10 @@ examples:
   - Use ndss review process for this task
   - Help me apply ndss review process to my current project
 name_zh: "NDSS 审稿流程"
-description_ar: "استخدمه عند تفسير موقع تقديم NDSS — خط الأنابيب ذو الجولتين داخل كل دورة، والرفض المبكر مع مراجعات الجولة الأولى، والرد والنقاش التفاعلي، ومجموعة قرارات قبول / مراجعة صغيرة / مراجعة كبيرة، ودور مجلس مراجعة الأخلاقيات."
 description_zh: "讲清 NDSS 每个投稿周期的两轮筛选：第一轮广度阅读与早期拒稿、第二轮深度评审，以及审稿回复、交互讨论、录用或大小修的决策和伦理审查委员会的角色，帮你判断所处阶段与可争取的空间。"
 examples_zh:
   - "NDSS 第一轮被 early reject 了，还能改投同一届的另一个周期吗？"
   - "NDSS 第二轮之后可能拿到哪些决定，交互讨论阶段我该做什么？"
-examples_ar:
-  - "استخدم عملية مراجعة NDSS لهذه المهمة"
-  - "ساعدني في تطبيق عملية مراجعة NDSS على مشروعي الحالي"
 ---
 
 # NDSS Review Process

@@ -1,6 +1,5 @@
 ---
 name: "geb-topic-selection"
-name_ar: "اختيار الموضوع في GEB"
 description: >-
   Use when judging whether a game-theory result is the right fit and scale for Games and Economic Behavior (GEB) — does it advance the frontiers of game theory and its applications? Tests the idea against GEB's specialist-but-general-interest bar before the paper is built out.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - geb
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use geb topic selection for this task
   - Help me apply geb topic selection to my current project
 name_zh: "《Games and Economic Behavior》选题定位"
-description_ar: "يُستخدم عند الحكم على ما إذا كانت نتيجة نظرية ألعاب هي الملاءمة والحجم الصحيحان لمجلة Games and Economic Behavior (GEB) — هل تدفع حدود نظرية الألعاب وتطبيقاتها؟ يختبر الفكرة مقابل معيار GEB التخصصي ذي الاهتمام العام قبل بناء الورقة."
 description_zh: "判断博弈论结果是否适合 Games and Economic Behavior、是否达到该刊专业但具普遍兴趣的规模，在展开论文前检验其是否推进博弈论及其应用的前沿。"
 examples_zh:
   - "这个博弈论模型够不够 GEB 的分量，还是只能投领域期刊？"
   - "我的结果是对的但感觉只是增量，帮我判断适不适合 Games and Economic Behavior"
-examples_ar:
-  - "استخدم اختيار الموضوع في GEB لهذه المهمة"
-  - "ساعدني في تطبيق اختيار الموضوع في GEB على مشروعي الحالي"
 ---
 
 # Topic Selection (geb-topic-selection)

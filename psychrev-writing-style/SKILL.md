@@ -1,6 +1,5 @@
 ---
 name: "psychrev-writing-style"
-name_ar: "أسلوب كتابة Psychological Review"
 description: >-
   Use when polishing a Psychological Review manuscript to APA house style and theory-paper register — mechanism-first prose, model vocabulary, no empirical-report framing. A late-stage polish; it does NOT build the theory (psychrev-theory-construction) or derive its predictions (psychrev-argument-development).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - psychrev
   - style
@@ -17,14 +15,10 @@ examples:
   - Use psychrev writing style for this task
   - Help me apply psychrev writing style to my current project
 name_zh: "《Psychological Review》写作风格"
-description_ar: "استخدمه عند صقل مخطوطة في Psychological Review وفق أسلوب APA وأسلوب الورقة النظرية — نثر يبدأ من الآلية، ومفردات النموذج، دون تأطير على غرار التقرير التجريبي. صقل في مرحلة متأخرة؛ ولا يبني النظرية (psychrev-theory-construction) ولا يشتق تنبؤاتها (psychrev-argument-development)."
 description_zh: "把《Psychological Review》稿件打磨成 APA 风格的理论论文语体：机制优先的论述、清晰的模型术语，避免实证报告式表述。属于后期润色，不构建理论，也不推导预测。"
 examples_zh:
   - "帮我把这篇 Psychological Review 稿件改成机制优先的理论语体，去掉实证报告式开头"
   - "按《心理学评论》的 APA 体例润色这篇理论文章，并统一模型术语"
-examples_ar:
-  - "استخدم أسلوب كتابة Psychological Review لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب كتابة Psychological Review على مشروعي الحالي"
 ---
 
 # Writing Style: APA Theory-Paper Register (psychrev-writing-style)

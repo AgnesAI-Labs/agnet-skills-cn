@@ -1,6 +1,5 @@
 ---
 name: "telnyx-fax-go"
-name_ar: "الفاكس — Go SDK"
 description: >-
   Send and receive faxes programmatically. Manage fax applications and media. This skill provides Go SDK examples.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - fax
@@ -18,14 +16,10 @@ examples:
   - Use telnyx fax go for this task
   - Help me apply telnyx fax go to my current project
 name_zh: "Telnyx 传真收发（Go）"
-description_ar: "أرسل واستقبل الفاكسات برمجيًا. أدِر تطبيقات الفاكس ووسائطه. توفّر هذه المهارة أمثلة Go SDK."
 description_zh: "在 Go 项目中用 Telnyx Go SDK 编程实现传真发送与接收，并管理传真应用和媒体资源。"
 examples_zh:
   - "用 Go SDK 调 Telnyx 发传真并查询状态"
   - "用 Go 创建一个 Telnyx 传真应用"
-examples_ar:
-  - "استخدم الفاكس — Go SDK لهذه المهمة"
-  - "ساعدني في تطبيق الفاكس — Go SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

@@ -1,23 +1,17 @@
 ---
 name: benchmark
-name_ar: "قياس الأداء (Benchmark)"
 name_zh: "性能基准测试"
-description_ar: "استخدم هذه المهارة لقياس خط أساس الأداء، واكتشاف التراجع قبل PR وبعده، ومقارنة البدائل التقنية."
 description: このスキルを使用して、パフォーマンスベースラインを測定し、PR前後の回帰を検出し、スタック代替案を比較します。
 description_zh: "测量性能基线、检测 PR 前后的性能回退、对比不同技术栈方案。在改代码前后想量化性能影响时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Benchmark before and after this PR"
   - "Set up a performance baseline for the project"
 examples_zh:
   - "对这个 PR 跑一下前后性能对比"
   - "给项目建立性能基线"
-examples_ar:
-  - "قِس الأداء قبل هذا PR وبعده"
-  - "أعدّ خط أساس للأداء للمشروع"
 author: Affaan Mustafa
 version: 1.0.0
 tags:

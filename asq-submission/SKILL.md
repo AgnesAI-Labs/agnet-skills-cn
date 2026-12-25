@@ -1,6 +1,5 @@
 ---
 name: "asq-submission"
-name_ar: "تقديم ASQ"
 description: >-
   Use when running the final pre-submission preflight for an Administrative Science Quarterly (ASQ) manuscript — fit, anonymization, format, exhibits, references, and the editorial-system submission. Checks readiness; it does not write or revise the manuscript.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - asq
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use asq submission for this task
   - Help me apply asq submission to my current project
 name_zh: "《Administrative Science Quarterly》投稿检查"
-description_ar: "يُستخدم عند إجراء الفحص النهائي قبل التقديم لمخطوطة Administrative Science Quarterly (ASQ) — الملاءمة وإخفاء الهوية والتنسيق والمعروضات والمراجع والتقديم في النظام التحريري. يتحقق من الجاهزية؛ ولا يكتب أو يراجع المخطوطة."
 description_zh: "为 Administrative Science Quarterly 稿件做投稿前最终检查，覆盖期刊匹配度、匿名化、格式与 APA 参考文献、图表附件及投稿系统所需文件与元数据。"
 examples_zh:
   - "今晚要投 ASQ，帮我按投稿系统要求做一次最后检查"
   - "检查我的 ASQ 稿件是否匿名化到位、摘要和 APA 格式合不合要求"
-examples_ar:
-  - "استخدم تقديم ASQ لهذه المهمة"
-  - "ساعدني في تطبيق تقديم ASQ على مشروعي الحالي"
 ---
 
 # Submission Preflight (asq-submission)

@@ -1,6 +1,5 @@
 ---
 name: "mw-replication"
-name_ar: "تكرار 管理世界"
 description: >-
   Use when assembling the data-and-code replication package required by 《管理世界》 after conditional acceptance, drafting the README in Chinese, or auditing a deposit before editorial-office submission. Implements 《管理世界》"数据可获得性政策" (effective 2023, updated 2025), with explicit handling for CSMAR / Wind / 国泰安 等受限商业数据库 and Chinese government micro-data. 本技能服务于《管理世界》(Management World, MW)。
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - mw
   - replication
@@ -17,14 +15,10 @@ examples:
   - Use mw replication for this task
   - Help me apply mw replication to my current project
 name_zh: "《管理世界》复现包"
-description_ar: "استخدمه عند تجميع حزمة تكرار البيانات والكود التي تتطلبها 《管理世界》 بعد القبول المشروط، أو صياغة README بالصينية، أو تدقيق الإيداع قبل إرساله للمكتب التحريري. يطبّق «سياسة توفر البيانات» في 《管理世界》 (السارية 2023 والمحدثة 2025)، مع تعامل صريح مع قواعد البيانات التجارية المقيّدة مثل CSMAR / Wind / 国泰安 والبيانات الجزيئية الحكومية الصينية. تخدم هذه المهارة 《管理世界》(Management World, MW)."
 description_zh: "按《管理世界》2023 年起执行、2025 年更新的数据与代码可获得性政策整理复现包：中文 README、全部数据与代码，并说明 CSMAR、Wind、国泰安等受限商业数据库和中国政府微观数据的授权与溯源。"
 examples_zh:
   - "《管理世界》要求录用后 30 天内交数据与代码包，中文 README 该怎么写？"
   - "我的数据来自 CSMAR 和 Wind，受限商用数据在复现包里该怎么说明授权？"
-examples_ar:
-  - "استخدم تكرار 管理世界 لهذه المهمة"
-  - "ساعدني في تطبيق تكرار 管理世界 على مشروعي الحالي"
 ---
 
 # 复现包构建（mw-replication）

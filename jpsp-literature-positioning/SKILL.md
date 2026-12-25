@@ -1,6 +1,5 @@
 ---
 name: "jpsp-literature-positioning"
-name_ar: "تحديد موقع الأدبيات في JPSP"
 description: >-
   Use when positioning a Journal of Personality and Social Psychology (JPSP) manuscript against the literatures its section's readers expect, building the long-format introduction and literature review that precede the multi-study package. Sharpens the gap and contribution; it does not write the literature review for you.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jpsp
   - literature
@@ -18,14 +16,10 @@ examples:
   - Use jpsp literature positioning for this task
   - Help me apply jpsp literature positioning to my current project
 name_zh: "《Journal of Personality and Social Psychology》文献定位"
-description_ar: "استخدم هذه المهارة عند وضع مخطوطة في Journal of Personality and Social Psychology (JPSP) في مواجهة الأدبيات التي يتوقعها قراء قسمها، وبناء المقدمة ومراجعة الأدبيات بالصيغة الطويلة التي تسبق حزمة الدراسات المتعددة. تشحذ الفجوة والمساهمة؛ ولا تكتب مراجعة الأدبيات بالنيابة عنك."
 description_zh: "为 JPSP 稿件构建长篇引言与文献综述，对接目标栏目读者期待的文献脉络，讲清研究缺口与贡献；JPSP 的引言和综述篇幅长、承担理论铺垫任务。只做文献定位，不负责构建理论论证。"
 examples_zh:
   - "JPSP 审稿人说我的贡献是渐进的，帮我重写引言和文献综述，突出真正的缺口"
   - "帮我把相互冲突的已有发现梳理成 JPSP 要求的长篇文献综述"
-examples_ar:
-  - "استخدم تحديد موقع الأدبيات في JPSP لهذه المهمة"
-  - "ساعدني في تطبيق تحديد موقع الأدبيات في JPSP على مشروعي الحالي"
 ---
 
 # Literature Positioning (jpsp-literature-positioning)

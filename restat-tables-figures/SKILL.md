@@ -1,6 +1,5 @@
 ---
 name: "restat-tables-figures"
-name_ar: "الجداول والأشكال (REStat)"
 description: >-
   Use when building or revising the exhibits of a The Review of Economics and Statistics (REStat) manuscript so the main result is legible in one table or figure in AEA/REStat house style. Designs publication-grade exhibits; it does not run the underlying estimation.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - restat
   - tables
@@ -18,14 +16,10 @@ examples:
   - Use restat tables figures for this task
   - Help me apply restat tables figures to my current project
 name_zh: "《The Review of Economics and Statistics》图表制作"
-description_ar: "يُستخدم عند بناء أو مراجعة عروض مخطوطة في The Review of Economics and Statistics (REStat) بحيث تكون النتيجة الرئيسية مقروءة في جدول أو شكل واحد بأسلوب AEA/REStat. يصمم عروضًا بمستوى النشر؛ لا يشغّل التقدير الأساسي."
 description_zh: "制作或修改《The Review of Economics and Statistics》（REStat）稿件的图表，使主结果能在一张表或一幅图中看清：遵循 AEA/REStat 体例，允许星号但须在括号中报告标准误，注释需自含样本、设定和聚类信息。只做呈现，不重跑估计。"
 examples_zh:
   - "帮我把 REStat 论文的主结果压缩成一张自含式主表，并补全注释"
   - "我的事件研究图缺少置信区间，按 REStat 体例该怎么改？"
-examples_ar:
-  - "استخدم الجداول والأشكال (REStat) لهذه المهمة"
-  - "ساعدني في تطبيق الجداول والأشكال (REStat) على مشروعي الحالي"
 ---
 
 # Tables & Figures (restat-tables-figures)

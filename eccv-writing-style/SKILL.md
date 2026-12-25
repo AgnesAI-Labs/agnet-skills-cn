@@ -1,6 +1,5 @@
 ---
 name: "eccv-writing-style"
-name_ar: "أسلوب كتابة ECCV"
 description: >-
   Use when writing or revising an ECCV paper in the Springer LNCS single-column format — spending the 14-page budget (figures and tables included), LNCS-specific layout craft, first-page architecture for a mixed European panel, numbered-citation hygiene, and claims phrased to survive a one-page rebuttal.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - eccv
   - style
@@ -17,14 +15,10 @@ examples:
   - Use eccv writing style for this task
   - Help me apply eccv writing style to my current project
 name_zh: "ECCV 写作风格"
-description_ar: "استخدمها عند كتابة أو مراجعة ورقة ECCV بصيغة Springer LNCS بعمود واحد — إنفاق ميزانية 14 صفحة (بما فيها الأشكال والجداول)، وحرفة تخطيط LNCS، ومعمارية الصفحة الأولى للجنة أوروبية مختلطة، ونظافة الاستشهاد المرقّم، وادعاءات مصاغة لتصمد أمام اعتراض من صفحة واحدة."
 description_zh: "按 Springer LNCS 单栏格式撰写和修改 ECCV 论文：规划含图表在内的 14 页预算、LNCS 专属排版技巧、面向欧洲混合评审团的第一页结构、编号引用规范，以及能经受一页审稿回复的主张表述。"
 examples_zh:
   - "帮我把这篇 ECCV 论文按 LNCS 单栏 14 页的预算重新规划章节和图表篇幅"
   - "ECCV 的 related work 用编号引用，帮我检查引用规范并让第一页更清楚"
-examples_ar:
-  - "استخدم أسلوب كتابة ECCV لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب كتابة ECCV على مشروعي الحالي"
 ---
 
 # ECCV Writing Style

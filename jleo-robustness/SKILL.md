@@ -1,6 +1,5 @@
 ---
 name: "jleo-robustness"
-name_ar: "المتانة — JLEO"
 description: >-
   Use when organizing robustness and sensitivity checks for a Journal of Law, Economics, and Organization (JLEO) manuscript — structuring checks by the institutional/organizational threat each one defuses (selection into governance, reform endogeneity, measurement of institutional constructs, alternative mechanisms). Organizes the robustness program; it does not establish primary identification (jleo-identification).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jleo
   - robustness
@@ -17,14 +15,10 @@ examples:
   - Use jleo robustness for this task
   - Help me apply jleo robustness to my current project
 name_zh: "《Journal of Law, Economics, and Organization》稳健性检验"
-description_ar: "استخدمها عند تنظيم فحوص المتانة والحساسية لمخطوطة Journal of Law, Economics, and Organization (JLEO) — ببناء الفحوص حسب التهديد المؤسسي/التنظيمي الذي يعالجه كل فحص (الاختيار في الحوكمة، والداخلية في الإصلاح، وقياس البنى المؤسسية، والآليات البديلة). تنظم برنامج المتانة؛ ولا تؤسس التحديد الأولي (jleo-identification)."
 description_zh: "按制度与组织威胁组织 JLEO 稳健性检验：治理自选择、改革内生性、制度构念的测量效度、替代机制，避免只罗列 Table A1–A8 而不说明针对什么威胁。"
 examples_zh:
   - "帮我把 JLEO 稳健性部分改成按威胁组织的表格，回应治理自选择和替代机制"
   - "审稿人质疑资产专用性代理变量效度，帮我设计 JLEO 稳健性检验"
-examples_ar:
-  - "استخدم المتانة — JLEO لهذه المهمة"
-  - "ساعدني في تطبيق المتانة — JLEO على مشروعي الحالي"
 ---
 
 # Robustness Strategy (jleo-robustness)

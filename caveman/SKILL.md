@@ -1,6 +1,5 @@
 ---
 name: caveman
-name_ar: "وضع الكهفي (Caveman)"
 description: >-
   Terse mode: drop filler, articles and pleasantries, keep technical accuracy,
   about 75% fewer tokens, and stay in it. Load whenever the user asks for fewer
@@ -11,22 +10,17 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - caveman
 examples:
   - Use caveman for this task
   - Help me apply caveman to my current project
 name_zh: "极简省流模式"
-description_ar: "وضع موجز: احذف الحشو وأدوات التعريف والمجاملات، واحتفظ بالدقة التقنية، بنحو 75% رموز أقل، والتزم به. فعّله كلما طلب المستخدم كلمات أقل أو إجابات أقصر أو رموزًا أقل أو وضع caveman أو /caveman."
 description_zh: >-
   极简回复模式，去掉填充词、冠词和客套话，只保留技术要点，token 用量可减少约 75%，触发后持续生效。
 examples_zh:
   - "切到 caveman 模式，后面回答都尽量简短省 token"
   - "用最少的字说明这个报错的原因，不要客套话"
-examples_ar:
-  - "استخدم وضع الكهفي (Caveman) لهذه المهمة"
-  - "ساعدني في تطبيق وضع الكهفي (Caveman) على مشروعي الحالي"
 ---
 
 # Caveman Mode

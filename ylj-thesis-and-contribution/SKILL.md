@@ -1,6 +1,5 @@
 ---
 name: "ylj-thesis-and-contribution"
-name_ar: "الأطروحة والمساهمة في YLJ"
 description: >-
   Use when sharpening the central legal-scholarly claim and contribution for a The Yale Law Journal (YLJ) piece. It forces a falsifiable, generalist thesis and names the contribution type; it does not search prior literature (use ylj-preemption-check) or build the argument (use ylj-argument-structure).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ylj
   - thesis
@@ -18,14 +16,10 @@ examples:
   - Use ylj thesis and contribution for this task
   - Help me apply ylj thesis and contribution to my current project
 name_zh: "《The Yale Law Journal》论点凝练"
-description_ar: "يُستخدم عند شحذ الادعاء القانوني الأكاديمي المركزي والمساهمة لمقال في The Yale Law Journal (YLJ). يفرض أطروحة قابلة للتكذيب وعامة التوجه ويسمّي نوع المساهمة؛ ولا يبحث الأدبيات السابقة (استخدم ylj-preemption-check) ولا يبني الحجة (استخدم ylj-argument-structure)."
 description_zh: "帮《The Yale Law Journal》稿件打磨出一个普通法律读者能用一句话复述的可证伪中心论点，并明确贡献属于描述、学说、理论还是规范层面，避免把选题或综述当成论点。"
 examples_zh:
   - "我的耶鲁法律杂志稿子只有主题没有一句话论点，帮我凝练出可证伪的中心主张"
   - "帮我判断这篇文章的贡献属于学说层面还是规范层面，以及该怎么在引言里说清"
-examples_ar:
-  - "استخدم الأطروحة والمساهمة في YLJ لهذه المهمة"
-  - "ساعدني في تطبيق الأطروحة والمساهمة في YLJ على مشروعي الحالي"
 ---
 
 # Thesis & Contribution (ylj-thesis-and-contribution)

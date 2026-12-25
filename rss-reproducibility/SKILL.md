@@ -1,6 +1,5 @@
 ---
 name: "rss-reproducibility"
-name_ar: "قابلية استنساخ أبحاث RSS"
 description: >-
   Use when strengthening the reproducibility of an RSS (Robotics: Science and Systems) paper whose evidence lives partly on hardware — platform disclosure ledgers, log-backed trial claims, seeds and configs for the computational half, honest replication tiers, and release plans aligned with the free open-access proceedings culture.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - rss
   - reproducibility
@@ -17,14 +15,10 @@ examples:
   - Use rss reproducibility for this task
   - Help me apply rss reproducibility to my current project
 name_zh: "RSS 可复现性"
-description_ar: "يُستخدم عند تعزيز قابلية استنساخ ورقة RSS (Robotics: Science and Systems) التي يعتمد جزء من أدلتها على العتاد — سجلات الإفصاح عن المنصة، وادعاءات التجارب المدعومة بالسجلات، والبذور والإعدادات للجزء الحسابي، ومستويات النسخ الصادقة، وخطط الإصدار المتوافقة مع ثقافة وقائع المؤتمر المفتوحة المجانية."
 description_zh: "提升 RSS（Robotics: Science and Systems）论文的可复现性：对依赖硬件的证据做平台披露记录、日志支撑的试验声明、种子与配置、可复现等级划分，以及配合开放获取文化的发布计划。"
 examples_zh:
   - "帮我给 RSS 实机实验写平台披露和试验日志，方便其他实验室复现"
   - "我的 RSS 论文一半仿真一半硬件，怎么划分可复现等级并公开材料？"
-examples_ar:
-  - "استخدم قابلية استنساخ أبحاث RSS لهذه المهمة"
-  - "ساعدني في تطبيق قابلية استنساخ أبحاث RSS على مشروعي الحالي"
 ---
 
 # RSS Reproducibility

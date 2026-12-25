@@ -1,6 +1,5 @@
 ---
 name: "the-lancet-diabetes-and-endocrinology"
-name_ar: "مجلة The Lancet Diabetes & Endocrinology"
 description: >-
   Use when targeting The Lancet Diabetes & Endocrinology or deciding whether a diabetes, endocrine, or metabolic study fits this venue. Encodes the journal's fit, the major-trial and population-research evidence bar, reporting-guideline and registration requirements, Lancet specialty house style, official-submission re-check, and desk-reject heuristics. Venue-fit aid only, not clinical advice.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - lancet
   - diabetes
@@ -18,14 +16,10 @@ examples:
   - Use the lancet diabetes and endocrinology for this task
   - Help me apply the lancet diabetes and endocrinology to my current project
 name_zh: "《The Lancet Diabetes & Endocrinology》期刊匹配"
-description_ar: "يُستخدم عند استهداف مجلة The Lancet Diabetes & Endocrinology أو تحديد ما إذا كانت دراسة عن السكري أو الغدد الصماء أو الأيض تناسب هذه الوجهة. يشفّر ملاءمة المجلة ومعيار الأدلة للتجارب الكبرى وأبحاث السكان ومتطلبات أدلة الإبلاغ والتسجيل وأسلوب Lancet للتخصصات وإعادة فحص التقديم الرسمي وتقارير الرفض الإداري. أداة لتقييم ملاءمة الوجهة فقط، وليست نصيحة سريرية."
 description_zh: "判断糖尿病、内分泌或代谢研究是否适合投《The Lancet Diabetes & Endocrinology》：偏好大型随机试验和人群研究，覆盖 1 型与 2 型糖尿病、肥胖、甲状腺、肾上腺、骨与生殖内分泌等，核查报告规范、注册要求并说明投稿前检查事项。"
 examples_zh:
   - "这篇减重药物的大型随机试验适合投 The Lancet Diabetes & Endocrinology 吗"
   - "按柳叶刀专科刊的报告规范和注册要求帮我检查这篇内分泌研究"
-examples_ar:
-  - "استخدم مجلة The Lancet Diabetes & Endocrinology لهذه المهمة"
-  - "ساعدني في تطبيق مجلة The Lancet Diabetes & Endocrinology على مشروعي الحالي"
 ---
 
 # The Lancet Diabetes & Endocrinology (the-lancet-diabetes-and-endocrinology)

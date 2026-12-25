@@ -1,23 +1,17 @@
 ---
 name: flowstudio-power-apps-canvas-mcp
-name_ar: "قواعد MCP لتطبيقات Power Apps"
 name_zh: "画布 MCP 基本规则"
-description_ar: "قواعد أساسية لتطبيقات Power Apps اللوحية عبر FlowStudio MCP: أدوات اللوحة وجلسات التعديل والفرق بين المسودة والتطبيق المباشر والمكالمات الطويلة والمهلات. حمّل هذه المهارة أولًا لأي عمل على تطبيقات اللوحة، قبل `flowstudio-power-apps-canvas-read` أو `flowstudio-power-apps-canvas-edit` أو `flowstudio-power-apps-canvas-ship`، وعندما تتصرف مكالمة اللوحة بشكل غريب: مهلة ربما أنشأت شيئًا، أو دفع عالق في الاستيراد، أو جلسة انتقلت، أو التباس بين المسودة والمباشر. يتطلب اشتراك FlowStudio MCP؛ انظر https://mcp.flowstudio.app"
 description: "Ground rules for Power Apps canvas apps through FlowStudio MCP: the canvas tools, edit sessions, draft versus live, and long calls and timeouts. Load this skill first for any canvas app work, before `flowstudio-power-apps-canvas-read`, `flowstudio-power-apps-canvas-edit` or `flowstudio-power-apps-canvas-ship`, and when a canvas call behaves strangely: a timeout that may still have created something, a push stuck importing, a session that moved, or draft-versus-live confusion. Requires a FlowStudio MCP subscription; see https://mcp.flowstudio.app"
 description_zh: "通过 FlowStudio MCP 操作 Power Apps 画布应用的基本规则：画布工具、编辑会话、草稿与线上差异、长调用与超时。任何画布工作先读本技能；调用行为异常（疑似已生效的超时、卡住的推送）也用它排查。需要订阅。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 examples:
   - "Explain the canvas edit session model"
   - "The push seems stuck importing, help"
 examples_zh:
   - "讲一下画布编辑会话的模型"
   - "推送好像卡在导入中了，帮我看看"
-examples_ar:
-  - "اشرح نموذج جلسة تعديل اللوحة"
-  - "يبدو أن الدفع عالق في الاستيراد، ساعدني"
 author: GitHub
 version: 1.0.0
 tags:

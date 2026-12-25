@@ -1,6 +1,5 @@
 ---
 name: "scanning-iac-and-images-with-trivy"
-name_ar: "فحص IaC والصور بـ Trivy"
 description: >-
   Scans container images, Infrastructure-as-Code (Terraform, CloudFormation, Kubernetes manifests, Dockerfile, Helm), filesystems, git repos, and SBOMs with Trivy's vuln, misconfig, secret, and license scanners. Use when building a CI/CD security gate that scans images before push, IaC before apply, or SBOMs for supply-chain weaknesses, and fails the build on policy violations.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - iac
   - images
@@ -18,14 +16,10 @@ examples:
   - Use scanning iac and images with trivy for this task
   - Help me apply scanning iac and images with trivy to my current project
 name_zh: "Trivy IaC 与镜像综合扫描"
-description_ar: "يفحص صور الحاويات والبنية التحتية ككود (Terraform، CloudFormation، بيانات Kubernetes، Dockerfile، Helm)، وأنظمة الملفات، ومستودعات git، وSBOMs بماسحات Trivy للثغرات وسوء التهيئة والأسرار والتراخيص. يُستخدم عند بناء بوابة أمان CI/CD تفحص الصور قبل الدفع، أو IaC قبل التطبيق، أو SBOMs بحثاً عن ضعف سلسلة التوريد، وتفشل البناء عند انتهاكات السياسة."
 description_zh: "用 Trivy 的 vuln、misconfig、secret 和 license 扫描器检查容器镜像、Terraform/CloudFormation/Kubernetes 清单、文件系统、Git 仓库和 SBOM，在 CI/CD 中作为安全门禁并在违规时令构建失败。"
 examples_zh:
   - "在 apply 之前用 Trivy 扫一下这些 Terraform 和 Kubernetes 清单里的错误配置"
   - "帮我写个 CI 步骤，用 Trivy 同时扫镜像和 IaC，发现高危就失败"
-examples_ar:
-  - "استخدم فحص IaC والصور بـ Trivy لهذه المهمة"
-  - "ساعدني في تطبيق فحص IaC والصور بـ Trivy على مشروعي الحالي"
 ---
 # Scanning IaC and Images with Trivy
 

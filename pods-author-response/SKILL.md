@@ -1,6 +1,5 @@
 ---
 name: "pods-author-response"
-name_ar: "رد المؤلف PODS"
 description: >-
   Use when drafting ACM PODS author responses, covering the short ~48-hour double-anonymous rebuttal that corrects misreadings of proofs and definitions, and — distinctively — the shepherded revision cover letter that maps every required item to a concrete change in the resubmitted paper and survives the shepherd's second read.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - pods
   - author
@@ -18,14 +16,10 @@ examples:
   - Use pods author response for this task
   - Help me apply pods author response to my current project
 name_zh: "PODS 作者答复"
-description_ar: "يُستخدم عند صياغة ردود مؤلفي ACM PODS، ويغطي الرد المختصر لقرابة 48 ساعة في المراجعة المزدوجة المجهولة الذي يصحح سوء قراءة البراهين والتعريفات، وميزةً مميزة: خطاب تغطية للمراجعة الموجّهة (shepherded) يربط كل بند مطلوب بتغيير محدد في الورقة المعاد تقديمها ويصمد أمام القراءة الثانية للموجّه."
 description_zh: "起草 ACM PODS 作者答复：审稿后约 48 小时的短 rebuttal，纠正对证明和定义的误读；以及收到修改决定后给 shepherd 的修改说明信，把每项要求对应到重投稿的具体改动。"
 examples_zh:
   - "PODS 给了 48 小时 rebuttal，审稿人说我引理 2 有问题，帮我起草回复"
   - "PODS 修改后要给 shepherd 写 cover letter，逐条对应修改怎么组织？"
-examples_ar:
-  - "استخدم رد المؤلف PODS لهذه المهمة"
-  - "ساعدني في تطبيق رد المؤلف PODS على مشروعي الحالي"
 ---
 
 # PODS Author Response

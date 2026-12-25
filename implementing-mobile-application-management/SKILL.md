@@ -1,6 +1,5 @@
 ---
 name: "implementing-mobile-application-management"
-name_ar: "إدارة تطبيقات الهاتف المحمول"
 description: >-
   'Implements Mobile Application Management (MAM) policies to protect enterprise data on managed and unmanaged mobile devices through app-level controls including data loss prevention, selective wipe, app configuration, and containerization. Use when securing corporate apps on BYOD devices, implementing Intune App Protection Policies, or enforcing data separation between personal and work apps. Activates for requests involving MAM deployment, app protection policies, mobile containerization, or BYOD security. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - mobile
   - application
@@ -18,14 +16,10 @@ examples:
   - Use implementing mobile application management for this task
   - Help me apply implementing mobile application management to my current project
 name_zh: "移动应用管理"
-description_ar: "ينفذ سياسات إدارة تطبيقات الهاتف المحمول (MAM) لحماية بيانات المؤسسة على الأجهزة المحمولة المُدارة وغير المُدارة عبر ضوابط على مستوى التطبيق تشمل منع فقدان البيانات والمسح الانتقائي وإعداد التطبيق والحاويات. يُستخدم عند تأمين تطبيقات الشركة على أجهزة BYOD، أو تنفيذ Intune App Protection Policies، أو فرض فصل البيانات بين التطبيقات الشخصية وتطبيقات العمل. يُفعَّل للطلبات المتعلقة بنشر MAM أو سياسات حماية التطبيقات أو حاويات الهاتف المحمول أو أمان BYOD."
 description_zh: "通过应用级控制保护托管与非托管移动设备上的企业数据，涵盖移动应用管理（MAM）策略、数据防泄漏、选择性擦除、应用配置和容器化，适用于 BYOD 场景下的 Intune 应用保护策略。"
 examples_zh:
   - "给员工 BYOD 手机上的 Outlook 配 Intune 应用保护策略，禁止复制公司邮件到个人应用"
   - "员工离职时怎么只擦除手机上的企业应用数据而不动个人照片？"
-examples_ar:
-  - "استخدم إدارة تطبيقات الهاتف المحمول لهذه المهمة"
-  - "ساعدني في تطبيق إدارة تطبيقات الهاتف المحمول على مشروعي الحالي"
 ---
 # Implementing Mobile Application Management
 

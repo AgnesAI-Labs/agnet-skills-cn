@@ -1,6 +1,5 @@
 ---
 name: "jbf-replication-and-data-policy"
-name_ar: "سياسة التكرار والبيانات — JBF"
 description: >-
   Use when preparing the required data statement, code archive, repository deposit/link, and proprietary-data documentation for a Journal of Banking & Finance manuscript under Elsevier Option C research-data expectations.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jbf
   - replication
@@ -19,14 +17,10 @@ examples:
   - Use jbf replication and data policy for this task
   - Help me apply jbf replication and data policy to my current project
 name_zh: "《Journal of Banking & Finance》复现与数据政策"
-description_ar: "استخدمها عند إعداد بيان البيانات المطلوب وأرشيف الكود والإيداع/الرابط في المستودع وتوثيق البيانات الاحتكارية لمخطوطة في Journal of Banking & Finance وفق توقعات بيانات البحث للخيار C من Elsevier."
 description_zh: "按 Elsevier Option C 研究数据要求，为《Journal of Banking & Finance》（JBF）论文准备数据可用性声明、代码归档、仓库存放或链接以及专有数据的合规说明。"
 examples_zh:
   - "这篇 JBF 论文用了 CRSP 和 Compustat 数据，帮我写数据可用性声明和代码归档说明"
   - "我的 JBF 研究依赖专有数据，帮我准备既合规又实用的复现包"
-examples_ar:
-  - "استخدم سياسة التكرار والبيانات — JBF لهذه المهمة"
-  - "ساعدني في تطبيق سياسة التكرار والبيانات — JBF على مشروعي الحالي"
 ---
 
 # Replication & Data Policy (jbf-replication-and-data-policy)

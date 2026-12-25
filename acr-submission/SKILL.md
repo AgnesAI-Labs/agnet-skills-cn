@@ -1,6 +1,5 @@
 ---
 name: "acr-submission"
-name_ar: "تقديم ACR"
 description: >-
   Use for the pre-submission preflight to 《会计研究》 (Accounting Research) — checking footnote (当页下注) conventions, the 著者—出版年制 reference style, abstract/keyword limits, article length, the online-only submission system via the Accounting Society of China site, double-blind anonymity, and document hygiene. Use right before submitting; verify every rule against the journal's current 投稿指南.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - acr
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use acr submission for this task
   - Help me apply acr submission to my current project
 name_zh: "《会计研究》投稿检查"
-description_ar: "يُستخدم للفحص النهائي قبل تقديم مجلة Accounting Research — التحقق من اصطلاح الحواشي (حواشي الصفحة نفسها)، ونمط المراجع «المؤلف—سنة»، وحدود الملخص/الكلمات المفتاحية، وطول المقالة، ونظام التقديم الإلكتروني عبر موقع جمعية المحاسبة الصينية، وإخفاء الهوية المزدوج، ونظافة المستند. يُستخدم قبيل التقديم مباشرة؛ وتحقق من كل قاعدة مقابل دليل التقديم الحالي للمجلة."
 description_zh: "面向《会计研究》的投稿前预检：核对当页脚注体例、著者—出版年制参考文献、200–300 字摘要与 3–8 个关键词、不低于 16000 字的篇幅、学会网站线上投稿、双向匿名及作者署名等细节，并提示以官网最新投稿指南为准。"
 examples_zh:
   - "投稿《会计研究》前帮我核对脚注体例、参考文献格式和摘要字数"
   - "《会计研究》的线上投稿系统和署名限制有哪些要注意的？"
-examples_ar:
-  - "استخدم تقديم ACR لهذه المهمة"
-  - "ساعدني في تطبيق تقديم ACR على مشروعي الحالي"
 ---
 
 # 投稿前 preflight（acr-submission）

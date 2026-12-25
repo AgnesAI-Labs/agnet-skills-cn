@@ -1,6 +1,5 @@
 ---
 name: "jae-review-process"
-name_ar: "JAE: عملية المراجعة"
 description: >-
   Use when anticipating or interpreting the Journal of Accounting and Economics (JAE) review process — the editor suitability screen and Article Transfer Service desk-reject culture, double-anonymized review by a minimum of two reviewers, compact editor-final decision model, and annual JAE Conference special-issue pipeline.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jae
   - review
@@ -18,14 +16,10 @@ examples:
   - Use jae review process for this task
   - Help me apply jae review process to my current project
 name_zh: "《Journal of Accounting and Economics》审稿流程"
-description_ar: "يُستخدم عند استباق أو تفسير عملية مراجعة Journal of Accounting and Economics (JAE): فحص ملاءمة المحرر وثقافة الرفض المكتبي في خدمة نقل المقالات، والمراجعة المزدوجة مجهولة الهوية من محكمين اثنين على الأقل، ونموذج القرار النهائي المكثف للمحرر، وخطة الأعداد الخاصة لمؤتمر JAE السنوي."
 description_zh: "解读《Journal of Accounting and Economics》（JAE）的审稿流程：编辑适用性初筛与 Article Transfer Service 桌拒文化、至少两位审稿人的双盲评审、编辑终审模式，以及年度 JAE 会议特刊通道。"
 examples_zh:
   - "投 JAE 之前想了解它的编辑初筛和桌拒有多严格"
   - "收到 JAE 的拒稿信，帮我判断是不是 Article Transfer Service 转投，以及会议特刊通道怎么回事"
-examples_ar:
-  - "استخدم JAE: عملية المراجعة لهذه المهمة"
-  - "ساعدني في تطبيق JAE: عملية المراجعة على مشروعي الحالي"
 ---
 
 # Understanding JAE's Review Process (jae-review-process)

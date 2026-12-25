@@ -1,6 +1,5 @@
 ---
 name: quantizing-models-bitsandbytes
-name_ar: "تكميم النماذج بـ bitsandbytes"
 description: >-
   Quantizes LLMs to 8-bit or 4-bit for 50-75% memory reduction with minimal
   accuracy loss. Use when GPU memory is limited, need to fit larger models, or
@@ -12,7 +11,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - optimization
   - bitsandbytes
@@ -24,15 +22,11 @@ examples:
   - Use quantizing models bitsandbytes for this task
   - Help me apply quantizing models bitsandbytes to my current project
 name_zh: "bitsandbytes 模型量化"
-description_ar: "تكميم نماذج LLM إلى 8 بت أو 4 بت لتقليل الذاكرة بنسبة 50-75% مع أقل خسارة في الدقة. تُستخدم عندما تكون ذاكرة GPU محدودة، أو تحتاج إلى استيعاب نماذج أكبر، أو تريد استدلالًا أسرع. يدعم تنسيقات INT8 وNF4 وFP4 وتدريب QLoRA والمحسّنات 8-bit. يعمل مع HuggingFace Transformers."
 description_zh: >-
   用 bitsandbytes 将大语言模型量化为 8 位或 4 位，内存占用减少 50% 至 75% 且精度损失很小，支持 QLoRA 微调和 8 位优化器。
 examples_zh:
   - "显存不够加载 70B 模型，帮我用 4 位量化加载它"
   - "用 QLoRA 在消费级显卡上微调一个 7B 模型"
-examples_ar:
-  - "استخدم تكميم النماذج بـ bitsandbytes لهذه المهمة"
-  - "ساعدني في تطبيق تكميم النماذج بـ bitsandbytes على مشروعي الحالي"
 ---
 
 # bitsandbytes - LLM Quantization

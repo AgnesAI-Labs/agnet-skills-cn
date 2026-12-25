@@ -1,6 +1,5 @@
 ---
 name: "jar-contribution-framing"
-name_ar: "تأطير المساهمة لـ JAR"
 description: >-
   Use when turning empirical results into an explicit contribution to accounting knowledge for a Journal of Accounting Research (JAR) manuscript — stating what we now know about how accounting information is produced, disclosed, audited, or used, and why it matters economically. Frames the contribution; it does not run the analysis (jar-data-analysis) or polish prose (jar-writing-style).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jar
   - contribution
@@ -18,14 +16,10 @@ examples:
   - Use jar contribution framing for this task
   - Help me apply jar contribution framing to my current project
 name_zh: "《Journal of Accounting Research》贡献凝练"
-description_ar: "يُستخدم عند تحويل النتائج التجريبية إلى مساهمة صريحة في المعرفة المحاسبية لمخطوطة Journal of Accounting Research (JAR) — بيان ما نعرفه الآن عن كيفية إنتاج المعلومات المحاسبية أو الإفصاح عنها أو تدقيقها أو استخدامها، ولماذا تهم اقتصاديًا. يؤطر المساهمة؛ ولا يجري التحليل (jar-data-analysis) ولا يصقل النثر (jar-writing-style)."
 description_zh: "把《Journal of Accounting Research》（JAR）稿件的实证结果转化为对会计知识的明确贡献，说清我们新知道了会计信息如何产生、披露、审计或使用，以及它在经济上为何重要。"
 examples_zh:
   - "我的 JAR 论文结果很干净，但审稿人觉得贡献增量，帮我重写贡献段"
   - "帮我把 JAR 讨论部分从复述结果改成明确说明我们在会计知识上学到了什么"
-examples_ar:
-  - "استخدم تأطير المساهمة لـ JAR لهذه المهمة"
-  - "ساعدني في تطبيق تأطير المساهمة لـ JAR على مشروعي الحالي"
 ---
 
 # Contribution Framing (jar-contribution-framing)

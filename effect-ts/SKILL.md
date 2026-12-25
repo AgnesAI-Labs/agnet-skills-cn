@@ -1,6 +1,5 @@
 ---
 name: effect-ts
-name_ar: "Effect لـ TypeScript"
 description: >-
   Effect is a TypeScript library for typed errors, dependency injection,
   structured concurrency, retries, streams and schema validation. Use when
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 tags:
   - typescript
   - error-handling
@@ -25,15 +23,11 @@ examples:
   - Use effect ts for this task
   - Help me apply effect ts to my current project
 name_zh: "Effect TypeScript 开发"
-description_ar: "Effect مكتبة TypeScript للأخطاء المكتوبة الأنواع، وحقن التبعيات، والتزامن المنظم، وإعادة المحاولة، والتدفقات، والتحقق من المخططات. استخدمها عندما يطلب شخص «handle errors without try-catch» أو «type-safe error handling in TypeScript» أو «dependency injection without classes» أو «retry with backoff» أو «concurrent TypeScript» أو «Effect library» أو «replace Promise chains with typed effects». تستهدف Effect 4.x وتشير إلى التغييرات من 3.x."
 description_zh: >-
   Effect 是 TypeScript 库，提供类型化错误、依赖注入、结构化并发、重试、流和 Schema 校验，适用于编写可靠且可测试的业务逻辑。
 examples_zh:
   - "用 Effect 写一个支付流程，区分拒付、欺诈和超时三种类型化错误"
   - "帮我用 Effect 的 Layer 做依赖注入，让业务逻辑测试不依赖数据库"
-examples_ar:
-  - "استخدم Effect لـ TypeScript لهذه المهمة"
-  - "ساعدني في تطبيق Effect لـ TypeScript على مشروعي الحالي"
 ---
 
 # Effect-TS

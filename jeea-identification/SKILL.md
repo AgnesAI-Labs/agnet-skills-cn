@@ -1,6 +1,5 @@
 ---
 name: "jeea-identification"
-name_ar: "التحديد — JEEA"
 description: >-
   Use when the identification argument is the bottleneck for a Journal of the European Economic Association (JEEA) manuscript — credible causal identification in an empirical design, parameter identification in a structural/quantitative model, or the source of identification in a theory paper. Stress-tests the strategy to JEEA's general-interest bar before exhibits are finalized.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jeea
   - identification
@@ -17,14 +15,10 @@ examples:
   - Use jeea identification for this task
   - Help me apply jeea identification to my current project
 name_zh: "《Journal of the European Economic Association》识别策略"
-description_ar: "استخدمها عندما تكون حجة التحديد هي العقبة لمخطوطة Journal of the European Economic Association (JEEA) — التحديد السببي الموثوق في تصميم تجريبي، أو تحديد المعلمات في نموذج بنيوي/كمي، أو مصدر التحديد في ورقة نظرية. تختبر الاستراتيجية مقابل معيار الاهتمام العام في JEEA قبل إنهاء العروض."
 description_zh: "《Journal of the European Economic Association》（JEEA）稿件的识别论证成为瓶颈时，检验实证设计的因果识别、结构模型的参数识别或理论结果所依赖的假设，按该刊面向广泛读者的标准在定稿图表前做压力测试。"
 examples_zh:
   - "我的双重差分用了交错处理时点，帮我按 JEEA 标准检验识别策略"
   - "结构模型的参数到底靠数据里什么识别出来，帮我梳理并回应审稿人"
-examples_ar:
-  - "استخدم التحديد — JEEA لهذه المهمة"
-  - "ساعدني في تطبيق التحديد — JEEA على مشروعي الحالي"
 ---
 
 # Identification Strategy (jeea-identification)

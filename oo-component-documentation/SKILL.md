@@ -1,23 +1,17 @@
 ---
 name: oo-component-documentation
-name_ar: "توثيق المكوّنات الكائنية"
 name_zh: "组件文档编写"
-description_ar: "أنشئ أو حدّث توثيقًا موحدًا للمكوّنات الكائنية باستخدام قالب مشترك وتوجيهات خاصة بالوضع للتوثيق الجديد والموجود."
 description: Create or update standardized object-oriented component documentation using a shared template plus mode-specific guidance for new and existing docs.
 description_zh: "用统一模板创建或更新面向对象组件的标准化文档：先判定新建还是更新模式，再分析现有实现产出文档。要给组件写规范文档时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Document this component with the template"
   - "Update the stale component docs"
 examples_zh:
   - "按模板给这个组件写文档"
   - "更新一下过期的组件文档"
-examples_ar:
-  - "وثّق هذا المكوّن باستخدام القالب"
-  - "حدّث توثيق المكوّن القديم"
 author: GitHub
 version: 1.0.0
 tags:

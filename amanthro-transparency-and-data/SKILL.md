@@ -1,6 +1,5 @@
 ---
 name: "amanthro-transparency-and-data"
-name_ar: "الشفافية والبيانات AA"
 description: >-
   Use when handling research ethics, consent, community accountability, and data/transparency for an American Anthropologist (AA) manuscript — informed consent, anonymization, protection of vulnerable interlocutors, heritage and repatriation obligations, and what (and what NOT) to share. At AA this is an ethics-and-accountability skill grounded in the AAA ethics principles and an ethics of care. Plans the ethics and transparency; it does not grant waivers.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - amanthro
   - transparency
@@ -18,14 +16,10 @@ examples:
   - Use amanthro transparency and data for this task
   - Help me apply amanthro transparency and data to my current project
 name_zh: "《American Anthropologist》伦理与数据透明"
-description_ar: "يُستخدم عند التعامل مع أخلاقيات البحث والموافقة والمساءلة المجتمعية والبيانات/الشفافية لمخطوطة American Anthropologist (AA) — الموافقة المستنيرة، وإخفاء الهوية، وحماية المحاورين المستضعفين، والتزامات التراث والاستعادة، وما ينبغي (وما لا ينبغي) مشاركته. في AA هذه مهارة أخلاقيات ومساءلة مؤسسة على مبادئ أخلاقيات AAA وأخلاقيات الرعاية. تخطط للأخلاقيات والشفافية؛ ولا تمنح إعفاءات."
 description_zh: "处理 AA 稿件的伦理与数据透明：知情同意、匿名化、保护弱势对话者、遗产与文物归还义务，以及哪些能共享、哪些不能共享，依据 AAA 伦理原则与关怀伦理规划，非简单复现包。"
 examples_zh:
   - "我的访谈对象是脆弱群体，帮我在 AA 稿件里写清知情同意和匿名保护方案"
   - "涉及原住民遗产材料，哪些能交数据共享、哪些涉及归还义务要说明"
-examples_ar:
-  - "استخدم الشفافية والبيانات AA لهذه المهمة"
-  - "ساعدني في تطبيق الشفافية والبيانات AA على مشروعي الحالي"
 ---
 
 # Ethics, Consent & Accountability (amanthro-transparency-and-data)

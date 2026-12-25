@@ -1,6 +1,5 @@
 ---
 name: grow-sustainably
-name_ar: "النمو المستدام"
 description: >-
   Works out how fast a small business can grow on its own money and capacity,
   and whether a specific commitment (a hire, a lease, an ad budget, a large
@@ -17,7 +16,6 @@ license: Apache-2.0
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - unit-economics
   - cash-flow
@@ -28,15 +26,11 @@ examples:
   - Use grow sustainably for this task
   - Help me apply grow sustainably to my current project
 name_zh: "小企业稳健增长评估"
-description_ar: "يحسب سرعة نمو شركة صغيرة بأموالها وقدراتها الذاتية، وما إذا كان التزام محدد (توظيف أو إيجار أو ميزانية إعلانات أو عقد كبير) ميسورًا. يحسب هامش المساهمة ونقطة التعادل واحتياطي النقد وفترة استرداد الاستحواذ وسقف العملاء الذي يفرضه معدل التسرب ومعدل النمو الذي يمكن لرأس المال العامل تمويله وحالة اختبار الإجهاد، ثم يكتب ضوابط بحدود. استخدمه عندما يسأل أحد «هل نستطيع تحمّل توظيف شخص»، «هل ينبغي إنفاق المزيد على الإعلانات»، «كم يمكننا النمو دون جمع أموال»، «هل ننمو بسرعة كبيرة»، «لماذا النقد ضيق مع ارتفاع المبيعات»، أو «كيف أنمو دون إنهاك». للشركات ذات الإيرادات: SaaS والخدمات والمتاجر والبيع بالجملة."
 description_zh: >-
   计算小企业的边际贡献、盈亏平衡、现金缓冲、获客回收期、流失率决定的客户上限和营运资金可支撑的增长率，并评估招聘、租约、广告等承诺是否负担得起。
 examples_zh:
   - "我们销售额在涨但现金很紧，算算现在能不能负担一个新员工的招聘。"
   - "算一下我们靠自有资金最多能以多快速度增长，并写出增长警戒线。"
-examples_ar:
-  - "استخدم النمو المستدام لهذه المهمة"
-  - "ساعدني في تطبيق النمو المستدام على مشروعي الحالي"
 ---
 
 # Grow Sustainably

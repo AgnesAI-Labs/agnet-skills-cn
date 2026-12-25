@@ -1,6 +1,5 @@
 ---
 name: "vis-supplementary"
-name_ar: "المواد التكميلية في IEEE VIS"
 description: >-
   Use when deciding what belongs in an IEEE VIS paper body versus its supplemental materials, covering the VGTC/TVCG 9+2 page budget, the supplemental video that VIS reviewers routinely watch, the one-week supplemental deadline extension, double-blind supplemental anonymization, and how to split a visualization paper between the reviewed pages and the archive.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - vis
   - supplementary
@@ -17,14 +15,10 @@ examples:
   - Use vis supplementary for this task
   - Help me apply vis supplementary to my current project
 name_zh: "IEEE VIS 补充材料"
-description_ar: "يُستخدم عند تحديد ما ينتمي إلى متن ورقة IEEE VIS وما ينتمي إلى موادها التكميلية، ويغطي ميزانية 9+2 صفحة لـ VGTC/TVCG، وفيديو الملحق الذي يشاهده مراجعو VIS عادةً، وتمديد أسبوع واحد لموعد الملحق، وإخفاء هوية الملحق المزدوج، وكيفية تقسيم ورقة التصور بين الصفحات المراجَعة والأرشيف."
 description_zh: "决定 IEEE VIS 论文什么放进正文、什么留在补充材料：VGTC/TVCG 9+2 页预算、审稿人通常必看的补充视频、补充材料截止晚一周的窗口、补充材料的双盲匿名，以及如何把可视化论文拆成评审页面和归档材料。"
 examples_zh:
   - "IEEE VIS 补充视频和代码该放什么，正文的 9+2 页怎么分配？"
   - "VIS 补充材料怎么匿名化才不会泄露作者身份？"
-examples_ar:
-  - "استخدم المواد التكميلية في IEEE VIS لهذه المهمة"
-  - "ساعدني في تطبيق المواد التكميلية في IEEE VIS على مشروعي الحالي"
 ---
 
 # VIS Supplementary

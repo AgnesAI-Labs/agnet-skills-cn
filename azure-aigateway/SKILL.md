@@ -1,23 +1,17 @@
 ---
 name: azure-aigateway
-name_ar: "بوابة AI في Azure"
 name_zh: "Azure AI 网关"
-description_ar: "يهيّئ Azure API Management كبوابة AI لنماذج AI وأدوات MCP والوكلاء. متى: التخزين المؤقت الدلالي، وحد الرموز، وسلامة المحتوى، وموازنة الأحمال، وحكم نماذج AI، وتحديد معدل MCP، واكتشاف كسر الحماية، وإضافة خلفية Azure OpenAI، وإضافة نموذج AI Foundry، واختبار بوابة AI، وسياسات LLM، وتهيئة خلفية AI، ومقاييس الرموز، والتحكم بتكلفة AI، وتحويل API إلى MCP، واستيراد OpenAPI إلى البوابة."
 description: "Configure Azure API Management as an AI Gateway for AI models, MCP tools, and agents. WHEN: semantic caching, token limit, content safety, load balancing, AI model governance, MCP rate limiting, jailbreak detection, add Azure OpenAI backend, add AI Foundry model, test AI gateway, LLM policies, configure AI backend, token metrics, AI cost control, convert API to MCP, import OpenAPI to gateway."
 description_zh: "把 Azure API Management 配置成 AI 网关，对 AI 模型、MCP 工具和智能体做治理：语义缓存、token 限额、内容安全、负载均衡、限流与越狱检测，还能把 API 转 MCP。需要管控 AI 流量时使用。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 examples:
   - "Add semantic caching to the AI gateway"
   - "Convert this API into an MCP tool"
 examples_zh:
   - "给 AI 网关加语义缓存"
   - "把这个 API 转成 MCP 工具"
-examples_ar:
-  - "أضف تخزينًا مؤقتًا دلاليًا إلى بوابة AI"
-  - "حوّل API هذا إلى أداة MCP"
 author: Microsoft
 version: 3.2.1
 tags:

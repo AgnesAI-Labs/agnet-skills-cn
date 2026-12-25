@@ -1,6 +1,5 @@
 ---
 name: "sosp-topic-selection"
-name_ar: "اختيار موضوع SOSP"
 description: >-
   Use when deciding whether a systems project is SOSP-shaped — a built and measured artifact embodying an extractable principle in operating and distributed systems — or better routed to OSDI, EuroSys, USENIX ATC, NSDI, FAST, ASPLOS, VLDB, MLSys, or HotOS, and when to make that call in the project's life.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - sosp
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use sosp topic selection for this task
   - Help me apply sosp topic selection to my current project
 name_zh: "ACM SOSP 选题定位"
-description_ar: "استخدمه عند تقرير ما إذا كان مشروع أنظمة ذا شكل SOSP — مخرج مبني ومقاس يجسّد مبدأ قابلًا للاستخلاص في أنظمة التشغيل والأنظمة الموزعة — أو أفضل توجيهًا إلى OSDI أو EuroSys أو USENIX ATC أو NSDI أو FAST أو ASPLOS أو VLDB أو MLSys أو HotOS، ومتى يتخذ هذا القرار في عمر المشروع."
 description_zh: "评估系统项目是否适合 SOSP：标准是做出并测量过一个能提炼出原理的系统产物，据此与 OSDI、EuroSys、ATC、NSDI、FAST、ASPLOS、VLDB、MLSys 或 HotOS 比较，并把握在项目何时做决定。"
 examples_zh:
   - "这个系统项目该投 SOSP 还是 OSDI 或 EuroSys"
   - "帮我判断我的工作有没有可提炼的系统原理，够不够 SOSP"
-examples_ar:
-  - "استخدم اختيار موضوع SOSP لهذه المهمة"
-  - "ساعدني في تطبيق اختيار موضوع SOSP على مشروعي الحالي"
 ---
 
 # SOSP Topic Selection

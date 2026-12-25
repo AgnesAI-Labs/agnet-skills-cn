@@ -1,6 +1,5 @@
 ---
 name: "ssc-fit-positioning"
-name_ar: "تقييم الملاءمة لـ 《中国社会科学》"
 description: >-
   Use when judging whether a manuscript is on-target for 《中国社会科学》 (Social Sciences in China) before investing in revision — screening for 思想分量 over technical sophistication, big-question level, cross-disciplinary reach, and original theory — and to recommend a better venue when fit is low. The most common save: stopping a niche empirical paper from being mis-submitted.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ssc
   - fit
@@ -18,14 +16,10 @@ examples:
   - Use ssc fit positioning for this task
   - Help me apply ssc fit positioning to my current project
 name_zh: "《中国社会科学》匹配度判断"
-description_ar: "استخدمه للحكم على ما إذا كانت المخطوطة على المسار الصحيح لمجلة 《中国社会科学》(Social Sciences in China) قبل الاستثمار في التنقيح — الفرز وفق الوزن الفكري قبل البراعة التقنية، ومستوى السؤال الكبير، والامتداد متعدد التخصصات، والنظرية الأصلية — واقتراح منفذ أفضل عند انخفاض الملاءمة. أشيع عملية إنقاذ: منع ورقة تجريبية ضيقة من التقديم الخاطئ."
 description_zh: "在投入大改前判断一篇稿件是否对口《中国社会科学》：按问题层级、原创理论、思想分量与技术复杂度三道筛子评估，特别识别细分实证论文被误投综合刊的风险，并在匹配度低时给出更合适的期刊方向。"
 examples_zh:
   - "这篇细分行业的实证论文够不够格冲《中国社会科学》？帮我评一下匹配度"
   - "我拿不准这个选题算不算重大理论问题，按《中国社会科学》的标准帮我过三道筛子"
-examples_ar:
-  - "استخدم تقييم الملاءمة لـ 《中国社会科学》 لهذه المهمة"
-  - "ساعدني في تطبيق تقييم الملاءمة لـ 《中国社会科学》 على مشروعي الحالي"
 ---
 
 # 匹配度判断（ssc-fit-positioning）

@@ -1,6 +1,5 @@
 ---
 name: "cfe-policy-implication"
-name_ar: "الآثار السياسية في CFE"
 description: >-
   Use when drafting or strengthening the policy-implications section of a Journal-of-Finance-and-Economics manuscript. Frames implications at the significance / institutional level rather than the actionable / ministry level used by Management-World.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cfe
   - policy
@@ -18,14 +16,10 @@ examples:
   - Use cfe policy implication for this task
   - Help me apply cfe policy implication to my current project
 name_zh: "《财经研究》政策含义"
-description_ar: "تُستخدم عند صياغة أو تقوية قسم الآثار السياسية لمخطوطة Journal of Finance and Economics. يؤطّر الآثار على مستوى الأهمية/المؤسسات بدل مستوى قابلية التنفيذ/الوزارة المستخدم في Management-World."
 description_zh: "强化《财经研究》稿件的政策含义部分：把建议放在 significance 与制度层面，区别于《管理世界》式可操作、面向部委的写法，让政策讨论与本文证据紧密衔接而不是空泛表态。"
 examples_zh:
   - "文末政策建议只写了“建议政府重视”，按《财经研究》的定位重写"
   - "审稿人说政策含义与证据脱节，帮我改成制度层面的学术表述"
-examples_ar:
-  - "استخدم الآثار السياسية في CFE لهذه المهمة"
-  - "ساعدني في تطبيق الآثار السياسية في CFE على مشروعي الحالي"
 ---
 
 # 政策含义（cfe-policy-implication）

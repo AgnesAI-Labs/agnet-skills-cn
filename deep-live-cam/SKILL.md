@@ -1,6 +1,5 @@
 ---
 name: deep-live-cam
-name_ar: "تبديل الوجوه المباشر"
 description: >-
   Real-time face swap and video deepfake using a single source image. Use when:
   building face-swap applications, real-time video effects, virtual try-on
@@ -11,7 +10,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - deepfake
   - face-swap
@@ -22,15 +20,11 @@ examples:
   - Use deep live cam for this task
   - Help me apply deep live cam to my current project
 name_zh: "Deep-Live-Cam 实时换脸"
-description_ar: "تبديل وجوه فوري وتزييف فيديو عميق باستخدام صورة مصدر واحدة. استخدمها عند: بناء تطبيقات تبديل الوجوه، وتأثيرات الفيديو الفورية، وميزات القياس الافتراضي، وخطوط معالجة تأثيرات الفيديو بالذكاء الاصطناعي."
 description_zh: >-
   使用单张源图片实现实时人脸替换和视频深度伪造，支持摄像头、视频文件和流媒体，并带 GPU 加速，适合开发换脸应用、实时视频特效等场景。
 examples_zh:
   - "帮我把这段会议录像里的人脸换成指定的照片。"
   - "搭一个带嘴部遮罩的实时摄像头换脸演示，用 Deep-Live-Cam。"
-examples_ar:
-  - "استخدم تبديل الوجوه المباشر لهذه المهمة"
-  - "ساعدني في تطبيق تبديل الوجوه المباشر على مشروعي الحالي"
 ---
 
 # Deep-Live-Cam — Real-Time Face Swap

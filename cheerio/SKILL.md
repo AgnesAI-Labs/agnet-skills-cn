@@ -1,6 +1,5 @@
 ---
 name: cheerio
-name_ar: "Cheerio"
 description: >-
   Parse and extract data from HTML with Cheerio. Use when a user asks to scrape
   static web pages, parse HTML files, extract data from HTML, build a web
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 tags:
   - cheerio
   - html
@@ -25,15 +23,11 @@ examples:
   - Use cheerio for this task
   - Help me apply cheerio to my current project
 name_zh: "Cheerio HTML 解析"
-description_ar: "تحليل بيانات HTML واستخراجها باستخدام Cheerio. تُستخدم عندما يطلب المستخدم كشط صفحات ويب ثابتة، أو تحليل ملفات HTML، أو استخراج بيانات من HTML، أو بناء كاشط ويب لصفحات مصيّرة من الخادم، أو استخراج نص أو روابط من مستندات HTML، أو تحليل تغذيات RSS/XML، أو تحويل محتوى HTML، أو معالجة رسائل البريد HTML. تغطي محددات بأسلوب jQuery واجتياز DOM واستخراج النص وتحليل السمات والتكامل مع عملاء HTTP لخطوط أنابيب كشط الويب."
 description_zh: >-
   用 Node.js 的 Cheerio 解析 HTML 和 XML，借助类 jQuery 选择器提取文本、链接和表格数据，适合爬取服务端渲染页面和转换 HTML。
 examples_zh:
   - "用 Cheerio 写一个抓取商品价格的脚本，从静态 HTML 页面提取名称和价格"
   - "帮我把这些 HTML 里的文章正文和所有链接提取出来并清理格式"
-examples_ar:
-  - "استخدم Cheerio لهذه المهمة"
-  - "ساعدني في تطبيق Cheerio على مشروعي الحالي"
 ---
 
 # Cheerio

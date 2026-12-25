@@ -1,6 +1,5 @@
 ---
 name: "issta-reproducibility"
-name_ar: "قابلية التكرار في ISSTA"
 description: >-
   Use when strengthening ISSTA reproducibility and verifiability evidence, covering pinned subject programs and benchmark versions, random seeds and timeout budgets, non-determinism disclosure for fuzzing and analysis, claim-to-evidence traceability, tool availability statements, and keeping the artifact consistent with the paper's tables.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - issta
   - reproducibility
@@ -17,14 +15,10 @@ examples:
   - Use issta reproducibility for this task
   - Help me apply issta reproducibility to my current project
 name_zh: "ISSTA 可复现性"
-description_ar: "يُستخدم عند تقوية أدلة قابلية التكرار والتحقق في ISSTA، بما يغطي البرامج الخاضعة للاختبار وإصدارات المعايير المثبّتة، والبذور العشوائية وميزانيات المهلة، والإفصاح عن عدم الحتمية في التشويش والتحليل، وتتبع الادعاء إلى الدليل، وبيانات توافر الأداة، والحفاظ على اتساق المنتج مع جداول الورقة."
 description_zh: "加强 ISSTA 的可复现与可验证证据：固定被测程序和基准版本、记录随机种子与超时预算、披露模糊测试和分析的非确定性，建立每条主张到证据的可追溯性，给出工具可用性声明，并保持产物与论文表格一致。"
 examples_zh:
   - "帮我为主张和实验表格建立对应关系，确保 ISSTA 产物能复现每个数字"
   - "我们的模糊测试有随机性，ISSTA 投稿里该怎么披露随机种子和多次运行结果？"
-examples_ar:
-  - "استخدم قابلية التكرار في ISSTA لهذه المهمة"
-  - "ساعدني في تطبيق قابلية التكرار في ISSTA على مشروعي الحالي"
 ---
 
 # ISSTA Reproducibility

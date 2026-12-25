@@ -1,6 +1,5 @@
 ---
 name: sqlmap
-name_ar: "أداة sqlmap"
 description: >-
   Detect and exploit SQL injection with sqlmap. Use when a user asks to test for
   SQL injection, extract database contents, bypass authentication via SQLi,
@@ -11,7 +10,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - sqlmap
   - sql-injection
@@ -22,15 +20,11 @@ examples:
   - Use sqlmap for this task
   - Help me apply sqlmap to my current project
 name_zh: "sqlmap SQL 注入检测"
-description_ar: "اكتشف واستغل حقن SQL باستخدام sqlmap. استخدمه عندما يطلب المستخدم اختبار حقن SQL، أو استخراج محتويات قاعدة البيانات، أو تجاوز المصادقة عبر SQLi، أو أتمتة اختبار الحقن، أو تفريغ مخططات قواعد البيانات."
 description_zh: >-
   sqlmap 自动检测并利用 SQL 注入漏洞，支持 MySQL、PostgreSQL、MSSQL、Oracle、SQLite 等数据库与多种注入技术，可枚举数据库、导出表数据、读写服务器文件并通过注入执行系统命令。
 examples_zh:
   - "帮我确认登录表单的 username 参数是否存在 SQL 注入，并导出 users 表"
   - "用 sqlmap 爬取整个站点，检查所有表单和参数是否有注入点"
-examples_ar:
-  - "استخدم أداة sqlmap لهذه المهمة"
-  - "ساعدني في تطبيق أداة sqlmap على مشروعي الحالي"
 ---
 
 # sqlmap

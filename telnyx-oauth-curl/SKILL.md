@@ -1,6 +1,5 @@
 ---
 name: "telnyx-oauth-curl"
-name_ar: "OAuth — REST API (curl)"
 description: >-
   Implement OAuth 2.0 authentication flows for Telnyx API access. This skill provides REST API (curl) examples.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - oauth
@@ -18,14 +16,10 @@ examples:
   - Use telnyx oauth curl for this task
   - Help me apply telnyx oauth curl to my current project
 name_zh: "Telnyx OAuth 2.0 认证（cURL）"
-description_ar: "نفّذ تدفقات مصادقة OAuth 2.0 للوصول إلى Telnyx API. توفّر هذه المهارة أمثلة REST API (curl)."
 description_zh: "用 cURL 调用 Telnyx REST API 实现 Telnyx API 的 OAuth 2.0 认证流程，获取和刷新访问令牌并用于 API 调用，以 Bearer API Key 鉴权并处理 429/422/401 响应。"
 examples_zh:
   - "用 cURL 调用 REST API 实现 Telnyx API 的 OAuth 2.0 取令牌和刷新流程"
   - "用 cURL 调 REST API，帮我排查 OAuth 访问令牌过期后调用 Telnyx API 返回 401 的问题"
-examples_ar:
-  - "استخدم OAuth — REST API (curl) لهذه المهمة"
-  - "ساعدني في تطبيق OAuth — REST API (curl) على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

@@ -1,6 +1,5 @@
 ---
 name: "journal-of-environmental-economics-and-management"
-name_ar: "دليل التقديم إلى مجلة اقتصاديات البيئة والإدارة (JEEM)"
 description: >-
   Use when targeting Journal of Environmental Economics and Management (JEEM) or deciding whether an environmental- or resource-economics manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - environmental
@@ -19,14 +17,10 @@ examples:
   - Use journal of environmental economics and management for this task
   - Help me apply journal of environmental economics and management to my current project
 name_zh: "《Journal of Environmental Economics and Management》期刊匹配"
-description_ar: "استخدم هذه المهارة عند استهداف مجلة اقتصاديات البيئة والإدارة (JEEM) أو عند تحديد ما إذا كانت مخطوطة في اقتصاديات البيئة أو الموارد تناسب هذه المجلة. تضمّن ملاءمة المجلة، وصياغة الإطار، ومعيار المنهج والأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، ومبادئ الرفض المكتبي."
 description_zh: "判断环境经济学、资源经济学与气候能源政策类稿件能否达到 JEEM（环境经济与管理杂志）的发表标准，围绕外部性、估值、识别策略与结构模型给出框定建议、文风要求和投稿前自查重点。"
 examples_zh:
   - "这篇关于碳税与外部性的环境经济稿能投 JEEM 吗？"
   - "按 JEEM 的口径检查识别策略和方法证据是不是够强"
-examples_ar:
-  - "استخدم دليل التقديم إلى مجلة اقتصاديات البيئة والإدارة (JEEM) لهذه المهمة"
-  - "ساعدني في تطبيق دليل التقديم إلى مجلة اقتصاديات البيئة والإدارة (JEEM) على مشروعي الحالي"
 ---
 
 # Journal of Environmental Economics and Management (journal-of-environmental-economics-and-management)

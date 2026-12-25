@@ -1,6 +1,5 @@
 ---
 name: "ahr-citation-and-style"
-name_ar: "الاستشهاد والأسلوب AHR"
 description: >-
   Use when formatting citations and notes for an American Historical Review (AHR) manuscript. The AHR follows the Chicago Manual of Style with all references in footnotes/endnotes — no bibliography or works-cited list and no in-text parenthetical citation. Gets the note apparatus right; it does not write the prose or argument.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ahr
   - citation
@@ -18,14 +16,10 @@ examples:
   - Use ahr citation and style for this task
   - Help me apply ahr citation and style to my current project
 name_zh: "《The American Historical Review》引文格式"
-description_ar: "يُستخدم عند تنسيق الاستشهادات والملاحظات لمخطوطة American Historical Review (AHR). تتبع AHR دليل أسلوب شيكاغو مع جميع المراجع في الحواشي/التذييلات — بلا قائمة مراجع أو أعمال مستشهد بها وبلا استشهاد داخلي بين قوسين. يضبط جهاز الحواشي؛ ولا يكتب النثر أو الحجة."
 description_zh: "按 Chicago 手册为《The American Historical Review》（AHR）稿件整理引文和注释：全部引用放入脚注或尾注，不设参考文献表、不用正文夹注，并正确著录档案、书籍和数字化材料，保持 AHR 较高的注释篇幅。"
 examples_zh:
   - "帮我把 AHR 稿件的参考文献改成 Chicago 脚注，去掉文末参考文献表"
   - "引用档案馆手稿和数字化档案的注释该怎么写？"
-examples_ar:
-  - "استخدم الاستشهاد والأسلوب AHR لهذه المهمة"
-  - "ساعدني في تطبيق الاستشهاد والأسلوب AHR على مشروعي الحالي"
 ---
 
 # Citation & Chicago Style (ahr-citation-and-style)

@@ -1,6 +1,5 @@
 ---
 name: "jcf-topic-selection"
-name_ar: "اختيار الموضوع — JCF"
 description: >-
   Use when judging whether a corporate-finance question fits the Journal of Corporate Finance (JCF) and whether it suits a full-length or "shorter format" paper. Helps scope the idea to JCF's empirical/theoretical corporate-finance remit; it does not run analysis or draft text.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jcf
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use jcf topic selection for this task
   - Help me apply jcf topic selection to my current project
 name_zh: "《Journal of Corporate Finance》选题定位"
-description_ar: "استخدمها عند الحكم على مدى ملاءمة سؤال في تمويل الشركات لـ Journal of Corporate Finance (JCF) وما إذا كان يناسب ورقة كاملة الطول أو «صيغة أقصر». تساعد على تحديد نطاق الفكرة وفق اختصاص JCF في تمويل الشركات التجريبي/النظري؛ ولا تجري التحليل ولا تصوغ النص."
 description_zh: "判断一个公司金融问题是否契合 Journal of Corporate Finance 的实证或理论版图，并决定投全长论文还是该刊的短篇格式，帮助在动笔和跑分析前框定题目范围。"
 examples_zh:
   - "这个关于高管薪酬的选题投 Journal of Corporate Finance 合适吗，还是该投会计类期刊？"
   - "我的论文该按 JCF 的长文还是 shorter format 来准备？"
-examples_ar:
-  - "استخدم اختيار الموضوع — JCF لهذه المهمة"
-  - "ساعدني في تطبيق اختيار الموضوع — JCF على مشروعي الحالي"
 ---
 
 # Topic Selection (jcf-topic-selection)

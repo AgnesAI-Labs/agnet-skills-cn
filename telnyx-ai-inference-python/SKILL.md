@@ -1,6 +1,5 @@
 ---
 name: "telnyx-ai-inference-python"
-name_ar: "استدلال الذكاء الاصطناعي — Python SDK"
 description: >-
   Access Telnyx LLM inference APIs, embeddings, and AI analytics for call insights and summaries. This skill provides Python SDK examples.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - ai
@@ -19,14 +17,10 @@ examples:
   - Use telnyx ai inference python for this task
   - Help me apply telnyx ai inference python to my current project
 name_zh: "Telnyx AI 推理与通话洞察（Python）"
-description_ar: "الوصول إلى واجهات استدلال LLM من Telnyx والتضمينات وتحليلات الذكاء الاصطناعي لرؤى المكالمات وملخصاتها. توفّر هذه المهارة أمثلة Python SDK."
 description_zh: "使用 Telnyx Python SDK 访问 LLM 推理与 embeddings API，并用 AI 分析产出通话洞察和摘要。"
 examples_zh:
   - "用 Python SDK 调 Telnyx LLM 推理并打印回复"
   - "用 Python 请求通话洞察和摘要"
-examples_ar:
-  - "استخدم استدلال الذكاء الاصطناعي — Python SDK لهذه المهمة"
-  - "ساعدني في تطبيق استدلال الذكاء الاصطناعي — Python SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

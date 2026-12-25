@@ -1,23 +1,17 @@
 ---
 name: repo-story-time
-name_ar: "حكاية المستودع"
 name_zh: "仓库故事化"
-description_ar: "يولّد ملخصًا شاملًا للمستودع وقصة سردية من سجل الالتزامات"
 description: Generate a comprehensive repository summary and narrative story from commit history
 description_zh: "从提交历史生成完整的仓库总结与叙事故事：仓库考古、代码模式分析与叙事综合，揭示项目背后的演进脉络。要回顾仓库历史或写项目故事时使用。"
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 examples:
   - "Tell the story of this repo's history"
   - "Summarize how this project evolved"
 examples_zh:
   - "讲讲这个仓库的历史故事"
   - "总结一下这个项目是怎么演进的"
-examples_ar:
-  - "احكِ قصة تاريخ هذا المستودع"
-  - "لخّص كيف تطور هذا المشروع"
 author: GitHub
 version: 1.0.0
 tags:

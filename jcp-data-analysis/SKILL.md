@@ -1,6 +1,5 @@
 ---
 name: "jcp-data-analysis"
-name_ar: "تحليل البيانات — JCP"
 description: >-
   Use when analyzing experimental data for a Journal of Consumer Psychology (JCP) manuscript — ANOVA/regression on the effect, measured and experimental mediation, moderation and moderated mediation, measurement of the process, and the rigor-era reporting standards. Analyzes the studies; it does not design them (jcp-methods).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jcp
   - data
@@ -18,14 +16,10 @@ examples:
   - Use jcp data analysis for this task
   - Help me apply jcp data analysis to my current project
 name_zh: "《Journal of Consumer Psychology》数据分析"
-description_ar: "استخدمها عند تحليل بيانات تجريبية لمخطوطة Journal of Consumer Psychology (JCP) — ANOVA/الانحدار على التأثير، والوساطة المقاسة والتجريبية، والتعديل والوساطة المعدّلة، وقياس العملية، ومعايير التقرير في عصر الصرامة. تحلّل الدراسات؛ ولا تصممها (jcp-methods)."
 description_zh: "分析 Journal of Consumer Psychology 的实验数据：对效应做方差分析与回归、测量中介与实验式中介、调节与有调节的中介、过程测量，并按该刊后严谨性改革后的报告标准呈现效应量、置信区间和排除标准。"
 examples_zh:
   - "我跑的中介被审稿人说只是相关，按 Journal of Consumer Psychology 的标准该怎么补过程证据？"
   - "JCP 现在要求怎么报告效应量和置信区间？帮我把这三组实验的结果表补齐"
-examples_ar:
-  - "استخدم تحليل البيانات — JCP لهذه المهمة"
-  - "ساعدني في تطبيق تحليل البيانات — JCP على مشروعي الحالي"
 ---
 
 # Data Analysis (jcp-data-analysis)

@@ -1,6 +1,5 @@
 ---
 name: scientific-writing
-name_ar: "الكتابة العلمية"
 description: >-
   Drafts, revises, and audits scientific manuscripts or reports with explicit
   evidence provenance, reporting-guideline coverage, authorship accountability,
@@ -13,7 +12,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - scientific
   - writing
@@ -21,15 +19,11 @@ examples:
   - Use scientific writing for this task
   - Help me apply scientific writing to my current project
 name_zh: "科学论文写作"
-description_ar: "يصوغ ويراجع ويدقق المخطوطات أو التقارير العلمية مع مصدر أدلة صريح وتغطية لإرشادات الإبلاغ ومساءلة التأليف وضوابط السرية وفحوص الاتساق المحلية. يُستخدم لأقسام المخطوطة والمراجع والإقرارات والجداول والأشكال أو إعداد التقديم عندما تكون الدقة العلمية وقابلية التتبع مهمتين."
 description_zh: >-
   起草、修订和审查科学论文或报告，要求证据可溯源、覆盖报告规范、明确作者责任，并做保密控制与本地一致性检查，适合稿件章节、参考文献、声明和投稿准备。
 examples_zh:
   - "帮我根据实验记录起草方法部分的初稿，每个数据都要对应到原始来源"
   - "审查这份投稿稿件的统计报告是否符合 CONSORT 规范"
-examples_ar:
-  - "استخدم الكتابة العلمية لهذه المهمة"
-  - "ساعدني في تطبيق الكتابة العلمية على مشروعي الحالي"
 ---
 
 # Scientific Writing

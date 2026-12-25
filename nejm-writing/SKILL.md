@@ -1,6 +1,5 @@
 ---
 name: "nejm-writing"
-name_ar: "كتابة NEJM"
 description: >-
   Use to structure and tighten an NEJM Original Article into terse IMRAD — short main text (~2700 words), limited references, claim-first results, and a sober discussion with explicit limitations and calibrated clinical implications. Enforces NEJM's plain, concise house style.
 author: "brycewang-stanford"
@@ -9,21 +8,16 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - nejm
 examples:
   - Use nejm writing for this task
   - Help me apply nejm writing to my current project
 name_zh: "《The New England Journal of Medicine》写作规范"
-description_ar: "استخدمه لبناء وتشديد مقال Original Article في NEJM إلى IMRAD مقتضب — متن رئيسي قصير (~2700 كلمة)، ومراجع محدودة، ونتائج تبدأ بالادعاء، ومناقشة رصينة بحدود صريحة وآثار سريرية معايرة. يفرض أسلوب NEJM الواضح والموجز."
 description_zh: "把 NEJM 原创论文收紧成简洁的 IMRAD 结构：正文约 2700 词、参考文献约 40 条，结果先给结论，讨论保持克制并写明局限与切合临床的意义。适合解决引言堆成文献综述、方法细节塞进正文或讨论夸大结论等问题。"
 examples_zh:
   - "帮我把这篇 NEJM 原创论文压到 2700 词左右并理顺 IMRAD 结构"
   - "导师说讨论把临床意义写过头了，按 NEJM 的文风该怎么改？"
-examples_ar:
-  - "استخدم كتابة NEJM لهذه المهمة"
-  - "ساعدني في تطبيق كتابة NEJM على مشروعي الحالي"
 ---
 
 # Main-Text Writing (nejm-writing)

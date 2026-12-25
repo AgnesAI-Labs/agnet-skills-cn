@@ -1,6 +1,5 @@
 ---
 name: "detecting-evasion-techniques-in-endpoint-logs"
-name_ar: "كشف تقنيات التهرب في سجلات نقاط النهاية"
 description: >-
   'Detects defense evasion techniques used by adversaries in endpoint logs including log tampering, timestomping, process injection, and security tool disabling. Use when investigating suspicious endpoint behavior, building detection rules for evasion tactics, or conducting threat hunting for stealthy adversary activity. Activates for requests involving evasion detection, defense evasion analysis, log tampering detection, or MITRE ATT&CK TA0005. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - evasion
   - techniques
@@ -19,14 +17,10 @@ examples:
   - Use detecting evasion techniques in endpoint logs for this task
   - Help me apply detecting evasion techniques in endpoint logs to my current project
 name_zh: "终端日志防御规避检测"
-description_ar: "يكشف تقنيات التهرب الدفاعي التي يستخدمها الخصوم في سجلات نقاط النهاية، بما فيها العبث بالسجلات وتلاعب الطوابع الزمنية وحقن العمليات وتعطيل أدوات الأمان. استخدمها عند التحقيق في سلوك مشبوه على نقطة نهاية، أو بناء قواعد كشف لتكتيكات التهرب، أو إجراء صيد تهديدات لنشاط خصم خفي. يتفعّل للطلبات المتعلقة بكشف التهرب أو تحليل التهرب الدفاعي أو كشف العبث بالسجلات أو MITRE ATT&CK TA0005."
 description_zh: "从终端日志中识别日志篡改、时间戳伪造、进程注入和安全工具被禁用等防御规避手法（MITRE ATT&CK TA0005），适用于调查可疑终端行为、编写规避检测规则或开展威胁狩猎。"
 examples_zh:
   - "排查终端日志里有没有安全日志被清空或时间戳被篡改的迹象"
   - "分析这批事件日志中是否存在关闭 Defender 的防御规避操作"
-examples_ar:
-  - "استخدم كشف تقنيات التهرب في سجلات نقاط النهاية لهذه المهمة"
-  - "ساعدني في تطبيق كشف تقنيات التهرب في سجلات نقاط النهاية على مشروعي الحالي"
 ---
 # Detecting Evasion Techniques in Endpoint Logs
 

@@ -1,6 +1,5 @@
 ---
 name: whatweb
-name_ar: "أداة WhatWeb"
 description: >-
   Identify web technologies, frameworks, CMS platforms, and server
   configurations on target websites. Use when tasks involve web technology
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - fingerprinting
   - reconnaissance
@@ -25,15 +23,11 @@ examples:
   - Use whatweb for this task
   - Help me apply whatweb to my current project
 name_zh: "WhatWeb 指纹识别"
-description_ar: "يحدّد تقنيات الويب وأطر العمل ومنصات CMS وإعدادات الخوادم على المواقع المستهدفة. يُستخدم عندما تتضمن المهام بصمة تقنيات الويب، أو تحديد إصدارات CMS (WordPress، Drupal، Joomla)، أو اكتشاف خوادم الويب (Apache، Nginx، IIS)، أو العثور على أطر JavaScript، أو اكتشاف وجود WAF، أو رسم خريطة حزمة التقنيات للهدف أثناء الاستطلاع."
 description_zh: >-
   识别目标网站的 Web 技术栈、框架、CMS 平台（WordPress、Drupal、Joomla）、Web 服务器、JavaScript 库和 WAF，用于侦察与资产测绘。
 examples_zh:
   - "用 WhatWeb 扫一下目标域名的所有子域并识别 CMS 版本"
   - "检测这个站点用了什么 Web 服务器和 WAF"
-examples_ar:
-  - "استخدم أداة WhatWeb لهذه المهمة"
-  - "ساعدني في تطبيق أداة WhatWeb على مشروعي الحالي"
 ---
 
 # WhatWeb

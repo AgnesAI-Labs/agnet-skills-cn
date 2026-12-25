@@ -1,6 +1,5 @@
 ---
 name: "red-review-process"
-name_ar: "عملية مراجعة RED"
 description: >-
   Use when understanding or planning around the Review of Economic Dynamics (RED) editorial process — the editor desk/suitability screen, single-anonymized refereeing with a minimum of two reviewers, and RED's fast-review orientation without promising a fixed decision date. Sets expectations and timelines; it is not the submission preflight (see red-submission).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - red
   - review
@@ -18,14 +16,10 @@ examples:
   - Use red review process for this task
   - Help me apply red review process to my current project
 name_zh: "《Review of Economic Dynamics》审稿流程"
-description_ar: "استخدمه عند فهم أو التخطيط حول العملية التحريرية لـ Review of Economic Dynamics (RED) — فحص المكتب/الملاءمة لدى المحرر، والتحكيم بإخفاء هوية أحادي بمحكمين اثنين على الأقل، وتوجه RED نحو المراجعة السريعة دون وعد بتاريخ قرار محدد. يضبط التوقعات والجداول الزمنية؛ ليس فحص ما قبل التقديم (راجع red-submission)."
 description_zh: "说明《Review of Economic Dynamics》（RED）的编辑流程与时间预期：先经编辑初筛判断是否适合本刊，再进入单匿名（非双盲）审稿且至少两位审稿人，RED 以快速审稿为导向但并不承诺固定决定日期。适合投稿前后设定预期，不替代投稿前检查。"
 examples_zh:
   - "RED 是不是双盲审稿？先帮我理解它的编辑初筛和审稿周期"
   - "投稿 RED 后决定一般多久出来？如果被拒该怎么看原因？"
-examples_ar:
-  - "استخدم عملية مراجعة RED لهذه المهمة"
-  - "ساعدني في تطبيق عملية مراجعة RED على مشروعي الحالي"
 ---
 
 # Review Process at RED (red-review-process)

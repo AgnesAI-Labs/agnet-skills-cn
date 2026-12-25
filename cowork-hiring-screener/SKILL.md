@@ -1,6 +1,5 @@
 ---
 name: cowork-hiring-screener
-name_ar: "فرز المتقدمين"
 description: >-
   Point Cowork at a folder of resumes plus a job description -- screens every
   candidate against the actual requirements, produces a ranked shortlist with
@@ -12,7 +11,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - cowork
   - hiring
@@ -21,15 +19,11 @@ examples:
   - Use cowork hiring screener for this task
   - Help me apply cowork hiring screener to my current project
 name_zh: "简历初筛助手"
-description_ar: "وجّه Cowork إلى مجلد سير ذاتية مع وصف وظيفي — يفرز كل مرشح مقابل المتطلبات الفعلية، وينتج قائمة مختصرة مرتبة بالأدلة، ويصوغ رسائل قبول/رفض، ويبني عدّات مقابلة لأفضل المرشحين. يتزاوج مع hiring-scorecard لمرحلة المقابلة."
 description_zh: >-
   给一份职位描述和一批简历，按实际要求逐项筛选候选人，给出带证据的排序名单，起草推进或拒绝邮件，并为入围者准备面试材料。
 examples_zh:
   - "这是产品经理的 JD 和一堆简历，帮我筛出前五名并说明匹配依据"
   - "根据筛选结果给通过和不通过的候选人分别起草通知邮件"
-examples_ar:
-  - "استخدم فرز المتقدمين لهذه المهمة"
-  - "ساعدني في تطبيق فرز المتقدمين على مشروعي الحالي"
 ---
 
 # Cowork Hiring Screener

@@ -7,13 +7,8 @@ description_zh: >-
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-description_ar: "أعد كتابة المطالبات الغامضة أو غير الفعّالة أو غير المستقرة إلى نسخة يمكنك نسخها واستخدامها مباشرةً، وشخّص المشكلة من مخرجات الفشل الفعلية قبل التحسين التكراري. يشمل مطالبات المحادثة ومطالبات النظام وتعليمات الوكلاء والإجابات المقيّدة بالمصادر والمخرجات المنظّمة."
-name_ar: "محسّن المطالبات"
-category_name_ar: "إنتاجية المكتب"
 examples_zh:
   - 帮我优化一下这个提示词：「帮我写一篇关于人工智能的文章」，让 AI 生成的内容更专业、更有深度。
-examples_ar:
-  - "حسّن هذه المطالبة، \"اكتب مقالًا عن الذكاء الاصطناعي\"، بحيث تكون المخرجات أكثر احترافية وعمقًا."
 examples:
   - Improve this prompt, "Write an article about AI", so the output is more professional and in depth.
 author: agnes

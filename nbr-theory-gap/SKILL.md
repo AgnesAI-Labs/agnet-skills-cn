@@ -1,6 +1,5 @@
 ---
 name: "nbr-theory-gap"
-name_ar: "فجوة النظرية في 南开管理评论"
 description: >-
   Use to articulate the theoretical gap and contribution for 《南开管理评论》 (Nankai Business Review) — turning a set of construct relationships into a statement of what existing management theory cannot explain and what this paper adds (concept / proposition / framework / boundary condition). Use when the contribution still reads as "we test whether X affects Y".
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - nbr
   - theory
@@ -18,14 +16,10 @@ examples:
   - Use nbr theory gap for this task
   - Help me apply nbr theory gap to my current project
 name_zh: "《南开管理评论》理论缺口"
-description_ar: "استخدمه لصياغة الفجوة النظرية والمساهمة لـ《南开管理评论》(Nankai Business Review) — تحويل مجموعة علاقات بين البنى إلى بيان لما لا تستطيع النظرية الإدارية القائمة تفسيره وما تضيفه هذه الورقة (مفهوم / اقتراح / إطار / شرط حدود). استخدمه عندما تظل المساهمة تُقرأ كـ«نختبر ما إذا كان X يؤثر على Y»."
 description_zh: "帮《南开管理评论》稿件把构念关系提升为理论缺口与贡献：区分解释、机制和整合边界三类缺口，用 G0 到 G3 分级自评，给出新概念、新命题或新框架的贡献落点和三处闭环检查。"
 examples_zh:
   - "我的引言只写 X 与 Y 研究不足，《南开管理评论》审稿人会嫌是数空白吗？"
   - "帮我把只是验证了已有理论的说法升级为 G2 理论缺口和边界条件贡献"
-examples_ar:
-  - "استخدم فجوة النظرية في 南开管理评论 لهذه المهمة"
-  - "ساعدني في تطبيق فجوة النظرية في 南开管理评论 على مشروعي الحالي"
 ---
 
 # 理论缺口与贡献（nbr-theory-gap）

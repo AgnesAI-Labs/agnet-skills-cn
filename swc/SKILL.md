@@ -1,6 +1,5 @@
 ---
 name: swc
-name_ar: "SWC"
 description: >-
   SWC (Speedy Web Compiler) is a Rust-based compiler and minifier for JavaScript
   and TypeScript, used as a faster replacement for Babel and Terser. Use when a
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - compiler
   - rust
@@ -24,15 +22,11 @@ examples:
   - Use swc for this task
   - Help me apply swc to my current project
 name_zh: "SWC 编译与压缩"
-description_ar: "SWC (Speedy Web Compiler) مصرّف ومصغّر لـ JavaScript وTypeScript مبني بـ Rust، يُستخدم بديلًا أسرع لـ Babel وTerser. استخدمه عندما يطلب المستخدم تصريف TypeScript أو JSX بـ swc، أو تهيئة .swcrc، أو استبدال babel-jest بـ @swc/jest، أو تصغير الشيفرة، أو استخدام واجهة @swc/core API، أو فهم سبب بناء Next.js بـ SWC."
 description_zh: >-
   基于 Rust 的 JavaScript 与 TypeScript 编译器和压缩器 SWC，可替代 Babel 与 Terser，支持 .swcrc 配置、@swc/core API、@swc/jest 以及模块格式转换。
 examples_zh:
   - "用 swc 把 TypeScript 库编译成 ESM 和 CommonJS 两种产物"
   - "把项目里的 babel-jest 换成 @swc/jest 加快测试"
-examples_ar:
-  - "استخدم SWC لهذه المهمة"
-  - "ساعدني في تطبيق SWC على مشروعي الحالي"
 ---
 
 # SWC — Rust-Based JavaScript and TypeScript Compiler

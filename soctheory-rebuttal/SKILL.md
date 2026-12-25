@@ -1,6 +1,5 @@
 ---
 name: "soctheory-rebuttal"
-name_ar: "الرد على المحكّمين في Sociological Theory"
 description: >-
   Use when writing the response document for a Sociological Theory (ST) Revise & Resubmit — structuring point-by-point replies that show the theory was genuinely strengthened, not just defended. Drafts the response; revise the manuscript's theory FIRST (soctheory-theory-construction / soctheory-argument-development) before writing the letter.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - soctheory
   - rebuttal
@@ -17,14 +15,10 @@ examples:
   - Use soctheory rebuttal for this task
   - Help me apply soctheory rebuttal to my current project
 name_zh: "《Sociological Theory》审稿回复"
-description_ar: "استخدمه عند كتابة وثيقة الرد على Revise & Resubmit في Sociological Theory (ST) — بناء ردود نقطةً بنقطة تُظهر أن النظرية تعزّزت فعلًا لا أنها دُفعت فقط. يصوغ الرد؛ ونقّح نظرية المخطوطة أولًا (soctheory-theory-construction / soctheory-argument-development) قبل كتابة الخطاب."
 description_zh: "撰写《Sociological Theory》修改再投的回复文件：逐条作答并展示理论确实得到加强而非只是辩护，先修订理论再动笔，合理安排互相冲突的审稿要求；不代替理论修改。"
 examples_zh:
   - "收到 ST 的大修决定，帮我起草逐条回复文件"
   - "审稿人要求相互冲突，帮我写 ST 回复里怎么调和并说明理论改动"
-examples_ar:
-  - "استخدم الرد على المحكّمين في Sociological Theory لهذه المهمة"
-  - "ساعدني في تطبيق الرد على المحكّمين في Sociological Theory على مشروعي الحالي"
 ---
 
 # R&R Response Document (soctheory-rebuttal)

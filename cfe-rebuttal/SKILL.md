@@ -1,6 +1,5 @@
 ---
 name: "cfe-rebuttal"
-name_ar: "رد CFE"
 description: >-
   Use when responding to reviewer reports for a Journal-of-Finance-and-Economics double-blind R&R. Produces the point-by-point response letter and aligned manuscript edits.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cfe
   - rebuttal
@@ -17,14 +15,10 @@ examples:
   - Use cfe rebuttal for this task
   - Help me apply cfe rebuttal to my current project
 name_zh: "《财经研究》审稿回复"
-description_ar: "تُستخدم عند الرد على تقارير المراجعين لمراجعة وإعادة إرسال مزدوجة التعمية في Journal of Finance and Economics. ينتج خطاب رد نقطة بنقطة وتعديلات مخطوطة متوافقة."
 description_zh: "应对《财经研究》双盲 R&R 的审稿意见：先改正文再写逐条回复信，保证回复内容与修订后的稿件一致，并注意双盲匿名要求，避免在回复中泄露作者身份。"
 examples_zh:
   - "收到《财经研究》的 R&R，帮我按双盲要求写逐条回复信"
   - "审稿意见有三位，怎么把回复信和正文修改对应起来"
-examples_ar:
-  - "استخدم رد CFE لهذه المهمة"
-  - "ساعدني في تطبيق رد CFE على مشروعي الحالي"
 ---
 
 # 修改回复（cfe-rebuttal）

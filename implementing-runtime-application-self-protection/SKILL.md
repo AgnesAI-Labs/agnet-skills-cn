@@ -1,6 +1,5 @@
 ---
 name: "implementing-runtime-application-self-protection"
-name_ar: "الحماية الذاتية للتطبيقات وقت التشغيل"
 description: >-
   Deploy Runtime Application Self-Protection (RASP) agents to detect and block attacks from within application runtime, covering OpenRASP integration, attack pattern detection, and security policy configuration for Java and Python web applications.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - runtime
   - application
@@ -19,14 +17,10 @@ examples:
   - Use implementing runtime application self protection for this task
   - Help me apply implementing runtime application self protection to my current project
 name_zh: "RASP 运行时应用自保护"
-description_ar: "ينشر وكلاء Runtime Application Self-Protection (RASP) لكشف وحظر الهجمات من داخل وقت تشغيل التطبيق، ويغطي تكامل OpenRASP، وكشف أنماط الهجوم، وإعداد سياسات الأمان لتطبيقات الويب بلغة Java وPython."
 description_zh: "部署 OpenRASP 等运行时应用自保护（RASP）代理，在 Java 和 Python Web 应用内部拦截 SQL 查询、文件操作、命令执行与反序列化等危险调用，配置 OWASP Top 10 攻击检测策略并把告警遥测接入 SIEM。"
 examples_zh:
   - "用 OpenRASP 给我们的 Spring Boot 应用接入 RASP 并拦截 SQL 注入"
   - "怎么调低 OpenRASP 的告警阈值并把 RASP 日志接入 Splunk SIEM"
-examples_ar:
-  - "استخدم الحماية الذاتية للتطبيقات وقت التشغيل لهذه المهمة"
-  - "ساعدني في تطبيق الحماية الذاتية للتطبيقات وقت التشغيل على مشروعي الحالي"
 ---
 
 # Implementing Runtime Application Self-Protection

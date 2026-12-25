@@ -1,6 +1,5 @@
 ---
 name: stripe-testing
-name_ar: "اختبار Stripe"
 description: >-
   Test and debug Stripe payment integrations from the terminal with the Stripe
   CLI. Use when someone needs to verify webhook handling, simulate payment
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - stripe
   - payments
@@ -25,15 +23,11 @@ examples:
   - Use stripe testing for this task
   - Help me apply stripe testing to my current project
 name_zh: "Stripe CLI 测试调试"
-description_ar: "اختبر وصحّح تكاملات مدفوعات Stripe من الطرفية باستخدام Stripe CLI. استخدمه عندما يحتاج أحد إلى التحقق من معالجة webhook، أو محاكاة تدفقات الدفع، أو تصحيح أخطاء الرسوم الفاشلة، أو التحقق من دورة حياة الاشتراك بساعات اختبار، أو استكشاف أخطاء Stripe API. كلمات التفعيل: stripe، payment testing، webhook debugging، stripe listen، stripe trigger، charge failed، subscription error، payment intent، checkout session، test clock."
 description_zh: >-
   使用 Stripe CLI 在终端测试和调试支付集成，覆盖 stripe listen 转发与验签 Webhook、stripe trigger 模拟事件、用测试卡诊断扣款失败以及用 test clock 验证订阅生命周期。
 examples_zh:
   - "帮我用 stripe listen 验证本地 Webhook 处理程序能不能正确验签"
   - "订阅续费失败了，帮我用 Stripe CLI 和 test clock 复现调试"
-examples_ar:
-  - "استخدم اختبار Stripe لهذه المهمة"
-  - "ساعدني في تطبيق اختبار Stripe على مشروعي الحالي"
 ---
 
 # Stripe Testing

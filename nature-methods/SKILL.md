@@ -1,6 +1,5 @@
 ---
 name: "nature-methods"
-name_ar: "Nature Methods"
 description: >-
   Use when targeting Nature Methods or deciding whether a methods/tools manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - nature
   - methods
@@ -17,14 +15,10 @@ examples:
   - Use nature methods for this task
   - Help me apply nature methods to my current project
 name_zh: "《Nature Methods》期刊匹配"
-description_ar: "استخدمه عند استهداف Nature Methods أو تقرير ما إذا كانت مخطوطة مناهج/أدوات تناسب هذه المنصة. يشفّر ملاءمة المجلة، والتأطير، ومعيار المنهج والأدلة، وأسلوب المجلة، وإعادة التحقق الرسمي من التقديم، وقواعد الرفض المكتبي."
 description_zh: "方法或工具稿件能否投 Nature Methods：针对生命科学的新方法须具有通用性、能被他人在自身生物学问题上采用，并与现有方案充分基准比较，同时要求清晰技术说明和诚实评测。"
 examples_zh:
   - "我开发的单细胞分析方法投 Nature Methods 需要和哪些基线做对比？"
   - "按该刊要求评估这款成像工具的新意、通用性和基准测试"
-examples_ar:
-  - "استخدم Nature Methods لهذه المهمة"
-  - "ساعدني في تطبيق Nature Methods على مشروعي الحالي"
 ---
 
 # Nature Methods (nature-methods)

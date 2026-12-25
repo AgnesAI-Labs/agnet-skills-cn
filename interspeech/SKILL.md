@@ -1,6 +1,5 @@
 ---
 name: "interspeech"
-name_ar: "INTERSPEECH — المؤتمر الدولي لمعالجة الكلام"
 description: >-
   Use when targeting INTERSPEECH (INTERSPEECH) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for speech processing.
 author: "brycewang-stanford"
@@ -9,21 +8,16 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - interspeech
 examples:
   - Use interspeech for this task
   - Help me apply interspeech to my current project
 name_zh: "INTERSPEECH 会议匹配"
-description_ar: "استخدمه عند الاستهداف في INTERSPEECH أو عند تقرير مدى ملاءمة مخطوطة علوم حاسوب لهذه المنصة. يرمّز ملاءمة المؤتمر وتأطيره ومستوى الأدلة وفحوص دورة التقديم ونهج الرد على المراجعات ومخاطر الرفض الأولي لمعالجة الكلام."
 description_zh: "判断语音识别、语音合成、副语言、口语对话、音频语言建模和语音资源论文是否适合投 INTERSPEECH：要求有音频特有的评估、数据集和错误分析，并覆盖会议定位、投稿周期、审稿回复与桌拒风险。"
 examples_zh:
   - "我的音频语言建模论文适合投 INTERSPEECH 吗？"
   - "帮我按 INTERSPEECH 的标准评估这篇口语对话工作的音频评估设计"
-examples_ar:
-  - "استخدم INTERSPEECH — المؤتمر الدولي لمعالجة الكلام لهذه المهمة"
-  - "ساعدني في تطبيق INTERSPEECH — المؤتمر الدولي لمعالجة الكلام على مشروعي الحالي"
 ---
 
 # INTERSPEECH (INTERSPEECH)

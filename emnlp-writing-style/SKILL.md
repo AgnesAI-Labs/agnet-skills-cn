@@ -1,6 +1,5 @@
 ---
 name: "emnlp-writing-style"
-name_ar: "أسلوب كتابة EMNLP"
 description: >-
   Use when revising an EMNLP draft for the venue's empirical voice — phenomenon-first framing, claims scoped to tested languages and domains, examples tied to counted errors, a Limitations section with content, honest hedging calibrated to evidence strength, and ACL two-column discipline for long and short formats.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - emnlp
   - style
@@ -17,14 +15,10 @@ examples:
   - Use emnlp writing style for this task
   - Help me apply emnlp writing style to my current project
 name_zh: "EMNLP 写作规范"
-description_ar: "استخدمها عند مراجعة مسودة EMNLP للصوت التجريبي للمنصة — تأطير يبدأ بالظاهرة، وادعاءات محدودة اللغات والمجالات المختبرة، وأمثلة مرتبطة بأخطاء معدودة، وقسم Limitations بالمحتوى، وتحفّظ صادق معايَر لقوة الدليل، وانضباط عمودين ACL للصيغتين الطويلة والقصيرة."
 description_zh: "按 EMNLP 的实证口吻修改稿件：现象优先的表述、把结论限定在实测语言与领域内、用有计数依据的错误分析举例、写出有内容的 Limitations、让措辞与证据强度相称，并遵守 ACL 双栏长文/短文格式。"
 examples_zh:
   - "帮我改掉这篇 EMNLP 稿件里“LLMs 无法理解否定”这类过度概括的表述"
   - "按 EMNLP 的实证风格重写摘要和 Limitations，让声称和表格证据一致"
-examples_ar:
-  - "استخدم أسلوب كتابة EMNLP لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب كتابة EMNLP على مشروعي الحالي"
 ---
 
 # EMNLP Writing Style

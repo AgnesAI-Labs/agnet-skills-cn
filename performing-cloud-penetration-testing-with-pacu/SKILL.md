@@ -1,6 +1,5 @@
 ---
 name: "performing-cloud-penetration-testing-with-pacu"
-name_ar: "اختبار اختراق السحابة بـ Pacu"
 description: >-
   'Run authorized AWS penetration tests with Pacu, the open-source AWS exploitation framework, to enumerate IAM configuration, scan for privilege escalation paths, and test data access and lateral movement using compromised credentials. Use when conducting authorized red-team assessments of AWS environments, validating IAM policies and SCPs, or determining the blast radius of compromised AWS credentials. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - cloud
   - penetration
@@ -18,14 +16,10 @@ examples:
   - Use performing cloud penetration testing with pacu for this task
   - Help me apply performing cloud penetration testing with pacu to my current project
 name_zh: "Pacu AWS 云渗透测试"
-description_ar: "شغّل اختبارات اختراق AWS مصرّح بها باستخدام Pacu، إطار استغلال AWS مفتوح المصدر، لتعداد إعداد IAM، وفحص مسارات تصعيد الصلاحيات، واختبار الوصول إلى البيانات والحركة الجانبية ببيانات اعتماد مخترقة. استخدمه عند إجراء تقييمات فريق أحمر مصرّح بها لبيئات AWS، أو التحقق من سياسات IAM وSCPs، أو تحديد نطاق الأثر لبيانات اعتماد AWS المخترقة."
 description_zh: "在授权 AWS 渗透测试中用开源框架 Pacu 枚举 IAM 配置、扫描权限提升路径、测试数据访问和横向移动，评估被泄露凭据的影响范围并验证 IAM 策略、SCP 和权限边界是否有效。"
 examples_zh:
   - "用 Pacu 以受限测试凭据模拟 AWS 凭据泄露，枚举可提权的路径"
   - "用 Pacu 评估这组泄露的 AWS 凭据能造成多大影响"
-examples_ar:
-  - "استخدم اختبار اختراق السحابة بـ Pacu لهذه المهمة"
-  - "ساعدني في تطبيق اختبار اختراق السحابة بـ Pacu على مشروعي الحالي"
 ---
 
 # Performing Cloud Penetration Testing with Pacu

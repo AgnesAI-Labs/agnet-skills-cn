@@ -1,6 +1,5 @@
 ---
 name: "telnyx-numbers-compliance-java"
-name_ar: "امتثال الأرقام — Java SDK"
 description: >-
   Manage regulatory requirements, number bundles, supporting documents, and verified numbers for compliance. This skill provides Java SDK examples.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - numbers
@@ -19,14 +17,10 @@ examples:
   - Use telnyx numbers compliance java for this task
   - Help me apply telnyx numbers compliance java to my current project
 name_zh: "Telnyx 号码合规管理（Java）"
-description_ar: "أدِر المتطلبات التنظيمية وحزم الأرقام والمستندات الداعمة والأرقام المتحقق منها للامتثال. توفّر هذه المهارة أمثلة Java SDK."
 description_zh: "Telnyx Java SDK 示例，管理号码的监管要求（regulatory requirements）、号码包（number bundles）、证明文件和已验证号码，用于合规审核，覆盖客户端初始化与鉴权、限流错误处理。"
 examples_zh:
   - "用 Java SDK 查看这个号码需要的监管要求并上传证明文件"
   - "用 Java SDK，提交号码包并查询已验证号码的合规审核状态"
-examples_ar:
-  - "استخدم امتثال الأرقام — Java SDK لهذه المهمة"
-  - "ساعدني في تطبيق امتثال الأرقام — Java SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

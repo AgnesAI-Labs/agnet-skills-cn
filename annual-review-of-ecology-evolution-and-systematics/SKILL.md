@@ -1,6 +1,5 @@
 ---
 name: "annual-review-of-ecology-evolution-and-systematics"
-name_ar: "Annual Review of Ecology, Evolution, and Systematics"
 description: >-
   Use when targeting Annual Review of Ecology, Evolution, and Systematics (AREES) or deciding whether a proposed synthesis fits this invited-review-only venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - annual
   - review
@@ -20,14 +18,10 @@ examples:
   - Use annual review of ecology evolution and systematics for this task
   - Help me apply annual review of ecology evolution and systematics to my current project
 name_zh: "《Annual Review of Ecology, Evolution, and Systematics》匹配"
-description_ar: "يُستخدم عند استهداف Annual Review of Ecology, Evolution, and Systematics (AREES) أو تحديد ما إذا كانت مراجعة تركيبية مقترحة تناسب هذا المنبر المخصص للمراجعات المدعوة فقط. يضم معايير الملاءمة للمجلة والتأطير ومعيار المنهج والأدلة والأسلوب الداخلي وإعادة التحقق الرسمية قبل التقديم واستدلالات الرفض المكتبي."
 description_zh: "拟议的综合性综述是否适合只发邀稿综述的 Annual Review of Ecology, Evolution, and Systematics (AREES)？技能涵盖期刊匹配、框架、方法与证据门槛、体例及桌拒判断。"
 examples_zh:
   - "我想综述某个进化生态学方向，AREES 和普通期刊的综述栏目哪个合适"
   - "帮我按 AREES 的标准判断这份综述提案是否够权威全面"
-examples_ar:
-  - "استخدم Annual Review of Ecology, Evolution, and Systematics لهذه المهمة"
-  - "ساعدني في تطبيق Annual Review of Ecology, Evolution, and Systematics على مشروعي الحالي"
 ---
 
 # Annual Review of Ecology, Evolution, and Systematics (annual-review-of-ecology-evolution-and-systematics)

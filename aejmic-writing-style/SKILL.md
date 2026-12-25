@@ -1,6 +1,5 @@
 ---
 name: "aejmic-writing-style"
-name_ar: "أسلوب الكتابة AEJ: Micro"
 description: >-
   Use when prose buries the result or the abstract/intro do not land for an American Economic Journal: Microeconomics (AEJ: Micro) manuscript. Applies AEA house style and the theory-paper intro arc; it does not produce the result (see aejmic-theory-model) or build exhibits (see aejmic-tables-figures).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - aejmic
   - style
@@ -17,14 +15,10 @@ examples:
   - Use aejmic writing style for this task
   - Help me apply aejmic writing style to my current project
 name_zh: "《American Economic Journal: Microeconomics》写作规范"
-description_ar: "يُستخدم عندما يدفن النثر النتيجة أو لا يصل الملخص/المقدمة لمخطوطة American Economic Journal: Microeconomics (AEJ: Micro). يطبّق أسلوب AEA الداخلي وقوس مقدمة الورقة النظرية؛ ولا ينتج النتيجة (aejmic-theory-model) أو يبني المعروضات (aejmic-tables-figures)."
 description_zh: "按 AEA 体例打磨《American Economic Journal: Microeconomics》（AEJ: Micro）稿件文字，重点是把摘要和引言写成先抛问题、再讲模型与主结果的叙事弧线，让广泛微观读者一眼看懂贡献。适合结果被模型细节淹没时使用。"
 examples_zh:
   - "我的 AEJ Micro 引言一上来就写符号和模型，怎么改成先讲问题再给结果？"
   - "帮我把摘要重写，让它直接说出主结果而不是罗列我们做了什么"
-examples_ar:
-  - "استخدم أسلوب الكتابة AEJ: Micro لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب الكتابة AEJ: Micro على مشروعي الحالي"
 ---
 
 # Writing Style & the AEJ: Micro Intro Arc (aejmic-writing-style)

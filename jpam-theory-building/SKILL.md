@@ -1,6 +1,5 @@
 ---
 name: "jpam-theory-building"
-name_ar: "بناء النظرية في JPAM"
 description: >-
   Use when building the conceptual frame of a Journal of Policy Analysis and Management (JPAM) manuscript — the theory of change / logic model linking the policy lever to outcomes, the mechanism, and the scope conditions that govern transfer to other settings. Sharpens the argument; it does not run estimation or design identification.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jpam
   - theory
@@ -17,14 +15,10 @@ examples:
   - Use jpam theory building for this task
   - Help me apply jpam theory building to my current project
 name_zh: "《Journal of Policy Analysis and Management》理论构建"
-description_ar: "استخدم هذه المهارة عند بناء الإطار المفاهيمي لمخطوطة في Journal of Policy Analysis and Management (JPAM) — نظرية التغيير / النموذج المنطقي الذي يربط رافعة السياسة بالنتائج، والآلية، وشروط النطاق التي تحكم الانتقال إلى سياقات أخرى. تشحذ الحجة؛ ولا تنفذ التقدير ولا تصمم التحديد السببي."
 description_zh: "帮助 JPAM 稿件搭建变革理论或逻辑模型：说明政策杠杆为何、通过什么机制、对谁产生影响，以及在何种条件下可迁移到其他地区或规模，为后续成本收益和异质性分析定框架。"
 examples_zh:
   - "审稿人问 JPAM 稿子的机制是什么，帮我补写变革理论"
   - "帮我把 JPAM 稿件迁移到其他辖区的边界条件写清楚"
-examples_ar:
-  - "استخدم بناء النظرية في JPAM لهذه المهمة"
-  - "ساعدني في تطبيق بناء النظرية في JPAM على مشروعي الحالي"
 ---
 
 # Theory of Change & Mechanism (jpam-theory-building)

@@ -1,6 +1,5 @@
 ---
 name: "jel-writing-style"
-name_ar: "أسلوب الكتابة — JEL"
 description: >-
   Use when revising a Journal of Economic Literature (JEL) survey for the JEL voice — authoritative, accessible to non-specialist economists, long-form, signposted, with a strong opening and abstract. Polishes prose and structure; it does not design the framework (jel-organizing-framework) or assign codes (jel-classification-system).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jel
   - style
@@ -17,14 +15,10 @@ examples:
   - Use jel writing style for this task
   - Help me apply jel writing style to my current project
 name_zh: "《Journal of Economic Literature》写作风格"
-description_ar: "استخدمها عند مراجعة مسح Journal of Economic Literature (JEL) لصوت JEL — موثوق، ومتاح للاقتصاديين غير المتخصصين، وطويل، ومؤشر العناوين، بافتتاحية وملخص قويين. تصقل النص والبنية؛ ولا تصمم الإطار (jel-organizing-framework) ولا تسند الأكواد (jel-classification-system)."
 description_zh: "《Journal of Economic Literature》综述要写出权威、可读、长文且有路标的风格：面向非本领域经济学家讲授该领域，开头有力度，摘要写成综述式摘要而非「我们发现」式论文摘要。"
 examples_zh:
   - "我的 JEL 综述开头铺陈太多，帮我按综述口吻重写引言"
   - "把这篇综述的摘要改成 JEL 风格，让别人一眼看出领域全貌"
-examples_ar:
-  - "استخدم أسلوب الكتابة — JEL لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب الكتابة — JEL على مشروعي الحالي"
 ---
 
 # JEL Writing Style — the Survey Voice (jel-writing-style)

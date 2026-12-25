@@ -1,6 +1,5 @@
 ---
 name: "international-conference-for-high-performance-computing-networking-storage-and-analysis"
-name_ar: "المؤتمر الدولي للحوسبة عالية الأداء والشبكات والتخزين والتحليل"
 description: >-
   Use when targeting International Conference for High Performance Computing, Networking, Storage and Analysis (SC) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for HPC flagship.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - international
   - conference
@@ -23,14 +21,10 @@ examples:
   - Use international conference for high performance computing networking storage and analysis for this task
   - Help me apply international conference for high performance computing networking storage and analysis to my current project
 name_zh: "SC 会议匹配"
-description_ar: "استخدمه عند الاستهداف في المؤتمر الدولي للحوسبة عالية الأداء والشبكات والتخزين والتحليل (SC) أو عند تقرير مدى ملاءمة مخطوطة علوم حاسوب لهذه المنصة. يرمّز ملاءمة المؤتمر وتأطيره ومستوى الأدلة وفحوص دورة التقديم ونهج الرد على المراجعات ومخاطر الرفض الأولي للحدث الرائد في HPC."
 description_zh: "判断高性能计算、并行系统、科学计算、存储与网络论文是否适合投 SC 会议：看重规模、性能可移植性和科学或系统影响，并梳理投稿周期检查、审稿回复策略与直接拒稿风险。"
 examples_zh:
   - "我的大规模并行训练性能论文适合投 SC 吗？"
   - "SC 投稿前帮我核对这篇 HPC 论文的定位和证据强度"
-examples_ar:
-  - "استخدم المؤتمر الدولي للحوسبة عالية الأداء والشبكات والتخزين والتحليل لهذه المهمة"
-  - "ساعدني في تطبيق المؤتمر الدولي للحوسبة عالية الأداء والشبكات والتخزين والتحليل على مشروعي الحالي"
 ---
 
 # International Conference for High Performance Computing, Networking, Storage and Analysis (SC)

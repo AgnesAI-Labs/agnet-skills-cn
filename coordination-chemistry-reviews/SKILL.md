@@ -1,6 +1,5 @@
 ---
 name: "coordination-chemistry-reviews"
-name_ar: "Coordination Chemistry Reviews"
 description: >-
   Use when targeting Coordination Chemistry Reviews (CCR) or deciding whether a review fits this Elsevier venue for coordination, inorganic, and organometallic chemistry. Encodes the journal's fit, framing, evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - coordination
   - chemistry
@@ -18,14 +16,10 @@ examples:
   - Use coordination chemistry reviews for this task
   - Help me apply coordination chemistry reviews to my current project
 name_zh: "《Coordination Chemistry Reviews》期刊匹配"
-description_ar: "استخدمه عند استهداف Coordination Chemistry Reviews (CCR) أو تقرير ما إذا كانت مراجعة تناسب منصة Elsevier هذه لكيمياء التنسيق والكيمياء غير العضوية والعضوية المعدنية. يشفّر ملاءمة المجلة والتأطير ومعيار الأدلة والأسلوب المنزلي وإعادة الفحص الرسمي للتقديم واستدلالات الرفض المكتبي."
 description_zh: "判断综述稿件是否适合投 Elsevier 的 Coordination Chemistry Reviews（CCR），该刊只发配位、无机与金属有机化学领域的权威综述，强调对金属配合物等主题的批判性综合；覆盖综述契合、框架、体例与桌拒风险。"
 examples_zh:
   - "我这篇金属有机框架综述适合投 Coordination Chemistry Reviews 吗？"
   - "帮我按 CCR 的综述标准重构这篇配位化学文献的批判性综述"
-examples_ar:
-  - "استخدم Coordination Chemistry Reviews لهذه المهمة"
-  - "ساعدني في تطبيق Coordination Chemistry Reviews على مشروعي الحالي"
 ---
 
 # Coordination Chemistry Reviews (coordination-chemistry-reviews)

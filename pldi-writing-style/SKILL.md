@@ -1,6 +1,5 @@
 ---
 name: "pldi-writing-style"
-name_ar: "أسلوب كتابة PLDI"
 description: >-
   Use when revising a PLDI draft for the venue's voice — design insight before tool name, mechanisms instead of adjectives, a running example that carries the semantics, honest limitation statements, and prose that fits the single-column acmsmall journal format without padding toward the page cap.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - pldi
   - style
@@ -17,14 +15,10 @@ examples:
   - Use pldi writing style for this task
   - Help me apply pldi writing style to my current project
 name_zh: "PLDI 写作风格"
-description_ar: "استخدمه عند مراجعة مسودة PLDI لنبرة الجهة — الرؤية التصميمية قبل اسم الأداة، والآليات بدلاً من الصفات، ومثال جارٍ يحمل الدلالات، وبيانات قيود صادقة، ونثر يناسب تنسيق acmsmall الدوري بعمود واحد دون حشو نحو حد الصفحات."
 description_zh: "按 PLDI 的表达习惯修改草稿：先讲设计洞见再报名号，用机制而非形容词，用一个贯穿语义的运行示例，诚实写局限，并让单栏 acmsmall 期刊版式的行文自然而不是为凑页数注水。"
 examples_zh:
   - "帮我把 PLDI 论文改成先讲设计洞见再介绍工具，用运行示例串起全文"
   - "审稿人说我的 PLDI 草稿像在堆形容词，帮我用机制描述重写核心部分"
-examples_ar:
-  - "استخدم أسلوب كتابة PLDI لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب كتابة PLDI على مشروعي الحالي"
 ---
 
 # PLDI Writing Style

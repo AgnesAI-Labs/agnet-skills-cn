@@ -1,6 +1,5 @@
 ---
 name: "performing-cloud-native-threat-hunting-with-aws-detective"
-name_ar: "صيد التهديدات بـ AWS Detective"
 description: >-
   Investigate AWS security incidents using Amazon Detective's behavior graphs, built from CloudTrail, VPC Flow Logs, GuardDuty, and EKS audit logs, to trace entity timelines and profile IAM users, roles, EC2 instances, and IP addresses for lateral movement. Use when triaging GuardDuty findings, investigating a suspected AWS compromise, or reconstructing an attacker's activity timeline across AWS accounts.
 author: "juliosuas"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - cloud
   - native
@@ -20,14 +18,10 @@ examples:
   - Use performing cloud native threat hunting with aws detective for this task
   - Help me apply performing cloud native threat hunting with aws detective to my current project
 name_zh: "AWS Detective 云原生威胁狩猎"
-description_ar: "حقّق في حوادث أمن AWS باستخدام رسوم Amazon Detective السلوكية المبنية من CloudTrail وVPC Flow Logs وGuardDuty وسجلات تدقيق EKS، لتتبع الجداول الزمنية للكيانات وتوصيف مستخدمي IAM والأدوار ونسخ EC2 وعناوين IP للحركة الجانبية. استخدمه عند فرز نتائج GuardDuty، أو التحقيق في اختراق AWS مشتبه، أو إعادة بناء الخط الزمني لنشاط المهاجم عبر حسابات AWS."
 description_zh: "用 Amazon Detective 基于 CloudTrail、VPC Flow Logs、GuardDuty 和 EKS 审计日志构建行为图谱，追踪 IAM 用户、角色、EC2 实例和 IP 的时间线，分析 GuardDuty 发现、跨账号横向移动并还原攻击链。"
 examples_zh:
   - "用 AWS Detective 的行为图谱分析这个可疑 IAM 用户的 API 调用时间线"
   - "把 GuardDuty 高危发现关联起来，排查是否已经跨账号横向移动"
-examples_ar:
-  - "استخدم صيد التهديدات بـ AWS Detective لهذه المهمة"
-  - "ساعدني في تطبيق صيد التهديدات بـ AWS Detective على مشروعي الحالي"
 ---
 
 # Performing Cloud-Native Threat Hunting with AWS Detective

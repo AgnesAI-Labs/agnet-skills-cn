@@ -1,6 +1,5 @@
 ---
 name: "jbes-writing-style"
-name_ar: "أسلوب الكتابة — JBES"
 description: >-
   Use when polishing prose, theorem statements, the abstract, and the introduction for a Journal of Business & Economic Statistics (JBES) methods paper so the methodological contribution and its empirical relevance both land. Polishes exposition; it does not change theory or results.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jbes
   - style
@@ -17,14 +15,10 @@ examples:
   - Use jbes writing style for this task
   - Help me apply jbes writing style to my current project
 name_zh: "《Journal of Business & Economic Statistics》写作风格"
-description_ar: "استخدمها عند صقل النص وصياغات المبرهنات والملخص والمقدمة لورقة منهجية في Journal of Business & Economic Statistics (JBES) بحيث تتضح المساهمة المنهجية وأهميتها التجريبية معًا. تصقل العرض؛ ولا تغيّر النظرية أو النتائج."
 description_zh: "润色《Journal of Business & Economic Statistics》（JBES）方法论文的文字、定理陈述、摘要和引言，使方法贡献与实证相关性都突出，符号不堆叠、条件可读。"
 examples_zh:
   - "我的 JBES 摘要开头只谈泛泛动机，帮我改成先讲方法贡献"
   - "帮我整理这篇 JBES 方法论文的符号和定理陈述，让读者能读懂条件"
-examples_ar:
-  - "استخدم أسلوب الكتابة — JBES لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب الكتابة — JBES على مشروعي الحالي"
 ---
 
 # Writing Style (jbes-writing-style)

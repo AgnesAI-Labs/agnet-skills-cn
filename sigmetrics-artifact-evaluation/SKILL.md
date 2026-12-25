@@ -1,6 +1,5 @@
 ---
 name: "sigmetrics-artifact-evaluation"
-name_ar: "تقييم أثر SIGMETRICS"
 description: >-
   Use when packaging an ACM SIGMETRICS artifact for the ACM Artifact Review and Badging scheme (Artifacts Available, Evaluated Functional and Reusable, Results Reproduced), covering what performance-evaluation evaluators check first (does the simulation regenerate the figures and match the analysis?), DOI-issuing archives, evaluator-proof documentation, and confirming whether an artifact track runs this cycle.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - sigmetrics
   - artifact
@@ -18,14 +16,10 @@ examples:
   - Use sigmetrics artifact evaluation for this task
   - Help me apply sigmetrics artifact evaluation to my current project
 name_zh: "ACM SIGMETRICS 产物评估"
-description_ar: "يُستخدم عند تجهيز أثر ACM SIGMETRICS وفق مخطط ACM لمراجعة الأثر والشارات (Artifacts Available، وEvaluated Functional وReusable، وResults Reproduced)، ويغطي ما يفحصه مقيّمو تقييم الأداء أولًا (هل تعيد المحاكاة توليد الأشكال وتطابق التحليل؟)، وأرشيفات إصدار DOI، والوثائق المقاومة للتحقق، والتأكد من تشغيل مسار الأثر في هذه الدورة."
 description_zh: "为 ACM SIGMETRICS 论文按 ACM 产物评审与徽章体系打包产物，覆盖 Artifacts Available、Evaluated Functional/Reusable、Results Reproduced，满足仿真重生成图表与 DOI 归档要求，并确认当轮是否设有产物轨道。"
 examples_zh:
   - "帮我把 SIGMETRICS 的仿真器产物整理成 ACM 可评估徽章材料"
   - "SIGMETRICS 这一轮有产物轨道吗？代码怎么归档出 DOI"
-examples_ar:
-  - "استخدم تقييم أثر SIGMETRICS لهذه المهمة"
-  - "ساعدني في تطبيق تقييم أثر SIGMETRICS على مشروعي الحالي"
 ---
 
 # SIGMETRICS Artifact Evaluation

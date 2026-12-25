@@ -1,23 +1,17 @@
 ---
 name: scoutqa-test
-name_ar: "اختبار ScoutQA"
 name_zh: "探索式测试"
-description_ar: "تُستخدم هذه المهارة عندما يطلب المستخدم «اختبر هذا الموقع» أو «نفّذ اختبارًا استكشافيًا» أو «تحقق من مشكلات إمكانية الوصول» أو «تأكد من عمل مسار تسجيل الدخول» أو «ابحث عن أخطاء في هذه الصفحة» أو يطلب اختبار ضمان جودة آليًا. تنشط في سيناريوهات اختبار تطبيقات الويب بما فيها اختبارات الدخان وتدقيق إمكانية الوصول ومسارات التجارة الإلكترونية والتحقق من مسارات المستخدم باستخدام ScoutQA CLI. استخدمها استباقيًا بعد تنفيذ ميزات تطبيق الويب للتحقق من عملها بشكل صحيح."
 description: "This skill should be used when the user asks to \"test this website\", \"run exploratory testing\", \"check for accessibility issues\", \"verify the login flow works\", \"find bugs on this page\", or requests automated QA testing. Triggers on web application testing scenarios including smoke tests, accessibility audits, e-commerce flows, and user flow validation using ScoutQA CLI. Use this skill proactively after implementing web application features to verify they work correctly."
 description_zh: "用 scoutqa CLI 对 Web 应用做 AI 驱动的探索式测试：冒烟测试、无障碍审计、电商流程与用户流验证；实现完功能后主动使用以验证正确性。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Run exploratory testing on this page"
   - "Check the login flow for bugs"
 examples_zh:
   - "对这个页面做一轮探索式测试"
   - "查一下登录流程有没有 bug"
-examples_ar:
-  - "نفّذ اختبارًا استكشافيًا على هذه الصفحة"
-  - "افحص مسار تسجيل الدخول بحثًا عن أخطاء"
 author: GitHub
 version: 1.0.0
 tags:

@@ -1,6 +1,5 @@
 ---
 name: "misq-writing-style"
-name_ar: "أسلوب الكتابة في MISQ"
 description: >-
   Use when polishing the prose of a MIS Quarterly manuscript — front-loading the IS contribution, writing for an interdisciplinary IS audience that spans four traditions, applying APA 7th / MISQ Style Guide conventions (including MISQ's lead-with-the-information in-text citation style, heading format, and 5–10 keywords), and keeping the manuscript inside its page limit. Late-stage polish; do not invoke while the contribution is unsettled.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - misq
   - style
@@ -17,14 +15,10 @@ examples:
   - Use misq writing style for this task
   - Help me apply misq writing style to my current project
 name_zh: "《MIS Quarterly》写作规范"
-description_ar: "استخدمه عند تلميع نثر مخطوطة MIS Quarterly — تقديم مساهمة نظم المعلومات في المقدمة، والكتابة لجمهور متعدد التخصصات في نظم المعلومات يمتد عبر أربعة تقاليد، وتطبيق أعراف APA 7 / MISQ Style Guide (بما يشمل أسلوب استشهاد MISQ الذي يبدأ بالمعلومة، وتنسيق العناوين، و5–10 كلمات مفتاحية)، وإبقاء المخطوطة ضمن حد صفحاتها. تلميع متأخر؛ لا تستدعيه قبل استقرار المساهمة."
 description_zh: "打磨 MISQ 稿件文字：把 IS 贡献前置，面向横跨四种研究传统的跨学科读者写作，遵循 APA 第 7 版与 MISQ 风格指南（含正文引用的 lead-with-the-information 体例、标题格式和 5–10 个关键词），并把篇幅压回类别页数限制内。"
 examples_zh:
   - "帮我把 MISQ 论文的引言改成贡献前置，让非本传统读者也能看懂 IT 产物的作用"
   - "按 MISQ 风格指南和 APA 7 检查我的正文引用、标题层级和关键词"
-examples_ar:
-  - "استخدم أسلوب الكتابة في MISQ لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب الكتابة في MISQ على مشروعي الحالي"
 ---
 
 # Writing Style (misq-writing-style)

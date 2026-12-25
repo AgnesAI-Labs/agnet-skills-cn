@@ -1,6 +1,5 @@
 ---
 name: "telnyx-numbers-compliance-go"
-name_ar: "امتثال الأرقام — Go SDK"
 description: >-
   Manage regulatory requirements, number bundles, supporting documents, and verified numbers for compliance. This skill provides Go SDK examples.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - numbers
@@ -19,14 +17,10 @@ examples:
   - Use telnyx numbers compliance go for this task
   - Help me apply telnyx numbers compliance go to my current project
 name_zh: "Telnyx 号码合规管理（Go）"
-description_ar: "أدِر المتطلبات التنظيمية وحزم الأرقام والمستندات الداعمة والأرقام المتحقق منها للامتثال. توفّر هذه المهارة أمثلة Go SDK."
 description_zh: "基于 Telnyx Go SDK，管理号码的监管要求（regulatory requirements）、号码包（number bundles）、证明文件和已验证号码，用于合规审核，附带请求构造与限流、校验、鉴权错误处理写法。"
 examples_zh:
   - "用 Go SDK 查看这个号码需要的监管要求并上传证明文件"
   - "用 Go SDK，提交号码包并查询已验证号码的合规审核状态"
-examples_ar:
-  - "استخدم امتثال الأرقام — Go SDK لهذه المهمة"
-  - "ساعدني في تطبيق امتثال الأرقام — Go SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

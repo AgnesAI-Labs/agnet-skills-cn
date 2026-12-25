@@ -1,7 +1,5 @@
 ---
 name: diagram-creator
-description_ar: "أنشئ مخططات احترافية باستخدام Mermaid وPlantUML وأدوات مخططات نصية أخرى. أنتج مخططات تدفق ومخططات تسلسل ومخططات معمارية وغيرها."
-name_ar: "منشئ المخططات"
 description: >-
   Create professional diagrams using Mermaid, PlantUML, and other text-based
   diagram tools. Generate flowcharts, sequence diagrams, architecture diagrams,
@@ -10,15 +8,10 @@ description_zh: 用 Mermaid 和 PlantUML 生成流程图、时序图与架构图
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 examples_zh:
   - 画一张系统架构图
   - 把这个流程画成流程图
   - 用 Mermaid 画一张时序图
-examples_ar:
-  - "ارسم مخطط معمارية النظام"
-  - "حوّل هذه العملية إلى مخطط تدفق"
-  - "أنشئ مخطط تسلسل بـ Mermaid"
 examples:
   - Draw a system architecture diagram
   - Turn this process into a flowchart

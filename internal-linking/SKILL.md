@@ -1,6 +1,5 @@
 ---
 name: internal-linking
-name_ar: "الربط الداخلي"
 description: >-
   Runs reverse internal linking ("traffic-to-money routing") in the user's repo,
   editing high-traffic informational posts in place to pass contextual links and
@@ -14,7 +13,6 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - internal
   - linking
@@ -22,15 +20,11 @@ examples:
   - Use internal linking for this task
   - Help me apply internal linking to my current project
 name_zh: "内链导流优化"
-description_ar: "يشغّل الربط الداخلي العكسي («توجيه الزيارات إلى الصفحات المدرّة للربح») في مستودع المستخدم، ويعدّل منشورات المعلومات ذات الزيارات العالية في مكانها لتمرير روابط سياقية وإشارات أدوات معبأة مسبقًا إلى `/pricing` و`/use-cases/*` و`/vs/*` و`/tools/*`، ويُخرج جدول روابط واردة قبل/بعد. استخدمه عندما يسأل المستخدم عن الربط الداخلي أو الصفحات اليتيمة أو مدونة تجلب زيارات دون تسجيل أو قيمة الروابط أو مجموعات المواضيع أو سبب عدم تصدّر الصفحات المدرّة للربح."
 description_zh: >-
   在仓库中执行反向内链优化，直接编辑高流量资讯文章，向定价页、用例页、对比页和工具页注入上下文链接与产品引导，并输出前后入链对比表。
 examples_zh:
   - "帮我检查博客里的孤儿页面并把流量导向定价页"
   - "给这几篇高流量文章加上指向 /vs 对比页的内链"
-examples_ar:
-  - "استخدم الربط الداخلي لهذه المهمة"
-  - "ساعدني في تطبيق الربط الداخلي على مشروعي الحالي"
 ---
 
 # Internal Linking

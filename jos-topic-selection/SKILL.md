@@ -1,6 +1,5 @@
 ---
 name: "jos-topic-selection"
-name_ar: "اختيار الموضوع في JOS"
 description: >-
   当你要判断一个研究项目是否契合《软件学报》(Journal of Software, JOS)、还是更适合投向《计算机学报》《计算机研究与发展》《自动化学报》《电子学报》《计算机科学》或英文会议/期刊时使用。本技能给出软件学科定位判据、与兄弟刊的区分测试、栏目（研究论文/综述/专刊）选择、以及"模型可替换"与"改标题"两个改投信号，帮助你在动笔前把选题对准《软件学报》(Journal of Software) 的软件工程与系统软件侧重，并决定是否走 CCF ChinaSoft 联动的专刊通道。
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jos
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use jos topic selection for this task
   - Help me apply jos topic selection to my current project
 name_zh: "《软件学报》选题定位"
-description_ar: "استخدم هذه المهارة عند تقرير ما إذا كان مشروع بحثي يناسب مجلة البرمجيات (Journal of Software، JOS) أم يلائم أكثر إحدى المجلات الشقيقة مثل 《计算机学报》《计算机研究与发展》《自动化学报》《电子学报》《计算机科学》 أو مؤتمراً/مجلة إنجليزية. تقدم معايير التموقع في علوم البرمجيات، واختبار التمييز عن المجلات الشقيقة، واختيار القسم (بحث/مراجعة/عدد خاص)، وإشارتي إعادة التوجيه «قابلية استبدال النموذج» و«تغيير العنوان»، وتقرير مسار العدد الخاص بالربط مع CCF ChinaSoft."
 description_zh: "判断研究项目是否契合《软件学报》，还是更适合《计算机学报》《计算机研究与发展》《自动化学报》《电子学报》《计算机科学》或英文会议期刊；给出软件学科定位判据、与兄弟刊的区分测试、栏目与专刊选择及改投信号。"
 examples_zh:
   - "我的软件工程选题该投《软件学报》还是《计算机研究与发展》，帮我做选刊判断"
   - "帮我把这个研究项目定位到《软件学报》的软件工程或系统软件栏目，看能不能走专刊"
-examples_ar:
-  - "استخدم اختيار الموضوع في JOS لهذه المهمة"
-  - "ساعدني في تطبيق اختيار الموضوع في JOS على مشروعي الحالي"
 ---
 
 # 《软件学报》选题与栏目定位 (Journal of Software Topic Selection)

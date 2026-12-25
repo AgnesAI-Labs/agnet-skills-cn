@@ -1,6 +1,5 @@
 ---
 name: "aaag-topic-selection"
-name_ar: "اختيار الموضوع AAAG"
 description: >-
   Use when deciding whether a topic fits the Annals of the American Association of Geographers and which of its four areas to target. Tests geographic significance and area fit; it does not design the study or write the paper.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - aaag
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use aaag topic selection for this task
   - Help me apply aaag topic selection to my current project
 name_zh: "《Annals of the American Association of Geographers》选题定位"
-description_ar: "يُستخدم عند تقرير ما إذا كان الموضوع مناسبًا لـ Annals of the American Association of Geographers وأي من مجالاتها الأربعة تستهدف. يختبر الأهمية الجغرافية وملاءمة المجال؛ ولا يصمّم الدراسة أو يكتب الورقة."
 description_zh: "判断一个选题是否适合投《Annals of the American Association of Geographers》以及应瞄准四个领域中的哪一个：检验地理学属性是否构成问题核心，并评估结果对邻近子领域读者的意义。适合选题初期或判断稿件更适合专业期刊时使用。"
 examples_zh:
   - "帮我判断这个研究适不适合投 Annals，还是更适合专业地理期刊"
   - "我该把稿子归到 Geographic Methods 还是 General Geography？"
-examples_ar:
-  - "استخدم اختيار الموضوع AAAG لهذه المهمة"
-  - "ساعدني في تطبيق اختيار الموضوع AAAG على مشروعي الحالي"
 ---
 
 # Topic Selection & Area Fit (aaag-topic-selection)

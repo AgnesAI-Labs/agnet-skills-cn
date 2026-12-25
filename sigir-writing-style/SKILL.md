@@ -1,6 +1,5 @@
 ---
 name: "sigir-writing-style"
-name_ar: "أسلوب كتابة SIGIR"
 description: >-
   Use when drafting or revising prose for a SIGIR paper — the IR register that leads with task, collection, and metric; claim sentences calibrated to significance results; first-page architecture for retrieval contributions; table-centric argumentation; and compressing into the 9-page budget without cutting soundness.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - sigir
   - style
@@ -17,14 +15,10 @@ examples:
   - Use sigir writing style for this task
   - Help me apply sigir writing style to my current project
 name_zh: "ACM SIGIR 写作风格"
-description_ar: "يُستخدم عند صياغة أو تنقيح النص لورقة SIGIR — السجل الخاص باسترجاع المعلومات الذي يبدأ بالمهمة والمجموعة والمقياس؛ وجمل الادعاءات المعايرة لنتائج الدلالة؛ وبنية الصفحة الأولى لمساهمات الاسترجاع؛ والحجة القائمة على الجداول؛ والضغط ضمن ميزانية 9 صفحات دون خسارة المتانة."
 description_zh: "按信息检索写作体例打磨 SIGIR 论文，以任务、测试集和指标开篇，论断与显著性结果匹配，首页架构突出检索贡献，以表格推理为主并在不损失严谨性的前提下压缩到9页。"
 examples_zh:
   - "按 SIGIR 的 IR 写作风格改写论文第一页"
   - "帮我压缩这篇检索论文到9页，同时保留显著性结果"
-examples_ar:
-  - "استخدم أسلوب كتابة SIGIR لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب كتابة SIGIR على مشروعي الحالي"
 ---
 
 # SIGIR Writing Style

@@ -1,6 +1,5 @@
 ---
 name: zero-hallucination-coder
-name_ar: "البرمجة بلا اختلاق APIs"
 description: >-
   Use before high-stakes or multi-file coding (auth, databases, migrations), or
   when asked to plan carefully and avoid invented APIs. Runs discuss, map,
@@ -12,7 +11,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - zero
   - hallucination
@@ -21,15 +19,11 @@ examples:
   - Use zero hallucination coder for this task
   - Help me apply zero hallucination coder to my current project
 name_zh: "零幻觉严谨编码"
-description_ar: "يُستخدم قبل البرمجة عالية المخاطر أو متعددة الملفات (المصادقة، قواعد البيانات، الترحيلات)، أو عندما يُطلب التخطيط بعناية وتجنب APIs المختلقة. يشغّل النقاش، والرسم، والتفكيك، والتنفيذ، والتحقق، مع التأكد من وجود كل استيراد وAPI. ليس للتعديلات التافهة."
 description_zh: >-
   面向高风险或多文件编码任务（认证、数据库、迁移等）的严谨编码流程，依次执行讨论、梳理、分解、实现与验证，逐一核对每个导入和 API 真实存在，避免编造不存在的接口。不适用于简单修改。
 examples_zh:
   - "这次要做数据库迁移和权限改造，请按零幻觉流程先梳理代码再动手，别编造 API"
   - "帮我重构认证模块，涉及多个文件，请严格核对每个导入和函数是否真实存在"
-examples_ar:
-  - "استخدم البرمجة بلا اختلاق APIs لهذه المهمة"
-  - "ساعدني في تطبيق البرمجة بلا اختلاق APIs على مشروعي الحالي"
 ---
 
 # Zero-Hallucination Coder

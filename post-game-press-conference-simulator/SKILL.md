@@ -1,6 +1,5 @@
 ---
 name: post-game-press-conference-simulator
-name_ar: "محاكي مؤتمر ما بعد المباراة"
 description: >-
   Generate realistic coach/player interview responses for wins, losses,
   controversies, injuries. Authentic coachspeak and player personalities.
@@ -10,7 +9,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - post
   - game
@@ -21,15 +19,11 @@ examples:
   - Use post game press conference simulator for this task
   - Help me apply post game press conference simulator to my current project
 name_zh: "赛后发布会模拟"
-description_ar: "أنشئ ردود مقابلات واقعية للمدرب واللاعب حول الانتصارات والخسائر والجدل والإصابات. لغة مدربين وشخصيات لاعبين أصيلة."
 description_zh: >-
   模拟教练和球员在赛后发布会上的采访回答，覆盖胜负、争议判罚和伤病话题，还原教练套话、球员个性以及严肃或幽默的不同语气。
 examples_zh:
   - "模拟一场赛后发布会，球队刚输掉季后赛，教练怎么回应记者关于战术的质疑"
   - "用幽默语气写一段球员赢球后的采访，聊聊更衣室氛围"
-examples_ar:
-  - "استخدم محاكي مؤتمر ما بعد المباراة لهذه المهمة"
-  - "ساعدني في تطبيق محاكي مؤتمر ما بعد المباراة على مشروعي الحالي"
 ---
 
 # Post Game Press Conference Simulator

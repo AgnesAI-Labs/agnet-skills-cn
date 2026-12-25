@@ -1,6 +1,5 @@
 ---
 name: implementing-llms-litgpt
-name_ar: "تنفيذ نماذج LLM بـ LitGPT"
 description: >-
   Implements and trains LLMs using Lightning AI's LitGPT with 20+ pretrained
   architectures (Llama, Gemma, Phi, Qwen, Mistral). Use when need clean model
@@ -13,7 +12,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - model architecture
   - litgpt
@@ -25,15 +23,11 @@ examples:
   - Use implementing llms litgpt for this task
   - Help me apply implementing llms litgpt to my current project
 name_zh: "LitGPT 模型训练"
-description_ar: "ينفّذ ويُدرّب نماذج LLM باستخدام LitGPT من Lightning AI بأكثر من 20 معمارية مدربة مسبقًا (Llama وGemma وPhi وQwen وMistral). استخدمه عند الحاجة إلى تنفيذات نظيفة للنماذج أو فهم تعليمي للمعماريات أو ضبط دقيق إنتاجي بـ LoRA/QLoRA. تنفيذات بملف واحد بلا طبقات تجريد."
 description_zh: >-
   使用 Lightning AI 的 LitGPT 实现和训练大语言模型，内置 Llama、Gemma、Phi、Qwen、Mistral 等 20 多种架构的单文件实现，支持 LoRA/QLoRA 微调、从头预训练以及模型转换与部署。
 examples_zh:
   - "用 LitGPT 在单张 GPU 上做 Llama 3 的 LoRA 微调，数据用 Alpaca 格式"
   - "帮我用 LitGPT 把 Qwen 模型下载下来，并转换成可部署的格式"
-examples_ar:
-  - "استخدم تنفيذ نماذج LLM بـ LitGPT لهذه المهمة"
-  - "ساعدني في تطبيق تنفيذ نماذج LLM بـ LitGPT على مشروعي الحالي"
 ---
 
 # LitGPT - Clean LLM Implementations

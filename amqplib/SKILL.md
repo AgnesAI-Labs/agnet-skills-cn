@@ -1,6 +1,5 @@
 ---
 name: amqplib
-name_ar: "amqplib"
 description: >-
   amqplib is the Node.js client library for RabbitMQ and other AMQP 0-9-1
   brokers. Use it to publish and consume messages from JavaScript or TypeScript:
@@ -16,7 +15,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - rabbitmq
   - amqp
@@ -27,15 +25,11 @@ examples:
   - Use amqplib for this task
   - Help me apply amqplib to my current project
 name_zh: "amqplib 消息队列开发"
-description_ar: "amqplib مكتبة عميل Node.js لـ RabbitMQ ووسطاء AMQP 0-9-1 آخرين. تُستخدم لنشر الرسائل واستهلاكها من JavaScript أو TypeScript: قوائم العمل، ومبادلات المواضيع، وقوائم الرسائل الميتة، وتأكيدات الناشر، والإقرار اليدوي، وحدود prefetch، وإعادة الاتصال التلقائي. يُستخدم عندما يطلب أحد «connect Node.js to RabbitMQ» أو «send messages to a queue from Node» أو «consume RabbitMQ messages in TypeScript» أو «retry failed jobs with a dead-letter queue» أو «reconnect amqplib after the broker restarts». يغطي amqplib 2.x."
 description_zh: >-
   amqplib 是 Node.js 下的 RabbitMQ 与 AMQP 0-9-1 客户端库，用于发布和消费消息，覆盖工作队列、主题交换机、死信队列、发布确认、手动确认、预取限制和自动重连。
 examples_zh:
   - "用 amqplib 在 Node.js 里写一个带死信队列和重试的订单任务消费者"
   - "帮我把这个 TypeScript 消息消费者加上发布确认和断线自动重连"
-examples_ar:
-  - "استخدم amqplib لهذه المهمة"
-  - "ساعدني في تطبيق amqplib على مشروعي الحالي"
 ---
 
 # amqplib

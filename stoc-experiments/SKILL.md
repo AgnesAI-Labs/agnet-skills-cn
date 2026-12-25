@@ -1,6 +1,5 @@
 ---
 name: "stoc-experiments"
-name_ar: "التجارب في STOC"
 description: >-
   Use when judging whether computation belongs in a STOC (ACM Symposium on Theory of Computing) paper at all — STOC accepts on theorems, with no empirical-evaluation expectation — and when it does, scoping it as certified proof computation, constructive search, or clearly labeled illustration rather than benchmarking.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - stoc
   - experiments
@@ -17,14 +15,10 @@ examples:
   - Use stoc experiments for this task
   - Help me apply stoc experiments to my current project
 name_zh: "STOC 计算实验评估"
-description_ar: "استخدمه عند الحكم على ما إذا كان الحساب ينتمي إلى ورقة STOC (ACM Symposium on Theory of Computing) أصلًا — تقبل STOC بناءً على المبرهنات، دون توقع تقييم تجريبي — وعندما ينتمي، تحديد نطاقه كحساب برهان مُشهَد أو بحث بنائي أو توضيح مُوسَم بوضوح بدلًا من المقارنة المعيارية."
 description_zh: "判断计算在 STOC（ACM 计算理论研讨会）论文中该不该出现：该会议只凭定理录用、不要求实证评估，若确需计算，应把它定位为可验证的证明计算、构造性搜索或明确标注的示例，而不是基准测试。"
 examples_zh:
   - "STOC 论文根本不要求实验，我这部分计算结果保留在论文里合适吗"
   - "我的算法证明里用程序验证，按 STOC 的标准该怎么定位这段计算"
-examples_ar:
-  - "استخدم التجارب في STOC لهذه المهمة"
-  - "ساعدني في تطبيق التجارب في STOC على مشروعي الحالي"
 ---
 
 # STOC Experiments

@@ -1,6 +1,5 @@
 ---
 name: "jebo-replication-package"
-name_ar: "حزمة التكرار — JEBO"
 description: >-
   Use when assembling the data, code, and experimental-materials deposit for a Journal of Economic Behavior & Organization (JEBO) manuscript — z-Tree/oTree code, instructions, raw and analysis data, and an Elsevier Research Data / Mendeley Data statement. Builds a reproducible package; it does not run the analysis.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jebo
   - replication
@@ -18,14 +16,10 @@ examples:
   - Use jebo replication package for this task
   - Help me apply jebo replication package to my current project
 name_zh: "《Journal of Economic Behavior & Organization》复现包"
-description_ar: "استخدمها عند تجميع إيداع البيانات والكود والمواد التجريبية لمخطوطة Journal of Economic Behavior & Organization (JEBO) — كود z-Tree/oTree، والتعليمات، والبيانات الخام وبيانات التحليل، وبيان Elsevier Research Data / Mendeley Data. تبني حزمة قابلة للتكرار؛ ولا تجري التحليل."
 description_zh: "为 Journal of Economic Behavior & Organization 稿件组装数据、代码和实验材料存缴包：z-Tree/oTree 程序、实验说明、原始与分析数据，以及 Elsevier Research Data 或 Mendeley Data 的数据可用性声明。"
 examples_zh:
   - "帮我把这个 z-Tree 实验的 oTree 代码、指导语和原始数据整理成 JEBO 要求的复现包"
   - "Journal of Economic Behavior & Organization 的 Mendeley Data 数据可用性声明怎么写？"
-examples_ar:
-  - "استخدم حزمة التكرار — JEBO لهذه المهمة"
-  - "ساعدني في تطبيق حزمة التكرار — JEBO على مشروعي الحالي"
 ---
 
 # Replication & Materials Package (jebo-replication-package)

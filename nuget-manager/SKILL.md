@@ -1,23 +1,17 @@
 ---
 name: nuget-manager
-name_ar: "مدير NuGet"
 name_zh: "NuGet 包管理"
-description_ar: "أدِر حزم NuGet في مشاريع/حلول .NET. استخدم هذه المهارة عند إضافة إصدارات حزم NuGet أو إزالتها أو تحديثها. تفرض استخدام `dotnet` CLI لإدارة الحزم، وتقدّم إجراءات صارمة لتعديل الملفات مباشرة فقط عند تحديث الإصدارات."
 description: "Manage NuGet packages in .NET projects/solutions. Use this skill when adding, removing, or updating NuGet package versions. It enforces using `dotnet` CLI for package management and provides strict procedures for direct file edits only when updating versions."
 description_zh: "管理 .NET 项目/解决方案中的 NuGet 包：添加、移除与更新包版本，强制使用 dotnet CLI，仅更新版本号时允许受约束的直接文件编辑。管理 NuGet 依赖时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Update our NuGet packages safely"
   - "Add this package to the solution"
 examples_zh:
   - "安全地更新我们的 NuGet 包"
   - "给解决方案加这个包"
-examples_ar:
-  - "حدّث حزم NuGet لدينا بأمان"
-  - "أضف هذه الحزمة إلى الحل"
 author: GitHub
 version: 1.0.0
 tags:

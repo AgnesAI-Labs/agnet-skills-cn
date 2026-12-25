@@ -1,6 +1,5 @@
 ---
 name: "jedpsych-theory-and-hypotheses"
-name_ar: "النظرية والفرضيات — JEP"
 description: >-
   Use when stating the learning/motivation theory and hypotheses for a Journal of Educational Psychology manuscript. JEP expects a clear psychological mechanism, directional hypotheses tied to that theory, and an honest separation of confirmatory (ideally preregistered) from exploratory analyses. Structures the argument; it does not run analyses.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jedpsych
   - theory
@@ -18,14 +16,10 @@ examples:
   - Use jedpsych theory and hypotheses for this task
   - Help me apply jedpsych theory and hypotheses to my current project
 name_zh: "《Journal of Educational Psychology》理论与假设"
-description_ar: "استخدمها عند عرض نظرية التعلم/الدافعية والفرضيات لمخطوطة Journal of Educational Psychology. تتوقع JEP آلية نفسية واضحة، وفرضيات اتجاهية مرتبطة بتلك النظرية، وفصلًا صادقًا بين التحليلات التأكيدية (المسجلة مسبقًا مثاليًا) والاستكشافية. تنظم الحجة؛ ولا تجري التحليلات."
 description_zh: "《Journal of Educational Psychology》要求明确的学习与动机心理机制和对应的方向性假设，并诚实区分（尽量预注册的）验证性分析与探索性分析，本技能专门搭建这套论证结构。"
 examples_zh:
   - "审稿人说我这项研究缺乏理论，帮我重新梳理学习动机机制和假设"
   - "帮我区分哪些分析属于验证性假设、哪些是探索性，并按教育心理学杂志要求表述"
-examples_ar:
-  - "استخدم النظرية والفرضيات — JEP لهذه المهمة"
-  - "ساعدني في تطبيق النظرية والفرضيات — JEP على مشروعي الحالي"
 ---
 
 # Theory & Hypotheses (jedpsych-theory-and-hypotheses)

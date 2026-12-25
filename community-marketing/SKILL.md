@@ -1,23 +1,17 @@
 ---
 name: community-marketing
-name_ar: "تسويق المجتمعات"
 name_zh: "社区运营"
-description_ar: "عندما يريد المستخدم بناء مجتمع إلكتروني أو تنميته، أو يسأل هل المجتمع يستحق العناء، وأين تستضيفه، ولماذا يصمت الأعضاء: Discord وSlack والمنتديات والمشاركة والنمو بقيادة المجتمع والمناصرين. لبرامج الإحالة، انظر referrals. لشراكات المبدعين، انظر influencer-marketing."
 description: "When the user wants to build or grow an online community, or asks whether a community is worth it, where to host it, or why members stay quiet: Discord, Slack, forums, participation, community-led growth, advocates. For referral programs, see referrals. For creator partnerships, see influencer-marketing."
 description_zh: "构建和增长线上社区：Discord、Slack、论坛的选址与运营，社区主导增长与拥护者培养，并回答社区值不值得做、成员为什么沉默等问题。做社区增长时使用。"
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 examples:
   - "Should we start a Discord community?"
   - "How do we grow participation in our forum?"
 examples_zh:
   - "我们要不要建一个 Discord 社区？"
   - "怎么提升论坛的活跃度？"
-examples_ar:
-  - "هل نبدأ مجتمع Discord؟"
-  - "كيف ننمّي المشاركة في منتدانا؟"
 author: Corey Haines
 version: 2.0.5
 tags:

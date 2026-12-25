@@ -1,6 +1,5 @@
 ---
 name: "osdi-supplementary"
-name_ar: "ملاحق OSDI"
 description: >-
   Use when deciding where OSDI content lives given the no-appendix-in-the-PDF rule and OSDI '27's optional separate supplementary files — triaging material between the 12-page reviewed body, a supplement PC members need not read, the 14-page final paper, and the public artifact, since OSDI judges acceptance on the body alone.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - osdi
   - supplementary
@@ -17,14 +15,10 @@ examples:
   - Use osdi supplementary for this task
   - Help me apply osdi supplementary to my current project
 name_zh: "OSDI 补充材料"
-description_ar: "استخدمه عند تحديد مكان محتوى OSDI وفق قاعدة عدم وجود ملحق في PDF والملفات التكميلية المنفصلة الاختيارية في OSDI '27 — فرز المواد بين المتن المراجَع من 12 صفحة، وملحق لا يلزم أعضاء اللجنة بقراءته، والورقة النهائية من 14 صفحة، والمادة الأثرية العامة، لأن OSDI يحكم على القبول بناءً على المتن وحده."
 description_zh: "在 OSDI 禁止正文附录的规则下安排材料归属：把内容在三页正文之外的补充文件、12 页评审正文、14 页最终版和公开产物之间分流，明确评审只看正文这一前提。"
 examples_zh:
   - "OSDI 不让在 PDF 里放附录，帮我决定证明和额外数据放正文还是补充文件"
   - "帮我把 OSDI 论文的材料分配到评审正文和补充文件，避免决定证据流出正文"
-examples_ar:
-  - "استخدم ملاحق OSDI لهذه المهمة"
-  - "ساعدني في تطبيق ملاحق OSDI على مشروعي الحالي"
 ---
 
 # OSDI Supplementary Material

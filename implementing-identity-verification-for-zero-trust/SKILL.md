@@ -1,6 +1,5 @@
 ---
 name: "implementing-identity-verification-for-zero-trust"
-name_ar: "تنفيذ التحقق من الهوية للثقة الصفرية"
 description: >-
   Implements continuous, risk-adaptive identity verification for zero trust using phishing-resistant MFA (FIDO2/WebAuthn), risk-based conditional access, and identity governance aligned with NIST SP 800-207 and the CISA Zero Trust Maturity Model Identity Pillar. Use when designing zero trust identity controls, deploying phishing-resistant MFA, or building conditional access policies based on device posture, behavior, and location.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - identity
   - verification
@@ -19,14 +17,10 @@ examples:
   - Use implementing identity verification for zero trust for this task
   - Help me apply implementing identity verification for zero trust to my current project
 name_zh: "零信任身份验证"
-description_ar: "تنفيذ تحقق مستمر ومتكيف مع المخاطر من الهوية لنموذج الثقة الصفرية باستخدام المصادقة متعددة العوامل المقاومة للتصيد (FIDO2/WebAuthn)، والوصول الشرطي القائم على المخاطر، وحوكمة الهوية المتوافقة مع NIST SP 800-207 ونموذج نضج الثقة الصفرية من CISA (ركيزة الهوية). يُستخدم عند تصميم ضوابط هوية الثقة الصفرية، أو نشر المصادقة متعددة العوامل المقاومة للتصيد، أو بناء سياسات الوصول الشرطي استنادًا إلى وضع الجهاز والسلوك والموقع."
 description_zh: "以 FIDO2/WebAuthn 抗钓鱼 MFA、基于风险的条件访问和身份治理实现持续、自适应风险的身份验证，对齐 NIST SP 800-207 与 CISA 零信任成熟度模型的身份支柱。"
 examples_zh:
   - "按 NIST SP 800-207 给核心系统设计抗钓鱼 MFA 加风险自适应的登录验证"
   - "把设备态势、行为异常和登录位置都纳入身份验证决策，怎么落地？"
-examples_ar:
-  - "استخدم تنفيذ التحقق من الهوية للثقة الصفرية لهذه المهمة"
-  - "ساعدني في تطبيق تنفيذ التحقق من الهوية للثقة الصفرية على مشروعي الحالي"
 ---
 
 # Implementing Identity Verification for Zero Trust

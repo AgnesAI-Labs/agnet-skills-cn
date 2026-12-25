@@ -1,23 +1,17 @@
 ---
 name: azure-smart-city-iot-solution-builder
-name_ar: "حلول IoT للمدن الذكية على Azure"
 name_zh: "智慧城市 IoT 方案"
-description_ar: "تصميم وتخطيط حلول Azure IoT والمدن الذكية من البداية إلى النهاية: المتطلبات، والمعمارية، والأمان، والعمليات، والتكلفة، وخطة تسليم مرحلية مع مخرجات تنفيذ ملموسة."
 description: "Design and plan end-to-end Azure IoT and Smart City solutions: requirements, architecture, security, operations, cost, and a phased delivery plan with concrete implementation artifacts."
 description_zh: "设计和规划端到端的 Azure IoT 与智慧城市方案：需求、架构、安全、运营、成本与分阶段交付计划，并产出具体实施物料。规划智慧城市或 IoT 方案时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 examples:
   - "Plan a smart city IoT solution on Azure"
   - "Design the security model for our IoT deployment"
 examples_zh:
   - "规划一个基于 Azure 的智慧城市 IoT 方案"
   - "为我们的 IoT 部署设计安全模型"
-examples_ar:
-  - "خطّط حل IoT لمدينة ذكية على Azure"
-  - "صمّم نموذج الأمان لنشر IoT لدينا"
 author: GitHub
 version: 1.0.0
 tags:

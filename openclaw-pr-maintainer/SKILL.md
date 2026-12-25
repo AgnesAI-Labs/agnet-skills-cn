@@ -1,23 +1,17 @@
 ---
 name: openclaw-pr-maintainer
-name_ar: "مشرف طلبات OpenClaw"
 name_zh: "OpenClaw PR 维护"
-description_ar: "راجع مشكلات OpenClaw وطلبات السحب وافرزها وأصلحها أو ادمجها بأدلة من الشيفرة الحالية وبسير عمل المشرف الأصلي."
 description: Review, triage, repair, or land OpenClaw issues and pull requests with current-source evidence and the native maintainer workflow.
 description_zh: "以当前源码证据与原生维护者工作流评审、分诊、修复或合入 OpenClaw 的 issue 与 PR：仅执行被请求的操作，遵守根 AGENTS.md 的修复/产品/源信任/审批政策。维护者处理 PR 时使用。"
 category: productivity
 category_name: Office Productivity
 category_name_zh: 办公效率
-category_name_ar: "إنتاجية المكتب"
 examples:
   - "Triage and land this OpenClaw PR"
   - "Review this issue with current-source evidence"
 examples_zh:
   - "把这个 OpenClaw PR 分诊并合入"
   - "用当前源码证据评审这个 issue"
-examples_ar:
-  - "افرز طلب OpenClaw هذا وادمجه"
-  - "راجع هذه المشكلة بأدلة من المصدر الحالي"
 author: OpenClaw
 version: 1.0.0
 tags:

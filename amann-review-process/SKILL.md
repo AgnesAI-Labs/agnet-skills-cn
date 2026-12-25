@@ -1,6 +1,5 @@
 ---
 name: "amann-review-process"
-name_ar: "عملية المراجعة Annals"
 description: >-
   Use when planning around the two-step proposal→invited-review process of the Academy of Management Annals (Annals) — the twice-yearly proposal cadence, double-blind proposal review, the editor-only full-review development, and timelines. Explains the process; it does not write the proposal (amann-proposal-framing) or run the portal preflight (amann-submission).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - amann
   - review
@@ -18,14 +16,10 @@ examples:
   - Use amann review process for this task
   - Help me apply amann review process to my current project
 name_zh: "《Academy of Management Annals》审稿流程"
-description_ar: "يُستخدم عند التخطيط حول عملية المقترح ← المراجعة المدعوة ذات الخطوتين في Academy of Management Annals (Annals) — إيقاع المقترحات مرتين سنويًا، ومراجعة المقترح المزدوجة الإخفاء، وتطوير المراجعة الكاملة من المحرر وحده، والجداول الزمنية. يشرح العملية؛ ولا يكتب المقترح (amann-proposal-framing) أو ينفّذ الفحص النهائي للبوابة (amann-submission)."
 description_zh: "梳理管理学会年鉴两步式流程：每年两次的提案截止与双盲提案评审、仅由编辑主导的完整综述开发流程和时间线，帮助决定何时启动并规划从提案到发表的现实进度。"
 examples_zh:
   - "Annals 的提案到发表一般要多久，帮我排一个现实的时间表"
   - "Annals 提案双盲审但完整综述只由编辑把关，这对我准备材料有什么影响"
-examples_ar:
-  - "استخدم عملية المراجعة Annals لهذه المهمة"
-  - "ساعدني في تطبيق عملية المراجعة Annals على مشروعي الحالي"
 ---
 
 # The Annals Review Process (amann-review-process)

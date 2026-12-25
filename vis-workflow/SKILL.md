@@ -1,6 +1,5 @@
 ---
 name: "vis-workflow"
-name_ar: "سير عمل IEEE VIS"
 description: >-
   Use when planning an IEEE VIS project timeline from area fit through the abstract and full-paper deadlines, the two-phase review, the conditional-accept second round, the IEEE TVCG camera-ready, the Graphics Replicability Stamp, and presentation, with backward-planning offsets for a visualization paper and honest handling of the annual cycle and the second-round revision window.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - vis
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use vis workflow for this task
   - Help me apply vis workflow to my current project
 name_zh: "IEEE VIS 项目流程"
-description_ar: "يُستخدم عند تخطيط الجدول الزمني لمشروع IEEE VIS من ملاءمة المجال حتى موعدي الملخص والورقة الكاملة، والمراجعة ذات المرحلتين، والجولة الثانية للقبول المشروط، والنسخة النهائية لـ IEEE TVCG، وختم قابلية تكرار الرسوميات، والعرض، مع إزاحات تخطيط رجعي لورقة تصور والتعامل بصدق مع الدورة السنوية ونافذة مراجعة الجولة الثانية."
 description_zh: "为 IEEE VIS 投稿编排项目时间线：从领域匹配、摘要与全文截稿、两阶段评审、有条件录用第二轮、IEEE TVCG 最终版、图形可复现印章到现场报告，按可视化论文倒排缓冲，并如实处理年度周期和第二轮修订窗口。"
 examples_zh:
   - "帮我从 IEEE VIS 摘要截稿倒排到开会的完整时间线"
   - "VIS 很可能给 conditional accept，项目计划里该怎么预留第二轮修订时间？"
-examples_ar:
-  - "استخدم سير عمل IEEE VIS لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل IEEE VIS على مشروعي الحالي"
 ---
 
 # VIS Workflow

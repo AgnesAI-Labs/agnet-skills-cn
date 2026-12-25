@@ -1,6 +1,5 @@
 ---
 name: model-merging
-name_ar: "دمج النماذج"
 description: >-
   Merge multiple fine-tuned models using mergekit to combine capabilities
   without retraining. Use when creating specialized models by blending
@@ -14,7 +13,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - emerging techniques
   - model merging
@@ -26,15 +24,11 @@ examples:
   - Use model merging for this task
   - Help me apply model merging to my current project
 name_zh: "模型合并"
-description_ar: "ادمج عدة نماذج مدرّبة بدقة باستخدام mergekit لدمج القدرات دون إعادة تدريب. استخدمه عند إنشاء نماذج متخصصة بمزج خبرات خاصة بالمجال (رياضيات + برمجة + محادثة)، أو تحسين الأداء بما يتجاوز النماذج المفردة، أو التجربة السريعة بمتغيرات النماذج. يغطي SLERP وTIES-Merging وDARE وTask Arithmetic والدمج الخطي واستراتيجيات النشر الإنتاجي."
 description_zh: >-
   用 mergekit 合并多个微调模型，无需重新训练即可组合能力，覆盖 SLERP、TIES-Merging、DARE、Task Arithmetic 和线性合并等方法，并给出部署策略。
 examples_zh:
   - "用 mergekit 把数学和代码两个微调模型做 SLERP 合并，看能否兼顾两种能力"
   - "帮我写一份 TIES-Merging 配置，把三个领域模型合成一个模型"
-examples_ar:
-  - "استخدم دمج النماذج لهذه المهمة"
-  - "ساعدني في تطبيق دمج النماذج على مشروعي الحالي"
 ---
 
 # Model Merging: Combining Pre-trained Models

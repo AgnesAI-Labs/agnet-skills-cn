@@ -1,6 +1,5 @@
 ---
 name: gdpr-compliance
-name_ar: "الامتثال لـ GDPR"
 description: >-
   Automate GDPR and privacy compliance for web applications. Use when someone
   asks to "make the app GDPR compliant", "add cookie consent", "handle data
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - gdpr
   - privacy
@@ -23,15 +21,11 @@ examples:
   - Use gdpr compliance for this task
   - Help me apply gdpr compliance to my current project
 name_zh: "GDPR 网页应用合规"
-description_ar: "أتمتة الامتثال لـ GDPR والخصوصية لتطبيقات الويب. يُستخدم عندما يطلب أحدهم «اجعل التطبيق متوافقًا مع GDPR» أو «أضف موافقة ملفات تعريف الارتباط» أو «عالج طلبات حذف البيانات» أو «دقق المعلومات الشخصية PII» أو «طلب وصول صاحب البيانات» أو «مولد سياسة الخصوصية». يغطي تدقيق PII وإدارة الموافقات ونقاط نهاية طلبات أصحاب البيانات وسياسات الاحتفاظ وتوليد سياسة الخصوصية."
 description_zh: >-
   为 Web 应用落实 GDPR 隐私合规，包括扫描数据库和日志中的 PII、实现 Cookie 同意管理、数据主体访问与删除接口、保留策略和隐私政策生成。
 examples_zh:
   - "检查我的 Prisma schema 里哪些字段属于个人数据，并加上删除请求接口"
   - "给这个网站加上 Cookie 同意弹窗和隐私政策页面"
-examples_ar:
-  - "استخدم الامتثال لـ GDPR لهذه المهمة"
-  - "ساعدني في تطبيق الامتثال لـ GDPR على مشروعي الحالي"
 ---
 
 # GDPR Compliance

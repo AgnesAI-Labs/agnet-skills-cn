@@ -1,6 +1,5 @@
 ---
 name: game-strategy-simulator
-name_ar: "محاكي استراتيجيات الألعاب"
 description: >-
   What-if scenario analyzer for sports. Play-calling recommendations, clock
   management, substitution patterns, risk/reward calculations.
@@ -10,7 +9,6 @@ license: MIT
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - game
   - strategy
@@ -19,15 +17,11 @@ examples:
   - Use game strategy simulator for this task
   - Help me apply game strategy simulator to my current project
 name_zh: "体育战术情景推演"
-description_ar: "محلل سيناريوهات «ماذا لو» للرياضة. توصيات لاختيار اللعب وإدارة الوقت وأنماط التبديل وحسابات المخاطر/المكافآت."
 description_zh: >-
   面向体育比赛的假设情景分析，提供战术选择建议、比赛时间管理、换人模式以及风险收益与概率化结果推演。
 examples_zh:
   - "第四节落后 6 分还剩两分钟，帮我推演几种战术选择和对应的胜率"
   - "对比一下这场比赛最后阶段该暂停还是继续快攻，分析时钟管理"
-examples_ar:
-  - "استخدم محاكي استراتيجيات الألعاب لهذه المهمة"
-  - "ساعدني في تطبيق محاكي استراتيجيات الألعاب على مشروعي الحالي"
 ---
 
 # Game Strategy Simulator

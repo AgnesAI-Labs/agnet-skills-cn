@@ -1,6 +1,5 @@
 ---
 name: ember
-name_ar: "Ember.js"
 description: >-
   Ember.js is an opinionated JavaScript framework for large single-page web
   apps, built on convention over configuration: Glimmer components, tracked
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - javascript
   - ember
@@ -25,15 +23,11 @@ examples:
   - Use ember for this task
   - Help me apply ember to my current project
 name_zh: "Ember.js 框架"
-description_ar: "Ember.js إطار JavaScript ذو رأي محدد لتطبيقات الويب الكبيرة أحادية الصفحة، مبني على الاصطلاح فوق التهيئة: مكوّنات Glimmer، والحالة المتتبعة، والتوجيه المتداخل، والخدمات، وEmber Data (WarpDrive)، وأداة البناء ember-cli. استخدمها عندما يطلب شخص «build an Ember app» أو «create an Ember component or route» أو «upgrade Ember» أو «use Ember Data» أو «convert Ember templates to .gjs/.gts»."
 description_zh: >-
   Ember.js 是面向大型单页应用的 JavaScript 框架，基于约定优于配置，涵盖 Glimmer 组件、tracked 状态、嵌套路由、服务和 Ember Data。
 examples_zh:
   - "帮我用 Ember.js 创建一个带嵌套路由的页面，并写一个模板标签组件"
   - "把现有 Ember 经典组件迁移成 .gjs 格式"
-examples_ar:
-  - "استخدم Ember.js لهذه المهمة"
-  - "ساعدني في تطبيق Ember.js على مشروعي الحالي"
 ---
 
 # Ember.js — Convention-Over-Configuration Frontend Framework

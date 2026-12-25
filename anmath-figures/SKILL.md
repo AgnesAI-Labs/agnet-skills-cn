@@ -1,6 +1,5 @@
 ---
 name: "anmath-figures"
-name_ar: "تنظيم عرض مخطوطة Annals of Mathematics"
 description: >-
   Use when organizing the exposition and structure of a pure-mathematics manuscript for Annals of Mathematics — sectioning, notation, statements-before-proofs, commutative diagrams, and readability for an expert non-specialist. Figures are optional and rare; this skill is about exposition first. Does not assess the proof's correctness.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - anmath
   - figures
@@ -17,14 +15,10 @@ examples:
   - Use anmath figures for this task
   - Help me apply anmath figures to my current project
 name_zh: "《Annals of Mathematics》结构与表达"
-description_ar: "يُستخدم عند تنظيم عرض وبنية مخطوطة رياضيات بحتة لمجلة Annals of Mathematics — التقسيم إلى أقسام والترميز والعبارات قبل البراهين والمخططات التبديلية وقابلية القراءة لخبير غير متخصص. الأشكال اختيارية ونادرة؛ تركيز هذه المهارة على العرض أولًا. لا يقيّم صحة البرهان."
 description_zh: "组织纯数学稿件的阐述与结构：章节划分、记号一致、先陈述再证明、交换图表的使用以及对非本方向专家的可读性；图表在纯数学中少见，重点是论述清晰，不评估证明对错。"
 examples_zh:
   - "我的证明是对的但读起来很难跟，帮我按 Annals 标准重排章节和记号"
   - "这个对象之间的对应关系用文字太绕，帮我判断是否该画交换图表并整理图示"
-examples_ar:
-  - "استخدم تنظيم عرض مخطوطة Annals of Mathematics لهذه المهمة"
-  - "ساعدني في تطبيق تنظيم عرض مخطوطة Annals of Mathematics على مشروعي الحالي"
 ---
 
 # Exposition and Structure (anmath-figures)

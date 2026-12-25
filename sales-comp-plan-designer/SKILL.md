@@ -1,6 +1,5 @@
 ---
 name: sales-comp-plan-designer
-name_ar: "مصمم خطة تعويضات البيع"
 description: >-
   Base/variable split recommendations, accelerators, decelerators, quota
   retirement methods, SPIFs, cost of sales tracking.
@@ -10,7 +9,6 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - sales
   - comp
@@ -20,15 +18,11 @@ examples:
   - Use sales comp plan designer for this task
   - Help me apply sales comp plan designer to my current project
 name_zh: "销售薪酬方案设计"
-description_ar: "توصيات تقسيم الأساسي/المتغير، والمعززات، والمخفضات، وطرق تقاعد الحصص، وSPIFs، وتتبع كلفة البيع."
 description_zh: >-
   设计销售薪酬方案，涵盖固定与浮动薪资比例、加速器与减速器、配额退休方式、SPIF 激励和销售成本跟踪，让激励与业务目标对齐。
 examples_zh:
   - "帮我给企业版销售团队设计一套底薪加提成的薪酬方案"
   - "评估这个提成方案里的加速器和销售成本是否合理"
-examples_ar:
-  - "استخدم مصمم خطة تعويضات البيع لهذه المهمة"
-  - "ساعدني في تطبيق مصمم خطة تعويضات البيع على مشروعي الحالي"
 ---
 
 # Sales Comp Plan Designer

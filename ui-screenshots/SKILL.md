@@ -1,23 +1,17 @@
 ---
 name: ui-screenshots
-name_ar: "لقطات شاشة الواجهة"
 name_zh: "开发期 UI 截图"
-description_ar: "التقط لقطات شاشة لتطبيقات الويب أثناء التطوير باستخدام Playwright وPIL. يدعم الالتقاط الكامل للصفحة والحالات التفاعلية وسير عمل التكرار على الاقتصاص الذي يتجنب إعادة التقاط الصور ببطء."
 description: Capture screenshots of web apps during development using Playwright and PIL. Supports full-page captures, interactive states, and an iterate-on-crop workflow that avoids slow re-screenshots.
 description_zh: "开发过程中用 Playwright 与 PIL 截取 Web 应用与图形 UI 的截图：整页捕获、交互状态，以及避免反复截屏的裁剪迭代工作流。要记录 UI 视觉变化时使用。"
 category: creative
 category_name: "Design & Creative"
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 examples:
   - "Screenshot this page after my change"
   - "Capture the hover state of this button"
 examples_zh:
   - "改完之后给这个页面截个图"
   - "抓一下按钮悬停时的状态"
-examples_ar:
-  - "التقط لقطة لهذه الصفحة بعد تغييري"
-  - "التقط حالة التمرير (hover) لهذا الزر"
 author: GitHub
 version: 1.0.0
 tags:

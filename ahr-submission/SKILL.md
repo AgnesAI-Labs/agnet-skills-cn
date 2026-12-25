@@ -1,6 +1,5 @@
 ---
 name: "ahr-submission"
-name_ar: "تقديم AHR"
 description: >-
   Use when running the final pre-submission preflight for The American Historical Review (AHR) via ScholarOne — masked-author preparation, the roughly 8,000-word target, Chicago notes, manuscript formatting, image alt-text and permissions, and the exclusivity declaration. Final checks; it does not draft content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ahr
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use ahr submission for this task
   - Help me apply ahr submission to my current project
 name_zh: "《The American Historical Review》投稿检查"
-description_ar: "يُستخدم عند إجراء الفحص النهائي قبل تقديم The American Historical Review (AHR) عبر ScholarOne — إعداد المؤلفين المجهولين، وهدف نحو 8,000 كلمة، وحواشي شيكاغو، وتنسيق المخطوطة، والنص البديل للصور والأذونات، وإقرار الحصرية. فحوص نهائية؛ ولا يصوغ المحتوى."
 description_zh: "通过 ScholarOne 向《The American Historical Review》（AHR）投稿前的最终预检：作者匿名处理、约 8000 词篇幅、Chicago 注释、稿面格式、图片替代文本与授权以及专投声明，最常见失误是匿名不彻底。"
 examples_zh:
   - "明天上传 AHR，帮我检查稿件有没有能暴露作者身份的内容"
   - "AHR 投稿需要提交哪些文件，图片授权和专投声明怎么办？"
-examples_ar:
-  - "استخدم تقديم AHR لهذه المهمة"
-  - "ساعدني في تطبيق تقديم AHR على مشروعي الحالي"
 ---
 
 # Submission Preflight (ahr-submission)

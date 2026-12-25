@@ -1,6 +1,5 @@
 ---
 name: "finman-internet-appendix"
-name_ar: "ملحق الإنترنت (Financial Management)"
 description: >-
   Use when deciding what belongs in a Financial Management (FM) internet appendix vs. the main paper, and how to organize it so each supplementary exhibit maps to a main-text claim. Structures supporting material; it does not establish results (finman-identification / finman-robustness) or finalize the data/code package (finman-submission).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - finman
   - internet
@@ -18,14 +16,10 @@ examples:
   - Use finman internet appendix for this task
   - Help me apply finman internet appendix to my current project
 name_zh: "《Financial Management》网络附录"
-description_ar: "يُستخدم عند تقرير ما ينتمي إلى ملحق الإنترنت في Financial Management (FM) مقابل الورقة الرئيسية، وكيفية تنظيمه بحيث يرتبط كل شكل تكميلي بادعاء في النص الرئيسي. ينظّم المواد الداعمة؛ ولا يثبت النتائج (finman-identification / finman-robustness) ولا ينهي حزمة البيانات والكود (finman-submission)."
 description_zh: "规划 Financial Management 稿件的网络附录内容与组织方式，决定哪些次要表格、变量构造、样本筛选和审稿人要求的检验应移出正文，并让每条补充证据对应正文的具体主张。"
 examples_zh:
   - "我的 Financial Management 主文塞了太多稳健性表格，帮我拆分哪些放进网络附录"
   - "按 FMA 惯例整理网络附录，让每个附表对应正文的一个结论"
-examples_ar:
-  - "استخدم ملحق الإنترنت (Financial Management) لهذه المهمة"
-  - "ساعدني في تطبيق ملحق الإنترنت (Financial Management) على مشروعي الحالي"
 ---
 
 # Internet Appendix (finman-internet-appendix)

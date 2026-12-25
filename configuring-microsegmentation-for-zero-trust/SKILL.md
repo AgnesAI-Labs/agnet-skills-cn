@@ -1,6 +1,5 @@
 ---
 name: "configuring-microsegmentation-for-zero-trust"
-name_ar: "التقسيم الدقيق للثقة الصفرية"
 description: >-
   Configures microsegmentation policies to enforce least-privilege workload-to-workload access using tools such as VMware NSX, Illumio, and Calico, preventing lateral movement in zero trust architectures. Use when designing or implementing network microsegmentation as part of a zero trust architecture aligned with NIST SP 800-207.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - microsegmentation
   - zero
@@ -18,14 +16,10 @@ examples:
   - Use configuring microsegmentation for zero trust for this task
   - Help me apply configuring microsegmentation for zero trust to my current project
 name_zh: "零信任微隔离配置"
-description_ar: "يكوّن سياسات التقسيم الدقيق لفرض وصول أدنى صلاحية من حمل إلى حمل باستخدام أدوات مثل VMware NSX وIllumio وCalico، لمنع الحركة الجانبية في معماريات الثقة الصفرية. استخدمه عند تصميم أو تنفيذ تقسيم شبكي دقيق كجزء من معمارية ثقة صفر متوافقة مع NIST SP 800-207."
 description_zh: "使用 VMware NSX、Illumio、Calico 等工具配置微隔离策略，按工作负载身份落实最小权限的东西向访问控制，阻断横向移动，构建符合 NIST SP 800-207 的零信任架构。"
 examples_zh:
   - "帮我把数据中心的工作负载按应用做微隔离，限制横向访问并符合 NIST 800-207"
   - "用 Illumio 或 NSX 设计一套最小权限的东西向访问策略，并验证隔离效果"
-examples_ar:
-  - "استخدم التقسيم الدقيق للثقة الصفرية لهذه المهمة"
-  - "ساعدني في تطبيق التقسيم الدقيق للثقة الصفرية على مشروعي الحالي"
 ---
 
 # Configuring Microsegmentation for Zero Trust

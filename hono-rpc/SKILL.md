@@ -1,6 +1,5 @@
 ---
 name: hono-rpc
-name_ar: "Hono RPC"
 description: >-
   Hono RPC shares a Hono server's route types with a typed fetch client (hc),
   giving end-to-end type safety for REST APIs without code generation or schema
@@ -14,7 +13,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - hono
   - rpc
@@ -25,15 +23,11 @@ examples:
   - Use hono rpc for this task
   - Help me apply hono rpc to my current project
 name_zh: "Hono RPC 类型安全"
-description_ar: "يشارك Hono RPC أنواع مسارات خادم Hono مع عميل fetch مُنمّط (hc)، ليوفر أمان أنواع من طرف إلى طرف لـ REST APIs دون توليد كود أو ملفات مخطط. استخدمه عند بناء API آمن الأنواع بـ Hono، أو مشاركة أنواع API بين الواجهة الأمامية والخلفية، أو التحقق من الإدخال بـ Zod والحصول على الأنواع في العميل، أو استبدال tRPC بـ REST العادي. يعمل على Cloudflare Workers وDeno وBun وNode.js."
 description_zh: >-
   Hono RPC 把服务端路由类型共享给 hc 类型化客户端，无需代码生成即可实现 REST API 的端到端类型安全，支持 Zod 校验，可运行于 Cloudflare Workers、Deno、Bun 和 Node.js。
 examples_zh:
   - "帮我用 Hono RPC 写一个前后端共享类型的安全 API"
   - "用 Zod 校验请求体并在 hc 客户端自动获得类型提示"
-examples_ar:
-  - "استخدم Hono RPC لهذه المهمة"
-  - "ساعدني في تطبيق Hono RPC على مشروعي الحالي"
 ---
 
 # Hono RPC

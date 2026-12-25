@@ -1,6 +1,5 @@
 ---
 name: "arsoc-submission"
-name_ar: "تقديم ARSoc"
 description: >-
   Use when running the final delivery preflight for a commissioned Annual Review of Sociology (ARSoc) review via the Annual Reviews production system — disclosure statements, reference/format compliance, figure permissions, and the transparency of the coverage account or any meta-analysis the review contains. Final checks; it does not draft content or handle the response letter (arsoc-revision).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - arsoc
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use arsoc submission for this task
   - Help me apply arsoc submission to my current project
 name_zh: "《Annual Review of Sociology》交付检查"
-description_ar: "يُستخدم عند إجراء الفحص النهائي للتسليم لمراجعة مكلّفة في Annual Review of Sociology (ARSoc) عبر نظام إنتاج Annual Reviews — إقرارات الإفصاح والامتثال للمراجع/التنسيق وأذونات الأشكال وشفافية حساب التغطية أو أي تحليل تلوي تحتويه المراجعة. فحوصات نهائية؛ ولا يصوغ المحتوى أو يتعامل مع خطاب الرد (arsoc-revision)."
 description_zh: "通过 Annual Reviews 制作系统交付《Annual Review of Sociology》约稿综述前的最终核对：披露声明、参考文献与格式合规、图件授权，以及覆盖说明或所包含元分析的透明性要求。"
 examples_zh:
   - "社会学年度评论综述要交付了，帮我检查披露声明、文献格式和图片权限"
   - "我的社会学综述里做了元分析，交付前要补哪些透明性材料？"
-examples_ar:
-  - "استخدم تقديم ARSoc لهذه المهمة"
-  - "ساعدني في تطبيق تقديم ARSoc على مشروعي الحالي"
 ---
 
 # Delivery Preflight (arsoc-submission)

@@ -1,6 +1,5 @@
 ---
 name: "jm-methods"
-name_ar: "المنهجية — JM"
 description: >-
   Use when choosing and defending the research design for a Journal of Marketing (JM) manuscript — matching a "big tent" method (experiment, field study, survey, secondary data, qualitative) to a substantive marketing question, with field realism and identification in mind. Designs the study; it does not run the estimation (jm-data-analysis) or frame the contribution (jm-contribution-framing).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jm
   - methods
@@ -17,14 +15,10 @@ examples:
   - Use jm methods for this task
   - Help me apply jm methods to my current project
 name_zh: "《Journal of Marketing》研究设计"
-description_ar: "استخدمها عند اختيار والدفاع عن تصميم البحث لمخطوطة Journal of Marketing (JM) — بمطابقة أسلوب «واسع الخيمة» (تجربة، دراسة ميدانية، مسح، بيانات ثانوية، نوعي) لسؤال تسويقي جوهري، مع مراعاة واقعية الميدان والتحديد. تصمم الدراسة؛ ولا تجري التقدير (jm-data-analysis) ولا تؤطّر المساهمة (jm-contribution-framing)."
 description_zh: "选择和论证 JM 的大帐篷研究设计：实验、田野研究、调查、二手数据或定性方法，匹配实质营销问题并兼顾田野真实性与识别。"
 examples_zh:
   - "帮我比较做实验室实验还是田野实验更适合这篇 JM 研究，并论证设计"
   - "我有扫描仪和 CRM 二手数据，帮我为 JM 设计识别策略和因果论证"
-examples_ar:
-  - "استخدم المنهجية — JM لهذه المهمة"
-  - "ساعدني في تطبيق المنهجية — JM على مشروعي الحالي"
 ---
 
 # Research Design, Big-Tent (jm-methods)

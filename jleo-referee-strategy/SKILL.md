@@ -1,6 +1,5 @@
 ---
 name: "jleo-referee-strategy"
-name_ar: "استراتيجية المحكمين — JLEO"
 description: >-
   Use when anticipating the referee read on a Journal of Law, Economics, and Organization (JLEO) manuscript before submitting — modeling the institutional/organizational economist who will review it and pre-empting the objections that sink JLEO papers. Anticipates objections; it does not write the response to an actual report (jleo-rebuttal).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jleo
   - referee
@@ -18,14 +16,10 @@ examples:
   - Use jleo referee strategy for this task
   - Help me apply jleo referee strategy to my current project
 name_zh: "《Journal of Law, Economics, and Organization》审稿人策略"
-description_ar: "استخدمها عند توقع قراءة المحكم لمخطوطة Journal of Law, Economics, and Organization (JLEO) قبل التقديم — بنمذجة الاقتصادي المؤسسي/التنظيمي الذي سيراجعها واستباق الاعتراضات التي تُسقط أوراق JLEO. تتوقع الاعتراضات؛ ولا تكتب الرد على تقرير فعلي (jleo-rebuttal)."
 description_zh: "从 JLEO 制度与组织经济学审稿人视角预判质疑，识别治理自选择、改革内生性、模型装饰性等可信度漏洞，并决定哪些现在修、哪些在投稿信里如实说明。"
 examples_zh:
   - "投 JLEO 前帮我模拟审稿人，看这篇制度经济学论文有哪些明显漏洞"
   - "审稿人可能说这只是贴了制度标签的应用微观研究，帮我提前想好防御"
-examples_ar:
-  - "استخدم استراتيجية المحكمين — JLEO لهذه المهمة"
-  - "ساعدني في تطبيق استراتيجية المحكمين — JLEO على مشروعي الحالي"
 ---
 
 # Referee Strategy (jleo-referee-strategy)

@@ -1,6 +1,5 @@
 ---
 name: "eurosys-author-response"
-name_ar: "رد المؤلف في EuroSys"
 description: >-
   Use when writing a EuroSys author response (optional, two-day window, about 500 words, no new data) or managing a revise-and-resubmit offer — reading reviews against the three possible outcomes (accept, revise, reject), answering systems reviewers' measurement and design objections, and turning a revision offer's condition list into a resubmission plan for the next EuroSys deadline.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - eurosys
   - author
@@ -18,14 +16,10 @@ examples:
   - Use eurosys author response for this task
   - Help me apply eurosys author response to my current project
 name_zh: "EuroSys 作者答复"
-description_ar: "استخدمه عند كتابة رد المؤلف في EuroSys (اختياري، نافذة يومين، نحو 500 كلمة، بلا بيانات جديدة) أو إدارة عرض المراجعة وإعادة التقديم — قراءة المراجعات مقابل النتائج الثلاث المحتملة (قبول، مراجعة، رفض)، والرد على اعتراضات القياس والتصميم من مراجعي الأنظمة، وتحويل قائمة شروط عرض المراجعة إلى خطة إعادة تقديم للموعد النهائي التالي لـ EuroSys."
 description_zh: "撰写 EuroSys 可选的作者答复（约 500 词、两天窗口、不能加新数据），预判 accept、revise、reject 三种去向，回应系统类审稿人对测量与设计的质疑，并把 R&R 条件清单转成下一轮投稿计划。"
 examples_zh:
   - "EuroSys 审稿意见出来了，两天内怎么写出有效的作者答复？"
   - "EuroSys 给了 revise-and-resubmit，条件清单怎么排成下一轮投稿计划？"
-examples_ar:
-  - "استخدم رد المؤلف في EuroSys لهذه المهمة"
-  - "ساعدني في تطبيق رد المؤلف في EuroSys على مشروعي الحالي"
 ---
 
 # EuroSys Author Response

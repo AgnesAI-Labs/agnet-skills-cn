@@ -1,6 +1,5 @@
 ---
 name: "analyzing-cobalt-strike-beacon-configuration"
-name_ar: "تحليل تهيئة Cobalt Strike Beacon"
 description: >-
   Extract and analyze Cobalt Strike beacon configuration from PE files and memory dumps to identify C2 infrastructure, malleable profiles, and operator tradecraft.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - cobalt
   - strike
@@ -19,14 +17,10 @@ examples:
   - Use analyzing cobalt strike beacon configuration for this task
   - Help me apply analyzing cobalt strike beacon configuration to my current project
 name_zh: "Cobalt Strike Beacon 配置提取"
-description_ar: "يستخرج ويحلل تهيئة Cobalt Strike beacon من ملفات PE ومفردات الذاكرة لتحديد بنية C2 التحتية، والملفات الشخصية القابلة للتشكيل (malleable profiles)، وحرفة المشغّل."
 description_zh: "从 PE 文件、shellcode 或内存转储中提取 Cobalt Strike Beacon 的配置，解密其 XOR 与 TLV 结构，还原 C2 服务器、通信协议、睡眠与抖动间隔、Malleable C2 配置和 watermark，帮助事件响应人员测绘攻击基础设施与归因。"
 examples_zh:
   - "从这个 Cobalt Strike 样本的 PE 文件里提取并解密 beacon 配置，找出 C2 地址"
   - "分析内存转储里的 beacon 配置，看看用了哪个 Malleable profile"
-examples_ar:
-  - "استخدم تحليل تهيئة Cobalt Strike Beacon لهذه المهمة"
-  - "ساعدني في تطبيق تحليل تهيئة Cobalt Strike Beacon على مشروعي الحالي"
 ---
 # Analyzing Cobalt Strike Beacon Configuration
 

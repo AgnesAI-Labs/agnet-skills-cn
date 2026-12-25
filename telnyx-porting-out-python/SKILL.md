@@ -1,6 +1,5 @@
 ---
 name: "telnyx-porting-out-python"
-name_ar: "ترحيل الأرقام إلى الخارج — Python SDK"
 description: >-
   Manage port-out requests when numbers are being ported away from Telnyx. List, view, and update port-out status. This skill provides Python SDK examples.
 author: "telnyx"
@@ -9,7 +8,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - telnyx
   - porting
@@ -19,14 +17,10 @@ examples:
   - Use telnyx porting out python for this task
   - Help me apply telnyx porting out python to my current project
 name_zh: "Telnyx 号码携出（Python）"
-description_ar: "أدِر طلبات الترحيل الصادر عند نقل الأرقام بعيدًا عن Telnyx. اعرض وحدّث حالة الترحيل الصادر. توفّر هذه المهارة أمثلة Python SDK."
 description_zh: "通过 Telnyx Python SDK 列出、查看并更新号码携出（port-out）请求的状态，适用于号码正在被转往其他运营商时，附带客户端初始化与 429/422/401 错误捕获。"
 examples_zh:
   - "用 Python SDK 查一下有哪些号码正在从 Telnyx 携出"
   - "用 Python SDK，查看携出请求详情并更新它的状态"
-examples_ar:
-  - "استخدم ترحيل الأرقام إلى الخارج — Python SDK لهذه المهمة"
-  - "ساعدني في تطبيق ترحيل الأرقام إلى الخارج — Python SDK على مشروعي الحالي"
 ---
 
 <!-- Auto-generated from Telnyx OpenAPI specs. Do not edit. -->

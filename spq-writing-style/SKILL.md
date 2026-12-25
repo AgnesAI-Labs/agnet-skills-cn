@@ -1,6 +1,5 @@
 ---
 name: "spq-writing-style"
-name_ar: "أسلوب كتابة SPQ"
 description: >-
   Use when drafting or polishing a Social Psychology Quarterly (SPQ) manuscript so it reads for a sociological-social-psychology audience, follows the ASA Style Guide, and fits the word caps (Articles ~10,000 words; Notes ~5,000; abstract ~150 words, non-identifying, with keywords). Tightens prose and format; it does not invent content.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - spq
   - style
@@ -17,14 +15,10 @@ examples:
   - Use spq writing style for this task
   - Help me apply spq writing style to my current project
 name_zh: "《Social Psychology Quarterly》写作规范"
-description_ar: "استخدمه عند صياغة أو صقل مخطوطة Social Psychology Quarterly (SPQ) بحيث تقرأ لجمهور علم النفس الاجتماعي السوسيولوجي، وتتبع دليل أسلوب ASA، وتناسب حدود الكلمات (Articles ~10,000 كلمة؛ Notes ~5,000؛ الملخص ~150 كلمة غير كاشف للهوية مع كلمات مفتاحية). يشدد النثر والصيغة؛ ولا يخترع محتوى."
 description_zh: "为投《Social Psychology Quarterly》（SPQ）的稿件打磨行文与体例，让文章同时面向社会学与社会心理学读者，遵循 ASA 格式指南并守住字数上限：论文约 1 万词、研究简报约 5000 词、摘要约 150 词且不含身份信息。只收紧表达与格式，不代写观点。"
 examples_zh:
   - "帮我把这篇 SPQ 稿件改到 1 万词以内，别把论证删没了"
   - "按 SPQ 和 ASA 格式要求重写摘要和关键词，摘要不能超过 150 词"
-examples_ar:
-  - "استخدم أسلوب كتابة SPQ لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب كتابة SPQ على مشروعي الحالي"
 ---
 
 # Writing Style (spq-writing-style)

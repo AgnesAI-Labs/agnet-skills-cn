@@ -1,6 +1,5 @@
 ---
 name: "jeea-workflow"
-name_ar: "سير العمل — JEEA"
 description: >-
   Use when deciding which jeea-* sub-skill to invoke next, or when sequencing manuscript work from topic selection through rebuttal for a Journal of the European Economic Association (JEEA) submission. Routes — it does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jeea
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use jeea workflow for this task
   - Help me apply jeea workflow to my current project
 name_zh: "《Journal of the European Economic Association》项目流程"
-description_ar: "استخدمها عند تقرير مهارة jeea-* الفرعية التي تستدعيها تاليًا، أو عند ترتيب عمل المخطوطة من اختيار الموضوع حتى الرد على المحكمين لتقديم إلى Journal of the European Economic Association (JEEA). توجّه — ولا تحل محل — المهارات المتخصصة."
 description_zh: "JEEA 投稿流程的路由器，按选题、识别、模型、稳健性、图表、投稿到审稿回复的阶段，判断下一步该调用哪个 jeea 子技能，并说明各环节的先后关系。"
 examples_zh:
   - "我准备投 JEEA，帮我梳理从选题到回复审稿的完整流程"
   - "正在改 JEEA 稿件，不确定下一步该做识别检验还是图表"
-examples_ar:
-  - "استخدم سير العمل — JEEA لهذه المهمة"
-  - "ساعدني في تطبيق سير العمل — JEEA على مشروعي الحالي"
 ---
 
 # JEEA Workflow Router (jeea-workflow)

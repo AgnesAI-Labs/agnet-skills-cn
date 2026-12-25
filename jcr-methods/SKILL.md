@@ -1,6 +1,5 @@
 ---
 name: "jcr-methods"
-name_ar: "المنهجية — JCR"
 description: >-
   Use when choosing or stress-testing the research design for a Journal of Consumer Research (JCR) manuscript — multi-study behavioral experiments, interpretive Consumer Culture Theory (CCT) fieldwork, mixed designs, or a Registered Report — so the evidence matches the conceptual claim. Designs the studies; it does not analyze them (jcr-data-analysis).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jcr
   - methods
@@ -17,14 +15,10 @@ examples:
   - Use jcr methods for this task
   - Help me apply jcr methods to my current project
 name_zh: "《Journal of Consumer Research》研究设计"
-description_ar: "استخدمها عند اختيار أو اختبار تصميم البحث لمخطوطة Journal of Consumer Research (JCR) — التجارب السلوكية متعددة الدراسات، والعمل الميداني التفسيري لنظرية ثقافة المستهلك (CCT)، والتصاميم المختلطة، أو التقرير المسجل — بحيث تطابق الأدلة الادعاء المفاهيمي. تصمم الدراسات؛ ولا تحللها (jcr-data-analysis)."
 description_zh: "为 Journal of Consumer Research 稿件选择或压力测试研究设计：多研究行为实验、解释型消费文化理论（CCT）田野、混合设计或注册报告，确保证据形态匹配概念主张。"
 examples_zh:
   - "我想研究消费者对可持续消费的理解，投 JCR 该做行为实验还是 CCT 田野？"
   - "按 Journal of Consumer Research 的多元方法主张，帮我检验这套研究设计能不能支撑过程主张"
-examples_ar:
-  - "استخدم المنهجية — JCR لهذه المهمة"
-  - "ساعدني في تطبيق المنهجية — JCR على مشروعي الحالي"
 ---
 
 # Methods & Design (jcr-methods)

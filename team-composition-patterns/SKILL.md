@@ -1,6 +1,5 @@
 ---
 name: team-composition-patterns
-name_ar: "أنماط تكوين الفريق"
 description: >-
   Design optimal agent team compositions with sizing heuristics, preset
   configurations, and agent type selection. Use this skill when deciding how
@@ -16,7 +15,6 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - team
   - composition
@@ -25,15 +23,11 @@ examples:
   - Use team composition patterns for this task
   - Help me apply team composition patterns to my current project
 name_zh: "智能体团队编组"
-description_ar: "صمّم تكوينات فرق وكلاء مثالية بقواعد تقديرية للحجم، وتكوينات جاهزة، واختيار أنواع الوكلاء. استخدم هذه المهارة عند تقرير عدد الوكلاء الذين يُنشؤون لمهمة، أو الاختيار بين فريق مراجعة وفريق ميزة وفريق تصحيح، أو اختيار subagent_type الصحيح لكل دور لضمان حصول الوكلاء على الأدوات التي يحتاجونها، أو تهيئة أوضاع العرض (tmux وiTerm2 وداخل العملية) لبيئة CI أو محلية، أو بناء تكوين فريق مخصص لسير عمل غير قياسي مثل الترحيل أو التدقيق الأمني."
 description_zh: >-
   为多智能体协作设计团队编组方案，包括规模启发式、评审、调试、功能、研究等预设团队、子代理类型选择及显示模式配置。
 examples_zh:
   - "这次代码改动需要多维评审，帮我编组一个评审团队"
   - "给一个安全审计任务设计合适的智能体团队和角色分工"
-examples_ar:
-  - "استخدم أنماط تكوين الفريق لهذه المهمة"
-  - "ساعدني في تطبيق أنماط تكوين الفريق على مشروعي الحالي"
 ---
 
 # Team Composition Patterns

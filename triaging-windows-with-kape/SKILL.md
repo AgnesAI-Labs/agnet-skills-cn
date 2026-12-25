@@ -1,6 +1,5 @@
 ---
 name: "triaging-windows-with-kape"
-name_ar: "جمع آثار Windows باستخدام KAPE"
 description: >-
   Runs KAPE (Kroll Artifact Parser and Extractor) to collect targeted forensic artifacts (registry hives, $MFT, event logs, prefetch, browser data) via Targets and parse them with Modules wrapping Eric Zimmerman's EZ Tools (PECmd, MFTECmd, RECmd). Use during early incident containment/triage when full disk imaging is impractical but a defensible, parseable Windows artifact set is needed quickly, including at-scale remote collection.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - triaging
   - windows
@@ -18,14 +16,10 @@ examples:
   - Use triaging windows with kape for this task
   - Help me apply triaging windows with kape to my current project
 name_zh: "KAPE Windows 痕迹采集与初筛"
-description_ar: "يشغّل KAPE (Kroll Artifact Parser and Extractor) لجمع قطع أثرية جنائية موجهة (خلايا السجل، $MFT، سجلات الأحداث، prefetch، بيانات المتصفح) عبر Targets وتحليلها بوحدات (Modules) تغلّف أدوات EZ Tools من Eric Zimmerman (PECmd وMFTECmd وRECmd). يُستخدم أثناء الاحتواء/التصنيف المبكر للحوادث عندما يكون التصوير الكامل للقرص غير عملي ولكن الحاجة إلى مجموعة آثار Windows قابلة للدفاع والتحليل سريعة، بما في ذلك الجمع عن بُعد على نطاق واسع."
 description_zh: "用 Kroll 的 KAPE 在事件早期按 Targets 定向采集注册表 hive、$MFT、事件日志、Prefetch 和浏览器数据，再用封装 EZ Tools 的 Modules 解析成 CSV/JSON，适合无法整盘镜像时的快速取证和远程采集。"
 examples_zh:
   - "时间紧没法整盘镜像，用 KAPE 的 KapeTriage 目标快速把关键痕迹收下来"
   - "用 KAPE 的 EZParser 模块解析刚采集的注册表和 Prefetch 数据并输出 CSV"
-examples_ar:
-  - "استخدم جمع آثار Windows باستخدام KAPE لهذه المهمة"
-  - "ساعدني في تطبيق جمع آثار Windows باستخدام KAPE على مشروعي الحالي"
 ---
 # Triaging Windows with KAPE
 

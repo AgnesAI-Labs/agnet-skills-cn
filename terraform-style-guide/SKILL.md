@@ -1,6 +1,5 @@
 ---
 name: terraform-style-guide
-name_ar: "دليل أسلوب Terraform"
 description: >-
   Generate Terraform HCL code following HashiCorp's official style conventions
   and best practices. Use when writing, reviewing, or generating Terraform
@@ -11,7 +10,6 @@ license: MPL-2.0
 category: content
 category_name: Content Creation
 category_name_zh: 内容创作
-category_name_ar: "إنشاء المحتوى"
 tags:
   - terraform
   - style
@@ -20,15 +18,11 @@ examples:
   - Use terraform style guide for this task
   - Help me apply terraform style guide to my current project
 name_zh: "Terraform HCL 风格指南"
-description_ar: "ولّد شيفرة Terraform HCL وفق اصطلاحات أسلوب HashiCorp الرسمية وأفضل ممارساتها. استخدمه عند كتابة تهيئات Terraform أو مراجعتها أو توليدها."
 description_zh: >-
   按照 HashiCorp 官方风格约定生成和审查 Terraform HCL 代码，涵盖文件组织、缩进对齐、命名规范、变量输出、for_each 动态资源、版本锁定和安全实践。
 examples_zh:
   - "帮我按 HashiCorp 官方风格重写这份 Terraform 配置，统一命名和格式"
   - "这段 HCL 用了 count 创建资源，帮我改成更推荐的 for_each 写法"
-examples_ar:
-  - "استخدم دليل أسلوب Terraform لهذه المهمة"
-  - "ساعدني في تطبيق دليل أسلوب Terraform على مشروعي الحالي"
 ---
 
 # Terraform Style Guide

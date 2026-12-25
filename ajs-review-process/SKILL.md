@@ -1,6 +1,5 @@
 ---
 name: "ajs-review-process"
-name_ar: "عملية مراجعة AJS"
 description: >-
   Use to understand how the American Journal of Sociology (AJS) evaluates a manuscript — its distinctive student-run, double-blind review out of the University of Chicago Department of Sociology, the "preject" screen, reviewer assignment by a Manuscript Assignment Board, and decision categories. Sets expectations and shapes the paper to survive review; it does not contact editors.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - ajs
   - review
@@ -18,14 +16,10 @@ examples:
   - Use ajs review process for this task
   - Help me apply ajs review process to my current project
 name_zh: "《American Journal of Sociology》审稿流程"
-description_ar: "يُستخدم لفهم كيفية تقييم American Journal of Sociology (AJS) للمخطوطة — مراجعته المميزة التي يديرها الطلاب ومزدوجة الإخفاء من قسم علم الاجتماع بجامعة شيكاغو، وفحص «preject»، وتعيين المحكمين من مجلس تعيين المخطوطات، وفئات القرار. يضع التوقعات ويشكّل الورقة لتصمد في المراجعة؛ ولا يتواصل مع المحررين."
 description_zh: "解释 AJS 独特的双盲评审流程：由芝加哥大学社会学系学生参与审稿分配、编辑委员会的稿件分配板、对脱离当下社会学对话的稿件直接「preject」初筛以及各类决定结果，帮助预判失分点。"
 examples_zh:
   - "AJS 的 preject 初筛主要卡什么，帮我提前排查被拒风险"
   - "AJS 审稿为什么是学生参与分配，我的稿件大概多久能收到决定"
-examples_ar:
-  - "استخدم عملية مراجعة AJS لهذه المهمة"
-  - "ساعدني في تطبيق عملية مراجعة AJS على مشروعي الحالي"
 ---
 
 # Review Process (ajs-review-process)

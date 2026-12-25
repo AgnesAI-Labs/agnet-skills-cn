@@ -1,6 +1,5 @@
 ---
 name: "icra-author-response"
-name_ar: "رد المؤلف على ICRA"
 description: >-
   Use when responding to ICRA reviews in the channels that actually exist — turning decision-day reviewer comments into a disciplined camera-ready revision, writing the revise-and-resubmit response letter on the RA-L pathway, or converting an ICRA reject into a targeted IROS or RA-L resubmission — since classic ICRA offers no rebuttal.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - icra
   - author
@@ -18,14 +16,10 @@ examples:
   - Use icra author response for this task
   - Help me apply icra author response to my current project
 name_zh: "ICRA 审稿回复"
-description_ar: "استخدمه عند الرد على مراجعات ICRA في القنوات الموجودة فعليًا — تحويل تعليقات المراجعين يوم القرار إلى مراجعة منضبطة للنسخة النهائية، أو كتابة خطاب الرد للمراجعة وإعادة التقديم على مسار RA-L، أو تحويل رفض ICRA إلى إعادة تقديم موجهة إلى IROS أو RA-L — لأن ICRA الكلاسيكية لا توفر ردًا."
 description_zh: "在 ICRA 实际存在的渠道里回应评审：经典 ICRA 没有 rebuttal，审稿意见与一月决定同时到达，因此作者回应体现在录用后的最终版修订、走 RA-L 期刊路径时的 revise-and-resubmit 回复信，以及被拒后改投 IROS 或 RA-L 的重投说明。"
 examples_zh:
   - "ICRA 没有 rebuttal，录用后审稿人提的意见我该怎么在最终版里逐条改"
   - "ICRA 被拒了，帮我写一份改投 IROS 或 RA-L 的重投说明"
-examples_ar:
-  - "استخدم رد المؤلف على ICRA لهذه المهمة"
-  - "ساعدني في تطبيق رد المؤلف على ICRA على مشروعي الحالي"
 ---
 
 # ICRA Author Response

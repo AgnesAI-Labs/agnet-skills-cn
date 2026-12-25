@@ -1,6 +1,5 @@
 ---
 name: setup
-name_ar: "إعداد /autoresearch-agent"
 description: >-
   Use for /autoresearch-agent:setup, or to start a new autoresearch experiment:
   target, eval command, metric, direction, evaluator.
@@ -10,22 +9,17 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - setup
 examples:
   - Use setup for this task
   - Help me apply setup to my current project
 name_zh: "autoresearch 实验初始化"
-description_ar: "استخدمه لـ /autoresearch-agent:setup، أو لبدء تجربة autoresearch جديدة: الهدف، أمر التقييم، المقياس، الاتجاه، المقيِّم."
 description_zh: >-
   用于 /autoresearch-agent:setup，初始化一个新的 autoresearch 实验，收集领域、实验名称、目标文件、评测命令、指标、优化方向、评测器和存储范围等配置并生成实验。
 examples_zh:
   - "初始化一个新的 autoresearch 实验，目标文件是 API 路由，指标是 p50 延迟"
   - "用交互方式配置一个营销文案优化实验，评测命令用 python evaluate.py"
-examples_ar:
-  - "استخدم إعداد /autoresearch-agent لهذه المهمة"
-  - "ساعدني في تطبيق إعداد /autoresearch-agent على مشروعي الحالي"
 ---
 
 # /autoresearch-agent:setup — Create New Experiment

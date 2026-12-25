@@ -1,6 +1,5 @@
 ---
 name: provider-framework-migration
-name_ar: "ترحيل مزوّد Terraform إلى Plugin Framework"
 description: >-
   Migrate Terraform provider resources and data sources from Plugin SDKv2 to the
   Plugin Framework: muxing both plugins in one provider (terraform-plugin-mux,
@@ -16,7 +15,6 @@ license: MPL-2.0
 category: data
 category_name: Data Analysis
 category_name_zh: 数据分析
-category_name_ar: "تحليل البيانات"
 tags:
   - provider
   - framework
@@ -25,15 +23,11 @@ examples:
   - Use provider framework migration for this task
   - Help me apply provider framework migration to my current project
 name_zh: "Terraform Provider 框架迁移"
-description_ar: "ترحيل موارد مزوّد Terraform ومصادر بياناته من Plugin SDKv2 إلى Plugin Framework: دمج الإضافتين في مزوّد واحد (terraform-plugin-mux، tf5to6server)، وسير عمل الترحيل لكل مورد، وتعيين المخطط من SDKv2 إلى Framework (ForceNew، ValidateFunc، DiffSuppressFunc، Default، Timeouts، الكتل)، ومزالق السلوك بين القيمة الصفرية والعدم، والتحقق من توافق الحالة. يُستخدم عند تحويل موارد SDKv2 أو نقلها إلى Framework، أو إعداد خادم مزوّد مدمج، أو تقرير ما إذا كان يجب ترحيل مورد أصلاً، أو تصحيح فروقات الخطة وأخطاء الحالة التي ظهرت بعد الترحيل."
 description_zh: >-
   将 Terraform provider 的资源与数据源从 Plugin SDKv2 逐步迁移到 Plugin Framework，涵盖 terraform-plugin-mux 双栈共存、逐资源迁移流程、schema 映射以及迁移后的状态兼容性验证。
 examples_zh:
   - "帮我把这个 SDKv2 的 S3 资源迁移到 Plugin Framework，并保证 state 兼容"
   - "provider 里想同时用 terraform-plugin-mux 跑 SDKv2 和 Framework，怎么配"
-examples_ar:
-  - "استخدم ترحيل مزوّد Terraform إلى Plugin Framework لهذه المهمة"
-  - "ساعدني في تطبيق ترحيل مزوّد Terraform إلى Plugin Framework على مشروعي الحالي"
 ---
 
 # Migrating from Plugin SDKv2 to the Plugin Framework

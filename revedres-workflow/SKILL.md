@@ -1,6 +1,5 @@
 ---
 name: "revedres-workflow"
-name_ar: "RER — سير العمل"
 description: >-
   Use when deciding which revedres-* sub-skill to invoke next, or when sequencing a systematic review, meta-analysis, or critical integrative synthesis from question-scoping through revision for a Review of Educational Research (RER) manuscript. Routes — it does not replace — the specialized skills.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - revedres
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use revedres workflow for this task
   - Help me apply revedres workflow to my current project
 name_zh: "《Review of Educational Research》项目流程"
-description_ar: "يُستخدم عند تحديد أي مهارة فرعية revedres-* يجب استدعاؤها تاليًا، أو عند ترتيب مراجعة منهجية أو تحليل ميتا أو توليف تكاملي نقدي من تحديد نطاق السؤال حتى المراجعة لمخطوطة Review of Educational Research (RER). يوجّه المهارات المتخصصة دون أن يحل محلها."
 description_zh: "为《Review of Educational Research》（RER）综述、元分析或批判性整合综述做全流程导航，从选题、预注册、检索综合到修订回复，指出当前该用哪个 revedres 子技能。"
 examples_zh:
   - "我刚开始写一篇 RER 综述，该按什么顺序推进？"
   - "RER 稿子改到一半，帮我判断下一步该用哪个技能"
-examples_ar:
-  - "استخدم RER — سير العمل لهذه المهمة"
-  - "ساعدني في تطبيق RER — سير العمل على مشروعي الحالي"
 ---
 
 # RER Workflow Router (revedres-workflow)

@@ -1,6 +1,5 @@
 ---
 name: bi-measure-builder
-name_ar: "باني مقاييس ذكاء الأعمال"
 description: >-
   Writes, explains, debugs, and optimizes BI calculations - Power BI / Fabric
   DAX measures and calculated columns, Tableau calculated fields
@@ -21,7 +20,6 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - bi
   - measure
@@ -30,15 +28,11 @@ examples:
   - Use bi measure builder for this task
   - Help me apply bi measure builder to my current project
 name_zh: "BI 度量指标构建"
-description_ar: "يكتب حسابات BI ويشرحها ويصححها ويحسّنها — مقاييس DAX والأعمدة المحسوبة في Power BI / Fabric، والحقول المحسوبة في Tableau (تعبيرات FIXED/INCLUDE/EXCLUDE LOD، وحسابات الجداول)، ومقاييس وأبعاد وجداول مشتقة في LookML لـ Looker. استخدمها كلما تضمّن الطلب DAX أو CALCULATE أو مقياس Power BI أو حساب Tableau أو LOD أو LookML أو مقياس أعمال مثل YoY أو YTD أو 12 شهرًا متحركة أو إجمالي جارٍ أو نسبة من الإجمالي أو العملاء المميزين أو الترتيب أو العملاء الجدد مقابل العائدين أو الأرصدة الختامية أو تحليل السلة. استخدمها خصوصًا عندما يقول أحدهم إن مقياسًا «shows the wrong total» أو «is blank» أو «ignores my slicer/filter» أو «repeats the same value on every row» أو «is slow» — فهذه أخطاء سياق التصفية أو انتقال السياق أو ترتيب عمليات LOD أو توزيع fanout مصمّمة هذه المهارة لتشخيصها. تنتج الصيغة والسياق الذي تُقيَّم فيه واختبارًا قابلًا للتحقق اليدوي بأرقام متوقعة."
 description_zh: >-
   编写、调试和优化 Power BI 与 Fabric 的 DAX 度量、Tableau 计算字段与 LOD 表达式、Looker LookML 指标，擅长排查筛选上下文错误、总计不对和性能慢等问题。
 examples_zh:
   - "这个 Power BI 的同比度量每行都显示同一个值，帮我看看筛选上下文哪里错了"
   - "用 Tableau 写一个滚动 12 个月销售额的计算字段"
-examples_ar:
-  - "استخدم باني مقاييس ذكاء الأعمال لهذه المهمة"
-  - "ساعدني في تطبيق باني مقاييس ذكاء الأعمال على مشروعي الحالي"
 ---
 
 # BI Measure Builder

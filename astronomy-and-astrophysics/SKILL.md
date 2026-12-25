@@ -1,6 +1,5 @@
 ---
 name: "astronomy-and-astrophysics"
-name_ar: "Astronomy & Astrophysics"
 description: >-
   Use when targeting Astronomy & Astrophysics (A&A) or deciding whether an astronomy manuscript fits this European flagship published by EDP Sciences. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - astronomy
   - astrophysics
@@ -17,14 +15,10 @@ examples:
   - Use astronomy and astrophysics for this task
   - Help me apply astronomy and astrophysics to my current project
 name_zh: "《Astronomy & Astrophysics》期刊匹配"
-description_ar: "يُستخدم عند استهداف Astronomy & Astrophysics (A&A) أو تحديد ما إذا كانت مخطوطة فلك تناسب هذه المنصة الأوروبية الرائدة التي تنشرها EDP Sciences. يضم معايير الملاءمة للمجلة والتأطير ومعيار المنهج والأدلة والأسلوب الداخلي وإعادة التحقق الرسمية قبل التقديم واستدلالات الرفض المكتبي."
 description_zh: "面向 Astronomy & Astrophysics（EDP Sciences 出版的欧洲天文学旗舰刊）的投稿匹配指导，涵盖期刊定位、选题框定、观测与方法证据门槛、写作风格、投稿前复核和桌拒风险判断。"
 examples_zh:
   - "我这篇天文观测论文适不适合投 A&A？"
   - "帮我把论文按 A&A 的格式和证据要求做一次投稿前检查"
-examples_ar:
-  - "استخدم Astronomy & Astrophysics لهذه المهمة"
-  - "ساعدني في تطبيق Astronomy & Astrophysics على مشروعي الحالي"
 ---
 
 # Astronomy & Astrophysics (astronomy-and-astrophysics)

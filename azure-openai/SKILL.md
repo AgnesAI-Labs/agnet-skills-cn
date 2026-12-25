@@ -1,6 +1,5 @@
 ---
 name: azure-openai
-name_ar: "Azure OpenAI"
 description: >-
   Azure OpenAI is Microsoft's hosted service for OpenAI models (GPT, gpt-image,
   Whisper, embeddings) on Azure infrastructure. Use when calling OpenAI models
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - azure-openai
   - azure
@@ -24,15 +22,11 @@ examples:
   - Use azure openai for this task
   - Help me apply azure openai to my current project
 name_zh: "Azure OpenAI 模型服务"
-description_ar: "Azure OpenAI خدمة Microsoft المستضافة لنماذج OpenAI (GPT وgpt-image وWhisper والتضمينات) على بنية Azure. يُستخدم عند استدعاء نماذج OpenAI عبر Azure، أو المصادقة بالهوية المُدارة أو Entra ID، أو إعداد عوامل تصفية المحتوى، أو النشر مع الامتثال المؤسسي أو إقامة البيانات الإقليمية أو الشبكات الخاصة."
 description_zh: >-
   在 Azure 上托管 OpenAI 模型（GPT、gpt-image、Whisper、嵌入模型），支持 Entra ID 与托管标识认证、内容过滤、私有网络及区域数据驻留。
 examples_zh:
   - "帮我把现有的 OpenAI 调用改成 Azure OpenAI 的 v1 API"
   - "用托管标识认证在 Azure OpenAI 上部署一个聊天补全接口"
-examples_ar:
-  - "استخدم Azure OpenAI لهذه المهمة"
-  - "ساعدني في تطبيق Azure OpenAI على مشروعي الحالي"
 ---
 
 # Azure OpenAI Service

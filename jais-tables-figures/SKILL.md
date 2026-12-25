@@ -1,6 +1,5 @@
 ---
 name: "jais-tables-figures"
-name_ar: "JAIS: الجداول والرسوم"
 description: >-
   Use when building the exhibits of a Journal of the Association for Information Systems (JAIS) manuscript — tables, figures, the required SEM correlation/covariance matrix, and theory diagrams — so the body remains a self-contained, APA-styled document. Makes exhibits answer the question; it does not write surrounding prose (jais-writing-style) or run the analysis (jais-data-analysis).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jais
   - tables
@@ -18,14 +16,10 @@ examples:
   - Use jais tables figures for this task
   - Help me apply jais tables figures to my current project
 name_zh: "《Journal of the Association for Information Systems》图表制作"
-description_ar: "يُستخدم عند بناء معروضات مخطوطة في Journal of the Association for Information Systems (JAIS): الجداول والرسوم ومصفوفة الارتباط/التغاير SEM المطلوبة ومخططات النظرية، بحيث يبقى المتن مستندًا إلى نفسه وبأسلوب APA. يجعل المعروضات تجيب عن السؤال، ولا يكتب النثر المحيط (jais-writing-style) أو يجري التحليل (jais-data-analysis)."
 description_zh: "为《Journal of the Association for Information Systems》（JAIS）稿件制作表格、图、SEM 相关系数或协方差矩阵和理论模型图，使正文成为自洽的 APA 风格文档，每张图表都直接回答读者的问题。"
 examples_zh:
   - "我的 JAIS 表格太乱且不符合 APA，帮我重做成能直接读出结论的表格"
   - "给这篇 JAIS 理论构建论文补一张和正文论述一致的研究框架图"
-examples_ar:
-  - "استخدم JAIS: الجداول والرسوم لهذه المهمة"
-  - "ساعدني في تطبيق JAIS: الجداول والرسوم على مشروعي الحالي"
 ---
 
 # Tables & Figures (jais-tables-figures)

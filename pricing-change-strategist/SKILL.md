@@ -1,6 +1,5 @@
 ---
 name: pricing-change-strategist
-name_ar: "استراتيجي تغيير التسعير"
 description: >-
   Design and roll out a price increase or packaging change without triggering
   churn. Segments the base by price sensitivity, models revenue and churn
@@ -14,7 +13,6 @@ license: MIT
 category: business
 category_name: Business Operations
 category_name_zh: 商业运营
-category_name_ar: "عمليات الأعمال"
 tags:
   - pricing
   - change
@@ -23,15 +21,11 @@ examples:
   - Use pricing change strategist for this task
   - Help me apply pricing change strategist to my current project
 name_zh: "涨价与调价策略"
-description_ar: "صمّم وأطلق زيادة سعرية أو تغييرًا في التغليف دون إحداث تسرّب للعملاء. يجزّئ قاعدة العملاء حسب حساسية السعر، ونمذج سيناريوهات الإيراد والتسرّب، ويحدد استراتيجية الاستحقاق والإشعار، وينتج مجموعة اتصالات كاملة (بريد العميل، إشعار داخل التطبيق، نص حديث المبيعات، الأسئلة الشائعة للدعم، معالجة الاعتراضات). يُستخدم عند رفع الأسعار أو إعادة تجميع الطبقات أو نقل العملاء إلى خطط جديدة."
 description_zh: >-
   规划涨价或套餐调整并避免引发流失，按价格敏感度划分客户群、测算收入与流失情景、决定老客户保护与通知策略，并产出客户邮件、应用内通知、销售话术和客服 FAQ 全套沟通材料。
 examples_zh:
   - "我们准备把 Pro 套餐涨价 20%，帮我设计分群、老客户保留策略和通知方案"
   - "整理一份涨价公告邮件和客服应对话术，尽量降低老客户流失"
-examples_ar:
-  - "استخدم استراتيجي تغيير التسعير لهذه المهمة"
-  - "ساعدني في تطبيق استراتيجي تغيير التسعير على مشروعي الحالي"
 ---
 
 # Pricing Change Strategist

@@ -1,6 +1,5 @@
 ---
 name: "performing-gcp-security-assessment-with-forseti"
-name_ar: "تقييم أمان GCP بـ Forseti"
 description: >-
   'Performing comprehensive security assessments of Google Cloud Platform environments using Forseti Security, Security Command Center, and gcloud CLI to audit IAM policies, firewall rules, storage permissions, and compliance against CIS GCP Foundations Benchmark. '
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - gcp
   - security
@@ -19,14 +17,10 @@ examples:
   - Use performing gcp security assessment with forseti for this task
   - Help me apply performing gcp security assessment with forseti to my current project
 name_zh: "Forseti GCP 安全评估"
-description_ar: "إجراء تقييمات أمنية شاملة لبيئات Google Cloud Platform باستخدام Forseti Security وSecurity Command Center وgcloud CLI لتدقيق سياسات IAM وقواعد جدار الحماية وأذونات التخزين والامتثال لمعيار CIS GCP Foundations Benchmark."
 description_zh: "借助 Forseti Security、Security Command Center 和 gcloud CLI 对 Google Cloud 环境做全面安全评估，审计 IAM 策略、防火墙规则、存储权限并对照 CIS GCP Foundations Benchmark 检查合规性。"
 examples_zh:
   - "用 Forseti 对这个 GCP 组织做一次 CIS Foundations 基线评估并列出不合规项"
   - "审计多个 GCP 项目的 IAM 绑定、防火墙规则和存储 ACL，生成风险报告"
-examples_ar:
-  - "استخدم تقييم أمان GCP بـ Forseti لهذه المهمة"
-  - "ساعدني في تطبيق تقييم أمان GCP بـ Forseti على مشروعي الحالي"
 ---
 
 # Performing GCP Security Assessment with Forseti

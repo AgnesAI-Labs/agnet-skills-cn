@@ -1,6 +1,5 @@
 ---
 name: after-effects
-name_ar: "Adobe After Effects"
 description: >-
   Automate Adobe After Effects workflows. Use when a user asks to script After
   Effects with ExtendScript or CEP, batch render compositions, automate motion
@@ -15,7 +14,6 @@ license: Apache-2.0
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - after-effects
   - motion-graphics
@@ -26,15 +24,11 @@ examples:
   - Use after effects for this task
   - Help me apply after effects to my current project
 name_zh: "After Effects 自动化"
-description_ar: "يؤتمت سير عمل Adobe After Effects. يُستخدم عندما يطلب المستخدم كتابة سكربتات After Effects بـ ExtendScript أو CEP، أو عرض تركيبات دفعةً، أو أتمتة قوالب الرسوم المتحركة (MOGRTs)، أو بناء خطوط أنابيب عرض بـ aerender، أو إنشاء تعبيرات للحركة، أو إدارة ملفات المشاريع برمجيًا، أو أتمتة استبدال النصوص والصور في القوالب، أو بناء رسوم متحركة قائمة على البيانات، أو دمج After Effects مع CI/CD، أو التحكم في AE عبر سطر الأوامر. يغطي ExtendScript ولوحات CEP والتعبيرات وواجهة aerender CLI وأتمتة القوالب."
 description_zh: >-
   自动化 Adobe After Effects 工作流，包括 ExtendScript 脚本、CEP 面板、表达式动画、aerender 命令行批量渲染、MOGRT 模板和数据驱动图形，适合批量生成社交媒体素材、栏目包装与 VFX 管线集成。
 examples_zh:
   - "写个脚本把表格里的 50 条文案批量生成 After Effects 社交媒体卡片"
   - "用 aerender 搭一个每晚自动渲染并输出成片的流水线"
-examples_ar:
-  - "استخدم Adobe After Effects لهذه المهمة"
-  - "ساعدني في تطبيق Adobe After Effects على مشروعي الحالي"
 ---
 
 # After Effects

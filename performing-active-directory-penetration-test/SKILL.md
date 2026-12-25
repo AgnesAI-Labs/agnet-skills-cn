@@ -1,6 +1,5 @@
 ---
 name: "performing-active-directory-penetration-test"
-name_ar: "اختبار اختراق Active Directory"
 description: >-
   Conduct a focused Active Directory penetration test using BloodHound, Impacket, Certipy, Rubeus, and NetExec to enumerate domain objects, discover attack paths, exploit Kerberos weaknesses, escalate privileges via ADCS/DCSync, and demonstrate domain compromise. Use when running an authorized AD pentest from a standard domain user foothold toward Domain Admin or Enterprise Admin.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - active
   - directory
@@ -19,14 +17,10 @@ examples:
   - Use performing active directory penetration test for this task
   - Help me apply performing active directory penetration test to my current project
 name_zh: "Active Directory 渗透测试"
-description_ar: "أجرِ اختبار اختراق مركّزًا لـ Active Directory باستخدام BloodHound وImpacket وCertipy وRubeus وNetExec لتعداد كائنات النطاق، واكتشاف مسارات الهجوم، واستغلال ضعف Kerberos، وتصعيد الصلاحيات عبر ADCS/DCSync، وإثبات اختراق النطاق. استخدمه عند تشغيل اختبار اختراق AD مصرّح به من موطئ قدم مستخدم نطاق عادي نحو Domain Admin أو Enterprise Admin."
 description_zh: "以普通域用户为起点，用 BloodHound、Impacket、Certipy、Rubeus、NetExec 和 Mimikatz 做 Active Directory 渗透测试：枚举域对象、发现攻击路径、利用 Kerberos 弱点、经 ADCS 或 DCSync 提权并演示域控失陷。"
 examples_zh:
   - "以普通域用户权限对我们公司 AD 做一次授权渗透测试，目标是 Domain Admin"
   - "用 Certipy 和 Rubeus 检查 ADCS 证书模板和 Kerberos 委派配置问题"
-examples_ar:
-  - "استخدم اختبار اختراق Active Directory لهذه المهمة"
-  - "ساعدني في تطبيق اختبار اختراق Active Directory على مشروعي الحالي"
 ---
 
 # Performing Active Directory Penetration Test

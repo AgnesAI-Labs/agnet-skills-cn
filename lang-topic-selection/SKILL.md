@@ -1,6 +1,5 @@
 ---
 name: "lang-topic-selection"
-name_ar: "اختيار الموضوع في مجلة Language"
 description: >-
   Use when deciding whether a linguistics project fits Language (Linguistic Society of America) and how to frame it. Language is a generalist flagship spanning every subfield; the test is a theoretically grounded contribution legible to the whole discipline, not a description of one language or a result inside one framework. Helps frame the question; it does not collect or gloss data.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - lang
   - topic
@@ -18,14 +16,10 @@ examples:
   - Use lang topic selection for this task
   - Help me apply lang topic selection to my current project
 name_zh: "《Language》选题定位"
-description_ar: "استخدم هذه المهارة عند تحديد ما إذا كان مشروع لسانيات يناسب مجلة Language التابعة لجمعية اللسانيات الأمريكية وكيفية تأطيره. Language مجلة علمية عامة رائدة تشمل كل مجال فرعي؛ والمعيار مساهمة مؤسَّسة نظرياً ومقروءة على مستوى التخصص كله، لا وصفاً للغة واحدة أو نتيجة داخل إطار واحد. تساعد في تأطير السؤال؛ ولا تجمع البيانات ولا تشرحها."
 description_zh: "判断语言学研究是否适合美国语言学会旗舰刊《Language》，并帮助框定问题：它覆盖所有子领域，要求的是整个学科都能理解、有理论根基的贡献，而非单一语言描写或单一框架内的结果。"
 examples_zh:
   - "我这个汉语方言声调研究够不够投 Language 的门槛"
   - "帮我判断这个社会语言学题目在 Language 是不是只是描述性发现"
-examples_ar:
-  - "استخدم اختيار الموضوع في مجلة Language لهذه المهمة"
-  - "ساعدني في تطبيق اختيار الموضوع في مجلة Language على مشروعي الحالي"
 ---
 
 # Topic Selection & Fit (lang-topic-selection)

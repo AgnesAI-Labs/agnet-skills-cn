@@ -1,6 +1,5 @@
 ---
 name: xcuitest-skill
-name_ar: "اختبارات XCUITest لواجهة iOS"
 description: >-
   Generates XCUITest UI tests for iOS/iPadOS apps in Swift. Apple's native
   testing framework for reliable, fast UI automation. Supports local simulators
@@ -13,7 +12,6 @@ license: MIT
 category: creative
 category_name: Design & Creative
 category_name_zh: 设计创意
-category_name_ar: "التصميم والإبداع"
 tags:
   - xcuitest
   - skill
@@ -21,15 +19,11 @@ examples:
   - Use xcuitest skill for this task
   - Help me apply xcuitest skill to my current project
 name_zh: "XCUITest 界面测试"
-description_ar: "يولّد اختبارات واجهة مستخدم XCUITest لتطبيقات iOS/iPadOS بـ Swift. إطار الاختبار الأصلي من Apple للأتمتة الموثوقة والسريعة للواجهة. يدعم المحاكيات المحلية وأجهزة TestMu AI السحابية الحقيقية. يُستخدم عندما يذكر المستخدم «XCUITest»، «XCTest»، «اختبار واجهة iOS»، «اختبار Swift»، «XCUIApplication». يُفعَّل عند: «XCUITest»، «XCTest UI»، «اختبار واجهة iOS»، «اختبار واجهة Swift»، «XCUIApplication»، «TestMu»."
 description_zh: >-
   生成 Swift 编写的 iOS/iPadOS XCUITest 界面自动化测试，涵盖元素查询、操作断言、系统弹窗处理、页面对象模式，支持本地模拟器和 TestMu AI 云真机。
 examples_zh:
   - "给这个 iOS 登录流程写一组 XCUITest 界面测试"
   - "在 XCUITest 里处理相机权限系统弹窗并断言跳转结果"
-examples_ar:
-  - "استخدم اختبارات XCUITest لواجهة iOS لهذه المهمة"
-  - "ساعدني في تطبيق اختبارات XCUITest لواجهة iOS على مشروعي الحالي"
 ---
 
 # XCUITest Automation Skill

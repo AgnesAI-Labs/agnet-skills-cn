@@ -1,6 +1,5 @@
 ---
 name: "jcr-submission"
-name_ar: "التقديم — JCR"
 description: >-
   Use when running the final pre-submission preflight for a Journal of Consumer Research (JCR) manuscript — ScholarOne portal, anonymization for double-anonymized review, the 60-page cap, the 200-word abstract, the 300-word Consumer Relevance and Contribution Statement, the Step-6 Data Collection Statement, Chicago/Word formatting, and the transparency apparatus. Checks readiness to submit; it does not handle the post-decision response (jcr-rebuttal).
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jcr
   - submission
@@ -17,14 +15,10 @@ examples:
   - Use jcr submission for this task
   - Help me apply jcr submission to my current project
 name_zh: "《Journal of Consumer Research》投稿检查"
-description_ar: "استخدمها عند إجراء الفحص النهائي قبل التقديم لمخطوطة Journal of Consumer Research (JCR) — بوابة ScholarOne، والإخفاء للمراجعة مزدوجة التعمية، وحد 60 صفحة، وملخص من 200 كلمة، وبيان أهمية ومساهمة المستهلك من 300 كلمة، وبيان جمع البيانات في الخطوة 6، وتنسيق Chicago/Word، وأجهزة الشفافية. تفحص الجاهزية للتقديم؛ ولا تدير الرد بعد القرار (jcr-rebuttal)."
 description_zh: "在 ScholarOne 提交 Journal of Consumer Research 稿件前的最终核对：双匿名处理、60 页上限、200 词摘要、300 词消费者相关性与贡献声明、Step-6 数据采集声明、Chicago 体例与透明度材料。"
 examples_zh:
   - "帮我把 Journal of Consumer Research 投稿前的材料逐项核对：60 页限制、摘要和 300 词贡献声明"
   - "JCR 的 Step-6 Data Collection Statement 怎么填？我的数据采集说明写得太长"
-examples_ar:
-  - "استخدم التقديم — JCR لهذه المهمة"
-  - "ساعدني في تطبيق التقديم — JCR على مشروعي الحالي"
 ---
 
 # Pre-Submission Preflight (jcr-submission)

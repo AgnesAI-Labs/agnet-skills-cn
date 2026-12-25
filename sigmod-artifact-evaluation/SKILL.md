@@ -1,6 +1,5 @@
 ---
 name: "sigmod-artifact-evaluation"
-name_ar: "تقييم أثر SIGMOD"
 description: >-
   Use when preparing a SIGMOD paper's code and data for the Availability & Reproducibility Initiative (ARI), covering the post-acceptance opt-in, HotCRP artifact registration, the Artifacts Available / Artifacts Evaluated - Reusable / Results Reproduced badges, evaluator criteria, and the Best Artifact award path.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - sigmod
   - artifact
@@ -18,14 +16,10 @@ examples:
   - Use sigmod artifact evaluation for this task
   - Help me apply sigmod artifact evaluation to my current project
 name_zh: "ACM SIGMOD 产物评估"
-description_ar: "يُستخدم عند تجهيز كود وبيانات ورقة SIGMOD لمبادرة Availability & Reproducibility Initiative (ARI)، ويغطي الاشتراك بعد القبول، وتسجيل الأثر في HotCRP، وشارات Artifacts Available وArtifacts Evaluated - Reusable وResults Reproduced، ومعايير المقيمين، ومسار جائزة Best Artifact."
 description_zh: "为 SIGMOD 论文的代码与数据准备 ARI 产物计划，涵盖录用后自愿注册、HotCRP 产物登记、Available/Evaluated Reusable/Results Reproduced 徽章、评估标准与最佳产物奖路径。"
 examples_zh:
   - "SIGMOD 论文录用了，ARI 产物注册和徽章怎么申请？"
   - "帮我把数据库系统的代码和数据整理成 ARI 可复用产物"
-examples_ar:
-  - "استخدم تقييم أثر SIGMOD لهذه المهمة"
-  - "ساعدني في تطبيق تقييم أثر SIGMOD على مشروعي الحالي"
 ---
 
 # SIGMOD Artifact Evaluation

@@ -1,6 +1,5 @@
 ---
 name: "detecting-privilege-escalation-attempts"
-name_ar: "كشف محاولات تصعيد الامتيازات"
 description: >-
   Detect privilege escalation attempts across Windows and Linux, including access token manipulation, UAC bypass, unquoted service path abuse, kernel exploits, and sudo/doas abuse. Use when threat hunting for T1068-style privilege escalation, triaging EDR/SIEM alerts on suspicious privilege changes, scoping compromise during incident response, or validating detection coverage in a purple team exercise.
 author: "mahipal"
@@ -9,7 +8,6 @@ license: Apache-2.0
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 tags:
   - privilege
   - escalation
@@ -18,14 +16,10 @@ examples:
   - Use detecting privilege escalation attempts for this task
   - Help me apply detecting privilege escalation attempts to my current project
 name_zh: "权限提升尝试检测"
-description_ar: "اكتشف محاولات تصعيد الامتيازات عبر Windows وLinux، بما فيها التلاعب برموز الوصول، وتجاوز UAC، وإساءة مسار خدمة غير محدد بين علامتي اقتباس، واستغلالات kernel، وإساءة sudo/doas. استخدمها عند صيد التهديدات لتصعيد امتيازات بأسلوب T1068، أو فرز تنبيهات EDR/SIEM حول تغييرات امتيازات مشبوهة، أو تحديد نطاق الاختراق أثناء الاستجابة للحوادث، أو التحقق من تغطية الكشف في تمرين الفريق الأرجواني."
 description_zh: "跨 Windows 和 Linux 检测访问令牌操纵、UAC 绕过、未加引号服务路径滥用、内核漏洞利用以及 sudo/doas 滥用等提权尝试，适用于 T1068 类威胁狩猎、告警分诊和紫队覆盖验证。"
 examples_zh:
   - "排查日志里有没有 UAC 绕过或未加引号服务路径被利用的提权尝试"
   - "检查 Linux 主机 sudo 和 doas 的异常使用记录"
-examples_ar:
-  - "استخدم كشف محاولات تصعيد الامتيازات لهذه المهمة"
-  - "ساعدني في تطبيق كشف محاولات تصعيد الامتيازات على مشروعي الحالي"
 ---
 
 # Detecting Privilege Escalation Attempts

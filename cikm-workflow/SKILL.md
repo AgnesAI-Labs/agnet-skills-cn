@@ -1,6 +1,5 @@
 ---
 name: "cikm-workflow"
-name_ar: "سير عمل CIKM"
 description: >-
   Use when planning a CIKM project calendar across the May abstract/paper gates, June short-track gates, August notification and camera-ready, and the November conference, including multi-track coordination and planning toward CIKM 2027 (Sydney) or sibling venues.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cikm
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use cikm workflow for this task
   - Help me apply cikm workflow to my current project
 name_zh: "CIKM 项目流程"
-description_ar: "تُستخدم عند تخطيط تقويم مشروع CIKM عبر بوابات الملخص/الورقة في مايو، وبوابات المسار القصير في يونيو، والإشعار وcamera-ready في أغسطس، ومؤتمر نوفمبر، بما في ذلك تنسيق المسارات المتعددة والتخطيط نحو CIKM 2027 (Sydney) أو الجهات الشقيقة."
 description_zh: "规划 CIKM 项目日历：从 5 月摘要和全文截止、6 月 short track 截止、8 月通知与 camera-ready 到 11 月会议，协调多 track 投稿，并为 CIKM 2027 悉尼或邻近会议做倒排计划。"
 examples_zh:
   - "帮我按 CIKM 2026 的 5 月摘要和 8 月 camera-ready 做一份投稿倒排日历"
   - "我在准备 CIKM 2027，帮我规划多 track 并行的准备节奏"
-examples_ar:
-  - "استخدم سير عمل CIKM لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل CIKM على مشروعي الحالي"
 ---
 
 # CIKM Workflow

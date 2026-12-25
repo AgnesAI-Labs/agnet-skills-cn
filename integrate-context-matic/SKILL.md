@@ -1,23 +1,17 @@
 ---
 name: integrate-context-matic
-name_ar: "تكامل واجهات API عبر context-matic"
 name_zh: "第三方 API 集成"
-description_ar: "يكتشف ويكامل واجهات API الخارجية باستخدام خادم context-matic MCP. يستخدم `fetch_api` للعثور على SDKs المتاحة، و`ask` لإرشادات التكامل، و`model_search` و`endpoint_search` لتفاصيل SDK. استخدمه عندما يطلب المستخدم تكامل API خارجي أو إضافة عميل API أو تنفيذ ميزات بواجهة API خارجية أو العمل مع أي API أو SDK خارجي."
 description: "Discovers and integrates third-party APIs using the context-matic MCP server. Uses `fetch_api` to find available API SDKs, `ask` for integration guidance, `model_search` and `endpoint_search` for SDK details. Use when the user asks to integrate a third-party API, add an API client, implement features with an external API, or work with any third-party API or SDK."
 description_zh: "用 context-matic MCP 服务器发现并集成第三方 API：fetch_api 找可用 SDK、ask 要集成指引、model_search 与 endpoint_search 查 SDK 细节，不依赖训练数据猜测 API 能力。要接第三方 API 或 SDK 时使用。"
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 examples:
   - "Integrate Stripe into this app"
   - "Add a client for this third-party API"
 examples_zh:
   - "把 Stripe 集成进这个应用"
   - "给这个第三方 API 接一个客户端"
-examples_ar:
-  - "أدمج Stripe في هذا التطبيق"
-  - "أضف عميلًا لهذه الواجهة البرمجية الخارجية"
 author: GitHub
 version: 1.0.0
 tags:

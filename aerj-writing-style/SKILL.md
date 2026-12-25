@@ -1,6 +1,5 @@
 ---
 name: "aerj-writing-style"
-name_ar: "أسلوب الكتابة AERJ"
 description: >-
   Use when drafting or polishing the prose of an American Educational Research Journal (AERJ) manuscript. AERJ is read across the whole field, follows APA 7th-edition style, and expects a 100–120-word abstract within a maximum 50-page manuscript. Improves clarity and compliance; it does not ghostwrite the paper.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - aerj
   - style
@@ -17,14 +15,10 @@ examples:
   - Use aerj writing style for this task
   - Help me apply aerj writing style to my current project
 name_zh: "《American Educational Research Journal》写作规范"
-description_ar: "يُستخدم عند صياغة أو صقل نثر مخطوطة American Educational Research Journal (AERJ). تُقرأ AERJ عبر المجال كله، وتتبع أسلوب APA الإصدار السابع، وتتوقع ملخصًا من 100–120 كلمة ضمن مخطوطة بحد أقصى 50 صفحة. يحسّن الوضوح والامتثال؛ ولا يكتب الورقة نيابةً عنك."
 description_zh: "按 APA 第 7 版与《American Educational Research Journal》（AERJ）要求打磨教育研究论文文字：让其他子领域研究者也能读懂论证与意义，写出 100–120 词摘要，并在 50 页上限内保住论证。"
 examples_zh:
   - "我的 AERJ 稿件摘要超字数了，帮我压到 100 词并保留目的方法和发现"
   - "帮我把跨子领域读者看不懂的术语改写，让稿件更符合 AERJ 的行文要求"
-examples_ar:
-  - "استخدم أسلوب الكتابة AERJ لهذه المهمة"
-  - "ساعدني في تطبيق أسلوب الكتابة AERJ على مشروعي الحالي"
 ---
 
 # Writing Style (aerj-writing-style)

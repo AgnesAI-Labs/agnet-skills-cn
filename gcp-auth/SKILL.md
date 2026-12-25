@@ -1,6 +1,5 @@
 ---
 name: gcp-auth
-name_ar: "مصادقة Google Cloud وتصاريحها"
 description: |-
   Configure authentication and authorization for Google Cloud — Application
   Default Credentials (ADC), service account impersonation, Workload Identity
@@ -13,7 +12,6 @@ license: Apache-2.0
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - gcp
   - iam
@@ -24,15 +22,11 @@ examples:
   - Use gcp auth for this task
   - Help me apply gcp auth to my current project
 name_zh: "Google Cloud 认证与授权"
-description_ar: "إعداد المصادقة والتصاريح لـ Google Cloud — بيانات الاعتماد الافتراضية للتطبيقات (ADC)، وانتحال هوية حسابات الخدمة، واتحاد هوية أحمال العمل (Workload Identity Federation) لـ GKE والسحب الخارجية، ورموز OIDC ID للمصادقة بين الخدمات. يُستخدم عند إعداد وصول التطوير المحلي، أو النشر إلى Cloud Run / Cloud Functions / GKE، أو استدعاء واجهات Google Cloud API الخاصة."
 description_zh: >-
   配置 Google Cloud 的身份认证与授权，包括应用默认凭据、服务账号模拟、GKE 与外部云的工作负载身份联合，以及服务间调用的 OIDC ID 令牌。
 examples_zh:
   - "帮我给新同事配置本地开发访问 BigQuery 的 ADC 凭据"
   - "把 GKE 工作负载从挂载 JSON 密钥改成 Workload Identity Federation"
-examples_ar:
-  - "استخدم مصادقة Google Cloud وتصاريحها لهذه المهمة"
-  - "ساعدني في تطبيق مصادقة Google Cloud وتصاريحها على مشروعي الحالي"
 ---
 
 # GCP Authentication & Authorization

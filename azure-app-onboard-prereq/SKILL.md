@@ -1,23 +1,17 @@
 ---
 name: azure-app-onboard-prereq
-name_ar: "متطلبات إعداد تطبيق Azure"
 name_zh: "Azure 上架预检"
-description_ar: "يقيّم ما إذا كان الكود المصدري جاهزًا للنشر إلى Azure — الفحص قبل عمل البنية التحتية. يقيّم صحة البناء واكتمال التطبيق والتبعيات والخدمات المحلية وتوافق المكدس وجدوى النشر. يجيب عن أسئلة ما يحتاجه تطبيقك قبل نشره — الأطر والتبعيات والإعداد. يفحص توافق التبعيات ويحدد عوائق النشر والأطر غير المدعومة. متى: «قيّم مستودعي» و«هل تطبيقي جاهز للنشر» و«ما الذي يحتاجه تطبيقي للنشر» و«ما أحتاجه قبل النشر» و«هل يحتاج تطبيقي» و«هل أستطيع شحن هذا إلى Azure» و«افحص مستودعي بحثًا عن مشكلات» و«هل هذا التطبيق قابل للنشر» و«تحقق مما إذا كان تطبيقي جاهزًا لـ Azure» و«هل أحتاج Dockerfile» و«ما الذي يعيق نشري» و«هل توجد عوائق» و«هل تبعياتي متوافقة» و«هل يدعم Azure إطاري» و«ما الذي يجب تغييره قبل النشر» و«تحقق من إعداد تطبيقي»."
 description: "Assess whether source code is ready to deploy to Azure — the check BEFORE infrastructure work. Evaluates build health, app completeness, dependencies and local services, stack compatibility, and deployment feasibility. Answers questions about what your app needs before it can be deployed — frameworks, dependencies, and configuration. Checks whether dependencies are compatible and identifies deployment blockers and unsupported frameworks. WHEN: \"evaluate my repo\", \"is my app ready to deploy\", \"what does my app need to deploy\", \"what do I need before deploying\", \"does my app need\", \"can I ship this to Azure\", \"scan my repo for issues\", \"is this app deployable\", \"check if my app is ready for Azure\", \"do I need a Dockerfile\", \"what's blocking my deployment\", \"are there any blockers\", \"are my dependencies compatible\", \"does Azure support my framework\", \"what needs to change before deploying\", \"check my app configuration\"."
 description_zh: "评估源代码是否具备部署到 Azure 的条件——这是基建工作之前的检查：构建健康度、应用完整性、依赖与本地服务、技术栈兼容性与部署阻塞项，逐组件给出 PASS/WARN/FAIL 结论。部署前想知道还缺什么时使用。"
 category: professional
 category_name: Professional Domains
 category_name_zh: 专业领域
-category_name_ar: "المجالات المهنية"
 examples:
   - "Is my app ready to deploy to Azure?"
   - "What does my app need before deployment?"
 examples_zh:
   - "我的应用能直接部署到 Azure 吗？"
   - "部署前我的应用还缺什么？"
-examples_ar:
-  - "هل تطبيقي جاهز للنشر إلى Azure؟"
-  - "ما الذي يحتاجه تطبيقي قبل النشر؟"
 author: Microsoft
 version: 1.2.5
 tags:

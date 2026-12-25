@@ -1,6 +1,5 @@
 ---
 name: "jama-statistics"
-name_ar: "JAMA: الإحصاءات"
 description: >-
   Use when preparing or auditing the statistical analysis and reporting of a JAMA manuscript so it survives JAMA's dedicated statistical review. Enforces effect sizes with 95% CIs, multiplicity control, and pre-specification; it does NOT choose the study design or write prose.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - jama
   - statistics
@@ -17,14 +15,10 @@ examples:
   - Use jama statistics for this task
   - Help me apply jama statistics to my current project
 name_zh: "《JAMA》统计审查"
-description_ar: "يُستخدم عند إعداد أو تدقيق التحليل الإحصائي والإبلاغ لمخطوطة JAMA بحيث تصمد أمام المراجعة الإحصائية المخصصة لـ JAMA. يفرض أحجام الأثر مع CI بثقة 95%، والتحكم في التعددية، والتحديد المسبق؛ ولا يختار تصميم الدراسة أو يكتب النثر."
 description_zh: "为通过 JAMA 专门统计审稿做准备或自查分析与报告，强制要求报告效应量及 95% 置信区间、多重比较控制和预注册一致性；不负责选择研究设计或写文字。"
 examples_zh:
   - "我的 JAMA 稿件只报了 p 值，帮我补上效应量和 95% 置信区间"
   - "帮我按 JAMA 统计审稿标准检查多重比较和预注册方案是否一致"
-examples_ar:
-  - "استخدم JAMA: الإحصاءات لهذه المهمة"
-  - "ساعدني في تطبيق JAMA: الإحصاءات على مشروعي الحالي"
 ---
 
 # Statistics & Statistical Review (jama-statistics)

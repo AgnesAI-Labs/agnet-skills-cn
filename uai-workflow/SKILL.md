@@ -1,6 +1,5 @@
 ---
 name: "uai-workflow"
-name_ar: "سير عمل UAI"
 description: >-
   Use when planning a UAI cycle end to end, from venue-fit confirmation through the winter submission deadline, the spring review and author-response phases, the June decision, the July PMLR camera-ready, and the August conference, as one backward-planned calendar with named owners for anonymity, evidence, and packaging tasks.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - uai
   - workflow
@@ -17,14 +15,10 @@ examples:
   - Use uai workflow for this task
   - Help me apply uai workflow to my current project
 name_zh: "UAI 项目流程"
-description_ar: "يُستخدم عند التخطيط لدورة UAI من البداية إلى النهاية، من تأكيد ملاءمة المكان مروراً بموعد التقديم الشتوي ومراحل المراجعة والردود الربيعية وقرار يونيو ونسخة PMLR النهائية في يوليو والمؤتمر في أغسطس، كتقويم واحد مخطط عكسياً بمسؤولين محددين لمهام إخفاء الهوية والأدلة والتغليف."
 description_zh: "把整个 UAI 投稿周期当作一个倒排项目来管理：从匹配度确认、冬季截稿、春季审稿与作者答复、六月出结果、七月 PMLR 最终版到八月会议，并为匿名、证据和打包任务指定负责人。"
 examples_zh:
   - "帮我从 UAI 的二月截稿倒排一份到八月开会的完整项目日程"
   - "我们要投 UAI，帮我分配匿名检查、实验证据和材料打包的负责人和时间点"
-examples_ar:
-  - "استخدم سير عمل UAI لهذه المهمة"
-  - "ساعدني في تطبيق سير عمل UAI على مشروعي الحالي"
 ---
 
 # UAI Workflow

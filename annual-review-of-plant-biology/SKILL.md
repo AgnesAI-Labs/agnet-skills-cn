@@ -1,6 +1,5 @@
 ---
 name: "annual-review-of-plant-biology"
-name_ar: "Annual Review of Plant Biology"
 description: >-
   Use when targeting Annual Review of Plant Biology or deciding whether a plant-biology review proposal fits this invited-review venue. Encodes the journal's fit, the authoritative-synthesis and invited-article bar, evidence and balance expectations, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - annual
   - review
@@ -19,14 +17,10 @@ examples:
   - Use annual review of plant biology for this task
   - Help me apply annual review of plant biology to my current project
 name_zh: "《Annual Review of Plant Biology》匹配"
-description_ar: "يُستخدم عند استهداف Annual Review of Plant Biology أو تحديد ما إذا كان مقترح مراجعة في بيولوجيا النبات يناسب منبر المراجعات المدعوة هذا. يضم معايير الملاءمة للمجلة ومعيار التركيب الموثوق والمقالات المدعوة وتوقعات الأدلة والتوازن والأسلوب الداخلي وإعادة التحقق الرسمية قبل التقديم واستدلالات الرفض المكتبي."
 description_zh: "植物生物学综述提案是否适合只发邀稿的 Annual Review of Plant Biology？技能考查权威综合与平衡性的门槛、证据与平衡预期、体例、官方投稿复核及桌拒判断。"
 examples_zh:
   - "我想综述植物逆境信号转导，Annual Review of Plant Biology 该怎么投提案"
   - "帮我判断这份植物生物学综述提案够不够该刊的权威性和全面性"
-examples_ar:
-  - "استخدم Annual Review of Plant Biology لهذه المهمة"
-  - "ساعدني في تطبيق Annual Review of Plant Biology على مشروعي الحالي"
 ---
 
 # Annual Review of Plant Biology (annual-review-of-plant-biology)

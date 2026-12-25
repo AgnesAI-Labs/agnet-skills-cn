@@ -1,6 +1,5 @@
 ---
 name: cross-eval
-name_ar: "التقييم المتقاطع"
 description: >-
   Use for /c-level-agents:cross-eval, or when a high-stakes memo needs
   independent review by several models before the boardroom.
@@ -10,7 +9,6 @@ license: MIT
 category: development
 category_name: Developer Tools
 category_name_zh: 开发工具
-category_name_ar: "أدوات المطوّرين"
 tags:
   - cross
   - eval
@@ -18,15 +16,11 @@ examples:
   - Use cross eval for this task
   - Help me apply cross eval to my current project
 name_zh: "多模型交叉评估"
-description_ar: "استخدمه لـ /c-level-agents:cross-eval، أو عندما تحتاج مذكرة عالية المخاطر إلى مراجعة مستقلة من عدة نماذج قبل غرفة الاجتماعات."
 description_zh: >-
   把同一份备忘录交给多个模型独立评审并汇总分歧，适用于并购、融资、裁员、战略转向等高风险不可逆决策，在进入董事会前发现单一模型的偏见。
 examples_zh:
   - "这份裁员方案风险很高，帮我用多个模型分别评审并汇总共识和分歧"
   - "把这份并购备忘录跑一遍多模型交叉评估，列出各模型都担心的风险点"
-examples_ar:
-  - "استخدم التقييم المتقاطع لهذه المهمة"
-  - "ساعدني في تطبيق التقييم المتقاطع على مشروعي الحالي"
 ---
 
 # /c-level-agents:cross-eval — Multi-Model Consensus

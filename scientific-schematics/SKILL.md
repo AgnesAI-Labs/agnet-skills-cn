@@ -1,6 +1,5 @@
 ---
 name: scientific-schematics
-name_ar: "المخططات العلمية"
 description: >-
   Generates scientific diagram drafts using Nano Banana 2 AI with smart
   iterative refinement. Uses Gemini 3.7 Flash for quality review. Refines when
@@ -13,7 +12,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - scientific
   - schematics
@@ -21,15 +19,11 @@ examples:
   - Use scientific schematics for this task
   - Help me apply scientific schematics to my current project
 name_zh: "科研示意图生成"
-description_ar: "يولّد مسودات مخططات علمية باستخدام Nano Banana 2 AI مع صقل تكراري ذكي. يستخدم Gemini 3.7 Flash لمراجعة الجودة. يحسّن عندما تطلب المراجعة تحسينًا، بحد أقصى جولتي توليد. متخصص في معماريات الشبكات العصبية ومخططات الأنظمة والمخططات الانسيابية والمسارات البيولوجية والتصورات العلمية المعقدة."
 description_zh: >-
   用 Nano Banana 2 根据自然语言描述生成科研示意图草稿，并由 Gemini 3.7 Flash 评审质量，最多迭代两轮，擅长神经网络架构、系统图、流程图和生物通路图。
 examples_zh:
   - "帮我画一张 Transformer 编码器-解码器结构示意图，用于论文插图"
   - "生成一张细胞凋亡信号通路流程图，标注关键分子和调控关系"
-examples_ar:
-  - "استخدم المخططات العلمية لهذه المهمة"
-  - "ساعدني في تطبيق المخططات العلمية على مشروعي الحالي"
 ---
 
 # Scientific Schematics and Diagrams

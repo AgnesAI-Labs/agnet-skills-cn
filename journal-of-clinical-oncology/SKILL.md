@@ -1,6 +1,5 @@
 ---
 name: "journal-of-clinical-oncology"
-name_ar: "مجلة الأورام السريرية (JCO)"
 description: >-
   Use when targeting Journal of Clinical Oncology (JCO) or deciding whether a clinical oncology manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - journal
   - clinical
@@ -18,14 +16,10 @@ examples:
   - Use journal of clinical oncology for this task
   - Help me apply journal of clinical oncology to my current project
 name_zh: "《Journal of Clinical Oncology》期刊匹配"
-description_ar: "استخدم هذه المهارة عند الاستهداف إلى Journal of Clinical Oncology (JCO) أو تقرير مدى ملاءمة مخطوطة في الأورام السريرية لهذه المنصة. ترمّز ملاءمة المجلة والتأطير ومعيار المنهج والأدلة والأسلوب الداخلي وإعادة الفحص الرسمي للتقديم واستدلالات الرفض المكتبي."
 description_zh: "《Journal of Clinical Oncology》（JCO，ASCO 官方期刊、肿瘤领域影响因子最高的专科刊）覆盖所有癌种及预防筛查到治疗、生存者各阶段，偏好能确立或改写 ASCO 临床实践指南的确定性临床研究；该技能帮助判断临床肿瘤学稿件是否适合本刊，小型单臂、有限回顾性研究和缺乏临床落点的转化研究很难成功。"
 examples_zh:
   - "我的 III 期肿瘤临床试验结果适合投 JCO 吗？帮我评估证据层级和期刊匹配"
   - "帮我把这篇临床肿瘤研究按《临床肿瘤学杂志》的试验报告标准整理摘要和统计呈现"
-examples_ar:
-  - "استخدم مجلة الأورام السريرية (JCO) لهذه المهمة"
-  - "ساعدني في تطبيق مجلة الأورام السريرية (JCO) على مشروعي الحالي"
 ---
 
 # Journal of Clinical Oncology (journal-of-clinical-oncology)

@@ -1,6 +1,5 @@
 ---
 name: "cpa-policy-implication"
-name_ar: "الآثار السياسية في CPA"
 description: >-
   Use when drafting or strengthening the policy-implications section of a 《中国行政管理》 manuscript. Frames implications as actionable for government practice but firmly grounded in the paper's own analysis — not the empty four-verb filler. 本技能服务于《中国行政管理》(Chinese Public Administration, CPA)。
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - cpa
   - policy
@@ -18,14 +16,10 @@ examples:
   - Use cpa policy implication for this task
   - Help me apply cpa policy implication to my current project
 name_zh: "《中国行政管理》政策含义"
-description_ar: "استخدمه عند صياغة أو تقوية قسم الآثار السياسية لمخطوطة في 《中国行政管理》. يؤطر الآثار كقابلة للتنفيذ في الممارسة الحكومية لكن راسخة بقوة في تحليل الورقة نفسه — لا حشو الأفعال الأربعة الفارغ. هذه المهارة تخدم 《中国行政管理》(Chinese Public Administration, CPA)."
 description_zh: "为《中国行政管理》稿件撰写或强化政策含义，把每条建议按本文发现、识别机制、具体措施三步推导链落到政府实践，拒绝“强化、完善、健全、推进”式空泛套话。"
 examples_zh:
   - "我的政策建议全是“加强完善推进”，按《中国行政管理》要求改写成有依据的对策"
   - "帮我检查文末政策含义是否与本文发现脱节"
-examples_ar:
-  - "استخدم الآثار السياسية في CPA لهذه المهمة"
-  - "ساعدني في تطبيق الآثار السياسية في CPA على مشروعي الحالي"
 ---
 
 # 政策含义（cpa-policy-implication）

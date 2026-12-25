@@ -1,6 +1,5 @@
 ---
 name: "aas-artifact-evaluation"
-name_ar: "تقييم مخرجات AAS"
 description: >-
   当你在为《自动化学报》(Acta Automatica Sinica, AAS) 稿件准备代码与数据可用性材料、判断本刊是否设有独立制品评审(artifact evaluation)徽章制度时调用。讲清本刊现状(以同行评议为主、无独立徽章制度的现况为待核实)、如何主动提供匿名可复现的代码/数据以增强说服力、控制仿真与实物实验制品的组织，帮助控制/自动化/模式识别方向的中文稿在 Acta Automatica Sinica 外审中用可用制品提升可信度。
 author: "brycewang-stanford"
@@ -9,7 +8,6 @@ license: MIT
 category: education
 category_name: Education & Research
 category_name_zh: 教育科研
-category_name_ar: "التعليم والبحث"
 tags:
   - aas
   - artifact
@@ -18,14 +16,10 @@ examples:
   - Use aas artifact evaluation for this task
   - Help me apply aas artifact evaluation to my current project
 name_zh: "《自动化学报》代码与数据可用性"
-description_ar: "يُستخدم عند إعداد مواد توفر الشيفرة والبيانات لمخطوطة في مجلة Acta Automatica Sinica (AAS)، وتقرير ما إذا كانت المجلة تعتمد نظام شارات مستقلًا لتقييم المخرجات (artifact evaluation). يوضح الوضع الحالي للمجلة (تسود المراجعة بالأقران، وغياب نظام الشارات المستقل بحاجة إلى التحقق)، وكيفية تقديم شيفرة/بيانات مجهولة وقابلة للتكرار طوعًا لتعزيز الإقناع، وتنظيم مخرجات التجارب المحاكاة والتجارب الفعلية، لمساعدة المقالات الصينية في اتجاه التحكم/الأتمتة/التعرّف على الأنماط على تعزيز الموثوقية بالمخرجات المتاحة في المراجعة الخارجية لـ Acta Automatica Sinica."
 description_zh: "讲清《自动化学报》在代码与数据可用性上的现状——以同行评议为主，是否设独立制品评审徽章暂无公开说明、需核实；并指导如何主动提供匿名可复现的代码数据、组织控制仿真与实物实验制品，以增强双盲外审中的可信度。"
 examples_zh:
   - "《自动化学报》投稿要求交代码和数据吗，有没有 artifact badge？"
   - "帮我整理一份能配合双盲匿名的控制仿真代码和实验制品包"
-examples_ar:
-  - "استخدم تقييم مخرجات AAS لهذه المهمة"
-  - "ساعدني في تطبيق تقييم مخرجات AAS على مشروعي الحالي"
 ---
 
 # 《自动化学报》代码与数据可用性
