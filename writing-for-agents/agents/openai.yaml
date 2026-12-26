@@ -1,0 +1,5 @@
+interface:
+  display_name: "Writing For Agents"
+  short_description: "Use when creating or editing a skill (its SKILL.md, directory, contents, or routing), writing skills, authoring or restructuring another agent-consumed document such as an AGENTS.md, CLAUDE.md, or rules file, or deciding a skill split-or-monolith disclosure question."
+policy:
+  allow_implicit_invocation: true

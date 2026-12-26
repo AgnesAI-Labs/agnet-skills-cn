@@ -1,0 +1,5 @@
+interface:
+  display_name: "Practice Gleam"
+  short_description: "Use when writing, reviewing, or refactoring Gleam code on the Erlang or JavaScript target, covering module design, Result error types, gleeunit tests, and Hex dependencies."
+policy:
+  allow_implicit_invocation: true

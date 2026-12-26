@@ -1,0 +1,5 @@
+interface:
+  display_name: "Watch For"
+  short_description: "Use when monitoring a file, log, endpoint, or artifact for drift or errors, or polling a target until a predicate holds."
+policy:
+  allow_implicit_invocation: true

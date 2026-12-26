@@ -1,0 +1,5 @@
+interface:
+  display_name: "Exhaustive Coverage"
+  short_description: "Use when asked to prove coverage, find missing cases, or enumerate state, decision, requirement, or behavior space."
+policy:
+  allow_implicit_invocation: true

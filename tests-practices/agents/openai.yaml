@@ -1,0 +1,5 @@
+interface:
+  display_name: "Tests Practices"
+  short_description: "Use when developing a fix or feature test-first, plan a TDD build, work red-to-green in slices, or choose a testing style for a clause."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Developer Utility Growth"
+  short_description: "Use when designing a free tool or ungated resource brief for developer acquisition."
+policy:
+  allow_implicit_invocation: true

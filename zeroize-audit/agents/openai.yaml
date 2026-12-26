@@ -1,0 +1,5 @@
+interface:
+  display_name: "Zeroize Audit"
+  short_description: "Use when auditing C, C++, or Rust secret-handling code to verify zeroization survives compiler optimization."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Audit Project"
+  short_description: "Use when the user says \"audit my code\", \"find all the bugs\", \"review until clean\", or \"grill my changes\", or names one GitHub stack layer or stack (stack:<NUMBER>, PR Stack <NUMBER>, stacked PRs) to audit."
+policy:
+  allow_implicit_invocation: true

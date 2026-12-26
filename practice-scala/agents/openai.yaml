@@ -1,0 +1,5 @@
+interface:
+  display_name: "Practice Scala"
+  short_description: "Use when writing, reviewing, or refactoring Scala source, sbt or Scala CLI builds, and their tests."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Tests Advanced"
+  short_description: "Use when a test needs metamorphic relations, a differential comparison, seeded simulation, TLA+ or Alloy modeling, a reusable formal check, open-loop load, real fault injection, exploratory testing, a quick critical-path check, one-off CLI reproduction or profiling, or repeated LLM evals."
+policy:
+  allow_implicit_invocation: true

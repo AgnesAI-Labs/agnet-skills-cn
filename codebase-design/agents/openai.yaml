@@ -1,0 +1,5 @@
+interface:
+  display_name: "Codebase Design"
+  short_description: "Use when codebase-wide design or refactoring needs a cut-first decision before adding structure."
+policy:
+  allow_implicit_invocation: true

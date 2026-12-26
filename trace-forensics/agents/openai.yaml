@@ -1,0 +1,5 @@
+interface:
+  display_name: "Trace Forensics"
+  short_description: "Use when one failed or slow request must be explained by ordering its spans, logs, and events across services."
+policy:
+  allow_implicit_invocation: true

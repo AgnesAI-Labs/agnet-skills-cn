@@ -1,0 +1,5 @@
+interface:
+  display_name: "No Comments"
+  short_description: "Use when asked to remove source comments by replacing them with clear code or accessible documentation."
+policy:
+  allow_implicit_invocation: true

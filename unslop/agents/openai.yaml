@@ -1,0 +1,5 @@
+interface:
+  display_name: "Unslop"
+  short_description: "Use when prose is drafted or edited, reviewed for AI tells, or the user asks to remove AI patterns, humanize, or add voice."
+policy:
+  allow_implicit_invocation: true

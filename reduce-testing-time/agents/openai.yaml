@@ -1,0 +1,5 @@
+interface:
+  display_name: "Reduce Testing Time"
+  short_description: "Use when test wall time, per-test cost, or serial bottlenecks need reduction without weakening assertions or dropping invariants."
+policy:
+  allow_implicit_invocation: true

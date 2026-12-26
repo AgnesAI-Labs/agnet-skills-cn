@@ -1,0 +1,5 @@
+interface:
+  display_name: "Wizard"
+  short_description: "Use when a human must perform steps only they can, such as provisioning infrastructure, entering credentials or CI secrets, walking an unfamiliar third-party dashboard, or running a one-off migration or cutover."
+policy:
+  allow_implicit_invocation: true

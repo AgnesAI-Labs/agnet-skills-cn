@@ -1,0 +1,5 @@
+interface:
+  display_name: "Practice Java"
+  short_description: "Use when writing, reviewing, or refactoring Java code, from records and sealed types to virtual threads and nullness."
+policy:
+  allow_implicit_invocation: true

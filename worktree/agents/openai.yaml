@@ -1,0 +1,5 @@
+interface:
+  display_name: "Worktree"
+  short_description: "Use when work needs an isolated git worktree: new work, an existing ref, a gated feature workspace, a manifest-tracked loop run, or a candidate patch captured without touching the current checkout."
+policy:
+  allow_implicit_invocation: true

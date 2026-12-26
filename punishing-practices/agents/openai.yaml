@@ -1,0 +1,5 @@
+interface:
+  display_name: "Punishing Practices"
+  short_description: "Use when a workflow, plan, diff, or completed work cycle must be checked for practices that punish the project later."
+policy:
+  allow_implicit_invocation: true

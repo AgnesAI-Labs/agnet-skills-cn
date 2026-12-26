@@ -1,0 +1,5 @@
+interface:
+  display_name: "Diagnose Loop Health"
+  short_description: "Use when a configured loop misbehaves, produces unexpected results, or its setup soundness is questioned."
+policy:
+  allow_implicit_invocation: true

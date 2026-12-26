@@ -1,0 +1,5 @@
+interface:
+  display_name: "Review Fix Loop"
+  short_description: "Use when review and repair must repeat iteratively or continuously until green across local diffs, open GitHub PRs or GitLab MRs (comments, CIs, conflicts), a GitHub stack named by a stack URL or stack:N, Main CI, or auto-followup PRs for merged PRs, including bare or unqualified hosted requests defaulting to all open PRs/MRs, requests to resolve comments, conflicts, and CI failures on all open PRs together or to fetch and resolve the latest ones again after a wave."
+policy:
+  allow_implicit_invocation: true

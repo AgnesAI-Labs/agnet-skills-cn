@@ -1,0 +1,5 @@
+interface:
+  display_name: "Open Source Adoption"
+  short_description: "Use when planning open-source adoption through README quality, contributor funnel, and sustainable maintenance."
+policy:
+  allow_implicit_invocation: true

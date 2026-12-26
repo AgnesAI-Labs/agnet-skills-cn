@@ -1,0 +1,5 @@
+interface:
+  display_name: "Practice Lean"
+  short_description: "Use when writing, reviewing, or refactoring Lean 4 definitions, proofs, tactics, and Lake packages."
+policy:
+  allow_implicit_invocation: true

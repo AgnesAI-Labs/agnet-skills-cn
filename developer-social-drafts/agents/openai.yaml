@@ -1,0 +1,5 @@
+interface:
+  display_name: "Developer Social Drafts"
+  short_description: "Use when drafting evergreen technical X and LinkedIn posts from evidence, or launch and promotion copy for a shipped feature across channels."
+policy:
+  allow_implicit_invocation: false

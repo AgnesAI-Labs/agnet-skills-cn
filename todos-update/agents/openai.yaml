@@ -1,0 +1,5 @@
+interface:
+  display_name: "Todos Update"
+  short_description: "Use when a message contains `TODO ADD: <requirement>` to record one requirement, when tasks are too vague or read as headings and need refinement into executable work, or when the user asks to update todos, resync the task list, say what to do next, or plan and tree have drifted apart."
+policy:
+  allow_implicit_invocation: true

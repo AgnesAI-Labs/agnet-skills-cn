@@ -1,0 +1,5 @@
+interface:
+  display_name: "Taste Audit"
+  short_description: "Use when asking \"overkill?\", \"elegant?\", \"taste audit\", \"audit this for taste\", or \"taste-test this\", or setting a taste register."
+policy:
+  allow_implicit_invocation: true

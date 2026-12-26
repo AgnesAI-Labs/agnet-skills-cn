@@ -1,0 +1,5 @@
+interface:
+  display_name: "Frame Product Idea"
+  short_description: "Use when a vague or ambitious product idea needs framing into a right-sized requirements-only plan before implementation."
+policy:
+  allow_implicit_invocation: true

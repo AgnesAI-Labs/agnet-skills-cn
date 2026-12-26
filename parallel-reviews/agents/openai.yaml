@@ -1,0 +1,5 @@
+interface:
+  display_name: "Parallel Reviews"
+  short_description: "Use when reviewing every issue, PR, or MR in named repositories or filters, or one named GitHub stack (stack:<NUMBER>, PR Stack <NUMBER>, stacked PRs with a stack number or containing PR, or the stack containing a named PR), with independent per-target reviewers and duplicate-safe comments."
+policy:
+  allow_implicit_invocation: true

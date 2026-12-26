@@ -1,0 +1,5 @@
+interface:
+  display_name: "Humanizer Ste"
+  short_description: "Use when rewriting technical English or Korean procedures, runbooks, manuals, or operating guides (절차서, 운영 지침, 매뉴얼, 장애 대응 문서) toward ASD-STE100 Simplified Technical English or controlled Korean: short sentences, one instruction per step, conditions before actions, unified terms, and warnings before risky steps."
+policy:
+  allow_implicit_invocation: true

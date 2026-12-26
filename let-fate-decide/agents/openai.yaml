@@ -1,0 +1,5 @@
+interface:
+  display_name: "Let Fate Decide"
+  short_description: "Use when the user invokes /let-fate-decide to break a tie between valid options with a Tarot draw."
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Deps Upgrade"
+  short_description: "Use when dependency versions in manifests and lockfiles must be selected and landed: batching upgrades for CVEs, a major release, forced compatibility, or a scheduled or vulnerability-triggered sweep."
+policy:
+  allow_implicit_invocation: true

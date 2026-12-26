@@ -1,0 +1,5 @@
+interface:
+  display_name: "Bakeoff"
+  short_description: "Use when choosing well needs developing competing solutions or artifact implementations (`fidelity: artifact`) to a defined brief beyond their current form."
+policy:
+  allow_implicit_invocation: true

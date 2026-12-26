@@ -1,0 +1,5 @@
+interface:
+  display_name: "Runtime Forensics"
+  short_description: "Use when a live or reproducible process misbehaves or hits a non-crashing syscall or library-call failure and the cause must be found from debugger, profiler, dump, logs, process state, or strace/ltrace call tracing."
+policy:
+  allow_implicit_invocation: true

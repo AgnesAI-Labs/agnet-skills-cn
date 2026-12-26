@@ -1,0 +1,5 @@
+interface:
+  display_name: "Prism"
+  short_description: "Use when one reviewer angle is insufficient because failure modes are heterogeneous, a claim needs cross-lens pressure before shipping, or a direction seems tunnel-visioned or inherited."
+policy:
+  allow_implicit_invocation: true

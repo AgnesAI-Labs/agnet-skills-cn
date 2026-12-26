@@ -1,0 +1,5 @@
+interface:
+  display_name: "Practice Next.js"
+  short_description: "Use when writing, reviewing, or refactoring Next.js 16 App Router code: routes, caching, Server Actions, proxy.ts, config, error boundaries, images, or tests."
+policy:
+  allow_implicit_invocation: true

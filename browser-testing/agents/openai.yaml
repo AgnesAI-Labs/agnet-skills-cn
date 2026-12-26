@@ -1,0 +1,5 @@
+interface:
+  display_name: "Browser Testing"
+  short_description: "Use when building, debugging, or verifying browser or Electron UI behavior with live before-and-after evidence, or running browser tests for PR- or branch-affected pages."
+policy:
+  allow_implicit_invocation: true

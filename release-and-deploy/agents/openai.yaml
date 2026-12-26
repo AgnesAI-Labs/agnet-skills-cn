@@ -1,0 +1,5 @@
+interface:
+  display_name: "Release And Deploy"
+  short_description: "Use when shipping a merged or ready change to running users: release gating, publishing or deploying through the repository mechanism, live verification of the destination, and rollback."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Humanizer Plain"
+  short_description: "Use when prose in English, Korean (기계 문체, 번역투, 행정 문체), or French needs rewriting into plain, clear, natural language while keeping meaning, facts, and register intact."
+policy:
+  allow_implicit_invocation: true

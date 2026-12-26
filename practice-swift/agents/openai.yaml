@@ -1,0 +1,5 @@
+interface:
+  display_name: "Practice Swift"
+  short_description: "Use when writing, reviewing, or refactoring Swift code, configuring Swift packages, or adopting Swift 6 concurrency and value types."
+policy:
+  allow_implicit_invocation: true

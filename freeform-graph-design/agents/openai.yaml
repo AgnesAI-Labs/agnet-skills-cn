@@ -1,0 +1,5 @@
+interface:
+  display_name: "Freeform Graph Design"
+  short_description: "Use when a user wants a conceptual graph of ideas, questions, and unknowns for exploratory work, with cycles allowed."
+policy:
+  allow_implicit_invocation: true

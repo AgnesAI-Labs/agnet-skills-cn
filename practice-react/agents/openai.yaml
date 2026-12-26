@@ -1,0 +1,5 @@
+interface:
+  display_name: "Practice React"
+  short_description: "Use when writing, reviewing, or refactoring React 19 components, hooks, effects, Actions, transitions, or refs, or when upgrading code that still uses forwardRef, Context.Provider, ReactDOM.render, or manual memoization."
+policy:
+  allow_implicit_invocation: true

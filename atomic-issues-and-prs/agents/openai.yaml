@@ -1,0 +1,5 @@
+interface:
+  display_name: "Atomic Issues and PRs"
+  short_description: "Use when the user says \"atomic PRs\" or requests splitting a body of work into atomic issues and pull requests or merge requests, with one concern per unit."
+policy:
+  allow_implicit_invocation: true

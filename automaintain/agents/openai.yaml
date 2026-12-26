@@ -1,0 +1,5 @@
+interface:
+  display_name: "Automaintain"
+  short_description: "Maintain a repository backlog across issues, pull requests, and your own work."
+policy:
+  allow_implicit_invocation: false

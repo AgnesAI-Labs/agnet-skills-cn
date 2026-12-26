@@ -1,0 +1,5 @@
+interface:
+  display_name: "Observability"
+  short_description: "Use when adding telemetry, setting up observability, reviewing alerts, instrumenting a production feature as it ships, or adding the telemetry needed to diagnose a production issue that current signals cannot explain."
+policy:
+  allow_implicit_invocation: true

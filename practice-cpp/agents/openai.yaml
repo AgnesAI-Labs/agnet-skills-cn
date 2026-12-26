@@ -1,0 +1,5 @@
+interface:
+  display_name: "Practice Cpp"
+  short_description: "Use when writing, reviewing, or refactoring C++ code, or when settling C++ design, ownership, error handling, test, or toolchain choices."
+policy:
+  allow_implicit_invocation: true

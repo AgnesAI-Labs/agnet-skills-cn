@@ -1,0 +1,5 @@
+interface:
+  display_name: "Practice Logos"
+  short_description: "Use when writing, reviewing, or refactoring LoGOs code in .lgo files, when a logos.toml sits beside go.mod, or when a Go module is migrated to LoGOs or ejected back to Go."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,5 @@
+interface:
+  display_name: "How"
+  short_description: "Use when the user asks \"how does X work\" and wants an architecture walkthrough of the code path or subsystem, including its gotchas, or asks why code, a design choice, a data-backed threshold, or a regression works a certain way and wants cited decisions and tradeoffs from commits, pull requests, issues, and design records."
+policy:
+  allow_implicit_invocation: true

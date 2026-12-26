@@ -1,0 +1,5 @@
+interface:
+  display_name: "Node.js Service Foundations"
+  short_description: "Use when asked to set up or harden Node.js service foundations (env validation, logging, typed errors, type stripping, shutdown wiring) or implement graceful SIGTERM/SIGINT connection draining and health-check signaling."
+policy:
+  allow_implicit_invocation: true

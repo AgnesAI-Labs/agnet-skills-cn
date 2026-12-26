@@ -1,0 +1,5 @@
+interface:
+  display_name: "Plans Review"
+  short_description: "Use when a plan needs an independent read-only assessment before execution."
+policy:
+  allow_implicit_invocation: true

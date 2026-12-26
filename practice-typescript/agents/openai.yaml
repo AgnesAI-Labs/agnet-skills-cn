@@ -1,0 +1,5 @@
+interface:
+  display_name: "Practice TypeScript"
+  short_description: "Use when writing, reviewing, or refactoring TypeScript, JavaScript, or Node.js code, tightening strict flags and narrow types, checking JSDoc, or repairing tsc errors and broken inference."
+policy:
+  allow_implicit_invocation: true

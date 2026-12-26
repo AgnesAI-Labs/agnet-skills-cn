@@ -1,0 +1,29 @@
+# LoGOs security
+
+Grounded on 2026-12-12.
+
+Each row names the hazard, the unsafe form, the safe form, and the detector.
+
+## Hazards
+
+| Hazard | Unsafe | Safe | Detector |
+|---|---|---|---|
+| Dependency reaches process creation | Add a module that calls `syscall.Exec`, `syscall.ForkExec`, `syscall.StartProcess`, or `os.StartProcess` with no grant | Name the module path glob in `transitive_exec_allowlist`, or remove the dependency | `logos build` aborts the link with `capabilities::unauthorized_exec` at `deny` <https://raw.githubusercontent.com/gosuda/LoGOs/release-branch.go1.27/logos-doc/SPEC.md> |
+| Dependency opens network sockets | Add a module that calls `net.sysSocket`, `syscall.Socket`, or `syscall.Connect` with no grant | Name the module path glob in `transitive_net_allowlist`, or remove the dependency | `logos build` aborts the link with `capabilities::unauthorized_net` at default `deny` <https://raw.githubusercontent.com/gosuda/LoGOs/release-branch.go1.27/logos-doc/SPEC.md> |
+| Dependency uses reflection or cgo | Depend on a package calling `reflect.ValueOf`, `reflect.TypeOf`, `reflect.New`, owning a cgo wrapper, or linking `runtime.cgocall` | Grant vetted paths in `reflect_allowlist` or `[build] cgo_allowlist`, or remove the dependency | `logos build` reports `capabilities::unauthorized_reflect` (default `warn`) and `capabilities::unauthorized_cgo` <https://raw.githubusercontent.com/gosuda/LoGOs/release-branch.go1.27/logos-doc/SPEC.md> |
+| Raw syscall entry points | Call `syscall.Syscall` family, `golang.org/x/sys/unix` raw entry points, or `Proc.Call` and `LazyProc.Call` methods from a dependency | Route through a typed standard library wrapper, or grant both `transitive_exec_allowlist` and `transitive_net_allowlist` | `logos build` reports each direct use under both `capabilities::unauthorized_exec` and `capabilities::unauthorized_net` <https://raw.githubusercontent.com/gosuda/LoGOs/release-branch.go1.27/logos-doc/SPEC.md> |
+| `unsafe` and assembly audit skipped | Leave `transitive_unsafe` at the default `allow`, which skips the audit of `unsafe` imports, `.s` files, and `.syso` objects | Set `transitive_unsafe` to `deny` in CI and grant vetted paths in `transitive_unsafe_allowlist` | `logos build` reports `capabilities::unauthorized_unsafe` and `capabilities::unclassified_assembly` <https://raw.githubusercontent.com/gosuda/LoGOs/release-branch.go1.27/logos-doc/SPEC.md> |
+| Cgo fastcall contract violated or `.lgo` syntax in a cgo file | Use LoGOs syntax in an `import "C"` file, or place `//logos:cgo_fastcall F` on a C function that retains Go pointers or calls back into Go | Keep cgo files Go-syntax-only, and write `//logos:cgo_fastcall F` as a two-field C-preamble line only for non-escaping, non-callback functions (eject maps it to `#cgo noescape F` and `#cgo nocallback F`; fast path requires `GOEXPERIMENT=logosfastcgo`) | `logos build` rejects `.lgo` syntax with `correctness::cgo_file_logos_syntax`; a callback on a fastcall panics at run time <https://raw.githubusercontent.com/gosuda/LoGOs/release-branch.go1.27/logos-doc/SPEC.md> |
+| Constant storage laundered writable through `unsafe` | Derive an ordinary writable reference from constant-origin storage with `unsafe.Slice`, `unsafe.Add`, `unsafe.StringData`, or similar | Keep the readonly restriction through aliases, copies, and derivations | `logos build` rejects the flow with `correctness::const_view_escape` or `correctness::const_view_mutation` before code generation <https://raw.githubusercontent.com/gosuda/LoGOs/release-branch.go1.27/logos-doc/SPEC.md> |
+| Untrusted bytes into generated binary decode | Trust count headers and nesting depth from the sender | Rely on generated `UnmarshalBinary`: it rejects truncation, bad presence bytes, version mismatch, trailing bytes, out-of-range counts, and nesting above 10,000 composite levels, with field and offset in the error | `logos test` over crafted corrupt inputs <https://raw.githubusercontent.com/gosuda/LoGOs/release-branch.go1.27/logos-doc/SPEC.md> |
+| Untrusted JSON bypassing union or non-nil checks | Decode into a LoGOs struct or closed union with a third-party reflection decoder instead of `encoding/json` | Decode with `encoding/json` so generated `UnmarshalJSON` enforces `MissingFieldError` for required non-nil fields and counts every closed-union scratch trial, assigning only on exactly one success | `logos test` over missing-field and ambiguous union payloads <https://raw.githubusercontent.com/gosuda/LoGOs/release-branch.go1.27/logos-doc/SPEC.md> |
+| Go caller reaches a LoGOs function without the non-nil check | Call a LoGOs function through a function value, an interface, a method value, or a nil receiver with nil where LoGOs expects a non-nil *T | Check for nil in the Go caller before the call, or call the function directly | No build-time check: the compiler inserts logos/rt.MustNonNil only for direct calls, go statements, and defer statements; SPEC Sec 5 names the rest a documented hole <https://raw.githubusercontent.com/gosuda/LoGOs/release-branch.go1.27/logos-doc/SPEC.md> |
+
+## Sources
+
+- Capability sinks, raw entry points, and reachability reports: <https://raw.githubusercontent.com/gosuda/LoGOs/release-branch.go1.27/logos-doc/SPEC.md>
+- Cgo file syntax and fastcall preamble rules: <https://raw.githubusercontent.com/gosuda/LoGOs/release-branch.go1.27/logos-doc/SPEC.md>
+- Constant view escape rules: <https://raw.githubusercontent.com/gosuda/LoGOs/release-branch.go1.27/logos-doc/SPEC.md>
+- Binary decoding bounds: <https://raw.githubusercontent.com/gosuda/LoGOs/release-branch.go1.27/logos-doc/SPEC.md>
+- Generated JSON union trials, required fields, and reflection hole: <https://raw.githubusercontent.com/gosuda/LoGOs/release-branch.go1.27/logos-doc/SPEC.md>
+- Non-nil check insertion and documented holes: SPEC.md Sec 5 at https://raw.githubusercontent.com/gosuda/LoGOs/release-branch.go1.27/logos-doc/SPEC.md

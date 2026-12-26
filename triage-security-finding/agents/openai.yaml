@@ -1,0 +1,5 @@
+interface:
+  display_name: "Triage Security Finding"
+  short_description: "Use when one concrete security finding with a source anchor needs a verdict before PoC work, or when a vulnerability report, CVE, bug-bounty submission, or scanner alert needs pre-verification triage."
+policy:
+  allow_implicit_invocation: true

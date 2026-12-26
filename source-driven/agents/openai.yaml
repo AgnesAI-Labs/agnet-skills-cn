@@ -1,0 +1,5 @@
+interface:
+  display_name: "Source Driven"
+  short_description: "Use when writing or verifying framework-specific code, boilerplate, or a documented, correct implementation."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Strict Validation Setup"
+  short_description: "Use when a user invokes a strict-mode validation or verifiable-goals loop setup."
+policy:
+  allow_implicit_invocation: true
